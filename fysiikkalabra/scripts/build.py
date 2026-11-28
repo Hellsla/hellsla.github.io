@@ -910,7 +910,7 @@ def exercise_html(e, solution_html, read=None, core=False, num=None, level=None)
     hints = e.get("hints") or []
     if hints:
         fig += '<div class="hints">' + "".join(f'<details class="hint" data-n="{i + 1}"><summary>{T("lesson.exercise_hint")}'
-                                              + (f" {i + 1}" if len(hints) > 1 else "") + f'</summary><div>{nbsp_units(render_md(h))}</div></details>'
+                                              + (f" {i + 1}" if len(hints) > 1 else "") + f'</summary><div>{nbsp_units(render_md(mathlayout.display_chains(h, hint=True)))}</div></details>'
                                               for i, h in enumerate(hints)) + "</div>"
     tag = f'<span class="ex-core">{T("lesson.core_exercise")}</span>' if core else ""
     if core and level in ("1", "2"): tag += f'<span class="ex-core ex-level">{T("lesson.core_level_" + level)}</span>'   # Perus / Soveltava beside the core tag (teacher 2026-11-14)

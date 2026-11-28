@@ -17,7 +17,6 @@ en/fy9-magnetismi-valo	= \dfrac{1.673 \cdot 10^{-27}\,\text{kg} \cdot 3.914 \cdo
 en/fy9-magnetismi-valo	x_3 = 0.800\,\text{m} \cdot \tan 73.3^\circ \approx 2.7\,\text{m}
 en/fy9-mittaaminen	210\,\text{mm} = 210 \cdot 0.001\,\text{m} = 0.210\,\text{m}
 en/fy9-moderni	1.342 \cdot 10^{20}\,\tfrac{1}{\text{s}} \cdot 3.156 \cdot 10^{7}\,\te
-en/fy9-moderni	= \dfrac{6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2.998 \cdot 10
 en/fy9-sahkokentta	= \dfrac{8.854 \cdot 10^{-12}\,\text{F/m} \cdot 1.0 \cdot 0.0625\,\tex
 en/fy9-sahkokentta	= \sqrt{\dfrac{2 \cdot 1.602 \cdot 10^{-19}\,\text{C} \cdot (150\,\tex
 en/fy9-sailymislait	= \dfrac{92\,\text{kg} \cdot 6.0\,\tfrac{\text{m}}{\text{s}} + 78\,\te
@@ -43,7 +42,6 @@ fi-easy/fy9-magnetismi-valo	= \dfrac{1{,}673 \cdot 10^{-27}\,\text{kg} \cdot 3{,
 fi-easy/fy9-magnetismi-valo	x_3 = 0{,}800\,\text{m} \cdot \tan 73{,}3^\circ \approx 2{,}7\,\text{m
 fi-easy/fy9-mittaaminen	210\,\text{mm} = 210 \cdot 0{,}001\,\text{m} = 0{,}210\,\text{m}
 fi-easy/fy9-moderni	1{,}342 \cdot 10^{20}\,\tfrac{1}{\text{s}} \cdot 3{,}156 \cdot 10^{7}\
-fi-easy/fy9-moderni	= \dfrac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}998 \cdo
 fi-easy/fy9-sahkokentta	= \dfrac{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 1{,}0 \cdot 0{,}0625
 fi-easy/fy9-sahkokentta	= \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot (150\,\t
 fi-easy/fy9-sailymislait	= \dfrac{92\,\text{kg} \cdot 6{,}0\,\tfrac{\text{m}}{\text{s}} + 78\,\
@@ -69,7 +67,6 @@ fy9-magnetismi-valo	= \dfrac{1{,}673 \cdot 10^{-27}\,\text{kg} \cdot 3{,}914 \cd
 fy9-magnetismi-valo	x_3 = 0{,}800\,\text{m} \cdot \tan 73{,}3^\circ \approx 2{,}7\,\text{m
 fy9-mittaaminen	210\,\text{mm} = 210 \cdot 0{,}001\,\text{m} = 0{,}210\,\text{m}
 fy9-moderni	1{,}342 \cdot 10^{20}\,\tfrac{1}{\text{s}} \cdot 3{,}156 \cdot 10^{7}\
-fy9-moderni	= \dfrac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}998 \cdo
 fy9-sahkokentta	= \dfrac{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 1{,}0 \cdot 0{,}0625
 fy9-sahkokentta	= \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot (150\,\t
 fy9-sailymislait	= \dfrac{92\,\text{kg} \cdot 6{,}0\,\tfrac{\text{m}}{\text{s}} + 78\,\

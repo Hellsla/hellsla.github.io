@@ -22,6 +22,7 @@ import re
 
 RELS = ("\\approx", "\\neq", "=", "<", ">", "\\le", "\\ge")
 ALIGN_FIT = 28       # visible characters an aligned block may have, even when aligning makes it wider than as written (equals signs aligned, teacher 2026-11-13; fy4-2 overflowed a 360 px phone at 33)
+HINT_LONG = 40      # a hint box is narrower than the text (its padding and left rule): a formula with a relation sign this long is shown as rows there too, not as one line that scrolls (fy9-lampo, 2026-11-28)
 LONG = 38            # raw LaTeX characters: a chain at least this long is shown as rows of its own
 DISPLAY_STEPS = ("Kaava", "Muunnokset", "Sijoitus", "Järkevyys", "Kuvaajan lukeminen",   # solutions.md labels
                  "Yksikkömuunnokset", "Tulos", "Kaava ratkaistuna")                          # worked example stages
@@ -228,7 +229,7 @@ def _short_chain(p):
     return rows if rows and rows[0][0] else None
 
 
-def display_chains(text, quoted=False):
+def display_chains(text, quoted=False, hint=False):
     """Every long inline formula of a step's text on lines of its own, as the rows of a calculation (chain_html); the
     text before and after it stays a sentence. Two calculations joined only by "ja" form one block, also when the
     first of them is short (it would otherwise end the sentence in a dangling "ja"). Display maths
@@ -240,7 +241,7 @@ def display_chains(text, quoted=False):
     prev = ""
     for p in parts:
         # quoted: only a calculation set in quotation marks (a student's solution to find the error in) is rows; a choice prompt's other formulas keep their old form (their clipped-formula rows)
-        long = p.startswith("$") and not p.startswith("$$") and ((is_long(p[1:-1]) if not quoted else prev.rstrip().endswith(("”", "“", "\"")) and len(p) > 24))
+        long = p.startswith("$") and not p.startswith("$$") and ((is_long(p[1:-1]) or hint and len(p) > HINT_LONG and _top_relations(p[1:-1]) if not quoted else prev.rstrip().endswith(("”", "“", "\"")) and len(p) > 24))
         rows = chain_rows(p[1:-1]) if long else None
         prev = p
         if rows:   # a formula with no left side ("= 5 J" after "ja") stays inline (2026-10-28, fy2-5, fy2-6)
