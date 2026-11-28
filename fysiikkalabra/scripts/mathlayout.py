@@ -239,8 +239,8 @@ def display_chains(text, quoted=False):
         if pending: out.append("\n\n" + chain_html(pending, set(gaps)) + "\n\n"); pending.clear(); gaps.clear()
     prev = ""
     for p in parts:
-        # quoted: a calculation set in quotation marks (a student's solution to find the error in) is always rows
-        long = p.startswith("$") and not p.startswith("$$") and (is_long(p[1:-1]) or quoted and prev.rstrip().endswith(("”", "“", "\"")) and len(p) > 24)
+        # quoted: only a calculation set in quotation marks (a student's solution to find the error in) is rows; a choice prompt's other formulas keep their old form (their clipped-formula rows)
+        long = p.startswith("$") and not p.startswith("$$") and ((is_long(p[1:-1]) if not quoted else prev.rstrip().endswith(("”", "“", "\"")) and len(p) > 24))
         rows = chain_rows(p[1:-1]) if long else None
         prev = p
         if rows:   # a formula with no left side ("= 5 J" after "ja") stays inline (2026-10-28, fy2-5, fy2-6)
