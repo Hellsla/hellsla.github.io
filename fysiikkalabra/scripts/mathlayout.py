@@ -228,7 +228,7 @@ def _short_chain(p):
     return rows if rows and rows[0][0] else None
 
 
-def display_chains(text):
+def display_chains(text, quoted=False):
     """Every long inline formula of a step's text on lines of its own, as the rows of a calculation (chain_html); the
     text before and after it stays a sentence. Two calculations joined only by "ja" form one block, also when the
     first of them is short (it would otherwise end the sentence in a dangling "ja"). Display maths
@@ -237,8 +237,12 @@ def display_chains(text):
     out, pending, gaps = [], [], []
     def flush():
         if pending: out.append("\n\n" + chain_html(pending, set(gaps)) + "\n\n"); pending.clear(); gaps.clear()
+    prev = ""
     for p in parts:
-        rows = chain_rows(p[1:-1]) if p.startswith("$") and not p.startswith("$$") and is_long(p[1:-1]) else None
+        # quoted: a calculation set in quotation marks (a student's solution to find the error in) is always rows
+        long = p.startswith("$") and not p.startswith("$$") and (is_long(p[1:-1]) or quoted and prev.rstrip().endswith(("”", "“", "\"")) and len(p) > 24)
+        rows = chain_rows(p[1:-1]) if long else None
+        prev = p
         if rows:   # a formula with no left side ("= 5 J" after "ja") stays inline (2026-10-28, fy2-5, fy2-6)
             if not pending and len(out) >= 2 and re.fullmatch(JOIN, out[-1]) and (short := _short_chain(out[-2])):
                 # "$a = b$ ja $c = d = e$": the short calculation joins the block instead of a sentence ending in "ja"

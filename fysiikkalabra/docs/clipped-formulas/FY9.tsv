@@ -13,7 +13,6 @@ en/fy9-kokeellisuus	= \dfrac{2000\,\text{J/(kg}\cdot\text{K)} \cdot 0.200\,\text
 en/fy9-lampo	= \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 12.0\,\t
 en/fy9-lampo	= \dfrac{c_\text{w} m_\text{w} (T_\text{w} - T) - c_\text{i} m_\text{i
 en/fy9-lampo	Q = cm\Delta T = 2100\,\text{J/(kg}\cdot\text{K)} \cdot 0.50\,\text{kg
-en/fy9-liike	(20\,\text{km/h} + 60\,\text{km/h}) : 2 = 40\,\text{km/h}
 en/fy9-magnetismi-valo	= \dfrac{1.673 \cdot 10^{-27}\,\text{kg} \cdot 3.914 \cdot 10^{7}\,\te
 en/fy9-magnetismi-valo	x_3 = 0.800\,\text{m} \cdot \tan 73.3^\circ \approx 2.7\,\text{m}
 en/fy9-mittaaminen	210\,\text{mm} = 210 \cdot 0.001\,\text{m} = 0.210\,\text{m}
@@ -22,7 +21,6 @@ en/fy9-moderni	= \dfrac{6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2.998 \cd
 en/fy9-sahkokentta	= \dfrac{8.854 \cdot 10^{-12}\,\text{F/m} \cdot 1.0 \cdot 0.0625\,\tex
 en/fy9-sahkokentta	= \sqrt{\dfrac{2 \cdot 1.602 \cdot 10^{-19}\,\text{C} \cdot (150\,\tex
 en/fy9-sailymislait	= \dfrac{92\,\text{kg} \cdot 6.0\,\tfrac{\text{m}}{\text{s}} + 78\,\te
-en/fy9-sailymislait	\Delta p = 0.20\,\text{kg} \cdot 4.0\,\tfrac{\text{m}}{\text{s}} - 0.2
 en/fy9-voimat	= \dfrac{120\,\text{N} - 0.15 \cdot 50\,\text{kg} \cdot 9.81\,\text{m/
 en/fy9-voimat	F_\mu = \mu m g = 0.10 \cdot 25\,\text{kg} \cdot 9.81\,\text{m/s}^2 \a
 en/fy9-voimat	a = 1.175\,\tfrac{1}{\text{kg}} \cdot F - 0.281\,\text{m/s}^2
@@ -41,7 +39,6 @@ fi-easy/fy9-kokeellisuus	= \dfrac{2000\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}200
 fi-easy/fy9-lampo	= \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 12{,}0\,
 fi-easy/fy9-lampo	= \dfrac{c_\text{v} m_\text{v} (T_\text{v} - T) - c_\text{j} m_\text{j
 fi-easy/fy9-lampo	Q = cm\Delta T = 2100\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}50\,\text{
-fi-easy/fy9-liike	(20\,\text{km/h} + 60\,\text{km/h}) : 2 = 40\,\text{km/h}
 fi-easy/fy9-magnetismi-valo	= \dfrac{1{,}673 \cdot 10^{-27}\,\text{kg} \cdot 3{,}914 \cdot 10^{7}\
 fi-easy/fy9-magnetismi-valo	x_3 = 0{,}800\,\text{m} \cdot \tan 73{,}3^\circ \approx 2{,}7\,\text{m
 fi-easy/fy9-mittaaminen	210\,\text{mm} = 210 \cdot 0{,}001\,\text{m} = 0{,}210\,\text{m}
@@ -50,7 +47,6 @@ fi-easy/fy9-moderni	= \dfrac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{
 fi-easy/fy9-sahkokentta	= \dfrac{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 1{,}0 \cdot 0{,}0625
 fi-easy/fy9-sahkokentta	= \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot (150\,\t
 fi-easy/fy9-sailymislait	= \dfrac{92\,\text{kg} \cdot 6{,}0\,\tfrac{\text{m}}{\text{s}} + 78\,\
-fi-easy/fy9-sailymislait	\Delta p = 0{,}20\,\text{kg} \cdot 4{,}0\,\tfrac{\text{m}}{\text{s}} -
 fi-easy/fy9-voimat	= \dfrac{120\,\text{N} - 0{,}15 \cdot 50\,\text{kg} \cdot 9{,}81\,\tex
 fi-easy/fy9-voimat	F_\mu = \mu m g = 0{,}10 \cdot 25\,\text{kg} \cdot 9{,}81\,\text{m/s}^
 fi-easy/fy9-voimat	a = 1{,}175\,\tfrac{1}{\text{kg}} \cdot F - 0{,}281\,\text{m/s}^2
@@ -69,7 +65,6 @@ fy9-kokeellisuus	= \dfrac{2000\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}200\,\text{
 fy9-lampo	= \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 12{,}0\,
 fy9-lampo	= \dfrac{c_\text{v} m_\text{v} (T_\text{v} - T) - c_\text{j} m_\text{j
 fy9-lampo	Q = cm\Delta T = 2100\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}50\,\text{
-fy9-liike	(20\,\text{km/h} + 60\,\text{km/h}) : 2 = 40\,\text{km/h}
 fy9-magnetismi-valo	= \dfrac{1{,}673 \cdot 10^{-27}\,\text{kg} \cdot 3{,}914 \cdot 10^{7}\
 fy9-magnetismi-valo	x_3 = 0{,}800\,\text{m} \cdot \tan 73{,}3^\circ \approx 2{,}7\,\text{m
 fy9-mittaaminen	210\,\text{mm} = 210 \cdot 0{,}001\,\text{m} = 0{,}210\,\text{m}
@@ -78,7 +73,6 @@ fy9-moderni	= \dfrac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}998 \c
 fy9-sahkokentta	= \dfrac{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 1{,}0 \cdot 0{,}0625
 fy9-sahkokentta	= \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot (150\,\t
 fy9-sailymislait	= \dfrac{92\,\text{kg} \cdot 6{,}0\,\tfrac{\text{m}}{\text{s}} + 78\,\
-fy9-sailymislait	\Delta p = 0{,}20\,\text{kg} \cdot 4{,}0\,\tfrac{\text{m}}{\text{s}} -
 fy9-voimat	= \dfrac{120\,\text{N} - 0{,}15 \cdot 50\,\text{kg} \cdot 9{,}81\,\tex
 fy9-voimat	F_\mu = \mu m g = 0{,}10 \cdot 25\,\text{kg} \cdot 9{,}81\,\text{m/s}^
 fy9-voimat	a = 1{,}175\,\tfrac{1}{\text{kg}} \cdot F - 0{,}281\,\text{m/s}^2
