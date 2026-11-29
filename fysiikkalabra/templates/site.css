@@ -495,6 +495,7 @@ p.sol-label{margin:0 0 .25rem;font:700 var(--fs-small)/1.3 var(--sans);letter-sp
 p.sol-answer{display:inline-block;margin:.1rem 0 .5rem;padding:.35rem .9rem;background:var(--surface);border:2px solid var(--accent);border-radius:var(--inner-radius);font-size:1.0625em}
 .sol-step[data-step=järkevyys]{margin-top:.4rem;padding:.7rem .9rem;border:0;border-left:3px solid var(--fig-sand);background:color-mix(in srgb,var(--fig-sand-light) 35%,var(--surface));border-radius:0 var(--inner-radius) var(--inner-radius) 0}
 @media (max-width:600px){details.solution .steps{padding:.7rem .75rem}details.solution .steps .katex-display{padding:.6rem .5rem}details.opt{padding:0 .8rem}details.opt>.activity{margin:.8rem 0 1rem}}
+@media (max-width:600px){.sol-step .eq-chain{margin-inline:-.45rem;max-width:calc(100% + .9rem);padding-inline:.35rem}}   /* a phone: a calculation in rows may use the padding of the box around the solution, so a fraction row (fy9-moderni, the minikoe pages: Sijoitus in rontgen) is not clipped 19 px short (2026-11-28) */
 
 /* simulation card */
 #sim{font-size:var(--sim-fs);line-height:var(--sim-lh);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius);padding:.2rem 1rem 1rem;margin:2.4rem 0}
@@ -2533,6 +2534,7 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 .kaava-luvut{margin:.4rem 0 0;font-family:var(--sans);font-size:var(--fs-small);line-height:1.5;color:var(--ink-2)}
 .kaava-luvut-t{font-weight:600}
 .kc-more,.study-more{font-family:var(--sans);font-size:var(--fs-small);margin:.6rem 0 0}
+.study-sec>.study-more{max-width:var(--measure)}   /* a line of links is a paragraph too: never wider than the reading column (nain-opiskelet, check_layout line length, 2026-11-28) */
 
 /* Simulaatiogalleria (work queue 17f PR 2): simulaatiot.html, chapter tiles without a picture, so no picture column */
 .sim-page ol.lessons li.ch-card.live>.ch-box{grid-template-columns:minmax(0,1fr);grid-template-areas:"num" "title";grid-template-rows:auto 1fr;padding:.75rem 1rem .9rem;overflow:visible}
