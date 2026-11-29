@@ -454,7 +454,7 @@ def _card(task, sols, md, solution_html):
     import inquiry
     badge = inquiry.source_line(src, task.get("source_note"), inline)   # no tag on example or simulated data (teacher 2026-11-13)
     import mathlayout
-    hints = lambda p: inquiry.hints_html([md(mathlayout.display_chains(h)) for h in p.get("hints") or []])   # the numeric task's hint boxes (work queue 11c)
+    hints = lambda p: inquiry.hints_html([md(mathlayout.display_chains(h, hint=True)) for h in p.get("hints") or []])   # the numeric task's hint boxes (work queue 11c)
     parts = "" if own else "<ol class=\"parts\">" + "".join(
         f'<li><span class="part-id">{p["id"]})</span> <span class="part-text">{inline(p["text"])}</span> <span class="pts">{T("practice.points", n=p["points"])}</span>{fig(p)}'
         + (choice_html(task, p, inline) if p["kind"] == "choice" else "") + hints(p) + '</li>'
