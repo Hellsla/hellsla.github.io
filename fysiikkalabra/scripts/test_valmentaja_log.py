@@ -108,6 +108,7 @@ with sync_playwright() as p:
         expect("the right option on the second try: ok, first 0, no mistake", log[-1][1:] == ["fy9-voimat#lt-1", "a", "ok", 0, 0, None, "p"], log[-1])
     # rubric of a long task
     pg.evaluate("(() => { for (let d = document.querySelector('.rubric[data-id=\"fy9-voimat-s1\"]').closest('details'); d; d = d.parentElement.closest('details')) d.open = true; })()")
+    if pg.locator('#fy9-voimat-s1.task-closed').count(): pg.click('#fy9-voimat-s1 > h3 > .task-toggle')   # the long task is a closed row until its heading is pressed (work queue 40.2)
     n = pg.locator('.rubric[data-id="fy9-voimat-s1"] fieldset.crit').count()
     before = len(pg.evaluate(LOG))
     for i in range(n - 1):
