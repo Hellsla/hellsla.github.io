@@ -249,3 +249,8 @@ Lähde: pedagoginen auditointi (PR #906) ja sessio "Ruukkilabra pedagogical deve
 ## 38. Pedagoginen viitekehys tekijöille (opettaja 2026-11-28 koordinaattorin chatissa: "Add theoretical framework")
 Opettajan tarkennukset koordinaattorin kysymykseen: paikka "Internal doc for authors"; lähteistä "Yes, checked sources". Tehtävä: `docs/pedagogiikka.md` (suomeksi), sisäinen dokumentti tekijöille ja katselmoijille: mihin pedagogiseen tutkimukseen talon säännöt nojaavat. Jokainen lähde tarkistetaan verkosta ennen kirjaamista (tekijät, vuosi, nimi, julkaisija/lehti, DOI); varmistamattomat vain "tarkistamatta"-listaan. Ei muutu sivusto, sääntötiedostot, skriptit, `.claude/` eikä review-paketit; ei approve-text-kirjausta, opettaja hyväksyy PR:ssä koordinaattorin kautta.
 TEHTY (PR #908, 2026-11-28): `docs/pedagogiikka.md` (12 kohtaa, lähteet tarkistettu verkosta, tarkistamattomat listattu loppuun); odottaa opettajan hyväksyntää PR:ssä koordinaattorin kautta.
+
+## 42. CI: koko sivuston ajon qa-portti ja poistettu kuva (koordinaattori 2026-11-29)
+Varattu: ci-qa-gate-universe
+1. qa-portti (`ci_parallel.py gate`, full-ajo) luki layout-universumin `site/`-kansiosta, jota qa-jobin checkoutissa ei ole (git-ignored 0g PR 3:n jälkeen): "lists 310 pages, the checkout has 0". Korjaus: qa lataa plan-jobin rakentaman sivuston (`site-preview` / `site`).
+2. `ci_scope.py`: poistettu `assets/pics/...`-kuva, jota head ei käytä, antoi "full"; nyt testataan base-renderin sivut, jotka sitä käyttivät (#904).
