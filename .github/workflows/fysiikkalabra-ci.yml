@@ -364,6 +364,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install markdown
+      - uses: actions/download-artifact@v4   # the site the plan job built (site/ is git-ignored, so the checkout has none): a full run's layout list is compared with it
+        if: needs.plan.result == 'success'
+        with: { name: "${{ github.event_name == 'pull_request' && 'site-preview' || 'site' }}", path: fysiikkalabra/site }
       - uses: actions/download-artifact@v4
         with: { pattern: "report-*", path: "${{ runner.temp }}/reports" }
       - name: every planned page was tested exactly once and passed (scripts/ci_parallel.py gate)
