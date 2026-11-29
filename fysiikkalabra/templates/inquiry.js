@@ -397,7 +397,7 @@
         if (m.html) out.innerHTML = m.html; else out.textContent = m.feedback; out.dataset.state = 'no'; if (m.feedback.includes('$')) typeset(out); }
     });
   });
-  // hints (teacher 2026-11-04): every hint is in view and opens freely, no lock between them
+  // hints: no lock between them; lesson.js puts them behind one button that opens the next one (work queue 40.1, teacher 2026-11-29; before it every hint was a row in view, teacher 2026-11-04)
 
   // 5. explanations
   const expMin = (eid) => Number(document.querySelector(`#${CSS.escape(eid)} .experiment`)?.dataset.min || 2);
