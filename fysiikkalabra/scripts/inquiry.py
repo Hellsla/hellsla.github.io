@@ -397,7 +397,7 @@ def choice_html(a, md, lid, aid):
     justify = (f'<label class="justify">{T("inquiry.justify")}<textarea rows="2"></textarea></label>' if a.get("justify") else "")
     sol = f'<div class="solution-text">{md(a["solution"])}</div>' if a.get("solution") else ""
     pending = f'<p class="pending" tabindex="-1" data-theory="{esc(reveal.get('pending') or T('inquiry.pending_theory'))}" hidden>{esc(reveal.get("pending")) if reveal.get("pending") else T("inquiry.pending")}</p>' if reveal else ""
-    return (f'<fieldset class="choice {esc(a.get("layout", "list"))}"{attrs}><legend>{legend_html(inline(md, a["prompt"]))}</legend>{fig_of(a)}{sol}'
+    return (f'<fieldset class="choice {esc(a.get("layout", "list"))}"{attrs}><legend>{choice_legend(md, a["prompt"])}</legend>{fig_of(a)}{sol}'
             f'<ul class="choices">{opts}</ul>{justify}<div class="choice-actions"><button type="button" class="commit">{T("inquiry.commit")}</button></div>'
             f'{pending}<output aria-live="polite"></output></fieldset>')
 
@@ -652,6 +652,17 @@ def legend_html(html):
     """A choice's prompt in its legend (the group's accessible name), split like task_text into two blocks."""
     sp = split_prompt(html)
     return f'<span class="scenario">{sp[0]}</span><span class="ask">{sp[1]}</span>' if sp else html
+
+
+def choice_legend(md, prompt):
+    """A choice's prompt for its legend. A long calculation in it (a student's wrong solution to find the error in) is
+    shown as the rows of a calculation like in a solution (mathlayout.display_chains, 2026-11-28: fy9-minikoe-m30-aihe-3
+    had it as one inline formula 203 px wider than a 360 px phone); the text around it stays paragraphs."""
+    shown = mathlayout.display_chains(prompt, quoted=True)
+    if shown == prompt.strip() or "eq-chain" not in md(shown): return legend_html(inline(md, prompt))
+    shown = re.sub(r'\s*[”“"]\s*(?=\n\n<div class="eq-chain)', "", shown)         # the quotation marks that enclosed the calculation would dangle on lines of their own
+    shown = re.sub(r'(</div>\s*)[”“"]\s+', r"\1", shown)
+    return md(shown)
 
 
 def task_text(html, cls="task", pid=None):

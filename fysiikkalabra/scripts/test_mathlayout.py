@@ -60,5 +60,8 @@ results = [
     check(ml.list_chains("Leipäteksti $\\Delta k = (4{,}21 - 3{,}89)\\,\\text{s}^2/\\text{m} : 2 = 0{,}16\\,\\text{s}^2/\\text{m}$."),
           "Leipäteksti $\\Delta k = (4{,}21 - 3{,}89)\\,\\text{s}^2/\\text{m} : 2 = 0{,}16\\,\\text{s}^2/\\text{m}$.",
           "work queue 4: a chain outside a list is left as written"),
+    check("eq-chain" in ml.display_chains(r"Laski: ”$(20\,\text{km/h} + 60\,\text{km/h}) : 2 = 40\,\text{km/h}$.” Mikä on väärin?", quoted=True)
+          and "eq-chain" not in ml.display_chains(r"Laski: ”$(20\,\text{km/h} + 60\,\text{km/h}) : 2 = 40\,\text{km/h}$.” Mikä on väärin?"), True,
+          "a quoted calculation in a choice prompt is rows only with quoted=True (2026-11-28, fy9-minikoe-m30-aihe-3)"),
 ]
 sys.exit(0 if all(results) else 1)
