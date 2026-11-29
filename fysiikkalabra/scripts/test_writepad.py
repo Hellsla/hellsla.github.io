@@ -107,7 +107,7 @@ with sync_playwright() as pw:
         n_ex = pg.locator("#exercises li[id]:has(> .task)").count()
         btns = pg.locator("#exercises .pad-open")
         expect(f"{page}: one '{T('js.pad_write')}' per exercise ({n_ex})", n_ex > 0 and btns.count() == n_ex, f"{btns.count()} buttons")
-        expect(f"{page}: the button's text is this language's", btns.first.inner_text().strip() == T("js.pad_write"), btns.first.inner_text())
+        expect(f"{page}: the button is a pencil named in this language (work queue 40.1)", btns.first.get_attribute("aria-label") == T("js.pad_write") and btns.first.inner_text().strip() == "" and btns.first.locator("svg").count() == 1, str(btns.first.get_attribute("aria-label")))
         order = pg.evaluate("""() => [...document.querySelectorAll('#exercises li[id]')].every(li => {
             const b = li.querySelector(':scope > .pad-open, :scope > .ex-row > .pad-open, :scope > fieldset .pad-open'), a = li.querySelector(':scope > details.answer'), s = li.querySelector(':scope > details.solution'), f = li.querySelector(':scope > .ex-row > form.check');
             const ft = li.querySelector(':scope > .ex-foot');
@@ -231,7 +231,7 @@ with sync_playwright() as pw:
         n = pg.locator("section.practice-task[id]").count()
         ok = pg.evaluate("""() => [...document.querySelectorAll('section.practice-task[id]')].every(s => {
             const card = s.querySelector(':scope > .task-card'), b = card && card.querySelector(':scope > .ex-row > .pad-open'), r = card && card.querySelector(':scope > details.reveal');
-            return b && b.textContent && r && (b.compareDocumentPosition(r) & 4); })""")
+            return b && b.getAttribute('aria-label') && r && (b.compareDocumentPosition(r) & 4); })""")
         expect(f"{page}: one '{T('js.pad_write')}' per task ({n}), in its card before the model answer", n > 0 and ok and pg.locator(".pad-open").count() == n)
         card = pg.locator("section.practice-task[id] > .task-card").first
         rv = card.locator(":scope > details.reveal")

@@ -357,6 +357,31 @@
     li.prepend(head); li.classList.add('ex-js');
   });
 
+  // Work queue 40.1 (teacher 2026-11-29): a task's hints sit behind one light-bulb button with a dot per hint, and each
+  // press opens the next hint in order (this replaces "every hint in view", teacher 2026-11-04). The boxes stay
+  // details.hint: valmentaja.js counts their toggle, koetila.js drops them, and without this script they are the rows
+  // they were. An open hint keeps its summary, which names it and closes it; the button is named by the hint it opens.
+  const ICON = (d) => `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  const BULB = ICON('M9.5 19h5M10.5 21.5h3M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z');
+  const PENCIL = ICON('M4 20l1.2-4.4L16.5 4.3l3.2 3.2L8.4 18.8 4 20zM14.2 6.6l3.2 3.2');
+  document.querySelectorAll('.hints').forEach((box) => {
+    const hs = [...box.querySelectorAll(':scope > details.hint')];
+    if (!hs.length) return;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'hint-next';
+    b.innerHTML = BULB + '<span class="hint-dots" aria-hidden="true">' + hs.map(() => '<i></i>').join('') + '</span>';
+    const dots = [...b.querySelectorAll('i')];
+    const sync = () => {
+      const next = hs.find((h) => !h.open);
+      hs.forEach((h, i) => dots[i].classList.toggle('on', h.open));
+      b.disabled = !next;
+      const name = (next || hs[hs.length - 1]).querySelector(':scope > summary').textContent.trim();
+      b.setAttribute('aria-label', name); b.title = name;
+    };
+    b.addEventListener('click', () => { const next = hs.find((h) => !h.open); if (next) next.open = true; });
+    hs.forEach((h) => h.addEventListener('toggle', sync));
+    box.classList.add('hints-step'); box.prepend(b); sync();
+  });
+
   // 6. Solution editor (teacher 2026-11-01). Every exercise the build writes (build.py exercise_html: an <li id> with a
   // p.task, in #exercises) and every Sovella itsenäisesti task (practice.py: section.practice-task > .task-card) gets
   // the button, so every page, now and later, has it without a change to a lesson or task. The answer box, the
@@ -547,7 +572,8 @@
     if (!li) return;
     const id = task.id + '-pad';
     const open = document.createElement('button');
-    open.type = 'button'; open.className = 'pad-open'; open.textContent = msg('pad_write');
+    open.type = 'button'; open.className = 'pad-open'; open.innerHTML = PENCIL;   // the pencil alone; its name is the text it had (work queue 40.1)
+    open.setAttribute('aria-label', msg('pad_write')); open.title = msg('pad_write');
     open.setAttribute('aria-expanded', 'false'); open.setAttribute('aria-controls', id);
     const box = document.createElement('div'); box.className = 'pad'; box.id = id; box.hidden = true;
     const before = beforeOf(li);
@@ -573,7 +599,7 @@
     const status = document.createElement('p'); status.className = 'pad-status'; status.setAttribute('aria-live', 'polite');
     open.addEventListener('click', () => {
       const show = box.hidden;
-      box.hidden = !show; open.setAttribute('aria-expanded', String(show)); open.textContent = msg(show ? 'pad_hide' : 'pad_write');
+      box.hidden = !show; open.setAttribute('aria-expanded', String(show)); open.setAttribute('aria-label', msg(show ? 'pad_hide' : 'pad_write')); open.title = msg(show ? 'pad_hide' : 'pad_write');
       const head = document.getElementById(id + '-tools'); if (head) head.hidden = !show;
       if (!show || made) { if (show) box.querySelector('.rich-text-editor')?.focus(); return; }
       made = true;
@@ -761,7 +787,11 @@
   // a locked box's summary does not open it (a click, Enter or Space all arrive as a click); a script may still open it
   document.addEventListener('click', (e) => {
     const sum = e.target.closest && e.target.closest('summary');
-    if (sum && sum.parentElement.dataset.locked && sum.parentElement.firstElementChild === sum) e.preventDefault();
+    const locked = sum && sum.parentElement.dataset.locked && sum.parentElement.firstElementChild === sum;
+    if (locked) e.preventDefault();
+    // a tap on a locked row or on the lock says why it is locked, for a few seconds (a phone has no hover; work queue 40.1)
+    const note = locked ? sum.querySelector('.lock-note') : e.target.closest && e.target.closest('.lock-note');
+    if (note) { note.classList.add('lock-say'); clearTimeout(note.flSay); note.flSay = setTimeout(() => note.classList.remove('lock-say'), 5000); }
   }, true);
   // Only the lock symbol shows; the reason stays as hover text (title) and as hidden text for screen readers (teacher 2026-11-04).
   const lockNote = window.flLockNote = (text, n) => {
