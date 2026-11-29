@@ -1051,7 +1051,15 @@ ol.parts>li>.hints details{margin:0;min-width:0;max-width:100%}ol.parts>li>.hint
 .part-id{font-weight:700}.pts{font:600 var(--fs-small) var(--sans);color:var(--ink-2);white-space:nowrap}
 details.reveal{margin:1rem 0 0;border-top:1px solid var(--line)}
 details.reveal>summary{min-height:52px;flex-wrap:wrap;gap:.1rem .6rem;font:700 var(--fs-ui) var(--sans);color:var(--accent-deep)}
-.reveal-hint{font:400 var(--fs-small) var(--sans);color:var(--ink-2)}
+/* work queue 40.1: one light-bulb button opens a task's hints in order; a closed hint has no row of its own */
+.hint-next{display:inline-flex;align-items:center;gap:.45rem;min-height:40px;min-width:40px;padding:0 .8rem;border:1px solid var(--accent-deep);border-radius:999px;background:var(--surface);color:var(--accent-deep);cursor:pointer;flex:none;align-self:center}
+.hint-next:hover{background:var(--accent-soft)}.hint-next:disabled{opacity:.6;cursor:default;background:var(--surface)}
+.hint-dots{display:inline-flex;gap:4px}.hint-dots i{width:7px;height:7px;border:1.5px solid currentColor;border-radius:50%}.hint-dots i.on{background:currentColor}
+article .hint-next svg,article .pad-open svg{width:22px;height:22px;max-width:none;padding:0;border:0;border-radius:0;background:none;flex:none}   /* an icon, not a figure (article svg) */
+.hints-step>details.hint:not([open]){display:none}
+@media print{.hint-next{display:none}.hints-step>details.hint:not([open]){display:block}}
+.pad-open{display:inline-flex;align-items:center;justify-content:center;width:40px;padding:0}
+.lock-note.lock-say>.visually-hidden{position:static!important;width:auto;height:auto;margin:0 0 0 .35rem;overflow:visible;clip:auto;white-space:normal}
 .reveal-body>h3{margin:1.4rem 0 .6rem}.reveal-body>h3:first-child{margin-top:.6rem}
 h4.sol-part{margin:1rem 0 .4rem;font:700 var(--fs-body) var(--sans)}
 .reveal-body .steps{padding:.9rem 1.1rem;background:var(--bg);border:1px solid var(--line-2);border-radius:var(--inner-radius);font-size:var(--fs-inner);line-height:1.6}

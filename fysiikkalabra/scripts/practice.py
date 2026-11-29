@@ -473,9 +473,9 @@ def _card(task, sols, md, solution_html):
         extra = "".join(f'<h3>{T("practice.mistakes" if h == "Yleisiä virheitä" else "practice.also")}</h3>{md(b)}' for h, b in s["extra"].items())
         score = (f'<p class="mc-score" data-id="{tid}" data-max="{total(task)}" aria-live="polite"></p>' if is_choice(task)
                  else f'<h3>{T("practice.rubric")}</h3>{rubric_html(task, md)}')
-        reveal = (f'<details class="reveal"><summary>{T("practice.reveal")} <span class="reveal-hint">{T("practice.reveal_hint")}</span></summary>'
+        reveal = (f'<details class="reveal"><summary>{T("practice.reveal")}</summary>'
                   f'<div class="reveal-body">{score if is_choice(task) else ""}<h3>{T("practice.solution")}</h3>{sol}{extra}{"" if is_choice(task) else score}</div></details>')
-    pts = T.count("practice.task_points", total(task)) if not own else T("practice.kind_own")
+    pts = T("practice.points", n=total(task)) if not own else T("practice.kind_own")
     return badge, f'<div class="situation">{md(task["text"])}{fig(task)}</div>', parts, reveal, pts
 
 
