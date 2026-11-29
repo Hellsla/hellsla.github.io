@@ -82,6 +82,12 @@ def page_of(course, lid):
     return f"{course}-{lid}" if lid in ("sovella", "koe") else lid
 
 
+def base_users(base_dir, rel):
+    """Page ids of the base render (any language) whose HTML refers to the picture `rel` (pics/<course>/<file>): the pages a removed picture
+    used to be on. Nothing at head names them, so courses.deps() cannot (2026-11-29, #904)."""
+    return sorted({f.stem for f in pathlib.Path(base_dir).rglob("*.html") if f.stem != "index" and rel in f.read_text(errors="replace")})
+
+
 def set_deps():
     """{picture: [page ids]} of the course Sovella and exam pages (FY4-sovella, FY4-koe): courses.deps() walks the lessons only, so a
     picture of a task set had no user and the change was a full run (work queue 24). The pictures are the same files in every
@@ -128,6 +134,8 @@ def scope(base, built):
         m = re.fullmatch(r"assets/((?:sims/[^/]+|shared/sims)/[^/]+)/.+", n) or re.fullmatch(r"assets/((?:pics/[^/]+|shared/pics)/[^/]+)", n)
         if m:
             users = deps.get(m.group(1), [])
+            if not users and n.startswith("assets/pics/") and not (ROOT / n).exists():
+                users = base_users(built[0], n[len("assets/"):])   # a removed picture: the pages that showed it in the base render, like a changed ASETTELU row
             if not users: return "full", f"{n}: no lesson uses it (an investigation, a guide or a new asset)"
             for u in users: add(u, n)
             continue

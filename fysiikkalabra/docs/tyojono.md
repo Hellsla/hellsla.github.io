@@ -266,3 +266,8 @@ Mittaus 390 px:llä: fy9-liike 177 näkyvää painiketta ja riviä, joista 108 v
 
 ## 41. Pedagoginen viitekehys: tutkiva oppiminen ja toimijuus (opettaja 2026-11-29 koordinaattorin chatissa)
 **TEHTY (PR #922, 2026-11-29; opettaja: "Hyväksyn 922"). Varattu: claude/41-pedagoginen-viitekehys.** Toimeksianto sanatarkasti: `docs/audits/2026-11-29-pedagoginen-viitekehys-toimeksianto.md`. Yhdistetään `docs/pedagogiikka.md`:hen (kohta 38), ei rinnakkaista dokumenttia. Muuttuvat vain `docs/pedagogiikka.md`, `docs/audits/`, `fysiikkalabra/CLAUDE.md` (yksi rivi ja viittaus), `.claude/agents/developer.md` ja `pedagogy-reviewer.md` (lyhyt viittaus); ei skriptejä, review_packet.py:tä, pohjia, oppimateriaaleja eikä lang-tiedostoja; ei uusia pakollisia tehtäviä. Jaettu (`.claude/`, CLAUDE.md); yhdistetään #920:n jälkeen; opettaja hyväksyy PR:n koordinaattorin kautta.
+
+## 42. CI: koko sivuston ajon qa-portti ja poistettu kuva (koordinaattori 2026-11-29)
+Varattu: ci-qa-gate-universe
+1. qa-portti (`ci_parallel.py gate`, full-ajo) luki layout-universumin `site/`-kansiosta, jota qa-jobin checkoutissa ei ole (git-ignored 0g PR 3:n jälkeen): "lists 310 pages, the checkout has 0". Korjaus: qa lataa plan-jobin rakentaman sivuston (`site-preview` / `site`).
+2. `ci_scope.py`: poistettu `assets/pics/...`-kuva, jota head ei käytä, antoi "full"; nyt testataan base-renderin sivut, jotka sitä käyttivät (#904).

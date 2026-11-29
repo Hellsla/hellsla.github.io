@@ -64,5 +64,10 @@ with tempfile.TemporaryDirectory() as tmp:
     finally: cs.git = real
     check("scope: a site/ path in the git diff is ignored", kind == "pages" and what == {}, f"{kind} {what}")
 
+    # a removed picture no page of head uses: the pages of the base render that showed it, not a full run (2026-11-29, #904)
+    make(a, {"fy3-4.html": '<img src="pics/fy3/gone.svg">', "en/fy3-4.html": '<img src="../pics/fy3/gone.svg">', "fy1-1.html": "<p>y</p>"})
+    check("base_users: the pages that showed it", cs.base_users(a, "pics/fy3/gone.svg") == ["fy3-4"], str(cs.base_users(a, "pics/fy3/gone.svg")))
+    check("base_users: none", cs.base_users(a, "pics/fy3/never.svg") == [])
+
 print(f"test_ci_scope_built: {passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)
