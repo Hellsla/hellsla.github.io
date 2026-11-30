@@ -71,6 +71,7 @@
   document.addEventListener('fl:attempt', (e) => {
     if (!unit) return;
     const det = e.detail || {}; if (!det.id) return;
+    if (e.target && e.target.closest && e.target.closest('.long-check')) return;   // a long task's number field (work queue 26a, teacher 2026-11-30): feedback only, no evidence row
     setTimeout(() => {   // a moment later: inquiry.js has then said which common mistake the number was (detail.mistake)
       const k = taskKey(det.id), d = read();
       if (det.kind === 'done') {   // a written solution, done: no result, only that it was made (once)
