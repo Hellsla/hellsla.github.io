@@ -742,7 +742,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "oranssi_kaasun_tekema": "Orange: work by the gas. Blue: work on the gas. Same colour, same energy.",
       "lampo": "Heat $Q = {{p}}\\,\\text{J}$",
       "paine_jaahdytyksen_jalkeen": "Pressure after cooling $p_2 = {{p}}\\,\\text{kPa}$",
       "palauta_manta": "Return the piston",
@@ -835,18 +834,17 @@
     "fy3-5": {
       "tyonna_mantaa": "Push the piston",
       "veda_ulos": "Pull out",
-      "alkuun": "To the start",
+      "alkuun": "Reset",
       "mannan_nopeus": "Piston speed",
       "hidas": "slow",
       "nopea": "fast",
       "seinat": "Walls",
       "eristetty": "insulated",
       "johtava": "conducting",
-      "animaatio": "Animation",
+      "animaatio": "Speed",
       "hidas_0_5": "slow (0.5×)",
       "normaali_1": "normal (1×)",
       "nopea_3": "fast (3×)",
-      "vari_kertoo_hiukkasen": "The colour shows the speed of the particle; green ring: the particle bounces off the piston faster.",
       "mannan_tyo_kaasuun": "Work done on the gas by the piston <strong>$W = {{w}}\\,\\text{J}$</strong>, heat through the walls <strong>$Q = {{q}}\\,\\text{J}$</strong>",
       "sisaenergian_muutos": "<br>Change in internal energy <strong>$\\Delta U = {{du}}\\,\\text{J}$</strong>",
       "kaasu_paine": "<br>Gas: <strong>$T = {{t}}\\,\\text{K}$</strong> ($\\Delta T = {{t2}}\\,\\text{K}$), $V = {{s}}\\,\\%$, pressure $p = {{s2}} \\cdot p_0$",
@@ -854,7 +852,8 @@
       "eristetty_seina": "$\\text{insulated wall}$",
       "hidas_2": "$\\text{slow}$",
       "nopea_2": "$\\text{fast}$",
-      "energia": "$\\text{energy}\\ (\\text{J})$"
+      "energia": "$\\text{energy}\\ (\\text{J})$",
+      "values": {"hidas": "slow", "nopea": "fast", "eristetty": "insulated", "johtava": "conducting"}
     },
     "fy3-6": {
       "vesi": "water",
@@ -945,7 +944,6 @@
       }
     },
     "fy3-9": {
-      "valahdys_on_hiukkasen": "A flash is a particle hitting the wall; the colour of the gas shows the temperature.",
       "tallenna_mittaus": "Save measurement",
       "tyhjenna": "Clear",
       "tilanmuutos": "Change of state",
@@ -1456,7 +1454,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "The blue arrows are velocity vectors, the black arrow is the change of velocity.",
       "muutos": "$\\text{Change of velocity}$",
       "lukemat": "$f = {{f}}\\,\\tfrac{1}{\\text{s}}$, <strong>$v = {{v}}\\,\\text{m/s}$</strong><br>$t = {{t}}\\,\\text{s}$, $s = {{s}}\\,\\text{m}$, $\\text{full turns } N = {{N}}$<br>$|\\Delta\\overline{v}| = {{dv}}\\,\\text{m/s}$ in $\\Delta t = \\tfrac{T}{12}$",
       "ehja": "The string is intact.",
@@ -1514,7 +1511,6 @@
       "paikka": "Box: $x_\\text{b} = {{x}}\\,\\text{m}$",
       "massa": "Mass of the box",
       "ei_laatikkoa": "no box",
-      "selite": "Red arrows: forces on the plank. Dashed line: common centre of mass.",
       "tilannekuva": "$\\text{Situation}$",
       "voimakuvio": "$\\text{Free-body diagram: plank}$",
       "ei_tasapainoa": "$\\text{The plank topples: no equilibrium}$",
@@ -1537,7 +1533,7 @@
     },
     "fy5-7": {
       "kaynnista": "Start",
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "aineisto": "Data set",
       "aineisto1": "data set 1",
       "aineisto2": "data set 2",
@@ -1548,7 +1544,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "The black points are simulated measurement data, the blue curve is your own model.",
       "lukemat": "Model: $A = {{A}}\\,\\text{cm}$, $T = {{T}}\\,\\text{s}$, $f = {{f}}\\,\\text{Hz}$, full oscillations $N = {{N}}$<br><strong>Fit error $d = {{d}}\\,\\text{cm}$</strong><br>$t = {{t}}\\,\\text{s}$: simulated measurement $x = {{x}}\\,\\text{cm}$, model $x = {{xm}}\\,\\text{cm}$",
       "lbl_malli": "$\\text{model}$"
     },
@@ -1623,7 +1618,6 @@
       "aallonpituus": "Wavelength $\\lambda = {{l}}\\,\\text{cm}$",
       "paikka": "Point P at $x = {{x}}\\,\\text{cm}$",
       "solmuviivat": "Show nodal lines",
-      "selite": "Light shows a crest, dark a trough. Point P moves along the dashed line.",
       "lukemat": "$s_1 = {{s1}}\\,\\text{cm}$, $s_2 = {{s2}}\\,\\text{cm}$, path difference $\\Delta s = {{ds}}\\,\\text{cm}$, $\\tfrac{\\Delta s}{\\lambda} = {{r}}$<br><strong>Amplitude at point P: $A_\\text{P} = {{ap}}\\,\\text{mm}$</strong><br>Frequency of the sources $f = {{f}}\\,\\text{Hz}$, amplitude of each wave $1.0\\,\\text{mm}$",
       "lbl_s1": "$S_1$",
       "lbl_s2": "$S_2$",
@@ -1640,7 +1634,7 @@
     },
     "fy5-11": {
       "kaynnista": "Start",
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "tilanne": "Situation",
       "tila_kiintea": "rope, fixed end",
       "tila_vapaa": "rope, free end",
@@ -1681,14 +1675,13 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Blue: displacement now, dashed: extreme positions, N node, A antinode, dots: frequencies you tried.",
       "lukemat": "Wavelength $\\lambda = {{lam}}\\,\\text{m}$<br><strong>Greatest displacement $A = {{A}}\\,\\text{mm}$</strong><br>Nodes $ {{S}} $, antinodes $ {{K}} $",
       "lbl_solmu": "$\\text{N}$",
       "lbl_kupu": "$\\text{A}$"
     },
     "fy5-10": {
       "kaynnista": "Start",
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "alusta": "Reset",
       "aalto": "Wave",
       "poik": "transverse",
@@ -1704,7 +1697,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Top: the wave at one moment. Bottom: the displacement of point $P$ over time.",
       "lukemat": "$f = {{f}}\\,\\text{Hz}$, $T = {{T}}\\,\\text{s}$, $v = {{v}}\\,\\text{m/s}$, $\\lambda = {{l}}\\,\\text{m}$<br>$t = {{t}}\\,\\text{s}$, the wave has travelled $x = {{xf}}\\,\\text{m}$<br>Greatest displacement of the point $P$: transverse ${{dy}}\\,\\text{cm}$, longitudinal ${{dx}}\\,\\text{cm}$",
       "lukemat_pulssi": "$f = {{f}}\\,\\text{Hz}$, $v = {{v}}\\,\\text{m/s}$, pulse length ${{lp}}\\,\\text{m}$<br>$t = {{t}}\\,\\text{s}$, the pulse has travelled $x = {{xf}}\\,\\text{m}$<br>Greatest displacement of the point $P$: transverse ${{dy}}\\,\\text{cm}$, longitudinal ${{dx}}\\,\\text{cm}$",
       "lbl_p": "$\\text{point } P$"
@@ -1743,7 +1735,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Brightness of arcs shows the level. Graph: level against distance; ring: position of the meter.",
       "lukemat": "Total power $P_\\text{tot} = {{Pt}}\\,\\text{mW}$<br>Area of the sphere $A = 4\\pi r^2 = {{A}}\\,\\text{m}^2$<br>Intensity $I = {{I}}\\,\\text{W/m}^2$<br><strong>Sound intensity level $L = {{L}}\\,\\text{dB}$</strong>"
     },
     "fy6-3": {

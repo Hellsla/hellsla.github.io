@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 300aaf094fbc7783
+CONTENT-HASH: d11e7f6ed13cfbb1
 
 ## Blocking
 
 ## Polish
-- [Minor] third block — "Toisen punnuksen käyrä" has no first weight in the figure; "Erään punnuksen käyrä" is clearer for S2 readers (optional).
-
-## Vanhan sisällön löydökset
-- (none; old content not judged beyond what the blocks need)
+- [Minor] fy5-7-sim-390 — the data legend is gone from the visible text (the removed note). The lead sentence below the sim says "simuloituun mittaukseen", so the black points are still explained; no fix needed.
+- [Minor] sim "Tauko" button — the running state was not captured, so the label was judged from the source only. "Tauko" is shorter than "Pysäytä" and matches the speed/pause wording; the Finnish is fine.
 
 ## Checked
-- fy5-7-theory-1280-1.png and -2.png (fi-easy): all three "Pysähdy ja mieti" blocks render as closed cards with a clear label and a "Vastaus" button; maths (2,5 cm, 20, 8,0 s, 0,35 s) set as KaTeX; no overlap with the photo or figures. Layout 360/390/768/1280 ok in the packet. The captures show the answers closed, so the opened answers were judged from the source text and the packet's layout check only.
-- Physics of the blocks: x = -2,5 cm; T = 8,0 s : 20 = 0,40 s; 0,35 s is half a period, so T = 0,70 s. All correct, each answerable from the paragraph just read, none gives away the worked example (5 oscillations in 3,0 s) or later tasks. Placement good.
+- fy5-7-top-390 and fy5-7-intro-1280: the new hero (swing and child, timekeeper with a stopwatch) is clean and flat in the house style. It has no text and the subject is in the middle third. It reads well at 390 px, with no clipping and no clutter.
+- fy5-7-sim-390 and fy5-7-sim-1280: the layout survived the removal of the note. The readout, sliders and button are readable, the maths is KaTeX, nothing is clipped, and the closed boxes and the lead sentence are in place.
+- The captures show the idle state, so "Käynnistä" was seen and "Tauko" was not.
+- The lesson.md diff is only the teacher-approved figures. The rest of the text and the figures are unchanged since the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
