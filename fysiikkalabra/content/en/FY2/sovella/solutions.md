@@ -199,11 +199,18 @@ Another equally good conclusion would be, for example, this: the sources are not
 **Model answer:** *Example.* Use the example figures $e_1 = 11\,\tfrac{\text{g}}{\text{kWh}}$ and $e_2 = 0\,\tfrac{\text{g}}{\text{kWh}}$ and the energy $E = 3000\,\text{kWh}$. Conversion: $1\,\text{kg} = 1000\,\text{g}$.
 $$
 \begin{aligned}
-m_1 &= e_1 E = 11\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} = 33\,000\,\text{g} = 33\,\text{kg} \\
-m_2 &= e_2 E = 0\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} = 0\,\text{kg}
+m_1 &= e_1 E = 11\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 33\,000\,\text{g} = 33\,\text{kg} \\
+m_2 &= e_2 E = 0\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 0\,\text{kg}
 \end{aligned}
 $$
-The difference between the sources in the result is $33\,\text{kg}$ per year. With coal the same electricity would cause $m = 820\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} = 2\,460\,000\,\text{g} = 2460\,\text{kg}$, so the difference is only $\dfrac{33\,\text{kg}}{2460\,\text{kg}} \approx 1.3\,\%$ of the coal emission. Source 1's own range $7\text{–}56\,\tfrac{\text{g}}{\text{kWh}}$ would give a result of $21\,\text{kg}\text{–}168\,\text{kg}$, so the uncertainty within the source is larger than the difference between the sources.
+The difference between the sources in the result is $33\,\text{kg}$ per year. With coal the same electricity would cause:
+
+$$
+\begin{aligned}
+m &= 820\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 2\,460\,000\,\text{g} = 2460\,\text{kg}
+\end{aligned}
+$$
+So the difference is only $\dfrac{33\,\text{kg}}{2460\,\text{kg}} \approx 1.3\,\%$ of the coal emission. Source 1's own range $7\text{–}56\,\tfrac{\text{g}}{\text{kWh}}$ would give a result of $21\,\text{kg}\text{–}168\,\text{kg}$, so the uncertainty within the source is larger than the difference between the sources.
 Conclusion: the difference between the sources does not change the fact that wind power's emission is many times smaller than coal's, so it does not affect the comparison between production methods. It affects only whether wind power can be called emission-free: during operation it can, over its lifecycle it cannot.
 
 ### Hyväksytään myös

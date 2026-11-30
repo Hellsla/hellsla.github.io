@@ -197,11 +197,18 @@ Toinen yhtä hyvä johtopäätös olisi esimerkiksi tämä: lähteet eivät ole 
 **Mallivastaus:** *Esimerkki.* Käytetään esimerkin lukuja $e_1 = 11\,\tfrac{\text{g}}{\text{kWh}}$ ja $e_2 = 0\,\tfrac{\text{g}}{\text{kWh}}$ ja energiaa $E = 3000\,\text{kWh}$. Muunnos: $1\,\text{kg} = 1000\,\text{g}$.
 $$
 \begin{aligned}
-m_1 &= e_1 E = 11\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} = 33\,000\,\text{g} = 33\,\text{kg} \\
-m_2 &= e_2 E = 0\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} = 0\,\text{kg}
+m_1 &= e_1 E = 11\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 33\,000\,\text{g} = 33\,\text{kg} \\
+m_2 &= e_2 E = 0\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 0\,\text{kg}
 \end{aligned}
 $$
-Lähteiden ero tuloksessa on $33\,\text{kg}$ vuodessa. Kivihiilellä sama sähkö aiheuttaisi $m = 820\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} = 2\,460\,000\,\text{g} = 2460\,\text{kg}$, joten ero on vain $\dfrac{33\,\text{kg}}{2460\,\text{kg}} \approx 1{,}3\,\%$ kivihiilen päästöstä. Lähteen 1 oma vaihteluväli $7\text{–}56\,\tfrac{\text{g}}{\text{kWh}}$ antaisi tulokseksi $21\,\text{kg}\text{–}168\,\text{kg}$, joten lähteen sisäinen epävarmuus on suurempi kuin lähteiden välinen ero.
+Lähteiden ero tuloksessa on $33\,\text{kg}$ vuodessa. Kivihiilellä sama sähkö aiheuttaisi:
+
+$$
+\begin{aligned}
+m &= 820\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 2\,460\,000\,\text{g} = 2460\,\text{kg}
+\end{aligned}
+$$
+Siksi ero on vain $\dfrac{33\,\text{kg}}{2460\,\text{kg}} \approx 1{,}3\,\%$ kivihiilen päästöstä. Lähteen 1 oma vaihteluväli $7\text{–}56\,\tfrac{\text{g}}{\text{kWh}}$ antaisi tulokseksi $21\,\text{kg}\text{–}168\,\text{kg}$, joten lähteen sisäinen epävarmuus on suurempi kuin lähteiden välinen ero.
 Johtopäätös: ero lähteiden välillä ei muuta sitä, että tuulivoimalla päästö on moninkertaisesti pienempi kuin kivihiilellä, joten lähteiden ero ei vaikuta vertailuun tuotantotapojen välillä. Se vaikuttaa vain siihen, voiko tuulivoimaa kutsua päästöttömäksi: käytönaikaisesti voi, elinkaarella ei.
 
 ### Hyväksytään myös

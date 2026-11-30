@@ -192,17 +192,24 @@ Kun vertailen tuotantotapoja, käytän elinkaaren päästöjä. Niissä kaikki t
 Toinen yhtä hyvä johtopäätös olisi esimerkiksi tämä. Lähteet eivät ole vertailukelpoisia. Syy on se, että lähde 2 ei kerro rajaustaan eikä vuottaan. Vastaukseen tarvitaan lähde, joka ilmoittaa elinkaaren päästön samalla rajauksella kuin lähde 1.
 
 ### e)
-**Kysytty:** vuotuinen päästö kummallakin luvulla, lähteiden eron vaikutus tulokseen ja johtopäätökseen
-**Periaate:** Päästökerroin kertoo päästön kilowattituntia kohti, joten päästö on kerroin kertaa energia: $m = e E$. Lähteiden eron merkitystä arvioidaan vertaamalla sitä tulokseen, vertailuarvoon ja lähteen omaan vaihteluväliin. Ero on tärkeä vain, jos se muuttaa johtopäätöstä.
-**Mallivastaus:** *Esimerkki.* Käytetään esimerkin lukuja $e_1 = 11\,\tfrac{\text{g}}{\text{kWh}}$ ja $e_2 = 0\,\tfrac{\text{g}}{\text{kWh}}$ ja energiaa $E = 3000\,\text{kWh}$. Muunnos: $1\,\text{kg} = 1000\,\text{g}$.
+**Kysytty:** päästö kummallakin luvulla, lähteiden eron vaikutus tulokseen ja johtopäätös
+**Periaate:** Päästökerroin kertoo päästön yhtä kilowattituntia kohti. Päästö on siis kerroin kertaa energia: $m = e E$. Arvioin eroa vertaamalla sitä tulokseen, vertailuarvoon ja lähteen omaan vaihteluväliin. Vertailuarvo on luku, johon oma tulos verrataan. Ero on tärkeä vain, jos se muuttaa johtopäätöstä.
+**Mallivastaus:** *Esimerkki.* Käytän lukuja $e_1 = 11\,\tfrac{\text{g}}{\text{kWh}}$ ja $e_2 = 0\,\tfrac{\text{g}}{\text{kWh}}$. Energia on $E = 3000\,\text{kWh}$. Muunnos: $1\,\text{kg} = 1000\,\text{g}$.
 $$
 \begin{aligned}
-m_1 &= e_1 E = 11\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} = 33\,000\,\text{g} = 33\,\text{kg} \\
-m_2 &= e_2 E = 0\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} = 0\,\text{kg}
+m_1 &= e_1 E = 11\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 33\,000\,\text{g} = 33\,\text{kg} \\
+m_2 &= e_2 E = 0\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 0\,\text{kg}
 \end{aligned}
 $$
-Lähteiden ero tuloksessa on $33\,\text{kg}$ vuodessa. Kivihiilellä sama sähkö aiheuttaisi $m = 820\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} = 2\,460\,000\,\text{g} = 2460\,\text{kg}$, joten ero on vain $\dfrac{33\,\text{kg}}{2460\,\text{kg}} \approx 1{,}3\,\%$ kivihiilen päästöstä. Lähteen 1 oma vaihteluväli $7\text{–}56\,\tfrac{\text{g}}{\text{kWh}}$ antaisi tulokseksi $21\,\text{kg}\text{–}168\,\text{kg}$, joten lähteen sisäinen epävarmuus on suurempi kuin lähteiden välinen ero.
-Johtopäätös: ero lähteiden välillä ei muuta sitä, että tuulivoimalla päästö on moninkertaisesti pienempi kuin kivihiilellä, joten lähteiden ero ei vaikuta vertailuun tuotantotapojen välillä. Se vaikuttaa vain siihen, voiko tuulivoimaa kutsua päästöttömäksi: käytönaikaisesti voi, elinkaarella ei.
+Lähteiden ero tuloksessa on $33\,\text{kg}$ vuodessa. Kivihiilellä sama sähkö aiheuttaisi:
+
+$$
+\begin{aligned}
+m &= 820\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 2\,460\,000\,\text{g} = 2460\,\text{kg}
+\end{aligned}
+$$
+Ero on siis vain $\dfrac{33\,\text{kg}}{2460\,\text{kg}} \approx 1{,}3\,\%$ kivihiilen päästöstä. Lähteen 1 oma vaihteluväli on $7\text{–}56\,\tfrac{\text{g}}{\text{kWh}}$. Sillä tulos olisi $21\,\text{kg}\text{–}168\,\text{kg}$. Lähteen oma epävarmuus on siis suurempi kuin lähteiden välinen ero.
+Johtopäätös: ero lähteiden välillä ei muuta tulosta. Tuulivoiman päästö on moninkertaisesti pienempi kuin kivihiilen. Se tarkoittaa, että päästö on monta kertaa pienempi. Moninkertaisesti tarkoittaa tässä monta kertaa pienempi. Lähteiden ero ei siis vaikuta tuotantotapojen vertailuun. Se vaikuttaa vain siihen, voiko tuulivoimaa sanoa päästöttömäksi. Käytön aikana voi, koko elinkaarella ei.
 
 ### Hyväksytään myös
 

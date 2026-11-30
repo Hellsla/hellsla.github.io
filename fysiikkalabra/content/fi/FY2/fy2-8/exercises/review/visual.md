@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3abf4d8724bef942
-SCOPE: delta numbers from c66dc1298fe0e516 base 3076572c597d
+CONTENT-HASH: 1ae08c26ebef27dc
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] 8-22 Kaava (fy2-8-open-exercises-L3-1280-3.png) — the ratio chain has $\dfrac{E/q_\text{b}}{E/q_\text{a}}$, a slash inside a fraction, which reads small — optional: $\dfrac{E : q_\text{b}}{E : q_\text{a}}$ or cancel the fraction in words.
+- [Minor] fy2-8-L2-10 solution (Annettu) — "5{,}26\,\text{g/kWh}$ ja" sits tight against the following word — add a normal space or text break after the maths.
 
 ## Checked
-- fy2-8-open-exercises-L3-1280-1.png (8-21 Kaava with display blocks), -3.png (8-22 ratio chain, Muunnokset, Sijoitus), -4.png (8-23 long Kaava split into display fractions). KaTeX intact, units upright, nothing clipped or overflowing, display blocks inside the card.
+- Delta: open-exercises-L2-1280-10, -11, -12 (L2-10 with Fingrid parts removed, L2-11 with shortened text, table and solution). Maths, units, table and open solution render intact, nothing clipped. (The exercise packet's own shots folder is absent; I used the lesson's current captures of the same page.)
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

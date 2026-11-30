@@ -1,18 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 83530c0cd8777982
+VERDICT: FAIL
+CONTENT-HASH: f652c0eff3467cb5
 
 ## Blocking
-(none)
+- [Major] solutions.md fy2-s2 e), Mallivastaus (page-390-25, -26) — 390 px:ssä kaavarivi "$m_1 = e_1 E = 11\,\tfrac{g}{kWh}\cdot 3000\,kWh = 33\,000\,g = 33\,kg$" leikkautuu oikeasta reunasta ("= 33 0"), samoin tekstin sisäinen ketju "$m = 820\,\tfrac{g}{kWh}\cdot 3000\,kWh = 2\,460\,000\,g = 2460\,kg$" ("= 2 460 ("). Ratkaisun tulos ei ole luettavissa puhelimella (uusi teksti). — Korjaus: jaa aligned-rivit kahtia ennen tulosta: `m_1 &= e_1 E \\ &= 11… \cdot 3000\,kWh \\ &= 33\,000\,g = 33\,kg`; kivihiilen ketju omaksi aligned-lohkokseen samaan tapaan (tai lyhennä esim. `m = 2460\,kg` ilman välivaihetta g:na).
 
 ## Polish
-- [Minor] solutions.md fy2-s1 e), kappale "Biomassan osuus energiasta on vain noin $11\,\%$." jää irralliseksi yhden virkkeen kappaleeksi vastaperusteen vastauksen jälkeen. Liitä edelliseen kappaleeseen ("…suurimmillaan. Biomassan osuus…").
-- [Minor] solutions.md fy2-s1 c), Kaava: $P_\text{k}$ (kaupungin keskiteho) esiintyy ensi kertaa kaavassa, eikä Kysytty-rivi nimeä sitä. Lisää Kysytty-riville "ja kaupungin keskiteho $P_\text{k}$".
-- [Minor] solutions.md fy2-s1 e), Kaava puuttuu (vain Mallivastaus); ei estä, koska kohta on sanallinen.
+- [Minor] fy2-s1 e)/d) "Biomassan osuus energiasta on vain noin $11\,\%$." jää yhden virkkeen kappaleeksi; liitä edelliseen.
+- [Minor] top-390: tehtävävalitsimen toinen välilehti "2 K…" katkeaa reunasta; tarkista, että vieritys on selvä.
 
 ## Checked
-- Täysi arvio, kierros 1; muutos: Kaava-vaiheet kirjoitettu perusperiaatteista. Hash alussa ja lopussa 83530c0cd8777982 (vastaa kaappausten leimaa).
-- Avattu: top-390, contact-3, stage-fy2-s1-390-5, -6, -7, -8, -12, page-1280-12. Kaava a), b), c) renderöityvät aligned-riveinä, yhtäsuuruusmerkit samassa sarakkeessa (a-kohta suurennettuna), mikään kaava ei leikkaudu 390 px:ssä, ei vaakavieritystä.
-- Ei kuvia (inventaario tyhjä); fy2-s2:n kaappaukset vain contact-3/4:n kautta, ei muutoksia.
+- top-390, contact-1, -3; page-390-7 (s1 a Vastaus/Järkevyys: kaavat eheät), page-390-25 ja -26 (s2 e, leikkautuminen). Ei kuvia (inventaario tyhjä). Hash alussa ja lopussa sama (vastaa kaappausten leimaa).
 
 ## Scores
-illustrations 4 (no figures) · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 (no figures) · typography 3 · Finnish 4 · accessibility 3

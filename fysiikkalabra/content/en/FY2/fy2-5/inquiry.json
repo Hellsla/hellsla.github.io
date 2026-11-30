@@ -88,7 +88,7 @@
         },
         {
           "text": "The chocolate's number is larger.",
-          "feedback": "Correct. The $2200\\,\\text{kJ}$ per 100 g of chocolate is $22\\,\\text{MJ/kg}$, which is larger than the heating value of wood, $15\\,\\text{MJ/kg}$. Both numbers are energy per unit of mass, but their meaning differs: the label gives the energy the body can use, the heat of combustion the energy released in burning. Fuels are compared by heat of combustion.",
+          "feedback": "Correct. The $2200\\,\\text{kJ}$ per hundred grams of chocolate is $22\\,\\text{MJ/kg}$, which is larger than the heating value of wood, $15\\,\\text{MJ/kg}$. Both numbers are energy per unit of mass, but their meaning differs: the label gives the energy the body can use, the heat of combustion the energy released in burning. Fuels are compared by heat of combustion.",
           "correct": true
         },
         {

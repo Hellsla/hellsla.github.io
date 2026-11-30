@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: de592b8af351e9f4
+CONTENT-HASH: e91e7cc2b3f36775
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md fy2-k5 b), Sijoitus: ketju $E = 2900\,\text{MW} \cdot 24\,\text{h} = \dots$ renderöityy niin, että $E$ on yksin omalla rivillään ja "="-rivit sen alla; lisäksi toinen ketju ($\dfrac{69{,}6 \cdot 10^{6}}{15\,000}\approx 4600$) alkaa paljaalla murtoluvulla ilman suuretta (talojen määrä $N$). Kirjoita "$N = \dfrac{\dots}{\dots}$".
-- [Minor] solutions.md fy2-k5 a), Kaava: pelkkä $E = Pt$ ja k2 b) $P = E/t \Rightarrow t = E/P$ ovat perusyhtälöitä, joten sopivia; k2 c) "hinta $= \dots$" sanakaava on silti ainoa Kaava ilman symbolia. Valinnainen.
+- [Minor] solutions.md fy2-k5 b), Sijoitus: ketju "$E = 2900\,\text{MW}\cdot 24\,\text{h}=\dots$" renderöityy niin, että $E$ on omalla rivillään ja "="-rivit sen alla (page-390-39); toinen ketju alkaa paljaalla murtoluvulla ilman suuretta. Kirjoita "$N = \dfrac{\dots}{\dots}$".
+- [Minor] fy2-k2 c) Kaava: sanakaava ilman symbolia; valinnainen.
+- [Minor] fy2-k7 e): "$860 \ldots 900\,\text{kWh}$" lukee kolmipisteenä; vaihteluvälille sopisi viiva "$860\text{–}900$".
 
 ## Checked
-- Täysi arvio, kierros 1; muutos: Kaava-vaiheet perusperiaatteista. Hash alussa ja lopussa de592b8af351e9f4 (kaappaukset ajantasaiset).
-- Avattu: contact-6, -7, -8; stage-osa-2-390-8 (k3 a Kaava: kolme riviä, "=" kohdakkain, ei leikkautumista), stage-osa-3-390-2, -3 (k5 a, b), -10 (k6 b Kaava, suurennettu: "=" samassa sarakkeessa), -11 (k6 c Kaava), fig-1-390 (pylväskuvaaja: akselit, yksiköt ja pylväät luettavia).
-- Ei vaakavieritystä, ei leikkautuneita kaavoja. Muut kaappaukset vain kontaktilehdiltä.
+- Täysi arvio, kierros 1. contact-1…4 (koko sivu 390 px), page-390-39, page-1280-20 (k7 d–e, leveä asettelu), fig-1-390 (pylväskuvaaja: akselit, yksiköt, pylväät luettavia; kuvaus vastaa kuvaa).
+- Ei leikkautuneita kaavoja eikä vaakavieritystä näytetyissä kaappauksissa; taulukot ja Mallivastaus-laatikot mahtuvat 390 px:ään. Hash alussa ja lopussa sama.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 5 · accessibility 4

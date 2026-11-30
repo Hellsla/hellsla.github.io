@@ -1,17 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 92e65712da6bbe51
+VERDICT: FAIL
+CONTENT-HASH: 7217bd231541b8dc
 
 ## Blocking
-(none)
+- [Major] solutions.md fy2-s2 e) — uusi osa on suomenkielinen teksti sellaisenaan (NOTES §12): muu fi-easy-ratkaisu on kirjoitettu lyhyin virkkein ja käskyin ("Kirjoita…"), mutta e) on pitkiä yhdyslauseita ja passiivia: "Lähteiden eron merkitystä arvioidaan vertaamalla sitä tulokseen, vertailuarvoon ja lähteen omaan vaihteluväliin", "Käytetään esimerkin lukuja", "Lähteen 1 oma vaihteluväli … antaisi tulokseksi …, joten lähteen sisäinen epävarmuus on suurempi kuin lähteiden välinen ero", "Johtopäätös: ero … ei muuta sitä, että …, joten … Se vaikuttaa vain siihen, voiko …". Rekisteri vaihtuu kesken tehtävän, ja S2-lukijalle sana "vertailuarvo" ja "moninkertaisesti" jäävät selittämättä. — Pilko lyhyiksi virkkeiksi, esim. "Vertaa lähteiden eroa kolmeen asiaan: tulokseen, kivihiilen vertailuarvoon ja lähteen omaan vaihteluväliin." "Käytä lukuja … " ja "Ero on 33 kg. Se on vain 1,3 % kivihiilen päästöstä. Siksi ero ei muuta vertailua." Selitä "vertailuarvo" (luku, johon tulosta verrataan).
+- [Major] sama kuin fi: kaavarivit "$m_1 = … = 33\,000\,g = 33\,kg$" ja "$m = 820… = 2460\,kg$" leikkautuvat 390 px:ssä (fi-kaappaukset page-390-25, -26; fi-easy-kaappauksia ei ole). — Jaa rivit ennen tulosta (aligned, "=" omille riveilleen).
 
 ## Polish
-- [Minor] solutions.md s1 e): yhden virkkeen kappale "Biomassan osuus energiasta on vain noin $11\,\%$." jää irralliseksi vastauksen jälkeen. Liitä edelliseen kappaleeseen.
-- [Minor] solutions.md s1 c), Kaava: $P_\text{k}$ (kaupungin keskiteho) nimetään vasta kaavassa; lisää se Kysytty-riville. S2-lukijalle uusi symboli ilman selitystä on turha kynnys.
+- [Minor] fy2-s2 e) Mallivastaus alkaa "Esimerkki." ilman "Rakenne."-osaa, toisin kuin a–d; ok, koska e) on laskukohta.
 
 ## Checked
-- Täysi arvio, kierros 1; muutos: Kaava-vaiheet perusperiaatteista. Hash alussa ja lopussa 92e65712da6bbe51.
-- Paketin kaappaukset puuttuivat eikä screenshot.py kaappaa käännettyä Sovellaa, joten kaappasin preview/fi-easy/FY2-sovella.html:n itse 390 px:ssä (kaikki laatikot auki): ei vaakavieritystä (scrollWidth 390). Avattu fi-easy-0-4 (Kaava, Sijoitus, Vastaus, Järkevyys a-kohta) ja fi-easy-0-7 (c-kohdan Kaava ja Sijoitus): rivit kohdistuvat, mitään ei leikkaudu, lauseet lyhyitä ja selkeitä.
-- Suomenkieliset kaappaukset (contact-3, stage-fy2-s1-390-5/6/8/12) vahvistavat saman rakenteen. 1280 px ei kaapattu. Ei kuvia.
+- fi-easy-lähde luettu kokonaan; fy2-s2 vertailtu a–d-kohtiin (selkeä rekisteri) ja fi-kaappauksiin (page-390-25, -26). fi-easy-kaappauksia ei voi ottaa (screenshot.py vain suomeksi). Ei kuvia. Hash alussa ja lopussa sama.
 
 ## Scores
-illustrations 4 (no figures) · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 (no figures) · typography 3 · Finnish 3 · accessibility 3
