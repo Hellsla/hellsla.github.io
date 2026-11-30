@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7852e2c382acc868
+CONTENT-HASH: 23b2d28a5d34c32b
 
 ## Blocking
 (none)
@@ -8,9 +8,9 @@ CONTENT-HASH: 7852e2c382acc868
 (none)
 
 ## Checked
-- Delta (sim.js: colour-legend note under the simulation removed; teacher-approved webp pictures and figure bodies). Opened sim-390 and sim-1280: the canvas labels (+Q, -Q, E, d, W, axes with units) carry the meaning on their own and the charges have +/- signs, so colour is not alone and the removed legend is not missed; no clipping, readout and controls intact.
-- Opened top-390 (hero picture, clear, restrained), fig-2-390 (rakenne), fig-4-390 (eriste, air vs dielectric), fig-row-1280 (figure beside text). Labels are LaTeX, units and decimal comma fine, layout survived.
-- Did not open the exercise captures (not touched by the diff).
+- Delta (stage 6 "Tulos": energy 6,75 J, three significant figures; power 6,8 kW, two). Opened example-390-1 and example-390-2: the stage reads cleanly, the units are upright LaTeX with decimal commas, and 6,75 J matches the substitution row and the check stage (stage 7) with no clipping.
+- The new sentence "Energiassa on kolme ja tehossa kaksi merkitsevää numeroa" is fluent and clear, and it explains the 6,75 J vs 6,8 kW difference.
+- Other captures not opened (not touched by the diff).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
