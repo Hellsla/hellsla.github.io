@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 2cb926b29d7653b6
+CONTENT-HASH: 7825dff749d80d18
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: cards: smaller friction on ice gives smaller deceleration and longer braking distance; stopping from 40 instead of 80 km/h gives a quarter of the braking distance at equal deceleration (6,86 m vs 27,4 m recomputed; the edited question now asks exactly this); unbelted passenger keeps moving by Newton's first law (text says 'lähes samalla nopeudella', C); split stage.
+batch delta review: the Järkevyys sentence now says the braked 22,8 m is "runsaan puolet" of the 41,2 m braking distance; recomputed: 22,78 m / 41,15 m = 0,55, so the change corrects the earlier "alle puolet" (v at the moose 14,85 m/s ≈ 53 km/h unchanged); hero and jarrutus pictures teacher-approved.
