@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: b407c9a6b098018a
+CONTENT-HASH: 54d02edecda1cf5c
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-batch delta review: Pysähdy ja mieti -ruudut (suljettu ja vastaus auki) 360 px ja 1280 px renderöitynä esikatselusta; teksti, KaTeX ja asettelu kunnossa, ei ylivuotoa.
+batch delta review: opened fig-1-390 (hero: car, moose, sign; flat style, subject in the middle, no text), fig-2-390 and fig-row-1280 (jarrutus: car with a, v in orange/blue, force diagram N, G, F_mu in red, LaTeX labels, nothing clipped, sits beside its paragraph); the solution text change is wording only.
