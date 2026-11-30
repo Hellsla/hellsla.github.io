@@ -1,6 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: 4ee92e3c158fc60b
+CONTENT-HASH: aea8b9bdd3ef3c80
 
-Blocking: none. Round 2: all hints recomputed against solutions.md (s1 c, s2 b-d with l vs L and slope k, s4 b conversion) agree; none states a final answer; fi-easy and en match fi.
+Delta (2026-11-30): only one link, `[Abitti 2 -ohje](tvt-abitti2.html)`, added at the end of the last paragraph of "Sähköinen koe" after the advice to practise with the exam programs. It is a pointer only: it states nothing about the guide and adds or changes no physics, mathematics, number or exam-structure claim; the rest of the unit is unchanged.
+
+Blocking: none.
 
 Polish: none.

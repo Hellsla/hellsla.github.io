@@ -268,6 +268,7 @@ def teacher_page_body(name):
     return (f'<h1>{esc(T("teacher.title"))}</h1>'
             f'<p class="lead">{esc(T("teacher.lead"))}</p>'
             + teacher_video()
+            + teacher_pedagogy()
             + (f'<section class="teacher-tool"><h2>{esc(T("teacher.screen_h"))}</h2>'
                f'<p><a class="pad-btn" href="tyokalut/luokkanaytto.html">{esc(T("teacher.screen_open"))}</a></p></section>' if screen else '')
             + f'<section class="teacher-tool"><h2>{esc(T("teacher.grading_h"))}</h2>'
@@ -277,6 +278,14 @@ def teacher_page_body(name):
             f'<section class="teacher-steps"><h2>{esc(T("teacher.steps_h"))}</h2><ol>'
             + "".join(f'<li>{T(f"teacher.step_{i}", returns=pal)}</li>' for i in range(1, 6)) + '</ol></section>'   # the steps keep their <i> and <b>
             + teacher_examples())
+
+
+def teacher_pedagogy():
+    """How the material guides study (work queue 37, teacher 2026-11-30 "Hyväksyn 37"): six short points between the video
+    and the classroom screen; texts in lang/<lang>.json "teacher.pedagogy_*" (they keep their <b> and <code>)."""
+    return (f'<section class="teacher-pedagogy"><h2>{esc(T("teacher.pedagogy_h"))}</h2>'
+            f'<p>{esc(T("teacher.pedagogy_lead"))}</p><ul>'
+            + "".join(f'<li>{T(f"teacher.pedagogy_{i}")}</li>' for i in range(1, 7)) + '</ul></section>')
 
 
 def teacher_video():

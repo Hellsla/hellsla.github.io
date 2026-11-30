@@ -1,9 +1,9 @@
 [
  {
-  "expr": "(() => { const s=document.querySelectorAll('#sim-root select'); const o=[...s[2].options].map(x=>x.textContent).join('|'); return s.length===3 && o==='hidas (0,5×)|normaali (1×)|nopea (3×)' && s[2].value==='1' && window.simState.speed===1 && s[2].parentElement.firstElementChild.textContent==='Animaatio' && s[2].parentElement.parentElement.classList.contains('controls') ? 1 : 0 })()",
+  "expr": "(() => { const s=document.querySelectorAll('#sim-root select'); const o=[...s[2].options].map(x=>x.textContent).join('|'); return s.length===3 && o==='hidas (0,5×)|normaali (1×)|nopea (3×)' && s[2].value==='1' && window.simState.speed===1 && s[2].parentElement.firstElementChild.textContent==='Nopeus' && s[2].parentElement.parentElement.classList.contains('controls') ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "animation speed select Animaatio in .controls: hidas (0,5×), normaali (1×), nopea (3×); default normaali (must run before any setup)"
+  "note": "animation speed select Nopeus in .controls: hidas (0,5×), normaali (1×), nopea (3×); default normaali (must run before any setup)"
  },
  {
   "expr": "(() => { const s=document.querySelectorAll('#sim-root select'); return [...s[0].options].map(x=>x.value).join('|')==='hidas|nopea' && [...s[1].options].map(x=>x.value).join('|')==='eristetty|johtava' && s[0].value==='hidas' && s[1].value==='eristetty' && s[0].parentElement.firstElementChild.textContent==='Männän nopeus' && s[1].parentElement.firstElementChild.textContent==='Seinät' ? 1 : 0 })()",
@@ -18,16 +18,16 @@
   "note": "on load: 40 particles at T0 = 293,15 K exactly, piston at V = 100 %, W = Q = 0, at rest (must run before any setup)"
  },
  {
-  "expr": "(() => { const c=[...document.querySelector('#sim-root').children].map(e=>e.tagName.toLowerCase()+'.'+e.className); const b=[...document.querySelectorAll('#sim-root .controls button')].map(x=>x.textContent).join('|'); return (c[0].startsWith('canvas') || (c[0].startsWith('div.sim-canvas') && document.querySelector('#sim-root > .sim-canvas > canvas'))) && c[1]==='div.controls' && c[2]==='div.readout' && b==='Työnnä mäntää|Vedä ulos|Alkuun' ? 1 : 0 })()",
+  "expr": "(() => { const c=[...document.querySelector('#sim-root').children].map(e=>e.tagName.toLowerCase()+'.'+e.className); const b=[...document.querySelectorAll('#sim-root .controls button')].map(x=>x.textContent).join('|'); return (c[0].startsWith('canvas') || (c[0].startsWith('div.sim-canvas') && document.querySelector('#sim-root > .sim-canvas > canvas'))) && c[1]==='div.controls' && c[2]==='div.readout' && b==='Työnnä mäntää|Vedä ulos|Alusta' ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "DOM order canvas, .controls (buttons Työnnä mäntää, Vedä ulos, Alkuun), .readout"
+  "note": "DOM order canvas, .controls (buttons Työnnä mäntää, Vedä ulos, Alusta), .readout"
  },
  {
-  "expr": "(() => { const c=[...document.querySelector('#sim-root').children]; const p=document.querySelectorAll('#sim-root > p'); return c[3] && c[3].tagName==='P' && p.length===1 && p[0].textContent.split(/\\s+/).length<=15 && document.querySelectorAll('#sim-root details').length===0 && window.simState.u===4 && Math.abs(window.simBounce(100,-4)+108)<1e-12 ? 1 : 0 })()",
+  "expr": "(() => { const c=[...document.querySelector('#sim-root').children]; const p=document.querySelectorAll('#sim-root > p'); return c.length===3 && p.length===0 && document.querySelectorAll('#sim-root details').length===0 && window.simState.u===4 && Math.abs(window.simBounce(100,-4)+108)<1e-12 ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "one legend line (at most 15 words) after the readout, no Lisätietoja box; the 2u speed-up (vx' = 2w − vx) is also checked by the simBounce assertions and the 0,359 J/K scale by the ΔT/W assertions"
+  "note": "no legend line under the readout (it repeated the Käyttöohje), no Lisätietoja box; the 2u speed-up (vx' = 2w − vx) is also checked by the simBounce assertions and the 0,359 J/K scale by the ΔT/W assertions"
  },
  {
   "expr": "document.querySelector('#sim-root .readout').innerHTML.split('<br>').length",
@@ -63,7 +63,7 @@
   "expr": "(() => { const s=document.querySelectorAll('#sim-root select'); s[0].value='hidas'; s[1].value='eristetty'; s.forEach(x=>x.dispatchEvent(new Event('change'))); window.simRestart(); window.simAdvance(0); window.simMove(-1); window.simAdvance(25); window.simAdvance(0);  return window.simState.T; })()",
   "expected": 329.7462,
   "tol": 0.0005,
-  "note": "insulated slow push 100 % → 75 % from Alkuun: T = 329,7 K (ΔT = +36,6 K); deterministic"
+  "note": "insulated slow push 100 % → 75 % from Alusta: T = 329,7 K (ΔT = +36,6 K); deterministic"
  },
  {
   "expr": "(() => { const s=document.querySelectorAll('#sim-root select'); s[0].value='hidas'; s[1].value='eristetty'; s.forEach(x=>x.dispatchEvent(new Event('change'))); window.simRestart(); window.simAdvance(0); window.simMove(-1); window.simAdvance(25); window.simAdvance(0);  return window.simState.W; })()",
@@ -123,13 +123,13 @@
   "expr": "(() => { let a; { const s=document.querySelectorAll('#sim-root select'); s[0].value='nopea'; s[1].value='eristetty'; s.forEach(x=>x.dispatchEvent(new Event('change'))); window.simRestart(); window.simAdvance(0.6); window.simMove(-1); window.simAdvance(25); window.simAdvance(0); a=window.simState.W; } { const s=document.querySelectorAll('#sim-root select'); s[0].value='nopea'; s[1].value='eristetty'; s.forEach(x=>x.dispatchEvent(new Event('change'))); window.simRestart(); window.simAdvance(0); window.simMove(-1); window.simAdvance(25); window.simAdvance(0); } return a / window.simState.W; })()",
   "expected": 1,
   "tol": 1e-12,
-  "note": "fast push started 0,6 s after Alkuun gives the same W as one started at once: a push from the untouched start re-seeds the gas (deterministic)"
+  "note": "fast push started 0,6 s after Alusta gives the same W as one started at once: a push from the untouched start re-seeds the gas (deterministic)"
  },
  {
   "expr": "(() => { let a; { const s=document.querySelectorAll('#sim-root select'); s[0].value='nopea'; s[1].value='eristetty'; s.forEach(x=>x.dispatchEvent(new Event('change'))); window.simRestart(); window.simAdvance(2.1); window.simMove(-1); window.simAdvance(25); window.simAdvance(0); a=window.simState.W; } { const s=document.querySelectorAll('#sim-root select'); s[0].value='nopea'; s[1].value='eristetty'; s.forEach(x=>x.dispatchEvent(new Event('change'))); window.simRestart(); window.simAdvance(0); window.simMove(-1); window.simAdvance(25); window.simAdvance(0); } return a / window.simState.W; })()",
   "expected": 1,
   "tol": 1e-12,
-  "note": "fast push started 2,1 s after Alkuun gives the same W as one started at once: a push from the untouched start re-seeds the gas (deterministic)"
+  "note": "fast push started 2,1 s after Alusta gives the same W as one started at once: a push from the untouched start re-seeds the gas (deterministic)"
  },
  {
   "expr": "(() => { const s=document.querySelectorAll('#sim-root select'); s[0].value='hidas'; s[1].value='johtava'; s.forEach(x=>x.dispatchEvent(new Event('change'))); window.simRestart(); window.simAdvance(0); window.simMove(-1); window.simAdvance(18.8);  return window.simState.Q; })()",
@@ -229,11 +229,11 @@
   "note": "button Työnnä mäntää moves the piston in (in real time); W is never negative while pushing"
  },
  {
-  "setup": "[...document.querySelectorAll('#sim-root button')].find(x=>x.textContent==='Alkuun').click();",
+  "setup": "[...document.querySelectorAll('#sim-root button')].find(x=>x.textContent==='Alusta').click();",
   "expr": "(() => { const S=window.simState; return S.W===0 && S.Q===0 && S.V===100 && S.moving===0 && Math.abs(S.T-293.15)<1e-9 ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "button Alkuun: piston back to 100 %, gas at 293,15 K, W = Q = 0, at rest"
+  "note": "button Alusta: piston back to 100 %, gas at 293,15 K, W = Q = 0, at rest"
  },
  {
   "setup": "[...document.querySelectorAll('#sim-root button')].find(x=>x.textContent==='Vedä ulos').click();",
@@ -279,14 +279,14 @@
   "expr": "new Promise((f) => setTimeout(() => f(window.simState.t / ((performance.now() - window._t0) / 1000) / 3), 2000))",
   "expected": 1,
   "tol": 0.15,
-  "note": "Animaatio nopea: simulated time runs 3 × real time (only the pace changes)"
+  "note": "Nopeus nopea: simulated time runs 3 × real time (only the pace changes)"
  },
  {
   "setup": "const s=document.querySelectorAll('#sim-root select'); s[2].selectedIndex=0; s[2].dispatchEvent(new Event('change'));",
   "expr": "window.simState.speed",
   "expected": 0.5,
   "tol": 0,
-  "note": "Animaatio hidas sets speed 0,5"
+  "note": "Nopeus hidas sets speed 0,5"
  },
  {
   "setup": "const s=document.querySelectorAll('#sim-root select'); s[2].selectedIndex=1; s[2].dispatchEvent(new Event('change'));",

@@ -40,7 +40,7 @@ def card_of(page_html, cid):
     depth, start = 0, m.start()
     for t in re.finditer(r"<(/?)div\b[^>]*>", page_html[start:]):
         depth += -1 if t.group(1) else 1
-        if depth == 0: return page_html[start:start + t.end()]
+        if depth == 0: return re.sub(r'<form class="check long-check".*?</form>', '', page_html[start:start + t.end()], flags=re.S)   # no number field, and so no data-answer, in an exam card (work queue 26a)
     return None
 
 
