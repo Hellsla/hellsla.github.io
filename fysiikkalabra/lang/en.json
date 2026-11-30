@@ -1846,7 +1846,6 @@
       "nollakohta": "Zero point",
       "nollaF": "source's negative terminal",
       "nollaB": "junction B",
-      "selite": "Blue: potential, darker is higher. Purple: current. Black lead at the zero point.",
       "lukemat": "Currents $I_1 = {{I1}}\\,\\text{A}$, $I_2 = {{I2}}\\,\\text{A}$, $I_3 = {{I3}}\\,\\text{A}$<br>Voltages $U_1 = {{U1}}\\,\\text{V}$, $U_2 = U_3 = {{U2}}\\,\\text{V}$<br>Loop $U - U_1 - U_2 = {{sum}}\\,\\text{V}$<br><strong>Meter {{Vp}}</strong>",
       "kohtaA": "point A",
       "kohtaB": "point B",
@@ -1886,7 +1885,6 @@
       "ulat": "Charger voltage $U_\\text{ch} = {{U}}\\,\\text{V}$",
       "resistanssi": "Resistance of charger and wires $R = {{R}}\\,\\Omega$",
       "alku": "Charge level at the start ${{s}}\\,\\%$",
-      "selite": "Purple: current. Green: charge level. Orange glow: the battery warms up.",
       "lukemat": "Current $I = {{I}}\\,\\text{A}$, source voltage $E = {{E}}\\,\\text{V}$, terminal voltage $U = {{U}}\\,\\text{V}$<br>Charge level ${{soc}}\\,\\%$, charge passed through the battery ${{dQ}}\\,\\text{Ah}$<br>From the charger $W_\\text{ch} = {{Wlat}}\\,\\text{Wh}$, into the battery $W_\\text{batt} = {{Wkem}}\\,\\text{Wh}$, into internal energy ${{Whav}}\\,\\text{Wh}$<br><strong>Efficiency $\\eta = {{eta}}\\,\\%$</strong>",
       "latautuu": "$\\text{charging}$",
       "purkautuu": "$\\text{discharging}$",
@@ -1898,7 +1896,7 @@
     },
     "fy6-6": {
       "kaynnista": "Start",
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "nollaa": "Reset",
       "jannite": "Source voltage $U = {{U}}\\,\\text{V}$",
       "vastus": "Resistor $R_{{n}} = {{R}}\\,\\Omega$",
@@ -1909,7 +1907,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Purple arrow: current. Orange bar: power. Red column: temperature.",
       "lukemat": "Currents $I = {{I}}\\,\\text{A}$, $I_1 = {{I1}}\\,\\text{A}$, $I_2 = {{I2}}\\,\\text{A}$<br>Voltages $U_1 = {{U1}}\\,\\text{V}$, $U_2 = {{U2}}\\,\\text{V}$<br><strong>Powers $P_1 = {{P1}}\\,\\text{W}$, $P_2 = {{P2}}\\,\\text{W}$, $P = UI = {{P}}\\,\\text{W}$</strong><br>$t = {{t}}\\,\\text{s}$, $T_1 = {{T1}}\\,{}^\\circ\\text{C}$, $T_2 = {{T2}}\\,{}^\\circ\\text{C}$"
     },
     "fy8-4": {
@@ -2046,7 +2043,6 @@
       "lasi": "glass",
       "kytketty": "connected",
       "irrotettu": "disconnected",
-      "selite": "Red: positive charge. Blue: negative charge. Green: electric field. Orange: energy.",
       "lukemat": "Capacitance $C = {{C}}\\,\\text{pF}$, charge $Q = {{Q}}\\,\\text{nC}$<br>Voltage $U = {{U}}\\,\\text{kV}$, field $E = {{E}}\\,\\text{MV/m}$, dielectric strength $E_\\text{max} = {{Emax}}\\,\\text{MV/m}$<br><strong>Energy $W = {{W}}\\,\\mu\\text{J}$</strong>",
       "lukemat_lap": "Capacitance $C = {{C}}\\,\\text{pF}$<br>Voltage $U = {{U}}\\,\\text{kV}$, field $E = {{E}}\\,\\text{MV/m}$, dielectric strength $E_\\text{max} = {{Emax}}\\,\\text{MV/m}$<br>Values of the ideal model at this voltage, as if no breakdown occurred: charge $Q = {{Q}}\\,\\text{nC}$, energy $W = {{W}}\\,\\mu\\text{J}$",
       "lapilyonti": "$\\text{breakdown}$",

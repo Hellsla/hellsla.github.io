@@ -36,7 +36,6 @@ new p5((p) => {
     selP.selected('A');
     const l6 = p.createElement('label').parent(controls); p.createSpan(__('nollakohta')).parent(l6); selG = p.createSelect().parent(l6);
     selG.option(__('nollaF'), 'F'); selG.option(__('nollaB'), 'B'); selG.selected('F');
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({

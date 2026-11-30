@@ -28,7 +28,6 @@ new p5((p) => {
     [lU, slU] = mk(3.0, 5.0, 4.5, 0.1);
     [lR, slR] = mk(0.1, 1.0, 0.4, 0.1);
     [lS, slS] = mk(0, 100, 0, 10);
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({

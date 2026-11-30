@@ -1828,7 +1828,6 @@
       "nollakohta": "Nollakohta",
       "nollaF": "lähteen miinusnapa",
       "nollaB": "haarautumispiste B",
-      "selite": "Sininen: potentiaali, tummempi on korkeampi. Violetti: virta. Mittarin musta johto nollakohdassa.",
       "lukemat": "Virrat $I_1 = {{I1}}\\,\\text{A}$, $I_2 = {{I2}}\\,\\text{A}$, $I_3 = {{I3}}\\,\\text{A}$<br>Jännitteet $U_1 = {{U1}}\\,\\text{V}$, $U_2 = U_3 = {{U2}}\\,\\text{V}$<br>Silmukka $U - U_1 - U_2 = {{sum}}\\,\\text{V}$<br><strong>Mittari {{Vp}}</strong>",
       "kohta_akseli": "$\\text{kohta}$"
     },
@@ -1858,8 +1857,8 @@
     },
     "fy6-6": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
-      "nollaa": "Nollaa",
+      "pysayta": "Tauko",
+      "nollaa": "Alusta",
       "jannite": "Lähteen jännite $U = {{U}}\\,\\text{V}$",
       "vastus": "Vastus $R_{{n}} = {{R}}\\,\\Omega$",
       "kytkenta": "Kytkentä",
@@ -1869,7 +1868,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Violetti nuoli: virta. Oranssi palkki: teho. Punainen pylväs: lämpötila.",
       "lukemat": "Virrat $I = {{I}}\\,\\text{A}$, $I_1 = {{I1}}\\,\\text{A}$, $I_2 = {{I2}}\\,\\text{A}$<br>Jännitteet $U_1 = {{U1}}\\,\\text{V}$, $U_2 = {{U2}}\\,\\text{V}$<br><strong>Tehot $P_1 = {{P1}}\\,\\text{W}$, $P_2 = {{P2}}\\,\\text{W}$, $P = UI = {{P}}\\,\\text{W}$</strong><br>$t = {{t}}\\,\\text{s}$, $T_1 = {{T1}}\\,{}^\\circ\\text{C}$, $T_2 = {{T2}}\\,{}^\\circ\\text{C}$"
     },
     "fy6-8": {
@@ -1902,7 +1900,6 @@
       "ulat": "Laturin jännite $U_\\text{lat} = {{U}}\\,\\text{V}$",
       "resistanssi": "Laturin ja johtojen resistanssi $R = {{R}}\\,\\Omega$",
       "alku": "Varaustaso alussa ${{s}}\\,\\%$",
-      "selite": "Violetti: virta. Vihreä: akun varaustaso. Oranssi hehku: akku lämpenee.",
       "lukemat": "Virta $I = {{I}}\\,\\text{A}$, lähdejännite $E = {{E}}\\,\\text{V}$, napajännite $U = {{U}}\\,\\text{V}$<br>Varaustaso ${{soc}}\\,\\%$, akun läpi kulkenut varaus ${{dQ}}\\,\\text{Ah}$<br>Laturista $W_\\text{lat} = {{Wlat}}\\,\\text{Wh}$, akkuun $W_\\text{akku} = {{Wkem}}\\,\\text{Wh}$, sisäenergiaksi ${{Whav}}\\,\\text{Wh}$<br><strong>Hyötysuhde $\\eta = {{eta}}\\,\\%$</strong>",
       "latautuu": "$\\text{latautuu}$",
       "purkautuu": "$\\text{purkautuu}$",
@@ -1934,7 +1931,7 @@
     },
     "fy6-12": {
       "paasta": "Päästä irti",
-      "alkuun": "Alkuun",
+      "alkuun": "Alusta",
       "jannite": "Jännite $U = {{U}}\\,\\text{V}$",
       "vali": "Levyjen väli $d = {{d}}\\,\\text{cm}$",
       "hiukkanen": "Hiukkanen",
@@ -1981,7 +1978,6 @@
       "lasi": "lasi",
       "kytketty": "kytketty",
       "irrotettu": "irrotettu",
-      "selite": "Punainen: positiivinen varaus. Sininen: negatiivinen varaus. Vihreä: sähkökenttä. Oranssi: energia.",
       "lukemat": "Kapasitanssi $C = {{C}}\\,\\text{pF}$, varaus $Q = {{Q}}\\,\\text{nC}$<br>Jännite $U = {{U}}\\,\\text{kV}$, kenttä $E = {{E}}\\,\\text{MV/m}$, läpilyöntilujuus $E_\\text{max} = {{Emax}}\\,\\text{MV/m}$<br><strong>Energia $W = {{W}}\\,\\mu\\text{J}$</strong>",
       "lukemat_lap": "Kapasitanssi $C = {{C}}\\,\\text{pF}$<br>Jännite $U = {{U}}\\,\\text{kV}$, kenttä $E = {{E}}\\,\\text{MV/m}$, läpilyöntilujuus $E_\\text{max} = {{Emax}}\\,\\text{MV/m}$<br>Ideaalimallin laskennalliset arvot tällä jännitteellä, jos läpilyöntiä ei tapahtuisi: varaus $Q = {{Q}}\\,\\text{nC}$, energia $W = {{W}}\\,\\mu\\text{J}$",
       "lapilyonti": "$\\text{läpilyönti}$",
