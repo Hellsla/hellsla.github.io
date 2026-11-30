@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 4c40d34f1779d700
+CONTENT-HASH: f4f0fbce270d5b61
 
 ## Blocking
 
 ## Polish
-- [Minor] third block (pier post) — the paragraph just above already says a post narrower than the wavelength leaves no shadow, so the question is mostly recall; acceptable as a check of the numbers ($20\,\text{m}$ vs $0{,}50\,\text{m}$). No change needed.
-- [Minor] opened answers were not in the captures (only closed blocks); judged from source and the 360 px layout check, which is clean.
-
-## Vanhan sisällön löydökset
-- Huygensin periaate paragraph (fi, fi-easy): "1600–luvulla" is set with an en dash; a hyphen "1600-luvulla" is right. (Old text.)
+- [Minor] sim readout — on a phone the "Tilanne" label sits above the select as a floating label beside the Käynnistä button; slightly crowded but readable. No change needed.
+- [Minor] sim-390 — the basin state with the button text "Tauko" was not in a capture (only the rope state "Käynnistä"); judged from source: the howto text "*Tauko* pysäyttää kuvan" matches the new label.
 
 ## Checked
-- fy5-11-theory-1280-1 (fi-easy): all three new "Pysähdy ja mieti" blocks' placement, rendering (green-bar card, closed Answer/Vastaus summary, inline units in LaTeX with correct decimal separator), spacing to figures and headings; block 3 seen in theory-1280-2 (fi).
-- Source of all three blocks read in fi-easy: question then answer, units as inline maths, \cdot used, glossary terms (alkeisaalto, aaltorintama, säde, diffraktio) consistent.
-- Physics seen as consistent: ray ⟂ wavefront; $0{,}30\,\text{m/s}\cdot2{,}0\,\text{s}=0{,}60\,\text{m}$; $b\ll\lambda$ bends around.
+- fy5-11-sim-390, sim-1280: controls, readout, LaTeX labels, closed boxes Käyttöohje / Mallin oletukset / Laskennan selitys; layout survived.
+- fy5-11-top-390 (hero picture), contact-1 (all figures #3–#8, theory, example, ennusta, Pohdinta block).
+- fy5-11-fig-3-390 (rope), fig-6-390 (Huygens reflection), fig-row-1280 (plane/circular wave): legible, labels LaTeX, nothing clipped.
+- Delta source: sim.js button label "Pysäytä" -> "Tauko" and the matching inquiry.json howto sentence read; no numbers or symbols changed; Finnish wording correct.
+- Figure webp changes (teacher-approved pictures) viewed in the captures above: consistent style, no defects.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
