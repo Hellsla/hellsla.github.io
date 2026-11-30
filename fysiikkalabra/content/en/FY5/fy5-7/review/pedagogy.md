@@ -1,22 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 0a0be1a50db41d58
-
-Scope (teacher 2026-11-20): only the three new "Pysähdy ja mieti" blocks of this language.
+CONTENT-HASH: d86df99aa21effdb
 
 ## Blocking
-None.
 
 ## Polish
-- The first block comes after the figure and the swing photo, a little apart from the paragraph on displacement and sign. It still works (the paragraph is two screens up); placing it right after the paragraph would be tighter.
-- The third block ("another weight") depends on the paragraph above it; the wording "Toisen punnuksen / The curve of another weight" correctly keeps it from clashing with the 0,8 s curve in the figure above.
+- inquiry.json ennuste-2 (prompt) — "the interval 0–5 s of the graph" refers to a graph the student has not yet seen, and the answer follows from f = 1/T alone, so koe-2 can hardly refute it (the sim only counts N) — say "in a 5 s measurement" and ask something the data can surprise, e.g. which T makes the points fit.
+- inquiry.json ennuste-1 — the prompt gives "equilibrium halfway between" the extremes, so the choice is nearly a definition check; fine as a first prediction, but the wrong-option feedback quotes d values of runs the student has not yet made only after reveal (correct); keep so.
+- inquiry.json koe-3 — `vary` is "T" but A is also adjusted and only the data set is locked; set `vary` to reflect both, or lock nothing and say "both".
+- inquiry.json hook — "twenty times a second" while the sim plots ten points per second; harmless, but align or drop.
+- lesson.md "Why exactly 2π t/T" — radians are assumed known (slot prerequisites: none); one sentence "an angle of 2π rad is a full turn" would help a student who has not used radians.
 
 ## Checked
-- Physics: -2,5 cm with up positive; T = 8,0 s / 20 = 0,40 s; passes in opposite directions are T/2 apart, so T = 0,70 s. All correct.
-- Answerable from the paragraph just read: sign convention (Ydinajatus), T = t_n/n (Jaksonaika), T/2 between opposite passes (Värähtely kuvaajana, stated in the paragraph).
-- Nothing given away: the numbers 2,5 cm, 20 / 8,0 s and 0,35 s occur nowhere else (lesson, inquiry, exit ticket, exercises); the worked example uses other data (5 in 3,0 s, 4,0 cm); the third block's answer repeats a text rule but asks to apply it.
-- Wording and language clear in en; units in LaTeX; the translation has the same three blocks and numbers as the Finnish one.
-- Rendering: opened all three at 360 px in the preview: no overflow (page scrollWidth 360), question visible, answer behind "Vastaus", legible. scripts/test_stopthink.py passes.
-- Note: the packet hash (stale) predates the one-word edit "Toisen punnuksen" in block 3; reviewed the current file, hash above.
-
-## Vanhan sisällön löydökset
-None noted (the old content was not reviewed).
+- Learning path: hook question (which numbers describe a swing) answered by amplitude, T, f and the sine model; stays within the slot goals, including fitting.
+- Prediction before evidence (two predictions, each revealed after two recorded rows); wrong options carry misconception-specific feedback.
+- Experiments: variables locked and listed correctly (koe-1, koe-2); koe-3 gives a real fit task with a numeric question, three progressive hints and two real mistakes (half-period, frequency).
+- Sim captures at 390 and 1280 px: picture first, readout legible, closed boxes for usage/assumptions/calculation, model values called model values; marker versus weight makes a wrong T visible.
+- Worked example has seven staged steps, one idea each; reasonableness check and radian-mode warning are concrete (values verified).
+- Misconception coverage: amplitude vs 2A, half-period between passes, f vs T, degrees mode; Find-the-error distractors are real errors.
+- Transfer task (footbridge) and checks: concept, graph-reading numeric with figure and hints, interpretation of fit with observable criteria.
+- Exit ticket tests the core (read A, T, f from the formula; periodic vs oscillation).
+- Workload: core path is heavy-ish (2 predictions, 3 experiments) but optional items trim it to about an hour.
+- Exercises not judged (reviewed apart).
