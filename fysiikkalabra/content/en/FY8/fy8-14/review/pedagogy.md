@@ -1,23 +1,25 @@
 VERDICT: PASS
-CONTENT-HASH: 266040237d4fb290
+CONTENT-HASH: 778f901e109e3037
 
 ## Blocking
 
+(none)
+
 ## Polish
-- inquiry.json ennuste-1 / johtopaatos — the experiment's table records only distance and share through the tumour, so prediction 1 (single segment, not the midpoint) can be refuted only by watching the drawn segments, which the intro asks for in one clause — add "which point on the segment is the tumour?" to the intro, or a note on how the segments miss the midpoint.
-- inquiry.json ennuste-2 / johtopaatos model — "with small N the result varies by chance (about 100 with another order)" cannot be seen: the same N always gives the same image (sim calc says so). Say it is a note from the model's author, or let the student change the drawing order.
-- inquiry.json ennuste-3 — no investigation tests it (theory text only; the 5 x 0.40 Gy figure states the answer). Acceptable for the slot, but the hook's second question is answered by reading, not by acting; one numeric what-if in the figure's caption would help.
-- lesson.md Worked example, Formula/Substitution — division written with a colon ("d : d_1/2") is unfamiliar to many students; use a fraction as in the rest of the lesson.
-- Workload — seven theory subsections plus three predictions, interpret, example, 3 checks and 20+ exercises is near the top of one lesson; the optional flags (kertaus, pohdi, virhe) help. Keep SPECT and the industry paragraph short.
+
+- lesson.md:111 and :119 — the first Key idea paragraph (about 190 words: tube, bremsstrahlung, characteristic peaks, 99 %, X-ray = gamma) and the "X-ray images" paragraph (about 140) are over the 120-word rule and hold several ideas — split each in two (production / spectrum; attenuation / contrast with the numbers).
+- inquiry.json ennuste-1 — the experiment table records only distance and share through the tumour, so what refutes the "midpoint" option (segments that do not pass the midpoint) rests on the student noticing the drawn segments — add one observation line to the experiment intro or a third measure such as "segment passes the midpoint? yes/no".
+- inquiry.json hook — the phenomenon carries two questions (PET localisation, radiotherapy sparing tissue) while lesson.md has one Why question; the second is only answered by prediction 3 after the theory — acceptable, but name the radiotherapy half in the Why or keep the hook to PET.
+- Workload: seven content areas (X-ray, CT, tracer, PET, radiotherapy, industry, safety) plus 3 predictions, the sim, an interpret task, worked example, 20+ exercises and 3 checks is close to more than an hour; consider marking ennuste-2 or the interpret task optional, or trimming the industry section to a list.
+- lesson.md:195-205 — the formula section says an "average energy of about 60 keV" only after the contrast figure is needed; one clause in the worked example stage "Given" repeating that the average energy is assumed would help a student arriving from the exercises.
 
 ## Checked
-- Opening question is answered by the PET experiment and the radiotherapy theory; the slot's goals (imaging, therapy, patient and staff safety) all appear, with prerequisites cited by chapter name.
-- Predictions 1 and 2 are arguable before evidence; wrong options are misconception-based and their feedback quotes model values and repairs the idea.
-- Experiment 1 varies only N, locks patient and detection, and has a table of model values; the conclusion calls them model values.
-- Simulation at 390 and 1280 px: picture, controls and readout visible; text sits behind Käyttöohje, Mallin oletukset and Laskennan selitys; lead is short.
-- Interpret task (energy vs contrast) needs the table and its correct answer is argued, not stated in advance.
-- Worked example staged in seven steps with a reasonableness check; Find-the-mistake and the tracer transfer task have three hints and mistake feedback.
-- Radiotherapy figure legible at 390 px, labelled and colour not alone; the descriptions give data without the answer.
-- Tarkista: concept item has misconception distractors; explain criteria are observable and match the question.
-- Exit ticket tests the core idea (one coincidence is not enough; justification and optimisation).
-- Exercises not judged (reviewed apart).
+
+- Path: prerequisites (half-value thickness, decay law, dose) retrieved in kertaus; the opening question is answered by sim plus theory; goals (types, medicine, safety) all covered.
+- Predictions 1 and 2 committed before koe-1 and revealed after 3 rows; wrong options refuted by model values and each repaired with a named misconception; prediction 3 gated on theory.
+- Simulation: tumour hidden, N varied with patient and detection locked; the result emerges from random segments and shows chance variation; model values are called model values; sim controls and readout readable at 390 and 1280 px (captures #2, #41).
+- The rontgen interpret task has real data, a source, and a trade-off answer (contrast against dose); distractors reflect real misconceptions.
+- Worked example has seven stages with the formula before the numbers; the error-spotting item targets adding instead of multiplying; siirto has three hints and mistake values.
+- Checks: concept distractors are misconception-based; the explain criteria are observable and match the prompt; the exit ticket tests the core ideas.
+- Figures (kontrasti capture #8): legible, colour paired with labels; descriptions give a non-seeing reader the data.
+- English reads naturally; units are in LaTeX.
