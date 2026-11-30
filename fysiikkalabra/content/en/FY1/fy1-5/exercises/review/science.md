@@ -1,16 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 2ccd524b645fe8c9
+VERDICT: FAIL
+CONTENT-HASH: 8ac232cc84dea79a
 
 ## Blocking
-- none
+- solutions.md:99 (fy1-5-L3-01, Answer) — A: the line reads "$7.9\,\text{a}$ … three significant figures", but 7.9 has two significant figures. The reason given (40.0 AU, 60.0 AU and 12.0 km/s all have three figures; 20.0 AU has three) supports three. — Write $7.90\,\text{a}$ in Answer and Reasonableness and set `answer` 7.90 in exercises.json, or justify two figures. (Same fix as fi and fi-easy.)
 
 ## Polish
-- none
+- solutions.md (fy1-5-L3-01, Principle) — "the Sun's gravity slows it slightly": at 40–60 AU the slowdown is about 0.6 km/s over 7.9 years, about 5 %. "Slightly" is fair because the task states the constant-speed assumption.
 
 ## Checked
-- Delta (work queue 8g): only the Formula steps of solutions.md changed (aligned blocks from the basic equation); every other changed line in the diff is a paragraph split or spacing, no number, sign or unit changed.
-- Each new Formula block checked line by line: every equality and rearrangement is algebraically valid and leads to the formula the unchanged Substitution uses.
-- Script comparison with the Finnish Kaava steps (which passed science review): same number of aligned rows, inequalities and numerals in every solution.
-- answers.py and exercises.json values not in the diff; answers, units and tolerances unchanged from the passed version.
-- Hash recomputed at start and end with --exercises --lang en: unchanged.
-- Delta s = vt, s - s0 = vt, 2d = Delta s, meeting time t = v2 t0/(v2 - v1) derived step by step correctly. (Finnish re-review after its fix pending; this verdict covers the en text as it is.)
+- One script recomputed L3-01: 20.0 AU · 149 597 870.7 km = 2.9920·10⁹ km; ÷ 12.0 km/s = 2.4933·10⁸ s; ÷ 31 557 600 s/a = 7.9008 a. answers.py gives 7.900784, the same.
+- `answer`, `unit` ("a") and `tolerance` match the Finnish set, and the task text uses the same data.
+- The Formula step solves symbolically to t = (s − s0)/v before any substitution.
+- The Reasonableness step is a real order-of-magnitude check: about 2.5 AU per year, so 20 AU takes about 8 years.
+- No data is presented as measured: the task calls the result a model value.
+- The hash was the same at the start and at the end.
