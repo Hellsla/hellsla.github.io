@@ -1,19 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: bd35edaade0b83e8
+CONTENT-HASH: 147b6688ecad4343
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- Block 3 (closed tube, 100 Hz -> 200 Hz?) is nearly the same idea as level-2 exercise 13-15's multiple choice (150 Hz, 450 Hz option). Fine as retrieval, but the exercise is half-answered by the block; consider a different case for the block (open tube vs closed) if the teacher wants no overlap.
-- Block 2 (thicker string) is answerable by recalling one sentence of the paragraph just read; the answer adds the chain v smaller -> f1 = v/(2L) smaller, which is the useful part. Acceptable as a first stop.
+- inquiry.json `simulaatio.text` — the visible lead is about 34 words, over the 30-word limit of CLAUDE.md "Lesson page" 4 — shorten, e.g. "Choose a string or a tube and change the driving frequency. Every frequency you try becomes a point on the graph."
+- inquiry.json `tarkistus-3` (optional), `pohdi` (optional) — the opening question's second half (pitch rises when the string is tightened or shortened) is answered only in theory and in two optional tasks; both experiments vary only f — make the explain task part of the core path, or add an optional experiment that varies L and v, so the student acts on it.
+- inquiry.json `ennuste-1` — "loop" is used before nodes and antinodes are taught; a student can still argue from v = fλ, but "one loop (one antinode between the fixed ends)" would remove the doubt.
+- lesson.md worked example, Substitution — L' = 0.4333 m is shown with four figures and the Answer says three; write 0.433 m in the chain, or say "0.4333 m, rounded to 0.433 m".
+- inquiry.json `johtopaatos` criteria — nothing asks the student to say how the wave and its reflection form the nodes (goal 1 of `learn`); add "I mention that the nodes are where the incident and the reflected wave cancel".
 
 ## Checked
-- Three blocks (after Solmut ja kuvut, Soitin ja sävelkorkeus, Ilmapatsas putkessa), en; read from lesson.md text, not captures (no block capture exists in shots).
-- Physics correct: adjacent nodes lambda/2 (0.30 m -> 0.60 m); thicker string at the same tension and length has lower v, so lower f1; closed tube has only odd multiples, next is 300 Hz.
-- Each is answerable from the paragraph just read; the node-distance question follows the figure that shows lambda/2; the closed-tube question comes after the odd-multiples paragraph and its figure. Nothing the worked example, exit ticket or inquiry asks later is given away (no 0.30 m or thickness item there).
-- Wording clear and parallel in this language; the 200 Hz question uses a real misconception (n = 2). Maths in LaTeX with units.
-- Rendering: shared component (.stop-think, details/summary, summary at least 2.5 rem, padding reduced under 600 px); layout checks at 360/390/768/1280 px pass. Hash unchanged at start and end.
-
-Vanhan sisällön löydökset
-- ei löydöksiä (vanhaa sisältöä ei arvioitu).
+- Learning path: the hook (rope at certain rates) leads to two predictions, a single-variable experiment each, then theory; prerequisites are cited by chapter name.
+- Predictions can be refuted: both experiments scan f with L, v and situation locked; peak and between-peak values are recorded; the distractors (50, 150, 200 and 400 Hz) are misconception-based and their feedback repairs them with model values.
+- No premature disclosure: the feedback quotes model values only after the experiment (reveal after koe-1 and koe-2, min 3).
+- Workload fits one lesson: 2 predictions, 2 core experiments (the third optional), 1 conclusion, 1 core transfer task, 2 core checks.
+- Conclusion model answer and criteria are observable and call the numbers model values.
+- Figures (contact sheet #3–#7): hero, superposition, nodes, string and tube figures are uncluttered and legible at 390 px, with a legend and N/A labels; the descriptions give the same data without the answer.
+- Worked example: seven stages, one step each, symbolic before numeric, reasonableness check done two ways; it differs from the exercise and transfer contexts.
+- Transfer (didgeridoo) has three progressive hints, real mistake values (113, 227, 56.7) with repairing feedback, and a complete solution.
+- Checks and exit ticket: the concept check has misconception distractors; the exit ticket tests node and antinode counts and open against closed tubes; the Find-the-error item has a plausible error.
+- Lab at 1280 px: the experiment sits beside the simulation with its readings; the simulation at 390 px has its boxes closed. The exercise set was not judged (reviewed apart).

@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f1748542fcfc1fd5
+CONTENT-HASH: 23d1296357805336
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] block 3 (two supports) — does not say the supports are on opposite sides of the centre of mass, which the answer assumes — add "on opposite sides" / "painopisteen eri puolilla".
-- [Minor] block 3 — the figure beside it is not to scale (r1 > r2 although the near support is the one with 0,40 m) — nothing to change if the figure is read as schematic.
-
-## Vanhan sisällön löydökset
-- none
+- [Minor] sim-390 — the sim's lead text ("Siirrä tukia ja laatikkoa…") sits under the readout and boxes, while the removed note is gone; the red-arrow and dashed-line explanation is now only in the picture titles — fine as is, optional: nothing to change.
 
 ## Checked
-- Delta, scope: the three new pysahdy blocks only. Opened stage-selita-390 parts (2, 3, 4) (fi) showing all three blocks closed; block 1 and 2 at 390 px, block 3 after the two-supports figure. Opened answers not captured; check_layout 360 px is green. Layout, spacing and the green rule consistent and readable; maths in blocks renders.
+- Delta (sim note removed, teacher-approved figures keinu-voimat, lauta, virhe). Opened sim-390, fig-5, fig-7, fig-8 at 390 px. Sim layout intact: canvas, force diagram, controls, readout and closed boxes with nothing clipped; labels in LaTeX. Figures legible, uncluttered, forces red, dimension lines and labels do not overlap. Layout checks green at all widths.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

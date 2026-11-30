@@ -49,7 +49,6 @@ new p5((p) => {
     const l1 = p.createElement('label').parent(controls); lA = p.createSpan('').parent(l1); slA = p.createSlider(0.5, 12, 2, 0.5).parent(l1);
     const l2 = p.createElement('label').parent(controls); lT = p.createSpan('').parent(l2); slT = p.createSlider(0.4, 3, 1, 0.05).parent(l2);
     sel.elt.addEventListener('change', newData); sel.elt.addEventListener('input', newData);
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     newData();
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
