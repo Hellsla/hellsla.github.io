@@ -445,9 +445,17 @@ def choice_html(task, p, inline):
     return f'<ul class="choices mc" data-id="{name}" data-correct="{p["correct"]}" data-points="{p["points"]}">{opts}</ul>'
 
 
-LONG_CHECK_UNITS = {"fy9-liike"}     # work queue 26a PR 1: the units whose calculation parts get an answer field (PR 2 adds the rest)
+LONG_CHECK_UNITS = {"fy9-liike", "fy9-aallot", "fy9-energia", "fy9-kaasut", "fy9-kokeellisuus", "fy9-lampo", "fy9-magnetismi-valo",
+                    "fy9-mittaaminen", "fy9-moderni", "fy9-sahkokentta", "fy9-sailymislait", "fy9-tasavirta", "fy9-voimat",
+                    "fy9-ympyraliike"}     # work queue 26a: the units whose calculation parts get an answer field (PR 1 fy9-liike, PR 2 the rest of FY9 but not the exam units fy9-koe, fy9-harjoituskoe)
 LONG_CHECK_TOL = 0.05                # a part with a wider tolerance (a graph reading, an estimate) has no single number to type
-_FOLLOW = re.compile(r"\b[a-z]-kohda(?:n|sta|ssa)\b|\b[a-z]\)-kohda|\bparts? [a-z]\b|\bfrom [a-z]\)|\bresult of [a-z]\b", re.I)
+_FOLLOW = re.compile(r"\b[a-z]-koh(?:ta|da(?:n|sta|ssa))\b|\b[a-z]\)-kohd|\bparts? [a-z]\b|\bfrom [a-z]\)|\bresult of [a-z]\b|\b[a-z]-part\b", re.I)
+
+
+# Parts that start from an earlier part's result without saying so in the text or the "Annettu" line (found by reading every unit, work queue 26a PR 2):
+# listed here instead of `"check": false` in tasks.json, because a change of tasks.json changes the unit's content hash and takes the page off the site.
+LONG_CHECK_SKIP = {("fy9-aallot-s6", "c"), ("fy9-kaasut-s1", "c"), ("fy9-kaasut-s2", "c"), ("fy9-kaasut-s9", "c"), ("fy9-sailymislait-s2", "c"),
+                   ("fy9-sailymislait-s6", "c"), ("fy9-sailymislait-s6", "d"), ("fy9-voimat-s8", "c"), ("fy9-voimat-s8", "d"), ("fy9-ympyraliike-s6", "b")}
 
 
 def follows_earlier(p, body):
@@ -465,6 +473,7 @@ def long_check_field(code, task, p, sols):
     if is_exam(code) or not code.startswith("units/") or code[len("units/"):] not in LONG_CHECK_UNITS: return None
     a = p.get("answer")
     if p.get("kind") != "calc" or not isinstance(a, dict) or p.get("check") is False: return None
+    if (task["id"], p["id"]) in LONG_CHECK_SKIP: return None
     if not (0 < a.get("tolerance", 0) <= LONG_CHECK_TOL): return None
     if follows_earlier(p, (sols.get(task["id"], {}).get("parts") or {}).get(p["id"])): return None
     return a
