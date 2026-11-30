@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4ee92e3c158fc60b
+CONTENT-HASH: aea8b9bdd3ef3c80
 
-Round 2, hints only. Blocking: none.
+Delta (2026-11-30): linkki "Abitti 2 -ohje" lisätty lauseen "harjoittele kokeen ohjelmilla etukäteen" perään. Luonteva ja lyhyt.
 
-Polish:
-1. s2 b hint 3 (fi): "so that there are points on both sides" is slightly procedural but leaves the choice of y to the student; acceptable.
-2. s3 c hint 3 (fi): leads close to the latent-heat idea; still leaves the conclusion to the student; acceptable.
+Blocking: none.
 
-Checked: ladder (guiding question, relation, step) holds in all parts; no hint states a final answer or the rubric points; evaluation and design parts (s1 e, s3 a, s4 a, s4 d) guide reasoning without dictating a conclusion; round-1 fixes (l vs L, no origin, nollataso, lämpöteho, hajonta, s4 a, s3 d) present and fi-easy keeps the physics with shorter sentences.
+Polish: none.
+
+Checked: the link sits at the end of the last paragraph of the exam section, right after the advice to practise with the exam programs, so a student meets it when the need arises. It is short, descriptive and adds no claim beyond pointing to the existing Abitti 2 guide page (target tvt-abitti2 exists). Nothing else changed.
