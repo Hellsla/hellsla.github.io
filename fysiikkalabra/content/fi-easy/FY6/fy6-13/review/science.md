@@ -1,22 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 7852e2c382acc868
+VERDICT: PASS
+CONTENT-HASH: 23b2d28a5d34c32b
 
 ## Blocking
-- lesson.md:235 (Esimerkki, Tulos) — A: wrong rounding. The energy depends only on $C = 150\,\mu\text{F}$ and $U = 300\,\text{V}$, and each has three significant figures (guardrails P7: trailing zeros of a rated value count). So $W = 6{,}75\,\text{J}$ keeps three figures. Only $P$ is limited by $t = 1{,}0\,\text{ms}$ (two figures, so $6{,}8\,\text{kW}$). The text rounds $W$ to $6{,}8\,\text{J}$ and says "Tuloksissa on kaksi merkitsevää numeroa". The reason it gives ("Energia W saadaan kapasitanssista ja jännitteestä") points at three figures, not two. — Fix: give $W \approx 6{,}75\,\text{J}$ with three figures (C and U have three) and $P \approx 6{,}8\,\text{kW}$ with two (limited by $t$).
 
 ## Polish
-- inquiry.json:33 (kertaus, all three feedbacks) — the energy is written $E = Pt$, but the lesson says energy is $W$ in this chapter because $E$ is the field strength (lesson.md:172). — Write $W = Pt$.
+- inquiry.json kertaus (all three feedbacks) — the energy is written $E = Pt$, but lesson.md:271 says energy is $W$ in this chapter because $E$ is the field strength. — Write $W = Pt$.
 - inquiry.json ennuste-2, last option's feedback — "$5{,}6$-kertaisesti pienempi" is awkward. — "$5{,}6$ kertaa pienempi (lasin $\varepsilon_\text{r} = 5{,}6$)".
-- sim.js field-line and charge spacing grow as $1/\sqrt{E}$ and $1/\sqrt{\sigma}$, so the density is only qualitative. That suits the level (C), and howto says "kuvaa" rather than "on verrannollinen". Leave the wording as it is.
+- sim.js: the spacing of field lines and charges scales as $1/\sqrt{E}$ and $1/\sqrt{\sigma}$, so the drawn density is only qualitative. This is a fair simplification (C), and the howto says "kuvaa", which fits. No change needed.
 
 ## Checked
-- Recomputed every number in one script with my own formulas: experiments 1–5, sim on load, worked example, pysähdy (2,0 mJ, 160 V), virhe (0,034 J; 67 680; 2820), siirto (190,35 µJ; mistakes 380,7, 0, 42,3), tarkistus-3 (11,98 J), exit ticket (1,2 mC), kertaus (4,0 J). All agree with lesson-answers.py and the texts.
-- Predictions: exactly one correct option in each. Each distractor's feedback is right and uses model values (11→44 µJ, 44→89 nC, 1,0→0,18 kV).
-- Playwright on the preview, through simAdapter: koe-3 after a connected-glass state gives Q = 88,5 nC at every dielectric (U 1,00/0,476/0,270/0,179 kV, W 44,3/21,1/12,0/7,9 µJ), because onSource recomputes Qheld on change. Koe-4 glass gives 495,8 nC and 247,9 µJ. Koe-5 breaks down at 3,1 kV (just above 3 MV/m, not at 3,0 kV). Disconnecting at breakdown empties the capacitor, and reconnecting restores it.
-- Experiments: locked parameters isolate the varied one. simState carries every measured key (C, Q, U, E, W, lapilyonti).
-- sim.js implements C = ε0εrA/d, Q = CU0 or Qheld, U = Q/C, E = U/d, W = ½QU. Its limits are stated in the model box and in the readout at breakdown. The removed legend paragraph touched no physics.
-- Conditions are stated: plate-capacitor formula (small gap, filled gap); "half to internal energy" (constant-voltage source with resistance, not general); the table of ε_r and E_max values is approximate.
-- Mechanisms: charging moves electrons (charge ±Q, total zero); polarisation weakens the field; the lowest-to-highest voltage argument explains ½. Heat wording follows P1.
-- Figures: the energia bars and U/2 line match the line U = Q/C. In the lataus graph the charging and discharging current are opposite in sign and both decay to zero.
-- Scope: charging only qualitatively, no capacitor connections, breakdown strength included.
-- Hash identical at start and end.
+- Round 1's blocking item is fixed (lesson.md:334). $W = 6{,}75\,\text{J}$ has three significant figures, because $C$ and $U$ have three. $P = 6{,}8\,\text{kW}$ has two, limited by $t = 1{,}0\,\text{ms}$. The text gives the right reason for each. Järkevyys: $3{,}375\,\text{s}$ is rounded up to "vähintään $3{,}4\,\text{s}$", which is the safe side, and the ratio is over 3000. Both are correct.
+- Since round 1 only the Tulos line of the lesson changed (commit 6741b0c8d4). The sim, inquiry.json, the figures and lesson-answers.py are as they were in round 1, when they were checked in full (including Playwright on koe-3, koe-4 and koe-5).
+- I recomputed every number in one script with my own formulas: C = 88,54 pF; experiments 1–5 (Q, W, C, E, U); worked example (6,75 J, 6750 W, 0,045 C); pysähdy (2,0 mJ, 160 V); virhe (33 840; 0,034 J; 67 680; 2820); siirto (190,35 µJ; mistakes 380,7, 0 and 42,3); tarkistus-3 (11,98 J); exit ticket (1,2 mC); kertaus (4,0 J). All agree with lesson-answers.py and the texts.
+- Each prediction and each check has exactly one correct option. Every distractor's feedback gives the right physics and uses the model's values.
+- Experiments: the locked parameters isolate the varied one, and simState has every measured key. In koe-3, `lahde` is set last, so the charge is held at the air value.
+- Conditions are stated where they are used: the plate-capacitor formula (small gap, gap filled), the "half goes to internal energy" result (constant-voltage source with resistance, not a general law), and the table values (approximate).
+- Mechanisms and wording: charging moves electrons, so the total charge stays zero. Polarisation weakens the field. The ½ comes from the average voltage. The heat wording follows P1.
+- Scope: charging and discharging only qualitatively, no capacitor connections, breakdown strength included.
+- The hash was the same at the start and the end.
