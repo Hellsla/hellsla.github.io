@@ -1477,7 +1477,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Siniset nuolet ovat nopeusvektoreita. Musta nuoli on nopeuden muutos.",
       "muutos": "$\\text{Nopeuden muutos}$",
       "lukemat": "$f = {{f}}\\,\\tfrac{1}{\\text{s}}$, <strong>$v = {{v}}\\,\\text{m/s}$</strong><br>$t = {{t}}\\,\\text{s}$, $s = {{s}}\\,\\text{m}$, $\\text{täysiä kierroksia } N = {{N}}$<br>$|\\Delta\\overline{v}| = {{dv}}\\,\\text{m/s}$ ajassa $\\Delta t = \\tfrac{T}{12}$",
       "ehja": "Naru on ehjä.",
@@ -1514,7 +1513,6 @@
       "paikka": "Laatikko: $x_\\text{k} = {{x}}\\,\\text{m}$",
       "massa": "Laatikon massa",
       "ei_laatikkoa": "ei laatikkoa",
-      "selite": "Punaiset nuolet ovat lankkuun vaikuttavia voimia; katkoviiva kulkee yhteisen painopisteen kautta.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio: lankku}$",
       "ei_tasapainoa": "$\\text{Lankku kaatuu: tasapainoa ei ole}$",
@@ -1547,7 +1545,7 @@
     },
     "fy5-7": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "aineisto": "Aineisto",
       "aineisto1": "aineisto 1",
       "aineisto2": "aineisto 2",
@@ -1558,7 +1556,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Mustat pisteet ovat simuloitua mittausdataa, sininen käyrä on oma mallisi.",
       "lukemat": "Malli: $A = {{A}}\\,\\text{cm}$, $T = {{T}}\\,\\text{s}$, $f = {{f}}\\,\\text{Hz}$, täysiä värähdyksiä $N = {{N}}$<br><strong>Sovitusvirhe $d = {{d}}\\,\\text{cm}$</strong><br>$t = {{t}}\\,\\text{s}$: simuloitu mittaus $x = {{x}}\\,\\text{cm}$, malli $x = {{xm}}\\,\\text{cm}$",
       "lbl_malli": "$\\text{malli}$"
     },
@@ -1614,7 +1611,7 @@
     },
     "fy5-12": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
@@ -1623,7 +1620,6 @@
       "aallonpituus": "Aallonpituus $\\lambda = {{l}}\\,\\text{cm}$",
       "paikka": "Pisteen P paikka $x = {{x}}\\,\\text{cm}$",
       "solmuviivat": "Näytä solmuviivat",
-      "selite": "Vaalea kohta on aallonharja ja tumma kohta aallonpohja. Piste P liikkuu katkoviivaa pitkin.",
       "lukemat": "$s_1 = {{s1}}\\,\\text{cm}$, $s_2 = {{s2}}\\,\\text{cm}$, matkaero $\\Delta s = {{ds}}\\,\\text{cm}$, $\\tfrac{\\Delta s}{\\lambda} = {{r}}$<br><strong>Amplitudi pisteessä P: $A_\\text{P} = {{ap}}\\,\\text{mm}$</strong><br>Lähteiden taajuus $f = {{f}}\\,\\text{Hz}$, kummankin aallon amplitudi $1{,}0\\,\\text{mm}$",
       "lbl_s1": "$S_1$",
       "lbl_s2": "$S_2$",
@@ -1651,14 +1647,13 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Sininen: poikkeama nyt, katkoviiva: ääriasennot, S solmu, K kupu, pisteet: kokeilemasi taajuudet.",
       "lukemat": "Aallonpituus $\\lambda = {{lam}}\\,\\text{m}$<br><strong>Suurin poikkeama $A = {{A}}\\,\\text{mm}$</strong><br>Solmuja $ {{S}} $, kupuja $ {{K}} $",
       "lbl_solmu": "$\\text{S}$",
       "lbl_kupu": "$\\text{K}$"
     },
     "fy5-11": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "tilanne": "Tilanne",
       "tila_kiintea": "köysi, kiinteä pää",
       "tila_vapaa": "köysi, vapaa pää",
@@ -1688,7 +1683,7 @@
     },
     "fy5-10": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "alusta": "Alusta",
       "aalto": "Aalto",
       "poik": "poikittainen",
@@ -1704,7 +1699,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Ylhäällä on aalto yhtenä hetkenä. Alhaalla on kohdan $P$ poikkeama ajan funktiona.",
       "lukemat": "$f = {{f}}\\,\\text{Hz}$, $T = {{T}}\\,\\text{s}$, $v = {{v}}\\,\\text{m/s}$, $\\lambda = {{l}}\\,\\text{m}$<br>$t = {{t}}\\,\\text{s}$, aalto edennyt $x = {{xf}}\\,\\text{m}$<br>Kohdan $P$ suurin poikkeama: poikittain ${{dy}}\\,\\text{cm}$, pitkittäin ${{dx}}\\,\\text{cm}$",
       "lukemat_pulssi": "$f = {{f}}\\,\\text{Hz}$, $v = {{v}}\\,\\text{m/s}$, pulssin pituus ${{lp}}\\,\\text{m}$<br>$t = {{t}}\\,\\text{s}$, pulssi edennyt $x = {{xf}}\\,\\text{m}$<br>Kohdan $P$ suurin poikkeama: poikittain ${{dy}}\\,\\text{cm}$, pitkittäin ${{dx}}\\,\\text{cm}$",
       "lbl_p": "$\\text{kohta } P$"
@@ -1743,7 +1737,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Kaarten kirkkaus kertoo tason. Kuvaaja: taso etäisyyden mukaan. Rengas: mittarin paikka.",
       "lukemat": "Kokonaisteho $P_\\text{kok} = {{Pt}}\\,\\text{mW}$<br>Pallon pinta-ala $A = 4\\pi r^2 = {{A}}\\,\\text{m}^2$<br>Intensiteetti $I = {{I}}\\,\\text{W/m}^2$<br><strong>Intensiteettitaso $L = {{L}}\\,\\text{dB}$</strong>"
     },
     "fy6-3": {
