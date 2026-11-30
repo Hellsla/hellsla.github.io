@@ -222,7 +222,7 @@ Pultin voima on nolla vasta, kun hyppääjä on tuen takana etäisyydellä $x$ n
 **Järkevyys:** Normaalikiihtyvyys $\tfrac{v^2}{r} = \tfrac{(7604\,\text{m/s})^2}{6{,}891 \cdot 10^{6}\,\text{m}} \approx 8{,}39\,\text{m/s}^2$ on sama kuin gravitaatiovoima jaettuna massalla, $33{,}6\,\text{N} : 4{,}0\,\text{kg}$. Avaruusasema ISS kiertää hieman alempana noin puolessatoista tunnissa, joten noin $95\,\text{min}$ on uskottava.
 
 ### c)
-**Kysytty:** kameran voimakuvio, sen nopeus ja kiihtyvyys sekä syy, miksi kamera leijuu
+**Kysytty:** kameran voimakuvio, sen nopeus Maan suhteen ja kiihtyvyys sekä syy, miksi kamera leijuu
 **Periaate:** Kamera kiertää Maata samalla radalla ja samalla nopeudella kuin satelliitti. Satelliitti ei koske kameraan, ja satelliitin sisällä ei ole ilmavirtaa, joten ainoa kameraan vaikuttava voima on Maan gravitaatio. Newtonin II lain mukaan kiihtyvyys osoittaa kokonaisvoiman suuntaan.
 
 <svg data-fig="fy5-k3-fbd" viewBox="0 0 600 340" role="img" aria-label="Mallikuvio: kameran voimakuvio, kun kamera on satelliitin mukana radan ylimmässä kohdassa. Kamera on suorakulmio, jonka läpi kulkee ohut katkoviivalla piirretty kaareva rata. Ainoa voima on kameran keskipisteestä alas kohti Maan keskipistettä osoittava gravitaatiovoima F. Kameran vieressä ohut sininen nopeusnuoli osoittaa vaakasuoraan radan suuntaan ja ohut oranssi kiihtyvyysnuoli alas kohti Maan keskipistettä." style="max-width:100%;font-size:24px">
@@ -236,7 +236,7 @@ Pultin voima on nolla vasta, kun hyppääjä on tuen takana etäisyydellä $x$ n
 
 **Mallivastaus:** Kameraan vaikuttaa vain Maan gravitaatiovoima $\overline{F}$ kohti Maan keskipistettä.
 
-Kameran nopeus $\overline{v}$ on radan tangentin suuntainen, ja sen kiihtyvyys $\overline{a}$ eli normaalikiihtyvyys osoittaa gravitaatiovoiman suuntaan kohti Maan keskipistettä.
+Kameran nopeus Maan suhteen $\overline{v}$ on radan tangentin suuntainen, ja sen kiihtyvyys $\overline{a}$ eli normaalikiihtyvyys osoittaa gravitaatiovoiman suuntaan kohti Maan keskipistettä.
 
 Gravitaatio ei ole kadonnut, vaan se on radalla lähes yhtä suuri kuin maanpinnalla.
 
@@ -363,7 +363,7 @@ Vaaka-akselilla on langan pituus $l\ (\text{m})$ ja pystyakselilla $T^2\ (\text{
   <foreignObject x="285.5" y="324" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 4{,}02\,\text{s}^2/\text{m}$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet asettuvat lähes suoralle, joten jaksonajan neliö on suoraan verrannollinen pituuteen, kuten heilurin malli ennustaa. Suora piirretään pisteiden joukon keskeltä, ja pisteitä ei yhdistetä murtoviivaksi, koska mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Kun suoraa jatketaan pystyakselille, se leikkaa sen hieman origon yläpuolella, noin kohdassa $0{,}09\,\text{s}^2$.
+**Mallivastaus:** Pisteet asettuvat lähes suoralle, joten jaksonajan neliö riippuu lineaarisesti mitatusta langan pituudesta $l$. Heilurin mallin mukaan $T^2$ on suoraan verrannollinen heilurin pituuteen $L$, ja mitattu $l$ eroaa siitä lisäyksellä. Suora piirretään pisteiden joukon keskeltä, ja pisteitä ei yhdistetä murtoviivaksi, koska mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Kun suoraa jatketaan pystyakselille, se leikkaa sen hieman origon yläpuolella, noin kohdassa $0{,}09\,\text{s}^2$.
 
 ### c)
 **Annettu:** b-kohdan suora
