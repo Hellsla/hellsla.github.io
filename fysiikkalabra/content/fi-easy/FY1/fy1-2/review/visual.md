@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 0966d098aee02946
+VERDICT: PASS
+CONTENT-HASH: b74aea10f0a5ec54
 
 ## Blocking
-- [Major] inquiry.json (fi-easy), Ennuste 2, the feedback of the "Sekunteina" option (new text) — a plain quantity: "$6{,}68$ AU:na" has the number in maths and the unit AU outside it — breaks the standing rule (teacher 2026-11-01) that the whole quantity, number and unit, is one formula, and it is the only such quantity in the new text — write "$6{,}68\,\text{AU}$:na" (checked in the page: Ennusta capture shows the prediction, the feedback itself is in inquiry.json line 102).
+- none
 
 ## Polish
-- [Minor] none.
+- [Minor] lesson.md, Yksikkö kertoo kaavan oikeellisuuden — gap between h3 and first paragraph larger than elsewhere; shared component, no lesson change.
 
 ## Checked
-- Delta: fy1-2-open-ennusta-1280 (Ennuste 2 with (AU) explained in the prompt, options, KaTeX), fy1-2-stage-selita-390-4 (Merkitsevät numerot in two short paragraphs, plain and fluent, 230 V and 10 min in maths). Subsection Yksikkö kertoo kaavan oikeellisuuden read in source only (not in a capture I opened); Koe 1 and koe-2 reorder not captured separately.
+- Delta: fy1-2-theory-1280-4 (Merkitsevät numerot tail, the new subsection in short plain sentences, formulas inline, figure row intact), fy1-2-open-ennusta-1280 (Ennuste 2 with (AU) explained in the prompt, options, KaTeX).
+- The earlier Major ($6{,}68\,\text{AU}$:na) is fixed in inquiry.json. No figures changed.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

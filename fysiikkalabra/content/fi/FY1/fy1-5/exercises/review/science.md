@@ -1,17 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: f59b521b9d2bcb3b
+VERDICT: PASS
+CONTENT-HASH: a1917c605c177798
 
 ## Blocking
-- solutions.md:99 (fy1-5-L3-01, Vastaus) — A: the line reads "$7{,}9\,\text{a}$ … kolme merkitsevää numeroa", but 7,9 has two significant figures. The reason given (40,0 AU, 60,0 AU and 12,0 km/s all have three figures; the difference 20,0 AU also has three) supports three. The answer and its stated precision contradict each other. — Write $7{,}90\,\text{a}$ in the Vastaus and Järkevyys lines and set `answer` 7.90 in exercises.json, or keep 7,9 and give a real reason for two figures.
 
 ## Polish
-- solutions.md (fy1-5-L3-01, Periaate) — "Auringon vetovoima hidastaa sitä hieman": at 40–60 AU the slowdown over 7,9 a is about 0,6 km/s, about 5 % of 12,0 km/s, which is more than at Voyager's distance. "Hieman" is still fair, and the task states the assumption, so this is no error. A later author should not reuse the claim that the slowdown is negligible.
+- lessons/FY1/fy1-5/answers.py (L3-01 comment) — "7,90 years -> 7,9 years" contradicts the solution's three-figure answer 7,90 a. — Write "-> 7,90 a".
+- solutions.md:100 (fy1-5-L3-01, Järkevyys) — it closes with "sopii tulokseen $7{,}9\,\text{a}$" after the answer has been given as 7,90 a. — Use $7{,}90\,\text{a}$, or say "noin 8 a".
 
 ## Checked
-- One script recomputed L3-01: 20,0 AU · 149 597 870,7 km = 2,9920·10⁹ km; ÷ 12,0 km/s = 2,4933·10⁸ s; ÷ 31 557 600 s/a = 7,9008 a. answers.py gives 7.900784, the same.
-- `unit` "a" is the SI-accepted year symbol, used the same way in the task text. Tolerance 0.02 holds 7,90 and 7,9.
-- The Kaava step starts from Δs = s − s0 and v = Δs/t and solves symbolically to t = (s − s0)/v before any number is substituted.
-- The Järkevyys step is a real check: 12 km/s · 3,16·10⁷ s ≈ 3,8·10⁸ km ≈ 2,5 AU per year, so 20 AU takes about 8 a.
-- The task is a fictional probe and no longer repeats the worked example's Voyager data. There is no invented "measured" value: the task calls the result a model value.
-- The rest of answers.py was rerun: every other answer is unchanged from the version I passed.
+- The previous blocking item is fixed: the Vastaus is now $7{,}90\,\text{a}$ with three significant figures, which the data 40,0 AU, 60,0 AU and 12,0 km/s support. `answer` 7.9 (the same number as 7,90 in JSON), tolerance 0.02.
+- One script recomputed L3-01 with my own formula: $t = (s-s_0)\cdot\text{AU}/v/\text{a} = 20{,}0 \cdot 149\,597\,870{,}7\,\text{km} / 12{,}0\,\text{km/s} / 31\,557\,600\,\text{s} = 7{,}9008\,\text{a}$. answers.py gives 7.900784.
+- The intermediate values 2,9920·10⁹ km and 2,4933·10⁸ s are right. The Kaava step solves $t = (s-s_0)/v$ before any number.
+- Järkevyys is a real check: 2,5 AU per year gives about 8 a.
+- The task states the constant-speed assumption and calls the result a model value. The probe is fictional, so no invented measurement is given.
+- Every answer in exercises.json in fi, en and fi-easy (22 each) agrees with answers.py within its tolerance. L3-01 has the same answer, unit and tolerance in all three languages.
 - The hash was the same at the start and at the end.

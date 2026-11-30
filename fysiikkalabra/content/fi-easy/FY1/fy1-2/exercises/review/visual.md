@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f20af8155b99597a
+CONTENT-HASH: 2c8b213cb17b21fc
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md Kysytty (L3-01, L3-02) — the claims are in straight quotes " — use ”…”.
+- [Minor] solutions.md Kysytty (L3-01, L3-02) — the claims are in straight quotes — use ”…” (carried from the previous report).
 
 ## Checked
-- Delta: from the lesson review/shots folder (current for the exercise hash): open-exercises-1280-1 to -4 (L1-02 and L1-03 area with 2-2, 2-4, 2-5, 2-6), L2-1280-5, -6, -7, -8 (2-16, 2-18 BIPM), L3-1280-1 and -2 (2-19 and 2-20 with the new parts a and b, Mallivastaus b and Itsearviointi b). Not opened: the L2-07 bucket solution (one word added to the text and Annettu).
-- New parts a)/b) read as situation then questions, each its own paragraph; model answers and self-assessment lists sit inside the solution card, no clipping or overflow; 3,844·10^5 km and 0,80 m set correctly; no figure changed.
+- Delta (lesson shots folder): open-exercises-L2-1280-8 (2-18 BIPM: Planck-constant paragraph in Mallivastaus a) before Itsearviointi a), Kaava, Muunnokset, Sijoitus rows aligned, no clipping). L1-02 Järkevyys read in source ($3{,}844\cdot10^{5}\,\text{km}$, $4\cdot10^{5}\,\text{km}$).
+- L2-07 solution not in an open capture; judged from source only.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fdc4534bb9bedf34
+CONTENT-HASH: 602b061b2c235e7b
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json L3-01 and solutions.md Kysytty (L3-01, L3-02) — the student claim is in straight quotes " in the Kysytty line (it breaks across a line) while L2-07 uses ”…” — use ”…” everywhere.
+- [Minor] exercises.json 2-17 (L2-07) — the student's claim is in straight quotes " " while other tasks use ”…” — use ”…” (carried from the previous report).
 
 ## Checked
-- Delta: from the lesson review/shots folder (current for the exercise hash): open-exercises-1280-1 to -4 (L1-02 and L1-03 area with 2-2, 2-4, 2-5, 2-6), L2-1280-5, -6, -7, -8 (2-16, 2-18 BIPM), L3-1280-1 and -2 (2-19 and 2-20 with the new parts a and b, Mallivastaus b and Itsearviointi b). Not opened: the L2-07 bucket solution (one word added to the text and Annettu).
-- New parts a)/b) read as situation then questions, each its own paragraph; model answers and self-assessment lists sit inside the solution card, no clipping or overflow; 3,844·10^5 km and 0,80 m set correctly; no figure changed.
+- Delta (L1-02 Järkevyys, lesson shots folder): open-exercises-1280-1 (2-2 solution: $3{,}844\cdot10^{5}\,\text{km}$ and $4\cdot10^{5}\,\text{km}$ set correctly), -2, L2-1280-4 to -9 (2-15, 2-16, 2-18 BIPM with Mallivastaus a/b, Itsearviointi, Kaava, Muunnokset in the card), stage-exercises-390-1 (2-17 task text).
+- L2-07 (2-17) solution is not in any open-solution capture (the core card is captured closed); its source (Muunnokset, Sijoitus, Vastaus) reads well and the formulas are set as one inline chain each. Judged from source only.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
