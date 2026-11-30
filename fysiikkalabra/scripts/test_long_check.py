@@ -38,13 +38,14 @@ expect("only calc parts with one answer and a tolerance of at most 5 % have a fi
 expect("a continuation (b of s1 starts from a's time, c of s3 from a's graph) has none", ("fy9-liike-s1", "b") not in got and ("fy9-liike-s3", "c") not in got and ("fy9-liike-s6", "b") not in got)
 expect("a list answer (s2 b) and a graph or word part have none", ("fy9-liike-s2", "b") not in got and ("fy9-liike-s3", "a") not in got and ("fy9-liike-s1", "d") not in got)
 t0, p0 = data["tasks"][0], data["tasks"][0]["parts"][0]
-expect("no field outside the flagged units, on a course's Sovella page or in an exam", not practice.long_check_field("units/fy9-voimat", t0, p0, sols) and not practice.long_check_field("FY1", t0, p0, sols) and not practice.long_check_field("FY1/koe", t0, p0, sols) and not practice.long_check_field("units/fy9-harjoituskoe", t0, p0, sols))
+expect("no field outside the flagged units, on a course's Sovella page or in an exam", not practice.long_check_field("units/fy9-koe", t0, p0, sols) and not practice.long_check_field("units/fy14-fotoni", t0, p0, sols) and not practice.long_check_field("FY1", t0, p0, sols) and not practice.long_check_field("FY1/koe", t0, p0, sols) and not practice.long_check_field("units/fy9-harjoituskoe", t0, p0, sols))
 expect("a part with \"check\": false has none", not practice.long_check_field(UNIT, t0, dict(p0, check=False), sols))
 page = (SITE / "fy9-liike.html").read_text()
 forms = re.findall(r'<form class="check long-check"[^>]*>', page)
 expect(f"the page has {len(got)} hidden fields, each with data-answer, data-tol, data-unit", len(forms) == len(got) and all(" hidden " in f and "data-answer=" in f and "data-tol=" in f and "data-unit=" in f for f in forms), len(forms))
-expect("no other page of the site carries a long field", not [f.name for f in SITE.glob("*.html") if f.name != "fy9-liike.html" and 'long-check' in f.read_text(errors="ignore") and not f.name.startswith("fy9-liike")], "")
-expect("exam pages (minikoe, practice exam) hold none", not [f.name for f in SITE.rglob("*.html") if re.match(r"fy9-(minikoe|harjoituskoe)", f.name) and "long-check" in f.read_text(errors="ignore")])
+FLAGGED = {u[len("units/"):] if u.startswith("units/") else u for u in practice.LONG_CHECK_UNITS}
+expect("no page outside the flagged units' Sovella pages carries a long field", not [f.name for f in SITE.glob("*.html") if 'long-check' in f.read_text(errors="ignore") and f.name.removesuffix("-sovella.html").removesuffix(".html") not in FLAGGED], "")
+expect("exam pages (minikoe, practice exam) hold none", not [f.name for f in SITE.rglob("*.html") if re.match(r"fy9-(minikoe|harjoituskoe|koe)", f.name) and "long-check" in f.read_text(errors="ignore")])
 
 for lang in ("en", "fi-easy"):
     pg_ = SITE / lang / "fy9-liike.html"
