@@ -70,7 +70,7 @@
   // the answer controls of the page (teacher 2026-11-06 evening: numbers, choices, written answers, also of Itsearvio's
   // tasks). Not answers: the self-assessment scales (sa-rate, rubric points), the "Olen tehnyt ratkaisun" ticks and the
   // criteria an explanation is checked against (self-assessment marks), the solution editor's own fields.
-  const CONTROLS = 'form.check, fieldset.choice, fieldset.tf, fieldset.order, textarea, .experiment table.exp-table, .revise';   // an exercise's data table is part of its statement
+  const CONTROLS = 'form.check:not(.long-check), fieldset.choice, fieldset.tf, fieldset.order, textarea, .experiment table.exp-table, .revise';   // an exercise's data table is part of its statement
   const TASK = '#exercises li[id], #exercises div.practice-task[id], .activity[id]';
   const hostOf = (el) => el.closest(TASK);
   const own = (t, sel) => [...t.querySelectorAll(sel)].filter((x) => hostOf(x) === t && !x.closest('.pad, .pad-saved, .rich-text-editor, .sa-rate, .rubric, .palautus') && !(x.matches('textarea') && (x.readOnly || x.closest('.justify'))));

@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: bd35edaade0b83e8
+CONTENT-HASH: 147b6688ecad4343
 
 ## Blocking
 
 ## Polish
-- [Minor] Block 2 (thicker string) — "thicker" implies same material, so mass per unit length is larger; the paragraph above says so ("heavy"), the question could say "paksumpi ja raskaampi" (for science: confirm).
-
-## Vanhan sisällön löydökset
-- none noted
+- [Minor] sim canvas — the removed note ("Blue: displacement now, dashed: extreme positions, N node, A antinode, dots: frequencies you tried") is gone. The A/N markers and the dots are self-explanatory, but the dashed extreme positions are no longer explained anywhere. If the closed Käyttöohje box does not cover them, add one sentence there (no interface text added).
 
 ## Checked
-- Three Pysähdy ja mieti blocks (after the node/antinode figure, after Soitin ja sävelkorkeus, after the tube figure) at 1280 px in theory-1280-1/-4 (and -3 in fi) and at 390 px (fi selita-390-2); closed state renders as a compact green-ruled card, maths and units in LaTeX, no clipping, spacing to neighbours fine.
-- Texts of all three questions/answers read: each is answerable from the paragraph just read, wording clear, physics presentation consistent (lambda = 2 * 0.30 m, 3 * 100 Hz, f_1 = v/2L), nothing given away that later chapter asks.
-- Opened-answer state not in the captures; layout check at 360 px is clean per packet (limit stated, not blocking).
+- Delta: removal of the sim's note line, plus the four re-approved pictures (hero, kieli, putket, solmut).
+- sim-390 and sim-1280: canvas, graph axes with units, readout and controls render cleanly. Nothing is clipped, and the lead text under the sim is intact.
+- intro-1280: the hero illustration (guitar in its case) reads well, with no text and a clear subject.
+- fig-3, fig-4 and fig-5 at 390 px: nodes, antinodes, λ/2 and λ/4 brackets and the L = n·λ/2 labels are legible, in LaTeX, with no overlaps.
+- theory-1280-1: layout, figures beside their paragraphs and the Stop and think block survived.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

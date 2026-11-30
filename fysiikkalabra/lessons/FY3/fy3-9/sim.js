@@ -54,7 +54,6 @@ new p5((p) => {
     p.createCanvas(600, 400).parent('sim-root');
     const controls = p.createDiv('').parent('sim-root').class('controls');
     readout = p.createDiv('').parent('sim-root').class('readout');
-    p.createP(__('valahdys_on_hiukkasen')).parent('sim-root').class('note');
     table = p.createDiv('').parent('sim-root').class('sim-table');
     const btns = p.createDiv('').parent(controls).style('display', 'flex').style('flex-wrap', 'wrap').style('gap', '.5rem');
     button(btns, __('tallenna_mittaus'), () => {

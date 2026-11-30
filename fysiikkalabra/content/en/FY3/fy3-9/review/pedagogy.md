@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 45d05b6417e9fd20
+CONTENT-HASH: fa6b1da7736915ff
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json exp-1 — the simulation computes p from pV/T = constant, so Koe 1 shows the law's consequence, not evidence for it. The text already says so (calc, pred-3 feedback, johtopäätös model) and the noisy ruisku item supplies the real-data role; keep, but a counted-collision pressure would be stronger.
-- inquiry.json pred-2 option "200 ml" — a student who sees 20 → 80 °C may not meet the "four times" error often; fine, but the 110 ml distractor's feedback could name the linear-in-°C idea more simply.
-- lesson.md Kaava — iso-processes figure sits under Ydinajatus before isobaric/isochoric are derived; acceptable, no change needed if the teacher agrees.
+- inquiry.json exp-1 intro — the goal "calculate a new column 1/V and plot p against it" is met only on paper. The student records three rows and is never told to tick "Plot p as a function of 1/V", although the sim has that option. Add one sentence at the end of the intro: after recording, tick the box and see where the points lie. Then johtopaatos asks about the straight line from something the student has seen.
+- inquiry.json johtopaatos prompt — five questions in one explain task (dependence, pV, 1/V graph, model against data, the deviating row). That is a lot for a phone. Split the prompt into two sentences with the order of the criteria, or drop the "why does the simulation follow the law exactly" part into the model answer only.
+- exp-1 captures (390 and 1280) — the box "Prediction 1" shows "You have not answered yet: go to the prediction" twice, with identical links, because predictions 1 and 3 both point to exp-1. Label each line with its own prediction title.
+- lesson.md "Worked example" — it repeats the hook and reflect numbers (101 kPa to 78 kPa, 0.80 l). A student who has done reflect has already solved it. Use a different quantity in reflect (for example an 0.50 l bag), or leave reflect optional, which it already is.
+- inquiry.json pred-2 option 1 feedback — "the zero of the Celsius scale is only the freezing point of water" is a good repair, but it says nothing about why V is proportional to T. Add "the volume is zero at 0 K in the model", with a pointer to the absolute-zero figure.
 
 ## Checked
-- Path: hook (bag swells), kertaus p = F/A (optional), 3 predictions (2 core), 2 experiments with locked variables, ruisku interpret, conclusion `after` exp-1, theory, example, checks, exit ticket; about one hour.
-- Predictions have misconception distractors (unchanged p, linear drop, Celsius ratio, linear per degree); feedback repairs, no answer before commitment.
-- Slot goals met: Boyle verified, 1/V column and straight line, p = k/V in check-2.
-- Ruisku table rows give pV 5040 except one (5430); the explain criteria are observable and match the question.
-- Worked example has seven staged steps, symbolic first, check by pV; no repeat in tasks.
-- Figures (boyle-graphs 390 px capture) legible, curve vs line pair teaches the point; sim 390 px readable, text behind boxes.
-- Finnish and terms (isoterminen, kelvinlämpötila) correct; case after number+unit correct.
-- Translations match the Finnish structure (same ids, correct flags, numbers, 7 stages, 5 figures).
+- Learning path: the hook answers itself only after pred-1 and exp-1; the opening question is answered in Key idea and in reflect and the worked example. Prior knowledge (p = F/A, kelvin proportionality, γ of air) is used and tied back in exp-2.
+- Predictions can be argued from the micro model. Each wrong option names a real misconception (same p, linear, double effect, Celsius ratio, 1 ml per degree) and its feedback repairs it. Reveal is gated on experiments, and the experiments (volume 50, 25, 100 ml; 20 and 80 °C) can refute them.
+- Variable control: exp-1 locks mode and θ, exp-2 locks mode, and each varies one parameter. The measure columns (pV, V/T) show the constant.
+- Model values and measurements are kept apart: the sim says it computes from pV/T, and the syringe table is labelled as invented, with one row (30 ml, pV 5430) that really deviates. The distractors match the data.
+- Syringe task: it checks the reason (warming), not only the row. The leak option is refuted by pV being larger.
+- Example: seven stages, one step each, with a reasonableness check. Exercises, transfer (siirto) and the checks have hints, mistake values and follow-ups. The exit ticket tests the core idea (p2 = 160 kPa).
+- Workload: one lesson (two predictions on the core path, two experiments, one data task); retrieval, pred-3, reflect, virhe and siirto are optional.
+- Captures: exp-1 at 390 and 1280 px are readable, the sim sits beside the experiments, and the controls and readout are clear. The figure captions and aria-labels give the data without the answer.
+- Scope: isochoric and absolute-zero material is brief and matches the central contents. The exercise set was not judged here.

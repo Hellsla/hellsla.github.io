@@ -612,6 +612,12 @@ code, o2 = run(t, "review_packet.py", LESSON, "--role", "pedagogy", "--exercises
 expect("... pedagogy packet: the same exercise and list, no answers.py", code == 0 and "whole exercises added" in xp and "The whole set now" in xp and "answers.py (now" not in xp, o2)
 code, o2 = run(t, "review_packet.py", LESSON, "--role", "visual", "--exercises"); xv = (X / "review/packet-visual.md").read_text()
 expect("... visual packet: the same delta", code == 0 and "Mode: **delta**" in xv and "whole exercises added" in xv and "SCOPE: delta added-exercise" in xv, o2)
+import re as _re
+_line = lambda x: (_re.search(r"`(SCOPE: delta added-exercise from [^`]+)`", x) or [None, ""])[1]
+expect("39b: every added-exercise packet gives the exact SCOPE line, which the report parser (what round.py --finish runs) accepts",
+       all(rv.SCOPE_LINE.fullmatch(_line(x)) for x in (xs, xp, xv)), _line(xs))
+expect("39b: ... and names the form, the source of from and base, and that a quoted SCOPE line is not copied",
+       all("<16-hex hash you passed> base <commit" in x and "Never copy a SCOPE line" in x for x in (xs, xp)) and "SCOPE: delta <categories> from <hash> base <commit>" in rv.report_problems.__doc__)
 put(drop=f"{LESSON}-L2-07"); out = ex_scope()   # its solution goes with it
 expect("one exercise replaced (an id removed, another added): delta for all three", out.count(": delta") == 3 and "categories=added-exercise" in out, out)
 def rewrite(ex): ex["level3"][-1]["text"] = "Täysin uusi tehtävä: polkupyörän renkaan ilmanpaine mitataan aamulla ja iltapäivällä, ja tulos selitetään hiukkasmallilla."
