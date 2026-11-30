@@ -80,7 +80,7 @@ An answer is accepted if it deviates by at most $3\,\%$.
 **Formula:** $$\begin{aligned} V &= V_2 - V_1 \\ \rho &= \dfrac{m}{V} \\ &= \dfrac{m}{V_2 - V_1} \end{aligned}$$
 **Conversions:** $V = 50\,\text{ml} - 40\,\text{ml} = 10\,\text{ml} = 10\,\text{cm}^3 = 10 \cdot 10^{-6}\,\text{m}^3 = 1.0 \cdot 10^{-5}\,\text{m}^3$ and $89.0\,\text{g} = 89.0 \cdot 10^{-3}\,\text{kg} = 0.0890\,\text{kg}$.
 **Substitution:** $\rho = \dfrac{0.0890\,\text{kg}}{1.0 \cdot 10^{-5}\,\text{m}^3} = 8900\,\tfrac{\text{kg}}{\text{m}^3}$
-**Answer:** $8.9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, two significant figures, because the volume $10\,\text{ml}$ is read from the scale to about $1\,\text{ml}$.
+**Answer:** $8.9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, two significant figures, because the difference of the readings is about $(10 \pm 2)\,\text{ml}$.
 **Reasonableness:** Estimate: $89\,\text{g} : 10\,\text{cm}^3 \approx 9\,\tfrac{\text{g}}{\text{cm}^3}$, which is $9000\,\tfrac{\text{kg}}{\text{m}^3}$. The result is close to the density of copper, $8960\,\tfrac{\text{kg}}{\text{m}^3}$, so the object may be copper.
 
 ## fy1-7-L2-04
@@ -100,8 +100,16 @@ An answer is accepted if it deviates by at most $3\,\%$.
 **Formula:** $$\begin{aligned} m &= \rho_\text{Al} V_\text{Al} \\ m &= \rho_\text{Cu} V_\text{Cu} \\ \rho_\text{Al} V_\text{Al} &= \rho_\text{Cu} V_\text{Cu} \\ \dfrac{V_\text{Al}}{V_\text{Cu}} &= \dfrac{\rho_\text{Cu}}{\rho_\text{Al}} \end{aligned}$$
 **Conversions:** Not needed: the densities are in the same unit and the mass $m$ cancels.
 **Substitution:** $\dfrac{V_\text{Al}}{V_\text{Cu}} = \dfrac{8960\,\tfrac{\text{kg}}{\text{m}^3}}{2700\,\tfrac{\text{kg}}{\text{m}^3}} = 3.32$
+**Model answer b):** Only the copper object has to be hollow. If both objects were solid and the same size, the copper object would be about $3.3$ times as massive as the aluminium object, because the density of copper is greater. For the masses to be equal, the copper object must have a cavity with no substance in it, so that its volume of substance is smaller than the volume seen from the outer dimensions. The aluminium object can be solid. If both are hollow, the cavity of the copper object must still be relatively larger.
+
 **Answer:** $3.32$ times, three significant figures, because the densities in the table are given to three significant figures ($8.96\,\text{g/cm}^3$ and $2.70\,\text{g/cm}^3$).
 **Reasonableness:** Aluminium is less dense, so a greater volume of it is needed to get the same mass. Multiplying by whole numbers, $3 \cdot 2700 = 8100$ and $4 \cdot 2700 = 10\,800$, so the ratio $8960 : 2700$ is between three and four, closer to three, like $3.32$.
+
+**Self-assessment:** In my answer I
+
+- say that the same mass and a greater density mean a smaller volume of substance, so the copper takes up less volume
+- conclude that of two objects of the same size the copper object must be hollow
+- say that the aluminium object can be solid, and that if both are hollow, the copper object's cavity is relatively larger
 
 ## fy1-7-L3-02
 **Given:** aluminium $V_1 = 100\,\text{cm}^3$, $\rho_1 = 2.70\,\tfrac{\text{g}}{\text{cm}^3}$ and iron $V_2 = 50\,\text{cm}^3$, $\rho_2 = 7.87\,\tfrac{\text{g}}{\text{cm}^3}$; the volumes add up
@@ -110,8 +118,16 @@ An answer is accepted if it deviates by at most $3\,\%$.
 **Formula:** $$\begin{aligned} m_i &= \rho_i V_i \\ \bar{\rho} &= \dfrac{m_1 + m_2}{V_1 + V_2} \\ &= \dfrac{\rho_1 V_1 + \rho_2 V_2}{V_1 + V_2} \end{aligned}$$
 **Conversions:** Not needed: all quantities are in the units $\text{g}$ and $\text{cm}^3$.
 **Substitution:** The masses are $m_1 = 2.70\,\tfrac{\text{g}}{\text{cm}^3} \cdot 100\,\text{cm}^3 = 270\,\text{g}$ and $m_2 = 7.87\,\tfrac{\text{g}}{\text{cm}^3} \cdot 50\,\text{cm}^3 = 393.5\,\text{g}$, so $\bar{\rho} = \dfrac{270\,\text{g} + 393.5\,\text{g}}{150\,\text{cm}^3} = 4.42\,\tfrac{\text{g}}{\text{cm}^3}$
+**Model answer b):** The result is too large. The mean treats both substances equally, but there is twice as much aluminium by volume. So the average density must be closer to the density of aluminium, $2.70\,\tfrac{\text{g}}{\text{cm}^3}$, than to that of iron, $7.87\,\tfrac{\text{g}}{\text{cm}^3}$, that is, below the midpoint $5.3\,\tfrac{\text{g}}{\text{cm}^3}$. The correct value $4.42\,\tfrac{\text{g}}{\text{cm}^3}$ is indeed below it. Air bubbles increase the volume of the object, but their mass is almost zero. Since $\bar{\rho} = m : V$, and the mass stays the same while the volume grows, the average density decreases.
+
 **Answer:** $4.42\,\tfrac{\text{g}}{\text{cm}^3}$, three significant figures like the densities in the table, $2.70\,\text{g/cm}^3$ and $7.87\,\text{g/cm}^3$. The volumes $100\,\text{cm}^3$ and $50\,\text{cm}^3$ are exact values, so they do not limit the precision.
 **Reasonableness:** The result is between the densities of aluminium and iron, and closer to aluminium, because there is twice as much aluminium by volume. The ordinary mean of the two densities, $5.3\,\tfrac{\text{g}}{\text{cm}^3}$, would be too large.
+
+**Self-assessment:** In my answer I
+
+- say that the result is too large
+- explain that there is twice as much aluminium by volume, so the average density must be closer to the density of aluminium than that of iron
+- say that air bubbles increase the volume but not the mass, so the average density decreases
 
 ## fy1-7-L3-03
 **Given:** mass of the wire $m = 0.50\,\text{kg}$, diameter $d = 1.0\,\text{mm}$, so radius $r = 0.50\,\text{mm}$; from the table $\rho = 8960\,\tfrac{\text{kg}}{\text{m}^3}$
@@ -186,7 +202,7 @@ The line does not pass through the origin, because the balance also shows the ma
 **Answer:** The student divided the mass by the reading $72\,\text{ml}$ after the object was lowered in, not by the difference of the readings, so the volume was six times too large and the density too small. The correct density is $8.9\,\tfrac{\text{g}}{\text{cm}^3}$, two significant figures, because the volume $12\,\text{ml}$ is a two-figure number.
 
 In the table the density of copper is $8.96\,\tfrac{\text{g}}{\text{cm}^3}$, so the object may be copper, not plastic.
-**Reasonableness:** The result $8.9\,\tfrac{\text{g}}{\text{cm}^3}$ is over eight times the density of water, which fits a metal. The difference of the readings is smaller than either reading, so the difference has relatively more uncertainty: if the error of each reading is $1\,\text{ml}$, the volume is $12 \pm 2\,\text{ml}$ and the density can be about $7.6\text{–}10.7\,\tfrac{\text{g}}{\text{cm}^3}$.
+**Reasonableness:** The result $8.9\,\tfrac{\text{g}}{\text{cm}^3}$ is over eight times the density of water, which fits a metal. The difference of the readings is smaller than either reading, so the difference has relatively more uncertainty: if the uncertainty of each reading is $1\,\text{ml}$, the volume is $12 \pm 2\,\text{ml}$ and the density can be about $7.6\text{–}10.7\,\tfrac{\text{g}}{\text{cm}^3}$.
 
 ## fy1-7-L3-04
 **Given:** mass of the object $m = 113\,\text{g}$, readings of the measuring cylinder $V_1 = 50.0\,\text{ml}$ and $V_2 = 62.0\,\text{ml}$, volume of the air bubble $V_\text{b} = 2.0\,\text{ml}$; from the table the density of copper $8.96\,\tfrac{\text{g}}{\text{cm}^3}$ and of lead $11.3\,\tfrac{\text{g}}{\text{cm}^3}$
@@ -279,21 +295,9 @@ Object B would float in water and the others would sink. The order by mass would
 | Uranus | $86.8$ | $51\,118$ | $1270$ |
 | Neptune | $102$ | $49\,528$ | $1638$ |
 
-**Find:** a) a table of four planets; b) the graph $\rho(d)$ and its relationship; c) the mean density $\rho = \dfrac{m}{V}$ of the Earth and Saturn and the comparison with NASA's values; d) an evaluation of the claim
+**Find:** a) the mean density $\rho = \dfrac{m}{V}$ of the Earth and Saturn and the comparison with NASA's values; b) an evaluation of the claim with the table
 
-**Principle:** The mean density is the mass of the whole planet divided by its volume. When the planet is taken to be a sphere, its volume follows from its diameter. The graph shows whether density depends on size. The claim is about every planet, so a single clear exception refutes it as a general rule.
-
-**Model answer a):** For example the Earth, Mars, Saturn and Neptune: their rows are in the table above. Any other choice is as good, as long as it includes the Earth and Saturn.
-
-**Reading the graph:** The diameter $d$ in kilometres goes on the horizontal axis and the mean density $\rho$ in $\text{kg/m}^3$ on the vertical axis. The points are not joined, because they are different planets, not successive measurements of one quantity.
-
-**Model answer b):** The points fall into two groups. The small rocky planets ($d < 13\,000\,\text{km}$) are dense, $\rho \approx 3900$–$5500\,\text{kg/m}^3$.
-
-The giant planets ($d > 49\,000\,\text{km}$) are much less dense, $\rho \approx 690$–$1640\,\text{kg/m}^3$.
-
-The graph has no single rising or falling curve on which the points lie.
-
-Even within the groups the order does not follow size: Mercury is the smallest planet but almost as dense as the Earth, and the smallest giant, Neptune, is the densest giant.
+**Principle:** The mean density is the mass of the whole planet divided by its volume. When the planet is taken to be a sphere, its volume follows from its diameter. The claim is about every planet, so a single clear exception refutes it as a general rule.
 
 **Formula:** $$\begin{aligned} \rho &= \dfrac{m}{V} \\ V &= \dfrac{\pi d^3}{6} \\ \rho &= \dfrac{m}{\pi d^3 / 6} \\ &= \dfrac{6m}{\pi d^3} \end{aligned}$$
 
@@ -315,7 +319,7 @@ $$\begin{aligned}
 &\approx 619\,\text{kg/m}^3
 \end{aligned}$$
 
-**Model answer c):** The Earth's calculated mean density differs from NASA's value $5514\,\text{kg/m}^3$ by only about $0.4\,\%$.
+**Model answer a):** The Earth's calculated mean density differs from NASA's value $5514\,\text{kg/m}^3$ by only about $0.4\,\%$.
 
 Saturn's calculated value is about $10\,\%$ smaller than NASA's $687\,\text{kg/m}^3$.
 
@@ -329,7 +333,7 @@ NASA divides the mass by the planet's true volume.
 
 The Earth is also slightly flattened by its rotation, but much less than Saturn, because it spins more slowly. The Earth's small difference comes mostly from this flattening.
 
-**Model answer d):** The claim is wrong.
+**Model answer b):** The claim is wrong.
 
 The four largest planets are the least dense in the data, and the largest planet, Jupiter, is about four times less dense than the Earth.
 
@@ -345,6 +349,13 @@ Data on eight planets would also not be enough for a general law, even if it sho
 
 **Reasonableness:** The Earth's mean density is greater than that of surface rock, about $3000\,\text{kg/m}^3$, because inside the Earth there is a dense iron core. Saturn's mean density is less than that of water, $1000\,\text{kg/m}^3$, which fits a planet made mostly of hydrogen and helium.
 
+**Self-assessment:** In my answer I
+
+- calculated the mean density of the Earth and Saturn with $\rho = 6m : (\pi d^3)$ and converted the mass and diameter to SI units
+- compared the results with NASA's values and said that the Earth's difference is small and Saturn's about $10\,\%$
+- explained Saturn's larger difference by the flattening caused by rotation: a sphere calculated from the equatorial diameter is too large
+- refuted the claim with counterexamples from the table, for example large but sparse Jupiter and small but dense Mercury
+
 ## fy1-7-L2-10
 **Given:** masses and volumes of the aluminium block read in the simulation. Example measurement on 16 November 2026; your own numbers depend on the masses you chose.
 
@@ -358,15 +369,9 @@ Data on eight planets would also not be enough for a general law, even if it sho
 
 A check point not used for the model: at the volume $V_\text{pred} = 9.26\,\textsf{l}$ the simulation showed the mass $25.00\,\text{kg}$.
 
-**Find:** a) the table of measurements and the graph $m(V)$; b) the model and the density $\rho$ of aluminium in $\text{kg/m}^3$; c) the prediction $m_\text{pred}$ and its check; d) whether a material can be identified from its density alone
+**Find:** a) the model and the density $\rho$ of aluminium in $\text{kg/m}^3$; b) the prediction $m_\text{pred}$, its comparison with the simulation's value and whether a material can be identified from its density alone
 
 **Principle:** For objects of one substance the mass is directly proportional to the volume, $m = \rho V$. The points of the mass–volume graph then lie on a line through the origin whose slope is the density of the substance.
-
-**Model answer a):** The mass is read in the field Mass of the control panel and the volume in the field Volume.
-
-The water level reading of the pool is not used, because a floating block is not entirely under water, and then the rise of the water level is not the block's volume.
-
-Aluminium sinks, so for it the rise of the water level would equal the volume of the block.
 
 **Reading the graph:** The volume $V$ in litres goes on the horizontal axis and the mass $m$ in kilograms on the vertical axis, both axes starting from zero.
 
@@ -374,7 +379,7 @@ The points lie on a line through the origin.
 
 The slope is read from two points of the line far apart, for example the origin and the point $(7.41\,\textsf{l};\ 20.00\,\text{kg})$, or it is given by a fit: $k = 2.70\,\tfrac{\text{kg}}{\textsf{l}}$.
 
-**Model answer b):** The model is $m = kV$ with $k = 2.70\,\tfrac{\text{kg}}{\textsf{l}}$. The slope is the density of aluminium, $\rho = k$. The ratios $\dfrac{m}{V}$ are the same on every row to three figures, so the density does not depend on the size of the block. The small variation in the fourth figure comes from rounding the volume reading to $0.01\,\textsf{l}$.
+**Model answer a):** The model is $m = kV$ with $k = 2.70\,\tfrac{\text{kg}}{\textsf{l}}$. The slope is the density of aluminium, $\rho = k$. The ratios $\dfrac{m}{V}$ are the same on every row to three figures, so the density does not depend on the size of the block. The small variation in the fourth figure comes from rounding the volume reading to $0.01\,\textsf{l}$.
 
 **Formula:** $$\begin{aligned} \rho &= \dfrac{m}{V} \\ m &= \rho V \\ m_\text{pred} &= \rho V_\text{pred} \end{aligned}$$
 
@@ -386,7 +391,7 @@ $$\begin{aligned}
 &= 2.70\cdot10^{3}\,\dfrac{\text{kg}}{\text{m}^3}
 \end{aligned}$$
 
-**Substitution:** The prediction of part c):
+**Substitution:** The prediction of part b):
 
 $$\begin{aligned}
 m_\text{pred} &= \rho V_\text{pred} \\
@@ -394,9 +399,9 @@ m_\text{pred} &= \rho V_\text{pred} \\
 &\approx 25.0\,\text{kg}
 \end{aligned}$$
 
-**Model answer c):** The simulation showed the mass $25.00\,\text{kg}$, so the prediction was right to three significant figures. The model works outside the measured range too, because the ratio of mass to volume is a constant characteristic of the substance.
+**Model answer b):** The simulation showed the mass $25.00\,\text{kg}$, so the prediction was right to three significant figures. The model works outside the measured range too, because the ratio of mass to volume is a constant characteristic of the substance.
 
-**Model answer d):** No. On the scale of the density meter glass (Glass) is at the same place as aluminium, $2.70\,\tfrac{\text{kg}}{\textsf{l}}$, so these two substances have the same density in the simulation.
+**Model answer b), identification:** No. On the scale of the density meter glass (Glass) is at the same place as aluminium, $2.70\,\tfrac{\text{kg}}{\textsf{l}}$, so these two substances have the same density in the simulation.
 
 Density tells which substances are possible, but not always unambiguously which substance it is.
 
@@ -409,3 +414,11 @@ A reliable identification needs other properties, such as colour, transparency, 
 **Answer:** The density of aluminium is $\rho \approx 2.70\cdot10^{3}\,\text{kg/m}^3$, three significant figures like the volume readings.
 
 **Reasonableness:** Aluminium is about $2.7$ times as dense as water, and the aluminium block sinks in the simulation's pool. The result equals the value $2700\,\text{kg/m}^3$ in the density table of the chapter.
+
+**Self-assessment:** In my answer I
+
+- fitted a line through the origin to the points and read the slope from two points far apart
+- gave the density in $\text{kg/m}^3$ and converted litres to cubic metres
+- calculated the prediction with the model and compared it with the given value $25.00\,\text{kg}$
+- said that density alone does not always identify a substance, because for example glass and aluminium have the same density in the simulation or an object can be hollow or a mixture
+
