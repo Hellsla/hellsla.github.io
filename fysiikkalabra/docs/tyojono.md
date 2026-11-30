@@ -39,6 +39,7 @@ katselmoitu sisältö, ja yhdistäminen on opettajan julkaisupäätös. Toteutus
 
 ### 0h. Generoidut tiedostot CI:lle (opettaja 2026-11-17, 0g:n jälkeen)
 `docs/figures/catalog.json`, `docs/assessment/<COURSE>.md` ja `docs/coverage/<COURSE>.md` aiheuttavat saman mainin yhdistys -ristiriidan kuin `site/`. CI generoi ne ja tarkistaa vastaavuuden; `figcat.py find` generoi katalogin tarvittaessa paikallisesti. Ensin suunnitelma, kuten 0g (`docs/audits/2026-11-17-0g-site-suunnitelma.md` osa 9). Jaettu muutos: yksin, 0g:n jälkeen.
+Varattu (suunnitelma): claude/0h-suunnitelma (`docs/audits/2026-11-30-0h-suunnitelma.md`; vain suunnitelma, toteutus opettajan hyväksynnän jälkeen).
 Tehty ja poistettu jonosta: 8q (#690), 8r (#694), kuvan .side-arvio (#775); kohta 22 (#751); kohta 8 (virhekäsityslaatikot #713, sisältö kaikilla kursseilla FY1–FY8, tarkistettu 2026-11-23); kohta 8f (animaatiot FY3 #757, FY4 #761). Muut opettajan päätökset 2026-11-23: fy7-5-simulaation Nopeus-valikon nimi ennallaan; hellsla.github.io:n sitemap.xml:stä poistettu ruukkilab.fi-osoitteet (ruukkilab.fi:llä oma sivukartta).
 
 ## 4. FY10:n tutkimusten ja TVT-ohjeiden korjaukset (opettaja 2026-11-13)
@@ -251,6 +252,7 @@ FY4 ja FY6 tehty (#907). Luonnos muille kursseille (76 riviä) odottaa opettajaa
 - Jaetun kaistan järjestys ("Hyväksyn kaikki" kysymykseen 37 / 26a / 40.3): 37 vaihe 2 (tehty, PR #932) → 26a PR 1 ja PR 2 → 40.3. Itsearvion tekoväittämät (kohta 36) mainitaan Opettajalle-sivun tekstissä myöhemmin, kun muutkin kurssit kuin FY4 ja FY6 on muotoiltu; uusi lause hyväksytään silloin erikseen.
 - "Accept all" ja "I will be afk for two days - go with your suggestions": tekijät jatkavat suositusvaihtoehdoillaan; kohdan 10 nimet (Tauko, Alusta, Nopeus) ja seliterivien poisto ovat jo päätettyjä; sisältötekstit julkaistaan katselmointien PASSilla; uusia käyttöliittymätekstejä ei lisätä ilman opettajaa; kohdan 40 jaetut osat (ennen/jälkeen-kuvat ja pysähdys hyväksyntään) odottavat opettajaa.
 - Kohdan 10 FY3, FY5, FY6 ja FY8 -PR:ien katselmoinnit (täydet science ja pedagogy kaikilla kielillä, visual delta) tehdään ("I pay for reviews", "I'm ok trying to use the quota"); yhdistetään #932:n jälkeen.
+- Laatuauditointi + Major-korjaukset FY2 (opettaja 2026-11-30 koordinaattorin chatissa: "Audit + fix all courses"; raportti `docs/audits/2026-11-30-FY2-quality-audit.md`): Varattu: claude/fy2-quality-audit. Minor-löydökset ja uudet tai muutetut piirrokset odottavat opettajaa 2.12.
 
 ## 38. Pedagoginen viitekehys tekijöille (opettaja 2026-11-28 koordinaattorin chatissa: "Add theoretical framework")
 Opettajan tarkennukset koordinaattorin kysymykseen: paikka "Internal doc for authors"; lähteistä "Yes, checked sources". Tehtävä: `docs/pedagogiikka.md` (suomeksi), sisäinen dokumentti tekijöille ja katselmoijille: mihin pedagogiseen tutkimukseen talon säännöt nojaavat. Jokainen lähde tarkistetaan verkosta ennen kirjaamista (tekijät, vuosi, nimi, julkaisija/lehti, DOI); varmistamattomat vain "tarkistamatta"-listaan. Ei muutu sivusto, sääntötiedostot, skriptit, `.claude/` eikä review-paketit; ei approve-text-kirjausta, opettaja hyväksyy PR:ssä koordinaattorin kautta.
