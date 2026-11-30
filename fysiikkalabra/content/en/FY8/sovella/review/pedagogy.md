@@ -1,18 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: f57bbaca235a7064
+VERDICT: PASS
+CONTENT-HASH: 216bb159e1ef640d
 
 ## Blocking
-- fy8-s3, Yleisiä virheitä / Common mistakes (the new line on b): the example is numerically false. Points r = 2,0 cm and 3,0 cm give d = 1,3 cm (1/sqrt(R) = 1,82 and 2,37, r-intercept -1,31 cm), not 2,4 cm. A student who reads from neighbouring points can only reproduce the mistake with other pairs: r = 5 and 6 cm give d = 2,3 cm, r = 4 and 5 cm give 0,5 cm. Replace the example (e.g. "r = 5,0 cm and 6,0 cm give about 2,3 cm") or say the result depends on the pair. The line is a real mistake in kind; its number is wrong. (Same line in all three language versions.)
+None. The round-1 blocking finding is closed: the fy8-s3 "Yleisiä virheitä" example now uses r = 5,0 and 6,0 cm. Check: 1/sqrt(R) = 3,61 and 4,10 (x10^-2), slope 0,49 per cm, intercept at r = -2,3 cm, so d is about 2,3 cm. The English line carries the same numbers.
 
 ## Polish
-- Workload: five tasks, 24 parts, about 84 points. Heavy for 2 op; acceptable as a pool where the teacher picks, but the intro could say so.
-- fy8-s3 b: rubric accepts 1,0-1,6 cm, answer tolerance 0,25; align them (1,3 +/- 0,3 is 23 %).
-- The experiment competence rests on one part (s3 c); coverage.md shows no gap, but its gaps field is "none at this precision", which does not check this.
+- Workload: five tasks, 24 parts, about 84 points is heavy for 2 op; fine as a pool the teacher picks from. The intro could say so.
+- fy8-s3 b: the rubric accepts 1,0-1,6 cm while the answer tolerance is 0,25 (1,05-1,55 cm); align them.
+- Experimental reasoning rests on one part (s3 c); the coverage gap line ("no gaps at this precision") does not test that.
 
 ## Checked
-- Language: English version matches the Finnish structure, criteria and numbers.
-- Tasks demand independent application: authentic, unfamiliar situations (aurora, MMRTG, GM tube data, early nucleosynthesis, Oklo), source material to interpret, several connected parts of rising demand, no heading or prompt naming the model (s3 b leaves the 1/sqrt(R) linearisation to the student; s2 b and s4 b/c likewise).
-- Rubrics: per-part criteria observable, points match the demand; new graph_read criterion (fitted line, ends of the range) is fair and specific. Esp. s1 d and s5 d test misconceptions (intensity vs photon energy; one example proving safety).
-- Solutions follow the seven-step form, graph tasks show how the graph is read; Hyväksytään myös lines sensible; other common mistakes real.
-- Variety good: seven themes of the course (quantisation, decay, dose, GM data, particle/cosmology, fission); laser/LED chapters not covered, acceptable.
-- docs/coverage/FY8.md: no gaps claimed; consistent with the tasks.
+- Each task demands independent application: an authentic unfamiliar situation (aurora, MMRTG, GM-tube data, early nucleosynthesis, Oklo), source material to interpret, 4-5 connected parts of rising demand. No title or prompt names the model or formula; s3 b gives the r+d model but leaves the linearisation and the reading to the student.
+- Rubrics are fair and observable; points match the demand; the graph_read criterion (ends of the range) is specific. s1 d, s3 d, s4 d and s5 d test real misconceptions (intensity vs photon energy; no signal means no radiation; sensitivity of a model; one example as proof).
+- Worked solutions follow the seven steps with the diagram or graph reading shown; Hyväksytään myös lines are sensible; common mistakes are real.
+- Variety: quantisation, decay and energy, dose, data and graph, particles and cosmology, fission and waste; laser and LED chapters are not covered, which is acceptable.
+- docs/coverage/FY8.md: no gaps claimed, and the tasks fill every competence row.

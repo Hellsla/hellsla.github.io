@@ -1,15 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 56dfbabe27d119b0
+VERDICT: PASS
+CONTENT-HASH: 8156f21ded820453
 
 ## Blocking
-- [Major] fi-easy lesson.md, paragraph "Puoliintumisajan kohdalla …" (theory-1280-3) — the new sentence writes the function name "ln" twice as plain text ("Merkintä ln tarkoittaa …", "painike ln") and the value "2,718" as plain text, while the same symbol is maths everywhere else on the page — NOTES §1: a symbol named in the student's text is inline maths; in new text a plain one is Major, and in the capture the plain "ln" looks like a different typeface and can read as "In" — fix: "Merkintä $\ln$ tarkoittaa luonnollista logaritmia. Laskimessa on sille painike $\ln$ … joka on noin $2{,}718$, …".
+(none)
 
 ## Polish
-- [Minor] fy8-9-theory-1280-3 — "Laskimessa on sille painike ln. Se kertoo, …" : "Se" could refer to the button; write "Luonnollinen logaritmi kertoo, mihin potenssiin …".
+(none)
 
 ## Checked
-- Delta: the new subsection "Aika hajoamislaista" with its aligned block (renders cleanly, equals signs aligned, no clipping) and the ln explanation paragraph.
-- Opened theory-1280-3 (1280 px); the new subsection and the aligned block read well, the Finnish is clear and each step is one sentence.
+- Delta (the ln sentence). Opened theory-1280-3 (1280 px) and a 3x crop of the aligned block: "Merkintä $\ln$ tarkoittaa luonnollista logaritmia", the calculator button $\ln$ and $2{,}718$ now render in KaTeX like the rest of the page; the earlier Major is fixed. The "Se" ambiguity is fixed ("Luonnollinen logaritmi kertoo, …").
+- The "Aika hajoamislaista" subsection and its aligned block: equals signs in one column, nothing clipped; layout around it intact.
+- Figures unchanged and teacher-approved: not re-judged.
 
 ## Scores
-illustrations 5 · typography 3 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
