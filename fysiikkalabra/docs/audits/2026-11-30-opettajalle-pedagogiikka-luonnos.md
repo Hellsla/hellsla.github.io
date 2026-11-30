@@ -1,6 +1,6 @@
 # Opettajalle-sivun pedagogiikkateksti: luonnos (työjono 37, vaihe 1)
 
-Tila: **luonnos, ei toteutettu sivulle.** Suomenkielinen teksti tarvitsee opettajan hyväksynnän (B, `docs/hyvaksynnat.md`).
+Tila: **suomenkielinen teksti hyväksytty** (opettaja 2026-11-30 tekijäsessiossa: "Hyväksyn kaikki"); **ei toteutettu sivulle.** Toteutus on jaettu muutos ja tehdään omalla kaistallaan.
 Rajaukset (opettaja 2026-11-28): ei lähdeviitteitä, viitekehysten termejä ei otsikoissa, tutkijoita ei mainita. Teksti kuvaa vain sitä,
 mikä sivuilla on nyt. Englanti ja selkeä suomi ovat käännöksiä hyväksytystä suomesta (A1).
 
