@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 54c5b207579f04c8
+CONTENT-HASH: f33e62c59f907e09
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] stage-sovella-390-4, Substitution block — the product and the distance are now sentences with inline formulas; readable, but "$1.823 \cdot 10^{-26}\,\text{J}\cdot\text{m}$ divided by $1.330 \cdot 10^{-12}\,\text{J}$" could use the colon form of division for consistency with the notation rule.
-- [Minor] stage-sovella-1280-4, Example 5 — the two chains (E, λ) are stacked with tight fraction spacing; a little more row gap would help.
+- [Minor] inquiry.json `absorb`, correct-option feedback — the colon after the display formula ("= 10.2 eV:" then a lowercase "the photon has…") reads as a stray punctuation mark under a boxed block — drop the colon and start a new sentence: "The photon has exactly the energy of a jump from $n = 1$ to $n = 2$." Acceptable as it is.
 
 ## Checked
-- stage-sovella-390-4 and 1280-4: the round-2 clipped Substitution row is fixed; every line wraps inside the card, nothing clipped, answer box and Reasonableness clear.
-- stage-sovella-390-3 (Example 3 hints and opened solution), contact-1 and contact-2 (all 390 px captures, the opening, the investigation, the theory, examples and checks).
-- stage-selita-390-2 and 1280-2: the energy-level figure (labels legible, wavelength colours with arrows, scale note) and the formula displays.
-- The hero, scatter and spectrum figures were triaged on the contact sheets only; they are legible and uncluttered.
+- Delta only (the change is one feedback string). The shipped sovella captures (stage-sovella-390-3/4/5, 1280-3/4) show the task closed and the solutions open. Those are intact and the layout around them is unchanged.
+- No shipped capture opens the absorb feedback, so I rendered it myself from preview/en/fy14-atom-models.html: correct option answered, at 360, 390 and 1280 px (scratchpad a360.png, a1280.png opened). The two-row aligned formula fits its box at 360 px (its right bracket ends inside the box) and is centred and unclipped at 1280 px. The follow-on text wraps normally and nothing else is broken. Page scrollWidth equals the viewport at 360, 390 and 1280.
+- check_layout.py at 360 px: OK; the absorb formula is not among the 9 known clipped formulas.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4
