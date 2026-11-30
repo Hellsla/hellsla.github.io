@@ -1,6 +1,5 @@
 VERDICT: PASS
 CONTENT-HASH: 8acc38b619a83b3b
-SCOPE: delta teacher-figure,wording from 8790a6a6454470cf base b3ee786
 
 ## Blocking
 (none)
@@ -9,4 +8,6 @@ SCOPE: delta teacher-figure,wording from 8790a6a6454470cf base b3ee786
 (none)
 
 ## Checked
-- Delta: siirto carries "exact": true, a data flag only; answer, hints and wording unchanged, so the task, its feedback and the prediction-evidence order are as approved.
+- The regenerated packet came out as a delta, not a full packet. Its diff is empty and the content hash (8acc38b619a83b3b) is the one I passed before.
+- I did not re-read the lesson text, inquiry, figures or captures in this round. This PASS rests on the earlier pass for an identical hash, not on a new full read.
+- The earlier delta covered the siirto "exact": true data flag. The task's answer, hints, wording and prediction-evidence order were unchanged.
