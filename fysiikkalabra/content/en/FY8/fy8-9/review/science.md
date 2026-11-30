@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 37809b21af7c6c0d
-SCOPE: delta numbers,photo,teacher-figure,wording from 73014f45720e9c2d base b3ee786
+CONTENT-HASH: 546aacc248044ff7
 
 ## Blocking
 
 ## Polish
-- content/en/FY8/fy8-9/lesson.md:58 (Geiger caption): the caption still says the counter "counts the ionising particles". The Activity paragraph now says "ionising particles and photons". To keep the claim the same in both places (consistency guardrail), write "ionising particles and photons" in the caption too.
-- lessons/FY8/fy8-9/lesson-answers.py:70–71 (comments): the comments read 0,17750 and 97,62 MBq. The computed values are 0.177542 and 97.648 MBq. The page's 0.17754 and 97.6 are right, so only the comments are off.
+- inquiry.json tarkistus-3 model — "the activity has dropped to zero" is true only in practice (N0·2^-1459 is not exactly zero) — write "practically zero" to match "practically all of its nuclei have decayed" in the same sentence.
+- inquiry.json tarkistus-2 solution — "starts from the value A0 = 720 kBq" is read between grid lines 700 and 750 (labels only every 200 kBq), so the reading is approximate; the half-life reading (5.0 h, tolerance ±0.3 h) is not affected. Optionally say "about 720 kBq" or give A0 in the prompt.
+- lesson-answers.py:913 — comment says 0,17750; the value is 0.17754 (as the worked example prints). Comment only.
 
 ## Checked
-- Worked example: A = 550 MBq · (1/2)^(20.0/8.02), with 20.0/8.02 = 2.49377 and (1/2)^2.49377 = 0.177542, gives 97.648 MBq. The new last row "≈ 97.6 MBq" rounds this correctly to three figures. It now agrees with the Result and Reasonableness stages (97.6 MBq, between 138 and 69 MBq), with the Finnish text (97,6) and with lesson-answers.py `ex-A`. The old 97.65 was a four-figure intermediate.
-- Activity paragraph: a Geiger–Müller counter registers ionising particles (α, β) and also gamma or X-ray photons. "Ionising particles and photons" is correct, and it removes the vague "quanta of radiation" without implying that only particles are counted. The added background caveat is unchanged and right.
-- Geiger caption: "the count rate, after the background is subtracted, is proportional to the activity" is a type B condition that is now stated. It is consistent with the following paragraph and with the background subtraction in the exercises. Dead-time losses at high rates go unmentioned, which is a fair simplification at this level (C).
-- The pictures fy8-9-hero.webp and fy8-9-ydin.webp and the figure blocks are teacher-approved. The packet carries no number or text change in them for me to judge.
-- The rest of the lesson is as I approved it; no other line of the diff touches physics.
-- The hash was 37809b21af7c6c0d at the start and at the end.
+- Simulation physics: tau = -T½/ln2·ln u gives a constant hazard λ = ln2/T½, independent of age (memoryless); N counts tau > t; the dashed curve is N0(1/2)^(t/T½); the model box states the limits (one imaginary isotope, stable daughter, no detector, background or uncertainty; model values, not measurements).
+- Experiments: ran the sim's own mulberry32 in node. koe-1 gives 1600, 792, 399, 208 (as in ennuste-1 and the conclusion); koe-2 gives 7, 12, 13, 7, 10 (0.35–0.65); koe-3 gives 792, 800, 783, 815, 805 (0.489–0.509). Each setup locks everything except the parameter it varies, and simState carries N and frac.
+- Predictions: exactly one correct option in each. Every distractor's feedback names the right mechanism (decay is proportional to the remaining nuclei; nuclei decay independently; the size of the sample does not change T½).
+- Worked example: 550 MBq·(1/2)^2.4938 = 97.6 MBq; the reasonableness check (69–138 MBq) and the significant figures are right.
+- λ for Tc-99m: 3.20·10^-5 1/s, i.e. 32 decays per second per million nuclei. Etsi virhe: 4.33·10^10 (wrong formula) vs 6.24·10^10 (right), 31 % too small. Exactly one correct option; every distractor's feedback is right.
+- Pa-234m fit, recomputed with my own least squares on the table: C = 0.010127 1/s, A = 376.6, B = 5.54, T½ = 68.45 s. Mistake values: 1/C = 98.7 s, fit without B = 71.8 s, literature value 69.5 s (−1.6 %).
+- Ba-137m text and figure: C = 0.004564 gives T½ = 151.9 s, −0.8 % from 153.1 s, with B = 4.8. The figure's points and curve are drawn to scale (checked the pixel mapping).
+- The Kaava graph is to scale (1/2, 1/4, 1/8 at 1–3 T½). Half-life table: values agree with NuDat to three significant figures, and the I-131 rounding is explained.
+- tarkistus-1: P = 1/2 with no memory. tarkistus-3: half-life ratio ≈ 43 900, about 1459 Tc half-lives in a year, 97.7 % of the Cs left. Exit ticket: 1/8; without B the fitted half-life comes out too long (consistent with 71.8 > 68.4).
+- Scope: the decay law, λ, A = λN and exponential fitting are all within FY8's central contents and scope notes. Definitions agree with the glossary.
