@@ -1,25 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ab04e852440295ae
+CONTENT-HASH: 882c428784a91712
 
 ## Blocking
 
 ## Polish
-- inquiry.json simulaatio.model, voyager-malli; sim.js — the model uses $d_0 = 119.0\,\text{AU}$ (Burlaga et al. 2019), but the course scope note gives 119.7 AU. The lesson's own check (142.5 AU from the Sun against JPL's 143.05 AU from the Earth, within 1 AU) is consistent, so this is no error. Tell the teacher, or update the note.
-- inquiry.json simulaatio.model — $15.341\,\text{km/s}$ is called "the value at the crossing", but the brief takes it from JPL's mission status. The difference is under 0.1 km/s; make the attribution match the source.
-- lessons/FY1/fy1-2/ — there is no lesson-answers.py. All its numbers were correct when recomputed.
+- inquiry.json (prediction option "In seconds, because light is so fast.") — the feedback "much greater than $6.68\,\text{AU}$" now reads as if 3340 s were compared with a length. The physics is right, because the sentence means the numerical value. "than the value $6.68$ in $\text{AU}$", or "than the $6.68$ of $6.68\,\text{AU}$", keeps the LaTeX unit and makes the comparison of numerical values clear.
+- inquiry.json simulaatio.model — $d_0 = 119.0\,\text{AU}$ against the scope note's 119.7 AU (carried over, not an error).
 
 ## Checked
-- I recomputed every number in lesson.md and inquiry.json in one script, and all are correct:
-  - 499 s = 8.32 min per AU; Neptune $4.50\cdot10^{9}$ km and 4.17 h.
-  - $10^{9}$ km = 6.68 AU = 3340 s; 33.4/334/3340 s.
-  - Transfer task 3.236 AU/a, with its mistakes 4.84·10⁸ and 3236.
-  - Mercury 3.22 min (193 s, 0.0536 h); Saturn 79 min; 1.702 m².
-  - 7.2 AU per hour, 1212 AU per week, 63 000 AU per light-year.
-- The Voyager model values match d = d0 + v(t − t0): 142.2 AU and 19.7 h on 1 January 2026; about 142.5 AU in February 2026; table rows 119.0/131.9/144.9/157.8 AU with their km and h. Solar deceleration over 2018–2026 is about 0.08 km/s, so "about 0.1 km/s" holds.
-- A script comparison with the Finnish inquiry.json gives the same structure, the same correct flags, the same experiment setups (initial, locked, vary, measure) and the same numeric answers and mistakes.
-- Definitions are correct: quantity and unit, the seven SI base quantities, the kilogram via the Planck constant, the prefixes, the light-year as a length, AU and ly as non-SI units defined in metres.
-- Significant-figure rules agree with the guardrails; the scale table, H atom and proton sizes, and the unit-check section are right.
-- Worked example: solved symbolically first, three figures justified by 30.1 AU, and a real reasonableness check.
-- Every choice item has exactly one correct option, and each distractor's feedback is correct.
-- The shared sim.js implements the stated model (1 px = 3474 km, Sun 401 px, Moon 110 px from the Earth). The experiments' simState keys (tLight, dAU, vAU, vTh) give the stated values.
-- Exit ticket correct (4200 m, 500 µm).
+- Diff: $3340\,\text{s}$ and $6.68\,\text{AU}$ are unchanged and correct ($10^{9}\,\text{km} = 6.68\,\text{AU}$, light time 3336 s, about 3340 s). The feedback still says correctly why the option is wrong: the second is a small unit.
+- The content hash was the same at the start and at the end of the review.
