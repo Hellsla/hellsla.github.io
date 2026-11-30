@@ -1,18 +1,17 @@
 VERDICT: FAIL
-CONTENT-HASH: 9c356604b07e5331
+CONTENT-HASH: 3bb76ec56defdd8d
 
 ## Blocking
-- [Major] inquiry.json `closest-approach` solution (captures stage-sovella-1280-3, sovella-390-4) — The Unit conversions and Substitution chains are clipped on the right at both 390 px and 1280 px. The `kq_1q_2` row ends at "= 1.823 · 10" and loses "^{-26} J·m". At 390 px the `E_k` row ends at "= 1" and the `q_2` row at "= 1.266 ·", so the results are unreadable. — The student cannot read the computed values, and the solution is incomplete. — Write each chain as its own plain `$...$`, without the `${...}$` wrapper that seems to defeat mathlayout.py's row splitting. One quantity per formula, for example `$E_\text{k} = ...$` and `$q_2 = ...$` as separate sentences. Then re-run `check_layout.py --width 360` with the solutions open.
+- [Major] inquiry.json `closest-approach` solution, Substitution (capture stage-sovella-390-4, also visible in contact-2 #20) — At 390 px the `kq_1q_2 = 8.988 · 10^9 N·m²/C² · 1.602 · 10^-19 C · 1…` formula is still clipped at the right edge of its box. The last factor (`1.266 · 10^-17 C`) is cut off. The `d = …` row now fits at 390 px, and both rows fit at 1280 px. — The substitution is the student's check of the computation, and a clipped formula is the defect Round 1 reported. It is only partly fixed. — Break this one product into two inline formulas. Either give the product of the charges first, `$q_1q_2 = 1.602 \cdot 10^{-19}\,\text{C} \cdot 1.266 \cdot 10^{-17}\,\text{C}$`, then `$kq_1q_2 = 8.988 \cdot 10^{9}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{C}^2} \cdot …$`. Or use `\text{N}\cdot\text{m}^2/\text{C}^2` so that the chain wraps. Then re-run `check_layout.py --width 360` with the solutions open.
 
 ## Polish
-- [Minor] closest-approach solution, Substitution — the numbers are substituted without their units, which differs from the worked example. Add `\,\text{C}` and `\,\text{N}\cdot\text{m}^2/\text{C}^2`.
-- [Minor] "Example 3" and "Example 4" under Esimerkit: the tasks are numbered like worked examples. This is the shared template, so no action.
-- [Minor] unit.md and the other texts: the `\ ` spacing in units (`13.6\ \text{eV}`) is not the thin space `\,` that the rules ask for, in untouched text. Change to `\,` the next time the text is edited.
+- None found in the captures I opened.
 
 ## Checked
-- Contact sheets were not needed. Opened: stage-sovella-390-3, -390-4 and -390-5, stage-sovella-1280-3, and stage-tarkista-390-3.
-- The absorb choice, the find-error task and the check-explain task (prompt, word bank and sentence starters) read cleanly. The options and feedback sit inside their cards.
-- No figures changed this round. I did not reopen the figures or the teacher.md captures, so I give no verdict on them.
+- Hash at the start and end: 3bb76ec56defdd8d. The captures are current for that hash.
+- Opened: stage-sovella-390-4 and stage-sovella-1280-3 (the closest-approach solution), contact-1 (top, opening, Pohdinta, Ennusta, Tutki) and contact-2 (Teoria, Esimerkit, Testaa ja arvioi, people).
+- The Round 1 fix is in place. Given, Principle, Formula, Unit conversions, the d row, Answer and Reasonableness are now readable at 390 px and 1280 px. The remaining clip is the one named above.
+- Not opened one by one: the individual figure captures, contact-3 to 5, the teacher notes and the credits. The figures are judged only from the contact sheets, where they looked consistent and legible.
 
 ## Scores
-illustrations 4 · typography 2 · Finnish 4 · accessibility 4
+illustrations 4 · typography 3 · Finnish 4 · accessibility 4

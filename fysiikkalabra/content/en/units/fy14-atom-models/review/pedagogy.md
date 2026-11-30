@@ -1,16 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 9c356604b07e5331
+CONTENT-HASH: 3bb76ec56defdd8d
 
 ## Blocking
 None.
 
 ## Polish
-- check-explain: the fourth criterion-3 clause (repulsion depends on the charges, light nuclei repel less than gold) assesses something the prompt never asks. A student who answers exactly what is asked fails it. Add one prompt line, e.g. "Compare gold (79 protons) with light nuclei", or move the clause into its own criterion. Criterion 3 now has two ideas (energy link plus charge dependence), which makes self-assessment hard. The model answer is about seven sentences against "four or five" asked.
-- closest-approach: this is the worked example with one number changed (the charge). The prompt and hint 1 name the method ("as the alpha particle did"), so demand is low: guided application, not transfer. That is acceptable for Esimerkit-level practice. It would be stronger with a final line such as "Compare with the alpha particle and say why", which would connect it to the fusion explanation. Mistake 27.4 is a real, checked slip (2e used).
-- absorb: good concept check with misconception-based distractors (below, between, and above-but-not-matching levels). Each feedback repairs the idea of exact level differences. Missing misconception: a photon above 13.6 eV (ionisation) is not covered. The Sun's dark-line remark in the correct feedback is a welcome link but extra reading. Confirm that the page shuffles the order, since the correct option is first in the source.
+- The unit has no "Sovella itsenäisesti" tasks.json. The packet's deterministic section reports that file as missing. I judged the unit's inquiry as the packet's task set.
+- In the fusion explain task (check-explain), the first sentence starter ("A nucleus is ... and positively charged, so two nuclei ...") nearly gives the first criterion away. This is acceptable scaffolding for an English-language-support unit.
 
 ## Checked
-- Prerequisites, learning path and goals (nucleus evidence, levels, wavelength of a jump): consistent. Predictions come before the evidence and are revealed after the theory. Each prediction has option-specific feedback.
-- New tasks verified by hand: proton 1.371e-14 m = 13.7 fm (tolerance 2.5 %, ok); 12.1 and 12.75 eV levels correct; the solution has all seven steps, symbols before numbers.
-- Workload: Apply 6 + 5 + 5 + 2 min, 75 min in total, matching teacher.md; the short-of-time plan is updated.
-- The Sovella itsenäisesti file tasks.json does not exist for this unit, so there was no task set or coverage file to judge. Figures and captures were not opened, since the delta touches only text and tasks.
+- Round 2, full mode. The only change since the passed hash 9c356604b07e5331 is the layout of the closest-approach solution, in inquiry.json. The solution still has all seven stages: Given, Principle, Formula in symbols, Unit conversions, Substitution, Answer with its significant figures, and Reasonableness. The substitution is now split into two short paragraphs, which a student can follow. Numbers, units and reasoning are unchanged.
+- Learning path: Pohdinta (the hook and the closed-box pair talk), then two committed predictions that are revealed after their theory, then the evidence, then theory, the worked example, application and the checks. No answer is disclosed before the student acts.
+- Prior knowledge is stated. The prediction feedback names each misconception: Thomson's expectation, solid atoms, and brightness versus photon energy.
+- The activities fit the topic. The gold-foil paths figure is read by the student, the measured Balmer table is used for the red-line photon energy, and Bohr's model is checked against that measurement with the 5→2 jump. There is no simulation for its own sake.
+- Distractors are misconception-based, and the numeric mistakes (using only one level, wrong squares, the alpha charge) have their own feedback.
+- The explain tasks have observable criteria that match the question. The workload fits 75 minutes, and the teacher.md timing and fast/short-of-time plans are realistic.
+- The proton task is a genuine variation: it reuses the method with a changed charge and a changed given, and the reasonableness check links it back to the worked example.
+- The 8.3 MeV and 27 fm values are consistent across the unit.
+- Language support (word banks, sentence starters, French corner) is accessible.
+- Not judged: figure captures, because the packet lists none.
