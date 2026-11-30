@@ -1,15 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: afa411dcc776f0f4
+CONTENT-HASH: fd3f3cb21257f55a
 
 ## Blocking
 
 ## Polish
-- lesson.md:147 — the paragraph first says an integer's trailing zeros are ambiguous ($384\,400\,\text{km}$: you cannot tell whether it is to 100, 10 or 1 km), then gives the book's rule that a measured or rated value's trailing zeros are significant. The Moon distance is a measured value, so a student may read the two as clashing. The scope "Tämän kirjan tehtävissä" settles it, but only just. Fix (optional): "… tehtävissä annetun mitatun tai nimellisarvon loppunollat …", or a short "ellei tehtävä toisin sano".
-- lesson.md:124,155 — conversion results such as $4{,}2\,\text{km} = 4200\,\text{m}$ now look like four significant figures under the new rule, though the datum has two. Line 124 already shows $4{,}2\cdot10^{3}\,\text{m}$, so this is a C-level simplification. Fix (optional): one clause saying a converted value keeps the original value's precision, or stop the chain at $4{,}2\cdot10^{3}\,\text{m}$.
-- Carried over from round 1 and not part of this diff: the slider label at d = 0 (sim.js:997,1000), d0 = 119,0 AU against the brief's 119,7 AU (tell the teacher), and the aria-label "40 yksikköä" (lesson.md:116).
+- inquiry.json simulaatio.model, voyager-malli.source_note; sim.js header — the model starts from $d_0 = 119{,}0\,\text{AU}$ (Burlaga ym. 2019), while the course scope note (teacher's brief) gives 119,7 AU and "about 143 AU in February 2026". 119,0 AU is the published crossing value and the lesson's own comparison (142,5 AU vs JPL 143,05 AU from Earth, within 1 AU) is consistent, so this is no error; tell the teacher the brief's value was replaced, or update the scope note.
+- inquiry.json simulaatio.model / source_note — $15{,}341\,\text{km/s}$ is called "ylityksen aikainen arvo", but the brief sources it from JPL's mission status (a current value). The difference is under $0{,}1\,\text{km/s}$ (C-level), but the attribution should match the source.
+- lessons/FY1/fy1-2/ — there is no lesson-answers.py for the lesson and inquiry numbers (CLAUDE.md: "lesson-answers.py the numbers of the lesson text and the inquiry"). Every number was correct when I recomputed it, so this is a process gap only.
 
 ## Checked
-- Diff: the new sentence agrees with docs/physics-guardrails.md "Values and significant figures" and CLAUDE.md (teacher P7, 2026-11-16). A time span or count the task sets, such as $10\,\text{min}$, is exact. A measured or rated value's trailing zeros are significant, and $230\,\text{V}$ has three.
-- The new sentence agrees with the glossary entry "merkitsevä numero" (loppunollat mukaan lukien) and with the rules on the next line (an exact conversion factor $1000$ does not limit the result; $1{,}85\cdot0{,}92 = 1{,}702 \to 1{,}7\,\text{m}^2$).
-- The change touches nothing else: the worked example (three figures from $30{,}1\,\text{AU}$), the "merkitsevat" choice and the $0{,}0250\,\text{m}$ check do not use the changed rule, and their correct options stay right. The reasonableness check "$30\,\text{AU}\cdot8{,}3\,\text{min} \approx 250\,\text{min}$" is an estimate, so its figures do not matter.
-- Content hash afa411dcc776f0f4 was the same at the start and at the end.
+- I recomputed every number in lesson.md and inquiry.json in one script: 1 AU light time 499 s = 8,32 min; Neptune $4{,}50\cdot10^{9}$ km and 4,17 h; $10^9$ km = 6,68 AU = 3340 s; 33,4/334/3340 s; siirto 3,236 AU/a (mistakes 4,84·10⁸ and 3236); Mercury 3,22 min (193 s, 0,0536 h); Saturn 79 min; 1,702 m²; 7,2 AU/h, 1212 AU/week, 63 000 AU/ly. All are correct.
+- Voyager model values: 142,2 AU / 19,7 h on 1.1.2026; 142,5 AU in Feb 2026; table rows 119,0/131,9/144,9/157,8 AU with km and h. All match d = d0 + v(t − t0). Solar slowing 2018–2026 ≈ 0,08 km/s ("noin 0,1" holds).
+- Definitions: quantity/unit, the seven SI base quantities, the kg via Planck's constant, prefixes, the light-year as a length, AU and ly as non-SI units defined in metres. Significant-figure rules agree with the guardrails (230 V, exact 10 min).
+- Table magnitudes are right: nucleus, atom, red blood cell, Earth, orbits, stars; H atom 0,11 nm; proton 1,7 fm.
+- Dimensional analysis section: correct, and the limit (numerical factors) is stated.
+- Worked example: symbolic first, 3 s.f. justified, a real reasonableness check.
+- Every choice item has exactly one correct option, and each distractor's feedback is right (kertaus, ennuste-1/2, koe-1, voyager-malli, virhe, merkitsevat, checks 1–2).
+- koe-1 sets n = 7 with the date locked, and simState tLight/dAU give 33,4 s. koe-2 sets pvm 2026-01-01, and vAU/vTh give 142 AU / 19,7 h (screenshots).
+- sim.js implements the stated model: 1 px = 3474 km, Sun 401 px, Earth 3,7 px, Moon 110 px from Earth, Neptune 1,29·10⁶ px. The speed only changes the pace. Sim limits are stated: planets on one line, enlarged probe marker, travel time from the Sun ±8 min.
+- The exit ticket is correct (4200 m, 500 µm).
