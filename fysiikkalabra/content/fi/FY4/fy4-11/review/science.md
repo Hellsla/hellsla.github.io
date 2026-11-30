@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: b407c9a6b098018a
+CONTENT-HASH: 54d02edecda1cf5c
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: three new pysahdy blocks and a split of the worked example's knowns and question. (1) Ice: lower friction gives lower deceleration, a longer stopping time and a longer distance. That is correct and matches the paragraph above it on the friction limit. (2) 40 vs 80 km/h at the same deceleration: braking distance falls to a quarter. I recomputed it from s = v²/(2a) with a = 9,0 m/s²: 6,86 m vs 27,4 m, a ratio of 4,00. The reason given (half the time at half the speed) is the same as the lesson's own reasoning. (3) The unbelted passenger keeps moving because, by Newton's first law, no horizontal force slows them while the car stops around them. This is a fair simplification (seat friction is ignored) and matches the existing theory sentence. Stage 1 now has the knowns and the question on separate rows with the values unchanged (80 km/h, 2,0 s, 9,0 m/s²). No choices changed.
+batch delta review: the solution's Järkevyys line changes "alle puolet" to "runsaan puolet". Recomputed: v0 = 22,22 m/s, braking distance on a wet road v0²/(2a) = 41,15 m, distance braked before the moose 45 − 22,22 = 22,78 m = 55 % of it, so "runsaan puolet" is right and fixes an A-type error (the old "alle puolet" was false). v = √(v0² − 2a(d − v0 tr)) = 14,85 m/s = 53,5 km/h → 53 km/h; dry road stopping distance 22,22 + 27,43 = 49,7 m; all numbers agree. The reasoning (kinetic energy falls by about 55 %, so v ≈ 0,67 v0, more than half of 80 km/h) is consistent with the changed wording. Pictures hero and jarrutus are teacher-approved and the text that refers to them is unchanged.
