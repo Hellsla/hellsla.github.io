@@ -72,7 +72,6 @@ new p5((p) => {
     selSpeed.option(__('hidas'), '0.5'); selSpeed.option(__('normaali'), '1'); selSpeed.option(__('nopea'), '2'); selSpeed.selected('1');
     const modeChanged = () => { slV.elt.disabled = selMode.value() !== 'kieli'; };
     selMode.elt.addEventListener('change', modeChanged); selMode.elt.addEventListener('input', modeChanged);
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({
