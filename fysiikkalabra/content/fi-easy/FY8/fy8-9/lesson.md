@@ -128,7 +128,7 @@ missä $A$ on aktiivisuus ($\text{Bq}$), $\lambda$ hajoamisvakio ($\tfrac{1}{\te
 ```kaavat
 hajoamislaki :: N = N_0 e^{-\lambda t}
 ```
-Puoliintumisajan kohdalla $N = \tfrac{1}{2}N_0$. Silloin $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$ eli $\lambda T_{1/2} = \ln 2$. Merkintä ln tarkoittaa luonnollista logaritmia. Laskimessa on sille painike ln. Se kertoo, mihin potenssiin Neperin lukua, joka on noin 2,718, pitää korottaa, jotta saadaan annettu luku. Hajoamisvakio ja puoliintumisaika liittyvät siis toisiinsa yhtälöllä
+Puoliintumisajan kohdalla $N = \tfrac{1}{2}N_0$. Silloin $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$ eli $\lambda T_{1/2} = \ln 2$. Merkintä $\ln$ tarkoittaa luonnollista logaritmia. Laskimessa on sille painike $\ln$. Luonnollinen logaritmi kertoo, mihin potenssiin Neperin lukua, joka on noin $2{,}718$, pitää korottaa, jotta saadaan annettu luku. Hajoamisvakio ja puoliintumisaika liittyvät siis toisiinsa yhtälöllä
 ```kaavat
 hajoamisvakio :: \lambda = \frac{\ln 2}{T_{1/2}}
 ```

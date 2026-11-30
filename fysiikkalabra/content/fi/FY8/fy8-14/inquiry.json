@@ -10,14 +10,14 @@
     "Gammasäteilyn intensiteetti puoliintuu jokaisen puoliintumispaksuuden $d_{1/2}$ kerroksessa (luku *Ionisoiva säteily ja elimistö*)",
     "Aktiivisuus pienenee hajoamislain $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$ mukaan (luku *Hajoamislaki ja puoliintumisaika*)",
     "Efektiivinen annos sievertteinä ja suojautuminen ajalla, etäisyydellä ja suojalla (luku *Säteilyannos ja säteilyturvallisuus Suomessa*)",
-    "Beeta plus -hajoamisessa ytimestä lähtee positroni, elektronin vastahiukkanen, ja kun positroni kohtaa elektronin, ne tuhoutuvat (annihiloituvat) ja syntyy kaksi vastakkaisiin suuntiin lähtevää $511\\,\\text{keV}$:n fotonia (luku *Atomiydin ja radioaktiivinen hajoaminen*)"
+    "Beeta plus -hajoamisessa ytimestä lähtee positroni, elektronin vastahiukkanen (luku *Atomiydin ja radioaktiivinen hajoaminen*)"
   ],
   "activities": [
     {
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Sairaalan PET-kuvauksessa potilaaseen ruiskutetaan pieni määrä radioaktiivista sokeria. Tunnin kuluttua hän makaa renkaan muotoisen laitteen sisällä, ja ruudulle piirtyy kuva, jossa syöpäkasvain hehkuu kirkkaana. Laite ei näe kehon sisään, vaan se havaitsee vain kehosta ulos tulevia fotoneja. Toisessa huoneessa sama sairaala hoitaa syöpää säteilyllä, joka tappaa kasvaimen soluja mutta säästää ympäröivän kudoksen.",
+      "text": "Sairaalan PET-kuvauksessa potilaaseen ruiskutetaan pieni määrä radioaktiivista sokeria. Tunnin kuluttua hän makaa renkaan muotoisen laitteen sisällä, ja ruudulle piirtyy kuva, jossa syöpäkasvain hehkuu kirkkaana. Laite ei näe kehon sisään, vaan se havaitsee vain kehosta ulos tulevia fotoneja. Sokerin radioaktiivinen aine lähettää positroneja, ja kun positroni kohtaa elektronin, ne tuhoutuvat ja syntyy kaksi lähes vastakkaisiin suuntiin lähtevää $511\\,\\text{keV}$:n fotonia. Toisessa huoneessa sama sairaala hoitaa syöpää säteilyllä, joka tappaa kasvaimen soluja mutta säästää ympäröivän kudoksen.",
       "question": "Miten kehon ulkopuolinen laite voi päätellä, mistä kohdasta kehon sisältä säteily tuli, ja miten säteilyllä voi tuhota kasvaimen vahingoittamatta liikaa tervettä kudosta?"
     },
     {

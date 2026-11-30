@@ -1,19 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: 8e38a43298c1653c
+VERDICT: FAIL
+CONTENT-HASH: f57bbaca235a7064
 
 ## Blocking
-(none)
+- **A, solutions.md fy8-s3 Yleisiä virheitä (new line):** "the points $r = 2.0\,\text{cm}$ and $3.0\,\text{cm}$ give $d \approx 2.4\,\text{cm}$" is wrong. From the task data, $1/\sqrt{R} = 1.818$ and $2.368 \cdot 10^{-2}\,\sqrt{\text{min}}$ give $d = 1.31\,\text{cm}$, the right value by chance. The neighbouring pairs give 1.31, 1.07, 0.47, 2.34 (5–6 cm), 2.11, −0.85 (8–10 cm), 1.68 and 3.37 cm. Use e.g. 8.0 and 10.0 cm ($d \approx -0.9\,\text{cm}$) or 5.0 and 6.0 cm ($d \approx 2.3\,\text{cm}$), the same pair as the fi version.
 
 ## Polish
-- solutions.md fy8-s3 a/b (carried over) — Cs-137 also emits beta particles, which air absorbs over tens of centimetres. One clause saying the tube is taken to count the 662 keV gamma photons (or that the capsule stops the betas) would make the condition of the inverse-square model explicit.
+- s3 b: the `graph_read` detail ("from the fitted line") and Hyväksytään myös (two distant data points, which give $1.27\,\text{cm}$) should say the same. Add the data-point route to the criterion.
+- Carried from earlier rounds: s2 c "hundreds of millions of kilograms" (the actual figure is $1.8 \cdot 10^{8}\,\text{kg}$); s3 d's $36\,\text{cm}$ is extrapolated.
 
 ## Checked
-- Hash 8e38a43298c1653c (`practice.py hash FY8 --lang en`) at the start and the end.
-- Since my last report (c355f45d310c2f53, commit 4fd1ee4d0c), git diff shows only two lines of content changed, both the fy8-s3 d conclusion:
-  - solutions.md:382 now reads "farther out it is soon lost in the random variation of the background with this counting time".
-  - The tasks.json conclusion rubric detail says the same.
-  - No number, answers.py line or figure changed.
-- The fix is correct. Recomputed: $R_\text{b} = 112/5.0 = 22.4\,\tfrac{1}{\text{min}}$, $r = \sqrt{K/R_\text{b}} - d = 37.5 - 1.3 = 36.2\,\text{cm}$, $H = 0.229\,\mu\text{Sv/h}$.
-- At 36 cm, a 1.0 min count gives a net rate of 22.4 ± 7.0 1/min, about 3σ, so the source is still detectable there, as the new text implies. At twice that distance the net rate is 5.8 ± 5.7 1/min, about 1σ, so it really is lost in the background's random variation. A student who says the source is still measurable at 36 cm is no longer penalised.
-- The Finnish version (content/fi solutions.md:334 and its rubric) uses the same wording.
-- The rest is unchanged since the full review that passed every other recomputation (s1, s2, s3 a–c, s4, s5), the scope, the significant figures, the rubric sums (15, 20, 17, 16, 16) and the alternative methods. Those results still hold.
+- The hash was f57bbaca235a7064 at the start and at the end. Full review. Since the last PASS, commit b45c3420cc changed the s3 b `graph_read` detail (correct: points at the ends of the fitted line, 2.0 and 20 cm) and added the Yleisiä virheitä line above.
+- A script compared every number of tasks.json and solutions.md, part by part, with the Finnish version. The multisets are identical. The Finnish numbers I recomputed from the task data in one script (s1 a–d, s2 a–e, s3 a–d with the least-squares and the solution's line, s4 a–d, s5 a–d). All of them agree with answers.py.
+- I read the whole English solutions.md. The physics matches the Finnish version:
+  - Transitions and lifetimes, the photon-number argument for intensity, and $Q$ from atomic masses with the electrons cancelling.
+  - $P = AQ$, $A = \lambda N$ and the dose chain $D$, $H_\text{T}$, $H_\text{E}$.
+  - $\sqrt{N}$ statistics, $d \to u$ by the weak interaction, conservation of nucleon number in s4 c, and the moderator feedback at Oklo.
+  - Energy becomes internal energy, never "heat" as a noun of state.
+- Units, rounding reasons and the accepted alternatives are as in the Finnish set.

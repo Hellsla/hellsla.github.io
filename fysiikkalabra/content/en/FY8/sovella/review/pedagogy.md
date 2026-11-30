@@ -1,21 +1,18 @@
-VERDICT: PASS
-CONTENT-HASH: 8e38a43298c1653c
+VERDICT: FAIL
+CONTENT-HASH: f57bbaca235a7064
 
 ## Blocking
+- fy8-s3, Yleisiä virheitä / Common mistakes (the new line on b): the example is numerically false. Points r = 2,0 cm and 3,0 cm give d = 1,3 cm (1/sqrt(R) = 1,82 and 2,37, r-intercept -1,31 cm), not 2,4 cm. A student who reads from neighbouring points can only reproduce the mistake with other pairs: r = 5 and 6 cm give d = 2,3 cm, r = 4 and 5 cm give 0,5 cm. Replace the example (e.g. "r = 5,0 cm and 6,0 cm give about 2,3 cm") or say the result depends on the pair. The line is a real mistake in kind; its number is wrong. (Same line in all three language versions.)
 
 ## Polish
-
-- fy8-s3 b — the prompt still gives the model (distance r + d). The student's own choice of the linearisation 1/sqrt(R) against r is lost, though the first criterion does ask for its justification. Fix: end with "the teacher suggests an offset d; test and determine it". Part a already names only an assumption.
-- fy8-s3 d — the solution uses the distance r in the dose-rate estimate and lists r + d (0.27 µSv/h) only under "accepted too". It is more consistent to use r + d in the main solution, since the model of part b says so. Either way the conclusion holds.
-- fy8-s2 e — the rubric should not award separate points for each of the four defined quantities (E, D, H_T, H_E).
-- fy8-s1 a — "one more transition is possible" hints at the third transition; "which other transitions are possible" would be more independent.
+- Workload: five tasks, 24 parts, about 84 points. Heavy for 2 op; acceptable as a pool where the teacher picks, but the intro could say so.
+- fy8-s3 b: rubric accepts 1,0-1,6 cm, answer tolerance 0,25; align them (1,3 +/- 0,3 is 23 %).
+- The experiment competence rests on one part (s3 c); coverage.md shows no gap, but its gaps field is "none at this precision", which does not check this.
 
 ## Checked
-
-- s3 d wording: it now asks the distance and the evaluation of the student's claim in separate sentences, with the question last. Criteria, answer (36 cm) and solution agree.
-- The Kaava steps (8g) of s1–s5 list basic laws first and simplify symbolically before substituting. The s3 d chain starts with R = K/(r+d)^2, then sets R = R_t, then solves for r. One-law steps stay one-line.
-- All five tasks have authentic situations, source data to interpret, and four or five connected parts of rising demand (calculation, model test, evaluation of a claim). None names its formula in a heading or prompt.
-- s3 is a real graph task: a linearisation test, a fit and its failure, an intercept read, uncertainty reasoning, then a claim evaluated. The common mistakes are real (background not scaled to the counting time, d read from the wrong axis, the nearest point named most uncertain).
-- Rubrics use shared criteria with specific detail. No points are given for irrelevant things. Tolerances fit the answers (d 1.0–1.6 cm).
-- Workload is about one lesson hour per task, fitting a 2 op course. Variety is good (spectra, power source, radiation protection, cosmology, natural reactor).
-- Coverage: the experiment competence rests mainly on s3 c, a thin but real gap. An experimental-design item in s2 or s5 would close it.
+- Language: English version matches the Finnish structure, criteria and numbers.
+- Tasks demand independent application: authentic, unfamiliar situations (aurora, MMRTG, GM tube data, early nucleosynthesis, Oklo), source material to interpret, several connected parts of rising demand, no heading or prompt naming the model (s3 b leaves the 1/sqrt(R) linearisation to the student; s2 b and s4 b/c likewise).
+- Rubrics: per-part criteria observable, points match the demand; new graph_read criterion (fitted line, ends of the range) is fair and specific. Esp. s1 d and s5 d test misconceptions (intensity vs photon energy; one example proving safety).
+- Solutions follow the seven-step form, graph tasks show how the graph is read; Hyväksytään myös lines sensible; other common mistakes real.
+- Variety good: seven themes of the course (quantisation, decay, dose, GM data, particle/cosmology, fission); laser/LED chapters not covered, acceptable.
+- docs/coverage/FY8.md: no gaps claimed; consistent with the tasks.

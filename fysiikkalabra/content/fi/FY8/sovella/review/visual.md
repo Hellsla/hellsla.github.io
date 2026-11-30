@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2eca79ed0e1b7452
+CONTENT-HASH: de6d73c8304d28c4
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] sovella solutions.md, s5 c) Kaava — the `N_{0,235}/(N_{0,235}+N_{0,238})` display fraction sits in a running line at 390 px and the line height opens up; fine, optionally give it its own row.
+- [Minor] fy8-s3 b — the b-part display chain ends mid-sentence ("...$$." / ", joten ...") — acceptable in the shared renderer; no change needed.
 
 ## Checked
-- Packet was for hash 1664e18128b1e37b; content has since changed (now 2eca79ed0e1b7452); I reviewed the current build in full.
-- Opened top-390, fig-1, fig-2, fig-3 (energy levels, R–1/r² graph with dashed model line, linearised graph with fitted line and read-off points): units on axes, readable ticks, data distinct from model, nothing clipped.
-- Contact sheet 5 (solutions at 390 px, all boxes open): layout, self-assessment rows, points fine.
-- Own 390 px capture of all 12 Kaava blocks of the model solutions: aligned rows, no clipping, scrollWidth 390.
+- contact-1; fig-1, fig-2, fig-3 (390 px): energy-level diagram, R against 1/r^2 graph, linearised R^-1/2 graph; all labels LaTeX, axes with units, points distinct from lines, nothing clipped.
+- stage s3 parts 3, 9, 10, 11, 12 (390 px): table, the changed b criterion (rows, formulas), Yleisiä virheitä list, scoring rows; no clipping or overflow.
+- Delta in text (s3 b criterion, one Yleisiä virheitä line) read in the packet and in the capture.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
