@@ -127,10 +127,10 @@
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'1'); I(R[0],6); I(R[1],1.6); I(L[1],'2'); document.querySelector('#sim-root button').click();",
-  "expr": "new Promise((r) => { const t0 = Date.now(); const f = () => { const S = window.simState; if (S.t > 1.0 || Date.now() - t0 > 9000) r(S.running && document.querySelector('#sim-root button').textContent==='Pysäytä' ? 1 : 0); else setTimeout(f, 50); }; f(); })",
+  "expr": "new Promise((r) => { const t0 = Date.now(); const f = () => { const S = window.simState; if (S.t > 1.0 || Date.now() - t0 > 9000) r(S.running && document.querySelector('#sim-root button').textContent==='Tauko' ? 1 : 0); else setTimeout(f, 50); }; f(); })",
   "expected": 1,
   "tol": 0,
-  "note": "Käynnistä plays the measurement; while it runs the button reads Pysäytä"
+  "note": "Käynnistä plays the measurement; while it runs the button reads Tauko"
  },
  {
   "expr": "(() => { const S=window.simState; return Math.abs(S.xModel - S.A*Math.sin(2*Math.PI*S.t/S.T)) < 1e-9 && Math.abs(S.xTrue - S.dataA*Math.sin(2*Math.PI*S.t/S.dataT)) < 1e-9 ? 1 : 0 })()",
