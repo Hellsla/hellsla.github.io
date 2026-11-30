@@ -1,2 +1,13 @@
 date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
 2026-11-13T23:44Z	fy6-3	FY6	orchestrator	orchestrate	claude-sonnet-5-5		session/15	2	1483358	22	3158	1468218	11960	16522	126	7436	105		0.3731	transcript	43d25a341cc1
+2026-11-30T20:02Z	fy6-3	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium		1	1340877	48	12285	1240946	87598	95569	23	98	35		0.5901	transcript	17b432036e90
+2026-11-30T20:02Z	fy6-3	FY6	pedagogy-reviewer	review	claude-sonnet-5-5	medium		1	3625782	56	42458	3370079	213189	221021	27	335	30		1.6317	transcript	79c470070d40
+2026-11-30T20:02Z	fy6-3	FY6	science-reviewer	review	claude-opus-5-5	medium	audit	1	2641581	40	27176	2416167	198198	205750	19	249	23		2.0179	transcript	8f3f44a8b379
+2026-11-30T20:02Z	fy6-3	FY6	pedagogy-reviewer	review	claude-sonnet-5-5	medium	audit	1	1478852	32	25800	1310947	142073	149513	16	200	20		0.8754	transcript	14e2cb5d79f8
+2026-11-30T20:02Z	fy6-3	FY6	pedagogy-reviewer	review	claude-sonnet-5-5	medium	delta	1	54578	6	919	31640	22013	22608	3	10	4		0.0706	transcript	48d6ac9227bf
+2026-11-30T20:02Z	fy6-3	FY6	science-reviewer	review	claude-opus-5-5	medium	delta	1	176095	14	1594	135447	39040	39464	6	17	6		0.2542	transcript	3d515ab9cdaf
+2026-11-30T20:02Z	fy6-3	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	2	227974	18	2768	190116	35072	42482	8	24	15		0.1534	transcript	bbee187ee349
+2026-11-30T20:02Z	fy6-3	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	full	1	1920426	50	20309	1764707	135360	143437	24	159	54		0.8945	transcript	5cc6c3d5ac5a
+2026-11-30T20:02Z	fy6-3	FY6	science-reviewer	review	claude-opus-5-5	medium		1	7988339	96	42445	7678727	267071	275205	48	399	50		3.7204	transcript	17d59bcc1664
+2026-11-30T20:02Z	fy6-3	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	165084	12	2013	119472	43587	44530	5	17	9		0.1530	transcript	6fedb2f1a855
+2026-11-30T20:02Z	fy6-3	FY6	orchestrator	orchestrate	claude-sonnet-5-5		session	1	20753655	265	39311	19543869	1170210	327483	108	27626	85		8.9833	transcript	a22805bf7961
