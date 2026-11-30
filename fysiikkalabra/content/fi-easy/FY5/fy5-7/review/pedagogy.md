@@ -1,22 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 300aaf094fbc7783
-
-Scope (teacher 2026-11-20): only the three new "Pysähdy ja mieti" blocks of this language.
+CONTENT-HASH: d11e7f6ed13cfbb1
 
 ## Blocking
-None.
 
 ## Polish
-- The first block comes after the figure and the swing photo, a little apart from the paragraph on displacement and sign. It still works (the paragraph is two screens up); placing it right after the paragraph would be tighter.
-- The third block ("another weight") depends on the paragraph above it; the wording "Toisen punnuksen / The curve of another weight" correctly keeps it from clashing with the 0,8 s curve in the figure above.
+- lesson.md "Kaava: Sinimuotoinen värähtely" — selkeä suomi: sanoja ei selitetä ensi käytöllä: *radiaani* (ja miksi laskin asetetaan radiaanitilaan), *mittausepävarmuus*, *sovittaa*, *liiketunnistin*. Lisää lyhyt selitys (esim. "radiaani on kulman yksikkö, jolla koko kierros on $2\pi$") ensimmäiseen kohtaan.
+- inquiry.json hook — "mittaa paikan kaksikymmentä kertaa sekunnissa", mutta simulaation aineistossa pisteitä on $10$ sekunnissa (kymmenesosasekunnin välein) — yhdenmukaista luvut.
+- inquiry.json ennuste-2 — ennuste on lähes pelkkää kaavan $f = 1/T$ lukemista, eikä koe voi yllättää; kelpaa lämmittelynä, mutta ennuste-1 kantaa varsinaisen virhekäsityksen. Harkitse ennuste-2 merkitsemistä lisäennusteeksi.
+- inquiry.json koe-3 hint 3 — vihje kertoo jo jaksonajan likiarvon (hieman yli $2\,\text{s}$) ja ensimmäinen vihje kertoo, mitä d kertoo; kolmas vihje voisi pyytää vain lukemaan toisen ylösohituksen itse.
+- exit-ticket / lesson.md "Yleinen virhekäsitys" — luku on pitkä (kolme virhettä); jaksonajan ja puolijakson virhe toistuu viidessä paikassa (pysähdy, virhe, tarkistus-2, vihjeet, teksti). Hyvä vahvistus, mutta teksti voisi olla lyhyempi.
 
 ## Checked
-- Physics: -2,5 cm with up positive; T = 8,0 s / 20 = 0,40 s; passes in opposite directions are T/2 apart, so T = 0,70 s. All correct.
-- Answerable from the paragraph just read: sign convention (Ydinajatus), T = t_n/n (Jaksonaika), T/2 between opposite passes (Värähtely kuvaajana, stated in the paragraph).
-- Nothing given away: the numbers 2,5 cm, 20 / 8,0 s and 0,35 s occur nowhere else (lesson, inquiry, exit ticket, exercises); the worked example uses other data (5 in 3,0 s, 4,0 cm); the third block's answer repeats a text rule but asks to apply it.
-- Wording and language clear in fi-easy; units in LaTeX; the translation has the same three blocks and numbers as the Finnish one.
-- Rendering: opened all three at 360 px in the preview: no overflow (page scrollWidth 360), question visible, answer behind "Vastaus", legible. scripts/test_stopthink.py passes.
-- Note: the packet hash (stale) predates the one-word edit "Toisen punnuksen" in block 3; reviewed the current file, hash above.
-
-## Vanhan sisällön löydökset
-None noted (the old content was not reviewed).
+- Polku: hook (liiketunnistimen käyrä) -> kertaus -> kaksi ennustetta -> sim + 3 koetta -> johtopäätös -> teoria -> esimerkki -> tehtävät -> tarkistus; yksi oppitunnin työmäärä, tavoitteet (T, f, A, sinisovitus) katetaan.
+- Ennuste-1 voi kumoutua: koe-1 lukitsee T:n, vain A muuttuu, d eri arvoilla; väärien vaihtoehtojen palaute korjaa ($2A$ vs $A$), palaute avautuu vasta kokeiden jälkeen.
+- Koe-3 on aito itsenäinen sovitus (A:n ja T:n luku kuvaajasta, d minimiin); d ei mene nollaan -> mallin ja mittauksen ero käsitelty.
+- Simulaation numerot nimetty mallin arvoiksi; sim 390 px selkeä: kuva, säätimet, lukemat; teksti laatikoiden takana.
+- Havainnollistus: kuvaajat (kuvaaja, sovitus, tarkistus-2) luettavissa; kuvan 12 aika-akselin merkinnät eivät paljasta vastausta.
+- Esimerkki porrastettu seitsemään vaiheeseen; symbolinen ratkaisu ennen lukuja; järkevyystarkistus mukana; ei toista tehtäviä.
+- Laskut tarkistettu: $\sin 2{,}618 = 0{,}5$, $3{,}8\,\text{cm}$, virhearvot (asteet, $T=f$) vastaavat todellisia virheitä.
+- Etsi virhe, vaihe, siirto, kolme tarkistusta: harhakäsityspohjaiset vaihtoehdot ja korjaava palaute; poistumislippu testaa ydinideaa.
+- Suomi: yksiköt LaTeXissa, sijamuodot kunnossa, termit sanaston mukaiset.
