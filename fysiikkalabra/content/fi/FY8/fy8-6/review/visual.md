@@ -1,6 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 187d66244866895b
-SCOPE: delta simulation,teacher-figure,tests-weakened from 1fce8e9231721abe base b3ee786
+CONTENT-HASH: a3dea478ae5c304c
+SCOPE: delta answers,numbers from 187d66244866895b base c5da718
 
 ## Blocking
 (none)
@@ -9,9 +9,10 @@ SCOPE: delta simulation,teacher-figure,tests-weakened from 1fce8e9231721abe base
 (none)
 
 ## Checked
-- fy8-6-sim-390.png: the sim opens with circuit, graph, controls, readout and the closed boxes. The removed note under the sim leaves no gap. The graph's point (2 V, 6,73 mA) is drawn in the LED's colour, so the legend line was not needed.
-- fy8-6-top-390.png: the new hero (red, yellow, green and white LEDs on a breadboard with a power supply) is legible at 390 px. It is in the flat style, has no text, and the subject sits in the middle third.
-- Not opened, unchanged: the other figures, the theory and the exercises. lesson.md changed only in teacher-approved figures. The layout checks at 360, 390, 768 and 1280 px are green.
+- Diff read: one feedback sentence in inquiry.json (task "virhe") and one comment in lesson-answers.py (no page change). The new sentence is fluent Finnish; `$0{,}1\,\text{V}$` and `$\tfrac{hf}{e}$` are LaTeX with a thin space and decimal comma. "Tämän luvun aineistossa" ties the 0,1 V to the chapter's data and makes the claim clearer.
+- fy8-6-fig-8-390.png: the graph the 6,7e-34 comment concerns is unchanged and still legible, with axes, units, ticks and distinct data points.
+- fy8-6-stage-sovella-390-3.png: the layout around the Esimerkit tasks survived (the closed feedback and solution boxes, no clipping).
+- Not opened, unchanged: the other figures, the theory and the exercises.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
