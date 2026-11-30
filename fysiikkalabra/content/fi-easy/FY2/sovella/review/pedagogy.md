@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d80ffc329cd974e6
+CONTENT-HASH: 2031f045a64861c9
 
 ## Blocking
 None.
 
 ## Polish
-- fy2-s1 a) bundles three asks (turbine count, three emissions, two percentages) in one part; it is dense but each has its own criterion, so acceptable.
-- fy2-s2 e) offers an alternative path for questions whose figure is not an emission factor; the criteria cover it, but a student on such a question gets less guidance than the model answer shows.
-- Total workload is 32 points over two tasks; sources for s2 take real search time. Fitting for a module-end 1 op course, but keep it a two-lesson task.
-- Selkeä suomi (NOTES.md §12): same tasks, points and answers as the standard version; sentences are shorter, the capacity factor and emission factor are explained at first use, the task stays an application task and was not simplified into a recipe.
+- fy2-s1 a) bundles turbine count, three emissions and two percentages in one part; dense, but each ask has its own criterion.
+- fy2-s2 e) alternative path (figure not an emission factor) has less guidance in the model answer than the main path; the criteria cover it.
+- Workload 32 points over two tasks; the s2 source search takes real time. Fits a module-end 1 op course as a two-lesson task.
 
 ## Checked
-- Both tasks demand independent application in an authentic or invented-and-labelled situation (source_note names IPCC AR5 factors as real, rest as example values). The text names no formula; the capacity factor k is defined, not the model E = k P t.
-- s1 parts rise in demand: calculation (a), seasonal data and energy vs power (b), peak power from the table (c), written recommendation with counter-argument and assumptions (d). Energy vs power confusion is the real transfer test; the data supports it (58 vs 55 MW average, 7 MW in calm).
-- Rubrics are fair and specific: points for reasoning, not for the chosen production method; "Hyväksytään myös" lists genuinely different valid answers; no points for irrelevant things. Biomass factor caveat is honest.
-- s2 gives a structured template, lets students choose the question, accepts "not comparable" as a conclusion, and avoids rejecting a source by publisher; the invented source 2 is labelled as invented.
-- Solutions follow the seven steps with symbolic-first chains, reasonableness checks and learnable explanations; common mistakes are real (rounding down 27.1, nominal power, GWh/kWh, energy vs power, "päästötön").
-- Variety: calculation and data modelling vs source criticism. Scope: no FY3 content (no work, Q = cmΔT, chain efficiency).
-- practice.py check OK; hash matches the packet.
+- Round 2 delta: the corrected sentence in the s2 e) model answer (difference between sources vs source's own range 21-168 kg, and the closing conclusion that the difference does not change the comparison but only whether wind can be called emission-free) is now consistent with the e) criteria (compare the difference with result, reference value or the source's own range; judge whether it changes the conclusion). Numbers match answers.py (33, 0, 2460, 1.3 %, 21-168).
+- Both tasks demand independent application in an authentic or labelled-invented situation; no formula is named in the task text; k is defined, not the model.
+- s1 parts rise in demand (calculation, seasonal data and energy vs power, peak power, recommendation with counter-argument and assumptions). Rubrics reward reasoning, not the chosen method; "Hyväksytään myös" lists genuinely different valid answers.
+- s2 gives a template, free question choice, accepts "not comparable", does not reject a source by publisher.
+- Solutions follow the steps with symbolic-first chains and reasonableness checks; common mistakes are real.
+- Selkeä suomi: short sentences, terms explained at first use, still an application task.
+- No FY3 content. practice.py check OK; hash matches the packet.
