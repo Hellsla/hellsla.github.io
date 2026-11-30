@@ -246,11 +246,11 @@
           {
             "text": "The points lie roughly on a line: the speed is about $0.5\\,\\text{m/s}$ and the initial position about $0.4\\,\\text{m}$, so position is not proportional to time.",
             "correct": true,
-            "feedback": "Correct. From the times $1.0\\,\\text{s}$ and $5.0\\,\\text{s}$, $\\Delta s = 1.9\\,\\text{m}$ and $\\Delta t = 4.0\\,\\text{s}$, so $v \\approx 0.5\\,\\text{m/s}$, and the line cuts the $s$-axis at about $0.4\\,\\text{m}$. The quotient $s : t$ decreases ($0.90$, $0.75$, $0.63$, $0.62$ and $0.56\\,\\text{m/s}$), so position is not directly proportional to time. The points deviate from the line because of measurement uncertainty."
+            "feedback": "Correct. From the times $1.0\\,\\text{s}$ and $5.0\\,\\text{s}$, $\\Delta s = 1.9\\,\\text{m}$ and $\\Delta t = 4.0\\,\\text{s}$, so $v \\approx 0.5\\,\\text{m/s}$, and the line cuts the $s$-axis at about $0.4\\,\\text{m}$. The quotient $s : t$ decreases ($0.90$, $0.75$, $0.63$, $0.63$ and $0.56\\,\\text{m/s}$), so position is not directly proportional to time. The points deviate from the line because of measurement uncertainty."
           },
           {
             "text": "The points are not exactly on a line, so the motion is not uniform.",
-            "feedback": "Measured points always deviate slightly from a line because of measurement uncertainty. The points are still roughly on a line, so the uniform motion model fits. Only values calculated by the model lie exactly on a line."
+            "feedback": "Measured points usually deviate slightly from a line because of measurement uncertainty. The points are still roughly on a line, so the uniform motion model fits. Only values calculated by the model lie exactly on a line."
           },
           {
             "text": "The quotient $s : t$ is roughly the same in every row, so position is proportional to time and the speed is about $0.6\\,\\text{m/s}$.",

@@ -246,11 +246,11 @@
           {
             "text": "Pisteet ovat suunnilleen suoralla: nopeus on noin $0{,}5\\,\\text{m/s}$ ja alkupaikka noin $0{,}4\\,\\text{m}$, joten paikka ei ole verrannollinen aikaan.",
             "correct": true,
-            "feedback": "Oikein. Hetkistä $1{,}0\\,\\text{s}$ ja $5{,}0\\,\\text{s}$ saadaan $\\Delta s = 1{,}9\\,\\text{m}$ ja $\\Delta t = 4{,}0\\,\\text{s}$, joten $v \\approx 0{,}5\\,\\text{m/s}$, ja suora leikkaa $s$-akselin noin kohdassa $0{,}4\\,\\text{m}$. Osamäärä $s : t$ pienenee ($0{,}90$, $0{,}75$, $0{,}63$, $0{,}62$ ja $0{,}56\\,\\text{m/s}$), joten paikka ei ole suoraan verrannollinen aikaan. Pisteet poikkeavat suorasta mittausepävarmuuden takia."
+            "feedback": "Oikein. Hetkistä $1{,}0\\,\\text{s}$ ja $5{,}0\\,\\text{s}$ saadaan $\\Delta s = 1{,}9\\,\\text{m}$ ja $\\Delta t = 4{,}0\\,\\text{s}$, joten $v \\approx 0{,}5\\,\\text{m/s}$, ja suora leikkaa $s$-akselin noin kohdassa $0{,}4\\,\\text{m}$. Osamäärä $s : t$ pienenee ($0{,}90$, $0{,}75$, $0{,}63$, $0{,}63$ ja $0{,}56\\,\\text{m/s}$), joten paikka ei ole suoraan verrannollinen aikaan. Pisteet poikkeavat suorasta mittausepävarmuuden takia."
           },
           {
             "text": "Pisteet eivät ole täsmälleen suoralla, joten liike ei ole tasaista.",
-            "feedback": "Mittauspisteet poikkeavat aina hieman suorasta mittausepävarmuuden takia. Pisteet ovat silti suunnilleen suoralla, joten tasaisen liikkeen malli sopii. Täsmälleen suoralla ovat vain mallin laskemat arvot."
+            "feedback": "Mittauspisteet poikkeavat yleensä hieman suorasta mittausepävarmuuden takia. Pisteet ovat silti suunnilleen suoralla, joten tasaisen liikkeen malli sopii. Täsmälleen suoralla ovat vain mallin laskemat arvot."
           },
           {
             "text": "Osamäärä $s : t$ on suunnilleen sama joka rivillä, joten paikka on verrannollinen aikaan ja nopeus on noin $0{,}6\\,\\text{m/s}$.",

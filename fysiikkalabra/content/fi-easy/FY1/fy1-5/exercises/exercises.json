@@ -255,7 +255,7 @@
       "id": "fy1-5-L3-01",
       "level": 3,
       "text": "Tutkimusluotain on $40{,}0\\,\\text{AU}$:n päässä Auringosta. Se etenee siitä poispäin nopeudella $12{,}0\\,\\text{km/s}$. Oleta nopeus vakioksi.\n\nKuinka monen vuoden kuluttua luotain on mallin mukaan $60{,}0\\,\\text{AU}$:n päässä Auringosta? Käytä arvoja $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$ ja $1\\,\\text{a} = 31\\,557\\,600\\,\\text{s}$. Tulos on mallin arvo.",
-      "answer": 7.9,
+      "answer": 7.90,
       "unit": "a",
       "tolerance": 0.02
     },
@@ -279,7 +279,7 @@
     {
       "id": "fy1-5-L3-04",
       "level": 3,
-      "text": "Pyöräilijän paikka $s$ radan alusta mitattiin videoanalyysillä eli videokuvasta kuva kuvalta mittaamalla ajan $t$ funktiona. Piirrä pisteistä kuvaaja.\n\nPyöräilijän nopeus muuttuu kesken matkan. Siksi liikettä ei voi mallintaa yhdellä suoralla. Etsi taulukosta hetki, jolloin nopeus muuttuu. Mallinna liike kahtena tasaisena osana.\n\nLaske mallin avulla pyöräilijän keskivauhti aikavälillä $5{,}0\\text{–}35\\,\\text{s}$. Keskinopeus on paikan muutos jaettuna aikavälin pituudella. Hetkeä $35\\,\\text{s}$ ei ole taulukossa. Miksi keskivauhti ei ole osien nopeuksien keskiarvo?",
+      "text": "Pyöräilijän paikka $s$ radan alusta mitattiin videoanalyysillä eli videokuvasta kuva kuvalta mittaamalla ajan $t$ funktiona. Piirrä pisteistä kuvaaja.\n\nPyöräilijän nopeus muuttuu kesken matkan. Siksi liikettä ei voi mallintaa yhdellä suoralla. Etsi taulukosta hetki, jolloin nopeus muuttuu. Mallinna liike kahtena tasaisena osana.\n\nLaske mallin avulla pyöräilijän keskinopeus aikavälillä $5{,}0\\text{–}35\\,\\text{s}$. Keskinopeus on paikan muutos jaettuna aikavälin pituudella. Hetkeä $35\\,\\text{s}$ ei ole taulukossa. Miksi keskinopeus ei ole osien nopeuksien keskiarvo?",
       "kind": [
         "data",
         "graph",

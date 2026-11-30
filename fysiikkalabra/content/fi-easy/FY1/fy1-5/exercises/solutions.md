@@ -96,7 +96,7 @@
 **Kaava:** $$\begin{aligned} \Delta s &= s - s_0 \\ v &= \dfrac{\Delta s}{t} \\ vt &= s - s_0 \\ t &= \dfrac{s - s_0}{v} \end{aligned}$$
 **Muunnokset:** Matka $\Delta s = 60{,}0\,\text{AU} - 40{,}0\,\text{AU} = 20{,}0\,\text{AU}$. Sijoitetaan $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$: $\Delta s = 20{,}0 \cdot 149\,597\,870{,}7\,\text{km} = 2{,}9920 \cdot 10^{9}\,\text{km}$. Nopeus on jo yksikössä km/s. Siksi aika saadaan sekunteina, ja se muunnetaan lopuksi vuosiksi.
 **Sijoitus:** $t = \dfrac{2{,}9920 \cdot 10^{9}\,\text{km}}{12{,}0\,\text{km/s}} = 2{,}4933 \cdot 10^{8}\,\text{s} = \dfrac{2{,}4933 \cdot 10^{8}\,\text{s}}{31\,557\,600\,\text{s/a}} = 7{,}90\,\text{a}$
-**Vastaus:** $7{,}9\,\text{a}$ eli noin $7{,}9$ vuotta, kolme merkitsevää numeroa. Etäisyydet $40{,}0\,\text{AU}$ ja $60{,}0\,\text{AU}$ sekä nopeus $12{,}0\,\text{km/s}$ on annettu kolmen numeron tarkkuudella.
+**Vastaus:** $7{,}90\,\text{a}$ eli noin $7{,}90$ vuotta, kolme merkitsevää numeroa. Etäisyydet $40{,}0\,\text{AU}$ ja $60{,}0\,\text{AU}$ sekä nopeus $12{,}0\,\text{km/s}$ on annettu kolmen numeron tarkkuudella.
 **Järkevyys:** Yhdessä vuodessa luotain kulkee noin $12\,\text{km/s} \cdot 3{,}16 \cdot 10^{7}\,\text{s} \approx 3{,}8 \cdot 10^{8}\,\text{km} \approx 2{,}5\,\text{AU}$. Matka $20{,}0\,\text{AU}$ vie siis noin $20{,}0 : 2{,}5 = 8$ vuotta, mikä sopii tulokseen $7{,}9\,\text{a}$.
 
 ## fy1-5-L3-02
@@ -178,7 +178,7 @@
 
 ## fy1-5-L3-04
 **Annettu:** taulukon mittauspisteet $(t;\ s)$: $(0\,\text{s};\ 0\,\text{m})$, $(5{,}0\,\text{s};\ 15\,\text{m})$, $(10\,\text{s};\ 30\,\text{m})$, $(15\,\text{s};\ 35\,\text{m})$, $(20\,\text{s};\ 40\,\text{m})$, $(30\,\text{s};\ 50\,\text{m})$ ja $(40\,\text{s};\ 60\,\text{m})$
-**Kysytty:** keskivauhti $v_\text{ka}$ aikavälillä $5{,}0\text{–}35\,\text{s}$ ja syy, miksi se ei ole osien nopeuksien keskiarvo
+**Kysytty:** keskinopeus $v_\text{ka}$ aikavälillä $5{,}0\text{–}35\,\text{s}$ ja syy, miksi se ei ole osien nopeuksien keskiarvo
 **Periaate:** Kuvaajassa pisteet ovat kahdella suoralla osalla. Osien kulmakertoimet ovat eri suuret, joten yksi suora ei sovi koko liikkeeseen. Liike mallinnetaan paloittain. Kummallakin osalla on oma tasainen nopeutensa. Hetken $35\,\text{s}$ paikka lasketaan jälkimmäisen osan mallista. Keskinopeus on paikan muutos jaettuna aikavälin pituudella.
 **Kuvaajan lukeminen:** Pisteet aikavälillä $0\text{–}10\,\text{s}$ ovat samalla jyrkällä suoralla. Hetkestä $10\,\text{s}$ alkaen suora on loivempi. Pisteet $(10\,\text{s};\ 30\,\text{m})$, $(20\,\text{s};\ 40\,\text{m})$ ja $(40\,\text{s};\ 60\,\text{m})$ ovat samalla loivalla suoralla. Nopeus muuttuu siis hetkellä $t = 10\,\text{s}$.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ s &= s_{10} + v_2 (t - 10\,\text{s}) \\ v_\text{ka} &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s(35\,\text{s}) - s(5{,}0\,\text{s})}{35\,\text{s} - 5{,}0\,\text{s}} \end{aligned}$$

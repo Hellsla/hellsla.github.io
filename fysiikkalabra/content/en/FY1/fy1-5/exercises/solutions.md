@@ -96,7 +96,7 @@
 **Formula:** $$\begin{aligned} \Delta s &= s - s_0 \\ v &= \dfrac{\Delta s}{t} \\ vt &= s - s_0 \\ t &= \dfrac{s - s_0}{v} \end{aligned}$$
 **Conversions:** The distance is $\Delta s = 60.0\,\text{AU} - 40.0\,\text{AU} = 20.0\,\text{AU}$. Substituting $1\,\text{AU} = 149\,597\,870.7\,\text{km}$: $\Delta s = 20.0 \cdot 149\,597\,870.7\,\text{km} = 2.9920 \cdot 10^{9}\,\text{km}$. The speed is already in km/s, so the time comes out in seconds and is converted to years at the end.
 **Substitution:** $t = \dfrac{2.9920 \cdot 10^{9}\,\text{km}}{12.0\,\text{km/s}} = 2.4933 \cdot 10^{8}\,\text{s} = \dfrac{2.4933 \cdot 10^{8}\,\text{s}}{31\,557\,600\,\text{s/a}} = 7.90\,\text{a}$
-**Answer:** $7.9\,\text{a}$, about $7.9$ years, three significant figures: the distances $40.0\,\text{AU}$ and $60.0\,\text{AU}$ and the speed $12.0\,\text{km/s}$ are given to three figures.
+**Answer:** $7.90\,\text{a}$, about $7.90$ years, three significant figures: the distances $40.0\,\text{AU}$ and $60.0\,\text{AU}$ and the speed $12.0\,\text{km/s}$ are given to three figures.
 **Reasonableness:** In one year the probe travels about $12\,\text{km/s} \cdot 3.16 \cdot 10^{7}\,\text{s} \approx 3.8 \cdot 10^{8}\,\text{km} \approx 2.5\,\text{AU}$. The distance $20.0\,\text{AU}$ then takes about $20.0 : 2.5 = 8$ years, which fits the result $7.9\,\text{a}$.
 
 ## fy1-5-L3-02

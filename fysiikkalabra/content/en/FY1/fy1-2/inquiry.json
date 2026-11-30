@@ -99,7 +99,7 @@
         },
         {
           "text": "In seconds, because light is so fast.",
-          "feedback": "The values of the model refute this: the light travel time is $3340\\,\\text{s}$, so in seconds the value is much greater than $6.68$ in AU. Light is fast, but the second is a small unit, so the value is thousands."
+          "feedback": "The values of the model refute this: the light travel time is $3340\\,\\text{s}$, so in seconds the value is much greater than $6.68\\,\\text{AU}$. Light is fast, but the second is a small unit, so the value is thousands."
         },
         {
           "text": "The same in all, because the distance is the same.",

@@ -255,7 +255,7 @@
       "id": "fy1-5-L3-01",
       "level": 3,
       "text": "Tutkimusluotain on $40{,}0\\,\\text{AU}$:n päässä Auringosta ja etenee siitä poispäin nopeudella $12{,}0\\,\\text{km/s}$. Oleta nopeus vakioksi.\n\nKuinka monen vuoden kuluttua luotain on mallin mukaan $60{,}0\\,\\text{AU}$:n päässä Auringosta? Käytä arvoja $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$ ja $1\\,\\text{a} = 31\\,557\\,600\\,\\text{s}$. Tulos on mallin arvo.",
-      "answer": 7.9,
+      "answer": 7.90,
       "unit": "a",
       "tolerance": 0.02
     },

@@ -99,7 +99,7 @@
         },
         {
           "text": "Sekunteina, koska valo on niin nopea.",
-          "feedback": "Mallin arvot kumoavat tämän: valon kulkuaika on $3340\\,\\text{s}$, joten sekunteina luku on paljon suurempi kuin $6{,}68$ AU:na. Valo on nopea, mutta sekunti on pieni yksikkö, joten luku on tuhansia."
+          "feedback": "Mallin arvot kumoavat tämän: valon kulkuaika on $3340\\,\\text{s}$, joten sekunteina luku on paljon suurempi kuin $6{,}68\\,\\text{AU}$:na. Valo on nopea, mutta sekunti on pieni yksikkö, joten luku on tuhansia."
         },
         {
           "text": "Kaikissa sama, koska matka on sama.",

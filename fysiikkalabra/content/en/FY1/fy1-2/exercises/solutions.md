@@ -16,7 +16,7 @@
 **Conversions:** A megametre is a thousand kilometres, so a kilometre is a thousandth of a megametre. Since $10^{3}\,\text{km} = 1\,\text{Mm}$, we have $1\,\text{km} = 1\,\text{Mm} : 10^{3} = 10^{-3}\,\text{Mm}$. In place of the kilometre we write $10^{-3}\,\text{Mm}$.
 **Substitution:** $s = 3.844\cdot10^{5}\,\text{km} = 3.844\cdot10^{5}\cdot 10^{-3}\,\text{Mm} = 384.4\,\text{Mm}$
 **Answer:** $384.4\,\text{Mm}$, four significant figures like the given value $3.844\cdot10^{5}\,\text{km}$. The conversion factor $1\,\text{km} = 10^{-3}\,\text{Mm}$ is exact, so the conversion does not change the precision: the numerical value is multiplied by a thousandth and the result is not rounded.
-**Reasonableness:** A megametre is a thousand kilometres, and $384\,400\,\text{km}$ is about $400\,000\,\text{km}$, so the result is about $400\,\text{Mm}$. The distance lies between the powers of ten $10^{8}\,\text{m} = 100\,\text{Mm}$ and $10^{9}\,\text{m} = 1000\,\text{Mm}$, as it should.
+**Reasonableness:** A megametre is a thousand kilometres, and $3.844\cdot10^{5}\,\text{km}$ is about $4\cdot10^{5}\,\text{km}$, so the result is about $400\,\text{Mm}$. The distance lies between the powers of ten $10^{8}\,\text{m} = 100\,\text{Mm}$ and $10^{9}\,\text{m} = 1000\,\text{Mm}$, as it should.
 
 ## fy1-2-L1-03
 **Given:** length $l = 2.35\,\text{m}$ (three significant figures), width $w = 0.80\,\text{m}$ (two significant figures, the trailing zero is significant)
@@ -256,6 +256,8 @@ The definition based on an object was given up because the comparisons showed th
 
 A constant of nature is the same everywhere and at all times. It cannot wear, get dirty, be damaged or be lost like an object.
 
+When the kilogram is based on the Planck constant, any well enough equipped laboratory can realize the kilogram itself, without comparing its weights with one object kept in France. According to BIPM, the new definition assures the long-term stability of the unit of mass and is of more use to modern science.
+
 **Self-assessment a):** In my answer I
 
 - tell that the old kilogram was the mass of one object and the new definition is based on the Planck constant
@@ -284,8 +286,6 @@ $$\begin{aligned}
 **Model answer b):** A change of one milligram is $0.0001\,\%$, one millionth of the mass. It is $40$ times larger than the observed difference of the prototypes, $25\,\mu\text{g}$, which is only $2.5\cdot10^{-6}\,\%$.
 
 Such small differences do not show in everyday measurements, but in the most precise measurements they matter, and they grow the longer the objects keep changing.
-
-When the kilogram is based on the Planck constant, any well enough equipped laboratory can realize the kilogram itself, without comparing its weights with one object kept in France. According to BIPM, the new definition assures the long-term stability of the unit of mass and is of more use to modern science.
 
 **Answer:** A change of one milligram is $0.0001\,\%$, or $10^{-4}\,\%$, of the mass. The result has one significant figure, because the change $1\,\text{mg}$ is given to one figure.
 

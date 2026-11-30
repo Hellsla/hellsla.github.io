@@ -16,7 +16,7 @@
 **Muunnokset:** Megametri on tuhat kilometriä, joten kilometri on tuhannesosa megametristä. Koska $10^{3}\,\text{km} = 1\,\text{Mm}$, on $1\,\text{km} = 1\,\text{Mm} : 10^{3} = 10^{-3}\,\text{Mm}$. Kilometrin paikalle kirjoitetaan $10^{-3}\,\text{Mm}$.
 **Sijoitus:** $s = 3{,}844\cdot10^{5}\,\text{km} = 3{,}844\cdot10^{5}\cdot 10^{-3}\,\text{Mm} = 384{,}4\,\text{Mm}$
 **Vastaus:** $384{,}4\,\text{Mm}$, neljä merkitsevää numeroa kuten annetussa arvossa $3{,}844\cdot10^{5}\,\text{km}$. Muunnoskerroin $1\,\text{km} = 10^{-3}\,\text{Mm}$ on tarkka, joten muunnos ei muuta tarkkuutta: lukuarvo kerrotaan tuhannesosalla eikä tulosta pyöristetä.
-**Järkevyys:** Megametri on tuhat kilometriä, ja $384\,400\,\text{km}$ on noin $400\,000\,\text{km}$, joten tulos on noin $400\,\text{Mm}$. Etäisyys on kymmenpotenssien $10^{8}\,\text{m} = 100\,\text{Mm}$ ja $10^{9}\,\text{m} = 1000\,\text{Mm}$ välissä, kuten pitääkin.
+**Järkevyys:** Megametri on tuhat kilometriä, ja $3{,}844\cdot10^{5}\,\text{km}$ on noin $4\cdot10^{5}\,\text{km}$, joten tulos on noin $400\,\text{Mm}$. Etäisyys on kymmenpotenssien $10^{8}\,\text{m} = 100\,\text{Mm}$ ja $10^{9}\,\text{m} = 1000\,\text{Mm}$ välissä, kuten pitääkin.
 
 ## fy1-2-L1-03
 **Annettu:** pituus $l = 2{,}35\,\text{m}$ (kolme merkitsevää numeroa), leveys $w = 0{,}80\,\text{m}$ (kaksi merkitsevää numeroa, loppunolla on merkitsevä)
