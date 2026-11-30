@@ -1,20 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: 149d9f8c6d577024
+VERDICT: FAIL
+CONTENT-HASH: 30e7ca978d835507
 
 ## Blocking
+- inquiry.json:253 (aineisto, distractor "The points are not exactly on a line…", feedback) — B: "Measured points always deviate slightly from a line" states as universal what holds only usually; a measured point can lie on the fitted line (guardrails "Fits": *usually*, never an absolute). — "Measured points usually deviate slightly from the line because of measurement uncertainty." (Same fix as fi and fi-easy.)
 
 ## Polish
-- content/en/FY1/fy1-5/lesson.md:202 (and inquiry.json hook, tarkistus-3 model) — "the speed of the probe relative to the Sun at the crossing was 15.341 km/s": 15.341 km/s is JPL's current (2026) heliocentric speed (packet scope note); at the 2018 crossing it was about 15.4 km/s (the lesson's own "slows by about 0.1 km/s over 2018–2026" implies this). Fix: "The probe's speed relative to the Sun is now $v = 15.341\,\text{km/s}$ (NASA/JPL)" or drop "at the crossing".
-- content/en/FY1/fy1-5/lesson.md:202 — $s_0 = 119.0\,\text{AU}$ (Burlaga et al. 2019, a correct peer-reviewed value) differs from the course brief's 119,7 AU; if *Units and prefixes*/fy1-2 shows 119,7 AU, one sentence should say why the chapters differ (guardrails "Numbers agree between chapters").
-- assets/sims/fy1/fy1-5/sim.js:776 — the readout writes a decimal comma ($2{,}0$) on the English page too (screenshot koe-2); not physics, for the visual reviewer.
+- lesson.md:121 — "The speed of the probe … at the crossing was $v = 15.341\,\text{km/s}$ (NASA/JPL)": the scope note gives this as the JPL mission-status speed, and the Principle step says the probe slowed by about 0.1 km/s over 2018–2026. "At the crossing" is probably the wrong date for this value; the effect on 144.9 AU is under 0.2 AU. — Drop "at the crossing" or cite the mission-status page.
+- lesson.md:52 / 57 — "In the examples of this chapter the object moves in the positive direction" comes right after the walker with $v = -2.0$ m/s, and the slope formula is named *average speed* although the text treats the slope as a signed velocity. — Qualify it, or say that the speed is $|v|$ when $v < 0$.
+- inquiry.json:249 — the slope is read from two raw points (1.0 s, 5.0 s) instead of the fitted line the task asks for. The fit gives 0.49 m/s and 0.44 m, so the answer is unchanged. — "Read from the fitted line…".
 
 ## Checked
-- One script recomputed: worked example v = 0.0088602 AU/day, 2922 days, s = 144.89 AU ≈ 2.17·10¹⁰ km; reasonableness 3.2 AU/yr; Feb 15 2026 model 142.56 AU, difference 0.49 AU; solar deceleration over 2018–2026 integrated ≈ 0.09 km/s ("about 0.1 km/s" right).
-- Siirto 390 m, mistakes 1092 and 270 m; tarkistus-2 v = 3.0 m/s, s₀ = 4.0 m, mistakes 7 and 3; predictions 14 m (distractors 20, 12 m), virhe 23 vs 33 m; exit ticket 30 km and 10 m; pysähdy 18 m, 25 m/s, 72 km/h = 20 m/s.
-- Exactly one correct option in every choice item; every distractor's feedback states the right reason (kertaus slope Δt:Δs on an (s,t) graph; horizontal (t,s) line = rest).
-- Graph figure is to scale (68.8 px/s, 9.6 px/m): lines 3 m/s through 0 and 5 m, triangle Δt = 2 s, Δs = 6 m.
-- Distance-from-Earth vs distance-from-Sun caveat (≤ about 1 AU) stated in the worked example and the tarkistus-3 model answer; comparison conclusion sound.
-- sim.js implements s = s₀ + vt, ds = vt; slope readout (pos(6) − pos(2))/4 s = v; ranges fit the 0–60 m track (10 + 5·10 = 60).
-- Experiments: s₀ and v locked, t varied on a 0.5 s slider (2, 4, 8 s reachable); simState gives s and ds; koe-2 starts at s₀ = 6 m (screenshot).
-- Model box states its assumptions; model values named as such; scope stays at s = s₀ + vt.
-- Hash identical at start and end.
+- A script compared every number in lesson.md, inquiry.json, exit-ticket.json and the SVGs with the Finnish version, which I recomputed independently. The numbers are identical and none is missing or added.
+- inquiry.json matches fi: the same correct option in every choice, the same numeric answers, tolerances and mistakes, and the same experiment initial, locked, vary, min and measure keys.
+- sim.js is identical to the one reviewed for fi. It implements s = s0 + vt, and simState gives s and ds for koe-1 and koe-2.
+- Worked example: 2922 days → 144.89 AU ≈ 144.9 AU, about 2.17·10¹⁰ km. The model gives 142.6 AU on 15 Feb 2026 against JPL's 143.05 AU from Earth. In February Earth is on the far side from the probe (about +0.6 AU), so the 0.5 AU difference fits the explanation.
+- The gravity slowdown of about 0.09 km/s over 8 years is right, so "negligible" holds.
+- Terms: speed is |v| and velocity is signed. This matches the glossary.
+- The hash was the same at the start and at the end.
