@@ -49,7 +49,6 @@ new p5((p) => {
     const ls = p.createElement('label').parent(controls); p.createSpan(__('nopeus')).parent(ls); selSpeed = p.createSelect().parent(ls);
     selSpeed.option(__('hidas'), '0.25'); selSpeed.option(__('normaali'), '1'); selSpeed.option(__('nopea'), '2'); selSpeed.selected('1');
     for (const el of [selType, selSrc, selTen, slF]) { el.elt.addEventListener('input', restart); el.elt.addEventListener('change', restart); }
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({
