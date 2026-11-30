@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 19f12c96b2b50e2b
+CONTENT-HASH: 665c99d4032274a8
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] third pysahdy block (two machines) — gives the 3 dB rule that an L2 exercise partly asks; numbers differ, so acceptable.
-- [Minor] opened answers: no capture of an open Vastaus at 360 px; relied on the layout 360/390 check (ok).
-
-## Vanhan sisällön löydökset
-- none
+- [Minor] fy5-15-sim-1280 — the control row is uneven: the "P = 50 mW" value wraps under its label and the sliders sit at different heights, while the readout is above the controls (at 390 px it is below). Align the control grid in the shared sim layout.
+- [Minor] fy5-15-sim-390/1280 — the removed note ("Kaarten kirkkaus kuvaa tasoa…") also explained the ring on the graph. The ring and dashed lines are self-evident, and the lead line below the sim says to move the meter, so it may stay removed.
 
 ## Checked
-- theory-1280-1 and theory-1280-4 (fi): all three blocks rendered closed (label, left rule, Vastaus summary, spacing, column width fit); block 1 sits after the point-source paragraph and photo, block 2 after the decibel paragraph and scale figure, block 3 after the summation paragraph and bar figure. Each is answerable from the paragraph just read (inverse-square, 10 dB per tenfold, 3 dB per halving).
-- Second block replaced: now a thousandfold question (30 dB), no longer the L1-05 duplicate; no exercise asks it.
-- Language natural, glossary terms consistent, units and maths in LaTeX ($3 \cdot 10\,\text{dB} = 30\,\text{dB}$ renders correctly).
+- fy5-15-sim-390 and fy5-15-sim-1280: after the removal of the note paragraph the canvas, graph, controls, readout and the closed boxes Käyttöohje, Mallin oletukset and Laskennan selitys render intact. There is no clipping or overlap, and the LaTeX labels (L, r, units) are legible. The decimal comma in the readout is fine.
+- contact-1 (#1 opening, #2 sim, #3 hero picture, #4 point-source figure, #5 scale figure, #6 graph, #7 bars, #8 to #12 example and Pohdinta): the new hero and kartio pictures (teacher-approved) look consistent with the palette, and the layout survived. Text is unchanged apart from the sim note.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
