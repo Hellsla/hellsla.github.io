@@ -1,18 +1,21 @@
-VERDICT: FAIL
-CONTENT-HASH: 014baea53512adef
+VERDICT: PASS
+CONTENT-HASH: 4afca2982fcedde8
 
 ## Blocking
-- inquiry.json:309 (siirto, solution "Vastaus") — A: the rounding reason is wrong. The task gives $1{,}0\,\text{m}$, $3{,}0\,\text{m}$, $12\,\text{mm}$ and $6{,}0\,\text{mm}$, all with two significant figures. They are data, not exact numbers, so the claim "Etäisyyksien ja paksuuksien suhteet ovat tarkkoja lukuja" has no basis and the answer has two figures. A student who rounds to the data's precision gives $13\,\mu\text{Sv}$. That is 4 % off, outside `tolerance` 0.02 (house rule). — Fix: write the data with three figures ($1{,}00\,\text{m}$, $3{,}00\,\text{m}$, $12{,}0\,\text{mm}$, $6{,}00\,\text{mm}$) and give the rounding reason from them. Or keep the data and answer $13\,\mu\text{Sv}$ (two figures), with a tolerance that accepts both 12,5 and 13.
 
 ## Polish
-- inquiry.json:309 (siirto, Järkevyys) — "alle sadasosa säteilytyöntekijän vuosirajasta" is true but weak: $12{,}5\,\mu\text{Sv}$ is about $0{,}06\,\%$ of $20\,\text{mSv}$, so under one thousandth. — Write "alle tuhannesosa".
-- assets/sims/fy8/fy8-13/sim.js:143 — The photons fly in a flat fan with a fixed ±11 px window, so the window's flash rate falls roughly as $1/r$ (about 2,4× from 1 m to 2 m), not as $1/r^2$. The readout and the Mallin oletukset box are right ("lukemat on laskettu"), but a student who watches the flashes sees the wrong law. — Add to `model` that the picture is flat and does not show the square law, or thin the emission with $1/r^2$.
+- assets/sims/fy8/fy8-13/sim.js:1032–1050 — the photon picture is a flat fan (±0,45 rad) and a hit is "photon crosses the window's 22 px band", so window flashes fall about as 1/r (roughly 26 → 11 → 5 per second at 1, 2 and 4 m), not as 1/r². The Mallin oletukset box says the photons only show the idea and the readouts are computed (C, not blocking). To make the picture agree with the law, decide each photon's hit when it is emitted, with probability ∝ (1 m / r)² × trans.
+- inquiry.json siirto solution "Vastaus" — "kaikilla lähtöarvoilla … kolme merkitsevää numeroa" lists only the five 3-figure data. Optionally add that 15 min is a set time span, so it is exact and does not limit the answer (NOTES §2).
+- inquiry.json tarkistus-2 Järkevyys — "Kuvaajan säteilyn energia on siis hieman suurempi kuin cesium-137:n" assumes concrete of the same density. Optionally write "luultavasti".
 
 ## Checked
-- Recomputed every number in one script (koe 1 and 2 values, example 4,0 mSv, Etsi virhe 1,2 mSv, siirto 12,5 µSv and its mistakes 37,5/25/50/750, tarkistus-2 5,0 cm); all agree with lesson-answers.py.
-- sim.js gives $\dot{H} = 40 (1/r)^2 (1/2)^{x/6}$; `Hdot` at the experiments' initial values; the locks isolate r and x; the stated assumptions match the code.
-- ICRP 103 factors ($w_\text{T}$ sum 1); STUK-A263 breakdown; radon 94, 300 and 200 Bq/m³; dose limits 20 and 1 mSv.
-- Cs-137 half-value layers (NIST, narrow beam): lead 5,5 mm, concrete 3,9 cm, as the text says.
-- Figures lahteet and suoja to scale; vaimennus reads 80 → 40 at 5 cm; the photo reads 4,45 CPS.
-- Exactly one correct option in each choice task; all feedback, the model answers and the exit ticket are right.
-- The conditions of the inverse-square law and of the half-value layer are stated where each is used.
+- One script recomputed everything: sim model values 40,0/10,0/4,44/2,50 µSv/h (r) and 40,0/20,0/10,0/5,00/1,25 µSv/h (lead), 1 Gy → 2,4·10⁻⁴ K, radon fraction decaying in 5 s ≈ 1·10⁻⁵, 5,1/5,9 = 86 %, radon ≈ 68 %, Σw_T = 1,00, worked example 1,67 mGy → 33,3 mSv → 4,0 mSv, Etsi virhe 1,2 mSv, siirto 12,5 µSv with the mistakes 37,5, 25, 50 and 750, check 2 at 25 cm 2,5 µSv/h. All of them agree with lesson-answers.py and the text.
+- The round-1 fix is in place: the siirto data now have three significant figures (1,00 m, 3,00 m, 12,0 mm, 6,00 mm, 1,80 mSv/h), so the answer 12,5 µSv with three figures is justified. The solution derives the formula symbolically before substituting.
+- sim.js: Hdot = 40/r² · (½)^(x/6,0) matches the lesson's model, and the model box states the limits (point source, no air attenuation, no build-up, no background). simState gives r, x, t and Hdot. Koe 1 (x and t locked, r varied) and koe 2 (r and t locked, x varied) each isolate their parameter at the initial values.
+- Narrow-beam half-value layers for Cs-137 at 662 keV, computed from μ/ρ: lead 5,5 mm and concrete 3,9 cm, which matches the text's 5,5 mm and about 4 cm. The model's 6,0 mm is stated as rounded.
+- STUK-A263 figures, the outdoor range 0,05–0,30 µSv/h, the reference levels 300/200 Bq/m³ (1044/2018), the dose limits 20/1 mSv (859/2018), the ICRP 103 w_R and w_T values, and the radon chain with Po-218/Po-214 alpha emitters are all correct.
+- The figures match their data: the bar chart is to scale (4,0 / 1,1 / 0,8); the lead curve passes 40 → 20 → 10 → 5; the concrete curve passes 80 → 40 at 5 cm and 20 at 10 cm.
+- Every prediction, check and kertaus item has exactly one correct option, and every distractor's feedback gives the right physics and numbers.
+- The effective dose is described with its conditions (an average person, small doses, not an individual's risk). The inverse-square law states when it holds (small source, little air attenuation). The half-value layer model states the scatter and build-up caveat.
+- The worked example, the explain model answers and the exit ticket agree with the theory and the summary.
+- Scope: everything is within the FY8 central content "ionisoivan säteilyn lajit ja biologiset vaikutukset".
