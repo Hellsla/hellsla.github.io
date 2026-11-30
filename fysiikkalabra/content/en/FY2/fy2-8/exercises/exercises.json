@@ -353,7 +353,7 @@
     {
       "id": "fy2-8-L2-10",
       "level": 2,
-      "text": "We look at how low-emission the electricity of different countries is. The chart of <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (accessed 16 November 2026) shows the lifecycle emission factor $e$ of electricity production (on the page ”lifecycle carbon intensity”, source Ember) and the shares of the production methods. The page <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (accessed 16 November 2026) shows the state of the Finnish electricity system in real time. The table holds the values read from the pages, so the task works even after the data on the pages has changed. You may compare the table with the pages' current view, but no answer depends on it.\n\na) Compare the electricity production of Finland, Sweden and Poland in $2025$. Which two production methods give the largest shares in each country?\n\nb) Calculate the ratio of the largest to the smallest emission factor $e$. How many times larger is the largest value?\n\nc) An appliance uses $5.0\\,\\text{kWh}$ of electrical energy. Calculate the calculated emission of this use in each of the three countries with the country's emission factor. Give the answer in kilograms.\n\nd) According to the Fingrid page, at 10:48 on 16 November 2026 the emission estimate of the electricity produced was $16\\,\\text{g/kWh}$ and that of the electricity consumed $15\\,\\text{g/kWh}$. Explain why the estimates for produced and consumed electricity can differ, and why Fingrid's figure differs so much from OWID's figure $57.47\\,\\text{g/kWh}$ for Finland in $2025$. Use the import, production, consumption and wind power readings of the table.\n\ne) Evaluate the claim: ”From the emission factor you can directly conclude which country's electricity production is the most environmentally friendly.”\n\nEnter in the answer box the emission of Poland's electricity from part c) in kilograms.",
+      "text": "We look at how low-emission the electricity of different countries is. The chart of <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (accessed 16 November 2026) shows the lifecycle emission factor $e$ of electricity production (on the page ”lifecycle carbon intensity”, source Ember) and the shares of the production methods. The table holds the values read from the page, so the task works even after the data on the page has changed. You may compare the table with the page's current view, but no answer depends on it.\n\na) Compare the electricity production of Finland, Sweden and Poland in $2025$. Which two production methods give the largest shares in each country?\n\nb) Calculate the ratio of the largest to the smallest emission factor $e$. How many times larger is the largest value?\n\nc) An appliance uses $5.0\\,\\text{kWh}$ of electrical energy. Calculate the calculated emission of this use in each of the three countries with the country's emission factor. Give the answer in kilograms.\n\nd) Explain in one sentence why the emission factor alone does not tell which country's electricity production is the most environmentally friendly.\n\nEnter in the answer box the emission of Poland's electricity from part c) in kilograms.",
       "kind": [
         "data",
         "reasoning"
@@ -362,7 +362,7 @@
       "unit": "kg",
       "tolerance": 0.02,
       "data": {
-        "caption": "Lifecycle emission factor of electricity production and the shares of production methods in 2025 (Our World in Data / Ember) and the state of the Finnish electricity system at 10:48 on 16 November 2026 (Fingrid), read 16 November 2026",
+        "caption": "Lifecycle emission factor of electricity production and the shares of production methods in 2025 (Our World in Data / Ember), read 16 November 2026",
         "columns": [
           "Quantity",
           "Finland",
@@ -423,42 +423,6 @@
             "12.6",
             "5.8",
             "4.9"
-          ],
-          [
-            "Produced, emission estimate $(\\text{g/kWh})$, Fingrid",
-            "16",
-            "–",
-            "–"
-          ],
-          [
-            "Consumed, emission estimate $(\\text{g/kWh})$, Fingrid",
-            "15",
-            "–",
-            "–"
-          ],
-          [
-            "Import − / export + $(\\text{MW})$, Fingrid",
-            "−210",
-            "–",
-            "–"
-          ],
-          [
-            "Production $(\\text{MW})$, Fingrid",
-            "11 341",
-            "–",
-            "–"
-          ],
-          [
-            "Consumption $(\\text{MW})$, Fingrid",
-            "11 603",
-            "–",
-            "–"
-          ],
-          [
-            "Wind $(\\text{MW})$, Fingrid",
-            "5571",
-            "–",
-            "–"
           ]
         ]
       }
@@ -466,7 +430,7 @@
     {
       "id": "fy2-8-L2-11",
       "level": 2,
-      "text": "The amount of electricity produced by wind power varies with the weather. The page <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (accessed 16 November 2026) shows Finland's electricity production, consumption and the estimate of the carbon dioxide emission of the electricity consumed in $\\text{g/kWh}$. The table holds the readings at whole hours from the page's ”Today” view on 16 November 2026 (Finnish time). The page states that the estimate is based on emission factors of the production methods. You may compare the table with the page's current view, but no answer depends on it.\n\na) Calculate the share of wind power in Finland's electricity production at each of the three times. Compare the shares with the emission estimate $e$ of the electricity consumed.\n\nb) Calculate the calculated emission of consuming $10\\,\\text{kWh}$ of electricity at each time. Give the answer in grams.\n\nc) Calculate how much the wind power changed during the periods 01:00–08:00 and 08:00–10:00, and how much $e$ changed in each period per $1000\\,\\text{MW}$ change of wind power. Explain why the decrease of wind power did not raise $e$ equally in the two periods.\n\nd) Evaluate the benefits and limits of charging an electric car when $e$ is small. As a help, calculate how much smaller the emission of $10\\,\\text{kWh}$ is at 01:00 than at 10:00.\n\nEnter in the answer box the emission at 10:00 in grams from part b).",
+      "text": "The amount of electricity produced by wind power varies with the weather. The page <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (accessed 16 November 2026) shows Finland's electricity production and the estimate of the carbon dioxide emission of the electricity consumed in $\\text{g/kWh}$. The table holds the readings at whole hours from the page's ”Today” view on 16 November 2026 (Finnish time). The page states that the estimate is based on emission factors of the production methods. You may compare the table with the page's current view, but no answer depends on it.\n\na) Calculate the share of wind power in Finland's electricity production at each of the three times. Compare the shares with the emission estimate $e$ of the electricity consumed.\n\nb) Calculate the calculated emission of consuming $10\\,\\text{kWh}$ of electricity at each time. Give the answer in grams.\n\nc) Explain in one sentence why the emission estimate $e$ is smallest when the share of wind power is largest.\n\nEnter in the answer box the emission at 10:00 in grams from part b).",
       "kind": [
         "data",
         "reasoning"
@@ -490,34 +454,10 @@
             "5885"
           ],
           [
-            "Hydro $(\\text{MW})$",
-            "1520",
-            "1920",
-            "1780"
-          ],
-          [
-            "Nuclear $(\\text{MW})$",
-            "about 2590",
-            "about 2590",
-            "about 2590"
-          ],
-          [
             "Production $(\\text{MW})$",
             "12 791",
             "12 570",
             "11 610"
-          ],
-          [
-            "Consumption $(\\text{MW})$",
-            "10 647",
-            "11 406",
-            "11 737"
-          ],
-          [
-            "Export + / import − $(\\text{MW})$",
-            "+2142",
-            "+1124",
-            "−152"
           ],
           [
             "Emission estimate of the electricity consumed $e\\,(\\text{g/kWh})$",

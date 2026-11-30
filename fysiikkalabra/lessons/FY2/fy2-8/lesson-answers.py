@@ -27,3 +27,4 @@ a["inq-siirto-gwh-slip-t"] = 490 * 100 / 1e6         # mistake: GWh kept: 49 000
 a["inq-hake-ratio"] = 400 / 50                        # transport: 400 km vs 50 km, eight times the distance
 a["inq-trip-100km-kg"] = 6.0 * 32 * 69 / 1e3          # mistake: only 100 km, 13,2 kg
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
+a["inq-ennuste2-ratio"] = 820 / 12                  # coal / wind (12 g/kWh): about 68, "noin 70-kertainen" (ennuste-2)
