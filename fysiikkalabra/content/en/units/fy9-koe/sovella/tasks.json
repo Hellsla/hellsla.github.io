@@ -210,7 +210,7 @@
           "text": "Make a graph of the data and fit a line to it.",
           "hints": [
             "The resistance depends on the length, the cross-sectional area and the material of the wire. Which of these changed in the measurement?",
-            "The expression $R = \\rho\\dfrac{L}{A}$ has the form $y = kx$ when $\\rho$ and $A$ stay the same. Which quantities are then $y$ and $x$?",
+            "The expression $R = \\rho\\dfrac{L}{A}$ is a linear function of $L$ when $\\rho$ and $A$ stay the same: a straight line with slope $\\dfrac{\\rho}{A}$. Which quantities go on the axes?",
             "Mark the points and fit a line so that there are points on both sides of it. Do not force the line through the origin unless the data requires it."
           ],
           "criteria": [
@@ -308,14 +308,13 @@
       ],
       "skills": [
         "fy6-3",
-        "fy1-4",
-        "fy5-9"
+        "fy1-4"
       ],
       "links": {
         "experiment": "fy1-3",
         "graph": "fy1-4",
         "transfer": "fy6-3",
-        "math": "fy5-9",
+        "math": "fy6-3",
         "communication": "fy1-4"
       }
     },

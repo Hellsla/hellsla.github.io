@@ -157,7 +157,7 @@
 - d-kohdassa poikkeamaa selitetään satunnaisilla virheillä, vaikka kaikki pisteet ovat siirtyneet samaan suuntaan.
 
 ### Hyväksytään myös
-- b-kohdassa kuvaaja $(L, R)$ eli akselit toisin päin: silloin kulmakerroin on $\tfrac{A}{\rho}$ ja $\rho = \tfrac{A}{k}$.
+- b-kohdassa kuvaaja $(R, L)$ eli akselit toisin päin: silloin kulmakerroin on $\tfrac{A}{\rho}$ ja $\rho = \tfrac{A}{k}$.
 - c-kohdassa kuvaajaohjelman sovitteen kulmakerroin $2{,}49\,\tfrac{\Omega}{\text{m}}$; tuloksiksi hyväksytään $4{,}7$–$5{,}1\cdot 10^{-7}\,\Omega\cdot\text{m}$, kun lukeminen on näytetty.
 
 ## fy9-koe-s3

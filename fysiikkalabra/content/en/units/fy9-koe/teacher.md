@@ -12,7 +12,6 @@
 ## Using the review test
 - The test is diagnostic, not graded. Ask the students to note in their notebook or their own notes the chapter of every question they got wrong; the feedback names it.
 - At the start of the next lesson collect, by a show of hands or on an anonymous slip, which modules caused the most difficulty, and give them weight in the review lessons of the course.
-- The chapters of FY7 are not on the site yet, so the feedback of the FY7 questions names only the module. Refer students to the textbook or your own material.
 - The page does not store answers anywhere; only the students themselves see their results.
 
 ## Pair work

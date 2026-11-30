@@ -131,7 +131,7 @@
   <foreignObject x="242" y="285.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 2{,}49\,\tfrac{\Omega}{\text{m}}$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet ovat suoralla. Siis $R$ riippuu lineaarisesti pituudesta, kuten malli ennustaa. Suora sovitetaan pisteiden väliin niin, että pisteitä on suoran molemmin puolin. Suoraa ei pakoteta origon kautta, koska aineisto ei sitä vaadi. Suora leikkaa pystyakselin origon yläpuolella. Kuvaajaohjelmalla sovite on $R \approx 2{,}49\,\tfrac{\Omega}{\text{m}} \cdot L + 0{,}41\,\Omega$.
+**Mallivastaus:** Pisteet ovat suoralla. Siis $R$ riippuu lineaarisesti pituudesta, kuten malli ennustaa. Suora sovitetaan pisteiden väliin niin, että pisteitä on suoran molemmin puolin. Suoraa ei pakoteta origon kautta, koska aineisto ei sitä vaadi. Suora leikkaa pystyakselin origon yläpuolella. Kuvaajaohjelmalla sovite eli sovitetun suoran yhtälö on $R \approx 2{,}49\,\tfrac{\Omega}{\text{m}} \cdot L + 0{,}41\,\Omega$.
 
 ### c)
 **Annettu:** b-kohdan sovitettu suora: $R$ pituuden $L$ funktiona. Halkaisija $d = 0{,}50\,\text{mm}$.
@@ -147,7 +147,7 @@
 ### d)
 **Kysytty:** miksi suora ei kulje origon kautta ja vaikuttaako se c-kohdan tulokseen
 **Periaate:** Pihtien ja johtojen kosketusresistanssi $R_0$ on sarjassa langan kanssa. Siksi mitattu resistanssi on $R = R_0 + \rho\,\tfrac{L}{A}$. Vakio $R_0$ siirtää suoraa, mutta se ei muuta kulmakerrointa.
-**Mallivastaus:** Suora leikkaa $R$-akselin noin arvossa $0{,}4\,\Omega$, vaikka lyhyen langan resistanssin pitäisi olla lähes nolla. Syy on mittausjärjestely: pihtien kosketukset ja liitosjohdot lisäävät jokaiseen lukemaan saman resistanssin. Virhe on systemaattinen ja yhtä suuri jokaisessa mittauksessa. Se nostaa kaikkia pisteitä yhtä paljon. Kulmakerroin ei muutu, joten c-kohdan tulos on luotettava. Jos $\rho$ laskettaisiin yksittäisestä suhteesta $\rho = \tfrac{RA}{L}$, tulos olisi liian suuri. Lyhimmällä langalla se olisi noin $8{,}9\cdot 10^{-7}\,\Omega\cdot\text{m}$. Kulmakertoimen käyttö poistaa tämän virheen.
+**Mallivastaus:** Suora leikkaa $R$-akselin noin arvossa $0{,}4\,\Omega$, vaikka lyhyen langan resistanssin pitäisi olla lähes nolla. Syy on mittausjärjestely: pihtien kosketukset ja liitosjohdot lisäävät jokaiseen lukemaan saman resistanssin. Virhe on systemaattinen: se on joka mittauksessa samansuuntainen ja yhtä suuri. Se nostaa kaikkia pisteitä yhtä paljon. Kulmakerroin ei muutu, joten c-kohdan tulos on luotettava. Jos $\rho$ laskettaisiin yksittäisestä suhteesta $\rho = \tfrac{RA}{L}$, tulos olisi liian suuri. Lyhimmällä langalla se olisi noin $8{,}9\cdot 10^{-7}\,\Omega\cdot\text{m}$. Kulmakertoimen käyttö poistaa tämän virheen.
 
 ### Yleisiä virheitä
 - Poikkipinta-alaksi otetaan $\pi d^2$ tai $\pi d$. Tai halkaisijaa ei muunneta millimetreistä metreiksi. Silloin tulos on väärää suuruusluokkaa.
@@ -157,7 +157,7 @@
 - d-kohdassa poikkeama selitetään satunnaisilla virheillä. Kaikki pisteet ovat kuitenkin siirtyneet samaan suuntaan.
 
 ### Hyväksytään myös
-- b-kohdassa kuvaaja $(L, R)$ eli akselit toisin päin. Silloin kulmakerroin on $\tfrac{A}{\rho}$ ja $\rho = \tfrac{A}{k}$.
+- b-kohdassa kuvaaja $(R, L)$ eli akselit toisin päin. Silloin kulmakerroin on $\tfrac{A}{\rho}$ ja $\rho = \tfrac{A}{k}$.
 - c-kohdassa kuvaajaohjelman sovitteen kulmakerroin $2{,}49\,\tfrac{\Omega}{\text{m}}$. Tulokseksi hyväksytään $4{,}7$–$5{,}1\cdot 10^{-7}\,\Omega\cdot\text{m}$, kun lukeminen on näytetty.
 
 ## fy9-koe-s3

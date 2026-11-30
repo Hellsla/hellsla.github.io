@@ -187,7 +187,7 @@
           "text": "Miksi mittaukseen valittiin konstantaanilanka eikä kuparilanka?",
           "hints": [
             "Vertaa konstantaanin ja kuparin resistiivisyyksiä. Kummalla langalla resistanssi on suurempi, kun pituus ja paksuus ovat samat?",
-            "Mittauksessa on myös pihtien ja johtojen kosketusresistanssi sekä mittarien erotuskyky. Kuinka suuri langan resistanssin pitää olla, jotta ne eivät hallitse tulosta?",
+            "Mittauksessa on myös pihtien ja johtojen kosketusresistanssi (liitoskohtien oma pieni resistanssi) sekä mittarien erotuskyky (pienin muutos, jonka mittari vielä näyttää). Kuinka suuri langan resistanssin pitää olla, jotta ne eivät hallitse tulosta?",
             "Lanka lämpenee, kun virta kulkee. Mitä lämpeneminen tekisi lukemille, jos aineen resistiivisyys riippuisi paljon lämpötilasta?"
           ],
           "criteria": [
@@ -210,12 +210,12 @@
           "text": "Piirrä aineistosta kuvaaja ja sovita siihen suora.",
           "hints": [
             "Resistanssi riippuu langan pituudesta, poikkipinta-alasta ja aineesta. Mikä näistä muuttui mittauksessa?",
-            "Lauseke $R = \\rho\\dfrac{L}{A}$ on muotoa $y = kx$, kun $\\rho$ ja $A$ pysyvät samoina. Mitkä suureet ovat silloin $y$ ja $x$?",
-            "Merkitse pisteet ja sovita suora niin, että pisteitä jää suoran molemmin puolin. Älä pakota suoraa origon kautta, ellei aineisto sitä vaadi."
+            "Lauseke $R = \\rho\\dfrac{L}{A}$ on $L$:n lineaarinen funktio, kun $\\rho$ ja $A$ pysyvät samoina: kuvaaja on suora, jonka kulmakerroin on $\\dfrac{\\rho}{A}$. Mitkä suureet kuuluvat akseleille?",
+            "Merkitse pisteet ja sovita suora niin, että pisteitä jää suoran molemmin puolin."
           ],
           "criteria": [
             {
-              "text": "Valitsee akseleille suureet $L$ ja $R$. Perustelee valinnan lausekkeella $R = \\rho\\tfrac{L}{A}$: kun $\\rho$ ja $A$ ovat vakioita, $R$ on suoraan verrannollinen $L$:ään lisättynä vakiolla.",
+              "text": "Valitsee akseleille suureet $L$ ja $R$. Perustelee valinnan lausekkeella $R = \\rho\\tfrac{L}{A}$: kun $\\rho$ ja $A$ ovat vakioita, $R$ on $L$:n lineaarinen funktio eli kuvaaja on suora.",
               "tag": "transfer",
               "points": 2
             },
@@ -296,7 +296,7 @@
             {
               "key": "error_sources",
               "points": 2,
-              "detail": "Pihtien ja johtojen kosketusresistanssi on sarjassa langan kanssa. Se on yhtä suuri jokaisessa mittauksessa, joten se lisää jokaiseen $R$:ään saman vakion. Virhe on systemaattinen."
+              "detail": "Pihtien ja johtojen kosketusresistanssi on sarjassa langan kanssa. Se on yhtä suuri jokaisessa mittauksessa, joten se lisää jokaiseen $R$:ään saman vakion. Virhe on systemaattinen eli se on joka mittauksessa samanlainen ja samansuuntainen."
             },
             {
               "key": "conclusion",
@@ -308,14 +308,13 @@
       ],
       "skills": [
         "fy6-3",
-        "fy1-4",
-        "fy5-9"
+        "fy1-4"
       ],
       "links": {
         "experiment": "fy1-3",
         "graph": "fy1-4",
         "transfer": "fy6-3",
-        "math": "fy5-9",
+        "math": "fy6-3",
         "communication": "fy1-4"
       }
     },

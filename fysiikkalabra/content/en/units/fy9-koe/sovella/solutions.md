@@ -157,7 +157,7 @@
 - In part d the offset is explained by random errors, although all the points have shifted in the same direction.
 
 ### Hyväksytään myös
-- In part b the graph $(L, R)$, that is the axes the other way round: then the slope is $\tfrac{A}{\rho}$ and $\rho = \tfrac{A}{k}$.
+- In part b the graph $(R, L)$, that is the axes the other way round: then the slope is $\tfrac{A}{\rho}$ and $\rho = \tfrac{A}{k}$.
 - In part c the slope $2.49\,\tfrac{\Omega}{\text{m}}$ of the program's fit; results of $4.7$–$5.1\cdot 10^{-7}\,\Omega\cdot\text{m}$ are accepted when the reading is shown.
 
 ## fy9-koe-s3
