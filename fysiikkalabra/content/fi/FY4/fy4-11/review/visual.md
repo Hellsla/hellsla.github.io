@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 54d02edecda1cf5c
+CONTENT-HASH: 74e2511dd79d83f7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: opened fig-1-390 (hero: car, moose, sign; flat style, subject in the middle, no text), fig-2-390 and fig-row-1280 (jarrutus: car with a, v in orange/blue, force diagram N, G, F_mu in red, LaTeX labels, nothing clipped, sits beside its paragraph); the solution text change is wording only.
+batch delta review: the diff is one wording change in an inquiry solution's Järkevyys line ("runsaan puolet" to "vähän yli puolet", grammar fixed, no numbers or symbols touched); opened the sim-390 and fig-row-1280 captures to confirm the layout survived; the sentence reads naturally and its inline maths is unchanged.

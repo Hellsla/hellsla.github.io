@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 7825dff749d80d18
+CONTENT-HASH: e3de507b55fed7f5
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: the Järkevyys sentence now says the braked 22,8 m is "runsaan puolet" of the 41,2 m braking distance; recomputed: 22,78 m / 41,15 m = 0,55, so the change corrects the earlier "alle puolet" (v at the moose 14,85 m/s ≈ 53 km/h unchanged); hero and jarrutus pictures teacher-approved.
+batch delta review: Järkevyys wording "vähän yli puolet" recomputed: braking distance available 45 m − 22,2 m = 22,8 m, needed v0²/(2a) = 41,2 m, ratio 0,55, so "a little over half" is right; rest of the solution unchanged and rechecked (v = 14,85 m/s ≈ 53 km/h, dry-road stopping 49,7 m > 45 m); hash identical at start and end.

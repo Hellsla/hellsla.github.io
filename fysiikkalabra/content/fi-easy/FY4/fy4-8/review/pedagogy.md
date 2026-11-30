@@ -1,12 +1,10 @@
-VERDICT: FAIL
-CONTENT-HASH: 729016d8559a76bb
+VERDICT: PASS
+CONTENT-HASH: 449b463af4f0734d
 
 ## Blocking
-- lesson.md, "Yleinen virhekäsitys": "massa supistuu eli jakautuu säilymislaista pois" is a wrong gloss. "Supistuu" means the mass cancels (it appears on both sides and drops out), not "is divided". It teaches the wrong operation. Write "massa supistuu eli häviää yhtälöstä, koska se on yhtälön molemmilla puolilla".
 
 ## Polish
-- Energiaperiaate explain in meta.json: "muiden voimien kuin painon tekemä työ, esimerkiksi kitkan" is clumsy; "muiden voimien kuin painon tekemä työ, esimerkiksi kitkan työ" is clearer.
-- "Ketjuhissi eli ketjulla junaa ylös vetävä laite" is good; the other glosses (komponentti, keskinopeus, itseisarvo, tukivoima, vierimisvastus) are accurate and helpful.
+- "Painoa ei lasketa mukaan" (energiaperiaate, sanasto) on oikein, koska paino on mukana Ep:ssä, mutta lause voisi sanoa sen: "koska paino on jo potentiaalienergiassa".
 
 ## Checked
-batch delta review: all glosses and the feedback change read against the surrounding text, tasks and solutions; sim model text fine; figure captures (hero, work, energy bars) listed, no colour-only information; one wrong gloss found.
+batch delta review: the added "eli" glosses (kohtisuorassa, komponentti, keskinopeus, itseisarvo, supistuu, ketjuhissi, vierimisvastus) are accurate and clear for 16-19-year-olds and consistent with the tasks, solutions and the simulation's model text; the kinetic-energy feedback now repairs the "doubles" misconception; the glossary entries match the lesson; the recoloured hero and work pictures (teacher-approved) carry no text and are unchanged in content.
