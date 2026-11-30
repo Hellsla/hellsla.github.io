@@ -114,3 +114,21 @@ Lista, jonka koordinaattori näytti (PR #917, kohta 35, Näin opiskelet -sivu; k
 
 Opettajan vastaus sanatarkasti: "hyväksyn 33–38".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-11-28 33–38, docs/hyvaksynnat.md`. Kohdat 33–38: PR #917. Tarkistus: suomenkieliset tekstit merkki merkiltä uusi-sarakkeen mukaiset (lihavointi on otsikko-osa, "–" erottaa selityksen); fi-easy ja en kuuluvat A1:een.
+
+### B 2026-11-30 klo 02.2x (Suomen aikaa), koordinaattorin chat
+
+Lista, jonka koordinaattori näytti (PR #927, kohta 37 vaihe 1, Opettajalle-sivu `tyokalut.html`; luonnos `docs/audits/2026-11-30-opettajalle-pedagogiikka-luonnos.md` osa 1; sijoitus ingressin ja esittelyvideon jälkeen, ennen Luokkanäyttöä):
+
+| # | luku | tunniste | vanha | uusi |
+|---|---|---|---|---|
+| 39 | Opettajalle | osion otsikko | (uusi) | Näin materiaali ohjaa opiskelua |
+| 40 | Opettajalle | ingressi | (uusi) | Ruukkilabra ei anna vastausta heti. Opiskelija yrittää ensin itse, ja tuki tulee vasta sen jälkeen. |
+| 41 | Opettajalle | kohta 1 | (uusi) | **Ennuste ennen näyttöä.** Opiskelija valitsee ennusteen ja perustelee sen ennen kokeilua. Palaute näkyy vasta, kun hän on tehnyt mittaukset tai lukenut teorian. Sen jälkeen hän voi palata ennusteeseensa. |
+| 42 | Opettajalle | kohta 2 | (uusi) | **Vihjeet ennen ratkaisua.** Tehtävän vihjeet avautuvat yksi kerrallaan: ensin ohjaava kysymys, sitten yhteys ja lopuksi välivaihe. |
+| 43 | Opettajalle | kohta 3 | (uusi) | **Mallivastaus vasta oman yrityksen jälkeen.** Ratkaisu ja mallivastaus avautuvat, kun opiskelija on tarkistanut vastauksensa tai kirjoittanut oman ratkaisunsa. Selitystehtävässä hän kirjoittaa ensin omin sanoin ja vertaa sitten mallivastaukseen ja kriteereihin. Opettaja avaa kaiken lisäämällä sivun osoitteeseen `?ratkaisut=1`. |
+| 44 | Opettajalle | kohta 4 | (uusi) | **Itsearvio tarkistusten jälkeen.** Luvun lopussa opiskelija merkitsee omaksi tasokseen Harjoittelen vielä, Osaan osittain tai Osaan vasta tehtyään tarkistukset. Merkintä kertoo, mitä kertaa seuraavaksi. |
+| 45 | Opettajalle | kohta 5 | (uusi) | **Tekoäly.** Näin opiskelet -sivu neuvoo: yritä ensin itse, pyydä vihje eikä valmista ratkaisua ja tarkista vastaus fysiikan tiedoilla. |
+| 46 | Opettajalle | kohta 6 | (uusi) | **FY9.** Valmentaja ehdottaa enintään kolme tehtävää ja kertoo syyn. Tiedot pysyvät opiskelijan omalla laitteella. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn 37".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-11-30 39–46, docs/hyvaksynnat.md`. Kohdat 39–46: kohta 37 (luonnos PR #927, toteutus jaetulla kaistalla). Tarkistus: suomenkieliset tekstit merkki merkiltä uusi-sarakkeen mukaiset (lihavointi on kohdan otsikko-osa; `?ratkaisut=1` on koodimuotoinen osoite); selkeä suomi ja englanti kuuluvat A1:een. Hyväksyntä kattaa uuden otsikon (yleinen UI-linja).
