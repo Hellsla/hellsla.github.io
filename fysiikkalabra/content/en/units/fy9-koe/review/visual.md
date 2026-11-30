@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5dda3ca3b7a271d9
+CONTENT-HASH: 302aa15b7ea1ea87
 
 ## Blocking
 (none)
@@ -14,6 +14,7 @@ CONTENT-HASH: 5dda3ca3b7a271d9
 ## Checked
 - contact-1, -3, -5, -6, -7 (top, opening, Ennusta, Tutki, Teoria, examples, diagnostic tasks, solutions, self-assessment, teacher view, 1280 overviews).
 - intro-390, selita-390-2, selita-390-3, selita-1280-2, selita-1280-3 at readable size: hero illustration, seven-step figure, formula blocks, command-word table, graph (axes with units, points distinct from the fitted line, dashed Δt and Δx), lists.
+- Round 4 delta: tarkista-390-1 and -2 (check-1 "Command word", the lengthened option wraps to six lines in its card, no clipping, no overflow, layout intact); the rest carried over from round 3.
 - Notation, aligned solution rows, checkboxes and answer buttons read cleanly at 390 and 1280 px; no clipping or overflow seen.
 
 ## Scores

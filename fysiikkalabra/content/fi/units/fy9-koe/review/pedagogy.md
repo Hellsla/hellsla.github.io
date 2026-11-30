@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 99a4776cf53e47e8
+CONTENT-HASH: db55e2dc70beaed5
 
 ## Blocking
 - None.
 
 ## Polish
+- check-1 (round 4 delta): the correct option now names the axes (force vertical, extension horizontal), so the slope is k and the option is unambiguous. It is the only option that names axes and the longest, which may hint that it is right. Optional: give the others a comparable level of detail. Not blocking.
 - s2 a, hint 2 and the model answer name the contact resistance of the clamps and leads. Part d asks the student to find that as the cause of the intercept. The hint is opt-in and nothing is disclosed unasked, but a student who opens it in a gets d's answer. Say "mittarien erotuskyky" in a, or keep contact resistance for d. The b hint "Älä pakota suoraa origon kautta" also anticipates d, and could say only "Sovita suora pisteiden lomitse".
 - s2 a's rubric says the wire's resistance is "selvästi suurempi kuin kosketusresistanssi". Part d then finds a contact resistance of about $0{,}4\,\Omega$, close to the wire's own $0{,}5\,\Omega$ at $0{,}200\,\text{m}$. Soften a to "suurempi kuin mittarien erotuskyky ja kosketusresistanssi pitemmillä langoilla", or the two parts contradict each other.
 - s2 c: the "Hyväksytään myös" range $4{,}7$–$5{,}1\cdot 10^{-7}$ is wider than the answer tolerance of 3 % (4,74–5,04). Align the two.
@@ -12,6 +13,7 @@ CONTENT-HASH: 99a4776cf53e47e8
 - Hook text and `vastaukset` are strong, but the scored answer B has 4 of 6 points and the correct one is A's "71". State in the model that B's last point also needs the correct value, so students do not score the multiplication leniently.
 
 ## Checked
+- Round 4 delta: only check-1 changed. The fix is correct physics (F = kx, slope k), the feedback still repairs the misconception, and the distractors stay misconception-based. The rest is carried over from round 3.
 - Learning path: Pohdinta (two answers, different scores), six prior-knowledge predictions with misconception distractors and repairing feedback, then the scoring task Tutki. The student scores two answers against a rubric before the theory is read, so no answer is disclosed beforehand. The explain criteria are observable and match the question. The workload fits 75 min, and teacher.md gives a workable plan and differentiation.
 - unit.md: exam structure, time budget (50+60+4·35+2·55 = 360 min) and points (20+60+40 = 120) are consistent. The seven steps map onto the model-answer headings. The worked example is staged, its arithmetic is correct and its check is sensible. Terms and Finnish are correct.
 - Review test (24 tasks, spot-checked 1–24): one concept per task, misconception-based distractors and mistake values, and a complete 7-step solution for every number task. Each task points to a chapter to revise. check-1 to check-3 and the exit ticket fit Tarkista.
