@@ -30,10 +30,10 @@
   "note": "main button Lämmitä first, then Alusta; DOM order canvas, controls, readout"
  },
  {
-  "expr": "(() => { const n=document.querySelector('#sim-root p.note'); const w=n.textContent.trim().split(/\\s+/).length; return !document.querySelector('#sim-root details') && w<=15 && /Oranssi/.test(n.textContent) && /Sininen/.test(n.textContent) ? 1 : 0 })()",
+  "expr": "(() => !document.querySelector('#sim-root details') && !document.querySelector('#sim-root p.note') ? 1 : 0)()",
   "expected": 1,
   "tol": 0,
-  "note": "one legend line of at most 15 words (orange = work done by the gas, blue = work done on it), no Lisätietoja box"
+  "note": "no legend line (it repeated the Käyttöohje: orange = work done by the gas, blue = work done on it), no Lisätietoja box"
  },
  {
   "expr": "(() => { const P=window.simAdapter && window.simAdapter.params; return P && Object.keys(P).sort().join(',')==='Qin,p2,paluu' && P.Qin.unit==='J' && P.p2.unit==='kPa' ? 1 : 0 })()",
