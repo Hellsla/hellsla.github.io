@@ -1,6 +1,5 @@
 VERDICT: PASS
 CONTENT-HASH: 717581791b04f4d7
-SCOPE: delta (the simulation's note paragraph removed; teacher-approved figure and picture changes)
 
 ## Blocking
 
