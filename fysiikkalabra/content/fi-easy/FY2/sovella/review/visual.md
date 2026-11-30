@@ -1,15 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 7217bd231541b8dc
+VERDICT: PASS
+CONTENT-HASH: d80ffc329cd974e6
 
 ## Blocking
-- [Major] solutions.md fy2-s2 e) — uusi osa on suomenkielinen teksti sellaisenaan (NOTES §12): muu fi-easy-ratkaisu on kirjoitettu lyhyin virkkein ja käskyin ("Kirjoita…"), mutta e) on pitkiä yhdyslauseita ja passiivia: "Lähteiden eron merkitystä arvioidaan vertaamalla sitä tulokseen, vertailuarvoon ja lähteen omaan vaihteluväliin", "Käytetään esimerkin lukuja", "Lähteen 1 oma vaihteluväli … antaisi tulokseksi …, joten lähteen sisäinen epävarmuus on suurempi kuin lähteiden välinen ero", "Johtopäätös: ero … ei muuta sitä, että …, joten … Se vaikuttaa vain siihen, voiko …". Rekisteri vaihtuu kesken tehtävän, ja S2-lukijalle sana "vertailuarvo" ja "moninkertaisesti" jäävät selittämättä. — Pilko lyhyiksi virkkeiksi, esim. "Vertaa lähteiden eroa kolmeen asiaan: tulokseen, kivihiilen vertailuarvoon ja lähteen omaan vaihteluväliin." "Käytä lukuja … " ja "Ero on 33 kg. Se on vain 1,3 % kivihiilen päästöstä. Siksi ero ei muuta vertailua." Selitä "vertailuarvo" (luku, johon tulosta verrataan).
-- [Major] sama kuin fi: kaavarivit "$m_1 = … = 33\,000\,g = 33\,kg$" ja "$m = 820… = 2460\,kg$" leikkautuvat 390 px:ssä (fi-kaappaukset page-390-25, -26; fi-easy-kaappauksia ei ole). — Jaa rivit ennen tulosta (aligned, "=" omille riveilleen).
+(none)
 
 ## Polish
-- [Minor] fy2-s2 e) Mallivastaus alkaa "Esimerkki." ilman "Rakenne."-osaa, toisin kuin a–d; ok, koska e) on laskukohta.
+- [Minor] solutions.md fy2-s1 d): yhden virkkeen kappale biomassan osuudesta; liitä edelliseen (kuten fi).
 
 ## Checked
-- fi-easy-lähde luettu kokonaan; fy2-s2 vertailtu a–d-kohtiin (selkeä rekisteri) ja fi-kaappauksiin (page-390-25, -26). fi-easy-kaappauksia ei voi ottaa (screenshot.py vain suomeksi). Ei kuvia. Hash alussa ja lopussa sama.
+- Kierros 2, täysi arvio. Kaappaukset vain fi:stä, joten luin fi-easy-lähteen (solutions.md s2 e, tasks.json s2 e, s1-lohkot) fi-kaappausten page-390-25, -26, -7, -13 rinnalla. s2 e) -kaavarivit on jaettu samoin kuin fi:ssä (m_1, m_2, kivihiilen ketju omilla riveillään), ei leikkautumista. s2 e) kirjoitettu lyhyin virkkein selkosuomen tapaan: vaiheet järjestyksessä, vertailuarvo selitetty ("luku, johon oma tulos verrataan"), fysiikka ennallaan. Ei kuvia. Sivua ei nähty renderöitynä: arvio lähteestä. Hash sama lopussa.
 
 ## Scores
-illustrations 4 (no figures) · typography 3 · Finnish 3 · accessibility 3
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
