@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6f06cd478fb28f45
-SCOPE: delta simulation,teacher-figure,tests-weakened,wording from aaf214785b048e58 base b3ee786
+CONTENT-HASH: 0c8c913c783c4600
+SCOPE: delta answers,experiment,numbers,teacher-figure,wording from aaf214785b048e58 base 7a38d29
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas — the orange-photon explanation line was removed from under the canvas; the orange dot and the dashed line are now explained only if Käyttöohje says so (the howto text still mentions the orange photons, so this is fine) — no change needed unless the dashed line is missing from the howto.
+- [Minor] sim.js, nappi "Tauko" — Käyttöohjeen teksti on päivitetty samaan, joten ei muutosta; Tauko-tilaa ei näy still-kuvassa (vain Käynnistä keruu), tarkistettu koodista.
 
 ## Checked
-- fy8-14-sim-390.png and fy8-14-sim-1280.png opened: the canvas, the button "Käynnistä keruu", the slider, the selects and the closed Käyttöohje, Mallin oletukset and Laskennan selitys boxes render cleanly with nothing clipped. The removed note leaves no gap.
-- The diff covers the button label "Tauko" (it matches the inquiry.json howto text, which now says *Tauko*), the removed note, and the figure pictures (teacher-approved, unchanged). Figure and example captures were not reopened because the diff does not touch them.
+- sim-390, top-390, fig-1-390 (hero), stage-tutki-390-1 (sim, the removed note is gone, controls and Käyttöohje intact), stage-sovella-390-2 (PET example calculation rows readable).
+- Text diff read: inquiry.json (answer 772, solution wording, Tauko in howto), lesson.md (annihilaatio sentence reads fluently, glossary terms intact).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
