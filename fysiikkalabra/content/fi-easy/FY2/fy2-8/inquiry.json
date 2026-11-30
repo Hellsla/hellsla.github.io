@@ -97,7 +97,7 @@
           "feedback": "Tuulivoiman elinkaaripäästöt eivät ole nolla. Teräksen, betonin ja kuparin valmistus, kuljetukset, rakentaminen ja purku aiheuttavat päästöjä, ja taulukossa tuulivoiman luku on $11\\text{–}12\\,\\text{g/kWh}$. Siksi suhde on suuri mutta äärellinen."
         },
         {
-          "text": "Noin $70$-kertaiset, koska kivihiilen polttaminen vapauttaa hiilidioksidia joka kilowattituntia kohti, mutta tuulivoimalan päästöt syntyvät vain rakentamisessa ja materiaaleissa.",
+          "text": "Noin $70$-kertaiset, koska kivihiilen poltto vapauttaa hiilidioksidia mutta tuulivoimala ei polta mitään.",
           "feedback": "Oikein. Taulukossa kivihiilen luku on $820\\,\\text{g/kWh}$ ja tuulivoiman $11\\text{–}12\\,\\text{g/kWh}$, joten suhde on $820 : 12 \\approx 68$, eli noin $70$-kertainen. Vertailu koskee elinkaaren päästöjä, ja siinä biomassan polton hiilidioksidi on laskettu nollaksi. Siksi biomassan luku $230\\,\\text{g/kWh}$ on pienempi kuin kivihiilen, vaikka puun poltto vapauttaa energiayksikköä kohti yhtä paljon tai enemmän hiilidioksidia kuin kivihiilen poltto.",
           "correct": true
         }

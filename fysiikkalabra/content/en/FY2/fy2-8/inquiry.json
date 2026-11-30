@@ -97,7 +97,7 @@
           "feedback": "The life-cycle emissions of wind power are not zero. Making steel, concrete and copper, transport, building and dismantling cause emissions, and in the table the value for wind power is $11\\text{–}12\\,\\text{g/kWh}$. So the ratio is large but finite."
         },
         {
-          "text": "About $70$ times as large, because burning coal releases carbon dioxide for every kilowatt-hour, but the emissions of a wind turbine come only from building and materials.",
+          "text": "About $70$ times as large, because burning coal releases carbon dioxide but a wind turbine burns nothing.",
           "feedback": "Correct. In the table the value for coal is $820\\,\\text{g/kWh}$ and for wind power $11\\text{–}12\\,\\text{g/kWh}$, so the ratio is $820 : 12 \\approx 68$, about $70$ times. The comparison is of life-cycle emissions, and in it the carbon dioxide from burning biomass is counted as zero. That is why the value for biomass, $230\\,\\text{g/kWh}$, is lower than that of coal, although burning wood releases as much carbon dioxide per unit of energy as burning coal, or more.",
           "correct": true
         }
