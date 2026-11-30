@@ -1,2 +1,12 @@
 date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
 2026-11-13T23:44Z	fy6-6	FY6	orchestrator	orchestrate	claude-sonnet-5-5		session/15	2	1483358	22	3158	1468218	11960	16522	126	7436	105		0.3731	transcript	e94596543bfe
+2026-11-30T06:59Z	fy6-6	FY6	science-reviewer	review	claude-opus-5-5	medium	full	1	498169	18	7381	406599	84171	91065	8	79	9		0.6499	transcript	e1f15661801f
+2026-11-30T06:59Z	fy6-6	FY6	science-reviewer	review	claude-opus-5-5	medium	full	1	495668	14	9056	403449	83149	90208	7	96	10		0.6776	transcript	4aede4d894c1
+2026-11-30T06:59Z	fy6-6	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	161485	14	1754	124726	34991	42168	6	18	9		0.1300	transcript	96eb30c7b233
+2026-11-30T06:59Z	fy6-6	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	175587	14	2330	129484	43759	51524	6	21	12		0.1586	transcript	dddf822fc191
+2026-11-30T06:59Z	fy6-6	FY6	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	244923	10	3825	183771	57317	64033	5	35	7		0.2183	transcript	f4d6d4fc8c3e
+2026-11-30T06:59Z	fy6-6	FY6	science-reviewer	review	claude-opus-5-5	medium	full	1	1154185	32	11338	1044656	98159	98954	15	152	16		0.9266	transcript	274bba012746
+2026-11-30T06:59Z	fy6-6	FY6	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	262193	12	4691	191389	66101	66754	6	41	7		0.2505	transcript	17f13633a79a
+2026-11-30T06:59Z	fy6-6	FY6	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	242817	12	4057	186161	52587	59520	6	35	7		0.2093	transcript	59d4fd6718f5
+2026-11-30T06:59Z	fy6-6	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	215140	10	1930	159353	53847	54640	5	17	11		0.1858	transcript	8cede13fa107
+2026-11-30T06:59Z	fy6-6	FY6	orchestrator	orchestrate	claude-sonnet-5-5		session	1	61918947	678	74194	61554179	289896	359823	255	12394	191		14.2137	transcript	b61f8c6628ed
