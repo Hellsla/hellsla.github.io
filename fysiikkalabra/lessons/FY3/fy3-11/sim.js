@@ -85,7 +85,6 @@ new p5((p) => {
     const lv = p.createElement('label').parent(controls); p.createSpan(__('nopeus')).parent(lv); sV = p.createSelect().parent(lv);
     for (const [txt, v] of [[__('hidas'), 0.4], [__('normaali'), 1], [__('nopea'), 2]]) sV.option(txt, v);
     sV.selected('1');                                                  // pace only; every quantity follows simulated time
-    p.createP(__('oranssi_kaasun_tekema')).parent('sim-root').class('note');
     restart(); p.textFont('Arial');
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({

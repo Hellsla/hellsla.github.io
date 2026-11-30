@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: b20e3103f19ad17d
+CONTENT-HASH: 8c7802a262788fc7
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json exp-1/exp-2 and sim readout — the sim prints "sm/P = 167 000 J/1000 W = 167 s" and "rm/P = 1130 s" at once ("näkyvät heti"), so the student reads a formula's output instead of measuring a duration; the plateau at 100 °C is likewise built into the model (pred-3's feedback admits this). Better: show only the curve and the running time, and let the student read the durations from the graph; or give a table of real scale readings. Not blocking, as the predictions were committed first and the model is labelled.
-- lesson.md Esimerkki — "(keksitty esimerkkiluku, ei oikean mittauksen tulos)" is a provenance badge on example data, which the 2026-11-13 read-through forbids; delete it.
-- inquiry.json pred-2 — the correct option names "seitsemän kertaa", a number the student cannot derive before the theory; the wrong options carry no number. Ask for the ordering with a reason (spread vs. order of particles) and let the experiment give the ratio. pred-3's prompt also tells the student the duration grows with mass (the result of exp-2), and Bea's option is longest.
-- Slot goal "r determined with a heater on a balance" — only read in the worked example; the student never acts on the balance data. Add a small data task (readings against time, find r from the slope) in place of the weakest optional item.
-- lesson.md end — the frozen-lake `scene` figure after Tiivistelmä explains nothing there; the La Palma photo beside the micro-model is only decorative.
+- inquiry.json exp-1 and exp-2 `measure` — the table records only the durations tMelt and tBoil, which the sim shows at once as t = Q/P. The claim "the plateau stays at 100 °C" (pred-1, pred-3, the conclusion's first criterion) is never recorded. The student can reveal the predictions without pressing *Lämmitä*, so the temperature half of pred-1 can go untested. Fix: add a plateau-temperature measure that appears only after a run, or make the first line of the intro a required observation.
+- inquiry.json pred-3 — the sim is built on Bea's model, so no experiment can separate the three explanations. The feedback says so honestly. Fix: reword the conclusion's criterion 3 so it asks for the "which explanation fits the duration data" step, and drop the claim that the sim supports Bea.
+- inquiry.json check-2 solution, Järkevyys — the 20 °C starting temperature and the "pan's original amount of water" are not in the task, so a student could not derive them. Fix: say "jos vesi oli alussa 20 °C:ssa" explicitly or drop the second half of the check.
+- lesson.md "Yleinen virhekäsitys" — three misconceptions in one paragraph (about 90 words). Fix: split into a three-item list.
+- inquiry.json check-3 model answer — "lähes kymmenen kertaa vähemmän" compares steam with water only after cooling to 37 °C. Fix: state the assumed skin temperature in the prompt.
 
 ## Checked
-- Path: prior (cm∆T, Pt) → hook (ice in a pan) → three predictions (one open, two in the closed box) → sim, two controlled experiments (power only; mass only) → theory → 7-stage example → checks. The opening question is answered in "Mihin energia menee?" and by the plateau in the sim.
-- Wrong-option feedback repairs the misconception with the model's numbers (Aino's loss idea fails because the plateau ends when the ice is gone and scales with mass).
-- Micro-model is explicit that molecules stay whole and only interactions change; the phase diagram and heating curve figures are legible at 390 px.
-- Example staged in seven steps, symbolic first, check against table value; siirto and check-2 mistake values (27,8; 11 300; 0,677; 4,04) are real slips; the graph-reading solution states how the plateau is read.
-- Exit ticket tests the core idea (energy into interaction energy; rising versus flat parts).
-- Finnish: glossary terms, cases after number+unit; workload one lesson on the core path.
+- Learning path: prior knowledge (Q = cmΔT, Q = Pt) is retrieved in a retrieval item through the pan phenomenon. The Miksi question is answered in Teoria and again in the reflection. The slot's goals are covered (micro-model, s and r, weighing method in the example).
+- Predictions are committed before the evidence (pred-1 can be refuted by the graph). Each option's feedback repairs its misconception and the right one names the evidence. Cem's thermometer-lag option is a good distractor.
+- Worked example: seven stages, one step each, data marked invented. The reasonableness check (3,7 %, heat loss gives too large r) is correct and teaches.
+- Figures (hero, micro-model, phase diagram, heating curve) are clear and legible in the 390 px captures and sit beside their paragraphs. The hero shows the Miksi question.
+- Sim: plain controls, speed, lock and reset. The text behind its boxes. The 1280 px lab layout puts the sim beside the experiments with no empty column.
+- Etsi virhe (Q = cmΔT with ΔT = 0) addresses the core misconception. Siirto has three progressive hints and real mistakes, and its numbers are right (188 W).
+- Checks: concept, representation and explain, with observable criteria. The exit ticket tests the core idea (what the energy does at the plateau; which formula applies on which part).
+- Finnish reads well and has the right cases after number+unit. The glossary terms (ominaishöyrystymislämpö, lämpenemiskäyrä, faasikaavio) are used correctly.
+- Workload fits one lesson: the core path is pred-1, two experiments, conclusion and check-1; the rest is optional.
