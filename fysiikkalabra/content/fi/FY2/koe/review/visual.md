@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4f07fd1d0bebfc5e
+CONTENT-HASH: 25c574449d0388fd
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md fy2-k4 b) Sijoitus (page-390-25): toinen rivi "$\dfrac{0{,}61\,\text{kW}}{6{,}0\,\text{kW}} \approx 0{,}10$" alkaa paljaalla murtoluvulla; kirjoita "$\text{osuus} = \dfrac{\dots}{\dots}$". Samoin k5 c) Muunnokset (page-390-31): rivi alkaa "$0{,}70\cdot 175{,}2\,\text{GWh}$" ilman suuretta.
-- [Minor] fy2-k4 e): "$860 \ldots 900\,\text{kWh}$" lukee kolmipisteenä; vaihteluvälille sopisi "$860\text{–}900$" (page-390-26).
-- [Minor] fy2-k2 c) Kaava: sanakaava ilman symbolia; valinnainen (kierrokselta 1).
+(none new; round-2 polish items stand)
 
 ## Checked
-- Kierros 2, täysi arvio muuttuneista k3/k4/k5. contact-3 ja -4; page-390-22 (k4 tehtävä, taulukko), -25 ja -26 (k4 b–e), -31, -32 ja -33 (k5 a–d: kaava- ja sijoituslohkot, Vastaus, Järkevyys). Edellisen kierroksen k5 b) -ketjun ongelma on korjattu. Ei leikkautumista eikä vaakavieritystä; taulukot ja laatikot mahtuvat 390 px:ään. Kuva fy2-k4-bars tarkistettu kierroksella 1 eikä muuttunut. Hash alussa ja lopussa sama.
+- Round 3 delta: FY2-koe-page-390-26.png (k4 e) model answer at 390 px): both aligned display rows (ΔE = 880 kWh − 860 kWh / = 20 kWh, and the 880 − 440 row) render in KaTeX, equals signs aligned, inside the card with margin, no clipping. Surrounding text reads correctly and the layout survived. Also looked at parts 24 and 28 for context.
+- Captures stamp matches hash 25c574449d0388fd.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
