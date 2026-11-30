@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a7a4cf2fd060c9aa
+CONTENT-HASH: 99a4776cf53e47e8
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] stage Tutki, Vastaus B (capture stage-tutki-1280) — the Sijoitus step is split: the bullet "Sijoitus: a = …" is followed by a separate bullet that holds only the display box `F = 64 kg · 1,111 m/s² = 7,1 N`, so an empty bullet dot floats beside the box — keep the two substitutions in one list item (or give the second a lead word) so no bare bullet remains.
-- [Minor] graph fy9-koe-s2-graph at 390 px — the point labels (font about 9 px on a phone) are small though legible; the figure is correct, no change needed unless a larger label size is cheap.
-- [Minor] theory figure "graph" — the first point (0; 0,4) sits on the axis, so it looks like a data point with no marker label; fine as illustrative data, the description already says "keksityt esimerkkiarvot".
+- [Minor] stage Tutki, Vastaus B (stage-tutki-1280, -390-1) — the Sijoitus step is split over two list items: the second holds only the display box `F = 64 kg · 1,111 m/s² = 7,1 N`, so a bare bullet dot floats beside it (was noted in the previous round and remains) — keep both substitutions in one item or give the second a lead word.
+- [Minor] Esimerkki, intro paragraph — "Esimerkin vaiheet ovat samat kuin mallivastausten otsikot: Tunnetut ja kysytty on Annettu ja Kysytty, …" is a stiff, mapping-style sentence and partly repeats the Ydinajatus paragraph above; consider shortening it or aligning the example's stage names with the model-answer headings.
+- [Minor] graph in Kuvaajat (selita-1280-2/-3) — the slope label `k ≈ 0,62 m/s` sits in the plot at the upper left; legible, but the first point lies on the axis, so it reads as an unlabelled point; description already says the values are invented.
 
 ## Checked
-- Contact sheets 1, 2, 3, 5; top and opening at 390 and 1280 (hero: clear, restrained, palette consistent, force arrows red on the sketch).
-- Figures rendered at readable size: steps (390), graph (390 and 1280, from the theory page), fy9-koe-s2-graph (390 and 1280, rendered from the preview page with every box open; no separate capture of the opened s2 solution exists, so I rendered the element; checked its geometry against the data: axis scale, line intercept about 0,41 Ω, slope 2,49 Ω/m, read points (0,2; 0,91) and (1,0; 2,90) on the line, units on both axes, data markers distinct from the fitted line, no label overlaps).
-- stage-tutki-1280, stage-selita-1280-2 (formula, table, figure beside text), stage-sovella-1280-1 (worked example start).
-- Not opened one by one: the long runs of sovella and tarkista parts; they were triaged on the contact sheets (solutions, hints and formulas fit their cards, no clipping seen).
+- Contact sheets 1 and 5 (top, opening, ennusta, tutki, selita, teacher parts at 390 and 1280; no clipping or overflow seen).
+- intro-1280 (hero: restrained, flat style, force arrows red on the sketch, clock and bottle quiet), top-390 on contact sheet.
+- stage-selita-1280-1/-2/-3: theory text, steps figure beside its paragraph, both display formulas, tehtäväsanat table (soft hyphens, no scroll), graph with Δx, Δt, fit line and data markers, lists.
+- stage-tutki-1280 (Vastaus A/B, aligned conversion boxes, answer box), stage-sovella-1280-1 (worked example stage 1, test card), stage-exercises-1280.
+- The s2 solution graph and the long sovella and tarkista runs were not opened one by one; they were triaged on the contact sheets only (no clipping seen).
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

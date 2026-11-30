@@ -1,18 +1,21 @@
-VERDICT: FAIL
-CONTENT-HASH: 8aad7ea09a5366aa
+VERDICT: PASS
+CONTENT-HASH: c948c7774cc80f1b
 
-Blocking:
-1. Sovella s2 b, wrong term. The criterion of part b says R is "suoraan verrannollinen L:ään lisättynä vakiolla". Proportional means a line through the origin, and with an added constant it is not proportional. The hint says the form is "y = kx", which is the same slip. Part d then has the student explain why the fitted line misses the origin. Fix: in the criterion write "R on lineaarinen L:n funktio: suora, jonka kulmakerroin on ρ/A". In hint 2 write "R = ρL/A on suoran yhtälö, jonka kulmakerroin on ρ/A" and drop "y = kx". Keep the intercept for part d.
+## Blocking
+None.
 
-Polish:
-- s2 a asks to compare copper and constantan, but gives no resistivity values. The student must look them up, and hint 1 does not say where. Add "Katso arvot MAFY-taulukosta" to hint 1.
-- s2 b hint 3 ("Älä pakota suoraa origon kautta") gives away part d's finding. Move the sentence to part d's hints or reword it neutrally.
-- s2 fi-easy words not explained at first use: kosketusresistanssi, erotuskyky, systemaattinen virhe, ja "sovite". Add a short gloss in the task text or the hints.
+## Polish
+- s2 a: hint 2 names contact resistance (kosketusresistanssi). That is the whole answer to s2 d (4 p). Keep it in a, but word it as "mittauksen muita resistansseja" so d stays for the student to find.
+- s2 c: the answer tolerance is 3 % (4,74–5,04 · 10^-7), but solutions.md "Hyväksytään myös" accepts 4,7–5,1. Align one of them.
+- s2 d: the first criterion (graph_read, intercept about 0,4 Ω) fits the question poorly. The question asks "selitä", not "lue". Better: let it say "mainitsee, että suora leikkaa R-akselin nollan yläpuolella".
+- s3 c: "Avoimessa mukissa tee jäähtyisi noin kymmenessä minuutissa" is stated without support. Say "karkeasti" or drop the minutes.
+- s1 e: "lepoaineenvaihdunta" is hard for fi-easy. Add a half-sentence: "energia, jota keho kuluttaa levossakin".
 
-Checked:
-- Hook and kulmakerroin (Δx/Δt with an explanation of the axes): fine. The hook matches the Tutki task and pred-3. Nothing is disclosed before the student acts.
-- teacher.md names the new long task correctly.
-- s2 is an authentic and unfamiliar situation. It has a data table and four connected parts of rising demand: reason about the material, build the graph, read the slope and get the resistivity, then explain the intercept. No prompt names the formula. The hints go from a nudge to a step.
-- Numbers checked. Slope 2,49 Ω/m and intercept 0,41 Ω fit all six points. A = 1,963·10⁻⁷ m². ρ = 4,89·10⁻⁷ Ω·m, about 2 % from the table value. The shortest wire gives RA/L ≈ 8,9·10⁻⁷ Ω·m, so the model answer to d is right. The rubric is fair and specific, and no points go for irrelevant things. The common mistakes are real, including the origin-forcing and R/L ones. The workload is fitting: part c is the long part.
-- Solution: it keeps the seven steps, with symbols before numbers and a reasonableness check. The "Hyväksytään myös" range is sensible.
-- Rest of the unit (six predictions with misconception-based distractors, 75 min plan) unchanged from the passed version.
+## Checked
+- Sovella set (4 tasks, 14–16 p each): the situations are unfamiliar and authentic, and each is a different type. s1 is a connected energy chain (potential energy, power, resistance work, efficiency, an evaluation). s2 builds a graph from data and reads its slope and intercept. s3 is a concept explanation plus one calculation. s4 is experiment design, a calculation, error sources and presenting results. The skill spread is good (mechanics/energy, electricity/graph, thermal, experiment); no two tasks repeat a skill.
+- No title or part text names the formula. Only the quantity is named ("hyötysuhde" in s4, "resistiivisyys" in s2), which is what the task asks. The formulas appear only in the staged hints, which open in turn.
+- I recomputed the numbers: s1 36,2 kJ / 134 W / 214 W / 263 kJ / 12 %; s2 slope 2,49 Ω/m, intercept 0,41 Ω, ρ = 4,9·10^-7 Ω·m; s3 1,455 W; s4 86,2 %. All match. The s2 data have realistic scatter, and the systematic offset in d is real.
+- Rubrics: points are fair and tied to what is asked. The s1 c transfer criterion rewards the idea (the resistance acts over the whole road, not just the height). Common mistakes are real (s1 h versus s, s2 π d², s3 ΔT versus the ambient difference, s4 kWh to J). The solutions have all seven steps with justification and a sensible reasonableness check.
+- Workload: the four tasks fit across the course; the teacher notes place them as longer tasks over the course, one at a time.
+- The unit's lesson: hook, six baseline items with misconception distractors that carry feedback, the A/B scoring task with observable criteria, a staged example, the 24-item review test with chapter links and hints, and the Tarkista items. The 75-minute plan is realistic (the number-heavy part goes home). The fi-easy text is clear: short sentences, terms explained in key_concepts.
+- Not examined: the unit's figures and 390/1280 px captures; I judged from the packet text only. The unit-level coverage doc is not in this packet.

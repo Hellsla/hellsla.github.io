@@ -898,7 +898,7 @@
    "prompt": "Tehtävässä annetaan taulukko jousen venymästä eri kuormilla ja pyydetään määrittämään jousivakio graafisesti. Mikä vastaus täyttää tehtävänannon?",
    "choices": [
     {
-     "text": "Pisteet kuvaajaan, niihin sovitetaan suora, ja jousivakio on suoran kulmakerroin.",
+     "text": "Pisteet kuvaajaan, jossa voima on pystyakselilla ja venymä vaaka-akselilla, niihin sovitetaan suora, ja jousivakio on suoran kulmakerroin.",
      "correct": true,
      "feedback": "Oikein. Graafinen määritys tarkoittaa, että tulos luetaan kuvaajaan sovitetusta suorasta ja lukeminen näytetään: kaksi suoran pistettä tai ohjelman sovitteen yhtälö."
     },

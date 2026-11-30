@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1af0e23cfc8face4
+CONTENT-HASH: 5dda3ca3b7a271d9
 
 Blocking: none.
 
 Polish:
-- s3 a, hint 3 ends "check whether the flask stops the transfer completely", which is nearly the wording of the last marking item. Hints are open from the start, so rephrase it as a question ("is the transfer zero?").
-- s4 d: the marking item for the conclusion says "for example the efficiency grows", but the task cannot know the result. Say "any conclusion that follows the described result is accepted", so a student who argues from a flat result is not marked down.
-- s1 c: the solution rounds to 210 W (two figures) and accepts 214 W with a justification. This is fine, but the two-figure rule is a fine point for a student, so one line in the common mistakes would help.
-- s3 d: the "fair comparison" item (similar temperature difference) is subtle for 3 points. It can stay, but the model answer could say it more directly.
+- s2 b hint 2 gives the model ($R=\rho L/A$, slope $\rho/A$), which is the 2-point transfer criterion of the same part. Hints are open from the start, so ask "which quantity is proportional to which?" and keep the formula for hint 3. s2 a hints 2-3 and s2 d hint 3 likewise nearly state their criteria.
+- s4 d: the conclusion criterion in the task says "for example, the efficiency grows". Add "any conclusion that follows the described result is accepted" so a student arguing from a flat result is not marked down (repeat from round 2, unchanged).
+- s1 e hint 2 hands over the ratio method; "compare the energies" is enough.
+- s1 c: the two-figure rule (210 W, 214 W accepted with a justification) is a fine point; one line in the common mistakes would help.
+- s1 a, b and d are mostly level-1/2 reproduction. Only c and e demand choosing the model; fine for a revision unit.
 
-Checked: the round-2 changes. The slope formula now reads Δx/Δt and states why. The hook uses the scooter problem, so the opening matches the Investigate task (answer B with a decimal-point error, which the reasonableness step would catch) and no longer states the answer. The teacher.md reference to *A wire and its resistance* matches s2. The six starting-point questions have misconception-based distractors and feedback that repairs the idea. The review test has 24 questions, three per module, each with a chapter link. Hints stay open from the start.
-Sovella tasks: four authentic tasks of different types: a calculation chain (cyclist), data and graph (constantan wire), explanation and a reading of data (vacuum flask), and experiment design (kettle). Each has rising parts of 14–16 points, no heading names the model, and the points per criterion are fair. The competence tags (transfer, communication, experiment) are visible in the rubrics. The solutions follow the seven steps. The graph solution shows the reading of two far-apart points, and the common mistakes are real ones (a single ratio R/L, a line forced through the origin, area πd², the work of the resistive force over the height). The "also accepted" lists are sensible. Workload fits a revision unit: one task is about 20–25 min.
+Checked: the change since round 2 is the removal of the "FY7 chapters not on the site yet" line from teacher.md. The FY7 questions of the review test now link to real chapters (fy7-4, fy7-5, fy7-10 and others), so the line was right to go. The hook, the six starting-point questions (misconception-based distractors, feedback that repairs the idea), the Investigate marking task (A and B, with a check that B's decimal-point error would be caught by the reasonableness step), the staged worked example and the 75 min plan hold together.
+
+Sovella tasks: four tasks of different types (calculation chain, data and graph, explanation and reading of data, experiment design). Each has rising parts (14-16 p), no heading or prompt names the model or formula, and the rubric points are fair (no points for irrelevant things; the competence tags are visible). The solutions follow the seven steps. The graph reading uses two far-apart points on the line, and its numbers check out (0.91 and 2.90 are on $2.49L+0.41$). The common mistakes are real ones: height versus road length, $\pi d^2$, forcing the line through the origin, a single ratio $R/L$, the kWh not converted, and "cold is transferred". The "also accepted" lists are sensible. Workload is about 20-25 min per task. I could not judge docs/coverage/fy9.md, which is not in the packet.

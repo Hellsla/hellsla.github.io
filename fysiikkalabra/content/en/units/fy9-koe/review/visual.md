@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 1af0e23cfc8face4
+CONTENT-HASH: 5dda3ca3b7a271d9
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] steps figure (390 px) — the right-hand descriptions ("quantities with units" …) render at about 9–10 px on a phone — raise them toward 24 viewBox units or drop to a single line of larger type.
-- [Minor] fy9-koe-s2-graph — the point labels use 20 px, below the 24 px house minimum; no overlap found, so only the size is off — set 24 px if the room allows.
-- [Minor] fy9-koe-s2-graph — no capture shows it: the figure was rendered from its source only, with raw `$…$` labels, since the browser's KaTeX pass was not run on it. Geometry judged (six points, fitted line, dashed reading lines, circled points, slope label clear of the data points). Show it once in a capture of the opened solution of 1.1-2.
-- [Minor] graph (section Graphs) — the printed value "$k \approx 0.62\,\text{m/s}$" is correct for Δx/Δt, but the fit line is drawn with the intercept above 0 without a label; optional.
+- [Minor] steps figure (selita-390-2) — the right-hand descriptions inside the cards are small on a phone (about 9–10 px) though legible; enlarge or drop to one line of larger type.
+- [Minor] fy9-koe-s2-graph — still not shown in any capture I opened (labels are LaTeX, point labels 20 px under the 24 px minimum); show it once in an opened solution capture.
+- [Minor] Hint 3 of the "Parallel connection" task (contact-6 #36, #79) — the formula is followed by a bare ": remember to take the reciprocal at the end." that wraps to its own line starting with a colon; write the remark as a sentence under the formula without the colon.
+- [Minor] "Exam details" box (#53) — point values "20 p", "15 p", "120 p" are plain text while "6 h" is LaTeX; make the points consistent ($20\,\text{p}$).
+- [Minor] graph (selita-1280-2/3) — at 1280 px the figure floats to the right of text with a gap below it; acceptable, optional tightening.
 
 ## Checked
-- intro-1280, intro-390 (hero: exam desk, laptop graph, notebook with force sketch; reads clearly at both widths).
-- stage-selita 1280 parts 1–3 and 390 parts 2–4: steps figure, graph figure (axes with units, points distinct from the line, dashed Δt and Δx), formulas, command-word table, lists.
-- stage-ennusta-390-1 (prediction card; formulas with units render).
-- contact-4 and contact-6 (worked example, diagnostic tasks, exercises list, exit ticket, model solutions with aligned rows).
-- fy9-koe-s2-graph: rendered from the SVG source in Chrome (labels unrendered); not seen in a capture.
+- contact-1, -3, -5, -6, -7 (top, opening, Ennusta, Tutki, Teoria, examples, diagnostic tasks, solutions, self-assessment, teacher view, 1280 overviews).
+- intro-390, selita-390-2, selita-390-3, selita-1280-2, selita-1280-3 at readable size: hero illustration, seven-step figure, formula blocks, command-word table, graph (axes with units, points distinct from the fitted line, dashed Δt and Δx), lists.
+- Notation, aligned solution rows, checkboxes and answer buttons read cleanly at 390 and 1280 px; no clipping or overflow seen.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish (English text) 4 · accessibility 4
