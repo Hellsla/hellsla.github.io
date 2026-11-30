@@ -245,7 +245,25 @@ $$
 **Annettu:** kesäkuu $880\,\text{kWh}$, heinäkuu $860\,\text{kWh}$, syyskuu $440\,\text{kWh}$; jokaisen lukeman epävarmuus $\pm 20\,\text{kWh}$
 **Kysytty:** onko kuukausien ero todellinen
 **Periaate:** Ero on todellinen vain, jos se on suurempi kuin lukemien epävarmuus. Kahden lukeman erotuksen epävarmuus on enintään lukemien epävarmuuksien summa.
-**Mallivastaus:** Kesäkuun epävarmuusväli on $860\ldots 900\,\text{kWh}$ ja heinäkuun $840\ldots 880\,\text{kWh}$, ja välit menevät päällekkäin. Ero on $880\,\text{kWh} - 860\,\text{kWh} = 20\,\text{kWh}$, kun erotuksen epävarmuus on enintään $20\,\text{kWh} + 20\,\text{kWh} = 40\,\text{kWh}$. Ero on pienempi kuin epävarmuus, joten sitä ei voi pitää todellisena: kesä- ja heinäkuun tuotanto voi olla yhtä suuri. Kesä- ja syyskuun ero on $880\,\text{kWh} - 440\,\text{kWh} = 440\,\text{kWh}$, mikä on yli $10$ kertaa epävarmuus $40\,\text{kWh}$ ja välit ovat kaukana toisistaan. Siksi kesäkuussa tuotettiin varmasti enemmän kuin syyskuussa.
+**Mallivastaus:** Kesäkuun epävarmuusväli on $860\ldots 900\,\text{kWh}$ ja heinäkuun $840\ldots 880\,\text{kWh}$, ja välit menevät päällekkäin. Ero on
+
+$$
+\begin{aligned}
+\Delta E &= 880\,\text{kWh} - 860\,\text{kWh} \\
+&= 20\,\text{kWh},
+\end{aligned}
+$$
+
+kun erotuksen epävarmuus on enintään $20\,\text{kWh} + 20\,\text{kWh} = 40\,\text{kWh}$. Ero on pienempi kuin epävarmuus, joten sitä ei voi pitää todellisena: kesä- ja heinäkuun tuotanto voi olla yhtä suuri. Kesä- ja syyskuun ero on
+
+$$
+\begin{aligned}
+\Delta E &= 880\,\text{kWh} - 440\,\text{kWh} \\
+&= 440\,\text{kWh},
+\end{aligned}
+$$
+
+mikä on yli $10$ kertaa epävarmuus $40\,\text{kWh}$ ja välit ovat kaukana toisistaan. Siksi kesäkuussa tuotettiin varmasti enemmän kuin syyskuussa.
 
 ### Yleisiä virheitä
 - Pienikin ero lukemissa tulkitaan todelliseksi, vaikka se on epävarmuutta pienempi.
