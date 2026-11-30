@@ -1,15 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: a6991f9a6daed916
+VERDICT: PASS
+CONTENT-HASH: 6da4ab8119e65683
 
 ## Blocking
-- **A, solutions.md fy8-s3 Yleisiä virheitä (new line):** "pisteistä $r = 2{,}0\,\text{cm}$ ja $3{,}0\,\text{cm}$ tulee $d \approx 2{,}4\,\text{cm}$" is wrong. From the task data these two points give $d = 1{,}31\,\text{cm}$, the right value by chance. The neighbouring pairs give 1,31, 1,07, 0,47, 2,34 (5–6 cm), 2,11, −0,85 (8–10 cm), 1,68 and 3,37 cm. Use the same corrected pair as the fi version, e.g. $8{,}0$ and $10{,}0\,\text{cm}$ ($d \approx -0{,}9\,\text{cm}$) or $5{,}0$ and $6{,}0\,\text{cm}$ ($d \approx 2{,}3\,\text{cm}$).
 
 ## Polish
-- s2 d Periaate: "Hyötysuhde kertoo, kuinka suuri osa lämmöstä muuttuu sähköksi". The fi task text says "lämpönä siirtyvästä energiasta". Write "kuinka suuri osa lämpönä siirtyvästä energiasta muuttuu sähköksi" so the versions agree.
+- s2 d Periaate: "Hyötysuhde kertoo, kuinka suuri osa lämmöstä muuttuu sähköksi". The fi task text says "lämpönä siirtyvästä energiasta". Write "kuinka suuri osa lämpönä siirtyvästä energiasta muuttuu sähköksi" so the versions agree (carried from round 1).
 - s3 b: `graph_read` (fitted line) and Hyväksytään myös (two distant data points) should say the same.
-- s2 e: the explanation of $w_\text{R}$ ("kuinka monta kertaa enemmän … kuin gammasäteily") is a fair simplification (C).
 
 ## Checked
-- The hash was a6991f9a6daed916 at the start and at the end. Full review. The change since the last PASS is the same as in fi: the `graph_read` detail (correct) and the Yleisiä virheitä line above.
-- A script compared every number of tasks.json and solutions.md, part by part, with the Finnish version. The only difference is an extra "4" in "helium-4-ytimessä" (s4 b), so no number differs. The Finnish numbers I recomputed from the task data with my own formulas, all of s1–s5, and all agree with answers.py.
-- I read the whole fi-easy solutions.md. The added explanations are correct: fotoni, ionisoiminen, johtavuusvyö, isotooppi, fissio, nukleoni, verrannollisuus, $w_\text{T}$ and efektiivinen annos. The physics, the conditions (activity constant over a year, equal nucleon masses, $1:6$ at 1 s) and the rounding reasons match fi. No "lämmöksi".
+- The hash was 6da4ab8119e65683 at the start and at the end. Full review (round 2). The only content change since round 1 is the s3 Yleisiä virheitä line.
+- **The round-1 finding is fixed.** "pisteistä $r = 5{,}0\,\text{cm}$ ja $6{,}0\,\text{cm}$ tulee $d \approx 2{,}3\,\text{cm}$" is right. From the task data, $1/\sqrt{R} = 3{,}609$ and $4{,}101 \cdot 10^{-2}\,\sqrt{\text{min}}$ give $d = 2{,}34\,\text{cm}$, against the fitted $1{,}31\,\text{cm}$. It is the same pair as fi.
+- A script compared the numbers of tasks.json and solutions.md, task by task, with the Finnish version. The only difference is the extra "4" in "helium-4-ytimessä" (s4 b), so no number differs. I recomputed the Finnish numbers from the task data with my own formulas (s1–s5), and all of them agree with answers.py.
+- The added explanations, conditions and rounding reasons are as in round 1: correct and in agreement with fi. There is no "lämmöksi". The rubric totals 84 points (practice.py check OK).
