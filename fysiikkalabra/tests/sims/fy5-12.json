@@ -36,16 +36,16 @@
   "note": "one speed select hidas/normaali/nopea and one checkbox Näytä solmuviivat"
  },
  {
-  "expr": "(() => { const b=[...document.querySelectorAll('#sim-root button')].map(x=>x.textContent); const k=[...document.getElementById('sim-root').children].map(e=>e.tagName==='CANVAS'?'canvas':e.className); return b.length===1 && b[0]==='Pysäytä' && k.indexOf('canvas')<k.indexOf('controls') && k.indexOf('controls')<k.indexOf('readout') ? 1 : 0 })()",
+  "expr": "(() => { const b=[...document.querySelectorAll('#sim-root button')].map(x=>x.textContent); const k=[...document.getElementById('sim-root').children].map(e=>e.tagName==='CANVAS'?'canvas':e.className); return b.length===1 && b[0]==='Tauko' && k.indexOf('canvas')<k.indexOf('controls') && k.indexOf('controls')<k.indexOf('readout') ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "one main button (Pysäytä while running); DOM order canvas, controls, readout"
+  "note": "one main button (Tauko while running); DOM order canvas, controls, readout"
  },
  {
-  "expr": "(() => { const n=document.querySelectorAll('#sim-root p.note'); return !document.querySelector('#sim-root details') && n.length===1 && n[0].textContent.trim().split(/\\s+/).length<=15 ? 1 : 0 })()",
+  "expr": "(() => { const n=document.querySelectorAll('#sim-root p.note'); return !document.querySelector('#sim-root details') && n.length===0 ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "no Lisätietoja box; one legend line of at most 15 words"
+  "note": "no Lisätietoja box and no legend line (the legend is in the lesson's inquiry.json)"
  },
  {
   "expr": "(() => { const P=window.simAdapter && window.simAdapter.params; return P && Object.keys(P).sort().join(',')==='d,lam,x' && P.d.unit==='cm' && P.lam.unit==='cm' && P.x.unit==='cm' ? 1 : 0 })()",
@@ -169,7 +169,7 @@
   "expr": "(() => { const b=document.querySelector('#sim-root button'); return b.textContent==='Käynnistä' && window.simState.running===false ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "Pysäytä stops the animation, the button then offers Käynnistä"
+  "note": "Tauko stops the animation, the button then offers Käynnistä"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; document.querySelector('#sim-root button').click(); const L=document.querySelector('#sim-root select'); I(L,'0.25');",

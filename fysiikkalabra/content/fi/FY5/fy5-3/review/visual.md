@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 62b61534013cf500
+CONTENT-HASH: eb9ef072c678baf2
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] second Pysähdy ja mieti block (acceleration) — placed after the paragraph and figure that state the answer outright ("in uniform circular motion the object is accelerating"), so it checks reading rather than thinking — optional: move it before the figure's paragraph's last sentences, or ask "why is the net force not zero?"; keep if the teacher wants a plain recall check.
-- [Minor] opened answers — no capture of an opened answer exists in the packet; layout at 360/390/768/1280 px passed in the deterministic check (answers included) — for the next screenshot round, add an opened-answer capture.
-
-## Vanhan sisällön löydökset
-- none noted
+- [Minor] fig 6 (Ydinajatus, 390 px) — the labels \overline{v}_1…\overline{v}_4 and the equalities in the right panel are small on a phone — optional: enlarge the figure's text slightly the next time the teacher approves a figure round.
 
 ## Checked
-- selita-390-1..4 (fi; en parts 2 and 4; fi-easy parts 2 and 4): all three blocks at 390 px, closed state; placement after the figure each explains (velocity at the top: left for counterclockwise, correct), card style, heading "PYSÄHDY JA MIETI"/"STOP AND THINK", Vastaus/Answer control, spacing to the following text. Maths in blocks 3 set as inline LaTeX with units, decimal comma (fi, fi-easy) and point (en); 2π·2,0/4,0 ≈ 3,1 m/s presentation fine. Block texts read from the diff.
-- Not captured: opened answers (judged from source and the passing 360 px layout check).
+- Delta: the sim.js change removes the line "Siniset nuolet ovat nopeusvektoreita…" under the simulation. Opened sim-390 and sim-1280: layout intact, nothing clipped, labels and readout in LaTeX, controls in order, and the lead text under the boxes still explains the vectors. The vector panel is labelled \overline{v}_1, \overline{v}_2, \Delta\overline{v}, so the removed note is not needed.
+- Opened contact-1 (top, sim, figs 1–9, start of the worked example), top-390, fig-2-390 and fig-6-390. The teacher-approved pictures and figures render cleanly, the velocities are blue, and the hero (hero.webp) and the option figures are legible at 390 px.
+- Teacher-approved figures and the tests/sims assertion change were judged by their captures only. No text changed, so no Finnish or typography review was needed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

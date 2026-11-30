@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 391f8784095bb224
+CONTENT-HASH: 2b6fe89ddb7cd659
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] third block — repeats the formula paragraph with numbers; fine as retrieval, no change needed.
-
-## Findings about old content
-- none (old content was not judged; scope note 2026-11-20)
+- [Minor] sim-390 — the Start and Reset buttons sit tight against the graph card's lower edge, and the lead text comes after the closed boxes. It is usable; a little more space above the buttons would help.
+- [Minor] fig-3-390 — the label v sits close to the lambda dimension line's end. It is legible; nudge it up a little if the figure is touched.
 
 ## Checked
-- Opened theory-1280-1 (en): blocks 1 and 2 (green card, label, "Vastaus" summary, question text with units in LaTeX, decimal comma/point correct, no overlap with the types figure).
-- fi only: theory-1280-2 showing block 3 after the fundamental-equation paragraph. For en/fi-easy block 3 was read from source (same placement and layout as fi).
-- Opened answers: checked only by source and CSS (.stop-think-a); no opened-answer capture exists and no browser was available to make one at 360 px, so the packet's green layout checks (360-1920 px) carry that part.
-- Wording, units, physics and placement of all three blocks read in source: answerable from the paragraph just above, nothing given away from the exercises (no same numbers in solutions).
+- Delta (the simulation code changed): opened sim-390 and sim-1280. The canvas, the rope and point P, the graph axes with y (cm) and t (s), the LaTeX readout with units upright and thin-spaced, the controls and the three closed boxes are all intact. Nothing is clipped and there is no overflow.
+- Opened contact-1, which shows top-390, the opening picture, fig-1 to fig-4 and the figure row, the first example stage and the first Think-about-it and Predict stages. The layout survived and the figures read at 390 px.
+- Opened fig-1-390 (the hero picture) and fig-3-390 (the rope at t = T/4 … T, with lambda and v in blue, consistent colours).
+- Not opened one by one: the exercise and open-state captures. The diff does not touch them.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4
