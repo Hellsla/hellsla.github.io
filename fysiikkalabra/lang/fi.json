@@ -1994,14 +1994,13 @@
       "o2p": "2p-orbitaali",
       "mittauksia": "Mittauksia",
       "kynnys": "Rajan kynnys $p = {{p}}\\,\\%$",
-      "selite": "Sininen piste: osuma rajan sisällä, harmaa: ulkopuolella. Viiva: orbitaalin raja.",
       "lukemat": "Mittauksia ${N = {{N}}}$<br>Rajan sisällä ${k = {{k}}}$, ulkopuolella ${N - k = {{out}}}$<br>Osuus rajan sisällä ${k : N = {{f}}\\,\\%}$<br>Yleisin etäisyys ytimestä ${r \\approx {{rp}}\\,\\text{nm}}$<br><strong>Rajan suurin etäisyys ytimestä ${R = {{R}}\\,\\text{nm}}$</strong>",
       "osumia": "$\\text{osumia}$",
       "orbSuffix": "-orbitaali}$"
     },
     "fy8-4": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "lisaa": "+1000 osumaa",
       "tyhjenna": "Tyhjennä",
       "hiukkaset": "Hiukkaset",
@@ -2038,7 +2037,6 @@
       "normaali": "normaali",
       "nopea": "nopea",
       "tyhjenna": "Tyhjennä spektri",
-      "selite": "Nuoli on siirtymä. Spektriin jäävät kaikki tässä tilassa kokeilemasi siirtymät.",
       "lukemat": "Ylempi taso $E_\\text{y} = {{Ey}}\\,\\text{eV}$<br>Alempi taso $E_\\text{a} = {{Ea}}\\,\\text{eV}$<br>Fotonin energia $\\Delta E = {{dE}}\\,\\text{eV}$<br><strong>Aallonpituus $\\lambda = {{lam}}\\,\\text{nm}$</strong> ({{alue}})",
       "alue_uv": "ultravioletti",
       "alue_vis": "näkyvä valo",
@@ -2061,7 +2059,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Fotonit aaltoviivoina, elektronit sinisinä pisteinä. Pylväät: energiat mittakaavassa.",
       "ek": "Suurin liike-energia $E_\\text{k,max} = {{Ek}}\\,\\text{eV}$",
       "eiirtoa": "Elektroneja ei irtoa: $hf < W$",
       "lukemat": "Taajuus $f = {{f}}\\,\\text{Hz}$<br>Fotonin energia $E = hf = {{E}}\\,\\text{eV} = {{EJ}}\\,\\text{J}$<br>Irrotustyö $W = {{W}}\\,\\text{eV}$<br><strong>{{ek}}</strong><br>Irtoavia elektroneja kuvassa $n = {{n}}$ sekunnissa"
@@ -2119,7 +2116,7 @@
     },
     "fy8-8": {
       "hajoa": "Hajoa",
-      "alkuun": "Alkuun",
+      "alkuun": "Alusta",
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
@@ -2148,7 +2145,7 @@
     },
     "fy8-9": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "ytimia": "Ytimiä alussa",
       "puoliintumisaika": "Puoliintumisaika $T_{1/2} = {{T}}\\,\\text{s}$",
       "aika": "Aika $t = {{t}}\\,\\text{s}$",
@@ -2158,7 +2155,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Oranssi kiekko: hajoamaton ydin. Harmaa rengas: hajonnut ydin. Oranssi katkoviiva: hajoamislaki.",
       "lukemat": "Aika $t = {{t}}\\,\\text{s}$, eli $t : T_{1/2} = {{r}}$<br>Hajoamattomia ytimiä $N = {{N}}$, hajonneita $N_0 - N = {{D}}$<br><strong>Jäljellä oleva osuus $N : N_0 = {{f}}$</strong>",
       "otsikko": "$\\text{ytimiä alussa}\\ N_0 = {{N0}}$",
       "jaljella": "$\\text{hajoamattomia}\\ N = {{N}}$"
@@ -2173,12 +2169,11 @@
       "violetti": "violetti",
       "jannite": "Jännite $U = {{U}}\\,\\text{V}$",
       "tyhjenna": "Tyhjennä kuvaaja",
-      "selite": "Pisteet: käymäsi jännitteet, kunkin LEDin omalla värillä.",
       "lukemat": "Jännite $U = {{U}}\\,\\text{V}$<br><strong>Virta $I = {{I}}\\,\\text{mA}$</strong><br>LEDin huippuaallonpituus $\\lambda = {{l}}\\,\\text{nm}$",
       "varoitus": "<strong>Virta ylittää LEDin suurimman sallitun virran $30\\,\\text{mA}$: oikea LED vaurioituisi.</strong>"
     },
     "fy8-7": {
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "jatka": "Jatka",
       "aine": "Laseraine",
       "kolme": "kolme tasoa (kuten rubiini)",
@@ -2465,7 +2460,7 @@
     },
     "fy8-11": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "sauvat": "Säätösauvat sisällä $s = {{s}}\\,\\%$",
       "sukupolvi": "Sukupolvi $g = {{g}}$",
       "arvonta": "Arvonta",
@@ -2474,7 +2469,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Harmaa piste: neutroni. Oranssi välähdys: fissio. Katkoviiva: mallin ennuste.",
       "lukemat": "Kasvukerroin $k = {{k}}$, mallin ennuste $N_0 k^g = {{m}}$<br>Sukupolvi $g = {{g}}$: neutroneja $N = {{N}}$, niistä fissioita $F = {{F}}$<br><strong>Kasvu edellisestä sukupolvesta $N_g : N_{g-1} = {{r}}$</strong>",
       "neutroneja": "$\\text{neutroneja}\\ N = {{N}}$",
       "sydan_otsikko": "$\\text{reaktorin sydän}$",
@@ -2482,7 +2476,7 @@
     },
     "fy8-13": {
       "kaynnista": "Käynnistä aika",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "etaisyys": "Etäisyys $r = {{r}}\\,\\text{m}$",
       "lyijy": "Lyijyä $d = {{x}}\\,\\text{mm}$",
       "aika": "Oleskeluaika $t = {{t}}\\,\\text{min}$",
@@ -2490,7 +2484,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Oranssi piste: gammafotoni. Välähdys lyijyssä: fotoni absorboitui.",
       "lukemat": "Etäisyys $r = {{r}}\\,\\text{m}$, lyijyä $d = {{x}}\\,\\text{mm}$, läpi pääsee ${{f}}\\,\\%$<br><strong>Annosnopeus $\\dot{H} = {{Hd}}\\,\\mu\\text{Sv/h}$</strong><br>Oleskeluaika $t = {{t}}\\,\\text{min}$, annos $H = {{H}}\\,\\mu\\text{Sv}$",
       "lahde_kanvas": "$\\text{lähde}$"
     },
@@ -2511,7 +2504,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Violetti: alfahiukkanen. Sininen: beetahiukkanen. Oranssi aalto: gammafotoni. Harmaa: taustasäteily.",
       "ei_estetta": "ei estettä",
       "este_kuvaus": "{{A}}, $d = {{d}}\\,\\text{mm}$",
       "lukemat": "Lähde: {{L}}. Este: {{E}}<br>Mittausaika $t = {{t}}\\,\\text{s}$ / $10\\,\\text{s}$, pulsseja tähän mennessä $N = {{N}}$<br><strong>Valmis mittaus: $N = {{R}}$ pulssia $10\\,\\text{s}$:ssa</strong>",
@@ -2526,7 +2518,6 @@
       "piilota_muut": "Näytä vain tutkitut",
       "tyhjenna": "Tyhjennä kuvaaja",
       "ydin": "Ydin",
-      "selite": "Punainen: protoni, harmaa: neutroni. Vaa'an kallistus on liioiteltu.",
       "lab_osat": "$Z\\,m_\\text{H} + N\\,m_\\text{n}$",
       "lab_atomi": "$m_\\text{atomi}$",
       "lab_akseli": "$E_\\text{B}/A\\ (\\text{MeV})$",
@@ -2562,7 +2553,7 @@
     },
     "fy8-14": {
       "kaynnista": "Käynnistä keruu",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "lkm": "Koinsidensseja $N = {{n}}$",
       "kohde": "Potilas",
       "kohde_1": "yksi kasvain",
@@ -2575,7 +2566,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Oranssi piste: annihilaatiofotoni. Viiva: samanaikaisesti osuneiden ilmaisimien välinen jana.",
       "lukemat": "Koinsidensseja $N = {{n}}$<br><strong>Kuvan kirkkain kohta $(x, y) = ({{x}}, {{y}})\\,\\text{cm}$</strong><br>Etäisyys kasvaimesta ${{e}}\\,\\text{cm}$, kasvaimen kautta kulkevia viivoja ${{o}}\\,\\%$",
       "lukemat_ei": "Koinsidensseja $N = {{n}}$<br><strong>Kuvan kirkkain kohta $(x, y) = ({{x}}, {{y}})\\,\\text{cm}$</strong><br>Kasvainta ei ole: merkkiaine on jakautunut tasaisesti.",
       "lukemat_0": "Koinsidensseja $N = 0$<br><strong>Kuva ei ole vielä alkanut muodostua.</strong>",

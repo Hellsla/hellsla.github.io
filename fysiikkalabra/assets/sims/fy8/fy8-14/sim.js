@@ -75,7 +75,6 @@ new p5((p) => {
     selSpeed.option(__('hidas'), '2'); selSpeed.option(__('normaali'), '10'); selSpeed.option(__('nopea'), '50'); selSpeed.selected('10');
     for (const evn of ['input', 'change']) slN.elt.addEventListener(evn, () => { N = Number(slN.value()); running = false; flights = []; });
     for (const s of [selCase, selMode]) s.elt.addEventListener('change', () => { flights = []; pgDirty = true; });
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     pg = p.createGraphics(G, G); pg.pixelDensity(1);
     if (window.defineSimAdapter) window.defineSimAdapter({
