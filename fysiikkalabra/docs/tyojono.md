@@ -39,6 +39,7 @@ katselmoitu sisältö, ja yhdistäminen on opettajan julkaisupäätös. Toteutus
 
 ### 0h. Generoidut tiedostot CI:lle (opettaja 2026-11-17, 0g:n jälkeen)
 `docs/figures/catalog.json`, `docs/assessment/<COURSE>.md` ja `docs/coverage/<COURSE>.md` aiheuttavat saman mainin yhdistys -ristiriidan kuin `site/`. CI generoi ne ja tarkistaa vastaavuuden; `figcat.py find` generoi katalogin tarvittaessa paikallisesti. Ensin suunnitelma, kuten 0g (`docs/audits/2026-11-17-0g-site-suunnitelma.md` osa 9). Jaettu muutos: yksin, 0g:n jälkeen.
+Varattu (suunnitelma): claude/0h-suunnitelma (`docs/audits/2026-11-30-0h-suunnitelma.md`; vain suunnitelma, toteutus opettajan hyväksynnän jälkeen).
 Tehty ja poistettu jonosta: 8q (#690), 8r (#694), kuvan .side-arvio (#775); kohta 22 (#751); kohta 8 (virhekäsityslaatikot #713, sisältö kaikilla kursseilla FY1–FY8, tarkistettu 2026-11-23); kohta 8f (animaatiot FY3 #757, FY4 #761). Muut opettajan päätökset 2026-11-23: fy7-5-simulaation Nopeus-valikon nimi ennallaan; hellsla.github.io:n sitemap.xml:stä poistettu ruukkilab.fi-osoitteet (ruukkilab.fi:llä oma sivukartta).
 
 ## 4. FY10:n tutkimusten ja TVT-ohjeiden korjaukset (opettaja 2026-11-13)
@@ -88,7 +89,7 @@ Tehty: FY4 (#647), FY5 (#661 ja 0f-PR #671: fy5-7, fy5-11, fy5-17; `docs/audits/
 FY2 tehty paitsi fy2-1 (ei kertaustehtävää; kysymys opettajalle, `docs/audits/2026-11-17-8j-FY2.md`; PR #676).
 FY7 tehty (0f-PR 2: fy7-1, 3–10, 12–14; `docs/audits/2026-11-17-8j-FY7.md`).
 FY8 tehty (0f-PR claude/fy8-0f: fy8-1, 2, 4–16; `docs/audits/2026-11-18-8j-FY8.md`).
-FY1:n fy1-1 ja fy1-8 tehty (opettaja 2026-11-30 tässä sessiossa: vaihtoehto A, ilmiöstä riippumaton kertaus: fy1-1 $1\,\text{mm} = 10^{-3}\,\text{m}$, fy1-8 kolmen mittauksen keskiarvo; PR #935). Jäljellä fy2-1. Sääntö: `herata`-vaiheen retrieval-`choice` kysyy pohjatietoa saman ilmiön kautta. Lopuksi sivupohjan muutos:
+Jäljellä FY1:n fy1-1 ja fy1-8 (kertaus paljastaisi Ennusta-vastauksen; kysymys opettajalle, FY1-audit) ja fy2-1. Sääntö: `herata`-vaiheen retrieval-`choice` kysyy pohjatietoa saman ilmiön kautta. Lopuksi sivupohjan muutos:
 Pohdinnan järjestys ilmiö → kertaustehtävä → pohdintakysymys (`inquiry.py`/js; kirjataan `docs/inquiry.md`:hen).
 
 ## 8l-b. "Esimerkkiaineisto" pois otsikoista (opettaja 2026-11-16)
@@ -172,7 +173,7 @@ Raportti tehty (#721, `docs/audits/2026-11-18-lopputarkistus-FY1-FY8.md`). **Hyv
 Jokainen kohta tehdään omana työnään saman kurssin keskeneräisen PR:n jälkeen; tämä rivi on hyväksynnän kirjaus (sääntö 5).
 - Pysähdy ja mieti tehty FY1–FY8 (#760, #765, #766 ja #772, #745, #770, #777, #779, #783) ja FY14 (29 yksikköä, 56 laatikkoa, vain en, kolme katselmointia jokaiselle; FY10 ei, opettaja 2026-11-24 "I agree on 1-4") ja FY9 (#825: 14 yksikköä, fi täysi katselmointi, en ja fi-easy vain tiede; en- ja fi-easy-yksikkösivut draft, kunnes pedagogia ja ulkoasu on tehty), kaikki kielet, katselmoitu; FY5:stä alkaen rajattu laajuus, vanhan sisällön löydökset PR:ien kuvauksissa. **Opettaja 2026-11-19 aamulla ("kaikki ok"): laajennetaan muihin kursseihin**; seuraavaksi FY9 ja muut kurssit, kurssi kerrallaan.
 - Pysähdy ja mieti FY9 (#825): **opettaja 2026-11-23 (tekijän sessiossa, "Vain fi täysi, en/fi-easy kevyesti")**: fi:lle tiede, pedagogia ja ulkoasu, en:lle ja fi-easylle vain tiede (70 katselmointia 126:n sijaan); en- ja fi-easy-sivut jäävät draftiksi, kunnes kaikki kolme katselmointia ovat voimassa.
-- 8j: fy2-1 ohitetaan (ei kertaustehtävää); fy1-1 ja fy1-8 tehty (PR #935).
+- 8j: fy1-1, fy1-8 ja fy2-1 ohitetaan (ei kertaustehtävää).
 - 5d: FY5:n 16 ja FY6:n 25 jäljellä olevaa riviä jäävät listalle (myös fy5-7 `x = A \sin(…)`).
 - Pysähdy ja mieti FY2 (#765): **opettaja 2026-11-19 klo 22.3x ("1 yes"): fy2-4:lle sallitaan neljäs, rajattu katselmointikierros** (tiede ja pedagogia delta, en full) kolmannen kierroksen esteen (johtopäätöksen kriteeri 3) korjauksen vahvistamiseksi; poikkeus lesson.md:n kolmen kierroksen rajaan vain tähän.
 - Pysähdy ja mieti FY3 (#766): **opettaja 2026-11-20 klo 14.2x ("I allow recommendations")**: (1) visuaalikatselmoija kirjoittaa uudet `review/visual.md`-raportit vanhojen tilalle (normaali menettely); (2) fy3-4 jätetään pois tästä PR:stä (palautetaan mainin tilaan), muut 15 lukua yhdistetään. fy3-4:n simulaation lukema (näyttää heti ρg = 9,81 kPa/m ja 1,97-kertaisen paineen, joten kokeen 1 numerotehtävä vastataan ilman mittausta) korjataan omana jaettuna työnään (sim/`lang/`, yksin), ja fy3-4:n Pysähdy ja mieti tehdään sen jälkeen samassa yhteydessä.
@@ -250,6 +251,7 @@ FY4 ja FY6 tehty (#907). Luonnos muille kursseille (76 riviä) odottaa opettajaa
 - Jaetun kaistan järjestys ("Hyväksyn kaikki" kysymykseen 37 / 26a / 40.3): 37 vaihe 2 (tehty, PR #932) → 26a PR 1 ja PR 2 → 40.3. Itsearvion tekoväittämät (kohta 36) mainitaan Opettajalle-sivun tekstissä myöhemmin, kun muutkin kurssit kuin FY4 ja FY6 on muotoiltu; uusi lause hyväksytään silloin erikseen.
 - "Accept all" ja "I will be afk for two days - go with your suggestions": tekijät jatkavat suositusvaihtoehdoillaan; kohdan 10 nimet (Tauko, Alusta, Nopeus) ja seliterivien poisto ovat jo päätettyjä; sisältötekstit julkaistaan katselmointien PASSilla; uusia käyttöliittymätekstejä ei lisätä ilman opettajaa; kohdan 40 jaetut osat (ennen/jälkeen-kuvat ja pysähdys hyväksyntään) odottavat opettajaa.
 - Kohdan 10 FY3, FY5, FY6 ja FY8 -PR:ien katselmoinnit (täydet science ja pedagogy kaikilla kielillä, visual delta) tehdään ("I pay for reviews", "I'm ok trying to use the quota"); yhdistetään #932:n jälkeen.
+- Laatuauditointi + Major-korjaukset FY2 (opettaja 2026-11-30 koordinaattorin chatissa: "Audit + fix all courses"; raportti `docs/audits/2026-11-30-FY2-quality-audit.md`): Varattu: claude/fy2-quality-audit. Minor-löydökset ja uudet tai muutetut piirrokset odottavat opettajaa 2.12.
 
 ## 38. Pedagoginen viitekehys tekijöille (opettaja 2026-11-28 koordinaattorin chatissa: "Add theoretical framework")
 Opettajan tarkennukset koordinaattorin kysymykseen: paikka "Internal doc for authors"; lähteistä "Yes, checked sources". Tehtävä: `docs/pedagogiikka.md` (suomeksi), sisäinen dokumentti tekijöille ja katselmoijille: mihin pedagogiseen tutkimukseen talon säännöt nojaavat. Jokainen lähde tarkistetaan verkosta ennen kirjaamista (tekijät, vuosi, nimi, julkaisija/lehti, DOI); varmistamattomat vain "tarkistamatta"-listaan. Ei muutu sivusto, sääntötiedostot, skriptit, `.claude/` eikä review-paketit; ei approve-text-kirjausta, opettaja hyväksyy PR:ssä koordinaattorin kautta.
