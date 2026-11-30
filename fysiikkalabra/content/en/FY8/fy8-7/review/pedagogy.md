@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 88ddf48a88710cdc
+CONTENT-HASH: 1b5cc501ec905102
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-2 (prediction 2) — the answer ("at most a half") needs stimulated emission, which a student meets only in Theory after the experiments; the prompt gives no hint of it, so the prediction is close to a guess and the argument is thin. Add one clause to the prompt, for example "a photon of the pump light can also make an excited atom emit", or let the feedback carry it as now but name the idea in the prompt.
-- inquiry.json koe-3 (optional) — the mirrors, which explain the beam, the directionality and the threshold, are tested only in an optional experiment without its own prediction, yet the conclusion's model answer relies on it. Make it a core step, or drop that sentence from the model answer so a student who skipped it is not left short.
-- sim at 390 px (capture #2) — three separate closed boxes plus "Assumptions of the model and explanation" repeat each other, and the lead text sits below them. Merge the duplicate box so it is Käyttöohje, Mallin oletukset and Laskennan selitys only.
-- inquiry.json siirto — the task asks for "heat produced in the fibre" but the text says the energy stays as internal energy. Ask for "the power that goes into the internal energy of the fibre and is transferred as heat to the surroundings", or say that in the solution's principle.
-- inquiry.json johtopaatos criteria — criterion 1 ("beam only after a certain pump power, then grows steadily") duplicates what the table shows. Ask the student to give the threshold value from their own table so the criterion is observable.
+- lesson.md:126 — the second paragraph of "Population inversion" is about 190 words and mixes the two-level limit, semiconductor lasers and the ruby scheme; the semiconductor sentence interrupts the argument — split into "Why two levels are not enough" and "Three levels: ruby", move the semiconductor sentence to the mirrors/diode paragraph.
+- inquiry.json:simulaatio — the faint model curve of P_out(P_p) is visible in the sim before the student records anything, so experiment 1 mostly confirms a curve already drawn. Prediction is committed first, so not blocking; consider hiding the curve until the first rows are recorded.
+- sim (390 px capture) — a box "Assumptions of the model and explanation" appears in addition to the separate Käyttöohje / Mallin oletukset / Laskennan selitys boxes, so the same content is reachable two ways; drop the duplicate.
+- inquiry.json:ennuste-1 — the wrong-option feedback quotes concrete model values (threshold 1.22 W etc.); fine after the reveal, but check that it never shows before koe-1 has min 4 rows (tested mechanics say yes).
+- lesson.md:144 — the quantum-dot paragraph (~170 words) carries size effect, CdSe numbers and the Nobel note; cut the Nobel sentence or give it its own line.
 
 ## Checked
-- Learning path: prerequisites (levels, standing waves, LED energy gap) match the opening; the question is not answered before the student commits.
-- Slot goals: stimulated emission, inversion, mirrors, quantum structures, solar cells and qubits are covered; tunnelling is optional as the slot says.
-- Prediction 1 can be refuted by the model (threshold about 1.22 W); I checked the values quoted in the feedback against the model formulas.
-- Experiments lock the medium and mirrors and vary only P; min counts are fitting.
-- Option feedback repairs the misconception; the distractors are real.
-- The quantum-dot interpret task has good distractors (inverse proportionality, "more atoms"), and the theory figure repeats the data only after the task.
-- Worked example is staged in seven steps; its solution is symbolic first, with a reasonableness check.
-- Find-the-error and the fibre-laser transfer task have three hints and real mistake values; the solutions follow the seven steps.
-- The simulation is legible at 390 and 1280 px; the layout is one column with the sim beside the experiments.
-- Workload is about one lesson, since the extras are optional.
+- Path: prerequisites (levels, standing waves, LED gap) are all recalled in the text; the hook question (narrow single-colour beam) is answered by stimulated emission, inversion and mirrors; slot goals covered, tunnelling kept optional.
+- Predictions are arguable beforehand and the experiments can refute each wrong option with model values (threshold, N2 below 50 %).
+- Experiment 3 (no mirrors) is optional and shows inversion alone is not enough; the conclusion's criteria are observable and match the prompt.
+- Quantum-dot interpret task needs the table; distractors are real misconceptions (size means more atoms, inverse proportion).
+- Worked example has seven stages, one step each; units, rounding and reasonableness stated.
+- Transfer task (fibre laser heat) has three progressive hints, real mistake values and a full solution; rounding up for "at least" is explained.
+- Find-the-error and three checks (concept, calculation, explanation) test the core ideas with feedback that repairs the error.
+- Exit ticket tests the mirror paradox and structure-size dependence; answers are model answers.
+- Phone capture of the sim: controls and readout legible, nothing clipped; workload fits one lesson (core path with optional items).
+- Finnish and exercise set not judged (English review; exercises apart).
