@@ -1,11 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: a5c58b7599ab1e1e
+CONTENT-HASH: 9b94a40210b9ca99
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Opened "Vastaus" state of the Pysähdy ja mieti boxes is not in any capture and no browser was available to render it; the layout checks (360–1920 px, answers open) were clean in checks.txt, and the widest inline answer formula fits a 360 px box by estimate.
+- [Minor] fy6-9-lab-1280-1 — the "2,0" tick label of the I axis touches the red start marker — nudge the label left or shrink the marker.
+- [Minor] sim legend — the removed note ("Violetti: virta. Vihreä: varaustaso. Oranssi hehku") leaves the orange glow unexplained; the glow is the battery heating, but Mallin oletukset or Käyttöohje should say so if they do not already.
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti boxes only): the new/changed boxes' wording, units, decimal comma and LaTeX read from the diff and source; box rendering confirmed in captures fy6-5-stage-selita-390-1, fy6-5-theory-1280-1, fy6-2-stage-selita-390-5, fy6-10-stage-selita-390-7 (label, question, closed Vastaus, no clipping at 390 px or 1280 px, no red KaTeX); the same shared component renders every lesson's boxes.
+- Delta (sim.js: legend note removed; three pictures re-approved by the teacher; lesson.md figures).
+- Opened fy6-9-sim-390, fy6-9-lab-1280-1 (sim at 1280 with experiments), fy6-9-top-390, fy6-9-intro-1280 (hero), fy6-9-fig-2-390, fy6-9-fig-6-390 (energy flow, re-approved picture).
+- Layout survived at 390 and 1280 px: no clipping, no overflow, no red KaTeX; readout, sliders and closed boxes all intact.
+- Opened hints, solutions and exercises were not re-judged (outside the diff).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
