@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7fc0a31977d821a4
+CONTENT-HASH: 9a34f01b8bd275bb
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] figure types (fig-2) — drawn labels still say "harvennus" while the text now says "harventuma" — teacher-approved as-is, queued for redraw; no action now.
+- [Minor] figure types (fig-2) — drawn labels still say "harvennus" while the text says "harventuma" — teacher-approved as-is, queued for redraw; no action now.
+- [Minor] sim button — the running-state label "Tauko" was not captured (captures show the idle "Käynnistä"); read in source only, a plain word swap.
 
 ## Checked
-- Delta (wording harvennus -> harventuma). Opened fig-2-390, fig-row-1280, intro-1280, theory-1280-1, contact-1 (fig 1-8, sim, example, stages).
-- Changed paragraph wraps and sits beside the types figure correctly; hero and other figures unchanged; no overflow or clipping.
-- inquiry.json feedback change read in source (plain word swap, no numbers or symbols).
+- Delta (sim.js: removed the canvas note paragraph, button label Pysäytä -> Tauko; lesson.md figures teacher-approved; test json).
+- Opened sim-390, sim-1280 and lab-1280 (simulation beside experiments).
+- The removed note leaves no gap: canvas, readout, controls and the closed boxes Käyttöohje, Mallin oletukset, Laskennan selitys stack cleanly at 390 and 1280 px; the lead sentence under the sim still shows at 390 px. No clipping or overflow; LaTeX in labels and readout renders with units.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

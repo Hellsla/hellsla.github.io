@@ -1,23 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 391f8784095bb224
-
-Scope: only the three new "Pysähdy ja mieti" blocks (teacher's note 2026-11-20), language: en.
+CONTENT-HASH: 2b6fe89ddb7cd659
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- Block 1 (frequency of a point 1 m from the hand): answerable from the sentence just above ("jokainen kohta värähtelee samalla taajuudella kuin käsi"); good placement after the pulse/periodic-wave paragraph. Does not touch the later predictions (speed and wavelength).
-- Block 2 (coil spring direction): answerable from the paragraph and figure above; the answer repeats the paragraph, it does not pre-empt Koe 1 (which asks for measured displacement of P). Acceptable.
-- Block 3 (v = lambda/T, 0,50 m and 0,25 s): clean numbers, one step, directly after the formula; differs from the worked example (pulse s/t then f) and from Ennuste 2, so nothing later is given away. The answer shows the symbolic form before the numbers.
-- Wording and language: clear, units in LaTeX, decimal comma (point in en). fi-easy answers split into short sentences as required.
-- Optional: block 3 could ask a follow-up-free variant of "the period is" but not needed.
+- lesson.md:111 ("A wave is a travelling disturbance") — one paragraph of about 210 words mixes the mechanism, the gas/thermal note and the water-wave drift; over the 120-word rule. Fix: split into the mechanism, "carries energy not matter", and a short closing remark on real waves.
+- lesson.md:154 ("The speed depends on the medium…") — about 190 words, and dispersion and tsunamis go beyond the FY5 clarification (v = fλ). Fix: split in two and move dispersion/tsunami to one short remark or drop it.
+- lesson.md:224 (scene figure) — the stadium-wave picture sits after the Summary and nothing in the text refers to it. Fix: put it right after the Key idea paragraph on energy not matter, with one sentence tying it to the rope.
+- inquiry.json tarkistus-2 hint 2 — says the crests "are at the grid lines", but only x = 1, 2, 3, 4 are labelled and the crests at 0.5 m and 3.5 m fall between them. Fix: "read the crest positions from the x-axis ticks".
+- inquiry.json koe-2 intro — the parenthetical about 0.5 Hz (λ = 4.0 m, two crests fit only at times) is hard to follow on a phone. Fix: shorten it, or drop 0.5 Hz from the suggested runs.
 
 ## Checked
-Physics of all three answers; that each is answerable from the preceding paragraph; placement (after the paragraph or figure it tests, none after the later experiments); nothing given away from Ennuste 1-2, Koe 1-3 or the conclusion; layout checks at 360/390/768/1280 px passed in the packet (no dedicated capture of an opened block exists; I did not open the preview).
-
-## Vanhan sisällön löydökset
-- Ydinajatus, first paragraph: about 190 words, over the 120-word guide.
-- Packet lesson.md ends with a stray closing code fence after the "scene" figure (check it is only a packet artefact).
-- "scene" figure (stadium wave) sits after Tiivistelmä, apart from any paragraph it explains.
-- Ennuste 1 feedback refers to "kokeessa jousessa", wording works only after the experiment (box reopened later; acceptable).
+- Path: the hook, then the period/frequency retrieval (optional, correct and tied to the rope), then two predictions the experiments can refute (dxMax and the transverse/longitudinal contrast for P; fλ = v for a changed f). Each option has its own feedback that repairs the misconception. Nothing is revealed before the student commits.
+- Experiment 1 can refute prediction 1: the same point P is recorded in both wave types, with "travelled" beside the displacement. Experiment 2 locks the tension, so only f varies. Experiment 3 isolates the tension. All three have min 2.
+- Sim at 390 px: the picture, controls and key values show; howto, model and calc sit in closed boxes; the lead text is short; the controls are understandable.
+- Slot goals are covered (origin, propagation, transverse/longitudinal, v = fλ). Light is not treated. Reflection is only pointed to the later chapter, as the clarification says.
+- The worked example has seven single-step stages. The ideas are symbolic first, then numeric, ending with a reasonableness check. It differs from the experiments and checks (pulse speed, then λ at a new f).
+- The "Find the error" item (the period read as the wavelength) targets the snapshot/point-graph confusion, a real misconception. The transfer task has three progressive hints and mistake values that match real slips (25 and 9).
+- Checks: the concept check on the knot (frequency conserved), the snapshot reading (legible at 390 px, figure id used, distractors from real errors) and the sound check. The conclusion's criteria are observable and match its prompt. The exit ticket tests the core idea (energy not matter; f tripled gives λ a third).
+- Workload is about one lesson: three experiments are heavy but compact, and the retrieval and error items are optional.
+- English: terms match the glossary; model values are called model values.
+- Exercises not judged (separate set).
