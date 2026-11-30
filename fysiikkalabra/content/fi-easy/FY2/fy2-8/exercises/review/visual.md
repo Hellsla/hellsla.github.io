@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 82e4b6172221db81
+CONTENT-HASH: 33cd8c4bcb59ab68
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] fy2-8-L2-10 text — the rewrite drops the plain-language explanation of what an emission factor is that Selkeä suomi had here; the lesson explains it, but a short clause ("kertoo, kuinka monta grammaa päästöä syntyy yhtä kilowattituntia kohti") would help an S2 reader.
-- [Minor] fy2-8-L2-11 text — straight quotes in ”Tänään”-näkymän — use matching typographic quotes.
+- [Minor] 8-20 task text: the quoted view name still has straight quotes ("Tänään") — use typographic quotes.
 
 ## Checked
-- Delta: open-exercises-L2-1280-11 and -12 (L2-10 solution end and conclusion, L2-11 shortened text, table, open solution with fractions and units). Layout intact, nothing clipped. (No exercise-specific shots folder; used the lesson's current captures.)
+- Delta (8-20 solution, Conclusion c): fy2-8-open-exercises-L2-1280-11, -12 and -13 opened; the new sentence on life-cycle emission reads fluently, maths, units and answer blocks intact, nothing clipped); the exercise set has no shots folder of its own, so the lesson's current captures of the same page were used.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

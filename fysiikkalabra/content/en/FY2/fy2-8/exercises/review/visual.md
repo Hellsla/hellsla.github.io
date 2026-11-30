@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 08292acb35daf8f9
+CONTENT-HASH: f18ad31f04525905
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] fy2-8-L2-11 text — the quoted view name uses straight quotes ("Today") while L2-10 uses typographic ones — use matching quotes.
+- [Minor] 8-20 task text: the quoted view name still has straight quotes ("Today") — use typographic quotes.
 
 ## Checked
-- Delta: open-exercises-L2-1280-11 (L2-10 solution end and conclusion, new L2-11 task text with parts a–c). Maths, units, decimal point and layout intact, nothing clipped. (No exercise-specific shots folder; used the lesson's current captures of the same page.)
+- Delta (8-20 solution, Conclusion c): fy2-8-open-exercises-L2-1280-11, -12 and -13 opened; the new sentence on life-cycle emission reads fluently, maths, units and answer blocks intact, nothing clipped); the exercise set has no shots folder of its own, so the lesson's current captures of the same page were used.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
