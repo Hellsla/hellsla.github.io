@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 754185c37bb26139
+CONTENT-HASH: 8816662a5c358691
 
 ## Blocking
 
 ## Polish
-- [Minor] OLD: nothing in the new boxes; inline \\tfrac fractions in answers are small but legible.
+- [Minor] sim legend: the removed colour note leaves colour meaning to the labels (+Q, -Q, E, W), which suffice; no action.
 
 ## Checked
-batch delta review (round 2): the three "Stop and think" boxes (aside.stop-think) of fy6-13, rendered by me from a fresh build at 360 px with the answers opened (the lesson-folder captures predate the boxes): no clipping, no horizontal overflow (page width 360), no KaTeX error, decimal point and upright units correct, question and answer read clearly.
-Re-checked after the science-fix edit e3871adc04 (answer reworded, plain words and one inline formula, no new maths): same box structure, only about one line longer; no clipping risk.
+- Delta: sim.js legend line removed. Opened sim-390 and sim-1280: canvas, graph, controls and readout intact, no clipping or overflow, KaTeX labels and units correct, the lead text below still reads well.
+- Opened top-390, intro-1280, fig-1-390 (hero), fig-2-390 (capacitor structure), fig-3-390 (charging graphs): hero, capacitor and graph pictures render cleanly, readable, consistent palette (force/charge red, blue, field green).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
