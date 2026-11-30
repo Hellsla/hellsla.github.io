@@ -23,7 +23,7 @@
     },
     {
       "term": "energiaperiaate",
-      "explain": "Mekaanisen energian muutos on yhtä suuri kuin muiden voimien kuin painon tekemä työ, esimerkiksi kitkan."
+      "explain": "Mekaanisen energian muutos on yhtä suuri kuin muiden voimien tekemä työ. Painoa ei lasketa mukaan. Muu voima on esimerkiksi kitka."
     },
     {
       "term": "työ",

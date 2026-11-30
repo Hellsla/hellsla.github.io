@@ -33,7 +33,7 @@
         },
         {
           "text": "Liike-energia kaksinkertaistuu.",
-          "feedback": "Liike-energia ei ole suoraan verrannollinen nopeuteen eli ei kasva samassa suhteessa kuin nopeus, vaan nopeuden neliöön: $\\tfrac{1}{2} m (2v)^2 = 4 \\cdot \\tfrac{1}{2} mv^2$. Kaksinkertainen nopeus antaa nelinkertaisen liike-energian."
+          "feedback": "Liike-energia ei ole suoraan verrannollinen nopeuteen eli ei kasva samassa suhteessa kuin nopeus. Se kasvaa nopeuden neliön mukaan: $\\tfrac{1}{2} m (2v)^2 = 4 \\cdot \\tfrac{1}{2} mv^2$. Kaksinkertainen nopeus antaa nelinkertaisen liike-energian."
         },
         {
           "text": "Liike-energia ei muutu, koska vaunun massa pysyy samana.",
