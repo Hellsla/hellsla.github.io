@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7604414c42f94301
+CONTENT-HASH: be8fe05322095da7
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] block 3 — does not say the supports are on opposite sides of the centre of mass, which the answer assumes — add "on opposite sides of".
-- [Minor] block 3 — the figure beside it is schematic, not to scale (r1 > r2 although 0.40 m is the near support).
-
-## Vanhan sisällön löydökset
-- none
+- [Minor] fig 4 (hinge) — the label "hinge" touches the wall edge, so the "h" is partly cut — move the label right/below by a few px.
+- [Minor] fig 11 — the labels $h/2$ and $d/2$ are very small at 390 px — enlarge them a little.
+- [Minor] fig 5 — schematic (r1 > r2 although the lesson text may give other values) — say "not to scale" in the caption.
 
 ## Checked
-- Delta, scope: the three new pysahdy blocks only. Opened stage-selita-390-4 (en), block 3 closed; blocks 1 and 2 share the layout seen in fi. Opened answers not captured; check_layout 360 px green.
+- Delta: contact-1; sim-390 (the explanatory note under the canvas is gone, the layout holds, labels and readout are LaTeX); fig-2, 4, 5, 6, 7, 8, 11 at 390 px (teacher-approved figures: judged only for legibility, clipping and notation). Figures 1 and 3 and the top seen on the contact sheet only. Opened solutions not opened.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
