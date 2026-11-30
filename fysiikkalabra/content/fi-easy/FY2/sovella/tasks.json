@@ -60,7 +60,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\nE_1 &= 0{,}32 \\cdot 5{,}0\\,\\text{MW} \\cdot 8760\\,\\text{h} \\\\\n&\\approx 14{,}0\\,\\text{GWh}\n\\end{aligned}\n$$ ja $N \\approx 27{,}1$, joka pyöristetään ylöspäin $28$ voimalaan: $27$ voimalaa tuottaisi liian vähän."
+              "detail": "$$\n\\begin{aligned}\nE_1 &= 0{,}32 \\cdot 5{,}0\\,\\text{MW} \\\\\n&\\cdot 8760\\,\\text{h} \\\\\n&\\approx 14{,}0\\,\\text{GWh}\n\\end{aligned}\n$$ ja $N \\approx 27{,}1$, joka pyöristetään ylöspäin $28$ voimalaan: $27$ voimalaa tuottaisi liian vähän."
             },
             {
               "key": "units_precision",

@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3abf4d8724bef942
-SCOPE: delta md-paragraphs,numbers,typography from cef163f17e81a48e base 5b3ca4f
+CONTENT-HASH: 1ae08c26ebef27dc
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- exercises.json fy2-8-L2-10 d) and fy2-8-L2-11 c) — the one-sentence explanations are now easier than the level-2 neighbours; acceptable, but a later task could restore the data-reasoning (why the consumed and produced estimates differ) in an optional part.
+- solutions.md fy2-8-L2-11 c) — "mitä suurempi osa tuulta, sitä pienempi e" is hedged ("kolmesta hetkestä näkee yhteyden mutta ei kaikkia syitä"), good; keep that hedge if the answer is shortened.
 
 ## Checked
-- Delta: every Kaava line now starts from the basic relation (m = eE, E = Hm, E = Vh, E = qA) and combines symbolically; numbers and answers unchanged.
-- Emission-ratio and area-ratio tasks: the common factor E is shown cancelling (m2/m1 = e2/e1; A_b/A_a = q_a/q_b), which teaches why the comparison needs only the coefficients; the area ratio 0,50/0,010 = 50 matches the answer.
-- Emission-saving task: m1 - m2 = e1 E - e2 E = (e1 - e2) E, derived from m = eE.
-- Petrol-versus-electric task: equal-emission equation e E = e_b V h written first, then solved for e; units consistent with the substitution (736 g/kWh).
-- Bus-versus-car task: the ratio formula with N is correct and consistent with the substitution (4,14).
-- Unit-conversion task (g/MJ to g/kWh): derived from m = e_MJ E_MJ and E_MJ = 3,6 E_kWh; clear.
-- Long Johtopäätös, Vastaus and Sijoitus blocks (CO2 trend, Fingrid data task, Fingrid-OWID comparison) split into short paragraphs; content identical, easier on a phone.
-- Finnish of the changed lines correct; glossary terms intact.
+- Delta only: Fingrid rows and sub-questions removed from L2-10 and L2-11; task texts, data tables, Kysytty lines and solutions are consistent (a-d / a-c), the answer field (Poland 2,9 kg; 10:00 150 g) unchanged.
+- L2-10 still has a data table, a ratio (16,7), a per-country calculation and a justified claim (d): meaningful level-2 data task.
+- L2-11 still computes shares, emission per 10 kWh and links them; the solution states that three moments show a link, not a cause.
+- Removed text no longer refers to Fingrid values the table lacks; no orphaned references to removed rows in solutions.
+- Solutions keep the 7-step structure (given, asked, principle, formula, conversions, substitution, answer, reasonableness).
+- Finnish of the changed lines correct.

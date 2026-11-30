@@ -375,7 +375,7 @@ b) At 10:00: $m = 15.0\,\text{g/kWh} \cdot 10\,\text{kWh} = 150\,\text{g}$
 **Reasonableness:** With round numbers $15 \cdot 10 = 150\,\text{g}$. For comparison, coal electricity ($820\,\text{g/kWh}$, the lesson's table) would give $8200\,\text{g}$, about $55$ times more, so Finnish electricity is very low in emissions at these moments. The direction is right: when the share of wind power decreases, $e$ grows.
 **Conclusion:** a) When the share of wind power is largest ($59.7\,\%$), the emission estimate of consumed electricity is smallest ($9.8\,\text{g/kWh}$), and when the share is smallest ($50.7\,\%$), the estimate is largest ($15.0\,\text{g/kWh}$).
 
-c) The emission factor of wind power is small ($11\text{–}12\,\text{g/kWh}$ in the lesson's table), so the larger the part of the electricity that is wind, the smaller the average emission estimate $e$. From three moments we see a connection but not all the causes, because the estimate is an average of the whole production and import.
+c) A wind turbine burns no fuel, so its emission during operation is practically zero (even its life-cycle factor is only $11\text{–}12\,\text{g/kWh}$). Fingrid's estimate is not a life-cycle estimate, so the larger the part of the electricity that is wind, the smaller the average emission estimate $e$. From three moments we see a connection but not all the causes, because the estimate is an average of the whole production and import.
 
 ## fy2-8-L3-06
 **Given:** emission factors $e$ in $2000$ and $2025$: Finland $246.82$ and $57.47\,\text{g/kWh}$, Poland $954.6$ and $588.6\,\text{g/kWh}$, Denmark $627.89$ and $114.41\,\text{g/kWh}$, and the shares of coal, nuclear and wind (from the table, Our World in Data / Ember, read 16 November 2026)

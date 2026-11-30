@@ -1,22 +1,26 @@
-VERDICT: PASS
-CONTENT-HASH: 9c09b92bedc2b843
-SCOPE: delta md-paragraphs,numbers,typography from 08eba19797a49a39 base 5b3ca4f
+VERDICT: FAIL
+CONTENT-HASH: 82e4b6172221db81
 
 ## Blocking
+- solutions.md:334 (fy2-8-L2-11 c) — A: the new model answer explains Fingrid's estimate with wind power's *life-cycle* factor of 11–12 g/kWh. That factor cannot produce the data:
+  - the estimate at 01:00 is 9,8 g/kWh, which is below 11–12;
+  - every other low-carbon source in the lesson's table is higher still (nuclear 12, hydro 24).
+
+  Fingrid's estimate uses per-source factors for operation, not life-cycle values; the removed L2-10 d text said so. Wind burns no fuel, so its operating emissions are practically zero. A student who compares 9,8 with 11–12 is left with a contradiction. — Fix: "Tuulivoimala ei polta polttoainetta. Siksi sen päästö sähköä tuotettaessa on lähes nolla (elinkaaren päästökin on vain $11\text{–}12\,\text{g/kWh}$). Mitä suurempi osa sähköstä on tuulta, sitä pienempi on keskimääräinen päästöarvio $e$. Fingridin arvio ei ole elinkaariarvio." Keep the closing sentence on connection vs causes.
 
 ## Polish
-- solutions.md:248 (fy2-8-L1-09): the result $m_\text{CO2} = e \cdot H \cdot m$ uses $m$ both for the fuel mass and, with a subscript, for the emission. The algebra is correct. Writing "$m_\text{CO2} = e\,H\,m_\text{kaasu}$" would avoid the clash.
+- exercises.json fy2-8-L2-10 a) asks "Mitkä kaksi tuotantomuotoa tuottavat … eniten". In Poland gas (14,3 %) and wind (14,2 %) are nearly tied for second place. The solution handles the tie. Adding "tai lähes yhtä paljon" to the task would match it.
+- solutions.md fy2-8-L2-10 d) says "ydinvoiman päästöt ovat pienet". Writing "kasvihuonekaasupäästöt" keeps it from reading as "all emissions".
 
 ## Checked
-- Every rewritten Kaava line starts from $m = eE$, the lesson's emission law, or from $E = Hm$, $E = Vh$ and $E = qA$. It combines them symbolically and cancels the common $E$ before any number:
-  - solar/gas ratio: $e_2/e_1$
-  - switching production methods: $(e_1 - e_2)E$
-  - coal and gas from the figure: $(e_\text{kivihiili} - e_\text{kaasu})E$
-  - area ratio: $q_\text{a}/q_\text{b}$
-- g/MJ to g/kWh: the derivation $m = e_\text{MJ} E_\text{MJ}$ with $E_\text{MJ} = 3{,}6\,\text{MJ/kWh} \cdot E_\text{kWh}$ gives $e_\text{kWh} = 3{,}6\,e_\text{MJ}$. It is correct, and the units work out ($\text{g/MJ} \cdot \text{MJ/kWh}$). $69 \cdot 3{,}6 = 248{,}4\,\text{g/kWh}$.
-- Petrol car against electric car: equal emissions give $e = e_\text{b} V h/E = 69 \cdot 6{,}0 \cdot 32/18 = 736\,\text{g/kWh}$, which is correct.
-- Car against bus: the ratio per passenger is $e_\text{a}V_\text{a}h_\text{a}N/(e_\text{b}V_\text{b}h_\text{b}) = 4{,}14$, which is correct.
-- Also recomputed: $490/41 = 11{,}95$; $q_\text{a}/q_\text{b} = 0{,}50/0{,}010 = 50$; $55 \cdot 47 \cdot 2{,}0 = 5170\,\text{g}$; $(820 - 490) \cdot 20\,000\,\text{kWh} = 6{,}6\,\text{t}$.
-- The paragraph splits (L2-08, L2-10, L2-11, L3-04, L3-05, L3-06) change no claim, number, sign or unit. The L2-11 lists for a) to d), with $59{,}7/53{,}4/50{,}7\,\%$, 98, 137 and 150 g, 4,2 and $1{,}6\,\text{g/kWh}$, and 52 g or 35 %, match round 1.
-- answers.py matches every numeric answer in exercises.json within its tolerance. No answer changed.
-- Hash 9c09b92bedc2b843 at the start and at the end.
+- Hash: 82e4b6172221db81 at the start and at the end.
+- Diff, L2-10: the Fingrid rows are removed, and parts d) and e) are merged into a one-sentence d).
+- Diff, L2-11: the hydro, nuclear, consumption and export rows are removed, together with the old c) and d).
+- No remaining part asks for a removed datum. The task, the caption, Annettu and Kysytty agree part by part. The data rows are identical to fi and en.
+- Recomputed with my own formulas, in one script:
+  - L2-10: 588,6 · 5,0 = 2943 g → 2,9 kg (answer 2.9 kg, ±2 %); Finland 0,287 kg; Sweden 0,176 kg; ratio 16,7.
+  - L2-11: wind shares 59,7, 53,4 and 50,7 %; emissions 98, 137 and 150 g (answer 150 g); coal comparison ≈ 55×.
+
+  All agree with answers.py.
+- L2-10 d) model answer: the factor covers only greenhouse gases and is a yearly mean; land use, nature, waste and safety come on top. This agrees with the lesson.
+- L2-11 b): three significant figures from 15,0 g/kWh, with 10 kWh exact. This is right.

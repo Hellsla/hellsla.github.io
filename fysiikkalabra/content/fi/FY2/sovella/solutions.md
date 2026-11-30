@@ -96,7 +96,8 @@ $$ tuottaa biomassavoimala, jonka käyttöaste on silloin vain noin $\dfrac{40\,
 m &= 11\,\text{g/kWh} \cdot 252 \cdot 10^{6}\,\text{kWh} \\
 &+ 24\,\text{g/kWh} \cdot 88 \cdot 10^{6}\,\text{kWh} \\
 &+ 230\,\text{g/kWh} \cdot 40 \cdot 10^{6}\,\text{kWh} \\
-&\approx 2{,}8 \cdot 10^{3}\,\text{t} + 2{,}1 \cdot 10^{3}\,\text{t} \\
+&\approx 2{,}8 \cdot 10^{3}\,\text{t} \\
+&+ 2{,}1 \cdot 10^{3}\,\text{t} \\
 &+ 9{,}2 \cdot 10^{3}\,\text{t} \\
 &\approx 1{,}4 \cdot 10^{4}\,\text{t}
 \end{aligned}
@@ -119,16 +120,16 @@ Biomassan osuus energiasta on vain noin $11\,\%$.
 ### Hyväksytään myös
 Mikä tahansa tuotantotapa tai yhdistelmä saa täydet pisteet, kun suositus kattaa vuoden energian ja kattaa talven huipun tai arvioi puuttuvan tehon ja sen hoitamisen, päästö on laskettu oikein, rajoitukset on käsitelty ja vastaperuste ja oletukset on esitetty. Esimerkiksi:
 
-- *Pieni ydinvoimala.* Se tuottaa $$ \begin{aligned} &0{,}90 \cdot 60\,\text{MW} \cdot 8760\,\text{h} \\ &\approx 473\,\text{GWh} \end{aligned} $$ vuodessa eli enemmän kuin kaupunki tarvitsee, ja koko kulutuksen päästö olisi vain $$ \begin{aligned} &12\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 4{,}6 \cdot 10^{3}\,\text{t} \end{aligned} $$. Perustelussa on käsiteltävä, että voimalaa ei vielä ole saatavilla ja rakentaminen kestää yli kymmenen vuotta (mitä kaupunki tekee sillä välin), että huipusta puuttuu $20\,\text{MW}$ ja että käytetty polttoaine on loppusijoitettava.
+- *Pieni ydinvoimala.* Se tuottaa $$ \begin{aligned} &0{,}90 \cdot 60\,\text{MW} \\ &\cdot 8760\,\text{h} \\ &\approx 473\,\text{GWh} \end{aligned} $$ vuodessa eli enemmän kuin kaupunki tarvitsee, ja koko kulutuksen päästö olisi vain $$ \begin{aligned} &12\,\text{g/kWh} \\ &\cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 4{,}6 \cdot 10^{3}\,\text{t} \end{aligned} $$. Perustelussa on käsiteltävä, että voimalaa ei vielä ole saatavilla ja rakentaminen kestää yli kymmenen vuotta (mitä kaupunki tekee sillä välin), että huipusta puuttuu $20\,\text{MW}$ ja että käytetty polttoaine on loppusijoitettava.
 - *Tuulivoima ja maakaasuvoimala varavoimana.* Kun kaasuvoimala käy vain tyynillä jaksoilla, päästö jää pieneksi. Perustelussa arvioidaan, kuinka suuri osa energiasta tuotetaan kaasulla, ja lasketaan sen päästö.
-- *Kaksi biomassavoimalaa.* Ne kattavat huipun $80\,\text{MW}$ ja vuoden energian käyttöasteella $\dfrac{380\,000\,\text{MWh}}{80\,\text{MW} \cdot 8760\,\text{h}} \approx 0{,}54$. Päästö $$ \begin{aligned} &230\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 8{,}7 \cdot 10^{4}\,\text{t} \end{aligned} $$ on noin $72\,\%$ pienempi kuin kivihiilellä. Perustelussa käsitellään hakkeen saatavuus, kuljetukset ja hiilen hidas sitoutuminen sekä se, että kerroin $230\,\text{g/kWh}$ on laskentaoletus, josta metsähakkeen todellinen päästökerroin voi poiketa.
+- *Kaksi biomassavoimalaa.* Ne kattavat huipun $80\,\text{MW}$ ja vuoden energian käyttöasteella $\dfrac{380\,000\,\text{MWh}}{80\,\text{MW} \cdot 8760\,\text{h}} \approx 0{,}54$. Päästö $$ \begin{aligned} &230\,\text{g/kWh} \\ &\cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 8{,}7 \cdot 10^{4}\,\text{t} \end{aligned} $$ on noin $72\,\%$ pienempi kuin kivihiilellä. Perustelussa käsitellään hakkeen saatavuus, kuljetukset ja hiilen hidas sitoutuminen sekä se, että kerroin $230\,\text{g/kWh}$ on laskentaoletus, josta metsähakkeen todellinen päästökerroin voi poiketa.
 - *Tuulivoima ja sähkön osto verkosta huippujen aikana*, kun riippuvuus verkosta kylmimpinä päivinä todetaan ja sitä arvioidaan.
 
 Pisteitä ei anneta valitusta tuotantotavasta vaan siitä, miten valinta on perusteltu.
 
 ### Yleisiä virheitä
 
-- a-kohdassa energia lasketaan nimellisteholla ilman käyttöastetta: $$ 5{,}0\,\text{MW} \cdot 8760\,\text{h} = 43{,}8\,\text{GWh} $$, jolloin voimaloita näyttää tarvittavan vain $9$.
+- a-kohdassa energia lasketaan nimellisteholla ilman käyttöastetta: $$ \begin{aligned} &5{,}0\,\text{MW} \\ &\cdot 8760\,\text{h} \\ &= 43{,}8\,\text{GWh} \end{aligned} $$, jolloin voimaloita näyttää tarvittavan vain $9$.
 - a-kohdassa $27{,}1$ pyöristetään alaspäin $27$:ään, jolloin sähköä jää puuttumaan.
 - a-kohdassa gigawattitunteja ei muunneta kilowattitunneiksi, tai grammat jäävät muuntamatta tonneiksi.
 - b-kohdassa päätellään keskitehosta, että tuulivoima riittää talvella aina, vaikka huipputeho ja tyynet jaksot ratkaisevat. Energia ja teho sekoitetaan.
@@ -149,7 +150,7 @@ Lähteet ja kysymys ovat opiskelijan omia, joten vastaukset ovat erilaisia. Alla
 
 Lähdemerkinnät:
 
-- Lähde 1: Schlömer, S. ym. (2014). Annex III: Technology-specific cost and performance parameters. Teoksessa *Climate Change 2014: Mitigation of Climate Change. Contribution of Working Group III to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change*. Cambridge University Press. https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf. Luettu (lukupäivä).
+- Lähde 1: Schlömer, S. ym. (2014). Annex III: Technology-specific cost and performance parameters. Teoksessa *Climate Change 2014: Mitigation of Climate Change. Contribution of Working Group III to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change*. Cambridge University Press. [ipcc.ch (pdf)](https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf). Luettu (lukupäivä).
 - Lähde 2 (keksitty esimerkki): Esimerkkienergia Oy. Tuulivoima – puhdasta sähköä. Verkkosivu, päivitetty (vuosi). (verkko-osoite). Luettu (lukupäivä).
 
 Lähde 1 on hallitustenvälisen ilmastopaneelin IPCC:n arviointiraportin liite, jossa on koottu tuotantotapojen päästöjä monista tutkimuksista. Sen tekijät ovat tutkijoita, ja sen tarkoitus on koota tutkimustieto päätöksenteon pohjaksi. Raportti esittää vaihteluvälin ja mediaanin eikä suosittele mitään tuotantotapaa.

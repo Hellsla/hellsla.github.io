@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9c09b92bedc2b843
-SCOPE: delta md-paragraphs,numbers,typography from 08eba19797a49a39 base 5b3ca4f
+CONTENT-HASH: 82e4b6172221db81
 
 ## Blocking
-- none
 
 ## Polish
-- solutions.md fy2-8-L2 (bensiini/sähköauto): the Sijoitus still computes m_bensa first and then e = m_bensa : E, while the new Kaava gives e = e_b V h / E in one step; either is fine, but the house rule "substitute into the last symbolic form" would put e = (69 g/MJ · 6,0 l · 32 MJ/l) : 18 kWh on one row.
-- solutions.md fy2-8-L1-09 etc.: no change needed; the short Kaava additions (m_CO2 = e·H·m) are clear.
+- exercises.json fy2-8-L2-10 text — the rewrite dropped the plain-language gloss the earlier S2 version had ("Päästökerroin e kertoo, kuinka monta grammaa ... yhtä kilowattituntia kohti"; "elinkaaren päästökerroin laskee mukaan kaikki päästöt") and now uses the standard-Finnish wording ("sähköntuotannon elinkaaren aikaisen päästökertoimen"). Restore one short gloss sentence, e.g. "Päästökerroin $e$ kertoo, kuinka monta grammaa kasvihuonekaasuja syntyy yhtä kilowattituntia kohti."
+- exercises.json fy2-8-L2-11 text — "tuotantomuotokohtaisiin päästökertoimiin" is a long compound for S2 readers; "jokaisen tuotantotavan päästökertoimiin" is easier.
+- L2-10 and L2-11 level-2 demand is now lighter (one-sentence explanations); acceptable.
 
 ## Checked
-- Rewritten Kaava lines now start from m = e·E (and E = Hm, E = V·h, E = q·A) and derive the asked form: ratio m₂/m₁ = e₂/e₁ with E cancelling, Δm = (e₁ − e₂)E, A_b/A_a = q_a/q_b, car-to-bus ratio with N; each is algebraically correct.
-- Unit-conversion task: e_kWh = e_MJ · 3,6 MJ/kWh is derived from m = e_MJ E_MJ and E_MJ = 3,6 E_kWh, so the student sees why g/MJ becomes g/kWh; answer 248 g/kWh unchanged.
-- Bus and car per passenger: the full ratio formula includes N in the numerator, correct, and the symbols are all named.
-- Long Johtopäätös, Mallivastaus and Sijoitus blocks split into short paragraphs or one row per line (L2-08, L3-02, L3-03, L3-05 data task, L3-06); content and order unchanged; the one-row-per-line a)–d) Sijoitus is easier to follow on a phone.
-- No numbers, units or answers changed; task texts untouched.
+- Delta only: Fingrid rows and sub-questions removed from L2-10 and L2-11; Annettu, Kysytty, Sijoitus and Johtopäätös of the solutions match the shortened tasks (a-d / a-c); no orphaned references.
+- Answers unchanged (Poland 2,9 kg; 10:00 150 g); L2-10 keeps a data table, ratio 16,7, per-country calculation and a justified claim.
+- L2-11 solution states that three moments show a link, not a cause, and gives the physical reason (wind has a small emission factor).
+- Solutions keep the seven-step structure with short sentences.
+- Finnish of the changed lines correct.

@@ -96,7 +96,8 @@ $$ is produced by the biomass plant, whose capacity factor is then only about $\
 m &= 11\,\text{g/kWh} \cdot 252 \cdot 10^{6}\,\text{kWh} \\
 &+ 24\,\text{g/kWh} \cdot 88 \cdot 10^{6}\,\text{kWh} \\
 &+ 230\,\text{g/kWh} \cdot 40 \cdot 10^{6}\,\text{kWh} \\
-&\approx 2.8 \cdot 10^{3}\,\text{t} + 2.1 \cdot 10^{3}\,\text{t} \\
+&\approx 2.8 \cdot 10^{3}\,\text{t} \\
+&+ 2.1 \cdot 10^{3}\,\text{t} \\
 &+ 9.2 \cdot 10^{3}\,\text{t} \\
 &\approx 1.4 \cdot 10^{4}\,\text{t}
 \end{aligned}
@@ -119,16 +120,16 @@ The share of biomass in the energy is only about $11\,\%$.
 ### Hyväksytään myös
 Any production method or combination receives full points when the recommendation covers the annual energy and either covers the winter peak or estimates the missing power and how it is handled, the emission has been calculated correctly, the limitations have been discussed, and a counterargument and assumptions have been presented. For example:
 
-- *A small nuclear plant.* It produces $$ \begin{aligned} &0.90 \cdot 60\,\text{MW} \cdot 8760\,\text{h} \\ &\approx 473\,\text{GWh} \end{aligned} $$ per year, which is more than the city needs, and the emission for the whole consumption would be only $$ \begin{aligned} &12\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 4.6 \cdot 10^{3}\,\text{t} \end{aligned} $$. The reasoning must discuss that the plant is not yet available and that construction takes more than ten years (what the city does in the meantime), that $20\,\text{MW}$ is missing from the peak, and that spent fuel must be disposed of permanently.
+- *A small nuclear plant.* It produces $$ \begin{aligned} &0.90 \cdot 60\,\text{MW} \\ &\cdot 8760\,\text{h} \\ &\approx 473\,\text{GWh} \end{aligned} $$ per year, which is more than the city needs, and the emission for the whole consumption would be only $$ \begin{aligned} &12\,\text{g/kWh} \\ &\cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 4.6 \cdot 10^{3}\,\text{t} \end{aligned} $$. The reasoning must discuss that the plant is not yet available and that construction takes more than ten years (what the city does in the meantime), that $20\,\text{MW}$ is missing from the peak, and that spent fuel must be disposed of permanently.
 - *Wind power with a natural gas plant as reserve power.* When the gas plant runs only during calm spells, the emission stays small. The reasoning estimates what share of the energy is produced with gas and calculates its emission.
-- *Two biomass plants.* They cover the peak of $80\,\text{MW}$ and the annual energy at a capacity factor of $\dfrac{380\,000\,\text{MWh}}{80\,\text{MW} \cdot 8760\,\text{h}} \approx 0.54$. The emission $$ \begin{aligned} &230\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 8.7 \cdot 10^{4}\,\text{t} \end{aligned} $$ is about $72\,\%$ lower than with coal. The reasoning discusses the availability of wood chips, transport and the slow binding of carbon, and that the factor $230\,\text{g/kWh}$ is an accounting assumption from which the real factor of forest wood chips can differ.
+- *Two biomass plants.* They cover the peak of $80\,\text{MW}$ and the annual energy at a capacity factor of $\dfrac{380\,000\,\text{MWh}}{80\,\text{MW} \cdot 8760\,\text{h}} \approx 0.54$. The emission $$ \begin{aligned} &230\,\text{g/kWh} \\ &\cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 8.7 \cdot 10^{4}\,\text{t} \end{aligned} $$ is about $72\,\%$ lower than with coal. The reasoning discusses the availability of wood chips, transport and the slow binding of carbon, and that the factor $230\,\text{g/kWh}$ is an accounting assumption from which the real factor of forest wood chips can differ.
 - *Wind power and buying electricity from the grid during peaks*, when the dependence on the grid on the coldest days is noted and assessed.
 
 Points are given not for the production method chosen but for how the choice is justified.
 
 ### Yleisiä virheitä
 
-- In part a the energy is calculated with the rated power without the capacity factor: $$ 5.0\,\text{MW} \cdot 8760\,\text{h} = 43.8\,\text{GWh} $$, so it seems that only $9$ turbines are needed.
+- In part a the energy is calculated with the rated power without the capacity factor: $$ \begin{aligned} &5.0\,\text{MW} \\ &\cdot 8760\,\text{h} \\ &= 43.8\,\text{GWh} \end{aligned} $$, so it seems that only $9$ turbines are needed.
 - In part a $27.1$ is rounded down to $27$, so some electricity is left missing.
 - In part a gigawatt-hours are not converted to kilowatt-hours, or grams are not converted to tonnes.
 - In part b it is concluded from the average power that wind power is always enough in winter, even though the peak power and calm spells are decisive. Energy and power are confused.
@@ -149,7 +150,7 @@ The sources and the question are the student's own, so the answers differ. Below
 
 References:
 
-- Source 1: Schlömer, S. et al. (2014). Annex III: Technology-specific cost and performance parameters. In *Climate Change 2014: Mitigation of Climate Change. Contribution of Working Group III to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change*. Cambridge University Press. https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf. Accessed (date of reading).
+- Source 1: Schlömer, S. et al. (2014). Annex III: Technology-specific cost and performance parameters. In *Climate Change 2014: Mitigation of Climate Change. Contribution of Working Group III to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change*. Cambridge University Press. [ipcc.ch (pdf)](https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf). Accessed (date of reading).
 - Source 2 (invented example): Esimerkkienergia Oy. Tuulivoima – puhdasta sähköä [Wind power – clean electricity]. Web page, updated (year). (web address). Accessed (date of reading).
 
 Source 1 is an annex of an assessment report of the Intergovernmental Panel on Climate Change, the IPCC, which collects the emissions of production methods from many studies. Its authors are researchers, and its purpose is to collect research findings as a basis for decision-making. The report gives a range and a median and does not recommend any production method.

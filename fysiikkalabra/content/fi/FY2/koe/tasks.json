@@ -644,7 +644,7 @@
      "answer": {
       "value": 175.2,
       "unit": "GWh",
-      "tolerance": 0.02
+      "tolerance": 0.03
      },
      "criteria": [
       {
@@ -655,7 +655,7 @@
       {
        "key": "units_precision",
        "points": 2,
-       "detail": "$t = 8760\\,\\text{h}$; $\\text{MWh} \\to \\text{GWh}$; noin $175\\,\\text{GWh} = 1{,}75 \\cdot 10^{2}\\,\\text{GWh}$."
+       "detail": "$t = 8760\\,\\text{h}$; $\\text{MWh} \\to \\text{GWh}$; noin $180\\,\\text{GWh} = 1{,}8 \\cdot 10^{2}\\,\\text{GWh}$, kaksi merkitsevää numeroa, koska teho $20\\,\\text{MW}$ on annettu kahdella; myös laskettu $175{,}2\\,\\text{GWh}$ hyväksytään."
       },
       {
        "key": "calculation",
@@ -694,11 +694,11 @@
      "answer": {
       "value": 8200,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.03
      },
      "criteria": [
       {
-       "text": "Talteen saatu lämpö on $0{,}70 \\cdot 175\\,\\text{GWh} \\approx 123\\,\\text{GWh}$.",
+       "text": "Talteen saatu lämpö on $0{,}70 \\cdot 175{,}2\\,\\text{GWh} \\approx 123\\,\\text{GWh}$ (tai pyöristetystä $180\\,\\text{GWh}$ saadaan $126\\,\\text{GWh}$).",
        "tag": "math",
        "points": 1
       },
@@ -714,7 +714,7 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Noin $8000$ taloa, pienen kaupungin verran."
+       "detail": "Noin $8200$ taloa (kaksi merkitsevää numeroa), pienen kaupungin verran."
       }
      ]
     },

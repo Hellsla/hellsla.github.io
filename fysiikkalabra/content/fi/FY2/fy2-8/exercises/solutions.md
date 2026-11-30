@@ -331,7 +331,7 @@ b) Klo 10:00: $m = 15{,}0\,\text{g/kWh} \cdot 10\,\text{kWh} = 150\,\text{g}$
 **Järkevyys:** Pyöreillä luvuilla $15 \cdot 10 = 150\,\text{g}$. Vertailun vuoksi kivihiilisähkö ($820\,\text{g/kWh}$, oppitunnin taulukko) antaisi $8200\,\text{g}$, noin $55$ kertaa enemmän, joten suomalainen sähkö on näinä hetkinä hyvin vähäpäästöistä. Suunta on oikea: kun tuulivoiman osuus pienenee, $e$ kasvaa.
 **Johtopäätös:** a) Kun tuulivoiman osuus on suurin ($59{,}7\,\%$), kulutetun sähkön päästöarvio on pienin ($9{,}8\,\text{g/kWh}$), ja kun osuus on pienin ($50{,}7\,\%$), arvio on suurin ($15{,}0\,\text{g/kWh}$).
 
-c) Tuulivoiman päästökerroin on pieni ($11\text{–}12\,\text{g/kWh}$ oppitunnin taulukossa), joten mitä suurempi osa sähköstä on tuulta, sitä pienempi on keskimääräinen päästöarvio $e$. Kolmesta hetkestä näkee yhteyden mutta ei kaikkia syitä, koska arvio on koko tuotannon ja tuonnin keskiarvo.
+c) Tuulivoimalassa ei polteta polttoainetta, joten sen käytönaikainen päästö on käytännössä nolla (jopa elinkaaren päästökerroin on vain $11\text{–}12\,\text{g/kWh}$). Fingridin arvio ei ole elinkaariarvio, ja siksi mitä suurempi osa sähköstä on tuulta, sitä pienempi on keskimääräinen päästöarvio $e$. Kolmesta hetkestä näkee yhteyden mutta ei kaikkia syitä, koska arvio on koko tuotannon ja tuonnin keskiarvo.
 
 ## fy2-8-L3-06
 **Annettu:** päästökertoimet $e$ vuosina $2000$ ja $2025$: Suomi $246{,}82$ ja $57{,}47\,\text{g/kWh}$, Puola $954{,}6$ ja $588{,}6\,\text{g/kWh}$, Tanska $627{,}89$ ja $114{,}41\,\text{g/kWh}$, sekä hiilen, ydinvoiman ja tuulivoiman osuudet (taulukosta, Our World in Data / Ember, luettu 16. marraskuuta 2026)

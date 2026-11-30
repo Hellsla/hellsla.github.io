@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: da86523c46c3ef3e
-SCOPE: delta numbers,reflow,wording from 2192d48e7a0796ff base 63ede90
+CONTENT-HASH: 413d34fdba6f38e6
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+1. exercises/solutions.md L3-04 d) — the line says m_p' = 4024 kg and then subtracts 4023,5 kg - 3313,1 kg: a student who subtracts 4024 - 3313 gets 711 and may think the book is wrong. Fix: write the unrounded values in the m_p' and m_p results too (… = 4023,5 kg; pellets 3313,1 kg), or add "(erotus lasketaan pyöristämättömistä arvoista)".
 
 ## Checked
-- Round 2: L2-05 and L3-01 Sijoitus are now aligned rows starting with m_puu/m_40, then Delta m, so each row says what it computes; the earlier jump to 8,0 kg - 2,96 kg is gone (earlier Polish resolved).
-- L2-09: Kaava now says the energies must be equal, E_p = E_b, then H_p m_p = H_b m_b; reads as a derivation; answer 34 kg unchanged.
-- Figure lampoarvot gives both heating values in the bar ends; description matches and does not give the answer.
+- Diff is one solution line and a comment: the answer 710 kg is unchanged and correct (4023,5 - 3313,1 = 710,4).
+- Showing the unrounded values explains the rounding of the difference to two significant figures, matching the data (0,70, 17 MJ/kg).
+- The step is still symbolic first (m = E_hyöty / (eta H)), then substituted with units.
+- Rest of the set as I passed it earlier; nothing else touched.

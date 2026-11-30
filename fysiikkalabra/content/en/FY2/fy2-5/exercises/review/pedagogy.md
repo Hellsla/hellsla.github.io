@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 47ef9f21a9aab27e
-Mode: delta
+CONTENT-HASH: 1515d4c8a0e39230
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+1. exercises/solutions.md L3-04 d) — the line says m_p' = 4024 kg but subtracts 4023,5 and 3313,1; a student subtracting 4024 - 3313 gets 711. Fix: show the unrounded values in the m_p' and m_p results too.
 
 ## Checked
-- Formula lines start from e = E/m, eta, E = Hm, P = E/t or equal energy and combine into one correct expression.
-- Substitution rows (wood/oil, 40 %/20 % moisture) are now aligned lines: m_wood, m_oil, then the difference; values 8.0, 2.96, 5.04, 19.23, 13.61, 5.62 kg agree with the earlier ones.
-- L2-09 wording: "the condition that both fuels release the same energy" replaces the loose conservation-of-energy phrase; clearer, answer 34.4 kg unchanged.
-- The heating-table solution shows the three fuel calculations on separate lines.
-- No Finnish words remain except the name of the MAFY source table.
+- Diff is one solution line and a comment; answer 710 kg unchanged and correct (4023,5 - 3313,1 = 710,4).
+- The unrounded values explain the rounding to two significant figures, matching the data.
+- The step stays symbolic first, then substituted with units.
+- Rest of the set as passed earlier.

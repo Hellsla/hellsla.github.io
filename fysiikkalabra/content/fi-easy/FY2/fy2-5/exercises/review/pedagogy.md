@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b1a4001c20ea8979
-SCOPE: delta numbers,reflow,wording from 514101bffd1fe463 base 63ede90
+CONTENT-HASH: 0e6a79457510b5c8
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none new.
+1. exercises/solutions.md L3-04 d) — the line says m_p' = 4024 kg but subtracts 4023,5 and 3313,1; a student subtracting 4024 - 3313 gets 711. Fix: show the unrounded values in the m_p' and m_p results too.
 
 ## Checked
-- L2-05 and L3-01 Sijoitus are now aligned rows (m_puu, m_öljy, then Δm) with each chain starting from its quantity and substituting into the last symbolic form; numbers unchanged (8,0; 2,96; 5,04 kg and 19,23; 13,61; 5,62 kg).
-- L2-09 wording: "energioiden on oltava yhtä suuret, E_p = E_b" states the basis of the balance more plainly; the formula chain is unchanged and answer 34 kg stands.
-- The packet's flat diff shows the rows without line breaks; the source has them as an aligned block, so no run-on chain.
+- Diff is one solution line and a comment; answer 710 kg unchanged and correct (4023,5 - 3313,1 = 710,4).
+- The unrounded values explain the rounding to two significant figures, matching the data.
+- The step stays symbolic first, then substituted with units.
+- Rest of the set as passed earlier.

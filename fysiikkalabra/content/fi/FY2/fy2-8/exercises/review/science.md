@@ -1,18 +1,17 @@
-VERDICT: PASS
-CONTENT-HASH: 3abf4d8724bef942
-SCOPE: delta md-paragraphs,numbers,typography from cef163f17e81a48e base 5b3ca4f
+VERDICT: FAIL
+CONTENT-HASH: 1ae08c26ebef27dc
 
 ## Blocking
+- solutions.md:334 (fy2-8-L2-11 c) — A: the new model answer explains Fingrid's estimate with wind's *lifecycle* factor 11–12 g/kWh. That cannot produce the data: the estimate at 01:00 is 9,8 g/kWh, below 11–12, and every other low-carbon source in the lesson's table (nuclear 12, hydro 24) is also above it. Fingrid's estimate uses per-source factors for operation, not lifecycle values (the removed L2-10 d text said so), and wind burns no fuel, so its operating emissions are practically zero. A student who compares 9,8 with 11–12 is left with a contradiction. — Fix: "Tuulivoimala ei polta polttoainetta, joten sen tuotannon aikainen päästö on käytännössä nolla (elinkaaren päästökin vain $11\text{–}12\,\text{g/kWh}$). Mitä suurempi osa sähköstä on tuulta, sitä pienempi on keskimääräinen päästöarvio $e$; Fingridin arvio ei ole elinkaariarvio." Keep the closing sentence on correlation vs causes.
 
 ## Polish
-- solutions.md L1-09, L3-01 Sijoitus — the Kaava now ends in one combined form ($m_\text{CO2} = e H m$; $e = e_\text{b} V h / E$), but the Sijoitus still goes through the intermediate $E$ and $m_\text{bensa}$ first; substituting into the combined form would follow the "substitute into the last symbolic form" rule (C, numbers right).
-- solutions.md L1-09 — the fuel mass $m$ and the emission $m_\text{CO2}$ share the letter $m$; the subscript keeps them apart, but $m_\text{kaasu}$ for the fuel would be clearer (C).
-- Still open from before: L3-06 d) "12 g/kWh" vs the table's 11–12; L2-10 a) "kaksi tuotantomuotoa" for Poland; L1-09 CH₄ check; L2-09 significant-figure reason.
+- exercises.json fy2-8-L2-10 a) — "Mitkä kaksi tuotantomuotoa": in Poland the second place is gas 14,3 % vs wind 14,2 %. The solution handles the near-tie, so a word in the task ("tai lähes yhtä suuret") would suffice (still open from before).
+- solutions.md fy2-8-L2-10 d) — "ydinvoiman päästöt ovat pienet": "kasvihuonekaasupäästöt" (as before the change) keeps it from reading as "all emissions".
+- Still open from before: L3-06 d) "12 g/kWh" vs the table's 11–12; L1-09 CH₄ check; L2-09 significant-figure reason.
 
 ## Checked
-- Hash 3abf4d8724bef942 at the start and the end; only solutions.md changed since base 5b3ca4f (exercises.json and answers.py untouched).
-- Every rewritten Kaava starts from $m = e\,E$ (and $E = V h$, $E = Hm$, $E = qA$, $1\,\text{kWh} = 3{,}6\,\text{MJ}$) and combines symbolically before substitution; the cancellations in L1-04 ($m_2/m_1 = e_2/e_1$, same $E$), L2-02 and L2-09 ($(e_1 - e_2)E$), L3-02 ($A_\text{b}/A_\text{a} = q_\text{a}/q_\text{b}$, same $E$) and L3-03 (per-passenger ratio with $N$ in the numerator) are right.
-- L2-04: the derivation $e_\text{kWh} = e_\text{MJ} \cdot 3{,}6\,\text{MJ/kWh}$ via $m = e_\text{MJ} E_\text{MJ}$ is dimensionally and physically right.
-- L3-01: equal emissions $e E = e_\text{b} V h$ is the task's condition, stated as such (not called conservation).
-- Recomputed every numeric answer in one script with my own formulas: 11,95; 248,4 g/kWh; 736 g/kWh; 50; 4,14; 5,17 kg; 6,6 t; 150 g; 52 220 t total for L3-05, plus the rest of the set: all agree with answers.py and exercises.json within tolerance, units unchanged.
-- The md-paragraph splits (L3-04, L3-05, L2-08, L2-10, L2-11, L3-06) move no number and change no claim; L2-08 keeps "todennäköisesti todellista" and "ei voi osoittaa" as the guardrails require.
+- Hash 1ae08c26ebef27dc at the start and the end.
+- Diff: L2-10 lost its Fingrid rows and parts d)/e) (merged into a one-sentence d); L2-11 lost its hydro, nuclear, consumption and export rows and the old c)/d). No remaining part asks for a removed datum. Task, data caption, Annettu and Kysytty agree part by part.
+- Recomputed in one script with my own formulas: L2-10 Poland 588,6 · 5,0 = 2943 g → 2,9 kg (answer 2.9 kg, ±2 %), Finland 287 g, Sweden 176 g, ratio 588,6 : 35,26 = 16,7. L2-11 wind shares 59,7 / 53,4 / 50,7 %, emissions 98 / 137 / 150 g (answer 150 g), coal comparison 8200 : 150 ≈ 55. All agree with answers.py and the solutions.
+- L2-10 d) model answer: the factor covers only greenhouse gases and is a yearly mean; land use, nature, waste and safety are separate.
+- L2-11 b) significant figures: three from 15,0 g/kWh, with 10 kWh set by the task as exact. This is right under the house rule.

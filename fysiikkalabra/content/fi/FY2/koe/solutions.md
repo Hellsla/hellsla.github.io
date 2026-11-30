@@ -124,7 +124,7 @@ $$
 **Järkevyys:** Massojen suhde $\tfrac{4480}{1690} \approx 2{,}7$ on lähellä lämpöarvojen suhdetta $2{,}5$, kuten pitääkin.
 
 ### c)
-**Annettu:** polttoaineen energiat $E_\text{pa} = \tfrac{E_\text{hyöty}}{\eta}$: pelleteille $\tfrac{18\,000\,\text{kWh}}{0{,}85} \approx 21\,176\,\text{kWh}$ ja öljylle $\tfrac{18\,000\,\text{kWh}}{0{,}90} = 20\,000\,\text{kWh}$; päästökertoimet $e_\text{p} = 112\,\text{g/MJ}$ ja $e_\text{ö} = 74\,\text{g/MJ}$
+**Annettu:** talon lämmöntarve $E_\text{hyöty} = 18\,000\,\text{kWh}$, hyötysuhteet $\eta_\text{p} = 0{,}85$ ja $\eta_\text{ö} = 0{,}90$; päästökertoimet $e_\text{p} = 112\,\text{g/MJ}$ ja $e_\text{ö} = 74\,\text{g/MJ}$
 **Kysytty:** vuotuinen hiilidioksidipäästö $m$ kummallakin polttoaineella
 **Periaate:** Päästö on suoraan verrannollinen polttoaineen energiaan: jokaista poltettua energiayksikköä kohti vapautuu sama määrä hiilidioksidia. Päästö lasketaan polttoaineen energiasta, ei talon saamasta lämmöstä, koska hiilidioksidi vapautuu polttoaineen palaessa.
 **Kaava:** $$
@@ -134,9 +134,9 @@ E_\text{pa} &= \dfrac{E_\text{hyöty}}{\eta} \\
 m &= \dfrac{e\,E_\text{hyöty}}{\eta}
 \end{aligned}
 $$
-**Muunnokset:** $E_\text{pa,pelletti} = 21\,176 \cdot 3{,}6\,\text{MJ} \approx 76\,235\,\text{MJ}$ ja $E_\text{pa,öljy} = 20\,000 \cdot 3{,}6\,\text{MJ} = 72\,000\,\text{MJ}$; $1\,000\,\text{g} = 1\,\text{kg}$
-**Sijoitus:** Pelletit: $m = 112\,\tfrac{\text{g}}{\text{MJ}} \cdot 76\,235\,\text{MJ} \approx 8{,}54 \cdot 10^{6}\,\text{g} \approx 8540\,\text{kg}$. Öljy: $m = 74\,\tfrac{\text{g}}{\text{MJ}} \cdot 72\,000\,\text{MJ} \approx 5{,}33 \cdot 10^{6}\,\text{g} \approx 5330\,\text{kg}$
-**Vastaus:** Pelletit vapauttavat poltettaessa noin $8500\,\text{kg} = 8{,}5\,\text{t}$ ja öljy noin $5300\,\text{kg} = 5{,}3\,\text{t}$ hiilidioksidia vuodessa; kaksi merkitsevää numeroa kuten päästökertoimissa.
+**Muunnokset:** $E_\text{hyöty} = 18\,000 \cdot 3{,}6\,\text{MJ} = 64\,800\,\text{MJ}$; $1\,000\,\text{g} = 1\,\text{kg}$
+**Sijoitus:** Pelletit: $m = \dfrac{112\,\tfrac{\text{g}}{\text{MJ}} \cdot 64\,800\,\text{MJ}}{0{,}85} \approx 8{,}54 \cdot 10^{6}\,\text{g} \approx 8540\,\text{kg}$. Öljy: $m = \dfrac{74\,\tfrac{\text{g}}{\text{MJ}} \cdot 64\,800\,\text{MJ}}{0{,}90} \approx 5{,}33 \cdot 10^{6}\,\text{g} \approx 5330\,\text{kg}$
+**Vastaus:** Pelletit vapauttavat poltettaessa noin $8500\,\text{kg} = 8{,}5\,\text{t}$ ja öljy noin $5300\,\text{kg} = 5{,}3\,\text{t}$ hiilidioksidia vuodessa; kaksi merkitsevää numeroa, koska päästökerroin $74\,\text{g/MJ}$ on annettu kahdella.
 **Järkevyys:** Pellettien päästö on noin $1{,}6$-kertainen, ja päästökertoimien suhde $\tfrac{112}{74} \approx 1{,}5$ on lähes sama; loppu tulee pelletin pienemmästä hyötysuhteesta. Tonnien suuruusluokka sopii omakotitalon lämmitykselle.
 
 ### d)
@@ -261,8 +261,8 @@ $$
 **Periaate:** Energia on teho kertaa aika, kun teho on keskimäärin vakio.
 **Kaava:** $E = Pt$
 **Muunnokset:** $t = 365 \cdot 24\,\text{h} = 8760\,\text{h}$ ja $1\,\text{GWh} = 1000\,\text{MWh}$
-**Sijoitus:** $E = 20\,\text{MW} \cdot 8760\,\text{h} = 175\,200\,\text{MWh} \approx 175\,\text{GWh}$
-**Vastaus:** Palvelimet käyttävät vuodessa noin $175\,\text{GWh}$ ($175{,}2\,\text{GWh}$ pyöristettynä kolmeen merkitsevään numeroon, sillä vuoden pituus on tarkka). Jatkossa käytetään laskettua arvoa.
+**Sijoitus:** $E = 20\,\text{MW} \cdot 8760\,\text{h} = 175\,200\,\text{MWh} = 175{,}2\,\text{GWh}$
+**Vastaus:** Palvelimet käyttävät vuodessa noin $180\,\text{GWh} = 1{,}8 \cdot 10^{2}\,\text{GWh}$, kaksi merkitsevää numeroa, koska teho $20\,\text{MW}$ on annettu kahdella (vuoden pituus on tarkka). Jatkossa käytetään laskettua arvoa $175{,}2\,\text{GWh}$.
 **Järkevyys:** Sama määrä kuin noin $12\,000$ omakotitalon vuoden sähkönkulutus, mikä on suuren datakeskuksen luokkaa.
 
 ### b)
@@ -283,7 +283,7 @@ N &= \dfrac{0{,}70 \cdot E}{E_\text{talo}}
 $$
 **Muunnokset:** $1\,\text{GWh} = 10^{6}\,\text{kWh}$, joten $0{,}70 \cdot 175{,}2\,\text{GWh} \approx 122{,}6\,\text{GWh} = 122{,}6 \cdot 10^{6}\,\text{kWh}$
 **Sijoitus:** $N = \dfrac{122{,}6 \cdot 10^{6}\,\text{kWh}}{15\,000\,\text{kWh}} \approx 8200$
-**Vastaus:** Talteen otetulla lämmöllä voitaisiin lämmittää noin $8000$ omakotitaloa.
+**Vastaus:** Talteen otetulla lämmöllä voitaisiin lämmittää noin $8200$ omakotitaloa ($8176 \approx 8{,}2 \cdot 10^{3}$, kaksi merkitsevää numeroa kuten tehossa). Pyöristetystä arvosta $180\,\text{GWh}$ lähtevä laskenta antaa $8400$, joka hyväksytään.
 **Järkevyys:** Talteen saatu lämpöteho on keskimäärin $0{,}70 \cdot 20\,\text{MW} = 14\,\text{MW}$, mikä on pienen kaupungin kaukolämmön luokkaa.
 
 ### d)
