@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1d7c1d40a93f5836
+CONTENT-HASH: 2bdea224098ab90f
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim canvas — the removed note ("Lippu: alkupaikka. Nuoli: nopeus. Pisteet ja merkit: kokonaiset sekunnit.") was the only key to the flag and arrow. Both are self-evident and the general UI line favours less text, so this may wait. If a key is wanted, put it in Käyttöohje.
+- [Minor] Nopeus kuvaajasta — "nopeus on sama kuin keskivauhti" matches the formula name Keskivauhti, but the new section on a negative $v$ makes the signed $v = \Delta s : \Delta t$ a velocity. for science: is the term right for the signed case?
+- [Minor] Ennuste 1 — "hetkillä $0$, …": the first time has no unit.
 
 ## Checked
-Delta round 2. Opened fy1-5-sim-390 and fy1-5-sim-1280: with the note gone, the canvas, sliders and readout have no gap or clipping, and the lead text sits under the controls. Opened fy1-5-top-390 and fy1-5-intro-1280 (new hero picture): subject in the middle, readable, nothing clipped, beside "Tällä tunnilla opit". Opened fy1-5-fig-2-390 (motion picture): the cart images, the t labels, the Δs brackets and the blue v arrow are all legible and consistent with the palette. The lesson.md diff is figures only, approved by the teacher.
+- Delta: stage-ennusta-390-1, stage-tutki-390-3 (Aineisto), theory-1280-1 and -2 (direction paragraph, Pysähdy ja mieti, the "keskivauhti" line before the formula), example-390-1 (two-step conversion with "vrk eli vuorokausi").
+- Short sentences, a difficult word explained at first use (vrk, "täsmäävät eli sopivat yhteen"). Layout is intact. I did not open example-390-2; its layout is the same shared component as in the Finnish page.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

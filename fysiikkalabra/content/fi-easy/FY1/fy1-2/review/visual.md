@@ -1,18 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: b84e90cd29627708
+VERDICT: FAIL
+CONTENT-HASH: 0966d098aee02946
 
 ## Blocking
-(none)
+- [Major] inquiry.json (fi-easy), Ennuste 2, the feedback of the "Sekunteina" option (new text) — a plain quantity: "$6{,}68$ AU:na" has the number in maths and the unit AU outside it — breaks the standing rule (teacher 2026-11-01) that the whole quantity, number and unit, is one formula, and it is the only such quantity in the new text — write "$6{,}68\,\text{AU}$:na" (checked in the page: Ennusta capture shows the prediction, the feedback itself is in inquiry.json line 102).
 
 ## Polish
-(none)
+- [Minor] none.
 
 ## Checked
-- Delta: simulation control re-grouping (sim.js), the changed Merkitsevät numerot paragraph, the three re-saved pictures.
-- fy1-2-sim-390 and fy1-2-sim-1280: the controls now sit in three rows (trip, view, places); no clipping or overflow, buttons and slider readable, the readout's units are LaTeX, closed boxes Käyttöohje, Mallin oletukset and Laskennan selitys remain. The removed note line is replaced by the visible lead text under the simulation.
-- fy1-2-intro-1280 and fy1-2-fig-1-390: the hero picture is intact and legible, with no text or clipping.
-- fy1-2-theory-1280-2: the new text about the significant figures starts well; numbers with their units are LaTeX; the table, the prefix figure and the Pysähdy ja mieti block are unchanged and fine.
-- Not opened: the other figures and the exercise captures (untouched by the diff).
+- Delta: fy1-2-open-ennusta-1280 (Ennuste 2 with (AU) explained in the prompt, options, KaTeX), fy1-2-stage-selita-390-4 (Merkitsevät numerot in two short paragraphs, plain and fluent, 230 V and 10 min in maths). Subsection Yksikkö kertoo kaavan oikeellisuuden read in source only (not in a capture I opened); Koe 1 and koe-2 reorder not captured separately.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2ccd524b645fe8c9
+CONTENT-HASH: 8ac232cc84dea79a
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- solutions.md fy1-5-L3-01 (Answer) — "$7.9\,\text{a}$ ... three significant figures": $7.9$ has two; the intermediate value is $7.90\,\text{a}$ — give $7.90\,\text{a}$ (answer 7.90) or say "two significant figures".
+- exercises.json fy1-5-L3-01 — the unit `a` for years is unfamiliar to many English readers; write "years" in the task and answer line ("$1\,\text{a} = 31\,557\,600\,\text{s}$" can stay as "$1\,\text{year}$" if the unit style allows).
 
 ## Checked
-- Delta: every "Kaava"/"Formula" step in solutions.md now starts from a basic definition or equation and reaches the working form; order is a derivation a student can follow.
-- Physics and symbols agree with the Principle, Substitution and Answer steps; no answer disclosed beyond the model solution.
-- Added "Tässä/Here ..." definitions and merged-paragraph model answers are brief, correct and readable.
-- Aligned-equation blocks read as staged derivations; the packet diff shows them without line breaks, but the files on disk contain proper breaks (checked).
-- No exercise, figure or task text changed (no exercise wording changed); levels, context and wording unaffected.
+- Delta: L3-01 is now a fictional probe ($40.0 \to 60.0\,\text{AU}$ at $12.0\,\text{km/s}$), no longer the worked example's Voyager 2 numbers; still level 3 (rearrangement plus AU, km, s, year conversions).
+- Recomputed: $\Delta s = 20.0\,\text{AU} = 2.992 \cdot 10^{9}\,\text{km}$, $t = 2.493 \cdot 10^{8}\,\text{s} = 7.90$ years; reasonableness estimate ($2.5\,\text{AU}$ a year, about 8 years) agrees.
+- Solution is followable: given and find, principle with why it is a model value, symbolic derivation $t = (s - s_0)/v$, conversions, substitution, answer, check.
+- Situation first, question last as its own sentence; constants are supplied in the task; no hidden trap.
+- English wording and terms (model value, uniform motion) consistent with the lesson.
+- Other exercises and figures unchanged since the passed review.

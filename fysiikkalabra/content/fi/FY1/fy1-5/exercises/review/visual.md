@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 15b6140af100a90a
+CONTENT-HASH: f59b521b9d2bcb3b
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- Delta: the new fy1-5-L3-01 (5-18), in fy1-5-open-exercises-L3-1280-1 and -2 (task, answer, Annettu–Järkevyys, aligned Kaava, Muunnokset and Sijoitus blocks).
+- The task reads situation first, question last. Units are LaTeX with the case ending after the maths ($40{,}0\,\text{AU}$:n). The Sijoitus chain starts with $t =$ and the rows align at the equals sign. Nothing is clipped, and the neighbouring 5-19 is intact.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

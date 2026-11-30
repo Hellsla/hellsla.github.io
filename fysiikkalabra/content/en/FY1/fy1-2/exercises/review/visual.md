@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6929ceaecaea8a2b
+CONTENT-HASH: 0b184e13bc3c944c
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] none.
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- Delta: from the lesson review/shots folder (current for the exercise hash): open-exercises-1280-1 to -4 (L1-02 and L1-03 area with 2-2, 2-4, 2-5, 2-6), L2-1280-5, -6, -7, -8 (2-16, 2-18 BIPM), L3-1280-1 and -2 (2-19 and 2-20 with the new parts a and b, Mallivastaus b and Itsearviointi b). Not opened: the L2-07 bucket solution (one word added to the text and Annettu).
+- New parts a)/b) read as situation then questions, each its own paragraph; model answers and self-assessment lists sit inside the solution card, no clipping or overflow; 3,844·10^5 km and 0,80 m set correctly; no figure changed.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

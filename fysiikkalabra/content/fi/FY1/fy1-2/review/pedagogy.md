@@ -1,17 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: afa411dcc776f0f4
+CONTENT-HASH: fd3f3cb21257f55a
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:65 (Merkitsevät numerot) — the new sentence says trailing zeros of a measured or nominal value are significant ("230 V" has three), but two sentences earlier "Kokonaisluvun loppunollat ovat epäselviä" (384 400 km); a 17-year-old sees two opposite rules for integer trailing zeros. Link them: "Kun loppunollat ovat osa mitattua tai nimellisarvoa ja asia on selvä (esim. 230 V), ne luetaan merkitseviksi; epäselvässä tapauksessa käytä kymmenpotenssimuotoa 2,30·10^2 V." Otherwise the 230 V example would itself be better written 2,30·10^2 V, as the rule just taught.
-- lesson.md:65 — "tehtävän asettama aikaväli tai lukumäärä" is clumsy; "tehtävänannossa annettu aikaväli tai lukumäärä, kuten 10 min, on tarkka" reads better.
-- Earlier polish items (voyager-malli order, convenience in johtopaatos, koe-1 only arithmetic, long correct option, "valotunteina" and "AU/a") are unchanged by this diff and still open.
+- inquiry.json ennuste-1 prompt — "yli sata kertaa kauempana kuin Maa" plus the 8 min figure lets the student compute about 13 h before any evidence, so the prediction is close to arithmetic; consider giving only "paljon kauempana" and letting koe-2 supply the ratio.
+- inquiry.json ennuste-2 / koe-1 — the sim only converts one number into three units, so the experiment confirms arithmetic; acceptable for a units lesson, but the question "mikä yksikkö antaa pienimmän luvun" is nearly trivial. A prediction of "how many times longer for 10^9 km vs 10^8 km" would be sharper.
+- lesson.md "Merkitsevät numerot" — the section holds three ideas (counting, trailing zeros in integers, the 230 V convention); a short subheading or split would ease reading on a phone.
+- Ennusta capture #11/#12 — the second prediction is open beside the first; the house rule says "Lisää ennusteita" starts closed (verify in the shared component, not per lesson).
+- inquiry.json koe-2 has no question of its own; the demand rests on the optional explain `johtopaatos`. Fine, but the ratio 142 comes only from the model answer.
 
 ## Checked
-- Diff is one sentence replacing the rule "integer trailing zeros are exact" with "task-set time spans and counts are exact; measured or nominal trailing zeros are significant"; the new rule is physically sounder (230 V, measured values) and fits the slot's sig-fig goal.
-- The example 230 V is authentic and recognisable (mains voltage) and is not an answer to any inquiry task.
-- No change to inquiry.json, figures or the simulation; the learning path, predictions, worked example and staging I approved stand.
-- Finnish of the new sentence: grammar and case correct ("luvussa 230 V on kolme merkitsevää numeroa").
-- Exercises not judged (reviewed apart).
+- Path: prefix, conversion, AU, light time and significant figures follow fy1-1's scales; opening question answered in the conclusion and reflection.
+- Predictions can be refuted by koe-1 and koe-2; each wrong option's feedback repairs its misconception with model values.
+- Locked parameters and reveal-after-experiment are consistent (koe-1 locks the date; koe-2 varies it).
+- Worked example has seven staged steps, formula before numbers, reasonableness check; not repeated in exercises.
+- Figures (hero, quantity, prefixes, conversion) legible at 390 px and sit by their paragraphs.
+- Simulation at 390 px: controls and readout readable, text behind Käyttöohje / Mallin oletukset / Laskennan selitys.
+- Etsi virhe (km²), significant figures, transfer task with three hints and mistake values are good.
+- Exit ticket tests the core idea (value = number x unit, prefix conversion).
+- Finnish reads cleanly, glossary terms right; workload fits one lesson.

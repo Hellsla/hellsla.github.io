@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b31745d2f8a9936d
+CONTENT-HASH: ab04e852440295ae
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] Significant figures paragraph — the changed paragraph is about 120 words and ends with three ideas (precision in scientific notation, the exact-time rule, the 230 V example) — optional: start a new paragraph at "In the tasks of this book".
+- [Minor] inquiry.json Prediction 2, feedback of the "In seconds" option — "much greater than $6.68$ in AU" sets the number without its unit in the formula — write "$6.68\,\text{AU}$".
 
 ## Checked
-- Delta: the one changed paragraph under "Significant figures". Opened fy1-2-theory-1280-2 and fy1-2-theory-1280-3. $10\,\text{min}$ and $230\,\text{V}$ render as KaTeX with a thin space, the number and unit are one formula, and there is no red source.
-- The surrounding layout (prefix figure beside its paragraph, the unit table, the display equations) is intact, with no clipping.
-- Language: the new sentence is fluent and consistent with the rest of the chapter.
+- Delta: fy1-2-open-ennusta-1280-1 and -2 (Prediction 2 card, options, KaTeX), fy1-2-stage-selita-390-4 (Significant figures in two paragraphs, 230 V and 10 min as formulas). Subsection A unit tells whether a formula can be right read in source only. No figures changed.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
