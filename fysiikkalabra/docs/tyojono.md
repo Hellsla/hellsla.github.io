@@ -85,19 +85,18 @@ kesken olevaan tehtäväkatselmointiin (FY5, FY6, FY7), ei rinnakkain.
 
 ## 8j. Pohdinnan kertaustehtävä liittyy pohdinnan ilmiöön (opettaja 2026-11-13)
 Tehty: FY4 (#647), FY5 (#661 ja 0f-PR #671: fy5-7, fy5-11, fy5-17; `docs/audits/2026-11-17-8j-FY5.md`), FY1 (0f-PR #679: fy1-2, -5, -6, -7; `docs/audits/2026-11-17-8j-FY1.md`), FY6 (0f-PR #675: fy6-2…14; `docs/audits/2026-11-17-8j-FY6.md`), FY3 (0f-PR claude/fy3-8j-0f: fy3-1, -3, -4, -5, -6, -7, -9, -10, -12; `docs/audits/2026-11-17-8j-FY3.md`).
-Varattu (fy2-1): claude/fy2-1-8j-8l-b.
-FY2 tehty paitsi fy2-1 (ei kertaustehtävää; kysymys opettajalle, `docs/audits/2026-11-17-8j-FY2.md`; PR #676).
+FY2 tehty (fy2-1: valinnainen kertaustehtävä "Kertaa: etuliite kilo", PR #937; `docs/audits/2026-11-17-8j-FY2.md`).
 FY7 tehty (0f-PR 2: fy7-1, 3–10, 12–14; `docs/audits/2026-11-17-8j-FY7.md`).
 FY8 tehty (0f-PR claude/fy8-0f: fy8-1, 2, 4–16; `docs/audits/2026-11-18-8j-FY8.md`).
-Jäljellä FY1:n fy1-1 ja fy1-8 (kertaus paljastaisi Ennusta-vastauksen; kysymys opettajalle, FY1-audit) ja fy2-1. Sääntö: `herata`-vaiheen retrieval-`choice` kysyy pohjatietoa saman ilmiön kautta. Lopuksi sivupohjan muutos:
+Jäljellä FY1:n fy1-1 ja fy1-8 (kertaus paljastaisi Ennusta-vastauksen; kysymys opettajalle, FY1-audit). Sääntö: `herata`-vaiheen retrieval-`choice` kysyy pohjatietoa saman ilmiön kautta. Lopuksi sivupohjan muutos:
 Pohdinnan järjestys ilmiö → kertaustehtävä → pohdintakysymys (`inquiry.py`/js; kirjataan `docs/inquiry.md`:hen).
 
 ## 8l-b. "Esimerkkiaineisto" pois otsikoista (opettaja 2026-11-16)
 `caption-label` tunnistaa kaikki muodot (#658); poistettu FY1, FY2, FY4, FY6, FY7, FY8 (fy8-2, fi, fi-easy, en; 0f-PR claude/fy8-0f). FY5 tehty (0f-PR #671). FY3: tehtävien text-kentät tehty (PR #742). Jäljellä muut kurssit:
 otsikot `reviews.caption_label_free`-funktiolla ja `reviews.py carry <id> --exercises [--lang]`; tehdään kurssin muiden töiden mukana (0f).
 Tehty (PR #852, 2026-11-24): tehtävätekstien ja tutkimusvaiheen alkuetuliite "Esimerkkiaineisto:" / "Example data:" pois fi, fi-easy ja en: fy1-6 (tutkimusvaihe), fy4-16, fy5-10, fy6-1, fy6-5, fy6-11, fy8-4, fy8-5, fy8-7, fy8-16 (tehtävät); delta-katselmoinnit PASS. Ei carry-reittiä: jäljellä ei ollut `caption`-kenttiä.
-Varattu (fy2-1): claude/fy2-1-8j-8l-b (fy2-1:n otsikko).
-Jäljellä: FY3 (#849:n yhteydessä); fy2-1:n tutkimusvaiheen otsikko "Esimerkkiaineisto: pomppiva pallo" (kaikissa kielissä; täysi katselmointi, joten tehdään fy2-1:n seuraavan sisältömuutoksen mukana); en-yksikön `units/fy14-fotoni/inquiry.json` kehote "Example data: …" (yksikön katselmointi); fy6-11:n `solutions.md`:n Annettu-rivin pieni alkukirjain "esimerkkiaineisto: levyjen etäisyys …" (visual Polish, ei uutta kierrosta). Leipätekstin "esimerkkiaineistossa" ja palautteiden "Esimerkkiaineisto kumoaa/tukee tätä" jäävät tarkoituksella.
+fy2-1:n tutkimusvaiheen otsikko "Esimerkkiaineisto: pomppiva pallo" → "Pomppiva pallo" tehty (PR #937, kolme kieltä, täysi katselmointi PASS).
+Jäljellä: FY3 (#849:n yhteydessä); en-yksikön `units/fy14-fotoni/inquiry.json` kehote "Example data: …" (yksikön katselmointi); fy6-11:n `solutions.md`:n Annettu-rivin pieni alkukirjain "esimerkkiaineisto: levyjen etäisyys …" (visual Polish, ei uutta kierrosta). Leipätekstin "esimerkkiaineistossa" ja palautteiden "Esimerkkiaineisto kumoaa/tukee tätä" jäävät tarkoituksella.
 
 ## 10. Simulaatioiden käyttöliittymä (opettaja 2026-11-14)
 Mittaus ja päätökset `docs/audits/2026-11-14-simulaatioiden-kayttoliittyma.md`. PR 1–4b tehty (#563, #588, #591, #648, #652), PR 5 tehty (#711: canvasin nimi ja kuvaus, 40 px:n valintaruudut, näkyvä kohdistus). Myöhemmin kurssi kerrallaan luvun seuraavan
@@ -172,7 +171,7 @@ Raportti tehty (#721, `docs/audits/2026-11-18-lopputarkistus-FY1-FY8.md`). **Hyv
 Jokainen kohta tehdään omana työnään saman kurssin keskeneräisen PR:n jälkeen; tämä rivi on hyväksynnän kirjaus (sääntö 5).
 - Pysähdy ja mieti tehty FY1–FY8 (#760, #765, #766 ja #772, #745, #770, #777, #779, #783) ja FY14 (29 yksikköä, 56 laatikkoa, vain en, kolme katselmointia jokaiselle; FY10 ei, opettaja 2026-11-24 "I agree on 1-4") ja FY9 (#825: 14 yksikköä, fi täysi katselmointi, en ja fi-easy vain tiede; en- ja fi-easy-yksikkösivut draft, kunnes pedagogia ja ulkoasu on tehty), kaikki kielet, katselmoitu; FY5:stä alkaen rajattu laajuus, vanhan sisällön löydökset PR:ien kuvauksissa. **Opettaja 2026-11-19 aamulla ("kaikki ok"): laajennetaan muihin kursseihin**; seuraavaksi FY9 ja muut kurssit, kurssi kerrallaan.
 - Pysähdy ja mieti FY9 (#825): **opettaja 2026-11-23 (tekijän sessiossa, "Vain fi täysi, en/fi-easy kevyesti")**: fi:lle tiede, pedagogia ja ulkoasu, en:lle ja fi-easylle vain tiede (70 katselmointia 126:n sijaan); en- ja fi-easy-sivut jäävät draftiksi, kunnes kaikki kolme katselmointia ovat voimassa.
-- 8j: fy1-1, fy1-8 ja fy2-1 ohitetaan (ei kertaustehtävää).
+- 8j: fy1-1 ja fy1-8 ohitetaan (ei kertaustehtävää).
 - 5d: FY5:n 16 ja FY6:n 25 jäljellä olevaa riviä jäävät listalle (myös fy5-7 `x = A \sin(…)`).
 - Pysähdy ja mieti FY2 (#765): **opettaja 2026-11-19 klo 22.3x ("1 yes"): fy2-4:lle sallitaan neljäs, rajattu katselmointikierros** (tiede ja pedagogia delta, en full) kolmannen kierroksen esteen (johtopäätöksen kriteeri 3) korjauksen vahvistamiseksi; poikkeus lesson.md:n kolmen kierroksen rajaan vain tähän.
 - Pysähdy ja mieti FY3 (#766): **opettaja 2026-11-20 klo 14.2x ("I allow recommendations")**: (1) visuaalikatselmoija kirjoittaa uudet `review/visual.md`-raportit vanhojen tilalle (normaali menettely); (2) fy3-4 jätetään pois tästä PR:stä (palautetaan mainin tilaan), muut 15 lukua yhdistetään. fy3-4:n simulaation lukema (näyttää heti ρg = 9,81 kPa/m ja 1,97-kertaisen paineen, joten kokeen 1 numerotehtävä vastataan ilman mittausta) korjataan omana jaettuna työnään (sim/`lang/`, yksin), ja fy3-4:n Pysähdy ja mieti tehdään sen jälkeen samassa yhteydessä.
