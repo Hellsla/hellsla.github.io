@@ -1,14 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 436e8941a0ad8a5e
+VERDICT: PASS
+CONTENT-HASH: e39a5e3782d36d0a
 
 ## Blocking
-- inquiry.json:13 (last `prior` item) — the item cites the chapter *Atomiydin ja radioaktiivinen hajoaminen* (fy8-8) for annihilation and the two 511 keV photons, but that chapter teaches only beta plus emission. A student who looks back will not find the claim, and the lesson itself first teaches annihilation in Ydinajatus, so the item is not a prerequisite. ennuste-1 (what one coincidence tells) needs the opposite-direction fact to be argued at all. Fix: keep in `prior` only what fy8-8 teaches (beta plus emits a positron, the antiparticle of the electron; cite the chapter) and give the annihilation fact as a given in the Pohdinta/ennuste-1 scenario text ("Kun positroni kohtaa elektronin, ne tuhoutuvat ja syntyy kaksi 511 keV:n fotonia vastakkaisiin suuntiin"), with no chapter citation. Giving it there is not disclosure: the question asks where on the line the source lies, not the direction of the photons.
+(none)
 
 ## Polish
-- inquiry.json johtopaatos criterion 2 — the new wording ("kuva muuttuu tarkemmaksi koinsidenssien määrän kasvaessa") is less observable than "tulos vaihtelee sattumalta" and no longer ties to the model values. Better: "kirkkain kohta siirtyi kasvaimeen vasta, kun N oli kymmeniä, ja että N:n kasvaessa kuva tarkentuu" in the language of the lesson.
+- inquiry.json johtopaatos criterion 2 — "kuva muuttuu tarkemmaksi" is less observable; consider "kuva tarkentuu: kirkkain kohta lähestyi kasvainta, kun N kasvoi".
 
 ## Checked
-- Criterion 2 edit: still matches the explain prompt and the model answer (line 191); observable enough to self-assess.
-- The new item's content is physically correct and the $511\,\text{keV}$ value matches the lesson's later use (exercise 2, tarkistus-3).
-- The rest of the diff is unchanged from the version I passed; no other item touched.
-- Hash at start and end: 436e8941a0ad8a5e.
+- prior holds only the positron ("elektronin antihiukkanen", chapter cited); annihilation is context in the hook, no citation.
+- Hook sentences are short, one idea each; 511 keV in LaTeX; plain language kept.
+- ennuste-1 is fair and nothing the investigation shows (segment, not point; need for many coincidences) is disclosed.
+- Hash at start and end: e39a5e3782d36d0a.

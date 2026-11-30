@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: bf5dec431549456d
+VERDICT: PASS
+CONTENT-HASH: f42b8f406c0d91fc
 
 ## Blocking
-- inquiry.json:13 (last `prior` item) — the item cites the chapter *Atomiydin ja radioaktiivinen hajoaminen* (fy8-8) for annihilation and the two 511 keV photons, but that chapter teaches only beta plus emission. A student who looks back will not find the claim, and the lesson itself first teaches annihilation in Ydinajatus, so the item is not a prerequisite. ennuste-1 (what one coincidence tells) needs the opposite-direction fact to be argued at all. Fix: keep in `prior` only what fy8-8 teaches (beta plus emits a positron, the antiparticle of the electron; cite the chapter) and give the annihilation fact as a given in the Pohdinta/ennuste-1 scenario text ("Kun positroni kohtaa elektronin, ne tuhoutuvat ja syntyy kaksi 511 keV:n fotonia vastakkaisiin suuntiin"), with no chapter citation. Giving it there is not disclosure: the question asks where on the line the source lies, not the direction of the photons.
+(none)
 
 ## Polish
-- inquiry.json johtopaatos criterion 2 — the new wording ("kuva muuttuu tarkemmaksi koinsidenssien määrän kasvaessa") is less observable than "tulos vaihtelee sattumalta" and no longer ties to the model values. Better: "kirkkain kohta siirtyi kasvaimeen vasta, kun N oli kymmeniä, ja että N:n kasvaessa kuva tarkentuu" in the language of the lesson.
+- inquiry.json johtopaatos criterion 2 — "kuva muuttuu tarkemmaksi" is still less observable than a model-value statement; consider "kuva tarkentuu: kirkkain kohta lähestyi kasvainta, kun N kasvoi".
 
 ## Checked
-- Criterion 2 edit: still matches the explain prompt and the model answer (line 191); observable enough to self-assess.
-- The new item's content is physically correct and the $511\,\text{keV}$ value matches the lesson's later use (exercise 2, tarkistus-3).
-- The rest of the diff is unchanged from the version I passed; no other item touched.
-- Hash at start and end: bf5dec431549456d.
+- prior now holds only the positron (fy8-8 teaches beta plus) with its chapter citation; annihilation is not claimed as prior knowledge.
+- Annihilation and the two nearly opposite 511 keV photons are given as context in the hook, with no citation: the student can now argue ennuste-1 from stated facts.
+- No disclosure: the hook question asks how the device finds the place; that one coincidence gives a segment but not a point, and that the position emerges from many segments, stays for the prediction and koe-1. Option feedback is unchanged and still repairs each misconception.
+- Hook paragraph stays short; 511 keV is in LaTeX.
+- Hash at start and end: f42b8f406c0d91fc.

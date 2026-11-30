@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 92945597f4b61392
+CONTENT-HASH: 588cfd25965186aa
 
 ## Blocking
 (none)
 
 ## Polish
-- (none)
+- [Minor] koe fy8-k3 'Hyväksytään myös': ranges written as 0{,}21\\text{–}0{,}23\\,\\text{min}^{-1} and N = 26–35 render consistently with the other ranges; no fix needed (optional: none).
 
 ## Checked
-- contact-1 (390 px); fig-1 to fig-4: Us(f), Uk(f) with extrapolation, N(t) decay with the 3,2 min reading, ln R(d); axes, units, points vs fit all clear.
-- Text of k3 (c tolerance range 26–35, hyväksytään myös) read in the packet; layout around it unchanged.
+- Round 2 (full packet, only two text edits since round 1): relied on round-1 captures for figures, top, theory, sim and exercises; hash re-run at the end, unchanged.
+- Read the edited rows in context in the source: fy8-k3 c solution (Annettu to Järkevyys), 'Hyväksytään myös' tolerance bullet and the exponent chain: aligned, readable, order principle-formula-substitution-answer kept.
+- Layout of the surrounding list/solutions rows unaffected: plain list items, KaTeX numbers with thin-space units, decimal comma, no new figure or table.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
