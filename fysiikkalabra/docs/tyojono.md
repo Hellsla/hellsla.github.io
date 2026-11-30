@@ -241,6 +241,9 @@ A = pysyvä hyväksyntä (käännökset hyväksytystä suomesta, tarkistuslöyd�
 
 Tekijäraja (opettaja 2026-11-28 koordinaattorin chatissa: "Add more workers"): yli kolme tekijää sallittu; jaetut muutokset edelleen yksin (sääntö 3).
 
+## 36. Itsearvion väittämät teoiksi (opettaja 2026-11-28, B 1–29)
+FY4 ja FY6 tehty (#907). Luonnos muille kursseille (76 riviä) odottaa opettajaa: PR #943 (`docs/audits/2026-11-30-itsearvio-teoiksi-luonnos.md`). Opettaja hyväksyy palattuaan (B); sen jälkeen toteutus.
+
 ## 43. Opettajan päätökset 30.11 (koordinaattorin chatissa; opettaja poissa 30.11.–2.12.)
 - Jaetun kaistan järjestys ("Hyväksyn kaikki" kysymykseen 37 / 26a / 40.3): 37 vaihe 2 (tehty, PR #932) → 26a PR 1 ja PR 2 → 40.3. Itsearvion tekoväittämät (kohta 36) mainitaan Opettajalle-sivun tekstissä myöhemmin, kun muutkin kurssit kuin FY4 ja FY6 on muotoiltu; uusi lause hyväksytään silloin erikseen.
 - "Accept all" ja "I will be afk for two days - go with your suggestions": tekijät jatkavat suositusvaihtoehdoillaan; kohdan 10 nimet (Tauko, Alusta, Nopeus) ja seliterivien poisto ovat jo päätettyjä; sisältötekstit julkaistaan katselmointien PASSilla; uusia käyttöliittymätekstejä ei lisätä ilman opettajaa; kohdan 40 jaetut osat (ennen/jälkeen-kuvat ja pysähdys hyväksyntään) odottavat opettajaa.
@@ -253,7 +256,7 @@ TEHTY (PR #908, 2026-11-28): `docs/pedagogiikka.md` (12 kohtaa, lähteet tarkist
 ## 39. Pienet jatkokorjaukset 28.11 (koordinaattori 2026-11-28)
 - **39a FY9 "Esimerkkiaineisto."**: EI TEHDÄ (opettaja 2026-11-29 koordinaattorin chatissa: "B"). Rivi on sivupohjan automaattinen lähderivi (`scripts/inquiry.py` `source_line()`, `lang/*` `inquiry.source_line_example`) kaikissa example- ja simulated-tehtävissä kaikilla kursseilla, ei tehtävätekstin nimiö; se jää ennalleen (kertoo, että luvut ovat keksittyjä). 8l-b ei koske sitä.
 - **39b Pedagogy-reviewerin SCOPE-rivi**: paketista (`scripts/review_packet.py`) ja `.claude/agents/pedagogy-reviewer.md`:stä puuttuu SCOPE-rivin muoto ja delta-pohjan commit, jota `round.py --finish` vaatii; tekijät joutuivat muotoilemaan raportteja (#912, "Never edit another agent's report"). Jaettu.
-- **39c Abitti 2 -ohjeen linkitys**: linkki uuteen TVT-ohjeeseen (#918) fy9-koe-yksiköstä ja aineistominikokeesta; muuttaa katselmoituja FY9-sivuja. Tehdään (opettaja 2026-11-30 koordinaattorin chatissa: "Hyväksyn kaikki" kysymykseen 39c kyllä/ei); linkkiteksti suomeksi opettajalle (tekijäsessio tai B). Sisältömuutos (FY9), 37 vaiheen 2 yhdistämisen jälkeen. Avoimet kysymykset (kaavaeditori, kuvaaja, kuvakaappaus) odottavat cheat.abitti.fi-lähteitä.
+- **39c Abitti 2 -ohjeen linkitys** (Varattu: claude/39c-abitti2-linkitys, PR #934): fy9-koe-yksikön linkki tehty fi/fi-easy/en (opettaja 2026-11-30: paikka Sähköinen koe, teksti "Abitti 2 -ohje"; delta-katselmoinnit PASS). Jäljellä: minikoesivun linkki: jaettu (`koetila.py`/`lang/`), myöhemmin. Avoimet kysymykset (kaavaeditori, kuvaaja, kuvakaappaus) odottavat cheat.abitti.fi-lähteitä.
 - **39d TEHTY (PR #928, 2026-11-30): `docs/inquiry.md` vanhentunut** (löydös kohdasta 41, #922): vaiheotsikot "Teoriatiivistelmä", "Sovella" ja "Tarkista osaamisesi" ovat sivulla nyt Teoria, Esimerkit ja Testaa ja arvioi (avaimet ennallaan); Ennusta-laatikko ei enää ala suljettuna (ensimmäinen ennuste näkyy heti, `fysiikkalabra/CLAUDE.md` "Lesson page" 3). Pelkkä dokumentin korjaus.
 
 ## 40. FY9: painikkeiden tekstit symboleiksi ja Tehtävät-vaiheen lyhennys (opettaja 2026-11-29 tekijäsessiossa: "Do these")
