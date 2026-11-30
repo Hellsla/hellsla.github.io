@@ -1,6 +1,6 @@
 VERDICT: PASS
 CONTENT-HASH: bec3274b604c544a
-SCOPE: delta (simulation note line removed; hero, nodes and string pictures replaced, teacher-approved)
+SCOPE: delta simulation,teacher-figure,tests-weakened from 92df377d14231515 base b3ee786
 
 ## Blocking
 - none
