@@ -253,8 +253,6 @@ FY4 ja FY6 tehty (#907). Luonnos muille kursseille (76 riviä) odottaa opettajaa
 - Kohdan 10 FY3, FY5, FY6 ja FY8 -PR:ien katselmoinnit (täydet science ja pedagogy kaikilla kielillä, visual delta) tehdään ("I pay for reviews", "I'm ok trying to use the quota"); yhdistetään #932:n jälkeen.
 - Laatuauditointi + Major-korjaukset FY2 (opettaja 2026-11-30 koordinaattorin chatissa: "Audit + fix all courses"; raportti `docs/audits/2026-11-30-FY2-quality-audit.md`): Varattu: claude/fy2-quality-audit. Minor-löydökset ja uudet tai muutetut piirrokset odottavat opettajaa 2.12.
 
-- Laatuauditointi + Major-korjaukset FY7: Varattu claude/fy7-laatuauditointi (opettaja 2026-11-30 koordinaattorin chatissa: "Audit + fix all courses"; vaihe 1 raportti, vaihe 2 Critical/Major-korjaukset; Minor ja uudet tai muutetut piirrokset odottavat opettajaa, 2.12.)
-
 ## 38. Pedagoginen viitekehys tekijöille (opettaja 2026-11-28 koordinaattorin chatissa: "Add theoretical framework")
 Opettajan tarkennukset koordinaattorin kysymykseen: paikka "Internal doc for authors"; lähteistä "Yes, checked sources". Tehtävä: `docs/pedagogiikka.md` (suomeksi), sisäinen dokumentti tekijöille ja katselmoijille: mihin pedagogiseen tutkimukseen talon säännöt nojaavat. Jokainen lähde tarkistetaan verkosta ennen kirjaamista (tekijät, vuosi, nimi, julkaisija/lehti, DOI); varmistamattomat vain "tarkistamatta"-listaan. Ei muutu sivusto, sääntötiedostot, skriptit, `.claude/` eikä review-paketit; ei approve-text-kirjausta, opettaja hyväksyy PR:ssä koordinaattorin kautta.
 TEHTY (PR #908, 2026-11-28): `docs/pedagogiikka.md` (12 kohtaa, lähteet tarkistettu verkosta, tarkistamattomat listattu loppuun); odottaa opettajan hyväksyntää PR:ssä koordinaattorin kautta.
