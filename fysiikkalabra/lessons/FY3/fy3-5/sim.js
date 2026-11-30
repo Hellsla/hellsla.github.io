@@ -133,7 +133,6 @@ new p5((p) => {
     selAnim = select('fy3-5-speed', __('animaatio'), [[__('hidas_0_5'), '0.5'], [__('normaali_1'), '1'], [__('nopea_3'), '3']], '1');
     selAnim.changed(() => { speed = Number(selAnim.value()); });
     readout = p.createDiv('').parent('sim-root').class('readout');
-    p.createP(__('vari_kertoo_hiukkasen')).parent('sim-root').class('note');
     window.simAdvance = (s) => { advance(s); return update(); };
     window.simRestart = () => { restart(); update(); };
     window.simMove = (dir) => { if (dir < 0) push(); if (dir > 0 && X < L0) move = 1; return update(); };
