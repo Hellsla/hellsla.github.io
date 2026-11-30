@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 778f901e109e3037
-SCOPE: delta answers,experiment,numbers,teacher-figure,wording from 266040237d4fb290 base 44b6665
+CONTENT-HASH: 7b75b9ecdf1a3e54
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md, "X-rays are produced…" paragraph — the added "or in the annihilation of a particle and its antiparticle" makes a four-part "or … or … or" chain, and the paragraph is now over 120 words — split off the last two sentences ("X-ray and gamma photons are the same radiation…") into their own paragraph and write "… in a transition in the inner shell of an atom, in a transition in a nucleus, or in the annihilation of a particle and its antiparticle."
-- [Minor] sim readout — "Coincidences N = 0" appears twice (slider label and readout); drop one when the shared component is next touched.
+- [Minor] inquiry.json, new Prior knowledge item — the fourth item is longer than its siblings (about 6 lines) but wraps cleanly; optional.
 
 ## Checked
-- Captures are current for this hash (taken 06:57, after the last content change).
-- theory-1280-1: the changed sentence and the X-ray figure beside it. KaTeX renders correctly and nothing is clipped.
-- stage-sovella-390-2 and the Example 3 start: layout and aligned rows survived at 390 px. The Example 3 answer 770 to 772 MBq and the changed significant-figure sentence were read from the diff; they are presentation-consistent ("772 MBq", the unit in LaTeX).
-- sim-390, lab-1280, intro-1280, fig-1-390: the simulation, opening and pictures are unchanged from my previous PASS and still sit clean.
-- Not opened: the exercises and the other opened states. The diff does not touch them.
+- intro-1280 (en): the new Prior knowledge item (beta plus decay, annihilation, $511\,\text{keV}$) renders correctly: upright unit, chapter line below, no clipping, three-column layout survives.
+- Conclusion criteria (Investigate, after koe-1) show only in self-assessment, no capture; read in source: "…the image becomes more accurate as the number of coincidences grows." is fluent and the glossary terms are consistent.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

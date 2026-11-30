@@ -1,23 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 2e28ff7a0d878d83
+VERDICT: FAIL
+CONTENT-HASH: bf5dec431549456d
 
 ## Blocking
-(none)
+- inquiry.json:13 (last `prior` item) — the item cites the chapter *Atomiydin ja radioaktiivinen hajoaminen* (fy8-8) for annihilation and the two 511 keV photons, but that chapter teaches only beta plus emission. A student who looks back will not find the claim, and the lesson itself first teaches annihilation in Ydinajatus, so the item is not a prerequisite. ennuste-1 (what one coincidence tells) needs the opposite-direction fact to be argued at all. Fix: keep in `prior` only what fy8-8 teaches (beta plus emits a positron, the antiparticle of the electron; cite the chapter) and give the annihilation fact as a given in the Pohdinta/ennuste-1 scenario text ("Kun positroni kohtaa elektronin, ne tuhoutuvat ja syntyy kaksi 511 keV:n fotonia vastakkaisiin suuntiin"), with no chapter citation. Giving it there is not disclosure: the question asks where on the line the source lies, not the direction of the photons.
 
 ## Polish
-- lesson.md:124 (Röntgensäteily syntyy) and :170 (PET, "Potilasta ympäröi ilmaisinrengas") — both paragraphs are about 150-170 words, over the 120-word guide; each holds two ideas (röntgen/gamma naming; PET timing/image formation) — split at "Röntgen- ja gammafotoni" and at "Koska positroni kulkee".
-- inquiry.json ennuste-3 `pending` — says "Teoriatiivistelmän kohdan Sädehoito"; the stage is now called Teoria and the section is under Ydinajatus — write "Teoria-vaiheen kohdan *Sädehoito*".
-- inquiry.json tarkistus-3 prompt — "vaikka röntgenkuvatun potilaan vieressä voi olla heti kuvauksen jälkeen" has no subject; "kaksi muuta keinoa" is ambiguous, since distance is already the staying-away. Fix: "vaikka hoitaja voi olla heti kuvauksen jälkeen röntgenkuvatun potilaan vieressä. Kerro ajan ja suojan vaikutus annokseen ja miksi …".
-- inquiry.json tarkistus-1 — the correct option is the longest and the only one hedged ("mutta vähentää ... pieneksi"); the distractors are short and absolute. Lengthen the distractors to match.
-- Goal 3 (sädehoito) is practised only by ennuste-3 and the exercises; no activity lets the student act on the multi-beam dose (for example adding up beam doses on the figure). A small task would match the weight of the topic. The lesson is wide (röntgen, TT, SPECT, PET, sädehoito, industry, safety); an hour is tight, so keep the optional items optional.
+- inquiry.json johtopaatos criterion 2 — the new wording ("kuva muuttuu tarkemmaksi koinsidenssien määrän kasvaessa") is less observable than "tulos vaihtelee sattumalta" and no longer ties to the model values. Better: "kirkkain kohta siirtyi kasvaimeen vasta, kun N oli kymmeniä, ja että N:n kasvaessa kuva tarkentuu" in the language of the lesson.
 
 ## Checked
-- Learning path: the prerequisite (annos, suojautuminen) is retrieved, the hook question is answered only after the commitments, and the slot's goals are covered.
-- Predictions 1 and 2 can be refuted by koe-1: N=20 gives 4,0 cm, so the "kaksi riittää" option fails; each option's feedback cites model values and names the misconception.
-- Experiment setup is sound: target and detection are locked, only N varies, min 3, and the sim output is called model values. The sim readout and controls at 390 and 1280 px are understandable and the text sits behind its boxes.
-- The röntgen interpret task works from a data table; I recomputed the 20 cm percentages and the distractors address real misconceptions.
-- Explain criteria are observable and match the prompts (johtopäätös, tarkistus-3). Exit ticket 2 questions fit the core ideas.
-- The example is staged in seven steps; the error-spotting item (adding instead of multiplying) targets the real mistake. The siirto solution (772 MBq, three figures) is now consistent.
-- Figures: sim-based figures have descriptions that give a reader the data without the answer; layout checks passed.
-- Finnish reads well with correct case endings after number+unit.
-- The content hash was the same at start and end (2e28ff7a0d878d83). The packet I was first given was stale (1fdca860…), so I regenerated it and judged the current text.
+- Criterion 2 edit: still matches the explain prompt and the model answer (line 191); observable enough to self-assess.
+- The new item's content is physically correct and the $511\,\text{keV}$ value matches the lesson's later use (exercise 2, tarkistus-3).
+- The rest of the diff is unchanged from the version I passed; no other item touched.
+- Hash at start and end: bf5dec431549456d.

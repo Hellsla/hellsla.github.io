@@ -1,25 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 778f901e109e3037
+VERDICT: FAIL
+CONTENT-HASH: 7b75b9ecdf1a3e54
 
 ## Blocking
-
-(none)
+- inquiry.json:13 (last `prior` item) — the item cites the chapter *Atomiydin ja radioaktiivinen hajoaminen* (fy8-8) for annihilation and the two 511 keV photons, but that chapter teaches only beta plus emission. A student who looks back will not find the claim, and the lesson itself first teaches annihilation in Ydinajatus, so the item is not a prerequisite. ennuste-1 (what one coincidence tells) needs the opposite-direction fact to be argued at all. Fix: keep in `prior` only what fy8-8 teaches (beta plus emits a positron, the antiparticle of the electron; cite the chapter) and give the annihilation fact as a given in the Pohdinta/ennuste-1 scenario text ("Kun positroni kohtaa elektronin, ne tuhoutuvat ja syntyy kaksi 511 keV:n fotonia vastakkaisiin suuntiin"), with no chapter citation. Giving it there is not disclosure: the question asks where on the line the source lies, not the direction of the photons.
 
 ## Polish
-
-- lesson.md:111 and :119 — the first Key idea paragraph (about 190 words: tube, bremsstrahlung, characteristic peaks, 99 %, X-ray = gamma) and the "X-ray images" paragraph (about 140) are over the 120-word rule and hold several ideas — split each in two (production / spectrum; attenuation / contrast with the numbers).
-- inquiry.json ennuste-1 — the experiment table records only distance and share through the tumour, so what refutes the "midpoint" option (segments that do not pass the midpoint) rests on the student noticing the drawn segments — add one observation line to the experiment intro or a third measure such as "segment passes the midpoint? yes/no".
-- inquiry.json hook — the phenomenon carries two questions (PET localisation, radiotherapy sparing tissue) while lesson.md has one Why question; the second is only answered by prediction 3 after the theory — acceptable, but name the radiotherapy half in the Why or keep the hook to PET.
-- Workload: seven content areas (X-ray, CT, tracer, PET, radiotherapy, industry, safety) plus 3 predictions, the sim, an interpret task, worked example, 20+ exercises and 3 checks is close to more than an hour; consider marking ennuste-2 or the interpret task optional, or trimming the industry section to a list.
-- lesson.md:195-205 — the formula section says an "average energy of about 60 keV" only after the contrast figure is needed; one clause in the worked example stage "Given" repeating that the average energy is assumed would help a student arriving from the exercises.
+- inquiry.json johtopaatos criterion 2 — the new wording ("kuva muuttuu tarkemmaksi koinsidenssien määrän kasvaessa") is less observable than "tulos vaihtelee sattumalta" and no longer ties to the model values. Better: "kirkkain kohta siirtyi kasvaimeen vasta, kun N oli kymmeniä, ja että N:n kasvaessa kuva tarkentuu" in the same words.
 
 ## Checked
-
-- Path: prerequisites (half-value thickness, decay law, dose) retrieved in kertaus; the opening question is answered by sim plus theory; goals (types, medicine, safety) all covered.
-- Predictions 1 and 2 committed before koe-1 and revealed after 3 rows; wrong options refuted by model values and each repaired with a named misconception; prediction 3 gated on theory.
-- Simulation: tumour hidden, N varied with patient and detection locked; the result emerges from random segments and shows chance variation; model values are called model values; sim controls and readout readable at 390 and 1280 px (captures #2, #41).
-- The rontgen interpret task has real data, a source, and a trade-off answer (contrast against dose); distractors reflect real misconceptions.
-- Worked example has seven stages with the formula before the numbers; the error-spotting item targets adding instead of multiplying; siirto has three hints and mistake values.
-- Checks: concept distractors are misconception-based; the explain criteria are observable and match the prompt; the exit ticket tests the core ideas.
-- Figures (kontrasti capture #8): legible, colour paired with labels; descriptions give a non-seeing reader the data.
-- English reads naturally; units are in LaTeX.
+- Criterion 2 edit: still matches the explain prompt and the model answer (line 191); observable enough to self-assess.
+- The new item's content is physically correct and the $511\,\text{keV}$ value matches the lesson's later use (exercise 2, tarkistus-3).
+- The rest of the diff is unchanged from the version I passed; no other item touched.
+- Hash at start and end: 7b75b9ecdf1a3e54.
