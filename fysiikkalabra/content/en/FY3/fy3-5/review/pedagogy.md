@@ -1,20 +1,25 @@
-VERDICT: PASS
-CONTENT-HASH: 4d098acd9d5fece6
+VERDICT: FAIL
+CONTENT-HASH: 20119961735317af
 
 ## Blocking
-(none)
+- lesson.md:101 (Key idea, first paragraph) — one paragraph of about 230 words holds five ideas: the definition of U, temperature versus U, melting, state change, and the amount of substance. This breaks the 120-word rule and is a wall of text on the page that introduces the lesson's central concept. — Split it under short subheadings (what U is; temperature is not U; U depends on the amount), each with one idea.
+- inquiry.json:329-332 (koe-1, koe-2 `initial`) — The English page shows "Initial state: piston speed = hidas, walls = eristetty" (capture #33), while the dropdowns say "slow" and "insulated". A student cannot match the Finnish values to the controls, so the set-up instruction is unclear. — Show the value labels of the control (slow, insulated) in the Alkutila and Vakiona rows, by a shared mapping or the en labels.
 
 ## Polish
-- lesson.md Ydinajatus, first paragraph — holds four ideas (U defined, T vs U, phase change, amount of matter) in one long block over the 120-word guide — split after "...sisäenergia kasvaa" (T vs U) and before "Sisäenergia riippuu myös aineen määrästä".
-- lesson.md, both first `pysahdy` stops — the paragraph just above states the answer word for word, so the stop tests reading, not thinking — ask before the claim or vary the case.
-- inquiry.json pred-2 — the correct option is by far the longest and already writes "ΔU = W", a cue that gives the answer away; shorten it and drop the formula to the feedback.
-- inquiry.json pred-1 — Aino's and Cem's feedback quote experiment numbers (293 K, 12 J) before the student has run them in the sim for that case; fine after reveal, but check wording reads well if reopened.
+- inquiry.json:304 — "the gas warms more the time more work is done" — "the gas warms more the more work is done".
+- check-3 and siirto say "the same work" for a fast and a slow pump stroke. In the simulation, a fast push does more work (19.1 J versus 13.1 J), and Experiment 1 concludes that speed matters only through the work. The two causal stories (work versus time to leak heat) can clash for a student. One sentence in check-3's model answer, or in the reflect prompt, that separates the insulated sim from a real pump would repair it.
+- pred-2, option "number of pushes" — This is an odd distractor, because the piston makes one push and no student would hold the idea. Replace it with a real misconception, such as "the faster push heats because of friction".
+- pred-2's correct option states ΔU = W in its own text, so the prediction partly hands over the law. Consider "the work done on the gas" without the equation.
+- The hook's valve cooling is raised but answered only in reflect (optional) and check-1. Say so in the required path, or make the reflect prompt non-optional.
 
 ## Checked
-- Path: prior (työ, Joule, kaasun mikromalli) → hook → two committed predictions → two controlled experiments (one varied, one locked each) → theory → staged 7-step example → checks; the opening question is answered (work, then heat out via walls).
-- Experiments can refute both predictions (Aino, Cem and the "speed itself" idea each fail on a stated reading); the conductive-wall run shows Q = -W, the pumped-air heat leaving.
-- Sim at 1280 and 390 px is legible; text sits behind Käyttöohje, Mallin oletukset, Laskennan selitys; model values called model values.
-- Sign convention (W done on the system) is explicit in the formula, the sign figure, the error-spotting item and every mistake feedback.
-- Siirto (tulimäntä), check items and exit ticket test the core idea; mistake values (6,6 and 599,4) match real errors; solutions have all seven steps.
-- English: structure, ids, correct options, answers and hints identical to Finnish (scripted comparison); heat/internal energy kept apart.
-- Workload about one lesson on the core path (retrieval, reflect, error-spotting, siirto, check-2, check-3 optional).
+- Learning path: prior work and Joule's experiment, then pump, heat versus work, then ΔU = Q + W. This matches the slot goals and goes no further.
+- The hook is answered only after commitment; the pump is used throughout.
+- Pred-1 gives three competing explanations (Aino, Bea, Cem) and koe-2 can refute two of them with the pressure and T readings; each option's feedback names the evidence.
+- Pred-2 with koe-1 is refutable. Variables are controlled (walls locked, speed varied).
+- The simulation is legible at 390 and 1280 px, and the text is behind closed boxes. The bars give a meaningful Q, W, ΔU picture.
+- Figures: the energy-balance figure is clear (arrows with labels, sign rule) and the work-sign figure supports the sign convention; colour is not alone.
+- The worked example has seven stages, one step each, with a limiting-case reasonableness check.
+- Find the error, siirto (hints, mistakes) and check-2 (numeric) are sound; the common-mistake values match real errors.
+- The exit ticket tests sign and isolated system, the core ideas.
+- Exercises were not judged (reviewed apart). Finnish was not judged (en run).
