@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d35ad8a443dee203
+CONTENT-HASH: a7a4cf2fd060c9aa
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sovella/solutions.md fy9-koe-s2-graph (Sovella s2 b) — the figure sits inside a closed solution and is not in the capture set; I judged it from its SVG source only (axes with arrowheads, LaTeX ticks, dashed read-off guides, points with white rings, fitted line in a different colour: all to NOTES §3). A browser was not available to render it. — add a capture of the opened solution next round.
-- [Minor] unit.md graph figure (Kuvaajat) — at 1280 px the graph stands beside two paragraphs but the column under it stays empty for a while (the unit ends with a list); acceptable, not a defect. Optional: none.
-- [Minor] unit.md "steps" figure — the captions inside the cards render at about 13 px on a phone; legible but the smallest text on the page; the right-hand grey notes are faint.
-- [Minor] unit.md Tehtäväsanat table — "määritä graafisesti" breaks as "graaf-/sesti" at 1280 px as well as on a phone; harmless.
+- [Minor] stage Tutki, Vastaus B (capture stage-tutki-1280) — the Sijoitus step is split: the bullet "Sijoitus: a = …" is followed by a separate bullet that holds only the display box `F = 64 kg · 1,111 m/s² = 7,1 N`, so an empty bullet dot floats beside the box — keep the two substitutions in one list item (or give the second a lead word) so no bare bullet remains.
+- [Minor] graph fy9-koe-s2-graph at 390 px — the point labels (font about 9 px on a phone) are small though legible; the figure is correct, no change needed unless a larger label size is cheap.
+- [Minor] theory figure "graph" — the first point (0; 0,4) sits on the axis, so it looks like a data point with no marker label; fine as illustrative data, the description already says "keksityt esimerkkiarvot".
 
 ## Checked
-- top-390, top-1280, intro-390, intro-1280 (hero: laptop with graph, paper with force diagram, clock, bottle; subject readable at 390 px, no text, palette ok).
-- Teoria 390 parts 1–4 and 1280 parts 2–3: steps figure (7 numbered cards), display formulas, task-word table, k = Δx/Δt graph (axes with units, points distinct from fitted line, dashed read-off lines, labels legible).
-- Esimerkit 390 part 1 (staged example opening), contact sheets 1–5 and 8 (Pohdinta, Ennusta, Tutki, Sovella sets, Tehtävät, Testaa ja arvioi, teacher notes at 390 and 1280): no clipping, overflow or red KaTeX seen.
-- Not opened at full size: the later Sovella 390/1280 parts (triaged on the contact sheets only) and the opened s2-graph solution.
+- Contact sheets 1, 2, 3, 5; top and opening at 390 and 1280 (hero: clear, restrained, palette consistent, force arrows red on the sketch).
+- Figures rendered at readable size: steps (390), graph (390 and 1280, from the theory page), fy9-koe-s2-graph (390 and 1280, rendered from the preview page with every box open; no separate capture of the opened s2 solution exists, so I rendered the element; checked its geometry against the data: axis scale, line intercept about 0,41 Ω, slope 2,49 Ω/m, read points (0,2; 0,91) and (1,0; 2,90) on the line, units on both axes, data markers distinct from the fitted line, no label overlaps).
+- stage-tutki-1280, stage-selita-1280-2 (formula, table, figure beside text), stage-sovella-1280-1 (worked example start).
+- Not opened one by one: the long runs of sovella and tarkista parts; they were triaged on the contact sheets (solutions, hints and formulas fit their cards, no clipping seen).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

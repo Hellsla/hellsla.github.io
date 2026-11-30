@@ -1,13 +1,36 @@
-VERDICT: FAIL
-CONTENT-HASH: d35ad8a443dee203
+VERDICT: PASS
+CONTENT-HASH: a7a4cf2fd060c9aa
 
 ## Blocking
-1. **A, fy9-koe-s2 a (Vastuslangan resistiivisyys).** The wire is constantan, the alloy chosen because its resistivity hardly depends on temperature (temperature coefficient of order $10^{-5}\,\tfrac{1}{\text{K}}$, against about $4\cdot 10^{-3}\,\tfrac{1}{\text{K}}$ for copper). The model answer ("lanka lämpenisi ja sen resistiivisyys kasvaisi kesken sarjan … Myöhemmin mitatut resistanssit olisivat liian suuria … virhe olisi systemaattinen"), hint 2 ("Metallin resistiivisyys muuttuu lämpötilan mukana") and both rubric details (error_sources, conclusion) make Joule heating the significant systematic error. For constantan that is wrong: a few tens of kelvins change $R$ by well under $1\,\%$. A student who knows this, and says the precaution matters little here, loses points. Fix one way: change the wire to a metal whose resistivity changes clearly with temperature (rescale the data, the answer, answers.py, the figure and the reasonableness value), or keep constantan and rewrite a) so the answer says the precaution matters for most metals, while constantan was chosen because its resistivity barely changes. Make the hint, the model answer and the rubric agree.
+- None. The round-1 item (s2 a, constantan and Joule heating) is fixed. The task now asks why constantan was chosen over copper. The model answer, the hints and both rubric details give the right reasons. Constantan's resistivity is about 30 times copper's ($4{,}9\cdot 10^{-7}$ against $1{,}7\cdot 10^{-8}\,\Omega\cdot\text{m}$), so it gives a few ohms against $0{,}02$–$0{,}1\,\Omega$ for copper, well above the contact resistance and the meters' resolution. Its resistivity also changes very little with temperature.
 
 ## Polish
-- s2 c Sijoitus: $2{,}49 \cdot 1{,}96\cdot 10^{-7} = 4{,}88\cdot 10^{-7}$ with the numbers as written; the text gives $4{,}89$ (from the unrounded $A$). Write $A = 1{,}963\cdot 10^{-7}\,\text{m}^2$ or $4{,}88$. The final $4{,}9\cdot 10^{-7}\,\Omega\cdot\text{m}$ is unchanged.
-- s1 Hyväksytään myös: $214\,\text{W}$ "jos tarkkuutta perustellaan a-kohdan tuloksella". The limiting value is $18\,\text{N}$, so that reason is wrong. Accept the extra figure as tolerated, without calling it a justification. s3 c ($1{,}45\,\text{W}$ justified by $15{,}0\,\text{K}$, while $0{,}50\,\text{kg}$ has two figures) works the same way.
-- s2 c Järkevyys: "$1\,\text{m}$ … noin $2{,}5\,\Omega$, mikä vastaa kulmakerrointa" is circular, because it repeats $k$. The comparison with the table value is the real check.
+- s1 Hyväksytään myös (not changed since round 1): it accepts $214\,\text{W}$ "jos tarkkuutta perustellaan a-kohdan tuloksella". The limiting value is $18\,\text{N}$, so that reason is wrong, and calling it a justification contradicts the rubric detail ($210\,\text{W}$, two figures). Accept the extra figure as tolerated instead. s3 c ($1{,}45\,\text{W}$ justified by $15{,}0\,\text{K}$) has the same problem in a milder form.
+- s2 `links.math` and `skills` name fy5-9 (*Jousivärähtelijä ja heiluri*), which has nothing to do with this task. fy1-4 or fy6-3 would fit.
 
 ## Checked
-One script recomputed every number with my own formulas and compared it with answers.py and the texts: the worked example, the hook and interpret task ($71\,\text{N}$), the time plan, the slope figure's scale, all 24 review-test items with their mistake values, check-2, and s1 a–e, s2 (fit $k = 2{,}49\,\tfrac{\Omega}{\text{m}}$, $b = 0{,}41\,\Omega$), s3 c, s4 b. All agree. Also checked: options and feedback, significant figures, the conditions of each law, the net-transfer and internal-energy wording, the FY1–FY8 scope, rubric sums and criteria. The hash was the same at the start and the end.
+One script recomputed every number with my own formulas and compared each with the texts and with answers.py, and all agree:
+- the worked example ($4{,}73\,\text{kWh}$)
+- the hook and the interpret task ($71\,\text{N}$; B's $7{,}1\,\text{N}$ gives $0{,}11\,\text{m/s}^2$)
+- the time plan ($310 + 50 = 360\,\text{min}$)
+- the slope figure's pixel scale ($0{,}62\,\text{m/s}$, points $(1{,}0;\ 1{,}02)$ and $(5{,}0;\ 3{,}50)$)
+- pred 1–6
+- all 24 review-test items, every mistake value included (91,2 nm and 364,7 nm, 58,75° and 30,08°, 11,57 m/s, 2251 kJ, and the rest)
+- check-2
+- s1 a–e ($36{,}2\,\text{kJ}$, $134\,\text{W}$, $210\,\text{W}$, $260\,\text{kJ}$, $12\,\%$)
+- s2: least-squares fit $k = 2{,}49\,\tfrac{\Omega}{\text{m}}$, $b = 0{,}41\,\Omega$; line values $0{,}91$ and $2{,}90\,\Omega$; $A = 1{,}963\cdot 10^{-7}\,\text{m}^2$; $\rho = 4{,}89\cdot 10^{-7}$; the single-point value $8{,}9\cdot 10^{-7}\,\Omega\cdot\text{m}$
+- s3 c ($1{,}5\,\text{W}$; the mug at about $50\,\text{W}$)
+- s4 b ($86\,\%$, $97\,\text{s}$, the meter step about $2\,\%$)
+
+The round-1 polish on s2 c (the $4{,}89$ substitution and the circular reasonableness check) is done.
+
+Also checked:
+- each law's stated conditions ($a = 2s/t^2$, $Q = cm\Delta T$, $p \propto T$ at constant $V$, momentum in a short collision, melting of a pure substance at constant pressure)
+- the guardrail wording: internal energy instead of "lämmöksi", net transfer, bonds inside molecules, food energy
+- the systematic and random errors in s2 d and s4 c
+- every option and its feedback (exactly one option correct each time)
+- the significant figures and their stated reasons
+- the FY1–FY8 scope
+- the rubric sums (s1 15, s2 16, s3 14, s4 16 points) and that each criterion asks only for what its task gives
+
+The unit hash was a7a4cf2fd060c9aa at both the start and the end.

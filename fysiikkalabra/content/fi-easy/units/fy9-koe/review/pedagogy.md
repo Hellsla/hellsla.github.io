@@ -1,14 +1,18 @@
-VERDICT: PASS
+VERDICT: FAIL
 CONTENT-HASH: 8aad7ea09a5366aa
 
-Blocking: none.
+Blocking:
+1. Sovella s2 b, wrong term. The criterion of part b says R is "suoraan verrannollinen L:ään lisättynä vakiolla". Proportional means a line through the origin, and with an added constant it is not proportional. The hint says the form is "y = kx", which is the same slip. Part d then has the student explain why the fitted line misses the origin. Fix: in the criterion write "R on lineaarinen L:n funktio: suora, jonka kulmakerroin on ρ/A". In hint 2 write "R = ρL/A on suoran yhtälö, jonka kulmakerroin on ρ/A" and drop "y = kx". Keep the intercept for part d.
 
-Polish: none.
+Polish:
+- s2 a asks to compare copper and constantan, but gives no resistivity values. The student must look them up, and hint 1 does not say where. Add "Katso arvot MAFY-taulukosta" to hint 1.
+- s2 b hint 3 ("Älä pakota suoraa origon kautta") gives away part d's finding. Move the sentence to part d's hints or reword it neutrally.
+- s2 fi-easy words not explained at first use: kosketusresistanssi, erotuskyky, systemaattinen virhe, ja "sovite". Add a short gloss in the task text or the hints.
 
 Checked:
-- Kulmakerroin: the display formula now reads k = Δx/Δt, matching the (t, x) graph, its aria-label (Δt = 4,0 s, Δx = 2,48 m) and the key concept. The text explains why Δx is vertical and Δt horizontal and gives the general rule in words. This removes the earlier x/y mix-up and does not give the student a new jump. The key-concept explanation in plain words suits S2 readers.
-- Hook: Aino and Eetu now solve the electric-scooter task (64 kg, 20 km/h, 5,0 s), the same task as the Tutki stage "Kaksi vastausta, yksi tehtävä", so the hook, pred-3 (64 · 1,1 vs 1,111) and the interpret task agree. The hook gives no answer and names no missing step. The question "Miksi pisteet eroavat?" is short and open, and it is argued before the evidence. Numbers are consistent: 5,56 m/s over 5 s gives about 1,11 m/s², and the force is 71 N.
-- Learning path: Pohdinta, then six prediction checks with misconception-based distractors and feedback that repairs each one, Tutki (scoring two answers by a rubric, with observable criteria), Teoria, a staged seven-step example, the diagnostic test, three checks and the exit ticket. Workload fits 75 min, and teacher.md plans it minute by minute.
-- teacher.md: the reference to the long task now names "Lanka ja sen resistanssi", which exists in the Sovella set (s2). The old title is gone.
-- Sovella set: the tasks run from an authentic context to several connected parts, and the packet's practice.py check is OK. No formula name appears in a heading. Nothing in these changes touches it.
-- Finnish is plain and the sentences are short. Phone use is unchanged.
+- Hook and kulmakerroin (Δx/Δt with an explanation of the axes): fine. The hook matches the Tutki task and pred-3. Nothing is disclosed before the student acts.
+- teacher.md names the new long task correctly.
+- s2 is an authentic and unfamiliar situation. It has a data table and four connected parts of rising demand: reason about the material, build the graph, read the slope and get the resistivity, then explain the intercept. No prompt names the formula. The hints go from a nudge to a step.
+- Numbers checked. Slope 2,49 Ω/m and intercept 0,41 Ω fit all six points. A = 1,963·10⁻⁷ m². ρ = 4,89·10⁻⁷ Ω·m, about 2 % from the table value. The shortest wire gives RA/L ≈ 8,9·10⁻⁷ Ω·m, so the model answer to d is right. The rubric is fair and specific, and no points go for irrelevant things. The common mistakes are real, including the origin-forcing and R/L ones. The workload is fitting: part c is the long part.
+- Solution: it keeps the seven steps, with symbols before numbers and a reasonableness check. The "Hyväksytään myös" range is sensible.
+- Rest of the unit (six predictions with misconception-based distractors, 75 min plan) unchanged from the passed version.
