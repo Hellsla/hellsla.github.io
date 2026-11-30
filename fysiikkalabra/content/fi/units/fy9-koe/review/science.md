@@ -1,8 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: aea8b9bdd3ef3c80
+VERDICT: FAIL
+CONTENT-HASH: d35ad8a443dee203
 
-Delta (2026-11-30): only one link, `[Abitti 2 -ohje](tvt-abitti2.html)`, added at the end of the last paragraph of "Sähköinen koe" after the advice to practise with the exam programs. It is a pointer only: it states nothing about the guide and adds or changes no physics, mathematics, number or exam-structure claim; the rest of the unit is unchanged.
+## Blocking
+1. **A, fy9-koe-s2 a (Vastuslangan resistiivisyys).** The wire is constantan, the alloy chosen because its resistivity hardly depends on temperature (temperature coefficient of order $10^{-5}\,\tfrac{1}{\text{K}}$, against about $4\cdot 10^{-3}\,\tfrac{1}{\text{K}}$ for copper). The model answer ("lanka lämpenisi ja sen resistiivisyys kasvaisi kesken sarjan … Myöhemmin mitatut resistanssit olisivat liian suuria … virhe olisi systemaattinen"), hint 2 ("Metallin resistiivisyys muuttuu lämpötilan mukana") and both rubric details (error_sources, conclusion) make Joule heating the significant systematic error. For constantan that is wrong: a few tens of kelvins change $R$ by well under $1\,\%$. A student who knows this, and says the precaution matters little here, loses points. Fix one way: change the wire to a metal whose resistivity changes clearly with temperature (rescale the data, the answer, answers.py, the figure and the reasonableness value), or keep constantan and rewrite a) so the answer says the precaution matters for most metals, while constantan was chosen because its resistivity barely changes. Make the hint, the model answer and the rubric agree.
 
-Blocking: none.
+## Polish
+- s2 c Sijoitus: $2{,}49 \cdot 1{,}96\cdot 10^{-7} = 4{,}88\cdot 10^{-7}$ with the numbers as written; the text gives $4{,}89$ (from the unrounded $A$). Write $A = 1{,}963\cdot 10^{-7}\,\text{m}^2$ or $4{,}88$. The final $4{,}9\cdot 10^{-7}\,\Omega\cdot\text{m}$ is unchanged.
+- s1 Hyväksytään myös: $214\,\text{W}$ "jos tarkkuutta perustellaan a-kohdan tuloksella". The limiting value is $18\,\text{N}$, so that reason is wrong. Accept the extra figure as tolerated, without calling it a justification. s3 c ($1{,}45\,\text{W}$ justified by $15{,}0\,\text{K}$, while $0{,}50\,\text{kg}$ has two figures) works the same way.
+- s2 c Järkevyys: "$1\,\text{m}$ … noin $2{,}5\,\Omega$, mikä vastaa kulmakerrointa" is circular, because it repeats $k$. The comparison with the table value is the real check.
 
-Polish: none.
+## Checked
+One script recomputed every number with my own formulas and compared it with answers.py and the texts: the worked example, the hook and interpret task ($71\,\text{N}$), the time plan, the slope figure's scale, all 24 review-test items with their mistake values, check-2, and s1 a–e, s2 (fit $k = 2{,}49\,\tfrac{\Omega}{\text{m}}$, $b = 0{,}41\,\Omega$), s3 c, s4 b. All agree. Also checked: options and feedback, significant figures, the conditions of each law, the net-transfer and internal-energy wording, the FY1–FY8 scope, rubric sums and criteria. The hash was the same at the start and the end.
