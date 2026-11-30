@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d06159c5c8e4e088
+CONTENT-HASH: 3475dab96fa14cf3
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas — the removed colour legend leaves the field arrows, +Q/-Q and W identified only by labels on the canvas; this is enough (colour never alone), no change needed.
+- [Minor] example stage 5, `6750 W` has no thin-space grouping or significant-figure note; harmless since stage 6 states the rounding (6,8 kW).
 
 ## Checked
-- delta round 1: top-390, intro-1280 (hero), sim-390, sim-1280, fig-2-390 (rakenne), fig-4-390 (eriste). The legend line removed from sim.js leaves no gap; labels (E, +Q, -Q, d, U, Q, W) are LaTeX and legible; no clipping or overflow; the teacher-approved pictures render cleanly. The lesson text was not changed beyond the figure approvals.
+- delta round 2: only the worked example's Tulos stage changed (6,75 J, three and two significant figures). Opened example-390-1 and example-390-2: stages 5-7 render cleanly; 6,75 J is consistent between substitution, result and check (stage 7); LaTeX units with thin spaces, decimal comma, no clipping or overflow. Surrounding layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
