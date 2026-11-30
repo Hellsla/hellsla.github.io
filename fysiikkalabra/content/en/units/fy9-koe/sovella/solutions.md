@@ -59,9 +59,9 @@
 ## fy9-koe-s2
 
 ### a)
-**Find:** why the current is switched on through the wire only for the time of each reading
-**Principle:** When a current flows through a conductor, the power $P = I^2R$ is produced in it and heats it. The resistivity of a metal increases as the temperature rises.
-**Model answer:** If the current flowed for the whole measurement, the wire would warm up and its resistivity would increase in the middle of the series. The resistances measured later would be too large, and the error would be systematic: it would grow as the measurement proceeds and would not average out. When the current is switched on only for the reading, the wire stays close to room temperature and all readings correspond to the same temperature.
+**Find:** why a constantan wire was chosen for the measurement and not a copper wire
+**Principle:** The resistance of a wire $R = \rho\,\tfrac{L}{A}$ is the greater, the greater the resistivity $\rho$ of the material. The resistance to be measured must be clearly greater than the contact resistance and the resolution of the meters.
+**Model answer:** The resistivity of constantan is about $5\cdot 10^{-7}\,\Omega\cdot\text{m}$, about 30 times that of copper ($\approx 1.7\cdot 10^{-8}\,\Omega\cdot\text{m}$). A wire of the same thickness and $0.2$–$1.2\,\text{m}$ long therefore has a resistance of a few ohms when made of constantan, but only about $0.02$–$0.1\,\Omega$ when made of copper. The resistance of a copper wire would be lost in the contact resistance of the clips and leads and in the resolution of the meters. In addition, the resistivity of constantan changes very little with temperature, so the heating caused by the current does not change the readings. The resistivity of copper, in contrast, increases as the temperature rises.
 
 ### b)
 **Find:** a graph whose points lie on a straight line, and a line fitted to it
@@ -139,10 +139,10 @@
 **Principle:** By the model $R = \rho\,\tfrac{L}{A}$ the slope of the line is $k = \tfrac{\rho}{A}$. The slope is read from the fitted line and not from single points, because the line collects the information of all the measurements.
 **Reading the graph:** Two points far apart are read from the line: $(0.200\,\text{m};\ 0.91\,\Omega)$ and $(1.000\,\text{m};\ 2.90\,\Omega)$. The slope is $k = \tfrac{\Delta R}{\Delta L}$.
 **Formula:** $k = \dfrac{\rho}{A}$, so $\rho = kA$, and with the area of a circular cross-section $A = \dfrac{\pi d^2}{4}$ we get $\rho = k\,\dfrac{\pi d^2}{4}$
-**Conversions:** $d = 0.50\,\text{mm} = 0.50\cdot 10^{-3}\,\text{m}$, so $A = \dfrac{\pi\,(0.50\cdot 10^{-3}\,\text{m})^2}{4} = 1.96\cdot 10^{-7}\,\text{m}^2$.
-**Substitution:** $k = \dfrac{2.90\,\Omega - 0.91\,\Omega}{1.000\,\text{m} - 0.200\,\text{m}} = \dfrac{1.99\,\Omega}{0.800\,\text{m}} = 2.49\,\tfrac{\Omega}{\text{m}}$ and $\rho = 2.49\,\tfrac{\Omega}{\text{m}} \cdot 1.96\cdot 10^{-7}\,\text{m}^2 = 4.89\cdot 10^{-7}\,\Omega\cdot\text{m}$
+**Conversions:** $d = 0.50\,\text{mm} = 0.50\cdot 10^{-3}\,\text{m}$, so $A = \dfrac{\pi\,(0.50\cdot 10^{-3}\,\text{m})^2}{4} = 1.963\cdot 10^{-7}\,\text{m}^2$.
+**Substitution:** $k = \dfrac{2.90\,\Omega - 0.91\,\Omega}{1.000\,\text{m} - 0.200\,\text{m}} = \dfrac{1.99\,\Omega}{0.800\,\text{m}} = 2.49\,\tfrac{\Omega}{\text{m}}$ and $\rho = 2.49\,\tfrac{\Omega}{\text{m}} \cdot 1.963\cdot 10^{-7}\,\text{m}^2 = 4.89\cdot 10^{-7}\,\Omega\cdot\text{m}$
 **Answer:** $\rho \approx 4.9\cdot 10^{-7}\,\Omega\cdot\text{m}$, two significant figures, because the diameter is given with two. Unit: $\tfrac{\Omega}{\text{m}}\cdot\text{m}^2 = \Omega\cdot\text{m}$.
-**Reasonableness:** The result is close to the table value of constantan, about $5\cdot 10^{-7}\,\Omega\cdot\text{m}$, and its order of magnitude suits an alloy: it is many times the value for copper. Also, a $1\,\text{m}$ long wire of $0.20\,\text{mm}^2$ has a resistance of about $2.5\,\Omega$, which matches the slope of the graph.
+**Reasonableness:** The result is close to the constantan value $5.0\cdot 10^{-7}\,\Omega\cdot\text{m}$ in the table of the chapter *Resistance and Ohm's law*: the difference is about $2\,\%$, which fits within the uncertainty of reading the graph. The order of magnitude suits an alloy: it is many times the value for copper.
 
 ### d)
 **Find:** why the line does not pass through the origin and whether it affects the result of part c

@@ -20,7 +20,7 @@
 - Pitkissä tehtävissä pari voi ratkaista saman tehtävän ja pisteyttää toistensa vastaukset ennen mallivastauksen avaamista.
 
 ## Eriyttäminen
-- **Nopeat.** Laskutehtäviä jo tunnilla; sen jälkeen pitkä tehtävä *Vastuslangan resistiivisyys* kuvaajaohjelmalla ja kuvakaappaus vastaukseen.
+- **Nopeat.** Laskutehtäviä jo tunnilla; sen jälkeen pitkä tehtävä *Lanka ja sen resistanssi* kuvaajaohjelmalla ja kuvakaappaus vastaukseen.
 - **Hitaat.** Ennusta-tehtävät yhdessä parin kanssa, kertaustestistä tunnilla monivalinnat neljästä moduulista ja loput kotona, ja yhteinen tarkistuslista seitsemästä vaiheesta esillä koko tunnin.
 - **Suomi toisena kielenä.** Tämä selkosuomen versio näyttää alussa tärkeät käsitteet. Käy ne läpi ennen Tutki-vaihetta ja pyydä opiskelijoita käyttämään niitä omissa vastauksissaan.
 

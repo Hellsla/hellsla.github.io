@@ -59,9 +59,9 @@
 ## fy9-koe-s2
 
 ### a)
-**Kysytty:** miksi virta kytketään langan läpi vain kunkin lukeman ajaksi
-**Periaate:** Kun virta kulkee johtimen läpi, siinä syntyy teho $P = I^2R$, joka lämmittää johdinta. Metallin resistiivisyys kasvaa lämpötilan noustessa.
-**Mallivastaus:** Jos virta kulkisi koko mittauksen ajan, lanka lämpenisi ja sen resistiivisyys kasvaisi kesken sarjan. Myöhemmin mitatut resistanssit olisivat liian suuria, ja virhe olisi systemaattinen: se kasvaisi mittauksen edetessä eikä keskiarvoistuisi pois. Kun virta kytketään vain lukeman ajaksi, lanka pysyy lähes huoneenlämpöisenä ja kaikki lukemat vastaavat samaa lämpötilaa.
+**Kysytty:** miksi mittaukseen valittiin konstantaanilanka eikä kuparilanka
+**Periaate:** Langan resistanssi $R = \rho\,\tfrac{L}{A}$ on sitä suurempi, mitä suurempi on aineen resistiivisyys $\rho$. Mitattavan resistanssin pitää olla selvästi suurempi kuin kosketusresistanssi ja mittarien erotuskyky.
+**Mallivastaus:** Konstantaanin resistiivisyys on noin $5\cdot 10^{-7}\,\Omega\cdot\text{m}$, noin 30 kertaa kuparin ($\approx 1{,}7\cdot 10^{-8}\,\Omega\cdot\text{m}$). Samanpaksuisen $0{,}2$–$1{,}2\,\text{m}$ pitkän langan resistanssi on siksi konstantaanilla muutaman ohmin, mutta kuparilla vain noin $0{,}02$–$0{,}1\,\Omega$. Kuparilangan resistanssi hukkuisi pihtien ja johtojen kosketusresistanssiin sekä mittarien erotuskykyyn. Lisäksi konstantaanin resistiivisyys muuttuu lämpötilan mukana hyvin vähän, joten virran aiheuttama lämpeneminen ei muuta lukemia. Kuparilangan resistiivisyys sen sijaan kasvaa lämpötilan noustessa.
 
 ### b)
 **Kysytty:** kuvaaja, jonka pisteet asettuvat suoralle, ja siihen sovitettu suora
@@ -139,10 +139,10 @@
 **Periaate:** Mallin $R = \rho\,\tfrac{L}{A}$ mukaan suoran kulmakerroin on $k = \tfrac{\rho}{A}$. Kulmakerroin luetaan sovitetulta suoralta eikä yksittäisistä pisteistä, koska suora kokoaa kaikkien mittausten tiedon.
 **Kuvaajan lukeminen:** Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä: $(0{,}200\,\text{m};\ 0{,}91\,\Omega)$ ja $(1{,}000\,\text{m};\ 2{,}90\,\Omega)$. Kulmakerroin on $k = \tfrac{\Delta R}{\Delta L}$.
 **Kaava:** $k = \dfrac{\rho}{A}$, josta $\rho = kA$, ja ympyräpoikkileikkauksen alalla $A = \dfrac{\pi d^2}{4}$ saadaan $\rho = k\,\dfrac{\pi d^2}{4}$
-**Muunnokset:** $d = 0{,}50\,\text{mm} = 0{,}50\cdot 10^{-3}\,\text{m}$, joten $A = \dfrac{\pi\,(0{,}50\cdot 10^{-3}\,\text{m})^2}{4} = 1{,}96\cdot 10^{-7}\,\text{m}^2$.
-**Sijoitus:** $k = \dfrac{2{,}90\,\Omega - 0{,}91\,\Omega}{1{,}000\,\text{m} - 0{,}200\,\text{m}} = \dfrac{1{,}99\,\Omega}{0{,}800\,\text{m}} = 2{,}49\,\tfrac{\Omega}{\text{m}}$ ja $\rho = 2{,}49\,\tfrac{\Omega}{\text{m}} \cdot 1{,}96\cdot 10^{-7}\,\text{m}^2 = 4{,}89\cdot 10^{-7}\,\Omega\cdot\text{m}$
+**Muunnokset:** $d = 0{,}50\,\text{mm} = 0{,}50\cdot 10^{-3}\,\text{m}$, joten $A = \dfrac{\pi\,(0{,}50\cdot 10^{-3}\,\text{m})^2}{4} = 1{,}963\cdot 10^{-7}\,\text{m}^2$.
+**Sijoitus:** $k = \dfrac{2{,}90\,\Omega - 0{,}91\,\Omega}{1{,}000\,\text{m} - 0{,}200\,\text{m}} = \dfrac{1{,}99\,\Omega}{0{,}800\,\text{m}} = 2{,}49\,\tfrac{\Omega}{\text{m}}$ ja $\rho = 2{,}49\,\tfrac{\Omega}{\text{m}} \cdot 1{,}963\cdot 10^{-7}\,\text{m}^2 = 4{,}89\cdot 10^{-7}\,\Omega\cdot\text{m}$
 **Vastaus:** $\rho \approx 4{,}9\cdot 10^{-7}\,\Omega\cdot\text{m}$, kaksi merkitsevää numeroa, koska halkaisija on annettu kahdella numerolla. Yksikkö: $\tfrac{\Omega}{\text{m}}\cdot\text{m}^2 = \Omega\cdot\text{m}$.
-**Järkevyys:** Tulos on lähellä konstantaanin taulukkoarvoa, noin $5\cdot 10^{-7}\,\Omega\cdot\text{m}$, ja sen suuruusluokka sopii seosmetalleille: se on moninkertainen kuparin arvoon verrattuna. Lisäksi $1\,\text{m}$ pitkän, $0{,}20\,\text{mm}^2$:n langan resistanssi on noin $2{,}5\,\Omega$, mikä vastaa kuvaajan kulmakerrointa.
+**Järkevyys:** Tulos on lähellä luvun *Resistanssi ja Ohmin laki* taulukon konstantaaniarvoa $5{,}0\cdot 10^{-7}\,\Omega\cdot\text{m}$: ero on noin $2\,\%$, ja se mahtuu kuvaajan lukemisen epävarmuuteen. Suuruusluokka sopii seosmetallille: se on moninkertainen kuparin arvoon verrattuna.
 
 ### d)
 **Kysytty:** miksi suora ei kulje origon kautta ja vaikuttaako se c-kohdan tulokseen

@@ -175,31 +175,31 @@
     },
     {
       "id": "fy9-koe-s2",
-      "title": "Resistivity of a resistance wire",
+      "title": "A wire and its resistance",
       "source": "example",
       "source_note": "The data show scatter like a measurement, but it is not a measurement.",
-      "text": "Students investigate the resistivity of a constantan wire. The diameter of the wire, measured with a micrometer, is $d = 0.50\\,\\text{mm}$. The wire is stretched along a tape measure, and its resistance $R$ is measured with an ammeter and a voltmeter at six lengths $L$ between clips fixed to the ends of the wire. The current is switched on through the wire only for the time of each reading.\n\n| $L\\ (\\text{m})$ | $R\\ (\\Omega)$ |\n|---|---|\n| $0.200$ | $0.91$ |\n| $0.400$ | $1.38$ |\n| $0.600$ | $1.93$ |\n| $0.800$ | $2.39$ |\n| $1.000$ | $2.92$ |\n| $1.200$ | $3.38$ |",
+      "text": "Students investigate the resistivity of a constantan wire. The diameter of the wire, measured with a micrometer, is $d = 0.50\\,\\text{mm}$. The wire is stretched along a tape measure, and its resistance $R$ is measured with an ammeter and a voltmeter at six lengths $L$ between clips fixed to the ends of the wire.\n\n| $L\\ (\\text{m})$ | $R\\ (\\Omega)$ |\n|---|---|\n| $0.200$ | $0.91$ |\n| $0.400$ | $1.38$ |\n| $0.600$ | $1.93$ |\n| $0.800$ | $2.39$ |\n| $1.000$ | $2.92$ |\n| $1.200$ | $3.38$ |",
       "parts": [
         {
           "id": "a",
           "kind": "word",
           "points": 2,
-          "text": "Why is the current switched on through the wire only for the time of each reading and not for the whole measurement?",
+          "text": "Why was a constantan wire chosen for the measurement and not a copper wire?",
           "hints": [
-            "What happens to a wire when a current flows through it for a long time? What power is produced in it?",
-            "The resistivity of a metal changes with temperature. How would the warming affect the resistances measured later?",
-            "Compare two measurements, one with the wire at room temperature and one with a warmed wire: which reading can be trusted?"
+            "Compare the resistivities of constantan and copper. Which wire has the greater resistance at the same length and thickness?",
+            "The measurement also contains the contact resistance of the clips and leads and the resolution of the meters. How large must the resistance of the wire be so that they do not dominate the result?",
+            "The wire warms up when a current flows. What would the warming do to the readings if the resistivity of the material depended strongly on temperature?"
           ],
           "criteria": [
             {
-              "key": "error_sources",
-              "points": 1,
-              "detail": "The current heats the conductor with the power $P = I^2R$, so the wire warms up and its temperature changes during the measurement."
-            },
-            {
               "key": "conclusion",
               "points": 1,
-              "detail": "Resistivity depends on temperature, so a warmed wire would give systematically wrong readings; with a short current the temperature stays close to room temperature."
+              "detail": "The resistivity of constantan is about $5\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$, about 30 times that of copper. So the resistance of a wire $0.2$–$1.2\\,\\text{m}$ long is a few ohms and clearly larger than the contact resistance and the resolution of the meter; for a copper wire it would be only about $0.02$–$0.1\\,\\Omega$."
+            },
+            {
+              "key": "assumptions",
+              "points": 1,
+              "detail": "The resistivity of constantan changes very little with temperature, so the heating caused by the current does not change the readings; for a copper wire the warming would change the resistance more."
             }
           ]
         },
@@ -207,7 +207,7 @@
           "id": "b",
           "kind": "graph",
           "points": 5,
-          "text": "Make a graph of the data whose points lie on a straight line, and fit a line to it.",
+          "text": "Make a graph of the data and fit a line to it.",
           "hints": [
             "The resistance depends on the length, the cross-sectional area and the material of the wire. Which of these changed in the measurement?",
             "The expression $R = \\rho\\dfrac{L}{A}$ has the form $y = kx$ when $\\rho$ and $A$ stay the same. Which quantities are then $y$ and $x$?",
@@ -273,7 +273,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "The result is compared with the table value of constantan, about $5\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$."
+              "detail": "The result is compared with the value $5.0\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$ in the table of the chapter *Resistance and Ohm's law*."
             }
           ]
         },
