@@ -173,3 +173,16 @@ ohjeen "puoli yksikköä"); testi mittaa.
 6. **Laajuus.** Vain FY9:n yksiköt (PR 1–2), vai myös FY1–FY8:n Sovella-sivut (PR 3)? Listavastaukset (61 kohtaa) mukaan myöhemmin?
 7. **Jatkokohdat** (≈17, edellisen kohdan tulos): ei kenttää (suositus), vai kenttä, jossa tarkistus vertaa mallin a-tulokseen?
 8. **Harjoituskoe**: vahvistus, että kenttiä ei tule myöskään harjoituskokeeseen (välitön oikein/väärin toimisi vihjeenä; suositus ei).
+
+## 6. Opettajan päätös (2026-11-30 tekijäsessiossa: "Hyväksyn kaikki")
+
+Tulkinta: opettaja hyväksyi suunnitelman ja jokaisen kysymyksen 1–8 suositellun vaihtoehdon A (vaihtoehdot B eivät ole mukana). Päätökset:
+1. Mallivastaus avautuu, kun tehtävän kaikki kentät on tarkistettu kerran tai oma ratkaisu on kirjoitettu.
+2. Ei uutta käyttöliittymätekstiä (taulukon 3 kaikki rivit olemassa olevia); `check_give_up` pois pitkistä tehtävistä.
+3. Ei tehtäväkohtaisia `mistakes`-arvoja (PR 4 jää pois).
+4. Kentät eivät kirjaudu valmentajan lokiin.
+5. Pelkät luvut eivät merkitse pitkää tehtävää tehdyksi.
+6. Laajuus: vain FY9:n yksiköt (PR 1–2); kurssien Sovella-sivut (PR 3) ja listavastaukset eivät kuulu tähän, ennen kuin opettaja erikseen pyytää.
+7. Jatkokohdat (≈17): ei kenttää.
+8. Harjoituskokeeseen ja esimerkkikokeisiin ei kenttiä.
+Toteutus (PR 1, malliyksikkö fy9-liike) tehdään yksin #926:n (40.2) jälkeen, uusi tekijäsessio, ja rebasoidaan sen päälle.
