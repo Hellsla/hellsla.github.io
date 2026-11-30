@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b2e495e2487ce941
-SCOPE: delta numbers,photo,teacher-figure,wording from 0f23ffb901818a30 base b3ee786
+CONTENT-HASH: 5138f0b6c5d52309
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Opening illustration (top-390, intro-1280) — a soft, shaded raster scene (teacher-approved figure), a little more polished than the flat-vector house style; no change asked, the phenomenon sits in the middle third and reads at 390 px.
+- [Minor] sim-390 / sim-1280 — the colour legend line under the simulation was removed; the canvas now explains orange only through the "hajoamattomia N" label, and the grey ring and the dashed law only in the Käyttöohje box (which describes them correctly). Fine under the "little text in the simulation" rule; no change asked.
 
 ## Checked
-- Delta: geiger-counter caption ("taustan vähentämisen jälkeen"), Aktiivisuus paragraph wording, example result 97,65 -> 97,6 MBq, and the two teacher-approved pictures (hero, ydin).
-- Opened top-390, intro-1280, fig-1-390 (hero), fig-2-390 (the ydin figure: three grids, orange/grey legend, N labels readable), example-390-1 and -2 (the chain now ends "≈ 97,6 MBq", the result and the reasonableness stage agree with three significant figures).
-- Layout survived: nothing clipped, chain rows aligned, units upright, decimal comma.
+- Delta: removal of the legend paragraph and the button label change ("Pysäytä" -> "Tauko") in sim.js, and the matching *Tauko* in the inquiry.json howto.
+- Opened sim-390 and sim-1280: the grid, graph, controls and readout are intact; nothing clipped; the order is controls, readout, closed boxes, lead text; maths in the labels renders (T_{1/2}, N_0, N : N_0 with a colon, decimal comma in the readout).
+- The howto wording is consistent with the button ("Käynnistä" / "Tauko"); the only change there is the word.
+- The rest of the page is unchanged since the earlier PASS and the layout checks are green.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
