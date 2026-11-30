@@ -16,10 +16,11 @@ E_food = W / eta                      # J, d
 share = E_food / 2200e3               # e: the share of a 2200 kJ chocolate bar (about 0.12, i.e. about 8 climbs)
 out.update({"fy9-koe-s1-a": dEp, "fy9-koe-s1-b": P_lift, "fy9-koe-s1-c": P, "fy9-koe-s1-d": E_food / 1000})
 
-# fy9-koe-s2: pendulum, L measured to the top of the bob; T^2 against L
-L = [0.200, 0.350, 0.500, 0.650, 0.800, 0.950]                # m
-t10 = [9.33, 12.08, 14.42, 16.41, 18.08, 19.72]                # s, ten periods
-T2 = [(x / 10) ** 2 for x in t10]                              # s^2
+# fy9-koe-s2: constantan wire, R against L; the slope k = rho/A
+L = [0.200, 0.400, 0.600, 0.800, 1.000, 1.200]                # m, wire length
+R = [0.91, 1.38, 1.93, 2.39, 2.92, 3.38]                       # ohm
+d_w = 0.50e-3                                                  # m, micrometer
+A_w = math.pi * d_w ** 2 / 4                                   # m^2, 1,96e-7
 
 
 def fit(x, y):
@@ -28,14 +29,13 @@ def fit(x, y):
     return k, my - k * mx
 
 
-k, b = fit(L, T2)                                              # s^2/m, s^2
-# the slope as read in the solution from two points of the drawn line at L = 0,100 m and 0,900 m
-y1, y2 = b + k * 0.100, b + k * 0.900
-k_read = (y2 - y1) / 0.800
-g_meas = 4 * math.pi ** 2 / k_read                             # c
-L_axis = -b / k                                                # d: where the line meets the L axis (about -0,015 m)
-g_point = 4 * math.pi ** 2 * L[0] / T2[0]                      # d: g from the first point alone (too small)
-out["fy9-koe-s2-c"] = g_meas
+k, b = fit(L, R)                                               # ohm/m, ohm (b about 0,41: contact resistances)
+# the slope as read in the solution from two points of the drawn line at L = 0,200 m and 1,000 m
+y1, y2 = b + k * 0.200, b + k * 1.000
+k_read = round((round(y2, 2) - round(y1, 2)) / 0.800, 2)      # 2,49 ohm/m
+rho = k_read * A_w                                             # c: about 4,9e-7 ohm m
+rho_point = R[0] * A_w / L[0]                                  # d: rho from the first point alone (too large)
+out["fy9-koe-s2-c"] = rho
 
 # fy9-koe-s3: tea in a vacuum flask
 c_w, m_t, dT, t_h = 4190.0, 0.50, 85.0 - 70.0, 6.0
@@ -53,6 +53,6 @@ res = 0.001 / E_kwh                                            # c: the energy m
 if __name__ == "__main__":
     import sys
     if "-v" in sys.argv:
-        print(dict(W_v=W_v, W=W, share=share, k=k, b=b, y1=y1, y2=y2, k_read=k_read, L_axis=L_axis, g_point=g_point,
-                   T=[x / 10 for x in t10], T2=T2, Q=Q, Q_k=Q_k, E_el=E_el, res=res))
+        print(dict(W_v=W_v, W=W, share=share, k=k, b=b, y1=y1, y2=y2, k_read=k_read, A_w=A_w, rho=rho, rho_point=rho_point,
+                    Q=Q, Q_k=Q_k, E_el=E_el, res=res))
     print(json.dumps(out))

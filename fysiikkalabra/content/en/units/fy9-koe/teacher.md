@@ -20,7 +20,7 @@
 - In the long problems a pair can solve the same problem and mark each other's answers before opening the model answer.
 
 ## Differentiation
-- **Fast students.** Calculation questions already in class; after that the long problem *The pendulum and the free-fall acceleration* with a graphing program and a screenshot in the answer.
+- **Fast students.** Calculation questions already in class; after that the long problem *Resistivity of a resistance wire* with a graphing program and a screenshot in the answer.
 - **Slower students.** The Predict questions together with a partner, the multiple-choice questions of four modules of the review test in class and the rest at home, and a shared checklist of the seven steps on display for the whole lesson.
 
 ## Exam details
