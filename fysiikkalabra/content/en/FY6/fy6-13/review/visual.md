@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8816662a5c358691
+CONTENT-HASH: d4498429fdb378fd
 
 ## Blocking
 
 ## Polish
-- [Minor] sim legend: the removed colour note leaves colour meaning to the labels (+Q, -Q, E, W), which suffice; no action.
+- [Minor] example stage 6 and 7: "6.75 J" and "6.8 kW" now sit beside "6750 W" in stage 5; consistent with the stated three and two significant figures, no action needed.
 
 ## Checked
-- Delta: sim.js legend line removed. Opened sim-390 and sim-1280: canvas, graph, controls and readout intact, no clipping or overflow, KaTeX labels and units correct, the lead text below still reads well.
-- Opened top-390, intro-1280, fig-1-390 (hero), fig-2-390 (capacitor structure), fig-3-390 (charging graphs): hero, capacitor and graph pictures render cleanly, readable, consistent palette (force/charge red, blue, field green).
+- Delta: the Answer line of the worked example (one line in lesson.md). Opened fy6-13-example-390-1 and -2: all seven stages render, the new answer wraps cleanly at 390 px, $6.75\,\text{J}$ and $6.8\,\text{kW}$ are KaTeX with upright units, the added sentence on significant figures reads naturally, the reasonableness stage still agrees (6.75 J). No figure changed; figures from the earlier pass untouched.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
