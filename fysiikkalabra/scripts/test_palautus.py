@@ -81,6 +81,7 @@ OPEN = "document.querySelectorAll('#exercises details.level').forEach((d) => { d
 
 
 def open_pad(pg, tid):
+    if pg.locator(f'[id="{tid}"].task-closed').count(): pg.click(f'[id="{tid}"] > h3 > .task-toggle')   # a review unit's long task is a closed row until its heading is pressed (work queue 40.2)
     pg.click(f'[id="{tid}"] .pad-open')
     pg.wait_for_selector(f'[id="{tid}"] .rich-text-editor')
 

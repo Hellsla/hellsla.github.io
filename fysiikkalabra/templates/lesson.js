@@ -1167,3 +1167,43 @@
   let again; document.addEventListener('toggle', (e) => { if (e.target.open) { clearTimeout(again); again = setTimeout(fitAll, 150); } }, true);
   if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', fitAll);
 })();
+
+/* Long tasks as closed rows (work queue 40.2, teacher 2026-11-29). A review unit's Tehtävät stage holds six or more
+   long tasks (practice.py: div.practice-task in #exercises), each a screen or more on a phone. With this script each
+   shows its heading only (number, title, points) and opens from it; opening one closes the others, so the set can be
+   seen and one chosen. No text is added and nothing opens them all at once (work queue 11, "Ei tehdä"). The markup is
+   untouched: without the script, in print, with ?ratkaisut=1 and on a page with the exam mode every task is open as
+   before. A link to a task or into one opens it; check_layout.py opens them for its open states. */
+(function () {
+  let all = false; try { all = new URLSearchParams(location.search).get('ratkaisut') === '1'; } catch (e) { /* no URL */ }
+  const tasks = [...document.querySelectorAll('#exercises div.practice-task.task-card[id]')].filter((t) => t.querySelector(':scope > h3'));
+  if (all || tasks.length < 2 || document.querySelector('[data-koetila], .koetila')) return;
+  const closed = (t) => t.classList.contains('task-closed');
+  const set = (t, open) => { t.classList.toggle('task-closed', !open); t.querySelector(':scope > h3 > .task-toggle').setAttribute('aria-expanded', String(open)); };
+  const show = (t, to) => {
+    tasks.forEach((x) => set(x, x === t));
+    if (window.flFitMath) window.flFitMath(t);
+    window.dispatchEvent(new Event('resize'));             // formulas and figures measure the width they now have
+    (to || t).scrollIntoView({ block: 'start' });          // the task above may have closed and moved this one
+  };
+  tasks.forEach((t) => {
+    const h = t.querySelector(':scope > h3');
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'task-toggle';
+    b.setAttribute('aria-label', h.textContent.replace(/\s+/g, ' ').trim());
+    h.prepend(b); h.classList.add('task-head');
+    h.addEventListener('click', (e) => {
+      const other = e.target.closest('button, a');
+      if (other && other !== b) { if (closed(t)) show(t); return; }   // Avaa isoksi on a closed task opens it too
+      if (closed(t)) show(t); else set(t, false);
+    });
+    set(t, false);
+  });
+  const toHash = () => {
+    let el = null; try { el = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) { /* not an id */ }
+    const t = el && el.closest('.practice-task');
+    if (t && tasks.includes(t) && closed(t)) show(t, el);
+  };
+  window.addEventListener('hashchange', toHash); toHash();
+  window.flOpenTasks = () => tasks.forEach((t) => set(t, true));   // check_layout.py: its open states see every task
+})();
+

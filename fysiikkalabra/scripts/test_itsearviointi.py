@@ -45,7 +45,7 @@ with sync_playwright() as pw:
                 tag = f"{lang} {w}px {page}"
                 c = b.new_context(viewport={"width": w, "height": h}); p = c.new_page(); errs = []; p.on("pageerror", lambda e: errs.append(str(e)))
                 p.goto(BASE + pre + page); p.wait_for_timeout(200)
-                p.evaluate("document.querySelectorAll('details').forEach(d => d.open = true)")
+                p.evaluate("document.querySelectorAll('details').forEach(d => d.open = true); if (window.flOpenTasks) window.flOpenTasks()")   # a review unit's long tasks are closed rows (work queue 40.2)
                 rub = p.locator(".rubric").first
                 n = rub.locator("fieldset.crit").count(); mx = int(rub.get_attribute("data-max"))
                 expect(f"{tag}: before any points it says to score the answer, up to {mx} p, and shows no 0 / {mx}", text(p, rub) == fmt(J["rubric_start"], max=mx) and f"0 / {mx}" not in text(p, rub), text(p, rub))
@@ -57,7 +57,7 @@ with sync_playwright() as pw:
                 vals = [int(i.get_attribute("value")) for i in second.locator("input").all()]
                 second.locator(f"input[value='{max(vals)}']").first.check(); p.wait_for_timeout(100)
                 expect(f"{tag}: the points chosen and the items left are shown", text(p, rub) == fmt(J["rubric_partial"], got=max(vals), max=mx, left=n - 2), text(p, rub))
-                p.reload(); p.wait_for_timeout(200); p.evaluate("document.querySelectorAll('details').forEach(d => d.open = true)")
+                p.reload(); p.wait_for_timeout(200); p.evaluate("document.querySelectorAll('details').forEach(d => d.open = true); if (window.flOpenTasks) window.flOpenTasks()")   # a review unit's long tasks are closed rows (work queue 40.2)
                 rub = p.locator(".rubric").first
                 expect(f"{tag}: after a reload the zero and the points are kept", rub.locator("fieldset.crit").first.locator("input[value='0']").first.is_checked() and text(p, rub) == fmt(J["rubric_partial"], got=max(vals), max=mx, left=n - 2), text(p, rub))
                 if w == 1280:   # keyboard: arrow keys move inside a group of radios

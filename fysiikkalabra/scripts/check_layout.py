@@ -293,8 +293,8 @@ OPEN = {
   "closed": "() => true",
   "hints": """() => { for (const g of document.querySelectorAll('.hints, .numeric, .activity, details.level > ol > li, .core-card > ol > li')) {
       const h = g.querySelector('details.hint'); if (h) h.open = true; const s = g.querySelector(':scope details.solution, :scope > details.solution'); if (s) s.open = true; }
-    document.querySelectorAll('details.fold, details.level').forEach((d) => { d.open = true; }); if (window.flFitMath) window.flFitMath(); return true; }""",
-  "open": """() => { document.querySelectorAll('details').forEach((d) => { d.open = true; });
+    document.querySelectorAll('details.fold, details.level').forEach((d) => { d.open = true; }); if (window.flOpenTasks) window.flOpenTasks(); if (window.flFitMath) window.flFitMath(); return true; }""",
+  "open": """() => { document.querySelectorAll('details').forEach((d) => { d.open = true; }); if (window.flOpenTasks) window.flOpenTasks();
     document.querySelectorAll('main [hidden]').forEach((e) => { if (!e.closest('#sim-root')) e.hidden = false; }); if (window.flFitMath) window.flFitMath(); return true; }""",
 }
 
