@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 77cc501e153fb632
+CONTENT-HASH: fe42f4bd4bdd96ab
 
 ## Blocking
 
 ## Polish
-- inquiry.json:422 — siirto's answer "vähintään" is given as $96\,\text{W}$ with the reason "two significant figures" only; the limit-value rounding rule (P7) is not addressed. Here 96 W is the safe statement (a lower bound that stays true; 97 W would overstate the minimum), but say so in one clause so the reader does not see a conflict with the "vähintään up" rule — add e.g. "pyöristetään alaspäin, jotta vähimmäisarvo pitää paikkansa".
-- inquiry.json:293 — johtopaatos model answer: "Stimuloitu emissio purkaa ylätasoa yhtä nopeasti kuin pumppaus täyttää sitä" omits spontaneous emission (pump = stimulated + spontaneous in the sim's model, which is why $P_\text{ulos} = 100\,\text{mW}\cdot(W\tau N_1 - N_2)$). Say "stimuloitu ja spontaani emissio yhdessä purkavat …" or "ylimääräisen pumppauksen".
+- inquiry.json siirto prompt — "Kuinka paljon lämpöä kuituun syntyy sekunnissa" makes heat sound like something produced in the fibre (guardrail: heat is energy in transfer). The physics is right, because the prompt already says the energy difference stays as internal energy. A tighter wording: "Kuinka suuri lämpöteho kuidusta on vähintään siirrettävä pois?"
+- lesson.md "Kvanttirakenteiden sovelluksia" / Tunneloituminen — saying flash memory is written "by tunnelling" holds for NAND (Fowler–Nordheim). NOR cells are programmed by hot-carrier injection. This is fine at this level (C); "esimerkiksi" would make it fully exact.
 
 ## Checked
-- Recomputed in one script (own formulas) every number of lesson.md and inquiry.json against lesson-answers.py: example $3{,}2\cdot10^{15}\,\tfrac{1}{\text{s}}$ and $633\,\text{nm}$; rate graph 2,04 / 2,68 / 3,27 $\cdot10^{15}$; pysähdys 2000 photons, $1{,}9\,\text{keV}$; $2{,}76\,\text{eV}$, difference $1{,}0\,\text{eV}$; CdSe 1,74 eV → 713 nm; quantum-dot energies 2,58…2,00 eV; virhe $1{,}3\cdot10^{25}$ vs $1{,}34\cdot10^{16}$, $5\,\text{MW}$; siirto 96,3 W, mistakes 87,9 and 1096 W; tarkistus-2 532 nm, mistakes 397 and 228 nm. All agree.
-- Sim model (sim.js) = lesson-answers.py = sim-spec = calc box: three-level $N_2 = \tfrac{W\tau}{1+W\tau}$, clamp at 55 %, threshold 1,22 W, outputs 12,5 / 35 / 80 / 125 / 170 mW; two-level $\tfrac{W\tau}{1+2W\tau}$ → 33,3 / 40,0 / 45,5 %; no mirrors 66,7 / 83,3 %, no beam. Continuous at threshold.
-- Experiments: levels and mirrors locked, only P varied; simState gives n2, inv, Pout; at 1,0 W $N_2 = 50\,\%$ gives inv 0 (strict inequality), matching "$N_2 \le 50\,\%$".
-- Predictions: exactly one correct option each; every distractor's feedback cites the right model values.
-- Figures: rate-graph points and line to scale (checked pixel coordinates); qdot radii ∝ diameter; inversion figure $N_2 > N_1$ with 694 nm ruby line.
-- Physics of theory: stimulated emission (copy of energy, direction, phase; incoming photon not absorbed), two-level limit 50 %, ruby three-level scheme and ms lifetime, cavity and threshold, semiconductor-laser caveat, quantum confinement qualitative and in scope; tunnelling optional; Nobel 2023 and 2025 statements correct.
-- Model limits stated in the sim's model box (steady state, model values, heating ignored, $\tau = 1{,}0\,\text{ms}$, 10 % threshold).
-- Checks, exit ticket and explain model answers agree with theory; worked example symbolic first, seven stages complete.
+- Round-1 fix: siirto 1000 W·(1070/976 − 1) = 96,31 W, rounded up to 97 W because it is an at-least value. Two significant figures, as in 1,0 kW. A tolerance of 2 % keeps 96 W inside. The mistakes 87,9 W and 1096 W are right, and so is hint 3 (1096,3 W). The solution is symbolic first, and its check (1,27 eV against 1,16 eV) is right.
+- One script recomputed every number in lesson-answers.py with my own formulas, and all of them agree: worked example 3,18·10^15 1/s and 633 nm, pysähdys 1,91 eV / 1,9 keV and 2,76 eV / 1,0 eV, misconception 1,91 and 3,06 eV, kertaus 1,96 eV, virhe 1,34·10^16 against 1,3·10^25 (≈5 MW), tarkistus-2 532 nm (mistakes 397 and 228 nm), quantum-dot energies 2,58–2,00 eV, bulk CdSe 713 nm, ruby lifetime ratio 3·10^5.
+- Rate equations in the sim: the three-level medium gives n2 = Wτ/(1+Wτ), clamped at 55 % at the threshold 1,22 W, with P_out 12,5 / 35 / 80 / 125 / 170 mW. The two-level medium gives Wτ/(1+2Wτ): 33,3 / 40,0 / 45,5 %. Without the mirrors there is inversion (66,7 / 83,3 %) and no beam. The sim.js code matches lesson-answers.py, sim-spec and the model and calc boxes.
+- The experiments lock levels and mirrors and vary P. The simState keys n2, inv and Pout exist. The koe-1 capture shows the initial state set correctly (N2 = 50 %, no beam at 1,0 W).
+- Predictions: each has exactly one correct option, and every distractor's feedback quotes the right model values. The johtopäätös model answer matches them (N2 ≤ 50 % at 1,0 W or less).
+- Theory: stimulated emission, why a two-level medium cannot exceed 50 % (equal rates of excitation and stimulated emission), the thermal-equilibrium statement, the threshold, and the semiconductor laser's bands stated separately. The causality is sound.
+- Rate graph drawn to scale: the points (405, 2,04), (532, 2,68) and (650, 3,27) and the line through the origin agree with the axes within 1 px. The quantum-dot radii are proportional to d.
+- tarkistus-1 and kvanttipisteet: one correct option each. The "kääntäen verrannollinen" distractor is properly refuted (×3 in d, only 2,58 → 2,00 eV).
+- Facts: the 2023 chemistry Nobel (quantum dots), the 2025 physics Nobel (macroscopic tunnelling and energy quantisation in circuits), ruby 694 nm, He–Ne 633 nm, cleaved facets as mirrors.
+- Scope: within FY8 "laser ja kvanttirakenteet"; tunnelling is optional, as the täsmennys allows.
