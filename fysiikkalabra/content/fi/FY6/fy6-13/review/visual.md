@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c7b3acf66fafb8be
+CONTENT-HASH: d06159c5c8e4e088
 
 ## Blocking
 
 ## Polish
-- [Minor] Pysähdy ja mieti box 1 answer — the changed sentence is long (about 40 words) with a nested parenthesis; fine, but could be split after "kasvaa" if the teacher wishes.
+- [Minor] sim canvas — the removed colour legend leaves the field arrows, +Q/-Q and W identified only by labels on the canvas; this is enough (colour never alone), no change needed.
 
 ## Checked
-batch delta review, round 3, scope only the 3 new Pysähdy ja mieti boxes: rendered the preview myself at 360 and 1280 px with Vastaus open (shot captures show them closed); no red KaTeX, no overflow, \tfrac fractions, \mu\text{F}, (20\,\text{V})^2 and mJ set correctly; wording natural.
+- delta round 1: top-390, intro-1280 (hero), sim-390, sim-1280, fig-2-390 (rakenne), fig-4-390 (eriste). The legend line removed from sim.js leaves no gap; labels (E, +Q, -Q, d, U, Q, W) are LaTeX and legible; no clipping or overflow; the teacher-approved pictures render cleanly. The lesson text was not changed beyond the figure approvals.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
