@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 3c966642f467015a
+CONTENT-HASH: 014baea53512adef
+SCOPE: delta simulation,teacher-figure,tests-weakened,wording from 3c966642f467015a base b3ee786
 
 ## Blocking
 - none
@@ -11,4 +12,9 @@ CONTENT-HASH: 3c966642f467015a
 - none
 
 ## Checked
-batch delta review round 2: fy8-13-theory-1280-2 (radon box beside photo), fy8-13-theory-1280-4/5 (dose-rate box under the inverse-square figure); box 1 (dose per mass) read in source; render clean; answers read in lesson.md ($\mu\text{Sv/h}$, $3{,}82\,\text{d}$ as maths).
+- sim-390, sim-1280: the removed note under the simulation leaves a clean layout; the button reads "Käynnistä aika" and, while running, "Tauko" (matches the Käyttöohje text in inquiry.json); canvas, readouts and labels are LaTeX, nothing clipped.
+- intro-1280 (new hero picture), fig-3-390 (painotus), fig-4-390 (etäisyys): the teacher-approved pictures are clear and legible, and the layout is intact.
+- Wording: "Tauko" replaces "Pysäytä" consistently in sim.js and in the howto; the howto sentence ends cleanly with no plain-text quantities.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

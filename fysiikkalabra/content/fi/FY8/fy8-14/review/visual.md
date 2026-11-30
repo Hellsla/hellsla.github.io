@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 1fdca8606a23b1d8
-SCOPE: delta simulation,teacher-figure,tests-weakened,wording from 81aa743a160500c4 base b3ee786
+CONTENT-HASH: 2e28ff7a0d878d83
+SCOPE: delta answers,experiment,numbers,teacher-figure,wording from 81aa743a160500c4 base cf550f6
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy8-14-sim-390 / exp-koe-1-390 — the "−15" tick of the image's y axis touches the detector ring at 390 px; nudge the axis label slightly right or shrink the ring margin.
-- [Minor] sim readout — "Koinsidensseja N = 0" appears both as the slider label and as the first readout line; one of them could carry another quantity (or be dropped).
+- [Minor] sim canvas, controls row — "Tauko" replaces "Pysäytä", which fits the button state, and the removed legend note is covered in Käyttöohje (orange photon, line between detectors); nothing further needed.
+- [Minor] sim-390 — the "Käynnistä keruu" button sits tight under the canvas (no gap); add a small margin in the shared sim component.
 
 ## Checked
-- fig-1..fig-5 at 390 px (replaced teacher-approved pictures: PET room, X-ray, PET ring, radiotherapy, paper gauge): clean, legible, consistent palette, no clipping, labels in LaTeX type.
-- sim-390, sim-1280: the removed note line leaves no gap; button reads "Käynnistä keruu" and the "Tauko" wording matches the inquiry howto.
-- intro-1280 (hero picture beside Tällä tunnilla opit), exp-koe-1-390 part 1 (sim inside the experiment, locked controls readable).
-- Diff: the sim.js and inquiry.json changes are wording only (Pysäytä → Tauko, note line removed); the wording is fluent and consistent.
+- sim-390, lab-1280 (simulation beside Koe 1), top-1280, fig-row-1280, contact-1 (opening and figures 1-6), fig-3-390.
+- Delta: "Pysäytä" to "Tauko" in sim.js and the howto text (button and text agree); the removed note under the canvas leaves no gap or clipping; the redrawn pictures (hero, PET, X-ray, radiotherapy, gauge) show clean in the captures, labels legible, in the palette, with no overlaps.
+- Round-1 fix commit 025d995 (hash moved after the packet): "772 MBq" answer and solution, "tai hiukkasen ja antihiukkasen annihilaatiossa" sentence read in source; notation and units correct, sentence reads fluently.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
