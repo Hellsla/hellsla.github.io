@@ -31,13 +31,13 @@
           "feedback": "This is the largest reading, not the mean. In the mean every measurement counts equally (chapter *Measuring and the reliability of a measurement*)."
         },
         {
-          "text": "$6.0\\,\\text{s}$",
-          "feedback": "This is the sum of the measurements. For the mean, the sum is divided by the number of measurements, $3$ (chapter *Measuring and the reliability of a measurement*)."
+          "text": "$2.0\\,\\text{s}$",
+          "feedback": "Correct: the mean is the sum divided by the number of measurements. The sum is $6.0\\,\\text{s}$, so the mean is $6.0\\,\\text{s} : 3 = 2.0\\,\\text{s}$.",
+          "correct": true
         },
         {
-          "text": "$2.0\\,\\text{s}$",
-          "feedback": "Correct: the mean is the sum divided by the number of measurements, $(2.0\\,\\text{s} + 2.2\\,\\text{s} + 1.8\\,\\text{s}) : 3 = 6.0\\,\\text{s} : 3 = 2.0\\,\\text{s}$.",
-          "correct": true
+          "text": "$6.0\\,\\text{s}$",
+          "feedback": "This is the sum of the measurements. For the mean, the sum is divided by the number of measurements, $3$ (chapter *Measuring and the reliability of a measurement*)."
         },
         {
           "text": "$0.4\\,\\text{s}$",
