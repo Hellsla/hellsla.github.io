@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 6869cb4aeb7e19a2
+CONTENT-HASH: d783013350327a0b
 
 ## Blocking
 
 ## Polish
-- inquiry.json (simulaatio, koe-1) — the faint model curve P_ulos(P_p) is drawn in the graph from the start, so a student who has committed to prediction 1 can read the threshold and the linear rise off the curve without moving the slider. This weakens the "record the varied quantity" step. Fix: draw the curve only as points are recorded, or only after the first table row.
-- inquiry.json ennuste-2 — the correct option carries its own mechanism ("koska pumppausvalo saa ylätilan atomit myös emittoimaan"), and it is the only option with a physical reason, so it gives itself away before the evidence. Fix: give every option a reason, or move the reason into the feedback only.
-- inquiry.json koe-3 (optional) — it is the only evidence in the sim for the mirrors' role (goal: "peilien tehtävä", and the hook's "kapea säde"), yet it is optional and the beam is a threshold imposed by the model. Fix: either make koe-3 core with min 2, or say in the conclusion's criteria that the mirrors' role comes from the theory text.
-- lesson.md "Populaatioinversio", second paragraph — about 170 words, over the 120-word rule, and it mixes the two-level limit, the three-level scheme, the semiconductor laser and the ruby numbers. Fix: split into "Kaksi tasoa ei riitä" and "Rubiinilaser".
-- inquiry.json siirto — "Kuinka paljon lämpöä kuituun syntyy sekunnissa" is loose about energy and heat (house rule: sisäenergia, joka siirtyy lämpönä). Fix: "Kuinka suuri teho jää kuidun sisäenergiaksi, kun se siirtyy lämpönä ympäristöön?"
+- inquiry.json johtopaatos `model` — the model answer cites "valinnaisen kokeen 3", but the explain item is `after` koe-1 and koe-2 only, and its prompt and criteria never ask about mirrors. A student who skipped koe-3 meets an unexplained claim. Fix: drop the sentence from the model answer, or add koe-3 to `after` and a criterion on mirrors.
+- inquiry.json hook/herata — the opening question asks why the beam is narrow and monochromatic, but the core investigation (koe-1, koe-2) covers only threshold and inversion. Narrowness is met only in the Teoria text on mirrors; the reflect item that returns to the question is optional. Fix: make `pohdi` core, or add a one-line mirror cue to the conclusion prompt.
+- inquiry.json ennuste-1 — "kolme energiatasoa" and "kynnys" are not yet explained when the student predicts. The justification field makes this arguable, and the feedback repairs it, so this is only a note. Fix: one phrase in the prompt, for example "ylätaso pitkäikäinen".
+- lesson.md Kvanttirakenteet — the qdots figure repeats the data table of the "Kvanttipisteiden värit" task, which comes earlier in Tutki. This weakens the later discovery a little, but the task asks for a derived conclusion, so it is acceptable.
 
 ## Checked
-- Path: stimulated emission, then inversion, then mirrors, then quantum structures. The prerequisites (levels, standing waves, band gap) are named and used. The hook is answered by the cavity and the collimation text.
-- Both predictions are about things the investigation can refute (threshold, under 50 % for two levels). Each wrong option's feedback cites the model values. The reveal minimums are suitable.
-- Experiment variables are controlled (levels and mirrors locked, only P varied). The model values are checked against sim-spec: 12,5, 35 and 80 mW at 1,5, 2,0 and 3,0 W; 33,3, 40,0 and 45,5 %.
-- The quantum-dot interpret task and the explain tasks have observable criteria. The multiple-choice distractors are misconception-based (absorbs and emits two, double energy, random direction).
-- Worked example: seven stages, one step each, symbolic before numeric, and its reasonableness check ties to the graph. The transfer task has three progressive hints and real mistakes (87,9 W, 1096 W).
-- Figures (captures 3, 5, 6 and the sim at 390 and 1280 px) are legible, with a colour-independent label for each. The simulation shows only labels and values on the canvas, with explanations behind its boxes.
-- The exit ticket tests the mirror paradox and the size dependence. Finnish read clean: case after number and unit, glossary terms.
-- Workload is on the high side (2 predictions, 2 core experiments, interpret, transfer, 3 checks), but the optional items keep the core path to about one lesson. Exercises were not judged (separate set).
+- Path: prior chapters are named and the slot's goals (stimulated emission, inversion, quantum structures, optional tunnelling) are covered, with no extra content. The workload is one hour: 2 core predictions, 2 core experiments, 1 interpret task, 2 optional.
+- ennuste-1 and ennuste-2 can be refuted by the model values (mirrors are locked, only P varies, min 4 and 3 match the listed powers). Each distractor's feedback cites those values and repairs one misconception.
+- Sim at 390 px: picture, level bars with the 50 % mark, graph with the model curve and current point, and the readout are clear. The text is behind the three closed boxes. The model numbers are called model values.
+- Figures (processes, inversion, cavity, qdots, rate-graph): each sits after its paragraph, and its description carries the same data without giving away a prediction. The inversion figure is legible.
+- Worked example: 7 stages, one step each, symbolic first, units checked. It is not repeated by the pysahdy checks or by the transfer task.
+- Etsi virhe, siirto (hints and mistakes with feedback), tarkistus-1 to 3 (misconception-based distractors, observable criteria) and the exit ticket test the core ideas.
+- The misconception box (laser danger is about power and focusing, not photon energy; absorbed-then-two-photons) is correct and useful.
+- Finnish: terms match the glossary and the case after number+unit is right. No error found.
+- The exercise set was not judged (reviewed apart).
