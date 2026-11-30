@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 3fe0b0b7148d9f04
-SCOPE: delta simulation,teacher-figure,tests-weakened,wording from 8bd0f21832b42151 base b3ee786
+CONTENT-HASH: a3efa08c7bd22c4d
+SCOPE: delta comments,numbers from 3fe0b0b7148d9f04 base 9c2e72b
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy8-13-sim-390 — the "Distance r" label and slider sit beside the Start time button, so the three sliders do not line up with the others — a shared sim-layout matter, not specific to this lesson; leave it for the shared component.
+- [Minor] fy8-13-sim-390 — the "Distance r" slider sits beside the Start time button, so the sliders do not line up with the others — a shared sim-layout matter; leave it for the shared component.
 
 ## Checked
-- Delta: opened fy8-13-sim-390, fy8-13-sim-1280, fy8-13-lab-1280, fy8-13-top-390, fy8-13-intro-1280.
-- The visible note line under the simulation is gone. The picture, the readout and the controls are intact at 390 px and 1280 px. The orange photons are explained in the closed How to use box, which still says so.
-- The button reads "Start time" and the howto now says *Pause*, which matches the code. Labels are LaTeX, with no overlap or clipping.
-- The hero picture, which is teacher-approved, renders cleanly at 390 px and 1280 px. The other two changed pictures (etaisyys, painotus) were not opened separately; they are teacher-approved and unchanged in layout in the theory captures I did not reopen.
-- The howto text in inquiry.json keeps its LaTeX numbers and units.
+- Delta: opened fy8-13-stage-sovella-390-2 and -3 (Example 3 as rendered).
+- The task prompt now reads $1.00\,\text{m}$, $3.00\,\text{m}$, $12.0\,\text{mm}$ and $6.00\,\text{mm}$. All the numbers and units are LaTeX with thin spaces, and the situation-then-question order is kept. The page has no overflow or clipping at 390 px.
+- Not opened as captures: the hint, feedback and solution texts. I read the diff: the numbers are consistent in the hint, the feedback and the substitution, the aligned rows are unchanged, and the sig-fig sentence names all five given values.
+- The figures were not touched by the diff and were not reopened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
