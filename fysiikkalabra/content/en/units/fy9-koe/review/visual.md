@@ -1,8 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c70087e34b3234e7
+CONTENT-HASH: 55cb1064d827b4e7
 
-Delta (2026-11-26): JSON valid; 8 changed lines per language, only the closing sentence; link syntax [*Title*](fy7-N.html) and hrefs identical to the fi version; punctuation correct.
+Delta note: one link "[Abitti 2 guide]" (href tvt-abitti2.html, target exists in content/*/tvt) added at the end of the last paragraph of the exam section. Markdown syntax, parentheses and the closing period are correct; built page renders it as a normal inline link. Wording grammatical. No layout change expected (inline text).
 
-Blocking: none.
+## Blocking
+none
 
-Polish: none.
+## Polish
+none
