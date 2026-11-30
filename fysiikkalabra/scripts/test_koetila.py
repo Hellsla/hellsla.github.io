@@ -68,7 +68,7 @@ srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet,
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 BASE = f"http://127.0.0.1:{srv.server_port}/"
 EKEY, VKEY, SKEY = "ruukkilabra:fy9-koetila", "ruukkilabra:fy9-valmentaja", "ruukkilabra:fy9-tavoite"
-LOCKED = ".hints, details.solution, details.reveal, .feedback, .model, .solution-text, .practice-hint, .pending, .commit, .mc-score, [data-correct], [data-answer], [data-mistakes], [data-tol]"
+LOCKED = ".hints, details.solution, details.reveal, .feedback, .model, .solution-text, .practice-hint, .pending, .commit, .mc-score, [data-correct], [data-answer], [data-mistakes], [data-tol], [data-step], .long-check"
 OSA2, OSA1 = "fy9-minikoe-m60-osa2-1.html", "fy9-minikoe-m30-osa1-1.html"
 read = lambda pg, key: pg.evaluate("(k) => { const v = localStorage.getItem(k); return v === null ? null : JSON.parse(v); }", key)
 

@@ -33,7 +33,7 @@
   const PARTS = 'form.check, fieldset.choice, fieldset.tf, fieldset.order', CHECKED = 'ruukkilabra:tarkistettu';
   document.addEventListener('fl:attempt', (e) => {
     const d = e.detail || {}, task = d.id && document.getElementById(d.id), part = e.target && e.target.closest && e.target.closest(PARTS);
-    if (!task || !part || (d.kind !== 'check' && d.kind !== 'choice')) return;
+    if (!task || !part || part.classList.contains('long-check') || (d.kind !== 'check' && d.kind !== 'choice')) return;   // a long task's number field (work queue 26a) is feedback only: it never counts the task done
     const all = [...task.querySelectorAll(PARTS)], k = all.indexOf(part);
     if (k < 0) return;
     try {
@@ -79,6 +79,7 @@
   document.querySelectorAll('form.check').forEach((form) => {
     const input = form.querySelector('input'), out = form.querySelector('output');
     const ans = Number(form.dataset.answer), tol = Number(form.dataset.tol), step = Number(form.dataset.step) || 0, exact = form.dataset.exact === '1';
+    form.hidden = false;   // a long task's field (class long-check, practice.py; work queue 26a) is hidden in the source: without this script there is no empty Tarkista
     let tries = 0;
     form.addEventListener('submit', (e) => {
       e.preventDefault();
@@ -94,7 +95,7 @@
         input.setAttribute('aria-invalid', 'true');   // mistake: says what to check, never that the numbers are right
         if (mistake) out.textContent = msg('check_mistake_' + mistake);
         else if (Math.abs(v) > 0 && ans !== 0 && (Math.abs(v / ans) > 900 || Math.abs(ans / v) > 900)) out.textContent = msg('check_magnitude');
-        else out.textContent = tries >= 2 ? msg('check_give_up') : msg('check_retry');
+        else out.textContent = tries >= 2 && !form.classList.contains('long-check') ? msg('check_give_up') : msg('check_retry');   // a long task's model answer opens by its own rule (part 8), so no promise of it
       }
       out.dataset.state = state;
       attempt(form, 'check', state, Object.assign({ first: tries === 1 }, mistake ? { mistake } : {}));   // mistake: a string for a general kind (virhe.js), an index for the task's own (inquiry.js)
@@ -240,7 +241,7 @@
     let saved = { done: [], answered: [] };
     try { const v = JSON.parse(localStorage.getItem(KEY)); if (v && Array.isArray(v.done)) saved = { done: v.done, answered: Array.isArray(v.answered) ? v.answered : [] }; } catch (e) { /* no storage */ }
     const save = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) { /* private mode, blocked storage */ } };
-    const REQUIRED = 'fieldset.choice, form.check, .explain .show-model';
+    const REQUIRED = 'fieldset.choice, form.check:not(.long-check), .explain .show-model';
     const required = (sec) => [...sec.querySelectorAll(REQUIRED)].filter((u) => !u.closest('details.opt, #exercises li:not(.core), [hidden]:not(.show-model)'));
     const answered = (u) => (u.dataset.flTried ? true : u.matches('fieldset') ? !!u.dataset.committed
       : u.matches('form') ? /^(ok|no|close)$/.test((u.querySelector('output') || {}).dataset?.state || '') : u.hidden);
@@ -821,7 +822,7 @@
     };
   };
   const boxesIn = (el) => [...el.querySelectorAll(':scope > details.answer, :scope > details.solution, :scope > details.reveal')];
-  document.querySelectorAll('form.check').forEach((form) => {
+  document.querySelectorAll('form.check:not(.long-check)').forEach((form) => {
     const box = form.closest('#exercises li[id]') || form.closest('.numeric');
     if (!box) return;
     const unlock = lockBoxes(boxesIn(box), 'locked_try');
@@ -830,7 +831,15 @@
   document.querySelectorAll('[data-written]').forEach((task) => {
     const unlock = lockBoxes(boxesIn(task), 'locked_done');
     task.addEventListener('fl:written', () => { unlock(); attempt(task, 'done', 'done'); }, { once: true });
-    task.addEventListener('fl:attempt', (e) => { if (e.target !== task) unlock(); });   // a task of choices: its Vastaa is the attempt too
+    // a task of choices: its Vastaa is the attempt too. A task with number fields (class long-check, work queue 26a, teacher 2026-11-30): the model answer
+    // opens once every field has been checked once, right or wrong ("Yritä ensin": one attempt each), never from one field of several.
+    const fields = [...task.querySelectorAll('form.long-check')], checked = new Set();
+    task.addEventListener('fl:attempt', (e) => {
+      if (e.target === task) return;
+      const f = e.target.closest && e.target.closest('form.long-check');
+      if (!f) { unlock(); return; }
+      checked.add(f); if (checked.size >= fields.length) unlock();
+    });
   });
 
   let opened = [];
