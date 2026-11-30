@@ -60,7 +60,7 @@
   const title = (c) => { const h = c.el.querySelector('h3'); if (!h) return c.key; const k = h.cloneNode(true); k.querySelectorAll('.pts, .kt-tag').forEach((n) => n.remove()); return k.textContent.replace(/\s+/g, ' ').trim().replace(/^\d+\.\s*/, ''); };
 
   // ---- the lock: what helps or tells is taken out of a card ----
-  const DROP = '.hints, details.solution, details.reveal, details.answer, .feedback, .model, .solution-text, .pending, .practice-hint, .mc-score, .crit-result, .explain-status, .show-model, .commit, .copy-notes, .lock-note, .ex-foot, .task-skills, fieldset.choice output';
+  const DROP = '.long-check, .hints, details.solution, details.reveal, details.answer, .feedback, .model, .solution-text, .pending, .practice-hint, .mc-score, .crit-result, .explain-status, .show-model, .commit, .copy-notes, .lock-note, .ex-foot, .task-skills, fieldset.choice output';
   const lock = (card) => {
     card.querySelectorAll(DROP).forEach((n) => n.remove());
     card.querySelectorAll('form.check').forEach((f) => {   // the number field stays; what it is compared with, the mistakes and the button go

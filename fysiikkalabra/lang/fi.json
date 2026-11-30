@@ -742,7 +742,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "oranssi_kaasun_tekema": "Oranssi: kaasun tekemä työ. Sininen: kaasuun tehty työ. Sama väri, sama energia.",
       "lampo": "Lämpö $Q = {{p}}\\,\\text{J}$",
       "paine_jaahdytyksen_jalkeen": "Paine jäähdytyksen jälkeen $p_2 = {{p}}\\,\\text{kPa}$",
       "palauta_manta": "Palauta mäntä",
@@ -835,18 +834,17 @@
     "fy3-5": {
       "tyonna_mantaa": "Työnnä mäntää",
       "veda_ulos": "Vedä ulos",
-      "alkuun": "Alkuun",
+      "alkuun": "Alusta",
       "mannan_nopeus": "Männän nopeus",
       "hidas": "hidas",
       "nopea": "nopea",
       "seinat": "Seinät",
       "eristetty": "eristetty",
       "johtava": "johtava",
-      "animaatio": "Animaatio",
+      "animaatio": "Nopeus",
       "hidas_0_5": "hidas (0,5×)",
       "normaali_1": "normaali (1×)",
       "nopea_3": "nopea (3×)",
-      "vari_kertoo_hiukkasen": "Väri kertoo hiukkasen nopeuden; vihreä kehä: hiukkanen kimpoaa männästä nopeampana.",
       "mannan_tyo_kaasuun": "Männän työ kaasuun <strong>$W = {{w}}\\,\\text{J}$</strong>, lämpö seinien läpi <strong>$Q = {{q}}\\,\\text{J}$</strong>",
       "sisaenergian_muutos": "<br>Sisäenergian muutos <strong>$\\Delta U = {{du}}\\,\\text{J}$</strong>",
       "kaasu_paine": "<br>Kaasu: <strong>$T = {{t}}\\,\\text{K}$</strong> ($\\Delta T = {{t2}}\\,\\text{K}$), $V = {{s}}\\,\\%$, paine $p = {{s2}} \\cdot p_0$",
@@ -854,7 +852,8 @@
       "eristetty_seina": "$\\text{eristetty seinä}$",
       "hidas_2": "$\\text{hidas}$",
       "nopea_2": "$\\text{nopea}$",
-      "energia": "$\\text{energia}\\ (\\text{J})$"
+      "energia": "$\\text{energia}\\ (\\text{J})$",
+      "values": {"hidas": "hidas", "nopea": "nopea", "eristetty": "eristetty", "johtava": "johtava"}
     },
     "fy3-6": {
       "vesi": "vesi",
@@ -898,7 +897,7 @@
       "vesi_ja_hoyry": "vesi ja höyry",
       "hoyry": "höyry",
       "lammita": "Lämmitä",
-      "nollaa": "Nollaa",
+      "nollaa": "Alusta",
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
@@ -945,7 +944,6 @@
       }
     },
     "fy3-9": {
-      "valahdys_on_hiukkasen": "Välähdys on hiukkasen törmäys seinään; kaasun väri kertoo lämpötilan.",
       "tallenna_mittaus": "Tallenna mittaus",
       "tyhjenna": "Tyhjennä",
       "tilanmuutos": "Tilanmuutos",

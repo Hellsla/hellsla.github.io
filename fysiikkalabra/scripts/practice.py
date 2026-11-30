@@ -248,6 +248,7 @@ def check(code, lang=i18n.SOURCE, seen=None):
             if kind not in KINDS: P(f"kind must be one of {KINDS}")
             if (kind == "own") != own: P("kind own belongs to a task of kind own (its student's own work), and only there")
             if not str(p.get("text", "")).strip(): P("no text")
+            if "check" in p and not (p["check"] is False and kind == "calc"): P('check: only `false` on a calc part (no answer field; a continuation of an earlier part), see LONG_CHECK_UNITS')
             hints = p.get("hints")                      # optional (work queue 11c): at most three, as on a numeric task (question, relation, intermediate step)
             if hints is not None:
                 if is_exam(code) or kind in ("choice", "own"): P("hints belong to a written part of a Sovella or unit task, never to an exam, a choice or an own-work part")
@@ -444,7 +445,53 @@ def choice_html(task, p, inline):
     return f'<ul class="choices mc" data-id="{name}" data-correct="{p["correct"]}" data-points="{p["points"]}">{opts}</ul>'
 
 
-def _card(task, sols, md, solution_html):
+LONG_CHECK_UNITS = {"fy9-liike", "fy9-aallot", "fy9-energia", "fy9-kaasut", "fy9-kokeellisuus", "fy9-lampo", "fy9-magnetismi-valo",
+                    "fy9-mittaaminen", "fy9-moderni", "fy9-sahkokentta", "fy9-sailymislait", "fy9-tasavirta", "fy9-voimat",
+                    "fy9-ympyraliike"}     # work queue 26a: the units whose calculation parts get an answer field (PR 1 fy9-liike, PR 2 the rest of FY9 but not the exam units fy9-koe, fy9-harjoituskoe)
+LONG_CHECK_TOL = 0.05                # a part with a wider tolerance (a graph reading, an estimate) has no single number to type
+_FOLLOW = re.compile(r"\b[a-z]-koh(?:ta|da(?:n|sta|ssa))\b|\b[a-z]\)-kohd|\bparts? [a-z]\b|\bfrom [a-z]\)|\bresult of [a-z]\b|\b[a-z]-part\b", re.I)
+
+
+# Parts that start from an earlier part's result without saying so in the text or the "Annettu" line (found by reading every unit, work queue 26a PR 2):
+# listed here instead of `"check": false` in tasks.json, because a change of tasks.json changes the unit's content hash and takes the page off the site.
+LONG_CHECK_SKIP = {("fy9-aallot-s6", "c"), ("fy9-kaasut-s1", "c"), ("fy9-kaasut-s2", "c"), ("fy9-kaasut-s9", "c"), ("fy9-sailymislait-s2", "c"),
+                   ("fy9-sailymislait-s6", "c"), ("fy9-sailymislait-s6", "d"), ("fy9-voimat-s8", "c"), ("fy9-voimat-s8", "d"), ("fy9-ympyraliike-s6", "b")}
+
+
+def follows_earlier(p, body):
+    """A part that starts from an earlier part's result (its text, or the "Annettu" line of its model solution, points to it):
+    a correct b from a wrong a would be marked wrong, so it has no field (teacher 2026-11-30, question 7). `"check": false` on the part
+    says it by hand where this does not find it."""
+    given = re.search(r"\*\*(?:Annettu|Given):\*\*(.*)", body or "")
+    return bool(_FOLLOW.search(p.get("text", "")) or (given and _FOLLOW.search(given.group(1))))
+
+
+def long_check_field(code, task, p, sols):
+    """The answer of a calculation part that gets a field, {value, unit, tolerance}, or None (work queue 26a, plan 2.1): a long task
+    of a unit in LONG_CHECK_UNITS, kind calc, one answer with a tolerance of at most 5 %, not a continuation of an earlier part,
+    never an exam (an example exam, the practice exam, a minikoe card)."""
+    if is_exam(code) or not code.startswith("units/") or code[len("units/"):] not in LONG_CHECK_UNITS: return None
+    a = p.get("answer")
+    if p.get("kind") != "calc" or not isinstance(a, dict) or p.get("check") is False: return None
+    if (task["id"], p["id"]) in LONG_CHECK_SKIP: return None
+    if not (0 < a.get("tolerance", 0) <= LONG_CHECK_TOL): return None
+    if follows_earlier(p, (sols.get(task["id"], {}).get("parts") or {}).get(p["id"])): return None
+    return a
+
+
+def long_check_html(task, p, a, body):
+    """The field of a calculation part: the form of a short numeric task (inquiry.numeric_html), class long-check, hidden until the page's script
+    shows it (no script: no empty Tarkista). data-step: one unit in the last digit of the model solution's shown answer, when it can be read."""
+    import inquiry, answers_shown
+    T = i18n.t; unit = esc(a.get("unit", "")); qid = f'{task["id"]}-{p["id"]}-q'
+    shown = answers_shown.shown(body or "", T("lesson.solution_answer_step"), a["value"], a["tolerance"])
+    st = answers_shown.step(shown, a["value"]) if shown else None
+    return (f'<form class="check long-check" hidden data-answer="{a["value"]}" data-tol="{a["tolerance"]}" data-unit="{unit}"' + (f' data-step="{st:g}"' if st else "") + ' data-mistakes="[]" novalidate>'
+            f'<input type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" aria-label="{esc(inquiry.answer_label(a.get("unit", "")))}" aria-describedby="{qid}" placeholder="?">'
+            + (f'<span class="unit">{unit}</span>' if unit else "") + f'<button type="submit">{T("lesson.check")}</button><output aria-live="polite"></output></form>')
+
+
+def _card(task, sols, md, solution_html, code=None):
     """(badge, situation, parts, reveal, points label) of one task card, shared by the Sovella, unit and exam pages."""
     T = i18n.t; tid, own = task["id"], task.get("kind") == "own"
     inline = lambda s: re.sub(r"^<p>(.*)</p>$", r"\1", md(s).strip(), flags=re.S)
@@ -455,10 +502,13 @@ def _card(task, sols, md, solution_html):
     badge = inquiry.source_line(src, task.get("source_note"), inline)   # no tag on example or simulated data (teacher 2026-11-13)
     import mathlayout
     hints = lambda p: inquiry.hints_html([md(mathlayout.display_chains(h, hint=True)) for h in p.get("hints") or []])   # the numeric task's hint boxes (work queue 11c)
-    parts = "" if own else "<ol class=\"parts\">" + "".join(
-        f'<li><span class="part-id">{p["id"]})</span> <span class="part-text">{inline(p["text"])}</span> <span class="pts">{T("practice.points", n=p["points"])}</span>{fig(p)}'
-        + (choice_html(task, p, inline) if p["kind"] == "choice" else "") + hints(p) + '</li>'
-        for p in task["parts"]) + "</ol>"
+    def part_li(p):
+        a = long_check_field(code, task, p, sols) if code else None
+        qid = f' id="{tid}-{p["id"]}-q"' if a else ""     # the field's aria-describedby (work queue 26a)
+        return (f'<li><span class="part-id">{p["id"]})</span> <span class="part-text"{qid}>{inline(p["text"])}</span> <span class="pts">{T("practice.points", n=p["points"])}</span>{fig(p)}'
+                + (choice_html(task, p, inline) if p["kind"] == "choice" else "") + hints(p)
+                + (long_check_html(task, p, a, sols.get(tid, {}).get("parts", {}).get(p["id"])) if a else "") + '</li>')
+    parts = "" if own else "<ol class=\"parts\">" + "".join(part_li(p) for p in task["parts"]) + "</ol>"
     if own:
         reveal = (f'<details class="reveal"><summary>{T("practice.own_reveal")}</summary><div class="reveal-body">'
                   f'{rubric_html(task, md, lead=T("practice.own_rubric_lead"))}</div></details>')
@@ -492,7 +542,7 @@ def render(code, lang, md, solution_html, title, embedded=False, prefix=None):
     toc = ""
     for n, task in enumerate(data["tasks"], 1):
         tid = task["id"]
-        badge, situation, parts, reveal, pts = _card(task, sols, md, solution_html)
+        badge, situation, parts, reveal, pts = _card(task, sols, md, solution_html, code)
         if embedded:
             body += (f'<div class="activity task-card practice-task" id="{tid}" data-type="practice" data-written="1" data-num="{number(n, prefix)}"><h3>{(f'<span class="ex-num"><span class="visually-hidden">{T("lesson.exercise_word")} </span>{number(n, prefix)}</span> ' if prefix else f"{n}. ")}{esc(task["title"])} <span class="pts">{pts}</span></h3>'
                      f'{badge}{situation}{parts}{skills_html(task)}{reveal}</div>')
