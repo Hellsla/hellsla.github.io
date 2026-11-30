@@ -225,7 +225,7 @@ With pellets $m_\text{p} = \dfrac{E_\text{useful}}{\eta_\text{p} H_\text{p}} = \
 
 With oil $m_\text{oil} = \dfrac{E_\text{useful}}{\eta_\text{oil} H_\text{oil}} = \dfrac{47\,880\,\text{MJ}}{0.90 \cdot 40.6\,\tfrac{\text{MJ}}{\text{kg}}} = 1310\,\text{kg}$.
 
-At efficiency $0.70$ the pellets need $m_\text{p}' = \dfrac{E_\text{useful}}{\eta_\text{p}' H_\text{p}} = \dfrac{47\,880\,\text{MJ}}{0.70 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 4024\,\text{kg}$, so the extra consumption is $4024\,\text{kg} - 3313\,\text{kg} = 710\,\text{kg}$.
+At efficiency $0.70$ the pellets need $m_\text{p}' = \dfrac{E_\text{useful}}{\eta_\text{p}' H_\text{p}} = \dfrac{47\,880\,\text{MJ}}{0.70 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 4024\,\text{kg}$, so the extra consumption is $4023.5\,\text{kg} - 3313.1\,\text{kg} = 710.4\,\text{kg} \approx 710\,\text{kg}$.
 **Answer:** The heating energy of the year is $13\,300\,\text{kWh} = 47\,900\,\text{MJ}$. The pellets used are $3300\,\text{kg}$, about $3.3$ tonnes, two significant figures like the efficiency $85\,\%$ and the heat of combustion $17\,\tfrac{\text{MJ}}{\text{kg}}$. The oil used is $1300\,\text{kg}$, and with poor adjustment about $710\,\text{kg}$ more pellets are used.
 
 The mass of pellets is about $2.5$ times the mass of oil, but the ratio of the heats of combustion is $40.6 : 17 = 2.4$. The difference is due to the efficiencies: the efficiency of the oil boiler is higher ($0.90$ instead of $0.85$), so even less oil is needed, and $2.4 \cdot (0.90 : 0.85) = 2.5$.

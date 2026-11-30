@@ -124,6 +124,22 @@ $$
 **Järkevyys:** Massojen suhde $\tfrac{4480}{1690} \approx 2{,}7$ on lähellä lämpöarvojen suhdetta $2{,}5$, kuten pitääkin.
 
 ### c)
+**Annettu:** polttoaineen energiat $E_\text{pa} = \tfrac{E_\text{hyöty}}{\eta}$: pelleteille $\tfrac{18\,000\,\text{kWh}}{0{,}85} \approx 21\,176\,\text{kWh}$ ja öljylle $\tfrac{18\,000\,\text{kWh}}{0{,}90} = 20\,000\,\text{kWh}$; päästökertoimet $e_\text{p} = 112\,\text{g/MJ}$ ja $e_\text{ö} = 74\,\text{g/MJ}$
+**Kysytty:** vuotuinen hiilidioksidipäästö $m$ kummallakin polttoaineella
+**Periaate:** Päästö on suoraan verrannollinen polttoaineen energiaan: jokaista poltettua energiayksikköä kohti vapautuu sama määrä hiilidioksidia. Päästö lasketaan polttoaineen energiasta, ei talon saamasta lämmöstä, koska hiilidioksidi vapautuu polttoaineen palaessa.
+**Kaava:** $$
+\begin{aligned}
+m &= e\,E_\text{pa} \\
+E_\text{pa} &= \dfrac{E_\text{hyöty}}{\eta} \\
+m &= \dfrac{e\,E_\text{hyöty}}{\eta}
+\end{aligned}
+$$
+**Muunnokset:** $E_\text{pa,pelletti} = 21\,176 \cdot 3{,}6\,\text{MJ} \approx 76\,235\,\text{MJ}$ ja $E_\text{pa,öljy} = 20\,000 \cdot 3{,}6\,\text{MJ} = 72\,000\,\text{MJ}$; $1\,000\,\text{g} = 1\,\text{kg}$
+**Sijoitus:** Pelletit: $m = 112\,\tfrac{\text{g}}{\text{MJ}} \cdot 76\,235\,\text{MJ} \approx 8{,}54 \cdot 10^{6}\,\text{g} \approx 8540\,\text{kg}$. Öljy: $m = 74\,\tfrac{\text{g}}{\text{MJ}} \cdot 72\,000\,\text{MJ} \approx 5{,}33 \cdot 10^{6}\,\text{g} \approx 5330\,\text{kg}$
+**Vastaus:** Pelletit vapauttavat poltettaessa noin $8500\,\text{kg} = 8{,}5\,\text{t}$ ja öljy noin $5300\,\text{kg} = 5{,}3\,\text{t}$ hiilidioksidia vuodessa; kaksi merkitsevää numeroa kuten päästökertoimissa.
+**Järkevyys:** Pellettien päästö on noin $1{,}6$-kertainen, ja päästökertoimien suhde $\tfrac{112}{74} \approx 1{,}5$ on lähes sama; loppu tulee pelletin pienemmästä hyötysuhteesta. Tonnien suuruusluokka sopii omakotitalon lämmitykselle.
+
+### d)
 **Kysytty:** millä edellytyksillä pellettilämmitys voi olla ilmaston kannalta öljylämmitystä parempi
 **Periaate:** Ilmastovaikutus riippuu siitä, lisääkö poltto ilmakehän hiilidioksidia pysyvästi vai sitoutuuko hiili takaisin, ja siitä, millä aikavälillä asiaa tarkastellaan.
 **Mallivastaus:** Pellettien hiili on peräisin puusta, joka on sitonut sen ilmakehän hiilidioksidista lähivuosikymmeninä. Öljyn hiili taas on ollut miljoonia vuosia maan alla, ja sen poltto lisää ilmakehän hiilidioksidia pysyvästi. Pellettilämmitys voi olla ilmaston kannalta parempi vain, jos hakatun puun tilalle kasvaa uutta puuta ja metsän hiilivarasto ei pienene, esimerkiksi jos pelletit tehdään sahauksen sivutuotteista eikä metsää hakata niitä varten lisää. Tarkastelujakso ratkaisee: koska poltossa vapautuu energiaa kohti enemmän hiilidioksidia kuin öljystä ja sitoutuminen kestää vuosikymmeniä, lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn. Etu voi syntyä vasta pitkällä aikavälillä. Puun uusiutuvuus ei siis takaa ilmastohyötyä automaattisesti, eikä pellettilämmitys ole päästötöntä; lisäksi pellettien valmistus ja kuljetus vaativat energiaa.
@@ -131,10 +147,11 @@ $$
 ### Yleisiä virheitä
 - Hyötysuhteella kerrotaan, kun pitäisi jakaa, jolloin polttoainetta näyttää tarvittavan vähemmän kuin lämpöä.
 - Kilowattitunnit ja megajoulet jaetaan keskenään muuntamatta.
+- Päästö lasketaan talon saamasta lämmöstä eikä polttoaineen energiasta.
 - Pellettejä väitetään päästöttömiksi tai puun uusiutuvuuden katsotaan takaavan ilmastohyödyn ilman perustelua.
 
 ### Hyväksytään myös
-- c-kohdassa johtopäätös, että pellettilämmitys ei tarkastellulla aikavälillä ole öljylämmitystä parempi, kun se perustellaan hiilen sitoutumisen hitaudella tai metsän hiilivaraston pienenemisellä.
+- d-kohdassa johtopäätös, että pellettilämmitys ei tarkastellulla aikavälillä ole öljylämmitystä parempi, kun se perustellaan hiilen sitoutumisen hitaudella tai metsän hiilivaraston pienenemisellä.
 
 ## fy2-k4
 
@@ -224,7 +241,14 @@ $$
 **Periaate:** Aurinkopaneelin teho riippuu siitä, kuinka paljon Auringon säteilyä siihen osuu.
 **Mallivastaus:** Huipputeho saavutetaan vain kirkkaana päivänä, kun Aurinko on korkealla. Yöllä tuotanto on nolla, pilvisellä säällä pieni, ja aamulla ja illalla Aurinko on matalalla. Talvella päivät ovat Suomessa lyhyitä ja Aurinko on matalalla tai lumi peittää paneelit, joten tuotanto on lähes nolla juuri silloin, kun sähköä ja lämpöä tarvitaan eniten. Aurinkosähkö on käytön aikana päästötöntä, ja kesällä se vähentää fossiilisilla polttoaineilla tuotetun sähkön tarvetta, mikä hillitsee ilmastonmuutosta. Yksin se ei kuitenkaan voi korvata fossiilista sähköä Suomessa: talvella tarvitaan muuta tuotantoa, kuten tuuli-, vesi- tai ydinvoimaa, säätövoimaa ja varastointia, ja kesän ylijäämä myydään verkkoon tai varastoidaan.
 
+### e)
+**Annettu:** kesäkuu $880\,\text{kWh}$, heinäkuu $860\,\text{kWh}$, syyskuu $440\,\text{kWh}$; jokaisen lukeman epävarmuus $\pm 20\,\text{kWh}$
+**Kysytty:** onko kuukausien ero todellinen
+**Periaate:** Ero on todellinen vain, jos se on suurempi kuin lukemien epävarmuus. Kahden lukeman erotuksen epävarmuus on enintään lukemien epävarmuuksien summa.
+**Mallivastaus:** Kesäkuun epävarmuusväli on $860\ldots 900\,\text{kWh}$ ja heinäkuun $840\ldots 880\,\text{kWh}$, ja välit menevät päällekkäin. Ero on $880\,\text{kWh} - 860\,\text{kWh} = 20\,\text{kWh}$, kun erotuksen epävarmuus on enintään $20\,\text{kWh} + 20\,\text{kWh} = 40\,\text{kWh}$. Ero on pienempi kuin epävarmuus, joten sitä ei voi pitää todellisena: kesä- ja heinäkuun tuotanto voi olla yhtä suuri. Kesä- ja syyskuun ero on $880\,\text{kWh} - 440\,\text{kWh} = 440\,\text{kWh}$, mikä on yli $10$ kertaa epävarmuus $40\,\text{kWh}$ ja välit ovat kaukana toisistaan. Siksi kesäkuussa tuotettiin varmasti enemmän kuin syyskuussa.
+
 ### Yleisiä virheitä
+- Pienikin ero lukemissa tulkitaan todelliseksi, vaikka se on epävarmuutta pienempi.
 - Kuukausituotannot yhdistetään viivalla tai niihin sovitetaan suora.
 - Keskiteho lasketaan jakamalla vuosituotanto $12$ kuukaudella, jolloin yksikkö on kilowattitunti kuukaudessa eikä teho.
 - Huipputeho luullaan tehoksi, jolla paneelit tuottavat koko ajan.
@@ -238,7 +262,7 @@ $$
 **Kaava:** $E = Pt$
 **Muunnokset:** $t = 365 \cdot 24\,\text{h} = 8760\,\text{h}$ ja $1\,\text{GWh} = 1000\,\text{MWh}$
 **Sijoitus:** $E = 20\,\text{MW} \cdot 8760\,\text{h} = 175\,200\,\text{MWh} \approx 175\,\text{GWh}$
-**Vastaus:** Palvelimet käyttävät vuodessa noin $180\,\text{GWh}$ (laskettu arvo $175\,\text{GWh}$ pyöristettynä kahteen merkitsevään numeroon kuten teho). Jatkossa käytetään laskettua arvoa.
+**Vastaus:** Palvelimet käyttävät vuodessa noin $175\,\text{GWh}$ ($175{,}2\,\text{GWh}$ pyöristettynä kolmeen merkitsevään numeroon, sillä vuoden pituus on tarkka). Jatkossa käytetään laskettua arvoa.
 **Järkevyys:** Sama määrä kuin noin $12\,000$ omakotitalon vuoden sähkönkulutus, mikä on suuren datakeskuksen luokkaa.
 
 ### b)
