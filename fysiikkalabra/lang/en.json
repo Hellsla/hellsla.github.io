@@ -852,7 +852,8 @@
       "eristetty_seina": "$\\text{insulated wall}$",
       "hidas_2": "$\\text{slow}$",
       "nopea_2": "$\\text{fast}$",
-      "energia": "$\\text{energy}\\ (\\text{J})$"
+      "energia": "$\\text{energy}\\ (\\text{J})$",
+      "values": {"hidas": "slow", "nopea": "fast", "eristetty": "insulated", "johtava": "conducting"}
     },
     "fy3-6": {
       "vesi": "water",

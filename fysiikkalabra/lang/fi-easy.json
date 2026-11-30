@@ -852,7 +852,8 @@
       "eristetty_seina": "$\\text{eristetty seinä}$",
       "hidas_2": "$\\text{hidas}$",
       "nopea_2": "$\\text{nopea}$",
-      "energia": "$\\text{energia}\\ (\\text{J})$"
+      "energia": "$\\text{energia}\\ (\\text{J})$",
+      "values": {"hidas": "hidas", "nopea": "nopea", "eristetty": "eristetty", "johtava": "johtava"}
     },
     "fy3-6": {
       "vesi": "vesi",
