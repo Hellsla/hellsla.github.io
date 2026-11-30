@@ -1,6 +1,6 @@
 VERDICT: PASS
 CONTENT-HASH: 546aacc248044ff7
-SCOPE: delta simulation,tests-weakened,wording from 37809b21af7c6c0d
+SCOPE: delta simulation,tests-weakened,wording from 37809b21af7c6c0d base b3ee786
 
 ## Blocking
 (none)
