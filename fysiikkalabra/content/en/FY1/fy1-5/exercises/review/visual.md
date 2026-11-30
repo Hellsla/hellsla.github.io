@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8ac232cc84dea79a
+CONTENT-HASH: 8a589c3a2cf983a0
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] fy1-5-L3-01 (5-18), Reasonableness — "the result $7.9\,\text{a}$" while the answer is now $7.90\,\text{a}$; use one precision.
 
 ## Checked
-- Delta: the new fy1-5-L3-01 (5-18), in fy1-5-open-exercises-L3-1280-1 and -2 (en shots): task, answer, Given–Reasonableness, aligned Formula, Conversions and Substitution blocks.
-- Situation then question, units in LaTeX, the chain starts with $t =$, and the rows align. Nothing is clipped, and 5-19 is intact.
+- Delta (solutions.md, Answer $7.9 \to 7.90$): fy1-5-open-exercises-L3-1280-2 opened (en). Answer box, Answer line and the aligned Substitution rows show $7.90\,\text{a}$ consistently; nothing clipped, 5-19 intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

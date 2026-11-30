@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2bdea224098ab90f
+CONTENT-HASH: df3af4027b8987fc
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Nopeus kuvaajasta — "nopeus on sama kuin keskivauhti" matches the formula name Keskivauhti, but the new section on a negative $v$ makes the signed $v = \Delta s : \Delta t$ a velocity. for science: is the term right for the signed case?
-- [Minor] Ennuste 1 — "hetkillä $0$, …": the first time has no unit.
+- [Minor] Ennuste 1 — first time "0" has no unit; write $0\,\text{s}$ (carried over, optional).
 
 ## Checked
-- Delta: stage-ennusta-390-1, stage-tutki-390-3 (Aineisto), theory-1280-1 and -2 (direction paragraph, Pysähdy ja mieti, the "keskivauhti" line before the formula), example-390-1 (two-step conversion with "vrk eli vuorokausi").
-- Short sentences, a difficult word explained at first use (vrk, "täsmäävät eli sopivat yhteen"). Layout is intact. I did not open example-390-2; its layout is the same shared component as in the Finnish page.
+- Delta (fi-easy, inquiry.json only: the Aineisto/Data task feedback in Tutki, two changed numbers or words): fy1-5-stage-tutki-390-3 opened. Table, choices and Vastaa button intact.
+- The feedback itself is closed in that capture, so it was judged from the diff: the series 0.90, 0.75, 0.63, 0.63, 0.56 now matches the table (0.9/1.0, 1.5/2.0, 1.9/3.0, 2.5/4.0, 2.8/5.0). Units are LaTeX, nothing else changed.
+- Layout around the change is intact: table readable at 390 px, choices as whole rows, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

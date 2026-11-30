@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 33f57371ab3a9646
+CONTENT-HASH: abff12701a0ab5c6
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Ennuste 1 (inquiry.json) — "hetkillä $0$, $2{,}0\,\text{s}$ …": the first time has no unit — write $0\,\text{s}$.
-- [Minor] Aineisto-taulukko — the table cells (0,4; 1,0 …) are plain text while headers carry the unit; consistent with the other tables, no action unless the table convention changes.
+- [Minor] Ennuste 1 (inquiry.json) — first time "0" has no unit; write $0\,\text{s}$ (carried over, optional).
 
 ## Checked
-- Delta: fy1-5-stage-ennusta-390-1, open-ennusta-1280, stage-tutki-390-3 (new Aineisto task with table), theory-1280-1 (new direction paragraph and Pysähdy ja mieti), example-390-1 and -2 (two-step unit conversion, Vertailu havaintoon heading).
-- The new rows align at the equals signs and nothing is clipped. The table is readable at 390 px, and the Aineisto card has its choices and the "Esimerkkiaineisto" label. The new ### heading separates cleanly from the substitution chains.
-- Finnish: "kärry" is used consistently, the answer options are parallel, and feedback separates the model value from the real measurement.
+- Delta (fi, inquiry.json only: the Aineisto/Data task feedback in Tutki, two changed numbers or words): fy1-5-stage-tutki-390-3 opened. Table, choices and Vastaa button intact.
+- The feedback itself is closed in that capture, so it was judged from the diff: the series 0.90, 0.75, 0.63, 0.63, 0.56 now matches the table (0.9/1.0, 1.5/2.0, 1.9/3.0, 2.5/4.0, 2.8/5.0). Units are LaTeX, nothing else changed.
+- Layout around the change is intact: table readable at 390 px, choices as whole rows, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

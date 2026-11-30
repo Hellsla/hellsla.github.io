@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 30e7ca978d835507
+CONTENT-HASH: 28df8dae968b4788
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json Prediction 1 and the Data task — "cart" is new here, while Prediction 2 and the Key idea say "trolley". Use one word.
-- [Minor] Data task — "Plot the points in an $(t, s)$ coordinate system": it reads "a (t, s)". Write "a".
-- [Minor] Prediction 1 — "at the times $0$, …": the first time has no unit. Write $0\,\text{s}$.
+- [Minor] Prediction 1 — first time "0" has no unit; write $0\,\text{s}$ (carried over, optional).
 
 ## Checked
-- Delta: stage-ennusta-390-1, stage-tutki-390-3 (Data table and choices), theory-1280-1 (direction paragraph and Stop and think), example-390-2 (two-step conversion, substitution, comparison).
-- Layout survived: nothing is clipped, the table is readable, and the fractions in the conversion chain are legible. Decimal point and units are LaTeX.
+- Delta (en, inquiry.json only: the Aineisto/Data task feedback in Tutki, two changed numbers or words): fy1-5-stage-tutki-390-3 opened. Table, choices and Answer button intact.
+- The feedback itself is closed in that capture, so it was judged from the diff: the series 0.90, 0.75, 0.63, 0.63, 0.56 now matches the table (0.9/1.0, 1.5/2.0, 1.9/3.0, 2.5/4.0, 2.8/5.0). Units are LaTeX, nothing else changed.
+- Layout around the change is intact: table readable at 390 px, choices as whole rows, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
