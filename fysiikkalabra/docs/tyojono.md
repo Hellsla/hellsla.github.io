@@ -243,6 +243,7 @@ A = pysyvä hyväksyntä (käännökset hyväksytystä suomesta, tarkistuslöyd�
 Tekijäraja (opettaja 2026-11-28 koordinaattorin chatissa: "Add more workers"): yli kolme tekijää sallittu; jaetut muutokset edelleen yksin (sääntö 3).
 
 ## 37. Pedagogiset ratkaisut toiselle opettajalle, Opettajalle-sivu (opettaja 2026-11-28 koordinaattorin chatissa: "Lisää opettajalle sivulle")
+**Varattu (vaihe 1, luonnos): claude/37-opettajalle-pedagogiikka-luonnos.** Vain tekstiluonnos `docs/audits/2026-11-30-opettajalle-pedagogiikka-luonnos.md`; sivulle ei toteuteta ennen kuin opettaja on hyväksynyt suomenkielisen tekstin (B).
 Lähde: pedagoginen auditointi (PR #906) ja sessio "Ruukkilabra pedagogical development". Lyhyt teksti siitä, mitä materiaali tekee: ennuste ennen näyttöä, vihjeet ennen ratkaisua, mallivastaus vasta oman yrityksen jälkeen, itsearvio tarkistusten jälkeen. Paikka: Opettajalle-sivu. Opettajan rajaus 2026-11-28: ei lähdeviitteitä ("Dont add references yet"); viitekehysten termejä ei otsikoiksi; tutkijoita ei mainita, ellei opettaja toisin sano. fi, fi-easy, en; suomenkieliset sanamuodot opettajalle (tekijäsessio tai B), käännökset A1. Kohtien 35 ja 36 jälkeen, jotta teksti kuvaa olemassa olevaa. Jaettu, jos sivu syntyy `scripts/build.py`:stä tai `lang/`-tiedostoista.
 
 ## 38. Pedagoginen viitekehys tekijöille (opettaja 2026-11-28 koordinaattorin chatissa: "Add theoretical framework")
