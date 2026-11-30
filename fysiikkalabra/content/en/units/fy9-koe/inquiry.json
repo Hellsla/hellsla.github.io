@@ -16,8 +16,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Aino and Eetu solve the same problem: how large an average force accelerates a bicycle and its rider from rest. Both end up with the number $71$. Aino's answer is two lines of numbers. Eetu writes what is known, which law applies and why, solves the formula, substitutes the values with their units and compares the result with the rider's weight. The examiner gives Eetu clearly more points.",
-      "question": "What must a physics answer contain besides the right number, and why?"
+      "text": "Aino and Eetu solve the same problem: an electric scooter and its rider, $64\\,\\text{kg}$ in all, accelerate from rest to $20\\,\\text{km/h}$ in $5.0\\,\\text{s}$, and the question is the average net force. Aino's answer is two lines of numbers. Eetu writes his answer out step by step. The examiner gives them different points.",
+      "question": "Why do the points differ?"
     },
     {
       "id": "pred-1",
