@@ -1,19 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 687dfed72ea0a20a
+VERDICT: FAIL
+CONTENT-HASH: 013a48481176fd63
 
 ## Blocking
-- none
+- [Major] fy5-3-sim-390.png (simulation at 390 px) — the canvas's lower edge and shadow overlap the top of the Start and Reset buttons (flat-cut tops in the capture); the stacked "Change of velocity" panel is taller than the canvas box that holds it. The sim.js diff only removed the note paragraph, so the canvas height or the sim's own layout calculation probably no longer fits the stacked narrow layout — controls must never be covered; at 1280 px the layout is fine — fix: make the stacked canvas height include the Δv panel (sim.js size calculation, or the sim-embed container) so the buttons clear it; re-capture sim-390 and check at 360 px.
 
 ## Polish
-- [Minor] second Pysähdy ja mieti block (acceleration) — placed after the paragraph and figure that state the answer outright ("in uniform circular motion the object is accelerating"), so it checks reading rather than thinking — optional: move it before the figure's paragraph's last sentences, or ask "why is the net force not zero?"; keep if the teacher wants a plain recall check.
-- [Minor] opened answers — no capture of an opened answer exists in the packet; layout at 360/390/768/1280 px passed in the deterministic check (answers included) — for the next screenshot round, add an opened-answer capture.
-
-## Vanhan sisällön löydökset
-- none noted
+- [Minor] sim lead text — "The panel on the right or below shows how the velocity changes." fine, but the removed note named the colours (blue velocity, black change); the legend is now only implicit (labels $\overline{v}$, $\Delta\overline{v}$ on canvas suffice) — optional.
 
 ## Checked
-- selita-390-1..4 (fi; en parts 2 and 4; fi-easy parts 2 and 4): all three blocks at 390 px, closed state; placement after the figure each explains (velocity at the top: left for counterclockwise, correct), card style, heading "PYSÄHDY JA MIETI"/"STOP AND THINK", Vastaus/Answer control, spacing to the following text. Maths in blocks 3 set as inline LaTeX with units, decimal comma (fi, fi-easy) and point (en); 2π·2,0/4,0 ≈ 3,1 m/s presentation fine. Block texts read from the diff.
-- Not captured: opened answers (judged from source and the passing 360 px layout check).
+- fy5-3-sim-390.png (cropped and enlarged around the buttons), fy5-3-sim-1280.png, fy5-3-top-390.png, contact-1.png (hero, figures 2–9 thumbnails), fy5-3-fig-6-390.png, fy5-3-fig-9-390.png.
+- The re-encoded figure webp files and the four option figures render consistently with the palette (velocity blue, nothing clipped) in the contact sheet; not all remaining captures opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
