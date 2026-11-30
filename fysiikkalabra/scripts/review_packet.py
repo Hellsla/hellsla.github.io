@@ -308,7 +308,13 @@ def scope_line(sc):
     """The line 3 a PASS of an added-exercise delta review writes, so `reviews.py verify` can re-derive what it covered."""
     return (f"\n**Line 3 of a PASS report** (after the hash): `SCOPE: delta added-exercise from {sc['from']} base {sc['base'][:12]}`, copied character for character "
             "(no words of your own on that line: a free-form SCOPE line fails CI), so CI "
-            "can check that nothing but the added exercises changed since the version you passed (`reviews.py verify`).\n")
+            "can check that nothing but the added exercises changed since the version you passed (`reviews.py verify`). The form is "
+            "`SCOPE: delta <categories> from <16-hex hash you passed> base <commit, 7-40 hex>`: `from` is the hash of your previous report and `base` the commit that held that version "
+            "(both are in the line above; nothing to look up). Never copy a SCOPE line from the quoted previous report.\n")
+
+
+NO_SCOPE = ("\nWrite **no `SCOPE:` line** in this report (the packet gives one only for an added-exercise delta): `reviews.py verify` rejects a free-form one, "
+            "and the only form it accepts is `SCOPE: delta <categories> from <hash> base <commit>`. Never copy one from your previous report.\n")
 
 
 def exercise_packet(folder, role, fix=False):
@@ -332,7 +338,7 @@ def exercise_packet(folder, role, fix=False):
                 out += (f"\n## Delta review\nYou passed this exercise set earlier (report below). Since then only the diff below changed ({sc['why']}). "
                         f"Judge the diff in its context (the current files are on disk if you need more). If the change cannot be judged reliably this way, "
                         f"write `ESCALATE: full review needed` as line 3 of your report (verdict FAIL) and stop.\n\n### Your previous report\n```\n{prev.strip()}\n```\n"
-                        f"### Changes since the version you passed\n```diff\n{sc['diff'].strip()}\n```\n")
+                        f"### Changes since the version you passed\n```diff\n{sc['diff'].strip()}\n```\n" + NO_SCOPE)
             else:
                 if sc["why"] != "no earlier PASS": out += f"\n## Full review\nReason: {sc['why']}.\n"
                 out += "\n## The exercise set\n" + "".join(block(courses.lesson_file(folder, n)) for n in files if role == "science" or n != "answers.py")
@@ -390,7 +396,7 @@ def packet(folder, role, fix=False, audit=False):
                 out += (f"\n## Delta review\nYou passed this lesson earlier (report below). Since then only the diff below changed ({sc['why']}). "
                         f"Judge the diff in its context; the rest of the lesson is as you approved it (the current files are on disk if you need more context). If the change cannot be judged reliably this way, "
                         f"write `ESCALATE: full review needed` as line 3 of your report (verdict FAIL) and stop.\n\n### Your previous report\n```\n{prev.strip()}\n```\n"
-                        f"### Changes since the version you passed\n```diff\n{sc['diff'].strip()}\n```\n")
+                        f"### Changes since the version you passed\n```diff\n{sc['diff'].strip()}\n```\n" + NO_SCOPE)
             else:
                 if sc["why"] != "no earlier PASS": out += f"\n## Full review\nReason: {sc['why']}.\n"
                 both = scope(folder, "exercises")[role]["mode"] == "full"   # a new lesson: one reviewer run judges both parts, two reports
@@ -556,7 +562,7 @@ def visual_packet(folder, part="lesson"):
                     f"({sc['why']}; categories: {', '.join(sc['categories'])}). Judge the changed text, figures and formulas in their captures, plus enough of the "
                     f"surrounding page to see the layout survived. If that cannot be done reliably, write `ESCALATE: full review needed` as line 3 (verdict FAIL) and stop.\n"
                     f"\nChanged files: {', '.join(f'`{x}`' for x in files) or '(see the diff)'}\n\n### Your previous report\n```\n{prev.strip()}\n```\n"
-                    f"### Changes since the version you passed (figure bodies included; open the captures to judge them)\n```diff\n{sc['diff'].strip()}\n```\n")
+                    f"### Changes since the version you passed (figure bodies included; open the captures to judge them)\n```diff\n{sc['diff'].strip()}\n```\n" + NO_SCOPE)
         else:
             both = part == "lesson" and scope(folder, "exercises")["visual"]["mode"] == "full"
             names = ["lesson.md", "inquiry.json", "exit-ticket.json"] if part == "lesson" else []
@@ -654,7 +660,7 @@ def batch(ids, role, lang=courses.SOURCE_LANG):
             "\n## Reports: one per lesson\nFor every lesson below write `<its folder>/review/" + role + ".md`, under 250 words: line 1 `VERDICT: PASS` or "
             "`VERDICT: FAIL`, line 2 `CONTENT-HASH: <python3 scripts/reviews.py hash <id>" + lang_arg + ">` (run it at the start and the end for every lesson: if it changed, "
             "that lesson was edited, redo it), then `## Blocking` (FAIL if and only if non-empty), `## Polish` (at most three), `## Checked` (one line: \"batch delta review: ...\"). "
-            "Never edit a lesson file.\n")
+            "Never edit a lesson file.\n" + NO_SCOPE)
     skipped = []
     for lid in ids:
         folder = folders[lid]; sc = scope(folder)[role]
