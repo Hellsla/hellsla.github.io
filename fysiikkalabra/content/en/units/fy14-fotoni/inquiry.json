@@ -306,7 +306,7 @@
    "type": "numeric",
    "title": "The charge-to-mass ratio from one reading",
    "optional": true,
-   "prompt": "Example data: at $U = 200\\ \\text{V}$ and a coil current of $I = 1.50\\ \\text{A}$, a group measured the **diameter** of the circle as $8.2\\ \\text{cm}$. One coil has $N = 130$ turns and the radius $R = 0.150\\ \\text{m}$, as in the Fotoni instruction. Calculate $e/m$. Give the answer as a number times $10^{11}\\ \\text{C/kg}$: for example, type $1.9$ for ${1.9 \\cdot 10^{11}\\ \\text{C/kg}}$.",
+   "prompt": "At $U = 200\\ \\text{V}$ and a coil current of $I = 1.50\\ \\text{A}$, a group measured the **diameter** of the circle as $8.2\\ \\text{cm}$. One coil has $N = 130$ turns and the radius $R = 0.150\\ \\text{m}$, as in the Fotoni instruction. Calculate $e/m$. Give the answer as a number times $10^{11}\\ \\text{C/kg}$: for example, type $1.9$ for ${1.9 \\cdot 10^{11}\\ \\text{C/kg}}$.",
    "answer": 1.74,
    "unit": "${\\cdot 10^{11}\\ \\text{C/kg}}$",
    "tolerance": 0.025,
