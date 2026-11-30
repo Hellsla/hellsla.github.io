@@ -320,7 +320,7 @@
     {
      "text": "$10.2\\ \\text{eV}$",
      "correct": true,
-     "feedback": "Right. The levels are $E_2 = -3.40\\ \\text{eV}$ and $E_1 = -13.6\\ \\text{eV}$, so $E_2 - E_1 = 10.2\\ \\text{eV}$: the photon has exactly the energy of a jump from $n = 1$ to $n = 2$. This is also why a cool gas in front of a hot source takes out exactly the wavelengths that the gas would send out itself: dark lines, as in the spectrum of the Sun."
+     "feedback": "Right. $$\\begin{aligned} E_2 - E_1 &= -3.40\\ \\text{eV} - (-13.6\\ \\text{eV}) \\\\ &= 10.2\\ \\text{eV} \\end{aligned}$$: the photon has exactly the energy of a jump from $n = 1$ to $n = 2$. This is also why a cool gas in front of a hot source takes out exactly the wavelengths that the gas would send out itself: dark lines, as in the spectrum of the Sun."
     },
     {
      "text": "$2.0\\ \\text{eV}$",
