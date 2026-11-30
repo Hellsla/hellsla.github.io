@@ -1,14 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 1a10334fb0ab1de2
+VERDICT: PASS
+CONTENT-HASH: 644cf015613dcfed
 
 ## Blocking
-- [Major] inquiry.json Prediction 2, correct-choice feedback — "per 100 g of chocolate" has a plain quantity in edited text (visible in open-ennusta-1280-1: "per 100 g" set in body type next to the KaTeX $2200\,\text{kJ}$) — teacher rule 2026-11-01, a plain number with unit in new or edited text is Major — write "per $100\,\text{g}$ of chocolate".
-
-## Polish
 - none
 
+## Polish
+- [Minor] inquiry.json Esimerkit table header "per 100 g" — plain quantity in a table header (unchanged text; also figures.json label) — write "per $100\,\text{g}$".
+
 ## Checked
-- Delta (Predict 2 rewording): en fy2-5-open-ennusta-1280-1; layout otherwise intact, feedback boxes render well.
+- Delta (Predict 2 rewording): en fy2-5-open-ennusta-1280-1 (the prompt now says "per hundred grams" in words, KaTeX values; feedback boxes render well); fy2-5-stage-sovella-390-2 (layout around the edited example intact).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

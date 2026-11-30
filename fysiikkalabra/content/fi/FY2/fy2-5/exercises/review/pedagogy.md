@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 413d34fdba6f38e6
+CONTENT-HASH: c072a330d11f9aa6
 
 ## Blocking
 (none)
 
 ## Polish
-1. exercises/solutions.md L3-04 d) — the line says m_p' = 4024 kg and then subtracts 4023,5 kg - 3313,1 kg: a student who subtracts 4024 - 3313 gets 711 and may think the book is wrong. Fix: write the unrounded values in the m_p' and m_p results too (… = 4023,5 kg; pellets 3313,1 kg), or add "(erotus lasketaan pyöristämättömistä arvoista)".
+(none)
 
 ## Checked
-- Diff is one solution line and a comment: the answer 710 kg is unchanged and correct (4023,5 - 3313,1 = 710,4).
-- Showing the unrounded values explains the rounding of the difference to two significant figures, matching the data (0,70, 17 MJ/kg).
-- The step is still symbolic first (m = E_hyöty / (eta H)), then substituted with units.
-- Rest of the set as I passed it earlier; nothing else touched.
+- Delta is one solution block of L3-04 d): the rounding Polish from round 1 is fixed.
+- m_p = 47 880 / (0,85 * 17) = 3313,5 kg and m_p' = 47 880 / (0,70 * 17) = 4023,5 kg; the difference 710,0 kg is about 710 kg, so a student who subtracts the shown values gets the stated result.
+- The final answer (3300 kg, 1300 kg, 710 kg, two significant figures) is unchanged and consistent with the data.
+- Each step stays symbolic first, then substituted with units.
+- Rest of the set as passed earlier; nothing else touched.
