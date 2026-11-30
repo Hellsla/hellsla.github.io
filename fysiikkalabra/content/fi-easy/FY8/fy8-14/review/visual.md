@@ -1,6 +1,6 @@
 VERDICT: PASS
 CONTENT-HASH: 0c8c913c783c4600
-SCOPE: delta answers,experiment,numbers,teacher-figure,wording from aaf214785b048e58 base 7a38d29
+SCOPE: delta answers,experiment,numbers,teacher-figure,wording from 6f06cd478fb28f45 base 7a38d29
 
 ## Blocking
 
