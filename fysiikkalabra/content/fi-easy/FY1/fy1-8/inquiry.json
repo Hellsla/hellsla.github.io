@@ -27,13 +27,13 @@
       "prompt": "Oppilas mittaa saman ajan kolmesti ja saa $2{,}0\\,\\text{s}$, $2{,}2\\,\\text{s}$ ja $1{,}8\\,\\text{s}$. Mikä on mittaustulosten keskiarvo?",
       "choices": [
         {
+          "text": "$2{,}2\\,\\text{s}$",
+          "feedback": "Tämä on suurin lukema, ei keskiarvo. Keskiarvossa kaikki mittaukset vaikuttavat yhtä paljon (luku *Mittaaminen ja mittauksen luotettavuus*)."
+        },
+        {
           "text": "$2{,}0\\,\\text{s}$",
           "feedback": "Oikein: keskiarvo on summa jaettuna mittausten määrällä. Summa on $6{,}0\\,\\text{s}$. Keskiarvo on siis $6{,}0\\,\\text{s} : 3 = 2{,}0\\,\\text{s}$.",
           "correct": true
-        },
-        {
-          "text": "$2{,}2\\,\\text{s}$",
-          "feedback": "Tämä on suurin lukema, ei keskiarvo. Keskiarvossa kaikki mittaukset vaikuttavat yhtä paljon (luku *Mittaaminen ja mittauksen luotettavuus*)."
         },
         {
           "text": "$6{,}0\\,\\text{s}$",
