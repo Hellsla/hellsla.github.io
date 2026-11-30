@@ -1,16 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: bbb908bdb2fcfb8e
+VERDICT: PASS
+CONTENT-HASH: 23cf1121d1015995
 
 ## Blocking
-- [Major] exercises/solutions.md, solution fy5-9-L2-04 (Periaate) — "Kello laskee jaksoja ja lisää jokaisesta kevään jaksonajan $T$" — garbled word "kevään" makes the sentence unintelligible in the clock-lag solution — rewrite: "Kello laskee jaksot ja lisää jokaisesta jaksosta aikaa $T$, vaikka todellinen jakso kestää $T'$. Vuorokaudessa se ehtii tehdä vain $\tfrac{t}{T'}$ jaksoa."
+(none)
 
 ## Polish
-- [Minor] solutions.md fy5-9-L2-06 Järkevyys — a display block $$…$$ sits mid-sentence and the full stop falls on its own line; use inline math.
-- [Minor] solutions.md fy5-9-L3-04 Järkevyys — same: display block inside "ja malli ennustaa saman (…)".
-- [Minor] solutions.md fy5-9-L2-05 — "Silmämääräinen sovitus … Pieni vaihtelu on siis odotettua" sits in Vastaus before the point; fine, but "siis" follows no stated cause — drop "siis".
+- [Minor] fy5-9-L2-06 (9-14) solution, Kaava block (open-exercises-L2-1280-3) — four equations are centred as separate rows, so the equals signs do not line up in one column — author as an `aligned` block with `&=` per row.
+- [Minor] L3-01 (9-20) Sijoitus (open-exercises-L3-1280-1) — "$400\,\tfrac{1}{\text{s}^2}$" is set with a small stacked unit; `$400\,\text{s}^{-2}$` reads better.
 
 ## Checked
-- fig-9 (kuvaaja-k) at 390: axes, units, grid, peaks at 0, 0,4, 0,8 s legible; L3 exercise captures at 1280 part 9 (aligned chains, answer block, järkevyys) fine; solutions.md read in full.
+- open-exercises-L2-1280-3 and open-exercises-L3-1280-1 at 1280 px: task text, answer field, answer, solution steps, Järkevyys block, units and decimal comma all read correctly; no clipping.
+- Figure task `kuvaaja-k` (fig-9-390): axes with quantities and units, ticks readable, data a curve only, description matches.
+- Other exercise captures not opened one by one; the layout and accessibility checks in the packet are clean.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 3 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a762564c544f5387
+CONTENT-HASH: af77cb8fd91bfc39
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md "Kaavan voi perustella ympyräliikkeen avulla" (theory-1280-2) — the shadow/normaalikiihtyvyys derivation is a dense 90-word paragraph with five inline fractions; heavy for S2 readers — split after "komponentti" into two paragraphs.
-- [Minor] lesson.md "Jännitysvoimasta käytetään tässä tunnusta S" — fine, but "kumoaa painon langan suuntaisen komponentin" is not explained in simple words for fi-easy — add one clause "eli lanka vetää yhtä paljon kuin paino vetää langan suuntaan".
-- [Minor] fig-4 (heiluri) — the G_n label sits close to the dashed arrow tip and G_t is small at 390 px; both legible but tight — move labels about 6 px outward.
+- [Minor] lesson.md figure `xt` (fig-3-390, theory-1280-1) — the label $A$ beside the amplitude arrow sits against the third peak, where the curve runs past it — move it to the left of the arrow, inside the plot.
+- [Minor] figure `heiluri` (fig-4-390) — the label $\overline{G}_\text{t}$ sits on the dashed arc of the path, and the figure writes $G_\text{t} = G\sin\alpha$ while the text writes $G_\text{t} = mg\sin\alpha$ without ever naming $G$ — move the label off the arc; write $G = mg$ in the text or use $mg$ in the figure.
+- [Minor] figure `energia` (fig-5-390) — the $E$ line at $0{,}10\,\text{J}$ lies between gridlines and carries no value, so the reader must interpolate; the sim uses $A = 0{,}10\,\text{m}$ where the graph uses cm — add a tick at $0{,}10$ or write $E = 0{,}10\,\text{J}$ beside the line.
+- [Minor] lesson.md Foucault photo in "Paikka ajan funktiona" — the caption talks about pendulum period before the pendulum is introduced, beside the x(t) section — move the photo next to "Matemaattinen heiluri".
+- [Minor] example stage 5 (example-390-1) — `= 24,67 N/m` keeps four figures before the rounded result in stage 6, which is fine, but the page shows it as the final row without a remark; a reader may take it as the answer — optional: "≈".
 
 ## Checked
-- fig-1..5, fig-9 at 390; top-390; sim-390; example-390-1; theory-1280-2; L3 exercises 1280 part 9; contact sheets not needed. Colours (force red, a orange, v blue) consistent; labels LaTeX; no clipping seen.
+- fig-1…fig-5 and fig-9 at 390 px; intro-1280; theory-1280-1 and -2; sim-390; example-390-1.
+- Exercise captures open-exercises-L2-1280-3 and L3-1280-1 (see the exercise report).
+- Not opened one by one: the remaining exercise parts, experiment and stage captures (layout checks clean in the packet).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
