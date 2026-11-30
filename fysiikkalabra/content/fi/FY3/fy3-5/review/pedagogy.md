@@ -1,20 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 808fdf02b1be8377
+CONTENT-HASH: a072cb76bb4b68c7
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md Ydinajatus, first paragraph — holds four ideas (U defined, T vs U, phase change, amount of matter) in one long block over the 120-word guide — split after "...sisäenergia kasvaa" (T vs U) and before "Sisäenergia riippuu myös aineen määrästä".
-- lesson.md, both first `pysahdy` stops — the paragraph just above states the answer word for word, so the stop tests reading, not thinking — ask before the claim or vary the case.
-- inquiry.json pred-2 — the correct option is by far the longest and already writes "ΔU = W", a cue that gives the answer away; shorten it and drop the formula to the feedback.
-- inquiry.json pred-1 — Aino's and Cem's feedback quote experiment numbers (293 K, 12 J) before the student has run them in the sim for that case; fine after reveal, but check wording reads well if reopened.
+- inquiry.json check-3 prompt — says "teet suunnilleen saman työn" both times, but koe-1 showed that a fast push does more work (19,1 J vs 13,1 J) — a student may feel the sim and the check disagree. Fix: add "oikeassa pumpussa" and "samaan paineeseen tarvittava työ" wording, or drop the equal-work claim and let the heat-escape time carry the explanation.
+- inquiry.json pred-2 correct option — it states "ΔU = W" and that more work means more heating, so the wording nearly gives the answer to a four-way choice. Fix: phrase it without the formula ("kaasu lämpenee sen mukaan, kuinka paljon siihen tehdään työtä") and keep ΔU = W for the feedback.
+- lesson.md Ydinajatus, first paragraph — about 170 words with four ideas (U definition, temperature, phase change, amount of matter). Fix: split in two with a short subheading, e.g. "Lämpötila ja sisäenergia".
+- sim controls — "Männän nopeus" and "Nopeus" (animation tempo) sit side by side and are easily confused on a phone. Fix: label the second one "Animaation nopeus".
+- inquiry.json kokeile `model` — the adiabatic formula T₂ = T₁(V₁/V₂)^(γ−1) and the five degrees of freedom go past FY3; it is behind a closed box, so only trim it (keep the ε ~ 329 vs 330 K comparison without γ).
 
 ## Checked
-- Path: prior (työ, Joule, kaasun mikromalli) → hook → two committed predictions → two controlled experiments (one varied, one locked each) → theory → staged 7-step example → checks; the opening question is answered (work, then heat out via walls).
-- Experiments can refute both predictions (Aino, Cem and the "speed itself" idea each fail on a stated reading); the conductive-wall run shows Q = -W, the pumped-air heat leaving.
-- Sim at 1280 and 390 px is legible; text sits behind Käyttöohje, Mallin oletukset, Laskennan selitys; model values called model values.
-- Sign convention (W done on the system) is explicit in the formula, the sign figure, the error-spotting item and every mistake feedback.
-- Siirto (tulimäntä), check items and exit ticket test the core idea; mistake values (6,6 and 599,4) match real errors; solutions have all seven steps.
-- Finnish: terms from glossary; case after number+unit correct; lämpö/sisäenergia kept apart.
-- Workload about one lesson on the core path (retrieval, reflect, error-spotting, siirto, check-2, check-3 optional).
+- Path: prerequisites (Työ ja energia, tilanmuuttujat) retrieved via the pump; the opening question is answered by koe-2 plus the conclusion, and the valve cooling by check-1 and the optional reflection.
+- pred-1 and pred-2 are real arguments before the evidence; each wrong option cites a table reading and names the misconception (pressure, "lämpö tiivistyy", speed alone).
+- koe-1 and koe-2 lock the right variable; conductive walls (p = 1,33 p₀, T back to 293 K) can refute the pressure and heat-as-substance explanations; the W/Q/ΔU bars are tied to the question.
+- The simulation emerges from particle hits, not from the formula; the model box states its simplifications (no friction, 40 particles).
+- Lesson form: four figures sit by their paragraphs and are legible (work-sign capture at 390 px checked); staged example has seven stages, one step each.
+- Concept checks have misconception distractors (heat in a body, "temperature transfers"); the explain criteria are observable.
+- Exit ticket: sign of W plus the isolated-system idea; no answer disclosed before action.
+- Workload: core path fits one lesson; retrieval, error-spotting, transfer and check-3 are optional.
+- Finnish: terms agree with the glossary; "lämmöksi" is used correctly as a naming of heat; case endings after units correct.
+- Phone captures (sim 390, lab 1280): controls and readout readable, nothing clipped.
