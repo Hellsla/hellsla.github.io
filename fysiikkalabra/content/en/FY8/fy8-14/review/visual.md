@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7b75b9ecdf1a3e54
+CONTENT-HASH: 82c40953dd0e2435
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json, new Prior knowledge item — the fourth item is longer than its siblings (about 6 lines) but wraps cleanly; optional.
+(none)
 
 ## Checked
-- intro-1280 (en): the new Prior knowledge item (beta plus decay, annihilation, $511\,\text{keV}$) renders correctly: upright unit, chapter line below, no clipping, three-column layout survives.
-- Conclusion criteria (Investigate, after koe-1) show only in self-assessment, no capture; read in source: "…the image becomes more accurate as the number of coincidences grows." is fluent and the glossary terms are consistent.
+- Delta (inquiry.json: Think about it hook text and the shortened fourth Prior knowledge item). Opened stage-herata-390 and intro-1280.
+- Hook: the new sentence on positron annihilation and the two $511\,\text{keV}$ photons in "nearly opposite directions" is fluent, the quantity renders as one KaTeX formula, paragraph length fine, question stays last.
+- Prior knowledge at 1280 px: the shortened beta plus item and its chapter link render cleanly; three-column layout intact, nothing clipped.
+- Figures unchanged: not re-judged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
