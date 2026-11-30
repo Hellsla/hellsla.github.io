@@ -61,6 +61,7 @@ Ei tekijää: #598 suljettu yhdistämättä. Ääni Oskari - Finnish; mp3-tiedos
 ## 5d. Leikkautuvat kaavat omalle rivilleen (opettaja 2026-11-15)
 Tehty kaikille kursseille FY1–FY9 (loki §5d: kurssikohtaiset luvut, opit ja listalle jääneet rivit). Jäljellä vain
 `docs/clipped-formulas/`:n tähderivit; ne tehdään 0c:n jälkeen ilman täysiä katselmointeja. Menetelmä: loki §5d "Opit".
+Varattu (tähderivien mittaus FY2–FY7, FY14): claude/5d-tahderivit-mittaus
 FY1 tehty (#724). FY2 tehty (#749): jäljellä 14 riviä (lainatut opiskelijan laskut exercises.json:ssa fy2-3, fy2-8; fy2-6:n ja fy2-8:n Järkevyys-ketjujen jatkorivit). FY3: 20 riviä jää (fy3-15:n kolme rivinvaihtoa tehty; lainatut
 opiskelijan laskut ja lauseen sisäiset ketjut fy3-4, fy3-5, fy3-12 sekä fy3-10:n `\dfrac`-rivi, jonka rivittäminen vaatisi sisältömuutoksen; ei tehtävissä pelkällä rivityksellä, koska `$$` irrottaa lauseen sisältä välimerkin ja päätteen, esim. "…kg:n massan").
 
