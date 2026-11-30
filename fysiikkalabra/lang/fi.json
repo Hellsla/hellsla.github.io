@@ -1866,8 +1866,8 @@
     },
     "fy6-6": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
-      "nollaa": "Nollaa",
+      "pysayta": "Tauko",
+      "nollaa": "Alusta",
       "jannite": "Lähteen jännite $U = {{U}}\\,\\text{V}$",
       "vastus": "Vastus $R_{{n}} = {{R}}\\,\\Omega$",
       "kytkenta": "Kytkentä",
@@ -1940,7 +1940,7 @@
     },
     "fy6-12": {
       "paasta": "Päästä irti",
-      "alkuun": "Alkuun",
+      "alkuun": "Alusta",
       "jannite": "Jännite $U = {{U}}\\,\\text{V}$",
       "vali": "Levyjen väli $d = {{d}}\\,\\text{cm}$",
       "hiukkanen": "Hiukkanen",

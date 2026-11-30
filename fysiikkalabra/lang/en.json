@@ -1905,7 +1905,7 @@
     },
     "fy6-6": {
       "kaynnista": "Start",
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "nollaa": "Reset",
       "jannite": "Source voltage $U = {{U}}\\,\\text{V}$",
       "vastus": "Resistor $R_{{n}} = {{R}}\\,\\Omega$",
