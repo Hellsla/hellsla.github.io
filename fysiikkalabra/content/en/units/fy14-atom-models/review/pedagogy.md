@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 3bb76ec56defdd8d
+CONTENT-HASH: 54c5b207579f04c8
 
 ## Blocking
 None.
 
 ## Polish
-- The unit has no "Sovella itsenäisesti" tasks.json. The packet's deterministic section reports that file as missing. I judged the unit's inquiry as the packet's task set.
-- In the fusion explain task (check-explain), the first sentence starter ("A nucleus is ... and positively charged, so two nuclei ...") nearly gives the first criterion away. This is acceptable scaffolding for an English-language-support unit.
+- The unit has no "Sovella itsenäisesti" tasks.json. I judged the unit's inquiry as the task set.
+- In the fusion explain task, the first sentence starter nearly gives the first criterion away. This is acceptable scaffolding for a language-support unit.
 
 ## Checked
-- Round 2, full mode. The only change since the passed hash 9c356604b07e5331 is the layout of the closest-approach solution, in inquiry.json. The solution still has all seven stages: Given, Principle, Formula in symbols, Unit conversions, Substitution, Answer with its significant figures, and Reasonableness. The substitution is now split into two short paragraphs, which a student can follow. Numbers, units and reasoning are unchanged.
-- Learning path: Pohdinta (the hook and the closed-box pair talk), then two committed predictions that are revealed after their theory, then the evidence, then theory, the worked example, application and the checks. No answer is disclosed before the student acts.
-- Prior knowledge is stated. The prediction feedback names each misconception: Thomson's expectation, solid atoms, and brightness versus photon energy.
-- The activities fit the topic. The gold-foil paths figure is read by the student, the measured Balmer table is used for the red-line photon energy, and Bohr's model is checked against that measurement with the 5→2 jump. There is no simulation for its own sake.
-- Distractors are misconception-based, and the numeric mistakes (using only one level, wrong squares, the alpha charge) have their own feedback.
-- The explain tasks have observable criteria that match the question. The workload fits 75 minutes, and the teacher.md timing and fast/short-of-time plans are realistic.
-- The proton task is a genuine variation: it reuses the method with a changed charge and a changed given, and the reasonableness check links it back to the worked example.
-- The 8.3 MeV and 27 fm values are consistent across the unit.
-- Language support (word banks, sentence starters, French corner) is accessible.
+- Round 3, full mode. The only change since my PASS is the formatting of the Substitution step in the closest-approach solution. It now gives the three values, then kq1q2, then d = kq1q2/E_k as a separate paragraph. All seven stages are still there. The numbers, units and reasoning are unchanged: 1.823e-26 J·m / 1.330e-12 J = 1.37e-14 m, so 14 fm.
+- Learning path: Pohdinta, then two committed predictions revealed after their theory, then the evidence, theory, worked example, application and checks. No answer is disclosed before the student acts.
+- The prediction feedback names the misconceptions: Thomson's expectation, solid atoms, brightness versus photon energy.
+- The activities fit the topic. The student reads the gold-foil paths figure, uses the measured Balmer table, and checks the 5→2 jump against it. There is no simulation for its own sake.
+- Distractors are misconception-based, and the numeric mistakes have their own feedback. Explain criteria are observable and match the question.
+- The proton task is a genuine variation, and its reasonableness check links back to the 27 fm of the worked example.
+- Workload fits 75 minutes. The language support is accessible.
 - Not judged: figure captures, because the packet lists none.
