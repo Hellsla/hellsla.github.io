@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 89b473aed685783d
+CONTENT-HASH: 7852e2c382acc868
 
 ## Blocking
 (none)
@@ -8,4 +8,9 @@ CONTENT-HASH: 89b473aed685783d
 (none)
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti -laatikot): pakettikaappaukset eivät sisällä laatikoita, joten renderöin sivun (build.py → preview/fi-easy/fy6-13.html) Chromiumilla 360 px:llä, avasin kaikki aside.stop-think-vastaukset ja mittasin: 3 laatikkoa, ei leikkautumista, ei vaakavieritystä, ei KaTeX-virheitä; avasin kuvakaappaukset laatikoista (yksiköt, desimaalipilkku {,}, \cdot, kaksoispisteet kunnossa). Sisältö hash-vaihto vain fy6-10 ja fy6-13 (yksi vastauslause muutettu kesken, ulkoasuun vaikuttamaton).
+- Delta (sim.js: colour-legend note under the simulation removed; teacher-approved webp pictures and figure bodies). Opened sim-390 and sim-1280: the canvas labels (+Q, -Q, E, d, W, axes with units) carry the meaning on their own and the charges have +/- signs, so colour is not alone and the removed legend is not missed; no clipping, readout and controls intact.
+- Opened top-390 (hero picture, clear, restrained), fig-2-390 (rakenne), fig-4-390 (eriste, air vs dielectric), fig-row-1280 (figure beside text). Labels are LaTeX, units and decimal comma fine, layout survived.
+- Did not open the exercise captures (not touched by the diff).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
