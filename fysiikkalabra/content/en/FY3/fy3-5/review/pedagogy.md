@@ -1,25 +1,24 @@
-VERDICT: FAIL
-CONTENT-HASH: 20119961735317af
+VERDICT: PASS
+CONTENT-HASH: e6d1727311bbf565
 
 ## Blocking
-- lesson.md:101 (Key idea, first paragraph) — one paragraph of about 230 words holds five ideas: the definition of U, temperature versus U, melting, state change, and the amount of substance. This breaks the 120-word rule and is a wall of text on the page that introduces the lesson's central concept. — Split it under short subheadings (what U is; temperature is not U; U depends on the amount), each with one idea.
-- inquiry.json:329-332 (koe-1, koe-2 `initial`) — The English page shows "Initial state: piston speed = hidas, walls = eristetty" (capture #33), while the dropdowns say "slow" and "insulated". A student cannot match the Finnish values to the controls, so the set-up instruction is unclear. — Show the value labels of the control (slow, insulated) in the Alkutila and Vakiona rows, by a shared mapping or the en labels.
+(none)
 
 ## Polish
-- inquiry.json:304 — "the gas warms more the time more work is done" — "the gas warms more the more work is done".
-- check-3 and siirto say "the same work" for a fast and a slow pump stroke. In the simulation, a fast push does more work (19.1 J versus 13.1 J), and Experiment 1 concludes that speed matters only through the work. The two causal stories (work versus time to leak heat) can clash for a student. One sentence in check-3's model answer, or in the reflect prompt, that separates the insulated sim from a real pump would repair it.
-- pred-2, option "number of pushes" — This is an odd distractor, because the piston makes one push and no student would hold the idea. Replace it with a real misconception, such as "the faster push heats because of friction".
-- pred-2's correct option states ΔU = W in its own text, so the prediction partly hands over the law. Consider "the work done on the gas" without the equation.
-- The hook's valve cooling is raised but answered only in reflect (optional) and check-1. Say so in the required path, or make the reflect prompt non-optional.
+- inquiry.json pred-2, the correct option — its text states "$\Delta U = W$" and is the longest option, so a student can pick it by form and by the equation before the theory has introduced it. Shorten it to "The work done on the gas" and leave the equation to the feedback.
+- inquiry.json pred-2, the option "The number of pushes" — a weak distractor (no student misconception behind it, and "number of pushes" does not match what the simulation varies). Replace it with a real one, for example "how long the push lasts, since the gas has more time to warm up", and fix its feedback.
+- inquiry.json koe-1 and koe-2 `intro` — each is a 70–90 word block of instructions. Split the steps into a short numbered list. "Gas warms more the time more work is done" in pred-2 is unidiomatic: "the more work is done, the more the gas warms".
+- inquiry.json kokeile `model` and lesson.md Key idea — the closed model box uses $\gamma$ and the adiabatic formula $T_2 = T_1(V_1/V_2)^{\gamma-1}$, and the first-law paragraph mentions "kinetic or potential energy" of the system. Both go beyond the FY3 scope (E_k and E_p are FY4). Keep them as a short note or cut them.
+- lesson.md Worked example, Reasonableness stage — it makes two points (the limiting case $Q=-W$ and the comparison with $W$ alone). It would read better as two short sentences each on its own line.
 
 ## Checked
-- Learning path: prior work and Joule's experiment, then pump, heat versus work, then ΔU = Q + W. This matches the slot goals and goes no further.
-- The hook is answered only after commitment; the pump is used throughout.
-- Pred-1 gives three competing explanations (Aino, Bea, Cem) and koe-2 can refute two of them with the pressure and T readings; each option's feedback names the evidence.
-- Pred-2 with koe-1 is refutable. Variables are controlled (walls locked, speed varied).
-- The simulation is legible at 390 and 1280 px, and the text is behind closed boxes. The bars give a meaningful Q, W, ΔU picture.
-- Figures: the energy-balance figure is clear (arrows with labels, sign rule) and the work-sign figure supports the sign convention; colour is not alone.
-- The worked example has seven stages, one step each, with a limiting-case reasonableness check.
-- Find the error, siirto (hints, mistakes) and check-2 (numeric) are sound; the common-mistake values match real errors.
-- The exit ticket tests sign and isolated system, the core ideas.
-- Exercises were not judged (reviewed apart). Finnish was not judged (en run).
+- Path: hook, then the work retrieval, two predictions, an investigation, theory, example, transfer, checks and exit ticket. It meets both slot goals (internal energy, heat, work and the first law) and does not stray beyond them. The opening question is answered by the experiments and the reflection.
+- Predictions are committed before the evidence. Each wrong option's feedback quotes the model readings and repairs a real misconception (pressure alone, heat as a substance, speed itself).
+- koe-1 and koe-2 vary one parameter and lock the other. The readings can refute pred-1 (Aino, Cem) and pred-2 (the speed matters only through the work). The koe-2 bar question tests the reading of signs.
+- The simulation (390 px and 1280 px captures) is readable and the readout is clear. The text is behind the three closed boxes and the lead is short.
+- The work-sign figure is clean and legible. It uses arrows and the W>0 / W<0 labels, so colour is not the only cue. The figure labels agree with the text.
+- The worked example has seven stages and does not repeat the transfer task or the exit ticket.
+- Sign convention ($W$ on the system) is repeated in the Find-the-error task, the transfer task, check-2 and the mistake feedback.
+- Checks: check-1 and check-c2 have misconception-based distractors. check-3 has observable criteria that match the question. The exit ticket tests the core idea, including an isolated system.
+- Workload: the core path is manageable. Retrieval, reflection, error-spotting, transfer and check-3 are marked optional.
+- Exercises were not judged (a separate packet).
