@@ -1,16 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 8ac232cc84dea79a
+VERDICT: PASS
+CONTENT-HASH: 8a589c3a2cf983a0
 
 ## Blocking
-- solutions.md:99 (fy1-5-L3-01, Answer) — A: the line reads "$7.9\,\text{a}$ … three significant figures", but 7.9 has two significant figures. The reason given (40.0 AU, 60.0 AU and 12.0 km/s all have three figures; 20.0 AU has three) supports three. — Write $7.90\,\text{a}$ in Answer and Reasonableness and set `answer` 7.90 in exercises.json, or justify two figures. (Same fix as fi and fi-easy.)
 
 ## Polish
-- solutions.md (fy1-5-L3-01, Principle) — "the Sun's gravity slows it slightly": at 40–60 AU the slowdown is about 0.6 km/s over 7.9 years, about 5 %. "Slightly" is fair because the task states the constant-speed assumption.
+- lessons/FY1/fy1-5/answers.py (L3-01 comment) — "7,90 years -> 7,9 years" contradicts the three-figure answer 7.90 a. — "-> 7,90 a".
+- solutions.md:100 (fy1-5-L3-01, Reasonableness) — it ends with "fits the result $7.9\,\text{a}$" after the Answer gives 7.90 a. — Use $7.90\,\text{a}$ or "about 8 years".
 
 ## Checked
-- One script recomputed L3-01: 20.0 AU · 149 597 870.7 km = 2.9920·10⁹ km; ÷ 12.0 km/s = 2.4933·10⁸ s; ÷ 31 557 600 s/a = 7.9008 a. answers.py gives 7.900784, the same.
-- `answer`, `unit` ("a") and `tolerance` match the Finnish set, and the task text uses the same data.
-- The Formula step solves symbolically to t = (s − s0)/v before any substitution.
-- The Reasonableness step is a real order-of-magnitude check: about 2.5 AU per year, so 20 AU takes about 8 years.
-- No data is presented as measured: the task calls the result a model value.
+- The previous blocking item is fixed: the Answer is $7.90\,\text{a}$ with three significant figures, which the data 40.0 AU, 60.0 AU and 12.0 km/s support. `answer` 7.9 (in JSON the same number as 7.90), unit "a", tolerance 0.02.
+- My own formula gives $t = 20.0 \cdot 149\,597\,870.7\,\text{km} / 12.0\,\text{km/s} / 31\,557\,600\,\text{s} = 7.9008\,\text{a}$, and answers.py gives 7.900784. The intermediate values 2.9920·10⁹ km and 2.4933·10⁸ s are right.
+- The Formula step solves $t = (s-s_0)/v$ symbolically before any number is substituted. The Reasonableness step is a real check: about 2.5 AU/a, so about 8 a.
+- The task states the constant-speed assumption and calls the result a model value. The probe is fictional, so no invented measurement is given.
+- All 22 en answers agree with answers.py within tolerance. The L3-01 answer, unit and tolerance match fi.
 - The hash was the same at the start and at the end.
