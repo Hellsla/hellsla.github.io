@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 7084ccb626c436ab
-SCOPE: delta simulation,teacher-figure,tests-weakened from 780a55e6c04f1843 base b3ee786
+CONTENT-HASH: ab003325ed8faaaa
+SCOPE: delta teacher-figure,wording from 7084ccb626c436ab base ac80190
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim (390 and 1280) — the removed line "Punainen: protoni, harmaa: neutroni" leaves the particle colours unexplained next to the simulation; the legend is not in the lesson text either, only in figure aria-labels. Colour alone carries the proton/neutron distinction; the scale pans' labels ($Z\,m_\text{H}$, $N\,m_\text{n}$) help, but a small canvas legend (LaTeX labels) would remove the doubt. Not blocking: the hero and the energy figure alt texts name the colours, and the UI line says remove text.
-- [Minor] lesson text — "Helium-4–atomissa" renders with an en dash; the glossary and earlier reviewed text use a hyphen (helium-4-atomi). Check that the source is consistent.
-- [Minor] "Vastaus" statement in the carried polish items from the previous report (pysahdy 1-2) unchanged; not re-judged.
+- [Minor] lesson text — the added parenthesis "(fissio, fuusio, alfahajoaminen)" appears three times (graph paragraph, concept task, misconception) and makes the misconception sentence long ("kun protonien ja neutronien lukumäärät eivät muutu (…) ja syntyvien ytimien sidosenergia on yhteensä suurempi"). Consider "kun nukleonien lukumäärät eivät muutu" in the misconception, and the full wording only once.
+- [Minor] carried from round 1: "Helium-4–atomissa" dash, and the missing particle-colour legend next to the simulation; not re-judged.
 
 ## Checked
-- fy8-10-sim-390 and fy8-10-sim-1280: scale, pans, graph, readout and boxes laid out cleanly after the note removal, nothing clipped, no gap left.
-- fy8-10-top-390: hero (webp) reads at 390 px, subject in the middle third, no text.
-- fy8-10-fig-row-1280 and fy8-10-fig-2-390: the mass-deficit bar figure (LaTeX labels, break mark, red bracket).
-- Lesson.md diff (2 insertions, 74 deletions) judged from its shown captures; the energia picture was not opened separately (teacher-approved picture).
+- Delta covers three wording changes: graph paragraph after the binding-energy figure, the concept task on nucleon counts, the misconception box.
+- fy8-10-theory-1280-3 (graph paragraph with the E_B/A figure beside it, layout intact), theory-1280-5 (misconception box closed, no layout shift), stage-selita-390-3 and -7 (390 px theory, nothing clipped), open-tarkista-1280-1 (Testaa ja arvioi cards, LaTeX units, hints and feedback readable).
+- The changed sentences contain no numbers or symbols beyond the existing ones; the text reads fluently and uses the glossary terms. Figures are unchanged and teacher-approved, so the earlier figure judgement carries.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
