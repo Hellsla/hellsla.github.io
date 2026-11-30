@@ -98,7 +98,7 @@ Ei yhtään.
 
 ## Havaintoja menetelmästä
 - Raaka-auditointi tarvitsi täyden visual-paketin, vaikka PASS oli voimassa: `review_packet.py … --role visual` antaa tilan `none`. Paketit tehtiin ohjelmallisesti ohittamalla tilan valinta (ei skriptimuutosta); `--audit`-lippu visualille on ehdotus koordinaattorille (jaettu, ei tehty tässä).
-- fi-easy-visuaalikatselmoija kirjoitti ensin raporttinsa fi-kansioon ja ylikirjoitti fi-raportin; fi-ajo uusittiin. Raportit ovat nyt kunkin kielen omilla nimillään.
+- fi-easy-visuaalikatselmoija kirjoitti ensin raporttinsa fi-kansioon, ja fi-raportit puuttuivat sen jälkeen; fi-ajo uusittiin. Raportit ovat nyt kunkin kielen omilla nimillään.
 
 ## Kolme arvokkainta korjausta
 1. Sovella s1 b pyöristys (väärä suunta; hyvä vastaus hylätään).
