@@ -118,7 +118,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain männän nopeus muuttuu",
-      "intro": "Testaa ennuste 2. Seinät lukitaan eristetyiksi, ja vain männän nopeus muuttuu. Paina simulaatiossa *Alusta* ja *Työnnä mäntää*. Kun mäntä on pysähtynyt ($V = 75\\,\\%$), paina *Kirjaa mittaus*. Vaihda sitten männän nopeus, paina taas *Alusta* ja *Työnnä mäntää*, ja kirjaa uudelleen. Vertaa kummallakin kerralla sisäenergian muutosta $\\Delta U$ ja työtä $W$ sekä lämpötilan nousua $\\Delta T$. Hidas työntö kestää noin $19\\,\\text{s}$; *Animaatio: nopea* nopeuttaa katselua muuttamatta lukemia.",
+      "intro": "Testaa ennuste 2. Seinät lukitaan eristetyiksi, ja vain männän nopeus muuttuu. Paina simulaatiossa *Alusta* ja *Työnnä mäntää*. Kun mäntä on pysähtynyt ($V = 75\\,\\%$), paina *Kirjaa mittaus*. Vaihda sitten männän nopeus, paina taas *Alusta* ja *Työnnä mäntää*, ja kirjaa uudelleen. Vertaa kummallakin kerralla sisäenergian muutosta $\\Delta U$ ja työtä $W$ sekä lämpötilan nousua $\\Delta T$. Hidas työntö kestää noin $19\\,\\text{s}$; *Nopeus: nopea* nopeuttaa katselua muuttamatta lukemia.",
       "initial": {
         "push": "hidas",
         "wall": "eristetty"

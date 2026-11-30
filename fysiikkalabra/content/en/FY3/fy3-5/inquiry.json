@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: only the piston speed changes",
-      "intro": "Test prediction 2. The walls are locked as insulated, and only the speed of the piston changes. In the simulation press *Reset* and *Push the piston*. When the piston has stopped ($V = 75\\,\\%$), press *Record measurement*. Then change the speed of the piston, press *Reset* and *Push the piston* again, and record again. Compare, for both runs, the change in internal energy $\\Delta U$ and the work $W$ and the temperature rise $\\Delta T$. A slow push takes about $19\\,\\text{s}$; *Animation: fast* speeds up the viewing without changing the readings.",
+      "intro": "Test prediction 2. The walls are locked as insulated, and only the speed of the piston changes. In the simulation press *Reset* and *Push the piston*. When the piston has stopped ($V = 75\\,\\%$), press *Record measurement*. Then change the speed of the piston, press *Reset* and *Push the piston* again, and record again. Compare, for both runs, the change in internal energy $\\Delta U$ and the work $W$ and the temperature rise $\\Delta T$. A slow push takes about $19\\,\\text{s}$; *Speed: fast* speeds up the viewing without changing the readings.",
       "initial": {
         "push": "hidas",
         "wall": "eristetty"
