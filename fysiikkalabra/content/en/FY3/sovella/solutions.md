@@ -239,7 +239,7 @@ The air used from the tank takes up, at the pressure of the depth, the volume th
 **Model answer:** Any two, with justification:
 
 - *The consumption is steady.* Exertion, cold water and nervousness increase breathing, so the real time is often shorter.
-- *The whole time is spent at a depth of $15.0\,\text{m}$.* During the descent and the ascent the pressure is lower and less air is used, so in this respect the time is longer.
+- *The whole time is spent at a depth of $15.0\,\text{m}$.* Some of the air is already used during the descent, so the time spent at $15.0\,\text{m}$ is slightly shorter than calculated (the whole dive may last longer).
 - *The temperature stays the same.* The air in the tank is at the temperature of the water, but the consumption $20\,\text{l/min}$ is measured in the lungs at body temperature. When it warms up, the same amount of air takes up about $10\,\%$ more space, so less of the tank air is used per minute and the time is about $10\,\%$ longer. An additional note: at very high pressure air is no longer exactly an ideal gas, and the tank contains slightly less air than the model gives. This is not required in upper secondary school. The calculated time is a rough estimate, not a guarantee. A dive is planned so that some air is left in reserve, and the ascent is started by the reading of the gauge and not by the clock.
 
 ### Yleisiä virheitä

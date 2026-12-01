@@ -1,2 +1,15 @@
 date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
 2026-11-13T23:44Z	fy6-10	FY6	orchestrator	orchestrate	claude-sonnet-5-5		session/15	2	1483358	22	3158	1468218	11960	16522	126	7436	105		0.3731	transcript	614bedc06fd6
+2026-12-01T09:55Z	fy6-10	FY6	science-reviewer	review	claude-opus-5-5	medium	delta	1	273664	16	3788	221389	48471	55390	7	39	7		0.3625	transcript	6a79b3a13592
+2026-12-01T09:55Z	fy6-10	FY6	pedagogy-reviewer	review	claude-sonnet-5-5	medium	delta	1	91946	8	1716	68527	21695	28533	4	17	4		0.0851	transcript	8e97c16a13f8
+2026-12-01T09:55Z	fy6-10	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	416362	20	3452	368441	44449	51590	10	74	16		0.2194	transcript	f246b225d8e1
+2026-12-01T09:55Z	fy6-10	FY6	science-reviewer	review	claude-opus-5-5	medium	delta	1	181903	10	2465	141143	38285	45166	5	25	6		0.2690	transcript	3cd74835fddf
+2026-12-01T09:55Z	fy6-10	FY6	science-reviewer	review	claude-opus-5-5	medium	delta	1	247880	16	3226	203526	41112	48081	7	31	8		0.3108	transcript	db0aee7713a0
+2026-12-01T09:55Z	fy6-10	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	264864	16	3011	225265	36572	44110	8	31	12		0.1666	transcript	b84e9b8fb7ee
+2026-12-01T09:55Z	fy6-10	FY6	pedagogy-reviewer	review	claude-sonnet-5-5	medium	audit	1	434944	18	6282	357130	71514	78514	8	57	8		0.3131	transcript	8a0eda96d8c7
+2026-12-01T09:55Z	fy6-10	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	audit	1	255230	18	4629	204127	46456	54211	8	36	16		0.2033	transcript	1ffde4ad4051
+2026-12-01T09:55Z	fy6-10	FY6	pedagogy-reviewer	review	claude-sonnet-5-5	medium	delta	1	157304	12	1850	120304	35138	42012	5	18	7		0.1304	transcript	a6c1861554ac
+2026-12-01T09:55Z	fy6-10	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	350313	20	3009	307389	39895	47425	10	54	14		0.1913	transcript	cbb4ffb44703
+2026-12-01T09:55Z	fy6-10	FY6	science-reviewer	review	claude-opus-5-5	medium	audit	1	963005	26	10011	848094	104874	112245	12	94	16		0.8943	transcript	6a5ce32d7e86
+2026-12-01T09:55Z	fy6-10	FY6	pedagogy-reviewer	review	claude-sonnet-5-5	medium	delta	1	161392	14	1394	122794	37190	43938	6	17	6		0.1315	transcript	2b403a261989
+2026-12-01T09:55Z	fy6-10	FY6	orchestrator	orchestrate	claude-sonnet-5-5		session	1	18668475	277	52072	18346321	269805	295390	102	9125	106		5.2698	transcript	2edc969708c8
