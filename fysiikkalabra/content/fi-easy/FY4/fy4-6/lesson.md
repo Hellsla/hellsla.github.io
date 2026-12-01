@@ -246,7 +246,7 @@ Kysytään kiihtyvyyttä $a$ ja kitkavoimaa $F_\mu$.
 
 <!-- vaihe -->
 
-**Kaava ratkaistuna.** Kuviosta luetaan liikeyhtälöt, ja niistä ratkaistaan kysytyt suureet:
+**Kaava ratkaistuna.** Kuviosta luetaan liikeyhtälöt. Toisesta saadaan $N = mg\cos\alpha$. Se sijoitetaan ensimmäiseen yhtälöön, ja yhtälö jaetaan massalla $m$. Näin ratkaistaan kysytyt suureet:
 ```latex
 \begin{aligned}
 &x\text{:}\ \ mg\sin\alpha - \mu N = ma \\

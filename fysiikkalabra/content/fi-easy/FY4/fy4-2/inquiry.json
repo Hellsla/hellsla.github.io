@@ -86,7 +86,7 @@
         "after": "exp-2",
         "min": 3
       },
-      "prompt": "Kärry liikkuu aluksi positiiviseen suuntaan nopeudella $6{,}0\\,\\text{m/s}$. Sen kiihtyvyys on koko ajan $-2{,}0\\,\\text{m/s}^2$. Hetkellä $t = 3{,}0\\,\\text{s}$ kärryn nopeus on nolla. Mikä on kiihtyvyys sillä hetkellä, ja mitä sen jälkeen tapahtuu?",
+      "prompt": "Kärry liikkuu aluksi positiiviseen suuntaan nopeudella $6{,}0\\,\\text{m/s}$ ja hidastuu tasaisesti: sen kiihtyvyys pysyy koko ajan samana. Hetkellä $t = 3{,}0\\,\\text{s}$ kärryn nopeus on nolla. Mikä on kiihtyvyys sillä hetkellä, ja mitä sen jälkeen tapahtuu?",
       "choices": [
         {
           "text": "Kiihtyvyys on nolla, koska nopeus on nolla, ja kärry jää paikalleen.",
@@ -277,7 +277,7 @@
       "min": 2,
       "question": {
         "type": "numeric",
-        "prompt": "Hetkellä $t = 3{,}0\\,\\text{s}$ tangentin vasen pää on likimain pisteessä $(1{,}8\\,\\text{s};\\, 1{,}8\\,\\text{m})$ ja oikea pää pisteessä $(4{,}2\\,\\text{s};\\, 16\\,\\text{m})$. Laske tangentin kulmakerroin kuvaajasta lukemillasi pisteillä. Vastaa, mikä on kärryn hetkellinen nopeus tällä hetkellä. Vastaa yksikössä m/s.",
+        "prompt": "Hetkellä $t = 3{,}0\\,\\text{s}$ tangentin vasen pää on likimain pisteessä $(1{,}8\\,\\text{s};\\, 1{,}8\\,\\text{m})$ ja oikea pää pisteessä $(4{,}2\\,\\text{s};\\, 16{,}2\\,\\text{m})$. Laske tangentin kulmakerroin kuvaajasta lukemillasi pisteillä. Vastaa, mikä on kärryn hetkellinen nopeus tällä hetkellä. Vastaa yksikössä m/s.",
         "answer": 6.0,
         "unit": "m/s",
         "tolerance": 0.05,
