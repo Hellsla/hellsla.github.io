@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 542912f806b1412c
+CONTENT-HASH: fdb80f05d22b84c9
 
 ## Blocking
 - none
@@ -8,7 +8,5 @@ CONTENT-HASH: 542912f806b1412c
 - none
 
 ## Checked
-- L2-06 (idealised model values) and L3-04 (network loss stays 9,0 % after the improvement) now state the assumption the solution relies on; the L3-04 solution flags the plant saving as a model result, which repairs a real-world trap.
-- L2-10 reduced to a) power difference vs net import, b) energy in GWh, c) shares; the removed explain parts leave a data task of two steps, level 2 fits; the field still takes part b); part letters in Kaava and solution updated (d to c) consistently.
-- Solution of L2-10 is shorter but complete: given, principle, formula, conversions, substitution, answer with figures, reasonableness.
-- Numbers: 75 to 49 is -35 %, 820 to 430 is -48 %; 262-210 = 52 MW (0,45 %); shares 0,491 and 0,229 correct.
+- The only change is the L1 spring heat-loss explanation in solutions.md: it now reads as a contrast (feed-in falls about 48 %, loss only about 35 %) with the reason after it; this repairs my earlier Polish finding.
+- Numbers unchanged and correct (820 to 430 is -48 %, 75 to 49 is -35 %); the answer and reasonableness check are untouched.
