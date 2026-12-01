@@ -1,10 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9766d2a5d3cf1297
+CONTENT-HASH: 7993be53319a4e00
+
 ## Blocking
 (none)
+
 ## Polish
 (none)
-## Vanhan sisällön löydökset
-(none found in the captures; old content is untouched by this change)
+
 ## Checked
-batch delta review: the new "Stop and think" blocks (```pysahdy) rendered at 390 px with the answer open (aside, question, Answer summary, answer text and aligned calculation rows): no clipping or horizontal overflow (page scrollWidth 390), maths in KaTeX with units upright and a thin space, decimal point and \cdot/colon notation as the English text uses, fluent wording, block placed right after the paragraph it tests; listed figure captures and fig-row unchanged in layout. Hash identical at start and end.
+- Delta review. Opened fig-1 (hero), fig-2 (transformer), fig-3 (grid single-line diagram) and fig-4 (charger scene) at 390 px: clean, legible, no clipping, labels in LaTeX, consistent palette, schematic/not-to-scale stated in the descriptions.
+- theory-1280-3 and theory-1280-4: the shortened "The real transmission grid is three-phase" section (no display formula, P = UI kept in the text and list) reads as one fluent paragraph; the layout around it, the Stop-and-think blocks, the loss graph and the closed boxes survived. 400 kV is set as KaTeX with an upright unit and a thin space.
+- Caption of the 750 kV photo: P_h = RI^2 now matches the symbol of the display formula; no visual change.
+- inquiry.json pending text ("...part Key idea of the Theory.") changed in wording only and now names the stage as the interface does.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

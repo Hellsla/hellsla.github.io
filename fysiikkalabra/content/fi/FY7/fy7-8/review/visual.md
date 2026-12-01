@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 19093904e02a568d
+CONTENT-HASH: 8dbc2bc73505112c
+
 ## Blocking
 
 ## Polish
-
+- [Minor] lesson.md, "Siirtojohdon tehohäviö" — kaavan selityksessä "(W)", "(V)", "(A)" ja "(Ω)" ovat vanhaa tekstiä, jossa yksiköt ovat tavallisia sulkeissa; ne voisi muuttaa muotoon $(\text{W})$ seuraavalla muokkauskerralla.
 
 ## Checked
-batch delta review, round 2: rendered the lesson at 390 px, opened every Pysähdy ja mieti answer and looked at the captures (label, question, answer, chain rows inside the aside, no katex-error, no horizontal overflow, aside width 358 px); ran check_layout.py at 360 px (fi, en, fi-easy) and fy7-1 also at 390 px: OK; read the diff for notation (decimal comma, units upright, `\cdot`, colon division) and Finnish wording. Old content not judged (scope note 2026-11-20); no Vanhan sisällön löydökset.
+- Delta: vaihtuneet kuvatiedostot (hero, scene, grid, transformer), kaksi tekstimuutosta ja inquiry-pending-teksti.
+- Contact sheet 1; fy7-8-intro-1280 (hero, Tällä tunnilla opit); fig-3-390 (verkkokaavio); fig-4-390 (laturikuva); theory-1280-3 (kolmivaihekappale, kuvaaja, Pysähdy ja mieti, suljetut laatikot); top-390 ja fig-1/2/5 yhteenvetoarkilla.
+- Uusi kolmivaihekappale ja kuvateksti $P_\text{h} = RI^2$ renderöityvät oikein, ei punaista KaTeXia, ei leikkautumista. Ei vaihtunutta kaavaa jäljellä, joten display-kaavojen asettelu ei muutu.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

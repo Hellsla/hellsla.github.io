@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 93778334fab81e07
+CONTENT-HASH: f09364ba8de0d1d2
 
 ## Blocking
 (none)
@@ -8,4 +8,12 @@ CONTENT-HASH: 93778334fab81e07
 (none)
 
 ## Checked
-- batch delta review (round 2): fy7-8 (fi-easy) built page, every "Pysähdy ja mieti" block rendered with the answer open and photographed at 360 px (examined for the long chains) and measured at 360 and 1280 px: label, question, Vastaus summary, KaTeX (no red source, no clipped formula, no overflow), decimal comma, units, answer chains laid out as rows; check_layout.py clean at 360/390/1280. The round 1 clip in fy7-1 block 3 is fixed by the shared component. Listed older captures not reopened (unchanged old content). Vanhan sisällön löydökset: none.
+- Delta round 1. Opened fy7-8-top-390, fy7-8-intro-1280 (hero), fy7-8-fig-2-390 (transformer figure), fy7-8-theory-1280-2 (grid figure, 750 kV photo caption, charger scene) and fy7-8-theory-1280-3 (formula blocks, Pysähdy ja mieti, graph).
+- Figures are teacher-approved and render cleanly: hero, grid diagram, transformer, charger scene. Nothing is clipped, and labels are legible.
+- Caption with $P_\text{h} = RI^2$ renders with an upright subscript h. It matches the $P_\text{h}$ notation in the formula block and the summary.
+- The removed three-phase formula leaves the paragraph and the summary consistent. No orphaned reference to $\cos\varphi$ or "pääjännite" was seen in the captures.
+- inquiry.json pending text now says "Teorian kohdan Ydinajatus". It matches the stage name Teoria.
+- Not reopened: unchanged exercises and solutions, and the other inquiry stages.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
