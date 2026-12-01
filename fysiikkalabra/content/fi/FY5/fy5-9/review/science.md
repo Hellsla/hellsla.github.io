@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a8e7f719a1e3891b
+CONTENT-HASH: 0da2e0d99ad8f539
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Scope (round 3): only the changed spring pysahdy block in the Kaava section; the equilibrium and pendulum blocks are unchanged since their PASS.
-- Physics: T = 2pi sqrt(m/k) = 2pi sqrt(0,90 kg / 150 N/m) = 2pi x 0,0775 s = 0,487 s, about 0,49 s (recomputed). Two significant figures follow 0,90 kg; units kg/(N/m) = s^2, so T in s.
-- The answer states the formula symbolically first, then substitutes with units; it fits the stated condition (only the spring's harmonic force along the motion).
-- Answerable from the paragraph just above it (formula and its symbols with units).
-- Round 2 blocking item resolved: the data no longer match L1-03 (0,20 kg, 80 N/m) or L1-01 (0,80 kg, 50 N/m); grep of exercises.json, inquiry.json, exit-ticket.json and answers.py finds no task with 150 N/m and 0,90 kg (L2-02's added mass 0,90 kg is its answer to a different question, not given away).
-- Nothing the exit ticket asks (fourfold k) is answered by the block any more.
-- Same numbers and decimal sign in all three languages (fi, en, fi-easy).
-
-## Vanhan sisällön löydökset
+- Scope (delta, round 1): the reworded feedback of the distractor "Noin 2 s eli satakertainen" in `epavarmuus` (inquiry.json:496). The figure files and lesson.md figures in the diff are approved by the teacher and are not judged here.
+- Physics: the timing uncertainty is about 0,2 s per measurement (start and stop). For one period ΔT ≈ 0,2 s, and for ten periods ΔT ≈ 0,2 s / 10 = 0,02 s, so the ratio is 10 (recomputed). The new feedback says "kymmenkertainen, ei satakertainen", which is correct. The old wording ("ei kasva, kun mitataan vähemmän jaksoja") was confusing, and the new one fixes that.
+- The feedback agrees with the correct option ("Noin 0,2 s eli kymmenkertainen") and its feedback, with the "Sama 0,02 s" distractor, and with the solution of the preceding numeric task (ΔT = Δt/10 = 0,02 s). There is still exactly one correct option.
+- Guardrails: the timing uncertainty (0,2 s) is kept apart from the stopwatch's resolution (0,01 s), as the measurement rule requires.
+- The fi-easy and en versions say the same thing with the same numbers.
+- Hash 0da2e0d99ad8f539 at the start and at the end.

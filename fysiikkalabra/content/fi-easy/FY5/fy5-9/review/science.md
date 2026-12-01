@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4a6682b9e05d7354
+CONTENT-HASH: a0e69e2f01940ede
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Scope (round 3): only the changed spring pysahdy block in the Kaava section; the equilibrium and pendulum blocks are unchanged since their PASS.
-- Physics: T = 2pi sqrt(m/k) = 2pi sqrt(0,90 kg / 150 N/m) = 2pi x 0,0775 s = 0,487 s, about 0,49 s (recomputed). Two significant figures follow 0,90 kg; units kg/(N/m) = s^2, so T in s.
-- The answer states the formula symbolically first, then substitutes with units; it fits the stated condition (only the spring's harmonic force along the motion).
-- Answerable from the paragraph just above it (formula and its symbols with units).
-- Round 2 blocking item resolved: the data no longer match L1-03 (0,20 kg, 80 N/m) or L1-01 (0,80 kg, 50 N/m); grep of exercises.json, inquiry.json, exit-ticket.json and answers.py finds no task with 150 N/m and 0,90 kg (L2-02's added mass 0,90 kg is its answer to a different question, not given away).
-- Nothing the exit ticket asks (fourfold k) is answered by the block any more.
-- Same numbers and decimal sign in all three languages (fi, en, fi-easy).
-
-## Vanhan sisällön löydökset
+- Hash a0e69e2f01940ede at the start and at the end (`reviews.py hash fy5-9 --lang fi-easy`).
+- Scope (delta): only the feedback of the distractor "Noin 2 s eli satakertainen" in the inquiry choice `epavarmuus`. The pictures and the lesson.md figures were approved by the teacher.
+- Physics: hand-timing uncertainty about 0,2 s per measurement. Timing one period gives ΔT ≈ 0,2 s. Timing ten periods gives 0,2 s / 10 = 0,02 s. The ratio is tenfold, not hundredfold, so the new feedback is right and says why the distractor is wrong.
+- The feedback agrees with the correct option ("0,2 s eli kymmenkertainen"), the other distractors' feedback and the numeric task's solution just above it (ΔT = Δt/10 = 0,02 s). Exactly one option is correct.
+- Guardrails: it uses "epävarmuus" for the timing estimate, which matches the measurement terms (an uncertainty larger than the stopwatch resolution of 0,01 s).

@@ -18,6 +18,33 @@
       "question": "Minne pallon energia meni?"
     },
     {
+      "id": "kertaus",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Kertaa: etuliite kilo",
+      "optional": true,
+      "prompt": "Pudotettavan kumipallon massa on $80\\,\\text{g}$. Mikä massa on kilogrammoina (luku *Suureet, yksiköt ja SI-järjestelmä*)?",
+      "choices": [
+        {
+          "text": "$0{,}80\\,\\text{kg}$",
+          "feedback": "Tässä jaetaan sadalla. Kilo tarkoittaa tuhatta. Grammat muutetaan kilogrammoiksi jakamalla tuhannella: $80\\,\\text{g} / 1000 = 0{,}080\\,\\text{kg}$."
+        },
+        {
+          "text": "$0{,}080\\,\\text{kg}$",
+          "feedback": "Oikein. Kilo tarkoittaa tuhatta, joten $80\\,\\text{g} = 0{,}080\\,\\text{kg}$. Tämän pallon energiaa tarkastellaan tänään jouleina.",
+          "correct": true
+        },
+        {
+          "text": "$8{,}0\\,\\text{kg}$",
+          "feedback": "Tässä jaetaan kymmenellä. Kilo tarkoittaa tuhatta, joten $80\\,\\text{g} / 1000 = 0{,}080\\,\\text{kg}$. Pallo ei paina kahdeksaa kilogrammaa."
+        },
+        {
+          "text": "$80\\,\\text{kg}$",
+          "feedback": "Tässä yksikkö on vaihdettu, mutta lukua ei ole muutettu. Grammat muutetaan kilogrammoiksi jakamalla tuhannella: $80\\,\\text{g} = 0{,}080\\,\\text{kg}$."
+        }
+      ]
+    },
+    {
       "id": "pred-1",
       "stage": "ennusta",
       "type": "choice",
@@ -240,7 +267,7 @@
       "stage": "tutki",
       "type": "interpret",
       "source": "simulated",
-      "title": "Esimerkkiaineisto: pomppiva pallo",
+      "title": "Pomppiva pallo",
       "text": "Kumipallo pudotetaan lattialle. Taulukossa on pallon mekaaninen energia pudotushetkellä ja kunkin pompun jälkeen (simuloitu esimerkkiaineisto, ei oikea koe). Pallo ja lattia muodostavat eristetyn systeemin, ja ääntä ei oteta huomioon.\n\n| Pomppuja | Mekaaninen energia $E_\\text{mek}\\ (\\text{J})$ |\n|---|---|\n| $0$ | $0{,}60$ |\n| $1$ | $0{,}48$ |\n| $2$ | $0{,}38$ |\n| $3$ | $0{,}31$ |",
       "question": {
         "type": "numeric",

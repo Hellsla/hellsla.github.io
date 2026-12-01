@@ -1846,7 +1846,6 @@
       "nollakohta": "Zero point",
       "nollaF": "source's negative terminal",
       "nollaB": "junction B",
-      "selite": "Blue: potential, darker is higher. Purple: current. Black lead at the zero point.",
       "lukemat": "Currents $I_1 = {{I1}}\\,\\text{A}$, $I_2 = {{I2}}\\,\\text{A}$, $I_3 = {{I3}}\\,\\text{A}$<br>Voltages $U_1 = {{U1}}\\,\\text{V}$, $U_2 = U_3 = {{U2}}\\,\\text{V}$<br>Loop $U - U_1 - U_2 = {{sum}}\\,\\text{V}$<br><strong>Meter {{Vp}}</strong>",
       "kohtaA": "point A",
       "kohtaB": "point B",
@@ -1886,7 +1885,6 @@
       "ulat": "Charger voltage $U_\\text{ch} = {{U}}\\,\\text{V}$",
       "resistanssi": "Resistance of charger and wires $R = {{R}}\\,\\Omega$",
       "alku": "Charge level at the start ${{s}}\\,\\%$",
-      "selite": "Purple: current. Green: charge level. Orange glow: the battery warms up.",
       "lukemat": "Current $I = {{I}}\\,\\text{A}$, source voltage $E = {{E}}\\,\\text{V}$, terminal voltage $U = {{U}}\\,\\text{V}$<br>Charge level ${{soc}}\\,\\%$, charge passed through the battery ${{dQ}}\\,\\text{Ah}$<br>From the charger $W_\\text{ch} = {{Wlat}}\\,\\text{Wh}$, into the battery $W_\\text{batt} = {{Wkem}}\\,\\text{Wh}$, into internal energy ${{Whav}}\\,\\text{Wh}$<br><strong>Efficiency $\\eta = {{eta}}\\,\\%$</strong>",
       "latautuu": "$\\text{charging}$",
       "purkautuu": "$\\text{discharging}$",
@@ -1898,7 +1896,7 @@
     },
     "fy6-6": {
       "kaynnista": "Start",
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "nollaa": "Reset",
       "jannite": "Source voltage $U = {{U}}\\,\\text{V}$",
       "vastus": "Resistor $R_{{n}} = {{R}}\\,\\Omega$",
@@ -1909,12 +1907,11 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Purple arrow: current. Orange bar: power. Red column: temperature.",
       "lukemat": "Currents $I = {{I}}\\,\\text{A}$, $I_1 = {{I1}}\\,\\text{A}$, $I_2 = {{I2}}\\,\\text{A}$<br>Voltages $U_1 = {{U1}}\\,\\text{V}$, $U_2 = {{U2}}\\,\\text{V}$<br><strong>Powers $P_1 = {{P1}}\\,\\text{W}$, $P_2 = {{P2}}\\,\\text{W}$, $P = UI = {{P}}\\,\\text{W}$</strong><br>$t = {{t}}\\,\\text{s}$, $T_1 = {{T1}}\\,{}^\\circ\\text{C}$, $T_2 = {{T2}}\\,{}^\\circ\\text{C}$"
     },
     "fy8-4": {
       "kaynnista": "Start",
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "lisaa": "+1000 hits",
       "tyhjenna": "Clear",
       "hiukkaset": "Particles",
@@ -1951,7 +1948,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Photons as wavy arrows, electrons as blue dots. Bars: energies to scale.",
       "ek": "Maximum kinetic energy $E_\\text{k,max} = {{Ek}}\\,\\text{eV}$",
       "eiirtoa": "No electrons are released: $hf < W$",
       "lukemat": "Frequency $f = {{f}}\\,\\text{Hz}$<br>Photon energy $E = hf = {{E}}\\,\\text{eV} = {{EJ}}\\,\\text{J}$<br>Work function $W = {{W}}\\,\\text{eV}$<br><strong>{{ek}}</strong><br>Electrons released in the picture $n = {{n}}$ per second"
@@ -1993,7 +1989,6 @@
       "o2p": "2p orbital",
       "mittauksia": "Measurements",
       "kynnys": "Threshold of the boundary $p = {{p}}\\,\\%$",
-      "selite": "Blue dot: hit inside the boundary, grey: outside. Line: boundary of the orbital.",
       "lukemat": "Measurements ${N = {{N}}}$<br>Inside the boundary ${k = {{k}}}$, outside ${N - k = {{out}}}$<br>Share inside the boundary ${k : N = {{f}}\\,\\%}$<br>Most common distance from the nucleus ${r \\approx {{rp}}\\,\\text{nm}}$<br><strong>Greatest distance of the boundary from the nucleus ${R = {{R}}\\,\\text{nm}}$</strong>",
       "osumia": "$\\text{hits}$",
       "orbSuffix": " orbital}$"
@@ -2009,7 +2004,6 @@
       "normaali": "normal",
       "nopea": "fast",
       "tyhjenna": "Clear spectrum",
-      "selite": "The arrow is the transition. The spectrum keeps all the transitions you try in this mode.",
       "lukemat": "Upper level $E_\\text{u} = {{Ey}}\\,\\text{eV}$<br>Lower level $E_\\text{l} = {{Ea}}\\,\\text{eV}$<br>Photon energy $\\Delta E = {{dE}}\\,\\text{eV}$<br><strong>Wavelength $\\lambda = {{lam}}\\,\\text{nm}$</strong> ({{alue}})",
       "alue_uv": "ultraviolet",
       "alue_vis": "visible light",
@@ -2049,7 +2043,6 @@
       "lasi": "glass",
       "kytketty": "connected",
       "irrotettu": "disconnected",
-      "selite": "Red: positive charge. Blue: negative charge. Green: electric field. Orange: energy.",
       "lukemat": "Capacitance $C = {{C}}\\,\\text{pF}$, charge $Q = {{Q}}\\,\\text{nC}$<br>Voltage $U = {{U}}\\,\\text{kV}$, field $E = {{E}}\\,\\text{MV/m}$, dielectric strength $E_\\text{max} = {{Emax}}\\,\\text{MV/m}$<br><strong>Energy $W = {{W}}\\,\\mu\\text{J}$</strong>",
       "lukemat_lap": "Capacitance $C = {{C}}\\,\\text{pF}$<br>Voltage $U = {{U}}\\,\\text{kV}$, field $E = {{E}}\\,\\text{MV/m}$, dielectric strength $E_\\text{max} = {{Emax}}\\,\\text{MV/m}$<br>Values of the ideal model at this voltage, as if no breakdown occurred: charge $Q = {{Q}}\\,\\text{nC}$, energy $W = {{W}}\\,\\mu\\text{J}$",
       "lapilyonti": "$\\text{breakdown}$",
@@ -2151,7 +2144,7 @@
       "el_Np": "neptunium"
     },
     "fy8-7": {
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "jatka": "Continue",
       "aine": "Laser medium",
       "kolme": "three levels (like ruby)",
@@ -2176,7 +2169,7 @@
     },
     "fy8-9": {
       "kaynnista": "Start",
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "ytimia": "Nuclei at the start",
       "puoliintumisaika": "Half-life $T_{1/2} = {{T}}\\,\\text{s}$",
       "aika": "Time $t = {{t}}\\,\\text{s}$",
@@ -2186,7 +2179,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Orange disc: undecayed nucleus. Grey ring: decayed nucleus. Orange dashed line: decay law.",
       "lukemat": "Time $t = {{t}}\\,\\text{s}$, that is, $t : T_{1/2} = {{r}}$<br>Undecayed nuclei $N = {{N}}$, decayed $N_0 - N = {{D}}$<br><strong>Fraction left $N : N_0 = {{f}}$</strong>",
       "otsikko": "$\\text{nuclei at the start}\\ N_0 = {{N0}}$",
       "jaljella": "$\\text{undecayed}\\ N = {{N}}$"
@@ -2201,7 +2193,6 @@
       "violetti": "violet",
       "jannite": "Voltage $U = {{U}}\\,\\text{V}$",
       "tyhjenna": "Clear the graph",
-      "selite": "Points: the voltages you have tried, each in the colour of its own LED.",
       "lukemat": "Voltage $U = {{U}}\\,\\text{V}$<br><strong>Current $I = {{I}}\\,\\text{mA}$</strong><br>Peak wavelength of the LED $\\lambda = {{l}}\\,\\text{nm}$",
       "varoitus": "<strong>The current exceeds the greatest permitted current of the LED, $30\\,\\text{mA}$: a real LED would be damaged.</strong>"
     },
@@ -2469,7 +2460,7 @@
     },
     "fy8-11": {
       "kaynnista": "Start",
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "sauvat": "Control rods in $s = {{s}}\\,\\%$",
       "sukupolvi": "Generation $g = {{g}}$",
       "arvonta": "Draw",
@@ -2478,7 +2469,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Grey dot: neutron. Orange flash: fission. Dashed line: the model's prediction.",
       "lukemat": "Multiplication factor $k = {{k}}$, the model's prediction $N_0 k^g = {{m}}$<br>Generation $g = {{g}}$: neutrons $N = {{N}}$, of which fissions $F = {{F}}$<br><strong>Growth from the previous generation $N_g : N_{g-1} = {{r}}$</strong>",
       "neutroneja": "$\\text{neutrons}\\ N = {{N}}$",
       "sydan_otsikko": "$\\text{reactor core}$",
@@ -2501,7 +2491,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Violet: alpha particle. Blue: beta particle. Orange wave: gamma photon. Grey: background radiation.",
       "ei_estetta": "no barrier",
       "este_kuvaus": "{{A}}, $d = {{d}}\\,\\text{mm}$",
       "lukemat": "Source: {{L}}. Barrier: {{E}}<br>Measuring time $t = {{t}}\\,\\text{s}$ / $10\\,\\text{s}$, pulses so far $N = {{N}}$<br><strong>Finished measurement: $N = {{R}}$ pulses in $10\\,\\text{s}$</strong>",
@@ -2516,7 +2505,6 @@
       "piilota_muut": "Show only studied",
       "tyhjenna": "Clear the graph",
       "ydin": "Nucleus",
-      "selite": "Red: proton, grey: neutron. The tilt of the balance is exaggerated.",
       "lab_osat": "$Z\\,m_\\text{H} + N\\,m_\\text{n}$",
       "lab_atomi": "$m_\\text{atom}$",
       "lab_akseli": "$E_\\text{B}/A\\ (\\text{MeV})$",
@@ -2552,7 +2540,7 @@
     },
     "fy8-13": {
       "kaynnista": "Start time",
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "etaisyys": "Distance $r = {{r}}\\,\\text{m}$",
       "lyijy": "Lead $d = {{x}}\\,\\text{mm}$",
       "aika": "Time spent $t = {{t}}\\,\\text{min}$",
@@ -2560,7 +2548,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Orange dot: gamma photon. Flash in the lead: the photon was absorbed.",
       "lukemat": "Distance $r = {{r}}\\,\\text{m}$, lead $d = {{x}}\\,\\text{mm}$, ${{f}}\\,\\%$ gets through<br><strong>Dose rate $\\dot{H} = {{Hd}}\\,\\mu\\text{Sv/h}$</strong><br>Time spent $t = {{t}}\\,\\text{min}$, dose $H = {{H}}\\,\\mu\\text{Sv}$",
       "lahde_kanvas": "$\\text{source}$"
     },
@@ -2580,7 +2567,7 @@
     },
     "fy8-14": {
       "kaynnista": "Start collecting",
-      "pysayta": "Stop",
+      "pysayta": "Pause",
       "lkm": "Coincidences $N = {{n}}$",
       "kohde": "Patient",
       "kohde_1": "one tumour",
@@ -2593,7 +2580,6 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Orange dot: annihilation photon. Line: segment between the detectors hit at the same time.",
       "lukemat": "Coincidences $N = {{n}}$<br><strong>Brightest spot of the image $(x, y) = ({{x}}, {{y}})\\,\\text{cm}$</strong><br>Distance from the tumour ${{e}}\\,\\text{cm}$, lines through the tumour ${{o}}\\,\\%$",
       "lukemat_ei": "Coincidences $N = {{n}}$<br><strong>Brightest spot of the image $(x, y) = ({{x}}, {{y}})\\,\\text{cm}$</strong><br>There is no tumour: the tracer is spread evenly.",
       "lukemat_0": "Coincidences $N = 0$<br><strong>The image has not started to form yet.</strong>",

@@ -128,16 +128,16 @@
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const B=[...document.querySelectorAll('#sim-root button')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[3],'4'); B[0].click();",
-  "expr": "new Promise((r) => { const t0 = Date.now(); const f = () => { const S = window.simState; if (S.N >= 2 || Date.now() - t0 > 9000) r(S.running && S.N >= 2 && document.querySelector('#sim-root button').textContent==='Pysäytä' ? 1 : 0); else setTimeout(f, 50); }; f(); })",
+  "expr": "new Promise((r) => { const t0 = Date.now(); const f = () => { const S = window.simState; if (S.N >= 2 || Date.now() - t0 > 9000) r(S.running && S.N >= 2 && document.querySelector('#sim-root button').textContent==='Tauko' ? 1 : 0); else setTimeout(f, 50); }; f(); })",
   "expected": 1,
   "tol": 0,
-  "note": "Käynnistä sends one quantum at a time; hits arrive one by one while the button reads Pysäytä"
+  "note": "Käynnistä sends one quantum at a time; hits arrive one by one while the button reads Tauko"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const B=[...document.querySelectorAll('#sim-root button')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; B[0].click();",
   "expr": "(() => { const S=window.simState; return S.running===false && document.querySelector('#sim-root button').textContent==='Käynnistä' ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "Pysäytä stops the source"
+  "note": "Tauko stops the source"
  }
 ]
