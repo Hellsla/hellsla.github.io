@@ -99,7 +99,7 @@ The mass number is a count, not a mass, although it is close to the mass in $\te
 
 ## The force that holds the nucleus {Forces}
 
-Inside a nucleus, protons are only about $1\text{–}2\ \text{fm}$ apart ($1\ \text{fm} = 10^{-15}\ \text{m}$). There the electric repulsion of two protons is huge, about $58\ \text{N}$ at $2\ \text{fm}$. Gravity between them is about $10^{36}$ times weaker.
+Inside a nucleus, protons are only about $1\text{–}2\ \text{fm}$ apart ($1\ \text{fm} = 10^{-15}\ \text{m}$). There the electric repulsion of two protons is huge compared with the size of the particles. Gravity between them is about $10^{36}$ times weaker.
 
 The nucleus is held by a different force, the **strong nuclear force**. It attracts any two nucleons, protons and neutrons alike, and it beats the electric repulsion when they nearly touch. But it has a very **short range**: it fades out by about $2.5\ \text{fm}$. Below about $0.7\ \text{fm}$ it repels, so nucleons cannot be squeezed together.
 
