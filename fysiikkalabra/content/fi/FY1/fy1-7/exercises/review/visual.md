@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6f84f2c00e8197fd
+CONTENT-HASH: 3c31dfc170a55212
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] L2-10 (7-19) — the line "Vastauskenttään tulee …" comes before the data table, so the question is not last; move the table above the a)/b) parts if the layout allows.
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), captures from the lesson's review/shots folder (current for this hash): open-exercises-L3-1280-6 (mixture Kaava).
-- Rows align at the relation sign, no clipping or overflow, fractions and subscripts legible, blocks sit apart from the text, the trailing "Tässä …" sentences read as their own line under the block; Muunnokset, Sijoitus, Vastaus and Järkevyys survived. No figures in the delta.
+- Lesson shots (current for this exercises hash): open-exercises-L2-1280-11/12/13/14/15 (new L2-09 text and data-table, L2-10 table task and solution, Itsearviointi lists), open-exercises-L3-1280-1 (L3-01 a/b and Mallivastaus b).
+- Tables, aligned Kaava/Sijoitus blocks and units in LaTeX render cleanly; no clipping; decimal comma shown in the tables.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

@@ -94,6 +94,9 @@ Suora on testattu vain välillä $0{,}4\text{–}2{,}0\,\text{s}$ eli $1{,}6\,\t
 Todellisuudessa vierimisvastus hidastaa palloa vähitellen, ja $7{,}8\,\text{m}$:n matkalla pallo luultavasti osuu seinään tai huonekaluun. Tasaisen liikkeen mallia voi siksi käyttää pidemmälle ajalle vasta, kun se on testattu pidemmällä mittauksella.
 Sovitetun suoran vakiotermi on noin $s_0 = -0{,}16\,\text{m}$. Se ei ole pallon paikka hetkellä $0\,\text{s}$, sillä pallo lähti kohdasta $s = 0$. Rampilla pallo kulki aluksi hitaammin kuin lattialla. Jos se olisi liikkunut koko ajan lattianopeudella $0{,}80\,\text{m/s}$, se olisi ehtinyt pidemmälle. Siksi lattialiikettä kuvaava suora on siirtynyt alaspäin ja leikkaa $s$-akselin origon alapuolella.
 
+### Hyväksytään myös
+- Kulmakerroin voidaan lukea myös ohjelmiston sovituksesta (pisteet $t \geq 0{,}4\,\text{s}$ tai $t \geq 0{,}6\,\text{s}$), kun sovitus näkyy kuvaajassa: tulos on $0{,}80\,\text{m/s}$.
+
 ### Yleisiä virheitä
 - Pisteet yhdistetään murtoviivaksi, tai yksi suora sovitetaan kaikkiin pisteisiin rampin pisteet mukaan lukien. Silloin kulmakerroin on liian pieni.
 - Kulmakerroin lasketaan kahdesta vierekkäisestä mittauspisteestä, jolloin yksittäisen pisteen virhe vaikuttaa tulokseen paljon.
@@ -132,6 +135,7 @@ Keskiarvojen ero on $2{,}40\,\text{s} - 2{,}37\,\text{s} = 0{,}03\,\text{s}$.
 
 ### Hyväksytään myös
 - Epävarmuuden voi arvioida muullakin perustellulla tavalla, esimerkiksi keskiarvon keskivirheellä. Päätelmä on sama: ero on epävarmuutta pienempi.
+- Mikä tahansa muu aiheellinen puute perusteluineen ja korjauksineen kelpaa, vaikka se ei ole mallivastauksen luettelossa; neljä riittää.
 
 ### Yleisiä virheitä
 - Puutteeksi nimetään asia, joka ei heikennä tutkimusta, esimerkiksi rampin pituus.

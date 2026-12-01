@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 557d54b17c815f6c
+CONTENT-HASH: 2c8b213cb17b21fc
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none new; earlier Polish stands)
 
 ## Checked
-- Delta: every "Kaava"/"Formula" step in solutions.md now starts from a basic definition or equation and reaches the working form; order is a derivation a student can follow.
-- Physics and symbols agree with the Principle, Substitution and Answer steps; no answer disclosed beyond the model solution.
-- Added "Tässä/Here ..." definitions and merged-paragraph model answers are brief, correct and readable.
-- Aligned-equation blocks read as staged derivations; the packet diff shows them without line breaks, but the files on disk contain proper breaks (checked).
-- No exercise, figure or task text changed (no exercise wording changed); levels, context and wording unaffected.
+- Delta: L1 reasonableness check now uses the given 3,844·10^5 km rounded to 4·10^5 km; correct, consistent with the data and clearer for the student.
