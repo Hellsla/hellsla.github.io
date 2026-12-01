@@ -94,7 +94,7 @@
           "feedback": "Matka oli sama, mutta työ ei: hitaalla $W = +13{,}1\\,\\text{J}$, nopealla $+19{,}1\\,\\text{J}$. Työ on voima kertaa matka, ja nopeaan mäntään hiukkaset osuvat suuremmalla suhteellisella nopeudella, joten kaasu vastustaa sitä suuremmalla voimalla. Siksi myös lämpötila nousi nopealla enemmän, $53\\,\\text{K}$ eikä $37\\,\\text{K}$."
         },
         {
-          "text": "Tehty työ: eristetyssä sylinterissä sisäenergia kasvaa työn verran ($\\Delta U = W$), joten kaasu lämpenee enemmän sillä kerralla, jolla työtä tehdään enemmän.",
+          "text": "Tehty työ: kaasu lämpenee enemmän sillä kerralla, jolla työtä tehdään enemmän.",
           "correct": true,
           "feedback": "Mallin lukemat tukevat tätä. Hitaalla työnnöllä $W = \\Delta U = +13{,}1\\,\\text{J}$ ja $\\Delta T$ noin $37\\,\\text{K}$, nopealla $W = \\Delta U = +19{,}1\\,\\text{J}$ ja $\\Delta T$ noin $53\\,\\text{K}$. Nopeaan mäntään hiukkaset osuvat suuremmalla suhteellisella nopeudella, joten kaasu vastustaa sitä enemmän ja työ kasvaa. Lämpötilan nousu työtä kohden on kummallakin noin $2{,}8\\,\\text{K/J}$: nopeus vaikuttaa vain työn kautta."
         },

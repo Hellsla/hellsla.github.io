@@ -442,7 +442,7 @@
         {
           "text": "Hiukkaset osuvat seiniin useammin, koska ne kulkevat seinästä seinään lyhyemmän matkan.",
           "correct": true,
-          "feedback": "Oikein. Nopeus on sama, mutta matka seinien välillä lyhenee, joten kukin hiukkanen osuu seiniin useammin. Jokainen osuma painaa seinää yhtä paljon kuin ennen, joten paine kasvaa törmäystiheyden mukana."
+          "feedback": "Oikein. Nopeus on sama, mutta matka seinien välillä lyhenee, joten kukin hiukkanen osuu seiniin useammin. Jokainen osuma painaa seinää yhtä paljon kuin ennen, ja seinän pinta-alayksikköön osuu sekunnissa enemmän hiukkasia, joten paine kasvaa."
         },
         {
           "text": "Hiukkaset törmäilevät useammin toisiinsa, ja se lisää painetta.",
@@ -450,7 +450,7 @@
         },
         {
           "text": "Hiukkaset puristuvat pienemmiksi ja painavat seiniä voimakkaammin.",
-          "feedback": "Hiukkaset eivät muutu: ideaalikaasun mallissa ne ovat pistemäisiä, ja jokainen osuma painaa seinää yhtä paljon kuin ennen, koska nopeus on sama. Paine kasvaa, koska osumia on enemmän."
+          "feedback": "Hiukkaset eivät muutu: ideaalikaasun mallissa ne ovat pistemäisiä, ja jokainen osuma painaa seinää yhtä paljon kuin ennen, koska nopeus on sama. Paine kasvaa, koska seinän pinta-alayksikköön osuu sekunnissa enemmän hiukkasia."
         }
       ]
     },

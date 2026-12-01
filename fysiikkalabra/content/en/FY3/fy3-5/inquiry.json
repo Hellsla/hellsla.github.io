@@ -97,7 +97,7 @@
           "feedback": "The distance was the same, but the work was not: for the slow push $W = +13.1\\,\\text{J}$, for the fast one $+19.1\\,\\text{J}$. Work is force times distance, and the particles hit a fast piston at a greater relative speed, so the gas resists it with a greater force. That is why the temperature also rose more with the fast push, $53\\,\\text{K}$ instead of $37\\,\\text{K}$."
         },
         {
-          "text": "The work done: in an insulated cylinder the internal energy increases by the amount of the work ($\\Delta U = W$), so the gas warms more the time more work is done.",
+          "text": "The work done: the gas warms more the time more work is done.",
           "correct": true,
           "feedback": "The model readings support this. With the slow push $W = \\Delta U = +13.1\\,\\text{J}$ and $\\Delta T$ about $37\\,\\text{K}$, with the fast push $W = \\Delta U = +19.1\\,\\text{J}$ and $\\Delta T$ about $53\\,\\text{K}$. The particles hit a fast piston at a greater relative speed, so the gas resists it more and the work increases. The rise in temperature per unit of work is about $2.8\\,\\text{K/J}$ in both cases: the speed matters only through the work."
         },
