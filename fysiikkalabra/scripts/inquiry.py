@@ -559,15 +559,18 @@ def sim_parts(a, md):
 
 
 def prior_html(item, md):
-    """One Pohjatiedot item: the fact, and the chapter it comes from as a quiet link ("(luku <title>)" in inquiry.json
+    """One Pohjatiedot item: the fact, and the chapter it comes from (the fact is the link) ("(luku <title>)" in inquiry.json
     -> a link to that lesson when it is in the curriculum; CLAUDE.md "Chapter names, not ids")."""
     h = inline(md, item)
     m = re.search(r"\s*\(" + re.escape(T("inquiry.prior_chapter")) + r"\s+(?:<em>)?(.+?)(?:</em>)?\)\s*\.?$", h)
     if not m: return f"<li>{h}</li>"
     title = _h.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
     href = chapter_href(title)
+    fact = h[:m.start()].rstrip(" .;")
+    if href and "<a " not in fact:   # teacher 2026-12-01: the fact itself is the link; the chapter name is only the title
+        return f'<li><a class="prior-link" href="{href}" title="{esc(T("inquiry.prior_chapter") + " " + title)}">{fact}</a></li>'
     ref = f'<a href="{href}">{esc(title)}</a>' if href else f"<em>{esc(title)}</em>"
-    return f'<li>{h[:m.start()].rstrip(" .;")}<span class="prior-ref">{T("inquiry.prior_chapter")} {ref}</span></li>'
+    return f'<li>{fact}<span class="prior-ref">{T("inquiry.prior_chapter")} {ref}</span></li>'
 
 
 def chapter_href(title):
@@ -583,6 +586,17 @@ def chapter_href(title):
                     except SystemExit: return None
                     return f'{l["id"]}.html'
     except Exception: return None
+    return translated_href(title)
+
+
+def translated_href(title):
+    """The lesson page whose title in the language being built (content/<lang>/<course>/<id>/meta.json) is this title."""
+    lang = getattr(T, "lang", None)
+    if not lang or lang == courses.SOURCE_LANG: return None
+    for f in sorted((courses.ROOT / "content" / lang).glob("*/*/meta.json")):
+        try: full = json.loads(f.read_text(encoding="utf-8")).get("title", "").strip().lower()
+        except Exception: continue
+        if title.lower() in (full, full.split(":")[0].strip()): return f"{f.parent.name}.html"
     return None
 
 
