@@ -117,11 +117,14 @@ keskiarvo :: \bar{x} = \frac{x_1 + x_2 + \dots + x_n}{n}
 ```
 missä $\bar{x}$ on keskiarvo, $x_1, x_2, \dots, x_n$ ovat yksittäiset mittaustulokset ja $n$ on mittausten lukumäärä. Keskiarvo summaa tulokset ja jakaa summan lukumäärällä. Siksi yhden tuloksen poikkeama vaikuttaa keskiarvoon sitä vähemmän, mitä enemmän mittauksia on.
 
+### Virhearvio
 Tällä kurssilla toistettujen tulosten hajontaa arvioidaan yksinkertaisella likimääräisellä menetelmällä. Hajonta on sama asia kuin satunnaisvirheen suuruus. Arvio on vaihteluvälin puolikas:
 ```latex
 \Delta x = \frac{x_\text{max} - x_\text{min}}{2}
 ```
-missä $\Delta x$ on virhearvio, $x_\text{max}$ suurin ja $x_\text{min}$ pienin tulos. Virhearvio on myös **mittausepävarmuus**. Se ei ole itse mittausvirhe, koska mittausvirhettä ei tunneta. Se on arvio siitä, kuinka suuri mittausvirhe voi olla. Se on aina positiivinen. Tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$. Virhearvio on karkea arvio, ei ehdoton raja. Yksittäinen tulos voi joskus jäädä sen ulkopuolelle. Vaihteluvälin puolikas kuvaa yksittäisten tulosten hajontaa. Keskiarvon epävarmuus on yleensä pienempi. Se on sitä pienempi, mitä enemmän mittauksia on. Siksi keskiarvolle $\Delta x$ on varovainen arvio. Menetelmä sopii tämän kurssin mittauksiin, joissa toistoja on muutama. Tarkemmat menetelmät perustuvat tilastolliseen hajontaan.
+missä $\Delta x$ on virhearvio, $x_\text{max}$ suurin ja $x_\text{min}$ pienin tulos. Virhearvio on tässä arvio **mittausepävarmuudesta**. Se ei ole itse mittausvirhe, koska mittausvirhettä ei tunneta. Se on arvio siitä, kuinka suuri mittausvirhe voi olla. Se on aina positiivinen. Tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$.
+
+Virhearvio on karkea arvio, ei ehdoton raja. Yksittäinen tulos voi joskus jäädä sen ulkopuolelle. Vaihteluvälin puolikas kuvaa yksittäisten tulosten hajontaa. Keskiarvon epävarmuus on yleensä pienempi. Se on sitä pienempi, mitä enemmän mittauksia on. Siksi keskiarvolle $\Delta x$ on varovainen arvio. Menetelmä sopii tämän kurssin mittauksiin, joissa toistoja on muutama. Tarkemmat menetelmät perustuvat tilastolliseen hajontaan.
 
 <svg data-fig="range-half" data-style="house" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva, ei lukuarvoja: kuusi mittaustulosta aika-akselilla. Suurin tulos t_max ja pienin tulos t_min ovat vaihteluvälin päät. Vaihteluvälin pituus on t_max − t_min. Keskiarvo on merkitty pystyviivalla. Vaihteluvälin puolikas Δt on arvio satunnaisvirheestä. Tulos ilmoitetaan muodossa keskiarvo plus miinus Δt." style="max-width:100%;font-size:24px">
   <circle cx="143.5" cy="158" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
@@ -159,20 +162,24 @@ Virhearvio on vaihteluvälin puolikas: $\Delta t = \frac{4{,}6\,\text{s} - 4{,}2
 
 Vaihteluvälin puolikas on yksinkertainen arvio tulosten hajonnasta. Se ei ole yleinen tapa määrittää mittausepävarmuutta. Se ei paljasta systemaattista virhettä. Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan. Jos kaikki tulokset ovat samat, hajontaa ei näy. Epävarmuus ei silti ole nolla. Silloin arvioidaan lukeman epävarmuus, kuten alla.
 
+### Pyöristys
 Virhearvio pyöristetään yhteen merkitsevään numeroon. Jos sen ensimmäinen numero on 1, virhearvio pyöristetään kahteen merkitsevään numeroon. Tulos pyöristetään samaan desimaaliin: $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ eikä $3{,}1817\,\text{s} \pm 0{,}12\,\text{s}$. Näin tuloksessa ei ole numeroita, joihin ei voi luottaa epävarmuuden takia.
 
+### Lukeman epävarmuus
 Joskus mittaus tehdään vain kerran, ja arvo luetaan asteikolta. Yksinkertaisessa tilanteessa lukeman epävarmuudeksi voi arvioida esimerkiksi puolet pienimmästä asteikkovälistä $d$:
 ```latex
 \Delta x = \frac{d}{2}
 ```
 Viivaimella, jonka pienin asteikkoväli on $1{,}0\,\text{mm}$, lukeman epävarmuudeksi voi näin arvioida $0{,}5\,\text{mm}$. Mittauksen kokonaisepävarmuuteen voivat kuitenkin vaikuttaa myös mittausmenetelmä, mittalaite ja muut virhelähteet. Pienin asteikkoväli tai näytön viimeisen numeron askel on mittalaitteen **resoluutio**. Resoluutio ei yksin kerro epävarmuutta. Käsikello näyttää sadasosasekunnit. Käsin otetun ajan epävarmuus on kuitenkin reaktioajan vuoksi sekunnin kymmenesosien luokkaa.
 
-Virhearvio on mittausepävarmuus. Sen suhdetta tulokseen kutsutaan suhteelliseksi epävarmuudeksi:
+### Suhteellinen epävarmuus
+Mittausepävarmuuden arvion $\Delta x$ suhdetta tulokseen kutsutaan suhteelliseksi epävarmuudeksi:
 ```latex
 \varepsilon = \frac{\Delta x}{\bar{x}} \cdot 100\,\%
 ```
 missä $\varepsilon$ on suhteellinen epävarmuus prosentteina. Se kertoo, onko epävarmuus tuloksen kokoon nähden pieni vai suuri. Epävarmuus $0{,}5\,\text{mm}$ on pieni metrin mittaukselle mutta suuri millimetrin paksuiselle langalle.
 
+### Systemaattisen virheen korjaus
 Systemaattinen virhe arvioidaan näin. Mitataan suure, jonka oikea arvo tunnetaan. Sitten mittaustulosten keskiarvoa verrataan oikeaan arvoon. Vertailukohde voi olla esimerkiksi tyhjä vaaka, jäävesi, jonka lämpötila on $0\,{}^\circ\text{C}$, tai tarkasti tunnetun pituinen sauva:
 ```latex
 \Delta x_\text{sys} = \bar{x}_\text{vertailu} - x_\text{oikea}
