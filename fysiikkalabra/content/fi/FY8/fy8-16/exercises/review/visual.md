@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e67d3a96cd21c869
+CONTENT-HASH: 8753593a9dc177e8
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] L2 task about the student's wrong solution (open-exercises-L2-1280-5) — after the display block a stray "." and closing quotation mark sit alone on a line — untouched by this delta; keep the closing punctuation inside the display or end the sentence before it.
 
 ## Checked
-- Delta only: prefix "Esimerkkiaineisto: " removed, first letter capitalised. Opened fy8-16-open-exercises-L2-1280-5 (L2-05 and neighbouring tasks); text reads naturally, layout (cards, tables, formulas, answer fields) intact, no clipping or overflow.
-- Source diff read for the changed tasks; no numbers, units or formulas changed.
+- Delta: one solution line, the graph-reading range "65–71" with an en dash and the units unchanged (5$–1\,\tfrac{\text{km/s}}{\text{Mpc}}$), read in the diff; formula and unit presentation consistent with the sentence before it.
+- Opened open-exercises-L2-1280-4, -5, -6 and -8 and open-tarkista-1280-2 (graph task L3-style layout): cards, formula rows, answer fields and open solutions intact, no clipping or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

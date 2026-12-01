@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 09416bd473bec29b
-SCOPE: delta simulation,teacher-figure,tests-weakened from 02a1a1495782bf10 base b3ee786
+CONTENT-HASH: bcbf31cece891992
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas — the colour key (violet alpha, blue beta, orange gamma, grey background) now lives only in the closed *How to use* box, so a student who does not open it sees coloured particles with no key. Acceptable under the teacher's "no text in the interface" line; consider keeping the key in the lead text if it fits in 30 words.
+- [Minor] lesson.md Stop-and-think answer (60 keV) — "at most 4761 molecules, or about 4.8·10^3" gives two roundings side by side; consider saying only one of them, or "at most 4761 (about 4.8·10^3)".
+- [Minor] sim canvas — the colour key still lives only in the closed *How to use* box (carried over from the earlier report).
 
 ## Checked
-- fy8-12-sim-390.png and fy8-12-sim-1280.png (opened): the removed legend line leaves the layout intact, with canvas, controls, readout and closed boxes in order, and the lead text is readable.
-- Diff read: sim.js loses only the legend paragraph; the test now expects no note; the legend text is in inquiry.json `howto`. Teacher-approved pictures not re-judged.
+- Diff read in full (exit-ticket, inquiry feedback, lesson.md wording and numbers; no figure body changed, teacher-approved figures not re-judged).
+- Opened fy8-12-open-exit-1280 (new fraction question: $\left(\tfrac12\right)^2 = 0.25$, units and spacing render cleanly, answers open inside their cards).
+- Opened fy8-12-theory-1280-1, -2, -3 and fy8-12-stage-selita-390-3: the edited ionisation paragraph, the 60 keV task, the GM-tube photo with its longer caption and the misconception layout survived; no clipping or empty column; table at 390 px wraps but stays readable (pre-existing).
+- Captures are newer than the edited files.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
