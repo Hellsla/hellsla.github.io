@@ -14,7 +14,7 @@
 **Given:** $m = 1800\,\text{kg}$, lifting height $h = 1.20\,\text{m}$, from part a $\Delta p = 562.1\,\text{kPa}$ and $A = 0.031\,42\,\text{m}^2$, pressure of the outside air $p_0 = 101\,\text{kPa}$
 **Find:** the work $W$ done by the lift on the car and the platform in kilojoules, the same work from the pressure difference, and why the air does more work
 **Principle:** The platform rises at a constant speed, so the piston does lifting work on it, which is the force times the distance (chapter *Work and energy*). The force is $\Delta p\,A$, and $Ah$ is the change in volume of the air in the cylinder, so the same work is $\Delta p\,\Delta V$. The air in the cylinder itself pushes the piston with the total pressure, and its work is $p\,\Delta V$ (chapter *Work done by a gas and the heat engine*).
-**Formula:** $W = mgh$ and $W = \Delta p\,A h = \Delta p\,\Delta V$; the work of the air $W_\text{g} = (p_0 + \Delta p)\,\Delta V$
+**Formula:** $W = mgh$ and $W = \Delta p\,A h = \Delta p\,\Delta V$; the work of the air $W_\text{k} = (p_0 + \Delta p)\,\Delta V$
 **Conversions:** $\Delta V = Ah = 0.031\,42\,\text{m}^2 \cdot 1.20\,\text{m} = 0.037\,70\,\text{m}^3 = 37.7\,\textsf{l}$, and $1\,\text{kPa} \cdot 1\,\textsf{l} = 1\,\text{J}$.
 **Substitution:** $$
 \begin{aligned}
@@ -22,7 +22,7 @@ W &= 1800\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\
 &\cdot 1.20\,\text{m} \\
 &= 21\,190\,\text{J}
 \end{aligned}
-$$ and $\Delta p\,\Delta V = 562.1\,\text{kPa} \cdot 37.70\,\textsf{l} = 21\,190\,\text{J}$. The work of the air $W_\text{g} = 663.1\,\text{kPa} \cdot 37.70\,\textsf{l} = 25\,000\,\text{J}$, of which $p_0\,\Delta V = 101\,\text{kPa} \cdot 37.70\,\textsf{l} = 3810\,\text{J}$.
+$$ and $\Delta p\,\Delta V = 562.1\,\text{kPa} \cdot 37.70\,\textsf{l} = 21\,190\,\text{J}$. The work of the air $W_\text{k} = 663.1\,\text{kPa} \cdot 37.70\,\textsf{l} = 25\,000\,\text{J}$, of which $p_0\,\Delta V = 101\,\text{kPa} \cdot 37.70\,\textsf{l} = 3810\,\text{J}$.
 **Answer:** $W \approx 21.2\,\text{kJ}$, three significant figures like the lifting height $1.20\,\text{m}$. The air in the cylinder does the work $25.0\,\text{kJ}$, because it pushes the piston with the total pressure. Above the piston there is outside air, and during the lift the piston pushes it out of the way: this takes $3.8\,\text{kJ}$, and only the rest lifts the car.
 **Reasonableness:** The two different ways give the same result, because $\Delta p\,A$ is exactly as large as the weight. The result is equal to the increase in the car's potential energy.
 

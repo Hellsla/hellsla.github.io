@@ -1,16 +1,23 @@
-VERDICT: PASS
-CONTENT-HASH: a08354d9b60cd1ad
+VERDICT: FAIL
+CONTENT-HASH: d91e0876aece0fc7
 
-Delta review of the new `hints` (en) only. The ladder works throughout: hint 1 is a guiding question, hint 2 gives the relation or representation, hint 3 gives a conversion or one intermediate step. None states a part's final answer or gives the rubric points free. The evaluation and design parts (brochure engine, sources of error, improved experiment, cooling water, safety factor) guide the reasoning and leave the conclusion to the student.
+## Blocking
+- sovella/tasks.json, s7 part d, first criterion: the text has `$W_\text{k}$` with a single backslash in JSON. `\t` is parsed as a tab, so the marking scheme the student reads shows "W_" followed by "ext{k}". Write `\\text{k}` (the same typo was probably copied from the symbol change; the other 11 occurrences are right). practice.py check does not catch it.
 
-Blocking
-(none)
+## Polish
+- s9 a repeats the inquiry task "Read the graph: work done by a gas" (the same figure, the same 750 J). Change s9's numbers or figure so the Sovella task is not a copy of an earlier check.
+- s8 a/b reuse the Tutki figure fy3-10/pt-suorat and its data (n_A from the line). Part a differs (ratio of B to A), but the student has already seen this graph; a new gas pair would give more independent transfer.
+- s9 d (3 points) is a short follow-up with a very guided hint ("decide whether dU is positive"); a bit more open wording would demand more.
+- s2 a-b are close to a plain chain of formulas (pV=nRT, then H m / t). The biogas context is authentic, but the models are named in the hints; acceptable at this level.
+- The inquiry has only one prediction and reveals after the Core idea; add nothing, but check that option 2 feedback (185 kPa given away) stays hidden until commitment, as the test requires.
 
-Polish
-1. Heat pump / brochure, hint 3 (en): "does each need outside work, and does heat go from cold to warm or the other way round?" is close to dictating the contrast. Replacement: "Compare the heat pump with the engine of the brochure: what does each need, and in which direction does the heat move?"
-2. Cooling-water part, hint 3: "can heat flow by itself from it into the network?" suggests the conclusion. Replacement: "Compare the temperature of the cooling water with the temperature of the water in a district heating network. What does the second law say about the direction of heat flow?"
-3. Power plant efficiency part, hint 3: the hint cites the table row "*Kokonaishyötysuhde*" in Finnish. If the English page shows the same label, keep it. Otherwise use the English label.
-4. Pane, hint 1: the clause "what is the support force at the edge of the pad when the pane just stays attached?" is a lot for a first hint. Consider moving it to hint 2.
+## Checked
+- Read the diff, unit.md, inquiry.json, teacher.md, all nine tasks with parts, rubrics and hints, and the solutions of s1-s9 (sampled for diagram first and symbolic first).
+- The new prediction (ennuste-mittari) gives the student a real choice before the calculation. Its distractors are real misconceptions (no leak means no change, proportional to kelvin on the gauge). Feedback names the repair, and the answer is revealed only after the Core idea.
+- The W_k notation (work done by the gas) is now consistent in unit.md, the figure label, the inquiry and the solutions (hash d91e0876aece0fc7 includes the fix made during the review; the earlier hash c4f90d93510a1354 had W_g left in the figure, two inquiry tasks and two solutions).
+- Numbers recomputed and correct: s1 (562 kPa, 21.2 kJ, 650 kPa), s2 (34.9 kg, 175 kW, 84 %), s3, s5 (25 g/mol), s6 (11.2 and 18.7 kPa), s7 (37 %, 2700 MW, 65 GWh, 11 K), s9 (1850 J, 0.103 mol, 1173 K). Points per task match teacher.md (15, 15, 20, 15, 15, 15, 15, 11, 14).
+- Variety is good (graph and uncertainty, report critique, claim assessment, FBD with friction, real source from TVO, figure tasks). Workload fits a 75 min lesson plus homework.
+- Not checked: the captures, the figures' visual quality and docs/coverage (not in the packet).
 
-Checked
-All the hints in the diff (about 30 parts), read for ladder order, premature disclosure and rubric leakage.
+## Scores
+Learning path 4/5, activities 4/5, Sovella task demand 4/5, rubrics 4/5, solutions 4/5, language 4/5

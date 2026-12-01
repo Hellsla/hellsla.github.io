@@ -1,38 +1,28 @@
-VERDICT: PASS
-CONTENT-HASH: c4d5780e8f5b63b7
-
-Delta review: only the new `hints` in `content/fi/units/fy9-kaasut/sovella/tasks.json` (git diff origin/main), language fi. 27 parts, 3 hints each.
+VERDICT: FAIL
+CONTENT-HASH: f61a9711aa23165b
 
 ## Blocking
-None.
+1. **A (assessment, internal consistency): s7 d, rubric criterion 1** (`sovella/tasks.json`, `tasks[6].parts[3].criteria[0].text`). The new `$W_\text{k}$` has a single backslash in the JSON. `\t` parses as a TAB, so KaTeX gets `W_<TAB>ext{k}` and shows a broken symbol. This is the only control character in the unit's JSON; the version that passed had `$W$`. In the same sentence the formula is still `$W = Q_1 - Q_2$`, but the solution (d, Periaate) and hint 2 say $W_\text{k} = Q_1 - Q_2$. Fix: write `$W_\\text{k}$` and make it `$W_\text{k} = Q_1 - Q_2$` (escaped the same way).
 
 ## Polish
-1. s6 a, hint 3 (fi): the symbols are not the ones the solution uses: the solution writes $m = \rho\,l\,b\,h$, and in the same task $d$ is the cup's diameter. Replacement: "Laske ensin levyn massa tiheydestä ja mitoista, $m = \rho\,l\,b\,h$, ja muunna mitat metreiksi. Laikan pinta-ala saadaan sisähalkaisijasta $d$, joten käytä sädettä $d/2$, ei halkaisijaa."
-2. s1 b, hint 2 (fi): "Kaasun paine-eron tekemä työ" is loose wording, because a pressure difference is not a gas. The solution says the work is done by the net force $\Delta p\,A$. Replacement: "Auton ja lavan saama työ on $W = mgh$. Mäntään vaikuttava nettovoima $\Delta p\,A$ tekee saman työn: $W = \Delta p\,A h = \Delta p\,\Delta V$, missä $\Delta V = Ah$ on sylinterin tilavuuden kasvu."
-3. s3 a, hint 3 (fi): the hint is correct and matches the solution, where the vertical axis starts at $36\,\text{ml}$. But b needs a second graph whose axes start at zero, so the line can be extended to $V = 0$. Suggest adding: "b-kohtaa varten tarvitset toisen kuvaajan, jossa akselit ulottuvat nollaan."
+1. lt-6, correct option's feedback: "$W = Q_1 - Q_2 < Q_1$". The theory now says $W$ is the work done on the gas ($W = -W_\text{k}$). Use $W_\text{k}$ here, as in the pysähdy box and the derivation.
+2. Kaava, after `W = p\Delta V`: $\Delta V$ is defined as a magnitude, yet "puristettaessa kaasun tekemä työ on negatiivinen". Correct, but add that $W_\text{k}$ is negative because $\Delta V$ then has a sign. Alternatively, keep both works as magnitudes and give the sign in words.
+3. s6 b figure (`pane_vertical`): the static friction starts at the plate's top-left corner, about 75 px above the pad. Friction acts where the pad's rim touches the glass, so start it at the pad.
+4. teacher.md: "Kuusi kysymystä … Kysymykset 1 ja 2 …" no longer counts the new prediction `ennuste-mittari`, which now comes first in Ennusta. Check that the numbering matches what students see.
+5. s2 b reasonableness criterion: "alle puolet polttoainetehosta, kuten lämpövoimakoneessa kuuluu" reads as a law. Say "kuten pienessä moottorissa" (combined-cycle plants exceed $50\,\%$).
 
 ## Checked
-- One script recomputed every number a hint states or leads to, from the task data with my own formulas:
-  - s1: 562 kPa; 21.19 kJ (both ways); air work 25.0 kJ; gauge 650 kPa.
-  - s2: 34.9 kg; 174.5 kW; 84 %.
-  - s3 c: 1.645 mmol.
-  - s4: 6.0 %; 470 kW; 25 kW from the sea; ratio 3.5.
-  - s5 a: 25.46 g/mol.
-  - s6: 11.21 kPa; 18.69 kPa; safety factor 1.6 < 2.
-  - s7: 37.2 %; 64.8 GWh; 11.3 K.
-  - s8 c: 63.3 kPa.
-  - s9: 750 J; 0.1026 mol; 1172.6 K.
+- One script (scratchpad `rc.py`) recomputed every number with my own formulas and printed them beside `answers.py`. All agree:
+  - tyre 286/185 kPa (−14 %/−20 %), distractor 199 kPa; aineisto 0,0602 mol, all mistake values
+  - luukku 17,7 kN (54,0; 29,4; 1,8); pumppu 151,5; pallo 832 kg (87 942; 28 701); mäntä 750 J; 58,3 kW; 10,3 m; −25 °C → 34,1 ml
+  - s1 562 kPa, 21,19/25,0/3,81 kJ, 650 kPa, 501 kPa, 0,42 m; s2 2183 mol, 34,9 kg, 485/174,6 kW, 84 %
+  - s3: LSQ k 0,1351, θ₀ −279 °C. A brute-force search confirms the extreme lines through every ±0,3 ml bar: −264,5 and −294,4 °C. Also 1,65/1,68 mmol and the 11 K shift
+  - s4 6,0 % < 8,3 %; s5 25,45, 26,7, 26,6, 17,2 g/mol; s6 11,2/18,7/37,4 kPa, safety factors 5,4/3,2/1,6
+  - s7 37,2 %, 2700 MW, 64,8 GWh, 2,33·10¹⁴ J, 11,3 K; s8 60 %, −273,15 °C, 63,3 kPa; s9 1850 J, 0,1026 mol, 1173 K
+- s9 is self-consistent for air: $\tfrac52 nR\Delta T = 1875\,\text{J}$ and $Q_p \approx 2625\,\text{J}$, against 1850 J and 2600 J given.
+- s3 d: if the hose volume is fixed, the syringe reading alone stays ∝ T. The model answer is right.
+- Sign convention $\Delta U = Q - W_\text{k}$ is used the same way in theory, map, derivation, inquiry and s9. Exactly one correct option in each choice task, and the distractor feedback is right. Rubric points add up. Scope stays in FY1/FY3/FY4; the force diagrams have the right forces.
+- Hash f61a9711aa23165b at the start and the end.
 
-  All agree with answers.py and the solutions.
-- The conversions stated in the hints are correct: 298.15 K, 104 000 Pa, 0.0160 kg/mol, 3600 s, $(-20 + 273{,}15)\,\text{K}$, 1 ml = $10^{-6}\,\text{m}^3$.
-- Models, symbols and sign conventions match the solutions:
-  - s1 c: total pressures and $p_\text{c}$.
-  - s3 b: $\theta_0 = -V_0/k$ and the steepest and shallowest lines.
-  - s6 a: $F_\text{p} - mg = ma$ with zero rim force at the limit.
-  - s6 b: $N = F_\text{p}$ and $F_{\mu 0} \le \mu_0 N$.
-  - s7 b: the significant-figure reason.
-  - s7 d and e: the Kelvin comparison and the district-heating temperature argument, as in the rubric.
-  - s9 d: $Q = \Delta U + W$.
-- No hint states a part's final answer. Evaluation parts (s4 a, s5 b, s6 c, s7 e, s3 d) guide the reasoning without giving the conclusion.
-- Hints that ask for comparisons point the way the rubric does: s2 c heat rejection, s4 b $\Delta T / T_1$, s5 c the $(\Delta p, \Delta m)$ slope $MV/(RT)$.
-- Every number with a unit is LaTeX and uses a decimal comma. No decimal points found.
+## Scores
+Physics 4/5 · Numbers 5/5 · Consistency 3/5 · Assessment 4/5

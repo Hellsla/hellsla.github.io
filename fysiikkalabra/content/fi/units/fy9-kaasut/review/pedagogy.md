@@ -1,18 +1,22 @@
-VERDICT: PASS
-CONTENT-HASH: c4d5780e8f5b63b7
+VERDICT: FAIL
+CONTENT-HASH: f61a9711aa23165b
 
-Delta review of the new `hints` (fi) only. The ladder works throughout: hint 1 is a guiding question, hint 2 gives the relation or representation, hint 3 gives conversions or one intermediate step. No hint states a final answer. Evaluation and design parts (brochure, heat pump, error sources, improvements, sea-water warming) guide the reasoning without dictating the conclusion.
+## Blocking
+1. `sovella/tasks.json`, task `fy9-kaasut-s7`, part d, first criterion (`parts/3/criteria/0/text`): the source has `$W_\text{k}$` with a single backslash. JSON reads `\t` as a TAB, so the rubric text reaches the student as `W<tab>ext{k}` and the formula breaks. `practice.py check` does not catch it. Write `\\text{k}` as in every other criterion, and have the check look for control characters in the texts. The criterion also says `W = Q_1 - Q_2`, but the task and the unit use $W_\text{k}$. Use one symbol.
 
-Blocking
-- None.
+## Polish
+1. s3 part d asks "kuinka monta kelvinastetta": the unit is kelvin, so write "kuinka monta kelviniä" or "kuinka monta kelvinin yksikköä".
+2. Prediction `ennuste-mittari`: the correct option gives its own reason ("ilmanpaine pysyy samana"), and the wrong ones state a reason that is plainly incomplete. A student can pick by the wording. Give the three options a parallel form, for example a value with an equally plausible reason each.
+3. s1 part c has three tasks in one question (the reading, "riittääkö toiseen nostoon", the temperature assumption). Mark the three asks as separate sentences so the points are visible.
+4. s7 depends on the live TVO page, with a dated source note and a model answer fixed to 16.11.2026. Add a line telling the student what to do if the table has changed, such as "käytä sivun nykyisiä arvoja".
 
-Polish
-1. Car-lift task, air-tank part, hint 2: it writes out the whole balance equation $p_1V_\text{s} = p_2V_\text{s} + p_\text{c}\,\Delta V$. That gives away the rubric's modelling point. Replacement: "Ilma jakautuu noston jälkeen säiliön ja sylinterin kesken. Mikä pysyy samana, kun $pV$ lasketaan kummallekin osalle?"
-2. Lifter part a, hint 2: it gives $\Delta p\,A = mg$ in full. It is acceptable as hint 2, but the model-building step is then free. Consider ending with "Mikä on yhtälön toinen puoli?".
-3. Brochure part, hint 3: "Arvioi lopuksi, kannattaako hanketta rahoittaa" nearly dictates the conclusion's form. Replacement: "Perustele lopuksi kantasi esitteen väitteisiin."
-4. Heat-pump part, hint 3: "onko se hyötysuhde" leads the student toward the answer. Replacement: "Mitä suhde kertoo, ja miten se eroaa hyötysuhteesta?"
-5. Nuclear-plant part, hint 3: the claim that the electric power is given "sadan megawatin tarkkuudella" depends on the data. Check it against the source table, or drop it.
-6. Several hint 3s only list unit conversions (gas-mass part, p–V parts). This is fine for a stuck student, but a hint that merges conversion and substitution may be too much. Keep the conversions separate from the next step.
+## Checked
+- Inquiry: Pohdinta, the committed prediction with feedback revealed after Teoria, six diagnostic predictions each tied to one FY3 chapter with misconception-based distractors, and the data task with the figure `fy3-10/pt-suorat` (needed to read the values). The route is coherent and fits 75 min (teacher.md has a schedule that adds up).
+- The new W_k / W notation is consistent across the unit text, the derivation (`johda`), the figure label, the checks and the solutions, and the MAFY mapping is stated once.
+- Sovella: 9 tasks with unfamiliar, authentic situations, source material (a table, a graph, a report, a brochure, a TVO table) and parts that rise in demand. No heading names the formula. The variety is good: a graph, an experiment critique, a claim critique, a force-diagram task, a source-data task. Rubrics use the shared keys, give points for observable content, and the totals are 11–20.
+- Solutions are complete in the 7 steps, symbolic first, and the common mistakes are real (kokonaispaine/ylipaine, celsius, units, wrong-way efficiency).
+- Distractors in the choices and the `mistakes` values map to named errors with repairing feedback.
+- Finnish checked; terms follow the house rules except polish item 1. Worked tasks with a drawing (s6) include the diagram step before the equation.
 
-Checked
-All hints in the diff, against the brief's ladder criteria. fi-easy and en were not part of this review.
+## Scores
+Learning path 4/5 · Activities fit the topic 5/5 · Task demand (Sovella) 5/5 · Feedback quality 4/5 · Finnish and form 4/5
