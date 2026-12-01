@@ -55,7 +55,7 @@ A power line has resistance, and the current flowing in the line heats it. The p
   <foreignObject x="51" y="197.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$230\,\text{V}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/transformer-750kv.webp" alt="A large pale transformer on grass, with long insulators and a tank on top; behind it are the steel structures and lines of a substation."><figcaption>A transformer whose higher voltage is $750\,\text{kV}$. When power is transmitted at high voltage, the current in the lines is small, and the transmission loss $P = RI^2$ stays small.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/transformer-750kv.webp" alt="A large pale transformer on grass, with long insulators and a tank on top; behind it are the steel structures and lines of a substation."><figcaption>A transformer whose higher voltage is $750\,\text{kV}$. When power is transmitted at high voltage, the current in the lines is small, and the transmission loss $P_\text{h} = RI^2$ stays small.</figcaption></figure>
 
 ### The voltage is lowered step by step
 At substations, transformers lower the voltage to $110\,\text{kV}$ in the regional network and $20\,\text{kV}$ in the distribution network, and the distribution transformer of a residential area lowers, for example, the $20\,\text{kV}$ voltage to the voltage of the low-voltage network. In the low-voltage network there is about $400\,\text{V}$ between the phase conductors and about $230\,\text{V}$ between a phase conductor and the neutral conductor, which is the voltage of a socket at home.
@@ -156,11 +156,7 @@ The current falls to a third, because $I = P : U$. The power loss $P_\text{h} = 
 ```
 
 ### The real transmission grid is three-phase
-The real Finnish transmission grid is three-phase: a line has three phase conductors, and for example $400\,\text{kV}$ is the voltage between the phase conductors, the line voltage. The active power of an evenly loaded three-phase grid is
-```latex
-P = \sqrt{3}\,U I \cos\varphi
-```
-where $P$ is the transmitted active power (W), $U$ the line voltage (V), $I$ the current of a phase conductor (A) and $\cos\varphi$ the power factor. The power factor is one when the current and the voltage are in phase. At the same voltage, current and power factor, a three-phase line therefore transmits about $1.73$ times the power of the two-wire model. The principle is the same, however: a high transmission voltage reduces the current and the losses. The calculation tasks of this chapter deliberately use the simplified two-wire model $P = UI$ unless the task says otherwise.
+The real Finnish transmission grid is three-phase: a line has three phase conductors, and for example $400\,\text{kV}$ is the voltage between the phase conductors. The principle is the same as in the simplified model: a high transmission voltage reduces the current and the losses. The calculation tasks of this chapter deliberately use the simplified two-wire model $P = UI$ unless the task says otherwise.
 
 ## Worked example
 The transformer of a substation lowers the voltage of the regional network, $110\,\text{kV}$, to the distribution network voltage of $20\,\text{kV}$. The secondary coil has $360$ turns, and the current going into the distribution network is $450\,\text{A}$. How many turns does the primary coil have, and how large a current flows in the primary coil? Assume the transformer to be ideal.
@@ -217,4 +213,4 @@ Many people calculate the power loss of a power line with the expression $P = U^
 - In an ideal transformer $U_1 : U_2 = N_1 : N_2 = I_2 : I_1$. Power is conserved, so when the voltage increases, the current decreases.
 - The power loss of a transmission line is $P_\text{h} = R I^2$, where $I = P : U$. Double the transmission voltage reduces the loss to a quarter.
 - Electricity is transmitted over long distances at high voltage: the voltages of the Finnish transmission grid are $400\,\text{kV}$, $220\,\text{kV}$ and $110\,\text{kV}$, and transformers lower the voltage step by step to the $400\,\text{V}$ and $230\,\text{V}$ of the low-voltage network.
-- Calculations use the simplified two-wire model $P = UI$. The real transmission grid is three-phase: $400\,\text{kV}$ is the line voltage, and the active power is $P = \sqrt{3}\,U I \cos\varphi$.
+- Calculations use the simplified two-wire model $P = UI$. The real transmission grid is three-phase: $400\,\text{kV}$ is the voltage between the phase conductors.

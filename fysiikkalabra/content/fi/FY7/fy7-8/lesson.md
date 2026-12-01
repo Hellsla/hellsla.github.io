@@ -55,7 +55,7 @@ Voimajohdolla on resistanssi, ja johdossa kulkeva virta lämmittää sitä: osa 
   <foreignObject x="51" y="197.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$230\,\text{V}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/transformer-750kv.webp" alt="Suuri vaalea muuntaja nurmella; sen päällä on pitkiä eristimiä ja säiliö, ja taustalla on sähköaseman teräsrakenteita ja johtoja."><figcaption>Muuntaja, jonka suurempi jännite on $750\,\text{kV}$. Kun teho siirretään suurella jännitteellä, johtojen virta on pieni, ja siirtohäviö $P = RI^2$ jää pieneksi.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/transformer-750kv.webp" alt="Suuri vaalea muuntaja nurmella; sen päällä on pitkiä eristimiä ja säiliö, ja taustalla on sähköaseman teräsrakenteita ja johtoja."><figcaption>Muuntaja, jonka suurempi jännite on $750\,\text{kV}$. Kun teho siirretään suurella jännitteellä, johtojen virta on pieni, ja siirtohäviö $P_\text{h} = RI^2$ jää pieneksi.</figcaption></figure>
 
 ### Jännite lasketaan vaiheittain
 Sähköasemilla muuntajat laskevat jännitteen alueverkon $110\,\text{kV}$:iin ja jakeluverkon $20\,\text{kV}$:iin, ja asuinalueen muuntamon jakelumuuntaja laskee esimerkiksi $20\,\text{kV}$:n jännitteen pienjänniteverkon jännitteeksi. Pienjänniteverkossa vaihejohtimien välillä on noin $400\,\text{V}$ ja vaihejohtimen ja nollajohtimen välillä noin $230\,\text{V}$, joka on kodin pistorasian jännite. Suurjännitettä ei tuoda koteihin, koska sen eristäminen vaatii pitkiä eristimiä ja suuria etäisyyksiä, ja kosketus olisi hengenvaarallinen (luku *Sähköturvallisuus kotona ja työssä*). Puhelimen laturi laskee jännitteen vielä noin $5\,\text{V}$:iin. Nykyaikainen laturi muuttaa verkkojännitteen ensin hyvin suuritaajuiseksi, jolloin muuntaja voi olla pieni, ja tasasuuntaa sen lopuksi. Laturin muuntajan käämit eivät kosketa toisiaan, joten puhelin ei ole johtavassa yhteydessä sähköverkkoon.
@@ -154,11 +154,7 @@ Virta pienenee kolmasosaan, koska $I = P : U$. Häviöteho $P_\text{h} = R I^2$ 
 ```
 
 ### Todellinen kantaverkko on kolmivaiheinen
-Suomen todellinen kantaverkko on kolmivaiheinen: johdolla on kolme vaihejohdinta, ja esimerkiksi $400\,\text{kV}$ on vaihejohtimien välinen jännite eli pääjännite. Tasaisesti kuormitetun kolmivaiheverkon pätöteho on
-```latex
-P = \sqrt{3}\,U I \cos\varphi
-```
-missä $P$ on siirrettävä pätöteho (W), $U$ pääjännite (V), $I$ vaihejohtimen virta (A) ja $\cos\varphi$ tehokerroin. Tehokerroin on yksi, kun virta ja jännite ovat samanvaiheiset. Samalla jännitteellä, virralla ja tehokertoimella kolmivaihejohto siirtää siis noin $1{,}73$-kertaisen tehon kaksijohtimiseen malliin verrattuna. Periaate on kuitenkin sama: suuri siirtojännite pienentää virtaa ja häviöitä. Tämän luvun laskutehtävissä käytetään tarkoituksella yksinkertaistettua kaksijohtimista mallia $P = UI$, ellei tehtävässä toisin mainita.
+Suomen todellinen kantaverkko on kolmivaiheinen: johdolla on kolme vaihejohdinta, ja esimerkiksi $400\,\text{kV}$ on vaihejohtimien välinen jännite. Periaate on sama kuin yksinkertaistetussa mallissa: suuri siirtojännite pienentää virtaa ja häviöitä. Tämän luvun laskutehtävissä käytetään tarkoituksella yksinkertaistettua kaksijohtimista mallia $P = UI$, ellei tehtävässä toisin mainita.
 
 ## Esimerkki
 Sähköaseman muuntaja laskee alueverkon jännitteen $110\,\text{kV}$ jakeluverkon jännitteeksi $20\,\text{kV}$. Toisiokäämissä on $360$ kierrosta, ja jakeluverkkoon lähtevä virta on $450\,\text{A}$. Kuinka monta kierrosta ensiökäämissä on, ja kuinka suuri virta ensiökäämissä kulkee? Muuntaja oletetaan ideaaliseksi.
@@ -217,4 +213,4 @@ Moni laskee voimajohdon häviötehon lausekkeella $P = U^2 : R$ ja päättelee, 
 - Ideaalisessa muuntajassa $U_1 : U_2 = N_1 : N_2 = I_2 : I_1$. Teho säilyy, joten jännitteen kasvaessa virta pienenee.
 - Siirtojohdon häviöteho on $P_\text{h} = R I^2$, missä $I = P : U$. Kaksinkertainen siirtojännite pienentää häviöt neljäsosaan.
 - Sähkö siirretään pitkiä matkoja suurjännitteellä: Suomen kantaverkon jännitteet ovat $400\,\text{kV}$, $220\,\text{kV}$ ja $110\,\text{kV}$, ja muuntajat laskevat jännitteen vaiheittain pienjänniteverkon $400\,\text{V}$:iin ja $230\,\text{V}$:iin.
-- Laskuissa käytetään yksinkertaistettua kaksijohtimista mallia $P = UI$. Todellinen kantaverkko on kolmivaiheinen: $400\,\text{kV}$ on pääjännite, ja pätöteho on $P = \sqrt{3}\,U I \cos\varphi$.
+- Laskuissa käytetään yksinkertaistettua kaksijohtimista mallia $P = UI$. Todellinen kantaverkko on kolmivaiheinen: $400\,\text{kV}$ on vaihejohtimien välinen jännite.

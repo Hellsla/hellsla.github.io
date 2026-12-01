@@ -1,7 +1,7 @@
 [
   {
     "q": "Hilassa on $250$ viivaa millimetrillä. Kuinka suuri on hilavakio?",
-    "a": "$d = 1\\,\\text{mm} : 250 = 1 \\cdot 10^{-3}\\,\\text{m} : 250 = 4{,}0 \\cdot 10^{-6}\\,\\text{m} = 4{,}0\\,\\mu\\text{m}$."
+    "a": "$d = 1\\,\\text{mm} : 250 = 1 \\cdot 10^{-3}\\,\\text{m} : 250 = 4{,}00 \\cdot 10^{-6}\\,\\text{m} = 4{,}00\\,\\mu\\text{m}$."
   },
   {
     "q": "Miksi kaksi tavallista lamppua ei tuota seinälle kirkkaiden ja tummien juovien kuviota, vaikka laser ja kaksoisrako tuottavat?",

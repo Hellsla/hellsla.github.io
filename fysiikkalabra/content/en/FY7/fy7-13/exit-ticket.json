@@ -1,7 +1,7 @@
 [
   {
     "q": "A grating has $250$ lines per millimetre. What is the grating spacing?",
-    "a": "$d = 1\\,\\text{mm} : 250 = 1 \\cdot 10^{-3}\\,\\text{m} : 250 = 4.0 \\cdot 10^{-6}\\,\\text{m} = 4.0\\,\\mu\\text{m}$."
+    "a": "$d = 1\\,\\text{mm} : 250 = 1 \\cdot 10^{-3}\\,\\text{m} : 250 = 4.00 \\cdot 10^{-6}\\,\\text{m} = 4.00\\,\\mu\\text{m}$."
   },
   {
     "q": "Why do two ordinary lamps not produce on a wall a pattern of bright and dark fringes, although a laser and a double slit do?",

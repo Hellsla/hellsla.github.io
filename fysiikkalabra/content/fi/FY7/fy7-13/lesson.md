@@ -45,7 +45,7 @@ Thomas Young teki 1800-luvun alussa kokeen, joka osoitti valon aaltoliikkeeksi. 
 </svg>
 
 ### Hila
-**Hila** on levy tai kalvo, jossa on suuri määrä tasavälisiä kapeita rakoja tai viivoja. Vierekkäisten rakojen etäisyys on **hilavakio** $d$. Koulun hiloissa on tavallisesti $100$, $300$ tai $600$ viivaa millimetrillä. Hilan kirkkaat maksimit syntyvät samoihin suuntiin kuin kaksoisraon kirkkaat juovat, kun rakojen väli on sama, eli suuntiin, joissa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia. Silloin jokaisen raon aalto saapuu samassa vaiheessa. Jo vähän sivummalla eri rakojen aallot ovat eri vaiheissa ja kumoavat toisensa lähes kokonaan. Siksi hilan maksimit ovat kapeita ja kirkkaita, ja niiden välissä on lähes pimeää. Laserin valo piirtää varjostimelle teräviä pisteitä, joiden paikat voi mitata tarkasti.
+**Hila** on levy tai kalvo, jossa on suuri määrä tasavälisiä kapeita rakoja tai viivoja. Vierekkäisten rakojen etäisyys on **hilavakio** $d$. Koulun hiloissa on tavallisesti $100$, $300$ tai $600$ viivaa millimetrillä. Myös tunnin alun läpinäkyvä kalvo on hila: siinä on niin tiheä viivakuvio, ettei sitä silmällä erota. Hilan kirkkaat maksimit syntyvät samoihin suuntiin kuin kaksoisraon kirkkaat juovat, kun rakojen väli on sama, eli suuntiin, joissa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia. Silloin jokaisen raon aalto saapuu samassa vaiheessa. Jo vähän sivummalla eri rakojen aallot ovat eri vaiheissa ja kumoavat toisensa lähes kokonaan. Siksi hilan maksimit ovat kapeita ja kirkkaita, ja niiden välissä on lähes pimeää. Laserin valo piirtää varjostimelle teräviä pisteitä, joiden paikat voi mitata tarkasti.
 
 <svg data-fig="pattern" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa: valon intensiteetti varjostimella suhteessa suurimpaan arvoon naapurirakojen matkaeron funktiona, kun matkaero on ilmaistu aallonpituuksina nollasta 3,2:een. Kaksoisraon katkoviivakäyrä vaihtelee tasaisesti: huiput kohdissa 0, 1, 2 ja 3 ja nollakohdat niiden puolivälissä. Kahdeksan raon hilan käyrä on samoissa kohdissa olevia kapeita ja korkeita huippuja, ja niiden välissä intensiteetti on lähes nolla. Rakojen leveyden vaikutus on jätetty pois." style="max-width:100%;font-size:24px">
   <line x1="156" y1="290" x2="156" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -174,7 +174,7 @@ Hilalla voi mitata laserin aallonpituuden koulun laboratoriossa. Laser, hila ja 
 Suurin epävarmuus syntyy yleensä siitä, mihin valopisteen keskikohta arvioidaan. Jos $x$ voidaan mitata esimerkiksi epävarmuudella $\Delta x = 0{,}2\,\text{cm}$, kauempana olevasta maksimista saadaan pienempi suhteellinen epävarmuus, koska sen $x$ on suurempi. Tulosta verrataan valmistajan ilmoittamaan arvoon: punaisen laserosoittimen aallonpituus on yleensä noin $650\,\text{nm}$ ja vihreän $532\,\text{nm}$.
 
 ## Esimerkki
-Punaisen laserosoittimen säde osuu kohtisuoraan hilaan, jossa on $300$ viivaa millimetrillä. Hilasta $2{,}00\,\text{m}$:n päässä olevalla varjostimella ensimmäisen kertaluvun maksimit $k = 1$ ja $k = -1$ ovat $79{,}2\,\text{cm}$:n päässä toisistaan. Kuinka suuri on laserin valon aallonpituus?
+Punaisen laserosoittimen säde osuu kohtisuoraan hilaan, jossa on $300$ viivaa millimetrillä. Hilasta $2{,}00\,\text{m}$:n päässä olevalla, säteeseen nähden kohtisuoralla varjostimella ensimmäisen kertaluvun maksimit $k = 1$ ja $k = -1$ ovat $79{,}2\,\text{cm}$:n päässä toisistaan. Kuinka suuri on laserin valon aallonpituus?
 
 <!-- vaihe -->
 
