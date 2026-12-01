@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 3c966642f467015a
+CONTENT-HASH: 4afca2982fcedde8
+SCOPE: delta comments,numbers from 014baea53512adef base 9c2e72b
 
 ## Blocking
 - none
@@ -7,8 +8,9 @@ CONTENT-HASH: 3c966642f467015a
 ## Polish
 - none
 
-## Vanhan sisällön löydökset
-- none
-
 ## Checked
-batch delta review round 2: fy8-13-theory-1280-2 (radon box beside photo), fy8-13-theory-1280-4/5 (dose-rate box under the inverse-square figure); box 1 (dose per mass) read in source; render clean; answers read in lesson.md ($\mu\text{Sv/h}$, $3{,}82\,\text{d}$ as maths).
+- stage-sovella-390-2 and -3: Esimerkki 3 task text now reads $1{,}00\,\text{m}$:n, $3{,}00\,\text{m}$:n, $12{,}0\,\text{mm}$:n, $6{,}00\,\text{mm}$ as KaTeX, decimal commas, thin spaces, case endings after the maths; no clipping, answer field, Tarkista, hint and Ratkaisu buttons intact.
+- Hints, feedback and solution text changed only in the same numbers (read in the diff); same formatting, no plain-text quantities. Solution not opened in a capture.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

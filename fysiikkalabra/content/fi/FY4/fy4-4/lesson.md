@@ -34,7 +34,7 @@ Narun voima on suurempi kuin kitka, joten vaakasuuntainen kokonaisvoima ei ole n
 ```
 
 ### Massa vastustaa nopeuden muutosta
-Mittaukset kärryllä paljastavat kaksi säännönmukaisuutta. Kun kokonaisvoima kaksinkertaistuu, kiihtyvyys kaksinkertaistuu: kiihtyvyys on suoraan verrannollinen kokonaisvoimaan. Kun sama kokonaisvoima vaikuttaa kaksi kertaa massiivisempaan kärryyn, kiihtyvyys puolittuu. Massa kertoo siis kappaleen hitaudesta eli siitä, kuinka vaikeaa sen nopeutta on muuttaa. Kuvaajassa kumpikin massa antaa origon kautta kulkevan suoran, ja raskaamman kärryn suora on puolet loivempi.
+Simulaation mallin arvot kärrylle paljastavat kaksi säännönmukaisuutta. Kun kokonaisvoima kaksinkertaistuu, kiihtyvyys kaksinkertaistuu: kiihtyvyys on suoraan verrannollinen kokonaisvoimaan. Kun sama kokonaisvoima vaikuttaa kaksi kertaa massiivisempaan kärryyn, kiihtyvyys puolittuu. Massa kertoo siis kappaleen hitaudesta eli siitä, kuinka vaikeaa sen nopeutta on muuttaa. Kuvaajassa kumpikin massa antaa origon kautta kulkevan suoran, ja raskaamman kärryn suora on puolet loivempi.
 
 <svg data-fig="kuvaaja" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: vaaka-akselilla kokonaisvoima newtoneina 0–3, pystyakselilla kiihtyvyys 0–6 metriä sekunnin neliölle. Kaksi suoraa origon kautta, kummallakin kolme pistettä. Massalla 0,50 kilogrammaa pisteet ovat 1 N ja 2, 2 N ja 4 sekä 3 N ja 6. Massalla 1,0 kilogrammaa pisteet ovat 1 N ja 1, 2 N ja 2 sekä 3 N ja 3. Katkoviivat näyttävät, että kokonaisvoimalla 2 N kevyemmän kärryn kiihtyvyys on 4 ja raskaamman 2." style="max-width:100%;font-size:24px">
   <line x1="138.5" y1="300" x2="138.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

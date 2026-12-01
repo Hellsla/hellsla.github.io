@@ -23,11 +23,11 @@
     },
     {
       "term": "energiaperiaate",
-      "explain": "Mekaaninen energia muuttuu yhtä paljon kuin muut voimat, esimerkiksi kitka, tekevät työtä."
+      "explain": "Mekaanisen energian muutos on yhtä suuri kuin muiden voimien tekemä työ. Painoa ei lasketa mukaan. Muu voima on esimerkiksi kitka."
     },
     {
       "term": "työ",
-      "explain": "Energian siirtämistä voiman avulla. Liikettä vastustava voima tekee negatiivista työtä."
+      "explain": "Työ siirtää energiaa. Liikettä vastustava voima tekee negatiivista työtä."
     },
     {
       "term": "ei-konservatiivinen voima",
