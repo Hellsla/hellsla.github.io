@@ -16,8 +16,8 @@
    "id": "hook",
    "stage": "herata",
    "type": "hook",
-   "text": "Aino ja Eetu ratkaisevat saman tehtävän: kuinka suuri keskimääräinen voima kiihdyttää polkupyörän ja pyöräilijän liikkeelle. Kumpikin päätyy lukuun $71$. Ainon vastauksessa on kaksi riviä numeroita. Eetu kirjoittaa, mitä tiedetään, mikä laki pätee ja miksi, ratkaisee kaavan, sijoittaa arvot yksiköineen ja vertaa tulosta pyöräilijän painoon. Arvioija antaa Eetulle selvästi enemmän pisteitä.",
-   "question": "Mitä fysiikan vastauksessa pitää olla oikean luvun lisäksi, ja miksi?"
+   "text": "Aino ja Eetu ratkaisevat saman tehtävän: sähköpotkulauta ja sen kuljettaja, yhteensä $64\\,\\text{kg}$, kiihtyvät levosta nopeuteen $20\\,\\text{km/h}$ ajassa $5{,}0\\,\\text{s}$, ja kysytään keskimääräistä kokonaisvoimaa. Ainon vastauksessa on kaksi riviä lukuja. Eetu kirjoittaa vastauksensa auki vaihe vaiheelta. Arvioija antaa heille eri pisteet.",
+   "question": "Miksi pisteet eroavat?"
   },
   {
    "id": "pred-1",
@@ -898,7 +898,7 @@
    "prompt": "Tehtävässä annetaan taulukko jousen venymästä eri kuormilla ja pyydetään määrittämään jousivakio graafisesti. Mikä vastaus täyttää tehtävänannon?",
    "choices": [
     {
-     "text": "Pisteet kuvaajaan, niihin sovitetaan suora, ja jousivakio on suoran kulmakerroin.",
+     "text": "Pisteet kuvaajaan, jossa voima on pystyakselilla ja venymä vaaka-akselilla, niihin sovitetaan suora, ja jousivakio on suoran kulmakerroin.",
      "correct": true,
      "feedback": "Oikein. Graafinen määritys tarkoittaa, että tulos luetaan kuvaajaan sovitetusta suorasta ja lukeminen näytetään: kaksi suoran pistettä tai ohjelman sovitteen yhtälö."
     },
