@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4a77de513fc30091
+CONTENT-HASH: 055220cc7f4b7410
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Scope (round 3): only the changed spring pysahdy block in the Kaava section; the equilibrium and pendulum blocks are unchanged since their PASS.
-- Physics: T = 2pi sqrt(m/k) = 2pi sqrt(0,90 kg / 150 N/m) = 2pi x 0,0775 s = 0,487 s, about 0,49 s (recomputed). Two significant figures follow 0,90 kg; units kg/(N/m) = s^2, so T in s.
-- The answer states the formula symbolically first, then substitutes with units; it fits the stated condition (only the spring's harmonic force along the motion).
-- Answerable from the paragraph just above it (formula and its symbols with units).
-- Round 2 blocking item resolved: the data no longer match L1-03 (0,20 kg, 80 N/m) or L1-01 (0,80 kg, 50 N/m); grep of exercises.json, inquiry.json, exit-ticket.json and answers.py finds no task with 150 N/m and 0,90 kg (L2-02's added mass 0,90 kg is its answer to a different question, not given away).
-- Nothing the exit ticket asks (fourfold k) is answered by the block any more.
-- Same numbers and decimal sign in all three languages (fi, en, fi-easy).
-
-## Vanhan sisällön löydökset
+- Hash 055220cc7f4b7410 at the start and at the end (`reviews.py hash fy5-9 --lang en`).
+- Scope: the diff changes one feedback in inquiry.json (`epavarmuus`, option "About 2 s, a hundred times as large"). The two pictures and lesson.md figures are teacher-approved carries and are not judged here.
+- Physics of the new feedback: the hand-timing uncertainty is about 0.2 s per measurement in both cases. A one-cycle measurement gives an uncertainty of about 0.2 s for the period. The ten-cycle measurement gives 0.2 s / 10 = 0.02 s. The ratio is 10, not 100. The distractor's 2 s would be 100 x 0.02 s. The feedback says why the option is wrong, and its numbers are right.
+- The feedback agrees with the correct option ("about 0.2 s, ten times as large"), with the other distractors' feedback and with the `kymmenen-jaksoa` solution (Delta T = 0.2 s / 10 = 0.02 s). It also agrees with the guardrail that uncertainty can exceed the 0.01 s resolution.
+- There is still exactly one correct option.

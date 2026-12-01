@@ -21,7 +21,7 @@ The weights are vertical and the axis horizontal, so the lever arm is the horizo
 **Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ M_\text{max} &= m g r_\text{max} + m_\text{p} g r_\text{p} - m_\text{v} g r_\text{v} \\ m g r_\text{max} &= M_\text{max} + m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p} \\ m &= \dfrac{M_\text{max} + m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p}}{g r_\text{max}} \end{aligned}$$
 **Conversions:** $M_\text{max} = 600\,\text{kNm} = 600\,000\,\text{Nm}$
 **Substitution:** $m_\text{p} g r_\text{p} = 4000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 12\,\text{m} = 470\,880\,\text{Nm}$ and $m_\text{v} g r_\text{v} = 9000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 10\,\text{m} = 882\,900\,\text{Nm}$. The moment of the load may therefore be $600\,000\,\text{Nm} + 882\,900\,\text{Nm}$ $- 470\,880\,\text{Nm}$ $= 1\,012\,020\,\text{Nm}$, so $m = \dfrac{1\,012\,020\,\text{Nm}}{9.81\,\text{m/s}^2 \cdot 40\,\text{m}} = 2579\,\text{kg}$
-**Answer:** $m \approx 2.6\,\text{t}$, two significant figures like the data of the crane.
+**Answer:** $m \approx 2.5\,\text{t}$. The load may be at most $2579\,\text{kg}$, so the value is rounded down to two significant figures: $2.6\,\text{t}$ would exceed the limit (total moment $608\,\text{kNm}$).
 **Reasonableness:** Without a load the total moment is $$\begin{aligned} &882.9\,\text{kNm} - 470.9\,\text{kNm} \\ &= 412\,\text{kNm} \end{aligned}$$ towards the counterweight, so the limit is not exceeded even by the empty crane. The load at the tip is smaller than the load the crane carries closer to the tower, as in the load charts of cranes.
 
 ### c)
@@ -31,7 +31,7 @@ The weights are vertical and the axis horizontal, so the lever arm is the horizo
 
 *The empty crane.* Without a load the total moment points towards the counterweight: now it is $412\,\text{kNm}$. An addition of two tonnes increases it by $$\begin{aligned} &2000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 10\,\text{m} \\ &= 196.2\,\text{kNm} \end{aligned}$$, so the total moment becomes $608\,\text{kNm}$. This exceeds the limit of $600\,\text{kNm}$, and the tower is overloaded on the side of the counterweight whenever there is no load on the hook.
 
-*How much could be added.* For the empty crane there is room of $$600\,\text{kNm} - 412\,\text{kNm} = 188\,\text{kNm}$$ below the limit, so the counterweight can be increased by at most $$\begin{aligned} &188\,000\,\text{Nm} : (9.81\,\text{m/s}^2 \cdot 10\,\text{m}) \\ &\approx 1.9\,\text{t} \end{aligned}$$. Then the greatest load at the tip would be $$1200\,\text{kNm} : 392.4\,\text{m}^2/\text{s}^2 \approx 3.1\,\text{t}$$.
+*How much could be added.* For the empty crane there is room of $$600\,\text{kNm} - 412\,\text{kNm} = 188\,\text{kNm}$$ below the limit, so the counterweight can be increased by at most $$\begin{aligned} &188\,000\,\text{Nm} : (9.81\,\text{m/s}^2 \cdot 10\,\text{m}) \\ &\approx 1.9\,\text{t} \end{aligned}$$. Then the greatest load at the tip would be $$1200\,\text{kNm} : 392.4\,\text{m}^2/\text{s}^2 \approx 3.0\,\text{t}$$.
 
 *Conclusion.* The suggestion does not work as it stands. In the model of the problem the counterweight is dimensioned so that the limit is not exceeded with the empty or the fully loaded crane. Instead of two tonnes, the counterweight could be increased by at most about $1.9\,\text{t}$, and the lifting capacity cannot be increased further without a sturdier tower.
 
@@ -105,7 +105,7 @@ Steady turning therefore hardly matters in lifting work. A sudden start or stop,
 
 ### Hyväksytään myös
 - The moments of parts a and b can be calculated as products of mass and distance without the acceleration of free fall, when $g$ cancels, as long as in part b the limit is changed to the same form: $$\begin{aligned} &600\,000\,\text{Nm} : 9.81\,\text{m/s}^2 \\ &\approx 61\,160\,\text{kg}\cdot\text{m} \end{aligned}$$.
-- In part b the answers $2.6\,\text{t}$ and $2580\,\text{kg}$ are accepted.
+- In part b the answers $2.5\,\text{t}$, $2500\,\text{kg}$ and $2579\,\text{kg}$ are accepted.
 - In part e the angle may also be obtained by drawing the forces to scale when the centripetal acceleration has been calculated correctly, and $0.6^\circ$ is accepted as the answer.
 
 ### Yleisiä virheitä
