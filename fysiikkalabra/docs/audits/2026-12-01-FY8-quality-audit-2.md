@@ -32,7 +32,7 @@ Not sampled by either audit: fy8-1, 2, 4, 5, 7, 8, 10, 11, 13, 15; also en and f
 
 An audit FAIL does not unpublish content and is not a gate report. The en science FAIL rests on one missing condition (`B`, Minor severity) that the Finnish text shares.
 
-Findings: **Critical 0 · Major 17 as listed below (counted per reviewer; several are the same finding in two reviewers or two languages) · Minor about 85**. Every numeric answer of every exercise set, the worked examples, the transfer tasks and the simulations' model values were recomputed by the science reviewers (and the pedagogy reviewers where they say so) and agree with the keys, except the items below. The raw reports hold the quotes and recomputations.
+Findings: **Critical 0 · Major 14 as listed below (counted per reviewer; several are the same finding in two reviewers or two languages) · Minor about 85**. Every numeric answer of every exercise set, the worked examples, the transfer tasks and the simulations' model values were recomputed by the science reviewers (and the pedagogy reviewers where they say so) and agree with the keys, except the items below. The raw reports hold the quotes and recomputations.
 
 ### Scores (1–5; blank where a reviewer gave none)
 | item | pedagogy 2 / 3 / 4 / 5 / 6 | science 1 / 6 | visual 7 / 8 / 9 / 10 (lesson; exercises) |
