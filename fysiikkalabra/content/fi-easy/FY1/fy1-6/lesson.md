@@ -52,12 +52,12 @@ Kun ilmanvastusta ei ole, kaikki kappaleet putoavat samalla kiihtyvyydellä. Kap
   <foreignObject x="248.5" y="391.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{sama nopeus}$</div></foreignObject>
 </svg>
 
-Ilmassa tilanne on toinen. Ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi kappaleen massa on, kun koko ja nopeus ovat samat. Samankokoisista palloista kevyempi jää siis ilmassa jälkeen. Höyhenen massa on pieni, joten ilmanvastus hidastaa sitä selvästi enemmän kuin vasaraa. Siksi kotona höyhen putoaa hitaammin. Massa vaikuttaa ilmassa vain siksi, että ilmanvastus on mukana. Tyhjiössä kaikki kappaleet putoavat samoin.
+Ilmassa tilanne on toinen. Ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi kappaleen massa on, kun koko ja nopeus ovat samat. Samankokoisista palloista kevyempi jää siis ilmassa jälkeen. Höyhenellä on suuri pinta ja pieni massa, joten ilmanvastus hidastaa sitä paljon enemmän kuin vasaraa. Siksi kotona höyhen putoaa hitaammin. Massa vaikuttaa ilmassa vain siksi, että ilmanvastus on mukana. Tyhjiössä kaikki kappaleet putoavat samoin.
 
 ```pysahdy
 Vapaassa pudotuksessa kaikilla kappaleilla on sama $g$. Miksi höyhen silti putoaa kotona hitaammin kuin vasara?
 ---
-Ilmanvastus hidastaa kevyttä kappaletta enemmän kuin raskasta, kun koko ja nopeus ovat samat. Massa vaikuttaa vain siksi, että ilmanvastus on mukana.
+Ilmanvastus hidastaa samankokoisista kappaleista kevyttä enemmän kuin raskasta, kun nopeus on sama. Höyhenellä on suuri pinta ja pieni massa, joten ilma hidastaa sitä paljon enemmän kuin vasaraa. Massa vaikuttaa vain siksi, että ilmanvastus on mukana.
 ```
 
 ## Kaava: Vapaan pudotuksen nopeus
@@ -185,11 +185,11 @@ v &= 14{,}715 \cdot 1\,\text{m/s} \\
 **Järkevyys.** Kuvaaja näyttää saman. Hetkellä $1\,\text{s}$ nopeus on $9{,}81\,\text{m/s}$. Hetkellä $2\,\text{s}$ se on $19{,}6\,\text{m/s}$. Hetki $1{,}5\,\text{s}$ on näiden välissä, joten nopeus on noin $15\,\text{m/s}$. Nopeus $53\,\text{km/h}$ on tavallinen vauhti autolle kaupungissa. Se on järkevä tulos pudotukselle, joka kestää vain puolitoista sekuntia.
 
 ## Yleinen virhekäsitys
-Raskas kappale ei putoa nopeammin kuin kevyt. Kun ilmanvastusta ei ole, kaikilla kappaleilla on sama $g$. Arkikokemus näyttää toista, koska ilmanvastus hidastaa kevyttä kappaletta enemmän kuin raskasta. Toinen virhe on pitää lukua $g = 9{,}81\,\text{m/s}^2$ nopeutena. Se kertoo, kuinka paljon nopeus kasvaa joka sekunti. Nopeus itse on $g\,t$.
+Raskas kappale ei putoa nopeammin kuin kevyt. Kun ilmanvastusta ei ole, kaikilla kappaleilla on sama $g$. Arkikokemus näyttää toista, koska ilmanvastus hidastaa samankokoisista kappaleista kevyttä enemmän kuin raskasta, ja höyhenellä on suuri pinta ja pieni massa. Toinen virhe on pitää lukua $g = 9{,}81\,\text{m/s}^2$ nopeutena. Se kertoo, kuinka paljon nopeus kasvaa joka sekunti. Nopeus itse on $g\,t$.
 
 ## Tiivistelmä
 - Vapaassa pudotuksessa ei ole ilmanvastusta. Kappaleen nopeus kasvaa joka sekunti yhtä paljon.
 - Putoamiskiihtyvyys on Maan pinnalla $g = 9{,}81\,\text{m/s}^2$, ja se on sama kaikille kappaleille massasta riippumatta.
 - Levosta lähteneen kappaleen nopeus on $v = g\,t$, ja $(t, v)$-kuvaaja on origon kautta kulkeva suora, jonka kulmakerroin on $g$.
-- Ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on. Siksi kaava $v = g\,t$ pätee vain, kun ilmanvastus jätetään huomiotta.
+- Ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on samankokoisilla kappaleilla ja samalla nopeudella. Siksi kaava $v = g\,t$ pätee vain, kun ilmanvastus jätetään huomiotta.
 - Muunnos: nopeudella $1\,\text{m/s}$ kuljetaan tunnissa $3600\,\text{m} = 3{,}6\,\text{km}$, joten $1\,\text{m/s} = 3{,}6\,\text{km/h}$.

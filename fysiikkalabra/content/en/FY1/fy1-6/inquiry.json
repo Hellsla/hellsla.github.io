@@ -113,7 +113,7 @@
       "type": "sim",
       "text": "In the simulation two balls of the same size fall from rest, and their speeds are plotted on the $(t, v)$ graph.",
       "howto": "Press *Drop* or drag the *Moment $t$* slider and watch how the balls fall and how the graph is drawn. Choose the *Environment* (vacuum or air) and adjust the masses of the balls. The length of the arrow is the speed, and the points mark whole seconds. The dashed line is the formula $v = g\\,t$.",
-      "model": "The values are model values calculated by the simulation, not measurements. The balls are the same size, and they start from rest. In a vacuum the acceleration of the balls is always the acceleration of free fall $g = 9.81\\,\\text{m/s}^2$. In air the diameter of the ball is $0.20\\,\\text{m}$, and the air slows the ball more the faster it moves. Wind and the rotation of the ball are ignored.",
+      "model": "The values are model values calculated by the simulation, not measurements. The balls are the same size, and they start from rest. In a vacuum the acceleration of the balls is always the acceleration of free fall $g = 9.81\\,\\text{m/s}^2$. In air the diameter of the ball is $0.20\\,\\text{m}$, and the air slows the ball more the faster it moves. Wind, the rotation of the ball and buoyancy are ignored.",
       "calc": "In a vacuum the speed is calculated with the formula $v = g\\,t$. The quotient $v : t$ tells how much the speed has increased per second on average since the ball started from rest. In air the increase in speed slows down as the speed grows, and the speed approaches a terminal speed. For a light ball the terminal speed is smaller than for a heavy one, so $v : t$ stays smaller for the light ball."
     },
     {
@@ -540,11 +540,11 @@
       "prompt": "Explain in your own words why a feather falls more slowly than a hammer in air but equally fast in a vacuum, and how the acceleration of free fall can be read from a $(t, v)$ graph.",
       "criteria": [
         "I say that in a vacuum all objects have the same acceleration of free fall $g$ regardless of mass.",
-        "I say that air resistance slows the fall more the smaller the mass is when the size and speed are the same, so the feather falls more slowly in air.",
+        "I say that air resistance slows the fall more the smaller the mass is for objects of the same size at the same speed, and that a feather has a large surface and a small mass, so it falls more slowly in air.",
         "I say that the acceleration of free fall is the slope $\\dfrac{\\Delta v}{\\Delta t}$ of the line on the $(t, v)$ graph.",
         "I use the units correctly: speed in $\\text{m/s}$ and acceleration in $\\text{m/s}^2$."
       ],
-      "model": "The acceleration of free fall $g = 9.81\\,\\text{m/s}^2$ is the same for all objects when there is no air resistance, so in a vacuum a feather and a hammer fall equally fast, as was seen on the Moon. In air air resistance slows a feather much more than a hammer, because the mass of the feather is small, so the feather falls more slowly. Mass matters in air only because air resistance is also acting. The acceleration of free fall is read from the $(t, v)$ graph as the slope of the line: choose two points on the line far apart from each other and calculate $g = \\dfrac{\\Delta v}{\\Delta t}$. When the object starts from rest, the line starts from the origin."
+      "model": "The acceleration of free fall $g = 9.81\\,\\text{m/s}^2$ is the same for all objects when there is no air resistance, so in a vacuum a feather and a hammer fall equally fast, as was seen on the Moon. In air air resistance slows a feather much more than a hammer, because a feather has a large surface and a small mass, so the feather falls more slowly. Mass matters in air only because air resistance is also acting. The acceleration of free fall is read from the $(t, v)$ graph as the slope of the line: choose two points on the line far apart from each other and calculate $g = \\dfrac{\\Delta v}{\\Delta t}$. When the object starts from rest, the line starts from the origin."
     },
     {
       "id": "lahtolippu",

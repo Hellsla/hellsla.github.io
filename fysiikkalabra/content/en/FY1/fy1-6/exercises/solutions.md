@@ -228,7 +228,7 @@ The slope works, because the change in speed and the time difference do not depe
 **Principle:** There is no air resistance in a vacuum, so both balls are in free fall and start from rest. Then the speed is $v = g\,t$, and the acceleration of free fall $g = 9.81\,\text{m/s}^2$ is the same for all objects regardless of mass.
 **Model answer:** The speed of the lighter ball is the same as that of the heavier one, $19.6\,\text{m/s}$, because $$\begin{aligned} v &= g\,t \\ &= 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s} \\ &= 19.62\,\text{m/s} \end{aligned}$$ does not contain the mass. The reason is that $g$ is the same for all objects without air resistance. The acceleration of free fall $g$ is an experimental result: in experiments it is the same for all objects when there is no air resistance, and mass is not needed in the calculation.
 
-Increasing the mass increases both the pull towards the Earth and the difficulty of setting the object in motion, and these cancel each other. The result is the same as the speed of the heavier ball given in the task, $19.6\,\text{m/s}$.
+The result is the same as the speed of the heavier ball given in the task, $19.6\,\text{m/s}$.
 
 ## fy1-6-L1-09
 **Given:** time $t = 3.0\,\text{s}$, initial speed $0$; from the table (MAFY table, Aurinkokunta, Moon) free-fall acceleration $g = 1.622\,\text{m/s}^2$

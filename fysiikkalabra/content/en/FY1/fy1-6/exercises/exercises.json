@@ -60,7 +60,7 @@
         },
         {
           "text": "The hammer hits the ground first, because it is heavier.",
-          "feedback": "A heavier object does not fall faster. Everyday experience seems to show otherwise only because air slows a light, wide object the most, and the Moon has no air."
+          "feedback": "A heavier object does not fall faster. Everyday experience seems to show otherwise only because air slows an object with a large surface and a small mass the most, and the Moon has no air."
         },
         {
           "text": "The hammer and the feather hit the ground at the same time.",

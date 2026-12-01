@@ -113,7 +113,7 @@
       "type": "sim",
       "text": "Simulaatiossa kaksi samankokoista palloa putoaa levosta, ja niiden nopeudet piirtyvät $(t, v)$-kuvaajaan.",
       "howto": "Paina *Pudota* tai vedä *Hetki $t$* -liukusäädintä. Katso, miten pallot putoavat ja miten kuvaaja piirtyy. Valitse *Ympäristö* (tyhjiö tai ilma) ja säädä pallojen massat. Nuolen pituus on nopeus. Pisteet merkitsevät kokonaisia sekunteja. Katkoviiva on kaava $v = g\\,t$.",
-      "model": "Arvot ovat simulaation laskemia mallin arvoja. Ne eivät ole mittauksia. Pallot ovat samankokoiset, ja ne lähtevät levosta. Tyhjiössä pallojen kiihtyvyys on koko ajan putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$. Ilmassa pallon halkaisija on $0{,}20\\,\\text{m}$. Ilma hidastaa palloa sitä enemmän, mitä nopeammin se liikkuu. Tuuli ja pallon pyöriminen jätetään huomiotta.",
+      "model": "Arvot ovat simulaation laskemia mallin arvoja. Ne eivät ole mittauksia. Pallot ovat samankokoiset, ja ne lähtevät levosta. Tyhjiössä pallojen kiihtyvyys on koko ajan putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$. Ilmassa pallon halkaisija on $0{,}20\\,\\text{m}$. Ilma hidastaa palloa sitä enemmän, mitä nopeammin se liikkuu. Tuuli, pallon pyöriminen ja nostevoima jätetään huomiotta.",
       "calc": "Tyhjiössä nopeus lasketaan kaavalla $v = g\\,t$. Luku $v : t$ kertoo, kuinka paljon nopeus on kasvanut keskimäärin sekunnissa, kun pallo lähti levosta. Ilmassa nopeuden kasvu hidastuu, kun nopeus kasvaa. Nopeus lähestyy rajanopeutta eli suurinta nopeutta, jota ilmanvastus ei enää salli kasvaa. Kevyellä pallolla rajanopeus on pienempi kuin raskaalla. Siksi $v : t$ jää kevyellä pallolla pienemmäksi."
     },
     {
@@ -540,11 +540,11 @@
       "prompt": "Selitä omin sanoin, miksi höyhen putoaa ilmassa hitaammin kuin vasara mutta tyhjiössä yhtä nopeasti. Selitä myös, miten putoamiskiihtyvyyden voi lukea $(t, v)$-kuvaajasta.",
       "criteria": [
         "Sanon, että tyhjiössä kaikilla kappaleilla on sama putoamiskiihtyvyys $g$ massasta riippumatta.",
-        "Sanon, että ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on, kun koko ja nopeus ovat samat. Siksi höyhen putoaa ilmassa hitaammin.",
+        "Sanon, että ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on samankokoisista kappaleista, kun nopeus on sama. Höyhenellä on suuri pinta ja pieni massa, joten se putoaa ilmassa hitaammin.",
         "Sanon, että putoamiskiihtyvyys on $(t, v)$-kuvaajan suoran kulmakerroin $\\dfrac{\\Delta v}{\\Delta t}$.",
         "Käytän yksiköitä oikein: nopeus yksikössä $\\text{m/s}$ ja kiihtyvyys yksikössä $\\text{m/s}^2$."
       ],
-      "model": "Putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$ on sama kaikille kappaleille, kun ilmanvastusta ei ole. Siksi höyhen ja vasara putoavat tyhjiössä yhtä nopeasti, kuten Kuussa nähtiin. Ilmassa ilmanvastus hidastaa höyhentä paljon enemmän kuin vasaraa, koska höyhenen massa on pieni. Siksi höyhen putoaa hitaammin. Massa vaikuttaa ilmassa vain siksi, että ilmanvastus on mukana. Putoamiskiihtyvyyden voi lukea $(t, v)$-kuvaajasta suoran kulmakertoimena. Valitse suoralta kaksi pistettä kaukana toisistaan ja laske $g = \\dfrac{\\Delta v}{\\Delta t}$. Kun kappale lähtee levosta, suora alkaa origosta."
+      "model": "Putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$ on sama kaikille kappaleille, kun ilmanvastusta ei ole. Siksi höyhen ja vasara putoavat tyhjiössä yhtä nopeasti, kuten Kuussa nähtiin. Ilmassa ilmanvastus hidastaa höyhentä paljon enemmän kuin vasaraa, koska höyhenellä on suuri pinta ja pieni massa. Siksi höyhen putoaa hitaammin. Massa vaikuttaa ilmassa vain siksi, että ilmanvastus on mukana. Putoamiskiihtyvyyden voi lukea $(t, v)$-kuvaajasta suoran kulmakertoimena. Valitse suoralta kaksi pistettä kaukana toisistaan ja laske $g = \\dfrac{\\Delta v}{\\Delta t}$. Kun kappale lähtee levosta, suora alkaa origosta."
     },
     {
       "id": "lahtolippu",

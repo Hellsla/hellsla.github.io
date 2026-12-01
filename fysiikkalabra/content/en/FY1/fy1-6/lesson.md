@@ -52,12 +52,12 @@ When there is no air resistance, all objects fall with the same acceleration reg
   <foreignObject x="255" y="391.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{same speed}$</div></foreignObject>
 </svg>
 
-In air the situation is different. Air resistance slows the fall more the smaller the mass of the object is when the size and speed are the same: of two balls of the same size, the lighter one lags behind in air. The mass of a feather is small, so air resistance slows it clearly more than a hammer, and this is why at home a feather falls more slowly. Mass matters in air only because air resistance is also acting; in a vacuum all objects fall alike.
+In air the situation is different. Air resistance slows the fall more the smaller the mass of the object is when the size and speed are the same: of two balls of the same size, the lighter one lags behind in air. A feather has a large surface and a small mass, so air resistance slows it much more than a hammer, and this is why at home a feather falls more slowly. Mass matters in air only because air resistance is also acting; in a vacuum all objects fall alike.
 
 ```pysahdy
 In free fall all objects have the same $g$. Why does a feather still fall more slowly than a hammer at home?
 ---
-Air resistance slows a light object more than a heavy one when the size and speed are the same. Mass matters only because air resistance is also acting.
+Air resistance slows the lighter of two objects of the same size more when the speed is the same. A feather has a large surface and a small mass, so air slows it much more than a hammer. Mass matters only because air resistance is also acting.
 ```
 
 ## Formula: Speed in free fall
@@ -185,11 +185,11 @@ v &= 14.715 \cdot 1\,\text{m/s} \\
 **Reasonableness.** The graph shows the same: at the moment $1\,\text{s}$ the speed is $9.81\,\text{m/s}$ and at the moment $2\,\text{s}$ it is $19.6\,\text{m/s}$, so at the moment $1.5\,\text{s}$ it is about $15\,\text{m/s}$. A speed of $53\,\text{km/h}$ is a normal speed for a car in city traffic, and it is a reasonable result for a fall that lasts only one and a half seconds.
 
 ## Common misconception
-A heavy object does not fall faster than a light one: when there is no air resistance, all objects have the same $g$. Everyday experience seems to show otherwise, because air resistance slows a light object more than a heavy one. Another mistake is to treat the number $g = 9.81\,\text{m/s}^2$ as a speed: it tells how much the speed increases every second, and the speed itself is $g\,t$.
+A heavy object does not fall faster than a light one: when there is no air resistance, all objects have the same $g$. Everyday experience seems to show otherwise, because air resistance slows the lighter of two objects of the same size more than the heavier one, and a feather has a large surface and a small mass. Another mistake is to treat the number $g = 9.81\,\text{m/s}^2$ as a speed: it tells how much the speed increases every second, and the speed itself is $g\,t$.
 
 ## Summary
 - In free fall there is no air resistance. The speed of the object increases by the same amount every second.
 - The acceleration of free fall on the surface of the Earth is $g = 9.81\,\text{m/s}^2$, and it is the same for all objects regardless of mass.
 - The speed of an object that starts from rest is $v = g\,t$, and the $(t, v)$ graph is a straight line through the origin with slope $g$.
-- In air, air resistance slows the fall more the smaller the mass is, so the formula $v = g\,t$ holds only when air resistance can be ignored.
+- In air, air resistance slows the fall more the smaller the mass is for objects of the same size and speed, so the formula $v = g\,t$ holds only when air resistance can be ignored.
 - Conversion: at a speed of $1\,\text{m/s}$ an object travels $3600\,\text{m} = 3.6\,\text{km}$ in an hour, so $1\,\text{m/s} = 3.6\,\text{km/h}$.
