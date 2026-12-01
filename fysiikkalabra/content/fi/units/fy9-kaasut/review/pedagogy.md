@@ -1,22 +1,23 @@
-VERDICT: FAIL
-CONTENT-HASH: f61a9711aa23165b
+VERDICT: PASS
+CONTENT-HASH: 5b29f09c540b9f5b
 
 ## Blocking
-1. `sovella/tasks.json`, task `fy9-kaasut-s7`, part d, first criterion (`parts/3/criteria/0/text`): the source has `$W_\text{k}$` with a single backslash. JSON reads `\t` as a TAB, so the rubric text reaches the student as `W<tab>ext{k}` and the formula breaks. `practice.py check` does not catch it. Write `\\text{k}` as in every other criterion, and have the check look for control characters in the texts. The criterion also says `W = Q_1 - Q_2`, but the task and the unit use $W_\text{k}$. Use one symbol.
 
 ## Polish
-1. s3 part d asks "kuinka monta kelvinastetta": the unit is kelvin, so write "kuinka monta kelviniä" or "kuinka monta kelvinin yksikköä".
-2. Prediction `ennuste-mittari`: the correct option gives its own reason ("ilmanpaine pysyy samana"), and the wrong ones state a reason that is plainly incomplete. A student can pick by the wording. Give the three options a parallel form, for example a value with an equally plausible reason each.
-3. s1 part c has three tasks in one question (the reading, "riittääkö toiseen nostoon", the temperature assumption). Mark the three asks as separate sentences so the points are visible.
-4. s7 depends on the live TVO page, with a dated source note and a model answer fixed to 16.11.2026. Add a line telling the student what to do if the table has changed, such as "käytä sivun nykyisiä arvoja".
+1. s8 (`Kaksi suljettua astiaa`) reuses the graph `fy3-10/pt-suorat` of the Tutki task `aineisto`, and its parts a and b ask for what that task's solution already shows (the ratio of the amounts, lines that meet at 0 K). Independent application is weaker for a student who has opened that solution. Draw a variant (other temperatures or a third gas) from the same figures.py.
+2. s4 b, in the "Järkevyys" step of the model solution, uses $23\,\text{K} : 276\,\text{K} \approx 8\,\%$ as "the limit the temperature difference allows". The unit text only says qualitatively that a small difference means a small share, so this limit is a new formula. Say it as a rough estimate or leave it out.
+3. s7 depends on the live TVO page. The values appear only in the solution, so a student whose page has changed has no data. Add a short line: "jos taulukon arvot ovat muuttuneet, käytä sivun nykyisiä arvoja" (the model answer keeps its dated values).
+4. Prediction `ennuste-mittari`: the correct option states its own reason ("ilmanpaine pysyy samana") and the wrong ones state weaker reasons, so wording can lead the choice. Give the three options a parallel form.
+5. s1 part c asks three things in one question; put them in three sentences so that the points show.
 
 ## Checked
-- Inquiry: Pohdinta, the committed prediction with feedback revealed after Teoria, six diagnostic predictions each tied to one FY3 chapter with misconception-based distractors, and the data task with the figure `fy3-10/pt-suorat` (needed to read the values). The route is coherent and fits 75 min (teacher.md has a schedule that adds up).
-- The new W_k / W notation is consistent across the unit text, the derivation (`johda`), the figure label, the checks and the solutions, and the MAFY mapping is stated once.
-- Sovella: 9 tasks with unfamiliar, authentic situations, source material (a table, a graph, a report, a brochure, a TVO table) and parts that rise in demand. No heading names the formula. The variety is good: a graph, an experiment critique, a claim critique, a force-diagram task, a source-data task. Rubrics use the shared keys, give points for observable content, and the totals are 11–20.
-- Solutions are complete in the 7 steps, symbolic first, and the common mistakes are real (kokonaispaine/ylipaine, celsius, units, wrong-way efficiency).
-- Distractors in the choices and the `mistakes` values map to named errors with repairing feedback.
-- Finnish checked; terms follow the house rules except polish item 1. Worked tasks with a drawing (s6) include the diagram step before the equation.
+- Read the packet in full: the unit text and inquiry, teacher.md, tasks.json, the solutions, answers.py and figures.py. No force-diagram or coverage file is in this packet, so I judged neither.
+- Round-1 blocker fixed: `s7` d now uses `$W_\text{k}$` with the escaped backslash, and no text in tasks.json or inquiry.json has a control character (checked by script).
+- Inquiry: Pohdinta, a committed prediction whose feedback opens only after Teoria, six one-chapter diagnostic predictions with misconception-based distractors (celsius ratio, ylipaine, inverted Boyle, "energy is lost"), a data task whose figure is needed. The 75 min plan in teacher.md matches the number of activities. For a review unit, a prediction settled by the calculation instead of an experiment is acceptable.
+- Tarkista: a concept check on extrapolation and uncertainty, a numeric check with the mistake values (the hint says what each means), and an explain task with four observable criteria.
+- Sovella: nine tasks (a lift, a biogas engine, syringe data, a brochure, a report, a pane lifter with force diagrams, real TVO data, a figure task, a cylinder). Situations are unfamiliar and no title names a formula. The parts rise in demand and the points add up (11 to 20). Several tasks combine units (FY1, FY3, FY4). s6 asks the student to draw, and its solution has the diagram before the equations.
+- Solutions: all seven steps, symbolic first, units converted, reasonableness checked. Common mistakes are real and specific. The numbers I recomputed (562 kPa, 21,2 kJ, 650 kPa, 832 kg, 11,2 and 18,7 kPa, 11,3 K) match.
+- Finnish: terms follow the house rules (kokonaispaine, ylipaine, lepokitka, lämpönä); the earlier "kelvinastetta" is gone.
 
 ## Scores
-Learning path 4/5 · Activities fit the topic 5/5 · Task demand (Sovella) 5/5 · Feedback quality 4/5 · Finnish and form 4/5
+Learning path 4/5 · Activities fit the topic 5/5 · Task demand (Sovella) 5/5 · Feedback quality 4/5 · Finnish and form 5/5
