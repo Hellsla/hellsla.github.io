@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e67d3a96cd21c869
+CONTENT-HASH: 8753593a9dc177e8
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: exercises.json, 2 task text(s): each changed line differs from the passed version only by the removed prefix "Esimerkkiaineisto: " (and the capital of the next letter), checked mechanically line by line.
-- No number, unit, symbol, table value, answer, tolerance or solution changed; the previous quantitative checks stand.
-- Data provenance: removing the badge follows the teacher's rule (no provenance badge on example or simulated data); no task now claims a real published source it lacks.
+- Delta: solutions.md fy8-16-L2-05, "Kuvaajan lukeminen": the eye-fit range changed from 65–72 to 65–71 km/s/Mpc; nothing else changed.
+- Recomputed from the task table: least-squares slope through the origin Σdv/Σd² = 11 439 330 / 167 127 = 68,45 (answers.py agrees); tolerance 5 % gives 65,0–71,9, so the new range 65–71 lies inside the accepted band (the old upper end 72 lay just outside it).
+- Ratios v/d of the nine points: 80,7 (28 Mpc), 66,4–69,8 for the other eight; a reasonable eye fit through the origin falls in 65–71; the example point (200 Mpc, 13 700 km/s) gives 68,5 as stated.
+- The rest of the solution (b-part 18 % deviation of the nearest galaxy, Järkevyys) is unchanged and still consistent with these numbers.
 - `reviews.py hash fy8-16 --exercises` the same at start and end.
