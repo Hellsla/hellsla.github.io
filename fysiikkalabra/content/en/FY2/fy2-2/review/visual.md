@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1bf0b1235b3c3d94
+CONTENT-HASH: 73f2450c89293d0b
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md Result step: "to the nearest ten kilojoules" appears twice in one sentence; could be tightened.
+- [Minor] inquiry.json Reasonableness: "fits a power-plant chain" is fine; the earlier tidy-up of repeated wording in the lesson Result step is still optional.
 
 ## Checked
-- batch delta review: opened example-390-2 (changed Result step, renders cleanly, units LaTeX) and intro-1280 (layout intact); other changes are caption wording and inquiry model/feedback text, no figure, formula or layout change.
+- Delta: opened intro-1280 (opening layout intact), theory-1280-1 (shortened Joule paragraph reads complete, "0.1 kg" in LaTeX, photo and figures unchanged), open-ennusta-1280 (cards and layout intact).
+- Other changes are wording only (solution Reasonableness sentence, feedback sentence); no figure, formula or layout change. Units remain LaTeX.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

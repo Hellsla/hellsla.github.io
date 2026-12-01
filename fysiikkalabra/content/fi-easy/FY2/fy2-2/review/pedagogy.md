@@ -1,8 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 09214a4f687ff460
+CONTENT-HASH: 03ad264fc835e129
 ## Blocking
 
 ## Polish
-- Tulos-vaiheessa "pyöristetään tulokseen $340\,\text{kJ}$" on hieman kömpelö; "pyöristetään arvoon" olisi selvempi.
+- inquiry.json (akun energia -vaihtoehdon palaute) — "yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa (lopulta kaikki lämpöenergiaa)" on raskas ja "lämpöenergian määrä" jää epäselväksi — esim. "Akun kemiallinen energia pienenee yhtä paljon kuin valon, äänen ja lämmön energia yhteensä kasvaa. Lopulta kaikki muuttuu lämpöenergiaksi."
+- Tulos-vaiheessa (aiemmasta raportista) "pyöristetään tulokseen" → "pyöristetään arvoon".
 ## Checked
-batch delta review: lämpöenergia-sanamuodot (malli, palaute, kuvateksti) ovat johdonmukaisia ja FY2:n MAOL-sanaston mukaisia; "lähes kaikki" sopii väärän vaihtoehdon palautteeseen ja oikeaan; vähennyslaskun tarkkuusperustelu (450 kJ − 110 kJ = 340 kJ) on selkeämpi ja oikein, yksi asia per kappale.
+- Esimerkin Järkevyys-lause "Se sopii voimalaitosketjuun." on selkeämpi kuin edellinen "Voimalaitoksissa niin on."; sisältö ja laskut ennallaan.
+- Joule-kappaleesta poistettu lupauslause ("Tässä luvussa opit...") ei jätä aukkoa; kappale toimii omenaesimerkkinä ja kuva seuraa heti.
+- Palauteteksti korjaa väärinkäsityksen (energia ei kasva uutena) ja nimeää energian muuntumisen; ei paljasta vastausta ennen sitoutumista.
+- Muutokset eivät kosketa ennusteita, koetta, tehtäviä tai tikettiä.

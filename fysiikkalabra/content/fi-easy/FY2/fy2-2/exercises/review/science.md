@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 94a61caa786b0a64
-SCOPE: delta figure-words-added,numbers,reflow,teacher-figure from 9a921f891663b4d8 base 64d4935
+CONTENT-HASH: 7d6056c4e601e793
 
 ## Blocking
 
 ## Polish
-- solutions.md:197 (body-fat task, 30 days): the Kaava now writes $30 \cdot \Delta E = m \cdot H$ with "$H = 37\,\text{MJ/kg}$". In FY2, $H$ is a fuel's heating value (lämpöarvo, $E = Hm$). The guardrails keep food energy and fuel heating value apart, and the task calls the 37 MJ "rasvakilon kemiallinen energia". The number is right and so is the result. Fix: use a symbol of its own, for example "$30 \cdot \Delta E = m \cdot E_\text{kg}$, missä $E_\text{kg} = 37\,\text{MJ/kg}$ on rasvakilon kemiallinen energia".
+- solutions.md (fy2-2-L3, tea-water reasonableness check) — "vaatii noin $90\,\text{kJ}$" does not say what temperature the water starts at. 0,25 kg heated from 15 °C gives 89 kJ, from 10 °C 94 kJ and from 20 °C 84 kJ, so the number is right for tap water. The calculation itself, $Q = cm\Delta T$, is FY3 and is correctly left out here. — Fix: write "hanaveden lämpötilasta kiehumispisteeseen".
+- solutions.md:235 (body-fat task) — this repeats my earlier polish point, which has not been fixed. $H$ is the symbol for a fuel's heating value (lämpöarvo, $E = Hm$). Here it stands for the chemical energy of 1 kg of fat, and the guardrails keep food energy and heating value apart. — Fix: use $E_\text{kg} = 37\,\text{MJ/kg}$ instead.
 
 ## Checked
-- solutions.md:176 (nut bag): writing direct proportionality as $E/m = E_{100}/m_{100}$, then solving for $E$, is the correct basic relation. $50/100 \cdot 2400\,\text{kJ} = 1200\,\text{kJ}$.
-- solutions.md:183 (breakfast and walking distance): the same proportionality for each food, then the sum, then $E = s \cdot E_\text{km}$ solved for $s$. I recomputed $750 + 480 + 380 = 1610\,\text{kJ}$ and $1610 : 220 = 7{,}32 \approx 7{,}3\,\text{km}$.
-- solutions.md:190 (graph task): $E = ks$ solved for $s$ is correct. The fitted line gives $k = (1260 - 8)/5{,}0 = 250{,}4 \approx 250\,\text{kJ/km}$ and $s = 1500 : 250 = 6{,}0\,\text{km}$.
-- solutions.md:197: $10{,}35$ and $11{,}45\,\text{MJ}$, so the deficit is $1{,}10\,\text{MJ}$ a day and $33\,\text{MJ}$ over 30 days. $33 : 37 = 0{,}892 \approx 0{,}89\,\text{kg}$, which matches the task data (10,2 MJ, 5,0 km, 250 kJ/km, 37 MJ/kg).
-- figures.json (the teacher-approved figure's words): the energies on the scale are consistent. An apple lifted 1 m is about 1 J. 50 L at 32 MJ/L is 1,6 GJ. OL3 at about 1,6 GW for one day is 138 TJ ≈ 140 TJ. "Pieni väli ×10, merkitty väli ×1000" matches the figure (one major tick every three decades).
-- answers.py matches every numeric answer in exercises.json within its tolerance. No answer, unit or tolerance changed.
-- Hash 94a61caa786b0a64 at the start and at the end.
+- exercises.json fy2-2-L3-05: the new wording "Yhdessä kilossa puhdasta rasvaa on kemiallista energiaa $37\,\text{MJ}$" is more accurate than before. Body fat tissue holds about 30 MJ/kg, because it is not pure fat. The data value and the answer are unchanged. I recomputed the food energy as 10,35 MJ and the use as $10{,}2 + 5{,}0 \cdot 0{,}250 = 11{,}45\,\text{MJ}$, so the deficit is $1{,}10\,\text{MJ}$ a day. Over 30 days that is $33\,\text{MJ}$, and $33 : 37 = 0{,}892 \approx 0{,}89\,\text{kg}$.
+- solutions.md:105 (Olkiluoto 3 units): the added sentence says that six units are enough only on average, and that peak demand and maintenance outages would need more. That is physically right. It is a stated condition (a B-type addition), not a new claim that needs data. The numbers are unchanged: $790 : 140 = 5{,}64$, so 6 units.
+- solutions.md:266 (tea water): the new check, 0,25 kg of water needing about 90 kJ to reach boiling, is correct and supports the answer of about 100 kJ as an order of magnitude. The old kettle argument used $P = E : t$, which comes in the next chapter. Removing it also removes that forward reference.
+- The diff changes no answer, unit or tolerance in exercises.json, and no line of answers.py.
+- The hash was 7d6056c4e601e793 at the start and at the end (`--exercises --lang fi-easy`).

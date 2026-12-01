@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 92395fcf3d320d88
-SCOPE: delta figure-words-added,md-paragraphs,numbers,reflow,teacher-figure,typography from 095d05500287de55 base 5b3ca4f
+CONTENT-HASH: b542695c96818401
 
 ## Blocking
 
 ## Polish
-- solutions.md (fy2-2-L3-05), Formula: the fat's energy content per kilogram is written $H$, which is the course's symbol for a fuel's heating value, and the line speaks of "burnt fat". By the guardrail, food energy is the energy the body can use, and a heating value is the energy released in combustion. Consider "$E = m \cdot 37\,\text{MJ/kg}$ (energy content of fat)", or name the symbol as the energy content. The number is right. This is level C.
-- solutions.md (fy2-2-L2-07), Formula: $E = k \cdot s$ drops the fitted intercept $8\,\text{kJ}$. The Principle and the Reasonableness lines say the line passes almost through the origin, so this is a fair simplification (C).
+- solutions.md:272 (tea water, Reasonableness): $0.25\,\text{kg}$ of water heated from room temperature ($20\,^\circ\text{C}$) to boiling takes $4190 \cdot 0.25 \cdot 80\,\text{J} \approx 84\,\text{kJ}$. "About $90\,\text{kJ}$" holds only from about $15\,^\circ\text{C}$. Consider "about $80$–$90\,\text{kJ}$". The order-of-magnitude conclusion is right either way (C). The number is given without $Q = cm\Delta T$, so FY3's formula is not brought in.
+- solutions.md:241 (fy2-2-L3-05): the symbol $H$ and "burnt fat" remain (my earlier polish, level C). The task's new "pure fat" is right, and it makes the $37\,\text{MJ/kg}$ value fit better.
 
 ## Checked
-- I ran the hash `--exercises --lang en` at the start and at the end, and both times it was 92395fcf3d320d88.
-- I recomputed all 21 numeric answers: answers.py against exercises.json, all within tolerance. My own values: L3-02 $230\,000 : 72 = 3194$, so about 3200 houses. L2-07 least-squares slope 250.5 kJ/km with intercept 7.7 kJ, so $s = 1500 : 250.5 = 5.99\,\text{km}$. L3-05 $(11.45 - 10.35) \cdot 30 : 37 = 0.892\,\text{kg}$.
-- L1-07 (nuts): the new start, $E/m = E_{100}/m_{100}$, is the right proportionality, and solving it gives the same formula, 1200 kJ.
-- L2-05 (breakfast): the proportionality start and $E = s \cdot E_\text{km} \Rightarrow s = E : E_\text{km}$ are right. The answer of 7.3 km is unchanged.
-- L3-05: the chain $30\,\Delta E = mH \Rightarrow m = 30\,\Delta E / H$ is solved symbolically before substitution.
-- L3-02 and L3-04: only paragraph splits. The numbers and the CHP remark are unchanged and right.
-- figures.json (teacher-approved): the English caption numbers check out. A 0.1 kg apple lifted 1 m takes about 1 J. A day's food is about 10 MJ. 50 L of petrol at 0.75 kg/L and 43 MJ/kg is 1.6 GJ. OL3 at 1.6 GW for 86 400 s is 138 TJ, about 140 TJ.
-- No guardrail break (A or B) is introduced by the diff.
+- I ran the hash `--exercises --lang en` at the start and at the end, and both times it was b542695c96818401.
+- exercises.json fy2-2-L3-05: the only change is "pure fat". $37\,\text{MJ/kg}$ is the energy content of pure fat, so it is correct. My recomputation gives $(11.45 - 10.35) \cdot 30 : 37 = 0.892\,\text{kg}$. That agrees with answers.py and the solution (0.89 kg).
+- solutions.md, Olkiluoto 3 units: the added sentence is true. Six units cover the consumption only on average, because of peak demand and maintenance outages. $790 : 140 = 5.64$, so 6 units, unchanged.
+- solutions.md, tea water: the new reasonableness check is a real physical check, unlike the old kettle-time check. The $100\,\text{kJ}$ answer is unchanged, and it is the right order of magnitude (see Polish).
+- No guardrail break (A or B) is introduced by the diff, and nothing in it goes beyond FY2's scope.
