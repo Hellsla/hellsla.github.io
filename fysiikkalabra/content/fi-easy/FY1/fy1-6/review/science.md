@@ -1,21 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: c5b08c7a2d0cc066
+VERDICT: PASS
+CONTENT-HASH: 37a137e663d9fe57
 
 ## Blocking
-- lesson.md:194 (Tiivistelmä) and lesson.md:188 (Yleinen virhekäsitys): B. "Ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on" and "ilmanvastus hidastaa kevyttä kappaletta enemmän kuin raskasta" have no condition. Without one they say that mass alone decides the fall in air: a light pebble falls faster than a large heavy balloon. The theory (line 55), the pysähdy at line 60 and the check-3 criterion state the condition "kun koko ja nopeus ovat samat". Fix: add the same words ("kun koko ja nopeus ovat samat", or "samankokoisista kappaleista") to both lines, so every place makes the claim the same way.
 
 ## Polish
-- lesson.md:55 and inquiry.json check-3 `model` ("koska höyhenen massa on pieni"): the hammer and the feather are not the same size or shape. Word it as "höyhenen massa on pieni verrattuna sen kokoon", so the mechanism (drag compared with weight) stays right.
-- inquiry.json `simulaatio.model`: the air model leaves out buoyancy. For the 0,1 kg ball (diameter 0,20 m) buoyancy is about 5 % of the weight. Add "nostevoima jätetään huomiotta" next to "Tuuli ja pallon pyöriminen".
-- inquiry.json `data` text: the drawn line has slope 9,81 m/s² (end point 480; 66,5), but the least-squares slope through the origin is 9,78. Both round to 9,8, so this is fine; mention it only if "sovitettu" must mean least squares.
+- inquiry.json exp-1 solution, Vastaus — "kaksi merkitsevää numeroa, koska aikaväli 2,0 s on annettu kahdella numerolla": the slider times are set exactly; what limits the result is the readout's one decimal (9,8 / 29,4 m/s) — name the readout as the reason.
+- inquiry.json data solution, Periaate — "Kuula on vapaassa pudotuksessa" for a steel ball filmed in air: add "ilmanvastus on näillä nopeuksilla (alle 5 m/s) merkityksettömän pieni" (C at most; the condition is otherwise implied only by "teräs").
+- lesson.md:213 — "nopeus kasvaa sekunnissa 9,81 m/s myös silloin, kun kappale ei lähtenyt levosta": the pysähdy below states "kun ilmanvastusta ei ole"; the sentence itself could carry it too.
 
 ## Checked
-- Recomputed every number in one script with my own formulas: exp-1 9,81; data slope 9,8 (LSQ 9,78; residuals ≤ 0,043 m/s, so "≈ 0,04" and "≈ 0,1 m/s²" hold); siirto 11,1 with mistakes 29,4 / 22,2 / 3,7; check-2 3,058 s with mistakes 11,0 / 30 / 0,327; example 14,715 m/s and 52,97 km/h; exit ticket 4,86 and 29,43 m/s, ratio 6,06; retrieval 1,08 with mistakes 1,82 / 0,93 / 2,7. All agree with lesson-answers.py.
-- Hammer on the Moon: ½·1,62·1,3² = 1,37 m, consistent with 1,4 m.
-- exp-3 model answer: v(4 s) = 10,51 m/s for 0,1 kg and 37,52 m/s for 10 kg, from sim.js's v_T·tanh(gt/v_T) with K = 8,86·10⁻³ kg/m. Exact solution of dv/dt = g − (K/m)v².
-- sim.js: in vacuum v = gt for every mass. The fall at 4 s (78,5 m) fits the 80 m scale. The slider steps (t 0,5 s, m 0,1 kg) reach every initial value and suggested value. simState gives vA, vB, ilma, t, mA and mB.
-- Experiments isolate the variable: exp-1 varies t (vacuum and masses locked); exp-2 and exp-3 vary mB (t and mA locked).
-- Every choice item has exactly one correct option, and each distractor's feedback is right (pr-matka, pred-1, pred-2, exp-2, exp-3, virhe, check-1, check-c2).
-- Figures: free-fall is to scale (4,9 / 19,6 / 44,1 m, arrows proportional); in vt-graph the points and the line end lie on 9,81 t; same-fall is consistent.
-- Worked example: symbolic first, km/h converted from the unrounded value, 2 s.f. justified by 1,5 s.
-- Scope: v = gt as a linear model only, with forces deferred, inside FY1. The formula section is named after its law.
+- One script recomputed every number: kertaus 1,077→1,1 (distractors 1,82 / 0,93 / 2,7), exp-1 9,81, data slope 9,8 (origin fit 9,78; residuals ≤ 0,043 m/s as the solution says), siirto 11,1 (mistakes 29,4 / 22,2 / 3,7), check-2 3,058 s (11,0 / 0,327), example 14,7 m/s = 52,97 km/h, exit 4,86 m/s, 29,4 m/s, ratio 6,06; all match lesson-answers.py. Kertaus data agrees with the Moon: ½·1,62·t² = 1,4 m gives t = 1,31 s.
+- sim.js: vacuum v = gt; air v = v_T tanh(gt/v_T), v_T = √(mg/K), K = ½ρC_dA with d = 0,20 m — exact solution of dv/dt = g − (K/m)v²; distance (v_T²/g) ln cosh. Limits (no wind, spin, buoyancy) stated in the model box.
+- exp-3 model answer: 0,1 kg → 10,5 m/s, 10 kg → 37,5 m/s at 4,0 s (recomputed), both < 39,2 m/s; correct option and every distractor's feedback right.
+- Experiments: each locks ilma and the other parameters and varies t or m_B; slider steps (0,5 s, 0,1 kg) reach all initial and suggested values; simState gives vA, vB.
+- Predictions: exactly one correct option each; wrong options' feedback repairs the misconception; johtopäätös calls the numbers model values and says exp-1/2 do not prove v = gt.
+- Figures: free-fall to scale (0; 4,9; 19,6; 44,1 m; intervals 4,9/14,7/24,5 m; ½gt² checked); vt-graph points 9,8/19,7/29,5/39,3 m/s from pixels, line slope 9,81; data plot points and fitted line reproduce the table.
+- Air resistance mechanism: same size and speed → lighter body slowed more; feather's large area and small mass; mass matters only through air drag (lesson, misconception, check-3, exp-3 consistent).
+- Scope: v = gt as a linear model, slope reading, mass experiment — FY1 central contents; no forces used (reason deferred to later course).
+- Worked example: symbolic first, conversion 1 m/s = 3,6 km/h from unrounded value, two figures from 1,5 s, real reasonableness check from the graph.

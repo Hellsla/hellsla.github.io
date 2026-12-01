@@ -1,16 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 7bfac92870b65911
+VERDICT: PASS
+CONTENT-HASH: c0d328d3677b6aa2
 
 ## Blocking
-- lesson.md:55, lesson.md:58–60, lesson.md:188, inquiry.json:543 (check-3 criterion), inquiry.json:547 (check-3 model) — B (unstated condition, causality): the rule "kun koko ja nopeus ovat samat" is then applied to the feather and the hammer, which are not the same size. "Höyhenen massa on pieni, joten …" and line 188's bare "hidastaa kevyttä kappaletta enemmän kuin raskasta" teach that light things fall slower in air. A pebble is light too and falls like the hammer. The feather is slow because its mass is small relative to its size (surface). — Fix: "höyhenellä on suuri pinta ja pieni massa, joten ilmanvastus hidastaa sitä paljon enemmän kuin vasaraa" in each place; add "samankokoisista" at line 188.
 
 ## Polish
-- inquiry.json `data` solution — name the basis of "noin $0{,}1\,\text{m/s}^2$": a residual of about 0,04 m/s over 0,5 s.
+- inquiry.json check-1 — the distractor "Laskeva suora, koska kappale putoaa alaspäin" would be right if upward were positive; the lesson defines $v$ as "nopeus alaspäin" (lesson.md:176), but the prompt does not say so — consider "kun nopeus mitataan alaspäin" in the prompt (C at FY1 level, no vectors).
+- inquiry.json data, solution — the drawn line has slope 9,81 m/s²; a least-squares line through the origin gives 9,78 m/s². Both read as 9,8 m/s², so nothing to fix; just note "sovitettu" means fitted by eye.
 
 ## Checked
-- All numbers recomputed in one script. Pysähdy 39,2 and 25 m/s. Example 15 m/s and 53 km/h. Kertaus 1,1 m/s (consistent with ½·1,62·1,3² = 1,37 m) and its distractors. Exp-1 9,81 and its mistakes. Data 9,8 (residuals ≤ 0,043 m/s). Siirto 11 m/s and check-2 3,06 s, with their mistakes. Exit ticket 4,9 m/s, 29 m/s and 6,06. All match lesson-answers.py.
-- Sim drag: K = 8,86·10⁻³ kg/m, v = v_T·tanh(gt/v_T). At 4,0 s: 0,1 kg gives 10,5 m/s, 10 kg gives 37,5 m/s. These match the johtopäätös model answer and exp-3's correct option. In the vacuum, v = gt for every mass.
-- Each experiment varies one parameter with the others locked (exp-1 t; exp-2 and exp-3 mB). The slider steps reach the suggested values, and simState gives vA and vB.
-- Every choice item has exactly one correct option, and the distractors' feedback is right.
-- Figures are to scale: distances 0 / 4,9 / 19,6 / 44,1 m with gaps 4,9 / 14,7 / 24,5 m; vt-graph slope 9,81; the data graph's points and fit through the origin.
-- v = gt is derived from Δv = aΔt with its conditions (no air, from rest). Scope stays FY1: forces are deferred. The Apollo 15 facts are right.
+- One script recomputed every number: exp-1 9,81; data 9,8 (residuals ≤ 0,044 m/s, matching "noin 0,04"); siirto 11,1 (mistakes 29,4, 22,2, 3,7); check-2 3,058 s (mistakes 11,0, 30, 0,327); example 14,715 m/s = 52,97 km/h; exit ticket 4,86 → 4,9 m/s, 29 m/s, ratio 6,06; retrieval 1,077 m/s (distractors 1,82, 0,93, 2,7). lesson-answers.py agrees.
+- Retrieval data are physically consistent: on the Moon a 1,4 m drop takes 1,31 s.
+- Sim drag model: K = ½·1,2·0,47·π·0,10², v = v_T tanh(gt/v_T), distance (v_T²/g) ln cosh. At 4,0 s: 0,1 kg → 10,5 m/s, 10 kg → 37,5 m/s, the same as the johtopäätös model answer. In a vacuum v = gt for every mass.
+- Experiments: exp-1 locks ilma/mA/mB and varies t; exp-2 and exp-3 lock ilma/t/mA and vary mB; the slider steps reach every initial value; simState carries vA and vB. The readout's 0,1 m/s rounding still gives 9,8 for any pair of rows.
+- Predictions: exactly one correct option each, and every distractor's feedback names the evidence. The same holds for exp-2/exp-3 questions, virhe, check-1 and check-c2.
+- Figures: the vt-graph points (9,81; 19,6; 29,4; 39,2) and the line slope are to scale. In the free-fall figure the balls sit at 0/4,9/19,6/44,1 m on the ruler and the arrows grow in nearly equal steps. The data figure's line has slope 9,81.
+- Causality: mass matters in air only through drag (same size, same speed, larger effect on the smaller mass). It is stated the same way in the theory, the summary, the misconception box, the pysähdy item, the exp-3 feedback and the check-3 model answer.
+- Conditions: v = gt is stated with "no air resistance, starts from rest"; Δv = gΔt is stated for a downward-moving body. The sim's model box gives the size, the drag and the neglected buoyancy/rotation, and calls the values model values.
+- Scope: stays at v = gt as a linear model. The ½gt² distances appear only as figure numbers, with no formula.
+- Worked example: seven stages, symbolic first, conversion done from the unrounded value, two significant figures justified, a real check.
