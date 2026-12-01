@@ -641,11 +641,11 @@ $$
 **Sijoitus:** $$
 \begin{aligned}
 k &= \dfrac{100\,\text{kPa} - 50\,\text{kPa}}{400\,\text{K} - 200\,\text{K}} = 0{,}25\,\text{kPa/K} \\
-T_0 &= 200\,\text{K} - \dfrac{50\,\text{kPa}}{0{,}25\,\text{kPa/K}} = 0\,\text{K} \\
+\dfrac{p_1}{k} &= \dfrac{50\,\text{kPa}}{0{,}25\,\text{kPa/K}} = 200\,\text{K} \\ T_0 &= 200\,\text{K} - 200\,\text{K} = 0\,\text{K} \\
 \theta_0 &= 0 - 273{,}15 = -273{,}15\,{}^\circ\text{C}
 \end{aligned}
 $$
-**Vastaus:** $\theta_0 \approx -273\,{}^\circ\text{C}$. Kaasun B suora on samanlainen: $k = 0{,}15\,\text{kPa/K}$ ja $T_0 = 200\,\text{K} - \dfrac{30\,\text{kPa}}{0{,}15\,\text{kPa/K}} = 0\,\text{K}$. Ainemäärä vaikuttaa vain kulmakertoimeen $\dfrac{nR}{V}$. Se ei vaikuta siihen, missä suora leikkaa lämpötila-akselin. Siksi kaikki suorat päätyvät samaan pisteeseen, absoluuttiseen nollapisteeseen.
+**Vastaus:** $\theta_0 \approx -273\,{}^\circ\text{C}$. Kaasun B suora on samanlainen: $k = 0{,}15\,\text{kPa/K}$, silloin $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$. Ainemäärä vaikuttaa vain kulmakertoimeen $\dfrac{nR}{V}$. Se ei vaikuta siihen, missä suora leikkaa lämpötila-akselin. Siksi kaikki suorat päätyvät samaan pisteeseen, absoluuttiseen nollapisteeseen.
 **Järkevyys:** Tulos on absoluuttinen nollapiste, $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$. Se sopii siihen, mitä tilanyhtälö ennustaa. Jatke ulottuu yhtä kauas kuin koko mittausväli ($200\,\text{K}$ mittauspisteistä nollaan). Siksi tulos on ennuste, ei mittaus.
 
 ### c)
@@ -684,7 +684,7 @@ $$
 **Muunnokset:** $\Delta V = 4{,}0\,\textsf{l} - 1{,}0\,\textsf{l} = 3{,}0\,\textsf{l} = 3{,}0 \cdot 10^{-3}\,\text{m}^3$, $p = 250\,000\,\text{Pa}$ ja $Q = 2{,}60\,\text{kJ} = 2600\,\text{J}$.
 **Sijoitus:** $$
 \begin{aligned}
-W_\text{k} &= 250\,000\,\text{Pa} \cdot 3{,}0 \cdot 10^{-3}\,\text{m}^3 = 750\,\text{J} \\
+W_\text{k} &= 250\,000\,\text{Pa} \cdot 3{,}0 \cdot 10^{-3}\,\text{m}^3 \\ &= 750\,\text{J} \\
 \Delta U &= 2600\,\text{J} - 750\,\text{J} \\
 &= 1850\,\text{J}
 \end{aligned}

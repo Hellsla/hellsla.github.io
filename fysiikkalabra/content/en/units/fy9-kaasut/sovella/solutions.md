@@ -637,11 +637,11 @@ $$
 **Substitution:** $$
 \begin{aligned}
 k &= \dfrac{100\,\text{kPa} - 50\,\text{kPa}}{400\,\text{K} - 200\,\text{K}} = 0.25\,\text{kPa/K} \\
-T_0 &= 200\,\text{K} - \dfrac{50\,\text{kPa}}{0.25\,\text{kPa/K}} = 0\,\text{K} \\
+\dfrac{p_1}{k} &= \dfrac{50\,\text{kPa}}{0.25\,\text{kPa/K}} = 200\,\text{K} \\ T_0 &= 200\,\text{K} - 200\,\text{K} = 0\,\text{K} \\
 \theta_0 &= 0 - 273.15 = -273.15\,{}^\circ\text{C}
 \end{aligned}
 $$
-**Answer:** $\theta_0 \approx -273\,{}^\circ\text{C}$. The line of gas B is similar: $k = 0.15\,\text{kPa/K}$ and $T_0 = 200\,\text{K} - \dfrac{30\,\text{kPa}}{0.15\,\text{kPa/K}} = 0\,\text{K}$. The amount of substance affects only the slope $\dfrac{nR}{V}$, not where the line meets the temperature axis, so all the lines end at the same point, absolute zero.
+**Answer:** $\theta_0 \approx -273\,{}^\circ\text{C}$. The line of gas B is similar: $k = 0.15\,\text{kPa/K}$, so that $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$. The amount of substance affects only the slope $\dfrac{nR}{V}$, not where the line meets the temperature axis, so all the lines end at the same point, absolute zero.
 **Reasonableness:** The result is absolute zero, $0\,\text{K} = -273.15\,{}^\circ\text{C}$, which agrees with what the ideal gas law predicts. The extension reaches as far as the whole measured range ($200\,\text{K}$ from the measured points to zero), so it is a prediction, not a measurement.
 
 ### c)
@@ -680,7 +680,7 @@ $$
 **Conversions:** $\Delta V = 4.0\,\textsf{l} - 1.0\,\textsf{l} = 3.0\,\textsf{l} = 3.0 \cdot 10^{-3}\,\text{m}^3$, $p = 250\,000\,\text{Pa}$ and $Q = 2.60\,\text{kJ} = 2600\,\text{J}$.
 **Substitution:** $$
 \begin{aligned}
-W_\text{k} &= 250\,000\,\text{Pa} \cdot 3.0 \cdot 10^{-3}\,\text{m}^3 = 750\,\text{J} \\
+W_\text{k} &= 250\,000\,\text{Pa} \cdot 3.0 \cdot 10^{-3}\,\text{m}^3 \\ &= 750\,\text{J} \\
 \Delta U &= 2600\,\text{J} - 750\,\text{J} \\
 &= 1850\,\text{J}
 \end{aligned}

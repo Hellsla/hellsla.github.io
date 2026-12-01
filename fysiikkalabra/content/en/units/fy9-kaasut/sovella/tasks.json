@@ -1030,7 +1030,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$T_0 = 200\\,\\text{K} - \\dfrac{50\\,\\text{kPa}}{0.25\\,\\text{kPa/K}} = 0\\,\\text{K}$, that is, $\\theta_0 = -273\\,{}^\\circ\\text{C}$."
+              "detail": "$T_0 = 200\\,\\text{K} - 200\\,\\text{K} = 0\\,\\text{K}$, that is, $\\theta_0 = -273\\,{}^\\circ\\text{C}$."
             },
             {
               "text": "Explains that the line of gas B ends at the same point: the volume is constant, so $p = \\dfrac{nR}{V}\\,T$ passes through the origin, and the amount of substance changes only the slope of the line; the extension is a prediction of the model, not a measurement.",

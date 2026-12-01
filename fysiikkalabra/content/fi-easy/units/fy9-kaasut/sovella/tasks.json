@@ -1030,7 +1030,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$T_0 = 200\\,\\text{K} - \\dfrac{50\\,\\text{kPa}}{0{,}25\\,\\text{kPa/K}} = 0\\,\\text{K}$, eli $\\theta_0 = -273\\,{}^\\circ\\text{C}$."
+              "detail": "$T_0 = 200\\,\\text{K} - 200\\,\\text{K} = 0\\,\\text{K}$, eli $\\theta_0 = -273\\,{}^\\circ\\text{C}$."
             },
             {
               "text": "Selittää, miksi kaasun B suora päätyy samaan pisteeseen: tilavuus on vakio, joten $p = \\dfrac{nR}{V}\\,T$ kulkee origon kautta. Ainemäärä muuttaa vain suoran kulmakerrointa. Jatke on mallin ennuste, ei mittaus.",
