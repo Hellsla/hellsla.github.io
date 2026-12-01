@@ -95,7 +95,7 @@ $$.
 
 ## fy2-4-L3-01
 **Given:** from the table, pump A: energy taken $E_\text{o,A} = 800\,\text{kJ}$, useful energy $400\,\text{kJ}$ and losses friction $300\,\text{kJ}$, windings $80\,\text{kJ}$ and other $20\,\text{kJ}$; pump B: $E_\text{o,B} = 400\,\text{kJ}$, useful energy $160\,\text{kJ}$ and losses friction $40\,\text{kJ}$ and windings $200\,\text{kJ}$. Assumption: the energy taken stays the same and the energy of the halved loss becomes useful energy.
-**Find:** which loss should be halved so that the useful energy grows the most, and the size of the growth $\Delta E_\text{a}$ in kilojoules; the justification with the new efficiencies
+**Find:** which loss should be halved so that the useful energy grows the most, and the size of the growth $\Delta E_\text{a}$ in kilojoules; the justification with the useful energy each pump gains, in kilojoules
 **Reading the graph:** I check the table: $400 + 300 + 80 + 20 = 800$ and $160 + 40 + 200 = 400$, so the energies of both pumps match the energy taken. The worse efficiency of pump B ($40\,\%$ against $50\,\%$) does not yet tell which loss is the largest in size.
 **Principle:** Energy is conserved, so halving a loss frees half of it as useful energy. The growth is therefore half of the energy of the loss that is halved, and the most worthwhile loss is the one with the largest energy (not the one in the pump with the worse efficiency). The new efficiency comes from the new useful energy.
 **Formula:** $\Delta E_\text{a} = \dfrac{E_\text{h}}{2}$ and $\eta' = \dfrac{E_\text{a} + \Delta E_\text{a}}{E_\text{o}}$

@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c35f7b513e5b4e32
+CONTENT-HASH: 0adcda91a1a7c07c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy2-4-L3-01 — the step heading "Kuvaajan lukeminen" is used for reading a table, not a graph — optionally write "Taulukon lukeminen" if the shared heading allows.
-- [Minor] exercises.json fy2-4-L3-01 — the task opens with "Pumppu B on huonompi, joten insinööri ehdottaa…" as a given; fine as a trap, but "Pumppu B on hyötysuhteeltaan huonompi" would say in what sense.
-- [Minor] solutions.md fy2-4-L3-01 Sijoitus — the sentence carries a long list of five fractions-in-prose results before the display blocks; optional split into two paragraphs.
+- [Minor] solutions.md 4-19 Kysytty — vielä "perustelu uusilla hyötysuhteilla", vaikka tehtävä pyytää nyt kummankin pumpun hyötyenergian lisäystä kilojouleina; kirjoita "perustelu kummankin pumpun hyötyenergian lisäyksellä".
+- [Minor] solutions.md 4-19 — askeleen otsikko "Kuvaajan lukeminen" koskee taulukkoa.
+- [Minor] 4-19 expand button touches the end of the first text line (shared card, as before).
 
 ## Checked
-- fy2-4-open-exercises-L3-1280-1.png and -2.png (new 4-19: situation then question, data table with caption and LaTeX symbol, answer field, full solution with aligned display blocks and fractions), -3.png (4-20 revised Vastaus line), -4.png (4-21 with figure, new question text, start of solution).
-- KaTeX intact, units upright with thin space, table fits the card, no clipping or overflow, card layout unchanged. The wording-only edits (lämmöksi → lämpöenergiaksi, FY2 term) read in the diff.
+- fy2-4-open-exercises-L3-1280-1.png and -2.png (review/shots of the lesson folder): changed task 4-19 text (same running time sentence, new justification wording), table, and the solution's Vastaus/Answer block with the added percentage-point sentence; Formula, Substitution display blocks and Reasonableness block intact.
+- KaTeX intact, units upright with thin spaces, table fits the card, no clipping or overflow; layout unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

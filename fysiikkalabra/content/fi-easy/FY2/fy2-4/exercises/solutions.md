@@ -95,7 +95,7 @@ $$.
 
 ## fy2-4-L3-01
 **Annettu:** taulukosta pumppu A: otettu energia $E_\text{o,A} = 800\,\text{kJ}$, hyötyenergia $400\,\text{kJ}$ ja häviöt kitka $300\,\text{kJ}$, käämit $80\,\text{kJ}$ ja muut $20\,\text{kJ}$; pumppu B: $E_\text{o,B} = 400\,\text{kJ}$, hyötyenergia $160\,\text{kJ}$ ja häviöt kitka $40\,\text{kJ}$ ja käämit $200\,\text{kJ}$. Oletus: otettu energia pysyy samana ja puolitetun häviön energia muuttuu hyötyenergiaksi.
-**Kysytty:** mikä häviö kannattaa puolittaa, jotta hyötyenergia kasvaa eniten, ja kasvun suuruus $\Delta E_\text{a}$ kilojouleina; perustelu uusilla hyötysuhteilla
+**Kysytty:** mikä häviö kannattaa puolittaa, jotta hyötyenergia kasvaa eniten, ja kasvun suuruus $\Delta E_\text{a}$ kilojouleina; perustelu pumppujen saamilla hyötyenergioilla kilojouleina
 **Kuvaajan lukeminen:** Tarkistan taulukon: $400 + 300 + 80 + 20 = 800$ ja $160 + 40 + 200 = 400$, joten kummankin pumpun energiat täsmäävät otettuun energiaan. Pumpun B huonompi hyötysuhde ($40\,\%$ vastaan $50\,\%$) ei vielä kerro, mikä häviö on kooltaan suurin.
 **Periaate:** Energia säilyy, joten häviön puolittaminen vapauttaa puolet siitä hyötyenergiaksi. Kasvu on siis puolet puolitettavan häviön energiasta. Kannattavin on se häviö, jonka energia on suurin. Se ei ole sama asia kuin pumppu, jonka hyötysuhde on huonompi. Uusi hyötysuhde saadaan uudesta hyötyenergiasta.
 **Kaava:** $\Delta E_\text{a} = \dfrac{E_\text{h}}{2}$ ja $\eta' = \dfrac{E_\text{a} + \Delta E_\text{a}}{E_\text{o}}$
