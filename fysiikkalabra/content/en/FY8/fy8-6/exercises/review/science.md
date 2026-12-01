@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e4dcc85503760ad7
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from ceed05861c35b96a base 64d4935
+CONTENT-HASH: ef4ec6636fa301c8
 
 ## Blocking
-(none)
 
 ## Polish
-- exercises/solutions.md:375 fy8-6-L2-06 — "overshoots it a little" is right but vague: the overshoot ($\approx 0.07\,\text{V}$) is close to the gap itself ($\approx 0.09\,\text{V}$) — optionally write "and overshoots it by about $0.07\,\text{V}$", which also explains why $+3.65\,\%$ is smaller in size than Eero's $-4.5\,\%$.
-- exercises/solutions.md fy8-6-L3-04 Formula — the last sentence still says "For a single LED $eU_\text{k} = hf$"; $\approx$ would match the first sentence and the glossary ($eU \approx hf$).
-- exercises/solutions.md fy8-6-L3-02 Formula — say that $\Delta h = \tfrac{h_\text{max} - h_\text{min}}{2}$ is half the range of the steepest and shallowest lines (an estimate; guardrails "Showing uncertainty"). Carried over from earlier rounds.
+- exercises/solutions.md:123 fy8-6-L1-05 — "In the data sets of this chapter" now appears in two sentences in a row. Merge them: "In the data sets of this chapter the measured threshold voltage is about $0.1\,\text{V}$ smaller than this estimate."
+- exercises.json fy8-6-L2-09 `answer` 517 and the answers.py comment "-> 517 nm" still give three figures, while the solution now answers $520\,\text{nm}$ with two. This is harmless, because 520 is 0.6 % from 516.9, inside the 3 % tolerance. Align the comment, or keep 517 as the unrounded check value and say so.
 
 ## Checked
-- Hash e4dcc85503760ad7 (with `--lang en`) at the start and at the end, the same as the packet's.
-- Diff: only one L2-06 sentence and one symbol in the L3-04 Formula row changed. No numbers, answers, answers.py or tolerances changed.
-- L2-06 recomputed: $\tfrac{hc}{e\lambda} = 1.968\,\text{V}$ at $630\,\text{nm}$. The gap to Eero's $1.88\,\text{V}$ is $0.088\,\text{V}$ ("about $0.1\,\text{V}$", correct). Salla's extra $2.04 - 1.88 = 0.16\,\text{V}$ is larger than the gap, so it cancels the gap and overshoots it by $0.072\,\text{V}$. The new wording is correct and the old "cancels part of" was wrong.
-- L2-06 values: $h$ = $5.858$, $6.329$, $6.868 \cdot 10^{-34}\,\text{J}\,\text{s}$; deviations $-11.6\,\%$, $-4.5\,\%$, $+3.65\,\%$. All match the solution.
-- L3-04: $eU_\text{k} \approx hf$ with the fitted line $U_\text{k} \approx \tfrac{h}{e} f + b$ now agrees with L1-05 and the glossary. This settles my earlier Polish item, except for the single-LED sentence above.
+- Hash ef4ec6636fa301c8 (`--lang en --exercises`) at the start and at the end, the same as the packet's.
+- L1-04: the photon energy at the red edge is $\tfrac{hc}{\lambda} = 1.77\,\text{eV}$ at $700\,\text{nm}$ ("about $1.8\,\text{eV}$"), and the GaAs gap of $1.42\,\text{eV}$ is below it. 873 nm is infrared. The new wording "at the red edge of visible light" is more exact than "red light" (630 nm would be 1.97 eV).
+- L1-05: $\tfrac{hc}{e\lambda} = 2.64\,\text{V}$ at $470\,\text{nm}$. The changed claim (measured slightly smaller in this chapter's data, by about 0.1 V) matches the lesson data (−0.06 to −0.12 V) and L2-08 ($b = -0.10\,\text{V}$).
+- L2-09: on the line through (4.6; 1.80) and (7.0; 2.80), $U_\text{k} = 2.30\,\text{V}$ is reached at $f = 5.8 \cdot 10^{14}\,\text{Hz}$, so $\lambda = 516.9\,\text{nm}$. Rounding to 2 significant figures by the graph reading is justified (C), and a student's 520 or 517 is accepted within the tolerance.
+- L2-06: the added sentences (justify by the definition of the threshold voltage, not by closeness to the accepted value; the deviation shows only the size of the error) are correct physics. Eero's line extrapolation is the defined method, and Salla's +3.65 % lies close to the accepted value by accident. Numbers unchanged: 5.858, 6.329, 6.868e-34 J s.
+- figures.json: only the teacher-approved hero description was added; no exercise figure changed.

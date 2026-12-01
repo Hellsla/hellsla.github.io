@@ -1,20 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: cf7b1ed5b2d296a8
+VERDICT: FAIL
+CONTENT-HASH: 11e76913f138962a
 
 ## Blocking
+- lesson.md:59 (pysähdy task, solution) — A, quantitative: the solution says "enintään-arvo pyöristetään alas" and then gives "enintään 4761 molekyyliä eli noin 4,8·10³". The value 4,8·10³ is larger than the maximum, so it breaks the sentence's own rule and the house rule that an "enintään" value is rounded down. The four figures of "4761" also claim more precision than the data give: 6,0·10⁴ eV has two significant figures. — Fix: "$n = \tfrac{6{,}0\cdot10^{4}\,\text{eV}}{12{,}6\,\text{eV}} \approx 4762$. Enintään-arvo pyöristetään alas: fotoni voi ionisoida enintään noin $4{,}7\cdot10^{3}$ molekyyliä", which is what the version I passed said.
+- lesson.md:63 — A, causality: the new clause "Osa jää myös irronneiden elektronien liike-energiaksi, ja se kuluu vasta myöhemmin uusiin ionisaatioihin" is given as the reason why W ≈ 34 eV is larger than the ionisation energy. If that kinetic energy went into new ionisations, those ion pairs would be counted too, and W would not grow. The real reason is different. The secondary electrons also excite molecules, and the slowest ones can no longer ionise, so their energy stays in the medium without making ion pairs. — Fix: "Osa jää irronneiden elektronien liike-energiaksi. Siitä osa kuluu myöhemmin uusiin ionisaatioihin, mutta hitaimmat elektronit eivät enää pysty ionisoimaan, vaan niiden energia jää aineen sisäenergiaksi."
 
 ## Polish
-- lesson.md:329 — "lääketieteessä käytetty … elektronisäteily … energia ei riitä muuttamaan ytimiä" is true for Co-60 and for sterilisation (≤ 10 MeV electrons, ≤ 7,5 MeV X-rays). Radiotherapy accelerators above about 10 MV do activate a little of the head and the room (photoneutrons), but the patient's activation is negligible. Optionally narrow it to "tavallisessa steriloinnissa ja röntgenkuvauksessa".
-- lesson.md:270 — "Yhtälö koskee vain fotonisäteilyä": the unscattered neutrons in a narrow beam also fall off exponentially, and the table gives neutrons "ei kantamaa". Suggest "koskee fotonisäteilyä; alfa- ja beetahiukkasilla on kantama".
-- inquiry.json:64 (ennuste-1, correct option) — the alpha source's 9 counts behind aluminium, with a mean of 4, is about a 2 % Poisson tail. "Satunnaisvaihtelun rajoissa" is defensible, but "lähellä taustan tasoa" would be safer.
+- exit-ticket.json:7 — "Lyijyn puoliintumispaksuus on gammasäteilylle 5,5 mm" holds for the 662 keV gamma rays of Cs-137, as the table says. Consider adding "cesium-137:n" so that the question does not suggest one value for every gamma energy.
 
 ## Checked
-- One script recomputed every number from the task data with my own formulas and set them beside lesson-answers.py. All of these agree: 60 keV/12,6 eV = 4762 → enintään 4,7·10³ (rounded down); Am-241 1,6·10⁵ ion pairs; 4,0 MeV gives 1,2·10⁵; (1/2)³ = 12,5 %; the example's d = 23,77 → 24 mm with the 6,25 % / 3,1 % bracket; siirto 5,57 % and its mistakes 84,7 / 94,4 / 12,0; visible light 1,72–3,26 eV; green light 2,48 eV; Pb half-value thickness at 60 keV is 0,122 mm.
-- The half-value table (Pb 5,5, Fe 12, Al 34, concrete 39, water 81 mm) matches the NIST XCOM interpolation, and concrete/lead ≈ 7,1 matches "noin seitsemän kertaa".
-- The figures' pixels match their numbers. The energy axis is 50 px per decade, with 12,6 eV, 60 keV and 662 keV in the right places. In the attenuation graph the points at 5,5/11/16,5 mm are at 1/2, 1/4, 1/8, and at 25 mm Al is 0,60 and Pb 0,043. In the tarkistus-2 graph, 800 → 400 at 12 mm and → 200 at 24 mm.
-- The simulation's model matches the lesson: the beta range 1,1 g/cm² (Katz–Penfold for 2,28 MeV) is about 4 mm of Al; μ = 6,6 cm²/g; and the gamma half-value thicknesses match the table. Its limits are stated: no energy loss of alpha in air, every photon is counted, no dead time.
-- The quoted model values (koe 1: 5/550/577; koe 2: 9/4/535; koe 3: 590/332/175/89/57) are equal to the seeded generator's output. Each experiment's setup locks the material and n (or the source and material) and varies only one parameter. `simState.pulssit` exists.
-- The two predictions, Etsi virhe and tarkistus-1 each have exactly one correct option. Every distractor's feedback names the right mechanism.
-- Photon interactions: the dominance ranges are right (water: photoelectric below 0,03 MeV, Compton 0,03–25 MeV; lead: photoelectric to 0,5 MeV, Compton 0,5–5 MeV), and so is the pair-production threshold of 1,022 MeV.
-- GM tube: the pulse is the same size for every type and energy; gamma efficiency is low; the background is subtracted. This agrees with the model answer of tarkistus-3.
-- Biology: direct and indirect (radical) action, the double-strand break, alpha inside and outside the body, and radon as the largest source in Finland. These are consistent with the summary and the exit ticket.
+- I recomputed the numbers in one script. 60 000/12,6 = 4761,9 (rounded down, 4,7·10³). In the exit ticket, 11 mm / 5,5 mm = 2 half-value thicknesses, so (1/2)² = 25 %. Am-241: 5,49 MeV/34 eV = 1,6·10⁵ ion pairs.
+- The exit ticket's alpha/gamma explanation is right: dense ionisation and a range of a few cm in air for alpha; a neutral photon, the same fraction removed by every layer, and no thickness that stops gamma completely. It agrees with the theory.
+- inquiry.json ennuste-1, correct option: the sim's background is 4 pulses per 10 s (sim.js header), so "tausta on noin 4 pulssia" matches the model, and 9 next to 535 is correctly called negligible. This settles my earlier polish item.
+- The new "Ilmassa = kantama" sentence agrees with the table: alpha a few cm, beta metres, and "ei kantamaa" for gamma and neutrons.
+- Broad-beam buildup: "the difference grows with thickness and beam width" is right.
+- Compton and lead–X-ray wording: photoelectric absorption dominates in Pb at X-ray energies and grows strongly with Z. This is consistent with the dominance ranges.
+- Misconception: the condition "alle noin 10 MeV" is correct. Photonuclear thresholds of common nuclei lie above about 8 MeV, and 10 MeV is the sterilisation limit for electrons. This settles my earlier polish item.
+- The definitions of activity (decays per second), radionuclide, thin GM window and scintillator are correct.
