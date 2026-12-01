@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c0491df37fb81267
+CONTENT-HASH: 6e86a970e05d60f2
 
 ## Blocking
 - none
@@ -8,7 +8,7 @@ CONTENT-HASH: c0491df37fb81267
 - none
 
 ## Checked
-- Delta (removal of the prefix "Example data: "): opened stage-tutki-390-3 (the renamed step 'The speed of a ball from video frames' as a closed optional box, title reads well) and stage-sovella-390-2 (surrounding layout). Layout, maths and tables intact, nothing clipped; the edited sentences read naturally without the prefix.
+- Delta (mass/air-resistance wording, reordered options, model-table wording). Opened fy1-6-stage-herata-390 (reordered Review options read and lay out fine), stage-selita-390-1 (theory, figure 3 and text intact), open-ennusta-1280-1 (predictions, 2x2 choices, no clipping). The changed prose and JSON feedback read naturally; maths and units are LaTeX; nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

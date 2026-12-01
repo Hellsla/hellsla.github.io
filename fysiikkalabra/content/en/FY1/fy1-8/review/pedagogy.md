@@ -1,8 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 762b3253b640f8e5
+CONTENT-HASH: dc4a640bf77030a7
 ## Blocking
-(none)
 ## Polish
-- The new retrieval task checks only the mean. The lesson's main idea is uncertainty and the measuring range, so a later optional item could ask about the range or the uncertainty. This is not blocking, because the task is optional and the lesson teaches uncertainty itself.
+- inquiry.json graafi-kysymys: the graph still labels the point (5,0 s; 2,1 m), so "read the distance" is reading the label; fine as a reading task, but an unlabelled gridline would make the reading the student's own.
 ## Checked
-batch delta review: the review choice is simpler (the mean of 2.0, 2.2 and 1.8 s). The distractors are the largest reading, the sum and the range, which are realistic mistakes, and their feedback names each one and points to the right chapter. The correct answer 2.0 s matches lesson-answers.py. The change is easy to follow, takes little time and does not give the answer away. The teacher-approved figures were not changed in content and were not re-judged.
+delta (graafi-kysymys prompt and third hint): the prompt no longer gives the point, the student reads it from the figure (figure 2, 390 px capture, gridlines and labelled point legible); answer 0,42 m/s and the mistake feedbacks (inverse, bare distance) still fit.
+the third hint names the origin as the other point and sends the student to the graph without giving the number; the hint ladder stays progressive.
+no premature disclosure; workload unchanged.

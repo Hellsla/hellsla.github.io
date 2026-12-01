@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bfb82ec10be5d89c
+CONTENT-HASH: de878252d56dabf6
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] exercises.json, L1-06 feedback — "air slows a light, wide object the most" keeps the wording the lesson replaced with "air resistance slows the fall more the smaller the mass is" — align the phrasing with the lesson.
+- [Minor] solutions.md, L2 lighter-ball answer, closing paragraph — "pull and difficulty of setting in motion cancel each other" now sits beside the new sentence calling g an experimental result; reads as two explanations. For science: decide whether to keep or drop it.
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- Delta (reordered options, new feedback texts, `v = k t + b` formula). Exercise shots were absent in exercises/review/shots, so I used the lesson's captures, newer than the edit: open-exercises-1280-5 (choice task 6-7, feedback), open-exercises-L2-1280-6 (the Formula/Substitution blocks of the t0 task, aligned, no clipping), open-exercises-L2-1280-9 (lighter-ball task, new feedback and model answer). Layout intact; no figures in the delta.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
