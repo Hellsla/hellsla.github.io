@@ -155,3 +155,16 @@ Kysymys, jonka koordinaattori esitti (kohta 2): "Saako FY9-tekijä tehdä #1002:
 
 Opettajan vastaus sanatarkasti: "25 left, may" (kohta 1: 25 % kiintiöstä jäljellä; kohta 2: may = lupa).
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 49, docs/hyvaksynnat.md`.
+
+### B 2026-12-01 klo 20.5x (Suomen aikaa), koordinaattorin chat
+
+Lista, jonka koordinaattori näytti:
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 50 | (uusi, jaettu) | Tehtäväkortin laajennuspainike (`site.css`/tehtäväkortti), havaittu FY1 (fy1-1, fy1-3, fy1-4, fy1-6) ja FY7 auditoinneissa | Jaetun korjauksen aloitus: painike ei saa peittää tehtävätekstin ensimmäistä riviä. Ei uusia näkyviä tekstejä. Ennen ja jälkeen -kuvat opettajalle ennen yhdistämistä (tämä kohta ei hyväksy kuvia). |
+| 51 | #1004:n jatko (FY1) | fy1-3 selkeä suomi, tehtäväsarja, L3-01 | Neljäs katselmointikierros: toleranssi 0,17 → 0,3 ja pyöristysteksti yhtenäiseksi fi/en/fi-easy. Ei muita muutoksia. |
+| — | — | en fy1-4: uusi "etsi virhe" -tehtävä kuvaajan esittämisestä | Ei hyväksytty. |
+
+Opettajan vastaus sanatarkasti: "1 kyllä 2 kyllä 3 ei".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 50–51, docs/hyvaksynnat.md`.
