@@ -118,7 +118,7 @@ Arjen energioiden suuruusluokat on koottu kuvaan, jossa jokainen pieni väli on 
 </svg>
 
 ```pysahdy
-Bensiinitankin energia on noin $1{,}6\,\text{GJ}$ ja päivän ruoan noin $10\,\text{MJ}$. Moninkertainenko tankin energia on ruoan energiaan verrattuna?
+Bensiinitankin energia on noin $1{,}6\,\text{GJ}$ ja päivän ruoan noin $10\,\text{MJ}$. Kuinka moninkertainen tankin energia on ruoan energiaan verrattuna?
 ---
 Ensin sama yksikkö: $1{,}6\,\text{GJ} = 1600\,\text{MJ}$. Suhde on $1600\,\text{MJ} : 10\,\text{MJ} = 160$, eli tankissa on noin 160-kertainen energia.
 ```
