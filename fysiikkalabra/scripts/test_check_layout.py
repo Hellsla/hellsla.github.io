@@ -83,6 +83,20 @@ def main():
         (known / "fx.tsv").rename(known / "FY4.tsv")
         r = subprocess.run([sys.executable, str(HERE / "check_layout.py"), "fx-bad-hz", "--width", "360", "--dir", str(tmp)], capture_output=True, text=True, env={**os.environ, "CLIPPED_KNOWN": str(known)})
         expect("a known row in another course's file is refused", r.returncode != 0 and "belongs in fx.tsv" in r.stdout + r.stderr, r.stdout + r.stderr)
+        # the header beside the tasks' side panel (teacher 2026-12-01): a real page with its header rules for the panel
+        # (the block "the header and the path beside the panel" in templates/site.css) cut out fails the check at 1600 px,
+        # the page as built passes
+        css = (SITE / "site.css").read_text()
+        cut = re.sub(r"  html\.tasks-split header\.top nav>a\{display:none\}.*?html\.tasks-split \.crumbs \.ch-arrows \.lbl\{display:none\}\n", "", css, flags=re.S)
+        side = tmp / "side"; side.mkdir()
+        for f in SITE.iterdir():
+            if f.suffix != ".html" and f.name != "site.css" and not f.name.startswith("."): (side / f.name).symlink_to(f)
+        (side / "fy8-2.html").write_text(page)
+        for label, text in (("without the header rules", cut), ("as built", css)):
+            (side / "site.css").write_text(text)
+            r = subprocess.run([sys.executable, str(HERE / "check_layout.py"), "fy8-2", "--width", "1600", "--dir", str(side)], capture_output=True, text=True)
+            if label == "as built": expect("the side panel's header passes the layout check at 1600 px", r.returncode == 0 and "sidehead" not in r.stdout, r.stdout + r.stderr)
+            else: expect("a header over the side panel fails the layout check at 1600 px", cut != css and r.returncode == 1 and "sidehead" in r.stdout, r.stdout + r.stderr)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     print(f"\n{len(failures)} FAILED: " + ", ".join(failures) if failures else "\nall check_layout tests passed")
