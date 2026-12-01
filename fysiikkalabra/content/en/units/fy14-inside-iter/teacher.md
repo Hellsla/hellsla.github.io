@@ -15,7 +15,7 @@
 ## Assessment
 - The `gain-alpha` calculation: $Q = 3.0$ and helium power about 48 MW (3.5/17.6 of the 240 MW fusion power); the share is taken of the fusion power, not the heating.
 - The tritium calculation: complete steps (given, principle, formula, conversions, substitution, answer, reasonableness), correct conversion of MeV to J and u to kg, answer about 0.36 g with a unit.
-- The explanation task: 500 MW is heat in the plasma, not electricity; ITER has no turbines, and the plant draws 110–620 MW (iter.org), far more than the 50 MW that reaches the plasma; at least one further requirement for a power plant.
+- The explanation task: $Q = 20$ and $100\,\text{MW}$ of heating give $2000\,\text{MW}$ of fusion power; the turbines turn one third into about $670\,\text{MW}$ of electricity; the heating draws $100\,\text{MW} / 0.40 = 250\,\text{MW}$ from the grid; about $420\,\text{MW}$ is left before cooling, cryogenics and pumps, so the net is smaller; and at least one further requirement for a power plant (tritium breeding, long operation, cost, materials). The answer should reach a conclusion on whether the plant makes electricity for the grid.
 - Language: correct use of *gain*, *breakeven*, *burning plasma* and *to convert*; a sentence starter used to contrast (*whereas*, *does not mean that*).
 
 ## Common difficulties

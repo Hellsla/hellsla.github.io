@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8ca24ca52b4f3550
+CONTENT-HASH: 8c261bd04112f214
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- Key idea paragraph is now about 115 words and holds four ideas (leak mechanisms, confinement time, the Lawson-type condition, why ITER is big, then Q). Split it into two paragraphs or add a short subheading; the confinement time is named but never used again.
-- check-explain asks "Does the plant make electricity for the grid?" but the model answer and criteria never state a yes/no conclusion (420 MW before cooling and cryogenics, with no number for those). Add a criterion that the answer commits to a conclusion and says what it depends on.
-- gain-alpha hint 3 says "It is about one fifth", which gives the share away; keep it, but the first hint could stay at the method. The sovella order (example, fuel reading, gain-alpha) differs from the teacher.md timing (example, find error, gain-alpha); align one of them.
-- The 40 % heating efficiency in check-explain is new data that the unit never teaches; it is given in the task, so it is acceptable, but a word-bank entry "efficiency" is the only support.
+- check-explain asks "Does the plant make electricity for the grid?", and the model answer now concludes this (420 MW before other plant loads). The four criteria do not include the conclusion, although teacher.md says the answer should reach one. Add a criterion such as "It answers the question: yes, about 420 MW is left before other systems."
+- The Key idea sentence "if they alone could replace all the heat that leaks away, the outside heating could be switched off" describes ignition without naming it. check-1 uses the word "ignition" in feedback. Consider naming it once in the text so the check's distractor is not met for the first time in feedback.
+- The worked-example reasonableness line ("a plasma as large as ITER's is needed to reach it") ties back to the size claim in the Key idea. The link is correct but quick; a short "(see Key idea)" is optional.
 
 ## Checked
-- Path: hook, review, two committed predictions with reasons, explorer, theory, pair explanation, back to predictions, worked example, practice, three checks, exit ticket. Predictions open after their evidence; Q-versus-electricity misconception is attacked in pred-gain, find-error, check-1 and check-3.
-- gain-alpha: a short transfer calculation with a changed situation. Hints rise gradually; both mistake values match real errors (heating power instead of fusion power gives 15.9; neutron share gives 192); the solution has all seven parts. It fits the 15-minute Apply slot.
-- Review question rewritten without the nuclear equation: still tests the neutral-neutron concept, distractors are misconception-based.
-- Worked example is staged (seven stages) and its helium-power reasoning (momentum, one fifth) is sound.
-- Workload: 75 min is realistic with the French corner and the parts quiz optional and the tritium task as homework.
-- Not inspected: figure captures and the page at 360/1280 px (the packet gave no capture list); the figure bodies were omitted.
+- Delta (hash 8ca24ca52b4f3550 to now): four edits: Key idea (helium share and self-heating), worked-example reasonableness, check-explain model answer, teacher.md assessment note. All are consistent with each other and with the worked example (99 MW helium, about two thirds of the heating from fusion) and with the checks.
+- Explain task: numbers are traceable (20 x 100 = 2000 MW, /3 = 670 MW, 100/0.40 = 250 MW, 420 MW left). The model now answers the question asked rather than leaving it open. It names one further requirement, uses a word bank and sentence starters, and its workload fits the 75-minute plan.
+- Predictions are committed before their evidence, and each option has its own repairing feedback (pred-heat, pred-gain). The worked example is staged in seven steps with the solution symbolic first. Exercises gain-alpha and tritium have mistake feedback tied to real errors. The checks use misconception-based distractors (breakeven versus ignition versus electricity). The optional parts quiz and French corner do not add load.
+- The unit has no Sovella task set; I judged its own activities. Figures were not reopened, because the diff touches none.
