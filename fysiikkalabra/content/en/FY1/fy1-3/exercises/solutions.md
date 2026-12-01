@@ -116,7 +116,7 @@ The readings vary slightly because of random error, so the error is estimated as
 
 **Answer:** $-1.7\,\%$, two significant figures like the delays. The minus sign tells that the reading is too short.
 
-**Reasonableness:** The starting delay is larger than the stopping delay, so the reading comes out short, and the sign is negative. The delays cancel each other for the most part: the error is only a third of the starting delay. Check: $3.50\,\text{s} - 0.18\,\text{s} + 0.12\,\text{s} = 3.44\,\text{s}$, and $0.06\,\text{s} : 3.5\,\text{s} \approx 0.017$.
+**Reasonableness:** The starting delay is larger than the stopping delay, so the reading comes out short, and the sign is negative. The delays cancel each other for the most part: the error is only a third of the starting delay. Check: the true time $3.50\,\text{s}$ gives, after the delays, the reading $3.44\,\text{s}$, and $0.06\,\text{s} : 3.5\,\text{s} \approx 0.017$.
 
 ## fy1-3-L3-02
 **Given:** the number of sheets $n = 250$, the smallest scale division $d = 1.0\,\text{mm}$
