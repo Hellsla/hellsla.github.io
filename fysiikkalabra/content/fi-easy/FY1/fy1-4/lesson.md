@@ -227,12 +227,20 @@ En. Piste voi näyttää mittausvirheen tai uuden ilmiön. Selvitä ensin syy. V
 ```
 
 ### Lineaarinen malli
-Pisteet voivat asettua likimain suoralle. Silloin suureiden riippuvuutta kuvaa lineaarinen malli. Mallin yhtälö on suoran yhtälö. Kulmakerroin kertoo, kuinka paljon pystysuure muuttuu, kun vaakasuure kasvaa yhden yksikön. Vakiotermi kertoo pystysuureen arvon, kun vaakasuure on nolla. Lineaarinen malli on fysikaalinen malli. Se on mittauksiin perustuva yksinkertaistettu kuvaus ilmiöstä. Kuvaaja on sen graafinen malli, ja suoran yhtälö on sen matemaattinen malli. Yhtälö antaa lukuarvoja, joten malli on kvantitatiivinen.
+Pisteet voivat asettua likimain suoralle. Silloin suureiden riippuvuutta kuvaa lineaarinen malli. Mallin yhtälö on suoran yhtälö. Kulmakerroin kertoo, kuinka paljon pystysuure muuttuu, kun vaakasuure kasvaa yhden yksikön. Vakiotermi kertoo pystysuureen arvon, kun vaakasuure on nolla.
 
-Vakiotermi voi olla nolla. Silloin suora kulkee origon kautta ja suureet ovat suoraan verrannolliset: kaksinkertainen $x$ antaa kaksinkertaisen $y$:n. Mittaukset tukevat mallia vain mitatulla alueella. Sen ulkopuolelta mittaukset eivät kerro mitään. Mitattujen pisteiden väliltä voi arvioida arvoja mallin avulla. Sitä kutsutaan interpoloinniksi. Suoraa voi jatkaa mitatun alueen ulkopuolelle. Sitä kutsutaan ekstrapoloinniksi. Silloin oletetaan, että riippuvuus pysyy samanlaisena. Tulos on vain arvio. Pisteet voivat kaareutua systemaattisesti suoran ympärillä. Esimerkiksi päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet sen alapuolella. Silloin lineaarinen malli ei sovi.
+Lineaarinen malli on fysikaalinen malli. Se on mittauksiin perustuva yksinkertaistettu kuvaus ilmiöstä. Kuvaaja on sen graafinen malli, ja suoran yhtälö on sen matemaattinen malli. Yhtälö antaa lukuarvoja, joten malli on kvantitatiivinen eli lukuarvoja antava.
+
+Vakiotermi voi olla nolla. Silloin suora kulkee origon eli pisteen $(0;\ 0)$ kautta ja suureet ovat suoraan verrannolliset: kaksinkertainen $x$ antaa kaksinkertaisen $y$:n.
+
+Mittaukset tukevat mallia vain mitatulla alueella. Sen ulkopuolelta mittaukset eivät kerro mitään. Mitattujen pisteiden väliltä voi arvioida arvoja mallin avulla. Sitä kutsutaan interpoloinniksi.
+
+Suoraa voi jatkaa mitatun alueen ulkopuolelle. Sitä kutsutaan ekstrapoloinniksi. Silloin oletetaan, että riippuvuus pysyy samanlaisena. Tulos on vain arvio.
+
+Pisteet voivat kaareutua eli taipua käyräksi suoran ympärillä. Ne poikkeavat suorasta systemaattisesti eli aina samalla tavalla. Esimerkiksi päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet sen alapuolella. Silloin lineaarinen malli ei sovi.
 
 ```pysahdy
-Jännite mitattiin välillä $x = 2\ldots 10$. Kummassa arvossa tulos on luotettavampi: kun $x = 6$ vai kun $x = 30$?
+Jännite $U$ mitattiin kuormituksen $x$ arvoilla $x = 2\ldots 10$. Kummassa arvossa jännitteen $U$ tulos on luotettavampi: kun $x = 6$ vai kun $x = 30$?
 ---
 Kun $x = 6$. Se on mitatulla alueella (interpolointi). Kohdassa $x = 30$ suoraa jatketaan mitatun alueen ulkopuolelle (ekstrapolointi). Silloin tulos on vain arvio.
 ```
@@ -376,7 +384,7 @@ Sovita mittauspisteisiin suora. Määritä suoran yhtälö $T = kt + b$. Päätt
 
 <!-- vaihe -->
 
-**Tunnetut ja kysytty.** Kuvaajassa on kuusi mittauspistettä. Sovitettu suora on piirretty pisteiden joukon keskeltä. Suoralta luetaan kaksi pistettä, jotka ovat kaukana toisistaan: $A = (t_1;\ T_1) = (0\,\text{min};\ 20\,{}^\circ\text{C})$ ja $B = (t_2;\ T_2) = (5{,}0\,\text{min};\ 60\,{}^\circ\text{C})$.
+**Tunnetut ja kysytty.** Kuvaajassa on kuusi mittauspistettä. Sovitettu suora on piirretty silmämääräisesti pisteiden joukon keskeltä. Sen ylä- ja alapuolella on suunnilleen yhtä monta pistettä. Suoralta luetaan kaksi pistettä, jotka ovat kaukana toisistaan: $A = (t_1;\ T_1) = (0\,\text{min};\ 20\,{}^\circ\text{C})$ ja $B = (t_2;\ T_2) = (5{,}0\,\text{min};\ 60\,{}^\circ\text{C})$.
 
 Kysytään kolme asiaa: kulmakerroin $k$, vakiotermi $b$ ja aika $t$, jolla $T = 40\,{}^\circ\text{C}$.
 
