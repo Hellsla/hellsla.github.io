@@ -22,7 +22,7 @@ for v in (50, 100):
     sr, sj, sp, tp = stop(v, 1.0, 9.0)
     a[f"sr-{v}"] = sr                                     # 13,9 m / 27,8 m
     a[f"sj-{v}"] = sj                                     # 10,7 m / 42,9 m
-    a[f"sp-{v}"] = sp                                     # 24,6 m / 70,6 m
+    a[f"sp-{v}"] = sp                                     # 24,6 m / 70,7 m
     a[f"tp-{v}"] = tp                                     # 2,54 s / 4,09 s
 a["sp-ratio"] = a["sp-100"] / a["sp-50"]                  # 2,87: "lähes kolminkertainen"
 a["sj-ratio"] = a["sj-100"] / a["sj-50"]                  # 4,00
