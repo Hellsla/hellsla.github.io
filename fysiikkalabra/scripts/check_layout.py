@@ -32,7 +32,7 @@ In each state it reports:
              narrow column, or an empty strip at the table's right edge (work queue 22, teacher 2026-11-19)
   sidehead   the header or the path over the tasks' side panel (from 1100 px; teacher 2026-12-01): with "Avaa tehtävät teorian
              viereen" open, any header or path control that reaches over the panel, a header link still showing, or
-             Edellinen / Seuraava still with their words; the normal view must keep its links and words (state "side")
+             Edellinen / Seuraava still with their words, or a stage-bar chip under Kuuntele; the normal view must keep its links and words (state "side")
   heading    a stage heading hidden under the sticky navigation after following its link (closed state only)
 A page with the exam mode (the minikoe pages, the practice exam) is checked in two more states, "exam" (started, two tasks chosen, the clock
 bar at the foot of the window) and "exam-ended-*" (ended: the result, then the three states above).
@@ -328,6 +328,11 @@ SIDE = """() => { const out = [], V = (e) => e.checkVisibility(), root = documen
     for (const a of links) if (V(a)) out.push({what: 'sidehead', over: 0, text: `header link "${name(a)}" still shows beside the side panel` });
     for (const l of lbls) if (V(l)) out.push({what: 'sidehead', over: 0, text: `"${name(l)}" shows its word beside the side panel, arrows only` });
     for (const a of document.querySelectorAll('.crumbs .ch-arrows a')) if (!a.getAttribute('aria-label')) out.push({what: 'sidehead', over: 0, text: 'an arrow of the path has no aria-label' });
+    const bar = document.querySelector('nav.toc'), tools = bar && bar.querySelector('.toc-tools');
+    if (bar) {
+      if (bar.scrollWidth > bar.clientWidth + 1) out.push({what: 'sidehead', over: bar.scrollWidth - bar.clientWidth, text: 'the stage bar scrolls sideways beside the side panel: a stage can sit under Kuuntele' });
+      if (tools && V(tools)) { const t = r(tools); for (const a of bar.querySelectorAll(':scope>a')) if (V(a)) { const b = r(a); if (b.right > t.left + 1 && b.left < t.right && b.bottom > t.top && b.top < t.bottom) out.push({what: 'sidehead', over: Math.round(b.right - t.left), text: `stage "${name(a)}" is under Kuuntele` }); } }
+    }
     const h = document.querySelector('header.top'); if (h && h.scrollWidth > h.clientWidth + 1) out.push({what: 'sidehead', over: h.scrollWidth - h.clientWidth, text: 'the header is wider than its column beside the side panel' });
   } else {
     if (innerWidth >= 1152 && links.length && !links.some(V)) out.push({what: 'sidehead', over: 0, text: 'the header links are gone from the normal view' });

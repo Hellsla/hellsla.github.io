@@ -88,6 +88,7 @@ def main():
         # the page as built passes
         css = (SITE / "site.css").read_text()
         cut = re.sub(r"  html\.tasks-split header\.top nav>a\{display:none\}.*?html\.tasks-split \.crumbs \.ch-arrows \.lbl\{display:none\}\n", "", css, flags=re.S)
+        cut = re.sub(r"@media \(min-width:1100px\)\{\n  html\.tasks-split nav\.toc\.has-now\{.*?\n\}\n", "", cut, flags=re.S)   # the stage bar's compact form beside the panel too
         side = tmp / "side"; side.mkdir()
         for f in SITE.iterdir():
             if f.suffix != ".html" and f.name != "site.css" and not f.name.startswith("."): (side / f.name).symlink_to(f)
