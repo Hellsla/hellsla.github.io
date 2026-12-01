@@ -45,7 +45,7 @@ Lämpöenergiaksi muuttuu $500\,\text{kJ} - 120\,\text{kJ} = 380\,\text{kJ}$. En
 ```
 
 ### Joule
-Energian symboli on $E$ ja yksikkö joule, jonka merkki on J. Yksi joule on pieni energia: se on suunnilleen se, mitä tarvitaan noin $0{,}1\,\text{kg}$:n omenan nostamiseen metrin verran. Tässä luvussa joulen suuruus opitaan esimerkkien avulla.
+Energian symboli on $E$ ja yksikkö joule, jonka merkki on J. Yksi joule on pieni energia: se on suunnilleen se, mitä tarvitaan noin $0{,}1\,\text{kg}$:n omenan nostamiseen metrin verran.
 
 <figure class="unit-photo"><img src="pics/fy2/artemis-i-launch.webp" alt="Raketti nousee yöllä laukaisualustalta kirkkaan liekin ja valtavan savupilven saattelemana."><figcaption>Artemis I -raketin laukaisu Floridassa marraskuussa 2022. Polttoaineen kemiallinen energia muuttuu raketin liike-energiaksi, lämpöenergiaksi, valoksi ja ääneksi.</figcaption></figure>
 

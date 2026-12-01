@@ -102,7 +102,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä; samaan energiaan tarv
 **Muunnokset:** Ei tarvita: molemmat energiat on annettu terajouleina, ja yksikkö supistuu.
 **Sijoitus:** $N = 790\,\text{TJ} : 140\,\text{TJ} = 5{,}64$, joten yksiköitä tarvitaan vähintään seuraava kokonaisluku.
 **Vastaus:** Vähintään $6$ yksikköä. Viisi yksikköä tuottaisi vain $5 \cdot 140\,\text{TJ} = 700\,\text{TJ}$, mikä on alle kulutuksen; kuusi tuottaa $6 \cdot 140\,\text{TJ} = 840\,\text{TJ}$. Lukumäärä on kokonaisluku, joten pyöristys merkitseviin numeroihin ei koske sitä.
-**Järkevyys:** Arvio: $800 : 150 \approx 5{,}3$, joten tarvitaan hieman yli viisi, eli kuusi yksikköä. Yksi Olkiluoto 3 kattaa siis noin kuudesosan Suomen sähköstä, mikä on realistinen osuus yhdelle suurelle voimalayksikölle.
+**Järkevyys:** Arvio: $800 : 150 \approx 5{,}3$, joten tarvitaan hieman yli viisi, eli kuusi yksikköä. Yksi Olkiluoto 3 kattaa siis noin kuudesosan Suomen sähköstä, mikä on realistinen osuus yhdelle suurelle voimalayksikölle. Kuusi yksikköä riittää vain keskimäärin: huippukulutuksen ja huoltoseisokkien takia todellisuudessa tarvittaisiin enemmän.
 
 ## fy2-2-L3-02
 **Annettu:** reaktorissa vapautuva energia $E_\text{reaktori} = 370\,\text{TJ}$ ja sähkö $E_\text{sähkö} = 140\,\text{TJ}$ vuorokaudessa; omakotitalon vuoden lämmitys $E_\text{talo} = 72\,\text{GJ}$ (esimerkki)
@@ -226,7 +226,7 @@ $$. Järjestys pienimmästä suurimpaan: omakotitalo, maatila, vesivoimala, kauk
 &3\,200\,000\,\text{GJ} : 70\,\text{GJ} \\
 &\approx 46\,000
 \end{aligned}
-$$ taloa), ja kaikkia energioita ei tarvitse vertailla lukuarvoista, vaan yksiköt on muunnettava.
+$$ taloa), ja lukuarvoja ei voi verrata ennen yksiköiden muuntamista.
 
 ## fy2-2-L3-05
 **Annettu:** ruoan energiat $1{,}4\,\text{MJ}$, $3200\,\text{kJ}$, $650\,\text{kJ}$, $0{,}0042\,\text{GJ}$ ja $900\,\text{kJ}$; kulutus $E_\text{perus} = 10{,}2\,\text{MJ}$ päivässä; kävely $s = 5{,}0\,\text{km}$ päivässä, $250\,\text{kJ/km}$; rasvan energia $37\,\text{MJ/kg}$; aika $30$ vuorokautta
@@ -263,4 +263,4 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 **Muunnokset:** Luettu arvo on suoraan kilojouleina, joten muunnoksia ei tarvita. Tarkistus jouleina: $100\,\text{kJ} = 100 \cdot 1000\,\text{J} = 10^{5}\,\text{J}$.
 **Sijoitus:** $E = 1\,\text{kJ} \cdot 10 \cdot 10 = 100\,\text{kJ}$
 **Vastaus:** Teeveden kiehauttaminen vaatii noin $100\,\text{kJ}$. Tulos on suuruusluokka, koska kuvan energiat ovat suuruusluokkia.
-**Järkevyys:** Kodin vedenkeitin, jonka teho on $2\,\text{kW}$, muuntaa sähköä $2\,\text{kJ}$ sekunnissa, joten $100\,\text{kJ}$ vaatii noin minuutin. Se sopii kupillisen kiehautukseen.
+**Järkevyys:** Kupillinen teetä on noin $0{,}25\,\text{kg}$ vettä. Sen lämmittäminen huoneenlämmöstä kiehumispisteeseen vaatii noin $90\,\text{kJ}$, joten $100\,\text{kJ}$ on oikea suuruusluokka.

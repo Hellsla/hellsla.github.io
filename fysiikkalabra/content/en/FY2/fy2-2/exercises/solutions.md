@@ -102,7 +102,7 @@ $$. The energy of lightning is large, but it is released in an instant; the same
 **Conversions:** Not needed: both energies are given in terajoules, and the unit cancels.
 **Substitution:** $N = 790\,\text{TJ} : 140\,\text{TJ} = 5.64$, so at least the next whole number of units is needed.
 **Answer:** At least $6$ units. Five units would produce only $5 \cdot 140\,\text{TJ} = 700\,\text{TJ}$, which is less than the consumption; six produce $6 \cdot 140\,\text{TJ} = 840\,\text{TJ}$. The number is a whole number, so rounding to significant figures does not apply to it.
-**Reasonableness:** Estimate: $800 : 150 \approx 5.3$, so a little over five are needed, that is, six units. One Olkiluoto 3 therefore covers about a sixth of Finland's electricity, which is a realistic share for one large power plant unit.
+**Reasonableness:** Estimate: $800 : 150 \approx 5.3$, so a little over five are needed, that is, six units. One Olkiluoto 3 therefore covers about a sixth of Finland's electricity, which is a realistic share for one large power plant unit. Six units suffice only on average: because of peak demand and maintenance outages, more would be needed in practice.
 
 ## fy2-2-L3-02
 **Given:** energy released in the reactor $E_\text{reactor} = 370\,\text{TJ}$ and electricity $E_\text{electric} = 140\,\text{TJ}$ per day; heating a detached house for a year $E_\text{house} = 72\,\text{GJ}$ (an example)
@@ -269,4 +269,4 @@ $$, so $E_\text{food} = 10.35\,\text{MJ}$. The use is $E_\text{use} = 10.2\,\tex
 **Conversions:** The value read is directly in kilojoules, so no conversions are needed. Check in joules: $100\,\text{kJ} = 100 \cdot 1000\,\text{J} = 10^{5}\,\text{J}$.
 **Substitution:** $E = 1\,\text{kJ} \cdot 10 \cdot 10 = 100\,\text{kJ}$
 **Answer:** Boiling the tea water takes about $100\,\text{kJ}$. The result is an order of magnitude, because the energies in the figure are orders of magnitude.
-**Reasonableness:** A home kettle of power $2\,\text{kW}$ converts $2\,\text{kJ}$ of electricity every second, so $100\,\text{kJ}$ takes about a minute. That fits boiling a cup.
+**Reasonableness:** A cup of tea is about $0.25\,\text{kg}$ of water. Heating it from room temperature to boiling takes about $90\,\text{kJ}$, so $100\,\text{kJ}$ is the right order of magnitude.

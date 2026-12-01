@@ -342,7 +342,7 @@
     {
       "id": "fy2-2-L3-05",
       "level": 3,
-      "text": "Henkilön päivän ruoan energia on taulukossa. Hän kuluttaa päivässä perusaineenvaihduntaan ja arkitoimiin $10{,}2\\,\\text{MJ}$ ja lisäksi kävelee joka päivä $5{,}0\\,\\text{km}$, mikä kuluttaa energiaa $250\\,\\text{kJ}$ kilometriä kohti.\n\nYlimääräinen tai puuttuva energia varastoituu kehoon rasvana tai kuluu rasvasta, ja yhdessä rasvakilossa on kemiallista energiaa $37\\,\\text{MJ}$.\n\nKuinka paljon rasvaa kuluu $30$ vuorokauden aikana, jos tilanne pysyy samana? Anna vastaus kilogrammoina. Perustele energian säilymisen avulla, mihin kuluva rasva muuttuu.",
+      "text": "Henkilön päivän ruoan energia on taulukossa. Hän kuluttaa päivässä perusaineenvaihduntaan ja arkitoimiin $10{,}2\\,\\text{MJ}$ ja lisäksi kävelee joka päivä $5{,}0\\,\\text{km}$, mikä kuluttaa energiaa $250\\,\\text{kJ}$ kilometriä kohti.\n\nYlimääräinen tai puuttuva energia varastoituu kehoon rasvana tai kuluu rasvasta, ja yhdessä kilossa puhdasta rasvaa on kemiallista energiaa $37\\,\\text{MJ}$.\n\nKuinka paljon rasvaa kuluu $30$ vuorokauden aikana, jos tilanne pysyy samana? Anna vastaus kilogrammoina. Perustele energian säilymisen avulla, mihin kuluva rasva muuttuu.",
       "kind": [
         "data",
         "model",
