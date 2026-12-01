@@ -59,115 +59,106 @@
 ## fy9-koe-s2
 
 ### a)
-**Kysytty:** miksi mitataan kymmenen jakson kesto eikä yhden
-**Periaate:** Käsin ajanotossa kellon käynnistys ja pysäytys myöhästyvät tai aikaistuvat reaktioajan verran. Virhe syntyy alussa ja lopussa, ei jokaisessa jaksossa.
-**Mallivastaus:** Käsin ajanoton epävarmuus on noin $0{,}2\,\text{s}$, mikä on yhden noin $1\,\text{s}$:n jakson ajasta jopa $20\,\%$. Kun mitataan kymmenen jakson kesto, sama epävarmuus jakautuu kymmenelle jaksolle: jaksonajan epävarmuus on noin $0{,}02\,\text{s}$ ja suhteellinen epävarmuus kymmenesosa. Lisäksi pitkästä ajasta on helpompi huomata, jos kello käynnistyi väärällä hetkellä.
+**Kysytty:** miksi mittaukseen valittiin konstantaanilanka eikä kuparilanka
+**Periaate:** Langan resistanssi $R = \rho\,\tfrac{L}{A}$ on sitä suurempi, mitä suurempi on aineen resistiivisyys $\rho$. Mitattavan resistanssin pitää olla selvästi suurempi kuin kosketusresistanssi ja mittarien erotuskyky.
+**Mallivastaus:** Konstantaanin resistiivisyys on noin $5\cdot 10^{-7}\,\Omega\cdot\text{m}$, noin 30 kertaa kuparin ($\approx 1{,}7\cdot 10^{-8}\,\Omega\cdot\text{m}$). Samanpaksuisen $0{,}2$–$1{,}2\,\text{m}$ pitkän langan resistanssi on siksi konstantaanilla muutaman ohmin, mutta kuparilla vain noin $0{,}02$–$0{,}1\,\Omega$. Kuparilangan resistanssi hukkuisi pihtien ja johtojen kosketusresistanssiin sekä mittarien erotuskykyyn. Lisäksi konstantaanin resistiivisyys muuttuu lämpötilan mukana hyvin vähän, joten virran aiheuttama lämpeneminen ei muuta lukemia. Kuparilangan resistiivisyys sen sijaan kasvaa lämpötilan noustessa.
 
 ### b)
 **Kysytty:** kuvaaja, jonka pisteet asettuvat suoralle, ja siihen sovitettu suora
-**Kuvaaja:** Heilurin jaksonaika on pienillä poikkeamilla $T = 2\pi\sqrt{\tfrac{l}{g}}$, joten $T^2 = \tfrac{4\pi^2}{g}\,l$: jaksonajan neliö on verrannollinen heilurin pituuteen. Siksi pystyakselille valitaan $T^2$ ja vaaka-akselille $L$. Taulukosta lasketaan ensin $T = \tfrac{t_{10}}{10}$ ja sitten $T^2$: esimerkiksi $L = 0{,}200\,\text{m}$, $T = 0{,}933\,\text{s}$, $T^2 = 0{,}870\,\text{s}^2$ ja $L = 0{,}950\,\text{m}$, $T = 1{,}972\,\text{s}$, $T^2 = 3{,}889\,\text{s}^2$.
+**Kuvaaja:** Tasapaksun langan resistanssi on $R = \rho\,\tfrac{L}{A}$. Kun aine ($\rho$) ja poikkipinta-ala ($A$) pysyvät samoina, $R$ on verrannollinen pituuteen $L$ ja kuvaaja on suora. Siksi pystyakselille valitaan $R$ (yksikkö $\Omega$) ja vaaka-akselille $L$ (yksikkö $\text{m}$). Kuusi pistettä merkitään taulukon arvoilla, esimerkiksi $(0{,}200\,\text{m};\ 0{,}91\,\Omega)$ ja $(1{,}200\,\text{m};\ 3{,}38\,\Omega)$.
 
-<svg data-fig="fy9-koe-s2-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: heilahdusjakson neliö T² neliösekunteina langan pituuden L funktiona metreinä. Kuusi mittauspistettä pituuksilla 0,200–0,950 m nousee suoraan. Pisteisiin on sovitettu suora, joka leikkaa pystyakselin hieman origon yläpuolella, noin arvossa 0,06 s². Suoralta on luettu kaksi pistettä katkoviivoin: (0,100 m; 0,46 s²) ja (0,900 m; 3,68 s²). Kulmakerroin on noin 4,03 s²/m." style="max-width:100%;font-size:24px">
-  <line x1="129" y1="380" x2="129" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="168" y1="380" x2="168" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="207" y1="380" x2="207" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="246" y1="380" x2="246" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+<svg data-fig="fy9-koe-s2-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: vastuslangan resistanssi R ohmeina langan pituuden L funktiona metreinä. Kuusi mittauspistettä pituuksilla 0,200–1,200 m nousee suoraan. Pisteisiin on sovitettu suora, joka leikkaa pystyakselin origon yläpuolella, noin arvossa 0,4 Ω. Suoralta on luettu kaksi pistettä katkoviivoin: (0,200 m; 0,91 Ω) ja (1,000 m; 2,90 Ω). Kulmakerroin on noin 2,49 Ω/m." style="max-width:100%;font-size:24px">
+  <line x1="155" y1="380" x2="155" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="220" y1="380" x2="220" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="285" y1="380" x2="285" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="324" y1="380" x2="324" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="363" y1="380" x2="363" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="402" y1="380" x2="402" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="441" y1="380" x2="441" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="350" y1="380" x2="350" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="415" y1="380" x2="415" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="480" y1="380" x2="480" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="344.5" x2="480" y2="344.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="309" x2="480" y2="309" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="273.5" x2="480" y2="273.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="238" x2="480" y2="238" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="202" x2="480" y2="202" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="166.5" x2="480" y2="166.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="131" x2="480" y2="131" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="95.5" x2="480" y2="95.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="340" x2="480" y2="340" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="300" x2="480" y2="300" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="260" x2="480" y2="260" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="220" x2="480" y2="220" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="180" x2="480" y2="180" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="140" x2="480" y2="140" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="100" x2="480" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="90" y1="60" x2="480" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="89" y1="380" x2="494" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M506,380 L493,386 L493,374 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="90" y1="381" x2="90" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M90,34 L96,47 L84,47 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <line x1="129" y1="380" x2="129" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="168" y1="380" x2="168" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="145.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}2$</div></foreignObject>
-  <line x1="207" y1="380" x2="207" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="246" y1="380" x2="246" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="223.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}4$</div></foreignObject>
+  <line x1="155" y1="380" x2="155" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="132.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}2$</div></foreignObject>
+  <line x1="220" y1="380" x2="220" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="197.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}4$</div></foreignObject>
   <line x1="285" y1="380" x2="285" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="324" y1="380" x2="324" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="301.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}6$</div></foreignObject>
-  <line x1="363" y1="380" x2="363" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="402" y1="380" x2="402" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="379.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}8$</div></foreignObject>
-  <line x1="441" y1="380" x2="441" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="262.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}6$</div></foreignObject>
+  <line x1="350" y1="380" x2="350" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="327.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}8$</div></foreignObject>
+  <line x1="415" y1="380" x2="415" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="392.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1{,}0$</div></foreignObject>
   <line x1="480" y1="380" x2="480" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="457.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1{,}0$</div></foreignObject>
-  <line x1="83" y1="344.5" x2="90" y2="344.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="83" y1="309" x2="90" y2="309" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="58" y="294.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
-  <line x1="83" y1="273.5" x2="90" y2="273.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="83" y1="238" x2="90" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="58" y="223.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
-  <line x1="83" y1="202" x2="90" y2="202" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="83" y1="166.5" x2="90" y2="166.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="58" y="152" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$3$</div></foreignObject>
-  <line x1="83" y1="131" x2="90" y2="131" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="83" y1="95.5" x2="90" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="58" y="81" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$4$</div></foreignObject>
+  <foreignObject x="457.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1{,}2$</div></foreignObject>
+  <line x1="83" y1="340" x2="90" y2="340" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="83" y1="300" x2="90" y2="300" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="58" y="285.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="83" y1="260" x2="90" y2="260" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="83" y1="220" x2="90" y2="220" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="58" y="205.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="83" y1="180" x2="90" y2="180" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="83" y1="140" x2="90" y2="140" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="58" y="125.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$3$</div></foreignObject>
+  <line x1="83" y1="100" x2="90" y2="100" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="83" y1="60" x2="90" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="58" y="45.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$4$</div></foreignObject>
   <foreignObject x="60" y="385.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="512" y="365.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$L\ (\text{m})$</div></foreignObject>
-  <foreignObject x="80" y="3.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T^2\ (\text{s}^2)$</div></foreignObject>
-  <polyline points="90,375.5 480,89.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <line x1="129" y1="347" x2="129" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="90" y1="347" x2="129" y2="347" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <circle cx="129" cy="347" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="441" y1="118" x2="441" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="90" y1="118" x2="441" y2="118" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <circle cx="441" cy="118" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="168" cy="318" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="226.5" cy="276" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="285" cy="232" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="343.5" cy="188.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="402" cy="147.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="460.5" cy="103.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="143" y="346.5" width="188" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0{,}100\,\text{m};\ 0{,}46\,\text{s}^2)$</span></div></foreignObject>
-  <foreignObject x="239" y="76" width="188" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0{,}900\,\text{m};\ 3{,}68\,\text{s}^2)$</span></div></foreignObject>
-  <foreignObject x="305.5" y="259" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 4{,}03\,\tfrac{\text{s}^2}{\text{m}}$</span></div></foreignObject>
+  <foreignObject x="80" y="3.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R\ (\Omega)$</div></foreignObject>
+  <polyline points="90,347.5 480,108.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="155" y1="307" x2="155" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="90" y1="307" x2="155" y2="307" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="155" cy="307" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="415" y1="148" x2="415" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="90" y1="148" x2="415" y2="148" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="415" cy="148" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="155" cy="307" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="220" cy="269.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="285" cy="225.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="350" cy="189" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="415" cy="146.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="480" cy="109.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="169" y="332" width="178" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0{,}200\,\text{m};\ 0{,}91\,\Omega)$</span></div></foreignObject>
+  <foreignObject x="223" y="106" width="178" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(1{,}000\,\text{m};\ 2{,}90\,\Omega)$</span></div></foreignObject>
+  <foreignObject x="242" y="285.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 2{,}49\,\tfrac{\Omega}{\text{m}}$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet asettuvat suoralle, joten $T^2$ riippuu lineaarisesti pituudesta, kuten heilurin malli ennustaa. Suora sovitetaan pisteiden lomitse eikä sitä pakoteta origon kautta, koska ei ole varmaa, että mitattu $L$ on heilurin todellinen pituus. Suora leikkaa pystyakselin hieman origon yläpuolella. Kuvaajaohjelmalla sovite on $T^2 \approx 4{,}03\,\tfrac{\text{s}^2}{\text{m}} \cdot L + 0{,}062\,\text{s}^2$.
+**Mallivastaus:** Pisteet asettuvat suoralle, joten $R$ riippuu lineaarisesti pituudesta, kuten malli ennustaa. Suora sovitetaan pisteiden lomitse niin, että pisteitä jää sen molemmin puolin. Sitä ei pakoteta origon kautta, koska aineisto ei sitä vaadi: suora leikkaa pystyakselin origon yläpuolella. Kuvaajaohjelmalla sovite on $R \approx 2{,}49\,\tfrac{\Omega}{\text{m}} \cdot L + 0{,}41\,\Omega$.
 
 ### c)
-**Annettu:** b-kohdan sovitettu suora $T^2$ pituuden $L$ funktiona
-**Kysytty:** putoamiskiihtyvyys $g$
-**Periaate:** Heilurin mallin mukaan $T^2 = \tfrac{4\pi^2}{g}\,l$, joten suoran kulmakerroin on $\tfrac{4\pi^2}{g}$. Kulmakerroin luetaan sovitetulta suoralta eikä yksittäisistä pisteistä, koska suora kokoaa kaikkien mittausten tiedon.
-**Kuvaajan lukeminen:** Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä: $(0{,}100\,\text{m};\ 0{,}46\,\text{s}^2)$ ja $(0{,}900\,\text{m};\ 3{,}68\,\text{s}^2)$. Kulmakerroin on $k = \tfrac{\Delta (T^2)}{\Delta L}$.
-**Kaava:** $k = \dfrac{4\pi^2}{g}$, josta $g = \dfrac{4\pi^2}{k}$
-**Muunnokset:** Ei tarvita: pituudet ovat metreinä ja ajat sekunteina, joten $k$ on yksikössä $\tfrac{\text{s}^2}{\text{m}}$ ja $g$ yksikössä $\text{m/s}^2$.
-**Sijoitus:** $k = \dfrac{3{,}68\,\text{s}^2 - 0{,}46\,\text{s}^2}{0{,}900\,\text{m} - 0{,}100\,\text{m}} = \dfrac{3{,}22\,\text{s}^2}{0{,}800\,\text{m}} = 4{,}025\,\tfrac{\text{s}^2}{\text{m}}$ ja $g = \dfrac{4\pi^2}{4{,}025\,\text{s}^2/\text{m}} = 9{,}808\,\text{m/s}^2$
-**Vastaus:** $g \approx 9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska suoralta luettu arvo $0{,}46\,\text{s}^2$ on kahden numeron tarkkuudella ja lukemisen epävarmuus on alla vielä arvioitu.
-**Järkevyys:** Tulos on lähellä arvoa $9{,}81\,\text{m/s}^2$. Ero on pienempi kuin lukemisen epävarmuus. Kuvaajan lukemisen epävarmuus, noin $\pm 0{,}05\,\text{s}^2$ kummassakin pisteessä, muuttaa tulosta enintään noin $\pm 0{,}3\,\text{m/s}^2$.
+**Annettu:** b-kohdan sovitettu suora $R$ pituuden $L$ funktiona; halkaisija $d = 0{,}50\,\text{mm}$
+**Kysytty:** langan resistiivisyys $\rho$
+**Periaate:** Mallin $R = \rho\,\tfrac{L}{A}$ mukaan suoran kulmakerroin on $k = \tfrac{\rho}{A}$. Kulmakerroin luetaan sovitetulta suoralta eikä yksittäisistä pisteistä, koska suora kokoaa kaikkien mittausten tiedon.
+**Kuvaajan lukeminen:** Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä: $(0{,}200\,\text{m};\ 0{,}91\,\Omega)$ ja $(1{,}000\,\text{m};\ 2{,}90\,\Omega)$. Kulmakerroin on $k = \tfrac{\Delta R}{\Delta L}$.
+**Kaava:** $k = \dfrac{\rho}{A}$, josta $\rho = kA$, ja ympyräpoikkileikkauksen alalla $A = \dfrac{\pi d^2}{4}$ saadaan $\rho = k\,\dfrac{\pi d^2}{4}$
+**Muunnokset:** $d = 0{,}50\,\text{mm} = 0{,}50\cdot 10^{-3}\,\text{m}$, joten $A = \dfrac{\pi\,(0{,}50\cdot 10^{-3}\,\text{m})^2}{4} = 1{,}963\cdot 10^{-7}\,\text{m}^2$.
+**Sijoitus:** $k = \dfrac{2{,}90\,\Omega - 0{,}91\,\Omega}{1{,}000\,\text{m} - 0{,}200\,\text{m}} = \dfrac{1{,}99\,\Omega}{0{,}800\,\text{m}} = 2{,}49\,\tfrac{\Omega}{\text{m}}$ ja $\rho = 2{,}49\,\tfrac{\Omega}{\text{m}} \cdot 1{,}963\cdot 10^{-7}\,\text{m}^2 = 4{,}89\cdot 10^{-7}\,\Omega\cdot\text{m}$
+**Vastaus:** $\rho \approx 4{,}9\cdot 10^{-7}\,\Omega\cdot\text{m}$, kaksi merkitsevää numeroa, koska halkaisija on annettu kahdella numerolla. Yksikkö: $\tfrac{\Omega}{\text{m}}\cdot\text{m}^2 = \Omega\cdot\text{m}$.
+**Järkevyys:** Tulos on lähellä luvun *Resistanssi ja Ohmin laki* taulukon konstantaaniarvoa $5{,}0\cdot 10^{-7}\,\Omega\cdot\text{m}$: ero on noin $2\,\%$, ja se mahtuu kuvaajan lukemisen epävarmuuteen. Suuruusluokka sopii seosmetallille: se on moninkertainen kuparin arvoon verrattuna.
 
 ### d)
 **Kysytty:** miksi suora ei kulje origon kautta ja vaikuttaako se c-kohdan tulokseen
-**Periaate:** Mallissa $l$ on heilurin pituus ripustuspisteestä punnuksen massakeskipisteeseen. Jos $L$ poikkeaa siitä vakiomäärän, suora siirtyy mutta sen kulmakerroin ei muutu.
-**Mallivastaus:** Suora leikkaa pystyakselin noin arvossa $0{,}06\,\text{s}^2$, ja jatkettuna se leikkaa $L$-akselin noin kohdassa $L \approx -1{,}5\,\text{cm}$. Syy on mittaustavassa: $L$ on mitattu punnuksen yläpintaan, mutta heilurin pituus ulottuu punnuksen keskipisteeseen. Jokainen pituus on siis punnuksen säteen, noin $1{,}5\,\text{cm}$, verran liian lyhyt. Virhe on systemaattinen ja yhtä suuri jokaisessa mittauksessa, joten se siirtää kaikkia pisteitä yhtä paljon vasemmalle. Kulmakerroin ei muutu, joten c-kohdan tulos on luotettava. Jos $g$ laskettaisiin yksittäisestä pisteestä kaavalla $g = \tfrac{4\pi^2 L}{T^2}$, tulos olisi liian pieni: lyhyimmällä langalla noin $9{,}1\,\text{m/s}^2$. Kulmakertoimen käyttö poistaa tämän virheen.
+**Periaate:** Pihtien ja johtojen kosketusresistanssi $R_0$ on sarjassa langan kanssa, joten mitattu resistanssi on $R = R_0 + \rho\,\tfrac{L}{A}$. Vakio $R_0$ siirtää suoraa mutta ei muuta sen kulmakerrointa.
+**Mallivastaus:** Suora leikkaa $R$-akselin noin arvossa $0{,}4\,\Omega$, vaikka lyhyen langan resistanssin pitäisi lähestyä nollaa. Syy on mittausjärjestelyssä: pihtien kosketukset ja liitosjohdot lisäävät jokaiseen lukemaan saman resistanssin. Virhe on systemaattinen ja yhtä suuri jokaisessa mittauksessa, joten se nostaa kaikkia pisteitä yhtä paljon. Kulmakerroin ei muutu, joten c-kohdan tulos on luotettava. Jos $\rho$ laskettaisiin yksittäisestä suhteesta $\rho = \tfrac{RA}{L}$, tulos olisi liian suuri: lyhimmällä langalla noin $8{,}9\cdot 10^{-7}\,\Omega\cdot\text{m}$. Kulmakertoimen käyttö poistaa tämän virheen.
 
 ### Yleisiä virheitä
-- Kuvaajaksi piirretään $T$ pituuden $L$ funktiona ja pisteisiin sovitetaan suora, vaikka pisteet ovat käyrällä.
-- $t_{10}$ korotetaan toiseen ja jaetaan vain kymmenellä eikä sadalla, jolloin $T^2$ on kymmenen kertaa liian suuri.
-- Suora pakotetaan origon kautta, jolloin kulmakerroin ja $g$ muuttuvat.
-- Kulmakerroin lasketaan kahdesta vierekkäisestä mittauspisteestä tai luetaan yhdestä pisteestä jakamalla $T^2 : L$.
+- Poikkipinta-alaksi otetaan $\pi d^2$ tai $\pi d$, tai halkaisijaa ei muunneta millimetreistä metreiksi, jolloin tulos on väärän suuruinen.
+- Kuvaajaan sovitetaan suora origon kautta, jolloin kulmakerroin ja $\rho$ muuttuvat.
+- Kulmakerroin lasketaan kahdesta vierekkäisestä mittauspisteestä tai luetaan yhdestä pisteestä jakamalla $R : L$.
+- Kulmakerroin $k$ ja resistiivisyys $\rho$ sekoitetaan: $\rho = k$ ilman poikkipinta-alaa.
 - d-kohdassa poikkeamaa selitetään satunnaisilla virheillä, vaikka kaikki pisteet ovat siirtyneet samaan suuntaan.
 
 ### Hyväksytään myös
-- b-kohdassa kuvaaja $(T^2, L)$ eli akselit toisin päin: silloin kulmakerroin on $\tfrac{g}{4\pi^2}$ ja $g = 4\pi^2 k$.
-- c-kohdassa kuvaajaohjelman sovitteen kulmakerroin $4{,}03\,\tfrac{\text{s}^2}{\text{m}}$; tuloksiksi hyväksytään $9{,}6$–$10{,}0\,\text{m/s}^2$, kun lukeminen on näytetty.
+- b-kohdassa kuvaaja $(R, L)$ eli akselit toisin päin: silloin kulmakerroin on $\tfrac{A}{\rho}$ ja $\rho = \tfrac{A}{k}$.
+- c-kohdassa kuvaajaohjelman sovitteen kulmakerroin $2{,}49\,\tfrac{\Omega}{\text{m}}$; tuloksiksi hyväksytään $4{,}7$–$5{,}1\cdot 10^{-7}\,\Omega\cdot\text{m}$, kun lukeminen on näytetty.
 
 ## fy9-koe-s3
 
