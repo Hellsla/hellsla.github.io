@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4b435403c5d88a78
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from a1cac1a76ad996ac base 08d90eab0b
+CONTENT-HASH: 542912f806b1412c
 
 ## Blocking
-- none (the earlier blocking issue is fixed: L3-01 Sijoitus now uses ΔE and E_perille, the symbols its Kaava defines, and the E_sent symbol is gone).
+- none
 
 ## Polish
-- L3-01 Sijoitus starts on a new line after "**Sijoitus:**"; keeping it on the same line matches the other fields.
+- none
 
 ## Checked
-- L3-01: Kaava ΔE = E_perille(1/η1 − 1/η2); substitution 600 MWh(1/0,910 − 1/0,940) = 659,3 − 638,3 = 21,0 MWh, answer unchanged and followable.
-- Every rewritten Kaava starts from η = E_perille/E_lähtö, E_lähtö = E_perille + E_häviö, P = E/t or E = Pt, and substitutes into the last symbolic form (L1-01, L1-03, L2-02, L2-04, L2-07, L3-02, L3-04, L3-05).
-- Long Vastaus and Järkevyys blocks split by idea; content and order intact.
-- Answers 150 MWh, 1200 kWh, 66 taloa, 4,8 %, 21 MWh unchanged.
+- L2-06 (idealised model values) and L3-04 (network loss stays 9,0 % after the improvement) now state the assumption the solution relies on; the L3-04 solution flags the plant saving as a model result, which repairs a real-world trap.
+- L2-10 reduced to a) power difference vs net import, b) energy in GWh, c) shares; the removed explain parts leave a data task of two steps, level 2 fits; the field still takes part b); part letters in Kaava and solution updated (d to c) consistently.
+- Solution of L2-10 is shorter but complete: given, principle, formula, conversions, substitution, answer with figures, reasonableness.
+- Numbers: 75 to 49 is -35 %, 820 to 430 is -48 %; 262-210 = 52 MW (0,45 %); shares 0,491 and 0,229 correct.

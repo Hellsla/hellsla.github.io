@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a087415b76d715f9
-SCOPE: delta numbers,reflow,teacher-figure,wording from d678f4eb5ef3254a base 08d90eab0b
+CONTENT-HASH: 2c1f58913733f14a
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- solutions.md L1-explanation (spring heat-loss task) — "häviö pienenee ... noin 35 %, mutta syötetty energia pienenee ... noin 48 %, koska" reads as a contrast but is two parallel facts, so the because-clause is unclear — write: "häviö pienenee noin 35 %, syötetty energia noin 48 %, joten häviö on suurempi osuus pienemmästä energiasta."
 
 ## Checked
-- Round-1 Blocking fixed: heating-network saving task now uses only E_lähtö,1/2 in the Kaava and a symbolic-first Sijoitus chain E_perille(1/eta_1 - 1/eta_2); no undefined or English symbols remain.
-- Other Kaava lines start from eta = E_perille/E_lähtö, P = E/t, E_lähtö = E_perille + E_häviö and combine symbolically; Sijoitus is one chain from the last symbolic form; answers unchanged.
-- Sankey difference task: (p_kl - p_s) E_lähtö = 12,5 MWh consistent with the teacher-approved figure (9 % and 4 %).
-- Long Vastaus blocks split into short paragraphs; content identical.
+- L2-06 (idealised model values) and L3-04 (network loss stays 9,0 % after the improvement) now state the assumption the solution relies on; the L3-04 solution flags the plant saving as a model result, which repairs a real-world trap.
+- L2-10 reduced to a) power difference vs net import, b) energy in GWh, c) shares; the removed explain parts leave a data task of two steps, level 2 fits; the field still takes part b); part letters in Kaava and solution updated (d to c) consistently.
+- Solution of L2-10 is shorter but complete: given, principle, formula, conversions, substitution, answer with figures, reasonableness.
+- Numbers: 75 to 49 is -35 %, 820 to 430 is -48 %; 262-210 = 52 MW (0,45 %); shares 0,491 and 0,229 correct.

@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c490387b34b31487
+CONTENT-HASH: 756ea700a7be168e
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- solutions.md spring heat-loss explanation — "by about 35 %, but the energy fed in decreases by about 48 %, because" has a stray "but" — write: "the loss decreases by about 35 % and the energy fed in by about 48 %, so the loss is a greater share of a smaller energy."
 
 ## Checked
-- "internal energy" no longer appears anywhere in the en exercise set (grep of solutions.md and exercises.json: no hits).
-- Former sites now read "thermal energy" (solutions.md:149, 281, 284; exercises.json:67, 233); each sentence is still correct and keeps the chain energy -> thermal energy of the conductors -> heat to the surroundings.
-- This matches MAOL's "lämpöenergia" in FY2 and keeps FY3's internal energy out of FY2 scope.
-- Feedback in exercises.json:67 and 233 still repairs the misconception (the cause of the loss is the heating current, not the duration of the transfer).
-- Wording-only change: no number, formula, unit or answer changed; the levels, staging and solutions I passed earlier are unaffected.
-- Hash is unchanged at start and end: c490387b34b31487.
+- L2-06 (idealised model values) and L3-04 (network loss stays 9,0 % after the improvement) now state the assumption the solution relies on; the L3-04 solution flags the plant saving as a model result, which repairs a real-world trap.
+- L2-10 reduced to a) power difference vs net import, b) energy in GWh, c) shares; the removed explain parts leave a data task of two steps, level 2 fits; the field still takes part b); part letters in Kaava and solution updated (d to c) consistently.
+- Solution of L2-10 is shorter but complete: given, principle, formula, conversions, substitution, answer with figures, reasonableness.
+- Numbers: 75 to 49 is -35 %, 820 to 430 is -48 %; 262-210 = 52 MW (0,45 %); shares 0,491 and 0,229 correct.
