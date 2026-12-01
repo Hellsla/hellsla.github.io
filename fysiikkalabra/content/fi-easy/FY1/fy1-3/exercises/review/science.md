@@ -1,19 +1,18 @@
 VERDICT: FAIL
-CONTENT-HASH: 5b7ee3b60cbafcf2
+CONTENT-HASH: 43c25fc0f0996ddb
 
 ## Blocking
-- exercises.json:313 and solutions.md:224 (fy1-3-L2-08) — A: "yli viisinkertainen" is wrong for the heavy ball. Its range is 14,5 − 14,2 = 0,3 s, and 0,3 s / 0,06 s = 5,0, which is exactly five, not more. The light ball gives 0,4/0,06 ≈ 6,7. — Write "vähintään viisinkertainen", or "noin 5–7-kertainen", in both places.
-- solutions.md:105 and exercises.json:331 (fy1-3-L3-01) — A: the rounding is justified by the wrong datum. The error −0,06 s is a difference that is known to hundredths, so it has one significant figure, not two "kuten viiveissä". A student who rounds by that figure gets −2 %, which is 17 % from −1,714, so tolerance 0,03 rejects it. — Choose one fix. Either justify −1,7 % by treating the delays as exact ("viiveet ovat joka kerralla täsmälleen samat", so 3,44 s limits the answer) and say so in the task, or accept −2 % by widening the tolerance and changing the Vastaus line to match.
+- solutions.md:105 (fy1-3-L3-01) — A: the rounding is still justified by the wrong datum. The answer is given to two significant figures "koska lukema 3,44 s ja oikea aika 3,50 s on annettu sadasosasekunnin tarkkuudella". But the limiting datum is Δt_sys = −0,06 s, a difference of two hundredths readings with one significant figure. Its ±0,01 s makes the ratio uncertain by about 15 %. The times 3,44 s and 3,50 s have three significant figures and do not limit the answer. Tolerance 0,17 now accepts −2 % (deviation 0,167), so no student is rejected, but the stated reason teaches the wrong rule in the chapter on measurement reliability. — Write the Vastaus line as: "$-1{,}714\,\% \approx -2\,\%$. Virhe $-0{,}06\,\text{s}$ on kahden lukeman erotus, ja siinä on vain yksi merkitsevä numero, joten tulos ilmoitetaan yhdellä merkitsevällä numerolla. Myös $-1{,}7\,\%$ kelpaa." Alternatively, keep −1,7 % and give a true reason, for example that the delays are exact and the answer is rounded to two figures for comparison.
 
 ## Polish
 
 ## Checked
-- One script recomputed the changed answers with my own formulas and compared them with answers.py and the json. They agree:
-  - L3-01: reading = true − τ₁ + τ₂, so the error is −0,06 s, the true time is 3,50 s and the relative error is −1,714 %.
-  - L3-03: 80,5 mm = 8,05 cm and 0,0809 m = 8,09 cm; the mean is 8,06 cm, the systematic error 0,06 cm, the half range 0,025 cm, and the ratio 2,4 ("noin kaksi kertaa").
-  - L3-06: t = s/c = 2,435 ms; 60 ns / t = 0,00246 %; c·Δt ≈ 18 m.
-- L3-01 sign and mechanism: starting late shortens the reading and stopping late lengthens it; the check 3,50 s → 3,44 s is right.
-- L3-03 b): "systemaattinen virhe selvästi hajontaa suurempi" is right; the corrected readings 7,98–8,03 cm are right; the unit conversions match the lesson's "Yleinen virhekäsitys" (convert units before averaging).
-- L2-08: the full ranges (0,4 s and 0,3 s) and the sums 71,5 s and 71,8 s match the data table. The conclusion "ei osoita, ei todista samuutta" follows the guardrails, and exactly one option is correct.
-- OPERA task moved from L2-09 to L3-06: the text, the answer (0.002464 %) and the solution are unchanged. Level counts are 9/8/6 (23 in all), above the minimums.
-- Hash 5b7ee3b60cbafcf2 was the same at the start and at the end.
+- One script recomputed the changed answers with my own formulas and compared them with answers.py and the json:
+  - L3-01: the error is 0,12 − 0,18 = −0,06 s and the true time is 3,44 + 0,06 = 3,50 s, so the relative error is −1,714 %. This matches answers.py and answer −1.714, and the tolerance of 0.17 (relative) accepts −2 %.
+  - L3-03: 80,5 mm = 8,05 cm and 0,0809 m = 8,09 cm. The mean is 8,06 cm and the systematic error is 0,06 cm. The half-range is 0,025 cm, and the ratio of 2,4 makes "noin kaksi kertaa… selvästi hajontaa suurempi" right.
+  - L3-06: t = s/c = 2,435 ms and Δt/t = 0,002464 %, which matches.
+- L3-01: the sign mechanism (a late start shortens the reading, a late stop lengthens it), the symbolic chain t_oikea = t_lukema − Δt_sys, and the check 3,50 s → 3,44 s are right.
+- L2-08, previous blocking item fixed: the table sums are 71,5 s and 71,8 s, and the ranges are 0,4 s and 0,3 s, which is 6,7 and 5,0 times the 0,06 s difference. "Vähintään viisinkertainen" is now exact in both exercises.json:313 and solutions.md:224.
+- L2-08 text: the added instruction to compare the difference with the series' spread is backed by the data table, and exactly one option is correct.
+- L2-09 → L3-06: the text, answer, tolerance and solution heading moved unchanged. No orphan id remains in answers.py or exercises.json. Level counts are 9/8/6 (23 in all), above the minimums of 5/4/3 and 20.
+- Hash 43c25fc0f0996ddb (`--exercises --lang fi-easy`) was the same at the start and at the end.

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cc877d97eaeda3a6
+CONTENT-HASH: dfd0545b233d86f9
 
 ## Blocking
 
 ## Polish
-- lesson.md:121 — "Hajonta on sama asia kuin satunnaisvirheen suuruus" still runs together the spread and the error that causes it (C-level, carried from the previous report) — "Hajonta kertoo satunnaisvirheen suuruudesta".
+- inquiry.json:283 and :291 — the hint and the solution now quote $0{,}085\,\text{s}$. The experiment table prints the value with `toPrecision(3)` as $0{,}0850$, so the student reads "0,0850" in the table, while the sim readout shows 0,085. The value and the ratio are unchanged, and the sentence "vaikka taulukko näyttää kolme numeroa" still describes the table correctly. A student may still wonder why the hint and the table differ — consider "Riveiltä 0,525 s ja 0,0850 s" in the hint, or keep 0,085 and say that the table shows it as 0,0850.
+- lesson.md:121 — "Hajonta on sama asia kuin satunnaisvirheen suuruus" (C, carried over from the earlier reports) — "Hajonta kertoo satunnaisvirheen suuruudesta".
 
 ## Checked
-- inquiry.json systematic-error prediction (diff): the prompt now asks for the direction; exactly one option is correct ("Oikean ajan yläpuolelle, ja ero jää pysyvästi"). "Oikeaan aikaan", "Yhä kauemmas" and "Mihinkään, vaan vaihtelee yhtä paljon" are each really wrong, and each feedback says why.
-- The correct feedback's numbers match the model: offset 0,30 s, mean at n = 40 is 2,6995 s ≈ 2,70 s against 2,40 s (recomputed in the previous round, sim unchanged).
-- "kumoavat osin toisensa" (exp-1 feedback) agrees with lesson.md:20 and with the n = 40 residual of −0,0005 s, which is not zero.
-- lesson.md diff: the new ### headings (Virhearvio, Pyöristys, Lukeman epävarmuus, Suhteellinen epävarmuus, Systemaattisen virheen korjaus) split the text without changing any formula, symbol or number.
-- "Virhearvio on tässä arvio mittausepävarmuudesta" follows the guardrails better than the old "Virhearvio on mittausepävarmuus". Half the range is still described as a cautious estimate for the mean, not as the uncertainty of the mean.
-- ε = Δx/x̄ · 100 %: the new lead sentence, "Mittausepävarmuuden arvion Δx suhdetta tulokseen", uses the same symbols as the formula.
-- Hash cc877d97eaeda3a6 was the same at the start and at the end.
+- Diff: in exp-3's hint 3 and solution, 0,0850 s became 0,085 s. No other number, symbol or unit changed.
+- I recomputed the half-ranges from the sim's fixed deviate series, T = 2,40 s, n = 40, rounded to 0,01 s (independent script). At δ_sat = 0,05 s the readings run 2,32…2,49 s, so the half-range is 0,085 s. At 0,30 s they run 1,92…2,97 s, so the half-range is 0,525 s. k = 6,176 ≈ 6,2, which matches the answer 6.2, lesson-answers.py and the solution.
+- Tolerance 0,03 (relative) accepts 6,01…6,39. The mistake value 6 (the ratio of the random errors) falls outside it and gets its own feedback, and that feedback's reason (rounding to hundredths) is right.
+- The two-significant-figure answer is justified: 0,085 s comes from readings rounded to 0,01 s, so it is uncertain in its second figure.
+- simState.puoli = (tmax − tmin)/2 is the measured key at those initial values. n and sys are locked, so only sat varies.
+- Hash dfd0545b233d86f9 (`--lang fi-easy`) was the same at the start and at the end.
