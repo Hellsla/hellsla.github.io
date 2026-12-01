@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 0ab3b882243e0419
+CONTENT-HASH: 8e8aaee0ed695309
 ## Blocking
 
 ## Polish
-- Tulos-vaiheen loppu "ja pyöristetään tulokseen $340\,\text{kJ}$" on kömpelö, koska erotus $450-110$ on jo tasan $340$; riittäisi "joten erotus ilmoitetaan kymmenen kilojoulen tarkkuudella."
-- Mallivastauksen "toiseen muotoon, ja jokaisessa vaiheessa osa päätyy lämpöenergiaksi" on selkeä ja täsmällinen, mutta toistaa "vaiheessa"; voisi yhdistää yhdeksi lauseeksi.
+- inquiry.json (akku-vaihtoehdon palaute) — "pienenee yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa (lopulta kaikki lämpöenergiaa)" on raskas ja sulkulause hämärtää ajatuksen — esim. "pienenee yhtä paljon kuin kasvavat valo, ääni ja lämpöenergia yhteensä; lopulta kaikki muuttuu lämpöenergiaksi."
 ## Checked
-batch delta review: "lähes kaikki" korjaa liioittelun ja sopii tehtävän ja mallivastauksen kanssa; "lämpöenergiaksi" yhtenäistää termin kuvatekstissä; Tulos-vaiheen tarkkuusperustelu (epätarkin tieto, vähennyslasku) on oikea ja opettavampi kuin aiempi.
+- Vihjeen korjaus "Muualle kuin veteen päätynyt energia on ... erotus" korjaa virheellisen lauseen (Veteen ei päätynyt) ja sopii tehtävän kysymykseen.
+- Ratkaisun Järkevyys-lause "mikä sopii voimalaitosketjuun" on selkeämpi kuin edellinen eikä paljasta mitään ennen vastausta.
+- Akku-palaute korjaa väärinkäsityksen (energiaa ei synny) ja mainitsee kaikki muuntumismuodot; fysikaalisesti oikein.
+- Joule-kappaleen lause "Tässä luvussa joulen suuruus opitaan esimerkkien avulla" poistettu: ei menetä sisältöä, kappale lyhenee.
+- Muutokset eivät vaikuta tavoitteisiin, vaiheistukseen tai kuviin.
