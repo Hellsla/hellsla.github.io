@@ -33,6 +33,9 @@ In each state it reports:
   sidehead   the header or the path over the tasks' side panel (from 1100 px; teacher 2026-12-01): with "Avaa tehtävät teorian
              viereen" open, any header or path control that reaches over the panel, a header link still showing, or
              Edellinen / Seuraava still with their words, or a stage-bar chip under Kuuntele; the normal view must keep its links and words (state "side")
+  bigbtn     the "Avaa isoksi" icon of a task card (.ex-big, at the card's top right corner) over the task's text: its box cuts a line
+             of the card's text (work queue 0a2, audits FY1 #997/#1004, FY6, FY7 #992; the icon was taller than the head row it sits in
+             and covered the end of the first line), in every state and in the tasks' side panel (state "side")
   heading    a stage heading hidden under the sticky navigation after following its link (closed state only)
 A page with the exam mode (the minikoe pages, the practice exam) is checked in two more states, "exam" (started, two tasks chosen, the clock
 bar at the foot of the window) and "exam-ended-*" (ended: the result, then the three states above).
@@ -340,6 +343,24 @@ SIDE = """() => { const out = [], V = (e) => e.checkVisibility(), root = documen
   }
   return out; }"""
 
+# the "Avaa isoksi" icon of a task card never covers the task's text (see "bigbtn" above): a visible .ex-big whose box cuts a rendered line of text of its own card
+BIGBTN = """() => { const out = [];
+  for (const b of document.querySelectorAll('.ex-big')) {
+    if (!b.checkVisibility()) continue;
+    const br = b.getBoundingClientRect(), card = b.closest('li, .practice-task, .task-card') || b.parentElement, w = document.createTreeWalker(card, NodeFilter.SHOW_TEXT);
+    let n, hit = 0, txt = '';
+    while ((n = w.nextNode())) {
+      if (!n.textContent.trim() || n.parentElement.closest('svg, button, script, style, [hidden], .visually-hidden') || !n.parentElement.checkVisibility()) continue;
+      const r = document.createRange(); r.selectNodeContents(n);
+      for (const x of r.getClientRects()) {
+        const ox = Math.min(x.right, br.right) - Math.max(x.left, br.left), oy = Math.min(x.bottom, br.bottom) - Math.max(x.top, br.top);
+        if (x.width > 1 && ox > 2 && oy > 2 && Math.min(ox, oy) > hit) { hit = Math.round(Math.min(ox, oy)); txt = n.textContent.trim().slice(0, 40); }
+      }
+    }
+    if (hit) { const id = card.closest('[id]'); out.push({what: 'bigbtn', over: hit, at: (id ? '#' + id.id : card.tagName.toLowerCase()), text: 'the Avaa isoksi icon covers the text "' + txt + '"'}); }
+  }
+  return out; }"""
+
 bad = 0
 with sync_playwright() as pw:
     b = launch(pw)
@@ -358,6 +379,7 @@ with sync_playwright() as pw:
             page.evaluate(js); page.wait_for_timeout(150 if state != "closed" else 0)
             if state != "closed": page.evaluate("document.querySelectorAll('.katex-display').length")   # (opened maths is already rendered by auto-render)
             found += [dict(f, state=state) for f in page.evaluate(JS)]
+            found += [dict(f, state=state) for f in page.evaluate(BIGBTN)]
         if page.locator("#koetila .kt-go").count():   # an exam-mode page (templates/koetila.js, work queue 11b PR 6): the same checks while the exam runs and once it has ended
             page.on("dialog", lambda d: d.accept())
             page.click("#koetila .kt-go"); page.wait_for_selector(".kt-bar", timeout=8000); page.wait_for_timeout(700)
@@ -376,6 +398,7 @@ with sync_playwright() as pw:
             page.evaluate("document.querySelector('.split-toggle').click()"); page.wait_for_timeout(900)
             page.evaluate("window.scrollTo(0, 0)"); page.wait_for_timeout(300)
             found += [dict(f, state="side") for f in page.evaluate(SIDE)]
+            found += [dict(f, state="side") for f in page.evaluate(BIGBTN)]
         page.close()
         uniq = []
         key = page_file.relative_to(OUT).with_suffix("").as_posix()
