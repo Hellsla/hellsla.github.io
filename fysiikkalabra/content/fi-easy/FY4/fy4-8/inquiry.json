@@ -33,7 +33,7 @@
         },
         {
           "text": "Liike-energia kaksinkertaistuu.",
-          "feedback": "Liike-energia ei ole suoraan verrannollinen nopeuteen vaan nopeuden neliöön: $\\tfrac{1}{2} m (2v)^2 = 4 \\cdot \\tfrac{1}{2} mv^2$. Kaksinkertainen nopeus antaa nelinkertaisen liike-energian."
+          "feedback": "Liike-energia ei ole suoraan verrannollinen nopeuteen eli ei kasva samassa suhteessa kuin nopeus. Se kasvaa nopeuden neliön mukaan: $\\tfrac{1}{2} m (2v)^2 = 4 \\cdot \\tfrac{1}{2} mv^2$. Kaksinkertainen nopeus antaa nelinkertaisen liike-energian."
         },
         {
           "text": "Liike-energia ei muutu, koska vaunun massa pysyy samana.",
@@ -129,7 +129,7 @@
       "type": "sim",
       "text": "Simulaatiossa vuoristoradan vaunu rullaa laakson läpi. Vasemmalla on tilannekuva mittatolppineen. Oikealla ovat vaunun energiat palkkeina samassa mittakaavassa.",
       "howto": "Valitse lähtökorkeus $h_1$, vastusvoima $F_\\text{vast}$, vaunun massa ja radan muoto. Paina *Käynnistä*. Vaunu lähtee levosta ja liikkuu, kunnes se pysähtyy ensimmäisen kerran. Silloin lukemiin tulevat kaksi arvoa. Toinen on nopeus laakson pohjan keskellä $v_\\text{pohja}$. Toinen on korkeus $h_2$, jolle vaunu nousi. *Alusta* palauttaa vaunun lähtökohtaan. *Nopeus* hidastaa tai nopeuttaa liikettä, mutta lukemat eivät muutu.",
-      "model": "Arvot ovat simulaation laskemia mallin arvoja. Vaunu on pistemäinen kappale, joka pysyy radalla. Laakson pohja on $6\\,\\text{m}$ pitkä ja vaakasuora. Rinteet ovat joko $21\\,\\text{m}$:n säteisiä kaaria tai suoria $45^\\circ$:n rinteitä. Suoran rinteen ja pohjan liitoskohta oletetaan niin loivasti pyöristetyksi, ettei vaunun nopeus muutu siinä. Vastusvoima $F_\\text{vast}$ kuvaa vierimisvastusta ja ilmanvastusta yhdessä. Se on vakiosuuruinen ja osoittaa aina liikettä vastaan. Radan tukivoima on kohtisuorassa liikettä vastaan, joten se ei tee työtä.",
+      "model": "Arvot ovat simulaation laskemia mallin arvoja. Vaunu on pistemäinen kappale, joka pysyy radalla. Laakson pohja on $6\\,\\text{m}$ pitkä ja vaakasuora. Rinteet ovat joko $21\\,\\text{m}$:n säteisiä kaaria tai suoria $45^\\circ$:n rinteitä. Suoran rinteen ja pohjan liitoskohta oletetaan niin loivasti pyöristetyksi, ettei vaunun nopeus muutu siinä. Vastusvoima $F_\\text{vast}$ kuvaa vierimisvastusta eli pyörien ja radan vastusta sekä ilmanvastusta yhdessä. Se on vakiosuuruinen ja osoittaa aina liikettä vastaan. Radan tukivoima on kohtisuorassa liikettä vastaan, joten se ei tee työtä.",
       "calc": "Vaunun liike lasketaan Newtonin toisesta laista radan suunnassa pienin aika-askelin. Energiat lasketaan vaunun tilasta. Potentiaalienergia on $E_\\text{p} = mgh$, missä $h$ on korkeus laakson pohjasta. Liike-energia on $E_\\text{k} = \\tfrac{1}{2} mv^2$, ja $g = 9{,}81\\,\\text{m/s}^2$. Mekaaninen energia on $E_\\text{mek} = E_\\text{k} + E_\\text{p}$, ja $\\Delta E_\\text{mek}$ on sen muutos lähtöhetkestä. Vastusvoiman työ lasketaan määritelmästä $W = -F_\\text{vast}\\,s$, missä $s$ on radalla kuljettu matka. Palkeissa $W$ on negatiivinen, joten se piirretään nollatasosta alaspäin."
     },
     {
