@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 09416bd473bec29b
+CONTENT-HASH: bcbf31cece891992
 
 ## Blocking
 
 ## Polish
-- lesson.md:297 — "radiation used … in medicine only ionises …; its energy is not enough to change nuclei": high-energy radiotherapy photons (15–18 MV linacs) do cause slight photonuclear activation. Limit it to "conventional sterilisation and X-ray imaging".
-- inquiry.json:64 — the alpha source behind aluminium gives 9 pulses (the sim's first seeded count). With background mean 4, P(N ≥ 9) ≈ 2 %, so "background level" may puzzle a student. Say a single reading this size can still be background.
-- sim.js `plan()` — absorbed gamma photons are drawn stopping inside the plates. The text says absorbed or scattered out: a fair simplification; mention scattering in `model`.
+- lesson.md:57: "at most $4761$ molecules, or about $4.8 \cdot 10^{3}$". The bound 4761 is right, but its two-figure form 4.8·10³ is larger than the bound. The data (6.0·10⁴ eV) has two figures, and the house rule rounds an at-most value down. Write "at most about $4.7 \cdot 10^{3}$", or keep only 4761 (the same applies to the Finnish line 57).
+- lesson.md:156: "part stays as the kinetic energy of the released electrons, which is spent only later on further ionisations and excitations". The ion pairs those electrons make later are already counted in $W$, so they do not explain why $W$ is larger than the ionisation energy. The excess goes to excitations and to electrons too slow to ionise, and it ends as internal energy. Suggested wording: "…and part goes to released electrons that are finally too slow to ionise".
 
 ## Checked
-- Recomputed: 60 keV / 12.6 eV = 4762 → at most 4.7·10³; Am-241 1.6·10⁵ ion pairs; 4.0 MeV → 1.2·10⁵; worked example 23.77 → 24 mm with a real 4/5 half-value-thickness check; transfer task 5.57 % and its mistakes 84.7 / 94.4 / 12.0 %; m_α/m_e ≈ 7290.
-- Half-value thickness table (Pb 5.5, Fe 12, Al 34, concrete 39, water 81 mm at 662 keV) agrees with XCOM-scale μ/ρ; "concrete about seven times thicker" (39/5.5 = 7.1) is right.
-- Figures: energy-axis log positions, attenuation graph to scale (1/2, 1/4, 1/8 at 5.5/11/16.5 mm; Al 0.60 at 25 mm), check graph 800 → 400 at 12 mm.
-- Sim's JS generator (run in node) reproduces every model value quoted in the predictions, conclusion and spec (5/550/577; 9/4/535; 590/332/175/89/57); lesson-answers.py agrees.
-- Sim physics matches the `calc` box: alpha T = 0; beta e^(−6.6x) with the 1.1 g/cm² cutoff, so 5 mm Al (1.35 g/cm²) stops it; gamma uses half-value thicknesses (paper 100 mm is plausible). Its limits are stated.
-- Experiments: each locks the barrier and n (or the source and barrier) and varies one parameter; `simState.pulssit` gives the measured key; n is in mm for Al and Pb, matching koe-3's units.
-- Every choice item has exactly one correct option, and every distractor's feedback gives a correct reason.
-- Interaction table and dominance ranges (water <0.03 MeV and 0.03–25 MeV; lead <0.5 MeV and 0.5–5 MeV; pair production at 1.022 MeV) are correct.
-- Mechanisms correct: equal-size GM avalanches, direct and radical DNA damage, internal alpha harm, hydrogen moderation.
-- Scope fits FY8; exit ticket and summary agree with the theory.
+- Hash bcbf31cece891992 was the same at the start and at the end.
+- Recomputed: 6.0·10⁴/12.6 = 4761.9, so 4761 is the right integer bound; exit ticket (1/2)^(11/5.5) = 0.25, so one quarter gets through.
+- Exit ticket physics: an alpha particle is heavy and doubly charged and ionises densely. Its range in air is a few cm (about 4 cm at 5.5 MeV). Gamma attenuation by a constant fraction per layer means no finite thickness stops all of it. This agrees with the theory and the glossary.
+- inquiry.json:64: background mean 4 and P(N ≥ 9) ≈ 2 %. "Of the order of background, very small next to 535" is fair, and the sim's T = 0 for alpha supports it. This settles my earlier polish item.
+- lesson.md:297: the claim is now limited to conventional sterilisation and X-ray imaging below about 10 MeV. Co-60 (1.17/1.33 MeV) and diagnostic X-rays are far below the (γ,n) thresholds of common elements (about 7–19 MeV), and 10 MeV matches the usual limit for irradiating with electrons. This settles my earlier polish item.
+- Caption: "with a calibration, converts their number into a dose rate" is correct for a GM-based meter.
+- lesson.md:205: with a wide beam, scattered photons that still reach the counter (build-up) make transmission higher than the narrow-beam equation, and the gap grows with thickness and beam width. This is correct.
+- The exit ticket stays consistent with the theory's half-value thickness of lead (5.5 mm at 662 keV) and with the "two half-value thicknesses leave a quarter" misconception paragraph.
