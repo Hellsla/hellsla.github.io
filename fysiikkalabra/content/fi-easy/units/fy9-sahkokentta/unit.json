@@ -18,7 +18,7 @@
     },
     {
       "term": "potentiaali",
-      "explain": "Kertoo, kuinka paljon sähköenergiaa varauksella on yhtä varausyksikköä kohti: $E_\\text{p} = qV$. Kahden kohdan potentiaalien erotus on niiden välinen jännite."
+      "explain": "Kertoo, kuinka paljon sähköistä potentiaalienergiaa varauksella on yhtä varausyksikköä kohti: $E_\\text{p} = qV$. Kahden kohdan potentiaalien erotus on niiden välinen jännite."
     },
     {
       "term": "kapasitanssi",
