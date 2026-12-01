@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 123879023b4243ab
+CONTENT-HASH: 2c605c04d3acc48c
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sovella s4 (voima luukkuun), Sijoitus — the substitution splits `\cdot (0{,}60\,\text{m})^2` onto its own row, so the first row looks unfinished; keep the whole product on one row or break before `=`.
-- [Minor] sovella s8, Sijoitus — intermediate masses 3451 kg and 2619 kg carry four figures against the two-figure data; acceptable as intermediates, but a short "välitulos" cue would help the reader.
-- [Minor] sovella s9 (150 kPa), Muunnokset — the long `\dfrac{\text{kg}}{\text{mol}}` stacked units inside the fraction are small at 390 px; still legible and not clipped.
+- [Minor] sovella s8 b Sijoitus — the last row "$\theta_0 = 0 - 273{,}15 = -273{,}15\,{}^\circ\text{C}$" has a bare number in the first step; "$0\,\text{K} - 273{,}15\,\text{K}$" would show the unit — add the unit in the first step.
 
 ## Checked
-- Contact sheet 1, then at readable size: sovella-390 parts 4, 5, 6, 8, 9, 10, 11. These cover the s8 solution (ideal gas, mass change) and the s9 solution (Q = 1,20 kJ, p = 150 kPa) at 390 px, the re-split rows named in the task.
-- s8 and s9 solutions: the aligned rows no longer clip. The Muunnokset, Sijoitus and Vastaus blocks sit inside their cards, the `=` signs are aligned, units are upright with thin spaces, and the Vastaus is boxed and set apart.
-- Järkevyys blocks and the "Mikä vaihe oli sinusta vaikein?" chips are readable. Hints and solution open inside their cards.
-- Not individually opened: the other figures (hero, kartta, rengas, kone, s3 graphs, s6 force diagrams) and the 1280 captures. They are unchanged since my last PASS (the delta only re-broke the s8 and s9 formulas), and the contact sheet shows no regression in layout.
+- Round 4 delta: the s8 b "Sijoitus" block, opened at 360 px and 390 px (own captures of the built fi-easy page with every solution open, 2x scale). All five rows (k fraction, = 0,25 kPa/K, p_1/k, T_0, theta_0) fit inside the card at both widths. The equals signs are in one column, nothing is clipped, and the block has no overflow (measured: no element right of the viewport).
+- Contact-free spot check of the earlier Sovella tiles (stage-sovella-390-9, -10, -11): layout unchanged, nothing clipped. The earlier PASS still holds for everything else, since the diff touched only this row.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

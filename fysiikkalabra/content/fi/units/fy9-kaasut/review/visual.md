@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2dfaa2fb9b6cdadc
+CONTENT-HASH: 3eaf268f2da7cac6
 
 ## Blocking
 (none)
@@ -11,9 +11,9 @@ CONTENT-HASH: 2dfaa2fb9b6cdadc
 - [Minor] fy9-kaasut-s3-graph — the ±0,3 ml error bars are barely visible at 298 px. Draw them as ticks, or say in the description that they are smaller than the markers.
 
 ## Checked
-- Round 3 delta focus: opened the Mallivastaus of 2.3-8 and 2.3-9 at 390 px in full, with every hint and solution open (the same page, `fy9-kaasut.html`, captured here myself). Every row of the Kaava, Muunnokset, Sijoitus and Järkevyys boxes fits the 390 px column. No KaTeX element overflows its parent, and the page has no horizontal overflow (scrollWidth 390).
-- The split aligned rows (k, p₁/k, n_B/n_A, p₂, T₂, W_k, ΔU) read in order: formula, substitution, result. Units are upright and the division is written with a colon.
-- Earlier rounds (the figures, the opening and exercises-390 at readable size) are unchanged, as the packet says; I did not reopen them.
+- Round 4 delta focus: built page `fy9-kaasut.html`, task s8 (Kaksi suljettua astiaa) with every box, hint and solution open, captured myself at 390 px and 360 px. Opened the b-part solution at both widths (the Sijoitus block with the split k rows, the Vastaus, the Järkevyys box).
+- Every row fits at both widths: the k fraction and the result `0,25 kPa/K` sit on their own aligned rows, no formula is clipped and the page has no horizontal overflow (scrollWidth 390 and 360); the only elements wider than the viewport are the invisible KaTeX MathML spans.
+- Rows read in order: formula, substitution, result. Units are upright and the answer is set apart. Earlier rounds' figures and captures are unchanged; I did not reopen them.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
