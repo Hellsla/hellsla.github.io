@@ -1,24 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 12818391684b0010
+CONTENT-HASH: 881bdfb1ccc5f092
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json (simulaatio, `calc`) — d is the root mean square but is called "keskimääräinen poikkeama", which an S2 student reads as the plain average of the lengths. The calc box shows the formula, but the first use does not warn. Fix: add "(neliöllinen keskiarvo)" to the readout label or the calc lead sentence.
-- inquiry.json (koe-1, koe-2) — the "Näytä laskettu paras suora" checkbox is visible from the first experiment and shows the answer the student is meant to find by moving the slider. Fix: say in the intro "Älä käytä valintaruutua ennen kuin olet kirjannut mittaukset", or lock it in koe-1 and koe-2. The checkbox is only needed in koe-3.
-- inquiry.json (tarkistus-2, prompt) — "Retkeläinen oli siis jo kulkenut matkaa, kun kello käynnistettiin" gives away that b is not 0, which is the trap this task tests. Fix: drop the sentence and leave the situation to the data.
-- lesson.md (fi-easy, "Lineaarinen malli" paragraph) — this paragraph is dense for S2: it holds interpolation, extrapolation and curvature, about 130 words. Fix: split it at "Suoraa voi jatkaa" and gloss "interpolointi" and "ekstrapolointi" the first time ("arvio mitattujen pisteiden väliltä / niiden ulkopuolelta").
-- inquiry.json (hook) — the long sentences and the shift from "kärry" to "kuvaaja" are heavy for a fi-easy opening. Fix: shorten it to three sentences.
+- lesson.md (Esimerkki, "Tunnetut ja kysytty") — "suunnilleen yhtä monta pistettä ylä- ja alapuolella" matches the data (residuals +0,8, -0,1, +0,5, -0,2, +0,4, -0,4 against T = 8t + 20: three above, three below). No fix needed; the check may also say "kolme ylä- ja kolme alapuolella".
+- inquiry.json (koe-1, koe-2) — the "Näytä laskettu paras suora" checkbox still shows the answer from the first experiment; the previous Polish stands (say "älä käytä ennen kuin olet kirjannut mittaukset" or lock it before koe-3).
+- inquiry.json (hook, tarkistus-2) — previous Polish items (long opening, the sentence giving away b ≠ 0) are not touched by the diff and still stand.
 
 ## Checked
-- The hash at the start and the end matches the packet (12818391684b0010).
-- The learning path follows the slot's goals: graph, fit, slope and constant, when the line does not fit. The Miksi question is answered by the experiments and the model answer.
-- Ennuste 1 and 2 can be refuted by d in koe-1 and koe-2. The distractors are misconceptions (polyline, line through one point, b = 0, the first point), and the feedback gives numbers that repair them.
-- Koe 3 makes the pattern in the residuals visible, and its choice question separates "small d" from "random residuals". It is a good model-fit check.
-- The simulation at 390 px has a legible graph, a readout and closed boxes behind the named buttons. The kettle figure is legible, with the read-off points marked and the dashed line at 40 °C.
-- The worked example has seven stages, one step each. The data match the line (largest deviation 0,8 °C). The reasonableness check uses the table.
-- Etsi virhe uses the real consecutive slopes. The cyclist task's figure description gives the grid readings (data) but not the slope. Both numeric tasks have mistake feedback for the typical slips (b ignored, k and b swapped).
-- Core path: tarkistus-3, siirto, kertaus and pohdi are optional. The workload fits one lesson.
-- The exit ticket tests the equation from two points and the physical meaning of b.
-- The exercise set is not judged here.
+- The hash at the start and the end is 881bdfb1ccc5f092.
+- "Keskimääräinen (neliöllinen) poikkeama" repairs my earlier Polish on the root mean square.
+- The "Lineaarinen malli" paragraph is split into five short paragraphs; "interpolointi", "ekstrapolointi", "origo", "kaareutua" and "systemaattisesti" are glossed at first use. The wall of text is gone.
+- The pysahdy question now names the quantity (jännite U, kuormitus x), clearer and still tests inside/outside the measured range.
+- The conclusion's model answer and criteria now cover koe 3 (systematic residuals, a small d does not prove a fit). Koe-3 is in the explain's `after` list, so the student has the evidence. The criteria are observable.
+- The model answer's d ≈ 5,8 °C for koe 3 agrees with the koe-3 check question.
+- "epävarmuus" replaces "virhe" in the optional check, consistent with fy1-3.
+- No answer is disclosed before the student acts; the delta does not touch the predictions or the experiments.
