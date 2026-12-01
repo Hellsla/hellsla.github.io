@@ -310,7 +310,7 @@
         {
           "text": "Aineisto ei osoita kuulan massan vaikuttavan heilahdusaikaan, koska keskiarvojen ero on pienempi kuin käsin otetun ajan epävarmuus.",
           "correct": true,
-          "feedback": "Oikein: ero $0{,}06\\,\\text{s}$ jää epävarmuuden $0{,}2\\,\\text{s}$ sisään, joten eroa ei voida osoittaa. Myös sarjojen sisäinen hajonta ($0{,}4\\,\\text{s}$ ja $0{,}3\\,\\text{s}$) on yli viisinkertainen eroon verrattuna. Se ei kuitenkaan todista, että ajat ovat yhtä suuret, vaan ainoastaan sen, ettei tämä mittaus erota niitä."
+          "feedback": "Oikein: ero $0{,}06\\,\\text{s}$ jää epävarmuuden $0{,}2\\,\\text{s}$ sisään, joten eroa ei voida osoittaa. Myös sarjojen vaihteluväli ($0{,}4\\,\\text{s}$ ja $0{,}3\\,\\text{s}$) on vähintään viisinkertainen eroon verrattuna. Tämä ei kuitenkaan todista, että ajat ovat yhtä suuret, vaan ainoastaan sen, ettei tämä mittaus erota niitä."
         },
         {
           "text": "Kuulan massa ei vaikuta heilahdusaikaan, koska keskiarvot ovat melkein samat.",
@@ -318,7 +318,7 @@
         },
         {
           "text": "Kevyen kuulan kymmenen heilahduksen aika on $14{,}300\\,\\text{s}$, koska keskiarvo lasketaan viidestä tuloksesta.",
-          "feedback": "Ylitarkka väite. Keskiarvolla ei saa olla enempää merkitseviä numeroita kuin epävarmuus sallii (laskimen antamat keskiarvot $14{,}30\\,\\text{s}$ ja $14{,}36\\,\\text{s}$ pidetään vertailussa täsmällisinä, mutta tulos ilmoitetaan pyöristettynä): tulosten epävarmuus on $0{,}2\\,\\text{s}$, joten tulos voidaan ilmoittaa vain kymmenesosasekunnin tarkkuudella. Toistot pienentävät satunnaisvirhettä mutta eivät tee tuloksesta tuhannesosasekunnin tarkkaa."
+          "feedback": "Ylitarkka väite. Keskiarvolla ei saa olla enempää merkitseviä numeroita kuin epävarmuus sallii. Laskimen antamat keskiarvot $14{,}30\\,\\text{s}$ ja $14{,}36\\,\\text{s}$ pidetään vertailussa täsmällisinä, mutta tulos ilmoitetaan pyöristettynä, koska tulosten epävarmuus on $0{,}2\\,\\text{s}$, joten tulos voidaan ilmoittaa vain kymmenesosasekunnin tarkkuudella. Toistot pienentävät satunnaisvirhettä mutta eivät tee tuloksesta tuhannesosasekunnin tarkkaa."
         }
       ]
     }
@@ -330,7 +330,7 @@
       "text": "Käsin tehdyssä ajanotossa kello käynnistetään aina $0{,}18\\,\\text{s}$ liian myöhään ja pysäytetään aina $0{,}12\\,\\text{s}$ liian myöhään (viiveet ovat joka kerralla samat). Yhdessä mittauksessa kellon lukema on $3{,}44\\,\\text{s}$. Kuinka monta prosenttia systemaattinen virhe eli lukema miinus oikea aika on oikeasta ajasta? Anna vastaus etumerkkeineen.",
       "answer": -1.714,
       "unit": "%",
-      "tolerance": 0.03
+      "tolerance": 0.17
     },
     {
       "id": "fy1-3-L3-02",

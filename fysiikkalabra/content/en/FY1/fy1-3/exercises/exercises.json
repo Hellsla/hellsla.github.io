@@ -310,7 +310,7 @@
         {
           "text": "The data do not show that the mass of the ball affects the swing time, because the difference of the averages is smaller than the uncertainty of the hand-timed measurement.",
           "correct": true,
-          "feedback": "Correct: the difference $0.06\\,\\text{s}$ is within the uncertainty $0.2\\,\\text{s}$, so a difference cannot be shown. The spread within each series ($0.4\\,\\text{s}$ and $0.3\\,\\text{s}$) is also more than five times the difference. However, this does not prove that the times are equal, only that this measurement does not tell them apart."
+          "feedback": "Correct: the difference $0.06\\,\\text{s}$ is within the uncertainty $0.2\\,\\text{s}$, so a difference cannot be shown. The range within each series ($0.4\\,\\text{s}$ and $0.3\\,\\text{s}$) is also at least five times the difference. However, this does not prove that the times are equal, only that this measurement does not tell them apart."
         },
         {
           "text": "The mass of the ball does not affect the swing time, because the averages are almost the same.",
@@ -318,7 +318,7 @@
         },
         {
           "text": "The time of ten swings of the light ball is $14.300\\,\\text{s}$, because the average is calculated from five results.",
-          "feedback": "An over-precise claim. An average must not have more significant figures than the uncertainty allows (the averages given by the calculator, $14.30\\,\\text{s}$ and $14.36\\,\\text{s}$, are treated as exact in the comparison, but the result is given rounded): the uncertainty of the results is $0.2\\,\\text{s}$, so the result can only be given to a tenth of a second. Repetition reduces random error but does not make the result accurate to a thousandth of a second."
+          "feedback": "An over-precise claim. An average must not have more significant figures than the uncertainty allows. The averages given by the calculator, $14.30\\,\\text{s}$ and $14.36\\,\\text{s}$, are treated as exact in the comparison, but the result is given rounded, because the uncertainty of the results is $0.2\\,\\text{s}$, so the result can only be given to a tenth of a second. Repetition reduces random error but does not make the result accurate to a thousandth of a second."
         }
       ]
     }
@@ -330,7 +330,7 @@
       "text": "In hand timing the stopwatch is always started $0.18\\,\\text{s}$ too late and always stopped $0.12\\,\\text{s}$ too late (the delays are the same every time). In one measurement the stopwatch reading is $3.44\\,\\text{s}$. What percentage of the true time is the systematic error, that is, the reading minus the true time? Give the answer with its sign.",
       "answer": -1.714,
       "unit": "%",
-      "tolerance": 0.03
+      "tolerance": 0.17
     },
     {
       "id": "fy1-3-L3-02",

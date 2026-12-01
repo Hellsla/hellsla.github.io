@@ -280,7 +280,7 @@
         "hints": [
           "Lue taulukosta vaihteluvälin puolikas kummallakin satunnaisvirheen arvolla.",
           "Suhde saadaan jakamalla suuremmalla satunnaisvirheellä saatu vaihteluvälin puolikas pienemmällä satunnaisvirheellä saadulla puolikkaalla.",
-          "Riveiltä $\\dfrac{0{,}525\\,\\text{s}}{0{,}0850\\,\\text{s}}$."
+          "Riveiltä $\\dfrac{0{,}525\\,\\text{s}}{0{,}085\\,\\text{s}}$."
         ],
         "mistakes": [
           {
@@ -288,7 +288,7 @@
             "feedback": "Tämä on satunnaisvirheiden suhde $\\dfrac{0{,}30}{0{,}05}$. Kysyttiin taulukon vaihteluvälin puolikkaiden suhdetta, ja se on lähes sama mutta ei täsmälleen, koska tulokset on pyöristetty sadasosiin."
           }
         ],
-        "solution": "**Annettu:** taulukosta vaihteluvälin puolikkaat $\\Delta t_1 = 0{,}0850\\,\\text{s}$ (satunnaisvirhe $0{,}05\\,\\text{s}$) ja $\\Delta t_2 = 0{,}525\\,\\text{s}$ (satunnaisvirhe $0{,}30\\,\\text{s}$), mallin arvoja\n\n**Kysytty:** suhde $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Periaate:** Mitä suurempi satunnaisvirhe on, sitä enemmän tulokset hajaantuvat ja sitä suurempi on vaihteluvälin puolikas. Hajonta on suoraan verrannollinen satunnaisvirheen suuruuteen, joten suhteen pitäisi olla lähellä satunnaisvirheiden suhdetta.\n\n**Kaava:** $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Muunnokset:** Molemmat ovat sekunteina ja suhteessa yksiköt supistuvat, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $k = \\dfrac{0{,}525\\,\\text{s}}{0{,}0850\\,\\text{s}} = 6{,}2$\n\n**Vastaus:** $6{,}2$ kertaa. Kaksi merkitsevää numeroa riittää: lukemat on pyöristetty sadasosasekunteihin, joten pienempi puolikas $0{,}0850\\,\\text{s}$ on epävarma jo toisessa numerossaan, vaikka taulukko näyttää kolme.\n\n**Järkevyys:** Satunnaisvirheiden suhde on $\\dfrac{0{,}30}{0{,}05} = 6$, ja saatu $6{,}2$ on lähellä sitä. Pieni ero johtuu siitä, että mallin lukemat pyöristetään sadasosasekuntiin."
+        "solution": "**Annettu:** taulukosta vaihteluvälin puolikkaat $\\Delta t_1 = 0{,}085\\,\\text{s}$ (satunnaisvirhe $0{,}05\\,\\text{s}$) ja $\\Delta t_2 = 0{,}525\\,\\text{s}$ (satunnaisvirhe $0{,}30\\,\\text{s}$), mallin arvoja\n\n**Kysytty:** suhde $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Periaate:** Mitä suurempi satunnaisvirhe on, sitä enemmän tulokset hajaantuvat ja sitä suurempi on vaihteluvälin puolikas. Hajonta on suoraan verrannollinen satunnaisvirheen suuruuteen, joten suhteen pitäisi olla lähellä satunnaisvirheiden suhdetta.\n\n**Kaava:** $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Muunnokset:** Molemmat ovat sekunteina ja suhteessa yksiköt supistuvat, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $k = \\dfrac{0{,}525\\,\\text{s}}{0{,}085\\,\\text{s}} = 6{,}2$\n\n**Vastaus:** $6{,}2$ kertaa. Kaksi merkitsevää numeroa riittää: lukemat on pyöristetty sadasosasekunteihin, joten pienempi puolikas $0{,}085\\,\\text{s}$ on epävarma jo toisessa numerossaan, vaikka taulukko näyttää kolme.\n\n**Järkevyys:** Satunnaisvirheiden suhde on $\\dfrac{0{,}30}{0{,}05} = 6$, ja saatu $6{,}2$ on lähellä sitä. Pieni ero johtuu siitä, että mallin lukemat pyöristetään sadasosasekuntiin."
       }
     },
     {

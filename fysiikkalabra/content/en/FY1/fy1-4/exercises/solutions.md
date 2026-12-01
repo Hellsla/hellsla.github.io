@@ -230,7 +230,7 @@ The line must not be extended to this range of loads.
 ## fy1-4-L3-05
 **Given:** the data points of the table $(t;\ s)$: $(1.0\,\text{s};\ 0.75\,\text{m})$, $(2.0\,\text{s};\ 1.40\,\text{m})$, $(3.0\,\text{s};\ 1.80\,\text{m})$, $(4.0\,\text{s};\ 2.30\,\text{m})$, $(5.0\,\text{s};\ 2.60\,\text{m})$ and $(6.0\,\text{s};\ 3.50\,\text{m})$; the steeper line passes through the points $(1.0\,\text{s};\ 0.55\,\text{m})$ and $(6.0\,\text{s};\ 3.45\,\text{m})$, the gentler line through the points $(1.0\,\text{s};\ 0.95\,\text{m})$ and $(6.0\,\text{s};\ 3.05\,\text{m})$
 **Find:** the uncertainty of the slope as a percentage of the slope, and a comparison with the slope read from your own fitted line
-**Principle:** The steeper and the gentler line pass through the band of points so that measurement points are left on both sides, and neither passes through the data points. They bound an estimated range for the slope.
+**Principle:** The steeper and the gentler line pass through the band of points so that measurement points are left on both sides, and they are drawn along the edges of the band; they need not pass through any data point. They bound an estimated range for the slope.
 
 The value of the slope is the middle of the range and the uncertainty is half the width of the range, because the range extends by the uncertainty to both sides of the middle.
 
@@ -242,7 +242,7 @@ The estimate is simple and does not guarantee that the true value is within the 
 **Answer:** The uncertainty is $16\,\%$ of the slope, two significant figures, like the coordinates of the points (for example $0.75\,\text{m}$). The slope is therefore about $(0.50 \pm 0.08)\,\tfrac{\text{m}}{\text{s}}$. The slope read from your own fitted line, about $0.5\,\tfrac{\text{m}}{\text{s}}$, is in the middle of this range.
 
 The estimate tells you how much the slope can vary because of the scatter of the points, but it does not guarantee that the true speed is within this range: the range is an estimated bound and not a certain limit.
-**Reasonableness:** The range $(0.50 \pm 0.08)\,\tfrac{\text{m}}{\text{s}}$ is $0.42\text{–}0.58\,\tfrac{\text{m}}{\text{s}}$, that is, exactly the slopes of the gentler and the steeper line. The slope of the best line fitted to all six points, about $0.51\,\tfrac{\text{m}}{\text{s}}$, is inside the range. The scatter of the points is about $\pm 0.2\,\text{m}$, a few percent of the whole rise, so about $16\,\%$ is reasonable.
+**Reasonableness:** The range $(0.50 \pm 0.08)\,\tfrac{\text{m}}{\text{s}}$ is $0.42\text{–}0.58\,\tfrac{\text{m}}{\text{s}}$, that is, exactly the slopes of the gentler and the steeper line. The slope of the best line fitted to all six points, about $0.51\,\tfrac{\text{m}}{\text{s}}$, is inside the range. The scatter of the points is about $\pm 0.2\,\text{m}$, which is about $7\,\%$ of the whole rise of $2.75\,\text{m}$, and the full width of the band, about $0.4\,\text{m}$, is about $15\,\%$ of the rise. The slope uncertainty of lines drawn along the edges is of the same order, so about $16\,\%$ is reasonable.
 
 ## fy1-4-L2-08
 **Find:** on which line the calculation of the slope has an error.
@@ -292,7 +292,7 @@ k &= \dfrac{T_2 - T_1}{t_2 - t_1} \\
 &\approx 1.52\,{}^\circ\text{C/h}
 \end{aligned}$$
 
-**Model answer c):** The model is $T(t) = T_1 + k(t - t_1)$, where $T_1 = 7.3\,{}^\circ\text{C}$ is the temperature read from the line, $k = 1.52\,{}^\circ\text{C/h}$ and $t_1 = 6\,\text{h}$. It gives $10.3\,{}^\circ\text{C}$ at $8$ o'clock (measured $10.4\,{}^\circ\text{C}$) and $13.3\,{}^\circ\text{C}$ at $10$ o'clock (measured $13.5\,{}^\circ\text{C}$). The line does not hit the data points exactly, and inside the interval the difference is at most $0.2\,{}^\circ\text{C}$, so the model describes the measurements well.
+**Model answer c):** The model is $T(t) = T_1 + k(t - t_1)$, where $T_1 = 7.3\,{}^\circ\text{C}$ is the temperature read from the line, $k = 1.52\,{}^\circ\text{C/h}$ and $t_1 = 6\,\text{h}$. It gives $10.3\,{}^\circ\text{C}$ at $8$ o'clock (measured $10.4\,{}^\circ\text{C}$) and $13.4\,{}^\circ\text{C}$ at $10$ o'clock (measured $13.5\,{}^\circ\text{C}$). The line does not hit the data points exactly, and inside the interval the difference is at most $0.1\,{}^\circ\text{C}$, so the model describes the measurements well.
 
 Outside the interval the model fails. At $16$ o'clock it gives $22.5\,{}^\circ\text{C}$, although the measured temperature is $18.1\,{}^\circ\text{C}$, and at $0$ o'clock it would give $-1.8\,{}^\circ\text{C}$, although the measured one is $8.1\,{}^\circ\text{C}$. The model is good only in the range of the measurements it was made from.
 
