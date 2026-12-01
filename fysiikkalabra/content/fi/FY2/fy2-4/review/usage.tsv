@@ -9,3 +9,20 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-10-28T09:23Z	fy2-4	FY2	science-reviewer	review	claude-opus-5-5	medium	full	1	1132688	24	14366	1000076	118222	119451	12	146	18		1.0785	transcript	60dec7b69363
 2026-10-28T09:23Z	fy2-4	FY2	developer	develop	claude-opus-5-5	medium	fix	1	4392719	74	38635	4237584	116426	145355	37	830	39		2.2026	transcript	900b0e42351e
 2026-10-28T09:23Z	fy2-4	FY2	orchestrator	orchestrate	claude-opus-5-5		session/8	3	3447181	31	11513	3385321	50316	13405	127	5483	201		1.3100	transcript	2fe6a1cb9807
+2026-12-01T09:29Z	fy2-4	FY2	science-reviewer	review	claude-opus-5-5	medium	audit	3	6051255	64	34083	5770841	246267	253584	32	320	40		3.0674	transcript	3fa3d7766a4d
+2026-12-01T09:29Z	fy2-4	FY2	science-reviewer	review	claude-opus-5-5	medium	delta	1	3516919	60	23981	3301850	191028	192689	29	221	30		2.0954	transcript	b918fc5e8675
+2026-12-01T09:29Z	fy2-4	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	2	365846	18	3067	298114	64647	65049	8	38	15		0.2519	transcript	35b680cfd5ca
+2026-12-01T09:29Z	fy2-4	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	audit	3	917675	32	14159	810361	93123	100839	15	106	43		0.5365	transcript	2aea3becd2fc
+2026-12-01T09:29Z	fy2-4	FY2	developer	develop	claude-sonnet-5-5	medium		3	2441996	66	38843	2289576	113511	114977	33	527	34		1.1303	transcript	931df2d297ea
+2026-12-01T09:29Z	fy2-4	FY2	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	2417329	52	18735	2224765	173777	178585	25	162	27		1.0668	transcript	d0df25fe0a2f
+2026-12-01T09:29Z	fy2-4	FY2	developer	develop	claude-sonnet-5-5	medium		3	157015	14	3615	127255	26131	26714	7	212	8		0.1270	transcript	851a9b5ca6c4
+2026-12-01T09:29Z	fy2-4	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	audit	3	1408069	42	15430	1272691	119906	127483	20	119	53		0.7087	transcript	c1198a875462
+2026-12-01T09:29Z	fy2-4	FY2	pedagogy-reviewer	review	claude-sonnet-5-5	medium	audit	3	2560502	50	27304	2383317	149831	157634	25	219	28		1.1244	transcript	f8dda6fe0e87
+2026-12-01T09:29Z	fy2-4	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	1158750	40	7461	1065450	85799	86309	19	59	27		0.5023	transcript	f6d90f7e4527
+2026-12-01T09:29Z	fy2-4	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	1141556	40	8447	1034628	98441	98864	19	63	36		0.5376	transcript	6fa3d168311f
+2026-12-01T09:29Z	fy2-4	FY2	pedagogy-reviewer	review	claude-sonnet-5-5	medium	audit	3	2261904	40	28691	2050502	182671	189696	20	229	26		1.1538	transcript	4011a65ddac7
+2026-12-01T09:29Z	fy2-4	FY2	science-reviewer	review	claude-opus-5-5	medium	audit	3	3592322	48	31502	3323219	237553	244812	23	290	31		2.4826	transcript	8e598c6ada7a
+2026-12-01T09:29Z	fy2-4	FY2	pedagogy-reviewer	review	claude-sonnet-5-5	medium		3	467335	20	4471	377072	85772	92573	9	39	12		0.3346	transcript	0d53e4c3b343
+2026-12-01T09:29Z	fy2-4	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium		3	1021914	38	6355	943274	72247	79699	18	56	21		0.4329	transcript	9bc057cac108
+2026-12-01T09:29Z	fy2-4	FY2	science-reviewer	review	claude-opus-5-5	medium		3	371429	18	4177	311966	55268	62554	8	39	8		0.4223	transcript	0a6ba350c03f
+2026-12-01T09:29Z	fy2-4	FY2	orchestrator	orchestrate	claude-sonnet-5-5		session	3	26495142	357	49342	26249728	195715	261128	138	7250	103		6.5269	transcript	968434f96308
