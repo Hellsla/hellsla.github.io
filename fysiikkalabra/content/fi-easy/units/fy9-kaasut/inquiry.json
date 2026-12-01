@@ -182,7 +182,7 @@
         },
         {
           "text": "Väite ei pidä paikkaansa: osa lämmöstä menee kylmempään.",
-          "feedback": "Oikein. Myös kitkaton lämpövoimakone luovuttaa lämmön $Q_2$ kylmempään. Siksi $W = Q_1 - Q_2 < Q_1$. Kertaa tarvittaessa luvussa *Kaasun tekemä työ ja lämpövoimakone*.",
+          "feedback": "Oikein. Myös kitkaton lämpövoimakone luovuttaa lämmön $Q_2$ kylmempään. Siksi $W_\\text{k} = Q_1 - Q_2 < Q_1$. Kertaa tarvittaessa luvussa *Kaasun tekemä työ ja lämpövoimakone*.",
           "correct": true
         }
       ]

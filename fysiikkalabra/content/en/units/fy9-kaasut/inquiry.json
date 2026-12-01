@@ -182,7 +182,7 @@
         },
         {
           "text": "The claim does not hold: part of the heat goes to a colder place.",
-          "feedback": "Correct. Even a frictionless heat engine must give the heat $Q_2$ to a colder place, so $W = Q_1 - Q_2 < Q_1$. If needed, review the chapter *Work done by a gas and the heat engine*.",
+          "feedback": "Correct. Even a frictionless heat engine must give the heat $Q_2$ to a colder place, so $W_\\text{k} = Q_1 - Q_2 < Q_1$. If needed, review the chapter *Work done by a gas and the heat engine*.",
           "correct": true
         }
       ]

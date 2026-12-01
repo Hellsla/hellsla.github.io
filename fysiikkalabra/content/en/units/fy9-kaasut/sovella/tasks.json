@@ -904,7 +904,7 @@
           ],
           "criteria": [
             {
-              "text": "Describes the plant as a heat engine: it takes the heat $Q_1$ from the hot source, does the work $W_\\text{k}$ in the turbine and gives the heat $Q_2$ to the colder seawater, and by the conservation of energy $W = Q_1 - Q_2$.",
+              "text": "Describes the plant as a heat engine: it takes the heat $Q_1$ from the hot source, does the work $W_\\text{k}$ in the turbine and gives the heat $Q_2$ to the colder seawater, and by the conservation of energy $W_\\text{k} = Q_1 - Q_2$.",
               "tag": "concept",
               "points": 1
             },

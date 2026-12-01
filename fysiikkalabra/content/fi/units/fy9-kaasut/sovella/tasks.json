@@ -387,7 +387,7 @@
      "id": "d",
      "kind": "word",
      "points": 5,
-     "text": "Toinen ryhmä teki saman mittauksen, mutta heidän ruiskunsa kärkeen oli liitetty letku, jossa oli $1{,}5\\,\\text{ml}$ ilmaa ja joka jäi hauteen ulkopuolelle huoneenlämpöön. Koska letkun ilma kuuluu suljettuun ilmamäärään, ryhmä lisäsi letkun $1{,}5\\,\\text{ml}$ jokaiseen ruiskun asteikolta luettuun tilavuuteen. Miten tämä muuttaa heidän suoraansa ja nollapisteen arviota? Arvioi laskemalla, kuinka monta kelvinastetta nollapisteen arvio siirtyy. Arvioi myös, voiko virheen poistaa toistamalla mittauksia.",
+     "text": "Toinen ryhmä teki saman mittauksen, mutta heidän ruiskunsa kärkeen oli liitetty letku, jossa oli $1{,}5\\,\\text{ml}$ ilmaa ja joka jäi hauteen ulkopuolelle huoneenlämpöön. Koska letkun ilma kuuluu suljettuun ilmamäärään, ryhmä lisäsi letkun $1{,}5\\,\\text{ml}$ jokaiseen ruiskun asteikolta luettuun tilavuuteen. Miten tämä muuttaa heidän suoraansa ja nollapisteen arviota? Arvioi laskemalla, kuinka monta kelviniä nollapisteen arvio siirtyy. Arvioi myös, voiko virheen poistaa toistamalla mittauksia.",
      "hints": [
       "Letkun ilma kuuluu suljettuun ilmamäärään, mutta missä lämpötilassa se on? Mitä sen tilavuudelle tapahtuu, kun hauteen lämpötila nousee?",
       "Kokonaistilavuus on $V = V_\\text{ruisku} + V_\\text{letku}$. Mieti kummallekin osalle erikseen, muuttuuko se lämpötilan mukana. Mitä se tekee suoran kulmakertoimelle ja mitä pystyakselin leikkauskohdalle?",
@@ -904,7 +904,7 @@
      ],
      "criteria": [
       {
-       "text": "Kuvaa laitoksen lämpövoimakoneena: se ottaa kuumasta lähteestä lämmön $Q_1$, tekee turbiinissa työn $W_\\text{k}$ ja luovuttaa lämmön $Q_2$ kylmempään meriveteen, ja energian säilymisen mukaan $W = Q_1 - Q_2$.",
+       "text": "Kuvaa laitoksen lämpövoimakoneena: se ottaa kuumasta lähteestä lämmön $Q_1$, tekee turbiinissa työn $W_\\text{k}$ ja luovuttaa lämmön $Q_2$ kylmempään meriveteen, ja energian säilymisen mukaan $W_\\text{k} = Q_1 - Q_2$.",
        "tag": "concept",
        "points": 1
       },
