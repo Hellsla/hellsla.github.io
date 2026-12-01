@@ -1,24 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: f09364ba8de0d1d2
+CONTENT-HASH: 5a33f2602de40ca3
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:137 — "Kun kuorma on resistiivinen" and "ideaalinen" (lines 123, 137) are not explained for S2 readers — add a short gloss at first use: "kuorma eli laite, joka käyttää sähköä", "ideaalinen muuntaja eli muuntaja, jossa ei häviä energiaa".
-- inquiry.json ennuste-dc — the prediction is settled only by the theory text (no experiment can show it; the sim covers transmission loss only) — acceptable for the topic, but a one-line note in the reveal "pending" text that the evidence is the theory and the Pysähdy box, not the sim, would keep the student from looking for it in the sim.
-- inquiry.json koe-1 — the sim only computes I = P : U and P_h = R I², so the experiment confirms the formula's arithmetic more than it lets the result emerge. Fine for this slot; the sim-spec's other findings (loss share grows with power and length, a low voltage cannot carry high power) are not used by any task. One optional second experiment (vary l or P) would use them.
-- inquiry.json kertaus-induktio — the id says "induktio" but the item asks about effective value; the prior it checks is not what the lesson's first idea needs (induction). Consider an item on changing flux inducing a voltage, which prediction 1 depends on.
-- inquiry.json check-1 — the correct option is the longest and the only one naming both P = UI and the squared dependence; shorten it or lengthen the distractors.
+- lesson.md "Todellinen kantaverkko on kolmivaiheinen" — pääjännite, pätöteho, tehokerroin and cos φ are new, unexplained words for an S2 reader and lie beyond the slot's goals; the section is not needed to answer anything — shorten it to two sentences or make it a closed extension box, and explain "pätöteho" and "ideaalinen" at first use.
+- sim "Nostomuuntaja N₂ : N₁ = 20" (sim-spec, readout) vs. lesson definition of muuntosuhde N₁ : N₂ — the same word is used for the inverted ratio; show N₁ : N₂ (= 1 : 20) or say "kierrosluvun suhde N₂ : N₁".
+- ennuste-jannite prompt compares 200 kV and 400 kV, but koe-1 starts at 100 kV; the first row the student records (100 kV) does not match the prediction's pair — say "kaksinkertainen jännite" in the experiment intro with the 200 to 400 pair explicitly marked.
+- "Kertaa: tehollinen jännite" retrieval is optional and sits before the prediction; it tests recall of a formula, not the induction idea the lesson builds on (prior item 1) — consider asking the induction question instead.
+- loss-graph in the Kaava section shows 12 %, 3,0 %, 0,75 %, the same values as the experiment; fine after the experiment, but the figure caption could ask the student to read the 1 : 4 step for each doubling.
 
 ## Checked
-- Path: hook → retrieval → two predictions → sim and experiment (min 3 records) → explain → theory → reflect → staged example → error-spotting → transfer with 3 hints → checks → exit; one lesson's workload.
-- The opening question is not answered before commitment; the hook and the top Miksi give 400 kV and 230 V but no reason.
-- Ennuste 2 can be refuted by koe-1 (U = 100, 200, 400 kV, P and l locked); each wrong option's feedback names the misconception (the half, U²/R, same power).
-- Slot goals met: transformer, power conservation, transmission loss, grid; the societal side is served by the Fingrid figure and the grid figure.
-- Figures: the grid and loss-graph captures at 390 px are legible and uncluttered; the graph carries its values and the colour is not alone; the loss graph sits in Teoria, after the experiment, so it gives nothing away early.
-- The sim at 390 px: picture, bars and three sliders show; howto, model and calc are behind the named boxes; the lead is under 30 words.
-- Worked example has seven stages, one step each, and does not repeat any exercise. The transfer task's mistakes (U²/R, R·I, unit) are real.
-- Exit ticket tests the transformer ratio and P_h ∝ I²; the misconception box is closed and names the three real errors.
-- Finnish: the case after number and unit is correct ("$400\,\text{kV}$:n", "$230\,\text{V}$:ksi"); sentences are short; glossary terms match.
-- Not judged: the exercise set (reviewed apart) and the mechanics tested before the review.
+- Learning path: opening Miksi question is answered in Siirtohäviö ja suurjännite and in the conclusion; prerequisite fy7-7 retrieved; goals of the slot covered, no more.
+- Ennuste 1 (battery) and 2 (doubling) each have misconception-based distractors with feedback that repairs (U²:R, "half because current halves"); both revealed only after the evidence or theory.
+- koe-1 locks P and l, varies U only, min 3 rows, can refute the "halves" and "grows" predictions (model values 24 / 6,0 / 1,5 MW).
+- Simulation (390 px capture): picture, bars and key values readable; assumptions behind closed boxes; text lead under 30 words.
+- Worked example has seven stages, one step each, symbolic before numeric, reasonableness check by power conservation.
+- Etsi virhe, tuulipuisto transfer task with three hints, mistake values with named errors; solutions follow the 7-step form.
+- Checks concept/calculation/explain with observable criteria; exit ticket tests turns ratio and I² dependence.
+- Figures (loss graph at 390 px) legible, labelled in LaTeX, colour paired with text values.
+- Workload fits one lesson (two predictions, one experiment, optional extras).

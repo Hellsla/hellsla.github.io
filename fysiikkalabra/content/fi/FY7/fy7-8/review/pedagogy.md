@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 8dbc2bc73505112c
+CONTENT-HASH: bb6171d249f8f4a6
 
 ## Blocking
 
 ## Polish
-- lesson.md "Teho säilyy, virta muuttuu" — "se vaihtaa suuren virran suureksi jännitteeksi tai päinvastoin" is ambiguous (reads as large current becoming large voltage) — "se vaihtaa suuren virran pieneen virtaan ja pienen jännitteen suureen, tai päinvastoin" or "kun jännite kasvaa, virta pienenee samassa suhteessa".
-- inquiry.json `ennuste-dc` — the prediction is revealed only by theory (`after: teoria-osa`); the sim has no DC case, so nothing the student manipulates tests it. The pysähdy in Ydinajatus asks the same question right after, which makes the prediction feel repeated. Fine for the core path; optionally add a DC/AC switch to the sim, or turn the pysähdy into a different question (e.g. what happens at the moment of switching on).
-- inquiry.json `kertaus-induktio` — the retrieval item tests only rms value, while the lesson rests on induction (the other `prior` item); a one-line retrieval of "what makes a coil produce voltage" would fit the transformer better. Optional item, so only taste.
-- lesson.md "Yleinen virhekäsitys" — "Siirtojännite on johtimien ja maan tai johtimien keskinäinen jännite" is hard for a first-time reader; shorten to "Siirtojännite on johtimien välinen jännite, ei johdon pituuden yli oleva jännitehäviö".
-- Hook wording "Se vaatii kalliita muuntajia ja korkeita pylväitä" half-hints at the cost explanation; harmless but the question stays open, so only taste.
+- lesson.md "Todellinen kantaverkko on kolmivaiheinen" — the P = √3 U I cosφ block goes beyond the slot's goals and adds load before the example; the lesson already says the calculations use the simple model — consider moving it to a closed box or shortening it to the two sentences "400 kV is the line-to-line voltage; the real grid has three phases".
+- inquiry.json "simulaatio"/"koe-1" — the sim only evaluates P_h = R I², so the experiment confirms the formula's arithmetic; the transformer ratio itself (U1:U2 = N1:N2) has no student action beyond the pysähdy and the example. Acceptable for one hour; an optional second experiment on the ratio would help later.
+- inquiry.json "ennuste-dc" — revealed by reading Ydinajatus, so the student never meets evidence for the DC claim (the sim cannot show it); the "Ennuste 1" label implies an experiment. Fine as is, but the pending text could say it is settled by the theory.
+- inquiry.json "siirto" mistakes value 2.4 — feedback says "R I ... jaettuna tuhannella", which is hard to follow; say "$R I = 2400\,\text{V}$, jännitehäviö, ei teho".
+- inquiry.json "virhe" second option — "jolloin 27 kW" is an invented result; replace with the plain claim "yksikkö on väärin".
 
 ## Checked
-- Path: prerequisite fy7-7 (rms, AC) and induction are used; Miksi question (400 kV vs 230 V) is answered by koe-1, the theory and the loss graph; goals of the slot covered, nothing beyond (three-phase kept as a short note).
-- Prediction 2 can be refuted: koe-1 varies only U with P and l locked, min 3 rows; each wrong option names its misconception (halving, U²/R, unchanged) and is repaired with model values.
-- The simulation (capture 1280) is readable: picture, bars with P_perille and P_h in one scale, three controls, text behind Käyttöohje / Mallin oletukset / Laskennan selitys; model values called model values.
-- Figures sit beside the paragraph they explain; loss-graph legible at 390 px (labelled points, units in LaTeX); theory graph comes after the experiment, so it does not disclose the answer.
-- Worked example is staged in seven steps, one idea per step, symbols before numbers, with unit and reasonableness checks; it differs from the siirto task (wind farm) and the Etsi virhe item.
-- Feedback in Etsi virhe, siirto and check items repairs the error (U²/R, RI, unit slip, inverted ratio) rather than restating the answer; solutions complete.
-- Exit ticket tests the two core ideas (turns ratio; I² dependence); checks: concept, calculation, explanation with observable criteria that match the question.
-- Workload fits one hour (one sim, one experiment, optional items marked optional).
-- Finnish and glossary terms (muuntaja, muuntosuhde, suurjännite, siirtohäviö) correct; energy into internal energy wording follows P1.
-- Content hash unchanged at the end.
+- Learning path: prerequisite retrieval (effective value) fits fy7-7; opening Miksi question is answered by the experiment and theory; slot goals covered (transformer, transmission, societal role).
+- Predictions are arguable before evidence; wrong-option feedback repairs the misconception (U²/R, "half", DC voltage transfer), no answer disclosed before commitment.
+- Experiment koe-1 locks P and l, varies U, min 3 matches reveal; can refute the "half" and "U²/R" predictions (model values 6,0 → 1,5 MW).
+- Sim at 390 px: picture, key readout, controls and closed boxes (Käyttöohje, Mallin oletukset, Laskennan selitys) legible; lead text short.
+- Grid figure legible at 390 px; labels and colours meaningful, voltages labelled.
+- Worked example staged in seven steps, symbolic first, units, reasonableness check; differs from exercises and the transfer task.
+- Transfer task has three progressive hints, real mistake values, complete solution.
+- Checks: concept item with misconception distractors; calculation; explain with observable criteria matching the prompt; exit ticket tests the two core ideas.
+- Finnish and glossary terms (muuntaja, muuntosuhde, suurjännite, siirtohäviö) correct; case after number+unit correct; energy-into-heat phrasing follows the house rule.
+- Workload is about one lesson (core path: 2 predictions, 1 experiment, 1 check, optional extras).
