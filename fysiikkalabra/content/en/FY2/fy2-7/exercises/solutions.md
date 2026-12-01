@@ -247,7 +247,7 @@ $$.
 **Substitution:** The sum of the sent energies is $2650\,\text{MWh}$ and that of the arrived energies $2395\,\text{MWh}$. So $E_\text{loss} = 2650\,\text{MWh} - 2395\,\text{MWh} = 255\,\text{MWh}$ and $p = \dfrac{255\,\text{MWh}}{2650\,\text{MWh}} = 0.0962 = 9.62\,\%$
 **Answer:** $9.62\,\%$, three significant figures, because the energies are given with three digits (example data set). The monthly share of the loss is $9.1\,\%$ in January, $8.9\,\%$ in February, $9.8\,\%$ in March and $11\,\%$ in April, so it is greatest in April.
 
-Explanation: the need for heat decreases in spring, but the loss decreases ($75 \to 49\,\text{MWh}$) by about $35\,\%$, but the energy fed in decreases ($820 \to 430\,\text{MWh}$) by about $48\,\%$, because the pipes are hot and the ground is cold in spring too, so the loss is a greater share of a smaller energy.
+Explanation: the need for heat decreases in spring. The energy fed in decreases ($820 \to 430\,\text{MWh}$) by about $48\,\%$, but the loss ($75 \to 49\,\text{MWh}$) only by about $35\,\%$. The loss decreases less because the pipes are hot and the ground is cold in spring too, so the loss is a greater share of a smaller energy.
 
 **Reasonableness:** The monthly shares are between $8.9\,\%$ and $11\,\%$, so the $9.62\,\%$ of the whole period lies between them. Also $$
 \begin{aligned}

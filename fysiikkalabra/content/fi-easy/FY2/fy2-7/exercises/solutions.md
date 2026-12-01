@@ -238,7 +238,7 @@ $$.
 **Sijoitus:** Lähtevien energioiden summa on $2650\,\text{MWh}$ ja perille tulleiden $2395\,\text{MWh}$. Siten $E_\text{häviö} = 2650\,\text{MWh} - 2395\,\text{MWh} = 255\,\text{MWh}$ ja $p = \dfrac{255\,\text{MWh}}{2650\,\text{MWh}} = 0{,}0962 = 9{,}62\,\%$
 **Vastaus:** $9{,}62\,\%$, kolme merkitsevää numeroa, koska energiat on annettu kolmella numerolla (esimerkkiaineisto). Kuukausittain häviön osuus on tammikuussa $9{,}1\,\%$, helmikuussa $8{,}9\,\%$, maaliskuussa $9{,}8\,\%$ ja huhtikuussa $11\,\%$. Se on siis suurin huhtikuussa. Selitys: lämmön tarve pienenee keväällä.
 
-Häviö pienenee ($75 \to 49\,\text{MWh}$) kuitenkin noin $35\,\%$. Syötetty energia pienenee ($820 \to 430\,\text{MWh}$) noin $48\,\%$, koska putket ovat kuumia ja maa on kylmää myös keväällä. Siksi häviö on suurempi osa pienemmästä energiasta.
+Syötetty energia pienenee ($820 \to 430\,\text{MWh}$) noin $48\,\%$. Häviö pienenee ($75 \to 49\,\text{MWh}$) vain noin $35\,\%$. Häviö pienenee vähemmän, koska putket ovat kuumia ja maa on kylmää myös keväällä. Siksi häviö on suurempi osa pienemmästä energiasta.
 
 **Järkevyys:** Kuukausien osuudet ovat $8{,}9\,\%$ ja $11\,\%$ välillä, joten koko jakson $9{,}62\,\%$ on niiden välissä. Lisäksi $$
 \begin{aligned}
