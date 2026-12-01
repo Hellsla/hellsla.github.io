@@ -1,11 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 3f49f92c81dc9eee
+CONTENT-HASH: 2ca799a6a83cadb6
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Opened "Vastaus" state of the Pysähdy ja mieti boxes is not in any capture and no browser was available to render it; the layout checks (360–1920 px, answers open) were clean in checks.txt, and the widest inline answer formula fits a 360 px box by estimate.
+(none)
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti boxes only): the new/changed boxes' wording, units, decimal comma and LaTeX read from the diff and source; box rendering confirmed in captures fy6-5-stage-selita-390-1, fy6-5-theory-1280-1, fy6-2-stage-selita-390-5, fy6-10-stage-selita-390-7 (label, question, closed Vastaus, no clipping at 390 px or 1280 px, no red KaTeX); the same shared component renders every lesson's boxes.
+- Delta review (teacher-figure and wording: new hero and suunnat pictures, Koe 4 no longer optional). Opened fy6-14-intro-1280, fy6-14-top-390, fy6-14-fig-2-390 and fy6-14-exp-koe-4-390-1.
+- The hero picture shows the breadboard, red LED, resistor and solar panel, and is clean at both widths. It is a restrained phenomenon illustration with no needless labels.
+- Fig 2 (suunnat picture as the background of the circuit diagrams) has its LaTeX labels (U, R, I, anodi, katodi) and the direction arrows legible. Nothing is clipped, and the I = 0 and "päästösuunta/estosuunta" captions read well.
+- Koe 4 renders normally. The "optional" flag is gone and no label is left over. The intro, Alkutila block, circuit and graph show no clipping, and the units and decimal comma are LaTeX.
+- The layout and a11y checks in the packet are clean. The wording diff has no numbers or symbols.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
