@@ -4,8 +4,8 @@
 - **7–12 min, Predict.** Both predictions individually and committed, with a reason.
 - **12–35 min, Investigate.** Pairs explore the ITER cross-section (one reads, one notes, then swap) and write the magnet explanation; read *The parts of the machine* (prediction 1 opens); the word match.
 - **35–50 min, Theory summary.** Key idea and the fusion-gain formula with the bar chart (prediction 2 opens); the pair discussion on gain and electricity; back to the predictions.
-- **50–65 min, Apply.** The worked example step by step; find the error. The parts quiz is optional. By default, the reading *Fuel, blankets and radiation* and the tritium calculation are homework; do them in class only if the lesson runs ahead.
-- **65–75 min, Check your understanding.** Three checks individually, the explanation task, the summary and the French corner.
+- **50–65 min, Apply.** The worked example step by step; find the error; the short calculation of $Q$ and the helium power (`gain-alpha`). The parts quiz is optional. By default, the reading *Fuel, blankets and radiation* and the tritium calculation are homework; do them in class only if the lesson runs ahead.
+- **65–75 min, Check your understanding.** Three checks individually, the explanation task and the summary. The French corner is optional: only if time remains.
 
 ## Organisation and preparation
 - Pairs on one device for the explorer; each student writes their own answers.
@@ -13,6 +13,7 @@
 - A physical prop helps: a ring doughnut or a bicycle tube to show *toroidal* (around the ring) and *poloidal* (around the tube).
 
 ## Assessment
+- The `gain-alpha` calculation: $Q = 3.0$ and helium power about 48 MW (3.5/17.6 of the 240 MW fusion power); the share is taken of the fusion power, not the heating.
 - The tritium calculation: complete steps (given, principle, formula, conversions, substitution, answer, reasonableness), correct conversion of MeV to J and u to kg, answer about 0.36 g with a unit.
 - The explanation task: 500 MW is heat in the plasma, not electricity; ITER has no turbines, and the plant draws 110–620 MW (iter.org), far more than the 50 MW that reaches the plasma; at least one further requirement for a power plant.
 - Language: correct use of *gain*, *breakeven*, *burning plasma* and *to convert*; a sentence starter used to contrast (*whereas*, *does not mean that*).
