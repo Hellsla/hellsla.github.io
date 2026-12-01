@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 881bdfb1ccc5f092
+CONTENT-HASH: 21cde8b6d09c395a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] lesson.md Suora sovitetaan -osio at 1280 px (theory-1280-1) — a tall empty gap sits above the subheading beside the figure; shared figure/text layout, not this lesson's text.
-- [Minor] pysähdy-vastaus (carried over) — inline \frac should be \tfrac.
+(none)
 
 ## Checked
-- Opened fy1-4-theory-1280-1 and -2: the split Lineaarinen malli paragraphs, the new (0; 0) and the revised pysähdy task render cleanly. Each paragraph holds one idea. The new explanations (eli lukuarvoja antava, eli taipua käyräksi, eli aina samalla tavalla) read as fluent Finnish.
-- Opened fy1-4-example-390-1: the new "silmämääräisesti … ylä- ja alapuolella" sentence in Vaihe 1 fits, with no clipping. Figures were not changed.
-- inquiry.json (neliöllinen poikkeama, epävarmuus, Tutki model answer and criteria) judged from the diff: numbers and symbols are in LaTeX and the wording is consistent. I did not open the sim or Tutki captures again.
+- Delta (inquiry.json only): opened fy1-4-stage-tutki-390-3. The extended Johtopäätös prompt ("Sopiiko suora kokeen 3 pisteisiin? Mistä sen huomasit?") wraps cleanly at 390 px, with no clipping, and the textarea and buttons sit below it as before.
+- The prompt is a plain, clear Finnish question. The model-answer text is not visible without a commitment; I judged it from the diff.
+- Figures and the rest of the page are unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

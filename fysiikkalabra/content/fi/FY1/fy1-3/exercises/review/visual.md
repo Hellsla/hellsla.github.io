@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 422823d565ff9ac4
+CONTENT-HASH: 0bd5a3e23723e764
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md L3-03 Kaava — the three aligned rows centre on the relation sign but with mixed row heights (the fraction rows); reads well, optional.
-- [Minor] solutions.md L3-06 Vastaus — "0,0025 % eli 2,5 · 10^-5 (laskettu arvo 0,00246 %)" mixes three forms of one number; choose one form.
+- [Minor] solutions.md L3-01 Vastaus — "koska lukema $3{,}44\,\text{s}$ ja oikea aika $3{,}50\,\text{s}$ on annettu sadasosasekunnin tarkkuudella": the plural subject takes "on annettu"; write "ovat annetut sadasosasekunnin tarkkuudella" (for science: the data have three figures, so check that the two-figure reasoning holds).
+- [Minor] exercises.json L2-08 feedback — "koska tulosten epävarmuus on 0,2 s, joka..." chain "koska ... joten" is long; split after "pyöristettynä." optional.
 
 ## Checked
-- Delta (L3-01 now a percent task, L3-03 split into a) and b), L2-09 moved to L3-06, L2-08 text and feedback): opened lesson captures fy1-3-open-exercises-L3-1280-1, -2, -4, -10.
-- L3-01 solution (Kaava four rows, Sijoitus, Vastaus pill -1,7 %, Järkevyys with the colon division) and L3-03 (Kaava, Muunnokset, Sijoitus, Summa) render aligned, with no clipping; L3-06 (Mallivastaus b to d, Vastaus) reads cleanly, with units and the NOTES colon division correct.
-- Numbers and units are in LaTeX; the decimal comma is correct; the instructions say what to do and which part the answer field takes.
-- Not reopened: L2-08 (a wording and feedback sentence only), other exercises (unchanged).
+- Delta: L2-08 two feedback texts (vaihteluväli wording, split sentence), L3-01 tolerance 0,03 to 0,17 and its Vastaus paragraph, L2-08 Mallivastaus wording.
+- Opened fy1-3-open-exercises-L3-1280-1 and -2 (L3-01 task 3-18, solution rows, Vastaus pill, Järkevyys; next task 3-19) and contact-6.png (L2-08 task 3-17, its options, feedback and Mallivastaus).
+- Numbers and units are LaTeX with decimal commas; the aligned rows render with no clipping; the colon division stays.
+- Not reopened: other exercises (unchanged).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

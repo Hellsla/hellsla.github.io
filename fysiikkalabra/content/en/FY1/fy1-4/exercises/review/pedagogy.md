@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 06f2c3168cb27c3c
+CONTENT-HASH: 89856d94e4cbda12
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json L3-05: the steeper line (through (1.0 s; 0.55 m) and (6.0 s; 3.45 m)) has only one data point clearly below it (5.0 s; 2.60 m). The others lie on or above it, so "points on both sides of each line" holds only barely. Lower the end point a little, for example (6.0 s; 3.40 m), if the answer 16 % allows it.
+- exercises.json L3-05: the steeper line (0.55 + 0.58 (t-1)) still has only one data point clearly below it (5.0 s; 2.60 m). The new wording ("along the edges of the band, need not pass through any data point") makes this acceptable, but lowering the end point to (6.0 s; 3.40 m) would make "points on both sides" fully true if the answer 16 % allows it.
 
 ## Checked
-- L2-02: new data table with its own points (not the earlier figure points). The task now says to fit the line through the middle and that it need not hit the points. Least-squares gives 0.794 t + 0.52 and 6.87 m. The solution reads (1.0 s; 1.3 m) and (6.0 s; 5.3 m), k = 0.80 m/s, 6.9 m. Tolerance 6.5 to 7.3 m is fair for an eye fit, and the reasonableness check agrees.
-- L2-02: the solution explains the principle (random scatter, line through the middle, extrapolation is only an estimate) before the formula, and can be followed step by step.
-- L3-05: the "find the student's error" part is replaced by a constructive task: fit your own line, then use the steeper and gentler lines as bounds. The arithmetic is correct: 0.58 and 0.42 m/s, mean 0.50, half range 0.080, 16 %. The comparison of your own slope with the range is explained in the solution.
-- L3-05: the final question (what the estimate does not guarantee) is answered in the solution. The "error" kind is correctly changed to "model".
-- L2-09: the task now says to fit a line by eye on the 6 to 12 h points and read two points far apart. Marking points without joining them matches the glossary definition of kuvaaja. The solution is consistent (7.3 and 16.4 gives 1.52 °C/h, 10.3 and 22.5 °C checked). The answer 1.5 °C/h is unchanged.
-- The model answer a) no longer allows a joining curve, consistent with the lesson.
-- L1-0x reasonableness wording "error" to "uncertainty" is terminology only.
-- answers.py is consistent with the solutions and tolerances.
-- Hash at the start and at the end: 06f2c3168cb27c3c (en).
+- L3-05: the statement that the lines run along the band's edges and need not touch any point is consistent between task text and Principle in the solution. It also removes the earlier flat statement that neither line passes through a point.
+- L3-05 reasonableness: scatter of 0.2 m is 7 % of the 2.75 m rise and the band width of 0.4 m is 15 %. Both are correct, and the argument that about 16 % is of the same order is sound.
+- L3-05 arithmetic is unchanged: slopes 0.58 and 0.42 m/s, mean 0.50, half range 0.08, 16 %.
+- L2-09 model answer c): 7.3 + 1.52·2 = 10.3 (measured 10.4) and 7.3 + 1.52·4 = 13.4 (measured 13.5, corrected from 13.3). The maximum difference of 0.1 degrees C is now correct and consistent.
+- L2-09 extrapolation values (22.5 and -1.8 degrees C) are unchanged and still correct.
+- Hash at the start: 89856d94e4cbda12 (en). Hash at the end: unchanged.

@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 766a543942e63ef2
+CONTENT-HASH: e420f4c66711d45b
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] lesson.md "Error estimate" section — the paragraph before the display formula and the one after are now split by the `###` heading, which works; the second paragraph is about 85 words, fine. Nothing to fix. (Optional: none.)
+- none
 
 ## Checked
-Delta (new `###` subheadings Error estimate, Rounding, Uncertainty of a reading, Relative uncertainty, Correcting a systematic error; split paragraph; reworded Predict 2 choices).
-- fy1-3-theory-1280-2.png and -3.png: new headings at consistent level and weight, paragraphs short, formulas display-set with named symbols, figure beside its paragraph, `\Delta x` and the units in LaTeX, no overflow or gaps.
-- fy1-3-open-ennusta-1280-1.png: Prediction 1 and the reworded Prediction 2 (prompt, four choices) render cleanly, units in LaTeX; the new wording reads naturally.
-- Other captures unchanged by the diff; not reopened.
+Delta: inquiry.json only, one numeric task's hint and solution ($0.0850\,\text{s}$ became $0.085\,\text{s}$, text only, no figure or layout change).
+- fy1-3-lab-1280.png: the Investigate stage with the simulation beside the experiments is intact. The changed task sits in the closed "More to investigate" box, so I judged it from the source diff. The hint, Given and Substitution use LaTeX with units, and $0.085\,\text{s}$ is consistent in all three places.
+- Other captures are unchanged by the diff and were not reopened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 5

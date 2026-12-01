@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d9aafec7e455e37f
+CONTENT-HASH: 7186f36414962227
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson Teoria, "Pysähdy ja mieti" under the range-half figure — the check-in sits between the figure and the remark "Vaihteluvälin puolikas on yksinkertainen arvio…"; fine, optional to move the remark above it.
-- [Minor] inquiry check (systematic error) — option "Oikean ajan yläpuolelle, ja ero jää pysyvästi." is short; reads naturally, no change needed.
+- [Minor] inquiry.json exp-3 hint and solution — "0,085 s" now matches the rounded table value and the answer paragraph; no presentation issue. Optional: the closed "Koe 3" box shows no hint or solution in the captures, so the changed text was judged from source.
 
 ## Checked
-- Delta (new ### subheadings Virhearvio, Pyöristys, Lukeman epävarmuus, Suhteellinen epävarmuus, Systemaattisen virheen korjaus; paragraph split; reworded mittausepävarmuus sentence; inquiry wording): opened fy1-3-stage-selita-390-3 and -4.
-- Headings are short, consistent, sit above their formula or paragraph; the split paragraphs are under 120 words and the range-half figure still follows its explanation. Formulas render in KaTeX, with no clipping at 390 px.
-- Finnish: "Virhearvio on tässä arvio mittausepävarmuudesta" is clear, with glossary terms used consistently; the inquiry options read fluently.
-- Not reopened: figures, sim, example (unchanged).
+- Delta: one number change (0,0850 to 0,085 s) in the hint and solution of Koe 3 (Tutki, optional box).
+- Opened fy1-3-stage-tutki-390-2 and -3 (Koe 3 box, the data task and the layout around them) and contact-1.png (opening, sim, figures, example, stages).
+- The \dfrac fraction and the unit markup are valid LaTeX and consistent with the answer paragraph; the layout around the box is intact, with no clipping or overflow at 390 px.
+- Not reopened: figures, simulation, example, theory (unchanged).
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

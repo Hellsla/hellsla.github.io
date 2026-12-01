@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: aa3782689af03321
+CONTENT-HASH: 3e9176d500581fb6
 
 ## Blocking
 
 ## Polish
-- [Minor] Käyttöohje: the removed colour key (siniset pisteet, oranssi suora, punaiset janat) is still not visible; the howto text names the orange line and red segments, so the key could say "siniset pisteet" too (carried).
-- [Minor] lesson.md Pysähdy answer for k: inline `\frac` chain should be `\tfrac` (carried).
+- [Minor] Käyttöohje: colour key (siniset pisteet, oranssi suora, punaiset janat) still not visible (carried).
+- [Minor] lesson.md Pysähdy answer for k: inline \frac chain should be \tfrac (carried).
 
 ## Checked
-- Delta (lesson.md and inquiry.json: theory paragraphs split, Pysähdy rewording, stage 1 of the kettle example, calc/model/criteria texts, "epävarmuus" wording).
-- Opened fy1-4-theory-1280-1 (the split Lineaarinen malli paragraphs sit under the figure row, one idea each, no gap or overlap), fy1-4-example-390-1 (stage 1 text wraps, maths intact), fy1-4-lab-1280 (sim and experiments unchanged), fy1-4-open-tarkista-1280-1 (the exit ticket and checks survived).
-- Figures are unchanged (teacher-approved); I did not reopen them.
-- The new text keeps units and symbols in LaTeX ($U$, $x$, $d$:n); the Finnish reads fluently.
+- Delta: inquiry.json Johtopäätös (prompt and model answer, only changed text).
+- Opened fy1-4-stage-tutki-390-3 (the Johtopäätös card at 390 px: the longer prompt wraps cleanly, textarea and buttons intact, nothing clipped) and fy1-4-open-tarkista-1280-3 and -4 (surrounding Testaa ja arvioi layout survived).
+- The model answer (shown behind the button, judged from source): units and symbols in LaTeX with {,}, "suunnilleen" added, fluent; the added question about experiment 3 is its own sentence, last.
+- Figures unchanged (teacher-approved), not reopened.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4
