@@ -29,6 +29,8 @@ fy8-2	253	= 1{,}9375\,\text{eV}	= 1.9375\,\text{eV}
 fy8-3	190	E_n = -\frac{13{,}6\,\text{eV}}{n^2}	E_n = -\frac{13.6\,\text{eV}}{n^2}	elektronin energia vetyatomissa	electron energy in the hydrogen atom	MAFY	Atomi-, säteily- ja ydinfysiikan kaavoja	MAFY: E_n = −R_H hc/n²; tunnin muoto E_n = −13,6 eV/n², sama laki (R_H hc = 13,6 eV)
 fy8-3	196	hf = E_\text{y} - E_\text{a}	hf = E_\text{u} - E_\text{l}					
 fy8-3	196	\lambda = \frac{hc}{E_\text{y} - E_\text{a}}	\lambda = \frac{hc}{E_\text{u} - E_\text{l}}					
+fy8-3	120	hc = \frac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}998 \cdot 10^{8}\,\text{m/s}}{1{,}602 \cdot 10^{-19}\,\text{J/eV}}	hc = \frac{6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2.998 \cdot 10^{8}\,\text{m/s}}{1.602 \cdot 10^{-19}\,\text{J/eV}}					
+fy8-3	120	\approx 1{,}240 \cdot 10^{-6}\,\text{eV m} = 1240\,\text{eV nm}	\approx 1.240 \cdot 10^{-6}\,\text{eV m} = 1240\,\text{eV nm}					
 fy8-3	266	\frac{hc}{\lambda} = E_3 - E_2	\frac{hc}{\lambda} = E_3 - E_2					
 fy8-3	266	\lambda = \frac{hc}{E_3 - E_2}	\lambda = \frac{hc}{E_3 - E_2}					
 fy8-3	280	E_3 - E_2	E_3 - E_2					
@@ -106,6 +108,9 @@ fy8-9	516	A = \lambda N	A = \lambda N	aktiivisuus	activity	MAFY	Atomi-, säteily
 fy8-9	520	N = N_0 e^{-\lambda t}	N = N_0 e^{-\lambda t}	hajoamislaki	law of radioactive decay	MAFY	Atomi-, säteily- ja ydinfysiikan kaavoja	MAFY: N = N₀e^(−λt)
 fy8-9	524	\lambda = \frac{\ln 2}{T_{1/2}}	\lambda = \frac{\ln 2}{T_{1/2}}	hajoamisvakio	decay constant	MAFY	Atomi-, säteily- ja ydinfysiikan kaavoja	MAFY: λ = ln 2/T_½
 fy8-9	528	A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}	A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}					
+fy8-9	143	\frac{N}{N_0} = \left(\frac{1}{2}\right)^{t/T_{1/2}}	\frac{N}{N_0} = \left(\frac{1}{2}\right)^{t/T_{1/2}}					
+fy8-9	143	\ln\frac{N}{N_0} = \frac{t}{T_{1/2}}\ln\frac{1}{2} = -\frac{t}{T_{1/2}}\ln 2	\ln\frac{N}{N_0} = \frac{t}{T_{1/2}}\ln\frac{1}{2} = -\frac{t}{T_{1/2}}\ln 2					
+fy8-9	143	t = T_{1/2}\,\frac{\ln(N_0/N)}{\ln 2}	t = T_{1/2}\,\frac{\ln(N_0/N)}{\ln 2}					
 fy8-9	535	y = A\,e^{-Ct} + B	y = A\,e^{-Ct} + B					
 fy8-9	626	A = A_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}	A = A_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}					
 fy8-9	637	A = A_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}	A = A_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}					
