@@ -154,7 +154,11 @@ Virta pienenee kolmasosaan, koska $I = P : U$. Häviöteho $P_\text{h} = R I^2$ 
 ```
 
 ### Todellinen kantaverkko on kolmivaiheinen
-Suomen todellinen kantaverkko on kolmivaiheinen: johdolla on kolme vaihejohdinta, ja esimerkiksi $400\,\text{kV}$ on vaihejohtimien välinen jännite. Periaate on sama kuin yksinkertaistetussa mallissa: suuri siirtojännite pienentää virtaa ja häviöitä. Tämän luvun laskutehtävissä käytetään tarkoituksella yksinkertaistettua kaksijohtimista mallia $P = UI$, ellei tehtävässä toisin mainita.
+Suomen todellinen kantaverkko on kolmivaiheinen: johdolla on kolme vaihejohdinta, ja esimerkiksi $400\,\text{kV}$ on vaihejohtimien välinen jännite eli pääjännite. Tasaisesti kuormitetun kolmivaiheverkon pätöteho on
+```latex
+P = \sqrt{3}\,U I \cos\varphi
+```
+missä $P$ on siirrettävä pätöteho (W), $U$ pääjännite (V), $I$ vaihejohtimen virta (A) ja $\cos\varphi$ tehokerroin. Tehokerroin on yksi, kun virta ja jännite ovat samanvaiheiset. Samalla jännitteellä, virralla ja tehokertoimella kolmivaihejohto siirtää siis noin $1{,}73$-kertaisen tehon kaksijohtimiseen malliin verrattuna. Periaate on kuitenkin sama: suuri siirtojännite pienentää virtaa ja häviöitä. Tämän luvun laskutehtävissä käytetään tarkoituksella yksinkertaistettua kaksijohtimista mallia $P = UI$, ellei tehtävässä toisin mainita.
 
 ## Esimerkki
 Sähköaseman muuntaja laskee alueverkon jännitteen $110\,\text{kV}$ jakeluverkon jännitteeksi $20\,\text{kV}$. Toisiokäämissä on $360$ kierrosta, ja jakeluverkkoon lähtevä virta on $450\,\text{A}$. Kuinka monta kierrosta ensiökäämissä on, ja kuinka suuri virta ensiökäämissä kulkee? Muuntaja oletetaan ideaaliseksi.
@@ -213,4 +217,4 @@ Moni laskee voimajohdon häviötehon lausekkeella $P = U^2 : R$ ja päättelee, 
 - Ideaalisessa muuntajassa $U_1 : U_2 = N_1 : N_2 = I_2 : I_1$. Teho säilyy, joten jännitteen kasvaessa virta pienenee.
 - Siirtojohdon häviöteho on $P_\text{h} = R I^2$, missä $I = P : U$. Kaksinkertainen siirtojännite pienentää häviöt neljäsosaan.
 - Sähkö siirretään pitkiä matkoja suurjännitteellä: Suomen kantaverkon jännitteet ovat $400\,\text{kV}$, $220\,\text{kV}$ ja $110\,\text{kV}$, ja muuntajat laskevat jännitteen vaiheittain pienjänniteverkon $400\,\text{V}$:iin ja $230\,\text{V}$:iin.
-- Laskuissa käytetään yksinkertaistettua kaksijohtimista mallia $P = UI$. Todellinen kantaverkko on kolmivaiheinen: $400\,\text{kV}$ on vaihejohtimien välinen jännite.
+- Laskuissa käytetään yksinkertaistettua kaksijohtimista mallia $P = UI$. Todellinen kantaverkko on kolmivaiheinen: $400\,\text{kV}$ on pääjännite, ja pätöteho on $P = \sqrt{3}\,U I \cos\varphi$.

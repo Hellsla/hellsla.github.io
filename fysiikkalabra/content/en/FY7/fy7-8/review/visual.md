@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7993be53319a4e00
+CONTENT-HASH: 8658315659e9a1d8
 
 ## Blocking
 (none)
@@ -8,10 +8,11 @@ CONTENT-HASH: 7993be53319a4e00
 (none)
 
 ## Checked
-- Delta review. Opened fig-1 (hero), fig-2 (transformer), fig-3 (grid single-line diagram) and fig-4 (charger scene) at 390 px: clean, legible, no clipping, labels in LaTeX, consistent palette, schematic/not-to-scale stated in the descriptions.
-- theory-1280-3 and theory-1280-4: the shortened "The real transmission grid is three-phase" section (no display formula, P = UI kept in the text and list) reads as one fluent paragraph; the layout around it, the Stop-and-think blocks, the loss graph and the closed boxes survived. 400 kV is set as KaTeX with an upright unit and a thin space.
-- Caption of the 750 kV photo: P_h = RI^2 now matches the symbol of the display formula; no visual change.
-- inquiry.json pending text ("...part Key idea of the Theory.") changed in wording only and now names the stage as the interface does.
+- Delta review of the changed section "The real transmission grid is three-phase" (display formula P = \sqrt{3} U I cos(phi), new where-sentence, 1.73 ratio).
+- theory-1280-3 and theory-1280-4: the display box is centred and aligned like the other formula boxes, symbols and cos phi render in KaTeX, the paragraph before and after (about 110 words) reads fluently, the Common misconception and Summary boxes and the loss graph survived.
+- stage-selita-390-6 (390 px): the formula fits without clipping or scroll, the text wraps cleanly, the closed boxes below are intact.
+- Summary line (the changed bullet) is inside a closed box; its source is plain KaTeX with the same notation as the section, no new figure or unit text in the diff.
+- Figures were not changed; the earlier figure review stands.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

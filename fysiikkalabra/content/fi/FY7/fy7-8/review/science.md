@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 8dbc2bc73505112c
+CONTENT-HASH: bb6171d249f8f4a6
 
 ## Blocking
 
 
 ## Polish
-- content/fi/FY7/fy7-8/lesson.md:157 — the lesson no longer gives $P = \sqrt{3}\,UI\cos\varphi$ or the term pääjännite, but the exercise set still needs them: the exercise "Kantaverkon kolmivaiheisen 400 kV:n johdon …" asks for the power without giving the formula (solutions.md:42–49 use it and "pääjännite"), and the aineistotehtävä gives it in its text. Not an error in the lesson; for the exercise review (separate hash): either give the formula in that task text or restore one line in the theory.
+- content/fi/FY7/fy7-8/lesson.md:161 — "noin $1{,}73$-kertaisen tehon kaksijohtimiseen malliin verrattuna" compares with $P = UI$, which has no $\cos\varphi$; the comparison holds when the two-conductor power is taken as $UI\cos\varphi$ (or with $\cos\varphi = 1$). This is a fair simplification (C) and leaves no wrong picture. Optional: "kaksijohtimiseen malliin $P = UI\cos\varphi$ verrattuna".
 
 ## Checked
-- Caption of the 750 kV photo: $P_\text{h} = RI^2$ now matches the symbol of the Kaava section (line 85) and the summary (line 214); physics unchanged (same power at higher voltage → smaller current → smaller loss).
-- Three-phase paragraph (line 157): "400 kV on vaihejohtimien välinen jännite" is right (line-to-line voltage); "suuri siirtojännite pienentää virtaa ja häviöitä" holds for the same transmitted power, which the surrounding theory states; the two-conductor model $P = UI$ is still declared as the calculation model.
-- Summary line 216 agrees with line 157; no leftover √3, cos φ, tehokerroin or pääjännite anywhere in lesson.md, inquiry.json or exit ticket (grep).
-- inquiry.json sim model box (line 108) "kolmivaiheinen, mutta häviön riippuvuus virrasta on sama" stays consistent with the shortened theory.
-- inquiry.json pending text: wording only, refers to the existing Ydinajatus section under Teoria.
-- Figures: changes only teacher-approved pictures; grid figure's alt text still says three-phase lines are drawn single-line, consistent with the text.
-- Hash 8dbc2bc73505112c at start and end.
+- $P = \sqrt{3}\,UI\cos\varphi$ is the right active power of a balanced three-phase system, with $U$ the line-to-line voltage (pääjännite) and $I$ the phase-conductor current. The symbols and units are named, and the condition "tasaisesti kuormitettu" is stated (B satisfied).
+- "Tehokerroin on yksi, kun virta ja jännite ovat samanvaiheiset" is correct. $\sqrt{3} \approx 1{,}73$ was recomputed (one example: $400\,\text{kV} \cdot 1\,\text{kA} \cdot \sqrt{3} \approx 693\,\text{MW}$).
+- Causality is unchanged: a high transmission voltage means a smaller current and smaller losses for the same power. The two-conductor model $P = UI$ is still declared as the model for the chapter's calculations.
+- Summary line 220 agrees with lines 157–161 (pääjännite, the same formula).
+- Consistency with inquiry.json: the sim model box (line 108) still calls the real grid three-phase with the same dependence of the loss on current. Every √2 in inquiry.json is the effective value from the previous chapter and is unrelated to this change. The grid figure's alt text (single-line drawing of three-phase lines) is consistent.
+- Scope: transmission belongs to the FY7 central content "muuntaja ja energian siirto sähkövirran avulla". The formula is given as context, with no calculation required, and no later-course physics is added.
+- This change resolves my previous Polish item: the exercise set's three-phase task and its "pääjännite" are now supported by the theory.
+- Hash bb6171d249f8f4a6 at start and end.

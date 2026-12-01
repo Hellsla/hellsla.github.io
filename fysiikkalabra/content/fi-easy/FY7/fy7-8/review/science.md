@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: f09364ba8de0d1d2
+CONTENT-HASH: 5a33f2602de40ca3
 
 ## Blocking
 
 
 ## Polish
-- exercises/exercises.json:39 (fy7-8-L1-05) — the lesson no longer gives $P = \sqrt{3}\,UI\cos\varphi$ or the term pääjännite, but this level-1 task needs both (answer 554 MW; without the formula a student gets $400\,\text{kV}\cdot 800\,\text{A} = 320\,\text{MW}$). L2-10 states the formula in its text, L1-05 does not — for the exercise review: add "Käytä yhtälöä $P = \sqrt{3}\,UI\cos\varphi$" to L1-05 (or restore the formula in the lesson's three-phase paragraph).
+- lesson.md:171–175 — "pätöteho" appears without a plain explanation (only "siirrettävä pätöteho (W)"); for the selkeä suomi version a half-sentence such as "eli teho, joka siirtyy käyttäjälle" would help. Not a physics error.
+- lesson.md:177 — the factor $1{,}73$ compares a three-conductor line with a two-conductor one; "kolmella johtimella" could be said so that the gain is not read as free. The current text is correct as written (C).
 
 ## Checked
-- lesson.md:68 caption: $P_\text{h} = RI^2$ now matches the symbol of the theory (l. 97, 100), the example (l. 167) and the summary (l. 232).
-- lesson.md:170–171 three-phase paragraph: 400 kV as the voltage between phase conductors is correct; "suuri siirtojännite pienentää virtaa ja häviöitä" holds; the two-conductor model $P = UI$ is stated as a deliberate simplification (C).
-- lesson.md:234 summary agrees with the shortened theory paragraph; no remaining reference in lesson, inquiry or exit ticket to √3, cos φ, pätöteho or pääjännite.
-- inquiry.json:53 pending text: wording only ("Teorian kohdan Ydinajatus"), section Ydinajatus exists; no physics affected.
-- inquiry.json:108 sim model box still says the real grid is three-phase with the same current dependence of the loss: consistent with the edited theory.
-- Figures: carried by teacher approval; not judged.
+- lesson.md:171 — 400 kV is called the voltage between the phase conductors and named pääjännite: correct.
+- lesson.md:173 — $P = \sqrt{3}\,UI\cos\varphi$ is the active power of a balanced three-phase system, with U the line voltage and I the phase-conductor current. The condition "tasaisesti kuormitettu" is stated, so no B finding.
+- lesson.md:175 — the symbols and units are named, and "tehokerroin on yksi, kun virta ja jännite ovat samassa vaiheessa" is correct.
+- lesson.md:177 — recomputed: with the same U, I and cos φ the ratio is √3 = 1,732, so "noin 1,73-kertainen" holds. "Suuri siirtojännite pienentää virtaa ja häviöitä" is unchanged and still correct. The two-conductor model $P = UI$ is still stated as a deliberate simplification (C).
+- lesson.md:240 — the summary now agrees with the theory paragraph: pääjännite and the same formula.
+- Scope: the three-phase formula is given as information about the real grid, and the lesson's calculations keep $P = UI$. It does not displace the FY7 central content "muuntaja ja energian siirto"; cos φ appears only as a named factor (C).
+- My previous Polish item on exercise L1-05 is resolved at lesson level: the lesson now gives the formula and the term pääjännite. Recomputed $\sqrt{3}\cdot 400\,\text{kV}\cdot 800\,\text{A} = 554\,\text{MW}$ (cos φ = 1), which matches the stated answer. The exercise set itself is reviewed separately.
+- Hash checked at start and end: 5a33f2602de40ca3, unchanged.
