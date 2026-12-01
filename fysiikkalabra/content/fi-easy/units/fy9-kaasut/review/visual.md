@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 19e907d9a132dd24
+CONTENT-HASH: 123879023b4243ab
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sovella/solutions.md figures s6-vaaka and s6-pysty — the arrows \overline{F}_p (up) and \overline{G} are drawn about equal in length, and in s6-pysty \overline{F}_{\mu 0} and \overline{G} too, although the text has the plate accelerating upward, which needs the upward force to be longer. For science: check the intended relation; if the net force is up, draw the upward arrow clearly longer.
-- [Minor] s6-pysty — the friction arrow \overline{F}_{\mu 0} starts at the top edge of the plate, not at the contact patch; start it at the patch or the plate's face.
-- [Minor] unit.md — the Kaava heading repeats the chapter title "Paine, kaasut ja lämpövoimakone", while the house rule names the formula section after its law; a plain heading such as "Kaavat" would read better.
-- [Minor] unit.md, second Pysähdy ja mieti — the answer repeats the question almost word for word ("Siksi suoran jatkaminen nollaan on vain kaasumallin ennuste"); add the reason that the real gas condenses and the line is a model.
-- [Minor] unit.md — "n = m/M" is inline with a slash in a sentence; a colon or \tfrac fits NOTES §1 better.
+- [Minor] sovella s4 (voima luukkuun), Sijoitus — the substitution splits `\cdot (0{,}60\,\text{m})^2` onto its own row, so the first row looks unfinished; keep the whole product on one row or break before `=`.
+- [Minor] sovella s8, Sijoitus — intermediate masses 3451 kg and 2619 kg carry four figures against the two-figure data; acceptable as intermediates, but a short "välitulos" cue would help the reader.
+- [Minor] sovella s9 (150 kPa), Muunnokset — the long `\dfrac{\text{kg}}{\text{mol}}` stacked units inside the fraction are small at 390 px; still legible and not clipped.
 
 ## Checked
-- Contact sheets 2–6 (captures #13–#69), the opening at 1280 px (#41), stage selita at 390 px parts 1–5 (kartta, rengas, formulas, kone figure, pysähdy boxes, johda).
-- No fig-N-390 captures exist. The four figures that appear only in Sovella (s3-graph, s3-extra, s6-vaaka, s6-pysty) were not in any capture, so I rendered them myself from preview/fy9-kaasut.html at 390 px and opened each.
-- Opened states of stage ennusta, tutki, sovella, exercises, tarkista and the teacher notes were judged from the contact sheets at lower resolution. I found no clipping or overflow, and the layout checks are clean.
+- Contact sheet 1, then at readable size: sovella-390 parts 4, 5, 6, 8, 9, 10, 11. These cover the s8 solution (ideal gas, mass change) and the s9 solution (Q = 1,20 kJ, p = 150 kPa) at 390 px, the re-split rows named in the task.
+- s8 and s9 solutions: the aligned rows no longer clip. The Muunnokset, Sijoitus and Vastaus blocks sit inside their cards, the `=` signs are aligned, units are upright with thin spaces, and the Vastaus is boxed and set apart.
+- Järkevyys blocks and the "Mikä vaihe oli sinusta vaikein?" chips are readable. Hints and solution open inside their cards.
+- Not individually opened: the other figures (hero, kartta, rengas, kone, s3 graphs, s6 force diagrams) and the 1280 captures. They are unchanged since my last PASS (the delta only re-broke the s8 and s9 formulas), and the contact sheet shows no regression in layout.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
