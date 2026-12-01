@@ -289,10 +289,9 @@
     {
       "id": "fy1-7-L2-09",
       "level": 2,
-      "text": "Aineisto: <a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" target=\"_blank\" rel=\"noopener\">NASA – Planetary Fact Sheet</a> (luettu 16. marraskuuta 2026)\n\nVoiko planeetan koosta päätellä sen tiheyden? NASA on Yhdysvaltojen avaruusjärjestö. Sen taulukossa on tietoja aurinkokunnan planeetoista. Taulukossa on esimerkiksi planeetan massa (Mass, yksikkönä $10^{24}\\,\\text{kg}$), halkaisija (Diameter, $\\text{km}$) ja keskitiheys (Density, $\\text{kg/m}^3$). Keskitiheys on koko planeetan massa jaettuna koko planeetan tilavuudella. Sivun <a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html\" target=\"_blank\" rel=\"noopener\">taulukon selitykset (Notes on the Fact Sheets)</a> kertovat, että halkaisija on mitattu päiväntasaajalta. Päiväntasaaja on planeetan keskikohdan ympäri kulkeva viiva. Pallon tilavuus on $V = \\dfrac{\\pi d^3}{6}$, missä $d$ on pallon halkaisija.\n\na) Valitse neljä planeettaa, joista yksi on Maa ja yksi Saturnus. Tee taulukko, jossa ovat näiden planeettojen massat, halkaisijat ja keskitiheydet.\n\nb) Piirrä kuvaaja kaikista kahdeksasta planeetasta. Vaaka-akselille tulee halkaisija ja pystyakselille keskitiheys. Kuvaile, miten tiheys riippuu halkaisijasta.\n\nc) Laske Maan ja Saturnuksen keskitiheys niiden massasta ja halkaisijasta. Vertaa tuloksia NASAn taulukon keskitiheyksiin. Saturnuksen tulos eroaa NASAn arvosta paljon enemmän kuin Maan tulos. Miksi?\n\nd) Eräs opiskelija väittää: ”Mitä suurempi planeetta on, sitä suurempi on sen tiheys.” Onko väite oikein? Perustele vastauksesi aineiston avulla.\n\nVastauskenttään tulee kohdan c) Maan keskitiheys yksikössä $\\text{kg/m}^3$.",
+      "text": "Lähde: <a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" target=\"_blank\" rel=\"noopener\">NASA – Planetary Fact Sheet</a> (luettu 16. marraskuuta 2026)\n\nVoiko planeetan koosta päätellä sen tiheyden? NASA on Yhdysvaltojen avaruusjärjestö. Taulukossa on sen tiedoista poimitut aurinkokunnan planeettojen massa (Mass), halkaisija (Diameter) ja keskitiheys (Density). Keskitiheys on koko planeetan massa jaettuna koko planeetan tilavuudella. Halkaisija on mitattu päiväntasaajalta (<a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html\" target=\"_blank\" rel=\"noopener\">taulukon selitykset</a>). Päiväntasaaja on planeetan keskikohdan ympäri kulkeva viiva. Pallon tilavuus on $V = \\dfrac{\\pi d^3}{6}$, missä $d$ on pallon halkaisija.\n\na) Laske Maan ja Saturnuksen keskitiheys niiden massasta ja halkaisijasta. Vertaa tuloksia NASAn keskitiheyksiin. Saturnuksen tulos eroaa NASAn arvosta paljon enemmän kuin Maan tulos. Miksi?\n\nb) Eräs opiskelija väittää: ”Mitä suurempi planeetta on, sitä suurempi on sen tiheys.” Onko väite oikein? Perustele vastauksesi taulukon avulla.\n\nVastauskenttään tulee kohdan a) Maan keskitiheys yksikössä $\\text{kg/m}^3$.",
       "kind": [
         "data",
-        "graph",
         "model",
         "reasoning"
       ],
@@ -300,29 +299,116 @@
       "unit": "kg/m³",
       "tolerance": 0.02,
       "hints": [
-        "Kohta c): Saturnus pyörähtää akselinsa ympäri noin $11$ tunnissa (taulukon rivi Rotation Period). Mieti, millainen muoto on kaasupallolla, joka pyörii nopeasti. Mitä tämä muoto tekee tilavuudelle, jonka lasket päiväntasaajan halkaisijasta?"
-      ]
+        "Kohta a): Saturnus pyörähtää akselinsa ympäri noin $11$ tunnissa (taulukon rivi Rotation Period). Mieti, millainen muoto on kaasupallolla, joka pyörii nopeasti. Mitä tämä muoto tekee tilavuudelle, jonka lasket päiväntasaajan halkaisijasta?"
+      ],
+      "data": {
+        "caption": "Planeettojen massa, halkaisija ja keskitiheys (NASA)",
+        "columns": [
+          "Planeetta",
+          "$m\\,(10^{24}\\,\\text{kg})$",
+          "$d\\,(\\text{km})$",
+          "$\\rho\\,(\\text{kg/m}^3)$"
+        ],
+        "rows": [
+          [
+            "Merkurius",
+            "0.330",
+            "4879",
+            "5429"
+          ],
+          [
+            "Venus",
+            "4.87",
+            "12104",
+            "5243"
+          ],
+          [
+            "Maa",
+            "5.97",
+            "12756",
+            "5514"
+          ],
+          [
+            "Mars",
+            "0.642",
+            "6792",
+            "3934"
+          ],
+          [
+            "Jupiter",
+            "1898",
+            "142984",
+            "1326"
+          ],
+          [
+            "Saturnus",
+            "568",
+            "120536",
+            "687"
+          ],
+          [
+            "Uranus",
+            "86.8",
+            "51118",
+            "1270"
+          ],
+          [
+            "Neptunus",
+            "102",
+            "49528",
+            "1638"
+          ]
+        ]
+      }
     },
     {
       "id": "fy1-7-L2-10",
       "level": 2,
-      "text": "Aineisto: <a href=\"https://phet.colorado.edu/en/simulations/density\" target=\"_blank\" rel=\"noopener\">PhET – Density (Tiheys)</a> (luettu 16. marraskuuta 2026)\n\nVoiko materiaalin tunnistaa tiheyden perusteella? Materiaali tarkoittaa ainetta, josta kappale on tehty. Tutki simulaatiolla saman materiaalin eri kokoisia kappaleita. Tee ensin nämä asetukset: Avaa näkymä Intro. Valitse kappaleen materiaaliksi alumiini (Aluminum). Yläreunassa on tiheysmittari (Density). Pienennä se miinusnapista. Silloin mittari ei näytä tiheyttä, ja määrität tiheyden itse.\n\na) Muuta kappaleen massaa liukusäätimellä (Mass). Lue ohjauspaneelista kappaleen massa ja tilavuus (Volume). Tee tämä vähintään viidellä eri massalla. Kirjoita tulokset taulukkoon. Piirrä kuvaaja: vaaka-akselille tilavuus ja pystyakselille massa.\n\nb) Piirrä pisteiden kautta sopiva suora ja kirjoita sen yhtälö. Yhtälö on mallisi. Määritä mallin avulla alumiinin tiheys yksikössä $\\text{kg/m}^3$.\n\nc) Aseta tilavuudeksi arvo, jota et mitannut, esimerkiksi noin $9\\,\\textsf{l}$. Laske mallilla, mikä kappaleen massa on. Tämä on ennuste. Tarkista ennuste simulaatiosta.\n\nd) Avaa tiheysmittari uudelleen. Katso, mitä materiaaleja sen asteikolle on merkitty. Kappaleen materiaali on tuntematon, ja tiedät vain sen tiheyden. Voitko varmasti sanoa, mistä materiaalista kappale on tehty? Perustele.\n\nVastauskenttään tulee kohdan b) alumiinin tiheys yksikössä $\\text{kg/m}^3$.",
+      "text": "Lähde: <a href=\"https://phet.colorado.edu/en/simulations/density\" target=\"_blank\" rel=\"noopener\">PhET – Density (Tiheys)</a> (luettu 16. marraskuuta 2026)\n\nVoiko materiaalin tunnistaa tiheyden perusteella? Materiaali tarkoittaa ainetta, josta kappale on tehty. Alla on simulaatiosta luettu mittaussarja. Kappale on alumiinia. Sen massaa (Mass) on muutettu liukusäätimellä, ja tilavuus (Volume) on luettu ohjauspaneelista. Halutessasi voit toistaa mittauksen itse simulaatiolla.\n\na) Piirrä kuvaaja: vaaka-akselille tilavuus ja pystyakselille massa. Piirrä pisteiden kautta sopiva suora ja kirjoita sen yhtälö. Yhtälö on mallisi. Määritä mallin avulla alumiinin tiheys yksikössä $\\text{kg/m}^3$.\n\nb) Simulaatiossa tarkistuspisteen tilavuus oli $9{,}26\\,\\textsf{l}$ ja massa $25{,}00\\,\\text{kg}$. Laske mallillasi massa. Tämä on ennuste. Vertaa ennustetta annettuun arvoon. Simulaation tiheysmittarin asteikolla lasi (Glass) on samassa kohdassa kuin alumiini. Voitko varmasti sanoa, mistä materiaalista tuntematon kappale on tehty, kun tiedät vain sen tiheyden? Perustele.\n\nVastauskenttään tulee kohdan a) alumiinin tiheys yksikössä $\\text{kg/m}^3$.",
       "kind": [
         "data",
         "graph",
-        "experiment",
         "model"
       ],
       "answer": 2700,
       "unit": "kg/m³",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "data": {
+        "caption": "Alumiinikappaleen massa ja tilavuus",
+        "columns": [
+          "$V\\,(\\textsf{l})$",
+          "$m\\,(\\text{kg})$"
+        ],
+        "rows": [
+          [
+            "1.48",
+            "4.00"
+          ],
+          [
+            "2.96",
+            "8.00"
+          ],
+          [
+            "4.44",
+            "12.00"
+          ],
+          [
+            "5.93",
+            "16.00"
+          ],
+          [
+            "7.41",
+            "20.00"
+          ]
+        ]
+      }
     }
   ],
   "level3": [
     {
       "id": "fy1-7-L3-01",
       "level": 3,
-      "text": "Kuparikappaleella ja alumiinikappaleella on sama massa. Kuinka moninkertainen on alumiinikappaleen tilavuus kuparikappaleen tilavuuteen verrattuna? Käytä taulukon tiheyksiä.",
+      "text": "Kuparikappaleella ja alumiinikappaleella on sama massa. Kuinka moninkertainen on alumiinikappaleen tilavuus kuparikappaleen tilavuuteen verrattuna? Käytä taulukon tiheyksiä.\n\na) Laske tilavuuksien suhde.\n\nb) Kuparikappale ja alumiinikappale ovat ulkoisilta mitoiltaan samankokoiset, ja niillä on sama massa. Kummankin täytyy olla ontto vai vain toisen? Perustele tiheyksien avulla. Älä laske uutta lukua.\n\nVastauskenttään tulee kohdan a) tilavuuksien suhde.",
       "answer": 3.32,
       "unit": "kertaa",
       "tolerance": 0.02
@@ -330,7 +416,7 @@
     {
       "id": "fy1-7-L3-02",
       "level": 3,
-      "text": "Kappale tehdään valamalla yhteen $100\\,\\text{cm}^3$ alumiinia ja $50\\,\\text{cm}^3$ rautaa. Oletetaan, että tilavuudet voi laskea yhteen. Kuinka suuri on kappaleen keskimääräinen tiheys? Käytä luvun tiheystaulukkoa. Anna vastaus yksikössä $\\text{g/cm}^3$.",
+      "text": "Kappale tehdään valamalla yhteen $100\\,\\text{cm}^3$ alumiinia ja $50\\,\\text{cm}^3$ rautaa. Oletetaan, että tilavuudet voi laskea yhteen. Käytä luvun tiheystaulukkoa.\n\na) Kuinka suuri on kappaleen keskimääräinen tiheys? Anna vastaus yksikössä $\\text{g/cm}^3$.\n\nb) Opiskelija laskee keskitiheydeksi tiheyksien keskiarvon $(2{,}70 + 7{,}87) : 2 \\approx 5{,}3\\,\\text{g/cm}^3$. Onko tulos liian suuri vai liian pieni? Perustele. Mihin suuntaan keskitiheys muuttuisi, jos valuun jäisi ilmakuplia?\n\nVastauskenttään tulee kohdan a) keskitiheys.",
       "answer": 4.42,
       "unit": "g/cm³",
       "tolerance": 0.02
