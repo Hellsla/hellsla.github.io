@@ -55,7 +55,7 @@ $$; $x_\text{R} = -40\,\text{m} + 22{,}5\,\text{m/s} \cdot 6{,}0\,\text{s} = 95\
 \end{aligned}
 $$ ja auto kohdassa $270\,\text{m}$. Ero on siis taas $40\,\text{m}$, kuten pitääkin. Nopeuskuvaajien väliin jäävät alat ennen hetkeä $6{,}0\,\text{s}$ ja sen jälkeen ovat nimittäin yhtä suuret. Kohtaamisyhtälöllä $$
 \tfrac{1}{2}\,a\,t^2 + (v_0 - v_\text{R})\,t - x_{0\text{R}} = 0
-$$ ei ole reaalisia ratkaisuja, koska diskriminantti $$
+$$ ei ole reaalisia ratkaisuja, koska diskriminantti eli neliöjuuren alla oleva luku $$
 (-7{,}5)^2 - 4 \cdot 0{,}625 \cdot 40 < 0
 $$.
 
