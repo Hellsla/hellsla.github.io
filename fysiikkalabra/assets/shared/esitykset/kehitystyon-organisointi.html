@@ -80,6 +80,7 @@ svg text{font-family:var(--sans);fill:var(--ink)}
 .badge .ic{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .badge .ic circle.fl{fill:var(--c);stroke:none}
 .badge{pointer-events:none}
+.zm .box,.zm .prog,.zm .person,.zm .tile,.zm .cd{filter:none}
 .cd{filter:drop-shadow(0 2px 3px var(--sh))}
 .pt{fill:var(--on-accent)}
 .ps{fill:var(--on-accent);opacity:.85}
@@ -699,13 +700,14 @@ svg text{font-family:var(--sans);fill:var(--ink)}
   function tween(ms,f){return new Promise(function(res){var t0=null;function step(ts){if(t0===null)t0=ts;var t=Math.min(1,(ts-t0)/ms);f(t);if(t<1)requestAnimationFrame(step);else res()}requestAnimationFrame(step)})}
   function pause(ms){return new Promise(function(r){setTimeout(r,ms)})}
   async function zoom(P,C,inward,sp,cue){
+    sv.classList.add('zm');
     var r=anchor[C],R=fit(r),gp=G(P),gc=G(C),full=R.w>=959,ring=null;
     if(inward)reset(C);
     show(P,true);show(C,true);gc.parentNode.appendChild(gc);
     gc.setAttribute('transform','translate('+R.x+' '+R.y+') scale('+(R.w/960)+')');
     gc.style.opacity=inward?0:1;
     if(!fast){
-      if(inward&&!full&&cue){var f=el('rect',{'class':'glow',x:r[0]-6,y:r[1]-6,width:r[2]+12,height:r[3]+12,rx:10});gp.appendChild(f);f.getBoundingClientRect();f.classList.add('on');await pause(520);var ring=f}
+      if(inward&&!full&&cue){var f=el('rect',{'class':'glow',x:r[0]-6,y:r[1]-6,width:r[2]+12,height:r[3]+12,rx:10});gp.insertBefore(f,gp.firstChild);f.getBoundingClientRect();f.classList.add('on');await pause(520);var ring=f}
       var fx=full?0:R.x/(1-R.w/960),fy=full?0:R.y/(1-R.h/540);
       await tween(sp*(full?600:650+260*Math.log(960/R.w)/Math.LN2),function(t){
         var u=inward?t:1-t,e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2,w=960*Math.pow(R.w/960,e);
@@ -714,7 +716,7 @@ svg text{font-family:var(--sans);fill:var(--ink)}
       });
     }
     if(ring&&ring.parentNode)ring.parentNode.removeChild(ring);
-    sv.setAttribute('viewBox','0 0 960 540');gc.removeAttribute('transform');gc.style.opacity='';
+    sv.setAttribute('viewBox','0 0 960 540');gc.removeAttribute('transform');gc.style.opacity='';sv.classList.remove('zm');
     show(inward?P:C,false);
   }
   async function travel(from,to){
