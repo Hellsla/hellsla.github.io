@@ -9,4 +9,4 @@ Syyt ja korjaukset (vain `assets/shared/esitykset/kehitystyon-organisointi.html`
 - Ennallaan (ei korjattu): kun zoomataan laatikkoon, sen sisältö ilmestyy vasta zoomin jälkeen, joten loppuvaiheessa näkyy hetken tyhjä kerma. Korjaus muuttaisi animaation rakennetta; kysytty opettajalta.
 
 Kuvat: `ennen/` ja `jalkeen/` (siirtymät 1→2, 3→4, 6→7; 1280 ja 390 px; vaalea ja tumma; 12 kuvaa jokaisesta siirtymästä, 90 ms välein).
-Opettajan hyväksyntä kuville: odottaa.
+Opettajan hyväksyntä kuville: kyllä (opettaja, tässä sessiossa, 2026-12-01: "hyväksyn").
