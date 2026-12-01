@@ -188,7 +188,7 @@ def course_block(course, lang):
             + ('<script src="tehty.js"></script>' if given else ""))
 
 
-def progress_view(themes, given, block):
+def progress_view(themes, given, block, always=False):
     """Näytä edistyminen (teacher 2026-11-07): Oma eteneminen (counter, bar, graph; tehty.js) and Oma itsearvio (the
     verbal statements and the fingerprint under the themes; omaarvio.js) behind one button, shown by the scripts. With
     assigned tasks (FY3) the counter is over them and their Tehty marks; otherwise over every task of the module, a
@@ -203,8 +203,10 @@ def progress_view(themes, given, block):
             '<p class="sm-count visually-hidden" aria-live="polite"></p><div class="sm-map"></div></section>')
     # the button on one row with Tallenna työ tiedostoon and Avaa tallennettu työ (teacher 2026-11-08); it opens the
     # details below (its own summary hidden), so the work buttons stay beside it
-    return (f'<div class="my-top"><button type="button" class="my-toggle" aria-expanded="false" aria-controls="omat-tiedot" hidden>{T("js.progress_show")}</button></div>'
-            f'<details class="my-wrap" id="omat-tiedot" hidden><summary>{T("js.progress_show")}</summary><div class="my-row">' + prog + mine + '</div></details>'
+    # always (FY9 course page, work queue 40.3): the view is open and has no button; the scripts only unhide it
+    top = '' if always else f'<div class="my-top"><button type="button" class="my-toggle" aria-expanded="false" aria-controls="omat-tiedot" hidden>{T("js.progress_show")}</button></div>'
+    return (top +
+            f'<details class="my-wrap" id="omat-tiedot"{" open" if always else ""} hidden><summary>{T("js.progress_show")}</summary><div class="my-row">' + prog + mine + '</div></details>'
             '<script id="fl-strings" type="application/json">' + json.dumps({"js": strings}, ensure_ascii=False).replace("</", "<\\/") + "</script>"
             + block + ("" if given else '<script src="tehty.js"></script>') + '<script src="omaarvio.js"></script>')
 
@@ -246,7 +248,7 @@ def local_progress(code, c, lang):
             chs.append({"id": u["id"], "n": n, "tasks": tasks, **({"goals": [inquiry.plain(x) for x in goals]} if goals else {})})
     if not chs: return ""
     block = '<script id="fl-course" type="application/json">' + json.dumps({"course": code, "chapters": chs, "assigned": [], "goal": GOAL_PER_OP * c.get("op", 2)}, separators=(",", ":")) + "</script>"
-    return progress_view(themes, False, block)
+    return progress_view(themes, False, block, always=True)
 
 
 def forms_title(): return T("site.returns_title", period=FORMS["period"], year=FORMS["year"])

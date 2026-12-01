@@ -12,7 +12,7 @@
           "id": "a",
           "kind": "graph",
           "points": 3,
-          "text": "Piirrä aineistosta $(t, s)$-kuvaaja ja sovita siihen malli niihin pisteisiin, joihin se sopii.",
+          "text": "Piirrä aineistosta $(t, s)$-kuvaaja ja sovita siihen sopiva malli.",
           "criteria": [
             {
               "key": "graph_axes",
@@ -25,7 +25,7 @@
             {
               "key": "graph_fit",
               "points": 1,
-              "detail": "Suora on sovitettu lattialla otettuihin pisteisiin; rampin alun pisteet eivät vaikuta siihen."
+              "detail": "Malli on valittu ja sovitettu kuvaajaan näkyvästi. Pisteiden valinnan perustelu arvioidaan b-kohdassa."
             }
           ]
         },
@@ -82,7 +82,7 @@
           "id": "d",
           "kind": "word",
           "points": 3,
-          "text": "Opiskelijan pari jatkaa sovitettua suoraa ja päättelee, että pallo on $10\\,\\text{s}$:n kuluttua noin $7{,}8\\,\\text{m}$:n päässä lähtökohdasta. Arvioi päätelmää. Selitä myös, miksi sovitettu suora ei kulje origon kautta.",
+          "text": "Opiskelijan pari jatkaa sovitettua suoraa ja päättelee, että pallo on $10\\,\\text{s}$:n kuluttua noin $7{,}8\\,\\text{m}$:n päässä lähtökohdasta. Arvioi päätelmää. Arvioi myös sovitetun suoran vakiotermiä: mitä se kertoo pallon liikkeestä?",
           "criteria": [
             {
               "text": "Toteaa, että malli on testattu vain mittausvälillä $0{,}4\\text{–}2{,}0\\,\\text{s}$ ja että suoran jatkaminen $10\\,\\text{s}$:iin on epävarmaa.",
@@ -121,10 +121,10 @@
           "id": "a",
           "kind": "word",
           "points": 8,
-          "text": "Etsi ensimmäisestä työselostuksesta neljä merkittävää puutetta. Kerro kunkin kohdalla, miksi se heikentää tutkimusta ja miten se korjataan.",
+          "text": "Arvioi ensimmäisen työselostuksen luotettavuutta. Nimeä neljä aiheellista puutetta ja kerro kunkin kohdalla, miksi se heikentää tutkimusta ja miten se korjataan.",
           "criteria": [
             {
-              "text": "Ensimmäinen puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
+              "text": "Ensimmäinen aiheellinen puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
@@ -134,7 +134,7 @@
               "points": 1
             },
             {
-              "text": "Toinen puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
+              "text": "Toinen aiheellinen puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
@@ -144,7 +144,7 @@
               "points": 1
             },
             {
-              "text": "Kolmas puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
+              "text": "Kolmas aiheellinen puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
@@ -154,7 +154,7 @@
               "points": 1
             },
             {
-              "text": "Neljäs puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
+              "text": "Neljäs aiheellinen puute nimetty, ja perusteltu, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
@@ -169,7 +169,7 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "Laske uusista mittauksista kummankin kuulan vierimisajan keskiarvo ja arvioi tulosten epävarmuus. Voiko mittausten perusteella sanoa, että kuulien vierimisajat eroavat?",
+          "text": "Laske uusista mittauksista kummankin kuulan vierimisajan keskiarvo ja arvioi tulosten epävarmuus. Laske myös keskiarvojen ero. Voiko mittausten perusteella sanoa, että kuulien vierimisajat eroavat?",
           "answer": {
             "value": 0.03,
             "unit": "s"

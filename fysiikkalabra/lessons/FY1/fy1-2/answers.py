@@ -8,8 +8,8 @@ AU, C, YEAR, MOON = 1.496e8, 2.998e5, 3.156e7, 3474     # km per AU, km/s, s per
 a = {}
 # Level 1: one conversion or one formula
 a["fy1-2-L1-01"] = 82 / 1000                            # 82 um = 82 · 10^-6 m = 82 · 10^-3 mm = 0,082 mm
-a["fy1-2-L1-02"] = 384400 / 1000                        # 1 Mm = 10^6 m = 10^3 km -> 384 400 km / 1000 = 384,4 Mm
-a["fy1-2-L1-03"] = 1.85 * 0.92                          # A = l w = 1,702 m^2 -> 1,7 m^2 (two significant figures, from 0,92 m)
+a["fy1-2-L1-02"] = 3.844e5 / 1000                       # 1 Mm = 10^6 m = 10^3 km -> 3,844e5 km / 1000 = 384,4 Mm (four figures)
+a["fy1-2-L1-03"] = round(2.35 * 0.80, 1)                # A = l w = 1,88 m^2 -> 1,9 m^2 (two significant figures, from 0,80 m)
 a["fy1-2-L1-04"] = (13.6 - 2.0) * 10                       # figure fy1-2/ruler-read: ends at 2,0 cm and 13,6 cm -> 11,6 cm · 10 mm/cm = 116 mm
 a["fy1-2-L1-05"] = 1.392e6 / MOON                       # 1,392e6 km / 3474 km per px = 400,69 px
 # Level 2: two steps, a conversion plus a formula
@@ -18,6 +18,8 @@ a["fy1-2-L2-02"] = 1.0e-3 / 2.0e-6                      # 1,0 mm = 1,0e-3 m, 2,0
 a["fy1-2-L2-03"] = 2.4 * 1e6 / 1e4                      # 1 km^2 = (1000 m)^2 = 1e6 m^2 -> 2,4e6 m^2; /1e4 m^2 per ha = 240 ha
 a["fy1-2-L2-04"] = 15.341 * 86400 / 1e6                 # 15,341 km/s · 86 400 s = 1 325 462 km = 1,3255 milj. km
 # Level 3: reasoning, several conversions
+ly_share_pct = 142 / (C * YEAR / AU) * 100              # L3-01 b): 142 AU / 63 247 AU = 0,2245 % -> 0,225 %
+scroll_min = 30.07 * AU / MOON / 1920 / 60              # L3-02 b): 674,4 screen widths at 1 s each = 674,4 s = 11,2 min
 a["fy1-2-L3-01"] = C * YEAR / AU                        # 1 ly = 2,998e5 · 3,156e7 km = 9,461e12 km; / 1,496e8 km/AU = 63 247 AU -> 63 250
 a["fy1-2-L3-02"] = 30.07 * AU / MOON / 1920             # 30,07 AU = 4,498e9 km = 1,295e6 px; / 1920 px (exact) = 674,4 (four figures)
 a["fy1-2-L3-03"] = 2 * 145 * AU / C / 3600              # one way 145 AU = 2,169e10 km, 72 356 s; there and back twice: 144 713 s = 40,2 h

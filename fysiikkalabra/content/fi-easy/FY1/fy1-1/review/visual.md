@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: af372740ea1dad74
+CONTENT-HASH: 3cda17d1d31e337b
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sim-1280 / lab-1280 — at wide widths the speed select (hidas · normaali · nopea) sits beside the slider without a visible "Nopeus" label (shown at 390 px) — shared compact-controls styling, not per lesson; the select is self-explanatory, so no change is asked.
+- [Minor] Kertaa-kysymyksen avattua tilaa ei ole kaappauksissa; arvioitu lähteestä ja suljetusta kortista (lukuun, yksiköt ja pilkut kunnossa).
 
 ## Checked
-- Delta: sim.js changed only the speed label ("Nopeus (zoomaus)" to "Nopeus") and removed the map note line under the canvas.
-- Opened fy1-1-sim-390 (#2), fy1-1-sim-1280 (#44) and fy1-1-lab-1280 (#45): the canvas, readout, buttons, selects and closed boxes are intact, with no clipping or overlap. The "Nopeus" label reads cleanly at 390 px. The lead text under the sim still explains the bottom bar ("Alareunan palkki näyttää, kuinka pitkä kymmenen potenssi metrejä on tällä mittakaavalla"), so removing the note loses nothing.
-- Pictures and lesson.md figure bodies are teacher-approved and unchanged by this delta; the surrounding page layout held.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: stage-herata-390, fig-row-1280; the Kertaa choice (1 mm in m) read from the diff: units in LaTeX, decimal commas, natural Finnish, no figure changed.

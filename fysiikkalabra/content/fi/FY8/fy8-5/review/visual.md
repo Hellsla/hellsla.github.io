@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 92df377d14231515
+CONTENT-HASH: bec3274b604c544a
+SCOPE: delta simulation,teacher-figure,tests-weakened from 92df377d14231515 base b3ee786
 
 ## Blocking
 - none
 
 ## Polish
-- none
-
-## Vanhan sisällön löydökset
-- none
+- [Minor] sim canvas — the note "Sininen piste: osuma rajan sisällä, harmaa: ulkopuolella" is gone, so the blue/grey dot meaning is stated only indirectly by the readout lines "Rajan sisällä / ulkopuolella" — acceptable under the UI-text-removal line; if wanted, put one sentence in Käyttöohje.
 
 ## Checked
-batch delta review, round 2: opened fy8-5-theory-1280-3 (the 3p box right under the shell table it uses, then the energy-level figure; layout intact) and fy8-5-theory-1280-4 (end of theory, no stray box). Boxes 1 and 2 and answers read from source: LaTeX, decimal comma, full sentences.
+- fy8-5-sim-390 and fy8-5-sim-1280: layout intact after the note was removed, controls and readout readable, no clipping, the histogram axes labelled with units.
+- fy8-5-intro-1280 and fy8-5-top-390: new hero (book, lamp, mug) reads at both widths; the phenomenon sits in the middle third, no text in the picture.
+- fy8-5-fig-1-390 (hero scene) and fy8-5-fig-2-390 (string, nodes): legible, labels LaTeX, nothing clipped.
+- The rest of the page is unchanged; my earlier PASS stands.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

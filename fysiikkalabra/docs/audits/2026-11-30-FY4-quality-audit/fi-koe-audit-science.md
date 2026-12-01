@@ -1,0 +1,15 @@
+VERDICT: FAIL
+CONTENT-HASH: dd3ed825f45f6f72
+
+## Blocking
+- **Major (A, quantitative): fy4-k6 e, Sijoitus** (solutions.md line 411). The text says a flight time one frame longer or shorter, "$0{,}52\,\text{s}$ tai $0{,}46\,\text{s}$", gives "$0{,}34\,\text{m}$ ja $0{,}26\,\text{m}$". But $9{,}81 \cdot 0{,}52^2/8 = 0{,}332\,\text{m}$, i.e. $0{,}33\,\text{m}$. The $0{,}34$ comes from the exact $0{,}49 + \tfrac{1}{30} = 0{,}523\,\text{s}$ (answers.py `h_hi` 0.336), not from the $0{,}52\,\text{s}$ printed. A student who recomputes the printed step gets a different number. Fix: write "$0{,}523\,\text{s}$ tai $0{,}457\,\text{s}$" (then $0{,}34$ and $0{,}26\,\text{m}$ hold, and so do the $0{,}04\,\text{m}$ and $14\,\%$), or keep $0{,}52$/$0{,}46\,\text{s}$ and print $0{,}33\,\text{m}$ with an uncertainty of about $0{,}04\,\text{m}$ ($12$–$14\,\%$).
+
+## Polish
+- **Minor: fy4-k6 b, Mallivastaus** (line 382). It says the curve drops below the weight line "noin hetkestä $0{,}33\,\text{s}$". From the table (linear between $1100\,\text{N}$ at $0{,}30\,\text{s}$ and $600\,\text{N}$ at $0{,}35\,\text{s}$), and on the model figure's spline, the crossing is at $0{,}34\,\text{s}$. Fix: "noin $0{,}34\,\text{s}$".
+- **Minor: fy4-k5 b** (solution and rubric criterion) **and fy4-k1 i** say energy "muuttuu … muodonmuutokseksi". A deformation is not a form of energy, and the elastic part stored in the buffers is mostly given back. Fix: "muuttuu puskurien ja kytkimen muodonmuutoksissa sisäenergiaksi (vaunut ja puskurit lämpenevät) ja ääneksi", or "muodonmuutosenergiaksi ja lopulta sisäenergiaksi".
+
+## Checked
+Hash dd3ed825f45f6f72 at start and end. One script recomputed every number from the task data with my own formulas. All of these agree: k1 options f–i (196, 392 and 120 N; the distractors 14, 28, 2,6 and 14 000 m/s; 67 and 44 %); k2 0,95 (the LSQ fit through the origin gives 0,952), 76 m, 30,4 kN (about 3,1 t of weight); k3 3,92, 5,0 and 2,94 m/s²; k4 0,249 [0,234; 0,265], about 6 %; k5 0,60 m/s, 16,2 kJ (60 %), 27 kN, −0,90 and +0,60 m/s; k6 70,0 kg, area 447,2, net 172,4 N·s, 2,46 m/s, 0,309 m, 0,294 m, 4,7 % difference, 1 % → 2,6 %; k7 5,42 m/s, 603 m/s², area check 5,44 m/s, 3063 N, 613 and 1471 m/s², 2280 m/s² (π/2 gives 2311, inside the accepted 2200–2400), 6,9 % margin, energy ratio 1,64. The half-sine pulse is internally consistent: it implies a crush of v·T/2 = 2,44 cm, which matches the stated 2,4 cm. Every Osa 1 item has exactly one correct option, and each distractor's explanation is right. The figures for options a, e and h match their captions; the FBD's `a_dir` only runs a check and draws nothing, so it gives no hint. Friction terms follow the house rules. Energy goes to sisäenergia, never "lämmöksi". Part and criterion points add up (20 + 4 × 15 + 2 × 20; maximum 70). Rounding to the safe side holds for $a_\text{max}$. The EN 1078-type values (5,42 m/s, 250 g) are correctly stated as corresponding to real standards.
+
+## Scores
+Definitions 5 · Models and conditions 5 · Causality 5 · Quantitative 4 · Simplifications 5 · Consistency 4 · Assessment 5

@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b5aabbe65432f34a
+CONTENT-HASH: 7d94b4b747f96adf
 
 ## Blocking
 
 ## Polish
-- [Minor] pysahdy-laatikko (absorptio) — "$1240\,\text{eV nm}$": yksikössä ei ohutta väliä ("eV\,nm"); sama muissa luvuissa, joten projektin tapa, ei muutettava tässä.
-
-## Vanhan sisällön löydökset
-- ei
+- [Minor] sim-1280 — simulation panel has an empty strip above the canvas and the readout sits above the controls; harmless, shared component.
+- [Minor] sim canvas — after removing the note, the red transition arrow has no label; the Käyttöohje box explains it (check it still says so).
 
 ## Checked
-- batch delta review: moved/new "Pysähdy ja mieti" box and the edited exercise solution read from the diff; layout follows the same shared component seen in fy8-1 and fy8-14 captures; box now after the absorption paragraph, order reads logically.
+- Delta (sim.js: one note line removed; four figure pictures re-rendered, teacher-approved). Opened: sim-390, sim-1280, lab-1280, top-390, intro-1280, theory-1280-2, fig-1-390, fig-4-390, fig-5-390.
+- The hash was computed with --lang fi-easy and matches the packet.
+- Pictures (hero, fluorescence, levels) are crisp, labels in LaTeX type, and the colours and strokes match the palette. The layout is intact at 390 and 1280 px.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
