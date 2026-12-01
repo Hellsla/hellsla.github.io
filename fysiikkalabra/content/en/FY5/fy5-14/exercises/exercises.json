@@ -278,7 +278,7 @@
     {
       "id": "fy5-14-L2-07",
       "level": 2,
-      "text": "Extension task. A student solves a problem: a car drives at $30.0\\,\\text{m/s}$ straight towards a listener at rest and sounds a horn with a frequency of $500\\,\\text{Hz}$. The speed of sound is $340\\,\\text{m/s}$.\n\nThe student uses the formula $f = f_0 \\cdot \\tfrac{v + v_\\text{L}}{v}$ and gets the frequency heard $544\\,\\text{Hz}$.\n\nWhat is the error in the student's solution? Calculate the correct frequency heard.",
+      "text": "Extension task. A student solves a problem: a car drives at $30.0\\,\\text{m/s}$ straight towards a listener at rest and sounds a horn with a frequency of $500\\,\\text{Hz}$. The speed of sound is $340\\,\\text{m/s}$.\n\nThe student uses the formula $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ and gets the frequency heard $544\\,\\text{Hz}$.\n\nWhat is the error in the student's solution? Calculate the correct frequency heard.",
       "kind": [
         "error"
       ],
