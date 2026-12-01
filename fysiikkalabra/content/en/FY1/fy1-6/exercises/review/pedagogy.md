@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: de878252d56dabf6
+CONTENT-HASH: 25cfa08f80d55b04
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md (level-3 task on two balls in a vacuum, last paragraph) — still says the pull and the difficulty of setting the object in motion "cancel each other", which the revised distractor feedback deliberately dropped because forces and inertia belong to FY2. Either delete the paragraph or say "the reason is explained later with forces"; the lesson text uses the latter wording.
 
 ## Checked
-- Delta: v = k t + b in the Formula step of the offset-line task now matches the "Reading the graph" step (b = k t0, t0 = b/k); the earlier v = k t contradicted the data and is fixed.
-- Reordered options of the Moon hammer-and-feather task: each wrong option's feedback names its misconception (lighter or heavier first) and the Moon having no air; nothing is given away before the choice.
-- Reworded mass-distractors ("heavier ball falls faster, because it is heavier", "lighter ball is easier to set in motion") repair the misconception by stating g as an experimental result, in scope for FY1 and consistent with the lesson.
-- The added model-answer sentence (g is an experimental result, mass is not in the calculation) is correct and readable.
-- No exercise wording, data, figure or level changed; level counts and the slot's goals (linear model v = g t, mass experiment) remain covered.
-- Solutions keep the symbolic-before-numeric order and the seven steps.
+- Delta: one distractor feedback (hammer first because heavier) now says air slows an object with large surface and small mass most; it still repairs the misconception and names the Moon having no air. In solutions.md the force-cancelling paragraph is removed, fixing my earlier Polish; the remaining model answer is complete and in FY1 scope.
+- The feather explanation now names the real cause (large surface, small mass) beside the same-size-ball rule, so the everyday feather case is no longer forced under "lighter lags behind at equal size"; consistent across the text, pysahdy answer, misconception box, summary, criteria and model answer.
+- Added "buoyancy ignored" (where changed) is a correct model simplification, said at the point of use.
+- No number, option, task, level or answer changed; nothing is disclosed before the student acts; earlier PASS stands.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7bfac92870b65911
+CONTENT-HASH: c0d328d3677b6aa2
 
 ## Blocking
 (none)
@@ -8,10 +8,10 @@ CONTENT-HASH: 7bfac92870b65911
 (none)
 
 ## Checked
-- Delta: lesson.md air-resistance wording (Ydinajatus, Pysähdy ja mieti, Yleinen virhekäsitys, Tiivistelmä) and inquiry.json (contribution, reordered first-task options, "mallin taulukko" prompt and feedback, model answers, criteria).
-- Opened fy1-6-theory-1280-1 (changed paragraph beside same-fall figure, Pysähdy ja mieti), open-ennusta-1280, open-tarkista-1280-1.
-- Layout survived: the figure sits beside its paragraph, cards and feedback intact, no clipping. Quantities are in LaTeX. Figures not changed.
-- The new Finnish reads fluently and uses the glossary terms (ilmanvastus, putoamiskiihtyvyys) consistently; the model/measurement distinction is clear.
+- Delta: lesson.md ilmanvastuksen sanamuoto (Ydinajatus, Pysähdy ja mieti, Yleinen virhekäsitys, Tiivistelmä) ja inquiry.json (malli: nostevoima, kriteeri, mallivastaus).
+- Avattu fy1-6-theory-1280-1 (kappale ja Pysähdy ja mieti kuvan 4 vieressä): asettelu ehjä, kuvat paikallaan, ei leikkautumista.
+- Avattu fy1-6-open-exercises-1280-4 (ratkaisut auki): asettelu ehjä. Kuvat eivät muuttuneet.
+- Suure on LaTeXissa, sanasto (ilmanvastus, putoamiskiihtyvyys) johdonmukainen; "samankokoisista kappaleista kevyttä enemmän" ja "suuri pinta ja pieni massa" sujuvaa suomea.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
