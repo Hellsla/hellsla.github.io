@@ -1,23 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 6a9b059b573df89e
-Mode: delta (Formula steps rewritten as aligned derivations from the basic equations)
+CONTENT-HASH: 5479add3843adb41
+Mode: delta (L2-07: the student's formula symbol changed from v_L to v_H)
 Round 1
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/en/FY5/fy5-14/exercises/solutions.md:187 — The Principle names the wrong formula but not the substitution behind it. The student put the car's speed $30.0\,\text{m/s}$ in place of $v_\text{H}$, but the listener's speed is $0$ — Optional: add one clause saying so.
 
 ## Checked
-- All 11 Formula diffs: the Doppler chains now start from $f = v/\lambda$ and the wavelength the moving source leaves, $\lambda = (v \pm v_\text{L})T_0$ with $T_0 = 1/f_0$. The moving-observer chain starts from the relative speed $v + v_\text{H}$ with $\lambda = v/f_0$. All signs are right for approach and recession, and each chain is solved in symbols to the old end formula.
-- L1-04: receding source, $f = f_0 v/(v+v_\text{L})$ gives 397.5 Hz. L2-04: the same relation solved for $v_\text{L} = v(f_0/f - 1)$ gives 23.1 m/s.
-- L2-03: approaching observer, $f = f_0(v+v_\text{H})/v$ gives 697.8 Hz.
-- L3-01: $f_1/f_2 = (v+v_\text{L})/(v-v_\text{L})$; cross-multiplication gives $v_\text{L} = v(f_1-f_2)/(f_1+f_2) = 27.8$ m/s.
-- L2-05 and L2-07: approaching source, $v_\text{L} = v(1 - f_0/f_\text{mean}) = 30.4$ m/s.
-- L3-04: echo from a moving body. The body receives $f_1 = f_0(v+v_\text{b})/v$ as an observer and returns $f = f_1 v/(v-v_\text{b})$ as a source. $\Delta f(v-v_\text{b}) = 2f_0v_\text{b}$ gives $v_\text{b} = v\Delta f/(2f_0+\Delta f)$, checked row by row.
-- L1-01: echo $s = 2d$, so $v = 2d/t = 340.6$ m/s.
-- L2-01: beat $f_\text{H} = N/t$, so $f_2 = 259$ Hz.
-- L2-02: the frequency stays the same across the boundary, so $\lambda_\text{w} = 3.70$ m. L3-05: $L = \lambda_1/2$, so $v = 2Lf_1$.
-- The non-formula hunks are only paragraph splits (script: identical text). The Substitutions, answers and tolerances are unchanged.
-- Hash is the same at the start and the end.
+- L2-07 task text: $f = f_0 (v + v_\text{H})/v$ is exactly the chapter's moving-listener formula, with the symbol that L2-03 (solutions.md:88–91) uses for the listener's speed. The student's error is now unambiguous: he used the moving-listener formula for a moving source. The old $v_\text{L}$ made the formula a malformed source formula, and the new version removes that.
+- The student's value follows from his formula: $500 \cdot 370/340 = 544.1\,\text{Hz}$ → $544\,\text{Hz}$, as the task states.
+- Correct value, recomputed: $f = f_0 v/(v - v_\text{L}) = 500 \cdot 340/310 = 548.4\,\text{Hz}$ → $548\,\text{Hz}$. This matches answers.py and exercises.json `answer` 548 (tolerance 0.2 % covers rounding).
+- The solution uses $v_\text{L}$ for the source (the car), in line with the chapter's notation. The sign is right for approach, and the reasonableness check (a rise of 48 Hz against an estimate of 44 Hz) holds.
+- The change is confined to the one diff line: no other symbol, number or unit moved.
+- The hash is the same at the start and the end.
