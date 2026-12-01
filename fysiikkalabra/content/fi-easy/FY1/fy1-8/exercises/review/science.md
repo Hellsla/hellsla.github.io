@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e76de909aec34e7f
+CONTENT-HASH: fd04b2c46cfd5bd7
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Cooling-rate rows (L2 rate difference, L3 measuring time): r = −ΔT/Δt = (T_alku − T_loppu)/(t_loppu − t_alku) is now sign-consistent (positive rate of fall); r₁ = 2,4, r₂ = 1,0, Δr = 1,4 K/min and r = 2,0 K/min, T_lasku ≥ 20 K, t ≥ 10 min recomputed.
-- v = Δs/Δt, n = (t_kok − t_val)/(N t_toisto), ε ≤ ε_max → t ≥ Δt/ε_max rows correct; hypothesis wording (overlap shows no difference, does not prove equality) kept.
-- Delta: every changed Kaava step checked against the old one: the new rows start from the basic equation (definition or ratio) and solve symbolically to the same final form the Sijoitus substitutes into; no sign, symbol or condition changed.
-- Numeric tokens of the removed and added lines compared by script: no number lost or changed (only added exponents or symbols of the new rows).
-- answer, unit and tolerance of every exercise identical to the Finnish set (content/fi), all ids present; answers.py rerun, every answer within rounding of its json value (unchanged since the passed version).
-- Paragraph splits of Mallivastaus/Vastaus/Periaate texts: same sentences, same numbers.
-- Teacher-approved pictures and figures in the diff not re-judged (teacher-figure).
+- Delta L2-05: "Hän muuttaa vain massaa" removed; the task now says the balls also differ in size and material, matching the figure `fy1-8/two-balls-ramp` (plastic ball and larger steel ball), and asks for one uncontrolled variable, which the new Vastaus sentence names (koko, materiaali).
+- The added claim is right: the test is not fair, so a difference would not show the effect of mass alone.
+- Recomputed: means 3,12 s and 3,08 s, half-ranges 0,04 s, ratio 100 %, overlap 3,08–3,12 s; answers.py 100.0.
+- Delta L3-03: "mittaustoisto" → "mittauskerta" only; $n = (60 - 12)\,\text{min} / (6 \cdot 2{,}0\,\text{min}) = 4{,}0$ unchanged and correct.
+- Hash fd04b2c46cfd5bd7 at the start and the end.
