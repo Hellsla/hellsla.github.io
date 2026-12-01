@@ -190,3 +190,14 @@ Opettajan viesti (kuvakaappaus puhelimesta, https://ruukkilab.fi/fy2-2.html, Poh
 | 54 | (uusi, jaettu) | Luvun alun Pohjatiedot-lista (`scripts/build.py`, `templates/`, kaikki kurssit ja kielet) | Linkki siirretään erillisestä "luku <otsikko>" -rivistä suoraan pohjatiedon tekstiin (teksti on linkki lukuun); erillinen rivi poistuu. Toteutuksen ennen ja jälkeen -kuvat opettajalle ennen yhdistämistä (tämä kohta ei hyväksy kuvia). |
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 53–54, docs/hyvaksynnat.md`.
+
+### B 2026-12-01 klo 23.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti PR #1014:n kuvat chatissa (fy2-2 fi 390 px ennen/jälkeen; kaikki kuvat `docs/audits/pohjatiedot-linkit/`):
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 55 | #1014 (head 83d59d1) | Pohjatiedot-lista, jaettu (`scripts/inquiry.py` ym.) | Pohjatiedon teksti on linkki lukuun, erillinen "luku …" -rivi poistuu; jos lukua ei löydy, vanha muoto säilyy. Kuvat sellaisinaan kuin PR:ssä. Ei uusia näkyviä tekstejä. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn 1014".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 55, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
