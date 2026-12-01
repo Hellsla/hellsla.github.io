@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1cbb64c4124fa188
-SCOPE: delta numbers,teacher-figure,wording from 31aa80002bbd8de9 base 5d4ee2361db4
+CONTENT-HASH: 56115d75f8950cca
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] shared component (not this change) — in the open-exercise captures the expand button at a task's top right overlaps the end of the first text line (e.g. fy2-4 4-17, fy2-7 7-15, fy2-5 5-16) — give the task heading row its own space or right padding in the shared card.
+- [Minor] open-exercises-L3-1280-1 (4-19) — the table is narrower than the column; its caption fits on one line, fine; no change needed except optional: widen to the column.
+- [Minor] open-exercises-L3-1280-4 (4-21) — the expand button touches the end of the first text line (shared card).
 
 ## Checked
-- fy2-4 captures opened: open-exercises-L2-1280-3 (4-13 Kaava with wrapped inline formulas), -L2-1280-7 (4-17); assets/pics/fy2/fy2-4-grid.webp opened (unlabelled, palette-consistent).
-- Long inline Kaava lines wrap cleanly on a line of their own; fractions, subscripts and units render; no overflow. Not every changed row opened.
+- Delta: new data task 4-19 (table, answer, solution), reworked 4-21 (grid figure, solution), lämmöksi → lämpöenergiaksi in the texts of 4-5 and 4-6.
+- open-exercises-L3-1280-1 and -2: the situation and question are separate sentences, the table has units in the header and LaTeX $E_\text{o}$, solution rows, fractions and thin spaces intact, Vastaus and Järkevyys blocks set apart.
+- open-exercises-L3-1280-5: the 4-21 solution with decimal commas ($0{,}90$, $66{,}7\,\text{J}$), aligned rows and units correct.
+- Shots are the lesson's shared captures for the same page.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

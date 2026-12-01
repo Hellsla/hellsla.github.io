@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 47ad0bab5c624779
-SCOPE: delta numbers,wording from ce4f4892c83c3c48 base 5d4ee2361db4
+CONTENT-HASH: c35f7b513e5b4e32
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy2-4-L3-05 Kaava — four semicolon-separated clauses with inline `\dfrac` fractions make tall, uneven lines, and "lämmön osuus on sama kuin joka rivillä" reads clumsily — optionally split into two short paragraphs (energy balance and efficiency; power and share) and write "lämmön osuus on sama kuin jokaisella rivillä".
-- [Minor] solutions.md fy2-4-L1-02 Kaava — the three-step chain η = Ea/Eo = Pat/Pot = Pa/Po is set as three stacked fractions, narrow but legible; no change needed unless the shared chain layout is revisited.
+- [Minor] solutions.md fy2-4-L3-01 — the step heading "Kuvaajan lukeminen" is used for reading a table, not a graph — optionally write "Taulukon lukeminen" if the shared heading allows.
+- [Minor] exercises.json fy2-4-L3-01 — the task opens with "Pumppu B on huonompi, joten insinööri ehdottaa…" as a given; fine as a trap, but "Pumppu B on hyötysuhteeltaan huonompi" would say in what sense.
+- [Minor] solutions.md fy2-4-L3-01 Sijoitus — the sentence carries a long list of five fractions-in-prose results before the display blocks; optional split into two paragraphs.
 
 ## Checked
-- Delta only: solutions.md Kaava lines now start from the definition of efficiency, E = Pt or energy conservation.
-- fy2-4-open-exercises-1280-1.png (4-2, chain with E = Pt), L3-1280-1.png (4-19, mixed text and display blocks), L3-1280-4.png (arrow-thickness proportion), L3-1280-6.png (kWh comparison, Muunnokset and Sijoitus blocks), L3-1280-8.png (4-?? L3-05, longest Kaava).
-- KaTeX intact, units upright with thin space, display blocks sit cleanly between the clauses, no clipping or overflow, card layout and spacing as before.
+- fy2-4-open-exercises-L3-1280-1.png and -2.png (new 4-19: situation then question, data table with caption and LaTeX symbol, answer field, full solution with aligned display blocks and fractions), -3.png (4-20 revised Vastaus line), -4.png (4-21 with figure, new question text, start of solution).
+- KaTeX intact, units upright with thin space, table fits the card, no clipping or overflow, card layout unchanged. The wording-only edits (lämmöksi → lämpöenergiaksi, FY2 term) read in the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

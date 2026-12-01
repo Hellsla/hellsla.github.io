@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9f921f95949e73e1
-SCOPE: delta numbers from 9f81aa7a215c2f28 base 3076572c597d
+CONTENT-HASH: 369ef5d3748a18e2
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 1-10 Kaava (fy2-3-open-exercises-1280-9.png) — the fraction $\dfrac{\Delta E_\text{A} : \Delta t_\text{A}}{\Delta E_\text{B} : \Delta t_\text{B}}$ has colons inside numerator and denominator and reads slightly cramped — optional: write $\dfrac{P_\text{A}}{P_\text{B}} = \dfrac{\Delta E_\text{A}/\Delta t_\text{A}}{\dots}$ only if the teacher prefers; the colon-for-division convention is followed.
+- [Minor] 3-24 text — "Artikkelin mukaan välityspalkkio on …" appears twice in a row — merge: "…nollana sekä Oomilla $0{,}25\,\text{snt/kWh}$ ja Vattenfallilla $0{,}50\,\text{snt/kWh}$."
 
 ## Checked
-- fy2-3-open-exercises-L3-1280-3.png (3-22 new Kaava with fractions and display), -4.png, -5.png (3-23 ΔP chain), -8.png; fy2-3-open-exercises-1280-9.png and -10.png (1-10 ratio and graph); L2-1280-8.png. KaTeX intact, units upright, no clipping or overflow, layout unchanged.
+- fy2-3-open-exercises-L3-1280-8.png (moved task 3-24, now with Oomi and Vattenfall fees, answer field), -9.png (solution: Annettu, Periaate, Kaava, Sijoitus rows aligned, Vastaus), -10.png (Järkevyys block, end of level 3). The moved task renders as level 3 with KaTeX intact, units upright, no clipping; the changed Järkevyys/Rajoja wording and the other solution edits are plain text and read fluently.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

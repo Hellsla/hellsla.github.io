@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5cc65374e69c3347
-SCOPE: delta numbers from bb73879b2ce8497d base 3076572
+CONTENT-HASH: 280dc3278a9b06cd
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises 3-20 and 3-23 (untouched text): in 3-20 "(60 W)" and "(8.0 W)" are plain text, not inline maths; the expand button also sits over the end of the first line of the task text in L3 captures (shared component).
+- [Minor] 3-24 text — "According to the article the sales margin" repeated in consecutive sentences — merge into one sentence listing Vaasan sähkö, Oomi and Vattenfall.
 
 ## Checked
-- Delta: solutions.md Formula lines (3-3 sauna, lights, lamp saving, EV charging, appliances, grid balance, duty cycle, graph ratio) read in source.
-- Captures opened: open-exercises-L2-1280-1 (3-12 layout), L3-1280-1 (3-20 Formula: principle, aligned chain, then "and saving = ..."; Conversions, Substitution), L3-1280-4 (3-21 Substitution, Answer, 3-23 table and task).
-- The new "so" chains read in order principle, symbolic equation, solved form; aligned rows, thin-space units, boxed answers intact, nothing clipped. Other changed lines not individually viewed.
+- fy2-3-open-exercises-L3-1280-8.png (task 3-24 moved to level 3, task text, answer field, start of solution) and -10.png (end of solution, Reasonableness block). KaTeX intact, English decimal points, units upright, no clipping; changed wording fluent.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
