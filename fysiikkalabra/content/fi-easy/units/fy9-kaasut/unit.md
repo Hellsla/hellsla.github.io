@@ -132,13 +132,13 @@ Mittari näyttää vain ylipaineen. Kaasun hiukkaset aiheuttavat koko paineen. S
 voiman aiheuttama paine :: p = \frac{F}{A}
 ```
 
-Tässä $p$ on paine (Pa), $F$ on pintaa vastaan kohtisuora voima (N) ja $A$ on pinta-ala (m²). Kun neste on levossa, paine syvyydellä $h$ on
+Tässä $p$ on paine ($\text{Pa}$), $F$ on pintaa vastaan kohtisuora voima ($\text{N}$) ja $A$ on pinta-ala ($\text{m}^2$). Kun neste on levossa, paine syvyydellä $h$ on
 
 ```kaavat
 hydrostaattinen paine :: p = \rho g h
 ```
 
-Tässä $\rho$ on nesteen tiheys (kg/m³) ja $g = 9{,}81\,\text{m/s}^2$. Hydrostaattinen paine on ylipaine. Se riippuu vain syvyydestä ja tiheydestä. Kokonaispaine syvyydellä $h$ on $p_0 + \rho g h$. Tässä $p_0$ on paine nesteen pinnalla. Se on yleensä ilmanpaine, noin $101\,\text{kPa}$. Astian muoto ei vaikuta siihen. Paineen aiheuttama voima on aina kohtisuorassa pintaa vastaan.
+Tässä $\rho$ on nesteen tiheys ($\text{kg/m}^3$) ja $g = 9{,}81\,\text{m/s}^2$. Hydrostaattinen paine on ylipaine. Se riippuu vain syvyydestä ja tiheydestä. Kokonaispaine syvyydellä $h$ on $p_0 + \rho g h$. Tässä $p_0$ on paine nesteen pinnalla. Se on yleensä ilmanpaine, noin $101\,\text{kPa}$. Astian muoto ei vaikuta siihen. Paineen aiheuttama voima on aina kohtisuorassa pintaa vastaan.
 
 ### Kaasun tila
 
@@ -146,7 +146,7 @@ Tässä $\rho$ on nesteen tiheys (kg/m³) ja $g = 9{,}81\,\text{m/s}^2$. Hydrost
 ideaalikaasun tilanyhtälö :: pV = nRT
 ```
 
-Tässä $V$ on tilavuus (m³), $n$ on ainemäärä (mol), $R = 8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$ ja $T$ on lämpötila kelvineinä. Ainemäärä saadaan massasta: $n = m/M$. Tässä $M$ on moolimassa. Yhtälö pätee eli on voimassa harvalle kaasulle. Kaasu on harvaa, kun paine ei ole kovin suuri eikä lämpötila kovin matala. Kun kaasun määrä pysyy samana,
+Tässä $V$ on tilavuus ($\text{m}^3$), $n$ on ainemäärä ($\text{mol}$), $R = 8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$ ja $T$ on lämpötila kelvineinä. Ainemäärä saadaan massasta: $n = m/M$. Tässä $M$ on moolimassa. Yhtälö pätee eli on voimassa harvalle kaasulle. Kaasu on harvaa, kun paine ei ole kovin suuri eikä lämpötila kovin matala. Kun kaasun määrä pysyy samana,
 
 ```kaavat
 tilanyhtälö vakioainemäärälle :: \frac{pV}{T} = \text{vakio}
@@ -174,15 +174,15 @@ Kun kaasu laajenee vakiopaineessa, se tekee työn. Kun kaasua puristetaan, siihe
 kaasun tekemä laajenemistyö / kaasuun tehty puristustyö :: W = p\Delta V
 ```
 
-Tässä $\Delta V$ on tilavuuden muutoksen suuruus (m³). Työ on ($V$, $p$)-kuvaajan alle jäävä pinta-ala. Termodynamiikan ensimmäinen pääsääntö kertoo, miten kaasun sisäenergia muuttuu:
+Tässä $\Delta V$ on tilavuuden muutoksen suuruus ($\text{m}^3$). Työ on ($V$, $p$)-kuvaajan alle jäävä pinta-ala. Kaasun tekemää työtä merkitään $W_\text{k}$ ($\text{J}$). Vakiopaineessa laajeneva kaasu tekee työn $W_\text{k} = p\Delta V$. MAFY-taulukon kaavassa tätä työtä merkitään $W$. Termodynamiikan ensimmäinen pääsääntö kertoo, miten kaasun sisäenergia muuttuu:
 
 ```kaavat
 lämpöopin 1. pääsääntö :: \Delta U = Q + W
 ```
 
-Tässä $Q$ on lämpö, joka siirtyy kaasuun (J), ja $W$ on työ, joka tehdään kaasuun (J). Kun kaasua puristetaan, $W = p\Delta V$ on positiivinen. Kun kaasu laajenee, se tekee itse työn $p\Delta V$. Silloin $W = -p\Delta V$, ja sisäenergia pienenee tämän verran.
+Tässä $Q$ on lämpö, joka siirtyy kaasuun ($\text{J}$), ja $W$ on työ, joka tehdään kaasuun ($\text{J}$). Se on kaasun tekemän työn vastaluku: $W = -W_\text{k}$. Tehtävissä pääsääntö kirjoitetaan siksi muodossa $\Delta U = Q - W_\text{k}$. Kun kaasu laajenee, se tekee itse työn $W_\text{k} = p\Delta V$, ja sisäenergia pienenee tämän verran. Kun kaasua puristetaan, kaasuun tehty työ on $W = p\Delta V$ ja kaasun tekemä työ on negatiivinen.
 
-Lämpövoimakone toimii kierroksina. Yhden kierroksen aikana kone ottaa kuumasta lähteestä lämmön $Q_1$ ($\text{J}$). Se tekee työn $W$ ($\text{J}$). Lisäksi se luovuttaa eli antaa lämmön $Q_2$ ($\text{J}$) kylmempään ympäristöön. Kierroksen lopussa koneen kaasu on samassa tilassa kuin alussa. Koneen hyötysuhde on
+Lämpövoimakone toimii kierroksina. Yhden kierroksen aikana kone ottaa kuumasta lähteestä lämmön $Q_1$ ($\text{J}$). Se tekee työn $W_\text{k}$ ($\text{J}$). Lisäksi se luovuttaa eli antaa lämmön $Q_2$ ($\text{J}$) kylmempään ympäristöön. Kierroksen lopussa koneen kaasu on samassa tilassa kuin alussa. Koneen hyötysuhde kertoo, kuinka suuri osa otetusta lämmöstä muuttuu työksi. Kaavassa MAFY merkitsee koneen tekemää työtä tunnuksella $W$. Se on koneen kaasun yhdessä kierroksessa tekemä työ $W_\text{k}$.
 
 ```kaavat
 lämpövoimakoneen hyötysuhde :: \eta = \frac{W}{Q_1}
@@ -191,39 +191,39 @@ lämpövoimakoneen hyötysuhde :: \eta = \frac{W}{Q_1}
 ```pysahdy
 Miksi lämpövoimakoneen hyötysuhde on aina alle $100\,\%$?
 ---
-Koneen on luovutettava osa otetusta lämmöstä $Q_1$ kylmempään ympäristöön lämpönä $Q_2$. Siksi työ $W$ on pienempi kuin $Q_1$.
+Koneen on luovutettava osa otetusta lämmöstä $Q_1$ kylmempään ympäristöön lämpönä $Q_2$. Siksi työ $W_\text{k}$ on pienempi kuin $Q_1$.
 ```
 
 Osa lämmöstä on aina annettava kylmempään paikkaan. Siksi lämpövoimakoneen hyötysuhde jää selvästi alle $100\,\%$:n. Verrataan lämpötilaeroa $T_1 - T_2$ kuuman lähteen lämpötilaan $T_1$. Mitä pienempi ero on, sitä pienemmän osan lämmöstä kone voi muuttaa työksi. Voimalaitoksessa hyötysuhde lasketaan tehoista: sähköteho jaetaan polttoaineteholla.
 
-<svg data-fig="kone" viewBox="0 0 420 470" role="img" aria-label="Lämpövoimakoneen energiavirrat yhden kierroksen aikana. Nuolten leveydet ovat mittakaavassa. Ylhäällä on kuuma lähde, jonka lämpötila on T1. Siitä tulee alas koneeseen leveä lämpönuoli Q1 = 1000 J. Koneesta lähtee oikealle kapea vihreä nuoli, työ W = 350 J. Koneesta lähtee myös alas lämpönuoli Q2 = 650 J kylmempään ympäristöön, jonka lämpötila on T2. Lähtevät nuolet ovat yhteensä yhtä leveät kuin tuleva nuoli." style="max-width:100%;font-size:20px">
+<svg data-fig="kone" viewBox="0 0 420 470" role="img" aria-label="Lämpövoimakoneen energiavirrat yhden kierroksen aikana. Nuolten leveydet ovat mittakaavassa. Ylhäällä on kuuma lähde, jonka lämpötila on T1. Siitä tulee alas koneeseen leveä lämpönuoli Q1 = 1000 J. Koneesta lähtee oikealle kapea vihreä nuoli, työ W_k = 350 J. Koneesta lähtee myös alas lämpönuoli Q2 = 650 J kylmempään ympäristöön, jonka lämpötila on T2. Lähtevät nuolet ovat yhteensä yhtä leveät kuin tuleva nuoli." style="max-width:100%;font-size:20px">
   <image href="pics/fy9/fy9-kaasut-kone.webp" x="0" y="0" width="420" height="469" preserveAspectRatio="none"/>
   <foreignObject x="143.5" y="31" width="133" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$\text{kuuma lähde } T_1$</div></foreignObject>
   <foreignObject x="222" y="120" width="102" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#e8590c">$Q_1 = 1000\,\text{J}$</div></foreignObject>
   <foreignObject x="125" y="226" width="50" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$\text{kone}$</div></foreignObject>
   <foreignObject x="187" y="328" width="91" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#e8590c">$Q_2 = 650\,\text{J}$</div></foreignObject>
-  <foreignObject x="230" y="188" width="81" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#2b8a3e">$W = 350\,\text{J}$</div></foreignObject>
+  <foreignObject x="230" y="188" width="91" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#2b8a3e">$W_\text{k} = 350\,\text{J}$</div></foreignObject>
   <foreignObject x="107" y="413" width="206" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$\text{kylmempi ympäristö } T_2$</div></foreignObject>
 </svg>
 
 ```johda
-Lämpövoimakone ottaa yhden kierroksen aikana kuumasta lähteestä lämmön $Q_1$. Se luovuttaa kylmempään ympäristöön lämmön $Q_2$. Johda työ $W$, jonka kone tekee yhden kierroksen aikana. Käytä lämpöjä $Q_1$ ja $Q_2$.
+Lämpövoimakone ottaa yhden kierroksen aikana kuumasta lähteestä lämmön $Q_1$. Se luovuttaa kylmempään ympäristöön lämmön $Q_2$. Johda työ $W_\text{k}$, jonka kone tekee yhden kierroksen aikana. Käytä lämpöjä $Q_1$ ja $Q_2$.
 ---
-Käytetään lämpöopin 1. pääsääntöä $\Delta U = Q + W$. Sitä sovelletaan koneen kaasuun yhden kierroksen ajalta. Kierroksen lopussa kaasu on samassa tilassa kuin alussa. Siksi kaasun sisäenergia ei muutu: $\Delta U = 0$.
+Käytetään lämpöopin 1. pääsääntöä muodossa $\Delta U = Q - W_\text{k}$. Sitä sovelletaan koneen kaasuun yhden kierroksen ajalta. Kierroksen lopussa kaasu on samassa tilassa kuin alussa. Siksi kaasun sisäenergia ei muutu: $\Delta U = 0$.
 
 Kierroksen aikana kaasuun tulee lämpö $Q_1$. Kaasusta lähtee lämpö $Q_2$. Kaasuun siirtynyt lämpö on siis
 
 $$Q = Q_1 - Q_2$$
 
-Pääsäännössä $W$ on työ, joka tehdään kaasuun. Kone tekee itse työn $W$ ympäristöönsä. Siksi kaasuun tehty työ on $-W$. Samoin laajenemisessa kaasuun tehty työ on $-p\Delta V$. Sijoitetaan nämä pääsääntöön:
+Kone tekee itse työn $W_\text{k}$ ympäristöönsä. Siksi kaasuun tehty työ on $-W_\text{k}$. Samoin on laajenemisessa. Sijoitetaan tämä pääsääntöön:
 
-$$0 = (Q_1 - Q_2) + (-W)$$
+$$0 = (Q_1 - Q_2) - W_\text{k}$$
 
 Ratkaistaan koneen työ:
 
-$$W = Q_1 - Q_2$$
+$$W_\text{k} = Q_1 - Q_2$$
 
-Tulos tarkoittaa, että energia säilyy. Kuvassa tuleva lämpö $Q_1$ jakautuu kahteen osaan: työksi $W$ ja luovutetuksi lämmöksi $Q_2$.
+Tulos tarkoittaa, että energia säilyy. Kuvassa tuleva lämpö $Q_1$ jakautuu kahteen osaan: työksi $W_\text{k}$ ja luovutetuksi lämmöksi $Q_2$.
 ```
 
 ## Yleisiä virheitä {Virheet}

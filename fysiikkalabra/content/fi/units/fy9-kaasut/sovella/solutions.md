@@ -498,7 +498,7 @@ $$, $\Delta p_\text{m} = \dfrac{792{,}7\,\text{N}}{0{,}30 \cdot 0{,}070\,69\,\te
 **Annettu:** aineiston taulukosta ”OL3 tekniset tiedot” (arvot 16.11.2026): reaktorin lämpöteho $P_1 = 4300\,\text{MW}$ ja nettosähköteho $P_\text{s} \approx 1600\,\text{MW}$
 **Kysytty:** laitoksen hyötysuhde $\eta$
 **Periaate:** Ydinvoimalaitos on lämpövoimakone: se ottaa reaktorista lämmön $Q_1$ ja tekee työn $W_\text{k}$, joka saadaan generaattorista sähköenergiana. Hyötysuhde on työn osuus otetusta lämmöstä (luku *Kaasun tekemä työ ja lämpövoimakone*). Samassa ajassa $t$ on $W_\text{k} = P_\text{s} t$ ja $Q_1 = P_1 t$, joten hyötysuhteen voi laskea tehoista (luku *Energiantuotanto ja voimalaitosten hyötysuhde*).
-**Kaava:** $\eta = \dfrac{W}{Q_1} = \dfrac{P_\text{s} t}{P_1 t} = \dfrac{P_\text{s}}{P_1}$
+**Kaava:** $\eta = \dfrac{W_\text{k}}{Q_1} = \dfrac{P_\text{s} t}{P_1 t} = \dfrac{P_\text{s}}{P_1}$
 **Muunnokset:** Ei tarvita: molemmat tehot ovat megawatteina.
 **Sijoitus:** $\eta = \dfrac{1600\,\text{MW}}{4300\,\text{MW}} = 0{,}372$
 **Vastaus:** $\eta \approx 37\,\%$. Vastauksessa on kaksi merkitsevää numeroa, koska aineisto antaa sähkötehon likiarvona ”n. $1600\,\text{MW}$” eli sadan megawatin tarkkuudella.

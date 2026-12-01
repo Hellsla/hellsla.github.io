@@ -904,7 +904,7 @@
      ],
      "criteria": [
       {
-       "text": "Kuvaa laitoksen lämpövoimakoneena: se ottaa kuumasta lähteestä lämmön $Q_1$, tekee turbiinissa työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään meriveteen, ja energian säilymisen mukaan $W = Q_1 - Q_2$.",
+       "text": "Kuvaa laitoksen lämpövoimakoneena: se ottaa kuumasta lähteestä lämmön $Q_1$, tekee turbiinissa työn $W_\text{k}$ ja luovuttaa lämmön $Q_2$ kylmempään meriveteen, ja energian säilymisen mukaan $W = Q_1 - Q_2$.",
        "tag": "concept",
        "points": 1
       },
