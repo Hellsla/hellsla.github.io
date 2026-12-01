@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: cc877d97eaeda3a6
+CONTENT-HASH: dfd0545b233d86f9
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json pred-2 — the correct option "Oikean ajan yläpuolelle, ja ero jää pysyvästi" is now short, but the first option still reads as the obvious opposite; fine as is. The previous length cue is gone. No action.
-- lesson.md Virhearvio — "hajonta" is glossed ("sama asia kuin satunnaisvirheen suuruus") but the earlier S2 glosses of "vaimentaa" and "oikeellisuus" in Ydinajatus are still open from round 0; consider them when the lesson is next touched.
+(none)
 
 ## Checked
-- Diff judged in context: the pred-2 prompt now asks for the direction of the mean relative to the true time, and each option answers that question (true time / above and permanent / ever further above / nowhere). The experiment (sys locked at +0,30 s, n varied) can still refute each wrong option.
-- The correct option no longer carries its reason; the reason moved into the feedback, which is shown after commitment and quotes 2,70 s against 2,40 s. This closes my earlier length-cue polish.
-- "kumoavat osin toisensa" in pred-1 feedback is more accurate than the earlier "kumoavat" (the 40-value mean is not exactly the true time).
-- New headings (Virhearvio, Pyöristys, Lukeman epävarmuus, Suhteellinen epävarmuus, Systemaattisen virheen korjaus) split the long block of text and each carries one idea; the wording "arvio mittausepävarmuudesta" matches the glossary and the Δx notation is unchanged.
-- The split of the Virhearvio paragraph separates the formula from the caveats ("ei ehdoton raja"); the figure range-half still follows directly. Finnish and case after number+unit correct in the changed lines.
-- Nothing else in the lesson changed; the earlier approval stands.
+- Diff is one number in inquiry.json: the transfer task's hint and solution now read 0,085 s instead of 0,0850 s; judged in its context.
+- Hint, Annetty, Sijoitus and Vastaus now agree: 0,525 s / 0,085 s = 6,18, so 6,2.
+- The Vastaus line says the smaller half-range is "epävarma jo toisessa numerossaan, vaikka taulukko näyttää kolme numeroa". With 0,085 s the table's third digit is gone, so the sentence now matches the number shown. The sentence is slightly less pointed than before, but it is still correct.
+- Case after number+unit and the decimal comma are correct in the changed lines. Nothing else in the lesson changed; the earlier approval stands.
