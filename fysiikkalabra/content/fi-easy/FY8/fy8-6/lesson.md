@@ -2,7 +2,7 @@
 
 > **Miksi** sininen LED tarvitsee syttyäkseen suuremman jännitteen kuin punainen LED?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion pöydällä on säädettävä jännitelähde. Siitä lähtee punainen ja musta johto kytkentälevylle. Levyllä on rinnakkain neljä LEDiä samassa jännitteessä. Punainen ja keltainen LED loistavat kirkkaasti ja lähettävät valoaan aaltoviivoina. Vihreä LED hehkuu himmeästi. Sininen LED on pimeä." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion pöydällä on säädettävä jännitelähde. Siitä lähtee punainen ja musta johto kytkentälevylle. Levyllä on rinnakkain neljä LEDiä samassa syöttöjännitteessä (suojavastukset on jätetty pois kuvasta). Punainen ja keltainen LED loistavat kirkkaasti ja lähettävät valoaan aaltoviivoina. Vihreä LED hehkuu himmeästi. Sininen LED on pimeä." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-6-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

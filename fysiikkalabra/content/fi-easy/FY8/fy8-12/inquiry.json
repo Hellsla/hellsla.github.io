@@ -61,7 +61,7 @@
         {
           "text": "Vain gammasäteilyn, koska fotoni ionisoi niin harvoin, että suurin osa fotoneista kulkee levyn läpi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Alumiinin takana gammalähteestä tuli $535$ pulssia $10\\,\\text{s}$:ssa, mutta beeta- ja alfalähteestä vain $4$ ja $9$. Se on satunnaisvaihtelun rajoissa taustasäteilyn tasoa. Paperi ei pysäyttänyt beetasäteilyä ($550$ pulssia), mutta $5\\,\\text{mm}$ alumiinia pysäytti."
+          "feedback": "Mallin arvot tukevat tätä. Alumiinin takana gammalähteestä tuli $535$ pulssia $10\\,\\text{s}$:ssa, mutta beeta- ja alfalähteestä vain $4$ ja $9$. Se on taustasäteilyn luokkaa: tausta on noin $4$ pulssia, ja $9$ pulssia on hyvin pieni verrattuna gammalähteen $535$ pulssiin. Paperi ei pysäyttänyt beetasäteilyä ($550$ pulssia), mutta $5\\,\\text{mm}$ alumiinia pysäytti."
         },
         {
           "text": "Beeta- ja gammasäteilyn, koska kumpikin läpäisee paperin.",

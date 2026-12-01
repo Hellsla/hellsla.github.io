@@ -85,10 +85,10 @@ Lähes kaikkien galaksien valossa on punasiirtymä, ja sitä suurempi, mitä kau
   <foreignObject x="453.5" y="263.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$3v$</div></foreignObject>
 </svg>
 
-Punasiirtymä syntyy, kun avaruuden laajeneminen venyttää valon aallonpituutta sen matkatessa galaksista meille. Lähellä olevien galaksien punasiirtymää voi tulkita kuten ääntä, jonka lähde loittonee: mitä nopeammin lähde loittonee, sitä pidempänä aallonpituus saapuu.
+Punasiirtymä syntyy, kun avaruuden laajeneminen venyttää valon aallonpituutta sen matkatessa galaksista meille. Pienillä siirtymillä tulos näyttää samalta kuin äänessä, jonka lähde loittonee (Doppler-ilmiö): mitä nopeammin lähde loittonee, sitä pidempänä aallonpituus saapuu. Vertaus kuvaa vain siirtymän suuruutta, ei sen syytä: galaksit eivät pääasiassa liiku avaruuden läpi, vaan niiden välinen avaruus venyy.
 
 ```pysahdy
-Hubblen vakio on $70\,\tfrac{\text{km/s}}{\text{Mpc}}$. Meistä katsottuna galaksi A on $60\,\text{Mpc}$ ja galaksi B samassa suunnassa $120\,\text{Mpc}$ päässä. Kuinka nopeasti B loittonee galaksista A katsottuna ja kuinka kaukana B on A:sta?
+Galaksin etääntymisnopeus $v$ on suoraan verrannollinen sen etäisyyteen $d$: $v = H_0\,d$, missä Hubblen vakio on $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$. Yksikkö Mpc eli megaparsek on etäisyyden yksikkö: valo kulkee yhden megaparsekin noin $3{,}26$ miljoonassa vuodessa. Meistä katsottuna galaksi A on $60\,\text{Mpc}$ ja galaksi B samassa suunnassa $120\,\text{Mpc}$ päässä. Kuinka nopeasti B loittonee galaksista A katsottuna ja kuinka kaukana B on A:sta?
 ---
 $v_\text{A} = 70 \cdot 60 = 4200\,\tfrac{\text{km}}{\text{s}}$ ja $v_\text{B} = 70 \cdot 120 = 8400\,\tfrac{\text{km}}{\text{s}}$. A:sta katsottuna B loittonee nopeudella $8400 - 4200 = 4200\,\tfrac{\text{km}}{\text{s}}$ etäisyydellä $120\,\text{Mpc} - 60\,\text{Mpc} = 60\,\text{Mpc}$. Se on sama laki $v = H_0\,d$, joten emme ole erityinen keskipiste.
 ```
@@ -130,15 +130,15 @@ Ytimet eivät heti saaneet elektroneja ympärilleen. Fotonien energia oli niin s
 Tuolloin vapautunut valo on yhä matkalla. Laajeneminen on venyttänyt sen aallonpituudet noin $1100$-kertaisiksi, joten nyt se on mikroaaltoja, joiden tyypillinen aallonpituus on noin $1{,}06\,\text{mm}$. Tämä on **kosminen taustasäteily**. Arno Penzias ja Robert Wilson löysivät sen vuonna 1965. Sitä tulee joka suunnasta lähes tasaisesti, ja sen spektri vastaa kappaletta, jonka lämpötila on $2{,}725\,\text{K}$.
 
 ```pysahdy
-Sirontakerroksesta vapautui $3000\,\text{K}$:n säteilyn tyypillinen fotoni, jonka energia oli noin $0{,}7\,\text{eV}$. Laajeneminen on venyttänyt sen aallonpituuden $1100$-kertaiseksi. Mikä on fotonin energia nyt ja voiko se ionisoida vetyatomin?
+Sirontakerroksesta vapautui $3000\,\text{K}$:n säteilyn tyypillinen fotoni, jonka aallonpituus oli noin $970\,\text{nm}$ ja energia noin $1{,}3\,\text{eV}$ (säteilyn voimakkuuden huippukohta). Laajeneminen on venyttänyt sen aallonpituuden $1100$-kertaiseksi. Mikä on fotonin energia nyt ja voiko se ionisoida vetyatomin?
 ---
-Energia on kääntäen verrannollinen aallonpituuteen, joten $E = \tfrac{0{,}7\,\text{eV}}{1100} \approx 6\cdot 10^{-4}\,\text{eV}$. Se on paljon pienempi kuin vedyn ionisaatioenergia $13{,}6\,\text{eV}$, joten fotoni ei voi ionisoida vetyatomia.
+Energia on kääntäen verrannollinen aallonpituuteen, joten $E = \tfrac{1{,}3\,\text{eV}}{1100} \approx 1{,}2\cdot 10^{-3}\,\text{eV}$. Se on paljon pienempi kuin vedyn ionisaatioenergia $13{,}6\,\text{eV}$, joten fotoni ei voi ionisoida vetyatomia.
 ```
 
 ### Tähdet valmistavat raskaammat alkuaineet
 Muutaman sadan miljoonan vuoden kuluttua painovoima oli koonnut vety- ja heliumkaasua pilviksi, joiden ytimissä lämpötila nousi niin korkeaksi, että fuusio alkoi: syntyivät ensimmäiset tähdet. Tähti, kuten Aurinko, fuusioi ytimessään vetyä heliumiksi suurimman osan elämästään. Kun vety ytimestä loppuu, ydin kutistuu ja kuumenee, ja helium alkaa fuusioitua hiileksi ja hapeksi. Hyvin massiivisissa tähdissä fuusio jatkuu yhä raskaampiin ytimiin aina rautaan asti. Fuusio vapauttaa energiaa vain niin kauan kuin syntyvä ydin on tiiviimmin sidottu kuin lähtöytimet, ja sidosenergia nukleonia kohti on suurimmillaan raudan ja nikkelin alueella. Yksittäisistä nuklideista suurin arvo on nikkeli-62:lla.
 
-<svg data-fig="alkuaineet" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina massaluvun A funktiona, A nollasta 250:een. Pisteet ovat 32 ytimen arvoja atomimassoista laskettuina, kuten luvussa Massavaje ja ytimen sidosenergia. Huippu on rauta-56:n kohdalla, noin 8,8 MeV, ja siihen on vedetty pystysuora katkoviiva. Huipun vasemmalla puolella oranssi nuoli: fuusio tähdissä tuottaa ytimiä heliumista rautaan ja vapauttaa energiaa. Huipun oikealla puolella harmaa nuoli: rautaa raskaammat ytimet syntyvät neutronisieppauksessa supernovissa ja neutronitähtien törmäyksissä." style="max-width:100%;font-size:24px">
+<svg data-fig="alkuaineet" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina massaluvun A funktiona, A nollasta 250:een. Pisteet ovat 32 ytimen arvoja atomimassoista laskettuina, kuten luvussa Massavaje ja ytimen sidosenergia. Huippu on raudan ja nikkelin alueella, noin 8,8 MeV, ja rauta-56 on merkitty; huippuun on vedetty pystysuora katkoviiva. Huipun vasemmalla puolella oranssi nuoli: fuusio tähdissä tuottaa ytimiä heliumista rautaan ja vapauttaa energiaa. Huipun oikealla puolella harmaa nuoli: rautaa raskaammat ytimet syntyvät neutronisieppauksessa supernovissa ja neutronitähtien törmäyksissä." style="max-width:100%;font-size:24px">
   <line x1="210" y1="330" x2="210" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="290" y1="330" x2="290" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="370" y1="330" x2="370" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

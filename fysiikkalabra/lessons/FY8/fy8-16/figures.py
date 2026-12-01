@@ -152,7 +152,7 @@ def alkuaineet():
     come from neutron capture."""
     f = Fig("fy816-alkuaineet", 380, "Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina "
             "massaluvun A funktiona, A nollasta 250:een. Pisteet ovat 32 ytimen arvoja atomimassoista laskettuina, kuten "
-            "luvussa Massavaje ja ytimen sidosenergia. Huippu on rauta-56:n kohdalla, noin 8,8 MeV, ja siihen on vedetty "
+            "luvussa Massavaje ja ytimen sidosenergia. Huippu on raudan ja nikkelin alueella, noin 8,8 MeV, ja rauta-56 on merkitty; huippuun on vedetty "
             "pystysuora katkoviiva. Huipun vasemmalla puolella oranssi nuoli: fuusio tähdissä tuottaa ytimiä heliumista "
             "rautaan ja vapauttaa energiaa. Huipun oikealla puolella harmaa nuoli: rautaa raskaammat ytimet syntyvät "
             "neutronisieppauksessa supernovissa ja neutronitähtien törmäyksissä.")

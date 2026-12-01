@@ -4,7 +4,7 @@
     "a": "Vain röntgenfotoni, koska sen energia ylittää ionisaatioenergian moninkertaisesti. Yhden vihreän fotonin energia $2{,}5\\,\\text{eV}$ on liian pieni, ja kirkkaampi valo tarkoittaa vain useampia samanlaisia fotoneja: yksittäinen fotoni ei silti pysty irrottamaan elektronia."
   },
   {
-    "q": "Lääkintätarvikkeet steriloidaan gammasäteilyllä. Muuttuvatko ne radioaktiivisiksi?",
-    "a": "Eivät. Gammasäteily ionisoi atomeja ja tappaa mikrobit katkaisemalla niiden molekyylejä. Tavanomaisessa steriloinnissa, esimerkiksi koboltti-60:n gammasäteilyllä, fotonien energia ei riitä muuttamaan ytimiä, joten tarvikkeet eivät muutu radioaktiivisiksi. Radioaktiivisuutta voi syntyä lähinnä neutronisäteilystä. Gammasäteily voi silti olla vaarallista ilman radioaktiivista kontaminaatiota: voimakkaan gammalähteen lähellä koko keho altistuu läpäisevälle ulkoiselle säteilylle, vaikka radioaktiivista ainetta ei joutuisi iholle tai elimistöön. Siksi sterilointilaitoksen lähde on paksun suojauksen takana."
+    "q": "Lyijyn puoliintumispaksuus on gammasäteilylle $5{,}5\\,\\text{mm}$. Kuinka suuri osa gammasäteilystä läpäisee $11\\,\\text{mm}$ lyijyä? Miksi paperiarkki pysäyttää alfasäteilyn mutta ei gammasäteilyä?",
+    "a": "$11\\,\\text{mm}$ on kaksi puoliintumispaksuutta, joten läpi pääsee $\\left(\\tfrac{1}{2}\\right)^2 = 0{,}25$ eli neljäsosa ($25\\,\\%$). Alfahiukkanen on raskas ja kaksinkertaisesti varattu, joten se ionisoi tiheään ja menettää energiansa muutamassa sentissä ilmaa tai ohuessa paperissa. Gammafotoni on neutraali ja vuorovaikuttaa harvoin: jokainen kerros vaimentaa saman osuuden, joten paperi päästää sen lähes esteettä läpi eikä mikään paksuus pysäytä sitä kokonaan."
   }
 ]

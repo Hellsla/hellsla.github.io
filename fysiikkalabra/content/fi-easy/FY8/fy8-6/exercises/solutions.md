@@ -69,7 +69,7 @@ $$, joten $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{2{,}274
 &1240\,\text{eV}\,\text{nm} : 1{,}42\,\text{eV} \\
 &\approx 870\,\text{nm}
 \end{aligned}
-$$. Aallonpituus on yli $700\,\text{nm}$, joten valo on infrapunaa. Se sopii, koska energia-aukko on pienempi kuin punaisen valon fotonin energia, noin $1{,}8\,\text{eV}$.
+$$. Aallonpituus on yli $700\,\text{nm}$, joten valo on infrapunaa. Se sopii, koska energia-aukko on pienempi kuin näkyvän valon punaisen reunan fotonin energia, noin $1{,}8\,\text{eV}$.
 
 ## fy8-6-L1-05
 **Annettu:** sovitetun suoran kulmakerroin $k = 4{,}10 \cdot 10^{-15}\,\text{V}\,\text{s}$, alkeisvaraus $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
@@ -116,7 +116,7 @@ $$, joten $e\lambda = 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 470 \cdot 10^{-9}\,
 \begin{aligned}
 1240\,\text{V}\,\text{nm} : 470\,\text{nm} &\approx 2{,}6\,\text{V}
 \end{aligned}
-$$. Jännite on suurempi kuin punaisen LEDin noin $1{,}9\,\text{V}$, koska sinisen valon fotoni tarvitsee enemmän energiaa. Mitattu kynnysjännite on yleensä hieman tätä arviota pienempi. Tämän luvun aineistoissa ero on noin $0{,}1\,\text{V}$.
+$$. Jännite on suurempi kuin punaisen LEDin noin $1{,}9\,\text{V}$, koska sinisen valon fotoni tarvitsee enemmän energiaa. Tämän luvun aineistoissa mitattu kynnysjännite on hieman tätä arviota pienempi; ero on noin $0{,}1\,\text{V}$.
 
 ## fy8-6-L2-02
 **Annettu:** huippuaallonpituus $\lambda = 605\,\text{nm}$, kynnysjännite $U_\text{k} = 1{,}95\,\text{V}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
@@ -470,7 +470,7 @@ Mitattu kynnysjännite on noin $0{,}1\,\text{V}$ pienempi kuin $\tfrac{hf}{e}$, 
 **Kaava:** Valon nopeus on $c = f\lambda$, joten $\lambda = \dfrac{c}{f}$.
 **Muunnokset:** Taajuus on $f = 5{,}8 \cdot 10^{14}\,\text{Hz}$. Tulos muunnetaan metreistä nanometreiksi: $1\,\text{m} = 10^9\,\text{nm}$.
 **Sijoitus:** $\lambda = \dfrac{2{,}998 \cdot 10^8\,\text{m/s}}{5{,}8 \cdot 10^{14}\,\text{Hz}} = 5{,}169 \cdot 10^{-7}\,\text{m}$. Nanometreinä $5{,}169 \cdot 10^{-7}\,\text{m} = 5{,}169 \cdot 10^{-7} \cdot 10^9\,\text{nm} = 516{,}9\,\text{nm}$.
-**Vastaus:** $\lambda = 517\,\text{nm}$, kolme merkitsevää numeroa kuten vakiossa $c$ ja kuvaajan luetussa arvossa. Aallonpituus on vihreän valon alueella, joten LED on vihreä.
+**Vastaus:** $\lambda \approx 520\,\text{nm}$ (laskettu $516{,}9\,\text{nm}$), kaksi merkitsevää numeroa kuten luettu taajuus $5{,}8 \cdot 10^{14}\,\text{Hz}$. Aallonpituus on vihreän valon alueella, joten LED on vihreä.
 **Järkevyys:** Vihreän LEDin huippuaallonpituus on noin $500$–$550\,\text{nm}$ ja kynnysjännite noin $2{,}3\,\text{V}$, joten tulos sopii. Pyöreillä luvuilla $c : f$ on noin $5 \cdot 10^{-7}\,\text{m}$. Suoran kaava antaisi jännitteelle $2{,}30\,\text{V}$ aallonpituuden $\tfrac{hc}{eU_\text{k}} = 539\,\text{nm}$; mitattu suora antaa lyhyemmän aallonpituuden, koska mitattu kynnysjännite on pienempi kuin $\tfrac{hc}{e\lambda}$.
 
 ## fy8-6-L2-10

@@ -1,9 +1,3 @@
 VERDICT: DONE
 
-Round 1 fixes.
-- lesson.md: "sama luku" -> "likimain sama luku"; spectrum figure alt text: laser line about 1 nm, marked suuntaa-antava (same in figures.py docstring, alt and description).
-- inquiry.json: tarkistus-2 solution axes corrected (horizontal gridline spacing Hz, vertical V); hook no longer gives away brightness vs colour; ennuste-2 feedback uses the energy-conservation wording instead of photon creation; siirto no longer ties 940 nm to a 0,1 V offset.
-- exit-ticket.json: "Arvioi sen kynnysjännite", "Lasketaan ensin hc ...".
-- lesson-answers.py: stale comment corrected (0,011 / 0,188 / 1,98 mA).
-- exercises/solutions.md: L1-03 Järkevyys units added; L2-02 unit equation as in L1-01.
-check_lesson.py fy8-6: all ok.
+Applied to fi, en and fi-easy: inquiry.json (koe-1 min 5 and ennuste-1 reveal min 5, intro "ainakin viidellä"; hook: source voltage same, protective resistors left out), lesson.md and lessons/FY8/fy8-6/figures.py + en/fi-easy figures.json (hero description), exit-ticket.json and solutions L2-01 ("tämän luvun aineistoissa"), solutions L1-04 (red edge 1,8 eV), solutions L2-09 (about 520 nm, two significant figures), exercises.json L2-06 (b: justify by the definition of threshold voltage; c: deviation shows only error size). Not done: Major 1 (class T, new activity). check_lesson.py fy8-6 all ok.
