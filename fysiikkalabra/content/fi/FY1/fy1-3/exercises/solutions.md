@@ -104,7 +104,7 @@
 
 **Vastaus:** $-1{,}7\,\%$, kaksi merkitsevää numeroa kuten viiveissä. Miinus kertoo, että lukema on liian lyhyt.
 
-**Järkevyys:** Aloitusviive on suurempi kuin lopetusviive, joten lukema jää lyhyeksi ja etumerkki on negatiivinen. Viiveet kumoavat toisensa suurelta osin: virhe on vain kolmasosa aloitusviiveestä. Tarkistus: $3{,}50\,\text{s} - 0{,}18\,\text{s} + 0{,}12\,\text{s} = 3{,}44\,\text{s}$, ja $0{,}06\,\text{s} : 3{,}5\,\text{s} \approx 0{,}017$.
+**Järkevyys:** Aloitusviive on suurempi kuin lopetusviive, joten lukema jää lyhyeksi ja etumerkki on negatiivinen. Viiveet kumoavat toisensa suurelta osin: virhe on vain kolmasosa aloitusviiveestä. Tarkistus: oikea aika $3{,}50\,\text{s}$ antaa viiveiden jälkeen lukeman $3{,}44\,\text{s}$, ja $0{,}06\,\text{s} : 3{,}5\,\text{s} \approx 0{,}017$.
 
 ## fy1-3-L3-02
 **Annettu:** arkkien lukumäärä $n = 250$, pienin asteikkoväli $d = 1{,}0\,\text{mm}$
