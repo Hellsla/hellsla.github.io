@@ -58,7 +58,7 @@
         {
           "text": "Keskiarvo lähestyy oikeaa aikaa, vaikka yksittäiset tulokset heittelevät edelleen.",
           "correct": true,
-          "feedback": "Oikein. Kokeessa 1 yksittäisen tuloksen ero oikeaan aikaan oli mallin arvoissa $-0{,}22\\,\\text{s}$, mutta 40 tuloksen keskiarvon ero oli alle $0{,}01\\,\\text{s}$. Liian suuret ja liian pienet tulokset kumoavat toisensa, mutta yksittäiset tulokset heittelevät yhä."
+          "feedback": "Oikein. Kokeessa 1 yksittäisen tuloksen ero oikeaan aikaan oli mallin arvoissa $-0{,}22\\,\\text{s}$, mutta 40 tuloksen keskiarvon ero oli alle $0{,}01\\,\\text{s}$. Liian suuret ja liian pienet tulokset kumoavat osin toisensa, mutta yksittäiset tulokset heittelevät yhä."
         },
         {
           "text": "Keskiarvo on yhtä kaukana oikeasta ajasta kuin yksittäinen tulos, koska virhe on aina yhtä suuri.",
@@ -84,23 +84,23 @@
         "after": "exp-2",
         "min": 3
       },
-      "prompt": "Kellossa on systemaattinen virhe: se näyttää jokaisella mittauskerralla $0{,}30\\,\\text{s}$ liikaa. Lisäksi mittauksissa on satunnaisvirhe. Mittaus toistetaan 40 kertaa ja lasketaan keskiarvo. Mihin keskiarvo asettuu, kun mittauksia on yhä enemmän?",
+      "prompt": "Kellossa on systemaattinen virhe: se näyttää jokaisella mittauskerralla $0{,}30\\,\\text{s}$ liikaa. Lisäksi mittauksissa on satunnaisvirhe. Mittaus toistetaan 40 kertaa ja lasketaan keskiarvo. Mihin suuntaan keskiarvo asettuu oikeaan aikaan nähden, kun mittauksia on yhä enemmän?",
       "choices": [
         {
-          "text": "Oikeaan aikaan, koska toistot poistavat myös systemaattisen virheen.",
+          "text": "Oikeaan aikaan, koska toistot poistavat myös tämän virheen.",
           "feedback": "Toistot kumoavat vain satunnaisen osan, koska se heittää kumpaankin suuntaan. Systemaattinen virhe on joka mittauksessa samaan suuntaan, joten se säilyy keskiarvossa: kokeessa 2 keskiarvo asettui noin $0{,}30\\,\\text{s}$ oikean ajan yläpuolelle."
         },
         {
-          "text": "Noin $0{,}30\\,\\text{s}$ oikean ajan yläpuolelle: satunnainen osa vaimenee, mutta systemaattinen virhe jää.",
+          "text": "Oikean ajan yläpuolelle, ja ero jää pysyvästi.",
           "correct": true,
-          "feedback": "Oikein. Kokeessa 2 keskiarvo asettui lähelle arvoa $2{,}70\\,\\text{s}$, kun oikea aika on $2{,}40\\,\\text{s}$. Toisto vaimentaa vain satunnaisvirhettä."
+          "feedback": "Oikein. Satunnainen osa vaimenee keskiarvossa, mutta systemaattinen virhe on joka tuloksessa sama, joten ero jää noin $0{,}30\\,\\text{s}$:ksi. Kokeessa 2 keskiarvo asettui lähelle arvoa $2{,}70\\,\\text{s}$, kun oikea aika on $2{,}40\\,\\text{s}$. Toisto vaimentaa vain satunnaisvirhettä."
         },
         {
-          "text": "Yli $0{,}30\\,\\text{s}$ oikean ajan yläpuolelle, koska virhe kasvaa toistojen mukana.",
+          "text": "Yhä kauemmas oikean ajan yläpuolelle, koska virhe kasvaa toistojen mukana.",
           "feedback": "Virhe ei kasva toistojen mukana. Keskiarvo on summa jaettuna lukumäärällä, joten jokaisessa tuloksessa oleva sama $0{,}30\\,\\text{s}$ pysyy keskiarvossakin samana."
         },
         {
-          "text": "Mihinkään, vaan keskiarvo vaihtelee yhä yhtä paljon kuin ensimmäisten toistojen jälkeen.",
+          "text": "Mihinkään, vaan keskiarvo vaihtelee yhä yhtä paljon kuin alussa.",
           "feedback": "Keskiarvo vakiintuu: kokeessa 2 se muuttuu alussa paljon mutta lähestyy sitten tiettyä arvoa. Tämä arvo ei vain ole oikea aika."
         }
       ]
