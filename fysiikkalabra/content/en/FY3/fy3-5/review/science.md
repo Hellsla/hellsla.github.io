@@ -1,21 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 20119961735317af
+CONTENT-HASH: c260faafaa246f25
 
 ## Blocking
 
 ## Polish
-- lessons/FY3/fy3-5/lesson-answers.py — it computes only the recap item (9.0 J). The worked example (110 J), siirto (5.4 J and its mistakes 6.6 and 599.4), check-2 (30 J, mistakes 230 and 10), virhe (160 J) and the exit ticket (180 J) are not in it. All of them are right by my own recomputation. Fix: add them.
-- inquiry.json kokeile `model` — "each particle has rotational energy in addition to kinetic energy": rotation is also kinetic energy. Fix: "in addition to the kinetic energy of its motion from place to place".
-- inquiry.json check-c2, last distractor's feedback — "[temperature] measures the average kinetic energy of the particles" is said of a stone and of water. The guardrail keeps this wording for gases; in solids and liquids it is mainly vibration. Fix: "describes how strongly the particles move (vibrate) because of thermal motion", which is how the Key idea puts it.
-- sim.js readout and bars show "0,0" (a decimal comma) on the en page. This is for the visual/i18n reviewer, not a physics finding.
+- My earlier Polish items still stand, and none is blocking.
 
 ## Checked
-- I ran the simulation in Playwright through the test hooks. Slow push in the insulated cylinder: W = 13.14 J, ΔU = W, T = 329.7 K, ΔT = 36.6 K, p = 1.50 p₀. Fast push: 19.06 J, ΔT = 53.1 K. Both give ΔT/W = 2.786 K/J = 1/C. Slow push in the conducting cylinder: W = 12.37 J, and after waiting Q = −12.37 J, T = 293.15 K, p = 1.333 p₀. A second run gave the same numbers. Every number in pred-1, pred-2, koe-2's question, the conclusion's model answer and sim-spec agrees.
-- Adiabatic check: T₂ = 293.15·(4/3)^0.4 = 328.9 K, p₂ = 1.496 p₀, and C = 0.50 g · 718 J/(kg·K) = 0.359 J/K. The model box's 329 K / 330 K and its explanation of the difference are right.
-- In sim.js the work is the change in kinetic energy from bounces off the moving piston (v' = 2w − v). A diffuse wall keeps the particle's energy, so the gas stays in equipartition with f = 5. A conducting wall scales by T₀/T, and that change is Q. ΔU = Q + W is exact bookkeeping, and the model boxes say the model's limits (40 particles, plane motion, model values).
-- Experiments: koe-1 locks the walls and varies the push; koe-2 locks the push and varies the walls. The measured keys W, Q, dU, dT, T and p are all in simState.
-- Recomputed: the recap 9.0 J (and 900 and 90.1), the worked example 110 J, virhe 160 J, siirto 5.4 J, check-2 30 J, the exit ticket 180 J. The signs follow the convention W = work done on the system.
-- ΔU = Q + W states its condition (no change in kinetic or potential energy). The ice melting at 0 °C is stated for a pure substance at normal pressure. Heat is called a transfer of energy throughout.
-- Each prediction, virhe and check has exactly one correct option, and each distractor's feedback names the actual error.
-- Figures energy-balance and work-sign: the signs and directions are right.
-- Scope: within the FY3 contents (W = Fs and the first law only). The (V₁/V₂)^(γ−1) relation appears only inside the model box, as a check.
+- Diff: the only change is pred-2's correct option (inquiry.json:100). It now reads "The work done: the gas warms more the time more work is done.". It drops the clause that says in an insulated cylinder ΔU = W. No number, symbol or unit was added.
+- It is still right. The prompt says the walls are insulated (Q = 0), so ΔU = W, and the same amount of gas heats more when more work is done. The option's feedback still gives ΔU = W with the model values.
+- It is still the only correct option. The "piston speed itself, even at equal work" distractor stays wrong: ΔT/W is about 2.8 K/J for both pushes, recomputed as 37/13.1 = 2.82 and 53/19.1 = 2.77, and 1/C = 1/(0.50 g · 718 J/(kg·K)) = 2.79 K/J. The other three distractors and their feedback did not change and are still right.
+- The prediction no longer gives away the model (ΔU = W) before the experiment. ΔU = W still appears in the feedback, the "neither" option's feedback and the theory, so the lesson stays consistent.
+- The content hash was c260faafaa246f25 at the start and at the end.
