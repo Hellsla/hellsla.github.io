@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0d08f19f0bf6dd32
+CONTENT-HASH: c5a86e55f51cb916
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] L3 exercise 3-20 (fy1-3-L3-03) — the task has parts a) and b) but the answer field takes only part a); this is stated in the text ("The answer field takes the result of part a)"), so it is fine; consider putting part b)'s question mark last, optional.
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+Delta (L2-08 wording and feedback, L3-01 now percentage, L3-03 mixed units with parts a/b, OPERA task moved to L3-06; solutions).
+- fy1-3-open-exercises-L3-1280-1.png: 3-18 text, answer field with % unit, solution Given/Find/Principle, Formula as aligned four-row block, Substitution rows; no clipping.
+- fy1-3-open-exercises-L3-1280-3.png and -4.png: 3-19 (unchanged) intact; 3-20 text with units in LaTeX, Conversions line, aligned Formula and Substitution blocks, part b) row.
+- fy1-3-open-exercises-L2-1280-8.png: L2-08 extended text, table, feedback with the spread values ($0.4\,\text{s}$, $0.3\,\text{s}$) and the open solution; layout intact.
+- Level boxes and numbering after the move not otherwise reopened; no figures in the delta.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 5

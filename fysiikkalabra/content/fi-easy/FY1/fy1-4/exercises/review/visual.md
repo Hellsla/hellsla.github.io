@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2d8ab788261cf4e2
+CONTENT-HASH: 850d3e8effd113c3
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] exercises 4-23 and 4-12 at 1280 px — the expand icon sits over the first line of the task text ("Sovita", "tilavuudessa"); shared component.
+- [Minor] 4-11 — kind "graph" but only a table is shown, which is fine for a data task. The text says "ruutupaperille tai käytä viivoitinta"; the first clause lacks a verb, so write "Piirrä pisteet ruutupaperille ja käytä viivoitinta".
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- Opened open-exercises-L2-1280-1 and -2 (4-11 new data table and solution, the aligned Kaava, Sijoitus rows and Vastaus), L2-1280-10 (4-L2-09 table, the new Annettu and Mallivastaus a)), L3-1280-4, -5, -6 and -7 (4-23 text, table and solution start; neighbouring rows survived).
+- Tables, units in LaTeX, decimal commas, aligned rows and the answer box are intact. The new text uses epävarmuus consistently. No figures changed.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

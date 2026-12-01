@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e33eeabe0760019d
+CONTENT-HASH: d9aafec7e455e37f
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas — the orange latest-reading dot and the green dashed line lost their colour note; the dashed line is labelled $T$ on the canvas, the orange dot is only explained in the lead text. Acceptable, optional: mention it in Käyttöohje.
-- [Minor] check-2 solution Kaava/Sijoitus: inline \dfrac in the chain; house rule is \tfrac inline (carried over; reads well).
+- [Minor] lesson Teoria, "Pysähdy ja mieti" under the range-half figure — the check-in sits between the figure and the remark "Vaihteluvälin puolikas on yksinkertainen arvio…"; fine, optional to move the remark above it.
+- [Minor] inquiry check (systematic error) — option "Oikean ajan yläpuolelle, ja ero jää pysyvästi." is short; reads naturally, no change needed.
 
 ## Checked
-- Delta (sim.js: speed label "Nopeus (toisto)" -> "Nopeus", removed note line under the sim; hero and zero-scale pictures re-exported): opened fy1-3-sim-390, fy1-3-sim-1280, fy1-3-lab-1280, fy1-3-intro-1280 (hero), fy1-3-fig-4-390 (zero-scale).
-- Sim: the label "Nopeus" beside the select reads cleanly at 390 and 1280 px; controls, readout and the three closed boxes are unclipped, with no empty gap where the note was; the lead text sits below the boxes.
-- Hero: classroom ramp and ten stopwatches read well in the middle third, with no text, flat style, nothing clipped. Zero-scale figure: labels and the formula are LaTeX, the dashed divider is clean and nothing overlaps.
-- Lab layout at 1280 px (sim beside experiments) survived. Layout checks are clean at 360-1280 px.
-- Not reopened: figures 1-3, example, exercises (unchanged).
+- Delta (new ### subheadings Virhearvio, Pyöristys, Lukeman epävarmuus, Suhteellinen epävarmuus, Systemaattisen virheen korjaus; paragraph split; reworded mittausepävarmuus sentence; inquiry wording): opened fy1-3-stage-selita-390-3 and -4.
+- Headings are short, consistent, sit above their formula or paragraph; the split paragraphs are under 120 words and the range-half figure still follows its explanation. Formulas render in KaTeX, with no clipping at 390 px.
+- Finnish: "Virhearvio on tässä arvio mittausepävarmuudesta" is clear, with glossary terms used consistently; the inquiry options read fluently.
+- Not reopened: figures, sim, example (unchanged).
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

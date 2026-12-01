@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6b5fc5bd9373a765
+CONTENT-HASH: 766a543942e63ef2
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim readout/canvas — decimal comma in the English sim next to decimal point in the page text; allowed (teacher 2026-10-31), not a finding.
+- [Minor] lesson.md "Error estimate" section — the paragraph before the display formula and the one after are now split by the `###` heading, which works; the second paragraph is about 85 words, fine. Nothing to fix. (Optional: none.)
 
 ## Checked
-Delta: sim.js label "Speed (replay)" -> "Speed", note line under the sim removed, hero and zero-scale pictures replaced (teacher-approved).
-- fy1-3-sim-390.png and fy1-3-sim-1280.png: controls, readout, "Speed" select, closed boxes intact; no clipping; removed note leaves no gap; point/mean/true-value legend still understandable from the readout and the axis labels.
-- fy1-3-lab-1280.png: simulation beside experiments, layout survived.
-- fy1-3-intro-1280.png: new hero (ten stopwatches, ramp) reads clearly, no text, subject central.
-- fy1-3-fig-4-390.png: new zero-scale picture legible, labels LaTeX, equation consistent.
+Delta (new `###` subheadings Error estimate, Rounding, Uncertainty of a reading, Relative uncertainty, Correcting a systematic error; split paragraph; reworded Predict 2 choices).
+- fy1-3-theory-1280-2.png and -3.png: new headings at consistent level and weight, paragraphs short, formulas display-set with named symbols, figure beside its paragraph, `\Delta x` and the units in LaTeX, no overflow or gaps.
+- fy1-3-open-ennusta-1280-1.png: Prediction 1 and the reworded Prediction 2 (prompt, four choices) render cleanly, units in LaTeX; the new wording reads naturally.
 - Other captures unchanged by the diff; not reopened.
 
 ## Scores
