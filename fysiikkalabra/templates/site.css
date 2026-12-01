@@ -796,6 +796,13 @@ h2.intro-h.deepen-h{margin-top:.9rem}.learn ul.deepen li::marker{color:var(--lin
   html.tasks-split[style*="--split-l"] .page{margin:0;width:calc(var(--measure) + 0px);margin-left:var(--split-l)}
   html.tasks-split[style*="--split-l"] #exercises{left:calc(var(--split-l) + var(--measure) + 2rem);right:auto;width:min(var(--split-w),calc(100vw - var(--split-l) - var(--measure) - 2rem))}
   html.tasks-split main.lesson{max-width:none}
+  /* the header and the path beside the panel (teacher 2026-12-01): the column is narrow, so the header links (Moduulit,
+     Näin opit, …) give way, the language control stays inside the column and never reaches over the panel's toolbar,
+     and Edellinen / Seuraava show as the arrows alone (their names stay in aria-label) */
+  html.tasks-split header.top nav>a{display:none}
+  html.tasks-split header.top{flex-wrap:nowrap}
+  html.tasks-split header.top .brand{flex:0 1 auto}
+  html.tasks-split .crumbs .ch-arrows .lbl{display:none}
   html.tasks-split #exercises{position:fixed;top:0;right:var(--split-side);bottom:0;z-index:30;width:var(--split-w);box-sizing:border-box;margin:0;padding:0 1.5rem 3rem;overflow-y:auto;overscroll-behavior:contain;
     container:content / inline-size;background:var(--bg);border-left:1px solid var(--line);border-right:1px solid var(--line);box-shadow:0 0 28px -14px rgba(20,23,30,.35)}
   html.tasks-split #exercises>.split-head{position:sticky;top:0;z-index:3;margin:0 -1.5rem 1rem;padding:0 1.5rem .7rem;border-top:0;border-bottom:1px solid var(--line);background:var(--bg)}
@@ -2430,6 +2437,23 @@ main.home>.resume{margin:0 0 1rem}
   nav.toc.has-now.is-open>a:first-of-type{margin-top:.4rem}
   nav.toc.has-now.is-open{padding-bottom:.6rem;background-color:var(--bg);box-shadow:0 10px 24px rgba(20,23,30,.12);max-height:100dvh;overflow-y:auto}
   nav.toc.has-now .toc-label{max-width:none}
+}
+/* the same compact bar beside the tasks' side panel (teacher 2026-12-01): the reading column is then narrow, and the chips of
+   the last stages went under Kuuntele; one button "3/7 Tutki" opens the whole list, as on a phone */
+@media (min-width:1100px){
+  html.tasks-split nav.toc.has-now{flex-wrap:wrap;overflow-x:visible;row-gap:0;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:left bottom;background-size:calc(var(--p,0) * 100%) 3px}
+  html.tasks-split nav.toc.has-now>.toc-now{order:0;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;min-width:0;flex:0 1 auto;padding:0 .9rem 0 .7rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:700 var(--fs-ui) var(--sans);cursor:pointer}
+  html.tasks-split .toc-now-n{font-variant-numeric:tabular-nums;color:var(--accent-deep)}
+  html.tasks-split .toc-now-l{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  html.tasks-split nav.toc.has-now>.toc-now{max-width:calc(100% - 5.75rem)}   /* a long section name (an investigation's, an exam part's) is cut with an ellipsis; without the limit the button pushed Kuuntele onto a second row and the taller bar covered the heading it had scrolled to (check_layout at 360 px, 2026-11-11) */
+  html.tasks-split .toc-now::after{content:"";flex:none;width:.45rem;height:.45rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+  html.tasks-split .toc-now[aria-expanded=true]::after{transform:translateY(2px) rotate(-135deg)}
+  html.tasks-split nav.toc.has-now>.toc-tools{order:1;position:static;margin-right:0;padding-right:0;box-shadow:none;background:none}
+  html.tasks-split nav.toc.has-now>a{order:2;display:none;flex:1 0 100%;min-height:44px;border-radius:10px;font-size:var(--fs-ui)}
+  html.tasks-split nav.toc.has-now.is-open>a{display:flex}
+  html.tasks-split nav.toc.has-now.is-open>a:first-of-type{margin-top:.4rem}
+  html.tasks-split nav.toc.has-now.is-open{padding-bottom:.6rem;background-color:var(--bg);box-shadow:0 10px 24px rgba(20,23,30,.12);max-height:100dvh;overflow-y:auto}
+  html.tasks-split nav.toc.has-now .toc-label{max-width:none}
 }
 
 /* A theme on its own row over its tiles (teacher 2026-11-10, variant B of the module page comparison; cardgrid.py
