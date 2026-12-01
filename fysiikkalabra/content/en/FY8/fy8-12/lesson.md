@@ -54,11 +54,11 @@ Radiation is **ionising** when a single particle or photon of it can remove an e
 ```pysahdy
 An X-ray photon of $60\,\text{keV}$ gives all its energy to water, and ionising one molecule takes $12.6\,\text{eV}$. At most how many molecules can it ionise?
 ---
-$n = \tfrac{6.0 \cdot 10^{4}\,\text{eV}}{12.6\,\text{eV}} \approx 4761.9$. The number of molecules is an integer, so an at-most value is rounded down: the photon can ionise at most $4761$ molecules, or about $4.8 \cdot 10^{3}$. A single photon of visible light ($1.7\,\text{eV} - 3.3\,\text{eV}$) could not ionise even one.
+$n = \tfrac{6.0 \cdot 10^{4}\,\text{eV}}{12.6\,\text{eV}} \approx 4761.9$. The number of molecules is an integer, so an at-most value is rounded down: the photon can ionise at most about $4.7 \cdot 10^{3}$ molecules. A single photon of visible light ($1.7\,\text{eV} - 3.3\,\text{eV}$) could not ionise even one.
 ```
 
 ### Ionisation transfers the energy of radiation to matter
-An ionising particle does not usually lose its energy all at once, but removes one electron after another along its path. In air one ion pair takes on average an energy of $W \approx 34\,\text{eV}$. This is more than the ionisation energy of the molecules, because part of the energy goes to exciting the molecules and part stays as the kinetic energy of the released electrons, which is spent only later on further ionisations and excitations. When the whole kinetic energy $E$ of a particle is transferred to matter, the number of ion pairs is
+An ionising particle does not usually lose its energy all at once, but removes one electron after another along its path. In air one ion pair takes on average an energy of $W \approx 34\,\text{eV}$. This is more than the ionisation energy of the molecules, because part of the energy goes to exciting the molecules and part stays as the kinetic energy of the released electrons. Some of that is spent later on further ionisations, but the slowest electrons can no longer ionise, and their energy stays in the matter as internal energy. When the whole kinetic energy $E$ of a particle is transferred to matter, the number of ion pairs is
 ```latex
 n_\text{i} = \frac{E}{W}
 ```
