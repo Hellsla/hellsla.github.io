@@ -179,3 +179,25 @@ Koordinaattori näytti PR #1012:n kuvat chatissa (fy1-3 390 px ennen/jälkeen, f
 
 Opettajan vastaus sanatarkasti: "Hyväksyn 1012".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 52, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-01 klo 22.5x (Suomen aikaa), koordinaattorin chat
+
+Opettajan viesti (kuvakaappaus puhelimesta, https://ruukkilab.fi/fy2-2.html, Pohjatiedot-osio), sanatarkasti: "Voisiko linkit olla suoraan noissa teksteissä ei erillisinä? Moninkertainenko -> Kuinka moninkertainen."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 53 | #1007 (FY2 Minor, fy2-2) | `content/fi/FY2/fy2-2/lesson.md` rivi 121: "Moninkertainenko tankin energia on ruoan energiaan verrattuna?" | Muutos muotoon "Kuinka moninkertainen tankin energia on ruoan energiaan verrattuna?"; sama korjaus fi-easy-versioon, jos siinä on vastaava muoto. |
+| 54 | (uusi, jaettu) | Luvun alun Pohjatiedot-lista (`scripts/build.py`, `templates/`, kaikki kurssit ja kielet) | Linkki siirretään erillisestä "luku <otsikko>" -rivistä suoraan pohjatiedon tekstiin (teksti on linkki lukuun); erillinen rivi poistuu. Toteutuksen ennen ja jälkeen -kuvat opettajalle ennen yhdistämistä (tämä kohta ei hyväksy kuvia). |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 53–54, docs/hyvaksynnat.md`.
+
+### B 2026-12-01 klo 23.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti PR #1014:n kuvat chatissa (fy2-2 fi 390 px ennen/jälkeen; kaikki kuvat `docs/audits/pohjatiedot-linkit/`):
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 55 | #1014 (head 83d59d1) | Pohjatiedot-lista, jaettu (`scripts/inquiry.py` ym.) | Pohjatiedon teksti on linkki lukuun, erillinen "luku …" -rivi poistuu; jos lukua ei löydy, vanha muoto säilyy. Kuvat sellaisinaan kuin PR:ssä. Ei uusia näkyviä tekstejä. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn 1014".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 55, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
