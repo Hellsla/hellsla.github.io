@@ -227,12 +227,18 @@ Et. Piste voi paljastaa mittausvirheen tai uuden ilmiön, joten sen syy kannatta
 ```
 
 ### Lineaarinen malli
-Jos pisteet asettuvat likimain suoralle, suureiden riippuvuutta kuvaa lineaarinen malli, jonka yhtälö on suoran yhtälö. Kulmakerroin kertoo, kuinka paljon pystysuure muuttuu, kun vaakasuure kasvaa yhden yksikön, ja vakiotermi kertoo pystysuureen arvon, kun vaakasuure on nolla. Lineaarinen malli on fysikaalinen malli eli mittauksiin perustuva yksinkertaistettu kuvaus ilmiöstä: kuvaaja on sen graafinen malli ja suoran yhtälö sen matemaattinen malli, ja koska yhtälö antaa lukuarvoja, malli on kvantitatiivinen.
+Jos pisteet asettuvat likimain suoralle, suureiden riippuvuutta kuvaa lineaarinen malli, jonka yhtälö on suoran yhtälö. Kulmakerroin kertoo, kuinka paljon pystysuure muuttuu, kun vaakasuure kasvaa yhden yksikön, ja vakiotermi kertoo pystysuureen arvon, kun vaakasuure on nolla.
 
-Kun vakiotermi on nolla, suora kulkee origon kautta ja suureet ovat suoraan verrannolliset: kaksinkertainen $x$ antaa kaksinkertaisen $y$:n. Mittaukset tukevat mallia vain mitatulla alueella, joten arvon arvioiminen mitattujen pisteiden väliltä (interpolointi) on perusteltua. Jos suoraa jatketaan mitatun alueen ulkopuolelle (ekstrapolointi), oletetaan, että riippuvuus pysyy samanlaisena, ja tulos on vain arvio. Jos pisteet kaareutuvat systemaattisesti suoran ympärillä, esimerkiksi päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet sen alapuolella, lineaarinen malli ei sovi.
+Lineaarinen malli on fysikaalinen malli eli mittauksiin perustuva yksinkertaistettu kuvaus ilmiöstä: kuvaaja on sen graafinen malli ja suoran yhtälö sen matemaattinen malli, ja koska yhtälö antaa lukuarvoja, malli on kvantitatiivinen.
+
+Kun vakiotermi on nolla, suora kulkee origon kautta ja suureet ovat suoraan verrannolliset: kaksinkertainen $x$ antaa kaksinkertaisen $y$:n.
+
+Mittaukset tukevat mallia vain mitatulla alueella, joten arvon arvioiminen mitattujen pisteiden väliltä (interpolointi) on perusteltua. Jos suoraa jatketaan mitatun alueen ulkopuolelle (ekstrapolointi), oletetaan, että riippuvuus pysyy samanlaisena, ja tulos on vain arvio.
+
+Jos pisteet kaareutuvat systemaattisesti suoran ympärillä, esimerkiksi päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet sen alapuolella, lineaarinen malli ei sovi.
 
 ```pysahdy
-Jännitettä mitattiin välillä $x = 2\ldots 10$. Kummassa arvossa tulos on luotettavampi, kun $x = 6$ vai kun $x = 30$?
+Jännite $U$ mitattiin kuormituksen $x$ arvoilla $x = 2\ldots 10$. Kummassa arvossa jännitteen $U$ tulos on luotettavampi, kun $x = 6$ vai kun $x = 30$?
 ---
 Kun $x = 6$. Se on mitatulla alueella (interpolointi). Kohdassa $x = 30$ suoraa jatketaan alueen ulkopuolelle (ekstrapolointi), ja tulos on vain arvio.
 ```
@@ -376,7 +382,7 @@ Sovita mittauspisteisiin suora, määritä sen yhtälö $T = kt + b$ ja päätte
 
 <!-- vaihe -->
 
-**Tunnetut ja kysytty.** Kuvaajassa on kuusi mittauspistettä, ja sovitettu suora on piirretty niiden joukon keskeltä. Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä: $A = (t_1;\ T_1) = (0\,\text{min};\ 20\,{}^\circ\text{C})$ ja $B = (t_2;\ T_2) = (5{,}0\,\text{min};\ 60\,{}^\circ\text{C})$.
+**Tunnetut ja kysytty.** Kuvaajassa on kuusi mittauspistettä, ja sovitettu suora on piirretty silmämääräisesti pisteiden joukon keskeltä niin, että sen ylä- ja alapuolella on suunnilleen yhtä monta pistettä. Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä: $A = (t_1;\ T_1) = (0\,\text{min};\ 20\,{}^\circ\text{C})$ ja $B = (t_2;\ T_2) = (5{,}0\,\text{min};\ 60\,{}^\circ\text{C})$.
 
 Kysytään kulmakerrointa $k$, vakiotermiä $b$ ja aikaa $t$, jolla $T = 40\,{}^\circ\text{C}$.
 
