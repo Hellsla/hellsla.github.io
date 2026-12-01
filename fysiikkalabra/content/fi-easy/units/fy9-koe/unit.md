@@ -176,10 +176,10 @@ Tässä $s$ on kuljettu matka, $t$ on aika ja $a$ on kiihtyvyys. Kaava pätee va
 Kuvaajan akseleilla on suureet ja yksiköt. Kuvaajassa ovat kaikki mittauspisteet ja niihin sovitettu suora tai käyrä. Sovite kulkee pisteiden välistä. Pisteitä ei yhdistetä murtoviivaksi. Kulmakerroin luetaan sovitteelta. Valitse sovitteelta kaksi pistettä, jotka ovat kaukana toisistaan:
 
 $$
-k = \frac{\Delta y}{\Delta x}
+k = \frac{\Delta x}{\Delta t}
 $$
 
-Tässä $\Delta y$ on suoran kahden pisteen pystykoordinaattien erotus ja $\Delta x$ vaakakoordinaattien erotus. Kulmakertoimen yksikkö on pystyakselin yksikkö jaettuna vaaka-akselin yksiköllä.
+Tässä $\Delta x$ on suoran kahden pisteen pystykoordinaattien erotus ja $\Delta t$ vaakakoordinaattien erotus, koska $(t, x)$-kuvaajan pystyakselilla on $x$ ja vaaka-akselilla $t$. Yleensä kulmakerroin on pystysuora muutos jaettuna vaakasuoralla muutoksella. Kulmakertoimen yksikkö on pystyakselin yksikkö jaettuna vaaka-akselin yksiköllä.
 
 <svg data-fig="graph" viewBox="0 0 600 400" role="img" aria-label="Kuvaaja mittakaavassa: kärryn paikka x metreinä ajan t funktiona sekunteina. Arvot ovat keksittyjä esimerkkejä. Seitsemän mittauspistettä ajanhetkillä 0–6 s nousee melkein suoraan. Pisteisiin on sovitettu suora, joka kulkee pisteiden välistä. Kulmakerroin luetaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, (1,0 s; 1,02 m) ja (5,0 s; 3,50 m). Katkoviivakolmio näyttää: Δt = 4,0 s ja Δx = 2,48 m. Kulmakerroin on siis noin 0,62 m/s." style="max-width:100%;font-size:24px">
   <line x1="135.5" y1="350" x2="135.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

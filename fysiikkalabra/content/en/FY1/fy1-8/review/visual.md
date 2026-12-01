@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 267bbdac252cae3d
+CONTENT-HASH: 762b3253b640f8e5
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] lesson.md, third "Stop and think" answer — the division is written with a slash, $t = \Delta t/\varepsilon_\text{max}$ and $0.2\,\text{s}/0.020$ — project notation is a colon for a division in a chain — write $t = \dfrac{\Delta t}{\varepsilon_\text{max}}$ and $0.2\,\text{s} : 0.020 = 10\,\text{s}$.
+- [Minor] fy1-8-fig-3-390 — the labels "independent: s / dependent: t / constant: ..." sit in the teacher-approved picture; fine as approved, noted only because they are plain-looking words rather than visibly KaTeX.
+- [Minor] inquiry.json review question — opened choices have no capture; source is correct (units in LaTeX, colon for division, ranges consistent).
 
 ## Checked
-- Delta: the three new Stop-and-think blocks (hypothesis, variables, minimum time). Opened theory-1280-1, -2, -3 and stage-selita-390-2: the blocks sit after the paragraph they test, the answer is closed behind a clear toggle, spacing and reading width are fine, the setup figure and the relative uncertainty graph are not displaced, no clipping or overflow. Numbers and units in the question text are LaTeX. The third answer's text is hidden in the captures; judged from the diff source.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+- batch delta review: fy1-8-stage-herata-390 (changed review question, closed box, layout intact), fy1-8-fig-1-390 (new hero, teacher-approved, clear scene at 390 px), fy1-8-fig-3-390 (new set-up picture, legible, scale and start/finish clear); inquiry.json diff read.

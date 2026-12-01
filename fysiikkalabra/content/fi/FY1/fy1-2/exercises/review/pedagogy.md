@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 763ab4659971eb79
+CONTENT-HASH: 602b061b2c235e7b
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none new; earlier Polish stands)
 
 ## Checked
-- Delta (Kaava steps in solutions.md rewritten from basic equations) judged in context on disk: every Kaava line now starts from a basic definition or equation and reaches the working form.
-- Physics and notation consistent with the Periaate, Sovellus and Sijoitus steps; no answer disclosed beyond the model solution.
-- Diagram of aligned equations reads as a staged derivation; added "Tässä ..." definitions are brief and in Finnish.
-- No exercise, figure or feedback wording changed beyond spacing in numeric feedback.
+- Delta: L1 reasonableness check now uses the given 3,844·10^5 km rounded to 4·10^5 km; correct, consistent with the data and clearer for the student.

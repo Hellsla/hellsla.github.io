@@ -64,7 +64,7 @@ a["virhe-right-mSv"] = 0.12 * 20 * 0.50                    # 1,2 mSv
 a["virhe-H-lung"] = 20 * 0.50                              # 10 mSv equivalent dose of the lungs
 a["virhe-wrong-only-wT"] = 0.12 * 0.50                     # 0,06 mSv (w_R forgotten)
 
-# ---------------------------------------------------------------- Siirto: 1,80 mSv/h at 1,0 m; 3,0 m, 12 mm lead, 15 min
+# ---------------------------------------------------------------- Siirto: 1,80 mSv/h at 1,00 m; 3,00 m, 12,0 mm lead, 15 min
 Hs = 1800 * (1.0 / 3.0) ** 2 * 0.5 ** (12 / 6.0)           # 50,0 µSv/h
 a["siirto-hdot"] = Hs
 a["siirto"] = Hs * 15 / 60                                 # 12,5 µSv

@@ -2521,7 +2521,8 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 .coach-pathitems .coach-min,.coach-pathdate .coach-min{grid-column:auto;grid-row:auto}
 .coach-pathitems a{display:inline-flex;align-items:center;min-height:40px}
 .coach-minilist{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.5rem}
-.coach-mini-item{display:grid;gap:.1rem}
+.coach-mini-item{display:flex;align-items:center;justify-content:space-between;gap:.8rem}.coach-mini-item .coach-min{white-space:nowrap;flex:none}
+.coach-minigroups{display:grid;gap:1rem;margin-top:.6rem}.coach-minigroup-h{margin:0;font:600 var(--fs-ui) var(--sans)}.coach-minigroup .coach-minilist{margin-top:.3rem}
 @media print{.kt-bar,.kt-row,.koetila-panel{display:none!important}}
 /* PR 7c: the revision path's days are closed cards but today's; tasks grouped under their chapter; a done mark */
 .coach-pathday details{margin:0}
