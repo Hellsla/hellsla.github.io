@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 47ad0bab5c624779
-SCOPE: delta md-paragraphs,numbers,reflow,teacher-figure,typography,wording from 6c7acbf24ababf6e base a5182aa
+CONTENT-HASH: c35f7b513e5b4e32
 
 ## Blocking
 
 ## Polish
-- solutions.md L1-01, L2-05, L2-06 Kaava — "kysytty $\eta$ on jo yksin, joten sieventämistä ei tarvita" / "ratkaistavaa ei tarvitse sieventää" is a process remark, not physics; it can be dropped (C).
-- fy2-4-L2-09: $\eta = 25\,\%$ is low for an electric motor; "pieni leikkimoottori" in the task would make it plausible (C, still open from my previous report).
+- exercises.json fy2-4-L3-01 — the table compares absolute kJ of two pumps but does not say both columns cover the same running time; "samassa ajassa (esimerkiksi tunnin käytössä)" in the caption makes the cross-pump comparison exact (C: the question is answerable from the table as given).
+- solutions.md L3-03 Vastaus — "kaksi merkitsevää numeroa kuten tulevassa energiassa 240 J": 240 J has three by the house rule; the limiting data are the new η = 90 % and the square readings (2 and 8); name those.
 
 ## Checked
-- Hash 47ad0bab5c624779 at the start and the end; only solutions.md changed since base a5182aa, plus the teacher-approved figure fy2-4/grid (category teacher-figure; the solution still reads 8, 2 and 6 squares, as the figure description states).
-- Every rewritten Kaava now names its starting law: the efficiency definition $\eta = E_\text{a}/E_\text{o}$ or $P_\text{a}/P_\text{o}$, energy conservation $E_\text{o} = E_\text{a} + E_\text{h}$ (or with powers), $E = P\,t$ at constant power, $E_\text{o} = Hm$, and the proportionality of arrow width to energy; each is then solved symbolically before substitution.
-- L1-02: the power form is derived correctly, $\eta = P_\text{a} t / (P_\text{o} t) = P_\text{a}/P_\text{o}$, with its condition (constant power) stated.
-- L2-02: one useful power $P_\text{a}$ for both lamps (same light output) is the right model; $P_\text{o,hehku} = 54\,\text{W}$.
-- L3-05: $E_\text{h,v} = (E_\text{h}/E_\text{o}) \cdot E_\text{o,v}$ rests on the constant loss share the table shows; the new wording says so.
-- Recomputed every numeric answer in one script with my own formulas: 85, 30 %; 3,0 W; 2000 J; 4,0, 9,0 kJ; 200 kW; 78,8 %; 96 kJ; 54 W; 0,228 kWh; 45 kW; 4,3; 79 %; 25 %; 1,5; 2083 s; 180 J; 3,14; 6,89 kWh: all agree with answers.py and exercises.json within tolerance; no unit or tolerance changed.
-- The md-paragraph splits (L1-06, L2-05, L2-06, L2-07, L2-08, L3-04, L3-05) move no number and change no claim.
+- Hash c35f7b513e5b4e32 at the start and the end.
+- Recomputed in one script with my own formulas: L3-01 losses 300, 80, 20 (A) and 40, 200 (B) halved → 150, 40, 10, 20, 100 kJ, greatest 150 kJ; η_A 50 % → 68,75 %, η_B proposal 40 % → 65 %; table sums 400+300+80+20 = 800 and 160+40+200 = 400 kJ check out. L3-03 E_a = 2/8 · 240 J = 60 J, E_o' = 66,7 J, saving 72,2 % (tolerance 3 % accepts 72 %). L3-04 6,0 l · 32 MJ/l = 53,3 kWh, ratio 3,14, useful 15,3 and 13,3 kWh, loss 40 kWh. L3-02 2083 s → 2,1·10³ s. L2-03 0,228 kWh; L2-04 45 kW. All agree with answers.py and exercises.json.
+- L3-01: the two stated assumptions (input energy unchanged, the halved loss becomes useful energy) make ΔE_a = E_h/2 follow from energy conservation; the solution's point that efficiency gives the share, not the size, of a loss is right.
+- L3-03: the assumptions (same useful energy, η = 90 % at this load) are in the task and the solution; E_o' = E_a/η' and s = 1 − E_o'/E_o are derived symbolically before substitution; the check by sums and by the 10 % loss is real. The grid reading (8, 2, 6 squares) is unchanged.
+- L3-04: the added "same size, driven the same way" is the condition the solution's equal-useful-energy argument needs.
+- No answer moved outside its stated precision; units and tolerances fit; scope stays at one device's efficiency (no chain product, no internal energy).

@@ -1,28 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1cbb64c4124fa188
-SCOPE: delta md-paragraphs,numbers,reflow,teacher-figure,typography,wording from 290ca9ff5936acc5 base a5182aa
+CONTENT-HASH: 56115d75f8950cca
 
 ## Blocking
 
 ## Polish
-- solutions.md:276 and :282 (fy2-4-L1-09) — the hint names MAFY's table *Polttoaineiden LHV-lämpöarvoja*, but Annettu and Vastaus say "polttoaineiden lämpöarvot". — Fix: use the table's exact name in both places.
+- exercises.json fy2-4-L3-01 — the table compares absolute kJ of two pumps but does not say both columns cover the same running time; "samassa ajassa (esimerkiksi tunnissa)" in the caption makes the comparison exact (C: answerable from the table as given).
+- solutions.md L3-03 Vastaus — the rounding reason names 240 J (three significant figures by the house rule); the limiting data are η = 90 % and the square readings.
 
 ## Checked
-- Every rewritten Kaava line now starts from one of these: the definition $\eta = E_\text{a}/E_\text{o}$ (or $P_\text{a}/P_\text{o}$), conservation $E_\text{o} = E_\text{a} + E_\text{h}$ (or the same with powers), or $E = Pt$ at steady power. Each line solves for the unknown in symbols before any number goes in.
-- LED task: $\eta = P_\text{a}t/(P_\text{o}t) = P_\text{a}/P_\text{o}$ holds at steady power, the condition the Periaate states.
-- Recomputed in one script:
-  - $0{,}30 \cdot 9{,}0/0{,}050 = 54\,\text{W}$
-  - $t = 500\,000/(0{,}20 \cdot 1200) = 2083\,\text{s}$
-  - `fy2-4/grid`: $(6/8) \cdot 240 = 180\,\text{J}$
-  - $0{,}95 \cdot 0{,}060 \cdot 4{,}0 = 0{,}228\,\text{kWh}$
-  - L3-04: $6{,}0 \cdot 32/3{,}6/17 = 3{,}14$
-  - L1-09: $80/(40{,}6 \cdot 2{,}5) = 78{,}8\,\%$
-  - $\eta_\text{A} : \eta_\text{B} = 1{,}5$
-  - $650/2160 = 30\,\%$
-
-  All agree with the solutions.
-- LED-lamp error-analysis task: $E_\text{h,v} = (E_\text{h}/E_\text{o}) \cdot E_\text{o,v}$ rests on a constant share, and the Kaava now states that.
-- `fy2-4/grid`, the figure the teacher approved: 8, 2 and 6 squares, matching the task, the alt text and $\eta = 0{,}25$. It does not give the answer away.
-- The paragraph splits (120 % claim, motor comparison, lamp table, both error analyses, L3-04) change no claim or number.
-- answers.py matches all 20 numeric answers within tolerance. No answer changed.
-- Hash 1cbb64c4124fa188 at the start and at the end.
+- Hash 56115d75f8950cca at the start and the end.
+- Recomputed in one script with my own formulas: L3-01 losses 300, 80, 20 (A) and 40, 200 (B) halved → 150, 40, 10, 20, 100 kJ, greatest 150 kJ; η_A 50 % → 68,75 %, η_B proposal 40 % → 65 %; table sums 400+300+80+20 = 800 and 160+40+200 = 400 kJ check out. L3-03 E_a = 2/8 · 240 J = 60 J, E_o' = 66,7 J, saving 72,2 % (tolerance 3 % accepts 72 %). L3-04 6,0 l · 32 MJ/l = 53,3 kWh, ratio 3,14, useful 15,3 and 13,3 kWh, loss 40 kWh. L3-02 2083 s → 2,1·10³ s. L2-03 0,228 kWh; L2-04 45 kW. All agree with answers.py and exercises.json.
+- L3-01: the two stated assumptions (input energy unchanged, the halved loss becomes useful energy) make ΔE_a = E_h/2 follow from energy conservation; the solution's point that efficiency gives the share, not the size, of a loss is right.
+- L3-03: the assumptions (same useful energy, η = 90 % at this load) are in the task and the solution; E_o' = E_a/η' and s = 1 − E_o'/E_o are derived symbolically before substitution; the check by sums and by the 10 % loss is real. The grid reading (8, 2, 6 squares) is unchanged.
+- L3-04: the added "same size, driven the same way" is the condition the solution's equal-useful-energy argument needs.
+- No answer moved outside its stated precision; units and tolerances fit; scope stays at one device's efficiency (no chain product, no internal energy).
