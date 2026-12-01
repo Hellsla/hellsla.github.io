@@ -636,7 +636,7 @@ $$
 **Conversions:** The slope in $\text{kPa/K}$ is enough, since $p_1$ and $k$ use the same pressure unit; at the end kelvins to degrees Celsius: $\theta = T - 273.15$.
 **Substitution:** $$
 \begin{aligned}
-k &= \dfrac{100\,\text{kPa} - 50\,\text{kPa}}{400\,\text{K} - 200\,\text{K}} = 0.25\,\text{kPa/K} \\
+k &= \dfrac{100\,\text{kPa} - 50\,\text{kPa}}{400\,\text{K} - 200\,\text{K}} \\ &= 0.25\,\text{kPa/K} \\
 \dfrac{p_1}{k} &= \dfrac{50\,\text{kPa}}{0.25\,\text{kPa/K}} = 200\,\text{K} \\ T_0 &= 200\,\text{K} - 200\,\text{K} = 0\,\text{K} \\
 \theta_0 &= 0 - 273.15 = -273.15\,{}^\circ\text{C}
 \end{aligned}

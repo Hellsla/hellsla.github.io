@@ -640,7 +640,7 @@ $$
 **Muunnokset:** Kulmakerroin kelpaa yksikössä $\text{kPa/K}$, koska $p_1$ ja $k$ ovat samassa paineyksikössä. Lopuksi kelvinit celsiusasteiksi: $\theta = T - 273{,}15$.
 **Sijoitus:** $$
 \begin{aligned}
-k &= \dfrac{100\,\text{kPa} - 50\,\text{kPa}}{400\,\text{K} - 200\,\text{K}} = 0{,}25\,\text{kPa/K} \\
+k &= \dfrac{100\,\text{kPa} - 50\,\text{kPa}}{400\,\text{K} - 200\,\text{K}} \\ &= 0{,}25\,\text{kPa/K} \\
 \dfrac{p_1}{k} &= \dfrac{50\,\text{kPa}}{0{,}25\,\text{kPa/K}} = 200\,\text{K} \\ T_0 &= 200\,\text{K} - 200\,\text{K} = 0\,\text{K} \\
 \theta_0 &= 0 - 273{,}15 = -273{,}15\,{}^\circ\text{C}
 \end{aligned}
