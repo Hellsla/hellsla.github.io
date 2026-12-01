@@ -7,8 +7,8 @@
     "lukemaan energiavirtakuviota ja päättelemään siitä hyödyn ja häviöiden osuudet."
   ],
   "prior": [
-    "Energia ei synny eikä katoa, vaan se muuttaa muotoaan, ja osa muuttuu usein lämmöksi (luku *Energialajit ja energian säilyminen*)",
-    "Energian yksikkö on joule, ja energian muuntumisessa osa energiasta päätyy lämmöksi (luku *Energian muuntuminen ja yksikkö joule*)",
+    "Energia ei synny eikä katoa, vaan se muuttaa muotoaan, ja osa muuttuu usein lämpöenergiaksi (luku *Energialajit ja energian säilyminen*)",
+    "Energian yksikkö on joule, ja energian muuntumisessa osa energiasta päätyy lämpöenergiaksi (luku *Energian muuntuminen ja yksikkö joule*)",
     "Teho kertoo energian siirtymisen nopeuden, yksikkö watti, ja tasaisella teholla energia on teho kerrottuna ajalla (luku *Teho*)"
   ],
   "activities": [
@@ -66,13 +66,13 @@
           "feedback": "Ei osu. Jos hyötysuhde olisi $60\\,\\%$, häviöitä olisi vain $24\\,\\text{kW}$. Pakokaasut ja jäähdytys vievät kuitenkin lämpönä suurimman osan polttoaineen energiasta: tyypillinen hyötysuhde on noin $25\\,\\%$ (simulaation mallin arvo)."
         },
         {
-          "text": "Noin $25\\,\\%$, koska suurin osa polttoaineen energiasta muuttuu lämmöksi.",
+          "text": "Noin $25\\,\\%$, koska suurin osa polttoaineen energiasta muuttuu lämpöenergiaksi.",
           "correct": true,
           "feedback": "Osuu. Tyypillinen hyötysuhde on noin $25\\,\\%$ (simulaation mallin arvo), joten hyötytehoa on $15\\,\\text{kW}$ ja häviötehoa $45\\,\\text{kW}$. Todellinen hyötysuhde riippuu ajotilanteesta: pienellä kuormalla, kuten kaupunkiajossa, se on selvästi pienempi."
         },
         {
-          "text": "Noin $5\\,\\%$, koska moottori kuumenee yhtä paljon kuin hehkulamppu.",
-          "feedback": "Ei osu. Hehkulampun hyötysuhde on noin $5\\,\\%$, mutta bensiinimoottorin tyypillinen hyötysuhde on noin $25\\,\\%$ (simulaation mallin arvo). Kuumeneminen on silti merkki häviöistä, joita on myös moottorissa."
+          "text": "Noin $5\\,\\%$, koska moottori kuumenee hyvin kuumaksi.",
+          "feedback": "Ei osu. Bensiinimoottorin hyötysuhde on suurempi kuin hehkulampun: tyypillinen arvo on noin $25\\,\\%$ (simulaation mallin arvo). Kuumeneminen on silti merkki häviöistä, joita on myös moottorissa."
         }
       ],
       "optional": true
@@ -81,8 +81,8 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Ennuste 2: käyntiaika ja hyötysuhde",
-      "prompt": "Hehkulamppu palaa ensin $10\\,\\text{s}$ ja sitten saman tehon kanssa $20\\,\\text{s}$. Miten lampun hyötysuhde $\\eta = E_\\text{a} : E_\\text{o}$ muuttuu, kun se lasketaan kummastakin ajasta?",
+      "title": "Ennuste 2: hehkulampun hyötysuhde",
+      "prompt": "Hehkulamppu ottaa sähkötehon $40\\,\\text{W}$. Kuinka suuri osa otetusta sähköenergiasta muuttuu valoksi?",
       "justify": true,
       "reveal": {
         "after": "koe-2",
@@ -90,17 +90,21 @@
       },
       "choices": [
         {
-          "text": "Hyötysuhde kaksinkertaistuu, koska lamppu antaa valoa kaksi kertaa pidempään.",
-          "feedback": "Ei osu. Pidempään palava lamppu antaa enemmän valoenergiaa, mutta se myös ottaa enemmän sähköenergiaa. Tasaisella teholla molemmat energiat ovat teho kerrottuna ajalla, $E = P \\cdot t$, joten ne kaksinkertaistuvat ja niiden suhde ei muutu."
+          "text": "Noin $90\\,\\%$, koska lampun tehtävä on tuottaa valoa.",
+          "feedback": "Ei osu. Hehkulampun hehkulanka on hehkuvan kuuma, ja suurin osa sähköenergiasta lähtee lämpönä ja infrapunasäteilynä eikä näkyvänä valona. Simulaation mallin arvo on noin $5\\,\\%$. Noin $90\\,\\%$ on tyypillinen vedenkeittimelle ja sähkömoottorille."
         },
         {
-          "text": "Hyötysuhde pysyy samana, koska molemmat energiat kaksinkertaistuvat.",
-          "correct": true,
-          "feedback": "Osuu. Tasaisella teholla $E_\\text{a} = P_\\text{a} \\cdot t$ ja $E_\\text{o} = P_\\text{o} \\cdot t$, joten aika supistuu suhteesta. Peruste on tämä lasku, ei simulaatio: simulaation malli olettaa hyötysuhteen vakioksi, joten se vain toistaa oletuksen. Todellinen lamppu käy tasaisesti, kun se on ensin lämmennyt."
+          "text": "Noin $60\\,\\%$, koska valo on lampun päätuote, mutta osa menee lämpönä.",
+          "feedback": "Ei osu. Silloin valoksi muuttuisi $24\\,\\text{W}$ ja lämpöä olisi vain $16\\,\\text{W}$. Kuuma hehkulanka kuitenkin säteilee suurimman osan energiasta lämpönä ja infrapunasäteilynä: simulaation mallin arvo on noin $5\\,\\%$."
         },
         {
-          "text": "Hyötysuhde pienenee, koska lamppu kuumenee pidempään ja häviöt kasvavat.",
-          "feedback": "Ajatus on fysikaalinen, mutta se ei osu tasaisesti palavaan lamppuun. Häviöenergia kasvaa ajan mukana, mutta samassa suhteessa kasvavat hyötyenergia ja otettu energia, koska tasaisella teholla $E = P \\cdot t$. Lamppu lämpenee vain syttymisen jälkeisen hetken; simulaation malli olettaa hyötysuhteen vakioksi, joten se ei voi testata tätä."
+          "text": "Noin $30\\,\\%$, koska lamppu on lähes yhtä hyvä kuin ledilamppu.",
+          "feedback": "Ei osu. Noin $30\\,\\%$ on simulaation mallin arvo ledilampulle. Hehkulampun hehkulanka on paljon kuumempi ja häviöt suuremmat: mallin arvo on noin $5\\,\\%$."
+        },
+        {
+          "text": "Noin $5\\,\\%$, koska hehkulanka kuumenee ja suurin osa energiasta muuttuu lämpöenergiaksi.",
+          "feedback": "Osuu. Hehkulampun hyötysuhde on noin $5\\,\\%$ (simulaation mallin arvo), joten valoa on $2\\,\\text{W}$ ja lämpötehoa $38\\,\\text{W}$. Todellinen hyötysuhde riippuu laitteesta: eri lamppujen arvot poikkeavat tästä.",
+          "correct": true
         }
       ]
     },
@@ -189,7 +193,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: energia ja teho",
-      "intro": "Testaa ennuste 2. Laite on hehkulamppu ja sen otettu teho on lukittu arvoon $40\\,\\text{W}$. Muuta vain aikaa $t$ ja kirjaa vähintään kolme mittausta. Katso otettua energiaa $E_\\text{o}$ ja hyötyenergiaa $E_\\text{a}$.",
+      "intro": "Testaa ennuste 2. Laite on hehkulamppu ja sen otettu teho on lukittu arvoon $40\\,\\text{W}$. Muuta vain aikaa $t$ ja kirjaa vähintään kolme mittausta. Katso otettua energiaa $E_\\text{o}$ ja hyötyenergiaa $E_\\text{a}$. Ennuste 2 koskee hehkulampun hyötysuhdetta. Lue simulaation näytöstä hyötyteho $P_\\text{a}$ ja vertaa energioiden suhdetta $E_\\text{a} : E_\\text{o}$ ennusteeseesi.",
       "initial": {
         "laite": "lamppu",
         "Po": 40,
@@ -358,10 +362,10 @@
       "choices": [
         {
           "text": "Laitteeseen otetusta energiasta $60\\,\\%$ katoaa.",
-          "feedback": "Energia ei katoa. Energia säilyy, ja häviöt ovat energiaa, joka on muuttunut hyödyttömään muotoon, yleensä lämmöksi. Otettu energia on hyötyenergia ja häviöt yhteensä."
+          "feedback": "Energia ei katoa. Energia säilyy, ja häviöt ovat energiaa, joka on muuttunut hyödyttömään muotoon, yleensä lämpöenergiaksi. Otettu energia on hyötyenergia ja häviöt yhteensä."
         },
         {
-          "text": "Laitteeseen otetusta energiasta $60\\,\\%$ muuttuu häviöiksi, yleensä lämmöksi.",
+          "text": "Laitteeseen otetusta energiasta $60\\,\\%$ muuttuu häviöiksi, yleensä lämpöenergiaksi.",
           "correct": true,
           "feedback": "Oikein. Hyötyenergia on $40\\,\\%$ otetusta energiasta, ja energian säilymisen takia loput $60\\,\\%$ on häviöitä. Häviöt ovat yleensä lämpöä, joka leviää ympäristöön."
         },
@@ -371,7 +375,7 @@
         },
         {
           "text": "Hyötysuhde nousee $100\\,\\%$:iin, kun laite on ollut päällä tarpeeksi pitkään.",
-          "feedback": "Hyötysuhde on laitteen ominaisuus, joka pysyy suunnilleen samana käyntiajasta riippumatta. Käyntiaika ei poista häviöitä: jos osa energiasta muuttuu lämmöksi, joka ei ole laitteen hyötyä, hyötysuhde jää alle $100\\,\\%$ yhtä lailla alussa kuin pitkän käytön jälkeen."
+          "feedback": "Hyötysuhde on laitteen ominaisuus, joka pysyy suunnilleen samana käyntiajasta riippumatta. Käyntiaika ei poista häviöitä: jos osa energiasta muuttuu lämpöenergiaksi, joka ei ole laitteen hyötyä, hyötysuhde jää alle $100\\,\\%$ yhtä lailla alussa kuin pitkän käytön jälkeen."
         }
       ]
     },
@@ -383,9 +387,9 @@
       "prompt": "Sähköpatteri ottaa sähköverkosta tehon $1000\\,\\text{W}$ ja lämmittää huonetta. Patterin hyödyksi lasketaan huoneeseen siirtyvä lämpö. Mikä on patterin hyötysuhde?",
       "choices": [
         {
-          "text": "Lähes $100\\,\\%$, koska käytännössä kaikki sähkö muuttuu huoneen lämmöksi.",
+          "text": "Lähes $100\\,\\%$, koska käytännössä kaikki sähkö muuttuu huoneen lämpöenergiaksi.",
           "correct": true,
-          "feedback": "Oikein. Hyötysuhde riippuu siitä, mikä määritellään hyödyksi. Patterin hyöty on itse lämpö, ja käytännössä kaikki otettu sähköenergia muuttuu huonetta lämmittäväksi lämmöksi. Hyötysuhde on enintään $100\\,\\%$, ja tässä se on lähes $100\\,\\%$."
+          "feedback": "Oikein. Hyötysuhde riippuu siitä, mikä määritellään hyödyksi. Patterin hyöty on itse lämpö, ja käytännössä kaikki otettu sähköenergia muuttuu huonetta lämmittäväksi lämpöenergiaksi. Hyötysuhde on enintään $100\\,\\%$, ja tässä se on lähes $100\\,\\%$."
         },
         {
           "text": "Selvästi alle $100\\,\\%$, koska lämpö on aina häviötä kuten hehkulampussa.",
@@ -435,11 +439,11 @@
       "prompt": "Hehkulampun hyötysuhde jää selvästi alle $100\\,\\%$, vaikka energia ei häviä mihinkään. Selitä, miksi.",
       "criteria": [
         "Sanon, että energia säilyy: otettu energia on hyötyenergian ja häviöiden summa.",
-        "Sanon, että hehkulampussa suurin osa sähköenergiasta muuttuu lämmöksi eikä valoksi.",
+        "Sanon, että hehkulampussa suurin osa sähköenergiasta muuttuu lämpöenergiaksi eikä valoksi.",
         "Sanon, että lämpö on tässä häviö, koska lampun tehtävä on valaista.",
         "Annan esimerkin luvuilla, esimerkiksi $60\\,\\text{W}$ otettu teho, $3\\,\\text{W}$ valoa ja $57\\,\\text{W}$ lämpöä."
       ],
-      "model": "Energia säilyy, joten hehkulampun ottama energia jakautuu hyötyenergiaan eli valoon ja häviöihin. Lampussa sähkövirta lämmittää hehkulankaa hyvin kuumaksi, ja vain pieni osa energiasta lähtee valona. Esimerkiksi $60\\,\\text{W}$:n lampusta valoa on noin $3\\,\\text{W}$ ja loput $57\\,\\text{W}$ on lämpöä, joka leviää ympäristöön. Lämpö on tässä häviötä, koska lampun tehtävä on valaista. Hyötysuhde $3\\,\\text{W} : 60\\,\\text{W} = 5\\,\\%$ on alle $100\\,\\%$, koska hyötyenergia on vain osa otetusta energiasta. Energiaa ei katoa: $3\\,\\text{W} + 57\\,\\text{W} = 60\\,\\text{W}$.",
+      "model": "Energia säilyy, joten hehkulampun ottama energia jakautuu hyötyenergiaan eli valoon ja häviöihin. Lampussa sähkövirta lämmittää hehkulankaa hyvin kuumaksi, ja vain pieni osa energiasta lähtee valona. Esimerkiksi $60\\,\\text{W}$:n lampusta valoa on noin $3\\,\\text{W}$ ja loput $57\\,\\text{W}$ on lämpöä, joka leviää ympäristöön. Lämpö on tässä häviötä, koska lampun tehtävä on valaista. Hyötysuhde $3\\,\\text{W} : 60\\,\\text{W} = 5\\,\\%$ on alle $100\\,\\%$, koska hyötyenergia on vain osa otetusta energiasta. Energiaa ei katoa, joten tehot summautuvat: $3\\,\\text{W} + 57\\,\\text{W} = 60\\,\\text{W}$.",
       "optional": true
     },
     {

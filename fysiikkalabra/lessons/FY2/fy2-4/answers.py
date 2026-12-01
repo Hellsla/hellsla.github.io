@@ -16,9 +16,9 @@ a["fy2-4-L2-02"] = (0.30 * 9.0) / 0.050                   # same light: P_a = 0,
 a["fy2-4-L2-03"] = (1 - 0.050) * (60 * 0.001) * 4.0       # bulb: 60 W = 0,060 kW; E_o = 0,060 kW · 4,0 h = 0,24 kWh; E_h = 0,95 · 0,24 kWh = 0,228 kWh
 a["fy2-4-L2-04"] = 15 / 0.25 - 15                         # engine: P_o = P_a / eta = 15 kW / 0,25 = 60 kW; P_h = 60 kW − 15 kW = 45 kW
 # Level 3: reasoning, two ideas, an unfamiliar context
-a["fy2-4-L3-01"] = (150 / 200) / ((4.0 - 2.0) / 4.0)      # A: 150/200 = 0,75; B: (4,0 − 2,0)/4,0 = 0,50; ratio 1,5
-a["fy2-4-L3-02"] = 0.50e6 / (0.20 * (1.2 * 1000))         # panel: 1,2 kW = 1200 W, 0,50 MJ = 500 000 J; t = E_a / (eta P_o) = 2083 s
-a["fy2-4-L3-03"] = 240 * 6 / 8                           # read off fy2-4/grid: input 8 squares = 240 J, loss arrow 6 squares -> 180 J
+a["fy2-4-L3-01"] = max(300 / 2, 80 / 2, 20 / 2, 40 / 2, 200 / 2)   # pumps A/B: halving a loss frees half of it as useful energy; greatest: A friction 300 kJ / 2 = 150 kJ (A eta 550/800 = 69 %; B windings 100 kJ -> 65 %)
+a["fy2-4-L3-02"] = 0.50e6 / (0.20 * (1.2 * 1000))         # panel: 1,2 kW = 1200 W, 0,50 MJ = 500 000 J; t = E_a / (eta P_o) = 2083 s ≈ 2,1 · 10^3 s (two significant figures)
+a["fy2-4-L3-03"] = (1 - (240 * 2 / 8 / 0.90) / 240) * 100  # fy2-4/grid: E_a = 2/8 · 240 J = 60 J; new motor E_o' = 60 J / 0,90 = 66,7 J; saved share 1 − 66,7/240 = 72,2 %
 # Exercise bank additions (teacher 2026-11-04): L1-06 and L2-07 are multiple choice (no number)
 a["fy2-4-L1-07"] = 36 - 27                                # drill: E_h = E_o − E_a = 36 kJ − 27 kJ = 9,0 kJ
 a["fy2-4-L1-08"] = 180 / 0.90                             # generator: P_o = P_a / eta = 180 kW / 0,90 = 200 kW

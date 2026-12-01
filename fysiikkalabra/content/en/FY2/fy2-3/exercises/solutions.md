@@ -42,7 +42,7 @@ $$. The typical power of a kettle is about $2\,\text{kW}$, so the result fits.
 **Conversions:** The power comes out in watts when the energy is in joules and the time in seconds: $60\,\text{kJ} = 60 \cdot 1000\,\text{J} = 60\,000\,\text{J}$.
 **Substitution:** $P = \dfrac{60\,000\,\text{J}}{40\,\text{s}} = 1500\,\tfrac{\text{J}}{\text{s}} = 1500\,\text{W}$
 **Answer:** $1500\,\text{W}$, that is $1.5\,\text{kW}$, two significant figures, because the values are read from the gridlines to two-digit precision.
-**Reasonableness:** Line A rises $30\,\text{kJ}$ in $20\,\text{s}$, that is $1.5\,\text{kJ} = 1500\,\text{J}$ per second, which is the same result. Line B rises only $40\,\text{kJ}$ in $80\,\text{s}$, so its power is $500\,\text{W}$, a third of the power of A, and its line is less steep. Such a power is typical of a microwave oven.
+**Reasonableness:** Line A rises $30\,\text{kJ}$ in $20\,\text{s}$, that is $1.5\,\text{kJ} = 1500\,\text{J}$ per second, which is the same result. Line B rises only $40\,\text{kJ}$ in $80\,\text{s}$, so its power is $500\,\text{W}$, a third of the power of A, and its line is less steep. Such a power is typical of a small heater.
 
 ## fy2-3-L1-05
 **Given:** power $P = 1.5\,\text{kW}$, time $t = 2.0\,\text{h}$
@@ -224,7 +224,7 @@ $$, so $E = 2800\,\text{MW} \cdot 1\,\text{h} = 2800\,\text{MWh} = 2800 \cdot 10
 The shortfall grows quickly in the morning and shrinks around noon, so a power plant whose output can be adjusted quickly, such as a hydropower plant, is suitable for the task.
 
 Wind power is not suitable because it depends on the weather, and neither is a nuclear power plant because it is steady base load power.
-**Reasonableness:** The power of a hydropower plant is hundreds of megawatts, so $800\,\text{MW}$ is the combined power of several plants, which is believable for a system the size of Finland. The energy $2.8\,\text{GWh}$ is three to four times the shortfall of the peak hour, $0.8\,\text{GWh}$, which fits a five-hour shortfall that is at its largest for two hours.
+**Reasonableness:** The power of a single hydropower plant is tens of megawatts (at most about $200\,\text{MW}$), so $800\,\text{MW}$ is the combined power of several plants, which is believable for a system the size of Finland. The energy $2.8\,\text{GWh}$ is three to four times the shortfall of the peak hour, $0.8\,\text{GWh}$, which fits a five-hour shortfall that is at its largest for two hours.
 
 ## fy2-3-L3-05
 **Given:** the periods in the table, in which the compressor runs for $11.5$, $12.0$, $11.5$ and $12.0\,\text{min}$ and is off for $18.0$, $18.5$, $17.5$ and $18.0\,\text{min}$; power when running $P = 100\,\text{W}$; annual consumption of the new fridge $130\,\text{kWh}$; price $0.20\,\text{€/kWh}$; year $8760\,\text{h}$
@@ -351,7 +351,7 @@ Timing consumption (for example charging an electric car or a hot water heater i
 
 Both even out the difference between production and consumption.
 
-There are limits: not all the energy put into a storage comes back, because part of it becomes internal energy in the storage and in transfer, which is transferred to the surroundings as heat; storages have a limited capacity; and timing pays only if the contract follows the hourly price.
+There are limits: not all the energy put into a storage comes back, because part of it becomes thermal energy in the storage and in transfer, which escapes to the surroundings; storages have a limited capacity; and timing pays only if the contract follows the hourly price.
 **Reasonableness:** An estimate with round numbers: $2\,\text{kW} \cdot 4\,\text{h} = 8\,\text{kWh}$ and $8 \cdot (-5) = -40$. The sign is right, because the price is negative and the energy positive.
 
 The price $-5.0\,\text{snt/kWh}$ is small compared with $+15\,\text{snt/kWh}$, so the credit of $40\,\text{snt}$ is only a third of the cost of $120\,\text{snt}$ at the ordinary price. The unit is right: $\text{kWh} \cdot \text{snt/kWh} = \text{snt}$.

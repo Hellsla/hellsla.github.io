@@ -162,7 +162,7 @@ The result is given with two significant figures, because the initial values $90
 **Reasonableness.** The losses must be $100\,\% - 90\,\% = 10\,\%$ of the energy taken, and the energy taken is $360\,000\,\text{J} = 360 \cdot 1000\,\text{J} = 360\,\text{kJ}$, so $0.10 \cdot 360\,\text{kJ} = 36\,\text{kJ}$. In addition, the useful energy and the losses add up to the energy taken: $324\,\text{kJ} + 36\,\text{kJ} = 360\,\text{kJ}$.
 
 ## Common misconception
-Many people think that energy disappears in the losses. However, energy is conserved in every device. The energy leaving an incandescent lamp is equal to the energy entering it: $3\,\text{W}$ of light and $57\,\text{W}$ of heat make $60\,\text{W}$ in total. A loss only means that part of the energy ended up in a form that is of no use.
+Many people think that energy disappears in the losses. However, energy is conserved in every device. The energy leaving an incandescent lamp is equal to the energy entering it, so the powers add up: $3\,\text{W}$ of light power and $57\,\text{W}$ of heat power make $60\,\text{W}$ in total. A loss only means that part of the energy ended up in a form that is of no use.
 
 Another mistake is to think that a high-power device is efficient. Efficiency is a ratio, not an amount. A $100\,\text{W}$ incandescent lamp gives $5\,\text{W}$ of light and a $60\,\text{W}$ lamp $3\,\text{W}$, but both have an efficiency of $5\,\%$. A high-power device uses more energy, but power does not tell what share of the energy is useful.
 
