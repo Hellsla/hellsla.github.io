@@ -132,3 +132,15 @@ Lista, jonka koordinaattori näytti (PR #927, kohta 37 vaihe 1, Opettajalle-sivu
 
 Opettajan vastaus sanatarkasti: "Hyväksyn 37".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-11-30 39–46, docs/hyvaksynnat.md`. Kohdat 39–46: kohta 37 (luonnos PR #927, toteutus jaetulla kaistalla). Tarkistus: suomenkieliset tekstit merkki merkiltä uusi-sarakkeen mukaiset (lihavointi on kohdan otsikko-osa; `?ratkaisut=1` on koodimuotoinen osoite); selkeä suomi ja englanti kuuluvat A1:een. Hyväksyntä kattaa uuden otsikon (yleinen UI-linja).
+
+### B 2026-12-01 klo 14.4x (Suomen aikaa), koordinaattorin chat
+
+Lista, jonka koordinaattori näytti:
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 47 | #985 | Sivupaneelitila (`html.tasks-split`, 1100 px:stä), jaettu: `templates/`, `site.css`, `scripts/check_layout.py` | Otsikon navigaatiolinkit piiloon sivunäkymässä; Edellinen/Seuraava vain nuolina (sanat aria-labelina); kielivalikko ei mene paneelin päälle; vaihepalkki kompaktina ("1/7 Pohdinta") eikä jää Kuuntele-painikkeen alle. Kuvat ennen ja jälkeen chatissa (fi 1280 px, FY4 ja FY8 luku 14) ja `docs/audits/sivupaneeli-otsikko/`. Ei uusia näkyviä tekstejä. |
+| 48 | #977 | FY9 selkeä suomi: fy9-sahkokentta, fy9-liike, fy9-aallot | Auditoinnin Major-korjaukset sellaisinaan kuin PR:ssä (kolme katselmoijaa PASS, kierros 2). |
+
+Opettajan vastaus sanatarkasti: "hyväksyn 985 ja hyväksyn 977".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 47–48, docs/hyvaksynnat.md`. Kattaa PR:ien sisällön sellaisena kuin se on hyväksyntähetkellä; myöhempi sisältömuutos tarvitsee uuden hyväksynnän.
