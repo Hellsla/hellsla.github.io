@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2577e76ae63ebf14
+CONTENT-HASH: 9565066f8405cb0d
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fig-4 (data-fig="pitkittainen") — the drawn label still says "harvennus" while text, summary and alt text now say "harventuma"; teacher-approved as-is, redraw queued. Redraw the label as "harventuma".
+- none
 
 ## Checked
-- fig-4-390 and theory-1280-1 (changed paragraph beside the figure, layout intact, text wraps normally); fig-1-390 and intro-1280 (hero, learn box, prior knowledge) for the changed hero/doppler pictures. Summary-list edit is a word swap in the same list item; not separately captured. Delta judged from changed text plus surrounding page.
+- fig-4-390: the drawn label now reads "harventuma", matching text and alt text; the earlier Polish item is resolved. Layout intact, no clipping.
+- stage-tutki-390-4: reworded FFT prompt ("muiden näkyvien piikkien taajuudet (enintään kolme)"). Numbered steps, units and ratio in LaTeX, decimal comma, wraps normally. The sentence is fluent and the instruction is clear.
+- stage-tutki-390-5: the neighbouring task and its graph, to confirm the layout survived.
+- The criteria line change is the same wording in the self-assessment, not separately captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
