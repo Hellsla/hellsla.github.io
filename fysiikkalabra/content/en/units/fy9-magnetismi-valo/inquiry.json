@@ -100,12 +100,12 @@
         },
         {
           "text": "They attract each other, because each is in the magnetic field of the other.",
-          "feedback": "Correct. The field $B_1 = \\tfrac{\\mu_0 I_1}{2\\pi r}$ of wire $1$ exerts the force $F = I_2 l B_1$ on wire $2$, and with currents in the same direction the force points towards the other wire. Review if needed in the chapter *Force on a current-carrying wire: the electric motor and the loudspeaker*.",
+          "feedback": "Correct. The field $B_1 = \\tfrac{\\mu_0 I_1}{2\\pi r}$ of wire $1$ exerts the force $F = I_2 \\ell B_1$ on wire $2$, and with currents in the same direction the force points towards the other wire. Review if needed in the chapter *Force on a current-carrying wire: the electric motor and the loudspeaker*.",
           "correct": true
         },
         {
           "text": "They do not affect each other, because the field only circles the wire.",
-          "feedback": "The field lines are circles around the wire, and at the other wire it is perpendicular to it. That is why the force is as large as possible, $F = I_2 l B_1$. Review this in the chapter *Force on a current-carrying wire: the electric motor and the loudspeaker*."
+          "feedback": "The field lines are circles around the wire, and at the other wire it is perpendicular to it. That is why the force is as large as possible, $F = I_2 \\ell B_1$. Review this in the chapter *Force on a current-carrying wire: the electric motor and the loudspeaker*."
         }
       ]
     },
@@ -154,13 +154,35 @@
       ]
     },
     {
+      "id": "putki-ennuste",
+      "stage": "tutki",
+      "type": "choice",
+      "title": "Predict: a magnet in a copper tube",
+      "prompt": "A neodymium magnet is dropped into a vertical copper tube $1.00\\,\\text{m}$ long. The magnet does not stick to copper. What happens? And what if the wall of the tube has a lengthwise slit?",
+      "choices": [
+        {
+          "text": "The magnet falls almost freely, as in a plastic tube, because it does not stick to copper and copper is not magnetic.",
+          "feedback": "Magnetic attraction is not the cause, but copper conducts electricity. The falling magnet changes the flux through the wall of the tube, so a voltage and eddy currents are induced in the wall. By Lenz's law the field of the currents opposes the change in flux and brakes the magnet. Review the chapter *Lenz's law and eddy currents*."
+        },
+        {
+          "text": "The magnet slows down because eddy currents brake it; the slit cuts the path of the currents, so the braking in the slit tube is much smaller.",
+          "correct": true,
+          "feedback": "Correct. The changing flux induces eddy currents in the wall, and by Lenz's law their field opposes the change, that is, brakes the magnet. The slit stops the current from circulating around the tube, so the braking in the slit tube stays small. The data that follow show how much."
+        },
+        {
+          "text": "The magnet slows down equally in the slit tube and the whole tube, because the slit is only a narrow strip of the wall.",
+          "feedback": "The eddy current circulates around the whole tube, and even a narrow slit cuts its path. The current can no longer circulate and the braking based on it weakens a lot. Review the chapter *Lenz's law and eddy currents*."
+        }
+      ]
+    },
+    {
       "id": "aineisto",
       "stage": "tutki",
       "type": "interpret",
       "title": "A magnet in four tubes",
       "source": "example",
       "source_note": "Invented example: the time for the plastic tube is calculated from free fall, and the times for the metal tubes are of the order of magnitude of school experiments.",
-      "text": "In a physics lesson the same $12.0\\,\\text{g}$ neodymium magnet was dropped into four vertical tubes $1.00\\,\\text{m}$ long. The tubes have the same diameter, and the magnet does not stick to any of them. The fall time was read from a slow-motion phone video. The video also shows that in the aluminium and copper tubes the magnet falls at a steady speed for almost the whole distance.\n\n| Tube | $t\\ (\\text{s})$ |\n|---|---|\n| plastic | $0.46$ |\n| aluminium | $3.4$ |\n| copper | $6.3$ |\n| copper with a lengthwise slit | $0.62$ |\n\nFirst think about why the metal tubes slow the magnet down although it does not stick to them, and why the slit changes the result. Answer below with the number for the copper tube. The model answer compares all the tubes.",
+      "text": "In a physics lesson the same $12.0\\,\\text{g}$ neodymium magnet was dropped into four vertical tubes $1.00\\,\\text{m}$ long. The tubes have the same diameter, and the magnet does not stick to any of them. The fall time was read from a slow-motion phone video.\n\n| Tube | $t\\ (\\text{s})$ |\n|---|---|\n| plastic | $0.46$ |\n| aluminium | $3.4$ |\n| copper | $6.3$ |\n| copper with a lengthwise slit | $0.62$ |\n\nFirst think about why the metal tubes slow the magnet down although it does not stick to them, and why the slit changes the result. Answer below with the number for the copper tube. The model answer compares all the tubes.",
       "question": {
         "type": "numeric",
         "prompt": "At what rate does the potential energy of the magnet turn into internal energy of the copper tube? Answer in milliwatts.",
@@ -168,7 +190,7 @@
         "unit": "mW",
         "tolerance": 0.03,
         "hints": [
-          "What force brakes the magnet when it falls at a steady speed? How large must it be?",
+          "The braking force grows with the speed of the magnet. What eventually happens to the speed in a long tube, and how large must the braking force then be?",
           "In steady motion the braking force is equal to the weight $mg$, and the speed is $v = \\tfrac{h}{t}$.",
           "The power is $P = Fv = mg \\cdot \\tfrac{h}{t}$, and finally $1\\,\\text{W} = 1000\\,\\text{mW}$."
         ],
@@ -186,7 +208,7 @@
             "feedback": "This is the power in watts. Answer in milliwatts: $1\\,\\text{W} = 1000\\,\\text{mW}$."
           }
         ],
-        "solution": "**Given:** mass of the magnet $m = 12.0\\,\\text{g}$, length of the tube $h = 1.00\\,\\text{m}$, fall time in the copper tube $t = 6.3\\,\\text{s}$, $g = 9.81\\,\\text{m/s}^2$; steady speed for almost the whole distance\n\n**Find:** the power $P$ at which potential energy turns into internal energy of the copper tube, in $\\text{mW}$\n\n**Principle:** The falling magnet changes the magnetic flux through the tube, so eddy currents are induced in the metal tube. By Lenz's law their field opposes the change and brakes the magnet, and the currents heat the tube (chapter *Lenz's law and eddy currents*). The speed is steady, so by Newton's first law the braking force is equal to the weight, and the kinetic energy does not change: the whole decrease in potential energy turns into internal energy. Power is force times speed.\n\n**Formula:** $v = \\dfrac{h}{t}$, $F = mg$ and $P = Fv = \\dfrac{mgh}{t}$\n\n**Conversions:** $12.0\\,\\text{g} = 12.0 \\cdot 0.001\\,\\text{kg} = 0.0120\\,\\text{kg}$ and finally $1\\,\\text{W} = 1000\\,\\text{mW}$\n\n**Substitution:** $v = \\dfrac{1.00\\,\\text{m}}{6.3\\,\\text{s}} = 0.159\\,\\text{m/s}$, so $P = 0.0120\\,\\text{kg} \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 0.159\\,\\tfrac{\\text{m}}{\\text{s}} = 0.01869\\,\\text{W} = 18.69\\,\\text{mW}$\n\n**Answer:** $P \\approx 19\\,\\text{mW}$, two significant figures like the fall time $6.3\\,\\text{s}$.\n\n**Reasonableness:** The plastic tube does not brake: the free-fall time is $\\sqrt{\\tfrac{2h}{g}} = \\sqrt{\\tfrac{2 \\cdot 1.00\\,\\text{m}}{9.81\\,\\text{m/s}^2}} \\approx 0.45\\,\\text{s}$, the same as the measured $0.46\\,\\text{s}$.\n\nThe resistivity of copper is smaller than that of aluminium, so the eddy currents and the braking are stronger. In the aluminium tube the power is $\\tfrac{0.0120\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot 1.00\\,\\text{m}}{3.4\\,\\text{s}} \\approx 35\\,\\text{mW}$, larger, because the same energy is converted in a shorter time.\n\nThe slit cuts the path of the currents circling the tube, so the braking stays small. At the end of the copper tube the kinetic energy is only $\\tfrac12 \\cdot 0.0120\\,\\text{kg} \\cdot (0.159\\,\\text{m/s})^2 \\approx 0.15\\,\\text{mJ}$, while $118\\,\\text{mJ}$ of potential energy was released."
+        "solution": "**Given:** mass of the magnet $m = 12.0\\,\\text{g}$, length of the tube $h = 1.00\\,\\text{m}$, fall time in the copper tube $t = 6.3\\,\\text{s}$, $g = 9.81\\,\\text{m/s}^2$; assumption: the braking force grows with speed, so the speed settles at an almost constant value for the whole distance\n\n**Find:** the power $P$ at which potential energy turns into internal energy of the copper tube, in $\\text{mW}$\n\n**Principle:** The falling magnet changes the magnetic flux through the tube, so eddy currents are induced in the metal tube. By Lenz's law their field opposes the change and brakes the magnet, and the currents heat the tube (chapter *Lenz's law and eddy currents*). The braking force grows with speed, so in a long tube the speed settles at an almost constant value. Then by Newton's first law the braking force is equal to the weight, and the kinetic energy does not change: the whole decrease in potential energy turns into internal energy. Power is force times speed.\n\n**Formula:** $v = \\dfrac{h}{t}$, $F = mg$ and $P = Fv = \\dfrac{mgh}{t}$\n\n**Conversions:** $12.0\\,\\text{g} = 12.0 \\cdot 0.001\\,\\text{kg} = 0.0120\\,\\text{kg}$ and finally $1\\,\\text{W} = 1000\\,\\text{mW}$\n\n**Substitution:** $v = \\dfrac{1.00\\,\\text{m}}{6.3\\,\\text{s}} = 0.159\\,\\text{m/s}$, so $P = 0.0120\\,\\text{kg} \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 0.159\\,\\tfrac{\\text{m}}{\\text{s}} = 0.01869\\,\\text{W} = 18.69\\,\\text{mW}$\n\n**Answer:** $P \\approx 19\\,\\text{mW}$, two significant figures like the fall time $6.3\\,\\text{s}$.\n\n**Reasonableness:** The plastic tube does not brake: the free-fall time is $\\sqrt{\\tfrac{2h}{g}} = \\sqrt{\\tfrac{2 \\cdot 1.00\\,\\text{m}}{9.81\\,\\text{m/s}^2}} \\approx 0.45\\,\\text{s}$, the same as the measured $0.46\\,\\text{s}$.\n\nThe resistivity of copper is smaller than that of aluminium, so the eddy currents and the braking are stronger. In the aluminium tube the power is $\\tfrac{0.0120\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot 1.00\\,\\text{m}}{3.4\\,\\text{s}} \\approx 35\\,\\text{mW}$, larger, because the same energy is converted in a shorter time.\n\nThe slit cuts the path of the currents circling the tube, so the braking stays small. At the end of the copper tube the kinetic energy is only $\\tfrac12 \\cdot 0.0120\\,\\text{kg} \\cdot (0.159\\,\\text{m/s})^2 \\approx 0.15\\,\\text{mJ}$, while $118\\,\\text{mJ}$ of potential energy was released."
       }
     },
     {
@@ -236,7 +258,7 @@
         },
         {
           "text": "The frequency is $25\\,\\text{Hz}$, and the rms value is $12\\,\\text{V}$.",
-          "feedback": "The frequency is correct, but $12\\,\\text{V}$ is the peak value. The rms value of a sinusoidal voltage is $U = \\tfrac{U_0}{\\sqrt{2}} \\approx 8.5\\,\\text{V}$. Review this in the chapter *The generator and alternating current*."
+          "feedback": "The frequency is correct, but $12\\,\\text{V}$ is the peak value. The rms value of a sinusoidal voltage is $U = \\tfrac{u_0}{\\sqrt{2}} \\approx 8.5\\,\\text{V}$. Review this in the chapter *The generator and alternating current*."
         },
         {
           "text": "The frequency is $25\\,\\text{Hz}$, and the rms value is about $8.5\\,\\text{V}$.",
@@ -302,7 +324,7 @@
       "hints": [
         "Which component of the field is perpendicular to both the wing and the velocity when the plane flies horizontally?",
         "A horizontal wing moves horizontally, so only the vertical component $B_\\text{v}$ of the field affects the voltage.",
-        "The voltage of a moving conductor is $e = vB_\\text{v}l$."
+        "The voltage of a moving conductor is $e = vB_\\text{v}\\ell$."
       ],
       "mistakes": [
         {
@@ -314,7 +336,7 @@
           "feedback": "You used the horizontal component $14\\,\\mu\\text{T}$. In a horizontal wing moving horizontally the voltage is produced by the vertical component."
         }
       ],
-      "solution": "**Given:** speed $v = 230\\,\\text{m/s}$ horizontally, wing length from tip to tip $l = 34\\,\\text{m}$, vertical component of the field $B_\\text{v} = 50\\,\\mu\\text{T}$ (whole field $52\\,\\mu\\text{T}$)\n\n**Find:** the induced voltage $e$ between the wing tips in $\\text{V}$\n\n**Principle:** The conduction electrons of the wing move with the plane in the field, and the magnetic force moves them along the wing until a voltage forms between the tips (chapter *Electromagnetic induction*). A force along the wing comes only from the component of the field that is perpendicular to both the velocity and the wing. When the wing and the velocity are horizontal, this is the vertical component (chapter *Magnets, the magnetic dipole and the magnetic field*).\n\n**Formula:** $e = vB_\\text{v}l$\n\n**Conversions:** $50\\,\\mu\\text{T} = 50 \\cdot 10^{-6}\\,\\text{T}$\n\n**Substitution:** $e = 230\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 50 \\cdot 10^{-6}\\,\\text{T} \\cdot 34\\,\\text{m} = 0.391\\,\\text{V}$\n\n**Answer:** $e \\approx 0.39\\,\\text{V}$, two significant figures like the vertical component $50\\,\\mu\\text{T}$ and the length $34\\,\\text{m}$.\n\n**Reasonableness:** The units match: $\\tfrac{\\text{m}}{\\text{s}} \\cdot \\text{T} \\cdot \\text{m} = \\text{V}$. The voltage is of the order of a small battery, because the Earth's field is weak. It cannot be measured inside the plane, because the same voltage is induced in the leads of the meter."
+      "solution": "**Given:** speed $v = 230\\,\\text{m/s}$ horizontally, wing length from tip to tip $\\ell = 34\\,\\text{m}$, vertical component of the field $B_\\text{v} = 50\\,\\mu\\text{T}$ (whole field $52\\,\\mu\\text{T}$)\n\n**Find:** the induced voltage $e$ between the wing tips in $\\text{V}$\n\n**Principle:** The conduction electrons of the wing move with the plane in the field, and the magnetic force moves them along the wing until a voltage forms between the tips (chapter *Electromagnetic induction*). A force along the wing comes only from the component of the field that is perpendicular to both the velocity and the wing. When the wing and the velocity are horizontal, this is the vertical component (chapter *Magnets, the magnetic dipole and the magnetic field*).\n\n**Formula:** $e = vB_\\text{v}\\ell$\n\n**Conversions:** $50\\,\\mu\\text{T} = 50 \\cdot 10^{-6}\\,\\text{T}$\n\n**Substitution:** $e = 230\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 50 \\cdot 10^{-6}\\,\\text{T} \\cdot 34\\,\\text{m} = 0.391\\,\\text{V}$\n\n**Answer:** $e \\approx 0.39\\,\\text{V}$, two significant figures like the vertical component $50\\,\\mu\\text{T}$ and the length $34\\,\\text{m}$.\n\n**Reasonableness:** The units match: $\\tfrac{\\text{m}}{\\text{s}} \\cdot \\text{T} \\cdot \\text{m} = \\text{V}$. The voltage is of the order of a small battery, because the Earth's field is weak. It cannot be measured inside the plane, because the same voltage is induced in the leads of the meter."
     },
     {
       "id": "sirius",
@@ -417,12 +439,12 @@
         },
         {
           "text": "When the plane of the coil is parallel to the field and the flux is zero.",
-          "feedback": "Correct. Then the sides of the coil move perpendicular to the field and the flux changes fastest, so the voltage is at its peak value $e_0 = NBA \\cdot 2\\pi f$. Review if needed in the chapter *The generator and alternating current*.",
+          "feedback": "Correct. Then the sides of the coil move perpendicular to the field and the flux changes fastest, so the voltage is at its peak value $u_0 = NBA \\cdot 2\\pi f$. Review if needed in the chapter *The generator and alternating current*.",
           "correct": true
         },
         {
           "text": "The voltage is the same in all positions, because the rotation is steady.",
-          "feedback": "Steady rotation gives a sinusoidal voltage $e = e_0\\sin(2\\pi f t)$, which varies between zero and the peak value. Review this in the chapter *The generator and alternating current*."
+          "feedback": "Steady rotation gives a sinusoidal voltage $u = u_0\\sin(2\\pi f t)$, which varies between zero and the peak value. Review this in the chapter *The generator and alternating current*."
         }
       ],
       "practice": "Review the change of flux and the voltage of a generator in the chapter [*The generator and alternating current*](fy7-7.html) and the law of induction in the chapter [*Electromagnetic induction*](fy7-5.html)."

@@ -162,34 +162,90 @@
       "source": "model",
       "source_note": "The curve is the graph of the chapter *Satellites and planets in circular orbits*: it is calculated from the formula $v = \\sqrt{\\tfrac{\\gamma M}{r}}$, and the points are calculated from the real periods of the satellites.",
       "figure": "fy5-6/vr",
-      "text": "The graph shows the orbital speed $v$ of a satellite in a circular orbit round the Earth as a function of the radius $r$ of the orbit. The radius is measured from the centre of the Earth, and the unit of the horizontal axis is $1000\\,\\text{km}$. The space station ISS, a GPS satellite and a geostationary satellite are marked on the curve. First think about why the curve falls: why does a satellite orbiting further away move more slowly, although its orbit is longer? Answer below with the period of the GPS satellite.",
+      "text": "The graph shows the orbital speed $v$ of a satellite in a circular orbit round the Earth as a function of the radius $r$ of the orbit. The radius is measured from the centre of the Earth, and the unit of the horizontal axis is $1000\\,\\text{km}$. The space station ISS, a GPS satellite and a geostationary satellite are marked on the curve.",
       "question": {
-        "type": "numeric",
-        "prompt": "Read the radius of the orbit and the orbital speed of the GPS satellite from the graph. How long is the period of the GPS satellite? Answer in hours.",
-        "answer": 11.98,
-        "unit": "h",
-        "tolerance": 0.07,
-        "hints": [
-          "At the GPS point read the radius $r$ from the horizontal axis and the orbital speed $v$ from the vertical axis. Note the units of the axes, $1000\\,\\text{km}$ and $\\text{km/s}$.",
-          "In one revolution the satellite travels the circumference $2\\pi r$ at the orbital speed $v$, so $T = \\tfrac{2\\pi r}{v}$.",
-          "$T = \\dfrac{2\\pi \\cdot 26.6 \\cdot 10^{6}\\,\\text{m}}{3.9 \\cdot 10^{3}\\,\\text{m/s}}$, and finally $1\\,\\text{h} = 3600\\,\\text{s}$."
-        ],
-        "mistakes": [
+        "type": "choice",
+        "prompt": "Why does the curve fall, that is, why does a satellite orbiting further away move more slowly although its orbit is longer?",
+        "choices": [
           {
-            "value": 43120,
-            "feedback": "This is the period in seconds. Convert to hours: $1\\,\\text{h} = 3600\\,\\text{s}$."
+            "text": "Further away gravitation is weaker, so a smaller $\\tfrac{v^2}{r}$ is enough to keep the satellite in its orbit.",
+            "correct": true,
+            "feedback": "Correct. Gravitation is the only force on the satellite, and it weakens with the square of the distance. The equation of motion $\\gamma\\tfrac{Mm}{r^2} = m\\tfrac{v^2}{r}$ gives $v = \\sqrt{\\tfrac{\\gamma M}{r}}$: as $r$ grows, a smaller speed is enough."
           },
           {
-            "value": 43.12,
-            "feedback": "You substituted the radius in thousands of kilometres and the speed in kilometres per second, so the result is in thousands of seconds. First convert $r$ to metres and $v$ to $\\text{m/s}$."
+            "text": "Further away air resistance is smaller, so the satellite does not need as great a speed.",
+            "feedback": "Air resistance does not explain the curve. At the height of the ISS there is so little air that it does not affect the uniform circular motion, and the curve is calculated without air resistance. The orbital speed is determined by how large the gravitation pointing to the centre is."
           },
           {
-            "value": 1.91,
-            "feedback": "You divided the radius by the speed. The distance travelled in one revolution is the circumference $2\\pi r$, not the radius."
+            "text": "Further away gravitation no longer acts, so the satellite moves more slowly and freely.",
+            "feedback": "Gravitation acts everywhere, also in the geostationary orbit, and it is the only force on the satellite. If it vanished, the satellite would fly straight out of its orbit. Gravitation only weakens with the square of the distance, so a smaller $\\tfrac{v^2}{r}$ is enough."
+          },
+          {
+            "text": "A longer orbit takes more time, so the speed must be smaller.",
+            "feedback": "This turns cause and effect round. A long period follows from a slow speed and a long orbit, but the speed is determined by gravitation: further away it is weaker, so staying in orbit requires a smaller $\\tfrac{v^2}{r}$."
           }
-        ],
-        "solution": "**Given:** from the graph, the radius of the orbit of the GPS satellite $r \\approx 26.6 \\cdot 1000\\,\\text{km}$ and the orbital speed $v \\approx 3.87\\,\\text{km/s}$\n\n**Find:** the period $T$ in hours\n\n**Principle:** The satellite is in uniform circular motion: the gravitation of the Earth is the only force, and it turns the direction of the velocity without changing the speed. In one revolution the satellite travels the circumference $2\\pi r$ at the constant speed $v$ (chapters *Moving in a circle: period and speed* and *Satellites and planets in circular orbits*).\n\n**Reading the graph:** On the horizontal axis the GPS point is a little to the right of the reading $25$, at about $26.6$, and on the vertical axis a little below $4$, at about $3.87$. So the radius is about $26\\,600\\,\\text{km}$ and the orbital speed about $3.87\\,\\text{km/s}$.\n\n**Formula:** $v = \\dfrac{2\\pi r}{T}$, so $T = \\dfrac{2\\pi r}{v}$\n\n**Conversions:** $r = 26.6 \\cdot 1000\\,\\text{km} = 26.6 \\cdot 10^{6}\\,\\text{m}$ and $v = 3.87\\,\\text{km/s} = 3.87 \\cdot 1000\\,\\text{m/s} = 3870\\,\\text{m/s}$. Finally $1\\,\\text{h} = 3600\\,\\text{s}$.\n\n**Substitution:** $T = \\dfrac{2\\pi \\cdot 26.6 \\cdot 10^{6}\\,\\text{m}}{3870\\,\\text{m/s}} = 43\\,190\\,\\text{s} = \\dfrac{43\\,190}{3600}\\,\\text{h} = 12.0\\,\\text{h}$\n\n**Answer:** $T \\approx 12\\,\\text{h}$, two significant figures, because the values read from the graph are accurate to about two figures.\n\n**Reasonableness:** The real period of a GPS satellite is $11\\,\\text{h}\\;58\\,\\text{min}$, about half a day, so the reading is right. The result lies between the ISS's roughly one and a half hours and the geostationary satellite's roughly one day, as the radii suggest it should: further away the orbit is longer and the speed smaller, so the period grows quickly."
+        ]
       }
+    },
+    {
+      "id": "aineisto-gps",
+      "stage": "tutki",
+      "type": "numeric",
+      "title": "The period of the GPS satellite",
+      "prompt": "Read the radius of the orbit and the orbital speed of the GPS satellite from the graph. How long is the period of the GPS satellite? Answer in hours.",
+      "answer": 11.86,
+      "unit": "h",
+      "tolerance": 0.07,
+      "hints": [
+        "At the GPS point read the radius $r$ from the horizontal axis and the orbital speed $v$ from the vertical axis. Note the units of the axes, $1000\\,\\text{km}$ and $\\text{km/s}$.",
+        "In one revolution the satellite travels the circumference $2\\pi r$ at the orbital speed $v$, so $T = \\tfrac{2\\pi r}{v}$.",
+        "$T = \\dfrac{2\\pi \\cdot 26.5 \\cdot 10^{6}\\,\\text{m}}{3.9 \\cdot 10^{3}\\,\\text{m/s}}$, and finally $1\\,\\text{h} = 3600\\,\\text{s}$."
+      ],
+      "mistakes": [
+        {
+          "value": 42693,
+          "feedback": "This is the period in seconds. Convert to hours: $1\\,\\text{h} = 3600\\,\\text{s}$."
+        },
+        {
+          "value": 42.69,
+          "feedback": "You substituted the radius in thousands of kilometres and the speed in kilometres per second, so the result is in thousands of seconds. First convert $r$ to metres and $v$ to $\\text{m/s}$."
+        },
+        {
+          "value": 1.89,
+          "feedback": "You divided the radius by the speed. The distance travelled in one revolution is the circumference $2\\pi r$, not the radius."
+        }
+      ],
+      "solution": "**Given:** from the graph, the radius of the orbit of the GPS satellite $r \\approx 26.5\\cdot 1000\\,\\text{km}$ and the orbital speed $v \\approx 3.9\\,\\text{km/s}$\n\n**Find:** the period $T$ in hours\n\n**Principle:** The satellite is in uniform circular motion: the gravitation of the Earth is the only force, and it turns the direction of the velocity without changing the speed. In one revolution the satellite travels the circumference $2\\pi r$ at the constant speed $v$ (chapters *Moving in a circle: period and speed* and *Satellites and planets in circular orbits*).\n\n**Reading the graph:** On the horizontal axis the GPS point is a little to the right of the reading $25$, at about $26.5$, and on the vertical axis a little below $4$, at about $3.9$. So the radius is about $26\\,500\\,\\text{km}$ and the orbital speed about $3.9\\,\\text{km/s}$.\n\n**Formula:** $v = \\dfrac{2\\pi r}{T}$, so $T = \\dfrac{2\\pi r}{v}$\n\n**Conversions:** $r = 26.5\\cdot 1000\\,\\text{km} = 26.5\\cdot 10^{6}\\,\\text{m}$ and $v = 3.9\\,\\text{km/s} = 3900\\,\\text{m/s}$. Finally $1\\,\\text{h} = 3600\\,\\text{s}$.\n\n**Substitution:** $T = \\dfrac{2\\pi \\cdot 26.5 \\cdot 10^{6}\\,\\text{m}}{3900\\,\\text{m/s}} = 42\\,700\\,\\text{s} = \\dfrac{42\\,700}{3600}\\,\\text{h} = 11.9\\,\\text{h}$\n\n**Answer:** $T \\approx 12\\,\\text{h}$, two significant figures, because the values read from the graph are accurate to about two figures.\n\n**Reasonableness:** The real period of a GPS satellite is $11\\,\\text{h}\\;58\\,\\text{min}$, about half a day, so the reading is right. The result lies between the ISS, about an hour and a half, and the geostationary satellite, about a day, as the radii suggest: further away the orbit is longer and the speed smaller, so the period grows quickly."
+    },
+    {
+      "id": "aineisto-geo",
+      "stage": "tutki",
+      "type": "numeric",
+      "title": "The period of the geostationary satellite",
+      "prompt": "Read the radius of the orbit and the orbital speed of the geostationary satellite from the graph. How long is its period? Answer in hours and check whether the result matches the condition from which the radius $42\\,200\\,\\text{km}$ was obtained.",
+      "answer": 24.0,
+      "unit": "h",
+      "tolerance": 0.07,
+      "hints": [
+        "At the geostationary point read the radius $r$ from the horizontal axis and the orbital speed $v$ from the vertical axis. Note the units of the axes, $1000\\,\\text{km}$ and $\\text{km/s}$.",
+        "In one revolution the satellite travels the circumference $2\\pi r$ at the orbital speed $v$, so $T = \\tfrac{2\\pi r}{v}$.",
+        "$T = \\dfrac{2\\pi \\cdot 42.2 \\cdot 10^{6}\\,\\text{m}}{3.07 \\cdot 10^{3}\\,\\text{m/s}}$, and finally $1\\,\\text{h} = 3600\\,\\text{s}$."
+      ],
+      "mistakes": [
+        {
+          "value": 86368,
+          "feedback": "This is the period in seconds. Convert to hours: $1\\,\\text{h} = 3600\\,\\text{s}$."
+        },
+        {
+          "value": 86.37,
+          "feedback": "You substituted the radius in thousands of kilometres and the speed in kilometres per second, so the result is in thousands of seconds. First convert $r$ to metres and $v$ to $\\text{m/s}$."
+        },
+        {
+          "value": 3.82,
+          "feedback": "You divided the radius by the speed. The distance travelled in one revolution is the circumference $2\\pi r$, not the radius."
+        }
+      ],
+      "solution": "**Given:** from the graph, the radius of the orbit of the geostationary satellite $r \\approx 42.2\\cdot 1000\\,\\text{km}$ and the orbital speed $v \\approx 3.07\\,\\text{km/s}$\n\n**Find:** the period $T$ in hours\n\n**Principle:** The satellite is in uniform circular motion: the gravitation of the Earth is the only force, and it turns the direction of the velocity without changing the speed. In one revolution the satellite travels the circumference $2\\pi r$ at the constant speed $v$ (chapters *Moving in a circle: period and speed* and *Satellites and planets in circular orbits*).\n\n**Reading the graph:** On the horizontal axis the geostationary point is a little to the right of the reading $40$, at about $42.2$, and on the vertical axis a little above $3$, at about $3.07$. So the radius is about $42\\,200\\,\\text{km}$ and the orbital speed about $3.07\\,\\text{km/s}$. This is the radius that the Core idea obtains from the condition $T = 1\\,\\text{day}$.\n\n**Formula:** $v = \\dfrac{2\\pi r}{T}$, so $T = \\dfrac{2\\pi r}{v}$\n\n**Conversions:** $r = 42.2\\cdot 1000\\,\\text{km} = 42.2\\cdot 10^{6}\\,\\text{m}$ and $v = 3.07\\,\\text{km/s} = 3070\\,\\text{m/s}$. Finally $1\\,\\text{h} = 3600\\,\\text{s}$.\n\n**Substitution:** $T = \\dfrac{2\\pi \\cdot 42.2 \\cdot 10^{6}\\,\\text{m}}{3070\\,\\text{m/s}} = 86\\,400\\,\\text{s} = \\dfrac{86\\,400}{3600}\\,\\text{h} = 24.0\\,\\text{h}$\n\n**Answer:** $T \\approx 24\\,\\text{h}$, three significant figures, because the speed read from the graph is $3.07\\,\\text{km/s}$.\n\n**Reasonableness:** The period is about one day ($23\\,\\text{h}\\;56\\,\\text{min}$ in a sidereal day), so the satellite stays at the same point in the sky as the Earth turns. This is exactly the condition that gives the radius $42\\,200\\,\\text{km}$, with which a dish antenna can be aimed once. The period is longer than the $12\\,\\text{h}$ of the GPS satellite, as it should be for a satellite further away."
     },
     {
       "id": "teoriatiivistelma",
@@ -391,7 +447,7 @@
           "feedback": "You used the diameter of the circle. In the equation of motion $m\\tfrac{v^2}{r}$ is the radius of the path, $15\\,\\text{m}$."
         }
       ],
-      "solution": "**Given:** coefficient of static friction $\\mu_0 = 0.40$, radius of the path $r = 15\\,\\text{m}$, level path and constant speed, $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest speed $v$ at which the phone does not slide, in kilometres per hour\n\n**Principle:** The phone moves with the car in uniform circular motion, so the sum of the forces on it points to the centre of the path. Vertically the weight and the normal force cancel each other, $N = mg$. Horizontally the only force is the static friction of the mat, so it is the centripetal force. Static friction can be at most $\\mu_0 N$, and at the greatest speed it is exactly this large (chapter *Centripetal acceleration and the equation of motion in a circle*).\n\n**Formula:** Newton's second law $\\Sigma F = ma$ with $a = a_\\text{n} = \\dfrac{v^2}{r}$ in uniform circular motion: $\\mu_0 mg = m\\dfrac{v^2}{r}$, so the mass cancels and $v = \\sqrt{\\mu_0 g r}$\n\n**Conversions:** The speed comes out in $\\text{m/s}$ and is converted by substituting $1\\,\\text{m} = 0.001\\,\\text{km}$ and $1\\,\\text{s} = \\tfrac{1}{3600}\\,\\text{h}$, that is, $1\\,\\text{m/s} = 3.6\\,\\text{km/h}$.\n\n**Substitution:** $v = \\sqrt{0.40 \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 15\\,\\text{m}} = \\sqrt{58.86\\,\\tfrac{\\text{m}^2}{\\text{s}^2}} = 7.672\\,\\text{m/s} = 7.672 \\cdot 3.6\\,\\text{km/h} = 27.6\\,\\text{km/h}$\n\n**Answer:** $v \\approx 28\\,\\text{km/h}$, two significant figures like the coefficient of friction $0.40$ and the radius $15\\,\\text{m}$.\n\n**Reasonableness:** Roundabouts are usually driven at $20\\text{–}30\\,\\text{km/h}$, so the phone only just stays on the mat. The centripetal acceleration is then $\\mu_0 g \\approx 3.9\\,\\text{m/s}^2$. The mass cancelled, so a heavy and a light phone start to slide at the same speed."
+      "solution": "**Given:** coefficient of static friction $\\mu_0 = 0.40$, radius of the path $r = 15\\,\\text{m}$, level path and constant speed, $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest speed $v$ at which the phone does not slide, in kilometres per hour\n\n**Principle:** The phone moves with the car in uniform circular motion, so the sum of the forces on it points to the centre of the path. Vertically the weight and the normal force cancel each other, $N = mg$. Horizontally the only force is the static friction of the mat, so it is the centripetal force. Static friction can be at most $\\mu_0 N$, and at the greatest speed it is exactly this large (chapter *Centripetal acceleration and the equation of motion in a circle*).\n\n**Formula:** Newton's second law $\\Sigma F = ma$ with $a = a_\\text{n} = \\dfrac{v^2}{r}$ in uniform circular motion: $\\mu_0 mg = m\\dfrac{v^2}{r}$, so the mass cancels and $v = \\sqrt{\\mu_0 g r}$\n\n**Conversions:** The speed comes out in $\\text{m/s}$ and is converted by substituting $1\\,\\text{m} = 0.001\\,\\text{km}$ and $1\\,\\text{s} = \\tfrac{1}{3600}\\,\\text{h}$, that is, $1\\,\\text{m/s} = 3.6\\,\\text{km/h}$.\n\n**Substitution:** $v = \\sqrt{0.40 \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 15\\,\\text{m}} = \\sqrt{58.86\\,\\tfrac{\\text{m}^2}{\\text{s}^2}} = 7.672\\,\\text{m/s} = 7.672 \\cdot 3.6\\,\\text{km/h} = 27.6\\,\\text{km/h}$\n\n**Answer:** $v \\approx 27\\,\\text{km/h}$, two significant figures like the coefficient of friction $0.40$ and the radius $15\\,\\text{m}$. The greatest allowed speed is rounded down so that the limit is not exceeded.\n\n**Reasonableness:** Roundabouts are usually driven at $20\\text{–}30\\,\\text{km/h}$, so the result is within ordinary driving speeds: in brisk driving a phone can slide on the dashboard well before the car loses its grip. At $28\\,\\text{km/h}$ the coefficient needed would be $\\tfrac{v^2}{gr} \\approx 0.41 > 0.40$, so the phone would slide. At the limit the centripetal acceleration is $\\mu_0 g \\approx 3.9\\,\\text{m/s}^2$. The mass cancelled, so a heavy and a light phone start to slide at the same speed."
     },
     {
       "id": "tiedesatelliitti",

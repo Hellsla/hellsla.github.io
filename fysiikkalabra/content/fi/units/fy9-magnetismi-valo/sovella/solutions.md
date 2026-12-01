@@ -2,20 +2,20 @@
 
 ### a)
 **Annettu:** kierrokset $N = 60$, pinta-ala $A = 0{,}060\,\text{m}^2$, magneettivuon tiheys $B = 0{,}50\,\text{T}$, pyörimistaajuus $f = 50\,\text{Hz}$
-**Kysytty:** jännitteen huippuarvo $e_0$ ja tehollinen arvo $U$
+**Kysytty:** jännitteen huippuarvo $u_0$ ja tehollinen arvo $U$
 **Periaate:** Kun käämi pyörii tasaisesti homogeenisessa kentässä, sen läpi kulkeva vuo vaihtelee jaksollisesti, ja induktiolain mukaan käämiin syntyy sinimuotoinen jännite. Jännite on huippuarvossaan, kun käämin taso on kentän suuntainen, koska vuo muuttuu silloin nopeimmin (luvut *Sähkömagneettinen induktio* ja *Generaattori ja vaihtovirta*).
 
 Tehollinen arvo on se tasajännite, joka antaisi vastukseen saman keskimääräisen tehon; sinimuotoisella jännitteellä se on huippuarvo jaettuna luvulla $\sqrt{2}$.
-**Kaava:** $e_0 = NBA \cdot 2\pi f$ ja $U = \dfrac{e_0}{\sqrt{2}}$
+**Kaava:** $u_0 = NBA \cdot 2\pi f$ ja $U = \dfrac{u_0}{\sqrt{2}}$
 **Muunnokset:** Suureet ovat perusyksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $$
 \begin{aligned}
-e_0 &= 60 \cdot 0{,}50\,\text{T} \cdot 0{,}060\,\text{m}^2 \\
+u_0 &= 60 \cdot 0{,}50\,\text{T} \cdot 0{,}060\,\text{m}^2 \\
 &\cdot 2\pi \cdot 50\,\tfrac{1}{\text{s}} \\
 &= 565{,}5\,\text{V}
 \end{aligned}
 $$ ja $U = \dfrac{565{,}5\,\text{V}}{\sqrt{2}} = 399{,}9\,\text{V}$
-**Vastaus:** Huippuarvo on $e_0 \approx 570\,\text{V}$ ja tehollinen arvo $U \approx 400\,\text{V}$, kaksi merkitsevää numeroa kuten magneettivuon tiheys $0{,}50\,\text{T}$ ja pinta-ala $0{,}060\,\text{m}^2$.
+**Vastaus:** Huippuarvo on $u_0 \approx 570\,\text{V}$ ja tehollinen arvo $U \approx 400\,\text{V}$, kaksi merkitsevää numeroa kuten magneettivuon tiheys $0{,}50\,\text{T}$ ja pinta-ala $0{,}060\,\text{m}^2$.
 **Järkevyys:** Yksiköt sopivat: $\text{T} \cdot \text{m}^2 \cdot \tfrac{1}{\text{s}} = \tfrac{\text{Wb}}{\text{s}} = \text{V}$. Tehollinen arvo on huippuarvoa pienempi, kuten pitää, ja $400\,\text{V}$ on tavallinen teollisuuden jännite.
 
 ### b)
@@ -44,8 +44,8 @@ $$ ja $U = \dfrac{565{,}5\,\text{V}}{\sqrt{2}} = 399{,}9\,\text{V}$
 **Mallivastaus:** Ehdotus ei toimi. Tasavirta synnyttää rautasydämeen vakiovuon, eikä muuttumaton vuo indusoi toisiokäämiin jännitettä. Vain virran kytkentähetkellä vuo muuttuu, ja toisioon syntyy lyhyt jännitepiikki. Siksi aurinkopaneelien tasajännite muutetaan ensin vaihtojännitteeksi vaihtosuuntaajalla, ja vasta sen jälkeen muuntaja voi nostaa sen linjan jännitteeksi. Lisäksi tasavirralla ensiökäämin virtaa rajoittaa vain sen pieni resistanssi, joten käämi voisi ylikuumentua.
 
 ### Yleisiä virheitä
-- a-kohdassa annetaan huippuarvo tehollisena arvona tai jaetaan väärään suuntaan, $e_0 \cdot \sqrt{2} \approx 800\,\text{V}$.
-- a-kohdassa unohdetaan kerroin $2\pi$, jolloin $e_0 = 90\,\text{V}$.
+- a-kohdassa annetaan huippuarvo tehollisena arvona tai jaetaan väärään suuntaan, $u_0 \cdot \sqrt{2} \approx 800\,\text{V}$.
+- a-kohdassa unohdetaan kerroin $2\pi$, jolloin $u_0 = 90\,\text{V}$.
 - b-kohdassa virrat käännetään: suuremman jännitteen puolella virta on pienempi.
 - c-kohdassa häviö lasketaan lausekkeesta $\tfrac{U^2}{R} = \tfrac{(20\,000\,\text{V})^2}{6{,}0\,\Omega} \approx 67\,\text{MW}$; siirtojännite ei ole linjan resistanssin yli.
 
@@ -471,7 +471,7 @@ $$, sama tulos. Kiihtyvyys on valtava, koska protonin massa on hyvin pieni ja vo
 ## fy9-magnetismi-valo-s7
 
 ### a)
-**Annettu:** aineistosta (CERN, tarkistettu 16.11.2026) LHC:n kehän pituus $l = 26\,659\,\text{m}$ ja kierrosten määrä $N = 11\,245$ ajassa $t = 1\,\text{s}$; valon nopeus $c = 2{,}99792458 \cdot 10^8\,\text{m/s}$
+**Annettu:** aineistosta (CERN, tarkistettu 16.11.2026) LHC:n kehän pituus $\ell = 26\,659\,\text{m}$ ja kierrosten määrä $N = 11\,245$ ajassa $t = 1\,\text{s}$; valon nopeus $c = 2{,}99792458 \cdot 10^8\,\text{m/s}$
 **Kysytty:** protonien vauhti $v$ ja sen vertailu valon nopeuteen
 **Periaate:** Kiihdytyksen jälkeen protonit kiertävät rengasta vakiovauhdilla, joten vauhti on kuljettu matka jaettuna siihen kuluneella ajalla (luku *Ympyrärata: jaksonaika ja ratanopeus*). Yhdellä kierroksella protoni kulkee kehän pituuden, joten sekunnissa se kulkee matkan $s = Nl$.
 **Kaava:** $v = \dfrac{s}{t} = \dfrac{Nl}{t}$
@@ -620,7 +620,7 @@ $$
 ### c)
 **Annettu:** $n = 1{,}5$ (akryyli), ilman taitekerroin $1{,}00$
 **Kysytty:** kokonaisheijastuksen rajakulma $\alpha_\text{r}$, kun valo tulee akryylistä ilmaan
-**Periaate:** Kokonaisheijastus on mahdollinen vain, kun valo tulee tiheämmästä aineesta harvempaan, tässä akryylistä ilmaan. Rajakulmassa taittokulma on $90^\circ$ (luku *Kokonaisheijastuminen ja valokuitu*), ja taittumislaki antaa $n \sin\alpha_\text{r} = 1{,}00 \cdot \sin 90^\circ$.
+**Periaate:** Kokonaisheijastus on mahdollinen vain, kun valo tulee tiheämmästä aineesta harvempaan, tässä akryylistä ilmaan. Rajakulmassa taitekulma on $90^\circ$ (luku *Kokonaisheijastuminen ja valokuitu*), ja taittumislaki antaa $n \sin\alpha_\text{r} = 1{,}00 \cdot \sin 90^\circ$.
 **Kaava:** $\sin\alpha_\text{r} = \dfrac{1{,}00}{n}$, joten $\alpha_\text{r} = \arcsin\dfrac{1{,}00}{n}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $$

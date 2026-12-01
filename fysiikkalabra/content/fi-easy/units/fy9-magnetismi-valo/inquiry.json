@@ -100,12 +100,12 @@
         },
         {
           "text": "Ne vetävät toisiaan, koska kumpikin on toisen magneettikentässä.",
-          "feedback": "Oikein. Johtimen $1$ kenttä on $B_1 = \\tfrac{\\mu_0 I_1}{2\\pi r}$. Se kohdistaa johtimeen $2$ voiman $F = I_2 l B_1$. Kun virrat ovat samansuuntaiset, voima osoittaa toista johdinta kohti. Kertaa tarvittaessa luvussa *Voima virtajohtimeen: sähkömoottori ja kaiutin*.",
+          "feedback": "Oikein. Johtimen $1$ kenttä on $B_1 = \\tfrac{\\mu_0 I_1}{2\\pi r}$. Se kohdistaa johtimeen $2$ voiman $F = I_2 \\ell B_1$. Kun virrat ovat samansuuntaiset, voima osoittaa toista johdinta kohti. Kertaa tarvittaessa luvussa *Voima virtajohtimeen: sähkömoottori ja kaiutin*.",
           "correct": true
         },
         {
           "text": "Ne eivät vaikuta toisiinsa, koska kenttä vain kiertää johdinta.",
-          "feedback": "Kenttä kiertää johdinta ympyröinä. Toisen johtimen kohdalla kenttä on kohtisuorassa johdinta vastaan. Siksi voima on suurin mahdollinen, $F = I_2 l B_1$. Kertaa luvussa *Voima virtajohtimeen: sähkömoottori ja kaiutin*."
+          "feedback": "Kenttä kiertää johdinta ympyröinä. Toisen johtimen kohdalla kenttä on kohtisuorassa johdinta vastaan. Siksi voima on suurin mahdollinen, $F = I_2 \\ell B_1$. Kertaa luvussa *Voima virtajohtimeen: sähkömoottori ja kaiutin*."
         }
       ]
     },
@@ -154,13 +154,35 @@
       ]
     },
     {
+      "id": "putki-ennuste",
+      "stage": "tutki",
+      "type": "choice",
+      "title": "Ennusta: magneetti kupariputkessa",
+      "prompt": "Neodyymimagneetti pudotetaan pystysuoraan kupariputkeen. Putken pituus on $1{,}00\\,\\text{m}$. Magneetti ei tartu kupariin. Mitä tapahtuu? Entä jos putken seinässä on pitkä rako?",
+      "choices": [
+        {
+          "text": "Magneetti putoaa lähes vapaasti kuin muoviputkessa. Se ei tartu kupariin.",
+          "feedback": "Magneetti ei tartu kupariin, mutta kupari johtaa sähköä. Putoava magneetti muuttaa putken seinän läpi kulkevaa vuota. Seinään syntyy silloin pyörrevirtoja. Lenzin lain mukaan virtojen kenttä vastustaa muutosta ja jarruttaa magneettia. Kertaa luvussa *Lenzin laki ja pyörrevirrat*."
+        },
+        {
+          "text": "Magneetti hidastuu, koska pyörrevirrat jarruttavat sitä. Rako katkaisee virtojen reitin, joten jarrutus on pienempi.",
+          "correct": true,
+          "feedback": "Oikein. Muuttuva vuo synnyttää seinään pyörrevirtoja. Lenzin lain mukaan niiden kenttä jarruttaa magneettia. Rako estää virtaa kiertämästä putken ympäri. Siksi raollisessa putkessa jarrutus on pieni. Seuraava aineisto näyttää, kuinka paljon."
+        },
+        {
+          "text": "Magneetti hidastuu yhtä paljon raollisessa ja ehjässä putkessa. Rako on vain kapea kaista.",
+          "feedback": "Pyörrevirta kiertää koko putken ympäri. Kapeakin rako katkaisee sen reitin. Silloin virta ei pääse kiertämään, ja jarrutus heikkenee paljon. Kertaa luvussa *Lenzin laki ja pyörrevirrat*."
+        }
+      ]
+    },
+    {
       "id": "aineisto",
       "stage": "tutki",
       "type": "interpret",
       "title": "Magneetti neljässä putkessa",
       "source": "example",
       "source_note": "Keksitty esimerkki: muoviputken aika on laskettu vapaasta pudotuksesta. Metalliputkien ajat ovat samaa suuruusluokkaa kuin koulun kokeissa.",
-      "text": "Fysiikan tunnilla pudotettiin sama neodyymimagneetti neljään pystysuoraan putkeen. Magneetin massa on $12{,}0\\,\\text{g}$. Putkien pituus on $1{,}00\\,\\text{m}$. Putkien halkaisijat ovat samat. Magneetti ei tartu yhteenkään putkeen. Putoamisaika luettiin puhelimen hidastetusta videosta. Videolta näkyy myös, että alumiini- ja kupariputkessa magneetti putoaa lähes koko matkan tasaisella vauhdilla.\n\n| Putki | $t\\ (\\text{s})$ |\n|---|---|\n| muovi | $0{,}46$ |\n| alumiini | $3{,}4$ |\n| kupari | $6{,}3$ |\n| kupari, jossa pitkittäinen rako | $0{,}62$ |\n\nPohdi ensin kahta asiaa. Miksi metalliputket hidastavat magneettia, vaikka se ei tartu niihin? Miksi rako muuttaa tuloksen? Vastaa sitten alla kupariputken luvulla. Mallivastauksessa verrataan kaikkia putkia.",
+      "text": "Fysiikan tunnilla pudotettiin sama neodyymimagneetti neljään pystysuoraan putkeen. Magneetin massa on $12{,}0\\,\\text{g}$. Putkien pituus on $1{,}00\\,\\text{m}$. Putkien halkaisijat ovat samat. Magneetti ei tartu yhteenkään putkeen. Putoamisaika luettiin puhelimen hidastetusta videosta.\n\n| Putki | $t\\ (\\text{s})$ |\n|---|---|\n| muovi | $0{,}46$ |\n| alumiini | $3{,}4$ |\n| kupari | $6{,}3$ |\n| kupari, jossa pitkittäinen rako | $0{,}62$ |\n\nPohdi ensin kahta asiaa. Miksi metalliputket hidastavat magneettia, vaikka se ei tartu niihin? Miksi rako muuttaa tuloksen? Vastaa sitten alla kupariputken luvulla. Mallivastauksessa verrataan kaikkia putkia.",
       "question": {
         "type": "numeric",
         "prompt": "Millä teholla magneetin potentiaalienergiaa muuttuu kupariputken sisäenergiaksi? Vastaa milliwatteina.",
@@ -168,7 +190,7 @@
         "unit": "mW",
         "tolerance": 0.03,
         "hints": [
-          "Mikä voima jarruttaa magneettia, kun se putoaa tasaisella vauhdilla? Kuinka suuri sen on oltava?",
+          "Jarruttava voima kasvaa magneetin vauhdin mukana. Mitä vauhdille tapahtuu lopulta pitkässä putkessa, ja kuinka suuri jarruttavan voiman silloin on oltava?",
           "Tasaisessa liikkeessä jarruttava voima on yhtä suuri kuin paino $mg$. Vauhti on $v = \\tfrac{h}{t}$.",
           "Teho on $P = Fv = mg \\cdot \\tfrac{h}{t}$. Muunna lopuksi: $1\\,\\text{W} = 1000\\,\\text{mW}$."
         ],
@@ -186,7 +208,7 @@
             "feedback": "Tämä on teho watteina. Vastaa milliwatteina: $1\\,\\text{W} = 1000\\,\\text{mW}$."
           }
         ],
-        "solution": "**Annettu:** magneetin massa $m = 12{,}0\\,\\text{g}$, putken pituus $h = 1{,}00\\,\\text{m}$, kupariputken putoamisaika $t = 6{,}3\\,\\text{s}$, $g = 9{,}81\\,\\text{m/s}^2$; vauhti on lähes koko matkan tasainen\n\n**Kysytty:** teho $P$, jolla potentiaalienergiaa muuttuu kupariputken sisäenergiaksi, yksikössä $\\text{mW}$\n\n**Periaate:** Putoava magneetti muuttaa putken läpi kulkevaa magneettivuota. Siksi metalliputkeen syntyy pyörrevirtoja eli virtoja, jotka kiertävät putken seinässä. Lenzin lain mukaan pyörrevirtojen kenttä vastustaa muutosta ja jarruttaa magneettia. Virrat myös lämmittävät putkea (luku *Lenzin laki ja pyörrevirrat*). Vauhti on tasainen. Newtonin ensimmäisen lain mukaan jarruttava voima on siis yhtä suuri kuin paino. Liike-energia ei muutu. Siksi kaikki potentiaalienergia, joka vähenee, muuttuu sisäenergiaksi. Teho on voima kertaa vauhti.\n\n**Kaava:** $v = \\dfrac{h}{t}$, $F = mg$ ja $P = Fv = \\dfrac{mgh}{t}$\n\n**Muunnokset:** $12{,}0\\,\\text{g} = 12{,}0 \\cdot 0{,}001\\,\\text{kg} = 0{,}0120\\,\\text{kg}$ ja lopuksi $1\\,\\text{W} = 1000\\,\\text{mW}$\n\n**Sijoitus:** $v = \\dfrac{1{,}00\\,\\text{m}}{6{,}3\\,\\text{s}} = 0{,}159\\,\\text{m/s}$, joten $P = 0{,}0120\\,\\text{kg} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 0{,}159\\,\\tfrac{\\text{m}}{\\text{s}} = 0{,}01869\\,\\text{W} = 18{,}69\\,\\text{mW}$\n\n**Vastaus:** $P \\approx 19\\,\\text{mW}$. Vastauksessa on kaksi merkitsevää numeroa, kuten putoamisajassa $6{,}3\\,\\text{s}$.\n\n**Järkevyys:** Muoviputki ei jarruta. Vapaan pudotuksen aika on $\\sqrt{\\tfrac{2h}{g}} = \\sqrt{\\tfrac{2 \\cdot 1{,}00\\,\\text{m}}{9{,}81\\,\\text{m/s}^2}} \\approx 0{,}45\\,\\text{s}$. Se on sama kuin mitattu aika $0{,}46\\,\\text{s}$.\n\nKuparin resistiivisyys on pienempi kuin alumiinin. Siksi kuparissa pyörrevirrat ja jarrutus ovat voimakkaampia. Alumiiniputkessa teho on $\\tfrac{0{,}0120\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}00\\,\\text{m}}{3{,}4\\,\\text{s}} \\approx 35\\,\\text{mW}$. Teho on suurempi, koska sama energia muuttuu lyhyemmässä ajassa.\n\nRako katkaisee reitin, jota pitkin virrat kiertävät putken ympäri. Siksi jarrutus jää pieneksi. Kupariputken lopussa liike-energiaa on vain $\\tfrac12 \\cdot 0{,}0120\\,\\text{kg} \\cdot (0{,}159\\,\\text{m/s})^2 \\approx 0{,}15\\,\\text{mJ}$. Potentiaalienergiaa vapautui $118\\,\\text{mJ}$."
+        "solution": "**Annettu:** magneetin massa $m = 12{,}0\\,\\text{g}$, putken pituus $h = 1{,}00\\,\\text{m}$, kupariputken putoamisaika $t = 6{,}3\\,\\text{s}$, $g = 9{,}81\\,\\text{m/s}^2$; oletus: jarruttava voima kasvaa vauhdin mukana, joten vauhti asettuu lähes vakioksi koko matkaksi\n\n**Kysytty:** teho $P$, jolla potentiaalienergiaa muuttuu kupariputken sisäenergiaksi, yksikössä $\\text{mW}$\n\n**Periaate:** Putoava magneetti muuttaa putken läpi kulkevaa magneettivuota. Siksi metalliputkeen syntyy pyörrevirtoja eli virtoja, jotka kiertävät putken seinässä. Lenzin lain mukaan pyörrevirtojen kenttä vastustaa muutosta ja jarruttaa magneettia. Virrat myös lämmittävät putkea (luku *Lenzin laki ja pyörrevirrat*). Jarruttava voima kasvaa vauhdin mukana. Siksi pitkässä putkessa vauhti asettuu lähes vakioksi. Silloin Newtonin ensimmäisen lain mukaan jarruttava voima on siis yhtä suuri kuin paino. Liike-energia ei muutu. Siksi kaikki potentiaalienergia, joka vähenee, muuttuu sisäenergiaksi. Teho on voima kertaa vauhti.\n\n**Kaava:** $v = \\dfrac{h}{t}$, $F = mg$ ja $P = Fv = \\dfrac{mgh}{t}$\n\n**Muunnokset:** $12{,}0\\,\\text{g} = 12{,}0 \\cdot 0{,}001\\,\\text{kg} = 0{,}0120\\,\\text{kg}$ ja lopuksi $1\\,\\text{W} = 1000\\,\\text{mW}$\n\n**Sijoitus:** $v = \\dfrac{1{,}00\\,\\text{m}}{6{,}3\\,\\text{s}} = 0{,}159\\,\\text{m/s}$, joten $P = 0{,}0120\\,\\text{kg} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 0{,}159\\,\\tfrac{\\text{m}}{\\text{s}} = 0{,}01869\\,\\text{W} = 18{,}69\\,\\text{mW}$\n\n**Vastaus:** $P \\approx 19\\,\\text{mW}$. Vastauksessa on kaksi merkitsevää numeroa, kuten putoamisajassa $6{,}3\\,\\text{s}$.\n\n**Järkevyys:** Muoviputki ei jarruta. Vapaan pudotuksen aika on $\\sqrt{\\tfrac{2h}{g}} = \\sqrt{\\tfrac{2 \\cdot 1{,}00\\,\\text{m}}{9{,}81\\,\\text{m/s}^2}} \\approx 0{,}45\\,\\text{s}$. Se on sama kuin mitattu aika $0{,}46\\,\\text{s}$.\n\nKuparin resistiivisyys on pienempi kuin alumiinin. Siksi kuparissa pyörrevirrat ja jarrutus ovat voimakkaampia. Alumiiniputkessa teho on $\\tfrac{0{,}0120\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}00\\,\\text{m}}{3{,}4\\,\\text{s}} \\approx 35\\,\\text{mW}$. Teho on suurempi, koska sama energia muuttuu lyhyemmässä ajassa.\n\nRako katkaisee reitin, jota pitkin virrat kiertävät putken ympäri. Siksi jarrutus jää pieneksi. Kupariputken lopussa liike-energiaa on vain $\\tfrac12 \\cdot 0{,}0120\\,\\text{kg} \\cdot (0{,}159\\,\\text{m/s})^2 \\approx 0{,}15\\,\\text{mJ}$. Potentiaalienergiaa vapautui $118\\,\\text{mJ}$."
       }
     },
     {
@@ -236,7 +258,7 @@
         },
         {
           "text": "Taajuus on $25\\,\\text{Hz}$, ja tehollinen arvo on $12\\,\\text{V}$.",
-          "feedback": "Taajuus on oikein, mutta $12\\,\\text{V}$ on huippuarvo eli suurin arvo. Sinimuotoisen jännitteen tehollinen arvo on $U = \\tfrac{U_0}{\\sqrt{2}} \\approx 8{,}5\\,\\text{V}$. Kertaa luvussa *Generaattori ja vaihtovirta*."
+          "feedback": "Taajuus on oikein, mutta $12\\,\\text{V}$ on huippuarvo eli suurin arvo. Sinimuotoisen jännitteen tehollinen arvo on $U = \\tfrac{u_0}{\\sqrt{2}} \\approx 8{,}5\\,\\text{V}$. Kertaa luvussa *Generaattori ja vaihtovirta*."
         },
         {
           "text": "Taajuus on $25\\,\\text{Hz}$, ja tehollinen arvo on noin $8{,}5\\,\\text{V}$.",
@@ -302,7 +324,7 @@
       "hints": [
         "Kone lentää vaakasuoraan. Mikä kentän komponentti on silloin kohtisuorassa sekä siipeä että nopeutta vastaan?",
         "Vaakasuora siipi liikkuu vaakasuoraan. Siksi jännitteeseen vaikuttaa vain kentän pystykomponentti $B_\\text{v}$.",
-        "Liikkuvan johtimen jännite on $e = vB_\\text{v}l$."
+        "Liikkuvan johtimen jännite on $e = vB_\\text{v}\\ell$."
       ],
       "mistakes": [
         {
@@ -314,7 +336,7 @@
           "feedback": "Käytit vaakakomponenttia $14\\,\\mu\\text{T}$. Siipi on vaakasuora ja liikkuu vaakasuoraan. Silloin jännitteen synnyttää pystykomponentti."
         }
       ],
-      "solution": "**Annettu:** nopeus $v = 230\\,\\text{m/s}$ vaakasuoraan, siiven pituus kärjestä kärkeen $l = 34\\,\\text{m}$, kentän pystykomponentti $B_\\text{v} = 50\\,\\mu\\text{T}$ (koko kenttä $52\\,\\mu\\text{T}$)\n\n**Kysytty:** siipien kärkien välinen induktiojännite $e$ yksikössä $\\text{V}$\n\n**Periaate:** Siivessä on johtavuuselektroneja eli elektroneja, jotka voivat liikkua metallissa. Ne liikkuvat koneen mukana kentässä. Magneettinen voima siirtää niitä siiven suuntaan. Elektronit siirtyvät, kunnes kärkien väliin syntyy jännite (luku *Sähkömagneettinen induktio*). Voima siiven suuntaan syntyy vain siitä kentän komponentista, joka on kohtisuorassa sekä nopeutta että siipeä vastaan. Kun siipi ja nopeus ovat vaakasuoria, tämä komponentti on pystykomponentti (luku *Magneetit, magneettinen dipoli ja magneettikenttä*).\n\n**Kaava:** $e = vB_\\text{v}l$\n\n**Muunnokset:** $50\\,\\mu\\text{T} = 50 \\cdot 10^{-6}\\,\\text{T}$\n\n**Sijoitus:** $e = 230\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 50 \\cdot 10^{-6}\\,\\text{T} \\cdot 34\\,\\text{m} = 0{,}391\\,\\text{V}$\n\n**Vastaus:** $e \\approx 0{,}39\\,\\text{V}$. Vastauksessa on kaksi merkitsevää numeroa, kuten pystykomponentissa $50\\,\\mu\\text{T}$ ja pituudessa $34\\,\\text{m}$.\n\n**Järkevyys:** Yksiköt sopivat: $\\tfrac{\\text{m}}{\\text{s}} \\cdot \\text{T} \\cdot \\text{m} = \\text{V}$. Jännite on samaa luokkaa kuin pienen pariston jännite, koska Maan kenttä on heikko. Koneen sisällä jännitettä ei voi mitata, koska mittarin johtimiin syntyy sama jännite."
+      "solution": "**Annettu:** nopeus $v = 230\\,\\text{m/s}$ vaakasuoraan, siiven pituus kärjestä kärkeen $\\ell = 34\\,\\text{m}$, kentän pystykomponentti $B_\\text{v} = 50\\,\\mu\\text{T}$ (koko kenttä $52\\,\\mu\\text{T}$)\n\n**Kysytty:** siipien kärkien välinen induktiojännite $e$ yksikössä $\\text{V}$\n\n**Periaate:** Siivessä on johtavuuselektroneja eli elektroneja, jotka voivat liikkua metallissa. Ne liikkuvat koneen mukana kentässä. Magneettinen voima siirtää niitä siiven suuntaan. Elektronit siirtyvät, kunnes kärkien väliin syntyy jännite (luku *Sähkömagneettinen induktio*). Voima siiven suuntaan syntyy vain siitä kentän komponentista, joka on kohtisuorassa sekä nopeutta että siipeä vastaan. Kun siipi ja nopeus ovat vaakasuoria, tämä komponentti on pystykomponentti (luku *Magneetit, magneettinen dipoli ja magneettikenttä*).\n\n**Kaava:** $e = vB_\\text{v}\\ell$\n\n**Muunnokset:** $50\\,\\mu\\text{T} = 50 \\cdot 10^{-6}\\,\\text{T}$\n\n**Sijoitus:** $e = 230\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 50 \\cdot 10^{-6}\\,\\text{T} \\cdot 34\\,\\text{m} = 0{,}391\\,\\text{V}$\n\n**Vastaus:** $e \\approx 0{,}39\\,\\text{V}$. Vastauksessa on kaksi merkitsevää numeroa, kuten pystykomponentissa $50\\,\\mu\\text{T}$ ja pituudessa $34\\,\\text{m}$.\n\n**Järkevyys:** Yksiköt sopivat: $\\tfrac{\\text{m}}{\\text{s}} \\cdot \\text{T} \\cdot \\text{m} = \\text{V}$. Jännite on samaa luokkaa kuin pienen pariston jännite, koska Maan kenttä on heikko. Koneen sisällä jännitettä ei voi mitata, koska mittarin johtimiin syntyy sama jännite."
     },
     {
       "id": "sirius",
@@ -417,12 +439,12 @@
         },
         {
           "text": "Kun käämin taso on kentän suuntainen ja vuo on nolla.",
-          "feedback": "Oikein. Silloin käämin sivut liikkuvat kohtisuoraan kenttää vastaan, ja vuo muuttuu nopeimmin. Siksi jännite on huippuarvossaan $e_0 = NBA \\cdot 2\\pi f$. Kertaa tarvittaessa luvussa *Generaattori ja vaihtovirta*.",
+          "feedback": "Oikein. Silloin käämin sivut liikkuvat kohtisuoraan kenttää vastaan, ja vuo muuttuu nopeimmin. Siksi jännite on huippuarvossaan $u_0 = NBA \\cdot 2\\pi f$. Kertaa tarvittaessa luvussa *Generaattori ja vaihtovirta*.",
           "correct": true
         },
         {
           "text": "Jännite on kaikissa asennoissa sama, koska pyöriminen on tasaista.",
-          "feedback": "Tasainen pyöriminen antaa sinimuotoisen jännitteen $e = e_0\\sin(2\\pi f t)$. Jännite vaihtelee nollan ja huippuarvon välillä. Kertaa luvussa *Generaattori ja vaihtovirta*."
+          "feedback": "Tasainen pyöriminen antaa sinimuotoisen jännitteen $u = u_0\\sin(2\\pi f t)$. Jännite vaihtelee nollan ja huippuarvon välillä. Kertaa luvussa *Generaattori ja vaihtovirta*."
         }
       ],
       "practice": "Kertaa vuon muutos ja generaattorin jännite luvussa [*Generaattori ja vaihtovirta*](fy7-7.html). Kertaa induktiolaki luvussa [*Sähkömagneettinen induktio*](fy7-5.html)."

@@ -137,7 +137,7 @@ Mihin suuntaan nopeus osoittaa tasaisessa ympyräliikkeessä ja mihin normaaliki
 Nopeus on radan tangentin suuntainen ja normaalikiihtyvyys osoittaa radan keskipisteeseen.
 ```
 
-Newtonin 2. lain mukaan kappaleeseen vaikuttava kokonaisvoima $\Sigma F$ ($\text{N}$) antaa sille normaalikiihtyvyyden, joten kokonaisvoima osoittaa keskipisteeseen. Normaalikiihtyvyys $a_\text{n} = \tfrac{v^2}{r}$ pätee myös hetkellisesti, kun vauhti muuttuu: radan ylimmässä ja alimmassa kohdassa tangentin suuntaista voimaa ei ole. Liikeyhtälössä keskipisteeseen osoittavat voimat ovat positiivisia, ja kohtisuoraan ratatasoa vastaan voimien summa on nolla.
+Newtonin 2. lain mukaan kappaleeseen vaikuttava kokonaisvoima $\Sigma F$ ($\text{N}$) antaa sille normaalikiihtyvyyden, joten kokonaisvoima osoittaa keskipisteeseen. Normaalikiihtyvyys $a_\text{n} = \tfrac{v^2}{r}$ pätee joka hetki myös silloin, kun vauhti muuttuu, esimerkiksi pystysuorassa ympyrässä ilman kitkaa tai vetoa. Radan ylimmässä ja alimmassa kohdassa tangentin suuntaista voimaa ei ole, joten siellä kokonaisvoima on kokonaan keskipisteeseen päin. Liikeyhtälössä keskipisteeseen osoittavat voimat ovat positiivisia, ja kohtisuoraan ratatasoa vastaan voimien summa on nolla.
 
 ```johda
 Kappale, jonka massa on $m$, on tasaisessa ympyräliikkeessä vauhdilla $v$ radalla, jonka säde on $r$. Johda Newtonin 2. laista ja normaalikiihtyvyydestä kappaleeseen vaikuttava kokonaisvoima $\Sigma F$.
@@ -191,7 +191,7 @@ Newtonin gravitaatiolaki :: F_\text{g} = \gamma\frac{m_1 m_2}{r^2}
 
 missä $$
 \gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}
-$$ on gravitaatiovakio, $F_\text{g}$ gravitaatiovoiman suuruus ($\text{N}$), $m_1$ ja $m_2$ kappaleiden massat ($\text{kg}$) ja $r$ etäisyys keskipisteiden välillä ($\text{m}$). Laki pätee pistemäisille ja pallosymmetrisille kappaleille. Keskuskappaleen, jonka massa on $M$ ($\text{kg}$), gravitaatiokentän voimakkuus $g$ ($\text{N/kg}$ eli $\text{m/s}^2$) on gravitaatiovoima kappaleen massaa kohden; Maan pinnalla se on putoamiskiihtyvyys.
+$$ on gravitaatiovakio, $F_\text{g}$ gravitaatiovoiman suuruus ($\text{N}$), $m_1$ ja $m_2$ kappaleiden massat ($\text{kg}$) ja $r$ etäisyys keskipisteiden välillä ($\text{m}$). Laki pätee pistemäisille ja pallosymmetrisille kappaleille. Keskuskappaleen, jonka massa on $M$ ($\text{kg}$), gravitaatiokentän voimakkuus $g$ ($\text{m/s}^2$) on gravitaatiovoima massayksikköä kohti; Maan pinnalla se on putoamiskiihtyvyys.
 
 ```pysahdy
 Miten gravitaatiovoiman suuruus muuttuu, kun kappaleiden keskipisteiden etäisyys $r$ kaksinkertaistuu?

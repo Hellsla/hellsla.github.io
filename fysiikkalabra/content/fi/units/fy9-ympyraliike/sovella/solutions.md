@@ -88,7 +88,7 @@ T &= \dfrac{2\pi \cdot 7{,}201 \cdot 10^{6}\,\text{m}}{7438\,\text{m/s}} \\
 \end{aligned}
 $$
 **Vastaus:** $v \approx 7{,}44\,\text{km/s}$ ja $T \approx 101\,\text{min}$, kolme merkitsevää numeroa kuten korkeudessa $830\,\text{km}$ ja Maan massassa.
-**Järkevyys:** Ratanopeus on vähän pienempi kuin ISS:n noin $7{,}7\,\text{km/s}$ ja kiertoaika vähän pidempi kuin ISS:n noin $93\,\text{min}$, koska rata on korkeammalla. Vuorokaudessa satelliitti kiertää $\tfrac{86\,400\,\text{s}}{6083\,\text{s}} \approx 14$ kierrosta.
+**Järkevyys:** Ratanopeus on vähän pienempi kuin ISS:n noin $7{,}7\,\text{km/s}$ ja kiertoaika vähän pidempi kuin ISS:n noin $92\,\text{min}$, koska rata on korkeammalla. Vuorokaudessa satelliitti kiertää $\tfrac{86\,400\,\text{s}}{6083\,\text{s}} \approx 14$ kierrosta.
 
 ### b)
 **Annettu:** $m = 4100\,\text{kg}$, $r = 7{,}201 \cdot 10^{6}\,\text{m}$, $M = 5{,}97 \cdot 10^{24}\,\text{kg}$, $$
@@ -293,8 +293,8 @@ Lasketaan taulukkoon: $\tfrac{1}{T^2}$ on $2{,}78$, $2{,}04$, $1{,}56$, $1{,}11$
 **Kaava:** $F_\text{max} = k \cdot \dfrac{1}{T_\text{min}^2}$, joten $T_\text{min} = \sqrt{\dfrac{k}{F_\text{max}}}$
 **Muunnokset:** Ei tarvita: $\sqrt{\tfrac{\text{N} \cdot \text{s}^2}{\text{N}}} = \text{s}$.
 **Sijoitus:** $T_\text{min} = \sqrt{\dfrac{1{,}95\,\text{N} \cdot \text{s}^2}{8{,}0\,\text{N}}} = \sqrt{0{,}244\,\text{s}^2} = 0{,}494\,\text{s}$
-**Vastaus:** $T_\text{min} \approx 0{,}49\,\text{s}$ eli noin $2$ kierrosta sekunnissa, kaksi merkitsevää numeroa kuten langan kestävyydessä $8{,}0\,\text{N}$.
-**Järkevyys:** Lyhin mitattu kierrosaika oli $0{,}60\,\text{s}$ ja voima $5{,}42\,\text{N}$. Voima kasvaa kierrosajan neliön käänteisluvun mukaan: $5{,}42\,\text{N} \cdot \left(\tfrac{0{,}60}{0{,}49}\right)^2 \approx 8{,}1\,\text{N}$, joten tulos on johdonmukainen. Ennuste on ekstrapolointi: $\tfrac{1}{T^2} \approx 4{,}1\,\tfrac{1}{\text{s}^2}$, kun suurin mitattu arvo on $2{,}8\,\tfrac{1}{\text{s}^2}$.
+**Vastaus:** $T_\text{min} \approx 0{,}50\,\text{s}$ eli noin $2$ kierrosta sekunnissa. Kaksi merkitsevää numeroa kuten langan kestävyydessä $8{,}0\,\text{N}$; lyhimmän sallitun ajan alaraja pyöristetään ylöspäin, jotta voima pysyy rajan alla.
+**Järkevyys:** Lyhin mitattu kierrosaika oli $0{,}60\,\text{s}$ ja voima $5{,}42\,\text{N}$. Voima kasvaa kierrosajan neliön käänteisluvun mukaan: $5{,}42\,\text{N} \cdot \left(\tfrac{0{,}60}{0{,}494}\right)^2 \approx 8{,}0\,\text{N}$, joten tulos on johdonmukainen. Ennuste on ekstrapolointi: $\tfrac{1}{T^2} \approx 4{,}1\,\tfrac{1}{\text{s}^2}$, kun suurin mitattu arvo on $2{,}8\,\tfrac{1}{\text{s}^2}$.
 
 Se pätee, jos kärry pysyy samalla etäisyydellä eikä lanka veny. Lisäksi kierrosajan epävarmuus on muutaman prosentin luokkaa, joten turvallinen kierrosaika valitaan selvästi pidemmäksi, esimerkiksi vähintään $0{,}6\,\text{s}$.
 
@@ -307,7 +307,7 @@ Se pätee, jos kärry pysyy samalla etäisyydellä eikä lanka veny. Lisäksi ki
 
 ### Hyväksytään myös
 - b-kohdassa kuvaaja $F$ suureen $\tfrac{1}{(10T)^2}$ tai $f^2$ funktiona, kun $f = \tfrac{1}{T}$; kulmakerroin tulkitaan silloin vastaavasti.
-- c-kohdassa laskimen tai taulukkolaskentaohjelman antama sovitus, noin $1{,}95\,\text{N} \cdot \text{s}^2$, ja massa $0{,}197\text{–}0{,}198\,\text{kg}$.
+- c-kohdassa laskimen tai taulukkolaskentaohjelman antama sovitus, noin $1{,}95\,\text{N} \cdot \text{s}^2$, ja massa $0{,}197\text{–}0{,}198\,\text{kg}$; origon kautta pakotettu sovitus antaa $0{,}197\text{–}0{,}200\,\text{kg}$.
 
 ## fy9-ympyraliike-s4
 
@@ -352,6 +352,9 @@ Avain ei kiihdy ulospäin, eikä mikään voima työnnä sitä: lattia tulee sit
 - b-kohdassa piirretään astronautille ulospäin vaikuttava keskipakoisvoima, joka pitää hänet lattiaa vasten.
 - b-kohdassa kierrosaika lasketaan kaavasta $T = \tfrac{2\pi r}{v}$ ilman nopeutta tai sijoitetaan halkaisija säteen paikalle.
 - c-kohdassa avaimen sanotaan lentävän säteen suuntaisesti ulospäin.
+
+### Hyväksytään myös
+- a-kohdassa kentän voimakkuus lausuttuna maanpinnan arvon avulla, $g\left(\tfrac{R}{R + h}\right)^2 \approx 8{,}7\,\text{m/s}^2$, ilman gravitaatiovakiota ja Maan massaa.
 
 ## fy9-ympyraliike-s5
 

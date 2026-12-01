@@ -88,7 +88,7 @@ T &= \dfrac{2\pi \cdot 7{,}201 \cdot 10^{6}\,\text{m}}{7438\,\text{m/s}} \\
 \end{aligned}
 $$
 **Vastaus:** $v \approx 7{,}44\,\text{km/s}$ ja $T \approx 101\,\text{min}$. Tuloksissa on kolme merkitsevää numeroa, kuten korkeudessa $830\,\text{km}$ ja Maan massassa.
-**Järkevyys:** ISS:n ratanopeus on noin $7{,}7\,\text{km/s}$ ja kiertoaika noin $93\,\text{min}$. Tämän satelliitin ratanopeus on vähän pienempi ja kiertoaika vähän pidempi, koska rata on korkeammalla. Vuorokaudessa satelliitti kiertää $\tfrac{86\,400\,\text{s}}{6083\,\text{s}} \approx 14$ kierrosta.
+**Järkevyys:** ISS:n ratanopeus on noin $7{,}7\,\text{km/s}$ ja kiertoaika noin $92\,\text{min}$. Tämän satelliitin ratanopeus on vähän pienempi ja kiertoaika vähän pidempi, koska rata on korkeammalla. Vuorokaudessa satelliitti kiertää $\tfrac{86\,400\,\text{s}}{6083\,\text{s}} \approx 14$ kierrosta.
 
 ### b)
 **Annettu:** $m = 4100\,\text{kg}$, $r = 7{,}201 \cdot 10^{6}\,\text{m}$, $M = 5{,}97 \cdot 10^{24}\,\text{kg}$, $$
@@ -293,8 +293,8 @@ Lasketaan taulukkoon: $\tfrac{1}{T^2}$ on $2{,}78$, $2{,}04$, $1{,}56$, $1{,}11$
 **Kaava:** $F_\text{max} = k \cdot \dfrac{1}{T_\text{min}^2}$, joten $T_\text{min} = \sqrt{\dfrac{k}{F_\text{max}}}$
 **Muunnokset:** Ei tarvita: $\sqrt{\tfrac{\text{N} \cdot \text{s}^2}{\text{N}}} = \text{s}$.
 **Sijoitus:** $T_\text{min} = \sqrt{\dfrac{1{,}95\,\text{N} \cdot \text{s}^2}{8{,}0\,\text{N}}} = \sqrt{0{,}244\,\text{s}^2} = 0{,}494\,\text{s}$
-**Vastaus:** $T_\text{min} \approx 0{,}49\,\text{s}$ eli noin $2$ kierrosta sekunnissa. Tuloksessa on kaksi merkitsevää numeroa, kuten langan kestävyydessä $8{,}0\,\text{N}$.
-**Järkevyys:** Lyhin mitattu kierrosaika oli $0{,}60\,\text{s}$, ja voima oli silloin $5{,}42\,\text{N}$. Voima on kääntäen verrannollinen kierrosajan neliöön: $5{,}42\,\text{N} \cdot \left(\tfrac{0{,}60}{0{,}49}\right)^2 \approx 8{,}1\,\text{N}$. Tulos on siis johdonmukainen. Ennuste on ekstrapolointi: $\tfrac{1}{T^2} \approx 4{,}1\,\tfrac{1}{\text{s}^2}$, kun suurin mitattu arvo on $2{,}8\,\tfrac{1}{\text{s}^2}$.
+**Vastaus:** $T_\text{min} \approx 0{,}50\,\text{s}$ eli noin $2$ kierrosta sekunnissa. Tuloksessa on kaksi merkitsevää numeroa, kuten langan kestävyydessä $8{,}0\,\text{N}$. Lyhimmän sallitun ajan alaraja pyöristetään ylöspäin, jotta voima pysyy rajan alla.
+**Järkevyys:** Lyhin mitattu kierrosaika oli $0{,}60\,\text{s}$, ja voima oli silloin $5{,}42\,\text{N}$. Voima on kääntäen verrannollinen kierrosajan neliöön: $5{,}42\,\text{N} \cdot \left(\tfrac{0{,}60}{0{,}494}\right)^2 \approx 8{,}0\,\text{N}$. Tulos on siis johdonmukainen. Ennuste on ekstrapolointi: $\tfrac{1}{T^2} \approx 4{,}1\,\tfrac{1}{\text{s}^2}$, kun suurin mitattu arvo on $2{,}8\,\tfrac{1}{\text{s}^2}$.
 
 Ennuste pätee, jos kärry pysyy samalla etäisyydellä ja lanka ei veny. Lisäksi kierrosajan epävarmuus on muutaman prosentin luokkaa. Siksi turvallinen kierrosaika valitaan selvästi pidemmäksi, esimerkiksi vähintään $0{,}6\,\text{s}$.
 
@@ -307,7 +307,7 @@ Ennuste pätee, jos kärry pysyy samalla etäisyydellä ja lanka ei veny. Lisäk
 
 ### Hyväksytään myös
 - b-kohdassa kuvaaja, jossa $F$ on suureen $\tfrac{1}{(10T)^2}$ tai $f^2$ funktiona, kun $f = \tfrac{1}{T}$. Kulmakerroin tulkitaan silloin vastaavasti.
-- c-kohdassa laskimen tai taulukkolaskentaohjelman antama sovitus, noin $1{,}95\,\text{N} \cdot \text{s}^2$, ja massa $0{,}197\text{–}0{,}198\,\text{kg}$.
+- c-kohdassa laskimen tai taulukkolaskentaohjelman antama sovitus, noin $1{,}95\,\text{N} \cdot \text{s}^2$, ja massa $0{,}197\text{–}0{,}198\,\text{kg}$. Origon kautta pakotettu sovitus antaa $0{,}197\text{–}0{,}200\,\text{kg}$.
 
 ## fy9-ympyraliike-s4
 
@@ -352,6 +352,9 @@ Avain ei kiihdy ulospäin, eikä mikään voima työnnä sitä. Lattia tulee ava
 - b-kohdassa astronautille piirretään ulospäin vaikuttava keskipakoisvoima, joka pitää hänet lattiaa vasten.
 - b-kohdassa kierrosaika lasketaan kaavasta $T = \tfrac{2\pi r}{v}$, vaikka nopeutta ei tiedetä. Tai säteen paikalle sijoitetaan halkaisija.
 - c-kohdassa sanotaan, että avain lentää ulospäin säteen suuntaan.
+
+### Hyväksytään myös
+- a-kohdassa kentän voimakkuus maanpinnan arvon avulla: $g\left(\tfrac{R}{R + h}\right)^2 \approx 8{,}7\,\text{m/s}^2$. Silloin ei tarvita gravitaatiovakiota eikä Maan massaa.
 
 ## fy9-ympyraliike-s5
 

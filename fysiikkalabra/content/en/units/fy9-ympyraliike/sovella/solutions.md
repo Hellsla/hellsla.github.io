@@ -88,7 +88,7 @@ T &= \dfrac{2\pi \cdot 7.201 \cdot 10^{6}\,\text{m}}{7438\,\text{m/s}} \\
 \end{aligned}
 $$
 **Answer:** $v \approx 7.44\,\text{km/s}$ and $T \approx 101\,\text{min}$, three significant figures like the height $830\,\text{km}$ and the mass of the Earth.
-**Reasonableness:** The orbital speed is a little smaller than the ISS's roughly $7.7\,\text{km/s}$ and the period a little longer than the ISS's roughly $93\,\text{min}$, because the orbit is higher. In a day the satellite makes $\tfrac{86\,400\,\text{s}}{6083\,\text{s}} \approx 14$ revolutions.
+**Reasonableness:** The orbital speed is a little smaller than the ISS's roughly $7.7\,\text{km/s}$ and the period a little longer than the ISS's roughly $92\,\text{min}$, because the orbit is higher. In a day the satellite makes $\tfrac{86\,400\,\text{s}}{6083\,\text{s}} \approx 14$ revolutions.
 
 ### b)
 **Given:** $m = 4100\,\text{kg}$, $r = 7.201 \cdot 10^{6}\,\text{m}$, $M = 5.97 \cdot 10^{24}\,\text{kg}$, $$
@@ -293,8 +293,8 @@ Calculate in the table: $\tfrac{1}{T^2}$ is $2.78$, $2.04$, $1.56$, $1.11$, $0.8
 **Formula:** $F_\text{max} = k \cdot \dfrac{1}{T_\text{min}^2}$, so $T_\text{min} = \sqrt{\dfrac{k}{F_\text{max}}}$
 **Conversions:** None needed: $\sqrt{\tfrac{\text{N} \cdot \text{s}^2}{\text{N}}} = \text{s}$.
 **Substitution:** $T_\text{min} = \sqrt{\dfrac{1.95\,\text{N} \cdot \text{s}^2}{8.0\,\text{N}}} = \sqrt{0.244\,\text{s}^2} = 0.494\,\text{s}$
-**Answer:** $T_\text{min} \approx 0.49\,\text{s}$, about $2$ revolutions per second, two significant figures like the strength of the string $8.0\,\text{N}$.
-**Reasonableness:** The shortest measured period was $0.60\,\text{s}$ and the force $5.42\,\text{N}$. The force grows as the inverse of the square of the period: $5.42\,\text{N} \cdot \left(\tfrac{0.60}{0.49}\right)^2 \approx 8.1\,\text{N}$, so the result is consistent. The prediction is an extrapolation: $\tfrac{1}{T^2} \approx 4.1\,\tfrac{1}{\text{s}^2}$, while the largest measured value is $2.8\,\tfrac{1}{\text{s}^2}$.
+**Answer:** $T_\text{min} \approx 0.50\,\text{s}$, about $2$ revolutions per second. Two significant figures like the strength of the string $8.0\,\text{N}$; the lower limit of the shortest allowed period is rounded up so that the force stays below the limit.
+**Reasonableness:** The shortest measured period was $0.60\,\text{s}$ and the force $5.42\,\text{N}$. The force grows as the inverse of the square of the period: $5.42\,\text{N} \cdot \left(\tfrac{0.60}{0.494}\right)^2 \approx 8.0\,\text{N}$, so the result is consistent. The prediction is an extrapolation: $\tfrac{1}{T^2} \approx 4.1\,\tfrac{1}{\text{s}^2}$, while the largest measured value is $2.8\,\tfrac{1}{\text{s}^2}$.
 
 It holds if the cart stays at the same distance and the string does not stretch. In addition, the uncertainty of the period is a few per cent, so a safe period is chosen clearly longer, for example at least $0.6\,\text{s}$.
 
@@ -307,7 +307,7 @@ It holds if the cart stays at the same distance and the string does not stretch.
 
 ### Hyväksytään myös
 - In part b a graph of $F$ against the quantity $\tfrac{1}{(10T)^2}$ or $f^2$, where $f = \tfrac{1}{T}$; the slope is then interpreted accordingly.
-- In part c a fit given by a calculator or a spreadsheet program, about $1.95\,\text{N} \cdot \text{s}^2$, and a mass of $0.197\text{–}0.198\,\text{kg}$.
+- In part c a fit given by a calculator or a spreadsheet program, about $1.95\,\text{N} \cdot \text{s}^2$, and a mass of $0.197\text{–}0.198\,\text{kg}$; a fit forced through the origin gives $0.197\text{–}0.200\,\text{kg}$.
 
 ## fy9-ympyraliike-s4
 
@@ -352,6 +352,9 @@ The key does not accelerate outwards, and no force pushes it: the floor comes to
 - In part b an outward centrifugal force that holds the astronaut against the floor is drawn.
 - In part b the period is calculated from the formula $T = \tfrac{2\pi r}{v}$ without the speed, or the diameter is substituted in place of the radius.
 - In part c the key is said to fly outwards along the radius.
+
+### Hyväksytään myös
+- In part a the field strength expressed with the value at the surface, $g\left(\tfrac{R}{R + h}\right)^2 \approx 8.7\,\text{m/s}^2$, without the gravitational constant and the mass of the Earth.
 
 ## fy9-ympyraliike-s5
 

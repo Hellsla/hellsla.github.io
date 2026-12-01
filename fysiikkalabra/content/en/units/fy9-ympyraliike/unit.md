@@ -137,7 +137,7 @@ In which direction does the velocity point in uniform circular motion, and in wh
 The velocity is along the tangent of the path and the normal acceleration points towards the centre of the path.
 ```
 
-By Newton's second law the net force $\Sigma F$ ($\text{N}$) on the body gives it the centripetal acceleration, so the net force points to the centre. The centripetal acceleration $a_\text{n} = \tfrac{v^2}{r}$ also holds at an instant when the speed changes: at the highest and the lowest point of the path there is no force along the tangent. In the equation of motion the forces pointing to the centre are positive, and perpendicular to the plane of the path the sum of the forces is zero.
+By Newton's second law the net force $\Sigma F$ ($\text{N}$) on the body gives it the centripetal acceleration, so the net force points to the centre. The centripetal acceleration $a_\text{n} = \tfrac{v^2}{r}$ holds at every instant, also when the speed changes, for example in a vertical circle without friction or drive. At the highest and the lowest point of the path there is no force along the tangent, so there the net force points entirely to the centre. In the equation of motion the forces pointing to the centre are positive, and perpendicular to the plane of the path the sum of the forces is zero.
 
 ```johda
 A body of mass $m$ is in uniform circular motion at the speed $v$ on a path of radius $r$. Derive the net force $\Sigma F$ on the body from Newton's second law and the centripetal acceleration.
@@ -191,7 +191,7 @@ Newton's law of gravitation :: F_\text{g} = \gamma\frac{m_1 m_2}{r^2}
 
 where $$
 \gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}
-$$ is the gravitational constant, $F_\text{g}$ the magnitude of the gravitational force ($\text{N}$), $m_1$ and $m_2$ the masses of the bodies ($\text{kg}$) and $r$ the distance between the centres ($\text{m}$). The law holds for point-like and spherically symmetric bodies. The gravitational field strength $g$ ($\text{N/kg}$, that is $\text{m/s}^2$) of a central body of mass $M$ ($\text{kg}$) is the gravitational force per unit mass of a body; at the Earth's surface it is the acceleration due to gravity.
+$$ is the gravitational constant, $F_\text{g}$ the magnitude of the gravitational force ($\text{N}$), $m_1$ and $m_2$ the masses of the bodies ($\text{kg}$) and $r$ the distance between the centres ($\text{m}$). The law holds for point-like and spherically symmetric bodies. The gravitational field strength $g$ ($\text{m/s}^2$) of a central body of mass $M$ ($\text{kg}$) is the gravitational force per unit mass of a body; at the Earth's surface it is the acceleration due to gravity.
 
 ```pysahdy
 How does the magnitude of the gravitational force change when the distance $r$ between the centres of the bodies doubles?

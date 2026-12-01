@@ -182,7 +182,7 @@ def kone():
     into the engine, W = 350 J out to the right as work, Q2 = 650 J down to the colder surroundings."""
     f = Fig("fy9ka-kone", 470, "Lämpövoimakoneen energiavirrat yhden kierroksen aikana, nuolten leveydet mittakaavassa. Ylhäällä "
             "kuuma lähde, jonka lämpötila on T1. Siitä tulee alas koneeseen leveä lämpönuoli Q1 = 1000 J. Koneesta lähtee "
-            "oikealle kapea vihreä nuoli, työ W = 350 J, ja alas kylmempään ympäristöön, jonka lämpötila on T2, lämpönuoli "
+            "oikealle kapea vihreä nuoli, työ W_k = 350 J, ja alas kylmempään ympäristöön, jonka lämpötila on T2, lämpönuoli "
             "Q2 = 650 J. Lähtevät nuolet ovat yhteensä yhtä leveät kuin tuleva nuoli.", width=420, size=20)
     s = 0.1
     cx = 150
@@ -197,7 +197,7 @@ def kone():
     f.block_arrow(xq2, ey + eh, xq2, 392, HEAT_LIGHT, shaft=s * Q2, head=s * Q2 + 26, headlen=24)
     f.tex(xq2 + s * Q2 / 2 + 22, 340, r"Q_2 = 650\,\text{J}", "start", HEAT)
     f.block_arrow(ex + ew, ey + eh / 2, 330, ey + eh / 2, GOOD, shaft=s * W, head=s * W + 22, headlen=22)
-    f.tex(ex + ew + 10, ey + eh / 2 - 38, r"W = 350\,\text{J}", "start", GOOD)
+    f.tex(ex + ew + 10, ey + eh / 2 - 38, r"W_\text{k} = 350\,\text{J}", "start", GOOD)
     f.rect(16, 394, 388, 62, COLD_LIGHT, COLD, 2.5, 12)
     f.tex(210, 425, r"\text{kylmempi ympäristö } T_2", "middle", INK)
     return f.svg()
