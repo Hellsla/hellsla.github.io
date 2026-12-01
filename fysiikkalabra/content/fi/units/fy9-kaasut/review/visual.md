@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 5b29f09c540b9f5b
+CONTENT-HASH: 2dfaa2fb9b6cdadc
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy9-kaasut-s6-pysty — the friction arrow `\overline{F}_{\mu 0}` starts at the plate's top edge, away from the spot where it acts, so it reads as detached from the contact. Start it at the spot, or say in the description that it is drawn for the whole plate. For science: check that the arrow lengths fit F_μ0 > G (a upward).
-- [Minor] rengas figure — the labels `\Delta p = 230` and `\Delta p = 185` have no unit, while the end labels do. Write `$\Delta p = 230\,\text{kPa}$`. At 390 px the tick and p₀ labels are small (about 10–11 px); a slightly larger font would help.
-- [Minor] fy9-kaasut-s3-extra — the grey label "ääriviivat: −265 ja −294 °C" is low in contrast and small. Darken it to ink or `#6b7480`.
-- [Minor] fy9-kaasut-s3-graph — the ±0,3 ml error bars are barely visible at 298 px width. Draw them as ticks, or say in the description that they are smaller than the markers.
+- [Minor] fy9-kaasut-s6-pysty — the friction arrow starts at the plate's top edge, away from the contact, so it reads as detached. Start it at the contact, or say in the description that it is drawn for the whole plate. For science: check the arrow lengths against F_μ0 > G.
+- [Minor] rengas figure — the labels `\Delta p = 230` and `\Delta p = 185` have no unit. Write `$\Delta p = 230\,\text{kPa}$`. At 390 px the tick labels are small (about 10–11 px).
+- [Minor] fy9-kaasut-s3-extra — the grey label "ääriviivat: −265 ja −294 °C" is low in contrast. Darken it to `#6b7480`.
+- [Minor] fy9-kaasut-s3-graph — the ±0,3 ml error bars are barely visible at 298 px. Draw them as ticks, or say in the description that they are smaller than the markers.
 
 ## Checked
-- Contact sheets 1, 2 and 3. Not opened: sheets 4, 5 and 6. The 1280 px Tutki, Sovella and Tarkista parts, the 390 px Sovella parts other than 2, and the teacher pages were seen only on the contact sheets.
-- Opened at readable size: intro-390, intro-1280 (hero, goals, Pohjatiedot), selita-390-1 (kartta), selita-390-2 (calculation row, rengas bar), selita-390-4 (formula cards), selita-390-5 (kone energy flow and Johda itse), selita-1280-2 (rengas beside its text and the formulas), tutki-390-1 (p–T graph), sovella-390-2 (p–V task graph), exercises-390.
-- The Tehtävät cards are closed in the stage captures. I captured s3-graph, s3-extra, s6-vaaka and s6-pysty from the built page at 390 px with the solutions open, and looked at all four.
-- No red KaTeX source. Units are upright with a thin space, the division is written with a colon, and the aligned rows read well. Force is red, acceleration orange and the energy arrows are in the palette. The hero is restrained, flat and legible.
+- Round 3 delta focus: opened the Mallivastaus of 2.3-8 and 2.3-9 at 390 px in full, with every hint and solution open (the same page, `fy9-kaasut.html`, captured here myself). Every row of the Kaava, Muunnokset, Sijoitus and Järkevyys boxes fits the 390 px column. No KaTeX element overflows its parent, and the page has no horizontal overflow (scrollWidth 390).
+- The split aligned rows (k, p₁/k, n_B/n_A, p₂, T₂, W_k, ΔU) read in order: formula, substitution, result. Units are upright and the division is written with a colon.
+- Earlier rounds (the figures, the opening and exercises-390 at readable size) are unchanged, as the packet says; I did not reopen them.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
