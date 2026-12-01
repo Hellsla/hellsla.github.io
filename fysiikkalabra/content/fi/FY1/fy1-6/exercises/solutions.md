@@ -157,7 +157,7 @@
 **Kysytty:** aika $t_0$ pudotuksen alun ja mittauksen alun välillä yksikössä $\text{s}$
 **Periaate:** Nopeus kasvaa tasaisesti, joten pisteisiin sopii suora $v = k\,t + b$, jonka kulmakerroin $k$ on putoamiskiihtyvyys $g$. Suora ei kulje origon kautta, koska kappale liikkui jo hetkellä $t = 0$: vakiotermi $b$ on nopeus mittauksen alkaessa. Levosta lähtenyt kappale saavuttaa nopeuden $b$ ajassa $\dfrac{b}{g}$, ja tämä on aika pudotuksen alusta mittauksen alkuun.
 **Kuvaajan lukeminen:** Pisteet asettuvat nousevalle suoralle, joka leikkaa $v$-akselin kohdassa $b \approx 2{,}0\,\text{m/s}$. Sovitettu suora kulkee likimain pisteiden $(0{,}0\,\text{s};\ 2{,}0\,\text{m/s})$ ja $(0{,}5\,\text{s};\ 6{,}9\,\text{m/s})$ kautta, joten $k = \dfrac{6{,}9\,\text{m/s} - 2{,}0\,\text{m/s}}{0{,}5\,\text{s} - 0\,\text{s}} = 9{,}8\,\text{m/s}^2$.
-**Kaava:** $$\begin{aligned} v &= k\,t \\ b &= k\,t_0 \\ t_0 &= \dfrac{b}{k} \end{aligned}$$
+**Kaava:** $$\begin{aligned} v &= k\,t + b \\ b &= k\,t_0 \\ t_0 &= \dfrac{b}{k} \end{aligned}$$
 **Muunnokset:** Ei tarvita: nopeus on yksikössä $\text{m/s}$ ja kulmakerroin yksikössä $\text{m/s}^2$.
 **Sijoitus:** $t_0 = \dfrac{2{,}0\,\text{m/s}}{9{,}8\,\text{m/s}^2} = 0{,}20\,\text{s}$
 **Vastaus:** $0{,}20\,\text{s}$, kaksi merkitsevää numeroa, koska vakiotermi luetaan kuvaajasta kahden numeron tarkkuudella. Suoran ja $v$-akselin leikkauskohta $b \approx 2{,}0\,\text{m/s}$ on kappaleen nopeus mittauksen alkaessa. Suora ei kulje origon kautta, koska aika $t$ lasketaan mittauksen alusta eikä pudotuksen alusta.
@@ -206,7 +206,7 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 ## fy1-6-L2-08
 **Kysytty:** kevyemmän pallon nopeus $v$ hetkellä $2{,}0\,\text{s}$ ja syy, miksi se on sellainen.
 **Periaate:** Tyhjiössä ei ole ilmanvastusta, joten molemmat pallot ovat vapaassa pudotuksessa ja lähtevät levosta. Silloin nopeus on $v = g\,t$, ja putoamiskiihtyvyys $g = 9{,}81\,\text{m/s}^2$ on sama kaikille kappaleille massasta riippumatta.
-**Mallivastaus:** Kevyemmän pallon nopeus on sama kuin raskaamman eli $19{,}6\,\text{m/s}$, koska $$\begin{aligned} v &= g\,t \\ &= 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s} \\ &= 19{,}62\,\text{m/s} \end{aligned}$$ ei sisällä massaa. Perustelu on, että $g$ on sama kaikille kappaleille ilman ilmanvastusta. Massan kasvattaminen lisää sekä Maan vetoa palloon että liikkeelle saamisen vaikeutta, ja nämä kumoavat toisensa. Tulos on sama kuin tehtävässä annettu raskaamman pallon nopeus $19{,}6\,\text{m/s}$.
+**Mallivastaus:** Kevyemmän pallon nopeus on sama kuin raskaamman eli $19{,}6\,\text{m/s}$, koska $$\begin{aligned} v &= g\,t \\ &= 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s} \\ &= 19{,}62\,\text{m/s} \end{aligned}$$ ei sisällä massaa. Perustelu on, että $g$ on sama kaikille kappaleille ilman ilmanvastusta. Putoamiskiihtyvyys $g$ on koetulos: kokeissa se on sama kaikille kappaleille, kun ilmanvastusta ei ole, eikä massaa tarvita laskussa. Tulos on sama kuin tehtävässä annettu raskaamman pallon nopeus $19{,}6\,\text{m/s}$.
 
 ## fy1-6-L1-09
 **Annettu:** aika $t = 3{,}0\,\text{s}$, alkunopeus $0$; taulukosta (MAFY-taulukko, Aurinkokunta, Kuu) putoamiskiihtyvyys $g = 1{,}622\,\text{m/s}^2$

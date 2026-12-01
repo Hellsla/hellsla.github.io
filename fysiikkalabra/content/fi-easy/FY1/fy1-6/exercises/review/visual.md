@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bbb119c55d2a3d4c
+CONTENT-HASH: dd30db0119bf6d06
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] exercises.json, L1 Kuu choice feedback — "ilma hidastaa eniten kevyttä ja leveää kappaletta" differs from the lesson's new wording (pienempi massa, sama koko) — align when next edited.
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- Delta round 1 (option reorder, two misconception feedbacks, solutions.md Kaava and Mallivastaus wording; no figures). Opened (the lesson's review/shots, current for this hash): open-exercises-1280-3 (level 1 solution layout), open-exercises-L3-1280-4 (Sijoitus, Vastaus, Järkevyys blocks).
+- Aligned display blocks, units upright with thin space, answer boxes and Järkevyys blocks intact; no clipping or overflow. The reordered choices and the changed feedback and solution texts were read in source: grammar and case endings correct, "koetulos" used consistently.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
