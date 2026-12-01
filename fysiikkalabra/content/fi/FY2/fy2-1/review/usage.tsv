@@ -13,3 +13,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-10-28T10:20Z	fy2-1	FY2	pedagogy-reviewer	review	claude-sonnet-5-5		full	4	427344	12	3374	340321	83637	84290	6	798	14		0.3109	transcript	f3f4a93af9f4
 2026-10-28T10:20Z	fy2-1	FY2	science-reviewer	review	claude-opus-5-5		full	6	591544	14	4485	482383	104662	105442	7	2641	7		0.7095	transcript	dceeaccf08f0
 2026-10-28T10:20Z	fy2-1	FY2	general-purpose	other	claude-sonnet-5-5		batch/4	6	66506	2	464	51581	14459	14604	5	2615	7		0.0511	transcript	46b927a83b11
+2026-11-30T04:13Z	fy2-1	FY2	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	252995	10	4601	182641	65743	66648	5	39	7		0.2469	transcript	b47d69228660
+2026-11-30T04:13Z	fy2-1	FY2	science-reviewer	review	claude-opus-5-5	medium	full	1	780768	22	10437	686989	83320	90336	11	113	13		0.7628	transcript	0efbe39f7e7c
+2026-11-30T04:13Z	fy2-1	FY2	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	247825	12	4685	188410	54718	61789	6	40	10		0.2214	transcript	62b5f529e279
+2026-11-30T04:13Z	fy2-1	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	311685	18	2961	266173	42533	43018	9	30	12		0.1892	transcript	5d3ec16df001
+2026-11-30T04:13Z	fy2-1	FY2	science-reviewer	review	claude-opus-5-5	medium	full	1	589506	16	10926	484806	93758	94715	8	116	9		0.7843	transcript	a6f314680376
+2026-11-30T04:13Z	fy2-1	FY2	science-reviewer	review	claude-opus-5-5	medium	full	1	585043	16	9041	489355	86631	93519	8	95	9		0.7119	transcript	708a7d0d3c6b
+2026-11-30T04:13Z	fy2-1	FY2	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	268043	12	3879	202078	62074	68761	6	37	8		0.2344	transcript	804a04861b95
+2026-11-30T04:13Z	fy2-1	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	320820	20	2688	282069	36043	43685	9	44	11		0.1734	transcript	4975f6c83e13
+2026-11-30T04:13Z	fy2-1	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	238543	12	1880	196787	39864	47224	6	19	7		0.1578	transcript	fb9ae827fd7a
+2026-11-30T04:13Z	fy2-1	FY2	orchestrator	orchestrate	claude-sonnet-5-5		session	1	7576704	112	19767	7298570	258255	204239	45	2492	40		2.6906	transcript	9a3c60f25be4

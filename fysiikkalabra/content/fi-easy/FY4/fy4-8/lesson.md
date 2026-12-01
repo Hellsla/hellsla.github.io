@@ -84,7 +84,7 @@ Vuoristoradan vaunu rullaa laaksoon. Sen korkeus pienenee ja nopeus kasvaa. Sill
   <foreignObject x="46" y="319.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$E_\text{k}$</div></foreignObject>
 </svg>
 
-Kaikki vaunuun vaikuttavat voimat eivät muuta sen energiaa. Paino tekee työtä, kun vaunu laskee tai nousee. Juuri tämä työ muuttaa potentiaalienergiaa liike-energiaksi ja takaisin. Radan tukivoima on kohtisuorassa radan pintaa vastaan. Siksi se on kohtisuorassa myös liikettä vastaan, eikä se tee työtä. Mekaaninen energia säilyy siis silloin, kun vain paino tekee työtä. Radan muoto ei ratkaise sitä. Vaunun nopeus missä tahansa kohdassa riippuu vain siitä, kuinka paljon alemmas vaunu on laskeutunut lähtökohdasta. Nopeus ei riipu radan muodosta eikä vaunun massasta.
+Kaikki vaunuun vaikuttavat voimat eivät muuta sen energiaa. Paino tekee työtä, kun vaunu laskee tai nousee. Juuri tämä työ muuttaa potentiaalienergiaa liike-energiaksi ja takaisin. Radan tukivoima on kohtisuorassa eli suorassa kulmassa radan pintaa vastaan. Siksi se on kohtisuorassa myös liikettä vastaan, eikä se tee työtä. Mekaaninen energia säilyy siis silloin, kun vain paino tekee työtä. Radan muoto ei ratkaise sitä. Vaunun nopeus missä tahansa kohdassa riippuu vain siitä, kuinka paljon alemmas vaunu on laskeutunut lähtökohdasta. Nopeus ei riipu radan muodosta eikä vaunun massasta.
 
 ```pysahdy
 Kaksi vaunua lähtee levosta saman mäen huipulta kitkattomalle radalle. Toinen vaunu on kaksi kertaa raskaampi. Kumpi on laakson pohjalla nopeampi?
@@ -95,7 +95,7 @@ Ne ovat yhtä nopeita. Nopeus riippuu vain siitä, kuinka paljon alemmas vaunu o
 ### Työ siirtää energiaa
 Luvussa *Työ ja energia* opit, että voima tekee työtä, kun kappale liikkuu voiman suuntaan. Nyt tarvitaan myös työn etumerkki. Etumerkki kertoo, onko työ positiivista vai negatiivista.
 
-- Voima tekee positiivista työtä, kun sillä on liikkeen suuntainen komponentti. Silloin voima lisää kappaleen energiaa.
+- Voima tekee positiivista työtä, kun sillä on liikkeen suuntainen osa eli komponentti. Silloin voima lisää kappaleen energiaa.
 - Liikettä vastustava voima, kuten kitka, tekee negatiivista työtä. Silloin voima vähentää kappaleen energiaa.
 - Liikettä vastaan kohtisuora voima, kuten tukivoima, ei tee työtä lainkaan.
 
@@ -146,7 +146,7 @@ voiman tekemä työ :: W = F\, s
 ```
 missä $F$ on voiman liikkeen suuntainen komponentti ($\text{N}$) ja $s$ on kuljettu matka ($\text{m}$). Komponentti on negatiivinen, kun se osoittaa liikettä vastaan. Työn yksikkö on $1\,\text{N}\cdot\text{m} = 1\,\text{J}$.
 
-Oletetaan, että kappale liikkuu $x$-akselia pitkin ja siihen vaikuttaa akselin suuntainen vakio kokonaisvoima $\Sigma F_x$. Silloin kappale kiihtyy tasaisesti, ja sen kiihtyvyys on $a = \tfrac{\Sigma F_x}{m}$. Luvussa *Kiihtyvyys ja tasaisesti kiihtyvä liike* opit kaksi asiaa. Tasaisesti kiihtyvässä liikkeessä kiihtyvyys on $a = \tfrac{v_2 - v_1}{t}$. Siirtymä on keskinopeus kertaa aika, $\Delta x = \tfrac{v_1 + v_2}{2}\,t$. Siirtymä kertoo, kuinka paljon ja mihin suuntaan paikka muuttuu. Nopeuksilla $v_1$ ja $v_2$ on tässä etumerkki: negatiivinen nopeus tarkoittaa liikettä akselin negatiiviseen suuntaan. Kun yhtälöt kerrotaan keskenään, aika supistuu pois:
+Oletetaan, että kappale liikkuu $x$-akselia pitkin ja siihen vaikuttaa akselin suuntainen vakio kokonaisvoima $\Sigma F_x$. Silloin kappale kiihtyy tasaisesti, ja sen kiihtyvyys on $a = \tfrac{\Sigma F_x}{m}$. Luvussa *Kiihtyvyys ja tasaisesti kiihtyvä liike* opit kaksi asiaa. Tasaisesti kiihtyvässä liikkeessä kiihtyvyys on $a = \tfrac{v_2 - v_1}{t}$. Siirtymä on keskinopeus eli alku- ja loppunopeuden keskiarvo kertaa aika, $\Delta x = \tfrac{v_1 + v_2}{2}\,t$. Siirtymä kertoo, kuinka paljon ja mihin suuntaan paikka muuttuu. Nopeuksilla $v_1$ ja $v_2$ on tässä etumerkki: negatiivinen nopeus tarkoittaa liikettä akselin negatiiviseen suuntaan. Kun yhtälöt kerrotaan keskenään, aika supistuu pois:
 ```latex
 \begin{aligned}
 &a\,\Delta x = \frac{v_2 - v_1}{t} \cdot \frac{v_1 + v_2}{2}\,t \\
@@ -155,7 +155,7 @@ Oletetaan, että kappale liikkuu $x$-akselia pitkin ja siihen vaikuttaa akselin 
 ```
 Kerro yhtälö puolittain massalla $m$ ja sijoita $ma = \Sigma F_x$. Saat $\Sigma F_x\, \Delta x = \tfrac{1}{2} m v_2^2 - \tfrac{1}{2} m v_1^2$ eli $\Sigma F_x\, \Delta x = \Delta E_\text{k}$.
 
-Siirtymä $\Delta x$ ja kuljettu matka $s$ ovat eri asioita. Jos kappale liikkuu koko ajan samaan suuntaan, siirtymän suuruus on sama kuin kuljettu matka. Silloin kokonaisvoiman työ on $\Sigma F\, s$. Jos kappale kääntyy takaisin, kuljettu matka on pidempi kuin siirtymä. Esimerkki on ylös heitetty pallo. Silloin vakiovoiman työ lasketaan siirtymästä, $W = F_x\, \Delta x$. Toinen tapa on laskea työ osissa niin, että jokaisessa osassa kappale liikkuu yhteen suuntaan. Kun kitka ja ilmanvastus vastustavat kappaleen liikettä, niiden tekemä työ on negatiivinen. Sen itseisarvo kasvaa kuljetun matkan mukana. Kummassakin tapauksessa kokonaisvoiman tekemä työ on yhtä suuri kuin liike-energian muutos:
+Siirtymä $\Delta x$ ja kuljettu matka $s$ ovat eri asioita. Jos kappale liikkuu koko ajan samaan suuntaan, siirtymän suuruus on sama kuin kuljettu matka. Silloin kokonaisvoiman työ on $\Sigma F\, s$. Jos kappale kääntyy takaisin, kuljettu matka on pidempi kuin siirtymä. Esimerkki on ylös heitetty pallo. Silloin vakiovoiman työ lasketaan siirtymästä, $W = F_x\, \Delta x$. Toinen tapa on laskea työ osissa niin, että jokaisessa osassa kappale liikkuu yhteen suuntaan. Kun kitka ja ilmanvastus vastustavat kappaleen liikettä, niiden tekemä työ on negatiivinen. Sen itseisarvo eli luku ilman miinusmerkkiä kasvaa kuljetun matkan mukana. Kummassakin tapauksessa kokonaisvoiman tekemä työ on yhtä suuri kuin liike-energian muutos:
 ```kaavat
 työperiaate :: E_{\text{k}0} + W = E_\text{k}
 ```
@@ -189,7 +189,7 @@ missä indeksi $0$ tarkoittaa alkutilannetta. Suure ilman indeksiä tarkoittaa l
   <foreignObject x="510" y="199.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
 </svg>
 
-Kappale liikkuu paikallaan olevaa alustaa tai ilmaa vasten. Silloin kitka ja ilmanvastus vastustavat liikettä ja tekevät negatiivista työtä. Ne pienentävät mekaanista energiaa. (Liikkuva alusta tai tuuli voi tehdä myös positiivista työtä. Esimerkiksi kuljetinhihna kantaa laatikkoa.) Vetävä köysi tai moottori voi tehdä positiivista työtä ja kasvattaa mekaanista energiaa. Näin tekee ketjuhissi, joka nostaa junaa. Jos muut voimat eivät tee työtä, $W = 0$. Silloin energiaperiaatteesta tulee **mekaanisen energian säilymislaki**:
+Kappale liikkuu paikallaan olevaa alustaa tai ilmaa vasten. Silloin kitka ja ilmanvastus vastustavat liikettä ja tekevät negatiivista työtä. Ne pienentävät mekaanista energiaa. (Liikkuva alusta tai tuuli voi tehdä myös positiivista työtä. Esimerkiksi kuljetinhihna kantaa laatikkoa.) Vetävä köysi tai moottori voi tehdä positiivista työtä ja kasvattaa mekaanista energiaa. Näin tekee ketjuhissi eli ketjulla junaa ylös vetävä laite. Jos muut voimat eivät tee työtä, $W = 0$. Silloin energiaperiaatteesta tulee **mekaanisen energian säilymislaki**:
 ```kaavat
 mekaanisen energian säilymislaki :: E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}
 ```
@@ -248,7 +248,7 @@ Kysytään kitkan ja ilmanvastuksen yhdessä tekemää työtä $W$.
 **Järkevyys.** Ilman kitkaa ja ilmanvastusta pulkan nopeus olisi mäen juurella $\sqrt{2gh} \approx 9{,}9\,\text{m/s}$. Mitattu $7{,}6\,\text{m/s}$ on pienempi, kuten pitääkin. Mekaanista energiaa muuttui sisäenergiaksi noin $41\,\%$ alun potentiaalienergiasta. Oletetaan, että rinne on $24\,\text{m}$ pitkä. Silloin keskimääräinen vastusvoima on $645\,\text{J} : 24\,\text{m} \approx 27\,\text{N}$. Se on alle kymmenesosa painosta $314\,\text{N}$, mikä on uskottava liukuvalle pulkalle.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että raskaampi kappale on mäen alla nopeampi. Oletetaan, että kitkan ja ilmanvastuksen voi jättää huomiotta. Silloin massa supistuu säilymislaista pois: täysi ja tyhjä vaunu ovat laakson pohjalla yhtä nopeita. Raskaammalla vaunulla on pohjalla enemmän liike-energiaa. Sillä oli kuitenkin alussa myös enemmän potentiaalienergiaa.
+Moni ajattelee, että raskaampi kappale on mäen alla nopeampi. Oletetaan, että kitkan ja ilmanvastuksen voi jättää huomiotta. Silloin massa supistuu eli häviää yhtälöstä, koska se on yhtälön kummallakin puolella: täysi ja tyhjä vaunu ovat laakson pohjalla yhtä nopeita. Raskaammalla vaunulla on pohjalla enemmän liike-energiaa. Sillä oli kuitenkin alussa myös enemmän potentiaalienergiaa.
 
 Toinen virhe on sanoa, että kitka hävittää energiaa. Kitka pienentää mekaanista energiaa. Yhtä suuri määrä energiaa siirtyy kuitenkin sisäenergiaksi, ja kokonaisenergia säilyy. Kolmas virhe on laskea kitkan työ korkeuserosta. Kitkan työ on kitkavoima kertaa kuljettu matka pitkin rataa. Oletetaan, että vastusvoima on yhtä suuri. Silloin pitkällä loivalla radalla muuttuu sisäenergiaksi enemmän mekaanista energiaa kuin lyhyellä jyrkällä radalla, vaikka korkeusero olisi sama.
 

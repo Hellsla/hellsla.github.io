@@ -1,11 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d78878728ba574b2
+CONTENT-HASH: 5eeb820de3865f63
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Opened "Vastaus" state of the Pysähdy ja mieti boxes is not in any capture and no browser was available to render it; the layout checks (360–1920 px, answers open) were clean in checks.txt, and the widest inline answer formula fits a 360 px box by estimate.
+- [Minor] sim-390 — the green label $E$ at the top left sits right against the "500 V" tick label and the plate edge; move it a few pixels down or right.
+- [Minor] sim-1280 — the force label $F$ is drawn on the dashed 300 V line region beside the arrow; shift it slightly left so it never touches an equipotential.
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti boxes only): the new/changed boxes' wording, units, decimal comma and LaTeX read from the diff and source; box rendering confirmed in captures fy6-5-stage-selita-390-1, fy6-5-theory-1280-1, fy6-2-stage-selita-390-5, fy6-10-stage-selita-390-7 (label, question, closed Vastaus, no clipping at 390 px or 1280 px, no red KaTeX); the same shared component renders every lesson's boxes.
+- sim-390 and sim-1280: the renamed button "Alusta" reads clearly beside "Päästä irti", with no clipping, no overflow, KaTeX rendered. The howto text now says *Alusta*, so it matches the button.
+- top-390: the hero illustration (aurora over a cabin) is clean, legible, with no stray labels.
+- fig-row-1280: the field/gravity comparison figure has clear labels, the force in red and the field in green, with consistent notation.
+- The kentta and tasapotentiaali pictures changed too, but they are teacher-approved figures carried by the carry rule; I did not open them separately. The diff holds no other text or formula change.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

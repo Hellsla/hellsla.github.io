@@ -36,7 +36,6 @@ new p5((p) => {
     selM.selected('Na');
     const ls = p.createElement('label').parent(controls); p.createSpan(__('nopeus')).parent(ls); selSpeed = p.createSelect().parent(ls);
     selSpeed.option(__('hidas'), '0.5'); selSpeed.option(__('normaali'), '1'); selSpeed.option(__('nopea'), '2'); selSpeed.selected('1');
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     const clear = () => { photons = []; electrons = []; acc = 0; };
     for (const el of [slL, slI, selM]) el.elt.addEventListener('input', clear);

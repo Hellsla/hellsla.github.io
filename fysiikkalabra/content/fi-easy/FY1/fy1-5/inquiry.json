@@ -46,20 +46,20 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 1: kuvaajan muoto",
-      "prompt": "Kärry lähtee nollakohdasta ja liikkuu tasaisesti nopeudella $2{,}0\\,\\text{m/s}$. Aika $t$ on vaaka-akselilla ja paikka $s$ pystyakselilla. Millainen on kärryn $(t, s)$-kuvaaja?",
+      "prompt": "Kärry lähtee nollakohdasta ja liikkuu tasaisesti nopeudella $2{,}0\\,\\text{m/s}$. Aika $t$ on vaaka-akselilla ja paikka $s$ pystyakselilla. Simulaatio piirtää kärryn paikat mallin laskemina hetkillä $0$, $2{,}0\\,\\text{s}$, $4{,}0\\,\\text{s}$ ja $6{,}0\\,\\text{s}$. Missä pisteet ovat?",
       "choices": [
         {
-          "text": "Vaakasuora suora, koska nopeus ei muutu.",
-          "feedback": "Mallin arvot kumoavat tämän. Paikka kasvaa $2{,}0\\,\\text{m}$ jokaisessa sekunnissa. Esimerkiksi hetkellä $4{,}0\\,\\text{s}$ se on $8{,}0\\,\\text{m}$. Vaakasuora viiva kuvaisi kappaletta, joka pysyy paikallaan."
+          "text": "Suoralla, joka leikkaa $s$-akselin kohdassa $s > 0$. Kärry on jo liikkeessä, kun aika alkaa.",
+          "feedback": "Mallin arvot kumoavat eli osoittavat vääräksi tämän. Hetkellä $0$ kärry on nollakohdassa, joten $s = 0$ ja suora alkaa origosta. Se, että kärry liikkuu, näkyy suoran jyrkkyytenä eli nopeutena $2{,}0\\,\\text{m/s}$. Se ei näy alkupaikkana."
         },
         {
-          "text": "Nouseva suora, joka kulkee origon kautta.",
+          "text": "Täsmälleen suoralla, joka kulkee origon kautta.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä. Paikka on $2{,}0\\,\\text{m/s} \\cdot t$, esimerkiksi $4{,}0\\,\\text{m}$ hetkellä $2{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{m}$ hetkellä $4{,}0\\,\\text{s}$. Aika kaksinkertaistuu ja paikka kaksinkertaistuu. Siksi pisteet ovat suoralla, joka lähtee origosta."
+          "feedback": "Mallin arvot tukevat tätä. Paikka on $2{,}0\\,\\text{m/s} \\cdot t$, esimerkiksi $4{,}0\\,\\text{m}$ hetkellä $2{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{m}$ hetkellä $4{,}0\\,\\text{s}$. Aika kaksinkertaistuu ja paikka kaksinkertaistuu. Siksi pisteet ovat suoralla, joka lähtee origosta. Oikean mittauksen pisteet poikkeaisivat suorasta hieman."
         },
         {
-          "text": "Ylöspäin kaareutuva käyrä, koska matka kasvaa koko ajan.",
-          "feedback": "Mallin arvot kumoavat tämän. Paikka kasvaa saman verran, $2{,}0\\,\\text{m}$, jokaisessa sekunnissa. Siksi kuvaaja ei kaareudu. Matka kasvaa koko ajan, mutta tasaisesti. Kaareutuva käyrä tarkoittaisi, että nopeus muuttuu."
+          "text": "Lähellä suoraa mutta ei täsmälleen sillä. Mittaus ei ole koskaan täydellinen.",
+          "feedback": "Mallin arvot kumoavat tämän. Malli laskee paikat täsmälleen, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat täsmälleen suoralla. Hajontaa on vasta oikeassa mittausaineistossa. Siitä on esimerkki Tutki-osassa."
         }
       ],
       "justify": true,
@@ -233,6 +233,33 @@
       ]
     },
     {
+      "id": "aineisto",
+      "stage": "tutki",
+      "type": "interpret",
+      "source": "example",
+      "title": "Aineisto: kärryn paikka mitattuna",
+      "text": "Oppilas mittasi kärryn paikan mittanauhalla ja ajan sekuntikellolla (esimerkkiaineisto, ei oikea koe). Kärry liikkui suoralla radalla tasaisesti.\n\n| $t$ (s) | 0 | 1,0 | 2,0 | 3,0 | 4,0 | 5,0 |\n|---|---|---|---|---|---|---|\n| $s$ (m) | 0,4 | 0,9 | 1,5 | 1,9 | 2,5 | 2,8 |\n\nPiirrä pisteet $(t, s)$-koordinaatistoon. Sovita pisteisiin suora. Lue suoralta nopeus ja alkupaikka.",
+      "question": {
+        "type": "choice",
+        "prompt": "Mitä taulukosta voi päätellä?",
+        "choices": [
+          {
+            "text": "Pisteet ovat suunnilleen suoralla. Nopeus on noin $0{,}5\\,\\text{m/s}$ ja alkupaikka noin $0{,}4\\,\\text{m}$. Paikka ei ole verrannollinen aikaan.",
+            "correct": true,
+            "feedback": "Oikein. Hetkistä $1{,}0\\,\\text{s}$ ja $5{,}0\\,\\text{s}$ saadaan $\\Delta s = 1{,}9\\,\\text{m}$ ja $\\Delta t = 4{,}0\\,\\text{s}$, joten $v \\approx 0{,}5\\,\\text{m/s}$. Suora leikkaa $s$-akselin noin kohdassa $0{,}4\\,\\text{m}$. Osamäärä $s : t$ pienenee ($0{,}90$, $0{,}75$, $0{,}63$, $0{,}63$ ja $0{,}56\\,\\text{m/s}$). Siksi paikka ei ole suoraan verrannollinen aikaan. Pisteet poikkeavat suorasta mittausepävarmuuden takia."
+          },
+          {
+            "text": "Pisteet eivät ole täsmälleen suoralla, joten liike ei ole tasaista.",
+            "feedback": "Mittauspisteet poikkeavat yleensä hieman suorasta mittausepävarmuuden takia. Pisteet ovat silti suunnilleen suoralla. Siksi tasaisen liikkeen malli sopii. Täsmälleen suoralla ovat vain mallin laskemat arvot."
+          },
+          {
+            "text": "Osamäärä $s : t$ on suunnilleen sama joka rivillä. Paikka on verrannollinen aikaan, ja nopeus on noin $0{,}6\\,\\text{m/s}$.",
+            "feedback": "Osamäärä ei ole sama. Se pienenee tasaisesti $0{,}90\\,\\text{m/s}$:sta $0{,}56\\,\\text{m/s}$:iin. Tämä ei ole satunnaista hajontaa. Se seuraa alkupaikasta $s_0 \\approx 0{,}4\\,\\text{m}$."
+          }
+        ]
+      }
+    },
+    {
       "id": "teoria-osa",
       "stage": "selita",
       "type": "theory",
@@ -401,7 +428,7 @@
         "Perustelin, miksi arvo on mallin arvo: nopeus ei ole täysin vakio, koska Auringon vetovoima hidastaa luotainta.",
         "Vertasin mallia JPL:n arvoon ja arvioin, kuinka tarkasti vertailu voi mallia testata."
       ],
-      "model": "Luotaimen nopeus on lähes vakio. Siksi sen etäisyys Auringosta kasvaa yhtä paljon jokaista sekuntia kohti: $s = s_0 + vt$. Tässä $s_0 = 119{,}0\\,\\text{AU}$ heliopaussin ylityksen hetkellä 5. marraskuuta 2018 ja $v = 15{,}341\\,\\text{km/s}$. Tällä mallilla etäisyys on 5. marraskuuta 2026 noin $144{,}9\\,\\text{AU}$. Arvo on mallin arvo, koska nopeus ei ole täysin vakio. Auringon vetovoima hidastaa luotainta hieman. Malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\\,\\text{AU}$. JPL ilmoitti helmikuussa 2026 luotaimen etäisyydeksi Maasta $143{,}05\\,\\text{AU}$. Maa kiertää Aurinkoa. Siksi luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta vuoden mittaan jopa noin $1\\,\\text{AU}$. Malli ja havainto täsmäävät siis noin $1\\,\\text{AU}$:n tarkkuudella, mikä on alle prosentti etäisyydestä. Tarkemmin tämä vertailu ei mallia testaa. Malli sopii silti muutaman vuoden tarkasteluun.",
+      "model": "Luotaimen nopeus on lähes vakio. Siksi sen etäisyys Auringosta kasvaa yhtä paljon jokaista sekuntia kohti: $s = s_0 + vt$. Tässä $s_0 = 119{,}0\\,\\text{AU}$ heliopaussin ylityksen hetkellä 5. marraskuuta 2018 ja $v = 15{,}341\\,\\text{km/s}$. Tällä mallilla etäisyys on 5. marraskuuta 2026 noin $144{,}9\\,\\text{AU}$. Arvo on mallin arvo, koska nopeus ei ole täysin vakio. Auringon vetovoima hidastaa luotainta hieman. Malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\\,\\text{AU}$. JPL ilmoitti helmikuussa 2026 luotaimen etäisyydeksi Maasta $143{,}05\\,\\text{AU}$. Maa kiertää Aurinkoa. Siksi luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta vuoden mittaan jopa noin $1\\,\\text{AU}$. Malli ja havainto täsmäävät eli sopivat yhteen noin $1\\,\\text{AU}$:n tarkkuudella, mikä on alle prosentti etäisyydestä. Tarkemmin tämä vertailu ei mallia testaa. Malli sopii silti muutaman vuoden tarkasteluun.",
       "optional": true
     },
     {
