@@ -162,7 +162,7 @@ Seisovassa aallossa vierekkäisten solmujen väli on $\tfrac{\lambda}{2}$. Solmu
   <foreignObject x="390" y="308.5" width="184" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px">$\text{suljettu putki}$</div></foreignObject>
   <foreignObject x="390" y="346.5" width="76" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px">$L = \lambda/4$</div></foreignObject>
   <foreignObject x="189" y="412.5" width="22" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$L$</div></foreignObject>
-  <foreignObject x="390" y="431.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{S = solmu, K = kupu}$</div></foreignObject>
+  <foreignObject x="390" y="431.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{S solmu, K kupu}$</div></foreignObject>
 </svg>
 
 ### Ääni
