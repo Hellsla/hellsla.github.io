@@ -26,7 +26,7 @@ Varattujen levyjen välissä on homogeeninen sähkökenttä, joka osoittaa posit
 </svg>
 
 ### Lataus ja purkautuminen
-Kun kondensaattoria ladataan vastuksen kautta, latauksen alussa levyt ovat varauksettomia ja kondensaattorin jännite $U_C$ on nolla. Koko lähteen jännite on silloin vastuksen yli, ja virta on suurin. Kun levyille kertyy varausta, kondensaattorin jännite kasvaa, vastuksen jännite pienenee ja virta pienenee. Lataus päättyy, kun kondensaattorin jännite on yhtä suuri kuin lähteen jännite $U_0$: silloin virtaa ei enää kulje.
+Kun kondensaattoria ladataan vastuksen kautta, latauksen alussa levyt ovat varauksettomia ja kondensaattorin jännite $U_C$ on nolla. Koko lähteen jännite on silloin vastuksen yli, ja virta on suurin. Kun levyille kertyy varausta, kondensaattorin jännite kasvaa, vastuksen jännite pienenee ja virta pienenee. Lataus on käytännössä valmis, kun kondensaattorin jännite on lähes yhtä suuri kuin lähteen jännite $U_0$: silloin virtaa ei enää juuri kulje.
 
 Kun ladattu kondensaattori kytketään esimerkiksi lamppuun, se toimii jännitelähteenä ja purkautuu. Virta on suurin heti alussa ja kulkee vastakkaiseen suuntaan kuin latauksessa. Kun varaus pienenee, jännite ja virta pienenevät vähitellen nollaan. Mitä suurempi resistanssi piirissä on, sitä hitaammin lataus ja purkautuminen tapahtuvat.
 
@@ -236,7 +236,7 @@ Kysytään energiaa $W$ ja keskimääräistä tehoa $P$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Varaus on $Q = CU = 0{,}045\,\text{C}$, ja $\tfrac{1}{2} \cdot 0{,}045\,\text{C} \cdot 300\,\text{V} = 6{,}75\,\text{J}$, sama tulos. Jos paristot antavat lataukseen noin $2\,\text{W}$, lataus kestää vähintään $6{,}75\,\text{J} : 2\,\text{W} \approx 3{,}4\,\text{s}$, yli kolmetuhatta kertaa välähdystä kauemmin. Tämä vastaa alun kysymykseen.
+**Järkevyys.** Varaus on $Q = CU = 0{,}045\,\text{C}$, ja $\tfrac{1}{2} \cdot 0{,}045\,\text{C} \cdot 300\,\text{V} = 6{,}75\,\text{J}$, sama tulos. Jos kondensaattoriin siirtyy noin $2\,\text{W}$, lataus kestää vähintään $6{,}75\,\text{J} : 2\,\text{W} \approx 3{,}4\,\text{s}$, yli kolmetuhatta kertaa välähdystä kauemmin. Tämä vastaa alun kysymykseen.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että ladattu kondensaattori on kokonaisuutena sähköisesti varattu, samaan tapaan kuin akku olisi täynnä varausta. Ladatun kondensaattorin levyillä on kuitenkin yhtä suuret vastakkaismerkkiset varaukset $+Q$ ja $-Q$, sillä latauksessa lähde vain siirtää varausta levystä toiseen. Kondensaattorin kokonaisvaraus on nolla, mutta siihen on varastoitunut energiaa levyjen väliseen sähkökenttään.

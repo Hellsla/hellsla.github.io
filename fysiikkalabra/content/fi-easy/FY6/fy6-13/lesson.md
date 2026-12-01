@@ -26,7 +26,7 @@ Varattujen levyjen välissä on homogeeninen sähkökenttä. Homogeeninen tarkoi
 </svg>
 
 ### Lataus ja purkautuminen
-Kondensaattoria ladataan vastuksen kautta. Latauksen alussa levyt ovat varauksettomia, ja kondensaattorin jännite $U_C$ on nolla. Koko lähteen jännite on silloin vastuksen yli, ja virta on suurin. Kun levyille kertyy varausta, kondensaattorin jännite kasvaa. Silloin vastuksen jännite pienenee ja virta pienenee. Lataus päättyy, kun kondensaattorin jännite on yhtä suuri kuin lähteen jännite $U_0$. Silloin virtaa ei enää kulje.
+Kondensaattoria ladataan vastuksen kautta. Latauksen alussa levyt ovat varauksettomia, ja kondensaattorin jännite $U_C$ on nolla. Koko lähteen jännite on silloin vastuksen yli, ja virta on suurin. Kun levyille kertyy varausta, kondensaattorin jännite kasvaa. Silloin vastuksen jännite pienenee ja virta pienenee. Lataus on käytännössä valmis, kun kondensaattorin jännite on lähes yhtä suuri kuin lähteen jännite $U_0$. Silloin virtaa ei enää juuri kulje.
 
 Ladattu kondensaattori voi toimia jännitelähteenä. Jos se kytketään esimerkiksi lamppuun, se purkautuu. Virta on suurin heti alussa. Virta kulkee vastakkaiseen suuntaan kuin latauksessa. Kun varaus pienenee, jännite ja virta pienenevät vähitellen nollaan. Mitä suurempi resistanssi piirissä on, sitä hitaammin lataus ja purkautuminen tapahtuvat.
 

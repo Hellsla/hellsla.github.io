@@ -112,7 +112,7 @@
       "justify": true,
       "reveal": {
         "after": "teoria-osa",
-        "pending": "The feedback opens when the Theory summary is visible."
+        "pending": "The feedback opens when the Theory is visible."
       },
       "prompt": "Four students explain why a negatively charged balloon stays stuck to a neutral wall. Whose explanation is correct?",
       "choices": [

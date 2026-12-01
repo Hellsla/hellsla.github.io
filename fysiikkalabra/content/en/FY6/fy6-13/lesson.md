@@ -26,7 +26,7 @@ Between the charged plates there is a uniform electric field that points from th
 </svg>
 
 ### Charging and discharging
-When a capacitor is charged through a resistor, at the start of charging the plates are uncharged and the voltage $U_C$ of the capacitor is zero. The whole voltage of the source is then across the resistor, and the current is at its greatest. As charge builds up on the plates, the voltage of the capacitor grows, the voltage of the resistor decreases and the current decreases. Charging ends when the voltage of the capacitor equals the voltage $U_0$ of the source: then no more current passes.
+When a capacitor is charged through a resistor, at the start of charging the plates are uncharged and the voltage $U_C$ of the capacitor is zero. The whole voltage of the source is then across the resistor, and the current is at its greatest. As charge builds up on the plates, the voltage of the capacitor grows, the voltage of the resistor decreases and the current decreases. Charging is practically complete when the voltage of the capacitor is almost equal to the voltage $U_0$ of the source: then hardly any current passes.
 
 When a charged capacitor is connected, for example, to a lamp, it acts as a voltage source and discharges. The current is greatest right at the start and passes in the opposite direction to that in charging. As the charge decreases, the voltage and the current gradually decrease to zero. The greater the resistance in the circuit, the more slowly the charging and the discharging happen.
 
@@ -234,7 +234,7 @@ The capacitance of the capacitor of a camera flash unit is $150\,\mu\text{F}$, a
 
 <!-- vaihe -->
 
-**Reasonableness.** The charge is $Q = CU = 0.045\,\text{C}$, and $\tfrac{1}{2} \cdot 0.045\,\text{C} \cdot 300\,\text{V} = 6.75\,\text{J}$, the same result. If the batteries give about $2\,\text{W}$ for charging, the charging takes at least $6.75\,\text{J} : 2\,\text{W} \approx 3.4\,\text{s}$, over three thousand times longer than the flash. This answers the opening question.
+**Reasonableness.** The charge is $Q = CU = 0.045\,\text{C}$, and $\tfrac{1}{2} \cdot 0.045\,\text{C} \cdot 300\,\text{V} = 6.75\,\text{J}$, the same result. If about $2\,\text{W}$ is transferred to the capacitor, the charging takes at least $6.75\,\text{J} : 2\,\text{W} \approx 3.4\,\text{s}$, over three thousand times longer than the flash. This answers the opening question.
 
 ## Common misconception
 Many people think that a charged capacitor as a whole carries an electric charge, as if it were filled with charge. But the plates of a charged capacitor carry equal and opposite charges $+Q$ and $-Q$, because in charging the source only moves charge from one plate to the other. The total charge of the capacitor is zero, but energy is stored in the electric field between the plates.

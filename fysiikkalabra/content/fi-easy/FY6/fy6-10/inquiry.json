@@ -112,7 +112,7 @@
       "justify": true,
       "reveal": {
         "after": "teoria-osa",
-        "pending": "Palaute avautuu, kun Teoriatiivistelmä on näkyvissä."
+        "pending": "Palaute avautuu, kun Teoria on näkyvissä."
       },
       "prompt": "Neljä opiskelijaa selittää, miksi negatiivisesti varattu ilmapallo pysyy kiinni neutraalissa seinässä. Kenen selitys on oikea?",
       "choices": [
