@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0dca5b5e4df10101
+CONTENT-HASH: 0f8f6e6c0ae3323c
 
 ## Blocking
 
 ## Polish
-- inquiry.json:625 (ennuste-2, "first data point" feedback) — the extrapolation gives 78.5 g − 16 g = 62.5 g, written "≈ 63 g", while the correct option and the conclusion say "about 61 g". The sim's best b at k = 0.80 g/ml is 61.3 g (least squares: 62.3 g). — Write "about 62 g", or say that the small difference comes from the locked slope.
-- inquiry.json:636 (sim `calc`) and the sim readout — "mean deviation" names a root-mean-square value. The definition given is correct, but "mean deviation" usually means the mean absolute deviation. — Consider "root-mean-square deviation d".
-- inquiry.json:843 (kuvaajasta) — the text says "the line fitted to the data points", but the figure shows only the line, P₁ and P₂. — Write "the fitted line", or draw the points.
+- inquiry.json:249 (johtopaatos, new criterion 5): this criterion asks about experiment 3, but the prompt asks only how the line was found and what it tells about the trolley and the measuring cylinder. koe-3 is in `after`, so "on the basis of your tables" covers it only loosely. Fix: add one question to the prompt, e.g. "Did the line fit in experiment 3?"
+- inquiry.json:243 (johtopaatos model): "the deviations cancelled each other" holds exactly only for koe-2, where b is free. At the best k with b = 0 (koe-1) the residuals sum to +0.11 m. Write "roughly cancelled each other".
 
 ## Checked
-- The round-1 blocker is fixed. The koe-3 distractor now reads "no line passes through all the points", and its random-error feedback answers it. The koe-3 item now has exactly one correct option, and every other choice item (kertaus, ennuste-1/2, virhe, tarkistus-1, check-c2) has exactly one correct option, with feedback that is right.
-- Dataset 1 (b = 0): best k = 0.49 m/s with d = 0.119 m; d(0.30) = 0.758 m and d(0.60) = 0.436 m. Successive slopes are 0.2/0.8/0.5/0.3/0.5 m/s and single-point s/t values are 0.60/0.40/0.53 m/s. All match the text.
-- Dataset 2 (k = 0.80 g/ml): d(b = 0) = 61.3 g; the best b is about 61 g with d = 1.2 g.
-- Dataset 3 (b = 80 °C locked): d is smallest at 5.80 °C, at k = −1.90 °C/min. The residuals run + − − − − + +, and the least-squares residuals show the same pattern. d at the initial state is 17.2 °C, which matches the koe-3 capture.
-- Worked example: k = 8.0 °C/min, b = 20 °C, t = 2.5 min. Least squares gives 7.85 °C/min and 20.5 °C. The residuals from the line are at most 0.8 °C. The condition "constant power, small heat losses" is stated. The solution is symbolic first.
-- Cyclist 15 km/h (mistakes 16.7 and 0.067 km/h), plant 20 days (mistakes 25 and 16 days), hike 7.0 h (mistakes 8.3 and 5.5 h), exit ticket 1.5 m/s and 2.0 m, pysähdy 2.0 m/s: all recomputed and correct. Extrapolation is flagged where it is used.
-- Figures recomputed from their pixel coordinates, all to scale: the scatter (0.5t, three points above and three below), the slope figure (b = 1, P₁ (2, 2), P₂ (8, 5)), the kettle figure (points, A, B and the 2.5 min mark) and the cyclist figure (5 km intercept, (1.0 h; 20 km), (3.0 h; 50 km), 35 km at 2.0 h).
-- Sim: the RMS and least-squares formulas are correct. simState gives d at every experiment's initial values, the slider ranges cover every setting, and the locks isolate the varied parameter. The model box says the data are example data and that y carries the error.
-- Guardrails are followed: fits use "usually", and outliers are not dropped automatically. The line through the origin has a physical reason (the trolley starts from s = 0 at t = 0), and the slope is read from the line. Interpolation and extrapolation are distinguished.
-- Scope stays within FY1 (graphical and linear models).
+- Delta only: the calc box now reads "mean (root-mean-square) deviation", which settles my earlier polish point. The formula is unchanged and correct.
+- Conclusion model answer recomputed from the sim's DS data. koe-1: best k = 0.49 m/s, d = 0.119 m; d(0.30) = 0.758 m and d(0.60) = 0.436 m; residual signs + − + + − −, so 3 above and 3 below. koe-2 (k = 0.80 g/ml): d(b = 0) = 61.3 g; best b = 61.5 g with d = 1.23 g; residual signs + − + − + −, so 3 and 3. "Roughly equal numbers above and below" is true for both.
+- koe-3 (b = 80 °C locked): the smallest d is 5.80 °C at k = −1.90 °C/min. The residuals (+10.0, −0.9, −5.7, −6.2, −3.7, +0.9, +7.0) lie above the line at the ends and below it in the middle, as the new text and criterion 5 say. The conclusion that the relationship is curved is right.
+- Worked example: the KETTLE points' residuals from T = 8.0t + 20 are +0.8, −0.1, +0.5, −0.2, +0.4, −0.4 °C, so 3 above and 3 below. The new "roughly equal numbers above and below it" is correct.
+- kuvaajasta model: "relative uncertainty" replaces "relative error". The 1/10 scaling with Δx is unchanged and correct, and the term follows the guardrails.
+- lesson.md Linear model: the paragraph split changes no claim. Interpolation, extrapolation and the systematic-curvature criterion still agree with koe-3. The pysahdy now names U and the load x, and its answer is unchanged and correct.
+- Hash 0f8f6e6c0ae3323c at start and end.

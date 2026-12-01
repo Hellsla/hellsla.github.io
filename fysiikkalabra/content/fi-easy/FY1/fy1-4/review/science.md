@@ -1,21 +1,21 @@
-VERDICT: PASS
-CONTENT-HASH: 12818391684b0010
+VERDICT: FAIL
+CONTENT-HASH: 881bdfb1ccc5f092
 
 ## Blocking
+- inquiry.json:242, 249 — (A, assessment) johtopaatos has a new criterion: "Kokeen 3 osalta totesin, että suora ei sovi …". But the prompt asks only how the best line was found and what $k$ and $b$ tell about the cart and the measuring glass. It never asks whether the line fits in Koe 3 (the coffee data). A student who answers the prompt fully fails a criterion for something the task did not ask. Fix: add one question to the prompt, e.g. "Sopiko suora kokeen 3 aineistoon, ja mistä sen näit?"
 
 ## Polish
-- inquiry.json ennuste-2, third option's feedback — extrapolating the first point with $0{,}80\,\text{g/ml}$ gives "noin $63\,\text{g}$", while the correct option's feedback and Koe 2 give $b \approx 61\,\text{g}$. Both numbers are right for their method, but a student may read them as a contradiction. Fix: add "(yhdestä pisteestä laskettuna; sovitus antaa noin $61\,\text{g}$)".
-- sim.js readout and lesson "keskimääräinen poikkeama $d$" — $d$ is the RMS deviation, not the mean absolute deviation. The Laskennan selitys box says so, so this is C. Fix (optional): add "(neliöllinen)" in the box's first sentence.
-- lesson.md, second pysahdy — "Jännite mitattiin välillä $x = 2\ldots 10$" gives no unit and does not say that $x$ is the voltage. Fix: "Jännite $x$ mitattiin välillä $2\ldots10\,\text{V}$".
+- lesson.md:243 — "kuormituksen $x$" names a quantity that has no unit and is not defined. The answer does not depend on it, but $x$ is still a bare number. Fix: use a familiar quantity with a unit, e.g. "virran $I$ arvoilla $2\ldots10\,\text{mA}$", or drop "kuormituksen".
+- inquiry.json:243 model — "poikkeamat kumosivat toisensa" holds exactly only in Koe 2 (where $b$ is free, the residuals sum to zero). In Koe 1, with $b = 0$ locked, the residual sum at the minimum is $+0{,}11\,\text{m}$, so the claim is only roughly true. Fix (optional): "suunnilleen kumosivat".
 
 ## Checked
-- Recomputed everything in one script. Data set 1 with $b=0$: $d(0{,}5)=0{,}122$, $d(0{,}3)=0{,}758$, $d(0{,}6)=0{,}436\,\text{m}$, best $k=0{,}49$. Segment slopes are 0,2/0,8/0,5/0,3/0,5, the one-point values 0,60/0,40/0,53. All agree with the text.
-- Data set 2 with $k=0{,}80$: $d(b=0)=61{,}3\,\text{g}$, best $b=61{,}5\,\text{g}$ with $d=1{,}2\,\text{g}$. Data set 3 with $b=80$: best $k=-1{,}90$, $d=5{,}80\,{}^\circ\text{C}$, residuals $+10/-1/-6/-6/-4/+1/+7$. So the "ends above, middle below" option is the only correct one.
-- Worked example: $k=8{,}0\,{}^\circ\text{C/min}$, $b=20\,{}^\circ\text{C}$, $t=2{,}5\,\text{min}$ (linear interpolation of the data gives 2,48). Residuals are at most $0{,}8\,{}^\circ\text{C}$. The condition (constant power, small heat losses) is stated, as the guardrail requires.
-- Pyöräilijä 15 km/h (mistakes 16,7 and 0,067 right), siirto 20 vrk (25, 16), tarkistus-2 7,0 h (8,3, 5,5), exit ticket $s=1{,}5t+2{,}0$, pysahdy 2,0 m/s: all right.
-- Figures to scale, checked from the SVG coordinates. Scatter points are 0,6…2,9 m on $s=0{,}5t$, three above and three below. The kettle points and the 2,5 min / 40 °C lines are right. The slope figure has P₁(2,2), P₂(8,5), $b=1$. On the cyclist graph the line goes through (0; 5), (1; 20), (3; 50).
-- sim.js: the least-squares fit, the RMS and the deviation segments implement the stated model. The Mallin oletukset box states the limits (error in $y$ only, example data, data set 3 curved).
-- Adapter: the Koe 2 capture shows $k=0{,}80$, $b=0$, $d=61{,}35\,\text{g}$, so the change of data set does not overwrite the initial $k$. Each experiment locks everything except its varied parameter.
-- The origin line in ennuste-1 has a physical reason (the cart is released at $s=0$, $t=0$). The fit, outlier and extrapolation statements follow the guardrails ("yleensä", don't remove a point automatically, extrapolation is only an estimate).
-- Exactly one option is correct in each choice item. Every distractor's feedback gives the right reason.
-- The theory, the summary, the glossary terms, the model answers and the exit ticket agree with one another. Scope stays within FY1 (graphical and linear model).
+- Diff only. Hash 881bdfb1ccc5f092 at the start and the end.
+- Recomputed from the sim.js data, Koe 1 ($b = 0$, step 0,01): $k = 0{,}49$, $d = 0{,}119\,\text{m}$. Also $d(0{,}30) = 0{,}758$ and $d(0{,}60) = 0{,}436$. Residuals +/−/+/+/−/−, which is 3 above and 3 below.
+- Koe 2 ($k = 0{,}80$): $d(b{=}0) = 61{,}35\,\text{g}$, best $b = 61{,}5\,\text{g}$ with $d = 1{,}23\,\text{g}$. Residuals alternate, 3 above and 3 below.
+- Koe 3 ($b = 80$ locked): best $k = -1{,}90$, $d = 5{,}80\,{}^\circ\text{C}$. Residuals $+10{,}0/-0{,}9/-5{,}7/-6{,}2/-3{,}7/+0{,}9/+7{,}0$, so the ends are above and the middle below, as the new model answer says. The free least-squares fit gives the same pattern, with $d = 5{,}79$.
+- johtopaatos is `after` koe-1, koe-2 and koe-3, and koe-3 is not optional. So citing Koe 3 in the model answer is legitimate. Only the prompt lacks the question.
+- Worked example: the line $T = 8{,}0t + 20$ has residuals $+0{,}8/-0{,}1/+0{,}5/-0{,}2/+0{,}4/-0{,}4$. That is 3 above and 3 below, so the added sentence is true.
+- calc box: "(neliöllinen)" matches the RMS formula and the sim code. This resolves my earlier Polish item.
+- tarkistus-3 criteria and model answer: "virhe" → "epävarmuus" is correct under the guardrails (reading uncertainty and relative uncertainty of $k$). No numbers changed.
+- Theory paragraph split: the same claims, with interpolation, extrapolation and the systematic-curvature condition intact. "kvantitatiivinen eli lukuarvoja antava" and "origo eli $(0;\ 0)$" are correct.
+- pysahdy: interpolation at $x = 6$ inside $2\ldots10$ vs extrapolation at 30 is still correct.
