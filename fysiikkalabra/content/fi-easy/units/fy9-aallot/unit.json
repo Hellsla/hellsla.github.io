@@ -30,7 +30,7 @@
     },
     {
       "term": "intensiteettitaso",
-      "explain": "Äänen voimakkuus desibeleinä (dB). Asteikko on logaritminen: kaksinkertainen intensiteetti nostaa tasoa vain noin $3\\,\\text{dB}$."
+      "explain": "Äänen voimakkuus desibeleinä (dB). Kun äänen teho kaksinkertaistuu, taso nousee vain noin $3\\,\\text{dB}$."
     }
   ]
 }
