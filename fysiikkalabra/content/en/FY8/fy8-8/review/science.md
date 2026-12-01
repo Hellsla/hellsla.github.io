@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8acc38b619a83b3b
-SCOPE: delta teacher-figure,wording from 8790a6a6454470cf base b3ee786
+CONTENT-HASH: 8222993559c4d413
+SCOPE: delta teacher-figure,wording from 8acc38b619a83b3b base ecb138f
 
 ## Blocking
 
 ## Polish
-None.
+- lesson.md:130: "typically tens of kiloelectronvolts or more" is still shorter than the summary's "tens or hundreds of kiloelectronvolts or megaelectronvolts" (line 276). Both are true. This repeats the round 1 polish item.
 
 ## Checked
-- inquiry.json:274, task `siirto`: `"exact": true` suits it. The answer is a count of decays, so it must be an integer and no rounding applies. The answer of 7 is unchanged.
-- Recomputed: n_alpha = (235 - 207)/4 = 7. Beta-minus count = 82 - (92 - 14) = 4. The U-238 check: (238 - 206)/4 = 8 alpha and 6 beta, as the solution says.
-- Mistake values 28 (change in A), 10 (change in Z) and 5 (change in Z divided by 2) are all different from 7, and each one's feedback names the right error.
-- Teacher-approved figures and pictures are carried as approved, with no physics change in the diff.
+- Summary bullet (lesson.md:276): it now gives the quantised energy of the nucleus as the reason the gamma spectrum is a line spectrum. This is the right mechanism: discrete levels give discrete level differences, so the photon energies are discrete. It agrees with the theory at line 130 ("This is why the gamma spectrum of a nucleus is a line spectrum") and with the interpretation task's solution in inquiry.json ("The energy of a nucleus is quantised, and each photon takes away the difference between two levels").
+- $E_\gamma = E_\text{u} - E_\text{l}$ and the magnitude range (tens of keV to MeV) are unchanged from the version I passed. No number or symbol changed in the diff.
+- The diff changes nothing else. The rest of the lesson is as I passed it in round 1.

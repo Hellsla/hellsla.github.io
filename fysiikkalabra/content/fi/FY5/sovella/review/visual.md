@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: e15d7cb149da0d0d
-none
+CONTENT-HASH: be5c1757398a1984
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions c) Mallivastaus — short chains such as `2000 kg · 9,81 m/s² · 10 m = 196,2 kNm` and `188 000 Nm : (…) ≈ 1,9 t` start with a bare numeric expression (house rule: a chain starts with the quantity it computes) — open them with `M_\text{lisä} =` and `m_\text{lisä} =`.
-- [Minor] fy5-s4 signal graph — the y axis has no ticks or unit ("signaali"); fine for a schematic trace, but say "mielivaltainen yksikkö" in the alt text or title.
-- [Minor] s3 d) Kaava — `E_{k,max}` subscripts are set in italic (`max`) beside upright `\text{eff}` elsewhere; make `\text{max}` consistent.
-- [Minor] s2 d) Mallivastaus "Oletukset" — a dash list inside one paragraph, set as run-on lines; use a real list.
+- [Minor] fig-1 (crane, solutions a): at 390 px the labels $r_\text{v}$, $r_\text{p}$, $A$ are small beside the strokes; the figure is legible but at the lower limit. A slightly larger label size would help.
+- [Minor] solutions.md, Kaava blocks (fy5-s1 a, b, e): the first row $M = Fr,\ F = mg$ is centred apart from the $=$ column of the rows below, so the chain does not align at $=$; give the definitions their own line or align them.
+- [Minor] fig-5 (signal graph): the vertical axis has no ticks or unit (arbitrary signal); a short "(suht.)" or note in the caption would make the scale explicit.
+- [Minor] fy5-s1 c: several display formulas stand mid-sentence and are followed by a comma or full stop; an own line for each would read better.
+- [Minor] none.
 
 ## Checked
-- Contact sheets 1, 2, 3 (all of s1–s4 solutions at 390 px).
-- fig-1…fig-5 at 390 px (crane, force diagram, two graphs, signal graph): legible, nothing clipped.
-- page-390-6, -10, -21, -29 at readable size: the new Kaava blocks (basic equation, symbolic simplification, then Sijoitus) wrap on the phone without clipping, equals signs aligned, units upright with thin space.
-- Not opened one by one: the 1280 px parts of the page; the layout checks in the packet cover them.
+- contact-1 (triage; the page opening, task 1, solutions a to e at 390 px) and top-1280, page-390-20 (task 2 solution, formulas, Järkevyys box).
+- fig-1 to fig-5 at 390 px: crane set-up, free-body pair (G, S red, a_n orange, x/y axes), v^2 against 1/r graph, T^2 against m graph (data points, fitted line, dashed extrapolation, marked points), signal graph.
+- Source text of the fi packet read for wording and notation; every number has its unit in LaTeX.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

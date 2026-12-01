@@ -46,7 +46,6 @@ new p5((p) => {
       p.redraw();
     };
     selL.elt.addEventListener('change', onSource); selL.elt.addEventListener('input', onSource);
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({

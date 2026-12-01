@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7b67e96be537b1db
-none
+CONTENT-HASH: 089ea515c7adfd26
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] k2 d) Kaava — the three rows (`kx = mg`, `k = mg/x`, `T = 2π√(m/k)`) are centred, so the equals signs do not line up; set them as `aligned` with `&=`, or one equation per row as in the other Kaava blocks.
-- [Minor] k2 d) Sijoitus — units appear both as stacked `\frac{m}{s^2}` and `\frac{N}{m}` and as inline `N/m` and `m/s^2` in the same block (and in the question's data); use the slash form throughout.
-- [Minor] k1 solutions, j) and g) — "Perustelu" paragraphs are long runs of short sentences with no structure; split into two paragraphs (given → conclusion).
-- [Minor] fig-1 (k1 velocity graphs) — the four candidate graphs have no tick marks; if the task depends on the phase at t = 0, mark t = 0 with a dashed guide line.
-- [Minor] fig-6 and fig-8 — the highlighted read-off point lies close to the top and right edge of the plot; leave more margin.
+- [Minor] Pisteytys-otsikko ("Pisteytä oma vastauksesi · enintään 20 p") – 390 px:n leveydellä yksittäinen "p" jää omalle riville (contact-6 #70, contact-11 #123) – käytä sitomatonta välilyöntiä ("20 p") tai lyhennä otsikkoa.
+- [Minor] Johdanto ja kokeen rakenne – pistemäärät "enintään 20 p", "120 p:n" ovat tavallista tekstiä, vaikka muut luvut ja yksiköt ovat LaTeXia – "p" ei ole SI-yksikkö, joten jätä sellaisenaan, mutta pidä muoto yhtenäisenä kaikkialla (esim. "20 p" aina sitomattomalla välilyönnillä).
+- [Minor] fy5-k3-fbd – $\overline{v}$ ja $\overline{a}$ alkavat eri korkeudelta kuin $\overline{F}$ ja ovat eri pituisia – nuolet vaikuttavat irrallisilta; piirrä $\overline{F}$ ja $\overline{a}$ samalta lähtökohdalta ja samaan suuntaan, $\overline{v}$ kamerasta sivulle.
+- [Minor] Mallivastauksen SIJOITUS-lohkot – välitulos 7671 m/s on neljällä merkitsevällä numerolla, vastaus kolmella (7,67 km/s) – ok, mutta kerro lyhyesti, että välitulos pyöristetään vasta lopuksi.
 
 ## Checked
-- Contact sheets 4 and 8 (Osa 1 and Osa 2 solutions at 390 px).
-- fig-1…fig-8 at 390 px (oscillation graphs, Doppler graphs, diving-board scene and force diagram, satellite camera diagram with F red, v blue and a orange, two data graphs, standing waves): legible and clean.
-- stage-osa-2-390-4 and -6 at readable size: the rewritten Kaava blocks (basic equation, symbolic solution, then Sijoitus) fit the phone without clipping; chains start with the quantity; answers set apart.
-- Not opened one by one: the 1280 px captures; the layout checks in the packet cover them.
+- Avattu: FY5-koe-top-1280, fig-1…fig-8 (390 px: värähtelykuvaajat, taajuuskuvaajat, hyppylauta, voimakuvio, satelliittikamera, T²(l)-kuvaaja, seisovat aallot, 2d(t)-kuvaaja).
+- Contact sheets 1, 6 ja 11 (kokeen alku, pisteytys, osat 2 ja 3, mallivastaukset, yleiset virheet).
+- Page 1280 part 20 (laskuketju, Kaava-lohko, yhtäsuuruusmerkit kohdakkain) ja osa-2-390-12 (sijoitusrivit ja Järkevyys puhelimella).
+- Kuvissa nimiöt LaTeXia, akselit ja yksiköt merkitty, mittauspisteet ja sovitettu suora eroteltu, voima punainen/nopeus sininen/kiihtyvyys oranssi.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c1ca060ba10bd4ef
+CONTENT-HASH: 792cce79689fef67
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- Change (work queue 8g, Kaava step from basic equations): the Kaava steps now open from definitions and basic equations (s1-b: v = Δs/Δt from the model s = s0 + vt; s2-b: mean and half-range; the model step is not skipped). Adequate for FY1's linear-model level; s1-b could show s = s0 + vt written at two points and subtracted, so the slope is derived rather than quoted.
-- fy1-s1 a says "sovita malli niihin pisteisiin, joihin se sopii" and the text gives the 16 cm ramp end: this lightly points to the ramp/floor split. Acceptable for part a, but the student still has to find which points belong.
-- Goal coverage is narrow: no task on quantities and SI units or the scale of the world (goal 2); units appear only as the mm-to-m conversion. Check docs/coverage/FY1.md that this gap is stated and closed elsewhere (the example exam covers it).
-- fy1-s3 (own report self-assessment) has no worked solution, fine for kind "own"; 14 points keep it proportionate.
+1. docs/coverage/FY1.md — "Mallin valinta ja soveltaminen" still shows a gap (thin evidence: 2 points in Sovella). The gap is real as a rubric matter: fy1-s1 a) and the choice of fitting interval truly demand model choice, but only two points carry the transfer tag and part a) scores it as plain graph_fit. Fix: move the choice of interval (two regimes, ramp vs floor) into a transfer-tagged criterion in a) or d), not just a retag.
+2. fy1-s1 text — "Rampin alapää on noin 16 cm:n päässä" tells where the regime changes; the student only has to notice the ramp points in the data. Acceptable (d) needs it); consider giving it only in d).
+3. fy1-s2 solution a) item 3 — says the ms display is too exact and recommends hundredths, yet the stated reaction time is 0,1-0,2 s; add one sentence on why hundredths is still the right rounding for a mean of five.
+
 
 ## Checked
-- Both tasks are an unfamiliar, authentic situation with data and a flawed report to interpret; several connected parts of rising demand (graph, read, precision, extrapolation and intercept; critique, uncertainty, new conclusion). No part names the model or formula.
-- Rubrics: criteria sum to part points (s1 12 p, s2 15 p, s3 14 p; total 82 in the packet incl. criteria), no points for irrelevant matters; shared keys used with specific detail.
-- Numbers verified against answers.py: v = 0,80 m/s, intercept -0,16 m, 10 s value 7,83 m, means 2,37 / 2,40 s, uncertainties 0,08 / 0,07 s; scatter of at most about 2 mm checked.
-- Solutions: graph read shown, precision argued, unit and reasonableness steps present. Common mistakes are real (broken line, ramp points in the fit, all digits, intercept as start position).
-- Variety: graph/extrapolation task versus experimental critique; workload fits a 1 op course.
-- Finnish source version.
+- fy1-s1: unfamiliar authentic video data, no model named; a) graph, b) slope with justification of which points, c) real uncertainty vs displayed digits, d) extrapolation and the negative intercept: four connected parts of rising demand. Numbers verified (0,80 m/s; fit 0,799; intercept -0,16 m; 7,83 m; scatter under 2 mm; ramp data consistent with uniform acceleration reaching 0,8 m/s in 0,4 s).
+- fy1-s2: flawed report with at least six real defects (unequal push, changed slope, one trial, over-precision, no uncertainty, overgeneralisation); four needed, fair; b) means 2,37 and 2,40 s, difference 0,03 s verified; c) conclusion rubric specific.
+- fy1-s3 own report: criteria observable, 14 points, uses the chapter's own report.
+- Rubrics: no points for irrelevant things; point sums 12, 15, 14; workload fits a 1 op course.
+- Solutions are complete, have a read graph, accepted alternatives and real common mistakes.
+- Variety: data analysis, critique of a report, self-assessment; covers graph, experiment, communication and uncertainty.
+- Numbers identical across fi, en and fi-easy tasks (checked).

@@ -294,7 +294,7 @@
         {
           "text": "Jos poikkeama on lähes sama kaikilla LEDeillä, se siirtää lähinnä suoraa eikä juuri muuta kulmakerrointa, josta $h$ saadaan.",
           "correct": true,
-          "feedback": "Oikein. Mitattu kynnysjännite on kaikilla LEDeillä hieman pienempi kuin $\\tfrac{hf}{e}$, noin $0{,}1\\,\\text{V}$. Tällainen lähes vakiosuuruinen ero näkyy vakiotermissä $b$, mutta kulmakerroin $\\tfrac{h}{e}$ pysyy. Siksi Planckin vakio määritetään juuri kulmakertoimesta eikä yhdestä LEDistä."
+          "feedback": "Oikein. Tämän luvun aineistossa mitattu kynnysjännite on kaikilla LEDeillä noin $0{,}1\\,\\text{V}$ pienempi kuin $\\tfrac{hf}{e}$. Tällainen lähes vakiosuuruinen ero näkyy vakiotermissä $b$, mutta kulmakerroin $\\tfrac{h}{e}$ pysyy. Siksi Planckin vakio määritetään juuri kulmakertoimesta eikä yhdestä LEDistä."
         },
         {
           "text": "Suora pitää pakottaa kulkemaan origon kautta, jolloin sen kulmakerroin antaa oikean Planckin vakion.",
