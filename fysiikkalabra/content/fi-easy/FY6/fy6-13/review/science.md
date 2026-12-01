@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 23b2d28a5d34c32b
+CONTENT-HASH: e8c14b940702e360
 
 ## Blocking
 
 ## Polish
-- inquiry.json kertaus (all three feedbacks) — the energy is written $E = Pt$, but lesson.md:271 says energy is $W$ in this chapter because $E$ is the field strength. — Write $W = Pt$.
-- inquiry.json ennuste-2, last option's feedback — "$5{,}6$-kertaisesti pienempi" is awkward. — "$5{,}6$ kertaa pienempi (lasin $\varepsilon_\text{r} = 5{,}6$)".
-- sim.js: the spacing of field lines and charges scales as $1/\sqrt{E}$ and $1/\sqrt{\sigma}$, so the drawn density is only qualitative. This is a fair simplification (C), and the howto says "kuvaa", which fits. No change needed.
+- lesson.md:239 — the text now says that about $2\,\text{W}$ goes into the capacitor, so $6{,}75\,\text{J} : 2\,\text{W} = 3{,}375\,\text{s}$ is an estimate, not a lower bound. "Vähintään" was justified when the $2\,\text{W}$ came from the batteries, because some of that power is lost. It still does no harm: the reading is correct and the ratio to the flash is still over 3000. — Write "noin $3{,}4\,\text{s}$", or keep "vähintään" and add that the power is at most about $2\,\text{W}$.
 
 ## Checked
-- Round 1's blocking item is fixed (lesson.md:334). $W = 6{,}75\,\text{J}$ has three significant figures, because $C$ and $U$ have three. $P = 6{,}8\,\text{kW}$ has two, limited by $t = 1{,}0\,\text{ms}$. The text gives the right reason for each. Järkevyys: $3{,}375\,\text{s}$ is rounded up to "vähintään $3{,}4\,\text{s}$", which is the safe side, and the ratio is over 3000. Both are correct.
-- Since round 1 only the Tulos line of the lesson changed (commit 6741b0c8d4). The sim, inquiry.json, the figures and lesson-answers.py are as they were in round 1, when they were checked in full (including Playwright on koe-3, koe-4 and koe-5).
-- I recomputed every number in one script with my own formulas: C = 88,54 pF; experiments 1–5 (Q, W, C, E, U); worked example (6,75 J, 6750 W, 0,045 C); pysähdy (2,0 mJ, 160 V); virhe (33 840; 0,034 J; 67 680; 2820); siirto (190,35 µJ; mistakes 380,7, 0 and 42,3); tarkistus-3 (11,98 J); exit ticket (1,2 mC); kertaus (4,0 J). All agree with lesson-answers.py and the texts.
-- Each prediction and each check has exactly one correct option. Every distractor's feedback gives the right physics and uses the model's values.
-- Experiments: the locked parameters isolate the varied one, and simState has every measured key. In koe-3, `lahde` is set last, so the charge is held at the air value.
-- Conditions are stated where they are used: the plate-capacitor formula (small gap, gap filled), the "half goes to internal energy" result (constant-voltage source with resistance, not a general law), and the table values (approximate).
-- Mechanisms and wording: charging moves electrons, so the total charge stays zero. Polarisation weakens the field. The ½ comes from the average voltage. The heat wording follows P1.
-- Scope: charging and discharging only qualitatively, no capacitor connections, breakdown strength included.
-- The hash was the same at the start and the end.
+- Delta only: the hash was e8c14b940702e360 (`--lang fi-easy`) at the start and at the end.
+- inquiry.json kertaus: all three feedbacks now use $W = Pt$, which matches the chapter's rule that $W$ is energy because $E$ is the field strength. This fixes my earlier Polish item. $4000\,\text{W} \cdot 0{,}0010\,\text{s} = 4{,}0\,\text{J}$ (recomputed). The diagnoses in the distractors' feedback (forgotten ms→s conversion, forgotten kW→W conversion) are unchanged and correct.
+- lesson.md:29 charging: "käytännössä valmis, kun … lähes yhtä suuri … virtaa ei enää juuri kulje" is physically correct. The approach to $U_0$ is asymptotic, so the new wording removes the overstatement that charging "ends". It stays qualitative, with no exponential, as the scope requires, and it agrees with the charging-curve figure. No other place in the lesson, inquiry or exit ticket says that charging ends.
+- lesson.md:239 numbers recomputed: $Q = 0{,}045\,\text{C}$; $\tfrac12 QU = 6{,}75\,\text{J}$; $6{,}75 : 2 = 3{,}375\,\text{s} \approx 3{,}4\,\text{s}$; $3{,}375\,\text{s} : 1{,}0\,\text{ms} \approx 3400 > 3000$. All are consistent.
+- "kondensaattoriin siirtyy noin $2\,\text{W}$" fits the lesson's half-energy remark at line 174. The power into the capacitor and the batteries' output are no longer mixed up.
+- Nothing else changed since the version I passed (23b2d28a5d34c32b). The figure note says only that the teacher approved the figures.
