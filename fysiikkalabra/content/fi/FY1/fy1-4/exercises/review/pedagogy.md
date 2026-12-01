@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 185e679af584e570
+CONTENT-HASH: a02825ac6343b154
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- solutions.md L2-02 Kuvaajan lukeminen: the line is read through (1,0 s; 1,3 m), which is a data point, while the text says it need not hit the points. Read a line value (e.g. 1,4 m) or say the line happens to pass near this point.
 
 ## Checked
-- Delta (Kaava steps in solutions.md rewritten from basic equations) judged in context on disk: every Kaava line now starts from a basic definition or equation and reaches the working form.
-- Physics and notation consistent with the Periaate, Sovellus and Sijoitus steps; no answer disclosed beyond the model solution.
-- Diagram of aligned equations reads as a staged derivation; added "Tässä ..." definitions are brief and in Finnish.
-- No exercise, figure or feedback wording changed beyond spacing in numeric feedback.
+- L2-02: data table now given with the task, so the answer is derived from numbers the student can plot; k 0,80 m/s and 6,9 m agree with the points (tolerance 0,06 plausible for eye fitting). The "need not hit the points" sentence repairs the connect-the-dots misconception.
+- L2-02 solution is followable: principle, two far-apart line points, formula, substitution, sanity check.
+- L2-09: instructions now require unconnected points and an eye-fitted line with two far-apart points read from it. Solution and numbers (7,3 and 16,4 °C; 10,3; 22,5; -1,8) are consistent with k 1,52 °C/h.
+- L2-09 solution no longer suggests a curve through the points; the reason (uncertainty in each measurement) is stated.
+- L3-05: the student error is replaced by a computation (half the spread of k) with comparison to the student's own fitted line. Level 3 demand stays, with no repeat of the lesson example.
+- L3-05 solution: 0,58 and 0,42 m/s, mean 0,50, 16 %; the sanity check on point scatter is sensible.
+- Wording "epävarmuus" replaces "virhe" in L1-05 feedback; consistent with the lesson.
+- Finnish grammar and case after number+unit checked in the changed lines; no problems.
