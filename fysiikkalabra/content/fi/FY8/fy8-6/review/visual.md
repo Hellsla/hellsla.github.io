@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a3dea478ae5c304c
-SCOPE: delta answers,numbers from 187d66244866895b base c5da718
+CONTENT-HASH: ffa061c1a007bddf
 
 ## Blocking
 (none)
@@ -9,10 +8,11 @@ SCOPE: delta answers,numbers from 187d66244866895b base c5da718
 (none)
 
 ## Checked
-- Diff read: one feedback sentence in inquiry.json (task "virhe") and one comment in lesson-answers.py (no page change). The new sentence is fluent Finnish; `$0{,}1\,\text{V}$` and `$\tfrac{hf}{e}$` are LaTeX with a thin space and decimal comma. "Tämän luvun aineistossa" ties the 0,1 V to the chapter's data and makes the claim clearer.
-- fy8-6-fig-8-390.png: the graph the 6,7e-34 comment concerns is unchanged and still legible, with axes, units, ticks and distinct data points.
-- fy8-6-stage-sovella-390-3.png: the layout around the Esimerkit tasks survived (the closed feedback and solution boxes, no clipping).
-- Not opened, unchanged: the other figures, the theory and the exercises.
+- Diff read: hook text in inquiry.json (now "jännitelähteen jännite on kaikille sama (suojavastukset on jätetty pois kuvasta)"), hero aria-label (same remark), reveal/min 3 to 5 in two places, "ainakin viidellä" in the koe-1 intro, one exit-ticket sentence.
+- fy8-6-top-390.png: the hero (voltage source, board, four LEDs, no resistors) matches the new alt text; layout intact.
+- fy8-6-stage-herata-390.png: the new hook sentence reads fluently, the parenthesis is clear, no clipping.
+- fy8-6-stage-tutki-390-1.png: the koe-1 intro "ainakin viidellä" renders; the sim and the experiment card are intact.
+- Not opened, unchanged: the other figures, the theory, the exercises.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

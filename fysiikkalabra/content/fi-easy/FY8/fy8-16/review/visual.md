@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fe52cbbdc4f2f8fa
+CONTENT-HASH: a18ad43328233c12
 
 ## Blocking
 - none
 
 ## Polish
-- none
-
-## Vanhan sisällön löydökset
-- none noticed
+- [Minor] theory at 1280 px (theory-1280-2) — the heading "Ensimmäiset ytimet" sits beside the timeline figure with a tall empty gap above and below it — layout oddity of the figure/paragraph pairing, not new in this diff — let the figure stand under the preceding paragraph if it recurs.
 
 ## Checked
-- batch delta review: opened fy8-16-stage-selita-390-4 (changed "Pysähdy ja mieti" box: $3000\,\text{K}$:n, $0{,}7\,\text{eV}$, 1100-kertaiseksi render well, no clipping); the changed answer ($6\cdot 10^{-4}\,\text{eV}$, $13{,}6\,\text{eV}$) is behind the closed Vastaus button and was read from the diff: units upright, \cdot used, decimal comma correct. Hash re-run at end unchanged.
+- Delta: opened fy8-16-top-390, intro-1280 and fig-1-390 (new hero: observatory and galaxies, clean, no text, subject centred, reads at 390 px), fig-3-390 (laajeneminen picture, labels and arrows legible), fig-5-390 (binding-energy graph: axes with units, 56Fe marked, arrows and text legible, new aria-label matches the picture).
+- theory-1280-1 and -2, stage-selita-390-4: changed Doppler paragraph, the Pysähdy ja mieti boxes with H_0 = 70 km/s per Mpc, 3,26 million years, 970 nm, 1,3 eV: units upright, decimal comma, no clipping. Finnish reads naturally; the Doppler analogy is clearly separated from the cause.
+- inquiry.json tolerance and optional-flag changes have no visual part. Hash re-run at the end unchanged.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

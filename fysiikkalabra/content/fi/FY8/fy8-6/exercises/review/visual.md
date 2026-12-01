@@ -1,17 +1,17 @@
-VERDICT: PASS
-CONTENT-HASH: 7a46917d3f0bf707
-SCOPE: delta numbers,reflow,wording from 3d69ecbee253c3bb base 4b05399
+VERDICT: FAIL
+CONTENT-HASH: 4a04b894924d5cd9
 
 ## Blocking
-- none
+- [Major] exercises.json fy8-6-L2-06, part b) — the new sentence "Perustele kynnysjännitteen määritelmällä, ei sillä, kumman tulos on lähempänä hyväksyttyä arvoa." appears twice in a row (source checked: two occurrences in the one text) — a mechanical duplication in a task text the student reads; a serious editorial slip in new text — delete one copy, so b) reads: "Mitkä lukutavoista ovat virheellisiä ja miksi? Perustele kynnysjännitteen määritelmällä, ei sillä, kumman tulos on lähempänä hyväksyttyä arvoa. Selitä, miksi Ainon lukema on liian pieni ja Sallan liian suuri."
 
 ## Polish
-- [Minor] solutions.md L3-04 Kaava: the line now reads eU_k ≈ hf and then eU_k = hf = hc/λ; the switch from ≈ to = within one step is fine for a single LED, but "yhden LEDin" could say so. Optional.
+(none)
 
 ## Checked
-- Delta: L3-04 Kaava (open-exercises-L3-1280-5/-6): fractions full size, aligned rows, nothing clipped; the opening line "eU_k ≈ hf" renders correctly. check_layout at 360 px passes (packet), so the phone width is covered by that check; I did not open a 360/390 px capture of these blocks, since the shots are 1280 px only.
-- L2-06 changed sentence is plain prose with inline LaTeX units (0,16 V, 0,1 V, hf/e), all in LaTeX, no layout change. Source diff read; its own 1280 px capture not opened.
-- Content hash unchanged at the end.
+- Diff read in full: L2-06 text (parts b and c), solutions.md changes in L1-04 (näkyvän valon punaisen reunan), the L2-01 answer sentence, and the green-LED answer (520 nm, two significant figures, with the calculated 516,9 nm).
+- fy8-6-open-exercises-L2-1280-11.png: layout of the opened exercises around the edited tasks is intact (aligned rows, units in LaTeX, table and choices readable).
+- The new solution sentences are fluent Finnish with LaTeX quantities (thin space, decimal comma). The "λ ≈ 520 nm (laskettu 516,9 nm)" presentation is clear.
+- I did not open the capture of L2-06 itself; the defect was verified in the source text.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 3 · accessibility 5
