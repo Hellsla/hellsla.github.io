@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: d738a2b640ce4999
+CONTENT-HASH: 4022a6c4d47e4c89
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] s9 solution, CONVERSIONS (sovella-390-11) — the block's three chains are aligned at their own `=` signs, so the row "V_2 - V_1 = 3.0 l" starts left of the other two; harmless, but a common left edge would look tidier.
-- [Minor] s8 solution, SUBSTITUTION (sovella-390-9) — the first row's fraction runs close to the right edge of its white box; it fits at 390 px, with little margin.
-- [Minor] fig `rengas` (selita-390-2) — bar labels "Δp = 230" and "Δp = 185" have no unit inside the figure; the axis carries it (carried from the earlier report).
-- [Minor] fig `kartta` — "1st law" against "first law" in the text; use "first law" in both.
+- [Minor] s9 solution, CONVERSIONS — the three chains are aligned at their own `=` signs, so one row starts left of the other two; harmless (carried).
+- [Minor] fig `rengas` — bar labels "Δp = 230" and "Δp = 185" have no unit inside the figure; the axis carries it (carried).
+- [Minor] fig `kartta` — "1st law" against "first law" in the text; use "first law" in both (carried).
 
 ## Checked
-- Contact-2 (captures #13–#24) for the layout around the changed solutions.
-- Opened at readable size: sovella-390-7, -8, -9, -10, -11, covering the whole s8 solution (hot-air balloon: given, formula, conversions, substitution, answer, reasonableness) and the whole s9 solution (piston: hints, given, principle, formula, conversions, substitution, answer, reasonableness).
-- Split rows are aligned at `=`. Nothing is clipped at 390 px, and the solutions sit inside their cards. The units are LaTeX with thin spaces.
-- The rest of the page is unchanged since the last PASS (earlier checks of the hero, kartta, rengas, kone and tutki graph carry over). I did not reopen those figures this round.
+- Round 4 delta: rendered the s8 solution (card opened, every box open) from the built page at 390 px and 360 px, and opened the part b steps block at both widths.
+- The SUBSTITUTION row for k is now split into the fraction line and "= 0.25 kPa/K". Every row fits inside its white box at 390 px and 360 px, with nothing clipped.
+- A programmatic check of the s8 solution found no KaTeX element beyond the card edge. There is no horizontal page overflow (the document is exactly as wide as the viewport).
+- Units are LaTeX with thin spaces. Part b reads in order: given, find, principle, reading the graph, formula, conversions, substitution, answer, reasonableness.
+- The rest of the page is unchanged since the last PASS, so the earlier checks of the figures, the opening and the other solutions carry over. I did not reopen them this round.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
