@@ -10,4 +10,4 @@ Tarkistettu: ei vaakavieritystä 360–1920 px (vaalea ja tumma), ei JS-virheit�
 
 Kuvat: `ennen/` ja `jalkeen/` (390 ja 1280 px, vaalea ja tumma, jokainen kohtaus `<leveys>-<vaalea|tumma>-s<1–10>.png`;
 yhteenvetokuvat `yhteenveto-*`). Kuvat otettu ilman Fraunces-fonttia (ei mukana haarassa), joten otsikot ovat oletusserifillä.
-Opettajan hyväksyntä kuville: odottaa.
+Opettajan hyväksyntä kuville: kyllä (opettaja, tässä sessiossa, 2026-12-01: "hyväksyn uudet").
