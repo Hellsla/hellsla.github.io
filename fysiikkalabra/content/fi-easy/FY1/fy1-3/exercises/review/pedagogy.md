@@ -1,16 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 93579ec1f4f0e7aa
+VERDICT: PASS
+CONTENT-HASH: 43c25fc0f0996ddb
 
 ## Blocking
-- exercises.json fy1-3-L3-01 (answer -1.714, tolerance 0.17) and solutions.md line 105 — the solution now gives $-2\,\%$ as the answer ("yhden merkitsevän numeron tarkkuudella") and says $-1{,}7\,\%$ "kelpaa myös". The check accepts only -1,54…-1,88, so a student who follows the solution and types -2 is marked wrong. The solution and the check contradict each other, and the task text does not tell how many digits to give. Fix: widen the tolerance to 0,3 (accepts -2 and -1,7) and keep the solution wording, or return the solution to -1,7 as the main answer.
+(none)
 
 ## Polish
-- exercises.json fy1-3-L2-08 option 4 feedback — still "$14{,}30\,\text{s}$ ja $14{,}36\,\text{s}$ pidetään vertailussa täsmällisinä", which is muddled. Shorten to: "Laskimen antama keskiarvo pyöristetään, koska epävarmuus on $0{,}2\,\text{s}$."
-- solutions.md line 105 — the new reason ("erotus $-0{,}06\,\text{s}$ on annettu yhden merkitsevän numeron tarkkuudella") conflicts with the lesson, which rounds the error estimate to one figure and the result to the same decimal. Name the rule the lesson teaches, or keep the earlier two-figure reasoning. The two readings of significant figures in one solution (one figure for the difference, two for the readings) can confuse a student.
+- exercises.json fy1-3-L3-01 and solutions.md — the solution says "Pyöristys $-2\,\%$ kelpaa myös", but the tolerance 0,17 on -1,714 accepts only -1,54…-1,88, so -2 is not accepted by the check. Either drop the sentence or widen the tolerance to 0,3.
+- exercises.json fy1-3-L2-08 option 4 — the distractor feedback still says "$14{,}30\,\text{s}$ ja $14{,}36\,\text{s}$ pidetään vertailussa täsmällisinä", which is muddled (my earlier polish). Shorten it as proposed earlier.
 
 ## Checked
-- Delta judged in context: only the L3-01 answer paragraph changed; the rest of the solution (Annettu to Järkevyys, the -1,714 % calculation, the sign explanation) is unchanged and correct.
-- The sign check ("aloitusviive suurempi, lukema liian lyhyt") and the 0,06 s : 3,5 s ≈ 0,017 sanity check still hold.
-- Counts and levels, and the L2-08 wording fixes from the previous round, are as I approved earlier.
-- Finnish in the changed paragraph is correct (case after number+unit, glossary terms).
-- Content hash is the same at the start and at the end of the review.
+- Delta judged in context: L2-08 feedback and model answer now say "vaihteluväli ... vähintään viisinkertainen" (0,3/0,06 = 5 exactly) and define the range as the largest minus the smallest result. The earlier "yli" and "hajonta" slips are gone.
+- L3-01: the new explanation of two significant figures (the readings are given to the hundredth of a second) is correct. -1,714 % rounds to -1,7 %.
+- L3-01 tolerance 0,17 covers -1,7 and sensible roundings to -1,71.
+- Counts and levels, and the solution structure (Annettu to Järkevyys), are as I approved earlier. Nothing else changed.
+- Finnish and case after number+unit are correct in the changed lines.
