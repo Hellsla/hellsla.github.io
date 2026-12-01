@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4b435403c5d88a78
-SCOPE: delta numbers,reflow,teacher-figure,wording from ddb9ea3646cc9276 base 5d4ee2361db4
+CONTENT-HASH: 542912f806b1412c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] shared component (not this change) — in the open-exercise captures the expand button at a task's top right overlaps the end of the first text line (e.g. fy2-4 4-17, fy2-7 7-15, fy2-5 5-16) — give the task heading row its own space or right padding in the shared card.
+- [Minor] fy2-7-L3-04 task text — the 9,0 % loss is stated twice in a row — merge into one sentence.
 
 ## Checked
-- fy2-7 captures opened: open-exercises-L3-1280-1 (7-20 Kaava split into three display blocks, Muunnokset), -L2-1280-3 (7-13 Kaava, Muunnokset), -L2-1280-6 (7-15); assets/pics/fy2/fy2-7-sankey.webp opened.
-- Principle, solved form and savings formula read in order; subscripts and fractions legible, nothing clipped. Not every changed row opened.
+- Delta: the diff (L2-06 idealised table wording, L2-10 rewritten to parts a–c, L3-04 added assumption, L2-09/L3-04 solution explanations) judged against captures of the lesson page with every solution open (screenshot.py fy2-7 --lang fi-easy; the exercise packet lists no exercise shots of its own).
+- fy2-7-open-exercises-L2-1280-5.png (7-17 Selitys with 35 % / 48 %), L2-1280-9.png (7-18 sankey, unchanged), L2-1280-11.png (7-20 Fingrid task: Kysytty a–c, Kaava with parts a and c, Sijoitus rows aligned at "=", units upright), L3-1280-4.png (7-22 and the start of 7-23 with the added assumption).
+- No clipping or overflow; no figure changed; part labels a, b, c are consistent across Kysytty, Kaava and Sijoitus.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

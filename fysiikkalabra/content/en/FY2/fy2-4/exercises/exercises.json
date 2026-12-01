@@ -311,7 +311,7 @@
     {
       "id": "fy2-4-L3-01",
       "level": 3,
-      "text": "A factory compares two pumps. The data of their energy-flow diagrams are in the table. An engineer can halve exactly one loss in one pump. Assume that the energy taken by the pump stays the same and that the energy of the halved loss becomes useful energy.\n\nPump B is the worse one, so the engineer proposes halving the largest loss of pump B. Find by calculation which loss should be halved so that the useful energy grows the most. Give the growth of the useful energy in kilojoules and justify the choice with the new efficiencies of both pumps.",
+      "text": "A factory compares two pumps. The data of their energy-flow diagrams are in the table. An engineer can halve exactly one loss in one pump. Assume that the energy taken by the pump stays the same and that the energy of the halved loss becomes useful energy.\n\nPump B is the worse one, so the engineer proposes halving the largest loss of pump B. Find by calculation which loss should be halved so that the useful energy grows the most. The values of both pumps cover the same running time. Give the growth of the useful energy in kilojoules and justify the choice with the useful energy each pump gains, in kilojoules.",
       "kind": [
         "data",
         "reasoning"

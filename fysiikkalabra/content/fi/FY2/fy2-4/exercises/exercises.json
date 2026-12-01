@@ -311,7 +311,7 @@
     {
       "id": "fy2-4-L3-01",
       "level": 3,
-      "text": "Tehtaalla vertaillaan kahta pumppua. Niiden energiavirtakuvioiden tiedot on koottu taulukkoon. Insinööri voi puolittaa tarkalleen yhden häviön yhdessä pumpussa. Oletetaan, että pumpun otettu energia pysyy samana ja että puolitetun häviön energia muuttuu hyötyenergiaksi.\n\nPumppu B on huonompi, joten insinööri ehdottaa pumpun B suurimman häviön puolittamista. Selvitä laskemalla, mikä häviö kannattaa puolittaa, jotta hyötyenergia kasvaa eniten. Anna hyötyenergian kasvu kilojouleina ja perustele valinta kummankin pumpun uusilla hyötysuhteilla.",
+      "text": "Tehtaalla vertaillaan kahta pumppua. Niiden energiavirtakuvioiden tiedot on koottu taulukkoon. Insinööri voi puolittaa tarkalleen yhden häviön yhdessä pumpussa. Oletetaan, että pumpun otettu energia pysyy samana ja että puolitetun häviön energia muuttuu hyötyenergiaksi.\n\nPumppu B on huonompi, joten insinööri ehdottaa pumpun B suurimman häviön puolittamista. Selvitä laskemalla, mikä häviö kannattaa puolittaa, jotta hyötyenergia kasvaa eniten. Kummankin pumpun arvot koskevat samaa käyntiaikaa. Anna hyötyenergian kasvu kilojouleina ja perustele valinta kummankin pumpun saamalla hyötyenergian lisäyksellä kilojouleina.",
       "kind": [
         "data",
         "reasoning"
