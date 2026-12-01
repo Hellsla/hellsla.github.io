@@ -144,3 +144,14 @@ Lista, jonka koordinaattori näytti:
 
 Opettajan vastaus sanatarkasti: "hyväksyn 985 ja hyväksyn 977".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 47–48, docs/hyvaksynnat.md`. Kattaa PR:ien sisällön sellaisena kuin se on hyväksyntähetkellä; myöhempi sisältömuutos tarvitsee uuden hyväksynnän.
+
+### B 2026-12-01 klo 19.1x (Suomen aikaa), koordinaattorin chat
+
+Kysymys, jonka koordinaattori esitti (kohta 2): "Saako FY9-tekijä tehdä #1002:lle (fy9-kaasut) 4. katselmointikierroksen? Korjaukset ovat valmiit ja kaikki katselmoijat PASS, mutta yksi ratkaisurivi (k = (100−50 kPa)/(400−200 K) = 0,25 kPa/K) leikkautuu puhelimessa 9 px. Korjaus jakaa rivin kahtia kolmella kielellä ja visual katsoo uudelleen." Kohta 1 oli kiintiökysymys.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 49 | #1002 | fy9-kaasut, s8 b ratkaisun "Sijoitus"-rivi (fi, en, fi-easy) | Neljäs katselmointikierros vain tähän: rivin jako kahtia, visual-katselmointi kolmella kielellä ja `round.py --finish`. Ei muita muutoksia. |
+
+Opettajan vastaus sanatarkasti: "25 left, may" (kohta 1: 25 % kiintiöstä jäljellä; kohta 2: may = lupa).
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 49, docs/hyvaksynnat.md`.
