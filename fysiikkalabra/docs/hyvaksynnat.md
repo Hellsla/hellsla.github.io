@@ -168,3 +168,14 @@ Lista, jonka koordinaattori näytti:
 
 Opettajan vastaus sanatarkasti: "1 kyllä 2 kyllä 3 ei".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 50–51, docs/hyvaksynnat.md`.
+
+### B 2026-12-01 klo 21.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti PR #1012:n kuvat chatissa (fy1-3 390 px ennen/jälkeen, fy7-5 1280 px sivupaneeli ennen/jälkeen; kaikki kuvat `docs/audits/laajennuspainike/`):
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 52 | #1012 | Tehtäväkortin laajennuspainike, jaettu (`templates/site.css`, `scripts/check_layout.py`, `scripts/test_check_layout.py`) | Otsikkorivi vähintään painikkeen korkuinen, jotta painike ei peitä tehtävätekstiä; uusi bigbtn-tarkistus. Kuvat sellaisinaan kuin PR:ssä. Ei uusia näkyviä tekstejä. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn 1012".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 52, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
