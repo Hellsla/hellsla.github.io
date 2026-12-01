@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f497f75d330ab4b2
+CONTENT-HASH: faa29c956088cf6f
 
 ## Blocking
 
 ## Polish
-- [Minor] Simulaatio — the removed colour note leaves the bars $Q$ and $\Delta U + p\,\Delta V$ distinguished only by their label colours; fine, but the Laskennan selitys could say which colour is which.
-- [Minor] Pysähdy (työ) — previous polish item (substitution before result) unchanged.
+- [Minor] Teoria, second law paragraph — "Verrataan kuuman lähteen ja kylmän ympäristön lämpötilaeroa kuuman lähteen lämpötilaan" is a heavy sentence for S2 readers; the next sentence could say the temperatures are $ and $ (as in the figure), which would tie the new "kelvineinä" sentence to the picture.
 
 ## Checked
-- Delta: sim-390, sim-1280 (colour note removed: layout intact, controls and readout readable), top-390 (new hero), fig-1..6 at 390 (heat engine, heat pump, piston work, pV graph). Pictures show no clipping, labels in LaTeX, arrow widths consistent with the Q1 > W > Q2 reading.
+- Delta (one added sentence "Lämpötilat lasketaan kelvineinä." in the second-law paragraph): theory-1280-1 (paragraph and heat-engine figure side by side, layout intact), stage-selita-390-1 (theory at 390 px), fig-3-390 (heat engine figure: labels in LaTeX, unclipped, arrow widths unchanged).
+- The figure is unchanged (teacher-approved); the sentence fits the paragraph (under 120 words) and adds no plain number or unit.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

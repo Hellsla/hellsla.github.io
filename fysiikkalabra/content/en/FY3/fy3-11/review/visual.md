@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1f52a5b452281342
+CONTENT-HASH: fdd3de0dad45591b
 
 ## Blocking
 
 ## Polish
-- [Minor] Simulation readout before heating — "ΔV = 0,001 l" shows a decimal comma and a value of 0.001 l before any heating; allowed on the canvas and readout, but "0" would read more cleanly at the start.
-- [Minor] fig-5 (V,p graph) — the p axis is labelled Pa and the V axis m³ with no tick numbers; fine as a schematic, but the description should say "schematic, not to scale".
+- [Minor] lesson.md, second-law paragraph — "(both in kelvins)" is correct but a little loose; "(both as temperatures in kelvins)" or "with both temperatures in kelvins" would read more cleanly.
+- [Minor] fig-5 (V,p graph) — the description could say "schematic, not to scale" (carried over from the previous report).
 
 ## Checked
-- Delta: removed sim note line ("Orange: work by the gas…") checked in sim-390, sim-1280 and lab-1280: the controls and readout are intact, no gap, no overflow, no clipping.
-- Pictures approved by the teacher: top-390, intro-1280 (hero), fig-2, fig-3, fig-4, fig-5 (390 px) and theory-1280-1 (piston-work, heat-engine beside their paragraphs; labels legible, arrows distinct, force red).
-- Text delta (lesson.md, inquiry.json) read in theory-1280-1 and lab-1280: units in LaTeX, text fluent. Contact sheets not needed.
+- Delta: the one added phrase "(both in kelvins)" in the second-law paragraph, read in theory-1280-1. The paragraph sits beside the heat-engine figure and the layout is intact (no gap, no clipping, no overlap).
+- heat-engine figure in theory-1280-1 (labels $T_1$, $T_2$, $Q_1$, $Q_2$, $W$ legible, arrows distinct) and fig-5-390 (graph readable, axes carry quantity and unit); both unchanged, teacher-approved.
+- The change is wording only and has no numbers, units or symbols in plain text.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4
