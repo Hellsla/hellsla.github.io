@@ -175,31 +175,31 @@
     },
     {
       "id": "fy9-koe-s2",
-      "title": "Heiluri ja putoamiskiihtyvyys",
+      "title": "Lanka ja sen resistanssi",
       "source": "example",
-      "source_note": "Aineistossa on vaihtelua kuin oikeassa mittauksessa, mutta se ei ole oikea mittaus.",
-      "text": "Opiskelijat ripustavat ohueen lankaan punnuksen, joka on pallon muotoinen. He mittaavat langan pituuden $L$ mittanauhalla. Pituus mitataan ripustuspisteestä punnuksen yläpintaan. Punnusta vedetään vain vähän sivuun. Sitten sekuntikellolla mitataan, kuinka kauan kymmenen heilahdusjaksoa kestää. Tämä aika on $t_{10}$. Mittaus tehdään kuudella langan pituudella.\n\n| $L\\ (\\text{m})$ | $t_{10}\\ (\\text{s})$ |\n|---|---|\n| $0{,}200$ | $9{,}33$ |\n| $0{,}350$ | $12{,}08$ |\n| $0{,}500$ | $14{,}42$ |\n| $0{,}650$ | $16{,}41$ |\n| $0{,}800$ | $18{,}08$ |\n| $0{,}950$ | $19{,}72$ |",
+      "source_note": "Aineistossa on mittauksen tapaista vaihtelua, mutta se ei ole oikea mittaus.",
+      "text": "Opiskelijat selvittävät konstantaanilangan resistiivisyyden. Langan halkaisija on mitattu mikrometrillä: $d = 0{,}50\\,\\text{mm}$. Lanka venytetään mittanauhan viereen. Langan resistanssi $R$ mitataan virtamittarilla ja jännitemittarilla kuudella eri pituudella $L$. Pituus on langan päihin kiinnitettyjen pihtien välinen matka.\n\n| $L\\ (\\text{m})$ | $R\\ (\\Omega)$ |\n|---|---|\n| $0{,}200$ | $0{,}91$ |\n| $0{,}400$ | $1{,}38$ |\n| $0{,}600$ | $1{,}93$ |\n| $0{,}800$ | $2{,}39$ |\n| $1{,}000$ | $2{,}92$ |\n| $1{,}200$ | $3{,}38$ |",
       "parts": [
         {
           "id": "a",
           "kind": "word",
           "points": 2,
-          "text": "Miksi opiskelijat mittaavat kymmenen heilahdusjakson keston eivätkä yhden jakson kestoa?",
+          "text": "Miksi mittaukseen valittiin konstantaanilanka eikä kuparilanka?",
           "hints": [
-            "Käsin ajanotto ei ole tarkkaa. Mitä tapahtuu ajanoton virheen osuudelle, kun mitattava aika on pitkä?",
-            "Vertaa kellon käynnistyksen ja pysäytyksen virhettä yhden jakson kestoon ja kymmenen jakson kestoon. Kumpaan virhe on suurempi osa?",
-            "Jaksonaika saadaan näin: $T = \\dfrac{t_{10}}{10}$. Mitä tämä jakolasku tekee ajanoton virheelle?"
+            "Vertaa konstantaanin ja kuparin resistiivisyyksiä. Kummalla langalla resistanssi on suurempi, kun pituus ja paksuus ovat samat?",
+            "Mittauksessa on myös pihtien ja johtojen kosketusresistanssi (liitoskohtien oma pieni resistanssi) sekä mittarien erotuskyky (pienin muutos, jonka mittari vielä näyttää). Kuinka suuri langan resistanssin pitää olla, jotta ne eivät hallitse tulosta?",
+            "Lanka lämpenee, kun virta kulkee. Mitä lämpeneminen tekisi lukemille, jos aineen resistiivisyys riippuisi paljon lämpötilasta?"
           ],
           "criteria": [
             {
-              "key": "error_sources",
+              "key": "conclusion",
               "points": 1,
-              "detail": "Kun aika otetaan käsin, kello käynnistyy ja pysähtyy noin $0{,}2\\,\\text{s}$ liian myöhään tai liian aikaisin. Se on suuri osa yhden jakson ajasta."
+              "detail": "Konstantaanin resistiivisyys on noin $5\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$, noin 30 kertaa kuparin. Siksi $0{,}2$–$1{,}2\\,\\text{m}$ pitkän langan resistanssi on muutaman ohmin. Se on selvästi suurempi kuin kosketusresistanssi ja mittarin erotuskyky. Kuparilangalla resistanssi olisi vain noin $0{,}02$–$0{,}1\\,\\Omega$."
             },
             {
-              "key": "uncertainty",
+              "key": "assumptions",
               "points": 1,
-              "detail": "Sama ajanoton epävarmuus jakautuu kymmenelle jaksolle. Siksi jaksonajan suhteellinen epävarmuus on kymmenesosa."
+              "detail": "Konstantaanin resistiivisyys muuttuu lämpötilan mukana hyvin vähän. Virran aiheuttama lämpeneminen ei siis muuta lukemia. Kuparilangalla lämpeneminen muuttaisi resistanssia enemmän."
             }
           ]
         },
@@ -207,15 +207,15 @@
           "id": "b",
           "kind": "graph",
           "points": 5,
-          "text": "Piirrä aineistosta kuvaaja, jonka pisteet asettuvat suoralle. Sovita kuvaajaan suora.",
+          "text": "Piirrä aineistosta kuvaaja ja sovita siihen suora.",
           "hints": [
-            "Jaksonaika ei ole suoraan verrannollinen pituuteen. Miten $T$:n ja $L$:n yhteyden voi muuttaa suoran yhtälöksi?",
-            "Heilurille $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$. Tässä $l$ on heilurin pituus. Muokkaa lauseke muotoon $y = kl$. Tässä $y$ on jokin $T$:n lauseke. Mittauksessa $L$ on $l$:n arvio.",
-            "Laske jokaisesta mittauksesta ensin $T = \\dfrac{t_{10}}{10}$. Laske sitten valitsemasi $y$. Merkitse pisteet kuvaajaan. Sovita suora niin, että pisteitä jää suoran kummallekin puolelle."
+            "Resistanssi riippuu langan pituudesta, poikkipinta-alasta ja aineesta. Mikä näistä muuttui mittauksessa?",
+            "Lauseke $R = \\rho\\dfrac{L}{A}$ on $L$:n lineaarinen funktio, kun $\\rho$ ja $A$ pysyvät samoina: kuvaaja on suora, jonka kulmakerroin on $\\dfrac{\\rho}{A}$. Mitkä suureet kuuluvat akseleille?",
+            "Merkitse pisteet ja sovita suora niin, että pisteitä jää suoran molemmin puolin."
           ],
           "criteria": [
             {
-              "text": "Valitsee akseleille suureet $L$ ja $T^2$. Perustelee valinnan heilurin jaksonajan lausekkeella $T = 2\\pi\\sqrt{\\tfrac{l}{g}}$.",
+              "text": "Valitsee akseleille suureet $L$ ja $R$. Perustelee valinnan lausekkeella $R = \\rho\\tfrac{L}{A}$: kun $\\rho$ ja $A$ ovat vakioita, $R$ on $L$:n lineaarinen funktio eli kuvaaja on suora.",
               "tag": "transfer",
               "points": 2
             },
@@ -226,12 +226,12 @@
             {
               "key": "graph_points",
               "points": 1,
-              "detail": "Jaksonajat on laskettu $T = \\tfrac{t_{10}}{10}$ ja korotettu toiseen potenssiin."
+              "detail": "Kuusi mittauspistettä on merkitty taulukon arvoilla."
             },
             {
               "key": "graph_fit",
               "points": 1,
-              "detail": "Pisteisiin on sovitettu suora. Suoraa ei ole pakotettu kulkemaan origon kautta."
+              "detail": "Pisteisiin on sovitettu suora, jota ei ole pakotettu origon kautta."
             }
           ]
         },
@@ -239,27 +239,27 @@
           "id": "c",
           "kind": "calc",
           "points": 5,
-          "text": "Määritä kuvaajasta putoamiskiihtyvyys.",
+          "text": "Määritä kuvaajasta langan resistiivisyys.",
           "hints": [
-            "Mitä heilurin lausekkeen suuretta kuvaajan kulmakerroin vastaa? Missä $g$ on siinä?",
-            "Suoralle $y = kL + b$ pätee $k = \\dfrac{4\\pi^2}{g}$. Tässä $y$ on se suure, jonka valitsit b-kohdassa. Suora ei välttämättä kulje origon kautta. Kulmakerroin kuitenkin ratkaisee $g$:n.",
-            "Lue suoralta kaksi pistettä, jotka ovat kaukana toisistaan. Laske $k = \\dfrac{\\Delta y}{\\Delta L}$. Käytä suoran pisteitä, ei välttämättä mittauspisteitä."
+            "Mitä suuretta suoran kulmakerroin vastaa lausekkeessa $R = \\rho\\dfrac{L}{A}$?",
+            "Suoralle $R = kL + b$ pätee $k = \\dfrac{\\rho}{A}$. Poikkipinta-ala on ympyrän ala $A = \\dfrac{\\pi d^2}{4}$. Muunna halkaisija metreiksi.",
+            "Lue suoralta kaksi pistettä, jotka ovat kaukana toisistaan. Laske $k = \\dfrac{\\Delta R}{\\Delta L}$. Käytä suoran pisteitä, älä välttämättä mittauspisteitä."
           ],
           "answer": {
-            "value": 9.81,
-            "unit": "m/s²",
+            "value": 4.89e-07,
+            "unit": "Ω·m",
             "tolerance": 0.03
           },
           "criteria": [
             {
               "key": "graph_read",
               "points": 1,
-              "detail": "Kulmakerroin on luettu suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan: $k \\approx 4{,}03\\,\\tfrac{\\text{s}^2}{\\text{m}}$."
+              "detail": "Kulmakerroin on luettu suoralta kahdesta kaukana toisistaan olevasta pisteestä: $k \\approx 2{,}49\\,\\tfrac{\\Omega}{\\text{m}}$."
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$k = \\dfrac{4\\pi^2}{g}$, josta $g = \\dfrac{4\\pi^2}{k}$"
+              "detail": "$k = \\dfrac{\\rho}{A}$, josta $\\rho = kA = k\\,\\dfrac{\\pi d^2}{4}$"
             },
             {
               "key": "calculation",
@@ -268,12 +268,12 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$g \\approx 9{,}8\\,\\text{m/s}^2$ tai $9{,}81\\,\\text{m/s}^2$. Yksikkö on johdettu kulmakertoimen yksiköstä."
+              "detail": "$\\rho \\approx 4{,}9\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$. Vastauksessa on kaksi merkitsevää numeroa, koska halkaisija on annettu kahdella. Yksikkö on johdettu: $\\tfrac{\\Omega}{\\text{m}}\\cdot\\text{m}^2$."
             },
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "Tulosta verrataan arvoon $9{,}81\\,\\text{m/s}^2$."
+              "detail": "Tulosta verrataan arvoon $5{,}0\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$, joka on luvun *Resistanssi ja Ohmin laki* taulukossa."
             }
           ]
         },
@@ -281,41 +281,40 @@
           "id": "d",
           "kind": "word",
           "points": 4,
-          "text": "Sovitettu suora ei kulje origon kautta. Selitä, mistä tämä johtuu. Arvioi, vaikuttaako se c-kohdan tulokseen.",
+          "text": "Sovitettu suora ei kulje origon kautta. Selitä, miksi näin on. Arvioi myös, vaikuttaako tämä c-kohdan tulokseen.",
           "hints": [
-            "Mistä mihin heilurin pituus pitäisi mitata? Mihin kohtaan se mitattiin tässä kokeessa?",
-            "Merkitse oikeaa pituutta $l$ ja mitattua pituutta $L$. Kirjoita, miten ne liittyvät toisiinsa punnuksen säteen $r$ avulla.",
-            "Sijoita yhteys lausekkeeseen $T^2 = \\dfrac{4\\pi^2}{g}\\,l$. Vertaa tulosta suoraan $T^2 = kL + b$. Mikä suoran luvuista muuttuu ja mikä ei?"
+            "Mitä mittari näyttää, kun langan pituus lähestyy nollaa? Mitä muuta virtapiirissä on kuin lanka?",
+            "Pihtien ja johtojen kosketukset ovat sarjassa langan kanssa. Miten sarjaan kytketyt resistanssit yhdistyvät?",
+            "Kirjoita mitattu resistanssi muodossa $R = R_0 + \\rho\\dfrac{L}{A}$. Vertaa sitä suoraan $R = kL + b$. Mikä suoran luvuista muuttuu ja mikä ei?"
           ],
           "criteria": [
             {
               "key": "graph_read",
               "points": 1,
-              "detail": "Suora leikkaa $L$-akselin noin kohdassa $L \\approx -1{,}5\\,\\text{cm}$. Pystyakselilla suora kulkee noin arvon $0{,}06\\,\\text{s}^2$ kautta."
+              "detail": "Suora leikkaa $R$-akselin noin arvossa $0{,}4\\,\\Omega$, vaikka hyvin lyhyen langan resistanssin pitäisi olla lähes nolla."
             },
             {
               "key": "error_sources",
               "points": 2,
-              "detail": "Heilurin pituus on ripustuspisteestä punnuksen keskipisteeseen. $L$ on kuitenkin mitattu punnuksen yläpintaan. Siksi jokainen pituus on punnuksen säteen verran liian lyhyt. Virhe on systemaattinen."
+              "detail": "Pihtien ja johtojen kosketusresistanssi on sarjassa langan kanssa. Se on yhtä suuri jokaisessa mittauksessa, joten se lisää jokaiseen $R$:ään saman vakion. Virhe on systemaattinen eli se on joka mittauksessa samanlainen ja samansuuntainen."
             },
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Virhe on joka mittauksessa yhtä suuri. Se siirtää suoraa, mutta ei muuta kulmakerrointa. Siksi kulmakertoimesta laskettu $g$ on luotettava. Yksittäisistä pisteistä laskettu $g$ olisi liian pieni."
+              "detail": "Vakiosuuruinen lisä siirtää suoraa ylös, mutta kulmakerroin ei muutu. Siksi kulmakertoimesta laskettu $\\rho$ on luotettava. Yksittäisestä suhteesta $\\tfrac{R}{L}$ laskettu $\\rho$ olisi liian suuri."
             }
           ]
         }
       ],
       "skills": [
-        "fy1-4",
-        "fy1-3",
-        "fy5-9"
+        "fy6-3",
+        "fy1-4"
       ],
       "links": {
         "experiment": "fy1-3",
         "graph": "fy1-4",
-        "transfer": "fy5-9",
-        "math": "fy5-9",
+        "transfer": "fy6-3",
+        "math": "fy6-3",
         "communication": "fy1-4"
       }
     },
