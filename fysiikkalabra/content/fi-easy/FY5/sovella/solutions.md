@@ -21,7 +21,7 @@ Painot ovat pystysuoria ja akseli on vaakasuora. Siksi varsi on painon vaakasuor
 **Kaava:** $$\begin{aligned} M &= Fr,\quad F = mg \\ M_\text{max} &= m g r_\text{max} + m_\text{p} g r_\text{p} - m_\text{v} g r_\text{v} \\ m g r_\text{max} &= M_\text{max} + m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p} \\ m &= \dfrac{M_\text{max} + m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p}}{g r_\text{max}} \end{aligned}$$
 **Muunnokset:** $M_\text{max} = 600\,\text{kNm} = 600\,000\,\text{Nm}$
 **Sijoitus:** $m_\text{p} g r_\text{p} = 4000\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \cdot 12\,\text{m} = 470\,880\,\text{Nm}$ ja $m_\text{v} g r_\text{v} = 9000\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \cdot 10\,\text{m} = 882\,900\,\text{Nm}$. Kuorman momentti saa siis olla $600\,000\,\text{Nm} + 882\,900\,\text{Nm}$ $- 470\,880\,\text{Nm}$ $= 1\,012\,020\,\text{Nm}$. Siitä saadaan $m = \dfrac{1\,012\,020\,\text{Nm}}{9{,}81\,\text{m/s}^2 \cdot 40\,\text{m}} = 2579\,\text{kg}$
-**Vastaus:** $m \approx 2{,}6\,\text{t}$. Vastauksessa on kaksi merkitsevää numeroa, kuten nosturin tiedoissa.
+**Vastaus:** $m \approx 2{,}5\,\text{t}$. Kuorma saa olla enintään $2579\,\text{kg}$. Siksi vastaus pyöristetään alaspäin kahteen merkitsevään numeroon: $2{,}6\,\text{t}$ ylittäisi rajan (kokonaismomentti $608\,\text{kNm}$).
 **Järkevyys:** Ilman kuormaa kokonaismomentti on $$\begin{aligned} &882{,}9\,\text{kNm} - 470{,}9\,\text{kNm} \\ &= 412\,\text{kNm} \end{aligned}$$ vastapainon suuntaan. Raja ei siis ylity tyhjälläkään nosturilla. Kärjen kuorma on pienempi kuin kuorma, jonka nosturi kantaa lähempänä tornia. Näin on myös nosturien kuormakaavioissa.
 
 ### c)
@@ -31,7 +31,7 @@ Painot ovat pystysuoria ja akseli on vaakasuora. Siksi varsi on painon vaakasuor
 
 *Tyhjä nosturi.* Ilman kuormaa kokonaismomentti osoittaa vastapainon suuntaan. Nyt se on $412\,\text{kNm}$. Kahden tonnin lisäys kasvattaa sitä $$\begin{aligned} &2000\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \cdot 10\,\text{m} \\ &= 196{,}2\,\text{kNm} \end{aligned}$$. Kokonaismomentti on silloin $608\,\text{kNm}$. Se ylittää rajan $600\,\text{kNm}$. Torni kuormittuu liikaa vastapainon puolella aina, kun koukussa ei ole kuormaa.
 
-*Kuinka paljon voisi lisätä.* Tyhjällä nosturilla rajaan on varaa $$600\,\text{kNm} - 412\,\text{kNm} = 188\,\text{kNm}$$. Vastapainoa voi siis lisätä enintään $$\begin{aligned} &188\,000\,\text{Nm} : (9{,}81\,\text{m/s}^2 \cdot 10\,\text{m}) \\ &\approx 1{,}9\,\text{t} \end{aligned}$$. Silloin kärjen suurin kuorma olisi $$1200\,\text{kNm} : 392{,}4\,\text{m}^2/\text{s}^2 \approx 3{,}1\,\text{t}$$.
+*Kuinka paljon voisi lisätä.* Tyhjällä nosturilla rajaan on varaa $$600\,\text{kNm} - 412\,\text{kNm} = 188\,\text{kNm}$$. Vastapainoa voi siis lisätä enintään $$\begin{aligned} &188\,000\,\text{Nm} : (9{,}81\,\text{m/s}^2 \cdot 10\,\text{m}) \\ &\approx 1{,}9\,\text{t} \end{aligned}$$. Silloin kärjen suurin kuorma olisi $$1200\,\text{kNm} : 392{,}4\,\text{m}^2/\text{s}^2 \approx 3{,}0\,\text{t}$$.
 
 *Johtopäätös.* Ehdotus ei käy sellaisenaan. Tehtävän mallissa vastapaino mitoitetaan niin, että raja ei ylity tyhjällä eikä täysin kuormatulla nosturilla. Kahden tonnin sijaan vastapainoa voisi lisätä enintään noin $1{,}9\,\text{t}$. Nostokykyä ei voi kasvattaa siitä enempää ilman tukevampaa tornia.
 
@@ -105,7 +105,7 @@ Tasaisella kääntämisellä ei ole nostotyössä juuri merkitystä. Äkillinen 
 
 ### Hyväksytään myös
 - a- ja b-kohdan momentit voi laskea massan ja etäisyyden tuloina ilman putoamiskiihtyvyyttä, kun $g$ supistuu. Silloin b-kohdassa raja pitää muuttaa samaan muotoon: $$\begin{aligned} &600\,000\,\text{Nm} : 9{,}81\,\text{m/s}^2 \\ &\approx 61\,160\,\text{kg}\cdot\text{m} \end{aligned}$$.
-- b-kohdassa vastaukset $2{,}6\,\text{t}$ ja $2580\,\text{kg}$ hyväksytään.
+- b-kohdassa vastaukset $2{,}5\,\text{t}$, $2500\,\text{kg}$ ja $2579\,\text{kg}$ hyväksytään.
 - e-kohdassa kulman saa myös piirtämällä voimat mittakaavaan, kun normaalikiihtyvyys on laskettu oikein. Vastaukseksi hyväksytään $0{,}6^\circ$.
 
 ### Yleisiä virheitä

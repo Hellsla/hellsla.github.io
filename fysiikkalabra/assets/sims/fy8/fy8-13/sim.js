@@ -34,7 +34,6 @@ new p5((p) => {
     const l4 = p.createElement('label').parent(controls); p.createSpan(__('nopeus')).parent(l4); selSpeed = p.createSelect().parent(l4);
     selSpeed.option(__('hidas'), '1'); selSpeed.option(__('normaali'), '3'); selSpeed.option(__('nopea'), '10'); selSpeed.selected('3');
     for (const ev of ['input', 'change']) slT.elt.addEventListener(ev, () => { t = Number(slT.value()); running = false; });
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { r: { input: slR.elt, unit: 'm' }, x: { input: slX.elt, unit: 'mm' }, t: { input: slT.elt, unit: 'min' } },

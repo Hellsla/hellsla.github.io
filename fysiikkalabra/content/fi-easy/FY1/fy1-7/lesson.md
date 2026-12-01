@@ -8,7 +8,7 @@
 
 ## Ydinajatus
 
-Kappaleen massa $m$ kertoo, kuinka paljon ainetta kappaleessa on. Massan yksikkö on kilogramma. Tilavuus $V$ kertoo, kuinka suuren tilan kappale vie. Tilavuuden SI-yksikkö on kuutiometri ($\text{m}^3$). Kaksi samankokoista kappaletta voivat olla eripainoisia, jos ne ovat eri ainetta. Kymmenen kuutiosenttimetrin mäntykuutio on kevyt. Alumiinikuutio on selvästi raskaampi. Rautakuutio on raskain.
+Kappaleen massa $m$ kertoo, kuinka paljon ainetta kappaleessa on. Massan yksikkö on kilogramma. Tilavuus $V$ kertoo, kuinka suuren tilan kappale vie. Tilavuuden SI-yksikkö on kuutiometri ($\text{m}^3$). Kaksi samankokoista kappaletta voivat olla massaltaan erisuuria, jos ne ovat eri ainetta. Kymmenen kuutiosenttimetrin mäntykuutio on kevyt. Alumiinikuutio on selvästi raskaampi. Rautakuutio on raskain.
 
 <svg data-fig="cubes" data-style="house" viewBox="0 0 600 372" role="img" aria-label="Kaavakuva: kolme yhtä suurta kuutiota ovat mäntyä, alumiinia ja rautaa. Jokaisen kuution tilavuus on 10 cm³. Kuutiot ovat samankokoiset, mutta niiden massat ovat 5,0 g, 27 g ja 79 g. Vaakapylväät kuvaavat massaa, ja niiden pituudet ovat mittakaavassa. Rautakuution pylväs on yli kymmenen kertaa niin pitkä kuin mäntykuution pylväs." style="max-width:100%;font-size:24px">
   <defs><pattern id="fy17-grain" width="14" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#a97a35"/><circle cx="10" cy="8" r="1" fill="#a97a35"/></pattern><linearGradient id="fy17-pine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#d9b26a"/></linearGradient></defs>

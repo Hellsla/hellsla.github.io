@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c1ca060ba10bd4ef
+CONTENT-HASH: 792cce79689fef67
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] fy1-s1-graph — the blue "ramppi" label sits right on the lowest points near the axis; moving it a little up/right would give it air. Not blocking.
+- [Minor] fy1-s1-graph (a) — the label "ramp" sits on the dashed guides and grid lines and the $v$ = fraction label crosses a vertical grid line; give both labels a white background or move them clear of the lines.
+- [Minor] fy1-s2 lab report blockquote — the bold-headed lines (Research question … Conclusion) run together without spacing at 390 px; a little space between them would make the report easier to scan.
+
 
 ## Checked
-- Full review, fi. contact-1.png; page-390-4 (1 b) Vastaus/Järkevyys, 1 c)), page-390-11 (2 b) Kaava, Sijoitus: the new aligned Kaava blocks); fig-1-390 (fy1-s1-graph: labelled axes with units, ramp points distinct, fitted line, read-off points dashed).
-- The aligned Kaava blocks (1 b, 2 b) render with `=` aligned, fractions in display size, nothing clipped, labels not detached; the Sijoitus chains below keep their own aligned rows.
-- Not opened: the 1280 px parts and stage captures (same content in other states).
+- Captures from content/fi/FY1/sovella/review/shots (current for the Finnish hash own; this language has no captures of its own): fig-1-390, page-1280-2/3, stage-fy1-s1-390-1/3, stage-fy1-s2-390-1. Tables, aligned Kaava/Sijoitus blocks, units in LaTeX, tasks and solutions readable; no clipping.
+- Text of this language read in the packet (tasks.json, solutions.md); no plain numbers with units.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

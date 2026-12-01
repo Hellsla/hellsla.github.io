@@ -34,7 +34,6 @@ new p5((p) => {
     selK.option(__('sarja'), 'sarja'); selK.option(__('rinnan'), 'rinnan'); selK.selected('sarja');
     const l5 = p.createElement('label').parent(controls); p.createSpan(__('nopeus')).parent(l5); selV = p.createSelect().parent(l5);
     selV.option(__('hidas'), '5'); selV.option(__('normaali'), '15'); selV.option(__('nopea'), '60'); selV.selected('15');
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({

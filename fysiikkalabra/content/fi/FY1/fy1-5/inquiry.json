@@ -46,20 +46,20 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 1: kuvaajan muoto",
-      "prompt": "Kärry lähtee nollakohdasta ja liikkuu tasaisesti nopeudella $2{,}0\\,\\text{m/s}$. Millainen on sen $(t, s)$-kuvaaja, kun aika $t$ on vaaka-akselilla ja paikka $s$ pystyakselilla?",
+      "prompt": "Kärry lähtee nollakohdasta ja liikkuu tasaisesti nopeudella $2{,}0\\,\\text{m/s}$. Aika $t$ on vaaka-akselilla ja paikka $s$ pystyakselilla. Simulaatio piirtää kärryn paikat mallin laskemina hetkillä $0$, $2{,}0\\,\\text{s}$, $4{,}0\\,\\text{s}$ ja $6{,}0\\,\\text{s}$. Missä pisteet ovat?",
       "choices": [
         {
-          "text": "Vaakasuora suora, koska nopeus ei muutu.",
-          "feedback": "Mallin arvot kumoavat tämän: paikka kasvaa $2{,}0\\,\\text{m}$ jokaisessa sekunnissa, esimerkiksi hetkellä $4{,}0\\,\\text{s}$ se on $8{,}0\\,\\text{m}$. Vaakasuora viiva kuvaisi kappaletta, joka pysyy paikallaan."
+          "text": "Suoralla, joka leikkaa $s$-akselin kohdassa $s > 0$, koska kärry on jo liikkeessä, kun aika alkaa.",
+          "feedback": "Mallin arvot kumoavat tämän: hetkellä $0$ kärry on nollakohdassa, joten $s = 0$ ja suora alkaa origosta. Se, että kärry liikkuu, näkyy suoran jyrkkyytenä eli nopeutena $2{,}0\\,\\text{m/s}$, ei alkupaikkana."
         },
         {
-          "text": "Nouseva suora, joka kulkee origon kautta.",
+          "text": "Täsmälleen suoralla, joka kulkee origon kautta.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: paikka on $2{,}0\\,\\text{m/s} \\cdot t$, esimerkiksi $4{,}0\\,\\text{m}$ hetkellä $2{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{m}$ hetkellä $4{,}0\\,\\text{s}$. Aika kaksinkertaistuu ja paikka kaksinkertaistuu, joten pisteet ovat suoralla, joka lähtee origosta."
+          "feedback": "Mallin arvot tukevat tätä: paikka on $2{,}0\\,\\text{m/s} \\cdot t$, esimerkiksi $4{,}0\\,\\text{m}$ hetkellä $2{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{m}$ hetkellä $4{,}0\\,\\text{s}$. Aika kaksinkertaistuu ja paikka kaksinkertaistuu, joten pisteet ovat suoralla, joka lähtee origosta. Oikean mittauksen pisteet poikkeaisivat suorasta hieman."
         },
         {
-          "text": "Ylöspäin kaareutuva käyrä, koska matka kasvaa koko ajan.",
-          "feedback": "Mallin arvot kumoavat tämän: paikka kasvaa saman verran, $2{,}0\\,\\text{m}$, jokaisessa sekunnissa, joten kuvaaja ei kaareudu. Matka kasvaa koko ajan, mutta tasaisesti. Kaareutuva käyrä tarkoittaisi, että nopeus muuttuu."
+          "text": "Lähellä suoraa mutta ei täsmälleen sillä, koska mittaus ei ole koskaan täydellinen.",
+          "feedback": "Mallin arvot kumoavat tämän: malli laskee paikat täsmälleen, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$, joten pisteet ovat täsmälleen suoralla. Hajontaa on vasta oikeassa mittausaineistossa, josta on esimerkki Tutki-osassa."
         }
       ],
       "justify": true,
@@ -231,6 +231,33 @@
         "Sanoin, että osamäärä $\\Delta s : t$ on nopeus.",
         "Mainitsin, että arvot ovat mallin arvoja."
       ]
+    },
+    {
+      "id": "aineisto",
+      "stage": "tutki",
+      "type": "interpret",
+      "source": "example",
+      "title": "Aineisto: kärryn paikka mitattuna",
+      "text": "Oppilas mittasi kärryn paikan mittanauhalla ja ajan sekuntikellolla (esimerkkiaineisto, ei oikea koe). Kärry liikkui suoralla radalla tasaisesti.\n\n| $t$ (s) | 0 | 1,0 | 2,0 | 3,0 | 4,0 | 5,0 |\n|---|---|---|---|---|---|---|\n| $s$ (m) | 0,4 | 0,9 | 1,5 | 1,9 | 2,5 | 2,8 |\n\nPiirrä pisteet $(t, s)$-koordinaatistoon ja sovita niihin suora. Lue suoralta nopeus ja alkupaikka.",
+      "question": {
+        "type": "choice",
+        "prompt": "Mitä taulukosta voi päätellä?",
+        "choices": [
+          {
+            "text": "Pisteet ovat suunnilleen suoralla: nopeus on noin $0{,}5\\,\\text{m/s}$ ja alkupaikka noin $0{,}4\\,\\text{m}$, joten paikka ei ole verrannollinen aikaan.",
+            "correct": true,
+            "feedback": "Oikein. Hetkistä $1{,}0\\,\\text{s}$ ja $5{,}0\\,\\text{s}$ saadaan $\\Delta s = 1{,}9\\,\\text{m}$ ja $\\Delta t = 4{,}0\\,\\text{s}$, joten $v \\approx 0{,}5\\,\\text{m/s}$, ja suora leikkaa $s$-akselin noin kohdassa $0{,}4\\,\\text{m}$. Osamäärä $s : t$ pienenee ($0{,}90$, $0{,}75$, $0{,}63$, $0{,}63$ ja $0{,}56\\,\\text{m/s}$), joten paikka ei ole suoraan verrannollinen aikaan. Pisteet poikkeavat suorasta mittausepävarmuuden takia."
+          },
+          {
+            "text": "Pisteet eivät ole täsmälleen suoralla, joten liike ei ole tasaista.",
+            "feedback": "Mittauspisteet poikkeavat yleensä hieman suorasta mittausepävarmuuden takia. Pisteet ovat silti suunnilleen suoralla, joten tasaisen liikkeen malli sopii. Täsmälleen suoralla ovat vain mallin laskemat arvot."
+          },
+          {
+            "text": "Osamäärä $s : t$ on suunnilleen sama joka rivillä, joten paikka on verrannollinen aikaan ja nopeus on noin $0{,}6\\,\\text{m/s}$.",
+            "feedback": "Osamäärä ei ole sama: se pienenee tasaisesti $0{,}90\\,\\text{m/s}$:sta $0{,}56\\,\\text{m/s}$:iin. Tämä ei ole satunnaista hajontaa vaan seuraa alkupaikasta $s_0 \\approx 0{,}4\\,\\text{m}$."
+          }
+        ]
+      }
     },
     {
       "id": "teoria-osa",
