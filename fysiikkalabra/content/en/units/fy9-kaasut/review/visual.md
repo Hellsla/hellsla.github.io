@@ -1,21 +1,22 @@
-VERDICT: FAIL
-CONTENT-HASH: c4f90d93510a1354
+VERDICT: PASS
+CONTENT-HASH: b41b4699c462d600
 
 ## Blocking
-- [Major] figure `kone` (unit.md:199–207), also Sovella hints and `sovella/solutions.md` — the work is labelled $W_\text{g}$ ("W_g = 350 J"), but the surrounding text, the formula section and the derivation call the same quantity $W_\text{k}$ — two symbols for one quantity on one page, and the figure sits right beside the derivation that uses $W_\text{k}$ — the student cannot tell whether $W_\text{g}$ is a new quantity — use one symbol throughout: change the figure label (and the hint 2 and solution text of "The piston rises", "W_g = p(V_2 − V_1)") to $W_\text{k}$, or rename everywhere. Update the figure's aria-label to match.
+(none)
 
 ## Polish
-- [Minor] `fy9-kaasut-s3-extra` — the grey note "extreme lines: −265 and −294 °C" sits on the dashed lines and starts over the "40" tick label — move it to the empty area at the lower right or above the lines.
-- [Minor] `fy9-kaasut-s6-pysty` — the aria-label says $\overline{N}$ is as large as $\overline{F}_\text{p}$, but N is drawn about 12 % shorter, and the two arrows are not on one line; draw them equal and collinear (or say "schematic").
-- [Minor] `rengas` bar chart — "Δp = 230" and "Δp = 185" carry no unit inside the bars, only on the axis; add $\text{kPa}$ or a short note.
-- [Minor] `fy9-kaasut-s3-graph` — the "(0; 37.7)" label crowds the axis-break mark and the circled point; place it to the right of the point.
-- [Minor] "Read the graph: work done by a gas" — a small black arrow above the line has no label or explanation; add one or remove it.
+- [Minor] fig `rengas` (selita-390-2) — the bar labels "$\Delta p = 230$" and "$\Delta p = 185$" have no unit inside the figure; the unit is only on the axis. Write "$\Delta p = 230\,\text{kPa}$" if the bar has room, or keep as is since the axis carries the unit.
+- [Minor] fig `kartta` (selita-390-1/2) — row text is small at 390 px (about 11–12 px); legible, but the "→ pressure" lines and the formula pills are the smallest type on the page. Consider a larger label size when the figure is next edited.
+- [Minor] fig `kartta` — "1st law" against "first law" in the text and the formula name; write "first law" for one voice.
+- [Minor] stage tutki graph (fy3-10 figure, tutki-390-1) — tick numbers are small at 390 px, and the caption "Example data." is plain text on a grey line; acceptable, a larger tick size would help.
+- [Minor] fig `kone` — the labels $Q_1$ and $W_\text{k}$ sit beside the arrows rather than on them; fine, but $Q_1$ and $Q_2$ are at different offsets from their arrows (visual rhythm only).
 
 ## Checked
-- contact-1, 2, 3, 4, 5 (all stages at 390 and 1280 px triaged); top-390, intro-390-1, intro-1280 (hero: restrained, subject in the middle third, no text).
-- selita-390-1/2/4/5 and selita-1280-4: the recognition chart `kartta`, the bar chart `rengas`, the engine diagram `kone`, the formula cards, the "Stop and think" boxes, the opened derivation. Readable, nothing clipped.
-- sovella-390-2 (graph task); stage exercises 390 and teacher 390 and 1280 on the contact sheets.
-- The four Sovella figures (`s3-graph`, `s3-extra`, `s6-vaaka`, `s6-pysty`) are in the exercise solutions, which are closed in the captures. I rendered them myself from the built preview with KaTeX (a clone into a test page, not a page capture) and judged them from that.
+- Contact sheets 1–5 (contact-6 not needed: teacher 1280 shots seen in contact-4 context); top-390, intro-1280, intro in contact-1.
+- Opened full size: selita-390-1, -2, -4, -5 (kartta, rengas, equations, kone), tutki-390-1 (graph, hints), top-390.
+- Hero: flat style, garage, car, thermometer in the middle third; reads at 390 px and 1280 px.
+- Examples, exercises, tarkista, teacher notes at 390 and 1280 via contact sheets: no clipping or overflow; open solutions sit inside their cards; display equations and aligned rows readable.
+- Not covered by these captures: the sovella figures (`fy9-kaasut-s3-graph`, `-s3-extra`, `-s6-vaaka`, `-s6-pysty`) live in the Sovella solutions (own review); I judged them from the inventory text only, not by looking, so they are not part of this verdict. No fig-N-390 captures exist in the set.
 
 ## Scores
-illustrations 3 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4
