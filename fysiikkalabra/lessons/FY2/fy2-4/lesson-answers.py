@@ -26,6 +26,7 @@ a["inq-koe1-Eo-20s"] = 60000 * 20                         # conclusion: t = 20 s
 a["inq-koe1-Ea-20s"] = 0.25 * 60000 * 20                  # E_a = 300 000 J = 300 kJ
 a["inq-koe1-Pa"] = 0.25 * 60000                            # P_a = 15 kW, P_h = 45 kW (ennuste-1 feedback)
 a["inq-koe1-Ph"] = 60000 - 15000                           # 45 kW lost at 60 kW in
+a["inq-ennuste2-Pa"] = 0.05 * 40                         # ennuste-2: bulb 40 W, eta 5 %: light 2,0 W, heat 38 W (40 − 2)
 a["inq-koe2-Eo-20s"] = 40 * 20                             # bulb 40 W, 20 s: E_o = 800 J
 a["inq-koe2-Ea-20s"] = 0.05 * 40 * 20                      # E_a = 40 J
 a["inq-siirto"] = 0.20 * 4.5e6 / 3600                      # panel: E_a = 0,20 · 4,5 MJ = 0,90 MJ; P_a = 900 000 J / 3600 s = 250 W

@@ -310,7 +310,7 @@ When the time is halved and the energy stays the same, the power doubles. The po
 **Substitution:** $P_\text{A} = \dfrac{60\,000\,\text{J}}{40\,\text{s}} = 1500\,\text{W}$ and $P_\text{B} = \dfrac{40\,000\,\text{J}}{80\,\text{s}} = 500\,\text{W}$, so $\dfrac{P_\text{A}}{P_\text{B}} = \dfrac{1500\,\text{W}}{500\,\text{W}} = 3.0$
 **Answer:** The power of device A is $3.0$ times the power of device B.
 **Reasonableness:** The ratio is greater than one because A rises more steeply. At $80\,\text{s}$ A has converted $120\,\text{kJ}$ and B $40\,\text{kJ}$, and $120 : 40 = 3$, the same ratio.
-## fy2-3-L2-09
+## fy2-3-L3-06
 **Given:** power $P = 2.0\,\text{kW}$ and time $\Delta t = 4\,\text{h}$ (the time is set by the task and exact), market price $h = -5.0\,\text{snt/kWh}$ and comparison price $+15\,\text{snt/kWh}$.
 
 From the article (Yle, 16.8.2023, accessed 16.11.2026): the price can fall below zero if there is more production than consumption; the sales margin of Vaasan sähkö, for example, is $0.41\,\text{snt/kWh}$, and Vaasan sähkö treats a negative hourly price as zero.

@@ -310,7 +310,7 @@ Kun aika puolittuu ja energia pysyy samana, teho kasvaa kaksinkertaiseksi. Teho 
 **Sijoitus:** $P_\text{A} = \dfrac{60\,000\,\text{J}}{40\,\text{s}} = 1500\,\text{W}$ ja $P_\text{B} = \dfrac{40\,000\,\text{J}}{80\,\text{s}} = 500\,\text{W}$, joten $\dfrac{P_\text{A}}{P_\text{B}} = \dfrac{1500\,\text{W}}{500\,\text{W}} = 3{,}0$
 **Vastaus:** Laitteen A teho on $3{,}0$ kertaa laitteen B teho.
 **Järkevyys:** Suhde on suurempi kuin yksi, koska A nousee jyrkemmin. Hetkellä $80\,\text{s}$ A on muuntanut $120\,\text{kJ}$ ja B $40\,\text{kJ}$, ja $120 : 40 = 3$, sama suhde.
-## fy2-3-L2-09
+## fy2-3-L3-06
 **Annettu:** teho $P = 2{,}0\,\text{kW}$ ja aika $\Delta t = 4\,\text{h}$ (aika on tehtävän asettama ja tarkka), markkinahinta $h = -5{,}0\,\text{snt/kWh}$ ja vertailuhinta $+15\,\text{snt/kWh}$.
 
 Artikkelista (Yle, 16. elokuuta 2023, luettu 16. marraskuuta 2026): hinta voi painua miinukselle, jos tuotantoa on kulutusta enemmän; välityspalkkio on esimerkiksi Vaasan sähköllä $0{,}41\,\text{snt/kWh}$ ja Vaasan sähkö käsittelee negatiivisen tuntihinnan nollana.
