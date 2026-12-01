@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d9aafec7e455e37f
+CONTENT-HASH: 7186f36414962227
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json pred-2: the prompt now asks "Mihin suuntaan keskiarvo asettuu", but the fourth option "Mihinkään, vaan keskiarvo vaihtelee..." answers "mihin", not a direction. Make the prompt "Miten keskiarvo asettuu oikeaan aikaan nähden" or begin that option "Ei minnekään".
-- inquiry.json pred-2: the correct option ("ja ero jää pysyvästi") is now short, and no longer carries the reasoning. Good; check that "pysyvästi" is not read as "the mean stops changing" (the fourth option says that, but wrongly).
+- inquiry.json:291 (transfer solution, Vastaus) — the text says "vaikka taulukko näyttää kolme" numeroa, but the solution now gives $0{,}085\,\text{s}$ (two figures) while the table apparently shows $0{,}0850\,\text{s}$; a student comparing the two sees a mismatch. Write "vaikka taulukko näyttää $0{,}0850\,\text{s}$" or "vaikka taulukossa on kolmas numero".
 
 ## Checked
-- Delta: pred-2 options shortened to equal length, so my earlier polish (longest option correct, 0,30 s shift in the prompt) is fixed; the $0{,}30\,\text{s}$ stays in the prompt as a given of the situation, not the answer.
-- pred-2 can still be refuted by exp-2 (mean settles near $2{,}70\,\text{s}$); each wrong option's feedback repairs its misconception and the right one cites the model values.
-- pred-1 feedback "kumoavat osin" is more accurate than "kumoavat" and keeps the point that single results still scatter.
-- lesson.md: the "###" subheadings (Virhearvio, Pyöristys, Lukeman epävarmuus, Suhteellinen epävarmuus, Systemaattisen virheen korjaus) make the long formula section findable; this fixes my earlier polish.
-- Splitting the Virhearvio paragraph removes the wall of text; the definition of mittausepävarmuus is now stated once and consistently.
-- Finnish in the changed lines is correct and uses the glossary terms.
+- Delta: the hint and the solution use $0{,}085\,\text{s}$ in the same form; the ratio $6{,}2$ is unchanged and recomputes ($0{,}525 : 0{,}085 = 6{,}18$).
+- The change is consistent with the rounding explanation in the Vastaus step (smaller half is uncertain in the second figure).
+- Hints still lead stepwise (read both halves, divide larger by smaller, then the rows) without giving the answer.
+- Nothing else touched; the rest stands as approved in round 1.
