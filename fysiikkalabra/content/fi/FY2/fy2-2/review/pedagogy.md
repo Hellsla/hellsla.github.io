@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8e8aaee0ed695309
+CONTENT-HASH: da3734c72ae89336
 ## Blocking
 
 ## Polish
-- inquiry.json (akku-vaihtoehdon palaute) — "pienenee yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa (lopulta kaikki lämpöenergiaa)" on raskas ja sulkulause hämärtää ajatuksen — esim. "pienenee yhtä paljon kuin kasvavat valo, ääni ja lämpöenergia yhteensä; lopulta kaikki muuttuu lämpöenergiaksi."
+- Aiempi huomio (akku-vaihtoehdon palaute: "pienenee yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa ...") on edelleen voimassa, mutta ei estä hyväksyntää.
+
 ## Checked
-- Vihjeen korjaus "Muualle kuin veteen päätynyt energia on ... erotus" korjaa virheellisen lauseen (Veteen ei päätynyt) ja sopii tehtävän kysymykseen.
-- Ratkaisun Järkevyys-lause "mikä sopii voimalaitosketjuun" on selkeämpi kuin edellinen eikä paljasta mitään ennen vastausta.
-- Akku-palaute korjaa väärinkäsityksen (energiaa ei synny) ja mainitsee kaikki muuntumismuodot; fysikaalisesti oikein.
-- Joule-kappaleen lause "Tässä luvussa joulen suuruus opitaan esimerkkien avulla" poistettu: ei menetä sisältöä, kappale lyhenee.
-- Muutokset eivät vaikuta tavoitteisiin, vaiheistukseen tai kuviin.
+- Delta: pysähdy-kysymys "Kuinka moninkertainen tankin energia on ruoan energiaan verrattuna?" on kieliopillisesti sujuvampi kuin "Moninkertainenko ...".
+- Muutos ei vaikuta lukuihin, ratkaisuun (1600 MJ : 10 MJ = 160), vaiheistukseen, tavoitteisiin eikä kuviin.
+- Kysymys ei paljasta vastausta ennen kuin opiskelija on yrittänyt.
