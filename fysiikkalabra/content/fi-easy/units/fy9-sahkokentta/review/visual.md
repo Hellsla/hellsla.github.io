@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 00837cb641ddebd6
+CONTENT-HASH: 9731f3837d290bba
 
 ## Blocking
 
 ## Polish
-- [Minor] unit.md "Kaava" section — five consecutive "Muista: …" paragraphs read mechanically — merge into one short list under "Muista" or vary the openings.
-- [Minor] unit.md Ydinajatus — the opening paragraph is about 125 words and holds three ideas (force, energy, capacitor/insulator) — split before "Kondensaattori on komponentti …".
-- [Minor] fy9-sahkokentta-s1-fbd — the body in the force diagram is a square while the situation sketch shows a sphere; all three forces are red as the convention allows — draw a small circle for consistency.
-- [Minor] Sovella solution s1, "Sijoitus" — mixed precision (7,19 / 43,14 · 10^-6 N) before rounding to 36 µN — keep one number of figures in the intermediate rows.
-- [Minor] "Mikä vaihe oli sinusta vaikein?" chips — "Kuvaaja" is offered for tasks with no graph — for science/pedagogy: a template matter, not for this unit.
+- [Minor] Sovella solution s1, "Sijoitus" — mixed precision (7,19 / 43,14 · 10^-6 N) before rounding to 36 µN — keep one number of figures in intermediate rows.
+- [Minor] fy9-sahkokentta-s1-fbd — body drawn as a square while the situation sketch shows a sphere — draw a small circle.
+- [Minor] "Mikä vaihe oli sinusta vaikein?" chips — "Kuvaaja" offered for tasks with no graph — for science/pedagogy: template matter, not this unit.
 
 ## Checked
-- Contact sheets 1, 5, 7; top/intro 1280; stage-selita 1280 parts 1–7 (theory, kartta, kipina, levyt, etuvastus, derivations, mistakes); stage-tutki 1280-1 (V–x graph); stage-sovella 1280 parts 1–9 (choice tasks, ex-qu graph, solutions at length); stage-exercises 1280.
-- Figures rendered at 390 px with every solution open: kipina, levyt, s1-fbd, s3-cd, s3-lin (not in the stock captures because the exercise cards are closed there).
-- Teacher page seen only on contact sheet 7; 390 px stages judged from contact sheets 1 and 5 only, with no layout defect seen.
+- Round 2 full review, brief: contact sheets 1–4 opened (#1–#48): opening, key concepts at 390 px (the changed "potentiaali" phrase fits, no clipping), Pohdinta, Ennusta, Tutki graph, Teoria, figures (kartta, kipina, levyt, etuvastus), Esimerkit, Sovella solutions, Tehtävät, Testaa ja arvioi, teacher page.
+- No overflow, clipped formulas or layout regressions seen; layout unchanged since round 1.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
