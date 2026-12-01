@@ -586,6 +586,17 @@ def chapter_href(title):
                     except SystemExit: return None
                     return f'{l["id"]}.html'
     except Exception: return None
+    return translated_href(title)
+
+
+def translated_href(title):
+    """The lesson page whose title in the language being built (content/<lang>/<course>/<id>/meta.json) is this title."""
+    lang = getattr(T, "lang", None)
+    if not lang or lang == courses.SOURCE_LANG: return None
+    for f in sorted((courses.ROOT / "content" / lang).glob("*/*/meta.json")):
+        try: full = json.loads(f.read_text(encoding="utf-8")).get("title", "").strip().lower()
+        except Exception: continue
+        if title.lower() in (full, full.split(":")[0].strip()): return f"{f.parent.name}.html"
     return None
 
 
