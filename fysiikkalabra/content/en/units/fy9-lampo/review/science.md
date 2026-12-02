@@ -1,22 +1,24 @@
-VERDICT: PASS
-CONTENT-HASH: cc078aeb3697aa69
+VERDICT: FAIL
+CONTENT-HASH: c012f8b8e54f08cd
 
-This is a round 2 delta review of the `hints` in `sovella/tasks.json`. I judged them against each part's rubric, answer and `sovella/solutions.md`.
+This is a round 2 full review of the unit texts and the Sovella set (en). Round 1 changes: the s3 a text, the s5 c text, the s5 b cup argument and the s6 b reasonableness (150 °C) are correct. The new s8 has one error.
 
 ## Blocking
 
-None. The three round 1 findings are resolved:
-- s3 a, hint 2: it now says to fit a line between the points and to check whether it passes through the origin. It no longer points to the vertical axis. This agrees with rubric criterion 3 (the line is not forced through the origin) and with the horizontal-axis intercept used in c.
-- s3 b, hint 2: it now gives the solution's energy balance $(P - P_\text{h})\,t = r\,\Delta m$, so the slope is $t/r$. This is the same model as rubric criterion 2, not the one-point model that d criticises.
-- s6 d, hint 2: it now asks which object can give energy to the air at a high power for the whole descent. It no longer implies that the brake discs give no energy to the air, so it agrees with c (about $40\,\%$ goes to the air) and with the rubric.
+1. **A (causality, guardrail "freezing releases energy").** s8 c, model answer: "if it were lower, some water would have to freeze, but the water only gives out energy." Freezing *is* giving out energy, so this argument is false. It also suggests that freezing would need energy. Rubric criterion 3 repeats the weak half ("some water would have to freeze"). Below $0\,{}^\circ\text{C}$ no liquid water can stay in balance, so *all* of it would have to freeze. Suggested model text: "…if it were lower, all the water would have to freeze. The water's $20.1\,\text{kJ}$ is more than the $3.78\,\text{kJ}$ that warms the ice to $0\,{}^\circ\text{C}$, so the ice reaches $0\,{}^\circ\text{C}$ and water is left." Change criterion 3 to match: "…if it were lower, all the water would have to freeze."
 
 ## Polish
 
-1. s3 b, hint 1 (en). "The heater supplies energy that the water takes as it vaporises" still suggests that all of the heater energy goes into vaporisation. Hint 2 corrects this, so it is not an error. Suggested text: "Most of the heater's energy vaporises water. Which feature of the graph tells how much more water vaporises when the power increases?"
+1. s3 d model answer: it writes $P - P_\text{h}$, but $P_\text{h}$ is never defined in English (elsewhere it is $P_\text{loss}$). The s3 figure label also says $P_\text{h}$.
+2. s7 d, hint 2: it says "resistor", but the task says "element".
+3. s8 d, calculation criterion: the second line writes $m_\text{i} = 0.150 - 0.0489$. It should be $m_\text{left}$, as in the solution.
+4. s8 b reasonableness: "would raise the temperature of all the water by only 24 K" is circular and says nothing. Only the comparison with $53.9\,\text{kJ}$ is needed.
 
 ## Checked
 
-- I recomputed s3 with a least-squares fit: the slope is $0.1326\,\text{g/W}$, the intercept is $-9.1\,\text{g}$, the horizontal-axis intercept is $69\,\text{W}$, $r = 2.26\,\text{MJ/kg}$, and the one-point result is $12$–$13\,\%$ too high. These agree with the answers and the rubric's accepted ranges. No hint states a part's final answer.
-- s6 a–d: the $0.85$ share, the conversions $h = 250\,\text{m}$ and $s = 4.0\,\text{km}$, and the energy chain are unchanged from round 1 and correct.
-- The symbols match the solutions: $P_\text{loss}$ (as in the English solutions), $m_\text{discs}$, $Q_\text{brakes}$. Numbers with units are in LaTeX with a decimal point. The physics is the same as in the fi hints.
-- I ran the hash at the start and at the end, and it was the same both times.
+- I recomputed every answer and quoted number with my own script, from the task data: s1 21.9 GJ, 17.4 h, shares 82/16/2 %, 2.7 h and 14.3 h; s2 81.6 K, 1.67 kW, 35.8 %, 33 kg of wood; s3 least squares k = 0.1326 g/W, 69 W, r = 2.26 MJ/kg; the read-off points (100; 4.0) and (1100; 137.0) lie on the fitted line within 0.3 g, and the one-point result is 2.54 MJ/kg (about 13 % too high); s5 370.8 and 333.0 kJ/kg, a 38 kJ/kg difference; s6 31.5 K, 133.7 K, 40.2 %, 7.5 kW and 3.0 kW over 240 s; s7 0.222 K/s, 900 J/(kg·K), 360 s and 358 s; s8 53.88 kJ, 20.11 kJ, 0.0489 kg melted, 0.1011 kg left, 33 % vs 37 %, and the wrong-path 0.0898 kg. All agree with answers.py and tasks.json.
+- In inquiry.json I recomputed every numeric answer and every mistake value (aineisto, amme, juhlajaat, masto, katko, tarkistus-2/3, lt-5) and checked the correct option of every choice. All are right. I checked the heating-curve SVG (kayra) to scale: 21, 355 and 774 kJ, and −10, 0 and 100 °C on the axes.
+- The s5 b cup argument is correct. The cup cools with the water and gives energy to the ice, so leaving it out makes s too small.
+- The rubric points add up to each part's total in s1–s8. The accepted ranges (s3 2.2–2.3 MJ/kg, 50–90 W) are consistent with fitting a line by eye.
+- The scope is FY3 with FY1, FY2 and FY4 links. The unit.md formulas and their conditions are correct.
+- The hash was the same at the start and at the end.
