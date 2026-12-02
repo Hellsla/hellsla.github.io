@@ -90,7 +90,7 @@
     {
      "text": "Those moving mostly across the field lines (large $\\theta$).",
      "correct": true,
-     "feedback": "The model values support this: with this mirror, protons with $\\theta > 30^\\circ$ are trapped and those with smaller angles escape. In the stronger field more of the motion turns into circling, and the motion along the field stops and reverses."
+     "feedback": "The model values support this: with this mirror, protons with $\\theta > 30^\\circ$ are trapped and those with $\\theta \\leq 30^\\circ$ escape. In the stronger field more of the motion turns into circling, and the motion along the field stops and reverses."
     },
     {
      "text": "All of them, because the field at the ends is so strong.",
