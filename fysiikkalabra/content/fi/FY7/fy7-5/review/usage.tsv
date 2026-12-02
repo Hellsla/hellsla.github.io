@@ -17,3 +17,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-11-15T20:50Z	fy7-5	FY7	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	batch/5	1	198530	7	1150	181382	15991	17504	16	96	29		0.0878	transcript	0babcdd7f6a4
 2026-11-15T20:50Z	fy7-5	FY7	science-reviewer	review	claude-opus-5-5	medium	delta	2	1145201	36	10441	1041771	92953	93680	16	207	16		0.8821	transcript	49ff7c6b4699
 2026-11-15T20:50Z	fy7-5	FY7	orchestrator	orchestrate	claude-opus-5-5		since/10		10355151	58	13482	10287214	54397	61297	285	5083	316		2.7625	transcript	568ad4f4718d
+2026-12-02T04:22Z	fy7-5	FY7	pedagogy-reviewer	review	claude-sonnet-5-5	medium	delta	1	122070	14	2080	101570	18406	25355	7	19	7		0.0872	transcript	5a54a9e97c52
+2026-12-02T04:22Z	fy7-5	FY7	pedagogy-reviewer	review	claude-sonnet-5-5	medium	delta	1	103935	12	2005	81813	20105	26810	6	20	6		0.0867	transcript	6f6873c6e9d3
+2026-12-02T04:22Z	fy7-5	FY7	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	219705	10	1974	170514	47207	54716	5	18	7		0.1719	transcript	5faf3884b1dc
+2026-12-02T04:22Z	fy7-5	FY7	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	301427	16	2906	250526	47979	55430	8	27	13		0.1991	transcript	c30f83b7eae8
+2026-12-02T04:22Z	fy7-5	FY7	pedagogy-reviewer	review	claude-sonnet-5-5	medium	delta	1	93631	12	1468	79111	13040	19769	6	15	6		0.0631	transcript	ce3b71325c20
+2026-12-02T04:22Z	fy7-5	FY7	science-reviewer	review	claude-opus-5-5	medium	delta	1	159202	8	2588	112157	44449	51458	4	25	5		0.2965	transcript	74178fd3375e
+2026-12-02T04:22Z	fy7-5	FY7	science-reviewer	review	claude-opus-5-5	medium	delta	1	150279	8	2497	106387	41387	48361	4	23	5		0.2782	transcript	bc5b49833576
+2026-12-02T04:22Z	fy7-5	FY7	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	292084	12	2271	237189	52612	60153	6	20	8		0.2017	transcript	f5eacb47e3de
+2026-12-02T04:22Z	fy7-5	FY7	science-reviewer	review	claude-opus-5-5	medium	delta	1	260343	12	2670	212212	45449	52415	6	26	7		0.3231	transcript	18eff8190887
+2026-12-02T04:22Z	fy7-5	FY7	orchestrator	orchestrate	claude-sonnet-5-5		session	1	4049825	59	15697	3878678	155391	180251	28	997	37		1.5544	transcript	6e0a7c785237
