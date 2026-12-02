@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fa2acac4358084b8
+CONTENT-HASH: bcc3622ddfa8f98f
 
 ## Blocking
 
 ## Polish
-- lesson.md (third pysahdy block, after the ΣF = m v²/r display) — it rehearses the same misconception as check-1 (merry-go-round, distractor "sum is zero because speed is constant"). Not a giveaway, since the theory already states it. Optional: use another context to keep the check a transfer.
 
 ## Checked
-- Scope: only the three new pysahdy blocks (teacher's scope note 2026-11-20).
-- Block 1: perpendicular acceleration has no component along the velocity, so the speed is constant and only the direction changes. Correct, and it can be answered from the preceding paragraph.
-- Block 2: a_n = (6.0 m/s)²/(12 m) = 3.0 m/s² (recomputed). Two significant figures match the data, decimal point used in English, direction towards the centre stated. It comes after the formula display.
-- Block 3: ΣF ≠ 0, because the direction of the velocity changes; ΣF = m v²/r towards the centre. Correct. "Centripetal acceleration/force" is consistent with the theory.
-- Same physics and numbers as the Finnish blocks.
-- Hash unchanged between the start and the end of the review.
+- Scope: the delta only, one sentence in lesson.md:59 ("If the road is slippery or the speed is too high, static friction is not enough"); the figure and picture changes are teacher-approved figures (carry teacher-figure), not judged here.
+- Physics: the needed net force m v²/r grows with v², and the greatest static friction μ₀N is fixed, so too high a speed is a correct second cause next to a low μ₀. The change removes a missing condition (B) rather than adding one.
+- Causality kept: the car turns less than the road and drifts outwards with no outward force; no centrifugal force introduced.
+- Terms: "static friction" matches the guardrail (lepokitka), consistent with the glossary entry keskeisvoima (friction as the real force giving the net force).
+- Consistency: same claim as the Finnish lesson.md:59 ("Jos tie on liukas tai vauhti on liian suuri"); no numbers or symbols changed.
+- Hash (--lang en) unchanged between the start and the end of the review.
