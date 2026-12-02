@@ -702,14 +702,16 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   async function zoom(P,C,inward,sp,cue,fin){
     var r=anchor[C],full=r[2]>=959,gp=G(P),gc=G(C),S=inward?C:P,cx=r[0]+r[2]/2,cy=r[1]+r[3]/2,Z=full?1.12:1.45,ring=null;
     if(fin)reset(S);else await settle(S);
-    show(P,true);show(C,true);gc.parentNode.appendChild(gc);
+    show(P,true);
+    if(!fast&&inward&&!full&&cue){var f=el('rect',{'class':'glow',x:r[0]-6,y:r[1]-6,width:r[2]+12,height:r[3]+12,rx:10});gp.insertBefore(f,gp.firstChild);f.getBoundingClientRect();f.classList.add('on');await pause(520);ring=f}
+    show(C,true);gc.parentNode.appendChild(gc);
     if(!fast){
-      if(inward&&!full&&cue){var f=el('rect',{'class':'glow',x:r[0]-6,y:r[1]-6,width:r[2]+12,height:r[3]+12,rx:10});gp.insertBefore(f,gp.firstChild);f.getBoundingClientRect();f.classList.add('on');await pause(520);ring=f}
+      var sc=function(k,o){return {transform:'scale('+k+')',opacity:o}};
       [gp,gc].forEach(function(g){g.style.transformBox='view-box';g.style.transformOrigin=cx+'px '+cy+'px'});
-      var o=inward?[{transform:'scale(1)',opacity:1},{transform:'scale('+Z+')',opacity:0}]:[{transform:'scale('+(1/Z)+')',opacity:0},{transform:'scale(1)',opacity:1}];
-      var n=inward?[{transform:'scale('+(1/Z)+')',opacity:0},{transform:'scale(1)',opacity:1}]:[{transform:'scale(1)',opacity:1},{transform:'scale('+Z+')',opacity:0}];
       var opt={duration:Math.round(760*sp),easing:'cubic-bezier(.45,.05,.2,1)',fill:'both'};
-      var an=[gp.animate(inward?o:n,opt),gc.animate(inward?n:o,opt)];
+      // inward: the parent grows and fades out, the child grows from smaller and fades in; outward: the reverse
+      var an=inward?[gp.animate([sc(1,1),sc(Z,0)],opt),gc.animate([sc(1/Z,0),sc(1,1)],opt)]
+                   :[gp.animate([sc(Z,0),sc(1,1)],opt),gc.animate([sc(1,1),sc(1/Z,0)],opt)];
       await Promise.all(an.map(function(x){return x.finished}));
       show(inward?P:C,false);
       an.forEach(function(x){x.cancel()});
