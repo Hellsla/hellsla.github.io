@@ -38,6 +38,10 @@ In each state it reports:
              and covered the end of the first line), in every state and in the tasks' side panel (state "side")
   sarow      the self-assessment levels (.sa-opts, work queue 40.4): the five levels not on one row, or one narrower or lower than 40 px
              (a phone shows them as one coloured row without names; from 640 px each chip carries its name)
+  study      the groups of tips on Näin opiskelet (.study-group: "When you are stuck", "If you use AI"; teacher 2026-12-02): a group
+             with under 24 px of space above it, a heading at the level of its items or not larger than theirs, a group that is
+             not a card of its own (no border), a heading under 40 px tall or hidden, or, in a window under 40rem, an open group
+             (the headings come first) (work queue 35)
   heading    a stage heading hidden under the sticky navigation after following its link (closed state only)
 A page with the exam mode (the minikoe pages, the practice exam) is checked in two more states, "exam" (started, two tasks chosen, the clock
 bar at the foot of the window) and "exam-ended-*" (ended: the result, then the three states above).
@@ -374,6 +378,22 @@ SAROW = """() => { const out = [];
   }
   return out; }"""
 
+# Näin opiskelet: the groups of tips are set apart, a heading level above their items and larger, each a card, closed on a phone (see "study" above)
+STUDY = """() => { const out = [], gs = [...document.querySelectorAll('details.study-group')];
+  for (const g of gs) {
+    const s = g.querySelector(':scope>summary'), h = s && s.querySelector('h1,h2,h3,h4,h5,h6'), it = g.querySelector('li h1,li h2,li h3,li h4,li h5,li h6'), at = '#' + g.id;
+    if (!h || !it) { out.push({what: 'study', over: 0, at, text: 'a group of tips without a heading in its summary or without items'}); continue; }
+    const hl = +h.tagName[1], il = +it.tagName[1], hs = parseFloat(getComputedStyle(h).fontSize), is = parseFloat(getComputedStyle(it).fontSize);
+    if (hl >= il) out.push({what: 'study', over: 0, at, text: `the group heading (${h.tagName.toLowerCase()}) is not a level above its items (${it.tagName.toLowerCase()})`});
+    if (hs < is * 1.15) out.push({what: 'study', over: Math.round(is - hs), at, text: `the group heading (${hs} px) is not larger than its items' headings (${is} px)`});
+    if (!parseFloat(getComputedStyle(g).borderTopWidth) || !parseFloat(getComputedStyle(g).borderTopLeftRadius)) out.push({what: 'study', over: 0, at, text: 'the group is not a card of its own (no border)'});
+    const prev = g.previousElementSibling, gap = prev ? g.getBoundingClientRect().top - prev.getBoundingClientRect().bottom : 99;
+    if (gap < 24) out.push({what: 'study', over: Math.round(24 - gap), at, text: `only ${Math.round(gap)} px of space above the group`});
+    if (!h.checkVisibility() || s.getBoundingClientRect().height < 40) out.push({what: 'study', over: 0, at, text: 'the group heading is hidden or under 40 px tall'});
+    if (matchMedia('(max-width:40rem)').matches && g.open) out.push({what: 'study', over: 0, at, text: 'the group is open on a phone: the headings should come first'});
+  }
+  return out; }"""
+
 bad = 0
 with sync_playwright() as pw:
     b = launch(pw)
@@ -388,6 +408,7 @@ with sync_playwright() as pw:
         page.evaluate(FIGIMG)   # which picture files of figures drawn on one (scripts/figimage.py) load: the "svg-image" check
         page.wait_for_timeout(400)
         found = [dict(f, state="closed") for f in page.evaluate(HEADINGS)]
+        found += [dict(f, state="closed") for f in page.evaluate(STUDY)]   # (closed = as the page loads: a phone's groups start closed)
         for state, js in OPEN.items():
             page.evaluate(js); page.wait_for_timeout(150 if state != "closed" else 0)
             if state != "closed": page.evaluate("document.querySelectorAll('.katex-display').length")   # (opened maths is already rendered by auto-render)
