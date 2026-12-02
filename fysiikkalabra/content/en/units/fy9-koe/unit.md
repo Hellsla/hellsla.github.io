@@ -242,8 +242,8 @@ In a verbal question the points come from using the concepts of physics precisel
 ### Precise concepts and cause and effect
 Use the concepts in their physical meaning: force, energy and temperature are not the same thing. Write the chain of cause and effect in full: what changes, why it changes and what follows from it. Compare two answers to the question *Why does the speed of a falling body increase?*
 
-- Weak: *Gravity pulls the body downwards, so it accelerates.* The claim is true, but it does not explain how speed is connected with distance.
-- Better: *Gravity does work on the body, so the kinetic energy grows by as much as the potential energy decreases: $\tfrac{1}{2}mv^2 = mgh$. The mass cancels, so the speed depends only on the height of the fall.*
+- Weak: *Gravity pulls the body downwards, so it accelerates.* The claim is true, but it does not say what the speed depends on.
+- Better: *Gravity does work on the body, so the kinetic energy grows by as much as the potential energy decreases: $\tfrac{1}{2}mv^2 = mgh$. When air resistance is neglected and the body falls from rest, the mass cancels, so the speed depends only on the height of the fall.*
 
 Add a quantity equation to the justification when it shows where the dependence comes from.
 
@@ -372,7 +372,7 @@ An experimental question asks for a plan that someone else could repeat. In the 
 - you assess reliability: the sources of error and how the result improves when the measurements are repeated or the method is improved,
 - you draw conclusions only on the basis of the data.
 
-Example: determining the acceleration of free fall. You measure the time of fall $t$ from different heights $h$. The model $h = \tfrac{1}{2}gt^2$ gives a straight line when you plot $h$ as a function of the square of the time $t^2$, and the slope is $\tfrac{1}{2}g$. You repeat each measurement and calculate the mean. The largest source of error is often timing by hand, so an improvement is a photogate or looking at a video frame by frame.
+Example: determining the acceleration of free fall. You measure the time of fall $t$ from different heights $h$, releasing the body from rest. The model $h = \tfrac{1}{2}gt^2$ gives a straight line when you plot $h$ as a function of the square of the time $t^2$, and the slope is $\tfrac{1}{2}g$. You repeat each measurement and calculate the mean. The largest source of error is often timing by hand, so an improvement is a photogate or looking at a video frame by frame.
 
 ## Common mistakes {Virheet}
 

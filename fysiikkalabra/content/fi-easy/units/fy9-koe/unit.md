@@ -242,8 +242,8 @@ Sanallisessa tehtävässä pisteet tulevat kahdesta asiasta: käytät fysiikan k
 ### Täsmälliset käsitteet ja syy ja seuraus
 Käytä käsitteitä niiden fysiikan merkityksessä. Voima, energia ja lämpötila eivät ole sama asia. Kirjoita syy ja seuraus kokonaan: mikä muuttuu, miksi se muuttuu ja mitä siitä seuraa. Vertaa kahta vastausta kysymykseen *Miksi putoavan kappaleen nopeus kasvaa?*
 
-- Heikko: *Painovoima vetää kappaletta alaspäin, joten se kiihtyy.* Väite on totta, mutta se ei selitä, miten nopeus liittyy matkaan.
-- Parempi: *Painovoima tekee kappaleeseen työtä. Siksi liike-energia kasvaa yhtä paljon kuin potentiaalienergia pienenee: $\tfrac{1}{2}mv^2 = mgh$. Massa supistuu, joten nopeus riippuu vain pudotuskorkeudesta.*
+- Heikko: *Painovoima vetää kappaletta alaspäin, joten se kiihtyy.* Väite on totta, mutta se ei kerro, mistä nopeus riippuu.
+- Parempi: *Painovoima tekee kappaleeseen työtä. Siksi liike-energia kasvaa yhtä paljon kuin potentiaalienergia pienenee: $\tfrac{1}{2}mv^2 = mgh$. Kun ilmanvastus jätetään huomiotta ja kappale putoaa levosta, massa supistuu. Silloin nopeus riippuu vain pudotuskorkeudesta.*
 
 Liitä suureyhtälö perusteluun silloin, kun se näyttää, mistä riippuvuus tulee.
 
@@ -372,7 +372,7 @@ Kokeellisessa tehtävässä pitää tehdä suunnitelma, jonka toinen voi toistaa
 - arvioit luotettavuutta: mitä virhelähteitä on ja miten tulos paranee, kun mittaukset toistetaan tai menetelmää parannetaan,
 - teet johtopäätökset vain aineiston perusteella.
 
-Esimerkki: putoamiskiihtyvyyden mittaus. Mittaat pudotusajan $t$ eri korkeuksilta $h$. Malli $h = \tfrac{1}{2}gt^2$ antaa suoran, kun piirrät $h$ ajan neliön $t^2$ funktiona. Suoran kulmakerroin on $\tfrac{1}{2}g$. Toistat jokaisen mittauksen ja lasket keskiarvon. Suurin virhelähde on usein ajan mittaus käsin. Parempi tapa on valokenno tai videon katsominen kuva kerrallaan.
+Esimerkki: putoamiskiihtyvyyden mittaus. Mittaat pudotusajan $t$ eri korkeuksilta $h$. Päästät kappaleen putoamaan levosta. Malli $h = \tfrac{1}{2}gt^2$ antaa suoran, kun piirrät $h$ ajan neliön $t^2$ funktiona. Suoran kulmakerroin on $\tfrac{1}{2}g$. Toistat jokaisen mittauksen ja lasket keskiarvon. Suurin virhelähde on usein ajan mittaus käsin. Parempi tapa on valokenno tai videon katsominen kuva kerrallaan.
 
 ## Yleisiä virheitä {Virheet}
 
