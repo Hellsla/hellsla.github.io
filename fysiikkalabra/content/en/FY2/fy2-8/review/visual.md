@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: af2f04e60fe3b521
+CONTENT-HASH: 4067e4a36ef15701
 
 ## Blocking
 
@@ -7,4 +7,7 @@ CONTENT-HASH: af2f04e60fe3b521
 - none
 
 ## Checked
-batch delta review: new stop-and-think blocks checked in the shared rendering (fy2-4 theory-1280-3, fy2-3 stage-selita-390-3 opened at 1280 and 390 px): closed card, formulas with units in LaTeX, no clipping, layout intact; diff text read for plain quantities and notation (none).
+- Delta: open-ennusta-1280-1 (new Prediction 2 inside the collapsed "more predictions" box: numbers as maths, options readable), stage-sovella-390-3 (shortened three-step justification task, optional badge, numbered list). Layout intact, nothing clipped.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

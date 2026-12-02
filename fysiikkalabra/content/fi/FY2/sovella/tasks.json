@@ -11,37 +11,15 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
-          "text": "Kuinka monta tuulivoimalaa tarvitaan, jotta ne tuottavat vuodessa yhtä paljon sähköä kuin kaupunki kuluttaa?",
-          "answer": {
-            "value": 28,
-            "unit": "",
-            "tolerance": 0.01
-          },
-          "criteria": [
-            {
-              "key": "equation",
-              "points": 1,
-              "detail": "Yhden voimalan vuosienergia $E_1 = k \\cdot P_\\text{n} \\cdot t$ ja voimaloiden määrä $N = E : E_1$."
-            },
-            {
-              "key": "calculation",
-              "points": 1,
-              "detail": "$$\n\\begin{aligned}\nE_1 &= 0{,}32 \\cdot 5{,}0\\,\\text{MW} \\cdot 8760\\,\\text{h} \\\\\n&\\approx 14{,}0\\,\\text{GWh}\n\\end{aligned}\n$$ ja $N \\approx 27{,}1$."
-            },
-            {
-              "text": "Pyöristää ylöspäin $28$ voimalaan ja perustelee: $27$ voimalaa tuottaisi liian vähän.",
-              "tag": "math",
-              "points": 1
-            }
-          ]
-        },
-        {
-          "id": "b",
-          "kind": "calc",
-          "points": 3,
-          "text": "Laske kaupungin sähköntuotannon vuotuinen päästö, jos koko vuosikulutus tuotetaan kivihiilellä, maakaasulla tai tuulivoimalla. Kuinka monta prosenttia päästö pienenee kummassakin vaihtoehdossa kivihiileen verrattuna?",
+          "points": 4,
+          "text": "Kuinka monta tuulivoimalaa tarvitaan, jotta ne tuottavat vuodessa yhtä paljon sähköä kuin kaupunki kuluttaa? Laske sitten kaupungin sähköntuotannon vuotuinen päästö, jos koko vuosikulutus tuotetaan kivihiilellä, maakaasulla tai tuulivoimalla. Kuinka monta prosenttia päästö pienenee kummassakin vaihtoehdossa kivihiileen verrattuna?",
           "answer": [
+            {
+              "name": "n",
+              "value": 28,
+              "unit": "",
+              "tolerance": 0.01
+            },
             {
               "name": "coal",
               "value": 311600,
@@ -77,7 +55,12 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$m = e \\cdot E$, ja energia on muunnettu kilowattitunneiksi: $380\\,\\text{GWh} = 380 \\cdot 10^{6}\\,\\text{kWh}$."
+              "detail": "Yhden voimalan vuosienergia $E_1 = k \\cdot P_\\text{n} \\cdot t$ ja voimaloiden määrä $N = E : E_1$. Päästö $m = e \\cdot E$, ja energia on muunnettu kilowattitunneiksi: $380\\,\\text{GWh} = 380 \\cdot 10^{6}\\,\\text{kWh}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\n\\begin{aligned}\nE_1 &= 0{,}32 \\cdot 5{,}0\\,\\text{MW} \\\\\n&\\cdot 8760\\,\\text{h} \\\\\n&\\approx 14{,}0\\,\\text{GWh}\n\\end{aligned}\n$$ ja $N \\approx 27{,}1$, joka pyöristetään ylöspäin $28$ voimalaan: $27$ voimalaa tuottaisi liian vähän."
             },
             {
               "key": "units_precision",
@@ -92,7 +75,7 @@
           ]
         },
         {
-          "id": "c",
+          "id": "b",
           "kind": "calc",
           "points": 4,
           "text": "Oletetaan, että kaupunki rakentaa a-kohdan määrän tuulivoimaloita. Kuinka suuri on tuulivoimaloiden yhteinen keskiteho talvikuukausina joulu–helmikuu? Riittääkö tuulivoima talvella kaupungin tarpeeseen?",
@@ -125,7 +108,7 @@
           ]
         },
         {
-          "id": "d",
+          "id": "c",
           "kind": "word",
           "points": 3,
           "text": "Vuoden sähkön voisi tuottaa myös noin $40$ aurinkopuistolla. Arvioi aineiston avulla, kuinka paljon aurinkopuistot auttaisivat tammikuun huippuiltana. Mitkä taulukon tuotantotavat voisivat tuottaa tehoa tyynenä pakkasiltana, ja mitä rajoituksia niillä on?",
@@ -148,7 +131,7 @@
           ]
         },
         {
-          "id": "e",
+          "id": "d",
           "kind": "word",
           "points": 5,
           "text": "Kirjoita kaupunginvaltuustolle perusteltu suositus kaupungin sähköntuotannoksi. Suositus voi olla yksi tuotantotapa tai niiden yhdistelmä. Esitä laskelma vuoden energiasta ja päästöstä, vahvin vastaperuste ja vastauksesi siihen sekä oletukset, joihin suosituksesi nojaa.",
@@ -192,16 +175,16 @@
     {
       "id": "fy2-s2",
       "title": "Kaksi lähdettä samasta kysymyksestä",
-      "text": "Energiantuotannosta julkaistaan paljon lukuja, ja kaksi julkaisua voi antaa samaan kysymykseen hyvin erilaisen vastauksen. Ero ei aina tarkoita, että toinen olisi väärässä: julkaisut voivat laskea eri asiaa, eri vuodelta tai eri rajauksella. Tässä tehtävässä selvität, mistä kahden julkaisun ero johtuu.\n\n**Valitse kysymys.** Valitse yksi energiantuotannon kysymys, johon vastataan luvulla. Esimerkiksi:\n\n- Kuinka suuret ovat jonkin tuotantotavan, esimerkiksi tuulivoiman, ydinvoiman, maakaasun tai turpeen, hiilidioksidipäästöt tuotettua energiaa kohti?\n- Kuinka suuri osa Suomen sähköstä tai kaikesta energiasta tuotetaan uusiutuvilla energialähteillä?\n- Kuinka suuri on jonkin tuotantotavan käyttöaste tai vuosituotanto Suomessa?\n\nVoit valita myös oman kysymyksen, kunhan siihen vastataan luvulla ja siitä löytyy kaksi julkaisua.\n\n**Hanki kaksi julkaisua.** Etsi itse kaksi julkaisua, jotka vastaavat samaan kysymykseen ja joilla on eri julkaisija. Julkaisijat voivat olla esimerkiksi tilastoviranomainen, tutkimuslaitos, kansainvälinen järjestö, ministeriö, energia-alan yritys tai sen etujärjestö, ympäristöjärjestö tai tiedotusväline. Kirjaa kummastakin lähdemerkintä: tekijä tai julkaisija, otsikko, julkaisuvuosi, verkko-osoite ja päivä, jolloin luit julkaisun.\n\n**Vastauspohja.** Kirjoita kummastakin lähteestä omaan vihkoosi tai tiedostoosi lyhyt vastaus seuraaviin kohtiin. Kirjoita sen jälkeen kohtien a)–d) vastaukset.\n\n1. Lähdemerkintä\n2. Tekijä, julkaisija ja tarkoitus\n3. Julkaisuaika ja aineiston ajanjakso\n4. Luku, suure ja yksikkö\n5. Tarkasteluraja\n6. Oletukset ja epävarmuudet",
+      "text": "Energiantuotannosta julkaistaan paljon lukuja, ja kaksi julkaisua voi antaa samaan kysymykseen hyvin erilaisen vastauksen. Ero ei aina tarkoita, että toinen olisi väärässä: julkaisut voivat laskea eri asiaa, eri vuodelta tai eri rajauksella. Tässä tehtävässä selvität, mistä kahden julkaisun ero johtuu.\n\n**Valitse kysymys.** Valitse yksi energiantuotannon kysymys, johon vastataan luvulla. Esimerkiksi:\n\n- Kuinka suuret ovat jonkin tuotantotavan, esimerkiksi tuulivoiman, ydinvoiman, maakaasun tai turpeen, hiilidioksidipäästöt tuotettua energiaa kohti?\n- Kuinka suuri osa Suomen sähköstä tai kaikesta energiasta tuotetaan uusiutuvilla energialähteillä?\n- Kuinka suuri on jonkin tuotantotavan käyttöaste tai vuosituotanto Suomessa?\n\nVoit valita myös oman kysymyksen, kunhan siihen vastataan luvulla ja siitä löytyy kaksi julkaisua.\n\n**Hanki kaksi julkaisua.** Etsi itse kaksi julkaisua, jotka vastaavat samaan kysymykseen ja joilla on eri julkaisija. Julkaisijat voivat olla esimerkiksi tilastoviranomainen, tutkimuslaitos, kansainvälinen järjestö, ministeriö, energia-alan yritys tai sen etujärjestö, ympäristöjärjestö tai tiedotusväline. Kirjaa kummastakin lähdemerkintä: tekijä tai julkaisija, otsikko, julkaisuvuosi, verkko-osoite ja päivä, jolloin luit julkaisun.\n\n**Vastauspohja.** Kirjoita kummastakin lähteestä omaan vihkoosi tai tiedostoosi lyhyt vastaus seuraaviin kohtiin. Kirjoita sen jälkeen kohtien a)–e) vastaukset.\n\n1. Lähdemerkintä\n2. Tekijä, julkaisija ja tarkoitus\n3. Julkaisuaika ja aineiston ajanjakso\n4. Luku, suure ja yksikkö\n5. Tarkasteluraja\n6. Oletukset ja epävarmuudet",
       "parts": [
         {
           "id": "a",
           "kind": "word",
           "points": 3,
-          "text": "Esitä kysymyksesi ja kummankin lähteen lähdemerkintä. Kerro kummastakin lähteestä, kuka sen on tehnyt ja julkaissut ja mihin tarkoitukseen. Arvioi, miten tarkoitus voi näkyä siinä, mitä lukuja julkaisu esittää ja miten se ne esittää.",
+          "text": "Esitä kysymyksesi, kummankin lähteen lähdemerkintä ja kummankin lähteen luku suureineen ja yksiköineen. Kerro kummastakin lähteestä, kuka sen on tehnyt ja julkaissut ja mihin tarkoitukseen. Arvioi, miten tarkoitus voi näkyä siinä, mitä lukuja julkaisu esittää ja miten se ne esittää.",
           "criteria": [
             {
-              "text": "Molemmista lähteistä on lähdemerkintä, josta julkaisun voi löytää: tekijä tai julkaisija, otsikko, julkaisuvuosi, verkko-osoite ja lukupäivä.",
+              "text": "Molemmista lähteistä on lähdemerkintä, josta julkaisun voi löytää (tekijä tai julkaisija, otsikko, julkaisuvuosi, verkko-osoite ja lukupäivä), ja kummankin lähteen luku on kirjoitettu suureineen ja yksiköineen.",
               "tag": "communication",
               "points": 1
             },
@@ -220,17 +203,12 @@
         {
           "id": "b",
           "kind": "word",
-          "points": 3,
-          "text": "Vertaa lähteiden julkaisuaikaa ja sitä, miltä ajanjaksolta niiden aineisto on. Kirjoita kummankin lähteen luku suureineen ja yksiköineen. Jos yksiköt ovat erilaiset, muunna luvut samaan yksikköön.",
+          "points": 2,
+          "text": "Vertaa lähteiden julkaisuaikaa ja sitä, miltä ajanjaksolta niiden aineisto on. Jos lukujen yksiköt ovat erilaiset, muunna luvut samaan yksikköön.",
           "criteria": [
             {
               "text": "Kummankin lähteen julkaisuaika ja aineiston ajanjakso on kerrottu, ja niiden ero on otettu huomioon. Jos ajanjaksoa ei kerrota, se todetaan.",
               "tag": "communication",
-              "points": 1
-            },
-            {
-              "text": "Kummankin lähteen luku on kirjoitettu oikein suureineen ja yksiköineen.",
-              "tag": "math",
               "points": 1
             },
             {
@@ -292,6 +270,29 @@
             {
               "text": "Johtopäätös erottaa lähteen esittämän luvun ja oman tulkinnan, eikä se väitä enempää kuin lähteet tukevat.",
               "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "kind": "word",
+          "points": 3,
+          "text": "Käytä kummankin lähteen lukua laskussa. Kotitalouden sähkönkulutus on vuodessa $3000\\,\\text{kWh}$ (esimerkkiarvo). Laske kotitalouden vuotuinen päästö kummankin lähteen luvulla olettaen, että sähkö tuotetaan kokonaan valitsemallasi tuotantotavalla. Vertailuarvona voit käyttää kivihiilen elinkaaripäästökerrointa $820\\,\\text{g/kWh}$ (IPCC AR5, 2014). Kuinka paljon lähteiden ero muuttaa tulosta, ja muuttaisiko se johtopäätöstäsi? Jos kysymyksesi luku ei ole päästökerroin, laske jokin tulos, jossa luku kerrotaan energialla tai kulutuksella, ja kerro, mitä se kuvaa.",
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "Laskukaava ($m = e \\cdot E$ tai vastaava) on valittu ja ratkaistu ennen sijoitusta, ja luvun ja energian yksiköt on muunnettu yhteensopiviksi."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "Tulos on laskettu kummallakin luvulla yksiköineen ja tulosten erotus on esitetty."
+            },
+            {
+              "text": "Arvioi, kuinka suuri erotus on tulokseen, vertailuarvoon tai lähteen omaan vaihteluväliin verrattuna (tai toteaa, ettei lähde kerro epävarmuutta), ja päättelee, muuttaako ero johtopäätöstä.",
+              "tag": "experiment",
               "points": 1
             }
           ]

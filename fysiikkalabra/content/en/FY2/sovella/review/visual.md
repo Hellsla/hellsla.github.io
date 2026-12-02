@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: efd3289961c2953a
+CONTENT-HASH: c445c48d4308dd13
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md s1 a), Answer: the sentence starts with "$28$ wind turbines are needed", so the page lifts "28" into the answer box and the text reads "[28] Wind turbines are needed." Write "The city needs $28$ wind turbines." (same pattern wherever an Answer starts with a number).
-- [Minor] solutions.md s1 c), Formula: $P_\text{c}$ (the city's average power) is first named in the formula; add it to the Find line.
-- [Minor] solutions.md s1 e): the one-sentence paragraph "Biomass supplies only about $11\,\%$ of the energy." stands alone after the rebuttal; join it to the previous paragraph.
+- [Minor] solutions.md fy2-s1 d): a one-sentence paragraph about biomass share (as in fi); join it to the one before.
 
 ## Checked
-- Full review, round 1; change: Formula steps rewritten from first principles. Hash at start and end efd3289961c2953a.
-- The packet's captures were missing and screenshot.py cannot capture a translated Sovella, so I captured preview/en/FY2-sovella.html myself at 390 px (every box open): no horizontal overflow (scrollWidth 390). Opened tiles en-0-4 (Formula/Substitution/Answer of a)) and en-0-7 (Formula of c)): rows aligned at "=", nothing clipped.
-- Finnish captures (contact-3, stage-fy2-s1-390-5/6/8/12) confirm the same structure. 1280 px not captured for en. No figures.
+- Round 2, full. Captures exist in fi only (screenshot.py), so I read the en source (solutions.md fy2-s2 e and the s1 blocks, tasks.json) against the fi captures page-390-25, -26, -7, -13 and contact-2/-3. The en s2 e) rows are cut exactly as the fi ones (m_1, m_2 and the coal chain as aligned rows with the result on its own row), so the clipping seen in round 1 cannot recur. Units, decimal point and `\cdot` in order; the source/URL line is plain text and wraps. No figures. The en text was not seen rendered: judged from source. Hash unchanged at the end.
 
 ## Scores
-illustrations 4 (no figures) · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish (English) 4 · accessibility 4
