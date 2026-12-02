@@ -5,8 +5,8 @@ CONTENT-HASH: 6483ff14ff3d98cf
 
 ## Polish
 - lesson.md:65 — "kuitu viivästyttää signaalia hieman enemmän kuin pelkkä matka antaisi odottaa": with n ≈ 1,47 the delay is about 47 % longer than in vacuum (3,91 ms → 5,74 ms in the lesson's own siirto task), so "hieman" understates it — write "noin puolitoista kertaa niin kauan kuin tyhjiössä" or drop "hieman" (Minor).
-- lesson.md:88 (diamond figure, teacher-approved) — with facets at 38° the second total reflection meets the far facet at 66° and sends the ray straight up; the drawing shows it leaving up and to the right. This is fine for a schematic marked "ei mittakaavassa", but a future redraw could make the exit ray vertical (Minor).
-- lesson.md:59 / sim model — the ray picture with a core "muutaman kymmenen mikrometrin paksuinen" fits multimode fibre. Long links such as C-Lion1 use single-mode fibre (core ≈ 9 µm), where ray optics is only a picture. This is a C-level simplification. One clause could say so, but nothing is needed (Minor).
+- lesson.md:73 (diamond figure, teacher-approved) — with facets at 38° the second total reflection meets the far facet at 66° and sends the ray straight up; the drawing shows it leaving up and to the right. This is fine for a schematic marked "ei mittakaavassa", but a future redraw could make the exit ray vertical (Minor).
+- inquiry.json:108 (sim model) — the ray picture with a core "muutaman kymmenen mikrometrin paksuinen" fits multimode fibre. Long links such as C-Lion1 use single-mode fibre (core ≈ 9 µm), where ray optics is only a picture. This is a C-level simplification. One clause could say so, but nothing is needed (Minor).
 
 ## Checked
 - I recomputed every number in one script with my own formulas: water 30° → 41,7°; critical angles 48,8°, 41,8°, 24,4°, 80,57°, 69,98°, 38,7°; kertaus 19,7°; sim α at 14°/15°/30° = 80,59°/79,93°/70,25°; α_r for air, water, 1,40 and cladding = 42,51°/63,98°/71,08°/80,57°; koe-1 limit 14,03°; siirto 5,743 ms with its mistakes 3,907, 2,658 and 5,74·10⁻³ ms; virhe 40,6°; v = 2,04·10⁸ m/s. All agree with lesson-answers.py and the text.
