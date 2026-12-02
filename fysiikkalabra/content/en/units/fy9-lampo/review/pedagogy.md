@@ -1,11 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: cc078aeb3697aa69
+CONTENT-HASH: c012f8b8e54f08cd
 
-Round 2 (hints delta, en). The ladder works on every part: hint 1 a guiding question, hint 2 the relation, hint 3 one step that still leaves work. The round 1 blocking item is closed: s5 c hint 3 no longer lists the improvements and asks which measured or assumed points can distort the result. The round 1 polish items (s3 a, s3 d, s4 c, s6 d, fi-easy wording) are revised and read well.
+Round 2, full review of the unit (en) with its eight-task Sovella set. Learning path: a campfire hook, six retrieval predictions each tied to one FY3 chapter, one heating-curve investigation the student acts on (a numeric reading with three real mistake distractors), theory, claim and find-the-error checks, four calculations, eight exam-style problems, a three-part check with exit ticket. It fits a 75 minute review, and teacher.md keeps the long problems as homework.
+
+Blocking
+None.
 
 Polish
-1. s5 c, hint 3 (all languages): it names the ice surface and temperature and the ice mass, which are the first two rubric points. It leaves the improvement and the reasoning to the student, so it is acceptable. If you want it less leading, replace it with "Käy mittauksen vaiheet läpi: jään valmistelu, punnitus, sekoitus ja lämpötilan luku. Missä kohdassa virhe tulee, ja miten sen voisi välttää?"
-2. Evaluation parts (s2 c, s5 b/d, s6 d): hint 3 asks for the shares or the steps and not for the conclusion, as the brief requires.
-3. No hint states a part's final answer. The numbers in the hints are conversions or given data.
+1. s8 (Ice into water): parts a and b hand the student the plan (warm and melt the ice, cool the water to 0 C), and part c says to compare a and b. That is the most common exam hurdle, so the task is guided application rather than independent transfer. Consider making c's wording "Decide the final state and justify it", or making a–b a single part. It is the weakest task for independence.
+2. s7 (Heating a metal block) is the lightest task: three routine steps and an evaluation. Its value is the graph reading and part d. It is acceptable as the easy entry, but nothing in it needs a choice of model.
+3. s3 a asks for "a suitable model"; the straight line is not named, which is good. Part c's interpretation (loss power about 70 W) is the strongest transfer in the set.
+4. The Ennusta stage holds retrieval questions with a single correct answer rather than debatable predictions. That suits a review lesson and the feedback repairs the misconception, so it is not a problem.
 
-Checked: all hints against rubrics and solutions.md (fi); fi-easy and en carry the same physics; the s5 c hint 3 wording in all three languages.
+Tasks. s1, s2, s4, s5 and s6 use an unfamiliar authentic situation, name no model in their titles, and have connected parts of rising demand. Their rubrics award points for what the part asks (a concept point and a calculation point with detail, a shared criterion per key). The misconception-based mistakes are real: the forgotten latent heat, the missing warming of the ice, grams not converted, the ice master's and fisher's claims. The solutions follow the seven-step form and the common-mistakes lists are real. Variety: calculation, graph, reasoning, a report to assess and combining modules.
+
+Checked: the packet's inquiry.json feedback for each option; the s3, s7 and s8 solutions against their rubrics; that no title or prompt names a formula; workload; hash c012f8b8e54f08cd at start and end.
