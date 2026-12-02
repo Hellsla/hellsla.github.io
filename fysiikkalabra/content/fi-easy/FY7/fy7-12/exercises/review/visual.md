@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6334facfe3bfb2b6
+CONTENT-HASH: 7caca7a4fa53abde
 
 ## Blocking
 - none
@@ -8,7 +8,7 @@ CONTENT-HASH: 6334facfe3bfb2b6
 - none
 
 ## Checked
-- Delta (work queue 8g: Kaava step rewritten into aligned display blocks, fi-easy). Opened full-size at 1280 px with solutions open: fy7-12-open-exercises-L2-1280-3 (12-12 Kaava, five-row aligned chain from the limit-angle law to v = c sin α_r : n₂). Equals signs align, fractions and subscripts render, the order principle, symbolic steps, then substitution holds, the block sits inside the solution card with no clipping, overflow or red KaTeX. The neighbouring blocks are unaffected. No figures changed. No 390 px solution capture exists in this packet, so the phone wrap of the longest chains was not judged.
+- Delta: one word in solutions.md (L3-05, task 12-23): "Kokonaisheijastukseen" changed to "Kokonaisheijastumiseen". Opened fy7-12-open-exercises-L3-1280-8 (changed sentence, Kaava, Sijoitus, Vastaus, Järkevyys) and L3-1280-7 (task text). The corrected, glossary-conforming form reads fluently, the maths is unchanged and renders without red KaTeX, nothing is clipped, and the layout is intact. Also looked at L2-1280-3 and L3-1280-6 for context. The figures are unchanged. No 390 px solution capture exists in the packet.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

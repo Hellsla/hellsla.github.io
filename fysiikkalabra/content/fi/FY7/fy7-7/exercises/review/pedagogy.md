@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 782a75dc3a8da30e
+CONTENT-HASH: c3d73802b5798866
 
 ## Blocking
 - none
@@ -8,6 +8,6 @@ CONTENT-HASH: 782a75dc3a8da30e
 - none
 
 ## Checked
-- Diff relabels the deviation row as poikkeama on the left side; the chain now shows what it computes (house rule), content unchanged.
-- Sijoitus b) matches the Kaava form; answer unchanged.
-- Language checked: fi. Hash 782a75dc3a8da30e at start and end.
+- Diff adds the unit to the Järkevyys sentence of fy7-7-L2-01 ($1200\,\text{r/min}$); the task text says "1200 kierrosta minuutissa", so the unit is correct and the 60-fold remark (r/min read as Hz) is now unambiguous.
+- Answer and calculation chain unchanged.
+- Language checked: fi. Hash c3d73802b5798866 at start and end.
