@@ -117,11 +117,11 @@
       "feedback": "You subtracted the wrong way round. The free particles have *more* mass, so $\\Delta m = m_\\text{parts} - m_\\text{He}$ is positive."
      },
      {
-      "value": 0.014165,
-      "feedback": "You used one hydrogen atom and one neutron. Helium-4 has two of each."
+      "value": 0.029279,
+      "feedback": "You used the mass of a bare proton, $1.007276\\,\\text{u}$, instead of the hydrogen-1 atom, $1.007825\\,\\text{u}$. The helium atom includes two electrons, so the atom masses must be used on both sides."
      }
     ],
-    "solution": "**Given:** $m_\\text{H} = 1.007825\\ \\text{u}$, $m_\\text{n} = 1.008665\\ \\text{u}$, $m_\\text{He} = 4.002603\\ \\text{u}$; helium-4 has $Z = 2$, $N = 2$\n\n**Find:** the mass difference $\\Delta m$ between the free particles and the atom\n\n**Principle:** The free particles and the atom contain the same nucleons and electrons, so any difference in mass belongs to the binding of the nucleus.\n\n**Formula:**\n\n$$\\Delta m = 2 m_\\text{H} + 2 m_\\text{n} - m_\\text{He}$$\n\n**Unit conversions:** None: all masses are in $\\text{u}$.\n\n**Substitution:**\n\n$$\\begin{aligned} \\Delta m &= 2 \\cdot 1.007825\\ \\text{u} + 2 \\cdot 1.008665\\ \\text{u} \\\\ &\\quad - 4.002603\\ \\text{u} \\\\ &= 0.030377\\ \\text{u} \\end{aligned}$$\n\n**Answer:** $\\Delta m = 0.030377\\ \\text{u}$, six decimals as in the table.\n\n**Reasonableness:** The difference is positive: the helium atom is lighter than its parts, by $0.75\\ \\%$. It is small compared with the masses, but far larger than the uncertainty of the table values, which is less than $10^{-9}\\ \\text{u}$."
+    "solution": "**Given:** $m_\\text{H} = 1.007825\\ \\text{u}$, $m_\\text{n} = 1.008665\\ \\text{u}$, $m_\\text{He} = 4.002603\\ \\text{u}$; helium-4 has $Z = 2$, $N = 2$\n\n**Find:** the mass difference $\\Delta m$ between the free particles and the atom\n\n**Principle:** The free particles and the atom contain the same nucleons and electrons, so any difference in mass belongs to the binding of the nucleus.\n\n**Formula:**\n\n$$\\Delta m = 2 m_\\text{H} + 2 m_\\text{n} - m_\\text{He}$$\n\n**Unit conversions:** None: all masses are in $\\text{u}$.\n\n**Substitution:**\n\n$$\\begin{aligned} \\Delta m &= 2 \\cdot 1.007825\\ \\text{u} + 2 \\cdot 1.008665\\ \\text{u} \\\\ &\\quad - 4.002603\\ \\text{u} \\\\ &= 0.030377\\ \\text{u} \\end{aligned}$$\n\n**Answer:** $\\Delta m = 0.030377\\ \\text{u}$, six decimals as in the table.\n\n**Reasonableness:** The difference is positive: the helium atom is lighter than its parts, by $0.75\\ \\%$. It is small compared with the masses, but far larger than the rounding of the table. The masses are given to six decimals, so each is uncertain by $\\pm 5 \\cdot 10^{-7}\\,\\text{u}$, and this rounding, not the much smaller uncertainty of the AME2020 values, limits the precision of $\\Delta m$."
    }
   },
   {
@@ -129,7 +129,7 @@
    "stage": "tutki",
    "type": "text",
    "title": "Investigation 2: the Binding Energy Explorer",
-   "text": "Test prediction 2. Choose nuclei from the list or click the points of the curve, and read $B/A$ in the panel. Then compare the reactions. Work in pairs: one of you operates the explorer, the other writes the numbers down.\n\n<div class=\"fx\" data-fx=\"binding\" id=\"fx-be-explorer\" data-src=\"units/fy14/data/nuclides.json\"><script type=\"application/json\">{\"highlight\": [\"H-2\", \"He-4\", \"Fe-56\"], \"reactions\": [\"dt\", \"dd-he3\", \"li6\", \"u235\"], \"question\": \"Find the three nuclei with the largest $B/A$ in the list. Then choose silver-107 or tin-120 ($A$ close to $112$) and compare its $B/A$ with iron-56: would fusing two iron nuclei climb the curve or go down it? Last, choose the reaction *D–T fusion* and the reaction *U-235 fission*: which way does each arrow point on the curve, and how large is $Q$?\"}</script></div>"
+   "text": "Test prediction 2. Choose nuclei from the list or click the points of the curve, and read $B/A$ in the panel. Then compare the reactions. Work in pairs: one of you operates the explorer, the other writes the numbers down.\n\n<div class=\"fx\" data-fx=\"binding\" id=\"fx-be-explorer\" data-src=\"units/fy14/data/nuclides.json\"><script type=\"application/json\">{\"highlight\": [\"H-2\", \"He-4\", \"Fe-56\"], \"reactions\": [\"dt\", \"dd-he3\", \"li6\", \"u235\"], \"question\": \"Find the three nuclei with the largest $B/A$ in the list. Then choose a nucleus of your own with $A$ close to $112$, the size of two fused iron nuclei, and compare its $B/A$ with iron-56: would fusing two iron nuclei climb the curve or go down it? Last, choose the reaction *D–T fusion* and the reaction *U-235 fission*: which way does each arrow point on the curve, and how large is $Q$?\"}</script></div>"
   },
   {
    "id": "language-support",
@@ -175,7 +175,7 @@
    "stage": "selita",
    "type": "text",
    "title": "Words of the lesson",
-   "text": "<div class=\"fx\" data-fx=\"match\" id=\"fx-be-words\"><script type=\"application/json\">{\"prompt\": \"Match each word with its meaning.\", \"options\": [\"missing mass of a bound nucleus\", \"energy to take a nucleus apart\", \"average binding of one nucleon\", \"energy released in a reaction\", \"light nuclei join\", \"a heavy nucleus splits\", \"1/12 of a carbon-12 atom\"], \"items\": [{\"text\": \"mass defect $\\\\Delta m$\", \"answer\": \"missing mass of a bound nucleus\", \"feedback\": \"$\\\\Delta m = Z m_\\\\text{H} + N m_\\\\text{n} - m_\\\\text{atom}$.\"}, {\"text\": \"binding energy $B$\", \"answer\": \"energy to take a nucleus apart\", \"feedback\": \"$B = \\\\Delta m \\\\cdot c^2$: you must *add* it to separate the nucleons.\"}, {\"text\": \"binding energy per nucleon\", \"answer\": \"average binding of one nucleon\", \"feedback\": \"$B/A$, the height of the curve.\"}, {\"text\": \"Q-value\", \"answer\": \"energy released in a reaction\", \"feedback\": \"$Q = B_\\\\text{after} - B_\\\\text{before}$.\"}, {\"text\": \"fusion\", \"answer\": \"light nuclei join\", \"feedback\": \"Fusion climbs the curve from the left.\"}, {\"text\": \"fission\", \"answer\": \"a heavy nucleus splits\", \"feedback\": \"Fission climbs the curve from the right.\"}, {\"text\": \"atomic mass unit $\\\\text{u}$\", \"answer\": \"1/12 of a carbon-12 atom\", \"feedback\": \"$1\\\\ \\\\text{u} = 1.661 \\\\cdot 10^{-27}\\\\ \\\\text{kg}$; carbon-12 has exactly $12\\\\ \\\\text{u}$.\"}], \"done\": \"You have the words of nuclear energy.\"}</script></div>"
+   "text": "<div class=\"fx\" data-fx=\"match\" id=\"fx-be-words\"><script type=\"application/json\">{\"prompt\": \"Match each word with its meaning.\", \"options\": [\"missing mass of a bound nucleus\", \"energy to take a nucleus apart\", \"average binding of one nucleon\", \"energy released in a reaction\", \"light nuclei join\", \"a heavy nucleus splits\", \"1/12 of the mass of a carbon-12 atom\"], \"items\": [{\"text\": \"mass defect $\\\\Delta m$\", \"answer\": \"missing mass of a bound nucleus\", \"feedback\": \"$\\\\Delta m = Z m_\\\\text{H} + N m_\\\\text{n} - m_\\\\text{atom}$.\"}, {\"text\": \"binding energy $B$\", \"answer\": \"energy to take a nucleus apart\", \"feedback\": \"$B = \\\\Delta m \\\\cdot c^2$: you must *add* it to separate the nucleons.\"}, {\"text\": \"binding energy per nucleon\", \"answer\": \"average binding of one nucleon\", \"feedback\": \"$B/A$, the height of the curve.\"}, {\"text\": \"Q-value\", \"answer\": \"energy released in a reaction\", \"feedback\": \"$Q = B_\\\\text{after} - B_\\\\text{before}$.\"}, {\"text\": \"fusion\", \"answer\": \"light nuclei join\", \"feedback\": \"Fusion climbs the curve from the left.\"}, {\"text\": \"fission\", \"answer\": \"a heavy nucleus splits\", \"feedback\": \"Fission climbs the curve from the right.\"}, {\"text\": \"atomic mass unit $\\\\text{u}$\", \"answer\": \"1/12 of the mass of a carbon-12 atom\", \"feedback\": \"$1\\\\ \\\\text{u} = 1.661 \\\\cdot 10^{-27}\\\\ \\\\text{kg}$; carbon-12 has exactly $12\\\\ \\\\text{u}$.\"}], \"done\": \"You have the words of nuclear energy.\"}</script></div>"
   },
   {
    "id": "back-to-predictions",
@@ -195,6 +195,36 @@
    "sections": [
     "Esimerkki"
    ]
+  },
+  {
+   "id": "fe-binding",
+   "stage": "sovella",
+   "type": "numeric",
+   "title": "The binding energy per nucleon of iron-56",
+   "prompt": "Iron-56, $^{56}_{26}\\text{Fe}$, has the atomic mass $m(^{56}\\text{Fe}) = 55.934936\\,\\text{u}$. Use $m_\\text{H} = 1.007825\\,\\text{u}$ and $m_\\text{n} = 1.008665\\,\\text{u}$. Calculate its mass defect, its binding energy $B$ and the binding energy per nucleon $B/A$, in $\\text{MeV}$. Then compare with $7.07\\,\\text{MeV}$ for helium-4: which nucleus is more tightly bound per nucleon? Enter $B/A$.",
+   "answer": 8.79,
+   "unit": "MeV",
+   "tolerance": 0.01,
+   "hints": [
+    "Iron-56 has $Z = 26$ protons and $N = 56 - 26 = 30$ neutrons. Use the hydrogen-1 atom for each proton, as for helium.",
+    "$\\Delta m = 26 \\cdot 1.007825\\,\\text{u} + 30 \\cdot 1.008665\\,\\text{u} - 55.934936\\,\\text{u} = 0.528464\\,\\text{u}$.",
+    "Multiply by $931.5\\,\\text{MeV/u}$ to get $B$, then divide by the number of nucleons $A = 56$."
+   ],
+   "mistakes": [
+    {
+     "value": 492.26,
+     "feedback": "This is the total binding energy $B$. The question asks for the energy per nucleon: divide by $A = 56$."
+    },
+    {
+     "value": 8.553,
+     "feedback": "You used the mass of a bare proton, $1.007276\\,\\text{u}$, instead of the hydrogen-1 atom, $1.007825\\,\\text{u}$. The iron atom includes $26$ electrons, so use the atom masses."
+    },
+    {
+     "value": 8.371,
+     "feedback": "You treated all $56$ nucleons as hydrogen atoms. Only $26$ are protons; the other $30$ are neutrons, which are heavier."
+    }
+   ],
+   "solution": "**Given:** $m(^{56}\\text{Fe}) = 55.934936\\,\\text{u}$, $m_\\text{H} = 1.007825\\,\\text{u}$, $m_\\text{n} = 1.008665\\,\\text{u}$, $Z = 26$, $N = 30$, $A = 56$, $1\\,\\text{u} \\cdot c^2 = 931.5\\,\\text{MeV}$\n\n**Find:** the binding energy per nucleon $B/A$ of iron-56, and which of iron-56 and helium-4 is more tightly bound\n\n**Principle:** The mass defect of the nucleus is the mass of its separate parts minus the mass of the atom; it becomes the binding energy through $E = \\Delta m \\cdot c^2$. Dividing by the number of nucleons gives the binding of an average nucleon.\n\n**Formula:**\n\n$$\\Delta m = Z m_\\text{H} + N m_\\text{n} - m_\\text{atom}, \\quad B = \\Delta m \\cdot c^2, \\quad \\frac{B}{A}$$\n\n**Unit conversions:** The mass defect stays in $\\text{u}$ and $1\\,\\text{u} \\cdot c^2 = 931.5\\,\\text{MeV}$ turns it into megaelectronvolts.\n\n**Substitution:**\n\n$$\\begin{aligned} \\Delta m &= 26 \\cdot 1.007825\\,\\text{u} + 30 \\cdot 1.008665\\,\\text{u} \\\\ &\\quad - 55.934936\\,\\text{u} \\\\ &= 0.528464\\,\\text{u} \\\\ B &= 0.528464\\,\\text{u} \\cdot 931.5\\,\\text{MeV/u} \\\\ &= 492.3\\,\\text{MeV} \\\\ \\frac{B}{A} &= \\frac{492.3\\,\\text{MeV}}{56} = 8.790\\,\\text{MeV} \\end{aligned}$$\n\n**Answer:** $B/A = 8.79\\,\\text{MeV}$ per nucleon. This is larger than the $7.07\\,\\text{MeV}$ of helium-4, so iron-56 is more tightly bound per nucleon.\n\n**Reasonableness:** The result is near the peak of the curve at about $8.8\\,\\text{MeV}$, as it should be for iron. Also $\\Delta m / m_\\text{parts} = 0.528464 : 56.4634 = 0.94\\,\\%$, a little more than the $0.75\\,\\%$ of helium-4."
   },
   {
    "id": "dt-q",
@@ -237,7 +267,7 @@
     },
     {
      "text": "The neutron mass should be the same as the proton mass.",
-     "feedback": "The neutron really is heavier, $1.008665\\ \\text{u}$. The error is the proton: a bare proton was subtracted from a whole atom with electrons."
+     "feedback": "The neutron really is heavier, $1.008665\\ \\text{u}$. The error is the proton: a bare proton mass was added to the neutron masses and compared with a whole atom with electrons."
     },
     {
      "text": "The factor $931.5\\ \\text{MeV/u}$ is wrong for a nucleus.",
@@ -331,7 +361,8 @@
      "text": "$^{4}\\text{He}$, because it is so stable",
      "feedback": "Helium-4 is very stable for a light nucleus, $7.07\\ \\text{MeV}$, but iron is more tightly bound per nucleon."
     }
-   ]
+   ],
+   "optional": true
   },
   {
    "id": "check-explain",
@@ -339,7 +370,7 @@
    "type": "explain",
    "title": "4. Explain: the end of a star",
    "prompt": "A massive star fuses lighter elements into heavier ones, step by step, until its core is mostly iron. Then the fusion stops. Explain with the binding energy curve why a star cannot get energy by fusing iron.\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>On the binding energy curve, iron …</li><li>If iron nuclei fused, the product would …</li><li>Energy is released only when …</li><li>Therefore the star …</li></ul></div>",
-   "model": "On the binding energy curve, iron is at the peak: its nucleons are the most tightly bound, about $8.8\\ \\text{MeV}$ per nucleon. If iron nuclei fused, the product would be heavier and less tightly bound, so it would have *more* mass than the fuel. Energy is released only when a reaction moves towards larger $B/A$. Fusing iron would therefore take energy instead of giving it, and the star's core loses its source of energy.",
+   "model": "On the binding energy curve, iron is at the peak: its nucleons are the most tightly bound, about $8.8\\ \\text{MeV}$ per nucleon. If iron nuclei fused, the product would be less tightly bound, with a lower $B/A$, so its mass would be larger than the mass of the two iron nuclei. Energy is released only when a reaction moves towards larger $B/A$. Fusing iron would therefore take energy instead of giving it, and the star's core loses its source of energy.",
    "criteria": [
     "The answer says that iron is at or near the peak of $B/A$.",
     "The answer says that fusing iron gives a less tightly bound product (lower $B/A$, more mass).",

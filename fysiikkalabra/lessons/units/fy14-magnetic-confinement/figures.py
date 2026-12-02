@@ -160,32 +160,41 @@ def mirror():
 
 
 def torus():
-    """Why a ring: in a straight field the particles leave through the ends; bent into a torus, the field lines close."""
-    f = Fig("fy14mc-torus", 300, "Two diagrams. Left: a straight tube with coils around it; green field lines run along it and "
-            "out of both open ends, and particles spiralling along the field lines escape through the ends. Right: the same coils "
-            "bent into a ring, seen from above; the green field lines go round and round and close on themselves, so there are no "
-            "ends to escape through.")
-    # straight
-    for x in range(40, 260, 30):
-        f.add(f'<ellipse cx="{x}" cy="150" rx="9" ry="66" fill="none" stroke="{HEAT}" stroke-width="6"/>')
-    for dy in (-36, 0, 36):
-        f.line(10, 150 + dy, 290, 150 + dy, B_COL, 2.5)
-        f.arrow(150, 150 + dy, 170, 150 + dy, B_COL, 2.5, 11)
-    for xs, sgn in ((268, 1), (32, -1)):
-        pts = [(xs + sgn * i * 0.9, 150 - 18 + 10 * math.sin(i * 0.5)) for i in range(0, 34)]
-        f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts), stroke=INK, w=2)
-        f.arrow(pts[-1][0], pts[-1][1], pts[-1][0] + sgn * 16, pts[-1][1], INK, 2.5, 11)
-    f.tex(150, 284, r"\text{open ends: particles leak}", "middle")
-    # torus
-    cx, cy = 450, 140
-    for j in range(12):
-        phi = 2 * math.pi * j / 12
-        x, y = cx + 92 * math.cos(phi), cy + 92 * math.sin(phi)
-        f.add(f'<ellipse cx="{n(x)}" cy="{n(y)}" rx="8" ry="40" fill="none" stroke="{HEAT}" stroke-width="6" transform="rotate({n(math.degrees(phi) + 90)} {n(x)} {n(y)})"/>')
-    for r in (70, 92, 114):
+    """Why a ring: in a straight field the particles leave through the ends; bent into a torus, the field lines close, and
+    the coils are closer together on the inside, where the field is stronger. Two panels one above the other."""
+    f = Fig("fy14mc-torus", 600, "Two diagrams, one above the other. Top: a straight tube with eight coils around it; green field "
+            "lines run along it and out of both open ends, and two particles spiral along the field line out of the ends, so they "
+            "escape. Bottom: the same coils bent into a ring, seen from above; the green field lines go round and round and "
+            "close on themselves, so there are no ends. The coils are packed closer together on the inside of the ring than on "
+            "the outside, so the field B is stronger on the inside and weaker on the outside.")
+    # straight tube
+    cy0 = 105
+    for x in range(150, 451, 43):
+        f.add(f'<ellipse cx="{x}" cy="{cy0}" rx="9" ry="64" fill="none" stroke="{HEAT}" stroke-width="6"/>')
+    for dy in (-38, 0, 38):
+        f.line(14, cy0 + dy, 586, cy0 + dy, B_COL, 2.5)
+        f.arrow(300, cy0 + dy, 322, cy0 + dy, B_COL, 2.5, 12)
+    for xs, sgn in ((470, 1), (130, -1)):
+        pts = [(xs + sgn * i * 1.6, cy0 + 15 * math.sin(i * 0.55)) for i in range(0, 56)]
+        f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts), stroke=INK, w=2.5)
+        f.arrow(pts[-1][0] - sgn * 6, pts[-1][1], pts[-1][0] + sgn * 12, pts[-1][1], INK, 2.5, 12)
+    f.tex(300, 212, r"\text{open ends: particles leak}", "middle")
+    # ring: field lines and 16 coils, closer together on the inside
+    cx, cy, R = 190, 395, 100
+    for j in range(16):
+        phi = 2 * math.pi * j / 16
+        x, y = cx + R * math.cos(phi), cy + R * math.sin(phi)
+        f.add(f'<ellipse cx="{n(x)}" cy="{n(y)}" rx="6" ry="46" fill="none" stroke="{HEAT}" stroke-width="5" transform="rotate({n(math.degrees(phi) + 90)} {n(x)} {n(y)})"/>')
+    for r in (72, 100, 128):
         f.add(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{B_COL}" stroke-width="2.5"/>')
-        f.arrow(cx + r, cy - 4, cx + r, cy + 10, B_COL, 2.5, 11)
-    f.tex(450, 284, r"\text{a ring: no ends}", "middle")
+        f.arrow(cx + r, cy - 4, cx + r, cy + 10, B_COL, 2.5, 12)
+    f.tex(cx, cy - 18, r"B", "middle", color=B_COL)
+    f.tex(cx, cy + 14, r"\text{stronger}", "middle", color=B_COL)
+    f.tex(cx + 168, cy - 18, r"B", "start", color=B_COL)
+    f.tex(cx + 168, cy + 14, r"\text{weaker}", "start", color=B_COL)
+    f.tex(cx + 168, cy + 56, r"\text{coils far apart}", "start")
+    f.tex(cx + 168, cy + 88, r"\text{outside}", "start")
+    f.tex(300, 580, r"\text{a ring: no ends}", "middle")
     return f.svg()
 
 
