@@ -311,7 +311,7 @@ Radon is the largest single source of radiation dose in Finland and, after smoki
 
 The parent of radon, radium-226, whose half-life is about $1600$ years, and the start of the decay series, uranium-238, are in the soil and bedrock, so radon forms again all the time.
 
-When warm indoor air rises and leaves, a lower pressure arises in the lower part of the house, which draws radon-rich air from the soil in through the cracks in the foundations. With the windows shut, as much radon decays as comes in, and the concentration settles at a high level. In a tightly closed flat the concentration usually increases, because the air is exchanged less.
+When warm indoor air rises and leaves, a lower pressure arises in the lower part of the house, which draws radon-rich air from the soil in through the cracks in the foundations. The mean life of radon is about $5.5$ days, so decay removes only a little of it; most radon leaves with the exchange of air. With the windows shut, the air is exchanged slowly and the concentration settles at a high level. In a tightly closed flat the concentration usually increases, because the air is exchanged less.
 
 The concentration is reduced by improving the ventilation, sealing the cracks in the foundations and installing a radon extraction fan, which draws the air from under the house outside.
 

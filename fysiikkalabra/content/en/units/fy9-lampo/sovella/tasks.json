@@ -298,7 +298,7 @@
           "id": "a",
           "kind": "graph",
           "points": 5,
-          "text": "Draw a graph of the mass of water vaporised as a function of the power of the heater, and fit a suitable model to the points.",
+          "text": "Draw a graph of the mass of water vaporised as a function of the power of the heater, fit a suitable model to the points and extend the fitted line as a dashed line to the horizontal axis.",
           "hints": [
             "Which quantity does the group set and which is the measured result? Which one belongs on the horizontal axis?",
             "Plot the five points $(P,\\ \\Delta m)$ and fit a line that runs between the points. Look at whether it passes through the origin.",
@@ -625,7 +625,7 @@
           "id": "c",
           "kind": "word",
           "points": 5,
-          "text": "The group wants to repeat the measurement more reliably. Suggest three improvements and justify which source of error each one affects.",
+          "text": "The group wants to repeat the measurement more reliably. Suggest three improvements, justify which source of error each one affects, and say how the uncertainty of the result can be estimated.",
           "hints": [
             "Go through the group's report step by step: at which steps can an error arise that affects the result?",
             "Write each improvement in the form: what the source of error is, how it distorts the result, and how the improvement removes or reduces it. The energy balance assumes that all the heat exchange takes place in the cup.",

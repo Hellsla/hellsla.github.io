@@ -338,7 +338,7 @@ $$ ja $85\,\% = 0{,}85$.
 **Muunnokset:** $4{,}0\,\text{km} = 4{,}0 \cdot 1000\,\text{m} = 4000\,\text{m}$.
 **Sijoitus:** $mgh = 1600\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 250\,\text{m} = 3\,924\,000\,\text{J}$, $Fs = 450\,\text{N} \cdot 4000\,\text{m} = 1\,800\,000\,\text{J}$ ja $\Delta T = \dfrac{0{,}85 \cdot 2\,124\,000\,\text{J}}{13\,500\,\tfrac{\text{J}}{\text{K}}} = \dfrac{1\,805\,400\,\text{J}}{13\,500\,\tfrac{\text{J}}{\text{K}}} = 133{,}7\,\text{K}$
 **Vastaus:** noin $1{,}3 \cdot 10^{2}\,\text{K}$ eli $130\,\text{K}$, kaksi merkitsevää numeroa kuten matka $4{,}0\,\text{km}$.
-**Järkevyys:** Alamäki vapauttaa noin neljä kertaa enemmän energiaa jarruihin kuin yksi pysäytys nopeudesta $90\,\text{km/h}$ ($1{,}81\,\text{MJ}$ ja $0{,}43\,\text{MJ}$), joten nousu on noin neljä kertaa suurempi. Ilman jäähtymistä levyt kuumenisivat noin $150\,{}^\circ\text{C}$:seen, mikä on mahdollista mutta jo lähellä tavallisen jarrun mukavaa käyttöaluetta.
+**Järkevyys:** Alamäki vapauttaa noin neljä kertaa enemmän energiaa jarruihin kuin yksi pysäytys nopeudesta $90\,\text{km/h}$ ($1{,}81\,\text{MJ}$ ja $0{,}43\,\text{MJ}$), joten nousu on noin neljä kertaa suurempi. Ilman jäähtymistä levyt kuumenisivat noin $150\,{}^\circ\text{C}$:seen, mikä on mahdollista: jarrulevyt kuumenevat ajossa usein satoihin asteisiin.
 
 ### c)
 **Annettu:** b-kohdan levyihin tullut energia $Q = 1{,}805\,\text{MJ}$; levyjen lämpötila nousi $80\,\text{K}$; $c\,m_\text{l} = 13\,500\,\text{J/K}$
@@ -510,7 +510,7 @@ m_\text{jäljellä} &= 0{,}150\,\text{kg} - 0{,}0489\,\text{kg} \\
 \end{aligned}
 $$
 **Vastaus:** Jäätä on jäljellä noin $0{,}101\,\text{kg}$, kolme merkitsevää numeroa kuten lähtötiedot; lämpötila on $0\,{}^\circ\text{C}$.
-**Järkevyys:** Sulaneen jään osuus on $0{,}0489 : 0{,}150 \approx 33\,\%$, ja vesi luovutti $20{,}1\,\text{kJ}$ eli noin $37\,\%$ kaiken jään sulattamiseen tarvittavasta $53{,}9\,\text{kJ}$:sta; osuudet ovat samaa suuruusluokkaa, koska osa energiasta kului jään lämmittämiseen.
+**Järkevyys:** Sulaneen jään osuus on $0{,}0489 : 0{,}150 \approx 33\,\%$, ja vesi luovutti $20{,}1\,\text{kJ}$ eli noin $37\,\%$ kaiken jään sulattamiseen tarvittavasta $53{,}9\,\text{kJ}$:sta; sulaneen jään osuus on pienempi kuin veden luovuttama osuus, koska osa luovutetusta energiasta kului jään lämmittämiseen eikä sulattamiseen.
 
 ### Yleisiä virheitä
 - a-kohdassa jään lämmitys $3{,}78\,\text{kJ}$ unohdetaan tai lämpötilan muutokseksi otetaan $0\,{}^\circ\text{C}$ jään $-12{,}0\,{}^\circ\text{C}$:n sijasta.

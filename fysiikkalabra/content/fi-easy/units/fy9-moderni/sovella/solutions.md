@@ -311,7 +311,7 @@ Radon on Suomessa suurin yksittäinen säteilyannoksen lähde. Tupakoinnin jälk
 
 Radon syntyy radium-226:sta, jonka puoliintumisaika on noin $1600$ vuotta. Hajoamissarja alkaa uraani-238:sta. Molemmat ovat maaperässä ja kalliossa, joten radonia syntyy koko ajan uudelleen.
 
-Lämmin sisäilma nousee ylös ja poistuu. Silloin talon alaosaan syntyy alipaine eli pienempi paine kuin ulkona. Alipaine imee maaperästä radonpitoista ilmaa sisään perustusten raoista. Kun ikkunat ovat kiinni, radonia hajoaa yhtä paljon kuin sitä tulee sisään. Pitoisuus asettuu korkealle tasolle. Tiiviisti suljetussa asunnossa pitoisuus yleensä kasvaa, koska ilma vaihtuu vähemmän.
+Lämmin sisäilma nousee ylös ja poistuu. Silloin talon alaosaan syntyy alipaine eli pienempi paine kuin ulkona. Alipaine imee maaperästä radonpitoista ilmaa sisään perustusten raoista. Radonin keskimääräinen elinaika on noin $5{,}5$ vuorokautta. Hajoaminen poistaa radonia siis vain vähän. Radonia poistuu pääasiassa ilmanvaihdon mukana. Kun ikkunat ovat kiinni, ilmanvaihto on hidasta, ja pitoisuus asettuu korkealle tasolle. Tiiviisti suljetussa asunnossa pitoisuus yleensä kasvaa, koska ilma vaihtuu vähemmän.
 
 Pitoisuutta pienennetään kolmella tavalla: tehostetaan ilmanvaihtoa, tiivistetään perustusten raot ja asennetaan radonimuri. Radonimuri imee ilman talon alta ulos.
 

@@ -298,7 +298,7 @@
      "id": "a",
      "kind": "graph",
      "points": 5,
-     "text": "Esitä höyrystyneen veden massa kuumentimen tehon funktiona kuvaajana, ja sovita pisteisiin sopiva malli.",
+     "text": "Esitä höyrystyneen veden massa kuumentimen tehon funktiona kuvaajana, sovita pisteisiin sopiva malli ja jatka sovitettua suoraa katkoviivana vaaka-akselille asti.",
      "hints": [
       "Kumpaa suuretta ryhmä säätää ja kumpi on mittaustulos? Kumpi kuuluu vaaka-akselille?",
       "Merkitse viisi pistettä $(P,\\ \\Delta m)$ ja sovita niihin suora, joka kulkee pisteiden lomitse. Katso, kulkeeko se origon kautta.",
@@ -625,7 +625,7 @@
      "id": "c",
      "kind": "word",
      "points": 5,
-     "text": "Ryhmä haluaa toistaa mittauksen luotettavammin. Ehdota kolme parannusta ja perustele, mihin virhelähteeseen kukin vaikuttaa.",
+     "text": "Ryhmä haluaa toistaa mittauksen luotettavammin. Ehdota kolme parannusta, perustele, mihin virhelähteeseen kukin vaikuttaa, ja kerro, miten tuloksen epävarmuutta voi arvioida.",
      "hints": [
       "Käy ryhmän selostus läpi vaihe vaiheelta: missä vaiheissa voi syntyä virhe, joka vaikuttaa tulokseen?",
       "Kirjoita jokainen parannus muotoon: mikä virhelähde on, miten se vääristää tulosta ja miten parannus poistaa tai pienentää sen. Energiataseen oletus on, että koko lämmönvaihto tapahtuu mukissa.",
