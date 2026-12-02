@@ -32,7 +32,7 @@ Mitä satelliitille tapahtuisi, jos Maan gravitaatio yhtäkkiä lakkaisi vaikutt
 Mikään voima ei taivuttaisi rataa, joten satelliitti jatkaisi suoraan radan tangentin suuntaan samalla vauhdilla. Se ei putoaisi Maahan eikä kiertäisi enää ympyrää.
 ```
 
-Jos nopeus on pienempi, gravitaatio kääntää rataa jyrkemmin kuin ympyrä vaatisi: satelliitti laskeutuu alemmas ja palaa sitten lähtökorkeudelle, tai osuu Maahan, jos nopeus on paljon liian pieni. Jos nopeus on suurempi, rata kaartuu loivemmin ja satelliitti nousee kauemmas ennen paluutaan. Näissä tapauksissa rata ei ole ympyrä vaan soikea, eikä tasaisen ympyräliikkeen malli kuvaa sitä.
+Jos nopeus on pienempi, gravitaatio kääntää rataa jyrkemmin kuin ympyrä vaatisi: satelliitti laskeutuu alemmas ja palaa sitten lähtökorkeudelle, tai osuu Maahan, jos nopeus on paljon liian pieni. Jos nopeus on hieman suurempi, rata kaartuu loivemmin ja satelliitti nousee kauemmas ennen paluutaan. Näissä tapauksissa rata ei ole ympyrä vaan soikea, eikä tasaisen ympyräliikkeen malli kuvaa sitä.
 
 <svg data-fig="cannon" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva, ei mittakaavassa: kappale lähtee vaakasuoraan samasta pisteestä Maan yläpuolelta kolmella nopeudella. Radat on laskettu gravitaatiolaista. Liian pienellä nopeudella rata kaartuu jyrkemmin kuin ympyrä ja osuu Maahan. Ympyräradan nopeudella kappale kiertää lähtöpisteen etäisyydellä pysyvää ympyrää. Suuremmalla nopeudella rata kaartuu loivemmin, ja kappale loittonee kauemmas ja palaa lähtöpisteeseen. Tämä rata on ellipsi, jonka Maata lähin piste on lähtöpiste." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-6-cannon.webp" x="0" y="0" width="600" height="386.2" preserveAspectRatio="none"/>
