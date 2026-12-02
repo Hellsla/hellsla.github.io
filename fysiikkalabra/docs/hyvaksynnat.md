@@ -313,3 +313,14 @@ Lista: työjono 36:n luonnos `docs/audits/2026-11-30-itsearvio-teoiksi-luonnos.m
 
 Opettajan vastaus sanatarkasti: "36 I approve".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 56–131, docs/hyvaksynnat.md`. Kattaa uusi-sarakkeen suomenkieliset tekstit sellaisinaan; selkeä suomi ja englanti tehdään niistä A1:n mukaan. Luonnoksen huomio fy5-5 (Newtonin kolmas laki) ja fy7-6 (Lenzin laki): nimet jäävät, koska opettaja hyväksyi rivit sellaisinaan.
+
+### B 2026-12-02 klo 04.5x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi: rivin 45 (B 100, fy7-10 tavoite-1) hyväksytty teksti päättyy "…miksi valo taittuu rajapinnassa,." (ylimääräinen pilkku); suositus: poistetaan pilkku, jolloin teksti on "Osaan selittää omin sanoin, miksi valo taittuu rajapinnassa." Lisäksi koordinaattori ehdotti tiheämpiä (30 min) yhdistyskierroksia.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 132 | #1016 | itsearvio fy7-10 tavoite-1 (B 100) | Teksti: "Osaan selittää omin sanoin, miksi valo taittuu rajapinnassa." (pilkku ennen pistettä poistetaan). |
+
+Opettajan vastaus sanatarkasti: "Go with your recommendation progress: Self-assessment statements (#1016): a couple of hours, once your answer on the comma arrives."
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 132, docs/hyvaksynnat.md`.
