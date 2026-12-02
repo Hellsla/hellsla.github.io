@@ -335,3 +335,14 @@ Koordinaattori näytti PR #1035:n kuvat chatissa (Näin opiskelet, en 390 px enn
 
 Opettajan vastaus sanatarkasti: "hyväksyn #1035".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 133, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-02 klo 11.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti PR #1032:n kuvat chatissa (WhatsApp-tyylinen esikatselu fi/en ja jakokuva; kaikki kuvat `docs/audits/jakokuva/`):
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 134 | #1032 (head 1467fdf) | Linkin esikatselu, jaettu (jakokuvat `assets/shared/brand/ruukkilabra-jakokuva-fi.png` ja `-en.png`, og:image-tagit kaikille sivuille, etusivujen og:url/canonical) | Jakokuvat ja esikatselu sellaisinaan kuin PR:ssä (logo, nimi ja etusivun olemassa oleva iskulause; ei uusia tekstejä). |
+
+Opettajan vastaus sanatarkasti: "hyväksyn #1032".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 134, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
