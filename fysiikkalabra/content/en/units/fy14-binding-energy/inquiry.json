@@ -108,7 +108,7 @@
     "tolerance": 0.01,
     "hints": [
      "Helium-4 has $Z = 2$ and $N = 2$.",
-     "$m_\\text{parts} = 2 \\cdot 1.007825\\ \\text{u} + 2 \\cdot 1.008665\\ \\text{u}$.",
+     "The mass of the parts is $$m_\\text{parts} = 2 \\cdot 1.007825\\ \\text{u} + 2 \\cdot 1.008665\\ \\text{u}.$$",
      "$m_\\text{parts} = 4.032980\\ \\text{u}$; now subtract $4.002603\\ \\text{u}$."
     ],
     "mistakes": [
@@ -207,7 +207,7 @@
    "tolerance": 0.01,
    "hints": [
     "Iron-56 has $Z = 26$ protons and $N = 56 - 26 = 30$ neutrons. Use the hydrogen-1 atom for each proton, as for helium.",
-    "$\\Delta m = 26 \\cdot 1.007825\\,\\text{u} + 30 \\cdot 1.008665\\,\\text{u} - 55.934936\\,\\text{u} = 0.528464\\,\\text{u}$.",
+    "$$\\begin{aligned} \\Delta m &= 26 \\cdot 1.007825\\,\\text{u} + 30 \\cdot 1.008665\\,\\text{u} \\\\ &\\quad - 55.934936\\,\\text{u} \\\\ &= 0.528464\\,\\text{u} \\end{aligned}$$",
     "Multiply by $931.5\\,\\text{MeV/u}$ to get $B$, then divide by the number of nucleons $A = 56$."
    ],
    "mistakes": [
@@ -224,7 +224,7 @@
      "feedback": "You treated all $56$ nucleons as hydrogen atoms. Only $26$ are protons; the other $30$ are neutrons, which are heavier."
     }
    ],
-   "solution": "**Given:** $m(^{56}\\text{Fe}) = 55.934936\\,\\text{u}$, $m_\\text{H} = 1.007825\\,\\text{u}$, $m_\\text{n} = 1.008665\\,\\text{u}$, $Z = 26$, $N = 30$, $A = 56$, $1\\,\\text{u} \\cdot c^2 = 931.5\\,\\text{MeV}$\n\n**Find:** the binding energy per nucleon $B/A$ of iron-56, and which of iron-56 and helium-4 is more tightly bound\n\n**Principle:** The mass defect of the nucleus is the mass of its separate parts minus the mass of the atom; it becomes the binding energy through $E = \\Delta m \\cdot c^2$. Dividing by the number of nucleons gives the binding of an average nucleon.\n\n**Formula:**\n\n$$\\Delta m = Z m_\\text{H} + N m_\\text{n} - m_\\text{atom}, \\quad B = \\Delta m \\cdot c^2, \\quad \\frac{B}{A}$$\n\n**Unit conversions:** The mass defect stays in $\\text{u}$ and $1\\,\\text{u} \\cdot c^2 = 931.5\\,\\text{MeV}$ turns it into megaelectronvolts.\n\n**Substitution:**\n\n$$\\begin{aligned} \\Delta m &= 26 \\cdot 1.007825\\,\\text{u} + 30 \\cdot 1.008665\\,\\text{u} \\\\ &\\quad - 55.934936\\,\\text{u} \\\\ &= 0.528464\\,\\text{u} \\\\ B &= 0.528464\\,\\text{u} \\cdot 931.5\\,\\text{MeV/u} \\\\ &= 492.3\\,\\text{MeV} \\\\ \\frac{B}{A} &= \\frac{492.3\\,\\text{MeV}}{56} = 8.790\\,\\text{MeV} \\end{aligned}$$\n\n**Answer:** $B/A = 8.79\\,\\text{MeV}$ per nucleon. This is larger than the $7.07\\,\\text{MeV}$ of helium-4, so iron-56 is more tightly bound per nucleon.\n\n**Reasonableness:** The result is near the peak of the curve at about $8.8\\,\\text{MeV}$, as it should be for iron. Also $\\Delta m / m_\\text{parts} = 0.528464 : 56.4634 = 0.94\\,\\%$, a little more than the $0.75\\,\\%$ of helium-4."
+   "solution": "**Given:** $m(^{56}\\text{Fe}) = 55.934936\\,\\text{u}$, $m_\\text{H} = 1.007825\\,\\text{u}$, $m_\\text{n} = 1.008665\\,\\text{u}$, $Z = 26$, $N = 30$, $A = 56$, $1\\,\\text{u} \\cdot c^2 = 931.5\\,\\text{MeV}$\n\n**Find:** the binding energy per nucleon $B/A$ of iron-56, and which of iron-56 and helium-4 is more tightly bound\n\n**Principle:** The mass defect of the nucleus is the mass of its separate parts minus the mass of the atom; it becomes the binding energy through $E = \\Delta m \\cdot c^2$. Dividing by the number of nucleons gives the binding of an average nucleon.\n\n**Formula:**\n\n$$\\begin{aligned} \\Delta m &= Z m_\\text{H} + N m_\\text{n} - m_\\text{atom} \\\\ B &= \\Delta m \\cdot c^2 \\\\ \\frac{B}{A} &= \\frac{\\Delta m \\cdot c^2}{A} \\end{aligned}$$\n\n**Unit conversions:** The mass defect stays in $\\text{u}$ and $1\\,\\text{u} \\cdot c^2 = 931.5\\,\\text{MeV}$ turns it into megaelectronvolts.\n\n**Substitution:**\n\n$$\\begin{aligned} \\Delta m &= 26 \\cdot 1.007825\\,\\text{u} + 30 \\cdot 1.008665\\,\\text{u} \\\\ &\\quad - 55.934936\\,\\text{u} \\\\ &= 0.528464\\,\\text{u} \\\\ B &= 0.528464\\,\\text{u} \\cdot 931.5\\,\\text{MeV/u} \\\\ &= 492.3\\,\\text{MeV} \\\\ \\frac{B}{A} &= \\frac{492.3\\,\\text{MeV}}{56} = 8.790\\,\\text{MeV} \\end{aligned}$$\n\n**Answer:** $B/A = 8.79\\,\\text{MeV}$ per nucleon. This is larger than the $7.07\\,\\text{MeV}$ of helium-4, so iron-56 is more tightly bound per nucleon.\n\n**Reasonableness:** The result is near the peak of the curve at about $8.8\\,\\text{MeV}$, as it should be for iron. Also $\\Delta m / m_\\text{parts} = 0.528464 : 56.4634 = 0.94\\,\\%$, a little more than the $0.75\\,\\%$ of helium-4."
   },
   {
    "id": "dt-q",
