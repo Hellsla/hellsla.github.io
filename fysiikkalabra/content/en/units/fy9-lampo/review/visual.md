@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: c012f8b8e54f08cd
+CONTENT-HASH: f601a77c04af2a8d
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy9-lampo-s3-graph (exercise 2.2-3 solution) — the two dashed ring markers at the ends of the extrapolated line are not explained in the description or beside the graph — say in the description that the rings mark the extrapolated ends of the fit, or drop them.
-- [Minor] kayra graph (Theory) — the label Q = cmΔT = 419 kJ sits close to the rising line and the bracket; a little more clearance would read better at 390 px.
-- [Minor] Sovella 390 px captures — the "Which step was hardest?" chip rows take a lot of height under every solution; acceptable, shared component, nothing to change in the unit.
+- [Minor] kayra graph (Theory, selita-1280-3) — the labels "Q = sm = 334 kJ" and "Q = cmΔT = 419 kJ" sit close to the line and brackets, and the left tick -20 crowds the first marker; a little more clearance would read better at 390 px.
+- [Minor] fy9-lampo-s3-graph (closed solution, not in any capture) — judged from source and the previous round's render only; check that the dashed ring markers of the extrapolated ends are explained in the description.
+- [Minor] Sovella 390 px captures — the "Which step was hardest?" chip rows are tall under every solution; shared component, nothing to change in the unit.
 
 ## Checked
-- Contact sheets 1–5 (all states at 390 and 1280 px, all stages); top-1280 (opening); selita-1280-3 (theory, kayra graph, formula tables at full size).
-- Hero illustration (top-1280): restrained, clear, a lean-to, a pot over a fire and a bucket; fits the Why question.
-- Kartta recognition chart and the kayra graph at contact-sheet and 1280 resolution; both legible, with quantities and units on the axes.
-- fy9-lampo-s3-graph: not in any capture (it sits in a closed solution), so rendered separately at 390 px from the preview; axes with units, black data points, fit line, dashed extrapolation, orange loss marker.
-- Stage exercises-1280, worked-solution layouts at 390 px (sovella parts 1–11), the teacher notes: no clipping, formulas aligned, answers boxed.
-- Language: English reads naturally, one voice, terms consistent; every number with a unit is in LaTeX.
+- Contact sheets 1 and 3 (the opening, Predict, Investigate, Theory, Examples, Exercises, Test and assess, teacher notes at 390 and 1280 px).
+- top-1280 (opening, hero illustration): restrained, clear, fits the Why question; the learn box beside it reads well.
+- selita-1280-3 (kayra heating-curve graph, formula tables, balance equation, common mistakes) at full size.
+- Recognition chart (kartta) and worked solutions at 390 px (sovella parts) at contact-sheet resolution: formulas aligned, answers boxed, nothing clipped.
+- Not opened at full size: the individual fig-N captures and the s3-graph (in a closed solution).
+- Language: English reads naturally, one voice, terms consistent; numbers with units are in LaTeX.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
