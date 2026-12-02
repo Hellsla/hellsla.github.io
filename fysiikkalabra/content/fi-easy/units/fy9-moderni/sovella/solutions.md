@@ -642,7 +642,7 @@ d &= \dfrac{8400\,\text{km/s}}{72\,\tfrac{\text{km/s}}{\text{Mpc}}} \\
 &= 116{,}7\,\text{Mpc}
 \end{aligned}
 $$
-**Vastaus:** $d \approx 1{,}2 \cdot 10^{2}\,\text{Mpc}$ eli noin $120\,\text{Mpc}$. Tuloksessa on kaksi merkitsevää numeroa, kuten nopeudessa $8400\,\text{km/s}$ ja Hubblen vakiossa.
+**Vastaus:** $d \approx 1{,}2 \cdot 10^{2}\,\text{Mpc}$ eli noin $120\,\text{Mpc}$. Tuloksessa on kaksi merkitsevää numeroa, koska Hubblen vakio on annettu kahden numeron tarkkuudella.
 **Järkevyys:** Etäisyys $117\,\text{Mpc}$ on kuvaajan alueella. Kuvaajan suora antaa etäisyydellä $120\,\text{Mpc}$ nopeuden noin $8600\,\text{km/s}$. Se on lähellä annettua nopeutta $8400\,\text{km/s}$, joten tulos on oikean suuruinen.
 
 ### c)

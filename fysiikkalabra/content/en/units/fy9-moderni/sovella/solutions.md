@@ -642,7 +642,7 @@ d &= \dfrac{8400\,\text{km/s}}{72\,\tfrac{\text{km/s}}{\text{Mpc}}} \\
 &= 116.7\,\text{Mpc}
 \end{aligned}
 $$
-**Answer:** $d \approx 1.2 \cdot 10^{2}\,\text{Mpc}$, about $120\,\text{Mpc}$. Two significant figures, like the velocity $8400\,\text{km/s}$ and the Hubble constant.
+**Answer:** $d \approx 1.2 \cdot 10^{2}\,\text{Mpc}$, about $120\,\text{Mpc}$. Two significant figures, because the Hubble constant is given to two figures.
 **Reasonableness:** The distance $117\,\text{Mpc}$ is within the range of the graph, and the line of the graph gives at the distance $120\,\text{Mpc}$ a velocity of about $8600\,\text{km/s}$. It is close to the given velocity $8400\,\text{km/s}$, so the result is of the right size.
 
 ### c)

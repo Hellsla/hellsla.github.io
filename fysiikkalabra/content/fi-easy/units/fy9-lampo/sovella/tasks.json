@@ -617,7 +617,7 @@
             {
               "key": "conclusion",
               "points": 2,
-              "detail": "Johtopäätös ei pidä. Korjattu tulos on sama kuin taulukkoarvo, ja ero johtui väärästä oletuksesta eikä taulukosta. Muki ei selitä eroa: sen pitäisi ottaa noin $1890\\,\\text{J}$, mutta styroksimukin lämpökapasiteetti on vain muutama $\\text{J/K}$."
+              "detail": "Johtopäätös ei pidä. Korjattu tulos on sama kuin taulukkoarvo, ja ero johtui väärästä oletuksesta eikä taulukosta. Muki ei selitä eroa: se jäähtyy veden mukana ja antaa energiaa jäälle, joten mukin pois jättäminen pienentäisi tulosta eikä suurentaisi sitä."
             }
           ]
         },
@@ -963,148 +963,126 @@
     },
     {
       "id": "fy9-lampo-s8",
-      "title": "Jääpalan lämmitys",
+      "title": "Jäätä veteen",
       "source": "example",
-      "source_note": "Koe ja sen luvut ovat keksittyjä esimerkkejä. Veden ominaislämpökapasiteetti on MAFY-taulukon arvo.",
+      "source_note": "Tilanne ja sen luvut ovat keksittyjä esimerkkejä. Ominaislämpökapasiteetit ja ominaissulamislämpö ovat taulukkoarvoja.",
       "skills": [
         "fy3-7",
-        "fy3-14",
-        "fy3-6"
+        "fy3-14"
       ],
-      "figure": "fy3-7/melting-curve",
-      "text": "Pakkasessa ollutta jääpalaa lämmitetään tasaisesti. Jään lämpötila on alussa $-16\\,{}^\\circ\\text{C}$. Jääpalan massa on $0{,}60\\,\\text{kg}$. Kuvaaja esittää jään lämpötilaa $T$ siirretyn energian $Q$ funktiona. Oleta, että kaikki siirretty energia menee jääpalaan ja sen sulamisveteen. Veden ominaislämpökapasiteetti on $4{,}18\\,\\text{kJ/(kg}\\cdot\\text{K)}$.",
+      "text": "Eristettyyn astiaan kaadetaan $0{,}200\\,\\text{kg}$ vettä. Veden lämpötila on $24{,}0\\,{}^\\circ\\text{C}$. Veteen pudotetaan $0{,}150\\,\\text{kg}$ jäätä. Jään lämpötila on $-12{,}0\\,{}^\\circ\\text{C}$. Oleta, että energiaa siirtyy vain veden ja jään välillä. Veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$ ja jään $2100\\,\\text{J/(kg}\\cdot\\text{K)}$. Jään ominaissulamislämpö on $334\\,\\text{kJ/kg}$.",
       "parts": [
         {
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Määritä jään ominaislämpökapasiteetti kuvaajasta.",
+          "text": "Kuinka paljon energiaa tarvitaan jään lämmittämiseen $0\\,{}^\\circ\\text{C}$:seen ja sen sulattamiseen kokonaan?",
           "hints": [
-            "Kuvaajan ensimmäisellä osalla jää lämpenee mutta ei sula. Mikä yhteys on energian ja lämpötilan muutoksen välillä? Mitä kuvaajasta pitää lukea?",
-            "Lämpenemiseen tarvittava energia on $Q = cm\\Delta T$, joten $c = \\dfrac{Q}{m\\,\\Delta T}$.",
-            "Lue ensimmäisen osan päätepisteet: energia $Q$ ja lämpötilan muutos. Muuta kilojoulet jouleiksi ennen laskua. Käytä jään massaa $0{,}60\\,\\text{kg}$."
+            "Jää on pakkasessa. Mitkä kaksi vaihetta jään täytyy käydä läpi, ennen kuin se on kokonaan vettä lämpötilassa $0\\,{}^\\circ\\text{C}$?",
+            "Jään lämmittämiseen tarvitaan $Q_1 = c_\\text{j} m\\,\\Delta T$. Sulattamiseen tarvitaan $Q_2 = sm$. Kokonaisenergia on näiden summa.",
+            "Laske ensin lämpötilan muutos $-12{,}0\\,{}^\\circ\\text{C}$:sta $0\\,{}^\\circ\\text{C}$:seen. Laske sitten kumpikin energia ja lisää ne yhteen. Käytä samaa yksikköä, joko jouleja tai kilojouleja."
           ],
           "answer": {
-            "value": 2083,
-            "unit": "J/(kg·K)",
+            "value": 53.88,
+            "unit": "kJ",
             "tolerance": 0.02
           },
           "criteria": [
             {
-              "key": "graph_read",
-              "points": 1,
-              "detail": "Jään lämpeneminen luetaan kuvaajan ensimmäiseltä osalta: $(0\\,\\text{kJ};\\ -16\\,{}^\\circ\\text{C})$ ja $(20\\,\\text{kJ};\\ 0\\,{}^\\circ\\text{C})$."
-            },
-            {
               "key": "equation",
               "points": 1,
-              "detail": "$Q = cm\\Delta T$, josta $c = \\dfrac{Q}{m\\,\\Delta T}$"
+              "detail": "$Q = c_\\text{j} m\\,\\Delta T + sm$"
             },
             {
               "key": "calculation",
-              "points": 1,
-              "detail": "$$\n\\begin{aligned}\nc &= \\dfrac{20\\,000\\,\\text{J}}{0{,}60\\,\\text{kg} \\cdot 16\\,\\text{K}} \\\\\n&\\approx 2083\\,\\text{J/(kg}\\cdot\\text{K)}\n\\end{aligned}\n$$"
+              "points": 2,
+              "detail": "$$\n\\begin{aligned}\nQ &= 2100\\,\\text{J/(kg}\\cdot\\text{K)} \\cdot 0{,}150\\,\\text{kg} \\cdot 12{,}0\\,\\text{K} + 334\\,\\text{kJ/kg} \\cdot 0{,}150\\,\\text{kg} \\\\\n&= 3{,}78\\,\\text{kJ} + 50{,}1\\,\\text{kJ} \\\\\n&\\approx 53{,}9\\,\\text{kJ}\n\\end{aligned}\n$$"
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$c \\approx 2{,}1 \\cdot 10^{3}\\,\\text{J/(kg}\\cdot\\text{K)}$, kaksi merkitsevää numeroa"
+              "detail": "$Q \\approx 53{,}9\\,\\text{kJ}$, kolme merkitsevää numeroa kuten lähtötiedot"
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 5,
-          "text": "Määritä jään ominaissulamislämpö kuvaajasta.",
+          "points": 3,
+          "text": "Kuinka paljon energiaa vesi voi enintään luovuttaa jäähtyessään $0\\,{}^\\circ\\text{C}$:seen?",
           "hints": [
-            "Kuvaajassa on osa, jolla lämpötila ei muutu, vaikka energiaa siirtyy. Mitä jäälle silloin tapahtuu? Minkä välin kuvaajasta pitää lukea?",
-            "Sulamiseen tarvittava energia on $Q = sm$, joten $s = \\dfrac{Q}{m}$.",
-            "Lue vaakasuoran osan alku- ja loppupiste vaaka-akselilta. Sulamiseen kuluva energia on näiden erotus. Käytä kilojoulet tai joulet koko ajan samalla tavalla."
+            "Vesi antaa energiaa jäälle, ja veden lämpötila laskee. Mihin lämpötilaan vesi voi jäähtyä, jos jäätä on vielä jäljellä?",
+            "Veden luovuttama energia on $Q_\\text{v} = c_\\text{v} m_\\text{v}\\,\\Delta T_\\text{v}$.",
+            "Käytä veden massaa $0{,}200\\,\\text{kg}$ ja lämpötilan muutosta $24{,}0\\,{}^\\circ\\text{C} - 0\\,{}^\\circ\\text{C}$."
           ],
           "answer": {
-            "value": 333,
-            "unit": "kJ/kg",
-            "tolerance": 0.02
-          },
-          "criteria": [
-            {
-              "text": "Tunnistaa, että lämpötilan pysyessä vakiona arvossa $0\\,{}^\\circ\\text{C}$ siirretty energia sulattaa jään eikä nosta lämpötilaa.",
-              "tag": "concept",
-              "points": 1
-            },
-            {
-              "key": "graph_read",
-              "points": 1,
-              "detail": "Vaakasuoran osan päätepisteet $20\\,\\text{kJ}$ ja $220\\,\\text{kJ}$, joten sulamiseen kuluu $200\\,\\text{kJ}$."
-            },
-            {
-              "key": "equation",
-              "points": 1,
-              "detail": "$Q = sm$, josta $s = \\dfrac{Q}{m}$"
-            },
-            {
-              "key": "calculation",
-              "points": 1,
-              "detail": "$s = \\dfrac{200\\,\\text{kJ}}{0{,}60\\,\\text{kg}} \\approx 333\\,\\text{kJ/kg}$"
-            },
-            {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "$s \\approx 3{,}3 \\cdot 10^{2}\\,\\text{kJ/kg}$, kaksi merkitsevää numeroa; sama kuin taulukon arvo $334\\,\\text{kJ/kg}$."
-            }
-          ]
-        },
-        {
-          "id": "c",
-          "kind": "calc",
-          "points": 4,
-          "text": "Lämmitystä jatketaan, kunnes lämpötila on $20\\,{}^\\circ\\text{C}$. Kuinka paljon energiaa on silloin siirretty yhteensä?",
-          "hints": [
-            "Lämpötila nousee yli sulamispisteen. Mitä jäälle on tapahtunut, ennen kuin lämpötila voi nousta yli $0\\,{}^\\circ\\text{C}$:n? Mikä nyt lämpenee?",
-            "Kokonaisenergia on vaiheiden energioiden summa: $Q = Q_\\text{jää+sulaminen} + c_\\text{v} m\\,\\Delta T$. Jälkimmäinen termi on sulamisveden lämpeneminen.",
-            "Lue kuvaajasta, kuinka paljon energiaa on siirretty, kun jää on juuri sulanut. Laske sitten veden lämpeneminen $0\\,{}^\\circ\\text{C}$:sta $20\\,{}^\\circ\\text{C}$:seen. Lisää se."
-          ],
-          "answer": {
-            "value": 270.2,
+            "value": 20.11,
             "unit": "kJ",
             "tolerance": 0.02
           },
           "criteria": [
             {
-              "key": "graph_read",
-              "points": 1,
-              "detail": "Jää on sulanut kokonaan kohdassa $220\\,\\text{kJ}$, ja sen jälkeen veden lämpötila nousee arvosta $0\\,{}^\\circ\\text{C}$."
-            },
-            {
               "key": "equation",
               "points": 1,
-              "detail": "$Q = Q_\\text{jää+sulaminen} + c_\\text{v} m\\,\\Delta T$"
+              "detail": "$Q_\\text{v} = c_\\text{v} m_\\text{v}\\,\\Delta T_\\text{v}$"
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\nc_\\text{v} m\\,\\Delta T &= 4{,}18\\,\\text{kJ/(kg}\\cdot\\text{K)} \\\\\n&\\cdot 0{,}60\\,\\text{kg} \\cdot 20\\,\\text{K} \\\\\n&\\approx 50\\,\\text{kJ}\n\\end{aligned}\n$$ ja $$\n\\begin{aligned}\nQ &\\approx 220\\,\\text{kJ} + 50\\,\\text{kJ} \\\\\n&\\approx 270\\,\\text{kJ}\n\\end{aligned}\n$$"
+              "detail": "$$\n\\begin{aligned}\nQ_\\text{v} &= 4190\\,\\text{J/(kg}\\cdot\\text{K)} \\cdot 0{,}200\\,\\text{kg} \\cdot 24{,}0\\,\\text{K} \\\\\n&\\approx 20{,}1\\,\\text{kJ}\n\\end{aligned}\n$$"
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$Q \\approx 2{,}7 \\cdot 10^{2}\\,\\text{kJ}$, kaksi merkitsevää numeroa"
+              "detail": "$Q_\\text{v} \\approx 20{,}1\\,\\text{kJ}$, kolme merkitsevää numeroa"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 4,
+          "text": "Mikä on lopputilanne? Mikä on astian lämpötila, ja onko astiassa vielä jäätä? Perustele vertaamalla a- ja b-kohdan tuloksia.",
+          "hints": [
+            "Riittääkö veden antama energia kaiken jään sulattamiseen?",
+            "Vertaa b-kohdan energiaa a-kohdan energiaan. Riittääkö b-kohdan energia ainakin jään lämmittämiseen $0\\,{}^\\circ\\text{C}$:seen?",
+            "Astiassa on sekä jäätä että vettä samassa lämpötilassa. Mikä lämpötilan täytyy olla? Selitä, miksi lämpötila ei voi olla suurempi tai pienempi."
+          ],
+          "criteria": [
+            {
+              "text": "Vertaa veden antamaa energiaa ($20{,}1\\,\\text{kJ}$) jään lämmittämiseen ja sulattamiseen tarvittavaan energiaan ($53{,}9\\,\\text{kJ}$). Päättelee, ettei kaikki jää sula.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Päättelee, että $20{,}1\\,\\text{kJ}$ riittää jään lämmittämiseen $0\\,{}^\\circ\\text{C}$:seen ($3{,}78\\,\\text{kJ}$), joten osa jäästä sulaa.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Lopputilassa on sekä jäätä että vettä, joten lämpötila on $0\\,{}^\\circ\\text{C}$. Jos lämpötila olisi suurempi, kaiken jään pitäisi sulaa. Jos lämpötila olisi pienempi, osan vedestä pitäisi jäätyä.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "Johtopäätös on perusteltu energioiden vertailulla eikä pelkällä väitteellä: lämpötila on $0\\,{}^\\circ\\text{C}$ ja jäätä on jäljellä."
             }
           ]
         },
         {
           "id": "d",
           "kind": "calc",
-          "points": 3,
-          "text": "Kuinka suuri massa jääpalasta on sulanut, kun siirretty energia on $120\\,\\text{kJ}$?",
+          "points": 5,
+          "text": "Kuinka paljon jäätä on jäljellä, kun lämpötila on tasaantunut?",
           "hints": [
-            "Sulamisen aikana lämpötila ei muutu. Kuinka suuri osa $120\\,\\text{kJ}$:sta on ehtinyt jo mennä muuhun kuin sulamiseen?",
-            "Sulamiseen käytetty energia on kokonaisenergia, josta on vähennetty jään lämmittämiseen kulunut energia $Q_1$: $m_\\text{s} = \\dfrac{Q - Q_1}{s}$.",
-            "Lue kuvaajasta, kuinka paljon energiaa jään lämmittäminen $0\\,{}^\\circ\\text{C}$:seen vaati. Vähennä se $120\\,\\text{kJ}$:sta. Jaa tulos sulamislämmöllä. Tarkista kuvaajasta, että $120\\,\\text{kJ}$ on vaakasuoralla osalla."
+            "Osa veden antamasta energiasta menee jään lämmittämiseen $0\\,{}^\\circ\\text{C}$:seen. Mihin loppu energia menee?",
+            "Sulaneen jään massa on $m_\\text{s} = \\dfrac{Q_\\text{v} - Q_1}{s}$. Jäljelle jäävä massa on $m_\\text{j} - m_\\text{s}$.",
+            "Laske jään lämmittämiseen menevä energia $Q_1$ kuten a-kohdassa. Vähennä se b-kohdan energiasta ja jaa sulamislämmöllä. Vähennä tulos lopuksi jään alkumassasta."
           ],
           "answer": {
-            "value": 0.3,
+            "value": 0.1011,
             "unit": "kg",
             "tolerance": 0.03
           },
@@ -1112,17 +1090,22 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "Sulamiseen käytetty energia on $Q - Q_1$, ja $m_\\text{s} = \\dfrac{Q - Q_1}{s}$, kun $Q_1 = 20\\,\\text{kJ}$ meni jään lämmittämiseen."
+              "detail": "$m_\\text{s} = \\dfrac{Q_\\text{v} - c_\\text{j} m_\\text{j}\\,\\Delta T_\\text{j}}{s}$ ja $m_\\text{jäljellä} = m_\\text{j} - m_\\text{s}$"
             },
             {
               "key": "calculation",
-              "points": 1,
-              "detail": "$$\n\\begin{aligned}\nm_\\text{s} &= \\dfrac{(120 - 20)\\,\\text{kJ}}{333\\,\\text{kJ/kg}} \\\\\n&\\approx 0{,}30\\,\\text{kg}\n\\end{aligned}\n$$"
+              "points": 2,
+              "detail": "$$\n\\begin{aligned}\nm_\\text{s} &= \\dfrac{20{,}1\\,\\text{kJ} - 3{,}78\\,\\text{kJ}}{334\\,\\text{kJ/kg}} \\\\\n&\\approx 0{,}0489\\,\\text{kg}\n\\end{aligned}\n$$ ja $$\n\\begin{aligned}\nm_\\text{j} &= 0{,}150\\,\\text{kg} - 0{,}0489\\,\\text{kg} \\\\\n&\\approx 0{,}101\\,\\text{kg}\n\\end{aligned}\n$$"
             },
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "$0{,}30\\,\\text{kg}$ on puolet massasta, ja $120\\,\\text{kJ}$ on vaakasuoran osan puolivälissä; lämpötila on $0\\,{}^\\circ\\text{C}$."
+              "detail": "$0{,}101\\,\\text{kg}$ on vähemmän kuin jään alkumassa $0{,}150\\,\\text{kg}$, mutta yli puolet siitä. Vesi antoi vain noin $20\\,\\text{kJ}$, ja kaiken jään sulattamiseen olisi tarvittu $54\\,\\text{kJ}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$m \\approx 0{,}101\\,\\text{kg}$, kolme merkitsevää numeroa kuten lähtötiedot"
             }
           ]
         }
@@ -1130,8 +1113,7 @@
       "links": {
         "math": "fy3-7",
         "concept": "fy3-7",
-        "communication": "fy3-6",
-        "graph": "fy3-7"
+        "communication": "fy3-14"
       }
     }
   ]
