@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: c012f8b8e54f08cd
+CONTENT-HASH: f601a77c04af2a8d
 
-Round 2, full review of the unit (en) with its eight-task Sovella set. Learning path: a campfire hook, six retrieval predictions each tied to one FY3 chapter, one heating-curve investigation the student acts on (a numeric reading with three real mistake distractors), theory, claim and find-the-error checks, four calculations, eight exam-style problems, a three-part check with exit ticket. It fits a 75 minute review, and teacher.md keeps the long problems as homework.
-
-Blocking
+## Blocking
 None.
 
-Polish
-1. s8 (Ice into water): parts a and b hand the student the plan (warm and melt the ice, cool the water to 0 C), and part c says to compare a and b. That is the most common exam hurdle, so the task is guided application rather than independent transfer. Consider making c's wording "Decide the final state and justify it", or making a–b a single part. It is the weakest task for independence.
-2. s7 (Heating a metal block) is the lightest task: three routine steps and an evaluation. Its value is the graph reading and part d. It is acceptable as the easy entry, but nothing in it needs a choice of model.
-3. s3 a asks for "a suitable model"; the straight line is not named, which is good. Part c's interpretation (loss power about 70 W) is the strongest transfer in the set.
-4. The Ennusta stage holds retrieval questions with a single correct answer rather than debatable predictions. That suits a review lesson and the feedback repairs the misconception, so it is not a problem.
+## Polish
+1. s5 b model answer (and the common-mistakes line) says the cup "cools with the water and gives energy to the ice", so leaving it out makes the group's result too small. The task never gives the cup's starting temperature. A cup that starts at room temperature takes heat from the hot water, and leaving it out then makes s too large. The conclusion that the cup does not explain the 11 % gap is right, because its heat capacity is a few J/K. Say it by magnitude (about 0.1 kJ against 18.5 kJ), or state the cup's starting temperature. As written, the direction argument teaches an unconditional rule.
+2. s3 d: the rubric and `answers.py` give about 13 % too large. The ratio 2.54/2.26 is 12.5 %, and 600/530 is 1.13. Use "about 12–13 %" in both places. The model answer uses P_h while the principle uses P_loss. Use one symbol, which also fixes the figure label.
+3. s8 c, third criterion: "if it were lower, all the water would have to freeze, but the water has time to warm the ice..." is hard to follow. Split it into the argument (ice and water together means 0 °C) and the check (20.1 kJ is more than 3.78 kJ).
+4. s7 hint 2 of part d says "resistor", but the task says "element". s7 and s8 are heavily scaffolded: s8 a and b name the stages the student should find. This is acceptable for level, but one of them could leave the first step to the student, as s5 and s1 do.
+5. s1, s5 and s8 all do an ice and water energy balance, and s8 repeats the Predict question 5. Variety is still good (graph fit, report assessment, cross-module braking, lake reasoning). When one task is next replaced, prefer a non-ice context.
 
-Tasks. s1, s2, s4, s5 and s6 use an unfamiliar authentic situation, name no model in their titles, and have connected parts of rising demand. Their rubrics award points for what the part asks (a concept point and a calculation point with detail, a shared criterion per key). The misconception-based mistakes are real: the forgotten latent heat, the missing warming of the ice, grams not converted, the ice master's and fisher's claims. The solutions follow the seven-step form and the common-mistakes lists are real. Variety: calculation, graph, reasoning, a report to assess and combining modules.
-
-Checked: the packet's inquiry.json feedback for each option; the s3, s7 and s8 solutions against their rubrics; that no title or prompt names a formula; workload; hash c012f8b8e54f08cd at start and end.
+## Checked
+- Learning path: the hook, six retrieval predictions (one per FY3 chapter, each with misconception-based feedback), the heating-curve investigation, theory, and four concept and four numeric Apply tasks. This is about 75 min, and the teacher plan fits it. No answer is disclosed before the student acts. The opening question is answered only in the theory, after the prediction.
+- Prediction feedback and numbers were recomputed (8.4 kJ, 25 g, the mistake values of the Apply numerics). They are consistent and the distractors are real misconceptions (average temperature, cold flows, holes shrink, energy used up).
+- Sovella: the eight tasks give an authentic, unfamiliar situation each, with several connected parts of rising demand. Titles and prompts name no formula; only the hints do. The rubric points add up in every part, and criteria are observable and use shared keys. The solutions follow the seven-step order, symbols before numbers, with a reasonableness check. The common mistakes are real. The workload fits (about 10 min for the start of one task, the rest homework). Judged from the packet alone: no docs/coverage file was in it, so I did not judge coverage gaps.
+- The s7 figure is needed for a–c, and its slope and values are consistent with the solution. s3 gives a table, and the model graph is described in text.
+- Finnish headings in solutions.md ("Yleisiä virheitä", "Hyväksytään myös") look like fixed keys, not content.
