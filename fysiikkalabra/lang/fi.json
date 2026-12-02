@@ -3353,140 +3353,124 @@
   "guide": {
     "_about": "Näin opiskelet -sivu nain-opiskelet.html (teacher 2026-11-08, renewed 2026-11-17): build.py study_guide. steps[] are the six steps of the path diagram (icons and badges in build.py STUDY_STEPS: the numbers are the chapter stage bar's, step 5 covers its 5 and 6); tips[] and help[] follow STUDY_TIPS and STUDY_HELP; fb_* is the teacher's feedback text, sa_* the self-assessment the chapters have.",
     "title": "Näin opit fysiikkaa",
-    "lead": "Fysiikkaa oppii kokeilemalla, pohtimalla, laskemalla ja keskustelemalla. Kaikkea ei tarvitse ymmärtää heti. Tärkeintä on yrittää itse, tarkistaa ja yrittää uudelleen.",
+    "lead": "Fysiikkaa oppii kokeilemalla, pohtimalla, laskemalla ja keskustelemalla; tärkeintä on yrittää itse, tarkistaa ja yrittää uudelleen.",
     "description": "Näin opit fysiikkaa Ruukkilabrassa: luvun kuusi vaihetta, tehokkaat opiskelutavat, avun pyytäminen sekä palautteen ja itsearvioinnin hyödyntäminen.",
     "path_h": "Näin Ruukkilabrassa opiskellaan",
-    "path_lead": "Jokainen luku etenee samoin. Numerot ovat luvun vaihepalkin numerot. Voit palata mihin tahansa vaiheeseen.",
+    "path_lead": "Jokainen luku etenee samoin; numerot ovat luvun vaihepalkin numerot.",
     "stage_no": "Luvun vaihe",
     "steps": [
       {
         "title": "Pohdinta",
-        "text": "Tutustu ilmiöön, muista, mitä jo tiedät, ja katso, mitä luvussa opit."
+        "text": "Tutustu ilmiöön ja muista, mitä jo tiedät."
       },
       {
         "title": "Ennusta",
-        "text": "Tee perusteltu ennuste ennen kokeilua. Myöhemmin vertaat sitä havaintoihisi."
+        "text": "Tee perusteltu ennuste ennen kokeilua ja vertaa sitä myöhemmin havaintoihisi."
       },
       {
         "title": "Tutki",
-        "text": "Kokeile tai tutki simulaatiota. Muuta yhtä asiaa kerrallaan, kirjaa havainnot ja tulkitse ne."
+        "text": "Kokeile tai tutki simulaatiota, muuta yhtä asiaa kerrallaan ja kirjaa havainnot."
       },
       {
         "title": "Teoria",
-        "text": "Yhdistä havaintosi käsitteisiin, malleihin ja lakeihin. Mieti myös, missä malli toimii ja missä ei."
+        "text": "Yhdistä havaintosi käsitteisiin, malleihin ja lakeihin."
       },
       {
         "title": "Esimerkit ja tehtävät",
-        "text": "Tutki malliratkaisuja ja harjoittele vihjeiden avulla. Siirry vähitellen ratkaisemaan itse."
+        "text": "Tutki malliratkaisuja, harjoittele vihjeillä ja ratkaise vähitellen itse."
       },
       {
         "title": "Testaa ja arvioi",
-        "text": "Testaa osaamisesi, tunnista, mikä on vielä epäselvää, ja päätä, mitä harjoittelet seuraavaksi."
+        "text": "Testaa osaamisesi ja päätä, mitä harjoittelet seuraavaksi."
       }
     ],
     "loop_title": "Takaisin harjoitteluun",
-    "loop_text": "Itsearvio ja palaute näyttävät, mitä kannattaa kerrata. Palaa teoriaan, esimerkkeihin tai tehtäviin ja yritä uudelleen.",
-    "core_text": "Ydinpolkuun kuuluvat laskujen lisäksi tutkimukset, selitykset ja kuvaajat. Valinnainen-merkityt tehtävät tarjoavat lisäharjoittelua.",
+    "loop_text": "Itsearvio ja palaute näyttävät, mitä kannattaa kerrata.",
     "learn_h": "Näin opit tehokkaammin",
-    "learn_lead": "Mikään keino ei toimi kaikkialla yhtä hyvin. Aloittelija tarvitsee yleensä enemmän tukea: lue esimerkit tarkasti ja käytä vihjeitä. Kun osaat enemmän, vähennä tukea. Valitse aluksi yksi tai kaksi keinoa.",
+    "learn_lead": "Aloittelija tarvitsee enemmän tukea, jota voi vähentää osaamisen kasvaessa; valitse aluksi yksi tai kaksi keinoa.",
     "tips": [
       {
         "title": "Muista, ennen kuin katsot",
-        "text": "Kirjoita ensin ulkomuistista, mitä ymmärsit, ja tarkista vasta sitten. Se opettaa enemmän kuin pelkkä uudelleenlukeminen."
+        "text": "Kirjoita ensin ulkomuistista, mitä ymmärsit, ja tarkista vasta sitten."
       },
       {
         "title": "Hajauta harjoittelu",
-        "text": "Harjoittele lyhyesti useana päivänä, älä kaikkea yhdellä kerralla. Palaa vanhoihin lukuihin viikon tai parin kuluttua."
+        "text": "Harjoittele lyhyesti useana päivänä ja palaa vanhoihin lukuihin viikon tai parin kuluttua."
       },
       {
         "title": "Sekoita tehtäviä",
-        "text": "Kun perusasiat sujuvat, ota tehtäviä eri luvuista ja tehtävätyypeistä. Mieti jokaisessa ensin, mikä periaate sopii."
+        "text": "Ota tehtäviä eri luvuista ja tehtävätyypeistä ja mieti ensin, mikä periaate sopii."
       },
       {
         "title": "Opettele esimerkeistä ja vähennä tukea",
-        "text": "Käy malliratkaisu läpi vaihe vaiheelta ja kysy, miksi se etenee noin. Käytä sitten vihjeitä ja ratkaise lopuksi ilman niitä."
-      },
-      {
-        "title": "Selitä ja perustele",
-        "text": "Sano omin sanoin, miksi ilmiö tapahtuu ja miksi valitsit juuri tämän kaavan. Perustelu paljastaa, mikä on vielä epäselvää."
+        "text": "Käy malliratkaisu läpi vaihe vaiheelta, käytä sitten vihjeitä ja ratkaise lopuksi ilman niitä."
       },
       {
         "title": "Tutki virheitäsi",
-        "text": "Älä vain korjaa vastausta. Selvitä, mistä virhe johtui: käsitteestä, kuvasta, laskusta vai yksiköstä. Kirjoita korjattu ajatus muistiin."
-      },
-      {
-        "title": "Tarkista fysiikan keinoin",
-        "text": "Piirrä voimakuvio tai hahmottele kuvaaja. Tarkista yksiköt ja mieti, onko tulos järkevä: ovatko suuruusluokka ja suunta uskottavia?"
-      },
-      {
-        "title": "Tee ratkaisusi näkyväksi",
-        "text": "Paperilla tai digitaalisesti: tee kuva, kirjaa annetut tiedot, periaate, välivaiheet ja vastaus yksikköineen sekä perustele päätelmäsi. Tärkeintä on, että ajattelusi näkyy."
+        "text": "Älä vain korjaa vastausta vaan selvitä, johtuiko virhe käsitteestä, kuvasta, laskusta vai yksiköstä."
       }
     ],
     "help_h": "Kun tehtävä ei etene",
     "help": [
       {
         "title": "Piirrä ja luettele",
-        "text": "Mitä tiedät? Mitä pitää selvittää? Jo kuva auttaa usein eteenpäin."
+        "text": "Mitä tiedät ja mitä pitää selvittää? Jo kuva auttaa usein eteenpäin."
       },
       {
         "title": "Palaa teoriaan, esimerkkiin tai vihjeeseen",
-        "text": "Lue tarvittava kohta uudelleen, katso vastaavan esimerkin ratkaisu tai avaa yksi vihje kerrallaan. Jos katsoit malliratkaisun, yritä sen jälkeen uudelleen ilman sitä."
+        "text": "Lue tarvittava kohta uudelleen, katso vastaava esimerkki tai avaa yksi vihje kerrallaan."
       },
       {
         "title": "Ratkaiskaa yhdessä",
-        "text": "Selittäkää vuorotellen ajatuksenne ja kysykää toisiltanne, miksi. Vertailkaa välivaiheita. Älkää kopioiko pelkkää vastausta."
+        "text": "Selittäkää vuorotellen ajatuksenne, kysykää toisiltanne, miksi, ja vertailkaa välivaiheita."
       },
       {
         "title": "Pyydä apua tarkasti",
-        "text": "Kerro, mitä pitää selvittää, mitä olet jo yrittänyt ja mihin kohtaan jäit jumiin. Silloin apua on helppo antaa. Apua saa kysyä heti."
+        "text": "Kerro, mitä pitää selvittää, mitä olet jo yrittänyt ja mihin jäit jumiin."
       }
     ],
     "ai_h": "Jos käytät tekoälyä",
     "ai": [
       {
         "title": "Yritä ensin itse",
-        "text": "Aloita tehtävästä itse, vaikka et pääsisi loppuun. Kun tiedät, mihin jäit, osaat kysyä tarkasti."
+        "text": "Aloita tehtävästä itse, vaikka et pääsisi loppuun."
       },
       {
         "title": "Pyydä vihje, älä valmista ratkaisua",
-        "text": "Kysy seuraavaa askelta tai selitystä käsitteestä. Valmis ratkaisu vie sinulta juuri sen ajattelun, jota harjoittelet."
+        "text": "Kysy seuraavaa askelta tai selitystä käsitteestä."
       },
       {
         "title": "Arvioi vastaus fysiikan tiedoilla",
-        "text": "Tekoäly voi erehtyä ja kuulostaa silti varmalta. Tarkista yksiköt, suuruusluokka ja suunta sekä se, sopiiko vastaus kuvaan ja teoriaan."
+        "text": "Tekoäly voi erehtyä ja kuulostaa silti varmalta; tarkista yksiköt, suuruusluokka ja suunta."
       },
       {
         "title": "Kirjoita perustelut omin sanoin",
-        "text": "Älä kopioi selitystä. Kirjoita itse, miksi valitsit periaatteen ja miten vastaus seuraa siitä. Silloin huomaat, mikä on vielä epäselvää."
+        "text": "Kirjoita itse, miksi valitsit periaatteen ja miten vastaus seuraa siitä."
       },
       {
         "title": "Varmista, että osaat ilman tekoälyä",
-        "text": "Ratkaise samanlainen tehtävä myöhemmin ilman apua. Kokeessa et voi kysyä keneltäkään."
+        "text": "Ratkaise samanlainen tehtävä myöhemmin ilman apua; kokeessa et voi kysyä keneltäkään."
       }
     ],
     "feedback_h": "Näin hyödynnät palautetta ja arvioit osaamistasi",
-    "feedback_lead": "Palaute ja itsearvio kertovat, mitä kannattaa tehdä seuraavaksi.",
     "fb_h": "Hyödynnä palautetta",
-    "fb_text": "Opettajasi voi antaa säännöllisesti palautetta tehtäviesi oikeellisuudesta ja ratkaisujen laadusta, esimerkiksi pisteinä.",
+    "fb_text": "Opettajasi voi antaa palautetta tehtäviesi oikeellisuudesta ja ratkaisujen laadusta, esimerkiksi pisteinä.",
     "fb_when": "Kun saat palautetta:",
     "fb_list": [
-      "Selvitä, missä onnistuit.",
       "Tarkastele virheitäsi ja puutteellisia perusteluja.",
-      "Korjaa ratkaisuja ja harjoittele tarvittaessa lisää.",
-      "Seuraa osaamisesi kehittymistä."
+      "Korjaa ratkaisuja ja harjoittele tarvittaessa lisää."
     ],
-    "fb_note": "Yksittäinen pistemäärä ei kuvaa koko osaamistasi. Se kertoo vain, miten tietyt ratkaisut onnistuivat sillä kertaa.",
+    "fb_note": "Yksittäinen pistemäärä ei kuvaa koko osaamistasi.",
     "sa_h": "Arvioi osaamistasi itse",
-    "sa_text": "Luvun viimeisessä vaiheessa vastaat ensin omin sanoin ja avaat vasta sitten mallivastauksen. Sen jälkeen merkitset, miten hyvin osasit: Harjoittelen vielä, Osaan osittain tai Osaan. Moduulin sivun Oma itsearvio -kohdassa näet luvun tavoitteiden arvioinnit.",
+    "sa_text": "Luvun lopussa vastaat ensin omin sanoin, avaat sitten mallivastauksen ja merkitset, miten hyvin osasit: Harjoittelen vielä, Osaan osittain tai Osaan.",
     "sa_when": "Päätä sitten seuraava askel:",
     "sa_list": [
       "Osaan: siirry eteenpäin ja kertaa asia myöhemmin.",
       "Osaan osittain: tee lisää tehtäviä ja kirjoita, mikä on vielä epävarmaa.",
       "Harjoittelen vielä: palaa teoriaan ja esimerkkeihin tai pyydä apua."
     ],
-    "sa_note": "Merkinnät tallentuvat tähän selaimeen. Ne auttavat sinua suunnittelemaan harjoitteluasi.",
-    "closing": "Fysiikka ei ole pelkkää kaavojen muistamista. Tavoitteena on ymmärtää ilmiöitä ja oppia ratkaisemaan ongelmia.",
+    "sa_note": "Merkinnät tallentuvat tähän selaimeen.",
+    "closing": "Tavoitteena on ymmärtää ilmiöitä ja oppia ratkaisemaan ongelmia.",
     "cta": "Siirry moduuleihin"
   }
 }
