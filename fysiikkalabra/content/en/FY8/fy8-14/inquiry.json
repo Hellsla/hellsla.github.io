@@ -9,14 +9,15 @@
   "prior": [
     "The intensity of gamma radiation halves in every layer of one half-value thickness $d_{1/2}$ (chapter *Ionising radiation and the body*)",
     "Activity decreases according to the decay law $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$ (chapter *The decay law and half-life*)",
-    "Effective dose in sieverts and protection by time, distance and shielding (chapter *Radiation dose and radiation safety in Finland*)"
+    "Effective dose in sieverts and protection by time, distance and shielding (chapter *Radiation dose and radiation safety in Finland*)",
+    "In beta plus decay the nucleus emits a positron, the antiparticle of the electron (chapter *The atomic nucleus and radioactive decay*)"
   ],
   "activities": [
     {
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "In a PET scan at a hospital, a small amount of radioactive sugar is injected into the patient. An hour later the patient lies inside a ring-shaped scanner, and an image appears on the screen in which a cancerous tumour glows brightly. The scanner cannot see inside the body; it only detects photons coming out of it. In another room the same hospital treats cancer with radiation that kills the cells of a tumour but spares the tissue around it.",
+      "text": "In a PET scan at a hospital, a small amount of radioactive sugar is injected into the patient. An hour later the patient lies inside a ring-shaped scanner, and an image appears on the screen in which a cancerous tumour glows brightly. The scanner cannot see inside the body; it only detects photons coming out of it. The radioactive substance in the sugar emits positrons, and when a positron meets an electron they annihilate and two $511\\,\\text{keV}$ photons leave in nearly opposite directions. In another room the same hospital treats cancer with radiation that kills the cells of a tumour but spares the tissue around it.",
       "question": "How can a device outside the body work out where inside the body the radiation came from, and how can radiation destroy a tumour without harming too much healthy tissue?"
     },
     {
@@ -190,7 +191,7 @@
       "model": "A single coincidence tells that the annihilation happened somewhere on the line segment between two detectors, because the photons leave in opposite directions; the model does not use the difference in arrival times. With the values of the model, the brightest spot of the image was about $18\\,\\text{cm}$ from the tumour after $10$ coincidences and $4.0\\,\\text{cm}$ after $20$, but after $50$ only $1.4\\,\\text{cm}$ and after $200$ it was $0\\,\\text{cm}$ away. With large values of $N$, about a quarter of the segments passed through the tumour, because there is tracer in the whole body. With few segments the random intersections are as bright as the tumour, and only after tens of segments do the segments that pass through the tumour stand out. With small values of $N$ the result varies by chance. A good image therefore needs many decays, that is, a sufficient activity. That is optimisation: the activity is chosen large enough for the image to answer the question, but no larger.",
       "criteria": [
         "I say that a single coincidence limits the source to the line segment between two detectors, and I justify it with the photons leaving in opposite directions.",
-        "Using the values of the model, I say that the brightest spot fell on the tumour only when there were tens of coincidences, and that with small numbers the result varies by chance.",
+        "Using the values of the model, I say that the brightest spot fell on the tumour only when there were tens of coincidences, and that the image becomes more accurate as the number of coincidences grows.",
         "I explain that only some of the segments pass through the tumour, because there is tracer elsewhere in the body too.",
         "I connect the required number of coincidences to the activity and the patient's dose.",
         "I call the numbers of the simulation values of the model, not measurements."

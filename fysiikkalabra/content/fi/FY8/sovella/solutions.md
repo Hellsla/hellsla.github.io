@@ -343,6 +343,7 @@ Kulmakertoimesta saadaan $K = \dfrac{1}{k^2} = 3{,}15 \cdot 10^{4}\,\tfrac{\text
 - Taustaa ei vähennetä, tai taustan $112$ pulssia vähennetään sellaisenaan, vaikka ne on laskettu viidessä minuutissa.
 - a-kohdassa pisteet yhdistetään murtoviivaksi tai origosuora pakotetaan kaikkien pisteiden läpi.
 - b-kohdassa $d$ luetaan pystyakselin leikkauskohdasta.
+- b-kohdassa $d$ luetaan kahdesta vierekkäisestä mittauspisteestä tai suoralta liian läheltä toisiaan: $d$ on tällöin epäluotettava (esimerkiksi pisteistä $r = 5{,}0\,\text{cm}$ ja $6{,}0\,\text{cm}$ tulee $d \approx 2{,}3\,\text{cm}$). Pisteet luetaan sovitetulta suoralta mittausalueen päistä.
 - c-kohdassa epävarmimmaksi nimetään lähin piste, koska sen pulssimäärä on suurin.
 - d-kohdassa päätellään, että säteily loppuu johonkin etäisyyteen.
 
