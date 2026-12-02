@@ -86,21 +86,59 @@
 
 ## The exam and time management {Koe}
 
-### The digital exam
-The physics exam is taken on a computer. The answer is written as text, formulas with the formula editor, and a graph or a drawing can be attached to the answer as a screenshot. The exam lasts six hours. It usually has 11 questions in three parts, and you answer seven:
+### Exam structure and scoring
+The physics exam is taken on a computer. The answer is written as text, formulas with the formula editor, and a graph or a drawing can be attached to the answer as a screenshot. The exam lasts six hours. It has 11 questions, and you answer at most seven. A question is worth 15, 20 or 30 points at most, and the maximum score of the whole exam is 120 points.
+
+The exam is divided into parts, and the maximum number of answers is also set for each part separately. In recent exams the parts have been these:
 
 - **Part I** is compulsory: one question, 20 points. It may contain multiple-choice items, statements and short open questions from different areas of physics.
 - **Part II**: choose 4 questions out of seven, 15 points each. The questions compare, assess and apply knowledge of physics.
 - **Part III**: choose 2 questions out of three, 20 points each. The questions use source material: you read, process and convert data and draw conclusions from it. Source material appears in most Part II questions as well: in recent exams in four or five of the seven.
 
-The maximum score of the exam is 120 points. The permitted aids and programs are given in the regulations of the Matriculation Examination Board and in the exam's own instructions. Check the current versions before the exam and practise with the exam's programs in advance ([Abitti 2 guide](tvt-abitti2.html)).
+This is the structure of recent exams. The division into parts, the forms of the questions and the points can vary from one exam to the next, so check the current structure in the exam instructions.
 
-### Time management and choosing questions
-Read the exam instructions first: they say which questions are answered and how many. Then look through all the questions and mark the ones you can certainly do. In Parts II and III you choose the questions yourself: choose those whose phenomenon you recognise and all of whose parts you can answer. Divide the time roughly by the points of the questions. Six hours are $360\,\text{min}$. If you set aside about $50\,\text{min}$ in all for reading, choosing and checking, about $60\,\text{min}$ is left for Part I, about $35\,\text{min}$ for each question of Part II and about $55\,\text{min}$ for each question of Part III. If you get stuck, write what you can and come back to the question later.
+### Limits and rules worth knowing
+- **Do not leave extra answers.** If you leave more answers to be graded than are allowed, the score is counted from the allowed number of answers with the lowest points. An extra answer therefore never adds points.
+- **Character limits are possible.** A question or a sub-question can have a maximum number of characters, and exceeding it leads to a deduction of points. The limit and how it is applied are given in the question and in the exam's good-answer characteristics.
+- **A question can cross subject boundaries.** A question can rest on, for example, the broad competences of the curriculum or on familiar content from another subject, but detailed knowledge of another subject is not required.
+
+Source: Matriculation Examination Board, [Regulations and instructions for the exams in the subjects of general studies](https://www.ylioppilastutkinto.fi/fi/tutkinnon-toimeenpano/maaraykset-ja-ohjeet/koekohtaiset-maaraykset-ja-ohjeet/reaaliaineiden) (in Finnish), sections 2.1–2.5, read on 2 December 2026.
+
+### Choosing questions
+Look through all the questions before choosing any. Next to each one, mark whether you recognise the phenomenon and which parts you could solve. Then choose the questions where points are most likely to be within reach, not the ones whose topic merely sounds most familiar.
+
+Even a demanding question can have parts that you can reach. The points of a question usually accumulate part by part, and the first parts are often easier than the last. So read all the parts before you reject a question. Also check that no part needs something you cannot do.
+
+### Time management
+Read the exam instructions first: they say which questions are answered and how many. Divide the time roughly by the points of the questions. Six hours are $360\,\text{min}$. If you set aside about $50\,\text{min}$ in all for reading, choosing and checking, about $60\,\text{min}$ is left for Part I, about $35\,\text{min}$ for each question of Part II and about $55\,\text{min}$ for each question of Part III. If you get stuck, write what you can and come back to the question later.
+
+### Good-answer characteristics
+For every exam the Board publishes the good-answer characteristics: question-by-question descriptions of what an answer must contain and what earns points. Use them when you practise: solve an old question yourself first, open the characteristics only after that and score your own answer. Note which parts were missing. The scoring is always specific to the question, so the characteristics of one question tell you nothing about the scoring of another. You find them on the [Board's page](https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet) (in Finnish).
+
+### Digital tools and Abitti 2
+The exam is taken in the Abitti 2 exam system. It has word-processing, spreadsheet and drawing programs as well as calculator and graphing tools. The programs and their versions change, so practise with the ones that the [Abitti 2 guide](tvt-abitti2.html) and the Board's pages currently name.
+
+Choose the tool by the question: formulas are written with the formula editor, data is processed in a spreadsheet and a graph is attached as a screenshot. The tool does the work, but the answer still states what was done and why. A number given by a program is not an answer (see the chapter *A complete solution*).
+
+## Seven types of question {Tyypit}
+
+The exam questions are not all of one kind. Recognise the type of the question first, because it tells you what the answer must contain. One question can be of several types: a source-material question can contain a calculation and an explanation.
+
+| Type | What is asked | How you answer |
+|---|---|---|
+| Multiple choice | the correct option or an assessment of statements | rule out the wrong options with a law of physics, do not guess; write the justification if one is asked for |
+| Calculation | the value of a quantity | a complete solution: model, equation, symbolic solution, result with a unit |
+| Verbal explanation | why something happens | the concept, the law, a chain of cause and effect and a quantity equation as the justification |
+| Graphical | a graph or a result from a graph | axes, points, fit, and its interpretation and precision |
+| Source material | a claim or conclusion from the material | refer to the material, connect it with physics and assess it critically |
+| Experimental | planning or assessing an investigation | method, equipment, variables, how the quantity is determined and reliability |
+| Combining topics | a situation that needs matters from several chapters | recognise the parts of the situation and choose a suitable model for each |
+
+The next sections show how to answer each type.
 
 ## A complete solution {Ydinajatus}
 
-**A good answer shows the reader how the result was reached, not just the final result.** That is why every calculation writes out the same seven steps that the examples and model answers of this book use. The justification says why exactly this law applies in exactly this situation: there is no friction, the state does not change, the volume stays constant.
+**A good answer shows the reader how the result was reached, not just the final result.** That is why a calculation writes out seven steps, the same ones that the examples and model answers of this book use. The justification says why exactly this law applies in exactly this situation: there is no friction, the state does not change, the volume stays constant.
 
 <svg data-fig="steps" viewBox="0 0 600 452" role="img" aria-label="Diagram: the seven steps of a complete solution as numbered cards one below the other. 1 Given and find: quantities with units. 2 Principle: the law and why it applies. 3 Formula solved: the unknown in symbols. 4 Conversions: to base units. 5 Substitution: numbers with units. 6 Answer: unit and precision. 7 Reasonableness: an estimate or a comparison. Between the cards are arrows from top to bottom." style="max-width:100%;font-size:24px">
   <rect x="16" y="14" width="568" height="50" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
@@ -148,6 +186,43 @@ Read the exam instructions first: they say which questions are answered and how 
 
 In the model answers of this book the steps have short headings: **Given** and **Find** are step 1, **Principle** step 2, **Formula** step 3, **Conversions** step 4, **Substitution** step 5, **Answer** step 6 and **Reasonableness** step 7. When you see these headings in a solution, you recognise the same seven steps.
 
+### From phenomenon to result
+The seven steps carry a line of thought from the phenomenon to the result. The table shows where the parts of the thought go.
+
+| What you show in the answer | Step |
+|---|---|
+| the phenomenon is recognised and the quantities are named | 1 Given and asked |
+| the model or law, its justification and the assumptions | 2 Principle |
+| the starting equation and the asked quantity alone | 3 Formula solved |
+| the essential steps | 4 Conversions and 5 Substitution |
+| the result with a unit and a suitable precision | 6 Answer |
+| whether the result makes sense | 7 Reasonableness |
+
+### The steps are not a form
+The seven steps are a checklist for thinking, not a formula that must look the same in every question. In a short question the principle and the reasonableness fit in a single sentence, and if no conversions are needed, step 4 is left out. In a long question the model can change in the middle of the solution, and every step needs room. Write enough that the reader can follow your reasoning without guessing.
+
+### Why a bare number is not enough
+Question: *A body falls from rest from a height of $5.0\,\text{m}$. Determine the speed of the body just before it hits the ground, when air resistance is neglected.*
+
+**Answer A.**
+
+$$
+v = \sqrt{2 \cdot 9.81 \cdot 5.0} = 9.9\,\text{m/s}
+$$
+
+**Answer B.**
+
+- Air resistance is neglected, so only gravity acts on the body. Then mechanical energy is conserved. The zero level is taken at the ground.
+- At the start the body is at rest at height $h$, and just before the impact it has speed $v$ at height zero: $mgh = \tfrac{1}{2}mv^2$.
+- The mass cancels, so $v = \sqrt{2gh}$ and $v = \sqrt{2 \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 5.0\,\text{m}} \approx 9.9\,\tfrac{\text{m}}{\text{s}}$.
+- The result has two significant figures, like the height. The speed is about $36\,\text{km/h}$, which suits a fall of five metres.
+
+Both answers have the same number, but A does not say why the calculation may be done this way. The reader cannot tell whether the writer recognised the conservation of energy or only remembered a formula. The assumption about air resistance and the justification of the model are missing. B shows that the writer understands the phenomenon.
+
+Scoring is always specific to the question. If this were a 6-point question, the instructions could give a point for each of: choosing the model, justifying the model and stating the assumption, the starting equation, the symbolic solution, the result with a unit, and the reasonableness. Then A would get only the point or two for the result, and B would get all of them. In another question the points would be divided differently.
+
+The same holds for software. A calculator or a symbolic program gives a number or an expression, but it does not say why the model applies, and it does not notice a wrongly chosen assumption. The program's result helps the answer, but it is not the justification of the answer.
+
 ### Solve in symbols first
 When the formula is solved for the unknown quantity before substituting, the reader sees what the result depends on, and the units can be checked. For example, in uniformly accelerated motion the acceleration of a body starting from rest is solved like this:
 
@@ -160,16 +235,40 @@ where $s$ is the distance travelled, $t$ the time and $a$ the acceleration. The 
 ### The precision of the answer
 Intermediate results are kept unrounded, and only the final result is rounded. A final result has as many significant figures as the least precise measured value. Exact quantities, such as integers, counted numbers and conversion factors ($1\,\text{h} = 3600\,\text{s}$), do not limit the precision. A final result without a unit does not state a quantity, so it is not an answer.
 
+## Explanation and justification {Sanallinen}
+
+In a verbal question the points come from using the concepts of physics precisely and from the way the reasoning proceeds. The answer begins with the phenomenon, continues with the law or model and ends with a conclusion that answers the question.
+
+### Precise concepts and cause and effect
+Use the concepts in their physical meaning: force, energy and temperature are not the same thing. Write the chain of cause and effect in full: what changes, why it changes and what follows from it. Compare two answers to the question *Why does the speed of a falling body increase?*
+
+- Weak: *Gravity pulls the body downwards, so it accelerates.* The claim is true, but it does not explain how speed is connected with distance.
+- Better: *Gravity does work on the body, so the kinetic energy grows by as much as the potential energy decreases: $\tfrac{1}{2}mv^2 = mgh$. The mass cancels, so the speed depends only on the height of the fall.*
+
+Add a quantity equation to the justification when it shows where the dependence comes from.
+
+### Macro and micro level
+A phenomenon can be explained on two levels, and a good answer connects them. For example, the pressure of a gas rises as the temperature rises at constant volume, because the kinetic energy of the particles grows. The particles hit the wall more often and harder, and the force per unit area on the wall increases.
+
+### The limits set by the question
+Read on what basis the explanation is asked for. *Explain using the work–energy principle* does not mean Newton's laws, and *without calculating* means that no numerical values are needed. Answer what is asked, and do not write everything you know about the topic.
+
 ## Command words {Tehtavasanat}
 
-| Word | What is expected of the answer |
-|---|---|
-| calculate, determine | a complete solution in seven steps |
-| explain | a chain of cause and effect in the concepts of physics: phenomenon, law, conclusion |
-| justify | a claim and, to support it, a law, a calculation or an observation |
-| determine graphically | a graph of the data, a fit and the value read from the fit |
-| estimate | justified assumptions, a rough calculation and a suitable precision |
-| plan | the variables, the quantities kept constant, the measurements and the sources of error |
+The command word tells what kind of answer is accepted. The examples in the table are different questions about the same situation, a fall of $5.0\,\text{m}$.
+
+| Word | Example | What is expected of the answer |
+|---|---|---|
+| calculate | Calculate the speed just before the body hits the ground. | a complete solution: the model and its justification, the equation, a result with a unit |
+| determine | Determine the speed. | a result by a chosen method, by calculation, from a graph or from data, with the method shown |
+| explain | Explain why the speed increases. | a chain of cause and effect in the concepts of physics: phenomenon, law, conclusion |
+| justify | Justify that air resistance can be neglected. | a claim and, to support it, a law, a calculation or an observation |
+| show | Show that the speed is $\sqrt{2gh}$. | reasoning or a derivation from the given data to the given result, not just a result |
+| compare | Compare falling on the Earth and on the Moon. | the same aspects of both, and their similarities and differences |
+| estimate | Estimate how much air resistance changes the result. | justified assumptions, a rough calculation and a suitable precision |
+| discuss | Discuss how the result would change for a feather. | several viewpoints and a justified position from them, with its limits |
+
+Two other phrases are common: *determine graphically* means a graph of the data, a fit and a value read from the fit, and *plan* means the variables, the quantities kept constant, the measurements and the sources of error.
 
 ## Graphs and formulas on the computer {Kuvaajat}
 
@@ -244,6 +343,37 @@ where $\Delta x$ is the difference of the vertical coordinates and $\Delta t$ th
 
 If you make the graph with a graphing program, such as Graphical Analysis, attach a screenshot to your answer showing the axes, the points and the equation of the fit. In addition, write in the text which coefficient of the fit corresponds to which quantity and what follows from it. A number printed by the program alone is not a justified answer.
 
+### What a graphical answer must show
+Making the graph is not enough alone. Also write in the answer:
+
+- **How the result was determined.** The slope was read from the fit using two points far apart, or the area was calculated between the graph and the axis.
+- **Why the fit is justified.** A straight line is fitting when the points lie near a line and the physical model predicts a line. If the model predicts something else, linearise first.
+- **What the slope or the area means.** For example, in the $(x, F)$ graph of a spring the slope is the spring constant $k$ in $\text{N/m}$, and the area under the graph is the work done on the spring. In a velocity graph the area is the displacement.
+- **To what precision the result can be given.** The scatter of the points tells the precision. Give the result with as many significant figures as the data justifies, not with all that the program prints.
+
+## Source-material and experimental questions {Aineisto}
+
+In a source-material or an experimental question the answer is built on the material or the plan. Points do not come from writing everything you know about the topic, but from using physics with exactly this material or situation.
+
+### A source-material question
+- **Identify the essential.** The material may contain much that does not relate to the question. Mark the information the question needs.
+- **Refer to the material.** Write where a number or an observation comes from: *according to the second row of the table*, *from the point on the graph*. Then the reader sees what the conclusion rests on.
+- **Use the material actively.** Calculate, compare or plot from the values in the material. Repeating the material in your own words is not an answer.
+- **Combine it with your own knowledge.** Say which law or model of physics makes the material understandable.
+- **Assess claims critically.** Ask where the claim comes from, whether the scale or the unit is misleading and whether there is a point of comparison. A claim can be only partly correct.
+
+### An experimental question
+An experimental question asks for a plan that someone else could repeat. In the answer:
+
+- you describe the experimental set-up and the measuring instruments,
+- you justify the method physically: why exactly this measurement tells the asked quantity,
+- you explain how the asked quantity is determined from the measurements,
+- you name the quantity you change, the quantity you measure and the quantities kept constant,
+- you assess reliability: the sources of error and how the result improves when the measurements are repeated or the method is improved,
+- you draw conclusions only on the basis of the data.
+
+Example: determining the acceleration of free fall. You measure the time of fall $t$ from different heights $h$. The model $h = \tfrac{1}{2}gt^2$ gives a straight line when you plot $h$ as a function of the square of the time $t^2$, and the slope is $\tfrac{1}{2}g$. You repeat each measurement and calculate the mean. The largest source of error is often timing by hand, so an improvement is a photogate or looking at a video frame by frame.
+
 ## Common mistakes {Virheet}
 
 - The final result has no unit, or it has too many significant figures.
@@ -253,6 +383,9 @@ If you make the graph with a graphing program, such as Graphical Analysis, attac
 - The slope is calculated from two neighbouring measured points and not from the fit.
 - A formula is written as an explanation without a chain of cause and effect.
 - The result is not compared with experience, so a clear calculation error goes unnoticed.
+- The answer is only a number or a result given by a program, and it does not show which model applies and why.
+- The command word is missed: *explain* is answered by calculating, or *show* by giving only a result.
+- More answers are left than are allowed, and the lowest score is the one that is left out of the count.
 
 ## Review if needed {Kertaa}
 
@@ -260,6 +393,7 @@ If you make the graph with a graphing program, such as Graphical Analysis, attac
 - Drawing a graph, the fit and the slope: in the chapter [*Graphing and fitting a straight line*](fy1-4.html).
 - Planning an experiment and the report: in the chapter [*Your own experimental investigation: planning, carrying out and reporting*](fy1-8.html).
 - A complete solution through an example: in the chapter [*Heating and cooling of matter*](fy3-6.html).
+- The work–energy principle and justifying the model in a fall: in the chapter [*Conservation of mechanical energy and the work–energy principle*](fy4-8.html).
 
 ## Worked example
 

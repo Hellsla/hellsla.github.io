@@ -86,21 +86,59 @@
 
 ## Koe ja ajankäyttö {Koe}
 
-### Sähköinen koe
-Fysiikan koe tehdään tietokoneella. Kirjoitat vastauksen tekstinä. Kaavat kirjoitat kaavaeditorilla. Kuvaajan tai piirroksen voit liittää vastaukseen kuvakaappauksena. Koe kestää kuusi tuntia. Kokeessa on yleensä 11 tehtävää. Ne ovat kolmessa osassa. Vastaat seitsemään tehtävään:
+### Kokeen rakenne ja pisteytys
+Fysiikan koe tehdään tietokoneella. Kirjoitat vastauksen tekstinä. Kaavat kirjoitat kaavaeditorilla. Kuvaajan tai piirroksen voit liittää vastaukseen kuvakaappauksena. Koe kestää kuusi tuntia. Kokeessa on 11 tehtävää. Vastaat enintään seitsemään. Yksi tehtävä on 15, 20 tai 30 pisteen arvoinen. Koko kokeesta saa yhteensä enintään 120 pistettä.
+
+Koe on jaettu osiin. Jokaiselle osalle on oma enimmäismäärä vastauksia. Viime kokeissa osat ovat olleet nämä:
 
 - **Osa I** on pakollinen. Siinä on yksi tehtävä, 20 pistettä. Tehtävässä voi olla monivalintoja, väittämiä ja lyhyitä avoimia kysymyksiä fysiikan eri aiheista.
 - **Osa II**: valitse 4 tehtävää seitsemästä. Jokainen tehtävä on 15 pistettä. Tehtävissä vertaat, arvioit ja käytät fysiikan tietoja.
 - **Osa III**: valitse 2 tehtävää kolmesta. Jokainen tehtävä on 20 pistettä. Tehtävissä on aineisto. Luet dataa, käsittelet ja muutat sitä ja teet siitä päätelmiä. Aineisto on myös useimmissa Osan II tehtävissä: viime kokeissa neljässä tai viidessä seitsemästä.
 
-Kokeesta saa yhteensä enintään 120 pistettä. Ylioppilastutkintolautakunnan eli kokeen järjestäjän määräykset ja kokeen omat ohjeet kertovat, mitkä apuvälineet ja ohjelmat ovat sallittuja. Tarkista ne ennen koetta, koska ne voivat muuttua. Harjoittele kokeen ohjelmilla etukäteen ([Abitti 2 -ohje](tvt-abitti2.html)).
+Tämä on viime kokeiden rakenne. Osien jako, tehtävien kysymystavat ja pistemäärät voivat muuttua. Tarkista voimassa oleva rakenne kokeen ohjeista.
 
-### Ajankäyttö ja tehtävien valinta
-Lue ensin kokeen ohjeet. Niissä kerrotaan, mihin tehtäviin vastaat ja kuinka moneen. Katso sitten kaikki tehtävät. Merkitse ne, jotka osaat varmasti. Osissa II ja III valitset tehtävät itse. Valitse tehtävät, joiden ilmiön tunnet ja joiden kaikkiin kohtiin osaat vastata. Jaa aika suunnilleen pisteiden mukaan. Kuusi tuntia on $360\,\text{min}$. Varaa lukemiseen, valintaan ja tarkistukseen yhteensä noin $50\,\text{min}$. Silloin Osalle I jää noin $60\,\text{min}$, jokaiselle Osan II tehtävälle noin $35\,\text{min}$ ja jokaiselle Osan III tehtävälle noin $55\,\text{min}$. Jos et pääse eteenpäin, kirjoita se, minkä osaat. Palaa tehtävään myöhemmin.
+### Säännöt, jotka kannattaa tietää
+- **Älä jätä ylimääräisiä vastauksia.** Jos jätät arvosteltavaksi enemmän vastauksia kuin saa, pisteisiin lasketaan sallittu määrä vastauksia. Ne ovat ne vastaukset, joiden pistesumma on pienin. Ylimääräinen vastaus ei siis lisää pisteitä.
+- **Merkkimäärän raja on mahdollinen.** Tehtävässä voi olla raja sille, kuinka monta merkkiä vastauksessa saa olla. Jos raja ylittyy, pisteitä vähennetään. Raja ja sen käyttö kerrotaan tehtävässä ja kokeen hyvän vastauksen piirteissä.
+- **Tehtävä voi ylittää oppiaineen rajan.** Tehtävä voi nojata esimerkiksi laaja-alaiseen osaamiseen tai toisen aineen tuttuun asiaan. Toisen aineen yksityiskohtaisia tietoja ei kuitenkaan vaadita.
+
+Lähde: Ylioppilastutkintolautakunta, [Reaaliaineiden kokeiden määräykset ja ohjeet](https://www.ylioppilastutkinto.fi/fi/tutkinnon-toimeenpano/maaraykset-ja-ohjeet/koekohtaiset-maaraykset-ja-ohjeet/reaaliaineiden), kohdat 2.1–2.5, luettu 2.12.2026.
+
+### Tehtävien valinta
+Katso kaikki tehtävät, ennen kuin valitset yhtään. Merkitse jokaisen tehtävän viereen, tunnetko ilmiön ja mitkä kohdat osaat. Valitse sitten tehtävät, joista saat todennäköisimmin pisteitä. Älä valitse tehtävää vain siksi, että aihe kuulostaa tutulta.
+
+Vaikeassakin tehtävässä voi olla kohtia, jotka osaat. Pisteet kertyvät yleensä kohta kohdalta. Alun kohdat ovat usein helpompia kuin loppu. Lue siis kaikki kohdat, ennen kuin hylkäät tehtävän. Tarkista myös, ettei mikään kohta vaadi sellaista, mitä et osaa.
+
+### Ajankäyttö
+Lue ensin kokeen ohjeet. Niissä kerrotaan, mihin tehtäviin vastaat ja kuinka moneen. Jaa aika suunnilleen pisteiden mukaan. Kuusi tuntia on $360\,\text{min}$. Varaa lukemiseen, valintaan ja tarkistukseen yhteensä noin $50\,\text{min}$. Silloin Osalle I jää noin $60\,\text{min}$, jokaiselle Osan II tehtävälle noin $35\,\text{min}$ ja jokaiselle Osan III tehtävälle noin $55\,\text{min}$. Jos et pääse eteenpäin, kirjoita se, minkä osaat. Palaa tehtävään myöhemmin.
+
+### Hyvän vastauksen piirteet
+Ylioppilastutkintolautakunta julkaisee jokaiselle kokeelle hyvän vastauksen piirteet. Ne kertovat tehtävä kerrallaan, mitä vastauksessa pitää olla ja mistä pisteitä saa. Käytä niitä harjoitellessasi. Ratkaise vanha tehtävä ensin itse. Avaa piirteet vasta sen jälkeen ja pisteytä oma vastauksesi. Merkitse, mitkä kohdat puuttuivat. Pisteytys on aina tehtäväkohtaista. Yhden tehtävän piirteet eivät kerro toisen tehtävän pisteytystä. Piirteet löytyvät [lautakunnan sivulta](https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet).
+
+### Digitaaliset työvälineet ja Abitti 2
+Koe tehdään Abitti 2 -koejärjestelmässä. Siinä on tekstin-, taulukko- ja piirto-ohjelmia sekä laskin- ja kuvaajatyökaluja. Ohjelmat ja niiden versiot muuttuvat. Harjoittele niillä ohjelmilla, jotka [Abitti 2 -ohje](tvt-abitti2.html) ja lautakunnan sivut nimeävät.
+
+Valitse työkalu tehtävän mukaan. Kaavat kirjoitat kaavaeditorilla. Aineiston käsittelet taulukko-ohjelmassa. Kuvaajan liität kuvakaappauksena. Työkalu tekee työn, mutta vastaukseen kirjoitetaan silti, mitä teit ja miksi. Ohjelman antama luku ei ole vastaus (katso luku *Täydellinen ratkaisu*).
+
+## Seitsemän tehtävätyyppiä {Tyypit}
+
+Kokeen tehtävät ovat erilaisia. Tunnista ensin tehtävän tyyppi. Tyyppi kertoo, mitä vastauksessa pitää olla. Yksi tehtävä voi olla useaa tyyppiä. Aineistotehtävässä voi olla esimerkiksi lasku ja selitys.
+
+| Tyyppi | Mitä kysytään | Miten vastaat |
+|---|---|---|
+| Monivalinta | oikea vaihtoehto tai väittämien arviointi | poista väärät vaihtoehdot fysiikan lailla, älä arvaa; kirjoita perustelu, jos sitä pyydetään |
+| Laskennallinen | suureen arvo | täydellinen ratkaisu: malli, yhtälö, ratkaisu symboleilla, tulos yksiköineen |
+| Sanallinen selitys | miksi jokin tapahtuu | käsite, laki, syy ja seuraus sekä suureyhtälö perusteluna |
+| Graafinen | kuvaaja tai tulos kuvaajasta | akselit, pisteet, sovite, sen tulkinta ja tarkkuus |
+| Aineisto | väite tai päätelmä aineistosta | viittaa aineistoon, yhdistä se fysiikkaan ja arvioi kriittisesti |
+| Kokeellinen | tutkimuksen suunnittelu tai arviointi | menetelmä, välineet, muuttujat, suureen määritys ja luotettavuus |
+| Aihealueita yhdistävä | tilanne, jossa tarvitaan monen luvun asioita | tunnista tilanteen osat ja valitse kuhunkin sopiva malli |
+
+Seuraavat luvut näyttävät, miten kukin tyyppi vastataan.
 
 ## Täydellinen ratkaisu {Ydinajatus}
 
-**Hyvästä vastauksesta lukija näkee, miten tulokseen päädyttiin. Pelkkä lopputulos ei riitä.** Siksi jokaiseen laskuun kirjoitetaan samat seitsemän vaihetta. Tämän kirjan esimerkit ja mallivastaukset käyttävät niitä. Perustelu kertoo, miksi juuri tämä laki pätee tässä tilanteessa. Esimerkiksi: kitkaa ei ole, olomuoto ei muutu tai tilavuus pysyy samana.
+**Hyvästä vastauksesta lukija näkee, miten tulokseen päädyttiin. Pelkkä lopputulos ei riitä.** Siksi laskuun kirjoitetaan seitsemän vaihetta. Tämän kirjan esimerkit ja mallivastaukset käyttävät niitä. Perustelu kertoo, miksi juuri tämä laki pätee tässä tilanteessa. Esimerkiksi: kitkaa ei ole, olomuoto ei muutu tai tilavuus pysyy samana.
 
 <svg data-fig="steps" viewBox="0 0 600 452" role="img" aria-label="Kaavio: täydellisen ratkaisun seitsemän vaihetta. Vaiheet ovat numeroituja kortteja allekkain. 1 Annettu ja kysytty: suureet yksiköineen. 2 Periaate: laki ja miksi se pätee. 3 Kaava ratkaistuna: kysytty symboleilla. 4 Muunnokset: perusyksiköihin. 5 Sijoitus: luvut yksiköineen. 6 Vastaus: yksikkö ja tarkkuus. 7 Järkevyys: arvio tai vertailu. Korttien välissä on nuolet ylhäältä alas." style="max-width:100%;font-size:24px">
   <rect x="16" y="14" width="568" height="50" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
@@ -148,6 +186,43 @@ Lue ensin kokeen ohjeet. Niissä kerrotaan, mihin tehtäviin vastaat ja kuinka m
 
 Tämän kirjan mallivastauksissa vaiheilla on lyhyet otsikot. **Annettu** ja **Kysytty** ovat vaihe 1. **Periaate** on vaihe 2, **Kaava** vaihe 3, **Muunnokset** vaihe 4, **Sijoitus** vaihe 5, **Vastaus** vaihe 6 ja **Järkevyys** vaihe 7. Kun näet nämä otsikot ratkaisussa, tunnet samat seitsemän vaihetta.
 
+### Ilmiöstä tulokseen
+Seitsemän vaihetta kuljettaa ajatuksen ilmiöstä tulokseen. Taulukko näyttää, mihin vaiheeseen mikin osa kuuluu.
+
+| Mitä vastauksessa osoitat | Vaihe |
+|---|---|
+| tunnistat ilmiön ja nimeät suureet | 1 Annettu ja kysytty |
+| valitset mallin tai lain, perustelet sen ja kerrot oletukset | 2 Periaate |
+| kirjoitat lähtöyhtälön ja ratkaiset kysytyn suureen | 3 Kaava ratkaistuna |
+| näytät olennaiset vaiheet | 4 Muunnokset ja 5 Sijoitus |
+| ilmoitat tuloksen yksikön kanssa ja sopivalla tarkkuudella | 6 Vastaus |
+| arvioit, onko tulos mielekäs | 7 Järkevyys |
+
+### Vaiheet eivät ole lomake
+Seitsemän vaihetta on muistilista ajattelulle. Se ei ole kaava, joka pitää toistaa joka tehtävässä samanlaisena. Lyhyessä tehtävässä periaate ja järkevyys mahtuvat yhteen virkkeeseen. Jos muunnoksia ei tarvita, vaihe 4 jää pois. Pitkässä tehtävässä malli voi vaihtua kesken ratkaisun, ja jokainen vaihe tarvitsee tilaa. Kirjoita niin paljon, että lukija pysyy mukana ilman arvailua.
+
+### Miksi pelkkä luku ei riitä
+Tehtävä: *Kappale putoaa levosta $5{,}0\,\text{m}$:n korkeudelta. Määritä kappaleen nopeus juuri ennen maahan osumista. Ilmanvastus jätetään huomiotta.*
+
+**Vastaus A.**
+
+$$
+v = \sqrt{2 \cdot 9{,}81 \cdot 5{,}0} = 9{,}9\,\text{m/s}
+$$
+
+**Vastaus B.**
+
+- Ilmanvastus jätetään huomiotta, joten kappaleeseen vaikuttaa vain painovoima. Silloin mekaaninen energia säilyy. Valitaan nollataso maahan.
+- Alussa kappale on levossa korkeudella $h$. Juuri ennen osumista sillä on nopeus $v$ ja korkeus on nolla: $mgh = \tfrac{1}{2}mv^2$.
+- Massa supistuu, joten $v = \sqrt{2gh}$ ja $v = \sqrt{2 \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 5{,}0\,\text{m}} \approx 9{,}9\,\tfrac{\text{m}}{\text{s}}$.
+- Tuloksessa on kaksi merkitsevää numeroa, kuten korkeudessa. Nopeus on noin $36\,\text{km/h}$. Se sopii viiden metrin pudotukseen.
+
+Molemmissa vastauksissa on sama luku. A ei kuitenkaan kerro, miksi lasku saa tehdä näin. Lukija ei tiedä, ymmärsikö vastaaja energian säilymisen vai muistiko hän vain kaavan. Oletus ilmanvastuksesta ja mallin perustelu puuttuvat. B näyttää, että vastaaja ymmärtää ilmiön.
+
+Pisteytys on aina tehtäväkohtaista. Jos tämä olisi 6 pisteen tehtävä, ohje voisi antaa pisteen näistä: mallin valinta, mallin perustelu ja oletus, lähtöyhtälö, ratkaisu symboleilla, tulos yksiköineen ja järkevyys. Silloin A saisi vain tuloksen pisteen tai pari. B saisi kaikki. Toisessa tehtävässä pisteet jakautuisivat toisin.
+
+Sama pätee ohjelmiin. Laskin tai symbolinen ohjelma antaa luvun tai lausekkeen. Se ei kerro, miksi malli pätee, eikä se huomaa väärin valittua oletusta. Ohjelman tulos auttaa vastauksessa, mutta se ei ole vastauksen perustelu.
+
 ### Ratkaise ensin symboleilla
 Ratkaise kaavasta ensin kysytty suure. Sijoita luvut vasta sen jälkeen. Silloin lukija näkee, mistä tulos riippuu. Voit myös tarkistaa yksiköt. Esimerkki: kappale lähtee levosta ja kiihtyy tasaisesti. Sen kiihtyvyys ratkaistaan näin:
 
@@ -160,16 +235,40 @@ Tässä $s$ on kuljettu matka, $t$ on aika ja $a$ on kiihtyvyys. Kaava pätee va
 ### Vastauksen tarkkuus
 Älä pyöristä välituloksia. Pyöristä vain lopputulos. Lopputuloksessa on yhtä monta merkitsevää numeroa kuin epätarkimmassa mitatussa lähtöarvossa. Tarkat määrät eivät rajoita tarkkuutta. Tarkkoja ovat esimerkiksi kokonaisluvut, lasketut lukumäärät ja muunnoskertoimet, kuten $1\,\text{h} = 3600\,\text{s}$. Lopputulos tarvitsee yksikön. Ilman yksikköä luku ei kerro suuretta, eikä se ole vastaus.
 
+## Selitys ja perustelu {Sanallinen}
+
+Sanallisessa tehtävässä pisteet tulevat kahdesta asiasta: käytät fysiikan käsitteitä täsmällisesti, ja päättelysi etenee selvästi. Vastaus alkaa ilmiöstä. Sitten tulee laki tai malli. Lopuksi tulee päätelmä, joka vastaa kysymykseen.
+
+### Täsmälliset käsitteet ja syy ja seuraus
+Käytä käsitteitä niiden fysiikan merkityksessä. Voima, energia ja lämpötila eivät ole sama asia. Kirjoita syy ja seuraus kokonaan: mikä muuttuu, miksi se muuttuu ja mitä siitä seuraa. Vertaa kahta vastausta kysymykseen *Miksi putoavan kappaleen nopeus kasvaa?*
+
+- Heikko: *Painovoima vetää kappaletta alaspäin, joten se kiihtyy.* Väite on totta, mutta se ei selitä, miten nopeus liittyy matkaan.
+- Parempi: *Painovoima tekee kappaleeseen työtä. Siksi liike-energia kasvaa yhtä paljon kuin potentiaalienergia pienenee: $\tfrac{1}{2}mv^2 = mgh$. Massa supistuu, joten nopeus riippuu vain pudotuskorkeudesta.*
+
+Liitä suureyhtälö perusteluun silloin, kun se näyttää, mistä riippuvuus tulee.
+
+### Makro- ja mikrotaso
+Ilmiön voi selittää kahdella tasolla. Makrotaso tarkoittaa asioita, jotka näet tai mittaat, kuten paine ja lämpötila. Mikrotaso tarkoittaa hiukkasia. Hyvä vastaus yhdistää ne. Esimerkki: kaasun paine kasvaa, kun lämpötila nousee ja tilavuus pysyy samana. Hiukkasten liike-energia kasvaa. Hiukkaset törmäävät seinään useammin ja voimakkaammin. Seinään kohdistuva voima pinta-alaa kohti kasvaa.
+
+### Tehtävänannon rajaukset
+Lue, millä perusteella selitys pyydetään. *Selitä energiaperiaatteella* ei tarkoita Newtonin lakeja. *Ilman laskemista* tarkoittaa, ettei lukuarvoja tarvita. Vastaa siihen, mitä kysytään. Älä kirjoita kaikkea, minkä tiedät aiheesta.
+
 ## Tehtäväsanat {Tehtavasanat}
 
-| Sana | Mitä vastauksessa pitää olla |
-|---|---|
-| laske, määritä | täydellinen ratkaisu, seitsemän vaihetta |
-| selitä | syy ja seuraus fysiikan käsitteillä: ilmiö, laki, päätelmä |
-| perustele | väite ja sen tukena laki, lasku tai havainto |
-| määritä graafisesti | kuvaaja aineistosta, sovite ja arvo luettuna sovitteesta |
-| arvioi | perustellut oletukset, karkea lasku ja sopiva tarkkuus |
-| suunnittele | muuttujat, vakiona pidettävät suureet, mittaukset ja virhelähteet |
+Tehtävän sana kertoo, millainen vastaus kelpaa. Taulukon esimerkit ovat saman tilanteen, kappaleen $5{,}0\,\text{m}$:n pudotuksen, eri kysymyksiä.
+
+| Sana | Esimerkki | Mitä vastauksessa pitää olla |
+|---|---|---|
+| laske | Laske nopeus juuri ennen maahan osumista. | täydellinen ratkaisu: malli ja sen perustelu, yhtälö, tulos yksiköineen |
+| määritä | Määritä nopeus. | tulos valitulla tavalla: laskemalla, kuvaajasta tai aineistosta; tapa näkyviin |
+| selitä | Selitä, miksi nopeus kasvaa. | syy ja seuraus fysiikan käsitteillä: ilmiö, laki, päätelmä |
+| perustele | Perustele, että ilmanvastuksen voi jättää huomiotta. | väite ja sen tukena laki, lasku tai havainto |
+| osoita | Osoita, että nopeus on $\sqrt{2gh}$. | päättely tai johto lähtötiedoista annettuun tulokseen, ei vain tulosta |
+| vertaile | Vertaile putoamista Maassa ja Kuussa. | samat asiat molemmista ja niiden yhtäläisyydet ja erot |
+| arvioi | Arvioi, kuinka paljon ilmanvastus muuttaa tulosta. | perustellut oletukset, karkea lasku ja sopiva tarkkuus |
+| pohdi | Pohdi, miten tulos muuttuisi höyhenellä. | monta näkökulmaa ja niistä perusteltu kanta rajauksineen |
+
+Kaksi muuta sanaa tulee usein. *Määritä graafisesti* tarkoittaa kuvaajaa aineistosta, sovitetta ja sovitteesta luettua arvoa. *Suunnittele* tarkoittaa muuttujia, vakiona pidettäviä suureita, mittauksia ja virhelähteitä.
 
 ## Kuvaajat ja kaavat koneella {Kuvaajat}
 
@@ -244,6 +343,37 @@ Tässä $\Delta x$ on suoran kahden pisteen pystykoordinaattien erotus ja $\Delt
 
 Voit tehdä kuvaajan kuvaajaohjelmalla, esimerkiksi Graphical Analysisilla. Liitä silloin vastaukseen kuvakaappaus. Kuvassa pitää näkyä akselit, pisteet ja sovitteen yhtälö. Kirjoita myös tekstiin, mikä sovitteen kerroin vastaa mitäkin suuretta ja mitä siitä seuraa. Pelkkä ohjelman antama luku ei ole perusteltu vastaus.
 
+### Mitä graafisessa vastauksessa osoitetaan
+Kuvaajan tekeminen ei yksin riitä. Kirjoita vastaukseen myös nämä:
+
+- **Miten tulos on määritetty.** Kulmakerroin luettiin sovitteelta kahdesta kaukana toisistaan olevasta pisteestä. Tai pinta-ala laskettiin kuvaajan ja akselin väliltä.
+- **Miksi sovite on perusteltu.** Suora sopii, kun pisteet ovat suoran lähellä ja fysiikan malli ennustaa suoran. Jos malli ennustaa jotain muuta, linearisoi ensin.
+- **Mitä kulmakerroin tai pinta-ala tarkoittaa.** Esimerkiksi jousen $(x, F)$-kuvaajassa kulmakerroin on jousivakio $k$ yksikössä $\text{N/m}$. Kuvaajan alle jäävä pinta-ala on jouseen tehty työ. Nopeuskuvaajassa pinta-ala on siirtymä.
+- **Millä tarkkuudella tulos voidaan ilmoittaa.** Pisteiden hajonta kertoo tarkkuuden. Ilmoita tulos niin monella merkitsevällä numerolla kuin aineisto sallii. Älä ilmoita kaikkia numeroita, jotka ohjelma tulostaa.
+
+## Aineisto- ja kokeelliset tehtävät {Aineisto}
+
+Aineistotehtävässä ja kokeellisessa tehtävässä vastaus nojaa aineistoon tai suunnitelmaan. Pisteitä ei tule siitä, että kirjoitat kaiken, minkä aiheesta tiedät. Pisteitä tulee siitä, että käytät fysiikkaa juuri tämän aineiston tai tilanteen kanssa.
+
+### Aineistotehtävä
+- **Tunnista olennainen.** Aineistossa voi olla paljon asioita, jotka eivät liity kysymykseen. Merkitse se tieto, jota tarvitset.
+- **Viittaa aineistoon.** Kirjoita, mistä luku tai havainto on: *taulukon toisen rivin mukaan*, *kuvaajan pisteestä*. Silloin lukija näkee, mihin päätelmä nojaa.
+- **Käytä aineistoa aktiivisesti.** Laske, vertaa tai piirrä aineiston arvoista. Aineiston toistaminen omin sanoin ei ole vastaus.
+- **Yhdistä omaan osaamiseesi.** Kerro, mikä fysiikan laki tai malli selittää aineiston.
+- **Arvioi väitteitä kriittisesti.** Kysy, mistä väite on peräisin. Kysy myös, onko mittakaava tai yksikkö harhaanjohtava ja onko vertailukohta. Väite voi olla vain osittain oikea.
+
+### Kokeellinen tehtävä
+Kokeellisessa tehtävässä pitää tehdä suunnitelma, jonka toinen voi toistaa. Vastauksessa:
+
+- kuvaat koejärjestelyn ja mittausvälineet,
+- perustelet menetelmän fysiikalla: miksi juuri tämä mittaus kertoo kysytystä suureesta,
+- selität, miten kysytty suure lasketaan mittauksista,
+- nimeät muutettavan suureen, mitattavan suureen ja vakiona pidettävät suureet,
+- arvioit luotettavuutta: mitä virhelähteitä on ja miten tulos paranee, kun mittaukset toistetaan tai menetelmää parannetaan,
+- teet johtopäätökset vain aineiston perusteella.
+
+Esimerkki: putoamiskiihtyvyyden mittaus. Mittaat pudotusajan $t$ eri korkeuksilta $h$. Malli $h = \tfrac{1}{2}gt^2$ antaa suoran, kun piirrät $h$ ajan neliön $t^2$ funktiona. Suoran kulmakerroin on $\tfrac{1}{2}g$. Toistat jokaisen mittauksen ja lasket keskiarvon. Suurin virhelähde on usein ajan mittaus käsin. Parempi tapa on valokenno tai videon katsominen kuva kerrallaan.
+
 ## Yleisiä virheitä {Virheet}
 
 - Lopputuloksesta puuttuu yksikkö, tai siinä on liian monta merkitsevää numeroa.
@@ -253,6 +383,9 @@ Voit tehdä kuvaajan kuvaajaohjelmalla, esimerkiksi Graphical Analysisilla. Liit
 - Kulmakerroin lasketaan kahdesta vierekkäisestä mittauspisteestä eikä sovitteesta.
 - Selitykseksi kirjoitetaan vain kaava. Syy ja seuraus puuttuvat.
 - Tulosta ei verrata kokemukseen. Silloin selvä laskuvirhe jää huomaamatta.
+- Vastaukseksi jää vain luku tai ohjelman antama tulos. Siitä ei näy, mikä malli pätee ja miksi.
+- Tehtävän sana jää huomaamatta: *selitä* vastataan laskemalla tai *osoita* antamalla vain tulos.
+- Vastaukseksi jätetään enemmän tehtäviä kuin sallittu. Silloin pienin pistesumma jää laskuun.
 
 ## Kertaa tarvittaessa {Kertaa}
 
@@ -260,6 +393,7 @@ Voit tehdä kuvaajan kuvaajaohjelmalla, esimerkiksi Graphical Analysisilla. Liit
 - Kuvaajan piirtäminen, sovite ja kulmakerroin: luku [*Graafinen esitys ja suoran sovittaminen*](fy1-4.html).
 - Kokeen suunnittelu ja raportti: luku [*Oma kokeellinen tutkimus: suunnittelu, toteutus ja raportointi*](fy1-8.html).
 - Täydellinen ratkaisu esimerkin avulla: luku [*Aineen lämpeneminen ja jäähtyminen*](fy3-6.html).
+- Energiaperiaate ja mallin perustelu pudotuksessa: luku [*Mekaanisen energian säilyminen ja energiaperiaate*](fy4-8.html).
 
 ## Esimerkki
 

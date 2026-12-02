@@ -138,7 +138,7 @@ Seuraavat luvut näyttävät, miten kukin tyyppi vastataan.
 
 ## Täydellinen ratkaisu {Ydinajatus}
 
-**Hyvästä vastauksesta lukija näkee, miten tulokseen päädyttiin, eikä vain lopputulosta.** Siksi jokaisessa laskussa kirjoitetaan näkyviin samat seitsemän vaihetta, joita tämän kirjan esimerkit ja mallivastaukset käyttävät. Perustelu kertoo, miksi juuri tämä laki pätee juuri tässä tilanteessa: kitkaa ei ole, olomuoto ei muutu, tilavuus pysyy vakiona.
+**Hyvästä vastauksesta lukija näkee, miten tulokseen päädyttiin, eikä vain lopputulosta.** Siksi laskussa kirjoitetaan näkyviin seitsemän vaihetta, joita tämän kirjan esimerkit ja mallivastaukset käyttävät. Perustelu kertoo, miksi juuri tämä laki pätee juuri tässä tilanteessa: kitkaa ei ole, olomuoto ei muutu, tilavuus pysyy vakiona.
 
 <svg data-fig="steps" viewBox="0 0 600 452" role="img" aria-label="Kaavio: täydellisen ratkaisun seitsemän vaihetta allekkain numeroituina kortteina. 1 Annettu ja kysytty: suureet yksiköineen. 2 Periaate: laki ja miksi se pätee. 3 Kaava ratkaistuna: kysytty symboleilla. 4 Muunnokset: perusyksiköihin. 5 Sijoitus: luvut yksiköineen. 6 Vastaus: yksikkö ja tarkkuus. 7 Järkevyys: arvio tai vertailu. Korttien välissä on nuolet ylhäältä alas." style="max-width:100%;font-size:24px">
   <rect x="16" y="14" width="568" height="50" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
