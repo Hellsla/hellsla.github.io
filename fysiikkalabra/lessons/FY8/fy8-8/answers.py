@@ -50,7 +50,7 @@ a["fy8-8-L3-05"] = lam_pm(1501.4 - 351.2)     # 1,078 pm
 EC = 1332.5 + 1173.2                          # 2505,7 keV
 a["fy8-8-L3-06"] = lam_pm(EC)                 # 0,4949 pm
 # mistakes (wrong values the tasks answer in feedback; each outside the 2 % tolerance)
-# L1-02: 222 (A unchanged), 220 (A - 2); L1-05: 9 (parent N), 8 (Z'); L1-07: 138 (parent N), 134 (N - 4)
+# L1-02: 222 (A unchanged; the hint is the teacher's wording, scripts/test_tarkka.py); L1-05: 9 (parent N), 8 (Z'); L1-07: 138 (parent N), 134 (N - 4)
 # L2-02: 84 (beta only: 83 + 1), 80 (83 - 1 - 2); L2-04: 142 (parent N = 232 - 90), 140 (after alpha: 228 - 88)
 # L3-01: 6 (alpha count), 8 (90 - 82); L3-03: 88 (Y's Z), 89 (wrong direction: 88 + 1)
 # fy8-8-L2-08 is a find-the-error task without a number: row 3, I-131 beta-minus, Z = 52 - 1 = 51 != 53; correct daughter Xe-131 (Z = 54)

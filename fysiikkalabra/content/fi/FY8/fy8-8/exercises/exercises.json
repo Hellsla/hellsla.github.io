@@ -20,11 +20,7 @@
       "mistakes": [
         {
           "value": 222,
-          "feedback": "Massaluku ei jää ennalleen: alfahiukkanen vie ytimestä neljä nukleonia."
-        },
-        {
-          "value": 220,
-          "feedback": "Alfahiukkasessa on neljä nukleonia, ei kaksi: kaksi on vain sen protonien määrä."
+          "feedback": "Kuinka monta nukleonia emoytimestä poistuu alfahiukkasen mukana?"
         }
       ]
     },

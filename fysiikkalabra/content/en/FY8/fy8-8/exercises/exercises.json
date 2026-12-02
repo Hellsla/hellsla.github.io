@@ -20,11 +20,7 @@
       "mistakes": [
         {
           "value": 222,
-          "feedback": "The mass number does not stay the same: the alpha particle takes four nucleons out of the nucleus."
-        },
-        {
-          "value": 220,
-          "feedback": "An alpha particle has four nucleons, not two: two is only its number of protons."
+          "feedback": "How many nucleons leave the parent nucleus with the alpha particle?"
         }
       ]
     },
