@@ -1060,7 +1060,7 @@
               "points": 1
             },
             {
-              "text": "The final state holds both ice and water, so the temperature is $0\\,{}^\\circ\\text{C}$: if it were higher, all the ice would have to melt, and if it were lower, some water would have to freeze.",
+              "text": "The final state holds both ice and water, so the temperature is $0\\,{}^\\circ\\text{C}$: if it were higher, all the ice would have to melt, and if it were lower, all the water would have to freeze, but the water has time to warm the ice to $0\\,{}^\\circ\\text{C}$ and liquid water is left.",
               "tag": "concept",
               "points": 1
             },

@@ -1060,7 +1060,7 @@
               "points": 1
             },
             {
-              "text": "Lopputilassa on sekä jäätä että vettä, joten lämpötila on $0\\,{}^\\circ\\text{C}$. Jos lämpötila olisi suurempi, kaiken jään pitäisi sulaa. Jos lämpötila olisi pienempi, osan vedestä pitäisi jäätyä.",
+              "text": "Lopputilassa on sekä jäätä että vettä, joten lämpötila on $0\\,{}^\\circ\\text{C}$. Jos lämpötila olisi suurempi, kaiken jään pitäisi sulaa. Jos lämpötila olisi pienempi, kaiken veden pitäisi jäätyä. Vesi kuitenkin ehtii lämmittää jään $0\\,{}^\\circ\\text{C}$:seen, ja nestemäistä vettä jää jäljelle.",
               "tag": "concept",
               "points": 1
             },
