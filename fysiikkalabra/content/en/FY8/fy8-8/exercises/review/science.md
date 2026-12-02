@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 893f7af3e4ffe409
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from ed910063ab2fcfbb base 64d4935
+CONTENT-HASH: 6162054eacf7f56e
 
 ## Blocking
 
 ## Polish
-- content/en/FY8/fy8-8/exercises/solutions.md (fy8-8-L3-06 Answer): my earlier Polish item still stands. "Three significant figures as in the given constants" gives the wrong reason, because h, c and 1 eV have four figures.
+- solutions.md L2-09 Answer — the decimals limit a sum: both energies have one decimal place, so 2158.6 keV is the directly justified result. Give that reason first; "four significant figures" can stay as an accepted alternative.
+- solutions.md L1-04 Answer — "charge numbers are counted as pieces" reads oddly. "Charge numbers are whole numbers" says it.
+- lessons/FY8/fy8-8/answers.py:24-25 — the comments say "2,2546 eV", but the value is 2.25454 eV, as the solution now says. Correct the comments.
 
 ## Checked
-- I compared the removed text with the added text outside the Formula lines, ignoring whitespace. They are identical: the rest of the diff is paragraph breaks only. No number, answer or tolerance changed.
-- I read the new Formula blocks on disk; the packet's diff flattens their aligned rows.
-  - L1-04, L2-01, L3-02 and L3-05 start from E_γ = hf and c = fλ and derive λ = hc/E_γ symbolically. L2-01 and L3-05 first state E_γ = E_u − E_l.
-  - L2-03 gets E_g = hc/λ the same way and keeps the ratio E_γλ/(hc).
-  - L3-02 states correctly that λ_min comes from E_max.
-- L3-06: E_u = E_l + E_γ builds up the levels A, B and C. λ = c/f = hc/E_C is right for the direct C → ground transition: the photon energy equals E_C, as the Formula's own note (E_C = hf) says.
-- L2-07, L2-09 and L3-04 have only paragraph breaks; their formulas and reasoning are unchanged.
-- I recomputed every touched answer with my own formulas in one script. All agree with answers.py and lie inside their tolerance: L1-04 20.826 pm, L2-01 1.0568 pm, L2-03 2.935e5, L3-02 1.240 pm, L3-04 n_β = 4, L3-05 1.0781 pm, L2-09 2158.6 keV, L3-06 0.49487 pm.
-- The hash was 893f7af3e4ffe409 at the start and at the end.
+- New L1-04: N-13 β⁺ → ¹³₆C + ⁰₊₁e + ν, so Z' = 6 (stable C-13). The solution solves Z' = Z − 1 symbolically, and its check (N 6 → 7) is a real one. It is a level-1 task with one step, and it is not the worked example. answers.py computes 7 − 1.
+- Mistake values, recomputed with my own conservation rules in one script; each is what its feedback says. L1-02: 222 (A unchanged), 220 (A − 2). L1-05: 9 (parent N), 8 (Z'). L1-07: 138, 134. L2-02: 84, 80. L2-04: 142, 140. L3-01: 6 (α count), 8 (ΔZ; α lower Z by 12). L3-03: 88, 89. None equals its task's answer.
+- The answers still hold: 218, 6, 10, 136, 82, 138, 4, 87, 4.
+- `exact: true` was added to L1-01, L1-03, L1-08, L2-05, L2-06 and L3-04. Every one of these answers is an integer count fixed by conservation of A and Z, or a row count, so an exact check is right.
+- L2-03: E_g = 2.25454 eV and 661 700 / 2.25454 = 293 497, which matches answers.py (293 496.7).
+- L2-07 "depends linearly": a correct physics fix, since the fit has an intercept of b ≈ 1.2 keV; "proportional" was wrong.
+- L2-05 c: right. Electron capture gives the same Z' and N' as β⁺, so only a detected positron (or its annihilation radiation) decides.
+- L3-04: the text now says the table skips nuclei between Pb-210 and Pb-206, which matches part b. L3-05: the new rejected candidate (E₂ = 1032.5 keV) leaves 820.5 unexplained and two transitions missing. The argument is correct, and the levels 0, 351.2, 820.1 and 1501.4 keV give the missing line 1150.2 keV (1.0781 pm).
+- L3-06: "default precision of a final result" replaces the wrong reason from my previous Polish item; 0.49487 pm → 0.495, recomputed.
+- The hash was 6162054eacf7f56e at the start and at the end.

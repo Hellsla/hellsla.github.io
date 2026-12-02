@@ -15,3 +15,11 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-11-15T10:24Z	fy8-2	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	3	740365	42	6642	686403	47278	48132	21	231	28		0.3220	transcript	e87f714ba9ac
 2026-11-15T10:24Z	fy8-2	FY8	developer	develop	claude-sonnet-5-5	medium	fix	3	994915	48	9111	931659	54097	54915	24	521	24		0.4128	transcript	f2a55bbea07c
 2026-11-15T10:24Z	fy8-2	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	4	242552	24	4173	211889	26466	27011	12	72	16		0.1503	transcript	fc94343d0a63
+2026-12-02T07:31Z	fy8-2	FY8	developer	develop	claude-sonnet-5-5	medium		1	609291	26	18007	530627	60631	71765	13	119	15		0.4378	transcript	a497abc4a9e9
+2026-12-02T07:31Z	fy8-2	FY8	pedagogy-reviewer	review	claude-sonnet-5-5	medium	delta	1	339067	18	5124	276214	57711	62126	8	41	8		0.2508	transcript	ef00404830b6
+2026-12-02T07:31Z	fy8-2	FY8	pedagogy-reviewer	review	claude-sonnet-5-5	medium	audit	1	534004	18	11562	424992	97432	104832	8	97	10		0.4442	transcript	3e3fdb0d4596
+2026-12-02T07:31Z	fy8-2	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	880047	32	7533	788535	83947	85133	15	60	19		0.4430	transcript	fbc10d3540c7
+2026-12-02T07:31Z	fy8-2	FY8	science-reviewer	review	claude-opus-5-5	medium	delta	1	1042404	34	11528	936024	94818	96168	16	104	22		0.8920	transcript	231672671093
+2026-12-02T07:31Z	fy8-2	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	audit	1	709780	28	8612	626138	75002	82937	13	74	25		0.3989	transcript	5287b1aaf27a
+2026-12-02T07:31Z	fy8-2	FY8	science-reviewer	review	claude-opus-5-5	medium	audit	1	2227766	42	19599	2057600	150525	157852	20	194	22		1.5563	transcript	76c9a6054e33
+2026-12-02T07:31Z	fy8-2	FY8	orchestrator	orchestrate	claude-sonnet-5-5		session	1	38037767	430	67812	37678982	290543	315260	174	12367	146		9.3769	transcript	15efcffdeea1
