@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e490e2b95fed37e2
+CONTENT-HASH: 644cf015613dcfed
 
 ## Blocking
-(none)
 
 ## Polish
-- Dry/wet question: "Two kilograms of firewood have the same mass" reads as one 2 kg amount; "Two 1 kg pieces of firewood" would be unambiguous.
+- content/en/FY2/fy2-5/inquiry.json:83 — the prompt says "heating value" while the correct feedback and the lesson say "heat of combustion"; one term throughout would be cleaner (glossary term).
 
 ## Checked
-batch delta review: recomputed 43 MJ : 15 MJ/kg = 2.87 kg ≈ 2.9 kg (more than 1.0 kg), E = Hm = 17 MJ/kg x 0.250 kg = 4.25 MJ ≈ 4.3 MJ (table value 17 MJ/kg confirmed, two figures fit); moisture explanation (non-burning water plus vaporisation energy) matches the lesson text.
+- Delta: Prediction 2 now asks only which number is larger per kilogram: 2200 kJ / 0.100 kg = 22 MJ/kg > 15 MJ/kg, recomputed; exactly one correct option ("The chocolate's number is larger"), both distractors really wrong, their feedback gives the right conversion.
+- The correct option's feedback keeps the guardrail distinction (label = energy the body can use; heat of combustion = energy released in burning) and that fuels are compared by heat of combustion.
+- Removed sentence in the chocolate investigation text: the distinction is still taught in lesson.md:242, the investigation solution (inquiry.json:194), the explain criterion (:208) and the concept check (:355-368).
+- Same physics and numbers as the Finnish version.

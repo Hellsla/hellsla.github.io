@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 47ef9f21a9aab27e
-Mode: delta
+CONTENT-HASH: dcbba2c0d74162dd
 
 ## Blocking
 (none)
@@ -9,8 +8,8 @@ Mode: delta
 (none)
 
 ## Checked
-- Formula lines start from e = E/m, eta, E = Hm, P = E/t or equal energy and combine into one correct expression.
-- Substitution rows (wood/oil, 40 %/20 % moisture) are now aligned lines: m_wood, m_oil, then the difference; values 8.0, 2.96, 5.04, 19.23, 13.61, 5.62 kg agree with the earlier ones.
-- L2-09 wording: "the condition that both fuels release the same energy" replaces the loose conservation-of-energy phrase; clearer, answer 34.4 kg unchanged.
-- The heating-table solution shows the three fuel calculations on separate lines.
-- No Finnish words remain except the name of the MAFY source table.
+- Delta is one solution block of L3-04 d): the rounding Polish from round 1 is fixed.
+- m_p = 47 880 / (0,85 * 17) = 3313,5 kg and m_p' = 47 880 / (0,70 * 17) = 4023,5 kg; the difference 710,0 kg is about 710 kg, so a student who subtracts the shown values gets the stated result.
+- The final answer (3300 kg, 1300 kg, 710 kg, two significant figures) is unchanged and consistent with the data.
+- Each step stays symbolic first, then substituted with units.
+- Rest of the set as passed earlier; nothing else touched.

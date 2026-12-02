@@ -80,20 +80,20 @@
       "type": "choice",
       "title": "Prediction 2: chocolate and firewood",
       "justify": true,
-      "prompt": "The nutrition label of a chocolate bar gives an energy content of $2200\\,\\text{kJ}$ per hundred grams, and the heating value of air-dried firewood is $15\\,\\text{MJ/kg}$. Which of the stated energy values per unit of mass is larger? Can the two numbers be compared as the same physical quantity?",
+      "prompt": "The nutrition label of a chocolate bar gives an energy content of $2200\\,\\text{kJ}$ per hundred grams, and the heating value of air-dried firewood is $15\\,\\text{MJ/kg}$. Which number is larger when both are given as energy per kilogram?",
       "choices": [
         {
-          "text": "The firewood's value is larger, because wood is a fuel and chocolate is only food.",
+          "text": "The firewood's number is larger.",
           "feedback": "Food is also a store of chemical energy. Convert the chocolate's value to the same unit: $2200\\,\\text{kJ} = 2.2\\,\\text{MJ}$ and $100\\,\\text{g} = 0.100\\,\\text{kg}$, so the value is $$\n\\begin{aligned}\n&2.2\\,\\text{MJ} : 0.100\\,\\text{kg} \\\\\n&= 22\\,\\text{MJ/kg}\n\\end{aligned}\n$$ That is larger than the $15\\,\\text{MJ/kg}$ of wood."
         },
         {
-          "text": "The chocolate's value is larger, but the nutrition label and the heating value describe different things.",
-          "feedback": "Correct. The $2200\\,\\text{kJ}$ per hundred grams of chocolate is $22\\,\\text{MJ/kg}$, which is larger than the heating value of wood, $15\\,\\text{MJ/kg}$. Both numbers are energy per unit of mass, but their physical meaning differs: the nutrition label gives the energy the body can use, while the heating value gives the energy released in burning.",
+          "text": "The chocolate's number is larger.",
+          "feedback": "Correct. The $2200\\,\\text{kJ}$ per hundred grams of chocolate is $22\\,\\text{MJ/kg}$, which is larger than the heating value of wood, $15\\,\\text{MJ/kg}$. Both numbers are energy per unit of mass, but their meaning differs: the label gives the energy the body can use, the heat of combustion the energy released in burning. Fuels are compared by heat of combustion.",
           "correct": true
         },
         {
-          "text": "The chocolate's value is larger, and because the numbers are the same quantity, chocolate would also be a better fuel than wood.",
-          "feedback": "The chocolate's $22\\,\\text{MJ/kg}$ is indeed larger than the wood's $15\\,\\text{MJ/kg}$, but the same unit does not make the numbers the same quantity. The nutrition label gives the energy the body can use, the heating value the energy released in burning. Fuels are compared by their heating values."
+          "text": "The numbers are equal.",
+          "feedback": "Convert the chocolate's number to the same unit: $2200\\,\\text{kJ} = 2.2\\,\\text{MJ}$ and $100\\,\\text{g} = 0.100\\,\\text{kg}$, so the number is $22\\,\\text{MJ/kg}$. It is not the same as the wood's $15\\,\\text{MJ/kg}$."
         }
       ]
     },
@@ -169,7 +169,7 @@
       "title": "A package label converted to MJ/kg",
       "source": "example",
       "source_note": "example label, not the data of a real product",
-      "text": "The packaging of a chocolate bar says:\n\n| Nutritional value | per 100 g |\n|---|---|\n| energy | $2200\\,\\text{kJ}$ |\n\nWhen you convert the energy to megajoules and the mass to kilograms, the label gives the energy content $e$ of the chocolate in $\\text{MJ/kg}$. It is given in the same unit as the heat of combustion, but it describes the energy the body can use.\n",
+      "text": "The packaging of a chocolate bar says:\n\n| Nutritional value | per 100 g |\n|---|---|\n| energy | $2200\\,\\text{kJ}$ |\n\nWhen you convert the energy to megajoules and the mass to kilograms, the label gives the energy content $e$ of the chocolate in $\\text{MJ/kg}$. It is given in the same unit as the heat of combustion.\n",
       "question": {
         "type": "numeric",
         "prompt": "What is the energy content $e$ of the chocolate in $\\text{MJ/kg}$?",

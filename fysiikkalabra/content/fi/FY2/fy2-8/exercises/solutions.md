@@ -289,8 +289,8 @@ $$
 **Järkevyys:** Kivihiilellä päästö on $820 \cdot 20\,000\,\text{g} = 16{,}4\,\text{t}$ ja kaasulla $490 \cdot 20\,000\,\text{g} = 9{,}8\,\text{t}$. Erotus $16{,}4\,\text{t} - 9{,}8\,\text{t} = 6{,}6\,\text{t}$ vastaa tulosta, ja se on noin $40\,\%$ kivihiilen päästöstä.
 
 ## fy2-8-L2-10
-**Annettu:** päästökertoimet $e_\text{Suomi} = 57{,}47\,\text{g/kWh}$, $e_\text{Ruotsi} = 35{,}26\,\text{g/kWh}$ ja $e_\text{Puola} = 588{,}6\,\text{g/kWh}$ sekä tuotantomuotojen osuudet (taulukosta, Our World in Data / Ember, vuosi $2025$, luettu 16. marraskuuta 2026); sähköenergia $E = 5{,}0\,\text{kWh}$; Fingridin lukemat 16. marraskuuta 2026 klo 10:48 taulukosta: tuotetun sähkön arvio $16\,\text{g/kWh}$, kulutetun $15\,\text{g/kWh}$, tuonti −/vienti + $-210\,\text{MW}$, tuotanto $11\,341\,\text{MW}$, kulutus $11\,603\,\text{MW}$ ja tuulivoima $5571\,\text{MW}$
-**Kysytty:** a) kunkin maan kaksi suurinta tuotantomuotoa; b) suurimman ja pienimmän päästökertoimen suhde; c) päästö $m$ kussakin maassa yksikössä $\text{kg}$ (vastauskenttään Puola); d) miksi tuotetun ja kulutetun sähkön arviot sekä Fingridin ja OWIDin luvut eroavat; e) väitteen arviointi
+**Annettu:** päästökertoimet $e_\text{Suomi} = 57{,}47\,\text{g/kWh}$, $e_\text{Ruotsi} = 35{,}26\,\text{g/kWh}$ ja $e_\text{Puola} = 588{,}6\,\text{g/kWh}$ sekä tuotantomuotojen osuudet (taulukosta, Our World in Data / Ember, vuosi $2025$, luettu 16. marraskuuta 2026); sähköenergia $E = 5{,}0\,\text{kWh}$
+**Kysytty:** a) kunkin maan kaksi suurinta tuotantomuotoa; b) suurimman ja pienimmän päästökertoimen suhde; c) päästö $m$ kussakin maassa yksikössä $\text{kg}$ (vastauskenttään Puola); d) miksi päästökerroin ei yksin ratkaise ympäristöystävällisyyttä
 **Periaate:** Päästökerroin kertoo päästön tuotettua energiayksikköä kohti, joten päästö on päästökerroin kertaa energia, $m = eE$. Sama energia $5{,}0\,\text{kWh}$ kaikissa maissa tekee päästöjen suhteesta päästökertoimien suhteen. Laskenta on malli: se olettaa, että laite käyttää juuri maan keskimääräistä sähköä.
 **Kaava:** $m = eE$ ja suhde $\dfrac{e_\text{suurin}}{e_\text{pienin}}$
 **Muunnokset:** $1\,\text{kg} = 1000\,\text{g}$, joten gramman tulos jaetaan luvulla $1000$. Päästökerroin on yksikössä $\text{g/kWh}$ ja energia yksikössä $\text{kWh}$, joten muita muunnoksia ei tarvita.
@@ -299,29 +299,20 @@ b) $\dfrac{e_\text{Puola}}{e_\text{Ruotsi}} = \dfrac{588{,}6}{35{,}26} = 16{,}69
 c) Puola: $m = 588{,}6\,\text{g/kWh} \cdot 5{,}0\,\text{kWh} = 2943\,\text{g} = 2{,}943\,\text{kg}$
 c) Suomi: $m = 57{,}47\,\text{g/kWh} \cdot 5{,}0\,\text{kWh} = 287{,}35\,\text{g} = 0{,}287\,\text{kg}$
 c) Ruotsi: $m = 35{,}26\,\text{g/kWh} \cdot 5{,}0\,\text{kWh} = 176{,}3\,\text{g} = 0{,}176\,\text{kg}$
-d) Tuonnin osuus kulutuksesta: $\dfrac{210\,\text{MW}}{11\,603\,\text{MW}} = 0{,}018 = 1{,}8\,\%$. Tuulivoiman osuus tuotannosta: $\dfrac{5571\,\text{MW}}{11\,341\,\text{MW}} = 0{,}491 = 49{,}1\,\%$. Luvut $57{,}47\,\text{g/kWh}$ ja $16\,\text{g/kWh}$: $57{,}47 : 16 = 3{,}6$.
 **Vastaus:** c) Puola $m \approx 2{,}9\,\text{kg}$, kaksi merkitsevää numeroa kuten energiassa $5{,}0\,\text{kWh}$. Suomi noin $0{,}29\,\text{kg}$ ja Ruotsi noin $0{,}18\,\text{kg}$. b) Suhde on noin $16{,}7$, eli Puolan arvo on noin $17$-kertainen Ruotsin arvoon verrattuna.
 **Järkevyys:** Pyöreillä luvuilla $600 \cdot 5 = 3000\,\text{g}$ on lähellä tulosta $2943\,\text{g}$. Päästöjen suhde $2943 : 176{,}3 = 16{,}7$ on sama kuin päästökertoimien suhde, kuten pitääkin. Yksikkö $\text{g/kWh} \cdot \text{kWh} = \text{g}$ on oikea.
 **Johtopäätös:** a) Suomessa suurimmat osuudet ovat ydinvoimalla $39{,}9\,\%$ ja tuulivoimalla $27{,}4\,\%$. Ruotsissa vesivoimalla $40{,}0\,\%$ ja ydinvoimalla $27{,}6\,\%$. Puolassa hiili tuottaa $50{,}4\,\%$ ja toiseksi suurimmat osuudet ovat maakaasulla $14{,}3\,\%$ ja tuulivoimalla $14{,}2\,\%$, jotka ovat käytännössä yhtä suuret.
 
 Puolan suuri päästökerroin johtuu hiilestä, jonka päästökerroin on oppitunnin taulukossa $820\,\text{g/kWh}$, kun Suomen ja Ruotsin sähkö on pääosin ydin-, vesi- ja tuulivoimaa.
 
-d) Tuotetun ja kulutetun arvion ero on vain $16 - 15 = 1\,\text{g/kWh}$. Kulutettu sähkö on Suomessa tuotettu sähkö ja tuonti miinus vienti. Tuonnin osuus on vain $1{,}8\,\%$ kulutuksesta, joten vaikka tuonti olisi päästötöntä, kulutetun arvio laskisi alle $0{,}3\,\text{g/kWh}$.
-
-Luvut on annettu kokonaislukuina, joten ero on lähes pyöristyksen suuruinen, eikä sivu kerro laskentatapaa tarkemmin. Fingridin luku $16\,\text{g/kWh}$ on noin $3{,}6$ kertaa pienempi kuin OWIDin $57{,}47\,\text{g/kWh}$, koska luvut kuvaavat eri asioita.
-
-Fingrid kuvaa yhtä hetkeä, jolloin tuulivoima tuotti $49{,}1\,\%$ sähköstä, kun OWIDin vuoden $2025$ keskiarvossa tuulen osuus on $27{,}4\,\%$. Lisäksi OWID on elinkaaripäästö ja sisältää kaikki kasvihuonekaasut hiilidioksidiekvivalentteina, myös polttoaineketjun ja rakentamisen. Fingridin sivu ilmoittaa laskevansa tuotantomuotokohtaisilla päästökertoimilla eikä sano arviota elinkaariarvioksi.
-
-Tuulinen marraskuun aamu on siis vähäpäästöisempi kuin vuosi keskimäärin.
-
-e) Väite ei pidä. Päästökerroin kertoo vain kasvihuonekaasupäästön tuotettua sähköenergiaa kohti, ja se on yhden hetken tai yhden vuoden keskiarvo. Ympäristöystävällisyyteen kuuluvat myös muun muassa maankäyttö, vaikutukset luontoon, jätteet ja turvallisuus, joita luku ei kerro: esimerkiksi ydinvoiman kasvihuonekaasupäästöt ovat pienet, mutta se tuottaa käytettyä ydinpolttoainetta. Lisäksi eri lähteiden luvut (OWIDin elinkaaripäästö ja Fingridin tuotantomuotokohtainen arvio) eivät ole suoraan vertailukelpoisia.
+d) Päästökerroin kertoo vain kasvihuonekaasupäästön tuotettua sähköenergiaa kohti, ja se on yhden vuoden keskiarvo. Ympäristöystävällisyyteen kuuluvat myös maankäyttö, vaikutukset luontoon, jätteet ja turvallisuus, joita luku ei kerro: esimerkiksi ydinvoiman päästöt ovat pienet, mutta se tuottaa käytettyä ydinpolttoainetta.
 
 ## fy2-8-L2-11
 **Annettu:** taulukosta tuulivoima $P_\text{t}$, tuotanto $P$ ja kulutetun sähkön päästöarvio $e$ kolmena hetkenä (Fingrid, Sähköjärjestelmän tila, näkymä Tänään, luettu 16. marraskuuta 2026), sekä energia $E = 10\,\text{kWh}$
-**Kysytty:** a) tuulivoiman osuus tuotannosta prosentteina; b) päästö $m$ yksikössä $\text{g}$ jokaisena hetkenä (vastauskenttään klo 10:00); c) tuulivoiman tehon ja $e$:n muutokset jaksoilla ja $e$:n muutos tehon $1000\,\text{MW}$:n muutosta kohti sekä selitys; d) sähköauton latauksen ajoittamisen hyödyt ja rajoitukset
+**Kysytty:** a) tuulivoiman osuus tuotannosta prosentteina; b) päästö $m$ yksikössä $\text{g}$ jokaisena hetkenä (vastauskenttään klo 10:00); c) miksi $e$ on pienin, kun tuulivoiman osuus on suurin
 **Periaate:** Osuus on tuulivoiman teho jaettuna tuotannon kokonaisteholla. Päästö on päästökerroin kertaa energia, $m = eE$, koska $e$ kertoo päästön kulutettua kilowattituntia kohti. Vertaamme kolmea hetkeä, jolloin sama energia $10\,\text{kWh}$ on aina sama, joten päästön ero tulee vain $e$:stä.
-**Kaava:** osuus $= \dfrac{P_\text{t}}{P} \cdot 100\,\%$, $m = eE$ ja muutosten suhde $\dfrac{\Delta e}{\Delta P_\text{t}}$
-**Muunnokset:** Osuudessa yksikkö $\text{MW}$ supistuu pois. Päästö saadaan suoraan grammoina, koska $\text{g/kWh} \cdot \text{kWh} = \text{g}$. Tehon muutos jaetaan luvulla $1000$, jotta saadaan muutos tehon $1000\,\text{MW}$ muutosta kohti.
+**Kaava:** osuus $= \dfrac{P_\text{t}}{P} \cdot 100\,\%$ ja $m = eE$
+**Muunnokset:** Osuudessa yksikkö $\text{MW}$ supistuu pois. Päästö saadaan suoraan grammoina, koska $\text{g/kWh} \cdot \text{kWh} = \text{g}$.
 **Sijoitus:**
 
 a) Klo 01:00: $\dfrac{7639}{12\,791} \cdot 100\,\% = 59{,}7\,\%$
@@ -336,25 +327,11 @@ b) Klo 08:00: $m = 13{,}7\,\text{g/kWh} \cdot 10\,\text{kWh} = 137\,\text{g}$
 
 b) Klo 10:00: $m = 15{,}0\,\text{g/kWh} \cdot 10\,\text{kWh} = 150\,\text{g}$
 
-c) Jakso 01:00–08:00: $\Delta P_\text{t} = 6716\,\text{MW} - 7639\,\text{MW} = -923\,\text{MW}$ ja $\Delta e = 13{,}7 - 9{,}8 = 3{,}9\,\text{g/kWh}$, joten $3{,}9 : 0{,}923 = 4{,}2\,\text{g/kWh}$ tuulivoiman $1000\,\text{MW}$:n vähenemistä kohti.
-
-c) Jakso 08:00–10:00: $\Delta P_\text{t} = 5885\,\text{MW} - 6716\,\text{MW} = -831\,\text{MW}$ ja $\Delta e = 15{,}0 - 13{,}7 = 1{,}3\,\text{g/kWh}$, joten $1{,}3 : 0{,}831 = 1{,}6\,\text{g/kWh}$ tuulivoiman $1000\,\text{MW}$:n vähenemistä kohti.
-
-d) Päästöjen ero: $150\,\text{g} - 98\,\text{g} = 52\,\text{g}$, ja $\dfrac{52\,\text{g}}{150\,\text{g}} = 0{,}35 = 35\,\%$.
-
 **Vastaus:** b) Klo 10:00 päästö on $m = 150\,\text{g}$, kolme merkitsevää numeroa kuten päästöarviossa $15{,}0\,\text{g/kWh}$ ($10\,\text{kWh}$ on tehtävän asettama tarkka arvo). Klo 01:00 päästö on $98\,\text{g}$ ja klo 08:00 $137\,\text{g}$. a) Tuulivoiman osuus on $59{,}7\,\%$, $53{,}4\,\%$ ja $50{,}7\,\%$.
 **Järkevyys:** Pyöreillä luvuilla $15 \cdot 10 = 150\,\text{g}$. Vertailun vuoksi kivihiilisähkö ($820\,\text{g/kWh}$, oppitunnin taulukko) antaisi $8200\,\text{g}$, noin $55$ kertaa enemmän, joten suomalainen sähkö on näinä hetkinä hyvin vähäpäästöistä. Suunta on oikea: kun tuulivoiman osuus pienenee, $e$ kasvaa.
-**Johtopäätös:** a) Kun tuulivoiman osuus on suurin ($59{,}7\,\%$), kulutetun sähkön päästöarvio on pienin ($9{,}8\,\text{g/kWh}$), ja kun osuus on pienin ($50{,}7\,\%$), arvio on suurin ($15{,}0\,\text{g/kWh}$). Kolmen hetken aineistosta nähdään yhteys, mutta ei syytä.
+**Johtopäätös:** a) Kun tuulivoiman osuus on suurin ($59{,}7\,\%$), kulutetun sähkön päästöarvio on pienin ($9{,}8\,\text{g/kWh}$), ja kun osuus on pienin ($50{,}7\,\%$), arvio on suurin ($15{,}0\,\text{g/kWh}$).
 
-c) Muutos $e$:ssä tuulivoiman $1000\,\text{MW}$:n vähenemistä kohti on ensimmäisellä jaksolla $4{,}2$ ja toisella $1{,}6\,\text{g/kWh}$, eli noin $2{,}7$-kertainen. Kulutetun sähkön $e$ on koko tuotannon ja tuonnin keskiarvo, ja tuulivoiman puuttuvaa osaa korvaavat muut lähteet, joiden päästökertoimet ovat erilaiset.
-
-Taulukon mukaan vesivoima kasvoi jaksolla 01:00–08:00 $400\,\text{MW}$ ($1520 \to 1920\,\text{MW}$) ja pieneni jaksolla 08:00–10:00 $140\,\text{MW}$ ($1920 \to 1780\,\text{MW}$), ja ydinvoima pysyi lähes ennallaan. Vienti muuttui myös: $+2142\,\text{MW}$, $+1124\,\text{MW}$ ja $-152\,\text{MW}$.
-
-Tuulen väheneminen on siis korvautunut eri tavoin eri jaksoilla, mikä voi osaltaan selittää eron. Kolmesta hetkestä ei voi erottaa kaikkia syitä toisistaan.
-
-d) Hyödyt: jos $10\,\text{kWh}$ ladataan klo 01:00 eikä klo 10:00, laskennallinen päästö on $52\,\text{g}$ eli noin $35\,\%$ pienempi. Lataus on usein mahdollista siirtää yöhön, ja kulutus tasoittaa sähköjärjestelmän kuormaa. Rajoitukset: kolme hetkeä ei ole tilasto, ja yksi päivä ei kerro, milloin tuulee tulevina päivinä.
-
-Päästöarvio on keskiarvo, eikä se kerro, mikä voimala tuottaa lisäkulutuksen. Auton pitää myös olla ladattu, kun sitä tarvitaan, ja lataus ei saa maksaa enemmän kuin hyöty. Päästöero on pieni verrattuna siihen, mitä auton valinta tai ajomäärä muuttaa.
+c) Tuulivoimalassa ei polteta polttoainetta, joten sen käytönaikainen päästö on käytännössä nolla (jopa elinkaaren päästökerroin on vain $11\text{–}12\,\text{g/kWh}$). Fingridin arvio ei ole elinkaariarvio, ja siksi mitä suurempi osa sähköstä on tuulta, sitä pienempi on keskimääräinen päästöarvio $e$. Kolmesta hetkestä näkee yhteyden mutta ei kaikkia syitä, koska arvio on koko tuotannon ja tuonnin keskiarvo.
 
 ## fy2-8-L3-06
 **Annettu:** päästökertoimet $e$ vuosina $2000$ ja $2025$: Suomi $246{,}82$ ja $57{,}47\,\text{g/kWh}$, Puola $954{,}6$ ja $588{,}6\,\text{g/kWh}$, Tanska $627{,}89$ ja $114{,}41\,\text{g/kWh}$, sekä hiilen, ydinvoiman ja tuulivoiman osuudet (taulukosta, Our World in Data / Ember, luettu 16. marraskuuta 2026)
