@@ -324,3 +324,103 @@ Koordinaattori kysyi: rivin 45 (B 100, fy7-10 tavoite-1) hyväksytty teksti pä�
 
 Opettajan vastaus sanatarkasti: "Go with your recommendation progress: Self-assessment statements (#1016): a couple of hours, once your answer on the comma arrives."
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 132, docs/hyvaksynnat.md`.
+
+### B 2026-12-02 klo 11.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti PR #1035:n kuvat chatissa (Näin opiskelet, en 390 px ennen/jälkeen; kaikki kuvat `docs/audits/nain-opiskelet/`):
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 133 | #1035 (head ad90a64) | Näin opiskelet -sivu, jaettu (`scripts/build.py`, `site.css`, `scripts/check_layout.py`) | Ryhmät "Kun jäät jumiin" ja "Jos käytät tekoälyä" omiksi korteikseen väleineen; puhelimella suljettuina avattavina. Ei tekstimuutoksia. Kuvat sellaisinaan kuin PR:ssä. |
+
+Opettajan vastaus sanatarkasti: "hyväksyn #1035".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 133, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-02 klo 11.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti PR #1032:n kuvat chatissa (WhatsApp-tyylinen esikatselu fi/en ja jakokuva; kaikki kuvat `docs/audits/jakokuva/`):
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 134 | #1032 (head 1467fdf) | Linkin esikatselu, jaettu (jakokuvat `assets/shared/brand/ruukkilabra-jakokuva-fi.png` ja `-en.png`, og:image-tagit kaikille sivuille, etusivujen og:url/canonical) | Jakokuvat ja esikatselu sellaisinaan kuin PR:ssä (logo, nimi ja etusivun olemassa oleva iskulause; ei uusia tekstejä). |
+
+Opettajan vastaus sanatarkasti: "hyväksyn #1032".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 134, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-02 klo 12.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa listan otsikoilla #1020, #1034, #1036 ja Yo-tehtävä, kuvat #1020:stä (itsearvio ennen/jälkeen ja luvun alakehys, FY4 390 px; kaikki kuvat `docs/audits/40-4/`) ja #1034:stä (etusivu 1920 px ennen/jälkeen; kaikki kuvat `docs/audits/taustamuoto/`).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 135 | #1020 (head b9f6d56) | Työjono 40.4, jaettu: itsearvio ja luvun kehys kaikilla kursseilla ja kielillä | Itsearvion viisi tasoa yhtenä värillisenä rivinä, valitun tason nimi rivin alla; Edellinen/Seuraava luku → nuoli + luvun nimi; "Lataa kaikki ratkaisut" → lataussymboli + "Ratkaisut"/"Solutions"; entiset tekstit ruudunlukijan nimenä. Kuvat sellaisinaan kuin PR:ssä. "Yo-tehtävä" ei sisälly. |
+| 136 | #1034 (head 33d05cb) | Etusivun ja Sivustosta-sivun taustamuoto, jaettu (`site.css`) | Runko vähintään ikkunan korkuinen, jotta vasen taustamuoto ei katkea suoraan reunaan. Kuvat sellaisinaan kuin PR:ssä. |
+| 137 | #1036 | Näin opiskelet -tekstin lyhennys | Koordinaattorin kysymys: "Teenkö luonnoksen, josta karsitaan noin kolmannes sisällöstä, ja hyväksyt sen sitten rivi riviltä?" — kyllä. Hyväksyy vain uuden luonnoksen tekemisen; tekstit hyväksytään erikseen rivi riviltä. |
+
+Opettajan vastaus sanatarkasti: "1020 hyväksyn, 1034 hyväksyn, 1036 hyväksyn".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 135–137, docs/hyvaksynnat.md`. Yo-tehtävä-kysymykseen ei vastattu. Kattaa PR:ien sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+
+### B 2026-12-02 klo 12.1x (Suomen aikaa), koordinaattorin chat
+
+Lista: PR #1036 luonnos `docs/audits/2026-12-02-nain-opiskelet-lyhennys-luonnos.md` versio 2 (commit 600f759b; sisällön sha256 alku e5d05bcdddf8), jonka koordinaattori lähetti chatissa tiedostona. Luonnoksen rivi n = B 137+n. Taulukko alla sanatarkasti luonnoksesta (vain numerot muutettu).
+
+| # | osio | kohta | vanha | uusi | perustelu |
+|---|---|---|---|---|---|
+| 138 | Johdanto | ingressi | Fysiikkaa oppii kokeilemalla, pohtimalla, laskemalla ja keskustelemalla. Kaikkea ei tarvitse ymmärtää heti. Tärkeintä on yrittää itse, tarkistaa ja yrittää uudelleen. | Fysiikkaa oppii kokeilemalla, pohtimalla, laskemalla ja keskustelemalla; tärkeintä on yrittää itse, tarkistaa ja yrittää uudelleen. | Poistettu "Kaikkea ei tarvitse ymmärtää heti": sama ajatus kuin "yritä uudelleen". |
+| 139 | 1 Näin Ruukkilabrassa opiskellaan | johdanto | Jokainen luku etenee samoin. Numerot ovat luvun vaihepalkin numerot. Voit palata mihin tahansa vaiheeseen. | Jokainen luku etenee samoin; numerot ovat luvun vaihepalkin numerot. | "Voit palata mihin tahansa vaiheeseen" sanotaan jo silmukassa. |
+| 140 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Pohdinta | Tutustu ilmiöön, muista, mitä jo tiedät, ja katso, mitä luvussa opit. | Tutustu ilmiöön ja muista, mitä jo tiedät. | Poistettu "katso, mitä luvussa opit" (luvun tavoitteet näkyvät luvun alussa). |
+| 141 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Ennusta | Tee perusteltu ennuste ennen kokeilua. Myöhemmin vertaat sitä havaintoihisi. | Tee perusteltu ennuste ennen kokeilua ja vertaa sitä myöhemmin havaintoihisi. |  |
+| 142 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Tutki | Kokeile tai tutki simulaatiota. Muuta yhtä asiaa kerrallaan, kirjaa havainnot ja tulkitse ne. | Kokeile tai tutki simulaatiota, muuta yhtä asiaa kerrallaan ja kirjaa havainnot. | Poistettu "ja tulkitse ne" (tulkinta on Teoria-vaiheessa). |
+| 143 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Teoria | Yhdistä havaintosi käsitteisiin, malleihin ja lakeihin. Mieti myös, missä malli toimii ja missä ei. | Yhdistä havaintosi käsitteisiin, malleihin ja lakeihin. | Poistettu "missä malli toimii ja missä ei" (rajoitukset kuuluvat teorian omaan tekstiin). |
+| 144 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Esimerkit ja tehtävät | Tutki malliratkaisuja ja harjoittele vihjeiden avulla. Siirry vähitellen ratkaisemaan itse. | Tutki malliratkaisuja, harjoittele vihjeillä ja ratkaise vähitellen itse. |  |
+| 145 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Testaa ja arvioi | Testaa osaamisesi, tunnista, mikä on vielä epäselvää, ja päätä, mitä harjoittelet seuraavaksi. | Testaa osaamisesi ja päätä, mitä harjoittelet seuraavaksi. | Poistettu "tunnista, mikä on vielä epäselvää" (sama kuin itsearvion tehtävä). |
+| 146 | 1 Näin Ruukkilabrassa opiskellaan | silmukka: Takaisin harjoitteluun | Itsearvio ja palaute näyttävät, mitä kannattaa kerrata. Palaa teoriaan, esimerkkeihin tai tehtäviin ja yritä uudelleen. | Itsearvio ja palaute näyttävät, mitä kannattaa kerrata. | Poistettu kehotus palata teoriaan ja yrittää uudelleen: sama sisältö on osiossa 3 (sa_list). |
+| 147 | 1 Näin Ruukkilabrassa opiskellaan | ydinpolku | Ydinpolkuun kuuluvat laskujen lisäksi tutkimukset, selitykset ja kuvaajat. Valinnainen-merkityt tehtävät tarjoavat lisäharjoittelua. | — poistetaan | Poistetaan: tehtävien ydin- ja Valinnainen-merkinnät selittyvät tehtäväkorteissa itsessään. |
+| 148 | 2 Näin opit tehokkaammin | johdanto | Mikään keino ei toimi kaikkialla yhtä hyvin. Aloittelija tarvitsee yleensä enemmän tukea: lue esimerkit tarkasti ja käytä vihjeitä. Kun osaat enemmän, vähennä tukea. Valitse aluksi yksi tai kaksi keinoa. | Aloittelija tarvitsee enemmän tukea, jota voi vähentää osaamisen kasvaessa; valitse aluksi yksi tai kaksi keinoa. | Poistettu "Mikään keino ei toimi kaikkialla yhtä hyvin" ja "lue esimerkit, käytä vihjeitä" (sama kuin vinkki 4). |
+| 149 | 2 Näin opit tehokkaammin | Muista, ennen kuin katsot | Kirjoita ensin ulkomuistista, mitä ymmärsit, ja tarkista vasta sitten. Se opettaa enemmän kuin pelkkä uudelleenlukeminen. | Kirjoita ensin ulkomuistista, mitä ymmärsit, ja tarkista vasta sitten. | Poistettu "se opettaa enemmän kuin uudelleenlukeminen" (perustelu). |
+| 150 | 2 Näin opit tehokkaammin | Hajauta harjoittelu | Harjoittele lyhyesti useana päivänä, älä kaikkea yhdellä kerralla. Palaa vanhoihin lukuihin viikon tai parin kuluttua. | Harjoittele lyhyesti useana päivänä ja palaa vanhoihin lukuihin viikon tai parin kuluttua. | Poistettu "älä kaikkea yhdellä kerralla" (sama ajatus). |
+| 151 | 2 Näin opit tehokkaammin | Sekoita tehtäviä | Kun perusasiat sujuvat, ota tehtäviä eri luvuista ja tehtävätyypeistä. Mieti jokaisessa ensin, mikä periaate sopii. | Ota tehtäviä eri luvuista ja tehtävätyypeistä ja mieti ensin, mikä periaate sopii. | Poistettu "Kun perusasiat sujuvat". |
+| 152 | 2 Näin opit tehokkaammin | Opettele esimerkeistä ja vähennä tukea | Käy malliratkaisu läpi vaihe vaiheelta ja kysy, miksi se etenee noin. Käytä sitten vihjeitä ja ratkaise lopuksi ilman niitä. | Käy malliratkaisu läpi vaihe vaiheelta, käytä sitten vihjeitä ja ratkaise lopuksi ilman niitä. | Poistettu "kysy, miksi se etenee noin". |
+| 153 | 2 Näin opit tehokkaammin | Selitä ja perustele | Sano omin sanoin, miksi ilmiö tapahtuu ja miksi valitsit juuri tämän kaavan. Perustelu paljastaa, mikä on vielä epäselvää. | — poistetaan | Poistetaan: sama kuin tekoälyryhmän vinkki "Kirjoita perustelut omin sanoin" ja Teoria-vaihe. |
+| 154 | 2 Näin opit tehokkaammin | Tutki virheitäsi | Älä vain korjaa vastausta. Selvitä, mistä virhe johtui: käsitteestä, kuvasta, laskusta vai yksiköstä. Kirjoita korjattu ajatus muistiin. | Älä vain korjaa vastausta vaan selvitä, johtuiko virhe käsitteestä, kuvasta, laskusta vai yksiköstä. | Poistettu "kirjoita korjattu ajatus muistiin". |
+| 155 | 2 Näin opit tehokkaammin | Tarkista fysiikan keinoin | Piirrä voimakuvio tai hahmottele kuvaaja. Tarkista yksiköt ja mieti, onko tulos järkevä: ovatko suuruusluokka ja suunta uskottavia? | — poistetaan | Poistetaan: sama kuin tekoälyryhmän vinkki "Arvioi vastaus fysiikan tiedoilla"; tehtävien omat vihjeet kertovat saman. |
+| 156 | 2 Näin opit tehokkaammin | Tee ratkaisusi näkyväksi | Paperilla tai digitaalisesti: tee kuva, kirjaa annetut tiedot, periaate, välivaiheet ja vastaus yksikköineen sekä perustele päätelmäsi. Tärkeintä on, että ajattelusi näkyy. | — poistetaan | Poistetaan: sama kuin "Piirrä ja luettele" ja "Selitä ja perustele" -kohdat. |
+| 157 | 2 Näin opit tehokkaammin › Kun tehtävä ei etene | Piirrä ja luettele | Mitä tiedät? Mitä pitää selvittää? Jo kuva auttaa usein eteenpäin. | Mitä tiedät ja mitä pitää selvittää? Jo kuva auttaa usein eteenpäin. |  |
+| 158 | 2 Näin opit tehokkaammin › Kun tehtävä ei etene | Palaa teoriaan, esimerkkiin tai vihjeeseen | Lue tarvittava kohta uudelleen, katso vastaavan esimerkin ratkaisu tai avaa yksi vihje kerrallaan. Jos katsoit malliratkaisun, yritä sen jälkeen uudelleen ilman sitä. | Lue tarvittava kohta uudelleen, katso vastaava esimerkki tai avaa yksi vihje kerrallaan. | Poistettu "jos katsoit malliratkaisun, yritä uudelleen ilman sitä" (sama kuin vinkki 4). |
+| 159 | 2 Näin opit tehokkaammin › Kun tehtävä ei etene | Ratkaiskaa yhdessä | Selittäkää vuorotellen ajatuksenne ja kysykää toisiltanne, miksi. Vertailkaa välivaiheita. Älkää kopioiko pelkkää vastausta. | Selittäkää vuorotellen ajatuksenne, kysykää toisiltanne, miksi, ja vertailkaa välivaiheita. | Poistettu "älkää kopioiko pelkkää vastausta" (sama kuin tekoälyryhmässä). |
+| 160 | 2 Näin opit tehokkaammin › Kun tehtävä ei etene | Pyydä apua tarkasti | Kerro, mitä pitää selvittää, mitä olet jo yrittänyt ja mihin kohtaan jäit jumiin. Silloin apua on helppo antaa. Apua saa kysyä heti. | Kerro, mitä pitää selvittää, mitä olet jo yrittänyt ja mihin jäit jumiin. | Poistettu "Silloin apua on helppo antaa. Apua saa kysyä heti." |
+| 161 | 2 Näin opit tehokkaammin › Jos käytät tekoälyä | Yritä ensin itse | Aloita tehtävästä itse, vaikka et pääsisi loppuun. Kun tiedät, mihin jäit, osaat kysyä tarkasti. | Aloita tehtävästä itse, vaikka et pääsisi loppuun. | Poistettu "kun tiedät, mihin jäit, osaat kysyä tarkasti" (perustelu). |
+| 162 | 2 Näin opit tehokkaammin › Jos käytät tekoälyä | Pyydä vihje, älä valmista ratkaisua | Kysy seuraavaa askelta tai selitystä käsitteestä. Valmis ratkaisu vie sinulta juuri sen ajattelun, jota harjoittelet. | Kysy seuraavaa askelta tai selitystä käsitteestä. | Poistettu perustelu "valmis ratkaisu vie juuri sen ajattelun, jota harjoittelet" (otsikko sanoo saman). |
+| 163 | 2 Näin opit tehokkaammin › Jos käytät tekoälyä | Arvioi vastaus fysiikan tiedoilla | Tekoäly voi erehtyä ja kuulostaa silti varmalta. Tarkista yksiköt, suuruusluokka ja suunta sekä se, sopiiko vastaus kuvaan ja teoriaan. | Tekoäly voi erehtyä ja kuulostaa silti varmalta; tarkista yksiköt, suuruusluokka ja suunta. | Poistettu "sopiiko vastaus kuvaan ja teoriaan". |
+| 164 | 2 Näin opit tehokkaammin › Jos käytät tekoälyä | Kirjoita perustelut omin sanoin | Älä kopioi selitystä. Kirjoita itse, miksi valitsit periaatteen ja miten vastaus seuraa siitä. Silloin huomaat, mikä on vielä epäselvää. | Kirjoita itse, miksi valitsit periaatteen ja miten vastaus seuraa siitä. | Poistettu "Älä kopioi selitystä" ja "Silloin huomaat, mikä on vielä epäselvää"; vinkki "Selitä ja perustele" poistuu tämän takia. |
+| 165 | 2 Näin opit tehokkaammin › Jos käytät tekoälyä | Varmista, että osaat ilman tekoälyä | Ratkaise samanlainen tehtävä myöhemmin ilman apua. Kokeessa et voi kysyä keneltäkään. | Ratkaise samanlainen tehtävä myöhemmin ilman apua; kokeessa et voi kysyä keneltäkään. |  |
+| 166 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | johdanto | Palaute ja itsearvio kertovat, mitä kannattaa tehdä seuraavaksi. | — poistetaan | Poistetaan: toistaa otsikon ("Näin hyödynnät palautetta ja arvioit osaamistasi"). |
+| 167 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | Hyödynnä palautetta: teksti | Opettajasi voi antaa säännöllisesti palautetta tehtäviesi oikeellisuudesta ja ratkaisujen laadusta, esimerkiksi pisteinä. | Opettajasi voi antaa palautetta tehtäviesi oikeellisuudesta ja ratkaisujen laadusta, esimerkiksi pisteinä. | Poistettu "säännöllisesti". |
+| 168 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | Hyödynnä palautetta: huomautus | Yksittäinen pistemäärä ei kuvaa koko osaamistasi. Se kertoo vain, miten tietyt ratkaisut onnistuivat sillä kertaa. | Yksittäinen pistemäärä ei kuvaa koko osaamistasi. | Poistettu "kertoo vain, miten tietyt ratkaisut onnistuivat sillä kertaa" (sama ajatus). |
+| 169 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | Hyödynnä palautetta: kun saat palautetta | Kun saat palautetta: | Kun saat palautetta: (ei muutosta) |  |
+| 170 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | palautteen toimet 1 | Selvitä, missä onnistuit. | — poistetaan | Poistetaan: "Selvitä, missä onnistuit" ei ole tehtävä; palaute kertoo sen itse. |
+| 171 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | palautteen toimet 2 | Tarkastele virheitäsi ja puutteellisia perusteluja. | Tarkastele virheitäsi ja puutteellisia perusteluja. (ei muutosta) |  |
+| 172 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | palautteen toimet 3 | Korjaa ratkaisuja ja harjoittele tarvittaessa lisää. | Korjaa ratkaisuja ja harjoittele tarvittaessa lisää. (ei muutosta) |  |
+| 173 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | palautteen toimet 4 | Seuraa osaamisesi kehittymistä. | — poistetaan | Poistetaan: sama kuin osion "Arvioi osaamistasi itse". |
+| 174 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | Arvioi osaamistasi itse: teksti | Luvun viimeisessä vaiheessa vastaat ensin omin sanoin ja avaat vasta sitten mallivastauksen. Sen jälkeen merkitset, miten hyvin osasit: Harjoittelen vielä, Osaan osittain tai Osaan. Moduulin sivun Oma itsearvio -kohdassa näet luvun tavoitteiden arvioinnit. | Luvun lopussa vastaat ensin omin sanoin, avaat sitten mallivastauksen ja merkitset, miten hyvin osasit: Harjoittelen vielä, Osaan osittain tai Osaan. | Poistettu viittaus moduulin sivun Oma itsearvio -kohtaan (se selviää moduulin sivulla). |
+| 175 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | Arvioi osaamistasi itse: päätä seuraava askel | Päätä sitten seuraava askel: | Päätä sitten seuraava askel: (ei muutosta) |  |
+| 176 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | itsearvion toimet | Osaan: siirry eteenpäin ja kertaa asia myöhemmin. | Osaan: siirry eteenpäin ja kertaa asia myöhemmin. (ei muutosta) |  |
+| 177 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | itsearvion toimet | Osaan osittain: tee lisää tehtäviä ja kirjoita, mikä on vielä epävarmaa. | Osaan osittain: tee lisää tehtäviä ja kirjoita, mikä on vielä epävarmaa. (ei muutosta) |  |
+| 178 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | itsearvion toimet | Harjoittelen vielä: palaa teoriaan ja esimerkkeihin tai pyydä apua. | Harjoittelen vielä: palaa teoriaan ja esimerkkeihin tai pyydä apua. (ei muutosta) |  |
+| 179 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | Arvioi osaamistasi itse: huomautus | Merkinnät tallentuvat tähän selaimeen. Ne auttavat sinua suunnittelemaan harjoitteluasi. | Merkinnät tallentuvat tähän selaimeen. | Poistettu "Ne auttavat sinua suunnittelemaan harjoitteluasi". |
+| 180 | Lopetus | päätössana | Fysiikka ei ole pelkkää kaavojen muistamista. Tavoitteena on ymmärtää ilmiöitä ja oppia ratkaisemaan ongelmia. | Tavoitteena on ymmärtää ilmiöitä ja oppia ratkaisemaan ongelmia. | Poistettu "Fysiikka ei ole pelkkää kaavojen muistamista" (sama ajatus). |
+
+Opettajan vastaus sanatarkasti: "hyväksyn #1036" hyväksyy kaikki rivit." (koordinaattorin ohje oli: "hyväksyn #1036" hyväksyy kaikki rivit).
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 138–180, docs/hyvaksynnat.md`. Kattaa uusi-sarakkeen suomenkieliset tekstit ja poistot sellaisinaan (myös tekoälyryhmän aiemmin hyväksytyt B 2026-11-28 33–38 korvautuvat näillä); selkeä suomi ja englanti tehdään hyväksytystä suomesta A1:n mukaan.
+
+### B 2026-12-02 klo 12.2x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattorin kysymys (työjono 40.4, opettajan 28.11. antama teksti, kohta 33.3): "Yo-tehtävä: vaihdetaanko "Ratkaise yo-tyylinen tehtävä" → "Yo-tehtävä"? (kyllä / ei)"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 181 | (uusi, jaettu, #1020:n jälkeen) | Painikkeen teksti "Ratkaise yo-tyylinen tehtävä" (fi) | Uusi teksti "Yo-tehtävä". Selkeä suomi ja englanti A1:n mukaan. |
+
+Opettajan vastaus sanatarkasti: "Yo-tehtävä: vaihdetaanko "Ratkaise yo-tyylinen tehtävä" → "Yo-tehtävä"? (kyllä / ei) KYLLÄ".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 181, docs/hyvaksynnat.md`.
