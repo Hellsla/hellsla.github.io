@@ -64,7 +64,7 @@
         {
           "text": "It is roughly halved, because the turns are now twice as far apart.",
           "correct": true,
-          "feedback": "The values of the model support this: $B$ falls from $2.46\\,\\text{mT}$ to $1.25\\,\\text{mT}$, and the turn density $n$ is halved from $1000\\,\\tfrac{1}{\\text{m}}$ to $500\\,\\tfrac{1}{\\text{m}}$. The field at the centre is produced mainly by the nearest turns, and they are now farther apart."
+          "feedback": "The values of the model support this: $B$ falls from $2.46\\,\\text{mT}$ to $1.25\\,\\text{mT}$, and the turn density $n$ is halved from $1000\\,\\tfrac{1}{\\text{m}}$ to $500\\,\\tfrac{1}{\\text{m}}$. The field at the centre is produced mostly by the turns close by, and they are now farther apart."
         },
         {
           "text": "It increases, because a longer coil is a bigger magnet and its field is more extensive.",
@@ -251,7 +251,7 @@
         "unit": "· 10⁻⁶ Vs/(Am)",
         "tolerance": 0.02,
         "hints": [
-          "What does the slope $A$ of the line mean in the formula of the coil $B = \\mu_0 \\tfrac{N}{l} I$?",
+          "In the middle of a long coil $B = \\mu_0 \\tfrac{N}{l} I$. When $B$ is plotted against the current $I$, which factor is the slope $A$ of the line?",
           "The slope is $A = \\mu_0 \\tfrac{N}{l}$, so $\\mu_0 = A l : N$. First convert $A$ to the unit $\\tfrac{\\text{T}}{\\text{A}}$ and $l$ to metres.",
           "$$\\begin{aligned} \\mu_0 &= 2.465 \\cdot 10^{-3}\\,\\tfrac{\\text{T}}{\\text{A}} \\cdot 0.160\\,\\text{m} \\\\ &: 320 \\end{aligned}$$."
         ],
@@ -356,7 +356,7 @@
       "type": "numeric",
       "title": "Apply to a new situation",
       "optional": true,
-      "prompt": "In a laboratory an electron beam is to be studied without the effect of the Earth's magnetic field. The beam travels along the axis of a long coil, and the coil is oriented so that its axis is parallel to the Earth's magnetic field. The length of the coil is $0.80\\,\\text{m}$ and it has $120$ turns. How great a current must flow in the coil so that its field cancels the Earth's magnetic field of $50\\,\\mu\\text{T}$ inside the coil? The coil is much longer than it is wide.",
+      "prompt": "In a laboratory an almost field-free space is wanted inside a coil in order to zero a sensitive magnetic field sensor. The sensor is on the axis of a long coil, and the coil is oriented so that its axis is parallel to the Earth's magnetic field. The length of the coil is $0.80\\,\\text{m}$ and it has $120$ turns. How great a current must flow in the coil so that its field cancels the Earth's magnetic field of $50\\,\\mu\\text{T}$ inside the coil? The coil is much longer than it is wide.",
       "answer": 0.27,
       "unit": "A",
       "tolerance": 0.03,

@@ -60,7 +60,7 @@
         {
           "text": "Kun kulma ylittää tietyn rajan, valoa alkaa vuotaa ytimestä kuoreen.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $14^\\circ$:n kulmalla seinän tulokulma on $80{,}59^\\circ$ ja valo pysyy ytimessä, mutta $15^\\circ$:n kulmalla tulokulma on $79{,}93^\\circ$, pienempi kuin rajakulma $80{,}57^\\circ$, ja valoa vuotaa. Jyrkempi valo osuu seinään loivemmin eli pienemmällä tulokulmalla."
+          "feedback": "Oikein. Kun kulma kasvaa, seinän tulokulma pienenee, ja kun se painuu rajakulman alle, valoa alkaa vuotaa kuoreen. Raja selviää kokeessa 1. Jyrkempi valo osuu seinään loivemmin eli pienemmällä tulokulmalla."
         },
         {
           "text": "Mitä pienempi kulma on, sitä enemmän valoa vuotaa, koska valo osuu seinään hyvin vinosti.",
@@ -113,7 +113,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: laserin kulma",
-      "intro": "Testaa ennuste 1. Ytimen ympärillä on kuorilasia, jonka taitekerroin on $1{,}46$; muuta vain laserin kulmaa $\\theta$. Kirjaa ainakin kulmat $0^\\circ$, $10^\\circ$, $14^\\circ$ ja $15^\\circ$. Vertaa joka rivillä tulokulmaa $\\alpha$ rajakulmaan $\\alpha_\\text{r}$ ja katso kuvasta, vuotaako valoa.",
+      "intro": "Testaa ennuste 1. Ytimen ympärillä on kuorilasia, jonka taitekerroin on $1{,}46$; muuta vain laserin kulmaa $\\theta$. Kirjaa ainakin neljä kulmaa väliltä $0^\\circ$–$30^\\circ$, esimerkiksi $0^\\circ$, $10^\\circ$, $20^\\circ$ ja $30^\\circ$. Kavenna sitten väliä ja etsi suurin kokonainen asteluku, jolla valo vielä pysyy ytimessä. Vertaa joka rivillä tulokulmaa $\\alpha$ rajakulmaan $\\alpha_\\text{r}$ ja katso kuvasta, vuotaako valoa.",
       "initial": {
         "theta": 0,
         "n2": 1.46
@@ -364,7 +364,7 @@
         "Kerron, että ytimen taitekerroin on suurempi kuin kuoren.",
         "Selitän, että valo kokonaisheijastuu, kun tulokulma ytimen ja kuoren rajapinnassa on suurempi kuin rajakulma.",
         "Selitän, että jyrkästi tuleva valo osuu seinään rajakulmaa pienemmällä tulokulmalla, jolloin osa siitä taittuu ulos.",
-        "Mittaan tulokulmat rajapinnan normaalista."
+        "Selitän, että kuoren pienempi taitekerroin saa ytimen pitämään valon, ja että jyrkästi tuleva säde vuotaa ulos."
       ],
       "optional": true
     },

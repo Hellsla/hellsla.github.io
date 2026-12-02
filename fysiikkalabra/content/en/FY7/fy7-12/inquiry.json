@@ -60,7 +60,7 @@
         {
           "text": "When the angle exceeds a certain limit, light starts to leak from the core into the cladding.",
           "correct": true,
-          "feedback": "The values of the model support this: at an angle of $14^\\circ$ the angle of incidence at the wall is $80.59^\\circ$ and the light stays in the core, but at an angle of $15^\\circ$ the angle of incidence is $79.93^\\circ$, smaller than the critical angle $80.57^\\circ$, and light leaks out. Steeper light meets the wall at a shallower angle, that is at a smaller angle of incidence."
+          "feedback": "Correct. When the angle grows, the angle of incidence at the wall becomes smaller, and when it drops below the critical angle, light starts to leak into the cladding. Experiment 1 shows where the limit is. Steeper light meets the wall at a shallower angle, that is at a smaller angle of incidence."
         },
         {
           "text": "The smaller the angle, the more light leaks, because the light meets the wall at a very oblique angle.",
@@ -113,7 +113,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the angle of the laser",
-      "intro": "Test prediction 1. Around the core there is cladding glass with a refractive index of $1.46$; change only the angle $\\theta$ of the laser. Record at least the angles $0^\\circ$, $10^\\circ$, $14^\\circ$ and $15^\\circ$. On every row compare the angle of incidence $\\alpha$ with the critical angle $\\alpha_\\text{r}$ and look at the picture to see whether light leaks.",
+      "intro": "Test prediction 1. Around the core there is cladding glass with a refractive index of $1.46$; change only the angle $\\theta$ of the laser. Record at least four angles between $0^\\circ$ and $30^\\circ$, for example $0^\\circ$, $10^\\circ$, $20^\\circ$ and $30^\\circ$. Then narrow the interval and find the largest whole number of degrees for which the light still stays in the core. On every row compare the angle of incidence $\\alpha$ with the critical angle $\\alpha_\\text{r}$ and look at the picture to see whether light leaks.",
       "initial": {
         "theta": 0,
         "n2": 1.46
@@ -364,7 +364,7 @@
         "I state that the refractive index of the core is larger than that of the cladding.",
         "I explain that the light is totally internally reflected when the angle of incidence at the boundary between the core and the cladding is larger than the critical angle.",
         "I explain that steeply entering light meets the wall at an angle of incidence smaller than the critical angle, so part of it refracts out.",
-        "I measure the angles of incidence from the normal to the boundary."
+        "I explain that the lower refractive index of the cladding makes the core keep the light, and that a steep ray leaks out."
       ],
       "optional": true
     },
