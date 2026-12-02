@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 257cacdb4fac6c54
+CONTENT-HASH: 32d6ae5497573525
 
 ## Blocking
 
 ## Polish
+- content/fi/FY3/fy3-14/lesson.md:82 — case 3 ($Q_\text{v} < Q_\text{j,läm}$) also contains case 4, where all the water freezes, so "osa vedestä jäätyy" is exact only together with item 4 right below it. Not wrong as read in the list; optionally add "mutta kaiken veden jäätyminen riittää" to make the four cases disjoint, and note that at exact equality all the water freezes at $0\,{}^\circ\text{C}$.
 
 ## Checked
-- Delta only: worked example Järkevyys now says "kaksi kolmasosaa lämmöstä, jonka vesi luovuttaisi jäähtyessään 0 °C:seen" instead of "of the heat given out by the water". The old wording was an error: the water actually gives out 18,8 kJ (cooling 24,0 → 6,05 °C), not 25,1 kJ. The new reference quantity is stated exactly.
-- Recomputed: $c m_\text{v} \cdot 24{,}0\,\text{K} = 4190 \cdot 0{,}250 \cdot 24{,}0 = 25\,140\,\text{J} \approx 25{,}1\,\text{kJ}$; $s m_\text{j} = 334\,000 \cdot 0{,}050 = 16\,700\,\text{J}$; ratio 0,664 ≈ 2/3.
-- Rest of the paragraph unchanged and still right: final temperature 6,05 °C, balance 18,81 kJ = 18,81 kJ, about 19 °C (19,3 °C) without the latent heat.
-- The added condition does not contradict the energy balance two sentences later (18,8 kJ actually given out).
-- Content hash at the start and at the end: 257cacdb4fac6c54.
+- Delta only (teacher-figure + wording): Miksi question "vain nollan asteen" → "enintään nollan asteen lämpöistä". Correct: ice at normal pressure is at $0\,{}^\circ\text{C}$ or colder, and the lesson's model includes ice below zero ($Q_\text{j,läm} = c_\text{j} m_\text{j} \Delta T_\text{j}$). The old "vain" contradicted that model.
+- Case 3 "osa vedestä voi jäätyä" → "jäätyy". Correct: if cooling the water to $0\,{}^\circ\text{C}$ cannot bring the ice to $0\,{}^\circ\text{C}$, the system cannot balance without freezing (water cannot cool below $0\,{}^\circ\text{C}$ while ice below zero remains), so freezing is certain, not possible. Freezing releasing energy agrees with the guardrail (direction of energy).
+- The new wording now matches inquiry.json (fi :115 "osa vedestä jäätyy; kun kaikki vesi jäätyy…") and sim-spec.md's four cases.
+- Cases 1, 2 and 4 unchanged; boundary case $Q_\text{v} = Q_\text{j}$ still ≥ (item 2 and line 105).
+- No numbers or symbols changed; previous recomputations stand.
+- Content hash at the start and at the end: 32d6ae5497573525 (the packet's header hash differs; the current diff against base 45044e4 is only these two lines).
