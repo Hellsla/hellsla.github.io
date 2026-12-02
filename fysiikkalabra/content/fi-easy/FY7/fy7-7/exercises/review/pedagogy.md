@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fe6642a6b2267039
+CONTENT-HASH: 9504f73fe260955f
 
 ## Blocking
 - none
@@ -8,8 +8,7 @@ CONTENT-HASH: fe6642a6b2267039
 - none
 
 ## Checked
-- Delta judged: the Kaava step now runs basic law, derived formula, symbolic simplification, then the final form; the substitution row still uses the last symbolic form. Matches the work queue 8g rule.
-- Chains are aligned blocks on the real files (the packet's diff shows them flattened); no step skipped, each row follows from the previous.
-- Split paragraphs in model answers and checks read in the same order; no sentence lost or reworded in a way that changes the physics.
-- Levels, counts, task wording and figures untouched; the earlier PASS holds.
-- Selkeä suomi unchanged and acceptable.
+- Delta judged: in the L2 sanity check of solutions.md the number "1200" now carries its unit (1200 r/min). The student sees that the quantity is a rotation rate in r/min and not hertz, which makes the 60-fold warning clearer.
+- Physics unchanged: 1200 r/min = 20 Hz, so using 1200 as hertz gives a 60-fold result, as stated.
+- Unit style is consistent with the rest of the set (\,\text{r/min}, thin space).
+- Levels, counts, task wording, figures and the earlier PASS are untouched.

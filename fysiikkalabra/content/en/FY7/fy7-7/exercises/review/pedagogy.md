@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ae2a52d22269efb8
+CONTENT-HASH: dc339fa4c0521c5c
 
 ## Blocking
 (none)
@@ -9,7 +9,6 @@ CONTENT-HASH: ae2a52d22269efb8
 - Carried: 'effective value' vs 'rms value' in L1-09 graph explanation (graph C paragraph).
 
 ## Checked
-- Delta: Formula rows now run basic law, derived formula, symbolic simplification, then Substitution uses the last symbolic form; symbols match between rows.
-- e_0=NBA·2πf, e_{0,2}/e_{0,1}=f_2/f_1, deviation, P=U²/R=U_0²/2R, U_2/U_1=f_2/f_1: symbols consistent.
-- L2-08 part a-d paragraph splits keep content.
+- Delta: L2-01 Reasonableness now writes the rotation rate as $1200\,\text{r/min}$, so the unit mistake it warns about (r/min used as hertz, 60 times too large) is explicit and consistent with the 20 Hz in the Substitution row.
+- The change touches only that sentence; the numbers (0.19 Wb, 125 1/s, 23 V) are unchanged and still agree.
 - Language checked: en.
