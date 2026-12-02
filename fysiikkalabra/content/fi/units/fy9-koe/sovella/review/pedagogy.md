@@ -22,3 +22,5 @@ None.
 - Each solution follows the seven steps and the common mistakes are real. s2-d's systematic-versus-random error and s4's energy-meter and kWh slips are good ones.
 - unit.md additions: the exam structure sums correctly (1+4+2 answers, 120 p, 360 min). The A/B example, the task-word table with examples, the sections Sanallinen and Aineisto, and the errors list are clear and correct. The source line is dated.
 - Not read in detail: the inquiry.json activities (only the new sections list in the diff), the coverage doc (not in this packet) and the figures (omitted).
+
+- Round 2: the task set is unchanged (hash identical); the three wording fixes in unit.md do not touch task demand, rubrics or solutions. Items 5 and 6 of Polish may still stand in the unit text ("15, 20 tai 30 pistettä", "Seuraavat luvut näyttävät..."); they are not blocking.
