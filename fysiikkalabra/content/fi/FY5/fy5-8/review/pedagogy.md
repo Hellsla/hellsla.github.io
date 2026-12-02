@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1b79c975716cccf0
-
-Scope (teacher 2026-11-20, round 1): only the three new Pysähdy ja mieti blocks (fi). Placement, physics, answerability and the opened state at 360 px were checked.
+CONTENT-HASH: 89928e9ce65d1dee
 
 ## Blocking
 None.
 
 ## Polish
-- Block 1 (palauttava voima, after the opening photo): answerable from the paragraph just above the figures, which says "siksi jousen voimaa kutsutaan myös palauttavaksi voimaksi"; the question mostly asks to recall that sentence. Placed after the photo and caption, a little far from that paragraph, but it works and gives nothing away that later tasks ask.
-- Block 2 (x-component positive: stretched or compressed?): it needs the sign rule, which the preceding paragraph states ("kun x < 0, F > 0"), so it is a one-step inversion. Fine as a pause; the later exercises and the inquiry check ask other cases.
-- Block 3 (stretched 2,0 cm stores 0,10 J, then 6,0 cm): good test of the quadratic idea against the linear-scaling slip; answer 9 · 0,10 J = 0,90 J is right and the reasoning is shown. It comes right after the paragraph explaining the 4x triangle, so it is answerable. The same numbers are not used in the exercises or the inquiry.
+- None. Optional: the clause is long; "Venynyt jousi vetää kappaletta kohti lepopituuttaan, eli ylös" would be shorter, but the current text is correct.
 
 ## Checked
-- Physics of all three answers (F = -kx sign, E_p proportional to x^2): correct. Wording is clear and the language reads naturally (fi); numbers with units are LaTeX; the three blocks are identical in meaning across the languages.
-- Rendering: each block opened at 360 px (own screenshot): fits the 328 px column, no horizontal scroll (page width 360), the answer button has a comfortable height, maths legible.
-- Nothing later asked by the chapter is answered by a block; the blocks do not give away the opening prediction.
-
-## Vanhan sisällön löydökset
-- Ei havaintoja (vanhaa sisältöä ei tutkittu muuten kuin uusien lohkojen ympäristön osalta).
+- Delta is one feedback sentence in inquiry.json (Etsi virhe option about F1): "tasapainoasemaansa" became "asentoa, jossa jousi on lepopituudessaan".
+- The change fits the hanging-body case. At rest the body is in equilibrium, where spring force balances weight, so the spring is stretched. "Pulls toward its rest length" is the correct reading of F = -kx with x measured from rest length, and it avoids the confusion with the body's equilibrium position.
+- The feedback still repairs the misconception (spring force points down because the spring stretches down). It names the evidence (up, opposite the extension) and the real error (F2 acts on the spring), and it gives away nothing before the student commits.
+- Finnish: grammar and glossary terms (jousen voima, lepopituus, venymä) correct, reading level fine.
+- The rest of the lesson is unchanged from the version I passed.
