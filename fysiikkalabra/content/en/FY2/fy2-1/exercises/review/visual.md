@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: dc35cec443f64e55
-SCOPE: delta numbers,wording from d82fee78a025d07e base 3076572c597d
+CONTENT-HASH: 953a853271e7eace
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] solutions.md Formula lines — several chains stack "so … so" (or "; … ;") in one line; a full stop or "and" between the principle and the rearrangement would read slightly better. Optional.
+- none
 
 ## Checked
-- Delta (solutions.md Formula/Substitution lines; round 2 fixes). en captures opened: open-exercises-1280-1 (1-2 full solution, Formula now E_initial = E_final), open-exercises-L2-1280-5 (1-16, 1-17).
-- Aligned rows, fractions, units with thin spaces, answer boxes and reasonableness blocks render intact; no Finnish symbols or words left in the changed English text (remaining Finnish strings are MAFY table names, proper names).
+- Delta only (rewritten L3-01 / 1-19, L3-02 / 1-20, L3-04 c / 1-21 text and solutions; no figure changed), captures in content/en/FY2/fy2-1/review/shots/ at 1280 px with every solution open: fy2-1-open-exercises-L3-1280-1.png, -3.png, -7.png (1-19, 1-20 solution, 1-21 end, 1-23); English judged in English
+- 1-19: task text (situation, data, question last), Annettu to Järkevyys; display blocks between the words, aligned Muunnokset/Sijoitus rows, units upright with thin space, subscripts E_{p,A}, E_{k,B}, E_{lämpö,AB} legible, no clipping.
+- 1-21 c): new text and the rewritten closing paragraph read clearly and keep the assumption apart from the conclusion; layout of the surrounding 1-23 survived.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

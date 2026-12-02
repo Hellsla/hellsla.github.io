@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ac4d1750f63b5dec
-SCOPE: delta numbers,wording from ee5987621a7db704 base 3076572c597d
+CONTENT-HASH: f691072fa880c66b
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] shared component (not this change) — in the open-exercise captures the expand button at a task's top right overlaps the end of the first text line (e.g. fy2-4 4-17, fy2-7 7-15, fy2-5 5-16) — give the task heading row its own space or right padding in the shared card.
+- none
 
 ## Checked
-- fy2-1 captures opened: open-exercises-1280-1 (1-2 Kaava), open-exercises-L3-1280-4, -5 (1-22 Kaava, Muunnokset, Sijoitus rows).
-- New Kaava lines read as principle, then symbolic form, then solved form; KaTeX, units and aligned blocks intact, no clipping, solution cards undisturbed. Other changed Kaava lines are the same pattern; their captures were not each opened.
+- Delta only (rewritten L3-01 / 1-19, L3-02 / 1-20, L3-04 c / 1-21 text and solutions; no figure changed), captures in content/fi-easy/FY2/fy2-1/review/shots/ at 1280 px with every solution open: fy2-1-open-exercises-L3-1280-1.png, -2.png, -7.png (1-19, 1-20 text, 1-21 end, 1-23); Selkeä suomi style kept
+- 1-19: task text (situation, data, question last), Annettu to Järkevyys; display blocks between the words, aligned Muunnokset/Sijoitus rows, units upright with thin space, subscripts E_{p,A}, E_{k,B}, E_{lämpö,AB} legible, no clipping.
+- 1-21 c): new text and the rewritten closing paragraph read clearly and keep the assumption apart from the conclusion; layout of the surrounding 1-23 survived.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

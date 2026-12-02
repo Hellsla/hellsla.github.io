@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 100941ca46644142
+CONTENT-HASH: 6f64a2b8155bf2e9
 
 ## Blocking
-(none)
 
 ## Polish
-- (none)
+- none
 
 ## Checked
-batch delta review: the diff only adds Pysähdy ja mieti blocks; opened fy2-1 stage-selita-390-2 and theory-1280-1 and fy2-3 theory-1280-2 (block style, KaTeX maths, Vastaus details, spacing and placement are consistent and clean at both widths); the other lessons' blocks use the same component and the source holds no markdown or plain-quantity problems; figures unchanged and not re-opened.
+- Delta: inquiry.json diff (wind average power task now with 8784 h, answer 2,3 GW and 2,30 GW feedback; check titles renumbered 4 and 5) and lesson-answers.py read as text; all quantities in LaTeX, decimal comma kept.
+- Captures opened: stage-tutki-390-2 (data tables and tasks beside the changed one, layout intact), stage-tutki-390-3, open-tarkista-1280-1 and -2 (check numbering 1-5 now runs without a gap, cards, feedback, hints open cleanly). Figures unchanged, not re-opened.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

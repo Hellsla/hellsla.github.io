@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c5e3f249e10f5fbe
-SCOPE: delta numbers from 7bdf29ba918c82a7 base 3076572c597d
+CONTENT-HASH: ba30fa407900c815
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] 6-20 Kaava (fy2-6-open-exercises-L3-1280-2.png) — the rows $E = o\,P_\text{nim}\,t$ and the ratio chain share one block, but the first row is centred and the second chain has its own = column, so the equals signs do not line up — start the ratio chain on its own line, or give the first row a leading `&`.
+- none
 
 ## Checked
-- fy2-6-open-exercises-L3-1280-2.png (6-20 Kaava with fraction chain), -4.png (preceding 6-21 Sijoitus, Järkevyys), -5.png (6-22 Kaava with three display blocks between sentences), -7.png and -8.png (6-23 task table, long Kaava, Muunnokset, Sijoitus). KaTeX intact, units upright, nothing clipped or overflowing, display blocks inside the card.
+- Delta: exercises.json diff (L1-09 and L1-10 moved to L2-09 and L2-10, answer 8800 h), solutions.md heading and the 4,73 : 1,73 chain, answers.py read as text.
+- Captures opened (shots of the lesson folder): L2-1280-9 (6-17 choices, feedback, open solution), L2-1280-10 and -11 (6-18 with MAFY hint, full solution, Järkevyys), L3-1280-2 (6-20 with the 2,7 result). KaTeX intact, units upright, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
