@@ -8,7 +8,7 @@
 
 ## Ydinajatus
 
-Moduulin kaikki ilmiöt alkavat **värähtelystä**. Värähtelyssä kappale liikkuu edestakaisin tasapainoasemansa molemmin puolin. Tasapainoasema on kohta, jossa kappale on levossa, kun mikään ei liikuta sitä. Liikettä kuvaavat jaksonaika $T$, taajuus $f$ ja amplitudi $A$. Jousen ja heilurin jaksonaika määräytyy värähtelijästä itsestään. **Aalto** on värähtely, joka etenee väliaineessa. Väliaine on aine, jossa aalto kulkee, esimerkiksi ilma tai vesi. Väliaineen hiukkaset värähtelevät paikoillaan. Aalto kuljettaa energiaa mutta ei ainetta. **Ääni** on pitkittäinen paineaalto. Äänen korkeus riippuu taajuudesta, ja voimakkuus riippuu intensiteetistä.
+Moduulin (FY5-kurssin) kaikki ilmiöt alkavat **värähtelystä**. Värähtelyssä kappale liikkuu edestakaisin tasapainoasemansa molemmin puolin. Tasapainoasema on kohta, jossa kappale on levossa, kun mikään ei liikuta sitä. Liikettä kuvaavat jaksonaika $T$, taajuus $f$ ja amplitudi $A$. Jousen ja heilurin jaksonaika määräytyy värähtelijästä itsestään. **Aalto** on värähtely, joka etenee väliaineessa. Väliaine on aine, jossa aalto kulkee, esimerkiksi ilma tai vesi. Väliaineen hiukkaset värähtelevät paikoillaan. Aalto kuljettaa energiaa mutta ei ainetta. **Ääni** on pitkittäinen paineaalto. Siinä ilman paine muuttuu aallon kulkusuunnassa. Äänen korkeus riippuu taajuudesta, ja voimakkuus riippuu intensiteetistä.
 
 <svg data-fig="kartta" viewBox="0 0 380 896" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy ensin, onko tehtävässä liike vai aalto. Katso sitten, mikä tunnusmerkki sopii. Massa jousen päässä: jaksonaika on 2 pii kertaa neliöjuuri luvusta massa jaettuna jousivakiolla. Heiluri, pieni kulma: jaksonaika on 2 pii kertaa neliöjuuri luvusta pituus jaettuna putoamiskiihtyvyydellä. Aallon nopeus, taajuus, pituus: käytä aallon perusyhtälöä, nopeus on taajuus kertaa aallonpituus. Kaksi lähdettä, voimistuu: matkaero on kokonaisluku kertaa aallonpituus. Kaksi lähdettä, vaimenee: matkaero on kokonaisluku ja puoli kertaa aallonpituus. Kieli tai avoin putki: syntyy seisova aalto. Ominaistaajuus on n kertaa aallon nopeus jaettuna kahdella pituudella. Kaksi lähes samaa taajuutta: kuuluu huojunta. Huojuntataajuus on taajuuksien erotus. Lähde tai havaitsija liikkuu: taajuus muuttuu. Tämä on Dopplerin ilmiö. Äänen voimakkuus desibeleinä: äänen taso on 10 kertaa intensiteettien suhteen 10-kantainen logaritmi." style="max-width:100%;font-size:21px">
   <line x1="14" y1="80" x2="14" y2="837" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
@@ -146,7 +146,7 @@ Kaksi samassa vaiheessa värähtelevää lähdettä on havaintopisteestä matkae
 Aalto heikkenee. Matkaero $\left(n + \tfrac12\right)\lambda$ ($n = 0$) on heikentävän interferenssin ehto.
 ```
 
-Seisovassa aallossa vierekkäisten solmujen väli on $\tfrac{\lambda}{2}$. Solmu on kohta, joka ei liiku. Kielellä ja avoimella putkella on ominaistaajuudet $f_n = n \cdot \tfrac{v}{2L}$, $n = 1, 2, 3, \ldots$ Putkella, joka on suljettu toisesta päästä, ominaistaajuudet ovat $f_n = n \cdot \tfrac{v}{4L}$, $n = 1, 3, 5, \ldots$ Tässä $L$ on kielen tai putken pituus.
+Seisovassa aallossa vierekkäisten solmujen väli on $\tfrac{\lambda}{2}$. Solmu on kohta, joka ei liiku. Kupu on kohta, jossa väliaine värähtelee eniten. Ominaistaajuus on taajuus, jolla seisova aalto syntyy. Kielellä ja avoimella putkella on ominaistaajuudet $f_n = n \cdot \tfrac{v}{2L}$, $n = 1, 2, 3, \ldots$ Putkella, joka on suljettu toisesta päästä, ominaistaajuudet ovat $f_n = n \cdot \tfrac{v}{4L}$, $n = 1, 3, 5, \ldots$ Tässä $L$ on kielen tai putken pituus.
 
 <svg data-fig="ominais" viewBox="0 0 600 466" role="img" aria-label="Kaavakuva, ei mittakaavassa: kolme seisovaa aaltoa perustaajuudella allekkain. Kaikkien pituus on L. Ylimpänä on kieli, joka on kiinnitetty kummastakin päästä. Päissä on solmu ja keskellä kupu. Kielen pituus on puolet aallonpituudesta. Keskellä on putki, joka on avoin molemmista päistä. Ilman siirtymän kuvut ovat putken päissä ja solmu keskellä. Putken pituus on puolet aallonpituudesta. Alimpana on putki, joka on suljettu toisesta päästä. Suljetussa päässä on solmu ja avoimessa päässä kupu. Putken pituus on neljäsosa aallonpituudesta." style="max-width:100%;font-size:26px">
   <image href="pics/fy9/fy9-aallot-ominais.webp" x="0" y="0" width="600" height="470" preserveAspectRatio="none"/>
@@ -177,7 +177,16 @@ intensiteetti :: I = \frac{P}{A}
 äänen intensiteettitaso :: L = 10\lg\left(\frac{I}{I_0}\right)\,\text{dB}
 ```
 
-missä $f_\text{H}$ on huojuntataajuus ($\text{Hz}$), $f_0$ lähteen taajuus ja $f$ kuultu taajuus ($\text{Hz}$), $v$ äänen nopeus, $v_\text{L}$ lähteen nopeus ja $v_\text{H}$ havaitsijan eli kuulijan nopeus ilman suhteen ($\text{m/s}$). Dopplerin kaavat pätevät, kun vain toinen liikkuu ja nopeus on pienempi kuin äänen nopeus. Intensiteetti on teho $P$ jaettuna pinta-alalla $A$. Pistemäisen lähteen ääni leviää pallon pinnalle. Etäisyydellä $r$ pallon pinta-ala on $A = 4\pi r^2$, kun ääni ei heijastu. $L$ on intensiteettitaso, ja $I_0 = 1{,}0 \cdot 10^{-12}\,\text{W/m}^2$. Kaiusta saadaan etäisyys $d = \tfrac{vt}{2}$, koska pulssi kulkee matkan kahdesti.
+Symbolit:
+
+- $f_\text{H}$ on huojuntataajuus ($\text{Hz}$). Huojunta on äänen voimakkuuden säännöllinen vaihtelu, kun kaksi taajuutta on lähes samat.
+- $f_0$ on lähteen taajuus ja $f$ kuultu taajuus ($\text{Hz}$).
+- $v$ on äänen nopeus ($\text{m/s}$).
+- $v_\text{L}$ on lähteen nopeus ja $v_\text{H}$ havaitsijan eli kuulijan nopeus ilman suhteen ($\text{m/s}$).
+- $P$ on teho ja $A$ pinta-ala, jonka läpi teho kulkee.
+- $L$ on intensiteettitaso, ja $I_0 = 1{,}0 \cdot 10^{-12}\,\text{W/m}^2$.
+
+Dopplerin kaavat pätevät, kun vain toinen liikkuu. Nopeuden pitää olla pienempi kuin äänen nopeus. Pistemäisen lähteen ääni leviää pallon pinnalle. Etäisyydellä $r$ pallon pinta-ala on $A = 4\pi r^2$. Intensiteetti on silloin $I = \tfrac{P}{4\pi r^2}$, kun ääni ei heijastu. Kaiusta saadaan etäisyys $d = \tfrac{vt}{2}$, koska pulssi kulkee matkan kahdesti.
 
 ```pysahdy
 Äänilähde liikkuu kohti havaitsijaa. Kuuluuko ääni alkuperäistä korkeampana vai matalampana?
@@ -188,7 +197,7 @@ Korkeampana. Kaavassa $f = f_0\,\tfrac{v}{v - v_\text{L}}$ nimittäjä on pienem
 ## Yleisiä virheitä {Virheet}
 
 - **Amplitudi mitataan ääriasemasta toiseen.** Amplitudi mitataan tasapainoasemasta. Siksi se on puolet ääriasemien välisestä matkasta.
-- **Puolikas jakso.** Kaksi peräkkäistä tasapainoaseman ohitusta on vain ajan $\tfrac{T}{2}$ päässä toisistaan. Jakso on kahden huipun väli.
+- **Puolikas jakso.** Kaksi peräkkäistä tasapainoaseman ohitusta on vain ajan $\tfrac{T}{2}$ päässä toisistaan. Jakso on kahden peräkkäisen huipun väli.
 - **Taajuus muuttuu väliaineessa.** Taajuus säilyy, kun aalto siirtyy väliaineesta toiseen. Nopeus ja aallonpituus muuttuvat.
 - **Ajanhetken kuva ja yhden kohdan kuvaaja menevät sekaisin.** Lue ensin vaaka-akseli. $(x, y)$-kuvaajasta luetaan $\lambda$, ja $(t, y)$-kuvaajasta luetaan $T$.
 - **Desibelit lasketaan yhteen.** Kaksi yhtä voimakasta riippumatonta eli toisistaan erillistä lähdettä nostaa tasoa vain noin $3\,\text{dB}$, koska intensiteetit lasketaan yhteen.

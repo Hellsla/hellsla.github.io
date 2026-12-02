@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 754185c37bb26139
+CONTENT-HASH: d4498429fdb378fd
 
 ## Blocking
 
 ## Polish
-- [Minor] OLD: nothing in the new boxes; inline \\tfrac fractions in answers are small but legible.
+- [Minor] example stage 6 and 7: "6.75 J" and "6.8 kW" now sit beside "6750 W" in stage 5; consistent with the stated three and two significant figures, no action needed.
 
 ## Checked
-batch delta review (round 2): the three "Stop and think" boxes (aside.stop-think) of fy6-13, rendered by me from a fresh build at 360 px with the answers opened (the lesson-folder captures predate the boxes): no clipping, no horizontal overflow (page width 360), no KaTeX error, decimal point and upright units correct, question and answer read clearly.
-Re-checked after the science-fix edit e3871adc04 (answer reworded, plain words and one inline formula, no new maths): same box structure, only about one line longer; no clipping risk.
+- Delta: the Answer line of the worked example (one line in lesson.md). Opened fy6-13-example-390-1 and -2: all seven stages render, the new answer wraps cleanly at 390 px, $6.75\,\text{J}$ and $6.8\,\text{kW}$ are KaTeX with upright units, the added sentence on significant figures reads naturally, the reasonableness stage still agrees (6.75 J). No figure changed; figures from the earlier pass untouched.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

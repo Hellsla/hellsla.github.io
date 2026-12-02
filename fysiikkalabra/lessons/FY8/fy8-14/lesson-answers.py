@@ -85,7 +85,7 @@ a["ennuste3-tumour"] = 5 * 0.40                              # 2,0 Gy at the tum
 
 # ---------------------------------------------------------------- Siirto: FDG made 2 h 30 min before the injection
 A_INJ, T_TR, T_HALF = 300.0, 150.0, 110.0                    # MBq, min, min
-a["siirto"] = A_INJ * 2 ** (T_TR / T_HALF)                   # 772,0 MBq -> 770 MBq
+a["siirto"] = A_INJ * 2 ** (T_TR / T_HALF)                   # 772,0 MBq -> 772 MBq
 a["siirto-m-linear"] = A_INJ * (1 + T_TR / T_HALF / 2)       # wrong: half lost per half-life taken linearly: 504,5
 a["siirto-m-decay"] = A_INJ * 0.5 ** (T_TR / T_HALF)         # wrong: decayed forward instead of backward: 116,5
 a["siirto-m-h"] = A_INJ * 2 ** (2.5 / T_HALF)                # wrong: 2,5 h used as 2,5 min: 304,8

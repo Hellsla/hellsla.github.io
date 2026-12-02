@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 37809b21af7c6c0d
-SCOPE: delta numbers,photo,teacher-figure,wording from 73014f45720e9c2d base b3ee786
+CONTENT-HASH: 546aacc248044ff7
+SCOPE: delta simulation,tests-weakened,wording from 37809b21af7c6c0d base de9dc75
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] none.
+- [Minor] sim-390 / sim-1280 — the one-line legend under the canvas was removed (house rule: little text in the simulation); the legend for orange disc, grey ring and dashed law is now only in the closed "How to use" box, which explains it fully. Acceptable, and the orange "undecayed N" caption still carries the colour meaning on the canvas.
 
 ## Checked
-- Delta: Geiger-counter caption and Activity paragraph wording (count rate after background subtracted; "ionising particles and photons"), example result 97.65 to 97.6 MBq (three figures, consistent with Result and Reasonableness).
-- Opened fy8-9-intro-1280 and fy8-9-fig-1-390 (hero illustration, teacher-approved: clear, uncluttered, no text), fy8-9-example-390-2 (97.6 MBq renders correctly, units upright).
+- Delta: removal of the legend paragraph in sim.js, button label "Stop" changed to "Pause", and the matching "howto" wording in inquiry.json (consistent: "Start ... Pause").
+- Opened fy8-9-sim-390 (366 px) and fy8-9-sim-1280: no legend paragraph, layout intact, nothing clipped, controls and readout in order, KaTeX labels render with upright units.
+- The Start button is shown in the initial state; the "Pause" label is only set in code while running and was not captured. A short label with no width risk.
+- The rest of the page is unchanged since the PASS at hash 37809b21af7c6c0d.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

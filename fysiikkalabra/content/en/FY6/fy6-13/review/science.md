@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 754185c37bb26139
+CONTENT-HASH: d4498429fdb378fd
 
 ## Blocking
-- none
 
 ## Polish
-- The sentence now puts the capacitance increase under the same "when the charge stays the same" condition; the capacitance increases whether or not the source is connected (only $U$ falling needs the condition). Could read "...the voltage $U$ decreases; the capacitance $C = \tfrac{Q}{U}$ increases in either case". The lesson's table at "A dielectric when the source is connected or disconnected" states it correctly, so no wrong picture remains.
+- lesson.md:239 — "about 2 W" has one significant figure, and the reasonableness check gives "≈ 3.4 s". This line is not in the diff and is an estimate, so it is not blocking. — "≈ 3 s" would match the data.
 
 ## Checked
-- batch delta review: box 1 (dielectric polarization) now states the constant-charge condition (source disconnected), consistent with the connected/disconnected table and its paragraph; surface charges opposite to the adjacent plate, field reduced, $U = Q/C$ falls: correct; round-2 fix verified; hash same at start and end.
+- I recomputed the diff: W = ½CU² = ½ · 150 · 10⁻⁶ F · (300 V)² = 6.75 J, and P = W/t = 6750 W ≈ 6.8 kW. The cross-check Q = CU = 0.045 C gives ½QU = 6.75 J.
+- The rounding reason in the answer is right. C = 150 µF and U = 300 V have three significant figures, so the energy keeps three (6.75 J). t = 1.0 ms has two, so the power is limited to two (6.8 kW).
+- The answer stage now matches the substitution stage (6.75 J, 6750 W) and the reasonableness stage (6.75 J). It also matches the Finnish lesson (line 235: the same wording and figures).
+- The diff changes no formula, no model condition and no physics claim. The previous report's findings still hold for the rest of the lesson.
+- The content hash is d4498429fdb378fd at the start and at the end.

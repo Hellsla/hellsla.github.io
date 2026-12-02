@@ -144,7 +144,9 @@ A unit is chosen so that the numerical value is easy to read. In the chapter *Ph
 For example, the diameter of a hydrogen atom is $0.11\,\text{nm}$ and that of a proton $1.7\,\text{fm}$. A unit does not change the size, only the way of writing it. The astronomical unit and the light-year are not SI units, but they are defined in metres, so you can always convert them to metres.
 
 ### Significant figures
-The **significant figures** of a numerical value tell how precisely the quantity is known. Starting from the first digit that is not zero, all digits, including the trailing zeros of a decimal number, are significant: $0.0250\,\text{m}$ has three significant figures and $3.0\,\text{m}$ has two. Scientific notation makes the precision visible: $3.00\cdot10^{8}$ has three significant figures and $3\cdot10^{8}$ has one. The trailing zeros of a whole number are unclear: from the Moon's mean distance $384\,400\,\text{km}$ you cannot see whether the precision is a hundred, ten or one kilometre. Show the precision in scientific notation, for example $3.844\cdot10^{5}\,\text{km}$ (four significant figures). In the tasks of this book a time span or count that the task sets, such as $10\,\text{min}$, is exact, but the trailing zeros of a measured or rated value are significant: $230\,\text{V}$ has three significant figures.
+The **significant figures** of a numerical value tell how precisely the quantity is known. Starting from the first digit that is not zero, all digits, including the trailing zeros of a decimal number, are significant: $0.0250\,\text{m}$ has three significant figures and $3.0\,\text{m}$ has two. Scientific notation makes the precision visible: $3.00\cdot10^{8}$ has three significant figures and $3\cdot10^{8}$ has one. In a bare whole number the trailing zeros may be significant or only placeholders: from $384\,400\,\text{km}$ you cannot see whether the precision is a hundred, ten or one kilometre. So show the precision in scientific notation, for example $3.844\cdot10^{5}\,\text{km}$ (four significant figures).
+
+In the tasks of this book the trailing zeros of a measured or rated value are read as significant unless the task says otherwise: $230\,\text{V}$ has three significant figures. A time span or count that the task sets, such as $10\,\text{min}$, is instead exact and does not limit the significant figures of the result.
 
 The result of a multiplication or division is given with as many significant figures as the least precise factor has. Rounding is done only at the end, and exact numbers such as the conversion factor $1000$ have no limiting effect. For example, $1.85\,\text{m}\cdot0.92\,\text{m} = 1.702\,\text{m}^2$ is rounded to $1.7\,\text{m}^2$.
 
@@ -182,6 +184,11 @@ where $t$ is the travel time of light, $s$ the distance travelled by light and $
   <foreignObject x="230" y="307.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$= 1\,\text{AU}$</div></foreignObject>
   <foreignObject x="35" y="341.5" width="530" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{light travel time } t = 499\,\text{s} = 8.32\,\text{min}$</div></foreignObject>
 </svg>
+
+### A unit tells whether a formula can be right
+Units are multiplied and divided like numbers, so the units of a formula show whether it can be right. In the formula $s = ct$ the unit of the right-hand side is $\text{m/s}\cdot\text{s} = \text{m}$. It is a unit of length, and on the left-hand side is the distance $s$, so the units match. If you calculated time with the formula $t = cs$, the unit would be $\text{m/s}\cdot\text{m} = \text{m}^2/\text{s}$, which is not a unit of time, so the formula cannot be right.
+
+A unit check does not prove a formula right, because numerical factors such as $2$ or $\pi$ do not show in the units. It does, however, reveal many errors before you calculate.
 
 ## Worked example
 Neptune's mean distance from the Sun is $30.1\,\text{AU}$. How many kilometres is that in scientific notation, and how many hours does light take to travel from the Sun to Neptune? Use the values $1\,\text{AU} = 1.496\cdot10^{8}\,\text{km}$ and $c = 2.998\cdot10^{5}\,\text{km/s}$.

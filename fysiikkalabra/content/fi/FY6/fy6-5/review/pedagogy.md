@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 44ec35df3719cdca
+CONTENT-HASH: 149d2bc361455f32
 
 ## Blocking
 (none)
 
 ## Polish
-- OLD: lesson.md Lintu johdolla / Ydinajatus — the hook asks what decides current through a body touching two points, but the answer is only in the theory; fine, no change needed for this PR.
-- Box 2 answer — add 'tässä luvussa johtimen resistanssi jätetään huomiotta' so a student does not generalise to long wires (the bird task later uses 0,12 Ω/km).
+- lesson.md Kirchhoffin lait, the "Siksi rinnakkaisten haarojen yli on sama jännite" sentence is now better grounded, but "Kummassakin lähteen 9,0 V jakautuu ... 3,0 V ja 6,0 V" still gives the values before the figure is read; fine as theory after the prediction, no change needed.
+- The earlier polish items on koe-2, tarkistus-3 optional and the example's closeness to the sim still stand and are not blocking.
 
 ## Checked
-- Scope: only the three new Pysähdy ja mieti boxes (junction, bare conductor, loop voltages ratio); each has a question and a closed answer, one idea, a reason demanded ("miksi").
-- Box 1 (after the junction figure): 0,50 + 0,50 ≠ 0,80 targets the equal-split misconception; the answer is not given by the figure (it shows 0,20/0,10, not the test case).
-- Box 2 (after the circuit figure): prepares the bird section and the "potential changes only in source and resistors" idea; answer short and correct.
-- Box 3 (after Kaava): ratio 20:10 = 2 follows from the same current and U = RI; uses nothing not yet taught; links to the loop law.
-- Placement does not break the figure-after-paragraph rule or the 120-word limit; boxes sit in Teoria, after the predictions and experiments, so no premature disclosure.
-- Numbers and units are LaTeX; the answers are consistent with the text and the sim values.
-- Translation parity: the three boxes carry the same content in all three languages.
+- "Yleinen virhekäsitys" no longer repeats the 0,30 A / 0,20 A / 0,10 A numbers of the "Etsi virhe" item; it states the principle (branch current from the branch's own voltage) and sends the student to the current law as a check. The earlier polish is resolved.
+- The added "Molemmat haarat kytkeytyvät samojen kahden pisteen välille, joten ..." gives the reason for equal branch voltage instead of "siksi" from the loop sum alone; the step is now followable.
+- The added "virtaa vastaan ΔV = +RI" completes the sign rule for the loop law and fits the potential graph and the slot's täsmennys.
+- The summary now says "Yhden lähteen silmukassa", consistent with the theory text; no new unexplained claim.
+- Finnish of all changed sentences is correct; terms (silmukka, haarautumispiste, Kirchhoffin jännitelaki) match the glossary.
+- No answer disclosed before the student acts: the changes sit in theory and the closed misconception box, and no inquiry.json text changed.
