@@ -56,7 +56,7 @@ Keskeisvoima ei ole uusi voiman laji. Sitä ei piirretä voimakuvioon omana nuol
   <foreignObject x="331.5" y="113.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}_\text{n}$</div></foreignObject>
 </svg>
 
-Voimakuviossa auto on piirretty takaa katsottuna, joten kaarteen keskipiste on vasemmalla. Pystysuunnassa auto ei kiihdy. Siksi tukivoima $\overline{N}$ ja paino $\overline{G}$ kumoavat toisensa. Kitkavoima $\overline{F}_\mu$ jää kokonaisvoimaksi. Jos tie on liukas, lepokitka ei riitä tähän. Silloin auto kääntyy vähemmän kuin tie kaartaa ja ajautuu kaarteen ulkoreunalle. Mikään ei silti työnnä autoa ulospäin.
+Voimakuviossa auto on piirretty takaa katsottuna, joten kaarteen keskipiste on vasemmalla. Pystysuunnassa auto ei kiihdy. Siksi tukivoima $\overline{N}$ ja paino $\overline{G}$ kumoavat toisensa. Kitkavoima $\overline{F}_\mu$ jää kokonaisvoimaksi. Jos tie on liukas tai vauhti on liian suuri, lepokitka ei riitä tähän. Silloin auto kääntyy vähemmän kuin tie kaartaa ja ajautuu kaarteen ulkoreunalle. Mikään ei silti työnnä autoa ulospäin.
 
 ## Kaava: Normaalikiihtyvyys
 Kun kappale liikkuu tasaisessa ympyräliikkeessä, sen normaalikiihtyvyyden suuruus on
