@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fe6642a6b2267039
+CONTENT-HASH: 9504f73fe260955f
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Kaava blocks — rows with a fraction (e.g. $F_\text{m} = m\dfrac{v^2}{r}$) sit tight against the next row; shared component line-height, not a content issue.
+- [Minor] Järkevyys block, task 7-10 — the framed rounded-number chain and the continuing prose are split across two capture parts, but they read well on the page; no action.
 
 ## Checked
-- fy7-7-open-exercises-L2-1280-5 (unchanged one-line Kaava beside); fy7-7-open-exercises-L2-1280-8 (four-row ratio chain and poikkeama block aligned).
-- Aligned at `=`, operator spacing correct, subscripts upright, nothing clipped, no horizontal overflow; framed block reads cleanly inside the open solution; prose around the block (e.g. "Vauhti v lähtee pois laskusta, joten T ei riipu vauhdista.") reads fine.
+- Delta: the one changed line (7-10 Järkevyys: $1200\,\text{r/min}$). Opened fy7-7-open-exercises-L2-1280-1 and -2 (task 7-10 whole solution, and 7-12 below it to see the layout survived).
+- $1200\,\text{r/min}$ renders upright with a thin space, in line with the other numbers and units; no plain-text number; the sentence reads correctly and matches the Annettu row. Nothing clipped, no overflow.
 - Only 1280 px captures exist for exercises.
 
 ## Scores
