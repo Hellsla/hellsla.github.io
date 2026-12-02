@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 6bc95d2c0a5c1777
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 9867eda1ac6b16d0 base 64d4935
+CONTENT-HASH: 8949e6264e0fa425
 
 ## Blocking
 
 ## Polish
 
-- solutions.md (L2-03, L3-02, L3-04) — `c` means concentration here while c is the speed of light elsewhere in the course; consider `p` or `c_\text{rn}` (optional).
-- solutions.md (L2-06, L3-05) — `H = ... = Ḣ_1 ... 2^{d/d_{1/2}}` chains are long but each line is one step; fine at 360 px only if the aligned block wraps (captures not re-checked).
+- exercises.json L2-02 — the text does not say "at most", so a student who rounds 4.1667 h to 4.2 h is marked wrong by the 2 % tolerance (4.2 > 4.182). Fix: say "enintään" in the question, or add feedback for 4.2 that points to the rounding rule in the solution.
+- exercises.json L3-05 — tolerance 0.04 rejects 2.4 h (limit 2.392) for the same reason. The task already says "enintään" and part d) asks how to choose the time, so this is fine; a rounding hint is optional.
 
 ## Checked
 
-- Kaava step per task: basic law, then derived formula by aligned lines, simplification before substitution (L2-01, L2-02, L3-01, L3-03, L3-05).
-- Single-law tasks (L1-01...L1-05) keep one law; nothing in Kaava carries numbers.
-- L2-04 solves the exponent with log2; consistent with other lessons' logarithm use.
-- Rest of solutions.md diff is blank-line reflow; Annettu/Kysytty/Sijoitus/Vastaus unchanged.
-- Hash unchanged at end.
+- L2-02, L3-05 rounded down: 4.1 h gives 98.4 µSv, 4.2 h gives 100.8 µSv; 2.3 h gives 24.4 µSv, 2.4 h gives 25.5 µSv. The reasoning is correct and the solution explains it.
+- L3-04 d rounded down: 58.75 gives 58, and the maximum-concentration reasoning is valid (59 would exceed the target). The tolerance still accepts 58.75 and 59.
+- The solution shows the check H = Ḣt ≤ limit, which teaches that a limit is a maximum.
+- L1-06 "keskimääräistä pitkän aikavälin" wording matches the glossary entry for effective dose and does not give the answer away.
+- answers.py matches exercises.json and solutions.md.
+- The rest is unchanged from the earlier PASS.
+- Hash checked at start and end.
