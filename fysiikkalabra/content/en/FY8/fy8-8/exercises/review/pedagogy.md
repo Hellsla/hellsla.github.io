@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 9b8c76d85e41723f
+CONTENT-HASH: 6162054eacf7f56e
 
 ## Blocking
-
 (none)
 
 ## Polish
-
-- fy8-8-L1-04 now repeats L1-05 (beta plus, find Z'), and level 1 no longer has a photon wavelength calculation; the lesson example and L1-05/L2 tasks still cover it. Consider keeping the wavelength task as another L1 item.
+- exercises.json fy8-8-L1-04 and L1-05 — both ask for a daughter number in a beta plus decay of a medical positron source, so level 1 practises beta plus twice. Fix: give one of them another decay mode if a slot appears; not needed for the gate.
+- fy8-8-L1-04 text asks the student to "write the complete decay equation" but only Z' is checked; the sentence "entered in the answer field" says so, which is fair, but the equation is only self-checked against the solution.
 
 ## Checked
-
-- L1-04 (N-13 beta plus): authentic, level 1; the equation is to be written and only Z' = 6 is entered, which the task says; the solution has the principle, Z' = Z - 1, a check of both numbers and the neutron-to-proton change.
-- Added mistakes (L1-05: 9, 8; L1-07: 138, 134; L2-02: 84, 80; L2-04: 142, 140; L3-01: 6, 8; L3-03: 88, 89; L1-02: 220) each name one real error (parent value, wrong subtraction, wrong direction) and repair it without giving the answer. Values match answers.py comments.
-- L1-02 feedback for 222 now states the principle (alpha takes four nucleons) rather than only asking; it does not give 218.
-- L2-05 optional c: needs the positron; the solution explains the electron-capture ambiguity correctly.
-- Spectrometer text: "linearly dependent" is correct (the line has an offset, so "proportional" was wrong).
-- L3-04 text now says the last nucleus is not the daughter of the previous; the task is solvable and consistent with part b.
-- L2/L3 solution additions (second candidate level, significant figures) are correct and followable.
+- L1-04 (new, N-13 beta plus) is a one-step level 1 task: situation first, question last, positron and neutrino notation given. Its solution has all seven parts, explains why Z + 0 = Z' + 1, and checks balance and neutron count. It does not repeat the worked example.
+- Mistake feedback for L1-02 (222, 220), L1-05, L1-07, L2-02, L2-04, L3-01 and L3-03 each names the specific slip (parent N, N minus 4, beta-only count, alpha count, wrong direction) and repairs it without giving the answer; each wrong value is outside the tolerance and exact.
+- L1-02 feedback for 222 now states the principle (the alpha takes four nucleons) instead of a bare question; the 220 feedback separates four nucleons from two protons, a real confusion.
+- L2-05 optional part c (what else must be observed to call it beta plus) is a good argued extension; the model answer names electron capture and the positron without changing the answer field.
+- Spectrometer task: "depends linearly" is more correct than "proportional" for a line with an intercept; solution wording matches.
+- L3-04 text now says the last nucleus is not the direct daughter, removing a trap; L3 level-diagram solution adds the rejected second candidate, so the argument is complete.
+- Precision notes in the solutions (five-figure and four-figure data) are accurate.
+- I did not re-read the unchanged exercises.

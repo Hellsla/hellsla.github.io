@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 51f04ef63f391426
+CONTENT-HASH: 60a9d9c37abcf3aa
 
 ## Blocking
-
 (none)
 
 ## Polish
+- inquiry.json (koe-1 `model`) — "metastabiiliin viritystilaansa" is a hard word in a fi-easy text and is not explained. Fix: "pitkäikäiseen viritystilaansa (metastabiiliin tilaan)" or keep the earlier "pitkäikäiseen viritystilaansa".
+- lesson.md:90 — "Hajoamisessa ydin, joka hajoaa, on emoydin." is clumsy. Fix: "Hajoamisessa hajoava ydin on emoydin ja syntyvä ydin on tytärydin."
+- inquiry.json (johtopaatos prompt) — the gamma question comes before the theory; the opening question and the hook raise it, so the student can try, and the model answer repairs it. Acceptable.
 
-- johtopaatos prompt, last question (gamma photon) — koe-1 data has no gamma; the student answers by analogy with atomic levels (the hook and the optional kertaus prepare it, and the theory follows). Fine as a reasoning step; if students stall, a one-line cue (\"kuten atomissa\") would help.
-- ennuste-1 — the answer is no longer given, and the options' feedback still repairs each misconception (kept 2p+2n, all-protons, Z unchanged, A wrong). Student must recall helium-4 = 2p+2n; reasonable at this point.
-- inquiry.json sim `calc` box (koe/simulaatio) — says "tytärytimen alkuaine" in the Tutki stage, before emoydin/tytärydin are defined at lesson.md:100. Add a short gloss ("tytärydin eli hajoamisessa syntyvä ydin") there.
-- ennuste-1 prompt — for easy-reading students, the removed sentence "Siinä on kaksi protonia ja kaksi neutronia" was the only support for alpha = 2p+2n; ennuste-1 distractors still work but some may guess. Acceptable; consider a hint in the optional kertaus.
 ## Checked
-
-- ennuste-1: prompt now says only \"alfahiukkanen eli heliumydin\"; the choices make the student apply 2p+2n, so the prediction can be refuted by koe-1 (Z 92->90, A 238->234).
-- koe-1: runs to k = 14 (the slider range 0-14); the student now sees the end of the series, Pb-206, which johtopaatos asks about.
-- johtopaatos: criteria now cover N, matching the question and the model answer; the gamma criterion is observable (excited daughter, lower level, Z and A unchanged) and ties to the hook.
-- gammaspektri: text and solution say schematic figure, energies measured, no other strong peaks; the figure is needed (peak positions) and the description does not give the sum.
-- Sim model text: \"metastabiili viritystila\" for Pa-234 is more accurate wording.
-- Exercises (own packet): reviewed separately.
+- Spelling "tytärydin" (not "tyttärydin") is fixed in the inquiry feedback, the stop-and-think tasks and the worked example; "elektroninsieppaus" matches the formula label.
+- New terms emoydin and tytärydin are defined at their first use, in bold, with one short sentence, and then used consistently. This helps fi-easy readers.
+- ennuste-1: without "kaksi protonia ja kaksi neutronia" the prompt no longer gives away the Z and N change; the student must recall what a helium nucleus holds.
+- koe-1: recording up to k = 14 gives the whole series, so the student can count 8 alpha and 6 beta decays and see the end at lead-206.
+- johtopaatos criteria name Z, N and A for both decays and add an observable gamma criterion; the model answer in plain Finnish says the numbers of protons and neutrons do not change.
+- gammaspektri text: schematic status, axes and background are stated in short sentences; a reader without the picture gets the same data without the answer. The solution adds that discrete peaks show discrete levels, as in the hydrogen spectrum.
+- The workload stays within one lesson; no stage was added.
+- I did not re-read the unchanged parts of the lesson.

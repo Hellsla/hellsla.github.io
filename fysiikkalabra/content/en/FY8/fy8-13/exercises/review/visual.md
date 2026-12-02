@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 8949e6264e0fa425
+CONTENT-HASH: 90a59599c7cac539
+
+Delta review, round 2 (answers, wording): rounding-down notes in the Answer step of L2-02, L3-04, L3-05; the reasonableness rows are now aligned two-row blocks.
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-- [Minor] solutions.md 13-23 Sijoitus b) — the semicolon after "10,61 µSv/h;" still sits inside the maths block before part c) (carried from the earlier report); move it outside the maths or drop it.
+- [Minor] Reasonableness text in L3-05 ends with "and" before the block and the closing ".": reads fine, but the lone full stop after the block sits on its own line when the block wraps; consider moving it into the block.
+- [Minor] L2-02 (13-10) does not appear in any exercise capture (the L2 card jumps from 13-9 to 13-11), so its changed Answer and Reasonableness rows were judged from source; they use the same pattern as L3-05, which renders cleanly.
+- [Minor] Units such as $\tfrac{\text{Bq}}{\text{m}^3}$ still stack as fractions in running text (untouched text).
 
 ## Checked
-- Delta (en). Opened at full size open-exercises-L3-1280-9 (L3-05: Vastaus/Answer 2,3 h, the new rounding sentence, the reasonableness block split into two aligned rows, no clipping); the other changes judged from the diff and the same template as the Finnish page, which I opened more widely.
-- The L2-02 card (answer 4,1 h) I could not find in the captures; its Vastaus and Järkevyys change is identical in form to L3-05, so I judged it from the diff and that rendering. The L1-06 feedback wording was read from the diff only.
-- No 390 px capture with solutions open; the packet's layout check at 360 and 390 px is clean.
+- Opened L3-1280-6 (L3-04: Answer 58 Bq/m3, rounding-down note), L3-1280-8 and -9 (L3-05: Answer 2.3 h, note, aligned H rows with the inequality, nothing clipped), L2-1280-1, -2, -4, L1-1280-4, -5, -6 for surrounding layout. Notation, decimal points, units and thin spaces correct; plain-quantity rule met.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
