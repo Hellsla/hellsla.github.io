@@ -56,7 +56,7 @@ button.wait{animation:nudge 1.5s ease-in-out infinite}
 @keyframes nudge{50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--accent) 22%,transparent)}}
 button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .ico{width:44px;padding:0;display:inline-grid;place-items:center}
-.wrap:fullscreen,.wrap:-webkit-full-screen{--fh:clamp(26px,3.6vw,46px);--fp:clamp(18px,2.2vw,28px);max-width:none;width:100%;height:100%;box-sizing:border-box;background:var(--bg);padding:14px max(20px,env(safe-area-inset-left,0px));gap:10px;overflow:hidden;display:grid;grid-template-rows:minmax(0,1fr) calc(var(--fh)*2.3 + var(--fp)*4.5 + 30px) auto;align-content:stretch}
+.wrap:fullscreen,.wrap:-webkit-full-screen{--fh:clamp(26px,3.6vw,46px);--fp:clamp(18px,2.2vw,28px);max-width:none;width:100%;height:100%;box-sizing:border-box;background:var(--bg);padding:14px max(20px,env(safe-area-inset-left,0px));gap:10px;overflow:hidden;display:grid;grid-template-rows:minmax(0,1fr) calc(var(--fh)*1.25 + var(--fp)*3.1 + 30px) auto;align-content:stretch}
 .wrap:fullscreen>.back,.wrap:fullscreen>.brand,.wrap:fullscreen>.crumb,.wrap:fullscreen>.hint,.wrap:fullscreen>.srcs{display:none}
 .wrap:fullscreen .stage{min-height:0;display:flex;overflow:hidden;border-radius:14px}
 .wrap:fullscreen .stage svg{width:100%;height:100%;min-width:0;max-height:none}
