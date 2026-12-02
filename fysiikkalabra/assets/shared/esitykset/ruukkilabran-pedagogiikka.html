@@ -139,6 +139,20 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
   <rect class="bxa" x="390" y="30" width="160" height="60" rx="30"/><text x="470" y="68" text-anchor="middle" font-size="21" font-weight="700" style="fill:var(--on-accent)">Sovella</text></svg></figure>
 </section>
 
+<section class="slide" aria-label="Dia 11">
+ <div class="txt"><p class="eyebrow">Lähteet</p><h2>Mihin tämä nojaa.</h2><p>Talon säännöt vastaavat tai muistuttavat näitä, mutta eivät ole niistä johdettuja.</p></div>
+ <div class="txt"><ul style="font-size:clamp(14px,1.3vw,17px)">
+ <li>Black, P. &amp; Wiliam, D. (1998). Assessment and classroom learning. <i>Assessment in Education</i> 5(1), 7–74.</li>
+ <li>Kapur, M. (2008). Productive failure. <i>Cognition and Instruction</i> 26(3), 379–424.</li>
+ <li>Pedaste, M. ym. (2015). Phases of inquiry-based learning. <i>Educational Research Review</i> 14, 47–61.</li>
+ <li>Posner, G. J. ym. (1982). Accommodation of a scientific conception. <i>Science Education</i> 66(2), 211–227.</li>
+ <li>Slamecka, N. J. &amp; Graf, P. (1978). The generation effect. <i>J. Exp. Psychol.: Human Learning and Memory</i> 4(6), 592–604.</li>
+ <li>White, R. &amp; Gunstone, R. (1992). <i>Probing Understanding</i>. Falmer Press.</li>
+ <li>Wood, D., Bruner, J. S. &amp; Ross, G. (1976). The role of tutoring in problem solving. <i>J. Child Psychol. Psychiatry</i> 17(2), 89–100.</li>
+ <li>Virtanen, P., Postareff, L. &amp; Hailikari, T. (2015) ja Toivola, M. &amp; Silfverberg, H. (2015): <b>lähde tarkistettava</b> (täydet tiedot puuttuvat).</li>
+ </ul></div>
+</section>
+
 </div>
 <p class="foot"><span id="src"></span><span id="num"></span></p>
 <div class="ctl"><button id="prev" aria-label="Edellinen dia">‹ Edellinen</button><button id="next" class="pri" aria-label="Seuraava dia">Seuraava ›</button><button id="fs" aria-label="Koko näyttö (F)">Koko näyttö</button><p class="hint">Nuolet ← → · F koko näyttö · Esc poistuu</p></div>
@@ -146,7 +160,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
 <script>
 (function(){
 var S=[].slice.call(document.querySelectorAll('.slide')),i=0,n=S.length,wrap=document.getElementById('wrap');
-var SRC=['','Virtanen, Postareff & Hailikari 2015','Pedaste ym. 2015','Posner ym. 1982; White & Gunstone 1992','Wood, Bruner & Ross 1976; Slamecka & Graf 1978','Black & Wiliam 1998','Toivola & Silfverberg 2015','','Pedagogiikka-asiakirja §18',''];
+var SRC=['','Viitekehys: arviointi ohjaa oppimista (assessment for learning) · Virtanen, Postareff & Hailikari 2015','Viitekehys: tutkiva oppiminen · Pedaste ym. 2015','Viitekehys: ennuste–havainto–selitys, käsitteellinen muutos · White & Gunstone 1992; Posner ym. 1982','Viitekehys: tukirakenteet ja yritä ensin · Wood, Bruner & Ross 1976; Slamecka & Graf 1978; Kapur 2008','Viitekehys: formatiivinen arviointi · Black & Wiliam 1998','Viitekehys: käänteinen oppiminen, itsearviointi · Toivola & Silfverberg 2015','Viitekehys: formatiivinen arviointi · Black & Wiliam 1998','Viitekehys: tekoäly ajattelun tukena · Pedagogiikka-asiakirja §18','','Lähteet'];
 function show(k){i=Math.max(0,Math.min(n-1,k));S.forEach(function(s,j){s.classList.toggle('cur',j===i);s.setAttribute('aria-hidden',j===i?'false':'true')});
  document.getElementById('num').textContent=(i+1)+' / '+n;document.getElementById('src').textContent='Ruukkilabra · pedagoginen idea'+(SRC[i]?' · '+SRC[i]:'');
  document.getElementById('prev').disabled=i===0;document.getElementById('next').disabled=i===n-1;
