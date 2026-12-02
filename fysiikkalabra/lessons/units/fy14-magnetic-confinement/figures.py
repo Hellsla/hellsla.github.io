@@ -84,19 +84,19 @@ def lorentz():
     # bottom point
     bx, by = cx, cy + r
     f.arrow(bx, by, bx + 104, by, V_COL, 4, 16); f.tex(bx + 108, by + 2, r"\overline{v}", "start", color=V_COL, bg=True)
-    f.arrow(bx, by, bx, by - 80, F_COL, 4, 16); f.tex(bx - 10, by - 60, r"\overline{F}", "end", color=F_COL, bg=True)
+    f.arrow(bx, by, bx, by - 80, F_COL, 4, 16); f.tex(bx + 10, by - 60, r"\overline{F}", "start", color=F_COL, bg=True)
     f.circle(bx, by, 11, ION, WHITE, 2); f.tex(bx, by, r"+", "middle", color=WHITE, size=20)
     # right point
     rx, ry = cx + r, cy
     f.arrow(rx, ry, rx, ry - 104, V_COL, 4, 16); f.tex(rx + 18, ry - 96, r"\overline{v}", "start", color=V_COL, bg=True)
-    f.arrow(rx, ry, rx - 80, ry, F_COL, 4, 16); f.tex(rx - 60, ry - 28, r"\overline{F}", "middle", color=F_COL, bg=True)
+    f.arrow(rx, ry, rx - 80, ry, F_COL, 4, 16); f.tex(rx - 60, ry + 26, r"\overline{F}", "middle", color=F_COL, bg=True)
     f.circle(rx, ry, 11, ION, WHITE, 2); f.tex(rx, ry, r"+", "middle", color=WHITE, size=20)
     # direction of motion
     a0, a1 = math.radians(200), math.radians(250)
     f.path(f"M{n(cx + (r + 22) * math.cos(a1))},{n(cy + (r + 22) * math.sin(a1))} A{r + 22},{r + 22} 0 0 0 {n(cx + (r + 22) * math.cos(a0))},{n(cy + (r + 22) * math.sin(a0))}", stroke=INK, w=2.5)
     ex, ey = cx + (r + 22) * math.cos(a0), cy + (r + 22) * math.sin(a0)
     f.path(f"M{n(ex - 9)},{n(ey - 12)} L{n(ex)},{n(ey + 4)} L{n(ex + 9)},{n(ey - 10)} Z", INK)
-    f.rect(6, 8, 140, 88, WHITE, RULE, 2, 8)
+    f.rect(6, 8, 190, 88, WHITE, RULE, 2, 8)
     otimes(f, 28, 32, 9)
     f.tex(44, 32, r"\overline{B}\ \text{into}", "start", color=B_COL)
     f.tex(20, 70, r"\text{the page}", "start", color=B_COL)

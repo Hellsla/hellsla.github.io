@@ -4,7 +4,7 @@
 - **5–10 min, Predict.** Both predictions individually and committed, each with a short reason.
 - **10–35 min, Investigate.** Pairs on one device. Two minutes of free exploration of the simulation, then experiment 1 (field and radius, at least three rows) and experiment 2 (the mirror, at least three pitch angles, watching each orbit for a few seconds). The pair conclusion with the word bank: one student speaks, the other asks questions; both write their own answer.
 - **35–50 min, Theory summary.** Read the force, the formula and the mirror sections together; the second theory part (why a ring, one particle is not a plasma); the ordering task, explained aloud in pairs; back to the predictions.
-- **50–62 min, Apply.** The worked example (check it in the simulation: deuteron, $1.0 \cdot 10^{6}\ \text{m/s}$, $5.0\ \text{T}$ gives $r = 4.17\ \text{mm}$) in 4 minutes; the alpha-particle task and the loss-cone task (answer $19.5^\circ$; the $25^\circ$ proton is reflected) individually, 3 minutes each; the misconception text 2 minutes. The optional error-spotting task is for fast pairs.
+- **50–62 min, Apply.** The worked example (check it in the simulation: deuteron, $1.0 \cdot 10^{6}\ \text{m/s}$, $5.0\ \text{T}$ gives $r = 4.17\ \text{mm}$); the alpha-particle task individually; the misconception text.
 - **62–75 min, Check your understanding.** Three checks individually, the explanation task with the sentence starters, the summary and the French corner.
 
 ## Organisation and preparation
@@ -14,7 +14,7 @@
 
 ## Plan for fast pairs and for running out of time
 - **Fast pairs:** the optional particle experiment (why the deuteron and the alpha particle have almost the same circle; which particle turns the other way); the optional error-spotting task; then the *Electric field* checkbox: describe the drift and note that it goes the same way for both signs of charge.
-- **Running out of time:** shorten experiment 2 to three angles ($10^\circ$, $40^\circ$, $80^\circ$); set check 3 as homework (the French corner is optional); read *One particle is not a plasma* aloud instead of individually.
+- **Running out of time:** shorten experiment 2 to three angles (10°, 40°, 80°); set the French corner and check 3 as homework; read *One particle is not a plasma* aloud instead of individually.
 
 ## Assessment
 - Written answers are self-assessed against the criteria shown after the student has written something. For a grade: the conclusion relates radius and field with numbers from the student's own table and separates trapped and escaping pitch angles; the explanation shows that particles circle around field lines but move freely along them, that a tube has ends, that a ring closes the field lines, and one remaining problem.
