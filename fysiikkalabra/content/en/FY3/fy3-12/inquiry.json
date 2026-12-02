@@ -52,7 +52,7 @@
       "layout": "models",
       "justify": true,
       "title": "Prediction 1: why is the ground warmer?",
-      "prompt": "Without an atmosphere the mean temperature of the ground would be about $-18\\,{}^\\circ\\text{C}$, but it is about $+15\\,{}^\\circ\\text{C}$. Three students explain the difference. Whose explanation do you think is the best?",
+      "prompt": "Without the greenhouse effect the mean temperature of the ground would be about $-18\\,{}^\\circ\\text{C}$, but it is about $+15\\,{}^\\circ\\text{C}$. Three students explain the difference. Whose explanation do you think is the best?",
       "choices": [
         {
           "text": "Aino: The atmosphere is like a blanket that stops heat from being conducted from the ground into space.",
@@ -232,7 +232,7 @@
       "choices": [
         {
           "text": "The temperatures should be converted to kelvins before subtracting.",
-          "feedback": "A temperature difference is the same in kelvins and in degrees Celsius, so the conversion does not change the result. The error is in the sign of the outdoor temperature."
+          "feedback": "A temperature difference is the same in kelvins and in degrees Celsius, so the conversion is not needed. The error is in the sign of the outdoor temperature."
         },
         {
           "text": "The outdoor temperature is $-10\\,{}^\\circ\\text{C}$, so $$\\begin{aligned} \\Delta T &= 20\\,{}^\\circ\\text{C} - (-10\\,{}^\\circ\\text{C}) \\\\ &= 30\\,\\text{K} \\end{aligned}$$ and $P = 45\\,\\text{W}$.",

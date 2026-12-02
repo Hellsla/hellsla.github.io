@@ -1,6 +1,6 @@
 # Lämpötasapaino olomuodon muuttuessa
 
-> **Miksi** jääpalat viilentävät juomaa niin tehokkaasti, vaikka jää itse on vain nollan asteen lämpöistä? Entä miksi lasissa voi olla jäätä vielä jäljellä, vaikka juoma oli huoneenlämpöistä?
+> **Miksi** jääpalat viilentävät juomaa niin tehokkaasti, vaikka jää itse on enintään nollan asteen lämpöistä? Entä miksi lasissa voi olla jäätä vielä jäljellä, vaikka juoma oli huoneenlämpöistä?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: pöydällä on korkea lasi kylmää juomaa, jossa kelluu jääpaloja ja pilli. Lasin ulkopinnalle on tiivistynyt vesipisaroita, ja lasin vieressä on jääpalarasia." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-14-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -79,7 +79,7 @@ Mahdollisia lopputilanteita ovat:
 
 1. Jos $Q_\text{v} > Q_\text{j}$, kaikki jää sulaa ja syntynyt vesi lämpenee yli $0\,{}^\circ\text{C}$:n.
 2. Jos $Q_\text{j,läm} \le Q_\text{v} \le Q_\text{j}$, lopputilan lämpötila on $0\,{}^\circ\text{C}$. Jäätä voi jäädä jäljelle tai kaikki jää voi sulaa juuri ja juuri.
-3. Jos $Q_\text{v} < Q_\text{j,läm}$, veden jäähtyminen nollaan asteeseen ei yksin riitä lämmittämään kaikkea jäätä sulamispisteeseen. Tällöin osa vedestä voi jäätyä ja luovuttaa jähmettymisessä energiaa.
+3. Jos $Q_\text{v} < Q_\text{j,läm}$, veden jäähtyminen nollaan asteeseen ei yksin riitä lämmittämään kaikkea jäätä sulamispisteeseen. Tällöin osa vedestä jäätyy ja luovuttaa jähmettymisessä energiaa.
 4. Jos edes kaiken veden jäätymisessä vapautuva energia ei riitä lämmittämään jäätä sulamispisteeseen, lopputilassa on pelkkää jäätä, jonka lämpötila on alle $0\,{}^\circ\text{C}$.
 
 Ennen lämpötilan laskemista on siis ratkaistava, mitä olomuotoja lopputilassa on.

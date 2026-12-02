@@ -9,7 +9,7 @@
 ## Ydinajatus
 Suljetun kaasumäärän tilaa kuvaavat paine $p$, tilavuus $V$ ja lämpötila $T$. Kun yksi niistä muuttuu, yleensä muuttuu myös ainakin yksi muista. Tätä muutosta sanotaan tilanmuutokseksi. Tilanmuutoksia on helpointa tutkia, kun yksi suure pidetään vakiona. Isotermisessä tilanmuutoksessa lämpötila on vakio. Isobaarisessa tilanmuutoksessa paine on vakio. Isokoorisessa tilanmuutoksessa tilavuus on vakio.
 
-Mikromalli selittää kaasun paineen. Paine syntyy, kun hiukkaset törmäävät astian seinämiin. Oletetaan, että kaasu puristetaan puoleen alkuperäisestä tilavuudesta ja lämpötila pysyy samana. Silloin hiukkaset liikkuvat yhtä nopeasti kuin ennen. Ne osuvat seinämiin kaksi kertaa niin usein. Paine kaksinkertaistuu.
+Mikromalli selittää kaasun paineen. Paine syntyy, kun hiukkaset törmäävät astian seinämiin. Oletetaan, että kaasu puristetaan puoleen alkuperäisestä tilavuudesta ja lämpötila pysyy samana. Silloin hiukkaset liikkuvat yhtä nopeasti kuin ennen. Ne osuvat seinämiin kaksi kertaa niin usein pinta-alaa kohti. Paine kaksinkertaistuu.
 
 <svg data-fig="micro-boyle" viewBox="0 0 600 332" role="img" aria-label="Mikromalli Boylen laista, kaaviokuva. Vasemmalla sylinterissä on kahdeksan kaasuhiukkasta. Niiden tilavuus on V ja paine p. Oikealla samat kahdeksan hiukkasta on puristettu mäntää painamalla puoleen tilavuuteen V/2. Lämpötila on sama. Nopeusnuolet ovat yhtä pitkät. Männän ja pohjan osumamerkkejä on kuitenkin kaksi kertaa niin monta. Siksi paine on 2p. Kaasutilojen korkeudet ovat suhteessa 2 : 1." class="fig-anim" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-9-micro-boyle.webp" x="0" y="0" width="600" height="340" preserveAspectRatio="none"/>

@@ -48,7 +48,7 @@
       "layout": "models",
       "justify": true,
       "title": "Ennuste 1: miksi maanpinta on lämpimämpi?",
-      "prompt": "Ilman ilmakehää maanpinnan keskilämpötila olisi noin $-18\\,{}^\\circ\\text{C}$, mutta se on noin $+15\\,{}^\\circ\\text{C}$. Kolme opiskelijaa selittää eroa. Kenen selitys on mielestäsi paras?",
+      "prompt": "Ilman kasvihuoneilmiötä maanpinnan keskilämpötila olisi noin $-18\\,{}^\\circ\\text{C}$, mutta se on noin $+15\\,{}^\\circ\\text{C}$. Kolme opiskelijaa selittää eroa. Kenen selitys on mielestäsi paras?",
       "choices": [
         {
           "text": "Aino: Ilmakehä on kuin peitto, joka estää lämpöä johtumasta maanpinnalta avaruuteen.",
@@ -228,7 +228,7 @@
       "choices": [
         {
           "text": "Lämpötilat pitäisi muuttaa kelvineiksi ennen vähennyslaskua.",
-          "feedback": "Lämpötilaero on kelvineinä ja celsiusasteina sama, joten muunnos ei muuta tulosta. Virhe on ulkolämpötilan etumerkissä."
+          "feedback": "Lämpötilaero on kelvineinä ja celsiusasteina sama, joten muunnos ei ole tarpeen. Virhe on ulkolämpötilan etumerkissä."
         },
         {
           "text": "Ulkolämpötila on $-10\\,{}^\\circ\\text{C}$, joten $$\\begin{aligned} \\Delta T &= 20\\,{}^\\circ\\text{C} - (-10\\,{}^\\circ\\text{C}) \\\\ &= 30\\,\\text{K} \\end{aligned}$$ ja $P = 45\\,\\text{W}$.",

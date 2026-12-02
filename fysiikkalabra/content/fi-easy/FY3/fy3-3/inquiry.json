@@ -28,7 +28,7 @@
         {
           "text": "$20\\,{}^\\circ\\text{C}$",
           "correct": true,
-          "feedback": "Oikein: $$\\begin{aligned} \\Delta T &= 14\\,{}^\\circ\\text{C} - (-6\\,{}^\\circ\\text{C}) \\\\ &= 20\\,{}^\\circ\\text{C} \\end{aligned}$$. Celsius-asteikon nolla on veden jäätymispiste. Aamun lukema on nollan alapuolella. Lämpötila nousee ensin $6$ astetta nollaan ja sitten vielä $14$ astetta."
+          "feedback": "Oikein: $$\\begin{aligned} \\Delta T &= 14\\,{}^\\circ\\text{C} - (-6\\,{}^\\circ\\text{C}) \\\\ &= 20\\,\\text{K} \\end{aligned}$$. Celsius-asteikon nolla on veden jäätymispiste. Aamun lukema on nollan alapuolella. Lämpötila nousee ensin $6$ astetta nollaan ja sitten vielä $14$ astetta."
         },
         {
           "text": "$8\\,{}^\\circ\\text{C}$",

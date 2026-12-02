@@ -9,7 +9,7 @@
 ## Key idea
 The state of a fixed amount of gas is described by its pressure $p$, volume $V$ and temperature $T$. When one of them changes, at least one of the others usually changes too. This kind of change is called a change of state. It is easiest to study changes of state by keeping one of the quantities constant. In an isothermal change the temperature is constant, in an isobaric change the pressure, and in an isochoric change the volume.
 
-According to the micro model, the pressure of a gas comes from particles colliding with the walls of the container. If the gas is compressed to half of its original volume and the temperature stays the same, the particles move as fast as before, but they hit the walls twice as often. The pressure doubles.
+According to the micro model, the pressure of a gas comes from particles colliding with the walls of the container. If the gas is compressed to half of its original volume and the temperature stays the same, the particles move as fast as before, but they hit the walls twice as often per unit area. The pressure doubles.
 
 <svg data-fig="micro-boyle" viewBox="0 0 600 332" role="img" aria-label="Micro model of Boyle&#x27;s law, schematic picture. On the left, a cylinder contains eight gas particles in volume V at pressure p. On the right, the same eight particles have been squeezed by pressing the piston to half the volume, V/2, at the same temperature. The velocity arrows are equally long, but there are twice as many hit marks on the piston and the bottom, so the pressure is 2p. The heights of the gas spaces are in the ratio 2 : 1." class="fig-anim" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-9-micro-boyle.webp" x="0" y="0" width="600" height="340" preserveAspectRatio="none"/>
@@ -64,7 +64,7 @@ where $p_1$ and $V_1$ are the pressure (Pa) and volume (m³) of the gas in the i
 ```latex
 p = \text{constant} \cdot \frac{1}{V}
 ```
-So the pressure is inversely proportional to the volume. If we write $x = 1/V$ and $y = p$, the equation has the form $y = kx$, like the equation of a straight line in FY1. So the $(1/V, p)$ graph is a straight line through the origin, and its slope is $k = pV$.
+So the pressure is inversely proportional to the volume. If we write $x = 1/V$ and $y = p$, the equation has the form $y = kx$, like the equation of a straight line. So the $(1/V, p)$ graph is a straight line through the origin, and its slope is $k = pV$.
 
 The unit of the product $pV$ is $\text{Pa} \cdot \text{m}^3 = \text{N/m}^2 \cdot \text{m}^3 = \text{N} \cdot \text{m} = \text{J}$, and $1\,\text{kPa} \cdot 1\,\textsf{l} = 1\,\text{J}$. Because both sides of the equation $p_1 V_1 = p_2 V_2$ have the same units, pressure and volume can also be given in, for example, kilopascals and litres, as long as they are the same on both sides.
 
