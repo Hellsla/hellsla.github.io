@@ -1,26 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: d35ad8a443dee203
+CONTENT-HASH: 81be37cc29941a0a
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- s2 b: "jonka pisteet asettuvat suoralle" tells the student the graph is linear before they have chosen the axes, so the 2-point transfer criterion (justify L and R by R = rho L/A) is partly given away. Ask for a graph that tests the dependence of R on L, or drop the clause.
-- s2 title and intro name the quantity (resistiivisyys). The model R = rho L/A is not named, so this is acceptable, but a neutral title ("Konstantaanilanka") would make the task less leading.
-- s2 c reasonableness: the rubric compares the result with the table value of constantan, but the task gives no table value. Say "taulukkokirjasta" in the criterion or add a reference value.
-- s1 a and b are routine one-step calculations worth 5 of 15 points, and the hints already name the formulas. Independent transfer is only in c and e. The rising demand is fair, but a and b could be merged to leave more room for c and e.
-- s3 a is 5 points of recall-type explanation. The model answer is complete and the criteria are observable. Consider a prompt that asks the student to rank the three modes, which would add some judgement.
-- s4 d conclusion: "esimerkiksi hyötysuhde kasvaa" pre-judges the result. The rubric text should say any direction is fine if it is justified.
-- docs/coverage/FY9.md does not exist, so I could not judge coverage gaps for this unit.
+1. s3 (Termospullo) is the weakest at the course level. It has no source material to interpret, parts a, b and d are recall of FY3, and part c is a single formula. It is still a fair "sanallinen" task with observable criteria. Consider giving it a cooling data table (T against t) so that b is read from data, not asserted.
+2. s3-c solution says the answer has two figures "kuten ... ajassa 6,0 h". CLAUDE.md says a time span the task sets is exact (and the task writes "kuuden tunnin"). The mass 0,50 kg alone justifies two figures, so drop the time from the reason. s3 totals 14 points and s2 and s4 16, so the sets are uneven; that is fine, but state the points on the page.
+3. s2-a hint 2 names the contact resistance, which s2-d later asks the student to find. Give the hint a different wording (e.g. "meter resolution") so d is not pre-empted.
+4. s2 "Hyväksytään myös" gives 4,7–5,1·10⁻⁷ Ω·m while the answer tolerance of 3 % gives 4,74–5,04. Align them.
+5. unit.md "Kokeen rakenne" says task maxima are "15, 20 tai 30 pistettä", but none of the listed parts has a 30-point task. Either name where 30 occurs or drop it. teacher.md's "Kokeen tiedot" omits it.
+6. The Tyypit section ends "Seuraavat luvut näyttävät, miten kukin tyyppi vastataan", but Monivalinta and Aihealueita yhdistävä have no section. Reword it to "useimmat tyypit".
+7. teacher.md's 75-minute plan does not mention the new Tyypit, Sanallinen and Aineisto sections. Add a line saying what is skimmed or left for self-study, so the workload stays at an hour.
+8. s1 a and b are single-step calculations with the formula in the hints. The demand rises properly in c–e, so this is acceptable. Part e is a good authentic evaluation.
 
 ## Checked
-- Four tasks, four types: a calculation chain (s1), a graph from data (s2), an explanation (s3) and experiment design (s4). Each has an unfamiliar, authentic situation: hill road and food energy, constantan wire with contact resistance, thermos flask, kettle efficiency. The variety is good.
-- Each task has parts that rise in demand. s1 e, s2 d, s3 b and d, and s4 c and d need the student to interpret or judge, not apply a formula. The best examples are the systematic offset in s2 d (the slope is unaffected, the intercept is not), the ice water in s3 d, and the criterion in s4 d that a difference must exceed the scatter.
-- The numbers hold up. s1: 36.2 kJ, 134 W, 214 W and 263 kJ are consistent, and the 12 % in e is correct. s2: the slope 2.49 Ω/m and A = 1.96e-7 m² give rho = 4.9e-7 Ω·m. s3: 31.4 kJ over 21 600 s is 1.45 W, and the temperature differences are 65 K and 50 K. s4: eta = 86 %, and 97 s at 2 kW fits.
-- Rubrics are specific and award no points for irrelevant things. Significant figures are justified in each solution.
-- Solutions follow the seven steps with a reasonableness check. The common mistakes are real (distance used instead of height for the drag work, contact resistance treated as random error, a missing kWh to J conversion, tea temperature difference taken from the surroundings).
-- Hints are tiered and do not reveal the answer before the student has tried.
-- Workload is 14–16 points per task, which matches a Part II task, and each task is one session.
-- Unit texts: the seven-step example is staged. The hook, teacher.md and the lesson plan agree with the changes since the passed version, and the teacher.md mention of *Vastuslangan resistiivisyys* matches s2. The slope definition now states "vertical change over horizontal change", which is correct.
-
-Note: `practice.py hash fy9-koe` printed e3b0c44298fc1c14 (the empty-input hash), so I used the unit hash from `units.py hash`.
+- The tasks are unfamiliar and authentic, and each has parts of rising demand. None has a heading or prompt that names the model or formula; the hints do name them, as they should.
+- The four tasks vary: calculation with an energy chain (s1), a graph from data (s2), an explanation (s3) and experiment design (s4). Together they cover the competencies concept, math, graph, experiment, communication and transfer.
+- Rubrics: criteria are observable and assess what is asked, and no points go to irrelevant things. Shared keys are used with specific detail.
+- Recomputed by hand: s1 36,2 kJ, 134 W, 214 W, 263 kJ, 12 %; s2 k 2,49 and ρ 4,9·10⁻⁷, intercept 0,41 Ω, 8,9·10⁻⁷ from the shortest wire; s3 1,45 W; s4 86 %. All agree with the solutions, and the physics holds.
+- Each solution follows the seven steps and the common mistakes are real. s2-d's systematic-versus-random error and s4's energy-meter and kWh slips are good ones.
+- unit.md additions: the exam structure sums correctly (1+4+2 answers, 120 p, 360 min). The A/B example, the task-word table with examples, the sections Sanallinen and Aineisto, and the errors list are clear and correct. The source line is dated.
+- Not read in detail: the inquiry.json activities (only the new sections list in the diff), the coverage doc (not in this packet) and the figures (omitted).
