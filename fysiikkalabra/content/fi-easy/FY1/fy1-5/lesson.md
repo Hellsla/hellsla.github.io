@@ -173,7 +173,7 @@ Sama malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\,\text{AU
 
 Maa kiertää Aurinkoa. Siksi luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta vuoden mittaan jopa noin $1\,\text{AU}$.
 
-Mallin ja havainnon ero on $0{,}45\,\text{AU}$. Se on pienempi kuin etäisyyden vaihtelu vuoden aikana (noin $1\,\text{AU}$). Malli ja havainto täsmäävät eli sopivat yhteen noin $1\,\text{AU}$:n tarkkuudella. Tarkemmin tämä vertailu ei mallia testaa. Ero on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
+Mallin ja havainnon ero on noin $0{,}5\,\text{AU}$. Se on pienempi kuin etäisyyden vaihtelu vuoden aikana (noin $1\,\text{AU}$). Malli ja havainto täsmäävät eli sopivat yhteen noin $1\,\text{AU}$:n tarkkuudella. Tarkemmin tämä vertailu ei mallia testaa. Ero on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että tasaisessa liikkeessä paikka kaksinkertaistuu, kun aika kaksinkertaistuu. Näin käy vain, jos liike alkaa nollakohdasta. Kärry on alussa kohdassa $s_0 = 6\,\text{m}$ ja etenee nopeudella $2{,}0\,\text{m/s}$. Hetkellä $2{,}0\,\text{s}$ se on paikassa $10\,\text{m}$ ja hetkellä $4{,}0\,\text{s}$ paikassa $14\,\text{m}$. Se ei ole $20\,\text{m}$:ssä. Matka sen sijaan kaksinkertaistuu: $4{,}0\,\text{m}$ muuttuu $8{,}0\,\text{m}$:ksi. Toinen virhe on laskea nopeus paikan ja ajan osamääränä $s : t$. Nopeus on kuitenkin paikan muutoksen ja aikavälin osamäärä. Kun $s_0 \neq 0$, nopeus on $\Delta s : \Delta t$, ei $s : t$.
