@@ -487,6 +487,7 @@
     "tf_is_false": "False",
     "order_right_place": "Correct place: {{n}}",
     "palautus_download": "Download all solutions",
+    "palautus_download_short": "Solutions",
     "palautus_return": "Submit",
     "palautus_busy": "Saving and collecting your solutions…",
     "palautus_done_link": "Submit the downloaded file with your group's form: press Submit.",

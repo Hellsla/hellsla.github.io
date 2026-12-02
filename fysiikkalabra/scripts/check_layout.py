@@ -36,6 +36,8 @@ In each state it reports:
   bigbtn     the "Avaa isoksi" icon of a task card (.ex-big, at the card's top right corner) over the task's text: its box cuts a line
              of the card's text (work queue 0a2, audits FY1 #997/#1004, FY6, FY7 #992; the icon was taller than the head row it sits in
              and covered the end of the first line), in every state and in the tasks' side panel (state "side")
+  sarow      the self-assessment levels (.sa-opts, work queue 40.4): the five levels not on one row, or one narrower or lower than 40 px
+             (a phone shows them as one coloured row without names; from 640 px each chip carries its name)
   heading    a stage heading hidden under the sticky navigation after following its link (closed state only)
 A page with the exam mode (the minikoe pages, the practice exam) is checked in two more states, "exam" (started, two tasks chosen, the clock
 bar at the foot of the window) and "exam-ended-*" (ended: the result, then the three states above).
@@ -361,6 +363,17 @@ BIGBTN = """() => { const out = [];
   }
   return out; }"""
 
+# the five self-assessment levels are one row at every width, each a 40 px target (see "sarow" above)
+SAROW = """() => { const out = [];
+  for (const g of document.querySelectorAll('.sa-opts')) {
+    if (!g.checkVisibility()) continue;
+    const os = [...g.querySelectorAll('.sa-opt')].map((o) => o.getBoundingClientRect()), id = g.closest('[id]');
+    const at = id ? '#' + id.id : 'fieldset';
+    if (os.length && os.some((r) => Math.abs(r.top - os[0].top) > 2)) out.push({what: 'sarow', over: 0, at, text: 'the self-assessment levels are not on one row'});
+    else if (os.some((r) => r.width < 40 || r.height < 40)) out.push({what: 'sarow', over: 0, at, text: 'a self-assessment level is under 40 px wide or high'});
+  }
+  return out; }"""
+
 bad = 0
 with sync_playwright() as pw:
     b = launch(pw)
@@ -380,6 +393,7 @@ with sync_playwright() as pw:
             if state != "closed": page.evaluate("document.querySelectorAll('.katex-display').length")   # (opened maths is already rendered by auto-render)
             found += [dict(f, state=state) for f in page.evaluate(JS)]
             found += [dict(f, state=state) for f in page.evaluate(BIGBTN)]
+            found += [dict(f, state=state) for f in page.evaluate(SAROW)]
         if page.locator("#koetila .kt-go").count():   # an exam-mode page (templates/koetila.js, work queue 11b PR 6): the same checks while the exam runs and once it has ended
             page.on("dialog", lambda d: d.accept())
             page.click("#koetila .kt-go"); page.wait_for_selector(".kt-bar", timeout=8000); page.wait_for_timeout(700)
