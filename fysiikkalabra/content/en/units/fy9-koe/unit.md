@@ -385,7 +385,7 @@ Example: determining the acceleration of free fall. You measure the time of fall
 - The result is not compared with experience, so a clear calculation error goes unnoticed.
 - The answer is only a number or a result given by a program, and it does not show which model applies and why.
 - The command word is missed: *explain* is answered by calculating, or *show* by giving only a result.
-- More answers are left than are allowed, and the lowest score is the one that is left out of the count.
+- More answers are left than are allowed, so only the lowest-scoring ones are counted.
 
 ## Review if needed {Kertaa}
 
