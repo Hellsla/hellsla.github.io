@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fe2164fcd01f7717
+CONTENT-HASH: dce1c86f7fad2f3b
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-2 (before/after) — the four cubes at equilibrium are small but legible at 390 px; consider a slightly thicker outline if the figure is ever redrawn.
 
 ## Checked
-- Delta, round 2: opened fy3-14-top-390 (hero and changed "in the glass" lead), fig-1-390 (hero), fig-2-390 (before-after), fig-3-390 (energy balance).
-- Figures are now data-fig references (picture-only change): labels LaTeX-rendered, units with thin space, nothing clipped, colours consistent (heat orange, thermometer red/blue).
-- Read the inquiry.json wording changes ("in the glass"; the reworded slider task prompt): clear, units in LaTeX.
-- Figure 4 and the rest of the page are unchanged by the diff.
+- Delta: the Järkevyys stage (stage 7) text, numbers and the two aligned energy-balance blocks.
+- Opened fy3-14-example-390-3 (changed stage in full); layout around it survived. Formulas render as proper KaTeX, no clipping or overflow, equation rows aligned, units upright with thin spaces, the 0 °C with case ending reads correctly.
+- Figures unchanged and teacher-approved; not reopened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · English 5 · accessibility 4

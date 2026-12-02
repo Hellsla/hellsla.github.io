@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 809988e0276d0515
+CONTENT-HASH: 020ca2be8d5077ed
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] investigation.md, "Ohjattu" and "Epävarmuus ja luotettavuus" — units are written with a normal space (`0{,}20\ \text{m}`, `(g \pm \Delta g)\ \text{m/s}^2`, `\theta\ (\text{rad})`) where the house rule asks for a thin space — use `\,`. The table headers `l\ (\text{m})` are fine as quantity (unit) labels.
-- [Minor] investigation.md, Mittaa table headers — "$t_{10}\ (\text{s})$, 1." puts the repeat number outside the maths and reads awkwardly — write "1. toisto" in the header, or `$t_{10,1}\ (\text{s})$`.
-- [Minor] investigation.md, tarkistusmittaus box — "kolme kertaa" is followed by a bullet list without a colon; add ":" ("…kolme kertaa:").
-- [Minor] model figure (fig 6) — schematic, but the aria-label does not say that no scale is given and the axes carry no unit in the label (`T^2` with `(\text{s}^2)`, `l` with `(\text{m})`). Add the units at the arrow ends, in line with NOTES §3 Graphs (the figure is teacher-approved, so this is optional).
-- [Minor] setup figure (fig 3) — the "ripustuskohta" leader line ends at the clamp but crosses the thread's start; shorten it slightly.
+- [Minor] investigation.md, Vihje ajanottoon — straight quotation marks around "nolla" and "kymmenen" — use Finnish ”nolla” and ”kymmenen”.
+- [Minor] fig-2 (setup, 390 px) — the labels "ripustuskohta" and "kuulan keskipiste" are slightly smaller than the body text and the grey is light — darken the grey a little (the figure is the teacher's, no redraw).
+- [Minor] Ilmoita-kohta — "$g = (g \pm \Delta g)\,\text{m/s}^2$" has the same symbol on both sides of the equals sign — for science: consider "$g = (\bar{g} \pm \Delta g)\,\text{m/s}^2$" or "$g = (x \pm y)$". A form of reporting, not a layout issue.
+- [Minor] fig-3 (model graph) — the model line is drawn without a unit on either axis, which is fine for a symbolic graph, but the description could say that no numeric values are shown.
 
-## Checked (delta 2026-11-16)
-- Changed: units `\,`, table headers 'mittaus 1/2/3', colon before the tarkistusmittaus list. Opened page-390-7 (table, thin spaces, headers render cleanly; earlier Polish on units and headers resolved). Straight quotes in 'Vihje ajanottoon' ("nolla", "kymmenen") remain, Minor.
-- Delta of text and typography only; no figure changed (figure findings above are the teacher's redraw queue, not Blocking).
+## Checked
+- contact-1.png (captures 1–12 at 390 px), contact-2/3 triaged via the packet.
+- fig-1-390 (hero), fig-2-390 (setup), fig-3-390 (model graph) opened at full size.
+- page-390-8 (Tarkistusmittaus, opened support boxes) and page-1280-5 (Suunnittele, Mittaa, the table) opened at full size.
+- First screen at 390 px (top, seen in the contact sheet); no clipping, overflow or red KaTeX source in any capture I opened.
+- Not opened one by one: page-390 parts other than 1–12 (in the contact sheet only) and the remaining 1280 parts. The deterministic checks carry them.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -224,7 +224,7 @@ F = k\,\frac{\lvert q_1 q_2 \rvert}{r^2}
 **Järkevyys.** Pyöristetyillä luvuilla $10^{10} \cdot 10^{-16} : 0{,}004 \approx 2{,}5 \cdot 10^{-4}$. Suuruusluokka on siis oikea. Suuruusluokka kertoo luvun koon suunnilleen. Voima on yhtä suuri kuin noin $24\,\text{mg}$:n massan paino. Se on pieni, mutta se riittää liikuttamaan kevyitä kappaleita. Puolet lyhyemmällä etäisyydellä voima olisi nelinkertainen, $0{,}96\,\text{mN}$.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että suurempi varaus vaikuttaa pienempään suuremmalla voimalla kuin pienempi suurempaan. Varausten väliset voimat ovat kuitenkin voima ja vastavoima. Ne ovat aina yhtä suuret ja vastakkaissuuntaiset. Coulombin laissa on varausten tulo. Siksi kummankin varauksen kaksinkertaistaminen kaksinkertaistaa saman voiman, joka vaikuttaa molempiin.
+Moni ajattelee, että suurempi varaus vaikuttaa pienempään suuremmalla voimalla kuin pienempi suurempaan. Varausten väliset voimat ovat kuitenkin voima ja vastavoima. Ne ovat aina yhtä suuret ja vastakkaissuuntaiset. Coulombin laissa on varausten tulo. Siksi kummankin varauksen kaksinkertaistaminen nelinkertaistaa saman voiman, joka vaikuttaa molempiin.
 
 Toinen virhe on ajatella, että neutraaliin kappaleeseen ei vaikuta sähköinen voima. Varattu kappale vetää neutraalia kappaletta puoleensa. Influenssi tai polarisoituminen tuo vastakkaismerkkisen varauksen lähemmäs kuin samanmerkkisen. Kolmas virhe on luulla, että hankaus synnyttää varausta. Hankaus vain siirtää elektroneja kappaleesta toiseen. Kokonaisvaraus säilyy.
 

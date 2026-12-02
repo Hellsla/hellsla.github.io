@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ff800d0f36e83f8c
+CONTENT-HASH: d51611d0871a2502
 
 ## Blocking
 
@@ -7,4 +7,7 @@ CONTENT-HASH: ff800d0f36e83f8c
 - None.
 
 ## Checked
-batch delta review: 43 MJ : 15 MJ/kg = 2,87 kg -> 2,9 kg (more than 1,0 kg, correct); pellet 17 MJ/kg matches the lesson's table, 17 x 0,250 = 4,25 -> about 4,3 MJ (two figures, from H); wet vs dry wood reasons (water does not burn, energy to evaporate it) match the theory.
+- Delta: Ennuste 2 now asks only which number is larger per kilogram: 2200 kJ / 0,100 kg = 22 MJ/kg > 15 MJ/kg, recomputed; exactly one correct option ("Suklaan luku on suurempi"), both distractors really wrong, their feedback gives the right conversion.
+- The correct option's feedback keeps the guardrail distinction (elimistön hyödynnettävissä oleva energia vs. palamisessa vapautuva) and that fuels are compared by heating values.
+- Removed sentence in the chocolate investigation text: the distinction is still taught in lesson.md:242, the investigation solution (inquiry.json:194), the explain criterion (:208) and the concept check (:355-368).
+- Same physics and numbers as the Finnish version.

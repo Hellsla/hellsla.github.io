@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ff800d0f36e83f8c
+CONTENT-HASH: d51611d0871a2502
 
 ## Blocking
-(none)
+
 
 ## Polish
-- (none)
+- none
 
 ## Checked
-batch delta review: the diff only adds Pysähdy ja mieti blocks; opened fy2-1 stage-selita-390-2 and theory-1280-1 and fy2-3 theory-1280-2 (block style, KaTeX maths, Vastaus details, spacing and placement are consistent and clean at both widths); the other lessons' blocks use the same component and the source holds no markdown or plain-quantity problems; figures unchanged and not re-opened.
+- Delta (Ennusta 2 prompt, choices, feedback; example text): fy2-5-open-ennusta-1280-1 (fi-easy).
+- Changed text is simple Finnish, quantities in LaTeX, feedback boxes render intact.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

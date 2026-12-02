@@ -12,7 +12,7 @@
           "id": "a",
           "kind": "graph",
           "points": 3,
-          "text": "Piirrä aineistosta $(t, s)$-kuvaaja. Sovita kuvaajaan malli. Käytä vain niitä pisteitä, joihin malli sopii.",
+          "text": "Piirrä aineistosta $(t, s)$-kuvaaja. Sovita kuvaajaan sopiva malli.",
           "criteria": [
             {
               "key": "graph_axes",
@@ -25,7 +25,7 @@
             {
               "key": "graph_fit",
               "points": 1,
-              "detail": "Suora on sovitettu lattialla otettuihin pisteisiin. Rampin alun pisteet eivät vaikuta suoraan."
+              "detail": "Malli on valittu ja sovitettu kuvaajaan näkyvästi. Pisteiden valinnan perustelu arvioidaan b-kohdassa."
             }
           ]
         },
@@ -82,7 +82,7 @@
           "id": "d",
           "kind": "word",
           "points": 3,
-          "text": "Opiskelijan pari jatkaa sovitettua suoraa. Pari päättelee, että pallo on $10\\,\\text{s}$:n kuluttua noin $7{,}8\\,\\text{m}$:n päässä lähtökohdasta. Arvioi tätä päätelmää. Selitä myös, miksi sovitettu suora ei kulje origon kautta.",
+          "text": "Opiskelijan pari jatkaa sovitettua suoraa. Pari päättelee, että pallo on $10\\,\\text{s}$:n kuluttua noin $7{,}8\\,\\text{m}$:n päässä lähtökohdasta. Arvioi tätä päätelmää. Arvioi myös sovitetun suoran vakiotermiä. Mitä se kertoo pallon liikkeestä?",
           "criteria": [
             {
               "text": "Toteaa, että malli on testattu vain mittausvälillä $0{,}4\\text{–}2{,}0\\,\\text{s}$. Toteaa myös, että suoran jatkaminen $10\\,\\text{s}$:iin on epävarmaa.",
@@ -121,10 +121,10 @@
           "id": "a",
           "kind": "word",
           "points": 8,
-          "text": "Etsi ensimmäisestä työselostuksesta neljä merkittävää puutetta. Kerro jokaisesta puutteesta kaksi asiaa: miksi se heikentää tutkimusta ja miten se korjataan.",
+          "text": "Arvioi ensimmäisen työselostuksen luotettavuutta. Nimeä neljä aiheellista puutetta. Kerro jokaisesta puutteesta kaksi asiaa: miksi se heikentää tutkimusta ja miten se korjataan.",
           "criteria": [
             {
-              "text": "Ensimmäinen puute on nimetty. Vastauksessa perustellaan, miksi se heikentää tutkimusta.",
+              "text": "Ensimmäinen aiheellinen puute on nimetty. Vastauksessa perustellaan, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
@@ -134,7 +134,7 @@
               "points": 1
             },
             {
-              "text": "Toinen puute on nimetty. Vastauksessa perustellaan, miksi se heikentää tutkimusta.",
+              "text": "Toinen aiheellinen puute on nimetty. Vastauksessa perustellaan, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
@@ -144,7 +144,7 @@
               "points": 1
             },
             {
-              "text": "Kolmas puute on nimetty. Vastauksessa perustellaan, miksi se heikentää tutkimusta.",
+              "text": "Kolmas aiheellinen puute on nimetty. Vastauksessa perustellaan, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
@@ -154,7 +154,7 @@
               "points": 1
             },
             {
-              "text": "Neljäs puute on nimetty. Vastauksessa perustellaan, miksi se heikentää tutkimusta.",
+              "text": "Neljäs aiheellinen puute on nimetty. Vastauksessa perustellaan, miksi se heikentää tutkimusta.",
               "tag": "experiment",
               "points": 1
             },
@@ -169,7 +169,7 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "Laske uusista mittauksista kummankin kuulan vierimisajan keskiarvo. Arvioi myös tulosten epävarmuus. Voiko mittausten perusteella sanoa, että kuulien vierimisajat eroavat?",
+          "text": "Laske uusista mittauksista kummankin kuulan vierimisajan keskiarvo. Arvioi myös tulosten epävarmuus. Laske myös keskiarvojen ero. Voiko mittausten perusteella sanoa, että kuulien vierimisajat eroavat?",
           "answer": {
             "value": 0.03,
             "unit": "s"

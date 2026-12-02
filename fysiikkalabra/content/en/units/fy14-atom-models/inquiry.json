@@ -289,6 +289,54 @@
    "solution": "**Given:** $n_\\text{u} = 5$, $n_\\text{l} = 2$, $E_n = -13.6\\ \\text{eV}/n^2$, $hc = 1240\\ \\text{eV} \\cdot \\text{nm}$. Find the wavelength $\\lambda$.\n\n**Principle:** Bohr's model: the atom sends out one photon whose energy is the difference between the two levels (conservation of energy).\n\n**Formula:** $hc/\\lambda = E_5 - E_2$, so $\\lambda = hc/(E_5 - E_2)$.\n\n**Unit conversions:** None: the energies are in electronvolts and $hc$ in $\\text{eV} \\cdot \\text{nm}$, so $\\lambda$ comes out in nanometres.\n\n**Substitution:** $E_5 = -13.6\\ \\text{eV} : 25 = -0.544\\ \\text{eV}$ and $E_2 = -13.6\\ \\text{eV} : 4 = -3.40\\ \\text{eV}$, so $E_5 - E_2 = -0.544\\ \\text{eV} - (-3.40\\ \\text{eV}) = 2.856\\ \\text{eV}$. Then $\\lambda = 1240\\ \\text{eV} \\cdot \\text{nm} : 2.856\\ \\text{eV} = 434.2\\ \\text{nm}$.\n\n**Answer:** $\\lambda \\approx 434\\ \\text{nm}$, three significant figures like $13.6\\ \\text{eV}$. It is the blue line of the measured spectrum, $434.0\\ \\text{nm}$.\n\n**Reasonableness:** A jump to $n = 2$ should give visible light, and a bigger jump than $4 \\to 2$ ($486\\ \\text{nm}$) should give a shorter wavelength: $434\\ \\text{nm}$ fits. Bohr's model and the measurement agree to better than $0.1\\ \\%$."
   },
   {
+   "id": "closest-approach",
+   "stage": "sovella",
+   "type": "numeric",
+   "title": "Apply: a proton and the gold nucleus",
+   "prompt": "A proton with a kinetic energy of $8.3\\ \\text{MeV}$ moves straight towards a gold nucleus (charge $79e$), as the alpha particle did in the worked example. How close does it come before it turns back? Give the distance in femtometres.",
+   "answer": 13.7,
+   "unit": "fm",
+   "tolerance": 0.025,
+   "hints": [
+    "Use the method of the worked example: at the turning point all the kinetic energy has become electric potential energy, $E_\\text{k} = kq_1q_2/d$.",
+    "A proton has the charge $q_1 = e$, and the gold nucleus has $q_2 = 79e$. Change the energy to joules with $1\\ \\text{eV} = 1.602 \\cdot 10^{-19}\\ \\text{J}$.",
+    "Solve $d = kq_1q_2/E_\\text{k}$ and change metres to femtometres: $1\\ \\text{fm} = 10^{-15}\\ \\text{m}$."
+   ],
+   "mistakes": [
+    {
+     "value": 27.4,
+     "feedback": "You used the charge $2e$ of an alpha particle. A proton has the charge $e$, so $q_1q_2 = 79e^2$, not $158e^2$, and the distance is half as long."
+    }
+   ],
+   "solution": "**Given:** proton ${q_1 = e = 1.602 \\cdot 10^{-19}\\ \\text{C}}$, gold nucleus ${q_2 = 79e}$, kinetic energy ${E_\\text{k} = 8.3\\ \\text{MeV}}$, ${k = 8.988 \\cdot 10^{9}\\ \\text{N} \\cdot \\text{m}^2/\\text{C}^2}$. Find the closest distance $d$.\n\n**Principle:** Energy is conserved. At the turning point the proton stops for a moment, and all its kinetic energy has become electric potential energy $kq_1q_2/d$. The heavy nucleus is assumed not to move.\n\n**Formula:** ${E_\\text{k} = \\dfrac{kq_1q_2}{d}}$, so ${d = \\dfrac{kq_1q_2}{E_\\text{k}}}$.\n\n**Unit conversions:** The energy in joules: $E_\\text{k} = 8.3 \\cdot 10^{6} \\cdot 1.602 \\cdot 10^{-19}\\ \\text{J}$, that is $1.330 \\cdot 10^{-12}\\ \\text{J}$. The charge of the gold nucleus: $q_2 = 79 \\cdot 1.602 \\cdot 10^{-19}\\ \\text{C}$, that is $1.266 \\cdot 10^{-17}\\ \\text{C}$.\n\n**Substitution:** First the product $kq_1q_2$. The values are $k = 8.988 \\cdot 10^{9}\\ \\text{N} \\cdot \\text{m}^2/\\text{C}^2$, $q_1 = 1.602 \\cdot 10^{-19}\\ \\text{C}$ and $q_2 = 1.266 \\cdot 10^{-17}\\ \\text{C}$. Together they give $kq_1q_2 = 1.823 \\cdot 10^{-26}\\ \\text{J} \\cdot \\text{m}$.\n\nThen the distance: $d = kq_1q_2 / E_\\text{k}$, that is $1.823 \\cdot 10^{-26}\\ \\text{J} \\cdot \\text{m}$ divided by $1.330 \\cdot 10^{-12}\\ \\text{J}$. This is $1.37 \\cdot 10^{-14}\\ \\text{m}$.\n\n**Answer:** ${d \\approx 14\\ \\text{fm}}$ ($13.7\\ \\text{fm}$ before rounding), two significant figures like the energy of $8.3\\ \\text{MeV}$.\n\n**Reasonableness:** The charge of the proton is half that of the alpha particle, so the distance is half of the $27\\ \\text{fm}$ of the worked example. It is still larger than the radius of the gold nucleus, about $7\\ \\text{fm}$, so only the electric force acts."
+  },
+  {
+   "id": "absorb",
+   "stage": "sovella",
+   "type": "choice",
+   "title": "Apply: which photon can be absorbed?",
+   "prompt": "A hydrogen atom is in the ground state $n = 1$. Photons of different energies arrive. Which photon can the atom absorb in a jump to a higher level? Use $E_n = -13.6\\ \\text{eV}/n^2$.",
+   "choices": [
+    {
+     "text": "$10.2\\ \\text{eV}$",
+     "correct": true,
+     "feedback": "Right. The levels are $E_2 = -3.40\\ \\text{eV}$ and $E_1 = -13.6\\ \\text{eV}$.\n\nTheir difference is $E_2 - E_1 = 10.2\\ \\text{eV}$, so the photon has exactly the energy of a jump from $n = 1$ to $n = 2$. This is also why a cool gas in front of a hot source takes out exactly the wavelengths that the gas would send out itself: dark lines, as in the spectrum of the Sun."
+    },
+    {
+     "text": "$2.0\\ \\text{eV}$",
+     "feedback": "No level lies $2.0\\ \\text{eV}$ above the ground state: the smallest jump from $n = 1$ is $E_2 - E_1 = 10.2\\ \\text{eV}$. A photon is absorbed only if its energy is exactly the difference between two levels, so this one passes through."
+    },
+    {
+     "text": "$11.0\\ \\text{eV}$",
+     "feedback": "It is more than $10.2\\ \\text{eV}$, but between the levels only exact differences count: the jumps from $n = 1$ need $10.2\\ \\text{eV}$ or $12.1\\ \\text{eV}$ and more. The atom cannot keep the extra $0.8\\ \\text{eV}$, so this photon passes through."
+    },
+    {
+     "text": "$12.5\\ \\text{eV}$",
+     "feedback": "The jump $n = 1 \\to 3$ needs $E_3 - E_1 = 12.1\\ \\text{eV}$ and the jump $n = 1 \\to 4$ needs $12.75\\ \\text{eV}$. A photon of $12.5\\ \\text{eV}$ is between them and matches no difference, so it passes through."
+    }
+   ]
+  },
+  {
    "id": "find-error",
    "stage": "sovella",
    "type": "choice",
@@ -407,11 +455,11 @@
    "type": "explain",
    "title": "4. Explain: the nucleus and fusion",
    "prompt": "In fusion, two light nuclei must come very close, within a few femtometres, to join. Use Rutherford's nuclear atom and the worked example to explain in four or five sentences why this is difficult. Which number from the worked example helps you?\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>A nucleus is … and positively charged, so two nuclei …</li><li>In the worked example, an alpha particle with … could only come within …</li><li>To get closer, the nuclei need …</li><li>This is why fusion needs …</li></ul></div>",
-   "model": "A nucleus is tiny and positively charged, so two nuclei repel each other with an electric force that grows quickly as they come closer. In the worked example, an alpha particle with about $8.3\\ \\text{MeV}$ of kinetic energy could only come within about $27\\ \\text{fm}$ of a gold nucleus before it turned back. For fusion, two nuclei must come within a few femtometres, even closer. To get there, they need a very high kinetic energy, or another way through the repulsion. This is why fusion needs extremely high temperatures, and why it is so hard to make on Earth.",
+   "model": "A nucleus is tiny and positively charged, so two nuclei repel each other with an electric force that grows quickly as they come closer. In the worked example, an alpha particle with about $8.3\\ \\text{MeV}$ of kinetic energy could only come within about $27\\ \\text{fm}$ of a gold nucleus before it turned back. Gold has $79$ protons, so that repulsion is very strong. Light nuclei have only a few protons, so the repulsion between them is weaker, and the energy needed is not the $8.3\\ \\text{MeV}$ of the example. But for fusion two nuclei must come within a few femtometres, even closer than $27\\ \\text{fm}$, and the repulsion still grows quickly as they approach. To get there, they need a very high kinetic energy, much more than ordinary matter has, or another way through the repulsion. This is why fusion needs extremely high temperatures, and why it is so hard to make on Earth.",
    "criteria": [
     "The answer says that both nuclei are positive and repel each other.",
     "The answer uses a number from the worked example ($27\\ \\text{fm}$ or $8.3\\ \\text{MeV}$).",
-    "The answer links the closer approach needed for fusion to a larger kinetic energy (high temperature).",
+    "The answer links the closer approach needed for fusion to a larger kinetic energy (high temperature), and says that the repulsion depends on the charges: light nuclei repel less than gold, so the energy of the example is not what fusion needs.",
     "The answer is in your own words and uses at least one sentence starter."
    ]
   },

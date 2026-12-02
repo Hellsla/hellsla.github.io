@@ -206,7 +206,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: charge, force and reaction force",
-      "intro": "Test prediction 2. The charge of sphere 1, $+20\\,\\text{nC}$, and the distance $6.0\\,\\text{cm}$ stay constant; change only the charge of sphere 2, $q_2$. Record the forces on both spheres at least with the charges $+10\\,\\text{nC}$, $+20\\,\\text{nC}$ and $+40\\,\\text{nC}$, and finally try a negative charge. Which sphere has the larger force on it?",
+      "intro": "Test prediction 2. The charge of sphere 1, $+20\\,\\text{nC}$, and the distance $6.0\\,\\text{cm}$ stay constant; change only the charge of sphere 2, $q_2$. Record the forces on both spheres at least with the charges $+10\\,\\text{nC}$, $+20\\,\\text{nC}$ and $+40\\,\\text{nC}$, and finally try a negative charge. Which sphere has the larger force on it? Finally switch on *Field lines* and look at which way the lines run when the charges have the same sign and when they have opposite signs.",
       "initial": {
         "q1": 20,
         "q2": 20,
@@ -248,13 +248,14 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Based on your tables, write: how does the force depend on the distance between the spheres and on the charge of sphere 2? Which sphere has the larger force on it, and what changed when the sign of the charge was changed?",
-      "model": "When the distance doubled from $3.0\\,\\text{cm}$ to $6.0\\,\\text{cm}$, the force dropped from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$, that is, to a quarter, and at four times the distance, $12\\,\\text{cm}$, it was a sixteenth, $0.250\\,\\text{mN}$. So the force is inversely proportional to the square of the distance: when the horizontal axis is $\\tfrac{1}{r^2}$, the points lie on a straight line through the origin. When the charge of sphere 2 doubled from $+20\\,\\text{nC}$ to $+40\\,\\text{nC}$, the force doubled from $0.999\\,\\text{mN}$ to $2.00\\,\\text{mN}$, so the force is directly proportional to the charge. Both spheres always had an equal force on them, even when the charges were different. When $q_2$ was changed to negative, the magnitude of the force stayed the same, but the spheres began to attract each other. The values are calculated by the model.",
+      "prompt": "Based on your tables, write: how does the force depend on the distance between the spheres and on the charge of sphere 2? Which sphere has the larger force on it, and what changed when the sign of the charge was changed? Which way do the field lines run from a positive and from a negative charge?",
+      "model": "When the distance doubled from $3.0\\,\\text{cm}$ to $6.0\\,\\text{cm}$, the force dropped from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$, that is, to a quarter, and at four times the distance, $12\\,\\text{cm}$, it was a sixteenth, $0.250\\,\\text{mN}$. So the force is inversely proportional to the square of the distance: when the horizontal axis is $\\tfrac{1}{r^2}$, the points lie on a straight line through the origin. When the charge of sphere 2 doubled from $+20\\,\\text{nC}$ to $+40\\,\\text{nC}$, the force doubled from $0.999\\,\\text{mN}$ to $2.00\\,\\text{mN}$, so the force is directly proportional to the charge. Both spheres always had an equal force on them, even when the charges were different. When $q_2$ was changed to negative, the magnitude of the force stayed the same, but the spheres began to attract each other. The field lines began at the positive charge, pointing outward, and ended at the negative charge. The values are calculated by the model.",
       "criteria": [
         "The answer says that doubling the distance gives a quarter of the force, and justifies it with the numbers in the table.",
         "The answer says that the force doubles when one charge doubles.",
         "The answer says that the forces on both spheres are equal, even though the charges are different.",
-        "The answer says that the sign of the charge decides whether the spheres repel or attract each other, but not the magnitude of the force."
+        "The answer says that the sign of the charge decides whether the spheres repel or attract each other, but not the magnitude of the force.",
+        "The answer describes the direction of the field lines: outward from a positive charge and inward to a negative charge."
       ]
     },
     {

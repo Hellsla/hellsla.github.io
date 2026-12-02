@@ -16,8 +16,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Aino and Eetu solve the same problem: how large an average force accelerates a bicycle and its rider from rest. Both end up with the number $71$. Aino's answer is two lines of numbers. Eetu writes what is known, which law applies and why, solves the formula, substitutes the values with their units and compares the result with the rider's weight. The examiner gives Eetu clearly more points.",
-      "question": "What must a physics answer contain besides the right number, and why?"
+      "text": "Aino and Eetu solve the same problem: an electric scooter and its rider, $64\\,\\text{kg}$ in all, accelerate from rest to $20\\,\\text{km/h}$ in $5.0\\,\\text{s}$, and the question is the average net force. Aino's answer is two lines of numbers. Eetu writes his answer out step by step. The examiner gives them different points.",
+      "question": "Why do the points differ?"
     },
     {
       "id": "pred-1",
@@ -898,7 +898,7 @@
       "prompt": "A problem gives a table of the extension of a spring under different loads and asks you to determine the spring constant graphically. Which answer meets the task?",
       "choices": [
         {
-          "text": "The points in a graph, a straight line fitted to them, and the spring constant is the slope of the line.",
+          "text": "The points in a graph with the force on the vertical axis and the extension on the horizontal axis, a straight line fitted to them, and the spring constant is the slope of the line.",
           "correct": true,
           "feedback": "Correct. Determining graphically means that the result is read from the line fitted to the graph and the reading is shown: two points of the line, or the equation of the program's fit."
         },

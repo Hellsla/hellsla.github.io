@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b1a4001c20ea8979
-SCOPE: delta numbers,reflow,wording from 514101bffd1fe463 base 63ede90
+CONTENT-HASH: b8b4d9fcc99f9088
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none new.
+(none)
 
 ## Checked
-- L2-05 and L3-01 Sijoitus are now aligned rows (m_puu, m_öljy, then Δm) with each chain starting from its quantity and substituting into the last symbolic form; numbers unchanged (8,0; 2,96; 5,04 kg and 19,23; 13,61; 5,62 kg).
-- L2-09 wording: "energioiden on oltava yhtä suuret, E_p = E_b" states the basis of the balance more plainly; the formula chain is unchanged and answer 34 kg stands.
-- The packet's flat diff shows the rows without line breaks; the source has them as an aligned block, so no run-on chain.
+- Delta is one solution block of L3-04 d): the rounding Polish from round 1 is fixed.
+- m_p = 47 880 / (0,85 * 17) = 3313,5 kg and m_p' = 47 880 / (0,70 * 17) = 4023,5 kg; the difference 710,0 kg is about 710 kg, so a student who subtracts the shown values gets the stated result.
+- The final answer (3300 kg, 1300 kg, 710 kg, two significant figures) is unchanged and consistent with the data.
+- Each step stays symbolic first, then substituted with units.
+- Rest of the set as passed earlier; nothing else touched.

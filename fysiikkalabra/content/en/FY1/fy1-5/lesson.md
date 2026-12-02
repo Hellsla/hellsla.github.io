@@ -36,7 +36,13 @@ The time becomes three times as long, so the distance also becomes three times a
 ```
 
 ### Linear model
-Uniform motion is a model, not reality. A cyclist pedals unevenly, and Voyager 2 slows down slightly because of the Sun's gravity. The model is still good when the speed changes only a little during the time being considered. Its graph is a straight line, and a straight line is described by a linear model: the position changes by the same amount every second. Values calculated with the model are model values, which are compared with measurements.
+Uniform motion is a model, not reality. A cyclist pedals unevenly, and Voyager 2 slows down slightly because of the Sun's gravity. The model is still good when the speed changes only a little during the time being considered. Its graph is a straight line, and a straight line is described by a linear model: the position changes by the same amount every second. Values calculated with the model are model values, which are compared with measurements. Direction is part of the model: if the object moves in the chosen positive direction, $v > 0$ and the $(t, s)$ line rises, and if it moves in the opposite direction, $v < 0$ and the line falls. The slope is then negative, and the speed, the magnitude of the velocity, is the absolute value of the slope, $|v|$.
+
+```pysahdy
+A walker is at position $12\,\text{m}$ at time $0\,\text{s}$ and at position $4.0\,\text{m}$ at time $4.0\,\text{s}$. The position decreases steadily. What is the slope of the line, and what is the walker's speed?
+---
+The change in position is $\Delta s = 4.0\,\text{m} - 12\,\text{m} = -8.0\,\text{m}$ and the time interval is $\Delta t = 4.0\,\text{s}$, so the slope is $v = -8.0\,\text{m} : 4.0\,\text{s} = -2.0\,\text{m/s}$. The minus sign tells that the walker moves in the negative direction, towards the zero point. The speed is $|v| = 2.0\,\text{m/s}$.
+```
 
 ## Formula: Uniform motion
 Suppose that at the start of the observation ($t = 0$) an object is at position $s_0$ and moves along a straight line at constant speed $v$. Its position at time $t$ is
@@ -139,7 +145,7 @@ s = s_0 + v t
 
 <!-- vaihe -->
 
-**Unit conversions.** The time is already in days, $t = 2922\,\text{days}$, so the speed is converted to AU/day. In place of the units we substitute $1\,\text{km} = \tfrac{1}{149\,597\,870.7}\,\text{AU}$ and $1\,\text{s} = \tfrac{1}{86\,400}\,\text{day}$: $v = 15.341\,\tfrac{\text{km}}{\text{s}} = 15.341 \cdot \tfrac{1}{149\,597\,870.7}\,\text{AU} : \left(\tfrac{1}{86\,400}\,\text{day}\right) = 0.0088602\,\tfrac{\text{AU}}{\text{day}}$.
+**Unit conversions.** The time is already in days, $t = 2922\,\text{days}$, so the speed is converted to AU/day in two steps. First seconds to days: substitute $1\,\text{day} = 86\,400\,\text{s}$, which gives $v = 15.341\,\tfrac{\text{km}}{\text{s}} \cdot 86\,400\,\tfrac{\text{s}}{\text{day}} = 1\,325\,462\,\tfrac{\text{km}}{\text{day}}$. Then kilometres to astronomical units, $1\,\text{AU} = 149\,597\,870.7\,\text{km}$: $v = \dfrac{1\,325\,462\,\text{km/day}}{149\,597\,870.7\,\text{km/AU}} = 0.0088602\,\tfrac{\text{AU}}{\text{day}}$.
 
 <!-- vaihe -->
 
@@ -162,6 +168,7 @@ s &= s_0 + v t \\
 
 **Reasonableness.** A speed of $15\,\text{km/s}$ covers in a year about $15\,\text{km/s} \cdot 3.16 \cdot 10^{7}\,\text{s} \approx 4.7 \cdot 10^{8}\,\text{km} \approx 3.2\,\text{AU}$, so in 8 years the probe advances about $26\,\text{AU}$ and $119.0\,\text{AU} + 26\,\text{AU} \approx 145\,\text{AU}$.
 
+### Comparison with an observation
 For 15 February 2026 the same model gives a distance from the Sun of $142.6\,\text{AU}$. The NASA/JPL Voyager mission status page gave the probe's distance from the Earth in February 2026 as $143.05\,\text{AU}$.
 
 The Earth orbits the Sun, so the probe's distance from the Earth differs from its distance from the Sun by up to about $1\,\text{AU}$ over the year.

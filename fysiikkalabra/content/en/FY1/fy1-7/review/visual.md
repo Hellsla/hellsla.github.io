@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e052ca6a29b7d89e
+CONTENT-HASH: a7b526fddeac6ed0
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] inquiry.json Unknown metal prompt — "…gold $19.3\,\text{g/cm}^3$, and name the metal." is fine, but the first sentence is long; optionally end it after "(in this data the first and the last row)".
 
 ## Checked
-batch delta review: contact sheets (page 2 of fy1-1, fy1-2, fy1-4, fy1-6; the added "Stop and think" boxes render as a tinted box with a closed Answer disclosure, readable at 390 px, maths rendered, no clipping, layout around them intact); other lessons judged from the diff plus the same shared component, the figures unchanged.
+- top-390 (new hero), stage-tutki-390-2 (changed Unknown metal task: Draw it yourself, table, prompt, units in LaTeX); the same hero and displacement pictures as the Finnish page, already seen there; Key idea wording change read in source.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
