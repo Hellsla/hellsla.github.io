@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: abff12701a0ab5c6
+CONTENT-HASH: a3c2bd77888ae640
 
 ## Blocking
 (none)
@@ -8,6 +8,7 @@ CONTENT-HASH: abff12701a0ab5c6
 (none new)
 
 ## Checked
-- Diff: osamäärä 0,62 korjattu 0,63 (2,5 : 4,0 = 0,625); lista 0,90; 0,75; 0,63; 0,63; 0,56 on johdonmukainen ja palaute korjaa edelleen paikka–verrannollisuus-käsityksen.
-- "aina" -> "yleensä" / "usually": tarkempi ja pedagogisesti oikeampi, väite ei ole absoluuttinen; palaute korjaa yhä väärän päätelmän (ei täsmälleen suoralla => ei tasainen).
-- Muutos ei vaikuta polkuun, ennusteisiin, kokeisiin tai vastauksen paljastumiseen; aiemmat Polish-kohdat jäävät valinnaisiksi.
+- Diff: "0,5 AU" -> "0,45 AU": 143,05 - 142,6 = 0,45, so the figure now matches the numbers given two sentences earlier; the sentence also states what it is compared against (the yearly variation of about 1 AU), so the student can follow the inference.
+- The conclusion is still sound: the difference is smaller than the Earth-orbit effect, so the comparison does not test the model more finely; no new disclosure or jump.
+- Units in $\text{m/s}$, $\text{m}$, $\text{s}$ inside parentheses: formatting only, the reading and the meaning are unchanged.
+- No change to the path, predictions, experiments or exercises; earlier approval stands.
