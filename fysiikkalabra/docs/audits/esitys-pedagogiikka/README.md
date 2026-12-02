@@ -37,3 +37,10 @@ Dia → viitekehys: 2 arviointi ohjaa oppimista; 3 tutkiva oppiminen; 4 ennuste�
 - Lähdeluettelodia on nyt dia 10, ennen Lopuksi-diaa (dia 11). Täydet viitteet vain `pedagogiikka.md`:n tarkistetuista lähteistä; Virtanen ym. 2015 ja Toivola & Silfverberg 2015 on merkitty "opettajan lähde, tarkistettava".
 - Toivola & Silfverberg 2015 siirrettiin diasta 7 (edistymiskäyrä) diaan 6 (itsearviointi, itsesäätely, käänteinen oppiminen); dian 7 viitekehys on formatiivinen arviointi (Black & Wiliam 1998).
 - Huom. tunniste "itsesäätely" dialla 6 on talon tulkinta ilman omaa tarkistettua lähdettä repossa.
+
+## Lisäys 3 (koordinaattorin välittämä opettajan palaute): yhdestä nuoresta koko ryhmän kartaksi
+- Uusi dia 8 "Yhdestä nuoresta koko luokan kartaksi." kolmessa askeleessa (Askel-painikkeet tai nuolet; kun askeleet on käyty, nuoli siirtää seuraavaan diaan): (1) yhden nuoren itsearvioruudukko, tavoitteet riveinä, (2) sama sarake ryhmän ruudukossa korostettuna, (3) koko ryhmän kartta: oranssi kehys ja rivin summa (N/10 = Harjoittelen vielä) osoittavat tavoitteet, merkki ▲ alla ne nuoret, joilla on vähintään kaksi "Harjoittelen vielä" -arviota.
+- Data on keksitty (6 tavoitetta × 10 nimetöntä nuorta) ja värit ovat sivuston itsearviovärit; tavoitteiden lyhyet nimet on johdettu FY3-lukujen 1–2 tavoitteista, ne ovat luonnos. 360 px:ssä rivien nimistä näkyy vain numero.
+- Kuvat: `1280-<vaalea|tumma>-dia08-askel{1,2,3}.png`, `360-…` samoin.
+- Lopuksi-dia (Hollon lause) poistettu; lähdeluettelo on viimeinen dia (11). Hollon lause ei siis ole enää esityksessä. Dian 9 (opettajan arviointisivun oikea kuvakaappaus) on säilytetty dian 8 jälkeen.
+- Diojen numerointi: 1 Tutki, 2 arviointi, 3 luvun kulku, 4 ennuste, 5 yritä ensin, 6 itsearviointi, 7 opiskelijan käyrä, 8 yhdestä ryhmään, 9 opettajan kartta, 10 tekoäly, 11 lähteet.
