@@ -1,11 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 5dd76c8d5bd2d97a
+CONTENT-HASH: ff7ad49ba795379d
 
 ## Blocking
-(none)
+(none) Both earlier Major findings are fixed: the task text now has two separate sentences ("Paristoa pidetään ihanteellisena. Johtimien resistanssi jätetään huomiotta."), and stage 7 is split into two paragraphs, so no sentence is cut by a display block.
 
 ## Polish
-- [Minor] Vastaus, rinnankytkennän laskuesimerkki: \tfrac-murtoluvun yksiköt ovat pieniä 360 px:llä, mutta luettavissa.
+- [Minor] Esimerkki, tehtävänanto and stage 1 — "kahden rinnakkaisen vastuksen" and "Rinnakkaiset vastukset": the glossary says rinnankytkentä, so "rinnan kytketyn" would fit the vocabulary better. Stage 3 reads "Ratkaistaan ensin R23, sitten R ja I ja lopuksi I2" and works, though it runs on. Both are optional.
+- [Minor] Stage 2 Periaate is now two paragraphs, which is good. The second one packs four ideas (current, same current, U23, I2); consider a line break after "läpi".
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti -laatikot): pakettikaappaukset eivät sisällä laatikoita, joten renderöin sivun (build.py → preview/fi-easy/fy6-4.html) Chromiumilla 360 px:llä, avasin kaikki aside.stop-think-vastaukset ja mittasin: 3 laatikkoa, ei leikkautumista, ei vaakavieritystä, ei KaTeX-virheitä; avasin kuvakaappaukset laatikoista (yksiköt, desimaalipilkku {,}, \cdot, kaksoispisteet kunnossa). Sisältö hash-vaihto vain fy6-10 ja fy6-13 (yksi vastauslause muutettu kesken, ulkoasuun vaikuttamaton).
+- fy6-4-example-390-1 and -2: the new mixed-circuit example, all seven stages. The aligned display block has equals signs lined up, units upright with a thin space, decimal commas, and each chain starts with its quantity. Nothing is clipped at 390 px.
+- fy6-4-fig-1-390 (new hero): clear, restrained, no misleading situation.
+- fy6-4-fig-2-390 (series): I in purple, U in blue, labels in LaTeX, readable.
+- fy6-4-fig-5-390 (mixed and its equivalent circuit): R1, R2, R3 and R23 match the text, and "R2 ja R3 rinnan" is clear.
+- I did not open the siirto-mixed figure (exercise side), the opened states or the other captures. The delta does not touch them. The content hash matches the packet's for fi-easy at the start.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

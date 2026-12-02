@@ -1,23 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 99e564128dd3d80c
+CONTENT-HASH: b19e65e1df4f95a9
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json `siirto` unit `"kertaa"` — a Finnish word in the English lesson — use "times" (or "charges") in the en version.
-- lesson.md "Energy in charging" — the 7.6 Wh stored is not derivable from the text (it needs the mean source voltage 3.8 V, i.e. (3.40 + 4.20) V : 2) — add one clause so a student can check 2.0 Ah · 3.8 V = 7.6 Wh.
-- lesson.md formula block — `W = UQ` carries the MAFY name "work done by an electric field", which is confusing for battery energy beside "W = energy" — keep only if the MAFY rule requires it; otherwise explain in the line below.
-- inquiry.json `ennuste-2` feedback "emf $E$" (also in lesson.md pysahdy) — the glossary term is source voltage (lähdejännite); use it consistently.
-- inquiry.json `ennuste-2` is answerable by reasoning from prediction 1, so it adds little as a second prediction. It still works, because experiment 2 can refute options 1, 2 and 4, so it is fine to keep. Experiment 3 is optional, which is right for the workload.
+- inquiry.json `virhe` option 1 feedback / option 3 feedback — "would change the result by about 15 %": 14.0 V : 0.35 Ω = 40 A against 35 A is about 12.5 % (or 14 % the other way) — write "by about an eighth" or "from 35 A to 40 A".
+- lesson.md "Why charging slows down at the end" and "The charging circuit" — each paragraph is near 130-140 words and holds two ideas (simple model vs real Li-ion control; loop law vs current direction) — split each into two paragraphs, the real-charger paragraph with its own subheading.
+- exit-ticket.json — neither question touches the lesson's central idea (current falls because E rises; charging needs U_ch > E); question 1 is a pure unit conversion — replace it with "Why does the charging current fall as the battery fills?" and keep question 2.
+- lesson.md formula block — the energy formula W = UQ carries the MAFY name "work done by an electric field", which a student will not connect to a battery; a short sentence naming it "battery energy" in the text under it would help.
+- inquiry.json `siirto` — the power-bank vs laptop comparison repeats the "Common misconception" paragraph's example almost exactly (37 Wh vs 45.6 Wh); change one of the two devices so the transfer is new.
 
 ## Checked
-- Path: prior fy6-8 (E, R_s, voltage law) is used in the Pohdinta retrieval and the theory. The goals (capacity Ah/Wh, charging circuit, thematic energy storage) are covered and nothing extra is taught.
-- The opening question (why the last percent is slow) is not answered before commitment. Prediction 1 gates it, and the feedback after commitment cites model values and the evidence.
-- I recomputed the model's numbers (E 3.40→4.17 V, I 2.2→0.66 A at 1.5 h, 7.6/9.0 Wh, −0.88 A at 3.6 V and 80 %); they match the text, feedback and model answer.
-- Both predictions can be refuted: experiment 1 gives three or more durations with the others locked, and experiment 2 varies only U_ch around 4.04 V. The simulation moves sensibly (390 and 1280 px captures: readout, graph and the three closed boxes are clear and not clipped).
-- The text states the model's simplifications at the point of use (linear E, constant-voltage charger, real CC/CV charging). The numbers are called model values.
-- Distractors are misconception-based: charge accumulates, an internal resistance that grows, comparing mAh, leaving E out, series versus parallel. Each has its own repairing feedback.
-- The worked example has seven stages with one step each, and the reasonableness check is meaningful (16.8 A without E). Siirto differs from the example, has three progressive hints, and its mistake values (2.5, 2.4, 1.75) check out.
-- The explain tasks have observable criteria that match their prompts. The exit ticket tests the core idea (Ah→C, difference between disposable and rechargeable batteries, energy).
-- The potential graph and the circuit figures are legible at 390 px and their descriptions carry the data. The workload fits roughly an hour.
+- Path: prior fy6-8 (E, R_s, U = E − R_s I) is retrieved and then extended to charging; opening question is answered by prediction 1, the sim and the conclusion; goals (capacity Ah/Wh, charging circuit) covered, nothing beyond FY6.
+- Prediction 1 and 2 can be refuted: I computed the model values (I = 2.2·e^(−0.8t), E at 1.5 h ≈ 4.17 V, I = −0.88 A at 3.6 V and 80 %); they match the option feedback and the model answer; locked and varied parameters are right.
+- Wrong-option feedback repairs the misconception (constant current, growing current, internal resistance, charger that "always charges"); no feedback appears before commitment.
+- The model's simplification (constant-voltage charger versus real constant-current phase) is stated at the point of use, in the theory and in the conclusion; numbers are called model values.
+- Sim at 390 px: figure, controls and readout are legible; text sits behind Käyttöohje, Mallin oletukset and Laskennan selitys; the faint whole-charge graph with the circled moment makes the decay visible.
+- Figures: potential graph (fig 5) legible at 390 px; descriptions give a non-seeing reader the same data; the energy figure numbers (9.0, 7.6, 1.1, 0.3 Wh) are consistent with 4.5 V · 2.0 Ah.
+- Worked example: seven stages, one step each, symbolic before numbers, reasonableness check present; it does not repeat the exercises' numbers.
+- Checks: the concept item has misconception distractors (discharge direction, U = E, stored charge); the explain item's criteria are observable and match the prompt.
+- Workload: 3 experiments, of which experiment 3, the review item, the reflection and the third check are optional; fits one lesson.
+- Not checked: exercises (separate set); Finnish text (this is the English version).

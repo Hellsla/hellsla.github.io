@@ -183,24 +183,29 @@ Many circuits have both resistors in series and resistors in parallel. The solut
 </svg>
 
 ## Worked example
-Two resistors, $R_1 = 120\,\Omega$ and $R_2 = 60\,\Omega$, are connected in parallel to a $9.0\,\text{V}$ battery. How large a current leaves the battery? The battery is considered ideal, and the resistance of the wires is ignored.
+Resistor $R_1 = 60\,\Omega$ is connected in series with two parallel resistors, $R_2 = 90\,\Omega$ and $R_3 = 45\,\Omega$. The circuit is connected to a $9.0\,\text{V}$ battery. How large a current leaves the battery, and how large a current flows through resistor $R_2$? The battery is considered ideal, and the resistance of the wires is ignored.
 
 <!-- vaihe -->
 
-**Given and find.** $R_1 = 120\,\Omega$, $R_2 = 60\,\Omega$ and $U = 9.0\,\text{V}$. We want the current $I$ leaving the battery.
+**Given and find.** $R_1 = 60\,\Omega$, $R_2 = 90\,\Omega$, $R_3 = 45\,\Omega$ and $U = 9.0\,\text{V}$.
+
+We want the current $I$ leaving the battery and the current $I_2$ through resistor $R_2$.
 
 <!-- vaihe -->
 
-**Principle.** The resistors are in parallel, so the battery voltage is across both. The connection can be replaced with the total resistance $R$, and Ohm's law then gives the current leaving the battery, $I = U : R$.
+**Principle.** The parallel resistors $R_2$ and $R_3$ are replaced with one resistor $R_{23}$. It is in series with $R_1$, so the total resistance is $R = R_1 + R_{23}$ and Ohm's law gives the current leaving the battery, $I = U : R$. The same current flows through $R_1$ and through the parallel part. The voltage $U_{23}$ of the parallel part is the same across both branches, so it gives the branch current $I_2$.
 
 <!-- vaihe -->
 
-**Formula solved.** We solve $R$ from the equation of the parallel connection, and with it the current $I$:
+**Formula solved.** We solve $R_{23}$ first, then $R$ and $I$, and finally $I_2$:
 ```latex
 \begin{aligned}
-&\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2} \\[4pt]
-&R = \frac{R_1 R_2}{R_1 + R_2} \\[4pt]
-&I = \frac{U}{R}
+&\frac{1}{R_{23}} = \frac{1}{R_2} + \frac{1}{R_3} \\[4pt]
+&R_{23} = \frac{R_2 R_3}{R_2 + R_3} \\[4pt]
+&R = R_1 + R_{23} \\[4pt]
+&I = \frac{U}{R} \\[4pt]
+&U_{23} = R_{23} I \\[4pt]
+&I_2 = \frac{U_{23}}{R_2}
 \end{aligned}
 ```
 
@@ -213,20 +218,28 @@ Two resistors, $R_1 = 120\,\Omega$ and $R_2 = 60\,\Omega$, are connected in para
 **Substitution.**
 ```latex
 \begin{aligned}
-R &= \frac{120\,\Omega \cdot 60\,\Omega}{120\,\Omega + 60\,\Omega} \\
-&= 40\,\Omega \\[6pt]
-I &= \frac{9.0\,\text{V}}{40\,\Omega} \\
-&= 0.225\,\text{A}
+R_{23} &= \frac{90\,\Omega \cdot 45\,\Omega}{90\,\Omega + 45\,\Omega} \\
+&= 30\,\Omega \\[6pt]
+R &= 60\,\Omega + 30\,\Omega \\
+&= 90\,\Omega \\[6pt]
+I &= \frac{9.0\,\text{V}}{90\,\Omega} \\
+&= 0.10\,\text{A} \\[6pt]
+U_{23} &= 30\,\Omega \cdot 0.10\,\text{A} \\
+&= 3.0\,\text{V} \\[6pt]
+I_2 &= \frac{3.0\,\text{V}}{90\,\Omega} \\
+&= 0.033\,\text{A}
 \end{aligned}
 ```
 
 <!-- vaihe -->
 
-**Result.** The current leaving the battery is $0.23\,\text{A}$, or about $230\,\text{mA}$. The result is given to two significant figures like the voltage $9.0\,\text{V}$.
+**Result.** The current leaving the battery is $0.10\,\text{A}$, or $100\,\text{mA}$, and the current through resistor $R_2$ is $0.033\,\text{A}$, or about $33\,\text{mA}$. The results are given to two significant figures like the voltage $9.0\,\text{V}$.
 
 <!-- vaihe -->
 
-**Reasonableness.** The branch currents give the same result: $9.0\,\text{V} : 120\,\Omega = 0.075\,\text{A}$ and $9.0\,\text{V} : 60\,\Omega = 0.15\,\text{A}$, together $0.225\,\text{A}$. The total resistance $40\,\Omega$ is smaller than the smaller of the resistors, $60\,\Omega$, as it should be in a parallel connection.
+**Reasonableness.** The current through $R_3$ is $3.0\,\text{V} : 45\,\Omega = 0.067\,\text{A}$, and $0.033\,\text{A} + 0.067\,\text{A} = 0.10\,\text{A}$, so the branch currents add up to the current leaving the battery.
+
+The voltage across $R_1$ is $U_1 = R_1 I = 6.0\,\text{V}$. Together with $U_{23} = 3.0\,\text{V}$ it gives the battery voltage $9.0\,\text{V}$.
 
 ## Common misconception
 Many people think that current is used up in a resistor, so that the first resistor in a series connection would get the most current and the later ones less. But when $10\,\Omega$ and $20\,\Omega$ resistors are connected in series to a $6.0\,\text{V}$ battery, the same current of $0.20\,\text{A}$ passes through both. No charge is lost in a resistor; instead, the electrical energy of the charges is transformed into internal energy, and in a lamp also into light.
