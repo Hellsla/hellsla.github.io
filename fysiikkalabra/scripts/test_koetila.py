@@ -106,6 +106,12 @@ with sync_playwright() as p:
     expect("running: the words of the locked parts are not on the page", not re.search(r"Näytä ratkaisu|Vihje \d|Näytä mallivastaus", body), body[:200])
     t0 = secs(pg.inner_text(".kt-time"))
     expect("running: the clock counts down from the set's time", t0 is not None and 3590 <= t0 <= 3600, pg.inner_text(".kt-time"))
+    expect("running (40.5): no word on the clock (\"jäljellä\" is only its name), Tauko is a symbol named Tauko", re.fullmatch(r"\d+:\d\d", pg.inner_text(".kt-time")) and "jäljellä" in pg.get_attribute(".kt-time", "aria-label") and pg.inner_text(".kt-pause") == "" and pg.get_attribute(".kt-pause", "aria-label") == "Tauko" and pg.locator(".kt-pause svg[aria-hidden=true]").count() == 1)
+    expect("running (40.5): the breadcrumb and the Kuuntele bar are out of the way", all(not pg.locator(s).first.is_visible() for s in (".crumbs", ".toc-tools", ".ra-ui") if pg.locator(s).count()))
+    nn = pg.locator(".kt-bar .kt-n")
+    expect("running (40.5): one number per task in the bottom bar beside the clock, none answered, none current yet", nn.count() == 5 and pg.locator(".kt-n.is-answered").count() == 0 and pg.locator(".kt-n[aria-current]").count() == 0 and nn.first.bounding_box()["height"] >= 40, nn.count())
+    bb = pg.locator(".kt-bar").bounding_box()
+    expect("running (40.5): the bar is inside the window and the page has no sideways overflow", bb["x"] >= 0 and bb["x"] + bb["width"] <= 390.5 and pg.evaluate("() => document.documentElement.scrollWidth <= innerWidth"), bb)
     expect("running: the clock is a timer without a live region", pg.get_attribute(".kt-time", "role") == "timer" and pg.get_attribute(".kt-time", "aria-live") == "off" and pg.locator(".kt-bar [aria-live]:not([aria-live=off])").count() == 0)
     expect("running: one polite status, empty until a minute mark", pg.locator(".kt-live[role=status][aria-live=polite]").count() == 1 and (pg.text_content(".kt-live") or "").strip() == "")
     longs = pg.locator("[data-kt][data-unit] .kt-pick")
@@ -121,15 +127,16 @@ with sync_playwright() as p:
     pg.wait_for_timeout(700)
     pg.reload(); pg.wait_for_timeout(1200)
     t1 = secs(pg.inner_text(".kt-time"))
+    expect("40.5: answered tasks are filled in the bar (also after a reload), the task worked on is current, a number links to its card", pg.locator(".kt-n.is-answered").count() == 2 and pg.locator(".kt-n[aria-current]").count() == 1 and pg.get_attribute(".kt-n >> nth=0", "href").startswith("#"), pg.locator(".kt-n.is-answered").count())
     expect("a reload keeps the answers and the choice", pg.input_value('[data-kt="fy9-liike#potkulauta"] input[type=text]') == "22,5" and pg.locator('[data-kt="fy9-koe#testi-2"] input[type=radio]:checked').count() == 1
            and longs.nth(0).get_attribute("aria-pressed") == "true")
     expect("a reload does not restart the clock", t1 is not None and t1 < t0 and t0 - t1 < 15, (t0, t1))
     expect("the locks hold after the reload", pg.locator(LOCKED).count() == 0)
     pg.click(".kt-pause"); pg.wait_for_timeout(300)
     a = secs(pg.inner_text(".kt-time")); pg.wait_for_timeout(2300)
-    expect("Tauko stops the clock", secs(pg.inner_text(".kt-time")) == a and pg.inner_text(".kt-pause") == "Jatka")
+    expect("Tauko stops the clock", secs(pg.inner_text(".kt-time")) == a and pg.get_attribute(".kt-pause", "aria-label") == "Jatka" and pg.inner_text(".kt-pause") == "")
     pg.reload(); pg.wait_for_timeout(1000)
-    expect("a pause survives a reload", pg.inner_text(".kt-pause") == "Jatka" and secs(pg.inner_text(".kt-time")) == a)
+    expect("a pause survives a reload", pg.get_attribute(".kt-pause", "aria-label") == "Jatka" and secs(pg.inner_text(".kt-time")) == a)
     pg.click(".kt-pause"); pg.wait_for_timeout(2300)
     expect("Jatka starts it again", secs(pg.inner_text(".kt-time")) < a)
     pg.locator('[data-kt="fy9-liike#potkulauta"] input[type=text]').focus(); pg.wait_for_timeout(1500)
@@ -221,8 +228,21 @@ with sync_playwright() as p:
         pg.goto(BASE + f"{lang}/{OSA1}"); pg.wait_for_timeout(600)
         ok = pg.inner_text(".kt-go") == start
         pg.click(".kt-go"); pg.wait_for_timeout(1200)
-        expect(f"{lang}: the page starts, locks and counts", ok and pg.locator(LOCKED).count() == 0 and pg.inner_text(".kt-time").endswith(left) and not errs, (pg.inner_text(".kt-time"), errs))
+        expect(f"{lang}: the page starts, locks and counts", ok and pg.locator(LOCKED).count() == 0 and (pg.get_attribute(".kt-time", "aria-label") or "").endswith(left) and not errs, (pg.get_attribute(".kt-time", "aria-label"), errs))
         ctx.close()
+
+    # ---- 40.5 at phone widths: the bar (numbers, clock, symbol, Lopeta koe) stays in the window, the page does not widen, the last card is not under the bar ----
+    for w in (360, 390):
+        for page in (OSA1, OSA2):
+            ctx, pg, errs = fresh(w)
+            pg.goto(BASE + page); pg.click(".kt-go"); pg.wait_for_selector(".kt-bar"); pg.wait_for_timeout(900)
+            bb = pg.locator(".kt-bar").bounding_box(); btn = [pg.locator(s).bounding_box() for s in (".kt-pause", ".kt-end")]
+            pg.evaluate("() => window.scrollTo(0, document.body.scrollHeight)"); pg.wait_for_timeout(300)
+            last = pg.evaluate("() => { const c = [...document.querySelectorAll('#kt-tasks .activity')].pop().getBoundingClientRect().bottom; return c; }")
+            expect(f"{w} px {page[:-5]}: bar inside the window, buttons 40 px and inside, no sideways overflow, the last card ends above the bar",
+                   bb["x"] >= 0 and bb["x"] + bb["width"] <= w + .5 and all(b and b["height"] >= 40 and b["width"] >= 40 and b["x"] + b["width"] <= w for b in btn)
+                   and pg.evaluate("() => document.documentElement.scrollWidth <= innerWidth") and last <= bb["y"] + 1 and not errs, (w, bb, btn, last, errs))
+            ctx.close()
 
     # ---- nothing to store ----
     ctx, pg, errs = fresh()
