@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ba34272432781518
+CONTENT-HASH: db3869f444cb5c1c
 
 ## Blocking
 - none
@@ -8,13 +8,9 @@ CONTENT-HASH: ba34272432781518
 - none
 
 ## Checked
-- Scope: only the three new "Pysähdy ja mieti" blocks (delta, round 1). fi-stage-selita-390-2, theory-1280-1/2/3 (blocks closed), plus own 360 px captures of the three blocks with the answers opened (fi). Page width 360 px, no horizontal overflow.
-- Blocks render as a green-edged card with label, question and a closed "Vastaus"; opened answer shows the formula chain ($a_\text{n}$ row) and $m\tfrac{v^2}{r}$ cleanly, nothing clipped.
-- Placement: after the paragraph that supports each question; the bicycle calculation sits after the formula's justification and gives away nothing the exercises ask (6,0 m/s, 12 m used nowhere else).
-- Language, units as LaTeX, decimal comma/point and glossary terms are in order.
-
-## Vanhan sisällön löydökset
-- none noted
+- Delta round 1: contact-1 (captures #1-#12), fy5-4-fig-4-390, fig-6-390, fig-8-390, fig-9-390, fy5-4-intro-1280.
+- Figures are the teacher-approved pictures (hero, kaarre, muutos, nyppyla, valitse-a..d, virhe): labels are LaTeX and readable at 390 px, with nothing clipped or overlapping. Force red, acceleration orange and velocity blue are kept. The hero picture is clean and the subject sits in the middle third.
+- Changed sentence in the kaarre paragraph ("Jos tie on liukas tai vauhti on liian suuri, lepokitka ei riitä tähän"): fluent, correct case and terms (lepokitka, kitkavoima), no plain-text quantities, vectors as \overline. The layout is unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
