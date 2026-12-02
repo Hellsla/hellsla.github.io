@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 005874d2e1af224d
+CONTENT-HASH: 99e564128dd3d80c
 
 ## Blocking
 
 ## Polish
-- [Minor] OLD: nothing in the new boxes; inline \\tfrac fractions in answers are small but legible.
+- [Minor] sim legend — the removed note ("Purple: current. Green: charge level. Orange glow…") was the only colour key; the diagram is labelled, so nothing essential is lost, but the "How to use" box could name the colours.
 
 ## Checked
-batch delta review (round 2): the three "Stop and think" boxes (aside.stop-think) of fy6-9, rendered by me from a fresh build at 360 px with the answers opened (the lesson-folder captures predate the boxes): no clipping, no horizontal overflow (page width 360), no KaTeX error, decimal point and upright units correct, question and answer read clearly.
+- Delta review (sim.js note removed; three teacher-approved pictures swapped). Opened sim-390, sim-1280, top-390 (hero), contact-1 (hero, fig 1-2 pictures, figs 3-6, example start), fig-6-390.
+- Sim: layout intact at both widths, no gap where the note was, no clipping, KaTeX labels and units fine.
+- Hero, discharging/charging figure and energy-flow figure render cleanly; the energy figure is legible at 390 px.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

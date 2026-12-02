@@ -206,7 +206,7 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Koska vesi on $17\,{
 **Mallivastaus:** Mitkä tahansa kaksi perusteltuna:
 
 - *Kulutus on tasainen.* Rasitus, kylmä vesi ja jännitys lisäävät hengitystä, joten todellinen aika on usein lyhyempi.
-- *Koko aika vietetään $15{,}0\,\text{m}$:n syvyydessä.* Laskeutumisen ja nousun aikana paine on pienempi ja ilmaa kuluu vähemmän, joten tältä osin aika on pidempi.
+- *Koko aika vietetään $15{,}0\,\text{m}$:n syvyydessä.* Laskeutumisen aikana kuluu jo osa ilmasta, joten $15{,}0\,\text{m}$:n syvyydessä vietettävä aika on hieman laskettua lyhyempi (koko sukelluksen kesto voi olla pidempi).
 - *Lämpötila pysyy samana.* Säiliön ilma on veden lämpöistä, mutta kulutus $20\,\text{l/min}$ mitataan keuhkoissa ruumiinlämpöisenä. Lämmetessään sama ilmamäärä vie noin $10\,\%$ enemmän tilaa, joten yhteen minuuttiin kuluu vähemmän säiliön ilmaa ja aika on noin $10\,\%$ pidempi. Lisähuomio: hyvin suuressa paineessa ilma ei ole enää tarkasti ideaalikaasua, ja säiliössä on hieman vähemmän ilmaa kuin malli antaa. Tätä ei lukiossa vaadita.
 Laskettu aika on suuntaa antava arvio eikä takuu. Sukellus suunnitellaan niin, että ilmaa jää varaa, ja nousu aloitetaan mittarin lukeman eikä kellon perusteella.
 

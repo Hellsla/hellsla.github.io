@@ -5,6 +5,8 @@
   python scripts/figcat.py show <id>                one figure's catalog entry and the source code that draws it
   python scripts/figcat.py list [<COURSE>]          every figure of a course, one line each
   python scripts/figcat.py build [--check]          write docs/figures/catalog.json (CI: --check, exit 1 if stale)
+  python scripts/figcat.py build --gate [--out F]   CI: builds twice in two processes, writes no tracked file, exit 1 on a failure or a difference
+  (find/show/list use docs/figures/catalog.json as a cache, rebuilt when an input is newer; find --refresh rebuilds at once)
   python scripts/figcat.py render <id> [--lang en]  the SVG of one figure (what the page shows)
 
 Where figures come from (nothing here is a second source): `lessons/<COURSE>/<id>/figures.py` and
@@ -31,7 +33,7 @@ The source slice (source_slice) is the code that draws one figure: its FIGURES e
 of figures.py it uses. reviews.py hashes the slice of each figure a task refers to, so changing another figure in
 the same figures.py never stales that task, while changing this one's data or drawing does.
 """
-import ast, functools, hashlib, html, importlib.util, json, pathlib, re, sys
+import ast, functools, hashlib, html, importlib.util, json, os, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import courses, figimage, figlib, i18n
 
@@ -375,8 +377,43 @@ def dump(cat):
     return f'{{\n "about": {one(cat["about"])},\n "lessons": {{\n{les}\n }},\n "figures": [\n{figs}\n ]\n}}\n'
 
 
-def load():
-    return json.loads(CATALOG.read_text()) if CATALOG.is_file() else build()
+SKIP_DIRS = {"__pycache__", "review", "node_modules"}
+
+
+def _inputs_mtime():
+    """The newest modification time of anything build() reads: lessons, texts, assets, curriculum files and the scripts."""
+    newest = 0.0
+    for top in ("lessons", "content", "assets", "scripts", "lang"):
+        for dp, dns, fns in os.walk(ROOT / top):
+            dns[:] = [d for d in dns if d not in SKIP_DIRS and not d.startswith(("shots", "packet-"))]
+            for fn in fns:
+                try: newest = max(newest, os.stat(os.path.join(dp, fn)).st_mtime)
+                except OSError: pass
+    for f in ROOT.glob("*.json"):
+        newest = max(newest, f.stat().st_mtime)
+    return newest
+
+
+def _cache_fresh():
+    return CATALOG.is_file() and CATALOG.stat().st_mtime >= _inputs_mtime()
+
+
+def write_cache(text):
+    """Write the catalog next to its old place: temporary file, then os.replace, so a parallel reader or writer never sees half
+    of it (the content is the same, the last one wins). An unchanged file only gets a new modification time."""
+    try:
+        CATALOG.parent.mkdir(parents=True, exist_ok=True)
+        if CATALOG.is_file() and CATALOG.read_text() == text: os.utime(CATALOG, None); return
+        tmp = CATALOG.with_name(f"{CATALOG.name}.{os.getpid()}.tmp")
+        tmp.write_text(text); os.replace(tmp, CATALOG)
+    except OSError: pass   # a read-only tree: the build in memory is still right
+
+
+def load(refresh=False):
+    """The catalog. It is a cache of build(): rebuilt (about 20 s) when missing, older than any input, or refresh is set
+    (work queue 0h PR 1: the file will stop being tracked in PR 2, so a stale copy must never be read)."""
+    if not refresh and _cache_fresh(): return json.loads(CATALOG.read_text())
+    cat = build(); write_cache(dump(cat)); return cat
 
 
 # --- searching --------------------------------------------------------------------------------------------------
@@ -416,8 +453,22 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     opt = lambda k: a[a.index(k) + 1] if k in a else None
     if not a: sys.exit(__doc__)
-    cmd, rest = a[0], [x for i, x in enumerate(a[1:], 1) if not x.startswith("--") and not (i > 1 and a[i - 1] in ("--course", "--kind", "--lang"))]
-    if cmd == "build":
+    cmd, rest = a[0], [x for i, x in enumerate(a[1:], 1) if not x.startswith("--") and not (i > 1 and a[i - 1] in ("--course", "--kind", "--lang", "--out"))]
+    if cmd == "build" and "--gate" in a:   # no tracked file read or written: builds twice in memory, the bytes must be the same
+        import subprocess   # the second build runs in a fresh process, so no cache of the first one can make the two agree
+        first = dump(build())
+        import tempfile   # a file, not stdout: some figures.py print while they are imported
+        with tempfile.TemporaryDirectory() as td:
+            second = pathlib.Path(td) / "catalog.json"
+            r = subprocess.run([sys.executable, "-c", "import sys, pathlib, figcat; pathlib.Path(sys.argv[1]).write_text(figcat.dump(figcat.build()))", str(second)],
+                               capture_output=True, text=True, cwd=pathlib.Path(__file__).resolve().parent)
+            if r.returncode: sys.exit("the second figure catalog build failed:\n" + r.stderr[-2000:])
+            again = second.read_text()
+        if first != again: sys.exit("the figure catalog is not deterministic: two builds in two processes differ")
+        if opt("--out"):
+            out = pathlib.Path(opt("--out")); out.parent.mkdir(parents=True, exist_ok=True); out.write_text(first)
+        print(f"figure catalog builds and is deterministic: {len(json.loads(first)['figures'])} figures")
+    elif cmd == "build":
         text = dump(build())
         if "--check" in a:
             ok = CATALOG.is_file() and CATALOG.read_text() == text
@@ -425,6 +476,7 @@ if __name__ == "__main__":
         CATALOG.parent.mkdir(parents=True, exist_ok=True); CATALOG.write_text(text)
         print(f"wrote {CATALOG.relative_to(ROOT)}: {len(json.loads(text)['figures'])} figures")
     elif cmd in ("find", "list"):
+        if "--refresh" in a: load(refresh=True)
         res = find(rest if cmd == "find" else [], course=opt("--course") or (rest[0] if cmd == "list" and rest else None),
                    kind=opt("--kind"), reusable="--reusable" in a)
         print("\n".join(res) if res else "no figure matches"); print(f"({len(res)} figures)", file=sys.stderr)

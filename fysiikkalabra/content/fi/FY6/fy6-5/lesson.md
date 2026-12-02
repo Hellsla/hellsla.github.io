@@ -67,7 +67,7 @@ Se on likimain nolla. Johtimen resistanssi on häviävän pieni, joten potentiaa
 ### Kierros silmukassa: Kirchhoffin jännitelaki
 **Silmukka** on virtapiirin suljettu reitti, joka palaa lähtökohtaansa. Kun silmukka kierretään, potentiaali palaa samaan arvoon, josta lähdettiin. Siksi **potentiaalin nousujen ja laskujen summa silmukassa on nolla**. Tämä on Kirchhoffin jännitelaki. Yhden silmukan piirissä lähteen jännite on yhtä suuri kuin vastusten jännitteiden summa. Energian kannalta jännite kertoo, kuinka paljon energiaa yhtä varausyksikköä kohti muuttuu muodosta toiseen (luku *Virtapiiri, sähkövirta ja jännite*): varaus saa lähteessä energiaa ja luovuttaa saman määrän vastuksissa.
 
-Kuvan piirissä on kaksi silmukkaa, joista toinen kulkee vastuksen $R_2$ ja toinen vastuksen $R_3$ kautta. Kummassakin lähteen $9{,}0\,\text{V}$ jakautuu vastuksen $R_1$ jännitteeseen $3{,}0\,\text{V}$ ja haaran jännitteeseen $6{,}0\,\text{V}$. Siksi rinnakkaisten haarojen yli on sama jännite.
+Kuvan piirissä on kaksi silmukkaa, joista toinen kulkee vastuksen $R_2$ ja toinen vastuksen $R_3$ kautta. Kummassakin lähteen $9{,}0\,\text{V}$ jakautuu vastuksen $R_1$ jännitteeseen $3{,}0\,\text{V}$ ja haaran jännitteeseen $6{,}0\,\text{V}$. Molemmat haarat kytkeytyvät samojen kahden pisteen välille, joten rinnakkaisten haarojen yli on sama jännite.
 
 ### Lintu johdolla
 Linnun jalat ovat saman johtimen kahdessa kohdassa vain muutaman senttimetrin päässä toisistaan. Lintu on rinnakkainen haara jalkojen välissä olevalle johtimen pätkälle, jonka resistanssi on häviävän pieni. Siksi jalkojen välinen jännite on vain millivoltteja, ja Ohmin lain mukaan linnun kautta kulkee häviävän pieni virta. Virtalain mukaan lähes koko virta jatkaa siis johdinta pitkin. Linnun potentiaali maahan nähden on suuri, mutta vaara syntyisi vasta, jos se koskettaisi samalla toista johdinta tai pylvästä, joiden potentiaali on eri. Ihmiselle tilanne ei ole vertailukelpoinen: suurjännitejohtoa ei saa lähestyä, koska valokaari voi syntyä jo ilman kosketusta.
@@ -91,7 +91,7 @@ Kirchhoffin jännitelaki silmukalle:
 ```kaavat
 Kirchhoffin 2. laki :: \sum \Delta V = 0
 ```
-missä $\Delta V$ (V) on potentiaalin muutos silmukan kussakin osassa, kun silmukka kierretään kerran. Lähteessä miinusnavalta plusnavalle $\Delta V = +U$, vastuksessa virran suuntaan $\Delta V = -RI$ ja johtimessa $\Delta V = 0$. Yhden silmukan piirissä, jossa on kaksi vastusta, laki antaa $U - R_1 I - R_2 I = 0$ eli $U = R_1 I + R_2 I$.
+missä $\Delta V$ (V) on potentiaalin muutos silmukan kussakin osassa, kun silmukka kierretään kerran. Lähteessä miinusnavalta plusnavalle $\Delta V = +U$, vastuksessa virran suuntaan $\Delta V = -RI$, virtaa vastaan $\Delta V = +RI$ ja johtimessa $\Delta V = 0$. Yhden silmukan piirissä, jossa on kaksi vastusta, laki antaa $U - R_1 I - R_2 I = 0$ eli $U = R_1 I + R_2 I$.
 
 ```pysahdy
 Yhden silmukan piirissä vastukset ovat $R_1 = 20\,\Omega$ ja $R_2 = 10\,\Omega$. Kuinka monta kertaa suurempi on vastuksen $R_1$ jännite kuin vastuksen $R_2$ jännite ja miksi?
@@ -202,10 +202,10 @@ Kysytään pisteen $B$ potentiaalia $V_B$ ja virtaa $I_3$.
 ## Yleinen virhekäsitys
 Moni ajattelee, että vastus kuluttaa virtaa, joten virta olisi vastuksen jälkeen pienempi kuin ennen sitä. Vastus muuttaa sähköenergiaa sisäenergiaksi, mutta varauksia ei katoa: virtamittari näyttää vastuksen kummallakin puolella saman lukeman. Vastuksessa pienenee potentiaali, ei virta.
 
-Toinen yleinen virhe on käyttää haaran virran laskemisessa koko lähteen jännitettä. Jos $30\,\Omega$:n haaran virta laskettaisiin virheellisesti jännitteestä $9{,}0\,\text{V}$, saataisiin $0{,}30\,\text{A}$. Haaran todellinen jännite on kuitenkin $6{,}0\,\text{V}$, joten $I_2 = 0{,}20\,\text{A}$. Toisessa haarassa $I_3 = 6{,}0\,\text{V} : 60\,\Omega = 0{,}10\,\text{A}$. Kirchhoffin virtalaki toteutuu: $0{,}20\,\text{A} + 0{,}10\,\text{A} = 0{,}30\,\text{A}$. Kolmas virhe on ajatella, että jännite on jonkin kohdan ominaisuus: jännite on aina kahden kohdan välinen potentiaaliero.
+Toinen yleinen virhe on käyttää haaran virran laskemisessa koko lähteen jännitettä. Haaran todellinen jännite on pienempi, koska osa lähteen jännitteestä jää vastukselle $R_1$, joten haaran virta lasketaan aina haaran omasta jännitteestä. Tuloksen voi tarkistaa Kirchhoffin virtalailla: haarojen virtojen summa on yhtä suuri kuin lähteen virta. Kolmas virhe on ajatella, että jännite on jonkin kohdan ominaisuus: jännite on aina kahden kohdan välinen potentiaaliero.
 
 ## Tiivistelmä
 - Kirchhoffin virtalaki: haarautumispisteeseen tulevien virtojen summa on yhtä suuri kuin siitä lähtevien virtojen summa, koska varaus säilyy. Virta ei kulu vastuksessa.
 - Potentiaali $V$ on kohdan jännite nollakohtaan nähden. Jännite on potentiaaliero $U_{AB} = V_A - V_B$, eikä se riipu nollakohdan valinnasta.
 - Potentiaali nousee lähteessä miinusnavalta plusnavalle, laskee vastuksessa virran suuntaan $RI$:n verran ja pysyy johtimessa samana.
-- Kirchhoffin jännitelaki: silmukan potentiaalin muutosten summa on nolla, $\sum \Delta V = 0$. Siksi lähteen jännite jakautuu silmukan vastuksille, ja rinnakkaisten haarojen yli on sama jännite.
+- Kirchhoffin jännitelaki: silmukan potentiaalin muutosten summa on nolla, $\sum \Delta V = 0$. Yhden lähteen silmukassa lähteen jännite jakautuu silmukan vastuksille, ja rinnakkaisten haarojen yli on sama jännite.

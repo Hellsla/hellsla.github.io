@@ -132,3 +132,72 @@ Lista, jonka koordinaattori näytti (PR #927, kohta 37 vaihe 1, Opettajalle-sivu
 
 Opettajan vastaus sanatarkasti: "Hyväksyn 37".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-11-30 39–46, docs/hyvaksynnat.md`. Kohdat 39–46: kohta 37 (luonnos PR #927, toteutus jaetulla kaistalla). Tarkistus: suomenkieliset tekstit merkki merkiltä uusi-sarakkeen mukaiset (lihavointi on kohdan otsikko-osa; `?ratkaisut=1` on koodimuotoinen osoite); selkeä suomi ja englanti kuuluvat A1:een. Hyväksyntä kattaa uuden otsikon (yleinen UI-linja).
+
+### B 2026-12-01 klo 14.4x (Suomen aikaa), koordinaattorin chat
+
+Lista, jonka koordinaattori näytti:
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 47 | #985 | Sivupaneelitila (`html.tasks-split`, 1100 px:stä), jaettu: `templates/`, `site.css`, `scripts/check_layout.py` | Otsikon navigaatiolinkit piiloon sivunäkymässä; Edellinen/Seuraava vain nuolina (sanat aria-labelina); kielivalikko ei mene paneelin päälle; vaihepalkki kompaktina ("1/7 Pohdinta") eikä jää Kuuntele-painikkeen alle. Kuvat ennen ja jälkeen chatissa (fi 1280 px, FY4 ja FY8 luku 14) ja `docs/audits/sivupaneeli-otsikko/`. Ei uusia näkyviä tekstejä. |
+| 48 | #977 | FY9 selkeä suomi: fy9-sahkokentta, fy9-liike, fy9-aallot | Auditoinnin Major-korjaukset sellaisinaan kuin PR:ssä (kolme katselmoijaa PASS, kierros 2). |
+
+Opettajan vastaus sanatarkasti: "hyväksyn 985 ja hyväksyn 977".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 47–48, docs/hyvaksynnat.md`. Kattaa PR:ien sisällön sellaisena kuin se on hyväksyntähetkellä; myöhempi sisältömuutos tarvitsee uuden hyväksynnän.
+
+### B 2026-12-01 klo 19.1x (Suomen aikaa), koordinaattorin chat
+
+Kysymys, jonka koordinaattori esitti (kohta 2): "Saako FY9-tekijä tehdä #1002:lle (fy9-kaasut) 4. katselmointikierroksen? Korjaukset ovat valmiit ja kaikki katselmoijat PASS, mutta yksi ratkaisurivi (k = (100−50 kPa)/(400−200 K) = 0,25 kPa/K) leikkautuu puhelimessa 9 px. Korjaus jakaa rivin kahtia kolmella kielellä ja visual katsoo uudelleen." Kohta 1 oli kiintiökysymys.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 49 | #1002 | fy9-kaasut, s8 b ratkaisun "Sijoitus"-rivi (fi, en, fi-easy) | Neljäs katselmointikierros vain tähän: rivin jako kahtia, visual-katselmointi kolmella kielellä ja `round.py --finish`. Ei muita muutoksia. |
+
+Opettajan vastaus sanatarkasti: "25 left, may" (kohta 1: 25 % kiintiöstä jäljellä; kohta 2: may = lupa).
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 49, docs/hyvaksynnat.md`.
+
+### B 2026-12-01 klo 20.5x (Suomen aikaa), koordinaattorin chat
+
+Lista, jonka koordinaattori näytti:
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 50 | (uusi, jaettu) | Tehtäväkortin laajennuspainike (`site.css`/tehtäväkortti), havaittu FY1 (fy1-1, fy1-3, fy1-4, fy1-6) ja FY7 auditoinneissa | Jaetun korjauksen aloitus: painike ei saa peittää tehtävätekstin ensimmäistä riviä. Ei uusia näkyviä tekstejä. Ennen ja jälkeen -kuvat opettajalle ennen yhdistämistä (tämä kohta ei hyväksy kuvia). |
+| 51 | #1004:n jatko (FY1) | fy1-3 selkeä suomi, tehtäväsarja, L3-01 | Neljäs katselmointikierros: toleranssi 0,17 → 0,3 ja pyöristysteksti yhtenäiseksi fi/en/fi-easy. Ei muita muutoksia. |
+| — | — | en fy1-4: uusi "etsi virhe" -tehtävä kuvaajan esittämisestä | Ei hyväksytty. |
+
+Opettajan vastaus sanatarkasti: "1 kyllä 2 kyllä 3 ei".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 50–51, docs/hyvaksynnat.md`.
+
+### B 2026-12-01 klo 21.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti PR #1012:n kuvat chatissa (fy1-3 390 px ennen/jälkeen, fy7-5 1280 px sivupaneeli ennen/jälkeen; kaikki kuvat `docs/audits/laajennuspainike/`):
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 52 | #1012 | Tehtäväkortin laajennuspainike, jaettu (`templates/site.css`, `scripts/check_layout.py`, `scripts/test_check_layout.py`) | Otsikkorivi vähintään painikkeen korkuinen, jotta painike ei peitä tehtävätekstiä; uusi bigbtn-tarkistus. Kuvat sellaisinaan kuin PR:ssä. Ei uusia näkyviä tekstejä. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn 1012".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 52, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-01 klo 22.5x (Suomen aikaa), koordinaattorin chat
+
+Opettajan viesti (kuvakaappaus puhelimesta, https://ruukkilab.fi/fy2-2.html, Pohjatiedot-osio), sanatarkasti: "Voisiko linkit olla suoraan noissa teksteissä ei erillisinä? Moninkertainenko -> Kuinka moninkertainen."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 53 | #1007 (FY2 Minor, fy2-2) | `content/fi/FY2/fy2-2/lesson.md` rivi 121: "Moninkertainenko tankin energia on ruoan energiaan verrattuna?" | Muutos muotoon "Kuinka moninkertainen tankin energia on ruoan energiaan verrattuna?"; sama korjaus fi-easy-versioon, jos siinä on vastaava muoto. |
+| 54 | (uusi, jaettu) | Luvun alun Pohjatiedot-lista (`scripts/build.py`, `templates/`, kaikki kurssit ja kielet) | Linkki siirretään erillisestä "luku <otsikko>" -rivistä suoraan pohjatiedon tekstiin (teksti on linkki lukuun); erillinen rivi poistuu. Toteutuksen ennen ja jälkeen -kuvat opettajalle ennen yhdistämistä (tämä kohta ei hyväksy kuvia). |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 53–54, docs/hyvaksynnat.md`.
+
+### B 2026-12-01 klo 23.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti PR #1014:n kuvat chatissa (fy2-2 fi 390 px ennen/jälkeen; kaikki kuvat `docs/audits/pohjatiedot-linkit/`):
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 55 | #1014 (head 83d59d1) | Pohjatiedot-lista, jaettu (`scripts/inquiry.py` ym.) | Pohjatiedon teksti on linkki lukuun, erillinen "luku …" -rivi poistuu; jos lukua ei löydy, vanha muoto säilyy. Kuvat sellaisinaan kuin PR:ssä. Ei uusia näkyviä tekstejä. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn 1014".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 55, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.

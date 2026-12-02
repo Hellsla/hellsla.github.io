@@ -144,7 +144,9 @@ Yksikkö valitaan niin, että lukuarvo on helppo lukea. Luvussa *Fysiikka tietee
 Esimerkiksi vetyatomin halkaisija on $0{,}11\,\text{nm}$ ja protonin $1{,}7\,\text{fm}$. Yksikkö ei muuta kokoa, vain sen kirjoitustapaa. Astronominen yksikkö ja valovuosi eivät ole SI-yksiköitä, mutta ne on määritelty metreinä, joten ne voi aina muuntaa metreiksi.
 
 ### Merkitsevät numerot
-Lukuarvon **merkitsevät numerot** kertovat, kuinka tarkasti suure tunnetaan. Ensimmäisestä nollasta eroavasta numerosta alkaen kaikki numerot, myös desimaaliluvun loppunollat, ovat merkitseviä: $0{,}0250\,\text{m}$ on kolme merkitsevää numeroa ja $3{,}0\,\text{m}$ kaksi. Kymmenpotenssimuoto tekee tarkkuuden näkyväksi: $3{,}00\cdot10^{8}$ on kolme merkitsevää numeroa ja $3\cdot10^{8}$ yksi. Kokonaisluvun loppunollat ovat epäselviä: Kuun keskietäisyydestä $384\,400\,\text{km}$ ei näe, onko tarkkuus sata, kymmenen vai yksi kilometri. Kirjoita tarkkuus näkyviin kymmenpotenssimuodossa, esimerkiksi $3{,}844\cdot10^{5}\,\text{km}$ (neljä merkitsevää numeroa). Tämän kirjan tehtävissä tehtävän asettama aikaväli tai lukumäärä, kuten $10\,\text{min}$, on tarkka, mutta mitatun tai nimellisarvon loppunollat ovat merkitseviä: luvussa $230\,\text{V}$ on kolme merkitsevää numeroa.
+Lukuarvon **merkitsevät numerot** kertovat, kuinka tarkasti suure tunnetaan. Ensimmäisestä nollasta eroavasta numerosta alkaen kaikki numerot, myös desimaaliluvun loppunollat, ovat merkitseviä: $0{,}0250\,\text{m}$ on kolme merkitsevää numeroa ja $3{,}0\,\text{m}$ kaksi. Kymmenpotenssimuoto tekee tarkkuuden näkyväksi: $3{,}00\cdot10^{8}$ on kolme merkitsevää numeroa ja $3\cdot10^{8}$ yksi. Pelkässä kokonaisluvussa loppunollat voivat olla merkitseviä tai pelkkiä paikanvaraajia: luvusta $384\,400\,\text{km}$ ei näe, onko tarkkuus sata, kymmenen vai yksi kilometri. Kirjoita siksi tarkkuus näkyviin kymmenpotenssimuodossa, esimerkiksi $3{,}844\cdot10^{5}\,\text{km}$ (neljä merkitsevää numeroa).
+
+Tämän kirjan tehtävissä mitatun tai nimellisarvon loppunollat luetaan merkitseviksi, ellei tehtävä toisin sano: luvussa $230\,\text{V}$ on kolme merkitsevää numeroa. Tehtävän asettama aikaväli tai lukumäärä, kuten $10\,\text{min}$, on sen sijaan tarkka eikä rajoita tuloksen merkitseviä numeroita.
 
 Kertolaskun ja jakolaskun tulos annetaan niin monella merkitsevällä numerolla kuin epätarkimmassa tekijässä on. Pyöristys tehdään vasta lopuksi, ja tarkoilla luvuilla kuten muunnoskertoimella $1000$ ei ole rajoittavaa vaikutusta. Esimerkiksi $1{,}85\,\text{m}\cdot0{,}92\,\text{m} = 1{,}702\,\text{m}^2$ pyöristetään arvoon $1{,}7\,\text{m}^2$.
 
@@ -182,6 +184,11 @@ missä $t$ on valon kulkuaika, $s$ valon kulkema matka ja $$\begin{aligned} c &=
   <foreignObject x="230" y="307.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$= 1\,\text{AU}$</div></foreignObject>
   <foreignObject x="35" y="341.5" width="530" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{valon kulkuaika } t = 499\,\text{s} = 8{,}32\,\text{min}$</div></foreignObject>
 </svg>
+
+### Yksikkö kertoo kaavan oikeellisuuden
+Yksiköt kerrotaan ja jaetaan kuten lukuarvot, joten kaavan yksiköistä näkee, voiko kaava olla oikein. Kaavassa $s = ct$ oikean puolen yksikkö on $\text{m/s}\cdot\text{s} = \text{m}$. Se on pituuden yksikkö, ja vasemmalla puolella on matka $s$, joten yksiköt täsmäävät. Jos ajan laskisi kaavalla $t = cs$, yksiköksi tulisi $\text{m/s}\cdot\text{m} = \text{m}^2/\text{s}$, joka ei ole ajan yksikkö, eikä kaava voi olla oikein.
+
+Yksikkötarkastelu ei todista kaavaa oikeaksi, koska luku- ja muut kertoimet, kuten $2$ tai $\pi$, eivät näy yksiköistä. Se paljastaa kuitenkin monta virhettä ennen laskemista.
 
 ## Esimerkki
 Neptunuksen etäisyys Auringosta on keskimäärin $30{,}1\,\text{AU}$. Kuinka monta kilometriä se on kymmenpotenssimuodossa, ja kuinka monta tuntia valolla kestää kulkea Auringosta Neptunukseen? Käytä arvoja $1\,\text{AU} = 1{,}496\cdot10^{8}\,\text{km}$ ja $c = 2{,}998\cdot10^{5}\,\text{km/s}$.

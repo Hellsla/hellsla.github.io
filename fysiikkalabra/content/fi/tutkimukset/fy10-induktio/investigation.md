@@ -39,7 +39,7 @@ Magneetin liikkuessa jännite muuttuu koko ajan, joten ”jännitteen suuruus”
 
 ## Teoriaa lyhyesti
 
-Sähkömagneettista induktiota käsitellään tarkemmin moduulissa FY7, jonka sivut eivät ole vielä valmiina. Tätä tutkimusta varten tarvitset vain seuraavat asiat.
+Sähkömagneettista induktiota käsitellään tarkemmin moduulissa FY7. Tätä tutkimusta varten tarvitset vain seuraavat asiat.
 
 **Magneettivuo** $\Phi$ kuvaa, kuinka paljon magneettikenttää kulkee käämin yhden kierroksen läpi. Kun tasainen magneettikenttä $B$ on kohtisuorassa kierroksen tasoa vastaan, $\Phi = BA$, missä $A$ on kierroksen pinta-ala. Vuon yksikkö on weber, $1\,\text{Wb} = 1\,\text{T} \cdot \text{m}^2$. Kun magneetti lähestyy käämiä, yhä enemmän sen kenttää kulkee kierrosten läpi, joten vuo kasvaa.
 
@@ -58,7 +58,7 @@ Sähkömagneettista induktiota käsitellään tarkemmin moduulissa FY7, jonka si
 e = -N\frac{\Delta\Phi}{\Delta t}
 ```
 
-missä $e$ on indusoitunut jännite, $N$ käämin kierrosluku ja $\dfrac{\Delta\Phi}{\Delta t}$ yhden kierroksen läpi kulkevan vuon muutosnopeus. Jos vuo ei muutu, jännitettä ei synny, vaikka magneetti olisi käämin sisällä. Kun vuo kasvaa, $\Delta\Phi$ on positiivinen, ja kun vuo pienenee, negatiivinen. Siksi jännitteen etumerkki on eri silloin, kun vuo kasvaa, kuin silloin, kun se pienenee. Miinusmerkki kertoo jännitteen suunnan **Lenzin lain** mukaan: indusoitunut jännite pyrkii synnyttämään virran, joka vastustaa vuon muutosta.
+missä $e$ on indusoitunut jännite (kuvissa ja tehtävissä sama suure on $U$), $N$ käämin kierrosluku ja $\dfrac{\Delta\Phi}{\Delta t}$ yhden kierroksen läpi kulkevan vuon muutosnopeus. Jos vuo ei muutu, jännitettä ei synny, vaikka magneetti olisi käämin sisällä. Kun vuo kasvaa, $\Delta\Phi$ on positiivinen, ja kun vuo pienenee, negatiivinen. Siksi jännitteen etumerkki on eri silloin, kun vuo kasvaa, kuin silloin, kun se pienenee. Miinusmerkki kertoo jännitteen suunnan **Lenzin lain** mukaan: indusoitunut jännite pyrkii synnyttämään virran, joka vastustaa vuon muutosta.
 
 Jännitemittarin ja jänniteanturin resistanssi on hyvin suuri, tyypillisesti megaohmeja, eli paljon suurempi kuin käämin resistanssi. Siksi ne ottavat piiristä hyvin pientä virtaa. Silloin mittari näyttää käytännössä indusoituneen jännitteen, ja käämin virta ei juuri jarruta magneettia.
 
@@ -80,6 +80,8 @@ U_\text{max} = c\,v
 missä $c$ on vakio, joka riippuu magneetista ja käämistä. Malli olettaa, että magneetti, sen asento ja käämi pysyvät samoina, magneetti lähtee levosta, ilmanvastus ja kitka ovat pieniä ja piirissä kulkee hyvin pieni virta. Pätevätkö malli ja sen oletukset, selviää vasta mittaamalla.
 
 Jos tutkit **kierroslukua**, induktiolaki antaa saman vuon muutoksen jokaiselle kierrokselle, kun magneetti ja sen nopeus pysyvät samoina ja käämit ovat samankokoisia. Mieti itse, mitä laki silloin ennustaa huippuarvolle.
+
+Induktiolain voi kirjoittaa myös muotoon $e\,\Delta t = -N\Delta\Phi$. Jos jännite pysyy lyhyen ajan $\Delta t$ lähes samana, tulo $e\,\Delta t$ on jännitteen ja ajan kuvaajan kapean kaistaleen pinta-ala. Kaistaleiden pinta-alojen summa on siis $N$ kertaa vuon kokonaismuutos.
 :::
 
 ## Suunnittele
@@ -133,7 +135,7 @@ Voit käyttää esimerkiksi kahta tällaista taulukkoa, toista huippuarvoille ja
 
 Laske keskiarvot $\bar{U}_\text{max}$ ja $\bar{S}$ sekä nopeus $v = \sqrt{2gh}$ omiin sarakkeisiinsa mitattujen oikealle puolelle.
 
-Säädä näytteenottotaajuus niin suureksi, että yksi pulssi koostuu ainakin kymmenistä mittauspisteistä. Lue huippuarvo ensimmäisestä pulssista itseisarvona ohjelman lukutyökalulla tai datataulukosta. Jos käämi on kytketty toisin päin, ensimmäinen pulssi on negatiivinen, ja ohjelman suurimman arvon työkalu löytää silloin toisen pulssin huipun, joka riippuu magneetin nopeudesta käämistä lähtiessä. Pinta-alan saat Graphical Analysis Prossa, kun valitset kuvaajasta välin ensimmäisen pulssin alusta siihen kohtaan, jossa jännite vaihtaa merkkiä, ja näytät valitun välin pinta-alan eli integraalin. Kirjaa pinta-ala itseisarvona.
+Säädä näytteenottotaajuus niin suureksi, että yksi pulssi koostuu ainakin kymmenistä mittauspisteistä. Lue huippuarvo ensimmäisestä pulssista itseisarvona ohjelman lukutyökalulla tai datataulukosta. Jos käämi on kytketty toisin päin, ensimmäinen pulssi on negatiivinen. Ohjelman suurimman arvon työkalu löytää silloin toisen pulssin huipun, joka riippuu magneetin nopeudesta käämistä lähtiessä. Pinta-alan saat Graphical Analysis Prossa, kun valitset kuvaajasta välin ensimmäisen pulssin alusta siihen kohtaan, jossa jännite vaihtaa merkkiä, ja näytät valitun välin pinta-alan eli integraalin. Kirjaa pinta-ala itseisarvona.
 :::
 
 Muista mittausepävarmuus: kirjaa, kuinka tarkasti luet tutkimasi tekijän arvon ja miten paljon huippuarvo ja pinta-ala vaihtelevat toistojen välillä. [[apua:fy1-3|Mittausepävarmuuden arvioiminen]]
@@ -156,8 +158,27 @@ Vastaa ja perustele vastauksesi induktiolain avulla:
 Vastaa lisäksi: asettuvatko huippuarvon pisteet suoralle? Kulkeeko suora origon kautta? Mikä on kulmakertoimen fysikaalinen merkitys ja yksikkö?
 :::
 
+
+Kuvaajan sovitukseen ja pulssin pinta-alan laskemiseen käytä Graphical Analysis Pro -ohjelmaa. Ruukkilabran ohjeet: [[ohje:tvt-suoran-sovitus|Suoran sovittaminen]], [[ohje:tvt-kulmakerroin|Kulmakertoimen tulkinta]] ja [[ohje:tvt-taulukkolaskenta|Taulukko ja lasketut sarakkeet]].
+
+## Epävarmuus ja luotettavuus
+
+Ilmoita jokaisen mittauspisteen huippuarvo ja pinta-ala epävarmuuksineen, ja ilmoita sovituksen tulos, esimerkiksi kulmakerroin, epävarmuuksineen ja yksikköineen. Perustele, miten arvioit epävarmuudet.
+
 ::: tuki O OO
-Tarkista vastauksesi tästä. Alla on mallikuvaaja, joka on laskettu magneetille, joka putoaa vapaasti lyhyen käämin läpi. Se ei ole mittaus.
+Epävarmuudet voit arvioida esimerkiksi näin:
+
+- **Toistot.** Laske kunkin korkeuden huippuarvoista keskiarvo $\bar{U}_\text{max}$ ja arvioi epävarmuus vaihteluvälin puolikkaana: $\Delta U_\text{max} = \dfrac{U_\text{suurin} - U_\text{pienin}}{2}$. Pinta-alalle samoin.
+- **Nopeus.** Kun $v = \sqrt{2gh}$, nopeuden suhteellinen epävarmuus on puolet korkeuden suhteellisesta epävarmuudesta: $\dfrac{\Delta v}{v} = \dfrac{1}{2} \cdot \dfrac{\Delta h}{h}$.
+- **Kulmakerroin.** Käytä sovitusohjelman ilmoittamaa kulmakertoimen keskivirhettä tai piirrä jyrkin ja loivin pisteisiin sopiva suora ja ota epävarmuudeksi niiden kulmakertoimien erotuksen puolikas.
+
+Pyöristä epävarmuus yhteen merkitsevään numeroon ja tulos samaan desimaaliin.
+:::
+
+Pohdi sitten luotettavuutta konkreettisesti: mitkä olivat suurimmat epävarmuuden lähteet, olivatko ne satunnaisia vai systemaattisia, ja mihin suuntaan ne olisivat muuttaneet tulosta? Pohdi erityisesti, tallentuiko pulssin huippu kokonaan ja pysyivätkö vakioina pidettävät tekijät todella samoina. Miten parantaisit mittausta?
+
+::: tuki O OO
+Kirjoita ensin omat vastauksesi kysymyksiin 1–3. Tarkista vastauksesi tästä. Alla on mallikuvaaja, joka on laskettu magneetille, joka putoaa vapaasti lyhyen käämin läpi. Se ei ole mittaus.
 
 <svg data-fig="pulse" viewBox="0 0 600 360" role="img" aria-label="Mallikuvaaja: indusoitunut jännite U ajan t funktiona, kun magneetti putoaa käämin läpi. Ensin jännite kasvaa huippuarvoon U max ja palaa nollaan, kun magneetti tulee käämiin. Sitten jännite vaihtaa merkkiä, kun magneetti lähtee käämistä, ja tämä toinen pulssi on korkeampi ja kapeampi. Ensimmäisen pulssin ja aika-akselin väliin jäävä pinta-ala on merkitty kirjaimella S. Kuvaajassa ei ole mittauspisteitä." style="max-width:100%;font-size:24px">
   <line x1="89" y1="200" x2="484" y2="200" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -181,24 +202,6 @@ Kun magneetti tulee käämiin, vuo kasvaa, ja kun se lähtee, vuo pienenee. Siks
 Induktiolaista seuraa, että pulssin pinta-ala on $S = N\Delta\Phi$, missä $\Delta\Phi$ on vuon kokonaismuutos koko pulssin aikana, keskimäärin yhtä kierrosta kohti. Pinta-ala kertoo siis, kuinka paljon vuo muuttuu, ja huippuarvo, kuinka nopeasti se muuttuu. Vertaa tätä omiin kuvaajiisi. Jos tuloksesi poikkeavat, mieti, mitkä mallin oletukset eivät mittauksessasi täyttyneet.
 :::
 
-Kuvaajan sovitukseen ja pulssin pinta-alan laskemiseen käytä Graphical Analysis Pro -ohjelmaa. Ruukkilabran ohjeet: [[ohje:tvt-suoran-sovitus|Suoran sovittaminen]], [[ohje:tvt-kulmakerroin|Kulmakertoimen tulkinta]] ja [[ohje:tvt-taulukkolaskenta|Taulukko ja lasketut sarakkeet]].
-
-## Epävarmuus ja luotettavuus
-
-Ilmoita jokaisen mittauspisteen huippuarvo ja pinta-ala epävarmuuksineen, ja ilmoita sovituksen tulos, esimerkiksi kulmakerroin, epävarmuuksineen ja yksikköineen. Perustele, miten arvioit epävarmuudet.
-
-::: tuki O OO
-Epävarmuudet voit arvioida esimerkiksi näin:
-
-- **Toistot.** Laske kunkin korkeuden huippuarvoista keskiarvo $\bar{U}_\text{max}$ ja arvioi epävarmuus vaihteluvälin puolikkaana: $\Delta U_\text{max} = \dfrac{U_\text{suurin} - U_\text{pienin}}{2}$. Pinta-alalle samoin.
-- **Nopeus.** Kun $v = \sqrt{2gh}$, nopeuden suhteellinen epävarmuus on puolet korkeuden suhteellisesta epävarmuudesta: $\dfrac{\Delta v}{v} = \dfrac{1}{2} \cdot \dfrac{\Delta h}{h}$.
-- **Kulmakerroin.** Käytä sovitusohjelman ilmoittamaa kulmakertoimen keskivirhettä tai piirrä jyrkin ja loivin pisteisiin sopiva suora ja ota epävarmuudeksi niiden kulmakertoimien erotuksen puolikas.
-
-Pyöristä epävarmuus yhteen merkitsevään numeroon ja tulos samaan desimaaliin.
-:::
-
-Pohdi sitten luotettavuutta konkreettisesti: mitkä olivat suurimmat epävarmuuden lähteet, olivatko ne satunnaisia vai systemaattisia, ja mihin suuntaan ne olisivat muuttaneet tulosta? Pohdi erityisesti, tallentuiko pulssin huippu kokonaan ja pysyivätkö vakioina pidettävät tekijät todella samoina. Miten parantaisit mittausta?
-
 ## Johtopäätökset
 
 Vastaa tutkimuskysymykseen mittaustesi perusteella: miten huippuarvo ja pinta-ala riippuvat tutkimastasi tekijästä? Viittaa kuvaajiin, esimerkiksi ”kuvaajasta 1 nähdään, että …”. Perustele induktiolain avulla, miksi huippuarvo ja pinta-ala käyttäytyvät niin kuin mittasit. Vertaa tuloksia ennusteisiisi: mikä osui oikeaan ja mikä ei?
@@ -214,6 +217,8 @@ Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kai
 - **Luotettavuus:** konkreettiset epävarmuuden lähteet ja niiden vaikutuksen suunta.
 
 ## Laajennus: käämin kierrosluku
+
+Laajennus on valinnainen: tee se vasta, kun päämittaus ja sen raportti ovat valmiit ja aikaa on jäljellä. Itsenäisessä työtavassa se kuuluu työhösi.
 
 Tutki, miten huippuarvo ja pinta-ala riippuvat käämin kierrosluvusta $N$. Ennusta ensin riippuvuudet, mittaa ne usealla käämillä ja esitä tulokset kuvaajina. Vahvistavatko tulokset ennusteesi?
 
