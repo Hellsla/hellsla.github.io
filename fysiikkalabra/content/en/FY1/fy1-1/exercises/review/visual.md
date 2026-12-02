@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b9c63226fe777121
+CONTENT-HASH: 1b97c23add0385c7
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md L2-07 — "reading precision $0.5\,\text{mm}$" appears next to a scale division of $1\,\text{mm}$ without saying how the two relate. for science: check that the wording is clear (half a division = reading precision).
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- delta (one sentence in the L2-07 model answer, numbers category): opened review/shots/fy1-1-open-exercises-L2-1280-7.png (captures current for this hash) and L3-1280-7 as a layout sample.
+- The changed sentence renders cleanly: $0.5\,\text{mm}$ and $0.25\,\text{mm}$ in KaTeX with thin space and upright units, the paragraph wraps normally, the Formula/Substitution/Answer/Reasonableness blocks around it are intact, no clipping or overflow. No figures in the delta.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 5
