@@ -63,7 +63,7 @@
         {
           "text": "Gray mittaa absorboitunutta energiaa massaa kohti. Sievert painottaa sitä säteilylajin ja kudoksen mukaan.",
           "correct": true,
-          "feedback": "Oikein. Absorboitunut annos $D = \\tfrac{E}{m}$ on fysikaalinen suure. Ekvivalenttiannoksessa se kerrotaan säteilyn painotuskertoimella $w_\\text{R}$. Efektiivisessä annoksessa se kerrotaan vielä kudoksen painotuskertoimella $w_\\text{T}$. Siksi sievert kuvaa terveysriskiä."
+          "feedback": "Oikein. Absorboitunut annos $D = \\tfrac{E}{m}$ on fysikaalinen suure. Ekvivalenttiannoksessa se kerrotaan säteilyn painotuskertoimella $w_\\text{R}$. Efektiivisessä annoksessa se kerrotaan vielä kudoksen painotuskertoimella $w_\\text{T}$. Siksi sievert kuvaa keskimääräistä pitkän aikavälin terveysriskiä."
         },
         {
           "text": "Gray kuvaa vain gammasäteilyä ja sievert vain alfasäteilyä, koska säteilylajit absorboituvat eri tavalla.",
@@ -103,7 +103,7 @@
       "level": 2,
       "core": true,
       "text": "Gammasäteilyn lähteen annosnopeus on $1{,}0\\,\\text{m}$:n etäisyydellä $150\\,\\mu\\text{Sv/h}$. Huoltoasentaja työskentelee $2{,}5\\,\\text{m}$:n päässä lähteestä. Kuinka kauan hän voi työskennellä, ennen kuin hänen annoksensa on $100\\,\\mu\\text{Sv}$? Anna vastaus tunteina.",
-      "answer": 4.2,
+      "answer": 4.1,
       "unit": "h",
       "tolerance": 0.02
     },
@@ -298,7 +298,7 @@
         "model",
         "reasoning"
       ],
-      "answer": 59,
+      "answer": 58,
       "unit": "Bq/m³",
       "tolerance": 0.02,
       "data": {
@@ -335,7 +335,7 @@
         "data",
         "model"
       ],
-      "answer": 2.4,
+      "answer": 2.3,
       "unit": "h",
       "tolerance": 0.04,
       "data": {
