@@ -487,6 +487,7 @@
     "tf_is_false": "Epätosi",
     "order_right_place": "Oikea sija: {{n}}",
     "palautus_download": "Lataa kaikki ratkaisut",
+    "palautus_download_short": "Ratkaisut",
     "palautus_return": "Palauta",
     "palautus_busy": "Tallennetaan ja kootaan ratkaisuja…",
     "palautus_done_link": "Palauta ladattu tiedosto Palauta-napista oman ryhmäsi lomakkeella.",
