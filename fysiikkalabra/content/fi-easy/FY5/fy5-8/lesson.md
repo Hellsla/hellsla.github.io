@@ -114,7 +114,7 @@ Valitaan $x$-akselin origo kohtaan, jossa jousi on lepopituudessaan. Luku $x$ on
 ```kaavat
 harmoninen voima :: F = -kx
 ```
-missä $F$ on jousen voima kappaleeseen ($\text{N}$), $x$ jousen venymä tai puristuma lepopituudesta ($\text{m}$) ja $k$ jousen **jousivakio** ($\text{N/m}$). Miinusmerkki kertoo suunnan: voima on aina poikkeaman vastainen. Kun $x > 0$, $F < 0$. Kun $x < 0$, $F > 0$. Voiman suuruus on $k|x|$. Jousivakio kertoo, kuinka jäykkä jousi on. Se kertoo, montako newtonia voimaa tarvitaan yhtä venymämetriä kohti. Auton jousituksen jousella jousivakio voi olla kymmeniä kilonewtoneita metriä kohti. Lelun jousella se on vain muutama newton metriä kohti. Vaakasuorassa jousessa lepopituuden kohta on myös kappaleen tasapainoasema. Silloin poikkeama tasapainoasemasta on $x$. Laki pätee vain, kun jousta ei venytetä eikä puristeta liikaa.
+missä $F$ on jousen voima kappaleeseen ($\text{N}$), $x$ jousen venymä tai puristuma lepopituudesta ($\text{m}$) ja $k$ jousen **jousivakio** ($\text{N/m}$). Miinusmerkki kertoo suunnan: voima on aina poikkeaman vastainen. Kun $x > 0$, $F < 0$. Kun $x < 0$, $F > 0$. Voiman suuruus on $k|x|$. Jousivakio kertoo, kuinka jäykkä jousi on. Se kertoo, montako newtonia voimaa tarvitaan, kun jousta venytetään yhden metrin. Auton jousituksen jousella jousivakio voi olla kymmeniä kilonewtoneita metriä kohti. Lelun jousella se on vain muutama newton metriä kohti. Vaakasuorassa jousessa lepopituuden kohta on myös kappaleen tasapainoasema. Silloin poikkeama tasapainoasemasta on $x$. Laki pätee vain, kun jousta ei venytetä eikä puristeta liikaa.
 
 ```pysahdy
 Jousen voiman $x$-komponentti on positiivinen. Onko jousi silloin venynyt vai puristunut?

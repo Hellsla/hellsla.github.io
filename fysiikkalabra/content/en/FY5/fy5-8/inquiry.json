@@ -372,7 +372,7 @@
         },
         {
           "text": "The force of the spring $\\overline{F}_1$ should point down, because the spring stretches downwards.",
-          "feedback": "A stretched spring pulls the object towards its equilibrium position, that is up, opposite to the extension. $\\overline{F}_1$ is correct. The error is the force $\\overline{F}_2$, which acts on the spring and not on the object."
+          "feedback": "A stretched spring pulls the object towards the position where the spring has its rest length, that is up, opposite to the extension. $\\overline{F}_1$ is correct. The error is the force $\\overline{F}_2$, which acts on the spring and not on the object."
         },
         {
           "text": "The force of the spring $\\overline{F}_1$ should be twice as long as the weight.",
