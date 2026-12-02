@@ -15,7 +15,7 @@
    "id": "hook",
    "stage": "herata",
    "type": "hook",
-   "text": "A fusion plasma is about $1.5 \\cdot 10^{8}\\ \\text{K}$ hot. No material can touch it: even tungsten, the metal with the highest melting point, melts at about $3400\\ ^\\circ\\text{C}$, and a plasma that touches a wall cools down at once. So the plasma must float inside its vessel without touching anything. In the previous unit you learnt that a plasma is made of free ions and electrons. Charged particles feel magnetic forces.",
+   "text": "A fusion plasma is about $1.5 \\cdot 10^{8}\\ \\text{K}$ hot. No material can touch it: even tungsten, the metal with the highest melting point, melts at about $3400\\ ^\\circ\\text{C}$, and a plasma that touches a wall cools down at once. So the plasma must float inside its vessel without touching anything. In the previous unit you learnt that a plasma is made of free ions and electrons.",
    "question": "How could a magnetic field, which you cannot see or touch, keep millions of degrees away from the walls?"
   },
   {
@@ -90,7 +90,7 @@
     {
      "text": "Those moving mostly across the field lines (large $\\theta$).",
      "correct": true,
-     "feedback": "The model values support this: with this mirror, protons with $\\theta \\geq 30^\\circ$ are trapped and those with smaller angles escape. In the stronger field more of the motion turns into circling, and the motion along the field stops and reverses."
+     "feedback": "The model values support this: with this mirror, protons with $\\theta > 30^\\circ$ are trapped and those with smaller angles escape. In the stronger field more of the motion turns into circling, and the motion along the field stops and reverses."
     },
     {
      "text": "All of them, because the field at the ends is so strong.",
@@ -107,7 +107,7 @@
    "stage": "tutki",
    "type": "sim",
    "text": "One charged particle in a magnetic field. Choose the view, the particle, its speed and the field, and watch the orbit. The blue arrow is the velocity, the red one the force.",
-   "howto": "*View: Uniform field* shows $\\overline{B}$ perpendicular to the page (⊗ into, ⊙ out of it): the particle circles. The checkbox *Electric field* adds a field $\\overline{E}$ in the page: the centre of the circle then drifts sideways, the same way for ions and electrons. Such drifts push the plasma outward in a ring (see the theory). *View: Field along the particle* shows the field from the side: the pitch angle $\\theta$ sets how much of the velocity is along the field; tick *Magnetic mirror* to make the field stronger at both ends. The canvas says how long one grid square is and how much time is slowed down. *Playback* changes only the animation speed.",
+   "howto": "*View: Uniform field* shows $\\overline{B}$ perpendicular to the page (\u2297 into, \u2299 out of it): the particle circles. The checkbox *Electric field* adds a field $\\overline{E}$ in the page: the centre of the circle then drifts sideways, the same way for ions and electrons. Such drifts push the plasma outward in a ring (see the theory). *View: Field along the particle* shows the field from the side: the pitch angle $\\theta$ sets how much of the velocity is along the field; tick *Magnetic mirror* to make the field stronger at both ends. The canvas says how long one grid square is and how much time is slowed down. *Playback* changes only the animation speed.",
    "model": "One particle only, with no collisions and no other particles; a real plasma has billions of interacting particles in every cubic millimetre. The particle is non-relativistic (the fastest speed in the simulation, $10^{7}\\ \\text{m/s}$, is $3.3\\ \\%$ of the speed of light). The uniform field is exact. In the mirror the field grows from $B_0$ in the middle to $B_{\\max} = 4B_0$ at the ends, and the motion is computed with the guiding-centre model, which conserves the magnetic moment $m v_{\\perp}^2 / (2B)$. All readings are model values, not measurements.",
    "calc": "$r = mv_{\\perp}/(|q|B)$ and $T = 2\\pi m/(|q|B)$ with CODATA masses (proton $1.673 \\cdot 10^{-27}\\ \\text{kg}$, deuteron $3.344 \\cdot 10^{-27}\\ \\text{kg}$, alpha particle $6.645 \\cdot 10^{-27}\\ \\text{kg}$ with $q = 2e$, electron $9.109 \\cdot 10^{-31}\\ \\text{kg}$) and $e = 1.602 \\cdot 10^{-19}\\ \\text{C}$. In the side view $v_{\\parallel} = v\\cos\\theta$ and $v_{\\perp} = v\\sin\\theta$. The mirror ratio is $B_{\\max} : B_0 = 4$."
   },
@@ -134,7 +134,7 @@
     "v": "speed v (m/s)",
     "particle": "particle",
     "view": "view",
-    "pitch": "θ (degrees)"
+    "pitch": "\u03b8 (degrees)"
    },
    "values": {
     "particle": {
@@ -189,7 +189,7 @@
     "v": "speed v (m/s)",
     "particle": "particle",
     "view": "view",
-    "pitch": "θ (degrees)"
+    "pitch": "\u03b8 (degrees)"
    },
    "values": {
     "particle": {
@@ -239,7 +239,7 @@
     "v": "speed v (m/s)",
     "particle": "particle",
     "view": "view",
-    "pitch": "θ (degrees)"
+    "pitch": "\u03b8 (degrees)"
    },
    "values": {
     "particle": {
@@ -292,7 +292,7 @@
    "id": "lang-conclusion",
    "stage": "tutki",
    "type": "text",
-   "text": "<div class=\"wordbank\"><h4>Word bank</h4><p>magnetic field · magnetic force · radius · period · inversely proportional · pitch angle · along / across the field · trapped · reflected · to escape · loss cone</p></div>\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>When we doubled the field, the radius …</li><li>The period did not depend on …</li><li>Protons with a pitch angle of … were …, whereas …</li><li>The evidence suggests that a magnetic field can hold particles across …, but not along …</li><li>I agree / disagree, because …</li></ul></div>"
+   "text": "<div class=\"wordbank\"><h4>Word bank</h4><p>magnetic field \u00b7 magnetic force \u00b7 radius \u00b7 period \u00b7 inversely proportional \u00b7 pitch angle \u00b7 along / across the field \u00b7 trapped \u00b7 reflected \u00b7 to escape \u00b7 loss cone</p></div>\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>When we doubled the field, the radius \u2026</li><li>When we doubled the field, the period \u2026</li><li>Protons with a pitch angle of \u2026 were \u2026, whereas \u2026</li><li>The evidence suggests that a magnetic field can hold particles across \u2026, but not along \u2026</li><li>I agree / disagree, because \u2026</li></ul></div>"
   },
   {
    "id": "conclusion",
@@ -361,8 +361,8 @@
    "id": "alpha-task",
    "stage": "sovella",
    "type": "numeric",
-   "title": "Apply: can the plasma hold its alpha particles?",
-   "prompt": "Each deuterium–tritium reaction makes an alpha particle (a helium-4 nucleus) with a kinetic energy of $3.5\\ \\text{MeV}$. Its mass is $6.645 \\cdot 10^{-27}\\ \\text{kg}$ and its charge $2e$. Calculate the radius of its circle in ITER's field $B = 5.3\\ \\text{T}$, assuming that it moves perpendicular to the field. Give the answer in centimetres.",
+   "title": "Can the plasma hold its alpha particles?",
+   "prompt": "Each deuterium\u2013tritium reaction makes an alpha particle (a helium-4 nucleus) with a kinetic energy of $3.5\\ \\text{MeV}$. Its mass is $6.645 \\cdot 10^{-27}\\ \\text{kg}$ and its charge $2e$. Calculate the radius of its circle in ITER's field $B = 5.3\\ \\text{T}$, assuming that it moves perpendicular to the field. Give the answer in centimetres.",
    "answer": 5.08,
    "unit": "$\\text{cm}$",
    "tolerance": 0.03,
@@ -384,12 +384,38 @@
    "solution": "**Given:** ${E_\\text{k} = 3.5\\ \\text{MeV}}$, ${m = 6.645 \\cdot 10^{-27}\\ \\text{kg}}$, ${|q| = 2e = 2 \\cdot 1.602 \\cdot 10^{-19}\\ \\text{C}}$, ${B = 5.3\\ \\text{T}}$, velocity perpendicular to the field\n\n**Asked:** the radius $r$ of the circle, in centimetres\n\n**Principle:** The magnetic force is the centripetal force, so $r = mv/(|q|B)$. The speed comes from the kinetic energy; the speed is far below the speed of light (about $4\\ \\%$), so $E_\\text{k} = \\frac{1}{2}mv^2$ is accurate enough.\n\n**Formula:**\n\n$$v = \\sqrt{\\frac{2E_\\text{k}}{m}}, \\qquad r = \\frac{m v}{|q| B}$$\n\n**Unit conversions:**\n\n$$\\begin{aligned} E_\\text{k} &= 3.5 \\cdot 10^{6} \\cdot 1.602 \\cdot 10^{-19}\\ \\text{J} \\\\ &= 5.607 \\cdot 10^{-13}\\ \\text{J} \\end{aligned}$$\n\n**Substitution:**\n\n$$\\begin{aligned} v &= \\sqrt{\\frac{2 \\cdot 5.607 \\cdot 10^{-13}\\ \\text{J}}{6.645 \\cdot 10^{-27}\\ \\text{kg}}} \\\\ &= 1.299 \\cdot 10^{7}\\ \\text{m/s} \\\\[6pt] r &= \\frac{6.645 \\cdot 10^{-27}\\ \\text{kg} \\cdot 1.299 \\cdot 10^{7}\\ \\text{m/s}}{3.204 \\cdot 10^{-19}\\ \\text{C} \\cdot 5.3\\ \\text{T}} \\\\ &= 5.08 \\cdot 10^{-2}\\ \\text{m} \\\\ &= 5.08\\ \\text{cm} \\end{aligned}$$\n\n**Answer:** $r \\approx 5.1\\ \\text{cm}$, two significant figures as in the energy and the field.\n\n**Reasonableness:** The alpha particle has about $340$ times the energy of the deuteron in the worked example ($mv^2/2 = 1.67 \\cdot 10^{-15}\\ \\text{J} \\approx 10\\ \\text{keV}$), but its circle is still only about $5\\ \\text{cm}$, small compared with ITER's plasma, which is about $4\\ \\text{m}$ across. So the field can hold the alpha particles long enough for them to give their energy to the plasma by collisions, which keeps the plasma hot."
   },
   {
+   "id": "mirror-task",
+   "stage": "sovella",
+   "type": "numeric",
+   "title": "How wide is the loss cone?",
+   "prompt": "A magnetic mirror has the field $B_0 = 0.50\\ \\text{T}$ in the middle and $B_{\\max} = 4.5\\ \\text{T}$ at its ends. Calculate the pitch angle $\\theta$ at the edge of the loss cone, using the mirror condition $\\sin^2\\theta \\geq B_0/B_{\\max}$. Particles with a smaller angle escape. A proton starts in the middle with $\\theta = 25^\\circ$. Give the angle of the loss cone in degrees; then decide whether the proton escapes.",
+   "answer": 19.5,
+   "unit": "$^\\circ$",
+   "tolerance": 0.02,
+   "hints": [
+    "At the edge of the loss cone the condition is an equality: $\\sin^2\\theta = B_0/B_{\\max}$.",
+    "Here $B_{\\max}/B_0 = 9$, so $\\sin^2\\theta = 1/9$. Take the square root before you use the inverse sine.",
+    "Compare the pitch angle of the proton, $25^\\circ$, with the angle you found."
+   ],
+   "mistakes": [
+    {
+     "value": 6.38,
+     "feedback": "You took the inverse sine of $B_0/B_{\\max}$ without the square root. The condition has $\\sin^2\\theta$, so first $\\sin\\theta = \\sqrt{B_0/B_{\\max}}$."
+    },
+    {
+     "value": 70.5,
+     "feedback": "You found the angle from the cosine instead of the sine. The pitch angle is measured from the field line, and the condition has $\\sin^2\\theta$."
+    }
+   ],
+   "solution": "**Given:** ${B_0 = 0.50\\ \\text{T}}$, ${B_{\\max} = 4.5\\ \\text{T}}$, the proton's pitch angle ${\\theta = 25^\\circ}$\n\n**Asked:** the pitch angle $\\theta_\\text{c}$ at the edge of the loss cone, and whether the proton escapes\n\n**Principle:** The magnetic force does no work, so the speed stays the same and $v_{\\parallel} = v\\cos\\theta$ shrinks as the field grows. A particle is reflected if its pitch angle satisfies $\\sin^2\\theta \\geq B_0/B_{\\max}$. At the edge of the loss cone the condition is an equality.\n\n**Formula:**\n\n$$\\sin^2\\theta_\\text{c} = \\frac{B_0}{B_{\\max}} \\quad\\Rightarrow\\quad \\theta_\\text{c} = \\arcsin\\sqrt{\\frac{B_0}{B_{\\max}}}$$\n\n**Unit conversions:** None: only the ratio of the two fields matters, and the tesla cancels.\n\n**Substitution:**\n\n$$\\begin{aligned} \\theta_\\text{c} &= \\arcsin\\sqrt{\\frac{0.50\\ \\text{T}}{4.5\\ \\text{T}}} \\\\ &= \\arcsin\\sqrt{0.111} \\\\ &= \\arcsin 0.333 \\\\ &= 19.5^\\circ \\end{aligned}$$\n\n**Answer:** $\\theta_\\text{c} \\approx 19.5^\\circ$. The proton has $\\theta = 25^\\circ > 19.5^\\circ$, so it is outside the loss cone and is reflected: it does not escape. Check: $\\sin^2 25^\\circ = 0.179 \\geq 0.111$. Three significant figures, as in the data.\n\n**Reasonableness:** A stronger mirror ratio makes the loss cone narrower. For $B_{\\max}/B_0 = 4$ the same formula gives $30^\\circ$, the value in the figure of the mirror; for the ratio $9$ the angle is smaller, as it should be. The angle is also between $0^\\circ$ and $90^\\circ$."
+  },
+  {
    "id": "find-error",
    "stage": "sovella",
    "type": "choice",
    "title": "Find the error",
    "optional": true,
-   "prompt": "A student writes: “An electron and a proton move at the same speed perpendicular to the same field. The electron has the same charge, so it moves on a circle of the same size, only the other way round.” What is wrong?",
+   "prompt": "A student writes: \u201cAn electron and a proton move at the same speed perpendicular to the same field. The electron has the same charge, so it moves on a circle of the same size, only the other way round.\u201d What is wrong?",
    "choices": [
     {
      "text": "The electron's circle is 1836 times smaller, not larger.",
@@ -415,7 +441,7 @@
    "stage": "sovella",
    "type": "theory",
    "sections": [
-    "Yleinen virhekäsitys"
+    "Yleinen virhek\u00e4sitys"
    ]
   },
   {
@@ -449,7 +475,7 @@
    "stage": "tarkista",
    "type": "choice",
    "title": "2. Representation: the direction of the force",
-   "prompt": "An **electron** moves up the page across a magnetic field that points out of the page (⊙). In which direction is the magnetic force on it at that moment?",
+   "prompt": "An **electron** moves up the page across a magnetic field that points out of the page (\u2299). In which direction is the magnetic force on it at that moment?",
    "choices": [
     {
      "text": "To the right, at right angles to its velocity.",
@@ -500,14 +526,14 @@
    "id": "lang-explain",
    "stage": "tarkista",
    "type": "text",
-   "text": "<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>Charged particles circle around …, but they can move freely …</li><li>A straight field has … , so …</li><li>That is why fusion machines are shaped like …</li><li>However, in a ring the field is …, which makes …</li><li>One limitation of the one-particle model is …</li></ul></div>"
+   "text": "<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>Charged particles circle around \u2026, but they can move freely \u2026</li><li>A straight field has \u2026 , so \u2026</li><li>That is why fusion machines are shaped like \u2026</li><li>However, in a ring the field is \u2026, which makes \u2026</li><li>One limitation of the one-particle model is \u2026</li></ul></div>"
   },
   {
    "id": "check-explain",
    "stage": "tarkista",
    "type": "explain",
    "title": "4. Explain: why a ring?",
-   "prompt": "A younger student asks: “Why are fusion machines shaped like a doughnut and not like a long tube?” Answer in four or five sentences. Mention what a magnetic field does to a charged particle, why a tube does not work, and one problem that remains in the ring.",
+   "prompt": "A younger student asks: \u201cWhy are fusion machines shaped like a doughnut and not like a long tube?\u201d Answer in four or five sentences. Mention what a magnetic field does to a charged particle, why a tube does not work, and one problem that remains in the ring.",
    "model": "A charged particle in a magnetic field circles around a field line, so the field holds it across the field lines, but it can still slide freely along them. In a long tube the field lines end, so particles that move along them leak out at the ends, even with magnetic mirrors, because of the loss cone. Bending the tube into a ring closes the field lines, so there are no ends. However, in a ring the field is stronger on the inside than on the outside, so ions and electrons drift apart and the plasma is pushed outward. That is why the field lines must also be twisted.",
    "criteria": [
     "The answer says that particles circle around field lines but move freely along them.",
@@ -521,14 +547,15 @@
    "stage": "tarkista",
    "type": "theory",
    "sections": [
-    "Tiivistelmä"
+    "Tiivistelm\u00e4"
    ]
   },
   {
    "id": "french-corner",
    "stage": "tarkista",
    "type": "text",
-   "text": "<div class=\"french-corner\"><h4>Le coin français</h4><p>The magnetic field is <span lang=\"fr\">le champ magnétique</span>, and a fusion machine shaped like a ring is <span lang=\"fr\">un tore</span>. Many words are almost the same as in English. Listen, repeat, and then say the last sentence to your partner. In the hints, capitals show the stressed syllable, and <em>õ</em>, <em>ã</em> and <em>ẽ</em> are nasal vowels: the air goes through the nose and no <em>n</em> is heard.</p></div>\n\n<div class=\"fx\" data-fx=\"say\" id=\"fx-mc-french\"><script type=\"application/json\">{\"lang\": \"fr-FR\", \"title\": \"Le coin français: fields and particles\", \"phrases\": [{\"fr\": \"le champ magnétique\", \"en\": \"the magnetic field\", \"tip\": \"*lö šã ma-nje-TIK*: *{fr}champ{/fr}* has a nasal vowel and a silent *p*; *{fr}gn{/fr}* is the Finnish *nj*.\"}, {\"fr\": \"une particule chargée\", \"en\": \"a charged particle\", \"tip\": \"*yn par-ti-KYL šar-ŽE*: the *u* is the Finnish *y*, and *{fr}g{/fr}* before *e* (*ž*) sounds like the *s* in English *measure*.\"}, {\"fr\": \"un tore\", \"en\": \"a torus (a ring shape)\", \"tip\": \"*ẽ TOR*: the *r* is made at the back of the throat.\"}, {\"fr\": \"la force\", \"en\": \"the force\", \"tip\": \"*la FORS*: the same word as in English.\"}, {\"fr\": \"Le champ magnétique guide les particules.\", \"en\": \"The magnetic field guides the particles.\", \"tip\": \"*lö šã ma-nje-TIK GID le par-ti-KYL*: *{fr}gu{/fr}* before *i* is a hard *g*, as in Finnish *gorilla*.\"}]}</script></div>"
+   "text": "<div class=\"french-corner\"><h4>Le coin fran\u00e7ais</h4><p>The magnetic field is <span lang=\"fr\">le champ magn\u00e9tique</span>, and a fusion machine shaped like a ring is <span lang=\"fr\">un tore</span>. Many words are almost the same as in English. Listen, repeat, and then say the last sentence to your partner. In the hints, capitals show the stressed syllable, and <em>\u00f5</em>, <em>\u00e3</em> and <em>\u1ebd</em> are nasal vowels: the air goes through the nose and no <em>n</em> is heard.</p></div>\n\n<div class=\"fx\" data-fx=\"say\" id=\"fx-mc-french\"><script type=\"application/json\">{\"lang\": \"fr-FR\", \"title\": \"Le coin fran\u00e7ais: fields and particles\", \"phrases\": [{\"fr\": \"le champ magn\u00e9tique\", \"en\": \"the magnetic field\", \"tip\": \"*l\u00f6 \u0161\u00e3 ma-nje-TIK*: *{fr}champ{/fr}* has a nasal vowel and a silent *p*; *{fr}gn{/fr}* is the Finnish *nj*.\"}, {\"fr\": \"une particule charg\u00e9e\", \"en\": \"a charged particle\", \"tip\": \"*yn par-ti-KYL \u0161ar-\u017dE*: the *u* is the Finnish *y*, and *{fr}g{/fr}* before *e* (*\u017e*) sounds like the *s* in English *measure*.\"}, {\"fr\": \"un tore\", \"en\": \"a torus (a ring shape)\", \"tip\": \"*\u1ebd TOR*: the *r* is made at the back of the throat.\"}, {\"fr\": \"la force\", \"en\": \"the force\", \"tip\": \"*la FORS*: the same word as in English.\"}, {\"fr\": \"Le champ magn\u00e9tique guide les particules.\", \"en\": \"The magnetic field guides the particles.\", \"tip\": \"*l\u00f6 \u0161\u00e3 ma-nje-TIK GID le par-ti-KYL*: *{fr}gu{/fr}* before *i* is a hard *g*, as in Finnish *gorilla*.\"}]}</script></div>",
+   "optional": true
   }
  ]
 }

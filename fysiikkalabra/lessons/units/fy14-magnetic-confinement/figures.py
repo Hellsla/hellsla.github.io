@@ -13,6 +13,7 @@ figlib.set_language({}, ".")
 V_COL, F_COL, B_COL = "#1971c2", "#c92a2a", "#2b8a3e"
 PLASMA, PLASMA_LIGHT = "#e64980", "#fcc2d7"
 ION = "#c2255c"
+PITCH = 40      # pitch angle of the particle drawn in the mirror figure: it turns back where B = B0 / sin^2(40°) ≈ 2.4 B0
 
 
 def otimes(f, x, y, r=9, col=B_COL):
@@ -84,19 +85,19 @@ def lorentz():
     # bottom point
     bx, by = cx, cy + r
     f.arrow(bx, by, bx + 104, by, V_COL, 4, 16); f.tex(bx + 108, by + 2, r"\overline{v}", "start", color=V_COL, bg=True)
-    f.arrow(bx, by, bx, by - 80, F_COL, 4, 16); f.tex(bx + 10, by - 60, r"\overline{F}", "start", color=F_COL, bg=True)
+    f.arrow(bx, by, bx, by - 80, F_COL, 4, 16); f.tex(bx - 10, by - 60, r"\overline{F}", "end", color=F_COL, bg=True)
     f.circle(bx, by, 11, ION, WHITE, 2); f.tex(bx, by, r"+", "middle", color=WHITE, size=20)
     # right point
     rx, ry = cx + r, cy
     f.arrow(rx, ry, rx, ry - 104, V_COL, 4, 16); f.tex(rx + 18, ry - 96, r"\overline{v}", "start", color=V_COL, bg=True)
-    f.arrow(rx, ry, rx - 80, ry, F_COL, 4, 16); f.tex(rx - 60, ry + 26, r"\overline{F}", "middle", color=F_COL, bg=True)
+    f.arrow(rx, ry, rx - 80, ry, F_COL, 4, 16); f.tex(rx - 60, ry - 28, r"\overline{F}", "middle", color=F_COL, bg=True)
     f.circle(rx, ry, 11, ION, WHITE, 2); f.tex(rx, ry, r"+", "middle", color=WHITE, size=20)
     # direction of motion
     a0, a1 = math.radians(200), math.radians(250)
     f.path(f"M{n(cx + (r + 22) * math.cos(a1))},{n(cy + (r + 22) * math.sin(a1))} A{r + 22},{r + 22} 0 0 0 {n(cx + (r + 22) * math.cos(a0))},{n(cy + (r + 22) * math.sin(a0))}", stroke=INK, w=2.5)
     ex, ey = cx + (r + 22) * math.cos(a0), cy + (r + 22) * math.sin(a0)
     f.path(f"M{n(ex - 9)},{n(ey - 12)} L{n(ex)},{n(ey + 4)} L{n(ex + 9)},{n(ey - 10)} Z", INK)
-    f.rect(6, 8, 190, 88, WHITE, RULE, 2, 8)
+    f.rect(6, 8, 140, 88, WHITE, RULE, 2, 8)
     otimes(f, 28, 32, 9)
     f.tex(44, 32, r"\overline{B}\ \text{into}", "start", color=B_COL)
     f.tex(20, 70, r"\text{the page}", "start", color=B_COL)
@@ -128,31 +129,31 @@ def mirror():
     f.tex(xm - L, 40, r"B_{\max}", "middle")
     f.tex(xm + L, 40, r"B_{\max}", "middle")
     f.tex(xm, 40, r"B_0", "middle")
-    # the helical path: its radius shrinks as 1/sqrt(B) and it turns back where B = B0 / sin^2(55°)
-    xr = xm + L * math.sqrt((1 / math.sin(math.radians(55)) ** 2 - 1) / 3)
+    # the helical path: its radius shrinks as 1/sqrt(B) and it turns back where B = B0 / sin^2(PITCH)
+    xr = xm + L * math.sqrt((1 / math.sin(math.radians(PITCH)) ** 2 - 1) / 3)
     x_start, N, turns = xm - 190, 400, 9
     pts = []
     for i in range(N + 1):
         t_ = i / N
         xc = x_start + (xr - x_start) * math.sin(t_ * math.pi / 2)      # slows down towards the turning point
         a = t_ * 2 * math.pi * turns
-        pts.append((xc + 13 * math.sin(a), y0 + 46 * w(xc) * math.cos(a)))
+        pts.append((xc + 13 * w(xc) * math.sin(a), y0 + 46 * w(xc) * math.cos(a)))
     f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts), stroke=INK, w=2, extra='stroke-opacity="0.75"')
     f.arrow(xr + 6, y0 - 70, xr - 34, y0 - 70, INK, 2.5, 12)
     f.tex(xr - 14, y0 - 92, r"\text{turns back}", "middle", bg=True)
     # velocity components at the middle
     px, py = pts[round(3 / turns * N)]                               # the third turn: under it the band is widest
-    th = math.radians(55); vl = 80
+    th = math.radians(PITCH); vl = 90
     tx, ty = px + vl * math.cos(th), py + vl * math.sin(th)
     # the parts drawn from the particle: v_perp straight down, then v_par along the field to the tip of v
     f.line(px, py, px, ty, V_COL, 2.5, "7 5"); f.line(px, ty, tx - 2, ty, V_COL, 2.5, "7 5")
     f.arrow(px, py, tx, ty, V_COL, 4, 15)
     f.circle(px, py, 8, ION, WHITE, 2)
     f.tex(tx + 10, ty - 4, r"\overline{v}", "start", color=V_COL)
-    f.tex(px + vl * math.cos(th) / 2, ty + 24, r"v_{\parallel}", "middle", color=V_COL)
+    f.tex(px + vl * math.cos(th) / 2, ty + 20, r"v_{\parallel}", "middle", color=V_COL)
     f.tex(px - 10, (py + ty) / 2 + 8, r"v_{\perp}", "end", color=V_COL)
     # θ between the velocity and the field: a short dashed line along the field at the particle, the arc from it to v
-    f.line(px + 10, py, px + 58, py, B_COL, 1.5, "5 4")
+    f.line(px + 10, py, px + 58, py, MUTED, 1.5, "5 4")
     f.path(f"M{n(px + 34)},{n(py)} A34,34 0 0 1 {n(px + 34 * math.cos(th))},{n(py + 34 * math.sin(th))}", stroke=INK, w=2)
     f.tex(px + 50 * math.cos(th / 2) + 4, py + 50 * math.sin(th / 2), r"\theta", "middle")
     f.tex(xm, 416, r"B_{\max} = 4B_0\text{: reflected if } \sin^2\theta \geq B_0 / B_{\max}", "middle")
@@ -192,8 +193,6 @@ def torus():
     f.tex(cx, cy + 14, r"\text{stronger}", "middle", color=B_COL)
     f.tex(cx + 168, cy - 18, r"B", "start", color=B_COL)
     f.tex(cx + 168, cy + 14, r"\text{weaker}", "start", color=B_COL)
-    f.tex(cx + 168, cy + 56, r"\text{coils far apart}", "start")
-    f.tex(cx + 168, cy + 88, r"\text{outside}", "start")
     f.tex(300, 580, r"\text{a ring: no ends}", "middle")
     return f.svg()
 

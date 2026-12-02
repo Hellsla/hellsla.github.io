@@ -101,7 +101,7 @@ The force is always **perpendicular** both to $\overline{v}$ and to $\overline{B
   <foreignObject x="408" y="307.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
   <line x1="300" y1="320" x2="300" y2="255" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M300,240 L307,256 L293,256 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="310" y="245.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <foreignObject x="257" y="245.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
   <circle cx="300" cy="320" r="11" fill="#c2255c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="291" y="308" width="18" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px;color:#ffffff">$+$</div></foreignObject>
   <line x1="420" y1="200" x2="420" y2="111" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
@@ -109,12 +109,12 @@ The force is always **perpendicular** both to $\overline{v}$ and to $\overline{B
   <foreignObject x="438" y="89.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
   <line x1="420" y1="200" x2="355" y2="200" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M340,200 L356,193 L356,207 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="343.5" y="211.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <foreignObject x="343.5" y="157.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
   <circle cx="420" cy="200" r="11" fill="#c2255c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="411" y="188" width="18" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px;color:#ffffff">$+$</div></foreignObject>
   <path d="M251.5,66.5 A142,142 0 0 0 166.5,151.5" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
   <path d="M157.5,139.5 L166.5,155.5 L175.5,141.5 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <rect x="6" y="8" width="190" height="88" rx="8" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
+  <rect x="6" y="8" width="140" height="88" rx="8" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
   <circle cx="28" cy="32" r="9" fill="#ffffff" stroke="#2b8a3e" stroke-width="2.2"/>
   <line x1="22" y1="26" x2="34" y2="38" stroke="#2b8a3e" stroke-width="2.2" stroke-linecap="butt"/>
   <line x1="22" y1="38" x2="34" y2="26" stroke="#2b8a3e" stroke-width="2.2" stroke-linecap="butt"/>
@@ -144,7 +144,7 @@ The radius $r$ is called the **gyroradius**. A stronger field gives a smaller ci
 
 Usually the velocity has a part along the field, $v_{\parallel} = v\cos\theta$, and a part across it, $v_{\perp} = v\sin\theta$. The angle $\theta$ is the **pitch angle**. The field does not affect $v_{\parallel}$, so the particle circles *around* a field line and slides *along* it: its path is a **helix**. The particle is tied to its field line, but it can run freely along it.
 
-In a **magnetic mirror** the field is stronger at both ends. As a particle moves into the stronger field, more of its motion turns into circling and $v_{\parallel}$ shrinks. If $v_{\parallel}$ reaches zero, the particle turns back. The condition for this is below: $B_0$ is the field in the middle and $B_{\max}$ the field at the ends.
+In a **magnetic mirror** the field is stronger at both ends. As a particle moves into the stronger field, more of its motion turns into circling. The field lines crowd together towards the ends, so the magnetic force has a small component *backwards* along the field. The speed stays the same, so $v_{\perp}$ grows while $v_{\parallel}$ shrinks. If $v_{\parallel}$ reaches zero, the particle turns back. The condition for this is below: $B_0$ is the field in the middle and $B_{\max}$ the field at the ends.
 
 ```latex
 \sin^2\theta \geq \frac{B_0}{B_{\max}}
@@ -157,11 +157,11 @@ Particles with smaller pitch angles, inside the **loss cone**, escape through th
   <foreignObject x="33.5" y="25.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$B_{\max}$</div></foreignObject>
   <foreignObject x="533.5" y="25.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$B_{\max}$</div></foreignObject>
   <foreignObject x="283.5" y="25.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$B_0$</div></foreignObject>
-  <foreignObject x="327" y="119.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{turns back}$</div></foreignObject>
-  <foreignObject x="310.5" y="317" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
-  <foreignObject x="261" y="345" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$v_{\parallel}$</div></foreignObject>
-  <foreignObject x="211.5" y="296" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$v_{\perp}$</div></foreignObject>
-  <foreignObject x="293" y="278.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\theta$</div></foreignObject>
+  <foreignObject x="398" y="119.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{turns back}$</div></foreignObject>
+  <foreignObject x="369" y="311" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="308" y="335" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$v_{\parallel}$</div></foreignObject>
+  <foreignObject x="247" y="294.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$v_{\perp}$</div></foreignObject>
+  <foreignObject x="331" y="274.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\theta$</div></foreignObject>
   <foreignObject x="127.5" y="401.5" width="345" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$B_{\max} = 4B_0\text{: reflected if } \sin^2\theta \geq B_0 / B_{\max}$</div></foreignObject>
 </svg>
 
@@ -171,19 +171,23 @@ Why does $v_{\parallel}$ shrink when a particle moves into a stronger field?
 The magnetic force does no work, so the kinetic energy stays the same. More of the motion turns into circling around the field line, and less is left for sliding along it.
 ```
 
-The Earth's magnetic field is a natural mirror: it traps charged particles in the radiation belts, where they bounce between the north and the south. Particles that do reach the upper air near the poles make the northern lights.
+The Earth's magnetic field is a natural mirror: it traps charged particles in the radiation belts, where they bounce between the north and the south. Charged particles that stream down the field lines near the poles make the northern lights.
 
 ## Why a ring, and why it is still hard {Torus}
 
 A straight field always has ends, and every particle with $v_{\parallel} \neq 0$ eventually leaks out. Bending the field into a ring, a **torus**, closes the field lines, so there are no ends.
 
-<svg data-fig="torus" viewBox="0 0 600 300" role="img" aria-label="Two diagrams. Left: a straight tube with coils around it; green field lines run along it and out of both open ends, and particles spiralling along the field lines escape through the ends. Right: the same coils bent into a ring, seen from above; the green field lines go round and round and close on themselves, so there are no ends to escape through." style="max-width:100%;font-size:24px">
+<svg data-fig="torus" viewBox="0 0 600 600" role="img" aria-label="Two diagrams, one above the other. Top: a straight tube with eight coils around it; green field lines run along it and out of both open ends, and two particles spiral along the field line out of the ends, so they escape. Bottom: the same coils bent into a ring, seen from above; the green field lines go round and round and close on themselves, so there are no ends. The coils are packed closer together on the inside of the ring than on the outside, so the field B is stronger on the inside and weaker on the outside." style="max-width:100%;font-size:24px">
   <image href="pics/fy14/fy14-magnetic-confinement-torus.webp" x="12.3" y="0" width="588.2" height="302.7" preserveAspectRatio="none"/>
-  <foreignObject x="8.5" y="269.5" width="283" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{open ends: particles leak}$</div></foreignObject>
-  <foreignObject x="371" y="269.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{a ring: no ends}$</div></foreignObject>
+  <foreignObject x="158.5" y="197.5" width="283" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{open ends: particles leak}$</div></foreignObject>
+  <foreignObject x="180" y="362.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$B$</div></foreignObject>
+  <foreignObject x="136" y="394.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\text{stronger}$</div></foreignObject>
+  <foreignObject x="358" y="362.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$B$</div></foreignObject>
+  <foreignObject x="358" y="394.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\text{weaker}$</div></foreignObject>
+  <foreignObject x="221" y="565.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{a ring: no ends}$</div></foreignObject>
 </svg>
 
-But in a ring the coils are closer together on the inside, so the field is **stronger near the centre and weaker on the outside**, and the field lines are curved. A circling particle then **drifts** slowly across the field: ions one way, electrons the other. The charges separate, an electric field forms, and the whole plasma drifts outward into the wall. The cure is to **twist** the field lines, which is the topic of the chapter *From Early Machines to Modern Reactors*.
+But in a ring the coils are closer together on the inside, so the field is **stronger near the centre and weaker on the outside**, and the field lines are curved. A circling particle then **drifts** slowly across the field: in a curved, non-uniform field ions and electrons drift in opposite directions. The charges separate, and the electric field this makes pushes both kinds of particle outwards through the $\overline{E} \times \overline{B}$ drift, so the whole plasma drifts into the wall. The cure is to **twist** the field lines, which is the topic of the chapter *From Early Machines to Modern Reactors*.
 
 ## One particle is not a plasma {Collective}
 
@@ -213,7 +217,7 @@ T &= \frac{2 \pi m}{|q| B}
 
 <!-- vaihe -->
 
-**Unit conversions:** All quantities are in SI units. $1\ \text{T} = 1\ \text{kg}/(\text{C} \cdot \text{s})$, so $\text{kg} \cdot (\text{m/s}) : (\text{C} \cdot \text{T}) = \text{m}$.
+**Unit conversions:** All quantities are in SI units. $1\ \text{T} = 1\ \text{kg}/(\text{C} \cdot \text{s})$, so $\dfrac{\text{kg} \cdot \text{m/s}}{\text{C} \cdot \text{T}} = \text{m}$.
 
 <!-- vaihe -->
 
@@ -234,11 +238,11 @@ T &= \frac{2 \pi \cdot 3.344 \cdot 10^{-27}\ \text{kg}}{1.602 \cdot 10^{-19}\ \t
 
 <!-- vaihe -->
 
-**Reasonableness:** The deuteron circles about 38 million times a second on a circle of only a few millimetres, tiny compared with a plasma about $2\ \text{m}$ across. Check with $T = 2\pi r / v$: $2\pi \cdot 4.17 \cdot 10^{-3}\ \text{m} : 1.0 \cdot 10^{6}\ \text{m/s} = 2.62 \cdot 10^{-8}\ \text{s}$. You can test the result in the simulation: deuteron, $v = 1.0 \cdot 10^{6}\ \text{m/s}$, $B = 5.0\ \text{T}$.
+**Reasonableness:** The deuteron circles about 38 million times a second on a circle of only a few millimetres, tiny compared with a plasma a few metres across. Check with $T = 2\pi r / v$: $T = \dfrac{2\pi \cdot 4.17 \cdot 10^{-3}\ \text{m}}{1.0 \cdot 10^{6}\ \text{m/s}} = 2.62 \cdot 10^{-8}\ \text{s}$. You can test the result in the simulation: deuteron, $v = 1.0 \cdot 10^{6}\ \text{m/s}$, $B = 5.0\ \text{T}$.
 
 ## Common misconception
 
-"The magnetic field pushes the particles towards the centre of the machine." It does not. The force on each particle points to the centre of its own small circle, not to the centre of the plasma. A magnetic field cannot stop motion *along* the field lines at all, and it holds particles *across* the field lines only because they circle around them. That is why the shape of the field lines matters so much: closed (a torus), twisted, and without ends.
+"The magnetic field pushes the particles towards the centre of the machine." It does not. The force on each particle points to the centre of its own small circle, not to the centre of the plasma. A uniform magnetic field cannot stop motion *along* the field lines; only a field that grows stronger, as in a mirror, can turn some particles back, and never those in the loss cone. A field holds particles *across* the field lines only because they circle around them. That is why the shape of the field lines matters so much: closed (a torus), twisted, and without ends.
 
 A second mistake is to think that the magnetic force speeds the particles up or heats them. It does no work, because it is always perpendicular to the velocity. A plasma is heated in other ways, for example by its own current, by beams of fast atoms or by radio waves.
 
