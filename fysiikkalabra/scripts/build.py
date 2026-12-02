@@ -1883,9 +1883,26 @@ _ver = {f: hashlib.sha256((SITE / f).read_bytes()).hexdigest()[:8] for f in SHAR
 if os.environ.get("FL_SW_KILL") == "1": (SITE / "sw.js").write_text((TPL / "sw-kill.js").read_text())
 else: (SITE / "sw.js").write_text((TPL / "sw.js").read_text().replace("__FL_BUILD__", hashlib.sha256("".join(sorted(_ver.values())).encode()).hexdigest()[:12]))
 _ref = re.compile(r'((?:href|src)="(?:\.\./)*)(' + "|".join(re.escape(f) for f in _ver) + r')(?:\?v=[0-9a-f]*)?"')
+def share_meta(html, rel):
+    """Share preview (teacher 2026-12-02): og:image with its size and alt text and twitter:card on every page, and the front pages' og:url and
+    canonical as the folder (https://ruukkilab.fi/, not .../index.html). The image is the one of the page's language (scripts/jakokuva.py)."""
+    m = re.search(r'<meta property="og:url" content="([^"]*)">', html)
+    if not m or 'property="og:image"' in html: return html
+    lang = "en" if re.search(r'<html[^>]*\blang="en"', html[:400]) else "fi"
+    site = json.loads((ROOT / "lang" / (("fi-easy" if rel.parts[0] == "fi-easy" else lang) + ".json")).read_text())["site"]
+    img = f'{BASE_URL}brand/ruukkilabra-jakokuva-{lang}.png'
+    tags = (f'\n<meta property="og:image" content="{img}">\n<meta property="og:image:type" content="image/png">\n<meta property="og:image:width" content="1200">\n'
+            f'<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="{esc(site["name"] + ": " + site["home_title"])}">\n<meta name="twitter:card" content="summary_large_image">')
+    html = html.replace(m.group(0), m.group(0) + tags, 1)
+    if rel.name == "index.html":
+        short = m.group(1)[:-len("index.html")]
+        html = html.replace(f'content="{m.group(1)}"', f'content="{short}"', 1).replace(f'rel="canonical" href="{m.group(1)}"', f'rel="canonical" href="{short}"', 1)
+    return html
+
+
 for _page in SITE.rglob("*.html"):
     if "vendor" in _page.relative_to(SITE).parts: continue
-    _old = _page.read_text(); _new = _ref.sub(lambda m: f'{m[1]}{m[2]}?v={_ver[m[2]]}"', _old)
+    _old = _page.read_text(); _new = share_meta(_ref.sub(lambda m: f'{m[1]}{m[2]}?v={_ver[m[2]]}"', _old), _page.relative_to(SITE))
     if _page.parent == SITE and (SITE / "audio" / "fi" / f"{_page.stem}.json").is_file():   # recorded read-aloud (readaloud.js "audio"): only a page that has recordings asks for them
         _new = _new.replace('<script id="fl-strings" type="application/json">{"js"', f'<script id="fl-strings" type="application/json">{{"audio": "{_page.stem}", "js"', 1)
     if "<table" in _new: _new = tablefit.fit(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # no table scrolls sideways (2026-11-08)
