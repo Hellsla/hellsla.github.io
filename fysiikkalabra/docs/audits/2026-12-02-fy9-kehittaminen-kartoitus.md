@@ -2,6 +2,8 @@
 
 **Opettaja hyväksyi suunnitelman 2026-12-02 työistunnossa sanoin "hyväksyn suunnitelmat".** Tämä hyväksyy P0→P2-jaon; kohdan 7 kysymysten suositukset ovat voimassa, ellei opettaja muuta niitä. Se ei hyväksy uusia käyttöliittymätekstejä, kuvia eikä §5:n diagrammia: ne hyväksytään PR kerrallaan (kohta 5).
 
+Opettajan vastaukset kysymyksiin 1–11: docs/tyojono.md kohta 44 ja docs/hyvaksynnat.md B 184 (P0-1 pois: vastaustekniikka fy9-koe:en).
+
 Vain docs, yksi PR. Ei muuta sivuston sisältöä, `tyojono.md`:tä eikä käyttöliittymätekstejä. Toimeksianto sanatarkasti:
 `docs/fy9/kehittaminen-toimeksianto-2026-12-02.md` (koordinaattorin PR #1048). Toteutus alkaa vasta, kun opettaja on hyväksynyt tämän
 suunnitelman (kysymykset kohdassa 7).
