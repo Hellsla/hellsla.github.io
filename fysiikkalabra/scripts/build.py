@@ -715,7 +715,7 @@ STUDY_ICONS = {
 # The six steps of the path diagram, as the chapter's stage bar has them (Pohdinta 1 ... Esimerkit 5, Tehtävät 6, Testaa ja
 # arvioi 7): step 5 covers the stage bar's 5 and 6, so its badge reads "5–6" and the numbers agree with the chapter's.
 STUDY_STEPS = [("herata", "1"), ("ennusta", "2"), ("tutki", "3"), ("selita", "4"), ("sovella", "5–6"), ("tarkista", "7")]
-STUDY_TIPS = ["recall", "spaced", "mix", "fade", "explain", "errors", "graph", "draw"]   # lang guide.tips in this order
+STUDY_TIPS = ["recall", "spaced", "mix", "fade", "errors"]   # lang guide.tips in this order
 STUDY_HELP = ["draw", "theory", "talk", "together"]                                       # lang guide.help in this order
 STUDY_AI = ["draw", "hint", "graph", "explain", "recall"]                                   # lang guide.ai in this order
 STUDY_FEEDBACK = ["hint", "errors", "retry", "graph"]                                     # lang guide.feedback in this order
@@ -761,7 +761,7 @@ def study_guide():
             f'<p class="section-lead">{esc(g("path_lead"))}</p>'
             f'<ol class="study-path">{steps}</ol>'
             f'<div class="path-loop">{study_icon("retry")}<div><h3>{esc(g("loop_title"))}</h3><p>{esc(g("loop_text"))}</p></div></div>'
-            f'<p class="path-core">{esc(g("core_text"))}</p></section>'
+            f'</section>'
             f'<section class="study-sec" id="vinkit" aria-labelledby="h-learn"><h2 id="h-learn">{esc(g("learn_h"))}</h2>'
             f'<p class="section-lead">{esc(g("learn_lead"))}</p>'
             + (f'<p class="study-more"><a href="{FORMULA_PAGE}">{esc(T("kaavat.link"))}</a></p>' if FORMULA_PAGE else "")
@@ -770,7 +770,6 @@ def study_guide():
             + group("jumissa", "help_h", STUDY_HELP, "help") + group("tekoaly", "ai_h", STUDY_AI, "ai")
             + STUDY_GROUPS_JS + '</section>'
             f'<section class="study-sec" id="palaute" aria-labelledby="h-feedback"><h2 id="h-feedback">{esc(g("feedback_h"))}</h2>'
-            f'<p class="section-lead">{esc(g("feedback_lead"))}</p>'
             f'<div class="study-two"><div><h3>{esc(g("fb_h"))}</h3><p>{esc(g("fb_text"))}</p>'
             f'<p class="study-when">{esc(g("fb_when"))}</p>{list_("fb_list")}<p class="study-note">{esc(g("fb_note"))}</p></div>'
             f'<div><h3>{esc(g("sa_h"))}</h3><p>{esc(g("sa_text"))}</p><p class="study-when">{esc(g("sa_when"))}</p>{list_("sa_list")}'
