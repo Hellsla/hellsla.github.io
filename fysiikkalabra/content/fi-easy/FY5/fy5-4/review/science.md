@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c9c98e2fbfbba254
+CONTENT-HASH: 721a8d3de5642ba2
 
 ## Blocking
 
 ## Polish
-- lesson.md (kolmas pysahdy-lohko, ΣF = m v²/r -kaavan jälkeen) — it rehearses the same misconception as check-1 in Testaa ja arvioi (karuselli, distractor "Summa on nolla, koska vauhti ei muutu"). Not a giveaway, since the theory states it. Optional: use another context.
 
 ## Checked
-- Scope: only the three new pysahdy blocks (teacher's scope note 2026-11-20).
-- Block 1: "Kiihtyvyys on kohtisuorassa nopeutta vastaan. Siksi se ei lisää vauhtia." Correct. The preceding paragraph explains the missing component along the velocity, so the shortened answer leaves no wrong picture (level C).
-- Block 2: a_n = (6,0 m/s)²/(12 m) = 3,0 m/s² (recomputed). Two significant figures, correct unit, direction stated. It comes after the Kaava display.
-- Block 3: "kappale kiihtyy", ΣF = m v²/r towards the centre. Correct and consistent with the theory and the glossary.
-- Same physics and numbers as the fi version.
-- Hash unchanged between the start and the end of the review.
+- Scope: the one changed sentence in lesson.md (kaarre paragraph after the force diagram). The figures in the diff are teacher-approved and carried.
+- "Jos tie on liukas tai vauhti on liian suuri, lepokitka ei riitä tähän." Correct. The friction the turn needs is $m v^2/r$, so it grows with speed and can exceed the largest static friction $\mu_0 N$ ("lähtökitka"). The added speed condition completes the cause and does not add a new model.
+- Terms: lepokitka is used for tyres that do not slide sideways, which matches the guardrails (friction, P8). The sentence still says nothing pushes the car outwards, so it adds no centrifugal force.
+- Consistency: the sentence now matches the fi version (content/fi/FY5/fy5-4/lesson.md:59) and the keskeisvoima glossary entry.
+- The hash was 721a8d3de5642ba2 at the start and at the end of the review, the same as in the packet.

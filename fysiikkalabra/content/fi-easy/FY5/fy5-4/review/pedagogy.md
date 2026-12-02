@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c9c98e2fbfbba254
+CONTENT-HASH: 721a8d3de5642ba2
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md, pysahdy 2 (pyöräilijä / cyclist): the block sits between the "why the square" paragraph and the graph figure it does not explain; consider placing it after the graph's paragraph so the figure follows the text it illustrates. Not blocking.
+(none)
 
 ## Checked
-- Scope: only the 3 new "Pysähdy ja mieti" blocks (this language), per scope note 2026-11-20.
-- Block 1 (after "Normaalikiihtyvyys osoittaa keskipisteeseen"): answerable from the paragraph just read; physics correct; gives away nothing later asked.
-- Block 2 (cyclist, 6,0 m/s, 12 m): a_n = 3,0 m/s² correct; one step, answerable from the formula just given; value differs from the worked example and exp data.
-- Block 3 (after Newton's 2nd law paragraph): good misconception probe (constant speed implies zero net force); answer repairs it with direction change and m v²/r.
-- Placement sensible: each follows the paragraph it tests; none pre-empts the prediction or the transfer tasks.
-- Language: wording clear, terms per glossary (normaalikiihtyvyys, vauhti, voimien summa), numbers with units in LaTeX; en and fi-easy mirror the Finnish blocks.
-- Rendering: built preview at 360 px, all 3 blocks open: no horizontal overflow (scrollWidth 360), formulas not clipped, answers legible.
-
-## Vanhan sisällön löydökset
-(none noted; old content not reviewed under this scope)
+- Diff: one clause in the "kaarre" paragraph: "tai vauhti on liian suuri" added. Physically right (needed a_n = v²/r grows with v, static friction maximum fixed) and it supports the lesson's core idea: speed matters, nothing pushes outward.
+- Finnish: grammar and glossary terms correct (lepokitka, vauhti); fi-easy reading level kept, sentence stays short.
+- Context: the paragraph still ends with "Mikään ei silti työnnä autoa ulospäin", so no centrifugal-force misconception is introduced; the figure shows only forces and gives no answer away.
+- Figure and picture changes are teacher-approval markers only; no content change in them, so the earlier figure judgement stands.
+- Rest of the lesson unchanged since the passed version; delta judged within its context.
