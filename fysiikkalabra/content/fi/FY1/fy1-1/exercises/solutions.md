@@ -179,7 +179,7 @@ Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: j
 **Vastaus:** $0{,}10\,\text{mm}$, kaksi merkitsevää numeroa, koska suora sovitetaan silmämääräisesti ja pinon korkeudessa on muitakin virhelähteitä kuin viivaimen lukeminen. Silmämääräinen sovitus vaihtelee, joten noin $0{,}097\text{–}0{,}107\,\text{mm}$ on hyvä vastaus.
 **Mallivastaus pinon eduista:** Yhden arkin paksuus on noin $0{,}1\,\text{mm}$, paljon pienempi kuin viivaimen asteikkoväli $1\,\text{mm}$, joten yksittäisestä arkista ei saisi mitään luettua.
 
-Kun mittalaitteen asteikolta luetaan arvo, lukeman epävarmuutta voidaan yksinkertaisessa tilanteessa arvioida esimerkiksi puoleksi pienimmästä lukuvälistä, tässä noin $0{,}25\,\text{mm}$. Pinon korkeus $30{,}6\,\text{mm}$ on siihen nähden suuri, ja lukemisen osuus jakautuu $300$ arkille: $0{,}25\,\text{mm} : 300 \approx 0{,}001\,\text{mm}$ yhtä arkkia kohti. Tämä on vain lukeman osuus.
+Kun mittalaitteen asteikolta luetaan arvo, lukeman epävarmuutta voidaan yksinkertaisessa tilanteessa arvioida esimerkiksi puoleksi lukematarkkuudesta $0{,}5\,\text{mm}$, eli noin $0{,}25\,\text{mm}$. Pinon korkeus $30{,}6\,\text{mm}$ on siihen nähden suuri, ja lukemisen osuus jakautuu $300$ arkille: $0{,}25\,\text{mm} : 300 \approx 0{,}001\,\text{mm}$ yhtä arkkia kohti. Tämä on vain lukeman osuus.
 
 Mittauksen kokonaisepävarmuuteen vaikuttavat myös muut virhelähteet, kuten käsin painettu pino ja pisteiden hajonta noin $\pm0{,}3\,\text{mm}$, joten kokonaisepävarmuus on suurempi ja vastaus annetaan kahdella merkitsevällä numerolla.
 **Järkevyys:** Kopiopaperin arkki on tuttuun tapaan noin $0{,}1\,\text{mm}$ paksu, ja $500$ arkin nippu on $500\cdot0{,}10\,\text{mm} = 50\,\text{mm}$ eli noin viiden sentin paksuinen.

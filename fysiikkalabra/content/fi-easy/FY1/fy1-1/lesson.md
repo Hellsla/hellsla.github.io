@@ -324,7 +324,7 @@ Kysytään kokojen suhdetta $k$ ja kymmenpotenssien askelten määrää.
 
 <!-- vaihe -->
 
-**Periaate.** Kysymys "kuinka monta kertaa suurempi" on jakolasku. Suurempi koko jaetaan pienemmällä. Askelten määrä on suuruusluokkien eksponenttien erotus.
+**Periaate.** Kysymys ”kuinka monta kertaa suurempi” on jakolasku. Suurempi koko jaetaan pienemmällä. Askelten määrä on suuruusluokkien eksponenttien erotus.
 
 <!-- vaihe -->
 

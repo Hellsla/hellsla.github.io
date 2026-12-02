@@ -111,7 +111,7 @@ Sovitetun suoran vakiotermi on noin $s_0 = -0{,}16\,\text{m}$. Se ei ole pallon 
 **Mallivastaus:** Mitkä tahansa neljä seuraavista, kukin perusteltuna ja korjattuna:
 1. *Muutkin olosuhteet muuttuivat kuin massa.* Muovikuula tönäistiin liikkeelle, se lähti vain suunnilleen samasta kohdasta ja ramppi madaltui välissä. Ajan ero voi johtua näistä eikä massasta. Korjaus: molemmat kuulat päästetään levosta samasta merkitystä kohdasta samalla kaltevuudella.
 2. *Kumpikin kuula mitattiin vain kerran.* Käsin otetussa ajassa on satunnaisvirhettä, joten yhdestä mittauksesta ei näe, kuinka paljon tulos vaihtelee. Korjaus: vähintään viisi toistoa kummallekin kuulalle ja niiden keskiarvo.
-3. *Tulokset on ilmoitettu liian tarkasti.* Sekuntikellosovellus näyttää tuhannesosasekunteja, mutta ihmisen reaktioaika vaihtelee noin $0{,}1\text{–}0{,}2\,\text{s}$. Korjaus: ilmoitetaan ajat sadasosasekunnin tarkkuudella ja arvioidaan epävarmuus toistojen vaihtelusta.
+3. *Tulokset on ilmoitettu liian tarkasti.* Sekuntikellosovellus näyttää tuhannesosasekunteja, mutta käsin otetun ajan epävarmuus on noin $0{,}1\text{–}0{,}2\,\text{s}$. Korjaus: ilmoitetaan ajat sadasosasekunnin tarkkuudella ja arvioidaan epävarmuus toistojen vaihtelusta.
 4. *Epävarmuutta ei ole arvioitu.* Ero $0{,}33\,\text{s}$ voi olla kokonaan mittausvirhettä. Korjaus: arvioidaan epävarmuus toistoista ja verrataan eroa siihen.
 5. *Johtopäätös yleistää liikaa.* Yhdestä rampista ja kahdesta kuulasta ei voi päätellä mitään kaikista kappaleista. Korjaus: rajataan päätelmä tutkittuihin oloihin.
 6. *Tutkimuskysymys on epätarkka.* Ei kerrota, mitä "nopeammin" tarkoittaa ja mitä mitataan. Korjaus: "Riippuuko kuulan vierimisaika ramppia alas sen massasta, kun kuulat ovat samankokoisia ja umpinaisia?"
