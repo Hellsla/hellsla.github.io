@@ -55,7 +55,7 @@
         "after": "koe-1",
         "min": 6
       },
-      "prompt": "Uraani-238-ytimessä ${}^{238}_{92}\\text{U}$ on $92$ protonia ja $146$ neutronia. Ytimestä lähtee alfahiukkanen eli heliumydin, jossa on kaksi protonia ja kaksi neutronia. Millainen ydin jää jäljelle?",
+      "prompt": "Uraani-238-ytimessä ${}^{238}_{92}\\text{U}$ on $92$ protonia ja $146$ neutronia. Ytimestä lähtee alfahiukkanen eli heliumydin. Millainen ydin jää jäljelle?",
       "choices": [
         {
           "text": "Järjestysluku on $90$ ja massaluku $234$: ydin on toinen alkuaine.",
@@ -113,7 +113,7 @@
       "type": "sim",
       "text": "Paina *Hajoa* ja seuraa, mihin ydin siirtyy nuklidikartalla ja mitä siitä lähtee.",
       "howto": "*Hajoa* siirtää sarjaa yhden vaiheen eteenpäin: oikealla ydin lähettää hiukkasen, ja kartalle kasvaa nuoli uuteen ruutuun. Kartan vaaka-akselilla on neutroniluku $N$, pystyakselilla järjestysluku $Z$ ja alkuaineen tunnus. Liukusäätimellä voit siirtyä suoraan mihin tahansa sarjan vaiheeseen $k$ ($0$–$14$). *Alusta* palauttaa uraani-238:n. Lukemissa näkyvät ytimen merkintä, $Z$, $N$, $A$, seuraava hajoamistapa ja edellisen hajoamisen yhtälö. *Nopeus* muuttaa vain animaation tahtia.",
-      "model": "Sarjan ytimet ja hajoamistavat ovat yhdysvaltalaisen ydintietokeskuksen NNDC:n NuDat 3 -tietokannan tietoja (ENSDF-arvot). Kustakin ytimestä on valittu sen yleisin hajoamistapa; muutama ydin, kuten vismutti-214, hajoaa hyvin pienellä todennäköisyydellä myös toisella tavalla. Protaktinium-234 syntyy sarjassa pitkäikäiseen viritystilaansa, joka hajoaa beeta miinus -hajoamisella. Vihreät ruudut ovat alueen pysyviä ytimiä; vismutti-209 hajoaa niin hitaasti, että se on käytännössä pysyvä. Ytimen kuva on kaavamainen: protonit ja neutronit eivät ole ytimessä paikoillaan, eikä nukleonien järjestys merkitse mitään. Yksittäisen ytimen hajoamishetkeä ei voi ennustaa; malli näyttää vain, mihin kukin hajoaminen johtaa, ei sitä, kuinka kauan se kestää.",
+      "model": "Sarjan ytimet ja hajoamistavat ovat yhdysvaltalaisen ydintietokeskuksen NNDC:n NuDat 3 -tietokannan tietoja (ENSDF-arvot). Kustakin ytimestä on valittu sen yleisin hajoamistapa; muutama ydin, kuten vismutti-214, hajoaa hyvin pienellä todennäköisyydellä myös toisella tavalla. Protaktinium-234 syntyy sarjassa metastabiiliin viritystilaansa, joka hajoaa beeta miinus -hajoamisella. Vihreät ruudut ovat alueen pysyviä ytimiä; vismutti-209 hajoaa niin hitaasti, että se on käytännössä pysyvä. Ytimen kuva on kaavamainen: protonit ja neutronit eivät ole ytimessä paikoillaan, eikä nukleonien järjestys merkitse mitään. Yksittäisen ytimen hajoamishetkeä ei voi ennustaa; malli näyttää vain, mihin kukin hajoaminen johtaa, ei sitä, kuinka kauan se kestää.",
       "calc": "Malli ei laske hajoamista vaan näyttää tietokannan tiedot. Lukemien neutroniluku on $N = A - Z$. Hajoamisyhtälössä massaluku ja varausluku säilyvät, ja tytärytimen alkuaine luetaan sen järjestysluvusta."
     },
     {
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: uraani-238:n hajoamissarja",
-      "intro": "Testaa ennusteet. Aloita uraani-238:sta ($k = 0$) ja kirjaa jokainen vaihe: muuta vaihetta yksi kerrallaan tai paina *Hajoa* ja kirjaa sitten. Kirjaa ainakin vaiheet $0$–$5$. Vertaa peräkkäisiä rivejä: kuinka paljon $Z$, $N$ ja $A$ muuttuvat alfahajoamisessa ja kuinka paljon beeta miinus -hajoamisessa?",
+      "intro": "Testaa ennusteet. Aloita uraani-238:sta ($k = 0$) ja kirjaa jokainen vaihe: muuta vaihetta yksi kerrallaan tai paina *Hajoa* ja kirjaa sitten. Etene sarjan loppuun asti ja kirjaa myös viimeinen vaihe ($k = 14$). Vertaa peräkkäisiä rivejä: kuinka paljon $Z$, $N$ ja $A$ muuttuvat alfahajoamisessa ja kuinka paljon beeta miinus -hajoamisessa?",
       "initial": {
         "k": 0
       },
@@ -165,12 +165,13 @@
       "after": [
         "koe-1"
       ],
-      "prompt": "Kirjoita taulukkosi perusteella, miten $Z$, $N$ ja $A$ muuttuvat alfahajoamisessa ja beeta miinus -hajoamisessa. Selitä muutokset sillä, mitä ytimestä lähtee. Mihin sarja päättyy?",
-      "model": "Alfahajoamisessa $Z$ ja $N$ pienenevät kumpikin kahdella ja $A$ neljällä, esimerkiksi ${}^{238}_{92}\\text{U} \\to {}^{234}_{90}\\text{Th}$, koska ytimestä lähtee heliumydin, jossa on kaksi protonia ja kaksi neutronia. Beeta miinus -hajoamisessa $Z$ kasvaa yhdellä, $N$ pienenee yhdellä ja $A$ pysyy, esimerkiksi ${}^{234}_{90}\\text{Th} \\to {}^{234}_{91}\\text{Pa}$, koska neutroni muuttuu protoniksi ja syntyvä elektroni lähtee. Kartalla alfa vie ytimen kaksi ruutua alas ja vasemmalle, beeta yhden ylös ja vasemmalle. Sarjassa on $8$ alfa- ja $6$ beetahajoamista, ja se päättyy pysyvään lyijy-206:een ${}^{206}_{82}\\text{Pb}$. Tiedot ovat NNDC:n tietokannasta.",
+      "prompt": "Kirjoita taulukkosi perusteella, miten $Z$, $N$ ja $A$ muuttuvat alfahajoamisessa ja beeta miinus -hajoamisessa. Selitä muutokset sillä, mitä ytimestä lähtee. Mihin sarja päättyy? Miksi ytimestä voi lähteä lisäksi gammafotoni?",
+      "model": "Alfahajoamisessa $Z$ ja $N$ pienenevät kumpikin kahdella ja $A$ neljällä, esimerkiksi ${}^{238}_{92}\\text{U} \\to {}^{234}_{90}\\text{Th}$, koska ytimestä lähtee heliumydin, jossa on kaksi protonia ja kaksi neutronia. Beeta miinus -hajoamisessa $Z$ kasvaa yhdellä, $N$ pienenee yhdellä ja $A$ pysyy, esimerkiksi ${}^{234}_{90}\\text{Th} \\to {}^{234}_{91}\\text{Pa}$, koska neutroni muuttuu protoniksi ja syntyvä elektroni lähtee. Kartalla alfa vie ytimen kaksi ruutua alas ja vasemmalle, beeta yhden ylös ja vasemmalle. Sarjassa on $8$ alfa- ja $6$ beetahajoamista, ja se päättyy pysyvään lyijy-206:een ${}^{206}_{82}\\text{Pb}$. Hajoamisessa syntyvä tytärydin voi jäädä viritystilaan. Kun se siirtyy alemmalle energiatasolle, se lähettää gammafotonin, jonka energia on tasojen erotus; protonien ja neutronien määrä ei muutu. Tiedot ovat NNDC:n tietokannasta.",
       "criteria": [
-        "Kerroin, että alfahajoamisessa $Z$ pienenee kahdella ja $A$ neljällä, ja selitin sen heliumytimellä.",
-        "Kerroin, että beeta miinus -hajoamisessa $Z$ kasvaa yhdellä ja $A$ pysyy, ja selitin sen neutronin muuttumisella protoniksi.",
-        "Kerroin, että sarja päättyy pysyvään ytimeen ${}^{206}_{82}\\text{Pb}$."
+        "Kerroin, että alfahajoamisessa $Z$ ja $N$ pienenevät kumpikin kahdella ja $A$ neljällä, ja selitin sen heliumytimellä.",
+        "Kerroin, että beeta miinus -hajoamisessa $Z$ kasvaa yhdellä, $N$ pienenee yhdellä ja $A$ pysyy, ja selitin sen neutronin muuttumisella protoniksi.",
+        "Kerroin, että sarja päättyy pysyvään ytimeen ${}^{206}_{82}\\text{Pb}$.",
+        "Kerroin, että tytärydin voi jäädä viritystilaan ja gammafotoni syntyy, kun se siirtyy alemmalle energiatasolle, jolloin $Z$ ja $A$ eivät muutu."
       ]
     },
     {
@@ -181,7 +182,7 @@
       "source": "measured",
       "source_note": "Gammaenergiat: NNDC NuDat 3 (ENSDF), mitatut arvot; piikkien muoto ja korkeus on piirretty kaavamaisesti.",
       "figure": "fy8-8/spectrum",
-      "text": "Koboltti-60 hajoaa beeta miinus -hajoamisella nikkeli-60:ksi, ja sen jälkeen nikkeliydin lähettää gammasäteilyä. Kuvassa on gammailmaisimella mitatun spektrin muoto: fotonien määrä fotonin energian funktiona. Spektrissä on kaksi kapeaa piikkiä. Mitattujen tietojen mukaan ydin lähettää lähes jokaisessa hajoamisessa molemmat fotonit peräkkäin.",
+      "text": "Koboltti-60 hajoaa beeta miinus -hajoamisella nikkeli-60:ksi, ja sen jälkeen nikkeliydin lähettää gammasäteilyä. Kuva on kaavamainen: piikkien energiat ovat mitattuja arvoja, mutta piikkien muoto ja korkeus on piirretty kaavamaisesti. Pystyakselilla on fotonien määrä, vaaka-akselilla fotonin energia, ja matalalla energialla näkyy loiva ilmaisimen tausta. Spektrissä on kaksi kapeaa piikkiä. Mitattujen tietojen mukaan ydin lähettää lähes jokaisessa hajoamisessa molemmat fotonit peräkkäin.",
       "question": {
         "type": "numeric",
         "prompt": "Nikkeli-60-ydin syntyy viritystilaan ja palaa perustilaan lähettämällä nämä kaksi fotonia peräkkäin. Kuinka suuri on viritystilan energia perustilan yläpuolella? Vastaa kiloelektronivoltteina.",
@@ -203,7 +204,7 @@
             "feedback": "Fotonien energioiden erotus ei ole minkään tason energia. Ydin menettää molempien fotonien energian, joten energiat lasketaan yhteen."
           }
         ],
-        "solution": "**Annettu:** gammafotonien energiat $E_1 = 1173{,}2\\,\\text{keV}$ ja $E_2 = 1332{,}5\\,\\text{keV}$, jotka ydin lähettää peräkkäin palatessaan viritystilasta perustilaan\n\n**Kysytty:** viritystilan energia $E^{\\ast}$ perustilan yläpuolella kiloelektronivoltteina\n\n**Kuvaajan lukeminen:** Spektrin kaksi piikkiä ovat kohdissa $1173{,}2\\,\\text{keV}$ ja $1332{,}5\\,\\text{keV}$. Muita piikkejä ei ole, joten ydin lähettää vain nämä kaksi fotonienergiaa.\n\n**Periaate:** Ytimen energia on kvantittunut, ja kumpikin fotoni vie tasojen erotuksen. Energia säilyy: ydin putoaa viritystilasta välitasolle ja välitasolta perustilaan, joten pudotusten summa on viritystilan energia perustilan yläpuolella.\n\n**Kaava:** $E^{\\ast} - E_\\text{v} = E_1$ ja $E_\\text{v} - 0 = E_2$, joista $E^{\\ast} = E_1 + E_2$\n\n**Muunnokset:** Ei tarvita, koska energiat ja vastaus ovat kiloelektronivoltteina.\n\n**Sijoitus:** $E^{\\ast} = 1173{,}2\\,\\text{keV} + 1332{,}5\\,\\text{keV} = 2505{,}7\\,\\text{keV}$\n\n**Vastaus:** $2505{,}7\\,\\text{keV}$ eli noin $2{,}51\\,\\text{MeV}$; yhteenlaskussa tarkkuus on yhden desimaalin, kuten fotonienergioissa.\n\n**Järkevyys:** Tulos on suurempi kuin kumpikaan fotonienergia, kuten yhteen tasoon kahdessa vaiheessa palaavalle ytimelle pitää. NNDC:n tietokannan mukaan nikkeli-60:n viritystila on $2505{,}8\\,\\text{keV}$ perustilan yläpuolella. Fotonien summa jää siitä noin $0{,}1\\,\\text{keV}$. Ero on suurimmaksi osaksi pyöristystä: rekyyli eli ytimen saama pieni liike-energia fotonin lähtiessä on vain noin $0{,}03\\,\\text{keV}$. Energiat ovat satojatuhansia kertoja atomin siirtymien elektronivoltteja suurempia."
+        "solution": "**Annettu:** gammafotonien energiat $E_1 = 1173{,}2\\,\\text{keV}$ ja $E_2 = 1332{,}5\\,\\text{keV}$, jotka ydin lähettää peräkkäin palatessaan viritystilasta perustilaan\n\n**Kysytty:** viritystilan energia $E^{\\ast}$ perustilan yläpuolella kiloelektronivoltteina\n\n**Kuvaajan lukeminen:** Spektrin kaksi piikkiä ovat kohdissa $1173{,}2\\,\\text{keV}$ ja $1332{,}5\\,\\text{keV}$. Muita vahvoja piikkejä ei ole, joten ydin lähettää lähes aina nämä kaksi fotonienergiaa. Kaksi kapeaa piikkiä eikä jatkuvaa jakaumaa kertoo, että ytimen tasot ovat erillisiä, kuten vedyn spektrissä.\n\n**Periaate:** Ytimen energia on kvantittunut, ja kumpikin fotoni vie tasojen erotuksen. Energia säilyy: ydin putoaa viritystilasta välitasolle ja välitasolta perustilaan, joten pudotusten summa on viritystilan energia perustilan yläpuolella.\n\n**Kaava:** $E^{\\ast} - E_\\text{v} = E_1$ ja $E_\\text{v} - 0 = E_2$, joista $E^{\\ast} = E_1 + E_2$\n\n**Muunnokset:** Ei tarvita, koska energiat ja vastaus ovat kiloelektronivoltteina.\n\n**Sijoitus:** $E^{\\ast} = 1173{,}2\\,\\text{keV} + 1332{,}5\\,\\text{keV} = 2505{,}7\\,\\text{keV}$\n\n**Vastaus:** $2505{,}7\\,\\text{keV}$ eli noin $2{,}51\\,\\text{MeV}$; yhteenlaskussa tarkkuus on yhden desimaalin, kuten fotonienergioissa.\n\n**Järkevyys:** Tulos on suurempi kuin kumpikaan fotonienergia, kuten yhteen tasoon kahdessa vaiheessa palaavalle ytimelle pitää. NNDC:n tietokannan mukaan nikkeli-60:n viritystila on $2505{,}8\\,\\text{keV}$ perustilan yläpuolella. Fotonien summa jää siitä noin $0{,}1\\,\\text{keV}$. Ero on suurimmaksi osaksi pyöristystä: rekyyli eli ytimen saama pieni liike-energia fotonin lähtiessä on vain noin $0{,}03\\,\\text{keV}$. Energiat ovat satojatuhansia kertoja atomin siirtymien elektronivoltteja suurempia."
       }
     },
     {
@@ -249,12 +250,12 @@
           "feedback": "Oikein. Varausluvun säilyminen vaatii $6 = Z' - 1$, joten $Z' = 7$ ja tytärydin on typpi: ${}^{14}_{6}\\text{C} \\to {}^{14}_{7}\\text{N} + {}^{0}_{-1}\\text{e} + \\bar{\\nu}$. Neutroni muuttuu protoniksi, joten protoneja tulee yksi lisää."
         },
         {
-          "text": "Massaluku ei säily: tyttärytimen massaluvun pitäisi olla $13$, koska elektroni lähtee.",
+          "text": "Massaluku ei säily: tytärytimen massaluvun pitäisi olla $13$, koska elektroni lähtee.",
           "feedback": "Elektronin massaluku on $0$, joten massaluku säilyy jo nyt: $14 = 14 + 0$. Virhe on varausluvussa."
         },
         {
           "text": "Yhtälöstä puuttuu alfahiukkanen, koska hiili hajoaa alfahajoamisella.",
-          "feedback": "Hiili-14 hajoaa beeta miinus -hajoamisella, kuten tehtävässä sanotaan; alfahajoaminen on tyypillistä raskaille ytimille. Virhe on tyttärytimen järjestysluvussa."
+          "feedback": "Hiili-14 hajoaa beeta miinus -hajoamisella, kuten tehtävässä sanotaan; alfahajoaminen on tyypillistä raskaille ytimille. Virhe on tytärytimen järjestysluvussa."
         },
         {
           "text": "Antineutriinon tilalla pitäisi olla gammafotoni, joka vie elektronin energian.",

@@ -4,8 +4,8 @@
       "id": "fy8-2-L1-01",
       "level": 1,
       "core": true,
-      "text": "The spectrum of a helium gas tube has a green line at the wavelength $502\\,\\text{nm}$. What is the difference between the energies of the helium atom's states in the transition that produces this line? Give the answer in electronvolts.",
-      "answer": 2.47,
+      "text": "A gas atom emits a photon whose energy is $4.50 \\cdot 10^{-19}\\,\\text{J}$. What is the difference between the energies of the states in the transition that produces the photon? Give the answer in electronvolts.",
+      "answer": 2.81,
       "unit": "eV",
       "tolerance": 0.02
     },
@@ -352,9 +352,13 @@
     {
       "id": "fy8-2-L3-02",
       "level": 3,
-      "text": "Carbon dioxide in the atmosphere strongly absorbs infrared radiation with a wavelength of $15.0\\,\\mu\\text{m}$. The absorption occurs when the molecule moves from one vibrational state to another. What is the energy difference between these vibrational states? Give the answer in millielectronvolts ($1\\,\\text{meV} = 10^{-3}\\,\\text{eV}$).",
-      "answer": 82.7,
-      "unit": "meV",
+      "text": "Molecules of carbon dioxide in the atmosphere strongly absorb infrared radiation with a wavelength of $15.0\\,\\mu\\text{m}$, but let visible light through almost completely. The energy differences between the vibrational states of the molecule are of the order of $0.08$–$0.5\\,\\text{eV}$, and the energy of a photon of visible light is $1.7$–$3.3\\,\\text{eV}$. Calculate the energy of a $15.0\\,\\mu\\text{m}$ photon and use it to explain why carbon dioxide absorbs this radiation but not visible light.",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "The energy of the photon is $E = \\tfrac{hc}{\\lambda} \\approx 0.083\\,\\text{eV}$, which is in the range $0.08$–$0.5\\,\\text{eV}$ of the energy differences between vibrational states, so the molecule can absorb the photon: absorption requires that the energy of the photon is exactly the difference between two states. The energy of a photon of visible light, $1.7$–$3.3\\,\\text{eV}$, is more than three times greater than even the largest difference between vibrational states, so no vibrational transition matches it and visible light passes through.",
+      "unit": "",
       "tolerance": 0.02
     },
     {
