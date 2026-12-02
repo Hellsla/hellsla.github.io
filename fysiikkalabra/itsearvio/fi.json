@@ -90,7 +90,7 @@
   "fy7-7": ["Osaan selittää omin sanoin, miksi pyörivään käämiin syntyy vaihtojännite.", "Osaan laskea generaattorin jännitteen huippuarvon.", "Pystyn laskemaan tehollisarvot ja keskimääräisen tehon."],
   "fy7-8": ["Osaan selittää omin sanoin, miksi muuntaja ei toimi tasavirralla.", "Osaan laskea muuntajan jännitteet, virrat ja kierrosluvut.", "Pystyn perustelemaan, miksi sähkö siirretään suurjännitteellä."],
   "fy7-9": ["Osaan selittää omin sanoin, miten sähkömagneettinen säteily syntyy.", "Osaan laskea aallonpituuden ja taajuuden yhteyden.", "Pystyn päättelemään kappaleen lämpötilan sen hehkun väristä."],
-  "fy7-10": ["Osaan selittää omin sanoin, miksi valo taittuu rajapinnassa,.", "Osaan laskea taitekulmia ja valon nopeuden aineessa.", "Pystyn määrittämään taitekertoimen mittauksista."],
+  "fy7-10": ["Osaan selittää omin sanoin, miksi valo taittuu rajapinnassa.", "Osaan laskea taitekulmia ja valon nopeuden aineessa.", "Pystyn määrittämään taitekertoimen mittauksista."],
   "fy7-11": ["Osaan selittää omin sanoin, miksi prisma hajottaa valkoisen valon.", "Osaan laskea eri värien taitekulmia.", "Pystyn selittämään sateenkaaren synnyn."],
   "fy7-12": ["Osaan laskea, milloin valo kokonaisheijastuu.", "Osaan laskea rajakulman.", "Osaan selittää, miten valokuitu johtaa valoa."],
   "fy7-13": ["Osaan selittää, miten interferenssi ja diffraktio syntyvät hilassa.", "Osaan käyttää hilayhtälöä.", "Pystyn määrittämään laserin aallonpituuden mittauksista."],
