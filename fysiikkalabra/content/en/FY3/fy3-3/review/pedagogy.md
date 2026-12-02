@@ -1,19 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 21f09bb42bd9bd8e
+CONTENT-HASH: f3619c6b66c7701b
 
 ## Blocking
 
 ## Polish
-- inquiry.json (prediction 3, Aino) — the simulation keeps particle size fixed, so it cannot refute "particles expand"; the feedback "in the experiment the particle size does not change" is circular — say "the model keeps particle size constant, so this cannot be tested here; in reality gas particles do not grow when heated, their motion changes".
-- lesson.md (Celsius/Kelvin paragraph in Key idea) — one paragraph holds two scales, absolute zero, p ∝ T and kinetic energy ∝ T, well over 120 words; split into two.
-- lesson.md (liquid nitrogen photo) — supports no claim in the text; remove or tie to a 77 K example.
-- inquiry.json (check 1, correct option) — "proportional to the kelvin temperature $273\,\text{K}$" reads oddly; say "proportional to the temperature in kelvins; $0\,{}^\circ\text{C}$ is $273\,\text{K}$, far from absolute zero".
+- inquiry.json (retrieval, correct option) — the option reads "20 °C" but the feedback ends "= 20 K"; the unit changes mid-solution unexplained — add: "A temperature difference is the same in kelvins and degrees Celsius."
 
 ## Checked
-- Faithful translation of the Finnish structure; path Celsius retrieval → tyre phenomenon → state variables → micro model → Kelvin and absolute zero.
-- Predictions use real misconceptions (12-fold, "heat is a substance", expanding particles); feedback repairs with numbers.
-- Pressure in the simulation emerges from counted collisions; model assumptions stated.
-- Experiments lock the right variable (V / T); worked example is seven stages with extrapolation.
-- Checks test concept, percentage in kelvins, extrapolation and an explanation with observable criteria.
-- Reading level fits 16–19; terms consistent.
-- Phone: sim and controls legible at 390 px.
+- Feedback 20 K is physically correct for a temperature difference and fits the glossary.
+- 293/283 ≈ 1.035 now in LaTeX; content unchanged.
+- Rest unchanged; earlier Polish items (pred 3, Kelvin paragraph, nitrogen photo, check 1) carry over.

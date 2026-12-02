@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1dfb1a574333e934
+CONTENT-HASH: 5e337dc6bd8cb4a1
 
 ## Blocking
 
 ## Polish
+- [Minor] sim canvas — the boiling and melting time labels sit close to the grey preview curve at 390 px (unchanged from the earlier pass) — optional more room.
 
 ## Checked
-- Delta: sim.js button label "Nollaa" -> "Alusta" (fy3-7-sim-390, fy3-7-sim-1280: the label fits the button, nothing is clipped, the controls row is intact at both widths).
-- Teacher-approved pictures (hero, micro model, scene) opened at fy3-7-fig-1-390, fy3-7-fig-2-390 and fy3-7-intro-1280: readable, nothing clipped, consistent style and palette.
-- lesson.md has only teacher-approved figure changes. I did not open the other captures; they were not in the diff.
+- fy3-7-fig-2-390 (micro-model picture, approved) in the fi-easy capture set: unchanged and legible.
+- Diff is two wording changes ('ovat enimmäkseen kaukana toisistaan'; 'puhtaan aineen lämpötila'). Short plain sentences kept; physics unchanged, S2-suitable.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b5bc07cc2178321b
+CONTENT-HASH: 32607d134c78ffcd
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md U-arvon yksikkö — `\text{W/(m}^2\text{}\cdot\text{K)}` is an old construct and still renders acceptably (fy3-12-stage-selita-390-3); a cleaner `\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}` could replace it when next edited.
+- [Minor] lesson.md Energiatasapaino — «kasvihuoneilmiö» is used a few lines before its own subsection explains it; acceptable since the term is already in the glossary and the next heading defines it.
 
 ## Checked
-batch delta review: opened fy3-12-theory-1280-2 and fy3-12-stage-selita-390-3: the greenhouse Pysähdy ja mieti box, with its closed Vastaus, sits cleanly before "Ilmastonmuutos"; the other two blocks (säteily, U-arvo) read from the source; figures and formula unchanged.
+- delta review: opened fy3-12-top-390, fy3-12-fig-row-1280, fig-2-390, fig-3-390, fig-4-390 (fi; the same five pictures serve every language, en and fi-easy row captures also opened). Hero, heat-transfer, energy-balance and wall-temperature pictures are legible, uncropped, labels intact and consistent with the palette. Changed wording ("Ilman kasvihuoneilmiötä" / "greenhouse effect", feedback "ei ole tarpeen" / "not needed") read in the diff: no maths or layout change, quantities still in LaTeX.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

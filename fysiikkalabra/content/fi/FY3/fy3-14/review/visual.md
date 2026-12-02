@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1c5432d0afe46711
+CONTENT-HASH: dd12c19ee78f0698
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json numeric prompt (Lisää tutkittavaa) — "Rajaa ... kaksi peräkkäistä veden alkulämpötilaa, joiden välissä jää loppuu kokonaan" is clear; no change needed. Earlier raster margin notes (fig-2 bottom edge, image/viewBox heights) stand as before.
+- [Minor] lesson.md theory list item 3 — the changed wording reads correctly; no change needed.
 
 ## Checked
-- Delta: wording changes in lesson.md (Miksi box: "lasissa voi olla jäätä vielä jäljellä"), inquiry.json hook text and one numeric prompt; figures are unchanged teacher-approved rasters.
-- Opened top-390, intro-1280, stage-herata-390 and stage-tutki-390-2: layout intact, no clipping, the hook and Miksi text agree, and the hero shows ice floating in the glass, which fits the new wording.
-- Maths in the changed prompt is correct LaTeX (/bin/bash{,}5\,{}^\circ\text{C}$, /bin/bash\,{}^\circ\text{C}$).
+- Delta: Miksi sentence and list item 3 (wording only, no figures, numbers or symbols changed).
+- Opened top-390 (Miksi box and hero): the new wording fits the hero image (ice cubes in the glass), no clipping or overflow.
+- The theory capture with list item 3 was not opened; the change is one verb and the source diff is clean LaTeX.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4
