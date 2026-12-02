@@ -1,16 +1,26 @@
 VERDICT: PASS
-CONTENT-HASH: 2e764754c22f5030
-
-Delta review, round 2 (work queue 11c): only the `hints` of `sovella/tasks.json`, all 105 hints of the 35 written parts (s1–s9) read, judged against each part's text, rubric, `sovella/solutions.md` and answer. Diff `git diff origin/main -- content/fi/units/fy9-moderni` (review/ ignored). Changes since round 1 re-checked: s1 b h2 and s1 c h2 as display formulas, single-question hint 1s, s9 c h2, s2 c h3, s7 d h3.
+CONTENT-HASH: 8a50689e9b0b7df1
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- s7 a, b, d, e: "$2{,}05\,\text{MJ}$ on laserien polttoaineeseen tuoma energia". The article (fetched 2.12.2026) says only "Kokeeseen kului energiaa 2,05 megajoulea". Physically it is laser energy delivered to the target (kohtio), and the fuel absorbed only a small part of it. Suggested wording: "laserien kohtioon tuoma energia".
+- teacher.md: "Kaikki aineistot ovat keksittyjä esimerkkejä" is false for s7, whose data are real. "hajoamislaki ja gammasäteilyn vaimeneminen ovat sama laki": the two have the same mathematical form; they are not the same law.
+- Figure `fotonit`: the 60 keV X-ray point sits inside the bracket "ytimen tasot". The tungsten K lines (about 59 keV) are electron transitions. Name the left bracket "uloimpien elektronien tasot".
+- s6 d, hint 1: "lämpöenergiaa … polttaa". Suggested wording: "polttoaineen energiaa".
 
 ## Checked
-1. Models, symbols and conditions match the solutions: s1 a $E = hc/\lambda$; s1 b, s4 b half-life law (no new nuclei stated); s1 c $H = A_m m k_\text{annos}$; s1 d $A = \lambda N$, $\lambda = \ln 2/T_{1/2}$, $m = N m_\text{a}$; s2 a $E_\text{f} = E_3 - E_2$; s2 b $v = cz$ for small $z$, $v = H_0 d$; s2 c $\lambda = \lambda_0(1+z)$ (hint 3 states the stretch factor, not the answer); s3 $eU = hf - W$, slope $h/e$, intercept $-W/e$, $hf_0 = W$; s5 background first, $\ln N$ linear in $t$, slope $-\lambda$; s6 $\eta = P_\text{s}/P_\text{l}$, $P_\text{l} = nE_\text{f}$, $E = \Delta m c^2$, $P_\text{l} - P_\text{s} = Q/t$, $\eta_\text{h} H m_\text{h} = E_\text{s}$; s7 c $Q = c_\text{v} m \Delta T$; s8 $\dot{H} = \dot{H}_0 e^{-\mu d}$, $\dot{H}_\text{max} = H_\text{max}/t$, unrounded $\mu$; s9 $H_0$ as slope through origin, $t = d/v = 1/H_0$.
-2. One script recomputed every task answer from the task data (all agree: $1{,}873\,\text{pm}$, $1048$, $0{,}0681\,\text{mSv}$, $0{,}327\,\text{ng}$, $656{,}5$, $7080\,\text{km/s}$, $101\,\text{Mpc}$, $497{,}6\,\text{nm}$, $37{,}2\,\%$, $1{,}342 \cdot 10^{20}$, $1653\,\text{kg}$, $1{,}51\,\text{kg}$, $58\,580\,\text{kg/s}$, $5{,}26 \cdot 10^{6}\,\text{t}$, $1{,}537$, $9{,}4\,\text{kg}$, $0{,}139$, $6{,}6$, $2{,}18$, $23{,}6\,\text{cm}$, $72$, $117$, $1{,}36 \cdot 10^{10}\,\text{a}$) and every number a hint states: $30{,}1 \cdot 3{,}156 \cdot 10^{7}\,\text{s} = 9{,}50 \cdot 10^{8}\,\text{s}$, $200\,\text{MeV} = 2{,}00 \cdot 10^{8}\,\text{eV}$, $235 \cdot 1{,}661 \cdot 10^{-27}\,\text{kg}$, $4300 \cdot 10^{6}\,\text{J/s}$, $f_{590} = 5{,}08 \cdot 10^{14}\,\text{Hz} < f_0$, $30/3{,}8 = 7{,}9$ half-lives, background $5/398 \approx 1\,\%$ vs $5/104 \approx 5\,\%$, $\Delta T = 80\,\text{K}$, $t = 330\,\text{h}$, $1\,\text{mSv} = 1000\,\mu\text{Sv}$, $1\,\text{Mpc} = 3{,}086 \cdot 10^{19}\,\text{km}$; all match the task data and the solutions' Muunnokset.
-3. No hint states a part's final answer; word-part hints (s2 d, s4, s5 b–c, s7 a/d/e, s9 d) guide without giving the conclusion, and their physics (re-emission in random directions, ionisation vs radioactivity, memoryless decay, system boundary, mass defect, no centre of expansion) matches the rubrics.
-4. LaTeX for all numbers with units, decimal comma.
+- The hash was 8a50689e9b0b7df1 at the start and at the end. Full review. `practice.py check`: OK, 136 points, as teacher.md says.
+- One script recomputed every number from the task data with my own formulas, and all agree with the texts and answers.py:
+  - Inquiry: 1,88 eV; 10,2 and 12,1 eV; $d_{1/2}$ 5,79 mm, with mistakes 4,09 and 6,17. Al gamma loss 5,9 %, so 5,51 mm after correction. 1,34·10¹⁶ s⁻¹; 0,79 MeV; 0,01908 nm; 2701 a; 3,270 MeV; 16,0 µSv/h; 57,79 ng; every mistake value.
+  - s1: 1,873 pm, 1047,6, 0,0681 mSv, 0,3265 ng.
+  - s2: 656,47 nm, 7080 km/s, 101,1 Mpc, 497,58 nm.
+  - s3: the least-squares line passes through (0; −2,24) and (8,0; 1,06); $h$ = 6,61·10⁻³⁴; $f_0$ = 5,43·10¹⁴ Hz.
+  - s5: fit 153,1 s, raw fit 157,1 s, two-point 150,8 s.
+  - s6: 1,342·10²⁰, 1653 kg, 1,51 kg, 58 581 kg/s, 5,26·10⁶ t.
+  - s7: 1,537 and 9,40 kg. s8: 0,1386 per cm, 6,60, 2,18 mSv, 23,6 cm. s9: 72, 116,7 Mpc, 1,358·10¹⁰ a.
+- The referenced figures carry the same data: fy8-13/vaimennus is 80·0,5^{d/5}, and fy8-16/hubble-t passes through (250; 18 000).
+- Every prediction has exactly one correct option, and every distractor and its feedback is right.
+- Conditions are stated where they are used: one photon to one electron, a large set of nuclei, no new nuclei, a point source, small z, and the s8 limit rounded up.
+- s7 matches the article and its correction note. Scope is FY8 plus FY1–FY3; "lämmöksi" is not used.
