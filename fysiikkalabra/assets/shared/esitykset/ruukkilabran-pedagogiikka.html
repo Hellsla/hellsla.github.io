@@ -35,6 +35,7 @@ svg text{font-family:var(--sans);fill:var(--ink)}
 .bx{fill:var(--soft);stroke:var(--accent);stroke-width:2.5}
 .bxa{fill:var(--accent)} .bxa+text,.on text{fill:var(--on-accent)}
 .ln{stroke:var(--accent);stroke-width:3;fill:none}
+.txt p.tag{max-width:none;border-radius:14px;display:inline-block;font:600 13px/1.3 var(--sans);color:var(--accent);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin:0 0 12px}
 .q{font-family:var(--serif);font-size:clamp(24px,3vw,40px);font-style:italic;color:var(--accent);margin:0 0 12px}
 .foot{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--ink2);margin:0;padding:0 4px}
 .ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
@@ -131,15 +132,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
   <g font-size="16" style="fill:var(--on-accent)"><text x="315" y="86" style="fill:var(--on-accent)">hyväksyy sisällöt</text><text x="315" y="120" style="fill:var(--on-accent)">lukee kartan</text><text x="315" y="154" style="fill:var(--on-accent)">valitsee seuraavan askeleen</text><text x="315" y="188" style="fill:var(--on-accent)">vastaa arvioinnista</text></g></svg></figure>
 </section>
 
-<section class="slide solo" aria-label="Dia 10">
- <div class="txt"><p class="eyebrow">Lopuksi</p><p class="q">“Kasvattaja on aina myös kasvatettava.”</p><p>J. A. Hollo</p></div>
- <figure class="pic" style="max-width:520px"><svg viewBox="0 0 560 120" role="img" aria-label="Tutki, oivalla, sovella.">
-  <rect class="bx" x="10" y="30" width="160" height="60" rx="30"/><text x="90" y="68" text-anchor="middle" font-size="21" font-weight="700">Tutki</text>
-  <rect class="bx" x="200" y="30" width="160" height="60" rx="30"/><text x="280" y="68" text-anchor="middle" font-size="21" font-weight="700">Oivalla</text>
-  <rect class="bxa" x="390" y="30" width="160" height="60" rx="30"/><text x="470" y="68" text-anchor="middle" font-size="21" font-weight="700" style="fill:var(--on-accent)">Sovella</text></svg></figure>
-</section>
-
-<section class="slide" aria-label="Dia 11">
+<section class="slide" aria-label="Dia 10">
  <div class="txt"><p class="eyebrow">Lähteet</p><h2>Mihin tämä nojaa.</h2><p>Talon säännöt vastaavat tai muistuttavat näitä, mutta eivät ole niistä johdettuja.</p></div>
  <div class="txt"><ul style="font-size:clamp(14px,1.3vw,17px)">
  <li>Black, P. &amp; Wiliam, D. (1998). Assessment and classroom learning. <i>Assessment in Education</i> 5(1), 7–74.</li>
@@ -149,8 +142,16 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
  <li>Slamecka, N. J. &amp; Graf, P. (1978). The generation effect. <i>J. Exp. Psychol.: Human Learning and Memory</i> 4(6), 592–604.</li>
  <li>White, R. &amp; Gunstone, R. (1992). <i>Probing Understanding</i>. Falmer Press.</li>
  <li>Wood, D., Bruner, J. S. &amp; Ross, G. (1976). The role of tutoring in problem solving. <i>J. Child Psychol. Psychiatry</i> 17(2), 89–100.</li>
- <li>Virtanen, P., Postareff, L. &amp; Hailikari, T. (2015) ja Toivola, M. &amp; Silfverberg, H. (2015): <b>lähde tarkistettava</b> (täydet tiedot puuttuvat).</li>
+ <li>Virtanen, Postareff &amp; Hailikari (2015); Toivola &amp; Silfverberg (2015): <b>opettajan lähde, tarkistettava</b> (täydet tiedot puuttuvat repossa).</li>
  </ul></div>
+</section>
+
+<section class="slide solo" aria-label="Dia 11">
+ <div class="txt"><p class="eyebrow">Lopuksi</p><p class="q">“Kasvattaja on aina myös kasvatettava.”</p><p>J. A. Hollo</p></div>
+ <figure class="pic" style="max-width:520px"><svg viewBox="0 0 560 120" role="img" aria-label="Tutki, oivalla, sovella.">
+  <rect class="bx" x="10" y="30" width="160" height="60" rx="30"/><text x="90" y="68" text-anchor="middle" font-size="21" font-weight="700">Tutki</text>
+  <rect class="bx" x="200" y="30" width="160" height="60" rx="30"/><text x="280" y="68" text-anchor="middle" font-size="21" font-weight="700">Oivalla</text>
+  <rect class="bxa" x="390" y="30" width="160" height="60" rx="30"/><text x="470" y="68" text-anchor="middle" font-size="21" font-weight="700" style="fill:var(--on-accent)">Sovella</text></svg></figure>
 </section>
 
 </div>
@@ -160,7 +161,9 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
 <script>
 (function(){
 var S=[].slice.call(document.querySelectorAll('.slide')),i=0,n=S.length,wrap=document.getElementById('wrap');
-var SRC=['','Viitekehys: arviointi ohjaa oppimista (assessment for learning) · Virtanen, Postareff & Hailikari 2015','Viitekehys: tutkiva oppiminen · Pedaste ym. 2015','Viitekehys: ennuste–havainto–selitys, käsitteellinen muutos · White & Gunstone 1992; Posner ym. 1982','Viitekehys: tukirakenteet ja yritä ensin · Wood, Bruner & Ross 1976; Slamecka & Graf 1978; Kapur 2008','Viitekehys: formatiivinen arviointi · Black & Wiliam 1998','Viitekehys: käänteinen oppiminen, itsearviointi · Toivola & Silfverberg 2015','Viitekehys: formatiivinen arviointi · Black & Wiliam 1998','Viitekehys: tekoäly ajattelun tukena · Pedagogiikka-asiakirja §18','','Lähteet'];
+var SRC=['','Virtanen, Postareff & Hailikari 2015 (opettajan lähde, tarkistettava)','Pedaste ym. 2015','White & Gunstone 1992; Posner ym. 1982','Wood, Bruner & Ross 1976; Slamecka & Graf 1978; Kapur 2008','Black & Wiliam 1998; Toivola & Silfverberg 2015 (opettajan lähde, tarkistettava)','Black & Wiliam 1998','Black & Wiliam 1998','Pedagogiikka-asiakirja §18','Lähteet',''];
+var FW=['Tutkiva oppiminen','Arviointi ohjaa oppimista','Tutkiva oppiminen','Ennuste–havainto–selitys','Rakentava tuki (scaffolding) · generoinnin vaikutus','Formatiivinen arviointi · itsesäätely · käänteinen oppiminen','Formatiivinen arviointi','Formatiivinen arviointi','Tekoäly ajattelun tukena','',''];
+S.forEach(function(s,j){if(FW[j]){var e=s.querySelector('.eyebrow');if(e){var t=document.createElement('p');t.className='tag';t.textContent='Viitekehys: '+FW[j];e.after(t)}}});
 function show(k){i=Math.max(0,Math.min(n-1,k));S.forEach(function(s,j){s.classList.toggle('cur',j===i);s.setAttribute('aria-hidden',j===i?'false':'true')});
  document.getElementById('num').textContent=(i+1)+' / '+n;document.getElementById('src').textContent='Ruukkilabra · pedagoginen idea'+(SRC[i]?' · '+SRC[i]:'');
  document.getElementById('prev').disabled=i===0;document.getElementById('next').disabled=i===n-1;
