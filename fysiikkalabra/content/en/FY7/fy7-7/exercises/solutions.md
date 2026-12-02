@@ -85,7 +85,7 @@ The claim about the average value is wrong, because the average is zero. The cla
 **Conversions:** $A = 6.0 \cdot 0.01\,\text{m} \cdot 8.0 \cdot 0.01\,\text{m} = 0.0048\,\text{m}^2$ and $f = \dfrac{1200}{60\,\text{s}} = 20\,\text{Hz}$
 **Substitution:** $$\begin{aligned} e_0 &= 150 \cdot 0.25\,\text{T} \cdot 0.0048\,\text{m}^2 \\ &\cdot 2\pi \cdot 20\,\tfrac{1}{\text{s}} \\ &= 22.62\,\text{V} \end{aligned}$$
 **Answer:** $23\,\text{V}$, two significant figures like the dimensions of the coil and the magnetic flux density.
-**Reasonableness:** With round numbers $$\begin{aligned} &150 \cdot 0.25\,\text{T} \cdot 0.005\,\text{m}^2 \\ &\approx 0.19\,\text{Wb} \end{aligned}$$ and $2\pi \cdot 20\,\tfrac{1}{\text{s}} \approx 125\,\tfrac{1}{\text{s}}$, so $e_0 \approx 23\,\text{V}$. If the rotation rate $1200$ had been used as hertz, the result would have been $60$ times as large.
+**Reasonableness:** With round numbers $$\begin{aligned} &150 \cdot 0.25\,\text{T} \cdot 0.005\,\text{m}^2 \\ &\approx 0.19\,\text{Wb} \end{aligned}$$ and $2\pi \cdot 20\,\tfrac{1}{\text{s}} \approx 125\,\tfrac{1}{\text{s}}$, so $e_0 \approx 23\,\text{V}$. If the rotation rate $1200\,\text{r/min}$ had been used as hertz, the result would have been $60$ times as large.
 
 ## fy7-7-L2-02
 **Given:** number of turns $N = 200$, area $A = 30\,\text{cm}^2$, peak value and period read from the graph

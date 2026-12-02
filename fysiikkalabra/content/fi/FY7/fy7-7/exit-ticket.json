@@ -5,6 +5,6 @@
   },
   {
     "q": "Miksi voimalaitoksen generaattorissa pyörii magneetti eikä käämi, josta sähkö otetaan?",
-    "a": "Paikallaan olevan käämin läpi kulkeva vuo muuttuu pyörivän magneetin vuoksi samalla tavalla kuin pyörivässä käämissä, joten syntyy sama vaihtojännite. Suuri virta saadaan paikallaan olevista käämeistä suoraan johtimiin ilman liukurenkaita ja harjoja."
+    "a": "Paikallaan olevan käämin läpi kulkeva vuo muuttuu pyörivän magneetin vuoksi samalla tavalla kuin pyörivässä käämissä, joten syntyy sama vaihtojännite. Suuri kuormavirta saadaan paikallaan olevista käämeistä suoraan johtimiin ilman liukurenkaita ja harjoja. Pieni magnetointivirta johdetaan roottoriin erikseen."
   }
 ]

@@ -81,7 +81,7 @@
 **Muunnokset:** $A = 6{,}0 \cdot 0{,}01\,\text{m} \cdot 8{,}0 \cdot 0{,}01\,\text{m} = 0{,}0048\,\text{m}^2$ ja $f = \dfrac{1200}{60\,\text{s}} = 20\,\text{Hz}$
 **Sijoitus:** $$\begin{aligned} e_0 &= 150 \cdot 0{,}25\,\text{T} \cdot 0{,}0048\,\text{m}^2 \\ &\cdot 2\pi \cdot 20\,\tfrac{1}{\text{s}} \\ &= 22{,}62\,\text{V} \end{aligned}$$
 **Vastaus:** $23\,\text{V}$, kaksi merkitsevää numeroa kuten käämin mitoissa ja magneettivuon tiheydessä.
-**Järkevyys:** Pyöreillä luvuilla $$\begin{aligned} &150 \cdot 0{,}25\,\text{T} \cdot 0{,}005\,\text{m}^2 \\ &\approx 0{,}19\,\text{Wb} \end{aligned}$$ ja $2\pi \cdot 20\,\tfrac{1}{\text{s}} \approx 125\,\tfrac{1}{\text{s}}$, joten $e_0 \approx 23\,\text{V}$. Jos pyörimisnopeutta $1200$ olisi käytetty hertseinä, tulos olisi $60$-kertainen.
+**Järkevyys:** Pyöreillä luvuilla $$\begin{aligned} &150 \cdot 0{,}25\,\text{T} \cdot 0{,}005\,\text{m}^2 \\ &\approx 0{,}19\,\text{Wb} \end{aligned}$$ ja $2\pi \cdot 20\,\tfrac{1}{\text{s}} \approx 125\,\tfrac{1}{\text{s}}$, joten $e_0 \approx 23\,\text{V}$. Jos pyörimisnopeutta $1200\,\text{r/min}$ olisi käytetty hertseinä, tulos olisi $60$-kertainen.
 
 ## fy7-7-L2-02
 **Annettu:** kierroksia $N = 200$, pinta-ala $A = 30\,\text{cm}^2$, kuvaajasta luettu huippuarvo ja jaksonaika

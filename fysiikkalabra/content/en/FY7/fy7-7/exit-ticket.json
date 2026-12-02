@@ -5,6 +5,6 @@
   },
   {
     "q": "Why does the magnet rotate, and not the coil from which the electricity is taken, in a power-plant generator?",
-    "a": "The flux through a stationary coil changes because of the rotating magnet in the same way as in a rotating coil, so the same alternating voltage arises. The large current is taken straight from the stationary coils to the conductors without slip rings and brushes."
+    "a": "The flux through a stationary coil changes because of the rotating magnet in the same way as in a rotating coil, so the same alternating voltage arises. The large load current is taken straight from the stationary coils to the conductors without slip rings and brushes. The small excitation current is led to the rotor separately."
   }
 ]

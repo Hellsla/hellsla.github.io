@@ -135,7 +135,7 @@ Vuo vaihtelee kosinin tavoin, ja sen jyrkkyys vaihtelee sinin tavoin. Siksi jän
 <figure class="unit-photo"><img src="pics/fy7/generator-rotor.webp" alt="Suuri punaruskea lieriö hallin lattialla. Sen ympärillä ihmiset näyttävät pieniltä."><figcaption>Voimalan generaattorin roottori huollossa Belgiassa. Roottorin reunalla on sähkömagneetteja. Kun roottori pyörii, magneettivuo käämien läpi muuttuu koko ajan.</figcaption></figure>
 
 ### Voimalaitoksen generaattori ja tuulivoimala
-Voimalaitosten suurissa generaattoreissa pyörii sähkömagneetti, ja käämit ovat paikallaan sen ympärillä. Paikallaan olevan käämin läpi kulkeva vuo muuttuu samalla tavalla kuin pyörivässä käämissä. Siksi syntyy samanlainen vaihtojännite. Suuri virta saadaan käämeistä ilman liukukoskettimia.
+Voimalaitosten suurissa generaattoreissa pyörii sähkömagneetti, ja käämit ovat paikallaan sen ympärillä. Paikallaan olevan käämin läpi kulkeva vuo muuttuu samalla tavalla kuin pyörivässä käämissä. Siksi syntyy samanlainen vaihtojännite. Suuri kuormavirta saadaan käämeistä ilman liukukoskettimia. Pieni magnetointivirta johdetaan roottoriin erikseen.
 
 Tuulivoimalassa tuuli pyörittää roottoria, ja roottorin akseli pyörittää generaattoria. Roottori pyörii hitaasti, noin $10$–$15$ kierrosta minuutissa. Siksi generaattorissa on joko vaihteisto, joka nostaa pyörimisnopeutta, tai paljon magneettinapoja. Tuulen nopeus vaihtelee. Siksi taajuusmuuttaja muuntaa generaattorin jännitteen verkon taajuuteen $50\,\text{Hz}$.
 
@@ -148,7 +148,7 @@ Käämissä on $N$ kierrosta, ja sen pinta-ala on $A$. Käämi pyörii tasaisest
 sinimuotoinen vaihtojännite ajan funktiona :: e = e_0 \sin(2\pi f t)
 e_0 = NBA \cdot 2\pi f
 ```
-missä $\Phi$ on magneettivuo yhden kierroksen läpi (Wb), $e$ jännitteen hetkellinen arvo eli arvo tietyllä hetkellä (V), $e_0$ jännitteen huippuarvo eli suurin arvo (V), $N$ kierrosten lukumäärä, $B$ magneettivuon tiheys (T), $A$ käämin pinta-ala (m²) ja $f$ pyörimistaajuus eli kierrosten määrä sekunnissa (Hz). Jännitteen taajuus on sama kuin pyörimistaajuus. Jaksonaika eli yhden kierroksen kesto on $T = 1 : f$. Vuo muuttuu pyöriessä epätasaisesti, joten $e$ on hetkellinen jännite. Se on suurin, kun vuo on nolla ja muuttuu nopeimmin. Se on nolla, kun vuo on suurimmillaan.
+missä $\Phi$ on magneettivuo yhden kierroksen läpi ($\text{Wb}$), $e$ jännitteen hetkellinen arvo eli arvo tietyllä hetkellä ($\text{V}$), $e_0$ jännitteen huippuarvo eli suurin arvo ($\text{V}$), $N$ kierrosten lukumäärä, $B$ magneettivuon tiheys ($\text{T}$), $A$ käämin pinta-ala ($\text{m}^2$) ja $f$ pyörimistaajuus eli kierrosten määrä sekunnissa ($\text{Hz}$). Jännitteen taajuus on sama kuin pyörimistaajuus. Jaksonaika eli yhden kierroksen kesto on $T = 1 : f$. Vuo muuttuu pyöriessä epätasaisesti, joten $e$ on hetkellinen jännite. Se on suurin, kun vuo on nolla ja muuttuu nopeimmin. Se on nolla, kun vuo on suurimmillaan.
 
 ```pysahdy
 Generaattorin käämi pyörii tasaisesti $20$ kierrosta sekunnissa. Mikä on syntyvän jännitteen taajuus ja jaksonaika?
