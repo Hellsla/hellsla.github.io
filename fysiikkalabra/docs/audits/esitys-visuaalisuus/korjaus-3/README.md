@@ -27,4 +27,4 @@ Mittari ei todista, että silmä ei näe välkettä, mutta se löysi neljä tode
 - `ruudukko-<leveys>-<vaalea|tumma>-<a>to<b>.png`: siirtymät 1→2, 2→3 (0to1 = 1→2), 9→10 (8to9) ja 6→7 (5to6); ylä kaksi riviä = ennen, ala kaksi riviä = jälkeen, ruutu 110 ms välein.
 - `video-<leveys>-<vaalea|tumma>-1to2.gif` ja `-8to9.gif`: vasen = ennen, oikea = jälkeen.
 Numerointi: `a`/`b` ovat pisteiden indeksejä (alkaen 0); esityksen kohtaukset 1…10 ovat indeksit 0…9.
-Opettajan hyväksyntä kuville: odottaa.
+Opettajan hyväksyntä kuville ja muutoksille: kyllä (opettaja, tässä sessiossa, 2026-12-02: "hyväksyn").
