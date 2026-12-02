@@ -63,7 +63,7 @@
         {
           "text": "Gray measures absorbed energy per unit mass, and sievert weights it according to the type of radiation and the tissue.",
           "correct": true,
-          "feedback": "Correct: the absorbed dose $D = \\tfrac{E}{m}$ is a physical quantity. In the equivalent dose it is multiplied by the radiation weighting factor $w_\\text{R}$ and in the effective dose also by the tissue weighting factor $w_\\text{T}$, so the sievert describes health risk."
+          "feedback": "Correct: the absorbed dose $D = \\tfrac{E}{m}$ is a physical quantity. In the equivalent dose it is multiplied by the radiation weighting factor $w_\\text{R}$ and in the effective dose also by the tissue weighting factor $w_\\text{T}$, so the sievert describes the average long-term health risk."
         },
         {
           "text": "Gray describes only gamma radiation and sievert only alpha radiation, because the types of radiation are absorbed differently.",
@@ -103,7 +103,7 @@
       "level": 2,
       "core": true,
       "text": "The dose rate of a gamma source is $150\\,\\mu\\text{Sv/h}$ at a distance of $1.0\\,\\text{m}$. A maintenance technician works $2.5\\,\\text{m}$ from the source. How long can they work before the dose is $100\\,\\mu\\text{Sv}$? Give the answer in hours.",
-      "answer": 4.2,
+      "answer": 4.1,
       "unit": "h",
       "tolerance": 0.02
     },
@@ -298,7 +298,7 @@
         "model",
         "reasoning"
       ],
-      "answer": 59,
+      "answer": 58,
       "unit": "Bq/m³",
       "tolerance": 0.02,
       "data": {
@@ -335,7 +335,7 @@
         "data",
         "model"
       ],
-      "answer": 2.4,
+      "answer": 2.3,
       "unit": "h",
       "tolerance": 0.04,
       "data": {

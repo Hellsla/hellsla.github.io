@@ -1,18 +1,12 @@
 ## fy8-2-L1-01
-**Given:** wavelength of the helium line $\lambda = 502\,\text{nm}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
+**Given:** energy of the emitted photon $E = 4.50 \cdot 10^{-19}\,\text{J}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
 **Find:** the energy difference $\Delta E = E_\text{u} - E_\text{l}$ in electronvolts
-**Principle:** An atom emits a photon when it moves from a higher energy state to a lower one. Energy is conserved, so the energy $hf$ of the photon is the difference between the energies of the states, and the frequency is obtained from the wavelength with the equation $c = f\lambda$.
-**Formula:** $\Delta E = hf$ and $f = \tfrac{c}{\lambda}$, so $\Delta E = \dfrac{hc}{\lambda}$
-**Conversions:** $502\,\text{nm} = 502 \cdot 10^{-9}\,\text{m}$. The result in joules is converted to electronvolts by dividing by $1.602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$.
-**Substitution:** $$
-\begin{aligned}
-hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
-&\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\
-&= 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}
-\end{aligned}
-$$ and $\Delta E = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{502 \cdot 10^{-9}\,\text{m}} = 3.9571 \cdot 10^{-19}\,\text{J} = \dfrac{3.9571 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} = 2.4701\,\text{eV}$
-**Answer:** $2.47\,\text{eV}$, three significant figures like the wavelength $502\,\text{nm}$.
-**Reasonableness:** With the estimate $hc \approx 1240\,\text{eV}\,\text{nm}$ we get $\tfrac{1240}{502}\,\text{eV} \approx 2.5\,\text{eV}$. The energy of a photon of green light is between those of red ($1.9\,\text{eV}$) and violet ($3.0\,\text{eV}$), as it should be.
+**Principle:** An atom emits a photon when it moves from a higher energy state to a lower one. Energy is conserved, so the energy of the photon is the difference between the energies of the states: $\Delta E = E$. The task only converts the unit from joules to electronvolts.
+**Formula:** $\Delta E = E$ and $E[\text{eV}] = \dfrac{E[\text{J}]}{1.602 \cdot 10^{-19}\,\text{J/eV}}$
+**Conversions:** $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$, so the energy given in joules is divided by $1.602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$.
+**Substitution:** $\Delta E = E = 4.50 \cdot 10^{-19}\,\text{J} = \dfrac{4.50 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} = 2.8090\,\text{eV}$
+**Answer:** $2.81\,\text{eV}$, three significant figures like the energy $4.50 \cdot 10^{-19}\,\text{J}$.
+**Reasonableness:** With the estimate $1\,\text{eV} \approx 1.6 \cdot 10^{-19}\,\text{J}$ we get $\tfrac{4.5}{1.6}\,\text{eV} \approx 2.8\,\text{eV}$. This is the energy of a photon of visible light ($1.7$–$3.3\,\text{eV}$), so the line is light, as a spectral line of an atom often is.
 
 ## fy8-2-L1-02
 **Given:** energy difference $\Delta E = 2.86\,\text{eV}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
@@ -179,20 +173,18 @@ $$ and $\lambda_\text{min} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5
 **Reasonableness:** The limit is shorter than the shortest visible line of the series, $410\,\text{nm}$, as it should be, and just below the visible range ($380\,\text{nm}$): the last lines of the series are ultraviolet.
 
 ## fy8-2-L3-02
-**Given:** wavelength of the radiation absorbed by carbon dioxide $\lambda = 15.0\,\mu\text{m}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
-**Find:** the energy difference $\Delta E$ of the vibrational states in millielectronvolts
-**Principle:** The energy of the vibration of a molecule is quantised like the energy of the electron shell of an atom. A molecule absorbs a photon only if the energy of the photon is exactly the difference between two states, so the difference is obtained from the wavelength of the absorbed radiation.
-**Formula:** $\Delta E = hf = \dfrac{hc}{\lambda}$
-**Conversions:** $15.0\,\mu\text{m} = 15.0 \cdot 10^{-6}\,\text{m}$. Joules are converted to electronvolts by dividing by $1.602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$ and electronvolts to millielectronvolts by substituting $1\,\text{eV} = 1000\,\text{meV}$.
-**Substitution:** $$
+**Find:** why carbon dioxide absorbs radiation with the wavelength $15.0\,\mu\text{m}$ but not visible light.
+**Principle:** The energy of the vibration of a molecule is quantised like the energy of the electron shell of an atom. A molecule absorbs a photon only if the energy of the photon is exactly the difference between two of its energy states. So the energy of the photon is compared with the energy differences between the states.
+**Model answer:** The energy of the photon is $$
 \begin{aligned}
-hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
-&\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\
-&= 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}
+E &= \dfrac{hc}{\lambda} \\
+&\approx \dfrac{1240\,\text{eV nm}}{15\,000\,\text{nm}} \\
+&= 0.083\,\text{eV}
 \end{aligned}
-$$ and $\Delta E = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{15.0 \cdot 10^{-6}\,\text{m}} = 1.3243 \cdot 10^{-20}\,\text{J} = \dfrac{1.3243 \cdot 10^{-20}}{1.602 \cdot 10^{-19}}\,\text{eV} = 0.082666\,\text{eV} = 82.666\,\text{meV}$
-**Answer:** $82.7\,\text{meV}$, three significant figures like the wavelength $15.0\,\mu\text{m}$.
-**Reasonableness:** The wavelength is $30$ times the $500\,\text{nm}$ of visible light, so the energy is about one thirtieth of the energy $2.5\,\text{eV}$ of its photon: $2.5\,\text{eV} : 30 \approx 0.083\,\text{eV}$. An energy difference this small corresponds to infrared radiation, not to visible light: the molecule cannot absorb visible light in this transition, but it does absorb the infrared radiation of the ground.
+$$ ($82.7\,\text{meV}$). This is in the range $0.08$–$0.5\,\text{eV}$ of the energy differences between vibrational states, so a carbon dioxide molecule has states whose difference matches the photon, and the molecule absorbs it (this comparison is required: merely stating “the photon fits” is not enough).
+
+The energy of a photon of visible light is $1.7$–$3.3\,\text{eV}$, more than three times greater than even the largest difference between vibrational states, $0.5\,\text{eV}$. No difference between vibrational states matches such a large energy, so the molecule does not absorb visible light and it passes through the atmosphere.
+**Reasonableness:** The ratio $\tfrac{1.7\,\text{eV}}{0.083\,\text{eV}} \approx 20$ matches the ratio of the wavelengths $15\,000\,\text{nm} : 730\,\text{nm} \approx 20$, as it should.
 
 ## fy8-2-L3-03
 **Given:** wavelength of the absorbed UV photon $\lambda_\text{UV} = 365\,\text{nm}$, energy of the first emitted photon $E_1 = 1.20\,\text{eV}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$

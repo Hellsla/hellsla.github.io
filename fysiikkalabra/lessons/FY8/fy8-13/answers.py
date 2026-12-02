@@ -17,7 +17,7 @@ a["fy8-13-L1-05"] = 64 * 0.5 ** (18 / 6.0)             # 64 µSv/h behind 18 mm 
 D = 0.60e-3 / 0.020                                    # thyroid 0,60 mJ in 20 g: D = 0,030 Gy = 30 mGy, beta w_R = 1
 a["fy8-13-L2-01"] = 0.04 * 1 * D * 1e3                 # H_E = 0,04 · 30 mSv = 1,2 mSv
 Hd = 150 * (1.0 / 2.5) ** 2                            # 150 µSv/h at 1,0 m -> 24 µSv/h at 2,5 m
-a["fy8-13-L2-02"] = 100 / Hd                           # t = 100 µSv : 24 µSv/h = 4,17 h -> 4,2 h
+a["fy8-13-L2-02"] = math.floor(100 / Hd * 10) / 10     # t = 100 µSv : 24 µSv/h = 4,1667 h; an "at most" limit is rounded down: 4,1 h (4,1 h · 24 = 98,4 µSv; 4,2 h would give 100,8 µSv)
 a["fy8-13-L2-03"] = 4.0 * 300 / 94                     # radon dose ∝ concentration: 12,77 mSv -> 13 mSv
 a["fy8-13-L2-04"] = 6.0 * math.log2(96 / 3.0)          # 96 -> 3,0 µSv/h = 1/32 = 5 half-value layers: 30 mm
 # Level 3: reasoning or an unfamiliar context
@@ -34,10 +34,10 @@ k = [r * r * h for r, h in [(0.50, 410), (1.00, 98.0), (1.50, 44.0), (2.00, 26.0
 a["fy8-13-L2-06"] = sum(k) / len(k) / 3.0 ** 2         # k_ka = 100,875 (sum 403,5 / 4); H(3,0 m) = 11,2 µSv/h
 a["fy8-13-L2-07"] = 20 * 0.63e-3 / 1.8 * 1e3           # liver 0,63 mJ in 1,8 kg: D = 0,35 mGy; alpha w_R = 20: 7,0 mSv
 cm = (380 + 260 + 140 + 300) / 4                       # sum 1080 / 4 = 270 Bq/m³ (annual mean); dose now 4,0 · 270/94 · 0,80 = 9,19 mSv
-a["fy8-13-L3-04"] = 2.0 / (4.0 * 0.80) * 94            # target 2,0 mSv: c = 2,0 / (4,0 · 0,80) · 94 = 58,75 Bq/m³ -> 59
+a["fy8-13-L3-04"] = math.floor(2.0 / (4.0 * 0.80) * 94)  # target 2,0 mSv: c = 58,75 Bq/m³, a maximum, rounded down -> 58
 # fy8-13-L2-08 is a multiple-choice task (no number): 12 · 6 · 9,0 h = 648 h; 3,0 µSv/h · 648 h = 1944 µSv ≈ 2 mSv
 Hd5 = 240 * (1.0 / 2.0) ** 2 * 0.5 ** (10 / 4.0)       # 240 µSv/h at 1,0 m, 2,0 m, 10 cm concrete d½ 4,0 cm: 10,61 µSv/h
-a["fy8-13-L3-05"] = 25 / Hd5                           # t = 25 µSv : 10,61 µSv/h = 2,357 h -> 2,4 h
+a["fy8-13-L3-05"] = math.floor(25 / Hd5 * 10) / 10     # t = 25 µSv : 10,61 µSv/h = 2,357 h; a maximum, rounded down: 2,3 h (2,4 h would give 25,5 µSv)
 a["fy8-13-L2-09"] = 0.10 * 8760 / 1000             # aineisto STUK-A263 (2020): 0,10 µSv/h · 8760 h = 876 µSv = 0,876 mSv -> 0,88 mSv; radon 4 / 5,9 = 67,8 %
 # Figure tasks on fy8-13/vaimennus (80 µSv/h at d = 0, d½ = 5,0 cm read from the graph)
 a["fy8-13-L2-10"] = 80.0 * 0.5 ** (12 / 5.0)           # behind 12 cm: 80 · 0,5^2,4 = 15,16 µSv/h -> 15 µSv/h

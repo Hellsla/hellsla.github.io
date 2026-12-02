@@ -1,18 +1,12 @@
 ## fy8-2-L1-01
-**Annettu:** heliumin viivan aallonpituus $\lambda = 502\,\text{nm}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
+**Annettu:** lähetetyn fotonin energia $E = 4{,}50 \cdot 10^{-19}\,\text{J}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** energiatilojen erotus $\Delta E = E_\text{y} - E_\text{a}$ elektronivoltteina
-**Periaate:** Atomi lähettää fotonin siirtyessään ylemmästä energiatilasta alempaan. Energia säilyy, joten fotonin energia $hf$ on tilojen energioiden erotus, ja taajuus saadaan aallonpituudesta yhtälöstä $c = f\lambda$.
-**Kaava:** $\Delta E = hf$ ja $f = \tfrac{c}{\lambda}$, joten $\Delta E = \dfrac{hc}{\lambda}$
-**Muunnokset:** $502\,\text{nm} = 502 \cdot 10^{-9}\,\text{m}$. Tulos jouleina muutetaan elektronivolteiksi jakamalla luvulla $1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$.
-**Sijoitus:** $$
-\begin{aligned}
-hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
-&\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\
-&= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
-\end{aligned}
-$$ ja $\Delta E = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{502 \cdot 10^{-9}\,\text{m}} = 3{,}9571 \cdot 10^{-19}\,\text{J} = \dfrac{3{,}9571 \cdot 10^{-19}}{1{,}602 \cdot 10^{-19}}\,\text{eV} = 2{,}4701\,\text{eV}$
-**Vastaus:** $2{,}47\,\text{eV}$, kolme merkitsevää numeroa kuten aallonpituudessa $502\,\text{nm}$.
-**Järkevyys:** Arviolla $hc \approx 1240\,\text{eV}\,\text{nm}$ saadaan $\tfrac{1240}{502}\,\text{eV} \approx 2{,}5\,\text{eV}$. Vihreän valon fotonin energia on punaisen ($1{,}9\,\text{eV}$) ja violetin ($3{,}0\,\text{eV}$) välissä, kuten pitää.
+**Periaate:** Atomi lähettää fotonin siirtyessään ylemmästä energiatilasta alempaan. Energia säilyy, joten fotonin energia on tilojen energioiden erotus: $\Delta E = E$. Tehtävässä vain yksikkö muutetaan jouleista elektronivoltteihin.
+**Kaava:** $\Delta E = E$ ja $E[\text{eV}] = \dfrac{E[\text{J}]}{1{,}602 \cdot 10^{-19}\,\text{J/eV}}$
+**Muunnokset:** $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$, joten jouleina annettu energia jaetaan luvulla $1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$.
+**Sijoitus:** $\Delta E = E = 4{,}50 \cdot 10^{-19}\,\text{J} = \dfrac{4{,}50 \cdot 10^{-19}}{1{,}602 \cdot 10^{-19}}\,\text{eV} = 2{,}8090\,\text{eV}$
+**Vastaus:** $2{,}81\,\text{eV}$, kolme merkitsevää numeroa kuten energiassa $4{,}50 \cdot 10^{-19}\,\text{J}$.
+**Järkevyys:** Arviolla $1\,\text{eV} \approx 1{,}6 \cdot 10^{-19}\,\text{J}$ saadaan $\tfrac{4{,}5}{1{,}6}\,\text{eV} \approx 2{,}8\,\text{eV}$. Tämä on näkyvän valon fotonin energia ($1{,}7$–$3{,}3\,\text{eV}$), joten viiva on valoa, kuten atomin spektriviiva usein on.
 
 ## fy8-2-L1-02
 **Annettu:** energiatilojen erotus $\Delta E = 2{,}86\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
@@ -179,20 +173,18 @@ $$ ja $\lambda_\text{min} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{
 **Järkevyys:** Raja on lyhyempi kuin sarjan lyhin näkyvä viiva $410\,\text{nm}$, kuten pitää, ja juuri näkyvän alueen ($380\,\text{nm}$) alapuolella: sarjan viimeiset viivat ovat ultraviolettia.
 
 ## fy8-2-L3-02
-**Annettu:** hiilidioksidin absorboiman säteilyn aallonpituus $\lambda = 15{,}0\,\mu\text{m}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
-**Kysytty:** värähtelytilojen energiaero $\Delta E$ millielektronivoltteina
-**Periaate:** Molekyylin värähtelyn energia on kvantittunut kuten atomin elektroniverhon energia. Molekyyli absorboi fotonin vain, jos fotonin energia on täsmälleen kahden tilan erotus, joten erotus saadaan absorboituvan säteilyn aallonpituudesta.
-**Kaava:** $\Delta E = hf = \dfrac{hc}{\lambda}$
-**Muunnokset:** $15{,}0\,\mu\text{m} = 15{,}0 \cdot 10^{-6}\,\text{m}$. Joulet muutetaan elektronivolteiksi jakamalla luvulla $1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$ ja elektronivoltit millielektronivolteiksi sijoittamalla $1\,\text{eV} = 1000\,\text{meV}$.
-**Sijoitus:** $$
+**Kysytty:** miksi hiilidioksidi absorboi aallonpituuden $15{,}0\,\mu\text{m}$ säteilyä mutta ei näkyvää valoa.
+**Periaate:** Molekyylin värähtelyn energia on kvantittunut kuten atomin elektroniverhon energia. Molekyyli absorboi fotonin vain, jos fotonin energia on täsmälleen kahden sen energiatilan erotus. Siksi fotonin energiaa verrataan tilojen energiaeroihin.
+**Mallivastaus:** Fotonin energia on $$
 \begin{aligned}
-hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
-&\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\
-&= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
+E &= \dfrac{hc}{\lambda} \\
+&\approx \dfrac{1240\,\text{eV nm}}{15\,000\,\text{nm}} \\
+&= 0{,}083\,\text{eV}
 \end{aligned}
-$$ ja $\Delta E = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{15{,}0 \cdot 10^{-6}\,\text{m}} = 1{,}3243 \cdot 10^{-20}\,\text{J} = \dfrac{1{,}3243 \cdot 10^{-20}}{1{,}602 \cdot 10^{-19}}\,\text{eV} = 0{,}082666\,\text{eV} = 82{,}666\,\text{meV}$
-**Vastaus:** $82{,}7\,\text{meV}$, kolme merkitsevää numeroa kuten aallonpituudessa $15{,}0\,\mu\text{m}$.
-**Järkevyys:** Aallonpituus on $30$ kertaa näkyvän valon $500\,\text{nm}$, joten energia on noin kolmaskymmenesosa sen fotonin energiasta $2{,}5\,\text{eV}$: $2{,}5\,\text{eV} : 30 \approx 0{,}083\,\text{eV}$. Näin pienellä energiaerolla molekyyli ei voi absorboida näkyvää valoa tästä tilasta, mutta maanpinnan infrapunasäteilyä se absorboi.
+$$ ($82{,}7\,\text{meV}$). Tämä on värähtelytilojen energiaerojen alueella $0{,}08$–$0{,}5\,\text{eV}$, joten hiilidioksidimolekyylillä on tilat, joiden erotus vastaa fotonia, ja molekyyli absorboi sen (tämä vertailu vaaditaan: pelkkä toteamus ”fotoni sopii” ei riitä).
+
+Näkyvän valon fotonin energia on $1{,}7$–$3{,}3\,\text{eV}$, eli yli kolme kertaa suurempi kuin suurinkaan värähtelytilojen ero $0{,}5\,\text{eV}$. Mikään värähtelytilojen erotus ei vastaa näin suurta energiaa, joten molekyyli ei absorboi näkyvää valoa vaan se kulkee ilmakehän läpi.
+**Järkevyys:** Suhde $\tfrac{1{,}7\,\text{eV}}{0{,}083\,\text{eV}} \approx 20$ vastaa aallonpituuksien suhdetta $15\,000\,\text{nm} : 730\,\text{nm} \approx 20$, kuten pitää.
 
 ## fy8-2-L3-03
 **Annettu:** absorboidun UV-fotonin aallonpituus $\lambda_\text{UV} = 365\,\text{nm}$, ensimmäisen lähetetyn fotonin energia $E_1 = 1{,}20\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$

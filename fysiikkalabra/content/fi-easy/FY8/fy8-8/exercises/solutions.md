@@ -29,27 +29,14 @@
 **Järkevyys:** Massaluku pysyy $14$:ssä ja varausluku täsmää: $6 = 7 - 1$. Hiili-14:ssä on kahdeksan neutronia ja kuusi protonia. Neutroneja on enemmän kuin kevyelle pysyvälle ytimelle sopii. Siksi beeta miinus -hajoaminen siirtää sen kohti pysyvien ytimien vyötä.
 
 ## fy8-8-L1-04
-**Annettu:** gammafotonin energia $E_\gamma = 59{,}54\,\text{keV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{keV} = 1000\,\text{eV}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
-**Kysytty:** fotonin aallonpituus $\lambda$ pikometreinä
-**Periaate:** Gammasäteily on sähkömagneettista säteilyä. Fotonin energia on siis $\tfrac{hc}{\lambda}$ kuten näkyvän valon fotonilla.
-**Kaava:** Fotonin energia $E_\gamma = hf$ ja aaltoyhtälö $c = f\lambda$, joten: $$
-\begin{aligned}
-f &= \frac{c}{\lambda} \\
-E_\gamma &= hf \\
-&= \frac{hc}{\lambda} \\
-\lambda &= \frac{hc}{E_\gamma}
-\end{aligned}
-$$
-**Muunnokset:** $E_\gamma = 59{,}54\,\text{keV} = 59{,}54 \cdot 1000 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 9{,}5383 \cdot 10^{-15}\,\text{J}$. Lopuksi $1\,\text{m} = 10^{12}\,\text{pm}$.
-**Sijoitus:** Tulo $$
-\begin{aligned}
-hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
-&\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\
-&= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
-\end{aligned}
-$$. $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{9{,}5383 \cdot 10^{-15}\,\text{J}} = 2{,}0826 \cdot 10^{-11}\,\text{m} = 20{,}826\,\text{pm}$
-**Vastaus:** $20{,}8\,\text{pm}$, kolme merkitsevää numeroa. Energia on annettu neljällä numerolla, joten $20{,}83\,\text{pm}$ on yhtä oikein.
-**Järkevyys:** Esimerkin cesiumin fotoni $661{,}7\,\text{keV}$ on noin $11$ kertaa energisempi. Sen aallonpituus $1{,}874\,\text{pm}$ on noin $11$ kertaa lyhyempi: $20{,}8 : 1{,}874 \approx 11$. Aallonpituus on pienempi kuin atomin halkaisija noin $100\,\text{pm}$.
+**Annettu:** emoydin ${}^{13}_{7}\text{N}$, beeta plus -hajoaminen; positroni on ${}^{0}_{+1}\text{e}$ ja neutriinolla $\nu$ on massaluku $0$ ja varausluku $0$
+**Kysytty:** täydellinen hajoamisyhtälö ja tytärytimen järjestysluku $Z'$
+**Periaate:** Beeta plus -hajoamisessa protoni muuttuu neutroniksi. Ytimestä lähtevät positroni ja neutriino. Hajoamisyhtälössä massaluku ja varausluku säilyvät, kun positronin varausluku $+1$ lasketaan mukaan.
+**Kaava:** $A = A' + 0$ ja $Z = Z' + 1$, joten $A' = A$ ja $Z' = Z - 1$
+**Muunnokset:** Ei tarvita, koska luvut ovat kappalemääriä.
+**Sijoitus:** $A' = 13$ ja $Z' = 7 - 1 = 6$. Tytärydin on hiili-13 ${}^{13}_{6}\text{C}$, ja yhtälö on ${}^{13}_{7}\text{N} \to {}^{13}_{6}\text{C} + {}^{0}_{+1}\text{e} + \nu$
+**Vastaus:** $6$. Tulos on tarkka kokonaisluku, koska varausluvut ovat kappalemääriä.
+**Järkevyys:** Yhtälö täsmää: massaluvut $13 = 13 + 0$ ja varausluvut $7 = 6 + 1$. Emoytimessä on $13 - 7 = 6$ neutronia ja tytärytimessä $13 - 6 = 7$ neutronia, eli protoni on muuttunut neutroniksi. Hiili-13 on pysyvä hiilen isotooppi.
 
 ## fy8-8-L1-05
 **Annettu:** emoydin ${}^{18}_{9}\text{F}$, beeta plus -hajoaminen; positroni on ${}^{0}_{+1}\text{e}$
@@ -151,10 +138,10 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\
 &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
-$$. $E_\text{v} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 3{,}6118 \cdot 10^{-19}\,\text{J} = 2{,}2545\,\text{eV}$ ja $$
+$$. $E_\text{v} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 3{,}6118 \cdot 10^{-19}\,\text{J} = 2{,}25454\,\text{eV}$ ja $$
 \begin{aligned}
-&661\,700\,\text{eV} : 2{,}2545\,\text{eV} \\
-&= 293\,500
+&661\,700\,\text{eV} : 2{,}25454\,\text{eV} \\
+&= 293\,497
 \end{aligned}
 $$
 **Vastaus:** noin $293\,000$ eli $2{,}93 \cdot 10^{5}$ kertaa suurempi. Vastauksessa on kolme merkitsevää numeroa, kuten aallonpituudessa $550\,\text{nm}$.
@@ -208,7 +195,7 @@ $$). Beetahajoamisissa massaluku säilyy, kuten pitää.
 ## fy8-8-L2-07
 **Annettu:** kalibrointipisteet (kanava, energia): $(98;\ 59{,}54\,\text{keV})$, $(1104;\ 661{,}7\,\text{keV})$, $(1961;\ 1173{,}2\,\text{keV})$ ja $(2227;\ 1332{,}5\,\text{keV})$; tuntemattoman piikin kanava $1531$
 **Kysytty:** tuntemattoman piikin energia $E_\gamma$ kiloelektronivoltteina
-**Periaate:** Kanavanumero on verrannollinen fotonin energiaan. Pisteet asettuvat siksi suoralle $E_\gamma = k \cdot K + b$, missä $K$ on kanavanumero. Mittauksissa on pientä satunnaisvaihtelua. Siksi suora sovitetaan kaikkiin pisteisiin, eikä yhdistetä vain kahta pistettä.
+**Periaate:** Kanavanumero riippuu lineaarisesti fotonin energiasta. Pisteet asettuvat siksi suoralle $E_\gamma = k \cdot K + b$, missä $K$ on kanavanumero. Mittauksissa on pientä satunnaisvaihtelua. Siksi suora sovitetaan kaikkiin pisteisiin, eikä yhdistetä vain kahta pistettä.
 **Kuvaajan lukeminen:** Vaaka-akselille piirretään kanavanumero $K$ välille $0 \dots 2500$ ja pystyakselille energia $E_\gamma$ välille $0 \dots 1500\,\text{keV}$. Neljä pistettä osuu lähes suoralle, ja suora kulkee lähellä origoa. Pisteet poikkeavat suorasta alle $1\,\text{keV}$. Suoran kulmakerroin on noin $0{,}598\,\text{keV}$ kanavaa kohti. Suora leikkaa pystyakselin lähellä arvoa $1{,}2\,\text{keV}$. Kanavalta $1531$ nostetaan pystysuora viiva suoralle ja luetaan energia pystyakselilta.
 **Kaava:** $E_\gamma = k \cdot K + b$, missä $k \approx 0{,}598\,\text{keV}$ kanavaa kohti ja $b \approx 1{,}2\,\text{keV}$
 **Muunnokset:** Ei tarvita, koska energia luetaan suoraan kiloelektronivoltteina.
@@ -332,6 +319,8 @@ $$, ja se on viiva $681{,}3\,\text{keV}$.
 
 Kaikki viisi viivaa selittyvät, kun mittausepävarmuus on alle $0{,}5\,\text{keV}$. Muu järjestys ei toimi. Jos toinen taso olisi $681{,}3\,\text{keV}$, siirtymä $E_2 - E_1 = 330{,}1\,\text{keV}$ puuttuisi taulukosta ja viiva $468{,}9\,\text{keV}$ jäisi selittämättä.
 
+Toinen ehdokas $E_2 = 351{,}2 + 681{,}3 = 1032{,}5\,\text{keV}$ selittäisi viivat $351{,}2$, $468{,}9$, $681{,}3$ ja $1501{,}4\,\text{keV}$, mutta viiva $820{,}5\,\text{keV}$ jäisi selittämättä ja taulukosta puuttuisi kaksi siirtymää, $1032{,}5\,\text{keV}$ ja $1150{,}2\,\text{keV}$, vaikka vain yksi saa puuttua.
+
 b) Puuttuva siirtymä on ylimmältä tasolta alimmalle viritystasolle: $E_\text{p} = E_3 - E_1 = 1501{,}4 - 351{,}2 = 1150{,}2\,\text{keV}$.
 
 c) $$
@@ -354,7 +343,7 @@ $$ ja $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}8427 \c
 **Kaava:** $E_\gamma = E_\text{ylempi} - E_\text{alempi}$, josta $E_\text{X} = E_1 + E_\gamma$
 **Muunnokset:** Ei tarvita, koska kaikki energiat ovat kiloelektronivoltteina.
 **Sijoitus:** $E_\text{X} = E_1 + E_\gamma = 1332{,}5\,\text{keV} + 826{,}1\,\text{keV} = 2158{,}6\,\text{keV}$. Tasokaaviossa perustila on alhaalla, sen yläpuolella taso $1332{,}5\,\text{keV}$ ja ylimpänä taso X $2158{,}6\,\text{keV}$. Nuolet: X $\to$ alin viritystaso ($826{,}1\,\text{keV}$) ja alin viritystaso $\to$ perustila ($1332{,}5\,\text{keV}$).
-**Vastaus:** $2159\,\text{keV}$ eli $2{,}159\,\text{MeV}$ perustilan yläpuolella, neljä merkitsevää numeroa kuten annetuissa energioissa.
+**Vastaus:** $2159\,\text{keV}$ eli $2{,}159\,\text{MeV}$ perustilan yläpuolella, neljä merkitsevää numeroa. Annetuissa energioissa $1332{,}5$ ja $826{,}1\,\text{keV}$ on viisi ja neljä numeroa, joten tarkempi $2158{,}6\,\text{keV}$ on yhtä oikein.
 **Järkevyys:** Taso X on alinta viritystasoa ylempänä, kuten pitää. Se on myös alempana kuin ylin taso, jolta vahvat piikit lähtevät: $$
 \begin{aligned}
 1332{,}5\,\text{keV} \\
@@ -413,6 +402,6 @@ $$ ja $$
 \end{aligned}
 $$
 
-**Vastaus:** $0{,}495\,\text{pm}$, kolme merkitsevää numeroa kuten annetuissa aallonpituuden vakioissa. Tasot ovat $1332{,}5$, $2158{,}6$ ja $2505{,}7\,\text{keV}$ perustilan yläpuolella, ja suoran siirtymän energia on $2505{,}7\,\text{keV}$.
+**Vastaus:** $0{,}495\,\text{pm}$, kolme merkitsevää numeroa, koska se on lopputuloksen oletustarkkuus. Tasot ovat $1332{,}5$, $2158{,}6$ ja $2505{,}7\,\text{keV}$ perustilan yläpuolella, ja suoran siirtymän energia on $2505{,}7\,\text{keV}$.
 
 **Järkevyys:** Suoran siirtymän energia on suurempi kuin kumpikaan vahvoista piikeistä ($1332{,}5\,\text{keV}$ ja $1173{,}2\,\text{keV}$), joten aallonpituuden pitää olla lyhyempi kuin niiden aallonpituudet $0{,}93\,\text{pm}$ ja $1{,}06\,\text{pm}$. Tulos $0{,}495\,\text{pm}$ on lyhyempi. Lisäksi $347{,}1 + 826{,}1 = 1173{,}2$, joten kaksi reittiä tasolta C tasolle A antavat saman energian.

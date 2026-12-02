@@ -123,11 +123,12 @@ $$
 
 **Substitution:** $t = \dfrac{100\,\mu\text{Sv}}{150\,\mu\text{Sv/h}} \cdot \left(\dfrac{2.5\,\text{m}}{1.0\,\text{m}}\right)^2 = 0.66667\,\text{h} \cdot 6.25 = 4.1667\,\text{h}$
 
-**Answer:** $4.2\,\text{h}$, two significant figures like the distances $1.0\,\text{m}$ and $2.5\,\text{m}$.
+**Answer:** $4.1\,\text{h}$. The exact result $4.1667\,\text{h}$ is rounded down because the dose limit $100\,\mu\text{Sv}$ is a maximum: rounding up would give $4.2\,\text{h}$ and a dose of $100.8\,\mu\text{Sv}$, which would exceed the limit.
 
 **Reasonableness:** The dose rate at the workplace is $150 : 6.25 = 24\,\mu\text{Sv/h}$, and $$
 \begin{aligned}
-4.2\,\text{h} \cdot 24\,\mu\text{Sv/h} &\approx 100\,\mu\text{Sv}
+H &= \dot{H}t = 4.1\,\text{h} \cdot 24\,\mu\text{Sv/h} \\
+&= 98.4\,\mu\text{Sv} \le 100\,\mu\text{Sv}
 \end{aligned}
 $$. At a distance of one metre the same dose would accumulate in under an hour, so distance lengthens the working time many times over.
 
@@ -243,7 +244,7 @@ $$
 ## fy8-13-L1-06
 **Asked:** which statement correctly describes the difference between the absorbed dose (gray) and the effective dose (sievert)
 
-**Principle:** The absorbed dose $D = \tfrac{E}{m}$ only tells how much energy is absorbed per unit mass. In the equivalent dose it is multiplied by the radiation weighting factor $w_\text{R}$ and in the effective dose also by the tissue weighting factors $w_\text{T}$, so the sievert describes the health risk of radiation.
+**Principle:** The absorbed dose $D = \tfrac{E}{m}$ only tells how much energy is absorbed per unit mass. In the equivalent dose it is multiplied by the radiation weighting factor $w_\text{R}$ and in the effective dose also by the tissue weighting factors $w_\text{T}$, so the sievert describes the average long-term health risk of radiation.
 
 **Model answer:** The correct statement is the one according to which the gray tells the energy absorbed in tissue per unit mass and the sievert also takes into account the type of radiation and the sensitivity of the tissue.
 
@@ -386,7 +387,7 @@ In part d) the same equation is solved for the concentration.
 \end{aligned}
 $$, so $c_\text{avg} = \dfrac{1080\,\tfrac{\text{Bq}}{\text{m}^3}}{4} = 270\,\tfrac{\text{Bq}}{\text{m}^3}$; b) $H = 4.0\,\text{mSv} \cdot \dfrac{270\,\tfrac{\text{Bq}}{\text{m}^3}}{94\,\tfrac{\text{Bq}}{\text{m}^3}} \cdot 0.80 = 4.0\,\text{mSv} \cdot 2.8723 \cdot 0.80 = 9.19\,\text{mSv}$; d) $c = \dfrac{2.0\,\text{mSv}}{4.0\,\text{mSv} \cdot 0.80} \cdot 94\,\tfrac{\text{Bq}}{\text{m}^3} = 0.625 \cdot 94\,\tfrac{\text{Bq}}{\text{m}^3} = 58.75\,\tfrac{\text{Bq}}{\text{m}^3}$
 
-**Answer:** $59\,\tfrac{\text{Bq}}{\text{m}^3}$, two significant figures like the target dose $2.0\,\text{mSv}$. The dose in part b) is about $9.2\,\text{mSv}$.
+**Answer:** $58\,\tfrac{\text{Bq}}{\text{m}^3}$. The exact result $58.75\,\tfrac{\text{Bq}}{\text{m}^3}$ is rounded down because the concentration is a maximum: rounding up would give a dose above the target $2.0\,\text{mSv}$. The dose in part b) is about $9.2\,\text{mSv}$.
 
 **Model answer on part c):** The radon concentration is highest in winter, because warm indoor air rises and draws radon from the ground (the chimney effect) and the windows are closed.
 
@@ -433,7 +434,7 @@ $$
 \end{aligned}
 $$; c) $t = \dfrac{25\,\mu\text{Sv}}{10.61\,\mu\text{Sv/h}} = 2.357\,\text{h}$
 
-**Answer:** $2.4\,\text{h}$, two significant figures like the dose limit $25\,\mu\text{Sv}$ and the thickness of the wall $10\,\text{cm}$. The dose rate in part b) is about $11\,\mu\text{Sv/h}$.
+**Answer:** $2.3\,\text{h}$. The exact result $2.357\,\text{h}$ is rounded down because the dose limit $25\,\mu\text{Sv}$ is a maximum: rounding up would give $2.4\,\text{h}$ and a dose of $25.5\,\mu\text{Sv}$, which would exceed the limit. The dose rate in part b) is about $11\,\mu\text{Sv/h}$.
 
 **Model answer on part d):** The formula assumes that the photons hitting the concrete are either absorbed or pass through with the same proportion. In reality some of the gamma radiation scatters in the wall and the surroundings, and the scattered radiation can raise the dose rate at the workstation above the calculated value.
 
@@ -441,7 +442,8 @@ The point-source assumption and the reading of the half-value thickness from the
 
 **Reasonableness:** Behind the wall at a distance of $1.0\,\text{m}$ the dose rate would be $240 \cdot \left(\tfrac{1}{2}\right)^{2.5} = 42.4\,\mu\text{Sv/h}$, which lies between the table values $60.5$ and $29.8\,\mu\text{Sv/h}$, just as $10\,\text{cm}$ lies between the thicknesses $8.0\,\text{cm}$ and $12.0\,\text{cm}$. The distance $2.0\,\text{m}$ reduces it to a quarter, that is, to $10.6\,\mu\text{Sv/h}$, and $$
 \begin{aligned}
-2.4\,\text{h} \cdot 10.6\,\mu\text{Sv/h} &\approx 25\,\mu\text{Sv}
+H &= \dot{H}t = 2.3\,\text{h} \cdot 10.6\,\mu\text{Sv/h} \\
+&= 24.4\,\mu\text{Sv} \le 25\,\mu\text{Sv}
 \end{aligned}
 $$.
 

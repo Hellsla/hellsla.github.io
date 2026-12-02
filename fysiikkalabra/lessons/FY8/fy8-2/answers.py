@@ -7,7 +7,7 @@ import json
 h, c, e = 6.626e-34, 2.998e8, 1.602e-19
 a = {}
 # Level 1: one formula, values given
-a["fy8-2-L1-01"] = h * c / (502e-9 * e)            # helium line 502 nm: ΔE = hc/λ = 3,957e-19 J = 2,470 eV -> 2,47 eV
+a["fy8-2-L1-01"] = 4.50e-19 / e                      # photon energy 4,50e-19 J given: ΔE = E = 4,50e-19 / 1,602e-19 = 2,809 eV -> 2,81 eV
 a["fy8-2-L1-02"] = h * c / (2.86 * e) * 1e9        # levels 2,86 eV apart: λ = hc/ΔE = 4,3356e-7 m -> 434 nm
 a["fy8-2-L1-03"] = c / 656e-9 / 1e14               # hydrogen red line 656 nm: f = c/λ = 4,570e14 Hz -> 4,57 · 10¹⁴ Hz
 a["fy8-2-L1-04"] = -1.51 - (-3.40)                 # hydrogen levels E3 = -1,51 eV, E2 = -3,40 eV: photon 1,89 eV
@@ -19,7 +19,7 @@ a["fy8-2-L2-03"] = h * c / ((-3.40 - (-13.6)) * e) * 1e9   # cold hydrogen n = 1
 a["fy8-2-L2-04"] = h * 5.09e14 / e                 # sodium line f = 5,09e14 Hz: ΔE = hf = 3,3726e-19 J = 2,105 eV -> 2,11 eV
 # Level 3: reasoning or an unfamiliar context
 a["fy8-2-L3-01"] = h * c / ((0 - (-3.40)) * e) * 1e9       # Balmer limit: from E = 0 (n -> ∞) to E2 = -3,40 eV, λ = 364,7 nm -> 365 nm
-a["fy8-2-L3-02"] = h * c / (15.0e-6 * e) * 1000    # CO2 band 15,0 µm: ΔE = hc/λ = 1,3243e-20 J = 0,08267 eV = 82,7 meV
+# fy8-2-L3-02 is a reasoning task (CO2 15,0 µm: E = hc/λ = 0,0827 eV in the 0,08-0,5 eV vibrational range; visible 1,7-3,3 eV above it): no number
 E_in = h * c / (365e-9 * e)                        # cascade: UV photon 365 nm gives 3,3973 eV
 a["fy8-2-L3-03"] = h * c / ((E_in - 1.20) * e) * 1e9       # first photon 1,20 eV, second ΔE = 2,1973 eV -> λ = 564,3 nm -> 564 nm
 # Exercise-bank additions: level 1 (concept tasks have text answers, no number)
