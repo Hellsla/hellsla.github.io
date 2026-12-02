@@ -324,3 +324,14 @@ Koordinaattori kysyi: rivin 45 (B 100, fy7-10 tavoite-1) hyväksytty teksti pä�
 
 Opettajan vastaus sanatarkasti: "Go with your recommendation progress: Self-assessment statements (#1016): a couple of hours, once your answer on the comma arrives."
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 132, docs/hyvaksynnat.md`.
+
+### B 2026-12-02 klo 11.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti PR #1035:n kuvat chatissa (Näin opiskelet, en 390 px ennen/jälkeen; kaikki kuvat `docs/audits/nain-opiskelet/`):
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 133 | #1035 (head ad90a64) | Näin opiskelet -sivu, jaettu (`scripts/build.py`, `site.css`, `scripts/check_layout.py`) | Ryhmät "Kun jäät jumiin" ja "Jos käytät tekoälyä" omiksi korteikseen väleineen; puhelimella suljettuina avattavina. Ei tekstimuutoksia. Kuvat sellaisinaan kuin PR:ssä. |
+
+Opettajan vastaus sanatarkasti: "hyväksyn #1035".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 133, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
