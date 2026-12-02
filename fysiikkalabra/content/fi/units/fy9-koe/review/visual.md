@@ -1,17 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: db55e2dc70beaed5
+CONTENT-HASH: 586e4bf799647a02
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] stage Tutki, Vastaus B (stage-tutki-1280, -390-1) — the Sijoitus step is split over two list items: the second holds only the display box, so a bare bullet dot floats beside it (carried from round 3) — keep both substitutions in one item or give the second a lead word.
-- [Minor] Esimerkki, intro paragraph — "Esimerkin vaiheet ovat samat kuin mallivastausten otsikot: …" is a stiff, mapping-style sentence and partly repeats the Ydinajatus paragraph above (carried) — shorten it or align the stage names with the model-answer headings.
-- [Minor] graph in Kuvaajat (selita-1280-2/-3) — the slope label `k ≈ 0,62 m/s` sits at the upper left and the first point lies on the axis, so it reads as an unlabelled point (carried); the description already says the values are invented.
+- [Minor] graph in "Kuvaajat ja kaavat koneella" (fig-graph, selita-390-9) — at 390 px the axis ticks, the $k$ label and the $\Delta x$, $\Delta t$ labels are about 9–11 px, and the small fraction in $k$ is hard to read; the data are invented but this is stated only in the alt text — raise the label size in the SVG (or the viewBox crop) and add "esimerkkiarvoja" to a visible caption.
+- [Minor] "Tehtäväsanat" table at 390 px (selita-390-8) — three narrow columns give 5–7 line cells and hyphens in short words ("perus-tele", "Aihea-lueita yh-distävä") — set the first column to nowrap or stack the example under the word on phones.
+- [Minor] steps figure (selita-390-4/1280-3) — labels use a serif face, unlike the page text and the other figures (type consistency); the grey right-hand captions are small and pale — use the figure type style and a darker grey.
+- [Minor] Sovella hint 3 for FY6 Rinnankytkentä (#42) — the display line starts with ": muista lopuksi ottaa käänteisluku" after the formula — put the instruction in its own sentence.
+- [Minor] "Tehtävien valinta" — "voivat olla sinun saavutettavissasi" is stiff, and "siis" appears twice in a row ("Lue siis… Tarkista siis…") — e.g. "Vaativankin tehtävän alkukohdat voi olla mahdollista ratkaista" and drop one "siis".
 
 ## Checked
-- Round 4 closing delta: the one changed choice option in Testaa ja arvioi, Käsitetehtävä "Tehtäväsana" (stage-tarkista-1280-1 and stage-tarkista-390-1): the longer text "Pisteet kuvaajaan, jossa voima on pystyakselilla ja venymä vaaka-akselilla, niihin sovitetaan suora, …" wraps to two lines at 1280 px (hyphen break "vaaka-/akselilla"), no clipping, card height and spacing fine, no overflow; it is now about as long as its three distractors, so it does not stand out. The Pohdintatehtävä card and the self-assessment row above are intact at both widths.
-- Everything else carried over from the round-3 PASS (hash 99a4776cf53e47e8): contact sheets 1 and 5, intro-1280, stage-selita-1280-1/-2/-3, stage-tutki-1280, stage-sovella-1280-1, stage-exercises-1280. The long sovella and tarkista runs were triaged on the contact sheets only.
+- contact-1 to contact-4 and contact-9 (all stages, 390 and 1280, exercises, tarkista, teacher panel)
+- intro-1280 (opening figure and Tällä tunnilla opit): clear and restrained, matches the Miksi question
+- selita-390-4/5/6/8/9 and selita-1280-3/5/6: steps figure, orientation table, Vastaus A/B, symbolic-first block, Tehtäväsanat table, graph and the $k=\Delta x/\Delta t$ display
+- Sovella cards at 390 (#25–#48 via contact sheets): LaTeX, aligned chains, answer boxes, Järkevyys blocks
+- The Sovella solutions graph (fy9-koe-s2-graph) was not opened separately at full size, only in the contact sheets
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
