@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9b120b28b5a1ba41
+CONTENT-HASH: 5af72d98f10894b7
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md "Two ways to choose the system" — "Only now do the forces belong to the same system" is unclear (now when?) — "When both skaters are in the system, the two forces belong to the same system, and because they are equal in magnitude and opposite in direction, their vector sum is ...".
-- [Minor] fig systeemit, right half — the "F_AB + F_BA = 0" label sits above the diagram with no arrows beneath it and close to the "N_A + N_B" label — fine, but a short gap more between them would read cleaner.
-- [Minor] fig systeemit at 390 px — skaters and labels A and B are small; legible, within the approved 24 px label convention.
+- [Minor] fig systeemit, right half — the "F_AB + F_BA = 0" label still sits close above the "N_A + N_B" label; a slightly larger gap would read cleaner (carried over, unchanged).
+- [Minor] inquiry.json trailer solution — the force-diagram code block labels the air resistance `F_i` while the text now says F_d; check that the rendered diagram label matches the text (the solution is closed in the captures, so I read it from the diff only).
 
 ## Checked
-- fy4-3-fig-5-390 (systeemit at 390 px), fy4-3-theory-1280-1 and -2 (new subsection beside its figure, layout of the paragraph before and the heading).
-- Delta text: the changed third-law sentence, the new paragraph (about 110 words, KaTeX renders, overlines and vector sum set correctly), the summary bullet changed in source.
-- Figure: force red as in FY4, dashed system boundaries, identical diagram style to figure 4; interaction pair correctly not drawn on the right; alt text describes both halves.
+- fy4-3-theory-1280-2: the changed "Two ways to choose the system" paragraph beside figure 5; layout, KaTeX overlines and the vector sum render correctly; the paragraph and figure stay side by side.
+- fy4-3-fig-5-390: figure unchanged, still legible at 390 px, force red, dashed system boundaries.
+- Delta text: the new sentences ("The forces still act on different objects, so they cancel nothing on either skater. For the whole system ...") read clearly and settle the earlier "Only now" ambiguity; the trailer solution's F_a to F_d fix and the added F_TC sentence are consistent with the Given and Formula steps (read from the diff, not a capture).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 5
