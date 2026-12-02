@@ -55,6 +55,14 @@ button:disabled{opacity:.4;cursor:default}
 button.wait{animation:nudge 1.5s ease-in-out infinite}
 @keyframes nudge{50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--accent) 22%,transparent)}}
 button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.ico{width:44px;padding:0;display:inline-grid;place-items:center}
+.wrap:fullscreen,.wrap:-webkit-full-screen{max-width:none;height:100vh;box-sizing:border-box;background:var(--bg);padding:14px max(20px,env(safe-area-inset-left,0px));gap:10px;overflow:hidden}
+.wrap:fullscreen>.back,.wrap:fullscreen>.brand,.wrap:fullscreen>.crumb,.wrap:fullscreen>.hint,.wrap:fullscreen>.srcs{display:none}
+.wrap:fullscreen .stage{flex:1;min-height:0;display:flex;overflow:hidden;border-radius:14px}
+.wrap:fullscreen .stage svg{width:100%;height:100%;min-width:0;max-height:none}
+.wrap:fullscreen .cap{min-height:0}
+.wrap:fullscreen .cap h1{font-size:clamp(26px,3.6vw,46px)}
+.wrap:fullscreen .cap p{font-size:clamp(18px,2.2vw,28px);max-width:none}
 .dots{display:flex;gap:6px;margin-left:auto}
 .dots button{min-height:44px;width:30px;padding:0;border:0;background:none;display:grid;place-items:center}
 .dots i{display:block;width:12px;height:12px;border-radius:50%;border:2px solid var(--accent)}
@@ -338,6 +346,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
     <button id="next" class="pri" type="button">Next</button>
     <button id="all" type="button" aria-pressed="false">Play all</button>
     <button id="lang" type="button">Suomeksi</button>
+    <button id="fs" class="ico" type="button" aria-label="Koko näyttö / Full screen" title="F"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <div class="dots" id="dots"></div>
   </div>
   <p class="hint L" lang="en">Next, the right arrow or space moves one step; each scene zooms into one box of the picture before it. The run in scene 5 is an example. The queue items, the numbers and the red test run are real.</p>
@@ -693,7 +702,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   function setAuto(v){auto=v;allB.setAttribute('aria-pressed',String(v));allB.textContent=T(v?'Stop':'Play all')}
   function G(id){return sv.querySelector('.scene[data-i="'+id+'"]')}
   function show(id,on){G(id).classList.toggle('cur',on)}
-  function settle(id){reset(id);sv.classList.add('instant');return scenes[id](api(-1,true)).then(function(){sv.getBoundingClientRect();sv.classList.remove('instant')})}
+  function settle(id){var g=G(id);reset(id);g.classList.add('instant');return scenes[id](api(-1,true)).then(function(){g.getBoundingClientRect();g.classList.remove('instant')})}
   function fit(r){var w=Math.max(r[2],r[3]*16/9),hh=w*9/16,x=r[0]+r[2]/2-w/2,y=r[1]+r[3]/2-hh/2;
     return {x:Math.max(0,Math.min(960-w,x)),y:Math.max(0,Math.min(540-hh,y)),w:w,h:hh}}
   function tween(ms,f){return new Promise(function(res){var t0=null;function step(ts){if(t0===null)t0=ts;var t=Math.min(1,(ts-t0)/ms);f(t);if(t<1)requestAnimationFrame(step);else res()}requestAnimationFrame(step)})}
@@ -704,7 +713,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
     if(fin)reset(S);else await settle(S);
     show(P,true);
     if(!fast&&inward&&!full&&cue){var f=el('rect',{'class':'glow',x:r[0]-6,y:r[1]-6,width:r[2]+12,height:r[3]+12,rx:10});gp.insertBefore(f,gp.firstChild);f.getBoundingClientRect();f.classList.add('on');await pause(520);ring=f}
-    show(C,true);gc.parentNode.appendChild(gc);
+    show(C,true);
     if(!fast){
       var sc=function(k,o){return {transform:'scale('+k+')',opacity:o}};
       [gp,gc].forEach(function(g){g.style.transformBox='view-box';g.style.transformOrigin=cx+'px '+cy+'px'});
@@ -770,6 +779,13 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
     if(ev.target&&ev.target.tagName==='BUTTON'&&(ev.key===' '||ev.key==='Enter'))return;
     if(ev.key==='ArrowRight'||ev.key===' '){ev.preventDefault();advance()}else if(ev.key==='ArrowLeft'){setAuto(false);go(cur-1)}});
   sv.querySelectorAll('text').forEach(function(t){if(!t.classList.contains('mk')&&t.id!=='pub'&&t.id!=='sk-task')t.setAttribute('data-en',t.textContent)});
+  var fsB=document.getElementById('fs'),fsEl=document.querySelector('.wrap');
+  var canFs=!!(fsEl.requestFullscreen||fsEl.webkitRequestFullscreen);
+  function inFs(){return !!(document.fullscreenElement||document.webkitFullscreenElement)}
+  function toggleFs(){if(!canFs)return;if(inFs()){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}else{(fsEl.requestFullscreen||fsEl.webkitRequestFullscreen).call(fsEl)}}
+  if(!canFs)fsB.hidden=true;
+  fsB.addEventListener('click',function(){toggleFs();fsB.blur()});
+  document.addEventListener('keydown',function(ev){if((ev.key==='f'||ev.key==='F')&&!ev.ctrlKey&&!ev.metaKey&&!ev.altKey){ev.preventDefault();toggleFs()}});
   var langB=document.getElementById('lang'),replayB=document.getElementById('replay');
   function applyLang(){
     document.documentElement.lang=lang;
