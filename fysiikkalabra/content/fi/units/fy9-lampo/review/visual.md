@@ -1,24 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: b31d9bc6f9461878
+CONTENT-HASH: 88db4a810051327f
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] fy9-lampo-s3-graph — the label "k ≈ 0,133 g/W" floats left of the line with nothing joining it to the circled points; "P_h ≈ 70 W" is clear — move the k label next to the line between the two circled points.
-- [Minor] fy9-lampo-s3-graph — nothing in the figure says the points are example data (the page text may) — add a small source or "esimerkkiaineisto" line, as the tutki graph has.
-- [Minor] unit.md, Kaava: Lämpömäärä — "Aineeseen siirtyvä lämpö joka nostaa sen lämpötilaa …" lacks the comma before "joka" ("lämpö, joka nostaa").
-- [Minor] kayra graph (selita, 1280) — the annotation "Q = cmΔT = 419 kJ" sits close to the x axis; it is legible, but give it a little more clearance.
-- [Minor] tutki graph — x tick labels (40, 80, 120 …) are tight at 1280 px; legible, optional spacing.
+- [Minor] kayra figure (selita-390-3) — the label `Q = cm\Delta T = 419\,\text{kJ}` and its bracket sit on the lowest gridline next to the `-20` tick, so they are slightly cramped at 390 px; the axis ticks read about 11 px — move the bracket and label a little below or above the grid line, or widen the margin.
+- [Minor] fy9-lampo-s3-graph (rendered separately, Exercises card is closed in the shots) — the label `P_h ≈ 70 W` (white background) lies over the dashed extrapolation near the origin; the text reads fine, but a short leader line, or moving the label to the right of the line, would make it more peaceful.
+- [Minor] stage-sovella 390 captures — the "Mikä vaihe oli vaikein?" chip row takes about a quarter of a screen under every solution (three rows of buttons); this is a project-wide component, so no change is asked, only noted.
+- [Minor] intro-1280 — the Pohjatiedot list reads as three narrow columns with formulas inline (e.g. `P = UA\Delta T`); fine, but the two-line link texts break mid-phrase ("energiaa Q = sm ja Q = rm" has no thin spaces after the formula).
 
 ## Checked
-- contact-1, contact-2, contact-3 (all 390 px stages and teacher pages triaged)
-- top-1280, intro (hero illustration, "Tällä tunnilla opit" beside it)
-- selita-1280-1/2/3: the kartta recognition diagram, formula tables, the kayra graph (as screenshots), common mistakes
-- tutki-1280-1: graph with prompt, hints, opened solution
-- sovella-1280-3: worked solution layout, step chips
-- exercises-1280: task list
-- fy9-lampo-s3-graph: rendered standalone at 390 px in Chrome from preview/fy9-lampo.html (the stage captures do not show it); the KaTeX labels render and the axes, units, points and dashed extension are clear
-- Not opened one by one: ennusta, tarkista and teacher captures beyond the contact sheets; those read legibly and without clipping there
+- contact-1, -2, -3, -5 (all stages at 390 px, Sovella and Tehtävät at 1280 px, teacher notes) for layout, clipping and overflow.
+- Opened at readable size: intro-1280 (hero: restrained flat style, phenomenon in the middle third, no text), selita-390-1 (kartta identification diagram: legible, formulas LaTeX, colours consistent), selita-390-3 (kayra graph, enlarged: axes with units, ticks, markers distinct from the line, to-scale note in the aria-label).
+- fy9-lampo-s3-graph rendered separately in a browser at 390 px: data points, fitted line, dashed extrapolation, circled slope points, axes with units.
+- Maths typography: chains and units rendered correctly in KaTeX, decimal comma, \cdot, thin spaces, no red source seen. Finnish: fluent, glossary terms consistent, one voice.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
