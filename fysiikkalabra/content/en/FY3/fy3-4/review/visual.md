@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f304f5ac9f6ebee7
+CONTENT-HASH: 19e9d148b26e89fe
 
 ## Blocking
 
 ## Polish
-- [Minor] Example step 5 — the substitution chain ends in "1765.8 N" and "117 720 Pa" (five figures) before the result is rounded to three; consistent with the stage-6 text, but the rounding is only stated afterwards. Optional: show the rounded value or "≈" in the last row.
-- [Minor] for science: the force row uses F = ρgh · A (gauge pressure) while the result line gives the total pressure first; confirm the intent is stated in an earlier stage.
+- [Minor] Example step 5 — the substitution chain ends in "1765.8 N" and "117 720 Pa" (five figures) before rounding to three; optional: state the rounding in the last row.
 
 ## Checked
-- Delta round 2, hash f304f5ac9f6ebee7. Opened sim-390 (readout now only h, ρ, ρgh and p; fits, KaTeX units upright, no clipping; decimal comma on the readout allowed), stage-selita-390-1 and -2 (the three new "Stop and think" cards, closed, inside the reading column, formulas and units correct, spacing consistent with the figures), example-390-2 and -3 (stage 5 chain aligned, stage 6 result "1.77 kN" and three-figure justification read correctly).
+- Delta: fig-2-390 ("on end" / "on its side", F red, p = F/A rows) and fig-3-390 ("water surface", column's weight, bottom pressure) in English; labels legible, nothing clipped, palette consistent. Hero and fig-4 seen through the shared captures and contact sheets.
+- inquiry.json: Ennusta feedback "Your measurements show" → "The model values show" (two places): reads naturally and is accurate (values come from the model); LaTeX quantities intact.
+- Page layout survived (contact sheets, example captures).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

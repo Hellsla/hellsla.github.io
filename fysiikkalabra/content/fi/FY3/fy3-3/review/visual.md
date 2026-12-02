@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7231937a935b90da
+CONTENT-HASH: dcde8d3313ad1365
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md Pysähdy (250 K) — the answer $\theta = 250 - 273{,}15 = -23{,}15$ has no unit in the chain, only after "eli"; consider $\theta = 250\,\text{K} - 273{,}15\,\text{K}$ or keep as is.
+- [Minor] inquiry.json feedback (ΔT task) — "= 20 K" after a chain in °C is correct (a difference), but the answer option reads "20 °C"; the unit change K vs °C may puzzle a reader. Consider a short remark or keep as is.
 
 ## Checked
-batch delta review: four new Pysähdy ja mieti blocks read from the source; the box layout verified in shared captures (fy3-1 390/1280, fy3-12, fy3-15); decimal comma, ${}^\circ\text{C}$ and case endings correct; figures unchanged.
+- delta: the contact sheet, fig-4 (kelvin scale) at 390 px, theory-1280-3 (kelvin figure, Pysähdy ja mieti, closed misconception/summary), intro-1280 (hero, learn box) for fi; the other changed pictures (system, micro-model, scene) seen in the contact sheet only; the misconception sentence read from the diff (dcde8d3313ad136593/283 \approx 1{,}035$ now maths, decimal comma correct).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
