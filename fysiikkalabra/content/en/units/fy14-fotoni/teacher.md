@@ -26,7 +26,7 @@ Print the worksheet from the separate file `docs/fy14/fotoni-worksheet.md` in th
 ## Lesson 2, after the visit (75 minutes)
 
 - **0–15 min, Theory summary.** Read *What the stations show* and the key idea; every group compares its own worksheet with it; *Back to your predictions*; the vocabulary match.
-- **15–40 min, Apply: the fit.** The formula and the worked example step by step; then each pair analyses its own photoelectric data in a spreadsheet (pairs without photoelectric data use the example table). The e/m task is optional.
+- **15–40 min, Apply: the fit.** The formula and the worked example step by step; then each pair analyses its own photoelectric data in a spreadsheet (pairs without photoelectric data use the spare data in the task). The e/m task is optional.
 - **40–50 min, Connect to modern physics.** Groups of three: each student explains one station, then each writes the answer.
 - **50–65 min, the report.** Read *Writing a lab report in English*; put the report in order; each student writes the discussion of the report.
 - **65–75 min, Check your understanding.** Three checks individually, the explanation task and the summary. The French corner if time allows.
