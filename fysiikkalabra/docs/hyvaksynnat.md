@@ -446,3 +446,14 @@ Koordinaattori julkaisi PR #1039:n esitysluonnoksen (head f446d65) katseltavaksi
 
 Opettajan vastaus sanatarkasti: "hyväksyn 1039 muutoksin jossa tuo "opettajan lähde, tarkistettava (täydet tiedot puuttuvat reposta) poistetaan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 183, docs/hyvaksynnat.md`.
+
+### B 2026-12-02 klo 20.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa PR #1049:n (työjono 44.0, `docs/audits/2026-12-02-fy9-kehittaminen-kartoitus.md`) kysymykset 1–11 suosituksineen. Kysymys 6: "hyväksytäänkö osaamistasojen (4), YO-tilojen (3), opiskelusyklin (6) ja 14 taitotunnisteen nimet sellaisinaan toimeksiannosta?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 184 | työjono 44 (FY9) | Opiskelijalle näkyvät tekstit (fi; en ja fi-easy pysyvän hyväksynnän A1 mukaan) | Osaamistasot: "En ole vielä harjoitellut", "Tarvitsen harjoitusta", "Osaan tuettuna", "Osaan itsenäisesti". YO-tehtävän tilat: "Ratkaistu itsenäisesti", "Tarkistettu ja pisteytetty", "Ratkaistu uudelleen". Opiskelusykli: "Palauta keskeiset asiat mieleen ilman materiaalia", "Ratkaise tehtävä itsenäisesti", "Tarkista vastaus", "Arvioi vastaus pisteytysohjeen avulla", "Tunnista ja korjaa virheet", "Ratkaise tehtävä myöhemmin uudelleen". Taitotunnisteet: "Kuvaajan piirtäminen", "Laskettu sarake", "Linearisointi", "Sovite", "Kulmakerroin", "Derivointi", "Integrointi", "Voimakuvio", "Kytkentäkaavio", "Tutkimuksen suunnittelu", "Luotettavuuden arviointi", "Fysikaalinen perusteleminen", "Suureyhtälön johtaminen", "Aineiston tulkinta". |
+
+Opettajan vastaus sanatarkasti: "lisää fy9-koe-yksikköön, 2 suosituksen mukaan, sallitaan, 3 kyllä, 4 kyllä, 5 kyllä 6 kyllä 7 kyllä, 8 suosituksen mukaan, 9 kyllä, 10 kylllä, 11 kyl".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 184, docs/hyvaksynnat.md`. Muut kohdan 5 tekstit (suodattimen otsikko, painikkeet, sensoritehtävien ohjeet, kalenterin kentät, piirakan huomautus) hyväksytään PR kerrallaan.
