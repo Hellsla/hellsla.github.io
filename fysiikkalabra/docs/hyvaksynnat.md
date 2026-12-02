@@ -413,3 +413,14 @@ Lista: PR #1036 luonnos `docs/audits/2026-12-02-nain-opiskelet-lyhennys-luonnos.
 
 Opettajan vastaus sanatarkasti: "hyväksyn #1036" hyväksyy kaikki rivit." (koordinaattorin ohje oli: "hyväksyn #1036" hyväksyy kaikki rivit).
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 138–180, docs/hyvaksynnat.md`. Kattaa uusi-sarakkeen suomenkieliset tekstit ja poistot sellaisinaan (myös tekoälyryhmän aiemmin hyväksytyt B 2026-11-28 33–38 korvautuvat näillä); selkeä suomi ja englanti tehdään hyväksytystä suomesta A1:n mukaan.
+
+### B 2026-12-02 klo 12.2x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattorin kysymys (työjono 40.4, opettajan 28.11. antama teksti, kohta 33.3): "Yo-tehtävä: vaihdetaanko "Ratkaise yo-tyylinen tehtävä" → "Yo-tehtävä"? (kyllä / ei)"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 181 | (uusi, jaettu, #1020:n jälkeen) | Painikkeen teksti "Ratkaise yo-tyylinen tehtävä" (fi) | Uusi teksti "Yo-tehtävä". Selkeä suomi ja englanti A1:n mukaan. |
+
+Opettajan vastaus sanatarkasti: "Yo-tehtävä: vaihdetaanko "Ratkaise yo-tyylinen tehtävä" → "Yo-tehtävä"? (kyllä / ei) KYLLÄ".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 181, docs/hyvaksynnat.md`.
