@@ -50,7 +50,7 @@
       "justify": true,
       "reveal": {
         "after": "teoria-osa",
-        "pending": "Palaute avautuu, kun luet osion Superpositioperiaate Teoriatiivistelmästä."
+        "pending": "Palaute avautuu, kun luet osion Superpositioperiaate Teoriasta."
       },
       "choices": [
         {
@@ -229,7 +229,7 @@
         "koe-2"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: millä suhteen $\\tfrac{\\Delta s}{\\lambda}$ arvoilla amplitudi pisteessä P oli suurin ja millä lähes nolla? Selitä, miksi juuri nämä matkaerot vahvistavat tai heikentävät. Selitä myös, miksi sama piste voi olla toisella aallonpituudella hiljainen.",
-      "model": "Kokeessa 1 amplitudi oli suurin, $2{,}0\\,\\text{mm}$, kun matkaero oli $0$, $2{,}0\\,\\text{cm}$ tai $4{,}0\\,\\text{cm}$. Silloin $\\tfrac{\\Delta s}{\\lambda}$ oli $0$, $1$ tai $2$. Lähes nolla, noin $0{,}1\\,\\text{mm}$, amplitudi oli matkaeroilla $0{,}97\\,\\text{cm}$ ja $3{,}02\\,\\text{cm}$. Niillä suhde on noin $0{,}5$ ja $1{,}5$. Lähteet lähettävät harjan samalla hetkellä. Kokonaisen aallonpituuden pidempi matka tuo aallon perille samassa vaiheessa, ja harja kohtaa harjan. Puolen aallonpituuden lisämatka tuo aallon perille puoli jaksoa myöhässä. Silloin harja kohtaa pohjan, ja poikkeamat kumoavat toisensa. Kokeessa 2 matkaero oli koko ajan $2{,}0\\,\\text{cm}$. Aallonpituudella $4{,}0\\,\\text{cm}$ suhde oli $0{,}5$ ja amplitudi $0\\,\\text{mm}$. Aallonpituuksilla $1{,}0\\,\\text{cm}$ ja $2{,}0\\,\\text{cm}$ amplitudi oli $2{,}0\\,\\text{mm}$. Luvut ovat simulaation arvoja.",
+      "model": "Kokeessa 1 amplitudi oli suurin, $2{,}0\\,\\text{mm}$, kun matkaero oli $0$, $2{,}0\\,\\text{cm}$ tai noin $4{,}0\\,\\text{cm}$. Silloin $\\tfrac{\\Delta s}{\\lambda}$ oli $0$, $1$ tai $2$. Lähes nolla, noin $0{,}1\\,\\text{mm}$, amplitudi oli matkaeroilla $0{,}97\\,\\text{cm}$ ja $3{,}02\\,\\text{cm}$. Niillä suhde on noin $0{,}5$ ja $1{,}5$. Lähteet lähettävät harjan samalla hetkellä. Kokonaisen aallonpituuden pidempi matka tuo aallon perille samassa vaiheessa, ja harja kohtaa harjan. Puolen aallonpituuden lisämatka tuo aallon perille puoli jaksoa myöhässä. Silloin harja kohtaa pohjan, ja poikkeamat kumoavat toisensa. Kokeessa 2 matkaero oli koko ajan $2{,}0\\,\\text{cm}$. Aallonpituudella $4{,}0\\,\\text{cm}$ suhde oli $0{,}5$ ja amplitudi $0\\,\\text{mm}$. Aallonpituuksilla $1{,}0\\,\\text{cm}$ ja $2{,}0\\,\\text{cm}$ amplitudi oli $2{,}0\\,\\text{mm}$. Luvut ovat simulaation arvoja.",
       "criteria": [
         "Kirjoitin taulukon perusteella, että amplitudi on suurin, kun $\\tfrac{\\Delta s}{\\lambda}$ on kokonaisluku, ja lähes nolla, kun se on puolikas. Käytin vähintään kahta taulukon riviä.",
         "Selitin vaiheen avulla: kokonainen aallonpituus lisää tuo harjan harjan kohdalle, ja puolikas tuo harjan pohjan kohdalle.",

@@ -50,7 +50,7 @@
       "justify": true,
       "reveal": {
         "after": "teoria-osa",
-        "pending": "Feedback opens when you read the section The principle of superposition in the Theory summary."
+        "pending": "Feedback opens when you read the section The principle of superposition in Theory."
       },
       "choices": [
         {
@@ -229,7 +229,7 @@
         "koe-2"
       ],
       "prompt": "Write, on the basis of your tables: for which values of the ratio $\\tfrac{\\Delta s}{\\lambda}$ was the amplitude at point P largest, and for which almost zero? Explain why exactly these path differences strengthen or weaken, and why the same point can be quiet at another wavelength.",
-      "model": "In experiment 1 the amplitude was largest, $2.0\\,\\text{mm}$, when the path difference was $0$, $2.0\\,\\text{cm}$ or $4.0\\,\\text{cm}$, that is, when $\\tfrac{\\Delta s}{\\lambda}$ was $0$, $1$ or $2$. It was almost zero, about $0.1\\,\\text{mm}$, at the path differences $0.97\\,\\text{cm}$ and $3.02\\,\\text{cm}$, where the ratio is about $0.5$ and $1.5$. The sources send out a crest at the same moment, so a path that is a whole wavelength longer brings the wave to the point in the same phase: crest meets crest. An extra path of half a wavelength brings it half a period late, so a crest meets a trough and the displacements cancel. In experiment 2 the path difference was $2.0\\,\\text{cm}$ all the time, but at the wavelength $4.0\\,\\text{cm}$ the ratio was $0.5$ and the amplitude $0\\,\\text{mm}$, whereas at the wavelengths $1.0\\,\\text{cm}$ and $2.0\\,\\text{cm}$ the amplitude was $2.0\\,\\text{mm}$. The numbers are values from the simulation.",
+      "model": "In experiment 1 the amplitude was largest, $2.0\\,\\text{mm}$, when the path difference was $0$, $2.0\\,\\text{cm}$ or about $4.0\\,\\text{cm}$, that is, when $\\tfrac{\\Delta s}{\\lambda}$ was $0$, $1$ or $2$. It was almost zero, about $0.1\\,\\text{mm}$, at the path differences $0.97\\,\\text{cm}$ and $3.02\\,\\text{cm}$, where the ratio is about $0.5$ and $1.5$. The sources send out a crest at the same moment, so a path that is a whole wavelength longer brings the wave to the point in the same phase: crest meets crest. An extra path of half a wavelength brings it half a period late, so a crest meets a trough and the displacements cancel. In experiment 2 the path difference was $2.0\\,\\text{cm}$ all the time, but at the wavelength $4.0\\,\\text{cm}$ the ratio was $0.5$ and the amplitude $0\\,\\text{mm}$, whereas at the wavelengths $1.0\\,\\text{cm}$ and $2.0\\,\\text{cm}$ the amplitude was $2.0\\,\\text{mm}$. The numbers are values from the simulation.",
       "criteria": [
         "On the basis of the table I stated that the amplitude is largest when $\\tfrac{\\Delta s}{\\lambda}$ is a whole number and almost zero when it is a half, and I used at least two rows of the table.",
         "I explained it with phase: a whole extra wavelength puts crest on crest, a half puts crest on trough.",
