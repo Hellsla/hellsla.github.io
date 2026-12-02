@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a7b526fddeac6ed0
+CONTENT-HASH: 97109f101b0acb2a
 
 ## Blocking
 (none)
 
 ## Polish
-1. inquiry.json (Unknown metal prompt) — "and name the metal" is not checked by the numeric field; drop it or keep as a self-check (the solution names copper).
-2. Earlier polish items (iron/graph evidence for the prediction, retrieval item on slope, nickel in the last check, iceberg placement) are untouched by this diff and still open.
+1. Earlier open polish items (iron/graph evidence for the prediction, retrieval item on slope, nickel in the last check, iceberg placement, "name the metal" not checked by the numeric field) are untouched by this diff and still open.
 
 ## Checked
-- The new "Draw it yourself" step has the student plot m against V from zero and draw a line through the origin before reading the slope: it fits the slot goals (direct proportionality, slope as density) and is the graph action the lesson lacked.
-- Prompt, "Reading the graph" solution step and numbers agree (179.2 g / 20.0 cm³ = 8.96).
-- The sentence "Density is the slope of the line of mass against volume" is stated before the student acts but gives no answer value; the metal's identity is still left to the student.
-- Key idea rewording ("differ in mass") is correct and clearer; swapped pictures are teacher-approved.
-- Workload: a few minutes of drawing, still one lesson.
+- Key idea: "a pine cube with a volume of 10 cm³" states the shared volume explicitly and matches the cubes figure label (V = 10 cm³); clearer for a student, no answer disclosed.
+- Worked example: 7870 · 1.92·10⁻³ = 15.110, so "≈ 15.1 kg" is correct; three significant figures fit the 0.040 m and 1.20 m data and the step stays followable.
+- The diff changes no activity, figure or step order; the rest of the lesson stands as approved.
