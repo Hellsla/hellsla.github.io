@@ -3,6 +3,7 @@ taught and practised, from what the activities actually ask, not from tags.
 
   python scripts/coverage.py <COURSE>           write docs/coverage/<COURSE>.md
   python scripts/coverage.py <COURSE> --check   exit 1 when the committed report is out of date (CI)
+  python scripts/coverage.py --all --gate [--out DIR]  CI: the reports build and the force-diagram gate holds; nothing tracked is compared or written
   python scripts/coverage.py --all [--check]    every course with Sovella itsenäisesti tasks (a course gets its report with them)
 
 Evidence is derived deterministically from each activity's form (inquiry.json, the exercise levels, the Sovella
@@ -156,12 +157,18 @@ def report(code):
 if __name__ == "__main__":
     a = sys.argv[1:]
     fbd_courses = [c for c in courses.codes() if any(l.get("fbd") for l in courses.course(c).get("lessons", []))]
-    codes = list(dict.fromkeys(practice.courses_with() + fbd_courses)) if "--all" in a else [x for x in a if not x.startswith("--")]
+    codes = list(dict.fromkeys(practice.courses_with() + fbd_courses)) if "--all" in a else [x for x in a if not x.startswith("--") and a[a.index(x) - 1] != "--out"]
     if not codes: sys.exit(__doc__)
     bad = 0
     for code in codes:
         out = ROOT / "docs" / "coverage" / f"{code}.md"; text = report(code)
-        if "--check" in a:
+        if "--gate" in a:   # work queue 0h PR 1: the report builds and the force-diagram gate holds; nothing tracked is compared or written
+            print("OK   " + str(out.relative_to(ROOT)) + f" builds ({len(text)} bytes)")
+            for lid, t in fbd_missing(code):
+                bad += 1; print(f"MISSING {lid}: plans the force-diagram skill \"{t}\" but no task has \"fbd\": \"{t}\" (docs/force-diagrams.md)")
+            if "--out" in a:
+                d = pathlib.Path(a[a.index("--out") + 1]); d.mkdir(parents=True, exist_ok=True); (d / f"{code}.md").write_text(text)
+        elif "--check" in a:
             ok = out.is_file() and out.read_text() == text; bad += not ok
             print(("OK   " if ok else "STALE ") + str(out.relative_to(ROOT)) + ("" if ok else f" (python scripts/coverage.py {code})"))
             for lid, t in fbd_missing(code):

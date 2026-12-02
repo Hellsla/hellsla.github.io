@@ -12,7 +12,6 @@
 ## Using the review test
 - The test is diagnostic, not graded. Ask the students to note in their notebook or their own notes the chapter of every question they got wrong; the feedback names it.
 - At the start of the next lesson collect, by a show of hands or on an anonymous slip, which modules caused the most difficulty, and give them weight in the review lessons of the course.
-- The chapters of FY7 are not on the site yet, so the feedback of the FY7 questions names only the module. Refer students to the textbook or your own material.
 - The page does not store answers anywhere; only the students themselves see their results.
 
 ## Pair work
@@ -20,7 +19,7 @@
 - In the long problems a pair can solve the same problem and mark each other's answers before opening the model answer.
 
 ## Differentiation
-- **Fast students.** Calculation questions already in class; after that the long problem *The pendulum and the free-fall acceleration* with a graphing program and a screenshot in the answer.
+- **Fast students.** Calculation questions already in class; after that the long problem *A wire and its resistance* with a graphing program and a screenshot in the answer.
 - **Slower students.** The Predict questions together with a partner, the multiple-choice questions of four modules of the review test in class and the rest at home, and a shared checklist of the seven steps on display for the whole lesson.
 
 ## Exam details

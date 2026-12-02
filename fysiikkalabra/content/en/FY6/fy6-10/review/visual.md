@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3e7a22c1b5eaa33a
+CONTENT-HASH: 0bfbafdba24ed376
 
 ## Blocking
 
 ## Polish
-- [Minor] OLD: nothing in the new boxes; inline \\tfrac fractions in answers are small but legible.
+- [Minor] fig-1 (opening illustration): the balloon hangs free beside the table, not against the wall as the Miksi question says; teacher-approved, so only a note for a later redraw.
+- [Minor] Experiment 2 intro: one sentence now holds the Finnish-style "Finally" twice in a row (to the negative charge, then to Field lines); consider "Then switch on *Field lines* ...".
 
 ## Checked
-batch delta review (round 2): the three "Stop and think" boxes (aside.stop-think) of fy6-10, rendered by me from a fresh build at 360 px with the answers opened (the lesson-folder captures predate the boxes): no clipping, no horizontal overflow (page width 360), no KaTeX error, decimal point and upright units correct, question and answer read clearly.
-Re-checked after the science-fix edit e3871adc04 (answer reworded, plain words and one inline formula, no new maths): same box structure, only about one line longer; no clipping risk.
+- Delta (wording, teacher-figure): contact-1, stage-tutki-390-2 and -3 (Experiment 2 intro and the Conclusion prompt with the new field-line question), fig-3-390, intro-1280, top-390 and the figures on contact-1 (hero, fig 2-6, 8, 9). Text wraps cleanly, no clipping or overflow, KaTeX and units correct; the five figure images are legible at 390 px with LaTeX labels and F in red.
+- Not opened: exercises and the open states, which the diff does not touch.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

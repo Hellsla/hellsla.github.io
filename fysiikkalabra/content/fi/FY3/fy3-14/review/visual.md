@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dd12c19ee78f0698
+CONTENT-HASH: 257cacdb4fac6c54
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md theory list item 3 — the changed wording reads correctly; no change needed.
 
 ## Checked
-- Delta: Miksi sentence and list item 3 (wording only, no figures, numbers or symbols changed).
-- Opened top-390 (Miksi box and hero): the new wording fits the hero image (ice cubes in the glass), no clipping or overflow.
-- The theory capture with list item 3 was not opened; the change is one verb and the source diff is clean LaTeX.
+- Delta: the Järkevyys stage (stage 7) text, numbers and the two aligned energy-balance blocks.
+- Opened fy3-14-example-390-3 (changed stage in full); layout around it survived. Formulas render as proper KaTeX, no clipping or overflow, equation rows aligned, units upright with thin spaces, the 0 °C with case ending reads correctly.
+- Figures unchanged and teacher-approved; not reopened.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

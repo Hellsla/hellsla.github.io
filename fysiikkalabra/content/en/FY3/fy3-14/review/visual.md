@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 641d81962082c1c8
+CONTENT-HASH: dce1c86f7fad2f3b
 
 ## Blocking
 
 ## Polish
-- [Minor] none.
 
 ## Checked
-- Delta: Miksi sentence ("at zero degrees or colder") and theory list item 3 ("freezes and gives out energy").
-- Opened top-390: Miksi box and hero layout intact, no clipping; text agrees with the hero image.
-- Opened fig-1-390 (hero, teacher-approved figure): unchanged and legible.
-- Opened theory-1280-2: list items 1-4 render correctly, the agreement error is fixed, maths and layout intact.
+- Delta: the Järkevyys stage (stage 7) text, numbers and the two aligned energy-balance blocks.
+- Opened fy3-14-example-390-3 (changed stage in full); layout around it survived. Formulas render as proper KaTeX, no clipping or overflow, equation rows aligned, units upright with thin spaces, the 0 °C with case ending reads correctly.
+- Figures unchanged and teacher-approved; not reopened.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · English 5 · accessibility 4

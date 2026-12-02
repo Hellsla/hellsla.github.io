@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: dd12c19ee78f0698
+CONTENT-HASH: 257cacdb4fac6c54
 
 ## Blocking
 
 ## Polish
-- (none new) The earlier Polish items stand.
+- none.
 
 ## Checked
-- Delta: the hook now says the ice is at most / at zero or colder, which fits the lesson (case 4 has ice below 0 °C) and gives no answer before the student acts.
-- Case 3 now states that part of the water freezes (definite, not "may"): consistent with the premise that the cooling water cannot warm the ice, so the claim is right and clearer.
-- The change touches no figure, number, prediction or exercise; the rest stands as approved in the earlier report.
+- Changed Järkevyys/Reasonableness sentence: 'two thirds of the heat the water would give out cooling to 0 °C (16.7 of 25.1 kJ)' is correct (0.250·4190·24 = 25.1 kJ; 0.050·334 = 16.7 kJ; ratio 0.67), and now compares like with like.
+- Denominator is stated, so the student can recompute it; the energy-balance check after it is unchanged and consistent.
+- Paragraph length and staging unchanged by the diff; no figure, exercise or inquiry text touched.
