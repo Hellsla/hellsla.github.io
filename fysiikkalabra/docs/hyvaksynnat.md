@@ -346,3 +346,16 @@ Koordinaattori näytti PR #1032:n kuvat chatissa (WhatsApp-tyylinen esikatselu f
 
 Opettajan vastaus sanatarkasti: "hyväksyn #1032".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 134, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-02 klo 12.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa listan otsikoilla #1020, #1034, #1036 ja Yo-tehtävä, kuvat #1020:stä (itsearvio ennen/jälkeen ja luvun alakehys, FY4 390 px; kaikki kuvat `docs/audits/40-4/`) ja #1034:stä (etusivu 1920 px ennen/jälkeen; kaikki kuvat `docs/audits/taustamuoto/`).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 135 | #1020 (head b9f6d56) | Työjono 40.4, jaettu: itsearvio ja luvun kehys kaikilla kursseilla ja kielillä | Itsearvion viisi tasoa yhtenä värillisenä rivinä, valitun tason nimi rivin alla; Edellinen/Seuraava luku → nuoli + luvun nimi; "Lataa kaikki ratkaisut" → lataussymboli + "Ratkaisut"/"Solutions"; entiset tekstit ruudunlukijan nimenä. Kuvat sellaisinaan kuin PR:ssä. "Yo-tehtävä" ei sisälly. |
+| 136 | #1034 (head 33d05cb) | Etusivun ja Sivustosta-sivun taustamuoto, jaettu (`site.css`) | Runko vähintään ikkunan korkuinen, jotta vasen taustamuoto ei katkea suoraan reunaan. Kuvat sellaisinaan kuin PR:ssä. |
+| 137 | #1036 | Näin opiskelet -tekstin lyhennys | Koordinaattorin kysymys: "Teenkö luonnoksen, josta karsitaan noin kolmannes sisällöstä, ja hyväksyt sen sitten rivi riviltä?" — kyllä. Hyväksyy vain uuden luonnoksen tekemisen; tekstit hyväksytään erikseen rivi riviltä. |
+
+Opettajan vastaus sanatarkasti: "1020 hyväksyn, 1034 hyväksyn, 1036 hyväksyn".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 135–137, docs/hyvaksynnat.md`. Yo-tehtävä-kysymykseen ei vastattu. Kattaa PR:ien sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
