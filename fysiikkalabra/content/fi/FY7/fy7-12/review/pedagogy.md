@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 3ac93eeaafc93df3
+CONTENT-HASH: cbed2090a581bf84
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
-
-## Vanhan sisällön löydökset
-(none)
+- Tarkistus-3:n uusi neljäs kriteeri toistaa kriteerit 1 ja 3; tee siitä oma havaittava asia tai poista.
 
 ## Checked
-batch delta review (round 2, vain pysahdy-lohkot): kolme lohkoa; uusi n1 = n2 -vastaus johdettu luvun kaavasta sin αr = n2:n1, kysymys nimeää symbolit, perustelu pitää; 48,8° ja 30,0° tarkistettu.
+batch delta review: prediction feedback no longer quotes numbers before the experiment, experiment 1 intro (coarse then fine search, can refute), explain criterion replaced.

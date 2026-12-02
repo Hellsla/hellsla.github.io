@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 86f1ca3ea229ecfd
+CONTENT-HASH: 38072acf060e9589
+
 ## Blocking
-(none)
-## Vanhan sisällön löydökset
-(none)
+
 ## Polish
-(none)
-## Notes
-The answer now states the right-hand rule fully (fingers along the current, thumb along the field) and then concludes pole P is south. Consistent with the rule used in the text; clear for a 16-19-year-old.
+- None.
+
 ## Checked
-batch delta review, round 2: Checked: pysahdy block on the coil's poles against the lesson's rule.
+batch delta review: hint now names the formula and asks which factor is the slope A (guides without giving the answer); feedback wording clear; the transfer task is reframed to zeroing a field sensor, still authentic with the same numbers; figures unchanged teacher-approved pictures.

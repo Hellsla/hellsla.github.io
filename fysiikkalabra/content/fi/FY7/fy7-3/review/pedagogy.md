@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: e368cdf02df340df
+CONTENT-HASH: 14b43f7f6a995a06
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
-
-## Vanhan sisällön löydökset
-(none)
+- Ei huomautettavaa.
 
 ## Checked
-batch delta review (round 2, vain pysahdy-lohkot): kolme lohkoa; käämin vastaus nimeää nyt oikean käden säännön kiertosuunnan ja peukalon, napaisuus tarkistettu, B = 2,51 mT laskettu uudelleen.
+batch delta review: feedback wording, hint rephrasing, reworded application task (answer 0,27 A still follows from B = mu0 N/l I); figures unchanged.
