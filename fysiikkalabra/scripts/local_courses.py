@@ -204,15 +204,16 @@ def quotes_html(c, T, heading=True):
 def page_body(code, c, T, chapters, published, investigations=(), guides_html="", course_units=(), coach=("", "")):
     """The course landing page. chapters: lesson id -> (module code, title) in this language; published: the page
     names this language built. Planned parts say so, and a chapter not published here is named without a link."""
-    out = head(code, c, T, coach[0] if c.get("coach") else "") + ("" if c.get("coach") else coach[0]) + photos_html(c, T) + quotes_html(c, T)   # coach: the FY9 coach's row under the heading and its tile (scripts/valmentaja.py)
+    out = head(code, c, T, coach[0] + coach[1] if c.get("coach") else "") + ("" if c.get("coach") else coach[0]) + photos_html(c, T) + quotes_html(c, T)   # coach: the FY9 coach's row under the heading and its tile (scripts/valmentaja.py)
     if c.get("chapters"):                # the course's chapters and their units (scripts/units.py) as cards (scripts/cardgrid.py,
         import cardgrid, units           # teacher 2026-11-04): a section per chapter with its question, a card per unit with
         hrefs = {u: (ul, href) for u, ul, href in course_units}   # its opening illustration and question; a unit still coming is dashed
         lang_attr = f' lang="{c["language"]}"' if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else ""
         css = ROOT / "assets" / "units" / code.lower() / "units.css"
         if css.is_file(): out += f'<link rel="stylesheet" href="units/{code.lower()}/units.css">'
-        out += (f'<h2 id="chapters">{T("units.chapters")}</h2><p class="section-lead">{T("units.chapters_lead")}</p>'
-                + (f'<p class="section-lead local-overview">{esc(c["overview"])}</p>' if c.get("overview") else ""))
+        out += (f'<h2 id="chapters">{T("units.chapters")}</h2>'
+                + ("" if c.get("coach") else f'<p class="section-lead">{T("units.chapters_lead")}</p>'      # FY9 (work queue 40.3): no lead paragraphs under the heading
+                   + (f'<p class="section-lead local-overview">{esc(c["overview"])}</p>' if c.get("overview") else "")))
         items = ""
         for i, ch in enumerate(c["chapters"], 1):
             # the course's chapter on a row of its own over its units, with their count (teacher 2026-11-10; the heading
@@ -236,7 +237,7 @@ def page_body(code, c, T, chapters, published, investigations=(), guides_html=""
     if c.get("mixer"):                   # the YO-sekoitin: every exam-style task of the site (scripts/mixer.py)
         out += (f'<h2 id="sekoitin">{T("mixer.course_heading")}</h2><p class="section-lead">{T("mixer.course_lead")}</p>'
                 f'<ul class="lessons practice-link"><li class="live"><a href="yo-sekoitin.html">{T("mixer.title")}</a></li></ul>')
-    out += coach[1]
+    if not c.get("coach"): out += coach[1]   # the FY9 coach's tile is at the top of the page (work queue 40.3)
     if investigations:                   # the course's published investigations: canonical pages it refers to, never copies
         import investigations as inv     # the bank with its filter (teacher 2026-10-31)
         order = {i: n for n, i in enumerate(c.get("pathway", []))}
@@ -245,8 +246,8 @@ def page_body(code, c, T, chapters, published, investigations=(), guides_html=""
                 f'{T("investigation.bank_note")}</p>' + inv.bank(T, investigations, T.lang))
     out += guides_html                   # the TVT-ohjeet the investigations link to (scripts/guides.py), right after them
     if c.get("goals"):
-        out += (f'<h2 id="tavoitteet">{T("site.local_goals")}</h2><p class="section-lead">{T("site.local_goals_note")}</p>'
-                '<ul class="local-goals">' + "".join(f"<li>{esc(g)}</li>" for g in c["goals"]) + "</ul>")
+        out += (f'<h2 id="tavoitteet">{T("site.local_goals")}</h2>' + ("" if c.get("coach") else f'<p class="section-lead">{T("site.local_goals_note")}</p>')
+                + '<ul class="local-goals">' + "".join(f"<li>{esc(g)}</li>" for g in c["goals"]) + "</ul>")
     if c.get("themes"):
         out += (f'<h2 id="eteneminen">{T("site.local_themes")}</h2><p class="section-lead">{T("site.local_themes_lead")}</p><ol class="lessons">'
                 + "".join(f'<li class="soon"><span class="l-num">{i}</span><span>{esc(t)}</span></li>'

@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 76a4971f7e4a8382
+CONTENT-HASH: fe42f4bd4bdd96ab
+SCOPE: delta experiment,numbers from 77cc501e153fb632 base 722e0b2
 
 ## Blocking
 
 ## Polish
-- [Minor] toinen pysahdy-laatikko (kvanttipiste) — kysymysketju on pitkä (neljä kysymystä ja ohje); kysymys tulee viimeiseksi, mutta voisi jakaa "Laske… Päättele… Kuinka paljon…" omiksi riveikseen.
-
-## Vanhan sisällön löydökset
-- ei
+- [Minor] Esimerkki 3 solution, Vastaus — "pyöristetään ylöspäin" is clear; the rounding rule is stated. No change needed.
 
 ## Checked
-- batch delta review: two edited "Pysähdy ja mieti" boxes read from diff; `$2{,}0\,\text{nm}$:n` case ending correct; units LaTeX; layout via shared component.
+- fy8-7-stage-sovella-390-2 (Esimerkki 3 task: prompt, answer field, "Tarkista", hints, closed "Ratkaisu"): layout intact at 390 px, quantities in LaTeX with units.
+- inquiry.json diff read in source: answer 97 W; solution Sijoitus chain, Vastaus (6{,}3\,\text{W} \to 97\,\text{W}$), hints and mistake feedback keep decimal comma, \cdot, upright units, thin spaces; no plain-text quantities.
+- Figures and simulation untouched by the diff; not reopened.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

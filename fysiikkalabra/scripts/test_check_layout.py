@@ -83,6 +83,32 @@ def main():
         (known / "fx.tsv").rename(known / "FY4.tsv")
         r = subprocess.run([sys.executable, str(HERE / "check_layout.py"), "fx-bad-hz", "--width", "360", "--dir", str(tmp)], capture_output=True, text=True, env={**os.environ, "CLIPPED_KNOWN": str(known)})
         expect("a known row in another course's file is refused", r.returncode != 0 and "belongs in fx.tsv" in r.stdout + r.stderr, r.stdout + r.stderr)
+        # the header beside the tasks' side panel (teacher 2026-12-01): a real page with its header rules for the panel
+        # (the block "the header and the path beside the panel" in templates/site.css) cut out fails the check at 1600 px,
+        # the page as built passes
+        css = (SITE / "site.css").read_text()
+        cut = re.sub(r"  html\.tasks-split header\.top nav>a\{display:none\}.*?html\.tasks-split \.crumbs \.ch-arrows \.lbl\{display:none\}\n", "", css, flags=re.S)
+        cut = re.sub(r"@media \(min-width:1100px\)\{\n  html\.tasks-split nav\.toc\.has-now\{.*?\n\}\n", "", cut, flags=re.S)   # the stage bar's compact form beside the panel too
+        side = tmp / "side"; side.mkdir()
+        for f in SITE.iterdir():
+            if f.suffix != ".html" and f.name != "site.css" and not f.name.startswith("."): (side / f.name).symlink_to(f)
+        (side / "fy8-2.html").write_text(page)
+        for label, text in (("without the header rules", cut), ("as built", css)):
+            (side / "site.css").write_text(text)
+            r = subprocess.run([sys.executable, str(HERE / "check_layout.py"), "fy8-2", "--width", "1600", "--dir", str(side)], capture_output=True, text=True)
+            if label == "as built": expect("the side panel's header passes the layout check at 1600 px", r.returncode == 0 and "sidehead" not in r.stdout, r.stdout + r.stderr)
+            else: expect("a header over the side panel fails the layout check at 1600 px", cut != css and r.returncode == 1 and "sidehead" in r.stdout, r.stdout + r.stderr)
+        # the "Avaa isoksi" icon of a task card (work queue 0a2, audits FY1, FY6, FY7): with the old rule (the number row only as tall
+        # as its text, the 40 px icon hanging below it) the icon covers the first line of the task text and "bigbtn" fails the page,
+        # at a phone width, at 1280 px and in the tasks' side panel; the css as built passes
+        old = css.replace(".ex-head:has(>.ex-big){position:relative;padding-right:3rem;min-height:40px}", ".ex-head:has(>.ex-big){position:relative;padding-right:3rem}")
+        expect("the old icon rule is found in site.css", old != css)
+        for width in (390, 1280):
+            for label, text in (("old css", old), ("as built", css)):
+                (side / "site.css").write_text(text)
+                r = subprocess.run([sys.executable, str(HERE / "check_layout.py"), "fy8-2", "--width", str(width), "--dir", str(side)], capture_output=True, text=True)
+                if label == "as built": expect(f"the Avaa isoksi icon passes the layout check at {width} px", "bigbtn" not in r.stdout, r.stdout + r.stderr)
+                else: expect(f"the Avaa isoksi icon over the task text fails the layout check at {width} px", r.returncode == 1 and "bigbtn" in r.stdout, r.stdout + r.stderr)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     print(f"\n{len(failures)} FAILED: " + ", ".join(failures) if failures else "\nall check_layout tests passed")

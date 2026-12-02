@@ -209,7 +209,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Etsi virhe: keskinopeus",
-      "prompt": "Pyöräilijä ajaa $10\\,\\text{km}$ ylämäkeä nopeudella $20\\,\\text{km/h}$. Sitten hän ajaa saman matkan takaisin alas nopeudella $60\\,\\text{km/h}$. Opiskelija laski keskivauhdin näin: ”$(20\\,\\text{km/h} + 60\\,\\text{km/h}) : 2 = 40\\,\\text{km/h}$.” Mikä ratkaisussa on väärin?",
+      "prompt": "Pyöräilijä ajaa $10\\,\\text{km}$ ylämäkeä nopeudella $20\\,\\text{km/h}$. Sitten hän ajaa saman matkan takaisin alas nopeudella $60\\,\\text{km/h}$. Opiskelija laski keskivauhdin eli kuljetun matkan ja ajan suhteen näin: ”$(20\\,\\text{km/h} + 60\\,\\text{km/h}) : 2 = 40\\,\\text{km/h}$.” Mikä ratkaisussa on väärin?",
       "choices": [
         {
           "text": "Keskivauhti on matka jaettuna ajalla: $20\\,\\text{km} : \\tfrac{2}{3}\\,\\text{h} = 30\\,\\text{km/h}$.",
@@ -267,7 +267,7 @@
         {
           "text": "$4{,}0\\,\\text{m/s}$, tangentin kulmakerroin $16\\,\\text{m} : 4{,}0\\,\\text{s}$",
           "correct": true,
-          "feedback": "Oikein. Tangentti kulkee pisteiden $(2{,}0\\,\\text{s};\\ 0)$ ja $(6{,}0\\,\\text{s};\\ 16\\,\\text{m})$ kautta: $v = 16\\,\\text{m} : 4{,}0\\,\\text{s} = 4{,}0\\,\\text{m/s}$. Kun kappale kiihtyy levosta, sen nopeus on kaksi kertaa niin suuri kuin keskinopeus."
+          "feedback": "Oikein. Tangentti kulkee pisteiden $(2{,}0\\,\\text{s};\\ 0)$ ja $(6{,}0\\,\\text{s};\\ 16\\,\\text{m})$ kautta: $v = 16\\,\\text{m} : 4{,}0\\,\\text{s} = 4{,}0\\,\\text{m/s}$. Kun kappale kiihtyy tasaisesti levosta, sen nopeus on kaksi kertaa niin suuri kuin keskinopeus."
         },
         {
           "text": "$8{,}0\\,\\text{m/s}$, koska käyrän piste on korkeudella $8{,}0\\,\\text{m}$",
@@ -309,7 +309,7 @@
       "tolerance": 0.03,
       "hints": [
         "Mikä kuvaajan alue vastaa kuljettua matkaa?",
-        "Alue on puolisuunnikas. Sen voi jakaa suorakulmioon ja kolmioon. Sen voi myös laskea keskinopeuden avulla.",
+        "Alue on puolisuunnikas eli nelikulmio, jonka kaksi sivua on yhdensuuntaisia. Sen voi jakaa suorakulmioon ja kolmioon. Sen voi myös laskea keskinopeuden avulla.",
         "$\\Delta x = \\dfrac{2{,}0\\,\\text{m/s} + 7{,}0\\,\\text{m/s}}{2} \\cdot 5{,}0\\,\\text{s}$"
       ],
       "mistakes": [
@@ -356,7 +356,7 @@
           "feedback": "Tämä on vain reaktiomatka. Lisää jarrutusmatka. Jarrutuksen aikana nopeus pienenee nollaan."
         }
       ],
-      "solution": "**Annettu:** nopeus $v_0 = 72\\,\\text{km/h}$, reaktioaika $t_\\text{r} = 0{,}80\\,\\text{s}$, hidastuvuus $a = 6{,}5\\,\\text{m/s}^2$\n\n**Kysytty:** pysähtymismatka $s$ metreinä\n\n**Periaate:** Reaktioajan aikana auto liikkuu tasaisesti. Sen jälkeen nopeus pienenee tasaisesti nollaan (luvut *Paikka, nopeus ja tasainen liike kuvaajina* ja *Kiihtyvyys ja tasaisesti kiihtyvä liike*). Kummankin vaiheen matka on $(t,v)$-kuvaajan alue. Ensimmäinen alue on suorakulmio ja toinen kolmio.\n\n**Kaava:** $v = v_0 - a\\,t_\\text{j} = 0$, joten $t_\\text{j} = \\dfrac{v_0}{a}$, ja $s = v_0\\,t_\\text{r} + \\tfrac{1}{2}\\,v_0\\,t_\\text{j} = v_0\\,t_\\text{r} + \\dfrac{v_0^2}{2a}$\n\n**Muunnokset:** $$\n\\begin{aligned}\n&72\\,\\text{km/h} \\\\\n&= \\dfrac{72 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\\\\n&= 20\\,\\text{m/s}\n\\end{aligned}\n$$\n\n**Sijoitus:** $s = 20\\,\\text{m/s} \\cdot 0{,}80\\,\\text{s} + \\dfrac{(20\\,\\text{m/s})^2}{2 \\cdot 6{,}5\\,\\text{m/s}^2} = 16\\,\\text{m} + 30{,}77\\,\\text{m} = 46{,}77\\,\\text{m}$\n\n**Vastaus:** $47\\,\\text{m}$. Tuloksessa on kaksi merkitsevää numeroa, kuten reaktioajassa $0{,}80\\,\\text{s}$ ja hidastuvuudessa $6{,}5\\,\\text{m/s}^2$.\n\n**Järkevyys:** Jarrutus kestää $20\\,\\text{m/s} : 6{,}5\\,\\text{m/s}^2 \\approx 3{,}1\\,\\text{s}$. Keskinopeus on silloin $10\\,\\text{m/s}$, joten jarrutusmatka on noin $31\\,\\text{m}$. Reaktiomatka on kolmasosa koko matkasta. Siksi tarkkaavaisuus on hyvin tärkeää. Kuivalla tiellä muutaman kymmenen metrin pysähtymismatka on maantienopeudella tavallinen."
+      "solution": "**Annettu:** nopeus $v_0 = 72\\,\\text{km/h}$, reaktioaika $t_\\text{r} = 0{,}80\\,\\text{s}$, hidastuvuus eli jarrutuksen kiihtyvyyden suuruus $a = 6{,}5\\,\\text{m/s}^2$\n\n**Kysytty:** pysähtymismatka $s$ metreinä\n\n**Periaate:** Reaktioajan aikana auto liikkuu tasaisesti. Sen jälkeen nopeus pienenee tasaisesti nollaan (luvut *Paikka, nopeus ja tasainen liike kuvaajina* ja *Kiihtyvyys ja tasaisesti kiihtyvä liike*). Kummankin vaiheen matka on $(t,v)$-kuvaajan alue. Ensimmäinen alue on suorakulmio ja toinen kolmio.\n\n**Kaava:** $v = v_0 - a\\,t_\\text{j} = 0$, joten $t_\\text{j} = \\dfrac{v_0}{a}$, ja $s = v_0\\,t_\\text{r} + \\tfrac{1}{2}\\,v_0\\,t_\\text{j} = v_0\\,t_\\text{r} + \\dfrac{v_0^2}{2a}$\n\n**Muunnokset:** $$\n\\begin{aligned}\n&72\\,\\text{km/h} \\\\\n&= \\dfrac{72 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\\\\n&= 20\\,\\text{m/s}\n\\end{aligned}\n$$\n\n**Sijoitus:** $s = 20\\,\\text{m/s} \\cdot 0{,}80\\,\\text{s} + \\dfrac{(20\\,\\text{m/s})^2}{2 \\cdot 6{,}5\\,\\text{m/s}^2} = 16\\,\\text{m} + 30{,}77\\,\\text{m} = 46{,}77\\,\\text{m}$\n\n**Vastaus:** $47\\,\\text{m}$. Tuloksessa on kaksi merkitsevää numeroa, kuten reaktioajassa $0{,}80\\,\\text{s}$ ja hidastuvuudessa $6{,}5\\,\\text{m/s}^2$.\n\n**Järkevyys:** Jarrutus kestää $20\\,\\text{m/s} : 6{,}5\\,\\text{m/s}^2 \\approx 3{,}1\\,\\text{s}$. Keskinopeus on silloin $10\\,\\text{m/s}$, joten jarrutusmatka on noin $31\\,\\text{m}$. Reaktiomatka on kolmasosa koko matkasta. Siksi tarkkaavaisuus on hyvin tärkeää. Kuivalla tiellä muutaman kymmenen metrin pysähtymismatka on maantienopeudella tavallinen."
     },
     {
       "id": "koira",

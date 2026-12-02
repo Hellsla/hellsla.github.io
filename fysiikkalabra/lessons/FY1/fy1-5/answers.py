@@ -24,7 +24,9 @@ a["fy1-5-L2-03"] = (1500 + 1.5 * 600) / 1000      # s = s0 + v t = 1500 m + 1,5 
 a["fy1-5-L2-04"] = 343 * 5.0 / 1000               # light arrives at once: s = v t = 343 m/s · 5,0 s = 1715 m = 1,7 km
 # Level 3: reasoning, two ideas, an unfamiliar context
 v_au_day = V_VOY * DAY / AU                       # Voyager 2: 15,341 km/s · 86 400 s / 149 597 870,7 km = 0,0088602 AU per day
-a["fy1-5-L3-01"] = (150 - D0_VOY) / v_au_day      # s = s0 + v t -> t = (150 − 119,0) AU / v = 3498,8 days -> 3,50·10^3 d
+YEAR = 365.25 * DAY                               # Julian year 31 557 600 s
+# L3-01: a fictional probe from 40,0 AU to 60,0 AU at 12,0 km/s (not the worked example): t = 20,0 AU / v
+a["fy1-5-L3-01"] = (60.0 - 40.0) * AU / 12.0 / YEAR   # 2,9920e9 km / 12,0 km/s = 2,4933e8 s = 7,90 years -> 7,9 years
 t_signal = 150 * AU * 1000 / C                    # one way: 150 AU = 2,2440·10^13 m; t = s / c = 74 851 s
 a["fy1-5-L3-02"] = 2 * t_signal / 3600            # there and back = 149 702 s = 41,58 h -> 41,6 h
 # catch-up: first friend s1 = 1,5 t, second s2 = 4,5 (t − 40); equal when 1,5 t = 4,5 t − 180 -> t = 60 s
