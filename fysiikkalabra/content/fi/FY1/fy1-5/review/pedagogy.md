@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a3c2bd77888ae640
+CONTENT-HASH: 27af25f373d5c0df
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: a3c2bd77888ae640
 (none new)
 
 ## Checked
-- Diff: "0,5 AU" -> "0,45 AU": 143,05 - 142,6 = 0,45, so the figure now matches the numbers given two sentences earlier; the sentence also states what it is compared against (the yearly variation of about 1 AU), so the student can follow the inference.
-- The conclusion is still sound: the difference is smaller than the Earth-orbit effect, so the comparison does not test the model more finely; no new disclosure or jump.
-- Units in $\text{m/s}$, $\text{m}$, $\text{s}$ inside parentheses: formatting only, the reading and the meaning are unchanged.
-- No change to the path, predictions, experiments or exercises; earlier approval stands.
+- Diff: "0,45 AU" -> "noin 0,5 AU" in the Voyager 2 comparison. 143,05 - 142,6 = 0,45, so "noin 0,5 AU" is a fair rounding. A student can still follow it: the sentence compares it with the yearly variation of about 1 AU, and the conclusion (the model agrees to about 1 AU, finer testing is not possible) holds.
+- The "noin" fits the one-significant-figure precision of the "noin 1 AU" beside it. The sentence reads as a rounded comparison, not a false exact value.
+- "Alle prosentti" still holds: 0,5/143 is about 0,35 %.
+- Nothing changed in the path, the predictions, the experiments, the exercises or the disclosure. The earlier approval stands.
