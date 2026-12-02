@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0b14d45a02a7a7b2
+CONTENT-HASH: dd34cffaa549ae70
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: opened intro-1280, fig-1-390 and sim-390; the changed Kertaa choice (mm to m) reads fluently, quantities are inline LaTeX with units, feedback is clear; nothing clipped.
+- delta: fig-3-390 (the figure the changed worked-example sentence relates to) opened; layout intact, labels and LaTeX render.
+- Changed text: Periaate line now uses Finnish quotation marks ”…” (matches the same style elsewhere); the changed inquiry feedback is fluent, with no stray repetition after removing the sentence.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
