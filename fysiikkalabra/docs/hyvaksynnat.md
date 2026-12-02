@@ -424,3 +424,14 @@ Koordinaattorin kysymys (työjono 40.4, opettajan 28.11. antama teksti, kohta 33
 
 Opettajan vastaus sanatarkasti: "Yo-tehtävä: vaihdetaanko "Ratkaise yo-tyylinen tehtävä" → "Yo-tehtävä"? (kyllä / ei) KYLLÄ".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 181, docs/hyvaksynnat.md`.
+
+### B 2026-12-02 klo 16.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti PR #1040:n vertailukuvan chatissa (docs/audits/esitys-visuaalisuus/korjaus-4/vertailu-1280.png; ennen/jälkeen, mittaus: suurin siirtymä 42–84 px → 0 px koko näytön tilassa).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 182 | #1040 (head fb9ceb6) | Esitys kehitystyon-organisointi.html: koko näytön tilan vakaus | Kiinteä tekstialueen korkeus koko näytön tilassa, vasemman nuolen preventDefault; kuvat sellaisinaan. Ei tekstimuutoksia. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn 1040".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 182, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
