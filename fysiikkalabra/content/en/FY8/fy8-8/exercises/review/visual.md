@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6162054eacf7f56e
+CONTENT-HASH: 775100da1c016eff
 
 ## Blocking
 
 ## Polish
-- [Minor] L3-01 mistake feedback — "lower it by $12$, which must be taken into account" is fine, but "which must be taken into account" is vague; "so the six alpha decays must be added back" is clearer.
+- [Minor] L2-05 solution (open-exercises-L2-1280-6) — the aligned chain sits inside parentheses (carried from earlier report, not in this diff) — write the sum outside the parentheses.
 
 ## Checked
-- Delta: exercises.json, solutions.md, answers.py (new L1-04 beta-plus task, added mistakes, L2-05 part c, "depends linearly" wording, rounding fixes).
-- Opened fy8-8-open-exercises-1280-3.png: L1-04 solution (Given to Reasonableness) with ${}^{13}_{7}\text{N} \to {}^{13}_{6}\text{C} + {}^{0}_{+1}\text{e} + \nu$ renders cleanly, with no clipping at 1280 px. The row for 8-5 follows intact.
-- Mistake feedback and L2-05 part c read from the diff: natural English, with LaTeX numbers and units, and consistent with the Finnish version.
-- The two split rows keep their equals signs and units; the layout checks in the packet are green.
+- Delta: L1-02 mistake hint for 222 replaced by a question (How many nucleons leave the parent nucleus with the alpha particle?); the old 220 hint removed; answers.py comment only. The hint shows only after a wrong answer, so no capture contains it: judged from the diff; the text is fluent, one sentence, no number or unit to typeset.
+- Opened en fy8-8-open-exercises-1280-1.png (level 1, tasks 8-1 and 8-2, full solution): layout intact, formulas and the nuclide notation render cleanly, nothing clipped.
+- Earlier-PR changes (new L1-04 beta plus, added mistakes, wording fixes) were passed in my previous report; the layout checks at 360 to 1280 px are green in the packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish n/a (English text fluent: 5) · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

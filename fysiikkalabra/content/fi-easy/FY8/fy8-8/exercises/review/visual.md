@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0ae04f2313f75c10
+CONTENT-HASH: 036346551f043b4d
 
 ## Blocking
 
 ## Polish
-- [Minor] L3-01 mistake feedback — "pienentävät sitä $12$:lla, ja se on otettava huomioon": the colon form is correct but awkward, and "se" is unclear; write "pienentävät sitä yhteensä $12$ yksikköä, joten ne on otettava huomioon."
+- [Minor] L2-05 solution (open-exercises-L2-1280-6) — the aligned chain sits inside parentheses (carried from earlier report, not in this diff) — write the sum outside the parentheses.
 
 ## Checked
-- Delta: exercises.json, solutions.md, answers.py (new L1-04 beta-plus task, added mistakes, L2-05 part c, "riippuu lineaarisesti", rounding fixes).
-- Opened fy8-8-open-exercises-1280-3.png: the L1-04 solution renders cleanly (Periaate to Järkevyys), the equation ${}^{13}_{7}\text{N} \to {}^{13}_{6}\text{C} + {}^{0}_{+1}\text{e} + \nu$ is intact, nothing is clipped, and 8-5 follows.
-- Task text "Kirjoita täydellinen hajoamisyhtälö. Siinä ovat ..." and "Kirjoita tytärytimen järjestysluku vastauskenttään." are short and clear; mistake feedback sentences are short and plain, as the Selkeä suomi rules ask.
-- Number-plus-unit values stay in LaTeX; layout checks in the packet are green.
+- Delta: L1-02 mistake hint for 222 replaced by a question (Alfahiukkanen vie mukanaan nukleoneja eli ytimen protoneja ja neutroneja. Kuinka monta nukleonia lähtee emoytimestä alfahiukkasen mukana?); the old 220 hint removed; answers.py comment only. The hint shows only after a wrong answer, so no capture contains it: judged from the diff; the text is fluent, one sentence, no number or unit to typeset.
+- Opened fi-easy fy8-8-open-exercises-1280-1.png (level 1, tasks 8-1 and 8-2, full solution): layout intact, formulas and the nuclide notation render cleanly, nothing clipped.
+- Earlier-PR changes (new L1-04 beta plus, added mistakes, wording fixes) were passed in my previous report; the layout checks at 360 to 1280 px are green in the packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

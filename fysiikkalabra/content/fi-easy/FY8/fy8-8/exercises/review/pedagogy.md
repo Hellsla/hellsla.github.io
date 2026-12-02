@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0ae04f2313f75c10
+CONTENT-HASH: 036346551f043b4d
 
 ## Blocking
+
 (none)
 
 ## Polish
-- solutions.md (fy8-8-L2-05, Vapaaehtoinen c) — "elektronisieppaus" differs from the lesson's term "elektroninsieppaus". Fix: "Myös elektroninsieppaus antaa saman tytärytimen".
-- exercises.json fy8-8-L1-04 and L1-05 — both ask for a daughter number in a beta plus decay, so level 1 practises beta plus twice. Not needed for the gate; give one of them another decay mode if a slot appears.
+
+(none)
 
 ## Checked
-- L1-04 (new, typpi-13 beta plus) is a one-step level 1 task: situation first, instruction last, positron and neutrino notation given, answer field Z'. The solution has all seven parts, explains why Z = Z' + 1, and checks balance and neutron count in plain Finnish.
-- Feedback for the new mistakes (L1-02 222 and 220, L1-05, L1-07, L2-02, L2-04, L3-01, L3-03) names the specific slip, uses the glossary terms emoydin and tytärydin and repairs the error without giving the answer; short sentences suit fi-easy.
-- L1-02 feedback now states the principle (alpha vie neljä nukleonia) and separates four nucleons from two protons, a real confusion.
-- L2-05 optional part c is a good extension; the model answer names the positron and the electron capture alternative, and the answer field is unchanged.
-- "riippuu lineaarisesti" in the spectrometer task is correct for a line with an intercept and understandable at this level.
-- L3-04 text now says the last nucleus is not a direct daughter, removing a trap; the level-diagram solution rejects the second candidate with the line counts.
-- Spelling "tytärydin" is used throughout the changed text.
-- I did not re-read the unchanged exercises.
+
+- L1-02: the 222 hint is now a question ("how many nucleons leave with the alpha particle?"). It names the misconception (A unchanged), points to the principle and does not give 218. Protected teacher wording, not contested.
+- Removing the 220 distractor leaves L1-02 with one real mistake; the other tasks' mistakes are unchanged and still match answers.py.
+- The change touches nothing else (levels, solutions, language, phone layout); the previous pass stands.
