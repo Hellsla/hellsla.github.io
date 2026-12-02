@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1728cfe55516f0cd
+CONTENT-HASH: 70db3959b53e1433
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md l. 40 — "pysyy lähes levossa. Vesi on lähes levossa kokonaisina viivoina" repeats the phrase in consecutive sentences — optional: "Tämä lähes levossa oleva vesi muodostaa kokonaisia viivoja, joita sanotaan **solmuviivoiksi**."
-- [Minor] fig-3 at 390 px — lines still crowd next to S1 and S2 (unchanged from the previous report) — optional.
+- [Minor] fig-3 at 390 px — lines still crowd next to S1 and S2 (unchanged, teacher-approved) — optional.
 
 ## Checked
-- Delta only: "lähes" added to the solmuviiva sentence, the pending text "Teoriasta" in inquiry.json and the model answer's "noin $4{,}0\,\text{cm}$".
-- fy5-12-fig-3-390 (the solmuviiva figure, unchanged and teacher-approved), fy5-12-theory-1280-1 (the theory page, surrounding layout intact, figures beside their paragraphs), fy5-12-open-tarkista-1280-1 (the Pohdintatehtävä and checks with answers open, maths renders and nothing clipped).
-- The changed wording is wording only. Maths in the changed model answer keeps LaTeX units with the thin space.
+- Delta only: the solmuviiva sentence in lesson.md ("Tällaiset paikat muodostavat kokonaisia viivoja, joita sanotaan **solmuviivoiksi**"); it fixes the repetition I noted in round 1.
+- fy5-12-theory-1280-1 (the surrounding paragraphs and figures keep their layout; the maths renders), fy5-12-fig-3-390 (the figure is unchanged, nothing clipped).
+- The changed wording is fluent, uses the glossary term, and has no numbers or symbols that need typography checks.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
