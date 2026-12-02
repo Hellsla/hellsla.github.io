@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 8dec4665f0e7d57a
+CONTENT-HASH: 245c6dff65a38747
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] fotonit figure (unit.md:93–135) — at 1280 px the figure sits beside the text at about 40 % width and its labels (visible light, nuclear levels) render at about 12 px, with the "visible light 1.7–3.3 eV" label placed under the axis away from its band — give the figure more width or enlarge its type so the visible band reads without the description.
-- [Minor] Read-the-graph binding-energy figure (Examples) — it is not in the figure inventory and the page does not say the points are approximate or illustrative; add a short source or "approximate values" line.
-- [Minor] Teacher notes (390 px) — long bullet blocks of about 15 lines per item, hard to scan on a phone; split the Lesson plan items into shorter lines.
-- [Minor] kartta recognition chart — the pill for the photoelectric effect wraps below its label while the others sit beside theirs; align the pills on one row if the width allows.
+- [Minor] fotonit figure (Key idea / Theory, 390 px) — labels are about 10–11 px on a phone and the red-LED label sits close to the visible-light bar — enlarge the figure's label size or let it use the full column width.
+- [Minor] kartta figure (recognition chart, 1280 px) — the chart is a narrow 380 px column left-aligned beside an empty right half, with a serif face that differs slightly from the page's KaTeX look — put it beside the paragraph it explains or centre it.
+- [Minor] "Read the graph: binding energy per nucleon" (Examples) — the dots near A < 20 overlap and crowd the vertical axis — shift the first points or reduce the marker radius; also say once that the data are rounded table values.
+- [Minor] s3-p graph (Sovella solution a) — the frequency axis starts at 5.0 without a broken-axis mark; the caption says so only in the aria-label — add a visible note or a break mark.
+- [Minor] Exercise list (1280 px) — long titles wrap with the point badge on the second line (6.1-7, 6.1-9) — acceptable, but a nowrap badge would look tidier.
 
 ## Checked
-- intro-1280, intro-390 (hero greenhouse: phenomenon centred, restrained, readable)
-- selita-1280-1..4 and selita-390-2: kartta chart, fotonit axis, puolitus graph, pallo schematic, formula tables, derivation, stop-and-think boxes
-- sovella-1280-1: laser-pointer task, binding-energy graph
-- contact-2, contact-3, contact-4, contact-5: Predict, Investigate, Examples, Exercises, Test and assess, teacher notes at 390 and 1280
-- The s3 graphs (fy9-moderni-s3-p, fy9-moderni-s3-fit) sit in closed solutions: not opened at full size, only their source description was read
+- Contact sheets 1 and 4 and 5; top/intro at both widths via the contact sheets.
+- selita-1280-1…4 and selita-390-2/3: recognition chart, photon energy axis, half-life graph, point-source sphere diagram, formula tables, stop-and-think boxes, derivation card.
+- sovella-1280-1 (find-the-mistake, binding-energy graph), sovella-1280-6 (open hints and a full solution with aligned rows), exercises-1280.
+- s3-p and s3-fit graphs rendered separately at 390 px from the preview page (not in the stage captures): data points distinct from the fitted line, extension dashed, axes with units, extrapolation marked.
+- Not opened individually: tarkista, teacher captures and the remaining sovella parts (judged from the contact sheets only; no layout problem seen).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish (English text, natural and consistent) 4 · accessibility 4
