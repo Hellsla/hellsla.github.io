@@ -41,10 +41,13 @@ a["esim-v"] = math.sqrt(a["esim-v2"])                 # 8,694 m/s → 8,69 m/s
 a["esim-v-kitkaton"] = math.sqrt(2 * g * a["esim-h"]) # √(2gh) = 12,95 m/s without friction
 a["esim-a"] = g * (math.sin(al) - mu * math.cos(al))  # a = g(sin α − μ cos α) = 1,512 m/s² down the slope; v² = 2aL gives the same v
 a["esim-Ek"] = 0.5 * m * a["esim-v2"]                 # ½mv² = mgh + W_μ = 1209 J
-# Siirto: a 78,0 kg jumper under the canopy at constant speed over 125 m: |W_v| = F_v h = mgh
-a["siirto"] = 78.0 * g * 125 / 1000                   # 95,65 kJ
-a["siirto-mistake-Ek"] = 0.5 * 78.0 * 5.0 ** 2 / 1000 # 0,975 kJ: the kinetic energy, which does not change
-a["siirto-mistake-sum"] = a["siirto"] + a["siirto-mistake-Ek"]   # 96,6 kJ: E_k added although it does not change
+# Siirto: a 78,0 kg jumper whose canopy opens: 20,0 → 5,0 m/s over 60 m: |ΔE_mek| = mgh + ½m(v1² − v2²) (work–energy principle)
+a["siirto-Ep"] = 78.0 * g * 60 / 1000                 # 45,91 kJ: the potential energy's decrease
+a["siirto-Ek"] = 0.5 * 78.0 * (20.0 ** 2 - 5.0 ** 2) / 1000   # 14,625 kJ: the kinetic energy's decrease
+a["siirto"] = a["siirto-Ep"] + a["siirto-Ek"]         # 60,54 kJ, about 61 kJ
+a["siirto-mistake-diff"] = a["siirto-Ep"] - a["siirto-Ek"]   # 31,29 kJ: the two changes subtracted
+a["siirto-Fv"] = a["siirto"] * 1000 / 60              # 1008,9 N: the mean air resistance (drawn in the solution's diagram)
+a["siirto-a"] = (a["siirto-Fv"] - 78.0 * g) / 78.0    # 3,125 m/s² up = (v1² − v2²) / (2h)
 # check-2: 55,0 kg on a scale in a lift that starts downward at 1,20 m/s² (positive up, a = −1,20): reading N/g
 a["check-2"] = 55.0 * (g - 1.20) / g                  # 48,27 kg
 a["check-2-mistake-plus"] = 55.0 * (g + 1.20) / g     # 61,7 kg: the acceleration's direction wrong
