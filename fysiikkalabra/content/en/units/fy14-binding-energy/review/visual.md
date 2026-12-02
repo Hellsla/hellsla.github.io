@@ -1,19 +1,22 @@
-VERDICT: FAIL
-CONTENT-HASH: 68357d80694c15bc
+VERDICT: PASS
+CONTENT-HASH: 0a2dfd10b522d12a
 
 ## Blocking
-- [Major] inquiry.json `mass-data` hint 2 (capture stage-tutki-390-1) — the display formula `m_parts = 2 · 1.007825 u + 2 · 1.00866…` is still one unbroken row and is cut off at the card edge at 390 px; the final digits and the `u` are not visible — a formula that has to be scrolled to is clipped, the round 1 finding is not fixed — break it into an aligned block: `m_parts &= 2 · 1.007825 u \\ &\quad + 2 · 1.008665 u`.
-- [Major] inquiry.json `fe-binding` hint 2 (capture stage-sovella-390-1/-2) — the first row `Δm = 26 · 1.007825 u + 30 · 1.00866…` is clipped at the right edge although the `\quad` break was added; the row is too long for the hint card's inner width — put each product on its own row: `Δm &= 26 · 1.007825 u \\ &\quad + 30 · 1.008665 u \\ &\quad − 55.934936 u \\ &= 0.528464 u`. Check that the same row in the solution Substitution (sovella-390-2, it just fits) has room on a 360 px phone.
+(none)
 
 ## Polish
-- [Minor] Explorer graph at 390 px (fx-1-390) — tick labels and the `^{4}He`, `^{2}H`, `^{56}Fe` labels are small, about 9 px; consider a larger label size for the phone.
-- [Minor] Opening illustration (top-390) — no text, dark background; fine, but the figure palette note says paper `#f6f1e6`; for the teacher, not a defect.
+- [Minor] Theory figures (ladder, qbars), 390 px: in-figure labels ($4.032980\,\text{u}$, "add", "released", panel captions) render at about 9-10 px; legible but small — enlarge the label size a step at the next figure pass.
+- [Minor] qbars, U-235 panel: the dashed level line runs through the "1784 MeV" label — shift the label above the line.
+- [Minor] Example 3 hint 3: "multiply by 931.5 MeV/u." starts lowercase after the aligned block — capitalise it.
+- [Minor] Example 2 reasonableness: the sentence is split around the block ("Also / … / a little more than…") — fold into one lead-in plus one closing sentence.
 
 ## Checked
-- All five contact sheets (#1–#55).
-- Opened in full: stage-tutki-390-1 (mass-data hints, solution start), stage-sovella-390-1 and -2 (iron task, hints, solution), stage-selita-390-1 (formulas, ladder figure), fx-1-390 (explorer).
-- Contact sheet only: hero, qbars, tarkista, match and say components, teacher notes, 1280 px stages (hint and display formulas fit there).
-- Capture stamp matches the hash above.
+- All five contact sheets (#1-#55).
+- tutki-390-1: mass-data hint 2 now an aligned two-row block, no clipping; table, solution opening fine.
+- sovella-390-1/-2/-3: Example 2 hint 2 and the whole solution (Formula, Substitution split into aligned rows, Answer, Reasonableness) and Example 3 hints fit 366 px with no scroll or clipping.
+- sovella-1280-1 to -5: hints, solutions, Example 3 substitution, Example 4 error task, misconception, Meitner box; layout intact, equals signs aligned.
+- selita-390-1 and -3: formulas, ladder and qbars figures read at phone width.
+- Round-2 clipping defects are fixed.
 
 ## Scores
-illustrations 4 · typography 3 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
