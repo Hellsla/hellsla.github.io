@@ -83,7 +83,7 @@ The power of a wind turbine varies with the weather, but it cannot be regulated 
 **Answer:** $2800\,\text{h}$, that is, $2.8 \cdot 10^{3}\,\text{h}$ (the calculated value $2750\,\text{h}$ rounded), two significant figures like the power $4.0\,\text{MW}$.
 **Reasonableness:** At its rated power for the whole year the turbine would produce $4.0\,\text{MW} \cdot 8760\,\text{h} = 35\,040\,\text{MWh} \approx 35\,\text{GWh}$, and $11 : 35 \approx 0.31$. The time $2750\,\text{h}$ is about $31\,\%$ of the $8760$ hours of a year, which fits a wind turbine that does not produce at its rated power all the time.
 
-## fy2-6-L1-09
+## fy2-6-L2-09
 **Find:** approximately how many detached houses' annual consumption the wind turbine produces in a year, order of magnitude
 **Principle:** The turbine produces the energy $E = P_\text{avg}\, t$, and the average power of a wind turbine is the given share of the rated power. The number of houses is obtained by dividing the turbine's annual energy by the annual consumption of one house, when both are in the same unit.
 **Model answer:** The average power is
@@ -283,14 +283,14 @@ $$
 **Reasonableness:** Check with the annual energies: nuclear power $$
 \begin{aligned}
 &0.90 \cdot 600\,\text{MW} \cdot 8760\,\text{h} \\
-&\approx 4.7\,\text{TWh}
+&\approx 4.73\,\text{TWh}
 \end{aligned}
 $$ and the wind farm $$
 \begin{aligned}
 &0.33 \cdot 600\,\text{MW} \cdot 8760\,\text{h} \\
-&\approx 1.7\,\text{TWh}
+&\approx 1.73\,\text{TWh}
 \end{aligned}
-$$, and $4.7 : 1.7 \approx 2.8$. The same rated power does not mean the same annual energy.
+$$, and $4.73 : 1.73 \approx 2.7$. The same rated power does not mean the same annual energy.
 
 ## fy2-6-L3-03
 **Given:** rated power of Olkiluoto 3 $P_\text{O} = 1600\,\text{MW}$ and average power $90\,\%$ of it, average power of the solar park $11\,\%$ of its rated power, the same time $t$ (a year) for both
@@ -419,7 +419,7 @@ The recommendation, however, rests only on this example data set and on the cons
 \end{aligned}
 $$, and $289\,080 : 876\,000 = 0.33$.
 
-## fy2-6-L1-10
+## fy2-6-L2-10
 **Given:** power $P = 2.0\,\text{MW}$, time $t = 1\,\text{h}$; heat of combustion of milled peat from the MAFY table (Polttoaineiden LHV-lämpöarvoja, jyrsinturve) $H = 10\,\tfrac{\text{MJ}}{\text{kg}}$
 **Find:** the mass of peat burnt, $m$, in kilograms
 **Principle:** The energy released by burning in an hour is $E = Pt$, where $P$ is the rate of release. On the other hand the energy released in burning is $E = Hm$, so the mass is found by solving for $m$.

@@ -22,8 +22,11 @@ a["fy2-1-L2-06"] = 100 - 80                          # perpetual-motion claim: 1
 a["fy2-1-L2-07"] = (216 - 11) - (216 - 54)            # filament 205 kJ thermal, LED 162 kJ -> 43 kJ more
 a["fy2-1-L2-08"] = 100 * ((700 + 0) - (300 + 300)) / (700 + 0)   # skater at B: 100 J thermal of 700 J -> 14,3 %
 # Level 3: reasoning or an unfamiliar context
-a["fy2-1-L3-01"] = (900 - 0 - 750) - (900 - 400 - 480)   # thermal at C 150 J, at B 20 J -> 130 J between B and C
-a["fy2-1-L3-02"] = (5.00 - 4.00) - (4.00 - 3.20)     # thermal in bounce 1: 1,00 J, in bounce 2: 0,80 J -> 0,20 J more in the first
+a["fy2-1-L3-01"] = (2400 - 1200) - (2400 - 1800) / 2   # sledge: thermal A-C 600 J, A-B 300 J; E_k,B = 2400 - 1200 - 300 = 900 J
+_e = 5.00
+while _e >= 2.00:                                    # ball loses 1/5 of its mechanical energy per bounce: 4,00; 3,20; 2,56; 2,048; 1,638 -> 5 bounces
+    _e *= 0.8
+a["fy2-1-L3-02"] = 5.00 - _e                         # thermal energy by then 5,00 - 1,638 = 3,36 J
 a["fy2-1-L3-04"] = 100 * (290 + 100 + 80) / (380 + 290 + 230 + 120 + 100 + 80)   # fossil 470 PJ of 1200 PJ -> 39,2 %
 # (per resident: 1200 PJ = 1,2e9 GJ over 5,5e6 people = 218 GJ; c) replace > 470 - 1200/3 = 70 PJ, shown in the solution)
 a["fy2-1-L3-05"] = (5.00 - 0.80) + (0.80 - 0.64) + (0.64 - 0.56) + (0.56 - 0.14)   # thermal per step 4,20+0,16+0,08+0,42 = 4,86 MJ
