@@ -201,3 +201,115 @@ Koordinaattori näytti PR #1014:n kuvat chatissa (fy2-2 fi 390 px ennen/jälkeen
 
 Opettajan vastaus sanatarkasti: "Hyväksyn 1014".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 55, docs/hyvaksynnat.md`. Kattaa PR:n sisällön hyväksyntähetkellä; myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+
+### B 2026-12-02 klo 05.0x (Suomen aikaa), koordinaattorin chat
+
+Lista: työjono 36:n luonnos `docs/audits/2026-11-30-itsearvio-teoiksi-luonnos.md` (PR #943, mainissa; sisällön sha256 alku 71e47b3b4f89), 76 riviä FY1, FY2, FY3, FY5, FY7, FY8, FY9. Koordinaattori nimesi sen chatissa kohdaksi 36 ("76 self-assessment statements … needs word-for-word B approval"). Luonnoksen rivi n = B 55+n. Taulukot alla sanatarkasti luonnoksesta (vain numerot muutettu).
+
+#### FY1
+| # | luku | tunniste | vanha | uusi |
+|---|---|---|---|---|
+| 56 | fy1-4 | tavoite-2 | Ymmärrän, mitä suoran kulmakerroin ja vakiotermi kertovat ilmiöstä. | Osaan lukea suoran kulmakertoimesta ja vakiotermistä, mitä ne kertovat ilmiöstä. |
+| 57 | fy1-6 | tavoite-3 | Ymmärrän, milloin massa vaikuttaa putoamiseen ja milloin ei. | Osaan selittää omin sanoin, milloin massa vaikuttaa putoamiseen ja milloin ei. |
+| 58 | fy1-7 | tavoite-2 | Ymmärrän, mitä massan ja tilavuuden kuvaajan kulmakerroin kertoo. | Osaan lukea massan ja tilavuuden kuvaajan kulmakertoimesta, mitä se kertoo aineesta. |
+
+#### FY2
+| # | luku | tunniste | vanha | uusi |
+|---|---|---|---|---|
+| 59 | fy2-1 | tavoite-3 | Ymmärrän, miksi energia ei katoa vaan muuttuu. | Osaan selittää omin sanoin, miksi energia ei katoa vaan muuttuu. |
+| 60 | fy2-2 | tavoite-3 | Hahmotan arjen ja yhteiskunnan energioiden suuruusluokat. | Osaan verrata arjen ja yhteiskunnan energioiden suuruusluokkia kymmenpotenssien avulla. |
+| 61 | fy2-3 | tavoite-2 | Ymmärrän, miksi sähkölasku riippuu sekä tehosta että ajasta. | Osaan selittää laskulla, miksi sähkölasku riippuu sekä tehosta että ajasta. |
+| 62 | fy2-4 | tavoite-2 | Ymmärrän, miksi todellisen laitteen hyötysuhde jää alle sadan prosentin. | Osaan selittää omin sanoin, miksi todellisen laitteen hyötysuhde jää alle $100\,\%$. |
+| 63 | fy2-7 | tavoite-1 | Ymmärrän, miten sähkö ja lämpö siirtyvät voimalaitokselta käyttäjälle. | Osaan kuvata kaaviolla, miten sähkö ja lämpö siirtyvät voimalaitokselta käyttäjälle. |
+| 64 | fy2-8 | tavoite-1 | Ymmärrän, miksi fossiilisten polttoaineiden polttaminen voimistaa kasvihuoneilmiötä. | Osaan selittää omin sanoin, miksi fossiilisten polttoaineiden polttaminen voimistaa kasvihuoneilmiötä. |
+
+#### FY3
+| # | luku | tunniste | vanha | uusi |
+|---|---|---|---|---|
+| 65 | fy3-1 | tavoite-1 | Ymmärrän, miksi voima kertoo vuorovaikutuksen voimakkuudesta ja miten voimamittari sen mittaa. | Osaan selittää, miksi voima kertoo vuorovaikutuksen voimakkuudesta, ja osaan mitata voiman voimamittarilla. |
+| 66 | fy3-2 | tavoite-3 | Tiedän, mitä teho kertoo, ja osaan verrata kahden laitteen tehoja. | Osaan selittää, mitä teho kertoo, ja osaan laskea ja verrata kahden laitteen tehoja. |
+| 67 | fy3-3 | tavoite-2 | Ymmärrän hiukkasmallin avulla, mitä paine ja lämpötila ovat. | Osaan selittää hiukkasmallin avulla, mitä paine ja lämpötila ovat. |
+| 68 | fy3-4 | tavoite-1 | Ymmärrän, miten sama voima voi aiheuttaa suuren tai pienen paineen. | Osaan laskea, miten sama voima aiheuttaa suuren tai pienen paineen eri pinta-aloilla. |
+| 69 | fy3-6 | tavoite-2 | Ymmärrän, mitä ominaislämpökapasiteetti kertoo aineesta. | Osaan selittää, mitä ominaislämpökapasiteetti kertoo aineesta. |
+| 70 | fy3-7 | tavoite-1 | Ymmärrän, mihin energia kuluu, kun lämpötila pysyy olomuodon muutoksen ajan vakiona. | Osaan selittää, mihin energia kuluu, kun lämpötila pysyy olomuodon muutoksen ajan vakiona. |
+| 71 | fy3-9 | tavoite-3 | Ymmärrän, miten kaasun tilavuus riippuu kelvinlämpötilasta. | Osaan lukea kuvaajasta ja laskea, miten kaasun tilavuus riippuu kelvinlämpötilasta. |
+| 72 | fy3-10 | tavoite-3 | Ymmärrän kaasun paineen hiukkasten törmäyksinä astian seiniin. | Osaan selittää kaasun paineen hiukkasten törmäyksinä astian seiniin. |
+| 73 | fy3-11 | tavoite-2 | Ymmärrän, miksi lämpövoimakone ei voi muuttaa kaikkea lämpöä työksi. | Osaan selittää omin sanoin, miksi lämpövoimakone ei voi muuttaa kaikkea lämpöä työksi. |
+| 74 | fy3-14 | tavoite-1 | Ymmärrän, miksi jää viilentää juomaa niin tehokkaasti. | Osaan selittää laskulla, miksi jää viilentää juomaa niin tehokkaasti. |
+| 75 | fy3-15 | tavoite-2 | Tiedän, missä lauhdevoimalaitoksen suurin energiahäviö syntyy. | Osaan osoittaa energiavirtakaaviosta, missä lauhdevoimalaitoksen suurin energiahäviö syntyy. |
+| 76 | fy3-15 | tavoite-3 | Ymmärrän, miksi yhteistuotanto hyödyntää polttoaineen paremmin. | Osaan selittää laskulla, miksi yhteistuotanto hyödyntää polttoaineen paremmin. |
+
+#### FY5
+| # | luku | tunniste | vanha | uusi |
+|---|---|---|---|---|
+| 77 | fy5-1 | tavoite-1 | Ymmärrän, mitä voiman momentti ja voiman varsi ovat. | Osaan laskea voiman momentin ja tunnistaa kuvasta voiman varren. |
+| 78 | fy5-2 | tavoite-3 | Ymmärrän, miten painopiste ratkaisee, kaatuuko kappale. | Osaan päätellä painopisteen avulla, kaatuuko kappale. |
+| 79 | fy5-3 | tavoite-1 | Ymmärrän, miksi nopeus muuttuu ympyräliikkeessä, vaikka vauhti pysyy samana. | Osaan selittää omin sanoin, miksi nopeus muuttuu ympyräliikkeessä, vaikka vauhti pysyy samana. |
+| 80 | fy5-4 | tavoite-3 | Ymmärrän, mikä voima kääntää autoa kaarteessa. | Osaan nimetä ja piirtää voiman, joka kääntää autoa kaarteessa. |
+| 81 | fy5-5 | tavoite-1 | Ymmärrän, että kaksi kappaletta vetää toisiaan yhtä suurilla voimilla. | Osaan selittää Newtonin kolmannella lailla, miksi kaksi kappaletta vetää toisiaan yhtä suurilla voimilla. |
+| 82 | fy5-6 | tavoite-1 | Ymmärrän, miksi satelliitti pysyy radallaan ja astronautti on painoton. | Osaan selittää omin sanoin, miksi satelliitti pysyy radallaan ja astronautti on painoton. |
+| 83 | fy5-9 | tavoite-1 | Tiedän, mitkä suureet vaikuttavat värähtelyn jaksonaikaan. | Osaan päätellä kaavasta, mitkä suureet vaikuttavat värähtelyn jaksonaikaan. |
+| 84 | fy5-10 | tavoite-1 | Ymmärrän, mitä aalto kuljettaa mukanaan. | Osaan selittää omin sanoin, mitä aalto kuljettaa mukanaan. |
+| 85 | fy5-11 | tavoite-2 | Tiedän, miten pulssi heijastuu köyden kiinteästä ja vapaasta päästä. | Osaan piirtää, miten pulssi heijastuu köyden kiinteästä ja vapaasta päästä. |
+| 86 | fy5-12 | tavoite-1 | Ymmärrän, mitä tapahtuu, kun kaksi aaltoa kohtaa. | Osaan piirtää ja selittää, mitä tapahtuu, kun kaksi aaltoa kohtaa. |
+| 87 | fy5-12 | tavoite-3 | Tiedän, mihin Fourier-muunnosta käytetään äänen analysoinnissa. | Osaan kertoa esimerkin siitä, mihin Fourier-muunnosta käytetään äänen analysoinnissa. |
+| 88 | fy5-14 | tavoite-1 | Ymmärrän, mikä määrää äänenkorkeuden ja sointivärin. | Osaan selittää, mikä määrää äänenkorkeuden ja sointivärin. |
+| 89 | fy5-15 | tavoite-3 | Ymmärrän, miksi kaksi yhtä kovaa äänilähdettä ei kaksinkertaista desibelejä. | Osaan laskea, miksi kaksi yhtä kovaa äänilähdettä ei kaksinkertaista desibelejä. |
+| 90 | fy5-16 | tavoite-3 | Ymmärrän kaiuttimen ja mikrofonin toimintaperiaatteen. | Osaan selittää kaiuttimen ja mikrofonin toimintaperiaatteen. |
+| 91 | fy5-17 | tavoite-2 | Ymmärrän, miten ultraäänen taajuus vaikuttaa kuvan tarkkuuteen. | Osaan selittää, miten ultraäänen taajuus vaikuttaa kuvan tarkkuuteen. |
+
+#### FY7
+| # | luku | tunniste | vanha | uusi |
+|---|---|---|---|---|
+| 92 | fy7-1 | tavoite-1 | Ymmärrän, miksi magneetti vetää rautaa ja kääntää kompassia. | Osaan selittää omin sanoin, miksi magneetti vetää rautaa ja kääntää kompassia. |
+| 93 | fy7-2 | tavoite-1 | Ymmärrän, miksi magneettinen voima kääntää hiukkasen rataa mutta ei muuta vauhtia. | Osaan selittää omin sanoin, miksi magneettinen voima kääntää hiukkasen rataa mutta ei muuta vauhtia. |
+| 94 | fy7-4 | tavoite-2 | Ymmärrän, miksi rinnakkaiset virtajohtimet vetävät tai hylkivät toisiaan. | Osaan päätellä suunnista, vetävätkö vai hylkivätkö rinnakkaiset virtajohtimet toisiaan. |
+| 95 | fy7-5 | tavoite-3 | Ymmärrän, miksi liikkuvaan tankoon syntyy jännite. | Osaan selittää omin sanoin, miksi liikkuvaan tankoon syntyy jännite. |
+| 96 | fy7-6 | tavoite-2 | Ymmärrän, miksi induktiovirta vastustaa muutosta. | Osaan selittää Lenzin lailla, miksi induktiovirta vastustaa muutosta. |
+| 97 | fy7-7 | tavoite-1 | Ymmärrän, miksi pyörivään käämiin syntyy vaihtojännite. | Osaan selittää omin sanoin, miksi pyörivään käämiin syntyy vaihtojännite. |
+| 98 | fy7-8 | tavoite-1 | Ymmärrän, miksi muuntaja ei toimi tasavirralla. | Osaan selittää omin sanoin, miksi muuntaja ei toimi tasavirralla. |
+| 99 | fy7-9 | tavoite-1 | Ymmärrän, miten sähkömagneettinen säteily syntyy. | Osaan selittää omin sanoin, miten sähkömagneettinen säteily syntyy. |
+| 100 | fy7-10 | tavoite-1 | Ymmärrän, miksi valo taittuu rajapinnassa. | Osaan selittää omin sanoin, miksi valo taittuu rajapinnassa,. |
+| 101 | fy7-11 | tavoite-1 | Ymmärrän, miksi prisma hajottaa valkoisen valon. | Osaan selittää omin sanoin, miksi prisma hajottaa valkoisen valon. |
+| 102 | fy7-12 | tavoite-1 | Tiedän, milloin valo kokonaisheijastuu. | Osaan laskea, milloin valo kokonaisheijastuu. |
+| 103 | fy7-12 | tavoite-3 | Ymmärrän, miten valokuitu johtaa valoa. | Osaan selittää, miten valokuitu johtaa valoa. |
+| 104 | fy7-13 | tavoite-1 | Ymmärrän, miten interferenssi ja diffraktio syntyvät hilassa. | Osaan selittää, miten interferenssi ja diffraktio syntyvät hilassa. |
+| 105 | fy7-14 | tavoite-1 | Ymmärrän, miksi ohuen kalvon heijastukset vahvistavat tai heikentävät toisiaan. | Osaan selittää omin sanoin, miksi ohuen kalvon heijastukset vahvistavat tai heikentävät toisiaan. |
+| 106 | fy7-15 | tavoite-1 | Ymmärrän, miksi polarisaatio osoittaa valon poikittaiseksi aalloksi. | Osaan selittää omin sanoin, miksi polarisaatio osoittaa valon poikittaiseksi aalloksi. |
+| 107 | fy7-15 | tavoite-3 | Tiedän, miksi polaroidut lasit vähentävät häikäisyä. | Osaan selittää omin sanoin, miksi polaroidut lasit vähentävät häikäisyä. |
+| 108 | fy7-16 | tavoite-1 | Ymmärrän, miten langaton laturi ja induktioliesi hyödyntävät induktiota. | Osaan selittää omin sanoin, miten langaton laturi ja induktioliesi hyödyntävät induktiota. |
+
+#### FY8
+| # | luku | tunniste | vanha | uusi |
+|---|---|---|---|---|
+| 109 | fy8-1 | tavoite-1 | Ymmärrän, miksi valosähköinen ilmiö vaatii fotonimallin. | Osaan selittää omin sanoin, miksi valosähköinen ilmiö vaatii fotonimallin. |
+| 110 | fy8-2 | tavoite-1 | Ymmärrän, miksi kaasun spektrissä on viivoja. | Osaan selittää omin sanoin, miksi kaasun spektrissä on viivoja. |
+| 111 | fy8-3 | tavoite-2 | Ymmärrän, miksi vety lähettää vain tiettyjä aallonpituuksia. | Osaan selittää omin sanoin, miksi vety lähettää vain tiettyjä aallonpituuksia. |
+| 112 | fy8-4 | tavoite-1 | Ymmärrän, miten kaksoisraon kuvio syntyy yksittäisistä osumista. | Osaan selittää, miten kaksoisraon kuvio syntyy yksittäisistä osumista. |
+| 113 | fy8-5 | tavoite-1 | Ymmärrän, miten seisovat aallot johtavat elektronin sallittuihin tiloihin. | Osaan selittää, miten seisovat aallot johtavat elektronin sallittuihin tiloihin. |
+| 114 | fy8-6 | tavoite-1 | Ymmärrän, miksi LEDin kynnysjännite riippuu sen väristä. | Osaan selittää omin sanoin, miksi LEDin kynnysjännite riippuu sen väristä. |
+| 115 | fy8-7 | tavoite-1 | Ymmärrän stimuloidun emission ja populaatioinversion merkityksen laserissa. | Osaan selittää, mitä stimuloitu emissio ja populaatioinversio tarkoittavat laserissa. |
+| 116 | fy8-7 | tavoite-3 | Tiedän, miten kvanttipisteen koko määrää sen värin. | Osaan selittää, miten kvanttipisteen koko määrää sen värin. |
+| 117 | fy8-8 | tavoite-2 | Ymmärrän, miten järjestysluku ja massaluku muuttuvat kussakin hajoamisessa. | Osaan kirjoittaa, miten järjestysluku ja massaluku muuttuvat kussakin hajoamisessa. |
+| 118 | fy8-9 | tavoite-1 | Ymmärrän, miksi satunnainen hajoaminen tuottaa vakion puoliintumisajan. | Osaan selittää omin sanoin, miksi satunnainen hajoaminen tuottaa vakion puoliintumisajan. |
+| 119 | fy8-10 | tavoite-2 | Ymmärrän, miksi sekä fuusio että fissio voivat vapauttaa energiaa. | Osaan selittää omin sanoin, miksi sekä fuusio että fissio voivat vapauttaa energiaa. |
+| 120 | fy8-11 | tavoite-1 | Ymmärrän fission ja fuusion energian sidosenergian avulla. | Osaan selittää sidosenergian avulla, mistä fission ja fuusion energia tulee. |
+| 121 | fy8-12 | tavoite-3 | Ymmärrän, miten ionisoiva säteily vaurioittaa soluja. | Osaan selittää omin sanoin, miten ionisoiva säteily vaurioittaa soluja. |
+| 122 | fy8-13 | tavoite-2 | Tiedän, mistä suomalaisen säteilyannos pääosin tulee. | Osaan nimetä, mistä suomalaisen säteilyannos pääosin tulee. |
+| 123 | fy8-14 | tavoite-1 | Ymmärrän, miten röntgenkuvan kontrasti syntyy. | Osaan selittää omin sanoin, miten röntgenkuvan kontrasti syntyy. |
+| 124 | fy8-14 | tavoite-2 | Tiedän, miten PET-laite paikantaa merkkiaineen. | Osaan selittää, miten PET-laite paikantaa merkkiaineen. |
+| 125 | fy8-15 | tavoite-3 | Ymmärrän beetahajoamisen kvarkkitasolla. | Osaan selittää beetahajoamisen kvarkkitasolla. |
+| 126 | fy8-16 | tavoite-2 | Ymmärrän, mitä taustasäteily kertoo varhaisesta maailmankaikkeudesta. | Osaan selittää, mitä taustasäteily kertoo varhaisesta maailmankaikkeudesta. |
+| 127 | fy8-16 | tavoite-3 | Tiedän, missä vaiheissa alkuaineet syntyivät. | Osaan kertoa, missä vaiheissa alkuaineet syntyivät. |
+
+#### FY9
+| # | luku | tunniste | vanha | uusi |
+|---|---|---|---|---|
+| 128 | fy9-mittaaminen | tavoite-2 | Ymmärrän, mitä kuvaajan kulmakerroin ja vakiotermi kertovat ilmiöstä. | Osaan lukea kuvaajan kulmakertoimesta ja vakiotermistä, mitä ne kertovat ilmiöstä. |
+| 129 | fy9-sailymislait | tavoite-3 | Ymmärrän, miksi liikemäärä säilyy törmäyksessä, vaikka liike-energia ei aina säily. | Osaan selittää omin sanoin, miksi liikemäärä säilyy törmäyksessä, vaikka liike-energia ei aina säily. |
+| 130 | fy9-ympyraliike | tavoite-2 | Ymmärrän, mikä voima toimii keskeisvoimana eri ympyräliiketilanteissa. | Osaan nimetä, mikä voima toimii keskeisvoimana eri ympyräliiketilanteissa. |
+| 131 | fy9-magnetismi-valo | tavoite-3 | Ymmärrän, miksi sähkö siirretään pitkiä matkoja suurella jännitteellä. | Osaan selittää omin sanoin, miksi sähkö siirretään pitkiä matkoja suurella jännitteellä. |
+
+Opettajan vastaus sanatarkasti: "36 I approve".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 56–131, docs/hyvaksynnat.md`. Kattaa uusi-sarakkeen suomenkieliset tekstit sellaisinaan; selkeä suomi ja englanti tehdään niistä A1:n mukaan. Luonnoksen huomio fy5-5 (Newtonin kolmas laki) ja fy7-6 (Lenzin laki): nimet jäävät, koska opettaja hyväksyi rivit sellaisinaan.
