@@ -58,7 +58,7 @@
           "feedback": "The values of the model contradict this: when the coil is completely inside the field, the voltage is $0\\,\\text{mV}$, even though the flux is then at its greatest, $2.0\\,\\text{mWb}$. A voltage does not arise from the field but from a change in flux, and inside the field the flux through the coil does not change."
         },
         {
-          "text": "Zero, because the magnetic field through the coil does not then change.",
+          "text": "Zero, because the magnetic flux through the coil does not then change.",
           "correct": true,
           "feedback": "The values of the model support this: inside the field the voltage is $0\\,\\text{mV}$, and the flux graph is horizontal at $2.0\\,\\text{mWb}$. The voltage is $-20\\,\\text{mV}$ only during entry and $+20\\,\\text{mV}$ during exit, when the flux through the coil changes."
         },
@@ -298,7 +298,7 @@
           "feedback": "A large flux passes through the coil, but it does not change, so no voltage appears. The induced voltage depends on the rate of change of flux $\\Delta\\Phi : \\Delta t$, not on the size of the flux."
         },
         {
-          "text": "The coil moves steadily completely inside a uniform field.",
+          "text": "The coil moves in a straight line without turning, completely inside a uniform field.",
           "feedback": "When the coil is completely in a uniform field, the flux $\\Phi = BA$ through it stays the same even though the coil moves. The flux does not change, so the voltage is zero, as in the simulation inside the field."
         },
         {
@@ -332,7 +332,7 @@
           "feedback": "The length of the rod is missing. The voltage arises along the whole length of the rod: the electric field $E = vB$ inside the rod is multiplied by the length of the rod, $e = vBl$."
         }
       ],
-      "solution": "**Given:** length of the rod $l = 50\\,\\text{cm}$, speed $v = 4.0\\,\\text{m/s}$, magnetic flux density $B = 0.25\\,\\text{T}$; the velocity, the rod and the field are mutually perpendicular\n\n**Find:** induced voltage $e$ between the ends of the rod in volts\n\n**Principle:** The electrons that move with the rod experience a magnetic force $evB$ along the rod, so electrons collect at one end of the rod. The electric field that appears grows until the electric force $eE$ cancels the magnetic force, that is, $E = vB$. The field is uniform, so the voltage between the ends is $El$.\n\n**Formula:** $e = vBl$\n\n**Conversions:** $l = 50\\,\\text{cm} = 50 \\cdot 0.01\\,\\text{m} = 0.50\\,\\text{m}$\n\n**Substitution:** $$\n\\begin{aligned}\ne &= 4.0\\,\\text{m/s} \\cdot 0.25\\,\\text{T} \\\\\n&\\cdot 0.50\\,\\text{m} \\\\\n&= 0.50\\,\\text{V}\n\\end{aligned}\n$$\n\n**Answer:** $0.50\\,\\text{V}$, two significant figures like the given values.\n\n**Reasonableness:** The units fit: $\\tfrac{\\text{m}}{\\text{s}} \\cdot \\tfrac{\\text{V}\\cdot\\text{s}}{\\text{m}^2} \\cdot \\text{m} = \\text{V}$. The voltage is under a volt, as is to be expected for a laboratory-sized device; the same voltage follows from Faraday's law, since the area swept by the rod grows every second by $0.50\\,\\text{m} \\cdot 4.0\\,\\tfrac{\\text{m}}{\\text{s}} = 2.0\\,\\tfrac{\\text{m}^2}{\\text{s}}$, and $0.25\\,\\text{T} \\cdot 2.0\\,\\tfrac{\\text{m}^2}{\\text{s}} = 0.50\\,\\tfrac{\\text{Wb}}{\\text{s}}$."
+      "solution": "**Given:** length of the rod $l = 50\\,\\text{cm}$, speed $v = 4.0\\,\\text{m/s}$, magnetic flux density $B = 0.25\\,\\text{T}$; the velocity, the rod and the field are mutually perpendicular\n\n**Find:** induced voltage $e$ between the ends of the rod in volts\n\n**Principle:** The electrons that move with the rod experience a magnetic force $|q|vB$ along the rod, so electrons collect at one end of the rod. The electric field that appears grows until the electric force $|q|E$ cancels the magnetic force, that is, $E = vB$. The field is uniform, so the voltage between the ends is $El$.\n\n**Formula:** $e = vBl$\n\n**Conversions:** $l = 50\\,\\text{cm} = 50 \\cdot 0.01\\,\\text{m} = 0.50\\,\\text{m}$\n\n**Substitution:** $$\n\\begin{aligned}\ne &= 4.0\\,\\text{m/s} \\cdot 0.25\\,\\text{T} \\\\\n&\\cdot 0.50\\,\\text{m} \\\\\n&= 0.50\\,\\text{V}\n\\end{aligned}\n$$\n\n**Answer:** $0.50\\,\\text{V}$, two significant figures like the given values.\n\n**Reasonableness:** The units fit: $\\tfrac{\\text{m}}{\\text{s}} \\cdot \\tfrac{\\text{V}\\cdot\\text{s}}{\\text{m}^2} \\cdot \\text{m} = \\text{V}$. The voltage is under a volt, as is to be expected for a laboratory-sized device; the same voltage follows from Faraday's law, since the area swept by the rod grows every second by $0.50\\,\\text{m} \\cdot 4.0\\,\\tfrac{\\text{m}}{\\text{s}} = 2.0\\,\\tfrac{\\text{m}^2}{\\text{s}}$, and $0.25\\,\\text{T} \\cdot 2.0\\,\\tfrac{\\text{m}^2}{\\text{s}} = 0.50\\,\\tfrac{\\text{Wb}}{\\text{s}}$."
     },
     {
       "id": "tarkistus-3",
@@ -340,11 +340,11 @@
       "type": "explain",
       "title": "3. Explain: the voltage in a moving rod",
       "prompt": "A metal rod moves perpendicular to a magnetic field. Explain why a voltage appears between the ends of the rod, and why the voltage does not grow without limit but settles at the value $e = vBl$.",
-      "model": "The conduction electrons of the rod move along with it. A magnetic field exerts on a moving charge a force $F_\\text{m} = evB$, which is perpendicular to the velocity and the field, that is, along the rod. The electrons shift to one end of the rod, which becomes negative, and positive charge is left at the other end. An electric field $E$ appears inside the rod between the charges and exerts on the electrons an opposite force $F_\\text{s} = eE$. Electrons shift until the forces are equal: $eE = evB$, that is, $E = vB$. In a uniform field the voltage is $El$, so $e = vBl$. At a greater speed the magnetic force is greater, so a greater electric field is needed for balance and the voltage is greater. In a rod at rest no voltage appears, because the magnetic force is zero.",
+      "model": "The conduction electrons of the rod move along with it. A magnetic field exerts on a moving charge a force $F_\\text{m} = |q|vB$, which is perpendicular to the velocity and the field, that is, along the rod. The electrons shift to one end of the rod, which becomes negative, and positive charge is left at the other end. An electric field $E$ appears inside the rod between the charges and exerts on the electrons an opposite force $F_\\text{s} = |q|E$. Electrons shift until the forces are equal: $|q|E = |q|vB$, that is, $E = vB$. In a uniform field the voltage is $El$, so $e = vBl$. At a greater speed the magnetic force is greater, so a greater electric field is needed for balance and the voltage is greater. In a rod at rest no voltage appears, because the magnetic force is zero.",
       "criteria": [
-        "I say that the magnetic field exerts a force $evB$ along the rod on the electrons that move with it.",
+        "I say that the magnetic field exerts a force $|q|vB$ along the rod on the electrons that move with it.",
         "I say that the electrons collect at one end of the rod, so that an electric field and a voltage appear between the ends.",
-        "I explain that the shift stops when the electric force $eE$ equals the magnetic force, so $E = vB$ and $e = El = vBl$.",
+        "I explain that the shift stops when the electric force $|q|E$ equals the magnetic force, so $E = vB$ and $e = El = vBl$.",
         "I mention that no voltage appears in a rod at rest, because the magnetic force is then zero."
       ],
       "optional": true

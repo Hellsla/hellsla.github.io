@@ -42,7 +42,7 @@ The size of the change is measured with the **magnetic flux**. It tells how much
 ```kaavat
 magnetic flux :: \Phi = BA
 ```
-where $\Phi$ is the magnetic flux, $B$ the magnetic flux density (T) and $A$ the area of the loop (m²). The unit of flux is the weber: $1\,\text{Wb} = 1\,\text{T}\cdot\text{m}^2$. The flux is greater, the stronger the field and the larger the loop. If the loop is tilted, fewer field lines pass through it and the flux decreases. When the plane of the loop is parallel to the field, no field line passes through it and the flux is zero.
+where $\Phi$ is the magnetic flux, $B$ the magnetic flux density $(\text{T})$ and $A$ the area of the loop $(\text{m}^2)$. The unit of flux is the weber: $1\,\text{Wb} = 1\,\text{T}\cdot\text{m}^2$. The flux is greater, the stronger the field and the larger the loop. If the loop is tilted, fewer field lines pass through it and the flux decreases. When the plane of the loop is parallel to the field, no field line passes through it and the flux is zero.
 
 <svg data-fig="flux" viewBox="0 0 600 340" role="img" aria-label="Schematic picture from the side, three parts: horizontal green field lines point from left to right, and a wire loop is seen edge-on as a narrow oval. On the left the plane of the loop is perpendicular to the field, and five field lines pass through the loop: the flux is B times A. In the middle the loop is tilted, and only three lines pass through it: the flux is smaller. On the right the plane of the loop is parallel to the field, and no line passes through it: the flux is zero." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-5-flux.webp" x="-1.3" y="0" width="603" height="353" preserveAspectRatio="none"/>
@@ -161,11 +161,11 @@ The quotient $\Delta\Phi : \Delta t$ is the slope of the flux graph $(t, \Phi)$;
 </svg>
 
 ### The induced voltage of a moving conductor
-When a straight metal rod moves with velocity $v$ perpendicular to a uniform magnetic field $B$, the conduction electrons of the rod move along with it. The chapter *Charged particle in electric and magnetic fields* showed that a magnetic field exerts a force $F_\text{m} = evB$ on a moving charge. The force points along the rod, so the electrons move to one end of the rod. A deficit of electrons is left at the other end, and an electric field $E$ appears between the ends, pulling the electrons back. The shift stops when the electric force $F_\text{s} = eE$ cancels the magnetic force. Then $eE = evB$, that is, $E = vB$. In a uniform field the voltage is the product of the field and the length (chapter *Uniform electric field*), so the induced voltage between the ends of the rod is
+When a straight metal rod moves with velocity $v$ perpendicular to a uniform magnetic field $B$, the conduction electrons of the rod move along with it. The chapter *Charged particle in electric and magnetic fields* showed that a magnetic field exerts a force $F_\text{m} = |q|vB$ on a moving charge. The force points along the rod, so the electrons move to one end of the rod. A deficit of electrons is left at the other end, and an electric field $E$ appears between the ends, pulling the electrons back. The shift stops when the electric force $F_\text{s} = |q|E$ cancels the magnetic force. Then $|q|E = |q|vB$, that is, $E = vB$. In a uniform field the voltage is the product of the field and the length (chapter *Uniform electric field*), so the induced voltage between the ends of the rod is
 ```latex
 e = vBl
 ```
-where $v$ is the velocity of the rod (m/s), $B$ the magnetic flux density (T) and $l$ the length of the rod in the field (m), when the velocity, the rod and the field are mutually perpendicular.
+where $v$ is the velocity of the rod (m/s), $B$ the magnetic flux density $(\text{T})$ and $l$ the length of the rod in the field (m), when the velocity, the rod and the field are mutually perpendicular.
 
 <svg data-fig="rod" viewBox="0 0 600 360" role="img" aria-label="Schematic picture from above, not to scale: two horizontal metal rails whose left ends are joined to a voltmeter. On the rails is a vertical copper rod that moves to the right at velocity v. The magnetic field points into the paper, shown by evenly spaced green crosses. In the middle of the rod is an electron, on which the magnetic force points downwards and the electric force upwards. Electrons have collected at the lower end of the rod, which is negative, and the upper end is positive. In the rod the electric field points from top to bottom. The distance between the rails, that is, the length of the rod in the field, is l." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-5-rod.webp" x="1.2" y="0" width="597" height="365.7" preserveAspectRatio="none"/>
@@ -239,7 +239,7 @@ Many people think that the magnetic field itself produces a voltage and that a s
 - In electromagnetic induction, an induced voltage appears in a coil when the magnetic flux through it changes. If the flux does not change, no voltage appears.
 - The magnetic flux is $\Phi = BA$ when the field is perpendicular to the plane of the loop; the unit is the weber, $1\,\text{Wb} = 1\,\text{T}\cdot\text{m}^2$.
 - Faraday's law: the average induced voltage is $e_\text{ka} = -N \cdot \Delta\Phi : \Delta t$, and its magnitude is $|e_\text{ka}| = N \cdot |\Delta\Phi| : \Delta t$. When the flux changes steadily, the voltage is constant and equal to its average; the minus sign gives the direction.
-- The voltage between the ends of a rod moving perpendicular to the field is $e = vBl$, because the magnetic force moves the electrons of the rod to one end.
+- The voltage between the ends of a rod moving perpendicular to the field is $e = vBl$, when the rod, the velocity and the field are mutually perpendicular, because the magnetic force moves the electrons of the rod to one end.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: a shake-powered torch on a table. Inside the transparent body is a cylindrical magnet, and in the middle of the body is a copper coil. When the torch is shaken, the magnet slides back and forth through the coil, and the LED at the front of the torch shines." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-5-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>
