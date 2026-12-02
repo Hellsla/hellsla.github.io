@@ -1,11 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 44ec35df3719cdca
+CONTENT-HASH: 149d2bc361455f32
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Opened "Vastaus" state of the Pysähdy ja mieti boxes is not in any capture and no browser was available to render it; the layout checks (360–1920 px, answers open) were clean in checks.txt, and the widest inline answer formula fits a 360 px box by estimate.
+- [Minor] fy6-5-sim-390: the caption "Lähteen jännite U = 9,0 V" still sits tight against the graph's bottom edge (carried from the previous round); a little space above the first slider would help.
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti boxes only): the new/changed boxes' wording, units, decimal comma and LaTeX read from the diff and source; box rendering confirmed in captures fy6-5-stage-selita-390-1, fy6-5-theory-1280-1, fy6-2-stage-selita-390-5, fy6-10-stage-selita-390-7 (label, question, closed Vastaus, no clipping at 390 px or 1280 px, no red KaTeX); the same shared component renders every lesson's boxes.
+- Delta review (changes: wording and numbers in the loop paragraph, the Kaava line for Kirchhoff's second law, the misconception box and the summary).
+- Opened theory-1280-1 (Ydinajatus, paragraph with the loop and parallel-branch figures) and theory-1280-3 (the Kaava line with the new "virtaa vastaan ΔV = +RI", the potential graph, the closed boxes).
+- Opened these with the layout in mind: the added clauses flow in the reading column, formulas render in KaTeX with correct operator spacing, units are LaTeX, nothing is clipped, and the figures still sit beside or right after their paragraphs.
+- The Yleinen virhekäsitys box and the Tiivistelmä are closed by default; their changed text was judged from the source diff. Both are fluent Finnish, and the glossary terms are used consistently.
+- The edited sentence "Molemmat haarat kytkeytyvät samojen kahden pisteen välille, joten …" is clearer than the old "Siksi …". The removed numeric example in the misconception box leaves a short, clear explanation of the mistake.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

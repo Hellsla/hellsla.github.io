@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3771cf2b226387d4
+CONTENT-HASH: a5d17dc440e9c5c6
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] L2-10 (7-19) — the line giving the answer unit comes before the data table; the question is not the last block. Optionally move the table above part a).
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- Captures from the lesson's review/shots (current): open-exercises-L2-1280-12 (planet solution end, Self-assessment/Itsearviointi, new 7-19 text and table), open-exercises-L3-1280-1 (7-20 a/b, Model answer b). Same structure as the Finnish set; units LaTeX, aligned blocks, no clipping.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

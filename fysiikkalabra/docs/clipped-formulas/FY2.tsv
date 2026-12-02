@@ -4,14 +4,6 @@
 en/fy2-3	E = P\,t = 2.0\,\text{kW} \cdot 90 = 180\,\text{kWh}
 en/fy2-8	m = 820\,\text{g/kWh} \cdot 2.0\,\text{kWh} = 1640
 fi-easy/fy2-3	E = P\,t = 2{,}0\,\text{kW} \cdot 90 = 180\,\text{kWh}
-fi-easy/fy2-6	= 219\,000\,\text{MWh}
-fi-easy/fy2-6	= 525\,600\,\text{MWh}
-fi-easy/fy2-8	= 2\,952\,000 \cdot 10^{-6}\,\text{t}
-fi-easy/fy2-8	= 74\,\text{g/MJ} \cdot 30\,\textsf{l} \cdot 36\,\text{MJ/}\textsf{l} 
 fi-easy/fy2-8	m = 820\,\text{g/kWh} \cdot 2{,}0\,\text{kWh} = 1640
 fy2-3	E = P\,t = 2{,}0\,\text{kW} \cdot 90 = 180\,\text{kWh}
-fy2-6	= 219\,000\,\text{MWh}
-fy2-6	= 525\,600\,\text{MWh}
-fy2-8	= 2\,952\,000 \cdot 10^{-6}\,\text{t}
-fy2-8	= 74\,\text{g/MJ} \cdot 30\,\textsf{l} \cdot 36\,\text{MJ/}\textsf{l} 
 fy2-8	m = 820\,\text{g/kWh} \cdot 2{,}0\,\text{kWh} = 1640

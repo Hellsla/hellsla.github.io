@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b1b882276359b0a5
-SCOPE: delta teacher-figure,wording from 078bd63ebe7f0cb3 base b3ee786
+CONTENT-HASH: 8809b63ca9adf858
+SCOPE: delta teacher-figure,wording from ea08d1c09b89b8e6 base 9cc505f
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- The five Polish items of the previous report still stand (ennuste-1 prompt gives the alpha composition, fi-easy glosses for antineutriino/nuklidi, electron capture as extra, optional pohdi, gammaspektri tolerance). None of them is touched by this diff.
 
 ## Checked
-- Delta: siirto carries "exact": true, a data flag only; answer, hints and wording unchanged, so the task, its feedback and the prediction-evidence order are as approved.
+- lesson.md:246 (summary) — the sentence is split and reordered so that the cause (energy is quantised) comes before the consequence (line spectrum), then the formula, then the typical energies. It reads more clearly, and the numbers and symbols are unchanged.
+- The Finnish is correct and the reading level is fine for fi-easy. The summary matches the theory text and the level figure.
+- Nothing else in the lesson changed, so my earlier approval of the path, activities, figures and exit ticket stands.

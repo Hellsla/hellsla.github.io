@@ -12,7 +12,6 @@
 ## Kertaustestin käyttö
 - Testi on diagnostinen, ei arvosteltava. Pyydä opiskelijoita kirjaamaan vihkoon tai omaan muistiinpanoon jokaisen väärin menneen tehtävän luku; palaute nimeää sen.
 - Kokoa seuraavan tunnin alussa käsiäänestyksellä tai nimettömällä lapulla, mitkä moduulit tuottivat eniten vaikeuksia, ja painota niitä kurssin kertaustunneilla.
-- FY7:n luvut eivät ole vielä sivustolla, joten FY7:n tehtävien palaute nimeää vain moduulin. Ohjaa oppikirjaan tai omaan materiaaliin.
 - Sivu ei tallenna vastauksia mihinkään; tulokset näkee vain opiskelija itse.
 
 ## Parityö
@@ -20,7 +19,7 @@
 - Pitkissä tehtävissä pari voi ratkaista saman tehtävän ja pisteyttää toistensa vastaukset ennen mallivastauksen avaamista.
 
 ## Eriyttäminen
-- **Nopeat.** Laskutehtäviä jo tunnilla; sen jälkeen pitkä tehtävä *Heiluri ja putoamiskiihtyvyys* kuvaajaohjelmalla ja kuvakaappaus vastaukseen.
+- **Nopeat.** Laskutehtäviä jo tunnilla; sen jälkeen pitkä tehtävä *Lanka ja sen resistanssi* kuvaajaohjelmalla ja kuvakaappaus vastaukseen.
 - **Hitaat.** Ennusta-tehtävät yhdessä parin kanssa, kertaustestistä tunnilla monivalinnat neljästä moduulista ja loput kotona, ja yhteinen tarkistuslista seitsemästä vaiheesta esillä koko tunnin.
 - **Suomi toisena kielenä.** Tämä selkosuomen versio näyttää alussa tärkeät käsitteet. Käy ne läpi ennen Tutki-vaihetta ja pyydä opiskelijoita käyttämään niitä omissa vastauksissaan.
 

@@ -1,23 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 83e63bdbda6f62a9
+CONTENT-HASH: fd396222f0aa58af
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json check-3 (Selitystehtävä) criterion 4 ("kun energiaa sanotaan kuluvan...") — the prompt does not ask about "kuluminen", so the criterion assesses something not asked — add to the prompt "Kerro myös, mitä tarkoittaa, kun energiaa sanotaan kuluvan" or drop the criterion.
-- inquiry.json check-kitka — the correct option is the longest and the only one with the formula, so it can be picked by form — shorten it or give the wrong options similar symbolic wording.
-- lesson.md hero (line 109) — the squiggles at impact points and the aria-label ("pieni lämpöväre") show the answer to the opening question before the student has committed — make the heat marks fainter, or leave the heat out of the label.
-- inquiry.json pred-1 — the prompt gives E_p = 981 J and "kitkaa ei ole", so the student needs only intuition; the prediction is easy, and option "Liike-energia on joka kohdassa yhtä suuri kuin potentiaalienergia" in exp-1 is a weak distractor — acceptable; strengthen if the lesson is edited.
-- inquiry.json data, hint 1 — it only repeats the question; give a more concrete first hint ("Mikä on pallon mekaaninen energia alussa ja kolmannen pompun jälkeen?").
+- lesson.md:193 — "Kysytään sitä mekaanista energiaa $E_\text{lämpö}$, jonka kitka muuttaa..." names the asked quantity as mechanical energy, which blurs the point of the example — "Kysytään lämpöenergiaa $E_\text{lämpö}$, joksi kitka muuttaa osan mekaanisesta energiasta laskun aikana."
+- inquiry.json pred-1 — the prompt gives the 981 J start and the table sum hints at the answer, so the prediction is cheap for a student who has met "energia säilyy"; ask for the ordering instead ("Onko liike-energia pohjalla suurempi, yhtä suuri vai pienempi kuin alussa?"), or keep it as a warm-up and let pred-2 carry the argument.
+- inquiry.json workload — two predictions, two experiments, a data task, reflect, Etsi virhe, transfer, exercises, four checks and an exit ticket is near the upper limit of one lesson; mark `data` optional, since the exp-1 and exp-2 tables already cover the same conclusion.
+- inquiry.json example/siirto solution — "ihmisen lihakset ovat tunnetusti tehottomia" is asserted, not shown; FY2 teaches efficiency later, so write "noin viidesosa energiasta päätyy hyötyyn (85 : 420)" instead.
+- check-3 criteria — criterion 4 ("energian kuluminen = muuttuminen") is not asked by the prompt; the prompt names the ball, the energy forms and the law only. Add the phrase to the prompt or drop the criterion.
 
 ## Checked
-- Learning path: seven energy forms, conservation law, kJ→J as the only prerequisite; the slot's goals are met and nothing from FY4 or FY3 appears (no E_k or E_p formulas).
-- The Pohdinta question (where the ball's energy went) is answered in the data task, the reflection, check-3 and the exit ticket.
-- pred-1 and pred-2 come before the evidence; the experiments can refute them. The sim computes the three energies independently, so the sum staying constant is a result and not an assumption, and the sim states this behind Laskennan selitys.
-- Each wrong option's feedback repairs its misconception (energy consumed, E_k = 0 at rest, energy stored in the half-pipe).
-- The worked example has seven stages, one step per stage, a unit conversion and a justified rounding; the check recomputes the result.
-- Figures (sailyminen, energian-muuttuminen, energialajit) are legible at 390 px, use colour with a pattern and a legend, and sit next to their paragraphs. The text descriptions give the data.
-- Sim at 390 px: controls and readout are understandable, explanations sit behind closed boxes, the canvas holds labels only.
-- The numbers in the explain model answer, data task, siirto and check-2 are consistent and the solutions have all seven parts. Finnish is correct with glossary terms (lämpöenergia as MAOL has it).
-- Workload is on the heavy side (2 predictions, 2 experiments, data, 4 checks, 20 exercises) but fits an hour because the Etsi virhe item and the others are optional.
+- Path: prerequisite is only the kilo prefix (retrieval via the ball's mass); the opening question is answered by the final check; the slot's goals are met (mechanical, radiant, chemical, nuclear, conservation) with no E_k or E_p formulas (FY4).
+- Predictions can be refuted by exp-1 and exp-2; wrong options' feedback names the misconception (energy "consumed", only mechanical, energy only in moving things).
+- Experiments: friction and h0 locked, only t varied, sum column E shows the conservation; the lead names the values as model values.
+- Sim at 390 px: picture, bar and graph, controls and the live readout are legible; the usage, assumptions and calculation boxes are closed, the lead is short.
+- Figures (sailyminen at 390 px): bars to scale, total line, colour plus hatching for heat; the aria-label gives the same data without extra answer.
+- Worked example has seven stages, one step each, the unit conversion is explicit, the check is physical; it does not repeat the exercises.
+- Misconception handling: lämpö vs lämpöenergia is clarified without FY3's internal energy; "kuluttaa" is addressed in the text and the exit ticket.
+- Checks: concept (nuclear, with distractors from the text), representation (friction), calculation (kJ to J), explanation with a model answer; the exit ticket tests the core idea.
+- Finnish: terms agree with the glossary, case after number+unit is right ("$50\,\text{kg}$:n", "$981\,\text{J}$:na").
+- Not judged: exercises (own review), the simulation's code.

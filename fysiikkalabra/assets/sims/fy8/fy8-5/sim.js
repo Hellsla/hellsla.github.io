@@ -114,7 +114,6 @@ new p5((p) => {
     for (const k of ['1', '10', '100', '1000', '5000']) selN.option(k, k);
     selN.selected('1000');
     const l3 = p.createElement('label').parent(controls); lP = p.createSpan('').parent(l3); slP = p.createSlider(50, 95, 90, 5).parent(l3);
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     for (const o of ['1s', '2s', '2p']) thresholds[o] = makeThresholds(o);
     if (window.defineSimAdapter) window.defineSimAdapter({

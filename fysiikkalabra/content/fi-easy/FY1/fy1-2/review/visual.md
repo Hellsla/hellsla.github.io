@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b84e90cd29627708
+CONTENT-HASH: b74aea10f0a5ec54
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] lesson.md, Yksikkö kertoo kaavan oikeellisuuden — gap between h3 and first paragraph larger than elsewhere; shared component, no lesson change.
 
 ## Checked
-- Delta: simulation control re-grouping (sim.js), the changed Merkitsevät numerot paragraph, the three re-saved pictures.
-- fy1-2-sim-390 and fy1-2-sim-1280: the controls now sit in three rows (trip, view, places); no clipping or overflow, buttons and slider readable, the readout's units are LaTeX, closed boxes Käyttöohje, Mallin oletukset and Laskennan selitys remain. The removed note line is replaced by the visible lead text under the simulation.
-- fy1-2-intro-1280 and fy1-2-fig-1-390: the hero picture is intact and legible, with no text or clipping.
-- fy1-2-theory-1280-2: the new text about the significant figures starts well; numbers with their units are LaTeX; the table, the prefix figure and the Pysähdy ja mieti block are unchanged and fine.
-- Not opened: the other figures and the exercise captures (untouched by the diff).
+- Delta: fy1-2-theory-1280-4 (Merkitsevät numerot tail, the new subsection in short plain sentences, formulas inline, figure row intact), fy1-2-open-ennusta-1280 (Ennuste 2 with (AU) explained in the prompt, options, KaTeX).
+- The earlier Major ($6{,}68\,\text{AU}$:na) is fixed in inquiry.json. No figures changed.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

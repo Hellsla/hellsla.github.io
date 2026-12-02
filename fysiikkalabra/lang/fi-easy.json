@@ -236,7 +236,7 @@
     "lt_review": "Kertaa nämä",
     "sc_level": "Testaa lähtötasosi",
     "sc_theory": "Kertaa teoria",
-    "sc_task": "Ratkaise yo-tyylinen tehtävä",
+    "sc_task": "Yo-tehtävä",
     "task_choice": "Käsitetehtävä",
     "task_numeric": "Laskutehtävä",
     "task_explain": "Selitystehtävä",
@@ -487,6 +487,7 @@
     "tf_is_false": "Epätosi",
     "order_right_place": "Oikea paikka: {{n}}",
     "palautus_download": "Lataa kaikki ratkaisut",
+    "palautus_download_short": "Ratkaisut",
     "palautus_return": "Palauta",
     "palautus_busy": "Tallennetaan ja kootaan ratkaisuja…",
     "palautus_done_link": "Palauta ladattu tiedosto Palauta-napista oman ryhmäsi lomakkeella.",
@@ -1475,7 +1476,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Siniset nuolet ovat nopeusvektoreita. Musta nuoli on nopeuden muutos.",
       "muutos": "$\\text{Nopeuden muutos}$",
       "lukemat": "$f = {{f}}\\,\\tfrac{1}{\\text{s}}$, <strong>$v = {{v}}\\,\\text{m/s}$</strong><br>$t = {{t}}\\,\\text{s}$, $s = {{s}}\\,\\text{m}$, $\\text{täysiä kierroksia } N = {{N}}$<br>$|\\Delta\\overline{v}| = {{dv}}\\,\\text{m/s}$ ajassa $\\Delta t = \\tfrac{T}{12}$",
       "ehja": "Naru on ehjä.",
@@ -1512,7 +1512,6 @@
       "paikka": "Laatikko: $x_\\text{k} = {{x}}\\,\\text{m}$",
       "massa": "Laatikon massa",
       "ei_laatikkoa": "ei laatikkoa",
-      "selite": "Punaiset nuolet ovat lankkuun vaikuttavia voimia; katkoviiva kulkee yhteisen painopisteen kautta.",
       "tilannekuva": "$\\text{Tilannekuva}$",
       "voimakuvio": "$\\text{Voimakuvio: lankku}$",
       "ei_tasapainoa": "$\\text{Lankku kaatuu: tasapainoa ei ole}$",
@@ -1545,7 +1544,7 @@
     },
     "fy5-7": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "aineisto": "Aineisto",
       "aineisto1": "aineisto 1",
       "aineisto2": "aineisto 2",
@@ -1556,7 +1555,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Mustat pisteet ovat simuloitua mittausdataa, sininen käyrä on oma mallisi.",
       "lukemat": "Malli: $A = {{A}}\\,\\text{cm}$, $T = {{T}}\\,\\text{s}$, $f = {{f}}\\,\\text{Hz}$, täysiä värähdyksiä $N = {{N}}$<br><strong>Sovitusvirhe $d = {{d}}\\,\\text{cm}$</strong><br>$t = {{t}}\\,\\text{s}$: simuloitu mittaus $x = {{x}}\\,\\text{cm}$, malli $x = {{xm}}\\,\\text{cm}$",
       "lbl_malli": "$\\text{malli}$"
     },
@@ -1612,7 +1610,7 @@
     },
     "fy5-12": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
@@ -1621,7 +1619,6 @@
       "aallonpituus": "Aallonpituus $\\lambda = {{l}}\\,\\text{cm}$",
       "paikka": "Pisteen P paikka $x = {{x}}\\,\\text{cm}$",
       "solmuviivat": "Näytä solmuviivat",
-      "selite": "Vaalea kohta on aallonharja ja tumma kohta aallonpohja. Piste P liikkuu katkoviivaa pitkin.",
       "lukemat": "$s_1 = {{s1}}\\,\\text{cm}$, $s_2 = {{s2}}\\,\\text{cm}$, matkaero $\\Delta s = {{ds}}\\,\\text{cm}$, $\\tfrac{\\Delta s}{\\lambda} = {{r}}$<br><strong>Amplitudi pisteessä P: $A_\\text{P} = {{ap}}\\,\\text{mm}$</strong><br>Lähteiden taajuus $f = {{f}}\\,\\text{Hz}$, kummankin aallon amplitudi $1{,}0\\,\\text{mm}$",
       "lbl_s1": "$S_1$",
       "lbl_s2": "$S_2$",
@@ -1649,14 +1646,13 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Sininen: poikkeama nyt, katkoviiva: ääriasennot, S solmu, K kupu, pisteet: kokeilemasi taajuudet.",
       "lukemat": "Aallonpituus $\\lambda = {{lam}}\\,\\text{m}$<br><strong>Suurin poikkeama $A = {{A}}\\,\\text{mm}$</strong><br>Solmuja $ {{S}} $, kupuja $ {{K}} $",
       "lbl_solmu": "$\\text{S}$",
       "lbl_kupu": "$\\text{K}$"
     },
     "fy5-11": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "tilanne": "Tilanne",
       "tila_kiintea": "köysi, kiinteä pää",
       "tila_vapaa": "köysi, vapaa pää",
@@ -1686,7 +1682,7 @@
     },
     "fy5-10": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "alusta": "Alusta",
       "aalto": "Aalto",
       "poik": "poikittainen",
@@ -1702,7 +1698,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Ylhäällä on aalto yhtenä hetkenä. Alhaalla on kohdan $P$ poikkeama ajan funktiona.",
       "lukemat": "$f = {{f}}\\,\\text{Hz}$, $T = {{T}}\\,\\text{s}$, $v = {{v}}\\,\\text{m/s}$, $\\lambda = {{l}}\\,\\text{m}$<br>$t = {{t}}\\,\\text{s}$, aalto edennyt $x = {{xf}}\\,\\text{m}$<br>Kohdan $P$ suurin poikkeama: poikittain ${{dy}}\\,\\text{cm}$, pitkittäin ${{dx}}\\,\\text{cm}$",
       "lukemat_pulssi": "$f = {{f}}\\,\\text{Hz}$, $v = {{v}}\\,\\text{m/s}$, pulssin pituus ${{lp}}\\,\\text{m}$<br>$t = {{t}}\\,\\text{s}$, pulssi edennyt $x = {{xf}}\\,\\text{m}$<br>Kohdan $P$ suurin poikkeama: poikittain ${{dy}}\\,\\text{cm}$, pitkittäin ${{dx}}\\,\\text{cm}$",
       "lbl_p": "$\\text{kohta } P$"
@@ -1741,7 +1736,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Kaarten kirkkaus kertoo tason. Kuvaaja: taso etäisyyden mukaan. Rengas: mittarin paikka.",
       "lukemat": "Kokonaisteho $P_\\text{kok} = {{Pt}}\\,\\text{mW}$<br>Pallon pinta-ala $A = 4\\pi r^2 = {{A}}\\,\\text{m}^2$<br>Intensiteetti $I = {{I}}\\,\\text{W/m}^2$<br><strong>Intensiteettitaso $L = {{L}}\\,\\text{dB}$</strong>"
     },
     "fy6-3": {
@@ -1859,7 +1853,6 @@
       "nollakohta": "Nollakohta",
       "nollaF": "lähteen miinusnapa",
       "nollaB": "haarautumispiste B",
-      "selite": "Sininen: potentiaali, tummempi on korkeampi. Violetti: virta. Mittarin musta johto on nollakohdassa.",
       "lukemat": "Virrat $I_1 = {{I1}}\\,\\text{A}$, $I_2 = {{I2}}\\,\\text{A}$, $I_3 = {{I3}}\\,\\text{A}$<br>Jännitteet $U_1 = {{U1}}\\,\\text{V}$, $U_2 = U_3 = {{U2}}\\,\\text{V}$<br>Silmukan summa $U - U_1 - U_2 = {{sum}}\\,\\text{V}$<br><strong>Mittari {{Vp}}</strong>",
       "kohta_akseli": "$\\text{kohta}$"
     },
@@ -1893,7 +1886,6 @@
       "ulat": "Laturin jännite $U_\\text{lat} = {{U}}\\,\\text{V}$",
       "resistanssi": "Laturin ja johtojen resistanssi $R = {{R}}\\,\\Omega$",
       "alku": "Varaustaso alussa ${{s}}\\,\\%$",
-      "selite": "Violetti: virta. Vihreä: akun varaustaso. Oranssi hehku: akku lämpenee.",
       "lukemat": "Virta $I = {{I}}\\,\\text{A}$, lähdejännite $E = {{E}}\\,\\text{V}$, napajännite $U = {{U}}\\,\\text{V}$<br>Varaustaso ${{soc}}\\,\\%$, akun läpi kulkenut varaus ${{dQ}}\\,\\text{Ah}$<br>Laturista $W_\\text{lat} = {{Wlat}}\\,\\text{Wh}$, akkuun $W_\\text{akku} = {{Wkem}}\\,\\text{Wh}$, sisäenergiaksi ${{Whav}}\\,\\text{Wh}$<br><strong>Hyötysuhde $\\eta = {{eta}}\\,\\%$</strong>",
       "latautuu": "$\\text{latautuu}$",
       "purkautuu": "$\\text{purkautuu}$",
@@ -1905,8 +1897,8 @@
     },
     "fy6-6": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
-      "nollaa": "Nollaa",
+      "pysayta": "Tauko",
+      "nollaa": "Alusta",
       "jannite": "Lähteen jännite $U = {{U}}\\,\\text{V}$",
       "vastus": "Vastus $R_{{n}} = {{R}}\\,\\Omega$",
       "kytkenta": "Kytkentä",
@@ -1916,7 +1908,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Violetti nuoli: virta. Oranssi palkki: teho. Punainen pylväs: lämpötila.",
       "lukemat": "Virrat $I = {{I}}\\,\\text{A}$, $I_1 = {{I1}}\\,\\text{A}$, $I_2 = {{I2}}\\,\\text{A}$<br>Jännitteet $U_1 = {{U1}}\\,\\text{V}$, $U_2 = {{U2}}\\,\\text{V}$<br><strong>Tehot $P_1 = {{P1}}\\,\\text{W}$, $P_2 = {{P2}}\\,\\text{W}$, $P = UI = {{P}}\\,\\text{W}$</strong><br>$t = {{t}}\\,\\text{s}$, $T_1 = {{T1}}\\,{}^\\circ\\text{C}$, $T_2 = {{T2}}\\,{}^\\circ\\text{C}$"
     },
     "fy8-1": {
@@ -1930,14 +1921,13 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Fotonit ovat aaltoviivoja, elektronit sinisiä pisteitä. Pylväät: energiat mittakaavassa.",
       "ek": "Suurin liike-energia $E_\\text{k,max} = {{Ek}}\\,\\text{eV}$",
       "eiirtoa": "Elektroneja ei irtoa: $hf < W$",
       "lukemat": "Taajuus $f = {{f}}\\,\\text{Hz}$<br>Fotonin energia $E = hf = {{E}}\\,\\text{eV} = {{EJ}}\\,\\text{J}$<br>Irrotustyö $W = {{W}}\\,\\text{eV}$<br><strong>{{ek}}</strong><br>Irtoavia elektroneja kuvassa $n = {{n}}$ sekunnissa"
     },
     "fy8-4": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "lisaa": "+1000 osumaa",
       "tyhjenna": "Tyhjennä",
       "hiukkaset": "Hiukkaset",
@@ -2000,7 +1990,6 @@
       "o2p": "2p-orbitaali",
       "mittauksia": "Mittauksia",
       "kynnys": "Rajan kynnys $p = {{p}}\\,\\%$",
-      "selite": "Sininen piste: osuma rajan sisällä. Harmaa piste: osuma ulkopuolella. Viiva: orbitaalin raja.",
       "lukemat": "Mittauksia ${N = {{N}}}$<br>Rajan sisällä ${k = {{k}}}$, ulkopuolella ${N - k = {{out}}}$<br>Osuus rajan sisällä ${k : N = {{f}}\\,\\%}$<br>Yleisin etäisyys ytimestä ${r \\approx {{rp}}\\,\\text{nm}}$<br><strong>Rajan suurin etäisyys ytimestä ${R = {{R}}\\,\\text{nm}}$</strong>",
       "osumia": "$\\text{osumia}$",
       "orbSuffix": "-orbitaali}$"
@@ -2016,7 +2005,6 @@
       "normaali": "normaali",
       "nopea": "nopea",
       "tyhjenna": "Tyhjennä spektri",
-      "selite": "Nuoli on siirtymä. Spektriin jäävät kaikki siirtymät, joita kokeilet tässä tilassa.",
       "lukemat": "Ylempi taso $E_\\text{y} = {{Ey}}\\,\\text{eV}$<br>Alempi taso $E_\\text{a} = {{Ea}}\\,\\text{eV}$<br>Fotonin energia $\\Delta E = {{dE}}\\,\\text{eV}$<br><strong>Aallonpituus $\\lambda = {{lam}}\\,\\text{nm}$</strong> ({{alue}})",
       "alue_uv": "ultravioletti",
       "alue_vis": "näkyvä valo",
@@ -2030,7 +2018,7 @@
     },
     "fy6-12": {
       "paasta": "Päästä irti",
-      "alkuun": "Alkuun",
+      "alkuun": "Alusta",
       "jannite": "Jännite $U = {{U}}\\,\\text{V}$",
       "vali": "Levyjen väli $d = {{d}}\\,\\text{cm}$",
       "hiukkanen": "Hiukkanen",
@@ -2056,7 +2044,6 @@
       "lasi": "lasi",
       "kytketty": "kytketty",
       "irrotettu": "irrotettu",
-      "selite": "Punainen: positiivinen varaus. Sininen: negatiivinen varaus. Vihreä: sähkökenttä. Oranssi: energia.",
       "lukemat": "Kapasitanssi $C = {{C}}\\,\\text{pF}$, varaus $Q = {{Q}}\\,\\text{nC}$<br>Jännite $U = {{U}}\\,\\text{kV}$, kenttä $E = {{E}}\\,\\text{MV/m}$, läpilyöntilujuus $E_\\text{max} = {{Emax}}\\,\\text{MV/m}$<br><strong>Energia $W = {{W}}\\,\\mu\\text{J}$</strong>",
       "lukemat_lap": "Kapasitanssi $C = {{C}}\\,\\text{pF}$<br>Jännite $U = {{U}}\\,\\text{kV}$, kenttä $E = {{E}}\\,\\text{MV/m}$, läpilyöntilujuus $E_\\text{max} = {{Emax}}\\,\\text{MV/m}$<br>Ideaalimallilla lasketut arvot tällä jännitteellä, jos läpilyöntiä ei tapahtuisi: varaus $Q = {{Q}}\\,\\text{nC}$, energia $W = {{W}}\\,\\mu\\text{J}$",
       "lapilyonti": "$\\text{läpilyönti}$",
@@ -2130,7 +2117,7 @@
     },
     "fy8-9": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "ytimia": "Ytimiä alussa",
       "puoliintumisaika": "Puoliintumisaika $T_{1/2} = {{T}}\\,\\text{s}$",
       "aika": "Aika $t = {{t}}\\,\\text{s}$",
@@ -2140,7 +2127,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Oranssi kiekko: ydin, joka ei ole hajonnut. Harmaa rengas: hajonnut ydin. Oranssi katkoviiva: hajoamislaki.",
       "lukemat": "Aika $t = {{t}}\\,\\text{s}$, eli $t : T_{1/2} = {{r}}$<br>Hajoamattomia ytimiä $N = {{N}}$, hajonneita $N_0 - N = {{D}}$<br><strong>Jäljellä oleva osuus $N : N_0 = {{f}}$</strong>",
       "otsikko": "$\\text{ytimiä alussa}\\ N_0 = {{N0}}$",
       "jaljella": "$\\text{hajoamattomia}\\ N = {{N}}$"
@@ -2155,13 +2141,12 @@
       "violetti": "violetti",
       "jannite": "Jännite $U = {{U}}\\,\\text{V}$",
       "tyhjenna": "Tyhjennä kuvaaja",
-      "selite": "Pisteet: käymäsi jännitteet, kunkin LEDin omalla värillä.",
       "lukemat": "Jännite $U = {{U}}\\,\\text{V}$<br><strong>Virta $I = {{I}}\\,\\text{mA}$</strong><br>LEDin huipun aallonpituus $\\lambda = {{l}}\\,\\text{nm}$",
       "varoitus": "<strong>Virta on suurempi kuin LEDin suurin sallittu virta $30\\,\\text{mA}$. Oikea LED vaurioituisi.</strong>"
     },
     "fy8-8": {
       "hajoa": "Hajoa",
-      "alkuun": "Alkuun",
+      "alkuun": "Alusta",
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
@@ -2189,7 +2174,7 @@
       "el_Np": "neptunium"
     },
     "fy8-7": {
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "jatka": "Jatka",
       "aine": "Laseraine",
       "kolme": "kolme tasoa (kuten rubiini)",
@@ -2479,7 +2464,6 @@
       "piilota_muut": "Näytä vain tutkitut",
       "tyhjenna": "Tyhjennä kuvaaja",
       "ydin": "Ydin",
-      "selite": "Punainen on protoni ja harmaa on neutroni. Vaa'an kallistus on liioiteltu.",
       "lab_osat": "$Z\\,m_\\text{H} + N\\,m_\\text{n}$",
       "lab_atomi": "$m_\\text{atomi}$",
       "lab_akseli": "$E_\\text{B}/A\\ (\\text{MeV})$",
@@ -2530,7 +2514,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Violetti: alfahiukkanen. Sininen: beetahiukkanen. Oranssi aalto: gammafotoni. Harmaa: taustasäteily.",
       "ei_estetta": "ei estettä",
       "este_kuvaus": "{{A}}, $d = {{d}}\\,\\text{mm}$",
       "lukemat": "Lähde: {{L}}. Este: {{E}}<br>Mittausaika $t = {{t}}\\,\\text{s}$ / $10\\,\\text{s}$, pulsseja tähän mennessä $N = {{N}}$<br><strong>Valmis mittaus: $N = {{R}}$ pulssia $10\\,\\text{s}$:ssa</strong>",
@@ -2542,7 +2525,7 @@
     },
     "fy8-11": {
       "kaynnista": "Käynnistä",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "sauvat": "Säätösauvat sisällä $s = {{s}}\\,\\%$",
       "sukupolvi": "Sukupolvi $g = {{g}}$",
       "arvonta": "Arvonta",
@@ -2551,7 +2534,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Harmaa piste: neutroni. Oranssi välähdys: fissio. Katkoviiva: mallin ennuste.",
       "lukemat": "Kasvukerroin $k = {{k}}$, mallin ennuste $N_0 k^g = {{m}}$<br>Sukupolvi $g = {{g}}$: neutroneja $N = {{N}}$, niistä fissioita $F = {{F}}$<br><strong>Kasvu edellisestä sukupolvesta $N_g : N_{g-1} = {{r}}$</strong>",
       "neutroneja": "$\\text{neutroneja}\\ N = {{N}}$",
       "sydan_otsikko": "$\\text{reaktorin sydän}$",
@@ -2559,7 +2541,7 @@
     },
     "fy8-13": {
       "kaynnista": "Käynnistä aika",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "etaisyys": "Etäisyys $r = {{r}}\\,\\text{m}$",
       "lyijy": "Lyijyä $d = {{x}}\\,\\text{mm}$",
       "aika": "Oleskeluaika $t = {{t}}\\,\\text{min}$",
@@ -2567,7 +2549,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Oranssi piste on gammafotoni. Välähdys lyijyssä tarkoittaa, että fotoni absorboitui.",
       "lukemat": "Etäisyys $r = {{r}}\\,\\text{m}$, lyijyä $d = {{x}}\\,\\text{mm}$, läpi pääsee ${{f}}\\,\\%$<br><strong>Annosnopeus $\\dot{H} = {{Hd}}\\,\\mu\\text{Sv/h}$</strong><br>Oleskeluaika $t = {{t}}\\,\\text{min}$, annos $H = {{H}}\\,\\mu\\text{Sv}$",
       "lahde_kanvas": "$\\text{lähde}$"
     },
@@ -2587,7 +2568,7 @@
     },
     "fy8-14": {
       "kaynnista": "Käynnistä keruu",
-      "pysayta": "Pysäytä",
+      "pysayta": "Tauko",
       "lkm": "Koinsidensseja $N = {{n}}$",
       "kohde": "Potilas",
       "kohde_1": "yksi kasvain",
@@ -2600,7 +2581,6 @@
       "hidas": "hidas",
       "normaali": "normaali",
       "nopea": "nopea",
-      "selite": "Oranssi piste: annihilaatiofotoni. Viiva: jana samaan aikaan osuneiden ilmaisimien välillä.",
       "lukemat": "Koinsidensseja $N = {{n}}$<br><strong>Kuvan kirkkain kohta $(x, y) = ({{x}}, {{y}})\\,\\text{cm}$</strong><br>Etäisyys kasvaimesta ${{e}}\\,\\text{cm}$, kasvaimen kautta kulkevia viivoja ${{o}}\\,\\%$",
       "lukemat_ei": "Koinsidensseja $N = {{n}}$<br><strong>Kuvan kirkkain kohta $(x, y) = ({{x}}, {{y}})\\,\\text{cm}$</strong><br>Kasvainta ei ole, koska merkkiaine on jakautunut tasaisesti.",
       "lukemat_0": "Koinsidensseja $N = 0$<br><strong>Kuva ei ole vielä alkanut muodostua.</strong>",
@@ -3373,15 +3353,15 @@
   "guide": {
     "_about": "Näin opiskelet -sivu nain-opiskelet.html (teacher 2026-11-08, renewed 2026-11-17): build.py study_guide. steps[] are the six steps of the path diagram (icons and badges in build.py STUDY_STEPS: the numbers are the chapter stage bar's, step 5 covers its 5 and 6); tips[] and help[] follow STUDY_TIPS and STUDY_HELP; fb_* is the teacher's feedback text, sa_* the self-assessment the chapters have.",
     "title": "Näin opit fysiikkaa",
-    "lead": "Fysiikkaa opit, kun kokeilet, mietit, lasket ja keskustelet. Kaikkea ei tarvitse ymmärtää heti. Tärkeintä on, että yrität itse, tarkistat ja yrität uudelleen.",
+    "lead": "Fysiikkaa opit, kun kokeilet, mietit, lasket ja keskustelet. Tärkeintä on yrittää itse, tarkistaa ja yrittää uudelleen.",
     "description": "Näin opit fysiikkaa Ruukkilabrassa: luvun kuusi vaihetta, hyvät opiskelutavat, avun pyytäminen sekä palautteen ja itsearvioinnin käyttö.",
     "path_h": "Näin Ruukkilabrassa opiskellaan",
-    "path_lead": "Jokainen luku etenee samalla tavalla. Numerot ovat samat kuin luvun vaihepalkissa. Voit palata mihin tahansa vaiheeseen.",
+    "path_lead": "Jokainen luku etenee samalla tavalla. Numerot ovat samat kuin luvun vaihepalkissa.",
     "stage_no": "Luvun vaihe",
     "steps": [
       {
         "title": "Pohdinta",
-        "text": "Tutustu ilmiöön. Mieti, mitä jo tiedät. Katso, mitä luvussa opit."
+        "text": "Tutustu ilmiöön. Mieti, mitä jo tiedät."
       },
       {
         "title": "Ennusta",
@@ -3393,7 +3373,7 @@
       },
       {
         "title": "Teoria",
-        "text": "Liitä havaintosi käsitteisiin ja lakeihin. Mieti myös, missä malli toimii ja missä ei."
+        "text": "Liitä havaintosi käsitteisiin ja lakeihin."
       },
       {
         "title": "Esimerkit ja tehtävät",
@@ -3401,46 +3381,33 @@
       },
       {
         "title": "Testaa ja arvioi",
-        "text": "Testaa, mitä osaat. Huomaa, mikä on vielä epäselvää. Päätä, mitä harjoittelet seuraavaksi."
+        "text": "Testaa, mitä osaat. Päätä, mitä harjoittelet seuraavaksi."
       }
     ],
     "loop_title": "Takaisin harjoitteluun",
-    "loop_text": "Itsearvio ja palaute kertovat, mitä kannattaa kerrata. Palaa teoriaan, esimerkkeihin tai tehtäviin. Yritä uudelleen.",
-    "core_text": "Ydinpolkuun kuuluvat laskujen lisäksi tutkimukset, selitykset ja kuvaajat. Valinnainen-merkityt tehtävät ovat lisäharjoittelua.",
+    "loop_text": "Itsearvio ja palaute kertovat, mitä kannattaa kerrata.",
     "learn_h": "Näin opit tehokkaammin",
-    "learn_lead": "Mikään keino ei toimi joka tilanteessa. Aloittelija tarvitsee yleensä enemmän apua: lue esimerkit tarkasti ja käytä vihjeitä. Kun osaat enemmän, tarvitset vähemmän apua. Aloita yhdellä tai kahdella keinolla.",
+    "learn_lead": "Aloittelija tarvitsee enemmän apua. Apua voi vähentää, kun osaa enemmän. Aloita yhdellä tai kahdella keinolla.",
     "tips": [
       {
         "title": "Muista ensin itse",
-        "text": "Yritä muistaa ja kirjoita muistista, mitä ymmärsit. Tarkista vasta sitten. Näin opit enemmän kuin vain lukemalla uudelleen."
+        "text": "Kirjoita ensin muistista, mitä ymmärsit. Tarkista vasta sitten."
       },
       {
         "title": "Harjoittele vähän kerrallaan",
-        "text": "Harjoittele lyhyesti monena päivänä. Älä tee kaikkea kerralla. Palaa vanhoihin lukuihin viikon tai kahden päästä."
+        "text": "Harjoittele lyhyesti monena päivänä. Palaa vanhoihin lukuihin viikon tai kahden päästä."
       },
       {
         "title": "Sekoita tehtäviä",
-        "text": "Kun perusasiat sujuvat, tee tehtäviä eri luvuista. Mieti aina ensin, mikä periaate sopii."
+        "text": "Tee tehtäviä eri luvuista ja tehtävätyypeistä. Mieti aina ensin, mikä periaate sopii."
       },
       {
         "title": "Opettele esimerkeistä",
-        "text": "Katso malliratkaisu vaihe kerrallaan. Kysy, miksi se etenee niin. Käytä sitten vihjeitä. Lopuksi ratkaise ilman niitä."
-      },
-      {
-        "title": "Selitä ja perustele",
-        "text": "Kerro omin sanoin, miksi ilmiö tapahtuu. Kerro, miksi valitsit tämän kaavan. Perustelu näyttää, mikä on vielä epäselvää."
+        "text": "Katso malliratkaisu vaihe kerrallaan. Käytä sitten vihjeitä. Lopuksi ratkaise ilman niitä."
       },
       {
         "title": "Tutki virheitäsi",
-        "text": "Älä vain korjaa vastausta. Selvitä, mistä virhe tuli: käsitteestä, kuvasta, laskusta vai yksiköstä. Kirjoita oikea ajatus muistiin."
-      },
-      {
-        "title": "Tarkista fysiikan keinoin",
-        "text": "Piirrä voimakuvio tai kuvaaja. Tarkista yksiköt. Mieti, onko tulos järkevä. Onko luku oikean kokoinen?"
-      },
-      {
-        "title": "Näytä ratkaisusi vaiheet",
-        "text": "Voit tehdä paperille tai koneella. Tee kuva. Kirjoita tiedot, periaate, välivaiheet ja vastaus yksikön kanssa. Kirjoita myös perustelu. Ajattelusi pitää näkyä."
+        "text": "Älä vain korjaa vastausta. Selvitä, tuliko virhe käsitteestä, kuvasta, laskusta vai yksiköstä."
       }
     ],
     "help_h": "Kun tehtävä ei etene",
@@ -3451,34 +3418,34 @@
       },
       {
         "title": "Palaa teoriaan, esimerkkiin tai vihjeeseen",
-        "text": "Lue kohta uudelleen. Katso samanlaisen esimerkin ratkaisu. Avaa yksi vihje kerrallaan. Jos katsoit malliratkaisun, yritä sen jälkeen uudelleen ilman sitä."
+        "text": "Lue kohta uudelleen. Katso samanlaisen esimerkin ratkaisu. Avaa yksi vihje kerrallaan."
       },
       {
         "title": "Ratkaiskaa yhdessä",
-        "text": "Kertokaa vuorotellen, mitä ajattelette. Kysykää toisiltanne, miksi. Verratkaa välivaiheita. Älkää kopioiko vain vastausta."
+        "text": "Kertokaa vuorotellen, mitä ajattelette. Kysykää toisiltanne, miksi. Verratkaa välivaiheita."
       },
       {
         "title": "Pyydä apua tarkasti",
-        "text": "Kerro, mitä pitää selvittää. Kerro, mitä olet jo yrittänyt. Kerro, mihin jäit jumiin. Silloin apua on helppo antaa. Apua saa kysyä heti."
+        "text": "Kerro, mitä pitää selvittää. Kerro, mitä olet jo yrittänyt. Kerro, mihin jäit jumiin."
       }
     ],
     "ai_h": "Jos käytät tekoälyä",
     "ai": [
       {
         "title": "Yritä ensin itse",
-        "text": "Aloita tehtävä itse. Se ei haittaa, vaikka et pääse loppuun. Kun tiedät, mihin jäit, osaat kysyä tarkasti."
+        "text": "Aloita tehtävä itse. Se ei haittaa, vaikka et pääse loppuun."
       },
       {
         "title": "Pyydä vihje, älä valmista ratkaisua",
-        "text": "Kysy seuraava askel. Tai pyydä selitys käsitteestä. Valmis ratkaisu vie sinulta juuri sen ajattelun, jota harjoittelet."
+        "text": "Kysy seuraava askel. Tai pyydä selitys käsitteestä."
       },
       {
         "title": "Arvioi vastaus fysiikan tiedoilla",
-        "text": "Tekoäly voi erehtyä, vaikka se kuulostaa varmalta. Tarkista yksiköt, suuruusluokka ja suunta. Tarkista myös, sopiiko vastaus kuvaan ja teoriaan."
+        "text": "Tekoäly voi erehtyä, vaikka se kuulostaa varmalta. Tarkista yksiköt, suuruusluokka ja suunta."
       },
       {
         "title": "Kirjoita perustelut omin sanoin",
-        "text": "Älä kopioi selitystä. Kirjoita itse, miksi valitsit periaatteen. Kirjoita myös, miten vastaus seuraa siitä. Silloin huomaat, mikä on vielä epäselvää."
+        "text": "Kirjoita itse, miksi valitsit periaatteen. Kirjoita myös, miten vastaus seuraa siitä."
       },
       {
         "title": "Varmista, että osaat ilman tekoälyä",
@@ -3486,27 +3453,24 @@
       }
     ],
     "feedback_h": "Näin hyödynnät palautetta ja arvioit osaamistasi",
-    "feedback_lead": "Palaute ja itsearvio kertovat, mitä kannattaa tehdä seuraavaksi.",
     "fb_h": "Hyödynnä palautetta",
-    "fb_text": "Opettaja voi antaa palautetta tehtävistäsi säännöllisesti. Hän voi kertoa, ovatko vastauksesi oikein ja kuinka hyvin olet perustellut ne. Palaute voi olla esimerkiksi pisteitä.",
+    "fb_text": "Opettaja voi antaa palautetta tehtävistäsi. Hän voi kertoa, ovatko vastauksesi oikein ja kuinka hyvin olet perustellut ne. Palaute voi olla esimerkiksi pisteitä.",
     "fb_when": "Kun saat palautetta:",
     "fb_list": [
-      "Katso, missä onnistuit.",
       "Katso virheesi ja puuttuvat perustelut.",
-      "Korjaa ratkaisuja. Harjoittele lisää, jos tarvitset.",
-      "Seuraa, miten osaamisesi kasvaa."
+      "Korjaa ratkaisuja. Harjoittele lisää, jos tarvitset."
     ],
-    "fb_note": "Yksi pistemäärä ei kerro kaikkea osaamisestasi. Se kertoo vain, miten tietyt tehtävät onnistuivat sillä kertaa.",
+    "fb_note": "Yksi pistemäärä ei kerro kaikkea osaamisestasi.",
     "sa_h": "Arvioi itse osaamistasi",
-    "sa_text": "Luvun viimeisessä vaiheessa vastaat ensin omin sanoin. Avaa mallivastaus vasta sen jälkeen. Sitten merkitset, miten hyvin osasit: Harjoittelen vielä, Osaan osittain tai Osaan. Moduulin sivulla kohdassa Oma itsearvio näet luvun tavoitteiden arvioinnit.",
+    "sa_text": "Luvun viimeisessä vaiheessa vastaat ensin omin sanoin. Avaa mallivastaus vasta sen jälkeen. Sitten merkitset, miten hyvin osasit: Harjoittelen vielä, Osaan osittain tai Osaan.",
     "sa_when": "Päätä sitten, mitä teet seuraavaksi:",
     "sa_list": [
       "Osaan: jatka eteenpäin. Kertaa asia myöhemmin.",
       "Osaan osittain: tee lisää tehtäviä. Kirjoita, mikä on vielä epävarmaa.",
       "Harjoittelen vielä: palaa teoriaan ja esimerkkeihin tai kysy apua."
     ],
-    "sa_note": "Merkinnät tallentuvat tähän selaimeen. Ne auttavat sinua suunnittelemaan harjoittelua.",
-    "closing": "Fysiikassa ei vain muisteta kaavoja. Tavoite on ymmärtää ilmiöitä ja oppia ratkaisemaan ongelmia.",
+    "sa_note": "Merkinnät tallentuvat tähän selaimeen.",
+    "closing": "Tavoite on ymmärtää ilmiöitä ja oppia ratkaisemaan ongelmia.",
     "cta": "Siirry moduuleihin"
   }
 }

@@ -439,7 +439,7 @@
      "id": "c",
      "kind": "word",
      "points": 4,
-     "text": "Satelliitin sisällä oleva irrallinen kamera leijuu satelliitin suhteen paikallaan. Piirrä kameran voimakuvio ja merkitse sen viereen kameran nopeus ja kiihtyvyys. Selitä, miksi kamera leijuu, vaikka siihen vaikuttaa gravitaatiovoima.",
+     "text": "Satelliitin sisällä oleva irrallinen kamera leijuu satelliitin suhteen paikallaan. Piirrä kameran voimakuvio ja merkitse sen viereen kameran nopeus Maan suhteen ja kiihtyvyys. Selitä, miksi kamera leijuu, vaikka siihen vaikuttaa gravitaatiovoima.",
      "criteria": [
       {
        "key": "fbd_forces",

@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 149d9f8c6d577024
+CONTENT-HASH: 28df8dae968b4788
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim-1280 — the replay-pace select shows only "normal" at 1280 px, with no visible label beside it (at 390 px "Replay speed" is shown). Add the same label so the control is self-explanatory.
-- [Minor] sim-390 — the "Moment t" slider shares a row with the select and is short. Acceptable.
+- [Minor] Prediction 1 — first time "0" has no unit; write $0\,\text{s}$ (carried over, optional).
 
 ## Checked
-- fy1-5-sim-390.png and fy1-5-sim-1280.png: the select is now "Replay speed" at 390 px, distinct from the "Speed v" slider. The removed note leaves no gap, and the labels render as LaTeX without clipping.
-- fy1-5-top-390.png: the hero (Voyager 2 and the planets) is clear, and the subject is in the middle third.
-- fy1-5-fig-2-390.png: the motion diagram has five trolleys, equal Δs brackets and a blue v arrow. The labels are LaTeX and legible.
-- Not opened: the remaining captures. The delta changes only the sim control label, the removed note and the already-approved pictures.
+- Delta (en, inquiry.json only: the Aineisto/Data task feedback in Tutki, two changed numbers or words): fy1-5-stage-tutki-390-3 opened. Table, choices and Answer button intact.
+- The feedback itself is closed in that capture, so it was judged from the diff: the series 0.90, 0.75, 0.63, 0.63, 0.56 now matches the table (0.9/1.0, 1.5/2.0, 1.9/3.0, 2.5/4.0, 2.8/5.0). Units are LaTeX, nothing else changed.
+- Layout around the change is intact: table readable at 390 px, choices as whole rows, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

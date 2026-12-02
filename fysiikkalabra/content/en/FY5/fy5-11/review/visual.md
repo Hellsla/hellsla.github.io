@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e21bcc9460078368
+CONTENT-HASH: 249f788b3cb31d27
 
 ## Blocking
 
 ## Polish
-- [Minor] third block (pier post) — the paragraph just above already says a post narrower than the wavelength leaves no shadow, so the question is mostly recall; acceptable as a check of the numbers ($20\,\text{m}$ vs $0{,}50\,\text{m}$). No change needed.
-- [Minor] opened answers were not in the captures (only closed blocks); judged from source and the 360 px layout check, which is clean.
-
-## Vanhan sisällön löydökset
+- [Minor] sim-390 — the Situation label sits above the select but the Start button is level with the select, not the label; subtle misalignment, not new in this diff. No change required.
 
 ## Checked
-- fy5-11-theory-1280-1 (en): all three new "Stop and think" blocks' placement, rendering (green-bar card, closed Answer/Vastaus summary, inline units in LaTeX with correct decimal separator), spacing to figures and headings; block 3 seen in theory-1280-2 (fi).
-- Source of all three blocks read in en: question then answer, units as inline maths, \cdot used, glossary terms (alkeisaalto, aaltorintama, säde, diffraktio) consistent.
-- Physics seen as consistent: ray ⟂ wavefront; $0{,}30\,\text{m/s}\cdot2{,}0\,\text{s}=0{,}60\,\text{m}$; $b\ll\lambda$ bends around.
+- Delta: new webp pictures (all six teacher-approved) and the sim button label Stop to Pause (sim.js and the howto in inquiry.json now agree: "Pause freezes the picture").
+- Opened: top-390 (hero harbour picture, clean at 390 px), fig-1 to fig-6 at 390 px (harbour, plane and circular wave, rope reflection, slit b approx 4 lambda and b < lambda, law of reflection, Huygens), sim-390 (controls, readout, closed boxes, rope fixed end).
+- Figures: labels legible, nothing clipped or overlapping, colours consistent (velocity blue, angles green), LaTeX labels such as $\lambda$, $\alpha$, $\beta$ and $b$ render correctly.
+- The running "Pause" state was not captured; the change is one string and the button width is set by the shared component, so I judged it from source.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

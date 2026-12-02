@@ -176,10 +176,10 @@ Välitulokset pidetään pyöristämättöminä, ja vain lopputulos pyöristetä
 Kuvaajassa on akseleilla suureet ja yksiköt, kaikki mittauspisteet ja niihin sovitettu suora tai käyrä. Sovite kulkee pisteiden lomitse, eikä pisteitä yhdistetä murtoviivaksi. Kulmakerroin luetaan sovitteelta kahdesta kaukana toisistaan olevasta pisteestä:
 
 $$
-k = \frac{\Delta y}{\Delta x}
+k = \frac{\Delta x}{\Delta t}
 $$
 
-missä $\Delta y$ ja $\Delta x$ ovat suoran kahden pisteen pysty- ja vaakakoordinaattien erotukset. Kulmakertoimen yksikkö on pystyakselin yksikkö jaettuna vaaka-akselin yksiköllä.
+missä $\Delta x$ on suoran kahden pisteen pystykoordinaattien erotus ja $\Delta t$ vaakakoordinaattien erotus, koska $(t, x)$-kuvaajan pystyakselilla on $x$ ja vaaka-akselilla $t$. Yleisesti kulmakerroin on pystysuora muutos jaettuna vaakasuoralla muutoksella. Kulmakertoimen yksikkö on pystyakselin yksikkö jaettuna vaaka-akselin yksiköllä.
 
 <svg data-fig="graph" viewBox="0 0 600 400" role="img" aria-label="Kuvaaja mittakaavassa: kärryn paikka x metreinä ajan t funktiona sekunteina, keksityt esimerkkiarvot. Seitsemän mittauspistettä ajanhetkillä 0–6 s nousee lähes suoraan. Pisteisiin on sovitettu suora, joka kulkee pisteiden lomitse. Kulmakerroin luetaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, (1,0 s; 1,02 m) ja (5,0 s; 3,50 m), katkoviivakolmion avulla: Δt = 4,0 s ja Δx = 2,48 m, joten kulmakerroin on noin 0,62 m/s." style="max-width:100%;font-size:24px">
   <line x1="135.5" y1="350" x2="135.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

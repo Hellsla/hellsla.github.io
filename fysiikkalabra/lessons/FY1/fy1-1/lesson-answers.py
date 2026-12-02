@@ -16,4 +16,6 @@ a["inq-check2"] = 1.39e9 / 2.4e4                     # Sun / neutron star diamet
 a["inq-check2-inv"] = 2.4e4 / 1.39e9                 # mistake: divided the wrong way round, 1,73·10⁻⁵
 a["inq-example-k"] = 1.1e-10 / 1.7e-15               # example: k = 1,1·10⁻¹⁰ / 1,7·10⁻¹⁵ = 6,5·10⁴
 a["inq-example-dn"] = -10 - (-15)                    # example: Δn = 5
+# kertaus: 1 mm = 10⁻³ m (mistakes: 1000, 10⁻² cm-value, 10⁻⁴)
+a["kertaus-mm"] = 1e-3                               # 0,001 m
 print(json.dumps(a))

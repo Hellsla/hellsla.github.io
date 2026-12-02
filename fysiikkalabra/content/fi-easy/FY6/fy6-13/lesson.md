@@ -232,7 +232,7 @@ Kysytään energiaa $W$ ja keskimääräistä tehoa $P$.
 
 <!-- vaihe -->
 
-**Tulos.** Kondensaattoriin varastoituu noin $6{,}8\,\text{J}$. Keskimääräinen teho välähdyksen aikana on noin $6{,}8\,\text{kW}$. Tuloksissa on kaksi merkitsevää numeroa. Energia $W$ saadaan kapasitanssista ja jännitteestä. Teho $P$ saadaan jakamalla energia purkautumisajalla $1{,}0\,\text{ms}$.
+**Tulos.** Kondensaattoriin varastoituu noin $6{,}75\,\text{J}$. Keskimääräinen teho välähdyksen aikana on noin $6{,}8\,\text{kW}$. Energiassa on kolme ja tehossa kaksi merkitsevää numeroa. Energia $W$ saadaan kapasitanssista ja jännitteestä. Teho $P$ saadaan jakamalla energia purkautumisajalla $1{,}0\,\text{ms}$.
 
 <!-- vaihe -->
 

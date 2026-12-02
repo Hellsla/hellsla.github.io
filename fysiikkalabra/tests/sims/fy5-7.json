@@ -36,10 +36,10 @@
   "note": "one main button Käynnistä; DOM order canvas, controls, readout"
  },
  {
-  "expr": "(() => { const n=document.querySelectorAll('#sim-root p.note'); return !document.querySelector('#sim-root details') && n.length===1 && n[0].textContent.trim().split(/\\s+/).length<=15 ? 1 : 0 })()",
+  "expr": "(() => { const n=document.querySelectorAll('#sim-root p.note'); return !document.querySelector('#sim-root details') && n.length===0 ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "no Lisätietoja box; one legend line of at most 15 words"
+  "note": "no Lisätietoja box and no legend line (the legend is in the lesson's inquiry.json)"
  },
  {
   "expr": "(() => { const P=window.simAdapter && window.simAdapter.params; return P && Object.keys(P).sort().join(',')==='A,T,aineisto' && P.A.unit==='cm' && P.T.unit==='s' ? 1 : 0 })()",
@@ -127,10 +127,10 @@
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'1'); I(R[0],6); I(R[1],1.6); I(L[1],'2'); document.querySelector('#sim-root button').click();",
-  "expr": "new Promise((r) => { const t0 = Date.now(); const f = () => { const S = window.simState; if (S.t > 1.0 || Date.now() - t0 > 9000) r(S.running && document.querySelector('#sim-root button').textContent==='Pysäytä' ? 1 : 0); else setTimeout(f, 50); }; f(); })",
+  "expr": "new Promise((r) => { const t0 = Date.now(); const f = () => { const S = window.simState; if (S.t > 1.0 || Date.now() - t0 > 9000) r(S.running && document.querySelector('#sim-root button').textContent==='Tauko' ? 1 : 0); else setTimeout(f, 50); }; f(); })",
   "expected": 1,
   "tol": 0,
-  "note": "Käynnistä plays the measurement; while it runs the button reads Pysäytä"
+  "note": "Käynnistä plays the measurement; while it runs the button reads Tauko"
  },
  {
   "expr": "(() => { const S=window.simState; return Math.abs(S.xModel - S.A*Math.sin(2*Math.PI*S.t/S.T)) < 1e-9 && Math.abs(S.xTrue - S.dataA*Math.sin(2*Math.PI*S.t/S.dataT)) < 1e-9 ? 1 : 0 })()",

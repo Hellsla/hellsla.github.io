@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b2e495e2487ce941
-SCOPE: delta numbers,photo,teacher-figure,wording from 0f23ffb901818a30 base b3ee786
+CONTENT-HASH: 56dfbabe27d119b0
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Opening illustration (top-390, intro-1280) — a soft, shaded raster scene (teacher-approved figure), a little more polished than the flat-vector house style; no change asked, the phenomenon sits in the middle third and reads at 390 px.
+- [Minor] fy8-9-theory-1280-3 — the first row of the aligned block sets a fraction N/N_0 beside a bracketed power, so rows are tall and tight; readable and aligned at the equals signs. No change asked.
 
 ## Checked
-- Delta: geiger-counter caption ("taustan vähentämisen jälkeen"), Aktiivisuus paragraph wording, example result 97,65 -> 97,6 MBq, and the two teacher-approved pictures (hero, ydin).
-- Opened top-390, intro-1280, fig-1-390 (hero), fig-2-390 (the ydin figure: three grids, orange/grey legend, N labels readable), example-390-1 and -2 (the chain now ends "≈ 97,6 MBq", the result and the reasonableness stage agree with three significant figures).
-- Layout survived: nothing clipped, chain rows aligned, units upright, decimal comma.
+- Delta: the new subsection "Aika hajoamislaista" with its aligned block and closing paragraph.
+- Opened theory-1280-3 and stage-selita-390-4/5 (the 390 px capture of the same section) and theory-1280-2 for the surroundings.
+- At 390 px the aligned block fits the box with no clipping; equals signs share one column; the order principle (ln of both sides) -> symbolic chain -> formula for t reads well; units and ratios are inline maths; the heading matches the neighbouring ### headings.
+- Finnish is fluent and the term use is consistent; "Stop and think" box below the section is untouched.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

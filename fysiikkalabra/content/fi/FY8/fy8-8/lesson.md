@@ -275,4 +275,4 @@ Toinen virhe on pitää gammahajoamista alkuaineen muutoksena. Gammafotoni vie v
 - Radioaktiivinen ydin hajoaa itsestään ja satunnaisesti. Alfahajoamisessa lähtee ${}^{4}_{2}\text{He}$ ($Z - 2$, $A - 4$), beeta miinus -hajoamisessa elektroni ja antineutriino ($Z + 1$), beeta plus -hajoamisessa positroni ja neutriino ($Z - 1$).
 - Elektronisieppauksessa ydin sieppaa elektronin ja lähettää neutriinon ($Z - 1$).
 - Hajoamisyhtälössä massaluku ja varausluku säilyvät.
-- Ytimen energia on kvantittunut. Gammafotonin energia on ytimen tasojen erotus $E_\gamma = E_\text{y} - E_\text{a}$, tyypillisesti kymmeniä tai satoja kiloelektronivoltteja tai megaelektronivoltteja, joten gammaspektri on viivaspektri.
+- Ytimen energia on kvantittunut, joten gammaspektri on viivaspektri. Gammafotonin energia on ytimen tasojen erotus $E_\gamma = E_\text{y} - E_\text{a}$. Se on tyypillisesti kymmeniä tai satoja kiloelektronivoltteja tai megaelektronivoltteja.

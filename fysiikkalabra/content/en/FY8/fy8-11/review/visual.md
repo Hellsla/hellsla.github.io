@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 38ca62d6b5029636
+CONTENT-HASH: f983de0b4cf06da7
+SCOPE: delta simulation,teacher-figure,tests-weakened,wording from 38ca62d6b5029636 base b3ee786
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] box 3 answer: `Q = 0.050 \cdot 931.5\,\text{MeV}` likewise lacks the u and the symbolic step `Q = \Delta m\,c^2`; add them.
-
-## Vanhan sisällön löydökset
-(none)
+- [Minor] sim canvas — the removed legend line (grey dot, orange flash, dashed line) now lives only in the closed "How to use" box; acceptable under the no-extra-text rule, since the graph axes and readout name the quantities.
+- [Minor] sim.js / inquiry howto — the button reads "Start", then "Pause"; the howto now matches ("*Pause* stops it"). The running state is not in the captures, judged from the diff.
 
 ## Checked
-round 2 delta, new Stop and think boxes: opened fy8-11-theory-1280-1, fy8-11-stage-selita-390-4 (closed boxes sit in the reading column, green bar, label, question with LaTeX numbers and units, Answer toggle, no clipping at 1280 or 390 px, placed after the paragraph they test); answers read in lesson.md: full sentences, decimal point, units and numbers in LaTeX, colon division, `\cdot`. Boxes' open answer state is not in the captures, judged from source.
+- delta: opened contact-1 (captures #1–#12: top, sim, figures 1–8, 11, start of the example), fy8-11-sim-390 (controls, readout and graph intact after the legend line was removed, no clipping or gap) and fy8-11-fig-1-390 (hero illustration, clean outlines, nothing clipped).
+- Figures 2–10 (re-encoded teacher-approved pictures and inline figures) judged at contact-sheet resolution: consistent palette, labels legible, nothing cut off.
+- Wording change (Stop → Pause in the inquiry howto) read in the diff: plain, no numbers or symbols; the earlier Polish item (box 3 answer) is unchanged and still optional.
+
+## Scores
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

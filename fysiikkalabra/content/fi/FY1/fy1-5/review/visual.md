@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1814c2be4d581b22
+CONTENT-HASH: abff12701a0ab5c6
 
 ## Blocking
-(none) The round-1 Major is fixed: the pace select is labelled "Toistonopeus" (sim-390, sim-1280), distinct from the "Nopeus $v$" slider. The howto text also says "*Toistonopeus* muuttaa vain toiston tahtia", so the two controls can no longer be confused.
+(none)
 
 ## Polish
-- [Minor] sim.js line 6 comment — the code comment still says "Toistonopeus" correctly; no action needed. Nothing else to report.
+- [Minor] Ennuste 1 (inquiry.json) — first time "0" has no unit; write $0\,\text{s}$ (carried over, optional).
 
 ## Checked
-- fy1-5-sim-390.png and fy1-5-sim-1280.png: the controls, labels and readouts are clean and nothing is clipped. The removed note line leaves no gap, and the usage information is still in Käyttöohje.
-- The howto text in inquiry.json read as source.
-- I did not reopen the hero and motion images or the other captures. In round 1 they passed, and this round's diff only removes the note line.
-- The deterministic layout checks at 360/390/768/1280 px are ok.
+- Delta (fi, inquiry.json only: the Aineisto/Data task feedback in Tutki, two changed numbers or words): fy1-5-stage-tutki-390-3 opened. Table, choices and Vastaa button intact.
+- The feedback itself is closed in that capture, so it was judged from the diff: the series 0.90, 0.75, 0.63, 0.63, 0.56 now matches the table (0.9/1.0, 1.5/2.0, 1.9/3.0, 2.5/4.0, 2.8/5.0). Units are LaTeX, nothing else changed.
+- Layout around the change is intact: table readable at 390 px, choices as whole rows, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

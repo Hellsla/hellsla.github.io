@@ -1,15 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 37809b21af7c6c0d
-SCOPE: delta numbers,photo,teacher-figure,wording from 73014f45720e9c2d base b3ee786
+CONTENT-HASH: df1cda444d7fbafe
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- lesson.md "Time from the decay law" — the new derivation of t is shown but never practised in the lesson text: the only stop-and-think item beside it is about the decay constant — add a short stop-and-think item (for example "how long until a fifth remains?") after the derivation, so the ln step is tried before the exercises.
+- lesson.md "Time from the decay law" — ln is used without recalling what it undoes (e.g. $\ln(a^b)=b\ln a$ is stated, not motivated) — one clause saying ln is the inverse of ^x$ would help students who met it only recently.
+- inquiry.json ennuste-1 — the "no nuclei left" and "unpredictable" options are weaker than the first; fine for the core path, but a distractor such as "about 800, since the half-life is only the first half" would test the linear-halving idea more sharply.
+- The lesson is long (random nature, law, activity, fitting, derivation of t): workload is near the upper edge of one lesson; retrieval, reflection, error-spotting and check 3 are correctly optional.
 
 ## Checked
-- Geiger counter caption: "after the background is subtracted" fixes the proportionality claim and matches the background-subtraction used in the exercises and the Activity paragraph.
-- Activity paragraph: "ionising particles and photons" replaces "quanta of radiation", a clearer term for a 17-year-old and consistent with the decay types taught.
-- Worked-example answer 97.65 to 97.6 MBq: 550 · 0.17754 = 97.647, so three significant figures (data 550 MBq) is correct.
-- No change touches the inquiry, figures or stage structure; the earlier PASS holds.
+- Path from fy8-8: random single nucleus, large-set regularity, half-life, activity, law, constant, fit; goals (hajoamislaki, fit, activity, randomness) all met, none extra.
+- Predictions can be refuted: the seeded draws give 1600 -> 792 -> 399 -> 208 and 7-13 of 20 vs 0,489-0,509 of 1600; each wrong option cites the model values.
+- Experiments lock N0, T and t (or vary only t / sarja) with min 2-3; reveal gated on them; the simulation's numbers are called model values; the lab capture at 1280 px shows sim beside experiments, readable.
+- Fit task (GA Pro, background term B) has real mistake feedback (1/C, C itself, no +B, literature value); the solution follows the seven steps.
+- Worked example is staged (7 stages, jodi-131), symbolic before numeric, with a reasonableness bracket.
+- Misconception box covers "everything gone after two half-lives" and "due to decay"; exit ticket tests the core idea and the role of B.
+- Finnish and terms per glossary; units in LaTeX; new subsection reads as one idea per paragraph.
+- Hash unchanged at start and end.

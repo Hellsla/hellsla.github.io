@@ -90,14 +90,14 @@
 **Järkevyys:** Peukalosääntö (helppo nyrkkisääntö): kolme sekuntia vastaa noin kilometriä. Siksi viisi sekuntia vastaa noin $1{,}7\,\text{km}$. Valo kulkisi tämän matkan ajassa $$\begin{aligned} &1715\,\text{m} \\ &: (3{,}0 \cdot 10^{8}\,\text{m/s}) \\ &\approx 6\,\mu\text{s} \end{aligned}$$. Se on hyvin pieni aika viiveeseen $5{,}0\,\text{s}$ verrattuna.
 
 ## fy1-5-L3-01
-**Annettu:** $s_0 = 119{,}0\,\text{AU}$ hetkellä $t = 0$ (5. marraskuuta 2018), $v = 15{,}341\,\text{km/s}$, $s = 150\,\text{AU}$, $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$, $1\,\text{vrk} = 86\,400\,\text{s}$
-**Kysytty:** aika $t$ vuorokausina, kun luotain on etäisyydellä $150\,\text{AU}$
-**Periaate:** Nopeus oletetaan vakioksi. Siksi tasaisen liikkeen malli $s = s_0 + vt$ pätee. Tulos on mallin arvo. Auringon vetovoima hidastaa luotainta hieman, joten todellinen aika on vähän pidempi.
+**Annettu:** $s_0 = 40{,}0\,\text{AU}$ hetkellä $t = 0$, $s = 60{,}0\,\text{AU}$, $v = 12{,}0\,\text{km/s}$, $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$, $1\,\text{a} = 31\,557\,600\,\text{s}$
+**Kysytty:** aika $t$ vuosina, kun luotain on etäisyydellä $60{,}0\,\text{AU}$
+**Periaate:** Nopeus oletetaan vakioksi, joten tasaisen liikkeen malli $s = s_0 + vt$ pätee. Tulos on mallin arvo. Oikea luotain ei kulje täsmälleen vakionopeudella, koska Auringon vetovoima hidastaa sitä hieman.
 **Kaava:** $$\begin{aligned} \Delta s &= s - s_0 \\ v &= \dfrac{\Delta s}{t} \\ vt &= s - s_0 \\ t &= \dfrac{s - s_0}{v} \end{aligned}$$
-**Muunnokset:** Muunnetaan nopeus yksikköön tähtitieteellistä yksikköä vuorokaudessa (AU/vrk). Sijoitetaan $1\,\text{km} = \tfrac{1}{149\,597\,870{,}7}\,\text{AU}$ ja $1\,\text{s} = \tfrac{1}{86\,400}\,\text{vrk}$: $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} = \dfrac{15{,}341 \cdot \tfrac{1}{149\,597\,870{,}7}\,\text{AU}}{\tfrac{1}{86\,400}\,\text{vrk}} = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
-**Sijoitus:** $t = \dfrac{150\,\text{AU} - 119{,}0\,\text{AU}}{0{,}0088602\,\text{AU/vrk}} = \dfrac{31{,}0\,\text{AU}}{0{,}0088602\,\text{AU/vrk}} = 3498{,}8\,\text{vrk}$
-**Vastaus:** $3{,}50 \cdot 10^{3}\,\text{vrk}$ eli noin $3500\,\text{vrk}$, kolme merkitsevää numeroa. Arvo $150\,\text{AU}$ on tarkka raja-arvo. Erotus $31{,}0\,\text{AU}$ on kolmen numeron tarkkuudella.
-**Järkevyys:** Vauhti on noin $3{,}2\,\text{AU}$ vuodessa. Siksi $31{,}0\,\text{AU}$ vie noin $31{,}0 : 3{,}2 \approx 9{,}7$ vuotta. Tulos $3500\,\text{vrk} \approx 9{,}6$ vuotta sopii tähän. Ajankohta on kesäkuu 2028. Malli ja havainto täsmäävät noin $1\,\text{AU}$:n tarkkuudella (katso esimerkki). Matka $1\,\text{AU}$ vastaa noin $110\,\text{vrk}$:n eroa ajankohdassa. Siksi ajankohta on suuntaa antava.
+**Muunnokset:** Matka $\Delta s = 60{,}0\,\text{AU} - 40{,}0\,\text{AU} = 20{,}0\,\text{AU}$. Sijoitetaan $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$: $\Delta s = 20{,}0 \cdot 149\,597\,870{,}7\,\text{km} = 2{,}9920 \cdot 10^{9}\,\text{km}$. Nopeus on jo yksikössä km/s. Siksi aika saadaan sekunteina, ja se muunnetaan lopuksi vuosiksi.
+**Sijoitus:** $t = \dfrac{2{,}9920 \cdot 10^{9}\,\text{km}}{12{,}0\,\text{km/s}} = 2{,}4933 \cdot 10^{8}\,\text{s} = \dfrac{2{,}4933 \cdot 10^{8}\,\text{s}}{31\,557\,600\,\text{s/a}} = 7{,}90\,\text{a}$
+**Vastaus:** $7{,}90\,\text{a}$ eli noin $7{,}90$ vuotta, kolme merkitsevää numeroa. Etäisyydet $40{,}0\,\text{AU}$ ja $60{,}0\,\text{AU}$ sekä nopeus $12{,}0\,\text{km/s}$ on annettu kolmen numeron tarkkuudella.
+**Järkevyys:** Yhdessä vuodessa luotain kulkee noin $12\,\text{km/s} \cdot 3{,}16 \cdot 10^{7}\,\text{s} \approx 3{,}8 \cdot 10^{8}\,\text{km} \approx 2{,}5\,\text{AU}$. Matka $20{,}0\,\text{AU}$ vie siis noin $20{,}0 : 2{,}5 = 8$ vuotta, mikä sopii tulokseen $7{,}9\,\text{a}$.
 
 ## fy1-5-L3-02
 **Annettu:** etäisyys $d = 150\,\text{AU}$, signaalin nopeus $c = 299\,792\,458\,\text{m/s}$, $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$

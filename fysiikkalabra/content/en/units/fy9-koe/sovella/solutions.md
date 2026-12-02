@@ -59,115 +59,106 @@
 ## fy9-koe-s2
 
 ### a)
-**Find:** why the time of ten periods is measured and not of one
-**Principle:** In hand timing the starting and stopping of the watch are late or early by the reaction time. The error arises at the start and at the end, not in every period.
-**Model answer:** The uncertainty of hand timing is about $0.2\,\text{s}$, which is as much as $20\,\%$ of one period of about $1\,\text{s}$. When the time of ten periods is measured, the same uncertainty is shared by ten periods: the uncertainty of the period is about $0.02\,\text{s}$ and the relative uncertainty a tenth. In addition, in a long time it is easier to notice if the watch was started at the wrong moment.
+**Find:** why a constantan wire was chosen for the measurement and not a copper wire
+**Principle:** The resistance of a wire $R = \rho\,\tfrac{L}{A}$ is the greater, the greater the resistivity $\rho$ of the material. The resistance to be measured must be clearly greater than the contact resistance and the resolution of the meters.
+**Model answer:** The resistivity of constantan is about $5\cdot 10^{-7}\,\Omega\cdot\text{m}$, about 30 times that of copper ($\approx 1.7\cdot 10^{-8}\,\Omega\cdot\text{m}$). A wire of the same thickness and $0.2$–$1.2\,\text{m}$ long therefore has a resistance of a few ohms when made of constantan, but only about $0.02$–$0.1\,\Omega$ when made of copper. The resistance of a copper wire would be lost in the contact resistance of the clips and leads and in the resolution of the meters. In addition, the resistivity of constantan changes very little with temperature, so the heating caused by the current does not change the readings. The resistivity of copper, in contrast, increases as the temperature rises.
 
 ### b)
 **Find:** a graph whose points lie on a straight line, and a line fitted to it
-**Graph:** For small displacements the period of a pendulum is $T = 2\pi\sqrt{\tfrac{l}{g}}$, so $T^2 = \tfrac{4\pi^2}{g}\,l$: the square of the period is proportional to the length of the pendulum. So $T^2$ is chosen for the vertical axis and $L$ for the horizontal axis. From the table first $T = \tfrac{t_{10}}{10}$ and then $T^2$ are calculated: for example $L = 0.200\,\text{m}$, $T = 0.933\,\text{s}$, $T^2 = 0.870\,\text{s}^2$ and $L = 0.950\,\text{m}$, $T = 1.972\,\text{s}$, $T^2 = 3.889\,\text{s}^2$.
+**Graph:** The resistance of a uniform wire is $R = \rho\,\tfrac{L}{A}$. When the material ($\rho$) and the cross-sectional area ($A$) stay the same, $R$ is proportional to the length $L$ and the graph is a straight line. So $R$ (unit $\Omega$) is chosen for the vertical axis and $L$ (unit $\text{m}$) for the horizontal axis. The six points are marked with the values of the table, for example $(0.200\,\text{m};\ 0.91\,\Omega)$ and $(1.200\,\text{m};\ 3.38\,\Omega)$.
 
-<svg data-fig="fy9-koe-s2-graph" viewBox="0 0 600 430" role="img" aria-label="Graph: the square of the period T² in square seconds as a function of the length L of the string in metres. Six measured points at the lengths 0.200–0.950 m rise in a straight line. A straight line fitted to the points crosses the vertical axis a little above the origin, at about 0.06 s². Two points read from the line are marked with dashed lines: (0.100 m; 0.46 s²) and (0.900 m; 3.68 s²). The slope is about 4.03 s²/m." style="max-width:100%;font-size:24px">
-  <line x1="129" y1="380" x2="129" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="168" y1="380" x2="168" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="207" y1="380" x2="207" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="246" y1="380" x2="246" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+<svg data-fig="fy9-koe-s2-graph" viewBox="0 0 600 430" role="img" aria-label="Graph: the resistance R of the wire in ohms as a function of the length L of the wire in metres. Six measured points at the lengths 0.200–1.200 m rise in a straight line. A straight line fitted to the points crosses the vertical axis above the origin, at about 0.4 Ω. Two points read from the line are marked with dashed lines: (0.200 m; 0.91 Ω) and (1.000 m; 2.90 Ω). The slope is about 2.49 Ω/m." style="max-width:100%;font-size:24px">
+  <line x1="155" y1="380" x2="155" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="220" y1="380" x2="220" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="285" y1="380" x2="285" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="324" y1="380" x2="324" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="363" y1="380" x2="363" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="402" y1="380" x2="402" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="441" y1="380" x2="441" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="350" y1="380" x2="350" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="415" y1="380" x2="415" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="480" y1="380" x2="480" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="344.5" x2="480" y2="344.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="309" x2="480" y2="309" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="273.5" x2="480" y2="273.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="238" x2="480" y2="238" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="202" x2="480" y2="202" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="166.5" x2="480" y2="166.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="131" x2="480" y2="131" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="95.5" x2="480" y2="95.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="340" x2="480" y2="340" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="300" x2="480" y2="300" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="260" x2="480" y2="260" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="220" x2="480" y2="220" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="180" x2="480" y2="180" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="140" x2="480" y2="140" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="100" x2="480" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="90" y1="60" x2="480" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="89" y1="380" x2="494" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M506,380 L493,386 L493,374 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="90" y1="381" x2="90" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M90,34 L96,47 L84,47 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <line x1="129" y1="380" x2="129" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="168" y1="380" x2="168" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="145.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.2$</div></foreignObject>
-  <line x1="207" y1="380" x2="207" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="246" y1="380" x2="246" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="223.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.4$</div></foreignObject>
+  <line x1="155" y1="380" x2="155" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="132.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.2$</div></foreignObject>
+  <line x1="220" y1="380" x2="220" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="197.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.4$</div></foreignObject>
   <line x1="285" y1="380" x2="285" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="324" y1="380" x2="324" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="301.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.6$</div></foreignObject>
-  <line x1="363" y1="380" x2="363" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="402" y1="380" x2="402" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="379.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.8$</div></foreignObject>
-  <line x1="441" y1="380" x2="441" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="262.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.6$</div></foreignObject>
+  <line x1="350" y1="380" x2="350" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="327.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0.8$</div></foreignObject>
+  <line x1="415" y1="380" x2="415" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="392.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1.0$</div></foreignObject>
   <line x1="480" y1="380" x2="480" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="457.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1.0$</div></foreignObject>
-  <line x1="83" y1="344.5" x2="90" y2="344.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="83" y1="309" x2="90" y2="309" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="58" y="294.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
-  <line x1="83" y1="273.5" x2="90" y2="273.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="83" y1="238" x2="90" y2="238" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="58" y="223.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
-  <line x1="83" y1="202" x2="90" y2="202" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="83" y1="166.5" x2="90" y2="166.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="58" y="152" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$3$</div></foreignObject>
-  <line x1="83" y1="131" x2="90" y2="131" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="83" y1="95.5" x2="90" y2="95.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="58" y="81" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$4$</div></foreignObject>
+  <foreignObject x="457.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1.2$</div></foreignObject>
+  <line x1="83" y1="340" x2="90" y2="340" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="83" y1="300" x2="90" y2="300" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="58" y="285.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="83" y1="260" x2="90" y2="260" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="83" y1="220" x2="90" y2="220" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="58" y="205.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="83" y1="180" x2="90" y2="180" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="83" y1="140" x2="90" y2="140" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="58" y="125.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$3$</div></foreignObject>
+  <line x1="83" y1="100" x2="90" y2="100" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="83" y1="60" x2="90" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="58" y="45.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$4$</div></foreignObject>
   <foreignObject x="60" y="385.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="512" y="365.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$L\ (\text{m})$</div></foreignObject>
-  <foreignObject x="80" y="3.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T^2\ (\text{s}^2)$</div></foreignObject>
-  <polyline points="90,375.5 480,89.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <line x1="129" y1="347" x2="129" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="90" y1="347" x2="129" y2="347" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <circle cx="129" cy="347" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="441" y1="118" x2="441" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="90" y1="118" x2="441" y2="118" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <circle cx="441" cy="118" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="168" cy="318" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="226.5" cy="276" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="285" cy="232" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="343.5" cy="188.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="402" cy="147.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="460.5" cy="103.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="143" y="346.5" width="188" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0.100\,\text{m};\ 0.46\,\text{s}^2)$</span></div></foreignObject>
-  <foreignObject x="239" y="76" width="188" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0.900\,\text{m};\ 3.68\,\text{s}^2)$</span></div></foreignObject>
-  <foreignObject x="305.5" y="259" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 4.03\,\tfrac{\text{s}^2}{\text{m}}$</span></div></foreignObject>
+  <foreignObject x="80" y="3.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R\ (\Omega)$</div></foreignObject>
+  <polyline points="90,347.5 480,108.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="155" y1="307" x2="155" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="90" y1="307" x2="155" y2="307" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="155" cy="307" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="415" y1="148" x2="415" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="90" y1="148" x2="415" y2="148" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="415" cy="148" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="155" cy="307" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="220" cy="269.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="285" cy="225.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="350" cy="189" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="415" cy="146.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="480" cy="109.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="169" y="332" width="178" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0.200\,\text{m};\ 0.91\,\Omega)$</span></div></foreignObject>
+  <foreignObject x="223" y="106" width="178" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(1.000\,\text{m};\ 2.90\,\Omega)$</span></div></foreignObject>
+  <foreignObject x="242" y="285.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 2.49\,\tfrac{\Omega}{\text{m}}$</span></div></foreignObject>
 </svg>
 
-**Model answer:** The points lie on a straight line, so $T^2$ depends linearly on the length, as the pendulum model predicts. The line is fitted between the points and not forced through the origin, because it is not certain that the measured $L$ is the true length of the pendulum. The line crosses the vertical axis a little above the origin. With a graphing program the fit is $T^2 \approx 4.03\,\tfrac{\text{s}^2}{\text{m}} \cdot L + 0.062\,\text{s}^2$.
+**Model answer:** The points lie on a straight line, so $R$ depends linearly on the length, as the model predicts. The line is fitted between the points so that there are points on both sides of it. It is not forced through the origin, because the data does not require it: the line crosses the vertical axis above the origin. With a graphing program the fit is $R \approx 2.49\,\tfrac{\Omega}{\text{m}} \cdot L + 0.41\,\Omega$.
 
 ### c)
-**Given:** the line fitted in part b, $T^2$ as a function of the length $L$
-**Find:** the free-fall acceleration $g$
-**Principle:** By the pendulum model $T^2 = \tfrac{4\pi^2}{g}\,l$, so the slope of the line is $\tfrac{4\pi^2}{g}$. The slope is read from the fitted line and not from single points, because the line gathers the information of all the measurements.
-**Reading the graph:** Two points far apart are read from the line: $(0.100\,\text{m};\ 0.46\,\text{s}^2)$ and $(0.900\,\text{m};\ 3.68\,\text{s}^2)$. The slope is $k = \tfrac{\Delta (T^2)}{\Delta L}$.
-**Formula:** $k = \dfrac{4\pi^2}{g}$, so $g = \dfrac{4\pi^2}{k}$
-**Conversions:** None needed: the lengths are in metres and the times in seconds, so $k$ is in the unit $\tfrac{\text{s}^2}{\text{m}}$ and $g$ in the unit $\text{m/s}^2$.
-**Substitution:** $k = \dfrac{3.68\,\text{s}^2 - 0.46\,\text{s}^2}{0.900\,\text{m} - 0.100\,\text{m}} = \dfrac{3.22\,\text{s}^2}{0.800\,\text{m}} = 4.025\,\tfrac{\text{s}^2}{\text{m}}$ and $g = \dfrac{4\pi^2}{4.025\,\text{s}^2/\text{m}} = 9.808\,\text{m/s}^2$
-**Answer:** $g \approx 9.8\,\text{m/s}^2$, two significant figures, because the value $0.46\,\text{s}^2$ read from the line has two digits.
-**Reasonableness:** The result is close to the value $9.81\,\text{m/s}^2$ (the difference is smaller than the reading uncertainty). The uncertainty of reading the graph, about $\pm 0.05\,\text{s}^2$ at each point, changes the result by at most about $\pm 0.3\,\text{m/s}^2$.
+**Given:** the line fitted in part b, $R$ as a function of the length $L$; the diameter $d = 0.50\,\text{mm}$
+**Find:** the resistivity $\rho$ of the wire
+**Principle:** By the model $R = \rho\,\tfrac{L}{A}$ the slope of the line is $k = \tfrac{\rho}{A}$. The slope is read from the fitted line and not from single points, because the line collects the information of all the measurements.
+**Reading the graph:** Two points far apart are read from the line: $(0.200\,\text{m};\ 0.91\,\Omega)$ and $(1.000\,\text{m};\ 2.90\,\Omega)$. The slope is $k = \tfrac{\Delta R}{\Delta L}$.
+**Formula:** $k = \dfrac{\rho}{A}$, so $\rho = kA$, and with the area of a circular cross-section $A = \dfrac{\pi d^2}{4}$ we get $\rho = k\,\dfrac{\pi d^2}{4}$
+**Conversions:** $d = 0.50\,\text{mm} = 0.50\cdot 10^{-3}\,\text{m}$, so $A = \dfrac{\pi\,(0.50\cdot 10^{-3}\,\text{m})^2}{4} = 1.963\cdot 10^{-7}\,\text{m}^2$.
+**Substitution:** $k = \dfrac{2.90\,\Omega - 0.91\,\Omega}{1.000\,\text{m} - 0.200\,\text{m}} = \dfrac{1.99\,\Omega}{0.800\,\text{m}} = 2.49\,\tfrac{\Omega}{\text{m}}$ and $\rho = 2.49\,\tfrac{\Omega}{\text{m}} \cdot 1.963\cdot 10^{-7}\,\text{m}^2 = 4.89\cdot 10^{-7}\,\Omega\cdot\text{m}$
+**Answer:** $\rho \approx 4.9\cdot 10^{-7}\,\Omega\cdot\text{m}$, two significant figures, because the diameter is given with two. Unit: $\tfrac{\Omega}{\text{m}}\cdot\text{m}^2 = \Omega\cdot\text{m}$.
+**Reasonableness:** The result is close to the constantan value $5.0\cdot 10^{-7}\,\Omega\cdot\text{m}$ in the table of the chapter *Resistance and Ohm's law*: the difference is about $2\,\%$, which fits within the uncertainty of reading the graph. The order of magnitude suits an alloy: it is many times the value for copper.
 
 ### d)
 **Find:** why the line does not pass through the origin and whether it affects the result of part c
-**Principle:** In the model $l$ is the length of the pendulum from the point of suspension to the centre of mass of the bob. If $L$ differs from it by a constant amount, the line shifts but its slope does not change.
-**Model answer:** The line crosses the vertical axis at about $0.06\,\text{s}^2$, and extended it crosses the $L$ axis at about $L \approx -1.5\,\text{cm}$. The reason is the way of measuring: $L$ was measured to the top of the bob, but the length of the pendulum reaches to the centre of the bob. So every length is too short by the radius of the bob, about $1.5\,\text{cm}$. The error is systematic and equal in every measurement, so it shifts all the points equally to the left. The slope does not change, so the result of part c is reliable. If $g$ were calculated from a single point with the formula $g = \tfrac{4\pi^2 L}{T^2}$, the result would be too small: with the shortest string about $9.1\,\text{m/s}^2$. Using the slope removes this error.
+**Principle:** The contact resistance $R_0$ of the clips and leads is in series with the wire, so the measured resistance is $R = R_0 + \rho\,\tfrac{L}{A}$. The constant $R_0$ shifts the line but does not change its slope.
+**Model answer:** The line crosses the $R$ axis at about $0.4\,\Omega$, although the resistance of a short wire should approach zero. The reason is the set-up: the contacts of the clips and the connecting leads add the same resistance to every reading. The error is systematic and equal in every measurement, so it raises all the points by the same amount. The slope does not change, so the result of part c is reliable. If $\rho$ were calculated from a single ratio $\rho = \tfrac{RA}{L}$, the result would be too large: with the shortest wire about $8.9\cdot 10^{-7}\,\Omega\cdot\text{m}$. Using the slope removes this error.
 
 ### Yleisiä virheitä
-- $T$ is plotted as a function of the length $L$ and a straight line is fitted to the points, although the points lie on a curve.
-- $t_{10}$ is squared and divided only by ten instead of a hundred, so $T^2$ is ten times too large.
-- The line is forced through the origin, which changes the slope and $g$.
-- The slope is calculated from two neighbouring measured points or read from one point by dividing $T^2 : L$.
+- The cross-sectional area is taken as $\pi d^2$ or $\pi d$, or the diameter is not converted from millimetres to metres, so the result is of the wrong order of magnitude.
+- The line is forced through the origin, which changes the slope and $\rho$.
+- The slope is calculated from two neighbouring measured points or read from one point by dividing $R : L$.
+- The slope $k$ and the resistivity $\rho$ are confused: $\rho = k$ without the cross-sectional area.
 - In part d the offset is explained by random errors, although all the points have shifted in the same direction.
 
 ### Hyväksytään myös
-- In part b the graph $(T^2, L)$, that is the axes the other way round: then the slope is $\tfrac{g}{4\pi^2}$ and $g = 4\pi^2 k$.
-- In part c the slope $4.03\,\tfrac{\text{s}^2}{\text{m}}$ of the program's fit; results of $9.6$–$10.0\,\text{m/s}^2$ are accepted when the reading is shown.
+- In part b the graph $(R, L)$, that is the axes the other way round: then the slope is $\tfrac{A}{\rho}$ and $\rho = \tfrac{A}{k}$.
+- In part c the slope $2.49\,\tfrac{\Omega}{\text{m}}$ of the program's fit; results of $4.7$–$5.1\cdot 10^{-7}\,\Omega\cdot\text{m}$ are accepted when the reading is shown.
 
 ## fy9-koe-s3
 

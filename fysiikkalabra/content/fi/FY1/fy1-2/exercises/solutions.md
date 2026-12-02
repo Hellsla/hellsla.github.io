@@ -9,24 +9,25 @@
 **Järkevyys:** Millimetri on tuhat kertaa suurempi yksikkö kuin mikrometri, joten lukuarvon on pienennyttävä tuhannesosaan: 82:sta 0,082:een. Hius on hieman alle kymmenesosamillimetrin paksuinen, mikä sopii kokemukseen.
 
 ## fy1-2-L1-02
-**Annettu:** Maan ja Kuun etäisyys $s = 384\,400\,\text{km}$; $1\,\text{Mm} = 10^{6}\,\text{m}$
+**Annettu:** Maan ja Kuun etäisyys $s = 3{,}844\cdot10^{5}\,\text{km}$; $1\,\text{Mm} = 10^{6}\,\text{m}$
 **Kysytty:** etäisyys $s$ megametreinä
 **Periaate:** Etäisyys on sama riippumatta yksiköstä. Etuliite mega on $10^{6}$ ja etuliite kilo $10^{3}$, joten $1\,\text{Mm} = 10^{3}\,\text{km}$.
 **Kaava:** $$\begin{aligned} 1\,\text{km} &= 10^{-3}\,\text{Mm} \end{aligned}$$
-**Muunnokset:** Megametri on tuhat kilometriä, joten kilometri on tuhannesosa megametristä. Kilometrin paikalle kirjoitetaan $10^{-3}\,\text{Mm}$.
-**Sijoitus:** $s = 384\,400\,\text{km} = 384\,400\cdot 10^{-3}\,\text{Mm} = 384{,}4\,\text{Mm}$
-**Vastaus:** $384{,}4\,\text{Mm}$. Loppunolliin päättyvänä kokonaislukuna annettu $384\,400\,\text{km}$ on tämän kirjan tehtävissä tarkka arvo, ja $1\,\text{km} = 10^{-3}\,\text{Mm}$ on tarkka, joten lukuarvo vain jaetaan tuhannella eikä tulosta pyöristetä.
-**Järkevyys:** Megametri on tuhat kilometriä, ja $384\,400\,\text{km}$ on noin $400\,000\,\text{km}$, joten tulos on noin $400\,\text{Mm}$. Etäisyys on kymmenpotenssien $10^{8}\,\text{m} = 100\,\text{Mm}$ ja $10^{9}\,\text{m} = 1000\,\text{Mm}$ välissä, kuten pitääkin.
+**Muunnokset:** Megametri on tuhat kilometriä, joten kilometri on tuhannesosa megametristä. Koska $10^{3}\,\text{km} = 1\,\text{Mm}$, on $1\,\text{km} = 1\,\text{Mm} : 10^{3} = 10^{-3}\,\text{Mm}$. Kilometrin paikalle kirjoitetaan $10^{-3}\,\text{Mm}$.
+**Sijoitus:** $s = 3{,}844\cdot10^{5}\,\text{km} = 3{,}844\cdot10^{5}\cdot 10^{-3}\,\text{Mm} = 384{,}4\,\text{Mm}$
+**Vastaus:** $384{,}4\,\text{Mm}$, neljä merkitsevää numeroa kuten annetussa arvossa $3{,}844\cdot10^{5}\,\text{km}$. Muunnoskerroin $1\,\text{km} = 10^{-3}\,\text{Mm}$ on tarkka, joten muunnos ei muuta tarkkuutta: lukuarvo kerrotaan tuhannesosalla eikä tulosta pyöristetä.
+**Järkevyys:** Megametri on tuhat kilometriä, ja $3{,}844\cdot10^{5}\,\text{km}$ on noin $4\cdot10^{5}\,\text{km}$, joten tulos on noin $400\,\text{Mm}$. Etäisyys on kymmenpotenssien $10^{8}\,\text{m} = 100\,\text{Mm}$ ja $10^{9}\,\text{m} = 1000\,\text{Mm}$ välissä, kuten pitääkin.
 
 ## fy1-2-L1-03
-**Annettu:** pituus $l = 1{,}85\,\text{m}$ (kolme merkitsevää numeroa), leveys $w = 0{,}92\,\text{m}$ (kaksi merkitsevää numeroa)
+**Annettu:** pituus $l = 2{,}35\,\text{m}$ (kolme merkitsevää numeroa), leveys $w = 0{,}80\,\text{m}$ (kaksi merkitsevää numeroa, loppunolla on merkitsevä)
 **Kysytty:** pinta-ala $A$ neliömetreinä
 **Periaate:** Suorakulmion ala on sivujen tulo. Tulon merkitsevien numeroiden määrä on sama kuin epätarkimman tekijän: tulosta ei voi ilmoittaa tarkemmin kuin mittaustulos, jonka tarkkuus on pienin.
 **Kaava:** $$\begin{aligned} A &= l\,w \end{aligned}$$
 **Muunnokset:** Ei tarvita: kumpikin sivu on jo metreinä, joten ala tulee yksikössä $\text{m}\cdot\text{m} = \text{m}^2$.
-**Sijoitus:** $A = 1{,}85\,\text{m}\cdot 0{,}92\,\text{m} = 1{,}702\,\text{m}^2$
-**Vastaus:** $1{,}7\,\text{m}^2$, kaksi merkitsevää numeroa, koska leveys $0{,}92\,\text{m}$ on epätarkin tieto.
-**Järkevyys:** Pyöristetyillä luvuilla $2\,\text{m}\cdot 1\,\text{m} = 2\,\text{m}^2$, ja tulos 1,7 on hieman pienempi, koska kumpikin sivu pyöristettiin ylöspäin. Neliömetri on pinta-alan yksikkö, kuten pitää.
+**Sijoitus:** $A = 2{,}35\,\text{m}\cdot 0{,}80\,\text{m} = 1{,}88\,\text{m}^2$
+**Vastaus:** $1{,}9\,\text{m}^2$, kaksi merkitsevää numeroa, koska leveys $0{,}80\,\text{m}$ on epätarkin tieto. Leveyden loppunolla on merkitsevä: se kertoo, että leveys on mitattu sadasosametrin tarkkuudella.
+**Järkevyys:** Pyöristetyillä luvuilla $2\,\text{m}\cdot 0{,}8\,\text{m} = 1{,}6\,\text{m}^2$ ja $2{,}4\,\text{m}\cdot 0{,}8\,\text{m} = 1{,}92\,\text{m}^2$. Tulos $1{,}9\,\text{m}^2$ on näiden välissä, kuten pitää. Neliömetri on pinta-alan yksikkö.
+
 
 ## fy1-2-L1-04
 **Annettu:** kuva, jossa alumiinitanko on viivaimen vieressä ja tangon päät ovat viivaimen asteikon kohdalla
@@ -137,7 +138,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Järkevyys:** Omenan massa on tavallisesti noin $150\,\text{g}$ eli noin $0{,}15\,\text{kg}$, ja arvot ovat lähellä toisiaan. Keskiarvo $154{,}9\,\text{g}$ on lukujen $147{,}9$ ja $160{,}8$ välissä, kuten keskiarvon pitää.
 
 ## fy1-2-L2-07
-**Annettu:** virtaama $q = 0{,}20\,\textsf{l}/\text{s}$ ja ämpärin tilavuus $V = 12\,\textsf{l}$; oppilaan tulos $t = qV = 2{,}4$ sekuntia
+**Annettu:** virtaama $q = 0{,}20\,\textsf{l}/\text{s}$ ja tyhjän ämpärin tilavuus $V = 12\,\textsf{l}$; oppilaan tulos $t = qV = 2{,}4$ sekuntia
 **Kysytty:** oppilaan virhe ja oikea täyttöaika $t$ minuutteina
 **Periaate:** Aikaa laskettaessa tuloksen yksikön on oltava aikayksikkö. Virtaama kertoo, montako litraa tulee sekunnissa, joten kaavan on oltava $V = qt$.
 **Kaava:** $$\begin{aligned} V &= qt \\ t &= \dfrac{V}{q} \end{aligned}$$
@@ -148,7 +149,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 
 ## fy1-2-L3-01
 **Annettu:** $c = 2{,}998\cdot10^{5}\,\text{km/s}$, $1\,\text{a} = 3{,}156\cdot10^{7}\,\text{s}$, $1\,\text{AU} = 1{,}496\cdot10^{8}\,\text{km}$
-**Kysytty:** yhden valovuoden pituus $L$ astronomisina yksikköinä
+**Kysytty:** a) yhden valovuoden pituus $L$ astronomisina yksikköinä; b) väitteen "$142\,\text{AU}$ on lähes valovuosi" arviointi
 **Periaate:** Valovuosi on pituusyksikkö, ei aikayksikkö: se on matka, jonka valo kulkee tyhjiössä vuodessa. Valo etenee tasaisella nopeudella, joten annettu kaava $s = ct$ antaa matkan kilometreinä, ja sen jälkeen matka jaetaan AU:n pituudella.
 **Kaava:** $$\begin{aligned} L &= c\,t \end{aligned}$$
 **Muunnokset:** $t = 1\,\text{a} = 3{,}156\cdot10^{7}\,\text{s}$ on jo sekunteina. Astronomisina yksikköinä matka saadaan, kun lasketaan, montako AU:ta ($1{,}496\cdot10^{8}\,\text{km}$) siihen mahtuu.
@@ -156,15 +157,33 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Vastaus:** $63\,250\,\text{AU}$, kirjoitettuna $6{,}325\cdot10^{4}\,\text{AU}$, neljä merkitsevää numeroa kuten lähtöarvoissa.
 **Järkevyys:** Valo kulkee yhden AU:n 8,3 minuutissa, ja vuodessa on noin $525\,600$ minuuttia. Suhde $525\,600 : 8{,}3 \approx 63\,000$ vahvistaa tuloksen.
 
+**Mallivastaus b):** Valovuoden pituus on $63\,250\,\text{AU}$, joten $142\,\text{AU}$ on $\dfrac{142}{63\,250} = 0{,}00225$, eli $0{,}225\,\%$ valovuodesta, eli noin yksi $445$:stä osasta. Väite ei pidä paikkaansa. Luku $142$ tuntuu suurelta, koska AU on pieni yksikkö valovuoteen verrattuna: vertailu on tehtävä samassa yksikössä, ei pelkkiä lukuarvoja vertaamalla.
+
+**Itsearviointi b):** Vastauksessani
+
+- vertaan matkoja samassa yksikössä ($\text{AU}$)
+- saan osuudeksi noin $0{,}225\,\%$
+- totean, että väite on väärä, ja selitän, että suuri lukuarvo johtuu pienestä yksiköstä.
+
+
 ## fy1-2-L3-02
 **Annettu:** näytön leveys $W = 1920\,\text{px}$ (tarkka luku); Kuun halkaisija $D = 3474\,\text{km} = 1\,\text{px}$; matka $a = 30{,}07\,\text{AU}$; $1\,\text{AU} = 1{,}496\cdot10^{8}\,\text{km}$
-**Kysytty:** kuinka moninkertainen matka on kuvassa yhden näytön leveyteen verrattuna, suhde $N$
+**Kysytty:** a) kuinka moninkertainen matka on kuvassa yhden näytön leveyteen verrattuna, suhde $N$; b) väitteen "vieritys kestää alle minuutin" arviointi
 **Periaate:** Kuva on mittakaavassa, joten kilometrit muuttuvat kuvapisteiksi jakamalla Kuun halkaisijalla. Suhde $N$ on kuvapisteiden määrä jaettuna yhden näytön leveydellä.
 **Kaava:** $$\begin{aligned} N &= \dfrac{a}{D}\cdot\dfrac{1\,\text{px}}{W} \end{aligned}$$
 **Muunnokset:** Matka kilometreinä: $a = 30{,}07\,\text{AU} = 30{,}07\cdot 1{,}496\cdot10^{8}\,\text{km} = 4{,}498\cdot10^{9}\,\text{km}$. Jokainen $3474\,\text{km}$ on yksi kuvapiste, joten kuvapisteitä on $$\begin{aligned} &4{,}498\cdot10^{9}\,\text{km} : 3474\,\text{km} \\ &= 1{,}295\cdot10^{6} \end{aligned}$$.
 **Sijoitus:** $N = \dfrac{1{,}295\cdot10^{6}\,\text{px}}{1920\,\text{px}} = 674{,}4$
 **Vastaus:** noin $674{,}4$-kertainen eli $674{,}4$ näytön leveyttä, neljä merkitsevää numeroa kuten tiedoissa $30{,}07\,\text{AU}$, $1{,}496\cdot10^{8}\,\text{km}$ ja $3474\,\text{km}$; näytön leveys $1920\,\text{px}$ on tarkka luku eikä rajoita.
 **Järkevyys:** Neptunus on noin 1,3 miljoonan kuvapisteen päässä, ja 1,3 miljoonaa jaettuna kahdella tuhannella on noin 650. Tulos on samaa suuruusluokkaa. Matkaa ei siis näe kuvassa yhdellä vilkaisulla, vaan sitä on vieritettävä satojen näytönleveyksien verran.
+
+**Mallivastaus b):** Jos näyttöä vieritetään yksi näytön leveys sekunnissa, $674{,}4$ näytön leveyttä vie $674{,}4\,\text{s} = 11{,}2\,\text{min}$. Väite "alle minuutti" on väärä: aikaa kuluu yli kymmenkertaisesti. Mittakaavakuva ei siis sovi etäisyyksien näkemiseen yhdellä silmäyksellä: kun Kuu on yksi kuvapiste, Aurinkokunnan koko ylittää näytön satoja kertoja, ja etäisyydet pitää käydä läpi osissa tai esittää pienemmässä mittakaavassa.
+
+**Itsearviointi b):** Vastauksessani
+
+- lasken vierityksen keston tuloksesta $674{,}4$ ja saan noin $11\,\text{min}$
+- totean, että väite alle minuutista on väärä
+- perustelen, että yhdelle näytölle ei saa mahtumaan sekä Kuun kokoa että Neptunuksen etäisyyttä.
+
 
 ## fy1-2-L3-03
 **Annettu:** etäisyys $d = 145\,\text{AU}$, $1\,\text{AU} = 1{,}496\cdot10^{8}\,\text{km}$, $c = 2{,}998\cdot10^{5}\,\text{km/s}$; komento menee perille ja vahvistus palaa heti
@@ -207,9 +226,9 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Järkevyys:** Valo kulkee noin $3\cdot10^{8}\,\text{m}$ sekunnissa ja Kuun etäisyys on noin $4\cdot10^{8}\,\text{m}$, joten kulkuaika on hieman yli sekunnin. Tulos täsmää.
 
 ## fy1-2-L2-08
-**Annettu:** BIPM:n sivut: vuodesta 1889 kilogramma oli platina-iridiumista valmistetun kansainvälisen vertailukappaleen massa; vuoden 2018 päätöksestä lähtien se määritellään Planckin vakion $h$ kiinnitetyn lukuarvon avulla. Kansallisten vertailukappaleiden massojen ero kansainväliseen oli vuosien 1989–1991 tarkistuksessa mediaaniltaan noin $25\,\mu\text{g}$. Kohdan b) muutos $\Delta m = 1\,\text{mg}$ ja massa $m = 1\,\text{kg}$.
+**Annettu:** BIPM:n sivut: vuodesta 1889 kilogramma oli platina-iridiumista valmistetun kansainvälisen vertailukappaleen massa; vuoden 2018 päätöksestä lähtien se määritellään Planckin vakion $h$ kiinnitetyn lukuarvon avulla. Kansallisten vertailukappaleiden massojen ero kansainväliseen oli vuosien 1989–1991 tarkistuksessa mediaaniltaan noin $25\,\mu\text{g}$. Tehtävässä annettu ero on BIPM:n sivun luku, jota ei tarvitse hakea. Kohdan b) muutos $\Delta m = 1\,\text{mg}$ ja massa $m = 1\,\text{kg}$.
 
-**Kysytty:** a) määritelmien vertailu ja muutoksen syy; b) suhteellinen muutos $\dfrac{\Delta m}{m}$ prosentteina ja vertailu havaittuun eroon; c) luonnonvakioon perustuvan määritelmän hyöty; d) onko mittaus virheetön
+**Kysytty:** a) määritelmien vertailu, muutoksen syy ja luonnonvakioon perustuvan määritelmän hyöty; b) suhteellinen muutos $\dfrac{\Delta m}{m}$ prosentteina ja vertailu havaittuun eroon
 
 **Periaate:** Yksikön määritelmä kertoo, mitä yksi kilogramma on. Suhteellinen muutos on muutos jaettuna alkuperäisellä arvolla, ja se voidaan laskea vasta, kun molemmat ovat samassa yksikössä.
 
@@ -218,6 +237,14 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 Uudessa määritelmässä Planckin vakiolle on päätetty tarkka lukuarvo $h = 6{,}626\,070\,15\cdot10^{-34}\,\text{J}\,\text{s}$, ja kilogramma seuraa siitä yhdessä metrin ja sekunnin määritelmien kanssa.
 
 Kappaleeseen perustuvasta määritelmästä luovuttiin, koska vertailuissa kansallisten kopioiden massat erkanivat kansainvälisen kappaleen massasta. Kukaan ei voinut tietää, mikä kappaleista muuttui, sillä määritelmän mukaan kansainvälisen kappaleen massa oli aina tasan $1\,\text{kg}$.
+
+Luonnonvakio on sama kaikkialla ja aina. Se ei voi kulua, likaantua, vahingoittua tai kadota kuten esine. Kun kilogramma perustuu Planckin vakioon, mikä tahansa riittävän hyvin varustettu laboratorio voi toteuttaa kilogramman itse, eikä sen tarvitse verrata punnuksiaan yhteen Ranskassa säilytettävään kappaleeseen. BIPM:n mukaan uusi määritelmä takaa massan yksikön pitkäaikaisen pysyvyyden ja on modernin tieteen kannalta hyödyllisempi.
+
+**Itsearviointi a):** Vastauksessani
+
+- kerron, että vanha kilogramma oli yhden esineen massa ja uusi määritelmä perustuu Planckin vakioon
+- selitän, että kopioiden massat erkanivat eikä kukaan tiennyt, mikä kappale muuttui
+- perustelen, että luonnonvakio on sama kaikkialla ja aina eikä voi kulua tai kadota.
 
 **Kaava:** $$\begin{aligned} \varepsilon &= \dfrac{\Delta m}{m} \cdot 100\,\% \end{aligned}$$
 
@@ -240,12 +267,14 @@ $$\begin{aligned}
 
 **Mallivastaus b):** Yhden milligramman muutos on $0{,}0001\,\%$ eli miljoonasosa massasta. Se on $40$ kertaa suurempi kuin vertailukappaleiden havaittu ero $25\,\mu\text{g}$, joka on vain $2{,}5\cdot10^{-6}\,\%$. Arkimittauksissa näin pienet erot eivät näy, mutta tarkimmissa mittauksissa ne ovat merkittäviä, ja ne ovat sitä suurempia, mitä kauemmin kappaleet muuttuvat.
 
-**Mallivastaus c):** Luonnonvakio on sama kaikkialla ja aina. Se ei voi kulua, likaantua, vahingoittua tai kadota kuten esine. Kun kilogramma perustuu Planckin vakioon, mikä tahansa riittävän hyvin varustettu laboratorio voi toteuttaa kilogramman itse, eikä sen tarvitse verrata punnuksiaan yhteen Ranskassa säilytettävään kappaleeseen. BIPM:n mukaan uusi määritelmä takaa massan yksikön pitkäaikaisen pysyvyyden ja on modernin tieteen kannalta hyödyllisempi.
-
-**Mallivastaus d):** Ei tarkoita. Määritelmä kertoo, mitä yksi kilogramma tarkalleen on, mutta jokaisessa mittauksessa on silti epävarmuutta. Vaa'an lukematarkkuus on rajallinen, vaaka on kalibroitu vain tietyllä tarkkuudella, ja mittaukseen vaikuttavat esimerkiksi lämpötila, ilmavirtaukset ja mittaajan tekemät valinnat.
-
-Täsmällinen määritelmä takaa, että eri maissa mitataan samaa suuretta samalla yksiköllä. Mittauksen tarkkuus riippuu kuitenkin mittalaitteesta ja mittaustavasta. Siksi tulokseen merkitään vain ne numerot, jotka mittaus oikeuttaa.
-
 **Vastaus:** Yhden milligramman muutos on $0{,}0001\,\%$ eli $10^{-4}\,\%$ massasta. Tulos on yhden merkitsevän numeron tarkkuudella, koska muutos $1\,\text{mg}$ on annettu yhdellä numerolla.
 
 **Järkevyys:** Kilogrammassa on miljoona milligrammaa, joten yksi milligramma on miljoonasosa. Prosentti on sadasosa, joten miljoonasosa on $\dfrac{100}{1\,000\,000}\,\% = 0{,}0001\,\%$.
+
+**Itsearviointi b):** Vastauksessani
+
+- muunnan massat samaan yksikköön ennen jakolaskua: $1\,\text{mg} = 10^{-6}\,\text{kg}$
+- saan muutokseksi $0{,}0001\,\%$
+- vertaan sitä havaittuun eroon $2{,}5\cdot10^{-6}\,\%$ ja totean muutoksen $40$-kertaiseksi.
+
+

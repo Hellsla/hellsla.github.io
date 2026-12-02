@@ -33,7 +33,6 @@ new p5((p) => {
     const l2 = p.createElement('label').parent(controls); lL = p.createSpan('').parent(l2); slL = p.createSlider(1, 4, 2, 0.5).parent(l2);
     const l3 = p.createElement('label').parent(controls); lX = p.createSpan('').parent(l3); slX = p.createSlider(-11, 11, 0, 0.1).parent(l3);
     const lk = p.createElement('label').parent(controls); cbNodal = p.createCheckbox('', false).parent(lk); p.createSpan(__('solmuviivat')).parent(lk);
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({

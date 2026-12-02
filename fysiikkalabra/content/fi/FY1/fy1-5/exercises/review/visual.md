@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 15b6140af100a90a
+CONTENT-HASH: a1917c605c177798
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] fy1-5-L3-01 (5-18), Järkevyys — "tulokseen $7{,}9\,\text{a}$" while the answer is now $7{,}90\,\text{a}$; use one precision ($7{,}90\,\text{a}$).
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- Delta (solutions.md, Vastaus $7{,}9 \to 7{,}90$): fy1-5-open-exercises-L3-1280-2 opened. The answer box, the Vastaus line and the aligned Sijoitus rows show $7{,}90\,\text{a}$ consistently; nothing clipped, the neighbouring 5-19 is intact.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

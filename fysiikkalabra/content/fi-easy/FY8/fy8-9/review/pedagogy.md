@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 10e59ab40e812232
-SCOPE: delta numbers,photo,teacher-figure,wording from 41902d2b8ee6b58a base b3ee786
+CONTENT-HASH: 8156f21ded820453
 
 ## Blocking
 (none)
@@ -9,7 +8,6 @@ SCOPE: delta numbers,photo,teacher-figure,wording from 41902d2b8ee6b58a base b3e
 (none)
 
 ## Checked
-- Geiger caption now says the pulse rate is proportional to activity after background subtraction: correct, and agrees with the Aktiivisuus paragraph and the later background-correction tasks.
-- "ionisoivista hiukkasista ja fotoneista" replaces "säteilykvanteista": correct term, within the lesson reading level (ionising radiation covers alpha, beta, gamma).
-- Worked example result 97,65 -> 97,6 MBq: 550 MBq · 0,17754 = 97,65 rounds to 97,6 with the three-digit convention of the lesson; no later stage uses the old digit.
-- No change to figures, inquiry or stages; the rest of the lesson stands as passed.
+- Diff: ln is now inline maths in all three places and the plainer sentence "Luonnollinen logaritmi kertoo, mihin potenssiin Neperin lukua ... pitää korottaa" replaces the pronoun "Se"; 2,718 is in LaTeX with a decimal comma.
+- The explanation still sits at first use of ln, one idea per paragraph, no step removed.
+- Hash at start and end: 8156f21ded820453.

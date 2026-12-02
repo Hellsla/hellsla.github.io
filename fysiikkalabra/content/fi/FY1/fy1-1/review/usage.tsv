@@ -26,3 +26,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-11-17T02:45Z	fy1-1	FY1	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	2	566333	30	5476	493571	67256	74795	14	49	21		0.3217	transcript	26c6a0945ce9
 2026-11-17T02:45Z	fy1-1	FY1	orchestrator	orchestrate	claude-opus-5-5		session	2	66321320	495	91007	65851776	378042	450045	234	23486	227		18.0168	transcript	5330c79528b5
 2026-11-17T02:45Z	fy1-1	FY1	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	2	1015234	34	8968	913662	92570	93639	16	77	22		0.5039	transcript	04c369416579
+2026-11-30T04:22Z	fy1-1	FY1	science-reviewer	review	claude-sonnet-5-5		batch/2	1	34978	4	652	27318	7004	10317	4	14	4		0.0295	transcript	39729bf957cf
+2026-11-30T04:22Z	fy1-1	FY1	pedagogy-reviewer	review	claude-sonnet-5-5		batch/2	1	54879	5	932	34628	19314	19578	4	18	6		0.0645	transcript	762f74f153a2
+2026-11-30T04:22Z	fy1-1	FY1	science-reviewer	review	claude-sonnet-5-5		batch/2	1	25618	3	654	14752	10209	10644	3	11	4		0.0350	transcript	0b216979ad2b
+2026-11-30T04:22Z	fy1-1	FY1	visual-editorial-reviewer	review	claude-sonnet-5-5		batch/2	1	170024	11	1766	143904	24343	24670	10	43	18		0.1073	transcript	ca98033dc906
+2026-11-30T04:22Z	fy1-1	FY1	visual-editorial-reviewer	review	claude-sonnet-5-5		batch/2	1	100789	7	1336	79470	19976	23668	6	24	10		0.0792	transcript	e53947447efa
+2026-11-30T04:22Z	fy1-1	FY1	visual-editorial-reviewer	review	claude-sonnet-5-5		batch/2	1	119465	8	1296	99042	19119	22808	7	24	10		0.0806	transcript	07888993ce8d
+2026-11-30T04:22Z	fy1-1	FY1	pedagogy-reviewer	review	claude-sonnet-5-5		batch/2	1	121490	7	1060	103624	16799	20184	7	38	8		0.0733	transcript	3f564e9b948f
+2026-11-30T04:22Z	fy1-1	FY1	science-reviewer	review	claude-sonnet-5-5		batch/2	1	36217	4	680	28096	7437	10730	4	15	4		0.0310	transcript	047c2a8b7ede
+2026-11-30T04:22Z	fy1-1	FY1	pedagogy-reviewer	review	claude-sonnet-5-5		batch/2	1	61267	4	851	44634	15778	19186	4	15	4		0.0569	transcript	91e883718569
+2026-11-30T04:22Z	fy1-1	FY1	orchestrator	orchestrate	claude-sonnet-5-5		session/2	1	4698975	76	12151	4606908	79840	92895	63	2992	54		1.3624	transcript	5ea21f7981a9

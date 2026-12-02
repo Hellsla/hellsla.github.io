@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: b407c9a6b098018a
+CONTENT-HASH: 74e2511dd79d83f7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: three new pysahdy blocks and a split of the worked example's knowns and question. (1) Ice: lower friction gives lower deceleration, a longer stopping time and a longer distance. That is correct and matches the paragraph above it on the friction limit. (2) 40 vs 80 km/h at the same deceleration: braking distance falls to a quarter. I recomputed it from s = v²/(2a) with a = 9,0 m/s²: 6,86 m vs 27,4 m, a ratio of 4,00. The reason given (half the time at half the speed) is the same as the lesson's own reasoning. (3) The unbelted passenger keeps moving because, by Newton's first law, no horizontal force slows them while the car stops around them. This is a fair simplification (seat friction is ignored) and matches the existing theory sentence. Stage 1 now has the knowns and the question on separate rows with the values unchanged (80 km/h, 2,0 s, 9,0 m/s²). No choices changed.
+batch delta review: inquiry.json transfer-task solution, Järkevyys sentence "runsaan puolet" changed to "vähän yli puolet"; recomputed braked distance 45 m − 22,22 m = 22,78 m against the needed braking distance v0²/(2a) = 41,15 m, ratio 0,55, so "vähän yli puolet" is accurate (more so than "runsaan"); the rest of the solution recomputed unchanged (v² = 220,5 m²/s², v ≈ 53,5 km/h → 53 km/h; dry-road stop 49,7 m > 45 m); no number, symbol, option or feedback changed; hash unchanged from start to end.

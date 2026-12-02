@@ -45,7 +45,6 @@ new p5((p) => {
     sel.selected('He4');
     btnClear = p.createButton(__('tyhjenna')).parent(controls);
     btnClear.elt.addEventListener('click', () => { visited.clear(); p.redraw(); });
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { ydin: { input: sel.elt, unit: '' } },

@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1ddf58d36f93523a
+CONTENT-HASH: 41a5dc8b772277dd
 
 ## Blocking
-- (none) The round-1 Major is fixed: "lämpö" in the first Pysähdy block is plain text, no stray asterisks at 390 or 1280 px.
+- (none)
 
 ## Polish
-- [Minor] lesson.md, third Pysähdy block and the "kuluu" paragraph — straight quotes "tyhjenee", "kuluu" — use Finnish typographic quotes if the project uses them elsewhere.
+- [Minor] inquiry.json, kertaus feedback — "$80\,\text{g} / 1000$" writes a division with a slash; the house rule asks for a colon in a written division — write "$80\,\text{g} : 1000$".
+- [Minor] inquiry.json, kertaus prompt — the italic chapter title is written with markdown asterisks; check it renders as italics (it does in the closed card capture only as far as seen).
 
 ## Checked
-- Opened fy2-1-theory-1280-1, -2, -3 and fy2-1-stage-selita-390-2, -3, -5: all three new Pysähdy ja mieti blocks at 1280 and 390 px.
-- Blocks sit after the paragraph they belong to; the $50\,\text{J}$ maths renders; each Vastaus is closed and clean; the figures are unchanged and the layout around them is intact.
+- Opened fy2-1-stage-herata-390: the new optional "Kertaa: etuliite kilo" card sits after the question, closed, with the VALINNAINEN tag; layout intact, no overflow.
+- Opened fy2-1-stage-tutki-390-3: the data task is retitled "Pomppiva pallo"; the table, the "Esimerkkiaineisto." source line and the answer row render cleanly.
+- Not seen: the kertaus card opened with feedback (no capture of that state); judged from the source. The LaTeX in the choices and feedback is well formed, and every quantity has its unit.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

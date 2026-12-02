@@ -233,10 +233,10 @@ missä $A$ on massaluku eli nukleonien määrä. Kuvaajassa se on laskettu atomi
   <foreignObject x="147.5" y="255" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{2}\text{H}$</div></foreignObject>
 </svg>
 
-Kuvaajasta näkyy, milloin ydinreaktio vapauttaa energiaa: kun syntyvät ytimet ovat tiiviimmin sidottuja kuin alkuperäiset, sidosenergia kasvaa ja ero vapautuu. Kevyiden ytimien yhtyminen eli **fuusio** ja raskaan ytimen halkeaminen eli **fissio** siirtävät nukleoneja kohti kuvaajan huippua. Niitä tarkastellaan luvussa *Fissio, fuusio ja ydinvoima*.
+Kuvaajasta näkyy, milloin ydinreaktio vapauttaa energiaa: kun protonien ja neutronien lukumäärät eivät muutu (fissio, fuusio, alfahajoaminen) ja syntyvät ytimet ovat tiiviimmin sidottuja kuin alkuperäiset, sidosenergia kasvaa ja ero vapautuu. Kevyiden ytimien yhtyminen eli **fuusio** ja raskaan ytimen halkeaminen eli **fissio** siirtävät nukleoneja kohti kuvaajan huippua. Niitä tarkastellaan luvussa *Fissio, fuusio ja ydinvoima*.
 
 ```pysahdy
-Ydinreaktiossa nukleoneja on yhtä monta molemmin puolin. Lähtöytimien yhteenlaskettu sidosenergia on $1800\,\text{MeV}$ ja tuotteiden $1805\,\text{MeV}$. Vapautuuko energiaa vai tarvitaanko sitä, kuinka paljon, ja miten massa muuttuu?
+Ydinreaktiossa protonien ja neutronien lukumäärät eivät muutu (fissio, fuusio, alfahajoaminen): nukleoneja on yhtä monta molemmin puolin. Lähtöytimien yhteenlaskettu sidosenergia on $1800\,\text{MeV}$ ja tuotteiden $1805\,\text{MeV}$. Vapautuuko energiaa vai tarvitaanko sitä, kuinka paljon, ja miten massa muuttuu?
 ---
 Energiaa vapautuu: tuotteet ovat tiukemmin sidottuja, joten erotus $1805\,\text{MeV} - 1800\,\text{MeV} = 5\,\text{MeV}$ vapautuu tuotteiden liike-energiaksi ja kokonaismassa pienenee määrällä $\tfrac{5\,\text{MeV}}{c^2}$.
 ```
@@ -352,7 +352,7 @@ Kysytään sidosenergiaa $E_\text{B}$ ja sidosenergiaa nukleonia kohti $\tfrac{E
 **Järkevyys.** Pyöristetyillä luvuilla $\Delta m \approx 0{,}03\,\text{u}$ ja $0{,}03 \cdot 900\,\text{MeV} = 27\,\text{MeV}$, lähellä tulosta. Massavaje on noin $0{,}8\,\%$ atomin massasta, kuten ytimillä yleensä, ja arvo $7{,}07\,\text{MeV}$ nukleonia kohti on kuvaajan helium-4:n piste, selvästi naapureitaan suurempi.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että sidosenergia on ytimeen varastoitunutta energiaa, joka vapautuu, kun ydin hajotetaan osiin. Asia on päinvastoin. Sidosenergia *vapautui*, kun ydin muodostui, ja sama energia *tarvitaan*, jotta ydin saadaan hajotettua erillisiksi nukleoneiksi. Siksi ydin on kevyempi kuin sen osat. Suuri sidosenergia nukleonia kohti tarkoittaa tiiviisti sidottua, pysyvää ydintä, ei energiavarastoa. Ydinreaktiossa energiaa vapautuu, kun syntyvien ytimien sidosenergia on yhteensä *suurempi* kuin alkuperäisten.
+Moni ajattelee, että sidosenergia on ytimeen varastoitunutta energiaa, joka vapautuu, kun ydin hajotetaan osiin. Asia on päinvastoin. Sidosenergia *vapautui*, kun ydin muodostui, ja sama energia *tarvitaan*, jotta ydin saadaan hajotettua erillisiksi nukleoneiksi. Siksi ydin on kevyempi kuin sen osat. Suuri sidosenergia nukleonia kohti tarkoittaa tiiviisti sidottua, pysyvää ydintä, ei energiavarastoa. Ydinreaktiossa energiaa vapautuu, kun protonien ja neutronien lukumäärät eivät muutu (fissio, fuusio, alfahajoaminen) ja syntyvien ytimien sidosenergia on yhteensä *suurempi* kuin alkuperäisten.
 
 Toinen virhe on ajatella, että massa säilyy ydinreaktiossa kuten kemiassa. Ydinreaktiossa säilyvät massaluku eli nukleonien määrä ja varausluku, mutta massa muuttuu vapautuvan energian verran, $\Delta m = \tfrac{Q}{c^2}$.
 

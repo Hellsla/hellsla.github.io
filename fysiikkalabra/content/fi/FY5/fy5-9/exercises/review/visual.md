@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 23cf1121d1015995
+CONTENT-HASH: 816ae1ca53cd493c
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] solutions.md, 9-L3 (m_0 / k_1 task) Kaava — the new symbol $\delta$ (error in per cent) is not named in Kysytty or the text; say "virhe $\delta$" once in Kysytty.
-- [Minor] solutions.md, long Kaava blocks (clock task 7 rows, pendulum task 7 rows) — the sub-tasks a/b/c are not marked in the rows; readable, optional.
+- none
 
 ## Checked
-- Delta, solutions.md Kaava rows only. Opened (lesson review/shots): open-exercises-L3-1280-2 (9-20/9-21), -4 (clock-lag task, 7-row Kaava), -6 (T^2 = am + b task, 8-row Kaava), -8 (pendulum a/b/c task, 7-row Kaava).
-- Aligned blocks render correctly in KaTeX inside the solution panel, equals signs in one column, radicals and fractions not clipped, no overflow at 1280 px (check_layout 360/390 per packet). Order principle → basic law → rearrangement → result reads well; Muunnokset and Sijoitus unchanged.
-- Other changed tasks are shorter blocks of the same form; not each opened.
+- Delta, solutions.md (wording of the clock-lag task's Periaate only). Opened lesson capture open-exercises-L3-1280-4: the new Periaate text ("lisää jokaisesta jaksosta ajan $T$, jonka jakso kesti keväällä, vaikka todellinen jakso kestää $T'$"; "$\tfrac{t}{T'}$ pidempää jaksoa $T'$") renders, KaTeX inline fractions legible, Kaava block aligned in one column and not clipped, Muunnokset intact.
+- Language: the sentence is now clear and correct Finnish (the earlier garbled "jaksonajan $T$, vaikka" repaired); glossary terms and one voice consistent.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

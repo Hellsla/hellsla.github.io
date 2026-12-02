@@ -98,6 +98,9 @@ The line has been tested only over the interval $0.4\text{–}2.0\,\text{s}$, th
 In reality rolling resistance gradually slows the ball, and over a distance of $7.8\,\text{m}$ the ball would probably hit a wall or a piece of furniture. So the model of uniform motion can be used for a longer time only after it has been tested with a longer measurement.
 The constant term of the fitted line is about $s_0 = -0.16\,\text{m}$. It is not the position of the ball at the moment $0\,\text{s}$, because the ball started from $s = 0$. On the ramp the ball first moved more slowly than on the floor. If it had moved all the time at its floor speed of $0.80\,\text{m/s}$, it would have got further. So the line describing the motion on the floor has shifted downwards and crosses the $s$-axis below the origin.
 
+### Hyväksytään myös
+- The slope may also be read from a software fit (points $t \geq 0.4\,\text{s}$ or $t \geq 0.6\,\text{s}$) when the fit is shown on the graph: the result is $0.80\,\text{m/s}$.
+
 ### Yleisiä virheitä
 - The points are joined into a broken line, or one line is fitted to all the points including the ramp points. Then the slope is too small.
 - The slope is calculated from two adjacent measurement points, so the error of a single point has a large effect on the result.
@@ -146,6 +149,7 @@ The result applies to solid balls of the same size on this ramp. To detect a sma
 
 ### Hyväksytään myös
 - The uncertainty can also be estimated in another justified way, for example with the standard error of the mean. The conclusion is the same: the difference is smaller than the uncertainty.
+- Any other valid weakness with its reason and fix is accepted even if it is not in the model list; four are enough.
 
 ### Yleisiä virheitä
 - Something that does not weaken the investigation is named as a weakness, for example the length of the ramp.

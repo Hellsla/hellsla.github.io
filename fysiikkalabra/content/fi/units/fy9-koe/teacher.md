@@ -19,7 +19,7 @@
 - Pitkissä tehtävissä pari voi ratkaista saman tehtävän ja pisteyttää toistensa vastaukset ennen mallivastauksen avaamista.
 
 ## Eriyttäminen
-- **Nopeat.** Laskutehtäviä jo tunnilla; sen jälkeen pitkä tehtävä *Heiluri ja putoamiskiihtyvyys* kuvaajaohjelmalla ja kuvakaappaus vastaukseen.
+- **Nopeat.** Laskutehtäviä jo tunnilla; sen jälkeen pitkä tehtävä *Lanka ja sen resistanssi* kuvaajaohjelmalla ja kuvakaappaus vastaukseen.
 - **Hitaat.** Ennusta-tehtävät yhdessä parin kanssa, kertaustestistä tunnilla monivalinnat neljästä moduulista ja loput kotona, ja yhteinen tarkistuslista seitsemästä vaiheesta esillä koko tunnin.
 
 ## Kokeen tiedot

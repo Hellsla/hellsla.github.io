@@ -12,7 +12,7 @@
           "id": "a",
           "kind": "graph",
           "points": 3,
-          "text": "Draw the $(t, s)$ graph of the data and fit a model to the points it suits.",
+          "text": "Draw the $(t, s)$ graph of the data and fit a suitable model to it.",
           "criteria": [
             {
               "key": "graph_axes",
@@ -25,7 +25,7 @@
             {
               "key": "graph_fit",
               "points": 1,
-              "detail": "The line is fitted to the points taken on the floor; the points at the start of the ramp do not affect it."
+              "detail": "A model is chosen and fitted visibly on the graph. The justification for the choice of points is assessed in part b."
             }
           ]
         },
@@ -82,7 +82,7 @@
           "id": "d",
           "kind": "word",
           "points": 3,
-          "text": "The student's partner extends the fitted line and concludes that after $10\\,\\text{s}$ the ball is about $7.8\\,\\text{m}$ from the starting point. Evaluate this conclusion. Also explain why the fitted line does not pass through the origin.",
+          "text": "The student's partner extends the fitted line and concludes that after $10\\,\\text{s}$ the ball is about $7.8\\,\\text{m}$ from the starting point. Evaluate this conclusion. Also evaluate the constant term of the fitted line: what does it tell about the motion of the ball?",
           "criteria": [
             {
               "text": "States that the model has been tested only over the measurement interval $0.4\\text{–}2.0\\,\\text{s}$ and that extending the line to $10\\,\\text{s}$ is uncertain.",
@@ -121,10 +121,10 @@
           "id": "a",
           "kind": "word",
           "points": 8,
-          "text": "Find four significant weaknesses in the first lab report. For each one, explain why it weakens the investigation and how to fix it.",
+          "text": "Evaluate the reliability of the first lab report. Name four valid weaknesses. For each one, explain why it weakens the investigation and how to fix it.",
           "criteria": [
             {
-              "text": "The first weakness is named, and it is justified why it weakens the investigation.",
+              "text": "The first valid weakness is named, and it is justified why it weakens the investigation.",
               "tag": "experiment",
               "points": 1
             },
@@ -134,7 +134,7 @@
               "points": 1
             },
             {
-              "text": "The second weakness is named, and it is justified why it weakens the investigation.",
+              "text": "The second valid weakness is named, and it is justified why it weakens the investigation.",
               "tag": "experiment",
               "points": 1
             },
@@ -144,7 +144,7 @@
               "points": 1
             },
             {
-              "text": "The third weakness is named, and it is justified why it weakens the investigation.",
+              "text": "The third valid weakness is named, and it is justified why it weakens the investigation.",
               "tag": "experiment",
               "points": 1
             },
@@ -154,7 +154,7 @@
               "points": 1
             },
             {
-              "text": "The fourth weakness is named, and it is justified why it weakens the investigation.",
+              "text": "The fourth valid weakness is named, and it is justified why it weakens the investigation.",
               "tag": "experiment",
               "points": 1
             },
@@ -169,7 +169,7 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "From the new measurements, calculate the mean rolling time of each ball and estimate the uncertainty of the results. Can you say from the measurements that the rolling times of the balls differ?",
+          "text": "From the new measurements, calculate the mean rolling time of each ball and estimate the uncertainty of the results. Also calculate the difference of the means. Can you say from the measurements that the rolling times of the balls differ?",
           "answer": {
             "value": 0.03,
             "unit": "s"

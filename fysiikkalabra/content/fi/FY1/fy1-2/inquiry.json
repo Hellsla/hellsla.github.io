@@ -80,8 +80,8 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Ennuste 2: kauempana oleva luotain",
-      "prompt": "Valo kulkee $10^{7}\\,\\text{km}$ pituisen matkan noin 33 sekunnissa. Kuinka kauan se kulkee $10^{9}\\,\\text{km}$ pituisen matkan?",
+      "title": "Ennuste 2: mikä yksikkö antaa pienimmän luvun?",
+      "prompt": "Sama matka, $10^{9}\\,\\text{km}$, kirjoitetaan kolmella tavalla: kilometreinä, astronomisina yksikköinä ja valon kulkuaikana sekunteina. Missä yksikössä lukuarvo on pienin?",
       "justify": true,
       "reveal": {
         "after": "koe-1",
@@ -89,21 +89,21 @@
       },
       "choices": [
         {
-          "text": "Noin 66 sekuntia, koska eksponentti kasvaa kahdella ja aika kaksinkertaistuu.",
-          "feedback": "Mallin arvot kumoavat tämän: $10^{9}\\,\\text{km}$ vie $3340\\,\\text{s}$, ei 66 sekuntia. Eksponentti ei ole kerroin: jokainen eksponentin askel kymmenkertaistaa matkan ja siksi myös ajan."
+          "text": "Kilometreinä, koska kilometri on tavallinen etäisyyden yksikkö.",
+          "feedback": "Mallin arvot kumoavat tämän: kilometreinä lukuarvo on $10^{9}$, suurin kolmesta. Kilometri on pieni yksikkö tähtitieteessä, ja pieni yksikkö antaa suuren lukuarvon."
         },
         {
-          "text": "Noin 330 sekuntia, koska matka kasvaa kymmenkertaiseksi.",
-          "feedback": "Mallin arvot kumoavat tämän: tulos on $3340\\,\\text{s}$, ei 330. Matka kasvaa kahden eksponentin askeleen verran, $10^{9} : 10^{7} = 10^{2}$, eli satakertaiseksi eikä kymmenkertaiseksi."
-        },
-        {
-          "text": "Noin 3300 sekuntia, koska matka kasvaa satakertaiseksi.",
+          "text": "Astronomisina yksikköinä, koska yksi AU on noin $1{,}5\\cdot10^{8}\\,\\text{km}$.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $10^{9}\\,\\text{km}$ vie $3340\\,\\text{s}$, noin 56 minuuttia. Matka on satakertainen, $10^{9} : 10^{7} = 10^{2}$, ja valon nopeus on vakio, joten myös aika on satakertainen."
+          "feedback": "Mallin arvot tukevat tätä: $10^{9}\\,\\text{km}$ on $6{,}68\\,\\text{AU}$, kun valon kulkuaika on $3340\\,\\text{s}$ ja kilometreinä $10^{9}$. Suuri yksikkö antaa pienen lukuarvon, ja AU on näistä yksiköistä suurin."
         },
         {
-          "text": "Noin 33 000 sekuntia, koska matka kasvaa tuhatkertaiseksi.",
-          "feedback": "Mallin arvot kumoavat tämän: tulos on $3340\\,\\text{s}$. Eksponentit $7$ ja $9$ eroavat kahdella, joten kerroin on $10^{2} = 100$, ei $10^{3} = 1000$."
+          "text": "Sekunteina, koska valo on niin nopea.",
+          "feedback": "Mallin arvot kumoavat tämän: valon kulkuaika on $3340\\,\\text{s}$, joten sekunteina luku on paljon suurempi kuin $6{,}68\\,\\text{AU}$:na. Valon nopeus on suuri, mutta sekunti on pieni yksikkö, joten lukuarvoksi tulee tuhansia."
+        },
+        {
+          "text": "Kaikissa sama, koska matka on sama.",
+          "feedback": "Mallin arvot kumoavat tämän: matka ja suure pysyvät samana, mutta lukuarvo muuttuu yksikön mukana ($10^{9}$, $6{,}68$ ja $3340$). Lukuarvo ilman yksikköä ei kerro matkaa."
         }
       ]
     },
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: etäisyyden kymmenpotenssi",
-      "intro": "Testaa ennuste 2. Liu'uta etäisyyttä $d = 10^{n}\\,\\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina. Siirrä liukusäädintä niin, että liukusäätimen otsikossa lukee täsmälleen $n = 8{,}00$ (ja niin edelleen), ja paina sitten *Kirjaa mittaus*. Katso, mitä taulukon luvuille tapahtuu, kun $n$ kasvaa yhdellä.",
+      "intro": "Testaa ennuste 2. Liu'uta etäisyyttä $d = 10^{n}\\,\\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina. Siirrä liukusäädintä niin, että liukusäätimen otsikossa lukee täsmälleen $n = 8{,}00$ (ja niin edelleen), ja paina sitten *Kirjaa mittaus*. Katso, mitä taulukon luvuille tapahtuu, kun $n$ kasvaa yhdellä. Vertaa lopuksi lukua $n = 9$ kolmessa yksikössä: $10^{9}\\,\\text{km}$, AU ja sekunnit.",
       "initial": {
         "n": 7
       },
@@ -169,6 +169,32 @@
       }
     },
     {
+      "id": "koe-2",
+      "stage": "tutki",
+      "type": "experiment",
+      "title": "Koe 2: Voyager 2 eri päivinä",
+      "intro": "Testaa ennuste 1. Paina *Voyager 2* -hyppypainiketta, niin näkymän keskikohta on luotaimen luona. Kirjaa luotaimen etäisyys AU:na ja signaalin kulkuaika tunteina päivälle 2026-01-01 ja sen jälkeen ainakin yhdelle toiselle päivälle, esimerkiksi 2030-01-01. Vaihda päivä kenttään *Voyager 2 -päivä*. Arvot ovat mallin laskemia.",
+      "initial": {
+        "pvm": "2026-01-01"
+      },
+      "locked": [],
+      "vary": "pvm",
+      "names": {
+        "pvm": "päivämäärä"
+      },
+      "measure": [
+        {
+          "key": "vAU",
+          "label": "d (AU)"
+        },
+        {
+          "key": "vTh",
+          "label": "t (h)"
+        }
+      ],
+      "min": 2
+    },
+    {
       "id": "voyager-malli",
       "stage": "tutki",
       "type": "interpret",
@@ -195,32 +221,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "koe-2",
-      "stage": "tutki",
-      "type": "experiment",
-      "title": "Koe 2: Voyager 2 eri päivinä",
-      "intro": "Testaa ennuste 1. Paina *Voyager 2* -hyppypainiketta, niin näkymän keskikohta on luotaimen luona. Kirjaa luotaimen etäisyys AU:na ja signaalin kulkuaika tunteina päivälle 2026-01-01 ja sen jälkeen ainakin yhdelle toiselle päivälle, esimerkiksi 2030-01-01. Vaihda päivä kenttään *Voyager 2 -päivä*. Arvot ovat mallin laskemia.",
-      "initial": {
-        "pvm": "2026-01-01"
-      },
-      "locked": [],
-      "vary": "pvm",
-      "names": {
-        "pvm": "päivämäärä"
-      },
-      "measure": [
-        {
-          "key": "vAU",
-          "label": "d (AU)"
-        },
-        {
-          "key": "vTh",
-          "label": "t (h)"
-        }
-      ],
-      "min": 2
     },
     {
       "id": "johtopaatos",

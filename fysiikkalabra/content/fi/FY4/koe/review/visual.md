@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 0935f577ae3e5f4c
+CONTENT-HASH: b565685129de9eed
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] k4 a Kaava at 360 px: the chain "1/2 mv^2 - mu m g s = 0 => mu = v^2/(2gs)" wraps after "=> mu", leaving "mu" at the end of row one and "= v^2/2gs" alone on row two; readable and not clipped, but breaking before the arrow would read better.
-- [Minor] k7 d Kaava: the work-principle line and the a_huippu,2 relation sit in two separate display blocks with a bare "ja" between; fine, optional.
-- [Minor] Several Sijoitus fractions use stacked unit fractions (\tfrac{m}{s}); small but legible at 360 px.
+- [Minor] fy4-k4 a/b Sijoitus at 390 px: stacked unit fractions (\tfrac{m}{s}) inside nested fractions are small; legible but dense. Optional: write the unit once on the result row.
+- [Minor] fig-2 (force-diagram options A-D): the labels \overline{v} and \overline{F} in B sit close to the arrow heads at the right edge of their panels; no clipping, but a little tighter than the 12 px margin.
+- [Minor] fy4-k6 graph (fig-6): the "+" and "-" area marks are small relative to the 24 px label standard; they read, but could be larger.
 
 ## Checked
-- Rendered the current FY4-koe preview at 360 px with every box open (scrollWidth 360, no horizontal overflow) and looked at the two reworked solutions: k4 a (Annettu, Periaate, Kaava starting from work principle with signed work W = -F_mu s = -mu m g s, Sijoitus rows, Vastaus, Järkevyys) and k7 d (Periaate, Kaava, Muunnokset, Sijoitus with two chains, Vastaus, Järkevyys): signed work present, every row inside its card, nothing clipped (the sticky stage bar overlaps the screenshot only).
-- Captures: contact-7.png (#73-#84: monivalinnat solutions, osa 2 task 2 with graph and rubric), FY4-koe-fig-2-390.png (four force diagrams A-D: colours and labels consistent, \overline notation, friction down the slope), FY4-koe-fig-7-390.png (a-t graph: axes with units, ticks, curve to 9 ms then zero).
-- Packet layout checks and the text packet show no red KaTeX. Hash unchanged. Not every one of the 176 captures was opened; contact sheets and the changed solutions were.
+- Opened at readable size: fig-1 (v-t graphs A-D), fig-2 (force diagrams A-D), fig-3 (F-t impulse triangle, axes with units, ticks), fig-4 (k2 v-t graph: points distinct from the fitted line, shaded area, dashed read-off lines), fig-5 (k3 force diagram: force red, v blue, a orange, v and a drawn apart as non-forces), fig-6 (k6 force-plate graph: points, curve, weight line G, signed areas), fig-7 (a-t graph).
+- top-390 (opening, draft banner, intro with g in LaTeX), and contact-3 (#25-#36: osa 2 tasks k3-k5 with open Mallivastaus blocks, Sijoitus chains broken into aligned rows, Järkevyys blocks).
+- No red KaTeX, clipping or horizontal overflow seen in the captures; packet layout and a11y results are clean.
+- Not all 176 captures were opened: only contact-3 of the 15 contact sheets, plus the figures and opening.
+- Hash run at start and end: b565685129de9eed (unchanged).
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

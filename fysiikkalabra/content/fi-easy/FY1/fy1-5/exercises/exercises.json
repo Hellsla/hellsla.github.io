@@ -205,7 +205,7 @@
     {
       "id": "fy1-5-L2-07",
       "level": 2,
-      "text": "Leluauto ajaa tasaisesti nopeudella noin $0{,}80\\,\\text{m/s}$. Auton kulkuaika mitataan käsin. Ajanoton epävarmuus on noin $0{,}2\\,\\text{s}$. Se on sama, vaikka mitattava aika olisi pitkä tai lyhyt.\n\nSuunnittelet nopeuden mittauksen. Ajan suhteellinen epävarmuus saa olla enintään $2{,}0\\,\\%$. Oleta, että matka mitataan niin tarkasti, ettei sen epävarmuus vaikuta tulokseen.\n\nKuinka pitkän matkan auton on vähintään kuljettava mittauksen aikana? Selitä, miksi pitkä matka parantaa mittausta.",
+      "text": "Leluauto ajaa tasaisesti nopeudella noin $0{,}80\\,\\text{m/s}$. Auton kulkuaika mitataan käsin. Ajanoton epävarmuus on noin $0{,}2\\,\\text{s}$. Se on sama, vaikka mitattava aika olisi pitkä tai lyhyt.\n\nSuunnittelet nopeuden mittauksen. Ajan suhteellinen epävarmuus eli epävarmuuden osuus mitatusta ajasta saa olla enintään $2{,}0\\,\\%$. Oleta, että matka mitataan niin tarkasti, ettei sen epävarmuus vaikuta tulokseen.\n\nKuinka pitkän matkan auton on vähintään kuljettava mittauksen aikana? Selitä, miksi pitkä matka parantaa mittausta.",
       "kind": [
         "experiment",
         "model"
@@ -254,9 +254,9 @@
     {
       "id": "fy1-5-L3-01",
       "level": 3,
-      "text": "Voyager 2 -luotain ylitti heliopaussin 5. marraskuuta 2018. Silloin sen etäisyys Auringosta oli $119{,}0\\,\\text{AU}$ (Burlaga ym. 2019). Sen nopeus Aurinkoon nähden oli silloin $15{,}341\\,\\text{km/s}$ (NASA/JPL). Oleta nopeus vakioksi.\n\nKuinka monta vuorokautta heliopaussin ylityksestä kuluu, ennen kuin luotain on mallin mukaan $150\\,\\text{AU}$:n päässä Auringosta? Käytä arvoja $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$ ja $1\\,\\text{vrk} = 86\\,400\\,\\text{s}$. Tulos on mallin arvo.",
-      "answer": 3500,
-      "unit": "vrk",
+      "text": "Tutkimusluotain on $40{,}0\\,\\text{AU}$:n päässä Auringosta. Se etenee siitä poispäin nopeudella $12{,}0\\,\\text{km/s}$. Oleta nopeus vakioksi.\n\nKuinka monen vuoden kuluttua luotain on mallin mukaan $60{,}0\\,\\text{AU}$:n päässä Auringosta? Käytä arvoja $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$ ja $1\\,\\text{a} = 31\\,557\\,600\\,\\text{s}$. Tulos on mallin arvo.",
+      "answer": 7.90,
+      "unit": "a",
       "tolerance": 0.02
     },
     {
@@ -279,7 +279,7 @@
     {
       "id": "fy1-5-L3-04",
       "level": 3,
-      "text": "Pyöräilijän paikka $s$ radan alusta mitattiin videoanalyysillä ajan $t$ funktiona. Piirrä pisteistä kuvaaja.\n\nPyöräilijän nopeus muuttuu kesken matkan. Siksi liikettä ei voi mallintaa yhdellä suoralla. Etsi taulukosta hetki, jolloin nopeus muuttuu. Mallinna liike kahtena tasaisena osana.\n\nLaske mallin avulla pyöräilijän keskinopeus aikavälillä $5{,}0\\text{–}35\\,\\text{s}$. Keskinopeus on paikan muutos jaettuna aikavälin pituudella. Hetkeä $35\\,\\text{s}$ ei ole taulukossa. Miksi keskinopeus ei ole osien nopeuksien keskiarvo?",
+      "text": "Pyöräilijän paikka $s$ radan alusta mitattiin videoanalyysillä eli videokuvasta kuva kuvalta mittaamalla ajan $t$ funktiona. Piirrä pisteistä kuvaaja.\n\nPyöräilijän nopeus muuttuu kesken matkan. Siksi liikettä ei voi mallintaa yhdellä suoralla. Etsi taulukosta hetki, jolloin nopeus muuttuu. Mallinna liike kahtena tasaisena osana.\n\nLaske mallin avulla pyöräilijän keskinopeus aikavälillä $5{,}0\\text{–}35\\,\\text{s}$. Keskinopeus on paikan muutos jaettuna aikavälin pituudella. Hetkeä $35\\,\\text{s}$ ei ole taulukossa. Miksi keskinopeus ei ole osien nopeuksien keskiarvo?",
       "kind": [
         "data",
         "graph",
@@ -329,7 +329,7 @@
     {
       "id": "fy1-5-L3-05",
       "level": 3,
-      "text": "Nopeaa luotia kuvataan kameralla. Kamera ottaa kuvan $0{,}010\\,\\text{s}$ välein. Kuvista mitattu luodin paikka $s$ lähtökohdasta on taulukossa. Luodin nopeus on tänä aikana vakio. Laske luodin nopeus.\n\nPiirretään $(t, s)$-kuvaaja. Sen vaaka-akselilla $1{,}0\\,\\text{s}$ on $10\\,\\text{cm}$ ja pystyakselilla $1{,}0\\,\\text{m}$ on $1{,}0\\,\\text{cm}$.\n\nKuinka monta senttimetriä viiva nousee yhden kuvausvälin aikana? Kuinka pitkä on kuvausväli vaaka-akselilla? Perustele näiden avulla, miksi viiva näyttää lähes pystysuoralta mutta ei voi olla täsmälleen pystysuora.",
+      "text": "Nopeaa luotia kuvataan kameralla. Kamera ottaa kuvan $0{,}010\\,\\text{s}$ välein. Kuvista mitattu luodin paikka $s$ lähtökohdasta on taulukossa. Luodin nopeus on tänä aikana vakio. Laske luodin nopeus.\n\nPiirretään $(t, s)$-kuvaaja. Sen vaaka-akselilla $1{,}0\\,\\text{s}$ on $10\\,\\text{cm}$ ja pystyakselilla $1{,}0\\,\\text{m}$ on $1{,}0\\,\\text{cm}$.\n\nKuinka monta senttimetriä viiva nousee yhden kuvausvälin eli kahden kuvan välisen ajan aikana? Kuinka pitkä on kuvausväli vaaka-akselilla? Perustele näiden avulla, miksi viiva näyttää lähes pystysuoralta mutta ei voi olla täsmälleen pystysuora.",
       "kind": [
         "data",
         "graph",

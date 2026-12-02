@@ -49,7 +49,6 @@ new p5((p) => {
     const bClear = p.createButton(__('tyhjenna')).parent(controls);
     bClear.elt.addEventListener('click', () => { seen[selMode.value()].clear(); });
     for (const s of [selMode, selNy, selNa]) s.changed(() => { phase = 0; });
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { tila: { input: selMode.elt, unit: '' }, ny: { input: selNy.elt, unit: '' }, na: { input: selNa.elt, unit: '' } },

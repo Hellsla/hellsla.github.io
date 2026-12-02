@@ -39,7 +39,6 @@ new p5((p) => {
     const lm = p.createElement('label').parent(controls); p.createSpan(__('massa')).parent(lm); selM = p.createSelect().parent(lm);
     selM.option(__('ei_laatikkoa'), '0'); for (const m of ['10', '20', '40']) selM.option(m + ' kg', m);
     selM.selected('20');
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     for (const e of [slX1.elt, slX2.elt, slXk.elt, selM.elt]) { e.addEventListener('input', () => p.redraw()); e.addEventListener('change', () => p.redraw()); }
     window.addEventListener('resize', () => p.redraw());

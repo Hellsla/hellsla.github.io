@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 88c5e6bb2c329ccd
+CONTENT-HASH: 7886be3af32f5e18
 
 ## Blocking
 
 ## Polish
+- lesson.md:158 vs glossary *tasapaino* — the lesson says "tasapainoehto liikkeen / kiertymisen suhteen", the glossary says "etenemisen / pyörimisen suhteen". The physics is the same in both, but an S2 reader may think these are four different ideas. Fix: use one word pair, or name the glossary words once in the lesson.
+- inquiry.json koe-2 — at $x_\text{k} = 3{,}6\,\text{m}$ the table records the negative $N_1$ from `simState` while the readout shows only "kaatuu". The *Mallin oletukset* box explains this, but the intro could add one sentence saying that a negative value means the plank tips.
+- inquiry.json siirto, Järkevyys — the factor "lähes kaksi kertaa" ($1{,}83$) comes from the diver's arm ratio ($1{,}67$) and from the board's own weight. The check names only the arm ratio. Fix: say that the board's weight adds the rest.
 
 ## Checked
-- Scope (work queue 20): I judged only the three new pysahdy blocks (lesson.md:262, :334, :421) and how they fit the passages around them.
-- Block 1, single support: placing the support under the centre of mass (mid-plank for a uniform plank) gives the weight zero lever arm about the support, so its moment is zero. This is correct and follows from the painopiste paragraph just above it.
-- Block 2, toppling on the incline: the answer (the vertical line through the centre of mass falls outside the support area, and the weight's moment about the lower edge turns the box over) matches the "Milloin kappale kaatuu" paragraph and the figure. Friction rules out sliding, which is consistent with the text.
-- Block 3, two supports: I recomputed it. With $N_1 r_1 = N_2 r_2$ and $N_1+N_2=G$, for 0,40 m and 1,20 m the nearer support carries 3/4 G and the farther 1/4 G, a 3:1 ratio. The answer is correct and can be worked out from the "Kaksi tukea" paragraph (moments about the centre of mass, plus the sum condition).
-- Nothing is given away. The Ennusta prediction on moving a support comes before Teoria. The Selitystehtävä (why the nearer support carries more) is already stated in the theory paragraph, so the block adds no answer. The numbers do not overlap with the inquiry, exit ticket or exercises (0,40/1,20 m appear nowhere else).
-- Units are LaTeX with a thin space. The fractions are dimensionless.
-- Hash checked at the start and the end: unchanged.
-
-## Vanhan sisällön löydökset
-- inquiry.json Kertaus, F/r distractor: its feedback could add that F/r would have the unit N/m, not Nm (Polish, carried over from the previous report).
+- One script with my own formulas (moments about the other support, or about the bolt, then ΣF) recomputed every lesson-answers.py value: worked example 196,2/392,4 N; koe-1 98,1/98,1, 78,48/117,72, 49,05/147,15 N; koe-2 N1 78,5→47,1→15,7→0→−15,7 N, x_pp 3,0 m at x_k 3,5 m; siirto 1079 N (mistakes 1962, 981, 883); check 2 294 N (188, 235); virhe 78,5/117,7 N; kertaus 40 Nm. All match.
+- Worked example: seven stages; solved symbolically first; moment point and sign stated; three significant figures justified; the check about the centre of mass is a real check.
+- Tipping figure (to scale): tan 30° = 0,577 > b/h = 0,375, so the tall box tips; 0,577 < 1,0, so the low box stays. Figure and caption agree.
+- Component figure: F cos α passes through the hinge, M = F sin α · r. This is correct and fits the slot's "komponentteihin" note.
+- Force diagrams (lankku, hirsi, virhe, lauta model answer): only forces on the object, from their points of application, directions right; arrow lengths match the computed forces. The virhe figure has only the intended error (equal N's). The bolt pulls down, explained correctly from moments.
+- sim.js: moments about support 1 and ΣF match the model box and calc box; tip direction right (N1 < 0 tips over support 2); drawn tipping angle geometrically right. Readout at 1280 px (N1 261,6, N2 130,8 N, moments +392/−294/−98 Nm) and in koe-2 (235,4/353,2 N) recomputed correctly.
+- Experiments: initial values, locked keys and the varied key isolate the parameter; `simState` gives N1, N2, xpp and kaatuu.
+- Predictions: exactly one correct option each; every distractor's feedback names the right physics and model values.
+- Check 1, check 3, exit ticket and Tiivistelmä agree with the theory (ΣF = 0, ΣM = 0 about any point; the vertical through the centre of mass decides tipping).
+- Scope: equilibrium against rotation in simple cases, with no rotational dynamics and no angular quantities.

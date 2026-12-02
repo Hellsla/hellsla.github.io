@@ -80,8 +80,8 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Prediction 2: a probe farther away",
-      "prompt": "Light travels a distance of $10^{7}\\,\\text{km}$ in about 33 seconds. How long does it take to travel a distance of $10^{9}\\,\\text{km}$?",
+      "title": "Prediction 2: which unit gives the smallest number?",
+      "prompt": "The same distance, $10^{9}\\,\\text{km}$, is written in three ways: in kilometres, in astronomical units and as the light travel time in seconds. In which unit is the numerical value the smallest?",
       "justify": true,
       "reveal": {
         "after": "koe-1",
@@ -89,21 +89,21 @@
       },
       "choices": [
         {
-          "text": "About 66 seconds, because the exponent grows by two and the time doubles.",
-          "feedback": "The values of the model refute this: $10^{9}\\,\\text{km}$ takes $3340\\,\\text{s}$, not 66 seconds. The exponent is not a factor: every step of the exponent makes the distance ten times greater and therefore the time too."
+          "text": "In kilometres, because the kilometre is the ordinary unit of distance.",
+          "feedback": "The values of the model refute this: in kilometres the value is $10^{9}$, the greatest of the three. The kilometre is a small unit in astronomy, and a small unit gives a large numerical value."
         },
         {
-          "text": "About 330 seconds, because the distance becomes ten times greater.",
-          "feedback": "The values of the model refute this: the result is $3340\\,\\text{s}$, not 330. The distance grows by two steps of the exponent, $10^{9} : 10^{7} = 10^{2}$, that is a hundredfold and not a tenfold."
-        },
-        {
-          "text": "About 3300 seconds, because the distance becomes a hundred times greater.",
+          "text": "In astronomical units, because one AU is about $1.5\\cdot10^{8}\\,\\text{km}$.",
           "correct": true,
-          "feedback": "The values of the model support this: $10^{9}\\,\\text{km}$ takes $3340\\,\\text{s}$, about 56 minutes. The distance is a hundred times greater, $10^{9} : 10^{7} = 10^{2}$, and the speed of light is constant, so the time is also a hundred times greater."
+          "feedback": "The values of the model support this: $10^{9}\\,\\text{km}$ is $6.68\\,\\text{AU}$, while the light travel time is $3340\\,\\text{s}$ and in kilometres the value is $10^{9}$. A large unit gives a small numerical value, and the AU is the largest of these units."
         },
         {
-          "text": "About 33 000 seconds, because the distance becomes a thousand times greater.",
-          "feedback": "The values of the model refute this: the result is $3340\\,\\text{s}$. The exponents $7$ and $9$ differ by two, so the factor is $10^{2} = 100$, not $10^{3} = 1000$."
+          "text": "In seconds, because light is so fast.",
+          "feedback": "The values of the model refute this: the light travel time is $3340\\,\\text{s}$, so in seconds the value is much greater than $6.68\\,\\text{AU}$. Light is fast, but the second is a small unit, so the value is thousands."
+        },
+        {
+          "text": "The same in all, because the distance is the same.",
+          "feedback": "The values of the model refute this: the distance stays the same, but the numerical value changes with the unit ($10^{9}$, $6.68$ and $3340$). A number without a unit does not tell the distance."
         }
       ]
     },
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the power of ten of the distance",
-      "intro": "Test prediction 2. Drag the slider for the distance $d = 10^{n}\\,\\text{km}$ and record the distance in AU and the light travel time in seconds for $n = 7$, $n = 8$ and $n = 9$. Move the slider so that the slider title reads exactly $n = 8.00$ (and so on), and then press *Record measurement*. Look at what happens to the numbers in the table when $n$ increases by one.",
+      "intro": "Test prediction 2. Drag the slider for the distance $d = 10^{n}\\,\\text{km}$ and record the distance in AU and the light travel time in seconds for $n = 7$, $n = 8$ and $n = 9$. Move the slider so that the slider title reads exactly $n = 8.00$ (and so on), and then press *Record measurement*. Look at what happens to the numbers in the table when $n$ increases by one. Finally compare the value for $n = 9$ in three units: $10^{9}\\,\\text{km}$, AU and seconds.",
       "initial": {
         "n": 7
       },
@@ -169,6 +169,32 @@
       }
     },
     {
+      "id": "koe-2",
+      "stage": "tutki",
+      "type": "experiment",
+      "title": "Experiment 2: Voyager 2 on different days",
+      "intro": "Test prediction 1. Press the *Voyager 2* jump button so that the centre of the view is at the probe. Record the distance of the probe in AU and the signal travel time in hours for the date 2026-01-01 and then for at least one other date, for example 2030-01-01. Change the date in the *Voyager 2 day* field. The values are calculated by the model.",
+      "initial": {
+        "pvm": "2026-01-01"
+      },
+      "locked": [],
+      "vary": "pvm",
+      "names": {
+        "pvm": "date"
+      },
+      "measure": [
+        {
+          "key": "vAU",
+          "label": "d (AU)"
+        },
+        {
+          "key": "vTh",
+          "label": "t (h)"
+        }
+      ],
+      "min": 2
+    },
+    {
       "id": "voyager-malli",
       "stage": "tutki",
       "type": "interpret",
@@ -195,32 +221,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "koe-2",
-      "stage": "tutki",
-      "type": "experiment",
-      "title": "Experiment 2: Voyager 2 on different days",
-      "intro": "Test prediction 1. Press the *Voyager 2* jump button so that the centre of the view is at the probe. Record the distance of the probe in AU and the signal travel time in hours for the date 2026-01-01 and then for at least one other date, for example 2030-01-01. Change the date in the *Voyager 2 day* field. The values are calculated by the model.",
-      "initial": {
-        "pvm": "2026-01-01"
-      },
-      "locked": [],
-      "vary": "pvm",
-      "names": {
-        "pvm": "date"
-      },
-      "measure": [
-        {
-          "key": "vAU",
-          "label": "d (AU)"
-        },
-        {
-          "key": "vTh",
-          "label": "t (h)"
-        }
-      ],
-      "min": 2
     },
     {
       "id": "johtopaatos",

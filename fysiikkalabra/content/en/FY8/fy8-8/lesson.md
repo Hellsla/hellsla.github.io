@@ -273,4 +273,4 @@ Another mistake is to think that gamma decay changes the element. A gamma photon
 - A radioactive nucleus decays by itself and at random. In alpha decay ${}^{4}_{2}\text{He}$ leaves ($Z - 2$, $A - 4$), in beta minus decay an electron and an antineutrino ($Z + 1$), in beta plus decay a positron and a neutrino ($Z - 1$).
 - In electron capture the nucleus captures an electron and emits a neutrino ($Z - 1$).
 - In a decay equation the mass number and the charge number are conserved.
-- The energy of a nucleus is quantised. The energy of a gamma photon is the difference between the levels of the nucleus, $E_\gamma = E_\text{u} - E_\text{l}$, typically tens or hundreds of kiloelectronvolts or megaelectronvolts, so the gamma spectrum is a line spectrum.
+- The energy of a nucleus is quantised, so the gamma spectrum is a line spectrum. The energy of a gamma photon is the difference between the levels of the nucleus, $E_\gamma = E_\text{u} - E_\text{l}$. It is typically tens or hundreds of kiloelectronvolts or megaelectronvolts.

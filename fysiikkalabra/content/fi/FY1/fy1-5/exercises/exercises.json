@@ -254,9 +254,9 @@
     {
       "id": "fy1-5-L3-01",
       "level": 3,
-      "text": "Voyager 2 -luotain ylitti heliopaussin 5. marraskuuta 2018 etäisyydellä $119{,}0\\,\\text{AU}$ Auringosta (Burlaga ym. 2019), ja sen nopeus Aurinkoon nähden oli silloin $15{,}341\\,\\text{km/s}$ (NASA/JPL). Oleta nopeus vakioksi.\n\nKuinka monta vuorokautta heliopaussin ylityksestä kuluu, ennen kuin luotain on mallin mukaan $150\\,\\text{AU}$:n päässä Auringosta? Käytä arvoja $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$ ja $1\\,\\text{vrk} = 86\\,400\\,\\text{s}$. Tulos on mallin arvo.",
-      "answer": 3500,
-      "unit": "vrk",
+      "text": "Tutkimusluotain on $40{,}0\\,\\text{AU}$:n päässä Auringosta ja etenee siitä poispäin nopeudella $12{,}0\\,\\text{km/s}$. Oleta nopeus vakioksi.\n\nKuinka monen vuoden kuluttua luotain on mallin mukaan $60{,}0\\,\\text{AU}$:n päässä Auringosta? Käytä arvoja $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$ ja $1\\,\\text{a} = 31\\,557\\,600\\,\\text{s}$. Tulos on mallin arvo.",
+      "answer": 7.90,
+      "unit": "a",
       "tolerance": 0.02
     },
     {

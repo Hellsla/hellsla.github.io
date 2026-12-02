@@ -23,25 +23,25 @@
       "stage": "herata",
       "type": "choice",
       "optional": true,
-      "title": "Review: repeats and uncertainty",
-      "prompt": "A student measures a walking time five times and gets $4.7\\,\\text{s}$, $4.9\\,\\text{s}$, $4.6\\,\\text{s}$, $4.8\\,\\text{s}$ and $4.7\\,\\text{s}$. What is the most sensible way to report the result?",
+      "title": "Review: the mean",
+      "prompt": "A student measures the same time three times and gets $2.0\\,\\text{s}$, $2.2\\,\\text{s}$ and $1.8\\,\\text{s}$. What is the mean of the measurements?",
       "choices": [
         {
-          "text": "$4.9\\,\\text{s}$, because the largest reading is the surest.",
-          "feedback": "A single extreme value is just one measurement among the others. When a measurement is repeated, the mean is a better estimate than the largest or smallest reading (chapter *Measuring and the reliability of a measurement*)."
+          "text": "$2.2\\,\\text{s}$",
+          "feedback": "This is the largest reading, not the mean. In the mean every measurement counts equally (chapter *Measuring and the reliability of a measurement*)."
         },
         {
-          "text": "$4.74\\,\\text{s}$ without uncertainty, because the calculator gives two decimals.",
-          "feedback": "Without the uncertainty the reader does not know how much the result can vary: the readings already vary by a tenth of a second. A result is given together with its uncertainty and with the precision that matches it (chapter *Measuring and the reliability of a measurement*)."
+          "text": "$6.0\\,\\text{s}$",
+          "feedback": "This is the sum of the measurements. For the mean, the sum is divided by the number of measurements, $3$ (chapter *Measuring and the reliability of a measurement*)."
         },
         {
-          "text": "$4.74\\,\\text{s} \\pm 0.15\\,\\text{s}$: the mean, and as a simple estimate of the uncertainty half of the range, given with two figures because its first digit is 1.",
-          "correct": true,
-          "feedback": "Correct. The mean is $23.7\\,\\text{s} : 5 = 4.74\\,\\text{s}$ and half of the range is $(4.9\\,\\text{s} - 4.6\\,\\text{s}) : 2 = 0.15\\,\\text{s}$. The first digit of the uncertainty is 1, so it is given with two figures and the mean to the same decimal place. Today you plan an experiment so that this uncertainty is small compared with the measurement."
+          "text": "$2.0\\,\\text{s}$",
+          "feedback": "Correct: the mean is the sum divided by the number of measurements. The sum is $6.0\\,\\text{s}$, so the mean is $6.0\\,\\text{s} : 3 = 2.0\\,\\text{s}$.",
+          "correct": true
         },
         {
-          "text": "$4.7\\,\\text{s}$ without uncertainty, because the mean already tells everything.",
-          "feedback": "The mean gives the result, but not how much it can vary. Without an uncertainty no one else can judge whether the result fits a prediction or another measurement (chapter *Measuring and the reliability of a measurement*)."
+          "text": "$0.4\\,\\text{s}$",
+          "feedback": "This is the range, the largest reading minus the smallest: $2.2\\,\\text{s} - 1.8\\,\\text{s} = 0.4\\,\\text{s}$. It tells how much the readings vary, not the result (chapter *Measuring and the reliability of a measurement*)."
         }
       ]
     },

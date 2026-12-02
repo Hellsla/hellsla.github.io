@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 763ab4659971eb79
+CONTENT-HASH: 602b061b2c235e7b
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- The changed Kaava steps are correct, and each one starts from a basic equation and solves for the asked quantity: the px scale ratio; $v = s/t$; km² → ha; knots → m/s; $V = qt \Rightarrow t = V/q$; $2d = ct$; $P = E/t \Rightarrow t = E/P$; $s = ct$; and the pendulum's dimensional analysis, now carried through $T_1$, $T_2$ and $T_2/T_1 = \sqrt{L_2/L_1}$.
-- I read the aligned blocks on disk (lines 46, 103, 123, 183). Each ends on the form the Sijoitus substitutes into.
-- I recomputed the numbers myself: 400,69 px; $T_2 = 2{,}00\,\text{s}$; 1,54 h; 40,2 h. All match the solutions, and nothing numeric changed.
-- L2-08: the Kaava ε = Δm/m·100 % only moved below the split model answer a). The three paragraphs of a) and d) keep every sentence (BIPM facts, definition versus measurement uncertainty).
-- L1-04: the split model answer keeps all four unit arguments.
-- The hash was 763ab4659971eb79 at the start and at the end.
+- Diff, solutions.md fy1-2-L1-02 Järkevyys: the check now uses the given value in the task's form, $3{,}844\cdot10^{5}\,\text{km} \approx 4\cdot10^{5}\,\text{km}$, which gives about $400\,\text{Mm}$. This agrees with the answer $384{,}4\,\text{Mm}$, and the answer lies between $10^{8}\,\text{m}$ and $10^{9}\,\text{m}$. This fixes my previous Polish item.
+- The answer, the substitution and the significant-figure reasoning are unchanged and still correct.
+- The content hash was the same at the start and at the end of the review.

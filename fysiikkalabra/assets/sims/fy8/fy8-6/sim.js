@@ -36,7 +36,6 @@ new p5((p) => {
     const l2 = p.createElement('label').parent(controls); lU = p.createSpan('').parent(l2); slU = p.createSlider(0, 3.5, 2.0, 0.01).parent(l2);
     bClear = p.createButton(__('tyhjenna')).parent(controls);
     bClear.elt.addEventListener('click', () => { visited = {}; remember(); });
-    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     for (const el of [slU, selL]) { el.elt.addEventListener('input', remember); el.elt.addEventListener('change', remember); }
     remember();

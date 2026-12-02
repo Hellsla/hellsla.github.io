@@ -164,7 +164,7 @@
   "expr": "(() => { const S=window.simState; return S.running===0 && Math.abs(S.Pout-80)<1e-6 ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "Pysäytä stops the animation; the model values stay (3,0 W: 80 mW)"
+  "note": "Tauko stops the animation; the model values stay (3,0 W: 80 mW)"
  },
  {
   "setup": "document.querySelector('#sim-root .controls button').click();",

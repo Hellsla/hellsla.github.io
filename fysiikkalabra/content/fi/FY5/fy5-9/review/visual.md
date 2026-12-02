@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a8e7f719a1e3891b
+CONTENT-HASH: 0da2e0d99ad8f539
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] third block's answer: "T = ..., joten T = ..." restates T; could read "T = ..." directly (optional).
-
-## Vanhan sisällön löydökset
-- Theory figure beside its paragraph (.side) check fails at 1280/1920 px identically on main; old content, not a new-block issue.
+- none
 
 ## Checked
-- Round 3, delta (fi), scope: only the three "Pysähdy ja mieti" blocks; the changed one is the second (now $150\,\text{N/m}$, $0{,}90\,\text{kg}$, answer $\approx 0{,}49\,\text{s}$).
-- Captures theory-1280-2 for fi, en and fi-easy opened: block sits right after the formula paragraph it tests, green-bar card, closed answer, units upright, decimal comma/point right in each language; surrounding figures and layout intact.
-- Number check: 2π√(0,90/150) = 0,487 s, rounds to 0,49 s; shown consistently in the problem and answer. Block 1 and 3 unchanged since the earlier pass (360 px render, opened answers, no overflow); deterministic layout 360 px ok.
-- Language read in its own language: natural, one voice, glossary terms consistent, answer gives nothing away that is asked later.
+- Delta (teacher-figure, wording): opened top-390, intro-1280, fig-1-390 (new hero: living room, grandfather clock, child in a spring door-bouncer; flat style, subject in the middle third, no text, reads at 390 and 1280 px, layout beside "Tällä tunnilla opit" intact).
+- Opened fig-2-390 (new jousi picture with LaTeX overlay labels): force red, acceleration orange, velocity blue, labels $x=A$, $x=-A$, $x=0$ unclipped and not overlapping the picture; both arrows left at $x=A$, right at $x=-A$, $F=0$, $a=0$ in the middle: consistent with the aria-label.
+- inquiry.json feedback (Tutki/Ennusta choice about the 100-fold uncertainty): read in Finnish; natural, units in LaTeX ($0{,}2\,\text{s}$), the correction ("kymmenkertainen, ei satakertainen") is clear and gives nothing away. No other layout change in the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

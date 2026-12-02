@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8bd0f21832b42151
+CONTENT-HASH: a3efa08c7bd22c4d
+SCOPE: delta comments,numbers from 3fe0b0b7148d9f04 base 9c2e72b
 
 ## Blocking
-- None
 
 ## Polish
-- Box 2: the conclusion (most radon is breathed out, the decay products dose the lungs) is stated in the paragraph above; the estimate adds new evidence, but ask the estimate first and state the conclusion only in the answer.
-- Box 1 and 3 are straightforward applications of D = E/m and the inverse-square law.
-
-## Vanhan sisällön löydökset
-- None
+- The five polish items of round 1 still stand (ennuste-3 pending wording, model note on the photon dots, virhe optional, workload, example Reasonableness check). None is made worse by this diff.
 
 ## Checked
-batch delta review (round 2, new pysahdy boxes): 3 boxes judged; box 2 is a good order-of-magnitude task, answerable from the decay law.
+- The diff only gives the `siirto` task three significant figures (1.00 m, 3.00 m, 12.0 mm, 6.00 mm) in the prompt, hint, feedback and solution. It does not change the task's reasoning or difficulty.
+- The answer is still 12.5 µSv: 1800/36 = 50 µSv/h, and 50 × 0.25 h = 12.5 µSv. The distractors 37.5, 25, 50 and 750 still match the errors their feedback names.
+- The new answer sentence ("three significant figures, because all the given values have three") is clearer for a student than the old note about exact ratios.
+- The solution keeps its order: given, asked, principle, formula, conversions, substitution, answer, reasonableness.

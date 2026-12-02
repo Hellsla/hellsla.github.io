@@ -1,9 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: aaf214785b048e58
+CONTENT-HASH: e39a5e3782d36d0a
 
 ## Blocking
+(none)
 
 ## Polish
+- Earlier polish items (violet-only "150 000", inverse-square "likimain", rontgen aria-label, "jarruttaa ne röntgensäteilyksi") are untouched by this diff and still stand.
 
 ## Checked
-batch delta review: both rewritten boxes. CT: 800 · 0,010 mSv = 8 mSv, and 8/0,1 = 80. The chest X-ray value 0,1 mSv and a body CT of 5–10 mSv agree with the lesson's STUK/ICRP table, so there is no cross-chapter contradiction. PET: 2x = cΔt = 30 cm/ns · 0,40 ns = 12 cm, so x = 6,0 cm toward the detector that fired first. The geometry and the side are correct.
+- Prior item now only: β⁺ decay emits a positron, the electron's "antihiukkanen"; correct, and now the same word as lesson.md:17, 65 (round-1 polish resolved).
+- Hook: the tracer emits positrons (right for a PET tracer); annihilation gives two photons of $511\,\text{keV}$ (recomputed $m_ec^2 = 511{,}0\,\text{keV}$) leaving "lähes vastakkaisiin suuntiin" — condition stated, agrees with lesson.md:65, 234, 338.
+- "ne tuhoutuvat ja syntyy kaksi fotonia": photons named as what forms (C).
+- The opening question (how the device locates the source) is not answered by the hook.
+- Same physics as the Finnish change.
+- Content hash identical at start and end.

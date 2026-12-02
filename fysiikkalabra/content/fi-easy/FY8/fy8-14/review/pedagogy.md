@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: aaf214785b048e58
+CONTENT-HASH: e39a5e3782d36d0a
 
 ## Blocking
 (none)
 
 ## Polish
-- Laatikko 2: 'Kuinka kaukana janan keskipisteestä' kuvaa; piirros auttaisi.
-- Laatikko 3: sano, että materiaalien puoliintumispaksuudet ovat eri, mutta tässä niitä ei tarvita.
-
-## Vanhan sisällön löydökset
-(none; ei Blocking)
+- inquiry.json johtopaatos criterion 2 — "kuva muuttuu tarkemmaksi" is less observable; consider "kuva tarkentuu: kirkkain kohta lähestyi kasvainta, kun N kasvoi".
 
 ## Checked
-batch delta review: 3 uutta laatikkoa (80-kertainen; 6,0 cm; 1/8) oikein; sopivat kohtiinsa.
+- prior holds only the positron ("elektronin antihiukkanen", chapter cited); annihilation is context in the hook, no citation.
+- Hook sentences are short, one idea each; 511 keV in LaTeX; plain language kept.
+- ennuste-1 is fair and nothing the investigation shows (segment, not point; need for many coincidences) is disclosed.
+- Hash at start and end: e39a5e3782d36d0a.

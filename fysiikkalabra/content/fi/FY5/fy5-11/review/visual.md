@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6de41721467aced8
+CONTENT-HASH: 3b91e736d1ed8efb
 
 ## Blocking
 
 ## Polish
-- [Minor] third block (pier post) — the paragraph just above already says a post narrower than the wavelength leaves no shadow, so the question is mostly recall; acceptable as a check of the numbers ($20\,\text{m}$ vs $0{,}50\,\text{m}$). No change needed.
-- [Minor] opened answers were not in the captures (only closed blocks); judged from source and the 360 px layout check, which is clean.
-
-## Vanhan sisällön löydökset
-- Huygensin periaate paragraph (fi, fi-easy): "1600–luvulla" is set with an en dash; a hyphen "1600-luvulla" is right. (Old text.)
+- [Minor] sim-390/sim-1280 — the running state ("Tauko" button) is not in the captures (only the idle "Käynnistä"); the howto text and button label now agree ("Tauko" pysäyttää kuvan), judged from the diff.
+- [Minor] sim-1280 — in the rope situations the sliders for α and b are visible though they do not affect the rope; the howto already says so, so no change.
 
 ## Checked
-- fy5-11-theory-1280-1 (fi): all three new "Pysähdy ja mieti" blocks' placement, rendering (green-bar card, closed Answer/Vastaus summary, inline units in LaTeX with correct decimal separator), spacing to figures and headings; block 3 seen in theory-1280-2 (fi).
-- Source of all three blocks read in fi: question then answer, units as inline maths, \cdot used, glossary terms (alkeisaalto, aaltorintama, säde, diffraktio) consistent.
-- Physics seen as consistent: ray ⟂ wavefront; $0{,}30\,\text{m/s}\cdot2{,}0\,\text{s}=0{,}60\,\text{m}$; $b\ll\lambda$ bends around.
+- contact-1 (all of #1-#8): hero and figures 1-6 re-encoded as webp/teacher-approved pictures, all render cleanly, no clipping or change in layout.
+- fy5-11-top-390 (hero, Miksi box, learn list), fy5-11-fig-4-390 (b≈4λ vs b<λ), fy5-11-fig-6-390 (Huygens reflection, labels A, B, C, D, α, β legible), fy5-11-sim-390, fy5-11-sim-1280 (controls, readout, legend).
+- Diff text: "Pysäytä" → "Tauko" in sim.js and inquiry.json howto; consistent, natural Finnish, matches the template's pause wording; no numbers or units changed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

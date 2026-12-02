@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 149d9f8c6d577024
+CONTENT-HASH: 28df8dae968b4788
 
 ## Blocking
 
 ## Polish
-- content/en/FY1/fy1-5/lesson.md:202 (and inquiry.json hook, tarkistus-3 model) — "the speed of the probe relative to the Sun at the crossing was 15.341 km/s": 15.341 km/s is JPL's current (2026) heliocentric speed (packet scope note); at the 2018 crossing it was about 15.4 km/s (the lesson's own "slows by about 0.1 km/s over 2018–2026" implies this). Fix: "The probe's speed relative to the Sun is now $v = 15.341\,\text{km/s}$ (NASA/JPL)" or drop "at the crossing".
-- content/en/FY1/fy1-5/lesson.md:202 — $s_0 = 119.0\,\text{AU}$ (Burlaga et al. 2019, a correct peer-reviewed value) differs from the course brief's 119,7 AU; if *Units and prefixes*/fy1-2 shows 119,7 AU, one sentence should say why the chapters differ (guardrails "Numbers agree between chapters").
-- assets/sims/fy1/fy1-5/sim.js:776 — the readout writes a decimal comma ($2{,}0$) on the English page too (screenshot koe-2); not physics, for the visual reviewer.
+- lesson.md:121 (and inquiry.json hook) — "speed … at the crossing was $15.341\,\text{km/s}$": the scope note gives this as JPL's mission-status speed, and the Principle step says the probe has slowed about 0.1 km/s since 2018. The effect is under 0.1 AU. — Drop "at the crossing" or date the JPL value. (Same as fi.)
+- lesson.md:52/57 — the slope formula is named *average speed*, while the walker before it has $v<0$. — Optionally add "(the speed is $|v|$ when $v<0$)".
+- inquiry.json aineisto, correct-option feedback — the slope is read from two raw points, not from the fitted line the task asks for (guardrail "Fits"). The fit gives 0.49 m/s and 0.44 m, so the answer stands. — "Read from the fitted line …".
 
 ## Checked
-- One script recomputed: worked example v = 0.0088602 AU/day, 2922 days, s = 144.89 AU ≈ 2.17·10¹⁰ km; reasonableness 3.2 AU/yr; Feb 15 2026 model 142.56 AU, difference 0.49 AU; solar deceleration over 2018–2026 integrated ≈ 0.09 km/s ("about 0.1 km/s" right).
-- Siirto 390 m, mistakes 1092 and 270 m; tarkistus-2 v = 3.0 m/s, s₀ = 4.0 m, mistakes 7 and 3; predictions 14 m (distractors 20, 12 m), virhe 23 vs 33 m; exit ticket 30 km and 10 m; pysähdy 18 m, 25 m/s, 72 km/h = 20 m/s.
-- Exactly one correct option in every choice item; every distractor's feedback states the right reason (kertaus slope Δt:Δs on an (s,t) graph; horizontal (t,s) line = rest).
-- Graph figure is to scale (68.8 px/s, 9.6 px/m): lines 3 m/s through 0 and 5 m, triangle Δt = 2 s, Δs = 6 m.
-- Distance-from-Earth vs distance-from-Sun caveat (≤ about 1 AU) stated in the worked example and the tarkistus-3 model answer; comparison conclusion sound.
-- sim.js implements s = s₀ + vt, ds = vt; slope readout (pos(6) − pos(2))/4 s = v; ranges fit the 0–60 m track (10 + 5·10 = 60).
-- Experiments: s₀ and v locked, t varied on a 0.5 s slider (2, 4, 8 s reachable); simState gives s and ds; koe-2 starts at s₀ = 6 m (screenshot).
-- Model box states its assumptions; model values named as such; scope stays at s = s₀ + vt.
-- Hash identical at start and end.
+- The round-1 blocking item is fixed: the aineisto distractor's feedback now says "usually deviate".
+- One script compared en with fi. inquiry.json has the same structure: ids, types, correct options, choice counts, numeric answers, tolerances, mistakes, and experiment initial/locked/vary/min/measure keys. Every number in lesson.md, inquiry.json and exit-ticket.json matches fi, and the fi numbers I recomputed myself.
+- Worked example: 2922 d, 0.0088602 AU/day, 144.89 ≈ 144.9 AU, and the 2.17·10¹⁰ km conversion are right. The model gives 142.56 AU for 15 Feb 2026, against 143.05 AU from Earth. The ±1 AU Earth offset and the slowdown of about 0.087 km/s are right.
+- Predictions 1 and 2, experiments 1 and 2 and the conclusion read correctly in English: they keep position and distance apart, and the model values are called model values.
+- Find the error (23 m), transfer (390 m; mistakes 1092 and 270), checks 1–3 (4.0 m; mistakes 7 and 3) and the exit ticket (30 km; 10 m) are right.
+- Speed is |v| and velocity is signed, consistent with the glossary. The sim's model box states its limits.
+- sim.js and sim-spec are the same as fi (s = s0 + vt; simState gives s and ds).
+- The hash was the same at the start and at the end.

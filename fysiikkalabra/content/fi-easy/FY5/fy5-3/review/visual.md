@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: e6941cb8f646540a
+CONTENT-HASH: 90f6ae99f2cd2e3f
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] second Pysähdy ja mieti block (acceleration) — placed after the paragraph and figure that state the answer outright ("in uniform circular motion the object is accelerating"), so it checks reading rather than thinking — optional: move it before the figure's paragraph's last sentences, or ask "why is the net force not zero?"; keep if the teacher wants a plain recall check.
-- [Minor] opened answers — no capture of an opened answer exists in the packet; layout at 360/390/768/1280 px passed in the deterministic check (answers included) — for the next screenshot round, add an opened-answer capture.
-
-## Vanhan sisällön löydökset
-- none noted
+- [Minor] sim-390 — the sticky canvas's lower edge/shadow touches the first control row; shared templates/site.css, identical on main (measured), not this diff's defect — fix in the shared component if wanted.
+- [Minor] sim-1280 — the Δv panel is clearly smaller than the canvas and leaves empty space above and below it; fine, but it could be larger on a wide screen (optional).
 
 ## Checked
-- selita-390-1..4 (fi; en parts 2 and 4; fi-easy parts 2 and 4): all three blocks at 390 px, closed state; placement after the figure each explains (velocity at the top: left for counterclockwise, correct), card style, heading "PYSÄHDY JA MIETI"/"STOP AND THINK", Vastaus/Answer control, spacing to the following text. Maths in blocks 3 set as inline LaTeX with units, decimal comma (fi, fi-easy) and point (en); 2π·2,0/4,0 ≈ 3,1 m/s presentation fine. Block texts read from the diff.
-- Not captured: opened answers (judged from source and the passing 360 px layout check).
+- sim-390 and sim-1280: the removed note under the simulation is gone. The visible text is now only the lead paragraph, and the Käyttöohje, Mallin oletukset and Laskennan selitys boxes stay closed. Nothing is missing: the blue vectors and the black Δv are labelled on the canvas, and in the side panel (v̄₁, v̄₂, Δv̄). Readout, controls and speed select are intact, with no clipping or overflow. The decimal comma is kept in the readout, which is allowed.
+- contact-1 (captures #1–#12), top-390, fig-2, fig-8, fig-9, plus the hero and the opening figures 3–7 on the contact sheet. These pictures are teacher-approved and unchanged in content. Colours are consistent: velocity blue, Δv dark. The labels are LaTeX and legible at 390 px, and nothing is clipped.
+- The lesson.md diff is only a figure-approval marker, so there is no text change to judge.
+- Not opened separately: the example, stage and exercise captures, which the diff does not touch.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

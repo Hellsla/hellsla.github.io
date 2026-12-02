@@ -493,7 +493,7 @@
         },
         {
           "text": "Noin $2\\,\\text{s}$ eli satakertainen.",
-          "feedback": "Epävarmuus ei kasva, kun mitataan vähemmän jaksoja: yhden jakson mittauksessa ajanoton epävarmuus noin $0{,}2\\,\\text{s}$ kohdistuu suoraan jaksonaikaan. Kymmenen jakson mittauksessa se pienenee jaksoa kohti kymmenesosaan."
+          "feedback": "Ajanoton epävarmuus on noin $0{,}2\\,\\text{s}$ kummassakin mittauksessa. Yhden jakson mittauksessa se kohdistuu suoraan jaksonaikaan, joten jaksonajan epävarmuus on noin $0{,}2\\,\\text{s}$ eli kymmenkertainen, ei satakertainen. Kymmenen jakson mittauksessa se pienenee jaksoa kohti kymmenesosaan."
         }
       ]
     },

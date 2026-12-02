@@ -551,13 +551,24 @@
   const miniBox = document.getElementById('coach-mini');
   const showMini = () => {   // the minikokeet and the practice exam, in the order the goal suggests; closed until opened
     if (!miniBox) return;
-    const names = json2(miniBox.dataset.mini) || {}, ol = el('ol', 'coach-minilist');
-    for (const m of miniOrder(index, st.goal)) {
-      const li = el('li', 'coach-mini-item'), a = el('a', 'coach-task', m.kind === 'exam' ? T.mini_exam : names[m.id] || m.id); a.href = m.href;
-      li.append(a, el('span', 'coach-min', fmt(T.mini_item, { min: m.minutes, pts: m.points })));
-      ol.append(li);
+    const names = json2(miniBox.dataset.mini) || {}, holder = el('div', 'coach-minigroups'), groups = [];
+    for (const m of miniOrder(index, st.goal)) {   // 30 min, 60 min and the whole exam, each group in the goal's order (existing texts only)
+      const key = m.kind === 'exam' ? 'exam' : String(m.minutes);
+      let g = groups.find((x) => x.key === key);
+      if (!g) { g = { key, minutes: m.minutes, items: [] }; groups.push(g); }
+      g.items.push(m);
     }
-    miniBox.querySelector('.coach-mini-body').replaceChildren(ol);
+    for (const g of groups) {
+      const sec = el('section', 'coach-minigroup'), ol = el('ol', 'coach-minilist');
+      if (g.key !== 'exam') sec.append(el('h3', 'coach-minigroup-h', fmt(T.path_mins, { n: g.minutes })));
+      for (const m of g.items) {
+        const li = el('li', 'coach-mini-item'), a = el('a', 'coach-task', m.kind === 'exam' ? T.mini_exam : names[m.id] || m.id); a.href = m.href;
+        li.append(a, el('span', 'coach-min', fmt(T.mini_item, { min: m.minutes, pts: m.points })));
+        ol.append(li);
+      }
+      sec.append(ol); holder.append(sec);
+    }
+    miniBox.querySelector('.coach-mini-body').replaceChildren(holder);
   };
   render(); showMini();
   if (miniBox && location.hash === '#coach-mini') { miniBox.open = true; miniBox.scrollIntoView(); }

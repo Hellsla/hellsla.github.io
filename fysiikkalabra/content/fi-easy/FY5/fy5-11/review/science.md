@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 4c40d34f1779d700
+CONTENT-HASH: f4f0fbce270d5b61
 
 ## Blocking
 
 ## Polish
-
+- lessons/FY5/fy5-11/lesson-answers.py:50 — the comment says obstacle "30 %" for b = 8,0 cm; the script and sim give 32,6 % (my Kirchhoff integral 32,5 %). No student text uses it. — write 33 %.
+- lesson.md:30 — "eikä mikään vedä sitä alas" (free end): the rope's tension does pull the ring back down. The point is that no fixing holds the end at zero. — "eikä mikään kiinnitys pidä sitä paikallaan" (C level).
+- lesson.md:56 — "b < λ → puoliympyränä koko alueelle": by the sim's half-amplitude measure θ = 90° only for b ≲ 0,6λ. "selvästi kapeampi" covers it; keep "selvästi" everywhere.
 
 ## Checked
-- delta review of the three new Pysähdy ja mieti blocks only (scope note 2026-11-20); hash the same at start and end.
-- lesson.md:948 (wavefront and ray): rays point away from the source and are perpendicular to the circular front at every point; agrees with the paragraph just read and the glossary; answerable from it.
-- lesson.md:1009 (Huygens): wavelet radius r = vt = 0,60 m; recomputed in one script (0,30 m/s · 2,0 s = 0,60 m); two significant figures fit the data; uses exactly the paragraph's statement that wavelets travel at the wave's speed. The answer's envelope sentence agrees with the theory.
-- lesson.md:1050 (diffraction): λ/b = 20 m / 0,50 m = 40, so the post is much narrower than λ, the wave bends round it and no clear sheltered region forms; agrees with the paragraph's pier-post statement and the glossary (strong diffraction when width ≲ λ). Distinct from the exercise on the 3,0 cm slit; gives away no later task (inquiry, exit ticket, exercises searched).
-- Placement: each block follows the paragraph (and its figure) it asks about, before the next ### heading; no new physics or later-course content.
-- Rendering: built preview at 360 px with every answer opened: three blocks, no KaTeX error, no overflow (page width 360); capture of the Huygens block checked.
-
-## Vanhan sisällön löydökset
-- (none in the parts read)
+- Recomputed in one script with my own formulas: kertaus 20 m (distractors 1,25 and 0,050), ennuste-1 60°, Esimerkki 50/50/40°, siirto 55° (total turn 180°), tarkistus-2 1,5 (mistakes 150 and 0,00135), exit 65°. All match.
+- Continuous slit, sin θ = 0,603λ/b: 8,7°, 17,6°, 37,1° and 90°, and 23,7° at b/λ = 1,5. These agree with the sim's λ/8 sum (8,7, 17,6, 37,4, 90, 23,8).
+- The 2D Kirchhoff normalisation reproduces the plane wave. Babinet obstacle: 84 % behind a narrow obstacle, 13 % behind a 30 cm one.
+- Rope image pulse: fixed end −3,0 cm and y_end = 0; free end +3,0 cm with the end swinging to 6,0 cm. yh is read only after the incident pulse has gone.
+- Wall mode: the crests are continuous at the wall, the wavelet radii are right, β = α. The Huygens congruence proof is valid.
+- Experiments isolate their parameter, simState gives every measured key, and the slider ranges cover the requested values.
+- Exactly one correct option everywhere. Every distractor's feedback is right.
+- The model and calc boxes and the photo caption state the limits: no damping, uniform depth, no reflection from the barrier, model values.
+- Scope is inside the FY5 täsmennys.

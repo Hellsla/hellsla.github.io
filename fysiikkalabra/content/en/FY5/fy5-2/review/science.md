@@ -1,18 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 7604414c42f94301
+CONTENT-HASH: be8fe05322095da7
 
 ## Blocking
 
 ## Polish
+- lesson.md:278 (Summary) — "For a plank on two supports $N_1 r_1 = N_2 r_2$" leaves out the condition the theory states: an unloaded uniform plank. With a box on it, the distances must be measured from the common centre of mass — add "with no other load".
+- lesson.md:158 vs inquiry.json tarkistus-2 — "In this chapter an anticlockwise moment is positive", but the seesaw solution and its figure take clockwise as positive. Both are valid; reword line 158 to say that the choice is free.
+- inquiry.json koe-2 intro — the negative $N_1$ in the table at $3.6\,\text{m}$ is explained only in the closed model box; a clause "a negative value means toppling" would help.
 
 ## Checked
-- Scope (work queue 20): I judged only the three new pysahdy blocks (lesson.md:262, :334, :421) and how they fit the passages around them.
-- Block 1, single support: placing the support under the centre of mass (mid-plank for a uniform plank) gives the weight zero lever arm about the support, so its moment is zero. This is correct and follows from the painopiste paragraph just above it.
-- Block 2, toppling on the incline: the answer (the vertical line through the centre of mass falls outside the support area, and the weight's moment about the lower edge turns the box over) matches the "Milloin kappale kaatuu" paragraph and the figure. Friction rules out sliding, which is consistent with the text.
-- Block 3, two supports: I recomputed it. With $N_1 r_1 = N_2 r_2$ and $N_1+N_2=G$, for 0,40 m and 1,20 m the nearer support carries 3/4 G and the farther 1/4 G, a 3:1 ratio. The answer is correct and can be worked out from the "Kaksi tukea" paragraph (moments about the centre of mass, plus the sum condition).
-- Nothing is given away. The Ennusta prediction on moving a support comes before Teoria. The Selitystehtävä (why the nearer support carries more) is already stated in the theory paragraph, so the block adds no answer. The numbers do not overlap with the inquiry, exit ticket or exercises (0,40/1,20 m appear nowhere else).
-- Units are LaTeX with a thin space. The fractions are dimensionless.
-- Hash checked at the start and the end: unchanged.
-
-## Vanhan sisällön löydökset
-- inquiry.json Kertaus, F/r distractor: its feedback could add that F/r would have the unit N/m, not Nm (Polish, carried over from the previous report).
+- One script recomputed everything with my own formulas:
+  - log 588.6/392.4/196.2 N
+  - koe-1 98.1/98.1, 78.5/117.7, 49.1/147.2 N
+  - koe-2 N1 78.5, 47.1, 15.7, 0, −15.7 N; limit 3.5 m from moments about support 2
+  - error task 78.5/117.7 N
+  - bolt 1079.1 N (two reference points); mistakes 1962, 981 and 882.9 N (the last also equals G + F_d, so its feedback holds)
+  - seesaw 294.3/188.4/235.4 N; 3/4 split; recall 40 Nm
+- Tipping figure: b/h 1.0 and 0.375 against tan 30° = 0.577, plumb lines on the correct sides, sliding excluded.
+- Couple, component, plank, log and error figures and the board and seesaw model figures (en labels via figures.json): directions, sense of rotation and arrow lengths are right and to scale. The error figure has only the intended error.
+- sim.js implements the `calc` model, with toppling when N < 0. Capture: 261.6/130.8 N correct. The only change since the last pass removes a legend line.
+- Experiments: initial values are inside the control ranges, the locked parameters isolate the varied one, and simState gives N1, N2, xpp and kaatuu.
+- Every choice item has exactly one correct option, and the distractors' feedback is right. The model answers and exit ticket agree with the theory.
+- Scope: FY5 "tasapaino kiertymisen suhteen", with no angular quantities.

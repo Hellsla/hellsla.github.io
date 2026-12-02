@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2c4bced98370c675
+CONTENT-HASH: 225a7ea28ac9d623
 
 ## Blocking
 
 ## Polish
-- [Minor] none.
+- [Minor] inquiry.json Tuntematon metalli, prompt — "ja kulta 19,3 g/cm³ ja nimeä metalli" has two "ja" in a row — "…kulta $19{,}3\,\text{g/cm}^3$. Nimeä metalli ja vastaa yksikössä $\text{g/cm}^3$."
 
 ## Checked
-- batch delta review: new Pysähdy ja mieti blocks judged from the rendering seen in sibling captures (fy1-3, fy1-4, fy1-6) and the source; units in LaTeX; figures unchanged.
+- top-390 (new hero), fig-1-390, fig-4-390 (new displacement picture), stage-tutki-390-2/3/4 (changed task: draw-it-yourself text, prompt, table), layout intact; Ydinajatus wording change read in source.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

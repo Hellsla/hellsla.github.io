@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c8870d9789433bfe
+CONTENT-HASH: a359a6a694341d88
 
 ## Blocking
 - none
 
 ## Polish
-- none
-
-## Vanhan sisällön löydökset
-- none (rajattu laajuus: vain uudet pysahdy-laatikot)
+- [Minor] sim legend — the colour note (violet arrow, orange bar, red column) left the canvas area; Käyttöohje still explains it, which fits the "little text" rule. No action needed.
 
 ## Checked
-batch delta review (round 1): 3 uutta pysahdy-laatikkoa luettu lähteestä (kieli, LaTeX, yksiköt, :n-päätteet); render tarkistettu preview-käännöksellä 360 px, vastaus avattuna, lessonit fy6-1, 2, 10, 12, 13 (yhteinen .stop-think-komponentti): ei vaakavieritystä, ei KaTeX-virheitä, otsikko/kysymys/vastaus selkeät. Vanhat shots eivät sisällä uusia laatikoita.
+- Delta: sim-390, sim-1280, lab-1280 (sim beside the experiments, readout table, renamed buttons Alusta and Tauko, closed boxes), intro-1280 (new hero picture, teacher-approved).
+- Button labels in the capture match the howto text (Käynnistä, Tauko, Alusta). No clipping or overlap, the layout survived, and the LaTeX readouts render.
+- The energia picture and the other figures were not opened (teacher-approved pictures, no change to the SVGs).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

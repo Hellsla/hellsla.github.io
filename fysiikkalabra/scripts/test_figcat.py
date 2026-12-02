@@ -39,7 +39,7 @@ expect("lesson, Sovella and task-only figures are indexed", {"fy1-4/scatter", "f
 kinds = {f["id"]: f["kind"] for f in cat["figures"]}
 expect("kinds are derived: graph, diagram, illustration", (kinds.get("fy1-4/scatter"), kinds.get("fy3-9/iso-processes"), kinds.get("fy3-9/hero")) == ("graph", "diagram", "illustration"), kinds)
 used = {f["id"]: f.get("used_in", []) for f in cat["figures"]}
-expect("where a figure is used is found (lesson section, exercises)", any("lesson.md § " in u for u in used["fy1-4/scatter"]) and any("exercises.json" in u for u in used["fy1-4/scatter-points"]), used["fy1-4/scatter-points"])
+expect("where a figure is used is found (lesson section, exercises)", any("lesson.md § " in u for u in used["fy1-4/scatter"]) and any("exercises.json" in u for u in used["fy1-4/spring-masses"]), used["fy1-4/spring-masses"])
 code, out = run(S / "figcat.py", "find", "boyle")
 expect("find by words without reading a lesson", code == 0 and "fy3-9/boyle-graphs" in out and "<svg" not in out, out)
 code, out = run(S / "figcat.py", "find", "--course", "FY3", "--reusable")
@@ -50,8 +50,8 @@ expect("show prints the entry and only the code that draws it", "def scatter_poi
 EX = T / "content/fi/FY1/fy1-4/exercises/exercises.json"; ORIG = EX.read_text()
 code, out = run(S / "build.py", "fy1-4")
 html = (T / "preview/fy1-4.html").read_text()
-expect("a referenced figure renders inside its exercise", re.search(r'<li id="fy1-4-L2-02"[^>]*>.*?data-fig="fy1-4/scatter-points".*?</li>', html, re.S) is not None, out)
-expect("the rendered figure has its accessible description", 'aria-label="Kuvaaja mittakaavassa: kärryn' in html)
+expect("a referenced figure renders inside its exercise", re.search(r'<li id="fy1-4-L2-05"[^>]*>.*?data-fig="fy1-4/spring-masses".*?</li>', html, re.S) is not None, out)
+expect("the rendered figure has its accessible description", 'aria-label="Kuvitus: teräsjousi riippuu telineestä' in html)
 
 
 def lint_with(fid):
@@ -95,7 +95,7 @@ FIG = T / "lessons/FY1/fy1-4/figures.py"; FORIG = FIG.read_text()
 h0, l0 = hashes()
 FIG.write_text(FORIG.replace("ax.point(0, 1, HEAT)", "ax.point(0, 1, COLD)")); h1, l1 = hashes()
 expect("another figure of the same figures.py leaves the exercise hash alone", h1 == h0, (h0, h1))
-FIG.write_text(FORIG.replace("CART = [(1, 0.6)", "CART = [(1, 0.7)")); h2, l2 = hashes()
+FIG.write_text(FORIG.replace("x, y0, coils, L = 240, 40, 14, 120", "x, y0, coils, L = 240, 40, 14, 130")); h2, l2 = hashes()
 expect("the referenced figure's data changes the exercise hash", h2 != h0, (h0, h2))
 expect("and leaves the lesson's hash alone", l2 == l0, (l0, l2))
 FIG.write_text(FORIG)

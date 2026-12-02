@@ -12,7 +12,7 @@
     {
       "id": "fy1-2-L1-02",
       "level": 1,
-      "text": "Kuun etäisyys Maasta on keskimäärin $384\\,400\\,\\text{km}$. Ilmoita etäisyys megametreinä, kun $1\\,\\text{Mm} = 10^{6}\\,\\text{m}$.",
+      "text": "Kuun etäisyys Maasta on keskimäärin $3{,}844\\cdot10^{5}\\,\\text{km}$. Ilmoita etäisyys megametreinä, kun $1\\,\\text{Mm} = 10^{6}\\,\\text{m}$.",
       "answer": 384.4,
       "unit": "Mm",
       "tolerance": 0.02
@@ -21,8 +21,8 @@
       "id": "fy1-2-L1-03",
       "level": 1,
       "core": true,
-      "text": "Pöydän pituus on $1{,}85\\,\\text{m}$ ja leveys $0{,}92\\,\\text{m}$. Laske pöydän pinta-ala niin monella merkitsevällä numerolla kuin mittaustulokset oikeuttavat.",
-      "answer": 1.7,
+      "text": "Pöydän pituus on $2{,}35\\,\\text{m}$ ja leveys $0{,}80\\,\\text{m}$. Laske pöydän pinta-ala niin monella merkitsevällä numerolla kuin mittaustulokset oikeuttavat.",
+      "answer": 1.9,
       "unit": "m²",
       "tolerance": 0.02
     },
@@ -281,7 +281,7 @@
       "id": "fy1-2-L2-07",
       "level": 2,
       "core": true,
-      "text": "Vesihana täyttää ämpäriä tasaisella virtaamalla $q = 0{,}20\\,\\textsf{l}/\\text{s}$. Oppilas laskee, kauanko $12\\,\\textsf{l}$:n ämpärin täyttäminen kestää.\n\nOppilaan ratkaisu on: ”Aika on virtaaman ja tilavuuden tulo, $t = qV = 0{,}20\\,\\textsf{l}/\\text{s}\\cdot12\\,\\textsf{l} = 2{,}4$.” Hän päättelee, että ämpäri täyttyy $2{,}4$ sekunnissa.\n\nTarkista oppilaan laskun yksiköt ja selitä, mistä yksikkötarkastelu paljastaa virheen. Laske sitten oikea aika minuutteina.",
+      "text": "Vesihana täyttää ämpäriä tasaisella virtaamalla $q = 0{,}20\\,\\textsf{l}/\\text{s}$. Oppilas laskee, kauanko tyhjän $12\\,\\textsf{l}$:n ämpärin täyttäminen kestää.\n\nOppilaan ratkaisu on: ”Aika on virtaaman ja tilavuuden tulo, $t = qV = 0{,}20\\,\\textsf{l}/\\text{s}\\cdot12\\,\\textsf{l} = 2{,}4$.” Hän päättelee, että ämpäri täyttyy $2{,}4$ sekunnissa.\n\nTarkista oppilaan laskun yksiköt ja selitä, mistä yksikkötarkastelu paljastaa virheen. Laske sitten oikea aika minuutteina.",
       "figure": "fy1-2/tap-bucket",
       "kind": [
         "error",
@@ -294,7 +294,7 @@
     {
       "id": "fy1-2-L2-08",
       "level": 2,
-      "text": "Aineisto: <a href=\"https://www.bipm.org/en/si-base-units/kilogram\" target=\"_blank\" rel=\"noopener\">BIPM – The kilogram</a> ja <a href=\"https://www.bipm.org/en/history-si/kilogram\" target=\"_blank\" rel=\"noopener\">BIPM – Kilogrammen historia (History of the SI: kilogram)</a> (luettu 16. marraskuuta 2026)\n\nMiksi kilogramman määritelmä muutettiin? Kansainvälinen paino- ja mittatoimisto BIPM kertoo ensimmäisellä sivulla kilogramman nykyisen määritelmän ja toisella sivulla, miten kilogramma määriteltiin ennen.\n\na) Vertaile kilogramman vanhaa ja nykyistä määritelmää. Miksi kappaleeseen perustuvasta määritelmästä luovuttiin?\n\nb) Oletetaan, että yhden kilogramman vertailukappaleen massa muuttuu yhden milligramman. Laske massan suhteellinen muutos prosentteina. Vertaa tulosta siihen, kuinka paljon BIPM:n mukaan kansallisten vertailukappaleiden massat olivat eronneet kansainvälisen vertailukappaleen massasta.\n\nc) Selitä, miksi luonnonvakioon perustuva määritelmä on kansainvälisen mittaamisen kannalta hyödyllinen.\n\nd) Arvioi, tarkoittaako täsmällisesti määritelty mittayksikkö sitä, että kaikki tällä yksiköllä tehdyt mittaukset olisivat virheettömiä.\n\nVastauskenttään tulee kohdan b) yhden milligramman muutos prosentteina.",
+      "text": "Aineisto: <a href=\"https://www.bipm.org/en/si-base-units/kilogram\" target=\"_blank\" rel=\"noopener\">BIPM – The kilogram</a> ja <a href=\"https://www.bipm.org/en/history-si/kilogram\" target=\"_blank\" rel=\"noopener\">BIPM – Kilogrammen historia (History of the SI: kilogram)</a> (luettu 16. marraskuuta 2026)\n\nBIPM:n mukaan kilogramma oli vuodesta 1889 platina-iridiumista valmistetun kansainvälisen vertailukappaleen massa. Vuoden 2018 päätöksestä lähtien se määritellään Planckin vakion $h$ kiinnitetyn lukuarvon $6{,}626\\,070\\,15\\cdot10^{-34}\\,\\text{J}\\,\\text{s}$ avulla. Kansallisten vertailukappaleiden massat erosivat kansainvälisen kappaleen massasta vuosien 1989–1991 vertailussa mediaaniltaan noin $25\\,\\mu\\text{g}$.\n\na) Vertaile kilogramman vanhaa ja nykyistä määritelmää. Miksi kappaleeseen perustuvasta määritelmästä luovuttiin, ja miksi luonnonvakioon perustuva määritelmä on kansainvälisen mittaamisen kannalta parempi?\n\nb) Oletetaan, että yhden kilogramman vertailukappaleen massa muuttuu yhden milligramman. Laske massan suhteellinen muutos prosentteina ja vertaa sitä kansallisten vertailukappaleiden havaittuun eroon.\n\nVastauskenttään tulee kohdan b) yhden milligramman muutos prosentteina.",
       "kind": [
         "data",
         "concept",
@@ -309,7 +309,7 @@
     {
       "id": "fy1-2-L3-01",
       "level": 3,
-      "text": "Valovuosi on matka, jonka valo kulkee tyhjiössä yhdessä vuodessa. Käytä arvoja $c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$, $1\\,\\text{a} = 3{,}156\\cdot10^{7}\\,\\text{s}$ ja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$. Kuinka monta astronomista yksikköä yksi valovuosi on?",
+      "text": "Valovuosi on matka, jonka valo kulkee tyhjiössä yhdessä vuodessa. Käytä arvoja $c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$, $1\\,\\text{a} = 3{,}156\\cdot10^{7}\\,\\text{s}$ ja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$.\n\na) Kuinka monta astronomista yksikköä yksi valovuosi on?\n\nb) Oppilas väittää: ”Voyager 2 on jo $142\\,\\text{AU}$:n päässä Auringosta, eli se on lähes valovuoden päässä, koska luku $142$ on niin suuri.” Arvioi väite laskemalla, kuinka monta prosenttia valovuodesta $142\\,\\text{AU}$ on.\n\nVastauskenttään tulee kohdan a) tulos.",
       "answer": 63250,
       "unit": "AU",
       "tolerance": 0.02
@@ -317,7 +317,7 @@
     {
       "id": "fy1-2-L3-02",
       "level": 3,
-      "text": "Näytön leveys on tarkalleen $1920\\,\\text{px}$. Kuvassa Kuun halkaisija, $3474\\,\\text{km}$, on yksi kuvapiste. Auringosta Neptunukseen on $30{,}07\\,\\text{AU}$ ja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$. Kuinka moninkertainen Auringon ja Neptunuksen välinen etäisyys olisi tässä mittakaavassa yhden näytön leveyteen verrattuna?",
+      "text": "Näytön leveys on tarkalleen $1920\\,\\text{px}$. Kuvassa Kuun halkaisija, $3474\\,\\text{km}$, on yksi kuvapiste. Auringosta Neptunukseen on $30{,}07\\,\\text{AU}$ ja $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$.\n\na) Kuinka moninkertainen Auringon ja Neptunuksen välinen etäisyys olisi tässä mittakaavassa yhden näytön leveyteen verrattuna?\n\nb) Oppilas väittää, että jos näyttöä vieritetään yksi näytön leveys sekunnissa, Neptunuksen etäisyyden voi vierittää läpi alle minuutissa. Arvioi väite laskemalla vierittämiseen kuluva aika, ja perustele, sopiiko tällainen mittakaavakuva etäisyyksien katsomiseen yhdellä silmäyksellä.\n\nVastauskenttään tulee kohdan a) tulos.",
       "answer": 674.4,
       "unit": "",
       "tolerance": 0.02

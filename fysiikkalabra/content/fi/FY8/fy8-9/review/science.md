@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b2e495e2487ce941
-SCOPE: delta numbers,photo,teacher-figure,wording from 0f23ffb901818a30 base b3ee786
+CONTENT-HASH: 56dfbabe27d119b0
 
 ## Blocking
 
 ## Polish
-- lesson.md:47 (Geiger caption) — the caption says the counter counts "ionisoivia hiukkasia", while the Aktiivisuus paragraph now says "ionisoivista hiukkasista ja fotoneista". For consistency the caption could say "hiukkasia ja fotoneja". This is not an error, because the paragraph states it correctly.
-- lessons/FY8/fy8-9/lesson-answers.py:71 — the comment says "97,62 MBq", but 550 · 0,5^(20,0/8,02) = 97,646 MBq. The comment should say 97,65. It is a comment only, and the rounded 97,6 is correct.
+- lesson.md:150 — "suhteen $N_0/N$ on oltava suurempi kuin $1$" reads like an extra condition, but it follows from $N \le N_0$. The sentence is not wrong, and at $t = 0$ the ratio is exactly $1$. — Optional: "suhde $N_0/N$ on aina vähintään $1$, koska ytimiä vain vähenee".
 
 ## Checked
-- The detector paragraph now says the counter counts pulses from ionising particles and photons that hit the sensor, plus background. This is right for a GM tube (α, β and γ). "Säteilykvanteista" no longer appears in lesson.md, inquiry.json or the lesson code.
-- Caption: the pulse rate is proportional to the activity after the background is subtracted, with a fixed geometry. This is now the right condition (B fixed), and it agrees with the paragraph's background sentence and with the exercises' net counts.
-- Worked example: 20,0/8,02 = 2,4938, (1/2)^2,4938 = 0,17754, and 550 · 0,17754 = 97,646 MBq, which rounds to 97,6 MBq. That is three significant figures, as the Tulos stage states. The Tulos and Järkevyys stages already used 97,6, so the chain now agrees with them. The reasonableness check (between 138 and 69 MBq) holds.
-- The hash was b2e495e2487ce941 at the start and at the end.
+- New subsection "Aika hajoamislaista" (lesson.md:141–150). Each step of the derivation is right. Dividing by $N_0$, then $\ln(a^b) = b\ln a$, gives $\ln(N/N_0) = (t/T_{1/2})\ln\tfrac12 = -(t/T_{1/2})\ln 2$, so $t = T_{1/2}\ln(N_0/N)/\ln 2$. The sign flip from $\ln(N/N_0)$ to $\ln(N_0/N)$ is right.
+- Numerical round trip in Python: $T_{1/2} = 8{,}02\,\text{d}$ and $t = 20{,}0\,\text{d}$ give $N_0/N = 2^{t/T_{1/2}}$, and the new formula returns $20{,}0\,\text{d}$. Both sign forms agree.
+- Activity ($A \propto N$, because $A = \lambda N$ with $\lambda$ constant) and mass ($m \propto N$, as the paragraph above says): replacing the ratio is valid for both. "Same unit for $T_{1/2}$ and $t$" is the right condition for the ratio $t/T_{1/2}$.
+- Scope: ln and $e^{-\lambda t}$ are already in FY8's scope notes and in the lesson ($\lambda = \ln 2/T_{1/2}$). The derivation starts from the decay law and solves in symbols, as the house rules require. There is no contradiction with the worked example, the exercises' approach or the glossary.
+- Hash checked at the start and at the end: unchanged.

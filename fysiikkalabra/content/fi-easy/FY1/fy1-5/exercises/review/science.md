@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 87f70b122b0e9621
+CONTENT-HASH: 00721b8f2daf2c90
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- lessons/FY1/fy1-5/answers.py (L3-01 comment) — "7,90 years -> 7,9 years" contradicts the three-figure answer 7,90 a. — "-> 7,90 a".
+- solutions.md:100 (fy1-5-L3-01, Järkevyys) — it ends with "sopii tulokseen $7{,}9\,\text{a}$" after the Vastaus gives 7,90 a. — Use $7{,}90\,\text{a}$ or "noin 8 vuotta".
 
 ## Checked
-- New fy1-5-L1-09: MAFY water 20 °C 1482,3 m/s · 2,0 s = 2964,6 m = 2,96 km, recomputed; 3,0 km inside tol 0,04.
-- Rearranged rows (Δs = s − s₀, 2d = ct, meeting-time v₂t₀ = (v₂ − v₁)t, area = vt) algebraically correct.
-- Delta: every changed Kaava step checked against the old one: the new rows start from the basic equation (definition or ratio) and solve symbolically to the same final form the Sijoitus substitutes into; no sign, symbol or condition changed.
-- Numeric tokens of the removed and added lines compared by script: no number lost or changed (only added exponents or symbols of the new rows).
-- answer, unit and tolerance of every exercise identical to the Finnish set (content/fi), all ids present; answers.py rerun, every answer within rounding of its json value (unchanged since the passed version).
-- Paragraph splits of Mallivastaus/Vastaus/Periaate texts: same sentences, same numbers.
-- Teacher-approved pictures and figures in the diff not re-judged (teacher-figure).
+- The previous blocking item is fixed: the Vastaus is $7{,}90\,\text{a}$ with three significant figures, which 40,0 AU, 60,0 AU and 12,0 km/s support. `answer` 7.9 (in JSON the same number as 7,90), unit "a", tolerance 0.02.
+- My own formula gives $t = 20{,}0 \cdot 149\,597\,870{,}7\,\text{km} / 12{,}0\,\text{km/s} / 31\,557\,600\,\text{s} = 7{,}9008\,\text{a}$, and answers.py gives 7.900784. The intermediate values 2,9920·10⁹ km and 2,4933·10⁸ s are right.
+- The Kaava step solves $t = (s-s_0)/v$ symbolically first. Järkevyys is a real check: about 2,5 AU/a, so about 8 a.
+- The task states the constant-speed assumption and calls the result a model value. The probe is fictional, so no measured data is invented.
+- L2-07: the gloss "suhteellinen epävarmuus eli epävarmuuden osuus mitatusta ajasta" is a correct definition. No data or answer changed.
+- L3-04: "videoanalyysillä eli videokuvasta kuva kuvalta mittaamalla" is correct. L3-05: "kuvausvälin eli kahden kuvan välisen ajan" is correct. Neither changes a number.
+- All 22 fi-easy answers agree with answers.py within tolerance. The L3-01 answer, unit and tolerance match fi and en.
+- The hash was the same at the start and at the end.

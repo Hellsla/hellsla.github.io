@@ -1,19 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: fa5eaa238b1af839
+CONTENT-HASH: 88f5953f2459f695
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- Block 3 (closed tube, 100 Hz -> 200 Hz?) is nearly the same idea as level-2 exercise 13-15's multiple choice (150 Hz, 450 Hz option). Fine as retrieval, but the exercise is half-answered by the block; consider a different case for the block (open tube vs closed) if the teacher wants no overlap.
-- Block 2 (thicker string) is answerable by recalling one sentence of the paragraph just read; the answer adds the chain v smaller -> f1 = v/(2L) smaller, which is the useful part. Acceptable as a first stop.
+- inquiry.json (virhe, prompt) — "laskee yläpäästään suljetun urkupillin perustaajuuden" is garbled — "Opiskelija laskee suljetun urkupillin perustaajuuden päässään. Pillin pituus on ..."
+- lesson.md (Ilmapatsas putkessa, avoin putki) — "Putkeen mahtuu silloin taas n puolikasta" — "taas" is unclear to an S2 reader — "Putkeen mahtuu silloin n puolikasta aallonpituutta, kuten kielelle."
+- inquiry.json (ennuste-1) — the prompt gives the fundamental (100 Hz), so a student can win by "kaksinkertainen" without the standing-wave reasoning. The experiment can still refute the wrong options (150 Hz and 50 Hz give about 1 mm), so this is not blocking. Optionally make the justification prompt ask "montako puolikasta aallonpituutta kieleen mahtuu?".
+- sim at 390 px (fy5-13-sim-390.png) — the string picture is cropped at the left edge, so the vibrator is half hidden. It is not needed to answer, but the sim looks cut off.
+- lesson.md (Ydinajatus) — one paragraph, "Aalto ja sen heijastus", is about 115 words and ends with an unexplained "Summa ei näytä etenevältä aallolta". Consider a short sentence that says what the sum does look like.
 
 ## Checked
-- Three blocks (after Solmut ja kuvut, Soitin ja sävelkorkeus, Ilmapatsas putkessa), fi-easy; read from lesson.md text, not captures (no block capture exists in shots).
-- Physics correct: adjacent nodes lambda/2 (0.30 m -> 0.60 m); thicker string at the same tension and length has lower v, so lower f1; closed tube has only odd multiples, next is 300 Hz.
-- Each is answerable from the paragraph just read; the node-distance question follows the figure that shows lambda/2; the closed-tube question comes after the odd-multiples paragraph and its figure. Nothing the worked example, exit ticket or inquiry asks later is given away (no 0.30 m or thickness item there).
-- Wording clear and parallel in this language; the 200 Hz question uses a real misconception (n = 2). Maths in LaTeX with units.
-- Rendering: shared component (.stop-think, details/summary, summary at least 2.5 rem, padding reduced under 600 px); layout checks at 360/390/768/1280 px pass. Hash unchanged at start and end.
-
-Vanhan sisällön löydökset
-- ei löydöksiä (vanhaa sisältöä ei arvioitu).
+- Learning path: prerequisites (v = fλ, reflection, superposition) are named with chapters. The hook question is answered by the experiments and the formulas, and the goals (nodes and antinodes, natural frequencies of string and pipe) are covered with no extras.
+- Predictions: both can be refuted by the model (peak 16,7 mm against about 1 mm). Each wrong option's feedback repairs its misconception, and the right options name the evidence.
+- Experiments: locked parameters, the varied quantity and min 3 are sensible. The sim shows the peaks emerging from the boundary conditions (the natural frequencies are not typed in), so it is not a simulation for show.
+- Lesson form: the figures (superposition, nodes, string, pipes) are legible in captures 4–7 and come right after their paragraphs. Every formula has its symbols named. The example has seven stages with the check, and the steps are in order and follow the Finnish.
+- Misconception section covers lambda = L and the 2f₁ mistake for a closed pipe. The transfer task (didgeridoo) has three hints and mistake feedback with real wrong values.
+- Checks: the concept check has misconception-based distractors, the numeric check has mistake feedback, and the explain criteria are observable and match the question. The exit ticket tests the core idea.
+- Selkeä suomi: sentences are short, terms (ilmapatsas, oktaavi, resonanssi) are explained at first use, and the glossary terms match. Numbers with units are in LaTeX.
+- Phone: 390 px sim controls and readout are clear. The 1280 px lab layout puts the sim beside the experiments in one column of tasks.
+- Not judged: the exercise set (reviewed apart).

@@ -23,25 +23,25 @@
       "stage": "herata",
       "type": "choice",
       "optional": true,
-      "title": "Kertaa: toistot ja epävarmuus",
-      "prompt": "Oppilas mittaa kävelyajan viisi kertaa ja saa tulokset $4{,}7\\,\\text{s}$, $4{,}9\\,\\text{s}$, $4{,}6\\,\\text{s}$, $4{,}8\\,\\text{s}$ ja $4{,}7\\,\\text{s}$. Mikä on mittaustuloksen järkevin ilmoitus?",
+      "title": "Kertaa: keskiarvo",
+      "prompt": "Oppilas mittaa saman ajan kolmesti ja saa $2{,}0\\,\\text{s}$, $2{,}2\\,\\text{s}$ ja $1{,}8\\,\\text{s}$. Mikä on mittaustulosten keskiarvo?",
       "choices": [
         {
-          "text": "$4{,}9\\,\\text{s}$, koska suurin lukema on varmin.",
-          "feedback": "Yksittäinen ääriarvo on vain yksi mittaus muiden joukossa. Kun mittaus toistetaan, keskiarvo on parempi arvio kuin suurin tai pienin lukema (luku *Mittaaminen ja mittauksen luotettavuus*)."
+          "text": "$2{,}2\\,\\text{s}$",
+          "feedback": "Tämä on suurin lukema, ei keskiarvo. Keskiarvossa kaikki mittaukset vaikuttavat yhtä paljon (luku *Mittaaminen ja mittauksen luotettavuus*)."
         },
         {
-          "text": "$4{,}74\\,\\text{s}$ ilman epävarmuutta, koska laskin antaa kaksi desimaalia.",
-          "feedback": "Ilman epävarmuutta lukija ei tiedä, kuinka paljon tulos voi heittää: lukemat vaihtelevat jo kymmenesosasekunnin tarkkuudella. Tulos ilmoitetaan epävarmuuden kanssa ja sen mukaisella tarkkuudella (luku *Mittaaminen ja mittauksen luotettavuus*)."
+          "text": "$6{,}0\\,\\text{s}$",
+          "feedback": "Tämä on mittausten summa. Keskiarvoon summa jaetaan vielä mittausten määrällä $3$ (luku *Mittaaminen ja mittauksen luotettavuus*)."
         },
         {
-          "text": "$4{,}74\\,\\text{s} \\pm 0{,}15\\,\\text{s}$: keskiarvo ja epävarmuuden yksinkertaisena arviona puolet vaihteluvälistä, kahdella numerolla, koska ensimmäinen numero on 1.",
-          "correct": true,
-          "feedback": "Oikein. Keskiarvo on $23{,}7\\,\\text{s} : 5 = 4{,}74\\,\\text{s}$ ja puolet vaihteluvälistä on $(4{,}9\\,\\text{s} - 4{,}6\\,\\text{s}) : 2 = 0{,}15\\,\\text{s}$. Epävarmuuden ensimmäinen numero on 1, joten se ilmoitetaan kahdella numerolla ja keskiarvo samaan desimaaliin. Tänään suunnitellaan koe niin, että tämä epävarmuus on mittaukseen nähden pieni."
+          "text": "$2{,}0\\,\\text{s}$",
+          "feedback": "Oikein: keskiarvo on summa jaettuna mittausten määrällä. Summa on $6{,}0\\,\\text{s}$, joten keskiarvo on $6{,}0\\,\\text{s} : 3 = 2{,}0\\,\\text{s}$.",
+          "correct": true
         },
         {
-          "text": "$4{,}7\\,\\text{s}$ ilman epävarmuutta, koska keskiarvo kertoo jo kaiken.",
-          "feedback": "Keskiarvo kertoo tuloksen, mutta ei sitä, kuinka paljon se voi heittää. Ilman epävarmuutta toinen ei voi arvioida, sopiiko tulos ennusteeseen tai toiseen mittaukseen (luku *Mittaaminen ja mittauksen luotettavuus*)."
+          "text": "$0{,}4\\,\\text{s}$",
+          "feedback": "Tämä on vaihteluväli, suurin ja pienin lukema erotettuna: $2{,}2\\,\\text{s} - 1{,}8\\,\\text{s} = 0{,}4\\,\\text{s}$. Se kertoo mittausten hajonnasta, ei tuloksesta (luku *Mittaaminen ja mittauksen luotettavuus*)."
         }
       ]
     },

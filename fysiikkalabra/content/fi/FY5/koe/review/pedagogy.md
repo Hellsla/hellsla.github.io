@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 7b67e96be537b1db
-none
+CONTENT-HASH: 089ea515c7adfd26
 
 ## Blocking
-None.
+none
 
 ## Polish
-- Osa 2 coverage: a student who picks k2 and k3 (torque and gravitation) meets no graph, no uncertainty and no oscillation or wave task apart from k2 d, although the guideline says any two tasks should meet the core. Moving one graph or uncertainty part into k2 or k3 would help.
-- Osa 3: k7 (noise) is almost all intensity level and exposure dose (chapters 15 and 16), with little connection to other chapters. k6 connects sound speed, graph, uncertainty, decibels and diffraction. Both tasks are about sound, so the choice does not test a different part of the course.
-- k7 text: the setting spans seven paragraphs, and the 85/2006 regulation and the 10 dB assumption sit in `source_note`. A student must read all of it to solve the task. Move the facts needed into the task text and shorten it.
-- k6 d (4 p) packs relative uncertainty twice, a dB difference and a judgement into one part. Consider splitting the dB difference out.
-- k4 c, k5 b, k6 a, k6 c and k3 a: the Kaava line starts at a derived or standard form (`k = Δ(T²)/Δl`, `g = 4π²/k`, `v = 2d/t`, `F = γMm/r²`) and puts the basic equation (`T = 2π√(L/g)`) only in Periaate. The simple one-step cases are acceptable. For k4 c, put `T² = 4π²L/g` in the Kaava.
-- k2 d "Mallinna laudan kärki jouseksi" names the model. This is fine at level 2 in Osa 2, but it must not spread to Osa 3.
+- Valinnan kattavuus: Osa 2:n parilla fy5-k2 + fy5-k3 ei ole yhtään kuvaajaa aineistosta eikä mittausepävarmuutta, eikä aaltoja tai ääntä (ne tulevat vain Osa 1:stä ja Osa 3:sta). ohje lupaa, että mikä tahansa kaksi osuvat ytimeen. Siirrä esim. yksi epävarmuus- tai kuvaajaosa k2:een tai k3:een tai kirjaa rajoitus.
+- fy5-k6 e: kriteeri "selittää molemmat tilanteet" on 2 p ilman osapisteytystä. Opiskelija, joka mainitsee vain diffraktion pitkillä aalloilla (kurssin keskeinen idea), voi menettää molemmat pisteet; kapean pyöreän pylvään sirotus on kurssia pidemmälle. Jaa 1 p + 1 p ja sano, että diffraktioperustelu ansaitsee ensimmäisen.
+- fy5-k6 b: "kuvaaja, jonka kulmakerroin on äänen nopeus" kertoo jo akselivalinnan, joten kriteeri (tag transfer) mittaa vähemmän siirtoa kuin väittää. Hyväksytty vaihtoehtoinen kuvaaja tukee tätä; harkitse sanamuotoa "valitse akselit itse".
+- fy5-k7: pitkä lähdeteksti (seitsemän kappaletta) on puhelimella raskas, ja aritmetiikassa on kolme murtopotenssia $2^{n}$ (3,33; −0,67; −2,33). Tiivistä vertailuajan määritelmä yhteen kappaleeseen.
+- fy5-k3 d: kolme vaativaa osaa (laske, vertaa ja selitä, arvioi mallin raja) vain 3 p:llä; harkitse 4 p:tä tai siirrä 1 p a-kohdasta.
+- Desibelien käänteisneliö toistuu k1 j, k5 d, k6 d ja k7 a–e; k5 d ja k6 d ovat samaa laskua. Vaihda toinen, esim. k5 d koskemaan jaksonaikaa tai Dopplerin ilmiötä.
+- fy5-k5 b Järkevyys: "oktaavin perustaajuutta korkeampi" on epäselvä; kirjoita "oktaavia korkeampi kuin perustaajuus".
 
 ## Checked
-- Structure: Osa 1 is 10 items of 2 p, with correct options spread over positions a–d. Distractors are real misconceptions (centrifugal force, dB added together, wrong sign or phase in graphs, frequency changing in a new medium), each explained in its Perustelu. Osa 2 tasks are 15 p each, Osa 3 tasks 20 p each, and the maximum is 70 p. Rubric sums match the part points.
-- Osa 2 has an FBD task (k2 a, k3 c), a graph from data (k4), uncertainty (k4 a) and the main quantitative models. The mix of drawing, explaining, graph and calculation is varied.
-- Osa 3 differs in kind: k6 is experimental and data-driven, and k7 is a technical judgement with numbers. Both start accessibly (k6 a, k7 a). The k7 e rubric rewards a recommendation based on the calculations, and its limitations are specific.
-- The Kaava steps in the solutions (k2 b, k2 c, k3 b, k3 d, k5 d, k7 a–e) start from the basic equation or law and simplify symbolically before Sijoitus. They are consistent with answers.py.
-- The force diagrams (k2 a, k3 c) have the diagram before the equations and name the centrifugal-force misconception. No answer is given away: k2 a asks for the direction of the bolt force and the criteria require a moment argument.
-- Rubric criteria are observable. Yleisiä virheitä are real. The workload fits 120 min.
-- The Finnish is natural, and the links go to appropriate chapters.
+- Rakenne: Osa 1 kymmenen valintaa (oikeat vastaukset A2 B3 C3 D2), Osa 2 neljä 15 p:n tehtävää (valitaan 2), Osa 3 kaksi 20 p:n tehtävää (valitaan 1), 120 min; pisteet täsmäävät, osien ja kriteerien summat oikein.
+- Osa 1 mittaa ymmärrystä: järjestys, suuruusluokka, muutosennuste, kuvaajan valinta (e, i) ja logaritminen taso; vääriksi vaihtoehdoiksi on valittu oikeita virheitä (keskipakoisvoima, desibelien yhteenlasku, harhakäsitys taajuuden noususta); perustelut nimeävät houkuttelevimman virheen. Kuvaajien kuvaukset antavat näkevälle ja ei-näkevälle samat tiedot ilman vastausta.
+- Osa 2: ydinmallit (momentti, gravitaatio ja ympyräliike, heiluri ja kuvaaja, seisova aalto) tuntemattomassa mutta uskottavassa tilanteessa; k2 a ja k3 c vaativat itse piirretyn voimakuvion, ja pultin suunta on todellinen päättelyaskel. k4 yhdistää epävarmuuden, kuvaajan ja systemaattisen virheen. Kohtien taso nousee, ensimmäinen kohta on kaikille aloitettavissa.
+- Osa 3: k6 (kokeellinen, kuvaaja, epävarmuus, diffraktio, luotettavuus) ja k7 (yhteiskunnallinen arvio, suositus, mallin rajat) eroavat lajiltaan; kumpikin päättyy arviointiin; tehtävissä ei nimetä kaavoja.
+- Mallivastaukset: täydellinen rakenne, voimakuvio ennen yhtälöitä, yleiset virheet todellisia, Hyväksytään myös -rivit järkeviä; rubriikit pisteyttävät päättelyn ja tuloksen, eivät epäolennaista.
+- Suomi sujuvaa; ei lihavointeja tehtävissä; vakiot annettu johdannossa.
+- Ei tehty: puhelinkuvakaappausten (360 px) tarkistus, jota paketti ei sisältänyt; docs/coverage/FY5.md koskee Sovella-tehtäviä, ei koetta.

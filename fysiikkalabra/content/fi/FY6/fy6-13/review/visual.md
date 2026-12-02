@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c7b3acf66fafb8be
+CONTENT-HASH: 3475dab96fa14cf3
 
 ## Blocking
 
 ## Polish
-- [Minor] Pysähdy ja mieti box 1 answer — the changed sentence is long (about 40 words) with a nested parenthesis; fine, but could be split after "kasvaa" if the teacher wishes.
+- [Minor] example stage 5, `6750 W` has no thin-space grouping or significant-figure note; harmless since stage 6 states the rounding (6,8 kW).
 
 ## Checked
-batch delta review, round 3, scope only the 3 new Pysähdy ja mieti boxes: rendered the preview myself at 360 and 1280 px with Vastaus open (shot captures show them closed); no red KaTeX, no overflow, \tfrac fractions, \mu\text{F}, (20\,\text{V})^2 and mJ set correctly; wording natural.
+- delta round 2: only the worked example's Tulos stage changed (6,75 J, three and two significant figures). Opened example-390-1 and example-390-2: stages 5-7 render cleanly; 6,75 J is consistent between substitution, result and check (stage 7); LaTeX units with thin spaces, decimal comma, no clipping or overflow. Surrounding layout intact.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -81,12 +81,16 @@ with sync_playwright() as p:
     for code, done, goal, has_work in (("FY1", 0, 45, True), ("FY3", 3, 90, True), ("FY9", 0, 90, False)):
         q.goto(BASE + code + ".html"); q.wait_for_timeout(600)
         n_all = sum(len(c["tasks"]) for c in json.loads(q.evaluate("document.getElementById('fl-course').textContent"))["chapters"])
-        closed = q.is_visible(".my-top > .my-toggle") and q.inner_text(".my-toggle") == "Näytä edistyminen" and q.get_attribute(".my-toggle", "aria-expanded") == "false" and not q.evaluate("document.querySelector('.my-wrap').open")
-        q.click(".my-toggle"); q.wait_for_timeout(300)
-        row = q.evaluate("(() => { const t = document.querySelector('.my-toggle').getBoundingClientRect(), w = document.querySelector('#oma-tyo'); return !w || w.hidden || Math.abs(w.getBoundingClientRect().top - t.top) < 12; })()")
-        expect(f"{code}: the work buttons on the same row as Näytä edistyminen, the view opens below", row and q.get_attribute(".my-toggle", "aria-expanded") == "true" and q.evaluate("document.querySelector('.my-wrap').open"))
+        if code == "FY9":    # work queue 40.3: the course page shows the view open, with no button
+            expect("FY9: no Näytä edistyminen button, the view is open and visible", q.locator(".my-toggle").count() == 0 and q.evaluate("document.querySelector('.my-wrap').open") and q.is_visible("#oma-eteneminen"))
+            closed = True
+        else:
+            closed = q.is_visible(".my-top > .my-toggle") and q.inner_text(".my-toggle") == "Näytä edistyminen" and q.get_attribute(".my-toggle", "aria-expanded") == "false" and not q.evaluate("document.querySelector('.my-wrap').open")
+            q.click(".my-toggle"); q.wait_for_timeout(300)
+            row = q.evaluate("(() => { const t = document.querySelector('.my-toggle').getBoundingClientRect(), w = document.querySelector('#oma-tyo'); return !w || w.hidden || Math.abs(w.getBoundingClientRect().top - t.top) < 12; })()")
+            expect(f"{code}: the work buttons on the same row as Näytä edistyminen, the view opens below", row and q.get_attribute(".my-toggle", "aria-expanded") == "true" and q.evaluate("document.querySelector('.my-wrap').open"))
         cnt = q.inner_text(".pm-count")
-        expect(f"{code}: behind a closed 'Näytä edistyminen', the counter over every task with the goal 45 per op ({cnt}), Oma itsearvio beside it", closed and n_all > 50 and cnt == f"{done}/{n_all} tehtävää tehty · tavoite {goal}"
+        expect(f"{code}: the counter over every task with the goal 45 per op ({cnt}), Oma itsearvio beside it", closed and n_all > 50 and cnt == f"{done}/{n_all} tehtävää tehty · tavoite {goal}"
                and q.is_visible("#oma-itsearvio") and q.locator("#oma-itsearvio .sm-cell:not(.sm-gap)").count() > 20 and (q.locator("#oma-tyo").count() == 1) == has_work, (cnt, n_all))
     q.goto(BASE + "FY3.html"); q.evaluate(WRAP)
     total = sum(len(c["tasks"]) for c in json.loads(q.evaluate("document.getElementById('fl-course').textContent"))["chapters"])

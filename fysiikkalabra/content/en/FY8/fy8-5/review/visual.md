@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 05e017bf7b2ca8c8
+CONTENT-HASH: 58207f0458085430
+SCOPE: delta simulation,teacher-figure,tests-weakened from 05e017bf7b2ca8c8 base b3ee786
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
-
-## Vanhan sisällön löydökset
-(none)
+- [Minor] sim canvas — the removed note ("blue dot inside, grey outside") leaves the dot colours without a legend on the page — confirm the Käyttöohje box says what blue and grey mean.
 
 ## Checked
-round 2 delta, new Stop and think boxes: opened fy8-5-theory-1280-1, fy8-5-stage-selita-390-3 (closed boxes sit in the reading column, green bar, label, question with LaTeX numbers and units, Answer toggle, no clipping at 1280 or 390 px, placed after the paragraph they test); answers read in lesson.md: full sentences, decimal point, units and numbers in LaTeX, colon division, `\cdot`. Boxes' open answer state is not in the captures, judged from source.
+- fy8-5-sim-390, fy8-5-sim-1280: after the note was removed the sim card is intact (canvas, histogram, readout, controls, three closed boxes), no clipping or overflow, LaTeX readout.
+- fy8-5-fig-1-390 (hero picture), fig-2-390 (string, nodes), fig-3-390 (orbitals): the three changed teacher-approved pictures are clean, legible, labels LaTeX, no clipping.
+- Test assertion change judged only as far as it shows on the page.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

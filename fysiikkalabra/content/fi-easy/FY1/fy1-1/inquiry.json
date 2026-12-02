@@ -24,24 +24,24 @@
       "type": "choice",
       "optional": true,
       "title": "Kertaa yläkoulusta",
-      "prompt": "Mikä luku on $10^{-3}$?",
+      "prompt": "Kuinka monta metriä on $1\\,\\text{mm}$?",
       "choices": [
         {
-          "text": "$-1000$",
-          "feedback": "Negatiivinen eksponentti ei tee luvusta negatiivista. Se tarkoittaa jakolaskua: $10^{-3} = \\dfrac{1}{10^{3}} = \\dfrac{1}{1000}$."
+          "text": "$1000\\,\\text{m}$",
+          "feedback": "Tuhat on millimetrien määrä yhdessä metrissä, ei metrien määrä millimetrissä. Millimetri on metrin tuhannesosa. Se on siis paljon pienempi kuin metri."
         },
         {
-          "text": "$0{,}001$",
-          "feedback": "Oikein: $10^{-3} = \\dfrac{1}{1000} = 0{,}001$. Eksponentti $-3$ siirtää desimaalipilkkua kolme paikkaa vasemmalle. Nämä askeleet ovat kymmenpotenssien perusta.",
+          "text": "$0{,}001\\,\\text{m}$",
+          "feedback": "Oikein: metrissä on tuhat millimetriä, joten $1\\,\\text{mm} = \\dfrac{1}{1000}\\,\\text{m} = 10^{-3}\\,\\text{m}$. Etuliite milli tarkoittaa tuhannesosaa.",
           "correct": true
         },
         {
-          "text": "$0{,}0001$",
-          "feedback": "Tässä on yksi nolla liikaa: $0{,}0001 = 10^{-4}$. Luvussa $10^{-3}$ on pilkun jälkeen kolme desimaalia. Viimeinen niistä on ykkönen: $0{,}001$."
+          "text": "$0{,}01\\,\\text{m}$",
+          "feedback": "Tämä on senttimetri: $1\\,\\text{cm} = 10^{-2}\\,\\text{m}$. Millimetri on senttimetrin kymmenesosa. Se on siis vielä pienempi."
         },
         {
-          "text": "$0{,}03$",
-          "feedback": "Tämä on $3\\cdot10^{-2}$, ei $10^{-3}$. Eksponentti kertoo, monennessako desimaalissa ykkönen on. Se ei kerro lukua kolmella."
+          "text": "$0{,}0001\\,\\text{m}$",
+          "feedback": "Tässä on yksi nolla liikaa: $0{,}0001\\,\\text{m} = 10^{-4}\\,\\text{m}$. Metrissä on tuhat millimetriä, ei kymmenentuhatta."
         }
       ]
     },

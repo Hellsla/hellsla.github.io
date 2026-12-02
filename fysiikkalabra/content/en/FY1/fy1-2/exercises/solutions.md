@@ -9,24 +9,25 @@
 **Reasonableness:** A millimetre is a thousand times larger unit than a micrometre, so the numerical value must become a thousand times smaller: from 82 to 0.082. A hair is slightly less than a tenth of a millimetre thick, which fits experience.
 
 ## fy1-2-L1-02
-**Given:** distance between the Earth and the Moon $s = 384\,400\,\text{km}$; $1\,\text{Mm} = 10^{6}\,\text{m}$
+**Given:** distance between the Earth and the Moon $s = 3.844\cdot10^{5}\,\text{km}$; $1\,\text{Mm} = 10^{6}\,\text{m}$
 **Find:** the distance $s$ in megametres
 **Principle:** The distance is the same regardless of the unit. The prefix mega is $10^{6}$ and the prefix kilo $10^{3}$, so $1\,\text{Mm} = 10^{3}\,\text{km}$.
 **Formula:** $$\begin{aligned} 1\,\text{km} &= 10^{-3}\,\text{Mm} \end{aligned}$$
-**Conversions:** A megametre is a thousand kilometres, so a kilometre is a thousandth of a megametre. In place of the kilometre we write $10^{-3}\,\text{Mm}$.
-**Substitution:** $s = 384\,400\,\text{km} = 384\,400\cdot 10^{-3}\,\text{Mm} = 384.4\,\text{Mm}$
-**Answer:** $384.4\,\text{Mm}$. In the tasks of this book the value $384\,400\,\text{km}$, given as a whole number ending in zeros, is exact, and $1\,\text{km} = 10^{-3}\,\text{Mm}$ is exact, so the numerical value is only divided by a thousand and the result is not rounded.
-**Reasonableness:** A megametre is a thousand kilometres, and $384\,400\,\text{km}$ is about $400\,000\,\text{km}$, so the result is about $400\,\text{Mm}$. The distance lies between the powers of ten $10^{8}\,\text{m} = 100\,\text{Mm}$ and $10^{9}\,\text{m} = 1000\,\text{Mm}$, as it should.
+**Conversions:** A megametre is a thousand kilometres, so a kilometre is a thousandth of a megametre. Since $10^{3}\,\text{km} = 1\,\text{Mm}$, we have $1\,\text{km} = 1\,\text{Mm} : 10^{3} = 10^{-3}\,\text{Mm}$. In place of the kilometre we write $10^{-3}\,\text{Mm}$.
+**Substitution:** $s = 3.844\cdot10^{5}\,\text{km} = 3.844\cdot10^{5}\cdot 10^{-3}\,\text{Mm} = 384.4\,\text{Mm}$
+**Answer:** $384.4\,\text{Mm}$, four significant figures like the given value $3.844\cdot10^{5}\,\text{km}$. The conversion factor $1\,\text{km} = 10^{-3}\,\text{Mm}$ is exact, so the conversion does not change the precision: the numerical value is multiplied by a thousandth and the result is not rounded.
+**Reasonableness:** A megametre is a thousand kilometres, and $3.844\cdot10^{5}\,\text{km}$ is about $4\cdot10^{5}\,\text{km}$, so the result is about $400\,\text{Mm}$. The distance lies between the powers of ten $10^{8}\,\text{m} = 100\,\text{Mm}$ and $10^{9}\,\text{m} = 1000\,\text{Mm}$, as it should.
 
 ## fy1-2-L1-03
-**Given:** length $l = 1.85\,\text{m}$ (three significant figures), width $w = 0.92\,\text{m}$ (two significant figures)
+**Given:** length $l = 2.35\,\text{m}$ (three significant figures), width $w = 0.80\,\text{m}$ (two significant figures, the trailing zero is significant)
 **Find:** the area $A$ in square metres
 **Principle:** The area of a rectangle is the product of its sides. The number of significant figures in a product is the same as in the least precise factor: the result cannot be given more precisely than the measurement result with the lowest precision.
 **Formula:** $$\begin{aligned} A &= l\,w \end{aligned}$$
 **Conversions:** Not needed: both sides are already in metres, so the area comes out in the unit $\text{m}\cdot\text{m} = \text{m}^2$.
-**Substitution:** $A = 1.85\,\text{m}\cdot 0.92\,\text{m} = 1.702\,\text{m}^2$
-**Answer:** $1.7\,\text{m}^2$, two significant figures, because the width $0.92\,\text{m}$ is the least precise piece of data.
-**Reasonableness:** With rounded numbers $2\,\text{m}\cdot 1\,\text{m} = 2\,\text{m}^2$, and the result 1.7 is slightly smaller, because both sides were rounded upwards. The square metre is a unit of area, as it should be.
+**Substitution:** $A = 2.35\,\text{m}\cdot 0.80\,\text{m} = 1.88\,\text{m}^2$
+**Answer:** $1.9\,\text{m}^2$, two significant figures, because the width $0.80\,\text{m}$ is the least precise piece of data. The trailing zero of the width is significant: it tells that the width was measured to a hundredth of a metre.
+**Reasonableness:** With rounded numbers $2\,\text{m}\cdot 0.8\,\text{m} = 1.6\,\text{m}^2$ and $2.4\,\text{m}\cdot 0.8\,\text{m} = 1.92\,\text{m}^2$. The result $1.9\,\text{m}^2$ lies between these, as it should. The square metre is a unit of area.
+
 
 ## fy1-2-L1-04
 **Given:** a picture in which an aluminium rod is next to a ruler and the ends of the rod are at the scale of the ruler
@@ -145,7 +146,7 @@ A squared time in the denominator gives the unit $\text{km/h}^2$, which is a uni
 **Reasonableness:** The mass of an apple is usually about $150\,\text{g}$, that is about $0.15\,\text{kg}$, and the values are close to each other. The mean $154.9\,\text{g}$ lies between $147.9$ and $160.8$, as a mean should.
 
 ## fy1-2-L2-07
-**Given:** flow rate $q = 0.20\,\textsf{l}/\text{s}$ and volume of the bucket $V = 12\,\textsf{l}$; the student's result $t = qV = 2.4$ seconds
+**Given:** flow rate $q = 0.20\,\textsf{l}/\text{s}$ and volume of the empty bucket $V = 12\,\textsf{l}$; the student's result $t = qV = 2.4$ seconds
 **Find:** the student's error and the correct filling time $t$ in minutes
 **Principle:** When calculating time, the unit of the result must be a unit of time. The flow rate tells how many litres come per second, so the formula must be $V = qt$.
 **Formula:** $$\begin{aligned} V &= qt \\ t &= \dfrac{V}{q} \end{aligned}$$
@@ -156,7 +157,7 @@ A squared time in the denominator gives the unit $\text{km/h}^2$, which is a uni
 
 ## fy1-2-L3-01
 **Given:** $c = 2.998\cdot10^{5}\,\text{km/s}$, $1\,\text{a} = 3.156\cdot10^{7}\,\text{s}$, $1\,\text{AU} = 1.496\cdot10^{8}\,\text{km}$
-**Find:** the length of one light-year $L$ in astronomical units
+**Find:** a) the length of one light-year $L$ in astronomical units; b) an evaluation of the claim "$142\,\text{AU}$ is almost a light-year"
 **Principle:** The light-year is a unit of length, not of time: it is the distance light travels in a vacuum in a year. Light travels at a constant speed, so the given formula $s = ct$ gives the distance in kilometres, and then the distance is divided by the length of an AU.
 **Formula:** $$\begin{aligned} L &= c\,t \end{aligned}$$
 **Conversions:** $t = 1\,\text{a} = 3.156\cdot10^{7}\,\text{s}$ is already in seconds. In astronomical units the distance is obtained by calculating how many AU ($1.496\cdot10^{8}\,\text{km}$) fit in it.
@@ -164,15 +165,33 @@ A squared time in the denominator gives the unit $\text{km/h}^2$, which is a uni
 **Answer:** $63\,250\,\text{AU}$, written as $6.325\cdot10^{4}\,\text{AU}$, four significant figures like the initial values.
 **Reasonableness:** Light travels one AU in 8.3 minutes, and a year has about $525\,600$ minutes. The ratio $525\,600 : 8.3 \approx 63\,000$ confirms the result.
 
+**Model answer b):** A light-year is $63\,250\,\text{AU}$, so $142\,\text{AU}$ is $\dfrac{142}{63\,250} = 0.00225$, that is $0.225\,\%$ of a light-year, about one part in $445$. The claim is false. The number $142$ seems large because the AU is a small unit compared with the light-year: the comparison must be made in the same unit, not by comparing numerical values alone.
+
+**Self-assessment:** In my answer I
+
+- compare the distances in the same unit ($\text{AU}$)
+- get a share of about $0.225\,\%$
+- state that the claim is false and explain that the large number comes from a small unit.
+
+
 ## fy1-2-L3-02
 **Given:** screen width $W = 1920\,\text{px}$ (exact number); diameter of the Moon $D = 3474\,\text{km} = 1\,\text{px}$; distance $a = 30.07\,\text{AU}$; $1\,\text{AU} = 1.496\cdot10^{8}\,\text{km}$
-**Find:** how many times the width of one screen the distance is in the picture, the ratio $N$
+**Find:** a) how many times the width of one screen the distance is in the picture, the ratio $N$; b) an evaluation of the claim "scrolling takes less than a minute"
 **Principle:** The picture is drawn to scale, so kilometres become pixels when divided by the diameter of the Moon. The ratio $N$ is the number of pixels divided by the width of one screen.
 **Formula:** $$\begin{aligned} N &= \dfrac{a}{D}\cdot\dfrac{1\,\text{px}}{W} \end{aligned}$$
 **Conversions:** The distance in kilometres: $a = 30.07\,\text{AU} = 30.07\cdot 1.496\cdot10^{8}\,\text{km} = 4.498\cdot10^{9}\,\text{km}$. Every $3474\,\text{km}$ is one pixel, so the number of pixels is $$\begin{aligned} &4.498\cdot10^{9}\,\text{km} : 3474\,\text{km} \\ &= 1.295\cdot10^{6} \end{aligned}$$.
 **Substitution:** $N = \dfrac{1.295\cdot10^{6}\,\text{px}}{1920\,\text{px}} = 674.4$
 **Answer:** about $674.4$ times, that is $674.4$ screen widths, four significant figures like the data $30.07\,\text{AU}$, $1.496\cdot10^{8}\,\text{km}$ and $3474\,\text{km}$; the screen width $1920\,\text{px}$ is an exact number and does not limit the precision.
 **Reasonableness:** Neptune is about 1.3 million pixels away, and 1.3 million divided by two thousand is about 650. The result is of the same order of magnitude. So the distance cannot be seen in the picture at a glance: it has to be scrolled through hundreds of screen widths.
+
+**Model answer b):** If the screen is scrolled one screen width per second, $674.4$ screen widths take $674.4\,\text{s} = 11.2\,\text{min}$. The claim "less than a minute" is false: it takes more than ten times as long. So a picture to scale does not suit seeing the distances at a glance: when the Moon is one pixel, the size of the Solar System exceeds the screen hundreds of times, and the distances must be gone through in parts or shown at a smaller scale.
+
+**Self-assessment:** In my answer I
+
+- calculate the scrolling time from the result $674.4$ and get about $11\,\text{min}$
+- state that the claim of less than a minute is false
+- justify that the size of the Moon and the distance to Neptune cannot both fit on one screen.
+
 
 ## fy1-2-L3-03
 **Given:** distance $d = 145\,\text{AU}$, $1\,\text{AU} = 1.496\cdot10^{8}\,\text{km}$, $c = 2.998\cdot10^{5}\,\text{km/s}$; the command arrives and the confirmation returns immediately
@@ -223,9 +242,9 @@ Units do not give the coefficient: for small swings $T = 2\pi\sqrt{\dfrac{L}{g}}
 ## fy1-2-L2-08
 **Given:** BIPM's pages: from 1889 the kilogram was the mass of the international prototype, an object made of platinum-iridium; since the decision of 2018 it is defined by the fixed numerical value of the Planck constant $h$.
 
-In the verification of 1989–1991 the median difference between the national prototypes and the international one was about $25\,\mu\text{g}$. In part b) the change $\Delta m = 1\,\text{mg}$ and the mass $m = 1\,\text{kg}$.
+In the verification of 1989–1991 the median difference between the national prototypes and the international one was about $25\,\mu\text{g}$. The difference given in the task is the figure of the BIPM page and need not be looked up. In part b) the change $\Delta m = 1\,\text{mg}$ and the mass $m = 1\,\text{kg}$.
 
-**Find:** a) a comparison of the definitions and the reason for the change; b) the relative change $\dfrac{\Delta m}{m}$ as a percentage and a comparison with the observed difference; c) the benefit of a definition based on a constant of nature; d) whether a measurement is free of error
+**Find:** a) a comparison of the definitions, the reason for the change and the benefit of a definition based on a constant of nature; b) the relative change $\dfrac{\Delta m}{m}$ as a percentage and a comparison with the observed difference
 
 **Principle:** The definition of a unit says what one kilogram is. A relative change is the change divided by the original value, and it can be calculated only when both are in the same unit.
 
@@ -234,6 +253,16 @@ In the verification of 1989–1991 the median difference between the national pr
 In the new definition the Planck constant has been given an exact numerical value, $h = 6.626\,070\,15\cdot10^{-34}\,\text{J}\,\text{s}$, and the kilogram follows from it together with the definitions of the metre and the second.
 
 The definition based on an object was given up because the comparisons showed the masses of the national copies drifting away from the mass of the international prototype. No one could know which object was changing, since by definition the international prototype always had a mass of exactly $1\,\text{kg}$.
+
+A constant of nature is the same everywhere and at all times. It cannot wear, get dirty, be damaged or be lost like an object.
+
+When the kilogram is based on the Planck constant, any well enough equipped laboratory can realize the kilogram itself, without comparing its weights with one object kept in France. According to BIPM, the new definition assures the long-term stability of the unit of mass and is of more use to modern science.
+
+**Self-assessment a):** In my answer I
+
+- tell that the old kilogram was the mass of one object and the new definition is based on the Planck constant
+- explain that the masses of the copies drifted apart and no one knew which object changed
+- justify that a constant of nature is the same everywhere and at all times and cannot wear or be lost.
 
 **Formula:** $$\begin{aligned} \varepsilon &= \dfrac{\Delta m}{m} \cdot 100\,\% \end{aligned}$$
 
@@ -258,16 +287,14 @@ $$\begin{aligned}
 
 Such small differences do not show in everyday measurements, but in the most precise measurements they matter, and they grow the longer the objects keep changing.
 
-**Model answer c):** A constant of nature is the same everywhere and at all times. It cannot wear, get dirty, be damaged or be lost like an object.
-
-When the kilogram is based on the Planck constant, any well enough equipped laboratory can realize the kilogram itself, without comparing its weights with one object kept in France. According to BIPM, the new definition assures the long-term stability of the unit of mass and is of more use to modern science.
-
-**Model answer d):** No. The definition says exactly what one kilogram is, but every measurement still has an uncertainty.
-
-A balance can be read only to a limited resolution, it has been calibrated only to some accuracy, and the measurement is affected by, for example, the temperature, air currents and the choices of the person measuring. A precise definition ensures that different countries measure the same quantity in the same unit.
-
-How accurate a measurement is still depends on the instrument and the method. That is why a result is written with only the digits the measurement justifies.
-
 **Answer:** A change of one milligram is $0.0001\,\%$, or $10^{-4}\,\%$, of the mass. The result has one significant figure, because the change $1\,\text{mg}$ is given to one figure.
 
 **Reasonableness:** A kilogram has a million milligrams, so one milligram is one millionth. A per cent is one hundredth, so one millionth is $\dfrac{100}{1\,000\,000}\,\% = 0.0001\,\%$.
+
+**Self-assessment b):** In my answer I
+
+- convert the masses to the same unit before dividing: $1\,\text{mg} = 10^{-6}\,\text{kg}$
+- get a change of $0.0001\,\%$
+- compare it with the observed difference $2.5\cdot10^{-6}\,\%$ and state that the change is $40$ times larger.
+
+

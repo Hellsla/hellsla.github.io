@@ -45,7 +45,7 @@
           "answer": {
             "value": 2580,
             "unit": "kg",
-            "tolerance": 0.03
+            "tolerance": 0.04
           },
           "criteria": [
             {
@@ -61,7 +61,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$m \\approx 2{,}6\\,\\text{t}$"
+              "detail": "$m \\approx 2{,}5\\,\\text{t}$, pyöristetty alas, koska kuorma saa olla enintään $2579\\,\\text{kg}$"
             }
           ]
         },
@@ -82,7 +82,7 @@
               "points": 1
             },
             {
-              "text": "Laskee, että vastapainoa voi lisätä enintään noin $1{,}9\\,\\text{t}$, jolloin kärjen suurin kuorma olisi noin $3{,}1\\,\\text{t}$.",
+              "text": "Laskee, että vastapainoa voi lisätä enintään noin $1{,}9\\,\\text{t}$, jolloin kärjen suurin kuorma olisi noin $3{,}0\\,\\text{t}$.",
               "tag": "math",
               "points": 1
             },

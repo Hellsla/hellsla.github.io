@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d645dbb668c8f4cb
+CONTENT-HASH: 78b6340b20ed733a
 
 ## Blocking
-(ei mitään)
+(none)
 
 ## Polish
-(ei mitään)
-
-## Vanhan sisällön löydökset
-(ei tutkittu; rajattu laajuus)
+(none)
 
 ## Checked
-batch delta review (rajattu): 3 uutta pysahdy-laatikkoa renderöitynä preview/fy6-6.html, vastaukset avattuina 360 ja 1280 px (laatikkokuvat, ei sivun vanhoja kaappauksia): ei punaista KaTeXia, ei vaakavieritystä, ketjut rivittyvät, kieli luettu.
+- Delta: sim button renames (Alusta, Tauko) and removed colour note. Opened fy6-6-sim-390, sim-1280, lab-1280: buttons fit on one row, readout and LaTeX labels intact, no overflow. The colour meanings are in the Käyttöohje (howto), which matches the new button names. grep finds no stale "Nollaa" or "Pysäytä" in inquiry.json or lesson.md.
+- Hero picture: top-390 and fig-1-390 (toaster, the phenomenon is clear, no clipping). Theory-1280-1: the energy figure and the layout around it are intact.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

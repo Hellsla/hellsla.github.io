@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 763ab4659971eb79
+CONTENT-HASH: 602b061b2c235e7b
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy1-2 pendulum task Vastaus — the pill holds only "a = 1/2" and "b = …, c = 0" continues in prose — put all three exponents in the pill. (Not in this diff.)
+- [Minor] exercises.json 2-17 (L2-07) — the student's claim is in straight quotes " " while other tasks use ”…” — use ”…” (carried from the previous report).
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), captures from the lesson's review/shots folder (current for this hash): open-exercises-1280-5 and -6, L3-1280-5 (L1-07, 2-8, the pendulum Kaava).
-- Rows align at the relation sign, no clipping or overflow, fractions and subscripts legible, blocks sit apart from the text, the trailing "Tässä …" sentences read as their own line under the block; Muunnokset, Sijoitus, Vastaus and Järkevyys survived. No figures in the delta.
+- Delta (L1-02 Järkevyys, lesson shots folder): open-exercises-1280-1 (2-2 solution: $3{,}844\cdot10^{5}\,\text{km}$ and $4\cdot10^{5}\,\text{km}$ set correctly), -2, L2-1280-4 to -9 (2-15, 2-16, 2-18 BIPM with Mallivastaus a/b, Itsearviointi, Kaava, Muunnokset in the card), stage-exercises-390-1 (2-17 task text).
+- L2-07 (2-17) solution is not in any open-solution capture (the core card is captured closed); its source (Muunnokset, Sijoitus, Vastaus) reads well and the formulas are set as one inline chain each. Judged from source only.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

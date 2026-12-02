@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1102d40981304085
+CONTENT-HASH: 35eba6679b24fc5b
 
 ## Blocking
 
 ## Polish
-- [Minor] third Pysähdy ja mieti block (energy) — the paragraph just before already states the answer almost word for word, so the block tests recall only — optional: ask for the reason (less energy to nodal lines, more to constructive places) or accept as a quick check.
-
-## Vanhan sisällön löydökset
-- ei havaintoja (muuta kuin tunnettu `.side`-tarkistus, sama kuin mainissa).
+- [Minor] sim-390 — the checkbox sits on its own row above its label "Näytä solmuviivat", so the control and label look detached — put the label beside the box (shared component).
 
 ## Checked
-- fi-easy theory-1280-1 and -3 (all three blocks, closed answers), fi also theory-1280-2 and stage-selita-390-1 (block 1 at 390 px). Blocks: green left rule, small caps label, question with units set as maths, Vastaus disclosure; placement after the paragraph they test, none ahead of the answer; layout 360/390/768/1280 deterministic checks ok (opened answers covered by them). Language reads naturally, units LaTeX with correct decimal separator.
+- sim-390 and sim-1280: the button now reads "Tauko" (a clear label, and the toggle to "Käynnistä" is consistent). The removed note under the simulation leaves no gap; readout, controls and closed boxes are intact with no clipping.
+- fig-1-390, fig-2-390, fig-3-390, fig-4-390 and intro-1280 (the new pictures): legible, nothing clipped, labels in LaTeX, and the opening illustration matches the Miksi question.
+- Not opened: fig-5 (not in the diff) and the exercises (unchanged). The lesson.md change is teacher-approved text; layout was checked through the captures above.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

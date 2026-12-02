@@ -294,7 +294,7 @@
         {
           "text": "If the deviation is almost the same for all the LEDs, it mainly shifts the line and hardly changes the slope from which $h$ is obtained.",
           "correct": true,
-          "feedback": "Correct. The measured threshold voltage is slightly smaller than $\\tfrac{hf}{e}$ for all the LEDs, by about $0.1\\,\\text{V}$. Such an almost constant difference shows in the constant term $b$, but the slope $\\tfrac{h}{e}$ remains. This is why the Planck constant is determined precisely from the slope and not from one LED."
+          "feedback": "Correct. In this chapter's data the measured threshold voltage is about $0.1\\,\\text{V}$ lower than $\\tfrac{hf}{e}$ for every LED. Such an almost constant difference shows in the constant term $b$, but the slope $\\tfrac{h}{e}$ remains. This is why the Planck constant is determined precisely from the slope and not from one LED."
         },
         {
           "text": "The line must be forced to pass through the origin, whereby its slope gives the correct Planck constant.",

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3ff11295e5514cc9
+CONTENT-HASH: 82c40953dd0e2435
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- inquiry.json johtopaatos criterion 2 — "the image becomes more accurate" is less observable than a statement tied to model values; consider "the image sharpens: the brightest spot moved towards the tumour as N grew".
 
 ## Checked
-batch delta review: CT dose (800 x 0.010 = 8 mSv, ratio 80) and PET time-of-flight (x = 6 cm) boxes verified; the latter is supported by the lesson's time-of-flight paragraph, though it is a demanding pause box; the 'which side' answer (side of the detector that registered first) is correct.
-
-## Vanhan sisällön löydökset
-- none
+- prior holds only the positron (beta plus decay, chapter cited); annihilation is given as context in the hook without citation.
+- ennuste-1 is fair: its premises (two opposite photons) are stated, and the open question (where on the segment, why many coincidences are needed) is not disclosed.
+- Translation matches the Finnish: same content, 511 keV in LaTeX.
+- Hash at start and end: 82c40953dd0e2435.

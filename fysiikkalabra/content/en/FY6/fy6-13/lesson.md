@@ -230,7 +230,7 @@ The capacitance of the capacitor of a camera flash unit is $150\,\mu\text{F}$, a
 
 <!-- vaihe -->
 
-**Answer.** About $6.8\,\text{J}$ is stored in the capacitor, and the average power during the flash is about $6.8\,\text{kW}$, two significant figures. The energy $W$ is obtained from the capacitance and the voltage, and the power $P$ by dividing it by the discharge time $1.0\,\text{ms}$.
+**Answer.** About $6.75\,\text{J}$ is stored in the capacitor, and the average power during the flash is about $6.8\,\text{kW}$. The energy has three significant figures and the power two. The energy $W$ is obtained from the capacitance and the voltage, and the power $P$ by dividing it by the discharge time $1.0\,\text{ms}$.
 
 <!-- vaihe -->
 

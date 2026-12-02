@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3ff11295e5514cc9
+CONTENT-HASH: 82c40953dd0e2435
 
 ## Blocking
+(none)
 
 ## Polish
-
-## Vanhan sisällön löydökset
-None.
+- Earlier polish items (tungsten K lines, "150 000 times" only for violet, inverse-square "approximately", exit-ticket time-of-flight wording, seed-73 tie note) are untouched by this diff and still stand.
 
 ## Checked
-batch delta review: CT box: 800 · 0.010 mSv = 8 mSv, ratio 80, one projection a tenth of the 0.1 mSv chest X-ray (the only chest X-ray dose in FY8, so no cross-chapter contradiction); "tens of times" agrees. PET box: path difference 2x = cΔt = 12 cm, x = 6.0 cm, on the side of the detector hit first; geometry correct.
+- Prior item now only: β⁺ decay emits a positron, the antiparticle of the electron; correct, matches lesson.md:13 ("antiparticle") and the chapter title.
+- Hook: the tracer emits positrons (F-18, β⁺: right); annihilation gives two $511\,\text{keV}$ photons (recomputed $m_ec^2 = 511.0\,\text{keV}$) "in nearly opposite directions" — my round-1 polish is resolved and the hook agrees with lesson.md:59, 204, 304.
+- The hook states the photon pair, not how the line of response locates the source, so the opening question stays open.
+- Same physics as the Finnish change.
+- Content hash identical at start and end.

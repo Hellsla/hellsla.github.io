@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b54d1bd97a313d64
+CONTENT-HASH: f51b5fbd6c32e740
 
 ## Blocking
 
 ## Polish
-- [Minor] OLD: nothing in the new boxes; inline \\tfrac fractions in answers are small but legible.
+- [Minor] Common misconception box (not opened in a capture) — the new wording is plain prose with no numbers, so nothing can break; the sentence "The actual voltage of the branch is smaller, because …" is fluent and unambiguous. No change needed.
 
 ## Checked
-batch delta review (round 2): the three "Stop and think" boxes (aside.stop-think) of fy6-5, rendered by me from a fresh build at 360 px with the answers opened (the lesson-folder captures predate the boxes): no clipping, no horizontal overflow (page width 360), no KaTeX error, decimal point and upright units correct, question and answer read clearly.
+- fy6-5-theory-1280-2 and -3: the added "against the current ΔV = +RI" renders in KaTeX with correct spacing, and the paragraph and the display formulas are aligned.
+- fy6-5-fig-6-390: the potential graph is unchanged and legible. Its labels are LaTeX with upright units.
+- The common misconception and summary boxes are closed in the captures. The diff there is text only, with no new symbols beyond `$R_1$`, which is typeset the same way as elsewhere.
+- Other captures not opened: the diff does not touch them.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

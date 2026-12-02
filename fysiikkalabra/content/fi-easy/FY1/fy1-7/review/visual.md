@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d3444d198acc8cdf
+CONTENT-HASH: e3ad841192b297a5
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] inquiry.json Tuntematon metalli — "Sen voi lukea kuvaajasta. Sen voi myös laskea…" two "Sen" sentences in a row is acceptable for easy Finnish; no change needed.
 
 ## Checked
-batch delta review: the diff only adds "Pysähdy ja mieti" blocks; opened the rendered block in fy1-1 (stage-selita-390-2) and fy1-4 (theory-1280-1): green card, label, question and closed Vastaus read well, no clipping, numbers with units in LaTeX, Finnish natural; figures untouched.
+- stage-tutki-390-2 (changed task: Piirrä itse, table, short sentences, units in LaTeX); hero and displacement pictures as on the Finnish page; Ydinajatus wording read in source. Layout intact.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

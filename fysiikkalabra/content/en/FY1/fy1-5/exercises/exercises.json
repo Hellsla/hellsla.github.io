@@ -254,9 +254,9 @@
     {
       "id": "fy1-5-L3-01",
       "level": 3,
-      "text": "The Voyager 2 probe crossed the heliopause on 5 November 2018 at a distance of $119.0\\,\\text{AU}$ from the Sun (Burlaga et al. 2019), and its speed relative to the Sun was then $15.341\\,\\text{km/s}$ (NASA/JPL). Assume the speed is constant.\n\nHow many days after the heliopause crossing is the probe, according to the model, $150\\,\\text{AU}$ from the Sun? Use the values $1\\,\\text{AU} = 149\\,597\\,870.7\\,\\text{km}$ and $1\\,\\text{day} = 86\\,400\\,\\text{s}$. The result is a model value.",
-      "answer": 3500,
-      "unit": "days",
+      "text": "A research probe is $40.0\\,\\text{AU}$ from the Sun and moves directly away from it at a speed of $12.0\\,\\text{km/s}$. Assume the speed is constant.\n\nIn how many years is the probe, according to the model, $60.0\\,\\text{AU}$ from the Sun? Use the values $1\\,\\text{AU} = 149\\,597\\,870.7\\,\\text{km}$ and $1\\,\\text{a} = 31\\,557\\,600\\,\\text{s}$. The result is a model value.",
+      "answer": 7.90,
+      "unit": "a",
       "tolerance": 0.02
     },
     {

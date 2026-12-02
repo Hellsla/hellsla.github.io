@@ -36,7 +36,13 @@ Aika on kolme kertaa pidempi. Siksi myös matka on kolme kertaa pidempi: $18\,\t
 ```
 
 ### Lineaarinen malli
-Tasainen liike on malli, ei todellisuus. Pyöräilijä polkee epätasaisesti. Voyager 2 hidastuu hieman Auringon vetovoiman takia. Malli on silti hyvä, kun nopeus muuttuu tarkasteltavana aikana vain vähän. Mallin kuvaaja on suora. Suoraa kuvaa lineaarinen malli: paikka muuttuu yhtä paljon jokaista sekuntia kohti. Mallilla lasketut arvot ovat mallin arvoja. Niitä verrataan mittauksiin.
+Tasainen liike on malli, ei todellisuus. Pyöräilijä polkee epätasaisesti. Voyager 2 hidastuu hieman Auringon vetovoiman takia. Malli on silti hyvä, kun nopeus muuttuu tarkasteltavana aikana vain vähän. Mallin kuvaaja on suora. Suoraa kuvaa lineaarinen malli: paikka muuttuu yhtä paljon jokaista sekuntia kohti. Mallilla lasketut arvot ovat mallin arvoja. Niitä verrataan mittauksiin. Suunta kuuluu malliin. Jos kappale liikkuu valittuun positiiviseen suuntaan, $v > 0$ ja $(t, s)$-suora nousee. Jos se liikkuu vastakkaiseen suuntaan, $v < 0$ ja suora laskee. Silloin kulmakerroin on negatiivinen. Vauhti eli nopeuden suuruus on kulmakertoimen itseisarvo $|v|$.
+
+```pysahdy
+Kävelijä on hetkellä $0\,\text{s}$ paikassa $12\,\text{m}$ ja hetkellä $4{,}0\,\text{s}$ paikassa $4{,}0\,\text{m}$. Paikka pienenee tasaisesti. Mikä on suoran kulmakerroin ja mikä kävelijän vauhti?
+---
+Paikan muutos on $\Delta s = 4{,}0\,\text{m} - 12\,\text{m} = -8{,}0\,\text{m}$. Aikaväli on $\Delta t = 4{,}0\,\text{s}$. Siksi kulmakerroin on $v = -8{,}0\,\text{m} : 4{,}0\,\text{s} = -2{,}0\,\text{m/s}$. Miinusmerkki kertoo, että kävelijä liikkuu negatiiviseen suuntaan eli kohti nollakohtaa. Vauhti on $|v| = 2{,}0\,\text{m/s}$.
+```
 
 ## Kaava: Tasainen liike
 Oletetaan, että kappale on tarkastelun alussa ($t = 0$) paikassa $s_0$. Kappale liikkuu suoraa pitkin vakionopeudella $v$. Sen paikka hetkellä $t$ on
@@ -46,7 +52,7 @@ s = s_0 + v t
 missä $s$ on paikka (m) valitusta nollakohdasta mitattuna, $s_0$ alkupaikka (m), $v$ nopeus (m/s) ja $t$ aika alusta (s). Kappaleen kulkema matka on $\Delta s = s - s_0 = vt$. Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan. Siksi nopeus on positiivinen.
 
 ### Nopeus kuvaajasta
-$(t, s)$-kuvaaja on suora. Suoran kulmakerroin on nopeus:
+$(t, s)$-kuvaaja on suora. Suoran kulmakerroin on nopeus. Tasaisessa liikkeessä nopeus on sama kuin keskivauhti:
 ```kaavat
 keskivauhti :: v = \frac{\Delta s}{\Delta t}
 ```
@@ -139,7 +145,7 @@ s = s_0 + v t
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$. Siksi nopeus muunnetaan yksikköön AU/vrk. Yksiköiden paikalle sijoitetaan $1\,\text{km} = \tfrac{1}{149\,597\,870{,}7}\,\text{AU}$ ja $1\,\text{s} = \tfrac{1}{86\,400}\,\text{vrk}$. Saadaan $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} = 15{,}341 \cdot \tfrac{1}{149\,597\,870{,}7}\,\text{AU} : \left(\tfrac{1}{86\,400}\,\text{vrk}\right) = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
+**Yksikkömuunnokset.** Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$ (vrk eli vuorokausi). Siksi nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa. Ensin sekunnit muunnetaan vuorokausiksi. Sijoitetaan $1\,\text{vrk} = 86\,400\,\text{s}$. Silloin $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} \cdot 86\,400\,\tfrac{\text{s}}{\text{vrk}} = 1\,325\,462\,\tfrac{\text{km}}{\text{vrk}}$. Sitten kilometrit muunnetaan tähtitieteellisiksi yksiköiksi. Sijoitetaan $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$. Silloin $v = \dfrac{1\,325\,462\,\text{km/vrk}}{149\,597\,870{,}7\,\text{km/AU}} = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
 
 <!-- vaihe -->
 
@@ -162,11 +168,12 @@ s &= s_0 + v t \\
 
 **Järkevyys.** Nopeus $15\,\text{km/s}$ vie vuodessa noin $15\,\text{km/s} \cdot 3{,}16 \cdot 10^{7}\,\text{s} \approx 4{,}7 \cdot 10^{8}\,\text{km} \approx 3{,}2\,\text{AU}$. Kahdeksassa vuodessa luotain etenee siis noin $26\,\text{AU}$, ja $119{,}0\,\text{AU} + 26\,\text{AU} \approx 145\,\text{AU}$.
 
+### Vertailu havaintoon
 Sama malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\,\text{AU}$. NASA/JPL:n Voyager-tilannesivu ilmoitti helmikuussa 2026 luotaimen etäisyydeksi Maasta $143{,}05\,\text{AU}$.
 
 Maa kiertää Aurinkoa. Siksi luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta vuoden mittaan jopa noin $1\,\text{AU}$.
 
-Ero $0{,}5\,\text{AU}$ on tätä pienempi. Malli ja havainto täsmäävät siis noin $1\,\text{AU}$:n tarkkuudella. Tarkemmin tämä vertailu ei mallia testaa. Ero on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
+Ero $0{,}5\,\text{AU}$ on tätä pienempi. Malli ja havainto täsmäävät eli sopivat yhteen noin $1\,\text{AU}$:n tarkkuudella. Tarkemmin tämä vertailu ei mallia testaa. Ero on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että tasaisessa liikkeessä paikka kaksinkertaistuu, kun aika kaksinkertaistuu. Näin käy vain, jos liike alkaa nollakohdasta. Kärry on alussa kohdassa $s_0 = 6\,\text{m}$ ja etenee nopeudella $2{,}0\,\text{m/s}$. Hetkellä $2{,}0\,\text{s}$ se on paikassa $10\,\text{m}$ ja hetkellä $4{,}0\,\text{s}$ paikassa $14\,\text{m}$. Se ei ole $20\,\text{m}$:ssä. Matka sen sijaan kaksinkertaistuu: $4{,}0\,\text{m}$ muuttuu $8{,}0\,\text{m}$:ksi. Toinen virhe on laskea nopeus paikan ja ajan osamääränä $s : t$. Nopeus on kuitenkin paikan muutoksen ja aikavälin osamäärä. Kun $s_0 \neq 0$, nopeus on $\Delta s : \Delta t$, ei $s : t$.

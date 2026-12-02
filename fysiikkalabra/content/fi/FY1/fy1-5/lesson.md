@@ -36,7 +36,13 @@ Aika kolminkertaistuu, joten myös matka kolminkertaistuu: $18\,\text{m}$. Matka
 ```
 
 ### Lineaarinen malli
-Tasainen liike on malli, ei todellisuus. Pyöräilijä polkee epätasaisesti, ja Voyager 2 hidastuu hieman Auringon vetovoiman takia. Malli on silti hyvä, kun nopeus muuttuu tarkasteltavana aikana vain vähän. Sen kuvaaja on suora, ja suoraa kuvaa lineaarinen malli: paikka muuttuu yhtä paljon jokaista sekuntia kohti. Mallilla lasketut arvot ovat mallin arvoja, joita verrataan mittauksiin.
+Tasainen liike on malli, ei todellisuus. Pyöräilijä polkee epätasaisesti, ja Voyager 2 hidastuu hieman Auringon vetovoiman takia. Malli on silti hyvä, kun nopeus muuttuu tarkasteltavana aikana vain vähän. Sen kuvaaja on suora, ja suoraa kuvaa lineaarinen malli: paikka muuttuu yhtä paljon jokaista sekuntia kohti. Mallilla lasketut arvot ovat mallin arvoja, joita verrataan mittauksiin. Suunta kuuluu malliin: jos kappale liikkuu valittuun positiiviseen suuntaan, $v > 0$ ja $(t, s)$-suora nousee, ja jos se liikkuu vastakkaiseen suuntaan, $v < 0$ ja suora laskee. Silloin kulmakerroin on negatiivinen, ja vauhti eli nopeuden suuruus on kulmakertoimen itseisarvo $|v|$.
+
+```pysahdy
+Kävelijä on hetkellä $0\,\text{s}$ paikassa $12\,\text{m}$ ja hetkellä $4{,}0\,\text{s}$ paikassa $4{,}0\,\text{m}$. Paikka pienenee tasaisesti. Mikä on suoran kulmakerroin ja mikä kävelijän vauhti?
+---
+Paikan muutos on $\Delta s = 4{,}0\,\text{m} - 12\,\text{m} = -8{,}0\,\text{m}$ ja aikaväli $\Delta t = 4{,}0\,\text{s}$, joten kulmakerroin on $v = -8{,}0\,\text{m} : 4{,}0\,\text{s} = -2{,}0\,\text{m/s}$. Miinusmerkki kertoo, että kävelijä liikkuu negatiiviseen suuntaan eli kohti nollakohtaa. Vauhti on $|v| = 2{,}0\,\text{m/s}$.
+```
 
 ## Kaava: Tasainen liike
 Oletetaan, että kappale on tarkastelun alussa ($t = 0$) paikassa $s_0$ ja liikkuu suoraa pitkin vakionopeudella $v$. Sen paikka hetkellä $t$ on
@@ -139,7 +145,7 @@ s = s_0 + v t
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$, joten nopeus muunnetaan yksikköön AU/vrk. Yksiköiden paikalle sijoitetaan $1\,\text{km} = \tfrac{1}{149\,597\,870{,}7}\,\text{AU}$ ja $1\,\text{s} = \tfrac{1}{86\,400}\,\text{vrk}$: $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} = 15{,}341 \cdot \tfrac{1}{149\,597\,870{,}7}\,\text{AU} : \left(\tfrac{1}{86\,400}\,\text{vrk}\right) = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
+**Yksikkömuunnokset.** Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$, joten nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa. Ensin sekunnit vuorokausiksi: sijoitetaan $1\,\text{vrk} = 86\,400\,\text{s}$, jolloin $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} \cdot 86\,400\,\tfrac{\text{s}}{\text{vrk}} = 1\,325\,462\,\tfrac{\text{km}}{\text{vrk}}$. Sitten kilometrit tähtitieteellisiksi yksiköiksi, $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$: $v = \dfrac{1\,325\,462\,\text{km/vrk}}{149\,597\,870{,}7\,\text{km/AU}} = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
 
 <!-- vaihe -->
 
@@ -162,6 +168,7 @@ s &= s_0 + v t \\
 
 **Järkevyys.** Nopeus $15\,\text{km/s}$ vie vuodessa noin $15\,\text{km/s} \cdot 3{,}16 \cdot 10^{7}\,\text{s} \approx 4{,}7 \cdot 10^{8}\,\text{km} \approx 3{,}2\,\text{AU}$, joten 8 vuodessa luotain etenee noin $26\,\text{AU}$ ja $119{,}0\,\text{AU} + 26\,\text{AU} \approx 145\,\text{AU}$.
 
+### Vertailu havaintoon
 Sama malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\,\text{AU}$. NASA/JPL:n Voyager-tilannesivu ilmoitti helmikuussa 2026 luotaimen etäisyydeksi Maasta $143{,}05\,\text{AU}$.
 
 Maa kiertää Aurinkoa, joten luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta vuoden mittaan jopa noin $1\,\text{AU}$.

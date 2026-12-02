@@ -233,10 +233,10 @@ where $A$ is the mass number, that is, the number of nucleons. The graph shows i
   <foreignObject x="147.5" y="255" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">${}^{2}\text{H}$</div></foreignObject>
 </svg>
 
-The graph shows when a nuclear reaction releases energy: when the nuclei formed are more tightly bound than the original ones, the binding energy increases and the difference is released. The joining of light nuclei, **fusion**, and the splitting of a heavy nucleus, **fission**, move nucleons towards the peak of the graph. They are discussed in the chapter *Fission, fusion and nuclear power*.
+The graph shows when a nuclear reaction releases energy: when the numbers of protons and neutrons do not change (fission, fusion, alpha decay) and the nuclei formed are more tightly bound than the original ones, the binding energy increases and the difference is released. The joining of light nuclei, **fusion**, and the splitting of a heavy nucleus, **fission**, move nucleons towards the peak of the graph. They are discussed in the chapter *Fission, fusion and nuclear power*.
 
 ```pysahdy
-In a nuclear reaction there are equally many nucleons on both sides. The total binding energy of the starting nuclei is $1800\,\text{MeV}$ and that of the products $1805\,\text{MeV}$. Is energy released or needed, how much, and how does the mass change?
+In a nuclear reaction the numbers of protons and neutrons do not change (fission, fusion, alpha decay), so there are equally many nucleons on both sides. The total binding energy of the starting nuclei is $1800\,\text{MeV}$ and that of the products $1805\,\text{MeV}$. Is energy released or needed, how much, and how does the mass change?
 ---
 Energy is released: the products are bound more tightly, so the difference $1805\,\text{MeV} - 1800\,\text{MeV} = 5\,\text{MeV}$ is released as kinetic energy of the products and the total mass decreases by $\tfrac{5\,\text{MeV}}{c^2}$.
 ```
@@ -350,7 +350,7 @@ Calculate the binding energy and the binding energy per nucleon of the helium-4 
 **Reasonableness.** With rounded numbers $\Delta m \approx 0.03\,\text{u}$ and $0.03 \cdot 900\,\text{MeV} = 27\,\text{MeV}$, close to the result. The mass defect is about $0.8\,\%$ of the mass of the atom, as it usually is for nuclei, and the value $7.07\,\text{MeV}$ per nucleon is the helium-4 point of the graph, clearly higher than its neighbours.
 
 ## Common misconception
-Many think that binding energy is energy stored in the nucleus, which is released when the nucleus is broken into pieces. The opposite is true. The binding energy was *released* when the nucleus formed, and the same energy is *needed* to break the nucleus into separate nucleons. This is why the nucleus is lighter than its parts. A large binding energy per nucleon means a tightly bound, stable nucleus, not a store of energy. In a nuclear reaction energy is released when the total binding energy of the nuclei formed is *greater* than that of the original ones.
+Many think that binding energy is energy stored in the nucleus, which is released when the nucleus is broken into pieces. The opposite is true. The binding energy was *released* when the nucleus formed, and the same energy is *needed* to break the nucleus into separate nucleons. This is why the nucleus is lighter than its parts. A large binding energy per nucleon means a tightly bound, stable nucleus, not a store of energy. In a nuclear reaction in which the numbers of protons and neutrons do not change (fission, fusion, alpha decay), energy is released when the total binding energy of the nuclei formed is *greater* than that of the original ones.
 
 Another mistake is to think that mass is conserved in a nuclear reaction as in chemistry. In a nuclear reaction the mass number, that is, the number of nucleons, and the charge number are conserved, but the mass changes by the amount of the energy released, $\Delta m = \tfrac{Q}{c^2}$.
 

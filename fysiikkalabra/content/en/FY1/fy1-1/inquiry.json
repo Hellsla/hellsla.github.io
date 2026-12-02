@@ -24,24 +24,24 @@
       "type": "choice",
       "optional": true,
       "title": "Review from lower secondary school",
-      "prompt": "What number is $10^{-3}$?",
+      "prompt": "How many metres is $1\\,\\text{mm}$?",
       "choices": [
         {
-          "text": "$-1000$",
-          "feedback": "A negative exponent does not make the number negative. It means division: $10^{-3} = \\dfrac{1}{10^{3}} = \\dfrac{1}{1000}$."
+          "text": "$1000\\,\\text{m}$",
+          "feedback": "One thousand is the number of millimetres in a metre, not the number of metres in a millimetre. A millimetre is a thousandth of a metre, so it is much smaller than a metre."
         },
         {
-          "text": "$0.001$",
-          "feedback": "Correct: $10^{-3} = \\dfrac{1}{1000} = 0.001$. The exponent $-3$ moves the decimal point three places to the left, and these steps are the basis of powers of ten.",
+          "text": "$0.001\\,\\text{m}$",
+          "feedback": "Correct: a metre has a thousand millimetres, so $1\\,\\text{mm} = \\dfrac{1}{1000}\\,\\text{m} = 10^{-3}\\,\\text{m}$. The prefix milli means a thousandth.",
           "correct": true
         },
         {
-          "text": "$0.0001$",
-          "feedback": "This has one zero too many: $0.0001 = 10^{-4}$. In $10^{-3}$ there are three decimal places after the point, and the last of them is the one: $0.001$."
+          "text": "$0.01\\,\\text{m}$",
+          "feedback": "This is a centimetre: $1\\,\\text{cm} = 10^{-2}\\,\\text{m}$. A millimetre is a tenth of a centimetre, so it is smaller still."
         },
         {
-          "text": "$0.03$",
-          "feedback": "This is $3\\cdot10^{-2}$, not $10^{-3}$. The exponent tells in which decimal place the one is; it does not multiply the number by three."
+          "text": "$0.0001\\,\\text{m}$",
+          "feedback": "This has one zero too many: $0.0001\\,\\text{m} = 10^{-4}\\,\\text{m}$. A metre has a thousand millimetres, not ten thousand."
         }
       ]
     },

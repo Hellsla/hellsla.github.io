@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 10e59ab40e812232
-SCOPE: delta numbers,photo,teacher-figure,wording from 41902d2b8ee6b58a base b3ee786
+CONTENT-HASH: 8156f21ded820453
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] lesson.md, Geiger photo caption — "taustasäteilyn" appears before the bold definition of "taustasäteily" in the next paragraph; for S2 readers a short gloss or moving the caption after it would help.
-- [Minor] lesson.md, Aktiivisuus — "ionisoivista hiukkasista ja fotoneista" is heavy for S2 level; one short explanation would do.
+(none)
 
 ## Checked
-- Delta: three text fixes (Geiger caption, Aktiivisuus paragraph, 97,6 MBq rounding) and the two teacher-approved pictures. Opened top-390, fig-2-390, intro-1280: hero and Ydinajatus picture render, nothing clipped, labels legible.
-- Wording reads fluently; 97,6 MBq has three significant figures, consistent with the data.
+- Delta (the ln sentence). Opened theory-1280-3 (1280 px) and a 3x crop of the aligned block: "Merkintä $\ln$ tarkoittaa luonnollista logaritmia", the calculator button $\ln$ and $2{,}718$ now render in KaTeX like the rest of the page; the earlier Major is fixed. The "Se" ambiguity is fixed ("Luonnollinen logaritmi kertoo, …").
+- The "Aika hajoamislaista" subsection and its aligned block: equals signs in one column, nothing clipped; layout around it intact.
+- Figures unchanged and teacher-approved: not re-judged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

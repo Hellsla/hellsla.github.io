@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6929ceaecaea8a2b
+CONTENT-HASH: 1c8ef71b8339623b
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta (work queue 8g): only the Formula steps of solutions.md changed (aligned blocks from the basic equation); every other changed line in the diff is a paragraph split or spacing, no number, sign or unit changed.
-- Each new Formula block checked line by line: every equality and rearrangement is algebraically valid and leads to the formula the unchanged Substitution uses.
-- Script comparison with the Finnish Kaava steps (which passed science review): same number of aligned rows, inequalities and numerals in every solution.
-- answers.py and exercises.json values not in the diff; answers, units and tolerances unchanged from the passed version.
-- Hash recomputed at start and end with --exercises --lang en: unchanged.
-- 2d = ct (echo), P = E/t, V = qt, unit conversions (km^2, knot) rewritten correctly; dimensional-analysis step only lost a full stop.
+- solutions.md fy1-2-L1-02 Reasonableness: the check now uses the given value in the task's form, $3.844\cdot10^{5}\,\text{km} \approx 4\cdot10^{5}\,\text{km}$, which gives about $400\,\text{Mm}$. This agrees with the answer $384.4\,\text{Mm}$, which lies between $10^{8}$ and $10^{9}\,\text{m}$.
+- solutions.md fy1-2-L2-08: the BIPM paragraph (any equipped laboratory can realize the kilogram, long-term stability) moved from model answer b) to a). The move is right: part a) asks for the benefit of a definition based on a constant of nature, and part b) is the percentage calculation. The paragraph is correct (since 2018 the kilogram is realized from the fixed $h$ with the metre and the second, for example with a Kibble balance). Model answer b) still answers everything b) asks ($10^{-4}\,\%$, $2.5\cdot10^{-6}\,\%$, ratio 40, recomputed). The self-assessment criteria of both parts still match their model answers.
+- The content hash was the same at the start and at the end of the review.

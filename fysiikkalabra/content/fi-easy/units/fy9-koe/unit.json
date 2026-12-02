@@ -21,7 +21,7 @@
     },
     {
       "term": "kulmakerroin",
-      "explain": "Kertoo, kuinka jyrkästi suora nousee. Se lasketaan sovitteelta eli sovitetulta suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan: $k = \\frac{\\Delta y}{\\Delta x}$."
+      "explain": "Kertoo, kuinka jyrkästi suora nousee. Se lasketaan sovitteelta eli sovitetulta suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan: pystysuora muutos jaettuna vaakasuoralla muutoksella."
     },
     {
       "term": "malli",

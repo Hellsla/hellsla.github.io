@@ -18,6 +18,33 @@
       "question": "Where did the energy of the ball go?"
     },
     {
+      "id": "kertaus",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Review: the prefix kilo",
+      "optional": true,
+      "prompt": "The mass of a rubber ball that is dropped is $80\\,\\text{g}$. What is the mass in kilograms (chapter *Quantities, units and the SI system*)?",
+      "choices": [
+        {
+          "text": "$0.80\\,\\text{kg}$",
+          "feedback": "Here the divisor is one hundred. Kilo means a thousand, so grams are converted to kilograms by dividing by a thousand: $80\\,\\text{g} / 1000 = 0.080\\,\\text{kg}$."
+        },
+        {
+          "text": "$0.080\\,\\text{kg}$",
+          "feedback": "Correct. Kilo means a thousand, so $80\\,\\text{g} = 0.080\\,\\text{kg}$. Today we examine the energy of this ball in joules.",
+          "correct": true
+        },
+        {
+          "text": "$8.0\\,\\text{kg}$",
+          "feedback": "Here the divisor is ten. Kilo means a thousand, so $80\\,\\text{g} / 1000 = 0.080\\,\\text{kg}$. The ball would not weigh eight kilograms."
+        },
+        {
+          "text": "$80\\,\\text{kg}$",
+          "feedback": "Here the unit was changed without converting the number. Grams are converted to kilograms by dividing by a thousand: $80\\,\\text{g} = 0.080\\,\\text{kg}$."
+        }
+      ]
+    },
+    {
       "id": "pred-1",
       "stage": "ennusta",
       "type": "choice",
@@ -240,7 +267,7 @@
       "stage": "tutki",
       "type": "interpret",
       "source": "simulated",
-      "title": "Example data: the bouncing ball",
+      "title": "The bouncing ball",
       "text": "A rubber ball is dropped on the floor. The table shows the mechanical energy of the ball when dropped and after each bounce (simulated example data, not a real experiment). The ball and the floor form an isolated system, and sound is ignored.\n\n| Bounces | Mechanical energy $E_\\text{mech}\\ (\\text{J})$ |\n|---|---|\n| $0$ | $0.60$ |\n| $1$ | $0.48$ |\n| $2$ | $0.38$ |\n| $3$ | $0.31$ |",
       "question": {
         "type": "numeric",

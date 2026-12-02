@@ -45,7 +45,7 @@
           "answer": {
             "value": 2580,
             "unit": "kg",
-            "tolerance": 0.03
+            "tolerance": 0.04
           },
           "criteria": [
             {
@@ -61,7 +61,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$m \\approx 2.6\\,\\text{t}$"
+              "detail": "$m \\approx 2.5\\,\\text{t}$, rounded down because the load may be at most $2579\\,\\text{kg}$"
             }
           ]
         },
@@ -82,7 +82,7 @@
               "points": 1
             },
             {
-              "text": "Calculates that the counterweight can be increased by at most about $1.9\\,\\text{t}$, in which case the greatest load at the tip would be about $3.1\\,\\text{t}$.",
+              "text": "Calculates that the counterweight can be increased by at most about $1.9\\,\\text{t}$, in which case the greatest load at the tip would be about $3.0\\,\\text{t}$.",
               "tag": "math",
               "points": 1
             },

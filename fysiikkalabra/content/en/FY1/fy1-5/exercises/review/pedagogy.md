@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2ccd524b645fe8c9
+CONTENT-HASH: 8a589c3a2cf983a0
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none new)
 
 ## Checked
-- Delta: every "Kaava"/"Formula" step in solutions.md now starts from a basic definition or equation and reaches the working form; order is a derivation a student can follow.
-- Physics and symbols agree with the Principle, Substitution and Answer steps; no answer disclosed beyond the model solution.
-- Added "Tässä/Here ..." definitions and merged-paragraph model answers are brief, correct and readable.
-- Aligned-equation blocks read as staged derivations; the packet diff shows them without line breaks, but the files on disk contain proper breaks (checked).
-- No exercise, figure or task text changed (no exercise wording changed); levels, context and wording unaffected.
+- Diff: ratkaisun L3-01 vastaus $7{,}90\,\text{a}$ vastaa välitulosta ja kolmea merkitsevää numeroa (data 40,0; 60,0; 12,0); aiempi 7,9 vs "kolme numeroa" -ristiriita korjattu.
+- Laskettu uudelleen: 20,0 AU = 2,9920e9 km; /12,0 = 2,4933e8 s; /31 557 600 = 7,90 a; järkevyysarvio 8 vuotta täsmää.
+- Vastaus (answers.py 7,9) ja toleranssi 2 % pysyvät ennallaan; ratkaisun rakenne ja vaiheet ennallaan.

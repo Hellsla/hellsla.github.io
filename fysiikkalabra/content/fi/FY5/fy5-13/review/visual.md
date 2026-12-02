@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5b327b85224e8a72
+CONTENT-HASH: d7265e8dd01289a8
 
 ## Blocking
 
 ## Polish
-- [Minor] Block 2 (thicker string) — "thicker" implies same material, so mass per unit length is larger; the paragraph above says so ("heavy"), the question could say "paksumpi ja raskaampi" (for science: confirm).
-
-## Vanhan sisällön löydökset
-- none noted
+- [Minor] Fig 5 (putket) at 390 px — the labels f_1, f_2, f_3 and L = ... are small; legible but near the lower limit. Optional larger type.
+- [Minor] Sim at 390 px — Käyttöohje / Mallin oletukset / Laskennan selitys wrap to two rows; fine, optional.
 
 ## Checked
-- Three Pysähdy ja mieti blocks (after the node/antinode figure, after Soitin ja sävelkorkeus, after the tube figure) at 1280 px in theory-1280-1/-4 (and -3 in fi) and at 390 px (fi selita-390-2); closed state renders as a compact green-ruled card, maths and units in LaTeX, no clipping, spacing to neighbours fine.
-- Texts of all three questions/answers read: each is answerable from the paragraph just read, wording clear, physics presentation consistent (lambda = 2 * 0.30 m, 3 * 100 Hz, f_1 = v/2L), nothing given away that later chapter asks.
-- Opened-answer state not in the captures; layout check at 360 px is clean per packet (limit stated, not blocking).
+- Delta: sim.js removed the canvas-legend note line (Sininen: poikkeama nyt, ...). Opened sim-390 and sim-1280: canvas, graph axes (A in mm, f in Hz), readouts, controls and closed boxes render cleanly, no clipping, no empty gap where the note was.
+- Four picture files (hero, kieli, putket, solmut) are teacher-approved: opened top-390 (hero) and fig-1 to fig-5 at 390 px; all legible, labels in LaTeX style, S/K markers, tulevaa/heijastunut/summa legend, n = 1..3 and tube diagrams consistent, nothing clipped.
+- Not opened: example, stage and exercise captures (unchanged by the diff).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

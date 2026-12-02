@@ -4,6 +4,7 @@ checks, the tasks that need a figure, the exit ticket and possible redundancy, a
   python scripts/assessment.py <COURSE>            write docs/assessment/<COURSE>.md
   python scripts/assessment.py <COURSE> --check    exit 1 when the committed report is out of date (CI)
   python scripts/assessment.py --all [--check]     every course that has lessons
+  python scripts/assessment.py --all --gate [--out DIR]  CI: the reports build (an error fails); nothing tracked is compared or written
   python scripts/assessment.py <id>                one chapter's lines on the terminal (what a developer packet carries)
 
 What it counts, and what it cannot see:
@@ -103,11 +104,15 @@ if __name__ == "__main__":
     if not a: sys.exit(__doc__)
     if courses.LESSON_ID.match(a[0]):
         print(json.dumps(chapter(courses.find_lesson(a[0])), ensure_ascii=False, indent=1)); sys.exit(0)
-    codes = sorted({f.parent.name for f in courses.lessons()}) if "--all" in a else [x for x in a if not x.startswith("--")]
+    codes = sorted({f.parent.name for f in courses.lessons()}) if "--all" in a else [x for x in a if not x.startswith("--") and a[a.index(x) - 1] != "--out"]
     bad = 0
     for code in codes:
         out = ROOT / "docs" / "assessment" / f"{code}.md"; text = course_report(code)
-        if "--check" in a:
+        if "--gate" in a:   # work queue 0h PR 1: the report builds; nothing tracked is read, compared or written
+            print("OK   " + str(out.relative_to(ROOT)) + f" builds ({len(text)} bytes)")
+            if "--out" in a:
+                d = pathlib.Path(a[a.index("--out") + 1]); d.mkdir(parents=True, exist_ok=True); (d / f"{code}.md").write_text(text)
+        elif "--check" in a:
             ok = out.is_file() and out.read_text() == text; bad += not ok
             print(("OK   " if ok else "STALE ") + str(out.relative_to(ROOT)) + ("" if ok else f" (python scripts/assessment.py {code})"))
         else:

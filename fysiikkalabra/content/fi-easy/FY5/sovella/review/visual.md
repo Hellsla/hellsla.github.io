@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 719006f25019fc2b
-none
+CONTENT-HASH: 4ccb5e6651c96b17
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md, Kaava blocks (fy5-s1 a, b, e) — the first row `M = Fr, F = mg` is centred apart from the `=` column below — put it on its own aligned row if the shared layout allows.
-- [Minor] solutions.md fy5-s1 c — display formulas mid-sentence followed by "." — optional own line each.
-- [Minor] The fi-easy page itself is not captured (screenshot.py captures Sovella sets in fi only); wording judged from source, layout from the fi capture with the same cuts and formulas.
+- [Minor] fig-1 (crane, solutions a): at 390 px the labels $r_\text{v}$, $r_\text{p}$, $A$ are small beside the strokes; the figure is legible but at the lower limit. A slightly larger label size would help.
+- [Minor] solutions.md, Kaava blocks (fy5-s1 a, b, e): the first row $M = Fr,\ F = mg$ is centred apart from the $=$ column of the rows below, so the chain does not align at $=$; give the definitions their own line or align them.
+- [Minor] fig-5 (signal graph): the vertical axis has no ticks or unit (arbitrary signal); a short "(suht.)" or note in the caption would make the scale explicit.
+- [Minor] fy5-s1 c: several display formulas stand mid-sentence and are followed by a comma or full stop; an own line for each would read better.
+- [Minor] The Selkeä suomi page cannot be captured (screenshot.py takes only fi for a Sovella set), so layout was judged from the Finnish captures (figure labels and decimal commas are identical); the easy-Finnish wording was judged from the packet source. If the gate requires its own capture, this verdict needs it.
 
 ## Checked
-- Source of the fi-easy tasks.json and solutions.md: Kaava steps now start from the basic equation, simplified symbolically, Sijoitus unchanged; decimal comma `{,}`, units in LaTeX, case endings after maths ("$40\,\text{m}$:n"), "normaalikiihtyvyys" explained at first use in d, instructions plain and ordered.
-- fi captures (same formulas and figures): contact-1.png; page-390-5, page-390-10; fig-1, fig-2, fig-3, fig-4 at 390 px.
-- No clipped or overflowing Kaava or Sijoitus rows at 390 px; figures legible and consistent with the palette.
-- Not opened: 1280 px captures, fig-5, other tasks' pages.
+- contact-1 (triage; the page opening, task 1, solutions a to e at 390 px) and top-1280, page-390-20 (task 2 solution, formulas, Järkevyys box).
+- fig-1 to fig-5 at 390 px: crane set-up, free-body pair (G, S red, a_n orange, x/y axes), v^2 against 1/r graph, T^2 against m graph (data points, fitted line, dashed extrapolation, marked points), signal graph.
+- fi-easy source of task 1 read: short sentences, terms explained (normaalikiihtyvyys), notation consistent.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

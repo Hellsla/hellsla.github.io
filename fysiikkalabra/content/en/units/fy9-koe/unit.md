@@ -176,10 +176,10 @@ Intermediate results are kept unrounded, and only the final result is rounded. A
 A graph has the quantities and units on its axes, all the measured points and a straight line or a curve fitted to them. The fit passes between the points, and the points are not joined into a zigzag line. The slope is read from the fit at two points far apart:
 
 $$
-k = \frac{\Delta y}{\Delta x}
+k = \frac{\Delta x}{\Delta t}
 $$
 
-where $\Delta y$ and $\Delta x$ are the differences of the vertical and horizontal coordinates of two points of the line. The unit of the slope is the unit of the vertical axis divided by the unit of the horizontal axis.
+where $\Delta x$ is the difference of the vertical coordinates and $\Delta t$ the difference of the horizontal coordinates of two points of the line, because the vertical axis of a $(t, x)$ graph is $x$ and the horizontal axis is $t$. In general the slope is the vertical change divided by the horizontal change. The unit of the slope is the unit of the vertical axis divided by the unit of the horizontal axis.
 
 <svg data-fig="graph" viewBox="0 0 600 400" role="img" aria-label="Graph to scale: the position x of a trolley in metres as a function of the time t in seconds, invented example values. Seven measured points at the times 0–6 s rise almost in a straight line. A straight line fitted to the points passes between them. The slope is read from the line at two points far apart, (1.0 s; 1.02 m) and (5.0 s; 3.50 m), with a dashed triangle: Δt = 4.0 s and Δx = 2.48 m, so the slope is about 0.62 m/s." style="max-width:100%;font-size:24px">
   <line x1="135.5" y1="350" x2="135.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
