@@ -109,6 +109,14 @@ def main():
                 r = subprocess.run([sys.executable, str(HERE / "check_layout.py"), "fy8-2", "--width", str(width), "--dir", str(side)], capture_output=True, text=True)
                 if label == "as built": expect(f"the Avaa isoksi icon passes the layout check at {width} px", "bigbtn" not in r.stdout, r.stdout + r.stderr)
                 else: expect(f"the Avaa isoksi icon over the task text fails the layout check at {width} px", r.returncode == 1 and "bigbtn" in r.stdout, r.stdout + r.stderr)
+        # the self-assessment levels are one row on a phone (work queue 40.4): in two columns (the old grid) "sarow" fails the page at 390 px
+        old = css.replace("grid-template-columns:repeat(5,minmax(0,1fr));gap:4px", "grid-template-columns:repeat(2,minmax(0,1fr));gap:4px")
+        expect("the old self-assessment grid is found in site.css", old != css)
+        for label, text in (("old css", old), ("as built", css)):
+            (side / "site.css").write_text(text)
+            r = subprocess.run([sys.executable, str(HERE / "check_layout.py"), "fy8-2", "--width", "390", "--dir", str(side)], capture_output=True, text=True)
+            if label == "as built": expect("the self-assessment row passes the layout check at 390 px", "sarow" not in r.stdout, r.stdout + r.stderr)
+            else: expect("the self-assessment levels in two rows fail the layout check at 390 px", r.returncode == 1 and "sarow" in r.stdout, r.stdout + r.stderr)
         # Näin opiskelet (teacher 2026-12-02, work queue 35): the groups of tips "When you are stuck" and "If you use AI" are cards with
         # space above, a heading a level above and larger than their items, closed on a phone. As built the page passes in fi and en
         # at 390 and 1280 px; with the group rules cut from site.css, or without the script that closes the groups on a phone, "study" fails

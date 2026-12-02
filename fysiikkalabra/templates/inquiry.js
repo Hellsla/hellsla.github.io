@@ -559,6 +559,7 @@
       const sel = fs.querySelector('input:checked');
       desc.textContent = sel ? sel.closest('label').querySelector('.sa-text').textContent : '';
       fs.dataset.level = sel ? sel.value : '';
+      if (sel) desc.dataset.short = sel.closest('label').querySelector('.sa-short').textContent; else delete desc.dataset.short;   // the phone row has no names: the chosen one's name shows under it (work queue 40.4)
     };
     const it = saRead(ch).items[id];
     if (it && it.level) { const r = fs.querySelector(`input[value="${it.level}"]`); if (r) r.checked = true; }
