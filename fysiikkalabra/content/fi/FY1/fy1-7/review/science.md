@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 225a7ea28ac9d623
+CONTENT-HASH: 50ac8f4fb4e80e69
 
 ## Blocking
 
 ## Polish
-- content/fi/FY1/fy1-7/inquiry.json:143 — the prompt asks for the slope of the drawn line but then names the first and last table rows as the two points; the guardrail says to read the slope from points on the fitted line. Here the origin fit (8,966 g/cm³) gives 44,8 g and 224,1 g at those volumes, so the result is the same (C). Optionally write "suoran pisteistä kohdissa $V = 5{,}0$ ja $25{,}0\,\text{cm}^3$".
 
 ## Checked
-- Recomputed: two-point slope (224,3 − 45,1)/(25,0 − 5,0) = 8,96 g/cm³; least squares through the origin 8,966; free fit 8,962 with intercept 0,07 g; row 5 alone 8,97. The answer 8,96 (tolerance 2 %), copper, and the solution's claim "sovitetun suoran kulmakerroin on myös 8,96" all hold.
-- A line through the origin has a physical reason (zero volume means zero mass), and the data's intercept of 0,07 g agrees with it.
-- The new "Kuvaajan lukeminen" step names the axes, both from zero, and says the slope is the density. It agrees with Periaate ("mittausepävarmuuden rajoissa suoralla").
-- The mistake value 0,112 (inverted ratio, 20,0/179,2) is still right.
-- lesson.md:11 "massaltaan erisuuria" is correct and consistent with the glossary's mass definition.
-- The two pictures in the diff are teacher-approved figures and were not judged.
+- Delta only: lesson.md:9 (Ydinajatus cube sentence) and lesson.md:253 (worked example, last substitution row).
+- Recomputed m = ρa²L = 7870 kg/m³ · (0,040 m)² · 1,20 m = 15,11 kg; V = 1,92·10⁻³ m³ = 1,92 dm³. The row "≈ 15,1 kg" keeps one guard digit and the Tulos stage still rounds to 15 kg with the right reason (the side 4,0 cm has two significant figures), so the chain and the answer agree; previously 15,11 carried a spurious fourth figure.
+- The reasonableness check 7,9 · 1,9 kg ≈ 15 kg still matches the new row.
+- The en version (content/en/FY1/fy1-7/lesson.md:253) carries the same 15.1 kg.
+- lesson.md:9: "mäntykuutio, jonka tilavuus on 10 cm³" says the same as before; "kaksi samankokoista" and the approved cubes figure (each 10 cm³) give the aluminium and iron cubes the same volume, so the order kevyt / raskaampi / raskain follows from the table densities (5 g, 27 g, 78,7 g). The glossary's definitions of mass and volume are used unchanged.
+- Nothing else in the diff touches a number, formula, unit or inquiry item; the previous PASS's findings stand.
