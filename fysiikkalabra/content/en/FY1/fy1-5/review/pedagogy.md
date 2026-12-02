@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 28df8dae968b4788
+CONTENT-HASH: a1bc19f416f48351
 
 ## Blocking
 (none)
@@ -8,6 +8,6 @@ CONTENT-HASH: 28df8dae968b4788
 (none new)
 
 ## Checked
-- Diff: osamäärä 0,62 korjattu 0,63 (2,5 : 4,0 = 0,625); lista 0,90; 0,75; 0,63; 0,63; 0,56 on johdonmukainen ja palaute korjaa edelleen paikka–verrannollisuus-käsityksen.
-- "aina" -> "yleensä" / "usually": tarkempi ja pedagogisesti oikeampi, väite ei ole absoluuttinen; palaute korjaa yhä väärän päätelmän (ei täsmälleen suoralla => ei tasainen).
-- Muutos ei vaikuta polkuun, ennusteisiin, kokeisiin tai vastauksen paljastumiseen; aiemmat Polish-kohdat jäävät valinnaisiksi.
+- Diff: units in Key idea and the s = s0 + vt legend now set as `\text{m}`, `\text{m/s}`, `\text{s}`; consistent notation, no change of meaning or reading level.
+- Voyager comparison paragraph: the 0.5 AU difference is now set against the roughly 1 AU yearly variation of Earth-probe distance; the reasoning is clearer and the limit of the test (cannot test the model more precisely) is stated.
+- The change does not touch the path, predictions, experiments or what is disclosed before the student acts; earlier approval stands.
