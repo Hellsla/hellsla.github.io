@@ -127,7 +127,8 @@ $$
 
 **Järkevyys:** Työpisteen annosnopeus on $150 : 6{,}25 = 24\,\mu\text{Sv/h}$, ja $$
 \begin{aligned}
-4{,}1\,\text{h} \cdot 24\,\mu\text{Sv/h} &= 98{,}4\,\mu\text{Sv} \le 100\,\mu\text{Sv}
+H &= \dot{H}t = 4{,}1\,\text{h} \cdot 24\,\mu\text{Sv/h} \\
+&= 98{,}4\,\mu\text{Sv} \le 100\,\mu\text{Sv}
 \end{aligned}
 $$. Metrin päässä sama annos kertyisi alle tunnissa. Etäisyys pidentää siis työaikaa moninkertaisesti.
 
@@ -429,7 +430,8 @@ $$; c) $t = \dfrac{25\,\mu\text{Sv}}{10{,}61\,\mu\text{Sv/h}} = 2{,}357\,\text{h
 
 **Järkevyys:** Seinän takana $1{,}0\,\text{m}$:n etäisyydellä annosnopeus olisi $240 \cdot \left(\tfrac{1}{2}\right)^{2{,}5} = 42{,}4\,\mu\text{Sv/h}$. Tämä on taulukon arvojen $60{,}5$ ja $29{,}8\,\mu\text{Sv/h}$ välissä, kuten $10\,\text{cm}$ on paksuuksien $8{,}0\,\text{cm}$ ja $12{,}0\,\text{cm}$ välissä. Etäisyys $2{,}0\,\text{m}$ pienentää sen neljäsosaan eli $10{,}6\,\mu\text{Sv/h}$, ja $$
 \begin{aligned}
-2{,}3\,\text{h} \cdot 10{,}6\,\mu\text{Sv/h} &= 24{,}4\,\mu\text{Sv} \le 25\,\mu\text{Sv}
+H &= \dot{H}t = 2{,}3\,\text{h} \cdot 10{,}6\,\mu\text{Sv/h} \\
+&= 24{,}4\,\mu\text{Sv} \le 25\,\mu\text{Sv}
 \end{aligned}
 $$.
 

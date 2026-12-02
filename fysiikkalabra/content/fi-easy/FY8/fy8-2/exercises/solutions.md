@@ -175,7 +175,13 @@ $$ ja $\lambda_\text{min} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{
 ## fy8-2-L3-02
 **Kysytty:** miksi hiilidioksidi absorboi aallonpituuden $15{,}0\,\mu\text{m}$ säteilyä mutta ei näkyvää valoa.
 **Periaate:** Molekyylin värähtelyn energia on kvantittunut, aivan kuten atomin elektroniverhon energia. Molekyyli absorboi fotonin vain, jos fotonin energia on täsmälleen kahden sen energiatilan erotus. Siksi fotonin energiaa verrataan tilojen energiaeroihin.
-**Mallivastaus:** Fotonin energia on $E = \dfrac{hc}{\lambda} \approx \dfrac{1240\,\text{eV nm}}{15\,000\,\text{nm}} = 0{,}083\,\text{eV}$ ($82{,}7\,\text{meV}$). Se on värähtelytilojen energiaerojen alueella $0{,}08$–$0{,}5\,\text{eV}$. Hiilidioksidimolekyylillä on siis tilat, joiden erotus vastaa fotonia, ja molekyyli absorboi sen (tämä vertailu pitää kirjoittaa: pelkkä lause ”fotoni sopii” ei riitä).
+**Mallivastaus:** Fotonin energia on $$
+\begin{aligned}
+E &= \dfrac{hc}{\lambda} \\
+&\approx \dfrac{1240\,\text{eV nm}}{15\,000\,\text{nm}} \\
+&= 0{,}083\,\text{eV}
+\end{aligned}
+$$ ($82{,}7\,\text{meV}$). Se on värähtelytilojen energiaerojen alueella $0{,}08$–$0{,}5\,\text{eV}$. Hiilidioksidimolekyylillä on siis tilat, joiden erotus vastaa fotonia, ja molekyyli absorboi sen (tämä vertailu pitää kirjoittaa: pelkkä lause ”fotoni sopii” ei riitä).
 
 Näkyvän valon fotonin energia on $1{,}7$–$3{,}3\,\text{eV}$. Se on yli kolme kertaa suurempi kuin suurinkin värähtelytilojen ero $0{,}5\,\text{eV}$. Mikään värähtelytilojen erotus ei vastaa näin suurta energiaa. Siksi molekyyli ei absorboi näkyvää valoa, vaan se kulkee ilmakehän läpi.
 **Järkevyys:** Suhde $\tfrac{1{,}7\,\text{eV}}{0{,}083\,\text{eV}} \approx 20$ vastaa aallonpituuksien suhdetta $15\,000\,\text{nm} : 730\,\text{nm} \approx 20$, kuten pitääkin.

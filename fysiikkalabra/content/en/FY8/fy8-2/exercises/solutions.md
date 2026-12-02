@@ -175,7 +175,13 @@ $$ and $\lambda_\text{min} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5
 ## fy8-2-L3-02
 **Find:** why carbon dioxide absorbs radiation with the wavelength $15.0\,\mu\text{m}$ but not visible light.
 **Principle:** The energy of the vibration of a molecule is quantised like the energy of the electron shell of an atom. A molecule absorbs a photon only if the energy of the photon is exactly the difference between two of its energy states. So the energy of the photon is compared with the energy differences between the states.
-**Model answer:** The energy of the photon is $E = \dfrac{hc}{\lambda} \approx \dfrac{1240\,\text{eV nm}}{15\,000\,\text{nm}} = 0.083\,\text{eV}$ ($82.7\,\text{meV}$). This is in the range $0.08$–$0.5\,\text{eV}$ of the energy differences between vibrational states, so a carbon dioxide molecule has states whose difference matches the photon, and the molecule absorbs it (this comparison is required: merely stating “the photon fits” is not enough).
+**Model answer:** The energy of the photon is $$
+\begin{aligned}
+E &= \dfrac{hc}{\lambda} \\
+&\approx \dfrac{1240\,\text{eV nm}}{15\,000\,\text{nm}} \\
+&= 0.083\,\text{eV}
+\end{aligned}
+$$ ($82.7\,\text{meV}$). This is in the range $0.08$–$0.5\,\text{eV}$ of the energy differences between vibrational states, so a carbon dioxide molecule has states whose difference matches the photon, and the molecule absorbs it (this comparison is required: merely stating “the photon fits” is not enough).
 
 The energy of a photon of visible light is $1.7$–$3.3\,\text{eV}$, more than three times greater than even the largest difference between vibrational states, $0.5\,\text{eV}$. No difference between vibrational states matches such a large energy, so the molecule does not absorb visible light and it passes through the atmosphere.
 **Reasonableness:** The ratio $\tfrac{1.7\,\text{eV}}{0.083\,\text{eV}} \approx 20$ matches the ratio of the wavelengths $15\,000\,\text{nm} : 730\,\text{nm} \approx 20$, as it should.

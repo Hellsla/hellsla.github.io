@@ -127,7 +127,8 @@ $$
 
 **Reasonableness:** The dose rate at the workplace is $150 : 6.25 = 24\,\mu\text{Sv/h}$, and $$
 \begin{aligned}
-4.1\,\text{h} \cdot 24\,\mu\text{Sv/h} &= 98.4\,\mu\text{Sv} \le 100\,\mu\text{Sv}
+H &= \dot{H}t = 4.1\,\text{h} \cdot 24\,\mu\text{Sv/h} \\
+&= 98.4\,\mu\text{Sv} \le 100\,\mu\text{Sv}
 \end{aligned}
 $$. At a distance of one metre the same dose would accumulate in under an hour, so distance lengthens the working time many times over.
 
@@ -441,7 +442,8 @@ The point-source assumption and the reading of the half-value thickness from the
 
 **Reasonableness:** Behind the wall at a distance of $1.0\,\text{m}$ the dose rate would be $240 \cdot \left(\tfrac{1}{2}\right)^{2.5} = 42.4\,\mu\text{Sv/h}$, which lies between the table values $60.5$ and $29.8\,\mu\text{Sv/h}$, just as $10\,\text{cm}$ lies between the thicknesses $8.0\,\text{cm}$ and $12.0\,\text{cm}$. The distance $2.0\,\text{m}$ reduces it to a quarter, that is, to $10.6\,\mu\text{Sv/h}$, and $$
 \begin{aligned}
-2.3\,\text{h} \cdot 10.6\,\mu\text{Sv/h} &= 24.4\,\mu\text{Sv} \le 25\,\mu\text{Sv}
+H &= \dot{H}t = 2.3\,\text{h} \cdot 10.6\,\mu\text{Sv/h} \\
+&= 24.4\,\mu\text{Sv} \le 25\,\mu\text{Sv}
 \end{aligned}
 $$.
 
