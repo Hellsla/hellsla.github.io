@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 61e04155b82f7b73
+CONTENT-HASH: 2abcd677ee2d03cc
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim-390 — the lead text sits under the three closed boxes, far from the picture; harmless, but consider placing it above them.
+- none
 
 ## Checked
-- Delta: removal of the sim's visible note (sim-390, lab-1280): the layout survived, nothing clipped, readout and controls intact, the lead of at most 30 words remains, the explanations stay in the closed boxes.
-- Changed pictures (teacher-approved figures): fig-1-390, top-390, intro-1280 (hero), fig-row-1280 (cone picture): legible at 390 px, no clipping, labels LaTeX, consistent with the page.
+- Delta: the changed option of the Concept task "Threshold of hearing" (inquiry.json, Test and assess): open-tarkista-1280-1 (option reads "…so a sound of about 1000 Hz is only just audible", $1000\,\text{Hz}$ and $1.0\cdot10^{-12}\,\text{W/m}^2$ in LaTeX, thin space, upright unit; the line wraps cleanly, nothing clipped).
+- Surrounding layout: open-tarkista-1280-2 and stage-tarkista-390-2 (card layout, hints, solution and self-assessment rows intact, no overflow).
+- Figures were not changed by the diff and were not reopened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
