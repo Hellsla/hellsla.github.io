@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 4f8b1a165a133f35
+CONTENT-HASH: 8fed20fdbb49032b
 
 ## Blocking
 
 ## Polish
-- lesson.md:611 — the 3,0 km/s / 4,0 h block names no central body; its radius vT/(2π) ≈ 6880 km is not a possible Earth orbit (circular speed there ≈ 7,6 km/s; the data imply a central mass of about 9,3·10²³ kg). Fine as an unnamed body; naming one (for example "planeetta") would stop a reader assuming the Earth.
+- lesson.md:611 — (carried from the previous report) the 3,0 km/s / 4,0 h block names no central body; its radius vT/(2π) ≈ 6880 km cannot be an Earth orbit (circular speed there ≈ 7,6 km/s). Naming a body such as "planeetta" would stop a reader assuming the Earth.
 
 ## Checked
-- New block 1 (gravity switched off): no force, so straight on along the tangent at the same speed (first law); it is answered by the paragraph just before it ("ilman gravitaatiota … tangentin suuntaan"); matches inquiry feedback ("lentäisi suoraan pois"); gives no inquiry or exit-ticket answer away.
-- New block 2: 2πr = vT from v = 2πr/T just introduced; 3,0·10³ m/s · 14 400 s = 4,32·10⁷ m → 4,3·10⁷ m = 43 000 km, two figures as the data; 4,0 h = 14 400 s right.
-- New block 3 (Halley): 5250/88 = 59,7 ≈ 60; reasoning (constant distance on a circle) is the right criterion; the numbers match the table and figure 6 above it. The exit ticket's Halley example is already given by the theory paragraph and table, so the block discloses nothing new.
-- No later-course physics, no angular quantities; units in LaTeX.
-- Hash recomputed at start and end: unchanged.
+- lesson.md:29 diff "suurempi" → "hieman suurempi": the claim now holds. A satellite only somewhat faster than the circular speed moves on a closed ellipse, rises and comes back to the launch height. At or above escape speed (√2 times the circular speed) it would not return, so the earlier unqualified wording was a type B overstatement and the edit fixes it.
+- The slower case (drops lower and returns, or hits the Earth when far too slow) is unchanged and correct. "Soikea" for the non-circular orbit is a fair simplification (C).
+- Consistency with figure 3 (cannon): the "liian nopea" orbit is drawn closed and passes through the launch point. That matches "hieman suurempi" and "ennen paluutaan".
+- Picture files: the teacher approved them (teacher-figure). I looked at the figure-3 capture: no physics number or label disagrees with the text.
+- No later-course physics and no angular quantities in the changed text.
+- Hash recomputed at the start and at the end: unchanged.
 
 ## Vanhan sisällön löydökset
 - (none)
