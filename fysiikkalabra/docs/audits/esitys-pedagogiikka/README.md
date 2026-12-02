@@ -44,3 +44,6 @@ Dia → viitekehys: 2 arviointi ohjaa oppimista; 3 tutkiva oppiminen; 4 ennuste�
 - Kuvat: `1280-<vaalea|tumma>-dia08-askel{1,2,3}.png`, `360-…` samoin.
 - Lopuksi-dia (Hollon lause) poistettu; lähdeluettelo on viimeinen dia (11). Hollon lause ei siis ole enää esityksessä. Dian 9 (opettajan arviointisivun oikea kuvakaappaus) on säilytetty dian 8 jälkeen.
 - Diojen numerointi: 1 Tutki, 2 arviointi, 3 luvun kulku, 4 ennuste, 5 yritä ensin, 6 itsearviointi, 7 opiskelijan käyrä, 8 yhdestä ryhmään, 9 opettajan kartta, 10 tekoäly, 11 lähteet.
+
+## Lisäys 4: opettajan hyväksyntä (B 2026-12-02 183, PR #1041)
+Opettaja hyväksyi esityksen muutoksin: merkinnät "opettajan lähde, tarkistettava" ja "täydet tiedot puuttuvat repossa" poistettu lähdeluettelosta ja alaviitteistä; yläpalkin "Luonnos…"-teksti poistettu. Muuta ei muutettu. Huom.: Virtanen, Postareff & Hailikari (2015) ja Toivola & Silfverberg (2015) ovat luettelossa ilman nimeä ja julkaisua, koska täydet tiedot eivät ole repossa (kirjattu tässä, ei esityksessä).
