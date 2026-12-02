@@ -217,13 +217,13 @@ E_\text{k,B} &= 2400\,\text{J} - 1200\,\text{J} \\
 &= 900\,\text{J}
 \end{aligned}
 $$
-**Vastaus:** $E_\text{k,B} = 900\,\text{J}$, kahden merkitsevän numeron tarkkuudella, koska lähtötiedot on annettu kahdella merkitsevällä numerolla.
+**Vastaus:** $E_\text{k,B} = 9{,}0 \cdot 10^{2}\,\text{J}$, kahden merkitsevän numeron tarkkuudella, koska lähtötiedot on annettu kahdella merkitsevällä numerolla.
 **Järkevyys:** Liike-energia kasvaa huipun nollasta ($0$) arvoon $900\,\text{J}$ ja edelleen arvoon $1800\,\text{J}$, kuten laskussa kuuluukin, ja kasvu on pienempi kuin potentiaalienergian väheneminen kitkan takia. Tarkistus kohdassa B: $1200\,\text{J} + 900\,\text{J} + 300\,\text{J} = 2400\,\text{J} = E_\text{p,A}$.
 
 ## fy2-1-L3-02
 **Annettu:** alkuenergia $E_0 = 5{,}00\,\text{J}$; jokaisessa pompussa viidesosa pallon silloisesta mekaanisesta energiasta muuttuu lämpöenergiaksi, joten pomppu jättää palloon $\tfrac{4}{5}$ energiasta; raja $E_\text{raja} = 2{,}00\,\text{J}$
 **Kysytty:** pompun järjestysluku $n$, jonka jälkeen $E_n < 2{,}00\,\text{J}$ ensimmäisen kerran, ja siihen mennessä lämpöenergiaksi muuttunut energia $E_\text{lämpö}$ yksikössä $\text{J}$
-**Periaate:** Pallon, lattian ja ilman muodostama systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Jokaisessa pompussa pallon mekaaninen energia kasvaa tekijällä $0{,}80$, ja mekaanisesta energiasta puuttuva osa on lämpöenergiaa. Energiat lasketaan pomppu kerrallaan, kunnes raja alittuu, ja lämpöenergia saadaan koko ajan kokonaisenergian säilymisestä.
+**Periaate:** Pallon, lattian ja ilman muodostama systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Jokaisessa pompussa pallon mekaaninen energia muuttuu $0{,}80$-kertaiseksi (pienenee viidesosalla), ja mekaanisesta energiasta puuttuva osa on lämpöenergiaa. Energiat lasketaan pomppu kerrallaan, kunnes raja alittuu, ja lämpöenergia saadaan koko ajan kokonaisenergian säilymisestä.
 **Kaava:** $E_{n} = 0{,}80\,E_{n-1}$ ja koko ajalta $E_0 = E_n + E_\text{lämpö}$, joten $E_\text{lämpö} = E_0 - E_n$
 **Muunnokset:** Kaikki energiat ovat jouleina, joten muunnoksia ei tarvita.
 **Sijoitus:** $E_1 = 0{,}80 \cdot 5{,}00\,\text{J} = 4{,}00\,\text{J}$, $E_2 = 3{,}20\,\text{J}$, $E_3 = 2{,}56\,\text{J}$, $E_4 = 2{,}048\,\text{J}$ ja $E_5 = 1{,}638\,\text{J}$. Neljännen pompun jälkeen energia on vielä yli $2{,}00\,\text{J}$, viidennen jälkeen alle, joten $n = 5$ ja $$
@@ -269,7 +269,7 @@ b) Kulutus on noin $2{,}2 \cdot 10^{2}\,\text{GJ}$ eli $220\,\text{GJ}$ asukasta
 
 c) Fossiilista energiaa on korvattava yli $70\,\text{PJ}$ (kaksi merkitsevää numeroa kuten tiedoissa), esimerkiksi $71\,\text{PJ}$, jolloin fossiilisia jää $399\,\text{PJ}$ eli $33{,}25\,\%$ ja osuus on alle kolmanneksen.
 
-Energian säilymislaki ei selitä, miksi kokonaiskulutus pysyy samana: se on tehtävän oletus. Laki kertoo, mitä oletuksesta seuraa: energiaa ei synny eikä katoa, joten korvattavan fossiilisen energian määrä on tuotettava toisesta lähteestä. Vesi- ja tuulivoiman on siis tuotettava vähintään $70\,\text{PJ}$ nykyistä enemmän eli yli $120\,\text{PJ} + 70\,\text{PJ} = 190\,\text{PJ}$.
+Energian säilymislaki ei selitä, miksi kokonaiskulutus pysyy samana: se on tehtävän oletus. Laki kertoo, mitä oletuksesta seuraa: energiaa ei synny eikä katoa, joten korvattavan fossiilisen energian määrä on tuotettava toisesta lähteestä. Vesi- ja tuulivoiman on siis tuotettava yli $70\,\text{PJ}$ nykyistä enemmän eli yli $120\,\text{PJ} + 70\,\text{PJ} = 190\,\text{PJ}$.
 **Järkevyys:** Osuus on alle $100\,\%$. Takaisinlasku: $$
 \begin{aligned}
 &218\,\text{GJ} \cdot 5{,}5 \cdot 10^{6} \\

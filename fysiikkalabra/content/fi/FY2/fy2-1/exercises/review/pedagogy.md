@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 488edba2bc8932a7
-SCOPE: delta numbers,reflow,wording from 575f3df5f4e893ad base 5b3ca4f
+CONTENT-HASH: 60c7a58f80cc818c
 
 ## Blocking
 - none
@@ -9,7 +8,8 @@ SCOPE: delta numbers,reflow,wording from 575f3df5f4e893ad base 5b3ca4f
 - none
 
 ## Checked
-- Delta (round 2): every Kaava line now opens with E_alussa = E_lopussa or the quantity's definition (H = E/m, osuus = osa/kokonaisuus) before the working form; derivation order is basic principle, then combined formula.
-- L1-10: H = E/m, so E = Hm; L3 chain task: E_tulo = E_ulos + E_lämpö first; L3 perpetual-motion task: conservation named before the loop calculation.
-- Long model answers split into short paragraphs; content identical, answers and tolerances unchanged.
-- Finnish of the changed lines correct; glossary terms intact.
+- L3-01 answer 9,0 · 10^2 J is two significant figures as the data and the solution's own wording say; the sanity check still uses 900 J, consistent.
+- L3-02 Principle: "muuttuu 0,80-kertaiseksi (pienenee viidesosalla)" is the correct description of the factor 0,8 (the old "grows by factor 0,8" was wrong); the principle, formula and model answer now agree.
+- L3-04 c: "yli 70 PJ" now matches the task's "more than" wording; my earlier Polish on the Principle is resolved (the Principle states the assumption).
+- No numbers, formulas or answers changed; the diff is wording only and was judged in context.
+- Hash at start and end identical.

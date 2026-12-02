@@ -1,19 +1,18 @@
 VERDICT: FAIL
-CONTENT-HASH: 1079c8766e1b2551
+CONTENT-HASH: 953a853271e7eace
 
 ## Blocking
-- content/en/FY2/fy2-1/exercises/solutions.md:5, 15, 30, 59, 117, 127, 137, 147, 192, 207 (L1-01, L1-02, L1-03, L1-05, L2-01, L2-02, L2-03, L2-04, L2-07, L2-08) — the rewritten Kaava step opens with the Finnish symbols $E_\text{alussa} = E_\text{lopussa}$. The Principle line just above it in the same solution writes the same law as $E_\text{initial} = E_\text{final}$, and the English text never defines the Finnish symbols. One law now has two symbol pairs within a few lines, and the reader cannot tell whether they mean the same quantities. This is an internal-consistency and notation error (guardrail item 6). The other seven English FY2 sets use only English symbols. — Write $E_\text{initial} = E_\text{final}$ in these ten Formula lines. Also correct the docstring in lessons/FY2/fy2-1/answers.py:2 if it is shared with the English version (it is not shown to students).
+- content/en/FY2/fy2-1/exercises/solutions.md:281 (L3-04 Principle, third paragraph) — A: "Energy is conserved, so when fossil energy is replaced with hydro and wind power, the energy needed for the same use does not change, only its source does." This is the old wording that the audit rejected: it derives the constant demand from energy conservation. It now contradicts the fixed answer to c) a few lines below ("The law of conservation of energy does not explain why the total consumption stays the same: that is an assumption of the task"). The Finnish version has already been corrected. — Translate the Finnish Periaate: "In part c the total consumption is assumed to stay the same. Energy is conserved, so the fossil energy that is replaced must come from some other source."
 
 ## Polish
-- solutions.md:192 (L2-07): the Formula goes from $E_\text{initial} = E_\text{final}$ straight to $E_\text{thermal} = E_\text{elec} - E_\text{light}$. The middle step $E_\text{elec} = E_\text{light} + E_\text{thermal}$ appears only in the Principle line. Repeating it here would match the other solutions.
+- solutions.md L3-04 c) last paragraph: "at least $70\,\text{PJ}$ more than now, that is more than $190\,\text{PJ}$" mixes "at least" and "more than", and part c) itself says "more than $70\,\text{PJ}$". Use "more than" in both places (the same issue as in fi).
+- solutions.md L3-01 Reasonableness: the Finnish clause "and the increase is smaller than the decrease in potential energy because of friction" is missing. Add it for parity.
+- solutions.md L3-01 and L3-02 Principle: "The system is isolated" is stated, but the task never names the system. Name it in the solution, e.g. "the sledge, the child, the hill and the air" (C).
 
 ## Checked
-- I ran the hash `--exercises --lang en` at the start and at the end. Both times it was 1079c8766e1b2551, the same as the packet.
-- I recomputed all 17 numeric answers in one script, from the task data with my own balances. All of them agree with exercises.json and answers.py. L2-08 is 14.29 vs 14.3 and L3-04 is 39.17 vs 39.2, both within tolerance.
-- No number, unit or answer changed in the diff. All the changes are Formula wording, paragraph splits and the L1-10 hint moved into `hints`.
-- Every rewritten Formula line is physically right. It starts from energy conservation of the stated isolated system (or from $H = E/m$ in L1-10, or from share = part : whole in L2-05) and then solves symbolically before substituting.
-- L2-02: the added conditions are right. The child is at rest at the top and $E_\text{p} = 0$ at the bottom, so $E_\text{p} = E_\text{k} + E_\text{thermal}$.
-- L2-06: the added sentence "a device cannot produce energy from nothing" is the correct principle for the perpetual-motion analysis.
-- L3-01 and L3-05: the new starting equations $E_\text{A} = E_\text{p} + E_\text{k} + E_\text{thermal}$ and $E_\text{in} = E_\text{out} + E_\text{thermal}$ are correct.
-- L1-10: the previous Polish item is fixed (dry wood, MAFY $16.2\,\text{MJ/kg}$). The hint names the right MAFY table.
-- The split paragraphs (L1-04, L1-06 to L1-09, L3-03, L3-04, L3-05) keep the physics and the numbers unchanged.
+- Hash 953a853271e7eace at the start and at the end.
+- Previous Blocking fixed: no $E_\text{alussa}$/$E_\text{lopussa}$ is left in the English solutions.
+- Parity with fi, checked by a script: all ids are the same, and answer, unit and tolerance are identical for every numeric task (only the text answers of L1-04, L1-06–L1-09 and L3-03 differ, as translations). The numbers in each task text and the L3-04 data rows are identical. The multisets of numbers in the L3-01, L3-02 and L3-04 solutions are identical to fi.
+- L3-01: my own model gives $E_\text{k,B} = 2400 - 1200 - (2400 - 1800)/2 = 900\,\text{J}$, which matches json and answers.py. The task states the equal-loss assumption.
+- L3-02: $5.00 \cdot 0.8^5 = 1.638\,\text{J}$ after the fifth bounce, and $E_\text{thermal} = 3.36\,\text{J}$. The English Principle ("multiplied by $0.80$") is correct, unlike the fi wording.
+- L3-04 c): more than 70 PJ, and hydro and wind more than 190 PJ. Recomputed. The c) answer paragraph is correct.

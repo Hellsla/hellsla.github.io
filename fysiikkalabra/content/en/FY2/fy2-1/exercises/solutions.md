@@ -239,7 +239,7 @@ E_\text{k,B} &= 2400\,\text{J} - 1200\,\text{J} \\
 &= 900\,\text{J}
 \end{aligned}
 $$
-**Answer:** $E_\text{k,B} = 900\,\text{J}$, to two significant figures, because the data are given to two significant figures.
+**Answer:** $E_\text{k,B} = 9.0 \cdot 10^{2}\,\text{J}$, to two significant figures, because the data are given to two significant figures.
 **Reasonableness:** The kinetic energy grows from $0$ at the top to $900\,\text{J}$ and further to $1800\,\text{J}$, as it should in a descent. Check at point B: $1200\,\text{J} + 900\,\text{J} + 300\,\text{J} = 2400\,\text{J} = E_\text{p,A}$.
 
 ## fy2-1-L3-02
@@ -278,7 +278,7 @@ So about two thirds ends up as thermal energy that has spread widely and can no 
 
 The amount per inhabitant is obtained by dividing the total energy by the number of inhabitants.
 
-Energy is conserved, so when fossil energy is replaced with hydro and wind power, the energy needed for the same use does not change, only its source does.
+In part c the total consumption is assumed to stay the same. Energy is conserved, so the fossil energy that is replaced must come from some other source.
 **Formula:** $E_\text{tot} = \sum E$, share $= \dfrac{E_\text{fossil}}{E_\text{tot}}$ and $E_\text{person} = \dfrac{E_\text{tot}}{N}$; condition c): $E_\text{fossil} - E_\text{replaced} < \dfrac{E_\text{tot}}{3}$
 **Conversions:** Prefixes: $1\,\text{PJ} = 10^{15}\,\text{J}$ and $1\,\text{GJ} = 10^{9}\,\text{J}$, so $1\,\text{PJ} = 10^{15} : 10^{9}\,\text{GJ} = 10^{6}\,\text{GJ}$.
 **Substitution:** The total consumption is $$
@@ -295,7 +295,7 @@ b) The consumption is about $2.2 \cdot 10^{2}\,\text{GJ}$, that is $220\,\text{G
 
 c) More than $70\,\text{PJ}$ of fossil energy must be replaced (two significant figures as in the data), for example $71\,\text{PJ}$, which leaves $399\,\text{PJ}$ of fossil energy, that is $33.25\,\%$, and the share is below a third.
 
-The law of conservation of energy does not explain why the total consumption stays the same: that is an assumption of the task. The law tells what follows from the assumption: energy is neither created nor destroyed, so the amount of fossil energy that is replaced must be produced by another source. Hydro and wind power must therefore produce at least $70\,\text{PJ}$ more than now, that is more than $120\,\text{PJ} + 70\,\text{PJ} = 190\,\text{PJ}$.
+The law of conservation of energy does not explain why the total consumption stays the same: that is an assumption of the task. The law tells what follows from the assumption: energy is neither created nor destroyed, so the amount of fossil energy that is replaced must be produced by another source. Hydro and wind power must therefore produce over $70\,\text{PJ}$ more than now, that is more than $120\,\text{PJ} + 70\,\text{PJ} = 190\,\text{PJ}$.
 **Reasonableness:** The share is below $100\,\%$. Checking backwards: $$
 \begin{aligned}
 &218\,\text{GJ} \cdot 5.5 \cdot 10^{6} \\

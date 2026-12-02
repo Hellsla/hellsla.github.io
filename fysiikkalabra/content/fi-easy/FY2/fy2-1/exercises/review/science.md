@@ -1,17 +1,17 @@
-VERDICT: PASS
-CONTENT-HASH: ac4d1750f63b5dec
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 45f15bceac913270 base 90f2071
+VERDICT: FAIL
+CONTENT-HASH: f691072fa880c66b
 
 ## Blocking
+- content/fi-easy/FY2/fy2-1/exercises/solutions.md:226 (L3-02 Periaate) — A: "Jokaisessa pompussa pallon mekaaninen energia kasvaa tekijällä $0{,}80$" says that the energy grows, but every bounce makes it smaller ($E_n = 0{,}80\,E_{n-1}$, 5,00 → 4,00 → … J). This is the same error as in fi. — Write "Jokaisessa pompussa pallon mekaaninen energia pienenee: siitä jää $0{,}80$ eli neljä viidesosaa."
 
 ## Polish
-- solutions.md (fy2-1-L2-07), Kaava — "$E_\text{alussa} = E_\text{lopussa}$, eli $E_\text{lämpö} = E_\text{sähkö} - E_\text{valo}$" goes from the general law straight to the solved form. The balance $E_\text{sähkö} = E_\text{valo} + E_\text{lämpö}$ appears only in the Periaate. — Fix: "…, eli $E_\text{sähkö} = E_\text{valo} + E_\text{lämpö}$, joten $E_\text{lämpö} = E_\text{sähkö} - E_\text{valo}$ kummallekin lampulle …".
+- solutions.md L3-04 c), last paragraph: "vähintään $70\,\text{PJ}$ … eli yli $190\,\text{PJ}$" mixes "vähintään" and "yli". Part c) itself says "yli $70\,\text{PJ}$", so use "yli" in both places.
+- solutions.md L3-01/L3-02 Periaate: "Systeemi on eristetty" is a condition the task never states. Name the system in the solution, as fi-easy's worked example does (C).
 
 ## Checked
-- Every rewritten Kaava line (L1-01, L1-02, L1-03, L1-05, L2-01…L2-08, L3-01, L3-05) now starts from $E_\text{alussa} = E_\text{lopussa}$, or, in L3-05, from $E_\text{tulo} = E_\text{ulos} + E_\text{lämpö}$ at each step. Each one then solves for the unknown in symbols, and each balance holds the energy forms its Periaate names.
-- L2-02: the added condition (at rest at the top, $E_\text{p} = 0$ at the bottom) is correct. L2-05: share = part / whole, and the whole is the sum. L2-06: "laite ei voi tuottaa energiaa tyhjästä" is the right principle for the perpetual-motion claim.
-- L1-10: $H = E/m$, so $E = Hm$. The hint names MAFY's table *Polttoaineiden LHV-lämpöarvoja*. The LHV is the right value for an engine, and $43{,}4 \cdot 2{,}0 = 86{,}8\,\text{MJ}$. Dry wood at $16{,}2\,\text{MJ/kg}$ in the Järkevyys and air-dry firewood at 15 MJ/kg in fy2-5 are different kinds of wood, a P9-level difference.
-- I recomputed in one script: 43 kJ, 39,2 %, 218 GJ, 4,86 MJ, 14,3 % and 86,8 MJ, and the diff's other substitutions (239, 200, 510, 850 J; 3,0 kJ; 360 J; 29 000 J; 60,0 %; 20 J; 130 J; more than 70 PJ). All agree.
-- answers.py matches all 17 numeric answers in exercises.json, each inside its tolerance. No answer, unit or tolerance changed.
-- The paragraph splits in L1-04, L1-08, L1-09, L3-03, L3-04 and L3-05 change no claim or number.
-- Hash ac4d1750f63b5dec at the start and at the end.
+- Hash f691072fa880c66b at the start and at the end.
+- Parity with fi, checked by a script: all ids are the same. Answer, unit and tolerance are identical for every numeric task: L3-01 900 J, L3-02 3,36 J, L3-04 39,2 %, each with tolerance 0,02. The only difference is the wording of the L3-03 text answer ("kolmasosaa"/"muuttuu"), which is fine. The numbers in every task text and in the L3-04 table rows are identical to fi. The numbers in the solutions of L3-01, L3-02 and L3-04 are identical to fi.
+- L3-01: my own model gives $E_\text{k,B} = 2400 - 1200 - 300 = 900\,\text{J}$. The equal-loss assumption and B at half height are stated in the task.
+- L3-02: $5{,}00 \cdot 0{,}8^5 = 1{,}638\,\text{J}$, so $n = 5$ and $E_\text{lämpö} = 3{,}36\,\text{J}$. The Kaava, the Sijoitus and the Perustelu are correct.
+- L3-04 c): the solution now presents the constant total as the task's assumption, and conservation only says that the replaced energy must come from another source. This fixes the audit finding. The Periaate agrees with it (unlike the en Principle). The limit is more than 70 PJ, and hydro and wind produce more than 190 PJ. Recomputed.
+- Scope stays within FY2 (no work, force or heat-capacity formulas).
