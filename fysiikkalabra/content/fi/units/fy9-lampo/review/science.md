@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 88db4a810051327f
+CONTENT-HASH: c1d8f7b549f3daa7
 
 ## Blocking
 None.
 
 ## Polish
-- unit.md, Lämpötasapaino: "Jos ei riitä, jäätä jää jäljelle ja lämpötila on tasan 0 °C" does not hold when very cold ice freezes all the water: then only ice is left and the final temperature is below 0 °C. The next sentence names the freezing but not the temperature. Suggest: "…tai kaiken veden, jolloin lopputila on alle 0 °C".
-- s6 b Järkevyys: "noin 150 °C:seen" assumes a starting temperature of about 20 °C that the text never states. Say "jos levyt ovat aluksi noin 20 °C:ssa". The same sentence says "jarruihin" but quotes the energies to the discs (1,81 MJ and 0,43 MJ = 0,85 E_k). Say "levyihin".
-- s6 d: engine braking is put down to "moottorin kitka" alone. In a petrol engine, most of it is pumping and compression work on the gas, and part of the energy leaves with the exhaust as well as through the cooling system. Add "kitka ja kaasun puristaminen/pumppaus" to the model answer, and add a Hyväksytään myös line so that this mechanism earns the 2 concept points.
-- Notation: lt-6 and masto write ΔL, L₀, but the unit text writes l = l₀(1 + αΔT) and Δl. Pick one.
+- unit.md, Lämpötasapaino: "Jos ei riitä, jäätä jää jäljelle ja lämpötila on tasan 0 °C" does not hold when very cold ice freezes all of the water. Then only ice is left and the final temperature is below 0 °C. Suggest: "…tai kaiken veden, jolloin lopputila on alle 0 °C". This is unchanged from round 2.
+- s6 b Järkevyys: "noin 150 °C:seen" assumes a starting temperature of about 20 °C that the text never states. The sentence also says "jarruihin" where it means the discs. This is unchanged from round 2.
+- s6 d: engine braking is put down to "moottorin kitka" alone. Pumping and compression work on the gas should be named too, with a Hyväksytään myös line for it. This is unchanged from round 2.
+- Notation: lt-6 and masto write ΔL and L₀, but the unit text writes l₀ and Δl. This is unchanged from round 2.
 
 ## Checked
-- One script recomputes every number from the task text with my own formulas and prints it next to answers.py. All agree: s1 21,88 GJ, 17,37 h, shares 82/16/2 %, 2,69 h and 14,3 h; s2 81,6 K, 1,667 kW, 35,8 %, 33 kg of wood; s3 least squares k = 0,1326 g/W, r = 2,263 MJ/kg, P_h = 68,9 W, read line 2,256 MJ/kg and 69,9 W, the line passes through (100; 4,1) and (1100; 136,7), single run 2,542 MJ/kg (+13 %); s5 370,8 → 333,0 kJ/kg, and the mug of about 2 J/K closes the remaining 49 J; s6 31,5 K, 133,7 K, 40,2 %, 240 s, 7,5 kW and 3 kW; s7 0,222 K/s, 900 J/(kg·K), 360 s and 358 s; s8 53,88 kJ, 20,11 kJ, 0,1011 kg, wrong-path value 0,0898 kg.
-- Inquiry: aineisto 2083 (figure fy3-7/melting-curve source: (0;−16), (20;0), (220;0), (300;31,9)) and its three mistake values; amme 13,79 and its mistakes 11,76, 10,81 and 464; juhlajaat 2,027 and 12,78, 2,24, 2,164; masto 180 mm and 1073; katko 0,886, 0,454, 21 K/vrk; tarkistus-2 3,88, 0,573, 0,0647; tarkistus-3 79,7 K; lt-5 8,4 kJ and 25 g. Every choice task has exactly one correct option, and the distractor feedback is right.
-- Hero and figure kayra: 21, 334, 419 and 774 kJ. The x and y pixel positions match the scale.
-- fy3-6/heating-line end points (0 s; 20 °C) and (180 s; 60 °C).
-- Round-2 changes: the s3 a text now asks to extend the line, matching its criterion. The s5 c uncertainty criterion matches the task wording. The s5 b mug argument is correct in direction. s8 is a correct model, and its c criteria and model answer agree.
-- Rubric points add up in every part. Tolerances cover the stated accepted ranges. Significant-figure reasons are sound. The physics stays within FY3 (s6 uses FY4 energy principle, listed in skills). Every data set is labelled as an invented example.
+- Round-3 change, s8 c (model answer and criterion 3). The argument is physically correct. A final temperature below 0 °C would need all of the water to freeze. That would release at least 20,1 + 66,8 = 86,9 kJ, but ice starting at −12 °C can absorb less than 3,78 kJ while it stays below 0 °C. The text gives a shorter version of the same argument: cooling the water to 0 °C alone (20,1 kJ) already exceeds 3,78 kJ, so the ice reaches 0 °C and liquid water remains. This argument is sufficient. It no longer relies on the claim that the water "only gives energy". Criterion 3 asks only what the model answer shows, and it uses only the results of parts a and b, as the task tells the student to. The model answer, criteria 1–4, hints 2–3, the part d principle and the Yleisiä virheitä list all agree: the final state is 0 °C with ice left. The points add up: 1 + 1 + 1 + 1 = 4.
+- I wrote one script that recomputes every answer from the task text with my own formulas and printed it beside answers.py. All values agree: s1 21,88 GJ and 17,37 h; s2 81,6 K, 1,667 kW and 35,8 %; s3 least squares r = 2,263 MJ/kg, P_h = 68,9 W, single run 2,542 MJ/kg; s5 370,8 and 333,0 kJ/kg; s6 31,5 K, 133,7 K, 40,2 % and 7,52 kW; s7 900 J/(kg·K) and 360 s; s8 53,88 kJ, 20,11 kJ and 0,1011 kg.
+- The unit text, inquiry and figures are unchanged since my round-2 PASS (git diff b7184d86b8 touches only s8 c in the fi files). My round-2 checks of the inquiry numbers, the choice keys and the kayra/hero figure values still hold.
+- The unit hash was c1d8f7b549f3daa7 at the start and at the end of the review.

@@ -1,21 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: c539350356fef895
+CONTENT-HASH: 35a78b202b36cb2e
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Teoria, tunnistuskaavio (fig kartta) — lauseet alkavat pienellä ja otsikko on lihavoitu kaavion sisällä; hyvä luettavuus mutta kaavion fonttikoko on pieni 390 px:llä — harkitse hieman suurempaa tekstiä.
-- [Minor] Teoria, lämpötila-aika-kuvaaja (kayra) — oikean reunan nuolet ja merkintä Q = rm ovat tiiviisti kuvaajan yläreunassa — jätä 10 px väliä.
-- [Minor] Teoria, Ydinajatus — viimeinen kappale (Kaikki tunnin tehtävät…) kokoaa kolme asiaa (säilyminen, laajeneminen, talo) yhteen kappaleeseen — jaa kahtia.
-- [Minor] Sovella, s3-kuvaaja — tarkistettu vain sisällöstä ja kontaktisivusta, ei yksittäisestä suurennoksesta; kuvaajan katkoviiva ja nimiöt kannattaa vielä silmäillä.
+- [Minor] kartta (Teoria, Ydinajatus) — otsikko "mistä tunnistan lain?" on kaaviossa pienellä ja pieni teksti on 390 px:llä tiivis — harkitse hieman suurempaa tekstiä.
+- [Minor] kayra (Q–T-kuvaaja) — x-akselin tiheät lukemat (40 … 320) ja $Q = cm\Delta T = 419\,\text{kJ}$ -sulku ovat 390 px:llä ahtaat — jätä lisää väliä.
+- [Minor] Tutki-kuvaaja — akselilla sama tiheys; lukemat vierekkäin lähes kiinni — harvenna tai suurenna väliä.
+- [Minor] s3-kuvaaja (Sovella itsenäisesti -mallivastaus, ei sivun kaappauksissa) — tarkistettu vain geometria (pisteet, katkoviiva, ympyröidyt luentapisteet kunnossa); LaTeX-nimiöiden sijoittelua en voinut katsoa renderöitynä.
 
 ## Checked
-- contact-1, contact-2, contact-3 (kaikki 36 kaappausta luokiteltu)
-- top-1280, selita-1280-1/2/3 (Ydinajatus, kartta, kaavat, kuvaaja Q–T, Yleisiä virheitä)
-- sovella-1280-3, sovella-390-4 (ratkaisun asettelu, murtolausekkeet, Vastaus, Järkevyys)
-- hero (top-1280): laavu, nuotio ja nokipannu keskellä, ei tekstiä, tyyli yhtenäinen
-- Ei avattu erikseen: s3-kuvaajan suurennos, tutki-, tarkista-, opettajan sivut (vain kontaktisivu)
+- contact-1, contact-2, contact-3 (kaikki 63 kaappausta luokiteltu)
+- intro-1280 (hero: laavu, nuotio, nokipannu keskellä, ei tekstiä, yhtenäinen tyyli)
+- selita-390-1/2/3 (Ydinajatus, kartta, kaavat, kayra-kuvaaja, lämpötasapaino)
+- tutki-390-1 (jääpalan lämpenemiskäyrä, vihjeet auki)
+- sovella-390-5/7/8/9/11, sovella-1280-3 (ratkaisut: Annettu–Järkevyys, murtolausekkeet, Vastaus-laatikko, "Mikä vaihe" -napit)
+- s3-kuvaaja renderöity erikseen SVG:stä (vain geometria)
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

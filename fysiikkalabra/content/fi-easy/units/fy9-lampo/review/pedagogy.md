@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c539350356fef895
+CONTENT-HASH: 35a78b202b36cb2e
 
-Round 2, full review, fi-easy unit and its Sovella task set.
+Round 3, full review, fi-easy unit and its Sovella task set (from the packet text; I opened no captures and no simulation).
 
-Path and goals: the unit runs Pohdinta (snow melted over a campfire), six Ennusta questions that each map to one FY3 chapter, Tutki (warming curve, with a figure), the theory, Sovella, Tarkista and exit ticket. Each Ennusta distractor is a real misconception (averaging the temperatures, 273 added to a difference, "heat in a cup", a hole that shrinks). Its feedback names the error and gives the number, and it does not just restate the answer. The Pysähdy questions come after the idea they test. The lesson plan (75 min) is realistic. The workload is split sensibly: the Sovella tasks are homework, and only one is started in class.
+Path and goals: Pohdinta (snow over a campfire), six Ennusta questions that each map to one FY3 chapter, Tutki (warming curve with a figure), Teoria, Esimerkit/Sovella, Tarkista, exit ticket. The Ennusta distractors are real misconceptions: 273 added to a difference, "heat in a cup", averaging the temperatures, a hole that shrinks. The feedback names the error and gives the number, and it does not only restate the answer. Feedback is gated on commitment. The Pysähdy questions come after the idea they test. The 75-minute plan matches the tasks: Sovella is mostly homework and one long task is started in class.
 
-Sovella tasks (8): each task has an unfamiliar, authentic setting (ice rink, soapstone fireplace, lake, mountain-road brakes, lab report, boiling data). No heading or question names the formula. The parts rise in demand, from a calculation to an evaluation of a claim ("Arvioi jäämestarin väite", "Arvioi pilkkijän väite"). The variety is good: calculation (s1, s2, s8), draw and read a graph (s3, s7), evaluate a report (s3 d, s5), qualitative explanation (s4), cross-module energy (s6). The rubrics give points only to relevant things. The a–d criteria are observable, and the solutions follow the order Annettu, Kysytty, Periaate, Kaava, Sijoitus, Vastaus, Järkevyys. The common mistakes are real (no unit conversion, "energy disappeared", line forced through the origin). s3 gives the student the graph work to do (axes, fit, reading, extrapolation) before the interpretation. s5 b makes the student find the error in the group's initial-temperature assumption and also lets them refute the "mug" conclusion with an argument.
+Sovella tasks (8): each has an unfamiliar, authentic setting (ice rink, soapstone fireplace, boiling data, frozen lake, calorimeter report, mountain-road brakes, heating curve, ice in water). No heading or question names the formula. The parts rise in demand, from a calculation to an evaluation of a claim ("Arvioi jäämestarin väite", "Arvioi pilkkijän väite", the report's conclusion in s5). Variety is good: calculation (s1, s2, s8), draw and read a graph (s3, s7), error analysis and experiment design (s3 d, s5), qualitative reasoning (s4), cross-module energy (s6). The rubrics give points only to relevant things and use the shared keys. The common mistakes are real: lost unit conversions, the trap of using height instead of road length (s6), a line forced through the origin, and the mug "explanation" that s5 b makes the student refute. The solutions follow the seven steps. The numbers I spot-checked agree (s6 b about 134 K, s8 d 0,101 kg, s3 d about 13 %).
 
-Finnish and fi-easy: sentences are short, and the terms are explained where they first appear (luovuttaa eli antaa, tiheä). I found no wrong terms.
+Finnish and fi-easy: short sentences, terms explained at first use ("luovuttaa eli antaa", "nettomääräisesti eli kaiken kaikkiaan"). I found no wrong term.
 
 Blocking: none.
 
 Polish
-1. s3 a: "Jatka sovitettua suoraa katkoviivana vaaka-akselille asti" already hints at the c-part idea. It is acceptable because c asks for the interpretation, but you could leave the extension to c.
-2. s7 intro states the two assumptions and then d asks what happens when they fail. This is useful, but d could be a bit harder to answer if the intro named only the first.
-3. s4 has no calculation. That is acceptable, since it is the only qualitative task and the variety needs it.
+1. unit.md, the answer to the Miksi question: "melkein yhtä paljon kuin ... 419 kJ" does not say plainly which phase takes more. State it: heating the water takes more than melting (419 kJ against 334 kJ).
+2. s3 a already asks for the dashed extension to the P axis, which hints at c. It is acceptable, but c would be a bit more independent without it.
+3. s7: the intro names both assumptions, so d (what happens when they fail) is easy. It could name only the first.
+4. s4 has no calculation. That is acceptable as the one qualitative task.
 
-Checked: Ennusta feedback and option order, Pysähdy placement, teacher.md plan against the exercises, all eight task texts, parts, rubrics and solutions (s3, s4, s6 and s8 in detail), the common-mistake lists, the workload, the unit hash at the start and end (c539350356fef895). I did not open the page captures or the simulation (the packet gave the figure bodies as omitted).
+Checked: Ennusta feedback and option order, Pysähdy placement, teacher.md against the tasks, all eight tasks with their parts, hints, rubrics and mistake lists, the model-solution structure, the workload, and the unit hash at the start and end (35a78b202b36cb2e).
