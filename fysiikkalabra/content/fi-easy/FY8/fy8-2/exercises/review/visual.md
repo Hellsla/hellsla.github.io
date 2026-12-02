@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 666233ea8f5e3983
-SCOPE: delta numbers,reflow from affaffba75d303a6 base 4b05399
+CONTENT-HASH: b437b4019725aca4
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] solutions captures — the open-solution captures exist only at 1280 px (664 px column); the new Kaava rows are short (under ~30 characters, one equation per row), so no clipping is expected at 360–390 px, and check_layout covers it. A 390 px open-solution capture would let this be seen.
-- [Minor] Kaava aligned blocks — rows of the form `E &= hf` / `c &= f\lambda` align at "=" so symbols sit right-aligned and look slightly staggered; acceptable, consistent with the other solutions.
+- [Minor] L3-02: $1240\,\text{eV nm}$ should be $1240\,\text{eV}\,\text{nm}$; the ranges can break at the dash (seen "0,08-" in the 1280 px capture).
+- [Minor] L3-02 model answer: "fotoni sopii" renders with straight quotes; use ”…”.
 
 ## Checked
-- Delta (solutions.md, Kaava step re-set as aligned LaTeX blocks): reviewed the diff and the Kaava source blocks; sibling captures of this set (open-exercises 1280) judged by sampling the same block type from fy8-1 and fy8-3.
-- Source of every changed Kaava block read: one equation per row, words outside maths, units and decimal comma unchanged, no red KaTeX source seen. The flattened Kaava lines in the packet diff are a diff artefact: the file holds proper aligned blocks.
+Delta. Opened fi-easy open-exercises-L3-1280-3 (L3-02 model answer tail, Järkevyys block, 2-20 start) and judged the rest from the diff and the Finnish captures of the same exercises. Short sentences, one idea each; the three-row aligned block is the same as in Finnish.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

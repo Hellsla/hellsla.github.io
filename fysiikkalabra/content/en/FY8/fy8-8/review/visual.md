@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8222993559c4d413
-SCOPE: delta teacher-figure,wording from 8acc38b619a83b3b base ecb138f
+CONTENT-HASH: 1220eb0842aef996
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] inquiry.json johtopäätös prompt — it now ends with a fourth question ("Why can a gamma photon also leave the nucleus?") after three; fluent, but the dense prompt could be split into two sentences in a later pass. Optional.
 
 ## Checked
-Delta: the diff is one summary bullet in lesson.md (the gamma-photon energy sentence split in two; $E_\gamma = E_\text{u} - E_\text{l}$ and the units are unchanged and in LaTeX) plus the teacher-approved figures. I opened fy8-8-fig-6-390 (energy level diagram): labels, arrows and colours are legible and unclipped. The English reads naturally and the sentence split removes the over-long original. I opened no other captures.
+- Delta: inquiry.json only (ennuste-1 prompt, "metastable excited state", koe-1 intro, conclusion prompt/model/criteria, gamma-spectrum text and solution).
+- Opened fy8-8-open-ennusta-1280-1.png: the shortened prediction 1 prompt, the options and the nuclide notation render intact; the "More predictions" box is unchanged.
+- Opened fy8-8-fig-2-390.png: the spectrum figure is unchanged, with English labels, two labelled peaks, an energy axis in keV and a low-energy background; this matches the new text ("schematic", "vertical axis ... number of photons", "gentle detector background").
+- English: "metastable excited state", "levels ... discrete, as in the spectrum of hydrogen" and the new criteria are natural and consistent with the glossary terms. Number-plus-unit values stay in LaTeX.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish n/a (English text fluent: 5) · accessibility 5

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 35f1b69fc746a82a
-SCOPE: delta numbers,wording from 893f7af3e4ffe409 base 29052af
+CONTENT-HASH: 6162054eacf7f56e
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] L3-01 mistake feedback — "lower it by $12$, which must be taken into account" is fine, but "which must be taken into account" is vague; "so the six alpha decays must be added back" is clearer.
 
 ## Checked
-Delta read from the diff: exact flags are data only; the one visible change is the feedback text for the wrong value 222 (shown only after a wrong answer): plain, one question, no numbers or units needing LaTeX. Captures not opened for exercises: no layout change.
+- Delta: exercises.json, solutions.md, answers.py (new L1-04 beta-plus task, added mistakes, L2-05 part c, "depends linearly" wording, rounding fixes).
+- Opened fy8-8-open-exercises-1280-3.png: L1-04 solution (Given to Reasonableness) with ${}^{13}_{7}\text{N} \to {}^{13}_{6}\text{C} + {}^{0}_{+1}\text{e} + \nu$ renders cleanly, with no clipping at 1280 px. The row for 8-5 follows intact.
+- Mistake feedback and L2-05 part c read from the diff: natural English, with LaTeX numbers and units, and consistent with the Finnish version.
+- The two split rows keep their equals signs and units; the layout checks in the packet are green.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish n/a (English text fluent: 5) · accessibility 5
