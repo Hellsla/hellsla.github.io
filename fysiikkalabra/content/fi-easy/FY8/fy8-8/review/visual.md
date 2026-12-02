@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8809b63ca9adf858
-SCOPE: delta teacher-figure,wording from ea08d1c09b89b8e6 base 9cc505f
+CONTENT-HASH: 60a9d9c37abcf3aa
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] Theory page, the paragraph "Beetahajoamisessa..." (capture theory-1280-2) — the glossed word "neutriino" wraps to the line end and the full stop falls on the next line (". Beetahajoamisen..."). Cosmetic, from the gloss component; no text change needed.
 
 ## Checked
-Delta: one summary bullet in Tiivistelmä (gamma spectrum) was reordered: "Ytimen energia on kvantittunut, joten gammaspektri on viivaspektri." now comes before the level-difference formula. Opened theory-1280-4 and stage-selita-390-6: the Tiivistelmä box sits intact and closed below the formula block, with no overflow or clipping at 1280 px or 390 px. No capture shows Tiivistelmä opened, so I judged the bullet from source. The inline formula $E_\gamma = E_\text{y} - E_\text{a}$ is in LaTeX, and the keV and MeV units are written as words. The sentence is fluent and the causal "joten" is correct. The bullet has the same length and one formula, so the layout risk is negligible. No figure or number changed, so I did not reopen the figures.
+- Delta: inquiry.json and lesson.md (shortened ennuste-1 prompt, "metastabiiliin", koe-1 intro, johtopäätös, gammaspektri text and solution, "tytärydin" spelling, new sentence naming emoydin and tytärydin, "elektroninsieppaus").
+- Opened fy8-8-open-ennusta-1280-1.png: ennuste-1 and the closed-or-open "Lisää ennusteita" box are intact, with no overflow.
+- Opened fy8-8-theory-1280-2.png: the new sentence "Hajoamisessa ydin, joka hajoaa, on emoydin. Ydin, joka syntyy, on tytärydin." is its own short paragraph, the glossed terms are marked, the pysähdy box and the figures are unchanged, and nothing is clipped.
+- Opened fy8-8-fig-2-390.png: unchanged; the new description matches the figure.
+- Selkeä suomi: sentences are short, one idea each; terms explained at first use; "tytärydin" is now consistent.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

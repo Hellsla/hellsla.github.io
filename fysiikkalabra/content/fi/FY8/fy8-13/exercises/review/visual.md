@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6bc95d2c0a5c1777
-SCOPE: delta numbers,reflow from f9418ce9085ca7af base 4b05399
+CONTENT-HASH: 8949e6264e0fa425
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md 13-18 Sijoitus b) — the semicolon after "= 10,61 µSv/h;" sits inside the maths block, ahead of the next part c); move it outside or drop it.
-- [Minor] solutions.md 13-23 Kaava — the six-row block has three consecutive equations (Ḣ_d, Ḣ, H = Ḣt) with no connecting word; acceptable, but "ja" in the intro would read more smoothly.
+- [Minor] solutions.md 13-23 Sijoitus b) — the semicolon after "10,61 µSv/h;" still sits inside the maths block before part c) (carried from the earlier report); move it outside the maths or drop it.
 
 ## Checked
-- Delta (Kaava as aligned blocks). Opened contact-6 and contact-7, and at full size open-exercises-L3-1280-8 (13-23 six-row Kaava, = rows aligned, Sijoitus rows) and open-exercises-L3-1280-2 (13-19 Sijoitus, Vastaus, Järkevyys).
-- The blocks of 13-9, 13-10, 13-19 and 13-21 seen small on the contact sheets: aligned, no clipping.
+- Delta (fi). Opened at full size open-exercises-L3-1280-7 (L3-04 Järkevyys: 58,75 check block, aligned, no clipping), L3-1280-8 and L3-1280-9 (L3-05: Vastaus 2,3 h, the new rounding sentence, the Järkevyys block split into two aligned rows `H = Ht = ...` / `= 24,4 ≤ 25`), plus L2-1280-1/2/3/4/5 and 1280-4/5/6 for the surrounding layout.
+- The L2-02 card (answer 4,1 h) I could not find in the captures; its Vastaus and Järkevyys change is identical in form to L3-05, so I judged it from the diff and that rendering. The L1-06 feedback wording was read from the diff only.
 - No 390 px capture with solutions open; the packet's layout check at 360 and 390 px is clean.
 
 ## Scores

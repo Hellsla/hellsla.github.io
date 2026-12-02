@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7c16a8e1ffdd91f3
-SCOPE: delta numbers,reflow from 1cb678e66328f853 base 4b05399
+CONTENT-HASH: 8949e6264e0fa425
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md (the radiation-dose-rate block, ~3rd row of the first Kaava box): rows with a leading `=` after a long fraction left a ragged left edge; readable, no change asked.
+- [Minor] solutions.md 13-23 Sijoitus b) — the semicolon after "10,61 µSv/h;" still sits inside the maths block before part c) (carried from the earlier report); move it outside the maths or drop it.
 
 ## Checked
-- Delta (every aligned Kaava block of fy8-13) at 390 px: 10 blocks viewed at readable size (dose rate with inverse-square, D_T/H_T/H_E chain, c_ka and f block, H_A-H_B bracket row, d_{1/2} log row).  Own 390 px clips of every Kaava block (preview build; packet exercise captures are 1280 only): no overflow, no red KaTeX.
-- Dots over H, subscripts, brackets and squared fractions legible; one equation per row; nothing clipped.
+- Delta (fi-easy). Opened at full size open-exercises-L3-1280-9 (L3-05: Vastaus/Answer 2,3 h, the new rounding sentence, the reasonableness block split into two aligned rows, no clipping); the other changes judged from the diff and the same template as the Finnish page, which I opened more widely.
+- The L2-02 card (answer 4,1 h) I could not find in the captures; its Vastaus and Järkevyys change is identical in form to L3-05, so I judged it from the diff and that rendering. The L1-06 feedback wording was read from the diff only.
+- No 390 px capture with solutions open; the packet's layout check at 360 and 390 px is clean.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
