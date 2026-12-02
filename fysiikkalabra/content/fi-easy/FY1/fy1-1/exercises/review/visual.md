@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 38d1b5f602474f97
+CONTENT-HASH: d972efe1d484b07f
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md fy1-1-L2-07 — "puoleksi lukematarkkuudesta $0{,}5\,\text{mm}$" — "lukematarkkuus" is an uncommon compound — "puoleksi lukutarkkuudesta $0{,}5\,\text{mm}$" reads more naturally.
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- delta: fy1-1-L2-07 solution (only changed text), captures fy1-1-open-exercises-L2-1280-6 and -7 (in the lesson's review/shots): task text, table, opened solution, Kaava/Sijoitus/Vastaus blocks and the changed paragraph. Number and unit LaTeX with thin space, no clipping, layout intact. The wording matches the task's "puolen millimetrin tarkkuudella". No figures in the delta.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
