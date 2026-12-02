@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: df3af4027b8987fc
+CONTENT-HASH: d06eacfd48246216
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Ennuste 1 — first time "0" has no unit; write $0\,\text{s}$ (carried over, optional).
+- [Minor] Ennuste 1 — first "0" has no unit; write $0\,\text{s}$ (carried over, optional).
 
 ## Checked
-- Delta (fi-easy, inquiry.json only: the Aineisto/Data task feedback in Tutki, two changed numbers or words): fy1-5-stage-tutki-390-3 opened. Table, choices and Vastaa button intact.
-- The feedback itself is closed in that capture, so it was judged from the diff: the series 0.90, 0.75, 0.63, 0.63, 0.56 now matches the table (0.9/1.0, 1.5/2.0, 1.9/3.0, 2.5/4.0, 2.8/5.0). Units are LaTeX, nothing else changed.
-- Layout around the change is intact: table readable at 390 px, choices as whole rows, nothing clipped.
+- Delta (lesson.md only: units set as $\text{m}$, $\text{m/s}$, $\text{s}$ in brackets; Voyager comparison paragraph reworded).
+- theory-1280-1 and theory-1280-2: Ydinajatus "($\text{m/s}$)" and the formula-section "($\text{m}$) … ($\text{m/s}$) … ($\text{s}$)" render upright in KaTeX, with no clipping; the layout is intact.
+- fig-2-390 (Ydinajatus figure): unchanged and legible.
+- example-390-2: the reworded Vertailu havaintoon paragraphs are readable at 390 px, with the units set in LaTeX and no overflow. The last line is cut off at the bottom of the capture only because the capture ends there.
+- intro-1280: the opening is unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
