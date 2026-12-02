@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 28df8dae968b4788
+CONTENT-HASH: a1bc19f416f48351
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Prediction 1 — first time "0" has no unit; write $0\,\text{s}$ (carried over, optional).
+- [Minor] Worked example, comparison paragraph — "model and observation agree to within about 1 AU" repeats the clause before it; could be trimmed (optional).
+- [Minor] Prediction 1 — first "0" has no unit; write $0\,\text{s}$ (carried over, optional).
 
 ## Checked
-- Delta (en, inquiry.json only: the Aineisto/Data task feedback in Tutki, two changed numbers or words): fy1-5-stage-tutki-390-3 opened. Table, choices and Answer button intact.
-- The feedback itself is closed in that capture, so it was judged from the diff: the series 0.90, 0.75, 0.63, 0.63, 0.56 now matches the table (0.9/1.0, 1.5/2.0, 1.9/3.0, 2.5/4.0, 2.8/5.0). Units are LaTeX, nothing else changed.
-- Layout around the change is intact: table readable at 390 px, choices as whole rows, nothing clipped.
+- Delta (teacher-figure, typography, wording; lesson.md only). Opened fy1-5-intro-1280, fy1-5-theory-1280-1 (Key idea: "($\text{m/s}$)" now set upright, consistent with "$2\,\text{m/s}$"; motion figure intact) and fy1-5-theory-1280-2 (formula section: units in $s$, $s_0$, $v$, $t$ definitions render upright with thin space, formula and graph layout intact).
+- fy1-5-example-390-3: the rewritten comparison paragraph reads clearly; $1\,\text{AU}$ upright, no clipping at 390 px. Sentence is long but not ambiguous; it now says what the 0.5 AU is the difference of.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
