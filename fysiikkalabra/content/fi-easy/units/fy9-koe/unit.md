@@ -233,7 +233,7 @@ $$
 Tässä $s$ on kuljettu matka, $t$ on aika ja $a$ on kiihtyvyys. Kaava pätee vain silloin, kun kiihtyvyys on vakio ja alkunopeus on nolla.
 
 ### Vastauksen tarkkuus
-Älä pyöristä välituloksia. Pyöristä vain lopputulos. Lopputuloksessa on yhtä monta merkitsevää numeroa kuin epätarkimmassa mitatussa lähtöarvossa. Tarkat määrät eivät rajoita tarkkuutta. Tarkkoja ovat esimerkiksi kokonaisluvut, lasketut lukumäärät ja muunnoskertoimet, kuten $1\,\text{h} = 3600\,\text{s}$. Lopputulos tarvitsee yksikön. Ilman yksikköä luku ei kerro suuretta, eikä se ole vastaus.
+Älä pyöristä välituloksia. Pyöristä vain lopputulos. Lopputuloksessa on yhtä monta merkitsevää numeroa kuin epätarkimmassa mitatussa lähtöarvossa. Tarkat määrät eivät rajoita tarkkuutta. Tarkkoja ovat esimerkiksi kaavan kokonaislukukertoimet, kuten $2$ kaavassa $a = \tfrac{2s}{t^2}$, lasketut lukumäärät ja muunnoskertoimet, kuten $1\,\text{h} = 3600\,\text{s}$. Lopputulos tarvitsee yksikön. Ilman yksikköä luku ei kerro suuretta, eikä se ole vastaus.
 
 ## Selitys ja perustelu {Sanallinen}
 
