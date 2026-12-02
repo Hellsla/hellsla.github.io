@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b9c63226fe777121
+CONTENT-HASH: 1b97c23add0385c7
 
 ## Blocking
 - none
@@ -8,8 +8,7 @@ CONTENT-HASH: b9c63226fe777121
 - none
 
 ## Checked
-- Delta: every "Kaava"/"Formula" step in solutions.md now starts from a basic definition or equation and reaches the working form; order is a derivation a student can follow.
-- Physics and symbols agree with the Principle, Substitution and Answer steps; no answer disclosed beyond the model solution.
-- Added "Tässä/Here ..." definitions and merged-paragraph model answers are brief, correct and readable.
-- Aligned-equation blocks read as staged derivations; the packet diff shows them without line breaks, but the files on disk contain proper breaks (checked).
-- No exercise, figure or task text changed (one numeric-feedback spacing fix in exercises.json); levels, context and wording unaffected.
+- Delta: solutions.md L2-07, the uncertainty sentence now says "half of the reading precision 0.5 mm, here about 0.25 mm". This matches the task text ("reading the result to half a millimetre") and the Given line, so the number is justified and not left unexplained.
+- The earlier wording "smallest reading interval" clashed with the 1 mm scale division mentioned just above it. The new wording removes that ambiguity.
+- The following steps (0.25 mm : 300 ≈ 0.001 mm per sheet, other sources of error, two significant figures) still follow from it.
+- No exercise, figure or task text changed; levels, context and Finnish are unaffected.
