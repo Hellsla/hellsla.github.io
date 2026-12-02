@@ -289,10 +289,9 @@
     {
       "id": "fy1-7-L2-09",
       "level": 2,
-      "text": "Source material: <a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" target=\"_blank\" rel=\"noopener\">NASA – Planetary Fact Sheet</a> (read 16 November 2026)\n\nCan you tell a planet's density from its size? NASA's table gives, among other things, the mass of each planet of the Solar System (Mass, in $10^{24}\\,\\text{kg}$), its diameter (Diameter, $\\text{km}$) and its mean density (Density, $\\text{kg/m}^3$). The page's <a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html\" target=\"_blank\" rel=\"noopener\">Notes on the Fact Sheets</a> say that the diameter is measured at the equator. The volume of a sphere is $V = \\dfrac{\\pi d^3}{6}$, where $d$ is the diameter of the sphere.\n\na) Choose four planets, one of them the Earth and one Saturn. Collect their masses, diameters and mean densities in a table.\n\nb) Plot the mean density of all eight planets as a function of the diameter. Describe the relationship the graph shows.\n\nc) Calculate the mean density of the Earth and of Saturn from their mass and diameter. Compare the results with NASA's mean densities. Why is Saturn's difference much larger than the Earth's?\n\nd) A student claims: “The larger a planet is, the greater its density.” Evaluate the claim with the data.\n\nEnter in the answer box the Earth's mean density from part c) in $\\text{kg/m}^3$.",
+      "text": "Source: <a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" target=\"_blank\" rel=\"noopener\">NASA – Planetary Fact Sheet</a> (read 16 November 2026)\n\nCan you tell a planet's density from its size? The table gives the mass (Mass), diameter (Diameter) and mean density (Density) of each planet of the Solar System, taken from NASA's Planetary Fact Sheet. The diameter is measured at the equator (<a href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html\" target=\"_blank\" rel=\"noopener\">Notes on the Fact Sheets</a>). The volume of a sphere is $V = \\dfrac{\\pi d^3}{6}$, where $d$ is the diameter of the sphere.\n\na) Calculate the mean density of the Earth and of Saturn from their mass and diameter. Compare the results with NASA's mean densities. Why is Saturn's difference much larger than the Earth's?\n\nb) A student claims: “The larger a planet is, the greater its density.” Evaluate the claim with the table.\n\nEnter in the answer box the Earth's mean density from part a) in $\\text{kg/m}^3$.",
       "kind": [
         "data",
-        "graph",
         "model",
         "reasoning"
       ],
@@ -300,29 +299,116 @@
       "unit": "kg/m³",
       "tolerance": 0.02,
       "hints": [
-        "Part c): Saturn turns once about its axis in about $11$ hours (the row Rotation Period). Think about the shape of a fast-spinning ball of gas and what it does to a volume calculated from the equatorial diameter."
-      ]
+        "Part a): Saturn turns once about its axis in about $11$ hours (the row Rotation Period). Think about the shape of a fast-spinning ball of gas and what it does to a volume calculated from the equatorial diameter."
+      ],
+      "data": {
+        "caption": "Mass, diameter and mean density of the planets (NASA)",
+        "columns": [
+          "Planet",
+          "$m\\,(10^{24}\\,\\text{kg})$",
+          "$d\\,(\\text{km})$",
+          "$\\rho\\,(\\text{kg/m}^3)$"
+        ],
+        "rows": [
+          [
+            "Mercury",
+            "0.330",
+            "4879",
+            "5429"
+          ],
+          [
+            "Venus",
+            "4.87",
+            "12104",
+            "5243"
+          ],
+          [
+            "Earth",
+            "5.97",
+            "12756",
+            "5514"
+          ],
+          [
+            "Mars",
+            "0.642",
+            "6792",
+            "3934"
+          ],
+          [
+            "Jupiter",
+            "1898",
+            "142984",
+            "1326"
+          ],
+          [
+            "Saturn",
+            "568",
+            "120536",
+            "687"
+          ],
+          [
+            "Uranus",
+            "86.8",
+            "51118",
+            "1270"
+          ],
+          [
+            "Neptune",
+            "102",
+            "49528",
+            "1638"
+          ]
+        ]
+      }
     },
     {
       "id": "fy1-7-L2-10",
       "level": 2,
-      "text": "Source material: <a href=\"https://phet.colorado.edu/en/simulations/density\" target=\"_blank\" rel=\"noopener\">PhET – Density</a> (read 16 November 2026)\n\nCan a material be identified by its density? Use the simulation to study objects of one material in different sizes. Open the Intro screen and choose aluminium (Aluminum) as the material of the block. Collapse the density meter (Density) at the top with its minus button, so that you find the density yourself.\n\na) Change the block's mass with the slider (Mass) and read the block's mass and volume (Volume) in the control panel for at least five different masses. Record the results in a table and plot the mass as a function of the volume.\n\nb) Fit a straight line to the points and write the model as an equation. Use the model to find the density of aluminium in $\\text{kg/m}^3$.\n\nc) Set the volume to a value you did not measure, for example about $9\\,\\textsf{l}$. Predict the block's mass with your model and check the prediction in the simulation.\n\nd) Open the density meter again and look at the materials marked on its scale. Can the material of an unknown object be identified unambiguously from its density alone? Evaluate.\n\nEnter in the answer box the density of aluminium from part b) in $\\text{kg/m}^3$.",
+      "text": "Source: <a href=\"https://phet.colorado.edu/en/simulations/density\" target=\"_blank\" rel=\"noopener\">PhET – Density</a> (read 16 November 2026)\n\nCan a material be identified by its density? Below is a series of readings from the Intro screen of the simulation: an aluminium block whose mass (Mass) was changed with the slider and whose volume (Volume) was read from the control panel. If you wish, you can repeat the measurement yourself in the simulation.\n\na) Plot the mass as a function of the volume, fit a straight line to the points and write the model as an equation. Use the model to find the density of aluminium in $\\text{kg/m}^3$.\n\nb) In the simulation the check point had the volume $9.26\\,\\textsf{l}$ and the mass $25.00\\,\\text{kg}$. Predict the mass with your model and compare the prediction with this value. On the scale of the simulation's density meter, glass (Glass) is at the same place as aluminium. Can the material of an object be identified unambiguously from its density alone?\n\nEnter in the answer box the density of aluminium from part a) in $\\text{kg/m}^3$.",
       "kind": [
         "data",
         "graph",
-        "experiment",
         "model"
       ],
       "answer": 2700,
       "unit": "kg/m³",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "data": {
+        "caption": "Mass and volume of the aluminium block",
+        "columns": [
+          "$V\\,(\\textsf{l})$",
+          "$m\\,(\\text{kg})$"
+        ],
+        "rows": [
+          [
+            "1.48",
+            "4.00"
+          ],
+          [
+            "2.96",
+            "8.00"
+          ],
+          [
+            "4.44",
+            "12.00"
+          ],
+          [
+            "5.93",
+            "16.00"
+          ],
+          [
+            "7.41",
+            "20.00"
+          ]
+        ]
+      }
     }
   ],
   "level3": [
     {
       "id": "fy1-7-L3-01",
       "level": 3,
-      "text": "A copper object and an aluminium object have the same mass. How many times as large is the volume of the aluminium object compared with the volume of the copper object? Use the densities in the table.",
+      "text": "A copper object and an aluminium object have the same mass. How many times as large is the volume of the aluminium object compared with the volume of the copper object? Use the densities in the table.\n\na) Calculate the ratio of the volumes.\n\nb) A copper object and an aluminium object have the same outer dimensions and the same mass. Must both be hollow, or only one of them? Reason with the densities, without calculating a new number.\n\nEnter in the answer box the ratio of the volumes from part a).",
       "answer": 3.32,
       "unit": "times",
       "tolerance": 0.02
@@ -330,7 +416,7 @@
     {
       "id": "fy1-7-L3-02",
       "level": 3,
-      "text": "An object is made by casting together $100\\,\\text{cm}^3$ of aluminium and $50\\,\\text{cm}^3$ of iron. The volumes are assumed to add up. What is the average density of the object? Use the density table of the chapter. Give your answer in $\\text{g/cm}^3$.",
+      "text": "An object is made by casting together $100\\,\\text{cm}^3$ of aluminium and $50\\,\\text{cm}^3$ of iron. The volumes are assumed to add up. Use the density table of the chapter.\n\na) What is the average density of the object? Give your answer in $\\text{g/cm}^3$.\n\nb) A student calculates the average density as the mean of the densities, $(2.70 + 7.87) : 2 \\approx 5.3\\,\\text{g/cm}^3$. Is the result too large or too small, and why? In which direction would the average density change if air bubbles were left in the casting?\n\nEnter in the answer box the average density from part a).",
       "answer": 4.42,
       "unit": "g/cm³",
       "tolerance": 0.02

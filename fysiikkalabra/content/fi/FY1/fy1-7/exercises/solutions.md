@@ -76,7 +76,7 @@
 **Kaava:** $$\begin{aligned} V &= V_2 - V_1 \\ \rho &= \dfrac{m}{V} \\ &= \dfrac{m}{V_2 - V_1} \end{aligned}$$
 **Muunnokset:** $V = 50\,\text{ml} - 40\,\text{ml} = 10\,\text{ml} = 10\,\text{cm}^3 = 10 \cdot 10^{-6}\,\text{m}^3 = 1{,}0 \cdot 10^{-5}\,\text{m}^3$ ja $89{,}0\,\text{g} = 89{,}0 \cdot 10^{-3}\,\text{kg} = 0{,}0890\,\text{kg}$.
 **Sijoitus:** $\rho = \dfrac{0{,}0890\,\text{kg}}{1{,}0 \cdot 10^{-5}\,\text{m}^3} = 8900\,\tfrac{\text{kg}}{\text{m}^3}$
-**Vastaus:** $8{,}9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, kaksi merkitsevää numeroa, koska tilavuus $10\,\text{ml}$ luetaan asteikolta noin $1\,\text{ml}$:n tarkkuudella.
+**Vastaus:** $8{,}9 \cdot 10^3\,\tfrac{\text{kg}}{\text{m}^3}$, kaksi merkitsevää numeroa, koska lukemien erotus on noin $(10 \pm 2)\,\text{ml}$.
 **Järkevyys:** Arvio: $89\,\text{g} : 10\,\text{cm}^3 \approx 9\,\tfrac{\text{g}}{\text{cm}^3}$, mikä on $9000\,\tfrac{\text{kg}}{\text{m}^3}$. Tulos on lähellä kuparin tiheyttä $8960\,\tfrac{\text{kg}}{\text{m}^3}$, joten kappale voi olla kuparia.
 
 ## fy1-7-L2-04
@@ -96,8 +96,16 @@
 **Kaava:** $$\begin{aligned} m &= \rho_\text{Al} V_\text{Al} \\ m &= \rho_\text{Cu} V_\text{Cu} \\ \rho_\text{Al} V_\text{Al} &= \rho_\text{Cu} V_\text{Cu} \\ \dfrac{V_\text{Al}}{V_\text{Cu}} &= \dfrac{\rho_\text{Cu}}{\rho_\text{Al}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: tiheydet ovat samassa yksikössä ja massa $m$ supistuu pois.
 **Sijoitus:** $\dfrac{V_\text{Al}}{V_\text{Cu}} = \dfrac{8960\,\tfrac{\text{kg}}{\text{m}^3}}{2700\,\tfrac{\text{kg}}{\text{m}^3}} = 3{,}32$
+**Mallivastaus b):** Vain kuparikappaleen täytyy olla ontto. Jos kappaleet olisivat umpinaisia ja samankokoisia, kuparikappale olisi noin $3{,}3$ kertaa niin massiivinen kuin alumiinikappale, koska kuparin tiheys on suurempi. Massojen ollessa yhtä suuret kuparikappaleessa on oltava onkalo, jossa ei ole ainetta, jolloin sen ainetilavuus on pienempi kuin ulkomitoista näkyvä tilavuus. Alumiinikappale voi olla umpinainen. Jos kumpikin on ontto, kuparikappaleen onkalon täytyy silti olla suhteellisesti suurempi.
+
 **Vastaus:** $3{,}32$ kertaa, kolme merkitsevää numeroa, koska taulukon tiheydet on annettu kolmen merkitsevän numeron tarkkuudella ($8{,}96\,\text{g/cm}^3$ ja $2{,}70\,\text{g/cm}^3$).
 **Järkevyys:** Alumiinin tiheys on pienempi, joten saman massan saamiseksi sitä tarvitaan suurempi tilavuus. Kokonaisluvuilla kerrottuna $3 \cdot 2700 = 8100$ ja $4 \cdot 2700 = 10\,800$, joten suhde $8960 : 2700$ on kolmen ja neljän välissä, lähempänä kolmea, kuten $3{,}32$.
+
+**Itsearviointi:** Vastauksessani
+
+- sanon, että sama massa ja suurempi tiheys tarkoittavat pienempää ainetilavuutta, joten kuparin ainetilavuus on pienempi
+- päättelen, että samankokoisista kappaleista kuparikappaleen täytyy olla ontto
+- sanon, että alumiinikappale voi olla umpinainen, ja että jos molemmat ovat ontot, kuparikappaleen onkalo on suhteellisesti suurempi
 
 ## fy1-7-L3-02
 **Annettu:** alumiinia $V_1 = 100\,\text{cm}^3$, $\rho_1 = 2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ ja rautaa $V_2 = 50\,\text{cm}^3$, $\rho_2 = 7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$; tilavuudet lasketaan yhteen
@@ -106,8 +114,16 @@
 **Kaava:** $$\begin{aligned} m_i &= \rho_i V_i \\ \bar{\rho} &= \dfrac{m_1 + m_2}{V_1 + V_2} \\ &= \dfrac{\rho_1 V_1 + \rho_2 V_2}{V_1 + V_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: kaikki suureet ovat yksiköissä $\text{g}$ ja $\text{cm}^3$.
 **Sijoitus:** Massat ovat $m_1 = 2{,}70\,\tfrac{\text{g}}{\text{cm}^3} \cdot 100\,\text{cm}^3 = 270\,\text{g}$ ja $m_2 = 7{,}87\,\tfrac{\text{g}}{\text{cm}^3} \cdot 50\,\text{cm}^3 = 393{,}5\,\text{g}$, joten $\bar{\rho} = \dfrac{270\,\text{g} + 393{,}5\,\text{g}}{150\,\text{cm}^3} = 4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$
+**Mallivastaus b):** Tulos on liian suuri. Keskiarvo kohtelee kumpaakin ainetta yhtä painavasti, mutta alumiinia on kaksinkertainen tilavuus. Siksi keskitiheyden täytyy olla lähempänä alumiinin tiheyttä $2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ kuin raudan tiheyttä $7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$, eli alle välin keskikohdan $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$. Oikea arvo $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on tosiaan sen alapuolella. Ilmakuplat kasvattavat kappaleen tilavuutta, mutta niiden massa on lähes nolla. Kun $\bar{\rho} = m : V$ ja massa pysyy samana mutta tilavuus kasvaa, keskitiheys pienenee.
+
 **Vastaus:** $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$, kolme merkitsevää numeroa kuten taulukon tiheyksissä $2{,}70\,\text{g/cm}^3$ ja $7{,}87\,\text{g/cm}^3$. Tilavuudet $100\,\text{cm}^3$ ja $50\,\text{cm}^3$ ovat tarkkoja arvoja, joten ne eivät rajoita tarkkuutta.
 **Järkevyys:** Tulos on alumiinin ja raudan tiheyksien välissä, ja lähempänä alumiinia, koska alumiinia on kaksi kertaa niin paljon tilavuutena. Kahden tiheyden tavallinen keskiarvo $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ olisi liian suuri.
+
+**Itsearviointi:** Vastauksessani
+
+- sanon, että tulos on liian suuri
+- perustelen, että alumiinia on kaksi kertaa niin paljon tilavuutena, joten keskitiheyden täytyy olla lähempänä alumiinin kuin raudan tiheyttä
+- sanon, että ilmakuplat kasvattavat tilavuutta mutta eivät massaa, joten keskitiheys pienenee
 
 ## fy1-7-L3-03
 **Annettu:** langan massa $m = 0{,}50\,\text{kg}$, halkaisija $d = 1{,}0\,\text{mm}$ eli säde $r = 0{,}50\,\text{mm}$; taulukosta $\rho = 8960\,\tfrac{\text{kg}}{\text{m}^3}$
@@ -169,7 +185,7 @@
 **Muunnokset:** $V = 72\,\text{ml} - 60\,\text{ml} = 12\,\text{ml} = 12\,\text{cm}^3$, koska $1\,\text{ml} = 1\,\text{cm}^3$.
 **Sijoitus:** $\rho = \dfrac{107\,\text{g}}{12\,\text{cm}^3} = 8{,}92\,\tfrac{\text{g}}{\text{cm}^3}$
 **Vastaus:** Oppilas jakoi massan upotuksen jälkeisellä lukemalla $72\,\text{ml}$, eikä lukemien erotuksella, joten tilavuus oli kuusinkertainen ja tiheys liian pieni. Oikea tiheys on $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$, kaksi merkitsevää numeroa, koska tilavuus $12\,\text{ml}$ on kahden numeron luku. Taulukossa kuparin tiheys on $8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$, joten kappale voi olla kuparia, ei muovia.
-**Järkevyys:** Tulos $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$ on yli kahdeksankertainen veteen verrattuna, mikä sopii metallille. Tilavuuden lukemien erotus on pienempi kuin kumpikaan lukema, joten erotuksessa on suhteellisesti enemmän epävarmuutta: jos kummankin lukeman virhe on $1\,\text{ml}$, tilavuus on $12 \pm 2\,\text{ml}$ ja tiheys voi olla noin $7{,}6\text{–}10{,}7\,\tfrac{\text{g}}{\text{cm}^3}$.
+**Järkevyys:** Tulos $8{,}9\,\tfrac{\text{g}}{\text{cm}^3}$ on yli kahdeksankertainen veteen verrattuna, mikä sopii metallille. Tilavuuden lukemien erotus on pienempi kuin kumpikaan lukema, joten erotuksessa on suhteellisesti enemmän epävarmuutta: jos kummankin lukeman epävarmuus on $1\,\text{ml}$, tilavuus on $12 \pm 2\,\text{ml}$ ja tiheys voi olla noin $7{,}6\text{–}10{,}7\,\tfrac{\text{g}}{\text{cm}^3}$.
 
 ## fy1-7-L3-04
 **Annettu:** kappaleen massa $m = 113\,\text{g}$, mittalasin lukemat $V_1 = 50{,}0\,\text{ml}$ ja $V_2 = 62{,}0\,\text{ml}$, ilmakuplan tilavuus $V_\text{k} = 2{,}0\,\text{ml}$; taulukosta kuparin tiheys $8{,}96\,\tfrac{\text{g}}{\text{cm}^3}$ ja lyijyn $11{,}3\,\tfrac{\text{g}}{\text{cm}^3}$
@@ -258,19 +274,9 @@ Kappale B kelluisi vedessä ja muut uppoaisivat. Massan mukaan järjestys olisi 
 | Uranus | $86{,}8$ | $51\,118$ | $1270$ |
 | Neptunus | $102$ | $49\,528$ | $1638$ |
 
-**Kysytty:** a) neljän planeetan taulukko; b) kuvaaja $\rho(d)$ ja sen riippuvuus; c) Maan ja Saturnuksen keskitiheys $\rho = \dfrac{m}{V}$ ja vertailu NASAn arvoihin; d) väitteen arvio
+**Kysytty:** a) Maan ja Saturnuksen keskitiheys $\rho = \dfrac{m}{V}$ ja vertailu NASAn arvoihin; b) väitteen arvio taulukon avulla
 
-**Periaate:** Keskitiheys on koko planeetan massa jaettuna sen tilavuudella. Kun planeetta oletetaan palloksi, tilavuus saadaan halkaisijasta. Kuvaaja näyttää, riippuuko tiheys koosta. Väite koskee kaikkia planeettoja, joten yksikin selvä poikkeus kumoaa sen yleisenä sääntönä.
-
-**Mallivastaus a):** Esimerkiksi Maa, Mars, Saturnus ja Neptunus: niiden rivit ovat yllä olevassa taulukossa. Muiden planeettojen valinta on yhtä hyvä, kunhan mukana ovat Maa ja Saturnus.
-
-**Kuvaajan lukeminen:** Vaaka-akselille tulee halkaisija $d$ kilometreinä ja pystyakselille keskitiheys $\rho$ yksikössä $\text{kg/m}^3$. Pisteitä ei yhdistetä toisiinsa, koska ne ovat eri planeettoja eivätkä saman suureen peräkkäisiä mittauksia.
-
-**Mallivastaus b):** Pisteet jakautuvat kahteen ryhmään. Pienet kiviplaneetat ($d < 13\,000\,\text{km}$) ovat tiheitä, $\rho \approx 3900$–$5500\,\text{kg/m}^3$.
-
-Suuret kaasu- ja jääjättiläiset ($d > 49\,000\,\text{km}$) ovat paljon harvempia, $\rho \approx 690$–$1640\,\text{kg/m}^3$.
-
-Kuvaajassa ei ole yhtä nousevaa tai laskevaa käyrää, jolle pisteet asettuisivat. Ryhmien sisälläkään järjestys ei seuraa kokoa: Merkurius on pienin mutta lähes yhtä tiheä kuin Maa, ja jättiläisistä pienin, Neptunus, on tihein.
+**Periaate:** Keskitiheys on koko planeetan massa jaettuna sen tilavuudella. Kun planeetta oletetaan palloksi, tilavuus saadaan halkaisijasta. Väite koskee kaikkia planeettoja, joten yksikin selvä poikkeus kumoaa sen yleisenä sääntönä.
 
 **Kaava:** $$\begin{aligned} \rho &= \dfrac{m}{V} \\ V &= \dfrac{\pi d^3}{6} \\ \rho &= \dfrac{m}{\pi d^3 / 6} \\ &= \dfrac{6m}{\pi d^3} \end{aligned}$$
 
@@ -292,7 +298,7 @@ $$\begin{aligned}
 &\approx 619\,\text{kg/m}^3
 \end{aligned}$$
 
-**Mallivastaus c):** Maan laskettu keskitiheys poikkeaa NASAn arvosta $5514\,\text{kg/m}^3$ vain noin $0{,}4\,\%$.
+**Mallivastaus a):** Maan laskettu keskitiheys poikkeaa NASAn arvosta $5514\,\text{kg/m}^3$ vain noin $0{,}4\,\%$.
 
 Saturnuksen laskettu arvo on noin $10\,\%$ pienempi kuin NASAn arvo $687\,\text{kg/m}^3$.
 
@@ -302,7 +308,7 @@ Saturnus pyörähtää akselinsa ympäri noin $11$ tunnissa, ja nopeasti pyöriv
 
 Myös Maa on pyörimisensä vuoksi hieman litistynyt, mutta paljon vähemmän kuin Saturnus, koska se pyörii hitaammin. Maan pieni ero johtuu enimmäkseen tästä litistymisestä.
 
-**Mallivastaus d):** Väite ei pidä paikkaansa.
+**Mallivastaus b):** Väite ei pidä paikkaansa.
 
 Neljä suurinta planeettaa ovat aineiston harvimmat, ja suurin planeetta Jupiter on noin neljä kertaa harvempi kuin Maa.
 
@@ -315,6 +321,13 @@ Aineistosta ei siis voi päätellä tiheyttä koosta. Kahdeksan planeetan aineis
 **Vastaus:** Maan keskitiheys on $\rho_\text{Maa} \approx 5{,}49\cdot10^{3}\,\text{kg/m}^3$, kolme merkitsevää numeroa kuten massassa $5{,}97\cdot10^{24}\,\text{kg}$. Saturnuksen keskitiheys on $619\,\text{kg/m}^3$.
 
 **Järkevyys:** Maan keskitiheys on suurempi kuin pintakivien tiheys, noin $3000\,\text{kg/m}^3$, koska Maan sisällä on tiheä rautaydin. Saturnuksen keskitiheys on pienempi kuin veden $1000\,\text{kg/m}^3$, mikä sopii planeettaan, joka on suurimmaksi osaksi vetyä ja heliumia.
+
+**Itsearviointi:** Vastauksessani
+
+- laskin Maan ja Saturnuksen keskitiheyden kaavalla $\rho = 6m : (\pi d^3)$ ja muunsin massan ja halkaisijan SI-yksiköiksi
+- vertasin tuloksia NASAn arvoihin ja sanoin, että Maan ero on pieni ja Saturnuksen noin $10\,\%$
+- selitin Saturnuksen suuremman eron pyörimisen aiheuttamalla litistymisellä: päiväntasaajan halkaisijasta laskettu pallo on liian suuri
+- kumosin väitteen taulukon vastaesimerkeillä, esimerkiksi suurella mutta harvalla Jupiterilla ja pienellä mutta tiheällä Merkuriuksella
 
 ## fy1-7-L2-10
 **Annettu:** simulaatiosta luetut alumiinikappaleen massat ja tilavuudet. Esimerkkimittaus 16. marraskuuta 2026; omat lukusi riippuvat valitsemistasi massoista.
@@ -329,15 +342,13 @@ Aineistosta ei siis voi päätellä tiheyttä koosta. Kahdeksan planeetan aineis
 
 Tarkistuspiste, jota ei käytetty mallin muodostamiseen: tilavuudella $V_\text{enn} = 9{,}26\,\textsf{l}$ simulaatio näytti massan $25{,}00\,\text{kg}$.
 
-**Kysytty:** a) mittaustaulukko ja kuvaaja $m(V)$; b) malli ja alumiinin tiheys $\rho$ yksikössä $\text{kg/m}^3$; c) ennuste $m_\text{enn}$ ja sen tarkistus; d) voiko materiaalin tunnistaa pelkästä tiheydestä
+**Kysytty:** a) malli ja alumiinin tiheys $\rho$ yksikössä $\text{kg/m}^3$; b) ennuste $m_\text{enn}$, sen vertailu simulaation arvoon ja voiko materiaalin tunnistaa pelkästä tiheydestä
 
 **Periaate:** Saman aineen kappaleille massa on suoraan verrannollinen tilavuuteen, $m = \rho V$. Massa–tilavuuskuvaajan pisteet asettuvat silloin origon kautta kulkevalle suoralle, jonka kulmakerroin on aineen tiheys.
 
-**Mallivastaus a):** Massa luetaan ohjauspaneelin kentästä Mass ja tilavuus kentästä Volume. Altaan vedenpinnan lukemaa ei käytetä, koska kelluva kappale ei ole kokonaan veden alla, eikä vedenpinnan nousu silloin ole kappaleen tilavuus. Alumiini uppoaa, joten sille vedenpinnan nousu olisi sama kuin kappaleen tilavuus.
-
 **Kuvaajan lukeminen:** Vaaka-akselille tulee tilavuus $V$ litroina ja pystyakselille massa $m$ kilogrammoina, ja molemmat akselit alkavat nollasta. Pisteet ovat origon kautta kulkevalla suoralla. Kulmakerroin luetaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, esimerkiksi origosta ja pisteestä $(7{,}41\,\textsf{l};\ 20{,}00\,\text{kg})$, tai se saadaan sovituksesta: $k = 2{,}70\,\tfrac{\text{kg}}{\textsf{l}}$.
 
-**Mallivastaus b):** Malli on $m = kV$, missä $k = 2{,}70\,\tfrac{\text{kg}}{\textsf{l}}$. Kulmakerroin on alumiinin tiheys, $\rho = k$. Suhteet $\dfrac{m}{V}$ ovat kaikilla riveillä samat kolmen numeron tarkkuudella, joten tiheys ei riipu kappaleen koosta. Neljännessä numerossa näkyvä pieni vaihtelu johtuu tilavuuden lukeman pyöristyksestä $0{,}01\,\textsf{l}$:n tarkkuuteen.
+**Mallivastaus a):** Malli on $m = kV$, missä $k = 2{,}70\,\tfrac{\text{kg}}{\textsf{l}}$. Kulmakerroin on alumiinin tiheys, $\rho = k$. Suhteet $\dfrac{m}{V}$ ovat kaikilla riveillä samat kolmen numeron tarkkuudella, joten tiheys ei riipu kappaleen koosta. Neljännessä numerossa näkyvä pieni vaihtelu johtuu tilavuuden lukeman pyöristyksestä $0{,}01\,\textsf{l}$:n tarkkuuteen.
 
 **Kaava:** $$\begin{aligned} \rho &= \dfrac{m}{V} \\ m &= \rho V \\ m_\text{enn} &= \rho V_\text{enn} \end{aligned}$$
 
@@ -349,7 +360,7 @@ $$\begin{aligned}
 &= 2{,}70\cdot10^{3}\,\dfrac{\text{kg}}{\text{m}^3}
 \end{aligned}$$
 
-**Sijoitus:** Kohdan c) ennuste:
+**Sijoitus:** Kohdan b) ennuste:
 
 $$\begin{aligned}
 m_\text{enn} &= \rho V_\text{enn} \\
@@ -357,9 +368,9 @@ m_\text{enn} &= \rho V_\text{enn} \\
 &\approx 25{,}0\,\text{kg}
 \end{aligned}$$
 
-**Mallivastaus c):** Simulaatio näytti massan $25{,}00\,\text{kg}$, joten ennuste osui kolmen merkitsevän numeron tarkkuudella. Malli toimii myös mitatun alueen ulkopuolella, koska massan ja tilavuuden suhde on aineelle ominainen vakio.
+**Mallivastaus b):** Simulaatio näytti massan $25{,}00\,\text{kg}$, joten ennuste osui kolmen merkitsevän numeron tarkkuudella. Malli toimii myös mitatun alueen ulkopuolella, koska massan ja tilavuuden suhde on aineelle ominainen vakio.
 
-**Mallivastaus d):** Ei voi. Tiheysmittarin asteikolla lasi (Glass) on samassa kohdassa kuin alumiini, $2{,}70\,\tfrac{\text{kg}}{\textsf{l}}$, joten näillä kahdella aineella on simulaatiossa sama tiheys.
+**Mallivastaus b), tunnistaminen:** Ei voi. Tiheysmittarin asteikolla lasi (Glass) on samassa kohdassa kuin alumiini, $2{,}70\,\tfrac{\text{kg}}{\textsf{l}}$, joten näillä kahdella aineella on simulaatiossa sama tiheys.
 
 Tiheys kertoo siis, mitkä aineet ovat mahdollisia, mutta ei aina yksikäsitteisesti, mikä aine on kyseessä.
 
@@ -370,3 +381,11 @@ Varmaan tunnistamiseen tarvitaan muita ominaisuuksia, kuten väri, läpinäkyvyy
 **Vastaus:** Alumiinin tiheys on $\rho \approx 2{,}70\cdot10^{3}\,\text{kg/m}^3$, kolme merkitsevää numeroa kuten tilavuuden lukemissa.
 
 **Järkevyys:** Alumiini on noin $2{,}7$ kertaa vettä tiheämpää, ja alumiinikappale uppoaa simulaation altaassa. Tulos on sama kuin luvun tiheystaulukon arvo $2700\,\text{kg/m}^3$.
+
+**Itsearviointi:** Vastauksessani
+
+- sovitin pisteisiin origon kautta kulkevan suoran ja luin kulmakertoimen kahdesta kaukana toisistaan olevasta pisteestä
+- ilmoitin tiheyden yksikössä $\text{kg/m}^3$ ja muunsin litrat kuutiometreiksi
+- laskin ennusteen mallilla ja vertasin sitä annettuun arvoon $25{,}00\,\text{kg}$
+- sanoin, ettei tiheys yksin aina tunnista ainetta, koska esimerkiksi lasilla ja alumiinilla on simulaatiossa sama tiheys tai kappale voi olla ontto tai seos
+

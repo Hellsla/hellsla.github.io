@@ -1,24 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 6f84f2c00e8197fd
+CONTENT-HASH: 3c31dfc170a55212
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- content/fi/FY1/fy1-7/exercises/exercises.json:302 — the hint points to "taulukon rivi Rotation Period", but the table now shown in the task has only m, d and ρ. The hint gives the value (about 11 h), so the student is not stuck — say "NASAn taulukon rivi Rotation Period".
 
 ## Checked
-- I checked every changed Kaava step. Each starts from $\rho = m/V$ and solves symbolically, for:
-  - $m = \rho V$ and $V = m/\rho$;
-  - $m = \rho abc$;
-  - $\rho = m/(V_2 - V_1)$ and $\rho = (m_\text{yht} - m_0)/V$;
-  - equal masses giving $V_\text{Al}/V_\text{Cu} = \rho_\text{Cu}/\rho_\text{Al}$;
-  - the mixture $\bar\rho = (\rho_1V_1 + \rho_2V_2)/(V_1 + V_2)$;
-  - the wire length $L = m/(\rho\pi r^2)$;
-  - the intercept form $m_\text{yht} = m_0 + \rho V$;
-  - the error with the probe volume;
-  - the two-metal system, whose substitution step $(\rho_\text{Cu} - \rho_\text{Al})V_\text{Cu} = m - \rho_\text{Al}V$ is right;
-  - the sphere $\rho = 6m/(\pi d^3)$.
-- The former separate display lines, the final forms of these steps, are now inside the Kaava block. No content was lost.
-- I recomputed the numbers myself: 94,5 g; 400 cm³; 1800 kg; 1,93 kg; 1,975 kg; 8900 and 788 kg/m³; 3,32; 4,42 g/cm³; 71,1 m; 920 kg/m³; 39,9 cm³; 0,448 kg. None changed.
-- The hash was 6f84f2c00e8197fd at the start and at the end.
+- One script recomputes everything and agrees with answers.py:
+  - L2-09: Earth ρ = 6m/(πd³) = 5493 kg/m³ (−0,4 % from 5514); Saturn 619 kg/m³ (−9,8 % from 687). The model answers' "0,4 %" and "noin 10 %" hold, and the oblateness cause is right.
+  - L2-09 table: the eight NASA rows match the fact sheet, and the solution's table is the same.
+  - L2-10 data: every row equals m/2,70 rounded to 0,01 l. The origin fit gives 2,700 kg/l, so 2700 kg/m³. The checkpoint is 2,70 · 9,26 = 25,00 kg. The data is consistent with PhET's aluminium value and is labelled as read from the simulation.
+- L3-01 b: two solid bodies of equal size would have a mass ratio of 3,32, so only the copper body must be hollow; the aluminium one may be solid. If both are hollow, the copper body's cavity is relatively larger. The model answer and the self-assessment say this correctly.
+- L3-02 b: the plain mean (2,70 + 7,87)/2 = 5,285 is too large. The volume-weighted value is 4,42, because there is twice as much aluminium by volume. Air bubbles add volume without mass and so lower the mean density. All correct.
+- L1 solution: with 2-ml divisions, each reading is uncertain by about 1 ml, so the difference is (10 ± 2) ml. Two significant figures for 8,9·10³ kg/m³ is justified.
+- L3-03: "virhe" → "epävarmuus" now follows the guardrail terms. The range 7,6–10,7 g/cm³ (107/14 to 107/10) is right.
+- The renumbered parts (a/b) in the texts, Kysytty lines and model answers agree with each other.
+- The hash was 3c31dfc170a55212 at the start and at the end.

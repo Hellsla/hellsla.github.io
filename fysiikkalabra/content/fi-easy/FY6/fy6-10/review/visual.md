@@ -1,11 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: ca2665cbfde69ecd
+CONTENT-HASH: 7f2c383f6f416450
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Vastaus, tehtävä 2: kaava on kirjoitettu muotoon $k\,\lvert q_1 q_2 \rvert : r^2$ (jakoviiva kaksoispisteenä), vaikka kaavan kuuluu säilyttää murtoviiva; luettavuus kuitenkin hyvä, vaihtoehtoinen.
+- [Minor] hero (fig-1) — ilmapallo leijuu pöydän vieressä eikä ole kiinni seinässä, vaikka Miksi-kysymys puhuu seinään tarttumisesta; kuva on opettajan hyväksymä, joten vain huomio: seinälle asetettu pallo veisi kuvan lähemmäs kysymystä.
+- [Minor] Vastaus, tehtävä 2 (aiempi huomio): kaava kaksoispisteellä, vaihtoehtoinen.
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti -laatikot): pakettikaappaukset eivät sisällä laatikoita, joten renderöin sivun (build.py → preview/fi-easy/fy6-10.html) Chromiumilla 360 px:llä, avasin kaikki aside.stop-think-vastaukset ja mittasin: 3 laatikkoa, ei leikkautumista, ei vaakavieritystä, ei KaTeX-virheitä; avasin kuvakaappaukset laatikoista (yksiköt, desimaalipilkku {,}, \cdot, kaksoispisteet kunnossa). Sisältö hash-vaihto vain fy6-10 ja fy6-13 (yksi vastauslause muutettu kesken, ulkoasuun vaikuttamaton).
+- Delta: opettajan hyväksymät kuvat (hero, hankaus, influenssi, kenttä, coulomb) ja sanamuodot (Koe 2 -ohje, pohdinnan malli ja kriteeri, Yleinen virhekäsitys).
+- Avatut kaappaukset: top-390, fig-1-390, fig-4-390 (kenttäviivat), open-ennusta-1280-2, contact-1 (simulaatio, kuvat 2–6, 8–9, esimerkin vaiheet, Pohdinta).
+- Kuvat ovat selkeitä ja luettavia 390 px:llä, ei leikkautumista; kenttäviivojen suunnat (ulos +Q:sta, sisään −Q:hun) ja voimat punaisina johdonmukaisia.
+- Teksti: lisäys "Kytke lopuksi päälle *Kenttäviivat*" sopii simulaation säätimeen; "nelinkertaistaa" on nyt yhtä suuri voima -selityksen mukainen; suomi sujuvaa, termit sanaston mukaisia, ei LaTeX-muutoksia.
+- Sisältö-hash ennen ja jälkeen sama.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

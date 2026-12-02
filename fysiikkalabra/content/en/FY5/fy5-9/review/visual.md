@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4a77de513fc30091
+CONTENT-HASH: 055220cc7f4b7410
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] third block's answer: "T = ..., joten T = ..." restates T; could read "T = ..." directly (optional).
-
-## Vanhan sisällön löydökset
-- Theory figure beside its paragraph (.side) check fails at 1280/1920 px identically on main; old content, not a new-block issue.
+- none
 
 ## Checked
-- Round 3, delta (en), scope: only the three "Pysähdy ja mieti" blocks; the changed one is the second (now $150\,\text{N/m}$, $0{,}90\,\text{kg}$, answer $\approx 0{,}49\,\text{s}$).
-- Captures theory-1280-2 for fi, en and fi-easy opened: block sits right after the formula paragraph it tests, green-bar card, closed answer, units upright, decimal comma/point right in each language; surrounding figures and layout intact.
-- Number check: 2π√(0,90/150) = 0,487 s, rounds to 0,49 s; shown consistently in the problem and answer. Block 1 and 3 unchanged since the earlier pass (360 px render, opened answers, no overflow); deterministic layout 360 px ok.
-- Language read in its own language: natural, one voice, glossary terms consistent, answer gives nothing away that is asked later.
+- Delta (en): changed pictures fy5-9-hero.webp and fy5-9-jousi.webp, plus the reworded feedback in inquiry.json.
+- Opened top-390 and intro-1280: the hero (living room with a grandfather clock and a spring oscillator) is clear and not clipped, and the goals card sits beside it.
+- Opened fig-1-390 (hero) and fig-2-390 (spring diagram). Three moments, force red, acceleration orange, speed blue. Labels are LaTeX with overlines, nothing overlaps, and the equilibrium line is marked. Legible at 390 px, and the alt text matches the picture.
+- Feedback wording read in the diff: the English is clear, the units are LaTeX, and it now states that the uncertainty is about $0.2\,\text{s}$ in both measurements. I made no science judgement.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

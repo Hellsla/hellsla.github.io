@@ -12,7 +12,11 @@ Vapaasti putoava kappale on ohi hetkessä, joten sen kiihtyvyyttä on vaikea mit
 
 **Selvitettävä:** mistä heilurin jaksonaika riippuu, ja kuinka suuri putoamiskiihtyvyys $g$ on mittauspaikallasi epävarmuuksineen.
 
-**Päätät itse:** itsenäisessä työtavassa päätät kaiken tämän: mitä heilurin ominaisuutta muutat ja mitkä pidät vakioina, käytettävät arvot ja mittauspisteiden määrän, toistojen määrän, tavan, jolla mittaat jaksonajan ja heilurin pituuden, miten testaat muiden ominaisuuksien vaikutuksen, kuvaajan akselit perusteluineen sekä tavan, jolla arvioit tuloksen epävarmuuden. Osittain ohjatussa työtavassa sivu antaa muuttujan, kuvaajan akselit ja kaksi tapaa arvioida epävarmuus, joista valitset toisen; pituudet, heilahdusten ja toistojen määrän, mittaustavat ja tarkistusmittauksen järjestelyn päätät itse. Ohjatussa työtavassa sivu kiinnittää kaikki nämä valinnat, ja sinä perustelet ne raportissa.
+**Päätät itse** työtavan mukaan:
+
+- **Itsenäinen työtapa:** päätät kaiken: mitä heilurin ominaisuutta muutat ja mitkä pidät vakioina, arvot ja mittauspisteiden määrän, toistojen määrän, tavan mitata jaksonaika ja pituus, miten testaat muiden ominaisuuksien vaikutuksen, kuvaajan akselit perusteluineen ja tavan arvioida epävarmuus.
+- **Osittain ohjattu työtapa:** sivu antaa muuttujan, kuvaajan akselit ja kaksi tapaa arvioida epävarmuus, joista valitset toisen. Pituudet, heilahdusten ja toistojen määrän, mittaustavat ja tarkistusmittauksen järjestelyn päätät itse.
+- **Ohjattu työtapa:** sivu kiinnittää nämä valinnat, ja sinä perustelet ne raportissa.
 
 ::: tuki I
 **Itsenäinen työtapa.** Laajennus, heilahduskulman vaikutuksen tutkiminen, kuuluu työhösi: arvioi sen avulla, oliko päämittauksesi heilahduskulma riittävän pieni.
@@ -77,7 +81,7 @@ Ennen mittaamista päätä ja kirjaa ylös, mitä muutat, mitä mittaat ja mitä
 :::
 
 ::: tuki OO
-**Osittain ohjattu.** Muuttuja on heilurin pituus. Päätä itse, mitä pituuksia käytät, kuinka monen heilahduksen ajan mittaat kerralla, montako toistoa teet ja miten pidät heilahduskulman pienenä. Suunnittele lisäksi tarkistusmittaus: millä pituudella, millä toisella kuulalla ja millä heilahduskulmilla testaat massan ja kulman vaikutuksen niin, että kulma pysyy pienten kulmien alueella. Kirjaa päätöksesi perusteluineen.
+**Osittain ohjattu.** Muuttuja on heilurin pituus. Päätä itse, mitä pituuksia käytät, kuinka monen heilahduksen ajan mittaat kerralla, montako toistoa teet ja miten pidät heilahduskulman pienenä. Suunnittele lisäksi tarkistusmittaus: millä pituudella, millä toisella kuulalla ja millä suuremmalla heilahduskulmalla (esimerkiksi noin $40^\circ$) testaat massan ja kulman vaikutuksen. Massan testaat pienellä kulmalla. Kirjaa päätöksesi perusteluineen.
 :::
 
 ::: tuki O OO
@@ -109,13 +113,13 @@ Voit käyttää esimerkiksi tällaista taulukkoa. Siinä $t_{10}$ on kymmenen he
 Mittaa pituus ripustuskohdasta kuulan keskipisteeseen. Keskipistettä on vaikea osua mittanauhalla, joten voit mitata langan pituuden ripustuskohdasta kuulan yläpintaan ja lisätä siihen kuulan säteen. Tee kaikki pituudet samalla tavalla.
 :::
 
-**Tarkistusmittaus.** Mittaa yhdellä pituudella jaksonaika myös kuulalla, jonka massa on selvästi erilainen, ja tavallista suuremmalla heilahduskulmalla, joka on kuitenkin vielä pienten kulmien alueella. Kirjaa nämäkin tulokset toistoineen.
+**Tarkistusmittaus.** Mittaa yhdellä pituudella jaksonaika myös kuulalla, jonka massa on selvästi erilainen, ja selvästi suuremmalla heilahduskulmalla, esimerkiksi noin $40^\circ$. Pieni kulma ei riitä kulman vaikutuksen näkemiseen, koska käsin otetun ajan epävarmuus voi peittää pienen eron. Kirjaa nämäkin tulokset toistoineen.
 
 ::: tuki O
 Tee tarkistusmittaus päämittauksesi pisimmällä pituudella, jolta sinulla on jo tulos tavallisella kuulalla ja pienellä kulmalla. Mittaa samalla pituudella kymmenen heilahduksen aika kolme kertaa:
 
 - toisella kuulalla, jonka massa on selvästi erilainen, kun vedät sen sivuun enintään noin kymmenesosan heilurin pituudesta
-- tavallisella kuulalla, kun vedät sen sivuun noin kuudesosan heilurin pituudesta, jolloin kulma on noin kymmenen astetta.
+- tavallisella kuulalla, kun vedät sen sivuun noin kuusikymmentä prosenttia heilurin pituudesta, jolloin kulma on noin $40^\circ$ ($\sin 40^\circ \approx 0{,}64$). Suurella kulmalla heilahdus vaimenee nopeammin, joten mittaa harvempien heilahdusten aika.
 
 Punnitse molemmat kuulat. Jos toinen kuula on eri kokoinen, säädä langan pituutta niin, että pituus kuulan keskipisteeseen pysyy samana. Kirjaa tulokset samanlaiseen taulukkoon, jossa ensimmäisessä sarakkeessa on pituuden sijasta kuula ja kulma.
 :::
@@ -137,7 +141,15 @@ Kirjoita sovitetun suoran yhtälö ja vastaa:
 3. Ovatko pisteet suoralla? Kulkeeko suora origon kautta? Jos ei, mistä vakiotermi voi johtua?
 
 ::: tuki O OO
-**Miksi juuri nämä akselit?** Kuvaaja jaksonajasta $T$ pituuden $l$ funktiona on käyrä, koska $T$ riippuu pituuden neliöjuuresta. Kun mallin molemmat puolet korotetaan toiseen, saadaan
+**Vihje akseleihin.** Korota mallin $T = 2\pi\sqrt{l/g}$ molemmat puolet toiseen potenssiin ja katso, miten $T^2$ riippuu pituudesta $l$. Mitä kulmakerroin silloin on?
+:::
+
+Kuvaajan sovitukseen ja jaksonajan neliön laskemiseen käytä Graphical Analysis Pro -ohjelmaa. Ruukkilabran ohjeet: [[ohje:tvt-suoran-sovitus|Suoran sovittaminen]], [[ohje:tvt-kulmakerroin|Kulmakertoimen tulkinta]] ja [[ohje:tvt-taulukkolaskenta|Taulukko ja lasketut sarakkeet]].
+
+## Epävarmuus ja luotettavuus
+
+::: tuki O OO
+**Tarkista perustelusi akseleista tästä.** Kuvaaja jaksonajasta $T$ pituuden $l$ funktiona on käyrä, koska $T$ riippuu pituuden neliöjuuresta. Kun mallin molemmat puolet korotetaan toiseen, saadaan
 
 ```latex
 T^2 = \frac{4\pi^2}{g}\cdot l
@@ -164,10 +176,6 @@ joten jaksonajan neliö pituuden funktiona on origon kautta kulkeva suora, jonka
 Jos pituus on mitattu joka kerta samasta väärästä kohdasta, esimerkiksi kuulan yläpintaan keskipisteen sijasta, jokaisesta pituudesta puuttuu sama matka. Silloin suora siirtyy, ja kuvaajaan tulee vakiotermi, mutta kulmakerroin ja siitä laskettu $g$ eivät muutu. Tämä on kuvaajasta määrittämisen etu verrattuna yksittäiseen laskuun $g = \dfrac{4\pi^2 l}{T^2}$.
 :::
 
-Kuvaajan sovitukseen ja jaksonajan neliön laskemiseen käytä Graphical Analysis Pro -ohjelmaa. Ruukkilabran ohjeet: [[ohje:tvt-suoran-sovitus|Suoran sovittaminen]], [[ohje:tvt-kulmakerroin|Kulmakertoimen tulkinta]] ja [[ohje:tvt-taulukkolaskenta|Taulukko ja lasketut sarakkeet]].
-
-## Epävarmuus ja luotettavuus
-
 Ilmoita putoamiskiihtyvyys muodossa $g = (g \pm \Delta g)\,\text{m/s}^2$ ja perustele, miten arvioit epävarmuuden $\Delta g$. Kerro myös, kuinka suuri ajanoton epävarmuus oli ja miten se vaikutti jaksonajan epävarmuuteen.
 
 ::: tuki O OO
@@ -187,7 +195,7 @@ Pohdi sitten luotettavuutta konkreettisesti: mitkä olivat suurimmat epävarmuud
 
 ## Johtopäätökset
 
-Vastaa tutkimuskysymykseen mittaustesi perusteella. Miten jaksonaika riippuu heilurin pituudesta, ja kuinka suuri putoamiskiihtyvyys on epävarmuuksineen? Viittaa kuvaajaan, esimerkiksi "kuvaajasta 1 nähdään, että …". Vaikuttivatko kuulan massa ja heilahduskulma pienillä kulmilla jaksonaikaan tarkistusmittauksesi perusteella, eli erosivatko jaksonajat toisistaan enemmän kuin niiden epävarmuus? Vertaa tätä ennusteeseesi 1. Perustele tarkistusmittauksen tuloksen avulla, miksi muutit juuri sitä suuretta, jota muutit, ja miksi pidit muut vakioina. Vertaa tulosta muihin ennusteisiisi: mikä osui oikeaan ja mikä ei?
+Vastaa tutkimuskysymykseen mittaustesi perusteella. Miten jaksonaika riippuu heilurin pituudesta, ja kuinka suuri putoamiskiihtyvyys on epävarmuuksineen? Viittaa kuvaajaan, esimerkiksi "kuvaajasta 1 nähdään, että …". Vaikuttivatko kuulan massa ja heilahduskulma jaksonaikaan tarkistusmittauksesi perusteella, eli erosivatko jaksonajat toisistaan enemmän kuin niiden epävarmuus? Arvioi myös, kuinka pienen eron mittauksesi olisi pystynyt paljastamaan: jos ero jää epävarmuuden sisään, vaikutus voi silti olla olemassa mutta liian pieni mittauksesi erottamaan. Vertaa tätä ennusteeseesi 1. Perustele tarkistusmittauksen tuloksen avulla, miksi muutit juuri sitä suuretta, jota muutit, ja miksi pidit muut vakioina. Vertaa tulosta muihin ennusteisiisi: mikä osui oikeaan ja mikä ei?
 
 ## Raportoi
 

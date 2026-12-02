@@ -1,22 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2bcc336fe1b09523
+CONTENT-HASH: 7ba72b23413194f3
 
 ## Blocking
-(none) Round 1's Major is resolved: tasks.json and solutions.md now have `\textsf{l}` everywhere (0 `\text{l}` left), and the captures show a letter l.
 
 ## Polish
-- [Minor] page-390-24, s3 c Kaava — the eight rows have their `=` signs a few px apart, so the block looks centred and a little ragged, not one column; the `&=` source is correct, so check whether the build re-centres it. Optionally put a thin gap between the symbolic groups.
-- [Minor] litre `\textsf{l}` — in the serif maths it is a plain vertical bar and still close to a capital I ("20 l/min", "725 l"); `\ell` is clearer. Note that NOTES §1 fixes `\textsf{l}`, so this is only an implication.
-- [Minor] solutions.md fy3-s1 a) — "Jokainen rivi on yksi erillinen piste." — "Jokainen taulukon rivi on yksi erillinen piste."
-- [Minor] fig fy3-s1-graph — the y axis starts at 10 with no stated axis break — say so in the aria-label.
-- [Minor] fy3-s1 d) / fy3-s3 a) Sijoitus — a lone "ja" between two display blocks — join the chains or end with a full sentence.
+- [Minor] Mallivastaus Kaava rows (s1 b): the four-row derivation (Q = PΔt, Q = cmΔT, ...) is aligned at "=" but the first rows sit indented relative to the last; acceptable, could share one left edge.
+- [Minor] fig fy3-s1-graph at 390 px: labels render at about 12 px (figure shown at half scale); readable, but a larger tick/label size would help on phones.
+- [Minor] Wide screens: the Mallivastaus column leaves the right half empty at 1280 px (one-column rule, not a defect).
 
 ## Checked
-- Stamp and packet hash both 2bcc336fe1b09523; sources (13:29) are older than the captures (13:31), so the captures are current.
-- Opened page-390-22, page-390-23, page-390-24 (s3 a, b, c: Kaava, Muunnokset, Sijoitus, Vastaus) and page-1280-17 (s3 a Kaava, Muunnokset, Sijoitus).
-- Litre: "6,0 l", "12,0 l", "725 l", "20 l/min" and "15 l:aan" all render as a letter l. No red KaTeX source, no clipping at 390 or 1280 px.
-- Kaava blocks of s3 a and s3 c: fractions and subscripts legible, nothing clipped.
-- Not reopened: the s1 and s2 captures, which are unchanged since round 1 apart from the litre fix.
+- Captures opened (Finnish folder): top-390, fig-1-390, stage-fy3-s1-390-1/-2/-7, stage-fy3-s2-390-1/-5, stage-fy3-s3-390-1/-6, page-1280-3 and -12.
+- Task statements, data tables, parts a-e, open model answers, formulas (aligned chains, thin-space units, fractions), the graph (axes with units, data markers distinct from the curve, dashed tangent and line labelled) all readable, nothing clipped or overflowing.
+- The graph's labels and prose were judged for the Finnish version from the packet text (same LaTeX labels, same structure); no captures exist for it.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

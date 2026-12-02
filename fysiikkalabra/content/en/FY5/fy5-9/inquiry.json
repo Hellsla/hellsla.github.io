@@ -493,7 +493,7 @@
         },
         {
           "text": "About $2\\,\\text{s}$, that is, a hundred times as large.",
-          "feedback": "The uncertainty does not grow when fewer cycles are measured: in a one-cycle measurement the timing uncertainty of about $0.2\\,\\text{s}$ falls directly on the period. In a ten-cycle measurement it is reduced to one tenth per cycle."
+          "feedback": "The timing uncertainty is about $0.2\\,\\text{s}$ in both measurements. In a one-cycle measurement it falls directly on the period, so the uncertainty of the period is about $0.2\\,\\text{s}$, ten times as large, not a hundred times. In a ten-cycle measurement it is reduced to one tenth per cycle."
         }
       ]
     },

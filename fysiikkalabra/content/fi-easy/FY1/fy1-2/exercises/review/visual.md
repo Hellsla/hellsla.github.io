@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 557d54b17c815f6c
+CONTENT-HASH: 2c8b213cb17b21fc
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md Kysytty (L3-01, L3-02) — the claims are in straight quotes — use ”…” (carried from the previous report).
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- Delta (lesson shots folder): open-exercises-L2-1280-8 (2-18 BIPM: Planck-constant paragraph in Mallivastaus a) before Itsearviointi a), Kaava, Muunnokset, Sijoitus rows aligned, no clipping). L1-02 Järkevyys read in source ($3{,}844\cdot10^{5}\,\text{km}$, $4\cdot10^{5}\,\text{km}$).
+- L2-07 solution not in an open capture; judged from source only.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
