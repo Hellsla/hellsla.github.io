@@ -315,7 +315,9 @@ E_3 - E_2 &= 1501{,}4 - 820{,}5 \\
 \end{aligned}
 $$, joka on viiva $681{,}3\,\text{keV}$.
 
-Kaikki viisi viivaa selittyvät, kun mittausepävarmuus on alle $0{,}5\,\text{keV}$. Muu järjestys ei toimi: jos toinen taso olisi $681{,}3\,\text{keV}$, siirtymä $E_2 - E_1 = 330{,}1\,\text{keV}$ puuttuisi taulukosta ja viiva $468{,}9\,\text{keV}$ jäisi selittämättä. Toinen ehdokas $E_2 = 351{,}2 + 681{,}3 = 1032{,}5\,\text{keV}$ selittäisi viivat $351{,}2$, $468{,}9$, $681{,}3$ ja $1501{,}4\,\text{keV}$, mutta viiva $820{,}5\,\text{keV}$ jäisi selittämättä ja taulukosta puuttuisi kaksi siirtymää, $1032{,}5\,\text{keV}$ ja $1150{,}2\,\text{keV}$, vaikka vain yksi saa puuttua.
+Kaikki viisi viivaa selittyvät, kun mittausepävarmuus on alle $0{,}5\,\text{keV}$. Muu järjestys ei toimi: jos toinen taso olisi $681{,}3\,\text{keV}$, siirtymä $E_2 - E_1 = 330{,}1\,\text{keV}$ puuttuisi taulukosta ja viiva $468{,}9\,\text{keV}$ jäisi selittämättä.
+
+Toinen ehdokas $E_2 = 351{,}2 + 681{,}3 = 1032{,}5\,\text{keV}$ selittäisi viivat $351{,}2$, $468{,}9$, $681{,}3$ ja $1501{,}4\,\text{keV}$, mutta viiva $820{,}5\,\text{keV}$ jäisi selittämättä ja taulukosta puuttuisi kaksi siirtymää, $1032{,}5\,\text{keV}$ ja $1150{,}2\,\text{keV}$, vaikka vain yksi saa puuttua.
 
 b) Puuttuva siirtymä on ylimmältä tasolta alimmalle viritystasolle: $E_\text{p} = E_3 - E_1 = 1501{,}4 - 351{,}2 = 1150{,}2\,\text{keV}$.
 

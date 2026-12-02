@@ -342,7 +342,9 @@ E_3 - E_2 &= 1501.4 - 820.5 \\
 \end{aligned}
 $$, which is the line $681.3\,\text{keV}$. All five lines are explained when the measurement uncertainty is less than $0.5\,\text{keV}$.
 
-No other order works: if the second level were $681.3\,\text{keV}$, the transition $E_2 - E_1 = 330.1\,\text{keV}$ would be missing from the table and the line $468.9\,\text{keV}$ would remain unexplained. The other candidate, $E_2 = 351.2 + 681.3 = 1032.5\,\text{keV}$, explains the lines $351.2$, $468.9$, $681.3$ and $1501.4\,\text{keV}$, but the line $820.5\,\text{keV}$ would remain unexplained and two transitions, $1032.5\,\text{keV}$ and $1150.2\,\text{keV}$, would be missing from the table although only one may be missing.
+No other order works: if the second level were $681.3\,\text{keV}$, the transition $E_2 - E_1 = 330.1\,\text{keV}$ would be missing from the table and the line $468.9\,\text{keV}$ would remain unexplained.
+
+The other candidate, $E_2 = 351.2 + 681.3 = 1032.5\,\text{keV}$, explains the lines $351.2$, $468.9$, $681.3$ and $1501.4\,\text{keV}$, but the line $820.5\,\text{keV}$ would remain unexplained and two transitions, $1032.5\,\text{keV}$ and $1150.2\,\text{keV}$, would be missing from the table although only one may be missing.
 
 b) The missing transition is from the top level to the lowest excited level: $E_\text{m} = E_3 - E_1 = 1501.4 - 351.2 = 1150.2\,\text{keV}$.
 
