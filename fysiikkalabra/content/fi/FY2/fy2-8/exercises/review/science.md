@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 3abf4d8724bef942
-SCOPE: delta md-paragraphs,numbers,typography from cef163f17e81a48e base 5b3ca4f
+CONTENT-HASH: 742c0b0431692fe6
 
 ## Blocking
 
 ## Polish
-- solutions.md L1-09, L3-01 Sijoitus — the Kaava now ends in one combined form ($m_\text{CO2} = e H m$; $e = e_\text{b} V h / E$), but the Sijoitus still goes through the intermediate $E$ and $m_\text{bensa}$ first; substituting into the combined form would follow the "substitute into the last symbolic form" rule (C, numbers right).
-- solutions.md L1-09 — the fuel mass $m$ and the emission $m_\text{CO2}$ share the letter $m$; the subscript keeps them apart, but $m_\text{kaasu}$ for the fuel would be clearer (C).
-- Still open from before: L3-06 d) "12 g/kWh" vs the table's 11–12; L2-10 a) "kaksi tuotantomuotoa" for Poland; L1-09 CH₄ check; L2-09 significant-figure reason.
+- exercises.json:356 fy2-8-L2-10 a) — "two largest shares": in Poland gas 14,3 % and wind 14,2 % are nearly tied for second; the solution handles it — a word in the task ("or almost equal") would match.
+- solutions.md:308 fy2-8-L2-10 d) — "ydinvoiman päästöt ovat pienet" — write "kasvihuonekaasupäästöt" so it does not read as all emissions.
+- Still open from before: L3-06 d) "12 g/kWh" vs the table's 11–12; L1-09 CH₄ check; L2-09 significant-figure reason.
 
 ## Checked
-- Hash 3abf4d8724bef942 at the start and the end; only solutions.md changed since base 5b3ca4f (exercises.json and answers.py untouched).
-- Every rewritten Kaava starts from $m = e\,E$ (and $E = V h$, $E = Hm$, $E = qA$, $1\,\text{kWh} = 3{,}6\,\text{MJ}$) and combines symbolically before substitution; the cancellations in L1-04 ($m_2/m_1 = e_2/e_1$, same $E$), L2-02 and L2-09 ($(e_1 - e_2)E$), L3-02 ($A_\text{b}/A_\text{a} = q_\text{a}/q_\text{b}$, same $E$) and L3-03 (per-passenger ratio with $N$ in the numerator) are right.
-- L2-04: the derivation $e_\text{kWh} = e_\text{MJ} \cdot 3{,}6\,\text{MJ/kWh}$ via $m = e_\text{MJ} E_\text{MJ}$ is dimensionally and physically right.
-- L3-01: equal emissions $e E = e_\text{b} V h$ is the task's condition, stated as such (not called conservation).
-- Recomputed every numeric answer in one script with my own formulas: 11,95; 248,4 g/kWh; 736 g/kWh; 50; 4,14; 5,17 kg; 6,6 t; 150 g; 52 220 t total for L3-05, plus the rest of the set: all agree with answers.py and exercises.json within tolerance, units unchanged.
-- The md-paragraph splits (L3-04, L3-05, L2-08, L2-10, L2-11, L3-06) move no number and change no claim; L2-08 keeps "todennäköisesti todellista" and "ei voi osoittaa" as the guardrails require.
+- Hash 742c0b0431692fe6 at the start and the end.
+- Previous Blocking item fixed: solutions.md:334 (L2-11 c) now says wind burns no fuel, so its operating emission is practically zero, and that Fingrid's estimate is not a life-cycle one; this agrees with 9,8 g/kWh at 01:00 being below every life-cycle factor in the lesson's table. No contradiction left.
+- Diff, L2-10: Fingrid rows and old d)/e) removed, new one-sentence d); task, caption, Annettu/Kysytty agree; no remaining part needs a removed datum.
+- Diff, L2-11: hydro, nuclear, consumption and export rows and old c)/d) removed; remaining rows (wind, production, e) carry everything a)–c) need; no hints or other tasks refer to the removed rows.
+- Recomputed in one script with my own formulas: L2-10 Poland 588,6 · 5,0 = 2943 g -> 2,9 kg (answer 2.9 kg, ±2 %), Finland 0,287 kg, Sweden 0,176 kg, ratio 16,7; L2-11 wind shares 59,7 / 53,4 / 50,7 %, emissions 98 / 137 / 150 g (answer 150 g), coal 8200 : 150 ≈ 55. answers.py unchanged and agrees.
+- L2-10 d) model answer: greenhouse gases only, yearly mean; land use, nature, waste, safety separate — consistent with the lesson's summary.
+- L2-11 b): three significant figures from 15,0 g/kWh, 10 kWh exact (set by the task) — right.

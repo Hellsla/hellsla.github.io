@@ -1,9 +1,11 @@
 ## fy2-s1
 
 ### a)
-**Given:** rated power of a wind turbine $P_\text{n} = 5.0\,\text{MW}$, capacity factor $k = 0.32$, length of a year $t = 8760\,\text{h}$ and the city's annual consumption $E = 380\,\text{GWh}$
-**Find:** the number of wind turbines needed $N$
-**Principle:** A wind turbine does not run at rated power all year, because the wind varies. The capacity factor gives the average power over a year: $P_\text{avg} = k \cdot P_\text{n}$. The power varies, but the energy of a year is the average power times the time. Once the annual energy of one turbine is known, the number of turbines is the consumption divided by it. The number is a whole number, and it must be at least the calculated value.
+**Given:** rated power of a wind turbine $P_\text{n} = 5.0\,\text{MW}$, capacity factor $k = 0.32$, length of a year $t = 8760\,\text{h}$ and the city's annual consumption $E = 380\,\text{GWh}$; annual consumption $E = 380\,\text{GWh}$ and life-cycle emission factors: coal $e = 820\,\text{g/kWh}$, natural gas $490\,\text{g/kWh}$ and onshore wind power $11\,\text{g/kWh}$
+**Find:** the number of wind turbines needed $N$; the annual emission $m$ for each method and the decrease in the emission as a percentage compared with coal
+**Principle:** *Number of turbines.* A wind turbine does not run at rated power all year, because the wind varies. The capacity factor gives the average power over a year: $P_\text{avg} = k \cdot P_\text{n}$. The power varies, but the energy of a year is the average power times the time. Once the annual energy of one turbine is known, the number of turbines is the consumption divided by it. The number is a whole number, and it must be at least the calculated value.
+
+*Emission.* The emission factor tells how many grams of carbon dioxide equivalent are produced per kilowatt-hour when the whole life cycle is included. When all the kilowatt-hours are produced in the same way, the emission is directly proportional to the energy. The percentage decrease is the difference of the emissions relative to the emission of coal. The energy is the same in all the alternatives, so it cancels, and the ratio can be calculated directly from the emission factors.
 **Formula:**
 $$
 \begin{aligned}
@@ -13,16 +15,6 @@ E &= N E_1 \\
 N &= \dfrac{E}{E_1} = \dfrac{E}{k P_\text{n} t}
 \end{aligned}
 $$
-**Conversions:** When the power is in megawatts and the time in hours, the energy is in megawatt-hours: $1\,\text{GWh} = 1000\,\text{MWh}$.
-**Substitution:** $E_1 = 0.32 \cdot 5.0\,\text{MW} \cdot 8760\,\text{h} = 14\,016\,\text{MWh} = 14.0\,\text{GWh}$ and $N = \dfrac{380\,\text{GWh}}{14.0\,\text{GWh}} = 27.1$
-**Answer:** $28$ wind turbines are needed. The calculated value $27.1$ is rounded up, because $27$ turbines would produce only $27 \cdot 14.0\,\text{GWh} = 378\,\text{GWh}$, which is too little. The number is a whole number, so the rule of significant figures does not limit it.
-**Reasonableness:** The city's average power is $\dfrac{380\,000\,\text{MWh}}{8760\,\text{h}} \approx 43\,\text{MW}$. The combined rated power of the turbines is $28 \cdot 5.0\,\text{MW} = 140\,\text{MW}$, about three times as much, which fits the capacity factor $0.32 \approx \tfrac{1}{3}$.
-
-### b)
-**Given:** annual consumption $E = 380\,\text{GWh}$ and life-cycle emission factors: coal $e = 820\,\text{g/kWh}$, natural gas $490\,\text{g/kWh}$ and onshore wind power $11\,\text{g/kWh}$
-**Find:** the annual emission $m$ for each method and the decrease in the emission as a percentage compared with coal
-**Principle:** The emission factor tells how many grams of carbon dioxide equivalent are produced per kilowatt-hour when the whole life cycle is included. When all the kilowatt-hours are produced in the same way, the emission is directly proportional to the energy. The percentage decrease is the difference of the emissions relative to the emission of coal. The energy is the same in all the alternatives, so it cancels, and the ratio can be calculated directly from the emission factors.
-**Formula:**
 $$
 \begin{aligned}
 e &= \dfrac{m}{E} \\
@@ -32,12 +24,19 @@ m &= e E \\
 &= 1 - \dfrac{e}{e_\text{coal}}
 \end{aligned}
 $$
-**Conversions:** $E = 380\,\text{GWh} = 380 \cdot 10^{6}\,\text{kWh}$, because the factor is in the unit $\text{g/kWh}$. Finally $1\,\text{t} = 10^{6}\,\text{g}$.
-**Substitution:** Coal: $m = 820\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} = 3.116 \cdot 10^{11}\,\text{g} = 3.116 \cdot 10^{5}\,\text{t}$. Natural gas: $m = 490\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} = 1.862 \cdot 10^{11}\,\text{g} = 1.862 \cdot 10^{5}\,\text{t}$. Wind power: $m = 11\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} = 4.18 \cdot 10^{9}\,\text{g} = 4.18 \cdot 10^{3}\,\text{t}$. Decrease: natural gas $1 - \dfrac{490\,\text{g/kWh}}{820\,\text{g/kWh}} = 0.40$ and wind power $1 - \dfrac{11\,\text{g/kWh}}{820\,\text{g/kWh}} = 0.99$
-**Answer:** With coal $m \approx 3.1 \cdot 10^{5}\,\text{t}$, with natural gas $1.9 \cdot 10^{5}\,\text{t}$ and with wind power $4.2 \cdot 10^{3}\,\text{t}$ per year, to two significant figures like the emission factors. Natural gas reduces the emission by about $40\,\%$, wind power by about $99\,\%$.
-**Reasonableness:** Coal produces just under a kilogram per kilowatt-hour, and there are hundreds of millions of kilowatt-hours, so hundreds of thousands of tonnes is the right order of magnitude. The percentages agree with those calculated from the tonnes: with natural gas $\dfrac{1.862 \cdot 10^{5}\,\text{t}}{3.116 \cdot 10^{5}\,\text{t}} \approx 0.60$ of the coal emission is left, so the decrease is $40\,\%$. Even the emission of wind power is not zero, because the manufacture and construction of the turbines cause emissions.
+**Conversions:** *Number of turbines.* When the power is in megawatts and the time in hours, the energy is in megawatt-hours: $1\,\text{GWh} = 1000\,\text{MWh}$.
 
-### c)
+*Emission.* $E = 380\,\text{GWh} = 380 \cdot 10^{6}\,\text{kWh}$, because the factor is in the unit $\text{g/kWh}$. Finally $1\,\text{t} = 10^{6}\,\text{g}$.
+**Substitution:** *Number of turbines.* $E_1 = 0.32 \cdot 5.0\,\text{MW} \cdot 8760\,\text{h} = 14\,016\,\text{MWh} = 14.0\,\text{GWh}$ and $N = \dfrac{380\,\text{GWh}}{14.0\,\text{GWh}} = 27.1$
+
+*Emission.* Coal: $m = 820\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} = 3.116 \cdot 10^{11}\,\text{g} = 3.116 \cdot 10^{5}\,\text{t}$. Natural gas: $m = 490\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} = 1.862 \cdot 10^{11}\,\text{g} = 1.862 \cdot 10^{5}\,\text{t}$. Wind power: $m = 11\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} = 4.18 \cdot 10^{9}\,\text{g} = 4.18 \cdot 10^{3}\,\text{t}$. Decrease: natural gas $1 - \dfrac{490\,\text{g/kWh}}{820\,\text{g/kWh}} = 0.40$ and wind power $1 - \dfrac{11\,\text{g/kWh}}{820\,\text{g/kWh}} = 0.99$
+**Answer:** *Number of turbines.* $28$ wind turbines are needed. The calculated value $27.1$ is rounded up, because $27$ turbines would produce only $27 \cdot 14.0\,\text{GWh} = 378\,\text{GWh}$, which is too little. The number is a whole number, so the rule of significant figures does not limit it.
+
+*Emission.* With coal $m \approx 3.1 \cdot 10^{5}\,\text{t}$, with natural gas $1.9 \cdot 10^{5}\,\text{t}$ and with wind power $4.2 \cdot 10^{3}\,\text{t}$ per year, to two significant figures like the emission factors. Natural gas reduces the emission by about $40\,\%$, wind power by about $99\,\%$.
+**Reasonableness:** *Number of turbines.* The city's average power is $\dfrac{380\,000\,\text{MWh}}{8760\,\text{h}} \approx 43\,\text{MW}$. The combined rated power of the turbines is $28 \cdot 5.0\,\text{MW} = 140\,\text{MW}$, about three times as much, which fits the capacity factor $0.32 \approx \tfrac{1}{3}$.
+
+*Emission.* Coal produces just under a kilogram per kilowatt-hour, and there are hundreds of millions of kilowatt-hours, so hundreds of thousands of tonnes is the right order of magnitude. The percentages agree with those calculated from the tonnes: with natural gas $\dfrac{1.862 \cdot 10^{5}\,\text{t}}{3.116 \cdot 10^{5}\,\text{t}} \approx 0.60$ of the coal emission is left, so the decrease is $40\,\%$. Even the emission of wind power is not zero, because the manufacture and construction of the turbines cause emissions.
+### b)
 **Given:** $N = 28$ wind turbines, the annual energy of one $E_1 = 14.0\,\text{GWh}$, the share of winter in the annual energy of wind power $32\,\%$ and in the city's annual consumption $31\,\%$, consumption $E = 380\,\text{GWh}$, length of winter $90\,\text{d}$, peak power $80\,\text{MW}$ and the power during a calm spell below $5\,\%$ of the rated power
 **Find:** the average power $P_\text{w}$ of the wind turbines in December–February and whether it meets the city's needs
 **Principle:** The table gives what share of the annual energy is produced and consumed in winter. The average power in winter is the energy of winter divided by the hours of winter. The average power only tells whether the energy is enough on average: consumption and wind vary even during the winter, so the need must also be compared with the peak power and with the power during a calm spell.
@@ -56,7 +55,7 @@ $$
 **Answer:** The average power of the wind turbines in winter is $P_\text{w} \approx 58\,\text{MW}$, to two significant figures like the percentages in the table. It is slightly larger than the city's average demand in winter, $55\,\text{MW}$, so the winter energy is enough on average. On a calm, frosty evening, however, the combined output of the wind turbines can fall below $7\,\text{MW}$. If the city's power demand is then $80\,\text{MW}$, more than $73\,\text{MW}$ of electric power is needed from elsewhere.
 **Reasonableness:** Winter is a quarter of the year and accounts for about a third of both production and consumption, so the average powers in winter are larger than the average powers over the year ($45\,\text{MW}$ and $43\,\text{MW}$), as they should be. Both average powers are smaller than the peak power of $80\,\text{MW}$, as an average must be.
 
-### d)
+### c)
 **Find:** how much the solar parks help on the peak evening, and which production methods could produce power on a calm, frosty evening, with their limitations
 **Principle:** The annual energy does not tell whether power is available exactly when it is needed. On a peak evening the power at that moment is what matters. It can be produced by plants whose power can be adjusted or which run steadily regardless of the weather. Controllability and weather dependence are properties that have limits, not absolute categories.
 **Model answer:** The annual energy of one solar park is $$
@@ -74,9 +73,9 @@ On a calm, frosty evening power could be produced by
 - *a small nuclear plant* ($60\,\text{MW}$): runs steadily regardless of the weather and is therefore running also on the peak evening, but the power cannot be raised above the rated power, and the plant is not yet available
 - *electricity bought from the grid*: available when production elsewhere has spare capacity, but the consumption of the whole of Finland is at its highest on the same frosty evenings.
 
-### e)
+### d)
 **Find:** a justified recommendation for the city's electricity production with calculations, a counterargument and assumptions
-**Principle:** A good recommendation covers two different requirements: the annual energy (the calculations of parts a and b) and the winter peak power (parts c and d). The emission is calculated separately for each production method with the formula $m = e \cdot E$ and added together. The choice is a value judgement in which, besides emissions, controllability, fuel, land use, waste and schedule also weigh. That is why there is no single right production method, and the answer is assessed on the basis of the reasoning. Below is one possible recommendation.
+**Principle:** A good recommendation covers two different requirements: the annual energy (the calculations of part a) and the winter peak power (parts b and c). The emission is calculated separately for each production method with the formula $m = e \cdot E$ and added together. The choice is a value judgement in which, besides emissions, controllability, fuel, land use, waste and schedule also weigh. That is why there is no single right production method, and the answer is assessed on the basis of the reasoning. Below is one possible recommendation.
 **Model answer:** I recommend a combination: $18$ wind turbines, the city's share of the hydropower plant and one biomass plant that runs mainly when the wind is not enough.
 
 *Energy.* The wind turbines produce $18 \cdot 14.0\,\text{GWh} \approx 252\,\text{GWh}$ and the hydropower share $$
@@ -97,7 +96,8 @@ $$ is produced by the biomass plant, whose capacity factor is then only about $\
 m &= 11\,\text{g/kWh} \cdot 252 \cdot 10^{6}\,\text{kWh} \\
 &+ 24\,\text{g/kWh} \cdot 88 \cdot 10^{6}\,\text{kWh} \\
 &+ 230\,\text{g/kWh} \cdot 40 \cdot 10^{6}\,\text{kWh} \\
-&\approx 2.8 \cdot 10^{3}\,\text{t} + 2.1 \cdot 10^{3}\,\text{t} \\
+&\approx 2.8 \cdot 10^{3}\,\text{t} \\
+&+ 2.1 \cdot 10^{3}\,\text{t} \\
 &+ 9.2 \cdot 10^{3}\,\text{t} \\
 &\approx 1.4 \cdot 10^{4}\,\text{t}
 \end{aligned}
@@ -120,22 +120,22 @@ The share of biomass in the energy is only about $11\,\%$.
 ### Hyväksytään myös
 Any production method or combination receives full points when the recommendation covers the annual energy and either covers the winter peak or estimates the missing power and how it is handled, the emission has been calculated correctly, the limitations have been discussed, and a counterargument and assumptions have been presented. For example:
 
-- *A small nuclear plant.* It produces $$ \begin{aligned} &0.90 \cdot 60\,\text{MW} \cdot 8760\,\text{h} \\ &\approx 473\,\text{GWh} \end{aligned} $$ per year, which is more than the city needs, and the emission for the whole consumption would be only $$ \begin{aligned} &12\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 4.6 \cdot 10^{3}\,\text{t} \end{aligned} $$. The reasoning must discuss that the plant is not yet available and that construction takes more than ten years (what the city does in the meantime), that $20\,\text{MW}$ is missing from the peak, and that spent fuel must be disposed of permanently.
+- *A small nuclear plant.* It produces $$ \begin{aligned} &0.90 \cdot 60\,\text{MW} \\ &\cdot 8760\,\text{h} \\ &\approx 473\,\text{GWh} \end{aligned} $$ per year, which is more than the city needs, and the emission for the whole consumption would be only $$ \begin{aligned} &12\,\text{g/kWh} \\ &\cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 4.6 \cdot 10^{3}\,\text{t} \end{aligned} $$. The reasoning must discuss that the plant is not yet available and that construction takes more than ten years (what the city does in the meantime), that $20\,\text{MW}$ is missing from the peak, and that spent fuel must be disposed of permanently.
 - *Wind power with a natural gas plant as reserve power.* When the gas plant runs only during calm spells, the emission stays small. The reasoning estimates what share of the energy is produced with gas and calculates its emission.
-- *Two biomass plants.* They cover the peak of $80\,\text{MW}$ and the annual energy at a capacity factor of $\dfrac{380\,000\,\text{MWh}}{80\,\text{MW} \cdot 8760\,\text{h}} \approx 0.54$. The emission $$ \begin{aligned} &230\,\text{g/kWh} \cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 8.7 \cdot 10^{4}\,\text{t} \end{aligned} $$ is about $72\,\%$ lower than with coal. The reasoning discusses the availability of wood chips, transport and the slow binding of carbon, and that the factor $230\,\text{g/kWh}$ is an accounting assumption from which the real factor of forest wood chips can differ.
+- *Two biomass plants.* They cover the peak of $80\,\text{MW}$ and the annual energy at a capacity factor of $\dfrac{380\,000\,\text{MWh}}{80\,\text{MW} \cdot 8760\,\text{h}} \approx 0.54$. The emission $$ \begin{aligned} &230\,\text{g/kWh} \\ &\cdot 380 \cdot 10^{6}\,\text{kWh} \\ &\approx 8.7 \cdot 10^{4}\,\text{t} \end{aligned} $$ is about $72\,\%$ lower than with coal. The reasoning discusses the availability of wood chips, transport and the slow binding of carbon, and that the factor $230\,\text{g/kWh}$ is an accounting assumption from which the real factor of forest wood chips can differ.
 - *Wind power and buying electricity from the grid during peaks*, when the dependence on the grid on the coldest days is noted and assessed.
 
 Points are given not for the production method chosen but for how the choice is justified.
 
 ### Yleisiä virheitä
 
-- In part a the energy is calculated with the rated power without the capacity factor: $$ 5.0\,\text{MW} \cdot 8760\,\text{h} = 43.8\,\text{GWh} $$, so it seems that only $9$ turbines are needed.
+- In part a the energy is calculated with the rated power without the capacity factor: $$ \begin{aligned} &5.0\,\text{MW} \\ &\cdot 8760\,\text{h} \\ &= 43.8\,\text{GWh} \end{aligned} $$, so it seems that only $9$ turbines are needed.
 - In part a $27.1$ is rounded down to $27$, so some electricity is left missing.
-- In part b gigawatt-hours are not converted to kilowatt-hours, or grams are not converted to tonnes.
-- In part c it is concluded from the average power that wind power is always enough in winter, even though the peak power and calm spells are decisive. Energy and power are confused.
+- In part a gigawatt-hours are not converted to kilowatt-hours, or grams are not converted to tonnes.
+- In part b it is concluded from the average power that wind power is always enough in winter, even though the peak power and calm spells are decisive. Energy and power are confused.
 - Wind power, solar power or nuclear power is called emission-free, even though their life-cycle emission factors are also $11\text{–}48\,\text{g/kWh}$.
 - Nuclear power is considered completely non-adjustable or hydropower unlimited: the power of a nuclear plant can be reduced, and the energy of hydropower depends on rainfall.
-- In part e only an opinion is given, without a calculation, or the winter peak is left undiscussed.
+- In part d only an opinion is given, without a calculation, or the winter peak is left undiscussed.
 
 ## fy2-s2
 
@@ -150,7 +150,7 @@ The sources and the question are the student's own, so the answers differ. Below
 
 References:
 
-- Source 1: Schlömer, S. et al. (2014). Annex III: Technology-specific cost and performance parameters. In *Climate Change 2014: Mitigation of Climate Change. Contribution of Working Group III to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change*. Cambridge University Press. Accessed (date of reading).
+- Source 1: Schlömer, S. et al. (2014). Annex III: Technology-specific cost and performance parameters. In *Climate Change 2014: Mitigation of Climate Change. Contribution of Working Group III to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change*. Cambridge University Press. [ipcc.ch (pdf)](https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf). Accessed (date of reading).
 - Source 2 (invented example): Esimerkkienergia Oy. Tuulivoima – puhdasta sähköä [Wind power – clean electricity]. Web page, updated (year). (web address). Accessed (date of reading).
 
 Source 1 is an annex of an assessment report of the Intergovernmental Panel on Climate Change, the IPCC, which collects the emissions of production methods from many studies. Its authors are researchers, and its purpose is to collect research findings as a basis for decision-making. The report gives a range and a median and does not recommend any production method.
@@ -193,6 +193,26 @@ My conclusion is that wind power has no operational carbon dioxide emissions and
 When comparing production methods I use life-cycle emissions, because in them all production methods are calculated with the same boundary. The claim that wind power is emission-free holds only for the time of operation.
 
 Another equally good conclusion would be, for example, this: the sources are not comparable, because source 2 states neither its boundary nor its year, and an answer requires a source that gives the life-cycle emission with the same boundary as source 1.
+
+### e)
+**Find:** the annual emission with each figure, the effect of the difference between the sources on the result, and the conclusion
+**Principle:** An emission factor tells the emission per kilowatt-hour, so the emission is the factor times the energy: $m = e E$. The significance of the difference between the sources is judged by comparing it with the result, a reference value and the source's own range. The difference matters only if it changes the conclusion.
+**Model answer:** *Example.* Use the example figures $e_1 = 11\,\tfrac{\text{g}}{\text{kWh}}$ and $e_2 = 0\,\tfrac{\text{g}}{\text{kWh}}$ and the energy $E = 3000\,\text{kWh}$. Conversion: $1\,\text{kg} = 1000\,\text{g}$.
+$$
+\begin{aligned}
+m_1 &= e_1 E = 11\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 33\,000\,\text{g} = 33\,\text{kg} \\
+m_2 &= e_2 E = 0\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 0\,\text{kg}
+\end{aligned}
+$$
+The difference between the sources in the result is $33\,\text{kg}$ per year. With coal the same electricity would cause:
+
+$$
+\begin{aligned}
+m &= 820\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 2\,460\,000\,\text{g} = 2460\,\text{kg}
+\end{aligned}
+$$
+So the difference is only $\dfrac{33\,\text{kg}}{2460\,\text{kg}} \approx 1.3\,\%$ of the coal emission. Source 1's own range $7\text{–}56\,\tfrac{\text{g}}{\text{kWh}}$ would give a result of $21\,\text{kg}\text{–}168\,\text{kg}$, so the uncertainty within the source is larger than the difference between the sources.
+Conclusion: the difference between the sources does not change the fact that wind power's emission is many times smaller than coal's, so it does not affect the comparison between production methods. It affects only whether wind power can be called emission-free: during operation it can, over its lifecycle it cannot.
 
 ### Hyväksytään myös
 
