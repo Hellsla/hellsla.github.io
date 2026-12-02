@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e988b4fc3fab0df5
+CONTENT-HASH: eca5b9ada88f4440
 
 ## Blocking
 
 ## Polish
-- [Minor] OLD: nothing in the new boxes; inline \\tfrac fractions in answers are small but legible.
+- [Minor] fy6-14-fig-1-390 / hero — at 390 px the LED, resistor and breadboard are small; the scene still reads, no change asked.
 
 ## Checked
-batch delta review (round 2): the three "Stop and think" boxes (aside.stop-think) of fy6-14, rendered by me from a fresh build at 360 px with the answers opened (the lesson-folder captures predate the boxes): no clipping, no horizontal overflow (page width 360), no KaTeX error, decimal point and upright units correct, question and answer read clearly.
+- Delta review (teacher-figure, wording; the only text change is `"optional": true` removed from experiment 4 in inquiry.json).
+- Opened top-390 (opening with the new hero picture), intro-1280 (hero beside "In this lesson, you will learn to", prior knowledge row), fig-1-390 (hero scene) and fig-2-390 (forward/reverse circuit diagrams).
+- Hero: restrained flat style, LED glow, solar panel in the window, no text; the layout survived at 390 and 1280 px. Fig-2: anode/cathode labels, current arrow I and the diode symbol agree with the described directions; labels are legible; nothing clipped.
+- Did not open the experiment 4 captures separately; the diff there is a flag only.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -796,6 +796,13 @@ h2.intro-h.deepen-h{margin-top:.9rem}.learn ul.deepen li::marker{color:var(--lin
   html.tasks-split[style*="--split-l"] .page{margin:0;width:calc(var(--measure) + 0px);margin-left:var(--split-l)}
   html.tasks-split[style*="--split-l"] #exercises{left:calc(var(--split-l) + var(--measure) + 2rem);right:auto;width:min(var(--split-w),calc(100vw - var(--split-l) - var(--measure) - 2rem))}
   html.tasks-split main.lesson{max-width:none}
+  /* the header and the path beside the panel (teacher 2026-12-01): the column is narrow, so the header links (Moduulit,
+     Näin opit, …) give way, the language control stays inside the column and never reaches over the panel's toolbar,
+     and Edellinen / Seuraava show as the arrows alone (their names stay in aria-label) */
+  html.tasks-split header.top nav>a{display:none}
+  html.tasks-split header.top{flex-wrap:nowrap}
+  html.tasks-split header.top .brand{flex:0 1 auto}
+  html.tasks-split .crumbs .ch-arrows .lbl{display:none}
   html.tasks-split #exercises{position:fixed;top:0;right:var(--split-side);bottom:0;z-index:30;width:var(--split-w);box-sizing:border-box;margin:0;padding:0 1.5rem 3rem;overflow-y:auto;overscroll-behavior:contain;
     container:content / inline-size;background:var(--bg);border-left:1px solid var(--line);border-right:1px solid var(--line);box-shadow:0 0 28px -14px rgba(20,23,30,.35)}
   html.tasks-split #exercises>.split-head{position:sticky;top:0;z-index:3;margin:0 -1.5rem 1rem;padding:0 1.5rem .7rem;border-top:0;border-bottom:1px solid var(--line);background:var(--bg)}
@@ -1514,7 +1521,7 @@ ul.choices.mc label.mc-wrong{border:2px solid #b4532a;background:#fbf1ea}ul.choi
    task and the solution editor. From 1100 px they stand side by side and each scrolls on its own (the task at most
    44rem wide, so its lines stay readable); below that they stand under each other and the dialog scrolls. */
 .ex-big{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;padding:0;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:1.05rem;color:var(--accent-deep);cursor:pointer}   /* the icon alone, 40 px (teacher 2026-11-06) */
-.ex-head:has(>.ex-big){position:relative;padding-right:3rem}.ex-head>.ex-big{position:absolute;top:0;right:0}   /* at the right end of the number row, never on a row of its own */
+.ex-head:has(>.ex-big){position:relative;padding-right:3rem;min-height:40px}.ex-head>.ex-big{position:absolute;top:0;right:0}   /* at the right end of the number row, never on a row of its own; the row is as tall as the icon (40 px), so the icon never reaches the task's first line (audits FY1, FY6, FY7, work queue 0a2) */
 .ex-big::before{content:"";width:.85em;height:.85em;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5'/%3E%3C/svg%3E") center/contain no-repeat}
 .ex-big:hover{background:var(--accent-soft);border-color:var(--accent-deep)}
 dialog.ex-focus{box-sizing:border-box;position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink);overflow:hidden;font-size:var(--fs-body);line-height:var(--lh)}
@@ -1535,7 +1542,7 @@ html.ex-focus-on{overflow:hidden}
 .ex-focus-task>li{margin:0;padding:0}
 .ex-focus-task .ex-big,.ex-focus-task .pad-open{display:none}   /* already big; the editor is always open here */
 .ex-focus-task>.practice-task{margin:0;max-width:none}
-.practice-task>:is(h2,h3):has(>.ex-big){position:relative;padding-right:3rem;flex-wrap:wrap}.practice-task>:is(h2,h3)>.ex-big{position:absolute;top:50%;right:0;margin:-20px 0 0}   /* at the right end of the task's heading */
+.practice-task>:is(h2,h3):has(>.ex-big){position:relative;padding-right:3rem;flex-wrap:wrap;min-height:40px}.practice-task>:is(h2,h3)>.ex-big{position:absolute;top:50%;right:0;margin:-20px 0 0}   /* at the right end of the task's heading */
 .ex-focus-body.no-pad>.ex-focus-pad{display:none}
 .ex-focus-pad{max-width:44rem;margin:1rem auto 0;padding-top:1rem;border-top:1px solid var(--line)}
 .ex-focus-pad .pad{margin:0}.pad>.pad-head{margin:0 0 .5rem}
@@ -2430,6 +2437,23 @@ main.home>.resume{margin:0 0 1rem}
   nav.toc.has-now.is-open>a:first-of-type{margin-top:.4rem}
   nav.toc.has-now.is-open{padding-bottom:.6rem;background-color:var(--bg);box-shadow:0 10px 24px rgba(20,23,30,.12);max-height:100dvh;overflow-y:auto}
   nav.toc.has-now .toc-label{max-width:none}
+}
+/* the same compact bar beside the tasks' side panel (teacher 2026-12-01): the reading column is then narrow, and the chips of
+   the last stages went under Kuuntele; one button "3/7 Tutki" opens the whole list, as on a phone */
+@media (min-width:1100px){
+  html.tasks-split nav.toc.has-now{flex-wrap:wrap;overflow-x:visible;row-gap:0;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:left bottom;background-size:calc(var(--p,0) * 100%) 3px}
+  html.tasks-split nav.toc.has-now>.toc-now{order:0;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;min-width:0;flex:0 1 auto;padding:0 .9rem 0 .7rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:700 var(--fs-ui) var(--sans);cursor:pointer}
+  html.tasks-split .toc-now-n{font-variant-numeric:tabular-nums;color:var(--accent-deep)}
+  html.tasks-split .toc-now-l{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  html.tasks-split nav.toc.has-now>.toc-now{max-width:calc(100% - 5.75rem)}   /* a long section name (an investigation's, an exam part's) is cut with an ellipsis; without the limit the button pushed Kuuntele onto a second row and the taller bar covered the heading it had scrolled to (check_layout at 360 px, 2026-11-11) */
+  html.tasks-split .toc-now::after{content:"";flex:none;width:.45rem;height:.45rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+  html.tasks-split .toc-now[aria-expanded=true]::after{transform:translateY(2px) rotate(-135deg)}
+  html.tasks-split nav.toc.has-now>.toc-tools{order:1;position:static;margin-right:0;padding-right:0;box-shadow:none;background:none}
+  html.tasks-split nav.toc.has-now>a{order:2;display:none;flex:1 0 100%;min-height:44px;border-radius:10px;font-size:var(--fs-ui)}
+  html.tasks-split nav.toc.has-now.is-open>a{display:flex}
+  html.tasks-split nav.toc.has-now.is-open>a:first-of-type{margin-top:.4rem}
+  html.tasks-split nav.toc.has-now.is-open{padding-bottom:.6rem;background-color:var(--bg);box-shadow:0 10px 24px rgba(20,23,30,.12);max-height:100dvh;overflow-y:auto}
+  html.tasks-split nav.toc.has-now .toc-label{max-width:none}
 }
 
 /* A theme on its own row over its tiles (teacher 2026-11-10, variant B of the module page comparison; cardgrid.py
