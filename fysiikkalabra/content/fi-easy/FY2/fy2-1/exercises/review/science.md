@@ -1,17 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: f691072fa880c66b
+VERDICT: PASS
+CONTENT-HASH: df73c75bc2bebbf9
 
 ## Blocking
-- content/fi-easy/FY2/fy2-1/exercises/solutions.md:226 (L3-02 Periaate) — A: "Jokaisessa pompussa pallon mekaaninen energia kasvaa tekijällä $0{,}80$" says that the energy grows, but every bounce makes it smaller ($E_n = 0{,}80\,E_{n-1}$, 5,00 → 4,00 → … J). This is the same error as in fi. — Write "Jokaisessa pompussa pallon mekaaninen energia pienenee: siitä jää $0{,}80$ eli neljä viidesosaa."
 
 ## Polish
-- solutions.md L3-04 c), last paragraph: "vähintään $70\,\text{PJ}$ … eli yli $190\,\text{PJ}$" mixes "vähintään" and "yli". Part c) itself says "yli $70\,\text{PJ}$", so use "yli" in both places.
-- solutions.md L3-01/L3-02 Periaate: "Systeemi on eristetty" is a condition the task never states. Name the system in the solution, as fi-easy's worked example does (C).
+- content/fi-easy/FY2/fy2-1/exercises/solutions.md:200 (L3-01 Periaate) — "Systeemi on eristetty" does not name the system. — Name it, e.g. "Pulkka, lapsi, mäki ja ilma muodostavat eristetyn systeemin" (C, not wrong).
 
 ## Checked
-- Hash f691072fa880c66b at the start and at the end.
-- Parity with fi, checked by a script: all ids are the same. Answer, unit and tolerance are identical for every numeric task: L3-01 900 J, L3-02 3,36 J, L3-04 39,2 %, each with tolerance 0,02. The only difference is the wording of the L3-03 text answer ("kolmasosaa"/"muuttuu"), which is fine. The numbers in every task text and in the L3-04 table rows are identical to fi. The numbers in the solutions of L3-01, L3-02 and L3-04 are identical to fi.
-- L3-01: my own model gives $E_\text{k,B} = 2400 - 1200 - 300 = 900\,\text{J}$. The equal-loss assumption and B at half height are stated in the task.
-- L3-02: $5{,}00 \cdot 0{,}8^5 = 1{,}638\,\text{J}$, so $n = 5$ and $E_\text{lämpö} = 3{,}36\,\text{J}$. The Kaava, the Sijoitus and the Perustelu are correct.
-- L3-04 c): the solution now presents the constant total as the task's assumption, and conservation only says that the replaced energy must come from another source. This fixes the audit finding. The Periaate agrees with it (unlike the en Principle). The limit is more than 70 PJ, and hydro and wind produce more than 190 PJ. Recomputed.
-- Scope stays within FY2 (no work, force or heat-capacity formulas).
+- Hash df73c75bc2bebbf9 at the start and at the end.
+- Round-1 Blocking fixed: solutions.md:226 L3-02 Periaate now says "muuttuu $0{,}80$-kertaiseksi (pienenee viidesosalla)". This matches the Kaava, the Sijoitus and the task. No "kasvaa tekijällä" is left.
+- Round-1 Polish: in L3-04 c), "yli $70\,\text{PJ}$ … yli $190\,\text{PJ}$" is now consistent. The L3-01 Vastaus is $9{,}0 \cdot 10^{2}\,\text{J}$.
+- L3-01, my own model: $E_\text{k,B} = 2400 - 1200 - 300 = 900\,\text{J}$. The task states the equal-loss assumption and B at half height.
+- L3-02: $5{,}00 \cdot 0{,}8^5 = 1{,}638\,\text{J}$, so $n = 5$ and $E_\text{lämpö} = 3{,}36\,\text{J}$. The Perustelu is correct.
+- L3-04: 39,2 %, 218 GJ, > 70 PJ and > 190 PJ. The task text and the Periaate present the constant total as an assumption, and conservation only as "the replaced energy must come from another source".
+- One script checked all 17 answers.py values against the fi-easy json: no mismatch. The L3 answers, units and tolerances are identical to fi.
+- Scope stays in FY2.

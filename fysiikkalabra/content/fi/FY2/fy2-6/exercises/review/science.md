@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c5e3f249e10f5fbe
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 5dde134fb0a96ca3 base 5b3ca4f
+CONTENT-HASH: ba30fa407900c815
 
 ## Blocking
 
 ## Polish
-- solutions.md L3-02 Järkevyys — "$4{,}7 : 1{,}7 \approx 2{,}8$" next to the answer $2{,}7$ is still open from my previous report; use $4{,}73 : 1{,}73 = 2{,}73$ (C).
-- solutions.md L3-05 Kaava — the emission factor is written "päästökerroin" in words while L2-07 uses $k$ for it and L3-05 uses $k$ for cost per MWh; one symbol per quantity within the set would be clearer (C).
-- Earlier item: L2-08 real fleet comparison (C) is still open.
+- solutions.md:446 L2-08 Järkevyys — "noin 1400:aa voimalaa … tuhansien voimaloiden suuruusluokkaa": 1400 is about a thousand, not thousands — "noin tuhannen voimalan suuruusluokkaa" (C, not in this diff).
 
 ## Checked
-- Hash c5e3f249e10f5fbe at the start and the end; only solutions.md changed since base 5b3ca4f (exercises.json and answers.py untouched).
-- Every rewritten Kaava starts from $E = P\,t$ (or $E = P_\text{ka} t$ with $P_\text{ka} = o\,P_\text{nim}$), the share definition, $m = kE$, or the power balance $P_\text{kulutus} = P_\text{ydin} + P_\text{tuuli} + P_\text{muut}$, and combines symbolically before substitution; each step is algebraically right.
-- L3-02: the new derivation $E_\text{ydin}/E_\text{tuuli} = o_\text{ydin}/o_\text{tuuli}$ correctly cancels $P_\text{nim}$ and $t$ (same nominal power and year).
-- L3-03: equal annual energies $o_\text{a} P_\text{a} t = o_\text{O} P_\text{O} t$ is the task's condition and is stated as such; the Järkevyys keeps the point that equal annual energy does not replace power at every moment.
-- L3-01, L3-04: the instantaneous power balance (production = consumption at every moment) is the right grid model for FY2.
-- Recomputed every numeric answer in one script with my own formulas: 26,4 %; 70,1 GWh; 2,80 million; 23 percentage points (2,2 % → 25 %); 1,616 Mt; 7,14 GW; 2,73; 13,1 GW; 489,6 GWh; 16,6 €/MWh, plus the rest of the set: all agree with answers.py and exercises.json within tolerance, units unchanged.
-- The md-paragraph splits (L1-06, L1-07, L1-08, L2-05, L2-07, L3-03, L3-04, L3-05) move no number and change no claim.
+- Hash ba30fa407900c815 identical at start and end.
+- Recomputed in one script with my own formulas: L2-02 t = E/P = 14·10⁹ kWh : 1,6·10⁶ kW = 8750 h → 8800 h (two figures, from 14 TWh and 1,6 GW); stored 8800 and answers.py round(…, -2) = 8800 agree; ±2 % still accepts the unrounded 8750 (0,57 % off).
+- L2-02 solution (unchanged) already shows 8750 h → 8800 h with the two-figure reason, and its check against the 8760 h year is right.
+- L3-02 check: 0,90 · 600 MW · 8760 h = 4,73 TWh, 0,33 · 600 MW · 8760 h = 1,73 TWh, ratio 2,727 → 2,7; the check now lands on the answer (my earlier polish item closed).
+- L2-09 (was L1-09), content unchanged: 0,33 · 3000 kW · 8760 h : 5000 kWh = 1734 → nearest option 2000, exactly one correct; distractors 2 (MWh slip, 1,7), 200 (3,3 % slip, 173) and 5000 (rated power, 5256) and their feedback right.
+- L2-10 (was L1-10), content unchanged: m = Pt/H = 2,0 MW · 3600 s : 10 MJ/kg = 720 kg; answers.py agrees.
+- The level move fits the level definitions: both need two steps or a conversion (kW·h → kWh → houses; MW·h → MJ with a table look-up). Counts now 8/10/5 = 23, above the 5/4/3 and 20 minimums; every id's prefix matches its level array; no L1-09/L1-10 left in exercises.json, solutions.md or answers.py.
+- Every numeric answer in exercises.json lies within its tolerance of answers.py; answers.py has no key without an exercise.
