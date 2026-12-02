@@ -138,6 +138,17 @@ A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}
 ```
 missä $A_0$ on aktiivisuus hetkellä $t = 0$. Samoin pienenee hajoamattoman aineen massa, koska se on verrannollinen ytimien määrään.
 
+### Aika hajoamislaista
+Jos tiedetään, kuinka suuri osa ytimistä on jäljellä, ja halutaan kulunut aika, eksponentti $t/T_{1/2}$ täytyy saada pois potenssista. Se onnistuu ottamalla yhtälön molemmilta puolilta luonnollinen logaritmi $\ln$, koska $\ln(a^b) = b\ln a$. Lähtökohtana on $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$, joka jaetaan ensin luvulla $N_0$:
+```latex
+\begin{aligned}
+\frac{N}{N_0} &= \left(\frac{1}{2}\right)^{t/T_{1/2}} \\
+\ln\frac{N}{N_0} &= \frac{t}{T_{1/2}}\ln\frac{1}{2} = -\frac{t}{T_{1/2}}\ln 2 \\
+t &= T_{1/2}\,\frac{\ln(N_0/N)}{\ln 2}
+\end{aligned}
+```
+Sama kaava toimii aktiivisuudelle, kun $N_0/N$ korvataan suhteella $A_0/A$, ja massalle suhteella $m_0/m$. Kun aika ratkaistaan tällä kaavalla, $T_{1/2}$ ja $t$ ovat samassa yksikössä, ja suhteen $N_0/N$ on oltava suurempi kuin $1$.
+
 ```pysahdy
 Aineen B puoliintumisaika on kaksinkertainen aineen A puoliintumisaikaan verrattuna. Kumman hajoamisvakio on suurempi, ja kuinka monta kertaa suurempi?
 ---
