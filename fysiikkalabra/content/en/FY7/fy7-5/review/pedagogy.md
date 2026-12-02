@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e749bb3a8e234fac
+CONTENT-HASH: 6f06a00f3e849f28
 ## Blocking
 (none)
 ## Polish
 (none)
 ## Checked
-- inquiry.json transfer-task solution, Reasonableness block: the swept-area rate is now written with its unit, 0.50 m · 4.0 m/s = 2.0 m²/s. The old text gave 2.0 m², which is the wrong unit for a rate. The next step, 0.25 T · 2.0 m²/s = 0.50 Wb/s = 0.50 V, now follows unit by unit, and the same value follows from e = vBl.
-- The answer 0.50 V and the rest of the solution are unchanged and keep the seven-step form.
-- Picture files and lesson.md figures: teacher-approved, not judged.
-- Hash re-run at the end with --lang en: unchanged (e749bb3a8e234fac).
+- Lesson text, "A change produces a voltage": the new sentences (a voltage is induced when the flux through each turn changes; turning the coil changes the flux while B stays constant) tie the cause to flux, not to the field. This repairs a misconception, and the page keeps its form.
+- "Always positive or zero": zero when the flux is constant, and positive also when it decreases. This fits the zero-voltage stage of the simulation and the inquiry.
+- Inquiry: "magnetic flux ... does not then change" and "moves in a straight line without turning, completely inside a uniform field" are now precise. Turning would change the flux, so the distractor is not ambiguous. Its feedback still repairs the misconception.
+- Moving rod: e replaced by |q| in the force, the balance, the explain model and the criteria. This is correct for any charge and still observable. The new criteria are consistent with the model answer. The perpendicularity condition in the summary matches the formula's conditions.
+- Units written as $(\text{T})$ and $(\text{m}^2)$: formatting only.
+- Figures and picture files: teacher-approved, not judged. Hash re-run at the end: unchanged.
