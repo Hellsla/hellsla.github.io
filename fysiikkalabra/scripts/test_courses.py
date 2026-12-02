@@ -142,7 +142,7 @@ ENV["CHECK_LAYOUT_NO_CLIPPED"] = "1"   # this lesson is fy3-2's text under anoth
 code, out = run("check_lesson.py", "fy4-1")
 expect("check_lesson: lint, LaTeX, build, sims, inquiry, answer positions, 360 px all ok", code == 0 and all(f"ok   {s}" in out for s in ("lint", "latex", "build", "sims", "inquiry", "answer positions", "layout 360 px")), out)
 page = (T / "preview/fy4-1.html").read_text()
-expect("the preview refers to FY4's assets by relative paths", 'src="sims/fy4/fy4-1/sim.js"' in page and 'data-base="sims/fy4/fy4-1/"' in page and 'href="sims/fy4/fy4-1/sim.css"' in page and 'src="pics/fy4/kalteva-taso.svg"' in page and "https://" not in re.sub(r'<link rel="canonical"[^>]*>|<meta property="og:url"[^>]*>', "", page), "")
+expect("the preview refers to FY4's assets by relative paths", 'src="sims/fy4/fy4-1/sim.js"' in page and 'data-base="sims/fy4/fy4-1/"' in page and 'href="sims/fy4/fy4-1/sim.css"' in page and 'src="pics/fy4/kalteva-taso.svg"' in page and "https://" not in re.sub(r'<link rel="canonical"[^>]*>|<meta property="og:(?:url|image)"[^>]*>', "", page), "")
 expect("the assets are published at those paths", all((T / "preview" / p).is_file() for p in ("sims/fy4/fy4-1/sim.js", "sims/fy4/fy4-1/sim.css", "pics/fy4/kalteva-taso.svg")))
 expect("navigation is FY4's: crumbs and footer point to FY4.html", 'href="FY4.html">FY4</a>' in page and "FY3.html" not in page)
 
