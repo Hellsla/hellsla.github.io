@@ -721,6 +721,13 @@ STUDY_AI = ["draw", "hint", "graph", "explain", "recall"]                       
 STUDY_FEEDBACK = ["hint", "errors", "retry", "graph"]                                     # lang guide.feedback in this order
 
 
+# On a phone (a window under 40rem, the width where the tips go to one column) the groups of tips start closed, so the headings come
+# first; a link to a group (#jumissa, #tekoaly) opens it. Without scripts they stay open.
+STUDY_GROUPS_JS = ("<script>(function(){if(!window.matchMedia||!matchMedia('(max-width:40rem)').matches)return;"
+                   "var g=document.querySelectorAll('details.study-group'),h=location.hash.slice(1);"
+                   "for(var i=0;i<g.length;i++)if(g[i].id!==h)g[i].open=false;})()</script>")
+
+
 def study_icon(name, cls="study-icon"):
     return (f'<svg class="{cls}" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">'
             f'<path d="{STUDY_ICONS[name]}"/></svg>')
@@ -735,12 +742,19 @@ def study_guide():
     so that it holds for any teacher) and the self-assessment the chapters have. No promise of a step or a feature the
     chapters lack (lesson.html, inquiry stages)."""
     g = lambda k: T("guide." + k)
-    def items(cls, icons, key):
-        return f'<ul class="{cls}">' + "".join(f'<li>{study_icon(ic)}<div><h3>{esc(t["title"])}</h3><p>{esc(t["text"])}</p></div></li>'
+    def items(cls, icons, key, h="h3"):
+        return f'<ul class="{cls}">' + "".join(f'<li>{study_icon(ic)}<div><{h}>{esc(t["title"])}</{h}><p>{esc(t["text"])}</p></div></li>'
                                               for ic, t in zip(icons, g(key))) + '</ul>'
     steps = "".join(f'<li>{study_icon(ic)}<span class="path-no"><span class="visually-hidden">{esc(g("stage_no"))} </span>{no}</span>'
                     f'<h3>{esc(s["title"])}</h3><p>{esc(s["text"])}</p></li>'
                     for (ic, no), s in zip(STUDY_STEPS, g("steps")))
+    def group(gid, head, icons, key):
+        """A group of the study tips as a card of its own (teacher 2026-12-02: "quite a lot of text and no space in between When you
+        are stuck and If you use AI"): its heading (h3, the group's level) is the summary of a <details>, its items one level
+        under it (h4). Open in the markup, so without scripts everything shows; on a phone the script below closes the groups
+        and the headings come first. No new text: the heading is the lang file's own."""
+        return (f'<details class="study-group" id="{gid}" open><summary><h3 class="study-sub">{esc(g(head))}</h3></summary>'
+                f'{items("study-tips study-help", icons, key, "h4")}</details>')
     list_ = lambda key: "<ul>" + "".join(f"<li>{esc(x)}</li>" for x in g(key)) + "</ul>"
     return (f'<section class="study-intro" id="{STUDY_ID}" aria-labelledby="h-study"><h1 id="h-study">{esc(g("title"))}</h1><p class="lead">{esc(g("lead"))}</p></section>'
             f'<section class="study-sec" id="polku" aria-labelledby="h-path"><h2 id="h-path">{esc(g("path_h"))}</h2>'
@@ -753,8 +767,8 @@ def study_guide():
             + (f'<p class="study-more"><a href="{FORMULA_PAGE}">{esc(T("kaavat.link"))}</a></p>' if FORMULA_PAGE else "")
             + (f'<p class="study-more"><a href="{SIM_PAGE}">{esc(T("simulaatiot.link"))}</a></p>' if SIM_PAGE else "")
             + f'{items("study-tips", STUDY_TIPS, "tips")}'
-            f'<h3 class="study-sub" id="jumissa">{esc(g("help_h"))}</h3>{items("study-tips study-help", STUDY_HELP, "help")}'
-            f'<h3 class="study-sub" id="tekoaly">{esc(g("ai_h"))}</h3>{items("study-tips study-help", STUDY_AI, "ai")}</section>'
+            + group("jumissa", "help_h", STUDY_HELP, "help") + group("tekoaly", "ai_h", STUDY_AI, "ai")
+            + STUDY_GROUPS_JS + '</section>'
             f'<section class="study-sec" id="palaute" aria-labelledby="h-feedback"><h2 id="h-feedback">{esc(g("feedback_h"))}</h2>'
             f'<p class="section-lead">{esc(g("feedback_lead"))}</p>'
             f'<div class="study-two"><div><h3>{esc(g("fb_h"))}</h3><p>{esc(g("fb_text"))}</p>'
@@ -1869,9 +1883,26 @@ _ver = {f: hashlib.sha256((SITE / f).read_bytes()).hexdigest()[:8] for f in SHAR
 if os.environ.get("FL_SW_KILL") == "1": (SITE / "sw.js").write_text((TPL / "sw-kill.js").read_text())
 else: (SITE / "sw.js").write_text((TPL / "sw.js").read_text().replace("__FL_BUILD__", hashlib.sha256("".join(sorted(_ver.values())).encode()).hexdigest()[:12]))
 _ref = re.compile(r'((?:href|src)="(?:\.\./)*)(' + "|".join(re.escape(f) for f in _ver) + r')(?:\?v=[0-9a-f]*)?"')
+def share_meta(html, rel):
+    """Share preview (teacher 2026-12-02): og:image with its size and alt text and twitter:card on every page, and the front pages' og:url and
+    canonical as the folder (https://ruukkilab.fi/, not .../index.html). The image is the one of the page's language (scripts/jakokuva.py)."""
+    m = re.search(r'<meta property="og:url" content="([^"]*)">', html)
+    if not m or 'property="og:image"' in html: return html
+    lang = "en" if re.search(r'<html[^>]*\blang="en"', html[:400]) else "fi"
+    site = json.loads((ROOT / "lang" / (("fi-easy" if rel.parts[0] == "fi-easy" else lang) + ".json")).read_text())["site"]
+    img = f'{BASE_URL}brand/ruukkilabra-jakokuva-{lang}.png'
+    tags = (f'\n<meta property="og:image" content="{img}">\n<meta property="og:image:type" content="image/png">\n<meta property="og:image:width" content="1200">\n'
+            f'<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="{esc(site["name"] + ": " + site["home_title"])}">\n<meta name="twitter:card" content="summary_large_image">')
+    html = html.replace(m.group(0), m.group(0) + tags, 1)
+    if rel.name == "index.html":
+        short = m.group(1)[:-len("index.html")]
+        html = html.replace(f'content="{m.group(1)}"', f'content="{short}"', 1).replace(f'rel="canonical" href="{m.group(1)}"', f'rel="canonical" href="{short}"', 1)
+    return html
+
+
 for _page in SITE.rglob("*.html"):
     if "vendor" in _page.relative_to(SITE).parts: continue
-    _old = _page.read_text(); _new = _ref.sub(lambda m: f'{m[1]}{m[2]}?v={_ver[m[2]]}"', _old)
+    _old = _page.read_text(); _new = share_meta(_ref.sub(lambda m: f'{m[1]}{m[2]}?v={_ver[m[2]]}"', _old), _page.relative_to(SITE))
     if _page.parent == SITE and (SITE / "audio" / "fi" / f"{_page.stem}.json").is_file():   # recorded read-aloud (readaloud.js "audio"): only a page that has recordings asks for them
         _new = _new.replace('<script id="fl-strings" type="application/json">{"js"', f'<script id="fl-strings" type="application/json">{{"audio": "{_page.stem}", "js"', 1)
     if "<table" in _new: _new = tablefit.fit(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # no table scrolls sideways (2026-11-08)
