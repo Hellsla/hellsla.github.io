@@ -1,17 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: c1d8f7b549f3daa7
+CONTENT-HASH: 72129cac0a084efb
+
+This is a round 2 delta review of the `hints` in `sovella/tasks.json`. I judged them against each part's rubric, answer and `sovella/solutions.md`.
 
 ## Blocking
-None.
+
+None. The three round 1 findings are resolved:
+- s3 a, hint 2: it now says to fit a line between the points and to check whether it passes through the origin. It no longer points to the vertical axis. This agrees with rubric criterion 3 (the line is not forced through the origin) and with the horizontal-axis intercept used in c.
+- s3 b, hint 2: it now gives the solution's energy balance $(P - P_\text{h})\,t = r\,\Delta m$, so the slope is $t/r$. This is the same model as rubric criterion 2, not the one-point model that d criticises.
+- s6 d, hint 2: it now asks which object can give energy to the air at a high power for the whole descent. It no longer implies that the brake discs give no energy to the air, so it agrees with c (about $40\,\%$ goes to the air) and with the rubric.
 
 ## Polish
-- unit.md, Lämpötasapaino: "Jos ei riitä, jäätä jää jäljelle ja lämpötila on tasan 0 °C" does not hold when very cold ice freezes all of the water. Then only ice is left and the final temperature is below 0 °C. Suggest: "…tai kaiken veden, jolloin lopputila on alle 0 °C". This is unchanged from round 2.
-- s6 b Järkevyys: "noin 150 °C:seen" assumes a starting temperature of about 20 °C that the text never states. The sentence also says "jarruihin" where it means the discs. This is unchanged from round 2.
-- s6 d: engine braking is put down to "moottorin kitka" alone. Pumping and compression work on the gas should be named too, with a Hyväksytään myös line for it. This is unchanged from round 2.
-- Notation: lt-6 and masto write ΔL and L₀, but the unit text writes l₀ and Δl. This is unchanged from round 2.
+
+1. s3 b, hint 1 (fi). "Kuumennin tuottaa energiaa, jonka vesi ottaa höyrystyessään" still suggests that all of the heater energy goes into vaporisation. Hint 2 now corrects this, so it is not an error. Suggested text: "Kuumentimen energiasta suurin osa höyrystää vettä. Mikä kuvaajan ominaisuus kertoo, kuinka paljon enemmän vettä höyrystyy, kun teho kasvaa?"
 
 ## Checked
-- Round-3 change, s8 c (model answer and criterion 3). The argument is physically correct. A final temperature below 0 °C would need all of the water to freeze. That would release at least 20,1 + 66,8 = 86,9 kJ, but ice starting at −12 °C can absorb less than 3,78 kJ while it stays below 0 °C. The text gives a shorter version of the same argument: cooling the water to 0 °C alone (20,1 kJ) already exceeds 3,78 kJ, so the ice reaches 0 °C and liquid water remains. This argument is sufficient. It no longer relies on the claim that the water "only gives energy". Criterion 3 asks only what the model answer shows, and it uses only the results of parts a and b, as the task tells the student to. The model answer, criteria 1–4, hints 2–3, the part d principle and the Yleisiä virheitä list all agree: the final state is 0 °C with ice left. The points add up: 1 + 1 + 1 + 1 = 4.
-- I wrote one script that recomputes every answer from the task text with my own formulas and printed it beside answers.py. All values agree: s1 21,88 GJ and 17,37 h; s2 81,6 K, 1,667 kW and 35,8 %; s3 least squares r = 2,263 MJ/kg, P_h = 68,9 W, single run 2,542 MJ/kg; s5 370,8 and 333,0 kJ/kg; s6 31,5 K, 133,7 K, 40,2 % and 7,52 kW; s7 900 J/(kg·K) and 360 s; s8 53,88 kJ, 20,11 kJ and 0,1011 kg.
-- The unit text, inquiry and figures are unchanged since my round-2 PASS (git diff b7184d86b8 touches only s8 c in the fi files). My round-2 checks of the inquiry numbers, the choice keys and the kayra/hero figure values still hold.
-- The unit hash was c1d8f7b549f3daa7 at the start and at the end of the review.
+
+- I recomputed s3 with a least-squares fit: the slope is $0.1326\,\text{g/W}$, the intercept is $-9.1\,\text{g}$, the horizontal-axis intercept is $69\,\text{W}$, $r = 2.26\,\text{MJ/kg}$, and the one-point result is $12$–$13\,\%$ too high. These agree with the answers and the rubric's accepted ranges. No hint states a part's final answer.
+- s6 a–d: the $0.85$ share, the conversions $h = 250\,\text{m}$ and $s = 4.0\,\text{km}$, and the energy chain are unchanged from round 1 and correct.
+- The symbols match the solutions: $P_\text{h}$, $c\,m_\text{l}$, $Q_\text{jarrut}$. Numbers with units are in LaTeX with a decimal comma. The physics is the same as in the fi hints.
+- I ran the hash at the start and at the end, and it was the same both times.

@@ -1,33 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 35a78b202b36cb2e
+CONTENT-HASH: ba0b55a56adb058e
 
-Full review, round 3 (fi-easy). Files: unit.json, unit.md, inquiry.json, teacher.md, and the sovella tasks.json, solutions.md and answers.py. The only change since round 2 (c539350356fef895, PASS) is in commit b7184d86b8: the s8 c model answer and its rubric criterion 3.
+This is a round 2 delta review of the `hints` in `sovella/tasks.json`. I judged them against each part's rubric, answer and `sovella/solutions.md`.
 
 ## Blocking
 
-None.
+None. The three round 1 findings are resolved:
+- s3 a, hint 2: it now says to fit a line between the points and to check whether it passes through the origin. It no longer points to the vertical axis. This agrees with rubric criterion 3 (the line is not forced through the origin) and with the horizontal-axis intercept used in c.
+- s3 b, hint 2: it now gives the solution's energy balance $(P - P_\text{h})\,t = r\,\Delta m$, so the slope is $t/r$. This is the same model as rubric criterion 2, not the one-point model that d criticises.
+- s6 d, hint 2: it now asks which object can give energy to the air at a high power for the whole descent. It no longer implies that the brake discs give no energy to the air, so it agrees with c (about $40\,\%$ goes to the air) and with the rubric.
 
 ## Polish
 
-1. s8 c model answer: "… tarvittava $3{,}78\,\text{kJ}$, Siksi jää …" has a comma where a full stop should be. This is a typo only.
-2. These items are carried from round 2 and are still open:
-   - s6 d: engine braking is put down to friction alone. Adding "ja ilman pumppaaminen" would be more accurate. This is a level-C simplification.
-   - unit.json *lämpötasapaino*: add "eristetyssä systeemissä".
-   - s3 b hint 1: it suggests that all of the heater energy goes into vaporisation.
+1. s3 b, hint 1 (fi-easy). "Kuumennin tuottaa energiaa, jonka vesi ottaa höyrystyessään" still suggests that all of the heater energy goes into vaporisation. Hint 2 corrects this, so it is not an error. Suggested text: "Suurin osa kuumentimen energiasta höyrystää vettä. Mikä kuvaajan ominaisuus kertoo, kuinka paljon enemmän vettä höyrystyy, kun teho kasvaa?"
 
 ## Checked
 
-- The hash was 35a78b202b36cb2e at the start and at the end.
-- **The new s8 c argument is correct (A/B: none).**
-  - Water and ice can be in equilibrium together only at 0 °C. A final temperature below 0 °C would mean that all of the water had frozen.
-  - The model answer rules this out correctly. The water gives 20.1 kJ as it cools to 0 °C. That is more than the 3.78 kJ the ice needs to warm to 0 °C. So the ice reaches 0 °C before the water could start to freeze, and liquid water is left.
-  - For comparison, freezing all of the water would release 20.1 + 66.8 = 86.9 kJ. Without melting, 20.1 kJ alone would take the ice to about +52 °C. Both show that the conclusion has a wide margin.
-- **Criterion 3 matches the model answer and asks only what the task gives.** It is worth 1 point, and part c still adds up to 1+1+1+1 = 4. The other criteria and the hints agree with the new wording. "Osan vedestä pitäisi jäätyä" was weaker than the new wording and has been replaced.
-- **s8 numbers.** I recomputed them in one script with my own formulas and compared them side by side with answers.py:
-  - a: Q1 = 3.78 kJ, Q2 = 50.1 kJ, total 53.88 kJ
-  - b: 20.112 kJ
-  - d: 0.0489 kg melted and 0.1011 kg left; the mistake value is 0.0898 kg
-  - Järkevyys: 33 % of the ice melted and the water gave 37 % of the energy needed. The text's reasoning for the difference is right.
-  - All of these agree.
-- **All other answers.py values are unchanged from round 2**, where every one was recomputed independently: s1 21.88 GJ and 17.37 h; s2 81.6 K, 1.67 kW, 35.8 % and 33.5 kg; s3 2.263/2.256 MJ/kg and 68.9/69.9 W; s4 3.06 MJ; s5 370.8 and 333.0 kJ/kg; s6 31.5 K, 133.7 K, 40.2 %, 240 s and 7.5 kW; s7 0.222 K/s, 900 J/(kg·K), 360 s and 358 s. The other texts, the inquiry, the figures and the rubrics have no changes, so the round 2 findings hold.
-- **Every condition is still stated:** Q = cmΔT without a phase change, phase changes, expansion, P = UAΔT and ΔU = Q + W. There is no "lämmöksi" phrasing. The scope is FY3 plus FY2 and FY4 energy.
+- I recomputed s3 with a least-squares fit: the slope is $0.1326\,\text{g/W}$, the intercept is $-9.1\,\text{g}$, the horizontal-axis intercept is $69\,\text{W}$, $r = 2.26\,\text{MJ/kg}$, and the one-point result is $12$–$13\,\%$ too high. These agree with the answers and the rubric's accepted ranges. No hint states a part's final answer.
+- s6 a–d: the $0.85$ share, the conversions $h = 250\,\text{m}$ and $s = 4.0\,\text{km}$, and the energy chain are unchanged from round 1 and correct.
+- The symbols match the solutions: $P_\text{h}$, $c\,m_\text{l}$, $Q_\text{jarrut}$. Numbers with units are in LaTeX with a decimal comma. The physics is the same as in the fi hints.
+- I ran the hash at the start and at the end, and it was the same both times.

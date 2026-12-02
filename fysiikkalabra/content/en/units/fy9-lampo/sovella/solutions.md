@@ -295,7 +295,7 @@ s &= \dfrac{21\,537\,\text{J} - 1890\,\text{J} - 2996\,\text{J}}{0.0500\,\text{k
 &= 333\,\text{kJ/kg}
 \end{aligned}
 $$
-**Answer:** $333\,\text{kJ/kg}$, three significant figures like the measurements. The group's conclusion does not hold: the corrected result agrees with the table value $334\,\text{kJ/kg}$, and the difference came from a wrong assumption, not from the table. Nor does the cup explain the difference. The cup cools with the water to $14.3\,{}^\circ\text{C}$ and gives energy to the ice. When the group leaves the cup out, the energy counted for the ice is too small, so the group's result is too small, not too large. The cup therefore cannot explain a result that is too large. Its heat capacity is also only a few $\text{J/K}$, and the corrected value already agrees with the table.
+**Answer:** $333\,\text{kJ/kg}$, three significant figures like the measurements. The group's conclusion does not hold: the corrected result agrees with the table value $334\,\text{kJ/kg}$, and the difference came from a wrong assumption, not from the table. Nor does the cup explain the difference. If the cup took heat, the group's formula would also credit that to the ice, and the result would indeed be too large, but the difference $1890\,\text{J}$ would require a heat capacity of about $1890\,\text{J} : 25.7\,\text{K} \approx 73.5\,\text{J/K}$ for the cup. The heat capacity of a polystyrene cup of a few grams is only a few $\text{J/K}$, and the corrected value already agrees with the table.
 **Reasonableness:** The warming of the ice takes $1890\,\text{J}$, only about $9\,\%$ of the heat released by the water, but divided by the small mass of ice it is $38\,\text{kJ/kg}$, exactly the difference of the results $371 - 333$. The corrected value differs from the table by less than one per cent, which is within the precision of the measurements.
 
 ### c)
@@ -306,7 +306,7 @@ $$
 ### Yleisiä virheitä
 - The warming of the meltwater from $0\,{}^\circ\text{C}$ to the final temperature is forgotten, which gives about $431\,\text{kJ/kg}$ in part a.
 - In part b the specific heat capacity of water is used for the warming of the ice.
-- The cup is accepted as the explanation although it cools with the water and gives energy to the ice: leaving it out would make the group's result smaller, so it cannot explain a result that is too large.
+- The cup is accepted as the explanation without estimating how large its heat capacity would have to be: the heat capacity of a polystyrene cup is too small to explain the difference of $38\,\text{kJ/kg}$.
 - In part c only "a more accurate thermometer" is suggested, without saying which error it affects.
 
 ### Hyväksytään myös
@@ -338,7 +338,7 @@ $$ and $85\,\% = 0.85$.
 **Conversions:** $4.0\,\text{km} = 4.0 \cdot 1000\,\text{m} = 4000\,\text{m}$.
 **Substitution:** $mgh = 1600\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 250\,\text{m} = 3\,924\,000\,\text{J}$, $Fs = 450\,\text{N} \cdot 4000\,\text{m} = 1\,800\,000\,\text{J}$ and $\Delta T = \dfrac{0.85 \cdot 2\,124\,000\,\text{J}}{13\,500\,\tfrac{\text{J}}{\text{K}}} = \dfrac{1\,805\,400\,\text{J}}{13\,500\,\tfrac{\text{J}}{\text{K}}} = 133.7\,\text{K}$
 **Answer:** about $1.3 \cdot 10^{2}\,\text{K}$, that is $130\,\text{K}$, two significant figures like the distance $4.0\,\text{km}$.
-**Reasonableness:** The downhill releases about four times more energy to the brakes than one stop from $90\,\text{km/h}$ ($1.81\,\text{MJ}$ and $0.43\,\text{MJ}$), so the rise is about four times larger. Without cooling the discs would heat to about $150\,{}^\circ\text{C}$, which is possible: brake discs often reach several hundred degrees in driving.
+**Reasonableness:** The downhill releases about four times more energy to the brakes than one stop from $90\,\text{km/h}$ ($1.81\,\text{MJ}$ and $0.43\,\text{MJ}$), so the rise is about four times larger. Without cooling the discs would heat to about $150\,{}^\circ\text{C}$, which is possible but already near the upper end of the normal operating range of an ordinary brake.
 
 ### c)
 **Given:** the energy reaching the discs in part b $Q = 1.805\,\text{MJ}$; the temperature of the discs rose by $80\,\text{K}$; $c\,m_\text{discs} = 13\,500\,\text{J/K}$
@@ -455,70 +455,76 @@ $$
 ## fy9-lampo-s8
 
 ### a)
-**Given:** $m_\text{i} = 0.150\,\text{kg}$, $\Delta T_\text{i} = 0\,{}^\circ\text{C} - (-12.0\,{}^\circ\text{C}) = 12.0\,\text{K}$, $c_\text{i} = 2100\,\text{J/(kg}\cdot\text{K)}$, $s = 334\,\text{kJ/kg}$
-**Find:** the energy $Q$ needed to warm the ice to $0\,{}^\circ\text{C}$ and to melt all of it
-**Principle:** The ice starts below freezing, so its temperature rises first ($Q = cm\Delta T$, chapter *Heating and cooling of a substance*). Only when the ice is at $0\,{}^\circ\text{C}$ does the energy transferred melt it ($Q = sm$, chapter *Changes of state*). The total energy is the sum.
-**Formula:** $Q = c_\text{i} m_\text{i}\,\Delta T_\text{i} + s\,m_\text{i}$
-**Conversions:** $334\,\text{kJ/kg} = 334\,000\,\text{J/kg}$; the results are given in kilojoules.
+**Given:** $m = 0.60\,\text{kg}$; the first part of the graph runs from $(0\,\text{kJ};\ -16\,{}^\circ\text{C})$ to $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$
+**Find:** the specific heat capacity $c$ of ice
+**Principle:** When the temperature changes and the state does not, the energy transferred is $Q = cm\Delta T$ (chapter *Heating and cooling of a substance*). In the first part of the graph the ice warms from below freezing to $0\,{}^\circ\text{C}$.
+**Reading the graph:** The end points of the first part are far apart: $(0\,\text{kJ};\ -16\,{}^\circ\text{C})$ and $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$. From them $Q = 20\,\text{kJ}$ and $\Delta T = 0\,{}^\circ\text{C} - (-16\,{}^\circ\text{C}) = 16\,\text{K}$.
+**Formula:** $Q = cm\Delta T$, so $c = \dfrac{Q}{m\,\Delta T}$
+**Conversions:** $20\,\text{kJ} = 20 \cdot 1000\,\text{J} = 20\,000\,\text{J}$.
 **Substitution:** $$
 \begin{aligned}
-Q &= 2100\,\text{J/(kg}\cdot\text{K)} \cdot 0.150\,\text{kg} \cdot 12.0\,\text{K} + 334\,000\,\text{J/kg} \cdot 0.150\,\text{kg} \\
-&= 3780\,\text{J} + 50\,100\,\text{J} \\
-&= 53\,880\,\text{J} \\
-&\approx 53.9\,\text{kJ}
+c &= \dfrac{20\,000\,\text{J}}{0.60\,\text{kg} \cdot 16\,\text{K}} \\
+&= \dfrac{20\,000\,\text{J}}{9.6\,\text{kg} \cdot \text{K}} \\
+&\approx 2083\,\text{J/(kg}\cdot\text{K)}
 \end{aligned}
 $$
-**Answer:** $Q \approx 53.9\,\text{kJ}$, three significant figures like the data.
-**Reasonableness:** Melting the ice ($50.1\,\text{kJ}$) takes more than ten times the energy needed to warm it ($3.78\,\text{kJ}$), although the temperature does not change: melting is the energy-hungry stage.
+**Answer:** $c \approx 2.1 \cdot 10^{3}\,\text{J/(kg}\cdot\text{K)}$, two significant figures like the values read.
+**Reasonableness:** The result equals the table value $2.1\,\text{kJ/(kg}\cdot\text{K)}$ and is about half of the value of water, $4.18\,\text{kJ/(kg}\cdot\text{K)}$, as is known for ice.
 
 ### b)
-**Given:** $m_\text{w} = 0.200\,\text{kg}$, $\Delta T_\text{w} = 24.0\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 24.0\,\text{K}$, $c_\text{w} = 4190\,\text{J/(kg}\cdot\text{K)}$
-**Find:** the energy $Q_\text{w}$ that the water can give out at most
-**Principle:** While some ice is left, the water cannot cool below $0\,{}^\circ\text{C}$, so the energy it can give out is at most the energy released when it cools to $0\,{}^\circ\text{C}$ ($Q = cm\Delta T$, chapter *Thermal balance during a change of state*).
-**Formula:** $Q_\text{w} = c_\text{w} m_\text{w}\,\Delta T_\text{w}$
-**Conversions:** None needed; the result is converted to kilojoules at the end.
+**Given:** $m = 0.60\,\text{kg}$; the flat part of the graph starts at $Q = 20\,\text{kJ}$ and ends at $Q = 220\,\text{kJ}$, temperature $0\,{}^\circ\text{C}$
+**Find:** the specific latent heat of fusion $s$ of ice
+**Principle:** When the temperature stays constant and energy is still transferred, the energy does not raise the temperature but changes the state: it melts the ice. The energy needed for melting is $Q = sm$ (chapter *Changes of state*).
+**Reading the graph:** The end points of the flat part are far apart, so $Q_1 = 20\,\text{kJ}$ and $Q_2 = 220\,\text{kJ}$ are read from them. Melting takes $Q_\text{m} = Q_2 - Q_1 = 200\,\text{kJ}$.
+**Formula:** $Q_\text{m} = sm$, so $s = \dfrac{Q_\text{m}}{m}$
+**Conversions:** Not needed, because the answer is wanted in $\text{kJ/kg}$.
 **Substitution:** $$
 \begin{aligned}
-Q_\text{w} &= 4190\,\text{J/(kg}\cdot\text{K)} \cdot 0.200\,\text{kg} \cdot 24.0\,\text{K} \\
-&= 20\,112\,\text{J} \\
-&\approx 20.1\,\text{kJ}
+s &= \dfrac{200\,\text{kJ}}{0.60\,\text{kg}} \\
+&\approx 333\,\text{kJ/kg}
 \end{aligned}
 $$
-**Answer:** $Q_\text{w} \approx 20.1\,\text{kJ}$, three significant figures.
-**Reasonableness:** The same energy would raise the temperature of all the water by only $24\,\text{K}$, and it is clearly less than the $53.9\,\text{kJ}$ needed to melt all the ice.
+**Answer:** $s \approx 3.3 \cdot 10^{2}\,\text{kJ/kg}$, two significant figures. The table value is $334\,\text{kJ/kg}$, so the result is the same to two significant figures.
+**Reasonableness:** Melting takes $200\,\text{kJ}$, ten times the $20\,\text{kJ}$ used for warming the ice, although the temperature does not change: melting needs a lot of energy. $333\,\text{kJ/kg}$ corresponds to warming water by about $80\,\text{K}$.
 
 ### c)
-**Find:** the temperature of the final state and whether any ice is left
-**Principle:** Energy is conserved: the energy given out by the water goes to warming and melting the ice. The most the water can give out ($Q_\text{w}$) is compared with what each stage needs.
-**Model answer:** The water can give out at most $20.1\,\text{kJ}$ (part b), but warming and melting all the ice needs $53.9\,\text{kJ}$ (part a). So not all the ice melts. Warming the ice to $0\,{}^\circ\text{C}$ takes only $3.78\,\text{kJ}$, which is possible, and the rest of the energy melts part of the ice. The final state holds both ice and water. Ice and water together are in balance at $0\,{}^\circ\text{C}$: if the temperature were higher, all the ice would have to melt, and if it were lower, all the water would have to freeze. But the water can give out $20.1\,\text{kJ}$, which is more than the $3.78\,\text{kJ}$ needed to warm the ice to $0\,{}^\circ\text{C}$, so the ice reaches $0\,{}^\circ\text{C}$ and liquid water is left. The final state is therefore $0\,{}^\circ\text{C}$, with part of the ice melted and part left.
-
-### d)
-**Given:** $Q_\text{w} = 20.1\,\text{kJ}$ (part b), the energy that warms the ice $Q_1 = 3.78\,\text{kJ}$ (part a), $s = 334\,\text{kJ/kg}$, $m_\text{i} = 0.150\,\text{kg}$
-**Find:** the mass of ice that is left, $m_\text{left}$
-**Principle:** In the final state the temperature is $0\,{}^\circ\text{C}$ (part c). Of the energy given out by the water, $Q_1$ warms the ice to $0\,{}^\circ\text{C}$ and the rest melts ice: $Q_\text{w} - Q_1 = s\,m_\text{melt}$.
-**Formula:** $m_\text{melt} = \dfrac{Q_\text{w} - Q_1}{s}$ and $m_\text{left} = m_\text{i} - m_\text{melt}$
-**Conversions:** None needed: the energies and $s$ are in kilojoules.
+**Given:** $m = 0.60\,\text{kg}$, $c_\text{w} = 4.18\,\text{kJ/(kg}\cdot\text{K)}$; the ice has melted completely at $Q_2 = 220\,\text{kJ}$ (part b); finally $\Delta T = 20\,\text{K}$
+**Find:** the total energy $Q$ transferred when the temperature is $20\,{}^\circ\text{C}$
+**Principle:** Energy is conserved: the total energy is the energy transferred for warming the ice, melting it and warming the meltwater. According to the graph the first two stages take $220\,\text{kJ}$ together, and after that the temperature of the water rises from $0\,{}^\circ\text{C}$ ($Q = cm\Delta T$, chapter *Thermal balance when the state changes*).
+**Formula:** $Q = Q_2 + c_\text{w} m\,\Delta T$
+**Conversions:** The change in temperature $20\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 20\,{}^\circ\text{C}$ is $20\,\text{K}$.
 **Substitution:** $$
 \begin{aligned}
-m_\text{melt} &= \dfrac{20.1\,\text{kJ} - 3.78\,\text{kJ}}{334\,\text{kJ/kg}} \\
-&\approx 0.0489\,\text{kg}
-\end{aligned}
-$$ and $$
-\begin{aligned}
-m_\text{left} &= 0.150\,\text{kg} - 0.0489\,\text{kg} \\
-&\approx 0.101\,\text{kg}
+Q &= 220\,\text{kJ} + 4.18\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 0.60\,\text{kg} \cdot 20\,\text{K} \\
+&= 220\,\text{kJ} + 50.2\,\text{kJ} \\
+&\approx 270\,\text{kJ}
 \end{aligned}
 $$
-**Answer:** About $0.101\,\text{kg}$ of ice is left, three significant figures like the data; the temperature is $0\,{}^\circ\text{C}$.
-**Reasonableness:** The share of ice that melted is $0.0489 : 0.150 \approx 33\,\%$, and the water gave out $20.1\,\text{kJ}$, about $37\,\%$ of the $53.9\,\text{kJ}$ needed to melt all the ice; the share of ice melted is smaller than the share of energy given out because part of that energy went to warming the ice, not melting it.
+**Answer:** $Q \approx 2.7 \cdot 10^{2}\,\text{kJ}$, two significant figures.
+**Reasonableness:** After $220\,\text{kJ}$ the temperature rises about $0.40\,\text{K}$ per kilojoule ($1 : (4.18 \cdot 0.60)$), so $20\,\text{K}$ needs about $50\,\text{kJ}$ more. Water warms more gently than ice, because the $c$ of water is about twice as large.
+
+### d)
+**Given:** $Q = 120\,\text{kJ}$; warming the ice took $Q_1 = 20\,\text{kJ}$ (part a); $s = 333\,\text{kJ/kg}$ (part b)
+**Find:** the melted mass $m_\text{m}$
+**Principle:** The point $120\,\text{kJ}$ lies on the flat part of the graph ($20\,\text{kJ} \ldots 220\,\text{kJ}$), so the temperature is $0\,{}^\circ\text{C}$ and the ice has melted partly. The energy used for melting is $Q - Q_1$, and it is $Q = sm$ for the melted mass (chapter *Changes of state*).
+**Formula:** $Q - Q_1 = s\,m_\text{m}$, so $m_\text{m} = \dfrac{Q - Q_1}{s}$
+**Conversions:** Not needed: the energies and $s$ are in kilojoules.
+**Substitution:** $$
+\begin{aligned}
+m_\text{m} &= \dfrac{120\,\text{kJ} - 20\,\text{kJ}}{333\,\text{kJ/kg}} \\
+&\approx 0.30\,\text{kg}
+\end{aligned}
+$$
+**Answer:** About $0.30\,\text{kg}$ of the ice has melted, half of the mass; two significant figures. The temperature is still $0\,{}^\circ\text{C}$.
+**Reasonableness:** The point $120\,\text{kJ}$ is halfway along the flat part ($(20 + 220) : 2 = 120$), so half the ice has melted: $0.30\,\text{kg}$ is half of the mass $0.60\,\text{kg}$.
 
 ### Yleisiä virheitä
-- In part a the warming of the ice, $3.78\,\text{kJ}$, is forgotten, or the change in temperature is taken as $0\,{}^\circ\text{C}$ instead of the ice's $-12.0\,{}^\circ\text{C}$.
-- In part b the change in temperature of the ice, $12.0\,\text{K}$, is used instead of that of the water, $24.0\,\text{K}$.
-- In part c it is assumed that all the ice melts, or that only water is left, although the energy of part b is not enough to melt everything.
-- In part d the warming of the ice to $0\,{}^\circ\text{C}$ is forgotten, which gives $0.0602\,\text{kg}$ melted and $0.0898\,\text{kg}$ left.
+- In part a the change in temperature is taken as $0\,{}^\circ\text{C}$ or $16\,{}^\circ\text{C}$, forgetting that the first part of the graph starts below zero, or the kilojoules are not converted to joules.
+- In part b the whole $220\,\text{kJ}$ is taken as the energy of melting instead of the length of the flat part, $200\,\text{kJ}$.
+- In part c only the warming of the water, $50\,\text{kJ}$, is calculated, forgetting the warming and melting of the ice.
+- In part d the whole $120\,\text{kJ}$ is taken as the energy of melting, which gives $0.36\,\text{kg}$.
 
 
 ### Hyväksytään myös
-- In part a the answer $54\,\text{kJ}$ and in part b $20\,\text{kJ}$.
-- In part d the answer $0.10\,\text{kg}$ for the ice left, or the mass of ice that melted, $0.049\,\text{kg}$, if the mass left is then calculated.
+- In part a the table value $2100\,\text{J/(kg}\cdot\text{K)}$ instead of the value read from the graph, as long as the reading is shown.
+- In part c the answer $2.7 \cdot 10^{2}\,\text{kJ}$ or $270\,\text{kJ}$.
