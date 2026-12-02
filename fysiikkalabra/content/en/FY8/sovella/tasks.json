@@ -400,7 +400,7 @@
             {
               "key": "graph_read",
               "points": 1,
-              "detail": "The intercept on the $r$ axis read or calculated from two distant points of the line."
+              "detail": "The intercept on the $r$ axis read or calculated from the fitted line at two points at the ends of the measured range (for example $r = 2.0\\,\\text{cm}$ and $r = 20\\,\\text{cm}$), not from two neighbouring data points."
             },
             {
               "key": "units_precision",

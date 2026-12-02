@@ -116,6 +116,15 @@ hf &= E_\text{y} - E_\text{a} \\
 ```
 missä $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ on Planckin vakio, $f$ on fotonin taajuus, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$ on valon nopeus ja $\lambda$ on aallonpituus. Absorptiossa samat kaavat antavat sellaisen fotonin, joka nostaa elektronin tasolta $E_\text{a}$ tasolle $E_\text{y}$. Energiat lasketaan ensin elektronivoltteina. Erotus muunnetaan jouleiksi sijoittamalla $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
 
+Yhdistelmälle $hc$ saadaan elektronivoltteina:
+```latex
+\begin{aligned}
+hc &= \frac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}998 \cdot 10^{8}\,\text{m/s}}{1{,}602 \cdot 10^{-19}\,\text{J/eV}} \\
+&\approx 1{,}240 \cdot 10^{-6}\,\text{eV m} = 1240\,\text{eV nm}
+\end{aligned}
+```
+Tätä arvoa voi käyttää suoraan, kun energia on elektronivoltteina ja aallonpituus nanometreinä.
+
 ```pysahdy
 Vetyatomin elektroni siirtyy tasolta $n = 5$ tasolle $n = 3$. Kuinka suuri on tasojen energiaero? Minkä aallonpituuden fotoni syntyy?
 ---

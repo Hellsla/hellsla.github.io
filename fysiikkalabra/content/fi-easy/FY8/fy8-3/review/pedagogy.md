@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 09c833045fb594ca
+CONTENT-HASH: 9e1b2086d0392948
 
 ## Blocking
 (none)
 
 ## Polish
-- Uusi laatikko on kaavaosassa ennen taulukkoa; sarjan nimi (Paschen) voisi mainita ratkaisussa.
-
-## Vanhan sisällön löydökset
-(none; ei Blocking)
+(none)
 
 ## Checked
-batch delta review: vanhan laatikon poisto ja uusi laatikko (5 -> 3: 0,967 eV, 1,28 um, infrapuna) laskettu oikein; sopii kaavaosan jälkeen.
+- Diff: "Tulolle" -> "Yhdistelmälle" before the hc derivation; wording only, no number or step changed; the derivation by substitution stays as approved.
+- "Yhdistelmälle hc" is understandable (hc is the combination of h and c) and avoids the false hint of a product of unknowns.
+- Hash at start and end: 9e1b2086d0392948.

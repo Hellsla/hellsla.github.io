@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 46ac8e1c30d0df71
+CONTENT-HASH: 588cfd25965186aa
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md k6 (ln R graph, Kaava) — "R_0/2 = R_0 e^{-μ d_{1/2}}" has small nested sub/superscripts; legible but the weakest row at 390 px (page-390-47).
-- [Minor] solutions.md k4 c) Järkevyys — "= 3,5 MeV/u;" ends with a semicolon inside the maths block; move it outside or drop it.
-- [Minor] page, Mallivastaus blocks — the maths in Kaava and Sijoitus boxes is set about 15 px against 18 px prose; consistent across the page and a template matter, no change asked for here.
+- [Minor] koe fy8-k3 'Hyväksytään myös': ranges written as 0{,}21\\text{–}0{,}23\\,\\text{min}^{-1} and N = 26–35 render consistently with the other ranges; no fix needed (optional: none).
 
 ## Checked
-- Captures regenerated for this hash (they were stale). Opened top-390; fig-1, fig-2, fig-3 and fig-4 (task graph, LED graph with error bars, extrapolation dashed and labelled, decay curve with half-life guide lines, ln R line): axes with quantity and unit, points distinct from the fit lines, clean.
-- Opened page-390-3 (multiple choice at 390 px), page-1280-3, page-390-48 (k5 d: Kaava block of five rows, two Sijoitus blocks), page-390-57 (k7 c: Kaava, Sijoitus), page-390-31 (k4 d), page-390-47 (k6 b).
-- Contact sheets 1, 3, 4 and 5 scanned; Kaava blocks of all tasks wrap and fit at 390 px, rows are short, no clipping.
-- Finnish read in the source and the captures: fluent, one voice, units in LaTeX, case endings correct.
+- Round 2 (full packet, only two text edits since round 1): relied on round-1 captures for figures, top, theory, sim and exercises; hash re-run at the end, unchanged.
+- Read the edited rows in context in the source: fy8-k3 c solution (Annettu to Järkevyys), 'Hyväksytään myös' tolerance bullet and the exponent chain: aligned, readable, order principle-formula-substitution-answer kept.
+- Layout of the surrounding list/solutions rows unaffected: plain list items, KaTeX numbers with thin-space units, decimal comma, no new figure or table.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
