@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 701e0aec24644832
+CONTENT-HASH: cb6dadec45be8cc4
 
 ## Blocking
 - None.
@@ -8,13 +8,12 @@ CONTENT-HASH: 701e0aec24644832
 - None.
 
 ## Checked
-- batch delta review (en, round 1, scope: the three new pysahdy blocks only).
-- Block 1 (restoring force, line 161): answer (spring force always points towards the equilibrium position, pulls or pushes back) is correct and answerable from the Ydinajatus paragraph (line 86), which names the restoring force and gives the same reason; matches the glossary definition of harmonic force.
-- Block 2 (line 227): with the lesson's convention (origin at rest length, x > 0 stretched, x < 0 compressed, as in the Kaava paragraph and the direction figure), F > 0 only for x < 0, so "compressed" is the one right answer; consistent with inquiry feedback on the sign of -kx.
-- Block 3 (line 330): recomputed: k = 2E/x^2 = 500 N/m, E(6,0 cm) = 0,5*500*0,060^2 = 0,90 J = 3^2*0,10 J. Two significant figures as the data. Answerable from the doubling-to-fourfold paragraph just before it.
-- Give-away: block 3 uses tripling, not doubling; the doubling exercise and the Ennuste 2 / energy predictions are already answered by the theory paragraph itself, so the block reveals nothing new. Block 2 does not pre-answer the inquiry sign checks beyond the Kaava paragraph it follows.
-- Rendering: deterministic layout checks at 360/390/768/1280 px pass with blocks opened; LaTeX check passes.
-- Hash at start and end identical.
+- Delta review (en, round 1): the one changed feedback in inquiry.json (activity `virhe`, the option "F_1 should point down").
+- Physics of the change: the object hangs at rest, so it is already at its equilibrium position; the old wording "pulls the object towards its equilibrium position" did not explain an upward force there. The new wording, "towards the position where the spring has its rest length, that is up, opposite to the extension", names the correct reason: the spring is stretched beyond its rest length, so its force on the object points up. This is a correction, not an error.
+- Consistency: matches the glossary (the spring force opposes the extension from the rest length; "equilibrium" in F = -kx refers to the unloaded spring along a horizontal line) and the correct option's feedback (F_1 and G cancel at rest; F_2 acts on the spring and is the third-law partner of F_1).
+- Assessment: exactly one correct option (F_2 does not belong in the object's free-body diagram); the edited distractor stays wrong, and its feedback says why and names the real error.
+- Pictures (hero, pari, virhe) and the lesson.md figures in the diff are approved by the teacher; not judged here.
+- Hash at start and end identical (--lang en).
 
 ## Vanhan sisällön löydökset
 - None.
