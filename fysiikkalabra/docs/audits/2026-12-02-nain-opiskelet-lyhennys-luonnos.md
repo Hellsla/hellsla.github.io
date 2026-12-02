@@ -1,0 +1,65 @@
+# Näin opiskelet -sivun tekstien lyhennysluonnos (2026-12-02, työjono 35, PR 2)
+
+**Luonnos, ei hyväksytty. Tämä PR ei muuta sivun tekstejä.** Opettaja hyväksyy sanamuodot erikseen koottuna hyväksyntänä B (`docs/hyvaksynnat.md`); vasta sen jälkeen toteutetaan suomenkielinen muutos, ja `en` ja `fi-easy` tehdään hyväksytystä suomesta pysyvän hyväksynnän A1 mukaan.
+
+Opettajan palaute (koordinaattorin chat 2.12., sanatarkasti): "I think this is https://ruukkilab.fi/en/nain-opiskelet.html abit too much for student, I mean there is quite a lot of text and no space in between \"When you are stuck\" and \"If you use AI\" etc." Välit ja rakenne ovat PR 1:ssä (#1035); tämä luonnos koskee vain tekstin määrää.
+
+## Periaate
+
+- Jokainen kohta (rivi taulukossa) on yksi virke. Sisältö on sama: ei uutta ohjetta, väitettä, esimerkkiä eikä lukua; mitään vanhan tekstin ohjetta ei ole jätetty pois.
+- Otsikot (osioiden, kohtien ja ryhmien nimet), "Kun saat palautetta:" ja "Päätä sitten seuraava askel:" sekä niiden luettelokohdat pysyvät ennallaan (jo yksi lause tai lauseen osa). Taulukossa ne ovat mukana vain kun niiden teksti muuttuu.
+- Ryhmän "Jos käytät tekoälyä" viisi riviä ovat opettajan jo hyväksymät sanamuodot (B 2026-11-28, kohdat 33–38, `docs/hyvaksynnat.md`); niiden lyhennys on muutos hyväksyttyyn tekstiin ja tarvitsee oman hyväksynnän. Voit hylätä ne ja pitää vanhat.
+- Sanat on laskettu välilyönneillä jaettuina sanoina suomenkielisestä `lang/fi.json`:n `guide`-osasta.
+
+## Sanamäärä
+
+| | sanaa |
+|---|---|
+| Taulukon tekstit, vanha | 532 |
+| Taulukon tekstit, uusi | 529 |
+| Ennallaan pysyvät otsikot ja luettelokohdat | 150 |
+| **Sivun suomenkielinen opetusteksti yhteensä, ennen** | **682** |
+| **Sivun suomenkielinen opetusteksti yhteensä, jälkeen** | **679** |
+| Muutos | -3 (−0,4 %) |
+| Virkkeitä taulukon teksteissä, ennen → jälkeen | 74 → 35 |
+
+**Huomio:** yhteen virkkeeseen yhdistäminen samalla sisällöllä lyhentää tekstiä vain vähän, koska sisältö säilyy. Jos opettaja haluaa sivun selvästi lyhyemmäksi, se vaatii sisällön karsimista (esimerkiksi osa osion "Näin opit tehokkaammin" kahdeksasta vinkistä tai ydinpolkua koskeva huomautus pois), ja se on opettajan päätös; sitä ei ehdoteta tässä.
+
+## Taulukko
+
+| # | osio | kohta | vanha | uusi |
+|---|---|---|---|---|
+| 1 | Johdanto | ingressi | Fysiikkaa oppii kokeilemalla, pohtimalla, laskemalla ja keskustelemalla. Kaikkea ei tarvitse ymmärtää heti. Tärkeintä on yrittää itse, tarkistaa ja yrittää uudelleen. | Fysiikkaa oppii kokeilemalla, pohtimalla, laskemalla ja keskustelemalla: kaikkea ei tarvitse ymmärtää heti, tärkeintä on yrittää itse, tarkistaa ja yrittää uudelleen. |
+| 2 | 1 Näin Ruukkilabrassa opiskellaan | johdanto | Jokainen luku etenee samoin. Numerot ovat luvun vaihepalkin numerot. Voit palata mihin tahansa vaiheeseen. | Jokainen luku etenee samoin (numerot ovat luvun vaihepalkin numerot), ja voit palata mihin tahansa vaiheeseen. |
+| 3 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Pohdinta | Tutustu ilmiöön, muista, mitä jo tiedät, ja katso, mitä luvussa opit. | Tutustu ilmiöön, muista, mitä jo tiedät, ja katso, mitä luvussa opit. (ei muutosta) |
+| 4 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Ennusta | Tee perusteltu ennuste ennen kokeilua. Myöhemmin vertaat sitä havaintoihisi. | Tee perusteltu ennuste ennen kokeilua ja vertaa sitä myöhemmin havaintoihisi. |
+| 5 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Tutki | Kokeile tai tutki simulaatiota. Muuta yhtä asiaa kerrallaan, kirjaa havainnot ja tulkitse ne. | Kokeile tai tutki simulaatiota, muuta yhtä asiaa kerrallaan, kirjaa havainnot ja tulkitse ne. |
+| 6 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Teoria | Yhdistä havaintosi käsitteisiin, malleihin ja lakeihin. Mieti myös, missä malli toimii ja missä ei. | Yhdistä havaintosi käsitteisiin, malleihin ja lakeihin ja mieti, missä malli toimii ja missä ei. |
+| 7 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Esimerkit ja tehtävät | Tutki malliratkaisuja ja harjoittele vihjeiden avulla. Siirry vähitellen ratkaisemaan itse. | Tutki malliratkaisuja, harjoittele vihjeiden avulla ja siirry vähitellen ratkaisemaan itse. |
+| 8 | 1 Näin Ruukkilabrassa opiskellaan | vaihe: Testaa ja arvioi | Testaa osaamisesi, tunnista, mikä on vielä epäselvää, ja päätä, mitä harjoittelet seuraavaksi. | Testaa osaamisesi, tunnista, mikä on vielä epäselvää, ja päätä, mitä harjoittelet seuraavaksi. (ei muutosta) |
+| 9 | 1 Näin Ruukkilabrassa opiskellaan | silmukka: Takaisin harjoitteluun | Itsearvio ja palaute näyttävät, mitä kannattaa kerrata. Palaa teoriaan, esimerkkeihin tai tehtäviin ja yritä uudelleen. | Itsearvio ja palaute näyttävät, mitä kannattaa kerrata: palaa teoriaan, esimerkkeihin tai tehtäviin ja yritä uudelleen. |
+| 10 | 1 Näin Ruukkilabrassa opiskellaan | ydinpolku | Ydinpolkuun kuuluvat laskujen lisäksi tutkimukset, selitykset ja kuvaajat. Valinnainen-merkityt tehtävät tarjoavat lisäharjoittelua. | Ydinpolkuun kuuluvat laskujen lisäksi tutkimukset, selitykset ja kuvaajat; Valinnainen-merkityt tehtävät tarjoavat lisäharjoittelua. |
+| 11 | 2 Näin opit tehokkaammin | johdanto | Mikään keino ei toimi kaikkialla yhtä hyvin. Aloittelija tarvitsee yleensä enemmän tukea: lue esimerkit tarkasti ja käytä vihjeitä. Kun osaat enemmän, vähennä tukea. Valitse aluksi yksi tai kaksi keinoa. | Mikään keino ei toimi kaikkialla yhtä hyvin: aloittelija tarvitsee yleensä enemmän tukea (lue esimerkit tarkasti, käytä vihjeitä), jota osaamisen kasvaessa vähennetään, ja aluksi riittää yksi tai kaksi keinoa. |
+| 12 | 2 Näin opit tehokkaammin | Muista, ennen kuin katsot | Kirjoita ensin ulkomuistista, mitä ymmärsit, ja tarkista vasta sitten. Se opettaa enemmän kuin pelkkä uudelleenlukeminen. | Kirjoita ensin ulkomuistista, mitä ymmärsit, ja tarkista vasta sitten: se opettaa enemmän kuin uudelleenlukeminen. |
+| 13 | 2 Näin opit tehokkaammin | Hajauta harjoittelu | Harjoittele lyhyesti useana päivänä, älä kaikkea yhdellä kerralla. Palaa vanhoihin lukuihin viikon tai parin kuluttua. | Harjoittele lyhyesti useana päivänä, älä kaikkea yhdellä kerralla, ja palaa vanhoihin lukuihin viikon tai parin kuluttua. |
+| 14 | 2 Näin opit tehokkaammin | Sekoita tehtäviä | Kun perusasiat sujuvat, ota tehtäviä eri luvuista ja tehtävätyypeistä. Mieti jokaisessa ensin, mikä periaate sopii. | Kun perusasiat sujuvat, ota tehtäviä eri luvuista ja tehtävätyypeistä ja mieti jokaisessa ensin, mikä periaate sopii. |
+| 15 | 2 Näin opit tehokkaammin | Opettele esimerkeistä ja vähennä tukea | Käy malliratkaisu läpi vaihe vaiheelta ja kysy, miksi se etenee noin. Käytä sitten vihjeitä ja ratkaise lopuksi ilman niitä. | Käy malliratkaisu läpi vaihe vaiheelta ja kysy, miksi se etenee noin; käytä sitten vihjeitä ja ratkaise lopuksi ilman niitä. |
+| 16 | 2 Näin opit tehokkaammin | Selitä ja perustele | Sano omin sanoin, miksi ilmiö tapahtuu ja miksi valitsit juuri tämän kaavan. Perustelu paljastaa, mikä on vielä epäselvää. | Sano omin sanoin, miksi ilmiö tapahtuu ja miksi valitsit juuri tämän kaavan: perustelu paljastaa, mikä on vielä epäselvää. |
+| 17 | 2 Näin opit tehokkaammin | Tutki virheitäsi | Älä vain korjaa vastausta. Selvitä, mistä virhe johtui: käsitteestä, kuvasta, laskusta vai yksiköstä. Kirjoita korjattu ajatus muistiin. | Älä vain korjaa vastausta: selvitä, johtuiko virhe käsitteestä, kuvasta, laskusta vai yksiköstä, ja kirjoita korjattu ajatus muistiin. |
+| 18 | 2 Näin opit tehokkaammin | Tarkista fysiikan keinoin | Piirrä voimakuvio tai hahmottele kuvaaja. Tarkista yksiköt ja mieti, onko tulos järkevä: ovatko suuruusluokka ja suunta uskottavia? | Piirrä voimakuvio tai hahmottele kuvaaja, tarkista yksiköt ja mieti, onko tulos järkevä: ovatko suuruusluokka ja suunta uskottavia. |
+| 19 | 2 Näin opit tehokkaammin | Tee ratkaisusi näkyväksi | Paperilla tai digitaalisesti: tee kuva, kirjaa annetut tiedot, periaate, välivaiheet ja vastaus yksikköineen sekä perustele päätelmäsi. Tärkeintä on, että ajattelusi näkyy. | Paperilla tai digitaalisesti: tee kuva, kirjaa annetut tiedot, periaate, välivaiheet ja vastaus yksikköineen, perustele päätelmäsi ja pidä ajattelusi näkyvissä. |
+| 20 | 2 Näin opit tehokkaammin › Kun tehtävä ei etene | Piirrä ja luettele | Mitä tiedät? Mitä pitää selvittää? Jo kuva auttaa usein eteenpäin. | Mitä tiedät ja mitä pitää selvittää? Jo kuva auttaa usein eteenpäin. |
+| 21 | 2 Näin opit tehokkaammin › Kun tehtävä ei etene | Palaa teoriaan, esimerkkiin tai vihjeeseen | Lue tarvittava kohta uudelleen, katso vastaavan esimerkin ratkaisu tai avaa yksi vihje kerrallaan. Jos katsoit malliratkaisun, yritä sen jälkeen uudelleen ilman sitä. | Lue tarvittava kohta uudelleen, katso vastaavan esimerkin ratkaisu tai avaa yksi vihje kerrallaan, ja yritä malliratkaisun jälkeen uudelleen ilman sitä. |
+| 22 | 2 Näin opit tehokkaammin › Kun tehtävä ei etene | Ratkaiskaa yhdessä | Selittäkää vuorotellen ajatuksenne ja kysykää toisiltanne, miksi. Vertailkaa välivaiheita. Älkää kopioiko pelkkää vastausta. | Selittäkää vuorotellen ajatuksenne, kysykää toisiltanne, miksi, vertailkaa välivaiheita ja älkää kopioiko pelkkää vastausta. |
+| 23 | 2 Näin opit tehokkaammin › Kun tehtävä ei etene | Pyydä apua tarkasti | Kerro, mitä pitää selvittää, mitä olet jo yrittänyt ja mihin kohtaan jäit jumiin. Silloin apua on helppo antaa. Apua saa kysyä heti. | Apua saa kysyä heti: kerro, mitä pitää selvittää, mitä olet jo yrittänyt ja mihin kohtaan jäit jumiin, niin apua on helppo antaa. |
+| 24 | 2 Näin opit tehokkaammin › Jos käytät tekoälyä | Yritä ensin itse | Aloita tehtävästä itse, vaikka et pääsisi loppuun. Kun tiedät, mihin jäit, osaat kysyä tarkasti. | Aloita tehtävästä itse, vaikka et pääsisi loppuun: kun tiedät, mihin jäit, osaat kysyä tarkasti. |
+| 25 | 2 Näin opit tehokkaammin › Jos käytät tekoälyä | Pyydä vihje, älä valmista ratkaisua | Kysy seuraavaa askelta tai selitystä käsitteestä. Valmis ratkaisu vie sinulta juuri sen ajattelun, jota harjoittelet. | Kysy seuraavaa askelta tai selitystä käsitteestä: valmis ratkaisu vie sinulta juuri sen ajattelun, jota harjoittelet. |
+| 26 | 2 Näin opit tehokkaammin › Jos käytät tekoälyä | Arvioi vastaus fysiikan tiedoilla | Tekoäly voi erehtyä ja kuulostaa silti varmalta. Tarkista yksiköt, suuruusluokka ja suunta sekä se, sopiiko vastaus kuvaan ja teoriaan. | Tekoäly voi erehtyä ja kuulostaa silti varmalta: tarkista yksiköt, suuruusluokka ja suunta sekä se, sopiiko vastaus kuvaan ja teoriaan. |
+| 27 | 2 Näin opit tehokkaammin › Jos käytät tekoälyä | Kirjoita perustelut omin sanoin | Älä kopioi selitystä. Kirjoita itse, miksi valitsit periaatteen ja miten vastaus seuraa siitä. Silloin huomaat, mikä on vielä epäselvää. | Älä kopioi selitystä: kirjoita itse, miksi valitsit periaatteen ja miten vastaus seuraa siitä, niin huomaat, mikä on vielä epäselvää. |
+| 28 | 2 Näin opit tehokkaammin › Jos käytät tekoälyä | Varmista, että osaat ilman tekoälyä | Ratkaise samanlainen tehtävä myöhemmin ilman apua. Kokeessa et voi kysyä keneltäkään. | Ratkaise samanlainen tehtävä myöhemmin ilman apua: kokeessa et voi kysyä keneltäkään. |
+| 29 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | johdanto | Palaute ja itsearvio kertovat, mitä kannattaa tehdä seuraavaksi. | Palaute ja itsearvio kertovat, mitä kannattaa tehdä seuraavaksi. (ei muutosta) |
+| 30 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | Hyödynnä palautetta: teksti | Opettajasi voi antaa säännöllisesti palautetta tehtäviesi oikeellisuudesta ja ratkaisujen laadusta, esimerkiksi pisteinä. | Opettajasi voi antaa säännöllisesti palautetta tehtäviesi oikeellisuudesta ja ratkaisujen laadusta, esimerkiksi pisteinä. (ei muutosta) |
+| 31 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | Hyödynnä palautetta: huomautus | Yksittäinen pistemäärä ei kuvaa koko osaamistasi. Se kertoo vain, miten tietyt ratkaisut onnistuivat sillä kertaa. | Yksittäinen pistemäärä ei kuvaa koko osaamistasi, vaan kertoo vain, miten tietyt ratkaisut onnistuivat sillä kertaa. |
+| 32 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | Arvioi osaamistasi itse: teksti | Luvun viimeisessä vaiheessa vastaat ensin omin sanoin ja avaat vasta sitten mallivastauksen. Sen jälkeen merkitset, miten hyvin osasit: Harjoittelen vielä, Osaan osittain tai Osaan. Moduulin sivun Oma itsearvio -kohdassa näet luvun tavoitteiden arvioinnit. | Luvun viimeisessä vaiheessa vastaat ensin omin sanoin, avaat vasta sitten mallivastauksen ja merkitset, miten hyvin osasit (Harjoittelen vielä, Osaan osittain tai Osaan); moduulin sivun Oma itsearvio -kohdassa näet luvun tavoitteiden arvioinnit. |
+| 33 | 3 Näin hyödynnät palautetta ja arvioit osaamistasi | Arvioi osaamistasi itse: huomautus | Merkinnät tallentuvat tähän selaimeen. Ne auttavat sinua suunnittelemaan harjoitteluasi. | Merkinnät tallentuvat tähän selaimeen ja auttavat sinua suunnittelemaan harjoitteluasi. |
+| 34 | Lopetus | päätössana | Fysiikka ei ole pelkkää kaavojen muistamista. Tavoitteena on ymmärtää ilmiöitä ja oppia ratkaisemaan ongelmia. | Fysiikka ei ole pelkkää kaavojen muistamista: tavoitteena on ymmärtää ilmiöitä ja oppia ratkaisemaan ongelmia. |
