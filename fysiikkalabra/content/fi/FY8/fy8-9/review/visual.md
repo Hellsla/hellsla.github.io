@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5138f0b6c5d52309
+CONTENT-HASH: 56dfbabe27d119b0
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim-390 / sim-1280 — the colour legend line under the simulation was removed; the canvas now explains orange only through the "hajoamattomia N" label, and the grey ring and the dashed law only in the Käyttöohje box (which describes them correctly). Fine under the "little text in the simulation" rule; no change asked.
+- [Minor] fy8-9-theory-1280-3 — the first row of the aligned block sets a fraction N/N_0 beside a bracketed power, so rows are tall and tight; readable and aligned at the equals signs. No change asked.
 
 ## Checked
-- Delta: removal of the legend paragraph and the button label change ("Pysäytä" -> "Tauko") in sim.js, and the matching *Tauko* in the inquiry.json howto.
-- Opened sim-390 and sim-1280: the grid, graph, controls and readout are intact; nothing clipped; the order is controls, readout, closed boxes, lead text; maths in the labels renders (T_{1/2}, N_0, N : N_0 with a colon, decimal comma in the readout).
-- The howto wording is consistent with the button ("Käynnistä" / "Tauko"); the only change there is the word.
-- The rest of the page is unchanged since the earlier PASS and the layout checks are green.
+- Delta: the new subsection "Aika hajoamislaista" with its aligned block and closing paragraph.
+- Opened theory-1280-3 and stage-selita-390-4/5 (the 390 px capture of the same section) and theory-1280-2 for the surroundings.
+- At 390 px the aligned block fits the box with no clipping; equals signs share one column; the order principle (ln of both sides) -> symbolic chain -> formula for t reads well; units and ratios are inline maths; the heading matches the neighbouring ### headings.
+- Finnish is fluent and the term use is consistent; "Stop and think" box below the section is untouched.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
