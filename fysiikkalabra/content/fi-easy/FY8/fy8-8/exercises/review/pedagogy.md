@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: b223f2546625e0bc
-SCOPE: delta numbers,wording from 4fb09e1c40a5d733 base 29052af
+CONTENT-HASH: 9b8c76d85e41723f
 
 ## Blocking
+
 (none)
 
 ## Polish
-(none)
+
+- fy8-8-L1-04 toistaa nyt L1-05:n (beeta plus, Z') eikä tasolla 1 ole enää fotonin aallonpituuslaskua; esimerkki ja muut tehtävät kattavat sen. Harkitse aallonpituustehtävän säilyttämistä toisena L1-tehtävänä.
 
 ## Checked
-- Delta: "exact": true on whole-number tasks (nucleon, proton, neutron and decay counts) is right: a near miss such as 217 must not count as correct.
-- fy8-8-L1-02 mistake 222 (parent mass number, alpha not subtracted): the feedback is a guiding question that repairs the error without giving 218.
-- Easy Finnish: "nukleoneja eli ytimen protoneja ja neutroneja" explains the term at first use; short sentences, correct grammar.
+
+- L1-04 (N-13 beta plus): authentic, level 1; the equation is to be written and only Z' = 6 is entered, which the task says; the solution has the principle, Z' = Z - 1, a check of both numbers and the neutron-to-proton change.
+- Added mistakes (L1-05: 9, 8; L1-07: 138, 134; L2-02: 84, 80; L2-04: 142, 140; L3-01: 6, 8; L3-03: 88, 89; L1-02: 220) each name one real error (parent value, wrong subtraction, wrong direction) and repair it without giving the answer. Values match answers.py comments.
+- L1-02 feedback for 222 now states the principle (alpha takes four nucleons) rather than only asking; it does not give 218.
+- L2-05 optional c: needs the positron; the solution explains the electron-capture ambiguity correctly.
+- Spectrometer text: "linearly dependent" is correct (the line has an offset, so "proportional" was wrong).
+- L3-04 text now says the last nucleus is not the daughter of the previous; the task is solvable and consistent with part b.
+- L2/L3 solution additions (second candidate level, significant figures) are correct and followable.

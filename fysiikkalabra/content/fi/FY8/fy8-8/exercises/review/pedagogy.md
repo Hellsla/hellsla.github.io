@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 3dd68982403477e9
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 007cd121579068a3 base 64d4935
+CONTENT-HASH: 9b8c76d85e41723f
 
 ## Blocking
+
 (none)
 
 ## Polish
-(none)
+
+- fy8-8-L1-04 toistaa nyt L1-05:n (beeta plus, Z') eikä tasolla 1 ole enää fotonin aallonpituuslaskua; esimerkki ja muut tehtävät kattavat sen. Harkitse aallonpituustehtävän säilyttämistä toisena L1-tehtävänä.
 
 ## Checked
-- "exact": true is on whole-number answers only (nucleon, proton and neutron counts, alpha and beta counts); each is a count where 2 % tolerance or "Lähellä" would be misleading (143 vs 142 or 144 would have passed before). Pedagogically right.
-- fy8-8-L1-02: 222 is the real misconception (parent mass number, nothing subtracted). The feedback "Kuinka monta nukleonia emoytimestä poistuu alfahiukkasen mukana?" is a guiding question, does not state 218, and points to the step the student skipped. Finnish is correct and uses the glossary term nukleoni.
-- The task text is unchanged: situation first, question last, given in the lesson's notation.
-- Solutions, levels and figure use are untouched since the PASS.
+
+- L1-04 (N-13 beta plus): authentic, level 1; the equation is to be written and only Z' = 6 is entered, which the task says; the solution has the principle, Z' = Z - 1, a check of both numbers and the neutron-to-proton change.
+- Added mistakes (L1-05: 9, 8; L1-07: 138, 134; L2-02: 84, 80; L2-04: 142, 140; L3-01: 6, 8; L3-03: 88, 89; L1-02: 220) each name one real error (parent value, wrong subtraction, wrong direction) and repair it without giving the answer. Values match answers.py comments.
+- L1-02 feedback for 222 now states the principle (alpha takes four nucleons) rather than only asking; it does not give 218.
+- L2-05 optional c: needs the positron; the solution explains the electron-capture ambiguity correctly.
+- Spectrometer text: "linearly dependent" is correct (the line has an offset, so "proportional" was wrong).
+- L3-04 text now says the last nucleus is not the daughter of the previous; the task is solvable and consistent with part b.
+- L2/L3 solution additions (second candidate level, significant figures) are correct and followable.

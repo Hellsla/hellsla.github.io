@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 02d275f66d6dc23f
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from a5c6089260b9a4af base 64d4935
-Mode: delta (work queue 8g: Formula steps rewritten as basic laws then derived formula; paragraph splits)
+CONTENT-HASH: 90a59599c7cac539
 
 ## Blocking
-(none)
 
 ## Polish
-- exercises/exercises.json (fy8-13-L2-10, carried over) — the graph's $d_{1/2} = 5.0\,\text{cm}$ differs from the lesson's Cs-137 value for concrete (about 4 cm). Fix: add a clause saying the source is not Cs-137.
+- exercises/exercises.json:301 (fy8-13-L3-04, answer 58, tolerance 0.02) — the page's check (`virhe.js` flJudge: the larger of 2 %, the tolerance and half a unit of the shown "58") accepts $59\,\tfrac{\text{Bq}}{\text{m}^3}$ as correct, the rounded-up value the solution calls unsafe ($2.009\,\text{mSv}$). Site-wide 2 % rule and only 0.4 % over the target, so not a physics error. Fix (optional): leave it, or move the check value to e.g. 57.8 (accepts 58 and 58.75, rejects 59). Same as fi.
+- exercises/exercises.json:105 (fy8-13-L2-02) — the task says "before the dose is $100\,\mu\text{Sv}$" without calling it a limit, while the solution's rounding reason is "the dose limit … is a maximum". Fix: "before the dose reaches the maximum allowed $100\,\mu\text{Sv}$?".
+- exercises/exercises.json (fy8-13-L2-10, carried over) — graph $d_{1/2} = 5.0\,\text{cm}$ against the lesson's ~4 cm for Cs-137.
 
 ## Checked
-- Hash 02d275f66d6dc23f (`--exercises --lang en`) at the start and the end.
-- I compared the old and new text word by word. Only the Formula lines of L2-01, L2-02, L3-01, L3-03 and L3-05 changed. Everything else is blank lines and paragraph splits with identical words and numbers (the radon heating-season and flight-dose passages included).
-- L2-01: the aligned block $D_\text{T} = E/m$ → $H_\text{T} = w_\text{R} D_\text{T}$ → $H_\text{E} = w_\text{T} H_\text{T} = w_\text{T} w_\text{R} E/m$ is correct.
-- L2-02: the inverse-square law, then $H = \dot H_2 t$, then $t = H/\dot H_2 = (H/\dot H_1)(r_2/r_1)^2$. The inversion is correct.
-- L3-01: the two dose rates (distance and shield) are each multiplied by $t$, and the difference is factored correctly into $\dot H_1 t[(r_1/r_\text{A})^2 - (\tfrac12)^{d/d_{1/2}}]$.
-- L3-03: the alpha dose goes through $H_\text{T}$ and $w_\text{T}$, the uniform gamma dose through $w_{\text{R},\gamma}D_\gamma$ (the tissue weights sum to 1), and the two are added. Physically right.
-- L3-05: the attenuated rate $\dot H_d$ is scaled by $(r_1/r_2)^2$, and $t = (H/\dot H_1)(r_2/r_1)^2\,2^{d/d_{1/2}}$ is correct. The order of the two factors does not matter.
-- answers.py run against exercises.json: all 22 numeric answers are within tolerance. exercises.json and answers.py did not change.
-- Every chain starts from the quantity and is solved symbolically before substitution. The notation ($\dot H$, $w_\text{R}$, $w_\text{T}$, $d_{1/2}$) is the same as in the rest of the set.
+- Hash 90a59599c7cac539 (`reviews.py hash fy8-13 --exercises --lang en`) at the start and the end.
+- answers.py run against this exercises.json: all 22 numeric answers within tolerance; the en answers equal the fi ones.
+- Own recompute: L2-02 4.1667 h → 4.1 h (98.4 µSv; 4.2 h gives 100.8 µSv); L3-05 10.61 µSv/h, 2.357 h → 2.3 h (24.4 µSv; 2.4 h gives 25.5 µSv); L3-04 d 58.75 → 58 Bq/m³ (1.97 mSv; 59 gives 2.009 mSv). All rounded down to the safe side.
+- flJudge simulated: L2-02 accepts 4.1667 and 4.1, 4.2 only "close"; L3-05 accepts 2.357 and 2.3, 2.4 only "close"; L3-04 accepts 58.75, 58 and 59 (Polish 1).
+- Reasonableness rows $H = \dot H t \le$ limit: numbers right, real checks.
+- L3-04 d and L3-05 task texts say "at most", so the safe-side reason fits.
+- L1-06 feedback and Principle: "average long-term health risk" is correct for the sievert (effective dose); exactly one option correct.

@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 048c15375d56ceaf
-SCOPE: delta teacher-figure,wording from 8b072e1e47e3d6e1 base ecb138f
+CONTENT-HASH: 51f04ef63f391426
 
 ## Blocking
 
@@ -8,11 +7,14 @@ SCOPE: delta teacher-figure,wording from 8b072e1e47e3d6e1 base ecb138f
 
 ## Polish
 
-- The five Polish items of the previous report (ennuste-1/2 helping clause, hook/gamma in the optional pohdi, 2505,7 vs 2505,8 keV, gammaspektri hint 3, elektronisieppaus aside) still stand; the diff touches none of them.
+- johtopaatos prompt, last question (gamma photon) — koe-1 data has no gamma; the student answers by analogy with atomic levels (the hook and the optional kertaus prepare it, and the theory follows). Fine as a reasoning step; if students stall, a one-line cue (\"kuten atomissa\") would help.
+- ennuste-1 — the answer is no longer given, and the options' feedback still repairs each misconception (kept 2p+2n, all-protons, Z unchanged, A wrong). Student must recall helium-4 = 2p+2n; reasonable at this point.
 
 ## Checked
 
-- lesson.md:246 summary bullet: the sentence is split into three shorter ones; cause (kvantittunut energia) now comes before the effect (viivaspektri), then the formula, then the typical energies. Easier to read on a phone and a better order.
-- Wording unchanged in meaning; terms (gammafotoni, tasojen erotus, viivaspektri, kiloelektronivoltti) match the glossary; Finnish is correct.
-- The formula E_γ = E_y − E_a is still in the summary and matches the levels figure and the spectrum task.
-- The change does not touch the inquiry, the figures, the exercises or any answer, so the rest stands as approved.
+- ennuste-1: prompt now says only \"alfahiukkanen eli heliumydin\"; the choices make the student apply 2p+2n, so the prediction can be refuted by koe-1 (Z 92->90, A 238->234).
+- koe-1: runs to k = 14 (the slider range 0-14); the student now sees the end of the series, Pb-206, which johtopaatos asks about.
+- johtopaatos: criteria now cover N, matching the question and the model answer; the gamma criterion is observable (excited daughter, lower level, Z and A unchanged) and ties to the hook.
+- gammaspektri: text and solution say schematic figure, energies measured, no other strong peaks; the figure is needed (peak positions) and the description does not give the sum.
+- Sim model text: \"metastabiili viritystila\" for Pa-234 is more accurate wording.
+- Exercises (own packet): reviewed separately.

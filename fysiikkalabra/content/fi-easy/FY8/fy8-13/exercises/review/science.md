@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7c16a8e1ffdd91f3
-SCOPE: delta md-paragraphs,numbers,reflow,typography from eeccff04aba30fbe base 64d4935
+CONTENT-HASH: c6a48e393b5fb533
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:93, 115, 177, 218, 406 — each display block opens on the same line as "**Kaava:**" ("**Kaava:** $$\begin{aligned} …"). The physics is right. Whether it renders as a display block is for the visual reviewer to look at.
+- exercises/exercises.json:301 (fy8-13-L3-04, answer 58, tolerance 0,02) — the page's check (`virhe.js` flJudge: the larger of 2 %, the tolerance and half a unit of the shown "58") accepts $59\,\tfrac{\text{Bq}}{\text{m}^3}$ as correct, the rounded-up value the solution calls unsafe ($2{,}009\,\text{mSv}$). Site-wide 2 % rule, 0,4 % over the target: not a physics error. Fix (optional): leave it, or move the check value to e.g. 57,8 (accepts 58 and 58,75, rejects 59). Same as fi.
+- exercises/exercises.json:105 (fy8-13-L2-02) — the task asks "ennen kuin hänen annoksensa on $100\,\mu\text{Sv}$" without calling it a limit, while the solution's rounding reason is "annosraja … on enimmäisarvo". Fix: say in the task that $100\,\mu\text{Sv}$ is the largest allowed dose.
 
 ## Checked
-- Hash 7c16a8e1ffdd91f3 (`reviews.py hash fy8-13 --exercises --lang fi-easy`) at the start and the end.
-- `git diff origin/main`: only solutions.md changed, and every removed line is a `**Kaava:**` line. Answers, answers.py, tolerances and the Sijoitus steps are unchanged.
-- Dose chain $D_\text{T} = E/m$, $H_\text{T} = w_\text{R}D_\text{T}$, $H_\text{E} = w_\text{T}H_\text{T}$ gives $w_\text{T}w_\text{R}E/m$: correct.
-- Inverse-square time $t = H/\dot H_2 = (H/\dot H_1)(r_2/r_1)^2$: correct.
-- Distance-versus-shield comparison: $H_\text{A}-H_\text{B} = (\dot H_\text{A}-\dot H_\text{B})t$ gives the earlier bracket form.
-- Radon plus gamma: $H_\text{E} = w_\text{T}w_{\text{R},\alpha}D_\text{keuhkot} + w_{\text{R},\gamma}D_\gamma$ is the same as before, now built from $H_\text{T}$ and the two parts.
-- Combined shield and distance: $t = (H/\dot H_1)(r_2/r_1)^2\,2^{d/d_{1/2}}$ is the same as $H/\dot H$. I checked this numerically. The factors commute, so applying the shield before the distance is valid.
+- Hash c6a48e393b5fb533 (`reviews.py hash fy8-13 --exercises --lang fi-easy`) at the start and the end.
+- answers.py run against this exercises.json: all 22 numeric answers within tolerance.
+- Own recompute: L2-02 4,1667 h → 4,1 h (98,4 µSv; 4,2 h gives 100,8 µSv); L3-05 10,61 µSv/h, 2,357 h → 2,3 h (24,4 µSv; 2,4 h gives 25,5 µSv); L3-04 d 58,75 → 58 Bq/m³ (1,97 mSv; 59 gives 2,009 mSv). All rounded down to the safe side, as the guardrail says.
+- flJudge simulated: L2-02 accepts 4,1667 and 4,1, 4,2 only "Lähellä"; L3-05 accepts 2,357 and 2,3, 2,4 only "Lähellä"; L3-04 accepts 58,75, 58 and 59 (Polish 1).
+- Reasonableness rows $H = \dot H t \le$ raja: numbers right, real checks.
+- L3-04 d and L3-05 task texts say "enintään", so the safe-side reason fits.
+- L1-06 feedback and Periaate: "keskimääräistä pitkän aikavälin terveysriskiä" matches the glossary; exactly one option correct.
