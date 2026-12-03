@@ -206,7 +206,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: varaus ja voima ja vastavoima",
-      "intro": "Testaa ennuste 2. Pallon 1 varaus $+20\\,\\text{nC}$ ja etäisyys $6{,}0\\,\\text{cm}$ pysyvät vakioina. Muuta vain pallon 2 varausta $q_2$. Kirjaa molempiin palloihin vaikuttavat voimat ainakin varauksilla $+10\\,\\text{nC}$, $+20\\,\\text{nC}$ ja $+40\\,\\text{nC}$. Kokeile lopuksi negatiivista varausta. Kumpaan palloon vaikuttaa suurempi voima?",
+      "intro": "Testaa ennuste 2. Pallon 1 varaus $+20\\,\\text{nC}$ ja etäisyys $6{,}0\\,\\text{cm}$ pysyvät vakioina. Muuta vain pallon 2 varausta $q_2$. Kirjaa molempiin palloihin vaikuttavat voimat ainakin varauksilla $+10\\,\\text{nC}$, $+20\\,\\text{nC}$ ja $+40\\,\\text{nC}$. Kokeile lopuksi negatiivista varausta. Kumpaan palloon vaikuttaa suurempi voima? Kytke lopuksi päälle *Kenttäviivat*. Katso, mihin suuntaan viivat kulkevat, kun varaukset ovat samanmerkkiset ja kun ne ovat erimerkkiset.",
       "initial": {
         "q1": 20,
         "q2": 20,
@@ -248,13 +248,14 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten voima riippuu pallojen etäisyydestä ja pallon 2 varauksesta? Kumpaan palloon vaikuttaa suurempi voima? Mitä varauksen merkin vaihtaminen muutti?",
-      "model": "Etäisyys kaksinkertaistui $3{,}0\\,\\text{cm}$:stä $6{,}0\\,\\text{cm}$:iin. Silloin voima pieneni $3{,}99\\,\\text{mN}$:sta $0{,}999\\,\\text{mN}$:iin eli neljäsosaan. Nelinkertaisella etäisyydellä $12\\,\\text{cm}$ voima oli kuudestoistaosa, $0{,}250\\,\\text{mN}$. Voima on siis kääntäen verrannollinen etäisyyden neliöön. Kun vaaka-akselina on $\\tfrac{1}{r^2}$, pisteet ovat origon kautta kulkevalla suoralla. Pallon 2 varaus kaksinkertaistui $+20\\,\\text{nC}$:sta $+40\\,\\text{nC}$:iin. Silloin voima kaksinkertaistui $0{,}999\\,\\text{mN}$:sta $2{,}00\\,\\text{mN}$:iin. Voima on siis suoraan verrannollinen varaukseen. Molempiin palloihin vaikutti aina yhtä suuri voima, myös silloin, kun varaukset olivat eri suuret. Kun $q_2$ muutettiin negatiiviseksi, voiman suuruus pysyi samana. Pallot alkoivat kuitenkin vetää toisiaan puoleensa. Arvot ovat mallin laskemia.",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten voima riippuu pallojen etäisyydestä ja pallon 2 varauksesta? Kumpaan palloon vaikuttaa suurempi voima? Mitä varauksen merkin vaihtaminen muutti? Mihin suuntaan kenttäviivat kulkevat positiivisesta ja negatiivisesta varauksesta?",
+      "model": "Etäisyys kaksinkertaistui $3{,}0\\,\\text{cm}$:stä $6{,}0\\,\\text{cm}$:iin. Silloin voima pieneni $3{,}99\\,\\text{mN}$:sta $0{,}999\\,\\text{mN}$:iin eli neljäsosaan. Nelinkertaisella etäisyydellä $12\\,\\text{cm}$ voima oli kuudestoistaosa, $0{,}250\\,\\text{mN}$. Voima on siis kääntäen verrannollinen etäisyyden neliöön. Kun vaaka-akselina on $\\tfrac{1}{r^2}$, pisteet ovat origon kautta kulkevalla suoralla. Pallon 2 varaus kaksinkertaistui $+20\\,\\text{nC}$:sta $+40\\,\\text{nC}$:iin. Silloin voima kaksinkertaistui $0{,}999\\,\\text{mN}$:sta $2{,}00\\,\\text{mN}$:iin. Voima on siis suoraan verrannollinen varaukseen. Molempiin palloihin vaikutti aina yhtä suuri voima, myös silloin, kun varaukset olivat eri suuret. Kun $q_2$ muutettiin negatiiviseksi, voiman suuruus pysyi samana. Pallot alkoivat kuitenkin vetää toisiaan puoleensa. Kenttäviivat lähtivät positiivisesta varauksesta ulospäin. Ne päättyivät negatiiviseen varaukseen. Arvot ovat mallin laskemia.",
       "criteria": [
         "Vastaus kertoo, että kaksinkertainen etäisyys antaa neljäsosan voimasta, ja perustelee sen taulukon luvuilla.",
         "Vastaus kertoo, että voima kaksinkertaistuu, kun toinen varaus kaksinkertaistuu.",
         "Vastaus kertoo, että molempiin palloihin vaikuttavat voimat ovat yhtä suuret, vaikka varaukset ovat eri suuret.",
-        "Vastaus kertoo, että varauksen merkki määrää, hylkivätkö vai vetävätkö pallot toisiaan, mutta ei voiman suuruutta."
+        "Vastaus kertoo, että varauksen merkki määrää, hylkivätkö vai vetävätkö pallot toisiaan, mutta ei voiman suuruutta.",
+        "Vastaus kertoo, mihin suuntaan kenttäviivat kulkevat: positiivisesta varauksesta ulospäin ja negatiiviseen varaukseen sisäänpäin."
       ]
     },
     {
