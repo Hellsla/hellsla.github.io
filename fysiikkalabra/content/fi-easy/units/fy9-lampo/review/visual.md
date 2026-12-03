@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9678d2ee3998814b
+CONTENT-HASH: 178e772f13a2696a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] s8 c) Mallivastaus — comma before a capital: "…tarvittava $3{,}78\,\text{kJ}$, Siksi jää ehtii lämmetä…" — change to a full stop: "…$3{,}78\,\text{kJ}$. Siksi jää ehtii lämmetä…". The paragraph also repeats the comparison 20,1 kJ vs 3,78 kJ twice; the second pass can go.
-- [Minor] s8 b) Järkevyys — "Sama energia riittäisi nostamaan koko veden lämpötilaa vain $24\,\text{K}$" is confusing (the water cools 24 K; it does not warm). Suggest: "Vesi jäähtyy vain $24\,\text{K}$ ja luovuttaa $20{,}1\,\text{kJ}$, mikä on selvästi vähemmän kuin kaiken jään sulattamiseen tarvittava $53{,}9\,\text{kJ}$." (for science: check the intended meaning.)
-- [Minor] s8 d) Järkevyys — one very long sentence with semicolon and "$53{,}9\,\text{kJ}$:sta"; split in two at the semicolon.
-- [Minor] s8 Yleisiä virheitä / Hyväksytään myös — blank line doubled before "Hyväksytään myös" (source only, no visible effect).
+- [Minor] Tutki graph (stage-tutki-390-1): x-axis tick numbers (40 ... 320) sit very close together at 390 px and the axis title overlaps visually little room; use every second tick label or a larger label gap.
+- [Minor] Theory graph (selita-390-3): in-plot labels ("Q = sm = 334 kJ", "Q = cmΔT = 419 kJ") render at about 10 px on a phone; slightly larger type would help. The first point at about -10 degC lies close to the y-axis and is easily missed.
+- [Minor] Sovella solutions (sovella-390-6, -9, -10): units written as stacked fractions inside substitutions (J over kg·K, W over K) are tiny on a phone; a slash form J/(kg·K) in the Sijoitus lines would read better. Known/unchanged convention, not blocking.
+- [Minor] Yleisiä virheitä: the quotation "Kahvissa on paljon lämpöä." shows straight-looking marks; use Finnish ”…” on both sides.
+- [Minor] s2 task text (changed sentence "Varaava takka varastoi energiaa kiveen ja luovuttaa sitä lämpönä huoneeseen pitkään."): correct and consistent with "ei lämpöä kappaleessa" (energy stored, heat only in transfer). The next sentence "Kivimassa luovuttaa lämpöä huoneisiin seuraavan vuorokauden aikana" repeats it slightly; "Häviö on 150 W jokaista kelviniä kohti, joka on sisälämpötilan ja ulkolämpötilan erona" could be "...sisä- ja ulkolämpötilan eroa kohti". Optional.
 
 ## Checked
-- Hash verified (9678d2ee3998814b, shots stamp current). Opened sovella-390-3, -4, -6, -7, -9, -10, -11 (the s3/s5 rows, ΔT "Annettu" lines, Ratkaisu cards with Sijoitus blocks, ΔT_sisä task) and tarkista-390-3/-4/-5 (selitystehtävä, self-assessment).
-- Open solutions at the 366 px capture width: Annettu, Kaava, Sijoitus and rubric rows break at meaningful boundaries, no clipping, crowding or horizontal overflow; framed formulas sit inside their cards.
-- s8 solution (new task) judged from the source text, since I found no separate open capture of it among the sovella parts; its aligned blocks follow the same pattern as the rendered tasks. No separate 360 px capture exists; the three known clipped older formulas (docs/clipped-formulas/FY9.tsv) are not counted.
-- Editorial: s3, s5, s7, s8 solutions read in the source; language fluent, glossary terms consistent.
+- Hash verified 178e772f13a2696a at start and end. check_layout fy9-lampo --width 360 OK (fi-easy; en known clipped formula).
+- Opened: contact-1..3, top-390, intro-1280, stage-selita-390-1..4 and 1280-2,3 (theory, map figure, heating graph, formulas), stage-tutki-390-1 (graph), stage-sovella-390-6 and -9 (open solutions, hints), stage-exercises-390/1280 (collapsed list; s2 judged from tasks.json text, no open-s2 capture at 360 px, so open solutions were judged from the 390 captures and check_layout 360 OK).
+- Hero scene fine; formulas clean, decimal comma and units correct; no red KaTeX.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
