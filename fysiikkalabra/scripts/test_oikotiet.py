@@ -1,6 +1,6 @@
 """Oikotiet at the start of a FY9 unit (work queue 33.3; scripts/oikotiet.py).
 Usage: python scripts/test_oikotiet.py [site|preview]
-Every FY9 review unit has "Testaa lähtötasosi", "Kertaa teoria" and "Ratkaise yo-tyylinen tehtävä" (names from lang inquiry.sc_*) before its illustration, each taking the student to
+Every FY9 review unit has "Testaa lähtötasosi", "Kertaa teoria" and "Yo-tehtävä" (names from lang inquiry.sc_*) before its illustration, each taking the student to
 its part (in view under the sticky bar, the task's situation shown at once); the practice exam (fy9-harjoituskoe) has its own names from its own headings: Kokeen ohjeet, Osa I, Osa II,
 Osa III. Languages fi, en, fi-easy; 360 and 1280 px; no overflow, links 44 px; Tab and Enter reach a shortcut. Exit status 1 on any failure."""
 import functools, http.server, json, pathlib, re, sys, threading
