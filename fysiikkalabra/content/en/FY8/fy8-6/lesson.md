@@ -2,7 +2,7 @@
 
 > **Why** does a blue LED need a higher voltage than a red LED to light up?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: on a laboratory bench there is an adjustable voltage source, from which a red and a black lead take the current to a breadboard. On the board are four LEDs side by side at the same voltage. The red and yellow LEDs shine brightly and send out their light as wavy lines, the green one glows dimly, and the blue LED is dark." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: on a laboratory bench there is an adjustable voltage source, from which a red and a black lead take the current to a breadboard. On the board are four LEDs side by side at the same supply voltage (the protective resistors are left out of the picture). The red and yellow LEDs shine brightly and send out their light as wavy lines, the green one glows dimly, and the blue LED is dark." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-6-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

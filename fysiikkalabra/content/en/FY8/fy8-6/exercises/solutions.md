@@ -69,7 +69,7 @@ $$, so $\lambda = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{2.2748 \cdot
 &1240\,\text{eV}\,\text{nm} : 1.42\,\text{eV} \\
 &\approx 870\,\text{nm}
 \end{aligned}
-$$. The wavelength is over $700\,\text{nm}$, so the light is infrared. That fits, because the energy gap is smaller than the energy of a photon of red light, about $1.8\,\text{eV}$.
+$$. The wavelength is over $700\,\text{nm}$, so the light is infrared. That fits, because the energy gap is smaller than the energy of a photon at the red edge of visible light, about $1.8\,\text{eV}$.
 
 ## fy8-6-L1-05
 **Given:** slope of the fitted line $k = 4.10 \cdot 10^{-15}\,\text{V}\,\text{s}$, elementary charge $e = 1.602 \cdot 10^{-19}\,\text{C}$
@@ -116,7 +116,7 @@ $$, so $e\lambda = 1.602 \cdot 10^{-19}\,\text{C} \cdot 470 \cdot 10^{-9}\,\text
 \begin{aligned}
 1240\,\text{V}\,\text{nm} : 470\,\text{nm} &\approx 2.6\,\text{V}
 \end{aligned}
-$$. The voltage is greater than that of a red LED, about $1.9\,\text{V}$, because a photon of blue light needs more energy. The measured threshold voltage is usually slightly smaller than this estimate. In the data sets of this chapter the difference is about $0.1\,\text{V}$.
+$$. The voltage is greater than that of a red LED, about $1.9\,\text{V}$, because a photon of blue light needs more energy. In the data sets of this chapter the measured threshold voltage is slightly smaller than this estimate. In the data sets of this chapter the difference is about $0.1\,\text{V}$.
 
 ## fy8-6-L2-02
 **Given:** peak wavelength $\lambda = 605\,\text{nm}$, threshold voltage $U_\text{k} = 1.95\,\text{V}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $e = 1.602 \cdot 10^{-19}\,\text{C}$
@@ -530,7 +530,7 @@ Check from the points of the line: it passes through $(4.6;\ 1.80)$ and $(7.0;\ 
 
 **Substitution:** $\lambda = \dfrac{2.998 \cdot 10^8\,\text{m/s}}{5.8 \cdot 10^{14}\,\text{Hz}} = 5.169 \cdot 10^{-7}\,\text{m}$. In nanometres $5.169 \cdot 10^{-7}\,\text{m} = 5.169 \cdot 10^{-7} \cdot 10^9\,\text{nm} = 516.9\,\text{nm}$.
 
-**Answer:** $\lambda = 517\,\text{nm}$, three significant figures like the constant $c$ and the value read from the graph. The wavelength is in the region of green light, so the LED is green.
+**Answer:** $\lambda \approx 520\,\text{nm}$ (calculated $516.9\,\text{nm}$), two significant figures like the frequency read from the graph, $5.8 \cdot 10^{14}\,\text{Hz}$. The wavelength is in the region of green light, so the LED is green.
 
 **Reasonableness:** The peak wavelength of a green LED is about $500$–$550\,\text{nm}$ and its threshold voltage about $2.3\,\text{V}$, so the result fits. With round numbers $c : f$ is about $5 \cdot 10^{-7}\,\text{m}$. For $2.30\,\text{V}$ the formula would give the wavelength $\tfrac{hc}{eU_\text{k}} = 539\,\text{nm}$; the measured line gives a shorter wavelength because the measured threshold voltage is lower than $\tfrac{hc}{e\lambda}$.
 

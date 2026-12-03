@@ -61,7 +61,7 @@
         {
           "text": "Only gamma radiation, because a photon ionises so rarely that most of them pass through the plate.",
           "correct": true,
-          "feedback": "The values of the model support this: behind the aluminium the gamma source gave $535$ pulses in $10\\,\\text{s}$, but the beta and alpha sources only $4$ and $9$, which is the level of background radiation within random variation. The paper did not stop beta radiation ($550$ pulses), but $5\\,\\text{mm}$ of aluminium did."
+          "feedback": "The values of the model support this: behind the aluminium the gamma source gave $535$ pulses in $10\\,\\text{s}$, but the beta and alpha sources only $4$ and $9$, which is of the order of background radiation: the background is about $4$ pulses, and $9$ pulses is very small next to the $535$ of the gamma source. The paper did not stop beta radiation ($550$ pulses), but $5\\,\\text{mm}$ of aluminium did."
         },
         {
           "text": "Beta and gamma radiation, because both pass through paper.",

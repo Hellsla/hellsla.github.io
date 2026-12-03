@@ -56,11 +56,11 @@ Fotonin energia on $E = hf$ (luku *Valosähköinen ilmiö ja fotoni*). Siksi rat
 ```pysahdy
 Röntgenfotonin energia on $60\,\text{keV}$ ja se luovuttaa kaiken energiansa vedelle. Yhden molekyylin ionisointi vaatii $12{,}6\,\text{eV}$. Kuinka monta molekyyliä fotoni voi enintään ionisoida?
 ---
-$n = \tfrac{6{,}0 \cdot 10^{4}\,\text{eV}}{12{,}6\,\text{eV}} = 4762$, ja enintään-arvo pyöristetään alas. Fotoni voi siis ionisoida enintään noin $4{,}7 \cdot 10^{3}$ molekyyliä. Näkyvän valon fotoni ($1{,}7\,\text{eV} - 3{,}3\,\text{eV}$) ei ionisoisi yhtäkään.
+$n = \tfrac{6{,}0 \cdot 10^{4}\,\text{eV}}{12{,}6\,\text{eV}} \approx 4761{,}9$. Molekyylejä on kokonaisluku, joten enintään-arvo pyöristetään alas. Fotoni voi siis ionisoida enintään noin $4{,}7 \cdot 10^{3}$ molekyyliä. Näkyvän valon fotoni ($1{,}7\,\text{eV} - 3{,}3\,\text{eV}$) ei ionisoisi yhtäkään.
 ```
 
 ### Ionisaatio siirtää säteilyn energiaa aineeseen
-Ionisoiva hiukkanen ei yleensä menetä energiaansa kerralla. Se irrottaa matkallaan elektronin toisensa perään. Ilmassa yksi ionipari vie keskimäärin energian $W \approx 34\,\text{eV}$. Se on enemmän kuin molekyylien ionisaatioenergia, koska osa energiasta kuluu molekyylien virittämiseen eli energiatilan nostamiseen. Osa kuluu myös irronneiden elektronien liike-energiaksi. Kun hiukkasen koko liike-energia $E$ siirtyy aineeseen, ioniparien määrä on
+Ionisoiva hiukkanen ei yleensä menetä energiaansa kerralla. Se irrottaa matkallaan elektronin toisensa perään. Ilmassa yksi ionipari vie keskimäärin energian $W \approx 34\,\text{eV}$. Se on enemmän kuin molekyylien ionisaatioenergia, koska osa energiasta kuluu molekyylien virittämiseen eli energiatilan nostamiseen. Osa jää myös irronneiden elektronien liike-energiaksi. Siitä osa kuluu myöhemmin uusiin ionisaatioihin, mutta hitaimmat elektronit eivät enää pysty ionisoimaan, vaan niiden energia jää aineen sisäenergiaksi. Kun hiukkasen koko liike-energia $E$ siirtyy aineeseen, ioniparien määrä on
 ```latex
 n_\text{i} = \frac{E}{W}
 ```
@@ -88,7 +88,7 @@ Neutraalit **neutronit** ionisoivat samaan tapaan epäsuorasti. Ne törmäävät
   <foreignObject x="224" y="347.5" width="374" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{ionipari: positiivinen ioni ja}\ e^-$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy8/hfir-refueling.webp" alt="Syvä vesiallas ylhäältä. Pohjalla on reaktori, josta loistaa sinistä valoa."><figcaption>Tutkimusreaktori vesialtaan pohjalla. Sininen valo syntyy, kun varatut hiukkaset, enimmäkseen elektronit, kulkevat vedessä nopeammin kuin valo vedessä. Paksu vesi vaimentaa säteilyä. Siksi altaan reunalla voi olla turvallisesti.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy8/hfir-refueling.webp" alt="Syvä vesiallas ylhäältä. Pohjalla on reaktori, josta loistaa sinistä valoa."><figcaption>Tutkimusreaktori vesialtaan pohjalla. Sininen valo syntyy, kun varatut hiukkaset, enimmäkseen elektronit, kulkevat vedessä nopeammin kuin valo vedessä. Paksu vesi vaimentaa säteilyä eli heikentää sitä, niin että vähemmän pääsee läpi. Siksi altaan reunalla voi olla turvallisesti.</figcaption></figure>
 
 ```pysahdy
 Alfa- ja beetahiukkasen liike-energia on kummallakin $4{,}0\,\text{MeV}$, ja ne pysähtyvät ilmaan. Oleta, että kummallekin $W \approx 34\,\text{eV}$. Vertaa niiden tuottamia ionipareja ensin yhteensä ja sitten yhden sentin matkalla.
@@ -99,7 +99,7 @@ Kumpikin tuottaa $\tfrac{4{,}0 \cdot 10^{6}\,\text{eV}}{34\,\text{eV}} \approx 1
 ### Läpäisykyky
 **Läpäisykyky** kertoo, kuinka paksun ainekerroksen säteily läpäisee. Mitä tiheämmin säteily ionisoi, sitä nopeammin se luovuttaa energiansa. Silloin jo ohut kerros pysäyttää sen. Siksi alfasäteilyllä on pienin läpäisykyky ja gammasäteilyllä suurin.
 
-Taulukon viimeinen sarake kertoo, mikä pysäyttää alfa- ja beetasäteilyn ja mikä vaimentaa gamma- ja neutronisäteilyä tehokkaasti. Röntgensäteily on fotonisäteilyä ja käyttäytyy kuten gammasäteily.
+Taulukon sarake "Ilmassa" kertoo kantaman eli matkan, jonka jälkeen hiukkanen pysähtyy varmasti. Taulukon viimeinen sarake kertoo, mikä pysäyttää alfa- ja beetasäteilyn ja mikä vaimentaa gamma- ja neutronisäteilyä tehokkaasti. Röntgensäteily on fotonisäteilyä ja käyttäytyy kuten gammasäteily.
 
 | Säteily | Mitä se on | Varaus | Ilmassa | Este |
 | --- | --- | --- | --- | --- |
@@ -147,7 +147,7 @@ Jokainen ionisoiva tapahtuma laukaisee samanlaisen vyöryn. Pulssi on siis yhtä
 
 Mittari laskee aina myös **taustasäteilyä**. Sitä tulee maaperästä, rakennusmateriaaleista, ilman radonista ja avaruudesta. Tausta mitataan erikseen ilman lähdettä ja vähennetään tuloksesta. Pulssimäärä vaihtelee satunnaisesti. Siksi vertailtavien mittausten on oltava riittävän pitkiä.
 
-Säteilylajia voi arvioida esteiden avulla. Jos paperiarkki vähentää pulssimäärää voimakkaasti, säteily on luultavasti alfasäteilyä. Päätelmä edellyttää tähän sopivaa ohutikkunaista mittaria ja tunnettua mittausjärjestelyä. Pelkkä pulssimäärä ei kuitenkaan yksin osoita säteilylajia varmasti. Mittarin lukema riippuu myös hiukkasten energiasta, lähteen etäisyydestä ja ilmaisimen ikkunasta. Gammafotoneista GM-putki havaitsee vain pienen osan, koska useimmat kulkevat ohuen kaasun läpi vuorovaikuttamatta. Säteilyn energiaa mittaavat esimerkiksi tuikeilmaisimet. Henkilön saamaa säteilyä seurataan annosmittareilla. Koulun suljettuja säteilylähteitä käsitellään vain opettajan valvonnassa pihdeillä. Lähteet palautetaan säilytykseen heti mittauksen jälkeen.
+Säteilylajia voi arvioida esteiden avulla. Jos paperiarkki vähentää pulssimäärää voimakkaasti, säteily on luultavasti alfasäteilyä. Päätelmä edellyttää tähän sopivaa mittaria, jonka ikkuna on ohut, jotta alfahiukkaset pääsevät sisään, ja tunnettua mittausjärjestelyä. Pelkkä pulssimäärä ei kuitenkaan yksin osoita säteilylajia varmasti. Mittarin lukema riippuu myös hiukkasten energiasta, lähteen etäisyydestä ja ilmaisimen ikkunasta. Gammafotoneista GM-putki havaitsee vain pienen osan, koska useimmat kulkevat ohuen kaasun läpi vuorovaikuttamatta. Säteilyn energiaa mittaavat esimerkiksi tuikeilmaisimet, joissa säteily saa erityisen aineen välähtämään. Henkilön saamaa säteilyä seurataan annosmittareilla. Koulun suljettuja säteilylähteitä käsitellään vain opettajan valvonnassa pihdeillä. Lähteet palautetaan säilytykseen heti mittauksen jälkeen.
 
 ### Säteily elimistössä
 Säteilyn biologiset vaikutukset alkavat fysiikasta: ionisaatio katkaisee kemiallisia sidoksia. Säteily voi ionisoida suoraan solun DNA:ta. DNA on molekyyli, joka sisältää solun perimän. Tätä sanotaan suoraksi vaikutukseksi.
@@ -160,7 +160,7 @@ Elimistölle on haitallisinta, kun paljon ionisaatioita osuu lyhyelle matkalle. 
 
 Kehon ulkopuolella alfasäteily on lähes vaaratonta, koska se ei läpäise ihon kuollutta pintakerrosta. Jos alfasäteilijä joutuu hengityksen, ruoan tai haavan kautta elimistöön, se luovuttaa kaiken energiansa elävän kudoksen muutamaan solukerrokseen. Suomessa tärkein tällainen lähde on sisäilman radon. Sen hajoamistuotteet jäävät keuhkoihin. Gammasäteily taas läpäisee kehon, joten ulkoinenkin gammalähde säteilyttää sisäelimiä.
 
-Säteilylaji ei kuitenkaan yksin ratkaise, kuinka vaarallinen radioaktiivinen aine on. Kokonaisriski riippuu myös aineen aktiivisuudesta ja säteilyn energiasta. Siihen vaikuttaa myös, kuinka paljon ainetta elimistöön joutuu, mihin elimeen se kertyy ja kuinka nopeasti se poistuu. Lisäksi vaikuttaa radionuklidin puoliintumisaika. Siksi sisäisiä säteilylähteitä ei voi asettaa vaarallisuusjärjestykseen pelkän säteilylajin perusteella.
+Säteilylaji ei kuitenkaan yksin ratkaise, kuinka vaarallinen radioaktiivinen aine on. Kokonaisriski riippuu myös aineen aktiivisuudesta eli siitä, kuinka monta ydintä hajoaa sekunnissa, ja säteilyn energiasta. Siihen vaikuttaa myös, kuinka paljon ainetta elimistöön joutuu, mihin elimeen se kertyy ja kuinka nopeasti se poistuu. Lisäksi vaikuttaa radionuklidin eli tietyn radioaktiivisen atomilajin puoliintumisaika. Siksi sisäisiä säteilylähteitä ei voi asettaa vaarallisuusjärjestykseen pelkän säteilylajin perusteella.
 
 Säteilyn vaikutusta elimistöön kuvataan **absorboituneella annoksella**. Se kertoo, kuinka paljon säteilyn energiaa on siirtynyt kilogrammaan kudosta. Suuri annos lyhyessä ajassa tappaa niin paljon soluja, että kudoksen toiminta häiriintyy. Pienten annosten arvioidaan lisäävän syövän riskiä. Annoksia, niiden yksiköitä ja säteilyltä suojautumista käsitellään luvussa *Säteilyannos ja säteilyturvallisuus Suomessa*.
 
@@ -265,7 +265,7 @@ Puoliintumispaksuus riippuu aineen tiheydestä, koostumuksesta (eli siitä, mist
 | betoni | $39\,\text{mm}$ |
 | vesi | $81\,\text{mm}$ |
 
-Lähde: laskettu NIST XCOM -tietokannan vaimennuskertoimista kapealle säteelle, pyöristetty. Leveässä säteessä osa sironneista fotoneista osuu silti mittariin. Siksi todellinen suoja päästää läpi hieman enemmän kuin yhtälö antaa.
+Lähde: laskettu NIST XCOM -tietokannan vaimennuskertoimista kapealle säteelle, pyöristetty. Leveässä säteessä osa sironneista fotoneista osuu silti mittariin. Siksi todellinen suoja päästää läpi enemmän kuin yhtälö antaa. Ero kasvaa, kun este on paksu ja säde leveä.
 
 Yhtälö koskee vain fotonisäteilyä. Alfa- ja beetahiukkaset menettävät energiaansa vähitellen jokaisessa ionisaatiossa. Siksi niillä on kantama: tietyn paksuuden jälkeen yksikään hiukkanen ei pääse läpi.
 
@@ -275,10 +275,10 @@ Gamma- tai röntgenfotoni ei menetä energiaansa vähitellen. Se poistuu sätees
 | Vuorovaikutus | Mitä tapahtuu | Milloin todennäköisin |
 | --- | --- | --- |
 | Valosähköinen absorptio | Fotoni antaa koko energiansa atomin elektronille ja häviää (luku *Valosähköinen ilmiö ja fotoni*). | pienet energiat ja suuri järjestysluku |
-| Comptonin sironta | Fotoni antaa osan energiastaan elektronille. Se jatkaa pienempienergisenä uuteen suuntaan (Comptonin ilmiö, luku *Valo ja elektroni aaltoina ja hiukkasina*). | keskisuuret energiat, erityisesti kevyissä aineissa |
+| Comptonin sironta | Fotoni antaa osan energiastaan elektronille. Se jatkaa uuteen suuntaan pienemmällä energialla (Comptonin ilmiö, luku *Valo ja elektroni aaltoina ja hiukkasina*). | keskisuuret energiat, erityisesti kevyissä aineissa |
 | Parinmuodostus | Fotoni muuttuu ytimen lähellä elektroniksi ja positroniksi. Energian on oltava vähintään $2m_ec^2 = 1{,}022\,\text{MeV}$ (luku *Standardimalli: perushiukkaset ja vuorovaikutukset*). | suuret energiat ja suuri järjestysluku |
 
-Valosähköisen absorption todennäköisyys pienenee jyrkästi, kun fotonin energia kasvaa. Se kasvaa voimakkaasti, kun alkuaineen järjestysluku kasvaa. Vedessä ja pehmytkudoksessa se on yleisin vuorovaikutus vain alle noin $0{,}03\,\text{MeV}$:n energioilla. Lyijyssä se on yleisin noin $0{,}5\,\text{MeV}$:iin asti. Comptonin sironta on vedessä yleisin laajalla välillä noin $0{,}03$–$25\,\text{MeV}$. Lyijyssä se on yleisin vain välillä noin $0{,}5$–$5\,\text{MeV}$. Suuremmilla energioilla yleisin on parinmuodostus. Siksi lyijy vaimentaa röntgensäteilyä erityisen hyvin. Samasta syystä luu erottuu röntgenkuvassa pehmytkudoksesta (luku *Säteily lääketieteessä ja teknologiassa*).
+Valosähköisen absorption todennäköisyys pienenee jyrkästi, kun fotonin energia kasvaa. Se kasvaa voimakkaasti, kun alkuaineen järjestysluku kasvaa. Vedessä ja pehmytkudoksessa se on yleisin vuorovaikutus vain alle noin $0{,}03\,\text{MeV}$:n energioilla. Lyijyssä se on yleisin noin $0{,}5\,\text{MeV}$:iin asti. Comptonin sironta on vedessä yleisin laajalla välillä noin $0{,}03$–$25\,\text{MeV}$. Lyijyssä se on yleisin vain välillä noin $0{,}5$–$5\,\text{MeV}$. Suuremmilla energioilla yleisin on parinmuodostus. Röntgensäteilyn energioilla lyijyssä on yleisin valosähköinen absorptio, ja sen todennäköisyys kasvaa voimakkaasti järjestysluvun mukana. Siksi lyijy vaimentaa röntgensäteilyä erityisen hyvin. Samasta syystä luu erottuu röntgenkuvassa pehmytkudoksesta (luku *Säteily lääketieteessä ja teknologiassa*).
 
 ## Esimerkki
 Cesium-137-lähdettä säilytetään lyijysuojassa. Lyijyn puoliintumispaksuus cesium-137:n gammasäteilylle on $5{,}5\,\text{mm}$. Kuinka paksu lyijykerros vaimentaa gammasäteilyn intensiteetin $5{,}0\,\%$:iin alkuperäisestä?
@@ -326,7 +326,7 @@ d = d_{1/2} \cdot \frac{\ln (I_0 : I)}{\ln 2}
 **Järkevyys.** Neljä puoliintumispaksuutta eli $22\,\text{mm}$ päästäisi läpi $\left(\tfrac{1}{2}\right)^{4} = 6{,}25\,\%$. Viisi puoliintumispaksuutta eli $27{,}5\,\text{mm}$ päästäisi läpi noin $3{,}1\,\%$. Tavoite $5{,}0\,\%$ on näiden välissä, ja niin on myös paksuus $24\,\text{mm}$.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että säteilytetty esine tai ruoka muuttuu itse radioaktiiviseksi. Tavallisessa steriloinnissa (esimerkiksi koboltti-60:n gammasäteily) ja lääketieteessä käytetty gamma-, röntgen- ja elektronisäteily kuitenkin vain ionisoi atomeja tai siirtää niille energiaa. Sen energia ei riitä muuttamaan ytimiä, joten aine ei muutu radioaktiiviseksi. Esimerkiksi sairaalatarvikkeet steriloidaan gammasäteilyllä, ja ne ovat sen jälkeen yhtä turvallisia käsitellä kuin ennenkin.
+Moni ajattelee, että säteilytetty esine tai ruoka muuttuu itse radioaktiiviseksi. Tavallisessa steriloinnissa (esimerkiksi koboltti-60:n gammasäteily) ja röntgenkuvauksessa käytetty gamma-, röntgen- tai elektronisäteily, jonka energia on alle noin $10\,\text{MeV}$, kuitenkin vain ionisoi atomeja tai siirtää niille energiaa. Sen energia ei riitä muuttamaan ytimiä, joten aine ei muutu radioaktiiviseksi. Esimerkiksi sairaalatarvikkeet steriloidaan gammasäteilyllä, ja ne ovat sen jälkeen yhtä turvallisia käsitellä kuin ennenkin.
 
 Ainetta voi tehdä radioaktiiviseksi lähinnä neutronisäteily, koska neutronit sitoutuvat ytimiin (luku *Fissio, fuusio ja ydinvoima*). Haitallista on se, että radioaktiivista *ainetta* joutuu iholle tai elimistöön. Haitta ei johdu siitä, että esine on ollut säteilyssä.
 

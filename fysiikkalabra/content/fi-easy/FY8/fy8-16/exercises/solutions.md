@@ -328,7 +328,7 @@ Ne ovat yksittäisiä tapahtumia, eivätkä ne tuota lähes täsmälleen samanla
 
 **Periaate:** Hubblen ja Lemaîtren lain $v = H_0\,d$ mukaan pisteiden $(d, v)$ pitäisi olla suoralla, joka kulkee origon kautta. Suoran kulmakerroin on $H_0$. Mittauspisteet eivät ole täsmälleen suoralla, koska mittauksissa on epävarmuutta ja galakseilla on myös omaa liikettä.
 
-**Kuvaajan lukeminen:** Piirretään vaaka-akselille $d$ ($0\text{–}250\,\text{Mpc}$) ja pystyakselille $v$ ($0\text{–}17\,000\,\text{km/s}$). Merkitään yhdeksän pistettä. Sovitettu suora kulkee origon kautta, esimerkiksi pisteen $(200\,\text{Mpc}, 13\,700\,\text{km/s})$ kautta. Sen kulmakerroin on $\dfrac{13\,700\,\text{km/s}}{200\,\text{Mpc}} = 68{,}5\,\tfrac{\text{km/s}}{\text{Mpc}}$. Silmällä sovitettu suora antaa noin $65$–$72\,\tfrac{\text{km/s}}{\text{Mpc}}$. Tarkista kuvaajasi: suoran tulee kulkea origon kautta.
+**Kuvaajan lukeminen:** Piirretään vaaka-akselille $d$ ($0\text{–}250\,\text{Mpc}$) ja pystyakselille $v$ ($0\text{–}17\,000\,\text{km/s}$). Merkitään yhdeksän pistettä. Sovitettu suora kulkee origon kautta, esimerkiksi pisteen $(200\,\text{Mpc}, 13\,700\,\text{km/s})$ kautta. Sen kulmakerroin on $\dfrac{13\,700\,\text{km/s}}{200\,\text{Mpc}} = 68{,}5\,\tfrac{\text{km/s}}{\text{Mpc}}$. Silmällä sovitettu suora antaa noin $65$–$71\,\tfrac{\text{km/s}}{\text{Mpc}}$. Tarkista kuvaajasi: suoran tulee kulkea origon kautta.
 
 **Kaava:** $v = H_0\,d$. Kulmakerroin kuvaajasta ja laskennallinen pienimmän neliösumman sovitus origon kautta: $$
 \begin{aligned}
