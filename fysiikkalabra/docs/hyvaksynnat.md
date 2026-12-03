@@ -549,3 +549,14 @@ Koordinaattori listasi chatissa lisänopeutukset: "1. Kaikki sisältö-PR:t päi
 
 Opettajan vastaus sanatarkasti: "ok hyväksyn kaikki nopeuttavat muutokset, päivitä sitten aikataulu".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 196, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 06.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa PR #1060:n kuvat (head 2213f6f; `docs/audits/44-7/fy9-voimat/ennen-fi-390.png`, `jalkeen-fi-390.png`, `jalkeen-fi-1280.png`) ja kysyi: "1. Kelpaako tyyli malliksi kaikkiin muihin 13 yksikköön? 2. Korjataanko yllä mainitut kolme kohtaa ennen jatkoa? Suosittelen korjausta." Kohdat: köysikuvan päällekkäiset merkinnät (T₂, m₁), selitystekstit ulottuvat kuvan reunaan, kuvat suuremmiksi (laatikon alle).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 197 | #1060 ja työjono 44.7:n muut PR:t | FY9 "mistä tunnistan lain?" -tilannekuvat | Tyyli malliksi kaikkiin FY9-yksiköihin, kolmella korjauksella: köysikuvan merkinnät erilleen, tekstit eivät kosketa kuvaa, kuvat suuremmiksi laatikon alle. Valmiit kuvat näytetään opettajalle vielä koottuna (B 196 kohta 4) ennen kuin ne kirjataan teacher-figure-hyväksynnäksi. |
+
+Opettajan vastaus sanatarkasti: "ok".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 197, docs/hyvaksynnat.md`.
