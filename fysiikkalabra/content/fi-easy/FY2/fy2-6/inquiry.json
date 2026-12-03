@@ -345,7 +345,7 @@
       "id": "tarkistus-2",
       "stage": "tarkista",
       "type": "numeric",
-      "title": "2. Laskutehtävä",
+      "title": "4. Laskutehtävä",
       "prompt": "Tuulivoimalan keskiteho vuoden aikana on $1{,}0\\,\\text{MW}$. Kuinka paljon energiaa se tuottaa vuodessa ($8760\\,\\text{h}$)? Vastaa gigawattitunteina.",
       "answer": 8.8,
       "unit": "GWh",
@@ -367,7 +367,7 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "3. Selitä ja vertaile",
+      "title": "5. Selitä ja vertaile",
       "prompt": "Vertaile ydinvoimaa ja tuulivoimaa vähintään kolmella kriteerillä (esimerkiksi teho, säädettävyys, varastoitavuus, ympäristö). Kumpi sopii perusvoimaksi? Perustele.",
       "criteria": [
         "Vertailen vähintään kolmea kriteeriä.",

@@ -83,7 +83,7 @@ Tuulivoimalan teho vaihtelee sään mukaan, mutta sitä ei voi säätää tarpee
 **Vastaus:** $2800\,\text{h}$ eli $2{,}8 \cdot 10^{3}\,\text{h}$ (laskettu arvo $2750\,\text{h}$ pyöristettynä), kaksi merkitsevää numeroa kuten tehossa $4{,}0\,\text{MW}$.
 **Järkevyys:** Jos voimala toimisi koko vuoden nimellisteholla, se tuottaisi $4{,}0\,\text{MW} \cdot 8760\,\text{h} = 35\,040\,\text{MWh} \approx 35\,\text{GWh}$. Lasku $11 : 35 \approx 0{,}31$. Aika $2750\,\text{h}$ on noin $31\,\%$ vuoden $8760$ tunnista. Se sopii tuulivoimalalle, joka ei tuota nimellisteholla koko ajan.
 
-## fy2-6-L1-09
+## fy2-6-L2-09
 **Kysytty:** noin kuinka monen omakotitalon vuosikulutuksen tuulivoimala tuottaa vuodessa, suuruusluokka
 **Periaate:** Voimala tuottaa energian $E = P_\text{ka}\, t$. Tuulivoimalan keskiteho on annettu osuus nimellistehosta. Talojen määrä saadaan jakamalla voimalan vuosienergia yhden talon vuosikulutuksella. Molempien pitää olla samassa yksikössä.
 **Mallivastaus:** Keskiteho on
@@ -283,14 +283,14 @@ $$
 **Järkevyys:** Tarkistus vuosienergioilla: ydinvoima $$
 \begin{aligned}
 &0{,}90 \cdot 600\,\text{MW} \cdot 8760\,\text{h} \\
-&\approx 4{,}7\,\text{TWh}
+&\approx 4{,}73\,\text{TWh}
 \end{aligned}
 $$ ja tuulipuisto $$
 \begin{aligned}
 &0{,}33 \cdot 600\,\text{MW} \cdot 8760\,\text{h} \\
-&\approx 1{,}7\,\text{TWh}
+&\approx 1{,}73\,\text{TWh}
 \end{aligned}
-$$, ja $4{,}7 : 1{,}7 \approx 2{,}8$. Sama nimellisteho ei siis tarkoita samaa vuosienergiaa.
+$$, ja $4{,}73 : 1{,}73 \approx 2{,}7$. Sama nimellisteho ei siis tarkoita samaa vuosienergiaa.
 
 ## fy2-6-L3-03
 **Annettu:** Olkiluoto 3:n nimellisteho $P_\text{O} = 1600\,\text{MW}$ ja keskiteho $90\,\%$ siitä, aurinkopuiston keskiteho $11\,\%$ nimellistehosta, molemmille sama aika $t$ (vuosi)
@@ -419,7 +419,7 @@ Suositus perustuu kuitenkin vain tähän esimerkkiaineistoon ja pelkkään raken
 \end{aligned}
 $$. Lasku $289\,080 : 876\,000 = 0{,}33$.
 
-## fy2-6-L1-10
+## fy2-6-L2-10
 **Annettu:** teho $P = 2{,}0\,\text{MW}$, aika $t = 1\,\text{h}$; jyrsinturpeen lämpöarvo MAFY-taulukosta (Polttoaineiden LHV-lämpöarvoja, jyrsinturve) $H = 10\,\tfrac{\text{MJ}}{\text{kg}}$
 **Kysytty:** palavan turpeen massa $m$ kilogrammoina
 **Periaate:** Palamisessa vapautuva energia tunnissa on $E = Pt$, kun vapautumisteho on $P$. Toisaalta palamisessa vapautuva energia on $E = Hm$. Kun tämä ratkaistaan massan suhteen, saadaan $m$.

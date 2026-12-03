@@ -300,16 +300,16 @@
     {
       "id": "fy2-1-L3-01",
       "level": 3,
-      "text": "Skeittarin energioita mitataan half-pipessä kolmessa kohdassa.\n\nKohdassa A skeittari on levossa ja hänen potentiaalienergiansa on $900\\,\\text{J}$. Kohdassa B potentiaalienergia on $400\\,\\text{J}$ ja liike-energia $480\\,\\text{J}$. Kohdassa C potentiaalienergia on nolla ja liike-energia $750\\,\\text{J}$. Kitka muuttaa koko ajan mekaanista energiaa lämpöenergiaksi.\n\nKuinka paljon energiaa muuttuu lämpöenergiaksi kohtien B ja C välillä?",
-      "answer": 130,
+      "text": "Pulkka liukuu levosta mäen huipulta A pohjalle C kahden yhtä pitkän rinneosan kautta (A–B ja B–C). Piste B on tasan puolivälissä korkeudessa, ja nollataso on pohjalla. Kitka muuttaa kummallakin rinneosalla yhtä paljon mekaanista energiaa lämpöenergiaksi.\n\nHuipulla A pulkan ja lapsen potentiaalienergia on $2{,}4\\,\\text{kJ}$. Pohjalla C heidän liike-energiansa on $1{,}8\\,\\text{kJ}$.\n\nMikä on liike-energia kohdassa B? Anna vastaus jouleina.",
+      "answer": 900,
       "unit": "J",
       "tolerance": 0.02
     },
     {
       "id": "fy2-1-L3-02",
       "level": 3,
-      "text": "Kumipallo pudotetaan lattialle. Pallon mekaaninen energia on pudotushetkellä $5{,}00\\,\\text{J}$, ensimmäisen pompun jälkeen $4{,}00\\,\\text{J}$ ja toisen pompun jälkeen $3{,}20\\,\\text{J}$. Kuinka paljon enemmän energiaa muuttuu lämpöenergiaksi ensimmäisessä pompussa kuin toisessa?",
-      "answer": 0.2,
+      "text": "Kumipallo pudotetaan lattialle, ja sen mekaaninen energia on pudotushetkellä $5{,}00\\,\\text{J}$. Mittauksen mukaan jokaisessa pompussa viidesosa pallon silloisesta mekaanisesta energiasta muuttuu lämpöenergiaksi. Pallon pomput ovat riittävän korkeita, kun mekaaninen energia on vähintään $2{,}00\\,\\text{J}$.\n\nEnsimmäisen pompun jälkeen energia on $4{,}00\\,\\text{J}$. Ennusta, kuinka monennen pompun jälkeen energia on ensimmäisen kerran alle $2{,}00\\,\\text{J}$. Kuinka paljon energiaa on siihen mennessä muuttunut lämpöenergiaksi? Perustele energian säilymislailla, miksi tämä määrä on pallon alkuenergian ja sen jäljellä olevan energian erotus.",
+      "answer": 3.36,
       "unit": "J",
       "tolerance": 0.02
     },
@@ -324,7 +324,7 @@
     {
       "id": "fy2-1-L3-04",
       "level": 3,
-      "text": "Taulukossa on kuvitteellisen maan vuoden energian kokonaiskulutus lähteittäin (pyöristettyjä esimerkkilukuja, ei oikean maan tilasto). Maassa on $5{,}5 \\cdot 10^{6}$ asukasta. Öljy, kivihiili ja maakaasu ovat fossiilisia polttoaineita.\n\na) Laske fossiilisten polttoaineiden osuus kokonaiskulutuksesta prosentteina.\n\nb) Laske kokonaiskulutus asukasta kohti gigajouleina; $1\\,\\text{PJ} = 10^{15}\\,\\text{J}$ ja $1\\,\\text{GJ} = 10^{9}\\,\\text{J}$.\n\nc) Maa haluaa pudottaa fossiilisten osuuden alle kolmannekseen kokonaiskulutuksesta korvaamalla osan fossiilisesta energiasta vesi- ja tuulivoimalla. Kokonaiskulutus pysyy samana. Kuinka monta petajoulea fossiilista energiaa on vähintään korvattava? Perustele laskulla ja selitä energian säilymislain avulla, miksi kokonaiskulutus voi pysyä samana.",
+      "text": "Taulukossa on kuvitteellisen maan vuoden energian kokonaiskulutus lähteittäin (pyöristettyjä esimerkkilukuja, ei oikean maan tilasto). Maassa on $5{,}5 \\cdot 10^{6}$ asukasta. Öljy, kivihiili ja maakaasu ovat fossiilisia polttoaineita.\n\na) Laske fossiilisten polttoaineiden osuus kokonaiskulutuksesta prosentteina.\n\nb) Laske kokonaiskulutus asukasta kohti gigajouleina; $1\\,\\text{PJ} = 10^{15}\\,\\text{J}$ ja $1\\,\\text{GJ} = 10^{9}\\,\\text{J}$.\n\nc) Oleta, että maan kokonaiskulutus pysyy samana. Maa haluaa pudottaa fossiilisten osuuden alle kolmannekseen kokonaiskulutuksesta korvaamalla osan fossiilisesta energiasta vesi- ja tuulivoimalla. Kuinka monta petajoulea fossiilista energiaa on vähintään korvattava? Perustele laskulla ja kerro energian säilymislain avulla, mistä korvattava energia on saatava ja paljonko vesi- ja tuulivoiman on vähintään tuotettava.",
       "kind": [
         "data",
         "reasoning"
