@@ -55,17 +55,17 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Vasara ja höyhen osuvat maahan yhtä aikaa.",
-          "feedback": "Oikein: kun ilmanvastusta ei ole, kaikilla kappaleilla on sama putoamiskiihtyvyys massasta riippumatta. Molempien nopeus on $v = g\\,t$, joten ne putoavat yhtä nopeasti.",
-          "correct": true
+          "text": "Höyhen osuu maahan ensin, koska se on kevyempi.",
+          "feedback": "Massa ei vaikuta putoamiskiihtyvyyteen. Kevyt kappale putoaisi hitaammin vain ilmassa, ja Kuussa ei ole ilmaa, joka hidastaisi sitä."
         },
         {
           "text": "Vasara osuu maahan ensin, koska se on raskaampi.",
-          "feedback": "Raskaampi kappale ei putoa nopeammin. Arkikokemus näyttää toista vain siksi, että ilma hidastaa kevyttä ja leveää kappaletta eniten, ja Kuussa ilmaa ei ole."
+          "feedback": "Raskaampi kappale ei putoa nopeammin. Arkikokemus näyttää toista vain siksi, että ilma hidastaa kappaletta, jolla on suuri pinta ja pieni massa, eniten, ja Kuussa ilmaa ei ole."
         },
         {
-          "text": "Höyhen osuu maahan ensin, koska se on kevyempi.",
-          "feedback": "Massa ei vaikuta putoamiskiihtyvyyteen. Kevyt kappale putoaisi hitaammin vain ilmassa, ja Kuussa ei ole ilmaa, joka hidastaisi sitä."
+          "text": "Vasara ja höyhen osuvat maahan yhtä aikaa.",
+          "feedback": "Oikein: kun ilmanvastusta ei ole, kaikilla kappaleilla on sama putoamiskiihtyvyys massasta riippumatta. Molempien nopeus on $v = g\\,t$, joten ne putoavat yhtä nopeasti.",
+          "correct": true
         },
         {
           "text": "Kumpikaan ei putoa, koska Kuussa ei ole ilmaa.",
@@ -324,8 +324,8 @@
           "feedback": "Väite on tosi, mutta se ei selitä vastausta. Myös erikokoiset kappaleet putoaisivat tyhjiössä yhtä nopeasti, ja levosta lähtö vain kertoo, että $v = g\\,t$ alkaa nollasta."
         },
         {
-          "text": "Maa vetää raskaampaa palloa voimakkaammin, joten sen nopeus kasvaa nopeammin.",
-          "feedback": "Tämä on yleinen virhekäsitys. Maa vetää raskaampaa palloa todella voimakkaammin, mutta raskaampi pallo on myös vaikeampi saada liikkeelle, ja nämä kaksi vaikutusta kumoavat toisensa. Putoamiskiihtyvyys $g$ on sama kaikille kappaleille."
+          "text": "Raskaampi pallo putoaa nopeammin, koska se on painavampi.",
+          "feedback": "Tämä on yleinen virhekäsitys. Painavampi pallo ei putoa nopeammin: putoamiskiihtyvyys $g$ on koetulos, ja se on sama kaikille kappaleille, kun ilmanvastusta ei ole."
         },
         {
           "text": "Putoamiskiihtyvyys $g$ on sama kaikille kappaleille ilman ilmanvastusta, joten nopeus $v = g\\,t$ ei riipu massasta.",
@@ -334,7 +334,7 @@
         },
         {
           "text": "Kevyempi pallo on helpompi saada liikkeelle, joten sen nopeus kasvaa nopeammin.",
-          "feedback": "Kevyemmän kappaleen liikkeelle saaminen on kyllä helpompaa, mutta vapaassa pudotuksessa Maa myös vetää sitä heikommin. Kokonaisvaikutus kumoutuu, ja kiihtyvyys on sama $g$."
+          "feedback": "Massa ei vaikuta siihen, kuinka nopeasti nopeus kasvaa: putoamiskiihtyvyys $g$ on koetulos, ja se on sama kevyelle ja raskaalle pallolle, kun ilmanvastusta ei ole."
         }
       ]
     }
