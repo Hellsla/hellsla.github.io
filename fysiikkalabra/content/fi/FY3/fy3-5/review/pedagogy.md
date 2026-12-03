@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a8031a30849ae43f
+CONTENT-HASH: 48c7a0e81f9dcfea
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json:122 (koe-1 intro) — the sentence now says "*Nopeus: nopea*", which matches the animation control's label ("Nopeus", option "nopea (3×)"). The push control is "Männän nopeus" with an option also called "nopea", so the two are still easy to confuse on a phone. Fix: label the animation control "Animaation nopeus" in lang/fi.json (sims.fy3-5.animaatio) and write "*Animaation nopeus: nopea (3×)*" in the intro. This is the earlier Polish item, still open.
-- The earlier Polish items on check-3 wording, the pred-2 correct option, the Ydinajatus paragraph and the `model` box are not part of this diff, so I did not re-judge them.
+- inquiry.json pred-2 — the correct option is still the only one built on "työ", so a short wording alone does not hide it fully; acceptable, not blocking.
 
 ## Checked
-- The diff is one control name in koe-1's intro. It changes no number, symbol, locked parameter or prediction, and it refers to the real control label (lang/fi.json).
-- The sentence still says that the animation speed changes the viewing only and leaves the readings unchanged, so it does not disclose the answer to pred-2.
-- Hash re-run at the end: a8031a30849ae43f, the same as at the start.
+- The diff shortens the correct option of pred-2 and drops "ΔU = W" from it, so the equation no longer marks it before the theory (this was my earlier Polish item).
+- The feedback still names the evidence (13,1 J / 19,1 J, 2,8 K/J) and the model-value framing; no number or symbol changed.
+- The option now reads as a claim the student can argue about, and still makes sense when the closed Ennusta box is reopened.
+- Hash at the end matches the start.

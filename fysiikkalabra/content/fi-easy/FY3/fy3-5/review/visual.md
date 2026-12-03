@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a8ad88b33cc81285
+CONTENT-HASH: 6dcdf4f6e8ce055f
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 — the new "Nopeus" select (animation tempo) sits beside "Männän nopeus"; the two can be confused. The howto and experiment texts say "Nopeus: nopea", so the wording is consistent, but "Katselunopeus" would be clearer if the teacher agrees.
-- [Minor] Experiment intros — "Alusta" in the simulation versus the shared button "Alkutila" in the experiment card; the intros name the simulation's own button correctly, so no change is needed unless the two meanings blur.
 
 ## Checked
-- Delta: the renamed controls (Alkuun to Alusta, Animaatio to Nopeus), the removed note line under the simulation, and the changed inquiry.json texts. Opened sim-390, top-390, tutki-390 part 2 (Koe 2 intro), fig-1 to fig-4 at 390 px (the four changed webp pictures).
-- The pump picture, the two-ways, energy-balance and work-sign figures are legible and unclipped, with LaTeX labels and no layout damage. The simulation shows only labels and values, the readout is complete, and the controls fit without overflow.
+- fy3-5-stage-ennusta-390-2.png (fi-easy): the shortened correct option "Tehty työ: kaasu lämpenee enemmän sillä kerralla, jolla työtä tehdään enemmän" reads cleanly, its card is intact, no clipping, no horizontal overflow, the Vastaa button and the justification field are unchanged.
+- Delta covers one changed option text and no figure, formula or number was touched. The feedback text is unchanged. The option now contains no maths, so there is no plain-quantity issue.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
