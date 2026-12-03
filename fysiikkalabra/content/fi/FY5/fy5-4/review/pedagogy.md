@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ba34272432781518
+CONTENT-HASH: db3869f444cb5c1c
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md, pysahdy 2 (pyöräilijä / cyclist): the block sits between the "why the square" paragraph and the graph figure it does not explain; consider placing it after the graph's paragraph so the figure follows the text it illustrates. Not blocking.
+- lesson.md:34 — "ajautuu ulkokaarteen puolelle" followed by "kaartaa vähemmän kuin tie": fine as is; optionally name "kitkan raja" so the speed condition links to a_n = v²/r (the next section). Not needed.
 
 ## Checked
-- Scope: only the 3 new "Pysähdy ja mieti" blocks (this language), per scope note 2026-11-20.
-- Block 1 (after "Normaalikiihtyvyys osoittaa keskipisteeseen"): answerable from the paragraph just read; physics correct; gives away nothing later asked.
-- Block 2 (cyclist, 6,0 m/s, 12 m): a_n = 3,0 m/s² correct; one step, answerable from the formula just given; value differs from the worked example and exp data.
-- Block 3 (after Newton's 2nd law paragraph): good misconception probe (constant speed implies zero net force); answer repairs it with direction change and m v²/r.
-- Placement sensible: each follows the paragraph it tests; none pre-empts the prediction or the transfer tasks.
-- Language: wording clear, terms per glossary (normaalikiihtyvyys, vauhti, voimien summa), numbers with units in LaTeX; en and fi-easy mirror the Finnish blocks.
-- Rendering: built preview at 360 px, all 3 blocks open: no horizontal overflow (scrollWidth 360), formulas not clipped, answers legible.
-
-## Vanhan sisällön löydökset
-(none noted; old content not reviewed under this scope)
+- Diff: one clause, "tai vauhti on liian suuri", added to the kaarre paragraph (lesson.md:34); figure and drawing lines changed only as approval markers.
+- Physics and pedagogy: the added clause is correct (needed friction m v²/r grows with v²). It prepares the next section's a_n = v²/r without stating the formula early.
+- No answer is disclosed before the student acts: the sentence is theory text beside the approved figure, and no prediction or transfer task depends on it.
+- Finnish: "Jos tie on liukas tai vauhti on liian suuri, lepokitka ei riitä tähän" is grammatical, and "tähän" still refers to the net-force role of friction. Terms follow the glossary.
+- Misconception framing kept: "vaikka mikään ei työnnä sitä ulospäin" still repairs the centrifugal-force idea.
+- Figure kaarre: the description and caption are unchanged in meaning (a figure approved by the teacher). The text still follows the figure, and the reading column is unchanged.
+- Rest of the lesson as I approved it earlier. The earlier polish note on the cyclist block placement still stands, not blocking.

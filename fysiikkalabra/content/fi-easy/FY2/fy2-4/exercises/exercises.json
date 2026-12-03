@@ -128,7 +128,7 @@
     {
       "id": "fy2-4-L2-03",
       "level": 2,
-      "text": "Hehkulampun sähköteho on $60\\,\\text{W}$ ja hyötysuhde $5{,}0\\,\\%$. Lamppu palaa $4{,}0\\,\\text{h}$. Kuinka paljon sähköenergiaa muuttuu lämmöksi? Anna vastaus kilowattitunteina.",
+      "text": "Hehkulampun sähköteho on $60\\,\\text{W}$ ja hyötysuhde $5{,}0\\,\\%$. Lamppu palaa $4{,}0\\,\\text{h}$. Kuinka paljon sähköenergiaa muuttuu lämpöenergiaksi? Anna vastaus kilowattitunteina.",
       "answer": 0.228,
       "unit": "kWh",
       "tolerance": 0.02
@@ -136,7 +136,7 @@
     {
       "id": "fy2-4-L2-04",
       "level": 2,
-      "text": "Auton bensiinimoottorin hyötysuhde on $25\\,\\%$. Moottori antaa auton liikuttamiseen tehon $15\\,\\text{kW}$. Kuinka suuri on häviöteho eli teho, joka muuttuu lämmöksi? Anna vastaus kilowatteina.",
+      "text": "Auton bensiinimoottorin hyötysuhde on $25\\,\\%$. Moottori antaa auton liikuttamiseen tehon $15\\,\\text{kW}$. Kuinka suuri on häviöteho eli teho, joka muuttuu lämpöenergiaksi? Anna vastaus kilowatteina.",
       "answer": 45,
       "unit": "kW",
       "tolerance": 0.02
@@ -311,10 +311,49 @@
     {
       "id": "fy2-4-L3-01",
       "level": 3,
-      "text": "Laite A ottaa energiaa $200\\,\\text{J}$ ja antaa hyötyenergiaa $150\\,\\text{J}$. Laite B ottaa energiaa $4{,}0\\,\\text{kJ}$. Laitteen B häviöt ovat $2{,}0\\,\\text{kJ}$. Kuinka moninkertainen laitteen A hyötysuhde on laitteen B hyötysuhteeseen verrattuna?",
-      "answer": 1.5,
-      "unit": "kertaa",
-      "tolerance": 0.02
+      "text": "Tehtaalla vertaillaan kahta pumppua. Niiden energiavirtakuvioiden tiedot on koottu taulukkoon. Insinööri voi puolittaa tarkalleen yhden häviön yhdessä pumpussa. Oletetaan, että pumpun otettu energia pysyy samana. Oletetaan myös, että puolitetun häviön energia muuttuu hyötyenergiaksi.\n\nPumppu B on huonompi, joten insinööri ehdottaa pumpun B suurimman häviön puolittamista. Selvitä laskemalla, mikä häviö kannattaa puolittaa, jotta hyötyenergia kasvaa eniten. Anna hyötyenergian kasvu kilojouleina. Kummankin pumpun arvot koskevat samaa käyntiaikaa. Perustele valinta kummankin pumpun saamalla hyötyenergian lisäyksellä kilojouleina.",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": 150,
+      "unit": "kJ",
+      "tolerance": 0.02,
+      "data": {
+        "caption": "Esimerkkitiedot: kahden pumpun energiavirtakuvioiden tiedot",
+        "columns": [
+          "Energia (kJ)",
+          "Pumppu A",
+          "Pumppu B"
+        ],
+        "rows": [
+          [
+            "Otettu sähköenergia $E_\\text{o}$",
+            "800",
+            "400"
+          ],
+          [
+            "Hyötyenergia (veden liike)",
+            "400",
+            "160"
+          ],
+          [
+            "Häviö: laakerien kitka",
+            "300",
+            "40"
+          ],
+          [
+            "Häviö: käämien lämpeneminen",
+            "80",
+            "200"
+          ],
+          [
+            "Häviö: muut",
+            "20",
+            "0"
+          ]
+        ]
+      }
     },
     {
       "id": "fy2-4-L3-02",
@@ -327,16 +366,20 @@
     {
       "id": "fy2-4-L3-03",
       "level": 3,
-      "text": "Kuvassa on sähkömoottorin energiavirtakuvio ruutupaperilla. Nuolten paksuudet on piirretty mittakaavaan. Moottoriin tuleva energia on merkitty kuvaan. Kuinka paljon energiaa muuttuu moottorissa häviöiksi? Anna vastaus jouleina.",
+      "text": "Kuvassa on sähkömoottorin energiavirtakuvio ruutupaperilla. Nuolten paksuudet on piirretty mittakaavaan, ja moottoriin tuleva energia on merkitty kuvaan. Moottori vaihdetaan toiseen, jonka hyötysuhde on $90\\,\\%$. Oletetaan, että uusi moottori tuottaa saman hyötyenergian kuin kuvan moottori. Oletetaan myös, että sen hyötysuhde on $90\\,\\%$ tällä kuormalla. Kuinka suuri osa kuvan moottorin ottamasta sähköenergiasta säästyisi? Anna vastaus prosentteina.",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
       "figure": "fy2-4/grid",
-      "answer": 180,
-      "unit": "J",
-      "tolerance": 0.02
+      "answer": 72.22,
+      "unit": "%",
+      "tolerance": 0.03
     },
     {
       "id": "fy2-4-L3-04",
       "level": 3,
-      "text": "Sähköauto ottaa akusta energiaa $17\\,\\text{kWh}$ sadan kilometrin matkalla. Moottorin ja voimansiirron yhteinen hyötysuhde on $90\\,\\%$. Bensiiniauto kuluttaa sadalla kilometrillä bensiiniä $6{,}0\\,\\textsf{l}$. Bensiinin energiasisältö on $32\\,\\text{MJ/l}$. Bensiinimoottorin hyötysuhde on $25\\,\\%$.\n\nMuuta bensiiniauton tankista ottama energia kilowattitunneiksi. Laske, kuinka moninkertainen se on sähköauton akusta ottamaan energiaan verrattuna. Laske myös kummankin auton hyötyenergia sadalla kilometrillä. Perustele niiden avulla, miksi autojen ottamat energiat eroavat niin paljon. Tarkastelu koskee vain autojen omaa energiankäyttöä. Sähkön ja bensiinin tuotantoa ei oteta huomioon.",
+      "text": "Sähköauto ottaa akusta energiaa $17\\,\\text{kWh}$ sadan kilometrin matkalla. Moottorin ja voimansiirron yhteinen hyötysuhde on $90\\,\\%$. Bensiiniauto kuluttaa sadalla kilometrillä bensiiniä $6{,}0\\,\\textsf{l}$. Bensiinin energiasisältö on $32\\,\\text{MJ/l}$. Bensiinimoottorin hyötysuhde on $25\\,\\%$.\n\nMuuta bensiiniauton tankista ottama energia kilowattitunneiksi. Laske, kuinka moninkertainen se on sähköauton akusta ottamaan energiaan verrattuna. Laske myös kummankin auton hyötyenergia sadalla kilometrillä. Perustele niiden avulla, miksi autojen ottamat energiat eroavat niin paljon. Autot ovat samankokoisia ja niillä ajetaan samalla tavalla. Tarkastelu koskee vain autojen omaa energiankäyttöä. Sähkön ja bensiinin tuotantoa ei oteta huomioon.",
       "kind": [
         "model",
         "reasoning"
@@ -348,7 +391,7 @@
     {
       "id": "fy2-4-L3-05",
       "level": 3,
-      "text": "Esimerkkimittauksessa oppilas seurasi ledilampun energian muuttumista. Sähkömittari näytti lampun ottaman sähköenergian $E_\\text{o}$. Lämpömittaus antoi lampusta ympäristöön siirtyneen lämpöenergian $E_\\text{h}$. Lamppu käy tasaisella teholla. Oppilas päätteli: ”Viimeisellä rivillä $\\eta = \\dfrac{E_\\text{h}}{E_\\text{o}} = \\dfrac{1510\\,\\text{J}}{2160\\,\\text{J}} = 0{,}70 = 70\\,\\%$, joten lampun hyötysuhde on $70\\,\\%$.”\n\nEtsi oppilaan virhe. Laske lampun oikea hyötysuhde prosentteina. Lamppu palaa kotona $3{,}0\\,\\text{h}$ vuorokaudessa koko vuoden ($365$ vuorokautta). Määritä taulukon avulla lampun ottama teho. Laske, kuinka suuri sähköenergia muuttuu vuodessa lämmöksi. Anna vastaus kilowattitunteina. Laske myös lämmöksi muuttuvan sähkön hinta, kun sähkön hinta on $0{,}20\\,\\text{€/kWh}$. Perustele, miksi oppilaan $70\\,\\%$ on silti hyödyllinen luku tähän laskuun.",
+      "text": "Esimerkkimittauksessa oppilas seurasi ledilampun energian muuttumista. Sähkömittari näytti lampun ottaman sähköenergian $E_\\text{o}$. Lämpömittaus antoi lampusta ympäristöön siirtyneen lämpöenergian $E_\\text{h}$. Lamppu käy tasaisella teholla. Oppilas päätteli: ”Viimeisellä rivillä $\\eta = \\dfrac{E_\\text{h}}{E_\\text{o}} = \\dfrac{1510\\,\\text{J}}{2160\\,\\text{J}} = 0{,}70 = 70\\,\\%$, joten lampun hyötysuhde on $70\\,\\%$.”\n\nEtsi oppilaan virhe. Laske lampun oikea hyötysuhde prosentteina. Lamppu palaa kotona $3{,}0\\,\\text{h}$ vuorokaudessa koko vuoden ($365$ vuorokautta). Määritä taulukon avulla lampun ottama teho. Laske, kuinka suuri sähköenergia muuttuu vuodessa lämpöenergiaksi. Anna vastaus kilowattitunteina. Laske myös lämpöenergiaksi muuttuvan sähkön hinta, kun sähkön hinta on $0{,}20\\,\\text{€/kWh}$. Perustele, miksi oppilaan $70\\,\\%$ on silti hyödyllinen luku tähän laskuun.",
       "kind": [
         "data",
         "model",
@@ -358,7 +401,7 @@
       "unit": "kWh",
       "tolerance": 0.03,
       "data": {
-        "caption": "Esimerkkimittaus: ledilampun ottama sähköenergia ja lämmöksi muuttunut energia",
+        "caption": "Esimerkkimittaus: ledilampun ottama sähköenergia ja lämpöenergiaksi muuttunut energia",
         "columns": [
           "$t\\,(\\text{s})$",
           "$E_\\text{o}\\,(\\text{J})$",
