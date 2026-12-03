@@ -1,7 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 3e7a22c1b5eaa33a
+CONTENT-HASH: 0bfbafdba24ed376
 ## Blocking
 ## Polish
-- None for the changed box. The new answer ("both repelling or both attracting it") fixes the old claim that the middle charge is always repelled; the question does not give the middle charge's sign, so the answer now fits it.
+- inquiry.json (koe-2 intro) — the field-line step is the last sentence of an already long task, and the "Field lines" dropdown sits below the graph on a phone. Say "(menu under the graph)" if students miss it. Taste only.
 ## Checked
-batch delta review: the "Pysähdy ja mieti" answer on three collinear charges, read against its question and the surrounding Coulomb's-law text; wording is clear and consistent, and no figure or number changed.
+- Delta: koe-2 intro, the explain prompt, the model answer and the new criterion, read against the 390 px capture.
+- The "Field lines" control exists in the sim (hidden/shown), is not locked in koe-2, and the intro's name for it matches the interface.
+- The new field-line observation does not disclose the Experiment 2 prediction (force and sign), so the experiment can still refute it.
+- The model answer and the criterion are observable (outward from +, inward to -) and match what the prompt asks.
+- The extra step adds seconds, not minutes, so the workload stays at one lesson. It ties the field lines to the repel/attract observation before the theory.
+- The slot goal "the electric field of a point charge, qualitatively" is now met by the student's own observation.

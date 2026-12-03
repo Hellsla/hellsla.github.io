@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 83530c0cd8777982
+CONTENT-HASH: a9a37e8c2f306c06
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md fy2-s1 e), kappale "Biomassan osuus energiasta on vain noin $11\,\%$." jää irralliseksi yhden virkkeen kappaleeksi vastaperusteen vastauksen jälkeen. Liitä edelliseen kappaleeseen ("…suurimmillaan. Biomassan osuus…").
-- [Minor] solutions.md fy2-s1 c), Kaava: $P_\text{k}$ (kaupungin keskiteho) esiintyy ensi kertaa kaavassa, eikä Kysytty-rivi nimeä sitä. Lisää Kysytty-riville "ja kaupungin keskiteho $P_\text{k}$".
-- [Minor] solutions.md fy2-s1 e), Kaava puuttuu (vain Mallivastaus); ei estä, koska kohta on sanallinen.
+- [Minor] fy2-s1 d) Mallivastaus: "Biomassan osuus energiasta on vain noin $11\,\%$." on yhden virkkeen kappale; liitä edelliseen (toistuu kierrokselta 1).
+- [Minor] top-390: tehtävävalitsimen toinen välilehti katkeaa reunasta; vieritys on selvä, tarkista silti.
 
 ## Checked
-- Täysi arvio, kierros 1; muutos: Kaava-vaiheet kirjoitettu perusperiaatteista. Hash alussa ja lopussa 83530c0cd8777982 (vastaa kaappausten leimaa).
-- Avattu: top-390, contact-3, stage-fy2-s1-390-5, -6, -7, -8, -12, page-1280-12. Kaava a), b), c) renderöityvät aligned-riveinä, yhtäsuuruusmerkit samassa sarakkeessa (a-kohta suurennettuna), mikään kaava ei leikkaudu 390 px:ssä, ei vaakavieritystä.
-- Ei kuvia (inventaario tyhjä); fy2-s2:n kaappaukset vain contact-3/4:n kautta, ei muutoksia.
+- Kierros 2, täysi arvio. contact-2 ja -3 (koko sivu 390 px, kaikki laatikot auki); page-390-25 ja -26 (s2 e: kaavarivit nyt jaettu aligned-riveihin, m_1, m_2 ja kivihiilen ketju mahtuvat kokonaan, tulos 33 kg ja 2460 kg luettavissa); page-390-7 (s1 a: Vastaus/Järkevyys), page-390-13 (s1 d, Hyväksytään myös: aligned-lohkot eheät); stage-fy2-s1-390-2 (taulukko ja luettelo mahtuvat).
+- Lähteen URL ei levennä sivua näissä kaappauksissa. Ei kuvia (inventaario tyhjä). Hash alussa ja lopussa sama.
 
 ## Scores
-illustrations 4 (no figures) · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

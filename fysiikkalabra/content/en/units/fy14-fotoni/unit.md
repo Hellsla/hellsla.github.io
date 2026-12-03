@@ -388,7 +388,7 @@ k_\text{min} &= \frac{1.58\ \text{V} - 0.57\ \text{V}}{2.60 \cdot 10^{14}\ \text
 
 <!-- vaihe -->
 
-**Reasonableness:** The accepted value ${6.626 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$ lies inside ${(6.1\ \text{to}\ 6.7) \cdot 10^{-34}\ \text{J} \cdot \text{s}}$, so the result agrees with it within the uncertainty. The intercept gives ${W = -e\,b \approx 1.34\ \text{eV}}$, positive and of the order of one electronvolt, as a work function should be. Possible systematic errors: an LED gives a band of wavelengths, not one exact wavelength, and it is hard to decide when the current is exactly zero.
+**Reasonableness:** The accepted value ${6.626 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$ differs from the result by ${0.275 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$, a little more than the unrounded ${\Delta h = 0.246 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$ and less than the rounded ${0.3 \cdot 10^{-34}\ \text{J} \cdot \text{s}}$. So the result agrees with it only just, at the edge of the uncertainty. The two extreme lines through the end points are a rough method, and the interval they give is not symmetric about the fit, so $\Delta h$ is an estimate, not an exact limit. The intercept gives ${W = -e\,b \approx 1.34\ \text{eV}}$, positive and of the order of one electronvolt, as a work function should be. Possible systematic errors: an LED gives a band of wavelengths, not one exact wavelength, and it is hard to decide when the current is exactly zero.
 
 ## Writing a lab report in English {Report}
 

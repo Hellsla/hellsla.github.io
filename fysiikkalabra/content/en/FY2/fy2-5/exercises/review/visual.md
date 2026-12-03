@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 47ef9f21a9aab27e
-SCOPE: delta caption-label,numbers,reflow,typography from 09a8d27941359877 base 23d6dfc025aa
+CONTENT-HASH: dcbba2c0d74162dd
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] solutions.md Formula lines — several chains stack "so … so" (or "; … ;") in one line; a full stop or "and" between the principle and the rearrangement would read slightly better. Optional.
+- none
 
 ## Checked
-- Delta (solutions.md Formula/Substitution lines; round 2 fixes). en captures opened: open-exercises-L3-1280-1 (5-19: symbolic form, then aligned substitution rows m_wood, m_oil, Delta m).
-- Aligned rows, fractions, units with thin spaces, answer boxes and reasonableness blocks render intact; no Finnish symbols or words left in the changed English text (remaining Finnish strings are MAFY table names, proper names).
+- Delta (L3-04 d solution: fy2-5-open-exercises-L3-1280-6 opened; the pellet mass, 3313,5 kg, and the difference row 4023,5 kg - 3313,5 kg = 710,0 kg now agree; rows align at =, units upright, answer and reasonableness blocks intact); the exercise set has no shots folder of its own, so the lesson's current captures of the same page were used.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
