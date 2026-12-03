@@ -573,3 +573,25 @@ Koordinaattori lähetti chatissa kahdeksan FY9-yksikön "mistä tunnistan lain?"
 
 Opettajan vastaus sanatarkasti: "hyväksyn tilannekuvat".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 198–200, docs/hyvaksynnat.md`. Myöhempi muutos kuviin (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-03 klo 11.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kertoi chatissa, että fy9-lammon viides kierros (#1058, B 193) meni läpi muuten, mutta fi-easy science FAIL: tehtävän s2 lause "Varaava takka varastoi lämpöä kiveen ja antaa sitä huoneeseen pitkään." Ehdotettu korjaus (vain selkeä suomi): "Varaava takka varastoi energiaa kiveen ja luovuttaa sitä lämpönä huoneeseen pitkään." Kysymys: "sallitko kuudennen katselmointikierroksen, joka koskee vain selkeän suomen versiota ja tätä yhtä lausetta?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 201 | #1058 (fy9-lampo) | fi-easy sovella s2 ja katselmointikierrokset | Kuudes katselmointikierros vain selkeän suomen versiolle; lauseen korjaus ehdotetussa muodossa. |
+
+Opettajan vastaus sanatarkasti: "saa kuudennen".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 201, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 11.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi chatissa: "fy1-3 (FY1:n kolmas otos, #1004 ja #1005): tekijä pyysi eilen neljättä katselmointikierrosta yhdelle tehtävälle, L3-01. Muutos on, että vastauksen sallittu poikkeama nostetaan 0,17:stä 0,3:een. Lisäksi pyöristystä koskeva lause muutetaan kaikilla kolmella kielellä. Sallitko neljännen kierroksen?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 202 | #1004 / #1005 (fy1-3) | Tehtävä L3-01 ja katselmointikierrokset | Neljäs katselmointikierros: toleranssi 0,17 → 0,3 ja yksi pyöristystä koskeva lause kaikilla kolmella kielellä. |
+
+Opettajan vastaus sanatarkasti: "sallin neljännen kierroksen.".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 202, docs/hyvaksynnat.md`.
