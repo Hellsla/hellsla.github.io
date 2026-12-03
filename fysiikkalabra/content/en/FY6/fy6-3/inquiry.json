@@ -72,7 +72,7 @@
         },
         {
           "text": "The current stays the same, because the lamp uses up the current anyway.",
-          "feedback": "Current is not used up in the lamp: after the lamp the current is as large as before it. A larger voltage produces a larger current, in the model $0.250\\,\\text{A}$ instead of $0.182\\,\\text{A}$. In the lamp electrical energy is changed into light and heat, not current."
+          "feedback": "Current is not used up in the lamp: after the lamp the current is as large as before it. A larger voltage produces a larger current, in the model $0.250\\,\\text{A}$ instead of $0.182\\,\\text{A}$. In the lamp electrical energy is changed into light and internal energy of the filament, not current."
         }
       ]
     },
