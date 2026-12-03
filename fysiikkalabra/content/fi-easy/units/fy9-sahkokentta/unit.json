@@ -17,20 +17,20 @@
       "explain": "Varauksen ympärillä oleva alue, jossa toiseen varaukseen vaikuttaa voima $\\overline{F} = q\\overline{E}$. Positiiviseen varaukseen voima osoittaa kentän suuntaan."
     },
     {
-      "term": "homogeeninen sähkökenttä",
-      "explain": "Kenttä, joka on joka kohdassa yhtä voimakas ja samansuuntainen. Sellainen on laajojen yhdensuuntaisten levyjen välissä: $E = \\tfrac{U}{d}$."
-    },
-    {
       "term": "potentiaali",
-      "explain": "Kertoo varauksen potentiaalienergian yhtä varausyksikköä kohti, $E_\\text{p} = qV$. Kahden kohdan potentiaalien erotus on niiden välinen jännite."
+      "explain": "Kertoo, kuinka paljon sähköistä potentiaalienergiaa varauksella on yhtä varausyksikköä kohti: $E_\\text{p} = qV$. Kahden kohdan potentiaalien erotus on niiden välinen jännite."
     },
     {
       "term": "kapasitanssi",
-      "explain": "Kertoo, kuinka paljon varausta kondensaattoriin mahtuu yhtä volttia kohti: $C = \\tfrac{Q}{U}$. Yksikkö on faradi $\\text{F}$."
+      "explain": "Kertoo, kuinka suuri varaus siirtyy kondensaattorin levyille yhtä volttia kohti: $C = \\tfrac{Q}{U}$. Yksikkö on faradi $\\text{F}$."
+    },
+    {
+      "term": "kondensaattori",
+      "explain": "Komponentti, joka varastoi sähköenergiaa kahden metallilevyn väliseen kenttään. Levyjen välissä on eriste. Energia on $W = \\tfrac12 CU^2$."
     },
     {
       "term": "läpilyöntilujuus",
-      "explain": "Suurin sähkökenttä, jonka eriste kestää. Jos kenttä on suurempi, eriste alkaa johtaa, ja syntyy kipinä. Ilmalle se on noin $3\\,\\text{MV/m}$."
+      "explain": "Suurin sähkökenttä, jonka eriste eli sähköä johtamaton aine kestää. Jos kenttä on suurempi, eriste alkaa johtaa, ja syntyy kipinä. Ilmalle se on noin $3\\,\\text{MV/m}$."
     }
   ]
 }

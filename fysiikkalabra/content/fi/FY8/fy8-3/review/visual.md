@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 80cf52ab4f30f794
+CONTENT-HASH: 90489ec2f89b07cc
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] pysahdy 2 — "$\text{eV nm}$" has a plain space inside \text; use $1240\,\text{eV}\,\text{nm}$.
-- [Minor] pysahdy 3 — the answer is a bare formula chain without a sentence; add a short word line ("Energia on noin $-0{,}54\,\text{eV}$.") and note that it repeats the $E_5$ step of box 2.
+- [Minor] lesson.md hc block — "\text{eV m}" and "\text{eV nm}" have a plain space inside \text; use "\text{eV}\,\text{m}" and "1240\,\text{eV}\,\text{nm}" (thin space between units, as before).
 
-## Vanhan sisällön löydökset
-(none)
 
 ## Checked
-batch delta review (pysahdy only): box layout seen in fy8-10 theory capture (same component); source of all three boxes.
+- stage-selita-390-4 (Teoria, the Kaava section at 366 px): the new aligned hc block renders in KaTeX, fraction on row 1 fits the box width without clipping, the approx/= row is aligned under the = sign, order equation, substitution, result is kept; text before and after reads cleanly; layout of the surrounding formula box and pysahdy box survived. layout 360 px check is ok in the packet.
+- Pictures (absorption, bohr, hero) are teacher-approved figures: not re-judged.
+
+## Scores
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

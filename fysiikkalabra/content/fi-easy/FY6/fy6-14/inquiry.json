@@ -312,7 +312,6 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 4: kynnysjännite eri komponenteilla",
-      "optional": true,
       "intro": "Lähteen jännite on $5{,}0\\,\\text{V}$ ja etuvastus on $330\\,\\Omega$. Kytkentä on päästösuunnassa. Vaihda vain komponenttia ja kirjaa diodin jännite ja virta. Miten komponentit eroavat toisistaan?",
       "initial": {
         "piiri": "led",
