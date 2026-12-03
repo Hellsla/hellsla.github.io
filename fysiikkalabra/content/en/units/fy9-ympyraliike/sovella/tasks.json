@@ -486,12 +486,12 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$T_\\text{min} = \\sqrt{\\dfrac{1.95\\,\\text{N}\\cdot\\text{s}^2}{8.0\\,\\text{N}}} \\approx 0.49\\,\\text{s}$"
+              "detail": "$T_\\text{min} = \\sqrt{\\dfrac{1.95\\,\\text{N}\\cdot\\text{s}^2}{8.0\\,\\text{N}}} \\approx 0.50\\,\\text{s}$"
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$T_\\text{min} \\approx 0.49\\,\\text{s}$, about $2$ revolutions per second, two significant figures"
+              "detail": "$T_\\text{min} \\approx 0.50\\,\\text{s}$, about $2$ revolutions per second, two significant figures; the lower limit is rounded up"
             },
             {
               "key": "assumptions",

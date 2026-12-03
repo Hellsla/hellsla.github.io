@@ -162,34 +162,90 @@
    "source": "model",
    "source_note": "Käyrä on luvun *Satelliitit ja planeetat ympyräradalla* kuvaaja: se on laskettu kaavasta $v = \\sqrt{\\tfrac{\\gamma M}{r}}$, ja pisteet on laskettu satelliittien todellisista kiertoajoista.",
    "figure": "fy5-6/vr",
-   "text": "Kuvaajassa on Maata ympyrärataa kiertävän satelliitin ratanopeus $v$ radan säteen $r$ funktiona. Säde on mitattu Maan keskipisteestä, ja vaaka-akselin yksikkö on $1000\\,\\text{km}$. Käyrälle on merkitty avaruusasema ISS, GPS-satelliitti ja geostationaarinen satelliitti. Mieti ensin, miksi käyrä laskee: miksi kauempana kiertävä satelliitti liikkuu hitaammin, vaikka sen rata on pidempi? Vastaa alla GPS-satelliitin kiertoajalla.",
+   "text": "Kuvaajassa on Maata ympyrärataa kiertävän satelliitin ratanopeus $v$ radan säteen $r$ funktiona. Säde on mitattu Maan keskipisteestä, ja vaaka-akselin yksikkö on $1000\\,\\text{km}$. Käyrälle on merkitty avaruusasema ISS, GPS-satelliitti ja geostationaarinen satelliitti.",
    "question": {
-    "type": "numeric",
-    "prompt": "Lue kuvaajasta GPS-satelliitin radan säde ja ratanopeus. Kuinka pitkä on GPS-satelliitin kiertoaika? Vastaa tunteina.",
-    "answer": 11.98,
-    "unit": "h",
-    "tolerance": 0.07,
-    "hints": [
-     "Lue GPS-pisteen kohdalta vaaka-akselilta säde $r$ ja pystyakselilta ratanopeus $v$. Huomaa akselien yksiköt $1000\\,\\text{km}$ ja $\\text{km/s}$.",
-     "Yhdellä kierroksella satelliitti kulkee ympyrän kehän $2\\pi r$ ratanopeudella $v$, joten $T = \\tfrac{2\\pi r}{v}$.",
-     "$T = \\dfrac{2\\pi \\cdot 26{,}6 \\cdot 10^{6}\\,\\text{m}}{3{,}9 \\cdot 10^{3}\\,\\text{m/s}}$, ja lopuksi $1\\,\\text{h} = 3600\\,\\text{s}$."
-    ],
-    "mistakes": [
+    "type": "choice",
+    "prompt": "Miksi käyrä laskee eli miksi kauempana kiertävä satelliitti liikkuu hitaammin, vaikka sen rata on pidempi?",
+    "choices": [
      {
-      "value": 43120,
-      "feedback": "Tämä on kiertoaika sekunteina. Muunna tunneiksi: $1\\,\\text{h} = 3600\\,\\text{s}$."
+      "text": "Kauempana gravitaatio on heikompi, joten pienempi $\\tfrac{v^2}{r}$ riittää pitämään satelliitin radalla.",
+      "correct": true,
+      "feedback": "Oikein. Gravitaatio on satelliitin ainoa voima ja heikkenee etäisyyden neliön mukaan. Liikeyhtälö $\\gamma\\tfrac{Mm}{r^2} = m\\tfrac{v^2}{r}$ antaa $v = \\sqrt{\\tfrac{\\gamma M}{r}}$: kun $r$ kasvaa, pienempi nopeus riittää."
      },
      {
-      "value": 43.12,
-      "feedback": "Sijoitit säteen tuhansina kilometreinä ja nopeuden kilometreinä sekunnissa, joten tulos on tuhansina sekunteina. Muunna ensin $r$ metreiksi ja $v$ yksikköön $\\text{m/s}$."
+      "text": "Kauempana ilmanvastus on pienempi, joten satelliitti ei tarvitse yhtä suurta vauhtia.",
+      "feedback": "Ilmanvastus ei selitä käyrää. ISS:n korkeudella ilmaa on lähes niin vähän, ettei se vaikuta tasaiseen ympyräliikkeeseen, ja käyrä lasketaan ilman ilmanvastusta. Ratanopeuden määrää se, kuinka suuri keskipisteeseen osoittava gravitaatio on."
      },
      {
-      "value": 1.91,
-      "feedback": "Jaoit säteen nopeudella. Kierroksella kuljettu matka on ympyrän kehä $2\\pi r$, ei säde."
+      "text": "Kauempana gravitaatio ei vaikuta enää, joten satelliitti liikkuu vapaasti hitaammin.",
+      "feedback": "Gravitaatio vaikuttaa kaikkialla, myös geostationaarisella radalla, ja se on satelliitin ainoa voima. Jos se loppuisi, satelliitti lentäisi suoraan pois radaltaan. Gravitaatio vain heikkenee etäisyyden neliön mukaan, joten pienempi $\\tfrac{v^2}{r}$ riittää."
+     },
+     {
+      "text": "Pidempi rata vie enemmän aikaa, joten vauhdin täytyy olla pienempi.",
+      "feedback": "Tämä kääntää syyn ja seurauksen. Pitkä kiertoaika seuraa hitaasta vauhdista ja pitkästä radasta, mutta vauhdin määrää gravitaatio: kauempana se on heikompi, joten radalla pysyminen vaatii pienemmän $\\tfrac{v^2}{r}$:n."
      }
-    ],
-    "solution": "**Annettu:** kuvaajasta GPS-satelliitin radan säde $r \\approx 26{,}6 \\cdot 1000\\,\\text{km}$ ja ratanopeus $v \\approx 3{,}87\\,\\text{km/s}$\n\n**Kysytty:** kiertoaika $T$ tunteina\n\n**Periaate:** Satelliitti on tasaisessa ympyräliikkeessä: Maan gravitaatio on ainoa voima, ja se kääntää nopeuden suuntaa muuttamatta vauhtia. Yhdellä kierroksella satelliitti kulkee ympyrän kehän $2\\pi r$ vakiovauhdilla $v$ (luvut *Ympyrärata: jaksonaika ja ratanopeus* ja *Satelliitit ja planeetat ympyräradalla*).\n\n**Kuvaajan lukeminen:** GPS-piste on vaaka-akselilla hieman lukeman $25$ oikealla puolella, noin $26{,}6$, ja pystyakselilla vähän alle $4$, noin $3{,}87$. Säde on siis noin $26\\,600\\,\\text{km}$ ja ratanopeus noin $3{,}87\\,\\text{km/s}$.\n\n**Kaava:** $v = \\dfrac{2\\pi r}{T}$, joten $T = \\dfrac{2\\pi r}{v}$\n\n**Muunnokset:** $r = 26{,}6 \\cdot 1000\\,\\text{km} = 26{,}6 \\cdot 10^{6}\\,\\text{m}$ ja $v = 3{,}87\\,\\text{km/s} = 3{,}87 \\cdot 1000\\,\\text{m/s} = 3870\\,\\text{m/s}$. Lopuksi $1\\,\\text{h} = 3600\\,\\text{s}$.\n\n**Sijoitus:** $T = \\dfrac{2\\pi \\cdot 26{,}6 \\cdot 10^{6}\\,\\text{m}}{3870\\,\\text{m/s}} = 43\\,190\\,\\text{s} = \\dfrac{43\\,190}{3600}\\,\\text{h} = 12{,}0\\,\\text{h}$\n\n**Vastaus:** $T \\approx 12\\,\\text{h}$, kaksi merkitsevää numeroa, koska kuvaajasta luetut arvot ovat noin kahden numeron tarkkuudella.\n\n**Järkevyys:** GPS-satelliitin todellinen kiertoaika on $11\\,\\text{h}\\;58\\,\\text{min}$ eli noin puoli vuorokautta, joten lukema on oikea. Tulos on ISS:n noin puolentoista tunnin ja geostationaarisen satelliitin noin vuorokauden välissä, kuten säteiden perusteella kuuluu: kauempana rata on pidempi ja vauhti pienempi, joten kiertoaika kasvaa nopeasti."
+    ]
    }
+  },
+  {
+   "id": "aineisto-gps",
+   "stage": "tutki",
+   "type": "numeric",
+   "title": "GPS-satelliitin kiertoaika",
+   "prompt": "Lue kuvaajasta GPS-satelliitin radan säde ja ratanopeus. Kuinka pitkä on GPS-satelliitin kiertoaika? Vastaa tunteina.",
+   "answer": 11.86,
+   "unit": "h",
+   "tolerance": 0.07,
+   "hints": [
+    "Lue GPS-pisteen kohdalta vaaka-akselilta säde $r$ ja pystyakselilta ratanopeus $v$. Huomaa akselien yksiköt $1000\\,\\text{km}$ ja $\\text{km/s}$.",
+    "Yhdellä kierroksella satelliitti kulkee ympyrän kehän $2\\pi r$ ratanopeudella $v$, joten $T = \\tfrac{2\\pi r}{v}$.",
+    "$T = \\dfrac{2\\pi \\cdot 26{,}5 \\cdot 10^{6}\\,\\text{m}}{3{,}9 \\cdot 10^{3}\\,\\text{m/s}}$, ja lopuksi $1\\,\\text{h} = 3600\\,\\text{s}$."
+   ],
+   "mistakes": [
+    {
+     "value": 42693,
+     "feedback": "Tämä on kiertoaika sekunteina. Muunna tunneiksi: $1\\,\\text{h} = 3600\\,\\text{s}$."
+    },
+    {
+     "value": 42.69,
+     "feedback": "Sijoitit säteen tuhansina kilometreinä ja nopeuden kilometreinä sekunnissa, joten tulos on tuhansina sekunteina. Muunna ensin $r$ metreiksi ja $v$ yksikköön $\\text{m/s}$."
+    },
+    {
+     "value": 1.89,
+     "feedback": "Jaoit säteen nopeudella. Kierroksella kuljettu matka on ympyrän kehä $2\\pi r$, ei säde."
+    }
+   ],
+   "solution": "**Annettu:** kuvaajasta GPS-satelliitin radan säde $r \\approx 26{,}5\\cdot 1000\\,\\text{km}$ ja ratanopeus $v \\approx 3{,}9\\,\\text{km/s}$\n\n**Kysytty:** kiertoaika $T$ tunteina\n\n**Periaate:** Satelliitti on tasaisessa ympyräliikkeessä: Maan gravitaatio on ainoa voima, ja se kääntää nopeuden suuntaa muuttamatta vauhtia. Yhdellä kierroksella satelliitti kulkee ympyrän kehän $2\\pi r$ vakiovauhdilla $v$ (luvut *Ympyrärata: jaksonaika ja ratanopeus* ja *Satelliitit ja planeetat ympyräradalla*).\n\n**Kuvaajan lukeminen:** GPS-piste on vaaka-akselilla hieman lukeman $25$ oikealla puolella, noin $26{,}5$, ja pystyakselilla vähän alle $4$, noin $3{,}9$. Säde on siis noin $26\\,500\\,\\text{km}$ ja ratanopeus noin $3{,}9\\,\\text{km/s}$.\n\n**Kaava:** $v = \\dfrac{2\\pi r}{T}$, joten $T = \\dfrac{2\\pi r}{v}$\n\n**Muunnokset:** $r = 26{,}5\\cdot 1000\\,\\text{km} = 26{,}5\\cdot 10^{6}\\,\\text{m}$ ja $v = 3{,}9\\,\\text{km/s} = 3900\\,\\text{m/s}$. Lopuksi $1\\,\\text{h} = 3600\\,\\text{s}$.\n\n**Sijoitus:** $T = \\dfrac{2\\pi \\cdot 26{,}5 \\cdot 10^{6}\\,\\text{m}}{3900\\,\\text{m/s}} = 42\\,700\\,\\text{s} = \\dfrac{42\\,700}{3600}\\,\\text{h} = 11{,}9\\,\\text{h}$\n\n**Vastaus:** $T \\approx 12\\,\\text{h}$, kaksi merkitsevää numeroa, koska kuvaajasta luetut arvot ovat noin kahden numeron tarkkuudella.\n\n**Järkevyys:** GPS-satelliitin todellinen kiertoaika on $11\\,\\text{h}\\;58\\,\\text{min}$ eli noin puoli vuorokautta, joten lukema on oikea. Tulos on ISS:n noin puolentoista tunnin ja geostationaarisen satelliitin noin vuorokauden välissä, kuten säteiden perusteella kuuluu: kauempana rata on pidempi ja vauhti pienempi, joten kiertoaika kasvaa nopeasti."
+  },
+  {
+   "id": "aineisto-geo",
+   "stage": "tutki",
+   "type": "numeric",
+   "title": "Geostationaarisen satelliitin kiertoaika",
+   "prompt": "Lue kuvaajasta geostationaarisen satelliitin radan säde ja ratanopeus. Kuinka pitkä on sen kiertoaika? Vastaa tunteina ja tarkista, vastaako tulos ehtoa, josta radan säde $42\\,200\\,\\text{km}$ saatiin.",
+   "answer": 24.0,
+   "unit": "h",
+   "tolerance": 0.07,
+   "hints": [
+    "Lue geostationaarisen pisteen kohdalta vaaka-akselilta säde $r$ ja pystyakselilta ratanopeus $v$. Huomaa akselien yksiköt $1000\\,\\text{km}$ ja $\\text{km/s}$.",
+    "Yhdellä kierroksella satelliitti kulkee ympyrän kehän $2\\pi r$ ratanopeudella $v$, joten $T = \\tfrac{2\\pi r}{v}$.",
+    "$T = \\dfrac{2\\pi \\cdot 42{,}2 \\cdot 10^{6}\\,\\text{m}}{3{,}07 \\cdot 10^{3}\\,\\text{m/s}}$, ja lopuksi $1\\,\\text{h} = 3600\\,\\text{s}$."
+   ],
+   "mistakes": [
+    {
+     "value": 86368,
+     "feedback": "Tämä on kiertoaika sekunteina. Muunna tunneiksi: $1\\,\\text{h} = 3600\\,\\text{s}$."
+    },
+    {
+     "value": 86.37,
+     "feedback": "Sijoitit säteen tuhansina kilometreinä ja nopeuden kilometreinä sekunnissa, joten tulos on tuhansina sekunteina. Muunna ensin $r$ metreiksi ja $v$ yksikköön $\\text{m/s}$."
+    },
+    {
+     "value": 3.82,
+     "feedback": "Jaoit säteen nopeudella. Kierroksella kuljettu matka on ympyrän kehä $2\\pi r$, ei säde."
+    }
+   ],
+   "solution": "**Annettu:** kuvaajasta geostationaarisen satelliitin radan säde $r \\approx 42{,}2\\cdot 1000\\,\\text{km}$ ja ratanopeus $v \\approx 3{,}07\\,\\text{km/s}$\n\n**Kysytty:** kiertoaika $T$ tunteina\n\n**Periaate:** Satelliitti on tasaisessa ympyräliikkeessä: Maan gravitaatio on ainoa voima, ja se kääntää nopeuden suuntaa muuttamatta vauhtia. Yhdellä kierroksella satelliitti kulkee ympyrän kehän $2\\pi r$ vakiovauhdilla $v$ (luvut *Ympyrärata: jaksonaika ja ratanopeus* ja *Satelliitit ja planeetat ympyräradalla*).\n\n**Kuvaajan lukeminen:** Geostationaarinen piste on vaaka-akselilla hieman lukeman $40$ oikealla puolella, noin $42{,}2$, ja pystyakselilla vähän yli $3$, noin $3{,}07$. Säde on siis noin $42\\,200\\,\\text{km}$ ja ratanopeus noin $3{,}07\\,\\text{km/s}$. Tämä on säde, jonka Ydinajatus antaa ehdosta $T = 1\\,\\text{vrk}$.\n\n**Kaava:** $v = \\dfrac{2\\pi r}{T}$, joten $T = \\dfrac{2\\pi r}{v}$\n\n**Muunnokset:** $r = 42{,}2\\cdot 1000\\,\\text{km} = 42{,}2\\cdot 10^{6}\\,\\text{m}$ ja $v = 3{,}07\\,\\text{km/s} = 3070\\,\\text{m/s}$. Lopuksi $1\\,\\text{h} = 3600\\,\\text{s}$.\n\n**Sijoitus:** $T = \\dfrac{2\\pi \\cdot 42{,}2 \\cdot 10^{6}\\,\\text{m}}{3070\\,\\text{m/s}} = 86\\,400\\,\\text{s} = \\dfrac{86\\,400}{3600}\\,\\text{h} = 24{,}0\\,\\text{h}$\n\n**Vastaus:** $T \\approx 24\\,\\text{h}$, kolme merkitsevää numeroa, koska kuvaajasta luettu nopeus on $3{,}07\\,\\text{km/s}$.\n\n**Järkevyys:** Kiertoaika on noin yksi vuorokausi ($23\\,\\text{h}\\;56\\,\\text{min}$ tähtivuorokausi), joten satelliitti pysyy Maan pyörimisen mukana samassa kohdassa taivaalla. Juuri tämän ehdon täyttävä säde $42\\,200\\,\\text{km}$ on se, jonka avulla lautasantenni voidaan suunnata kerran. Tulos on suurempi kuin GPS:n $12\\,\\text{h}$, kuten kauempana olevalle satelliitille kuuluu."
   },
   {
    "id": "teoriatiivistelma",
@@ -391,7 +447,7 @@
      "feedback": "Käytit ympyrän halkaisijaa. Liikeyhtälössä $m\\tfrac{v^2}{r}$ on radan säde $15\\,\\text{m}$."
     }
    ],
-   "solution": "**Annettu:** lepokitkakerroin $\\mu_0 = 0{,}40$, radan säde $r = 15\\,\\text{m}$, vaakasuora rata ja tasainen vauhti, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin nopeus $v$, jolla puhelin ei liu'u, kilometreinä tunnissa\n\n**Periaate:** Puhelin kulkee auton mukana tasaisessa ympyräliikkeessä, joten siihen vaikuttavien voimien summa osoittaa radan keskipisteeseen. Pystysuunnassa paino ja tukivoima kumoavat toisensa, $N = mg$. Vaakasuunnassa ainoa voima on maton lepokitka, joten se on keskeisvoima. Lepokitka voi olla enintään $\\mu_0 N$, ja suurimmalla nopeudella se on juuri tämän suuruinen (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*).\n\n**Kaava:** Newtonin 2. laki $\\Sigma F = ma$, kun tasaisessa ympyräliikkeessä $a = a_\\text{n} = \\dfrac{v^2}{r}$: $\\mu_0 mg = m\\dfrac{v^2}{r}$, joten massa supistuu ja $v = \\sqrt{\\mu_0 g r}$\n\n**Muunnokset:** Nopeus saadaan yksikössä $\\text{m/s}$ ja muunnetaan sijoittamalla $1\\,\\text{m} = 0{,}001\\,\\text{km}$ ja $1\\,\\text{s} = \\tfrac{1}{3600}\\,\\text{h}$, eli $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$.\n\n**Sijoitus:** $v = \\sqrt{0{,}40 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 15\\,\\text{m}} = \\sqrt{58{,}86\\,\\tfrac{\\text{m}^2}{\\text{s}^2}} = 7{,}672\\,\\text{m/s} = 7{,}672 \\cdot 3{,}6\\,\\text{km/h} = 27{,}6\\,\\text{km/h}$\n\n**Vastaus:** $v \\approx 28\\,\\text{km/h}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}40$ ja säteessä $15\\,\\text{m}$.\n\n**Järkevyys:** Liikenneympyrässä ajetaan tavallisesti $20\\text{–}30\\,\\text{km/h}$, joten puhelin pysyy matolla juuri ja juuri. Normaalikiihtyvyys on silloin $\\mu_0 g \\approx 3{,}9\\,\\text{m/s}^2$. Massa supistui, joten raskas ja kevyt puhelin lähtevät liukumaan samalla nopeudella."
+   "solution": "**Annettu:** lepokitkakerroin $\\mu_0 = 0{,}40$, radan säde $r = 15\\,\\text{m}$, vaakasuora rata ja tasainen vauhti, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin nopeus $v$, jolla puhelin ei liu'u, kilometreinä tunnissa\n\n**Periaate:** Puhelin kulkee auton mukana tasaisessa ympyräliikkeessä, joten siihen vaikuttavien voimien summa osoittaa radan keskipisteeseen. Pystysuunnassa paino ja tukivoima kumoavat toisensa, $N = mg$. Vaakasuunnassa ainoa voima on maton lepokitka, joten se on keskeisvoima. Lepokitka voi olla enintään $\\mu_0 N$, ja suurimmalla nopeudella se on juuri tämän suuruinen (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*).\n\n**Kaava:** Newtonin 2. laki $\\Sigma F = ma$, kun tasaisessa ympyräliikkeessä $a = a_\\text{n} = \\dfrac{v^2}{r}$: $\\mu_0 mg = m\\dfrac{v^2}{r}$, joten massa supistuu ja $v = \\sqrt{\\mu_0 g r}$\n\n**Muunnokset:** Nopeus saadaan yksikössä $\\text{m/s}$ ja muunnetaan sijoittamalla $1\\,\\text{m} = 0{,}001\\,\\text{km}$ ja $1\\,\\text{s} = \\tfrac{1}{3600}\\,\\text{h}$, eli $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$.\n\n**Sijoitus:** $v = \\sqrt{0{,}40 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 15\\,\\text{m}} = \\sqrt{58{,}86\\,\\tfrac{\\text{m}^2}{\\text{s}^2}} = 7{,}672\\,\\text{m/s} = 7{,}672 \\cdot 3{,}6\\,\\text{km/h} = 27{,}6\\,\\text{km/h}$\n\n**Vastaus:** $v \\approx 27\\,\\text{km/h}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}40$ ja säteessä $15\\,\\text{m}$. Suurin sallittu nopeus pyöristetään alaspäin, jotta raja ei ylity.\n\n**Järkevyys:** Liikenneympyrässä ajetaan tavallisesti $20\\text{–}30\\,\\text{km/h}$, joten tulos on tavallisen vauhdin sisällä: nopeassa ajossa puhelin voi liukua kojelaudalla jo ennen kuin auto menettää pitonsa. Nopeudella $28\\,\\text{km/h}$ tarvittaisiin kerroin $\\tfrac{v^2}{gr} \\approx 0{,}41 > 0{,}40$, joten puhelin liukuisi. Normaalikiihtyvyys on rajalla $\\mu_0 g \\approx 3{,}9\\,\\text{m/s}^2$. Massa supistui, joten raskas ja kevyt puhelin lähtevät liukumaan samalla nopeudella."
   },
   {
    "id": "tiedesatelliitti",
