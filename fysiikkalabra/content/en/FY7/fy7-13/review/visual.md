@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 779f0fcecc5af25f
+CONTENT-HASH: b28daa1208b3028b
 
 ## Blocking
 
 ## Polish
-- Question and answer blocks render cleanly (label, question, "Answer" summary); no red KaTeX source.
+- [Minor] lesson.md Grating — the new sentence "The transparent film at the start of the lesson is also a grating" is fine, but "at the start of the lesson" could name the film as in the opening question ("the thin transparent film"); optional.
 
 ## Checked
-- batch delta review: read the three new "Stop and think" blocks in the diff, checked the rebuilt page (3 blocks, no katex-error), ran check_layout at 360 px on the English page: OK; hash unchanged at start and end.
+- Delta review. Opened contact-1 (captures #1-#12), top-390 (opening picture), fig-1-390 (opening illustration, the hero/scene webp: dark classroom, laser, film, dotted row on the screen; clear, nothing clipped, consistent with the palette), example-390-1 (worked example with the added "perpendicular to the beam" wording; layout intact, KaTeX renders, no overflow) and, in the contact sheet, the example's later stages.
+- Other changed webp files (geometry, setup, slit, white, young) are teacher-approved pictures; the figures that use them (#4-#9 in the contact sheet) are legible, with LaTeX labels and no clipping.
+- Exit ticket "4.00 \cdot 10^{-6}" changed to three significant figures: a presentation-consistent change, and the math is correctly typeset in the JSON.
+- Hash unchanged at start and end.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

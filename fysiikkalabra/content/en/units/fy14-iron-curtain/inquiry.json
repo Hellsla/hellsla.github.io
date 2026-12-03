@@ -186,18 +186,18 @@
    "stage": "tutki",
    "type": "text",
    "title": "Evidence or circumstance?",
-   "text": "<div class=\"fx\" data-fx=\"match\" id=\"fx-ic-sort\"><script type=\"application/json\">{\"prompt\": \"Sort each statement from the sources. Is it **scientific evidence** about the plasma, or a **political circumstance** around the research? Then press *Check*.\", \"options\": [\"scientific evidence\", \"political circumstance\"], \"items\": [{\"text\": \"The scattered laser light showed electron temperatures of about 1 keV.\", \"answer\": \"scientific evidence\", \"feedback\": \"A measurement of the plasma that others can repeat with the same method: evidence.\"}, {\"text\": \"Warsaw Pact armies invaded Czechoslovakia in August 1968.\", \"answer\": \"political circumstance\", \"feedback\": \"This tells us about the world in which the scientists worked, not about the plasma.\"}, {\"text\": \"The team needed clearance and felt watched by the KGB.\", \"answer\": \"political circumstance\", \"feedback\": \"Security rules and surveillance made the work harder, but they say nothing about the temperature.\"}, {\"text\": \"The Thomson results agreed with other methods where they could be compared.\", \"answer\": \"scientific evidence\", \"feedback\": \"Agreement between independent methods is strong evidence.\"}, {\"text\": \"T-3 held its energy for more than 10 milliseconds.\", \"answer\": \"scientific evidence\", \"feedback\": \"A measured property of the plasma: evidence (here from the Soviet team's own measurements).\"}, {\"text\": \"Western scientists distrusted results from a rival country.\", \"answer\": \"political circumstance\", \"feedback\": \"Distrust explains why people doubted, but it is not a measurement of the plasma.\"}, {\"text\": \"A Soviet scientist was a co-author of the British paper.\", \"answer\": \"political circumstance\", \"feedback\": \"This shows cooperation across the Iron Curtain. It is about the people, not a measurement of the plasma.\"}], \"done\": \"All right. The temperature was settled by evidence: measurements that others can repeat. The circumstances explain why people doubted and why the visit was difficult and unusual.\"}</script></div>"
+   "text": "<div class=\"fx\" data-fx=\"match\" id=\"fx-ic-sort\"><script type=\"application/json\">{\"prompt\": \"Sort each statement from the sources. Is it **scientific evidence** about the plasma, or a **political circumstance** around the research? Then press *Check*.\", \"options\": [\"scientific evidence\", \"political circumstance\"], \"items\": [{\"text\": \"The scattered laser light showed electron temperatures of about $1\\,\\text{keV}$.\", \"answer\": \"scientific evidence\", \"feedback\": \"A measurement of the plasma that others can repeat with the same method: evidence.\"}, {\"text\": \"Warsaw Pact armies invaded Czechoslovakia in August 1968.\", \"answer\": \"political circumstance\", \"feedback\": \"This tells us about the world in which the scientists worked, not about the plasma.\"}, {\"text\": \"The team needed clearance and felt watched by the KGB.\", \"answer\": \"political circumstance\", \"feedback\": \"Security rules and surveillance made the work harder, but they say nothing about the temperature.\"}, {\"text\": \"The Thomson results agreed with other methods where they could be compared.\", \"answer\": \"scientific evidence\", \"feedback\": \"Agreement between independent methods is strong evidence.\"}, {\"text\": \"T-3 held its energy for more than $10\\,\\text{ms}$.\", \"answer\": \"scientific evidence\", \"feedback\": \"A measured property of the plasma: evidence (here from the Soviet team's own measurements).\"}, {\"text\": \"Western scientists distrusted results from a rival country.\", \"answer\": \"political circumstance\", \"feedback\": \"Distrust explains why people doubted, but it is not a measurement of the plasma.\"}, {\"text\": \"A Soviet scientist was a co-author of the British paper.\", \"answer\": \"political circumstance\", \"feedback\": \"This shows cooperation across the Iron Curtain. It is about the people, not a measurement of the plasma.\"}], \"done\": \"All right. The temperature was settled by evidence: measurements that others can repeat. The circumstances explain why people doubted and why the visit was difficult and unusual.\"}</script></div>"
   },
   {
    "id": "why-invite",
    "stage": "tutki",
    "type": "explain",
    "title": "Source question: why invite a rival?",
-   "prompt": "Use Sources C and D. Discuss with your partner, then write three or four sentences: why did Artsimovich invite British scientists to measure his machine, and why did the British accept, although the two countries were Cold War rivals? Give one reason for each side and name the source.\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>Artsimovich invited them because …</li><li>According to Source C, …</li><li>The British accepted because …</li><li>Both sides gained, because …</li></ul></div>",
+   "prompt": "Use Sources B and C. The sources do not state Artsimovich's motive, so you must infer it from them. Discuss with your partner, then write three or four sentences: why did Artsimovich invite British scientists to measure his machine, and why did the British accept, although the two countries were Cold War rivals? Give one reason for each side and name the source.\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>Artsimovich invited them because …</li><li>According to Source C, …</li><li>The British accepted because …</li><li>Both sides gained, because …</li></ul></div>",
    "pair": "Pair work: partner A explains Artsimovich's side, partner B the British side; then write together.",
-   "model": "Artsimovich invited the British because his result was doubted in the West, and an independent measurement by Western scientists was the best way to prove it (Source C). He was confident that the result was correct, so he had little to lose. The British accepted because they wanted to test their new laser method on the best plasma in the world and to find out whether the tokamak really worked (Source C). Both sides gained from the cooperation, even though the political situation was tense and the team was watched (Sources C and D).",
+   "model": "Artsimovich invited the British because his result was doubted in the West, and the critics said his method could not prove that the plasma was in thermal equilibrium (Source B), so an independent measurement by Western scientists with a different method was a way to settle the doubt (Source C, an inference: the sources do not state his motive). The British accepted because they wanted to test their new laser method on the best plasma in the world and to find out whether the tokamak really worked (Source C). Both sides gained from the cooperation, even though the team had to be accompanied and felt watched (Source C).",
    "criteria": [
-    "The answer gives a reason for Artsimovich (to have his result accepted, confidence in it).",
+    "The answer gives a reason for Artsimovich (to have his result accepted; an inference from Sources B and C).",
     "The answer gives a reason for the British (to test their method, to learn whether tokamaks work).",
     "The answer names the source of each reason.",
     "The answer mentions that both sides gained despite the political situation."
@@ -213,14 +213,14 @@
    "type": "interpret",
    "title": "Investigate the evidence: reading the width",
    "source": "model",
-   "source_note": "Widths calculated for this course with the Doppler formula for a ruby laser (694 nm), light observed at right angles to the beam, full width at half maximum. The measured width is the value that matches the temperature the Culham team reported, not a number from their paper.",
+   "source_note": "Widths calculated for this course with the Doppler formula for a ruby laser ($694\\,\\text{nm}$), light observed at right angles to the beam, full width at half maximum. The measured width is the value that matches the temperature the Culham team reported, not a number from their paper.",
    "text": "Look back at your Prediction 2. The table gives the width of the scattered spectrum, calculated for three electron temperatures. In Moscow in 1969 the scattered light from T-3 had a width of about $100\\ \\text{nm}$.\n\n| Electron temperature $k_\\text{B} T_\\text{e}$ (keV) | Width of the scattered spectrum (nm) |\n| --- | --- |\n| 0.10 | 32 |\n| 0.40 | 65 |\n| 1.6 | 129 |",
    "question": {
     "type": "choice",
     "prompt": "What does the table show, and about how hot were T-3's electrons?",
     "choices": [
      {
-      "text": "Hotter means wider; T-3 was about 1 keV.",
+      "text": "Hotter means wider; T-3 was about $1\\,\\text{keV}$.",
       "feedback": "Right. The width grows with the temperature: four times the temperature gives twice the width. A width of about $100\\ \\text{nm}$ lies between the last two rows, at about $1\\ \\text{keV}$, the value the Soviet team had claimed. The next section explains why.",
       "correct": true
      },
@@ -306,42 +306,16 @@
    "type": "explain",
    "title": "Write: a short report for a science magazine",
    "prompt": "Write a short report of 80–120 words for a science magazine in November 1969: what the Culham team did in Moscow, what they found, and **why independent verification matters**. Use at least three words from the word bank and one sentence starter. If time runs short, finish it at home.\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>Last year, Soviet scientists reported that …</li><li>Many physicists doubted it, because …</li><li>The team measured … by …</li><li>Independent verification matters because …</li></ul></div>",
-   "model": "**Soviet fusion result confirmed by British team.** Last year Soviet scientists reported that their T-3 tokamak had heated a plasma to about ten million degrees. Many Western physicists doubted it, because the temperature had been calculated indirectly. This year a team from Culham travelled to Moscow and measured the electron temperature directly by shining a laser through the plasma and analysing the scattered light. Their result, published in *Nature*, agrees with the Soviet value: about 1 keV. Independent verification matters because a different team with a different method can find hidden errors. When two independent methods agree, the result is much more trustworthy. The tokamak now looks like the most promising fusion machine.",
+   "model": "**Soviet fusion result confirmed by British team.** Last year Soviet scientists reported that their T-3 tokamak had heated a plasma to about ten million degrees. Many Western physicists doubted it, because the temperature had been calculated indirectly. This year a team from Culham travelled to Moscow and measured the electron temperature directly by shining a laser through the plasma and analysing the scattered light. Their result, published in *Nature*, agrees with the Soviet value: about $1\\,\\text{keV}$. Independent verification matters because a different team with a different method can find hidden errors. When two independent methods agree, the result is much more trustworthy. The tokamak now looks like the most promising fusion machine.",
    "criteria": [
     "The report says what the team did (laser Thomson scattering on T-3 in Moscow).",
-    "The report gives the result (about 1 keV, ten million degrees) and says that it agreed with the Soviet claim.",
+    "The report gives the result (about $1\\,\\text{keV}$, ten million degrees) and says that it agreed with the Soviet claim.",
     "The report explains why independent verification matters (a different team and method can find hidden errors).",
     "The language: 80–120 words, at least three key terms, clear sentences."
    ],
    "hints": [
     "Start with a headline and one sentence about the doubt.",
     "What makes Thomson scattering *independent* of the Soviet method?"
-   ]
-  },
-  {
-   "id": "find-error",
-   "stage": "sovella",
-   "type": "choice",
-   "title": "Find the error",
-   "prompt": "A student writes: *\"The British confirmed the T-3 result because relations between East and West had improved, so they trusted the Soviet scientists.\"* What is wrong with this explanation?",
-   "choices": [
-    {
-     "text": "It explains a measured result with politics.",
-     "feedback": "Right. The result was accepted because a direct, independent measurement agreed with it. Relations were not good in 1968–1969, and trust was not the reason: the team checked rather than trusted.",
-     "correct": true
-    },
-    {
-     "text": "The British never measured T-3 at all.",
-     "feedback": "They did: the Culham team measured T-3 with laser Thomson scattering in 1969 (Source D). The error is the reason the student gives: politics instead of evidence."
-    },
-    {
-     "text": "Relations had improved because of the Prague Spring.",
-     "feedback": "The Prague Spring was ended by the Warsaw Pact invasion of August 1968, which made relations worse. And in any case, the result was accepted because of the measurement, not because of politics."
-    },
-    {
-     "text": "Only Soviet scientists could judge a Soviet result.",
-     "feedback": "The opposite is true: an *outside* team made the strongest test. The student's error is to explain the confirmation with politics instead of with the measurement."
-    }
    ]
   },
   {
@@ -412,7 +386,7 @@
      "feedback": "Suspicion is a circumstance that explains the doubt. It says nothing about the temperature itself."
     },
     {
-     "text": "A laser spectrum was wide enough for about 1 keV.",
+     "text": "A laser spectrum was wide enough for about $1\\,\\text{keV}$.",
      "feedback": "Right. The width of the Thomson scattering spectrum is a measurement of the plasma that other people can repeat: evidence.",
      "correct": true
     },

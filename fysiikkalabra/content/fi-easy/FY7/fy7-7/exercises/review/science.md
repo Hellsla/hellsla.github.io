@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fe6642a6b2267039
+CONTENT-HASH: 9504f73fe260955f
 
 ## Blocking
 
 ## Polish
-- solutions.md (deviation row, part b of the frequency-doubling task) — the factor $\cdot 100\,\%$ still begins its own aligned row in the Kaava step. It reads correctly, but one row would match the Sijoitus. This is unchanged from the previous round.
+- solutions.md:84 (fy7-7-L2-01, Järkevyys) — the new symbol $\text{r/min}$ appears nowhere else in this selkeä suomi set; the task text and Annettu row say "kierrosta minuutissa". It is correct, but an S2 reader may not know it — write "$1200$ kierrosta minuutissa" or explain r/min the first time it appears.
+- solutions.md (deviation row, part b of the frequency-doubling task) — the factor $\cdot 100\,\%$ still begins its own aligned row in the Kaava step. Unchanged from the previous round.
 
 ## Checked
-- Hash identical at start and end (fe6642a6b2267039), the same as the packet's.
-- On disk, each rewritten Kaava step is an aligned block, one relation per row. Each one starts from the basic law: U = U₀ : √2, f = 1 : T, e₀ = NBA·2πf, P = UI, Ohm's law I = U : R. Each one simplifies symbolically to the form its unchanged Sijoitus substitutes into.
-- Ratio tasks (peak value at f₂, wind-turbine U₂): writing e₀ (or U) for both frequencies and dividing gives f₂ : f₁. The condition that N, B and A stay the same is stated in the Periaate.
-- Power task: P = UI with I = U : R gives P = U² : R = U₀² : (2R), which is correct for a resistive load.
-- Recomputed in one script: 162,6 V; 0,1273 T; 9,003 Hz; 8,2 V and 2,44 %; 0,2609 A; 20 W; 414 V; B = 0,3404 T and 6,67 V; 2,0 mV and 0,50 mV. All agree with the unchanged substitutions and answers.
-- The split paragraphs (graph options B–D, the PhET task's Periaate and parts c and d, the part c uncertainty argument) change no word, number or sign. Their physics is as passed before.
+- Hash `9504f73fe260955f` (with `--lang fi-easy`) at the start and the end. It matches the packet.
+- The only change: the Järkevyys of fy7-7-L2-01 now gives the rotation speed $1200$ with its unit r/min. This is a correct unit for the task's "1200 kierrosta minuutissa" (exercises.json line 131). The physics and numbers are unchanged.
+- Recomputed: $f = 1200 : 60\,\text{s} = 20\,\text{Hz}$; $e_0 = NBA \cdot 2\pi f = 150 \cdot 0{,}25\,\text{T} \cdot 0{,}0048\,\text{m}^2 \cdot 2\pi \cdot 20\,\text{Hz} = 22{,}62\,\text{V}$, so the answer is $23\,\text{V}$. The claim "60-kertainen" checks out: $e_0 \propto f$ and $1200 : 20 = 60$.
+- Rough estimate: $150 \cdot 0{,}25 \cdot 0{,}005 = 0{,}1875 \approx 0{,}19\,\text{Wb}$ and $2\pi \cdot 20 = 125{,}7 \approx 125\,\text{1/s}$. Their product is about $23\,\text{V}$, so it agrees.
+- Nothing else in the exercise set changed. The rest stands as passed in the previous round.

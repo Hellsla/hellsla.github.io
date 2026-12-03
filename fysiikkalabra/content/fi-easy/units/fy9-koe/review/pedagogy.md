@@ -1,22 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fd8b16d7df33e741
-
+CONTENT-HASH: 8f14c57c2ec72c85
 ## Blocking
 None.
-
 ## Polish
-- s2 a: hint 2 names contact resistance (kosketusresistanssi). That is the whole answer to s2 d (4 p). Keep it in a, but word it as "mittauksen muita resistansseja" so d stays for the student to find.
-- s2 c: the answer tolerance is 3 % (4,74–5,04 · 10^-7), but solutions.md "Hyväksytään myös" accepts 4,7–5,1. Align one of them.
-- s2 d: the first criterion (graph_read, intercept about 0,4 Ω) fits the question poorly. The question asks "selitä", not "lue". Better: let it say "mainitsee, että suora leikkaa R-akselin nollan yläpuolella".
-- s3 c: "Avoimessa mukissa tee jäähtyisi noin kymmenessä minuutissa" is stated without support. Say "karkeasti" or drop the minutes.
-- s1 e: "lepoaineenvaihdunta" is hard for fi-easy. Add a half-sentence: "energia, jota keho kuluttaa levossakin".
-
+- Round-1 Polish items still open (none blocks): "Teoriatiivistelmässä" should read "luvun Teoria osassa"; s3 a names the three transfer modes; s4 a hint 1 typo "mistä suureesta".
+- Pie block: "Jokainen tehtävä on laitettu yhteen pääosaan" is abstract; "yhteen moduuliin, siihen, johon se eniten kuuluu" would be easier. The intro also does not say the shares are rounded (they add up to 102 %).
 ## Checked
-- Round 4 delta (inquiry.json check-1, correct option): it now says the line is fitted in a graph with force on the vertical axis and extension on the horizontal, and the spring constant is the slope. The Finnish is clear and correct (pystyakseli, vaaka-akseli, kulmakerroin). It fixes the ambiguity of the axes, so the slope really is k. It stays a concept check: the distractors and the feedback are unchanged and still fit. Only the length of the option now differs from the others a little; not a problem.
-- Sovella set (4 tasks, 14–16 p each): the situations are unfamiliar and authentic, and each is a different type. s1 is a connected energy chain (potential energy, power, resistance work, efficiency, an evaluation). s2 builds a graph from data and reads its slope and intercept. s3 is a concept explanation plus one calculation. s4 is experiment design, a calculation, error sources and presenting results. The skill spread is good (mechanics/energy, electricity/graph, thermal, experiment); no two tasks repeat a skill.
-- No title or part text names the formula. Only the quantity is named ("hyötysuhde" in s4, "resistiivisyys" in s2), which is what the task asks. The formulas appear only in the staged hints, which open in turn.
-- I recomputed the numbers: s1 36,2 kJ / 134 W / 214 W / 263 kJ / 12 %; s2 slope 2,49 Ω/m, intercept 0,41 Ω, ρ = 4,9·10^-7 Ω·m; s3 1,455 W; s4 86,2 %. All match. The s2 data have realistic scatter, and the systematic offset in d is real.
-- Rubrics: points are fair and tied to what is asked. The s1 c transfer criterion rewards the idea (the resistance acts over the whole road, not just the height). Common mistakes are real (s1 h versus s, s2 π d², s3 ΔT versus the ambient difference, s4 kWh to J). The solutions have all seven steps with justification and a sensible reasonableness check.
-- Workload: the four tasks fit across the course; the teacher notes place them as longer tasks over the course, one at a time.
-- The unit's lesson: hook, six baseline items with misconception distractors that carry feedback, the A/B scoring task with observable criteria, a staged example, the 24-item review test with chapter links and hints, and the Tarkista items. The 75-minute plan is realistic (the number-heavy part goes home). The fi-easy text is clear: short sentences, terms explained in key_concepts.
-- Not examined: the unit's figures and 390/1280 px captures; I judged from the packet text only. The unit-level coverage doc is not in this packet.
+- Read the fi-easy block in unit.md and the fi-easy 390 px capture (figure, labels, note all legible, no overflow, the note under the figure).
+- Readability: intro in four short sentences, one idea each; "Katsottiin 16 koetta" is passive but clear; the note "Tämä on alustava luokittelu, ei YTL:n virallinen tilasto. Luvut näyttävät vain suunnan." is plain and short. Only "pääosaan" is hard (Polish).
+- Use: shows where 160 tasks fall by module. Nothing implies a prediction of the next exam; the note limits the claim. Fits after Tehtävien valinta (context for choosing; that section already says to choose by reachable points, not by a familiar topic) and before Ajankäyttö.
+- Values 3, 6, 15, 16, 17, 14, 15, 16 % match the packet and the aria-label; code and percent are beside each slice, so colour is not the only carrier.
+- Round-2 sentence on exact quantities was not reread.

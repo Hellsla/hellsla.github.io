@@ -10,7 +10,7 @@ graph   what a graph in an answer contains: axis titles with units, the measured
 import math
 import figlib
 from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, ALUMINIUM, METAL_EDGE, IRON, COLD,
-                    COLD_LIGHT, HOT, HEAT, HEAT_LIGHT, SAND, SAND_LIGHT, GRAIN, GOOD, GOOD_LIGHT, WATER, WATER_LIGHT, PAPER, n)
+                    COLD_LIGHT, HOT, HOT_LIGHT, ICE, HEAT, HEAT_LIGHT, SAND, SAND_LIGHT, GRAIN, GOOD, GOOD_LIGHT, WATER, WATER_LIGHT, PAPER, n)
 import herolib as H
 
 figlib.set_language({}, ",")
@@ -145,8 +145,49 @@ def graph():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "steps": steps, "graph": graph}
-REUSE = {"hero": "decorative", "steps": "safe", "graph": "safe"}
+# pie: the module shares of the 160 optional exam tasks (2-11) of the 16 exams 2019 spring - 2026 autumn, the teacher's
+# classification into one main module each (docs/fy9/kehittaminen-toimeksianto-2026-12-02.md section 5; B 190 and the teacher's choice b 2026-12-03).
+# A preliminary pedagogical classification, not an official YTL statistic; the shares are whole percent, never more exact.
+PIE = [("FY1", 4), ("FY2", 9), ("FY3", 24), ("FY4", 25), ("FY5", 27), ("FY6", 22), ("FY7", 24), ("FY8", 25)]
+PIE_FILL = [SAND_LIGHT, HEAT_LIGHT, COLD_LIGHT, GOOD_LIGHT, ICE, HOT_LIGHT, WATER_LIGHT, ALUMINIUM]
+
+
+def pie():
+    """The module shares of the exam's optional tasks as a ring-free pie: each slice drawn clockwise from the top in
+    module order, the module code and the whole-percent share written beside it (colour never alone), no legend table.
+    Labels sit outside on leader lines; labels of small neighbouring slices are pushed apart. No background."""
+    total = sum(v for _, v in PIE)
+    f = Fig("fy9koe-pie", 330, "Piirakkadiagrammi: fysiikan ylioppilaskokeen valinnaisten tehtävien (tehtävät 2–11) jakautuminen "
+            "moduuleihin 16 kokeessa, yhteensä 160 tehtävää, pyöristetyt osuudet. FY1 3 prosenttia, FY2 6, FY3 15, FY4 16, FY5 17, FY6 14, "
+            "FY7 15 ja FY8 16 prosenttia. Alustava luokittelu, ei virallinen tilasto.")
+    cx, cy, r = 300, 165, 100
+    a = math.radians(40)                        # the first slice starts 40 degrees clockwise from the top
+    labels = []
+    for (name, v), fill in zip(PIE, PIE_FILL):
+        da = 2 * math.pi * v / total
+        x1, y1 = cx + r * math.sin(a), cy - r * math.cos(a)
+        x2, y2 = cx + r * math.sin(a + da), cy - r * math.cos(a + da)
+        big = 1 if da > math.pi else 0
+        f.path(f"M{n(cx)},{n(cy)} L{n(x1)},{n(y1)} A{r},{r} 0 {big} 1 {n(x2)},{n(y2)} Z", fill=fill, stroke=INK, w=2)
+        m = a + da / 2
+        labels.append((name, int(100 * v / total + 0.5), m))
+        a += da
+    for side in (1, -1):                         # right side labels, then left side labels
+        side_l = sorted((L for L in labels if (math.sin(L[2]) >= 0) == (side == 1)), key=lambda L: -math.cos(L[2]))
+        y_prev = None
+        for name, pct, m in side_l:
+            ye = cy - (r + 34) * math.cos(m)
+            if y_prev is not None and ye < y_prev + 32: ye = y_prev + 32    # keep 32 units between labels
+            y_prev = ye
+            xs, ys = cx + (r + 4) * math.sin(m), cy - (r + 4) * math.cos(m)
+            xe = cx + side * (r + 40)
+            f.line(xs, ys, xe - side * 6, ye, MUTED, 1.5)
+            f.tex(xe, ye, r"\text{" + name + r"}\ " + fi(pct) + r"\,\%", "start" if side == 1 else "end", size=22)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "steps": steps, "graph": graph, "pie": pie}
+REUSE = {"hero": "decorative", "steps": "safe", "graph": "safe", "pie": "safe"}
 
 if __name__ == "__main__":
     k, b = fit(T_DATA, X_DATA); print({"k": k, "b": b, "x1": b + k, "x5": b + 5 * k})
