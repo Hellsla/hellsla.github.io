@@ -3,77 +3,98 @@
   "course": "FY1",
   "lang": "en",
   "pages": 92,
-  "bytes": 7811364,
+  "bytes": 2650590,
   "date": "2026-12-03"
  },
  "FY1-fi": {
   "course": "FY1",
   "lang": "fi",
   "pages": 88,
-  "bytes": 7779607,
+  "bytes": 2618828,
   "date": "2026-12-03"
  },
  "FY2-en": {
   "course": "FY2",
   "lang": "en",
   "pages": 84,
-  "bytes": 9697393,
+  "bytes": 2859184,
   "date": "2026-12-03"
  },
  "FY2-fi": {
   "course": "FY2",
   "lang": "fi",
   "pages": 84,
-  "bytes": 9668428,
+  "bytes": 2830240,
   "date": "2026-12-03"
  },
  "FY3-en": {
   "course": "FY3",
   "lang": "en",
   "pages": 176,
-  "bytes": 24379880,
+  "bytes": 5836182,
   "date": "2026-12-03"
  },
  "FY3-fi": {
   "course": "FY3",
   "lang": "fi",
   "pages": 172,
-  "bytes": 24344824,
+  "bytes": 5801094,
   "date": "2026-12-03"
  },
  "FY4-en": {
   "course": "FY4",
   "lang": "en",
   "pages": 176,
-  "bytes": 21284026,
+  "bytes": 5294729,
   "date": "2026-12-03"
  },
  "FY4-fi": {
   "course": "FY4",
   "lang": "fi",
   "pages": 172,
-  "bytes": 21212182,
+  "bytes": 5222896,
   "date": "2026-12-03"
  },
  "FY5-en": {
   "course": "FY5",
   "lang": "en",
-  "pages": 196,
-  "bytes": 28185171,
+  "pages": 200,
+  "bytes": 6247089,
   "date": "2026-12-03"
  },
  "FY5-fi": {
   "course": "FY5",
   "lang": "fi",
   "pages": 192,
-  "bytes": 28115755,
+  "bytes": 6177978,
+  "date": "2026-12-03"
+ },
+ "FY6-en": {
+  "course": "FY6",
+  "lang": "en",
+  "pages": 196,
+  "bytes": 5622944,
   "date": "2026-12-03"
  },
  "FY6-fi": {
   "course": "FY6",
   "lang": "fi",
   "pages": 188,
-  "bytes": 20504755,
+  "bytes": 5566074,
+  "date": "2026-12-03"
+ },
+ "FY7-en": {
+  "course": "FY7",
+  "lang": "en",
+  "pages": 204,
+  "bytes": 7350713,
+  "date": "2026-12-03"
+ },
+ "FY7-fi": {
+  "course": "FY7",
+  "lang": "fi",
+  "pages": 200,
+  "bytes": 7312547,
   "date": "2026-12-03"
  }
 }
