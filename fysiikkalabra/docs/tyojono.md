@@ -205,10 +205,10 @@ Avoimet: FY5 harventuma TEHTY (#846, nimiöt opettaja 2026-11-24, docs/audits/fy
 (a) **PR 2 tehty (claude/26a-pitkien-kenttien-pr2, luonnos #945: 13 yksikköä, 102 kenttää; `docs/audits/26a/README.md`; `LONG_CHECK_SKIP` 10 jatkokohtaa).** **PR 1 tehty (claude/26a-pitkien-kenttien-pr1, luonnos #942: fy9-liike, 9 kenttää; kuvat `docs/audits/26a/`; jäljellä PR 2, loput FY9-yksiköt = `LONG_CHECK_UNITS` laajenee).** **Suunnitelma valmis ja hyväksytty (opettaja 2026-11-30 "Hyväksyn kaikki" = suositukset A; `docs/audits/2026-11-30-26a-suunnitelma.md` osa 6, PR #929). Jäljellä: toteutus PR 1 (fy9-liike) yksin #926:n jälkeen, sitten PR 2 (loput FY9).** Kohdan 11c jatko: pitkien tehtävien laskukohtiin vastauksen tarkistus ja yleisen virheen palaute (muuttaa mallivastauksen lukkoa, tehty-laskuria ja valmentajan näyttölokia). Jaettu, oma PR, vasta 11b PR 8:n ja 11c:n vihjeyksiköiden jälkeen; uudet käyttöliittymätekstit hyväksytään tekijäsessioon.
 (b) Fysiklabbet- ja Mafy-vertailun ehdotuksia (esitystila, hyppyrivi, 60 sanan raja, tunnusluettelo, Mafy-taulukot ja -kartta, taulukoiden versiovahti, toinen harjoituskoe) ei tehdä: opettaja 2026-11-25 ("No need to do the list on b").
 
-## 14. Ahjo ja LUMA-tutor yhteiseen jaksopohjaan (opettaja 2026-11-13; juuri ennen vihkoja)
+## 14. Ahjo ja LUMA-tutor yhteiseen jaksopohjaan (opettaja 2026-11-13; alun perin juuri ennen vihkoja, 2026-12-03 alkaen vihkojen jälkeen, ks. kohta 16)
 Siirretään `ahjo.py` ja `lumatutor.py` jaksopohjan lohkoiksi niin, että sivut pysyvät tavulleen samoina kuten Kilparobotiikassa; puuttuvat lohkot yhteiseen kirjastoon. Jaettu: yksin.
 
-## 16. Vihkot FY1–FY8 (opettaja 2026-11-13; jonon viimeinen)
+## 16. Vihkot FY1–FY8 (opettaja 2026-11-13; 2026-12-03 koordinaattorin chatissa: "haluan vihkot kohdan 8 jälkeen" = tiekartan kohta 8 Simulaatiot (työjono 10); siis ennen kirjavinkkejä, kohtaa 14 ja kohtaa 25)
 A5-vihkot kaikille kursseille tiiviillä asettelulla (`python scripts/print_book.py <C> --lang fi|en --publish`); FY1–FY4 tehdään uudelleen, FY5–FY8 uusia. Vasta kohtien 3, 17 ja 18
 jälkeen; rakenna sivusto vihkojen jälkeen (Vihkot-sivu).
 
