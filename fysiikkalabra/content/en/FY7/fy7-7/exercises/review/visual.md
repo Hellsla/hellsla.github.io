@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ae2a52d22269efb8
+CONTENT-HASH: dc339fa4c0521c5c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Formula blocks — the aligned blocks are numerous and vertically tall on a phone; acceptable, no change needed.
+- [Minor] Exercise 7-10 Reasonableness — the unit "r/min" is not a project-wide SI-style unit; it is set upright with a thin space in LaTeX, which is fine; the rotation rate in Given still reads "revolutions per minute", consistent enough. No change needed.
 
 ## Checked
-- Delta (Formula steps rewritten as aligned display blocks; round 1, lang en). Opened full-size captures in the lesson folder review/shots (current for this hash): fy7-7-open-exercises-L2-1280-6, -8, -9, -10 (the new deviation block's left-hand side "deviation =" and the "and" join included). Equals signs align in one column, fractions and subscripts readable, cards contain the blocks, no clipping, overflow or red KaTeX; Conversions and Substitution blocks keep their layout. No figure captures apply. Unopened captures show the same component with other formulas.
+- Delta (solutions.md: Reasonableness line of 7-10 now has "$1200\,\text{r/min}$"). Opened review/shots/fy7-7-open-exercises-L2-1280-1 and -2 at full size: the number and unit render in KaTeX, upright, thin space, inside the card, the aligned blocks around it are intact, no clipping, overflow or red source. Neighbouring solution 7-12 (same capture) layout unchanged. No figures affected.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

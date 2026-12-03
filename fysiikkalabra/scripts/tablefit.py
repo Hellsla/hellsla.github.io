@@ -78,6 +78,17 @@ def cards(html, finnish):
     return CARD_TITLE.sub(one, html)
 
 
+PRACTICE_TITLE = re.compile(r'(<div class="[^"]*\bpractice-task\b[^"]*"[^>]*><h3>)(<span class="ex-num">(?:<span class="visually-hidden">[^<]*</span>)?[^<]*</span>)([^<]*)')
+
+
+def practice_titles(html, finnish):
+    """The title of every Sovella task (`.practice-task > h3`) on a Finnish page: soft hyphens in its very long words,
+    so that "Demonstraatiokondensaattori" breaks at a syllable with a hyphen and does not run under the "Avaa isoksi"
+    icon at 360 px (fy9-sahkokentta; Chromium has no Finnish dictionary for hyphens:auto). Running it again changes nothing."""
+    if not finnish: return html
+    return PRACTICE_TITLE.sub(lambda m: m.group(1) + m.group(2) + CARD_WORD.sub(lambda w: hyphenate_card(w.group(0)), m.group(3).replace(SHY, "")), html)
+
+
 KC_ITEM = re.compile(r'(<div class="kc-item"[^>]*><dt>)(.*?)(</dt><dd>)(.*?)(</dd>)', re.S)
 
 
