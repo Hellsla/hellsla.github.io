@@ -14,3 +14,5 @@ review-concepts/
 print/
 assets/audio/**/*.mp3
 site/
+generated-docs/
+generated-palautus/

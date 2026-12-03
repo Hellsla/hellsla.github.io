@@ -101,7 +101,6 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Prediction 3: a force against the motion",
-      "optional": true,
       "justify": true,
       "reveal": {
         "after": "exp-3",
@@ -240,7 +239,6 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 3: a force against the motion",
-      "optional": true,
       "intro": "Test the third prediction. The starting state selects a force of $2.0\\,\\text{N}$, a mass of $1.0\\,\\text{kg}$ and a cart that moves to the right at the start. Change only the direction of the string. During the run, watch the blue and the orange arrow and the points of the graph. Record a measurement for both directions.",
       "initial": {
         "alku": "vauhdissa",

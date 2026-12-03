@@ -1,6 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 67800f3e1f9a72ef
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 07defef9cd1d0a2a
 
-1. Blocking: none
-2. Checked: every stop-think box at 390 and 1280 px (DOM checks: no horizontal overflow, no raw $ or \n, answer details open cleanly; captures of each box with surrounding text/figures); boxes sit after a complete paragraph or figure, none between a sentence and its formula/figure. Consistent look across units. Note: the unit was first built with literal *...* asterisks in boxes of fy14-fr-bonjour/fy14-fr-lire (fixed by the hash change; rebuilt output shows em tags, no asterisks).
+## Blocking
+
+## Polish
+
+## Checked
+- Delta round 5: the `absorb` correct-option feedback, rendered from preview/en/fy14-atom-models.html with the correct answer submitted at 360, 390 and 1280 px (viewed all three).
+- Inline formulas fit with no clipping or horizontal overflow (scrollWidth equals viewport at every width). Both paragraphs read cleanly, and the units are upright with a thin space.
+- `check_layout.py --width 360` was too slow to finish in this session, so the manual 360 px render stands in for it.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

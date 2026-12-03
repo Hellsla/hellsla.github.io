@@ -167,7 +167,7 @@
    "type": "choice",
    "title": "Prediction 4: a hotter filament",
    "optional": true,
-   "prompt": "At the hot-filament station you raise the lamp voltage from $7\\ \\text{V}$ to $10\\ \\text{V}$, and the filament becomes hotter. The visible range is about $400\\text{–}700\\ \\text{nm}$. Where is the peak of the spectrum?",
+   "prompt": "At the hot-filament station you raise the lamp voltage from $7\\ \\text{V}$ to $10\\ \\text{V}$, and the filament becomes hotter. The filament is made of tungsten, which melts at $3695\\ \\text{K}$. Wien's law gives the peak: ${\\lambda_\\text{max} T = b}$ with ${b = 2.898 \\cdot 10^{-3}\\ \\text{m} \\cdot \\text{K}}$. The visible range is about $400\\text{–}700\\ \\text{nm}$. Where is the peak of the spectrum?",
    "justify": true,
    "reveal": {
     "after": "theory-main",
@@ -177,7 +177,7 @@
     {
      "text": "It moves to shorter wavelengths but stays in the infrared.",
      "correct": true,
-     "feedback": "This is what the station shows. By Wien's law $\\lambda_\\text{max} = b/T$, a hotter filament has its peak at a shorter wavelength. But a peak at $700\\ \\text{nm}$ would need about $4100\\ \\text{K}$, and lamp filaments are made of tungsten, which melts at $3695\\ \\text{K}$. So the peak stays in the infrared."
+     "feedback": "This is what the station shows. By Wien's law $\\lambda_\\text{max} = b/T$, a hotter filament has its peak at a shorter wavelength. But a peak at $700\\ \\text{nm}$ would need ${T = b/\\lambda_\\text{max} \\approx 4100\\ \\text{K}}$, and tungsten melts at $3695\\ \\text{K}$. So the peak stays in the infrared."
     },
     {
      "text": "It moves into the visible range at the highest voltage.",
@@ -306,7 +306,7 @@
    "type": "numeric",
    "title": "The charge-to-mass ratio from one reading",
    "optional": true,
-   "prompt": "Example data: at $U = 200\\ \\text{V}$ and a coil current of $I = 1.50\\ \\text{A}$, a group measured the **diameter** of the circle as $8.2\\ \\text{cm}$. One coil has $N = 130$ turns and the radius $R = 0.150\\ \\text{m}$, as in the Fotoni instruction. Calculate $e/m$. Give the answer as a number times $10^{11}\\ \\text{C/kg}$: for example, type $1.9$ for ${1.9 \\cdot 10^{11}\\ \\text{C/kg}}$.",
+   "prompt": "At $U = 200\\ \\text{V}$ and a coil current of $I = 1.50\\ \\text{A}$, a group measured the **diameter** of the circle as $8.2\\ \\text{cm}$. One coil has $N = 130$ turns and the radius $R = 0.150\\ \\text{m}$, as in the Fotoni instruction. Calculate $e/m$. Give the answer as a number times $10^{11}\\ \\text{C/kg}$: for example, type $1.9$ for ${1.9 \\cdot 10^{11}\\ \\text{C/kg}}$.",
    "answer": 1.74,
    "unit": "${\\cdot 10^{11}\\ \\text{C/kg}}$",
    "tolerance": 0.025,
@@ -339,13 +339,13 @@
    "type": "explain",
    "practice": "Follow the worked example step by step in [Apply](#sovella).",
    "title": "Analyse your own photoelectric data",
-   "prompt": "Use the table on your worksheet (or the example table above, if your group did not do this station). Plot $U_\\text{s}$ against $f$ in a spreadsheet, fit a line and find $h$, $\\Delta h$ and the percentage difference from ${6.626 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$. Write your result and three or four sentences on how you got it.",
+   "prompt": "Use the table on your worksheet. If your group did not do this station, use the spare data: the stopping voltages $0.46$, $0.77$, $1.03$, $1.32$ and $1.72\\ \\text{V}$ (each with ${\\Delta U_\\text{s} = 0.02\\ \\text{V}}$) for light of wavelengths $660$, $570$, $505$, $450$ and $395\\ \\text{nm}$ (invented numbers). Plot $U_\\text{s}$ against $f$ in a spreadsheet, fit a line and find $h$, $\\Delta h$ and the percentage difference from ${6.626 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$. Write your result and three or four sentences on how you got it.",
    "hints": [
     "The frequency is $f = c/\\lambda$ with ${c = 2.998 \\cdot 10^{8}\\ \\text{m/s}}$ and $\\lambda$ in metres.",
     "In most spreadsheets: make a scatter chart, add a linear trendline and show its equation. The slope is in ${\\text{V/Hz} = \\text{V} \\cdot \\text{s}}$.",
     "For $\\Delta h$, draw the steepest and least steep lines through the first and last point moved by ${\\pm \\Delta U_\\text{s}}$, as in the worked example."
    ],
-   "model": "We plotted the stopping voltage on the vertical axis and the frequency on the horizontal axis. The five points lay close to a straight line, and the spreadsheet fit gave the slope ${3.96 \\cdot 10^{-15}\\ \\text{V} \\cdot \\text{s}}$, so ${h = e\\,k = 6.35 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$. The steepest and least steep lines gave ${\\Delta h \\approx 0.3 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$, so ${h = (6.4 \\pm 0.3) \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$. This is about $4\\ \\%$ smaller than the accepted value, which lies inside our uncertainty. (These are the numbers of the example table; your own will differ.)",
+   "model": "We plotted the stopping voltage on the vertical axis and the frequency $f = c/\\lambda$, from ${4.54 \\cdot 10^{14}\\ \\text{Hz}}$ to ${7.59 \\cdot 10^{14}\\ \\text{Hz}}$, on the horizontal axis. The five points lay close to a straight line, and the spreadsheet fit gave the slope ${4.10 \\cdot 10^{-15}\\ \\text{V} \\cdot \\text{s}}$, so ${h = e\\,k = 6.56 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$. The steepest and least steep lines gave ${\\Delta h \\approx 0.2 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$, so ${h = (6.6 \\pm 0.2) \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$. This is about $1\\ \\%$ smaller than the accepted value, which lies inside our uncertainty. (These are the numbers of the spare data; your own will differ.)",
    "criteria": [
     "The answer says which quantity is on which axis and that the points lie close to a line (or where they do not).",
     "The answer gives $h = e\\,k$ with a unit, and an uncertainty $\\Delta h$ found from the graph.",
@@ -501,12 +501,12 @@
    "type": "choice",
    "practice": "Read *Planning a measurement* in [Investigate](#tutki).",
    "title": "3. Data: report a repeated count",
-   "prompt": "At one position the photon counter gave $412$, $389$, $405$, $398$ and $421$ counts in five periods of $10\\ \\text{s}$. How should the group report the count?",
+   "prompt": "At one position the photon counter gave $412$, $389$, $405$, $398$ and $421$ counts in five periods of $10\\ \\text{s}$. How should the group report the count in one period of $10\\ \\text{s}$?",
    "choices": [
     {
-     "text": "${(405 \\pm 16)}$ counts in $10\\ \\text{s}$, the mean",
+     "text": "${(405 \\pm 16)}$ counts: the mean, with half of the range as the spread of one count",
      "correct": true,
-     "feedback": "Right. The mean is $2025 : 5 = 405$. Half the range of the single counts is $(421 - 389) : 2 = 16$, a simple measure of how much one count spreads. For random counts the spread is typically about $\\sqrt{N} \\approx 20$, which fits."
+     "feedback": "Right. The mean is $2025 : 5 = 405$. Half the range of the single counts is $(421 - 389) : 2 = 16$, a simple measure of how much one count spreads. For random counts the spread is typically about $\\sqrt{N} \\approx 20$, which fits. The uncertainty of the mean itself is smaller, about ${16 / \\sqrt{5} \\approx 7}$."
     },
     {
      "text": "$412$ counts in $10\\ \\text{s}$, the first reading",

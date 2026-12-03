@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f3ec"><meta name="robots" content="noindex">
+<meta name="description" content="Esitys Ruukkilabran pedagogisesta ideasta: tutki, oivalla, sovella; ennuste, yritä ensin, itsearviointi ja arviointikäyrän muodostuminen.">
+<title>Ruukkilabra | Pedagoginen idea</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<style>
+@font-face{font-family:"Fraunces";font-weight:100 900;font-display:swap;src:url(../vendor/fonts/fraunces-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;font-display:swap;src:url(../vendor/fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2")}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--bg:#f7f3ec;--surface:#fffdf8;--soft:#ecf5ee;--ink:#14171e;--ink2:#474c5b;--line:#d9d0bb;--accent:#1a4d2e;--on-accent:#f7f3ec;--orange:#b8530a;--sh:rgba(26,77,46,.22);
+--serif:"Fraunces","Iowan Old Style",Georgia,serif;--sans:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme: dark){:root{--bg:#101a14;--surface:#18271d;--soft:#1c3024;--ink:#e9efe6;--ink2:#a9b8ab;--line:#34503d;--accent:#86cfa0;--on-accent:#0f1a13;--orange:#ffa95c;--sh:rgba(0,0,0,.55);color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 var(--sans)}
+.wrap{max-width:1180px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-left,0px)) 24px;display:flex;flex-direction:column;gap:12px;min-height:100vh}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--ink2)}
+.top a{color:var(--accent)}
+.deck{position:relative;flex:1;min-height:420px}
+.slide{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(16px,3vw,40px);align-items:center;
+ padding:clamp(18px,3vw,40px);background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:18px;box-shadow:0 10px 28px -14px var(--sh);
+ opacity:0;visibility:hidden;transform:scale(.97);transition:opacity .5s ease,transform .6s cubic-bezier(.3,.9,.3,1),visibility 0s .5s;overflow:auto}
+.slide.cur{opacity:1;visibility:visible;transform:none;transition:opacity .5s ease,transform .6s cubic-bezier(.3,.9,.3,1)}
+.slide.solo{grid-template-columns:1fr;text-align:center;justify-items:center}
+.eyebrow{font:700 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin:0 0 10px}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.12;color:var(--accent);margin:0 0 14px;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,64px)} h2{font-size:clamp(26px,3.6vw,46px)}
+.txt p{margin:0 0 10px;font-size:clamp(17px,1.7vw,22px);max-width:34em}
+.txt ul{margin:0;padding-left:1.2em;font-size:clamp(17px,1.7vw,22px)} .txt li{margin:6px 0}
+.pic{margin:0;min-width:0}
+.pic img,.pic svg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.pic svg{border:0;background:none}
+.pic figcaption{font-size:14px;color:var(--ink2);margin-top:8px}
+svg text{font-family:var(--sans);fill:var(--ink)}
+.bx{fill:var(--soft);stroke:var(--accent);stroke-width:2.5}
+.bxa{fill:var(--accent)} .bxa+text,.on text{fill:var(--on-accent)}
+.ln{stroke:var(--accent);stroke-width:3;fill:none}
+.txt p.tag{max-width:none;border-radius:14px;display:inline-block;font:600 13px/1.3 var(--sans);color:var(--accent);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin:0 0 12px}
+.hm{display:grid;grid-template-columns:minmax(0,2.6fr) repeat(10,minmax(0,1fr)) minmax(0,1.5fr);gap:3px;align-items:stretch;font-size:12px}
+.hm .g{padding:4px 6px 4px 0;color:var(--ink2);line-height:1.15;align-self:center;font-size:clamp(11px,1.1vw,14px)}
+.hm .c{aspect-ratio:1.5;border-radius:4px;border:1px solid var(--line);transition:opacity .5s,outline-color .4s,box-shadow .4s}
+.hm .sum{align-self:center;text-align:center;font-weight:700;font-size:clamp(11px,1.1vw,14px);opacity:0;transition:opacity .5s}
+.hm .sum.hot{color:var(--orange)}
+.hm .flag{text-align:center;font-weight:700;color:var(--orange);opacity:0;transition:opacity .5s;font-size:14px;min-height:1.2em}
+.hm .c.o{opacity:0}
+.hm.s1 .c:not(.me),.hm.s1 .flag,.hm.s1 .sum,.hm.s2 .sum{pointer-events:none}
+.hm.s2 .c:not(.me){opacity:.45}
+.hm.s2 .c.me,.hm.s1 .c.me{outline:3px solid var(--orange);outline-offset:1px;z-index:1}
+.hm.s1 .c:not(.me){opacity:0}
+.hm.s3 .sum,.hm.s3 .flag.on{opacity:1}
+.hm.s3 .c.hotrow{box-shadow:0 0 0 2px var(--orange)}
+.lg{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px;padding:0;margin:12px 0 0;font-size:13px;color:var(--ink2)}
+.lg i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px}
+.hmctl{display:flex;align-items:center;gap:10px;margin-top:14px}.hmctl span{color:var(--ink2);font-size:14px}
+@media (prefers-reduced-motion:reduce){.hm .c,.hm .sum,.hm .flag{transition:none}}
+@media (max-width:820px){.hm{font-size:10px;gap:2px;grid-template-columns:minmax(0,.8fr) repeat(10,minmax(0,1fr)) minmax(0,2fr)}.hm .g .t{display:none}.hm .g{font-size:11px;padding:0}.hm .sum{font-size:11px}}
+.q{font-family:var(--serif);font-size:clamp(24px,3vw,40px);font-style:italic;color:var(--accent);margin:0 0 12px}
+.foot{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--ink2);margin:0;padding:0 4px}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+button{font:600 15px var(--sans);color:var(--ink);background:var(--surface);border:1.5px solid var(--accent);border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer}
+button.pri{background:var(--accent);color:var(--on-accent)}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hint{color:var(--ink2);font-size:13px;margin:0 0 0 auto}
+.wrap:fullscreen{max-width:none;height:100vh;padding:14px 20px;background:var(--bg);overflow:hidden}
+.wrap:fullscreen .top{display:none}
+.wrap:fullscreen .slide{overflow:hidden}
+.wrap:fullscreen .txt p,.wrap:fullscreen .txt ul{font-size:clamp(20px,2.4vw,34px)}
+.wrap:fullscreen h2{font-size:clamp(32px,4.4vw,64px)}
+@media (max-width:820px){
+ .deck{min-height:0;flex:none}
+ .slide{position:relative;inset:auto;display:none;grid-template-columns:1fr;opacity:1;visibility:visible;transform:none}
+ .slide.cur{display:grid;animation:fi .4s ease}
+ .hint{display:none}
+}
+@keyframes fi{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.slide,.slide.cur{transition:none;animation:none}}
+</style></head><body>
+<div class="wrap" id="wrap">
+<p class="top"><span><a href="index.html">‹ Esitykset</a></span><span></span></p>
+<div class="deck" id="deck" aria-live="polite">
+
+<section class="slide solo" aria-label="Dia 1">
+ <div class="txt"><p class="eyebrow">Ruukkilabra · pedagoginen idea</p><h1>Tutki. Oivalla. Sovella.</h1><p>Lukion fysiikan oppimisympäristö, jossa opiskelija ajattelee ensin itse ja saa tukea sen jälkeen.</p></div>
+ <figure class="pic" style="max-width:760px"><img src="pedagogiikka/luku-alku.webp" width="1800" height="900" alt="Ruukkilabran luvun alku: vaihepalkki Pohdinta, Ennusta, Tutki, Teoria, Esimerkit, Tehtävät, Testaa ja arvioi sekä luvun otsikko ja Miksi-kysymys." ><figcaption>Kuvakaappaus: FY3-kurssin luku 1.</figcaption></figure>
+</section>
+
+<section class="slide" aria-label="Dia 2">
+ <div class="txt"><p class="eyebrow">Perusidea</p><h2>Entä jos arviointi auttaisi oppimaan jo oppimisen aikana?</h2><p>Arviointi ohjaa oppimista. Siksi palaute tulee silloin, kun opiskelija vielä voi muuttaa tekemistään, ei vasta kokeessa.</p></div>
+ <figure class="pic"><svg viewBox="0 0 560 330" role="img" aria-label="Kehä: yritä itse, saa palaute, arvioi itse, valitse seuraava askel, ja takaisin yritykseen.">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1a4d2e"/></marker></defs>
+  <rect class="bx" x="20" y="20" width="200" height="64" rx="14"/><text x="120" y="59" text-anchor="middle" font-size="19" font-weight="700">Yritä itse</text>
+  <rect class="bx" x="340" y="20" width="200" height="64" rx="14"/><text x="440" y="59" text-anchor="middle" font-size="19" font-weight="700">Saa palaute</text>
+  <rect class="bx" x="340" y="246" width="200" height="64" rx="14"/><text x="440" y="285" text-anchor="middle" font-size="19" font-weight="700">Arvioi itse</text>
+  <rect class="bx" x="20" y="246" width="200" height="64" rx="14"/><text x="120" y="285" text-anchor="middle" font-size="19" font-weight="700">Seuraava askel</text>
+  <path class="ln" d="M224 52H334" marker-end="url(#ar)"/><path class="ln" d="M440 88V240" marker-end="url(#ar)"/><path class="ln" d="M336 278H226" marker-end="url(#ar)"/><path class="ln" d="M120 240V92" marker-end="url(#ar)"/>
+  <text x="280" y="170" text-anchor="middle" font-size="15" fill="#474c5b" style="fill:var(--ink2)">oppiminen</text></svg></figure>
+</section>
+
+<section class="slide" aria-label="Dia 3">
+ <div class="txt"><p class="eyebrow">Luvun kulku</p><h2>Jokainen luku etenee samoin.</h2><p>Seitsemän vaihetta: ensin ilmiö ja ennuste, sitten tutkiminen ja malli, lopuksi harjoitus ja arviointi.</p></div>
+ <figure class="pic"><svg viewBox="0 0 560 360" role="img" aria-label="Seitsemän vaihetta: Pohdinta, Ennusta, Tutki, Teoria, Esimerkit, Tehtävät, Testaa ja arvioi.">
+  <g font-size="20" font-weight="700">
+  <rect class="bx" x="20" y="10" width="520" height="40" rx="20"/><text x="280" y="37" text-anchor="middle">1 Pohdinta</text>
+  <rect class="bx" x="50" y="60" width="460" height="40" rx="20"/><text x="280" y="87" text-anchor="middle">2 Ennusta</text>
+  <rect class="bx" x="80" y="110" width="400" height="40" rx="20"/><text x="280" y="137" text-anchor="middle">3 Tutki</text>
+  <rect class="bx" x="110" y="160" width="340" height="40" rx="20"/><text x="280" y="187" text-anchor="middle">4 Teoria</text>
+  <rect class="bx" x="140" y="210" width="280" height="40" rx="20"/><text x="280" y="237" text-anchor="middle">5 Esimerkit</text>
+  <rect class="bx" x="170" y="260" width="220" height="40" rx="20"/><text x="280" y="287" text-anchor="middle">6 Tehtävät</text>
+  <rect class="bxa" x="160" y="310" width="240" height="40" rx="20"/><text x="280" y="337" text-anchor="middle" style="fill:var(--on-accent)">7 Testaa ja arvioi</text></g></svg></figure>
+</section>
+
+<section class="slide" aria-label="Dia 4">
+ <div class="txt"><p class="eyebrow">Vaihe 2</p><h2>Ennuste ennen näyttöä.</h2><p>Opiskelija sitoutuu ennusteeseen ennen kuin näkee tuloksen. Väärät vaihtoehdot ovat tunnettuja virhekäsityksiä, joten valinta kertoo, mitä ajatellaan.</p></div>
+ <figure class="pic"><img src="pedagogiikka/ennusta.webp" width="984" height="1000" alt="Ennusta-vaihe: kysymys saman kappaleen painosta Jupiterilla, neljä vaihtoehtoa, perustelukenttä ja Vastaa-painike." style="max-height:62vh;width:auto;max-width:100%;margin:auto"><figcaption>Kuvakaappaus: Ennusta-vaihe, FY3 luku 1.</figcaption></figure>
+</section>
+
+<section class="slide" aria-label="Dia 5">
+ <div class="txt"><p class="eyebrow">Tehtävät</p><h2>Yritä ensin. Vihje, ei valmista ratkaisua.</h2><p>Laskutehtävä odottaa ensin yhtä yritystä. Vihjeet ovat aina auki. Mallivastaus aukeaa vasta, kun opiskelija on tehnyt oman ratkaisunsa.</p></div>
+ <figure class="pic"><svg viewBox="0 0 560 300" role="img" aria-label="Portaat: oma yritys, kolme asteittaista vihjettä, Olen tehnyt ratkaisun, mallivastaus.">
+  <defs><marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1a4d2e"/></marker></defs>
+  <rect class="bx" x="10" y="190" width="120" height="90" rx="12"/><text x="70" y="240" text-anchor="middle" font-size="17" font-weight="700">Oma yritys</text>
+  <rect class="bx" x="150" y="140" width="120" height="140" rx="12"/><text x="210" y="205" text-anchor="middle" font-size="17" font-weight="700">Vihje 1–3</text><text x="210" y="228" text-anchor="middle" font-size="13" style="fill:var(--ink2)">asteittain</text>
+  <rect class="bx" x="290" y="90" width="120" height="190" rx="12"/><text x="350" y="175" text-anchor="middle" font-size="16" font-weight="700">Olen tehnyt</text><text x="350" y="196" text-anchor="middle" font-size="16" font-weight="700">ratkaisun</text>
+  <rect class="bxa" x="430" y="40" width="120" height="240" rx="12"/><text x="490" y="150" text-anchor="middle" font-size="17" font-weight="700" style="fill:var(--on-accent)">Mallivastaus</text>
+  <path class="ln" d="M70 180Q110 130 148 130" marker-end="url(#ar2)" opacity=".0"/></svg></figure>
+</section>
+
+<section class="slide" aria-label="Dia 6">
+ <div class="txt"><p class="eyebrow">Testaa ja arvioi</p><h2>Itsearviointi: tavoite kerrallaan.</h2><p>Luvun lopussa opiskelija arvioi jokaisen tavoitteen erikseen: Harjoittelen vielä, Osaan osittain, Osaan, Osaan opettaa tai Ei vielä. Arvio perustuu tehtävistä saatuun palautteeseen.</p></div>
+ <figure class="pic"><img src="pedagogiikka/itsearvio.webp" width="984" height="785" alt="Arvioi, mitä opit: kolme luvun tavoitetta, kullekin viisi tasoa väreillä; valittuina Osaan, Osaan osittain ja Harjoittelen vielä." style="max-height:62vh;width:auto;max-width:100%;margin:auto"><figcaption>Kuvakaappaus: itsearviointi luvun lopussa (tyhjä selain, arviot valittu esimerkiksi).</figcaption></figure>
+</section>
+
+<section class="slide" aria-label="Dia 7">
+ <div class="txt"><p class="eyebrow">Yksi opiskelija</p><h2>Merkinnöistä kertyy käyrä ja kartta.</h2><p>Moduulisivun <i>Oma eteneminen</i> kasvattaa käyrää tehdyistä tehtävistä. <i>Oma itsearvio</i> näyttää luvun tavoitteiden arviot väreinä. Tiedot pysyvät opiskelijan omassa selaimessa.</p></div>
+ <figure class="pic"><img src="pedagogiikka/opiskelija.webp" width="1600" height="702" alt="Moduulisivun Oma eteneminen -käyrä nousee portaittain kohti tavoitetta 90, ja Oma itsearvio -ruudukko näyttää tavoitteiden arviot väreinä luvuittain."><figcaption>Kuvakaappaus esimerkkidatalla: kuuden viikon työ, ei oikean opiskelijan tietoja.</figcaption></figure>
+</section>
+
+<section class="slide" aria-label="Dia 8" data-steps="3">
+ <div class="txt"><p class="eyebrow">Yhdestä ryhmään</p><h2>Yhdestä nuoresta koko luokan kartaksi.</h2><p id="hmtxt" aria-live="polite"></p>
+  <p class="hmctl"><button type="button" id="hmprev">‹ Askel</button><button type="button" class="pri" id="hmnext">Askel ›</button><span id="hmstep"></span></p></div>
+ <figure class="pic"><div class="hm" id="hm" role="img" aria-label="Itsearvioruudukko: rivit ovat luvun tavoitteita, sarakkeet keksittyjä opiskelijoita; väri kertoo itsearvion tason."></div>
+ <ul class="lg"><li><i style="background:#c0563a"></i>Harjoittelen vielä</li><li><i style="background:#d8a843"></i>Osaan osittain</li><li><i style="background:#5f9a67"></i>Osaan</li><li><i style="background:#1a4a2c"></i>Osaan opettaa</li><li><i style="background:#fff;border:1px solid #888"></i>Ei vielä</li></ul>
+ <figcaption>Keksitty esimerkkidata, ei oikeita opiskelijoita eikä nimiä. Värit kuten sivustolla.</figcaption></figure>
+</section>
+
+<section class="slide" aria-label="Dia 9">
+ <div class="txt"><p class="eyebrow">Opettajalle</p><h2>Ei arvosanakirja vaan kartta siitä, kuka tarvitsee mitä.</h2><p>Opettajan arviointisivu kokoaa ryhmän itsearviot väite väitteeltä. Väri kertoo, missä ryhmä tarvitsee tukea.</p></div>
+ <figure class="pic"><img src="pedagogiikka/luokka.webp" width="1594" height="418" alt="Ryhmän sormenjälki: rivit ovat luvun tavoitteita, sarakkeet keksittyjä opiskelijoita, ruutujen väri on itsearvio."><figcaption>Kuvakaappaus keksityllä ryhmällä (nimet rajattu pois). Erillinen paikallinen sivu; mitään ei tallenneta Ruukkilabraan.</figcaption></figure>
+</section>
+
+<section class="slide" aria-label="Dia 10">
+ <div class="txt"><p class="eyebrow">Tekoäly</p><h2>Tekoäly tukee. Opettaja päättää.</h2><p>Tekoäly saa haastaa ennusteita, antaa porrastettuja vihjeitä ja auttaa huomaamaan virhekäsityksen. Se ei korvaa opiskelijan ajattelua eikä opettajan arviota.</p></div>
+ <figure class="pic"><svg viewBox="0 0 560 280" role="img" aria-label="Kaksi saraketta: tekoäly tukee ja opettaja päättää.">
+  <rect class="bx" x="10" y="10" width="255" height="260" rx="16"/><text x="137" y="46" text-anchor="middle" font-size="20" font-weight="700">Tekoäly tukee</text>
+  <g font-size="16"><text x="30" y="86">haastaa ennusteen</text><text x="30" y="120">antaa vihjeen, ei ratkaisua</text><text x="30" y="154">nostaa esiin virhekäsityksen</text><text x="30" y="188">auttaa arvioimaan todistetta</text></g>
+  <rect class="bxa" x="295" y="10" width="255" height="260" rx="16"/><text x="422" y="46" text-anchor="middle" font-size="20" font-weight="700" style="fill:var(--on-accent)">Opettaja päättää</text>
+  <g font-size="16" style="fill:var(--on-accent)"><text x="315" y="86" style="fill:var(--on-accent)">hyväksyy sisällöt</text><text x="315" y="120" style="fill:var(--on-accent)">lukee kartan</text><text x="315" y="154" style="fill:var(--on-accent)">valitsee seuraavan askeleen</text><text x="315" y="188" style="fill:var(--on-accent)">vastaa arvioinnista</text></g></svg></figure>
+</section>
+
+<section class="slide" aria-label="Dia 11">
+ <div class="txt"><p class="eyebrow">Lähteet</p><h2>Mihin tämä nojaa.</h2><p>Talon säännöt vastaavat tai muistuttavat näitä, mutta eivät ole niistä johdettuja.</p></div>
+ <div class="txt"><ul style="font-size:clamp(14px,1.3vw,17px)">
+ <li>Black, P. &amp; Wiliam, D. (1998). Assessment and classroom learning. <i>Assessment in Education</i> 5(1), 7–74.</li>
+ <li>Kapur, M. (2008). Productive failure. <i>Cognition and Instruction</i> 26(3), 379–424.</li>
+ <li>Pedaste, M. ym. (2015). Phases of inquiry-based learning. <i>Educational Research Review</i> 14, 47–61.</li>
+ <li>Posner, G. J. ym. (1982). Accommodation of a scientific conception. <i>Science Education</i> 66(2), 211–227.</li>
+ <li>Slamecka, N. J. &amp; Graf, P. (1978). The generation effect. <i>J. Exp. Psychol.: Human Learning and Memory</i> 4(6), 592–604.</li>
+ <li>White, R. &amp; Gunstone, R. (1992). <i>Probing Understanding</i>. Falmer Press.</li>
+ <li>Wood, D., Bruner, J. S. &amp; Ross, G. (1976). The role of tutoring in problem solving. <i>J. Child Psychol. Psychiatry</i> 17(2), 89–100.</li>
+ <li>Virtanen, Postareff &amp; Hailikari (2015); Toivola &amp; Silfverberg (2015).</li>
+ </ul></div>
+</section>
+
+</div>
+<p class="foot"><span id="src"></span><span id="num"></span></p>
+<div class="ctl"><button id="prev" aria-label="Edellinen dia">‹ Edellinen</button><button id="next" class="pri" aria-label="Seuraava dia">Seuraava ›</button><button id="fs" aria-label="Koko näyttö (F)">Koko näyttö</button><p class="hint">Nuolet ← → · F koko näyttö · Esc poistuu</p></div>
+</div>
+<script>
+(function(){
+var S=[].slice.call(document.querySelectorAll('.slide')),i=0,n=S.length,wrap=document.getElementById('wrap');
+var SRC=['','Virtanen, Postareff & Hailikari 2015','Pedaste ym. 2015','White & Gunstone 1992; Posner ym. 1982','Wood, Bruner & Ross 1976; Slamecka & Graf 1978; Kapur 2008','Black & Wiliam 1998; Toivola & Silfverberg 2015','Black & Wiliam 1998','Black & Wiliam 1998','Black & Wiliam 1998','Pedagogiikka-asiakirja §18','Lähteet'];
+var FW=['Tutkiva oppiminen','Arviointi ohjaa oppimista','Tutkiva oppiminen','Ennuste–havainto–selitys','Rakentava tuki (scaffolding) · generoinnin vaikutus','Formatiivinen arviointi · itsesäätely · käänteinen oppiminen','Formatiivinen arviointi','Formatiivinen arviointi','Formatiivinen arviointi','Tekoäly ajattelun tukena',''];
+S.forEach(function(s,j){if(FW[j]){var e=s.querySelector('.eyebrow');if(e){var t=document.createElement('p');t.className='tag';t.textContent='Viitekehys: '+FW[j];e.after(t)}}});
+
+var GOALS=['1 · Voiman mittaus','2 · Paino ja massa','3 · Painon laskenta','4 · Voima tekee työtä','5 · Työn laskenta','6 · Teho'];
+var DATA=['bcdbcabbdc','abbcbbxcba','dcdbcbbdcb','bbabbcbbab','cbbddbcbdb','dxccbdbcdc'];
+var ME=2,LVL={a:'#1a4a2c',b:'#5f9a67',c:'#d8a843',d:'#c0563a',x:'#fff'},NAME={a:'Osaan opettaa',b:'Osaan',c:'Osaan osittain',d:'Harjoittelen vielä',x:'Ei vielä'};
+var hm=document.getElementById('hm'),hs=0,HT=['Yhden nuoren itsearviot: jokainen tavoite saa oman värinsä. Tämä on yksi sarake.','Sama sarake on yksi ryhmän monesta. Jokainen nuori on arvioinut omat tavoitteensa.','Koko ryhmän kartta: opettaja näkee, mitkä tavoitteet (rivit, oranssi kehys) ja ketkä (merkki alla) tarvitsevat tukea.'];
+(function(){var h='',r,c,dcol=[];
+ for(c=0;c<10;c++){dcol[c]=0;for(r=0;r<6;r++)if(DATA[r][c]==='d')dcol[c]++}
+ var hot=DATA.map(function(row){return row.split('d').length-1});
+ for(r=0;r<6;r++){h+='<div class="g" title="'+GOALS[r]+'"><span class="n">'+GOALS[r].slice(0,1)+'</span><span class="t">'+GOALS[r].slice(1)+'</span></div>';
+  for(c=0;c<10;c++){var l=DATA[r][c];h+='<div class="c'+(c===ME?' me':'')+(hot[r]>=3?' hotrow':'')+'" style="background:'+LVL[l]+'" title="'+NAME[l]+'"></div>'}
+  h+='<div class="sum'+(hot[r]>=3?' hot':'')+'">'+hot[r]+'/10</div>'}
+ h+='<div class="g"></div>';for(c=0;c<10;c++)h+='<div class="flag'+(dcol[c]>=2?' on':'')+'" title="'+(dcol[c]>=2?'Tarvitsee tukea':'')+'">'+(dcol[c]>=2?'▲':'')+'</div>';h+='<div class="g"></div>';
+ hm.innerHTML=h})();
+function hmShow(k){hs=Math.max(0,Math.min(2,k));hm.className='hm s'+(hs+1);document.getElementById('hmtxt').textContent=HT[hs];document.getElementById('hmstep').textContent='Askel '+(hs+1)+' / 3';
+ document.getElementById('hmprev').disabled=hs===0;document.getElementById('hmnext').disabled=hs===2}
+document.getElementById('hmprev').onclick=function(){hmShow(hs-1)};document.getElementById('hmnext').onclick=function(){hmShow(hs+1)};hmShow(0);
+function stepMove(d){var cur=S[i];if(cur&&cur.dataset.steps){if(d>0&&hs<2){hmShow(hs+1);return true}if(d<0&&hs>0){hmShow(hs-1);return true}}return false}
+function show(k){i=Math.max(0,Math.min(n-1,k));S.forEach(function(s,j){s.classList.toggle('cur',j===i);s.setAttribute('aria-hidden',j===i?'false':'true')});
+ document.getElementById('num').textContent=(i+1)+' / '+n;document.getElementById('src').textContent='Ruukkilabra · pedagoginen idea'+(SRC[i]?' · '+SRC[i]:'');
+ document.getElementById('prev').disabled=i===0;document.getElementById('next').disabled=i===n-1;
+ try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
+function fs(){var d=document;if(d.fullscreenElement){d.exitFullscreen()}else if(wrap.requestFullscreen){wrap.requestFullscreen()}}
+document.getElementById('prev').onclick=function(){if(!stepMove(-1))show(i-1)};document.getElementById('next').onclick=function(){if(!stepMove(1))show(i+1)};document.getElementById('fs').onclick=fs;
+document.addEventListener('keydown',function(e){if(e.target.tagName==='BUTTON'&&(e.key===' '||e.key==='Enter'))return;
+ if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){if(!stepMove(1))show(i+1)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){if(!stepMove(-1))show(i-1)}else if(e.key==='f'||e.key==='F')fs();else if(e.key==='Home')show(0);else if(e.key==='End')show(n-1)});
+var h=parseInt(location.hash.slice(1),10);show(h>0?h-1:0);
+})();
+</script>
+</body></html>

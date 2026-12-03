@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2eca79ed0e1b7452
+CONTENT-HASH: cc94f8cb8852a727
 
 ## Blocking
+None. The round-1 blocking finding is closed: the fy8-s3 "Yleisiä virheitä" example now uses r = 5,0 and 6,0 cm. Check: 1/sqrt(R) = 3,61 and 4,10 (x10^-2), slope 0,49 per cm, intercept at r = -2,3 cm, so d is about 2,3 cm. Language: natural Finnish, situation before question.
 
 ## Polish
-- solutions.md fy8-s1 b) Kaava — still `n = E_k / ΔE` alone (earlier polish, not done). Start from `E_k = nΔE` at most, then solve for n, as the other 8g Kaava steps do.
-- fy8-s2 d), fy8-s5 a) — one-line decay-law Kaava is acceptable (the law is basic); say "hajoamislaki" in Periaate.
-- fy8-s3 d) Vastaus — the dose rate uses r = 36 cm, while the model's distance is r + d (the "Hyväksytään myös" gives 0,27); one clause saying the choice does not change the conclusion would help.
-- Graph competency still rests mainly on fy8-s3; fine because s3 a) and b) are demanding. Workload: 5 tasks, about 19 parts; s2 is heaviest.
+- Workload: five tasks, 24 parts, about 84 points is heavy for 2 op; fine as a pool the teacher picks from. The intro could say so.
+- fy8-s3 b: the rubric accepts 1,0-1,6 cm while the answer tolerance is 0,25 (1,05-1,55 cm); align them.
+- Experimental reasoning rests on one part (s3 c); the coverage gap line ("no gaps at this precision") does not test that.
 
 ## Checked
-- Tasks are authentic and unfamiliar, with sources (NIST levels and figure, NASA MMRTG, school Cs-137 data marked as model data, PDG, Oklo); no prompt names the formula or model.
-- Parts rise: calculate, assume, explain, then judge a claim (camera seller, "background means no risk", "Oklo proves Onkalo safe").
-- Rubrics are specific, use shared keys with task detail, and give no points for irrelevant things.
-- fy8-s3 d) now says that farther out the source is soon lost in the background's random variation: correct, and the reasoning repairs the student's misconception (radiation does not end, the signal does).
-- 8g Kaava steps start from basic laws (E = hf, c = fλ; P = AQ, A = λN; E = Pt; R = K/(r+d)²) and simplify symbolically before Sijoitus; numbers consistent with answers.py.
-- Common mistakes are real (swapped transitions, background not scaled to 1 min, d read from the wrong axis, nearest point called least certain).
-- Energy language follows the rule (sisäenergiaksi, siirtyy lämpönä).
-- Variety: spectra, decay energy and dose, measurement and graph, cosmology, fission.
-- Method: full packet; tasks and solutions read, coverage not reopened.
+- Each task demands independent application: an authentic unfamiliar situation (aurora, MMRTG, GM-tube data, early nucleosynthesis, Oklo), source material to interpret, 4-5 connected parts of rising demand. No title or prompt names the model or formula; s3 b gives the r+d model but leaves the linearisation and the reading to the student.
+- Rubrics are fair and observable; points match the demand; the graph_read criterion (ends of the range) is specific. s1 d, s3 d, s4 d and s5 d test real misconceptions (intensity vs photon energy; no signal means no radiation; sensitivity of a model; one example as proof).
+- Worked solutions follow the seven steps with the diagram or graph reading shown; Hyväksytään myös lines are sensible; common mistakes are real.
+- Variety: quantisation, decay and energy, dose, data and graph, particles and cosmology, fission and waste; laser and LED chapters are not covered, which is acceptable.
+- docs/coverage/FY8.md: no gaps claimed, and the tasks fill every competence row.
