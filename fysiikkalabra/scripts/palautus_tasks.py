@@ -1,6 +1,6 @@
 """Task statements for the teacher's grading view (submission trial, teacher 2026-11-05; palautus/README.md).
 
-Usage: python scripts/palautus_tasks.py [site] [--check]
+Usage: python scripts/palautus_tasks.py [site] [--check | --gate [--out DIR]]
 
 Reads the built Finnish chapter pages that carry the button (build.py SUBMISSION_CHAPTER: every FY1-FY8 chapter) in a
 browser, course by course, after their own KaTeX has run, and writes palautus/apps-script/Tehtavat.gs: the course's chapters in the
@@ -21,7 +21,9 @@ from _browser import launch
 
 args = sys.argv[1:]
 check = "--check" in args
-args = [a for a in args if a != "--check"]
+gate = "--gate" in args   # work queue 0h PR 1: build in memory; compare nothing, write nothing tracked (--out DIR: write there)
+GATE_OUT = pathlib.Path(args[args.index("--out") + 1]) if "--out" in args else None
+args = [a for i, a in enumerate(args) if a not in ("--check", "--gate", "--out") and not (i and args[i - 1] == "--out")]
 SITE = ROOT / (args[0] if args else "site")
 OUT = ROOT / "palautus/apps-script/Tehtavat.gs"
 GAS_COURSE = "FY3"   # Tehtavat.gs
@@ -335,7 +337,10 @@ if __name__ == "__main__":
         text = render(code, chapters)
         if per and code in per["courses"]: courses[code] = {"id": code, "chapters": sorted(chapters, key=lambda c: tuple(int(x) for x in str(c["number"]).split("."))), "themes": themes(code)}
         if code == GAS_COURSE:
-            if check:
+            if gate:
+                print(f"ok   {OUT.relative_to(ROOT)} builds ({len(text) // 1024} kB)")
+                if GATE_OUT: (GATE_OUT / OUT.parent.name).mkdir(parents=True, exist_ok=True); (GATE_OUT / OUT.parent.name / OUT.name).write_text(text)
+            elif check:
                 if strip(OUT.read_text() if OUT.is_file() else "") != strip(text):
                     bad.append(OUT); explain(strip(OUT.read_text() if OUT.is_file() else ""), strip(text), OUT)
                 else: print(f"ok   {OUT.relative_to(ROOT)} is up to date")
@@ -343,7 +348,10 @@ if __name__ == "__main__":
                 OUT.parent.mkdir(parents=True, exist_ok=True); OUT.write_text(text)
                 print("wrote", OUT.relative_to(ROOT), f"({len(text) // 1024} kB)")
     vg = virhe_gs()
-    if check:
+    if gate:
+        print(f"ok   {VIRHE_GS.relative_to(ROOT)} builds")
+        if GATE_OUT: (GATE_OUT / VIRHE_GS.parent.name).mkdir(parents=True, exist_ok=True); (GATE_OUT / VIRHE_GS.parent.name / VIRHE_GS.name).write_text(vg)
+    elif check:
         if not VIRHE_GS.is_file() or VIRHE_GS.read_text() != vg: bad.append(VIRHE_GS); explain(VIRHE_GS.read_text() if VIRHE_GS.is_file() else "", vg, VIRHE_GS)
         else: print(f"ok   {VIRHE_GS.relative_to(ROOT)} is up to date")
     else:
@@ -352,7 +360,10 @@ if __name__ == "__main__":
         missing = [c for c in per["courses"] if c not in courses]
         if missing: sys.exit(f"palautukset.json names {', '.join(missing)}, which has no chapter with the button")
         local, page = per["path"], local_page(courses, per["name"])
-        if check:
+        if gate:
+            print(f"ok   {local.relative_to(ROOT)} builds ({len(page) // 1024} kB)")
+            if GATE_OUT: GATE_OUT.mkdir(parents=True, exist_ok=True); (GATE_OUT / local.name).write_text(page)
+        elif check:
             if not local.is_file() or strip(local.read_text()) != strip(page):
                 bad.append(local); explain(strip(local.read_text()) if local.is_file() else "", strip(page), local)
             else: print(f"ok   {local.relative_to(ROOT)} is up to date")
@@ -361,7 +372,7 @@ if __name__ == "__main__":
             print("wrote", local.relative_to(ROOT), f"({len(page) // 1024} kB)")
     # one grading file at a time: the running period's (teacher 2026-11-06)
     stale = [f for f in (ROOT / "palautus").glob("arviointi-*.html") if not per or f != per["path"]]
-    if stale:
+    if stale and not gate:
         if check: bad += stale; print("stale grading pages (run python scripts/palautus_tasks.py):", ", ".join(f.name for f in stale))
         else:
             for f in stale: f.unlink(); print("removed", f.relative_to(ROOT))

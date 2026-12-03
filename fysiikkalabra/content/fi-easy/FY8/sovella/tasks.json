@@ -400,7 +400,7 @@
             {
               "key": "graph_read",
               "points": 1,
-              "detail": "Lukee tai laskee leikkauskohdan $r$-akselilla suoran kahdesta kaukaisesta pisteestä."
+              "detail": "Lukee tai laskee leikkauskohdan $r$-akselilla sovitetulta suoralta kahdesta pisteestä, jotka ovat mittausalueen päissä (esimerkiksi $r = 2{,}0\\,\\text{cm}$ ja $r = 20\\,\\text{cm}$), ei kahdesta vierekkäisestä mittauspisteestä."
             },
             {
               "key": "units_precision",

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 101e7629934e25bd
+CONTENT-HASH: 930b39e0be1a50bf
 
 ## Blocking
 
@@ -7,4 +7,7 @@ CONTENT-HASH: 101e7629934e25bd
 - None.
 
 ## Checked
-batch delta review: 43 MJ / 15 MJ/kg = 2,87 kg -> 2,9 kg (more than 1,0 kg), pellet 17 MJ/kg from the lesson's table x 0,250 kg = 4,25 MJ -> about 4,3 MJ, dry vs wet wood reason matches the paragraph above it. Recomputed in one script; no option or feedback changed.
+- Delta: Ennuste 2 now asks only which number is larger per kilogram: 2200 kJ / 0,100 kg = 22 MJ/kg > 15 MJ/kg, recomputed; exactly one correct option ("Suklaan luku on suurempi"), both distractors really wrong and their feedback gives the right conversion.
+- The correct option's feedback still states the guardrail distinction (ravintoarvomerkintä = elimistön hyödynnettävissä oleva energia, lämpöarvo = palamisessa vapautuva) and that fuels are compared by heating values.
+- Removed sentence in the chocolate investigation text: the distinction is still taught in lesson.md:242, the investigation's solution (inquiry.json:194), the explain criterion (:208) and the concept check (:355-368), so no guardrail statement is lost.
+- Figures unchanged (teacher-approved).

@@ -312,7 +312,6 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 4: the threshold voltage of different components",
-      "optional": true,
       "intro": "The voltage of the source is $5.0\\,\\text{V}$ and the series resistor $330\\,\\Omega$, and the connection is in the forward direction. Change only the component and record the voltage and the current of the diode. How do the components differ?",
       "initial": {
         "piiri": "led",

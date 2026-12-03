@@ -101,7 +101,6 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 3: voima liikettä vastaan",
-      "optional": true,
       "justify": true,
       "reveal": {
         "after": "exp-3",
@@ -240,7 +239,6 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 3: voima liikettä vastaan",
-      "optional": true,
       "intro": "Testaa kolmas ennuste. Alkutila valitsee voiman $2{,}0\\,\\text{N}$, massan $1{,}0\\,\\text{kg}$ ja kärryn, joka liikkuu alussa oikealle. Muuta vain narun suuntaa. Seuraa ajon aikana sinistä ja oranssia nuolta ja kuvaajan pisteitä. Kirjaa mittaus kummallakin suunnalla.",
       "initial": {
         "alku": "vauhdissa",
