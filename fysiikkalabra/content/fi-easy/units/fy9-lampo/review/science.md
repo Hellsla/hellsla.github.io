@@ -1,33 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 35a78b202b36cb2e
-
-Full review, round 3 (fi-easy). Files: unit.json, unit.md, inquiry.json, teacher.md, and the sovella tasks.json, solutions.md and answers.py. The only change since round 2 (c539350356fef895, PASS) is in commit b7184d86b8: the s8 c model answer and its rubric criterion 3.
+CONTENT-HASH: a8be852d63722896
 
 ## Blocking
-
 None.
 
 ## Polish
-
-1. s8 c model answer: "… tarvittava $3{,}78\,\text{kJ}$, Siksi jää …" has a comma where a full stop should be. This is a typo only.
-2. These items are carried from round 2 and are still open:
-   - s6 d: engine braking is put down to friction alone. Adding "ja ilman pumppaaminen" would be more accurate. This is a level-C simplification.
-   - unit.json *lämpötasapaino*: add "eristetyssä systeemissä".
-   - s3 b hint 1: it suggests that all of the heater energy goes into vaporisation.
+- s6 d (tasks.json criterion and solution): engine braking is described as "moottorin kitka" only. In a petrol engine with the throttle closed, most of the braking comes from pumping losses (the engine works the air through a nearly closed throttle), and part of the energy leaves with that air. Something like "moottorin kitka ja ilman pumppaaminen moottorin läpi" would be more accurate. The energy argument and the conclusion are right as written (C).
+- inquiry `aineisto` mistake value 129.6: 20 000 J : (0,60 kg · 257 K) = 129.7. This is harmless within any mistake tolerance.
 
 ## Checked
-
-- The hash was 35a78b202b36cb2e at the start and at the end.
-- **The new s8 c argument is correct (A/B: none).**
-  - Water and ice can be in equilibrium together only at 0 °C. A final temperature below 0 °C would mean that all of the water had frozen.
-  - The model answer rules this out correctly. The water gives 20.1 kJ as it cools to 0 °C. That is more than the 3.78 kJ the ice needs to warm to 0 °C. So the ice reaches 0 °C before the water could start to freeze, and liquid water is left.
-  - For comparison, freezing all of the water would release 20.1 + 66.8 = 86.9 kJ. Without melting, 20.1 kJ alone would take the ice to about +52 °C. Both show that the conclusion has a wide margin.
-- **Criterion 3 matches the model answer and asks only what the task gives.** It is worth 1 point, and part c still adds up to 1+1+1+1 = 4. The other criteria and the hints agree with the new wording. "Osan vedestä pitäisi jäätyä" was weaker than the new wording and has been replaced.
-- **s8 numbers.** I recomputed them in one script with my own formulas and compared them side by side with answers.py:
-  - a: Q1 = 3.78 kJ, Q2 = 50.1 kJ, total 53.88 kJ
-  - b: 20.112 kJ
-  - d: 0.0489 kg melted and 0.1011 kg left; the mistake value is 0.0898 kg
-  - Järkevyys: 33 % of the ice melted and the water gave 37 % of the energy needed. The text's reasoning for the difference is right.
-  - All of these agree.
-- **All other answers.py values are unchanged from round 2**, where every one was recomputed independently: s1 21.88 GJ and 17.37 h; s2 81.6 K, 1.67 kW, 35.8 % and 33.5 kg; s3 2.263/2.256 MJ/kg and 68.9/69.9 W; s4 3.06 MJ; s5 370.8 and 333.0 kJ/kg; s6 31.5 K, 133.7 K, 40.2 %, 240 s and 7.5 kW; s7 0.222 K/s, 900 J/(kg·K), 360 s and 358 s. The other texts, the inquiry, the figures and the rubrics have no changes, so the round 2 findings hold.
-- **Every condition is still stated:** Q = cmΔT without a phase change, phase changes, expansion, P = UAΔT and ΔU = Q + W. There is no "lämmöksi" phrasing. The scope is FY3 plus FY2 and FY4 energy.
+- Recomputed every number in one script from the task text with my own formulas, and compared them with answers.py and the stated answers. All agree: s1 21.88 GJ, 17.37 h, 82/16/2 %, 2.7 h and 14 h; s2 81.6 K, 1.667 kW, 35.8 %, 33 kg; s3 least-squares k = 0.1326 g/W, r = 2.26 MJ/kg, P_h = 69 W, read-off line 2.256 and 69.9, single run 2.54 (+12–13 %); s5 370.8 and 333.0 kJ/kg; s6 31.5 K, 133.7 K, 40.2 %, 240 s, 7.5 kW and 3 kW; s7 0.222 K/s, 900, 360 s and 358 s; s8 53.88 kJ, 20.11 kJ, 0.1011 kg. In the inquiry: amme, juhlajäät, masto, katko and kouru, and every listed mistake value; lt-5 8.4 kJ, 33.4 kJ and 25 g; aineisto 2083, 4.17 kJ/(kg·K) and 333 kJ/kg; tarkistus-3 17 kJ ≈ 80 K of water.
+- The s5 change: the mug, at 21.0 °C at the start and 14.3 °C at the end, gives energy to the ice. Leaving it out makes s too small, so it cannot explain a result that is too large. This is correct, and the solution, the b conclusion criterion, Yleisiä virheitä and teacher.md now say the same thing. The 1 kJ/kg left over would need C ≈ 7 J/K, which fits "muutama J/K" for a styrofoam mug.
+- Rubric points add up in every part (s3 = 20, as teacher.md says). Every criterion asks only what its part gives and asks. The significant-figure reasons are sound, including the exact 24 h span.
+- Theory: the conditions are stated for Q = cmΔT (no change of state), for a constant-temperature change of state (constant pressure), for ΔU = Q + W (sign convention; no change in kinetic or potential energy), for the expansion formulas (≲100 K; water's 4 °C anomaly) and for P = UAΔT (steady temperatures). Lämpö, sisäenergia and lämpötila are kept apart throughout. "Lämmöksi" does not appear. The kayra heating-curve figure is to scale: 21, 355 and 774 kJ match the axes.
+- Predictions: exactly one correct option in each, every distractor is wrong, and each feedback gives the right physics.
+- Scope is FY3 heat with FY2 and FY4 energy. Nothing comes from a later course.
