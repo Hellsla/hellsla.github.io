@@ -90,6 +90,13 @@ jobs:
           { echo "### Browser checks: ${pages:-no page changed}"; sed 's/^/    /' /tmp/scope.txt
             echo "### Builds: $(tr '\n' ',' < /tmp/build-times.txt)"
             if [ -d /tmp/base-tree/fysiikkalabra/site ]; then echo "### Pages this change alters (two renders)"; python scripts/ci_scope.py --changed /tmp/base-tree/fysiikkalabra/site site | sed 's/^/    /'; fi; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: the grading page into the built site (palautus/arviointi-*.html is made from the built pages in a browser and is not committed; build.py links it by name, this adds the file to site/tyokalut/ before the artifact is taken; work queue 0h PR 2)
+        run: |
+          python -m playwright install --with-deps chromium > /tmp/playwright-install.log 2>&1 || { tail -20 /tmp/playwright-install.log; exit 1; }
+          t0=$(date +%s)
+          python scripts/palautus_tasks.py
+          ls site/tyokalut/arviointi-*.html
+          echo "### Grading page for site/tyokalut/: $(( $(date +%s) - t0 )) s" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: a pull request removes no published page without a row in docs/site-removals.tsv (work queue 20; the pages the base render has and this one lacks)
         if: github.event_name == 'pull_request'
         run: python scripts/check_site_removals.py --built /tmp/base-tree/fysiikkalabra/site site
@@ -98,6 +105,11 @@ jobs:
           n=$(git ls-files fysiikkalabra/site | wc -l)
           if [ "$n" != 0 ]; then echo "::error::$n files of fysiikkalabra/site/ are tracked: site/ is git-ignored and built by CI. Run scripts/site_migrate.sh (git rm -r --cached fysiikkalabra/site)"; git ls-files fysiikkalabra/site | head -10; exit 1; fi
           echo "### No tracked site/: OK" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: no tracked generated files (the figure catalog, docs/assessment/, docs/coverage/, palautus/'s Tehtavat.gs, Virhe.gs and arviointi-*.html are built by CI; a committed copy would again make every pull request conflict; work queue 0h PR 2)
+        run: |
+          n=$(git ls-files fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | wc -l)
+          if [ "$n" != 0 ]; then echo "::error::$n generated files are tracked. Run scripts/generated_migrate.sh (git rm --cached; the files stay in your working folder as git-ignored caches)"; git ls-files fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | head -10; exit 1; fi
+          echo "### No tracked generated files: OK" | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4   # the site to open (a pull request: site-preview, 14 days) and, on main, the site ruukkilabra-deploy.yml publishes (site)
         with: { name: "${{ github.event_name == 'pull_request' && 'site-preview' || 'site' }}", path: fysiikkalabra/site, if-no-files-found: error, retention-days: 14 }
   checks-1:   # the sources, the build and the built pages
@@ -138,13 +150,7 @@ jobs:
         run: python scripts/guides.py check
       - name: course units of local courses (FY14 Road to Fusion; fields, chapters, inquiry, components, sources, figures; teacher 2026-11-01)
         run: python scripts/units.py check
-      - name: the figure catalog is current and figures in tasks resolve, render and hash as they should (scripts/figcat.py)
-        run: python scripts/figcat.py build --check && python scripts/test_figcat.py
-      - name: assessment audits are current (docs/assessment/)
-        run: python scripts/assessment.py --all --check
-      - name: competency coverage reports are current (docs/coverage/)
-        run: python scripts/coverage.py --all --check
-      - name: "work queue 0h PR 1 (shadow, next to the checks above): the generated reports build as CI's own, the catalog is deterministic, the force-diagram gate holds, and the cache of figcat.load() works"
+      - name: "the generated reports (none is committed; work queue 0h PR 2): the figure catalog builds and is deterministic, the assessment and coverage reports build, the force-diagram gate holds, the cache of figcat.load() works, and figures in tasks resolve, render and hash as they should"
         run: |
           t0=$(date +%s)
           python scripts/figcat.py build --gate --out generated-docs/figures/catalog.json
@@ -152,10 +158,11 @@ jobs:
           python scripts/coverage.py --all --gate --out generated-docs/coverage
           t1=$(date +%s)
           python scripts/test_generated.py
+          python scripts/test_figcat.py
           t2=$(date +%s)
           du -sk generated-docs
-          echo "### Generated reports (0h PR 1): gates $((t1-t0)) s, test_generated.py $((t2-t1)) s, generated-docs $(du -sk generated-docs | cut -f1) kB" | tee -a "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4   # the reports to read without a local run (replaces the tracked docs/ copies in PR 2)
+          echo "### Generated reports (0h PR 2): gates $((t1-t0)) s, test_generated.py $((t2-t1)) s, generated-docs $(du -sk generated-docs | cut -f1) kB" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4   # the reports to read without a local run (they replace the tracked docs/ copies, work queue 0h PR 2)
         with: { name: generated-docs, path: fysiikkalabra/generated-docs, if-no-files-found: error, retention-days: 14 }
       - run: python scripts/build.py --all && python scripts/build.py   # preview/ (every lesson) and site/ (the published ones; it is not committed fresh any more, work queue 0g PR 2)
       - name: the browser checks' runner and gate (plan, shards, verdicts; a page not tested, tested twice or failed fails the gate; scripts/ci_parallel.py, 2026-11-11)
@@ -201,8 +208,8 @@ jobs:
       - run: python scripts/build.py --all && python scripts/build.py   # preview/ (every lesson) and site/ (the published ones; it is not committed fresh any more, work queue 0g PR 2)
       - name: the solution editor under every exercise (Abitti's Digabi editor, loaded on the first click; copy for L'Math; teacher 2026-11-01)
         run: python scripts/test_writepad.py
-      - name: "work queue 0h PR 1 (shadow, next to the check below): Tehtavat.gs, Virhe.gs and the grading page build from the built site"
-        run: python scripts/palautus_tasks.py --gate --out generated-palautus
+      - name: "Tehtavat.gs, Virhe.gs and the grading page are generated from the built site (none is committed; work queue 0h PR 2); the tests below and the site's tyokalut/ read them"
+        run: python scripts/palautus_tasks.py && mkdir -p generated-palautus && cp -r palautus/apps-script/Tehtavat.gs palautus/apps-script/Virhe.gs palautus/arviointi-*.html generated-palautus/
       - uses: actions/upload-artifact@v4
         with: { name: generated-palautus, path: fysiikkalabra/generated-palautus, if-no-files-found: error, retention-days: 14 }
       - name: the FY9 exam mode's pages (the minikoe pages and the practice exam, closed, started and ended; work queue 11b PR 6; ci_scope.py leaves them out of the page plan)
@@ -248,6 +255,7 @@ jobs:
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
       - run: python scripts/build.py --all && python scripts/build.py   # site/ too: test_courses.py compares its copy of fy3-2 with it, and test_unit_i18n.py its FY14 units (site/ is built, not committed; work queue 0g PR 3)
+      - run: python scripts/palautus_tasks.py   # the grading page into site/tyokalut/ (generated, not committed; work queue 0h PR 2): the link check below finds it
       - run: python scripts/reviews.py verify
       - name: a temporary FY4 course through the whole pipeline (nothing is published)
         run: python scripts/test_courses.py
@@ -301,7 +309,7 @@ jobs:
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
       - run: python scripts/build.py --all && python scripts/build.py   # preview/ (every lesson) and site/ (the published ones; it is not committed fresh any more, work queue 0g PR 2)
       - name: submission and grading trial, FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
-        run: python scripts/palautus_tasks.py --check && python scripts/test_palautus.py && python scripts/test_luokka.py && python scripts/test_tehty.py && python scripts/test_koko.py && python scripts/test_kaikki.py && python scripts/test_valmentaja_log.py && python scripts/test_valmentaja_coach.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/test_fy9_start.py && python scripts/test_lahtotaso.py && python scripts/test_oikotiet.py && python scripts/test_itsearviointi.py
+        run: python scripts/palautus_tasks.py && python scripts/test_palautus.py && python scripts/test_luokka.py && python scripts/test_tehty.py && python scripts/test_koko.py && python scripts/test_kaikki.py && python scripts/test_valmentaja_log.py && python scripts/test_valmentaja_coach.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/test_fy9_start.py && python scripts/test_lahtotaso.py && python scripts/test_oikotiet.py && python scripts/test_itsearviointi.py
       - name: a course unit's translation through translate_kit, the checks, the reviews and the build (nothing is published)
         run: python scripts/test_unit_i18n.py
   figrow:   # test_fig_row.py: one browser, one page after another, 19-28 minutes as a step of checks-2 until 2026-12-03 (B 196); now two jobs (--shard i/2), each page in exactly one

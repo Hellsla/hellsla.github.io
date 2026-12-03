@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 582d44321836547e
-SCOPE: delta numbers from 96f6183bfa2fa6f5 base 3076572
+CONTENT-HASH: a6d0ea5febd9794a
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] 6-20 Formula (capture L3-1280-2): the box joins two separate equations ($E = o\,P_\text{rated}\,t$ and the ratio chain) in one aligned column, so "=" signs of unrelated rows line up; a blank line between them would read cleaner.
-- [Minor] 6-20 Answer (untouched): "Times, two significant figures …" starts oddly after the unit "times".
-- [Minor] expand button over the end of the first task line (6-20, 6-22) at 1280 px, shared component.
+- [Minor] 6-18 hint (untouched) — "Polttoaineiden LHV-lämpöarvoja" is the Finnish MAFY table name in an English text; fine as a proper name, but italic is already used, so no change needed beyond a gloss if the teacher wants one.
 
 ## Checked
-- Delta: solutions.md Formula lines and the matching Substitution lines read in source (all hunks).
-- Captures opened: open-exercises-L2-1280-1 (6-12, 6-13 layout), L3-1280-2 (6-20 Formula, Substitution), L3-1280-4 (6-21 conversions and substitution, answer, 6-22 task).
-- New "so" chains read in order principle → symbolic → result; fractions, thin-space units, boxed answers and reasonableness blocks intact; nothing clipped. Other changed tasks not individually viewed.
+- Delta: exercises.json diff (L1-09, L1-10 became L2-09, L2-10; 8800 h), solutions.md headings and the 4.73 : 1.73 chain read as text.
+- Captures opened: L2-1280-10 (6-18: task, hint, Given to Answer), L3-1280-2 (6-20 with 2.7 result, formula and substitution blocks). Layout, thin-space units and boxed answers intact; the open-state captures show no clipping.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

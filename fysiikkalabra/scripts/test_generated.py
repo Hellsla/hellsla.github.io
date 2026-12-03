@@ -1,4 +1,4 @@
-"""Tests of the generated reports as CI's own build (work queue 0h PR 1, shadow). Usage: python scripts/test_generated.py
+"""Tests of the generated reports as CI's own build (work queue 0h PR 1 shadow, PR 2 the real gates: no --check, nothing committed). Usage: python scripts/test_generated.py
 
 Runs in a temporary project root whose big folders are links to the real ones; docs/figures, docs/assessment and
 docs/coverage are real, empty folders of its own, so nothing of the real project is touched. Checks:
@@ -72,10 +72,6 @@ for tool, folder in (("assessment.py", "assessment"), ("coverage.py", "coverage"
     reports = sorted(p.name for p in (T / "out" / folder).glob("*.md"))
     expect(f"{tool} --gate builds every report and writes it to --out", code == 0 and len(reports) >= 8 and "STALE" not in out, out)
     expect(f"{tool} --gate writes nothing under docs/{folder}/", not (T / "docs" / folder).exists(), out)
-    code, out = run(S / tool, "--all", "--check")
-    expect(f"{tool} --check is unchanged: with no committed report it still fails", code == 1 and "STALE" in out, out)
-    committed = {p.name: p.read_text() for p in (SRC / "docs" / folder).glob("*.md")}
-    expect(f"{tool}: the gate's reports are the committed ones", all((T / "out" / folder / n).read_text() == t for n, t in committed.items()), "differs")
 expect("no stray files outside the cache", tree() == [], tree())
 
 # 4. the force-diagram gate

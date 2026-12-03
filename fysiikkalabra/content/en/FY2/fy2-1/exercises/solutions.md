@@ -217,31 +217,46 @@ $$, and $p = \dfrac{100\,\text{J}}{700\,\text{J}} \cdot 100\,\% = 14.3\,\%$
 **Reasonableness:** The share is positive and below $100\,\%$, as it should be with friction. Check: $600\,\text{J} + 100\,\text{J} = 700\,\text{J}$.
 
 ## fy2-1-L3-01
-**Given:** at point A $E_\text{p} = 900\,\text{J}$ and $E_\text{k} = 0\,\text{J}$; at point B $E_\text{p} = 400\,\text{J}$ and $E_\text{k} = 480\,\text{J}$; at point C $E_\text{p} = 0\,\text{J}$ and $E_\text{k} = 750\,\text{J}$
-**Find:** energy changed into thermal energy between points B and C, $\Delta E_\text{thermal}$, in $\text{J}$
-**Principle:** The total energy of the system is conserved, so at every point $E_\text{p} + E_\text{k} + E_\text{thermal}$ is equal to its value at point A, which is $900\,\text{J}$. The thermal energy is what the mechanical energy is missing.
-**Formula:** At each point $E_\text{A} = E_\text{p} + E_\text{k} + E_\text{thermal}$, so $E_\text{thermal} = E_\text{A} - E_\text{p} - E_\text{k}$, and between points B and C $$ \begin{aligned} \Delta E_\text{thermal} &= E_\text{thermal,C} \\ &- E_\text{thermal,B} \end{aligned} $$
-**Conversions:** All energies are in joules, so no conversions are needed.
-**Substitution:** $E_\text{thermal,B} = 900\,\text{J} - 400\,\text{J} - 480\,\text{J} = 20\,\text{J}$ and $E_\text{thermal,C} = 900\,\text{J} - 0\,\text{J} - 750\,\text{J} = 150\,\text{J}$, so $\Delta E_\text{thermal} = 150\,\text{J} - 20\,\text{J} = 130\,\text{J}$
-**Answer:** $130\,\text{J}$, two significant figures, because the initial data are given to the nearest ten joules.
-**Reasonableness:** The thermal energy grows from point to point ($0$, $20\,\text{J}$, $150\,\text{J}$), as it should when friction changes mechanical energy into thermal energy, and it never decreases. The mechanical energy is $880\,\text{J}$ at B and $750\,\text{J}$ at C, and the difference $880\,\text{J} - 750\,\text{J} = 130\,\text{J}$ confirms the result.
+**Given:** at the top A $E_\text{p,A} = 2.4\,\text{kJ}$ and $E_\text{k,A} = 0$ (the sledge starts from rest); at the bottom C $E_\text{p,C} = 0$ and $E_\text{k,C} = 1.8\,\text{kJ}$; B is halfway up the height of the slope, so $E_\text{p,B} = \tfrac{1}{2} E_\text{p,A}$; on each slope section the same amount of energy changes into thermal energy
+**Find:** the kinetic energy at point B, $E_\text{k,B}$, in $\text{J}$
+**Principle:** The system is isolated, so energy is conserved: $E_\text{initial} = E_\text{final}$. Over the whole descent the thermal energy is what the mechanical energy loses. Because friction changes the same amount of energy on each of the two equally long sections, half of this thermal energy has formed by point B. After that the energy balance is written between A and B.
+**Formula:** Over the whole descent $E_\text{p,A} = E_\text{k,C} + E_\text{thermal,AC}$, so $E_\text{thermal,AC} = E_\text{p,A} - E_\text{k,C}$ and $E_\text{thermal,AB} = \tfrac{1}{2}E_\text{thermal,AC}$. Between A and B $$
+\begin{aligned}
+E_\text{p,A} &= E_\text{p,B} + E_\text{k,B} \\
+&+ E_\text{thermal,AB}
+\end{aligned}
+$$ that is $$
+\begin{aligned}
+E_\text{k,B} &= E_\text{p,A} - E_\text{p,B} \\
+&- E_\text{thermal,AB}
+\end{aligned}
+$$
+**Conversions:** $E_\text{p,A} = 2.4\,\text{kJ} = 2.4 \cdot 1000\,\text{J} = 2400\,\text{J}$ and $E_\text{k,C} = 1.8\,\text{kJ} = 1800\,\text{J}$. Also $E_\text{p,B} = \tfrac{1}{2} \cdot 2400\,\text{J} = 1200\,\text{J}$.
+**Substitution:** $E_\text{thermal,AC} = 2400\,\text{J} - 1800\,\text{J} = 600\,\text{J}$ and $E_\text{thermal,AB} = \tfrac{1}{2} \cdot 600\,\text{J} = 300\,\text{J}$, so $$
+\begin{aligned}
+E_\text{k,B} &= 2400\,\text{J} - 1200\,\text{J} \\
+&- 300\,\text{J} \\
+&= 900\,\text{J}
+\end{aligned}
+$$
+**Answer:** $E_\text{k,B} = 9.0 \cdot 10^{2}\,\text{J}$, to two significant figures, because the data are given to two significant figures.
+**Reasonableness:** The kinetic energy grows from $0$ at the top to $900\,\text{J}$ and further to $1800\,\text{J}$, as it should in a descent. Check at point B: $1200\,\text{J} + 900\,\text{J} + 300\,\text{J} = 2400\,\text{J} = E_\text{p,A}$.
 
 ## fy2-1-L3-02
-**Given:** mechanical energy of the ball when dropped $E_0 = 5.00\,\text{J}$, after the first bounce $E_1 = 4.00\,\text{J}$ and after the second bounce $E_2 = 3.20\,\text{J}$
-**Find:** how much more energy is changed into thermal energy in the first bounce than in the second, $\Delta E$, in $\text{J}$
-**Principle:** The system formed by the ball, the floor and the air is isolated, so the total energy is conserved. In each bounce the mechanical energy the ball is missing has changed into thermal energy. We calculate the energy balance for each bounce separately and compare.
-**Formula:** In the first bounce $E_0 = E_1 + E_\text{thermal,1}$ and in the second $E_1 = E_2 + E_\text{thermal,2}$, so $E_\text{thermal,1} = E_0 - E_1$, $E_\text{thermal,2} = E_1 - E_2$ and $\Delta E = E_\text{thermal,1} - E_\text{thermal,2}$
+**Given:** initial energy $E_0 = 5.00\,\text{J}$; in each bounce a fifth of the ball's mechanical energy at that moment changes into thermal energy, so a bounce leaves $\tfrac{4}{5}$ of the energy in the ball; limit $E_\text{limit} = 2.00\,\text{J}$
+**Find:** the number $n$ of the bounce after which $E_n < 2.00\,\text{J}$ for the first time, and the energy changed into thermal energy by then, $E_\text{thermal}$, in $\text{J}$
+**Principle:** The system formed by the ball, the floor and the air is isolated, so energy is conserved: $E_\text{initial} = E_\text{final}$. In each bounce the mechanical energy of the ball is multiplied by $0.80$, and the part the mechanical energy is missing is thermal energy. We calculate the energies bounce by bounce until the limit is passed, and the thermal energy follows from the conservation of the total energy.
+**Formula:** $E_{n} = 0.80\,E_{n-1}$ and over the whole time $E_0 = E_n + E_\text{thermal}$, so $E_\text{thermal} = E_0 - E_n$
 **Conversions:** All energies are in joules, so no conversions are needed.
-**Substitution:** $E_\text{thermal,1} = 5.00\,\text{J} - 4.00\,\text{J} = 1.00\,\text{J}$ and $E_\text{thermal,2} = 4.00\,\text{J} - 3.20\,\text{J} = 0.80\,\text{J}$, so $\Delta E = 1.00\,\text{J} - 0.80\,\text{J} = 0.20\,\text{J}$
-**Answer:** $0.20\,\text{J}$, to two decimal places like the energies in the table.
-**Reasonableness:** In each bounce a fifth of the ball's energy at that moment changes into thermal energy ($1.00\,\text{J}$ is a fifth of $5.00\,\text{J}$ and $0.80\,\text{J}$ is a fifth of $4.00\,\text{J}$).
-
-In the second bounce the ball has less energy, so less energy changes into thermal energy, and so the bounces get lower and lower but the decrease slows down. Checking backwards: $$
+**Substitution:** $E_1 = 0.80 \cdot 5.00\,\text{J} = 4.00\,\text{J}$, $E_2 = 3.20\,\text{J}$, $E_3 = 2.56\,\text{J}$, $E_4 = 2.048\,\text{J}$ and $E_5 = 1.638\,\text{J}$. After the fourth bounce the energy is still above $2.00\,\text{J}$ and after the fifth below, so $n = 5$ and $$
 \begin{aligned}
-&3.20\,\text{J} + 0.80\,\text{J} + 1.00\,\text{J} \\
-&= 5.00\,\text{J}
+E_\text{thermal} &= 5.00\,\text{J} - 1.638\,\text{J} \\
+&= 3.36\,\text{J}
 \end{aligned}
-$$.
+$$
+**Answer:** The energy is below $2.00\,\text{J}$ for the first time after the fifth bounce, and by then $3.36\,\text{J}$ has changed into thermal energy (three significant figures like the initial energy).
+**Justification:** Energy is neither created nor destroyed, so the mechanical energy the ball is missing, $5.00\,\text{J} - 1.638\,\text{J}$, has changed into thermal energy and has not disappeared.
+**Reasonableness:** The thermal energy is smaller than the initial energy $5.00\,\text{J}$, and the energies of the bounces decrease more and more slowly, because a fifth of an ever smaller energy is ever smaller. Checking backwards: $1.638\,\text{J} + 3.36\,\text{J} = 5.00\,\text{J}$.
 
 ## fy2-1-L3-03
 **Find:** a) the forms of energy at each stage of the nuclear power plant chain; b) where about two thirds of the nuclear energy goes and why the energy has not been lost
@@ -263,7 +278,7 @@ So about two thirds ends up as thermal energy that has spread widely and can no 
 
 The amount per inhabitant is obtained by dividing the total energy by the number of inhabitants.
 
-Energy is conserved, so when fossil energy is replaced with hydro and wind power, the energy needed for the same use does not change, only its source does.
+In part c the total consumption is assumed to stay the same. Energy is conserved, so the fossil energy that is replaced must come from some other source.
 **Formula:** $E_\text{tot} = \sum E$, share $= \dfrac{E_\text{fossil}}{E_\text{tot}}$ and $E_\text{person} = \dfrac{E_\text{tot}}{N}$; condition c): $E_\text{fossil} - E_\text{replaced} < \dfrac{E_\text{tot}}{3}$
 **Conversions:** Prefixes: $1\,\text{PJ} = 10^{15}\,\text{J}$ and $1\,\text{GJ} = 10^{9}\,\text{J}$, so $1\,\text{PJ} = 10^{15} : 10^{9}\,\text{GJ} = 10^{6}\,\text{GJ}$.
 **Substitution:** The total consumption is $$
@@ -280,7 +295,7 @@ b) The consumption is about $2.2 \cdot 10^{2}\,\text{GJ}$, that is $220\,\text{G
 
 c) More than $70\,\text{PJ}$ of fossil energy must be replaced (two significant figures as in the data), for example $71\,\text{PJ}$, which leaves $399\,\text{PJ}$ of fossil energy, that is $33.25\,\%$, and the share is below a third.
 
-The total consumption can stay the same because energy is neither created nor destroyed: the same energy needed for use is simply produced from another source, so the replacing hydro and wind power adds as much energy as the fossil energy decreases.
+The law of conservation of energy does not explain why the total consumption stays the same: that is an assumption of the task. The law tells what follows from the assumption: energy is neither created nor destroyed, so the amount of fossil energy that is replaced must be produced by another source. Hydro and wind power must therefore produce over $70\,\text{PJ}$ more than now, that is more than $120\,\text{PJ} + 70\,\text{PJ} = 190\,\text{PJ}$.
 **Reasonableness:** The share is below $100\,\%$. Checking backwards: $$
 \begin{aligned}
 &218\,\text{GJ} \cdot 5.5 \cdot 10^{6} \\
