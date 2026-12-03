@@ -41,6 +41,7 @@ katselmoitu sisältö, ja yhdistäminen on opettajan julkaisupäätös. Toteutus
 `docs/figures/catalog.json`, `docs/assessment/<COURSE>.md` ja `docs/coverage/<COURSE>.md` aiheuttavat saman mainin yhdistys -ristiriidan kuin `site/`. CI generoi ne ja tarkistaa vastaavuuden; `figcat.py find` generoi katalogin tarvittaessa paikallisesti. Ensin suunnitelma, kuten 0g (`docs/audits/2026-11-17-0g-site-suunnitelma.md` osa 9). Jaettu muutos: yksin, 0g:n jälkeen.
 Varattu (suunnitelma): claude/0h-suunnitelma (`docs/audits/2026-11-30-0h-suunnitelma.md`; vain suunnitelma, toteutus opettajan hyväksynnän jälkeen).
 Varattu: claude/0h-pr2-kytkenta-poisto (PR 2; opettaja 2026-12-03 "a ja joo" = B 203, kirjaus PR #1066).
+Tehty: PR 1 (#972, varjo). PR 2 (kytkentä + poisto, luonnos #1068): katalogi, assessment, coverage ja palautus/-generoidut tiedostot pois seurannasta, CI generoi ne, `scripts/generated_migrate.sh`. Jäljellä PR 3 (mittaus, `tyojono-loki.md`); poista kohta jonosta sen PR:ssä.
 Tehty ja poistettu jonosta: 8q (#690), 8r (#694), kuvan .side-arvio (#775); kohta 22 (#751); kohta 8 (virhekäsityslaatikot #713, sisältö kaikilla kursseilla FY1–FY8, tarkistettu 2026-11-23); kohta 8f (animaatiot FY3 #757, FY4 #761). Muut opettajan päätökset 2026-11-23: fy7-5-simulaation Nopeus-valikon nimi ennallaan; hellsla.github.io:n sitemap.xml:stä poistettu ruukkilab.fi-osoitteet (ruukkilab.fi:llä oma sivukartta).
 
 ## 4. FY10:n tutkimusten ja TVT-ohjeiden korjaukset (opettaja 2026-11-13)
