@@ -16,7 +16,9 @@ ROOT = HERE.parents[1]
 REC = {"PIDA": "PIDÄ", "KEVYT": "KEVYT KORJAUS", "UUSI": "PIIRRÄ UUDELLEEN", "KORVAA": "KORVAA UUDELLA KUVALLA",
        "VIRHE": "FYSIIKAN VIRHE", "KESKEN": "ARVIOIMATTA"}
 ORDER = ["VIRHE", "KORVAA", "UUSI", "KEVYT", "PIDA", "KESKEN"]
-CAT = json.loads((ROOT / "docs/figures/catalog.json").read_text())
+sys.path.insert(0, str(ROOT / "scripts"))
+import figcat
+CAT = figcat.load()   # the catalog is a cache of figcat.build() (work queue 0h)
 FIGS = {f["id"]: f for f in CAT["figures"]}
 
 

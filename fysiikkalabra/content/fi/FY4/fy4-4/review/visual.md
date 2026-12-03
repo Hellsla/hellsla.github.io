@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4ef8727b2f118d47
+CONTENT-HASH: 13c6a0958f9c1cff
 
 ## Blocking
 
 ## Polish
-- [Minor] Esimerkki 1, vaihe 8 — kappale on pitkä ja sisältää kaksi ajatusta (ilman painoa laskettu virhe; tasainen nousu) — jaa kahdeksi kappaleeksi.
-- [Minor] intro / Pohdinta — "kuorma-auto" vs. "puutavara-auto" — yhtenäistä sana.
+- [Minor] fy4-4-fig-9-390 — the vectors T and G are nearly equal in length; if the option is meant to show a clear difference, check the lengths (for science:).
 
 ## Checked
-- Delta: fy4-4-example-390-1 and -2 (vaiheet 4 ja 6: aligned-lohkot, `=` merkit samassa sarakkeessa, ei ylivuotoa tai leikkautumista, yksiköt pystyssä, desimaalipilkku oikein).
-- inquiry.json: vain `min`-arvot muuttuneet, ei visuaalista vaikutusta.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+batch delta review: opened fig-8-390, fig-9-390 (valitse-d, clean, colours force red / velocity blue, LaTeX labels, nothing clipped), fig-row-1280, fig-3-390; the wording change (simulaation mallin arvot) reads naturally and layout is unaffected.

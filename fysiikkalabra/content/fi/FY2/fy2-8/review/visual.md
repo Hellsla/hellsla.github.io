@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7271ddebfadc1e8f
+CONTENT-HASH: c3652eb95de5c701
 
 ## Blocking
 
@@ -7,4 +7,7 @@ CONTENT-HASH: 7271ddebfadc1e8f
 - none
 
 ## Checked
-- batch delta review: diff adds pysahdy blocks only; checked the rendered block style in fy2-2 theory-1280-2 (maths, units, openable Vastaus fine) and fig-row-1280 for fy2-5 and fy2-8; the other lessons' own captures not individually opened, no literal markup in their block sources.
+- Delta: stage-ennusta-390-2 and open-ennusta-1280-1/2 (new Ennuste 2 with 70-fold/68 ratio options, numbers and units as maths, collapsed "Lisää ennusteita" box layout fine); stage-sovella-390-3 (shortened three-step Perustele task, optional badge); stage-selita-390-1 (changed Ilmasto/sää sentence region, -18/+15 °C maths). Surrounding layout intact.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

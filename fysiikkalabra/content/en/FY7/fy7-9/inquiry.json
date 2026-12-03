@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "An iron bar heated in a blacksmith's forge does not glow at all at first, even though it is already burning hot. Then it begins to glow dark red, and as it gets hotter it turns orange, yellow and almost white. A bar at room temperature does not glow, but a thermal camera can see it, and you, even in pitch darkness.",
+      "text": "An iron bar heated in a blacksmith's forge does not glow at all at first, even though it is already burning hot. Then it begins to glow dark red, and as it gets hotter its colour changes.",
       "question": "Why does the colour of the glow change with temperature, and what does a thermal camera see that the eye cannot?"
     },
     {

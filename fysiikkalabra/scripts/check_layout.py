@@ -30,6 +30,18 @@ In each state it reports:
              ends over 190 px above the other (230 px beside a photograph: its caption stands under it) (work queue 8e, 11 U3)
   datafig    a small table beside a figure (.data-fig): stacked although both fit, overlapping, its caption wrapped to a
              narrow column, or an empty strip at the table's right edge (work queue 22, teacher 2026-11-19)
+  sidehead   the header or the path over the tasks' side panel (from 1100 px; teacher 2026-12-01): with "Avaa tehtävät teorian
+             viereen" open, any header or path control that reaches over the panel, a header link still showing, or
+             Edellinen / Seuraava still with their words, or a stage-bar chip under Kuuntele; the normal view must keep its links and words (state "side")
+  bigbtn     the "Avaa isoksi" icon of a task card (.ex-big, at the card's top right corner) over the task's text: its box cuts a line
+             of the card's text (work queue 0a2, audits FY1 #997/#1004, FY6, FY7 #992; the icon was taller than the head row it sits in
+             and covered the end of the first line), in every state and in the tasks' side panel (state "side")
+  sarow      the self-assessment levels (.sa-opts, work queue 40.4): the five levels not on one row, or one narrower or lower than 40 px
+             (a phone shows them as one coloured row without names; from 640 px each chip carries its name)
+  study      the groups of tips on Näin opiskelet (.study-group: "When you are stuck", "If you use AI"; teacher 2026-12-02): a group
+             with under 24 px of space above it, a heading at the level of its items or not larger than theirs, a group that is
+             not a card of its own (no border), a heading under 40 px tall or hidden, or, in a window under 40rem, an open group
+             (the headings come first) (work queue 35)
   heading    a stage heading hidden under the sticky navigation after following its link (closed state only)
 A page with the exam mode (the minikoe pages, the practice exam) is checked in two more states, "exam" (started, two tasks chosen, the clock
 bar at the foot of the window) and "exam-ended-*" (ended: the result, then the three states above).
@@ -312,6 +324,76 @@ HEADINGS = """async () => { const V = (e) => e.checkVisibility(), out = [], nav 
 # which picture files of figures drawn on one load (read by the "svg-image" check; a reload of the page, as the exam mode does, loses it: run it again)
 FIGIMG = """Promise.all([...document.querySelectorAll('main svg image')].map((i) => new Promise((ok) => { const m = new Image(); m.onload = () => ok([i.getAttribute('href'), m.naturalWidth]); m.onerror = () => ok([i.getAttribute('href'), 0]); m.src = new URL(i.getAttribute('href'), document.baseURI).href; }))).then((r) => { window.__figimg = Object.fromEntries(r); return true; })"""
 
+# the header and the path beside the tasks' panel (state "side"), and the normal view's own header (state "normal"); a control is a
+# visible link, button or summary of the header and of the path (the language control included)
+SIDE = """() => { const out = [], V = (e) => e.checkVisibility(), root = document.documentElement, side = root.classList.contains('tasks-split');
+  const ex = document.getElementById('exercises'), r = (e) => e.getBoundingClientRect();
+  const ctl = [...document.querySelectorAll('header.top a, header.top summary, nav.crumbs a, nav.crumbs summary')].filter(V);
+  const name = (e) => (e.textContent || e.getAttribute('aria-label') || e.className || e.tagName).trim().replace(/\\s+/g, ' ').slice(0, 40);
+  const links = [...document.querySelectorAll('header.top nav>a')], lbls = [...document.querySelectorAll('.crumbs .ch-arrows .lbl')];
+  if (side) {
+    const p = r(ex);
+    for (const e of ctl) { const b = r(e); if (b.right > p.left + 1 && b.left < p.right && b.bottom > p.top && b.top < p.bottom) out.push({what: 'sidehead', over: Math.round(b.right - p.left), text: `${name(e)} reaches over the tasks' side panel` }); }
+    for (const a of links) if (V(a)) out.push({what: 'sidehead', over: 0, text: `header link "${name(a)}" still shows beside the side panel` });
+    for (const l of lbls) if (V(l)) out.push({what: 'sidehead', over: 0, text: `"${name(l)}" shows its word beside the side panel, arrows only` });
+    for (const a of document.querySelectorAll('.crumbs .ch-arrows a')) if (!a.getAttribute('aria-label')) out.push({what: 'sidehead', over: 0, text: 'an arrow of the path has no aria-label' });
+    const bar = document.querySelector('nav.toc'), tools = bar && bar.querySelector('.toc-tools');
+    if (bar) {
+      if (bar.scrollWidth > bar.clientWidth + 1) out.push({what: 'sidehead', over: bar.scrollWidth - bar.clientWidth, text: 'the stage bar scrolls sideways beside the side panel: a stage can sit under Kuuntele' });
+      if (tools && V(tools)) { const t = r(tools); for (const a of bar.querySelectorAll(':scope>a')) if (V(a)) { const b = r(a); if (b.right > t.left + 1 && b.left < t.right && b.bottom > t.top && b.top < t.bottom) out.push({what: 'sidehead', over: Math.round(b.right - t.left), text: `stage "${name(a)}" is under Kuuntele` }); } }
+    }
+    const h = document.querySelector('header.top'); if (h && h.scrollWidth > h.clientWidth + 1) out.push({what: 'sidehead', over: h.scrollWidth - h.clientWidth, text: 'the header is wider than its column beside the side panel' });
+  } else {
+    if (innerWidth >= 1152 && links.length && !links.some(V)) out.push({what: 'sidehead', over: 0, text: 'the header links are gone from the normal view' });
+    if (innerWidth >= 700 && lbls.length && !lbls.some(V)) out.push({what: 'sidehead', over: 0, text: 'Edellinen / Seuraava lost their words in the normal view' });
+  }
+  return out; }"""
+
+# the "Avaa isoksi" icon of a task card never covers the task's text (see "bigbtn" above): a visible .ex-big whose box cuts a rendered line of text of its own card
+BIGBTN = """() => { const out = [];
+  for (const b of document.querySelectorAll('.ex-big')) {
+    if (!b.checkVisibility()) continue;
+    const br = b.getBoundingClientRect(), card = b.closest('li, .practice-task, .task-card') || b.parentElement, w = document.createTreeWalker(card, NodeFilter.SHOW_TEXT);
+    let n, hit = 0, txt = '';
+    while ((n = w.nextNode())) {
+      if (!n.textContent.trim() || n.parentElement.closest('svg, button, script, style, [hidden], .visually-hidden') || !n.parentElement.checkVisibility()) continue;
+      const r = document.createRange(); r.selectNodeContents(n);
+      for (const x of r.getClientRects()) {
+        const ox = Math.min(x.right, br.right) - Math.max(x.left, br.left), oy = Math.min(x.bottom, br.bottom) - Math.max(x.top, br.top);
+        if (x.width > 1 && ox > 2 && oy > 2 && Math.min(ox, oy) > hit) { hit = Math.round(Math.min(ox, oy)); txt = n.textContent.trim().slice(0, 40); }
+      }
+    }
+    if (hit) { const id = card.closest('[id]'); out.push({what: 'bigbtn', over: hit, at: (id ? '#' + id.id : card.tagName.toLowerCase()), text: 'the Avaa isoksi icon covers the text "' + txt + '"'}); }
+  }
+  return out; }"""
+
+# the five self-assessment levels are one row at every width, each a 40 px target (see "sarow" above)
+SAROW = """() => { const out = [];
+  for (const g of document.querySelectorAll('.sa-opts')) {
+    if (!g.checkVisibility()) continue;
+    const os = [...g.querySelectorAll('.sa-opt')].map((o) => o.getBoundingClientRect()), id = g.closest('[id]');
+    const at = id ? '#' + id.id : 'fieldset';
+    if (os.length && os.some((r) => Math.abs(r.top - os[0].top) > 2)) out.push({what: 'sarow', over: 0, at, text: 'the self-assessment levels are not on one row'});
+    else if (os.some((r) => r.width < 40 || r.height < 40)) out.push({what: 'sarow', over: 0, at, text: 'a self-assessment level is under 40 px wide or high'});
+  }
+  return out; }"""
+
+# Näin opiskelet: the groups of tips are set apart, a heading level above their items and larger, each a card, closed on a phone (see "study" above)
+STUDY = """() => { const out = [], gs = [...document.querySelectorAll('details.study-group')];
+  for (const g of gs) {
+    const s = g.querySelector(':scope>summary'), h = s && s.querySelector('h1,h2,h3,h4,h5,h6'), it = g.querySelector('li h1,li h2,li h3,li h4,li h5,li h6'), at = '#' + g.id;
+    if (!h || !it) { out.push({what: 'study', over: 0, at, text: 'a group of tips without a heading in its summary or without items'}); continue; }
+    const hl = +h.tagName[1], il = +it.tagName[1], hs = parseFloat(getComputedStyle(h).fontSize), is = parseFloat(getComputedStyle(it).fontSize);
+    if (hl >= il) out.push({what: 'study', over: 0, at, text: `the group heading (${h.tagName.toLowerCase()}) is not a level above its items (${it.tagName.toLowerCase()})`});
+    if (hs < is * 1.15) out.push({what: 'study', over: Math.round(is - hs), at, text: `the group heading (${hs} px) is not larger than its items' headings (${is} px)`});
+    if (!parseFloat(getComputedStyle(g).borderTopWidth) || !parseFloat(getComputedStyle(g).borderTopLeftRadius)) out.push({what: 'study', over: 0, at, text: 'the group is not a card of its own (no border)'});
+    const prev = g.previousElementSibling, gap = prev ? g.getBoundingClientRect().top - prev.getBoundingClientRect().bottom : 99;
+    if (gap < 24) out.push({what: 'study', over: Math.round(24 - gap), at, text: `only ${Math.round(gap)} px of space above the group`});
+    if (!h.checkVisibility() || s.getBoundingClientRect().height < 40) out.push({what: 'study', over: 0, at, text: 'the group heading is hidden or under 40 px tall'});
+    if (matchMedia('(max-width:40rem)').matches && g.open) out.push({what: 'study', over: 0, at, text: 'the group is open on a phone: the headings should come first'});
+  }
+  return out; }"""
+
 bad = 0
 with sync_playwright() as pw:
     b = launch(pw)
@@ -326,10 +408,13 @@ with sync_playwright() as pw:
         page.evaluate(FIGIMG)   # which picture files of figures drawn on one (scripts/figimage.py) load: the "svg-image" check
         page.wait_for_timeout(400)
         found = [dict(f, state="closed") for f in page.evaluate(HEADINGS)]
+        found += [dict(f, state="closed") for f in page.evaluate(STUDY)]   # (closed = as the page loads: a phone's groups start closed)
         for state, js in OPEN.items():
             page.evaluate(js); page.wait_for_timeout(150 if state != "closed" else 0)
             if state != "closed": page.evaluate("document.querySelectorAll('.katex-display').length")   # (opened maths is already rendered by auto-render)
             found += [dict(f, state=state) for f in page.evaluate(JS)]
+            found += [dict(f, state=state) for f in page.evaluate(BIGBTN)]
+            found += [dict(f, state=state) for f in page.evaluate(SAROW)]
         if page.locator("#koetila .kt-go").count():   # an exam-mode page (templates/koetila.js, work queue 11b PR 6): the same checks while the exam runs and once it has ended
             page.on("dialog", lambda d: d.accept())
             page.click("#koetila .kt-go"); page.wait_for_selector(".kt-bar", timeout=8000); page.wait_for_timeout(700)
@@ -342,6 +427,13 @@ with sync_playwright() as pw:
             for state, js in OPEN.items():
                 page.evaluate(js); page.wait_for_timeout(700 if state != "closed" else 0)   # (a picture inside a box that has just opened loads lazily)
                 found += [dict(f, state="exam-ended-" + state) for f in page.evaluate(JS)]
+        if width >= 1100 and page.locator(".split-toggle").count():   # the tasks' side panel (from 1100 px): the header beside it (teacher 2026-12-01)
+            page.reload(); page.evaluate("document.fonts.ready.then(() => true)"); page.wait_for_timeout(400)
+            found += [dict(f, state="normal") for f in page.evaluate(SIDE)]
+            page.evaluate("document.querySelector('.split-toggle').click()"); page.wait_for_timeout(900)
+            page.evaluate("window.scrollTo(0, 0)"); page.wait_for_timeout(300)
+            found += [dict(f, state="side") for f in page.evaluate(SIDE)]
+            found += [dict(f, state="side") for f in page.evaluate(BIGBTN)]
         page.close()
         uniq = []
         key = page_file.relative_to(OUT).with_suffix("").as_posix()

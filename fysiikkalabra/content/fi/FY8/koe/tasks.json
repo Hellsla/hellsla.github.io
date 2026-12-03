@@ -378,13 +378,13 @@
        "name": "lam",
        "value": 0.218,
        "unit": "1/min",
-       "tolerance": 0.05
+       "tolerance": 0.06
       },
       {
        "name": "N",
        "value": 30.5,
        "unit": "",
-       "tolerance": 0.08
+       "tolerance": 0.19
       }
      ],
      "criteria": [

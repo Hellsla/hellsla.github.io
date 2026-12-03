@@ -342,7 +342,7 @@
     {
      "id": "a",
      "kind": "calc",
-     "points": 6,
+     "points": 5,
      "text": "Kuinka monta kilogrammaa pellettejä talo tarvitsee vuodessa?",
      "answer": {
       "value": 4484,
@@ -357,7 +357,7 @@
       },
       {
        "key": "units_precision",
-       "points": 2,
+       "points": 1,
        "detail": "$1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$; tulos noin $4500\\,\\text{kg} = 4{,}5\\,\\text{t}$."
       },
       {
@@ -374,7 +374,7 @@
     {
      "id": "b",
      "kind": "calc",
-     "points": 4,
+     "points": 3,
      "text": "Kuinka paljon polttoöljyä talo tarvitsisi vuodessa? Selitä, miksi massat eroavat niin paljon.",
      "answer": {
       "value": 1686,
@@ -384,25 +384,62 @@
      "criteria": [
       {
        "key": "calculation",
-       "points": 1
-      },
-      {
-       "key": "units_precision",
        "points": 1,
        "detail": "Noin $1700\\,\\text{kg}$."
       },
       {
+       "key": "units_precision",
+       "points": 1
+      },
+      {
        "text": "Selittää eron pääosin lämpöarvoilla: öljyn lämpöarvo on noin $2{,}5$-kertainen; hyötysuhteiden ero on pieni.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       }
      ]
     },
     {
      "id": "c",
+     "kind": "calc",
+     "points": 3,
+     "text": "Puun palamisessa vapautuu hiilidioksidia noin $112\\,\\text{g}$ ja kevyen polttoöljyn palamisessa noin $74\\,\\text{g}$ jokaista polttoaineen energian megajoulea kohti (IPCC:n oletuspäästökertoimet). Kuinka paljon hiilidioksidia kummankin kattilan polttoaineen poltto vapauttaa vuodessa?",
+     "answer": [
+      {
+       "name": "pellet",
+       "value": 8538,
+       "unit": "kg",
+       "tolerance": 0.02
+      },
+      {
+       "name": "oil",
+       "value": 5328,
+       "unit": "kg",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "Päästö $m = e E_\\text{pa}$, jossa $E_\\text{pa}$ on polttoaineen energia, ei talon saama lämpö."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "Noin $8500\\,\\text{kg}$ ja $5300\\,\\text{kg}$; polttoaineen energiat $76\\,200\\,\\text{MJ}$ ja $72\\,000\\,\\text{MJ}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\text{g} \\to \\text{kg}$; noin $8{,}5\\,\\text{t}$ ja $5{,}3\\,\\text{t}$."
+      }
+     ]
+    },
+    {
+     "id": "d",
      "kind": "word",
-     "points": 5,
-     "text": "Pellettien palamisessa vapautuu annettujen arvojen mukaan enemmän hiilidioksidia energiayksikköä kohti kuin polttoöljyn palamisessa (IPCC:n oletuspäästökertoimet: puu noin $112\\,\\text{g/MJ}$, kevyt polttoöljy noin $74\\,\\text{g/MJ}$). Millä edellytyksillä pellettilämmitys voi silti olla ilmaston kannalta öljylämmitystä parempi vaihtoehto? Pohdi hiilen alkuperää, metsien kasvua ja tarkastelujakson merkitystä.",
+     "points": 4,
+     "text": "Pellettien palamisessa vapautuu c-kohdan mukaan enemmän hiilidioksidia kuin öljyn palamisessa. Millä edellytyksillä pellettilämmitys voi silti olla ilmaston kannalta öljylämmitystä parempi vaihtoehto? Perustele.",
      "criteria": [
       {
        "text": "Erottaa hiilen alkuperän: pellettien hiili on peräisin ilmakehästä lähivuosikymmeninä kasvaneesta puusta, öljyn hiili miljoonia vuosia maassa olleesta fossiilisesta varastosta.",
@@ -416,7 +453,7 @@
       },
       {
        "key": "assumptions",
-       "points": 2,
+       "points": 1,
        "detail": "Pohtii tarkastelujaksoa: sitoutuminen kestää vuosikymmeniä, joten lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn; etu voi syntyä vasta pitkällä aikavälillä. Johtopäätös voi olla kumpi tahansa, kun se on perusteltu, eikä puun uusiutuvuutta pidetä automaattisena ilmastohyötynä."
       }
      ]
@@ -439,12 +476,12 @@
    "title": "Aurinkopaneelit katolla",
    "source": "example",
    "source_note": "Tuotantoluvut on laadittu esimerkiksi eteläsuomalaisen talon aurinkovoimalasta.",
-   "text": "Omakotitalon katolla on aurinkopaneelijärjestelmä, jonka huipputeho on $6{,}0\\,\\text{kW}$. Taulukossa on järjestelmän tuottama sähköenergia kunakin kuukautena. Talo käyttää sähköä noin $15\\,000\\,\\text{kWh}$ vuodessa.\n\n| kuukausi | $E\\ (\\text{kWh})$ |\n|---|---|\n| tammikuu | $40$ |\n| helmikuu | $150$ |\n| maaliskuu | $420$ |\n| huhtikuu | $680$ |\n| toukokuu | $870$ |\n| kesäkuu | $880$ |\n| heinäkuu | $860$ |\n| elokuu | $700$ |\n| syyskuu | $440$ |\n| lokakuu | $210$ |\n| marraskuu | $60$ |\n| joulukuu | $15$ |",
+   "text": "Omakotitalon katolla on aurinkopaneelijärjestelmä, jonka huipputeho on $6{,}0\\,\\text{kW}$. Taulukossa on järjestelmän tuottama sähköenergia kunakin kuukautena. Jokainen taulukon lukema on mitattu epävarmuudella $\\pm 20\\,\\text{kWh}$. Talo käyttää sähköä noin $15\\,000\\,\\text{kWh}$ vuodessa.\n\n| kuukausi | $E\\ (\\text{kWh})$ |\n|---|---|\n| tammikuu | $40$ |\n| helmikuu | $150$ |\n| maaliskuu | $420$ |\n| huhtikuu | $680$ |\n| toukokuu | $870$ |\n| kesäkuu | $880$ |\n| heinäkuu | $860$ |\n| elokuu | $700$ |\n| syyskuu | $440$ |\n| lokakuu | $210$ |\n| marraskuu | $60$ |\n| joulukuu | $15$ |",
    "parts": [
     {
      "id": "a",
      "kind": "graph",
-     "points": 4,
+     "points": 3,
      "text": "Esitä kuukausituotanto sopivana kuvaajana ja perustele kuvaajatyypin valinta.",
      "criteria": [
       {
@@ -455,7 +492,7 @@
       {
        "text": "Pylväskuvaaja (tai pisteet), jossa jokainen kuukausi on oikealla korkeudella.",
        "tag": "graph",
-       "points": 2
+       "points": 1
       },
       {
        "text": "Pylväskuvaajan valinta perustellaan: kuukaudet ovat erillisiä jaksoja, joten pisteitä ei yhdistetä eikä niihin sovitettu suora kerro mitään.",
@@ -499,7 +536,7 @@
     {
      "id": "c",
      "kind": "calc",
-     "points": 4,
+     "points": 3,
      "text": "Kuinka suuri on paneelien keskimääräinen teho vuoden aikana? Kuinka monta prosenttia se on huipputehosta?",
      "answer": [
       {
@@ -519,12 +556,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "Keskiteho $P = \\tfrac{E}{t}$ koko vuoden ajalle."
-      },
-      {
-       "text": "Vuodessa on $365 \\cdot 24\\,\\text{h} = 8760\\,\\text{h}$.",
-       "tag": "math",
-       "points": 1
+       "detail": "Keskiteho $P = \\tfrac{E}{t}$ koko vuoden ajalle; vuodessa on $365 \\cdot 24\\,\\text{h} = 8760\\,\\text{h}$."
       },
       {
        "key": "calculation",
@@ -540,16 +572,11 @@
     {
      "id": "d",
      "kind": "word",
-     "points": 4,
+     "points": 3,
      "text": "Selitä, miksi keskiteho on niin paljon huipputehoa pienempi. Arvioi tuotannon vuodenaikavaihtelun perusteella, voiko aurinkosähkö yksin korvata Suomessa fossiilisilla polttoaineilla tuotetun sähkön ilmastonmuutoksen hillitsemiseksi.",
      "criteria": [
       {
-       "text": "Huipputeho saavutetaan vain kirkkaana päivänä Auringon ollessa korkealla; yöllä tuotanto on nolla ja pilvisellä säällä pieni.",
-       "tag": "concept",
-       "points": 1
-      },
-      {
-       "text": "Talvella päivät ovat lyhyitä ja Aurinko matalalla, ja juuri silloin sähköä ja lämpöä tarvitaan eniten.",
+       "text": "Huipputeho saavutetaan vain kirkkaana päivänä Auringon ollessa korkealla; yöllä tuotanto on nolla ja talvella päivät ovat lyhyitä, juuri silloin kun sähköä ja lämpöä tarvitaan eniten.",
        "tag": "concept",
        "points": 1
       },
@@ -564,6 +591,29 @@
        "detail": "Yksin se ei riitä: talvella tarvitaan muuta tuotantoa, säätövoimaa tai varastointia."
       }
      ]
+    },
+    {
+     "id": "e",
+     "kind": "word",
+     "points": 3,
+     "text": "Kesäkuun lukema on $880\\,\\text{kWh}$ ja heinäkuun $860\\,\\text{kWh}$. Voiko tämän perusteella päätellä, että paneelit tuottivat kesäkuussa enemmän kuin heinäkuussa? Entä kesäkuussa enemmän kuin syyskuussa?",
+     "criteria": [
+      {
+       "key": "uncertainty",
+       "points": 1,
+       "detail": "Lukemien epävarmuusvälit ovat $860\\ldots 900\\,\\text{kWh}$ ja $840\\ldots 880\\,\\text{kWh}$; erotuksen epävarmuus on enintään $40\\,\\text{kWh}$."
+      },
+      {
+       "text": "Kesä- ja heinäkuun ero $20\\,\\text{kWh}$ on pienempi kuin epävarmuus, joten eroa ei voi pitää todellisena.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "Kesä- ja syyskuun ero $440\\,\\text{kWh}$ on moninkertainen epävarmuuteen nähden, joten kesäkuun tuotanto oli varmasti suurempi."
+      }
+     ]
     }
    ],
    "skills": [
@@ -576,7 +626,8 @@
     "graph": "fy1-4",
     "communication": "fy2-8",
     "math": "fy2-3",
-    "concept": "fy2-6"
+    "concept": "fy2-6",
+    "experiment": "fy2-3"
    }
   },
   {
@@ -593,7 +644,7 @@
      "answer": {
       "value": 175.2,
       "unit": "GWh",
-      "tolerance": 0.02
+      "tolerance": 0.03
      },
      "criteria": [
       {
@@ -604,7 +655,7 @@
       {
        "key": "units_precision",
        "points": 2,
-       "detail": "$t = 8760\\,\\text{h}$; $\\text{MWh} \\to \\text{GWh}$; noin $175\\,\\text{GWh}$."
+       "detail": "$t = 8760\\,\\text{h}$; $\\text{MWh} \\to \\text{GWh}$; noin $180\\,\\text{GWh} = 1{,}8 \\cdot 10^{2}\\,\\text{GWh}$, kaksi merkitsevää numeroa, koska teho $20\\,\\text{MW}$ on annettu kahdella; myös laskettu $175{,}2\\,\\text{GWh}$ hyväksytään."
       },
       {
        "key": "calculation",
@@ -643,11 +694,11 @@
      "answer": {
       "value": 8200,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.03
      },
      "criteria": [
       {
-       "text": "Talteen saatu lämpö on $0{,}70 \\cdot 175\\,\\text{GWh} \\approx 123\\,\\text{GWh}$.",
+       "text": "Talteen saatu lämpö on $0{,}70 \\cdot 175{,}2\\,\\text{GWh} \\approx 123\\,\\text{GWh}$ (tai pyöristetystä $180\\,\\text{GWh}$ saadaan $126\\,\\text{GWh}$).",
        "tag": "math",
        "points": 1
       },
@@ -663,7 +714,7 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Noin $8000$ taloa, pienen kaupungin verran."
+       "detail": "Noin $8200$ taloa (kaksi merkitsevää numeroa), pienen kaupungin verran."
       }
      ]
     },
@@ -824,7 +875,7 @@
      "id": "d",
      "kind": "calc",
      "points": 7,
-     "text": "Arvioi väitettä: ”Suomessa on jo enemmän tuulivoimaa kuin ydinvoimaa, joten tuulivoima voisi korvata ydinvoiman.” Laske arviosi tueksi tuuli- ja ydinvoiman vuosituotanto.",
+     "text": "Arvioi väitettä: ”Suomessa on jo enemmän tuulivoimaa kuin ydinvoimaa, joten tuulivoima voisi korvata ydinvoiman.” Perustele laskemalla tarvittavat suureet taulukon alla olevista tiedoista.",
      "answer": [
       {
        "name": "wind",
