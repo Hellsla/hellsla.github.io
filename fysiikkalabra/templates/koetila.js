@@ -203,7 +203,9 @@
           c.body.inert = !on; c.el.classList.toggle('kt-off', !on);
         }
         c.go.disabled = !on; c.go.setAttribute('aria-pressed', rec.cur === c.id ? 'true' : 'false');
-        c.n.classList.toggle('is-answered', on && answered(c));
+        const done = on && answered(c);
+        c.n.classList.toggle('is-answered', done);
+        c.n.setAttribute('aria-label', done ? c.n.textContent + ' ' + T.answered : c.n.textContent);   // the state word for a screen reader; the sighted see it as a filled number
         if (rec.cur === c.id) c.n.setAttribute('aria-current', 'true'); else c.n.removeAttribute('aria-current');
       });
       const cur = cards.find((c) => c.id === rec.cur);

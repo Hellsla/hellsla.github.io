@@ -127,6 +127,7 @@ with sync_playwright() as p:
     pg.wait_for_timeout(700)
     pg.reload(); pg.wait_for_timeout(1200)
     t1 = secs(pg.inner_text(".kt-time"))
+    expect("40.5: an answered number is named with Vastattu, an unanswered one by its number alone", all((pg.get_attribute(f".kt-n >> nth={i}", "aria-label") or "").endswith("Vastattu") == pg.locator(f".kt-n >> nth={i}").evaluate("e => e.classList.contains('is-answered')") for i in range(pg.locator(".kt-n").count())) and pg.locator(".kt-n.is-answered").count() >= 1)
     expect("40.5: answered tasks are filled in the bar (also after a reload), the task worked on is current, a number links to its card", pg.locator(".kt-n.is-answered").count() == 2 and pg.locator(".kt-n[aria-current]").count() == 1 and pg.get_attribute(".kt-n >> nth=0", "href").startswith("#"), pg.locator(".kt-n.is-answered").count())
     expect("a reload keeps the answers and the choice", pg.input_value('[data-kt="fy9-liike#potkulauta"] input[type=text]') == "22,5" and pg.locator('[data-kt="fy9-koe#testi-2"] input[type=radio]:checked').count() == 1
            and longs.nth(0).get_attribute("aria-pressed") == "true")
