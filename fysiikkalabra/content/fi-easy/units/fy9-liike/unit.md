@@ -8,9 +8,13 @@
 
 ## Ydinajatus
 
-Liike kuvataan aina valitussa koordinaatistossa. Koordinaatistossa on suora $x$-akseli, origo eli nollakohta, positiivinen suunta ja kello. **Paikka** $x$ kertoo, missä kappale on. **Siirtymä** $\Delta x$ kertoo, kuinka paljon paikka muuttuu. **Nopeus** $v$ kertoo, kuinka nopeasti ja mihin suuntaan paikka muuttuu. **Kiihtyvyys** $a$ kertoo, kuinka nopeasti nopeus muuttuu. Siirtymän, nopeuden ja kiihtyvyyden etumerkki eli plus- tai miinusmerkki kertoo suunnan. Matka on reitin pituus. Matka ei ole koskaan negatiivinen.
+Liike kuvataan aina valitussa koordinaatistossa. Koordinaatistossa on suora $x$-akseli, origo eli nollakohta, positiivinen suunta ja kello. Etumerkki eli plus- tai miinusmerkki kertoo suunnan. Matka on reitin pituus, ja se ei ole koskaan negatiivinen.
 
-Saman liikkeen voi esittää kolmena kuvaajana: $(t,x)$, $(t,v)$ ja $(t,a)$. Kuvaajasta toiseen siirrytään kahdella tavalla. Alaspäin: kuvaajan **kulmakerroin** eli jyrkkyys on seuraavan suureen arvo. $(t,x)$-kuvaajan kulmakerroin on siis nopeus, ja $(t,v)$-kuvaajan kulmakerroin on kiihtyvyys. Ylöspäin: kuvaajan ja aika-akselin välinen **pinta-ala** on edellisen suureen muutos. $(t,v)$-kuvaajan pinta-ala on siis siirtymä.
+**Paikka** $x$ kertoo, missä kappale on. **Siirtymä** $\Delta x$ kertoo, kuinka paljon paikka muuttuu. **Nopeus** $v$ kertoo, kuinka nopeasti ja mihin suuntaan paikka muuttuu. **Kiihtyvyys** $a$ kertoo, kuinka nopeasti nopeus muuttuu. Esimerkiksi raitiovaunu lähtee pysäkiltä, ja sen nopeus kasvaa nollasta arvoon $10\,\text{m/s}$ ajassa $10\,\text{s}$. Silloin nopeus ja kiihtyvyys ovat positiivisia. Kahden pysäkin välillä siirtymä on $450\,\text{m}$.
+
+Saman liikkeen voi esittää kolmena kuvaajana: $(t,x)$, $(t,v)$ ja $(t,a)$. Kuvaajasta toiseen siirrytään kahdella tavalla. Kun siirrytään kuvaajasta $(t,x)$ kuvaajaan $(t,v)$ tai kuvaajasta $(t,v)$ kuvaajaan $(t,a)$, luetaan **kulmakerroin** eli kuvaajan jyrkkyys. $(t,x)$-kuvaajan kulmakerroin on nopeus, ja $(t,v)$-kuvaajan kulmakerroin on kiihtyvyys.
+
+Kun siirrytään toiseen suuntaan, esimerkiksi kuvaajasta $(t,v)$ kuvaajaan $(t,x)$, luetaan **pinta-ala** eli kuvaajan ja aika-akselin väliin jäävä alue. Se on edellisen suureen muutos. $(t,v)$-kuvaajan pinta-ala on siirtymä.
 
 ```pysahdy
 Mitä $(t,x)$-kuvaajan kulmakerroin kertoo ja mitä $(t,v)$-kuvaajan pinta-ala kertoo?
@@ -67,7 +71,7 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="242" y="604" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
   <line x1="14" y1="680" x2="30" y2="680" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
   <rect x="30" y="644" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="654.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{matka nopeuskuvaajasta}$</div></foreignObject>
+  <foreignObject x="44" y="654.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{siirtymä nopeuskuvaajasta}$</div></foreignObject>
   <line x1="40" y1="684" x2="362" y2="684" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <foreignObject x="44" y="689" width="188" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kuvaajan alla}$</div></foreignObject>
   <rect x="246" y="688" width="116" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
@@ -113,7 +117,7 @@ nopeus tasaisesti kiihtyvässä suoraviivaisessa liikkeessä :: v = v_0 + a\,t
 paikka tasaisesti kiihtyvässä suoraviivaisessa liikkeessä :: x = x_0 + v_0\,t + \tfrac{1}{2}\,a\,t^2
 ```
 
-Tässä $v_0$ on alkunopeus ($\text{m/s}$) ja $a$ on kiihtyvyys ($\text{m/s}^2$). Vauhti kasvaa, kun $a$ ja $v$ ovat samansuuntaiset. Vauhti pienenee, kun ne ovat vastakkaissuuntaiset. Vapaassa pudotuksessa $a = g = 9{,}81\,\text{m/s}^2$ alaspäin, kun ilmanvastus on pieni.
+Tässä $v_0$ on alkunopeus ($\text{m/s}$) ja $a$ on kiihtyvyys ($\text{m/s}^2$). Vauhti eli nopeuden suuruus kasvaa, kun $a$ ja $v$ ovat samansuuntaiset. Vauhti pienenee, kun ne ovat vastakkaissuuntaiset. Vapaassa pudotuksessa $a = g = 9{,}81\,\text{m/s}^2$ alaspäin, kun ilmanvastus on pieni.
 
 ```pysahdy
 Kappale liikkuu positiiviseen suuntaan ja sen kiihtyvyys on negatiivinen. Kasvaako vai pieneekö vauhti?
@@ -123,7 +127,7 @@ Vauhti pienenee. Nopeus ja kiihtyvyys ovat vastakkaissuuntaiset.
 
 ### Kulmakerroin ja pinta-ala
 
-Kun $(t,x)$-kuvaaja on kaareva, hetkellinen nopeus on tangentin kulmakerroin $k$. Tangentti on suora, joka sivuaa eli koskettaa käyrää yhdessä pisteessä. Jos suhde lasketaan käyrän kahden pisteen kautta, saadaan keskinopeus. Siirtymä on $(t,v)$-kuvaajan ja aika-akselin välinen pinta-ala. Akselin alapuolella oleva osa lasketaan negatiivisena.
+Kun $(t,x)$-kuvaaja on kaareva, hetkellinen eli juuri tietyllä hetkellä oleva nopeus on tangentin kulmakerroin $k$. Tangentti on suora, joka sivuaa eli koskettaa käyrää yhdessä pisteessä. Jos suhde lasketaan käyrän kahden pisteen kautta, saadaan keskinopeus eli koko välin nopeuden keskiarvo. Siirtymä on $(t,v)$-kuvaajan ja aika-akselin välinen pinta-ala. Akselin alapuolella oleva osa lasketaan negatiivisena.
 
 ```pysahdy
 Osa $(t,v)$-kuvaajasta on aika-akselin alapuolella. Miten tämä osa vaikuttaa siirtymään?
@@ -176,7 +180,7 @@ Alapuolella oleva pinta-ala lasketaan negatiivisena. Siksi se pienentää siirty
   <foreignObject x="21" y="287.5" width="19" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:21px">$0$</div></foreignObject>
 </svg>
 
-Tasaisesti kiihtyvässä liikkeessä nopeus muuttuu tasaisesti. Ajassa $t$ ($\text{s}$) nopeus muuttuu alkunopeudesta $v_0$ loppunopeuteen $v$ ($\text{m/s}$). Silloin $(t,v)$-kuvaaja on suora, ja sen alle jäävä alue on puolisuunnikas.
+Tasaisesti kiihtyvässä liikkeessä nopeus muuttuu tasaisesti. Ajassa $t$ ($\text{s}$) nopeus muuttuu alkunopeudesta $v_0$ loppunopeuteen $v$ ($\text{m/s}$). Silloin $(t,v)$-kuvaaja on suora, ja sen alle jäävä alue on puolisuunnikas eli nelikulmio, jonka kaksi sivua on yhdensuuntaisia.
 
 <svg data-fig="puolisuunnikas" viewBox="0 0 440 330" role="img" aria-label="Kaavakuva tasaisesti kiihtyvän liikkeen nopeuden kuvaajasta. Kuvassa ei ole lukuarvoja. Nopeus kasvaa tasaisesti. Hetkellä 0 nopeus on alkunopeus v0, ja hetkellä t nopeus on v. Siksi kuvaaja on nouseva suora. Kuvaajan ja aika-akselin välissä on vihreä puolisuunnikas. Sen pinta-ala on siirtymä Δx. Puolisuunnikkaan yhdensuuntaiset sivut ovat v0 ja v. Sivujen välimatka on t." style="max-width:100%;font-size:21px">
   <line x1="59" y1="280" x2="370" y2="280" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -231,17 +235,17 @@ x_\text{A}(t) = x_\text{B}(t)
 
 $(t,x)$-kuvaajassa kohtaaminen on kohta, jossa viivat leikkaavat eli menevät ristiin. Ylempänä oleva viiva tarkoittaa suurempaa paikkakoordinaattia. Ajatellaan, että takana oleva kappale on aluksi hitaampi ja kiihtyy. Silloin kappaleiden välimatka on suurimmillaan, kun niiden nopeudet ovat yhtä suuret.
 
-Mittauspisteisiin sovitetaan suora tai toisen asteen polynomi $x = A\,t^2 + B\,t + C$. Polynomin kertoimesta saadaan kiihtyvyys: $a = 2A$.
+Mittauspisteisiin sovitetaan suora tai käyrä. Sovitus tarkoittaa, että piirretään suora tai käyrä, joka kulkee mahdollisimman lähellä mittauspisteitä. Kun liike on tasaisesti kiihtyvää, käyrä on toisen asteen polynomi $x = A\,t^2 + B\,t + C$. Se on lauseke, jossa on $t^2$-termi, $t$-termi ja vakio. Luvut $A$, $B$ ja $C$ ovat kertoimia eli termien kertojia. Kiihtyvyys saadaan kertoimesta $A$: $a = 2A$. Jos $A$ on $\text{m/s}^2$, myös kiihtyvyys $a$ on yksikössä $\text{m/s}^2$.
 
 ## Yleisiä virheitä {Virheet}
 
-- **$(t,x)$-kuvaaja luetaan kuvana radasta.** Nouseva viiva tarkoittaa, että paikka kasvaa. Se ei tarkoita ylämäkeä.
-- **Nopeus luetaan $x : t$, vaikka pitää lukea $\Delta x : \Delta t$.** Alkupaikka ei ole nopeutta.
-- **Kulmakerroin lasketaan kahdesta vierekkäisestä mittauspisteestä.** Lue kulmakerroin sovitetulta suoralta tai tangentilta. Käytä kahta pistettä, jotka ovat kaukana toisistaan.
-- **Negatiivinen kiihtyvyys luetaan aina hidastumiseksi.** Vauhti pienenee vain silloin, kun kiihtyvyys ja nopeus ovat vastakkaissuuntaiset.
-- **Lakipisteessä kiihtyvyys on nolla.** Lakipiste on radan korkein kohta. Siinä nopeus on hetken nolla, mutta kiihtyvyys on yhä $g$ alaspäin.
-- **$(t,v)$-kuvaajien leikkauspiste luetaan kohtaamiseksi.** Leikkauspisteessä nopeudet ovat yhtä suuret. Kohtaamisessa paikat ovat yhtä suuret.
-- **Yksiköt sekaisin.** Muunna yksiköt ennen sijoitusta. Sijoita myös yksiköt: $$
+- **Virhe: $(t,x)$-kuvaaja luetaan kuvana radasta.** Nouseva viiva tarkoittaa, että paikka kasvaa. Se ei tarkoita ylämäkeä.
+- **Virhe: Nopeus luetaan $x : t$, vaikka pitää lukea $\Delta x : \Delta t$.** Alkupaikka ei ole nopeutta.
+- **Virhe: Kulmakerroin lasketaan kahdesta vierekkäisestä mittauspisteestä.** Lue kulmakerroin sovitetulta suoralta tai tangentilta. Käytä kahta pistettä, jotka ovat kaukana toisistaan.
+- **Virhe: Negatiivinen kiihtyvyys luetaan aina hidastumiseksi.** Vauhti pienenee vain silloin, kun kiihtyvyys ja nopeus ovat vastakkaissuuntaiset.
+- **Virhe: Lakipisteessä kiihtyvyys on nolla.** Lakipiste on radan korkein kohta. Siinä nopeus on hetken nolla, mutta kiihtyvyys on yhä $g$ alaspäin.
+- **Virhe: $(t,v)$-kuvaajien leikkauspiste luetaan kohtaamiseksi.** Leikkauspisteessä nopeudet ovat yhtä suuret. Kohtaamisessa paikat ovat yhtä suuret.
+- **Virhe: Yksiköt sekaisin.** Muunna yksiköt ennen sijoitusta. Sijoita myös yksiköt: $$
 \begin{aligned}
 &72\,\text{km/h} \\
 &= \dfrac{72 \cdot 1000\,\text{m}}{3600\,\text{s}} \\

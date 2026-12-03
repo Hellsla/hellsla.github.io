@@ -11,37 +11,15 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
-          "text": "How many wind turbines are needed to produce as much electricity in a year as the city consumes?",
-          "answer": {
-            "value": 28,
-            "unit": "",
-            "tolerance": 0.01
-          },
-          "criteria": [
-            {
-              "key": "equation",
-              "points": 1,
-              "detail": "The annual energy of one turbine $E_1 = k \\cdot P_\\text{n} \\cdot t$ and the number of turbines $N = E : E_1$."
-            },
-            {
-              "key": "calculation",
-              "points": 1,
-              "detail": "$$\n\\begin{aligned}\nE_1 &= 0.32 \\cdot 5.0\\,\\text{MW} \\cdot 8760\\,\\text{h} \\\\\n&\\approx 14.0\\,\\text{GWh}\n\\end{aligned}\n$$ and $N \\approx 27.1$."
-            },
-            {
-              "text": "Rounds up to $28$ turbines and justifies it: $27$ turbines would produce too little.",
-              "tag": "math",
-              "points": 1
-            }
-          ]
-        },
-        {
-          "id": "b",
-          "kind": "calc",
-          "points": 3,
-          "text": "Calculate the annual emission of the city's electricity production if the whole annual consumption is produced with coal, natural gas or wind power. By what percentage does the emission decrease in each alternative compared with coal?",
+          "points": 4,
+          "text": "How many wind turbines are needed to produce as much electricity in a year as the city consumes? Then calculate the annual emission of the city's electricity production if the whole annual consumption is produced with coal, natural gas or wind power. By what percentage does the emission decrease in each alternative compared with coal?",
           "answer": [
+            {
+              "name": "n",
+              "value": 28,
+              "unit": "",
+              "tolerance": 0.01
+            },
             {
               "name": "coal",
               "value": 311600,
@@ -77,7 +55,12 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$m = e \\cdot E$, and the energy has been converted to kilowatt-hours: $380\\,\\text{GWh} = 380 \\cdot 10^{6}\\,\\text{kWh}$."
+              "detail": "The annual energy of one turbine $E_1 = k \\cdot P_\\text{n} \\cdot t$ and the number of turbines $N = E : E_1$. The emission $m = e \\cdot E$, and the energy has been converted to kilowatt-hours: $380\\,\\text{GWh} = 380 \\cdot 10^{6}\\,\\text{kWh}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\n\\begin{aligned}\nE_1 &= 0.32 \\cdot 5.0\\,\\text{MW} \\\\\n&\\cdot 8760\\,\\text{h} \\\\\n&\\approx 14.0\\,\\text{GWh}\n\\end{aligned}\n$$ and $N \\approx 27.1$, which is rounded up to $28$ turbines: $27$ turbines would produce too little."
             },
             {
               "key": "units_precision",
@@ -92,7 +75,7 @@
           ]
         },
         {
-          "id": "c",
+          "id": "b",
           "kind": "calc",
           "points": 4,
           "text": "Suppose the city builds the number of wind turbines from part a. What is the combined average power of the wind turbines in the winter months December–February? Is wind power enough for the city's needs in winter?",
@@ -125,7 +108,7 @@
           ]
         },
         {
-          "id": "d",
+          "id": "c",
           "kind": "word",
           "points": 3,
           "text": "The annual electricity could also be produced by about $40$ solar parks. Using the material, estimate how much the solar parks would help on the peak evening in January. Which production methods in the table could produce power on a calm, frosty evening, and what limitations do they have?",
@@ -148,7 +131,7 @@
           ]
         },
         {
-          "id": "e",
+          "id": "d",
           "kind": "word",
           "points": 5,
           "text": "Write a justified recommendation to the city council for the city's electricity production. The recommendation may be one production method or a combination of them. Present a calculation of the annual energy and emission, the strongest counterargument and your answer to it, and the assumptions your recommendation relies on.",
@@ -192,16 +175,16 @@
     {
       "id": "fy2-s2",
       "title": "Two sources on the same energy question",
-      "text": "Many figures are published about energy production, and two publications can give very different answers to the same question. A difference does not always mean that one of them is wrong: the publications may calculate a different thing, for a different year or with a different boundary. In this task you find out what causes the difference between two publications.\n\n**Choose a question.** Choose one question about energy production that is answered with a number. For example:\n\n- How large are the carbon dioxide emissions of a production method, for example wind power, nuclear power, natural gas or peat, per unit of energy produced?\n- What share of Finland's electricity or of all its energy is produced from renewable energy sources?\n- How large is the capacity factor or the annual production of a production method in Finland?\n\nYou can also choose your own question, as long as it is answered with a number and two publications can be found on it.\n\n**Find two publications.** Find two publications yourself that answer the same question and have different publishers. The publishers can be, for example, a statistics authority, a research institute, an international organisation, a ministry, an energy company or its trade association, an environmental organisation or a news medium. Record a reference for each: author or publisher, title, year of publication, web address and the date on which you read the publication.\n\n**Answer template.** For each source, write a short answer to the following items in your notebook or file. Then write your answers to parts a)–d).\n\n1. Reference\n2. Author, publisher and purpose\n3. Time of publication and period of the data\n4. Figure, quantity and unit\n5. System boundary\n6. Assumptions and uncertainties",
+      "text": "Many figures are published about energy production, and two publications can give very different answers to the same question. A difference does not always mean that one of them is wrong: the publications may calculate a different thing, for a different year or with a different boundary. In this task you find out what causes the difference between two publications.\n\n**Choose a question.** Choose one question about energy production that is answered with a number. For example:\n\n- How large are the carbon dioxide emissions of a production method, for example wind power, nuclear power, natural gas or peat, per unit of energy produced?\n- What share of Finland's electricity or of all its energy is produced from renewable energy sources?\n- How large is the capacity factor or the annual production of a production method in Finland?\n\nYou can also choose your own question, as long as it is answered with a number and two publications can be found on it.\n\n**Find two publications.** Find two publications yourself that answer the same question and have different publishers. The publishers can be, for example, a statistics authority, a research institute, an international organisation, a ministry, an energy company or its trade association, an environmental organisation or a news medium. Record a reference for each: author or publisher, title, year of publication, web address and the date on which you read the publication.\n\n**Answer template.** For each source, write a short answer to the following items in your notebook or file. Then write your answers to parts a)–e).\n\n1. Reference\n2. Author, publisher and purpose\n3. Time of publication and period of the data\n4. Figure, quantity and unit\n5. System boundary\n6. Assumptions and uncertainties",
       "parts": [
         {
           "id": "a",
           "kind": "word",
           "points": 3,
-          "text": "State your question and the reference of each source. For each source, tell who made and published it and for what purpose. Assess how the purpose may show in which figures the publication presents and how it presents them.",
+          "text": "State your question, the reference of each source and the figure of each source with its quantity and unit. For each source, tell who made and published it and for what purpose. Assess how the purpose may show in which figures the publication presents and how it presents them.",
           "criteria": [
             {
-              "text": "Both sources have a reference from which the publication can be found: author or publisher, title, year of publication, web address and date of reading.",
+              "text": "Both sources have a reference from which the publication can be found (author or publisher, title, year of publication, web address and date of reading), and the figure of each source has been written with its quantity and unit.",
               "tag": "communication",
               "points": 1
             },
@@ -220,17 +203,12 @@
         {
           "id": "b",
           "kind": "word",
-          "points": 3,
-          "text": "Compare the time of publication of the sources and the period their data comes from. Write down the figure of each source with its quantity and unit. If the units are different, convert the figures to the same unit.",
+          "points": 2,
+          "text": "Compare the time of publication of the sources and the period their data comes from. If the units of the figures are different, convert the figures to the same unit.",
           "criteria": [
             {
               "text": "The time of publication and the period of the data have been given for each source, and the difference between them has been taken into account. If the period is not given, this is stated.",
               "tag": "communication",
-              "points": 1
-            },
-            {
-              "text": "The figure of each source has been written correctly with its quantity and unit.",
-              "tag": "math",
               "points": 1
             },
             {
@@ -292,6 +270,29 @@
             {
               "text": "The conclusion distinguishes the figure presented by the source from one's own interpretation, and it does not claim more than the sources support.",
               "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "kind": "word",
+          "points": 3,
+          "text": "Use the figure of each source in a calculation. A household's electricity consumption is $3000\\,\\text{kWh}$ per year (an example value). Calculate the household's annual emission with the figure of each source, assuming that the electricity is produced entirely with the production method you chose. As a reference value you can use the lifecycle emission factor of coal, $820\\,\\text{g/kWh}$ (IPCC AR5, 2014). How much does the difference between the sources change the result, and would it change your conclusion? If the figure of your question is not an emission factor, calculate a result in which the figure is multiplied by energy or consumption, and say what it describes.",
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "The formula ($m = e \\cdot E$ or similar) has been chosen and solved before substituting, and the units of the figure and the energy have been converted to match."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "The result has been calculated with each figure, with units, and the difference between the results has been given."
+            },
+            {
+              "text": "Assesses how large the difference is compared with the result, a reference value or the source's own range (or states that the source gives no uncertainty), and concludes whether the difference changes the conclusion.",
+              "tag": "experiment",
               "points": 1
             }
           ]

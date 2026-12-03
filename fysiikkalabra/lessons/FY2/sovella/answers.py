@@ -57,11 +57,11 @@ P_import_no_bio = P_peak - hydro[0] - calm * n_w * wind[0]
 cut_bio2 = 1 - m_bio_all / m_coal
 P_gap_calm = P_peak - P_calm
 
-out = {"fy2-s1-a": N, "fy2-s1-E1": round(E1, 3), "fy2-s1-N-exact": round(N_exact, 2),
-       "fy2-s1-b-coal": round(m_coal), "fy2-s1-b-gas": round(m_gas), "fy2-s1-b-wind": round(m_wind),
-       "fy2-s1-b-cutgas": round(100 * cut_gas, 1), "fy2-s1-b-cutwind": round(100 * cut_wind, 1), "fy2-s1-m-coal": round(m_coal), "fy2-s1-m-wind": round(m_wind),
+out = {"fy2-s1-a-n": N, "fy2-s1-E1": round(E1, 3), "fy2-s1-N-exact": round(N_exact, 2),
+       "fy2-s1-a-coal": round(m_coal), "fy2-s1-a-gas": round(m_gas), "fy2-s1-a-wind": round(m_wind),
+       "fy2-s1-a-cutgas": round(100 * cut_gas, 1), "fy2-s1-a-cutwind": round(100 * cut_wind, 1), "fy2-s1-m-coal": round(m_coal), "fy2-s1-m-wind": round(m_wind),
        "fy2-s1-cut-gas": round(cut_gas, 3), "fy2-s1-cut-wind": round(cut_wind, 3),
-       "fy2-s1-c": round(P_farm_winter, 1), "fy2-s1-E-farm": round(E_farm, 1), "fy2-s1-E-farm-winter": round(share_winter["wind"] * E_farm, 1),
+       "fy2-s1-b": round(P_farm_winter, 1), "fy2-s1-E-farm": round(E_farm, 1), "fy2-s1-E-farm-winter": round(share_winter["wind"] * E_farm, 1),
        "fy2-s1-E-city-winter": round(share_winter["city"] * E_city, 1), "fy2-s1-P-city-winter": round(P_city_winter, 1), "fy2-s1-P-calm": round(P_calm, 1),
        "fy2-s1-E-solarpark": round(E_sp, 3), "fy2-s1-N-solar": N_sp, "fy2-s1-E-solar-winter": round(share_winter["solar"] * N_sp * E_sp, 1),
        "fy2-s1-P-solar-winter": round(P_solar_winter, 1),
@@ -69,4 +69,10 @@ out = {"fy2-s1-a": N, "fy2-s1-E1": round(E1, 3), "fy2-s1-N-exact": round(N_exact
        "fy2-s1-m-mix": round(m_mix), "fy2-s1-cut-mix": round(cut_mix, 3), "fy2-s1-P-local": round(P_peak_local, 1), "fy2-s1-P-import": round(P_import, 1),
        "fy2-s1-E-nuc": round(E_nuc, 1), "fy2-s1-E-bio1": round(E_bio1, 1), "fy2-s1-E-gas1": round(E_gas1, 1),
        "fy2-s1-m-bio-all": round(m_bio_all), "fy2-s1-m-nuc-all": round(m_nuc_all), "fy2-s1-k-bio2": round(k_bio2, 3), "fy2-s1-P-avg": round(P_avg, 1), "fy2-s1-P-farm-avg": round(P_farm_avg, 1), "fy2-s1-m-parts": [round(x) for x in m_parts], "fy2-s1-fuel-ratio": round(fuel_ratio, 3), "fy2-s1-bio-share": round(bio_share, 3), "fy2-s1-P-import-no-bio": round(P_import_no_bio, 1), "fy2-s1-cut-bio2": round(cut_bio2, 3), "fy2-s1-P-gap-calm": round(P_gap_calm, 1)}
+# fy2-s2 e) a household of 3000 kWh with the example sources of the model answer (11 and 0 g/kWh) and coal 820 g/kWh
+E_hh = 3000.0                                   # kWh per year (example)
+m1_kg = 11 * E_hh / 1000; m2_kg = 0 * E_hh / 1000; m_coal_kg = e["coal"] * E_hh / 1000
+out.update({"fy2-s2-e-m1": round(m1_kg), "fy2-s2-e-m2": round(m2_kg), "fy2-s2-e-m-coal": round(m_coal_kg),
+            "fy2-s2-e-share": round(100 * (m1_kg - m2_kg) / m_coal_kg, 1),
+            "fy2-s2-e-range": [round(7 * E_hh / 1000), round(56 * E_hh / 1000)]})
 print(json.dumps(out))

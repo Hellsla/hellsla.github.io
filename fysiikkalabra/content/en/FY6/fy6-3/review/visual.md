@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 699bfeab4b326ba5
+CONTENT-HASH: eac11b79972aab83
 
 ## Blocking
 - none
@@ -7,8 +7,12 @@ CONTENT-HASH: 699bfeab4b326ba5
 ## Polish
 - none
 
-## Vanhan sisällön löydökset
-(none)
-
 ## Checked
-batch delta review: the site/ build and the shots do not yet contain the new boxes, so I rendered the 3 new Pysähdy boxes (stopthink.py markup, site.css, KaTeX, answers open) at 360 px myself and opened the captures; no overflow, no KaTeX errors; language and units (LaTeX, thin space, \cdot, colon) read.
+- Delta round 2 (teacher-figure, wording): inquiry.json feedback "light and internal energy of the filament, not current" reads naturally; the change is wording only, with no numbers or symbols touched.
+- Captures opened: fy6-3-top-390 and fy6-3-intro-1280 (hero toaster illustration, opening layout), fy6-3-fig-1-390 (hero), fy6-3-fig-2-390 (circuit diagram), fy6-3-fig-3-390 (micro figure, room temperature vs hot wire), fy6-3-fig-row-1280 (circuit figure beside its paragraph).
+- The hero and micro pictures were judged as the teacher-approved figures. The labels are LaTeX, the figures are legible at 390 px, nothing is clipped, and the electron arrow (blue) and current arrow (violet) are distinct. The figures sit beside their paragraphs.
+- The lesson.md diff shows only the figure-approval header, with no text change.
+- Did not open the sim or exercise captures: the diff does not touch them.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

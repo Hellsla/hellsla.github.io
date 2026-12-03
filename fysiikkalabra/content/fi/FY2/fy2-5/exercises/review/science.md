@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: da86523c46c3ef3e
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,typography,wording from 5ca23e469a626f1f base 5b3ca4f
+CONTENT-HASH: c072a330d11f9aa6
 
 ## Blocking
 
 ## Polish
-- solutions.md L3-01, L2-05 Kaava/Sijoitus — the Kaava ends with $\Delta m = E(1/H_1 - 1/H_2)$ but the Sijoitus computes the two masses and subtracts them; it is right, and the aligned rows now show every quantity, but substituting into the derived form would follow "substitute into the last symbolic form" exactly (C).
-- Earlier items outside this delta (L2-08 104 MJ figures, L1-06 distractor, L2-09 axis wording) are still open.
+- Earlier open items outside this delta (L2-08 104 MJ figures, L1-06 distractor, L2-09 axis wording, L3-01/L2-05 substitution into the derived form) are unchanged.
 
 ## Checked
-- Hash da86523c46c3ef3e at the start and the end; diff judged against base 5b3ca4f (the version passed as 5ca23e469a626f1f), round-1 changes and the round-2 fixes.
-- L2-09 Kaava (my round-1 Blocking item): "energian säilyminen" is gone; it now reads "$E = Hm$ kummallekin polttoaineelle ja energioiden on oltava yhtä suuret, $E_\text{p} = E_\text{b}$", the task's condition, as asked; $m_\text{p} = H_\text{b}m_\text{b}/H_\text{p} = 34{,}4\,\text{kg}$.
-- L2-05 and L3-01 Sijoitus are now aligned rows each starting with its quantity ($m_{40}$, $m_{20}$, $\Delta m$; $m_\text{puu}$, $m_\text{öljy}$, $\Delta m$); same numbers and units as before.
-- Every other rewritten Kaava starts from $\eta = E_\text{hyöty}/E_\text{sisään}$, $E = Hm$, $E = em$, $P = E/t$ and combines symbolically before substitution; each combination is algebraically right. L2-01 keeps the food-label meaning (energy available to the body).
-- exercises.json: only the "Esimerkkiaineisto:" marker removed from captions (teacher-approved); data unchanged and realistic.
-- Recomputed in one script with my own formulas: 480 kJ; 578 MJ; 4,47 kg; 5,04 kg; 3,6; 35 MW; 5,63 kg; 18,4 kW; 3313 kg; 937 kg; 34,4 kg: all agree with answers.py and exercises.json within tolerance; no answer, unit or tolerance changed.
+- Hash c072a330d11f9aa6 at the start and the end.
+- Delta only: L3-04 intermediate rows in solutions.md (lines 220, 224) and the answers.py comment.
+- Recomputed in one script: $E_\text{hyöty} = 13\,300 \cdot 3{,}6 = 47\,880\,\text{MJ}$; pellets at 0,85: 3313,49 kg -> 3313,5 kg; at 0,70: 4023,53 kg -> 4023,5 kg; difference 710,03 kg -> 710,0 kg; oil at 0,90 with 40,6 MJ/kg: 1310,3 kg.
+- The previous Blocking item is fixed: the rows now quote the numbers that are subtracted, and 4023,5 − 3313,5 = 710,0 kg is exact.
+- answers.py: only the L3-04 comment changed (4023,5 kg, right); the computed answer (3313 kg -> 3300 kg) unchanged.
+- Answer row (3300 kg, 1300 kg, about 710 kg) unchanged and right; the 2 s.f. reason (0,85 and 17 MJ/kg) holds.
