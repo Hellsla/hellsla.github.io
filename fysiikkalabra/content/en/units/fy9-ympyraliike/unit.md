@@ -169,15 +169,15 @@ Towards the centre of the path, because the acceleration points there and the ne
   <foreignObject x="48" y="1535" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$mg = \gamma Mm/r^2$</div></foreignObject>
   <rect x="40" y="1564" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
   <g transform="translate(86,1568) scale(1.6)">
-  <circle cx="72" cy="98" r="70" fill="#cfe5f5" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="72" cy="52" r="20" fill="#cfe5f5" stroke="#1f2933" stroke-width="2"/>
   <rect x="63" y="20" width="18" height="12" rx="2" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
-  <line x1="72" y1="32" x2="72" y2="45" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M72,52 L68.5,44 L75.5,44 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="80" y="39.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="72" y1="26" x2="72" y2="39" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M72,46 L68.5,38 L75.5,38 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="80" y="33.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <foreignObject x="68" y="1.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
-  <line x1="72" y1="62" x2="72" y2="68" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
-  <foreignObject x="32" y="51.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$M$</div></foreignObject>
-  <foreignObject x="116" y="33.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$r$</div></foreignObject>
+  <line x1="72" y1="52" x2="92" y2="52" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 3"/>
+  <foreignObject x="80" y="54.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$r$</div></foreignObject>
+  <foreignObject x="52" y="55.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$M$</div></foreignObject>
   </g>
   <line x1="14" y1="1831" x2="30" y2="1831" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
   <rect x="30" y="1712" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>

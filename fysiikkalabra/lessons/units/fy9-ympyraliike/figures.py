@@ -249,11 +249,12 @@ def _yl_gravitaatio(f):
 
 
 def _yl_paino(f):
-    f.circle(72, 98, 70, "#cfe5f5", INK, 2)
+    f.circle(72, 52, 20, "#cfe5f5", INK, 2)
     f.rect(63, 20, 18, 12, SAND, "#a97a35", 2, 2)
-    _arr(f, 72, 32, 72, 52); _t(f, 80, 46, r"\overline{G}", FORCE, "start")
-    _t(f, 72, 8, r"m", INK, "middle", 8); f.line(72, 62, 72, 68, MUTED, 1.2)
-    _t(f, 36, 58, r"M", INK, "middle", 8); _t(f, 116, 40, r"r", INK, "start", 8)
+    _arr(f, 72, 26, 72, 46); _t(f, 80, 40, r"\overline{G}", FORCE, "start")
+    _t(f, 72, 8, r"m", INK, "middle", 8)
+    f.line(72, 52, 92, 52, MUTED, 1.2, "3 3"); _t(f, 84, 61, r"r", INK, "middle", 8)
+    _t(f, 56, 62, r"M", INK, "middle", 8)
 
 
 def _yl_satelliitti(f):
