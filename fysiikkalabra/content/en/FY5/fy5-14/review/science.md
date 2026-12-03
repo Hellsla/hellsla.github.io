@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ad98512c55dcfc78
+CONTENT-HASH: cd8498aaade03154
 
 ## Blocking
 
 ## Polish
-- content/en/FY5/fy5-14/lesson.md:464 — "What are the fundamental frequency of the sound and its pitch?" asks for a pitch value, but the answer gives only what pitch depends on. Either ask "What determines its pitch?" or add to the answer "we hear it at the pitch that corresponds to $250\,\text{Hz}$".
 
 ## Checked
-- Scope: only the changed pysahdy block (round 2, work queue 20); the beat and Doppler blocks are unchanged since my PASS.
-- Physics recomputed: 500 = 2·250 and 750 = 3·250, a harmonic series with f_1 = 250 Hz, which is both the lowest peak and the peak spacing.
-- "The other peaks are its multiples, the overtones" and "pitch is determined by the fundamental" match the harmonic-series paragraph just above and the glossary.
-- "The lowest peak" is said for this data and is consistent with the FFT section's "usually also the lowest peak" (C).
-- Answerable from the paragraph just read; spectra and peaks were met earlier in the Tutki activity.
-- Nothing given away: the Tutki spectrum task (200 Hz series) comes before Teoria and uses other numbers. No 250 Hz spectrum task appears in the exit ticket or the exercises.
-- Deterministic layout checks at 360 px and the other widths are ok (packet).
-
-## Vanhan sisällön löydökset
-- none
+- Scope: the diff only. It changes the wording of the "Make an FFT graph yourself" explain prompt and its first criterion, from "the next three peaks" / "at least three other peaks" to "the other visible peaks (up to three)". The figures and pictures are teacher-approved carries and were not judged.
+- Physics: the change fixes an inconsistency. A tuning fork's spectrum has one clear peak, which the model answer and the sample data both say, so "at least three other peaks" could not be met for the fork. The new wording fits both sounds.
+- Sample data recomputed: 440, 880, 1320 and 1760 Hz are 1 to 4 times 440 Hz, so the singing has three visible overtones and "up to three" matches. A sampling rate of 20 000 samples/s is at least twice 1760 Hz. The resolution is 1/0.1 s = 10 Hz, which matches the model answer.
+- Criterion and prompt now ask the same thing. The other two criteria (multiples checked by calculation, timbre from the strengths of the overtones) are unchanged and still match the model answer.
+- Previous polish item (lesson.md:464) is not part of this diff and is not repeated.
+- Hash: cd8498aaade03154 (--lang en) at the start and at the end.

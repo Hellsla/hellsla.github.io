@@ -13,7 +13,8 @@ Every built page that has a `.fig-row.side`, at 1280 and 1920 px with every box 
   - the text of a side-by-side unit starts at the unit's top (never centred), the paragraphs it took in (.fig-more) stand
     under its text in the same column, and the figure is in the right column (work queue 8e, 11 U3, 2026-11-25);
   - two small tables (.tbl-pair) on a wide screen stand side by side and neither is wider than its half.
-Usage: python scripts/test_fig_row.py [page-id ...]"""
+Usage: python scripts/test_fig_row.py [--shard i/n] [page-id ...]
+--shard i/n takes every n-th page of the sorted list, starting from the i-th (CI's jobs: each page in exactly one)."""
 import pathlib, sys
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -21,9 +22,15 @@ from _browser import launch
 from playwright.sync_api import sync_playwright
 
 SITE = HERE.parent / "site"
-only = set(sys.argv[1:])
+args = sys.argv[1:]
+shard = "0/1"
+if "--shard" in args:
+    k = args.index("--shard"); shard = args[k + 1]; del args[k:k + 2]
+si, sn = (int(x) for x in shard.split("/"))
+if not 0 <= si < sn: sys.exit(f"--shard {shard}: not i/n with 0 <= i < n")
+only = set(args)
 pages = [p for p in sorted(SITE.glob("*.html")) + sorted(SITE.glob("*/*.html"))
-         if "-" in p.stem and (not only or p.stem in only) and ("fig-row side" in p.read_text(encoding="utf-8") or "tbl-pair" in p.read_text(encoding="utf-8"))]
+         if "-" in p.stem and (not only or p.stem in only) and ("fig-row side" in p.read_text(encoding="utf-8") or "tbl-pair" in p.read_text(encoding="utf-8"))][si::sn]
 
 JS = """() => {
   const out = [];
@@ -70,5 +77,5 @@ with sync_playwright() as pw:
                 print(f"FAIL {tag}", flush=True)
                 for x in found: print("  " + x, flush=True)
     b.close()
-print(f"{'FAIL' if bad else 'ok  '} figure units on {len(pages)} pages at 1280 and 1920 px" + (f", {bad} failing" if bad else ""))
+print(f"{'FAIL' if bad else 'ok  '} figure units on {len(pages)} pages (shard {shard}) at 1280 and 1920 px" + (f", {bad} failing" if bad else ""))
 sys.exit(1 if bad else 0)
