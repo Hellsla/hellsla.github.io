@@ -71,6 +71,11 @@ body:has(main.home){--blob:clamp(26rem,14rem + 48vw,68rem);
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -60 1120 1020'%3E%3Cpath transform='matrix(1 0 0 -1 0 900)' fill='%23dde8d4' d='M54 880V760C54 669 75 590 118 523C160 459 220 410 296 377C423 323 521 355 625 400C685 426 741 447 782 438C821 430 840 396 842 334L846 282C849 188 885 108 958 54L1000 24V880H54Z'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -60 1120 1020'%3E%3Cpath transform='matrix(-1 0 0 1 1000 0)' fill='%23dde8d4' fill-opacity='.6' d='M54 880V760C54 669 75 590 118 523C160 459 220 410 296 377C423 323 521 355 625 400C685 426 741 447 782 438C821 430 840 396 842 334L846 282C849 188 885 108 958 54L1000 24V880H54Z'/%3E%3C/svg%3E"),radial-gradient(circle at 18% 8%,rgba(26,77,46,.06),transparent 32rem),radial-gradient(circle at 90% 0,rgba(26,77,46,.04),transparent 28rem);
   background-size:var(--blob) auto,calc(var(--blob) * .5) auto,auto,auto;
   background-position:right calc(var(--blob) * -.12) top calc(var(--blob) * -.2),left calc(var(--blob) * -.06) bottom calc(var(--blob) * -.1),0 0,0 0}
+/* the background shape never ends in a straight line (teacher 2026-12-02, "the left side blob looks weird on a large screen"): the
+   bottom left shape is anchored to the bottom of the body, so on a page shorter than the window its flat lower edge showed
+   as a horizontal line half way down the screen. The body is at least as tall as the window, so that edge stays below the
+   window at every width and height. Background and height only: no content, text or motion changes. */
+body:has(main.home),body:has(main.about-page){min-height:100vh;min-height:100dvh}
 a{color:var(--accent-deep);text-underline-offset:.18em}
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
 .page{width:min(80rem,calc(100% - 32px));margin:0 auto;padding:18px 0 40px}
@@ -254,7 +259,7 @@ main.study-page{max-width:60rem}
 .study-sec{margin-top:var(--stage-space);padding-top:1.1rem;border-top:2px solid var(--ink)}
 .study-sec>h2{margin:0 0 .5rem;font:600 clamp(1.5rem,1.3rem + .6vw,1.75rem)/1.2 var(--serif);letter-spacing:-.01em}
 .study-sec>.section-lead{max-width:var(--measure);font-size:var(--fs-body);margin:0 0 1.2rem}
-.study-page h3{margin:0 0 .3rem;font:700 var(--fs-h3)/1.3 var(--sans)}
+.study-page :is(h3,h4){margin:0 0 .3rem;font:700 var(--fs-h3)/1.3 var(--sans)}
 .study-page li p,.study-page .study-two p{margin:0;color:var(--ink-2)}
 .study-icon{width:28px;height:28px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;color:var(--accent-deep)}
 /* 1 the path */
@@ -269,7 +274,6 @@ main.study-page{max-width:60rem}
 .path-loop{display:flex;gap:.9rem;align-items:flex-start;margin:1.1rem 0 0;padding:.95rem 1.1rem;background:var(--accent-soft);border:1.5px solid var(--accent);border-radius:var(--card-radius)}
 .path-loop h3{margin:0 0 .2rem}
 .path-loop p{max-width:var(--measure);font-size:var(--fs-ui);line-height:1.45}
-.path-core{max-width:var(--measure);margin:1rem 0 0;font-size:var(--fs-ui);color:var(--ink-2)}
 @container content (min-width:40rem){
   .study-path{grid-template-columns:repeat(3,minmax(0,1fr))}
   .study-path>li:nth-child(odd)::after{content:none}
@@ -280,10 +284,21 @@ main.study-page{max-width:60rem}
 .study-tips{list-style:none;margin:.4rem 0 0;padding:0;display:grid;grid-template-columns:1fr;column-gap:2rem}
 .study-tips>li{display:flex;gap:.9rem;align-items:flex-start;margin:0;padding:1rem 0;border-bottom:1px solid var(--line)}
 .study-tips .study-icon{margin-top:.1rem}
-.study-sub{margin:1.9rem 0 .2rem}
+/* a group of tips (When you are stuck, If you use AI; teacher 2026-12-02): a card of its own with a clear gap above, its heading a
+   level above the items (h3 over h4), larger and in the serif like a section heading; a <details>, open on a wide window,
+   closed on a phone (build.py STUDY_GROUPS_JS) so the headings come first */
+.study-group{margin-top:2.5rem;padding:0 1.1rem;background:var(--surface);border:1.5px solid var(--ink-2);border-radius:var(--card-radius)}
+.study-group>summary{min-height:56px;padding:.4rem 0}
+.study-group>summary::before{font-size:1.1rem;width:1.4em}
+.study-page .study-group>summary>.study-sub{margin:0;font:600 clamp(1.375rem,1.2rem + .5vw,1.625rem)/1.25 var(--serif);letter-spacing:-.01em}
+.study-group>summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:var(--inner-radius)}
+.study-group>.study-tips{margin:0;border-top:1px solid var(--line)}
+.study-group .study-tips>li:nth-last-child(-n+1){border-bottom:0}
+@container content (min-width:40rem){.study-group .study-tips>li:nth-last-child(2):nth-child(odd){border-bottom:0}}
 @container content (min-width:40rem){.study-tips{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* 3 feedback and self-assessment */
 .study-two{display:grid;grid-template-columns:1fr;gap:1.6rem 2.5rem;margin-top:.4rem}
+.study-sec>h2+.study-two{margin-top:1.1rem}   /* the section's lead line is gone (2026-12-02): the two columns keep the gap it gave */
 .study-two>div{min-width:0}
 .study-two ul{margin:.3rem 0 0;padding-left:1.25rem;color:var(--ink-2)}
 .study-two li{margin:.3rem 0}
@@ -695,6 +710,7 @@ form.check output[data-state=close]{color:#7a5a00;font-weight:600}form.check out
 .pad-note{margin:.3rem 0 0;font-size:var(--fs-ui);color:var(--ink-2)}
 .pad-save{margin:.3rem 0 0;font-size:var(--fs-ui);min-height:1.3em;color:var(--ink-2)}.pad-save[data-state=ok]{color:var(--accent-deep)}.pad-save[data-state=no]{color:#8a3b1a;font-weight:600}
 .pad-saved{margin:.4rem 0 0}.pad-saved>summary{font:600 var(--fs-ui) var(--sans);color:var(--accent-deep)}.pad-saved .pad-tools{margin-top:.3rem}
+article .palautus-btn .dl-ic{width:20px;height:20px;max-width:none;padding:0;border:0;border-radius:0;background:none;flex:none;vertical-align:-4px;margin-right:.4rem}   /* an icon, not a figure (article svg) */
 /* Submission trial (palautus.js, FY3-1): "Lataa kaikki ratkaisut" at the top of Tehtävät */
 .palautus{margin:0 0 1.2rem}.palautus .palautus-btn{margin:0 0 .3rem}.palautus:not(:has(.palautus-btn)):has(.palautus-status:empty){display:none}.split-head>.palautus-btn{margin:.6rem 0 0}.split-head:has(>.palautus-btn)>h2{flex-basis:100%}.palautus-link{display:inline-flex;align-items:center;text-decoration:none}
 .return-course h2{margin:1.6rem 0 .6rem}.return-course.is-empty h2{color:var(--ink-2)}.return-forms{display:flex;flex-wrap:wrap;gap:.75rem;margin:0 0 1rem}.return-forms .return-none{display:inline-flex;align-items:center;min-height:48px;padding:0 1.5rem;border-radius:999px;background:var(--line-2);color:var(--ink-2);font:600 1rem var(--sans)}
@@ -1096,7 +1112,12 @@ nav.chapter-nav .name{font-size:var(--fs-inner, 1rem);color:var(--ink)}
 nav.chapter-nav a:hover{border-color:var(--accent);background:var(--accent-soft)}
 nav.chapter-nav a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (max-width:40rem){nav.chapter-nav{grid-template-columns:1fr}nav.chapter-nav a.next{grid-column:1;text-align:left}}
-nav.chapter-nav a.prev .dir::before{content:"← "}nav.chapter-nav a.next .dir::after{content:" →"}
+nav.chapter-nav a.prev.up .dir::before{content:"← "}nav.chapter-nav a.next.up .dir::after{content:" →"}
+/* work queue 40.4: an arrow and the chapter's name; "Edellinen luku" / "Seuraava luku" stay as the link's name for a screen reader */
+nav.chapter-nav a:not(.up) .dir{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+nav.chapter-nav a.prev:not(.up) .name::before{content:"←  ";content:"←"/"";margin-right:.5em;font-weight:700;color:var(--accent-deep)}
+nav.chapter-nav a.next:not(.up) .name::after{content:"  →";content:"→"/"";margin-left:.5em;font-weight:700;color:var(--accent-deep)}
+nav.chapter-nav a{position:relative;justify-content:center}
 /* after a wrong answer in Tarkista osaamisesi: where to practise, as a suggestion (inquiry.py, teacher 2026-10-29) */
 .practice-hint{display:none;margin:.6rem 0 0;padding:.55rem .8rem;border-radius:var(--inner-radius);background:var(--bg-tint);font-size:var(--fs-inner);line-height:1.5}
 fieldset.choice[data-state="no"] .practice-hint,.numeric:has(output[data-state="no"]) .practice-hint{display:block}
@@ -1521,7 +1542,7 @@ ul.choices.mc label.mc-wrong{border:2px solid #b4532a;background:#fbf1ea}ul.choi
    task and the solution editor. From 1100 px they stand side by side and each scrolls on its own (the task at most
    44rem wide, so its lines stay readable); below that they stand under each other and the dialog scrolls. */
 .ex-big{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;padding:0;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:1.05rem;color:var(--accent-deep);cursor:pointer}   /* the icon alone, 40 px (teacher 2026-11-06) */
-.ex-head:has(>.ex-big){position:relative;padding-right:3rem}.ex-head>.ex-big{position:absolute;top:0;right:0}   /* at the right end of the number row, never on a row of its own */
+.ex-head:has(>.ex-big){position:relative;padding-right:3rem;min-height:40px}.ex-head>.ex-big{position:absolute;top:0;right:0}   /* at the right end of the number row, never on a row of its own; the row is as tall as the icon (40 px), so the icon never reaches the task's first line (audits FY1, FY6, FY7, work queue 0a2) */
 .ex-big::before{content:"";width:.85em;height:.85em;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5'/%3E%3C/svg%3E") center/contain no-repeat}
 .ex-big:hover{background:var(--accent-soft);border-color:var(--accent-deep)}
 dialog.ex-focus{box-sizing:border-box;position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink);overflow:hidden;font-size:var(--fs-body);line-height:var(--lh)}
@@ -1542,7 +1563,7 @@ html.ex-focus-on{overflow:hidden}
 .ex-focus-task>li{margin:0;padding:0}
 .ex-focus-task .ex-big,.ex-focus-task .pad-open{display:none}   /* already big; the editor is always open here */
 .ex-focus-task>.practice-task{margin:0;max-width:none}
-.practice-task>:is(h2,h3):has(>.ex-big){position:relative;padding-right:3rem;flex-wrap:wrap}.practice-task>:is(h2,h3)>.ex-big{position:absolute;top:50%;right:0;margin:-20px 0 0}   /* at the right end of the task's heading */
+.practice-task>:is(h2,h3):has(>.ex-big){position:relative;padding-right:3rem;flex-wrap:wrap;min-height:40px}.practice-task>:is(h2,h3)>.ex-big{position:absolute;top:50%;right:0;margin:-20px 0 0}   /* at the right end of the task's heading */
 .ex-focus-body.no-pad>.ex-focus-pad{display:none}
 .ex-focus-pad{max-width:44rem;margin:1rem auto 0;padding-top:1rem;border-top:1px solid var(--line)}
 .ex-focus-pad .pad{margin:0}.pad>.pad-head{margin:0 0 .5rem}
@@ -1582,19 +1603,21 @@ html #exercises .ex-focus .pad .rich-text-editor-toolbar-root>div,html.tasks-spl
    the chosen one takes the full colour and a tick, so the colour is never the only sign. Text on the full colour
    (--sa-on) and on the tints is at least 4.5:1 (WCAG AA); the site has one theme. On a phone the chips wrap two to a
    row and "Ei vielä" stays apart; from 40rem all five sit on one row. */
-.sa-opts{clear:both;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;max-width:44rem}
-.sa-opt{position:relative;display:flex;min-height:40px;cursor:pointer}
-.sa-opt[data-level=x]{grid-column:1/-1;justify-self:start}
+.sa-opts{clear:both;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;max-width:44rem}
+.sa-opt{position:relative;display:flex;min-height:44px;cursor:pointer}
+.sa-short{display:none}
 .sa-opt input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer;z-index:1}
-.sa-sw{flex:1;display:flex;align-items:center;justify-content:center;gap:.3em;padding:.3rem .55rem;text-align:center;background:color-mix(in srgb,var(--sa) 16%,#fff);color:var(--ink);border:1.5px solid var(--sa);border-radius:10px;font:600 var(--fs-ui)/1.2 var(--sans);transition:background-color .15s,color .15s}
-.sa-opt[data-level=x] .sa-sw{border-color:var(--ink-2);border-radius:999px;padding:0 .9rem;white-space:nowrap}
+.sa-sw{flex:1;display:flex;align-items:center;justify-content:center;gap:.3em;padding:.3rem 0;text-align:center;background:color-mix(in srgb,var(--sa) 16%,#fff);color:var(--ink);border:1.5px solid var(--sa);border-radius:10px;font:600 var(--fs-ui)/1.2 var(--sans);transition:background-color .15s,color .15s}
+.sa-opt[data-level=x] .sa-sw{border-color:var(--ink-2)}
 .sa-opt:hover .sa-sw{background:color-mix(in srgb,var(--sa) 30%,#fff)}
 .sa-opt input:checked+.sa-sw{background:var(--sa);border-color:var(--sa);color:var(--sa-on)}
 .sa-opt input:checked+.sa-sw::before{content:"\2713";font-weight:700}
 .sa-opt input:focus-visible+.sa-sw{outline:3px solid var(--accent);outline-offset:3px}
 .sa-opt .sa-text{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media (min-width:40rem){.sa-opts{display:flex;flex-wrap:nowrap;gap:5px}.sa-opt{flex:1 1 auto}.sa-opt[data-level=x]{flex:0 0 auto}.sa-sw{padding:.3rem .45rem;white-space:nowrap}}
+@media (min-width:40rem){.sa-opts{display:flex;flex-wrap:nowrap;gap:5px}.sa-opt{flex:1 1 auto;min-height:40px}.sa-opt[data-level=x]{flex:0 0 auto}.sa-opt[data-level=x] .sa-sw{border-radius:999px;padding:0 .9rem;white-space:nowrap}.sa-short{display:inline}.sa-sw{padding:.3rem .45rem;white-space:nowrap}}
 .sa-desc{margin:.3rem 0 0;font-size:var(--fs-inner);color:var(--ink-2);min-height:1.5em}
+/* work queue 40.4: on a phone the five levels are one coloured row; the chosen level's name stands over its sentence */
+@media (max-width:39.999rem){.sa-desc[data-short]::before{content:attr(data-short);display:block;font-weight:700;color:var(--ink)}}
 .sa-lead{margin:.2rem 0 .4rem;color:var(--ink-2)}
 .sa-n{font-weight:700;margin-right:.15em}
 
@@ -2511,7 +2534,17 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 .koetila button:focus-visible,.kt-bar button:focus-visible{outline:3px solid var(--accent-deep);outline-offset:2px}
 .kt-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;padding:.55rem max(1rem,env(safe-area-inset-left));padding-bottom:max(.55rem,env(safe-area-inset-bottom));background:var(--surface);border-top:2px solid var(--accent-deep)}
 .kt-time{margin-right:auto;font:700 1.15rem var(--sans);font-variant-numeric:tabular-nums}
-.kt-on body{padding-bottom:5.5rem}
+.kt-on body{padding-bottom:calc(var(--kt-h,5.5rem) + 1rem)}
+/* 40.5: while the exam runs the breadcrumb and the Kuuntele bar are out of the way; the task numbers sit in the bottom bar (a phone: their own row above
+   the clock, scrolling sideways; from 700 px beside the clock) */
+.kt-on .crumbs,.kt-on .toc-tools,.kt-on .ra-ui{display:none!important}
+.kt-nums{order:-1;flex:1 1 100%;display:flex;gap:.4rem;overflow-x:auto;padding:.15rem .15rem .25rem;scrollbar-width:thin}
+.kt-n{flex:none;min-width:40px;min-height:40px;display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--ink-2);border-radius:999px;color:var(--ink);font:700 var(--fs-ui) var(--sans);font-variant-numeric:tabular-nums;text-decoration:none}
+.kt-n.is-answered{background:var(--accent-deep);border-color:var(--accent-deep);color:#fff}
+.kt-n[aria-current]{outline:3px solid var(--accent-deep);outline-offset:2px}
+.kt-n:focus-visible{outline:3px solid var(--accent-deep);outline-offset:2px}
+.kt-pause{display:inline-flex;align-items:center;justify-content:center;min-width:44px;padding:0}
+@media (min-width:700px){.kt-nums{order:0;flex:1 1 auto;margin:0 .4rem}.kt-time{margin-right:0}}
 .kt-nostore{margin:1rem 0}
 .kt-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.3rem 0 .8rem}
 .kt-current{outline:2px solid var(--accent-deep);outline-offset:3px}

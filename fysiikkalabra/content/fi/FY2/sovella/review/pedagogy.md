@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 83530c0cd8777982
-Mode: full review (round 1; this round only the Kaava steps were rewritten)
+CONTENT-HASH: a9a37e8c2f306c06
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- fy2-s1 e) model answer: the line "Biomassan osuus energiasta on vain noin 11 %." stands alone after the counter-argument; fold it into the "Muut perusteet" paragraph.
-- fy2-s1 e) "Vahvin vastaperuste" is one long two-clause sentence; split into the counter-argument and its consequence.
-- fy2-s2: the model answer uses an invented source 2 (marked as invented, good); a real second source would be a better example for students.
+- fy2-s1 a) bundles three asks (turbine count, three emissions, two percentages) in one part; it is dense but each has its own criterion, so acceptable.
+- fy2-s2 e) offers an alternative path for questions whose figure is not an emission factor; the criteria cover it, but a student on such a question gets less guidance than the model answer shows.
+- Total workload is 32 points over two tasks; sources for s2 take real search time. Fitting for a module-end 1 op course, but keep it a two-lesson task.
+
 
 ## Checked
-- Kaava steps now start from the basic principle: a) P = kP_n, then E_1 = Pt, E = NE_1, then N; b) e = m/E before m = eE and the percentage derived symbolically; c) E = Pt before the winter shares; each is solved in symbols before substitution. No step opens with a combined formula.
-- Tasks unchanged and still demand independent application: s1 is an unfamiliar authentic decision with data tables, five connected parts of rising demand (3, 3, 4, 3, 5 p), no part names the model; s2 has the student find two sources and judge comparability, with the template given but no formula named.
-- Rubrics are specific and fair; e) awards points for reasoning, not for the chosen method, and "Hyväksytään myös" lists genuinely different valid recommendations.
-- Common mistakes are real (nominal power without capacity factor, rounding down, GWh not converted, energy/power confusion, "päästötön").
-- Workload fits a 1 op course; variety: computation and decision versus source evaluation.
-- Scope: stays within FY2 (no chain efficiencies, no energy-balance model).
+- Both tasks demand independent application in an authentic or invented-and-labelled situation (source_note names IPCC AR5 factors as real, rest as example values). The text names no formula; the capacity factor k is defined, not the model E = k P t.
+- s1 parts rise in demand: calculation (a), seasonal data and energy vs power (b), peak power from the table (c), written recommendation with counter-argument and assumptions (d). Energy vs power confusion is the real transfer test; the data supports it (58 vs 55 MW average, 7 MW in calm).
+- Rubrics are fair and specific: points for reasoning, not for the chosen production method; "Hyväksytään myös" lists genuinely different valid answers; no points for irrelevant things. Biomass factor caveat is honest.
+- s2 gives a structured template, lets students choose the question, accepts "not comparable" as a conclusion, and avoids rejecting a source by publisher; the invented source 2 is labelled as invented.
+- Solutions follow the seven steps with symbolic-first chains, reasonableness checks and learnable explanations; common mistakes are real (rounding down 27.1, nominal power, GWh/kWh, energy vs power, "päästötön").
+- Variety: calculation and data modelling vs source criticism. Scope: no FY3 content (no work, Q = cmΔT, chain efficiency).
+- practice.py check OK; hash matches the packet.
