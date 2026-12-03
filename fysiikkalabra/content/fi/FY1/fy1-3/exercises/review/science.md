@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0bd5a3e23723e764
+CONTENT-HASH: a36991c6e4d21630
 
 ## Blocking
 
 ## Polish
-- content/fi/FY1/fy1-3/exercises/exercises.json L3-01 — the tolerance 0.17 is wide. It is there so that the stated "−2 %" is accepted, but it also accepts −1,5 %. This is acceptable as it stands. Fix if you like: keep 0.17, or tighten it and drop the "−2 % kelpaa" sentence.
+- content/fi/FY1/fy1-3/exercises/exercises.json:333 — The relative tolerance 0.3 accepts −1,20 % … −2,23 %. Accepting "−2 %" needs only |−2 − (−1,714)| / 1,714 = 0,167, so 0.17 was enough. No common mistake falls in the wider band: a sign error gives +1,7 % and dividing by a delay gives about 33 %. The reading as denominator gives −1,744 %, which is accepted either way. So 0.3 is harmless, only looser than needed. Fix if you like: set it to 0.17 or 0.2.
 
 ## Checked
-- The previous Blocking item on L2-08 is fixed. The feedback (exercises.json:313) and the model answer (solutions.md:223) now use the full ranges and call them "vaihteluväli". From the table the ranges are 14,5 − 14,1 = 0,4 s and 14,5 − 14,2 = 0,3 s, and 0,3 / 0,06 = 5,0, so "vähintään viisinkertainen" is exact. The means are 14,30 s and 14,36 s.
-- The previous Polish items are done. "Tämä ei kuitenkaan todista" fixes the pronoun. The L3-01 rounding sentence now gives a reason.
-- L2-08: the new prompt sentence asks the student to compare the difference with the scatter within each series. Exactly one option is still correct. The reworded distractor feedback on 14,300 s is still right.
-- I recomputed everything in one script, and my values match answers.py and exercises.json:
-  - L3-01: Δt_sys = τ₂ − τ₁ = −0,06 s, t_oikea = 3,44 − (−0,06) = 3,50 s, ε = −1,714 %. The sign is right. The reading as the denominator gives −1,744 %, which is also accepted.
-  - L3-03: the unit conversions 80,5 mm = 8,05 cm and 0,0809 m = 8,09 cm are right. The mean is 8,06 cm, so Δx_sys = 0,06 cm. In part b) the half-range is 0,025 cm, so "noin kaksi kertaa" holds.
-  - L3-06: t = 730 km / c = 2,435 ms, 60 ns / t = 0,002464 %, and c · 60 ns = 18 m.
-- L2-09 was renamed to L3-06 everywhere: exercises.json, solutions.md and answers.py. No reference to L2-09 is left. The level counts are 9/8/6, above the minimums 5/4/3.
-- The solutions of L3-01 and L3-03 are complete. Each solves symbolically before substituting (t_oikea = t_lukema − Δt_sys; the half-range formula) and does a real check.
-- The hash was 0bd5a3e23723e764 at the start and at the end.
+- I recomputed from the task text. The start is 0,18 s late and the stop 0,12 s late, so Δt_sys = τ₂ − τ₁ = 0,12 s − 0,18 s = −0,06 s and t_oikea = 3,44 s + 0,06 s = 3,50 s. Then ε = −1,714 %. This matches answers.py:38–39 and the answer −1.714. The alternative denominator gives −1,744 %.
+- Tolerance (relative, virhe.js `rel·|target|`) with 0.3: −2, −1,7 and −1,744 are all accepted. The sign is kept: +1,7 is outside.
+- The new rounding reason in solutions.md (Vastaus) is right. The delays have two decimals, so their difference 0,06 s is known only to about ±0,005 s, which is one significant figure (about 8 %). That limits ε to one figure, −2 %. "Kaksi numeroa, −1,7 %, kelpaa myös" is consistent with the tolerance.
+- The Järkevyys check still holds: 0,06 / 3,5 ≈ 0,017, and the sign is negative because the start delay is larger.
+- Nothing else changed. The physics I passed earlier (L2-08, L3-03, L3-06) is untouched.
+- The hash was a36991c6e4d21630 at the start and at the end.
