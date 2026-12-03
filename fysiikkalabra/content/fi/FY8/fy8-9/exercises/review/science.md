@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b05067dea6428416
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 54537ad9c998f1a3 base 64d4935
+CONTENT-HASH: 328439f3092b5fb2
 
 ## Blocking
 
 ## Polish
-- solutions.md (L2-05, L2-06, L3-02, L3-03) — a display block is followed directly by ", missä …" or ", kun $A_0$ supistuu", so the comma opens a new line on the page. This is layout and language, not physics.
+- solutions.md:246 (L2-05 Vastaus): with the new $\sqrt{72} \approx 8{,}5$, the numbers give $\tfrac{8{,}5}{64} = 13{,}3\,\%$ and $13{,}3\,\% : 1{,}487 \approx 8{,}9\,\%$, which is "noin $\pm 9\,\%$" rather than "$\pm 8\,\%$". It is only an order-of-magnitude estimate, so this is not an error. Fix: write "noin $\pm 9\,\%$" (or "noin $\pm 10\,\%$").
+- solutions.md (L2-05, L2-06, L3-02, L3-03): carried from the previous report. A display block is followed directly by ", missä …", so the comma opens a new line. This is layout, not physics.
 
 ## Checked
-- `git diff a7ec649ae6`: only solutions.md changed (13 Kaava fields). exercises.json, answers.py and figures.py are unchanged, so the answers and tolerances are the ones passed before.
-- I compared every field with whitespace normalised. Nothing changed outside the Kaava fields.
-- L1-03 and L2-01: the derivation goes from $N = N_0e^{-\lambda t}$ with $N = N_0/2$ at $t = T_{1/2}$ to $\lambda T_{1/2} = \ln 2$. It is correct and within the scope note (both forms of the law).
-- L1-08, L2-05, L3-01, L3-02, L2-09: the step from $(\tfrac12)^{t/T}$ to $\ln(X_0/X) = \tfrac{t}{T}\ln 2$ is correct. L2-05 and L2-09 keep the background subtracted ($R$ net, $y - B$).
-- L2-02 $N = AT_{1/2}/\ln 2$ is correct. L2-04: $m = N m_\text{ydin}$ makes $m \propto N$ explicit, which is correct. L2-06 $R(2T_{1/2}) = R_0/4$ is correct.
-- L3-03: the equal initial activities $A_0$ cancel, as before. L3-04: two-time ratio of component 2, correct.
-- L3-05: $\lambda_\text{eff} = \lambda_\text{fys} + \lambda_\text{bio}$ gives $1/T_\text{bio} = 1/T_\text{eff} - 1/T_\text{fys}$. This is correct; the old text had stated it as a difference.
-- The substitutions are unchanged, and each uses the last symbolic form.
-- The hash was b05067dea6428416 at the start and at the end.
+- The diff changes only two sentences in solutions.md. exercises.json, answers.py and the answers are unchanged.
+- L2-05: the change is a correction. The Poisson scatter belongs to the measured count $72$ (gross), not to the net $64$: $\sqrt{72} = 8{,}49$. Taking it relative to the net value $64$ gives $13\,\%$, which is right because the background is subtracted as a fixed mean. The answer is still $T_{1/2} = 320\,\text{s} \cdot \ln 2 / \ln(283/64) = 149{,}2\,\text{s}$.
+- L3-0x (component 2): "pysyy lähes samana" is correct. The third point pair gives $48\,\text{h} \cdot \ln 2 / \ln(55{,}9/32{,}8) = 62{,}4\,\text{h} = 2{,}60\,\text{d}$, against $64{,}4\,\text{h} = 2{,}68\,\text{d}$ from $t = 96$ and $168\,\text{h}$. The old "pysyy samana" overstated the agreement.
+- I recomputed both numbers in one Python call. The hash was 328439f3092b5fb2 at the start and at the end.
