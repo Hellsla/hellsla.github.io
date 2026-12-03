@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 80cf52ab4f30f794
+CONTENT-HASH: 90489ec2f89b07cc
 
 ## Blocking
 (none)
@@ -8,7 +8,9 @@ CONTENT-HASH: 80cf52ab4f30f794
 (none)
 
 ## Checked
-batch delta review, round 3: the level-spacing box was removed and a new 5 → 3 box was added after the photon-energy formulas. Recomputed: E5 = −0,544 eV, E3 = −1,511 eV, ΔE = 0,967 eV, λ = 1240/0,967 = 1,28e3 nm (1282 nm with hc = 1239,84 eV nm). This is the Paschen line in the infrared, consistent with the series table that follows. The box comes after the formulas it uses.
-
-## Vanhan sisällön löydökset
-(none)
+- delta: new display block deriving hc in eV units right after the photon-energy formulas, before the 5 → 3 box (line 131) that uses it; no earlier use of 1240 eV nm in lesson.md.
+- Recomputed: 6,626e-34 J s · 2,998e8 m/s / 1,602e-19 J/eV = 1,2400e-6 eV m = 1240 eV nm; the units J s · m/s / (J/eV) give eV m, and the conversion to eV nm is right.
+- The constants match the ones the paragraph above names (h, c, 1 eV), so the derivation is consistent with the text.
+- The stated condition (energy in eV, wavelength in nm) is the one under which the value applies.
+- The 5 → 3 box still holds: ΔE = 0,967 eV, λ = 1240/0,967 = 1282 nm ≈ 1,28·10³ nm, infrared (Paschen).
+- Teacher-approved figure pictures (hero, absorption, bohr) are carried and not judged here.
