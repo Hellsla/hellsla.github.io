@@ -325,7 +325,7 @@
           "feedback": "A level of $0\\,\\text{dB}$ does not mean zero intensity. Because $\\lg 1 = 0$, the level is $0\\,\\text{dB}$ when $I = I_0 = 1.0 \\cdot 10^{-12}\\,\\text{W/m}^2$. For even weaker sounds the level is negative."
         },
         {
-          "text": "The intensity equals the threshold of hearing, about $1.0 \\cdot 10^{-12}\\,\\text{W/m}^2$, so the sound is only just audible.",
+          "text": "The intensity equals the threshold of hearing, about $1.0 \\cdot 10^{-12}\\,\\text{W/m}^2$, so a sound of about $1000\\,\\text{Hz}$ is only just audible.",
           "correct": true,
           "feedback": "Correct. The threshold of hearing $I_0$ is the reference value of the sound intensity level, and $\\tfrac{I}{I_0} = 1$ gives the level $0\\,\\text{dB}$. It is the weakest sound that a person with normal hearing can distinguish at a frequency of about $1000\\,\\text{Hz}$."
         },

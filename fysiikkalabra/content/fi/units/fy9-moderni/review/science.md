@@ -1,16 +1,30 @@
 VERDICT: PASS
-CONTENT-HASH: 2e764754c22f5030
-
-Delta review, round 2 (work queue 11c): only the `hints` of `sovella/tasks.json`, all 105 hints of the 35 written parts (s1–s9) read, judged against each part's text, rubric, `sovella/solutions.md` and answer. Diff `git diff origin/main -- content/fi/units/fy9-moderni` (review/ ignored). Changes since round 1 re-checked: s1 b h2 and s1 c h2 as display formulas, single-question hint 1s, s9 c h2, s2 c h3, s7 d h3.
+CONTENT-HASH: 130521c173e235d4
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- s4 b, the round 2 change is correct. Rn-222's mean life is $T_{1/2}/\ln 2 = 3{,}82\,\text{d}/0{,}693 \approx 5{,}5\,\text{d}$. Typical ventilation exchanges about $0{,}5$ air volumes per hour, while decay removes about $0{,}0076$ per hour. So ventilation, not decay, sets the steady-state concentration, and the s4 b criteria (inflow through the foundations, only the initial nuclei follow the law) still match the solution.
+- Still open from round 1, none blocking:
+  - s7 a, b, d and its rubric say "laserien polttoaineeseen tuoma energia". Physically, 2,05 MJ is the laser energy delivered to the target; suggested wording: "kohtioon".
+  - teacher.md says "Kaikki aineistot ovat keksittyjä", which is false for s7. It also calls decay and gamma attenuation "sama laki"; they only have the same mathematical form.
+  - Figure `fotonit`: the 60 keV X-ray point sits under the bracket "ytimen tasot", but the tungsten K lines are electron transitions.
+  - s6 d, hint: "lämpöenergiaa … polttaa"; suggested wording: "polttoaineen energiaa".
+- tarkistus-2: the answer is 57,81 ng, while unrounded data give 57,79 ng. The difference is well inside the 2 % tolerance.
 
 ## Checked
-1. Models, symbols and conditions match the solutions: s1 a $E = hc/\lambda$; s1 b, s4 b half-life law (no new nuclei stated); s1 c $H = A_m m k_\text{annos}$; s1 d $A = \lambda N$, $\lambda = \ln 2/T_{1/2}$, $m = N m_\text{a}$; s2 a $E_\text{f} = E_3 - E_2$; s2 b $v = cz$ for small $z$, $v = H_0 d$; s2 c $\lambda = \lambda_0(1+z)$ (hint 3 states the stretch factor, not the answer); s3 $eU = hf - W$, slope $h/e$, intercept $-W/e$, $hf_0 = W$; s5 background first, $\ln N$ linear in $t$, slope $-\lambda$; s6 $\eta = P_\text{s}/P_\text{l}$, $P_\text{l} = nE_\text{f}$, $E = \Delta m c^2$, $P_\text{l} - P_\text{s} = Q/t$, $\eta_\text{h} H m_\text{h} = E_\text{s}$; s7 c $Q = c_\text{v} m \Delta T$; s8 $\dot{H} = \dot{H}_0 e^{-\mu d}$, $\dot{H}_\text{max} = H_\text{max}/t$, unrounded $\mu$; s9 $H_0$ as slope through origin, $t = d/v = 1/H_0$.
-2. One script recomputed every task answer from the task data (all agree: $1{,}873\,\text{pm}$, $1048$, $0{,}0681\,\text{mSv}$, $0{,}327\,\text{ng}$, $656{,}5$, $7080\,\text{km/s}$, $101\,\text{Mpc}$, $497{,}6\,\text{nm}$, $37{,}2\,\%$, $1{,}342 \cdot 10^{20}$, $1653\,\text{kg}$, $1{,}51\,\text{kg}$, $58\,580\,\text{kg/s}$, $5{,}26 \cdot 10^{6}\,\text{t}$, $1{,}537$, $9{,}4\,\text{kg}$, $0{,}139$, $6{,}6$, $2{,}18$, $23{,}6\,\text{cm}$, $72$, $117$, $1{,}36 \cdot 10^{10}\,\text{a}$) and every number a hint states: $30{,}1 \cdot 3{,}156 \cdot 10^{7}\,\text{s} = 9{,}50 \cdot 10^{8}\,\text{s}$, $200\,\text{MeV} = 2{,}00 \cdot 10^{8}\,\text{eV}$, $235 \cdot 1{,}661 \cdot 10^{-27}\,\text{kg}$, $4300 \cdot 10^{6}\,\text{J/s}$, $f_{590} = 5{,}08 \cdot 10^{14}\,\text{Hz} < f_0$, $30/3{,}8 = 7{,}9$ half-lives, background $5/398 \approx 1\,\%$ vs $5/104 \approx 5\,\%$, $\Delta T = 80\,\text{K}$, $t = 330\,\text{h}$, $1\,\text{mSv} = 1000\,\mu\text{Sv}$, $1\,\text{Mpc} = 3{,}086 \cdot 10^{19}\,\text{km}$; all match the task data and the solutions' Muunnokset.
-3. No hint states a part's final answer; word-part hints (s2 d, s4, s5 b–c, s7 a/d/e, s9 d) guide without giving the conclusion, and their physics (re-emission in random directions, ionisation vs radioactivity, memoryless decay, system boundary, mass defect, no centre of expansion) matches the rubrics.
-4. LaTeX for all numbers with units, decimal comma.
+- Unit hash 130521c173e235d4 at the start and at the end. Full review (round 2). `practice.py check`: OK.
+- One script recomputed every number from the task data with my own formulas, and all agree with the texts and answers.py:
+  - Inquiry: 1,88 eV; $d_{1/2}$ 5,79 mm, with mistakes 4,09 and 6,17; 1,34·10¹⁶ s⁻¹; 0,01908 nm; 2701 a, with mistakes 3192 and 10 470; 3,270 MeV; 16,0 µSv/h; Q 0,79 MeV; 57,79 ng, with mistake 115,3.
+  - s1: 1,873 pm, 1047,6, 0,0681 mSv, 1,436·10¹², 0,327 ng.
+  - s2: 656,5 nm, z 0,02362, 7080 km/s, 101 Mpc, 497,58 nm, Hβ 486,3 nm.
+  - s3: least-squares k 4,127·10⁻¹⁵ V s and b −2,243 V; the read-off h is 6,608·10⁻³⁴; f₀ 5,43·10¹⁴ Hz; 552 nm; 590 nm gives 2,10 eV; residuals ≤ 0,015 V.
+  - s4: 7,89 half-lives; 0,42 % left.
+  - s5: fit 153,1 s through (0; 5,993) and (300; 4,635); raw 157 s; end points 151 s; group 166 s.
+  - s6: 37,2 %, 1,342·10²⁰, 1653 kg, 1,51 kg, 58 581 kg/s, 5,26·10⁶ t.
+  - s7: 1,537; 9,40 kg; 35 ng; 1 %, 0,7 %, 0,35 %.
+  - s8: 0,1386 per cm, 6,60 µSv/h, 2,18 mSv, 23,6 cm. Rounding up to 24 cm is right: 23 cm gives 3,30 and 24 cm gives 2,87 µSv/h.
+  - s9: 72, 116,7 Mpc, 1,358·10¹⁰ a.
+- Every prediction and choice has exactly one correct option, and the distractor feedback is right. Rubric criteria ask only what the tasks give. Conditions are stated where used: one photon to one electron, a large set of nuclei, a point source, small z, constant expansion rate in s9 c.
+- Scope is FY8 plus FY1–FY3; "lämmöksi" is not used.
