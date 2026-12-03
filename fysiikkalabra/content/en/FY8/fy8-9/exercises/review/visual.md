@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3d201d15eeee0bda
-SCOPE: delta numbers from f84ec544751b6b2e base d2a2c56
+CONTENT-HASH: f7f00d0414496228
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] none from the diff.
+- [Minor] solutions.md fy8-9-L2-05 Answer line — the changed sentence ("the scatter of the measured count $72$ is about $\sqrt{72} \approx 8.5$, that is, relative to the net count $\tfrac{8.5}{64} \approx 13\,\%$") is correct LaTeX, one idea, units and `\approx` set properly; the capture set shows no open copy of this core exercise (core card), so it was judged from source. Nothing to fix.
 
 ## Checked
-Delta (Kaava step of solutions.md re-set as aligned rows). Opened open-exercises captures at 1280 px (column ~664 px): the aligned Formula blocks, one equation per row, = signs in one column, fractions and subscripts legible, no clipping, no overlap with Substitution/Conversions blocks. Only the 1280 px captures exist for open solutions; the rows are short (widest ~270 px), so a 360 px phone should hold them. Opened fy8-9 L2-3 (9-13: m, N, m0 rows aligned) and L3-4 (iodine/caesium share p: aligned, trailing comma set correctly).
+Delta of two solution sentences (L2-05 Answer, L3-04 Reasonableness). Opened open-exercises L3 parts 5, 6 and 7 at 1280 px: L3-04 solution with the changed Reasonableness line ("stays almost the same", T_2 chain as aligned rows, units upright, no clipping, layout intact). Opened L1 parts 2, 7, 8 and L2 parts 1–6, 7–13 to find L2-05 and to confirm the surrounding layout (aligned Formula/Substitution blocks, decimals, thin-space units) survived. L2-05 is a core exercise shown in the core card, which the open-state captures do not include, so its changed sentences were judged from the source diff only (plain inline LaTeX, no layout-bearing change).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
