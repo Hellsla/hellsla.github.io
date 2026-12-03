@@ -8,7 +8,7 @@
 
 ## The world's energy challenge {Energy}
 
-People use energy for heat, transport, industry and electricity. In 2024 the world used roughly $590\ \text{EJ}$ of **primary energy** (energy in the form we find it, such as coal, oil, wind or uranium), and more than four fifths of it still came from **fossil fuels**. Burning them releases carbon dioxide, the main cause of climate change. The IPCC concluded in 2018 that, to limit warming to $1.5\ ^\circ\text{C}$, net carbon dioxide emissions must reach **net zero** around 2050.
+People use energy for heat, transport, industry and electricity. In 2024 the world used roughly $590\ \text{EJ}$ of **primary energy** (energy in the form we find it, such as coal, oil, wind or uranium), and more than four fifths of it still came from **fossil fuels**. Burning them releases carbon dioxide, the main cause of climate change. The IPCC concluded in 2018 that, to limit warming to $1.5\ ^\circ\text{C}$, net carbon dioxide emissions must fall about $45\ \%$ below the 2010 level by 2030 and reach **net zero** around 2050. These two dates are the climate milestones of this unit.
 
 Electricity is a growing part of the answer: electric cars, heat pumps and data centres all use it. In 2025, world electricity demand grew by $2.8\ \%$. An electricity grid must match supply and demand every second. Some sources are **dispatchable**: operators can switch them up or down when needed (gas, hydro, nuclear). Wind and solar power are **variable**: their output depends on the weather and the time of day. A system with much wind and solar also needs storage, flexible demand, strong grids or **firm** low-carbon power that runs whatever the weather.
 
@@ -18,9 +18,9 @@ News about fusion mixes three kinds of statements. Learn to tell them apart.
 
 - An **established result** has already happened and has been measured, usually reported by a laboratory and checked by other scientists. Example: on 5 December 2022 the National Ignition Facility (NIF) released $3.15\ \text{MJ}$ from a fuel target hit by $2.05\ \text{MJ}$ of laser light.
 - An **institutional plan** is what a government, an international organisation or a public laboratory intends to do. Plans change: ITER's 2024 baseline moved deuterium–tritium operation to 2039.
-- A **corporate claim** is a goal or forecast announced by a private company. Companies need investors, so their announcements are also advertising. A claim is not necessarily false, but it is not yet evidence.
+- A **corporate claim** is a goal or forecast announced by a private company. Companies need investors, so their announcements are also advertising. A claim is not necessarily false, but it is not yet evidence. This holds even for a company's report of a result that nobody independent has checked.
 
-A good reader also asks *when* a statement was made. Every changing fact in this unit carries its date.
+A good reader asks who says it, whether others can check it, and *when* it was said; the tense alone can mislead. A company may write "has reached", and a public body "is expected to". Every changing fact in this unit carries its date.
 
 ```pysahdy
 A company announces that it will deliver fusion electricity in 2028. Is this an established result, an institutional plan or a corporate claim?
@@ -42,13 +42,30 @@ The **economic** questions are just as open. In 2006 ITER's construction was est
 
 ## Key idea
 
-Fusion could add **firm, low-carbon** power to a future energy system. It would emit no carbon dioxide while running, and its fuel is plentiful. But it competes with sources that already work and are getting cheaper: wind, solar, hydro and fission. Whether fusion becomes part of the system depends on results that have not happened yet: reliable machines, enough tritium, durable materials and an affordable price. So the honest answer to the opening question is a conditional one: *fusion could help, if* these problems are solved. No fusion plant has yet delivered electricity, and the public prototype plans (STEP, 2040) come after the 2030 target, so climate plans cannot count on fusion for the cuts needed by 2050.
+Fusion could add **firm, low-carbon** power to a future energy system. It would emit no carbon dioxide while running, and its fuel is plentiful. But it competes with sources that already work and are getting cheaper: wind, solar, hydro and fission. Whether fusion becomes part of the system depends on results that have not happened yet: reliable machines, enough tritium, durable materials and an affordable price. So the honest answer to the opening question is a conditional one: *fusion could help, if* these problems are solved.
+
+Timing is a separate question. No fusion plant has yet delivered electricity, and the public prototype plan (STEP) targets 2040. A prototype in 2040 cannot deliver the cuts of 2030, and many plants would have to be built after it before fusion mattered by 2050, which takes decades. Climate plans for those years must therefore rely on sources that already work.
 
 ## Fuel: deuterium, lithium and tritium {Fuel}
 
-A deuterium–tritium (D–T) power plant burns two isotopes of hydrogen: ${}^{2}_{1}\text{H} + {}^{3}_{1}\text{H} \to {}^{4}_{2}\text{He}\ (3.5\ \text{MeV}) + \text{n}\ (14.1\ \text{MeV})$. **Deuterium** is in all water: about one hydrogen atom in 6420 in sea water is deuterium, about $0.035\ \text{g}$ in every litre. The energy per kilogram is enormous. In its last experiments in 2023, JET released $69.26\ \text{MJ}$ of heat in one pulse from only $0.21\ \text{mg}$ of fuel, about as much energy as $1.5\ \text{kg}$ of petrol gives when it burns.
+A deuterium–tritium (D–T) power plant burns two isotopes of hydrogen, deuterium ${}^{2}_{1}\text{H}$ and tritium ${}^{3}_{1}\text{H}$. They fuse into a helium-4 nucleus ${}^{4}_{2}\text{He}$ and a neutron $\text{n}$, and the energies of the products are given in brackets:
 
-**Tritium** is the problem. It is radioactive, with a **half-life** of $12.3$ years (it decays to helium-3 by beta decay), so almost none exists in nature. The world's civilian stock was only about $25\ \text{kg}$ in 2024, mostly from Canadian fission reactors. A power plant must therefore **breed** its own tritium. A **breeding blanket** that contains lithium surrounds the plasma: a fusion neutron and a lithium-6 nucleus give a new tritium nucleus and helium, ${}^{6}_{3}\text{Li} + \text{n} \to {}^{3}_{1}\text{H} + {}^{4}_{2}\text{He}.$ The blanket must make slightly more than one new tritium nucleus for every one burned; this has not yet been shown at power-plant scale, and ITER will test small **test blanket modules**.
+$$
+\begin{aligned}
+{}^{2}_{1}\text{H} + {}^{3}_{1}\text{H} &\to {}^{4}_{2}\text{He}\ (3.5\ \text{MeV}) \\
+&\quad + \text{n}\ (14.1\ \text{MeV})
+\end{aligned}
+$$
+
+**Deuterium** is in all water: about one hydrogen atom in 6420 in sea water is deuterium, about $0.035\ \text{g}$ in every litre. The energy per kilogram is enormous. In its last experiments in 2023, JET released $69.26\ \text{MJ}$ of heat in one pulse from only $0.21\ \text{mg}$ of fuel, about as much energy as $1.5\ \text{kg}$ of petrol gives when it burns.
+
+**Tritium** is the problem. It is radioactive, with a **half-life** of $12.3$ years (it decays to helium-3 by beta decay), so almost none exists in nature. The world's civilian stock was only about $25\ \text{kg}$ in 2024, mostly from Canadian fission reactors. A power plant must therefore **breed** its own tritium. A **breeding blanket** that contains lithium surrounds the plasma: a fusion neutron and a lithium-6 nucleus give a new tritium nucleus and helium:
+
+$$
+{}^{6}_{3}\text{Li} + \text{n} \to {}^{3}_{1}\text{H} + {}^{4}_{2}\text{He}
+$$
+
+The blanket must make slightly more than one new tritium nucleus for every one burned; this has not yet been shown at power-plant scale, and ITER will test small **test blanket modules**.
 
 <svg data-fig="cycle" viewBox="0 0 600 470" role="img" aria-label="Diagram of the fuel cycle of a deuterium–tritium fusion power plant. In the centre, a plasma ring where a deuterium nucleus and a tritium nucleus fuse into a helium-4 nucleus and a neutron. Deuterium comes in from water on the left (blue arrow). The neutron (teal arrow) flies out of the plasma into the surrounding green blanket that contains lithium-6. There the neutron and lithium-6 make a new tritium nucleus and a helium-4 nucleus, as the equation under the blanket says. A red arrow carries the new tritium back to the plasma. Heat from the blanket goes out to the right." style="max-width:100%;font-size:28px">
   <ellipse cx="320" cy="190" rx="200" ry="150" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="3"/>
@@ -100,11 +117,11 @@ How much energy is released by the fusion of one kilogram of D–T fuel? Compare
 
 <!-- vaihe -->
 
-**Given:** One D–T reaction releases ${E_1 = 17.6\ \text{MeV}}$. The masses of the nuclei are about ${m_\text{D} = 2.014\ \text{u}}$ and ${m_\text{T} = 3.016\ \text{u}}$, with ${1\ \text{u} = 1.661 \cdot 10^{-27}\ \text{kg}}$ and ${1\ \text{MeV} = 1.602 \cdot 10^{-13}\ \text{J}}$. Petrol: ${e_\text{petrol} = 46.4\ \text{MJ/kg}}$. We want the energy per kilogram $e_\text{DT}$ and the ratio $e_\text{DT} : e_\text{petrol}$.
+**Given:** One D–T reaction releases ${E_1 = 17.6\ \text{MeV}}$. The atomic masses of deuterium and tritium are about ${m_\text{D} = 2.014\ \text{u}}$ and ${m_\text{T} = 3.016\ \text{u}}$, with ${1\ \text{u} = 1.661 \cdot 10^{-27}\ \text{kg}}$ and ${1\ \text{MeV} = 1.602 \cdot 10^{-13}\ \text{J}}$. Petrol: ${e_\text{petrol} = 46.4\ \text{MJ/kg}}$. We want the energy per kilogram $e_\text{DT}$ and the ratio $e_\text{DT} : e_\text{petrol}$.
 
 <!-- vaihe -->
 
-**Principle:** Each reaction uses one deuterium and one tritium nucleus, so the fuel mass of one reaction is ${m_1 = m_\text{D} + m_\text{T}}$. The energy per kilogram is the energy of one reaction divided by the fuel mass of one reaction. The electrons' mass is very small and is left out.
+**Principle:** Each reaction uses one deuterium and one tritium nucleus, so the fuel mass of one reaction is ${m_1 = m_\text{D} + m_\text{T}}$. The energy per kilogram is the energy of one reaction divided by the fuel mass of one reaction. Atomic masses include one electron each; their share is about $0.02\ \%$ of the fuel mass, so it does not change the result at three significant figures.
 
 <!-- vaihe -->
 

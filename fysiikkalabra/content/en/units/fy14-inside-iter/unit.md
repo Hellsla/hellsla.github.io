@@ -29,7 +29,7 @@ It works like the primary coil of a transformer: a changing current in the solen
 
 ## Key idea
 
-A fusion plasma loses energy all the time: hot particles escape across the magnetic field and the plasma radiates. To keep it hot, we heat it from outside. The **fusion gain** $Q$ compares the fusion power produced in the plasma with this heating power.
+A fusion plasma loses energy all the time: hot particles escape across the magnetic field and the plasma radiates. Heat leaks out by conduction, by turbulence that carries hot particles across the field and by radiation, and the hotter the plasma, the faster it leaks. The energy confinement time is how long the plasma keeps its energy once the heating is off. For fusion power to exceed the heating, the plasma must be hot, dense and held for long enough. The helium nuclei carry about one fifth of the fusion power and heat the plasma from inside; if they alone could replace all the heat that leaks away, the outside heating could be switched off. A larger plasma loses heat more slowly, which is why ITER is so big. To keep the plasma hot, we heat it from outside. The **fusion gain** $Q$ compares the fusion power produced in the plasma with this heating power.
 
 At $Q = 1$, called **scientific breakeven**, the plasma produces as much fusion power as it receives. No magnetic fusion experiment has reached it yet with real $\text{D–T}$ fuel: JET's record from 1997 was $16\ \text{MW}$ of fusion power from $24\ \text{MW}$ of heating, $Q \approx 0.67$. ITER's goal is $Q = 10$: $500\ \text{MW}$ of fusion power from $50\ \text{MW}$ of heating, in pulses of $400\text{–}600\ \text{s}$. In D–T fusion, $3.5\ \text{MeV}$ of the $17.6\ \text{MeV}$ goes to the helium nucleus, which is charged and stays in the plasma. At $Q = 10$ these helium nuclei heat the plasma about twice as much as the external heating does: a **burning plasma**.
 
@@ -134,7 +134,7 @@ P_\alpha &= \frac{3.5\ \text{MeV}}{17.6\ \text{MeV}} \cdot 500\ \text{MW} \\
 
 <!-- vaihe -->
 
-**Reasonableness:** The helium nucleus is about four times heavier than the neutron, so by conservation of momentum it gets about one fifth of the energy: one fifth of $500\ \text{MW}$ is $100\ \text{MW}$. The other, about $400\ \text{MW}$, leaves with the neutrons and heats the blanket. $Q = 10$ is far above JET's $0.67$, which is why ITER is so much larger.
+**Reasonableness:** The helium nucleus is about four times heavier than the neutron, so by conservation of momentum it gets about one fifth of the energy: one fifth of $500\ \text{MW}$ is $100\ \text{MW}$. The other, about $400\ \text{MW}$, leaves with the neutrons and heats the blanket. $Q = 10$ is far above JET's $0.67$, and a plasma as large as ITER's is needed to reach it.
 
 ## Common misconception
 

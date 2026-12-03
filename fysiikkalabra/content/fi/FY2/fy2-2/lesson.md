@@ -45,7 +45,7 @@ Lämpöenergiaksi muuttuu $500\,\text{kJ} - 120\,\text{kJ} = 380\,\text{kJ}$. En
 ```
 
 ### Joule
-Energian symboli on $E$ ja yksikkö joule, jonka merkki on J. Yksi joule on pieni energia: se on suunnilleen se, mitä tarvitaan noin $0{,}1\,\text{kg}$:n omenan nostamiseen metrin verran. Tässä luvussa joulen suuruus opitaan esimerkkien avulla.
+Energian symboli on $E$ ja yksikkö joule, jonka merkki on J. Yksi joule on pieni energia: se on suunnilleen se, mitä tarvitaan noin $0{,}1\,\text{kg}$:n omenan nostamiseen metrin verran.
 
 <figure class="unit-photo"><img src="pics/fy2/artemis-i-launch.webp" alt="Raketti nousee yöllä laukaisualustalta kirkkaan liekin ja valtavan savupilven saattelemana."><figcaption>Artemis I -raketin laukaisu Floridassa marraskuussa 2022. Polttoaineen kemiallinen energia muuttuu raketin liike-energiaksi, lämpöenergiaksi, valoksi ja ääneksi.</figcaption></figure>
 
@@ -118,7 +118,7 @@ Arjen energioiden suuruusluokat on koottu kuvaan, jossa jokainen pieni väli on 
 </svg>
 
 ```pysahdy
-Bensiinitankin energia on noin $1{,}6\,\text{GJ}$ ja päivän ruoan noin $10\,\text{MJ}$. Moninkertainenko tankin energia on ruoan energiaan verrattuna?
+Bensiinitankin energia on noin $1{,}6\,\text{GJ}$ ja päivän ruoan noin $10\,\text{MJ}$. Kuinka moninkertainen tankin energia on ruoan energiaan verrattuna?
 ---
 Ensin sama yksikkö: $1{,}6\,\text{GJ} = 1600\,\text{MJ}$. Suhde on $1600\,\text{MJ} : 10\,\text{MJ} = 160$, eli tankissa on noin 160-kertainen energia.
 ```

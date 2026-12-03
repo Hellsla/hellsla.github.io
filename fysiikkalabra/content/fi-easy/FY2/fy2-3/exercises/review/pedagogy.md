@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 9bd85e906508526b
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from e603919a2eee171f base 29cd249
+CONTENT-HASH: c529e76089cfdaf1
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md fy2-3-L2-09 Kaava of the price-per-hour task is unchanged and still not shown here; if it opens with C = hE only, add E = PΔt first (Periaate has both).
+- solutions.md fy2-3-L3-03 — "k = E/s · 100 km" with k in kWh mixes units; write k as kWh per 100 km and s = (E/k)·100 km explicitly.
+- solutions.md fy2-3-L3-04 — "single hydro plant at most about 200 MW" is an unsourced figure; cite it or drop it from the sanity check.
+- exercises.json fy2-3-L1-07 — the distractor "weight of the device" is too silly to test a misconception; use "the device efficiency".
+- exercises.json fy2-3-L3-06 — four parts, three self-assessed; workable for one L3 task but the longest in the set; keep it as the only such task.
 
 ## Checked
-- Rewritten Kaava lines (kiuas price, six lamps, LED saving, EV charging, daily energy, grid shortfall, fridge, graph ratio) each start from E = Pt or P = ΔE/Δt and derive the combined form step by step; no step skipped.
-- EV charging Kaava: k = (E/s)·100 km solved for s, then P·t substituted; correct and followable.
-- Fridge task: E = Pt and osuus before P_ka = osuus·P, then E = osuus·P·t; answers 40 W, 350 kWh, 43 € unchanged.
-- Grid shortfall: P = ΔE/Δt before E = (P_k − P_t)Δt; answer 2,8 GWh unchanged.
-- Long Vastaus, Järkevyys and Mallivastaus blocks split into short paragraphs (L1-06, L1-07, L2-03, L2-06, L2-07, L2-09); content and order intact; the source-article paragraphs in L2-09 are now easier to read on a phone.
-- No numbers, units or answers changed; task texts and the graph-ab figure are untouched.
+- Levels: L1 10, L2 8, L3 6 (minimums 5/4/3, 20 in all met); none repeats the TV-cost worked example; the set practises P = E/t, E = Pt, kWh, graph slope, nothing beyond FY2 scope (no work, no FY3 terms in the tasks).
+- L1 ramps from direct P, E, t calculations to graph reading (L1-04, L1-10 need the figure; description matches data and does not give the answer) and a MAFY lookup (L1-09).
+- L1-06, L1-07, L2-08 choices test real misconceptions (power as energy, kW per hour, inverse proportion); each distractor feedback repairs the error.
+- L2: unit conversions, data table (L2-05 largest consumer is not the largest power), error analysis (L2-06), graph fit with a stated tolerance and reasoning (L2-07).
+- L3: authentic contexts (lamp saving, EV charging, Fingrid-type data marked as an example, fridge payback with assumptions, Yle article with date and age caveat); each has a rubric-like model answer.
+- Solutions follow Annettu, Kysytty, Periaate, Kaava, Muunnokset, Sijoitus, Vastaus, Järkevyys; the principle is explained and nothing skipped.
+- Captures listed (1280 px) are the solutions open; the long aligned blocks are split into short lines for a phone.
+- Hash checked at start and end: unchanged.

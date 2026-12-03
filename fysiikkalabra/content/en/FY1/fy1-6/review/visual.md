@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c0491df37fb81267
+CONTENT-HASH: bf57d6262e228d0e
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] model answer — "In air air resistance" reads awkwardly (older text) — "In air, air resistance".
 
 ## Checked
-- Delta (removal of the prefix "Example data: "): opened stage-tutki-390-3 (the renamed step 'The speed of a ball from video frames' as a closed optional box, title reads well) and stage-sovella-390-2 (surrounding layout). Layout, maths and tables intact, nothing clipped; the edited sentences read naturally without the prefix.
+- Delta: lesson.md air-resistance wording (Key idea, Stop and think, Common misconception, Summary) and inquiry.json (model: buoyancy, criterion, model answer).
+- Opened fy1-6-theory-1280-1 (paragraph and Stop and think beside figure 4): layout intact, figures in place, no clipping.
+- Opened fy1-6-open-exercises-1280-4 (solutions open): layout intact. Figures unchanged.
+- Quantities in LaTeX; terminology consistent (air resistance, acceleration of free fall).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
