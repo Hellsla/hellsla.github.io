@@ -493,3 +493,14 @@ Koordinaattori kertoi chatissa PR #1056:n tuloksen (kaikki 16 koetta rakenteelta
 
 Opettajan vastaus sanatarkasti: "toinen".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 190, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 05.2x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa PR #1059:n kuvat (head 75e44dd; `docs/audits/44-6/fi-jalkeen-390.png` ja `-1280.png`) ja tekstit. Opettaja oli ensin pyytänyt lyhentämään merkintää ("pienennä tuota epävarmuusmerkintää. eiköhä tuo ole selvä että se on tulkinnanvarainen") ja valinnut jakaumaksi toimeksiannon §5:n 160 tehtävää ("b"). Kysymys: "hyväksytkö kuvan ja tekstit tällaisinaan?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 191 | #1059 (head 75e44dd, työjono 44.2 §5) | fy9-koe, *Koe ja ajankäyttö*, kohdan *Tehtävien valinta* jälkeen: piirakka (FY1 4, FY2 9, FY3 24, FY4 25, FY5 27, FY6 22, FY7 24, FY8 25 / 160; 3 · 6 · 15 · 16 · 17 · 14 · 15 · 16 %) ja tekstit (fi; en ja fi-easy A1:n mukaan) | Alaotsikko "Mihin moduuleihin tehtävät jakautuvat". Johdanto "Kuvassa on valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 16 kokeessa (kevät 2019 – syksy 2026), yhteensä 160 tehtävää. Jokainen tehtävä on luokiteltu yhteen pääosaan, vaikka moni tehtävä yhdistää useita moduuleja." Merkintä "Alustava luokittelu, ei YTL:n virallinen tilasto. Osuudet ovat suuntaa antavia." Kuva sellaisenaan. |
+
+Opettajan vastaus sanatarkasti: "joo".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 191, docs/hyvaksynnat.md`. Myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
