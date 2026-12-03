@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0bd5a3e23723e764
+CONTENT-HASH: a36991c6e4d21630
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises.json L3-01 / solutions.md — the solution says "Pyöristys $-2\,\%$ kelpaa myös", but tolerance $0{,}17$ is absolute and $-2$ is $0{,}29$ from $-1{,}714$, so the page rejects it. Set tolerance to $0{,}3$ or drop the sentence.
-- exercises.json L2-08, fourth option's feedback — the earlier polish (cut the sentence) is only half done; the "laskimen antamat keskiarvot ... pidetään vertailussa täsmällisinä, mutta tulos ilmoitetaan pyöristettynä" clause is still long. Use: "Ylitarkka väite: epävarmuus $0{,}2\,\text{s}$ sallii vain kymmenesosasekunnin tarkkuuden, joten tulos on $14{,}3\,\text{s}$."
+- exercises.json L2-08, fourth option's feedback — still the long "laskimen antamat keskiarvot ... pidetään vertailussa täsmällisinä" clause (carried over). Use: "Ylitarkka väite: epävarmuus $0{,}2\,\text{s}$ sallii vain kymmenesosasekunnin tarkkuuden, joten tulos on $14{,}3\,\text{s}$."
 - L3-06 (carried over) — four parts a–d are about a lesson's worth of work; mark optional or keep b and c.
+- L3-01 tolerance 0,3 (relative) accepts about -1,2 … -2,2 %, so a slightly wrong -1,5 passes. It is acceptable for the stated aim (-2 and -1,7 both pass); 0,3 is the smallest value that accepts -2.
 
 ## Checked
-- Delta: "vähintään viisinkertainen" is now true ($0{,}3 : 0{,}06 = 5$) in the correct-option feedback and the Mallivastaus; "vaihteluväli" replaces "sisäinen hajonta", matching the range-half notion of the course.
-- Mallivastaus defines vaihteluväli as largest minus smallest, so the range and the half-range are not confused.
-- L3-01 solution now justifies two significant figures from the data precision; the sign explanation is intact.
-- No other exercise, level count or figure changed; round 1 judgements stand.
+- Delta: tolerance 0,3 relative gives half-width 0,51, so -2 (distance 0,29) and -1,7 are accepted; the earlier mismatch with the solution is closed.
+- Solution now gives -2 % as the main answer, justified by the one significant figure of the delay difference -0,06 s, and says -1,7 % is also fine. The reasoning is sound and matches the lesson's rounding rule (uncertainty to one figure).
+- The Sijoitus step still shows the unrounded -1,714 %, so the student sees where the rounding comes from.
+- Sign explanation and Järkevyys (delays cancel, error a third of the start delay) are unchanged and consistent with -2 %.
+- The task text asks for sign and percent only, so both rounded answers are fair.
+- No other exercise, level count or figure changed; earlier judgements stand.
