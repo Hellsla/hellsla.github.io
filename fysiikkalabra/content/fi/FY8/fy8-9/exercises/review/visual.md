@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 328439f3092b5fb2
+CONTENT-HASH: de43697090264b53
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy8-9-L2-05 Vastaus (changed line) — "$\sqrt{72} \approx 8{,}5$ eli suhteessa nettomäärään $\tfrac{8{,}5}{64}$" is one long sentence with three formulas; consider ending the sentence after "$13\,\%$" and starting "Puoliintumisaikaan se vaikuttaa …" — optional.
-- [Minor] No capture of the L2-05 solution (the $R_0 = 283$ item) was found among the L2 shots #61-#73, so its changed Vastaus line was judged from source only: inline maths, units, decimal comma and the case ending are correct. Phone width rests on check_layout 360/390 passing.
+- [Minor] fy8-9 L2-05 (R_0 = 283 item) Vastaus — the sentence still carries three formulas in one run; optionally end it after "$13\,\%$" and start "Puoliintumisaikaan se vaikuttaa jaettuna luvulla $\ln 4{,}42 \approx 1{,}5$." (as before, optional).
+- [Minor] No capture of that item's solution exists among the current shots (L2 parts 1–13 do not contain it), so the changed line was judged from source; phone width rests on check_layout 360/390 passing.
 
 ## Checked
-- Delta: solutions.md, two prose edits (L2-05 Vastaus: measured count $72$, $\sqrt{72} \approx 8{,}5$, $\tfrac{8{,}5}{64}$; L3-04 Järkevyys "lähes samana").
-- Opened L3-1280-7 (the changed L3-04 Järkevyys block renders cleanly, formula block inside the card, nothing clipped) and L3-1280-4, -5, -6 for the surrounding layout.
-- Opened L2-1280-3, -4, -5, -6, -7, -8, -9, -11, -12, -13: layout of the neighbouring solutions survived (aligned rows, upright units, decimal comma, Vastaus/Järkevyys blocks).
+- Delta: solutions.md, one number in the L2-05 Vastaus line, "$\pm 8\,\%$" changed to "$\pm 9\,\%$". Source check: inline maths, thin-space unit, decimal comma and \tfrac intact; the figure is now consistent with the chain beside it ($13\,\% / 1{,}5 \approx 9\,\%$).
+- Opened L2-1280-6, -7, -10, -12, -13: neighbouring solutions and graphs (aligned rows, upright units, Vastaus/Järkevyys blocks, axis labels in LaTeX) survived, nothing clipped.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

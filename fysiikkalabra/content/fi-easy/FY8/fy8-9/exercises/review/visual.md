@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9ffc5cfc50bcfb57
+CONTENT-HASH: c0d54568b62232f7
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 9-14 solution (Vastaus, new sentence with `\sqrt{72} \approx 8{,}5` and `\tfrac{8{,}5}{64}`): the packet's open-solution captures do not include 9-14 (its card is locked in the Tehtävät capture), so this line was judged from source only; inline LaTeX, decimal commas `{,}` and units are correct and the same pattern renders cleanly in 9-16's Vastaus.
+- [Minor] 9-14 solution (Vastaus, `\pm 9\,\%`): the opened 9-14 card is not in the captures (locked in the Tehtävät capture), so the changed line was judged from source; the number is inline LaTeX with `\,\%` as before. For science: the changed value (8 → 9 %) is a number, not a notation matter.
 
 ## Checked
-- Delta: solutions.md, two sentences (9-14 Vastaus, 9-24 Järkevyys). Source read.
-- Opened open-exercises-L3-1280-7 (9-24 Järkevyys, "lähes samana": inline chain and set-apart T_2 block render cleanly, no clipping), L3-4/5/6/8/9, L2-1/2/3/4/5/6/8/10/11/12/13 and L1-7/8 at 1280 px for surrounding layout: aligned Kaava blocks, KaTeX fine, fractions and units legible, figures with axes and units, graph data points distinct from model.
-- stage-exercises-390-2 (9-14 problem text at 390 px, readable).
-- 9-14 opened solution capture not available (see Polish).
+- Delta: solutions.md, one number (9-14 Vastaus, ±8 % → ±9 %). Source read: LaTeX, spacing and decimal commas intact.
+- Opened open-exercises-L3-1280-3, L3-4, L3-5 and L2-8 at 1280 px to see that the surrounding solution layout survived: aligned Kaava, Sijoitus and Vastaus blocks, KaTeX and units render cleanly, tables legible, no clipping.
+- 9-14 opened solution capture not available.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
