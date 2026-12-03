@@ -111,14 +111,14 @@
       "question": {
         "id": "graafi-kysymys",
         "type": "numeric",
-        "prompt": "The line passes through the origin and the point $(5.0\\,\\text{s};\\ 2.1\\,\\text{m})$. What is the speed of the car, that is, the slope of the line? Give the answer in m/s.",
+        "prompt": "The line passes through the origin. Read the distance from the line at $t = 5.0\\,\\text{s}$ and use it to calculate the speed of the car, that is, the slope of the line. Give the answer in m/s.",
         "answer": 0.42,
         "unit": "m/s",
         "tolerance": 0.03,
         "hints": [
           "What does the slope of the graph tell you when time is on the horizontal axis and distance on the vertical axis?",
           "The slope is the ratio of the vertical change to the horizontal change: $v = \\dfrac{s_2 - s_1}{t_2 - t_1}$.",
-          "The line passes through the origin, so $s_2 - s_1 = 2.1\\,\\text{m} - 0\\,\\text{m}$ and $t_2 - t_1 = 5.0\\,\\text{s} - 0\\,\\text{s}$."
+          "The line passes through the origin, so the other point is $(0,\\ 0)$. Read the distance of the second point from the line at $5.0\\,\\text{s}$ and work out $s_2 - s_1$ and $t_2 - t_1$."
         ],
         "mistakes": [
           {
