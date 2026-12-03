@@ -469,3 +469,16 @@ Koordinaattori kysyi chatissa avoimet päätökset suosituksineen (viesti klo 02
 
 Opettajan vastaus sanatarkasti: "Suositusten mukaan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 185–186, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 03.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori lähetti chatissa PR #1053:n kuvat (minikoe fi, 390 ja 1280 px, ennen ja jälkeen; kaikki kuvat `docs/audits/40-5/`) ja kysyi kolme kohtaa, jotka opettaja lainasi vastaukseensa.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 187 | #1053 (head 4633b56, työjono 40.5) | Koetila: kuvat `docs/audits/40-5/` | Murupolku ja Kuuntele-palkki piiloon kokeen ajaksi; tehtävänumerot alapalkissa (täytetty = vastattu, rengas = nykyinen, ontto = vastaamatta); taukosymboli; ajasta "jäljellä" pois; "Lopeta koe" sanana. |
+| 188 | #1053 | Uusi ruudunlukijan teksti `koetila.answered` (fi) | "Vastattu" tehtävänumeropainikkeen tilaksi; en ja fi-easy pysyvän hyväksynnän A1 mukaan. |
+| 189 | #1052 (head 8bf5391, työjono 44.1) | fy9-koe: kokeen rakenne, tehtävätyypit ja vastaustekniikka | Lupa yhdistää (PR:n sisältö sellaisinaan, kolme katselmointia PASS kaikilla kielillä). |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn nämä "1. #1053 (40.5 koetila): hyväksytkö lähettämäni kuvat? 2. #1053: lisätäänkö ruudunlukijalle tehtävänumeroon teksti "Vastattu"? Ilman sitä ruudunlukija ei kerro, onko tehtävään vastattu. Suosittelen lisäämistä. 3. #1052 (44.1 fy9-koe): saako sen yhdistää? Kaikki kolme katselmointia hyväksyivät sen kaikilla kolmella kielellä, ja testit menivät läpi. Suosittelen yhdistämistä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 187–189, docs/hyvaksynnat.md`. Kattaa PR:ien sisällön hyväksyntähetkellä (#1053 lisäksi kohdan 188 tekstin); myöhempi muu muutos kuin main-merge tarvitsee uuden hyväksynnän.
