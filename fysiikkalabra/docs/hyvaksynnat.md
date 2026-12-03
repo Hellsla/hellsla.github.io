@@ -558,5 +558,5 @@ Koordinaattori näytti chatissa PR #1060:n kuvat (head 2213f6f; `docs/audits/44-
 |---|---|---|---|
 | 197 | #1060 ja työjono 44.7:n muut PR:t | FY9 "mistä tunnistan lain?" -tilannekuvat | Tyyli malliksi kaikkiin FY9-yksiköihin, kolmella korjauksella: köysikuvan merkinnät erilleen, tekstit eivät kosketa kuvaa, kuvat suuremmiksi laatikon alle. Valmiit kuvat näytetään opettajalle vielä koottuna (B 196 kohta 4) ennen kuin ne kirjataan teacher-figure-hyväksynnäksi. |
 
-Opettajan vastaus sanatarkasti: "ok".
+Opettajan vastaus sanatarkasti: "ok"; tarkennus heti perään: "tyyli kelpaa malliksi, korjaa kolme kohtaa.".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 197, docs/hyvaksynnat.md`.
