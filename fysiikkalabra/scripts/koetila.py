@@ -21,7 +21,7 @@ EXAM_UNIT = "fy9-harjoituskoe"
 SHORT_POINTS = valmentaja.SHORT_POINTS
 MIN_PER_POINT = valmentaja.MIN_PER_POINT
 UI_KEYS = ("start", "start_task", "choose", "chosen", "pause", "resume", "end", "end_confirm", "left", "over", "ended_user", "ended_time", "warn",
-           "result_h", "points", "time_h", "planned", "used", "unchosen", "not_answered", "again", "again_confirm", "nostore", "min", "res_ok", "res_close", "res_no", "res_self")
+           "result_h", "points", "time_h", "planned", "used", "unchosen", "answered", "not_answered", "again", "again_confirm", "nostore", "min", "res_ok", "res_close", "res_no", "res_self")
 KINDS = ("osa1", "aihe", "osa2", "aineisto")
 
 

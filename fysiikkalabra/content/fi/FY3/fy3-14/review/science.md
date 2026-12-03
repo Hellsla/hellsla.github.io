@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1c5432d0afe46711
+CONTENT-HASH: 257cacdb4fac6c54
 
 ## Blocking
 
 ## Polish
-- inquiry.json koe-1 question.solution "Vastaus" — the new prompt asks for the exact initial temperature, and the answer key is $26{,}6\,{}^\circ\text{C}$, but the solution's answer line leads with $27\,{}^\circ\text{C}$ and gives $26{,}57$ only in brackets. A student who enters 27 is marked wrong (tolerance 0,05). Lead with $26{,}6\,{}^\circ\text{C}$ and explain that the slider bracket justifies three figures here, or say that the key asks for one decimal. (This predates the diff, but the new prompt makes it more visible.)
 
 ## Checked
-- Delta only: the hook text and the lesson's Miksi question now say "lasissa" instead of "lasin pohjalla/pohjalle". This is a physics improvement: ice is less dense than water, so it floats and does not sit on the bottom. It now matches "kellua" in the same sentence.
-- koe-1 prompt: the old wording ("no ice left but the final temperature not yet above 0 °C") described a single point that a slider with $0{,}5\,{}^\circ\text{C}$ steps cannot bracket. The new wording (two successive slider values, then the exact threshold where all the ice just melts and the end state is exactly $0\,{}^\circ\text{C}$) states the boundary case correctly (≥, guardrail).
-- Recomputed: $s m_\text{j}/(c_\text{v} m_\text{v}) = 33\,400/1257 = 26{,}57\,\text{K}$, so the threshold is $26{,}57\,{}^\circ\text{C}$. It lies in the bracket $26{,}5\ldots27{,}0\,{}^\circ\text{C}$ that the solution names, and the key 26,6 (tolerance 0,05) accepts it. The initial state (ice at $0\,{}^\circ\text{C}$, $T_\text{j}$ locked) is the same as the solution's assumption.
-- The new prompt agrees with the johtopäätös model answer ($T_\text{v} \ge 26{,}6\,{}^\circ\text{C}$) and with hint 2.
-- Content hash at the start and at the end: 1c5432d0afe46711.
+- Delta only: worked example Järkevyys now says "kaksi kolmasosaa lämmöstä, jonka vesi luovuttaisi jäähtyessään 0 °C:seen" instead of "of the heat given out by the water". The old wording was an error: the water actually gives out 18,8 kJ (cooling 24,0 → 6,05 °C), not 25,1 kJ. The new reference quantity is stated exactly.
+- Recomputed: $c m_\text{v} \cdot 24{,}0\,\text{K} = 4190 \cdot 0{,}250 \cdot 24{,}0 = 25\,140\,\text{J} \approx 25{,}1\,\text{kJ}$; $s m_\text{j} = 334\,000 \cdot 0{,}050 = 16\,700\,\text{J}$; ratio 0,664 ≈ 2/3.
+- Rest of the paragraph unchanged and still right: final temperature 6,05 °C, balance 18,81 kJ = 18,81 kJ, about 19 °C (19,3 °C) without the latent heat.
+- The added condition does not contradict the energy balance two sentences later (18,8 kJ actually given out).
+- Content hash at the start and at the end: 257cacdb4fac6c54.
