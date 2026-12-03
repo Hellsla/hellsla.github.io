@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3f49f92c81dc9eee
+CONTENT-HASH: 2ca799a6a83cadb6
 ## Blocking
 (none)
 
 ## Polish
-1. Box 3 (etuvastus) — the answer only restates the formula and substitution; one reason step ("U_R = U − U_D by Kirchhoff, so R = U_R : I") would help a student who missed it. Optional.
-2. Box 2 (light halves) — "Miksi?" is answered by restating the lesson text; a prediction form ("what happens to each of the two values?") would test more. Optional.
-3. OLD: figure ominaiskayra — legend text "sininen LED" touches the blue curve at 390 px; for the visual review.
-4. OLD: opening question, exercises and the rest were outside this PR's scope and not judged.
+1. koe-4 now core: the sequence has four required experiments plus one optional; if a class runs long, koe-3 and koe-4 could share a table. Optional.
+2. No prediction precedes koe-4 (piidiodi, punainen, sininen); a one-line "which needs the highest voltage?" in the intro would give the data something to refute. Optional.
 
 ## Checked
-- Four pysahdy boxes, each right after the paragraph and figure carrying its idea (characteristic curve, solar-cell curve, resistor formula); one short question each, answer behind a closed "Vastaus", so nothing is disclosed before the student reads.
-- Box 1 (0,30 V forward) targets the real misconception that any forward voltage gives current; the answer names the threshold range.
-- Box 3 uses different numbers from the worked example (3,3 V, 1,8 V, 10 mA vs 6,0 V, 2,0 V, 20 mA) and converts mA to A.
-- Box 2 matches the figure "kenno" and the text before it; physics is correct.
-- Rendering at 390 px (selita capture): heading, question and Vastaus legible, unclipped, one reading column.
-- Boxes add little workload; paragraph lengths unchanged.
-- Finnish: glossary terms, units in LaTeX with decimal comma; no old spot stops the boxes working.
+- Diff is only `"optional": true` removed from koe-4; no wording or numbers changed.
+- koe-4 is the only experiment that varies the component with U, R and direction locked (vary = komponentti), so it is a controlled comparison.
+- It carries the slot goal that the threshold voltage depends on the component (about 0,6-0,7 V vs 1,8-3,3 V); making it core fits the goal, not just taste.
+- min 3 matches the three components, so the student must try each one before the result is revealed.
+- Workload stays within one lesson: four short sim runs of 3 readings each, with koe-5 still optional.
+- The conclusion (johtopaatos) and the Tarkista items rely on thresholds per component, so the experiment is needed on the core path.
 - Hash unchanged at start and end.

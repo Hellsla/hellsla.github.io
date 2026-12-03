@@ -91,7 +91,7 @@ Kirchhoff's voltage law for a loop:
 ```kaavat
 Kirchhoff's second law :: \sum \Delta V = 0
 ```
-where $\Delta V$ (V) is the change of potential in each part of the loop when the loop is traversed once. In the source from the negative terminal to the positive terminal $\Delta V = +U$, in a resistor in the direction of the current $\Delta V = -RI$, and in a wire $\Delta V = 0$. In a circuit of one loop with two resistors the law gives $U - R_1 I - R_2 I = 0$, that is, $U = R_1 I + R_2 I$.
+where $\Delta V$ (V) is the change of potential in each part of the loop when the loop is traversed once. In the source from the negative terminal to the positive terminal $\Delta V = +U$, in a resistor in the direction of the current $\Delta V = -RI$, against the current $\Delta V = +RI$, and in a wire $\Delta V = 0$. In a circuit of one loop with two resistors the law gives $U - R_1 I - R_2 I = 0$, that is, $U = R_1 I + R_2 I$.
 
 ```pysahdy
 In a one-loop circuit the resistors are $R_1 = 20\,\Omega$ and $R_2 = 10\,\Omega$. How many times larger is the voltage of $R_1$ than the voltage of $R_2$, and why?
@@ -200,10 +200,10 @@ The voltage of a voltage source is $12\,\text{V}$. From the positive terminal of
 ## Common misconception
 Many think that a resistor uses up current, so that the current after the resistor would be smaller than before it. A resistor changes electrical energy into its internal energy, but no charges disappear: an ammeter shows the same reading on both sides of a resistor. In a resistor the potential decreases, not the current.
 
-Another common mistake is to use the whole voltage of the source when calculating the current of a branch. If the current of the $30\,\Omega$ branch were wrongly calculated from the voltage $9.0\,\text{V}$, the result would be $0.30\,\text{A}$. The actual voltage of the branch is, however, $6.0\,\text{V}$, so $I_2 = 0.20\,\text{A}$. In the other branch $I_3 = 6.0\,\text{V} : 60\,\Omega = 0.10\,\text{A}$. Kirchhoff's current law holds: $0.20\,\text{A} + 0.10\,\text{A} = 0.30\,\text{A}$. A third mistake is to think that voltage is a property of a single point: voltage is always the potential difference between two points.
+Another common mistake is to use the whole voltage of the source when calculating the current of a branch. The actual voltage of the branch is smaller, because part of the source voltage remains across the resistor $R_1$, so the current of a branch is always calculated from the branch's own voltage. The result can be checked with Kirchhoff's current law: the currents of the branches add up to the current of the source. A third mistake is to think that voltage is a property of a single point: voltage is always the potential difference between two points.
 
 ## Summary
 - Kirchhoff's current law: the sum of the currents arriving at a junction is equal to the sum of the currents leaving it, because charge is conserved. Current is not used up in a resistor.
 - Potential $V$ is the voltage of a point relative to the zero point. Voltage is a potential difference $U_{AB} = V_A - V_B$, and it does not depend on the choice of the zero point.
 - Potential rises in the source from the negative terminal to the positive terminal, drops in a resistor in the direction of the current by $RI$, and stays the same in a wire.
-- Kirchhoff's voltage law: the sum of the changes of potential in a loop is zero, $\sum \Delta V = 0$. Therefore the voltage of the source is shared among the resistors of the loop, and the voltage across parallel branches is the same.
+- Kirchhoff's voltage law: the sum of the changes of potential in a loop is zero, $\sum \Delta V = 0$. In a loop with one source the voltage of the source is shared among the resistors of the loop, and the voltage across parallel branches is the same.

@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Sepän ahjossa kuumennettava rautatanko ei aluksi hehku lainkaan, vaikka se on jo polttavan kuuma. Sitten se alkaa hehkua tummanpunaisena. Kun tanko kuumenee lisää, se muuttuu oranssiksi, keltaiseksi ja lähes valkoiseksi. Huoneenlämpöinen tanko ei hehku. Silti lämpökamera näkee sen ja sinut pilkkopimeässäkin.",
+      "text": "Sepän ahjossa kuumennettava rautatanko ei aluksi hehku lainkaan, vaikka se on jo polttavan kuuma. Sitten se alkaa hehkua tummanpunaisena. Kun tanko kuumenee lisää, sen väri muuttuu.",
       "question": "Miksi hehkun väri muuttuu lämpötilan mukana, ja mitä lämpökamera näkee, jota silmä ei näe?"
     },
     {
@@ -47,7 +47,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 1: kuumempi kappale",
-      "prompt": "Kappaleen absoluuttinen lämpötila nostetaan $3000\\,\\text{K}$:sta $6000\\,\\text{K}$:iin. Miten käy sen säteilyn spektrin huipun eli voimakkaimman säteilyn aallonpituuden?",
+      "prompt": "Kappaleen lämpötila (kelvineinä) nostetaan $3000\\,\\text{K}$:sta $6000\\,\\text{K}$:iin. Miten käy sen säteilyn spektrin huipun eli voimakkaimman säteilyn aallonpituuden?",
       "justify": true,
       "reveal": {
         "after": "koe-1",
