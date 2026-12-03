@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e76de909aec34e7f
+CONTENT-HASH: fd04b2c46cfd5bd7
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] exercises.json fy1-8-L2-05 — tehtävä pyytää nimeämään vakioimattoman muuttujan, mutta vastauskenttä on vain prosenttia varten; ratkaisu kattaa asian, mutta se jää itsearvioinnin varaan. Ei muutosta vaadita.
 
 ## Checked
-- Round 2 delta (sign fix `r = -ΔT/Δt` in two Kaava blocks). Opened the fi-easy fy1-8-open-exercises-L3-1280-7 (six-row Kaava with the fix); the first block uses the same structure and was not opened separately.
-- Rows align at the relation sign, the minus reads clearly before the fraction, nothing clipped; Muunnokset and Sijoitus intact.
+- Delta (wording of L2-05, L3-03 and solution L2-05). Opened fy1-8-open-exercises-L2-1280-4 (L2-05 text, table, figure, solution open): the added sentences are fluent, layout intact, nothing clipped. L3-03 "mittauskerta" is a one-word change, read from the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
