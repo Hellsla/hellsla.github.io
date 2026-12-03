@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f63269a296553f75
+CONTENT-HASH: 79c2e65a6cd6b546
 
 ## Blocking
 
 ## Polish
-- solutions.md (fy1-3-L3-01, Answer) — The rounding reason names the reading 3.44 s and the true time 3.50 s, but the limiting datum is Δt_sys = −0.06 s (one significant figure as a difference). It is acceptable because −2 % is explicitly accepted and the tolerance 0.17 (relative) admits it (|−2 − (−1.714)| / 1.714 = 0.167). A clause "the delays are taken as exact" would make −1.7 % fully justified.
+- lessons/FY1/fy1-3/answers.py:39 — The comment still ends "-> −1,7 %", but the solution now gives −2 % as the answer and −1.7 % as also accepted. The value it computes (−1.714) is right. — Change the comment's ending to "-> −2 % (−1,7 % hyväksytään)" so it matches solutions.md:117.
 
 ## Checked
-- Recomputed in one script with my own formulas, compared with answers.py: L3-01 Δt_sys = 0.12 − 0.18 = −0.06 s, t_true = 3.50 s, ε = −1.714 % (answers.py −1.7143); L3-03 0.0600 cm; L3-06 0.002464 % (c = 2.998·10⁸ vs exact c differs only in the 5th figure), c·Δt = 18.0 m.
-- L2-08 previous blocker fixed: ranges 14.5 − 14.1 = 0.4 s and 14.5 − 14.2 = 0.3 s (table rows recomputed; sums 71.5 s and 71.8 s give 14.30 s and 14.36 s), ratios 6.7 and 5.0, so "at least five times" is right in exercises.json:313 and solutions.md:250.
-- L2-08 task text now asks for the spread comparison, so the solution asks nothing the task does not; exactly one correct option; "cannot be shown, not proven equal" follows the guardrail. The over-precise option's reworded feedback is correct.
-- L3-01 new task: the reading 3.44 s is given, the asked quantity (percentage of the true time, with sign) matches the formula ε = Δt_sys / t_true · 100 %; symbolic chain first; the check 3.50 → 3.44 is real; sign convention and mechanism right.
-- L3-03 now mixed units: 80.5 mm = 8.05 cm, 0.0809 m = 8.09 cm; part b) half-range 0.025 cm, systematic error 2.4× it ("about twice … clearly larger" holds); answer field takes a), answers.py converts the units itself.
-- L3-06 (former L2-09) moved unchanged; no stale L2-09 id left in exercises, solutions or answers.py.
-- Level counts 9 / 8 / 6, 23 in all, above the FY1 minimums 5/4/3, 20.
-- Hash f63269a296553f75 (--exercises --lang en) is the same at start and end.
+- Recomputed in one script from the task text: Δt_sys = 0.12 s − 0.18 s = −0.06 s, t_true = 3.44 s + 0.06 s = 3.50 s, ε = −1.714 %. This matches answers.py and exercises.json:331 (`answer` −1.714).
+- New rounding reason (solutions.md:117): the limiting datum is the difference −0.06 s, which has one significant figure, so −2 % is justified. Two figures (−1.7 %) are also accepted. This resolves my previous Polish item.
+- Tolerance 0.3 is relative (templates/virhe.js: max(0.02, tol)·|target|). It accepts [−2.23, −1.20]: −2 and −1.7 pass, and so does −1.744 (the near-miss −0.06/3.44, an acceptable minor slip).
+- Tolerance 0.3 rejects the wrong models: the wrong sign (+1.714), powers of ten (−17.14, −0.171), the start delay alone (−0.18/3.50 = −5.14 %) and the delays added together (−0.30/3.50 = −8.57 %).
+- The sign explanation and the reasonableness check (3.50 s → 3.44 s; 0.06 : 3.5 ≈ 0.017) are unchanged and consistent with −2 %.
+- Hash 79c2e65a6cd6b546 (--exercises --lang en) is the same at the start and the end.

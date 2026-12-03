@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 43c25fc0f0996ddb
+CONTENT-HASH: 727ccaa1d6c516da
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises.json fy1-3-L3-01 and solutions.md — the solution says "Pyöristys $-2\,\%$ kelpaa myös", but the tolerance 0,17 on -1,714 accepts only -1,54…-1,88, so -2 is not accepted by the check. Either drop the sentence or widen the tolerance to 0,3.
-- exercises.json fy1-3-L2-08 option 4 — the distractor feedback still says "$14{,}30\,\text{s}$ ja $14{,}36\,\text{s}$ pidetään vertailussa täsmällisinä", which is muddled (my earlier polish). Shorten it as proposed earlier.
+- exercises.json (L2-08, option 4 feedback) — "$14{,}30\,\text{s}$ ja $14{,}36\,\text{s}$ pidetään vertailussa täsmällisinä" is still muddled (carried over from the earlier round). Shorten it to: "Laskimen antamat $14{,}30\,\text{s}$ ja $14{,}36\,\text{s}$ ovat liian tarkkoja. Tulos ilmoitetaan pyöristettynä."
 
 ## Checked
-- Delta judged in context: L2-08 feedback and model answer now say "vaihteluväli ... vähintään viisinkertainen" (0,3/0,06 = 5 exactly) and define the range as the largest minus the smallest result. The earlier "yli" and "hajonta" slips are gone.
-- L3-01: the new explanation of two significant figures (the readings are given to the hundredth of a second) is correct. -1,714 % rounds to -1,7 %.
-- L3-01 tolerance 0,17 covers -1,7 and sensible roundings to -1,71.
-- Counts and levels, and the solution structure (Annettu to Järkevyys), are as I approved earlier. Nothing else changed.
+- Delta judged in context: L3-01 tolerance 0,3 on -1,714 accepts -1,2…-2,2, so -2 and -1,7 are both accepted. The solution's claim "-2 % kelpaa" and "-1,7 % kelpaa myös" now matches the check. My earlier polish is resolved.
+- The new rationale is sound. The difference -0,06 s has one significant figure, so one figure in the percentage is justified. It also fits the lesson rule that the result is rounded to the precision of the uncertainty.
+- The solution keeps its structure (Annettu to Järkevyys). The sanity check (0,06 s : 3,5 s ≈ 0,017) agrees with -1,714 %.
+- The tolerance is not so wide that it accepts the typical wrong answers. The sign error (+1,7) and the 3,44 s base (-1,744) are not the target of this tolerance and are not a concern.
 - Finnish and case after number+unit are correct in the changed lines.
+- Counts, levels and everything else are unchanged from my earlier pass. The hash is the same at the start and at the end.
