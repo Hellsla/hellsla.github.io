@@ -208,7 +208,7 @@ Avoimet: FY5 harventuma TEHTY (#846, nimiöt opettaja 2026-11-24, docs/audits/fy
 ## 14. Ahjo ja LUMA-tutor yhteiseen jaksopohjaan (opettaja 2026-11-13; alun perin juuri ennen vihkoja, 2026-12-03 alkaen vihkojen jälkeen, ks. kohta 16)
 Siirretään `ahjo.py` ja `lumatutor.py` jaksopohjan lohkoiksi niin, että sivut pysyvät tavulleen samoina kuten Kilparobotiikassa; puuttuvat lohkot yhteiseen kirjastoon. Jaettu: yksin.
 
-## 16. Vihkot FY1–FY8 (opettaja 2026-11-13; 2026-12-03 koordinaattorin chatissa: "haluan vihkot kohdan 8 jälkeen" = tiekartan kohta 8 Simulaatiot (työjono 10); siis ennen kirjavinkkejä, kohtaa 14 ja kohtaa 25)
+## 16. Vihkot FY1–FY8 (opettaja 2026-11-13; 2026-12-03 koordinaattorin chatissa: "haluan vihkot kohdan 8 jälkeen" = tiekartan kohta 8 Simulaatiot (työjono 10); siis ennen kirjavinkkejä, kohtaa 14 ja kohtaa 25; 2026-12-03 myös "siirrä 8 ja 9 ennen 7" = simulaatiot (10) ja vihkot ennen kohtaa 17, vaikka alla lukee "vasta kohtien 3, 17 ja 18 jälkeen")
 A5-vihkot kaikille kursseille tiiviillä asettelulla (`python scripts/print_book.py <C> --lang fi|en --publish`); FY1–FY4 tehdään uudelleen, FY5–FY8 uusia. Vasta kohtien 3, 17 ja 18
 jälkeen; rakenna sivusto vihkojen jälkeen (Vihkot-sivu).
 
