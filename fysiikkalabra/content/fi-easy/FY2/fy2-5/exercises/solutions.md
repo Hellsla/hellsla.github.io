@@ -221,11 +221,11 @@ Energia säilyy: se, mikä ei päädy lämmitykseen, menee savukaasujen ja katti
 **Muunnokset:** $1\,\text{kWh} = 3{,}6\,\text{MJ}$, joten $E_\text{hyöty} = 13\,300 \cdot 3{,}6\,\text{MJ}$. Hyötysuhteet ovat $85\,\% = 0{,}85$, $90\,\% = 0{,}90$ ja $70\,\% = 0{,}70$.
 **Sijoitus:** Lasketaan kuukaudet neljän kuukauden ryhmissä: $2100 + 1900 + 1600 + 1100$ eli $6700$, $600 + 250 + 200 + 250$ eli $1300$ ja $600 + 1100 + 1600 + 2000$ eli $5300$, joten summa on $6700 + 1300 + 5300 = 13\,300$, joten $E_\text{hyöty} = 13\,300\,\text{kWh} = 13\,300 \cdot 3{,}6\,\text{MJ} = 47\,880\,\text{MJ}$.
 
-Pelleteillä $m_\text{p} = \dfrac{E_\text{hyöty}}{\eta_\text{p} H_\text{p}} = \dfrac{47\,880\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3313\,\text{kg}$.
+Pelleteillä $m_\text{p} = \dfrac{E_\text{hyöty}}{\eta_\text{p} H_\text{p}} = \dfrac{47\,880\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3313{,}5\,\text{kg}$.
 
 Öljyllä $m_\text{ö} = \dfrac{E_\text{hyöty}}{\eta_\text{ö} H_\text{ö}} = \dfrac{47\,880\,\text{MJ}}{0{,}90 \cdot 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}} = 1310\,\text{kg}$.
 
-Hyötysuhteella $0{,}70$ pelletteihin menee $m_\text{p}' = \dfrac{E_\text{hyöty}}{\eta_\text{p}' H_\text{p}} = \dfrac{47\,880\,\text{MJ}}{0{,}70 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 4024\,\text{kg}$. Lisäkulutus on siis $4024\,\text{kg} - 3313\,\text{kg} = 710\,\text{kg}$.
+Hyötysuhteella $0{,}70$ pelletteihin menee $m_\text{p}' = \dfrac{E_\text{hyöty}}{\eta_\text{p}' H_\text{p}} = \dfrac{47\,880\,\text{MJ}}{0{,}70 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 4023{,}5\,\text{kg}$. Lisäkulutus on siis $4023{,}5\,\text{kg} - 3313{,}5\,\text{kg} = 710{,}0\,\text{kg} \approx 710\,\text{kg}$.
 **Vastaus:** Vuoden lämmitysenergia on $13\,300\,\text{kWh} = 47\,900\,\text{MJ}$. Pellettejä kuluu $3300\,\text{kg}$ eli noin $3{,}3$ tonnia, kaksi merkitsevää numeroa kuten hyötysuhteessa $85\,\%$ ja lämpöarvossa $17\,\tfrac{\text{MJ}}{\text{kg}}$. Öljyä kuluu $1300\,\text{kg}$. Huonolla säädöllä pellettejä kuluu noin $710\,\text{kg}$ enemmän.
 
 Pellettejä kuluu massana noin $2{,}5$ kertaa niin paljon kuin öljyä, mutta lämpöarvojen suhde on $40{,}6 : 17 = 2{,}4$. Ero johtuu hyötysuhteista. Öljykattilan hyötysuhde on suurempi ($0{,}90$ eikä $0{,}85$), joten öljyä tarvitaan vielä vähemmän: $2{,}4 \cdot (0{,}90 : 0{,}85) = 2{,}5$.

@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: de592b8af351e9f4
-Mode: full review (round 1; this round only the Kaava steps were rewritten)
+CONTENT-HASH: 25c574449d0388fd
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- k1 j) "yksinkertaisesta säteilytasapainomallista": FY2 scope leaves the radiative balance model to FY3; say "ilman ilmakehää Maan pinnan lämpötila olisi noin -18 °C".
-- Osa 2 has no task on measurement uncertainty or reliability (exam brief asks for one across the four); a short error-source part in k4 would fill it.
-- k2 b) and c), k4 b) and c), k5 a) Kaava are single formulas; fine for one-step parts.
+- fy2-k5 b rubric: "laskenta ei varastoi merkittävästi energiaa" reads more naturally as "palvelin ei varastoi".
+- Osa 3: both tasks are number-and-judgement; no experimental or data-driven design task. Acceptable (k6 reads a table, k7 builds a model); consider an experimental variant later.
+- fy2-k1-d "Sitä ei voi päätellä" is a weak distractor and k1-i is a bare multiplication; the real errors carry the items.
+- fy2-k6-d is 7 p in one calc part; the rubric splits it, but it is long. Fair for Osa 3.
 
 ## Checked
-- Structure: Osa 1 ten two-point items (20 p), Osa 2 four tasks of 15 p (answer two), Osa 3 two tasks of 20 p (answer one); max 70 p.
-- Kaava steps now begin from the basic law: eta = E_hyöty/E_pa then E = Hm in k3; eta = E_akku/E_verkko in k2; P = E/t, eta in k7; E = P_ka t with P_ka = osuus·P in k6 d. Solved in symbols before substitution.
-- Osa 1 distractors are real errors (Wh as kJ, loss share as efficiency, delivered instead of lost power); each solution says why the tempting option is wrong.
-- Osa 3 connects chapters with a table (k6) and a modelling comparison (k7); first parts are accessible; k6 d) judges a claim with numbers; k7 c) states the simplification.
-- Graph (k4 a), explanation, and the main model (E = Pt, eta, H) are all in every choice of two.
-- Mistake lists are real; "Hyväksytään myös" covers valid alternatives.
+- Round 3 change only: the k4 e) model answer now shows the two differences as aligned display rows with ΔE (880 − 860 = 20 kWh; 880 − 440 = 440 kWh). The numbers, the uncertainty bound 40 kWh and the conclusions are unchanged and match answers.py (k4-e-diff). The layout is clearer and the symbol is named before the numbers.
+- Earlier rounds still hold. Structure: Osa 1 10 x 2 p, Osa 2 two of four at 15 p, Osa 3 one of two at 20 p; maximum 70 p, 120 min realistic. practice.py check OK.
+- Osa 1 tests understanding with misconception distractors. Osa 2 meets the core whichever two tasks are chosen (P = E : t, eta, E = Hm, graph from data, uncertainty, explanations). Osa 3 is authentic, labelled source: example, names no formula, and starts accessibly.
+- Solutions follow Annettu to Järkevyys with real common mistakes. Scope respected (no work, Q = cmΔT, chained efficiencies).
+- Hash unchanged at the end.

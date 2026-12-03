@@ -1,22 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 46ac8e1c30d0df71
+CONTENT-HASH: 588cfd25965186aa
 
 ## Blocking
 
 ## Polish
-- solutions.md fy8-k6 (Kaava for $d_{1/2}$) — the row $\tfrac{R_0}{2} = R_0 e^{-\mu d_{1/2}}$ jumps straight to $d_{1/2} = \ln 2/\mu$. This is correct. Optionally add $\ln 2 = \mu d_{1/2}$ as in k3.
+- k3 c: λ for $T_{1/2} = 3{,}0\,\text{min}$ is $0{,}23105\,\text{min}^{-1}$, and the band's upper edge is $0{,}23108$. It is inside, but only just. That is acceptable, because the page has no answer field for an exam.
 
 ## Checked
-- The hash was 46ac8e1c30d0df71 at the start and the end.
-- The previous science PASS was for 74a741769156fbc5 (commit 0e62ee5a0d). Since then only solutions.md changed among the judged files: tasks.json and answers.py are unchanged.
-- A script removed the Kaava steps, collapsed whitespace and compared the rest: it is identical. The other edits are paragraph splits in Perustelu and Mallivastaus texts.
-- k2 b) and c): $eU_\text{k} = hf$ gives $U_\text{k} = \tfrac{h}{e}f$, so slope $= h/e$ and $h = e\,\Delta U_\text{k}/\Delta f$. Each extreme line gives its $h$, and $\Delta h = (h_\text{max} - h_\text{min})/2$. Recomputed: $h = 6{,}81 \cdot 10^{-34}\,\text{J}\,\text{s}$, which matches answers.py.
-- k3: $N_0/2 = N_0 e^{-\lambda T_{1/2}}$ gives $\lambda = \ln 2/T_{1/2}$. The derivation is correct.
-- k4 a)–c): $\Delta m$, $E_\text{s} = \Delta m c^2$, $E_\text{s}/A$; $Q = \Delta m c^2$; $E/m = Q/(m_\text{D} + m_\text{T})$. Recomputed: $28{,}30\,\text{MeV}$ ($7{,}07$ per nucleon), $Q = 17{,}59\,\text{MeV}$ and $3{,}37 \cdot 10^{14}\,\text{J/kg}$.
-- k5 a)–c): $E = hf$ and $c = f\lambda$ give $\lambda = hc/E$. The ionisation balance from $n = 2$ is $E_\text{fotoni} = \lvert E_2\rvert + E_\text{k}$, which is right. Recomputed: $656{,}5\,\text{nm}$, $121{,}6\,\text{nm}$ and $2{,}80\,\text{eV}$.
-- k6 c)–e):
-  - The linearisation $\ln R = \ln R_0 - \mu d$ is correct.
-  - The inverse-square factor at $r = 3r_0$ is $1/9$, combined with the attenuation, giving $d = \tfrac{1}{\mu}\ln\tfrac{\dot H_0/9}{\dot H}$. Recomputed: $31{,}4\,\text{mm}$.
-  - The Poisson net-count uncertainty $\sqrt{N + N_\text{t}}$ is now derived from the two counts' $\sqrt{N}$ added in quadrature. Recomputed: $3{,}9\,\%$.
-- k7: annihilation at rest, $2E = 2m_\text{e}c^2$, then $\lambda = hc/E$. Recomputed: $2{,}43\,\text{pm}$ and $0{,}321$ of the F-18 left after $3\,\text{h}$.
-- Every new Kaava step starts from the basic law and ends in the form substituted. No points, rubric or answer changed.
+- The hash was 588cfd25965186aa at the start and at the end. Full review (round 2). Since round 1 (92945597f4b61392), only three things changed:
+  - The k3 c λ tolerance went from 0,05 to 0,06.
+  - The k3 c N tolerance went from 0,17 to 0,19.
+  - The bracket about an answer field was removed from Hyväksytään myös.
+- **The new bands.** λ is $0{,}218 \pm 6\,\%$, which is $0{,}2049$–$0{,}2311\,\text{min}^{-1}$. N is $30{,}5 \pm 19\,\%$, which is $24{,}7$–$36{,}3$. For the accepted readings, with $N_0 = 800$ or $803$:
+  - $T_{1/2} = 3{,}0$: $\lambda = 0{,}231$, $N = 25{,}0$–$25{,}1$. Both inside.
+  - $3{,}1$: $0{,}224$, $28{,}0$–$28{,}1$. Inside.
+  - $3{,}18$: $0{,}218$, $30{,}4$–$30{,}5$. Inside.
+  - $3{,}2$: $0{,}217$, $31{,}1$–$31{,}2$. Inside.
+  - $3{,}3$: $0{,}210$, $34{,}3$–$34{,}4$. Inside.
+  - Hyväksytään myös gives $\lambda = 0{,}21$–$0{,}23$, so $N = 25{,}4$–$34{,}4$ and its stated $N = 26$–$35$. All inside both bands.
+- The edited Hyväksytään myös line no longer describes an answer field the exam does not have. It agrees with the fits: the ln-fit gives $\lambda = 0{,}2180$, $N_0 = 802$ and $N(15) = 30{,}5$.
+- The solution's own path also lies inside the bands: $T_{1/2} = 3{,}2$, $\lambda = 0{,}217$, $N \approx 31$.
+- The rest of the exam is unchanged since the round-1 full review. In that review one script recomputed every k1–k7 number from the task data, and all agreed with answers.py. Each k1 item has exactly one correct option, the physics and scope were right, and the rubric points add up (practice.py check OK).
