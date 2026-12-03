@@ -7,7 +7,7 @@
 </svg>
 
 ## Key idea
-Uniform motion is motion along a straight line at constant speed: in equal intervals of time, the object travels equal distances. Speed tells you how far the object travels in one second, so its unit is metres per second (m/s). If a trolley moves two metres every second, its speed is $2\,\text{m/s}$.
+Uniform motion is motion along a straight line at constant speed: in equal intervals of time, the object travels equal distances. Speed tells you how far the object travels in one second, so its unit is metres per second ($\text{m/s}$). If a trolley moves two metres every second, its speed is $2\,\text{m/s}$.
 
 <svg data-fig="motion" data-style="house" viewBox="0 0 600 330" role="img" aria-label="Motion diagram in which the same trolley is drawn at five consecutive instants: 0 s, 1 s, 2 s, 3 s and 4 s. The gaps between the trolleys are equal, and under each gap there is an equally long bracket Δs: in uniform motion an object travels equal distances in equal intervals of time. The gaps are drawn to scale, and the trolleys are the same size." style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-5-motion.webp" x="0" y="-1.2" width="600" height="337.5" preserveAspectRatio="none"/>
@@ -49,7 +49,7 @@ Suppose that at the start of the observation ($t = 0$) an object is at position 
 ```latex
 s = s_0 + v t
 ```
-where $s$ is the position (m) measured from the chosen zero point, $s_0$ the initial position (m), $v$ the speed (m/s) and $t$ the time from the start (s). The distance travelled by the object is $\Delta s = s - s_0 = vt$. In the examples of this chapter the object moves in the positive direction, so the velocity is positive.
+where $s$ is the position ($\text{m}$) measured from the chosen zero point, $s_0$ the initial position ($\text{m}$), $v$ the speed ($\text{m/s}$) and $t$ the time from the start ($\text{s}$). The distance travelled by the object is $\Delta s = s - s_0 = vt$. In the examples of this chapter the object moves in the positive direction, so the velocity is positive.
 
 ### Speed from a graph
 The $(t, s)$ graph is a straight line, and the slope of the line is the speed:
@@ -173,7 +173,7 @@ For 15 February 2026 the same model gives a distance from the Sun of $142.6\,\te
 
 The Earth orbits the Sun, so the probe's distance from the Earth differs from its distance from the Sun by up to about $1\,\text{AU}$ over the year.
 
-The difference of $0.5\,\text{AU}$ is smaller than this: the model and the observation agree to within about $1\,\text{AU}$, and this comparison cannot test the model more precisely. That is less than one percent of the distance, so the constant-speed model suits predictions over a few years.
+The difference between the model and the observation is about $0.5\,\text{AU}$, which is smaller than the variation in the distance over a year (about $1\,\text{AU}$): the model and the observation agree to within about $1\,\text{AU}$, and this comparison cannot test the model more precisely. That is less than one percent of the distance, so the constant-speed model suits predictions over a few years.
 
 ## Common misconception
 Many people think that in uniform motion the position doubles when the time doubles. This happens only if the motion starts from the zero point. When a trolley starts at $s_0 = 6\,\text{m}$ and moves at $2.0\,\text{m/s}$, it is at $10\,\text{m}$ at $2.0\,\text{s}$ and at $14\,\text{m}$ at $4.0\,\text{s}$, not at $20\,\text{m}$. The distance, however, does double: $4.0\,\text{m}$ becomes $8.0\,\text{m}$. Another mistake is to calculate the speed as the quotient of position and time $s : t$ instead of the quotient of the change in position and the time interval: the speed is $\Delta s : \Delta t$, not $s : t$, when $s_0 \neq 0$.
