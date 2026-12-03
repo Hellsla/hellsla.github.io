@@ -10,74 +10,179 @@
 
 All the phenomena of the module start from **oscillation**: a body moves back and forth on both sides of its equilibrium position, and the motion is described by the period $T$, the frequency $f$ and the amplitude $A$. The period of a spring and of a pendulum is set by the oscillator itself. A **wave** is an oscillation that travels through a medium: the particles oscillate in place, and the wave carries energy but not matter. **Sound** is a longitudinal pressure wave. Its pitch is set by the frequency and its loudness by the intensity.
 
-<svg data-fig="kartta" viewBox="0 0 380 896" role="img" aria-label="Recognition chart: how do I tell which law to use? Start by asking whether the task is about a motion or a wave, and see which sign fits. Mass on a spring: the period of the oscillator is two pi times the square root of the mass divided by the spring constant. Pendulum, small angle: the period is two pi times the square root of the length divided by the acceleration of free fall. Wave speed, frequency, wavelength: the wave equation, speed is frequency times wavelength. Two sources, reinforce: the path difference is a whole number times the wavelength. Two sources, cancel: the path difference is a whole number plus a half, times the wavelength. String or open pipe: a standing wave, the natural frequency is n times the speed divided by twice the length. Two almost equal frequencies: beats, the beat frequency is the absolute value of the difference of the frequencies. Source or observer moves: the frequency changes, this is the Doppler effect. Loudness in decibels: the sound intensity level is ten times the base-ten logarithm of the ratio of the intensity to the threshold intensity, in decibels." style="max-width:100%;font-size:21px">
-  <line x1="14" y1="80" x2="14" y2="837" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+<svg data-fig="kartta" viewBox="0 0 380 2150" role="img" aria-label="Recognition chart: how do I know which law to use? Start by asking whether the task is about motion or a wave, and see which sign fits. Under each sign is a situation picture. Mass on a spring: the period of the oscillator is two pi times the square root of mass divided by the spring constant. The picture shows a mass m at the end of a spring, spring constant k, fixed to a wall on a smooth surface. Pendulum, small angle: the period is two pi times the square root of length divided by the acceleration of free fall. The picture shows a pendulum string of length l at an angle theta from the vertical. Wave speed, frequency, wavelength: the wave equation, speed is frequency times wavelength. The picture shows a sine wave with its wavelength lambda marked and the velocity of propagation pointing right. Two sources, reinforcement: the path difference is a whole number times the wavelength. The picture shows two sources sending waves to a point over distances s one and s two, with a large wave at the point. Two sources, cancellation: the path difference is a whole number plus a half times the wavelength. The picture shows the same arrangement but a straight line at the point, so the wave has cancelled. String or open pipe: standing wave, the natural frequency is n times the speed divided by twice the length. The picture shows the standing wave of a string vibrating between fixed ends, length L. Two nearly equal frequencies: beats, the beat frequency is the absolute difference of the frequencies. The picture shows a wave whose strength varies along a dashed envelope. Source or observer moves: the frequency changes, the Doppler effect. The picture shows the wavefronts of a moving source close together ahead of it and far apart behind it, the source&#x27;s velocity pointing right. Sound level in decibels: the sound level is ten times the base-ten logarithm of the ratio of the intensity to the threshold intensity, in decibels. The picture shows a loudspeaker sending out sound of intensity I." style="max-width:100%;font-size:21px">
+  <line x1="14" y1="80" x2="14" y2="2023" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
   <rect x="8" y="8" width="364" height="72" rx="12" fill="#f1dfb5" stroke="#d9b26a" stroke-width="2.5"/>
   <foreignObject x="25" y="21.5" width="330" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:21px">$\textbf{how do I tell the law?}$</div></foreignObject>
   <foreignObject x="20" y="52" width="340" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px">$\text{motion or wave? look at the sign}$</div></foreignObject>
-  <line x1="14" y1="134" x2="30" y2="134" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="98" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <line x1="14" y1="202" x2="30" y2="202" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="98" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
   <foreignObject x="44" y="108.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{mass on a spring}$</div></foreignObject>
   <line x1="40" y1="138" x2="362" y2="138" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="143" width="156" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{period}$</div></foreignObject>
-  <rect x="212" y="140" width="150" height="28" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="216" y="133.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{m/k}$</div></foreignObject>
-  <line x1="14" y1="220" x2="30" y2="220" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="184" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="194.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{pendulum, small angle}$</div></foreignObject>
-  <line x1="40" y1="224" x2="362" y2="224" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="229" width="156" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{period}$</div></foreignObject>
-  <rect x="212" y="226" width="150" height="28" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="216" y="219.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{l/g}$</div></foreignObject>
-  <line x1="14" y1="306" x2="30" y2="306" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="270" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="280.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{wave speed, frequency, wavelength}$</div></foreignObject>
-  <line x1="40" y1="310" x2="362" y2="310" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="315" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{wave equation}$</div></foreignObject>
-  <rect x="238" y="314" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="316" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = f\lambda$</div></foreignObject>
-  <line x1="14" y1="392" x2="30" y2="392" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="356" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="366.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{two sources, reinforce}$</div></foreignObject>
-  <line x1="40" y1="396" x2="362" y2="396" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="401" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{path difference}$</div></foreignObject>
-  <rect x="238" y="400" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="402" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta s = n\lambda$</div></foreignObject>
-  <line x1="14" y1="478" x2="30" y2="478" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="442" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="452.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{two sources, cancel}$</div></foreignObject>
-  <line x1="40" y1="482" x2="362" y2="482" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="487" width="146" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{path difference}$</div></foreignObject>
-  <rect x="202" y="486" width="160" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="206" y="488" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta s = (n + 1/2)\lambda$</div></foreignObject>
-  <line x1="14" y1="564" x2="30" y2="564" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="528" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="538.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{string or open pipe}$</div></foreignObject>
-  <line x1="40" y1="568" x2="362" y2="568" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="573" width="176" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{standing wave}$</div></foreignObject>
-  <rect x="232" y="572" width="130" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="236" y="574" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$f_n = n\,v/(2L)$</div></foreignObject>
-  <line x1="14" y1="650" x2="30" y2="650" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="614" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="624.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{two almost equal frequencies}$</div></foreignObject>
-  <line x1="40" y1="654" x2="362" y2="654" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="659" width="156" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{beats}$</div></foreignObject>
-  <rect x="212" y="658" width="150" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="216" y="660" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$f_\text{H} = |f_1 - f_2|$</div></foreignObject>
-  <line x1="14" y1="736" x2="30" y2="736" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="700" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="710.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{source or observer moves}$</div></foreignObject>
-  <line x1="40" y1="740" x2="362" y2="740" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="745" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{frequency changes}$</div></foreignObject>
-  <rect x="238" y="744" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="746" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{Doppler}$</div></foreignObject>
-  <line x1="14" y1="837" x2="30" y2="837" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="786" width="342" height="102" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="796.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{loudness in decibels}$</div></foreignObject>
-  <line x1="40" y1="826" x2="362" y2="826" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="831" width="314" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{intensity level}$</div></foreignObject>
-  <rect x="172" y="860" width="190" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="176" y="862" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$L = 10\lg(I/I_0)\,\text{dB}$</div></foreignObject>
+  <foreignObject x="44" y="144" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{period}$</div></foreignObject>
+  <rect x="212" y="142" width="150" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="216" y="134.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{m/k}$</div></foreignObject>
+  <rect x="40" y="172" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,176) scale(1.6)">
+  <line x1="8" y1="14" x2="8" y2="52" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="8" y1="23" x2="2" y2="29" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="8" y1="31" x2="2" y2="37" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="8" y1="39" x2="2" y2="45" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="8" y1="47" x2="2" y2="53" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="8" y1="55" x2="2" y2="61" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="8" y1="52" x2="136" y2="52" stroke="#1f2933" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M10,38 L14,30 L18.5,46 L23,30 L27.5,46 L32,30 L36.5,46 L41,30 L45.5,46 L50,30 L54.5,46 L59,30 L63.5,46 L70,38" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="70" y="26" width="28" height="26" rx="2" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <foreignObject x="77" y="32.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
+  <foreignObject x="33" y="15.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$k$</div></foreignObject>
+  <line x1="112" y1="22" x2="112" y2="52" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 3"/>
+  <line x1="98" y1="18" x2="123" y2="18" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="124" y1="18" x2="116" y2="22.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="124" y1="18" x2="116" y2="13.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="128" y="11.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  </g>
+  <line x1="14" y1="424" x2="30" y2="424" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="320" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="330.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{pendulum, small angle}$</div></foreignObject>
+  <line x1="40" y1="360" x2="362" y2="360" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="366" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{period}$</div></foreignObject>
+  <rect x="212" y="364" width="150" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="216" y="356.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{l/g}$</div></foreignObject>
+  <rect x="40" y="394" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,398) scale(1.6)">
+  <line x1="40" y1="6" x2="104" y2="6" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="72" y1="6" x2="72" y2="58" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 3"/>
+  <line x1="72" y1="6" x2="91.5" y2="47.5" stroke="#1f2933" stroke-width="1.8" stroke-linecap="butt"/>
+  <circle cx="91.5" cy="47.5" r="7" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <path d="M72,22 A16,16 0 0 0 79,20.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <foreignObject x="80" y="25.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$\theta$</div></foreignObject>
+  <foreignObject x="44" y="23.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:11px">$l$</div></foreignObject>
+  </g>
+  <line x1="14" y1="646" x2="30" y2="646" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="542" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="552.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{wave speed, frequency, wavelength}$</div></foreignObject>
+  <line x1="40" y1="582" x2="362" y2="582" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="588" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{wave equation}$</div></foreignObject>
+  <rect x="238" y="586" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="242" y="589" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = f\lambda$</div></foreignObject>
+  <rect x="40" y="616" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,620) scale(1.6)">
+  <line x1="8" y1="37" x2="136" y2="37" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M12,37 L13,35 L14,33.5 L15.5,32 L16.5,30.5 L17.5,29 L18.5,27.5 L20,26 L21,25 L22,24.5 L23,23.5 L24.5,23 L25.5,23 L26.5,23 L27.5,23 L29,23.5 L30,24.5 L31,25 L32,26 L33.5,27.5 L34.5,29 L35.5,30.5 L36.5,32 L38,33.5 L39,35 L40,37 L41,39 L42,40.5 L43.5,42 L44.5,43.5 L45.5,45 L46.5,46.5 L48,48 L49,49 L50,49.5 L51,50.5 L52.5,51 L53.5,51 L54.5,51 L55.5,51 L57,50.5 L58,49.5 L59,49 L60,48 L61.5,46.5 L62.5,45 L63.5,43.5 L64.5,42 L66,40.5 L67,39 L68,37 L69,35 L70,33.5 L71.5,32 L72.5,30.5 L73.5,29 L74.5,27.5 L76,26 L77,25 L78,24.5 L79,23.5 L80.5,23 L81.5,23 L82.5,23 L83.5,23 L85,23.5 L86,24.5 L87,25 L88,26 L89.5,27.5 L90.5,29 L91.5,30.5 L92.5,32 L94,33.5 L95,35 L96,37 L97,39 L98,40.5 L99.5,42 L100.5,43.5 L101.5,45 L102.5,46.5 L104,48 L105,49 L106,49.5 L107,50.5 L108.5,51 L109.5,51 L110.5,51 L111.5,51 L113,50.5 L114,49.5 L115,49 L116,48 L117.5,46.5 L118.5,45 L119.5,43.5 L120.5,42 L122,40.5 L123,39 L124,37" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="12" y1="62" x2="68" y2="62" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="12" y1="58" x2="12" y2="66" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="68" y1="58" x2="68" y2="66" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="33" y="55.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\lambda$</div></foreignObject>
+  <line x1="96" y1="14" x2="127" y2="14" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="128" y1="14" x2="120" y2="18.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="128" y1="14" x2="120" y2="9.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="132" y="7.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  </g>
+  <line x1="14" y1="868" x2="30" y2="868" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="764" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="774.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{two sources, reinforce}$</div></foreignObject>
+  <line x1="40" y1="804" x2="362" y2="804" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="810" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{path difference}$</div></foreignObject>
+  <rect x="238" y="808" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="242" y="811" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta s = n\lambda$</div></foreignObject>
+  <rect x="40" y="838" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,842) scale(1.6)">
+  <circle cx="14" cy="18" r="4" fill="#1f2933"/>
+  <line x1="14" y1="18" x2="100" y2="36" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <circle cx="14" cy="54" r="4" fill="#1f2933"/>
+  <line x1="14" y1="54" x2="100" y2="36" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="43" y="13.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$s_1$</div></foreignObject>
+  <foreignObject x="43" y="49.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$s_2$</div></foreignObject>
+  <circle cx="100" cy="36" r="4" fill="#1f2933"/>
+  <path d="M108,36 L108.5,35 L108.5,34.5 L109,33.5 L109.5,33 L109.5,32 L110,31 L110,30.5 L110.5,29.5 L111,29 L111,28.5 L111.5,27.5 L112,27 L112,26.5 L112.5,26 L113,25.5 L113,25 L113.5,24.5 L114,24 L114,24 L114.5,23.5 L114.5,23.5 L115,23 L115.5,23 L115.5,23 L116,23 L116.5,23 L116.5,23 L117,23 L117.5,23.5 L117.5,23.5 L118,24 L118,24 L118.5,24.5 L119,25 L119,25.5 L119.5,26 L120,26.5 L120,27 L120.5,27.5 L121,28.5 L121,29 L121.5,29.5 L122,30.5 L122,31 L122.5,32 L122.5,33 L123,33.5 L123.5,34.5 L123.5,35 L124,36 L124.5,37 L124.5,37.5 L125,38.5 L125.5,39 L125.5,40 L126,41 L126,41.5 L126.5,42.5 L127,43 L127,43.5 L127.5,44.5 L128,45 L128,45.5 L128.5,46 L129,46.5 L129,47 L129.5,47.5 L130,48 L130,48 L130.5,48.5 L130.5,48.5 L131,49 L131.5,49 L131.5,49 L132,49 L132.5,49 L132.5,49 L133,49 L133.5,48.5 L133.5,48.5 L134,48 L134,48 L134.5,47.5 L135,47 L135,46.5 L135.5,46 L136,45.5 L136,45 L136.5,44.5 L137,43.5 L137,43 L137.5,42.5 L138,41.5 L138,41 L138.5,40 L138.5,39 L139,38.5 L139.5,37.5 L139.5,37 L140,36" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <line x1="14" y1="1105" x2="30" y2="1105" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="986" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="996.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{two sources, cancel}$</div></foreignObject>
+  <line x1="40" y1="1026" x2="362" y2="1026" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1032" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{path difference}$</div></foreignObject>
+  <rect x="44" y="1058" width="170" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="48" y="1061" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta s = (n + 1/2)\lambda$</div></foreignObject>
+  <rect x="40" y="1090" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1094) scale(1.6)">
+  <circle cx="14" cy="18" r="4" fill="#1f2933"/>
+  <line x1="14" y1="18" x2="100" y2="36" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <circle cx="14" cy="54" r="4" fill="#1f2933"/>
+  <line x1="14" y1="54" x2="100" y2="36" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="43" y="13.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$s_1$</div></foreignObject>
+  <foreignObject x="43" y="49.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$s_2$</div></foreignObject>
+  <circle cx="100" cy="36" r="4" fill="#1f2933"/>
+  <line x1="108" y1="36" x2="140" y2="36" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  </g>
+  <line x1="14" y1="1342" x2="30" y2="1342" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="1238" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="1248.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{string or open pipe}$</div></foreignObject>
+  <line x1="40" y1="1278" x2="362" y2="1278" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1284" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{standing wave}$</div></foreignObject>
+  <rect x="222" y="1282" width="140" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="226" y="1285" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$f_n = n\,v/(2L)$</div></foreignObject>
+  <rect x="40" y="1312" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1316) scale(1.6)">
+  <circle cx="14" cy="38" r="3.5" fill="#1f2933"/>
+  <circle cx="130" cy="38" r="3.5" fill="#1f2933"/>
+  <path d="M14,38 L15,36.5 L16.5,35.5 L17.5,34.5 L18.5,33 L20,32 L21,30.5 L22,29.5 L23.5,28.5 L24.5,27.5 L25.5,26 L27,25.5 L28,24.5 L29,23.5 L30,22.5 L31.5,22 L32.5,21 L33.5,20.5 L35,20 L36,19.5 L37,19 L38.5,18.5 L39.5,18.5 L40.5,18 L42,18 L43,18 L44,18 L45.5,18 L46.5,18.5 L47.5,18.5 L49,19 L50,19.5 L51,20 L52.5,20.5 L53.5,21 L54.5,22 L56,22.5 L57,23.5 L58,24.5 L59,25.5 L60.5,26 L61.5,27.5 L62.5,28.5 L64,29.5 L65,30.5 L66,32 L67.5,33 L68.5,34.5 L69.5,35.5 L71,36.5 L72,38 L73,39.5 L74.5,40.5 L75.5,41.5 L76.5,43 L78,44 L79,45.5 L80,46.5 L81.5,47.5 L82.5,48.5 L83.5,50 L85,50.5 L86,51.5 L87,52.5 L88,53.5 L89.5,54 L90.5,55 L91.5,55.5 L93,56 L94,56.5 L95,57 L96.5,57.5 L97.5,57.5 L98.5,58 L100,58 L101,58 L102,58 L103.5,58 L104.5,57.5 L105.5,57.5 L107,57 L108,56.5 L109,56 L110.5,55.5 L111.5,55 L112.5,54 L114,53.5 L115,52.5 L116,51.5 L117,50.5 L118.5,50 L119.5,48.5 L120.5,47.5 L122,46.5 L123,45.5 L124,44 L125.5,43 L126.5,41.5 L127.5,40.5 L129,39.5 L130,38" fill="none" stroke="#1971c2" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M14,38 L15,39.5 L16.5,40.5 L17.5,41.5 L18.5,43 L20,44 L21,45.5 L22,46.5 L23.5,47.5 L24.5,48.5 L25.5,50 L27,50.5 L28,51.5 L29,52.5 L30,53.5 L31.5,54 L32.5,55 L33.5,55.5 L35,56 L36,56.5 L37,57 L38.5,57.5 L39.5,57.5 L40.5,58 L42,58 L43,58 L44,58 L45.5,58 L46.5,57.5 L47.5,57.5 L49,57 L50,56.5 L51,56 L52.5,55.5 L53.5,55 L54.5,54 L56,53.5 L57,52.5 L58,51.5 L59,50.5 L60.5,50 L61.5,48.5 L62.5,47.5 L64,46.5 L65,45.5 L66,44 L67.5,43 L68.5,41.5 L69.5,40.5 L71,39.5 L72,38 L73,36.5 L74.5,35.5 L75.5,34.5 L76.5,33 L78,32 L79,30.5 L80,29.5 L81.5,28.5 L82.5,27.5 L83.5,26 L85,25.5 L86,24.5 L87,23.5 L88,22.5 L89.5,22 L90.5,21 L91.5,20.5 L93,20 L94,19.5 L95,19 L96.5,18.5 L97.5,18.5 L98.5,18 L100,18 L101,18 L102,18 L103.5,18 L104.5,18.5 L105.5,18.5 L107,19 L108,19.5 L109,20 L110.5,20.5 L111.5,21 L112.5,22 L114,22.5 L115,23.5 L116,24.5 L117,25.5 L118.5,26 L119.5,27.5 L120.5,28.5 L122,29.5 L123,30.5 L124,32 L125.5,33 L126.5,34.5 L127.5,35.5 L129,36.5 L130,38" fill="none" stroke="#1971c2" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M14,38 L15,39.5 L16.5,40.5 L17.5,41.5 L18.5,43 L20,44 L21,45.5 L22,46.5 L23.5,47.5 L24.5,48.5 L25.5,50 L27,50.5 L28,51.5 L29,52.5 L30,53.5 L31.5,54 L32.5,55 L33.5,55.5 L35,56 L36,56.5 L37,57 L38.5,57.5 L39.5,57.5 L40.5,58 L42,58 L43,58 L44,58 L45.5,58 L46.5,57.5 L47.5,57.5 L49,57 L50,56.5 L51,56 L52.5,55.5 L53.5,55 L54.5,54 L56,53.5 L57,52.5 L58,51.5 L59,50.5 L60.5,50 L61.5,48.5 L62.5,47.5 L64,46.5 L65,45.5 L66,44 L67.5,43 L68.5,41.5 L69.5,40.5 L71,39.5 L72,38 L73,36.5 L74.5,35.5 L75.5,34.5 L76.5,33 L78,32 L79,30.5 L80,29.5 L81.5,28.5 L82.5,27.5 L83.5,26 L85,25.5 L86,24.5 L87,23.5 L88,22.5 L89.5,22 L90.5,21 L91.5,20.5 L93,20 L94,19.5 L95,19 L96.5,18.5 L97.5,18.5 L98.5,18 L100,18 L101,18 L102,18 L103.5,18 L104.5,18.5 L105.5,18.5 L107,19 L108,19.5 L109,20 L110.5,20.5 L111.5,21 L112.5,22 L114,22.5 L115,23.5 L116,24.5 L117,25.5 L118.5,26 L119.5,27.5 L120.5,28.5 L122,29.5 L123,30.5 L124,32 L125.5,33 L126.5,34.5 L127.5,35.5 L129,36.5 L130,38" fill="none" stroke="#9ec3ea" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="14" cy="38" r="3.5" fill="#1f2933"/>
+  <circle cx="72" cy="38" r="3.5" fill="#1f2933"/>
+  <circle cx="130" cy="38" r="3.5" fill="#1f2933"/>
+  <line x1="14" y1="66" x2="130" y2="66" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="14" y1="62" x2="14" y2="70" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="130" y1="62" x2="130" y2="70" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="65" y="59.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$L$</div></foreignObject>
+  </g>
+  <line x1="14" y1="1564" x2="30" y2="1564" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="1460" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="1470.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{two almost equal frequencies}$</div></foreignObject>
+  <line x1="40" y1="1500" x2="362" y2="1500" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1506" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{beats}$</div></foreignObject>
+  <rect x="212" y="1504" width="150" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="216" y="1507" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$f_\text{H} = |f_1 - f_2|$</div></foreignObject>
+  <rect x="40" y="1534" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1538) scale(1.6)">
+  <path d="M8,36 L9.5,21.5 L10.5,20.5 L12,34 L13,48.5 L14.5,51.5 L15.5,40 L17,25.5 L18,21.5 L19.5,30.5 L21,44 L22,49 L23.5,42 L24.5,30.5 L26,25 L27,30 L28.5,39.5 L30,44 L31,41 L32.5,34.5 L33.5,31 L35,32.5 L36,36.5 L37.5,38 L38.5,37 L40,36 L41.5,35 L42.5,34 L44,35.5 L45,39.5 L46.5,41 L47.5,37.5 L49,31 L50,28 L51.5,32.5 L53,42 L54,47 L55.5,41.5 L56.5,30 L58,23 L59,28 L60.5,41.5 L62,50.5 L63,46.5 L64.5,32 L65.5,20.5 L67,23.5 L68,38 L69.5,51.5 L70.5,50.5 L72,36 L73.5,21.5 L74.5,20.5 L76,34 L77,48.5 L78.5,51.5 L79.5,40 L81,25.5 L82,21.5 L83.5,30.5 L85,44 L86,49 L87.5,42 L88.5,30.5 L90,25 L91,30 L92.5,39.5 L94,44 L95,41 L96.5,34.5 L97.5,31 L99,32.5 L100,36.5 L101.5,38 L102.5,37 L104,36 L105.5,35 L106.5,34 L108,35.5 L109,39.5 L110.5,41 L111.5,37.5 L113,31 L114,28 L115.5,32.5 L117,42 L118,47 L119.5,41.5 L120.5,30 L122,23 L123,28 L124.5,41.5 L126,50.5 L127,46.5 L128.5,32 L129.5,20.5 L131,23.5 L132,38 L133.5,51.5 L134.5,50.5 L136,36" fill="none" stroke="#1971c2" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M8,19 L12,19.5 L16,20.5 L20,22 L24,24 L28,26.5 L32,29.5 L36,32.5 L40,36 L44,32.5 L48,29.5 L52,26.5 L56,24 L60,22 L64,20.5 L68,19.5 L72,19 L76,19.5 L80,20.5 L84,22 L88,24 L92,26.5 L96,29.5 L100,32.5 L104,36 L108,32.5 L112,29.5 L116,26.5 L120,24 L124,22 L128,20.5 L132,19.5 L136,19" fill="none" stroke="#e8590c" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <path d="M8,53 L12,52.5 L16,51.5 L20,50 L24,48 L28,45.5 L32,42.5 L36,39.5 L40,36 L44,39.5 L48,42.5 L52,45.5 L56,48 L60,50 L64,51.5 L68,52.5 L72,53 L76,52.5 L80,51.5 L84,50 L88,48 L92,45.5 L96,42.5 L100,39.5 L104,36 L108,39.5 L112,42.5 L116,45.5 L120,48 L124,50 L128,51.5 L132,52.5 L136,53" fill="none" stroke="#e8590c" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  </g>
+  <line x1="14" y1="1786" x2="30" y2="1786" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="1682" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="1692.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{source or observer moves}$</div></foreignObject>
+  <line x1="40" y1="1722" x2="362" y2="1722" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1728" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{frequency changes}$</div></foreignObject>
+  <rect x="238" y="1726" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="242" y="1729" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{Doppler}$</div></foreignObject>
+  <rect x="40" y="1756" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1760) scale(1.6)">
+  <circle cx="90" cy="37" r="5" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+  <circle cx="84" cy="37" r="14" fill="none" stroke="#1971c2" stroke-width="1.8"/>
+  <circle cx="78" cy="37" r="23" fill="none" stroke="#1971c2" stroke-width="1.8"/>
+  <circle cx="72" cy="37" r="32" fill="none" stroke="#1971c2" stroke-width="1.8"/>
+  <circle cx="90" cy="37" r="4" fill="#1f2933"/>
+  <line x1="96" y1="62" x2="127" y2="62" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="128" y1="62" x2="120" y2="66.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="128" y1="62" x2="120" y2="57.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="132" y="55.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  </g>
+  <line x1="14" y1="2023" x2="30" y2="2023" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="1904" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="1914.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{loudness in decibels}$</div></foreignObject>
+  <line x1="40" y1="1944" x2="362" y2="1944" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1950" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{intensity level}$</div></foreignObject>
+  <rect x="44" y="1976" width="190" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="48" y="1979" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$L = 10\lg(I/I_0)\,\text{dB}$</div></foreignObject>
+  <rect x="40" y="2008" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,2012) scale(1.6)">
+  <path d="M14,28 L26,28 L40,16 L40,58 L26,46 L14,46 Z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M46.5,25 A12,12 0 0 1 46.5,49" fill="none" stroke="#1971c2" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M48.5,15 A22,22 0 0 1 48.5,59" fill="none" stroke="#1971c2" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M50.5,5 A32,32 0 0 1 50.5,69" fill="none" stroke="#1971c2" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="111" y="30.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$I$</div></foreignObject>
+  </g>
 </svg>
 
 In the wave problems of the exam it pays to ask first what determines which quantity. The source determines the frequency, the medium the speed, and the wavelength follows from them. When a wave meets an obstacle, a gap or another wave, it reflects, diffracts or interferes, and in every case what decides is comparing distances with the wavelength.

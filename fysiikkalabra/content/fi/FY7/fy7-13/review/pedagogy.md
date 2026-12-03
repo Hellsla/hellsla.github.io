@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2d678ce31d6ce5bc
+CONTENT-HASH: 8d53a41bd96fe493
 
 ## Blocking
 (none)
@@ -7,8 +7,8 @@ CONTENT-HASH: 2d678ce31d6ce5bc
 ## Polish
 (none)
 
-## Vanhan sisällön löydökset
-(none from this batch review)
-
 ## Checked
-batch delta review: kolme Pysähdy ja mieti -lohkoa (```pysahdy): kysymys ennen vastausta, suomi ja yksiköt LaTeXina, fysiikka ja luvut tarkistettu uudelleen laskemalla, sopii lukuun ja kielelle 16–19-vuotiaille.
+- lesson.md:48 lisätty virke "Myös tunnin alun läpinäkyvä kalvo on hila" yhdistää avauksen (Miksi-kysymys, hero, Pohdinta) hilaan: sulkee alun kysymyksen oikeassa kohdassa teoriaa, ei paljasta vastausta ennen sitoutumista (Pohdinta/ennuste ovat jo takana). Suomi kunnossa.
+- lesson.md:160 esimerkin tehtävänanto "säteeseen nähden kohtisuoralla varjostimella" tarkentaa geometrian (d sin θ = kλ ja tan θ = a : L pätevät vain silloin); selkeä ja lukijalle seurattava.
+- exit-ticket.json: 4,00 µm (kolme merkitsevää numeroa, data 250 viivaa) sopii merkitsevien numeroiden sääntöön; laskenta 1 mm : 250 = 4,00 µm oikein.
+- Muut diff-rivit ovat opettajan hyväksymiä kuvia; ei pedagogista muutosta.
