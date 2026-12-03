@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: abff12701a0ab5c6
+CONTENT-HASH: 27af25f373d5c0df
 
 ## Blocking
 (none)
@@ -8,6 +8,7 @@ CONTENT-HASH: abff12701a0ab5c6
 (none new)
 
 ## Checked
-- Diff: osamäärä 0,62 korjattu 0,63 (2,5 : 4,0 = 0,625); lista 0,90; 0,75; 0,63; 0,63; 0,56 on johdonmukainen ja palaute korjaa edelleen paikka–verrannollisuus-käsityksen.
-- "aina" -> "yleensä" / "usually": tarkempi ja pedagogisesti oikeampi, väite ei ole absoluuttinen; palaute korjaa yhä väärän päätelmän (ei täsmälleen suoralla => ei tasainen).
-- Muutos ei vaikuta polkuun, ennusteisiin, kokeisiin tai vastauksen paljastumiseen; aiemmat Polish-kohdat jäävät valinnaisiksi.
+- Diff: "0,45 AU" -> "noin 0,5 AU" in the Voyager 2 comparison. 143,05 - 142,6 = 0,45, so "noin 0,5 AU" is a fair rounding. A student can still follow it: the sentence compares it with the yearly variation of about 1 AU, and the conclusion (the model agrees to about 1 AU, finer testing is not possible) holds.
+- The "noin" fits the one-significant-figure precision of the "noin 1 AU" beside it. The sentence reads as a rounded comparison, not a false exact value.
+- "Alle prosentti" still holds: 0,5/143 is about 0,35 %.
+- Nothing changed in the path, the predictions, the experiments, the exercises or the disclosure. The earlier approval stands.

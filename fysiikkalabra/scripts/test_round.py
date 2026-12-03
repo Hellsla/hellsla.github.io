@@ -78,4 +78,10 @@ with mock.patch.object(rnd, "run", fake):
 names = [(c[0], c[1] if c[0] in ("practice.py", "reviews.py") else "") for c in calls]
 check(n == 0 and ("reviews.py", "carry-item") in names and ("screenshot.py", "") not in names and ("practice.py", "packet") in names
       and calls[-1][:4] == ["practice.py", "packet", f"units/{uid}", "--role"] and calls[-1][4] == "science", "unit_round: checks, carry-item and one science packet, no captures when visual is current")
+# step 1 (work queue 0h PR 2): the generated reports are gates, nothing tracked is written or compared; no "commit them" line
+calls = []
+with mock.patch.object(rnd, "run", lambda args, log: (calls.append(list(args)) or (0, ["ok"]))):
+    msgs = []; n = rnd.generate(["fy3-1"], None, msgs.append)
+check(n == 0 and ["assessment.py", "FY3", "--gate"] in calls and ["coverage.py", "FY3", "--gate"] in calls and ["figcat.py", "build"] in calls
+      and not any("commit them" in m for m in msgs), "generate: figcat build (cache) and --gate for assessment and coverage, nothing to commit")
 sys.exit(1 if bad else 0)

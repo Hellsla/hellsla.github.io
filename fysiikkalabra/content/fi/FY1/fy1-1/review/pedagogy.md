@@ -1,7 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: 0b14d45a02a7a7b2
+CONTENT-HASH: dd34cffaa549ae70
 ## Blocking
 ## Polish
-- Ei huomautettavaa; vaihtoehdot vastaavat tyypillisiä virheitä (1000, cm-arvo, yksi nolla liikaa), ja palautteet korjaavat virheen ajattelun.
+- Ei huomautettavaa.
 ## Checked
-batch delta review: Kertaa yläkoulusta -tehtävä vaihdettu muotoon 1 mm = 10⁻³ m; selkeä, yhteydessä lukuun (milli, kymmenpotenssit), korjaavat palautteet, lesson-answers.py täsmää.
+- inquiry.json: oikean vaihtoehdon palaute lyhennetty; se nimeää yhä todisteen (taulukko, Neptunuksen radasta Linnunrataan kahdeksan suuruusluokkaa) ja sisäkkäisyyden, eikä paljasta mitään ennen valintaa.
+- lesson.md: suorat lainausmerkit vaihdettu typografisiin (”…”), mikä on suomen oikeinkirjoituksen mukaista; ei sisältömuutosta.

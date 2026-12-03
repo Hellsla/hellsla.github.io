@@ -20,8 +20,8 @@ samanlainen, joten kaikki kielet arvioidaan samalla sivulla.
    Opiskelija palauttaa samalla lomakkeella jokaisen luvun erikseen, kun luku on tehty. Uusi palautus on uusi
    lomakevastaus. Sheetsiin linkittämistä ja Apps Scriptiä ei tarvita. Palautuskansio ja lomakkeen vastaukset vain
    nimetyille opettajille (KAYTTOONOTTO.md, kohta 5).
-2. **Tallenna arviointisivu** kerran periodissa omalle koneelle: `fysiikkalabra/palautus/arviointi-2026-27-p1.html`
-   (repossa, myös projektin tiedostoissa). Avaa se kaksoisnapsauttamalla. Sivu toimii ilman verkkoa.
+2. **Tallenna arviointisivu** kerran periodissa omalle koneelle: `arviointi-2026-27-p1.html` (ladattavissa Ruukkilabran
+   Työkalut-sivulta; CI generoi sen, eikä sitä ole enää repossa, 0h PR 2). Avaa se kaksoisnapsauttamalla. Sivu toimii ilman verkkoa.
 3. **Lomakelinkit Ruukkilabraan**: lisää ryhmän lomakkeen vastaajalinkki (Lähetä → linkki, `forms.gle/…`) tiedostoon
    `fysiikkalabra/palautukset.json` (myös periodi ja lukuvuosi). Ruukkilabraan tulee sivu *Palautukset* (esim.
    *Palautukset · 1. periodi · lv 2026-27*, englanniksi *Submissions*), jossa on kaikki kurssit ja nappi jokaiselle ryhmälle. FY3-lukujen Tehtävät-rivillä on

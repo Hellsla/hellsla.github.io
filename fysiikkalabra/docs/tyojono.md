@@ -40,6 +40,8 @@ katselmoitu sisältö, ja yhdistäminen on opettajan julkaisupäätös. Toteutus
 ### 0h. Generoidut tiedostot CI:lle (opettaja 2026-11-17, 0g:n jälkeen)
 `docs/figures/catalog.json`, `docs/assessment/<COURSE>.md` ja `docs/coverage/<COURSE>.md` aiheuttavat saman mainin yhdistys -ristiriidan kuin `site/`. CI generoi ne ja tarkistaa vastaavuuden; `figcat.py find` generoi katalogin tarvittaessa paikallisesti. Ensin suunnitelma, kuten 0g (`docs/audits/2026-11-17-0g-site-suunnitelma.md` osa 9). Jaettu muutos: yksin, 0g:n jälkeen.
 Varattu (suunnitelma): claude/0h-suunnitelma (`docs/audits/2026-11-30-0h-suunnitelma.md`; vain suunnitelma, toteutus opettajan hyväksynnän jälkeen).
+Varattu: claude/0h-pr2-kytkenta-poisto (PR 2; opettaja 2026-12-03 "a ja joo" = B 203, kirjaus PR #1066).
+Tehty: PR 1 (#972, varjo). PR 2 (kytkentä + poisto, luonnos #1068): katalogi, assessment, coverage ja palautus/-generoidut tiedostot pois seurannasta, CI generoi ne, `scripts/generated_migrate.sh`. Jäljellä PR 3 (mittaus, `tyojono-loki.md`); poista kohta jonosta sen PR:ssä.
 Tehty ja poistettu jonosta: 8q (#690), 8r (#694), kuvan .side-arvio (#775); kohta 22 (#751); kohta 8 (virhekäsityslaatikot #713, sisältö kaikilla kursseilla FY1–FY8, tarkistettu 2026-11-23); kohta 8f (animaatiot FY3 #757, FY4 #761). Muut opettajan päätökset 2026-11-23: fy7-5-simulaation Nopeus-valikon nimi ennallaan; hellsla.github.io:n sitemap.xml:stä poistettu ruukkilab.fi-osoitteet (ruukkilab.fi:llä oma sivukartta).
 
 ## 4. FY10:n tutkimusten ja TVT-ohjeiden korjaukset (opettaja 2026-11-13)
@@ -209,6 +211,7 @@ Avoimet: FY5 harventuma TEHTY (#846, nimiöt opettaja 2026-11-24, docs/audits/fy
 Siirretään `ahjo.py` ja `lumatutor.py` jaksopohjan lohkoiksi niin, että sivut pysyvät tavulleen samoina kuten Kilparobotiikassa; puuttuvat lohkot yhteiseen kirjastoon. Jaettu: yksin.
 
 ## 16. Vihkot FY1–FY8 (opettaja 2026-11-13; 2026-12-03 koordinaattorin chatissa: "haluan vihkot kohdan 8 jälkeen" = tiekartan kohta 8 Simulaatiot (työjono 10); siis ennen kirjavinkkejä, kohtaa 14 ja kohtaa 25; 2026-12-03 myös "siirrä 8 ja 9 ennen 7" = simulaatiot (10) ja vihkot ennen kohtaa 17, vaikka alla lukee "vasta kohtien 3, 17 ja 18 jälkeen")
+**Opettaja 2026-12-03 klo 16.2x koordinaattorin chatissa: "Eli siis kai nuo kannattaa tehdä vasta kun kaikki audit mainos?" → "ok päivitä tiekartta":** vihkot aloitetaan heti, kun kaikkien kurssien laatuauditointien korjaukset (kohta 43) ovat mainissa, simulaatioiden rinnalla. Yksi tekijä ja yksi PR kaikille kursseille (`booklets/booklets.json` on yhteinen), fi ja en.
 A5-vihkot kaikille kursseille tiiviillä asettelulla (`python scripts/print_book.py <C> --lang fi|en --publish`); FY1–FY4 tehdään uudelleen, FY5–FY8 uusia. Vasta kohtien 3, 17 ja 18
 jälkeen; rakenna sivusto vihkojen jälkeen (Vihkot-sivu).
 

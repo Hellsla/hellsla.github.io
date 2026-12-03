@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a7b526fddeac6ed0
+CONTENT-HASH: 97109f101b0acb2a
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json Unknown metal prompt — "…gold $19.3\,\text{g/cm}^3$, and name the metal." is fine, but the first sentence is long; optionally end it after "(in this data the first and the last row)".
+- [Minor] Key idea at 1280 px — the paragraph beside the cubes figure leaves a gap under it before the next paragraph; harmless, shared layout.
 
 ## Checked
-- top-390 (new hero), stage-tutki-390-2 (changed Unknown metal task: Draw it yourself, table, prompt, units in LaTeX); the same hero and displacement pictures as the Finnish page, already seen there; Key idea wording change read in source.
+- fig-2-390 (cubes figure, unchanged, consistent with the new "0\,\text{cm}^3$" wording), intro-1280, example-390-1 (step 5: aligned rows, final line $\approx 15.1\,\text{kg}$ renders cleanly), theory-1280-1 (changed Key idea sentence: "0\,\text{cm}^3$" in LaTeX with thin space, KaTeX renders well, layout survived). Result stage read in source: states two significant figures, 5\,\text{kg}$, consistent with 5.1\,\text{kg}$ shown as an intermediate value (for science: the substitution row keeps three figures before rounding, fine).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

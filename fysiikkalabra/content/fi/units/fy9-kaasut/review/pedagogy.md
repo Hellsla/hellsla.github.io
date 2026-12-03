@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: c4d5780e8f5b63b7
+CONTENT-HASH: 2dfaa2fb9b6cdadc
 
-Delta review of the new `hints` (fi) only. The ladder works throughout: hint 1 is a guiding question, hint 2 gives the relation or representation, hint 3 gives conversions or one intermediate step. No hint states a final answer. Evaluation and design parts (brochure, heat pump, error sources, improvements, sea-water warming) guide the reasoning without dictating the conclusion.
+## Blocking
 
-Blocking
-- None.
+## Polish
+1. s8 reuses the graph of the Tutki task `aineisto`; parts a and b ask for what that task's solution already shows. Draw a variant (other temperatures or a third gas).
+2. s4 b "Järkevyys" uses 23 K : 276 K as a limit; say it is a rough estimate or leave it out.
+3. s7 depends on the live TVO page; add "jos taulukon arvot ovat muuttuneet, käytä sivun nykyisiä arvoja".
+4. Prediction `ennuste-mittari`: give the three options a parallel form so wording does not lead the choice.
+5. s1 part c asks three things in one question; split into three sentences.
 
-Polish
-1. Car-lift task, air-tank part, hint 2: it writes out the whole balance equation $p_1V_\text{s} = p_2V_\text{s} + p_\text{c}\,\Delta V$. That gives away the rubric's modelling point. Replacement: "Ilma jakautuu noston jälkeen säiliön ja sylinterin kesken. Mikä pysyy samana, kun $pV$ lasketaan kummallekin osalle?"
-2. Lifter part a, hint 2: it gives $\Delta p\,A = mg$ in full. It is acceptable as hint 2, but the model-building step is then free. Consider ending with "Mikä on yhtälön toinen puoli?".
-3. Brochure part, hint 3: "Arvioi lopuksi, kannattaako hanketta rahoittaa" nearly dictates the conclusion's form. Replacement: "Perustele lopuksi kantasi esitteen väitteisiin."
-4. Heat-pump part, hint 3: "onko se hyötysuhde" leads the student toward the answer. Replacement: "Mitä suhde kertoo, ja miten se eroaa hyötysuhteesta?"
-5. Nuclear-plant part, hint 3: the claim that the electric power is given "sadan megawatin tarkkuudella" depends on the data. Check it against the source table, or drop it.
-6. Several hint 3s only list unit conversions (gas-mass part, p–V parts). This is fine for a stuck student, but a hint that merges conversion and substitution may be too much. Keep the conversions separate from the next step.
+## Checked
+- Delta since my last PASS is layout only: s8 and s9 solution rows split into aligned lines, s8 rubric detail shortened. I read the s8 solution in full; the steps, numbers (60 %, 0,25 and 0,15 kPa/K, 0 K, 63 kPa) and common mistakes are unchanged and correct, and the diagram/formula order stands.
+- Task demand, rubric fairness, points, variety, inquiry and Tarkista are as in round 2; no new content to judge.
+- Finnish terms follow the house rules.
 
-Checked
-All hints in the diff, against the brief's ladder criteria. fi-easy and en were not part of this review.
+## Scores
+Learning path 4/5 · Activities fit the topic 5/5 · Task demand (Sovella) 5/5 · Feedback quality 4/5 · Finnish and form 5/5

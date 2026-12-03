@@ -418,7 +418,7 @@ Exam questions are studied for patterns only (§7); every task is original, with
 
 ## 11. Figures in tasks and assessment (teacher's brief 2026-10-28, "kuvat löydettäviksi ja tehtäviin")
 - **Find before you draw.** `docs/figures/catalog.json` lists every figure of every course (built by `python
-  scripts/figcat.py build`, CI checks it is current): id, kind (graph, diagram, illustration, photo), the
+  scripts/figcat.py build`; generated and git-ignored since work queue 0h PR 2, CI builds it and fails if it does not build or is not deterministic): id, kind (graph, diagram, illustration, photo), the
   description (its `aria-label`), its LaTeX labels, the owner chapter's title and glossary terms, where it is used and
   what it would give away (`reuse`). Search it with `python scripts/figcat.py find <words> [--course FY3] [--kind
   graph] [--reusable]`; `figcat.py show <id>` prints one entry and the code that draws it. Never read lesson.md, a
@@ -462,7 +462,7 @@ Exam questions are studied for patterns only (§7); every task is original, with
 - **Conceptual checks.** Tarkista osaamisesi has about 2–3 multiple-choice checks of the chapter's key concepts when
   the concepts call for them, each with misconception-based distractors and feedback of its own; prefer converting a
   good exit-ticket question or replacing a redundant task over adding one. `python scripts/assessment.py <COURSE>`
-  (docs/assessment/, CI checks it is current) lists per chapter the checks, the figure tasks, the exit ticket and
+  (docs/assessment/, generated and git-ignored since work queue 0h PR 2; CI builds it) lists per chapter the checks, the figure tasks, the exit ticket and
   possible repeats; it is evidence for the developer and the reviewers, not a quota.
 - **Exit ticket** keeps one to three quick questions that the checks and exercises do not already ask; a question
   that only repeats a check is removed, not replaced.
