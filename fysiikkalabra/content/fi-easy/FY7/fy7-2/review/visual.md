@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a7ba32c6ba5e8651
+CONTENT-HASH: 02462c047a6c717c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim canvas at 1280 px — the $\overline{F}_\text{m}$ label sits on top of a field symbol and the $\overline{v}$ label is small — move the label a few pixels aside.
+- [Minor] Hiukkaskiihdytin section at 1280 px — the photo beside the first paragraphs leaves a tall empty gap in the text column between the paragraph and "Rengaskiihdyttimessä" — acceptable, optional: place the photo after the first paragraph only.
 
 ## Checked
-- Delta: the sim.js label change "Animaation nopeus" -> "Nopeus" (the only text change). Opened fy7-2-sim-390 and fy7-2-sim-1280. The speed select is labelled "Nopeus", nothing is clipped, and the controls and readout are intact.
-- Figures with teacher-approved pictures (fig-3, fig-5, fig-11 at 390 px) are legible and unclipped, and the geometry is consistent. The deterministic checks did not run, and I did not repeat them.
-- I did not reopen the other captures. They are unchanged content from the earlier PASS.
+- Delta: only the cyclotron photo caption changed. Opened fy7-2-theory-1280-4 (photo, new caption, source line, surrounding text) and theory-1280-3 for context.
+- The caption reads fluently and agrees with the glossary terms. The photo, its alt text and the credit line are legible and unclipped. The layout around it survived, and nothing overflows.
+- I did not reopen the other captures. They are unchanged from the earlier PASS. The deterministic checks did not run, and I did not repeat them.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

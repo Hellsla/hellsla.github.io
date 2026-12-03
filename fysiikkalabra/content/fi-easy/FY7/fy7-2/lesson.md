@@ -239,7 +239,7 @@ Samalla vauhdilla ja varauksella radan säde on suoraan verrannollinen massaan. 
 ## Hiukkaskiihdytin
 Hiukkaskiihdytin on laite, joka antaa hiukkasille hyvin suuren vauhdin. Siinä tarvitaan molempia kenttiä. Magneettinen voima ei tee työtä, joten vain sähkökenttä voi kasvattaa hiukkasen energiaa. Aina kun hiukkanen kulkee kiihdytysvälin jännitteen $U$ yli, sen liike-energia kasvaa $|q|U$:n verran. Magneetit taas taivuttavat ja kohdistavat hiukkassuihkua.
 
-<figure class="unit-photo"><img src="pics/fy7/berkeley-cyclotron.webp" alt="Mustavalkoinen kuva vuodelta 1939. Kaksi miestä seisoo suuren syklotronin vieressä. Keskellä on iso sähkömagneetti."><figcaption>Syklotroni Berkeleyssä vuonna 1939. Suuri sähkömagneetti kääntää hiukkaset ympyräradalle. Sähkökenttä kiihdyttää hiukkasia joka kierroksella.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/berkeley-cyclotron.webp" alt="Mustavalkoinen kuva vuodelta 1939. Kaksi miestä seisoo suuren syklotronin vieressä. Keskellä on iso sähkömagneetti."><figcaption>Syklotroni Berkeleyssä vuonna 1939. Suuri sähkömagneetti kääntää hiukkaset kierreradalle, jonka säde kasvaa vauhdin mukana. Kenttä pysyy samana. Sähkökenttä kiihdyttää hiukkasia kahdesti kierroksella.</figcaption></figure>
 
 Rengaskiihdyttimessä sama hiukkanen kulkee saman kiihdytysvälin läpi yhä uudelleen. Kun vauhti kasvaa, magneettikenttää vahvistetaan. Silloin radan säde $r = mv : (|q|B)$ pysyy samana ja hiukkaset pysyvät renkaassa.
 
