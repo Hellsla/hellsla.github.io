@@ -90,14 +90,21 @@
 **Järkevyys:** Mittarin B tulokset mahtuvat $0{,}04\,\text{cm}$ levyiselle välille ja mittarin A tulokset $0{,}4\,\text{cm}$ levyiselle, eli kymmenen kertaa leveämmälle. Hyvä toistettavuus ei silti kerro, onko mittarin B keskiarvo oikea.
 
 ## fy1-3-L3-01
-**Annettu:** aloitusviive $\tau_1 = 0{,}18\,\text{s}$ (kello käynnistyy liian myöhään), lopetusviive $\tau_2 = 0{,}12\,\text{s}$ (kello pysähtyy liian myöhään)
-**Kysytty:** systemaattinen virhe $\Delta t_\text{sys}$ = lukema − oikea aika, etumerkkeineen yksikössä $\text{s}$
-**Periaate:** Viiveet ovat joka mittauksessa samat, joten ne ovat systemaattisia. Myöhään käynnistyvä kello jää jälkeen ja lukema on liian lyhyt, ja myöhään pysähtyvä kello näyttää liikaa. Viiveet vaikuttavat siis vastakkaisiin suuntiin.
-**Kaava:** $$\begin{aligned} t_\text{lukema} &= t_\text{oikea} - \tau_1 + \tau_2 \\ \Delta t_\text{sys} &= t_\text{lukema} - t_\text{oikea} \\ &= \tau_2 - \tau_1 \end{aligned}$$
-**Muunnokset:** Molemmat viiveet ovat sekunteina, joten muunnoksia ei tarvita.
-**Sijoitus:** $\Delta t_\text{sys} = 0{,}12\,\text{s} - 0{,}18\,\text{s} = -0{,}06\,\text{s}$
-**Vastaus:** $-0{,}06\,\text{s}$, kaksi desimaalia kuten viiveissä. Miinus kertoo, että lukema on liian lyhyt.
-**Järkevyys:** Aloitusviive on suurempi kuin lopetusviive, joten lukema jää lyhyeksi, ja etumerkki on negatiivinen. Viiveet kumoavat toisensa suurelta osin: virhe on vain kolmasosa aloitusviiveestä. Jos lukema olisi $3{,}44\,\text{s}$, oikea aika olisi $3{,}50\,\text{s}$.
+**Annettu:** aloitusviive $\tau_1 = 0{,}18\,\text{s}$ (kello käynnistyy liian myöhään), lopetusviive $\tau_2 = 0{,}12\,\text{s}$ (kello pysähtyy liian myöhään), lukema $t_\text{lukema} = 3{,}44\,\text{s}$
+
+**Kysytty:** systemaattisen virheen $\Delta t_\text{sys}$ (lukema − oikea aika) suhteellinen osuus oikeasta ajasta $\varepsilon_\text{sys}$ prosentteina, etumerkkeineen
+
+**Periaate:** Viiveet ovat joka mittauksessa samat, joten ne ovat systemaattisia. Myöhään käynnistyvä kello jää jälkeen ja lukema on liian lyhyt, ja myöhään pysäytettävä kello näyttää liikaa. Viiveet vaikuttavat siis vastakkaisiin suuntiin. Oikea aika saadaan lukemasta vähentämällä virhe, ja suhteellinen osuus verrataan oikeaan aikaan.
+
+**Kaava:** $$\begin{aligned} t_\text{lukema} &= t_\text{oikea} - \tau_1 + \tau_2 \\ \Delta t_\text{sys} &= t_\text{lukema} - t_\text{oikea} = \tau_2 - \tau_1 \\ t_\text{oikea} &= t_\text{lukema} - \Delta t_\text{sys} \\ \varepsilon_\text{sys} &= \dfrac{\Delta t_\text{sys}}{t_\text{oikea}} \cdot 100\,\% \end{aligned}$$
+
+**Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita.
+
+**Sijoitus:** $\Delta t_\text{sys} = 0{,}12\,\text{s} - 0{,}18\,\text{s} = -0{,}06\,\text{s}$, joten $t_\text{oikea} = 3{,}44\,\text{s} - (-0{,}06\,\text{s}) = 3{,}50\,\text{s}$ ja $\varepsilon_\text{sys} = \dfrac{-0{,}06\,\text{s}}{3{,}50\,\text{s}} \cdot 100\,\% = -1{,}714\,\%$
+
+**Vastaus:** $-2\,\%$, koska viiveiden erotuksessa $-0{,}06\,\text{s}$ on vain yksi merkitsevä numero, eikä suhteellinen osuus voi olla sitä tarkempi. Kaksi numeroa, $-1{,}7\,\%$, kelpaa myös. Miinus kertoo, että lukema on liian lyhyt.
+
+**Järkevyys:** Aloitusviive on suurempi kuin lopetusviive, joten lukema jää lyhyeksi ja etumerkki on negatiivinen. Viiveet kumoavat toisensa suurelta osin: virhe on vain kolmasosa aloitusviiveestä. Tarkistus: oikea aika $3{,}50\,\text{s}$ antaa viiveiden jälkeen lukeman $3{,}44\,\text{s}$, ja $0{,}06\,\text{s} : 3{,}5\,\text{s} \approx 0{,}017$.
 
 ## fy1-3-L3-02
 **Annettu:** arkkien lukumäärä $n = 250$, pienin asteikkoväli $d = 1{,}0\,\text{mm}$
@@ -110,14 +117,21 @@
 **Järkevyys:** Tavallisen kopiopaperin paksuus on noin $0{,}1\,\text{mm} = 100\,\mu\text{m}$, joten suhteellinen epävarmuus on noin $2\,\%$. Yhden arkin mittaaminen suoraan viivaimella antaisi epävarmuudeksi $0{,}5\,\text{mm}$ eli suhteellisesti noin $500\,\%$, joten pinon mittaaminen pienentää suhteellisen epävarmuuden 250-osaan.
 
 ## fy1-3-L3-03
-**Annettu:** oikea arvo $x_\text{oikea} = 8{,}00\,\text{cm}$; lukemat $8{,}04$, $8{,}07$, $8{,}05$, $8{,}09$ ja $8{,}05\,\text{cm}$; $n = 5$
-**Kysytty:** systemaattisen virheen arvio $\Delta x_\text{sys}$ yksikössä $\text{cm}$
-**Periaate:** Lukemat ovat tiiviisti toistensa lähellä mutta kaikki selvästi oikean arvon yläpuolella. Keskiarvo pienentää satunnaisvirhettä, joten sen ero oikeaan arvoon kuvaa jäljelle jäänyttä systemaattista virhettä.
-**Kaava:** $$\begin{aligned} \bar{x} &= \dfrac{x_1 + \dots + x_5}{5} \\ \Delta x_\text{sys} &= \bar{x} - x_\text{oikea} \end{aligned}$$
-**Muunnokset:** Kaikki pituudet ovat senttimetreinä, joten muunnoksia ei tarvita.
-**Sijoitus:** Summa on $$\begin{aligned} &8{,}04\,\text{cm} + 8{,}07\,\text{cm} + 8{,}05\,\text{cm} \\ &+ 8{,}09\,\text{cm} + 8{,}05\,\text{cm} \\ &= 40{,}30\,\text{cm} \end{aligned}$$, joten $\bar{x} = \dfrac{40{,}30\,\text{cm}}{5} = 8{,}06\,\text{cm}$ ja $\Delta x_\text{sys} = 8{,}06\,\text{cm} - 8{,}00\,\text{cm} = 0{,}06\,\text{cm}$
-**Vastaus:** $0{,}06\,\text{cm}$, yksi merkitsevä numero; erotus on kahden desimaalin tarkkuudella.
-**Järkevyys:** Satunnaisvirheen arvio $\dfrac{8{,}09\,\text{cm} - 8{,}04\,\text{cm}}{2} = 0{,}025\,\text{cm} \approx 0{,}03\,\text{cm}$ on noin puolet systemaattisesta virheestä. Lukemat ovat silti kaikki oikean arvon yläpuolella, joten niissä on systemaattinen virhe, esimerkiksi työntömitan väärä nollakohta tai lika leukojen välissä. Sen suuruus $0{,}6\,\text{mm}$ on työntömitalle uskottava. Jos kaikista lukemista vähennetään $0{,}06\,\text{cm}$, ne ovat $7{,}98\,\text{cm}$–$8{,}03\,\text{cm}$ eli lähellä oikeaa arvoa.
+**Annettu:** oikea arvo $x_\text{oikea} = 8{,}00\,\text{cm}$; lukemat $8{,}04\,\text{cm}$, $8{,}07\,\text{cm}$, $80{,}5\,\text{mm}$, $0{,}0809\,\text{m}$ ja $8{,}05\,\text{cm}$; $n = 5$
+
+**Kysytty:** a) systemaattisen virheen arvio $\Delta x_\text{sys}$ yksikössä $\text{cm}$; b) satunnaisvirheen arvio $\Delta x$ ja vertailu systemaattiseen virheeseen
+
+**Periaate:** Lukemat ovat tiiviisti toistensa lähellä mutta kaikki oikean arvon yläpuolella. Keskiarvo pienentää satunnaisvirhettä, joten sen ero oikeaan arvoon kuvaa jäljelle jäänyttä systemaattista virhettä. Satunnaisvirhettä arvioidaan vaihteluvälin puolikkaalla, ja virhe on selvä vasta, jos se ylittää tämän hajonnan.
+
+**Kaava:** $$\begin{aligned} \bar{x} &= \dfrac{x_1 + \dots + x_5}{5} \\ \Delta x_\text{sys} &= \bar{x} - x_\text{oikea} \\ \Delta x &= \dfrac{x_\text{max} - x_\text{min}}{2} \end{aligned}$$
+
+**Muunnokset:** Lukemat muutetaan senttimetreiksi: $80{,}5\,\text{mm} = 8{,}05\,\text{cm}$ ja $0{,}0809\,\text{m} = 8{,}09\,\text{cm}$.
+
+**Sijoitus:** Summa on $$\begin{aligned} &8{,}04\,\text{cm} + 8{,}07\,\text{cm} + 8{,}05\,\text{cm} \\ &+ 8{,}09\,\text{cm} + 8{,}05\,\text{cm} \\ &= 40{,}30\,\text{cm} \end{aligned}$$, joten $\bar{x} = \dfrac{40{,}30\,\text{cm}}{5} = 8{,}06\,\text{cm}$ ja $\Delta x_\text{sys} = 8{,}06\,\text{cm} - 8{,}00\,\text{cm} = 0{,}06\,\text{cm}$. Kohdassa b) $\Delta x = \dfrac{8{,}09\,\text{cm} - 8{,}04\,\text{cm}}{2} = 0{,}025\,\text{cm}$.
+
+**Vastaus:** a) $0{,}06\,\text{cm}$, yksi merkitsevä numero; erotus on kahden desimaalin tarkkuudella. b) $\Delta x = 0{,}025\,\text{cm} \approx 0{,}03\,\text{cm}$, joten systemaattinen virhe on noin kaksi kertaa hajonnan suuruinen eli selvästi hajontaa suurempi.
+
+**Järkevyys:** Kaikki lukemat ovat oikean arvon yläpuolella ja siirtymä on suurempi kuin hajonta, joten kyse ei ole sattumasta vaan systemaattisesta virheestä, esimerkiksi työntömitan väärästä nollakohdasta. Sen suuruus $0{,}6\,\text{mm}$ on työntömitalle uskottava. Jos kaikista lukemista vähennetään $0{,}06\,\text{cm}$, ne ovat $7{,}98\,\text{cm}$–$8{,}03\,\text{cm}$ eli lähellä oikeaa arvoa.
 
 ## fy1-3-L1-06
 **Kysytty:** mikä tilanteista on systemaattinen virhe.
@@ -206,7 +220,7 @@ Epävarmuusarviot eivät kuitenkaan ole varmoja rajoja, eikä pelkkä välien er
 **Annettu:** kevyt kuula: $14{,}3\,\text{s}$, $14{,}1\,\text{s}$, $14{,}4\,\text{s}$, $14{,}2\,\text{s}$, $14{,}5\,\text{s}$; raskas kuula: $14{,}4\,\text{s}$, $14{,}2\,\text{s}$, $14{,}5\,\text{s}$, $14{,}3\,\text{s}$, $14{,}4\,\text{s}$; käsin otetun ajan epävarmuus $\Delta t = 0{,}2\,\text{s}$ jokaiselle tulokselle
 **Kysytty:** mitä päätelmää aineisto tukee, kun keskiarvojen eroa verrataan epävarmuuteen $\Delta t$
 **Periaate:** Kahden keskiarvon eroa verrataan epävarmuuteen. Jos ero on pienempi kuin epävarmuus, eroa ei voida osoittaa mittauksella; se ei kuitenkaan todista, että suureet ovat yhtä suuret. Tulosta ei myöskään saa ilmoittaa tarkemmin kuin epävarmuus sallii.
-**Mallivastaus:** Laskimen antamat keskiarvot ovat $\bar{t}_\text{kevyt} = \dfrac{71{,}5\,\text{s}}{5} = 14{,}30\,\text{s}$ ja $\bar{t}_\text{raskas} = \dfrac{71{,}8\,\text{s}}{5} = 14{,}36\,\text{s}$, joten ero on $14{,}36\,\text{s} - 14{,}30\,\text{s} = 0{,}06\,\text{s}$. Tämä on kolmasosa epävarmuudesta $0{,}2\,\text{s}$. Sarjojen sisäistä hajontaa kuvaa suurimman ja pienimmän tuloksen väli: kevyellä kuulalla $14{,}5\,\text{s} - 14{,}1\,\text{s} = 0{,}4\,\text{s}$ ja raskaalla $14{,}5\,\text{s} - 14{,}2\,\text{s} = 0{,}3\,\text{s}$. Kummankin sarjan hajonta on yli viisinkertainen keskiarvojen eroon verrattuna ja sarjat menevät suurelta osin päällekkäin, joten ero voi olla pelkkää satunnaisvaihtelua. Oikea päätelmä on, että aineisto ei osoita kuulan massan vaikuttavan heilahdusaikaan.
+**Mallivastaus:** Laskimen antamat keskiarvot ovat $\bar{t}_\text{kevyt} = \dfrac{71{,}5\,\text{s}}{5} = 14{,}30\,\text{s}$ ja $\bar{t}_\text{raskas} = \dfrac{71{,}8\,\text{s}}{5} = 14{,}36\,\text{s}$, joten ero on $14{,}36\,\text{s} - 14{,}30\,\text{s} = 0{,}06\,\text{s}$. Tämä on kolmasosa epävarmuudesta $0{,}2\,\text{s}$. Sarjojen sisäistä vaihtelua kuvaa vaihteluväli eli suurimman ja pienimmän tuloksen erotus: kevyellä kuulalla $14{,}5\,\text{s} - 14{,}1\,\text{s} = 0{,}4\,\text{s}$ ja raskaalla $14{,}5\,\text{s} - 14{,}2\,\text{s} = 0{,}3\,\text{s}$. Kummankin sarjan vaihteluväli on vähintään viisinkertainen keskiarvojen eroon verrattuna ja sarjat menevät suurelta osin päällekkäin, joten ero voi olla pelkkää satunnaisvaihtelua. Oikea päätelmä on, että aineisto ei osoita kuulan massan vaikuttavan heilahdusaikaan.
 
 Väite ”raskas heilahtaa hitaammin” ylittää aineiston, koska se pitää epävarmuuden sisällä olevaa eroa todellisena. Väite ”massa ei vaikuta” menee liian pitkälle, koska mittaus ei kykene erottamaan edes pientä todellista eroa.
 
@@ -224,7 +238,7 @@ Kymmenen heilahduksen aika $14{,}300\,\text{s}$ on ylitarkka, koska epävarmuus 
 Lisäksi: virhearvio on $$\begin{aligned} \Delta x &= \tfrac{1{,}014 - 1{,}004}{2}\,\text{g/cm}^3 \\ &= 0{,}005\,\text{g/cm}^3 \end{aligned}$$, joten väli $\bar{x} \pm \Delta x$ on $1{,}005\ldots1{,}015\,\text{g/cm}^3$ eikä sisällä taulukon arvoa: mittauksissa on todennäköisesti systemaattinen virhe.
 **Järkevyys:** Kaikki mittaukset ovat taulukon arvoa suurempia, ja poikkeama on yli prosentin, mutta veden tiheys on likimain $1\,\text{g/cm}^3$, joten keskiarvo on oikean kokoinen ja poikkeama pieni.
 
-## fy1-3-L2-09
+## fy1-3-L3-06
 **Annettu:** CERNin tiedote 23. syyskuuta 2011 ja sen päivitykset: lähteen ja ilmaisimen välinen matka noin $730\,\text{km}$, mitattu $20\,\text{cm}$:n epävarmuudella; neutriinojen kulkuaika mitattu alle $10\,\text{ns}$:n tarkkuudella; yli $15\,000$ havaittua neutriinoa. Valon nopeus tyhjiössä $c = 2{,}998\cdot10^{8}\,\text{m/s}$ ja poikkeama $\Delta t = 60\,\text{ns}$.
 
 **Kysytty:** a) mittaus ja sen tarkkuus, tuloksen yllättävyys; b) valon kulkuaika $t$, suhteellinen poikkeama $\dfrac{\Delta t}{t}$ prosentteina ja valon kulkema matka $\Delta s$ ajassa $\Delta t$; c) mitä myöhemmin havaittiin ja virheen laji; d) miksi yksi poikkeava tulos ei kumoa teoriaa

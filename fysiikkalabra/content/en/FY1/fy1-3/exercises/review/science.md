@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0d08f19f0bf6dd32
+CONTENT-HASH: 79c2e65a6cd6b546
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- lessons/FY1/fy1-3/answers.py:39 — The comment still ends "-> −1,7 %", but the solution now gives −2 % as the answer and −1.7 % as also accepted. The value it computes (−1.714) is right. — Change the comment's ending to "-> −2 % (−1,7 % hyväksytään)" so it matches solutions.md:117.
 
 ## Checked
-- Delta (work queue 8g): only the Formula steps of solutions.md changed (aligned blocks from the basic equation); every other changed line in the diff is a paragraph split or spacing, no number, sign or unit changed.
-- Each new Formula block checked line by line: every equality and rearrangement is algebraically valid and leads to the formula the unchanged Substitution uses.
-- Script comparison with the Finnish Kaava steps (which passed science review): same number of aligned rows, inequalities and numerals in every solution.
-- answers.py and exercises.json values not in the diff; answers, units and tolerances unchanged from the passed version.
-- Hash recomputed at start and end with --exercises --lang en: unchanged.
-- Means written with the explicit n (4, 6, 5, 8) and half-range; t_reading = t_true - tau1 + tau2 gives Delta t_sys = tau2 - tau1; N >= Delta t/(0.01 T) chain valid.
+- Recomputed in one script from the task text: Δt_sys = 0.12 s − 0.18 s = −0.06 s, t_true = 3.44 s + 0.06 s = 3.50 s, ε = −1.714 %. This matches answers.py and exercises.json:331 (`answer` −1.714).
+- New rounding reason (solutions.md:117): the limiting datum is the difference −0.06 s, which has one significant figure, so −2 % is justified. Two figures (−1.7 %) are also accepted. This resolves my previous Polish item.
+- Tolerance 0.3 is relative (templates/virhe.js: max(0.02, tol)·|target|). It accepts [−2.23, −1.20]: −2 and −1.7 pass, and so does −1.744 (the near-miss −0.06/3.44, an acceptable minor slip).
+- Tolerance 0.3 rejects the wrong models: the wrong sign (+1.714), powers of ten (−17.14, −0.171), the start delay alone (−0.18/3.50 = −5.14 %) and the delays added together (−0.30/3.50 = −8.57 %).
+- The sign explanation and the reasonableness check (3.50 s → 3.44 s; 0.06 : 3.5 ≈ 0.017) are unchanged and consistent with −2 %.
+- Hash 79c2e65a6cd6b546 (--exercises --lang en) is the same at the start and the end.

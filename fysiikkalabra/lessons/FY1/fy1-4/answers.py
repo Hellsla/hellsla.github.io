@@ -22,10 +22,9 @@ a["fy1-4-L1-04"] = (14.0 - 20.0) / (4.0 - 0.0)            # candle: k = (14,0 �
 a["fy1-4-L1-05"] = 1.2 / 250 * 1000                       # paper: line through origin, m = k N, k = 1,2 kg/250 = 4,8 g per sheet
 # Level 2: two steps, one conversion or one rearrangement
 a["fy1-4-L2-01"] = (1.50 - 0.30) * 1000 / ((10.0 - 2.0) * 60)   # 1,20 km = 1200 m, 8,0 min = 480 s -> k = 2,5 m/s
-pts = [(1, 0.6), (2, 0.8), (3, 1.6), (4, 2.1), (5, 2.4), (6, 2.9)]   # the points of figure fy1-4/scatter-points (figures.py CART)
-tm, sm = sum(t for t, _ in pts) / 6, sum(s for _, s in pts) / 6
-k2 = sum((t - tm) * (s - sm) for t, s in pts) / sum((t - tm) ** 2 for t, _ in pts)   # least-squares slope 0,48 m/s (a by-eye line: 0,47…0,50)
-a["fy1-4-L2-02"] = round(sm + k2 * (8.0 - tm), 1)        # cart at 8,0 s: 1,733 + 0,48 · 4,5 = 3,89 m -> 3,9 m (tolerance 0,08: 3,6…4,2 m)
+pts = [(1, 1.3), (2, 2.0), (3, 3.1), (4, 3.6), (5, 4.6), (6, 5.2)]   # data table of L2-02 (fresh values, not the points of ennuste-1)
+k2, b2 = fit(pts)                                         # least-squares line s = 0,794 t + 0,52 (a by-eye line: k 0,75…0,85, b 0,3…0,7)
+a["fy1-4-L2-02"] = round(b2 + k2 * 8.0, 1)               # cart at 8,0 s: 0,52 + 0,794 · 8,0 = 6,87 m -> 6,9 m (the solution reads the fitted line at 1,0 s: 1,3 m and 6,0 s: 5,3 m, k = 0,80 m/s, b = 0,5 m: 6,9 m); tolerance 0,06 -> 6,5…7,3 m
 k3 = (9.9 - 3.9) / (9.0 - 3.0)                            # canister: k = 6,0 kg / 6,0 l = 1,0 kg/l
 a["fy1-4-L2-03"] = 3.9 - k3 * 3.0                         # b = m1 − k V1 = 3,9 − 1,0 · 3,0 = 0,9 kg (empty canister)
 a["fy1-4-L2-04"] = (4.0 + 2.5 * 10) / (4.0 + 2.5 * 5.0)   # taxi fare 29,0 € / 16,5 € = 1,757 -> 1,8
@@ -45,10 +44,11 @@ kA, kB = fit(list(zip(V, mA)))[0], fit(list(zip(V, mB)))[0]   # 2,707 g/cm³ and
 a["fy1-4-L2-07"] = round(kB / kA, 1)                      # 7,835 / 2,707 = 2,89 -> 2,9 (tolerance 0,05: 2,76…3,04)
 sx = [(100.0, 8.1), (200.0, 16.3), (300.0, 24.2), (400.0, 32.5), (500.0, 40.1), (600.0, 51.8), (700.0, 68.9)]   # data of L3-04
 a["fy1-4-L3-04"] = round(fit(sx[:5])[0], 3)               # linear part 100…500 g: 0,0802 mm/g (the points at 600 and 700 g lie 3,5 and 12,6 mm above the line)
-k_hi, k_lo = (3.50 - 0.75) / (6.0 - 1.0), (2.60 - 1.40) / (5.0 - 2.0)   # steepest 0,55 m/s, shallowest 0,40 m/s (data table of L3-05; pupil wrongly used the whole difference 0,15 -> 32 %)
-a["fy1-4-L3-05"] = ((k_hi - k_lo) / 2) / ((k_hi + k_lo) / 2) * 100   # 0,075 / 0,475 = 15,8 % -> 16 %; the reasonableness check cites the least-squares slope of all six points, 0,51 m/s (inside 0,40…0,55)
+k_hi, k_lo = (3.45 - 0.55) / (6.0 - 1.0), (3.05 - 0.95) / (6.0 - 1.0)   # L3-05: lines through the band, not through measurement points: steepest 0,58 m/s, shallowest 0,42 m/s
+a["fy1-4-L3-05"] = ((k_hi - k_lo) / 2) / ((k_hi + k_lo) / 2) * 100   # k = 0,50 m/s, dk = 0,080 m/s -> 16 %; the reasonableness check cites the least-squares slope of the six points, 0,51 m/s (inside 0,42…0,58)
 # Inquiry tasks (not in exercises.json): graph reading k = (50 − 20) km / (3,0 − 1,0) h = 15 km/h; walk tarkistus-2 k = 3,0 km/h, b = 4,0 km, t = 7,0 h (swapped k and b: (25 − 3,0)/4,0 = 5,5 h); kettle example k = (60,0 − 20,0)/5,0 = 8,0 °C/min, t(40 °C) = (40 − 20)/8,0 = 2,5 min
 a["fy1-4-L1-09"] = 2.70 * 45                            # MAFY table (Tiheyksiä): aluminium 2,70·10³ kg/m³ = 2,70 g/cm³; m = kV = 2,70 g/cm³ · 45 cm³ = 121,5 g
 # FY1-A2 (work queue 19): invented example table, 6 h 7,2 °C and 12 h 16,3 °C
-a["fy1-4-L2-09"] = (16.3 - 7.2) / (12 - 6)       # k = dT/dt = 9,1 °C / 6 h = 1,517 °C/h -> 1,5 °C/h (two figures)
+k9, b9 = fit([(6, 7.2), (8, 10.4), (10, 13.5), (12, 16.3)])   # line fitted to the 6–12 h section: T = 1,52 t − 1,83
+a["fy1-4-L2-09"] = (round(k9 * 12 + b9, 1) - round(k9 * 6 + b9, 1)) / (12 - 6)   # two far-apart points read from the line: (6 h; 7,3 °C), (12 h; 16,4 °C): k = 9,1 °C / 6 h = 1,517 -> 1,5 °C/h; least-squares 1,52
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

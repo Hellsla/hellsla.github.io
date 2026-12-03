@@ -117,11 +117,14 @@ mean :: \bar{x} = \frac{x_1 + x_2 + \dots + x_n}{n}
 ```
 where $\bar{x}$ is the mean, $x_1, x_2, \dots, x_n$ are the individual measurement results and $n$ is the number of measurements. The mean adds up the results and divides the sum by the number, so the more measurements there are, the less a single stray result affects it.
 
+### Error estimate
 In this course the scatter of repeated results, that is, the size of random error, is estimated with a simple approximate method, as half of the range:
 ```latex
 \Delta x = \frac{x_\text{max} - x_\text{min}}{2}
 ```
-where $\Delta x$ is the error estimate, $x_\text{max}$ is the largest and $x_\text{min}$ the smallest result. The error estimate, or **measurement uncertainty**, is not the measurement error itself, which is not known, but an estimate of how large the measurement error can be; it is always positive. The result is stated in the form $\bar{x} \pm \Delta x$. The error estimate is a rough estimate, not a strict limit: a single result can sometimes fall outside it. Half of the range describes the scatter of the individual results. The uncertainty of the mean is usually smaller, and the more measurements there are, the smaller it is, so for the mean $\Delta x$ is a cautious estimate. The method suits the measurements of this course with a few repeats; more exact methods are based on statistical scatter.
+where $\Delta x$ is the error estimate, $x_\text{max}$ is the largest and $x_\text{min}$ the smallest result. Here the error estimate is an estimate of the **measurement uncertainty**: it is not the measurement error itself, which is not known, but an estimate of how large the measurement error can be; it is always positive. The result is stated in the form $\bar{x} \pm \Delta x$.
+
+The error estimate is a rough estimate, not a strict limit: a single result can sometimes fall outside it. Half of the range describes the scatter of the individual results. The uncertainty of the mean is usually smaller, and the more measurements there are, the smaller it is, so for the mean $\Delta x$ is a cautious estimate. The method suits the measurements of this course with a few repeats; more exact methods are based on statistical scatter.
 
 <svg data-fig="range-half" data-style="house" viewBox="0 0 600 330" role="img" aria-label="Schematic, no numerical values: six measurement results on a time axis. The largest result t_max and the smallest result t_min bound the range, whose length is t_max − t_min. The mean is marked with a vertical line. Half of the range Δt is an estimate of the random error, and the result is given as the mean plus or minus Δt." style="max-width:100%;font-size:24px">
   <circle cx="143.5" cy="158" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
@@ -159,20 +162,24 @@ The error estimate is half the range: $\Delta t = \frac{4.6\,\text{s} - 4.2\,\te
 
 Half of the range is a simple estimate of the scatter of the results, not a general method for finding the measurement uncertainty. It does not reveal a systematic error, which shifts all results in the same direction. If all the results are the same, no scatter shows, but the uncertainty is still not zero: then the reading uncertainty is estimated, as below.
 
+### Rounding
 The error estimate is rounded to one significant figure, or to two if the first figure is 1. The result is rounded to the same decimal place: $3.18\,\text{s} \pm 0.12\,\text{s}$ and not $3.1817\,\text{s} \pm 0.12\,\text{s}$. This way the result has no figures that cannot be trusted because of the uncertainty.
 
+### Uncertainty of a reading
 When the measurement is made only once and the value is read from a scale, in a simple situation the uncertainty of the reading can be estimated, for example, as half of the smallest scale division $d$:
 ```latex
 \Delta x = \frac{d}{2}
 ```
 With a ruler whose smallest scale division is $1.0\,\text{mm}$, the uncertainty of the reading can thus be estimated as $0.5\,\text{mm}$. However, the total uncertainty of a measurement can also be affected by the method of measurement, the instrument and other sources of error. The smallest scale division, or the step of the last figure of a display, is the **resolution** of the instrument, and it alone does not give the uncertainty: a stopwatch shows hundredths of a second, but the uncertainty of a time taken by hand is, because of reaction time, of the order of tenths of a second.
 
-The ratio of the error estimate, that is, the measurement uncertainty, to the result is called the relative uncertainty:
+### Relative uncertainty
+The ratio of the estimate $\Delta x$ of the measurement uncertainty to the result is called the relative uncertainty:
 ```latex
 \varepsilon = \frac{\Delta x}{\bar{x}} \cdot 100\,\%
 ```
 where $\varepsilon$ is the relative uncertainty as a percentage. It tells whether the uncertainty is small or large compared with the size of the result: an uncertainty of $0.5\,\text{mm}$ is small for measuring a metre but large for a wire one millimetre thick.
 
+### Correcting a systematic error
 A systematic error is estimated by measuring a quantity whose true value is known and comparing the mean of the measurements with this value. The reference can be, for example, an empty scale, ice water, whose temperature is $0\,{}^\circ\text{C}$, or a rod of precisely known length:
 ```latex
 \Delta x_\text{sys} = \bar{x}_\text{ref} - x_\text{true}
