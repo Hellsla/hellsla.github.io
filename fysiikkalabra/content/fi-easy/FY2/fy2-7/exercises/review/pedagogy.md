@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 4b435403c5d88a78
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from a1cac1a76ad996ac base 08d90eab0b
+CONTENT-HASH: fdb80f05d22b84c9
 
 ## Blocking
-- none (the earlier blocking issue is fixed: L3-01 Sijoitus now uses ΔE and E_perille, the symbols its Kaava defines, and the E_sent symbol is gone).
+- none
 
 ## Polish
-- L3-01 Sijoitus starts on a new line after "**Sijoitus:**"; keeping it on the same line matches the other fields.
+- none
 
 ## Checked
-- L3-01: Kaava ΔE = E_perille(1/η1 − 1/η2); substitution 600 MWh(1/0,910 − 1/0,940) = 659,3 − 638,3 = 21,0 MWh, answer unchanged and followable.
-- Every rewritten Kaava starts from η = E_perille/E_lähtö, E_lähtö = E_perille + E_häviö, P = E/t or E = Pt, and substitutes into the last symbolic form (L1-01, L1-03, L2-02, L2-04, L2-07, L3-02, L3-04, L3-05).
-- Long Vastaus and Järkevyys blocks split by idea; content and order intact.
-- Answers 150 MWh, 1200 kWh, 66 taloa, 4,8 %, 21 MWh unchanged.
+- The only change is the L1 spring heat-loss explanation in solutions.md: it now reads as a contrast (feed-in falls about 48 %, loss only about 35 %) with the reason after it; this repairs my earlier Polish finding.
+- Numbers unchanged and correct (820 to 430 is -48 %, 75 to 49 is -35 %); the answer and reasonableness check are untouched.
