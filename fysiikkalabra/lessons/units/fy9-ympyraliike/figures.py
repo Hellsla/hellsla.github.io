@@ -103,52 +103,203 @@ def hero():
 ACCENT = "#1a4d2e"                                        # the site's own dark green (site.css --accent, the buttons)
 
 
+# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
+# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
+# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
+# a quantity is always named by its label, never by its colour alone.
+import math
+from fbd import FORCE, VELOCITY, ACCEL
+PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
+PHF = round(PH * S) + 8
+
+
+def _pic(f, x, y, draw):
+    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
+    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
+    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
+
+
+def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
+    return f.tex(x, y, tex, anchor, col, size=11, w=w)
+
+
+def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
+    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
+    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
+    for s in (1, -1):
+        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
+
+
+def _floor(f, y, rough=False, x0=8, x1=136):
+    f.line(x0, y, x1, y, INK, 2.5, cap="round")
+    if rough:
+        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
+
+
+def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
+    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
+
+
+def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
+    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
+    f.line(x1, y, x2, y, col, 1.5)
+    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
+    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
+
+
+def _axes(f, x0, y0, x1, y1, xl, yl):
+    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
+    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
+    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
+
+
+def _layout(rows, top=98, gap=14):
+    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
+    hs = []
+    for r in rows:
+        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
+        hs.append(46 + body + 6 + PHF + 8)
+    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
+    return ys, hs, ys[-1] + hs[-1] + 8
+
+
+def _cards(f, rows, ys, hs, x0=30, x1=372):
+    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
+    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
+        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
+        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
+        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
+        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
+        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
+        body = max(1, len(choice)) * 22 + (30 if wide else 0)
+        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
+        px = x0 + 14 if wide else x1 - 10 - pw
+        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
+        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
+        _pic(f, x0 + 10, y + 46 + body + 6, pic)
+
+
+def _yl_momentit(f):
+    f.rect(10, 30, 124, 6, SAND_LIGHT, "#a97a35", 2, 1)
+    f.path("M62,36 L50,54 L74,54 Z", "#a97a35", INK, 2)
+    f.circle(62, 33, 3.5, INK)
+    for cx, w in ((38, 22), (110, 14)): f.rect(cx - w / 2, 18, w, 12, WHITE, MUTED, 2, 2)
+    _arr(f, 38, 24, 38, 50); _t(f, 33, 46, r"\overline{G}_1", FORCE, "end")
+    _arr(f, 110, 24, 110, 37); _t(f, 120, 45, r"\overline{G}_2", FORCE)
+    _dim(f, 38, 62, 57, r"r_1", MUTED, 9); _dim(f, 62, 110, 57, r"r_2", MUTED, 9)
+
+
+def _yl_orbit(f, cx=50, cy=37, r=26, ang=-50, labels=True):
+    f.circle(cx, cy, r, "none", RULE, 1.8)
+    a = math.radians(ang); px, py = cx + r * math.cos(a), cy + r * math.sin(a)
+    return px, py, a
+
+
+def _yl_ympyrarata(f):
+    cx, cy, r = 58, 37, 26
+    px, py, a = _yl_orbit(f, cx, cy, r, -40)
+    f.circle(cx, cy, 2, MUTED)
+    f.circle(px, py, 6, SAND, "#a97a35", 2)
+    tx, ty = -math.sin(a), math.cos(a)
+    _arr(f, px, py, px + 30 * tx, py + 30 * ty, VELOCITY, "motion"); _t(f, px + 36 * tx + 4, py + 36 * ty - 4, r"\overline{v}", VELOCITY, "start")
+    ux, uy = (cx - px) / r, (cy - py) / r
+    _arr(f, px, py, px + 20 * ux, py + 20 * uy, ACCEL, "motion"); _t(f, px + 14 * ux - 12, py + 24 * uy, r"\overline{a}_\text{n}", ACCEL, "end")
+    f.line(cx, cy, px, py, MUTED, 1.2, "3 3"); _t(f, cx - 6, cy + 14, r"r", INK)
+
+
+def _yl_kulmanopeus(f):
+    cx, cy, r = 54, 37, 26
+    px, py, a = _yl_orbit(f, cx, cy, r, -30)
+    f.line(cx, cy, px, py, INK, 1.8); f.circle(px, py, 5, SAND, "#a97a35", 2); f.circle(cx, cy, 2, INK)
+    f.path(f"M{n(cx + 12)},{n(cy)} A12,12 0 0 0 {n(cx + 12 * math.cos(a))},{n(cy + 12 * math.sin(a))}", "none", INK, 1.5)
+    _t(f, cx + 22, cy + 2, r"\omega", INK, "start", 8); _t(f, cx + 8, cy - 22, r"r", INK)
+    tx, ty = -math.sin(a), math.cos(a)
+    _arr(f, px, py, px + 28 * tx, py + 28 * ty, VELOCITY, "motion"); _t(f, px + 36 * tx, py + 36 * ty - 2, r"\overline{v}", VELOCITY, "start")
+
+
+def _yl_voima(f):
+    cx, cy, r = 58, 37, 26
+    px, py, a = _yl_orbit(f, cx, cy, r, 180)
+    f.line(cx, cy, px, py, MUTED, 1.2, "3 3"); f.circle(cx, cy, 2, MUTED)
+    f.line(px, py, cx, cy, MUTED, 1.2)
+    f.circle(px, py, 6, SAND, "#a97a35", 2)
+    _arr(f, px + 6, py, px + 22, py, FORCE); _t(f, px + 16, py + 12, r"\overline{T}", FORCE)
+    _arr(f, px, py - 6, px, py - 24, VELOCITY, "motion"); _t(f, px + 8, py - 22, r"\overline{v}", VELOCITY, "start")
+    _t(f, 118, 37, r"\Sigma\overline{F}", FORCE, "middle", 30)
+
+
+def _yl_kaarre(f):
+    cx, cy, r = 20, 44, 52
+    f.path(f"M{cx + r * math.cos(math.radians(-60))},{cy + r * math.sin(math.radians(-60))} A{r},{r} 0 0 1 {cx + r * math.cos(math.radians(-10))},{cy + r * math.sin(math.radians(-10))}", "none", INK, 3)
+    f.path(f"M{cx + (r - 14) * math.cos(math.radians(-60))},{cy + (r - 14) * math.sin(math.radians(-60))} A{r - 14},{r - 14} 0 0 1 {cx + (r - 14) * math.cos(math.radians(-10))},{cy + (r - 14) * math.sin(math.radians(-10))}", "none", INK, 3)
+    px, py = cx + (r - 7) * math.cos(math.radians(-35)), cy + (r - 7) * math.sin(math.radians(-35))
+    f.rect(px - 9, py - 6, 18, 12, "#adb5bd", INK, 2, 3)
+    _arr(f, px, py, px - 24, py + 12, FORCE); _t(f, px - 34, py + 6, r"\overline{F}", FORCE, "end", 8)
+    _arr(f, px + 6, py - 6, px + 30, py + 2, VELOCITY, "motion"); _t(f, px + 36, py - 4, r"\overline{v}", VELOCITY, "start")
+
+
+def _yl_gravitaatio(f):
+    f.circle(30, 37, 16, "#cfe5f5", INK, 2); f.circle(110, 37, 8, SAND, "#a97a35", 2)
+    _t(f, 30, 37, r"M", INK, "middle", 8); _t(f, 110, 54, r"m", INK)
+    _arr(f, 46, 37, 62, 37); _arr(f, 102, 37, 86, 37)
+    _t(f, 54, 24, r"\overline{F}_\text{g}", FORCE, "middle", 22)
+    _dim(f, 30, 110, 66, r"r", INK, 0)
+
+
+def _yl_paino(f):
+    f.circle(72, 98, 70, "#cfe5f5", INK, 2)
+    f.rect(63, 20, 18, 12, SAND, "#a97a35", 2, 2)
+    _arr(f, 72, 32, 72, 52); _t(f, 80, 46, r"\overline{G}", FORCE, "start")
+    _t(f, 72, 8, r"m", INK, "middle", 8); f.line(72, 62, 72, 68, MUTED, 1.2)
+    _t(f, 36, 58, r"M", INK, "middle", 8); _t(f, 116, 40, r"r", INK, "start", 8)
+
+
+def _yl_satelliitti(f):
+    f.circle(72, 37, 11, "#cfe5f5", INK, 2); f.circle(72, 37, 28, "none", RULE, 1.8)
+    f.rect(96, 32, 10, 10, "#adb5bd", INK, 2, 1)
+    _arr(f, 96, 37, 84, 37); _t(f, 90, 50, r"\overline{F}_\text{g}", FORCE, "middle", 22)
+    _arr(f, 101, 31, 101, 12, VELOCITY, "motion"); _t(f, 108, 16, r"\overline{v}", VELOCITY, "start")
+    _t(f, 72, 37, r"M", INK, "middle", 8)
+
+
 def kartta():
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
-    card per sign in the task's own words: the sign on top, the choice it leads to and, as the result in a pill in the
-    site's dark green, the law or method; no list of formulas. Stacked for a phone: a spine down the left from the start box."""
+    card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
+    pill in the site's dark green, the law or method (no list of formulas), and under them a situation picture of the sign
+    (work queue 44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own).
+    Stacked for a phone: a spine down the left from the start box."""
     rows = [
-        (r"\text{tanko pysyy paikallaan}", r"\to\ \text{myös momentit}", r"\Sigma M = 0", 100, False),
-        (r"\text{ympyrärata}", r"\to\ \text{normaalikiihtyvyys}", r"a_\text{n} = v^2/r", 116, False),
-        (r"\text{kulmanopeus annettu}", r"\to\ \text{ratanopeus}", r"v = \omega r", 100, False),
-        (r"\text{mikä voima kaartaa rataa?}", r"\to\ \text{voimien summa}", r"\Sigma F = ma_\text{n}", 124, False),
-        (r"\text{kaarre tasaisella tiellä}", r"\to\ \text{lepokitka kaartaa}", r"F = mv^2/r", 124, False),
-        (r"\text{kaksi kappaletta vetää toisiaan}", r"\to\ \text{gravitaatiolaki}", r"F_\text{g} = \gamma Mm/r^2", 170, True),
-        (r"\text{putoamiskiihtyvyys kysytään}", r"\to\ \text{paino on gravitaatiota}", r"mg = \gamma Mm/r^2", 170, True),
-        (r"\text{satelliitti kiertää}", r"\to\ \text{gravitaatio kaartaa}", r"\gamma Mm/r^2 = mv^2/r", 200, True),
+        (r"\text{tanko pysyy paikallaan}", [r"\to\ \text{myös momentit}"], r"\Sigma M = 0", 100, _yl_momentit, False),
+        (r"\text{ympyrärata}", [r"\to\ \text{normaalikiihtyvyys}"], r"a_\text{n} = v^2/r", 116, _yl_ympyrarata, False),
+        (r"\text{kulmanopeus annettu}", [r"\to\ \text{ratanopeus}"], r"v = \omega r", 100, _yl_kulmanopeus, False),
+        (r"\text{mikä voima kaartaa rataa?}", [r"\to\ \text{voimien summa}"], r"\Sigma F = ma_\text{n}", 124, _yl_voima, False),
+        (r"\text{kaarre tasaisella tiellä}", [r"\to\ \text{lepokitka kaartaa}"], r"F = mv^2/r", 124, _yl_kaarre, False),
+        (r"\text{kaksi kappaletta vetää toisiaan}", [r"\to\ \text{gravitaatiolaki}"], r"F_\text{g} = \gamma Mm/r^2", 170, _yl_gravitaatio, True),
+        (r"\text{putoamiskiihtyvyys kysytään}", [r"\to\ \text{paino on gravitaatiota}"], r"mg = \gamma Mm/r^2", 170, _yl_paino, True),
+        (r"\text{satelliitti kiertää}", [r"\to\ \text{gravitaatio kaartaa}"], r"\gamma Mm/r^2 = mv^2/r", 200, _yl_satelliitti, True),
     ]
-    hub_h, x0, x1, ch, gap, top = 72, 30, 372, 72, 14, 98
-    heights = [ch + (30 if r[4] else 0) for r in rows]
-    ys = [top + sum(heights[:k]) + gap * k for k in range(len(rows))]
-    height = ys[-1] + heights[-1] + 8
+    hub_h, x0, x1 = 72, 30, 372
+    ys, hs, height = _layout(rows)
     f = Fig("fy9yl-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + heights[-1] / 2, RULE, 3)
+    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
     f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
     f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
     f.tex(190, 8 + 54, r"\text{voimakuvio ensin, sitten tunnusmerkki}", "middle", INK, size=17, w=340)
-    for (sign, choice, law, pw, tall), y, ch_ in zip(rows, ys, heights):
-        f.line(14, y + ch_ / 2, x0, y + ch_ / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, ch_, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        yy = y + 55
-        f.tex(x0 + 14, yy, choice, "start", MUTED, size=17, w=x1 - x0 - 38 - (0 if tall else pw))
-        if tall:                                               # a long result on a line of its own
-            yy += 30
-            f.rect(x1 - 10 - pw, yy - 12, pw, 26, ACCENT, ACCENT, 2, 8)
-        else:
-            f.rect(x1 - 10 - pw, yy - 11, pw, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(x1 - 10 - pw / 2, yy + 1, law, "middle", WHITE, size=17, w=pw - 8)
+    _cards(f, rows, ys, hs)
     return f.svg()
 
 
-ARIA_KARTTA = ("Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä ensin voimakuvio ja katso, mikä tehtävän "
-               "tunnusmerkki sopii. Tanko pysyy paikallaan: myös momenttien summa on nolla. Ympyrärata: normaalikiihtyvyys on "
-               "v toiseen jaettuna r:llä. Kulmanopeus annettu: ratanopeus on omega kertaa r. Mikä voima kaartaa rataa: voimien "
-               "summa on massa kertaa normaalikiihtyvyys. Kaarre tasaisella tiellä: lepokitka kaartaa, ja kitkavoima on m v toiseen per "
-               "r. Kaksi kappaletta vetää toisiaan: gravitaatiolaki, F g on gamma M m per r toiseen. Putoamiskiihtyvyys "
-               "kysytään: paino on gravitaatiota, m g on gamma M m per r toiseen. Satelliitti kiertää: gravitaatio kaartaa "
-               "rataa, gamma M m per r toiseen on m v toiseen per r.")
+ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä ensin voimakuvio ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. '
+               'Tanko pysyy paikallaan: myös momenttien summa on nolla. Kuvassa lankku lepää tukipisteen päällä, painot G yksi ja G kaksi vaikuttavat kappaleisiin ja etäisyydet tukipisteestä r yksi ja r kaksi on merkitty. '
+               'Ympyrärata: normaalikiihtyvyys on v toiseen jaettuna r:llä. Kuvassa kappale kiertää ympyrärataa, nopeus v on radan tangentin suuntainen ja normaalikiihtyvyys a n osoittaa kohti keskipistettä. '
+               'Kulmanopeus annettu: ratanopeus on omega kertaa r. Kuvassa kappale kiertää kulmanopeudella omega etäisyydellä r keskipisteestä ja ratanopeus v on radan tangentin suuntainen. '
+               'Mikä voima kaartaa rataa: voimien summa on massa kertaa normaalikiihtyvyys. Kuvassa kappale kiertää narun varassa ja narun voima T kaartaa rataa kohti keskipistettä. '
+               'Kaarre tasaisella tiellä: lepokitka kaartaa, ja kitkavoima on m v toiseen per r. Kuvassa auto ajaa kaarretta ylhäältä päin ja kitkavoima F osoittaa kaarteen keskipisteen suuntaan. '
+               'Kaksi kappaletta vetää toisiaan: gravitaatiolaki, F g on gamma M m per r toiseen. Kuvassa kaksi kappaletta, massat M ja m, ovat etäisyydellä r toisistaan ja vetävät toisiaan puoleensa. '
+               'Putoamiskiihtyvyys kysytään: paino on gravitaatiota, m g on gamma M m per r toiseen. Kuvassa kappale on planeetan pinnalla ja siihen vaikuttaa paino G kohti planeetan keskipistettä. '
+               'Satelliitti kiertää: gravitaatio kaartaa rataa, gamma M m per r toiseen on m v toiseen per r. Kuvassa satelliitti kiertää planeettaa M ympyräradalla, nopeus v on radan tangentin suuntainen ja gravitaatio osoittaa planeettaan.')
 
 
 def geo():
