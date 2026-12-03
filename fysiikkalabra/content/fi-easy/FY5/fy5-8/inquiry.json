@@ -372,7 +372,7 @@
         },
         {
           "text": "Jousen voiman $\\overline{F}_1$ pitäisi osoittaa alas, koska jousi venyy alaspäin.",
-          "feedback": "Venynyt jousi vetää kappaletta kohti tasapainoasemaansa eli ylös, venymän vastaiseen suuntaan. Voima $\\overline{F}_1$ on oikein. Virhe on voima $\\overline{F}_2$, joka vaikuttaa jouseen eikä kappaleeseen."
+          "feedback": "Venynyt jousi vetää kappaletta kohti asentoa, jossa jousi on lepopituudessaan, eli ylös, venymän vastaiseen suuntaan. Voima $\\overline{F}_1$ on oikein. Virhe on voima $\\overline{F}_2$, joka vaikuttaa jouseen eikä kappaleeseen."
         },
         {
           "text": "Jousen voiman $\\overline{F}_1$ pitäisi olla kaksi kertaa painon pituinen.",

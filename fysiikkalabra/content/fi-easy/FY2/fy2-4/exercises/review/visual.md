@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1cbb64c4124fa188
-SCOPE: delta numbers,teacher-figure,wording from 31aa80002bbd8de9 base 5d4ee2361db4
+CONTENT-HASH: 97c334d25d23e9f0
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] shared component (not this change) — in the open-exercise captures the expand button at a task's top right overlaps the end of the first text line (e.g. fy2-4 4-17, fy2-7 7-15, fy2-5 5-16) — give the task heading row its own space or right padding in the shared card.
+- [Minor] 4-19 ratkaisun askeleen otsikko "Kuvaajan lukeminen" koskee taulukkoa; "Taulukon lukeminen".
+- [Minor] 4-19 expand button touches the end of the first text line (shared card).
 
 ## Checked
-- fy2-4 captures opened: open-exercises-L2-1280-3 (4-13 Kaava with wrapped inline formulas), -L2-1280-7 (4-17); assets/pics/fy2/fy2-4-grid.webp opened (unlabelled, palette-consistent).
-- Long inline Kaava lines wrap cleanly on a line of their own; fractions, subscripts and units render; no overflow. Not every changed row opened.
+- review/shots contact-5 and contact-6 (every level 2 and 3 capture, #49-#68) of the lesson folder; the level 1 and exercise texts from exercises.json.
+- Figure tasks 4-18 and 4-21 (ruutupaperikuvio, Finnish labels sähkömoottori, liike-energia, lämpö (häviöt)), tables of 4-14, 4-19 and 4-23 fit the cards; KaTeX intact, decimal comma, units upright with thin spaces.
+- Language: short clear sentences, terms explained (lämpöarvo, häviöteho), tasks state the situation first and the question last; physics unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
