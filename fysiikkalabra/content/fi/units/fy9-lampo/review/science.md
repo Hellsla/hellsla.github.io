@@ -1,22 +1,31 @@
 VERDICT: PASS
-CONTENT-HASH: 72129cac0a084efb
-
-This is a round 2 delta review of the `hints` in `sovella/tasks.json`. I judged them against each part's rubric, answer and `sovella/solutions.md`.
+CONTENT-HASH: 11b805acc7f8df40
 
 ## Blocking
-
-None. The three round 1 findings are resolved:
-- s3 a, hint 2: it now says to fit a line between the points and to check whether it passes through the origin. It no longer points to the vertical axis. This agrees with rubric criterion 3 (the line is not forced through the origin) and with the horizontal-axis intercept used in c.
-- s3 b, hint 2: it now gives the solution's energy balance $(P - P_\text{h})\,t = r\,\Delta m$, so the slope is $t/r$. This is the same model as rubric criterion 2, not the one-point model that d criticises.
-- s6 d, hint 2: it now asks which object can give energy to the air at a high power for the whole descent. It no longer implies that the brake discs give no energy to the air, so it agrees with c (about $40\,\%$ goes to the air) and with the rubric.
+(none)
 
 ## Polish
-
-1. s3 b, hint 1 (fi). "Kuumennin tuottaa energiaa, jonka vesi ottaa höyrystyessään" still suggests that all of the heater energy goes into vaporisation. Hint 2 now corrects this, so it is not an error. Suggested text: "Kuumentimen energiasta suurin osa höyrystää vettä. Mikä kuvaajan ominaisuus kertoo, kuinka paljon enemmän vettä höyrystyy, kun teho kasvaa?"
+- s8 b, Periaate: "vesi ei voi jäähtyä alle 0 °C:n" holds only if no water freezes. It holds here (Q1 = 3,78 kJ < 20,1 kJ, argued in c-kohta). Suggest adding "eikä vettä jäädy".
+- s6 c: the question says "siirtyi ilmaan", but the answer also counts conduction to the hub and wheel. Suggest "ympäristöön".
+- s6 b: "noin 150 °C:seen" assumes a start at about 20 °C, which is not given.
+- s6 d: engine braking is put down to friction alone, but with the throttle closed much of it is pumping work. Suggest "kitka ja kaasunvaihtotyö".
+- s3 c/d: "kiehuva vesi on aina 100 °C:ssa" should say "normaalipaineessa". "Muutama prosentti suurimmasta tehosta" is 7 %.
+- s2 a: 25 °C + 81,6 K ≈ 107 °C, not "noin 105 °C".
 
 ## Checked
-
-- I recomputed s3 with a least-squares fit: the slope is $0.1326\,\text{g/W}$, the intercept is $-9.1\,\text{g}$, the horizontal-axis intercept is $69\,\text{W}$, $r = 2.26\,\text{MJ/kg}$, and the one-point result is $12$–$13\,\%$ too high. These agree with the answers and the rubric's accepted ranges. No hint states a part's final answer.
-- s6 a–d: the $0.85$ share, the conversions $h = 250\,\text{m}$ and $s = 4.0\,\text{km}$, and the energy chain are unchanged from round 1 and correct.
-- The symbols match the solutions: $P_\text{h}$, $c\,m_\text{l}$, $Q_\text{jarrut}$. Numbers with units are in LaTeX with a decimal comma. The physics is the same as in the fi hints.
-- I ran the hash at the start and at the end, and it was the same both times.
+- Hash 11b805acc7f8df40 at the start and at the end.
+- One script recomputed every number from the task text with my own formulas, beside answers.py. Everything agrees:
+  - s1: 21,88 GJ; 17,37 h (vähintään values rounded up); 82/16/2 %; 2,7 h and 14,3 h.
+  - s2: 81,6 K; 1,667 kW; 35,8 %; 33,5 kg.
+  - s3: least-squares k = 0,1326 g/W, r = 2,263 MJ/kg, P_h = 68,9 W. The read points lie within 0,3 g of the line and give 2,256 MJ/kg and 69,9 W. The single-run result 2,542 MJ/kg is 12,5 % too high.
+  - s4: 3,06 MJ.
+  - s5: 370,8 and 333,0 kJ/kg. The cup gives energy (21,0 → 14,3 °C), so leaving it out lowers s; the argument holds.
+  - s6: 31,5 K; 133,7 K; 40,2 %; 7,5 and 3,0 kW.
+  - s7: 0,222 K/s; 900 J/(kg·K); 360 s (358 s with 896).
+  - s8: 53,88 kJ; 20,11 kJ; 0,1011 kg; the distractors 0,0602 and 0,0898 kg; 33 % and 37 %.
+- s8 a, the re-broken Sijoitus: same terms, same order, result 53 880 J.
+- fy3-6 heating_line draws (0 s; 20 °C)–(180 s; 60 °C), as s7 reads it.
+- s8 c follows the guardrail's boundary cases.
+- Rubric points add up (s3 = 20), and no criterion asks more than its task gives.
+- Significant figures are sound, scope is FY1–FY4, and there is no "lämmöksi".
+- Every task's source_note marks its data as an invented example.
