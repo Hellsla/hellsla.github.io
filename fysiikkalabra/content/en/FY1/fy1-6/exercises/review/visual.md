@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bfb82ec10be5d89c
+CONTENT-HASH: 25cfa08f80d55b04
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- Delta: exercises.json (wrong-option feedback of the hammer/feather choice) and solutions.md (L1-08: one sentence removed).
+- Opened fy1-6-open-exercises-1280-4 (level 1, solutions open): layout intact. The feedback shows only on a wrong choice and is not in the captures; judged from source.
+- Remaining paragraph of the L1-08 model answer still reads on its own, number in LaTeX.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
