@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9ffc5cfc50bcfb57
+CONTENT-HASH: c0d54568b62232f7
 
 ## Blocking
 (none)
@@ -8,8 +8,7 @@ CONTENT-HASH: 9ffc5cfc50bcfb57
 (none)
 
 ## Checked
-- solutions.md L2-05 Vastaus: the fluctuation is now taken from the measured count 72 (sqrt 72 ≈ 8,5) and expressed relative to the net count 64 (8,5/64 ≈ 13 %). This is the correct Poisson reasoning. The old version took sqrt of the net count, which was the pedagogical slip.
-- 72 is the gross count at 320 s in the Muunnokset list (72 − 8 = 64), so the numbers agree with the data.
-- The 13 % divided by ln 4,42 ≈ 1,5 gives about 9 %, which is consistent with the stated ±8 % accuracy.
-- L3-04 Järkevyys: "pysyy lähes samana" is more honest, since 62,4 h differs from 64,4 h. The wording fits the numbers.
+- solutions.md L2-05 Vastaus: the accuracy changed from ±8 % to ±9 %. The chain in the text, 13 % divided by ln 4,42 ≈ 1,5, gives about 8,7 %, so ±9 % now agrees with its own derivation.
+- The change is one number. It touches no data, no question and no other solution.
+- Hash checked at the start and the end with --lang fi-easy: c0d54568b62232f7, unchanged.
 - The rest of the set is unchanged since the earlier PASS.
