@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: f601a77c04af2a8d
+CONTENT-HASH: 9e2bde152368c3b9
 
 ## Blocking
 None.
 
 ## Polish
-1. s5 b model answer (and the common-mistakes line) says the cup "cools with the water and gives energy to the ice", so leaving it out makes the group's result too small. The task never gives the cup's starting temperature. A cup that starts at room temperature takes heat from the hot water, and leaving it out then makes s too large. The conclusion that the cup does not explain the 11 % gap is right, because its heat capacity is a few J/K. Say it by magnitude (about 0.1 kJ against 18.5 kJ), or state the cup's starting temperature. As written, the direction argument teaches an unconditional rule.
-2. s3 d: the rubric and `answers.py` give about 13 % too large. The ratio 2.54/2.26 is 12.5 %, and 600/530 is 1.13. Use "about 12–13 %" in both places. The model answer uses P_h while the principle uses P_loss. Use one symbol, which also fixes the figure label.
-3. s8 c, third criterion: "if it were lower, all the water would have to freeze, but the water has time to warm the ice..." is hard to follow. Split it into the argument (ice and water together means 0 °C) and the check (20.1 kJ is more than 3.78 kJ).
-4. s7 hint 2 of part d says "resistor", but the task says "element". s7 and s8 are heavily scaffolded: s8 a and b name the stages the student should find. This is acceptable for level, but one of them could leave the first step to the student, as s5 and s1 do.
-5. s1, s5 and s8 all do an ice and water energy balance, and s8 repeats the Predict question 5. Variety is still good (graph fit, report assessment, cross-module braking, lake reasoning). When one task is next replaced, prefer a non-ice context.
+- s5 b: the solution could say in one line that the cup's energy change is counted from its 21.0 °C start to 14.3 °C. That is why leaving the cup out makes the result too small. The text now gives this temperature, so the argument holds.
+- s3 d: the 2.54 MJ/kg single-point result is a good trap. Consider asking students to name the 70 W loss in their own words before part d. This is optional.
 
 ## Checked
-- Learning path: the hook, six retrieval predictions (one per FY3 chapter, each with misconception-based feedback), the heating-curve investigation, theory, and four concept and four numeric Apply tasks. This is about 75 min, and the teacher plan fits it. No answer is disclosed before the student acts. The opening question is answered only in the theory, after the prediction.
-- Prediction feedback and numbers were recomputed (8.4 kJ, 25 g, the mistake values of the Apply numerics). They are consistent and the distractors are real misconceptions (average temperature, cold flows, holes shrink, energy used up).
-- Sovella: the eight tasks give an authentic, unfamiliar situation each, with several connected parts of rising demand. Titles and prompts name no formula; only the hints do. The rubric points add up in every part, and criteria are observable and use shared keys. The solutions follow the seven-step order, symbols before numbers, with a reasonableness check. The common mistakes are real. The workload fits (about 10 min for the start of one task, the rest homework). Judged from the packet alone: no docs/coverage file was in it, so I did not judge coverage gaps.
-- The s7 figure is needed for a–c, and its slope and values are consistent with the solution. s3 gives a table, and the model graph is described in text.
-- Finnish headings in solutions.md ("Yleisiä virheitä", "Hyväksytään myös") look like fixed keys, not content.
+- The eight tasks use unfamiliar but authentic contexts: an ice rink, a soapstone fireplace, a boiling-water balance experiment, a lake in winter, a calorimeter report, brakes on a fell road, a heating curve and ice in water. The prompts do not name the model or the formula, and the parts rise in demand from calculation to assessment.
+- Variety is good: graph and data (s3, s7), report critique (s5), conceptual explanation (s4, s2d), multi-stage energy balance (s1, s8, s6) and quantitative-to-qualitative claim assessment (s1c, s4c).
+- The claims to assess (the ice master, the ice fisher, the single-point value, the group's table-value conclusion) are real misconceptions. Each has a repairing model answer.
+- Rubrics are specific and fair, and give no points for irrelevant things. The shared criteria keys are used with task-specific details.
+- Worked solutions show given, find, principle, substitution and reasonableness. I recomputed s5 (371 and 333 kJ/kg) and s8 (53.9 kJ needed, 20.1 kJ available, about 0.10 kg of ice left). Both are correct and the solutions are learnable.
+- The common mistakes are real and tied to the tasks, for example the forgotten meltwater warming giving 431 kJ/kg.
+- s5 now states the cup's starting temperature, 21.0 °C. The cup cools to 14.3 °C and gives energy to the ice, so leaving it out gives a result that is too small. The rubric and solution agree with the text.
+- Workload fits the unit's Sovella set: eight tasks of 3–4 parts each, each task a few exam-length minutes.
+- Hints are staged without giving the answer.

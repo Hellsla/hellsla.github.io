@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: c1d8f7b549f3daa7
+CONTENT-HASH: e0d799d2c32fa286
 
 ## Blocking
 
 ## Polish
-- [Minor] Teoria, Lämpöneneminen ja olomuodon muutos — lause "Kaava pätee vain, kun olomuoto ei muutu. Sulamisessa ja höyrystymisessä" katkeaa kaavalaatikkoon ja jatkuu vasta sen jälkeen — lisää lauseelle päätös ennen kaavoja ("…ja höyrystymisessä tarvitaan seuraavia kaavoja:").
-- [Minor] Tutki-vaiheen kuvaaja (390 px) — akselien tekstit ovat pieniä ja ensimmäisen osan alkupiste (−16 °C) on akselin −10 alapuolella ilman nimiötä — suurenna ruutuja tai lisää alkupisteen arvo.
-- [Minor] Teoria, lämpötilaero-kaavat — "Lämpötilaero on sama kelvineinä ja celsiusasteina, mutta lämpötilojen suhteet…" on tiivis; harkitse kahta lausetta (valinnainen).
-- [Minor] Opettajan osio 390 px — Tuntisuunnitelman luettelo on pitkä tekstimassa; väliotsikot tai taulukko voisivat keventää (valinnainen).
+- [Minor] unit.md "Lämpötila ja sisäenergia" — three short formula blocks each with a "missä" paragraph give a rather long theory run at 390 px; acceptable, no change required.
+- [Minor] Sovella answer fields — the unit beside the field ("K", "kg") is plain interface text, not LaTeX; consistent with the shared component, so only a note.
+- [Minor] kayra graph at 390 px — the bracket labels $Q = sm$ and $Q = cm\Delta T$ are small but legible; consider a little more space under the x axis ticks.
 
 ## Checked
-- Contact sheets 1–3 (kaikki 390 px -vaiheet: pohdinta, ennusta, tutki, teoria, esimerkit, tehtävät, testaa ja arvioi, opettajan osio, 1280 px -yleiskuvat).
-- fy9-lampo-stage-tutki-390-1 (jääpalan kuvaaja, vihjeet, ratkaisu).
-- fy9-lampo-stage-selita-390-4 ja selita-1280-2, -3 (kaavat, lämpenemiskuvaaja, Yleisiä virheitä).
-- Kaavat, murtolausekkeet ja yksiköt renderöityvät oikein, ei punaista KaTeX-lähdettä; ratkaisurivit murtuvat 390 px:ssä ilman leikkautumista.
+- contact-1, contact-2, contact-3 (all 61 captures triaged, 390 and 1280).
+- intro-1280 (hero: the laavu, campfire and snow pot read clearly, no labels, flat style).
+- selita-390-1 (kartta identification diagram: legible, nothing clipped), selita-390-2 (formula blocks, KaTeX fine), selita-390-3 (kayra graph: axes with units, ticks, dashed-free, brackets, consistent colours).
+- tutki-390-1 (ice warming curve and hints, with the graph readable).
+- sovella-1280-7 (Sähkökatko task, hints, open solution: aligned fractions, units upright).
+- Sovella graph fy9-lampo-s3-graph seen only in the contact sheet (#20/#21 area), not at full size.
+- No red KaTeX source, horizontal overflow or clipping seen in any capture.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
