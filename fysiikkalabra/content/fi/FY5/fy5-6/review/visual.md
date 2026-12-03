@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4f8b1a165a133f35
+CONTENT-HASH: 8fed20fdbb49032b
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] Pysähdy 1 (satelliitti, gravitaatio lakkaa) — vastaus on sanasta sanaan edellisessä kappaleessa ("Ilman gravitaatiota se jatkaisi suoraan radan tangentin suuntaan"), joten lohko on kertausta, ei pohdintaa — siirrä lohko ennen tuota virkettä tai kysy esim. "Miksi satelliitti ei silti osu Maahan?" (valinnainen).
-- [Minor] Pysähdy 3 (Halley) — kysymys toistaa heti yläpuolella olevan taulukon arvot ja vastaus (noin 60-kertainen) vie L2-08:n lukemisosan ja Pohdintatehtävän Halley-esimerkin — jätä luvut pois kysymyksestä ("Kuvan komeetan etäisyys Auringosta vaihtelee paljon. Sopiiko ympyrämalli?").
-- [Minor] Pysähdy 2 — vastauksessa "Siis $vT = \ldots$" jättää $r$:n ratkaisematta; rata on $2\pi r$, mikä on selvää, mutta "Siis" on turha.
-
-## Vanhan sisällön löydökset
-- ei löydöksiä.
+- [Minor] fig-5 (paino) — merkintä $\overline{N}$ osuu nuolen kärkeen ja $\overline{F}$-nuolet lähes päällekkäin — siirrä merkintä hieman oikealle.
+- [Minor] fig-2 (Ydinajatus) — puhelimella kuvan "ilman gravitaatiota" -teksti jää suurennuspainikkeen alle — siirrä painiketta tai tekstiä (jaettu komponentti).
+- [Minor] Aiemmat Pysähdy-huomautukset (Pysähdy 1 kertaa edellistä kappaletta, Pysähdy 3 toistaa taulukon luvut) ovat edelleen voimassa, valinnaisia.
 
 ## Checked
-- theory-1280-1…3 (kaikki kolme lohkoa, suljettuna), stage-selita-390-1, -4, -6 (lohkot 1 ja 3 puhelimella 390 px). Lohkot: vihreä reunaviiva, otsikko "PYSÄHDY JA MIETI", suljettu "Vastaus", ei ylivuotoa, KaTeX ok, luku-yksikkö LaTeXina, desimaalipilkku ok.
-- Avattua vastausta ei ole kaappauksessa; 360 px:n avoin tila nojaa check_layoutin tulokseen (ok), en nähnyt sitä itse.
-- Fysiikka: $3{,}0\,\text{km/s}\cdot14\,400\,\text{s}=4{,}3\cdot10^7\,\text{m}$ ja $5250/88\approx60$ täsmäävät.
+- Delta: yksi virke muuttui ("hieman suurempi"); luettu kaappauksesta stage-selita-390-1 ja lähdetekstistä: sujuva, termit johdonmukaiset, ei ylivuotoa.
+- Opettajan hyväksymät kuvat: fig-1 (hero), fig-2, fig-3 (cannon), fig-5 (paino), fig-6 (radat) 390 px:ssä; värit voima punainen, nopeus sininen, kiihtyvyys oranssi, LaTeX-merkinnät, selitteet luettavissa, ei leikkautumista.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
