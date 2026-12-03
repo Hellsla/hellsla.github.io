@@ -446,3 +446,39 @@ Koordinaattori julkaisi PR #1039:n esitysluonnoksen (head f446d65) katseltavaksi
 
 Opettajan vastaus sanatarkasti: "hyväksyn 1039 muutoksin jossa tuo "opettajan lähde, tarkistettava (täydet tiedot puuttuvat reposta) poistetaan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 183, docs/hyvaksynnat.md`.
+
+### B 2026-12-02 klo 20.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa PR #1049:n (työjono 44.0, `docs/audits/2026-12-02-fy9-kehittaminen-kartoitus.md`) kysymykset 1–11 suosituksineen. Kysymys 6: "hyväksytäänkö osaamistasojen (4), YO-tilojen (3), opiskelusyklin (6) ja 14 taitotunnisteen nimet sellaisinaan toimeksiannosta?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 184 | työjono 44 (FY9) | Opiskelijalle näkyvät tekstit (fi; en ja fi-easy pysyvän hyväksynnän A1 mukaan) | Osaamistasot: "En ole vielä harjoitellut", "Tarvitsen harjoitusta", "Osaan tuettuna", "Osaan itsenäisesti". YO-tehtävän tilat: "Ratkaistu itsenäisesti", "Tarkistettu ja pisteytetty", "Ratkaistu uudelleen". Opiskelusykli: "Palauta keskeiset asiat mieleen ilman materiaalia", "Ratkaise tehtävä itsenäisesti", "Tarkista vastaus", "Arvioi vastaus pisteytysohjeen avulla", "Tunnista ja korjaa virheet", "Ratkaise tehtävä myöhemmin uudelleen". Taitotunnisteet: "Kuvaajan piirtäminen", "Laskettu sarake", "Linearisointi", "Sovite", "Kulmakerroin", "Derivointi", "Integrointi", "Voimakuvio", "Kytkentäkaavio", "Tutkimuksen suunnittelu", "Luotettavuuden arviointi", "Fysikaalinen perusteleminen", "Suureyhtälön johtaminen", "Aineiston tulkinta". |
+
+Opettajan vastaus sanatarkasti: "lisää fy9-koe-yksikköön, 2 suosituksen mukaan, sallitaan, 3 kyllä, 4 kyllä, 5 kyllä 6 kyllä 7 kyllä, 8 suosituksen mukaan, 9 kyllä, 10 kylllä, 11 kyl".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 184, docs/hyvaksynnat.md`. Muut kohdan 5 tekstit (suodattimen otsikko, painikkeet, sensoritehtävien ohjeet, kalenterin kentät, piirakan huomautus) hyväksytään PR kerrallaan.
+
+### B 2026-12-03 klo 03.2x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi chatissa avoimet päätökset suosituksineen (viesti klo 02.5x): "#1051: saako info.ylioppilastutkinto.fi avata ympäristöön, ja mikä piirakkavaihtoehto: a odotetaan kaikkien kokeiden tarkistusta (suositus), b julkaistaan nyt alustavana, c ei piirakkaa?" ja "#1050: saako fy9-lammolle tehdä neljännen katselmointikierroksen (suositus kyllä)?". Kysymyksissä #1052 ja #1053 ei ollut suositusta, joten tämä kirjaus ei koske niitä.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 185 | #1051 (työjono 44.2) | §5:n kurssipiirakka | Verkko-osoite info.ylioppilastutkinto.fi sallitaan (lisätty ympäristöön). Vaihtoehto a: piirakkaa ei julkaista ennen kuin kaikki 16 koetta (myös kevät 2019 – kevät 2021) on tarkistettu. |
+| 186 | #1050 | fy9-lampo (haara fy9-audit-3-lampo-wip) | Neljäs katselmointikierros sallitaan. |
+
+Opettajan vastaus sanatarkasti: "Suositusten mukaan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 185–186, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 03.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori lähetti chatissa PR #1053:n kuvat (minikoe fi, 390 ja 1280 px, ennen ja jälkeen; kaikki kuvat `docs/audits/40-5/`) ja kysyi kolme kohtaa, jotka opettaja lainasi vastaukseensa.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 187 | #1053 (head 4633b56, työjono 40.5) | Koetila: kuvat `docs/audits/40-5/` | Murupolku ja Kuuntele-palkki piiloon kokeen ajaksi; tehtävänumerot alapalkissa (täytetty = vastattu, rengas = nykyinen, ontto = vastaamatta); taukosymboli; ajasta "jäljellä" pois; "Lopeta koe" sanana. |
+| 188 | #1053 | Uusi ruudunlukijan teksti `koetila.answered` (fi) | "Vastattu" tehtävänumeropainikkeen tilaksi; en ja fi-easy pysyvän hyväksynnän A1 mukaan. |
+| 189 | #1052 (head 8bf5391, työjono 44.1) | fy9-koe: kokeen rakenne, tehtävätyypit ja vastaustekniikka | Lupa yhdistää (PR:n sisältö sellaisinaan, kolme katselmointia PASS kaikilla kielillä). |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn nämä "1. #1053 (40.5 koetila): hyväksytkö lähettämäni kuvat? 2. #1053: lisätäänkö ruudunlukijalle tehtävänumeroon teksti "Vastattu"? Ilman sitä ruudunlukija ei kerro, onko tehtävään vastattu. Suosittelen lisäämistä. 3. #1052 (44.1 fy9-koe): saako sen yhdistää? Kaikki kolme katselmointia hyväksyivät sen kaikilla kolmella kielellä, ja testit menivät läpi. Suosittelen yhdistämistä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 187–189, docs/hyvaksynnat.md`. Kattaa PR:ien sisällön hyväksyntähetkellä (#1053 lisäksi kohdan 188 tekstin); myöhempi muu muutos kuin main-merge tarvitsee uuden hyväksynnän.
