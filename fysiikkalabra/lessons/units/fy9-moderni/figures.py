@@ -246,8 +246,9 @@ def _mo_pistemainen(f):
 
 def _mo_heikeneminen(f):
     f.rect(52, 14, 38, 46, "#dee2e6", INK, 2, 2)
-    f.line(90, 37, 136, 37, COLD, 2)
-    _t(f, 24, 20, r"I_0", INK); _t(f, 118, 20, r"I", INK)
+    f.block_arrow(4, 37, 50, 37, COLD, 12, 20, 14)
+    _arr(f, 90, 37, 134, 37, COLD)
+    _t(f, 24, 18, r"I_0", INK); _t(f, 118, 20, r"I", INK)
     _dim(f, 52, 90, 66, r"x", INK, 0)
 
 

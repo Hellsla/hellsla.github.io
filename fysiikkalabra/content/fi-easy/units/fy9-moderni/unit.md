@@ -210,8 +210,10 @@ Yksi fotoni antaa energiansa yhdelle elektronille.
   <rect x="40" y="2038" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
   <g transform="translate(86,2042) scale(1.6)">
   <rect x="52" y="14" width="38" height="46" rx="2" fill="#dee2e6" stroke="#1f2933" stroke-width="2"/>
-  <line x1="90" y1="37" x2="136" y2="37" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="14.5" y="13.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$I_0$</div></foreignObject>
+  <path d="M4,43 L36,43 L36,47 L50,37 L36,27 L36,31 L4,31 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="90" y1="37" x2="127" y2="37" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M134,37 L126,40.5 L126,33.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="14.5" y="11.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$I_0$</div></foreignObject>
   <foreignObject x="111" y="13.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$I$</div></foreignObject>
   <line x1="52" y1="66" x2="90" y2="66" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="52" y1="62" x2="52" y2="70" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
