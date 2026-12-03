@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c0491df37fb81267
+CONTENT-HASH: bf57d6262e228d0e
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-Delta round 1. The diff only removes the prefix "Example data: " from the step title of the investigation and capitalises the first letter. Numbers, symbols, figures, answers and feedback are unchanged. Each sentence still reads naturally and states its situation. The tasks still give the data the student needs, and no answer is disclosed. The change removes a label that interrupted the problem statement, so it helps the exercise levels and keeps the workload unchanged. Nothing outside the changed text is touched.
+- Delta: criteria, model answers and lesson text reworded consistently (same-size rule plus feather: large surface, small mass); explain criterion stays observable.
+- The feather explanation now names the real cause (large surface, small mass) beside the same-size-ball rule, so the everyday feather case is no longer forced under "lighter lags behind at equal size"; consistent across the text, pysahdy answer, misconception box, summary, criteria and model answer.
+- Added "buoyancy ignored" (where changed) is a correct model simplification, said at the point of use.
+- No number, option, task, level or answer changed; nothing is disclosed before the student acts; earlier PASS stands.

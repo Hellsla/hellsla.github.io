@@ -151,7 +151,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$N \\approx 1{,}4 \\cdot 10^{12}$ ja $m \\approx 0{,}33\\,\\text{ng}$"
+              "detail": "$N \\approx 1{,}44 \\cdot 10^{12}$ ja $m \\approx 0{,}327\\,\\text{ng}$, kolme merkitsevää numeroa kuten puoliintumisaika"
             }
           ]
         }
@@ -254,7 +254,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$v \\approx 7{,}1 \\cdot 10^{3}\\,\\text{km/s}$ ja $d \\approx 100\\,\\text{Mpc}$, kaksi merkitsevää numeroa kuten Hubblen vakiossa"
+              "detail": "$v \\approx 7080\\,\\text{km/s}$, kolme merkitsevää numeroa kuten aallonpituuksien erotus $15{,}5\\,\\text{nm}$, ja $d \\approx 1{,}0 \\cdot 10^{2}\\,\\text{Mpc}$, kaksi merkitsevää numeroa kuten Hubblen vakio"
             }
           ]
         },
@@ -429,7 +429,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$h \\approx 6{,}6 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$; tulokset $6{,}4$–$6{,}8 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ hyväksytään; $\\text{C} \\cdot \\text{V}\\,\\text{s} = \\text{J}\\,\\text{s}$."
+              "detail": "$h \\approx 6{,}61 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, kolme merkitsevää numeroa, koska jännitteet luetaan sadasosavoltin tarkkuudella; tulokset $6{,}4$–$6{,}8 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ hyväksytään; $\\text{C} \\cdot \\text{V}\\,\\text{s} = \\text{J}\\,\\text{s}$."
             },
             {
               "key": "reasonableness",
@@ -794,7 +794,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$\\eta \\approx 37\\,\\%$ ja $1{,}3 \\cdot 10^{20}$ fissiota sekunnissa"
+              "detail": "$\\eta \\approx 37{,}2\\,\\%$ ja $1{,}34 \\cdot 10^{20}$ fissiota sekunnissa, kolme merkitsevää numeroa kuten tehot"
             }
           ]
         },
@@ -841,7 +841,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$m \\approx 1{,}7 \\cdot 10^{3}\\,\\text{kg}$ ja $\\Delta m \\approx 1{,}5\\,\\text{kg}$"
+              "detail": "$m \\approx 1650\\,\\text{kg}$ ja $\\Delta m \\approx 1{,}51\\,\\text{kg}$, kolme merkitsevää numeroa kuten tehot"
             }
           ]
         },
@@ -1114,7 +1114,7 @@
         "fy1-4"
       ],
       "figure": "fy8-13/vaimennus",
-      "text": "Isotooppilaboratorion käytävän ja gammasäteilylähteen huoneen välissä on betoniseinä. Kuvassa on gammasäteilyn annosnopeus $\\dot{H}$ käytävän puolella. Se on esitetty seinän paksuuden $d$ funktiona. Annosnopeus pienenee eksponentiaalisesti: $\\dot{H} = \\dot{H}_0\\,e^{-\\mu d}$. Tässä $\\dot{H}_0$ on annosnopeus ilman seinää. Luku $\\mu$ on betonin vaimennuskerroin.\n\n- seinän paksuus on $18\\,\\text{cm}$\n- käytävässä seinän takana on henkilö $1{,}5\\,\\text{h}$ työpäivässä, ja työpäiviä on $220$ vuodessa\n- henkilö ei ole säteilytyöntekijä, joten hänen vuosiannoksensa saa olla enintään $1{,}0\\,\\text{mSv}$\n- annosnopeus on vakio, eikä muita säteilylähteitä oteta huomioon",
+      "text": "Isotooppilaboratorion käytävän ja gammasäteilylähteen huoneen välissä on betoniseinä. Kuvassa on gammasäteilyn annosnopeus $\\dot{H}$ käytävän puolella. Se on esitetty seinän paksuuden $d$ funktiona. Annosnopeus pienenee eksponentiaalisesti, kun seinä paksunee. Merkitään annosnopeutta ilman seinää $\\dot{H}_0$ ja betonin vaimennuskerrointa $\\mu$.\n\n- seinän paksuus on $18\\,\\text{cm}$\n- käytävässä seinän takana on henkilö $1{,}5\\,\\text{h}$ työpäivässä, ja työpäiviä on $220$ vuodessa\n- henkilö ei ole säteilytyöntekijä, joten hänen vuosiannoksensa saa olla enintään $1{,}0\\,\\text{mSv}$\n- annosnopeus on vakio, eikä muita säteilylähteitä oteta huomioon",
       "parts": [
         {
           "id": "a",
@@ -1272,7 +1272,7 @@
         "fy1-2"
       ],
       "figure": "fy8-16/hubble-t",
-      "text": "Tähtitieteilijä on mitannut yhdeksän galaksin etääntymisnopeuden $v$ ja etäisyyden $d$. Kuvassa on mittauspisteet. Niihin on sovitettu suora, joka kulkee origon kautta. Hubblen lain mukaan $v = H_0\\,d$. Tässä $H_0$ on Hubblen vakio.\n\n- $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{19}\\,\\text{km}$ ja $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$\n- tähtitieteilijä havaitsee uuden galaksin, joka etääntyy meistä nopeudella $8400\\,\\text{km/s}$",
+      "text": "Tähtitieteilijä on mitannut yhdeksän galaksin etääntymisnopeuden $v$ ja etäisyyden $d$. Kuvassa on mittauspisteet. Niihin on sovitettu suora, joka kulkee origon kautta. Hubblen vakio $H_0$ kuvaa galaksien etääntymisnopeuden ja etäisyyden välistä yhteyttä.\n\n- $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{19}\\,\\text{km}$ ja $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$\n- tähtitieteilijä havaitsee uuden galaksin, joka etääntyy meistä nopeudella $8400\\,\\text{km/s}$",
       "parts": [
         {
           "id": "a",
@@ -1336,7 +1336,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$d \\approx 120\\,\\text{Mpc}$. Tuloksessa on kaksi merkitsevää numeroa kuten nopeudessa."
+              "detail": "$d \\approx 120\\,\\text{Mpc}$. Tuloksessa on kaksi merkitsevää numeroa, koska Hubblen vakio on annettu kahden numeron tarkkuudella."
             }
           ]
         },

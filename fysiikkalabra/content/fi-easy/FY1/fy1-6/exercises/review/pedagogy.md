@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: bbb119c55d2a3d4c
+CONTENT-HASH: bc97a94bff1baa00
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta: every "Kaava"/"Formula" step in solutions.md now starts from a basic definition or equation and reaches the working form; order is a derivation a student can follow.
-- Physics and symbols agree with the Principle, Substitution and Answer steps; no answer disclosed beyond the model solution.
-- Added "Tässä/Here ..." definitions and merged-paragraph model answers are brief, correct and readable.
-- Aligned-equation blocks read as staged derivations; the packet diff shows them without line breaks, but the files on disk contain proper breaks (checked).
-- No exercise, figure or task text changed (no exercise wording changed); levels, context and wording unaffected.
+- Delta: one distractor feedback (hammer first because heavier) now says air slows an object with large surface and small mass most; it still repairs the misconception and names the Moon having no air.
+- The feather explanation now names the real cause (large surface, small mass) beside the same-size-ball rule, so the everyday feather case is no longer forced under "lighter lags behind at equal size"; consistent across the text, pysahdy answer, misconception box, summary, criteria and model answer.
+- Added "buoyancy ignored" (where changed) is a correct model simplification, said at the point of use.
+- No number, option, task, level or answer changed; nothing is disclosed before the student acts; earlier PASS stands.

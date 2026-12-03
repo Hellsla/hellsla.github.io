@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4b435403c5d88a78
-SCOPE: delta numbers,reflow,teacher-figure,wording from ddb9ea3646cc9276 base 5d4ee2361db4
+CONTENT-HASH: fdb80f05d22b84c9
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] shared component (not this change) — in the open-exercise captures the expand button at a task's top right overlaps the end of the first text line (e.g. fy2-4 4-17, fy2-7 7-15, fy2-5 5-16) — give the task heading row its own space or right padding in the shared card.
+- [Minor] solutions.md L2-09 — the lead-in 'Selitys: lämmön tarve pienenee keväällä.' ends the Vastaus paragraph while the explanation continues in the next one — move the lead-in to the start of the explanation paragraph.
 
 ## Checked
-- fy2-7 captures opened: open-exercises-L3-1280-1 (7-20 Kaava split into three display blocks, Muunnokset), -L2-1280-3 (7-13 Kaava, Muunnokset), -L2-1280-6 (7-15); assets/pics/fy2/fy2-7-sankey.webp opened.
-- Principle, solved form and savings formula read in order; subscripts and fractions legible, nothing clipped. Not every changed row opened.
+- Delta: only solutions.md L2-09 Selitys changed (numbers order 820→430 then 75→49 and 48 % / 35 %); judged in its capture with the surrounding solution.
+- fy2-7-open-exercises-L2-1280-5.png (7-17 Selitys: four short sentences, clear order, units upright, no clipping).
+- Layout of the surrounding solution (Annettu to Järkevyys) survived: rows aligned at "=", no overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: db55e2dc70beaed5
+CONTENT-HASH: 6f4d8ae492919d00
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] stage Tutki, Vastaus B (stage-tutki-1280, -390-1) — the Sijoitus step is split over two list items: the second holds only the display box, so a bare bullet dot floats beside it (carried from round 3) — keep both substitutions in one item or give the second a lead word.
-- [Minor] Esimerkki, intro paragraph — "Esimerkin vaiheet ovat samat kuin mallivastausten otsikot: …" is a stiff, mapping-style sentence and partly repeats the Ydinajatus paragraph above (carried) — shorten it or align the stage names with the model-answer headings.
-- [Minor] graph in Kuvaajat (selita-1280-2/-3) — the slope label `k ≈ 0,62 m/s` sits at the upper left and the first point lies on the axis, so it reads as an unlabelled point (carried); the description already says the values are invented.
+- [Minor] steps figure at 390 px — the grey right-hand captions in the seven cards are small — acceptable, but a slightly larger caption type would help on a phone.
+- [Minor] "5,0 m:n korkeudelta" (Miksi pelkkä luku ei riitä) — the case ending after a LaTeX number is fine, but a thin space before "m" is already in place; no change needed beyond checking consistency across the page.
 
 ## Checked
-- Round 4 closing delta: the one changed choice option in Testaa ja arvioi, Käsitetehtävä "Tehtäväsana" (stage-tarkista-1280-1 and stage-tarkista-390-1): the longer text "Pisteet kuvaajaan, jossa voima on pystyakselilla ja venymä vaaka-akselilla, niihin sovitetaan suora, …" wraps to two lines at 1280 px (hyphen break "vaaka-/akselilla"), no clipping, card height and spacing fine, no overflow; it is now about as long as its three distractors, so it does not stand out. The Pohdintatehtävä card and the self-assessment row above are intact at both widths.
-- Everything else carried over from the round-3 PASS (hash 99a4776cf53e47e8): contact sheets 1 and 5, intro-1280, stage-selita-1280-1/-2/-3, stage-tutki-1280, stage-sovella-1280-1, stage-exercises-1280. The long sovella and tarkista runs were triaged on the contact sheets only.
+- contact-1 and contact-2 (captures #1-#24), top/intro-390, selita-1280-3 (steps figure, table), selita-390-4 (steps figure on a phone), selita-1280-6 (graph, formula k = Δx/Δt, lists)
+- The diff since round 1 (three small wording changes in unit.md: the weak and better answer in Selitys ja perustelu, and the example with "putoamaan levosta") reads well and the layout is unchanged.
+- Hero illustration (intro-390): calm, in the palette, nothing clipped.
+- Graph: quantities and units on the axes, points distinct from the fitted line, Δx = 2,48 m, Δt = 4,0 s and k ≈ 0,62 m/s are consistent.
+- The content hash was taken from the packet (the hash command did not accept the unit id).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
