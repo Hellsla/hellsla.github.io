@@ -42,7 +42,7 @@ $$. Vedenkeittimen tyypillinen teho on noin $2\,\text{kW}$. Tulos sopii siis hyv
 **Muunnokset:** Teho tulee watteina, kun energia on jouleina ja aika sekunteina: $60\,\text{kJ} = 60 \cdot 1000\,\text{J} = 60\,000\,\text{J}$.
 **Sijoitus:** $P = \dfrac{60\,000\,\text{J}}{40\,\text{s}} = 1500\,\tfrac{\text{J}}{\text{s}} = 1500\,\text{W}$
 **Vastaus:** $1500\,\text{W}$ eli $1{,}5\,\text{kW}$. Vastauksessa on kaksi merkitsevää numeroa, koska arvot luetaan ruudukon viivoilta kahden numeron tarkkuudella.
-**Järkevyys:** Suora A nousee $20\,\text{s}$:ssa $30\,\text{kJ}$. Sekunnissa se nousee siis $1{,}5\,\text{kJ} = 1500\,\text{J}$, ja tulos on sama. Suora B nousee $80\,\text{s}$:ssa vain $40\,\text{kJ}$. Sen teho on $500\,\text{W}$, kolmasosa A:n tehosta, ja sen suora on loivempi. Tällainen teho on esimerkiksi mikroaaltouunilla.
+**Järkevyys:** Suora A nousee $20\,\text{s}$:ssa $30\,\text{kJ}$. Sekunnissa se nousee siis $1{,}5\,\text{kJ} = 1500\,\text{J}$, ja tulos on sama. Suora B nousee $80\,\text{s}$:ssa vain $40\,\text{kJ}$. Sen teho on $500\,\text{W}$, kolmasosa A:n tehosta, ja sen suora on loivempi. Tällainen teho on esimerkiksi pienellä lämmittimellä.
 
 ## fy2-3-L1-05
 **Annettu:** teho $P = 1{,}5\,\text{kW}$, aika $t = 2{,}0\,\text{h}$
@@ -224,7 +224,7 @@ $$, joten $E = 2800\,\text{MW} \cdot 1\,\text{h} = 2800\,\text{MWh} = 2800 \cdot
 Vaje kasvaa nopeasti aamulla ja pienenee puolenpäivän aikaan. Tehtävään sopii siksi voimalaitos, jonka tehoa voi säätää nopeasti, esimerkiksi vesivoimala.
 
 Tuulivoima ei sovi, koska se riippuu säästä. Ydinvoimala ei sovi, koska se on tasaista perusvoimaa.
-**Järkevyys:** Vesivoimalan teho on satoja megawatteja. Teho $800\,\text{MW}$ on siis useiden laitosten yhteisteho. Se on uskottava Suomen kokoiselle sähköjärjestelmälle. Energia $2{,}8\,\text{GWh}$ on kolme–neljä kertaa huipputunnin vaje $0{,}8\,\text{GWh}$. Se sopii viiden tunnin vajeeseen, joka on suurimmillaan kaksi tuntia.
+**Järkevyys:** Yksittäisen vesivoimalan teho on kymmeniä megawatteja (enintään noin $200\,\text{MW}$). Teho $800\,\text{MW}$ on siis useiden laitosten yhteisteho. Se on uskottava Suomen kokoiselle sähköjärjestelmälle. Energia $2{,}8\,\text{GWh}$ on kolme–neljä kertaa huipputunnin vaje $0{,}8\,\text{GWh}$. Se sopii viiden tunnin vajeeseen, joka on suurimmillaan kaksi tuntia.
 
 ## fy2-3-L3-05
 **Annettu:** taulukon jaksot, joissa kompressori käy $11{,}5$, $12{,}0$, $11{,}5$ ja $12{,}0\,\text{min}$ ja on seis $18{,}0$, $18{,}5$, $17{,}5$ ja $18{,}0\,\text{min}$; käyntiteho $P = 100\,\text{W}$; uuden jääkaapin vuosikulutus $130\,\text{kWh}$; hinta $0{,}20\,\text{€/kWh}$; vuosi $8760\,\text{h}$
@@ -310,7 +310,7 @@ Kun aika puolittuu ja energia pysyy samana, teho kasvaa kaksinkertaiseksi. Teho 
 **Sijoitus:** $P_\text{A} = \dfrac{60\,000\,\text{J}}{40\,\text{s}} = 1500\,\text{W}$ ja $P_\text{B} = \dfrac{40\,000\,\text{J}}{80\,\text{s}} = 500\,\text{W}$, joten $\dfrac{P_\text{A}}{P_\text{B}} = \dfrac{1500\,\text{W}}{500\,\text{W}} = 3{,}0$
 **Vastaus:** Laitteen A teho on $3{,}0$ kertaa laitteen B teho.
 **Järkevyys:** Suhde on suurempi kuin yksi, koska A nousee jyrkemmin. Hetkellä $80\,\text{s}$ A on muuntanut $120\,\text{kJ}$ ja B $40\,\text{kJ}$, ja $120 : 40 = 3$, sama suhde.
-## fy2-3-L2-09
+## fy2-3-L3-06
 **Annettu:** teho $P = 2{,}0\,\text{kW}$ ja aika $\Delta t = 4\,\text{h}$ (aika on tehtävän antama ja tarkka), markkinahinta $h = -5{,}0\,\text{snt/kWh}$ ja vertailuhinta $+15\,\text{snt/kWh}$.
 
 Artikkelista (Yle, 16. elokuuta 2023, luettu 16. marraskuuta 2026): hinta voi mennä miinukselle, jos tuotantoa on enemmän kuin kulutusta. Välityspalkkio on esimerkiksi Vaasan sähköllä $0{,}41\,\text{snt/kWh}$. Vaasan sähkö laskee negatiivisen tuntihinnan nollaksi.
@@ -353,7 +353,7 @@ Myös kulutuksen ajoittaminen auttaa. Esimerkiksi sähköauton voi ladata halvan
 
 Molemmat pienentävät tuotannon ja kulutuksen eroa.
 
-Rajoituksiakin on. Varastoon ladattu energia ei tule kaikki takaisin, koska osa muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Varastot ovat kooltaan rajallisia. Ajoittamisesta hyötyy vain, jos sähkösopimus seuraa tuntihintaa.
+Rajoituksiakin on. Varastoon ladattu energia ei tule kaikki takaisin, koska osa muuttuu lämpöenergiaksi, joka karkaa ympäristöön. Varastot ovat kooltaan rajallisia. Ajoittamisesta hyötyy vain, jos sähkösopimus seuraa tuntihintaa.
 **Järkevyys:** Arvio pyöreillä luvuilla: $2\,\text{kW} \cdot 4\,\text{h} = 8\,\text{kWh}$ ja $8 \cdot (-5) = -40$. Merkki on oikein, koska hinta on negatiivinen ja energia on positiivinen.
 
 Hyvitys $40\,\text{snt}$ on vain kolmannes kustannuksesta $120\,\text{snt}$, koska hinnan $-5{,}0\,\text{snt/kWh}$ suuruus on kolmannes hinnasta $+15\,\text{snt/kWh}$. Yksikkö on oikea: $\text{kWh} \cdot \text{snt/kWh} = \text{snt}$.

@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 3aaa6f980bce829b
+CONTENT-HASH: 5ec444761226bf27
 ## Blocking
 
 ## Polish
 
 ## Checked
-delta review, Round 1: Koe 2:n lisäys (Kenttäviivat päälle, suunnan havainnointi) on havaintotehtävä, jonka simulaation vaihtoehto (*Kenttäviivat*) on olemassa ja kuvattu käyttöohjeessa. Se täydentää tavoitetta "pistevarauksen kenttä kvalitatiivisesti" eikä paljasta vastausta ennen kokeilua.
-Selitystehtävän kysymys, mallivastaus ja uusi kriteeri vastaavat toisiaan (positiivisesta ulos, negatiiviseen sisään); kriteeri on havaittava.
-Virhekäsitysosion korjaus "nelinkertaistaa" on oikein (F ~ q1q2) ja poistaa aiemman virheen.
-Tehtävän työmäärä pysyy yhden oppitunnin rajoissa.
+delta review, Round 1: muutos on yksi sana (pending-teksti "Teoriatiivistelmä" -> "Teoria"). Se vastaa sivun vaihetta, jonka otsikko on kuvakaappauksissa "Teoria", joten ohje on nyt johdonmukainen.
+Muutos ei paljasta vastausta, ei muuta tehtävää eikä kriteerejä eikä lisää työmäärää.

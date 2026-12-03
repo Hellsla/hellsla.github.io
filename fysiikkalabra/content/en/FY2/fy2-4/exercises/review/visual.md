@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f6e0c13fb90edba1
-SCOPE: delta numbers,teacher-figure,wording from 7198800ac5e97848 base 5d4ee2361db4
+CONTENT-HASH: 82eecf4a59175fb2
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] solutions.md Formula lines — several chains stack "so … so" (or "; … ;") in one line; a full stop or "and" between the principle and the rearrangement would read slightly better. Optional.
+- [Minor] 4-19 solution heading "Reading the graph" refers to a table; "Reading the table".
+- [Minor] 4-19 expand button touches the end of the first text line (shared card).
 
 ## Checked
-- Delta (solutions.md Formula/Substitution lines; round 2 fixes). en captures opened: open-exercises-1280-6 (4-8 Formula in English, 4-9). The teacher-approved grid figure was not re-judged.
-- Aligned rows, fractions, units with thin spaces, answer boxes and reasonableness blocks render intact; no Finnish symbols or words left in the changed English text (remaining Finnish strings are MAFY table names, proper names).
+- review/shots contact-4, contact-5, contact-6 (every level 1-3 capture at 1280 px with solutions open, #41-#69); the figure tasks 4-18 and 4-21 (grid figure, English labels "electric motor", "kinetic energy", "heat (losses)", the lamp/motor tables of 4-14, 4-23); the figure's English aria-label in preview/en/fy2-4.html.
+- KaTeX renders, units upright with thin spaces, decimal point, \cdot, colon division, aligned chains, tables fit the cards, no clipping; capture #59 is only a 26 px tail.
+- Language: natural, consistent with the glossary (efficiency, useful energy, losses); instructions clear (situation, then question).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

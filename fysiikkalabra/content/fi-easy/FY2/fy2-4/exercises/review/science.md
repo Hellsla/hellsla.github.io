@@ -1,28 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1cbb64c4124fa188
-SCOPE: delta md-paragraphs,numbers,reflow,teacher-figure,typography,wording from 290ca9ff5936acc5 base a5182aa
+CONTENT-HASH: 97c334d25d23e9f0
 
 ## Blocking
 
 ## Polish
-- solutions.md:276 and :282 (fy2-4-L1-09) — the hint names MAFY's table *Polttoaineiden LHV-lämpöarvoja*, but Annettu and Vastaus say "polttoaineiden lämpöarvot". — Fix: use the table's exact name in both places.
+- solutions.md L3-03 Vastaus — the rounding reason still names 240 J (three significant figures by the house rule); the limiting data are η = 90 % and the square readings (2 and 8); name those (carried from the previous report, outside this diff).
 
 ## Checked
-- Every rewritten Kaava line now starts from one of these: the definition $\eta = E_\text{a}/E_\text{o}$ (or $P_\text{a}/P_\text{o}$), conservation $E_\text{o} = E_\text{a} + E_\text{h}$ (or the same with powers), or $E = Pt$ at steady power. Each line solves for the unknown in symbols before any number goes in.
-- LED task: $\eta = P_\text{a}t/(P_\text{o}t) = P_\text{a}/P_\text{o}$ holds at steady power, the condition the Periaate states.
-- Recomputed in one script:
-  - $0{,}30 \cdot 9{,}0/0{,}050 = 54\,\text{W}$
-  - $t = 500\,000/(0{,}20 \cdot 1200) = 2083\,\text{s}$
-  - `fy2-4/grid`: $(6/8) \cdot 240 = 180\,\text{J}$
-  - $0{,}95 \cdot 0{,}060 \cdot 4{,}0 = 0{,}228\,\text{kWh}$
-  - L3-04: $6{,}0 \cdot 32/3{,}6/17 = 3{,}14$
-  - L1-09: $80/(40{,}6 \cdot 2{,}5) = 78{,}8\,\%$
-  - $\eta_\text{A} : \eta_\text{B} = 1{,}5$
-  - $650/2160 = 30\,\%$
-
-  All agree with the solutions.
-- LED-lamp error-analysis task: $E_\text{h,v} = (E_\text{h}/E_\text{o}) \cdot E_\text{o,v}$ rests on a constant share, and the Kaava now states that.
-- `fy2-4/grid`, the figure the teacher approved: 8, 2 and 6 squares, matching the task, the alt text and $\eta = 0{,}25$. It does not give the answer away.
-- The paragraph splits (120 % claim, motor comparison, lamp table, both error analyses, L3-04) change no claim or number.
-- answers.py matches all 20 numeric answers within tolerance. No answer changed.
-- Hash 1cbb64c4124fa188 at the start and at the end.
+- Hash 97c334d25d23e9f0 at the start and the end; delta judged against the current L3-01 task, table, solution and answers.py.
+- Recomputed in one script: halving gives 150, 40, 10 (A) and 20, 100 kJ (B), greatest 150 kJ = answer (unit kJ, tolerance 2 %, unchanged in answers.py and exercises.json); η_A 50 % → 68,75 % ≈ 69 %, η_B 40 % → 65 %; rises 18,75 ≈ 19 and 25 percentage points, as the new Vastaus says; A after the change 550 + 150 + 80 + 20 = 800 kJ.
+- The added condition {'fi': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"', 'en': '"The values of both pumps cover the same running time"', 'fi-easy': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"'} is exactly the one the cross-pump comparison of kilojoules needs (my earlier Polish item, now closed, B fixed).
+- The new justification (gain in kJ per pump) matches the question the task now asks; the Kysytty line in solutions.md was changed to match, so task, solution and answer agree.
+- "Efficiency tells the useful share, not the size of a loss in joules" is right; the contrast "B gains more percentage points, A gains more useful energy because it takes in more energy" is correct physics and a fair distractor-explaining point.
+- The table data and the assumptions (input energy unchanged, the halved loss becomes useful) are unchanged; scope stays at one device's efficiency.

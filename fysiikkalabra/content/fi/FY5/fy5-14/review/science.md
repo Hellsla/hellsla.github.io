@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2577e76ae63ebf14
+CONTENT-HASH: 9565066f8405cb0d
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-14/lesson.md:223 — the "pitkittainen" figure's label still reads $\text{harvennus}$, but the paragraph above it, its alt text and the summary now say "harventuma". The physics is the same, so this is not an error, but students see two words for one concept. Fix: relabel `\text{harventuma}` in lessons/FY5/fy5-14/figures.py:67 (the figure needs the teacher's approval again).
-- content/fi/FY5/fy5-14/lesson.md:464 — (unchanged from the last round) "mikä sen äänenkorkeus?" asks for a value, but the answer gives only what pitch depends on.
+- content/fi/FY5/fy5-14/lesson.md:378 — (carried over from earlier rounds) "mikä sen äänenkorkeus?" asks for a value, but the answer only says what pitch depends on. Fix: ask "mikä määrää sen äänenkorkeuden?" or answer "sama kuin $250\,\text{Hz}$:n äänen".
 
 ## Checked
-- Scope: the diff only, at lesson.md:12 and :531, plus the alt text of the "pitkittainen" figure (lesson.md:14, figures.py:44). No numbers, symbols or formulas changed.
-- Definition: in a sound wave a harventuma is the low-pressure region between compressions, p < p0. The text says so correctly and matches the glossary term "ääni" ("tihentymät ja harventumat").
-- Inflection: harventuma / harventumat / harventumia is used in the same way in the text, the alt text and the summary.
-- The theory paragraph, the summary and the alt text now agree with each other. Only the drawn label differs (Polish above).
-- Cross-chapter: fy5-10 (*Aaltojen synty ja eteneminen*) was also moved to "harventuma" in the same change, so the chapters stay consistent.
-- Hash run at the start and at the end: 2577e76ae63ebf14, unchanged.
-
-## Vanhan sisällön löydökset
-- none
+- Scope: only the diff, inquiry.json activity "Tee itse FFT-kuvaaja": step text "kolmen seuraavan piikin" became "muiden näkyvien piikkien taajuudet (enintään kolme)", and the first self-assessment criterion changed the same way. No numbers, symbols or formulas changed.
+- Physics: the new wording fixes a real contradiction. A tuning fork's spectrum has essentially one peak (the model answer says so), so the old criterion "ainakin kolmen muun piikin" could not be met for one of the two required sounds. "Enintään kolme" fits both the fork (0 further peaks) and the sung vowel (880, 1320, 1760 Hz = 2f, 3f, 4f of 440 Hz, recomputed).
+- Assessment (item 7): the criterion now asks only for what the prompt asks and what the model answer shows; the second criterion ("ovatko piikit perustaajuuden monikertoja") still applies to the sung vowel's peaks.
+- Unchanged context still consistent: Nyquist statement (20 000 samples/s shows up to 10 kHz, well above 1760 Hz), resolution 1/0,1 s = 10 Hz in the model answer.
+- Language versions: fi-easy and en carry the same criterion ("up to three"), so they agree with the Finnish text.
+- Earlier Polish on the "harvennus" figure label: no longer present in lesson.md or figures.py; resolved.
+- Hash run at the start and at the end: 9565066f8405cb0d, unchanged.
