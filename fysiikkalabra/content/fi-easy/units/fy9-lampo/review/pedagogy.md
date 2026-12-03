@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 178e772f13a2696a
+CONTENT-HASH: 05e1567fe669ac56
 
 ## Blocking
 (none)
@@ -12,7 +12,7 @@ CONTENT-HASH: 178e772f13a2696a
 - s5: the mug reasoning in the solution (the mug cools from 21 to 14,3 °C, so it gives energy to the ice) is correct but hard for the level. One more sentence in the hint about the mug's own start and end temperature would help.
 
 ## Checked
-- Hash 178e772f13a2696a verified.
+- Hash 05e1567fe669ac56 verified (units.py hash). Delta since the previous PASS: only the line re-break of the first Sijoitus row in s8 a); the aligned block now reads cleanly, values unchanged (3780 + 50100 = 53880 J = 53,9 kJ). Rest re-judged afresh from the packet.
 - s1–s8: all given data are in the task text, the table or the figure (s7). Hints, solutions and rubrics agree.
 - Recomputed: s1 21,9 GJ, 17,4 h, shares 82/16/2 %, times 2,7 h and 14 h; s2 81,6 K, 1,67 kW, 35,8 %; s3 k = 0,133 g/W, r = 2,26 MJ/kg, P_h = 70 W, 13 %; s5 371 and 333 kJ/kg; s6 31,5 K, 133,7 K, 40,2 %; s7 0,22 K/s, 900, 360 s; s8 53,9, 20,1 kJ, 0,101 kg.
 - Rubric points sum to the part points in every part.

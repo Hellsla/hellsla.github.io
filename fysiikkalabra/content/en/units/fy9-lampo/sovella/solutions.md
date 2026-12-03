@@ -462,7 +462,8 @@ $$
 **Conversions:** $334\,\text{kJ/kg} = 334\,000\,\text{J/kg}$; the results are given in kilojoules.
 **Substitution:** $$
 \begin{aligned}
-Q &= 2100\,\text{J/(kg}\cdot\text{K)} \cdot 0.150\,\text{kg} \cdot 12.0\,\text{K} \\
+Q &= 2100\,\text{J/(kg}\cdot\text{K)} \\
+&\quad \cdot 0.150\,\text{kg} \cdot 12.0\,\text{K} \\
 &\quad + 334\,000\,\text{J/kg} \cdot 0.150\,\text{kg} \\
 &= 3780\,\text{J} + 50\,100\,\text{J} \\
 &= 53\,880\,\text{J} \\
