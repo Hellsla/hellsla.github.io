@@ -347,6 +347,7 @@ Silmällä sovitetuista suorista saadaan tyypillisesti $d = 1{,}0$–$1{,}6\,\te
 - Taustaa ei vähennetä, tai taustan $112$ pulssia vähennetään sellaisenaan, vaikka ne on laskettu viidessä minuutissa. Pulssit pitää muuttaa pulsseiksi minuutissa.
 - a-kohdassa pisteet yhdistetään murtoviivalla, tai origosuora pakotetaan kaikkien pisteiden kautta.
 - b-kohdassa $d$ luetaan pystyakselin leikkauskohdasta.
+- b-kohdassa $d$ luetaan kahdesta vierekkäisestä mittauspisteestä tai suoralta liian läheltä toisiaan: $d$ on tällöin epäluotettava (esimerkiksi pisteistä $r = 5{,}0\,\text{cm}$ ja $6{,}0\,\text{cm}$ tulee $d \approx 2{,}3\,\text{cm}$). Pisteet luetaan sovitetulta suoralta mittausalueen päistä.
 - c-kohdassa epävarmimmaksi pisteeksi nimetään lähin piste, koska sen pulssimäärä on suurin.
 - d-kohdassa päätellään, että säteily loppuu tietylle etäisyydelle.
 

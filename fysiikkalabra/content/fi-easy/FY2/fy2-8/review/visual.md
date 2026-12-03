@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1ec7d2d4885a7b64
+CONTENT-HASH: 8d8ea29fb9d79912
 
 ## Blocking
-(none)
 
 ## Polish
-- (none)
+- none
 
 ## Checked
-batch delta review: the diff only adds Pysähdy ja mieti blocks; opened fy2-1 stage-selita-390-2 and theory-1280-1 and fy2-3 theory-1280-2 (block style, KaTeX maths, Vastaus details, spacing and placement are consistent and clean at both widths); the other lessons' blocks use the same component and the source holds no markdown or plain-quantity problems; figures unchanged and not re-opened.
+- Delta: open-ennusta-1280-1 (new Prediction 2 inside the collapsed "more predictions" box: numbers as maths, options readable), stage-sovella-390-3 (shortened three-step justification task, optional badge, numbered list). Layout intact, nothing clipped.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
