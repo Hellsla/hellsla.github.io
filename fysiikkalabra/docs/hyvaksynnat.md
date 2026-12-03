@@ -482,3 +482,14 @@ Koordinaattori lähetti chatissa PR #1053:n kuvat (minikoe fi, 390 ja 1280 px, e
 
 Opettajan vastaus sanatarkasti: "Hyväksyn nämä "1. #1053 (40.5 koetila): hyväksytkö lähettämäni kuvat? 2. #1053: lisätäänkö ruudunlukijalle tehtävänumeroon teksti "Vastattu"? Ilman sitä ruudunlukija ei kerro, onko tehtävään vastattu. Suosittelen lisäämistä. 3. #1052 (44.1 fy9-koe): saako sen yhdistää? Kaikki kolme katselmointia hyväksyivät sen kaikilla kolmella kielellä, ja testit menivät läpi. Suosittelen yhdistämistä".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 187–189, docs/hyvaksynnat.md`. Kattaa PR:ien sisällön hyväksyntähetkellä (#1053 lisäksi kohdan 188 tekstin); myöhempi muu muutos kuin main-merge tarvitsee uuden hyväksynnän.
+
+### B 2026-12-03 klo 05.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kertoi chatissa PR #1056:n tuloksen (kaikki 16 koetta rakenteeltaan tarkistettu; 52 tehtävän otos, FY7 poikkeaa, tulkinnanvaraisia 23 %) ja kysyi kolme vaihtoehtoa: "luokitellaan kaikki 160 tehtävää; julkaistaan piirakka, jossa on epävarmuusmerkintä; jätetään piirakka kokonaan pois."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 190 | työjono 44.2 (§5) | Kurssipiirakka | Piirakka julkaistaan epävarmuusmerkinnän kanssa (toinen vaihtoehto). Korvaa B 185:n vaihtoehdon a. Piirakan paikka, kuva ja tekstit (myös epävarmuusmerkinnän sanamuoto) hyväksytään erikseen siinä PR:ssä, joka sen tekee. |
+
+Opettajan vastaus sanatarkasti: "toinen".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 190, docs/hyvaksynnat.md`.
