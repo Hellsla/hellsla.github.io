@@ -826,7 +826,7 @@ def sa_fieldset(chapter, sid, label, md_label, legend):
     choice), the chosen level's full description under them (inquiry.js part 8). sid: the item's id in the submission file
     (an activity id, or "tavoite-<n>"); label: the item's plain text for the teacher's grading view."""
     opts = "".join(f'<label class="sa-opt" data-level="{v}" title="{esc(T("inquiry.sa_" + v))}"><input type="radio" name="sa-{esc(sid)}" value="{v}">'
-                   f'<span class="sa-sw" aria-hidden="true">{T("inquiry.sa_" + v + "_short")}</span><span class="sa-text">{T("inquiry.sa_" + v)}</span></label>' for v in SA_LEVELS)
+                   f'<span class="sa-sw" aria-hidden="true"><span class="sa-short">{T("inquiry.sa_" + v + "_short")}</span></span><span class="sa-text">{T("inquiry.sa_" + v)}</span></label>' for v in SA_LEVELS)
     return (f'<fieldset class="sa-rate" data-chapter="{esc(chapter)}" data-sa="{esc(sid)}" data-label="{esc(label)}">'
             f'<legend>{md_label if md_label else legend}</legend><div class="sa-opts">{opts}</div><p class="sa-desc" aria-live="polite"></p></fieldset>')
 

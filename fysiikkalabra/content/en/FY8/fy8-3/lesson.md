@@ -116,6 +116,15 @@ hf &= E_\text{u} - E_\text{l} \\
 ```
 where $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$ is the Planck constant, $f$ the frequency of the photon, $c = 2.998 \cdot 10^{8}\,\text{m/s}$ the speed of light and $\lambda$ the wavelength. In absorption the same formulas give the photon that raises the electron from level $E_\text{l}$ to level $E_\text{u}$. The energies are first calculated in electron volts, and the difference is converted to joules by substituting $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$.
 
+For the product $hc$ this gives, in electron volts:
+```latex
+\begin{aligned}
+hc &= \frac{6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2.998 \cdot 10^{8}\,\text{m/s}}{1.602 \cdot 10^{-19}\,\text{J/eV}} \\
+&\approx 1.240 \cdot 10^{-6}\,\text{eV m} = 1240\,\text{eV nm}
+\end{aligned}
+```
+This value can be used directly when the energy is in electron volts and the wavelength in nanometres.
+
 ```pysahdy
 The electron of a hydrogen atom moves from level $n = 5$ to level $n = 3$. How large is the energy difference between the levels, and what is the wavelength of the photon produced?
 ---
