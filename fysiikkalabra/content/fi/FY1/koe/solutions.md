@@ -275,7 +275,7 @@ Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$
 **Kaava:** $$\begin{aligned} \rho &= \dfrac{m}{V} \\ \rho_\text{min} &= \dfrac{m}{V + \Delta V} \\ \rho_\text{max} &= \dfrac{m}{V - \Delta V} \\ \Delta V &= 2 \cdot 0{,}5\,\text{ml} \end{aligned}$$
 **Muunnokset:** $\Delta V = 1{,}0\,\text{ml} = 1{,}0\,\text{cm}^3$, joten $V$ on $11{,}5$–$13{,}5\,\text{cm}^3$.
 **Sijoitus:** $\rho_\text{min} = \dfrac{96\,\text{g}}{13{,}5\,\text{cm}^3} \approx 7{,}11\,\tfrac{\text{g}}{\text{cm}^3}$ ja $\rho_\text{max} = \dfrac{96\,\text{g}}{11{,}5\,\text{cm}^3} \approx 8{,}35\,\tfrac{\text{g}}{\text{cm}^3}$
-**Vastaus:** Tiheys on välillä $7{,}1$–$8{,}3\,\text{g/cm}^3$. Messingin tiheys $8{,}5\,\text{g/cm}^3$ on juuri välin ulkopuolella, joten messinki on epätodennäköinen, mutta vain niukasti. Varma erottelu teräksestä vaatisi tarkemman mittauksen.
+**Vastaus:** Tiheys on todennäköisesti välillä $7{,}1$–$8{,}3\,\text{g/cm}^3$. Messingin tiheys $8{,}5\,\text{g/cm}^3$ on juuri välin ulkopuolella, joten messinki on epätodennäköinen, mutta vain niukasti. Varma erottelu teräksestä vaatisi tarkemman mittauksen.
 **Järkevyys:** Tilavuuden epävarmuus on $\tfrac{1{,}0}{12{,}5} = 8\,\%$, joten tiheydenkin epävarmuus on noin $8\,\%$ eli noin $0{,}6\,\text{g/cm}^3$, mikä sopii väliin.
 
 ### d)
@@ -484,7 +484,7 @@ Tässä $\Delta d$ on lukeman epävarmuus.
 **Kaava:** $$\begin{aligned} V &= A \cdot d_1 \\ \rho &= \dfrac{m}{V} = \dfrac{m}{A \cdot d_1} \end{aligned}$$
 **Muunnokset:** $80\,\text{g} = 0{,}080\,\text{kg}$ ja $102\,\mu\text{m} = 102 \cdot 10^{-6}\,\text{m} = 1{,}02 \cdot 10^{-4}\,\text{m}$
 **Sijoitus:** $V = 1\,\text{m}^2 \cdot 1{,}02 \cdot 10^{-4}\,\text{m} = 1{,}02 \cdot 10^{-4}\,\text{m}^3$ ja $\rho = \dfrac{0{,}080\,\text{kg}}{1{,}02 \cdot 10^{-4}\,\text{m}^3} \approx 784\,\tfrac{\text{kg}}{\text{m}^3}$
-**Vastaus:** $\rho \approx 780\,\text{kg/m}^3$. Pakkauksen neliömassa $80\,\text{g/m}^2$ on tarkka arvo, joten tarkkuutta rajoittaa arkin paksuus: sen noin $2\,\%$:n epävarmuus tekee tiheyteen noin $20\,\text{kg/m}^3$:n epävarmuuden, ja tulos pyöristetään kymmeniin. Paperin tiheys on noin $80\,\%$ veden tiheydestä $1000\,\text{kg/m}^3$.
+**Vastaus:** $\rho \approx 780\,\text{kg/m}^3$. Pakkauksen neliömassa $80\,\text{g/m}^2$ oletetaan tarkaksi (valmistajan toleranssia ei huomioida), joten tarkkuutta rajoittaa arkin paksuus: sen noin $2\,\%$:n epävarmuus tekee tiheyteen noin $20\,\text{kg/m}^3$:n epävarmuuden, ja tulos pyöristetään kymmeniin. Paperin tiheys on noin $80\,\%$ veden tiheydestä $1000\,\text{kg/m}^3$.
 **Järkevyys:** Paperin kuidut ovat itse vettä tiheämpiä, mutta niiden välissä on ilmaa, joten paperin tiheys on pienempi kuin veden. Tulos on puun tiheyden luokkaa, mikä sopii, koska paperi tehdään puukuiduista.
 
 ### Yleisiä virheitä

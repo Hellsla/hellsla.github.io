@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a1917c605c177798
+CONTENT-HASH: 6add220260fdab98
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy1-5-L3-01 (5-18), Järkevyys — "tulokseen $7{,}9\,\text{a}$" while the answer is now $7{,}90\,\text{a}$; use one precision ($7{,}90\,\text{a}$).
+(none)
 
 ## Checked
-- Delta (solutions.md, Vastaus $7{,}9 \to 7{,}90$): fy1-5-open-exercises-L3-1280-2 opened. The answer box, the Vastaus line and the aligned Sijoitus rows show $7{,}90\,\text{a}$ consistently; nothing clipped, the neighbouring 5-19 is intact.
+- Delta (exercises.json, L1-08 and L1-09: "m/s" and "km" set as $\text{m/s}$, $\text{km}$ in the task text): fy1-5-open-exercises-1280-5 and -6 opened. 5-8 and 5-9 show the unit upright in maths type, spacing and line breaks intact, the neighbouring text and the answer field unchanged. Captures 1280-2, -3 and -4 opened for the surrounding layout; nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -193,7 +193,7 @@
           {
             "text": "Earth orbits the Sun, the Sun is one of the stars of the Milky Way, and the Milky Way is one of the many galaxies of the observable universe.",
             "correct": true,
-            "feedback": "Correct. The structures are nested: Earth is in the Solar System, the Solar System in the Milky Way and the Milky Way in the observable universe. According to the table, each next structure is several orders of magnitude larger than the previous one: from the orbit of Neptune to the Milky Way is eight orders of magnitude."
+            "feedback": "Correct. The structures are nested: Earth is in the Solar System, the Solar System in the Milky Way and the Milky Way in the observable universe. According to the table, from the orbit of Neptune to the Milky Way is eight orders of magnitude."
           },
           {
             "text": "The Milky Way is the outermost part of the Solar System, where there are other stars.",
