@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ac4d1750f63b5dec
-SCOPE: delta md-paragraphs,wording from 96377abcfe5bc1b1 base 04f52bb253
+CONTENT-HASH: df73c75bc2bebbf9
 
 ## Blocking
 - none
 
 ## Polish
-- none.
+- none
 
 ## Checked
-- Kaava lines now open with E_alussa = E_lopussa or the defining relation (H = E/m, osuus = osa/kokonaisuus) and then the rearrangement; each is correct and the answers are unchanged.
-- L2 perpetual-motion task: the Kaava names the conservation law before the arithmetic; the misconception is repaired by the model answer.
-- Long Mallivastaus and Vastaus blocks (L1-04, L1-08, L1-09, L3-03, L3-04, L3-05) split by idea; order and content intact, easier on a phone.
-- L1-11 Kaava adds that the child is at rest at the top and Ep = 0 at the bottom: the step the student needs.
+- L3-01 answer 9,0 · 10^2 J is two significant figures as the data and the solution's own wording say; the sanity check still uses 900 J, consistent.
+- L3-02 Principle: "muuttuu 0,80-kertaiseksi (pienenee viidesosalla)" is the correct description of the factor 0,8 (the old "grows by factor 0,8" was wrong); the principle, formula and model answer now agree.
+- L3-04 c: "yli 70 PJ" now matches the task's "more than" wording; my earlier Polish on the Principle is resolved (the Principle states the assumption).
+- No numbers, formulas or answers changed; the diff is wording only and was judged in context.
+- Hash at start and end identical.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dc35cec443f64e55
-Mode: delta
+CONTENT-HASH: bb80515a60a9b5f8
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- fy2-1/exercises/solutions.md, first Formula line (stone, L1): "so $E_\text{p} = E_\text{k}$ and $E_\text{k} = E_\text{p}$" says the same thing twice; keep "so $E_\text{k} = E_\text{p}$".
+- none
 
 ## Checked
-- Previous Blocking fixed: no Finnish subscripts (alussa/lopussa) remain; all Formula lines use E_initial = E_final.
-- Formula lines start from E_initial = E_final, H = E/m or share = part/whole; derived equations and answers unchanged.
-- Added sentences (perpetual motion not possible; two thirds ends up as spread thermal energy) are correct and match the lesson.
-- Split paragraphs: content identical, easier on a phone.
+- L3-01 answer 9.0 · 10^2 J is two significant figures as the solution's wording says; the sanity check with 900 J is consistent.
+- L3-04 Principle now states that the constant total is an assumption of part c and that the replaced fossil energy must come from another source; this resolves my earlier Polish.
+- L3-04 c: "over 70 PJ more" matches "more than" in the answer and the task; no "at least" contradiction remains.
+- No numbers, formulas or answers changed; wording only, judged in context.
+- Hash at start and end identical.
