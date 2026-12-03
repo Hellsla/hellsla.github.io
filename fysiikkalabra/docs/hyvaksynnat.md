@@ -538,3 +538,14 @@ Koordinaattori selitti chatissa, miksi PR:t yhdistetään noin tunnin välein (s
 
 Opettajan vastaus sanatarkasti: "a, käynnistä pilotti, 2 tee suoraan kaikkiin".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 194–195, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 06.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori listasi chatissa lisänopeutukset: "1. Kaikki sisältö-PR:t päivitetään yhtä aikaa … 2. Testien nopeutus (suositus, vaatii lupasi): hidas testijoukko checks-2 … jakaa useampaan rinnakkaiseen osaan … 20–30 minuuttia … oma yhteinen PR, kohta 0g–0h. 3. Useampi tekijä samaan aikaan (vaatii lupasi): … esimerkiksi viisi tekijää rinnakkain … 4. Kuvien ja tekstien hyväksyntä erissä: … kerran päivässä yhteen näkymään, jossa ne on numeroitu."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 196 | (tämä PR) ja tuleva CI-PR | Työtavat | (2) CI:n hitaan checks-2-jobin jakaminen useampaan rinnakkaiseen jobiin (jaettu PR, kohta 0g–0h); (3) enintään viisi tekijää kerrallaan (juuren `CLAUDE.md` sääntö 3); (4) hyväksyttävät kuvat ja tekstit kootaan kerran päivässä yhteen numeroituun näkymään (B-menettely ennallaan). |
+
+Opettajan vastaus sanatarkasti: "ok hyväksyn kaikki nopeuttavat muutokset, päivitä sitten aikataulu".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 196, docs/hyvaksynnat.md`.
