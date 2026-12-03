@@ -353,7 +353,7 @@
     {
       "id": "fy2-8-L2-10",
       "level": 2,
-      "text": "Tutkitaan, kuinka vähän päästöjä eri maiden sähköstä syntyy. Päästökerroin $e$ kertoo, kuinka monta grammaa hiilidioksidia (ja muita kasvihuonekaasuja) syntyy yhtä tuotettua kilowattituntia kohti. Elinkaaren päästökerroin laskee mukaan kaikki päästöt: polttoaineen hankinnan, voimalan rakentamisen ja käytön. Sivun <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (luettu 16. marraskuuta 2026) kaavio näyttää tämän luvun ja sen, mistä sähkö tulee. Sivu <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (luettu 16. marraskuuta 2026) näyttää Suomen sähköjärjestelmän tilan juuri nyt. Taulukossa ovat sivuilta luetut arvot. Tehtävä toimii siis, vaikka sivujen tiedot ovat myöhemmin muuttuneet. Voit verrata taulukkoa sivujen nykyiseen näkymään, mutta vastaukset eivät riipu siitä.\n\na) Vertaa Suomen, Ruotsin ja Puolan sähköntuotantoa vuonna $2025$. Mitkä kaksi tuotantomuotoa tuottavat kussakin maassa eniten sähköä?\n\nb) Laske suurimman ja pienimmän päästökertoimen $e$ suhde. Montako kertaa suurempi suurin arvo on?\n\nc) Sähkölaite kuluttaa $5{,}0\\,\\text{kWh}$ sähköä. Laske, kuinka paljon päästöjä siitä syntyy laskennallisesti kussakin kolmessa maassa. Käytä maan päästökerrointa. Anna vastaus kilogrammoina.\n\nd) Fingridin sivun mukaan 16. marraskuuta 2026 klo 10:48 tuotetun sähkön päästöarvio oli $16\\,\\text{g/kWh}$ ja kulutetun $15\\,\\text{g/kWh}$. Selitä, miksi nämä arviot voivat erota. Selitä myös, miksi Fingridin luku on paljon pienempi kuin OWIDin luku $57{,}47\\,\\text{g/kWh}$ Suomelle vuonna $2025$. Käytä taulukon tuonti-, tuotanto-, kulutus- ja tuulivoimalukuja.\n\ne) Arvioi väite: ”Päästökertoimesta voi suoraan päätellä, minkä maan sähköntuotanto on ympäristöystävällisintä.”\n\nVastauskenttään tulee kohdan c) Puolan päästö kilogrammoina.",
+      "text": "Tarkastellaan, kuinka vähäpäästöistä eri maiden sähkö on. Sivun <a href=\"https://ourworldindata.org/grapher/electricity-mix?metric=carbon_intensity\" target=\"_blank\" rel=\"noopener\">Our World in Data: Electricity Mix</a> (luettu 16. marraskuuta 2026) kaavio esittää sähköntuotannon elinkaaren aikaisen päästökertoimen $e$ (sivulla ”lifecycle carbon intensity”, lähteenä Ember) ja tuotantomuotojen osuudet. Taulukossa ovat sivulta luetut arvot, joten tehtävä toimii, vaikka sivun tiedot ovat myöhemmin muuttuneet. Sivun nykyistä näkymää voi verrata taulukkoon, mutta yksikään vastaus ei riipu siitä.\n\na) Vertaa Suomen, Ruotsin ja Puolan sähköntuotantoa vuonna $2025$. Mitkä kaksi tuotantomuotoa tuottavat kussakin maassa eniten sähköä?\n\nb) Laske suurimman ja pienimmän päästökertoimen $e$ suhde. Montako kertaa suurempi suurin arvo on?\n\nc) Sähkölaite kuluttaa $5{,}0\\,\\text{kWh}$ sähköä. Laske, kuinka paljon päästöjä siitä syntyy laskennallisesti kussakin kolmessa maassa. Käytä maan päästökerrointa. Anna vastaus kilogrammoina.\n\nd) Selitä yhdellä lauseella, miksi päästökerroin ei yksin kerro, minkä maan sähköntuotanto on ympäristöystävällisintä.\n\nVastauskenttään tulee kohdan c) Puolan päästö kilogrammoina.",
       "kind": [
         "data",
         "reasoning"
@@ -362,7 +362,7 @@
       "unit": "kg",
       "tolerance": 0.02,
       "data": {
-        "caption": "Sähköntuotannon elinkaaren aikainen päästökerroin ja tuotannon osuudet vuonna 2025 (Our World in Data / Ember) sekä Suomen sähköjärjestelmän tila 16. marraskuuta 2026 klo 10:48 (Fingrid), luettu 16. marraskuuta 2026",
+        "caption": "Sähköntuotannon elinkaaren aikainen päästökerroin ja tuotannon osuudet vuonna 2025 (Our World in Data / Ember), luettu 16. marraskuuta 2026",
         "columns": [
           "Suure",
           "Suomi",
@@ -423,42 +423,6 @@
             "12.6",
             "5.8",
             "4.9"
-          ],
-          [
-            "Tuotettu, päästöarvio $(\\text{g/kWh})$, Fingrid",
-            "16",
-            "–",
-            "–"
-          ],
-          [
-            "Kulutettu, päästöarvio $(\\text{g/kWh})$, Fingrid",
-            "15",
-            "–",
-            "–"
-          ],
-          [
-            "Tuonti − / vienti + $(\\text{MW})$, Fingrid",
-            "−210",
-            "–",
-            "–"
-          ],
-          [
-            "Tuotanto $(\\text{MW})$, Fingrid",
-            "11 341",
-            "–",
-            "–"
-          ],
-          [
-            "Kulutus $(\\text{MW})$, Fingrid",
-            "11 603",
-            "–",
-            "–"
-          ],
-          [
-            "Tuulivoima $(\\text{MW})$, Fingrid",
-            "5571",
-            "–",
-            "–"
           ]
         ]
       }
@@ -466,7 +430,7 @@
     {
       "id": "fy2-8-L2-11",
       "level": 2,
-      "text": "Tuulivoima tuottaa sähköä sen mukaan, miten tuulee. Sivu <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (luettu 16. marraskuuta 2026) näyttää Suomen sähköntuotannon ja sähkönkulutuksen. Se näyttää myös arvion siitä, kuinka paljon hiilidioksidia syntyy kulutettua sähkökilowattituntia kohti. Luku on yksikössä $\\text{g/kWh}$. Taulukossa ovat sivun ”Tänään”-näkymän lukemat tasatunneilta 16. marraskuuta 2026 (Suomen aikaa). Sivun mukaan arvio perustuu tuotantomuotojen päästökertoimiin. Voit verrata taulukkoa sivun nykyiseen näkymään, mutta vastaukset eivät riipu siitä.\n\na) Laske tuulivoiman osuus Suomen sähköntuotannosta jokaisena kolmena ajankohtana. Vertaa osuuksia kulutetun sähkön päästöarvioon $e$.\n\nb) Laske $10\\,\\text{kWh}$:n sähkönkulutuksen laskennallinen päästö jokaisena ajankohtana. Anna vastaus grammoina.\n\nc) Laske, kuinka paljon tuulivoiman teho muuttui jaksoilla 01:00–08:00 ja 08:00–10:00. Laske myös, kuinka paljon $e$ muuttui kummallakin jaksolla tuulivoiman tehon $1000\\,\\text{MW}$:n muutosta kohti. Selitä, miksi tuulivoiman väheneminen ei nostanut $e$:tä kummallakin jaksolla yhtä paljon.\n\nd) Arvioi, mitä hyötyä ja mitä rajoituksia on siinä, että sähköauto ladataan silloin, kun $e$ on pieni. Laske apuna, kuinka paljon pienempi $10\\,\\text{kWh}$:n päästö on klo 01:00 kuin klo 10:00.\n\nVastauskenttään tulee kohdan b) päästö klo 10:00 grammoina.",
+      "text": "Tuulivoimalla tuotetun sähkön määrä vaihtelee sään mukaan. Sivu <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (luettu 16. marraskuuta 2026) näyttää Suomen sähköntuotannon ja kulutetun sähkön hiilidioksidipäästön arvion yksikössä $\\text{g/kWh}$. Taulukossa ovat sivun ”Tänään”-näkymän tasatuntien lukemat 16. marraskuuta 2026 (Suomen aikaa). Sivu ilmoittaa arvion perustuvan tuotantomuotokohtaisiin päästökertoimiin. Sivun nykyistä näkymää voi verrata taulukkoon, mutta yksikään vastaus ei riipu siitä.\n\na) Laske tuulivoiman osuus Suomen sähköntuotannosta jokaisena kolmena ajankohtana. Vertaa osuuksia kulutetun sähkön päästöarvioon $e$.\n\nb) Laske $10\\,\\text{kWh}$:n sähkönkulutuksen laskennallinen päästö jokaisena ajankohtana. Anna vastaus grammoina.\n\nc) Selitä yhdellä lauseella, miksi päästöarvio $e$ on pienin silloin, kun tuulivoiman osuus on suurin.\n\nVastauskenttään tulee kohdan b) päästö klo 10:00 grammoina.",
       "kind": [
         "data",
         "reasoning"
@@ -490,34 +454,10 @@
             "5885"
           ],
           [
-            "Vesivoima $(\\text{MW})$",
-            "1520",
-            "1920",
-            "1780"
-          ],
-          [
-            "Ydinvoima $(\\text{MW})$",
-            "noin 2590",
-            "noin 2590",
-            "noin 2590"
-          ],
-          [
             "Tuotanto $(\\text{MW})$",
             "12 791",
             "12 570",
             "11 610"
-          ],
-          [
-            "Kulutus $(\\text{MW})$",
-            "10 647",
-            "11 406",
-            "11 737"
-          ],
-          [
-            "Vienti + / tuonti − $(\\text{MW})$",
-            "+2142",
-            "+1124",
-            "−152"
           ],
           [
             "Kulutetun sähkön päästöarvio $e\\,(\\text{g/kWh})$",

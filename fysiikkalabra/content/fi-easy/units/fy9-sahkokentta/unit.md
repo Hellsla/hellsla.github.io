@@ -8,7 +8,7 @@
 
 ## Ydinajatus
 
-Kaikki tunnin tehtävät alkavat samasta ajatuksesta: **varaus synnyttää ympärilleen sähkökentän, ja kenttä kohdistaa toiseen varaukseen voiman** $\overline{F} = q\overline{E}$. Kohdistaa tarkoittaa, että voima vaikuttaa varaukseen. Positiiviseen varaukseen voima osoittaa kentän suuntaan. Negatiiviseen varaukseen voima osoittaa kenttää vastaan. Kun kenttä siirtää varausta, kenttä tekee työtä. Silloin varauksen potentiaalienergia muuttuu samalla tavalla kuin pallon korkeusenergia muuttuu painovoimakentässä. Kondensaattori varastoi energiaa levyjensä väliseen kenttään. Puolijohdekomponentit ja sähköturvallisuus liittyvät samoihin suureisiin: jännitteeseen, virtaan ja kenttään, jonka eriste kestää.
+Kaikki tunnin tehtävät alkavat samasta ajatuksesta: **varaus synnyttää ympärilleen sähkökentän, ja kenttä kohdistaa toiseen varaukseen voiman** $\overline{F} = q\overline{E}$. Kohdistaa tarkoittaa, että voima vaikuttaa varaukseen. Positiiviseen varaukseen voima osoittaa kentän suuntaan. Negatiiviseen varaukseen voima osoittaa kenttää vastaan. Kun kenttä siirtää varausta, kenttä tekee työtä. Silloin varauksen energia muuttuu. Se muuttuu samalla tavalla kuin pallon korkeusenergia painovoimakentässä. Tätä energiaa sanotaan potentiaalienergiaksi. Kondensaattori on komponentti, joka varastoi sähköenergiaa kahden metallilevyn väliseen kenttään. Levyjen välissä on eriste. Eriste on aine, joka ei johda sähköä. Samat suureet ovat tärkeitä myös puolijohdekomponenteissa ja sähköturvallisuudessa. Puolijohdekomponentti on esimerkiksi LED. Suureet ovat jännite, virta ja kenttä, jonka eriste kestää.
 
 ```pysahdy
 Mihin suuntaan sähkökentän voima osoittaa elektroniin, kun kenttä osoittaa oikealle?
@@ -79,7 +79,7 @@ Elektronin varaus on negatiivinen. Siksi voima osoittaa kenttää vastaan, eli v
   <foreignObject x="242" y="746" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
 </svg>
 
-Alun kipinä selittyy näillä laeilla. Kun kävelet villamatolla, kehoosi kertyy varausta. Influenssin vuoksi kahvan metallilevyn lähimpään pintaan siirtyy varaus, jonka merkki on vastakkainen. Influenssi tarkoittaa, että varattu kappale siirtää johteen varauksia, vaikka kappaleet eivät kosketa. Kipinä hyppää, kun ilmavälin kenttä on suurempi kuin ilman läpilyöntilujuus. Se on noin $3\,\text{MV/m}$. Noin $3\,\text{mm}$:n kipinä kertoo siis, että jännite on noin $9\,\text{kV}$.
+Alun kipinä selittyy näillä laeilla. Kun kävelet villamatolla, kehoosi kertyy varausta. Influenssin vuoksi kahvan metallilevyn lähimpään pintaan siirtyy varaus, jonka merkki on vastakkainen. Influenssi tarkoittaa, että varattu kappale siirtää johteen varauksia, vaikka kappaleet eivät kosketa. Kipinä hyppää, kun ilmavälin kenttä on suurempi kuin ilman läpilyöntilujuus. Läpilyöntilujuus on suurin kenttä, jonka eriste, tässä ilma, kestää. Ilmalle se on noin $3\,\text{MV/m}$. Noin $3\,\text{mm}$:n kipinä kertoo siis, että jännite on noin $9\,\text{kV}$.
 
 ```pysahdy
 Kuinka suuri jännite on noin $2\,\text{mm}$:n kipinän yli, kun ilman läpilyöntilujuus on $3\,\text{MV/m}$?
@@ -87,7 +87,7 @@ Kuinka suuri jännite on noin $2\,\text{mm}$:n kipinän yli, kun ilman läpilyö
 Jännite on $U = Ed \approx 3\,\text{MV/m} \cdot 2\,\text{mm} = 6\,\text{kV}$.
 ```
 
-Jännite on suuri. Keho on kuitenkin pieni kondensaattori, jonka kapasitanssi on noin $100\,\text{pF}$. Siksi varausta on vain noin $0{,}9\,\mu\text{C}$ ja energiaa noin $4\,\text{mJ}$. Purkaus kestää noin mikrosekunnin. Vaarallinen virta on noin $50\,\text{mA}$ sekunnin ajan. Se kuljettaisi kehon läpi $0{,}05\,\text{C}$. Se on yli $50\,000$ kertaa enemmän varausta.
+Jännite on suuri. Keho on kuitenkin pieni kondensaattori, jonka kapasitanssi on noin $100\,\text{pF}$. Kapasitanssi kertoo, kuinka suuri varaus siirtyy kondensaattorille yhtä volttia kohti. Siksi varausta on vain noin $0{,}9\,\mu\text{C}$ ja energiaa noin $4\,\text{mJ}$. Purkaus kestää noin mikrosekunnin. Vaarallinen virta on noin $50\,\text{mA}$ sekunnin ajan. Se kuljettaisi kehon läpi $0{,}05\,\text{C}$. Se on yli $50\,000$ kertaa enemmän varausta.
 
 <svg data-fig="kipina" viewBox="0 0 600 540" role="img" aria-label="Kaavakuva, ei mittakaavassa. Vasemmalla on sormenpää. Sen pinnalla on negatiivisia varauksia. Oikealla on oven kahvan metallilevy. Influenssin vuoksi levyn siihen pintaan, joka on sormen puolella, on siirtynyt positiivisia varauksia. Sormen ja levyn välissä on noin 3 millimetrin ilmaväli. Sen poikki kulkee vihreitä kenttäviivoja levystä sormeen ja kirkas sinivalkoinen kipinä. Kenttä on noin 3 MV/m. Se on ilman läpilyöntilujuus. Alla on laskelma: jännite U = E kertaa d on noin 9 kV. Keho on kondensaattori, jonka kapasitanssi on noin 100 pF. Siksi varaus Q = C U on noin 0,9 mikrocoulombia ja energia W = puoli C U toiseen noin 4 millijoulea." style="max-width:100%;font-size:24px">
   <image href="pics/fy9/fy9-sahkokentta-kipina.webp" x="0" y="0" width="600" height="541.2" preserveAspectRatio="none"/>
@@ -111,7 +111,24 @@ sähkökentän voimakkuus :: E = \frac{F_E}{Q}
 jännite homogeenisessa sähkökentässä :: U = Ed
 ```
 
-missä $n$ on alkeisvarausten lukumäärä, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$ alkeisvaraus, $F_E$ sähköisen voiman suuruus ($\text{N}$), $Q_1$ ja $Q_2$ varausten suuruudet ($\text{C}$), $r$ niiden etäisyys ($\text{m}$), $k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{C}^2}$, $E$ sähkökentän voimakkuus ($\text{N/C} = \text{V/m}$) varauksen $Q$ kohdalla, $U$ levyjen välinen jännite ($\text{V}$) ja $d$ levyjen etäisyys ($\text{m}$). Positiiviseen varaukseen kohdistuva voima on kentän suuntainen. Negatiiviseen varaukseen kohdistuva voima on vastakkaissuuntainen. Vektoreina $\overline{F}_E = Q\overline{E}$. Varaus säilyy eli sen kokonaismäärä ei muutu. Coulombin laki pätee pistevarauksille ja palloille, joissa varaus on jakautunut tasaisesti. Kun varauksia on monta, niiden voimat lasketaan yhteen vektoreina. Yhteys $U = Ed$ pätee vain laajojen yhdensuuntaisten levyjen välissä. Siellä kenttä on homogeeninen eli samanlainen joka kohdassa.
+Kaavoissa on nämä symbolit:
+
+- $n$ on alkeisvarausten lukumäärä ja $e = 1{,}602 \cdot 10^{-19}\,\text{C}$ on alkeisvaraus.
+- $F_E$ on sähköisen voiman suuruus ($\text{N}$).
+- $Q_1$ ja $Q_2$ ovat varausten suuruudet ($\text{C}$) ja $r$ on niiden etäisyys ($\text{m}$).
+- $k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{C}^2}$.
+- $E$ on sähkökentän voimakkuus ($\text{N/C} = \text{V/m}$) varauksen $Q$ kohdalla.
+- $U$ on levyjen välinen jännite ($\text{V}$) ja $d$ on levyjen etäisyys ($\text{m}$).
+
+Muista: positiiviseen varaukseen kohdistuva voima on kentän suuntainen. Negatiiviseen varaukseen kohdistuva voima on vastakkaissuuntainen. Vektoreina $\overline{F}_E = Q\overline{E}$.
+
+Muista: varaus säilyy eli sen kokonaismäärä ei muutu.
+
+Muista: Coulombin laki pätee pistevarauksille ja palloille, joissa varaus on jakautunut tasaisesti.
+
+Muista: kun varauksia on monta, niiden voimat lasketaan yhteen vektoreina.
+
+Muista: yhteys $U = Ed$ pätee vain laajojen yhdensuuntaisten levyjen välissä. Siellä kenttä on homogeeninen eli samanlainen joka kohdassa.
 
 <svg data-fig="levyt" viewBox="0 0 600 440" role="img" aria-label="Kaavakuva: kaksi vaakasuoraa levyä. Ylempi levy on positiivinen, ja sen potentiaali on 200 V. Alempi levy on negatiivinen, ja se on nollakohta 0 V. Levyjen välissä on viisi vihreää pystysuoraa kenttäviivaa. Ne osoittavat alas. Kenttä on homogeeninen. Harmaat katkoviivat ovat tasapotentiaalipintoja 150 V, 100 V ja 50 V. Vasemmalla on protoni. Sen punainen voimanuoli osoittaa alas kentän suuntaan. Oikealla on elektroni. Sen punainen voimanuoli osoittaa ylös kenttää vastaan, kohti suurempaa potentiaalia." style="max-width:100%;font-size:24px">
   <image href="pics/fy9/fy9-sahkokentta-levyt.webp" x="0" y="0" width="600" height="447.5" preserveAspectRatio="none"/>
@@ -164,7 +181,7 @@ levykondensaattorin kapasitanssi :: C = \varepsilon_0\varepsilon_\text{r}\,\frac
 kondensaattorin energia :: W = \tfrac12 CU^2
 ```
 
-missä $C$ on kapasitanssi ($\text{F}$), $A$ levyn pinta-ala ($\text{m}^2$), $\varepsilon_0 = 8{,}854 \cdot 10^{-12}\,\text{F/m}$, $\varepsilon_\text{r}$ eristeen suhteellinen permittiivisyys, $W$ kondensaattoriin varastoitunut energia ($\text{J}$), myös $W = \tfrac12 QU$. Levykondensaattorin kaava pätee, kun $d$ on pieni levyjen kokoon verrattuna ja eriste täyttää koko välin. Kun kondensaattori on kytketty lähteeseen, sen jännite pysyy samana. Kun kondensaattori on irrotettu lähteestä, sen varaus pysyy samana.
+missä $C$ on kapasitanssi ($\text{F}$), $A$ levyn pinta-ala ($\text{m}^2$), $\varepsilon_0 = 8{,}854 \cdot 10^{-12}\,\text{F/m}$, $\varepsilon_\text{r}$ eristeen suhteellinen permittiivisyys (luku, joka kertoo, kuinka paljon eriste kasvattaa kapasitanssia tyhjiöön verrattuna), $W$ kondensaattoriin varastoitunut energia ($\text{J}$), myös $W = \tfrac12 QU$. Levykondensaattorin kaava pätee, kun $d$ on pieni levyjen kokoon verrattuna ja eriste täyttää koko välin. Kun kondensaattori on kytketty lähteeseen, sen jännite pysyy samana. Kun kondensaattori on irrotettu lähteestä, sen varaus pysyy samana.
 
 ```pysahdy
 Mitä tapahtuu levykondensaattorin kapasitanssille, kun levyjen väli kaksinkertaistetaan ja muu pysyy samana?
@@ -195,9 +212,9 @@ Samalla tavalla saadaan alun kipinän jännite. Ilmavälin $d$ yli voi olla enin
 jännitehäviö johtimessa :: U = RI
 ```
 
-missä $\eta$ on aurinkokennon hyötysuhde ja $P$ on kennon sähköteho maksimitehopisteessä ($\text{W}$). $G$ on kennoon tulevan valon voimakkuus ($\text{W/m}^2$) eli valon teho pinta-alaa kohti. $A$ on kennon pinta-ala ($\text{m}^2$). Hyötysuhteen yhtälö pätee, kun valo tulee kohtisuoraan kennoon. Hyötysuhde kertoo, kuinka suuri osa valon tehosta muuttuu sähköksi. Yhtälö on lisätietoa. Sitä ei ole MAFY-taulukoissa. Kokeessa yhtälö annetaan tehtävässä, jos sitä tarvitaan.
+missä $\eta$ on aurinkokennon hyötysuhde ja $P$ on kennon sähköteho maksimitehopisteessä ($\text{W}$), eli kohdassa, jossa kenno antaa suurimman tehon. $G$ on kennoon tulevan valon voimakkuus ($\text{W/m}^2$) eli valon teho pinta-alaa kohti. $A$ on kennon pinta-ala ($\text{m}^2$). Hyötysuhteen yhtälö pätee, kun valo tulee kohtisuoraan kennoon. Hyötysuhde kertoo, kuinka suuri osa valon tehosta muuttuu sähköksi. Yhtälö on lisätietoa. Sitä ei ole MAFY-taulukoissa. Kokeessa yhtälö annetaan tehtävässä, jos sitä tarvitaan.
 
-Jännitehäviön yhtälössä $U$ on jännite ($\text{V}$), $R$ resistanssi ($\Omega$) ja $I$ virta ($\text{A}$). Yhtälöstä saadaan kehon läpi kulkeva virta $I = \tfrac{U}{R}$. Siinä $U$ on kosketusjännite ja $R$ koko virtatien resistanssi. Diodi johtaa vain päästösuuntaan, kun sen jännite on suurempi kuin kynnysjännite. Sulake suojaa johtoa, ja vikavirtasuoja suojaa ihmistä.
+Jännitehäviön yhtälössä $U$ on jännite ($\text{V}$), $R$ resistanssi ($\Omega$) ja $I$ virta ($\text{A}$). Yhtälöstä saadaan kehon läpi kulkeva virta $I = \tfrac{U}{R}$. Siinä $U$ on kosketusjännite eli jännite, joka joutuu kehon yli, ja $R$ koko virtatien resistanssi. Diodi johtaa vain päästösuuntaan, kun sen jännite on suurempi kuin kynnysjännite eli pienin jännite, jolla diodi alkaa johtaa. Sulake suojaa johtoa, ja vikavirtasuoja suojaa ihmistä.
 
 LED kytketään jännitelähteeseen $U$ ($\text{V}$) sarjaan etuvastuksen $R$ ($\Omega$) kanssa. Etuvastus rajoittaa virran $I$ ($\text{A}$) sopivaksi. Kun LED johtaa, sen jännite $U_\text{D}$ ($\text{V}$) pysyy lähes samana. Jännite ei juuri riipu virrasta.
 
@@ -242,13 +259,15 @@ Vastuksen yli on siis vain se osa lähteen jännitteestä, joka ei jää LEDin y
 
 ## Yleisiä virheitä {Virheet}
 
-- **Kenttä ja voima ovat aina samaan suuntaan.** Negatiiviseen varaukseen, esimerkiksi elektroniin, voima osoittaa kenttää vastaan.
-- **Etäisyys ilman neliötä.** Kun etäisyys on kaksinkertainen, Coulombin laki antaa neljäsosan voimasta.
-- **Kenttä kasvaa, kun levyä lähestytään.** Levyjen välissä kenttä on homogeeninen. Siksi voima on sama kaikkialla.
-- **Energia $QU$.** Kondensaattoriin varastoituu $\tfrac12 QU$. Toinen puoli muuttuu latauksessa johtimien sisäenergiaksi.
-- **Eriste irrotetussa kondensaattorissa.** Varaus pysyy samana. Siksi jännite ja energia pienenevät, eivät kasva.
-- **Etuvastus ilman LEDin jännitettä.** Vastuksen yli on vain $U - U_\text{D}$.
-- **Suuri jännite on aina vaarallinen.** Vaara syntyy virrasta, joka kulkee kehon kautta. Virran ajaa eli aiheuttaa kahden kohdan välinen jännite.
+Nämä virheet tulevat vastaan usein. Jokaisen perässä on oikea tapa.
+
+- **Virhe: kenttä ja voima ovat aina samaan suuntaan.** Oikein on, että negatiiviseen varaukseen, esimerkiksi elektroniin, voima osoittaa kenttää vastaan.
+- **Virhe: etäisyys laskettiin ilman neliötä.** Oikein on, että kun etäisyys on kaksinkertainen, Coulombin laki antaa neljäsosan voimasta.
+- **Virhe: kenttä kasvaa, kun levyä lähestytään.** Oikein on, että levyjen välissä kenttä on homogeeninen. Siksi voima on sama kaikkialla.
+- **Virhe: kondensaattorin energia on $QU$.** Oikein on, että kondensaattoriin varastoituu $\tfrac12 QU$. Toinen puoli muuttuu latauksessa johtimien sisäenergiaksi.
+- **Virhe: kun irrotettuun kondensaattoriin työnnetään eriste, jännite ja energia kasvavat.** Oikein on, että varaus pysyy samana. Siksi jännite ja energia pienenevät, eivät kasva.
+- **Virhe: etuvastuksen yli on koko lähteen jännite.** Oikein on, että vastuksen yli on vain $U - U_\text{D}$.
+- **Virhe: suuri jännite on aina vaarallinen.** Oikein on, että vaara syntyy virrasta, joka kulkee kehon kautta. Virran ajaa eli aiheuttaa kahden kohdan välinen jännite.
 
 ## Kertaa tarvittaessa {Kertaa}
 
