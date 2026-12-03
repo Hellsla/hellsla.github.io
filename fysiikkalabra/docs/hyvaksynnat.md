@@ -618,3 +618,14 @@ Koordinaattori näytti chatissa #1067:n (44.7 PR 4) jälkeen-kuvat yksiköistä 
 
 Opettajan vastaus sanatarkasti: "Hyväksyn".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 205, docs/hyvaksynnat.md`. Myöhempi muutos kuviin (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-03 klo 20.1x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa #1070:n (44.7 PR 5) jälkeen-kuvat yksiköistä fy9-kaasut (9 tilannekuvaa), fy9-ympyraliike (8) ja fy9-magnetismi-valo (9; kenttä paperin sisään rasteina) ja kysyi: "Hyväksytkö kuvat ja planeetan pienentämisen?" (fy9-ympyraliikkeen kortissa "putoamiskiihtyvyys kysytään" planeetan puoliympyrä ulottui kortin reunan yli; ehdotus: planeetta pienemmäksi niin, että se mahtuu korttiin. Kaasujen W = pΔV -merkkiä ei muuteta, kirjan merkintätapa.)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 206 | #1070 (head 69cb2360) | fy9-kaasut, fy9-ympyraliike, fy9-magnetismi-valo: tilannekuvat "mistä tunnistan lain?" -kaavioon | Kuvat sellaisinaan; fy9-ympyraliikkeen putoamiskiihtyvyyskortin planeetta pienennetään korttiin mahtuvaksi (ei muita muutoksia). en ja fi-easy samat kuvat, aria-tekstit A1:n mukaan. |
+
+Opettajan vastaus sanatarkasti: "hyväksyn kuvat ja planeetan pienennyksen".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 206, docs/hyvaksynnat.md`. Myöhempi muutos kuviin (muu kuin main-merge ja tämä pienennys) tarvitsee uuden hyväksynnän.
