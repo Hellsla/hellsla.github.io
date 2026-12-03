@@ -86,7 +86,7 @@
         "after": "exp-2",
         "min": 3
       },
-      "prompt": "A cart first moves in the positive direction at $6.0\\,\\text{m/s}$, and its acceleration is $-2.0\\,\\text{m/s}^2$ the whole time. At $t = 3.0\\,\\text{s}$ the cart's velocity is zero. What is the acceleration at that moment, and what happens afterwards?",
+      "prompt": "A cart first moves in the positive direction at $6.0\\,\\text{m/s}$ and slows down steadily: its acceleration stays the same the whole time. At $t = 3.0\\,\\text{s}$ the cart's velocity is zero. What is the acceleration at that moment, and what happens afterwards?",
       "choices": [
         {
           "text": "The acceleration is zero because the velocity is zero, and the cart stays at rest.",
@@ -277,7 +277,7 @@
       "min": 2,
       "question": {
         "type": "numeric",
-        "prompt": "At $t = 3.0\\,\\text{s}$ the left end of the tangent is approximately at the point $(1.8\\,\\text{s};\\, 1.8\\,\\text{m})$ and the right end at the point $(4.2\\,\\text{s};\\, 16\\,\\text{m})$. Use the points you read from the graph to find the slope of the tangent, and answer: what is the cart's instantaneous velocity at this moment? Answer in m/s.",
+        "prompt": "At $t = 3.0\\,\\text{s}$ the left end of the tangent is approximately at the point $(1.8\\,\\text{s};\\, 1.8\\,\\text{m})$ and the right end at the point $(4.2\\,\\text{s};\\, 16.2\\,\\text{m})$. Use the points you read from the graph to find the slope of the tangent, and answer: what is the cart's instantaneous velocity at this moment? Answer in m/s.",
         "answer": 6.0,
         "unit": "m/s",
         "tolerance": 0.05,

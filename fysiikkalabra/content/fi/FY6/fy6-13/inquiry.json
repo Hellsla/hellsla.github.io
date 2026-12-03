@@ -30,15 +30,15 @@
         {
           "text": "$4{,}0\\,\\text{J}$",
           "correct": true,
-          "feedback": "Oikein. Energia on teho kertaa aika: $$\\begin{aligned} E &= Pt \\\\ &= 4000\\,\\text{W} \\cdot 0{,}0010\\,\\text{s} \\\\ &= 4{,}0\\,\\text{J} \\end{aligned}$$ (luku *Sähköteho ja vastuksen lämpeneminen*). Tänään selvitetään, mihin salamaa varten tarvittava energia varastoidaan."
+          "feedback": "Oikein. Energia on teho kertaa aika: $$\\begin{aligned} W &= Pt \\\\ &= 4000\\,\\text{W} \\cdot 0{,}0010\\,\\text{s} \\\\ &= 4{,}0\\,\\text{J} \\end{aligned}$$ (luku *Sähköteho ja vastuksen lämpeneminen*). Tänään selvitetään, mihin salamaa varten tarvittava energia varastoidaan."
         },
         {
           "text": "$4{,}0\\,\\text{kJ}$",
-          "feedback": "Unohdit muuttaa ajan sekunneiksi. $1{,}0\\,\\text{ms} = 0{,}0010\\,\\text{s}$, joten $E = Pt$, eli $E = 4{,}0\\,\\text{J}$."
+          "feedback": "Unohdit muuttaa ajan sekunneiksi. $1{,}0\\,\\text{ms} = 0{,}0010\\,\\text{s}$, joten $W = Pt$, eli $W = 4{,}0\\,\\text{J}$."
         },
         {
           "text": "$4{,}0\\,\\text{mJ}$",
-          "feedback": "Teho on $4{,}0\\,\\text{kW} = 4000\\,\\text{W}$, ei $4{,}0\\,\\text{W}$. Silloin $E = Pt$, joten $E = 4{,}0\\,\\text{J}$."
+          "feedback": "Teho on $4{,}0\\,\\text{kW} = 4000\\,\\text{W}$, ei $4{,}0\\,\\text{W}$. Silloin $W = Pt$, joten $W = 4{,}0\\,\\text{J}$."
         }
       ]
     },

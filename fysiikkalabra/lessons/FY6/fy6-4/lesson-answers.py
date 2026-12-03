@@ -30,11 +30,14 @@ for R2 in (50, 100, 200):
 a["graph-series-200"] = 100 + 200                         # 300 ohm at the right end
 a["graph-par-200"] = par(100, 200)                        # 66,7 ohm
 a["graph-par-100"] = par(100, 100)                        # 50 ohm: two equal resistors give half
-# --- worked example: 120 ohm || 60 ohm on 9,0 V ---
-a["ex-R"] = par(120, 60)                                  # 120 * 60 / 180 = 40 ohm
-a["ex-I"] = 9.0 / a["ex-R"]                               # 0,225 A -> 0,23 A
-a["ex-I1"] = 9.0 / 120                                    # check: 0,075 A
-a["ex-I2"] = 9.0 / 60                                     # check: 0,15 A; 0,075 + 0,15 = 0,225 A
+# --- worked example: R1 = 60 ohm in series with 90 ohm || 45 ohm, U = 9,0 V ---
+a["ex-R23"] = par(90, 45)                                 # 90 * 45 / 135 = 30 ohm
+a["ex-R"] = 60 + a["ex-R23"]                              # 90 ohm
+a["ex-I"] = 9.0 / a["ex-R"]                               # 0,10 A
+a["ex-U23"] = a["ex-R23"] * a["ex-I"]                     # 3,0 V
+a["ex-I2"] = a["ex-U23"] / 90                             # 0,0333 A -> 0,033 A
+a["ex-I3"] = a["ex-U23"] / 45                             # check: 0,0667 A; I2 + I3 = 0,10 A
+a["ex-U1"] = 60 * a["ex-I"]                               # check: 6,0 V; 6,0 + 3,0 = 9,0 V
 # --- error spotting: 20 ohm || 30 ohm ---
 a["virhe-inv"] = 1 / 20 + 1 / 30                          # 0,0833 1/ohm (the student's "R")
 a["virhe-R"] = par(20, 30)                                # 12 ohm
