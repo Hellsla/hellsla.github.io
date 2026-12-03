@@ -112,7 +112,7 @@ Even a demanding question can have parts that you can reach. The points of a que
 ### Which modules the tasks come from
 The figure shows how the optional tasks (tasks 2–11) are spread over the modules in a sample of 52 tasks. The sample is drawn from all 16 exams (spring 2019 – autumn 2026). Each task is placed in one main module, although many tasks combine several modules.
 
-<svg data-fig="pie" viewBox="0 0 600 330" role="img" aria-label="Pie chart: how the optional tasks of the physics matriculation exam (tasks 2–11) are divided among the modules in a sample of 52 tasks, rounded shares. FY1 2 percent, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, FY7 6 and FY8 19 percent. A preliminary pedagogical classification, not an official statistic." style="max-width:100%;font-size:24px">
+<svg data-fig="pie" viewBox="0 0 600 330" role="img" aria-label="Pie chart: how the optional tasks of the physics matriculation exam (tasks 2–11) are divided among the modules in a sample of 52 tasks, rounded shares. FY1 2 percent, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, FY7 6 and FY8 19 percent. A preliminary classification, not an official statistic." style="max-width:100%;font-size:24px">
   <path d="M300,165 L364.5,88.5 A100,100 0 0 1 373,96.5 Z" fill="#f1dfb5" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
   <path d="M300,165 L373,96.5 A100,100 0 0 1 387.5,116 Z" fill="#ffc078" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
   <path d="M300,165 L387.5,116 A100,100 0 0 1 384,219.5 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
@@ -139,7 +139,7 @@ The figure shows how the optional tasks (tasks 2–11) are spread over the modul
   <foreignObject x="68" y="254.5" width="92" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:22px">$\text{FY5}\ 19\,\%$</div></foreignObject>
 </svg>
 
-**A preliminary pedagogical classification, not an official YTL statistic.** The sample is small and the shares are rounded to whole percent, so they are only a guide. About a quarter of the classifications were open to interpretation, and about half of the tasks combine two or more modules. The small share of FY1 does not mean that measuring and modelling skills are not needed: they are part of the tasks of the other modules, for example in graphs and in planning an experiment. Do not use the distribution to predict the content of a future exam.
+**A preliminary classification, not an official YTL statistic.** The shares are only a guide.
 
 ### Time management
 Read the exam instructions first: they say which questions are answered and how many. Divide the time roughly by the points of the questions. Six hours are $360\,\text{min}$. If you set aside about $50\,\text{min}$ in all for reading, choosing and checking, about $60\,\text{min}$ is left for Part I, about $35\,\text{min}$ for each question of Part II and about $55\,\text{min}$ for each question of Part III. If you get stuck, write what you can and come back to the question later.

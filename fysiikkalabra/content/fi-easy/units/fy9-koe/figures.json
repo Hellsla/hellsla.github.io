@@ -17,7 +17,6 @@
   "arvio tai vertailu": "arvio tai vertailu",
   "Kuvaaja mittakaavassa: kärryn paikka x metreinä ajan t funktiona sekunteina, keksityt esimerkkiarvot. Seitsemän mittauspistettä ajanhetkillä 0–6 s nousee lähes suoraan. Pisteisiin on sovitettu suora, joka kulkee pisteiden lomitse. Kulmakerroin luetaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, (1,0 s; 1,02 m) ja (5,0 s; 3,50 m), katkoviivakolmion avulla: Δt = 4,0 s ja Δx = 2,48 m, joten kulmakerroin on noin 0,62 m/s.": "Kuvaaja mittakaavassa: kärryn paikka x metreinä ajan t funktiona sekunteina. Arvot ovat keksittyjä esimerkkejä. Seitsemän mittauspistettä ajanhetkillä 0–6 s nousee melkein suoraan. Pisteisiin on sovitettu suora, joka kulkee pisteiden välistä. Kulmakerroin luetaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, (1,0 s; 1,02 m) ja (5,0 s; 3,50 m). Katkoviivakolmio näyttää: Δt = 4,0 s ja Δx = 2,48 m. Kulmakerroin on siis noin 0,62 m/s.",
   "Kuvaaja: vastuslangan resistanssi R ohmeina langan pituuden L funktiona metreinä. Kuusi mittauspistettä pituuksilla 0,200–1,200 m nousee suoraan. Pisteisiin on sovitettu suora, joka leikkaa pystyakselin origon yläpuolella, noin arvossa 0,4 Ω. Suoralta on luettu kaksi pistettä katkoviivoin: (0,200 m; 0,91 Ω) ja (1,000 m; 2,90 Ω). Kulmakerroin on noin 2,49 Ω/m.": "Kuvaaja: langan resistanssi R ohmeina langan pituuden L funktiona metreinä. Kuusi mittauspistettä pituuksilla 0,200–1,200 m nousee suoraan. Pisteisiin on sovitettu suora. Se leikkaa pystyakselin origon yläpuolella, noin arvossa 0,4 Ω. Suoralta on luettu katkoviivoilla kaksi pistettä: (0,200 m; 0,91 Ω) ja (1,000 m; 2,90 Ω). Kulmakerroin on noin 2,49 Ω/m.",
-  "Piirakkadiagrammi: fysiikan ylioppilaskokeen valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 52 tehtävän otoksessa, pyöristetyt osuudet. FY1 2 prosenttia, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, FY7 6 ja FY8 19 prosenttia. Alustava pedagoginen luokittelu, ei virallinen tilasto.": "Piirakkakuvio: fysiikan ylioppilaskokeen valinnaiset tehtävät (tehtävät 2–11) jaettuna moduuleihin. Katsottiin 52 tehtävää, ja luvut on pyöristetty. FY1 2 prosenttia, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, FY7 6 ja FY8 19 prosenttia. Alustava jako, ei virallinen tilasto.",
   "FY1": "FY1",
   "FY2": "FY2",
   "FY3": "FY3",
@@ -25,5 +24,6 @@
   "FY5": "FY5",
   "FY6": "FY6",
   "FY7": "FY7",
-  "FY8": "FY8"
+  "FY8": "FY8",
+  "Piirakkadiagrammi: fysiikan ylioppilaskokeen valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 52 tehtävän otoksessa, pyöristetyt osuudet. FY1 2 prosenttia, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, FY7 6 ja FY8 19 prosenttia. Alustava luokittelu, ei virallinen tilasto.": "Piirakkakuvio: fysiikan ylioppilaskokeen valinnaiset tehtävät (tehtävät 2–11) jaettuna moduuleihin. Katsottiin 52 tehtävää, ja luvut on pyöristetty. FY1 2 prosenttia, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, FY7 6 ja FY8 19 prosenttia. Alustava luokittelu, ei virallinen tilasto."
 }

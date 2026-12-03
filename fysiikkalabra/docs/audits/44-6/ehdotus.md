@@ -18,7 +18,7 @@ Opettajan päätös (B 190): piirakka julkaistaan epävarmuusmerkinnän kanssa. 
 
 Lähde: `docs/audits/2026-12-02-yo-fysiikka-luokittelu-tarkistus.md`, kohta 6. FY1 1 · FY2 2 · FY3 9 · FY4 9 · FY5 10 · FY6 8 · FY7 3 · FY8 10 tehtävää → **2 · 4 · 17 · 17 · 19 · 15 · 6 · 19 %** (kokonaisprosentit; summa 99 pyöristyksen takia).
 
-**Huomio opettajalle:** toimeksiannon §5 lukujakauma (FY1 4 · FY2 9 · FY3 24 · FY4 25 · FY5 27 · FY6 22 · FY7 24 · FY8 25 / 160 eli 3 · 6 · 15 · 16 · 17 · 14 · 15 · 16 %) on eri aineisto kuin 52 tehtävän otos; otoksessa FY7 on 6 % (odotus 15 %). Koordinaattorin ohjeen mukaan kuva käyttää otosta. Jos opettaja haluaa kuvaan oman 160 tehtävän jakaumansa, vaihto on yksi rivi (`PIE` `figures.py`:ssä), mutta silloin merkinnän sanat "otos" ja "tulkinnanvaraisia" ovat toiset. Opettaja päättää kumpi.
+**Huomio opettajalle:** toimeksiannon §5 lukujakauma (FY1 4 · FY2 9 · FY3 24 · FY4 25 · FY5 27 · FY6 22 · FY7 24 · FY8 25 / 160 eli 3 · 6 · 15 · 16 · 17 · 14 · 15 · 16 %) on eri aineisto kuin 52 tehtävän otos; otoksessa FY7 on 6 % (odotus 15 %). Koordinaattorin ohjeen mukaan kuva käyttää otosta. Jos opettaja haluaa kuvaan oman 160 tehtävän jakaumansa, vaihto on yksi rivi (`PIE` `figures.py`:ssä), mutta silloin johdannon sanat "52 tehtävän otoksessa" muuttuvat. Opettaja päättää kumpi.
 
 ## Tekstit (fi; en ja fi-easy pysyvän hyväksynnän A1 mukaan, jos fi hyväksytään)
 
@@ -26,11 +26,11 @@ Lähde: `docs/audits/2026-12-02-yo-fysiikka-luokittelu-tarkistus.md`, kohta 6. F
 
 **Johdanto:** Kuvassa on valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 52 tehtävän otoksessa. Otos on poimittu kaikista 16 kokeesta (kevät 2019 – syksy 2026). Jokainen tehtävä on luokiteltu yhteen pääosaan, vaikka moni tehtävä yhdistää useita moduuleja.
 
-**Epävarmuusmerkintä:** **Alustava pedagoginen luokittelu, ei YTL:n virallinen tilasto.** Otos on pieni, ja osuudet on pyöristetty kokonaisprosenteiksi, joten ne ovat suuntaa antavia. Noin neljäsosa luokituksista oli tulkinnanvaraisia, ja noin puolet tehtävistä yhdistää kahta tai useampaa moduulia. FY1:n pieni osuus ei tarkoita, että mittaus- ja mallintamistaitoja ei tarvita: ne ovat mukana muiden moduulien tehtävissä, esimerkiksi kuvaajissa ja kokeiden suunnittelussa. Älä käytä jakaumaa tulevan kokeen sisällön ennustamiseen.
+**Epävarmuusmerkintä (opettajan pyynnöstä lyhennetty 2026-12-03):** **Alustava luokittelu, ei YTL:n virallinen tilasto.** Osuudet ovat suuntaa antavia.
 
-Luvut merkinnässä: tulkinnanvaraisia 12 / 52 (23 %), monimoduulisia 26 / 52 (50 %) (raportin kohdat 1 ja 7).
+(en: *A preliminary classification, not an official YTL statistic. The shares are only a guide.* fi-easy: *Tämä on alustava luokittelu, ei YTL:n virallinen tilasto. Luvut näyttävät vain suunnan.*)
 
-**Kuvan kuvaus (aria-label, fi):** Piirakkadiagrammi: fysiikan ylioppilaskokeen valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 52 tehtävän otoksessa, pyöristetyt osuudet. FY1 2 prosenttia, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, FY7 6 ja FY8 19 prosenttia. Alustava pedagoginen luokittelu, ei virallinen tilasto.
+**Kuvan kuvaus (aria-label, fi):** Piirakkadiagrammi: fysiikan ylioppilaskokeen valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 52 tehtävän otoksessa, pyöristetyt osuudet. FY1 2 prosenttia, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, FY7 6 ja FY8 19 prosenttia. Alustava luokittelu, ei virallinen tilasto.
 
 English and Selkeä suomi versions are in `content/en/units/fy9-koe/unit.md` and `content/fi-easy/units/fy9-koe/unit.md` (same place, same figure; the aria-labels in the `figures.json` files).
 

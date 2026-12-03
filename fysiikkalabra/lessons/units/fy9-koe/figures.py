@@ -159,7 +159,7 @@ def pie():
     total = sum(v for _, v in PIE)
     f = Fig("fy9koe-pie", 330, "Piirakkadiagrammi: fysiikan ylioppilaskokeen valinnaisten tehtävien (tehtävät 2–11) jakautuminen "
             "moduuleihin 52 tehtävän otoksessa, pyöristetyt osuudet. FY1 2 prosenttia, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, "
-            "FY7 6 ja FY8 19 prosenttia. Alustava pedagoginen luokittelu, ei virallinen tilasto.")
+            "FY7 6 ja FY8 19 prosenttia. Alustava luokittelu, ei virallinen tilasto.")
     cx, cy, r = 300, 165, 100
     a = math.radians(40)                        # the first slice starts 40 degrees clockwise from the top
     labels = []

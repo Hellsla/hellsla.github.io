@@ -112,7 +112,7 @@ Vaikeassakin tehtävässä voi olla kohtia, jotka osaat. Pisteet kertyvät yleen
 ### Mihin moduuleihin tehtävät kuuluvat
 Kuvassa näkyy, mihin moduuleihin valinnaiset tehtävät (tehtävät 2–11) kuuluvat. Katsottiin 52 tehtävää, jotka on valittu kaikista 16 kokeesta (kevät 2019 – syksy 2026). Jokainen tehtävä on laitettu yhteen pääosaan. Moni tehtävä kuitenkin käyttää useaa moduulia.
 
-<svg data-fig="pie" viewBox="0 0 600 330" role="img" aria-label="Piirakkakuvio: fysiikan ylioppilaskokeen valinnaiset tehtävät (tehtävät 2–11) jaettuna moduuleihin. Katsottiin 52 tehtävää, ja luvut on pyöristetty. FY1 2 prosenttia, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, FY7 6 ja FY8 19 prosenttia. Alustava jako, ei virallinen tilasto." style="max-width:100%;font-size:24px">
+<svg data-fig="pie" viewBox="0 0 600 330" role="img" aria-label="Piirakkakuvio: fysiikan ylioppilaskokeen valinnaiset tehtävät (tehtävät 2–11) jaettuna moduuleihin. Katsottiin 52 tehtävää, ja luvut on pyöristetty. FY1 2 prosenttia, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, FY7 6 ja FY8 19 prosenttia. Alustava luokittelu, ei virallinen tilasto." style="max-width:100%;font-size:24px">
   <path d="M300,165 L364.5,88.5 A100,100 0 0 1 373,96.5 Z" fill="#f1dfb5" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
   <path d="M300,165 L373,96.5 A100,100 0 0 1 387.5,116 Z" fill="#ffc078" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
   <path d="M300,165 L387.5,116 A100,100 0 0 1 384,219.5 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
@@ -139,7 +139,7 @@ Kuvassa näkyy, mihin moduuleihin valinnaiset tehtävät (tehtävät 2–11) kuu
   <foreignObject x="68" y="254.5" width="92" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:22px">$\text{FY5}\ 19\,\%$</div></foreignObject>
 </svg>
 
-**Tämä on alustava jako, ei YTL:n virallinen tilasto.** Tehtäviä katsottiin vähän, ja luvut on pyöristetty kokonaisiksi prosenteiksi. Luvut näyttävät vain suunnan. Noin neljäsosa tehtävistä oli sellaisia, että jaon voisi tehdä toisinkin. Noin puolessa tehtävistä on kahden tai useamman moduulin asioita. FY1:n pieni osuus ei tarkoita, että mittaaminen ja mallintaminen eivät ole tärkeitä. Niitä tarvitaan myös muiden moduulien tehtävissä, esimerkiksi kuvaajissa ja kokeen suunnittelussa. Älä yritä arvata tulevan kokeen sisältöä tämän jaon avulla.
+**Tämä on alustava luokittelu, ei YTL:n virallinen tilasto.** Luvut näyttävät vain suunnan.
 
 ### Ajankäyttö
 Lue ensin kokeen ohjeet. Niissä kerrotaan, mihin tehtäviin vastaat ja kuinka moneen. Jaa aika suunnilleen pisteiden mukaan. Kuusi tuntia on $360\,\text{min}$. Varaa lukemiseen, valintaan ja tarkistukseen yhteensä noin $50\,\text{min}$. Silloin Osalle I jää noin $60\,\text{min}$, jokaiselle Osan II tehtävälle noin $35\,\text{min}$ ja jokaiselle Osan III tehtävälle noin $55\,\text{min}$. Jos et pääse eteenpäin, kirjoita se, minkä osaat. Palaa tehtävään myöhemmin.
