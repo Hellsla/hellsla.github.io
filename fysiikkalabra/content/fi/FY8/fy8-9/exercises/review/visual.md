@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b05067dea6428416
-SCOPE: delta numbers from d58366124a7964f2 base d2a2c56
+CONTENT-HASH: 328439f3092b5fb2
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 9-14, 9-16, 9-21, 9-22 Kaava (L2-1280-5, contact #76-#77) — the clause "$$…$$, missä …" / ", kun $A_0$ supistuu" leaves a comma at the end of the last row and a lowercase sentence fragment under the block; write the clause as its own sentence ("Tässä $R_0$ ja $R$ ovat nettopulssimäärät.") and drop the comma.
-- [Minor] No 390/360 px capture of an opened exercise solution (only 1280 px exist); phone width rests on `check_layout.py` 360/390 passing.
+- [Minor] fy8-9-L2-05 Vastaus (changed line) — "$\sqrt{72} \approx 8{,}5$ eli suhteessa nettomäärään $\tfrac{8{,}5}{64}$" is one long sentence with three formulas; consider ending the sentence after "$13\,\%$" and starting "Puoliintumisaikaan se vaikuttaa …" — optional.
+- [Minor] No capture of the L2-05 solution (the $R_0 = 283$ item) was found among the L2 shots #61-#73, so its changed Vastaus line was judged from source only: inline maths, units, decimal comma and the case ending are correct. Phone width rests on check_layout 360/390 passing.
 
 ## Checked
-- Delta: solutions.md, about eleven Kaava steps re-set as aligned blocks from the basic law (9-3, 9-8, 9-12 and further L2/L3 items).
-- Opened contact sheets #49-#60 and #61-#82, and full-size L2-1280-5. Rows start from the principle (N = N0 e^-lambda t, A = A0 (1/2)^(t/T)), one equation per row, equals signs aligned, fractions display style, units upright, decimal comma, blocks inside their cards, nothing clipped or overlapping. The six-row 9-24 block (#81) is tall but clear.
+- Delta: solutions.md, two prose edits (L2-05 Vastaus: measured count $72$, $\sqrt{72} \approx 8{,}5$, $\tfrac{8{,}5}{64}$; L3-04 Järkevyys "lähes samana").
+- Opened L3-1280-7 (the changed L3-04 Järkevyys block renders cleanly, formula block inside the card, nothing clipped) and L3-1280-4, -5, -6 for the surrounding layout.
+- Opened L2-1280-3, -4, -5, -6, -7, -8, -9, -11, -12, -13: layout of the neighbouring solutions survived (aligned rows, upright units, decimal comma, Vastaus/Järkevyys blocks).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
