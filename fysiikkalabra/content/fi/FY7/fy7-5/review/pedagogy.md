@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 787c4681f8c9b1b1
+CONTENT-HASH: 668d4d7c52c9bc2b
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- lesson.md:17 — "kierroksen läpäisevä magneettivuo" mainitaan ennen kuin vuo määritellään seuraavassa luvussa; lause toimii, mutta virkkeen voisi aloittaa "magneettivuo eli kentän määrä silmukan läpi" tai viitata tulevaan lukuun.
 
 ## Checked
-- Delta round 5: inquiry.json transfer-task solution, Järkevyys line only; figure images and lesson.md figure approvals are teacher-approved, not re-judged.
-- Pinta-alan muutosnopeus 0,50 m · 4,0 m/s = 2,0 m²/s nyt yksiköllisesti oikein (aiemmin kirjoitettu "4,0 m", mikä oli yksikkövirhe).
-- 0,25 T · 2,0 m²/s = 0,50 Wb/s = 0,50 V, sama kuin e = vBl = 0,50 V; laskettu uudelleen.
-- Perustelu auttaa opiskelijaa: kaksi reittiä samaan tulokseen vahvistaa yhteyden induktiolakiin; tähän ei liity uutta oppimiskuormaa.
+- inquiry.json: "magneettikenttä" -> "magneettivuo" vastausvaihtoehdossa korjaa käsitteen (kenttä ei muutu, vuo on nolla-muutoksella); palaute täsmää.
+- inquiry.json: "liikkuu suoraviivaisesti kääntymättä" erottaa translaation kääntymisestä, joten distraktori ei enää sekoitu vuon muutokseen; palaute pitää paikkansa.
+- Tangon ratkaisu, malli ja kriteerit: evB -> |q|vB ja |q|E; periaate sama, ei uutta kuormaa, yhdenmukainen lesson.md:n kanssa.
+- lesson.md:17: uusi virke "käämiä käännettäessä vuo voi muuttua, vaikka kenttä pysyy vakiona" korjaa kenttä/vuo-sekaannuksen oikeaan suuntaan.
+- lesson.md:39: "tai nolla" -- suuruus on nolla, kun vuo on vakio; sopii pysähdy-kysymyksiin ja simulaation nollalukemaan.
+- lesson.md:138, yhteenveto: kohtisuoruusehto lisätty e = vBl:n yhteyteen, selkeyttää.
+- Yksikkömuotoilut $(\text{T})$, $(\text{m}^2)$: vain esitystapa.
+- Hash alussa ja lopussa sama.

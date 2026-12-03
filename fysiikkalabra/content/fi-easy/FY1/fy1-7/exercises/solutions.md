@@ -323,7 +323,7 @@ Myös Maa on pyörimisen takia hieman litistynyt. Maa pyörii kuitenkin hitaammi
 
 Neljä suurinta planeettaa ovat aineiston harvimmat, ja suurin planeetta Jupiter on noin neljä kertaa harvempi kuin Maa.
 
-Väite ei päde ryhmien sisälläkään: Saturnus on Neptunusta suurempi mutta vain noin puolet sen tiheydestä, ja pieni Merkurius on tiheämpi kuin suurempi Mars.
+Väite ei päde ryhmien sisälläkään: Saturnus on Neptunusta suurempi mutta Saturnuksen tiheys on alle puolet Neptunuksen tiheydestä, ja pieni Merkurius on tiheämpi kuin suurempi Mars.
 
 Tiheys riippuu ennen kaikkea siitä, mistä aineista planeetta koostuu.
 

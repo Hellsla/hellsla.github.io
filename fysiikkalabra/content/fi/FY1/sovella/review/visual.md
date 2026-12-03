@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 792cce79689fef67
+CONTENT-HASH: 4ff3f721fe80c18c
 
 ## Blocking
 
 ## Polish
-- [Minor] fy1-s1-graph (a) — the label "ramp" sits on the dashed guides and grid lines and the $v$ = fraction label crosses a vertical grid line; give both labels a white background or move them clear of the lines.
-- [Minor] fy1-s2 lab report blockquote — the bold-headed lines (Research question … Conclusion) run together without spacing at 390 px; a little space between them would make the report easier to scan.
-
+- [Minor] solutions.md fy1-s2 b) Järkevyys — "käsin otetun ajan reaktioajan luokkaa" stacks genitives; write "on käsin tehtävän ajanoton reaktioajan luokkaa" (or "vastaa käsin otetun ajan reaktioaikaa").
+- [Minor] fy1-s1-graph — the label "ramppi" sits on the dashed guides and the $v$ fraction label crosses a vertical grid line; give both a paper-coloured background or move them clear.
+- [Minor] solutions.md fy1-s2 a) — the task says "aiheellista puutetta" while the Kysytty line says "merkittävää puutetta"; use one word.
+- [Minor] fy1-s2 report blockquote at 390 px — the bold-headed lines run together; a little space between them would help scanning.
 
 ## Checked
-- Captures from content/fi/FY1/sovella/review/shots (current for the Finnish hash own; this language has no captures of its own): fig-1-390, page-1280-2/3, stage-fy1-s1-390-1/3, stage-fy1-s2-390-1. Tables, aligned Kaava/Sijoitus blocks, units in LaTeX, tasks and solutions readable; no clipping.
-- Text of this language read in the packet (tasks.json, solutions.md); no plain numbers with units.
+- Packet (full, current for 4ff3f721fe80c18c); the delta (reaction-time wording) read in the source and in the render.
+- contact-1, fig-1-390 (graph, legible, units on both axes, points distinct from the line, ramp points marked), page-1280-3 (fy1-s1 b: Kaava/Sijoitus/Vastaus/Järkevyys blocks), page-1280-7 (fy1-s2 table, tasks, opening of the model answer).
+- The wording fix renders without clipping or overflow; units are LaTeX throughout, none plain; decimal comma correct.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

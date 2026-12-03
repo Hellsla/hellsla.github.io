@@ -132,13 +132,13 @@ The gauge shows only the gauge pressure, but the gas particles produce the whole
 pressure caused by a force :: p = \frac{F}{A}
 ```
 
-where $p$ is the pressure (Pa), $F$ the force perpendicular to the surface (N) and $A$ the area (m²). In a liquid at rest, at the depth $h$
+where $p$ is the pressure ($\text{Pa}$), $F$ the force perpendicular to the surface ($\text{N}$) and $A$ the area ($\text{m}^2$). In a liquid at rest, at the depth $h$
 
 ```kaavat
 hydrostatic pressure :: p = \rho g h
 ```
 
-where $\rho$ is the density of the liquid (kg/m³) and $g = 9.81\,\text{m/s}^2$. The hydrostatic pressure is the gauge pressure, and it depends only on the depth and the density, not on the shape of the container. The total pressure at the depth $h$ is $p_0 + \rho g h$, where $p_0$ is the pressure at the surface, usually the air pressure of about $101\,\text{kPa}$. The force caused by pressure is always perpendicular to the surface.
+where $\rho$ is the density of the liquid ($\text{kg/m}^3$) and $g = 9.81\,\text{m/s}^2$. The hydrostatic pressure is the gauge pressure, and it depends only on the depth and the density, not on the shape of the container. The total pressure at the depth $h$ is $p_0 + \rho g h$, where $p_0$ is the pressure at the surface, usually the air pressure of about $101\,\text{kPa}$. The force caused by pressure is always perpendicular to the surface.
 
 ### The state of a gas
 
@@ -146,7 +146,7 @@ where $\rho$ is the density of the liquid (kg/m³) and $g = 9.81\,\text{m/s}^2$.
 ideal gas law :: pV = nRT
 ```
 
-where $V$ is the volume (m³), $n$ the amount of substance (mol), $R = 8.31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$ and $T$ the temperature in kelvins. The amount of substance is obtained from the mass, $n = m/M$, where $M$ is the molar mass. The equation holds for a dilute gas, when the pressure is not very high and the temperature not very low. When the amount of gas stays the same,
+where $V$ is the volume ($\text{m}^3$), $n$ the amount of substance ($\text{mol}$), $R = 8.31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}$ and $T$ the temperature in kelvins. The amount of substance is obtained from the mass, $n = m/M$, where $M$ is the molar mass. The equation holds for a dilute gas, when the pressure is not very high and the temperature not very low. When the amount of gas stays the same,
 
 ```kaavat
 combined gas law (constant amount of gas) :: \frac{pV}{T} = \text{constant}
@@ -174,15 +174,15 @@ A gas expanding at constant pressure does work, and work is done on a compressed
 work done by an expanding gas / on a compressed gas :: W = p\Delta V
 ```
 
-where $\Delta V$ is the magnitude of the change in volume (m³); the work is the area under the ($V$, $p$) graph. By the first law of thermodynamics the internal energy of the gas changes by
+where $\Delta V$ is the magnitude of the change in volume ($\text{m}^3$); the work is the area under the ($V$, $p$) graph. The work done by the gas is written $W_\text{k}$ ($\text{J}$): at constant pressure an expanding gas does the work $W_\text{k} = p\Delta V$. In the formula of the MAFY table this work is written $W$. By the first law of thermodynamics the internal energy of the gas changes by
 
 ```kaavat
 first law of thermodynamics :: \Delta U = Q + W
 ```
 
-where $Q$ is the heat transferred to the gas (J) and $W$ the work done on the gas (J). In a compression $W = p\Delta V$ is positive. An expanding gas itself does the work $p\Delta V$, so then $W = -p\Delta V$ and the internal energy decreases by this amount.
+where $Q$ is the heat transferred to the gas ($\text{J}$) and $W$ the work done on the gas ($\text{J}$); it is the opposite of the work done by the gas, $W = -W_\text{k}$. In the tasks the first law is therefore written $\Delta U = Q - W_\text{k}$: an expanding gas itself does the work $W_\text{k} = p\Delta V$, and the internal energy decreases by this amount. In a compression the work done on the gas is $W = p\Delta V$ and the work done by the gas is negative.
 
-In one cycle a heat engine takes the heat $Q_1$ ($\text{J}$) from a hot source, does the work $W$ ($\text{J}$) and gives the heat $Q_2$ ($\text{J}$) to a colder environment. At the end of the cycle the gas of the engine is in the same state as at the start. The efficiency of the engine is
+In one cycle a heat engine takes the heat $Q_1$ ($\text{J}$) from a hot source, does the work $W_\text{k}$ ($\text{J}$) and gives the heat $Q_2$ ($\text{J}$) to a colder environment. At the end of the cycle the gas of the engine is in the same state as at the start. The efficiency of the engine is the share of the heat taken in that becomes work. In the formula MAFY writes the work done by the engine as $W$; it is the work $W_\text{k}$ done by the gas of the engine in one cycle.
 
 ```kaavat
 efficiency of a heat engine :: \eta = \frac{W}{Q_1}
@@ -191,39 +191,39 @@ efficiency of a heat engine :: \eta = \frac{W}{Q_1}
 ```pysahdy
 Why is the efficiency of a heat engine always below $100\,\%$?
 ---
-Part of the heat $Q_1$ taken in must be released as heat $Q_2$ to the colder surroundings, so the work $W$ is smaller than $Q_1$.
+Part of the heat $Q_1$ taken in must be released as heat $Q_2$ to the colder surroundings, so the work $W_\text{k}$ is smaller than $Q_1$.
 ```
 
 Part of the heat must always be given to a colder place, so the efficiency of a heat engine stays well below $100\,\%$. The smaller the temperature difference $T_1 - T_2$ is compared with the temperature $T_1$ of the hot source, the smaller the share of the heat the engine can turn into work. In a power plant the same is calculated from powers: the electrical power divided by the fuel power.
 
-<svg data-fig="kone" viewBox="0 0 420 470" role="img" aria-label="Energy flows of a heat engine during one cycle, arrow widths to scale. At the top the hot source, whose temperature is T1. From it a wide heat arrow Q1 = 1000 J comes down into the engine. From the engine a narrow green arrow, the work W = 350 J, goes to the right, and a heat arrow Q2 = 650 J goes down to the colder environment, whose temperature is T2. The outgoing arrows together are as wide as the incoming arrow." style="max-width:100%;font-size:20px">
+<svg data-fig="kone" viewBox="0 0 420 470" role="img" aria-label="Energy flows of a heat engine during one cycle, arrow widths to scale. At the top the hot source, whose temperature is T1. From it a wide heat arrow Q1 = 1000 J comes down into the engine. From the engine a narrow green arrow, the work W_k = 350 J, goes to the right, and a heat arrow Q2 = 650 J goes down to the colder environment, whose temperature is T2. The outgoing arrows together are as wide as the incoming arrow." style="max-width:100%;font-size:20px">
   <image href="pics/fy9/fy9-kaasut-kone.webp" x="0" y="0" width="420" height="469" preserveAspectRatio="none"/>
   <foreignObject x="149" y="31" width="122" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$\text{hot source } T_1$</div></foreignObject>
   <foreignObject x="222" y="120" width="102" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#e8590c">$Q_1 = 1000\,\text{J}$</div></foreignObject>
   <foreignObject x="115" y="226" width="70" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$\text{engine}$</div></foreignObject>
   <foreignObject x="187" y="328" width="91" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#e8590c">$Q_2 = 650\,\text{J}$</div></foreignObject>
-  <foreignObject x="230" y="188" width="81" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#2b8a3e">$W = 350\,\text{J}$</div></foreignObject>
+  <foreignObject x="230" y="188" width="91" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#2b8a3e">$W_\text{k} = 350\,\text{J}$</div></foreignObject>
   <foreignObject x="107" y="413" width="206" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px">$\text{colder environment } T_2$</div></foreignObject>
 </svg>
 
 ```johda
-In one cycle a heat engine takes the heat $Q_1$ from a hot source and gives the heat $Q_2$ to a colder environment. Derive the work $W$ done by the engine in one cycle in terms of the heats $Q_1$ and $Q_2$.
+In one cycle a heat engine takes the heat $Q_1$ from a hot source and gives the heat $Q_2$ to a colder environment. Derive the work $W_\text{k}$ done by the engine in one cycle in terms of the heats $Q_1$ and $Q_2$.
 ---
-Apply the first law of thermodynamics $\Delta U = Q + W$ to the gas of the engine over one cycle. At the end of the cycle the gas is in the same state as at the start, so its internal energy does not change: $\Delta U = 0$.
+Apply the first law of thermodynamics in the form $\Delta U = Q - W_\text{k}$ to the gas of the engine over one cycle. At the end of the cycle the gas is in the same state as at the start, so its internal energy does not change: $\Delta U = 0$.
 
 In one cycle the heat $Q_1$ comes into the gas and the heat $Q_2$ leaves it. The heat transferred to the gas is therefore
 
 $$Q = Q_1 - Q_2$$
 
-In the first law $W$ is the work done on the gas. The engine itself does the work $W$ on its surroundings, so the work done on the gas is $-W$, just as in an expansion it is $-p\Delta V$. Substitute into the first law:
+The engine itself does the work $W_\text{k}$ on its surroundings, so the work done on the gas is $-W_\text{k}$, just as in an expansion. Substitute into the first law:
 
-$$0 = (Q_1 - Q_2) + (-W)$$
+$$0 = (Q_1 - Q_2) - W_\text{k}$$
 
 Solve for the work of the engine:
 
-$$W = Q_1 - Q_2$$
+$$W_\text{k} = Q_1 - Q_2$$
 
-The result is the conservation of energy: in the figure the incoming heat $Q_1$ divides into the work $W$ and the heat given out $Q_2$.
+The result is the conservation of energy: in the figure the incoming heat $Q_1$ divides into the work $W_\text{k}$ and the heat given out $Q_2$.
 ```
 
 ## Common mistakes {Virheet}

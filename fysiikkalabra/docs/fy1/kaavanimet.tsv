@@ -74,7 +74,7 @@ fy1-7	344	m = \rho V = \rho a^2 L	m = \rho V = \rho a^2 L
 fy1-7	359	m = \rho a^2 L	m = \rho a^2 L					
 fy1-7	359	= 7870\,\tfrac{\text{kg}}{\text{m}^3} \cdot (0{,}040\,\text{m})^2 \cdot 1{,}20\,\text{m}	= 7870\,\tfrac{\text{kg}}{\text{m}^3} \cdot (0.040\,\text{m})^2 \cdot 1.20\,\text{m}					
 fy1-7	359	= 7870\,\tfrac{\text{kg}}{\text{m}^3} \cdot 1{,}92 \cdot 10^{-3}\,\text{m}^3	= 7870\,\tfrac{\text{kg}}{\text{m}^3} \cdot 1.92 \cdot 10^{-3}\,\text{m}^3					
-fy1-7	359	\approx 15{,}11\,\text{kg}	\approx 15.11\,\text{kg}					
+fy1-7	359	\approx 15{,}1\,\text{kg}	\approx 15.1\,\text{kg}					
 fy1-8	549	\varepsilon = \frac{\Delta t}{t}	\varepsilon = \frac{\Delta t}{t}					
 fy1-8	549	t \ge \frac{\Delta t}{\varepsilon_\text{max}}	t \ge \frac{\Delta t}{\varepsilon_\text{max}}					
 fy1-8	618	t_\text{min} = \frac{\Delta t}{\varepsilon_\text{max}}	t_\text{min} = \frac{\Delta t}{\varepsilon_\text{max}}					

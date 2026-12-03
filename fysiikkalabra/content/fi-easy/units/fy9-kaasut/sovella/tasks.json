@@ -213,7 +213,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Tunti muutetaan sekunneiksi, $1\\,\\text{h} = 3600\\,\\text{s}$; kolme merkitsevää numeroa."
+              "detail": "Tunti muutetaan sekunneiksi, $1\\,\\text{h} = 3600\\,\\text{s}$; kaksi tai kolme merkitsevää numeroa ($\\eta_\\text{s} = 36\\,\\%$ on annettu kahdella)."
             },
             {
               "key": "reasonableness",
@@ -387,7 +387,7 @@
           "id": "d",
           "kind": "word",
           "points": 5,
-          "text": "Toinen ryhmä teki saman mittauksen. Heidän ruiskunsa kärkeen oli kuitenkin liitetty letku, jossa oli $1{,}5\\,\\text{ml}$ ilmaa. Letku jäi hauteen ulkopuolelle huoneenlämpöön. Letkun ilma kuuluu suljettuun ilmamäärään. Siksi ryhmä lisäsi letkun $1{,}5\\,\\text{ml}$ jokaiseen tilavuuteen, jonka he lukivat ruiskun asteikolta. Miten tämä muuttaa heidän suoraansa ja nollapisteen arviota? Arvioi, voiko virheen poistaa toistamalla mittauksia.",
+          "text": "Toinen ryhmä teki saman mittauksen. Heidän ruiskunsa kärkeen oli kuitenkin liitetty letku, jossa oli $1{,}5\\,\\text{ml}$ ilmaa. Letku jäi hauteen ulkopuolelle huoneenlämpöön. Letkun ilma kuuluu suljettuun ilmamäärään. Siksi ryhmä lisäsi letkun $1{,}5\\,\\text{ml}$ jokaiseen tilavuuteen, jonka he lukivat ruiskun asteikolta. Miten tämä muuttaa heidän suoraansa ja nollapisteen arviota? Laske, kuinka monta kelvinastetta heidän nollapisteen arvionsa siirtyy. Arvioi myös, voiko virheen poistaa toistamalla mittauksia.",
           "hints": [
             "Letkun ilma kuuluu suljettuun ilmamäärään. Missä lämpötilassa se on? Mitä sen tilavuudelle tapahtuu, kun hauteen lämpötila nousee?",
             "Kokonaistilavuus on $V = V_\\text{ruisku} + V_\\text{letku}$. Mieti kummallekin osalle erikseen, muuttuuko se lämpötilan mukana. Mitä se tekee suoran kulmakertoimelle? Mitä se tekee pystyakselin leikkauskohdalle?",
@@ -438,7 +438,7 @@
           "text": "Arvioi ensimmäisen keksijän esitettä. Mikä esitteessä pitää paikkansa ja mikä ei? Perustele.",
           "hints": [
             "Esitteessä on kaksi väitettä. Ensimmäinen: energia säilyy. Toinen: siksi moottori ei riko luonnonlakeja. Onko ensimmäinen väite totta? Seuraako siitä toinen?",
-            "Energian säilyminen kertoo vain, että energian kokonaismäärä ei muutu. Lämpövoimakone ottaa lämpimästä lähteestä lämmön $Q_1$ ja tekee työn $W$. Loput se luovuttaa lämpönä $Q_2$: $W = Q_1 - Q_2$.",
+            "Energian säilyminen kertoo vain, että energian kokonaismäärä ei muutu. Lämpövoimakone ottaa lämpimästä lähteestä lämmön $Q_1$ ja tekee työn $W_\\text{k}$. Loput se luovuttaa lämpönä $Q_2$: $W_\\text{k} = Q_1 - Q_2$.",
             "Katso, mihin esitteen moottori voisi luovuttaa lämmön $Q_2$. Katso myös, mitä lämpötiloja sillä on käytössä. Arvioi lopuksi, kannattaako hanketta rahoittaa. Perustele."
           ],
           "criteria": [
@@ -493,7 +493,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "Energia säilyy: $$\n30\\,\\text{kW} + 470\\,\\text{kW} = 500\\,\\text{kW}\n$$. Kone luovuttaa kylmään melkein kaiken lämmön, jonka se ottaa."
+              "detail": "Energia säilyy: $$\n30\\,\\text{kW} + 470\\,\\text{kW} = 500\\,\\text{kW}\n$$. Kone luovuttaa kylmään melkein kaiken lämmön, jonka se ottaa, ja $6\\,\\%$ on alle lämpötilaeron salliman rajan $23\\,\\text{K} : 276\\,\\text{K} \\approx 8\\,\\%$."
             }
           ]
         },
@@ -581,7 +581,7 @@
           "id": "b",
           "kind": "word",
           "points": 6,
-          "text": "Arvioi, onko ryhmän johtopäätös perusteltu. Nimeä mittauksen tärkeimmät virhelähteet. Kerro, mihin suuntaan kukin virhelähde muuttaa tulosta.",
+          "text": "Arvioi, onko ryhmän johtopäätös perusteltu. Nimeä mittauksen tärkeimmät virhelähteet. Kerro, mihin suuntaan kukin virhelähde muuttaa tulosta. Arvioi vähintään kahden virhelähteen vaikutuksen suuruus laskemalla tulos uudelleen.",
           "hints": [
             "Mitä ryhmä oletti pullon ilmasta ja mittauksesta, kun se laski ainemäärän tilanyhtälöllä? Pitävätkö oletukset paikkansa heti pumppauksen jälkeen?",
             "Jokainen virhelähde vaikuttaa joko laskettuun ainemäärään $\\Delta n$ tai punnittuun massaan $\\Delta m$. Muista, että $M = \\dfrac{\\Delta m}{\\Delta n}$. Mieti jokaisen kohdalla, kasvaako vai pieneneekö osoittaja tai nimittäjä. Mihin suuntaan tulos siirtyy?",
@@ -731,7 +731,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Kolme merkitsevää numeroa ja yksikkö $\\text{kPa}$."
+              "detail": "Kaksi tai kolme merkitsevää numeroa ($\\mu_0 = 0{,}60$ on annettu kahdella) ja yksikkö $\\text{kPa}$."
             }
           ]
         },
@@ -899,12 +899,12 @@
           "text": "Laitoksen hyötysuhde on selvästi alle $100\\,\\%$. Selitä lämpövoimakoneen toimintaperiaatteen avulla, miksi kaikkea reaktorin lämpöä ei voi muuttaa sähköenergiaksi. Oleta, että turbiini ja generaattori toimivat ilman kitkaa ja muita häviöitä. Käytä perustelussa aineiston höyryn lämpötilaa ja meriveden lämpötilaa.",
           "hints": [
             "Mitä laitos ottaa, mitä se tekee ja mitä se luovuttaa? Miksi laitos tarvitsee meriveden?",
-            "Kuvaa laitos lämpövoimakoneena. Se ottaa kuumasta lähteestä lämmön $Q_1$ ja tekee työn $W$. Se luovuttaa lämmön $Q_2$ kylmempään: $W = Q_1 - Q_2$. Poistuuko lämpö $Q_2$, jos kitka poistetaan?",
+            "Kuvaa laitos lämpövoimakoneena. Se ottaa kuumasta lähteestä lämmön $Q_1$ ja tekee työn $W_\\text{k}$. Se luovuttaa lämmön $Q_2$ kylmempään: $W_\\text{k} = Q_1 - Q_2$. Poistuuko lämpö $Q_2$, jos kitka poistetaan?",
             "Muunna aineiston höyryn lämpötila kelvineiksi. Vertaa sitä meriveden lämpötilaan. Kuinka suuri lämpötilaero on kuuman lähteen lämpötilaan verrattuna? Mitä se kertoo siitä, kuinka suuri osa lämmöstä voi muuttua työksi?"
           ],
           "criteria": [
             {
-              "text": "Kuvaa laitoksen lämpövoimakoneena. Laitos ottaa kuumasta lähteestä lämmön $Q_1$, tekee turbiinissa työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään meriveteen. Energia säilyy, joten $W = Q_1 - Q_2$.",
+              "text": "Kuvaa laitoksen lämpövoimakoneena. Laitos ottaa kuumasta lähteestä lämmön $Q_1$, tekee turbiinissa työn $W_\\text{k}$ ja luovuttaa lämmön $Q_2$ kylmempään meriveteen. Energia säilyy, joten $W_\\text{k} = Q_1 - Q_2$.",
               "tag": "concept",
               "points": 1
             },
@@ -972,37 +972,32 @@
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Määritä kaasun A ainemäärä.",
+          "text": "Kuinka monta prosenttia kaasun A ainemäärästä kaasun B ainemäärä on? Perustele vertailu.",
           "hints": [
-            "Mitä suureita tarvitset ainemäärän laskemiseen tilanyhtälöllä? Mitkä niistä luet kuvaajasta? Mikä on annettu tehtävässä?",
-            "Tilanyhtälöstä $pV = nRT$ saat $n = \\dfrac{pV}{RT}$. Tilavuus on astian tilavuus. Paine ja lämpötila luetaan kaasun A suoran samasta pisteestä.",
-            "Valitse suoralta piste, jonka arvot voit lukea tarkasti. Muunna kilopascalit pascaleiksi ja litrat kuutiometreiksi. Tarkista tulos toisella pisteellä."
+            "Astiat ovat samanlaisia. Mikä kaasujen suure on eri, jos ainemäärät ovat eri suuret samassa lämpötilassa?",
+            "Kirjoita tilanyhtälö kummallekin kaasulle ja jaa yhtälöt keskenään. Mitkä suureet supistuvat pois?",
+            "Lue molempien kaasujen paine samassa lämpötilassa ja laske suhde $\\dfrac{n_\\text{B}}{n_\\text{A}}$. Muuta suhde prosenteiksi."
           ],
           "answer": {
-            "value": 0.0602,
-            "unit": "mol",
-            "tolerance": 0.03
+            "value": 60.0,
+            "unit": "%",
+            "tolerance": 0.05
           },
           "criteria": [
             {
-              "key": "graph_read",
-              "points": 1,
-              "detail": "Luetaan kuvaajasta kaasun A piste, esimerkiksi $(400\\,\\text{K};\\ 100\\,\\text{kPa})$; astian tilavuus on $2{,}0\\,\\textsf{l}$."
-            },
-            {
-              "key": "equation",
-              "points": 1,
-              "detail": "Ideaalikaasun tilanyhtälö $pV = nRT$, josta $n = \\dfrac{pV}{RT}$."
+              "text": "Perustelee, että astioiden tilavuus ja lämpötila ovat samat. Siksi ainemäärä on suoraan verrannollinen paineeseen: $\\dfrac{n_\\text{B}}{n_\\text{A}} = \\dfrac{p_\\text{B}}{p_\\text{A}}$.",
+              "tag": "concept",
+              "points": 2
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\nn &= \\dfrac{100\\,000\\,\\text{Pa} \\cdot 2{,}0 \\cdot 10^{-3}\\,\\text{m}^3}{8{,}31\\,\\text{J/(mol K)} \\cdot 400\\,\\text{K}} \\\\\n&\\approx 0{,}060\\,\\text{mol}\n\\end{aligned}\n$$"
+              "detail": "Samassa lämpötilassa $T = 400\\,\\text{K}$: $\\dfrac{n_\\text{B}}{n_\\text{A}} = \\dfrac{60\\,\\text{kPa}}{100\\,\\text{kPa}} = 0{,}60$. Eli $n_\\text{B}$ on $60\\,\\%$ kaasun A ainemäärästä."
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Litrat kuutiometreiksi ja kilopascalit pascaleiksi; kaksi merkitsevää numeroa. Toinen piste, $(200\\,\\text{K};\\ 50\\,\\text{kPa})$, antaa saman ainemäärän."
+              "detail": "Vertailu tehdään samassa lämpötilassa kahdesta kuvaajasta luetusta arvosta. Tulos ilmoitetaan prosentteina."
             }
           ]
         },
@@ -1010,32 +1005,37 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka monta prosenttia pienempi kaasun B ainemäärä on kuin kaasun A ainemäärä? Perustele vertailu.",
+          "text": "Jatka kaasun A suoraa kuvaajassa kohti alempia lämpötiloja, kunnes paine on nolla. Missä lämpötilassa, celsiusasteina, näin käy? Selitä, miksi kaasun B suora päätyy samaan pisteeseen.",
           "hints": [
-            "Astiat ovat samanlaisia. Mikä kaasujen suure eroaa, jos ainemäärät ovat eri suuret samassa lämpötilassa?",
-            "Kirjoita tilanyhtälö kummallekin kaasulle. Jaa yhtälöt keskenään. Mitkä suureet supistuvat?",
-            "Lue molempien kaasujen paine samassa lämpötilassa ja laske suhde. Prosenttiero on $\\dfrac{n_\\text{A} - n_\\text{B}}{n_\\text{A}}$."
+            "Mitä kuvaajan suoran muoto kertoo paineen riippuvuudesta kelvinlämpötilasta? Mitä oletetaan, kun suora jatketaan?",
+            "Laske kulmakerroin $k = \\dfrac{\\Delta p}{\\Delta T}$ kahdesta kuvaajasta luetusta pisteestä ja kirjoita suoran yhtälö $p = p_1 + k\\,(T - T_1)$. Aseta $p = 0$.",
+            "Käytä pisteitä $(200\\,\\text{K};\\ 50\\,\\text{kPa})$ ja $(400\\,\\text{K};\\ 100\\,\\text{kPa})$. Muuta saatu kelvinlämpötila celsiusasteiksi vähentämällä $273{,}15$."
           ],
           "answer": {
-            "value": 40.0,
-            "unit": "%",
-            "tolerance": 0.05
+            "value": -273.15,
+            "unit": "°C",
+            "tolerance": 0.03
           },
           "criteria": [
             {
-              "text": "Perustelee, että astioiden tilavuus ja lämpötila ovat samat, joten ainemäärä on suoraan verrannollinen paineeseen: $\\dfrac{n_\\text{B}}{n_\\text{A}} = \\dfrac{p_\\text{B}}{p_\\text{A}}$.",
-              "tag": "concept",
-              "points": 2
+              "key": "graph_read",
+              "points": 1,
+              "detail": "Luetaan kaasun A pisteet $(200\\,\\text{K};\\ 50\\,\\text{kPa})$ ja $(400\\,\\text{K};\\ 100\\,\\text{kPa})$ ja lasketaan kulmakerroin $k = 0{,}25\\,\\text{kPa/K}$."
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "Suoran yhtälö $p = p_1 + k\\,(T - T_1)$, josta $p = 0$ antaa $T_0 = T_1 - \\dfrac{p_1}{k}$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "Samassa lämpötilassa $T = 400\\,\\text{K}$: $\\dfrac{n_\\text{B}}{n_\\text{A}} = \\dfrac{60\\,\\text{kPa}}{100\\,\\text{kPa}} = 0{,}60$, joten $n_\\text{B} \\approx 0{,}036\\,\\text{mol}$ ja ero on $40\\,\\%$."
+              "detail": "$T_0 = 200\\,\\text{K} - 200\\,\\text{K} = 0\\,\\text{K}$, eli $\\theta_0 = -273\\,{}^\\circ\\text{C}$."
             },
             {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "Vertailu tehdään samassa lämpötilassa kahdesta luetusta pisteestä; tulos prosentteina."
+              "text": "Selittää, miksi kaasun B suora päätyy samaan pisteeseen: tilavuus on vakio, joten $p = \\dfrac{nR}{V}\\,T$ kulkee origon kautta. Ainemäärä muuttaa vain suoran kulmakerrointa. Jatke on mallin ennuste, ei mittaus.",
+              "tag": "concept",
+              "points": 1
             }
           ]
         },
@@ -1096,14 +1096,14 @@
           "id": "a",
           "kind": "calc",
           "points": 3,
-          "text": "Kuinka suuren työn kaasu tekee laajetessaan?",
+          "text": "Kaasu saa laajenemisen aikana ympäristöltä lämpöä $2{,}60\\,\\text{kJ}$. Kuinka paljon kaasun sisäenergia muuttuu?",
           "hints": [
-            "Mitä kaasu tekee mäntään laajetessaan? Mitä p–V-kuvaajan pinta-ala kertoo?",
-            "Kun paine on vakio, työ on $W = p\\,\\Delta V$. Se on kuvaajan ja $V$-akselin väliin jäävän suorakulmion ala.",
-            "Lue kuvaajasta paine sekä alku- ja lopputilavuus. Laske $\\Delta V$. Muunna kilopascalit pascaleiksi ja litrat kuutiometreiksi. Silloin tulo on jouleina."
+            "Mihin kaasun saama lämpö käytetään? Mitä p–V-kuvaajan pinta-ala kertoo?",
+            "Energia säilyy: $\\Delta U = Q - W_\\text{k}$. Vakiopaineessa kaasun tekemä työ on $W_\\text{k} = p\\,\\Delta V$. Se on kuvaajan ja $V$-akselin väliin jäävän suorakulmion ala.",
+            "Lue kuvaajasta paine sekä alku- ja lopputilavuus ja laske $\\Delta V$. Muuta kilopascalit pascaleiksi ja litrat kuutiometreiksi, jolloin $W_\\text{k}$ saadaan jouleina. Vähennä työ lämmöstä."
           ],
           "answer": {
-            "value": 750.0,
+            "value": 1850.0,
             "unit": "J",
             "tolerance": 0.02
           },
@@ -1111,17 +1111,17 @@
             {
               "key": "graph_read",
               "points": 1,
-              "detail": "Kuvaajasta paine $250\\,\\text{kPa}$ ja tilavuus kasvaa arvosta $1{,}0\\,\\textsf{l}$ arvoon $4{,}0\\,\\textsf{l}$, joten $\\Delta V = 3{,}0\\,\\textsf{l}$."
+              "detail": "Kuvaajasta paine on $250\\,\\text{kPa}$ ja tilavuus kasvaa arvosta $1{,}0\\,\\textsf{l}$ arvoon $4{,}0\\,\\textsf{l}$. Siksi $\\Delta V = 3{,}0\\,\\textsf{l}$."
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "Vakiopaineessa kaasun työ on $W = p\\,\\Delta V$ eli kuvaajan ja $V$-akselin väliin jäävän suorakulmion ala."
+              "detail": "Vakiopaineessa kaasun tekemä työ on $W_\\text{k} = p\\,\\Delta V$, ja ensimmäinen pääsääntö on $\\Delta U = Q - W_\\text{k}$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$W = 250\\,\\text{kPa} \\cdot 3{,}0\\,\\textsf{l} = 750\\,\\text{J}$; kaksi merkitsevää numeroa."
+              "detail": "$W_\\text{k} = 250\\,\\text{kPa} \\cdot 3{,}0\\,\\textsf{l} = 750\\,\\text{J}$ ja $\\Delta U = 2600\\,\\text{J} - 750\\,\\text{J} = 1850\\,\\text{J}$, eli noin $1{,}85\\,\\text{kJ}$."
             }
           ]
         },
@@ -1195,11 +1195,11 @@
           "id": "d",
           "kind": "word",
           "points": 3,
-          "text": "Kaasu sai laajenemisen aikana ympäristöltä lämpöä $Q$. Onko $Q$ suurempi, yhtä suuri vai pienempi kuin kaasun tekemä työ $W$? Perustele.",
+          "text": "Kaasun lämpötila nousi c-kohdassa, ja kaasu sai lämpöä $Q = 2{,}60\\,\\text{kJ}$. Selitä, miksi lämpö on suurempi kuin kaasun tekemä työ $W_\\text{k}$.",
           "hints": [
-            "Mitä kaasun lämpötilalle ja sisäenergialle tapahtuu laajenemisessa? Mihin kaasu käyttää ottamansa lämmön?",
-            "Energian säilyminen: $Q = \\Delta U + W$. Ideaalikaasun sisäenergia kasvaa, kun lämpötila nousee.",
-            "Päättele c-kohdan perusteella, onko $\\Delta U$ positiivinen, nolla vai negatiivinen. Vertaa sitten $Q$:ta ja $W$:tä."
+            "Mitä kaasun lämpötilalle ja sisäenergialle tapahtuu laajenemisessa? Mihin kaasu käyttää saamansa lämmön?",
+            "Energia säilyy: $Q = \\Delta U + W_\\text{k}$. Ideaalikaasun sisäenergia kasvaa, kun lämpötila nousee.",
+            "Päättele c-kohdasta, onko $\\Delta U$ positiivinen, nolla vai negatiivinen. Vertaa sitten $Q$:ta ja $W_\\text{k}$:ta."
           ],
           "criteria": [
             {
@@ -1208,7 +1208,7 @@
               "points": 1
             },
             {
-              "text": "Käyttää energian säilymistä $Q = \\Delta U + W$ ja päättelee, että lämpö kuluu sekä työhön että sisäenergian kasvuun, joten $Q > W$.",
+              "text": "Käyttää energian säilymistä $Q = \\Delta U + W_\\text{k}$ ja päättelee, että lämpö kuluu sekä työhön että sisäenergian kasvuun. Siksi $Q > W_\\text{k}$.",
               "tag": "concept",
               "points": 2
             }

@@ -337,7 +337,7 @@ The Earth is also slightly flattened by its rotation, but much less than Saturn,
 
 The four largest planets are the least dense in the data, and the largest planet, Jupiter, is about four times less dense than the Earth.
 
-The claim fails within the groups too: Saturn is larger than Neptune but has only about half its density, and small Mercury is denser than the larger Mars.
+The claim fails within the groups too: Saturn is larger than Neptune but Saturn's density is less than half of Neptune's, and small Mercury is denser than the larger Mars.
 
 Density depends above all on what the planet is made of. The rocky planets are rock and metal, the giants mostly light substances such as hydrogen and helium.
 

@@ -256,30 +256,34 @@
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
       "fbd": "equations",
-      "prompt": "Laskuvarjohyppääjän massa varusteineen on $78{,}0\\,\\text{kg}$. Hän laskeutuu avatun varjon varassa tasaisella nopeudella $5{,}0\\,\\text{m/s}$. Kuinka paljon mekaanista energiaa muuttuu muiksi energiamuodoiksi, kun hän laskeutuu $125\\,\\text{m}$? Piirrä ensin voimakuvio. Vastaa kilojouleina.",
-      "answer": 95.6475,
+      "prompt": "Laskuvarjohyppääjän massa varusteineen on $78{,}0\\,\\text{kg}$. Kun varjo avautuu, hänen nopeutensa pienenee arvosta $20{,}0\\,\\text{m/s}$ arvoon $5{,}0\\,\\text{m/s}$. Samalla hän laskeutuu $60\\,\\text{m}$. Kuinka paljon mekaanista energiaa muuttuu muiksi energiamuodoiksi? Piirrä ensin voimakuvio. Päätä sitten, ratkaiset tehtävän liikeyhtälöllä vai energiaperiaatteella. Vastaa kilojouleina.",
+      "answer": 60.5358,
       "unit": "kJ",
       "tolerance": 0.02,
       "hints": [
-        "Mitä liike-energialle ja potentiaalienergialle tapahtuu, kun hyppääjän nopeus on vakio?",
-        "Nopeus on vakio, joten $F_\\text{v} = mg$. Ilmanvastuksen työ on $W_\\text{v} = -F_\\text{v} h$. Se on sama kuin mekaanisen energian muutos.",
-        "$mgh = 78{,}0\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot 125\\,\\text{m}$. Muuta lopuksi jouleet kilojouleiksi."
+        "Mitkä kaksi mekaanisen energian osaa muuttuvat, kun hyppääjä laskeutuu ja hidastuu? Ilmanvastuksen voimaa ei anneta, joten kumpi työkalu sopii?",
+        "Energiaperiaatteen mukaan ilmanvastuksen työ on yhtä suuri kuin mekaanisen energian muutos $\\Delta E_\\text{mek}$ (loppu miinus alku). Potentiaalienergia pienenee $mgh$ ja liike-energia pienenee $\\tfrac12 m(v_1^2 - v_2^2)$.",
+        "Laske $mgh$ ja liike-energian pieneneminen $\\tfrac12 m(v_1^2 - v_2^2)$ erikseen ja laske ne yhteen. Muuta lopuksi jouleet kilojouleiksi."
       ],
       "mistakes": [
         {
-          "value": 0.975,
-          "feedback": "Laskit liike-energian $\\tfrac12 mv^2$. Se ei muutu, koska nopeus on vakio. Mekaaninen energia pienenee, koska potentiaalienergia pienenee: $mgh$."
+          "value": 45.9108,
+          "feedback": "Laskit vain potentiaalienergian muutoksen $mgh$. Hyppääjä myös hidastuu, joten myös liike-energia pienenee ja muuttuu muiksi energiamuodoiksi."
         },
         {
-          "value": 96.62,
-          "feedback": "Lisäsit liike-energian potentiaalienergian muutokseen. Liike-energia on lopussa yhtä suuri kuin alussa. Se ei siis muutu muiksi energiamuodoiksi."
+          "value": 14.625,
+          "feedback": "Laskit vain liike-energian pienenemisen. Hyppääjä myös laskeutuu $60\\,\\text{m}$, joten myös potentiaalienergia pienenee."
         },
         {
-          "value": 95647.5,
+          "value": 31.2858,
+          "feedback": "Vähensit liike-energian muutoksen potentiaalienergian muutoksesta. Molemmat energiat pienenevät ja molemmat muuttuvat muiksi energiamuodoiksi, joten ne lasketaan yhteen."
+        },
+        {
+          "value": 60535.8,
           "feedback": "Tulos on jouleina. Muuta se kilojouleiksi: $1\\,\\text{kJ} = 1000\\,\\text{J}$."
         }
       ],
-      "solution": "**Annettu:** $m = 78{,}0\\,\\text{kg}$, nopeus on vakio $v = 5{,}0\\,\\text{m/s}$, korkeuden muutos $h = 125\\,\\text{m}$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** muiksi energiamuodoiksi muuttuva mekaaninen energia $|\\Delta E_\\text{mek}|$ yksikössä $\\text{kJ}$\n\n**Periaate:** Energiaperiaatteen mukaan mekaanisen energian muutos on muiden voimien kuin painon tekemä työ. Tässä se on ilmanvastuksen työ $W_\\text{v}$. Ilmanvastuksen suuruus saadaan liikeyhtälöstä: nopeus on vakio, joten kokonaisvoima on nolla.\n\n**Voimakuvio:** Piirrä hyppääjä varjoineen suorakulmiona. Positiivinen suunta on alas. Paino $\\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Ilmanvastus $\\overline{F}_\\text{v}$ alkaa yläpinnasta ja osoittaa ylös. Voimat ovat yhtä pitkiä. Nopeus alas merkitään erikseen, eikä se ole voima.\n```voimakuvio\nG 765,2\nF_v 765,2 ylös\na 0\nv alas\n```\n\n**Kaava:** $mg - F_\\text{v} = 0$, joten $F_\\text{v} = mg$. Ilmanvastus osoittaa liikettä vastaan, joten $W_\\text{v} = -F_\\text{v} h = -mgh$, ja $|\\Delta E_\\text{mek}| = mgh$\n\n**Muunnokset:** Lasketaan jouleina ja muutetaan lopuksi kilojouleiksi: $1\\,\\text{kJ} = 1000\\,\\text{J}$. Nopeutta ei tarvita, koska liike-energia ei muutu.\n\n**Sijoitus:** $|\\Delta E_\\text{mek}| = 78{,}0\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot 125\\,\\text{m} = 95\\,647{,}5\\,\\text{J} \\approx 95{,}6\\,\\text{kJ}$\n\n**Vastaus:** $95{,}6\\,\\text{kJ}$. Vastauksessa on kolme merkitsevää numeroa, koska massa $78{,}0\\,\\text{kg}$ ja korkeus $125\\,\\text{m}$ on annettu kolmella.\n\n**Järkevyys:** Kilogramman paino on noin $10\\,\\text{N}$. Siksi $80\\,\\text{kg}$ ja $125\\,\\text{m}$ antavat arvion $800\\,\\text{N}\\cdot 125\\,\\text{m} = 100\\,\\text{kJ}$. Liike-energia $\\tfrac12 mv^2 \\approx 1\\,\\text{kJ}$ pysyy samana. Koko potentiaalienergian muutos muuttuu siis muiksi energiamuodoiksi. Jos ilmanvastusta ei olisi, tämä energia muuttuisi liike-energiaksi."
+      "solution": "**Annettu:** $m = 78{,}0\\,\\text{kg}$, $v_1 = 20{,}0\\,\\text{m/s}$, $v_2 = 5{,}0\\,\\text{m/s}$, korkeuden muutos $h = 60\\,\\text{m}$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** muiksi energiamuodoiksi muuttuva mekaaninen energia $|\\Delta E_\\text{mek}|$ yksikössä $\\text{kJ}$\n\n**Periaate:** Ilmanvastuksen voima ei ole annettu eikä se pysy vakiona, joten liikeyhtälö ei riitä. Se tarvitsisi voiman tai kiihtyvyyden. Energiaperiaate antaa ilmanvastuksen työn suoraan alku- ja lopputilan mekaanisen energian erotuksena: $W_\\text{v} = \\Delta E_\\text{mek}$. Siksi valitaan energiaperiaate.\n\n**Voimakuvio:** Hyppääjä varjoineen suorakulmiona. Paino $\\overline{G}$ keskipisteestä alas ja ilmanvastus $\\overline{F}_\\text{v}$ yläpinnasta ylös. Hyppääjä hidastuu, joten kiihtyvyys osoittaa ylös ja ilmanvastus on painoa suurempi (keskiarvona $60\\,\\text{kJ} / 60\\,\\text{m} \\approx 1{,}0\\,\\text{kN}$). Nopeus alas merkitään erikseen eikä voimaksi.\n```voimakuvio\nG 765,2\nF_v 1008,9 ylös\na ylös\nv alas\n```\n\n**Kaava:** $E_\\text{mek} = \\tfrac12 mv^2 + mgy$, joten laskeutumisessa mekaaninen energia pienenee määrällä $mgh + \\tfrac12 m(v_1^2 - v_2^2)$\n\n**Muunnokset:** Lasketaan jouleina ja muutetaan lopuksi kilojouleiksi: $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Sijoitus:**\n```latex\n\\begin{aligned}\n\\Delta E_\\text{p} &= 78{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot 9{,}81\\,\\text{m/s}^2 \\\\\n&\\quad \\cdot 60\\,\\text{m} \\\\\n&= 45\\,910{,}8\\,\\text{J} \\\\\n\\Delta E_\\text{k} &= \\tfrac12\\cdot 78{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot (400 - 25)\\,\\text{m}^2/\\text{s}^2 \\\\\n&= 14\\,625\\,\\text{J} \\\\\n|\\Delta E_\\text{mek}| &= 45\\,910{,}8\\,\\text{J} + 14\\,625\\,\\text{J} \\\\\n&= 60\\,535{,}8\\,\\text{J} \\approx 61\\,\\text{kJ}\n\\end{aligned}\n```\n\n**Vastaus:** $61\\,\\text{kJ}$, kaksi merkitsevää numeroa kuten nopeudessa $5{,}0\\,\\text{m/s}$ ja korkeudessa $60\\,\\text{m}$.\n\n**Järkevyys:** Potentiaalienergia pienenee noin $46\\,\\text{kJ}$ ja liike-energia noin $15\\,\\text{kJ}$, yhteensä noin $61\\,\\text{kJ}$. Keskimääräinen ilmanvastus on $61\\,\\text{kJ} / 60\\,\\text{m} \\approx 1{,}0\\,\\text{kN}$, noin $1{,}3$-kertainen paino ($765\\,\\text{N}$), joten hyppääjä hidastuu, kuten tehtävässä."
     },
     {
       "id": "tehtavat",
