@@ -306,11 +306,13 @@ complete solutions, answers against answers.py, figures against figures.py and t
 `test_practice.py` proves each check fires. `build.py` publishes `site/<COURSE>-sovella.html` when both reviews pass
 (`build.py <COURSE>-sovella` previews it) and links it from the course page. Every lesson with `learn` also gets
 `python scripts/coverage.py <COURSE>` writes `docs/coverage/<COURSE>.md` and `python scripts/assessment.py <COURSE>`
-`docs/assessment/<COURSE>.md` (checks, figure tasks, exit ticket and possible repeats per chapter).
+`docs/assessment/<COURSE>.md` (checks, figure tasks, exit ticket and possible repeats per chapter). Both are generated and git-ignored
+(work queue 0h PR 2): CI builds them (`--gate`; the coverage gate fails when a planned force-diagram skill has no task) and
+attaches them as the `generated-docs` artifact of the run; a developer's copy is a local cache.
 
 ## Figures in tasks
 Figures are drawn once, in `lessons/<COURSE>/<id>/figures.py` (or `lessons/<COURSE>/sovella/figures.py`) with
-`scripts/figlib.py`. The catalog `docs/figures/catalog.json` (`python scripts/figcat.py build`; CI: `--check`) makes
+`scripts/figlib.py`. The catalog `docs/figures/catalog.json` (generated and git-ignored since work queue 0h PR 2: `python scripts/figcat.py build` or the first `find`; CI: `build --gate`) makes
 them findable without opening a lesson: one line per figure with its id `<owner>/<name>`, kind, description,
 labels, source, where it is used and a `reuse` note (`safe`, `reveals: …`, `decorative`, `unchecked`; the only hand
 annotation, `REUSE = {name: note}` in figures.py). Lesson topics are stored once per lesson in `lessons`.

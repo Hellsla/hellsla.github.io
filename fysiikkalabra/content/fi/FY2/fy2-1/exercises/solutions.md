@@ -195,29 +195,46 @@ $$, ja $p = \dfrac{100\,\text{J}}{700\,\text{J}} \cdot 100\,\% = 14{,}3\,\%$
 **Järkevyys:** Osuus on pienempi kuin $100\,\%$ ja positiivinen, kuten kitkan kohdalla pitää. Tarkistus: $600\,\text{J} + 100\,\text{J} = 700\,\text{J}$.
 
 ## fy2-1-L3-01
-**Annettu:** kohdassa A $E_\text{p} = 900\,\text{J}$ ja $E_\text{k} = 0\,\text{J}$; kohdassa B $E_\text{p} = 400\,\text{J}$ ja $E_\text{k} = 480\,\text{J}$; kohdassa C $E_\text{p} = 0\,\text{J}$ ja $E_\text{k} = 750\,\text{J}$
-**Kysytty:** kohtien B ja C välillä lämpöenergiaksi muuttuva energia $\Delta E_\text{lämpö}$ yksikössä $\text{J}$
-**Periaate:** Systeemin kokonaisenergia säilyy, joten jokaisessa kohdassa $E_\text{p} + E_\text{k} + E_\text{lämpö}$ on yhtä suuri kuin kohdassa A, ja siellä se on $900\,\text{J}$. Lämpöenergia saadaan siitä, mitä mekaaniselta energialta puuttuu.
-**Kaava:** Kussakin kohdassa $E_\text{A} = E_\text{p} + E_\text{k} + E_\text{lämpö}$, joten $E_\text{lämpö} = E_\text{A} - E_\text{p} - E_\text{k}$, ja kohtien B ja C välillä $$ \begin{aligned} \Delta E_\text{lämpö} &= E_\text{lämpö,C} \\ &- E_\text{lämpö,B} \end{aligned} $$
-**Muunnokset:** Kaikki energiat ovat jouleina, joten muunnoksia ei tarvita.
-**Sijoitus:** $E_\text{lämpö,B} = 900\,\text{J} - 400\,\text{J} - 480\,\text{J} = 20\,\text{J}$ ja $E_\text{lämpö,C} = 900\,\text{J} - 0\,\text{J} - 750\,\text{J} = 150\,\text{J}$, joten $\Delta E_\text{lämpö} = 150\,\text{J} - 20\,\text{J} = 130\,\text{J}$
-**Vastaus:** $130\,\text{J}$, kaksi merkitsevää numeroa, koska lähtötiedot on annettu kymmenen joulen tarkkuudella.
-**Järkevyys:** Lämpöenergia kasvaa kohdasta toiseen ($0$, $20\,\text{J}$, $150\,\text{J}$), kuten pitääkin, kun kitka muuttaa mekaanista energiaa lämpöenergiaksi, eikä se koskaan pienene. Mekaaninen energia on B:ssä $880\,\text{J}$ ja C:ssä $750\,\text{J}$, ja erotus $880\,\text{J} - 750\,\text{J} = 130\,\text{J}$ vahvistaa tuloksen.
+**Annettu:** huipulla A $E_\text{p,A} = 2{,}4\,\text{kJ}$ ja $E_\text{k,A} = 0$ (pulkka lähtee levosta); pohjalla C $E_\text{p,C} = 0$ ja $E_\text{k,C} = 1{,}8\,\text{kJ}$; B on rinteen korkeuden puolivälissä, joten $E_\text{p,B} = \tfrac{1}{2} E_\text{p,A}$; kummallakin rinneosalla muuttuu lämpöenergiaksi yhtä paljon energiaa
+**Kysytty:** liike-energia kohdassa B, $E_\text{k,B}$ yksikössä $\text{J}$
+**Periaate:** Systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Koko laskussa lämpöenergiaksi muuttuu se, minkä mekaaninen energia menettää. Koska kitka muuttaa kummallakin yhtä pitkällä rinneosalla yhtä paljon energiaa, tästä lämpöenergiasta puolet on syntynyt jo kohtaan B mennessä. Sen jälkeen energiatase kirjoitetaan kohtien A ja B välille.
+**Kaava:** Koko laskussa $E_\text{p,A} = E_\text{k,C} + E_\text{lämpö,AC}$, joten $E_\text{lämpö,AC} = E_\text{p,A} - E_\text{k,C}$ ja $E_\text{lämpö,AB} = \tfrac{1}{2}E_\text{lämpö,AC}$. Kohtien A ja B välillä $$
+\begin{aligned}
+E_\text{p,A} &= E_\text{p,B} + E_\text{k,B} \\
+&+ E_\text{lämpö,AB}
+\end{aligned}
+$$ eli $$
+\begin{aligned}
+E_\text{k,B} &= E_\text{p,A} - E_\text{p,B} \\
+&- E_\text{lämpö,AB}
+\end{aligned}
+$$
+**Muunnokset:** $E_\text{p,A} = 2{,}4\,\text{kJ} = 2{,}4 \cdot 1000\,\text{J} = 2400\,\text{J}$ ja $E_\text{k,C} = 1{,}8\,\text{kJ} = 1800\,\text{J}$. Lisäksi $E_\text{p,B} = \tfrac{1}{2} \cdot 2400\,\text{J} = 1200\,\text{J}$.
+**Sijoitus:** $E_\text{lämpö,AC} = 2400\,\text{J} - 1800\,\text{J} = 600\,\text{J}$ ja $E_\text{lämpö,AB} = \tfrac{1}{2} \cdot 600\,\text{J} = 300\,\text{J}$, joten $$
+\begin{aligned}
+E_\text{k,B} &= 2400\,\text{J} - 1200\,\text{J} \\
+&- 300\,\text{J} \\
+&= 900\,\text{J}
+\end{aligned}
+$$
+**Vastaus:** $E_\text{k,B} = 9{,}0 \cdot 10^{2}\,\text{J}$, kahden merkitsevän numeron tarkkuudella, koska lähtötiedot on annettu kahdella merkitsevällä numerolla.
+**Järkevyys:** Liike-energia kasvaa huipun nollasta ($0$) arvoon $900\,\text{J}$ ja edelleen arvoon $1800\,\text{J}$, kuten laskussa kuuluukin, ja kasvu on pienempi kuin potentiaalienergian väheneminen kitkan takia. Tarkistus kohdassa B: $1200\,\text{J} + 900\,\text{J} + 300\,\text{J} = 2400\,\text{J} = E_\text{p,A}$.
 
 ## fy2-1-L3-02
-**Annettu:** pallon mekaaninen energia pudotushetkellä $E_0 = 5{,}00\,\text{J}$, ensimmäisen pompun jälkeen $E_1 = 4{,}00\,\text{J}$ ja toisen pompun jälkeen $E_2 = 3{,}20\,\text{J}$
-**Kysytty:** kuinka paljon enemmän energiaa muuttuu lämpöenergiaksi ensimmäisessä pompussa kuin toisessa, $\Delta E$ yksikössä $\text{J}$
-**Periaate:** Pallon, lattian ja ilman muodostama systeemi on eristetty, joten kokonaisenergia säilyy. Jokaisessa pompussa pallolta puuttuva mekaaninen energia on muuttunut lämpöenergiaksi. Lasketaan energiatase kummallekin pompulle erikseen ja verrataan.
-**Kaava:** Ensimmäisessä pompussa $E_0 = E_1 + E_\text{lämpö,1}$ ja toisessa $E_1 = E_2 + E_\text{lämpö,2}$, joten $E_\text{lämpö,1} = E_0 - E_1$, $E_\text{lämpö,2} = E_1 - E_2$ ja $\Delta E = E_\text{lämpö,1} - E_\text{lämpö,2}$
+**Annettu:** alkuenergia $E_0 = 5{,}00\,\text{J}$; jokaisessa pompussa viidesosa pallon silloisesta mekaanisesta energiasta muuttuu lämpöenergiaksi, joten pomppu jättää palloon $\tfrac{4}{5}$ energiasta; raja $E_\text{raja} = 2{,}00\,\text{J}$
+**Kysytty:** pompun järjestysluku $n$, jonka jälkeen $E_n < 2{,}00\,\text{J}$ ensimmäisen kerran, ja siihen mennessä lämpöenergiaksi muuttunut energia $E_\text{lämpö}$ yksikössä $\text{J}$
+**Periaate:** Pallon, lattian ja ilman muodostama systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Jokaisessa pompussa pallon mekaaninen energia muuttuu $0{,}80$-kertaiseksi (pienenee viidesosalla), ja mekaanisesta energiasta puuttuva osa on lämpöenergiaa. Energiat lasketaan pomppu kerrallaan, kunnes raja alittuu, ja lämpöenergia saadaan koko ajan kokonaisenergian säilymisestä.
+**Kaava:** $E_{n} = 0{,}80\,E_{n-1}$ ja koko ajalta $E_0 = E_n + E_\text{lämpö}$, joten $E_\text{lämpö} = E_0 - E_n$
 **Muunnokset:** Kaikki energiat ovat jouleina, joten muunnoksia ei tarvita.
-**Sijoitus:** $E_\text{lämpö,1} = 5{,}00\,\text{J} - 4{,}00\,\text{J} = 1{,}00\,\text{J}$ ja $E_\text{lämpö,2} = 4{,}00\,\text{J} - 3{,}20\,\text{J} = 0{,}80\,\text{J}$, joten $\Delta E = 1{,}00\,\text{J} - 0{,}80\,\text{J} = 0{,}20\,\text{J}$
-**Vastaus:** $0{,}20\,\text{J}$, kahden desimaalin tarkkuudella kuten taulukon energiat.
-**Järkevyys:** Kummassakin pompussa lämpöenergiaksi muuttuu viidesosa pallon silloisesta energiasta ($1{,}00\,\text{J}$ on viidesosa $5{,}00\,\text{J}$:sta ja $0{,}80\,\text{J}$ viidesosa $4{,}00\,\text{J}$:sta). Toisessa pompussa pallolla on vähemmän energiaa, joten lämpöenergiaksi muuttuu vähemmän, ja siksi pompuista tulee yhä matalampia mutta lasku hidastuu. Takaisinlasku: $$
+**Sijoitus:** $E_1 = 0{,}80 \cdot 5{,}00\,\text{J} = 4{,}00\,\text{J}$, $E_2 = 3{,}20\,\text{J}$, $E_3 = 2{,}56\,\text{J}$, $E_4 = 2{,}048\,\text{J}$ ja $E_5 = 1{,}638\,\text{J}$. Neljännen pompun jälkeen energia on vielä yli $2{,}00\,\text{J}$, viidennen jälkeen alle, joten $n = 5$ ja $$
 \begin{aligned}
-&3{,}20\,\text{J} + 0{,}80\,\text{J} + 1{,}00\,\text{J} \\
-&= 5{,}00\,\text{J}
+E_\text{lämpö} &= 5{,}00\,\text{J} - 1{,}638\,\text{J} \\
+&= 3{,}36\,\text{J}
 \end{aligned}
-$$.
+$$
+**Vastaus:** Energia on ensimmäisen kerran alle $2{,}00\,\text{J}$ viidennen pompun jälkeen, ja siihen mennessä lämpöenergiaksi on muuttunut $3{,}36\,\text{J}$ (kolme merkitsevää numeroa kuten alkuenergiassa).
+**Perustelu:** Energiaa ei synny eikä katoa, joten pallolta puuttuva mekaaninen energia $5{,}00\,\text{J} - 1{,}638\,\text{J}$ on muuttunut lämpöenergiaksi, ei kadonnut.
+**Järkevyys:** Lämpöenergia on pienempi kuin alkuenergia $5{,}00\,\text{J}$, ja pomppujen energiat pienenevät yhä hitaammin, koska viidesosa yhä pienemmästä energiasta on yhä pienempi. Takaisinlasku: $1{,}638\,\text{J} + 3{,}36\,\text{J} = 5{,}00\,\text{J}$.
 
 ## fy2-1-L3-03
 **Kysytty:** a) energialajit ydinvoimalan ketjun jokaisessa vaiheessa; b) mihin noin kaksi kolmannesta ydinenergiasta menee ja miksi energia ei ole kadonnut
@@ -235,7 +252,7 @@ Noin kaksi kolmannesta päätyy siis lämpöenergiaksi, joka on levinnyt laajall
 ## fy2-1-L3-04
 **Annettu:** kulutus lähteittäin: bioenergia $380\,\text{PJ}$, öljy $290\,\text{PJ}$, ydinenergia $230\,\text{PJ}$, vesi- ja tuulivoima $120\,\text{PJ}$, kivihiili $100\,\text{PJ}$, maakaasu $80\,\text{PJ}$; asukkaita $N = 5{,}5 \cdot 10^{6}$; $1\,\text{PJ} = 10^{15}\,\text{J}$ ja $1\,\text{GJ} = 10^{9}\,\text{J}$
 **Kysytty:** a) fossiilisten polttoaineiden osuus kokonaiskulutuksesta prosentteina; b) kokonaiskulutus asukasta kohti yksikössä $\text{GJ}$; c) fossiilisen energian vähimmäiskorvaus petajouleina, kun fossiilisten osuus jää alle kolmanneksen
-**Periaate:** Kokonaiskulutus on kaikkien lähteiden energioiden summa, ja osuus on osan suhde kokonaisuuteen. Asukasta kohti saadaan jakamalla kokonaisenergia asukasluvulla. Energia säilyy, joten korvattaessa fossiilista energiaa vesi- ja tuulivoimalla samaan käyttöön tarvittava energia ei muutu, vaan vain sen lähde.
+**Periaate:** Kokonaiskulutus on kaikkien lähteiden energioiden summa, ja osuus on osan suhde kokonaisuuteen. Asukasta kohti saadaan jakamalla kokonaisenergia asukasluvulla. Kohdassa c kokonaiskulutuksen oletetaan pysyvän samana. Energia säilyy, joten korvattaessa fossiilista energiaa sen on tultava jostakin muusta lähteestä.
 **Kaava:** $E_\text{yht} = \sum E$, osuus $= \dfrac{E_\text{fossiilinen}}{E_\text{yht}}$ ja $E_\text{asukas} = \dfrac{E_\text{yht}}{N}$; ehto c): $E_\text{fossiilinen} - E_\text{korvattu} < \dfrac{E_\text{yht}}{3}$
 **Muunnokset:** Etuliitteet: $1\,\text{PJ} = 10^{15}\,\text{J}$ ja $1\,\text{GJ} = 10^{9}\,\text{J}$, joten $1\,\text{PJ} = 10^{15} : 10^{9}\,\text{GJ} = 10^{6}\,\text{GJ}$.
 **Sijoitus:** Kokonaiskulutus on $$
@@ -252,7 +269,7 @@ b) Kulutus on noin $2{,}2 \cdot 10^{2}\,\text{GJ}$ eli $220\,\text{GJ}$ asukasta
 
 c) Fossiilista energiaa on korvattava yli $70\,\text{PJ}$ (kaksi merkitsevää numeroa kuten tiedoissa), esimerkiksi $71\,\text{PJ}$, jolloin fossiilisia jää $399\,\text{PJ}$ eli $33{,}25\,\%$ ja osuus on alle kolmanneksen.
 
-Kokonaiskulutus voi pysyä samana, koska energiaa ei synny eikä katoa: sama käyttöön tarvittava energia vain tuotetaan toisesta lähteestä, joten korvaava vesi- ja tuulivoima lisää energiaa saman verran kuin fossiilinen vähenee.
+Energian säilymislaki ei selitä, miksi kokonaiskulutus pysyy samana: se on tehtävän oletus. Laki kertoo, mitä oletuksesta seuraa: energiaa ei synny eikä katoa, joten korvattavan fossiilisen energian määrä on tuotettava toisesta lähteestä. Vesi- ja tuulivoiman on siis tuotettava yli $70\,\text{PJ}$ nykyistä enemmän eli yli $120\,\text{PJ} + 70\,\text{PJ} = 190\,\text{PJ}$.
 **Järkevyys:** Osuus on alle $100\,\%$. Takaisinlasku: $$
 \begin{aligned}
 &218\,\text{GJ} \cdot 5{,}5 \cdot 10^{6} \\

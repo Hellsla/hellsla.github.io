@@ -1,10 +1,9 @@
 """Competency coverage of a course (teacher's brief 2026-10-28, NOTES.md §9): where each competency of competencies.json is
 taught and practised, from what the activities actually ask, not from tags.
 
-  python scripts/coverage.py <COURSE>           write docs/coverage/<COURSE>.md
-  python scripts/coverage.py <COURSE> --check   exit 1 when the committed report is out of date (CI)
-  python scripts/coverage.py --all --gate [--out DIR]  CI: the reports build and the force-diagram gate holds; nothing tracked is compared or written
-  python scripts/coverage.py --all [--check]    every course with Sovella itsenäisesti tasks (a course gets its report with them)
+  python scripts/coverage.py <COURSE>           write docs/coverage/<COURSE>.md (generated, git-ignored since work queue 0h PR 2; CI builds it with --gate)
+  python scripts/coverage.py --all --gate [--out DIR]  CI: the reports build and the force-diagram gate holds; nothing is compared or written
+  python scripts/coverage.py --all      every course with Sovella itsenäisesti tasks (a course gets its report with them)
 
 Evidence is derived deterministically from each activity's form (inquiry.json, the exercise levels, the Sovella
 itsenäisesti rubric), so it cannot be claimed by tagging:
@@ -28,7 +27,7 @@ Sovella itsenäisesti is reported as thin evidence.
 Force diagrams (docs/force-diagrams.md, teacher 2026-10-29): a lesson's curriculum entry may plan the force-diagram
 skills it practises, "fbd": ["identify", "select", "error", "draw", "equations"], and its tasks say which one each
 practises ("fbd": "draw" on an inquiry activity, an exercise or an exit-ticket question). The report then has a
-section "Voimakuvio" per lesson, and --check fails when a built lesson lacks a planned skill.
+section "Voimakuvio" per lesson, and the --gate fails when a built lesson lacks a planned skill.
 """
 import json, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -162,17 +161,12 @@ if __name__ == "__main__":
     bad = 0
     for code in codes:
         out = ROOT / "docs" / "coverage" / f"{code}.md"; text = report(code)
-        if "--gate" in a:   # work queue 0h PR 1: the report builds and the force-diagram gate holds; nothing tracked is compared or written
+        if "--gate" in a:   # work queue 0h PR 1: the report builds and the force-diagram gate holds; nothing is compared or written
             print("OK   " + str(out.relative_to(ROOT)) + f" builds ({len(text)} bytes)")
             for lid, t in fbd_missing(code):
                 bad += 1; print(f"MISSING {lid}: plans the force-diagram skill \"{t}\" but no task has \"fbd\": \"{t}\" (docs/force-diagrams.md)")
             if "--out" in a:
                 d = pathlib.Path(a[a.index("--out") + 1]); d.mkdir(parents=True, exist_ok=True); (d / f"{code}.md").write_text(text)
-        elif "--check" in a:
-            ok = out.is_file() and out.read_text() == text; bad += not ok
-            print(("OK   " if ok else "STALE ") + str(out.relative_to(ROOT)) + ("" if ok else f" (python scripts/coverage.py {code})"))
-            for lid, t in fbd_missing(code):
-                bad += 1; print(f"MISSING {lid}: plans the force-diagram skill \"{t}\" but no task has \"fbd\": \"{t}\" (docs/force-diagrams.md)")
         else:
             out.parent.mkdir(parents=True, exist_ok=True); out.write_text(text); print("wrote", out.relative_to(ROOT))
     sys.exit(1 if bad else 0)
