@@ -90,6 +90,13 @@ jobs:
           { echo "### Browser checks: ${pages:-no page changed}"; sed 's/^/    /' /tmp/scope.txt
             echo "### Builds: $(tr '\n' ',' < /tmp/build-times.txt)"
             if [ -d /tmp/base-tree/fysiikkalabra/site ]; then echo "### Pages this change alters (two renders)"; python scripts/ci_scope.py --changed /tmp/base-tree/fysiikkalabra/site site | sed 's/^/    /'; fi; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: the grading page into the built site (palautus/arviointi-*.html is made from the built pages in a browser and is not committed; build.py links it by name, this adds the file to site/tyokalut/ before the artifact is taken; work queue 0h PR 2)
+        run: |
+          python -m playwright install --with-deps chromium > /tmp/playwright-install.log 2>&1 || { tail -20 /tmp/playwright-install.log; exit 1; }
+          t0=$(date +%s)
+          python scripts/palautus_tasks.py
+          ls site/tyokalut/arviointi-*.html
+          echo "### Grading page for site/tyokalut/: $(( $(date +%s) - t0 )) s" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: a pull request removes no published page without a row in docs/site-removals.tsv (work queue 20; the pages the base render has and this one lacks)
         if: github.event_name == 'pull_request'
         run: python scripts/check_site_removals.py --built /tmp/base-tree/fysiikkalabra/site site
@@ -103,13 +110,6 @@ jobs:
           n=$(git ls-files fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | wc -l)
           if [ "$n" != 0 ]; then echo "::error::$n generated files are tracked. Run scripts/generated_migrate.sh (git rm --cached; the files stay in your working folder as git-ignored caches)"; git ls-files fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | head -10; exit 1; fi
           echo "### No tracked generated files: OK" | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: the grading page into the built site (palautus/arviointi-*.html is made from the built pages in a browser and is not committed; build.py links it by name, this adds the file to site/tyokalut/ before the artifact is taken; work queue 0h PR 2)
-        run: |
-          python -m playwright install --with-deps chromium > /tmp/playwright-install.log 2>&1 || { tail -20 /tmp/playwright-install.log; exit 1; }
-          t0=$(date +%s)
-          python scripts/palautus_tasks.py
-          ls site/tyokalut/arviointi-*.html
-          echo "### Grading page for site/tyokalut/: $(( $(date +%s) - t0 )) s" | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4   # the site to open (a pull request: site-preview, 14 days) and, on main, the site ruukkilabra-deploy.yml publishes (site)
         with: { name: "${{ github.event_name == 'pull_request' && 'site-preview' || 'site' }}", path: fysiikkalabra/site, if-no-files-found: error, retention-days: 14 }
   checks-1:   # the sources, the build and the built pages
