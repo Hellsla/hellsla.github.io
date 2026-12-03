@@ -128,6 +128,18 @@ def render_chapter(page, f, url, label):
         const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
         img.removeAttribute('srcset'); img.src = c.toDataURL('image/jpeg', 0.82);
         await img.decode().catch(() => {});
+      }
+      // a raster picture inside an inline SVG figure (<image href>) is the same: 1600 px lossless otherwise
+      for (const el of document.querySelectorAll('main svg image')) {
+        const src = el.getAttribute('href') || el.getAttributeNS('http://www.w3.org/1999/xlink', 'href') || '';
+        if (!src || /\\.svg($|[?#])/i.test(src) || src.startsWith('data:image/svg')) continue;
+        const im = new Image(); im.src = new URL(src, document.baseURI).href;
+        if (!await im.decode().then(() => true, () => false) || !im.naturalWidth) continue;
+        const scale = Math.min(1, 900 / im.naturalWidth);
+        const c = document.createElement('canvas');
+        c.width = Math.round(im.naturalWidth * scale); c.height = Math.round(im.naturalHeight * scale);
+        const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height);
+        el.removeAttribute('xlink:href'); el.setAttribute('href', c.toDataURL('image/jpeg', 0.82));
       } }""")
     page.evaluate("(b) => { const h = document.querySelector('main h1'); "
                   "const q = h.closest('.intro-head')?.querySelector('blockquote') || h; q.insertAdjacentHTML('afterend', b); }", box)
