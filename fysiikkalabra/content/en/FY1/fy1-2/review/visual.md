@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 882c428784a91712
+CONTENT-HASH: e892e684e54f0198
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] theory, subsection A unit tells whether a formula can be right — large gap before the heading beside the figure row; shared layout, no lesson change.
+- none
 
 ## Checked
-- Delta: fy1-2-open-ennusta-1280-1 (Prediction 2 card, options, KaTeX), fy1-2-theory-1280-4 (the new subsection: $s = ct$, $t = cs$, m/s·s = m as formulas; figure row intact).
-- inquiry.json change: $6.68\,\text{AU}$ in the In-seconds feedback now one formula (feedback is closed text, read in source). No figures changed.
+- Delta: the only change is one feedback string in inquiry.json (the Correct option of the Voyager distance check): "15 February 2026 ... $142.6\,\text{AU}$", a single LaTeX number with unit, decimal point, same form as the neighbouring values. Feedback is closed text and appears in no capture, so I read it in the diff.
+- Captures opened: fy1-2-open-ennusta-1280-1 (Predict cards, KaTeX), fy1-2-open-tarkista-1280-3 and -4 (checks, solutions open, self-assessment). Layout intact, no clipping. No figures changed.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

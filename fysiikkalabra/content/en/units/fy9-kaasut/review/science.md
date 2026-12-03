@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: a08354d9b60cd1ad
+CONTENT-HASH: d738a2b640ce4999
 
-Delta review (work queue 11c): only the new `hints` in `sovella/tasks.json` (en), diff against origin/main. 9 tasks, 33 parts, 99 hints.
+Delta-in-full review, round 3 (en). The hash was d738a2b640ce4999 at the start and at the end. The diff since my round-2 PASS (b41b4699c462d600, commit 286318f078 to HEAD) touches only `sovella/solutions.md` (s8 b, s9 a) and `sovella/tasks.json` (the s8 b rubric `calculation` detail). answers.py, figures.py, unit.md and inquiry.json are unchanged.
 
 ## Blocking
-None.
 
 ## Polish
-1. s2 b, hint 2 (en): the task and the solution call $H$ the "heat of combustion"; the hint says "heating value". Replace "where $H$ is the heating value" with "where $H$ is the heat of combustion"; in hint 3 replace "the heating value to $\text{J/kg}$" with "the heat of combustion to $\text{J/kg}$".
-2. s2 c, hints 2–3 (en): the symbols $P_\text{out}$ and $P_\text{rec}$ are not the ones the solution uses ($P_2$ for the heat power given away, $P_\text{h}$ for the recovered heat power). Not wrong, but a student who compares with the model answer meets two names. Replace them with: hint 2 "$P_0 = P_\text{s} + P_2$, so the heat power given out is $P_2 = P_0 - P_\text{s}$"; hint 3 "$\eta_\text{tot} = \dfrac{P_\text{s} + P_\text{h}}{P_0}$".
+1. s8 b answer, gas B: "$k = 0.15\,\text{kPa/K}$, so that $T_0 = 200\,\text{K} - 200\,\text{K}$" leaves out the step $p_1/k = 30\,\text{kPa} / (0.15\,\text{kPa/K}) = 200\,\text{K}$. That step is shown for gas A just above. Consider adding "$p_1/k = 200\,\text{K}$" for B.
+2. Round-2 polish items 1–3 (the `kartta` work row, the direction of the s6 $\overline{F}_\text{p}$ arrow, the s5 b accepted range) are not part of this diff and still stand as suggestions.
 
 ## Checked
-- Every hint against its part's model, rubric, solution and answer: same laws (force balance $\Delta p\,A = mg$, $pV = nRT$ and its constant-$n$ forms, $Q = cm\Delta T$, $Q = \Delta U + W$, $W = Q_1 - Q_2$, $P_1 = P_W + P_2$, $F_{\mu 0} \le \mu_0 N$), same sign conventions, same conversions; no hint states a part's final answer.
-- Recomputed: s1 a $\Delta p = 562\,\text{kPa}$; s5 a $\Delta n = 0.129\,\text{mol}$, $M = 25.5\,\text{g/mol}$; s6 a/b/c $11.2$, $18.7$, $37.4\,\text{kPa}$; s7 c $\Delta T = 11.3\,\text{K}$; s3 c hint 3's check from one point ($5\,{}^\circ\text{C}$, $38.2\,\text{ml}$) gives $1.67\,\text{mmol}$, consistent with $1.65\,\text{mmol}$ from the slope; s4 b hint 3's $23\,\text{K}$ vs $276\,\text{K}$; s9 c the volume ratio check.
-- Values stated in hints ($T = 298.15\,\text{K}$, $104\,000\,\text{Pa}$, $0.0160\,\text{kg/mol}$, $1\,\text{h} = 3600\,\text{s}$, $\pm 0.3\,\text{ml}$, $-20 + 273.15$) match the task data; numbers with units are LaTeX with decimal points.
-- Evaluation parts (s3 d, s4 a, s5 b, s7 d–e) and the design part (s5 c): hints point at the mechanism (systematic offset leaves the slope unchanged; need for a cold reservoir; $M = \Delta m/\Delta n$ directions; $\Delta m = \dfrac{MV}{RT}\Delta p$) without dictating the conclusion; s7 c hint 3 matches the solution's "upper estimate".
-- s6 a hint 1 (zero rim force at the limit) and s6 b hint 2 ($N = F_\text{p}$ horizontal, friction carries the weight) agree with the force-diagram rubric.
-- Content hash the same at the start and the end.
+- **s8 b substitution.** The new rows are $k = 50\,\text{kPa}/200\,\text{K} = 0.25\,\text{kPa/K}$; $p_1/k = 50\,\text{kPa}/(0.25\,\text{kPa/K}) = 200\,\text{K}$; $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$; $\theta_0 = -273.15\,{}^\circ\text{C}$. I recomputed each one. They follow the stated formula $T_0 = T_1 - p_1/k$ step by step, so the solution is symbolic first and complete. Units are consistent (kPa ÷ kPa/K = K). Two rows share one source line separated by `\\`, which is still a valid `aligned` row break.
+- **s8 b, gas B.** $30/0.15 = 200\,\text{K}$, so $T_0 = 0\,\text{K}$. The result is correct, and the claim that the slope depends on $n$ while the intercept does not is unchanged and correct.
+- **s8 b rubric.** The `calculation` detail "$T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$, that is, $\theta_0 = -273\,{}^\circ\text{C}$" matches the solution. The equation $T_0 = T_1 - p_1/k$ stays in the `equation` criterion, and the slope stays in `graph_read`, so the shortened detail drops no assessed step. Points are unchanged (4 criteria, 1 each). The numeric answer $-273.15\,{}^\circ\text{C}$ ± 0.03 is unchanged.
+- **s9 a.** The split row is $W_\text{k} = 250\,000\,\text{Pa} \cdot 3.0 \cdot 10^{-3}\,\text{m}^3 = 750\,\text{J}$, and then $\Delta U = 2600\,\text{J} - 750\,\text{J} = 1850\,\text{J}$. I recomputed both. The sign convention $\Delta U = Q - W_\text{k}$ is unchanged.
+- **Consistency.** The values agree with answers.py (s8-b-kA 0.25, s8-b-kB 0.15, T0A/T0B 0.0, s8-b −273.15; s9-a-W 750, s9-a 1850).
+
+## Scores
+
+Definitions 5 · Models and conditions 5 · Causality 5 · Quantitative 5 · Simplifications 5 · Consistency 5 · Assessment 5

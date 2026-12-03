@@ -20,8 +20,8 @@
           "text": "What is the peak value of the generator's voltage? What is its rms value?",
           "hints": [
             "What makes the magnetic flux through the coil change as it rotates? When is the voltage at its greatest?",
-            "The peak value of the voltage of a rotating coil is $e_0 = NBA \\cdot 2\\pi f$, and the rms value $U$ is the direct voltage that gives the same average power.",
-            "First calculate the peak value $e_0$ from the magnetic flux density $B$, the area $A$, the number of turns $N$ and the angular frequency $2\\pi f$. For a sinusoidal voltage the rms value is the peak value divided by $\\sqrt{2}$."
+            "The peak value of the voltage of a rotating coil is $u_0 = NBA \\cdot 2\\pi f$, and the rms value $U$ is the direct voltage that gives the same average power.",
+            "First calculate the peak value $u_0$ from the magnetic flux density $B$, the area $A$, the number of turns $N$ and the angular frequency $2\\pi f$. For a sinusoidal voltage the rms value is the peak value divided by $\\sqrt{2}$."
           ],
           "answer": [
             {
@@ -46,17 +46,17 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$e_0 = NBA \\cdot 2\\pi f$ and $U = \\dfrac{e_0}{\\sqrt{2}}$"
+              "detail": "$u_0 = NBA \\cdot 2\\pi f$ and $U = \\dfrac{u_0}{\\sqrt{2}}$"
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\ne_0 &= 60 \\cdot 0.50\\,\\text{T} \\cdot 0.060\\,\\text{m}^2 \\\\\n&\\cdot 2\\pi \\cdot 50\\,\\text{Hz} \\\\\n&\\approx 565\\,\\text{V}\n\\end{aligned}\n$$ and $U \\approx 400\\,\\text{V}$"
+              "detail": "$$\n\\begin{aligned}\nu_0 &= 60 \\cdot 0.50\\,\\text{T} \\cdot 0.060\\,\\text{m}^2 \\\\\n&\\cdot 2\\pi \\cdot 50\\,\\text{Hz} \\\\\n&\\approx 570\\,\\text{V}\n\\end{aligned}\n$$ and $U \\approx 400\\,\\text{V}$"
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$e_0 \\approx 570\\,\\text{V}$ and $U \\approx 400\\,\\text{V}$ to two significant figures like $0.50\\,\\text{T}$ and $0.060\\,\\text{m}^2$"
+              "detail": "$u_0 \\approx 570\\,\\text{V}$ and $U \\approx 400\\,\\text{V}$ to two significant figures like $0.50\\,\\text{T}$ and $0.060\\,\\text{m}^2$"
             }
           ]
         },
@@ -960,7 +960,7 @@
           "text": "Read from the source the circumference of the LHC and how many turns the protons make per second. From these, calculate the speed of the protons and compare it with the speed of light. What can be concluded from the comparison and what cannot? Take into account the precision with which the figures of the source are given.",
           "hints": [
             "What information do you need to calculate the speed? Find it in the *Facts and figures* section of the CERN page.",
-            "The speed is $v = \\dfrac{s}{t}$. When the proton makes $N$ revolutions per second and the circumference is $l$, the distance travelled in a second is $s = Nl$.",
+            "The speed is $v = \\dfrac{s}{t}$. When the proton makes $N$ revolutions per second and the circumference is $\\ell$, the distance travelled in a second is $s = Nl$.",
             "Substitute the circumference in metres and the number of revolutions per second. Compare the speed with the speed of light with the quotient $\\dfrac{v}{c}$. How many significant figures do the numbers of the source have, and what can you conclude about the difference from that?"
           ],
           "answer": {

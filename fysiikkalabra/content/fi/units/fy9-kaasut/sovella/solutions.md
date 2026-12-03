@@ -95,8 +95,8 @@ $$, pienempi kuin ilman noin $1{,}2\,\text{kg/m}^3$, kuten moolimassojen suhde $
 **Kaava:** $P_0 = \dfrac{Hm}{t}$ ja $\eta_\text{s} = \dfrac{P_\text{s}}{P_0}$, joten $P_\text{s} = \dfrac{\eta_\text{s} H m}{t}$
 **Muunnokset:** $H = 50{,}0 \cdot 10^{6}\,\text{J/kg}$, $t = 1\,\text{h} = 3600\,\text{s}$ ja $36\,\% = 0{,}36$
 **Sijoitus:** $Hm = 50{,}0 \cdot 10^{6}\,\tfrac{\text{J}}{\text{kg}} \cdot 34{,}92\,\text{kg} = 1{,}746 \cdot 10^{9}\,\text{J}$, $P_0 = \dfrac{1{,}746 \cdot 10^{9}\,\text{J}}{3600\,\text{s}} = 485\,100\,\text{W}$ ja $P_\text{s} = 0{,}36 \cdot 485{,}1\,\text{kW} = 174{,}6\,\text{kW}$
-**Vastaus:** $P_\text{s} \approx 175\,\text{kW}$, kolme merkitsevää numeroa kuten massa; hyötysuhde $36\,\%$ on annettu kahdella numerolla, joten $170$–$180\,\text{kW}$ on yhtä hyvä vastaus.
-**Järkevyys:** Polttoaineteho on noin $0{,}5\,\text{MW}$, ja sähköä saadaan reilu kolmannes, kuten pienessä moottorivoimalassa. Teho riittäisi kymmenien omakotitalojen sähkönkulutukseen.
+**Vastaus:** $P_\text{s} \approx 170\,\text{kW}$, kaksi merkitsevää numeroa, koska hyötysuhde $36\,\%$ on annettu kahdella numerolla; kolmella numerolla $175\,\text{kW}$ on yhtä hyvä vastaus.
+**Järkevyys:** Polttoaineteho on noin $0{,}5\,\text{MW}$, ja sähköä saadaan reilu kolmannes, kuten pienessä moottorivoimalassa. Teho riittäisi noin sadan omakotitalon sähkönkulutukseen.
 
 ### c)
 **Annettu:** $P_0 = 485{,}1\,\text{kW}$, $P_\text{s} = 174{,}6\,\text{kW}$, lämmöstä talteen $\eta_\text{l} = 75\,\%$
@@ -351,7 +351,7 @@ Esitteen moottorilla on vain yksi lämpötila, $15\,{}^\circ\text{C}$:n meri, ei
 **Vastaus:** $\eta \approx 6{,}0\,\%$ ja $P_2 \approx 470\,\text{kW}$, kaksi merkitsevää numeroa kuten työteho $30\,\text{kW}$. Hyötysuhde on pieni, koska lämpötilaero $23\,\text{K}$ on pieni verrattuna kuuman lähteen lämpötilaan $276\,\text{K}$: mitä pienempi tämä suhde on, sitä pienempi osa lämmöstä voi muuttua työksi.
 **Järkevyys:** Energia säilyy: $$
 30\,\text{kW} + 470\,\text{kW} = 500\,\text{kW}
-$$. Kone ei riko lakeja, koska se luovuttaa lähes kaiken lämmön kylmempään. Hyötysuhde on paljon pienempi kuin voimalaitoksen noin $40\,\%$, jossa höyry on satoja asteita kuumempaa kuin lauhdutin.
+$$. Kone ei riko lakeja: se luovuttaa lähes kaiken lämmön kylmempään, ja hyötysuhde $6{,}0\,\%$ on pienempi kuin pieni lämpötilaero sallisi, sillä $23\,\text{K} : 276\,\text{K} \approx 8\,\%$. Hyötysuhde on paljon pienempi kuin voimalaitoksen noin $40\,\%$, jossa höyry on satoja asteita kuumempaa kuin lauhdutin.
 
 ### c)
 **Kysytty:** miksi lämpöpumppu voi lämmittää hyttejä merivedellä, vaikka esitteen moottori ei voi toimia
@@ -461,7 +461,7 @@ Vaakasuunnassa levy ei kiihdy, joten $N = F_\text{p}$. Painoa ja kiihdyttävää
 **Kaava:** vaakasuunnassa $N - F_\text{p} = 0$ ja pystysuunnassa $F_{\mu 0} - mg = ma$, missä $F_{\mu 0} \le \mu_0 N = \mu_0\,\Delta p\,A$, joten $\Delta p = \dfrac{m(g + a)}{\mu_0 A}$
 **Muunnokset:** Ei tarvita: a-kohdan suureet ovat perusyksiköissä.
 **Sijoitus:** $\Delta p = \dfrac{72{,}0\,\text{kg} \cdot (9{,}81 + 1{,}2)\,\text{m/s}^2}{0{,}60 \cdot 0{,}070\,69\,\text{m}^2} = \dfrac{792{,}7\,\text{N}}{0{,}042\,41\,\text{m}^2} = 18\,690\,\text{Pa}$
-**Vastaus:** $\Delta p \approx 18{,}7\,\text{kPa}$, kolme merkitsevää numeroa kuten a-kohdassa; kitkakerroin on suuntaa antava kahden numeron arvo, joten noin $19\,\text{kPa}$ on yhtä hyvä vastaus.
+**Vastaus:** $\Delta p \approx 19\,\text{kPa}$, kaksi merkitsevää numeroa, koska kitkakerroin $\mu_0 = 0{,}60$ on annettu kahdella numerolla; kolmella numerolla $18{,}7\,\text{kPa}$ on yhtä hyvä vastaus.
 **Järkevyys:** Tulos on a-kohdan tulos jaettuna kitkakertoimella: $$
 11{,}2\,\text{kPa} : 0{,}60 \approx 18{,}7\,\text{kPa}
 $$. Pystyasento vaatii enemmän, koska kitka on pienempi kuin sen aiheuttava tukivoima.
@@ -497,8 +497,8 @@ $$, $\Delta p_\text{m} = \dfrac{792{,}7\,\text{N}}{0{,}30 \cdot 0{,}070\,69\,\te
 ### a)
 **Annettu:** aineiston taulukosta ”OL3 tekniset tiedot” (arvot 16.11.2026): reaktorin lämpöteho $P_1 = 4300\,\text{MW}$ ja nettosähköteho $P_\text{s} \approx 1600\,\text{MW}$
 **Kysytty:** laitoksen hyötysuhde $\eta$
-**Periaate:** Ydinvoimalaitos on lämpövoimakone: se ottaa reaktorista lämmön $Q_1$ ja tekee työn $W$, joka saadaan generaattorista sähköenergiana. Hyötysuhde on työn osuus otetusta lämmöstä (luku *Kaasun tekemä työ ja lämpövoimakone*). Samassa ajassa $t$ on $W = P_\text{s} t$ ja $Q_1 = P_1 t$, joten hyötysuhteen voi laskea tehoista (luku *Energiantuotanto ja voimalaitosten hyötysuhde*).
-**Kaava:** $\eta = \dfrac{W}{Q_1} = \dfrac{P_\text{s} t}{P_1 t} = \dfrac{P_\text{s}}{P_1}$
+**Periaate:** Ydinvoimalaitos on lämpövoimakone: se ottaa reaktorista lämmön $Q_1$ ja tekee työn $W_\text{k}$, joka saadaan generaattorista sähköenergiana. Hyötysuhde on työn osuus otetusta lämmöstä (luku *Kaasun tekemä työ ja lämpövoimakone*). Samassa ajassa $t$ on $W_\text{k} = P_\text{s} t$ ja $Q_1 = P_1 t$, joten hyötysuhteen voi laskea tehoista (luku *Energiantuotanto ja voimalaitosten hyötysuhde*).
+**Kaava:** $\eta = \dfrac{W_\text{k}}{Q_1} = \dfrac{P_\text{s} t}{P_1 t} = \dfrac{P_\text{s}}{P_1}$
 **Muunnokset:** Ei tarvita: molemmat tehot ovat megawatteina.
 **Sijoitus:** $\eta = \dfrac{1600\,\text{MW}}{4300\,\text{MW}} = 0{,}372$
 **Vastaus:** $\eta \approx 37\,\%$. Vastauksessa on kaksi merkitsevää numeroa, koska aineisto antaa sähkötehon likiarvona ”n. $1600\,\text{MW}$” eli sadan megawatin tarkkuudella.
@@ -576,10 +576,10 @@ $$ ja $47\,\text{kJ} : 4{,}19\,\text{kJ/K} \approx 11\,\text{K}$. Noin kymmenen 
 
 ### d)
 **Kysytty:** miksi kaikkea reaktorin lämpöä ei voi muuttaa sähköenergiaksi
-**Periaate:** Lämpövoimakone ottaa kuumasta lähteestä lämmön $Q_1$, tekee työn $W$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön, ja energian säilymisen mukaan $W = Q_1 - Q_2$. Mitä pienempi lämpötilaero $T_1 - T_2$ on kuuman lähteen lämpötilaan $T_1$ nähden, sitä pienemmän osan lämmöstä kone voi muuttaa työksi (luku *Kaasun tekemä työ ja lämpövoimakone*).
+**Periaate:** Lämpövoimakone ottaa kuumasta lähteestä lämmön $Q_1$, tekee työn $W_\text{k}$ ja luovuttaa lämmön $Q_2$ kylmempään ympäristöön, ja energian säilymisen mukaan $W_\text{k} = Q_1 - Q_2$. Mitä pienempi lämpötilaero $T_1 - T_2$ on kuuman lähteen lämpötilaan $T_1$ nähden, sitä pienemmän osan lämmöstä kone voi muuttaa työksi (luku *Kaasun tekemä työ ja lämpövoimakone*).
 **Mallivastaus:** Ydinvoimalaitos on lämpövoimakone. Reaktorin lämmöllä tehdään höyryä, jonka lämpötila on aineiston mukaan (16.11.2026) $290\,{}^\circ\text{C}$. Höyry tekee työtä turbiinissa, ja generaattori muuttaa työn sähköenergiaksi. Höyry tekee työtä vain, kun se laajenee turbiinin läpi kohti pienempää painetta ja lämpötilaa. Siksi turbiinin jälkeen höyryn on luovutettava lämpöä kylmempään: lauhduttimessa lämpö $Q_2$ siirtyy meriveteen, jonka lämpötila on noin $10\,{}^\circ\text{C}$.
 
-Lämpö siirtyy itsestään vain kuumemmasta kylmempään, eikä lämpöä $Q_2$ voi palauttaa kuumaan höyryyn tekemättä työtä. Työksi saadaan siis enintään $W = Q_1 - Q_2$, ja $Q_2$ on aina suurempi kuin nolla. Kitkan ja muiden häviöiden poistaminen ei muuta tätä, sillä $Q_2$ ei ole häviö vaan koneen toiminnan ehto.
+Lämpö siirtyy itsestään vain kuumemmasta kylmempään, eikä lämpöä $Q_2$ voi palauttaa kuumaan höyryyn tekemättä työtä. Työksi saadaan siis enintään $W_\text{k} = Q_1 - Q_2$, ja $Q_2$ on aina suurempi kuin nolla. Kitkan ja muiden häviöiden poistaminen ei muuta tätä, sillä $Q_2$ ei ole häviö vaan koneen toiminnan ehto.
 
 Lämpötilat kertovat, miksi $Q_2$ on suuri. Kelvineinä höyry on $T_1 = (290 + 273)\,\text{K} = 563\,\text{K}$ ja merivesi $T_2 \approx 283\,\text{K}$. Lämpötilaero $280\,\text{K}$ on vain noin puolet kuuman lähteen lämpötilasta, joten suuri osa lämmöstä on luovutettava mereen.
 
@@ -611,38 +611,38 @@ Jos lämpö otettaisiin talteen kuumempana, höyry pitäisi ottaa turbiinista ai
 ## fy9-kaasut-s8
 
 ### a)
-**Annettu:** kaasun A mittauspisteet $(200\,\text{K};\ 50\,\text{kPa})$ ja $(400\,\text{K};\ 100\,\text{kPa})$, astian tilavuus $V = 2{,}0\,\textsf{l}$, ideaalikaasu; $R = 8{,}31\,\text{J/(mol K)}$
-**Kysytty:** kaasun A ainemäärä $n_\text{A}$
-**Periaate:** Ideaalikaasun tila toteuttaa tilanyhtälön $pV = nRT$ (luku *Ideaalikaasun tilanyhtälö*). Astia on suljettu ja jäykkä, joten ainemäärä $n$ ja tilavuus $V$ pysyvät vakioina. Siksi kuvaajan jokainen piste antaa saman ainemäärän.
-**Kuvaajan lukeminen:** Kaasun A suoralta luetaan kaksi kaukana toisistaan olevaa pistettä: $(200\,\text{K};\ 50\,\text{kPa})$ ja $(400\,\text{K};\ 100\,\text{kPa})$. Lasketaan toisen pisteen avulla, ja ensimmäinen toimii tarkistuksena.
-**Kaava:** $pV = nRT$, joten $n = \dfrac{pV}{RT}$
-**Muunnokset:** $V = 2{,}0\,\textsf{l} = 2{,}0 \cdot 10^{-3}\,\text{m}^3$ ja $p = 100\,\text{kPa} = 100\,000\,\text{Pa}$. Lämpötila on jo kelvineinä.
-**Sijoitus:** $$
-\begin{aligned}
-n_\text{A} &= \dfrac{pV}{RT} \\
-&= \dfrac{100\,000\,\text{Pa} \cdot 2{,}0 \cdot 10^{-3}\,\text{m}^3}{8{,}31\,\text{J/(mol K)} \cdot 400\,\text{K}} \\
-&= \dfrac{200\,\text{J}}{3324\,\text{J/mol}} \\
-&= 0{,}0602\,\text{mol}
-\end{aligned}
-$$
-**Vastaus:** $n_\text{A} \approx 0{,}060\,\text{mol}$. Vastauksessa on kaksi merkitsevää numeroa, kuten tilavuudessa ja kuvaajasta luetuissa arvoissa.
-**Järkevyys:** Ensimmäinen piste antaa saman tuloksen: $\dfrac{50\,000\,\text{Pa} \cdot 2{,}0 \cdot 10^{-3}\,\text{m}^3}{8{,}31\,\text{J/(mol K)} \cdot 200\,\text{K}} = 0{,}0602\,\text{mol}$. Yksikkö on oikea, sillä $\text{Pa} \cdot \text{m}^3 = \text{J}$. Suuruusluokka: $2{,}0\,\textsf{l}$ ilmaa on noin $0{,}08\,\text{mol}$ huoneenlämpötilassa ja ilmanpaineessa, joten pieni määrä kaasua sopii.
-
-### b)
-**Annettu:** samat astiat, $V = 2{,}0\,\textsf{l}$; samassa lämpötilassa $T = 400\,\text{K}$ kaasun A paine on $100\,\text{kPa}$ ja kaasun B paine $60\,\text{kPa}$ (kuvaajasta)
-**Kysytty:** kuinka monta prosenttia pienempi $n_\text{B}$ on kuin $n_\text{A}$
-**Periaate:** Tilanyhtälöstä $n = \dfrac{pV}{RT}$ (luku *Ideaalikaasun tilanyhtälö*). Kun tilavuus ja lämpötila ovat samat, ainemäärä on suoraan verrannollinen paineeseen. Vertailu on siis tehtävä samassa lämpötilassa.
+**Annettu:** samanlaiset jäykät astiat, tilavuus $V = 2{,}0\,\textsf{l}$ kummassakin; samassa lämpötilassa $T = 400\,\text{K}$ kaasun A paine on $100\,\text{kPa}$ ja kaasun B paine $60\,\text{kPa}$ (kuvaajasta)
+**Kysytty:** kaasun B ainemäärä prosentteina kaasun A ainemäärästä, $\dfrac{n_\text{B}}{n_\text{A}} \cdot 100\,\%$
+**Periaate:** Ideaalikaasun tila toteuttaa tilanyhtälön $pV = nRT$ (luku *Ideaalikaasun tilanyhtälö*). Kun tilavuus ja lämpötila ovat samat, ainemäärä on suoraan verrannollinen paineeseen. Vertailu on siis tehtävä samassa lämpötilassa.
 **Kuvaajan lukeminen:** Lämpötilassa $400\,\text{K}$ kaasun A paine on $100\,\text{kPa}$ ja kaasun B paine $60\,\text{kPa}$.
-**Kaava:** $\dfrac{n_\text{B}}{n_\text{A}} = \dfrac{p_\text{B}V/(RT)}{p_\text{A}V/(RT)} = \dfrac{p_\text{B}}{p_\text{A}}$ ja $\dfrac{n_\text{A} - n_\text{B}}{n_\text{A}} = 1 - \dfrac{n_\text{B}}{n_\text{A}}$
-**Muunnokset:** Ei tarvita: paineet ovat samassa yksikössä, ja suhde on yksikötön.
+**Kaava:** $\dfrac{n_\text{B}}{n_\text{A}} = \dfrac{p_\text{B}V/(RT)}{p_\text{A}V/(RT)} = \dfrac{p_\text{B}}{p_\text{A}}$
+**Muunnokset:** Ei tarvita: paineet ovat samassa yksikössä, ja suhde on yksikötön. Prosentteina $0{,}60 = 60\,\%$.
 **Sijoitus:** $$
 \begin{aligned}
 \dfrac{n_\text{B}}{n_\text{A}} &= \dfrac{60\,\text{kPa}}{100\,\text{kPa}} \\
-&= 0{,}60
+&= 0{,}60 \\
+&= 60\,\%
 \end{aligned}
-$$ ja $1 - 0{,}60 = 0{,}40$. Ainemäärä on $n_\text{B} = 0{,}60 \cdot 0{,}0602\,\text{mol} = 0{,}0361\,\text{mol}$.
-**Vastaus:** Kaasun B ainemäärä on $40\,\%$ pienempi kuin kaasun A, $n_\text{B} \approx 0{,}036\,\text{mol}$. Samoilla tilavuudella ja lämpötilalla pienempi paine tarkoittaa, että astiassa on vähemmän hiukkasia.
-**Järkevyys:** Toisessa lämpötilassa saadaan sama suhde: $\dfrac{30\,\text{kPa}}{50\,\text{kPa}} = 0{,}60$ lämpötilassa $200\,\text{K}$. Suhde ei riipu lämpötilasta, koska kumpikin paine kasvaa samassa suhteessa. Kaasun B suora on kuvaajassa kaasun A suoraa alempana, mikä sopii pienempään ainemäärään.
+$$
+**Vastaus:** Kaasun B ainemäärä on noin $60\,\%$ kaasun A ainemäärästä, eli $40\,\%$ pienempi. Vastauksessa on kaksi merkitsevää numeroa, kuten kuvaajasta luetuissa arvoissa. Samoilla tilavuudella ja lämpötilalla pienempi paine tarkoittaa, että astiassa on vähemmän hiukkasia.
+**Järkevyys:** Toisessa lämpötilassa saadaan sama suhde: $\dfrac{30\,\text{kPa}}{50\,\text{kPa}} = 0{,}60$ lämpötilassa $200\,\text{K}$. Suhde ei riipu lämpötilasta, koska kumpikin paine kasvaa samassa suhteessa. Tarkistus ainemäärillä: $n_\text{A} = \dfrac{100\,000\,\text{Pa} \cdot 2{,}0 \cdot 10^{-3}\,\text{m}^3}{8{,}31\,\text{J/(mol K)} \cdot 400\,\text{K}} = 0{,}0602\,\text{mol}$ ja $n_\text{B} = 0{,}0361\,\text{mol}$, joten $0{,}0361 : 0{,}0602 = 0{,}60$. Kaasun B suora on kuvaajassa kaasun A suoraa alempana, mikä sopii pienempään ainemäärään.
+
+### b)
+**Annettu:** kaasun A pisteet $(200\,\text{K};\ 50\,\text{kPa})$ ja $(400\,\text{K};\ 100\,\text{kPa})$; kaasun B pisteet $(200\,\text{K};\ 30\,\text{kPa})$ ja $(400\,\text{K};\ 60\,\text{kPa})$; astiat ovat jäykkiä, joten tilavuus ja ainemäärä ovat vakioita
+**Kysytty:** lämpötila $\theta_0$ celsiusasteina, jossa kaasun A paine olisi nolla suoran jatkeen mukaan, ja miksi kaasun B suora päätyy samaan pisteeseen
+**Periaate:** Tilanyhtälöstä $p = \dfrac{nR}{V}\,T$, joten vakiotilavuudessa paine on suoraan verrannollinen kelvinlämpötilaan ja suora kulkee origon kautta (luku *Absoluuttisen nollapisteen määrittäminen*). Jatke on mallin ennuste: todellinen kaasu tiivistyy nesteeksi ennen sitä.
+**Kuvaajan lukeminen:** Kaasun A suoralta luetaan pisteet $(200\,\text{K};\ 50\,\text{kPa})$ ja $(400\,\text{K};\ 100\,\text{kPa})$; ne ovat ruudukon viivojen risteyksissä.
+**Kaava:** Kulmakerroin $k = \dfrac{p_2 - p_1}{T_2 - T_1}$ ja suora $p = p_1 + k\,(T - T_1)$. Kun $p = 0$, niin $T_0 = T_1 - \dfrac{p_1}{k}$ ja $\theta_0 = T_0 - 273{,}15\,\text{K}$ celsiusasteina.
+**Muunnokset:** Kulmakerroin $\text{kPa/K}$ riittää, koska $p_1$ ja $k$ ovat samassa paineyksikössä; lopuksi kelvinit celsiusasteiksi: $\theta = T - 273{,}15$.
+**Sijoitus:** $$
+\begin{aligned}
+k &= \dfrac{100\,\text{kPa} - 50\,\text{kPa}}{400\,\text{K} - 200\,\text{K}} \\ &= 0{,}25\,\text{kPa/K} \\
+\dfrac{p_1}{k} &= \dfrac{50\,\text{kPa}}{0{,}25\,\text{kPa/K}} = 200\,\text{K} \\ T_0 &= 200\,\text{K} - 200\,\text{K} = 0\,\text{K} \\
+\theta_0 &= 0 - 273{,}15 = -273{,}15\,{}^\circ\text{C}
+\end{aligned}
+$$
+**Vastaus:** $\theta_0 \approx -273\,{}^\circ\text{C}$. Kaasun B suora on samanlainen: $k = 0{,}15\,\text{kPa/K}$, jolloin $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$. Ainemäärä vaikuttaa vain kulmakertoimeen $\dfrac{nR}{V}$, ei siihen, missä suora leikkaa lämpötila-akselin, joten kaikki suorat päätyvät samaan pisteeseen, absoluuttiseen nollapisteeseen.
+**Järkevyys:** Tulos on absoluuttinen nollapiste $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$, eli yhteneväinen sen kanssa, mitä tilanyhtälö ennustaa. Jatke ulottuu yhtä kauas kuin koko mittausväli ($200\,\text{K}$ mittauspisteistä nollaan), joten kyse on ennusteesta, ei mittauksesta.
 
 ### c)
 **Annettu:** kaasun A piste $(400\,\text{K};\ 100\,\text{kPa})$, uusi lämpötila $\theta_2 = -20\,{}^\circ\text{C}$; tilavuus ja ainemäärä eivät muutu
@@ -657,45 +657,36 @@ p_2 &= 100\,\text{kPa} \cdot \dfrac{253{,}15\,\text{K}}{400\,\text{K}} \\
 \end{aligned}
 $$
 **Vastaus:** $p_2 \approx 63\,\text{kPa}$. Vastauksessa on kaksi merkitsevää numeroa, kuten kuvaajasta luetuissa arvoissa.
-**Järkevyys:** Lämpötila $253\,\text{K}$ on kuvaajan pisteiden $200\,\text{K}$ ja $400\,\text{K}$ välissä, joten paineen on oltava pisteiden $50\,\text{kPa}$ ja $100\,\text{kPa}$ välissä. Tarkistus tilanyhtälöllä: $$
-\begin{aligned}
-n_\text{A}RT_2 &= 0{,}0602\,\text{mol} \\
-&\cdot 8{,}31\,\text{J/(mol K)} \\
-&\cdot 253{,}15\,\text{K} \\
-&= 126{,}6\,\text{J} \\
-p_2 &= \dfrac{n_\text{A}RT_2}{V} \\
-&= \dfrac{126{,}6\,\text{J}}{2{,}0 \cdot 10^{-3}\,\text{m}^3} \\
-&= 63\,\text{kPa}
-\end{aligned}
-$$
+**Järkevyys:** Lämpötila $253\,\text{K}$ on kuvaajan pisteiden $200\,\text{K}$ ja $400\,\text{K}$ välissä, joten paineen on oltava pisteiden $50\,\text{kPa}$ ja $100\,\text{kPa}$ välissä. Tarkistus b-kohdan kulmakertoimella: $p_2 = 0{,}25\,\text{kPa/K} \cdot 253{,}15\,\text{K} = 63\,\text{kPa}$.
 
 ### Yleisiä virheitä
-- a-kohdassa tilavuutta ei muuteta kuutiometreiksi ($2{,}0\,\textsf{l}$ sijoitetaan lukuna $2{,}0$) tai painetta ei muuteta pascaleiksi, jolloin ainemääräksi tulee väärä kymmenpotenssi.
-- b-kohdassa kaasujen painetta verrataan eri lämpötiloissa, esimerkiksi kaasun A painetta lämpötilassa $400\,\text{K}$ kaasun B paineeseen lämpötilassa $200\,\text{K}$.
-- b-kohdassa vastataan $60\,\%$, joka on suhde $n_\text{B}/n_\text{A}$, vaikka kysytään, kuinka paljon pienempi ainemäärä on.
+- a-kohdassa kaasujen painetta verrataan eri lämpötiloissa, esimerkiksi kaasun A painetta lämpötilassa $400\,\text{K}$ kaasun B paineeseen lämpötilassa $200\,\text{K}$.
+- a-kohdassa vastataan $40\,\%$, joka on ero, vaikka kysytään, kuinka monta prosenttia $n_\text{B}$ on $n_\text{A}$:sta.
+- b-kohdassa suora jatketaan celsiusasteikon nollaan eikä absoluuttiseen nollapisteeseen, tai lukuun $0$ ei muuteta celsiusasteiksi, jolloin vastaukseksi tulee $0\,{}^\circ\text{C}$.
 - c-kohdassa lämpötilaksi sijoitetaan $-20$ ilman muunnosta kelvineiksi, tai paine lasketaan verrannolla celsiusasteista.
 
 ### Hyväksytään myös
-- a-kohdassa ainemäärän voi laskea suoran kulmakertoimesta: $\dfrac{p}{T} = 0{,}25\,\text{kPa/K}$ ja $n = \dfrac{V}{R} \cdot \dfrac{p}{T}$.
-- c-kohdassa paineen voi laskea tilanyhtälöllä $p = \dfrac{nRT}{V}$ a-kohdan ainemäärästä.
+- b-kohdassa nollakohdan voi päätellä suoran verrannollisuudesta: $\dfrac{p}{T} = 0{,}25\,\text{kPa/K}$ on vakio, joten $p = 0$, kun $T = 0\,\text{K}$.
+- c-kohdassa paineen voi laskea tilanyhtälöllä $p = \dfrac{nRT}{V}$, kun $n = 0{,}0602\,\text{mol}$.
 
 ## fy9-kaasut-s9
 
 ### a)
-**Annettu:** kuvaajasta paine $p = 250\,\text{kPa}$ vakiona, tilavuus kasvaa arvosta $V_1 = 1{,}0\,\textsf{l}$ arvoon $V_2 = 4{,}0\,\textsf{l}$
-**Kysytty:** kaasun tekemä työ $W$
-**Periaate:** Kun paine pysyy vakiona, kaasun tekemä työ on paine kertaa tilavuuden muutos (luku *Kaasun tekemä työ ja lämpövoimakone*). Kuvaajassa tämä on janan ja $V$-akselin väliin jäävän suorakulmion ala.
+**Annettu:** kaasu saa lämpöä $Q = 2{,}60\,\text{kJ}$; kuvaajasta paine $p = 250\,\text{kPa}$ vakiona, tilavuus kasvaa arvosta $V_1 = 1{,}0\,\textsf{l}$ arvoon $V_2 = 4{,}0\,\textsf{l}$
+**Kysytty:** sisäenergian muutos $\Delta U$
+**Periaate:** Energian säilyminen: kaasun sisäenergian muutos on kaasuun lämpönä siirtynyt energia miinus kaasun tekemä työ, $\Delta U = Q - W_\text{k}$ (luku *Sisäenergia, lämpömäärä ja energian säilyminen*). Kun paine pysyy vakiona, kaasun tekemä työ on $W_\text{k} = p\,\Delta V$ (luku *Kaasun tekemä työ ja lämpövoimakone*); kuvaajassa se on janan ja $V$-akselin väliin jäävän suorakulmion ala.
 **Kuvaajan lukeminen:** Kuvaaja on vaakasuora jana korkeudella $250\,\text{kPa}$. Sen päätepisteet ovat $V = 1{,}0\,\textsf{l}$ ja $V = 4{,}0\,\textsf{l}$.
-**Kaava:** $W = p\,\Delta V = p\,(V_2 - V_1)$
-**Muunnokset:** $\Delta V = 4{,}0\,\textsf{l} - 1{,}0\,\textsf{l} = 3{,}0\,\textsf{l} = 3{,}0 \cdot 10^{-3}\,\text{m}^3$ ja $p = 250\,000\,\text{Pa}$; myös $1\,\text{kPa} \cdot 1\,\textsf{l} = 1\,\text{J}$.
+**Kaava:** $W_\text{k} = p\,(V_2 - V_1)$ ja $\Delta U = Q - W_\text{k}$
+**Muunnokset:** $\Delta V = 4{,}0\,\textsf{l} - 1{,}0\,\textsf{l} = 3{,}0\,\textsf{l} = 3{,}0 \cdot 10^{-3}\,\text{m}^3$, $p = 250\,000\,\text{Pa}$ ja $Q = 2{,}60\,\text{kJ} = 2600\,\text{J}$.
 **Sijoitus:** $$
 \begin{aligned}
-W &= 250\,000\,\text{Pa} \cdot 3{,}0 \cdot 10^{-3}\,\text{m}^3 \\
-&= 750\,\text{J}
+W_\text{k} &= 250\,000\,\text{Pa} \cdot 3{,}0 \cdot 10^{-3}\,\text{m}^3 \\ &= 750\,\text{J} \\
+\Delta U &= 2600\,\text{J} - 750\,\text{J} \\
+&= 1850\,\text{J}
 \end{aligned}
 $$
-**Vastaus:** $W \approx 750\,\text{J}$ eli $7{,}5 \cdot 10^{2}\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa, kuten kuvaajasta luetuissa arvoissa. Työ on positiivinen, koska kaasu laajenee ja työntää mäntää.
-**Järkevyys:** Yksikkö on oikea, sillä $\text{Pa} \cdot \text{m}^3 = \text{N} \cdot \text{m} = \text{J}$. Suorakulmion korkeus on $250$ ja leveys $3{,}0$ yksikköä ($\text{kPa}$ ja $\textsf{l}$), ja $250 \cdot 3{,}0 = 750$.
+**Vastaus:** $\Delta U \approx 1{,}85\,\text{kJ}$. Vähennyslaskussa desimaalien määrä ratkaisee: $Q = 2{,}60\,\text{kJ}$ ja $W_\text{k} = 0{,}75\,\text{kJ}$ on annettu sadasosakilojoulen tarkkuudella, joten tulos on $1{,}85\,\text{kJ}$. Sisäenergia kasvaa.
+**Järkevyys:** Yksikkö on oikea, sillä $\text{Pa} \cdot \text{m}^3 = \text{N} \cdot \text{m} = \text{J}$. Työ $750\,\text{J}$ on alle kolmannes lämmöstä $2600\,\text{J}$, ja loput noin $71\,\%$ lämmöstä kasvattaa sisäenergiaa, mikä sopii kaasun lämpenemiseen (c-kohta).
 
 ### b)
 **Annettu:** alkutila $p = 250\,\text{kPa}$, $V_1 = 1{,}0\,\textsf{l}$ ja $\theta_1 = 20\,{}^\circ\text{C}$; ideaalikaasu, $R = 8{,}31\,\text{J/(mol K)}$
@@ -727,19 +718,21 @@ T_2 &= \dfrac{250\,000\,\text{Pa} \cdot 4{,}0 \cdot 10^{-3}\,\text{m}^3}{0{,}102
 \end{aligned}
 $$
 **Vastaus:** $T_2 \approx 1{,}2 \cdot 10^{3}\,\text{K}$ eli noin $900\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, kuten tilavuuksissa $1{,}0\,\textsf{l}$ ja $4{,}0\,\textsf{l}$. Välitulos $1173\,\text{K}$ on pyöristämätön.
-**Järkevyys:** Tilavuus nelinkertaistuu vakiopaineessa, joten kelvinlämpötilankin on nelinkertaistuttava: $T_2 = T_1 \dfrac{V_2}{V_1} = 293{,}15\,\text{K} \cdot 4{,}0 = 1173\,\text{K}$. Kaasun lämpötila nousee noin $880\,\text{K}$.
+**Järkevyys:** Tilavuus nelinkertaistuu vakiopaineessa, joten kelvinlämpötilankin on nelinkertaistuttava: $T_2 = T_1 \dfrac{V_2}{V_1} = 293{,}15\,\text{K} \cdot 4{,}0 = 1173\,\text{K}$. Kaasun lämpötila nousee noin $880\,\text{K}$. Noin $900\,{}^\circ\text{C}$ on korkea lämpötila, joten tilanne vaatisi esimerkiksi uunissa lämmitettävän metallisylinterin; tehtävä on idealisoitu kuvaajatehtävä.
 
 ### d)
-**Kysytty:** onko lämpö $Q$ suurempi, yhtä suuri vai pienempi kuin työ $W$
-**Periaate:** Energian säilyminen: kaasun sisäenergian muutos on kaasuun lämpönä siirtynyt energia miinus kaasun tekemä työ, $\Delta U = Q - W$, joten $Q = \Delta U + W$ (luku *Sisäenergia, lämpömäärä ja energian säilyminen*). Ideaalikaasun sisäenergia kasvaa, kun lämpötila nousee.
-**Mallivastaus:** Kaasun lämpötila nousee arvosta $293\,\text{K}$ arvoon $1{,}2 \cdot 10^{3}\,\text{K}$, joten sen hiukkasten keskimääräinen liike-energia ja sisäenergia kasvavat: $\Delta U > 0$. Energian säilymisen mukaan $Q = \Delta U + W$. Kaasun saama lämpö riittää sekä työhön $750\,\text{J}$ että sisäenergian kasvuun. Siksi $Q$ on suurempi kuin $W$. Jos lämpötila pysyisi vakiona, olisi $\Delta U = 0$ ja $Q = W$, mutta tässä lämpötila nousee.
+**Kysytty:** miksi lämpö $Q$ on suurempi kuin kaasun tekemä työ $W_\text{k}$
+**Periaate:** Energian säilyminen: kaasun sisäenergian muutos on kaasuun lämpönä siirtynyt energia miinus kaasun tekemä työ, $\Delta U = Q - W_\text{k}$, joten $Q = \Delta U + W_\text{k}$ (luku *Sisäenergia, lämpömäärä ja energian säilyminen*). Ideaalikaasun sisäenergia kasvaa, kun lämpötila nousee.
+**Mallivastaus:** Kaasun lämpötila nousee arvosta $293\,\text{K}$ arvoon $1{,}2 \cdot 10^{3}\,\text{K}$, joten sen hiukkasten keskimääräinen liike-energia ja sisäenergia kasvavat: $\Delta U > 0$. Energian säilymisen mukaan $Q = \Delta U + W_\text{k}$. Kaasun saama lämpö $2{,}60\,\text{kJ}$ riittää sekä työhön $750\,\text{J}$ että sisäenergian kasvuun $1{,}85\,\text{kJ}$. Siksi $Q$ on suurempi kuin $W_\text{k}$. Jos lämpötila pysyisi vakiona, olisi $\Delta U = 0$ ja $Q = W_\text{k}$, mutta tässä lämpötila nousee.
 
 ### Yleisiä virheitä
-- a-kohdassa työksi lasketaan $pV_2 = 1000\,\text{J}$ tai $pV_1$, vaikka työ on paine kertaa tilavuuden muutos $p\,\Delta V$.
+- a-kohdassa $W_\text{k}$ jätetään vähentämättä ja $\Delta U$ vastataan samaksi kuin $Q$, tai työ lasketaan väärin tulona $pV_2 = 1000\,\text{J}$ tilavuuden muutoksen $p\,\Delta V$ sijasta.
+- a-kohdassa työ lasketaan yhteen lämmön kanssa, $\Delta U = Q + W_\text{k} = 3350\,\text{J}$, vaikka kaasu tekee työn itse.
 - b-kohdassa lämpötilaksi sijoitetaan $20$ eikä $293\,\text{K}$, tai litrat jätetään muuttamatta kuutiometreiksi.
 - c-kohdassa lämpötilaa ei muuteta celsiusasteista kelvineiksi tai vastataan, että lämpötila nelinkertaistuu celsiusasteina ($80\,{}^\circ\text{C}$).
-- d-kohdassa vastataan $Q = W$ ajattelematta, että kaasun lämpötila ja sisäenergia kasvavat.
+- d-kohdassa vastataan $Q = W_\text{k}$ ajattelematta, että kaasun lämpötila ja sisäenergia kasvavat.
 
 ### Hyväksytään myös
+- a-kohdassa lopputuloksen voi ilmoittaa jouleina tai kilojouleina: $1850\,\text{J} = 1{,}85\,\text{kJ}$.
 - c-kohdassa lämpötilan voi laskea suoraan vakiopaineen lausekkeesta $\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}$ ilman ainemäärää.
 - c-kohdassa lämpötilan voi ilmoittaa celsiusasteina: $T_2 - 273{,}15 \approx 900\,{}^\circ\text{C}$.

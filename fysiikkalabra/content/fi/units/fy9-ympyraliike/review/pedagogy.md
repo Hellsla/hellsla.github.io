@@ -1,18 +1,29 @@
 VERDICT: PASS
-CONTENT-HASH: 8a4e6da4539fdb91
-
-Delta review of the new hints (35 parts, 3 hints each, fi). The ladder works: hint 1 asks a guiding question, hint 2 gives the relation or representation, hint 3 gives a step that still leaves work. No hint states a final answer. Evaluation and design parts guide reasoning without dictating the conclusion.
+CONTENT-HASH: 6d84a81361abe9e8
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-1. Ring task (astronaut weight), hint 2: gives both N = m v^2/r and N = mg, which are rubric points. Keep only N = m v^2/r in hint 2 and move "N = mg" to hint 3 as a question: "What must N equal for the floor to press as hard as the ground?"
-2. Geostationary evaluation part, hint 3: "how many times farther than 830 km" (about 43) hands over the distance criterion. Ask instead: "Compare the two distances. How much larger is one?"
-3. Lab report critique part, hint 3: "How many measurements did the report make?" and "how many digits are sensible" name the rubric's error sources. Rephrase as "What else limits how reliable one reading is?"
-4. Linearisation graph part (graph, 4 points), hint 3: writes T = 10T/10, which uses T twice. Use "T = t_10 / 10" (t_10 = time of ten rounds).
-5. Trailer part d, hint 3: the closing "what should the hitch do if the tongue weight went below zero" is out of order. Move it to hint 2 or drop it.
-6. fi-easy: the hints are shorter and keep the same physics. "Normaalikiihtyvyys" and "momentti" in hints are explained elsewhere in the unit. Check that "varsi" is glossed once, as in hint 2 of part a.
+- Ydinajatus-osan lopussa Pohdinnan vastaus (r ≈ 42 200 km, v ≈ 3,07 km/s) on heti luettavissa, vaikka opettajan ohje on antaa se vasta Tutki-vaiheen jälkeen. Teksti on teoriatiivistelmässä, joten tämä on ohjeen ja sivun järjestyksen ristiriita, ei opiskelijan virhe. Harkitse vastauksen siirtämistä Pysähdy-laatikon taakse.
+- Tunti on tiukka: 75 min sisältää pohdinnan, lähtötestin, kaksi Tutki-tehtävää, teorian, Sovella-minimin, Tarkista ja exit ticketin. Yhdeksän pitkää tehtävää (142 p) on selvästi kotityötä. Intro voisi sanoa suoraan, että kaikkia ei tehdä kerralla.
+- Tehtävä 7 (NASA-sivu) vaatii ulkoisen sivun luvut. Anna vaihtoehtoiset arvot mallivastauksessa, jos sivu muuttuu.
+- Tehtävä 4 (pyörivä asema) on kolme sanallista kohtaa ilman laskua. Yksi lyhyt arvio kierrosajasta (b) on ainoa määrällinen kohta. Kaksi sanallista osaa putkeen on raskasta heikommille.
+- Sääsatelliitti-tehtävän d-kohdassa geostationaarisen radan rajoite voisi viitata Pohdintaan.
 
 ## Checked
-fi, fi-easy and en each have three hints per written part. Ladder order, no answer disclosure, and the same physics in the three languages were checked on the fi text and the fi-easy opening hints. I did not read the en text in full.
+- Polku: lähtötesti (6 kysymystä, yksi per FY5-luku), Tutki, teoria, Sovella, Tarkista, exit ticket ja pitkät tehtävät etenevät loogisesti. Opettajan diagnostiikkaohje (kysymykset 4 ja 6) on käyttökelpoinen.
+- Tutki: valinta "miksi käyrä laskee" ennen laskentaa. Uudet vaihtoehdot ovat virhekäsityksiin perustuvia (ilmanvastus, gravitaatio loppuu, syy ja seuraus kääntyen), ja palaute korjaa virhekäsityksen eikä toista vastausta. Numeerisissa vihjeet ovat porrastettuja, ja virhearvoilla on oma palaute (s, tuhannet, säde kehän sijaan).
+- Teoria: jokainen rivi alkaa voimakuviosta, Pysähdy- ja Johda-laatikot ovat paikallaan. Muutos "pätee joka hetki, esim. pystysuorassa ympyrässä" ja g:n yksikkö ovat täsmällisiä. Yleisissä virheissä on keskipakoisvoima, r = R + h ja painottomuus.
+- Sovella: tehtävät ovat vieraissa, aidoissa tilanteissa (traileri, kyltti, vuoristorata, ISS, sääsatelliitti), useita osia nousevalla vaativuudella, eikä otsikko nimeä kaavaa. Mukana on kuvaaja-/linearisointitehtävä, raportin arviointi ja koesuunnittelu, aineistotehtävä ja kaksi kuvallista tehtävää. Vaihtelu on hyvää. Voimakuvio vaaditaan ennen laskua, ja pisteytys noudattaa YO-jakoa.
+- Kaavat ja termit ovat suomeksi (keskeisvoima, normaalikiihtyvyys, ratanopeus).
+- Kaikissa tehtävissä on mallivastaukset, yleiset virheet ja hyväksytyt vaihtoehdot. practice.py check on OK.
+- Saavutettavuus ja puhelinkäyttö: en avannut kaappauksia. Arvio perustuu pakettiin.
+
+## Scores
+- Oppimispolku: 5/5
+- Aktiviteettien sopivuus: 5/5
+- Palaute ja virhekäsitykset: 5/5
+- Sovella-tehtävien itsenäisyys: 5/5
+- Työmäärä ja aikataulu: 4/5
+- Kieli: 5/5
