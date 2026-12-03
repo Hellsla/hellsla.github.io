@@ -244,7 +244,7 @@ At the time $2.0\,\text{h}$ it gives $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Substitution:** b) At the start $R_0 = 283$ and at $t = 320\,\text{s}$ $R = 64$. The ratio is $\tfrac{283}{64} = 4.42$, that is, slightly over two half-lives ($2^2 = 4$), and $64$ is about $23\,\%$ of $283$. Thus $T_{1/2} = \dfrac{320\,\text{s} \cdot 0.69315}{\ln 4.42} = \dfrac{221.8\,\text{s}}{1.4865} = 149.2\,\text{s}$
 
-**Answer:** $149\,\text{s}$, that is, about $150\,\text{s}$. The accuracy of an estimate from two points is about $\pm 8\,\%$: the scatter of the net count $64$ is about $\sqrt{64} = 8$, that is, relatively $\tfrac{8}{64} \approx 13\,\%$, and its effect on the half-life is this divided by $\ln 4.42 \approx 1.5$.
+**Answer:** $149\,\text{s}$, that is, about $150\,\text{s}$. The accuracy of an estimate from two points is about $\pm 8\,\%$: the scatter of the measured count $72$ is about $\sqrt{72} \approx 8.5$, that is, relative to the net count $\tfrac{8.5}{64} \approx 13\,\%$, and its effect on the half-life is this divided by $\ln 4.42 \approx 1.5$.
 
 **Reasonableness:** Half of the initial value is $\tfrac{283}{2} = 141.5$. In the table the net pulse count is $170$ at $120\,\text{s}$ and $135$ at $160\,\text{s}$, so the halving happens at about $150\,\text{s}$. This fits the result. The points are not exactly on the curve, because the pulse counts vary at random.
 
@@ -405,7 +405,7 @@ $$. The initial activity $800\,\text{MBq}$ has halved twice ($12\,\text{h} = 2 \
 
 **Answer:** $2.68\,\text{d}$, three significant figures like the activities of the table.
 
-**Reasonableness:** The result $2.68\,\text{d} = 64.4\,\text{h}$ is much longer than $6.0\,\text{h}$, as the task requires. With a third pair of points the result stays the same: $A(120\,\text{h}) = 55.9\,\text{MBq}$ and $A(168\,\text{h}) = 32.8\,\text{MBq}$ give $T_2 = \tfrac{48\,\text{h} \cdot 0.69315}{\ln 1.704} = 62.4\,\text{h} \approx 2.6\,\text{d}$, which is close to the result, considering the random variation of the measurement points.
+**Reasonableness:** The result $2.68\,\text{d} = 64.4\,\text{h}$ is much longer than $6.0\,\text{h}$, as the task requires. With a third pair of points the result stays almost the same: $A(120\,\text{h}) = 55.9\,\text{MBq}$ and $A(168\,\text{h}) = 32.8\,\text{MBq}$ give $T_2 = \tfrac{48\,\text{h} \cdot 0.69315}{\ln 1.704} = 62.4\,\text{h} \approx 2.6\,\text{d}$, which is close to the result, considering the random variation of the measurement points.
 
 ## fy8-9-L3-05
 **Given:** iodine-131 activity of the body in the table ($400\,\text{MBq} \to 65.5\,\text{MBq}$ in eight days), physical half-life $T_\text{phys} = 8.02\,\text{d}$, $\lambda_\text{eff} = \lambda_\text{phys} + \lambda_\text{bio}$
