@@ -1,21 +1,27 @@
 VERDICT: PASS
-CONTENT-HASH: 7ee88e9d52476707
+CONTENT-HASH: e196fb1f00536ae4
 
 ## Blocking
+
 (none)
 
 ## Polish
-- lesson.md, pysahdy 1 (after the strobe figure) — the paragraph just above states the answer ("jos kappale liikkuu negatiiviseen suuntaan ja a < 0, vauhti kasvaa"), so the box checks reading, not thinking — ask the unseen case instead (v < 0, a > 0: speeding up or slowing down?) or move the sentence out of the paragraph so the box is the first place the student reasons it; the exit ticket's first question then no longer repeats it.
-- lesson.md, pysahdy 3 (Vapaa pudotus) — the preceding paragraph says all bodies fall with the same acceleration, and the exit ticket's second question is the same steel/wooden-ball case — change the box to a new case (a stone thrown down vs dropped: which has the greater acceleration? or why do the 1 : 3 : 5 : 7 distances not depend on mass) and keep the exit ticket as is.
-- lesson.md, pysahdy 2 (tangent) — good question and placement (it catches the secant misconception just after the text); add the reason in the answer ("a chord of two curve points gives only the average velocity, the slope changes along the curve") only if the text drops that sentence.
-- inquiry.json exp-3 prompt — the right tangent end is "16 m" but the hint and solution use 16,2 m; give 16,2 m in the prompt. Also "Piirrä kuvaajasta lukemillasi pisteillä" is unclear: say "Laske tangentin kulmakerroin näistä pisteistä".
+
+- inquiry.json `putoaminen` — the fit task sits in Tutki, but the polynomial fit and $a = 2A$ are taught only in the Teoria section after it. Hint 1 carries the comparison, so the task can be solved. Add a prompt line in the task: "Vertaa polynomia yhtälöön $x = x_0 + v_0 t + \tfrac12 a t^2$", or move the task after Teoria.
+- inquiry.json `exp-3` — the question gives the tangent's two points, and the simulation readout already shows $v = 6{,}0\,\text{m/s}$. The student can answer without drawing or reading a tangent. Ask for the slope from the points before the readout is compared, or let the student read the points from the graph.
+- lesson.md "Putoamiskiihtyvyyden määrittäminen" — the multiple-exposure gull photo is decorative: the text never ties it to free fall or to a fit. Add a sentence that links it ("Kuvasta voi mitata lokin paikan eri hetkillä") or drop it.
+- lesson.md "Järkevyys" step of the example — the display formula `$$...$$` sits inside a sentence. Put the average speed on its own line, and the sentence after it.
+- lesson.md "Tulos" step of the example — the paragraph holds significant figures, the exact 60 m and the rejected root together (about 90 words). Split it so the answer stands alone and the rejected root has its own paragraph.
 
 ## Checked
-- Three boxes in Teoria, one per idea, each after the paragraph and figure it follows; closed answer lets the student commit first; none is a wall of text.
-- Question 2 (secant versus tangent) is the strongest: it targets a real misconception and is not answered by a figure.
-- Learning path, three predictions and experiments, the fall-data fit (interpret task) and the exercise ladder fit the slot's goals and one lesson's workload.
-- Sim text sits behind Käyttöohje, Mallin oletukset and Laskennan selitys; model values called model values.
-- Worked example staged in seven steps with sensible check; solutions complete with principle explained.
-- Option feedback repairs the misconception (pred-1, pred-2, virhe); exit ticket tests the core ideas.
-- Figures and layout from the 390 and 1280 captures (contact sheets, hero, strobe) legible; no clipping seen.
-- Selkeä suomi: short sentences, the pysahdy wording is plain (osoittavat samaan suuntaan).
+
+- Learning path: the prerequisites (velocity, linear graph, quadratic formula) are retrieved in `prior` and in `pr-nopeus`. The opening question is answered in `johtopaatos` and `check-3` after the student has committed.
+- Slot goals are covered and nothing extra is added: tangent, quadratic fit, quadratic equation (in the example) and measuring g.
+- Predictions are arguable beforehand. Each wrong option's feedback repairs a named misconception: v = 0 so a = 0, a < 0 means slowing down, and distance proportional to time squared confused with a single second's distance. The experiments can refute them: exp-1 gives 1, 3 and 5 m, exp-2 gives v = 2, 0 and -2 m/s.
+- The simulation is justified: the stroboscopic images, the arrows, the tangent and the shaded area all act on the same quantities. The model values are called model values, and the simplifications are stated.
+- Workload is one lesson: 3 experiments, 1 data task and 3 checks. The optional ones are marked optional.
+- Figures (captures #3-#10) are recognisable, uncluttered and legible at 390 px. Colour is paired with labels and arrow directions. The theory figures give no values that answer the tasks. The fall data points figure shows the points but not the fit coefficient.
+- The worked example runs in seven stages, one step each. The quadratic root choice is explained, and a reasonableness check is included.
+- Solutions follow the 7-step model, symbolic before numeric. Mistake values match real errors: 4.88 is A without doubling, 10.4 is the single-point formula, 48 m is the rectangle. The exit ticket tests sign, free fall and tangent.
+- Finnish and easy-Finnish wording are fine. Units are in LaTeX, and the case after number plus unit is correct.
+- Phone: the controls and readout fit in the 390 px captures, and the example is readable stage by stage.

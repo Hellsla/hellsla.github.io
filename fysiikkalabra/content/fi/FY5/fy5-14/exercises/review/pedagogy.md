@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 206ea06db80075c7
+CONTENT-HASH: 4ddc19b2fcb1d05d
 
 ## Blocking
 
 ## Polish
-- solutions.md L1 (kaksi Kaava-riviä, "v = fλ, josta λ = v/f" ja "f_n = n f_1") — jätetty entiselleen; ne ovat yhden askeleen tehtäviä, joten riittävät.
-- solutions.md, kaksoisdoppler (verenvirtaus) — Kaava on pitkä, mutta etenee askel askeleelta (f_1, f, Δf, ratkaisu); puhelimella se jakautuu riveiksi, ei estävä.
 
 ## Checked
-- Diff: jokainen muutettu Kaava alkaa perusyhtälöstä (v = fλ, λ = (v ± v_L)T_0, T_0 = 1/f_0, v_rel = v + v_H) ja johtaa lopulliseen Doppler-kaavaan ennen sijoitusta; sama polku kuin luvun Kaava-osa, joten opiskelija näkee, mistä kaava tulee.
-- Tiedostossa Kaava-rivit ovat kunnollisia aligned-lohkoja (`\\`-erottimet); erotinmerkit puuttuvat vain diffin esityksestä, ei lähteestä.
-- Ratkaisu symbolisesti loppuun: v_L = v(f_0/f − 1), v_L = v(f_1−f_2)/(f_1+f_2), v_v = vΔf/(2f_0+Δf) ennen lukuja; Sijoitus, vastaukset ja toleranssit ennallaan.
-- Liikkuvan kuulijan johto (λ = vT_0, f = v_rel/λ) on fysikaalisesti oikea ja vastaa lukua.
-- Pitkät Periaate- ja Mallivastaus-kappaleet jaettu lyhyiksi kappaleiksi (huojunta, klarinetti, kaksoisdoppler, kitaran kieli); kysymys ja sisältö ennallaan.
-- Huojunta-tehtävän periaate: "kieli oli jo valmiiksi korkeammalla" perusteltu; 436 Hz -vaihtoehto omana kappaleenaan selkeämpi.
-- Suomi ja termit oikein; ei uusia kielivirheitä.
+- Diff (L2-07): opiskelijan kaavan alaindeksi v_L → v_H; nyt kaava f = f_0 (v + v_H)/v on tehtävätekstissä täsmälleen luvun liikkuvan kuulijan kaava, ja virhe (väärä kaava: kuulijan sijaan lähde liikkuu) on tunnistettavissa.
+- Ratkaisun Periaate ("kaava, joka koskee liikkuvaa kuulijaa") on nyt sopusoinnussa tehtävätekstin symbolin kanssa; v_L säilyy oikein auton nopeutena Annettu- ja Kaava-kohdissa.
+- Laskenta ennallaan ja oikein: 500 · 340/310 = 548,4 Hz; opiskelijan 544 Hz = 500 · 370/340 täsmää väärään kaavaan.
+- Muu tehtäväsarja ja aiemmat tarkistukset (tasot, ratkaisujen askeleet, suomi, puhelinnäkymä) ennallaan edellisestä PASS-raportista.

@@ -163,7 +163,7 @@ Points lie on both sides of the line, which fits random scatter.
 
 An object that starts from rest reaches the speed $b$ in the time $\dfrac{b}{g}$, and this is the time from the start of the fall to the start of the measurement.
 **Reading the graph:** The points lie on a rising line that cuts the $v$ axis at $b \approx 2.0\,\text{m/s}$. The fitted line passes approximately through the points $(0.0\,\text{s};\ 2.0\,\text{m/s})$ and $(0.5\,\text{s};\ 6.9\,\text{m/s})$, so $k = \dfrac{6.9\,\text{m/s} - 2.0\,\text{m/s}}{0.5\,\text{s} - 0\,\text{s}} = 9.8\,\text{m/s}^2$.
-**Formula:** $$\begin{aligned} v &= k\,t \\ b &= k\,t_0 \\ t_0 &= \dfrac{b}{k} \end{aligned}$$
+**Formula:** $$\begin{aligned} v &= k\,t + b \\ b &= k\,t_0 \\ t_0 &= \dfrac{b}{k} \end{aligned}$$
 **Conversions:** Not needed: the speed is in $\text{m/s}$ and the slope in $\text{m/s}^2$.
 **Substitution:** $t_0 = \dfrac{2.0\,\text{m/s}}{9.8\,\text{m/s}^2} = 0.20\,\text{s}$
 **Answer:** $0.20\,\text{s}$, two significant figures, because the constant term is read from the graph to a precision of two figures. The intercept of the line with the $v$ axis, $b \approx 2.0\,\text{m/s}$, is the speed of the object when the measurement starts.
@@ -226,9 +226,9 @@ The slope works, because the change in speed and the time difference do not depe
 ## fy1-6-L2-08
 **Find:** the speed $v$ of the lighter ball at the moment $2.0\,\text{s}$ and the reason why it is what it is.
 **Principle:** There is no air resistance in a vacuum, so both balls are in free fall and start from rest. Then the speed is $v = g\,t$, and the acceleration of free fall $g = 9.81\,\text{m/s}^2$ is the same for all objects regardless of mass.
-**Model answer:** The speed of the lighter ball is the same as that of the heavier one, $19.6\,\text{m/s}$, because $$\begin{aligned} v &= g\,t \\ &= 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s} \\ &= 19.62\,\text{m/s} \end{aligned}$$ does not contain the mass. The reason is that $g$ is the same for all objects without air resistance.
+**Model answer:** The speed of the lighter ball is the same as that of the heavier one, $19.6\,\text{m/s}$, because $$\begin{aligned} v &= g\,t \\ &= 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s} \\ &= 19.62\,\text{m/s} \end{aligned}$$ does not contain the mass. The reason is that $g$ is the same for all objects without air resistance. The acceleration of free fall $g$ is an experimental result: in experiments it is the same for all objects when there is no air resistance, and mass is not needed in the calculation.
 
-Increasing the mass increases both the pull towards the Earth and the difficulty of setting the object in motion, and these cancel each other. The result is the same as the speed of the heavier ball given in the task, $19.6\,\text{m/s}$.
+The result is the same as the speed of the heavier ball given in the task, $19.6\,\text{m/s}$.
 
 ## fy1-6-L1-09
 **Given:** time $t = 3.0\,\text{s}$, initial speed $0$; from the table (MAFY table, Aurinkokunta, Moon) free-fall acceleration $g = 1.622\,\text{m/s}^2$

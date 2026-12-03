@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 3636de61f06855aa
+CONTENT-HASH: 0c3f449d73f826b7
 
-Delta review, round 2 (work queue 11c): only the `hints` of `sovella/tasks.json`, all 105 hints of the 35 written parts (s1–s9) read and compared with the Finnish hints, each part's rubric, `sovella/solutions.md` and answer. Diff `git diff origin/main -- content/fi-easy/units/fy9-moderni` (review/ ignored). Changes since round 1 re-checked, including the new glosses.
+Full review, round 2: unit.json, unit.md, inquiry.json, teacher.md, sovella/tasks.json, sovella/solutions.md, answers.py, figures.py. The changed s4 b solution was read closely.
 
 ## Blocking
 None.
 
 ## Polish
-1. s9 a, hint 3 (fi-easy): the Finnish hint's last sentence is missing, so the advice not to use a measured point off the line is lost. Replacement: "Valitse suoralta piste, jonka arvot voi lukea tarkasti ja joka on kaukana origosta. Lue sekä $v$ että $d$. Älä käytä mittauspistettä, joka ei ole suoralla."
-2. s1 c, hint 3 (fi-easy): "Vertaa sitä vuosiannokseen $5{,}9\,\text{mSv}$" drops "keskimääräiseen" and "osuutena" of the Finnish hint. Replacement: "Vertaa sitä keskimääräiseen vuosiannokseen $5{,}9\,\text{mSv}$: kuinka suuri osa siitä annos on?"
+1. s4 b, rubric `conclusion`: "kun ikkunat ja ilmanvaihto suljetaan, uutta radonia tulee yhtä paljon kuin ennen" adds ventilation, which claim 2 does not mention, and it is stricter than the new model answer. Suggested replacement, matching the solution: "Väite on väärä: radonia tulee maaperästä edelleen, mutta kun ikkunat ovat kiinni, sitä poistuu ilmanvaihdon mukana vähemmän, joten pitoisuus kasvaa. Pitoisuutta pienennetään ilmanvaihdolla ja tiivistämällä rakenteet."
+2. s8, Yleisiä virheitä b: "$80 - 18 \cdot 3{,}0$". The linear slope from the read points (0; 80) and (10; 20) is $6{,}0\,\mu\text{Sv/h}$ per cm, not $3{,}0$. Either say where the 3,0 comes from or drop the number.
+3. teacher.md: "hajoamislaki ja gammasäteilyn vaimeneminen ovat sama laki" would be more exact as "samanmuotoinen laki" (they are two different processes).
 
 ## Checked
-1. Same models, symbols and conditions as the Finnish hints and the solutions (s1 $E = hc/\lambda$, half-life law, $H = A_m m k_\text{annos}$, $A = \lambda N$; s2 $E_3 - E_2$, $v = cz$ for small $z$, $v = H_0 d$, $1+z$; s3 $eU = hf - W$, $hf_0 = W$; s5 background subtraction and $\ln N$ line; s6 $P_\text{l} = nE_\text{f}$, $E = \Delta m c^2$, $P_\text{l} - P_\text{s} = Q/t$; s7 $Q = c_\text{v} m \Delta T$; s8 $\dot{H} = \dot{H}_0 e^{-\mu d}$, $\dot{H}_\text{max} = H_\text{max}/t$; s9 $t = 1/H_0$).
-2. The glosses are physically right: hajoamisvakio, punasiirtymä (aallonpituuden venyminen), irrotustyö (energia, joka irrottaa elektronin metallista), kulmakerroin (jyrkkyys), ionisoida (irrottaa elektroneja atomeista), radioaktiivisuus (epävakaiden ytimien ominaisuus), lauhdutin, painotuskerroin, vaimennuskerroin, eksponentti.
-3. Every stated number recomputed in the same script as the Finnish report and matches the task data ($30{,}1 \cdot 3{,}156 \cdot 10^{7}\,\text{s}$, $2{,}00 \cdot 10^{8}\,\text{eV}$, $235 \cdot 1{,}661 \cdot 10^{-27}\,\text{kg}$, $\Delta T = 80\,\text{K}$, $1{,}5\,\text{h} \cdot 220$, $1\,\text{Mpc} = 3{,}086 \cdot 10^{19}\,\text{km}$, and the rest). No hint gives a final answer. LaTeX and decimal comma throughout.
+1. Every numeric answer was recomputed from the task data with my own formulas in one script, and all agree within tolerance: s1 1,873 pm, 1048 Bq/kg, 0,0681 mSv, 0,327 ng; s2 656,5 nm, 7080 km/s, 101 Mpc, 497,6 nm; s3 least-squares fit gives k = 4,127·10⁻¹⁵ V s, intercept −2,243 V, h = 6,61·10⁻³⁴ J s, f₀ = 5,43·10¹⁴ Hz, residuals ≤ 0,015 V; s5 the fit of ln(N−5) gives 153,1 s (two end points 151 s, no background subtraction 157 s); s6 37,2 %, 1,342·10²⁰ 1/s, 1653 kg, 1,51 kg, 58 580 kg/s, 5,26·10⁶ t; s7 1,537, 1,10 MJ, 9,40 kg, 35 ng; s8 0,1386 1/cm, 6,6 µSv/h, 2,18 mSv, 23,6 cm; s9 72, 117 Mpc, 1,358·10¹⁰ a. Inquiry: aineisto 5,79 mm (the mistakes 4,09 and 6,17 reproduce, and the 6 % Al correction gives 5,5 mm), laser 1,34·10¹⁶ 1/s, X-ray 0,0191 nm, C-14 2701 a (mistakes 10 470 and 3192 reproduce), D–D 3,270 MeV (942,8 reproduces), shielding 16 µSv/h, Cs mass 57,8 ng (115,4, 40,07 and 1,83·10⁻⁶ reproduce), 90 % radius of H 1s 0,14 nm.
+2. The points of each part equal the sum of its criteria. Task totals are 15, 15, 20, 15, 15, 15, 15, 13, 13 = 136, as in teacher.md.
+3. s4 b new text: (½)^(30/3,8) = 0,42 %, mean life 5,5 d, stack-effect underpressure, removal mainly by ventilation, radon sump. The physics is right.
+4. Every choice has exactly one correct option, and each distractor's feedback says why it is wrong. The laws' conditions are stated: one photon to one electron, a large nucleus population, a point source with no attenuation in air, v = cz for small z, Q = cmΔT with no change of state. Energy wording follows P1. The scope stays within FY8 plus the FY2, FY3 and FY6 links.

@@ -87,51 +87,202 @@ def hero():
 ACCENT = "#1a4d2e"                                        # the site's own dark green (site.css --accent, the buttons)
 
 
+# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
+# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
+# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
+# a quantity is always named by its label, never by its colour alone.
+import math
+from fbd import FORCE, VELOCITY, ACCEL
+PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
+PHF = round(PH * S) + 8
+
+
+def _pic(f, x, y, draw):
+    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
+    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
+    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
+
+
+def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
+    return f.tex(x, y, tex, anchor, col, size=11, w=w)
+
+
+def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
+    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
+    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
+    for s in (1, -1):
+        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
+
+
+def _floor(f, y, rough=False, x0=8, x1=136):
+    f.line(x0, y, x1, y, INK, 2.5, cap="round")
+    if rough:
+        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
+
+
+def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
+    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
+
+
+def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
+    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
+    f.line(x1, y, x2, y, col, 1.5)
+    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
+    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
+
+
+def _axes(f, x0, y0, x1, y1, xl, yl):
+    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
+    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
+    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
+
+
+def _layout(rows, top=98, gap=14):
+    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
+    hs = []
+    for r in rows:
+        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
+        hs.append(46 + body + 6 + PHF + 8)
+    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
+    return ys, hs, ys[-1] + hs[-1] + 8
+
+
+def _cards(f, rows, ys, hs, x0=30, x1=372):
+    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
+    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
+        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
+        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
+        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
+        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
+        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
+        body = max(1, len(choice)) * 22 + (30 if wide else 0)
+        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
+        px = x0 + 14 if wide else x1 - 10 - pw
+        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
+        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
+        _pic(f, x0 + 10, y + 46 + body + 6, pic)
+
+
+def _nl(f, y=50):
+    _arr(f, 8, y, 138, y, INK, "motion")
+
+
+def _dots(f, xs, y=44, col=COLD):
+    for x in xs: f.circle(x, y, 3.8, col, INK, 1.5)
+
+
+MEAS = (44, 56, 62, 70, 78, 92)
+
+
+def _da_toisto(f):
+    _nl(f, 54); _dots(f, MEAS, 44)
+    xm = sum(MEAS) / len(MEAS)
+    f.line(xm, 18, xm, 58, HEAT, 2, "4 3"); _t(f, xm, 10, r"\bar{x}", HEAT)
+
+
+def _da_suhteellinen(f):
+    f.rect(14, 34, 96, 16, COLD_LIGHT, INK, 2, 2); _t(f, 62, 42, r"\bar{x}", INK)
+    f.line(96, 20, 124, 20, HEAT, 2.5); f.line(96, 15, 96, 25, HEAT, 2.5); f.line(124, 15, 124, 25, HEAT, 2.5)
+    _t(f, 110, 8, r"\Delta x", HEAT)
+
+
+def _da_karkea(f):
+    _nl(f, 54); _dots(f, (50, 58, 62, 68, 74), 44); _dots(f, (122,), 44, HEAT_LIGHT)
+    f.circle(122, 44, 9, "none", HEAT, 1.8)
+
+
+def _da_systemaattinen(f):
+    _nl(f, 54); _dots(f, (70, 76, 82, 90, 96), 44)
+    f.line(36, 18, 36, 58, INK, 2, "4 3"); _t(f, 36, 10, r"x_0", INK)
+    _arr(f, 38, 28, 80, 28, HEAT, "motion")
+
+
+PTS = ((30, 50), (46, 44), (60, 40), (74, 30), (90, 28), (104, 18), (118, 14))
+
+
+def _scatter(f, xl=r"x", yl=r"y", line=True):
+    _axes(f, 20, 62, 134, 6, xl, yl)
+    if line: f.line(20, 56, 128, 10, COLD, 2.2)
+    for x, y in PTS: f.circle(x, y + 2, 3.2, WHITE, INK, 1.8)
+
+
+def _da_suora(f): _scatter(f)
+
+
+def _da_kulmakerroin(f):
+    _scatter(f)
+    f.line(30, 52, 118, 52, INK, 1.5, "4 3"); f.line(118, 52, 118, 14, INK, 1.5, "4 3")
+    _t(f, 74, 43, r"\Delta x", INK, "middle", 18); _t(f, 124, 34, r"\Delta y", INK, "start", 18)
+
+
+def _da_aariviivat(f):
+    _scatter(f, line=False)
+    f.line(20, 60, 128, 8, COLD, 2, "5 3"); f.line(20, 52, 128, 24, HEAT, 2, "5 3")
+    _t(f, 130, 8, r"k_1", COLD, "start", 14); _t(f, 130, 28, r"k_2", HEAT, "start", 14)
+
+
+def _da_st2(f):
+    _axes(f, 20, 62, 134, 6, r"t^2", r"s")
+    f.line(20, 62, 126, 12, COLD, 2.2)
+    for x, y in ((32, 56), (50, 46), (68, 38), (86, 29), (104, 20), (118, 15)): f.circle(x, y, 3.2, WHITE, INK, 1.8)
+
+
+def _da_vaihtelu(f):
+    _nl(f, 54); _dots(f, MEAS, 44)
+    for x in (44, 92): f.line(x, 22, x, 40, MUTED, 1.5, "3 3")
+    f.line(44, 20, 92, 20, INK, 1.5); f.line(44, 15, 44, 25, INK, 1.5); f.line(92, 15, 92, 25, INK, 1.5); _t(f, 68, 8, r"2\Delta x", INK)
+
+
+def _da_tulos(f):
+    _nl(f, 54); f.circle(68, 40, 4.5, HEAT, INK, 1.5)
+    f.line(40, 40, 96, 40, HEAT, 2.5); f.line(40, 34, 40, 46, HEAT, 2.5); f.line(96, 34, 96, 46, HEAT, 2.5)
+    _t(f, 68, 22, r"\bar{x} \pm \Delta x", INK, "middle", 70)
+
+
+def _da_origo(f):
+    _axes(f, 20, 62, 134, 6, r"x", r"y")
+    f.line(20, 62, 128, 20, MUTED, 1.8, "5 3")
+    f.line(20, 46, 128, 8, COLD, 2.2)
+    for x, y in ((34, 44), (56, 35), (80, 27), (104, 17), (120, 12)): f.circle(x, y + 1, 3.2, WHITE, INK, 1.8)
+    f.circle(20, 46, 3.5, HEAT, INK, 1.5); _t(f, 28, 52, r"b", HEAT, "start", 8)
+
+
 def kartta():
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
     card per sign in the task's own words: the sign on top, the choice it leads to and, as the result in a pill in the
-    site's dark green, the law or method; no list of formulas. Stacked for a phone: a spine down the left from the start box."""
+    site's dark green, the method (no list of formulas), and under them a picture of the sign (work queue 44.7, teacher
+    2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own). Stacked for a phone:
+    a spine down the left from the start box."""
     rows = [
-        (r"\text{mittaustuloksia on monta}", r"\to\ \text{paras arvio}", r"\bar{x} = \sum x_i / n", 150, False),
-        (r"\text{kuinka paljon tulos vaihtelee?}", r"\to\ \text{vaihteluvälin puolikas}", r"\Delta x = \tfrac{x_\text{max} - x_\text{min}}{2}", 160, True),
-        (r"\text{ilmoita lopullinen tulos}", r"\to\ \text{virhearvio mukaan}", r"\bar{x} \pm \Delta x", 100, False),
-        (r"\text{onko epävarmuus pieni?}", r"\to\ \text{suhteellinen epävarmuus}", r"\varepsilon = \Delta x / \bar{x}", 150, True),
-        (r"\text{suureet riippuvat lineaarisesti}", r"\to\ \text{sovita suora}", r"y = kx + b", 100, False),
-        (r"\text{tulos kulmakertoimesta}", r"\to\ \text{kaukaiset pisteet}", r"k = \Delta y / \Delta x", 130, False),
-        (r"\text{malli origon kautta, suora ei}", r"\to\ \text{systemaattinen virhe}", r"b \neq 0", 80, False),
+        (r"\text{mittaustuloksia on monta}", [r"\to\ \text{paras arvio}"], r"\bar{x} = \sum x_i / n", 150, _da_toisto, False),
+        (r"\text{kuinka paljon tulos vaihtelee?}", [r"\to\ \text{vaihteluvälin puolikas}"], r"\Delta x = \tfrac{x_\text{max} - x_\text{min}}{2}", 160, _da_vaihtelu, True),
+        (r"\text{ilmoita lopullinen tulos}", [r"\to\ \text{virhearvio mukaan}"], r"\bar{x} \pm \Delta x", 100, _da_tulos, False),
+        (r"\text{onko epävarmuus pieni?}", [r"\to\ \text{suhteellinen epävarmuus}"], r"\varepsilon = \Delta x / \bar{x}", 150, _da_suhteellinen, True),
+        (r"\text{suureet riippuvat lineaarisesti}", [r"\to\ \text{sovita suora}"], r"y = kx + b", 100, _da_suora, False),
+        (r"\text{tulos kulmakertoimesta}", [r"\to\ \text{kaukaiset pisteet}"], r"k = \Delta y / \Delta x", 130, _da_kulmakerroin, False),
+        (r"\text{malli origon kautta, suora ei}", [r"\to\ \text{systemaattinen virhe}"], r"b \neq 0", 80, _da_origo, False),
     ]
-    hub_h, x0, x1, ch, gap, top = 72, 30, 372, 72, 14, 98
-    heights = [ch + (30 if r[4] else 0) for r in rows]
-    ys = [top + sum(heights[:k]) + gap * k for k in range(len(rows))]
-    height = ys[-1] + heights[-1] + 8
+    hub_h, x0, x1 = 72, 30, 372
+    ys, hs, height = _layout(rows)
     f = Fig("fy9ko-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + heights[-1] / 2, RULE, 3)
+    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
     f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
     f.tex(190, 8 + 26, r"\textbf{mistä tunnistan menetelmän?}", "middle", INK, w=330)
     f.tex(190, 8 + 54, r"\text{tehtävä kysyy, menetelmä vastaa}", "middle", INK, size=17, w=340)
-    for (sign, choice, law, pw, tall), y, ch_ in zip(rows, ys, heights):
-        f.line(14, y + ch_ / 2, x0, y + ch_ / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, ch_, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        yy = y + 55
-        f.tex(x0 + 14, yy, choice, "start", MUTED, size=17, w=x1 - x0 - 38 - (0 if tall else pw))
-        if tall:                                               # a long result on a line of its own
-            yy += 30
-            f.rect(x1 - 10 - pw, yy - 12, pw, 26, ACCENT, ACCENT, 2, 8)
-        else:
-            f.rect(x1 - 10 - pw, yy - 11, pw, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(x1 - 10 - pw / 2, yy + 1, law, "middle", WHITE, size=17, w=pw - 8)
+    _cards(f, rows, ys, hs)
     return f.svg()
 
 
-ARIA_KARTTA = ("Tunnistuskaavio: mikä menetelmä sopii kokeellisen tehtävän kysymykseen? Mittaustuloksia on monta: paras arvio "
-               "on keskiarvo, eli tulosten summa jaettuna lukumäärällä. Kuinka paljon tulos vaihtelee: vaihteluvälin puolikas, "
-               "suurin miinus pienin tulos jaettuna kahdella. Ilmoita lopullinen tulos: keskiarvo plus miinus virhearvio. Onko "
-               "epävarmuus pieni: suhteellinen epävarmuus on virhearvio jaettuna keskiarvolla. Suureet riippuvat "
-               "lineaarisesti: sovita suora y on k x plus b. Tulos kulmakertoimesta: kulmakerroin luetaan suoran kahdesta "
-               "kaukana toisistaan olevasta pisteestä, k on delta y per delta x. Malli kulkee origon kautta, mutta suora ei: vakio b ei ole "
-               "nolla, mikä viittaa systemaattiseen virheeseen.")
+ARIA_KARTTA = ('Tunnistuskaavio: mikä menetelmä sopii kokeellisen tehtävän kysymykseen? Jokaisen tunnusmerkin alla on kuva. '
+               'Mittaustuloksia on monta: paras arvio on keskiarvo, eli tulosten summa jaettuna lukumäärällä. Kuvassa tulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. '
+               'Kuinka paljon tulos vaihtelee: vaihteluvälin puolikas, suurin miinus pienin tulos jaettuna kahdella. Kuvassa pienimmän ja suurimman tuloksen väli on merkitty kahdella delta x. '
+               'Ilmoita lopullinen tulos: keskiarvo plus miinus virhearvio. Kuvassa keskiarvon ympärillä on virhearvion väli. '
+               'Onko epävarmuus pieni: suhteellinen epävarmuus on virhearvio jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on virhearvion delta x väli. '
+               'Suureet riippuvat lineaarisesti: sovita suora y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa. '
+               'Tulos kulmakertoimesta: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y per delta x. Kuvassa on suoran kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. '
+               'Malli kulkee origon kautta, mutta suora ei: vakio b ei ole nolla, mikä viittaa systemaattiseen virheeseen. Kuvassa suora leikkaa y-akselin pisteessä b ja katkoviiva origon kautta kulkeva suora jää sen alle.')
 
 
 def virhe():

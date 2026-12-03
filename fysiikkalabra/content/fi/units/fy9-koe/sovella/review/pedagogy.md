@@ -1,26 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d35ad8a443dee203
+CONTENT-HASH: 6f4d8ae492919d00
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- s2 b: "jonka pisteet asettuvat suoralle" tells the student the graph is linear before they have chosen the axes, so the 2-point transfer criterion (justify L and R by R = rho L/A) is partly given away. Ask for a graph that tests the dependence of R on L, or drop the clause.
-- s2 title and intro name the quantity (resistiivisyys). The model R = rho L/A is not named, so this is acceptable, but a neutral title ("Konstantaanilanka") would make the task less leading.
-- s2 c reasonableness: the rubric compares the result with the table value of constantan, but the task gives no table value. Say "taulukkokirjasta" in the criterion or add a reference value.
-- s1 a and b are routine one-step calculations worth 5 of 15 points, and the hints already name the formulas. Independent transfer is only in c and e. The rising demand is fair, but a and b could be merged to leave more room for c and e.
-- s3 a is 5 points of recall-type explanation. The model answer is complete and the criteria are observable. Consider a prompt that asks the student to rank the three modes, which would add some judgement.
-- s4 d conclusion: "esimerkiksi hyötysuhde kasvaa" pre-judges the result. The rubric text should say any direction is fine if it is justified.
-- docs/coverage/FY9.md does not exist, so I could not judge coverage gaps for this unit.
+1. Unit text: the structure paragraph says task maxima are "15, 20 tai 30 pistettä", but no listed part has a 30-point task and teacher.md's "Kokeen tiedot" omits it. Name where 30 occurs or drop it.
+2. Tyypit ends "Seuraavat luvut näyttävät, miten kukin tyyppi vastataan", but Monivalinta and Aihealueita yhdistävä have no section. Write "useimmat tyypit".
+3. teacher.md's 75-minute plan (30-42 min) names the seven steps, task words and graph requirements, but not the new Tyypit, Sanallinen and Aineisto sections or the new Koe subsections. Say what is skimmed or left for self-study, so the workload stays at an hour.
+4. s3 (Termospullo) is the weakest at course level: no source material, and parts a, b and d are FY3 recall. A cooling data table would let b be read from data. Its c solution should not cite the exact six-hour span as a reason for two figures; the mass 0,50 kg is reason enough.
+5. s2-a hint 2 names the contact resistance that s2-d asks the student to find. Reword the hint ("meter resolution"). Align s2 "Hyväksytään myös" (4,7-5,1·10⁻⁷) with the 3 % tolerance (4,74-5,04).
 
 ## Checked
-- Four tasks, four types: a calculation chain (s1), a graph from data (s2), an explanation (s3) and experiment design (s4). Each has an unfamiliar, authentic situation: hill road and food energy, constantan wire with contact resistance, thermos flask, kettle efficiency. The variety is good.
-- Each task has parts that rise in demand. s1 e, s2 d, s3 b and d, and s4 c and d need the student to interpret or judge, not apply a formula. The best examples are the systematic offset in s2 d (the slope is unaffected, the intercept is not), the ice water in s3 d, and the criterion in s4 d that a difference must exceed the scatter.
-- The numbers hold up. s1: 36.2 kJ, 134 W, 214 W and 263 kJ are consistent, and the 12 % in e is correct. s2: the slope 2.49 Ω/m and A = 1.96e-7 m² give rho = 4.9e-7 Ω·m. s3: 31.4 kJ over 21 600 s is 1.45 W, and the temperature differences are 65 K and 50 K. s4: eta = 86 %, and 97 s at 2 kW fits.
-- Rubrics are specific and award no points for irrelevant things. Significant figures are justified in each solution.
-- Solutions follow the seven steps with a reasonableness check. The common mistakes are real (distance used instead of height for the drag work, contact resistance treated as random error, a missing kWh to J conversion, tea temperature difference taken from the surroundings).
-- Hints are tiered and do not reveal the answer before the student has tried.
-- Workload is 14–16 points per task, which matches a Part II task, and each task is one session.
-- Unit texts: the seven-step example is staged. The hook, teacher.md and the lesson plan agree with the changes since the passed version, and the teacher.md mention of *Vastuslangan resistiivisyys* matches s2. The slope definition now states "vertical change over horizontal change", which is correct.
-
-Note: `practice.py hash fy9-koe` printed e3b0c44298fc1c14 (the empty-input hash), so I used the unit hash from `units.py hash`.
+- The unit text changes: Kokeen rakenne ja pisteytys, the rules (extra answers, character limits), Tehtävien valinta, Hyvän vastauksen piirteet, Abitti 2, Tyypit, Ilmiöstä tulokseen, Vaiheet eivät ole lomake, the A/B example, Sanallinen, the task-word table with examples, the graph answer, Aineisto and the new error bullets. They are clear, correct and in plain Finnish. The source line is dated. The A/B example shows why a bare number is not enough, and the paragraphs are short. The new sections are listed in inquiry.json.
+- Time budget: 50+60+4·35+2·55 = 360 min, which agrees with the structure (1+4+2 answers, 120 p).
+- Task set unchanged in demand: four varied tasks (s1 energy chain, s2 graph from data, s3 explanation, s4 experiment design) with parts of rising demand. None names the model. The rubrics use shared keys with observable detail. The solutions follow the seven steps. The common mistakes are real, and the earlier recomputation (36,2 kJ; 134 W; 214 W; 263 kJ; 12 %; k 2,49; ρ 4,9·10⁻⁷ Ω·m; 1,45 W; 86 %) agrees.
+- Not read in detail this round: the inquiry.json activities, the figures (bodies omitted) and the coverage doc (not in the packet).
+- The hash is the unit hash (6f4d8ae492919d00), not the task-set hash.
