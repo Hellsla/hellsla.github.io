@@ -455,14 +455,15 @@ $$
 ## fy9-lampo-s8
 
 ### a)
-**Given:** $m_\text{i} = 0.150\,\text{kg}$, $\Delta T_\text{i} = 0\,{}^\circ\text{C} - (-12.0\,{}^\circ\text{C}) = 12.0\,\text{K}$, $c_\text{i} = 2100\,\text{J/(kg}\cdot\text{K)}$, $s = 334\,\text{kJ/kg}$
+**Given:** $m_\text{i} = 0.150\,\text{kg}$, $\Delta T_\text{i} = 12.0\,\text{K}$ (from $-12.0\,{}^\circ\text{C}$ to $0\,{}^\circ\text{C}$), $c_\text{i} = 2100\,\text{J/(kg}\cdot\text{K)}$, $s = 334\,\text{kJ/kg}$
 **Find:** the energy $Q$ needed to warm the ice to $0\,{}^\circ\text{C}$ and to melt all of it
 **Principle:** The ice starts below freezing, so its temperature rises first ($Q = cm\Delta T$, chapter *Heating and cooling of a substance*). Only when the ice is at $0\,{}^\circ\text{C}$ does the energy transferred melt it ($Q = sm$, chapter *Changes of state*). The total energy is the sum.
 **Formula:** $Q = c_\text{i} m_\text{i}\,\Delta T_\text{i} + s\,m_\text{i}$
 **Conversions:** $334\,\text{kJ/kg} = 334\,000\,\text{J/kg}$; the results are given in kilojoules.
 **Substitution:** $$
 \begin{aligned}
-Q &= 2100\,\text{J/(kg}\cdot\text{K)} \cdot 0.150\,\text{kg} \cdot 12.0\,\text{K} + 334\,000\,\text{J/kg} \cdot 0.150\,\text{kg} \\
+Q &= 2100\,\text{J/(kg}\cdot\text{K)} \cdot 0.150\,\text{kg} \cdot 12.0\,\text{K} \\
+&\quad + 334\,000\,\text{J/kg} \cdot 0.150\,\text{kg} \\
 &= 3780\,\text{J} + 50\,100\,\text{J} \\
 &= 53\,880\,\text{J} \\
 &\approx 53.9\,\text{kJ}
@@ -472,14 +473,15 @@ $$
 **Reasonableness:** Melting the ice ($50.1\,\text{kJ}$) takes more than ten times the energy needed to warm it ($3.78\,\text{kJ}$), although the temperature does not change: melting is the energy-hungry stage.
 
 ### b)
-**Given:** $m_\text{w} = 0.200\,\text{kg}$, $\Delta T_\text{w} = 24.0\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 24.0\,\text{K}$, $c_\text{w} = 4190\,\text{J/(kg}\cdot\text{K)}$
+**Given:** $m_\text{w} = 0.200\,\text{kg}$, $\Delta T_\text{w} = 24.0\,\text{K}$ (from $24.0\,{}^\circ\text{C}$ to $0\,{}^\circ\text{C}$), $c_\text{w} = 4190\,\text{J/(kg}\cdot\text{K)}$
 **Find:** the energy $Q_\text{w}$ that the water can give out at most
 **Principle:** While some ice is left, the water cannot cool below $0\,{}^\circ\text{C}$, so the energy it can give out is at most the energy released when it cools to $0\,{}^\circ\text{C}$ ($Q = cm\Delta T$, chapter *Thermal balance during a change of state*).
 **Formula:** $Q_\text{w} = c_\text{w} m_\text{w}\,\Delta T_\text{w}$
 **Conversions:** None needed; the result is converted to kilojoules at the end.
 **Substitution:** $$
 \begin{aligned}
-Q_\text{w} &= 4190\,\text{J/(kg}\cdot\text{K)} \cdot 0.200\,\text{kg} \cdot 24.0\,\text{K} \\
+Q_\text{w} &= 4190\,\text{J/(kg}\cdot\text{K)} \cdot 0.200\,\text{kg} \\
+&\quad \cdot 24.0\,\text{K} \\
 &= 20\,112\,\text{J} \\
 &\approx 20.1\,\text{kJ}
 \end{aligned}

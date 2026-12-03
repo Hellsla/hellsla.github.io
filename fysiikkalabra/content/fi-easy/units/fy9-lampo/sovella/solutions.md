@@ -455,14 +455,15 @@ $$
 ## fy9-lampo-s8
 
 ### a)
-**Annettu:** $m_\text{j} = 0{,}150\,\text{kg}$, $\Delta T_\text{j} = 0\,{}^\circ\text{C} - (-12{,}0\,{}^\circ\text{C}) = 12{,}0\,\text{K}$, $c_\text{j} = 2100\,\text{J/(kg}\cdot\text{K)}$, $s = 334\,\text{kJ/kg}$
+**Annettu:** $m_\text{j} = 0{,}150\,\text{kg}$, $\Delta T_\text{j} = 12{,}0\,\text{K}$ (lämpötilasta $-12{,}0\,{}^\circ\text{C}$ lämpötilaan $0\,{}^\circ\text{C}$), $c_\text{j} = 2100\,\text{J/(kg}\cdot\text{K)}$, $s = 334\,\text{kJ/kg}$
 **Kysytty:** energia $Q$, joka tarvitaan jään lämmittämiseen $0\,{}^\circ\text{C}$:seen ja sen sulattamiseen kokonaan
 **Periaate:** Jää on ensin pakkasessa, joten sen lämpötila nousee ensin ($Q = cm\Delta T$, luku *Aineen lämpeneminen ja jäähtyminen*). Vasta kun jää on $0\,{}^\circ\text{C}$:ssa, energia sulattaa sen ($Q = sm$, luku *Olomuodon muutokset*). Kokonaisenergia on näiden energioiden summa.
 **Kaava:** $Q = c_\text{j} m_\text{j}\,\Delta T_\text{j} + s\,m_\text{j}$
 **Muunnokset:** $334\,\text{kJ/kg} = 334\,000\,\text{J/kg}$; tulokset annetaan kilojouleina.
 **Sijoitus:** $$
 \begin{aligned}
-Q &= 2100\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}150\,\text{kg} \cdot 12{,}0\,\text{K} + 334\,000\,\text{J/kg} \cdot 0{,}150\,\text{kg} \\
+Q &= 2100\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}150\,\text{kg} \cdot 12{,}0\,\text{K} \\
+&\quad + 334\,000\,\text{J/kg} \cdot 0{,}150\,\text{kg} \\
 &= 3780\,\text{J} + 50\,100\,\text{J} \\
 &= 53\,880\,\text{J} \\
 &\approx 53{,}9\,\text{kJ}
@@ -472,14 +473,15 @@ $$
 **Järkevyys:** Jään sulattaminen ($50{,}1\,\text{kJ}$) vie yli kymmenkertaisesti sen energian, joka tarvitaan jään lämmittämiseen ($3{,}78\,\text{kJ}$), vaikka lämpötila ei muutu: sulaminen on energiavaltainen vaihe.
 
 ### b)
-**Annettu:** $m_\text{v} = 0{,}200\,\text{kg}$, $\Delta T_\text{v} = 24{,}0\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 24{,}0\,\text{K}$, $c_\text{v} = 4190\,\text{J/(kg}\cdot\text{K)}$
+**Annettu:** $m_\text{v} = 0{,}200\,\text{kg}$, $\Delta T_\text{v} = 24{,}0\,\text{K}$ (lämpötilasta $24{,}0\,{}^\circ\text{C}$ lämpötilaan $0\,{}^\circ\text{C}$), $c_\text{v} = 4190\,\text{J/(kg}\cdot\text{K)}$
 **Kysytty:** energia $Q_\text{v}$, jonka vesi voi enintään luovuttaa
 **Periaate:** Jos jäätä on vielä jäljellä, vesi ei voi jäähtyä alle $0\,{}^\circ\text{C}$:n. Siksi vesi antaa energiaa enintään sen verran, kuin vapautuu, kun vesi jäähtyy $0\,{}^\circ\text{C}$:seen ($Q = cm\Delta T$, luku *Lämpötasapaino olomuodon muuttuessa*).
 **Kaava:** $Q_\text{v} = c_\text{v} m_\text{v}\,\Delta T_\text{v}$
 **Muunnokset:** Ei tarvita; tulos muutetaan lopuksi kilojouleiksi.
 **Sijoitus:** $$
 \begin{aligned}
-Q_\text{v} &= 4190\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}200\,\text{kg} \cdot 24{,}0\,\text{K} \\
+Q_\text{v} &= 4190\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}200\,\text{kg} \\
+&\quad \cdot 24{,}0\,\text{K} \\
 &= 20\,112\,\text{J} \\
 &\approx 20{,}1\,\text{kJ}
 \end{aligned}

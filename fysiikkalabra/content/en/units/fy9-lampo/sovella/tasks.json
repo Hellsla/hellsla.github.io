@@ -996,7 +996,7 @@
             {
               "key": "calculation",
               "points": 2,
-              "detail": "$$\n\\begin{aligned}\nQ &= 2100\\,\\text{J/(kg}\\cdot\\text{K)} \\cdot 0.150\\,\\text{kg} \\cdot 12.0\\,\\text{K} + 334\\,\\text{kJ/kg} \\cdot 0.150\\,\\text{kg} \\\\\n&= 3.78\\,\\text{kJ} + 50.1\\,\\text{kJ} \\\\\n&\\approx 53.9\\,\\text{kJ}\n\\end{aligned}\n$$"
+              "detail": "$$\n\\begin{aligned}\nQ &= 2100\\,\\text{J/(kg}\\cdot\\text{K)} \\\\\n&\\quad \\cdot 0.150\\,\\text{kg} \\cdot 12.0\\,\\text{K} \\\\\n&\\quad + 334\\,\\text{kJ/kg} \\cdot 0.150\\,\\text{kg} \\\\\n&= 3.78\\,\\text{kJ} + 50.1\\,\\text{kJ} \\\\\n&\\approx 53.9\\,\\text{kJ}\n\\end{aligned}\n$$"
             },
             {
               "key": "units_precision",
@@ -1029,7 +1029,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\nQ_\\text{w} &= 4190\\,\\text{J/(kg}\\cdot\\text{K)} \\cdot 0.200\\,\\text{kg} \\cdot 24.0\\,\\text{K} \\\\\n&\\approx 20.1\\,\\text{kJ}\n\\end{aligned}\n$$"
+              "detail": "$$\n\\begin{aligned}\nQ_\\text{w} &= 4190\\,\\text{J/(kg}\\cdot\\text{K)} \\\\\n&\\quad \\cdot 0.200\\,\\text{kg} \\cdot 24.0\\,\\text{K} \\\\\n&\\approx 20.1\\,\\text{kJ}\n\\end{aligned}\n$$"
             },
             {
               "key": "units_precision",
