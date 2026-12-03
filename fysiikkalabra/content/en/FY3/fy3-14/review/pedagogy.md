@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: dce1c86f7fad2f3b
+CONTENT-HASH: 268157af7aa2dca7
 
 ## Blocking
 
 ## Polish
-- none.
 
 ## Checked
-- Changed Järkevyys/Reasonableness sentence: 'two thirds of the heat the water would give out cooling to 0 °C (16.7 of 25.1 kJ)' is correct (0.250·4190·24 = 25.1 kJ; 0.050·334 = 16.7 kJ; ratio 0.67), and now compares like with like.
-- Denominator is stated, so the student can recompute it; the energy-balance check after it is unchanged and consistent.
-- Paragraph length and staging unchanged by the diff; no figure, exercise or inquiry text touched.
+- lesson.md:82 case 3 "part of the water freezes and gives out energy as it solidifies" is now grammatical, and the definite claim is right when Q_w < Q_i,warm.
+- Nothing else changed; the English hook was not in the diff.
+- The diff changes wording only; no numbers, symbols, figures or activities, so the path, predictions, experiments and the exit ticket I passed earlier stand.
+- No answer to the opening question is disclosed by the edit.
