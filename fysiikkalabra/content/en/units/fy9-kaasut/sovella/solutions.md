@@ -14,7 +14,7 @@
 **Given:** $m = 1800\,\text{kg}$, lifting height $h = 1.20\,\text{m}$, from part a $\Delta p = 562.1\,\text{kPa}$ and $A = 0.031\,42\,\text{m}^2$, pressure of the outside air $p_0 = 101\,\text{kPa}$
 **Find:** the work $W$ done by the lift on the car and the platform in kilojoules, the same work from the pressure difference, and why the air does more work
 **Principle:** The platform rises at a constant speed, so the piston does lifting work on it, which is the force times the distance (chapter *Work and energy*). The force is $\Delta p\,A$, and $Ah$ is the change in volume of the air in the cylinder, so the same work is $\Delta p\,\Delta V$. The air in the cylinder itself pushes the piston with the total pressure, and its work is $p\,\Delta V$ (chapter *Work done by a gas and the heat engine*).
-**Formula:** $W = mgh$ and $W = \Delta p\,A h = \Delta p\,\Delta V$; the work of the air $W_\text{g} = (p_0 + \Delta p)\,\Delta V$
+**Formula:** $W = mgh$ and $W = \Delta p\,A h = \Delta p\,\Delta V$; the work of the air $W_\text{k} = (p_0 + \Delta p)\,\Delta V$
 **Conversions:** $\Delta V = Ah = 0.031\,42\,\text{m}^2 \cdot 1.20\,\text{m} = 0.037\,70\,\text{m}^3 = 37.7\,\textsf{l}$, and $1\,\text{kPa} \cdot 1\,\textsf{l} = 1\,\text{J}$.
 **Substitution:** $$
 \begin{aligned}
@@ -22,7 +22,7 @@ W &= 1800\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\
 &\cdot 1.20\,\text{m} \\
 &= 21\,190\,\text{J}
 \end{aligned}
-$$ and $\Delta p\,\Delta V = 562.1\,\text{kPa} \cdot 37.70\,\textsf{l} = 21\,190\,\text{J}$. The work of the air $W_\text{g} = 663.1\,\text{kPa} \cdot 37.70\,\textsf{l} = 25\,000\,\text{J}$, of which $p_0\,\Delta V = 101\,\text{kPa} \cdot 37.70\,\textsf{l} = 3810\,\text{J}$.
+$$ and $\Delta p\,\Delta V = 562.1\,\text{kPa} \cdot 37.70\,\textsf{l} = 21\,190\,\text{J}$. The work of the air $W_\text{k} = 663.1\,\text{kPa} \cdot 37.70\,\textsf{l} = 25\,000\,\text{J}$, of which $p_0\,\Delta V = 101\,\text{kPa} \cdot 37.70\,\textsf{l} = 3810\,\text{J}$.
 **Answer:** $W \approx 21.2\,\text{kJ}$, three significant figures like the lifting height $1.20\,\text{m}$. The air in the cylinder does the work $25.0\,\text{kJ}$, because it pushes the piston with the total pressure. Above the piston there is outside air, and during the lift the piston pushes it out of the way: this takes $3.8\,\text{kJ}$, and only the rest lifts the car.
 **Reasonableness:** The two different ways give the same result, because $\Delta p\,A$ is exactly as large as the weight. The result is equal to the increase in the car's potential energy.
 
@@ -95,8 +95,8 @@ $$, smaller than the about $1.2\,\text{kg/m}^3$ of air, as the ratio of the mola
 **Formula:** $P_0 = \dfrac{Hm}{t}$ and $\eta_\text{s} = \dfrac{P_\text{s}}{P_0}$, so $P_\text{s} = \dfrac{\eta_\text{s} H m}{t}$
 **Conversions:** $H = 50.0 \cdot 10^{6}\,\text{J/kg}$, $t = 1\,\text{h} = 3600\,\text{s}$ and $36\,\% = 0.36$
 **Substitution:** $Hm = 50.0 \cdot 10^{6}\,\tfrac{\text{J}}{\text{kg}} \cdot 34.92\,\text{kg} = 1.746 \cdot 10^{9}\,\text{J}$, $P_0 = \dfrac{1.746 \cdot 10^{9}\,\text{J}}{3600\,\text{s}} = 485\,100\,\text{W}$ and $P_\text{s} = 0.36 \cdot 485.1\,\text{kW} = 174.6\,\text{kW}$
-**Answer:** $P_\text{s} \approx 175\,\text{kW}$, three significant figures like the mass; the efficiency $36\,\%$ is given to two figures, so $170$–$180\,\text{kW}$ is an equally good answer.
-**Reasonableness:** The fuel power is about $0.5\,\text{MW}$, and a good third of it is obtained as electricity, as in a small engine power plant. The power would be enough for the electricity consumption of tens of detached houses.
+**Answer:** $P_\text{s} \approx 170\,\text{kW}$, two significant figures, because the efficiency $36\,\%$ is given to two figures; with three figures $175\,\text{kW}$ is an equally good answer.
+**Reasonableness:** The fuel power is about $0.5\,\text{MW}$, and a good third of it is obtained as electricity, as in a small engine power plant. The power would be enough for the electricity consumption of about a hundred detached houses.
 
 ### c)
 **Given:** $P_0 = 485.1\,\text{kW}$, $P_\text{s} = 174.6\,\text{kW}$, recovered share of the heat $\eta_\text{h} = 75\,\%$
@@ -351,7 +351,7 @@ The brochure's engine has only one temperature, the sea at $15\,{}^\circ\text{C}
 **Answer:** $\eta \approx 6.0\,\%$ and $P_2 \approx 470\,\text{kW}$, two significant figures like the work power $30\,\text{kW}$. The efficiency is small because the temperature difference of $23\,\text{K}$ is small compared with the temperature of the hot source, $276\,\text{K}$: the smaller this ratio is, the smaller the share of the heat that can turn into work.
 **Reasonableness:** Energy is conserved: $$
 30\,\text{kW} + 470\,\text{kW} = 500\,\text{kW}
-$$. The machine breaks no laws, because it gives almost all the heat to the colder place. The efficiency is much smaller than the about $40\,\%$ of a power plant, where the steam is hundreds of degrees hotter than the condenser.
+$$. The machine breaks no laws: it gives almost all the heat to the colder place, and its efficiency of $6.0\,\%$ is below what the small temperature difference would allow, since $23\,\text{K} : 276\,\text{K} \approx 8\,\%$. The efficiency is much smaller than the about $40\,\%$ of a power plant, where the steam is hundreds of degrees hotter than the condenser.
 
 ### c)
 **Find:** why a heat pump can heat the cabins with seawater, even though the brochure's engine cannot work
@@ -461,7 +461,7 @@ Horizontally the pane does not accelerate, so $N = F_\text{p}$. Against the weig
 **Formula:** horizontally $N - F_\text{p} = 0$ and vertically $F_{\mu 0} - mg = ma$, where $F_{\mu 0} \le \mu_0 N = \mu_0\,\Delta p\,A$, so $\Delta p = \dfrac{m(g + a)}{\mu_0 A}$
 **Conversions:** Not needed: the quantities of part a are in base units.
 **Substitution:** $\Delta p = \dfrac{72.0\,\text{kg} \cdot (9.81 + 1.2)\,\text{m/s}^2}{0.60 \cdot 0.070\,69\,\text{m}^2} = \dfrac{792.7\,\text{N}}{0.042\,41\,\text{m}^2} = 18\,690\,\text{Pa}$
-**Answer:** $\Delta p \approx 18.7\,\text{kPa}$, three significant figures as in part a; the coefficient of friction is an indicative two-figure value, so about $19\,\text{kPa}$ is an equally good answer.
+**Answer:** $\Delta p \approx 19\,\text{kPa}$, two significant figures, because the coefficient of friction $\mu_0 = 0.60$ is given to two figures; with three figures $18.7\,\text{kPa}$ is an equally good answer.
 **Reasonableness:** The result is the result of part a divided by the coefficient of friction: $$
 11.2\,\text{kPa} : 0.60 \approx 18.7\,\text{kPa}
 $$. The upright position needs more, because the friction is smaller than the normal force that causes it.
@@ -497,8 +497,8 @@ $$, $\Delta p_\text{w} = \dfrac{792.7\,\text{N}}{0.30 \cdot 0.070\,69\,\text{m}^
 ### a)
 **Given:** from the table “OL3 tekniset tiedot” of the source (values on 16 Nov 2026): thermal power of the reactor $P_1 = 4300\,\text{MW}$ and net electrical power $P_\text{s} \approx 1600\,\text{MW}$
 **Find:** the efficiency $\eta$ of the plant
-**Principle:** A nuclear power plant is a heat engine: it takes the heat $Q_1$ from the reactor and does the work $W$, which is obtained from the generator as electrical energy. The efficiency is the share of work in the heat taken (chapter *Work done by a gas and the heat engine*). In the same time $t$, $W = P_\text{s} t$ and $Q_1 = P_1 t$, so the efficiency can be calculated from the powers (chapter *Energy production and the efficiency of power plants*).
-**Formula:** $\eta = \dfrac{W}{Q_1} = \dfrac{P_\text{s} t}{P_1 t} = \dfrac{P_\text{s}}{P_1}$
+**Principle:** A nuclear power plant is a heat engine: it takes the heat $Q_1$ from the reactor and does the work $W_\text{k}$, which is obtained from the generator as electrical energy. The efficiency is the share of work in the heat taken (chapter *Work done by a gas and the heat engine*). In the same time $t$, $W_\text{k} = P_\text{s} t$ and $Q_1 = P_1 t$, so the efficiency can be calculated from the powers (chapter *Energy production and the efficiency of power plants*).
+**Formula:** $\eta = \dfrac{W_\text{k}}{Q_1} = \dfrac{P_\text{s} t}{P_1 t} = \dfrac{P_\text{s}}{P_1}$
 **Conversions:** Not needed: both powers are in megawatts.
 **Substitution:** $\eta = \dfrac{1600\,\text{MW}}{4300\,\text{MW}} = 0.372$
 **Answer:** $\eta \approx 37\,\%$. The answer has two significant figures, because the source gives the electrical power as an approximate value, “n. $1600\,\text{MW}$” (n. = about), that is to the nearest hundred megawatts.
@@ -576,10 +576,10 @@ $$ and $47\,\text{kJ} : 4.19\,\text{kJ/K} \approx 11\,\text{K}$. A warming of ab
 
 ### d)
 **Find:** why not all the heat of the reactor can be turned into electrical energy
-**Principle:** A heat engine takes the heat $Q_1$ from a hot source, does the work $W$ and gives the heat $Q_2$ to a colder environment, and by the conservation of energy $W = Q_1 - Q_2$. The smaller the temperature difference $T_1 - T_2$ is compared with the temperature $T_1$ of the hot source, the smaller the share of the heat the engine can turn into work (chapter *Work done by a gas and the heat engine*).
+**Principle:** A heat engine takes the heat $Q_1$ from a hot source, does the work $W_\text{k}$ and gives the heat $Q_2$ to a colder environment, and by the conservation of energy $W_\text{k} = Q_1 - Q_2$. The smaller the temperature difference $T_1 - T_2$ is compared with the temperature $T_1$ of the hot source, the smaller the share of the heat the engine can turn into work (chapter *Work done by a gas and the heat engine*).
 **Model answer:** A nuclear power plant is a heat engine. The heat of the reactor is used to make steam whose temperature is, according to the source (16 Nov 2026), $290\,{}^\circ\text{C}$. The steam does work in the turbine, and the generator turns the work into electrical energy. The steam does work only when it expands through the turbine towards a lower pressure and temperature. That is why the steam must give heat to something colder after the turbine: in the condenser the heat $Q_2$ is transferred to the seawater, whose temperature is about $10\,{}^\circ\text{C}$.
 
-Heat flows by itself only from hotter to colder, and the heat $Q_2$ cannot be returned to the hot steam without doing work. So the work obtained is at most $W = Q_1 - Q_2$, and $Q_2$ is always larger than zero. Removing friction and other losses does not change this, because $Q_2$ is not a loss but a condition for the engine to work.
+Heat flows by itself only from hotter to colder, and the heat $Q_2$ cannot be returned to the hot steam without doing work. So the work obtained is at most $W_\text{k} = Q_1 - Q_2$, and $Q_2$ is always larger than zero. Removing friction and other losses does not change this, because $Q_2$ is not a loss but a condition for the engine to work.
 
 The temperatures tell why $Q_2$ is large. In kelvins the steam is at $T_1 = (290 + 273)\,\text{K} = 563\,\text{K}$ and the seawater at $T_2 \approx 283\,\text{K}$. The temperature difference of $280\,\text{K}$ is only about half of the temperature of the hot source, so a large part of the heat must be given to the sea.
 
@@ -611,41 +611,41 @@ If the heat were taken out hotter, the steam would have to be taken from the tur
 ## fy9-kaasut-s8
 
 ### a)
-**Given:** measurement points of gas A $(200\,\text{K};\ 50\,\text{kPa})$ and $(400\,\text{K};\ 100\,\text{kPa})$, volume of the vessel $V = 2.0\,\textsf{l}$, ideal gas; $R = 8.31\,\text{J/(mol K)}$
-**Find:** the amount of substance $n_\text{A}$ of gas A
-**Principle:** The state of an ideal gas obeys the ideal gas law $pV = nRT$ (chapter *The ideal gas law*). The vessel is sealed and rigid, so the amount of substance $n$ and the volume $V$ stay constant. Therefore every point of the graph gives the same amount of substance.
-**Reading the graph:** Two points far apart are read from the line of gas A: $(200\,\text{K};\ 50\,\text{kPa})$ and $(400\,\text{K};\ 100\,\text{kPa})$. The second point is used in the calculation and the first as a check.
-**Formula:** $pV = nRT$, so $n = \dfrac{pV}{RT}$
-**Conversions:** $V = 2.0\,\textsf{l} = 2.0 \cdot 10^{-3}\,\text{m}^3$ and $p = 100\,\text{kPa} = 100\,000\,\text{Pa}$. The temperature is already in kelvins.
-**Substitution:** $$
-\begin{aligned}
-n_\text{A} &= \dfrac{pV}{RT} \\
-&= \dfrac{100\,000\,\text{Pa} \cdot 2.0 \cdot 10^{-3}\,\text{m}^3}{8.31\,\text{J/(mol K)} \cdot 400\,\text{K}} \\
-&= \dfrac{200\,\text{J}}{3324\,\text{J/mol}} \\
-&= 0.0602\,\text{mol}
-\end{aligned}
-$$
-**Answer:** $n_\text{A} \approx 0.060\,\text{mol}$, two significant figures like the volume and the values read from the graph.
-**Reasonableness:** The first point gives the same result: $\dfrac{50\,000\,\text{Pa} \cdot 2.0 \cdot 10^{-3}\,\text{m}^3}{8.31\,\text{J/(mol K)} \cdot 200\,\text{K}} = 0.0602\,\text{mol}$. The unit is right, since $\text{Pa} \cdot \text{m}^3 = \text{J}$. Order of magnitude: $2.0\,\textsf{l}$ of air at room temperature and atmospheric pressure is about $0.08\,\text{mol}$, so a small amount of gas fits.
-
-### b)
-**Given:** identical vessels, $V = 2.0\,\textsf{l}$; at the same temperature $T = 400\,\text{K}$ the pressure of gas A is $100\,\text{kPa}$ and that of gas B $60\,\text{kPa}$ (from the graph)
-**Find:** by what percentage $n_\text{B}$ is smaller than $n_\text{A}$
-**Principle:** From the ideal gas law $n = \dfrac{pV}{RT}$ (chapter *The ideal gas law*). When the volume and the temperature are the same, the amount of substance is directly proportional to the pressure. So the comparison must be made at the same temperature.
+**Given:** identical rigid vessels, volume $V = 2.0\,\textsf{l}$ each; at the same temperature $T = 400\,\text{K}$ the pressure of gas A is $100\,\text{kPa}$ and that of gas B $60\,\text{kPa}$ (from the graph)
+**Find:** the amount of substance of gas B as a percentage of that of gas A, $\dfrac{n_\text{B}}{n_\text{A}} \cdot 100\,\%$
+**Principle:** The state of an ideal gas obeys the ideal gas law $pV = nRT$ (chapter *The ideal gas law*). When the volume and the temperature are the same, the amount of substance is directly proportional to the pressure. So the comparison must be made at the same temperature.
 **Reading the graph:** At $400\,\text{K}$ the pressure of gas A is $100\,\text{kPa}$ and that of gas B $60\,\text{kPa}$.
-**Formula:** $\dfrac{n_\text{B}}{n_\text{A}} = \dfrac{p_\text{B}V/(RT)}{p_\text{A}V/(RT)} = \dfrac{p_\text{B}}{p_\text{A}}$ and $\dfrac{n_\text{A} - n_\text{B}}{n_\text{A}} = 1 - \dfrac{n_\text{B}}{n_\text{A}}$
-**Conversions:** None needed: the pressures are in the same unit, and the ratio has no unit.
+**Formula:** $\dfrac{n_\text{B}}{n_\text{A}} = \dfrac{p_\text{B}V/(RT)}{p_\text{A}V/(RT)} = \dfrac{p_\text{B}}{p_\text{A}}$
+**Conversions:** None needed: the pressures are in the same unit, and the ratio has no unit. As a percentage $0.60 = 60\,\%$.
 **Substitution:** $$
 \begin{aligned}
 \dfrac{n_\text{B}}{n_\text{A}} &= \dfrac{60\,\text{kPa}}{100\,\text{kPa}} \\
-&= 0.60
+&= 0.60 \\
+&= 60\,\%
 \end{aligned}
-$$ and $1 - 0.60 = 0.40$. The amount of substance is $n_\text{B} = 0.60 \cdot 0.0602\,\text{mol} = 0.0361\,\text{mol}$.
-**Answer:** The amount of substance of gas B is $40\,\%$ smaller than that of gas A, $n_\text{B} \approx 0.036\,\text{mol}$. With the same volume and temperature, a lower pressure means fewer particles in the vessel.
-**Reasonableness:** At the other temperature the ratio is the same: $\dfrac{30\,\text{kPa}}{50\,\text{kPa}} = 0.60$ at $200\,\text{K}$. The ratio does not depend on the temperature, because both pressures grow in the same proportion. The line of gas B is below the line of gas A in the graph, which fits a smaller amount of substance.
+$$
+**Answer:** The amount of substance of gas B is about $60\,\%$ of that of gas A, that is, $40\,\%$ smaller. The answer has two significant figures, like the values read from the graph. With the same volume and temperature, a lower pressure means fewer particles in the vessel.
+**Reasonableness:** At the other temperature the ratio is the same: $\dfrac{30\,\text{kPa}}{50\,\text{kPa}} = 0.60$ at $200\,\text{K}$. The ratio does not depend on the temperature, because both pressures grow in the same proportion. Check with amounts of substance: $n_\text{A} = \dfrac{100\,000\,\text{Pa} \cdot 2.0 \cdot 10^{-3}\,\text{m}^3}{8.31\,\text{J/(mol K)} \cdot 400\,\text{K}} = 0.0602\,\text{mol}$ and $n_\text{B} = 0.0361\,\text{mol}$, so $0.0361 : 0.0602 = 0.60$. The line of gas B is below the line of gas A in the graph, which fits a smaller amount of substance.
+
+### b)
+**Given:** points of gas A $(200\,\text{K};\ 50\,\text{kPa})$ and $(400\,\text{K};\ 100\,\text{kPa})$; points of gas B $(200\,\text{K};\ 30\,\text{kPa})$ and $(400\,\text{K};\ 60\,\text{kPa})$; the vessels are rigid, so the volume and the amount of substance are constant
+**Find:** the temperature $\theta_0$ in degrees Celsius at which the pressure of gas A would be zero according to the extension of the line, and why the line of gas B ends at the same point
+**Principle:** From the ideal gas law $p = \dfrac{nR}{V}\,T$, so at constant volume the pressure is directly proportional to the kelvin temperature and the line passes through the origin (chapter *Determining absolute zero*). The extension is a prediction of the model: a real gas condenses into a liquid before that.
+**Reading the graph:** Two points are read from the line of gas A: $(200\,\text{K};\ 50\,\text{kPa})$ and $(400\,\text{K};\ 100\,\text{kPa})$; they are at the crossings of the gridlines.
+**Formula:** The slope $k = \dfrac{p_2 - p_1}{T_2 - T_1}$ and the line $p = p_1 + k\,(T - T_1)$. When $p = 0$, $T_0 = T_1 - \dfrac{p_1}{k}$ and $\theta_0 = T_0 - 273.15\,\text{K}$ in degrees Celsius.
+**Conversions:** The slope in $\text{kPa/K}$ is enough, since $p_1$ and $k$ use the same pressure unit; at the end kelvins to degrees Celsius: $\theta = T - 273.15$.
+**Substitution:** $$
+\begin{aligned}
+k &= \dfrac{100\,\text{kPa} - 50\,\text{kPa}}{400\,\text{K} - 200\,\text{K}} \\ &= 0.25\,\text{kPa/K} \\
+\dfrac{p_1}{k} &= \dfrac{50\,\text{kPa}}{0.25\,\text{kPa/K}} = 200\,\text{K} \\ T_0 &= 200\,\text{K} - 200\,\text{K} = 0\,\text{K} \\
+\theta_0 &= 0 - 273.15 = -273.15\,{}^\circ\text{C}
+\end{aligned}
+$$
+**Answer:** $\theta_0 \approx -273\,{}^\circ\text{C}$. The line of gas B is similar: $k = 0.15\,\text{kPa/K}$, so that $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$. The amount of substance affects only the slope $\dfrac{nR}{V}$, not where the line meets the temperature axis, so all the lines end at the same point, absolute zero.
+**Reasonableness:** The result is absolute zero, $0\,\text{K} = -273.15\,{}^\circ\text{C}$, which agrees with what the ideal gas law predicts. The extension reaches as far as the whole measured range ($200\,\text{K}$ from the measured points to zero), so it is a prediction, not a measurement.
 
 ### c)
-**Given:** the point of gas A $(400\,\text{K};\ 100\,\text{kPa})$, the new temperature $\theta_2 = -20\,{}^\circ\text{C}$; the volume and the amount of substance do not change
+**Given:** point of gas A $(400\,\text{K};\ 100\,\text{kPa})$, new temperature $\theta_2 = -20\,{}^\circ\text{C}$; the volume and the amount of substance do not change
 **Find:** the pressure $p_2$ of gas A at $-20\,{}^\circ\text{C}$
 **Principle:** The vessel is sealed and rigid, so $n$ and $V$ are constant. By the ideal gas law the pressure is directly proportional to the kelvin temperature, $\dfrac{p}{T} = \dfrac{nR}{V}$ = constant (chapter *Changes of state of a gas and Boyle's law*). The temperature must be in kelvins.
 **Formula:** $\dfrac{p_2}{T_2} = \dfrac{p_1}{T_1}$, so $p_2 = p_1 \dfrac{T_2}{T_1}$
@@ -656,51 +656,42 @@ p_2 &= 100\,\text{kPa} \cdot \dfrac{253.15\,\text{K}}{400\,\text{K}} \\
 &= 63.3\,\text{kPa}
 \end{aligned}
 $$
-**Answer:** $p_2 \approx 63\,\text{kPa}$, two significant figures like the values read from the graph.
-**Reasonableness:** The temperature $253\,\text{K}$ is between the graph points $200\,\text{K}$ and $400\,\text{K}$, so the pressure must be between $50\,\text{kPa}$ and $100\,\text{kPa}$. Check with the ideal gas law: $$
-\begin{aligned}
-n_\text{A}RT_2 &= 0.0602\,\text{mol} \\
-&\cdot 8.31\,\text{J/(mol K)} \\
-&\cdot 253.15\,\text{K} \\
-&= 126.6\,\text{J} \\
-p_2 &= \dfrac{n_\text{A}RT_2}{V} \\
-&= \dfrac{126.6\,\text{J}}{2.0 \cdot 10^{-3}\,\text{m}^3} \\
-&= 63\,\text{kPa}
-\end{aligned}
-$$
+**Answer:** $p_2 \approx 63\,\text{kPa}$. The answer has two significant figures, like the values read from the graph.
+**Reasonableness:** The temperature $253\,\text{K}$ lies between the points $200\,\text{K}$ and $400\,\text{K}$ of the graph, so the pressure must lie between $50\,\text{kPa}$ and $100\,\text{kPa}$. Check with the slope of part b: $p_2 = 0.25\,\text{kPa/K} \cdot 253.15\,\text{K} = 63\,\text{kPa}$.
 
 ### Yleisiä virheitä
-- In part a the volume is not converted to cubic metres ($2.0\,\textsf{l}$ is substituted as the number $2.0$) or the pressure is not converted to pascals, which gives the wrong power of ten.
-- In part b the pressures are compared at different temperatures, for example gas A at $400\,\text{K}$ with gas B at $200\,\text{K}$.
-- In part b the answer is $60\,\%$, which is the ratio $n_\text{B}/n_\text{A}$, although the question asks how much smaller the amount of substance is.
-- In part c $-20$ is substituted as the temperature without converting it to kelvins, or the proportion is calculated from the Celsius temperatures.
+- In part a the pressures are compared at different temperatures, for example the pressure of gas A at $400\,\text{K}$ with the pressure of gas B at $200\,\text{K}$.
+- In part a the answer is $40\,\%$, which is the difference, although the question asks what percentage $n_\text{B}$ is of $n_\text{A}$.
+- In part b the line is extended to zero on the Celsius scale instead of absolute zero, or the $0$ is not converted to degrees Celsius, giving $0\,{}^\circ\text{C}$.
+- In part c $-20$ is substituted as the temperature without converting to kelvins, or the pressure is calculated by proportion from Celsius temperatures.
 
 ### Hyväksytään myös
-- In part a the amount of substance can be calculated from the slope of the line: $\dfrac{p}{T} = 0.25\,\text{kPa/K}$ and $n = \dfrac{V}{R} \cdot \dfrac{p}{T}$.
-- In part c the pressure can be calculated with the ideal gas law $p = \dfrac{nRT}{V}$ from the amount of substance of part a.
+- In part b the zero can be reasoned from the proportionality: $\dfrac{p}{T} = 0.25\,\text{kPa/K}$ is constant, so $p = 0$ when $T = 0\,\text{K}$.
+- In part c the pressure can be calculated with the ideal gas law $p = \dfrac{nRT}{V}$, when $n = 0.0602\,\text{mol}$.
 
 ## fy9-kaasut-s9
 
 ### a)
-**Given:** from the graph the pressure $p = 250\,\text{kPa}$ is constant and the volume grows from $V_1 = 1.0\,\textsf{l}$ to $V_2 = 4.0\,\textsf{l}$
-**Find:** the work $W$ done by the gas
-**Principle:** When the pressure stays constant, the work done by the gas is the pressure times the change in volume (chapter *Work done by a gas and the heat engine*). In the graph this is the area of the rectangle between the segment and the $V$ axis.
+**Given:** the gas receives heat $Q = 2.60\,\text{kJ}$; from the graph the pressure $p = 250\,\text{kPa}$ is constant and the volume grows from $V_1 = 1.0\,\textsf{l}$ to $V_2 = 4.0\,\textsf{l}$
+**Find:** the change in internal energy $\Delta U$
+**Principle:** Conservation of energy: the change in the internal energy of the gas is the energy transferred to it as heat minus the work done by the gas, $\Delta U = Q - W_\text{k}$ (chapter *Internal energy, heat and conservation of energy*). When the pressure stays constant, the work done by the gas is $W_\text{k} = p\,\Delta V$ (chapter *Work done by a gas and the heat engine*); in the graph it is the area of the rectangle between the segment and the $V$ axis.
 **Reading the graph:** The graph is a horizontal segment at the height $250\,\text{kPa}$. Its end points are $V = 1.0\,\textsf{l}$ and $V = 4.0\,\textsf{l}$.
-**Formula:** $W = p\,\Delta V = p\,(V_2 - V_1)$
-**Conversions:** $\Delta V = 4.0\,\textsf{l} - 1.0\,\textsf{l} = 3.0\,\textsf{l} = 3.0 \cdot 10^{-3}\,\text{m}^3$ and $p = 250\,000\,\text{Pa}$; also $1\,\text{kPa} \cdot 1\,\textsf{l} = 1\,\text{J}$.
+**Formula:** $W_\text{k} = p\,(V_2 - V_1)$ and $\Delta U = Q - W_\text{k}$
+**Conversions:** $\Delta V = 4.0\,\textsf{l} - 1.0\,\textsf{l} = 3.0\,\textsf{l} = 3.0 \cdot 10^{-3}\,\text{m}^3$, $p = 250\,000\,\text{Pa}$ and $Q = 2.60\,\text{kJ} = 2600\,\text{J}$.
 **Substitution:** $$
 \begin{aligned}
-W &= 250\,000\,\text{Pa} \cdot 3.0 \cdot 10^{-3}\,\text{m}^3 \\
-&= 750\,\text{J}
+W_\text{k} &= 250\,000\,\text{Pa} \cdot 3.0 \cdot 10^{-3}\,\text{m}^3 \\ &= 750\,\text{J} \\
+\Delta U &= 2600\,\text{J} - 750\,\text{J} \\
+&= 1850\,\text{J}
 \end{aligned}
 $$
-**Answer:** $W \approx 750\,\text{J}$, that is $7.5 \cdot 10^{2}\,\text{J}$, two significant figures like the values read from the graph. The work is positive, because the gas expands and pushes the piston.
-**Reasonableness:** The unit is right, since $\text{Pa} \cdot \text{m}^3 = \text{N} \cdot \text{m} = \text{J}$. The rectangle has the height $250$ and the width $3.0$ units ($\text{kPa}$ and $\textsf{l}$), and $250 \cdot 3.0 = 750$.
+**Answer:** $\Delta U \approx 1.85\,\text{kJ}$. In a subtraction the number of decimals decides: $Q = 2.60\,\text{kJ}$ and $W_\text{k} = 0.75\,\text{kJ}$ are given to a hundredth of a kilojoule, so the result is $1.85\,\text{kJ}$. The internal energy increases.
+**Reasonableness:** The unit is right, since $\text{Pa} \cdot \text{m}^3 = \text{N} \cdot \text{m} = \text{J}$. The work $750\,\text{J}$ is less than a third of the heat $2600\,\text{J}$, and the remaining $71\,\%$ of the heat increases the internal energy, which fits the heating of the gas (part c).
 
 ### b)
 **Given:** initial state $p = 250\,\text{kPa}$, $V_1 = 1.0\,\textsf{l}$ and $\theta_1 = 20\,{}^\circ\text{C}$; ideal gas, $R = 8.31\,\text{J/(mol K)}$
 **Find:** the amount of substance $n$
-**Principle:** The state of an ideal gas obeys the ideal gas law $pV = nRT$ (chapter *The ideal gas law*). Three quantities of the initial state are known, so the amount of substance follows from it.
+**Principle:** The state of an ideal gas obeys the ideal gas law $pV = nRT$ (chapter *The ideal gas law*). The three quantities of the initial state are known, so the amount of substance follows from it.
 **Formula:** $pV = nRT$, so $n = \dfrac{pV_1}{RT_1}$
 **Conversions:** $T_1 = (20 + 273.15)\,\text{K} = 293.15\,\text{K}$, $V_1 = 1.0 \cdot 10^{-3}\,\text{m}^3$ and $p = 250\,000\,\text{Pa}$.
 **Substitution:** $$
@@ -710,8 +701,8 @@ n &= \dfrac{250\,000\,\text{Pa} \cdot 1.0 \cdot 10^{-3}\,\text{m}^3}{8.31\,\text
 &= 0.1026\,\text{mol}
 \end{aligned}
 $$
-**Answer:** $n \approx 0.10\,\text{mol}$, two significant figures like the volume $1.0\,\textsf{l}$.
-**Reasonableness:** The unit is right, since $\text{J} : (\text{J/mol}) = \text{mol}$. Order of magnitude: $1.0\,\textsf{l}$ of air at room temperature and atmospheric pressure is about $0.04\,\text{mol}$, and the pressure is about $2.5$ times as high, so $0.10\,\text{mol}$ fits.
+**Answer:** $n \approx 0.10\,\text{mol}$. The answer has two significant figures, like the volume $1.0\,\textsf{l}$.
+**Reasonableness:** The unit is right, since $\text{J} : (\text{J/mol}) = \text{mol}$. Order of magnitude: $1.0\,\textsf{l}$ of air at room temperature and atmospheric pressure is about $0.04\,\text{mol}$, and the pressure of the gas is about $2.5$ times as high, so $0.10\,\text{mol}$ fits.
 
 ### c)
 **Given:** $p = 250\,\text{kPa}$ constant, $V_2 = 4.0\,\textsf{l}$, $n = 0.1026\,\text{mol}$, $R = 8.31\,\text{J/(mol K)}$
@@ -726,20 +717,22 @@ T_2 &= \dfrac{250\,000\,\text{Pa} \cdot 4.0 \cdot 10^{-3}\,\text{m}^3}{0.1026\,\
 &= 1173\,\text{K}
 \end{aligned}
 $$
-**Answer:** $T_2 \approx 1.2 \cdot 10^{3}\,\text{K}$, about $900\,{}^\circ\text{C}$. The answer has two significant figures like the volumes $1.0\,\textsf{l}$ and $4.0\,\textsf{l}$. The intermediate result $1173\,\text{K}$ is unrounded.
-**Reasonableness:** The volume quadruples at constant pressure, so the kelvin temperature must also quadruple: $T_2 = T_1 \dfrac{V_2}{V_1} = 293.15\,\text{K} \cdot 4.0 = 1173\,\text{K}$. The temperature of the gas rises by about $880\,\text{K}$.
+**Answer:** $T_2 \approx 1.2 \cdot 10^{3}\,\text{K}$, about $900\,{}^\circ\text{C}$. The answer has two significant figures, like the volumes $1.0\,\textsf{l}$ and $4.0\,\textsf{l}$. The intermediate result $1173\,\text{K}$ is unrounded.
+**Reasonableness:** The volume becomes four times as large at constant pressure, so the kelvin temperature must also become four times as large: $T_2 = T_1 \dfrac{V_2}{V_1} = 293.15\,\text{K} \cdot 4.0 = 1173\,\text{K}$. The temperature of the gas rises by about $880\,\text{K}$. About $900\,{}^\circ\text{C}$ is a high temperature, so the situation would need, for example, a metal cylinder heated in a furnace; the task is an idealised graph task.
 
 ### d)
-**Find:** whether the heat $Q$ is greater than, equal to or smaller than the work $W$
-**Principle:** Conservation of energy: the change in the internal energy of the gas is the energy transferred to it as heat minus the work done by the gas, $\Delta U = Q - W$, so $Q = \Delta U + W$ (chapter *Internal energy, heat and conservation of energy*). The internal energy of an ideal gas grows when the temperature rises.
-**Model answer:** The temperature of the gas rises from $293\,\text{K}$ to $1.2 \cdot 10^{3}\,\text{K}$, so the mean kinetic energy of its particles and its internal energy increase: $\Delta U > 0$. By conservation of energy $Q = \Delta U + W$. The heat the gas receives is enough both for the work $750\,\text{J}$ and for the increase in internal energy. Therefore $Q$ is greater than $W$. If the temperature stayed constant, $\Delta U = 0$ and $Q = W$, but here the temperature rises.
+**Find:** why the heat $Q$ is greater than the work $W_\text{k}$ done by the gas
+**Principle:** Conservation of energy: the change in the internal energy of the gas is the energy transferred to it as heat minus the work done by the gas, $\Delta U = Q - W_\text{k}$, so $Q = \Delta U + W_\text{k}$ (chapter *Internal energy, heat and conservation of energy*). The internal energy of an ideal gas grows when the temperature rises.
+**Model answer:** The temperature of the gas rises from $293\,\text{K}$ to $1.2 \cdot 10^{3}\,\text{K}$, so the mean kinetic energy of its particles and its internal energy increase: $\Delta U > 0$. By conservation of energy $Q = \Delta U + W_\text{k}$. The heat the gas receives, $2.60\,\text{kJ}$, is enough both for the work $750\,\text{J}$ and for the increase in internal energy $1.85\,\text{kJ}$. Therefore $Q$ is greater than $W_\text{k}$. If the temperature stayed constant, $\Delta U = 0$ and $Q = W_\text{k}$, but here the temperature rises.
 
 ### Yleisiä virheitä
-- In part a the work is calculated as $pV_2 = 1000\,\text{J}$ or $pV_1$, although the work is the pressure times the change in volume $p\,\Delta V$.
+- In part a $W_\text{k}$ is not subtracted and $\Delta U$ is given as equal to $Q$, or the work is calculated wrongly as the product $pV_2 = 1000\,\text{J}$ instead of $p\,\Delta V$.
+- In part a the work is added to the heat, $\Delta U = Q + W_\text{k} = 3350\,\text{J}$, although the gas does the work itself.
 - In part b $20$ is substituted as the temperature instead of $293\,\text{K}$, or the litres are not converted to cubic metres.
-- In part c the temperature is not converted from degrees Celsius to kelvins or the answer says that the Celsius temperature quadruples ($80\,{}^\circ\text{C}$).
-- In part d the answer is $Q = W$ without noticing that the temperature and the internal energy of the gas increase.
+- In part c the temperature is not converted from degrees Celsius to kelvins, or the answer is that the temperature becomes four times as large in degrees Celsius ($80\,{}^\circ\text{C}$).
+- In part d the answer is $Q = W_\text{k}$ without thinking that the temperature and the internal energy of the gas increase.
 
 ### Hyväksytään myös
-- In part c the temperature can be calculated directly from the constant-pressure relation $\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}$ without the amount of substance.
+- In part a the result can be given in joules or kilojoules: $1850\,\text{J} = 1.85\,\text{kJ}$.
+- In part c the temperature can be calculated directly from the constant-pressure expression $\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}$ without the amount of substance.
 - In part c the temperature can be given in degrees Celsius: $T_2 - 273.15 \approx 900\,{}^\circ\text{C}$.

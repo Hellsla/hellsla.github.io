@@ -20,8 +20,8 @@
           "text": "Kuinka suuri on generaattorin jännitteen huippuarvo? Kuinka suuri on sen tehollinen arvo?",
           "hints": [
             "Mikä saa käämin läpi kulkevan magneettivuon muuttumaan, kun käämi pyörii? Milloin jännite on suurimmillaan?",
-            "Pyörivän käämin jännitteen huippuarvo on $e_0 = NBA \\cdot 2\\pi f$. Tehollinen arvo $U$ on tasajännite, joka antaa saman keskimääräisen tehon.",
-            "Laske ensin huippuarvo $e_0$. Tarvitset magneettivuon tiheyden $B$, pinta-alan $A$, kierrosten määrän $N$ ja kulmataajuuden $2\\pi f$. Sinimuotoisen jännitteen tehollinen arvo saadaan jakamalla huippuarvo luvulla $\\sqrt{2}$."
+            "Pyörivän käämin jännitteen huippuarvo on $u_0 = NBA \\cdot 2\\pi f$. Tehollinen arvo $U$ on tasajännite, joka antaa saman keskimääräisen tehon.",
+            "Laske ensin huippuarvo $u_0$. Tarvitset magneettivuon tiheyden $B$, pinta-alan $A$, kierrosten määrän $N$ ja kulmataajuuden $2\\pi f$. Sinimuotoisen jännitteen tehollinen arvo saadaan jakamalla huippuarvo luvulla $\\sqrt{2}$."
           ],
           "answer": [
             {
@@ -46,17 +46,17 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$e_0 = NBA \\cdot 2\\pi f$ ja $U = \\dfrac{e_0}{\\sqrt{2}}$"
+              "detail": "$u_0 = NBA \\cdot 2\\pi f$ ja $U = \\dfrac{u_0}{\\sqrt{2}}$"
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\ne_0 &= 60 \\cdot 0{,}50\\,\\text{T} \\cdot 0{,}060\\,\\text{m}^2 \\\\\n&\\cdot 2\\pi \\cdot 50\\,\\text{Hz} \\\\\n&\\approx 565\\,\\text{V}\n\\end{aligned}\n$$ ja $U \\approx 400\\,\\text{V}$"
+              "detail": "$$\n\\begin{aligned}\nu_0 &= 60 \\cdot 0{,}50\\,\\text{T} \\cdot 0{,}060\\,\\text{m}^2 \\\\\n&\\cdot 2\\pi \\cdot 50\\,\\text{Hz} \\\\\n&\\approx 570\\,\\text{V}\n\\end{aligned}\n$$ ja $U \\approx 400\\,\\text{V}$"
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$e_0 \\approx 570\\,\\text{V}$ ja $U \\approx 400\\,\\text{V}$ kahdella merkitsevällä numerolla, kuten $0{,}50\\,\\text{T}$ ja $0{,}060\\,\\text{m}^2$"
+              "detail": "$u_0 \\approx 570\\,\\text{V}$ ja $U \\approx 400\\,\\text{V}$ kahdella merkitsevällä numerolla, kuten $0{,}50\\,\\text{T}$ ja $0{,}060\\,\\text{m}^2$"
             }
           ]
         },
@@ -960,7 +960,7 @@
           "text": "Lue aineistosta LHC:n kehän pituus. Lue myös, kuinka monta kierrosta protonit kiertävät sekunnissa. Laske näistä protonien vauhti ja vertaa sitä valon nopeuteen. Mitä vertailusta voi päätellä ja mitä ei? Ota huomioon, millä tarkkuudella aineiston luvut on annettu.",
           "hints": [
             "Mitä tietoja tarvitset vauhdin laskemiseen? Etsi ne CERNin sivun kohdasta *Facts and figures*.",
-            "Vauhti on $v = \\dfrac{s}{t}$. Protoni kiertää $N$ kierrosta sekunnissa, ja kehän pituus on $l$. Silloin matka sekunnissa on $s = Nl$.",
+            "Vauhti on $v = \\dfrac{s}{t}$. Protoni kiertää $N$ kierrosta sekunnissa, ja kehän pituus on $\\ell$. Silloin matka sekunnissa on $s = Nl$.",
             "Sijoita kehän pituus metreinä ja kierrosten määrä sekunnissa. Vertaa vauhtia valon nopeuteen osamäärällä $\\dfrac{v}{c}$. Kuinka monta merkitsevää numeroa aineiston luvuissa on? Mitä erosta voi sen perusteella päätellä?"
           ],
           "answer": {
@@ -1229,8 +1229,8 @@
           "points": 4,
           "text": "Kuinka suuri on pienin tulokulma, jolla valo heijastuu kokonaan? Valo tulee akryylistä ilmaan.",
           "hints": [
-            "Kummasta aineesta kumpaan valon täytyy kulkea, jotta kokonaisheijastus on mahdollinen? Mikä on taittokulma rajakulmassa?",
-            "Rajakulmassa taittokulma on $90^\\circ$. Siksi $n\\sin\\alpha_\\text{r} = 1{,}00 \\cdot \\sin 90^\\circ$.",
+            "Kummasta aineesta kumpaan valon täytyy kulkea, jotta kokonaisheijastus on mahdollinen? Mikä on taitekulma rajakulmassa?",
+            "Rajakulmassa taitekulma on $90^\\circ$. Siksi $n\\sin\\alpha_\\text{r} = 1{,}00 \\cdot \\sin 90^\\circ$.",
             "Ratkaise $\\sin\\alpha_\\text{r}$ symbolein ja sijoita a-kohdan taitekerroin. Kulman saat käänteisfunktiolla $\\arcsin$. Laskimessa se on $\\sin^{-1}$."
           ],
           "answer": {
@@ -1240,7 +1240,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että kokonaisheijastus on mahdollinen vain, kun valo tulee tiheämmästä aineesta (akryyli, $n = 1{,}5$) harvempaan (ilma, $n = 1{,}00$). Rajakulmassa taittokulma on $90^\\circ$.",
+              "text": "Perustelee, että kokonaisheijastus on mahdollinen vain, kun valo tulee tiheämmästä aineesta (akryyli, $n = 1{,}5$) harvempaan (ilma, $n = 1{,}00$). Rajakulmassa taitekulma on $90^\\circ$.",
               "tag": "concept",
               "points": 1
             },

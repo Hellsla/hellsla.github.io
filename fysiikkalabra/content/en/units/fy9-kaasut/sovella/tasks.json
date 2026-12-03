@@ -213,7 +213,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "The hour in seconds, $1\\,\\text{h} = 3600\\,\\text{s}$; three significant figures."
+              "detail": "The hour in seconds, $1\\,\\text{h} = 3600\\,\\text{s}$; two or three significant figures ($\\eta_\\text{s} = 36\\,\\%$ is given to two)."
             },
             {
               "key": "reasonableness",
@@ -387,7 +387,7 @@
           "id": "d",
           "kind": "word",
           "points": 5,
-          "text": "Another group made the same measurement, but the tip of their syringe was connected to a tube that held $1.5\\,\\text{ml}$ of air and stayed outside the bath at room temperature. Because the air in the tube belongs to the enclosed amount of air, the group added the tube's $1.5\\,\\text{ml}$ to every volume read from the syringe's scale. How does this change their line and their estimate of absolute zero? Assess whether the error can be removed by repeating the measurements.",
+          "text": "Another group made the same measurement, but the tip of their syringe was connected to a tube that held $1.5\\,\\text{ml}$ of air and stayed outside the bath at room temperature. Because the air in the tube belongs to the enclosed amount of air, the group added the tube's $1.5\\,\\text{ml}$ to every volume read from the syringe's scale. How does this change their line and their estimate of absolute zero? Calculate by how many kelvins their estimate of absolute zero shifts. Also assess whether the error can be removed by repeating the measurements.",
           "hints": [
             "The air in the tube is part of the closed amount of air, but at what temperature is it? What happens to its volume when the temperature of the bath rises?",
             "The total volume is $V = V_\\text{syringe} + V_\\text{tube}$. For each part separately, think about whether it changes with the temperature. What does that do to the slope of the line, and what to the intercept on the vertical axis?",
@@ -438,7 +438,7 @@
           "text": "Assess the first inventor's brochure. What in the brochure is true and what is not? Justify.",
           "hints": [
             "The brochure makes two claims: energy is conserved, and so the engine breaks no law of nature. Is the first claim true? Does the second follow from it?",
-            "Conservation of energy only says that the total amount of energy does not change. A heat engine takes heat $Q_1$ from a warm source, does work $W$ and gives out heat $Q_2$: $W = Q_1 - Q_2$.",
+            "Conservation of energy only says that the total amount of energy does not change. A heat engine takes heat $Q_1$ from a warm source, does work $W_\\text{k}$ and gives out heat $Q_2$: $W_\\text{k} = Q_1 - Q_2$.",
             "See where the engine of the brochure could give out the heat $Q_2$ and which temperatures it has available. Finally, assess whether the project is worth funding, and justify."
           ],
           "criteria": [
@@ -493,7 +493,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "Energy is conserved: $$\n30\\,\\text{kW} + 470\\,\\text{kW} = 500\\,\\text{kW}\n$$; the machine gives almost all the heat it takes to the cold."
+              "detail": "Energy is conserved: $$\n30\\,\\text{kW} + 470\\,\\text{kW} = 500\\,\\text{kW}\n$$; the machine gives almost all the heat it takes to the cold, and $6\\,\\%$ is below the limit $23\\,\\text{K} : 276\\,\\text{K} \\approx 8\\,\\%$ allowed by the temperature difference."
             }
           ]
         },
@@ -581,7 +581,7 @@
           "id": "b",
           "kind": "word",
           "points": 6,
-          "text": "Assess whether the group's conclusion is justified. Name the most important sources of error in the measurement and tell in which direction each changes the result.",
+          "text": "Assess whether the group's conclusion is justified. Name the most important sources of error in the measurement and tell in which direction each changes the result. Estimate the size of the effect of at least two sources of error by recalculating the result.",
           "hints": [
             "What did the group assume about the air in the bottle and about the measurement when it calculated the amount of substance from the ideal gas law? Do the assumptions hold right after pumping?",
             "Each source of error affects either the calculated amount of substance $\\Delta n$ or the weighed mass $\\Delta m$, and $M = \\dfrac{\\Delta m}{\\Delta n}$. For each one, think about whether the numerator or the denominator grows or shrinks and in which direction the result moves.",
@@ -731,7 +731,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Three significant figures and the unit $\\text{kPa}$."
+              "detail": "Two or three significant figures ($\\mu_0 = 0.60$ is given to two) and the unit $\\text{kPa}$."
             }
           ]
         },
@@ -899,12 +899,12 @@
           "text": "The efficiency of the plant stays clearly below $100\\,\\%$. Use the working principle of a heat engine to explain why not all the heat of the reactor can be turned into electrical energy, even if the turbine and the generator worked without friction and other losses. Use the steam temperature of the source and the temperature of the seawater in your justification.",
           "hints": [
             "What does the plant take in, what does it do and what does it give out? Why does the plant need the seawater?",
-            "Describe the plant as a heat engine: it takes heat $Q_1$ from a hot source, does work $W$ and gives out heat $Q_2$ to a colder place: $W = Q_1 - Q_2$. Does the heat $Q_2$ disappear if friction is removed?",
+            "Describe the plant as a heat engine: it takes heat $Q_1$ from a hot source, does work $W_\\text{k}$ and gives out heat $Q_2$ to a colder place: $W_\\text{k} = Q_1 - Q_2$. Does the heat $Q_2$ disappear if friction is removed?",
             "Convert the steam temperature of the source to kelvins and compare it with the temperature of the seawater. How large is the temperature difference compared with the temperature of the hot source, and what does it tell you about how large a share of the heat can become work?"
           ],
           "criteria": [
             {
-              "text": "Describes the plant as a heat engine: it takes the heat $Q_1$ from the hot source, does the work $W$ in the turbine and gives the heat $Q_2$ to the colder seawater, and by the conservation of energy $W = Q_1 - Q_2$.",
+              "text": "Describes the plant as a heat engine: it takes the heat $Q_1$ from the hot source, does the work $W_\\text{k}$ in the turbine and gives the heat $Q_2$ to the colder seawater, and by the conservation of energy $W_\\text{k} = Q_1 - Q_2$.",
               "tag": "concept",
               "points": 1
             },
@@ -972,37 +972,32 @@
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Determine the amount of substance of gas A.",
+          "text": "What percentage of the amount of substance of gas A is the amount of substance of gas B? Justify the comparison.",
           "hints": [
-            "Which quantities do you need to calculate the amount of substance with the ideal gas law? Which do you read from the graph, and which is given in the task?",
-            "From $pV = nRT$ you get $n = \\dfrac{pV}{RT}$. The volume is the volume of the vessel, and the pressure and temperature are read from the same point of the line of gas A.",
-            "Choose a point on the line whose values you can read accurately. Convert kilopascals to pascals and litres to cubic metres, and check the result with a second point."
+            "The vessels are identical. Which quantity of the gases differs if the amounts of substance are different at the same temperature?",
+            "Write the ideal gas law for each gas and divide the equations by each other. Which quantities cancel?",
+            "Read the pressures of both gases at the same temperature and calculate the ratio $\\dfrac{n_\\text{B}}{n_\\text{A}}$. Convert the ratio to a percentage."
           ],
           "answer": {
-            "value": 0.0602,
-            "unit": "mol",
-            "tolerance": 0.03
+            "value": 60.0,
+            "unit": "%",
+            "tolerance": 0.05
           },
           "criteria": [
             {
-              "key": "graph_read",
-              "points": 1,
-              "detail": "A point of gas A is read from the graph, for example $(400\\,\\text{K};\\ 100\\,\\text{kPa})$; the volume of the vessel is $2.0\\,\\textsf{l}$."
-            },
-            {
-              "key": "equation",
-              "points": 1,
-              "detail": "The ideal gas law $pV = nRT$, so $n = \\dfrac{pV}{RT}$."
+              "text": "Justifies that the volume and the temperature of the vessels are the same, so the amount of substance is directly proportional to the pressure: $\\dfrac{n_\\text{B}}{n_\\text{A}} = \\dfrac{p_\\text{B}}{p_\\text{A}}$.",
+              "tag": "concept",
+              "points": 2
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\nn &= \\dfrac{100\\,000\\,\\text{Pa} \\cdot 2.0 \\cdot 10^{-3}\\,\\text{m}^3}{8.31\\,\\text{J/(mol K)} \\cdot 400\\,\\text{K}} \\\\\n&\\approx 0.060\\,\\text{mol}\n\\end{aligned}\n$$"
+              "detail": "At the same temperature $T = 400\\,\\text{K}$: $\\dfrac{n_\\text{B}}{n_\\text{A}} = \\dfrac{60\\,\\text{kPa}}{100\\,\\text{kPa}} = 0.60$, so $n_\\text{B}$ is $60\\,\\%$ of the amount of substance of gas A."
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Litres to cubic metres and kilopascals to pascals; two significant figures. The other point, $(200\\,\\text{K};\\ 50\\,\\text{kPa})$, gives the same amount of substance."
+              "detail": "The comparison is made at the same temperature from two readings of the graph; the result as a percentage."
             }
           ]
         },
@@ -1010,32 +1005,37 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "By what percentage is the amount of substance of gas B smaller than that of gas A? Justify the comparison.",
+          "text": "Extend the line of gas A in the graph towards lower temperatures until the pressure is zero. At what temperature, in degrees Celsius, does this happen? Explain why the line of gas B ends at the same point.",
           "hints": [
-            "The vessels are identical. Which quantity of the gases differs if the amounts of substance differ at the same temperature?",
-            "Write the ideal gas law for each gas and divide the equations by each other. Which quantities cancel?",
-            "Read the pressure of both gases at the same temperature and calculate the ratio. The percentage difference is $\\dfrac{n_\\text{A} - n_\\text{B}}{n_\\text{A}}$."
+            "What does the shape of the line in the graph tell you about the dependence of the pressure on the kelvin temperature? What is assumed when the line is extended?",
+            "Calculate the slope $k = \\dfrac{\\Delta p}{\\Delta T}$ from two points read from the graph and write the equation of the line $p = p_1 + k\\,(T - T_1)$. Set $p = 0$.",
+            "Use the points $(200\\,\\text{K};\\ 50\\,\\text{kPa})$ and $(400\\,\\text{K};\\ 100\\,\\text{kPa})$. Convert the kelvin temperature you get to degrees Celsius by subtracting $273.15$."
           ],
           "answer": {
-            "value": 40.0,
-            "unit": "%",
-            "tolerance": 0.05
+            "value": -273.15,
+            "unit": "°C",
+            "tolerance": 0.03
           },
           "criteria": [
             {
-              "text": "Justifies that the volume and temperature of the vessels are the same, so the amount of substance is directly proportional to the pressure: $\\dfrac{n_\\text{B}}{n_\\text{A}} = \\dfrac{p_\\text{B}}{p_\\text{A}}$.",
-              "tag": "concept",
-              "points": 2
+              "key": "graph_read",
+              "points": 1,
+              "detail": "The points of gas A $(200\\,\\text{K};\\ 50\\,\\text{kPa})$ and $(400\\,\\text{K};\\ 100\\,\\text{kPa})$ are read and the slope $k = 0.25\\,\\text{kPa/K}$ is calculated."
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "The equation of the line $p = p_1 + k\\,(T - T_1)$, from which $p = 0$ gives $T_0 = T_1 - \\dfrac{p_1}{k}$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "At the same temperature $T = 400\\,\\text{K}$: $\\dfrac{n_\\text{B}}{n_\\text{A}} = \\dfrac{60\\,\\text{kPa}}{100\\,\\text{kPa}} = 0.60$, so $n_\\text{B} \\approx 0.036\\,\\text{mol}$ and the difference is $40\\,\\%$."
+              "detail": "$T_0 = 200\\,\\text{K} - 200\\,\\text{K} = 0\\,\\text{K}$, that is, $\\theta_0 = -273\\,{}^\\circ\\text{C}$."
             },
             {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "The comparison is made at the same temperature from two read points; the result as a percentage."
+              "text": "Explains that the line of gas B ends at the same point: the volume is constant, so $p = \\dfrac{nR}{V}\\,T$ passes through the origin, and the amount of substance changes only the slope of the line; the extension is a prediction of the model, not a measurement.",
+              "tag": "concept",
+              "points": 1
             }
           ]
         },
@@ -1096,14 +1096,14 @@
           "id": "a",
           "kind": "calc",
           "points": 3,
-          "text": "How much work does the gas do as it expands?",
+          "text": "During the expansion the gas receives heat $2.60\\,\\text{kJ}$ from the surroundings. By how much does the internal energy of the gas change?",
           "hints": [
-            "What does the gas do to the piston as it expands? What does the area under the p–V graph tell you?",
-            "When the pressure is constant, the work is $W = p\\,\\Delta V$, the area of the rectangle between the graph and the $V$ axis.",
-            "Read the pressure and the initial and final volumes from the graph and find $\\Delta V$. Convert kilopascals to pascals and litres to cubic metres, so that the product is in joules."
+            "What is the heat received by the gas used for? What does the area under the p–V graph tell you?",
+            "Conservation of energy: $\\Delta U = Q - W_\\text{k}$. At constant pressure the work done by the gas is $W_\\text{k} = p\\,\\Delta V$, the area of the rectangle between the graph and the $V$ axis.",
+            "Read the pressure and the initial and final volumes from the graph and calculate $\\Delta V$. Convert kilopascals to pascals and litres to cubic metres, so that $W_\\text{k}$ is in joules. Subtract it from the heat."
           ],
           "answer": {
-            "value": 750.0,
+            "value": 1850.0,
             "unit": "J",
             "tolerance": 0.02
           },
@@ -1116,12 +1116,12 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "At constant pressure the work of the gas is $W = p\\,\\Delta V$, the area of the rectangle between the graph and the $V$ axis."
+              "detail": "At constant pressure the work done by the gas is $W_\\text{k} = p\\,\\Delta V$, and the first law is $\\Delta U = Q - W_\\text{k}$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$W = 250\\,\\text{kPa} \\cdot 3.0\\,\\textsf{l} = 750\\,\\text{J}$; two significant figures."
+              "detail": "$W_\\text{k} = 250\\,\\text{kPa} \\cdot 3.0\\,\\textsf{l} = 750\\,\\text{J}$ and $\\Delta U = 2600\\,\\text{J} - 750\\,\\text{J} = 1850\\,\\text{J}$, about $1.85\\,\\text{kJ}$."
             }
           ]
         },
@@ -1195,20 +1195,20 @@
           "id": "d",
           "kind": "word",
           "points": 3,
-          "text": "During the expansion the gas received heat $Q$ from its surroundings. Is $Q$ greater than, equal to or smaller than the work $W$ done by the gas? Justify.",
+          "text": "The temperature of the gas rose in part c, and the gas received the heat $Q = 2.60\\,\\text{kJ}$. Explain why the heat is greater than the work $W_\\text{k}$ done by the gas.",
           "hints": [
-            "What happens to the temperature and the internal energy of the gas during the expansion? What does the gas do with the heat it receives?",
-            "Conservation of energy: $Q = \\Delta U + W$. The internal energy of an ideal gas increases when its temperature rises.",
-            "Use part c to decide whether $\\Delta U$ is positive, zero or negative. Then compare $Q$ and $W$."
+            "What happens to the temperature and the internal energy of the gas in the expansion? What does the gas use the heat it receives for?",
+            "Conservation of energy: $Q = \\Delta U + W_\\text{k}$. The internal energy of an ideal gas grows when the temperature rises.",
+            "Decide from part c whether $\\Delta U$ is positive, zero or negative. Then compare $Q$ and $W_\\text{k}$."
           ],
           "criteria": [
             {
-              "text": "States that the temperature of the gas rises, so its internal energy increases: $\\Delta U > 0$.",
+              "text": "States that the temperature of the gas rises, so its internal energy grows: $\\Delta U > 0$.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Uses conservation of energy $Q = \\Delta U + W$ and concludes that the heat goes both to the work and to the increase in internal energy, so $Q > W$.",
+              "text": "Uses conservation of energy $Q = \\Delta U + W_\\text{k}$ and concludes that the heat goes both to the work and to the increase in internal energy, so $Q > W_\\text{k}$.",
               "tag": "concept",
               "points": 2
             }

@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a08354d9b60cd1ad
+CONTENT-HASH: 4022a6c4d47e4c89
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-1. [Minor] Gas-law graph task, hint 2 (en; same in fi, fi-easy) — at 390 px the inline stacked fractions in `V = \dfrac{nR}{p}\,T` and `k = \dfrac{nR}{p}` crowd the neighbouring lines. Use `\tfrac` or `nR/p` in the hints.
-2. [Minor] Engine task, hint 2 — the second sentence ("Think about what would happen to the engine...") is a question inside a relation hint; consider moving it to hint 1.
+- [Minor] s9 solution, CONVERSIONS — the three chains are aligned at their own `=` signs, so one row starts left of the other two; harmless (carried).
+- [Minor] fig `rengas` — bar labels "Δp = 230" and "Δp = 185" have no unit inside the figure; the axis carries it (carried).
+- [Minor] fig `kartta` — "1st law" against "first law" in the text; use "first law" in both (carried).
 
 ## Checked
-- Built preview/en/fy9-kaasut.html; Tehtävät cards at 390 and 1280 px with hints closed (labelled rows, one per line at 390) and all 93 hints open.
-- Open hint boxes read well at both widths; no formula outside its box; no horizontal overflow (scrollWidth equals viewport).
-- English reads naturally, decimal points, numbers with units in LaTeX.
+- Round 4 delta: rendered the s8 solution (card opened, every box open) from the built page at 390 px and 360 px, and opened the part b steps block at both widths.
+- The SUBSTITUTION row for k is now split into the fraction line and "= 0.25 kPa/K". Every row fits inside its white box at 390 px and 360 px, with nothing clipped.
+- A programmatic check of the s8 solution found no KaTeX element beyond the card edge. There is no horizontal page overflow (the document is exactly as wide as the viewport).
+- Units are LaTeX with thin spaces. Part b reads in order: given, find, principle, reading the graph, formula, conversions, substitution, answer, reasonableness.
+- The rest of the page is unchanged since the last PASS, so the earlier checks of the figures, the opening and the other solutions carry over. I did not reopen them this round.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish n/a (en) · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
