@@ -56,13 +56,13 @@ button.wait{animation:nudge 1.5s ease-in-out infinite}
 @keyframes nudge{50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--accent) 22%,transparent)}}
 button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .ico{width:44px;padding:0;display:inline-grid;place-items:center}
-.wrap:fullscreen,.wrap:-webkit-full-screen{max-width:none;height:100vh;box-sizing:border-box;background:var(--bg);padding:14px max(20px,env(safe-area-inset-left,0px));gap:10px;overflow:hidden}
+.wrap:fullscreen,.wrap:-webkit-full-screen{--fh:clamp(26px,3.6vw,46px);--fp:clamp(18px,2.2vw,28px);max-width:none;width:100%;height:100%;box-sizing:border-box;background:var(--bg);padding:14px max(20px,env(safe-area-inset-left,0px));gap:10px;overflow:hidden;display:grid;grid-template-rows:minmax(0,1fr) calc(var(--fh)*1.25 + var(--fp)*3.1 + 30px) auto;align-content:stretch}
 .wrap:fullscreen>.back,.wrap:fullscreen>.brand,.wrap:fullscreen>.crumb,.wrap:fullscreen>.hint,.wrap:fullscreen>.srcs{display:none}
-.wrap:fullscreen .stage{flex:1;min-height:0;display:flex;overflow:hidden;border-radius:14px}
+.wrap:fullscreen .stage{min-height:0;display:flex;overflow:hidden;border-radius:14px}
 .wrap:fullscreen .stage svg{width:100%;height:100%;min-width:0;max-height:none}
-.wrap:fullscreen .cap{min-height:0}
-.wrap:fullscreen .cap h1{font-size:clamp(26px,3.6vw,46px)}
-.wrap:fullscreen .cap p{font-size:clamp(18px,2.2vw,28px);max-width:none}
+.wrap:fullscreen .cap{min-height:0;height:100%;overflow:hidden;justify-content:flex-start}
+.wrap:fullscreen .cap h1{font-size:var(--fh)}
+.wrap:fullscreen .cap p{font-size:var(--fp);max-width:none}
 .dots{display:flex;gap:6px;margin-left:auto}
 .dots button{min-height:44px;width:30px;padding:0;border:0;background:none;display:grid;place-items:center}
 .dots i{display:block;width:12px;height:12px;border-radius:50%;border:2px solid var(--accent)}
@@ -777,7 +777,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   allB.addEventListener('click',function(){if(auto){setAuto(false)}else{setAuto(true);go(cur===scenes.length-1?0:cur)}});
   document.addEventListener('keydown',function(ev){
     if(ev.target&&ev.target.tagName==='BUTTON'&&(ev.key===' '||ev.key==='Enter'))return;
-    if(ev.key==='ArrowRight'||ev.key===' '){ev.preventDefault();advance()}else if(ev.key==='ArrowLeft'){setAuto(false);go(cur-1)}});
+    if(ev.key==='ArrowRight'||ev.key===' '){ev.preventDefault();advance()}else if(ev.key==='ArrowLeft'){ev.preventDefault();setAuto(false);go(cur-1)}});
   sv.querySelectorAll('text').forEach(function(t){if(!t.classList.contains('mk')&&t.id!=='pub'&&t.id!=='sk-task')t.setAttribute('data-en',t.textContent)});
   var fsB=document.getElementById('fs'),fsEl=document.querySelector('.wrap');
   var canFs=!!(fsEl.requestFullscreen||fsEl.webkitRequestFullscreen);
