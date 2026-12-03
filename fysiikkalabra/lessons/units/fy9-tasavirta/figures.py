@@ -137,49 +137,229 @@ def hero():
 
 
 # --- the recognition chart ------------------------------------------------------------------------------------------
+# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
+# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
+# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
+# a quantity is always named by its label, never by its colour alone.
+import math
+from fbd import FORCE, VELOCITY, ACCEL
+PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
+PHF = round(PH * S) + 8
+
+
+def _pic(f, x, y, draw):
+    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
+    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
+    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
+
+
+def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
+    return f.tex(x, y, tex, anchor, col, size=11, w=w)
+
+
+def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
+    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
+    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
+    for s in (1, -1):
+        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
+
+
+def _floor(f, y, rough=False, x0=8, x1=136):
+    f.line(x0, y, x1, y, INK, 2.5, cap="round")
+    if rough:
+        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
+
+
+def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
+    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
+
+
+def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
+    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
+    f.line(x1, y, x2, y, col, 1.5)
+    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
+    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
+
+
+def _axes(f, x0, y0, x1, y1, xl, yl):
+    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
+    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
+    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
+
+
+def _layout(rows, top=98, gap=14):
+    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
+    hs = []
+    for r in rows:
+        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
+        hs.append(46 + body + 6 + PHF + 8)
+    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
+    return ys, hs, ys[-1] + hs[-1] + 8
+
+
+def _cards(f, rows, ys, hs, x0=30, x1=372):
+    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
+    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
+        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
+        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
+        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
+        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
+        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
+        body = max(1, len(choice)) * 22 + (30 if wide else 0)
+        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
+        px = x0 + 14 if wide else x1 - 10 - pw
+        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
+        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
+        _pic(f, x0 + 10, y + 46 + body + 6, pic)
+
+
+def _w(f, *pts):
+    """A wire through the points."""
+    for (x1, y1), (x2, y2) in zip(pts, pts[1:]): f.line(x1, y1, x2, y2, INK, 2, cap="round")
+
+
+def _cell(f, x, y):
+    """A cell on a vertical wire at (x, y): the long plate (the positive pole) up, the short one down."""
+    f.line(x - 9, y - 3, x + 9, y - 3, INK, 3); f.line(x - 5, y + 3, x + 5, y + 3, INK, 3)
+
+
+def _res(f, x, y, vertical=False):
+    f.rect(x - 4.5, y - 11, 9, 22, WHITE, INK, 2, 1) if vertical else f.rect(x - 11, y - 4.5, 22, 9, WHITE, INK, 2, 1)
+
+
+def _dot(f, x, y): f.circle(x, y, 2.6, INK)
+
+
+def _lamp(f, x, y):
+    f.circle(x, y, 9, WHITE, INK, 2)
+    for d in (-6.4, 6.4): f.line(x - 6.4, y + d, x + 6.4, y - d, INK, 1.5)
+
+
+def _tv_virta(f):
+    for x in range(14, 134, 20): pass
+    f.rect(8, 18, 128, 32, "#e9ecef", METAL_EDGE, 2, 2)
+    f.line(72, 12, 72, 56, MUTED, 1.5, "4 3")
+    for x, y in ((24, 30), (44, 40), (58, 28), (88, 36), (108, 28), (122, 42)):
+        f.circle(x, y, 5, HEAT_LIGHT, FORCE, 1.5); _t(f, x, y, r"+", FORCE, "middle", 10)
+    _arr(f, 84, 61, 118, 61, INK, "motion"); _t(f, 124, 61, r"I", INK, "start")
+    _t(f, 72, 8, r"\Delta Q", INK, "middle", 30)
+
+
+def _loop(f, top=16, bot=58, l=20, r=124):
+    _w(f, (l, top), (r, top), (r, bot), (l, bot), (l, top))
+
+
+def _tv_resistanssi(f):
+    _w(f, (20, 14), (61, 14)); _w(f, (83, 14), (124, 14), (124, 58), (20, 58), (20, 42)); _w(f, (20, 32), (20, 14))
+    _cell(f, 20, 37) if False else None
+    f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
+    _res(f, 72, 14); _t(f, 72, 2, r"R", INK, "middle", 12)
+    _dim(f, 61, 83, 28, r"U", INK, 9)
+    _arr(f, 124, 28, 124, 46, INK, "motion"); _t(f, 130, 37, r"I", INK, "start")
+
+
+def _tv_johdin(f):
+    f.rect(14, 24, 96, 26, "#e9ecef", METAL_EDGE, 2, 2)
+    f.path("M110,24 A7,13 0 0 1 110,50 A7,13 0 0 1 110,24 Z", "#cfd4da", METAL_EDGE, 2)
+    _t(f, 62, 37, r"\rho", INK)
+    _dim(f, 14, 110, 60, r"\ell", INK, 0)
+    _t(f, 130, 37, r"A", INK, "start")
+    _arr(f, 128, 29, 116, 34, INK, "motion")
+
+
+def _tv_sarja(f):
+    _w(f, (20, 14), (41, 14)); _w(f, (63, 14), (81, 14)); _w(f, (103, 14), (124, 14), (124, 58), (20, 58), (20, 42)); _w(f, (20, 32), (20, 14))
+    f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
+    _res(f, 52, 14); _res(f, 92, 14)
+    _t(f, 52, 2, r"R_1", INK, "middle", 18); _t(f, 92, 2, r"R_2", INK, "middle", 18)
+    _arr(f, 124, 28, 124, 46, INK, "motion"); _t(f, 130, 37, r"I", INK, "start")
+
+
+def _tv_rinnan(f):
+    _w(f, (20, 14), (110, 14)); _w(f, (20, 58), (110, 58)); _w(f, (20, 14), (20, 32)); _w(f, (20, 42), (20, 58))
+    f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
+    for x in (70, 110):
+        _w(f, (x, 14), (x, 26)); _w(f, (x, 48), (x, 58)); _res(f, x, 37, True); _dot(f, x, 14); _dot(f, x, 58)
+    _t(f, 78, 37, r"R_1", INK, "start", 18); _t(f, 118, 37, r"R_2", INK, "start", 18)
+    _dim(f, 28, 28, 14, r"", INK, 0) if False else None
+
+
+def _tv_haara(f):
+    _w(f, (8, 37), (60, 37)); _w(f, (60, 37), (104, 14)); _w(f, (60, 37), (104, 60)); _dot(f, 60, 37)
+    _arr(f, 14, 26, 42, 26, INK, "motion"); _t(f, 28, 14, r"I_1", INK)
+    _arr(f, 78, 20, 98, 10, INK, "motion"); _t(f, 114, 12, r"I_2", INK)
+    _arr(f, 78, 54, 98, 64, INK, "motion"); _t(f, 114, 62, r"I_3", INK)
+
+
+def _tv_silmukka(f):
+    _w(f, (20, 14), (41, 14)); _w(f, (63, 14), (81, 14)); _w(f, (103, 14), (124, 14), (124, 58), (20, 58), (20, 42)); _w(f, (20, 32), (20, 14))
+    f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
+    _res(f, 52, 14); _res(f, 92, 14)
+    f.path("M72,24 A14,14 0 1 1 58,38", "none", MUTED, 2); f.path("M58,32 L54,40 L62,40 Z", MUTED)
+    _t(f, 4, 37, r"\varepsilon", INK, "start", 16); _t(f, 52, 2, r"\Delta V_1", INK, "middle", 26); _t(f, 92, 2, r"\Delta V_2", INK, "middle", 26)
+
+
+def _tv_teho(f):
+    _w(f, (20, 14), (62, 14)); _w(f, (82, 14), (124, 14), (124, 58), (20, 58), (20, 42)); _w(f, (20, 32), (20, 14))
+    f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
+    _lamp(f, 72, 14)
+    for a in (-50, 0, 50):
+        sa, ca = math.sin(math.radians(a)), math.cos(math.radians(a))
+        f.line(72 + 13 * sa, 14 - 13 * ca, 72 + 18 * sa, 14 - 18 * ca, HEAT, 2, cap="round")
+    _dim(f, 58, 86, 30, r"U", INK, 9)
+    _arr(f, 124, 28, 124, 46, INK, "motion"); _t(f, 130, 37, r"I", INK, "start")
+
+
+def _tv_sisainen(f):
+    f.rect(10, 6, 46, 62, "none", MUTED, 1.5, 6, 'stroke-dasharray="4 3"')
+    _w(f, (30, 14), (61, 14)); _w(f, (83, 14), (124, 14), (124, 58), (30, 58), (30, 54)); _w(f, (30, 14), (30, 16)); _w(f, (30, 37), (30, 42))
+    _res(f, 30, 26, True)
+    f.line(21, 45, 39, 45, INK, 3); f.line(25, 51, 35, 51, INK, 3)
+    _res(f, 72, 14); _t(f, 72, 2, r"R", INK, "middle", 12)
+    _t(f, 42, 48, r"\varepsilon", INK, "start", 12); _t(f, 38, 26, r"r", INK, "start", 10)
+    _arr(f, 124, 28, 124, 46, INK, "motion"); _t(f, 130, 37, r"I", INK, "start")
+
+
 def kartta():
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
     card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
-    pill in the site's dark green, the law or method; no list of formulas. Stacked for a phone: a spine down the left from the start box."""
+    pill in the site's dark green, the law or method (no list of formulas), and under them a circuit picture of the sign
+    (work queue 44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own).
+    Stacked for a phone: a spine down the left from the start box."""
     rows = [
-        (r"\text{varausta kulkee ajassa}", r"\to\ \text{virta}", r"I = \Delta Q/\Delta t"),
-        (r"\text{jännite ja virta tunnetaan}", r"\to\ \text{resistanssi}", r"U = RI"),
-        (r"\text{johtimen mitat ja aine}", r"\to\ \text{resistanssi}", r"R = \rho\ell/A"),
-        (r"\text{sarjaan kytketyt}", r"\to\ \text{sama virta}", r"R_\text{kok} = \Sigma R"),
-        (r"\text{rinnan kytketyt}", r"\to\ \text{sama jännite}", r"1/R_\text{kok} = \Sigma 1/R"),
-        (r"\text{virta haarautuu}", r"\to\ \text{haarapiste}", r"\Sigma I_\text{t} = \Sigma I_\text{l}"),
-        (r"\text{suljettu silmukka}", r"\to\ \text{jännitteet}", r"\Sigma\Delta V = 0"),
-        (r"\text{laitteen teho tai energia}", r"\to\ \text{teho}", r"P = UI"),
-        (r"\text{paristolla on sisäinen vastus}", r"\to\ \text{johda silmukalla}", r"\Sigma\Delta V = 0"),
+        (r"\text{varausta kulkee ajassa}", [r"\to\ \text{virta}"], r"I = \Delta Q/\Delta t", 130, _tv_virta, False),
+        (r"\text{jännite ja virta tunnetaan}", [r"\to\ \text{resistanssi}"], r"U = RI", 100, _tv_resistanssi, False),
+        (r"\text{johtimen mitat ja aine}", [r"\to\ \text{resistanssi}"], r"R = \rho\ell/A", 120, _tv_johdin, False),
+        (r"\text{sarjaan kytketyt}", [r"\to\ \text{sama virta}"], r"R_\text{kok} = \Sigma R", 140, _tv_sarja, False),
+        (r"\text{rinnan kytketyt}", [r"\to\ \text{sama jännite}"], r"1/R_\text{kok} = \Sigma 1/R", 150, _tv_rinnan, False),
+        (r"\text{virta haarautuu}", [r"\to\ \text{haarapiste}"], r"\Sigma I_\text{t} = \Sigma I_\text{l}", 150, _tv_haara, False),
+        (r"\text{suljettu silmukka}", [r"\to\ \text{jännitteet}"], r"\Sigma\Delta V = 0", 130, _tv_silmukka, False),
+        (r"\text{laitteen teho tai energia}", [r"\to\ \text{teho}"], r"P = UI", 100, _tv_teho, False),
+        (r"\text{paristolla on sisäinen vastus}", [r"\to\ \text{johda silmukalla}"], r"\Sigma\Delta V = 0", 130, _tv_sisainen, False),
     ]
-    hub_h, x0, x1, ch, gap, top = 72, 30, 372, 72, 14, 98
-    ys = [top + (ch + gap) * k for k in range(len(rows))]
-    height = ys[-1] + ch + 8
+    hub_h, x0, x1 = 72, 30, 372
+    ys, hs, height = _layout(rows)
     f = Fig("fy9tv-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + ch / 2, RULE, 3)
+    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
     f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
     f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
     f.tex(190, 8 + 54, r"\text{piirrä kytkentä ensin, sitten tunnusmerkki}", "middle", INK, size=17, w=340)
-    for (sign, choice, law), y in zip(rows, ys):
-        f.line(14, y + ch / 2, x0, y + ch / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, ch, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        yy = y + 55
-        f.tex(x0 + 14, yy, choice, "start", MUTED, size=17, w=170)
-        f.rect(x1 - 134, yy - 11, 124, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(x1 - 72, yy + 1, law, "middle", WHITE, size=17, w=116)
+    _cards(f, rows, ys, hs)
     return f.svg()
 
 
-ARIA_KARTTA = ("Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä kytkentäkaavio ensin ja katso, mikä tehtävän  "
-               "tunnusmerkki sopii. Varausta kulkee ajassa: virta on varaus jaettuna ajalla. Jännite ja virta tunnetaan:  "
-               "resistanssi saadaan Ohmin laista, jännite on resistanssi kertaa virta. Johtimen mitat ja aine: resistanssi on  "
-               "resistiivisyys kertaa pituus jaettuna poikkipinta-alalla. Sarjaan kytketyt: virta on sama ja kokonaisresistanssi  "
-               "on resistanssien summa. Rinnan kytketyt: jännite on sama ja kokonaisresistanssin käänteisluku on käänteislukujen  "
-               "summa. Virta haarautuu: haarapisteeseen tulevien virtojen summa on yhtä suuri kuin lähtevien. Suljettu silmukka:  "
-               "jännitteiden summa on nolla. Laitteen teho tai energia: teho on jännite kertaa virta. Paristolla on sisäinen  "
-               "vastus: napajännite johdetaan kiertämällä piiri, jännitteiden summa on nolla.")
+ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä kytkentäkaavio ensin ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on piirikuva. '
+               'Varausta kulkee ajassa: virta on varaus jaettuna ajalla. Kuvassa johtimen poikkileikkauksen läpi kulkee positiivisia varauksia, varaus delta Q, ja virta I osoittaa oikealle. '
+               'Jännite ja virta tunnetaan: resistanssi saadaan Ohmin laista, jännite on resistanssi kertaa virta. Kuvassa on paristo ja vastus R, jonka yli on jännite U ja jonka läpi kulkee virta I. '
+               'Johtimen mitat ja aine: resistanssi on resistiivisyys kertaa pituus jaettuna poikkipinta-alalla. Kuvassa on johdin, jonka pituus on ell, poikkipinta-ala A ja aineen resistiivisyys rho. '
+               'Sarjaan kytketyt: virta on sama ja kokonaisresistanssi on resistanssien summa. Kuvassa paristo ja kaksi vastusta R yksi ja R kaksi ovat peräkkäin samassa virtapiirissä, virta I. '
+               'Rinnan kytketyt: jännite on sama ja kokonaisresistanssin käänteisluku on käänteislukujen summa. Kuvassa kaksi vastusta R yksi ja R kaksi on kytketty rinnan pariston yli. '
+               'Virta haarautuu: haarapisteeseen tulevien virtojen summa on yhtä suuri kuin lähtevien. Kuvassa virta I yksi tulee haarapisteeseen ja jakautuu virroiksi I kaksi ja I kolme. '
+               'Suljettu silmukka: jännitteiden summa on nolla. Kuvassa silmukassa ovat lähdejännite epsilon ja vastusten jännitteet delta V yksi ja delta V kaksi, ja nuoli kiertää silmukan. '
+               'Laitteen teho tai energia: teho on jännite kertaa virta. Kuvassa lamppu on pariston yli, lampun jännite on U ja virta I. '
+               'Paristolla on sisäinen vastus: napajännite johdetaan kiertämällä piiri, jännitteiden summa on nolla. Kuvassa pariston sisään on merkitty lähdejännite epsilon ja sisäinen vastus r katkoviivalla, ja ulkoinen vastus R on piirissä.')
 
 
 # --- the hook answered ----------------------------------------------------------------------------------------

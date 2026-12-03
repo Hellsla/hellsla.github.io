@@ -91,54 +91,183 @@ def hero():
     return f.svg()
 
 
+# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
+# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
+# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
+# a quantity is always named by its label, never by its colour alone.
+import math
+from fbd import FORCE, VELOCITY, ACCEL
+PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
+PHF = round(PH * S) + 8
+
+
+def _pic(f, x, y, draw):
+    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
+    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
+    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
+
+
+def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
+    return f.tex(x, y, tex, anchor, col, size=11, w=w)
+
+
+def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
+    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
+    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
+    for s in (1, -1):
+        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
+
+
+def _floor(f, y, rough=False, x0=8, x1=136):
+    f.line(x0, y, x1, y, INK, 2.5, cap="round")
+    if rough:
+        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
+
+
+def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
+    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
+
+
+def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
+    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
+    f.line(x1, y, x2, y, col, 1.5)
+    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
+    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
+
+
+def _axes(f, x0, y0, x1, y1, xl, yl):
+    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
+    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
+    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
+
+
+def _layout(rows, top=98, gap=14):
+    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
+    hs = []
+    for r in rows:
+        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
+        hs.append(46 + body + 6 + PHF + 8)
+    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
+    return ys, hs, ys[-1] + hs[-1] + 8
+
+
+def _cards(f, rows, ys, hs, x0=30, x1=372):
+    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
+    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
+        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
+        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
+        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
+        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
+        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
+        body = max(1, len(choice)) * 22 + (30 if wide else 0)
+        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
+        px = x0 + 14 if wide else x1 - 10 - pw
+        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
+        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
+        _pic(f, x0 + 10, y + 46 + body + 6, pic)
+
+
+def _en_sailyy(f):
+    f.path("M10,14 C26,50 44,58 70,58 L134,58", "none", INK, 2.5)
+    f.line(10, 12, 118, 12, MUTED, 1.5, "4 3")
+    f.circle(12, 10, 5, SAND, INK, 1.5)                                                # the ball at the start
+    f.circle(60, 52, 5, SAND, INK, 1.5)                                                # the ball at the end
+    _arr(f, 70, 46, 96, 46, VELOCITY, "motion"); _t(f, 100, 46, r"\overline{v}", VELOCITY, "start")
+    f.line(122, 14, 122, 58, INK, 1.5); f.line(118, 14, 126, 14, INK, 1.5); f.line(118, 58, 126, 58, INK, 1.5)
+    _t(f, 129, 36, r"h", INK, "start")
+
+
+def _en_teho(f):
+    f.circle(84, 28, 13, "#fff3bf", INK, 2); f.rect(78, 41, 12, 7, IRON, INK, 1.5, 1)
+    for a in range(-60, 61, 40):
+        sa, ca = math.sin(math.radians(a)), math.cos(math.radians(a))
+        f.line(84 + 17 * sa, 28 - 17 * ca, 84 + 21 * sa, 28 - 21 * ca, HEAT, 2, cap="round")
+    f.path("M78,32 L81,24 L84,32 L87,24 L90,32", "none", INK, 1.5)
+    f.block_arrow(4, 30, 58, 30, HEAT_LIGHT, 12, 22, 14); _t(f, 30, 14, r"\Delta E", INK)
+    f.circle(122, 42, 11, WHITE, INK, 2); f.rect(119, 27, 6, 4, INK); f.line(122, 42, 122, 35, INK, 2, cap="round"); f.line(122, 42, 127, 45, INK, 2, cap="round")
+    _t(f, 122, 62, r"\Delta t", INK)
+
+
+def _en_pt(f):
+    _axes(f, 20, 60, 134, 6, r"t", r"P")
+    f.rect(20, 24, 84, 36, HEAT_LIGHT, None, 0, 0, 'fill-opacity="0.6"')
+    f.line(20, 24, 104, 24, HEAT, 2.5); f.line(104, 24, 104, 60, INK, 1.5, "4 3")
+    _t(f, 62, 43, r"E")
+
+
+def _en_kwh(f):
+    f.rect(44, 6, 56, 62, WHITE, INK, 2, 6)
+    f.rect(52, 12, 40, 14, GLASS, INK, 1.5, 2); _t(f, 72, 19, r"\text{kWh}", INK, "middle", 36)
+    f.circle(72, 46, 12, WHITE, INK, 2); f.line(72, 46, 79, 41, HEAT, 2.5, cap="round")
+    f.circle(72, 46, 2, INK)
+
+
+def _en_hyoty(f):
+    f.block_arrow(4, 34, 48, 34, HEAT_LIGHT, 22, 22, 0)
+    f.block_arrow(48, 26, 112, 26, HEAT, 14, 24, 14)
+    f.block_arrow(48, 42, 100, 62, "#d0d5da", 8, 16, 10)
+    _t(f, 24, 14, r"W_\text{o}", INK); _t(f, 128, 26, r"W_\text{a}", INK, "middle", 28); _t(f, 118, 62, r"Q", INK)
+
+
+def _en_ketju(f):
+    for k, cx in enumerate((36, 72, 108)):
+        f.rect(cx - 13, 24, 26, 26, WHITE, INK, 2, 4); _t(f, cx, 37, rf"\eta_{k + 1}")
+    _arr(f, 4, 37, 21, 37, HEAT, "force"); _arr(f, 49, 37, 59, 37, HEAT, "force"); _arr(f, 85, 37, 95, 37, HEAT, "force"); _arr(f, 121, 37, 140, 37, HEAT, "force")
+    _t(f, 12, 18, r"E_1", INK); _t(f, 132, 18, r"E_4", INK)
+
+
+def _en_poltto(f):
+    f.rect(38, 46, 64, 14, "#b98750", "#7a5524", 2, 6); f.circle(38 + 2, 53, 6, SAND, "#7a5524", 2)
+    f.path("M70,46 C58,36 66,28 70,14 C74,26 86,30 80,46 Z", HEAT, "#c2410c", 2)
+    f.path("M70,46 C65,40 68,36 70,30 C74,36 78,40 74,46 Z", "#ffd43b")
+    _t(f, 70, 66, r"m"); _arr(f, 92, 30, 122, 14, HEAT, "force"); _t(f, 128, 12, r"Q", INK, "start")
+
+
+def _en_tyo(f):
+    _floor(f, 52); _box(f, 40, 52, 28, 18)
+    f.rect(94, 34, 28, 18, "none", MUTED, 1.5, 2, 'stroke-dasharray="3 3"')
+    _arr(f, 54, 43, 84, 43); _t(f, 68, 32, r"\overline{F}", FORCE)
+    _dim(f, 40, 108, 58, r"s", INK, 9)
+
+
 def kartta():
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
     card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
-    pill in the site's dark green, the law or method; no list of formulas. Stacked for a phone: a spine down the left from
-    the start box. A row is (sign, choice, law, pill width, law on a line of its own)."""
+    pill in the site's dark green, the law or method (no list of formulas), and under them a situation picture of the sign
+    (work queue 44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own).
+    Stacked for a phone: a spine down the left from the start box."""
     rows = [
-        (r"\text{eristetty systeemi}", r"\to\ \text{energia säilyy}", r"E_\text{alussa} = E_\text{lopussa}", 220, True),
-        (r"\text{energia ajan kuluessa}", r"\to\ \text{teho}", r"P = \Delta E/\Delta t", 130, False),
-        (r"\text{tasainen teho, kesto tiedossa}", r"\to\ \text{energia}", r"E = Pt", 124, False),
-        (r"\text{kilowattitunteja}", r"\to\ \text{muunna jouleiksi}", r"1\,\text{kWh} = 3{,}6\,\text{MJ}", 190, True),
-        (r"\text{hyötyenergia ja otettu energia}", r"\to\ \text{hyötysuhde}", r"\eta = W_\text{a}/W_\text{o}", 130, False),
-        (r"\text{monta laitetta peräkkäin}", r"\to\ \text{kerro hyötysuhteet}", r"\eta = \eta_1\eta_2\eta_3", 150, True),
-        (r"\text{polttoaine, lämpöarvo}", r"\to\ \text{palamislämpö}", r"Q = Hm", 100, False),
-        (r"\text{voima siirtää matkan}", r"\to\ \text{työ}", r"W = Fs", 124, False),
+        (r"\text{eristetty systeemi}", [r"\to\ \text{energia säilyy}"], r"E_\text{alussa} = E_\text{lopussa}", 220, _en_sailyy, True),
+        (r"\text{energia ajan kuluessa}", [r"\to\ \text{teho}"], r"P = \Delta E/\Delta t", 130, _en_teho, False),
+        (r"\text{tasainen teho, kesto tiedossa}", [r"\to\ \text{energia}"], r"E = Pt", 124, _en_pt, False),
+        (r"\text{kilowattitunteja}", [r"\to\ \text{muunna jouleiksi}"], r"1\,\text{kWh} = 3{,}6\,\text{MJ}", 190, _en_kwh, True),
+        (r"\text{hyötyenergia ja otettu energia}", [r"\to\ \text{hyötysuhde}"], r"\eta = W_\text{a}/W_\text{o}", 130, _en_hyoty, False),
+        (r"\text{monta laitetta peräkkäin}", [r"\to\ \text{kerro hyötysuhteet}"], r"\eta = \eta_1\eta_2\eta_3", 140, _en_ketju, False),
+        (r"\text{polttoaine, lämpöarvo}", [r"\to\ \text{palamislämpö}"], r"Q = Hm", 100, _en_poltto, False),
+        (r"\text{voima siirtää matkan}", [r"\to\ \text{työ}"], r"W = Fs", 124, _en_tyo, False),
     ]
-    hub_h, x0, x1, ch, gap, top = 72, 30, 372, 72, 14, 98
-    heights = [ch + (30 if r[4] else 0) for r in rows]
-    ys = [top + sum(heights[:k]) + gap * k for k in range(len(rows))]
-    height = ys[-1] + heights[-1] + 8
+    hub_h, x0, x1 = 72, 30, 372
+    ys, hs, height = _layout(rows)
     f = Fig("fy9en-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + heights[-1] / 2, RULE, 3)
+    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
     f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
     f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
     f.tex(190, 8 + 54, r"\text{energialajit ensin, sitten tunnusmerkki}", "middle", INK, size=17, w=340)
-    for (sign, choice, law, pw, wide), y, ch_ in zip(rows, ys, heights):
-        f.line(14, y + ch_ / 2, x0, y + ch_ / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, ch_, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        yy = y + 55
-        if wide:                                               # the choice on a line of its own, the law below it
-            f.tex(x0 + 14, yy, choice, "start", MUTED, size=17, w=x1 - x0 - 28)
-            yy += 30
-        else:
-            f.tex(x0 + 14, yy, choice, "start", MUTED, size=17, w=x1 - x0 - 28 - pw - 8)
-        ph = 28 if "sqrt" in law else 24
-        f.rect(x1 - pw - 10, yy - ph / 2 + 1, pw, ph, ACCENT, ACCENT, 2, 8)
-        f.tex(x1 - 10 - pw / 2, yy + 1, law, "middle", WHITE, size=17, w=pw - 8)
+    _cards(f, rows, ys, hs)
     return f.svg()
 
 
-ARIA_KARTTA = ("Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita luettelemalla energialajit ja katso, mikä "
-               "tehtävän tunnusmerkki sopii. Eristetty systeemi: energia säilyy, joten energia alussa on yhtä suuri kuin "
-               "energia lopussa. Energia ajan kuluessa: teho on energian muutos jaettuna ajalla. Tasainen teho, kesto "
-               "tiedossa: energia on teho kertaa aika. Kilowattitunteja: muunna jouleiksi, yksi kilowattitunti on 3,6 "
-               "megajoulea. Hyötyenergia ja otettu energia: hyötysuhde on annettu energia jaettuna otetulla energialla. Monta "
-               "laitetta peräkkäin: kerro vaiheiden hyötysuhteet keskenään. Polttoaine, lämpöarvo: palamislämpö on lämpöarvo "
-               "kertaa massa. Voima siirtää matkan: työ on voima kertaa matka.")
+ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita luettelemalla energialajit ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. '
+               'Eristetty systeemi: energia säilyy, joten energia alussa on yhtä suuri kuin energia lopussa. Kuvassa pallo on radan korkeimmassa kohdassa korkeudella h ja radan alapäässä, jossa sen nopeus on suuri. '
+               'Energia ajan kuluessa: teho on energian muutos jaettuna ajalla. Kuvassa lamppuun siirtyy energiaa, delta E, ja viereisessä sekuntikellossa on aika delta t. '
+               'Tasainen teho, kesto tiedossa: energia on teho kertaa aika. Kuvassa on tehon kuvaaja ajan funktiona; vaakasuoran viivan alle jäävä suorakulmio on energia E. '
+               'Kilowattitunteja: muunna jouleiksi, yksi kilowattitunti on 3,6 megajoulea. Kuvassa on sähkömittari, jossa lukee kilowattitunti. '
+               'Hyötyenergia ja otettu energia: hyötysuhde on annettu energia jaettuna otetulla energialla. Kuvassa leveä nuoli, otettu energia W o, jakautuu kapeaksi hyötyenergian nuoleksi W a ja harmaaksi lämmön Q nuoleksi. '
+               'Monta laitetta peräkkäin: kerro vaiheiden hyötysuhteet keskenään. Kuvassa energia kulkee kolmen laitteen, eta yksi, eta kaksi ja eta kolme, läpi peräkkäin. '
+               'Polttoaine, lämpöarvo: palamislämpö on lämpöarvo kertaa massa. Kuvassa palaa puupölkky, jonka massa on m, ja siitä vapautuu lämpöä Q. '
+               'Voima siirtää matkan: työ on voima kertaa matka. Kuvassa laatikkoa vedetään oikealle voimalla F ja se siirtyy matkan s.')
 
 
 def _loss(f, b, ybot, w, R, yend, fill, stroke):

@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 11a5edfc26a94f6a
-SCOPE: delta wording from 750761aac39f869c base a2442fe
+CONTENT-HASH: 5aead1b0a6495138
 
 ## Blocking
 - none
@@ -9,6 +8,6 @@ SCOPE: delta wording from 750761aac39f869c base a2442fe
 - none
 
 ## Checked
-- Diff is only the first row of the Kaava aligned blocks, from \Sigma U = 0 to \sum \Delta V = 0, matching the Kirchhoff notation of the lesson.
-- The following rows (signed loop equation, then the solved formula) are unchanged and still follow from it; the principle step explains the sign convention.
-- No numbers, answers, levels, task texts or figures changed; earlier judgement stands.
+- Diff is one unit string in the car/scooter battery task, "kertaa" changed to "times", so the English exercise no longer carries a Finnish unit.
+- The question asks "How many times as much ...", so the answer unit "times" reads naturally; answer 1.28 and tolerance 0.02 are unchanged.
+- No task text, level, figure or solution changed; the earlier judgement stands.

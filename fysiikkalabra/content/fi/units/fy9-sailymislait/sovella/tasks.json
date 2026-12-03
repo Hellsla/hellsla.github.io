@@ -992,7 +992,7 @@
      "id": "c",
      "kind": "calc",
      "points": 3,
-     "text": "Laske kelkan nopeus rinteen alapäässä. Kuinka suuri nopeus olisi ilman kitkaa?",
+     "text": "Laske kelkan nopeus rinteen alapäässä. Kuinka suuri nopeus olisi ilman kitkaa, ja kuinka paljon kitka pienentää nopeutta prosentteina?",
      "hints": [
       "Mikä energia kelkalla on rinteen alapäässä, ja miten nopeus saadaan siitä?",
       "Liike-energia on $E_\\text{k} = \\tfrac12 mv^2$. Ilman kitkaa mekaaninen energia säilyisi: $E_{\\text{p}0} = \\tfrac12 mv_0^2$.",

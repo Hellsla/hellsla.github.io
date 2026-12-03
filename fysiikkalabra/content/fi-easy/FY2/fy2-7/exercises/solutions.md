@@ -238,7 +238,7 @@ $$.
 **Sijoitus:** Lähtevien energioiden summa on $2650\,\text{MWh}$ ja perille tulleiden $2395\,\text{MWh}$. Siten $E_\text{häviö} = 2650\,\text{MWh} - 2395\,\text{MWh} = 255\,\text{MWh}$ ja $p = \dfrac{255\,\text{MWh}}{2650\,\text{MWh}} = 0{,}0962 = 9{,}62\,\%$
 **Vastaus:** $9{,}62\,\%$, kolme merkitsevää numeroa, koska energiat on annettu kolmella numerolla (esimerkkiaineisto). Kuukausittain häviön osuus on tammikuussa $9{,}1\,\%$, helmikuussa $8{,}9\,\%$, maaliskuussa $9{,}8\,\%$ ja huhtikuussa $11\,\%$. Se on siis suurin huhtikuussa. Selitys: lämmön tarve pienenee keväällä.
 
-Häviö pienenee ($75 \to 49\,\text{MWh}$) kuitenkin paljon vähemmän kuin syötetty energia ($820 \to 430\,\text{MWh}$), koska putket ovat kuumia ja maa on kylmää myös keväällä. Siksi häviö on suurempi osa pienemmästä energiasta.
+Syötetty energia pienenee ($820 \to 430\,\text{MWh}$) noin $48\,\%$. Häviö pienenee ($75 \to 49\,\text{MWh}$) vain noin $35\,\%$. Häviö pienenee vähemmän, koska putket ovat kuumia ja maa on kylmää myös keväällä. Siksi häviö on suurempi osa pienemmästä energiasta.
 
 **Järkevyys:** Kuukausien osuudet ovat $8{,}9\,\%$ ja $11\,\%$ välillä, joten koko jakson $9{,}62\,\%$ on niiden välissä. Lisäksi $$
 \begin{aligned}
@@ -254,7 +254,7 @@ $$.
 **Kaava:** Häviöteho pienenee $k$-kertaiseksi, kun jännite kaksinkertaistuu: $k = \dfrac{P_\text{häviö,edellinen}}{P_\text{häviö,seuraava}}$, ja arvio on $P_\text{häviö,320} = \dfrac{P_\text{häviö,160}}{k}$
 **Muunnokset:** Ei tarvita: jännitteet ovat kilovoltteina ja tehot megawatteina. Jännite $320\,\text{kV}$ on kaksinkertainen jännitteeseen $160\,\text{kV}$ verrattuna.
 **Sijoitus:** $k = \dfrac{16\,\text{MW}}{4{,}0\,\text{MW}} = \dfrac{4{,}0\,\text{MW}}{1{,}0\,\text{MW}} = \dfrac{1{,}0\,\text{MW}}{0{,}25\,\text{MW}} = 4{,}0$, joten $P_\text{häviö,320} = \dfrac{0{,}25\,\text{MW}}{4{,}0} = 0{,}0625\,\text{MW}$
-**Vastaus:** noin $0{,}063\,\text{MW}$, kaksi merkitsevää numeroa kuten taulukon arvossa $0{,}25\,\text{MW}$. Kun jännite kaksinkertaistetaan, häviöteho on neljäsosa. Perustelu: suuremmalla jännitteellä sama teho siirtyy pienemmällä virralla. Pienempi virta lämmittää johtimia vähemmän. Kun jännite kaksinkertaistuu, virta puolittuu. Häviö pienenee virtaa nopeammin: puolet pienempi virta antaa neljäsosan häviöstä.
+**Vastaus:** noin $0{,}063\,\text{MW}$, kaksi merkitsevää numeroa kuten taulukon arvossa $0{,}25\,\text{MW}$. Kun jännite kaksinkertaistetaan, häviöteho on neljäsosa. Taulukon arvot ovat idealisoituja mallin arvoja: häviöteho on kääntäen verrannollinen jännitteen neliöön. Perustelu: suuremmalla jännitteellä sama teho siirtyy pienemmällä virralla. Pienempi virta lämmittää johtimia vähemmän. Kun jännite kaksinkertaistuu, virta puolittuu. Häviö pienenee virtaa nopeammin: puolet pienempi virta antaa neljäsosan häviöstä.
 **Järkevyys:** Jännite kasvaa välillä $20\,\text{kV}$–$320\,\text{kV}$ kuusitoistakertaiseksi, ja häviöteho pienenee $$
 \begin{aligned}
 &16\,\text{MW} : 0{,}0625\,\text{MW} \\
@@ -286,7 +286,7 @@ $$. C: $$
 $$. Eniten säästää A, ja $\Delta E_\text{laitos} = \dfrac{0{,}50 \cdot 2{,}4\,\text{kW} \cdot 5000\,\text{h}}{0{,}910} = \dfrac{6{,}0\,\text{MWh}}{0{,}910} = 6{,}593\,\text{MWh}$
 **Vastaus:** $6{,}6\,\text{MWh}$, kaksi merkitsevää numeroa kuten häviötehossa $2{,}4\,\text{kW}$. Valinta: ulkoseinien eristys. Seinien häviöteho on suurin ja vähennys $50\,\%$ on suuri. Säästö $6000\,\text{kWh}$ on suurempi kuin parannuksissa B ($3600\,\text{kWh}$) ja C ($4500\,\text{kWh}$).
 
-Laitoksen säästö on suurempi kuin talon säästö, koska talon tarvitsema lämpö kulkee verkon läpi. Kun talo tarvitsee $6{,}0\,\text{MWh}$ vähemmän, laitos säästää myös sen osan, joka muuten häviäisi matkalla. Parannus kannattaa kohdistaa suurimpaan häviöön. Päätökseen vaikuttavat todellisuudessa myös hinta ja vaikutus asumiseen.
+Laitoksen lisäsäästö on tämän mallin tulos. Se seuraa oletuksesta, että verkon häviö on aina $9{,}0\,\%$ lähtevästä energiasta. Oikean putken häviö riippuu pääasiassa putken lämpötilasta eikä juuri yhden talon tarpeesta. Siksi lisäsäästö voi käytännössä olla pienempi. Mallissa laitoksen säästö on suurempi kuin talon säästö, koska talon tarvitsema lämpö kulkee verkon läpi. Kun talo tarvitsee $6{,}0\,\text{MWh}$ vähemmän, laitos säästää myös sen osan, joka muuten häviäisi matkalla. Parannus kannattaa kohdistaa suurimpaan häviöön. Päätökseen vaikuttavat todellisuudessa myös hinta ja vaikutus asumiseen.
 
 **Järkevyys:** Se osa säästöstä, joka on verkon häviötä, on $$
 \begin{aligned}
@@ -348,23 +348,18 @@ $$ vastaa summaa $42{,}09\,\text{MWh}$.
 **Järkevyys:** Osuuksien erotus on $9\,\% - 4\,\% = 5\,\%$. Luvusta $250\,\text{MWh}$ osuus $5\,\%$ on $12{,}5\,\text{MWh}$. Kaukolämpöverkossa häviää enemmän, kuten kuvan leveämpi häviövirta näyttää.
 ## fy2-7-L2-10
 **Annettu:** taulukosta (Fingrid, luettu 16. marraskuuta 2026 klo 10:48) kulutusteho $P_\text{k} = 11\,603\,\text{MW}$, tuotantoteho $P_\text{t} = 11\,341\,\text{MW}$, nettotuonti $210\,\text{MW}$ (taulukossa $-210\,\text{MW}$, koska tuonti on negatiivinen), tuulivoima $5571\,\text{MW}$ ja ydinvoima $2594\,\text{MW}$. Aika $\Delta t = 1\,\text{h}$ on tehtävän antama ja tarkka.
-**Kysytty:** a) kulutuksen, tuotannon ja tuonnin vertailu; b) kulutettu energia $E$ yksikössä $\text{GWh}$; c) miksi tuotanto ei ole joka hetki yhtä suuri kuin kulutus; d) tuulivoiman ja ydinvoiman osuudet ja miksi yksi hetki ei kerro vuoden rakennetta
+**Kysytty:** a) kulutustehon ja tuotantotehon erotus ja sen vertailu nettotuontiin; b) kulutettu energia $E$ yksikössä $\text{GWh}$; c) tuulivoiman ja ydinvoiman osuudet tuotannosta
 **Periaate:** Teho kertoo, kuinka paljon energiaa siirtyy sekunnissa tai tunnissa: teho on energia jaettuna ajalla, $P = \Delta E : \Delta t$. Kun teho pysyy samana, energia on teho kerrottuna ajalla: $E = P\,\Delta t$. Taulukon teho on yhden hetken luku. Oletetaan, että se pysyy samana yhden tunnin. Osuus on osa jaettuna kokonaisuudella.
-**Kaava:** $P = \dfrac{\Delta E}{\Delta t}$, josta $E = P\,\Delta t$, joten $E = P_\text{k}\,\Delta t$. Kohdassa a) erotus on $\Delta P = P_\text{k} - P_\text{t}$. Kohdassa d) osuus on $p = P_\text{lähde} : P_\text{t}$.
+**Kaava:** $P = \dfrac{\Delta E}{\Delta t}$, josta $E = P\,\Delta t$, joten $E = P_\text{k}\,\Delta t$. Kohdassa a) erotus on $\Delta P = P_\text{k} - P_\text{t}$. Kohdassa c) osuus on $p = P_\text{lähde} : P_\text{t}$.
 **Muunnokset:** $1\,\text{MW} \cdot 1\,\text{h} = 1\,\text{MWh}$ ja $1000\,\text{MWh} = 1\,\text{GWh}$.
 **Sijoitus:** b)
 
 $$\begin{aligned} E &= 11\,603\,\text{MW} \cdot 1\,\text{h} \\ &= 11\,603\,\text{MWh} \\ &= 11{,}603\,\text{GWh} \end{aligned}$$
 
-a) $\Delta P = 11\,603\,\text{MW} - 11\,341\,\text{MW} = 262\,\text{MW}$. Nettotuonti on $210\,\text{MW}$. d) Tuulivoima: $p = 5571\,\text{MW} : 11\,341\,\text{MW} = 0{,}491$. Ydinvoima: $p = 2594\,\text{MW} : 11\,341\,\text{MW} = 0{,}229$.
-**Vastaus:** b) $E \approx 11{,}6\,\text{GWh}$, kolme merkitsevää numeroa. Aika $1\,\text{h}$ on tarkka. Mittausten pieni epätarkkuus näkyy kohdan a) erona $52\,\text{MW}$ eli noin $0{,}45\,\%$ kulutuksesta. Siksi useampaan numeroon ei kannata luottaa.
+a) $\Delta P = 11\,603\,\text{MW} - 11\,341\,\text{MW} = 262\,\text{MW}$. Nettotuonti on $210\,\text{MW}$. c) Tuulivoima: $p = 5571\,\text{MW} : 11\,341\,\text{MW} = 0{,}491$. Ydinvoima: $p = 2594\,\text{MW} : 11\,341\,\text{MW} = 0{,}229$.
+**Vastaus:** b) $E \approx 11{,}6\,\text{GWh}$, kolme merkitsevää numeroa. Aika $1\,\text{h}$ on tarkka. Mittausten pieni epätarkkuus näkyy kohdan a) erona $262\,\text{MW} - 210\,\text{MW} = 52\,\text{MW}$ eli noin $0{,}45\,\%$ kulutuksesta. Siksi useampaan numeroon ei kannata luottaa.
 
-Lisäksi: a) Kulutus on $262\,\text{MW}$ eli noin $2{,}3\,\%$ suurempi kuin tuotanto. Puute katettiin tuonnilla $210\,\text{MW}$. Luvut eivät täsmää aivan: erotus $262\,\text{MW} - 210\,\text{MW}$ on $52\,\text{MW}$. Se on vain noin $0{,}45\,\%$ kulutuksesta. Syy on reaaliaikaisten mittausten pieni epätarkkuus.
-
-c) Suomen sähköverkko on yhdistetty naapurimaiden verkkoihin. Jos Suomessa tuotetaan vähemmän kuin kulutetaan, erotus tuodaan ulkomailta. Taulukossa se on $210\,\text{MW}$. Jos tuotantoa on enemmän kuin kulutusta, ylimääräinen sähkö viedään ulkomaille. Fingridin saman päivän näkymässä klo 1:00 tuulivoimaa oli $7639\,\text{MW}$, tuotanto oli $12\,791\,\text{MW}$ ja kulutus $10\,647\,\text{MW}$, joten nettovienti oli $2142\,\text{MW}$. Myös sähkövarastot ja tuotannon säätö tasoittavat eroja.
-
-d) Tuulivoiman osuus oli noin $49\,\%$ ja ydinvoiman noin $23\,\%$ tuotannosta. Tuulivoiman määrä riippuu säästä. Samana päivänä se oli klo 1:00 $7639\,\text{MW}$ ja klo 10:00 $5885\,\text{MW}$. Osuudet muuttuvat tunnista toiseen ja vuodenajan mukaan. Yhden hetken osuus ei siksi ole vuoden keskiarvo. Vuoden rakenteen näkee vasta, kun lasketaan tuotettu energia koko vuodelta. Yksi hetki kertoo vain tehon sillä hetkellä.
-**Järkevyys:** Tulos on $11\,603\,\text{MWh}$. Koska $1\,\text{GWh} = 1000\,\text{MWh}$, yksikkömuunnos on oikein. Kulutusteho on noin $7{,}3$ kertaa Olkiluoto 3:n teho, sillä $11\,603 : 1600 = 7{,}25$. Se on uskottava suuruusluokka koko maan kulutukselle. Osuuksien $0{,}491$ ja $0{,}229$ summa on alle $1$, kuten pitää, koska on myös muita tuotantomuotoja.
+Lisäksi: a) Kulutus on $262\,\text{MW}$ eli noin $2{,}3\,\%$ suurempi kuin tuotanto. Nettotuonti $210\,\text{MW}$ on lähes yhtä suuri kuin tämä erotus. Jäljelle jäävä $52\,\text{MW}$ johtuu mittausten pienistä eroista. c) Tuulivoiman osuus on noin $49\,\%$ ja ydinvoiman noin $23\,\%$ tuotannosta. Nämä ovat yhden hetken osuuksia, eivät vuoden keskiarvoja.
+**Järkevyys:** Tulos on $11\,603\,\text{MWh}$. Koska $1\,\text{GWh} = 1000\,\text{MWh}$, yksikkömuunnos on oikein. Osuuksien $0{,}491$ ja $0{,}229$ summa on alle $1$, kuten pitää, koska on myös muita tuotantomuotoja.
 
 Malli olettaa, että teho pysyy tunnin samana. Kulutus kuitenkin muuttuu koko ajan, joten tulos on arvio.
-

@@ -102,7 +102,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä. Samaan energiaan tarv
 **Muunnokset:** Ei tarvita. Molemmat energiat on annettu terajouleina, ja yksikkö supistuu.
 **Sijoitus:** $N = 790\,\text{TJ} : 140\,\text{TJ} = 5{,}64$, joten yksiköitä tarvitaan vähintään seuraava kokonaisluku.
 **Vastaus:** Vähintään $6$ yksikköä. Viisi yksikköä tuottaisi vain $5 \cdot 140\,\text{TJ} = 700\,\text{TJ}$. Se on alle kulutuksen. Kuusi yksikköä tuottaa $6 \cdot 140\,\text{TJ} = 840\,\text{TJ}$. Lukumäärä on kokonaisluku, joten pyöristys merkitseviin numeroihin ei koske sitä.
-**Järkevyys:** Tee arvio: $800 : 150 \approx 5{,}3$. Tarvitaan siis hieman yli viisi eli kuusi yksikköä. Yksi Olkiluoto 3 kattaa noin kuudesosan Suomen sähköstä. Se on realistinen osuus yhdelle suurelle voimalayksikölle.
+**Järkevyys:** Tee arvio: $800 : 150 \approx 5{,}3$. Tarvitaan siis hieman yli viisi eli kuusi yksikköä. Yksi Olkiluoto 3 kattaa noin kuudesosan Suomen sähköstä. Se on realistinen osuus yhdelle suurelle voimalayksikölle. Kuusi yksikköä riittää vain keskimäärin. Huippukulutuksen ja huoltoseisokkien takia todellisuudessa tarvittaisiin enemmän.
 
 ## fy2-2-L3-02
 **Annettu:** reaktorissa vapautuva energia $E_\text{reaktori} = 370\,\text{TJ}$ ja sähkö $E_\text{sähkö} = 140\,\text{TJ}$ vuorokaudessa. Omakotitalon vuoden lämmitys on $E_\text{talo} = 72\,\text{GJ}$ (esimerkki).
@@ -263,4 +263,4 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 **Muunnokset:** Luettu arvo on jo kilojouleina. Muunnoksia ei tarvita. Tarkistus jouleina: $100\,\text{kJ} = 100 \cdot 1000\,\text{J} = 10^{5}\,\text{J}$.
 **Sijoitus:** $E = 1\,\text{kJ} \cdot 10 \cdot 10 = 100\,\text{kJ}$
 **Vastaus:** Teeveden kiehauttaminen vaatii noin $100\,\text{kJ}$. Tulos on suuruusluokka, koska kuvan energiat ovat suuruusluokkia.
-**Järkevyys:** Kodin vedenkeitin muuntaa sähköä $2\,\text{kJ}$ sekunnissa, kun sen teho on $2\,\text{kW}$. Silloin $100\,\text{kJ}$ kestää noin minuutin. Se sopii kupillisen kiehautukseen.
+**Järkevyys:** Kupillinen teetä on noin $0{,}25\,\text{kg}$ vettä. Sen lämmittäminen kiehumispisteeseen vaatii noin $90\,\text{kJ}$. Siksi $100\,\text{kJ}$ on oikea suuruusluokka.
