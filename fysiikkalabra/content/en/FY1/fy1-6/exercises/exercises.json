@@ -55,17 +55,17 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "The hammer and the feather hit the ground at the same time.",
-          "feedback": "Correct: when there is no air resistance, all objects have the same acceleration of free fall regardless of mass. The speed of both is $v = g\\,t$, so they fall equally fast.",
-          "correct": true
+          "text": "The feather hits the ground first, because it is lighter.",
+          "feedback": "Mass does not affect the acceleration of free fall. A light object would fall more slowly only in air, and the Moon has no air to slow it down."
         },
         {
           "text": "The hammer hits the ground first, because it is heavier.",
-          "feedback": "A heavier object does not fall faster. Everyday experience seems to show otherwise only because air slows a light, wide object the most, and the Moon has no air."
+          "feedback": "A heavier object does not fall faster. Everyday experience seems to show otherwise only because air slows an object with a large surface and a small mass the most, and the Moon has no air."
         },
         {
-          "text": "The feather hits the ground first, because it is lighter.",
-          "feedback": "Mass does not affect the acceleration of free fall. A light object would fall more slowly only in air, and the Moon has no air to slow it down."
+          "text": "The hammer and the feather hit the ground at the same time.",
+          "feedback": "Correct: when there is no air resistance, all objects have the same acceleration of free fall regardless of mass. The speed of both is $v = g\\,t$, so they fall equally fast.",
+          "correct": true
         },
         {
           "text": "Neither falls, because the Moon has no air.",
@@ -324,8 +324,8 @@
           "feedback": "The statement is true, but it does not explain the answer. Objects of different sizes would also fall equally fast in a vacuum, and starting from rest only tells that $v = g\\,t$ begins from zero."
         },
         {
-          "text": "The heavier ball is pulled harder towards the Earth, so its speed grows faster.",
-          "feedback": "This is a common misconception. The Earth does pull the heavier ball harder, but the heavier ball is also harder to set in motion, and these two effects cancel each other. The acceleration of free fall $g$ is the same for all objects."
+          "text": "The heavier ball falls faster, because it is heavier.",
+          "feedback": "This is a common misconception. A heavier ball does not fall faster: the acceleration of free fall $g$ is an experimental result, and it is the same for all objects when there is no air resistance."
         },
         {
           "text": "The acceleration of free fall $g$ is the same for all objects without air resistance, so the speed $v = g\\,t$ does not depend on mass.",
@@ -334,7 +334,7 @@
         },
         {
           "text": "The lighter ball is easier to set in motion, so its speed grows faster.",
-          "feedback": "It is true that a lighter object is easier to set in motion, but in free fall the Earth also pulls it more weakly. The overall effect cancels, and the acceleration is the same $g$."
+          "feedback": "Mass does not affect how fast the speed grows: the acceleration of free fall $g$ is an experimental result, and it is the same for a light and a heavy ball when there is no air resistance."
         }
       ]
     }

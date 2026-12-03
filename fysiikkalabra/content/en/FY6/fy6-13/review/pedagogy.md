@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d4498429fdb378fd
+CONTENT-HASH: 6d6755e549ea318c
 
 ## Blocking
 (none)
 
 ## Polish
-(none new; the five Polish items of round 1 stand)
+(none new; earlier Polish items stand)
 
 ## Checked
-- Diff is one line, the worked example's final answer: 6.75 J (three significant figures) and 6.8 kW (two).
-- Arithmetic: 0.5 · 150e-6 F · (300 V)^2 = 6.75 J; 6.75 J : 1.0 ms = 6.75 kW, rounds to 6.8 kW. Correct.
-- The new sentence on significant figures explains why the energy and the power are given with different precision. It resolves the earlier apparent inconsistency (6.8 J vs 6.8 kW) without disturbing the one-step-per-stage structure.
-- The answer stage still gives the principle (W from C and U, P by dividing by t) and is consistent with the preceding stages.
-- No other part of the lesson is touched; the earlier PASS stands.
+- inquiry.json retrieval item: E replaced by W for energy in the correct answer and both distractor feedbacks; consistent with the lesson's W = 1/2 QU and the glossary. Arithmetic unchanged (4000 W · 0.0010 s = 4.0 J).
+- Charging paragraph: "practically complete ... almost equal ... hardly any current" is more accurate than "ends when equal" and still qualitative, in line with the no-exponential rule; no new concept for a student.
+- It also fits the figure 3 curves (voltage approaching U_0), so no figure conflict is introduced.
+- Reasonableness stage: "about 2 W is transferred to the capacitor" removes the unexplained battery assumption; 6.75 J : 2 W = 3.4 s is correct, and the factor of over three thousand against 1 ms holds (3375).
+- The opening question remains answered; no answer is disclosed earlier; the staged structure is untouched.
+- Nothing else is touched; the earlier PASS stands.

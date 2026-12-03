@@ -4,8 +4,8 @@
 - **6–11 min, Predict.** Both predictions individually, each with a short written reason.
 - **11–33 min, Investigate.** Individually: the mass difference of helium-4 from the AME2020 table. Then pairs on one device: the Binding Energy Explorer (one operates, one writes down $B/A$ values and the two Q-values), and the pair conclusion with the word bank.
 - **33–48 min, Theory summary.** Read the formula and the key idea, then the curve and *Fission and fusion*; the vocabulary match; back to the predictions.
-- **48–62 min, Apply.** The worked example (binding energy of helium-4) step by step, then the D–T Q-value individually.
-- **62–75 min, Check your understanding.** Three checks and the explanation task individually; the summary; the French corner in pairs.
+- **48–69 min, Apply.** The worked example (binding energy of helium-4) step by step; then individually the binding energy per nucleon of iron-56 (about 8 min) and the D–T Q-value (about 6 min).
+- **69–75 min, Check your understanding.** Checks 1 and 2 and the explanation task individually (check 3, the third check, is optional); the summary; the French corner in pairs if time remains, otherwise as homework.
 
 ## Organisation and preparation
 - A calculator that shows at least seven digits: the mass defect is a small difference of large numbers. Remind students not to round the masses before subtracting.
@@ -21,7 +21,7 @@
 ## Common difficulties
 - Thinking that a large binding energy is a store of energy that comes out. The misconception section and the first check address this; ask "Which needs more energy to take apart?"
 - Mixing nuclear and atomic masses (the error-spotting task): use atomic masses throughout, with $m_\text{H}$ for the protons.
-- Rounding too early: $0.03\ \text{u}$ instead of $0.030377\ \text{u}$ changes the answer by $1\ \%$; rounding the masses to three decimals ruins it.
+- Rounding too early: $0.03\ \text{u}$ instead of $0.030377\ \text{u}$ changes the answer by $1.2\,\%$; rounding the masses to three decimals ($4.003\,\text{u}$ and so on) gives about $2\,\%$ error.
 - The explorer shows $Q = 173\ \text{MeV}$ for one particular split of uranium-235; the "about $200\ \text{MeV}$" in the text includes the later decays of the fragments and the other energy released. Both numbers are right for what they describe.
 
 ## Extension ideas

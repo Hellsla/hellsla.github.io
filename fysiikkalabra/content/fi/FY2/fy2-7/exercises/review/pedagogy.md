@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a087415b76d715f9
-SCOPE: delta numbers,reflow,teacher-figure,wording from d678f4eb5ef3254a base 08d90eab0b
+CONTENT-HASH: d6e6786768630175
 
 ## Blocking
 - none
@@ -9,7 +8,5 @@ SCOPE: delta numbers,reflow,teacher-figure,wording from d678f4eb5ef3254a base 08
 - none
 
 ## Checked
-- Round-1 Blocking fixed: heating-network saving task now uses only E_lähtö,1/2 in the Kaava and a symbolic-first Sijoitus chain E_perille(1/eta_1 - 1/eta_2); no undefined or English symbols remain.
-- Other Kaava lines start from eta = E_perille/E_lähtö, P = E/t, E_lähtö = E_perille + E_häviö and combine symbolically; Sijoitus is one chain from the last symbolic form; answers unchanged.
-- Sankey difference task: (p_kl - p_s) E_lähtö = 12,5 MWh consistent with the teacher-approved figure (9 % and 4 %).
-- Long Vastaus blocks split into short paragraphs; content identical.
+- The only change is the L1 spring heat-loss explanation in solutions.md: it now reads as a contrast (feed-in falls about 48 %, loss only about 35 %) with the reason after it; this repairs my earlier Polish finding.
+- Numbers unchanged and correct (820 to 430 is -48 %, 75 to 49 is -35 %); the answer and reasonableness check are untouched.
