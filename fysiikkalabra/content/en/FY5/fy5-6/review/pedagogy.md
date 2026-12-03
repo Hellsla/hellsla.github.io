@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b12f7590658847c0
+CONTENT-HASH: 39b3aef8df7e920f
 
 ## Blocking
 None.
 
 ## Polish
-- Block 1 (gravity stops) and block 3 (Halley) re-ask what the paragraph just before states outright (straight along the tangent; Halley's orbit is "not circular at all"). They test recall, not reasoning; block 3 is saved by the table (the 60-fold ratio is the student's own step).
-- Block 2 is a one-step check (2πr = vT); a student may wonder whether r is needed. The answer addresses this. Fine.
-- English version reads naturally; matches the Finnish blocks one to one.
+- lesson.md:20 — the lower-speed sentence still says "much too low" for the hit-the-Earth case, while the higher-speed side now has only "slightly higher"; a student may wonder what happens with a much higher speed (escape). That is outside the slot (circular-orbit model), so leaving it is fine; optional: no change needed.
 
 ## Checked
-- Scope: only the three new pysahdy blocks (round 1, scope note 2026-11-20).
-- Physics: 3.0 km/s x 14 400 s = 4.32e7 m = 43 000 km (two figures right); 5250/88 = 59.7, about 60; the tangent answer matches the lesson.
-- Each is answerable from the paragraph just read; none gives away the opening question, predictions or later exercises (Ennuste 3 on weightlessness is untouched; block 1 does not preview the cannon experiments).
-- Placement: after the orbit paragraph, after the T paragraph, after the table and figure; between ideas, not in the middle of a derivation.
-- Rendering at 360 px (Playwright, opened answers): label, question and answer inside one 328 px card, formulas unclipped, page scrollWidth 360, no overflow.
-- Language: clear, correct terms, units as LaTeX.
-
-## Vanhan sisällön löydökset
-None found in the blocks' surroundings.
+- Diff is one word: "If the speed is higher" became "If the speed is slightly higher", in the paragraph that says the orbit is then an ellipse and the circular model does not hold.
+- The word repairs a real overstatement: a much higher speed gives an escape path, not a return. "Slightly" keeps "rises farther away before returning" true.
+- The sentence is now parallel to the lower-speed case ("much too low" / "slightly higher"), and the circular-model conclusion still follows.
+- It discloses nothing early and touches no prediction, experiment, exercise or exit ticket. Ennuste 3 and the cannon experiments are unaffected.
+- The cannon figure that follows is a picture of a teacher-approved figure and is unchanged. The text still matches its trajectories (circle, lower, slightly higher).
+- English is natural and the term "ellipse" is correct. No number or unit changed.
+- The hash was the same at the start and the end of the review.

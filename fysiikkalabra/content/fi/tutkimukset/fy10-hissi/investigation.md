@@ -95,7 +95,7 @@ v_i = v_{i-1} + \frac{a_{i-1} + a_i}{2} \cdot (t_i - t_{i-1})
 s_i = s_{i-1} + \frac{v_{i-1} + v_i}{2} \cdot (t_i - t_{i-1})
 ```
 
-Ohjelma laskee suikaleiden kertyvän summan puolestasi samalla periaatteella: kun sarakkeet ovat nimeltään `a` ja `t`, nopeussarakkeen lauseke on `integral("a","t")`, ja kun nopeussarake on `v`, matkasarakkeen lauseke on `integral("v","t")`. Molemmat alkavat arvosta nolla. Matkasarakkeen viimeinen arvo on hissin kulkema matka.
+Ohjelma laskee suikaleiden kertyvän summan puolestasi samalla periaatteella: kun sarakkeet ovat nimeltään `a` ja `t`, nopeussarakkeen lauseke on `integral("a","t")`, ja kun nopeussarake on `v`, matkasarakkeen lauseke on `integral("v","t")`. Molemmat alkavat arvosta nolla. Lue hissin kulkema matka matkasarakkeesta hetkellä, jolloin hissi pysähtyy, eli kun nopeus on palannut nollaan tai tasoittunut. Loppulepojakson aikana sarake voi vielä kasvaa nopeuden nollakohdan virheen vuoksi, joten sen viimeistä arvoa ei käytetä. Alaspäin kulkiessa arvo on negatiivinen, ja matka on sen itseisarvo.
 
 **Vertaa omiin kuvaajiisi ja ennusteeseesi.** Kun hissi kulkee ylöspäin, sen liikkeen vaiheet näyttävät tältä:
 
@@ -188,7 +188,7 @@ Pohdi lisäksi, miksi pieni virhe kiihtyvyydessä voi kasvaa suureksi virheeksi 
 Matkan epävarmuuden voit arvioida esimerkiksi näillä tavoilla:
 
 - **Toistot.** Laske matka usealta samanpituiselta hissimatkalta. Ilmoita tulos keskiarvona ja arvioi epävarmuus esimerkiksi vaihteluvälin puolikkaana: $\Delta s = \dfrac{s_\text{max} - s_\text{min}}{2}$.
-- **Loppunopeus.** Jos virhe on vakio, se näkyy loppunopeutena $v_\text{loppu}$, vaikka hissi on pysähtynyt. Kun laskennan kesto on $t_\text{loppu}$, virhe on $\delta a = \dfrac{v_\text{loppu}}{t_\text{loppu}}$, ja matkaan sen aiheuttama virhe on $\tfrac{1}{2} \cdot \delta a \cdot t_\text{loppu}^2 = \tfrac{1}{2} \cdot v_\text{loppu} \cdot t_\text{loppu}$. Sitä voi käyttää arviona matkan epävarmuudelle.
+- **Loppunopeus.** Jos virhe on vakio, se näkyy loppunopeutena $v_\text{loppu}$, vaikka hissi on pysähtynyt. Kun laskennan kesto alusta hissin pysähtymishetkeen on $t_\text{loppu}$ ja $v_\text{loppu}$ on nopeus siinä hetkessä, virhe on $\delta a = \dfrac{v_\text{loppu}}{t_\text{loppu}}$, ja matkaan sen aiheuttama virhe on $\tfrac{1}{2} \cdot \delta a \cdot t_\text{loppu}^2 = \tfrac{1}{2} \cdot |v_\text{loppu}| \cdot t_\text{loppu}$. Sitä voi käyttää arviona matkan epävarmuudelle.
 
 Pyöristä $\Delta s$ yhteen merkitsevään numeroon ja $s$ samaan desimaaliin.
 :::
@@ -218,7 +218,7 @@ Korjaa laskentasi tällä tavalla ja vertaa korjattua matkaa korjaamattomaan ja 
 Mittaa lisäksi eripituisia matkoja, esimerkiksi yhden, kahden ja kolmen kerroksen matkat, ja piirrä laskettu matka kerrosten lukumäärän funktiona. Mitä kuvaajan kulmakerroin kertoo, jos kaikki kerrokset ovat yhtä korkeita? Vertaa sitä mittaamaasi kerroskorkeuteen epävarmuuksineen, ja tarkista, onko jokin kerros, esimerkiksi ensimmäinen, muita korkeampi. Päällekkäiset epävarmuusvälit tarkoittavat, että tulokset ovat sopusoinnussa, eivät sitä, että ne on todistettu samoiksi.
 
 ::: tuki OO
-**Vihjeitä.** Korjauksessa vähennetään jokaisesta kiihtyvyydestä $\delta a = \dfrac{v_\text{loppu}}{t_\text{loppu}}$, missä $v_\text{loppu}$ on korjaamaton loppunopeus ja $t_\text{loppu}$ laskennan kesto. Tee korjaus omiin sarakkeisiinsa, niin alkuperäinen laskenta säilyy vertailua varten. Jos alun ja lopun lepojaksojen keskimääräiset lukemat poikkeavat selvästi toisistaan, nollakohta on muuttunut kesken mittauksen, eikä vakiovirheen oletus pidä.
+**Vihjeitä.** Korjauksessa vähennetään jokaisesta kiihtyvyydestä $\delta a = \dfrac{v_\text{loppu}}{t_\text{loppu}}$, missä $v_\text{loppu}$ on korjaamaton loppunopeus pysähtymishetkellä ja $t_\text{loppu}$ laskennan kesto siihen asti. Tee korjaus omiin sarakkeisiinsa, niin alkuperäinen laskenta säilyy vertailua varten. Jos alun ja lopun lepojaksojen keskimääräiset lukemat poikkeavat selvästi toisistaan, nollakohta on muuttunut kesken mittauksen, eikä vakiovirheen oletus pidä.
 :::
 
 ## Arvioi omaa työtäsi

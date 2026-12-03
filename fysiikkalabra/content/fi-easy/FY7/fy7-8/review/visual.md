@@ -1,11 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 93778334fab81e07
+CONTENT-HASH: 5a33f2602de40ca3
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md, Todellinen kantaverkko on kolmivaiheinen — "Tässä $P$ on siirrettävä pätöteho (W)" etc. give units as plain bracketed symbols, as the rest of the chapter does; consistent, no change needed unless the teacher wants $(\text{W})$ as maths.
+- [Minor] lesson.md, Tiivistelmä — the summary bullet now carries the formula inline; it was not opened in a capture (closed box), so its rendering is untested.
 
 ## Checked
-- batch delta review (round 2): fy7-8 (fi-easy) built page, every "Pysähdy ja mieti" block rendered with the answer open and photographed at 360 px (examined for the long chains) and measured at 360 and 1280 px: label, question, Vastaus summary, KaTeX (no red source, no clipped formula, no overflow), decimal comma, units, answer chains laid out as rows; check_layout.py clean at 360/390/1280. The round 1 clip in fy7-1 block 3 is fixed by the shared component. Listed older captures not reopened (unchanged old content). Vanhan sisällön löydökset: none.
+- Delta round 2. Opened fy7-8-theory-1280-2 (figures around the grid and charger, layout survived), fy7-8-theory-1280-3 (simple model formula blocks, graph, Pysähdy ja mieti) and fy7-8-theory-1280-4 (new three-phase subsection).
+- New display formula P = \sqrt{3}\,UI\cos\varphi renders cleanly, centred, symbols named in the next paragraph, no red source; "$1{,}73$-kertaisen" hyphen break is acceptable.
+- Order is principle (pääjännite named) then equation then symbols then interpretation; paragraphs are short and Finnish reads naturally in Selkeä suomi (term "pääjännite" explained where it first appears).
+- Not reopened: unchanged exercises, solutions, other stages.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
