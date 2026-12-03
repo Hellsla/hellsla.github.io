@@ -93,57 +93,192 @@ def hero():
     return f.svg()
 
 
+# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
+# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
+# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
+# a quantity is always named by its label, never by its colour alone.
+import math
+from fbd import FORCE, VELOCITY, ACCEL
+PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
+PHF = round(PH * S) + 8
+
+
+def _pic(f, x, y, draw):
+    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
+    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
+    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
+
+
+def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
+    return f.tex(x, y, tex, anchor, col, size=11, w=w)
+
+
+def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
+    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
+    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
+    for s in (1, -1):
+        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
+
+
+def _floor(f, y, rough=False, x0=8, x1=136):
+    f.line(x0, y, x1, y, INK, 2.5, cap="round")
+    if rough:
+        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
+
+
+def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
+    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
+
+
+def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
+    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
+    f.line(x1, y, x2, y, col, 1.5)
+    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
+    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
+
+
+def _axes(f, x0, y0, x1, y1, xl, yl):
+    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
+    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
+    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
+
+
+def _layout(rows, top=98, gap=14):
+    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
+    hs = []
+    for r in rows:
+        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
+        hs.append(46 + body + 6 + PHF + 8)
+    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
+    return ys, hs, ys[-1] + hs[-1] + 8
+
+
+def _cards(f, rows, ys, hs, x0=30, x1=372):
+    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
+    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
+        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
+        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
+        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
+        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
+        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
+        body = max(1, len(choice)) * 22 + (30 if wide else 0)
+        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
+        px = x0 + 14 if wide else x1 - 10 - pw
+        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
+        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
+        _pic(f, x0 + 10, y + 46 + body + 6, pic)
+
+
+def _ka_particles(f, x0, y0, x1, y1, k=7, seed=3):
+    for i in range(k):
+        f.circle(x0 + 8 + ((i * 37 + seed * 11) % int(x1 - x0 - 16)), y0 + 8 + ((i * 23 + seed * 7) % int(y1 - y0 - 16)), 2.8, COLD, None)
+
+
+def _ka_paine(f):
+    f.rect(46, 40, 52, 14, "#adb5bd", INK, 2, 1)
+    _arr(f, 72, 8, 72, 38); _t(f, 82, 18, r"\overline{F}", FORCE, "start")
+    _t(f, 72, 63, r"A", INK)
+
+
+def _ka_neste(f, p0=False):
+    f.path("M30,14 L30,60 L114,60 L114,14", "none", INK, 2.5)
+    f.rect(31, 26, 82, 33, "#cfe5f5", None, 0)
+    f.line(30, 26, 114, 26, COLD, 2)
+    f.line(122, 26, 122, 52, INK, 1.5); f.line(118, 26, 126, 26, INK, 1.5); f.line(118, 52, 126, 52, INK, 1.5)
+    _t(f, 129, 39, r"h", INK, "start", 8)
+    f.circle(72, 52, 3, INK); _t(f, 52, 42, r"\rho", INK, "middle", 10)
+    if p0:
+        for x in (46, 72, 98): _arr(f, x, 2, x, 22, MUTED, "motion")
+        _t(f, 14, 12, r"p_0", INK, "middle", 14)
+
+
+def _ka_kokonais(f): _ka_neste(f, True)
+
+
+def _ka_tila(f):
+    f.rect(22, 12, 66, 50, "none", INK, 2.5, 2)
+    _ka_particles(f, 22, 12, 88, 62, 9)
+    for t, y in ((r"p", 16), (r"V", 30), (r"T", 44), (r"n", 58)): _t(f, 112, y, t, INK, "start", 8)
+
+
+def _ka_kaksi_tilaa(f):
+    f.rect(8, 22, 44, 38, "none", INK, 2.5, 2); _ka_particles(f, 8, 22, 52, 60, 5)
+    _t(f, 30, 10, r"p_1V_1T_1", INK, "middle", 40)
+    _arr(f, 58, 41, 82, 41, MUTED, "motion")
+    f.rect(92, 28, 44, 32, "none", INK, 2.5, 2); _ka_particles(f, 92, 28, 136, 60, 5, 5)
+    _t(f, 114, 16, r"p_2V_2T_2", INK, "middle", 40)
+
+
+def _ka_kelvin(f):
+    f.rect(52, 8, 12, 46, WHITE, INK, 2, 6); f.circle(58, 58, 8, FORCE, INK, 2); f.rect(55, 26, 6, 30, FORCE, None, 0)
+    for y in (14, 24, 34, 44): f.line(66, y, 74, y, INK, 1.5)
+    _t(f, 44, 22, r"\theta", INK, "end", 8); _t(f, 80, 38, r"T", INK, "start", 8)
+    _arr(f, 96, 37, 120, 37, MUTED, "motion")
+
+
+def _ka_tyo(f):
+    f.path("M18,14 L18,60 L100,60 L100,14", "none", INK, 2.5)
+    f.rect(18, 22, 82, 5, "#adb5bd", INK, 2, 1)
+    f.rect(19, 27, 80, 32, "#e7f0f9", None, 0)
+    f.rect(70, 22, 30, 5, "none", MUTED, 1.5, 1, 'stroke-dasharray="3 2"')
+    _arr(f, 58, 4, 58, 20, MUTED, "motion"); _t(f, 66, 8, r"p", INK, "start", 8)
+    f.line(108, 22, 108, 30, INK, 1.5); _t(f, 116, 26, r"\Delta V", INK, "start", 22)
+
+
+def _ka_sisaenergia(f):
+    f.rect(24, 24, 66, 36, "none", INK, 2.5, 2); _ka_particles(f, 24, 24, 90, 60, 9)
+    f.rect(24, 18, 66, 6, "#adb5bd", INK, 2, 1)
+    _arr(f, 56, 2, 56, 16); _t(f, 66, 8, r"W", INK, "start", 8)
+    _arr(f, 128, 48, 94, 48, HEAT, "force"); _t(f, 118, 36, r"Q", HEAT, "middle", 8)
+
+
+def _ka_kone(f):
+    f.rect(46, 24, 44, 28, WHITE, INK, 2.5, 4)
+    f.block_arrow(68, 4, 68, 22, HEAT, 12, 18, 10); _t(f, 94, 12, r"Q_1", INK, "start", 14)
+    f.block_arrow(90, 38, 128, 38, "#2f9e44", 12, 18, 10); _t(f, 118, 26, r"W", INK, "middle", 8)
+    f.block_arrow(68, 54, 68, 72, "#d0d5da", 10, 14, 8); _t(f, 94, 64, r"Q_2", INK, "start", 14)
+
+
 def kartta():
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
     card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
-    pill in the site's dark green, the law or method; no list of formulas. Stacked for a phone: a spine down the left from
-    the start box. A row is (sign, choice, law, pill width, law on a line of its own)."""
+    pill in the site's dark green, the law or method (no list of formulas), and under them a situation picture of the sign
+    (work queue 44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own).
+    Stacked for a phone: a spine down the left from the start box."""
     rows = [
-        (r"\text{voima jakautuu pinta-alalle}", r"\to\ \text{paine}", r"p = F/A", 124, False),
-        (r"\text{syvyys nesteessä}", r"\to\ \text{nesteen paine}", r"p = \rho g h", 124, False),
-        (r"\text{syvyys ja ilmanpaine}", r"\to\ \text{kokonaispaine}", r"p = p_0 + \rho g h", 170, True),
-        (r"\text{ainemäärä (mol) tiedossa}", r"\to\ \text{tilanyhtälö}", r"pV = nRT", 124, False),
-        (r"\text{tila muuttuu, ainemäärä ei}", r"\to\ \text{kaksi tilaa}", r"p_1V_1/T_1 = p_2V_2/T_2", 180, True),
-        (r"\text{lämpötila celsiusasteina}", r"\to\ \text{muunna kelvineiksi}", r"T = \theta + 273{,}15\,\text{K}", 190, True),
-        (r"\text{paine vakio, tilavuus muuttuu}", r"\to\ \text{työn suuruus}", r"W = p\Delta V", 130, False),
-        (r"\text{sisäenergia muuttuu}", r"\to\ \text{1. pääsääntö}", r"\Delta U = Q + W", 130, False),
-        (r"\text{kone ottaa lämmön, tekee työn}", r"\to\ \text{hyötysuhde}", r"\eta = W/Q_1", 124, False),
+        (r"\text{voima jakautuu pinta-alalle}", [r"\to\ \text{paine}"], r"p = F/A", 124, _ka_paine, False),
+        (r"\text{syvyys nesteessä}", [r"\to\ \text{nesteen paine}"], r"p = \rho g h", 124, _ka_neste, False),
+        (r"\text{syvyys ja ilmanpaine}", [r"\to\ \text{kokonaispaine}"], r"p = p_0 + \rho g h", 170, _ka_kokonais, True),
+        (r"\text{ainemäärä (mol) tiedossa}", [r"\to\ \text{tilanyhtälö}"], r"pV = nRT", 124, _ka_tila, False),
+        (r"\text{tila muuttuu, ainemäärä ei}", [r"\to\ \text{kaksi tilaa}"], r"p_1V_1/T_1 = p_2V_2/T_2", 180, _ka_kaksi_tilaa, True),
+        (r"\text{lämpötila celsiusasteina}", [r"\to\ \text{muunna kelvineiksi}"], r"T = \theta + 273{,}15\,\text{K}", 190, _ka_kelvin, True),
+        (r"\text{paine vakio, tilavuus muuttuu}", [r"\to\ \text{työn suuruus}"], r"W = p\Delta V", 130, _ka_tyo, False),
+        (r"\text{sisäenergia muuttuu}", [r"\to\ \text{1. pääsääntö}"], r"\Delta U = Q + W", 130, _ka_sisaenergia, False),
+        (r"\text{kone ottaa lämmön, tekee työn}", [r"\to\ \text{hyötysuhde}"], r"\eta = W/Q_1", 124, _ka_kone, False),
     ]
-    hub_h, x0, x1, ch, gap, top = 72, 30, 372, 72, 14, 98
-    heights = [ch + (30 if r[4] else 0) for r in rows]
-    ys = [top + sum(heights[:k]) + gap * k for k in range(len(rows))]
-    height = ys[-1] + heights[-1] + 8
+    hub_h, x0, x1 = 72, 30, 372
+    ys, hs, height = _layout(rows)
     f = Fig("fy9ka-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + heights[-1] / 2, RULE, 3)
+    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
     f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
     f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
     f.tex(190, 8 + 54, r"\text{tilanne ensin, sitten tunnusmerkki}", "middle", INK, size=17, w=340)
-    for (sign, choice, law, pw, wide), y, ch_ in zip(rows, ys, heights):
-        f.line(14, y + ch_ / 2, x0, y + ch_ / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, ch_, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        yy = y + 55
-        if wide:                                               # the choice on a line of its own, the law below it
-            f.tex(x0 + 14, yy, choice, "start", MUTED, size=17, w=x1 - x0 - 28)
-            yy += 30
-        else:
-            f.tex(x0 + 14, yy, choice, "start", MUTED, size=17, w=x1 - x0 - 28 - pw - 8)
-        ph = 28 if "sqrt" in law else 24
-        f.rect(x1 - pw - 10, yy - ph / 2 + 1, pw, ph, ACCENT, ACCENT, 2, 8)
-        f.tex(x1 - 10 - pw / 2, yy + 1, law, "middle", WHITE, size=17, w=pw - 8)
+    _cards(f, rows, ys, hs)
     return f.svg()
 
 
-ARIA_KARTTA = ("Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita tilanteesta ja katso, mikä tehtävän tunnusmerkki "
-               "sopii. Voima jakautuu pinta-alalle: paine on voima jaettuna pinta-alalla. Syvyys nesteessä: nesteen paine on "
-               "tiheys kertaa putoamiskiihtyvyys kertaa syvyys. Syvyys ja ilmanpaine: kokonaispaine on pinnan paine, yleensä "
-               "ilmanpaine, plus nesteen paine. Ainemäärä tiedossa: käytä tilanyhtälöä, paine kertaa tilavuus on ainemäärä "
-               "kertaa kaasuvakio kertaa lämpötila. Tila muuttuu, ainemäärä ei: kirjoita kaksi tilaa, paineen ja tilavuuden "
-               "tulo jaettuna lämpötilalla on sama alussa ja lopussa. Lämpötila celsiusasteina: muunna kelvineiksi lisäämällä "
-               "273,15. Paine vakio, tilavuus muuttuu: työn suuruus on paine kertaa tilavuuden muutoksen suuruus. Sisäenergia muuttuu: "
-               "lämpöopin ensimmäinen pääsääntö, sisäenergian muutos on lämpö plus työ. Kone ottaa lämmön ja tekee työn: "
-               "lämpövoimakoneen hyötysuhde on työ jaettuna otetulla lämmöllä.")
+ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita tilanteesta ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. '
+               'Voima jakautuu pinta-alalle: paine on voima jaettuna pinta-alalla. Kuvassa levyä, jonka pinta-ala on A, painaa voima F alas. '
+               'Syvyys nesteessä: nesteen paine on tiheys kertaa putoamiskiihtyvyys kertaa syvyys. Kuvassa on nestesäiliö, jonka nesteen tiheys on rho ja syvyys pinnasta h. '
+               'Syvyys ja ilmanpaine: kokonaispaine on pinnan paine, yleensä ilmanpaine, plus nesteen paine. Kuvassa nesteen pintaa painaa ilmanpaine p nolla ja syvyys on h. '
+               'Ainemäärä tiedossa: käytä tilanyhtälöä, paine kertaa tilavuus on ainemäärä kertaa kaasuvakio kertaa lämpötila. Kuvassa on astia, jossa on kaasua, ja kaasun suureet p, V, T ja n. '
+               'Tila muuttuu, ainemäärä ei: kirjoita kaksi tilaa, paineen ja tilavuuden tulo jaettuna lämpötilalla on sama alussa ja lopussa. Kuvassa kaasu siirtyy tilasta yksi tilaan kaksi, ja kummallakin on p, V ja T. '
+               'Lämpötila celsiusasteina: muunna kelvineiksi lisäämällä 273,15. Kuvassa on lämpömittari, jonka lukema theta on celsiusasteina ja josta saadaan lämpötila T kelvineinä. '
+               'Paine vakio, tilavuus muuttuu: työn suuruus on paine kertaa tilavuuden muutoksen suuruus. Kuvassa kaasun mäntä siirtyy ja tilavuus muuttuu määrän delta V vakiopaineessa p. '
+               'Sisäenergia muuttuu: lämpöopin ensimmäinen pääsääntö, sisäenergian muutos on lämpö plus työ. Kuvassa kaasuun tuodaan lämpöä Q ja mäntä tekee siihen työtä W. '
+               'Kone ottaa lämmön ja tekee työn: lämpövoimakoneen hyötysuhde on työ jaettuna otetulla lämmöllä. Kuvassa kone ottaa lämmön Q yksi, tekee työn W ja luovuttaa lämmön Q kaksi.')
 
 
 def rengas():

@@ -102,51 +102,213 @@ def hero():
     return f.svg()
 
 
+# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
+# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
+# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
+# a quantity is always named by its label, never by its colour alone.
+import math
+from fbd import FORCE, VELOCITY, ACCEL
+PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
+PHF = round(PH * S) + 8
+
+
+def _pic(f, x, y, draw):
+    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
+    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
+    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
+
+
+def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
+    return f.tex(x, y, tex, anchor, col, size=11, w=w)
+
+
+def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
+    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
+    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
+    for s in (1, -1):
+        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
+
+
+def _floor(f, y, rough=False, x0=8, x1=136):
+    f.line(x0, y, x1, y, INK, 2.5, cap="round")
+    if rough:
+        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
+
+
+def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
+    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
+
+
+def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
+    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
+    f.line(x1, y, x2, y, col, 1.5)
+    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
+    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
+
+
+def _axes(f, x0, y0, x1, y1, xl, yl):
+    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
+    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
+    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
+
+
+def _layout(rows, top=98, gap=14):
+    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
+    hs = []
+    for r in rows:
+        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
+        hs.append(46 + body + 6 + PHF + 8)
+    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
+    return ys, hs, ys[-1] + hs[-1] + 8
+
+
+def _cards(f, rows, ys, hs, x0=30, x1=372):
+    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
+    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
+        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
+        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
+        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
+        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
+        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
+        body = max(1, len(choice)) * 22 + (30 if wide else 0)
+        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
+        px = x0 + 14 if wide else x1 - 10 - pw
+        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
+        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
+        _pic(f, x0 + 10, y + 46 + body + 6, pic)
+
+
+def _mv_kentta(f, x0=6, y0=4, x1=138, y1=70):
+    """The magnetic field into the page: crosses."""
+    for x in range(int(x0) + 8, int(x1), 22):
+        for y in range(int(y0) + 8, int(y1), 22):
+            f.line(x - 3, y - 3, x + 3, y + 3, MUTED, 1.5, cap="round"); f.line(x - 3, y + 3, x + 3, y - 3, MUTED, 1.5, cap="round")
+
+
+def _mv_hiukkanen(f):
+    _mv_kentta(f)
+    f.circle(50, 48, 6, HEAT_LIGHT, FORCE, 2); f.line(47, 48, 53, 48, INK, 2); f.line(50, 45, 50, 51, INK, 2)
+    _arr(f, 58, 48, 100, 48, VELOCITY, "motion"); _t(f, 106, 48, r"\overline{v}", VELOCITY, "start")
+    _arr(f, 50, 42, 50, 16); _t(f, 56, 24, r"\overline{F}_\text{M}", FORCE, "start", 24)
+    _t(f, 113, 23, r"\overline{B}", INK, "middle", 8)
+
+
+def _mv_johdin(f):
+    _mv_kentta(f)
+    f.rect(26, 40, 92, 8, "#e9ecef", METAL_EDGE, 2, 2)
+    _arr(f, 44, 44, 92, 44, INK, "motion"); _t(f, 98, 44, r"I", INK, "start", 8)
+    _arr(f, 72, 40, 72, 14); _t(f, 80, 24, r"\overline{F}_\text{M}", FORCE, "start", 24)
+    _t(f, 113, 23, r"\overline{B}", INK, "middle", 8)
+
+
+def _mv_ympyra(f):
+    _mv_kentta(f)
+    cx, cy, r = 62, 37, 24
+    f.circle(cx, cy, r, "none", COLD, 2)
+    px, py = cx, cy + r
+    f.circle(px, py, 5, HEAT_LIGHT, FORCE, 2)
+    _arr(f, px + 5, py, px + 30, py, VELOCITY, "motion"); _t(f, px + 36, py - 2, r"\overline{v}", VELOCITY, "start")
+    _arr(f, px, py - 5, px, py - 20, FORCE); _t(f, px - 8, py - 14, r"\overline{F}_\text{M}", FORCE, "end", 24)
+    f.line(cx, cy, cx + r * 0.7, cy - r * 0.7, MUTED, 1.2, "3 3"); _t(f, cx + 18, cy - 10, r"r", INK, "start", 8)
+
+
+def _mv_induktio(f):
+    for k, x in enumerate((92, 102, 112)): f.path(f"M{x},18 Q{x + 8},37 {x},56", "none", INK, 2.2)
+    f.rect(14, 28, 22, 18, "#ffd8d8", INK, 2, 2); f.rect(36, 28, 22, 18, "#d8e6ff", INK, 2, 2)
+    _t(f, 25, 37, r"N", INK, "middle", 8); _t(f, 47, 37, r"S", INK, "middle", 8)
+    _arr(f, 60, 37, 84, 37, VELOCITY, "motion"); _t(f, 72, 24, r"\overline{v}", VELOCITY)
+    _t(f, 122, 37, r"e", INK, "start", 8); _t(f, 102, 8, r"\Phi", INK, "middle", 8)
+
+
+def _mv_muuntaja(f):
+    f.rect(48, 12, 48, 50, "none", "#868e96", 8, 2)
+    for y in range(20, 56, 8): f.path(f"M44,{y} q8,4 0,8", "none", INK, 2)
+    for y in range(20, 56, 8): f.path(f"M100,{y} q8,4 0,8", "none", INK, 2)
+    _t(f, 22, 37, r"N_1", INK, "middle", 18); _t(f, 24, 62, r"U_1", INK, "middle", 18)
+    _t(f, 122, 37, r"N_2", INK, "middle", 18); _t(f, 122, 62, r"U_2", INK, "middle", 18)
+
+
+def _mv_generaattori(f):
+    _mv_kentta(f)
+    f.rect(42, 20, 60, 34, "none", INK, 3, 2)
+    f.path("M118,30 A14,14 0 1 1 118,44", "none", HEAT, 2.2); f.path("M118,44 l-5,-8 l10,0 z", HEAT)
+    _t(f, 108, 8, r"\omega", HEAT, "start", 8)
+    _t(f, 72, 37, r"A", INK, "middle", 8); _t(f, 25, 23, r"\overline{B}", INK, "middle", 8)
+
+
+def _mv_taittuminen(f):
+    f.rect(6, 4, 132, 33, "#fbfaf6", None, 0); f.rect(6, 37, 132, 33, "#cfe5f5", None, 0)
+    f.line(6, 37, 138, 37, INK, 2)
+    f.line(72, 8, 72, 66, MUTED, 1.5, "4 3")
+    a, b = math.radians(40), math.radians(25)
+    _arr(f, 72 - 40 * math.sin(a), 37 - 40 * math.cos(a), 72, 37, HEAT, "motion")
+    _arr(f, 72, 37, 72 + 40 * math.sin(b), 37 + 40 * math.cos(b), HEAT, "motion")
+    _t(f, 70, 18, r"\alpha", INK, "end", 8); _t(f, 78, 56, r"\beta", INK, "start", 8)
+    _t(f, 118, 12, r"n_1", INK, "start", 8); _t(f, 118, 60, r"n_2", INK, "start", 8)
+
+
+def _mv_kokonaisheijastus(f):
+    f.rect(6, 4, 132, 33, "#fbfaf6", None, 0); f.rect(6, 37, 132, 33, "#cfe5f5", None, 0)
+    f.line(6, 37, 138, 37, INK, 2); f.line(72, 8, 72, 66, MUTED, 1.5, "4 3")
+    a = math.radians(42)
+    _arr(f, 72 - 40 * math.sin(a), 37 + 40 * math.cos(a), 72, 37, HEAT, "motion")
+    _arr(f, 72, 37, 72 + 40 * math.sin(a), 37 + 40 * math.cos(a), HEAT, "motion")
+    _t(f, 66, 52, r"\alpha_\text{r}", INK, "end", 14)
+    _t(f, 118, 12, r"n_2", INK, "start", 8); _t(f, 118, 60, r"n_1", INK, "start", 8)
+
+
+def _mv_hila(f):
+    f.line(40, 4, 40, 70, INK, 4)
+    for y in (18, 30, 42, 54): f.line(40, y - 3, 40, y + 3, "#fbfaf6", 5)
+    _arr(f, 6, 37, 36, 37, COLD, "motion")
+    a = math.radians(30)
+    _arr(f, 44, 37, 44 + 78 * math.cos(a), 37 - 78 * math.sin(a) * 0.5, HEAT, "motion")
+    _arr(f, 44, 37, 124, 37, HEAT, "motion")
+    f.path(f"M70,37 A26,26 0 0 0 {n(44 + 26 * math.cos(a))},{n(37 - 26 * math.sin(a) * 0.5)}", "none", INK, 1.5)
+    _t(f, 78, 30, r"\alpha", INK, "start", 8)
+    f.line(32, 18, 32, 30, INK, 1.5); f.line(29, 18, 35, 18, INK, 1.5); f.line(29, 30, 35, 30, INK, 1.5); _t(f, 26, 24, r"d", INK, "end", 8)
+
+
 def kartta():
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
     card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
-    pill in the site's dark green, the law or method; no list of formulas. Stacked for a phone: a spine down the left from the start box."""
+    pill in the site's dark green, the law or method (no list of formulas), and under them a situation picture of the sign
+    (work queue 44.7, teacher 2026-12-03; the magnetic field into the page is drawn as crosses). A row is (sign, choice
+    lines, law, pill width, picture, law on a row of its own). Stacked for a phone: a spine down the left from the start box."""
     rows = [
-        (r"\text{hiukkanen liikkuu kentässä}", r"\to\ \text{voima}", r"F_\text{M} = QvB_\perp"),
-        (r"\text{virtajohdin kentässä}", r"\to\ \text{voima}", r"F_\text{M} = I\ell B_\perp"),
-        (r"\text{hiukkanen kiertää ympyrää}", r"\to\ \text{keskeisvoima}", r"r = mv/(QB)"),
-        (r"\text{magneettivuo muuttuu}", r"\to\ \text{induktio}", r"e = -N\Delta\Phi/\Delta t"),
-        (r"\text{muuntaja}", r"\to\ \text{kierrokset ja jännite}", r"N_1/N_2 = U_1/U_2"),
-        (r"\text{generaattori pyörii}", r"\to\ \text{huippujännite}", r"u_0 = NAB\,2\pi f"),
-        (r"\text{valo kulkee aineesta toiseen}", r"\to\ \text{taittuminen}", r"\text{Snellin laki}"),
-        (r"\text{valo ei pääse ulos aineesta}", r"\to\ \text{kokonaisheijastus}", r"\sin\alpha_\text{r} = n_2/n_1"),
-        (r"\text{valo osuu hilaan}", r"\to\ \text{interferenssi}", r"d\sin\alpha = n\lambda"),
+        (r"\text{hiukkanen liikkuu kentässä}", [r"\to\ \text{voima}"], r"F_\text{M} = QvB_\perp", 130, _mv_hiukkanen, False),
+        (r"\text{virtajohdin kentässä}", [r"\to\ \text{voima}"], r"F_\text{M} = I\ell B_\perp", 130, _mv_johdin, False),
+        (r"\text{hiukkanen kiertää ympyrää}", [r"\to\ \text{keskeisvoima}"], r"r = mv/(QB)", 130, _mv_ympyra, False),
+        (r"\text{magneettivuo muuttuu}", [r"\to\ \text{induktio}"], r"e = -N\Delta\Phi/\Delta t", 170, _mv_induktio, True),
+        (r"\text{muuntaja}", [r"\to\ \text{kierrokset ja jännite}"], r"N_1/N_2 = U_1/U_2", 150, _mv_muuntaja, True),
+        (r"\text{generaattori pyörii}", [r"\to\ \text{huippujännite}"], r"u_0 = NAB\,2\pi f", 150, _mv_generaattori, False),
+        (r"\text{valo kulkee aineesta toiseen}", [r"\to\ \text{taittuminen}"], r"\text{Snellin laki}", 130, _mv_taittuminen, True),
+        (r"\text{valo ei pääse ulos aineesta}", [r"\to\ \text{kokonaisheijastus}"], r"\sin\alpha_\text{r} = n_2/n_1", 170, _mv_kokonaisheijastus, True),
+        (r"\text{valo osuu hilaan}", [r"\to\ \text{interferenssi}"], r"d\sin\alpha = n\lambda", 150, _mv_hila, False),
     ]
-    hub_h, x0, x1, ch, gap, top = 72, 30, 372, 72, 14, 98
-    ys = [top + (ch + gap) * k for k in range(len(rows))]
-    height = ys[-1] + ch + 8
+    hub_h, x0, x1 = 72, 30, 372
+    ys, hs, height = _layout(rows)
     f = Fig("fy9mv-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + ch / 2, RULE, 3)
+    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
     f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
     f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
     f.tex(190, 8 + 54, r"\text{kuva ja suunnat ensin, sitten tunnusmerkki}", "middle", INK, size=17, w=340)
-    for (sign, choice, law), y in zip(rows, ys):
-        f.line(14, y + ch / 2, x0, y + ch / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, ch, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        yy = y + 55
-        f.tex(x0 + 14, yy, choice, "start", MUTED, size=17, w=170)
-        f.rect(x1 - 134, yy - 11, 124, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(x1 - 72, yy + 1, law, "middle", WHITE, size=17, w=116)
+    _cards(f, rows, ys, hs)
     return f.svg()
 
 
-ARIA_KARTTA = ("Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Tee ensin kuva ja merkitse suunnat, ja katso sitten, mikä  "
-               "tehtävän tunnusmerkki sopii. Hiukkanen liikkuu kentässä: magneettinen voima on varaus kertaa nopeus kertaa  "
-               "kohtisuora magneettivuon tiheys. Virtajohdin kentässä: voima on virta kertaa johtimen pituus kertaa kohtisuora  "
-               "magneettivuon tiheys. Hiukkanen kiertää ympyrää: magneettinen voima on keskeisvoima, ja säde on massa kertaa  "
-               "nopeus jaettuna varauksen ja magneettivuon tiheyden tulolla. Magneettivuo muuttuu: käämiin indusoituva jännite  "
-               "on miinus kierrosluku kertaa vuon muutos jaettuna ajalla. Muuntaja: kierroslukujen suhde on jännitteiden suhde.  "
-               "Generaattori pyörii: indusoituvan jännitteen huippuarvo on kierrosluku kertaa pinta-ala kertaa magneettivuon  "
-               "tiheys kertaa kaksi pii kertaa taajuus. Valo kulkee aineesta toiseen: taittumisessa käytetään Snellin lakia.  "
-               "Valo ei pääse ulos aineesta: kokonaisheijastuksen rajakulman sini on taitekertoimien suhde. Valo osuu hilaan:  "
-               "hilayhtälö on rakovälin ja kulman sinin tulo yhtä suuri kuin kertaluku kertaa aallonpituus.")
+ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Tee ensin kuva ja merkitse suunnat, ja katso sitten, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on kuva; paperin sisään suuntautuva magneettikenttä on piirretty rasteina. '
+               'Hiukkanen liikkuu kentässä: magneettinen voima on varaus kertaa nopeus kertaa kohtisuora magneettivuon tiheys. Kuvassa positiivinen hiukkanen liikkuu nopeudella v kentässä B ja voima F M on kohtisuorassa nopeutta vastaan. '
+               'Virtajohdin kentässä: voima on virta kertaa johtimen pituus kertaa kohtisuora magneettivuon tiheys. Kuvassa johtimessa kulkee virta I kentässä B ja voima F M on kohtisuorassa johdinta vastaan. '
+               'Hiukkanen kiertää ympyrää: magneettinen voima on keskeisvoima, ja säde on massa kertaa nopeus jaettuna varauksen ja magneettivuon tiheyden tulolla. Kuvassa hiukkanen kiertää kentässä ympyrärataa, nopeus v on tangentin suuntainen ja voima F M osoittaa keskipisteeseen. '
+               'Magneettivuo muuttuu: käämiin indusoituva jännite on miinus kierrosluku kertaa vuon muutos jaettuna ajalla. Kuvassa magneetti liikkuu nopeudella v kohti käämiä ja käämin läpi menevä vuo Φ muuttuu, jolloin indusoituu jännite e. '
+               'Muuntaja: kierroslukujen suhde on jännitteiden suhde. Kuvassa on rautasydän ja sen ympärillä kaksi käämiä, kierrosluvut N yksi ja N kaksi ja jännitteet U yksi ja U kaksi. '
+               'Generaattori pyörii: indusoituvan jännitteen huippuarvo on kierrosluku kertaa pinta-ala kertaa magneettivuon tiheys kertaa kaksi pii kertaa taajuus. Kuvassa suorakulmainen kela, pinta-ala A, pyörii kulmanopeudella omega magneettikentässä B. '
+               'Valo kulkee aineesta toiseen: taittumisessa käytetään Snellin lakia. Kuvassa valo tulee aineesta n yksi aineeseen n kaksi tulokulmalla alfa ja taittuu kulmaan beeta pinnan normaaliin nähden. '
+               'Valo ei pääse ulos aineesta: kokonaisheijastuksen rajakulman sini on taitekertoimien suhde. Kuvassa valo osuu aineesta n yksi rajapintaan rajakulmalla alfa r ja heijastuu takaisin. '
+               'Valo osuu hilaan: hilayhtälö on rakovälin ja kulman sinin tulo yhtä suuri kuin kertaluku kertaa aallonpituus. Kuvassa valo osuu hilaan, jonka rakoväli on d, ja taipuu suuntaan, jonka kulma on alfa.')
 
 
 def siirto():
