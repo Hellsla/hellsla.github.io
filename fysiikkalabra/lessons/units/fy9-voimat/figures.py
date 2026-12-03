@@ -75,16 +75,18 @@ def hero():
 # overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
 # a quantity is always named by its label, never by its colour alone.
 from fbd import FORCE, VELOCITY, ACCEL
-PW, PH, FLOOR = 144, 74, "#fbfaf6"
+PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
+PHF = round(PH * S) + 8
 
 
 def _pic(f, x, y, draw):
-    f.rect(x, y, PW, PH, FLOOR, RULE, 1.5, 8)
-    f.add(f'<g transform="translate({n(x)},{n(y)})">'); draw(f); f.add("</g>")
+    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
+    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
+    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
 
 
 def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
-    return f.tex(x, y, tex, anchor, col, size=15, w=w)
+    return f.tex(x, y, tex, anchor, col, size=11, w=w)
 
 
 def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
@@ -119,25 +121,30 @@ def _axes(f, x0, y0, x1, y1, xl, yl):
     _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
 
 
-def _layout(rows, top=98, gap=14, ch=126, extra=32):
-    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide) and `wide` puts the law on a line of its own."""
-    hs = [ch + (extra if r[5] else 0) for r in rows]
+def _layout(rows, top=98, gap=14):
+    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
+    hs = []
+    for r in rows:
+        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
+        hs.append(46 + body + 6 + PHF + 8)
     ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
     return ys, hs, ys[-1] + hs[-1] + 8
 
 
 def _cards(f, rows, ys, hs, x0=30, x1=372):
-    """One card per sign: the sign on top, then the choice and the law's pill on the left and the situation picture on the right."""
+    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
     for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
         f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
         f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
         f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
         f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
         for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
-        py = y + 126 + 16 if wide else y + 46 + PH - 16
-        f.rect(x0 + 14, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(x0 + 14 + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
-        _pic(f, x1 - PW - 10, y + 46, pic)
+        body = max(1, len(choice)) * 22 + (30 if wide else 0)
+        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
+        px = x0 + 14 if wide else x1 - 10 - pw
+        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
+        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
+        _pic(f, x0 + 10, y + 46 + body + 6, pic)
 
 
 def _vo_tasapaino(f):
@@ -169,10 +176,10 @@ def _vo_momentit(f):
 def _vo_koysi(f):
     _floor(f, 48)
     _box(f, 26, 48, 24, 18); _box(f, 96, 48, 32, 22)
-    _t(f, 26, 43, r"m_1", INK, "middle", 22); _t(f, 96, 44, r"m_2", INK, "middle", 22)
+    _t(f, 26, 39, r"m_1", INK, "middle", 22); _t(f, 96, 37, r"m_2", INK, "middle", 22)
     f.line(38, 38, 80, 38, MUTED, 1.5)
     _arr(f, 38, 38, 58, 38); _arr(f, 80, 38, 60, 38)
-    _t(f, 44, 23, r"\overline{T}_1", FORCE); _t(f, 76, 23, r"\overline{T}_2", FORCE)
+    _t(f, 46, 19, r"\overline{T}_1", FORCE); _t(f, 72, 19, r"\overline{T}_2", FORCE)
     _arr(f, 112, 38, 136, 38); _t(f, 124, 24, r"\overline{F}", FORCE)
     _arr(f, 30, 4, 66, 4, ACCEL, "motion"); _t(f, 72, 4, r"\overline{a}", ACCEL, "start")
 
@@ -227,7 +234,7 @@ def kartta():
         (r"\text{kitkaton pinta}", [r"\to\ \text{ei kitkavoimaa}"], r"F_\mu = 0", 124, _vo_kitkaton, False),
         (r"\text{liukuu karhealla pinnalla}", [r"\to\ \text{liukukitka}"], r"F_\mu = \mu N", 124, _vo_liukuu, False),
         (r"\text{pysyy paikallaan vaikka vedetään}", [r"\to\ \text{lepokitka}"], r"F \le F_{\mu_0}", 124, _vo_lepo, False),
-        (r"\text{alkaa juuri liukua}", [r"\to\ \text{täysin kehittynyt}", r"\text{lepokitka}", r"\text{eli lähtökitka}"], r"F_{\mu_0} = \mu_0 N", 124, _vo_lahto, True),
+        (r"\text{alkaa juuri liukua}", [r"\to\ \text{täysin kehittynyt}", r"\text{lepokitka}", r"\text{eli lähtökitka}"], r"F_{\mu_0} = \mu_0 N", 124, _vo_lahto, False),
         (r"\text{putoaa, ilmanvastus, nopeus tasaantuu}", [r"\to\ \text{voimat tasapainossa}"], r"F_\text{v} = G", 124, _vo_putoaa, False),
     ]
     hub_h, x0, x1 = 72, 30, 372
