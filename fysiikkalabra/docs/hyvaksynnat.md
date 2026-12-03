@@ -584,3 +584,14 @@ Koordinaattori kertoi chatissa, että fy9-lammon viides kierros (#1058, B 193) m
 
 Opettajan vastaus sanatarkasti: "saa kuudennen".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 201, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 11.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi chatissa: "fy1-3 (FY1:n kolmas otos, #1004 ja #1005): tekijä pyysi eilen neljättä katselmointikierrosta yhdelle tehtävälle, L3-01. Muutos on, että vastauksen sallittu poikkeama nostetaan 0,17:stä 0,3:een. Lisäksi pyöristystä koskeva lause muutetaan kaikilla kolmella kielellä. Sallitko neljännen kierroksen?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 202 | #1004 / #1005 (fy1-3) | Tehtävä L3-01 ja katselmointikierrokset | Neljäs katselmointikierros: toleranssi 0,17 → 0,3 ja yksi pyöristystä koskeva lause kaikilla kolmella kielellä. |
+
+Opettajan vastaus sanatarkasti: "sallin neljännen kierroksen.".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 202, docs/hyvaksynnat.md`.
