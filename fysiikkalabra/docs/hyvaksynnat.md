@@ -515,3 +515,14 @@ Koordinaattori näytti chatissa PR #1055:n kuvat (head 3b79ee1; `docs/audits/esi
 
 Opettajan vastaus sanatarkasti: "hyväksyn, hyväksyn".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 192, docs/hyvaksynnat.md`. Myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-03 klo 05.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kertoi chatissa, että fy9-lammon neljäs kierros (PR #1058, B 186) meni katselmoinneissa läpi, mutta uuden s8-tehtävän mallivastauksissa kaavoja leikkautui 360 px:llä; korjaus (haara fy9-lampo-layoutfix) muuttaa tekstiä, joten se vaatii viidennen kierroksen. Kysymys: "Sallitko fy9-lammolle viidennen katselmointikierroksen?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 193 | #1058 (fy9-lampo, haara fy9-lampo-layoutfix) | Katselmointikierrokset | Viides katselmointikierros sallitaan (asettelukorjaus: ΔT-rivit ja laskurivit, fi/en/fi-easy). |
+
+Opettajan vastaus sanatarkasti: "sallin vielä katselmointikierroksen".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 193, docs/hyvaksynnat.md`.
