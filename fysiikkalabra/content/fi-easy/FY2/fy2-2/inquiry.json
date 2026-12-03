@@ -188,7 +188,7 @@
             "feedback": "$34\\,\\text{MJ}$ on veteen siirtynyt energia. Se ei ole muualle päätynyt energia. Kysytty on loput, kun alussa oli $100\\,\\text{MJ}$."
           }
         ],
-        "solution": "**Annettu:** polttoaineen kemiallinen energia $E_\\text{alussa} = 100\\,\\text{MJ}$ ja veteen siirtynyt energia $E_\\text{vesi} = 34\\,\\text{MJ}$\n\n**Kysytty:** muualle kuin veteen päätynyt energia $E_\\text{muu}$ megajouleina\n\n**Periaate:** Energia säilyy. Alkuenergia jakautuu siis kokonaan veteen ja muualle. Muu energia muuttui lämpöenergiaksi voimalaitoksessa, verkossa ja keittimessä. Se siirtyi lämpönä ympäristöön.\n\n**Kaava:** $E_\\text{alussa} = E_\\text{vesi} + E_\\text{muu}$, josta $E_\\text{muu} = E_\\text{alussa} - E_\\text{vesi}$\n\n**Muunnokset:** Ei tarvita. Kaikki energiat on annettu megajouleina.\n\n**Sijoitus:** $E_\\text{muu} = 100\\,\\text{MJ} - 34\\,\\text{MJ} = 66\\,\\text{MJ}$\n\n**Vastaus:** $66\\,\\text{MJ}$. Vastauksessa on kaksi merkitsevää numeroa, kuten tiedoissa $34\\,\\text{MJ}$.\n\n**Järkevyys:** Vaiheiden lämmöt ovat $100\\,\\text{MJ} - 40\\,\\text{MJ} = 60\\,\\text{MJ}$, $40\\,\\text{MJ} - 38\\,\\text{MJ} = 2\\,\\text{MJ}$ ja $38\\,\\text{MJ} - 34\\,\\text{MJ} = 4\\,\\text{MJ}$. Ne tekevät yhteensä $$\n\\begin{aligned}\n&60\\,\\text{MJ} + 2\\,\\text{MJ} + 4\\,\\text{MJ} \\\\\n&= 66\\,\\text{MJ}\n\\end{aligned}\n$$. Tämä on enemmän kuin veteen jäänyt energia. Voimalaitoksissa niin on."
+        "solution": "**Annettu:** polttoaineen kemiallinen energia $E_\\text{alussa} = 100\\,\\text{MJ}$ ja veteen siirtynyt energia $E_\\text{vesi} = 34\\,\\text{MJ}$\n\n**Kysytty:** muualle kuin veteen päätynyt energia $E_\\text{muu}$ megajouleina\n\n**Periaate:** Energia säilyy. Alkuenergia jakautuu siis kokonaan veteen ja muualle. Muu energia muuttui lämpöenergiaksi voimalaitoksessa, verkossa ja keittimessä. Se siirtyi lämpönä ympäristöön.\n\n**Kaava:** $E_\\text{alussa} = E_\\text{vesi} + E_\\text{muu}$, josta $E_\\text{muu} = E_\\text{alussa} - E_\\text{vesi}$\n\n**Muunnokset:** Ei tarvita. Kaikki energiat on annettu megajouleina.\n\n**Sijoitus:** $E_\\text{muu} = 100\\,\\text{MJ} - 34\\,\\text{MJ} = 66\\,\\text{MJ}$\n\n**Vastaus:** $66\\,\\text{MJ}$. Vastauksessa on kaksi merkitsevää numeroa, kuten tiedoissa $34\\,\\text{MJ}$.\n\n**Järkevyys:** Vaiheiden lämmöt ovat $100\\,\\text{MJ} - 40\\,\\text{MJ} = 60\\,\\text{MJ}$, $40\\,\\text{MJ} - 38\\,\\text{MJ} = 2\\,\\text{MJ}$ ja $38\\,\\text{MJ} - 34\\,\\text{MJ} = 4\\,\\text{MJ}$. Ne tekevät yhteensä $$\n\\begin{aligned}\n&60\\,\\text{MJ} + 2\\,\\text{MJ} + 4\\,\\text{MJ} \\\\\n&= 66\\,\\text{MJ}\n\\end{aligned}\n$$. Tämä on enemmän kuin veteen jäänyt energia. Se sopii voimalaitosketjuun."
       }
     },
     {
@@ -311,7 +311,7 @@
         },
         {
           "text": "Akun energia on kasvanut, koska puhelin lämpenee videon katselun aikana.",
-          "feedback": "Puhelimen lämpeneminen on akun energian muuttumista lämpöenergiaksi. Lämpöenergia ei ole uutta energiaa. Akun kemiallinen energia pienenee yhtä paljon kuin lämpöenergia kasvaa."
+          "feedback": "Puhelimen lämpeneminen on akun energian muuttumista lämpöenergiaksi. Lämpöenergia ei ole uutta energiaa. Akun kemiallinen energia pienenee yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa (lopulta kaikki lämpöenergiaa)."
         }
       ]
     },

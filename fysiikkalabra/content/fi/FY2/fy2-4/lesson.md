@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Energia ei katoa, mutta kaikki laitteeseen otettu energia ei muutu siihen muotoon, jota laitteelta halutaan. Hehkulampun tehtävä on valaista, joten sen hyötyenergia on valo. Suurin osa lampun ottamasta sähköenergiasta muuttuu kuitenkin lämmöksi, joka lämmittää lamppua ja ympäristöä mutta ei valaise. Tätä osaa sanotaan häviöiksi. Häviöt eivät ole kadonnutta energiaa vaan energiaa, joka on muuttunut hyödyttömään muotoon, yleensä lämmöksi.
+Energia ei katoa, mutta kaikki laitteeseen otettu energia ei muutu siihen muotoon, jota laitteelta halutaan. Hehkulampun tehtävä on valaista, joten sen hyötyenergia on valo. Suurin osa lampun ottamasta sähköenergiasta muuttuu kuitenkin lämpöenergiaksi, joka lämmittää lamppua ja ympäristöä mutta ei valaise. Tätä osaa sanotaan häviöiksi. Häviöt eivät ole kadonnutta energiaa vaan energiaa, joka on muuttunut hyödyttömään muotoon, yleensä lämpöenergiaksi.
 
 <svg data-fig="lamp" viewBox="0 0 600 350" role="img" aria-label="Energiavirtakuvio mittakaavassa: hehkulamppu ottaa sähköenergiaa 100 J. Sähkö kulkee vasemmalta lampun kuvaan. Oikealle jatkuu ohut vihreä nuoli, valon energia 5 J, ja paksu oranssi nuoli, lämmön energia 95 J. Nuolten paksuudet ovat suhteessa energioihin, joten valon osuus on 5 prosenttia tulevasta energiasta." style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-4-lamp.webp" x="1.2" y="0" width="597" height="358.2" preserveAspectRatio="none"/>
@@ -31,7 +31,7 @@ Se on hyötyä, koska lämmittimen hyödyksi on määritelty lämpö. Sama lämp
 ```
 
 ### Hyötysuhde kertoo hyödyn osuuden
-Hyötysuhde on hyötyenergian osuus laitteeseen otetusta energiasta. Hyötysuhde on enintään $100\,\%$, koska energia säilyy eikä hyötyä voi saada enemmän kuin energiaa otetaan. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa otetusta energiasta ei päädy määriteltyyn hyödylliseen käyttötarkoitukseen: se muuttuu esimerkiksi kitkassa tai johtimissa lämmöksi, joka leviää ympäristöön. Kun laitteen hyöty on muuta kuin lämpöä, hyötysuhde vaihtelee paljon: sähkömoottori pääsee noin $90\,\%$:iin, mutta lamppu ja polttomoottori jäävät selvästi alle $100\,\%$:n. Sähkölämmittimessä hyöty on itse lämpö: käytännössä kaikki sähköenergia muuttuu huonetta lämmittäväksi lämmöksi, joten hyötysuhde on lähes $100\,\%$. Ihanteellisen, häviöttömän laitteen hyötysuhde olisi $100\,\%$. Laitteiden hyötysuhteet vaihtelevat paljon:
+Hyötysuhde on hyötyenergian osuus laitteeseen otetusta energiasta. Hyötysuhde on enintään $100\,\%$, koska energia säilyy eikä hyötyä voi saada enemmän kuin energiaa otetaan. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa otetusta energiasta ei päädy määriteltyyn hyödylliseen käyttötarkoitukseen: se muuttuu esimerkiksi kitkassa tai johtimissa lämpöenergiaksi, joka leviää ympäristöön. Kun laitteen hyöty on muuta kuin lämpöä, hyötysuhde vaihtelee paljon: sähkömoottori pääsee noin $90\,\%$:iin, mutta lamppu ja polttomoottori jäävät selvästi alle $100\,\%$:n. Sähkölämmittimessä hyöty on itse lämpö: käytännössä kaikki sähköenergia muuttuu huonetta lämmittäväksi lämpöenergiaksi, joten hyötysuhde on lähes $100\,\%$. Ihanteellisen, häviöttömän laitteen hyötysuhde olisi $100\,\%$. Laitteiden hyötysuhteet vaihtelevat paljon:
 
 | Laite ja sen hyöty | tyypillinen $\eta$ |
 | --- | --- |
@@ -103,7 +103,7 @@ Tässä yksinkertaistetussa mallissa lampun hyödylliseksi energiaksi määritel
 Mittakaavaan piirretyssä kuviossa hyötysuhteen näkee suoraan: se on hyötynuolen paksuuden osuus tulevan nuolen paksuudesta. Jos tuleva nuoli on $5{,}0\,\text{cm}$ ja hyötynuoli $4{,}0\,\text{cm}$ paksu, hyötysuhde on $4{,}0 : 5{,}0 = 0{,}80$ eli $80\,\%$.
 
 ## Esimerkki
-Vedenkeittimen hyötysuhde on $90\,\%$, ja se ottaa sähköverkosta tehon $2{,}0\,\text{kW}$. Keitin on päällä $3{,}0\,\text{min}$. Kuinka paljon sähköenergiaa muuttuu häviöiksi eli lämmöksi, joka ei lämmitä vettä?
+Vedenkeittimen hyötysuhde on $90\,\%$, ja se ottaa sähköverkosta tehon $2{,}0\,\text{kW}$. Keitin on päällä $3{,}0\,\text{min}$. Kuinka paljon sähköenergiaa muuttuu häviöiksi eli lämpöenergiaksi, joka ei lämmitä vettä?
 
 <!-- vaihe -->
 
@@ -162,7 +162,7 @@ Tulos annetaan kahdella merkitsevällä numerolla, koska lähtötiedot $90\,\%$,
 **Järkevyys.** Häviöitä pitää olla $100\,\% - 90\,\% = 10\,\%$ otetusta energiasta, ja otettu energia on $360\,000\,\text{J} = 360 \cdot 1000\,\text{J} = 360\,\text{kJ}$, joten $0{,}10 \cdot 360\,\text{kJ} = 36\,\text{kJ}$. Lisäksi hyötyenergia ja häviöt antavat yhteensä otetun energian: $324\,\text{kJ} + 36\,\text{kJ} = 360\,\text{kJ}$.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että häviöissä energia katoaa. Energia säilyy kuitenkin kaikissa laitteissa. Hehkulampusta lähtevä energia on yhteensä yhtä suuri kuin siihen tuleva: $3\,\text{W}$ valoa ja $57\,\text{W}$ lämpöä on yhteensä $60\,\text{W}$. Häviö tarkoittaa vain sitä, että osa energiasta päätyi muotoon, josta ei ole hyötyä.
+Moni ajattelee, että häviöissä energia katoaa. Energia säilyy kuitenkin kaikissa laitteissa. Hehkulampusta lähtevä energia on yhteensä yhtä suuri kuin siihen tuleva, joten tehot summautuvat: $3\,\text{W}$ valotehoa ja $57\,\text{W}$ lämpötehoa on yhteensä $60\,\text{W}$. Häviö tarkoittaa vain sitä, että osa energiasta päätyi muotoon, josta ei ole hyötyä.
 
 Toinen virhe on pitää suuritehoista laitetta tehokkaana. Hyötysuhde on suhdeluku, ei määrä. $100\,\text{W}$:n hehkulamppu antaa valoa $5\,\text{W}$ ja $60\,\text{W}$:n lamppu $3\,\text{W}$, mutta molempien hyötysuhde on $5\,\%$. Suuritehoinen laite käyttää enemmän energiaa, mutta teho ei kerro, kuinka suuri osa energiasta on hyötyä.
 
