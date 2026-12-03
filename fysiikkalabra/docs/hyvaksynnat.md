@@ -607,3 +607,14 @@ Koordinaattori kysyi chatissa kaksi avointa asiaa: "1. 0h PR 2: siirretäänkö 
 
 Opettajan vastaus sanatarkasti: "a ja joo".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 203–204, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 16.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa #1067:n (44.7 PR 4) jälkeen-kuvat yksiköistä fy9-moderni (9 tilannekuvaa) ja fy9-sailymislait (8 tilannekuvaa) ja kysyi: "Hyväksytkö kuvat? Jos hyväksyt, lisätäänkö heikkenemiskuvaan tuleva säde I₀?" (ehdotus: levyyn tuleva paksumpi nuoli I₀; kuvassa oli vain merkintä I₀). Lisäyksen jälkeen koordinaattori näytti muutetun heikkenemiskuvan chatissa.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 205 | #1067 (head b1776d63) | fy9-moderni, fy9-sailymislait: tilannekuvat "mistä tunnistan lain?" -kaavioon | Kuvat sellaisinaan; fy9-modernin heikkenemiskuvaan lisätty levyyn tuleva säde I₀ (ehdotettu muoto). en ja fi-easy samat kuvat, aria-tekstit A1:n mukaan. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 205, docs/hyvaksynnat.md`. Myöhempi muutos kuviin (muu kuin main-merge) tarvitsee uuden hyväksynnän.
