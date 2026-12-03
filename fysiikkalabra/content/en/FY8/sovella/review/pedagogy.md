@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8e38a43298c1653c
+CONTENT-HASH: 216bb159e1ef640d
 
 ## Blocking
+None. The round-1 blocking finding is closed: the fy8-s3 "Yleisiä virheitä" example now uses r = 5,0 and 6,0 cm. Check: 1/sqrt(R) = 3,61 and 4,10 (x10^-2), slope 0,49 per cm, intercept at r = -2,3 cm, so d is about 2,3 cm. The English line carries the same numbers.
 
 ## Polish
-
-- fy8-s3 b — the prompt still gives the model (distance r + d). The student's own choice of the linearisation 1/sqrt(R) against r is lost, though the first criterion does ask for its justification. Fix: end with "the teacher suggests an offset d; test and determine it". Part a already names only an assumption.
-- fy8-s3 d — the solution uses the distance r in the dose-rate estimate and lists r + d (0.27 µSv/h) only under "accepted too". It is more consistent to use r + d in the main solution, since the model of part b says so. Either way the conclusion holds.
-- fy8-s2 e — the rubric should not award separate points for each of the four defined quantities (E, D, H_T, H_E).
-- fy8-s1 a — "one more transition is possible" hints at the third transition; "which other transitions are possible" would be more independent.
+- Workload: five tasks, 24 parts, about 84 points is heavy for 2 op; fine as a pool the teacher picks from. The intro could say so.
+- fy8-s3 b: the rubric accepts 1,0-1,6 cm while the answer tolerance is 0,25 (1,05-1,55 cm); align them.
+- Experimental reasoning rests on one part (s3 c); the coverage gap line ("no gaps at this precision") does not test that.
 
 ## Checked
-
-- s3 d wording: it now asks the distance and the evaluation of the student's claim in separate sentences, with the question last. Criteria, answer (36 cm) and solution agree.
-- The Kaava steps (8g) of s1–s5 list basic laws first and simplify symbolically before substituting. The s3 d chain starts with R = K/(r+d)^2, then sets R = R_t, then solves for r. One-law steps stay one-line.
-- All five tasks have authentic situations, source data to interpret, and four or five connected parts of rising demand (calculation, model test, evaluation of a claim). None names its formula in a heading or prompt.
-- s3 is a real graph task: a linearisation test, a fit and its failure, an intercept read, uncertainty reasoning, then a claim evaluated. The common mistakes are real (background not scaled to the counting time, d read from the wrong axis, the nearest point named most uncertain).
-- Rubrics use shared criteria with specific detail. No points are given for irrelevant things. Tolerances fit the answers (d 1.0–1.6 cm).
-- Workload is about one lesson hour per task, fitting a 2 op course. Variety is good (spectra, power source, radiation protection, cosmology, natural reactor).
-- Coverage: the experiment competence rests mainly on s3 c, a thin but real gap. An experimental-design item in s2 or s5 would close it.
+- Each task demands independent application: an authentic unfamiliar situation (aurora, MMRTG, GM-tube data, early nucleosynthesis, Oklo), source material to interpret, 4-5 connected parts of rising demand. No title or prompt names the model or formula; s3 b gives the r+d model but leaves the linearisation and the reading to the student.
+- Rubrics are fair and observable; points match the demand; the graph_read criterion (ends of the range) is specific. s1 d, s3 d, s4 d and s5 d test real misconceptions (intensity vs photon energy; no signal means no radiation; sensitivity of a model; one example as proof).
+- Worked solutions follow the seven steps with the diagram or graph reading shown; Hyväksytään myös lines are sensible; common mistakes are real.
+- Variety: quantisation, decay and energy, dose, data and graph, particles and cosmology, fission and waste; laser and LED chapters are not covered, which is acceptable.
+- docs/coverage/FY8.md: no gaps claimed, and the tasks fill every competence row.
