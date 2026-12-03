@@ -311,10 +311,49 @@
     {
       "id": "fy2-4-L3-01",
       "level": 3,
-      "text": "Device A takes energy of $200\\,\\text{J}$ and gives useful energy of $150\\,\\text{J}$. Device B takes energy of $4.0\\,\\text{kJ}$, and its losses are $2.0\\,\\text{kJ}$. How many times as large is the efficiency of device A compared with the efficiency of device B?",
-      "answer": 1.5,
-      "unit": "times",
-      "tolerance": 0.02
+      "text": "A factory compares two pumps. The data of their energy-flow diagrams are in the table. An engineer can halve exactly one loss in one pump. Assume that the energy taken by the pump stays the same and that the energy of the halved loss becomes useful energy.\n\nPump B is the worse one, so the engineer proposes halving the largest loss of pump B. Find by calculation which loss should be halved so that the useful energy grows the most. The values of both pumps cover the same running time. Give the growth of the useful energy in kilojoules and justify the choice with the useful energy each pump gains, in kilojoules.",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": 150,
+      "unit": "kJ",
+      "tolerance": 0.02,
+      "data": {
+        "caption": "Example data: the data of the energy-flow diagrams of two pumps",
+        "columns": [
+          "Energy (kJ)",
+          "Pump A",
+          "Pump B"
+        ],
+        "rows": [
+          [
+            "Electrical energy taken $E_\\text{o}$",
+            "800",
+            "400"
+          ],
+          [
+            "Useful energy (motion of water)",
+            "400",
+            "160"
+          ],
+          [
+            "Loss: friction in the bearings",
+            "300",
+            "40"
+          ],
+          [
+            "Loss: heating of the windings",
+            "80",
+            "200"
+          ],
+          [
+            "Loss: other",
+            "20",
+            "0"
+          ]
+        ]
+      }
     },
     {
       "id": "fy2-4-L3-02",
@@ -327,16 +366,20 @@
     {
       "id": "fy2-4-L3-03",
       "level": 3,
-      "text": "The figure shows the energy flow diagram of an electric motor on squared paper. The thicknesses of the arrows are drawn to scale, and the energy entering the motor is marked in the figure. How much energy becomes losses in the motor? Give the answer in joules.",
+      "text": "The figure shows the energy-flow diagram of an electric motor on squared paper. The thicknesses of the arrows are drawn to scale, and the energy entering the motor is marked in the figure. The motor is replaced by another with an efficiency of $90\\,\\%$. Assume that the new motor produces the same useful energy as the motor in the figure and that its efficiency is $90\\,\\%$ also at this load. What share of the electrical energy taken by the motor in the figure would be saved? Give the answer as a percentage.",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
       "figure": "fy2-4/grid",
-      "answer": 180,
-      "unit": "J",
-      "tolerance": 0.02
+      "answer": 72.22,
+      "unit": "%",
+      "tolerance": 0.03
     },
     {
       "id": "fy2-4-L3-04",
       "level": 3,
-      "text": "An electric car takes energy of $17\\,\\text{kWh}$ from its battery over a distance of one hundred kilometres, and the combined efficiency of its motor and transmission is $90\\,\\%$. A petrol car uses $6.0\\,\\textsf{l}$ of petrol per hundred kilometres, and the energy content of petrol is $32\\,\\text{MJ/l}$. The efficiency of the petrol engine is $25\\,\\%$.\n\nConvert the energy that the petrol car takes from its tank into kilowatt-hours and calculate how many times as large it is compared with the energy the electric car takes from its battery. Also calculate the useful energy of each car per hundred kilometres and use it to explain why the energies taken by the cars differ so much. The examination covers only the cars' own use of energy: the production of electricity and petrol is not taken into account.",
+      "text": "An electric car takes energy of $17\\,\\text{kWh}$ from its battery over a distance of one hundred kilometres, and the combined efficiency of its motor and transmission is $90\\,\\%$. A petrol car uses $6.0\\,\\textsf{l}$ of petrol per hundred kilometres, and the energy content of petrol is $32\\,\\text{MJ/l}$. The efficiency of the petrol engine is $25\\,\\%$.\n\nConvert the energy that the petrol car takes from its tank into kilowatt-hours and calculate how many times as large it is compared with the energy the electric car takes from its battery. Also calculate the useful energy of each car per hundred kilometres and use it to explain why the energies taken by the cars differ so much. The cars are of similar size and are driven in the same way. The examination covers only the cars' own use of energy: the production of electricity and petrol is not taken into account.",
       "kind": [
         "model",
         "reasoning"
