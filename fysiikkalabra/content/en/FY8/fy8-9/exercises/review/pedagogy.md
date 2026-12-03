@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3d201d15eeee0bda
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 9136b7411732c7ca base 64d4935
+CONTENT-HASH: f7f00d0414496228
 
 ## Blocking
 (none)
@@ -9,8 +8,9 @@ SCOPE: delta md-paragraphs,numbers,reflow,typography from 9136b7411732c7ca base 
 (none)
 
 ## Checked
-- Delta: the Kaava step of the solutions now runs basic law, then derived formula, then symbolic simplification, and the substitution uses the last symbolic form, as CLAUDE.md "Start from the basic principle and derive" asks.
-- Each chain ends in the same formula as before the change, so the substitution rows, answers and tolerances still follow from it.
-- Each Kaava step is a short aligned chain (one relation per step), a student who could not solve the task can follow it.
-- Paragraph splitting in Principle, Reading the graph and Model answer keeps one idea per paragraph and drops no reason or step.
-- Level mix, task wording and figures are untouched by the change.
+- Delta, L2 pulse-count task: the scatter is now taken from the measured count 72 (the table value at 320 s, net 64 plus background 8), so sqrt(72) = 8.5 is correct. Relating it to the net count 64 gives 13 %, which is the right way to reason, since the background is subtracted.
+- The change fixes a real conceptual slip: the Poisson scatter belongs to the raw count, not the net count. This also fits the error-analysis aim of the bank plan.
+- The chain 8.5/64 = 13 %, divided by ln 4.42 = 1.5, gives about 8 %, which matches the stated accuracy of plus or minus 8 %.
+- Delta, L3 mixture task: "stays almost the same" is a more honest wording than "stays the same". 62.4 h against 64.4 h is a 3 % difference, and the sentence already explains it by random variation.
+- Neither change touches tasks, data, figures, answers or tolerances, so the level mix and the earlier passed checks stand.
+- The solution layout is unchanged, so the 390 px captures are unaffected.
