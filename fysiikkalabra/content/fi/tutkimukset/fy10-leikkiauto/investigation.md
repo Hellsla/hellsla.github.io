@@ -34,7 +34,7 @@ Perustele ennusteesi fysiikan avulla. Palaat siihen johtopäätöksissä.
 Hypoteesi on perusteltu ennuste, jonka mittaus voi osoittaa vääräksi. Tässä tutkimuksessa hypoteesista tehdään malli: yhtälö, joka kertoo, millaisia mittaustuloksia pitäisi tulla, jos hypoteesi pitää paikkansa. Ennen kuin luet eteenpäin, kirjaa:
 
 1. Mitkä energiamuodot muuttuvat toisikseen, kun auto laskee rataa alas? Kirjoita energiaperiaatteen avulla yhtälö, joka liittää nopeuden lähtökorkeuteen, kun energiaa ei mene muualle.
-2. Millaisen kuvaajan pitäisi mallisi mukaan olla origon kautta kulkeva suora? Mitä sen kulmakertoimen pitäisi olla?
+2. Millaisen kuvaajan piirtämällä mallin testaaminen on helppoa, ja mitä sen pitäisi mallisi mukaan näyttää? Perustele akselien valinta.
 3. Mitä mittaamalla saat nopeuden ja korkeuden selville, ja mistä kohdasta autoa korkeus kannattaa mitata?
 
 ## Teoriaa lyhyesti
@@ -155,13 +155,13 @@ Muista mittausepävarmuus: arvioi, kuinka tarkasti mittaat lähtökorkeuden ja n
 
 ## Käsittele tulokset
 
-Testaa mallisi: piirrä mittaustuloksista kuvaaja, jonka pitäisi mallisi mukaan olla origon kautta kulkeva suora, ja määritä sen kulmakerroin. Merkitse akseleille suureet ja yksiköt. Piirrä mittauspisteet, älä yhdistä niitä murtoviivalla, ja sovita pisteisiin suora. [[apua:fy1-4|Suoran sovittaminen ja kulmakertoimen tulkinta]]
+Testaa mallisi: piirrä mittaustuloksista kuvaaja, jolla voit testata mallia, ja määritä siitä mallin ennustama tunnusluku. Merkitse akseleille suureet ja yksiköt. Piirrä mittauspisteet, älä yhdistä niitä murtoviivalla, ja sovita pisteisiin suora. [[apua:fy1-4|Suoran sovittaminen ja kulmakertoimen tulkinta]]
 
 ::: tuki O
 Piirrä ensin kuvaaja, jossa pystyakselilla on nopeus $v$ ja vaaka-akselilla lähtökorkeus $h$, ja katso sen muotoa. Laske sitten jokaiselle korkeudelle nopeuden neliö $v^2$ ja piirrä toinen kuvaaja, jossa pystyakselilla on $v^2$ ja vaaka-akselilla $h$. Sovita suora tähän kuvaajaan.
 :::
 
-Kirjoita sovitetun suoran yhtälö ja vastaa:
+Kirjoita sovituksen yhtälö ja vastaa:
 
 1. Ovatko pisteet suoralla? Jos eivät, millä lähtökorkeuksilla ne poikkeavat, ja mihin suuntaan?
 2. Mikä on kulmakertoimen yksikkö? Vertaa kulmakerrointa mallin ennustamaan arvoon.
@@ -197,7 +197,7 @@ Pohdi sitten luotettavuutta konkreettisesti: johtuiko toistojen hajonta mittaami
 
 ## Johtopäätökset
 
-Vastaa tutkimuskysymykseen mittaustesi perusteella. Tukevatko mittaukset mallia, jossa nopeuden neliö on suoraan verrannollinen lähtökorkeuteen? Onko kulmakerroin epävarmuuksineen sopusoinnussa häviöttömän mallin kanssa, vai näkyykö tuloksissa energiahäviöitä, ja mihin auton potentiaalienergia silloin joutui? Viittaa kuvaajaan, esimerkiksi "kuvaajasta 2 nähdään, että …". Vertaa tulosta ennusteeseesi ja hypoteesiisi: mikä osui oikeaan ja mikä ei?
+Vastaa tutkimuskysymykseen mittaustesi perusteella. Tukevatko mittaukset mallia, jonka johdit? Onko kulmakerroin epävarmuuksineen sopusoinnussa häviöttömän mallin kanssa, vai näkyykö tuloksissa energiahäviöitä, ja mihin auton potentiaalienergia silloin joutui? Viittaa kuvaajaan, esimerkiksi "kuvaajasta 2 nähdään, että …". Vertaa tulosta ennusteeseesi ja hypoteesiisi: mikä osui oikeaan ja mikä ei?
 
 ## Raportoi
 
@@ -205,7 +205,7 @@ Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kai
 
 - **Hypoteesi ja teoria:** hypoteesisi ja se, miten johdit mallin energiaperiaatteesta ennen mittaamista.
 - **Koejärjestely ja menetelmä:** mitä muutit, mitä mittasit ja mitä pidit vakiona, mistä kohdasta autoa mittasit korkeuden ja miten määritit nopeuden.
-- **Tulosten käsittely:** miksi valitsit juuri nämä akselit ja miten linearisointi testaa mallia.
+- **Tulosten käsittely:** miksi valitsit juuri nämä akselit ja miten valitsemasi akselit testaavat mallia.
 - **Tulos:** kulmakerroin ja nopeudessa näkyvän energian osuus epävarmuuksineen oikein pyöristettyinä.
 - **Johtopäätökset ja luotettavuus:** tukivatko mittaukset hypoteesia, ja mitkä konkreettiset epävarmuuden lähteet ja energiahäviöt selittävät poikkeamat mallista.
 

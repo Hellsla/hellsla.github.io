@@ -36,7 +36,7 @@ The wall, because its U-value is smaller. Less thermal power passes through it w
 ```
 
 ### Energy balance
-The temperature of an object stays constant when the power coming into it is equal to the power leaving it. This is called energy balance. The Earth receives energy as radiation from the Sun, and about $30\,\%$ of it is reflected straight back into space by clouds, ice and light surfaces. The rest is absorbed, and the Earth radiates the same power away as long-wavelength thermal radiation. Without an atmosphere, the balance would settle at a mean temperature of about $-18\,{}^\circ\text{C}$.
+The temperature of an object stays constant when the power coming into it is equal to the power leaving it. This is called energy balance. The Earth receives energy as radiation from the Sun, and about $30\,\%$ of it is reflected straight back into space by clouds, ice and light surfaces. The rest is absorbed, and the Earth radiates the same power away as long-wavelength thermal radiation. Without the greenhouse effect, the balance would settle at a mean temperature of about $-18\,{}^\circ\text{C}$.
 
 ### Greenhouse effect
 Water vapour, carbon dioxide and methane in the atmosphere let sunlight mostly through, although about a fifth of it is absorbed in the atmosphere. They absorb the thermal radiation emitted by the ground and radiate part of it back down. The ground therefore receives more energy than from the Sun alone, and the balance settles at about $+15\,{}^\circ\text{C}$. This is called the greenhouse effect, and it answers the question at the start.

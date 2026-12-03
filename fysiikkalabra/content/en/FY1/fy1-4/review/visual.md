@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0dca5b5e4df10101
+CONTENT-HASH: e4054865144dd889
 
 ## Blocking
 - none
 
 ## Polish
-- none new (the earlier shared sim-controls note stands, not a per-lesson fix)
+- [Minor] inquiry.json (explanation task, prompt) — the prompt now has four sentences; the new question about experiment 3 is well placed last and the model answer and the fifth criterion answer it. No fix needed.
 
 ## Checked
-- Delta: one answer option in `inquiry.json` (activity koe-3, choice 3) was shortened to "It does not fit, because no line passes through all the points." The sentence is plain, fluent and has no numbers or symbols.
-- I opened fy1-4-stage-herata-390.png and fy1-4-stage-tutki-390-3.png to check that the surrounding stage layout is unchanged.
-- The edited option is a single shorter line and cannot affect layout. It is still wrong on its own, and its feedback still explains that random error means a line seldom passes through every point. The wording stays coherent with the feedback.
-- Figures, formulas and other text are unchanged since the earlier PASS and were not re-judged.
+- Delta: inquiry.json only (the explanation task's prompt gains "Does a straight line fit the data of experiment 3, and how could you tell?"). The text carries no new number or unit; the model answer was already in the page.
+- Opened fy1-4-open-tarkista-1280-4.png (the optional Explanation task row and the self-assessment below it): the closed task box and the layout around it are intact, nothing clipped, no overflow.
+- The prompt text sits in the shared task component; figures and lesson.md are unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

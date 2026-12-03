@@ -1,10 +1,9 @@
 """Assessment audit of a course (teacher's brief 2026-10-28, NOTES.md §11): per chapter, the conceptual multiple-choice
 checks, the tasks that need a figure, the exit ticket and possible redundancy, all derived from the files.
 
-  python scripts/assessment.py <COURSE>            write docs/assessment/<COURSE>.md
-  python scripts/assessment.py <COURSE> --check    exit 1 when the committed report is out of date (CI)
-  python scripts/assessment.py --all [--check]     every course that has lessons
-  python scripts/assessment.py --all --gate [--out DIR]  CI: the reports build (an error fails); nothing tracked is compared or written
+  python scripts/assessment.py <COURSE>            write docs/assessment/<COURSE>.md (generated, git-ignored since work queue 0h PR 2; CI builds it with --gate)
+  python scripts/assessment.py --all      every course that has lessons
+  python scripts/assessment.py --all --gate [--out DIR]  CI: the reports build (an error fails); nothing is compared or written
   python scripts/assessment.py <id>                one chapter's lines on the terminal (what a developer packet carries)
 
 What it counts, and what it cannot see:
@@ -112,9 +111,6 @@ if __name__ == "__main__":
             print("OK   " + str(out.relative_to(ROOT)) + f" builds ({len(text)} bytes)")
             if "--out" in a:
                 d = pathlib.Path(a[a.index("--out") + 1]); d.mkdir(parents=True, exist_ok=True); (d / f"{code}.md").write_text(text)
-        elif "--check" in a:
-            ok = out.is_file() and out.read_text() == text; bad += not ok
-            print(("OK   " if ok else "STALE ") + str(out.relative_to(ROOT)) + ("" if ok else f" (python scripts/assessment.py {code})"))
         else:
             out.parent.mkdir(parents=True, exist_ok=True); out.write_text(text); print("wrote", out.relative_to(ROOT))
     sys.exit(1 if bad else 0)

@@ -7,7 +7,7 @@
 </svg>
 
 ## Key idea
-Matter exists in three states: solid, liquid and gas. In the micro model, the particles of a solid vibrate in place, held together by each other. In a liquid, they move past each other but stay together. In a gas, they move freely and only rarely collide. In a change of state, the interactions between the particles change: in melting, the regular order of the solid breaks down, and in vaporisation, the particles move far apart from each other. The particles themselves do not change: when ice melts or water boils, the chemical bonds inside the water molecules do not break. The opposite changes are freezing and condensation. Ice can also sublimate straight into vapour, as in laundry drying in freezing weather.
+Matter exists in three states: solid, liquid and gas. In the micro model, the particles of a solid vibrate in place, held together by each other. In a liquid, they move past each other but stay together. In a gas, they move freely and are mostly far apart. In a change of state, the interactions between the particles change: in melting, the regular order of the solid breaks down, and in vaporisation, the particles move far apart from each other. The particles themselves do not change: when ice melts or water boils, the chemical bonds inside the water molecules do not break. The opposite changes are freezing and condensation. Ice can also sublimate straight into vapour, as in laundry drying in freezing weather.
 
 <svg data-fig="micro-model" viewBox="0 0 600 306" role="img" aria-label="Micro model, schematic diagram: in a solid the particles are bound to each other in a regular arrangement, in a liquid they are disordered but still in contact, and in a gas they are far apart and move freely. Arrows: the solid melts into a liquid, the liquid vaporises into a gas." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-7-micro-model.webp" x="1.2" y="0" width="597" height="317.2" preserveAspectRatio="none"/>
@@ -85,7 +85,7 @@ The quantity of heat needed to melt or vaporise a mass $m$ is
 heat of fusion :: Q = s m
 heat of vaporisation :: Q = r m
 ```
-where $Q$ is the quantity of heat (J), $s$ is the specific latent heat of fusion of the substance (J/kg), $r$ is the specific latent heat of vaporisation (J/kg) and $m$ is the mass of the substance that melts or vaporises (kg). The same quantity of heat is released when the substance freezes or condenses. At constant pressure the temperature does not change during a change of state, so the formula has no temperature change $\Delta T$.
+where $Q$ is the quantity of heat (J), $s$ is the specific latent heat of fusion of the substance (J/kg), $r$ is the specific latent heat of vaporisation (J/kg) and $m$ is the mass of the substance that melts or vaporises (kg). The same quantity of heat is released when the substance freezes or condenses. At constant pressure the temperature of a pure substance does not change during a change of state, so the formula has no temperature change $\Delta T$.
 
 | Water | Value |
 |---|---|

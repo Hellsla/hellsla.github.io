@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 37dcf7ee1f87c205
+CONTENT-HASH: f37502858cc80207
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta round 1: the diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, symbols, formulas or figures changed.
-- Opened (content/fi-easy/FY8/fy8-16/review/shots/): fy8-16-open-exercises-L2-1280-4 (the neighbouring task, to see the layout around it; the Hubble data task is task 5, in -5).
-- The diff only drops the prefix and capitalises "Tähtitieteilijä"; layout of the surrounding tasks intact. The galaxy rotation task was read in the diff only.
-- Hash re-run at the end: unchanged.
+- Delta: solutions.md changes "65–72" to "65–71" in the graph-reading solution (a range of two numbers with units in LaTeX, en dash, upright units: renders as the neighbouring ones); read from the diff.
+- Opened fy8-16-open-exercises-L2-1280-5 (neighbouring Hubble task, solution open: layout and maths intact) and fy8-16-fig-9-390 (the data graph: axes with units, points distinct from the fitted line, legible at 390 px).
+- figures.json adds only the aria-label of the binding-energy figure; the figure itself is judged in the lesson report.
+- Hash re-run at the end unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

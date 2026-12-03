@@ -227,12 +227,18 @@ No. The point may reveal a measurement error or a new phenomenon, so you find ou
 ```
 
 ### Linear model
-If the points lie roughly along a straight line, the relationship between the quantities is described by a linear model, whose equation is the equation of a straight line. The slope tells you how much the vertical quantity changes when the horizontal quantity increases by one unit, and the constant term tells you the value of the vertical quantity when the horizontal quantity is zero. A linear model is a physical model, a simplified description of a phenomenon based on measurements: the graph is its graphical model and the equation of the line its mathematical model, and because the equation gives numerical values, the model is quantitative.
+If the points lie roughly along a straight line, the relationship between the quantities is described by a linear model, whose equation is the equation of a straight line. The slope tells you how much the vertical quantity changes when the horizontal quantity increases by one unit, and the constant term tells you the value of the vertical quantity when the horizontal quantity is zero. 
 
-When the constant term is zero, the line passes through the origin and the quantities are directly proportional: doubling $x$ doubles $y$. The measurements support the model only in the range that was measured, so estimating a value between the measured points (interpolation) is justified. If the line is extended beyond the measured range (extrapolation), you assume that the relationship stays the same, and the result is only an estimate. If the points curve systematically around the line, for example the points at the ends are above the line and the points in the middle below it, the linear model does not fit.
+A linear model is a physical model, a simplified description of a phenomenon based on measurements: the graph is its graphical model and the equation of the line its mathematical model, and because the equation gives numerical values, the model is quantitative.
+
+When the constant term is zero, the line passes through the origin and the quantities are directly proportional: doubling $x$ doubles $y$.
+
+The measurements support the model only in the range that was measured, so estimating a value between the measured points (interpolation) is justified. If the line is extended beyond the measured range (extrapolation), you assume that the relationship stays the same, and the result is only an estimate.
+
+If the points curve systematically around the line, for example the points at the ends are above the line and the points in the middle below it, the linear model does not fit.
 
 ```pysahdy
-A voltage was measured for $x = 2\ldots 10$. Which result is more reliable, the one at $x = 6$ or the one at $x = 30$?
+The voltage $U$ was measured for the load $x$ in the range $x = 2\ldots 10$. Which result for the voltage $U$ is more reliable, the one at $x = 6$ or the one at $x = 30$?
 ---
 The one at $x = 6$. It lies within the measured range (interpolation). At $x = 30$ the line is extended beyond that range (extrapolation), so the result is only an estimate.
 ```
@@ -376,7 +382,7 @@ Fit a straight line to the data points, find its equation $T = kt + b$ and use i
 
 <!-- vaihe -->
 
-**Given and find.** The graph has six data points, and the fitted line has been drawn through the middle of the set. Two points far apart are read from the line: $A = (t_1;\ T_1) = (0\,\text{min};\ 20\,{}^\circ\text{C})$ and $B = (t_2;\ T_2) = (5.0\,\text{min};\ 60\,{}^\circ\text{C})$.
+**Given and find.** The graph has six data points, and the fitted line has been drawn by eye through the middle of the set, so that there are roughly equal numbers of points above and below it. Two points far apart are read from the line: $A = (t_1;\ T_1) = (0\,\text{min};\ 20\,{}^\circ\text{C})$ and $B = (t_2;\ T_2) = (5.0\,\text{min};\ 60\,{}^\circ\text{C})$.
 
 We need the slope $k$, the constant term $b$ and the time $t$ at which $T = 40\,{}^\circ\text{C}$.
 

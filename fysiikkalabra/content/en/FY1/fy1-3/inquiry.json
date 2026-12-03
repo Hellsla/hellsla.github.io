@@ -58,7 +58,7 @@
         {
           "text": "The mean approaches the true time, even though the individual results still fluctuate.",
           "correct": true,
-          "feedback": "Correct. In experiment 1 the difference of a single result from the true time was $-0.22\\,\\text{s}$ in the model values, but the difference of the mean of 40 results was less than $0.01\\,\\text{s}$. Results that are too large and too small cancel each other, but the individual results still fluctuate."
+          "feedback": "Correct. In experiment 1 the difference of a single result from the true time was $-0.22\\,\\text{s}$ in the model values, but the difference of the mean of 40 results was less than $0.01\\,\\text{s}$. Results that are too large and too small partly cancel each other, but the individual results still fluctuate."
         },
         {
           "text": "The mean is as far from the true time as a single result, because the error is always the same size.",
@@ -84,23 +84,23 @@
         "after": "exp-2",
         "min": 3
       },
-      "prompt": "The stopwatch has a systematic error: it shows $0.30\\,\\text{s}$ too much in every measurement. In addition, the measurements have a random error. The measurement is repeated 40 times and the mean is calculated. Where does the mean settle as there are more and more measurements?",
+      "prompt": "The stopwatch has a systematic error: it shows $0.30\\,\\text{s}$ too much in every measurement. In addition, the measurements have a random error. The measurement is repeated 40 times and the mean is calculated. In which direction relative to the true time does the mean settle as there are more and more measurements?",
       "choices": [
         {
-          "text": "At the true time, because repeating also removes the systematic error.",
+          "text": "At the true time, because repeating also removes this error.",
           "feedback": "Repeating cancels only the random part, because it pushes in both directions. A systematic error is in the same direction in every measurement, so it stays in the mean: in experiment 2 the mean settled about $0.30\\,\\text{s}$ above the true time."
         },
         {
-          "text": "About $0.30\\,\\text{s}$ above the true time: the random part is damped, but the systematic error remains.",
+          "text": "Above the true time, and the difference stays permanently.",
           "correct": true,
-          "feedback": "Correct. In experiment 2 the mean settled close to $2.70\\,\\text{s}$ when the true time is $2.40\\,\\text{s}$. Repeating damps only the random error."
+          "feedback": "Correct. The random part is damped in the mean, but the systematic error is the same in every result, so the difference stays at about $0.30\\,\\text{s}$. In experiment 2 the mean settled close to $2.70\\,\\text{s}$ when the true time is $2.40\\,\\text{s}$. Repeating damps only the random error."
         },
         {
-          "text": "More than $0.30\\,\\text{s}$ above the true time, because the error grows with the repeats.",
+          "text": "Ever further above the true time, because the error grows with the repeats.",
           "feedback": "The error does not grow with the repeats. The mean is the sum divided by the number, so the same $0.30\\,\\text{s}$ in every result stays the same in the mean too."
         },
         {
-          "text": "Nowhere, but the mean still varies as much as after the first repeats.",
+          "text": "Nowhere, but the mean still varies as much as at the start.",
           "feedback": "The mean stabilises: in experiment 2 it changes a lot at the beginning but then approaches a certain value. This value is just not the true time."
         }
       ]
@@ -280,7 +280,7 @@
         "hints": [
           "Read from the table half of the range for both values of random error.",
           "The ratio is obtained by dividing half of the range for the larger random error by half of the range for the smaller random error.",
-          "From the rows $\\dfrac{0.525\\,\\text{s}}{0.0850\\,\\text{s}}$."
+          "From the rows $\\dfrac{0.525\\,\\text{s}}{0.085\\,\\text{s}}$."
         ],
         "mistakes": [
           {
@@ -288,7 +288,7 @@
             "feedback": "This is the ratio of the random errors $\\dfrac{0.30}{0.05}$. The question asked for the ratio of the halves of the range in the table, and it is almost the same but not exactly, because the results have been rounded to hundredths."
           }
         ],
-        "solution": "**Given:** from the table, halves of the range $\\Delta t_1 = 0.0850\\,\\text{s}$ (random error $0.05\\,\\text{s}$) and $\\Delta t_2 = 0.525\\,\\text{s}$ (random error $0.30\\,\\text{s}$), model values\n\n**Find:** the ratio $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Principle:** The larger the random error, the more the results scatter and the larger half of the range is. The scatter is directly proportional to the size of the random error, so the ratio should be close to the ratio of the random errors.\n\n**Formula:** $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Conversions:** Both are in seconds and in the ratio the units cancel, so no conversions are needed.\n\n**Substitution:** $k = \\dfrac{0.525\\,\\text{s}}{0.0850\\,\\text{s}} = 6.2$\n\n**Answer:** $6.2$ times. Two significant figures are enough: the readings are rounded to hundredths of a second, so the smaller half of the range $0.0850\\,\\text{s}$ is uncertain already in its second figure, although the table shows three.\n\n**Reasonableness:** The ratio of the random errors is $\\dfrac{0.30}{0.05} = 6$, and the obtained $6.2$ is close to it. The small difference is due to the readings of the model being rounded to hundredths of a second."
+        "solution": "**Given:** from the table, halves of the range $\\Delta t_1 = 0.085\\,\\text{s}$ (random error $0.05\\,\\text{s}$) and $\\Delta t_2 = 0.525\\,\\text{s}$ (random error $0.30\\,\\text{s}$), model values\n\n**Find:** the ratio $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Principle:** The larger the random error, the more the results scatter and the larger half of the range is. The scatter is directly proportional to the size of the random error, so the ratio should be close to the ratio of the random errors.\n\n**Formula:** $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Conversions:** Both are in seconds and in the ratio the units cancel, so no conversions are needed.\n\n**Substitution:** $k = \\dfrac{0.525\\,\\text{s}}{0.085\\,\\text{s}} = 6.2$\n\n**Answer:** $6.2$ times. Two significant figures are enough: the readings are rounded to hundredths of a second, so the smaller half of the range $0.085\\,\\text{s}$ is uncertain already in its second figure, although the table shows three.\n\n**Reasonableness:** The ratio of the random errors is $\\dfrac{0.30}{0.05} = 6$, and the obtained $6.2$ is close to it. The small difference is due to the readings of the model being rounded to hundredths of a second."
       }
     },
     {

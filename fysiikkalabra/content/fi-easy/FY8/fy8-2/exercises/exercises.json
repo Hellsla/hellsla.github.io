@@ -4,8 +4,8 @@
       "id": "fy8-2-L1-01",
       "level": 1,
       "core": true,
-      "text": "Heliumkaasuputken spektrissä on vihreä viiva aallonpituudella $502\\,\\text{nm}$. Kuinka suuri on niiden heliumatomin energiatilojen erotus, joiden välisessä siirtymässä tämä viiva syntyy? Anna vastaus elektronivoltteina.",
-      "answer": 2.47,
+      "text": "Kaasuatomi lähettää fotonin, jonka energia on $4{,}50 \\cdot 10^{-19}\\,\\text{J}$. Kuinka suuri on niiden energiatilojen erotus, joiden välisessä siirtymässä fotoni syntyy? Anna vastaus elektronivoltteina.",
+      "answer": 2.81,
       "unit": "eV",
       "tolerance": 0.02
     },
@@ -352,9 +352,13 @@
     {
       "id": "fy8-2-L3-02",
       "level": 3,
-      "text": "Ilmakehän hiilidioksidi absorboi voimakkaasti infrapunasäteilyä, jonka aallonpituus on $15{,}0\\,\\mu\\text{m}$. Absorptio syntyy, kun molekyyli siirtyy värähtelytilasta toiseen. Kuinka suuri on näiden värähtelytilojen energiaero? Anna vastaus millielektronivoltteina ($1\\,\\text{meV} = 10^{-3}\\,\\text{eV}$).",
-      "answer": 82.7,
-      "unit": "meV",
+      "text": "Ilmakehän hiilidioksidimolekyylit absorboivat voimakkaasti infrapunasäteilyä, jonka aallonpituus on $15{,}0\\,\\mu\\text{m}$. Näkyvän valon ne päästävät lähes kokonaan läpi. Molekyylin värähtelytilojen energiaerot ovat noin $0{,}08$–$0{,}5\\,\\text{eV}$. Näkyvän valon fotonin energia on $1{,}7$–$3{,}3\\,\\text{eV}$. Laske $15{,}0\\,\\mu\\text{m}$:n fotonin energia. Selitä sen avulla, miksi hiilidioksidi absorboi tämän säteilyn mutta ei näkyvää valoa.",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Fotonin energia on $E = \\tfrac{hc}{\\lambda} \\approx 0{,}083\\,\\text{eV}$. Se on värähtelytilojen energiaerojen alueella $0{,}08$–$0{,}5\\,\\text{eV}$, joten molekyyli voi absorboida fotonin: absorptio vaatii, että fotonin energia on täsmälleen kahden tilan erotus. Näkyvän valon fotonin energia $1{,}7$–$3{,}3\\,\\text{eV}$ on yli kolme kertaa suurempi kuin suurinkin värähtelytilojen ero. Mikään värähtelysiirtymä ei siis vastaa sitä, ja näkyvä valo kulkee läpi.",
+      "unit": "",
       "tolerance": 0.02
     },
     {

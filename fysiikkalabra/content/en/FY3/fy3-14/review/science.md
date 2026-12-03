@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dce1c86f7fad2f3b
+CONTENT-HASH: 268157af7aa2dca7
 
 ## Blocking
 
 ## Polish
+- content/en/FY3/fy3-14/lesson.md: case 3 ($Q_\text{w} < Q_\text{i,warm}$) — it also contains case 4, where all the water freezes, so "part of the water freezes" is exact only together with item 4 below it. Optionally add "but the freezing of all the water is enough" to make the four cases disjoint.
 
 ## Checked
-- Delta only: worked example Järkevyys now says "two thirds of the heat the water would give out cooling to 0 °C" instead of "of the heat given out by the water". The old wording was an error: the water actually gives out 18,8 kJ (cooling 24,0 → 6,05 °C), not 25,1 kJ. The new reference quantity is stated exactly.
-- Recomputed: $c m_\text{v} \cdot 24{,}0\,\text{K} = 4190 \cdot 0{,}250 \cdot 24{,}0 = 25\,140\,\text{J} \approx 25{,}1\,\text{kJ}$; $s m_\text{j} = 334\,000 \cdot 0{,}050 = 16\,700\,\text{J}$; ratio 0,664 ≈ 2/3.
-- Rest of the paragraph unchanged and still right: final temperature 6,05 °C, balance 18,81 kJ = 18,81 kJ, about 19 °C (19,3 °C) without the latent heat.
-- The added condition does not contradict the energy balance two sentences later (18,8 kJ actually given out).
-- Content hash at the start and at the end: dce1c86f7fad2f3b.
+- Delta only (teacher-figure + wording): Why question "only at zero degrees" → "at zero degrees or colder". Correct: ice at normal pressure is at $0\,{}^\circ\text{C}$ or below, and the lesson's model includes ice below zero ($Q_\text{i,warm}$). The old "only" contradicted that model.
+- Case 3 "part of the water may freeze" → "freezes and gives out energy as it solidifies". Correct: if cooling the water to $0\,{}^\circ\text{C}$ cannot bring the ice to $0\,{}^\circ\text{C}$, balance requires freezing, so it is certain, not possible. Energy direction agrees with the guardrail. The grammar fix "gives" (after the packet was made) is in the file.
+- New wording matches inquiry.json's model answer and sim-spec.md's four cases.
+- Cases 1, 2 and 4 unchanged; the boundary $Q_\text{w} = Q_\text{i}$ still belongs to the 0 °C case (≥).
+- No numbers or symbols changed; previous recomputations stand.
+- Content hash at the start and at the end: 268157af7aa2dca7.

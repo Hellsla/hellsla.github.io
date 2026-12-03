@@ -1,10 +1,7 @@
 VERDICT: DONE
 
-Draft of *Maailmankaikkeuden kehitys*; `check_lesson.py fy8-16` all ok.
-
-- `lesson.md`: Ydinajatus (redshift from hydrogen lines, expansion without a centre, Big Bang, nucleosynthesis 25 % He from n : p = 1 : 7, CMB from recombination and stretching, stellar fusion up to Fe and neutron capture, dark matter and energy, Hubble tension as open questions); `## Kaava: Hubblen ja Lemaîtren laki` (z = Δλ/λ0, v = cz, v = H0 d, 1/H0 by unit substitution); seven-stage example; misconception; summary.
-- `figures.py`: hero, spektri, laajeneminen, aikajana, alkuaineet (E_B/A points from the chapter on binding energy), kierto, koostumus (Planck 2018), hubble; task figure hubble-t (safe).
-- `inquiry.json`: hook, optional retrieval, two predictions (one on the sim, one competing explanations revealed by theory), sim, experiment with a numeric H0 fit, conclusion, reflection, error-spotting, transfer (Ca K line), three checks, exit ticket.
-- `exercises.json`/`solutions.md`/`answers.py`: 5/4/3 with complete solutions; `lesson-answers.py` holds every lesson and inquiry number.
-- New sim `assets/sims/fy8/fy8-16/sim.js` (sky map with stretching light wave, spectra, v–d graph with a slope slider, speed control), `tests/sims/fy8-16.json` (28 assertions), `sim-spec.md`, `lang/fi.json` `sims.fy8-16`.
-- `glossary.json`: punasiirtymä, alkuräjähdys, kosminen taustasäteily, pimeä aine, pimeä energia; `meta.json` adds punasiirtymä.
+Audit 2 polish, all three languages (fi, en, fi-easy), same numbers except where noted.
+- lesson.md: Doppler sentence now names the picture as a comparison of the shift's size, not its cause (L1-06); first pysahdy names v, d, H0 and Mpc; CMB pysahdy uses the Wien-peak photon (970 nm, 1,3 eV, 1,2e-3 eV now); binding-energy aria-label (iron-nickel region, Fe-56 marked) also in figures.py and en/fi-easy figures.json.
+- inquiry.json: Coma for the 100 Mpc cluster; siirto tolerance 0,02 -> 0,01 so 84,3 is outside (86 rounds inside); tarkistus-3 no longer optional (tests goal 3).
+- exercises.json (fi, fi-easy): "Esimerkkiaineisto:" in L2-05, L3-04 (en has "Sample data:"); solutions.md L2-05 "65-71".
+check_lesson.py: all ok.

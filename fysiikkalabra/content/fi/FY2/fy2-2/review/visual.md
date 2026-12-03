@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0ab3b882243e0419
+CONTENT-HASH: da3734c72ae89336
 
 ## Blocking
 
 ## Polish
-- [Minor] Tulos-kappale: "kymmenen kilojoulen tarkkuudella" kahdesti peräkkäin; toisen voisi korvata sanalla "samalla tarkkuudella".
+- [Minor] inquiry.json Käsitetehtävä (puhelin lämpenee), väärän vaihtoehdon palaute — "yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa (lopulta kaikki lämpöenergiaa)" on kankea — ehdotus: "…pienenee yhtä paljon kuin valon, äänen ja lämpöenergian energia yhteensä kasvaa; lopulta se kaikki on lämpöenergiaa." (ei muuttunut tässä diffissä)
 
 ## Checked
-- batch delta review: fig-row-1280 (kuvan 2 vierus), example-390-2 (Tulos ja Järkevyys); photo caption, inquiry model and feedback wording read in the diff; layout intact, maths renders, no clipping.
+- delta: yksi muuttunut Pysähdy-kysymys ("Kuinka moninkertainen tankin energia on ruoan energiaan verrattuna?"); luettu lähteestä ja diffistä, korjattu muoto on sujuvampi ja kieliopillisesti oikea, luvut ja yksiköt ennallaan LaTeXissa.
+- Avattu fy2-2-theory-1280-2 (yksikkö- ja kerrannaisyksikköosio kuvineen): asettelu ehjä, kuvaa ei muutettu.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

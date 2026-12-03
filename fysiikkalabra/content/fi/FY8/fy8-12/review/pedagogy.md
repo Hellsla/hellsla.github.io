@@ -1,24 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bf9d8cb844f7a5a2
+CONTENT-HASH: 8cff4b0d75d2b449
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json (activity "virhe", fourth option feedback) — the aligned display block inside the feedback is clumsy: "$$ 11 mm : 5,5 mm = 1,1 cm : 0,55 cm = 2 $$." ends in a stray full stop and the colon-as-division chain is confusing — fix: one inline sentence, "11 mm : 5,5 mm = 2 ja 1,1 cm : 0,55 cm = 2, joten suhde ei riipu yksiköstä."
-- lesson.md, "Fotonin kolme vuorovaikutusta aineessa" — energy ranges (0,03–25 MeV, 0,5–5 MeV) and pair production go beyond the slot's goals (ionisation, penetration, detection) and add load to a one-hour lesson; no exercise or check needs them — fix: keep the table, drop or shorten the range paragraph.
-- inquiry.json "siirto", mistake value 12.0 — "Jaoit 100 %:n kahdella kerrottuna kerrosten määrällä" reads awkwardly — fix: "Jaoit 100 %:n luvulla 2 · 4,17 (kaksi kertaa kerrosten määrä)."
-- The opening question's first half (why alpha is harmful inside the body) is answered only in theory text; the experiments test penetration only. Acceptable, but the reflect item (optional) is the only place the student must reconnect it — consider making "pohdi" non-optional or adding that link to the conclusion.
-- Exit ticket answer 2 is long (about 90 words); split the contamination point and the external-gamma point.
+- lesson.md:57 — the worked example now rounds 4761,9 down to "noin $4{,}7 \cdot 10^{3}$" with no step from 4761 to 4700. A student who rounds to two significant figures gets 4,8·10^3 (as in solutions.md:216) and will think they are wrong. Fix: keep the integer and give the rounding, e.g. "enintään $4761$ molekyyliä, eli kahdella merkitsevällä numerolla noin $4{,}8 \cdot 10^{3}$" (the "enintään" is then a sentence about the integer), or state that the two-figure value is also cut down ("alaspäin pyöristettynä $4{,}7 \cdot 10^{3}$").
 
 ## Checked
-- Path: hook, optional retrieval, two predictions, sim with three experiments, theory, example, transfer, exercises, three checks, exit; one-hour scale is borderline but fine with optional items.
-- Opening question answered (ionisation density, lead for gamma, internal alpha); no answer disclosed before commitment.
-- Both predictions can be refuted by the experiments (alumiini 5 mm vs beta; two lead layers); feedback after reveal cites model values and repairs each misconception.
-- Variable control: koe-1 and koe-2 vary only the source, koe-3 only the number of plates; locks sensible; model values called model values.
-- Sim at 1280 px: readable, controls clear, text behind named boxes.
-- Figures (jaljet, vaimeneminen graph capture) legible at 390 px; the check-2 graph does not give the half-value away.
-- Worked example staged in seven steps, symbolic first, includes reasonableness check.
-- Check 1 distractors are real misconceptions (radioactive tissue, alpha penetration); check 2 reads a graph.
-- Finnish and glossary terms (puoliintumispaksuus, läpäisykyky, GM-putki) correct.
+- Rewritten ionisation-energy sentence: slow electrons cannot ionise and their energy stays as internal energy. This explains why W (34 eV) exceeds the ionisation energy without a new concept; one step, followable, no premature disclosure.
+- The change keeps the n_i = E/W formula in context; the following worked numbers are unaffected.
+- The example's 4,7·10^3 is not wrong as an upper bound (it is below 4761), but it is a different convention from the exercises' two-significant-figure rounding, hence the Polish.
+- Rest of the lesson, inquiry and exit ticket are unchanged from the version I passed (earlier Polish items not re-judged).
 - Hash unchanged at start and end.

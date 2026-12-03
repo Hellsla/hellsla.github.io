@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3dd68982403477e9
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 007cd121579068a3 base 64d4935
+CONTENT-HASH: e2a89e3d7bac1044
 
 ## Blocking
+
 (none)
 
 ## Polish
+
 (none)
 
 ## Checked
-- "exact": true is on whole-number answers only (nucleon, proton and neutron counts, alpha and beta counts); each is a count where 2 % tolerance or "Lähellä" would be misleading (143 vs 142 or 144 would have passed before). Pedagogically right.
-- fy8-8-L1-02: 222 is the real misconception (parent mass number, nothing subtracted). The feedback "Kuinka monta nukleonia emoytimestä poistuu alfahiukkasen mukana?" is a guiding question, does not state 218, and points to the step the student skipped. Finnish is correct and uses the glossary term nukleoni.
-- The task text is unchanged: situation first, question last, given in the lesson's notation.
-- Solutions, levels and figure use are untouched since the PASS.
+
+- L1-02: the 222 hint is now a question ("how many nucleons leave with the alpha particle?"). It names the misconception (A unchanged), points to the principle and does not give 218. Protected teacher wording, not contested.
+- Removing the 220 distractor leaves L1-02 with one real mistake; the other tasks' mistakes are unchanged and still match answers.py.
+- The change touches nothing else (levels, solutions, language, phone layout); the previous pass stands.

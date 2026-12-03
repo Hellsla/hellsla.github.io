@@ -334,7 +334,7 @@ Nor is it radiation from dark matter, because dark matter does not emit radiatio
 
 **Principle:** According to the Hubble–Lemaître law $v = H_0\,d$, the points $(d, v)$ should lie on a straight line through the origin whose slope is $H_0$. The measured points are not exactly on the line, because the measurements have uncertainty and the galaxies also have their own motion.
 
-**Reading the graph:** Draw $d$ ($0\text{–}250\,\text{Mpc}$) on the horizontal axis and $v$ ($0\text{–}17\,000\,\text{km/s}$) on the vertical axis and mark the nine points. The fitted line through the origin passes, for example, through the point $(200\,\text{Mpc}, 13\,700\,\text{km/s})$, and its slope is $\dfrac{13\,700\,\text{km/s}}{200\,\text{Mpc}} = 68.5\,\tfrac{\text{km/s}}{\text{Mpc}}$. A line fitted by eye gives about $65$–$72\,\tfrac{\text{km/s}}{\text{Mpc}}$.
+**Reading the graph:** Draw $d$ ($0\text{–}250\,\text{Mpc}$) on the horizontal axis and $v$ ($0\text{–}17\,000\,\text{km/s}$) on the vertical axis and mark the nine points. The fitted line through the origin passes, for example, through the point $(200\,\text{Mpc}, 13\,700\,\text{km/s})$, and its slope is $\dfrac{13\,700\,\text{km/s}}{200\,\text{Mpc}} = 68.5\,\tfrac{\text{km/s}}{\text{Mpc}}$. A line fitted by eye gives about $65$–$71\,\tfrac{\text{km/s}}{\text{Mpc}}$.
 
 Check your graph: the line must pass through the origin.
 

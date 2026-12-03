@@ -186,7 +186,7 @@ def hero():
     """The chapter's opening illustration: an adjustable power supply feeds four LEDs on a breadboard at the same
     voltage; the red and the yellow shine, the green glows faintly, the blue stays dark."""
     f = H.hero("fy86-hero", "Kuvitus: laboratorion pöydällä on säädettävä jännitelähde, josta punainen ja musta johto vievät virran "
-               "kytkentälevylle. Levyllä on rinnakkain neljä LEDiä samassa jännitteessä. Punainen ja keltainen LED loistavat "
+               "kytkentälevylle. Levyllä on rinnakkain neljä LEDiä samassa syöttöjännitteessä (suojavastukset on jätetty pois kuvasta). Punainen ja keltainen LED loistavat "
                "kirkkaasti ja lähettävät valoaan aaltoviivoina, vihreä hehkuu himmeästi, ja sininen LED on pimeä.")
     H.tiles(f, 440, 75, RULE_LIGHT, "#f6f1e6")
     f.rect(0, 440, 1200, 160, H.grad(f, "fy86h-floor", RULE_LIGHT, RULE, y1=440, y2=600))   # the floor under the table

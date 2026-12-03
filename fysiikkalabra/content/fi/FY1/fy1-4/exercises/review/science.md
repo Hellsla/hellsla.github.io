@@ -1,28 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 185e679af584e570
+CONTENT-HASH: bac786d3ecac9b5c
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- exercises.json fy1-4-L2-02 — The data imply $s \approx 0{,}5\,\text{m}$ at $t = 0$, which conflicts with calling $s$ the "kulkema matka". The answer is what the fitted line gives, so this is not an error. Optional fix: call $s$ "paikka" or "etäisyys lähtöviivasta".
+- exercises.json fy1-4-L3-05 — The given steeper line ($s = 0{,}58t - 0{,}03$) is not quite at the band's edge: the point at $2{,}0\,\text{s}$ lies $0{,}27\,\text{m}$ above it and the point at $5{,}0\,\text{s}$ $0{,}27\,\text{m}$ below it. It still has points on both sides, as the task says. This is not an error.
 
 ## Checked
-- I checked every changed Kaava step. Each starts from the line $y = kx + b$ or $k = \Delta y/\Delta x$ and solves symbolically for the asked quantity:
-  - $t = (h-b)/k$ and $t = (s-b)/k$;
-  - $k = m/N$;
-  - $b = m_1 - kV_1$, $b = l_1 - km_1$ and $b = x_1 - vt_1$;
-  - $r = y_2/y_1$;
-  - point-slope $s = s_1 + k(t - t_1)$;
-  - the slope ratios $|k_1|/|k_3|$ and $k_\text{B}/k_\text{A}$;
-  - the relative-slope uncertainty;
-  - $k_\text{max}$, $k_\text{min}$ with mean and half-difference.
-- I recomputed the numbers myself:
-  - r = 1,76;
-  - the uncertainty ratio is 16;
-  - $k_\text{B}/k_\text{A}$ = 2,90 unrounded, against the solution's 7,84/2,71 = 2,89, which is inside the tolerance and unchanged;
-  - ε = 15,8 %.
-- No number, answer or tolerance changed.
-- The paragraph splits (L1-07, L2-07 spring, L2-08, L3-01, L3-02 d) keep every sentence. These include the elastic-limit reasoning, "väli on arvioitu rajaus eikä varma raja" and the weather-model limits.
-- The only exercises.json change is that the esimerkkiaineisto marker was taken out of the captions, with the teacher's approval. No physics changed.
-- The hash was 185e679af584e570 at the start and at the end.
+- I recomputed every changed answer in one script with my own least-squares fits, and they match answers.py and exercises.json:
+  - L2-02: $s = 0{,}794t + 0{,}52$ gives $6{,}87 \to 6{,}9\,\text{m}$. The line points $(1{,}0;\ 1{,}31)$ and $(6{,}0;\ 5{,}29)$ round to $1{,}3$ and $5{,}3$, so $k = 0{,}80\,\text{m/s}$. Tolerance 0,06 gives $6{,}49\ldots7{,}31\,\text{m}$, which matches the solution's $6{,}5\ldots7{,}3\,\text{m}$.
+  - L3-05: $k_\text{max} = 0{,}58$ and $k_\text{min} = 0{,}42\,\text{m/s}$, mean $0{,}50$, $\Delta k = 0{,}080$, 16 %. The least-squares slope $0{,}51\,\text{m/s}$ lies inside $0{,}42\ldots0{,}58$. Each given line has measurement points on both sides.
+  - L2-09: the fit is $T = 1{,}52t - 1{,}83$; the line points are $7{,}29 \to 7{,}3$ and $16{,}41 \to 16{,}4$, so $k = 1{,}517\,{}^\circ\text{C/h}$.
+- L2-09 model values: $10{,}33$, $13{,}37$, $22{,}47$ and $-1{,}80\,{}^\circ\text{C}$. The solutions give $10{,}3$, $13{,}4$, $22{,}5$ and $-1{,}8$. My earlier Blocking item (13,3) is fixed in fi, en and fi-easy, and the differences are now at most $0{,}1\,{}^\circ\text{C}$.
+- L3-05 Järkevyys is now a real check: a band about $0{,}4\,\text{m}$ wide over a rise of $2{,}75\,\text{m}$ is about 15 %, close to 16 %. "Ei takaa" and "arvioitu rajaus" are kept, as the guardrails ask.
+- L2-02 and L2-09 now fit the line and read two far-apart points from it, not from measurement points. This follows the brief and the guardrails.
+- L2-09 a): the points are marked separately with no curve through them.
+- The hash was the same at the start and the end.

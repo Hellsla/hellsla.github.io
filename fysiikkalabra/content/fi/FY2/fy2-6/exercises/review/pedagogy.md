@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c5e3f249e10f5fbe
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 5dde134fb0a96ca3 base 5b3ca4f
+CONTENT-HASH: ba30fa407900c815
 
 ## Blocking
-- none
 
 ## Polish
-- solutions.md L2 ydin/tuuli Järkevyys — (open from the previous round) the check still ends "4,7 : 1,7 ≈ 2,8" while the answer is 2,7; write "≈ 2,7 (tarkemmin 4,73 : 1,73)" so it does not seem to contradict the answer.
+- exercises/solutions.md — the solutions for L2-09 (after L1-08), L2-10 (after L3-05) and L2-08 (last) are out of order — put them under their own level in id order.
+- exercises.json L2-05 — the answer box checks only the percentage-point change, but the task also asks which source fell most and what that means; unchecked parts are fine if the page shows the model answer — consider making the box note that the rest is self-checked.
+- exercises.json L2-02 — the answer 8800 h is close to a whole year (8760 h), which may suggest an error; the reasonableness line explains it, so only a remark.
 
 ## Checked
-- Delta: each Kaava line now starts from the basic relation (E = P t, E = N E_koti, m = kE, P_kulutus = P_ydin + P_tuuli + P_muut, osuus = osa/kokonaisuus) and combines symbolically before the number; no answer changed.
-- Wind-farm energy, household count, emission-saving and power-balance tasks: derivation reads step by step and the Sijoitus now follows the last symbolic form.
-- Ydin/tuuli ratio: P_nim and t cancel visibly in the Kaava; the Sijoitus is a plain fraction 0,90/0,33.
-- Solar park equal-energy task: E = o P_nim t stated first, then the equality and the solved P_a; the 8 760 h year is explicit.
-- L3-05 table task: separated Vastaus paragraphs (cost, energy, emissions, recommendation) make the comparison easier to follow; the recommendation names its limits (example data, construction cost only).
-- Long model answers split into short paragraphs; content unchanged, better on a phone.
-- Finnish of the changed lines is correct; glossary terms intact.
+- Levels: L1 (8) one formula or reading step; L2 (10) two steps, a conversion, data or a lookup; L3 (5) modelling, several parts, interpretation. The moved L2-09 (choice with four misconception distractors) and L2-10 (E = Pt then E = Hm, MAFY lookup) fit level 2 and do not repeat the worked example.
+- Recomputed answers: L2-02 14 TWh / 1,6 GW = 8750 h, answer 8800 within 2 %; L2-08 2,30 GW; L3-02 0,90/0,33 = 2,7; L3-04 6,7 GW; L3-05 16,6 €/MWh; L2-10 720 kg.
+- Each solution has given, principle, formula, conversions, substitution, answer with figures, reasonableness; unit conversions (TWh, GW, g to t) are shown.
+- Distractors in L1-06, L1-07, L2-09 are misconception-based with repairing feedback (MWh/kWh, 33 % read as 3,3 %, rated power for average power).
+- Data are marked as examples (esimerkkiaineisto) or have source and year; the figure fy2-6/fi-bars gives wind 20,2 and solar 0,9 without the share, so the answer is not disclosed.
+- Finnish: case after number+unit correct ($0{,}5\,\text{GW}$:lla, $3{,}5\,\text{h}$:ssa); situation first, question last.

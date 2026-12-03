@@ -59,15 +59,15 @@
 **Järkevyys:** Tulos on noin $2{,}5\,\text{m/s} = 2{,}5 \cdot 3{,}6\,\text{km/h} = 9\,\text{km/h}$. Tarkistus kilometreillä ja minuuteilla: $1{,}20\,\text{km} : 8{,}0\,\text{min} = 0{,}15\,\text{km/min} = 9\,\text{km/h}$. Se on rauhallisen pyöräilyn vauhti.
 
 ## fy1-4-L2-02
-**Annettu:** kuvaajan mittauspisteet $(t;\ s)$: $(1\,\text{s};\ 0{,}6\,\text{m})$, $(2\,\text{s};\ 0{,}8\,\text{m})$, $(3\,\text{s};\ 1{,}6\,\text{m})$, $(4\,\text{s};\ 2{,}1\,\text{m})$, $(5\,\text{s};\ 2{,}4\,\text{m})$ ja $(6\,\text{s};\ 2{,}9\,\text{m})$; kysytty hetki $t = 8{,}0\,\text{s}$
+**Annettu:** mittauspisteet $(t;\ s)$: $(1{,}0\,\text{s};\ 1{,}3\,\text{m})$, $(2{,}0\,\text{s};\ 2{,}0\,\text{m})$, $(3{,}0\,\text{s};\ 3{,}1\,\text{m})$, $(4{,}0\,\text{s};\ 3{,}6\,\text{m})$, $(5{,}0\,\text{s};\ 4{,}6\,\text{m})$ ja $(6{,}0\,\text{s};\ 5{,}2\,\text{m})$; kysytty hetki $t = 8{,}0\,\text{s}$
 **Kysytty:** kärryn kulkema matka $s$ hetkellä $8{,}0\,\text{s}$ metreinä
-**Periaate:** Kärry liikkuu tasaisesti. Siksi matka kasvaa ajan mukana lineaarisesti, ja pisteisiin sovitetaan suora $s = kt + b$. Pisteet poikkeavat suorasta satunnaisesti. Siksi suora piirretään pisteiden keskelle niin, että sen molemmille puolille jää pisteitä. Suoraa ei piirretä minkään kahden pisteen kautta. Ennuste olettaa, että liike jatkuu samanlaisena myös mittausalueen jälkeen.
-**Kuvaajan lukeminen:** Pisteiden keskelle piirretty suora kulkee lähes origon kautta. Hetkellä $6{,}0\,\text{s}$ se on kohdassa $2{,}9\,\text{m}$. Luetaan suoralta nämä kaksi kaukana toisistaan olevaa pistettä, $(0\,\text{s};\ 0{,}0\,\text{m})$ ja $(6{,}0\,\text{s};\ 2{,}9\,\text{m})$. Sitten jatketaan suoraa hetkeen $8{,}0\,\text{s}$.
+**Periaate:** Kärry liikkuu tasaisesti. Siksi matka kasvaa ajan mukana lineaarisesti, ja pisteisiin sovitetaan suora $s = kt + b$. Pisteet poikkeavat suorasta satunnaisesti. Siksi suora piirretään pisteiden joukon keskeltä niin, että sen molemmille puolille jää suunnilleen yhtä monta pistettä. Suoran ei tarvitse osua mittauspisteisiin. Ennuste olettaa, että liike jatkuu samanlaisena myös mittausalueen jälkeen.
+**Kuvaajan lukeminen:** Piirretty suora kulkee pisteiden keskeltä. Pisteitä jää sen molemmille puolille. Suora kulkee pisteiden lähellä, mutta ei välttämättä minkään pisteen kautta. Luetaan suoralta kaksi kaukana toisistaan olevaa pistettä, $(1{,}0\,\text{s};\ 1{,}3\,\text{m})$ ja $(6{,}0\,\text{s};\ 5{,}3\,\text{m})$. Sitten jatketaan suoraa hetkeen $8{,}0\,\text{s}$.
 **Kaava:** $$\begin{aligned} k &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \\ s - s_1 &= k\,(t - t_1) \\ s &= s_1 + k\,(t - t_1) \end{aligned}$$
 **Muunnokset:** Ei tarvita. Ajat ovat sekunteina ja matkat metreinä.
-**Sijoitus:** $k = \dfrac{2{,}9\,\text{m} - 0{,}0\,\text{m}}{6{,}0\,\text{s} - 0\,\text{s}} = 0{,}4833\,\tfrac{\text{m}}{\text{s}}$, joten $s = 0{,}0\,\text{m} + 0{,}4833\,\tfrac{\text{m}}{\text{s}} \cdot 8{,}0\,\text{s} = 3{,}87\,\text{m}$
-**Vastaus:** $s \approx 3{,}9\,\text{m}$, kaksi merkitsevää numeroa. Syy on se, että suoralta luetut arvot ovat kahden numeron tarkkuudella. Silmämääräinen sovitus vaihtelee, joten noin $3{,}6\ldots4{,}2\,\text{m}$ on hyvä vastaus.
-**Järkevyys:** Kärry kulkee noin puoli metriä sekunnissa. Hetkellä $6\,\text{s}$ matka on noin $2{,}9\,\text{m}$. Kahdessa sekunnissa kärry etenee vielä noin metrin: $2{,}9\,\text{m} + 1{,}0\,\text{m} \approx 3{,}9\,\text{m}$. Mittausalueen ulkopuolinen ennuste on epävarmempi kuin mittausalueen sisältä luettu arvo.
+**Sijoitus:** $k = \dfrac{5{,}3\,\text{m} - 1{,}3\,\text{m}}{6{,}0\,\text{s} - 1{,}0\,\text{s}} = 0{,}80\,\tfrac{\text{m}}{\text{s}}$, joten $s = 1{,}3\,\text{m} + 0{,}80\,\tfrac{\text{m}}{\text{s}} \cdot (8{,}0\,\text{s} - 1{,}0\,\text{s}) = 6{,}9\,\text{m}$
+**Vastaus:** $s \approx 6{,}9\,\text{m}$, kaksi merkitsevää numeroa. Syy on se, että suoralta luetut arvot ovat kahden numeron tarkkuudella. Silmämääräinen sovitus vaihtelee, joten vastaus $6{,}5\ldots7{,}3\,\text{m}$ hyväksytään. Se on tehtävän toleranssin sisällä.
+**Järkevyys:** Kärry kulkee noin $0{,}8\,\text{m}$ joka sekunti. Hetkellä $6{,}0\,\text{s}$ matka on $5{,}3\,\text{m}$. Kahdessa sekunnissa kärry etenee vielä noin $1{,}6\,\text{m}$: $5{,}3\,\text{m} + 1{,}6\,\text{m} \approx 6{,}9\,\text{m}$. Mittausalueen ulkopuolinen ennuste on epävarmempi kuin mittausalueen sisältä luettu arvo.
 
 ## fy1-4-L2-03
 **Annettu:** suoran pisteet $(V_1;\ m_1) = (3{,}0\,\textsf{l};\ 3{,}9\,\text{kg})$ ja $(V_2;\ m_2) = (9{,}0\,\textsf{l};\ 9{,}9\,\text{kg})$, missä $m$ on kanisterin ja veden yhteismassa
@@ -117,7 +117,7 @@
 **Muunnokset:** Ei tarvita. Suhde on yksikötön.
 **Sijoitus:** Lähellä $\Delta y = 2{,}0 \cdot 0{,}5 = 1{,}0$ ja $\dfrac{\Delta k}{k} = \dfrac{0{,}2}{1{,}0} = 0{,}20$. Kaukana $\Delta y = 2{,}0 \cdot 8{,}0 = 16$ ja $\dfrac{\Delta k}{k} = \dfrac{0{,}2}{16} = 0{,}0125$. Suhde on $\dfrac{0{,}20}{0{,}0125} = \dfrac{8{,}0}{0{,}5} = 16$.
 **Vastaus:** $16$ kertaa. Lukemavirhe supistuu pois suhteesta. Luku määräytyy siis pelkästä $\Delta x$:n suhteesta $8{,}0 : 0{,}5 = 16$, joka on tarkka. Kaksi merkitsevää numeroa riittää. Kaukana toisistaan olevat pisteet ovat parempi valinta, koska erotus $\Delta y$ on suuri verrattuna lukemavirheeseen.
-**Järkevyys:** Lähekkäisten pisteiden virhe $20\,\%$ on liian suuri. Kaukana olevien pisteiden virhe, noin $1{,}3\,\%$, on hyvä. Suhde 16 on sama kuin $\Delta x$:n suhde $8{,}0 : 0{,}5$, kuten kaavasta pitää seurata.
+**Järkevyys:** Lähekkäisten pisteiden epävarmuus $20\,\%$ on liian suuri. Kaukana olevien pisteiden epävarmuus, noin $1{,}3\,\%$, on hyvä. Suhde 16 on sama kuin $\Delta x$:n suhde $8{,}0 : 0{,}5$, kuten kaavasta pitää seurata.
 
 ## fy1-4-L1-06
 **Kysytty:** miten hajallaan oleviin mittauspisteisiin sovitetaan suora.
@@ -192,17 +192,17 @@ Kuormat $600\,\text{g}$ ja $700\,\text{g}$ poikkeavat suorasta selvästi enemmä
 **Järkevyys:** Alkuosan kulmakerroin $0{,}080\,\text{mm/g}$ vastaa pienen kuorman jousta (vertaa $8\,\text{mm}$ kuormalla $100\,\text{g}$). Jos suora sovitettaisiin kaikkiin seitsemään pisteeseen, kulmakerroin kasvaisi. Alue $100\text{–}500\,\text{g}$ kuvautuisi silloin huonommin.
 
 ## fy1-4-L3-05
-**Annettu:** taulukon mittauspisteet $(t;\ s)$: $(1{,}0\,\text{s};\ 0{,}75\,\text{m})$, $(2{,}0\,\text{s};\ 1{,}40\,\text{m})$, $(3{,}0\,\text{s};\ 1{,}80\,\text{m})$, $(4{,}0\,\text{s};\ 2{,}30\,\text{m})$, $(5{,}0\,\text{s};\ 2{,}60\,\text{m})$ ja $(6{,}0\,\text{s};\ 3{,}50\,\text{m})$; jyrkin suora pisteiden $(1{,}0\,\text{s};\ 0{,}75\,\text{m})$ ja $(6{,}0\,\text{s};\ 3{,}50\,\text{m})$ kautta, loivin suora pisteiden $(2{,}0\,\text{s};\ 1{,}40\,\text{m})$ ja $(5{,}0\,\text{s};\ 2{,}60\,\text{m})$ kautta
-**Kysytty:** oppilaan virhe ja kulmakertoimen epävarmuus prosentteina kulmakertoimesta
-**Periaate:** Jyrkin ja loivin suora, jotka vielä mahtuvat pisteiden joukkoon, rajaavat kulmakertoimelle arvioidun vaihteluvälin. Kulmakertoimen arvo on välin keskikohta. Epävarmuus on puolet välin leveydestä. Syy on se, että arvo on keskellä ja väli ulottuu epävarmuuden verran molemmille puolille. Arvio on yksinkertainen. Se ei takaa, että todellinen arvo on välillä.
-**Kuvaajan lukeminen:** Piirretyt pisteet nousevat tasaisesti. Jyrkin ja loivin suora kulkevat molemmat pistejoukon läpi, ja pisteitä jää kummallekin puolelle. Jyrkin suora nousee hetkien $1{,}0\,\text{s}$ ja $6{,}0\,\text{s}$ välillä $3{,}50\,\text{m} - 0{,}75\,\text{m} = 2{,}75\,\text{m}$. Loivin suora nousee hetkien $2{,}0\,\text{s}$ ja $5{,}0\,\text{s}$ välillä $2{,}60\,\text{m} - 1{,}40\,\text{m} = 1{,}20\,\text{m}$. Oppilaan keskiarvo ja kulmakertoimet ovat oikein. Virhe on epävarmuuden laskussa.
-**Kaava:** $$\begin{aligned} k_\text{max} &= \dfrac{\Delta s_\text{max}}{\Delta t_\text{max}} \\ k_\text{min} &= \dfrac{\Delta s_\text{min}}{\Delta t_\text{min}} \\ k &= \dfrac{k_\text{max} + k_\text{min}}{2} \\ \Delta k &= \dfrac{k_\text{max} - k_\text{min}}{2} \\ \varepsilon_k &= \dfrac{\Delta k}{k} \cdot 100\,\% \end{aligned}$$
+**Annettu:** taulukon mittauspisteet $(t;\ s)$: $(1{,}0\,\text{s};\ 0{,}75\,\text{m})$, $(2{,}0\,\text{s};\ 1{,}40\,\text{m})$, $(3{,}0\,\text{s};\ 1{,}80\,\text{m})$, $(4{,}0\,\text{s};\ 2{,}30\,\text{m})$, $(5{,}0\,\text{s};\ 2{,}60\,\text{m})$ ja $(6{,}0\,\text{s};\ 3{,}50\,\text{m})$; jyrkempi suora kulkee pisteiden $(1{,}0\,\text{s};\ 0{,}55\,\text{m})$ ja $(6{,}0\,\text{s};\ 3{,}45\,\text{m})$ kautta, loivempi pisteiden $(1{,}0\,\text{s};\ 0{,}95\,\text{m})$ ja $(6{,}0\,\text{s};\ 3{,}05\,\text{m})$ kautta
+**Kysytty:** kulmakertoimen epävarmuus prosentteina kulmakertoimesta sekä vertailu omasta sovitetusta suorasta luettuun kulmakertoimeen
+**Periaate:** Jyrkempi ja loivempi suora kulkevat pisteiden kaistan läpi niin, että mittauspisteitä jää kummallekin puolelle. Suorat piirretään kaistan reunoille. Niiden ei tarvitse kulkea mittauspisteiden kautta. Suorat rajaavat kulmakertoimelle arvioidun vaihteluvälin. Kulmakertoimen arvo on välin keskikohta. Epävarmuus on puolet välin leveydestä. Syy on se, että väli ulottuu epävarmuuden verran molemmille puolille keskikohdasta. Arvio on yksinkertainen. Se ei takaa, että todellinen arvo on välillä.
+**Kuvaajan lukeminen:** Piirretyt pisteet nousevat likimain suoralla. Jyrkempi suora nousee hetkien $1{,}0\,\text{s}$ ja $6{,}0\,\text{s}$ välillä $3{,}45\,\text{m} - 0{,}55\,\text{m} = 2{,}90\,\text{m}$. Loivempi suora nousee samalla välillä $3{,}05\,\text{m} - 0{,}95\,\text{m} = 2{,}10\,\text{m}$. Pisteiden joukon keskeltä silmämääräisesti piirretystä suorasta luettu kulmakerroin on noin $0{,}5\,\tfrac{\text{m}}{\text{s}}$.
+**Kaava:** $$\begin{aligned} k_\text{max} &= \dfrac{\Delta s_\text{max}}{\Delta t} \\ k_\text{min} &= \dfrac{\Delta s_\text{min}}{\Delta t} \\ k &= \dfrac{k_\text{max} + k_\text{min}}{2} \\ \Delta k &= \dfrac{k_\text{max} - k_\text{min}}{2} \\ \varepsilon_k &= \dfrac{\Delta k}{k} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** Ei tarvita. Kulmakertoimet saadaan yksikössä $\text{m/s}$, ja prosenttiosuus on yksikötön suhde kerrottuna luvulla $100$.
-**Sijoitus:** $k_\text{max} = \dfrac{2{,}75\,\text{m}}{5{,}0\,\text{s}} = 0{,}55\,\tfrac{\text{m}}{\text{s}}$ ja $k_\text{min} = \dfrac{1{,}20\,\text{m}}{3{,}0\,\text{s}} = 0{,}40\,\tfrac{\text{m}}{\text{s}}$. Keskiarvo $k = \dfrac{0{,}55 + 0{,}40}{2}\,\tfrac{\text{m}}{\text{s}} = 0{,}475\,\tfrac{\text{m}}{\text{s}}$ ja $\Delta k = \dfrac{0{,}55 - 0{,}40}{2}\,\tfrac{\text{m}}{\text{s}} = 0{,}075\,\tfrac{\text{m}}{\text{s}}$, joten $\dfrac{\Delta k}{k} \cdot 100\,\% = \dfrac{0{,}075}{0{,}475} \cdot 100\,\% = 15{,}8\,\%$
-**Vastaus:** Oppilas käytti epävarmuutena koko kulmakertoimien erotusta $0{,}15\,\tfrac{\text{m}}{\text{s}}$ eikä sen puolikasta. Oikea epävarmuus on $16\,\%$, kaksi merkitsevää numeroa, kuten pisteiden koordinaateissa (esimerkiksi $0{,}75\,\text{m}$). Kulmakerroin on siis noin $(0{,}48 \pm 0{,}08)\,\tfrac{\text{m}}{\text{s}}$. Arvio kertoo, kuinka paljon kulmakerroin voi hajonnan vuoksi vaihdella. Se ei takaa, että todellinen nopeus on tällä välillä.
+**Sijoitus:** $k_\text{max} = \dfrac{2{,}90\,\text{m}}{5{,}0\,\text{s}} = 0{,}58\,\tfrac{\text{m}}{\text{s}}$ ja $k_\text{min} = \dfrac{2{,}10\,\text{m}}{5{,}0\,\text{s}} = 0{,}42\,\tfrac{\text{m}}{\text{s}}$. Keskiarvo $k = \dfrac{0{,}58 + 0{,}42}{2}\,\tfrac{\text{m}}{\text{s}} = 0{,}50\,\tfrac{\text{m}}{\text{s}}$ ja $\Delta k = \dfrac{0{,}58 - 0{,}42}{2}\,\tfrac{\text{m}}{\text{s}} = 0{,}080\,\tfrac{\text{m}}{\text{s}}$, joten $\dfrac{\Delta k}{k} \cdot 100\,\% = \dfrac{0{,}080}{0{,}50} \cdot 100\,\% = 16\,\%$
+**Vastaus:** Epävarmuus on $16\,\%$ kulmakertoimesta, kaksi merkitsevää numeroa, kuten pisteiden koordinaateissa (esimerkiksi $0{,}75\,\text{m}$). Kulmakerroin on siis noin $(0{,}50 \pm 0{,}08)\,\tfrac{\text{m}}{\text{s}}$. Omasta sovitetusta suorasta luettu kulmakerroin, noin $0{,}5\,\tfrac{\text{m}}{\text{s}}$, on tämän välin keskellä. Arvio kertoo, kuinka paljon kulmakerroin voi pisteiden hajonnan vuoksi vaihdella. Se ei takaa, että todellinen nopeus on tällä välillä.
 
 Väli on arvioitu rajaus eikä varma raja.
-**Järkevyys:** Oikea väli $(0{,}475 \pm 0{,}075)\,\tfrac{\text{m}}{\text{s}}$ on $0{,}40\text{–}0{,}55\,\tfrac{\text{m}}{\text{s}}$, eli täsmälleen loivin ja jyrkin suora. Oppilaan väli $(0{,}475 \pm 0{,}15)\,\tfrac{\text{m}}{\text{s}}$ olisi $0{,}33\text{–}0{,}63\,\tfrac{\text{m}}{\text{s}}$. Se ulottuu selvästi yli kummankin suoran, joten $32\,\%$ on kaksinkertainen. Kaikkiin kuuteen pisteeseen sovitetun parhaan suoran kulmakerroin on noin $0{,}51\,\tfrac{\text{m}}{\text{s}}$. Se on välin sisällä.
+**Järkevyys:** Väli $(0{,}50 \pm 0{,}08)\,\tfrac{\text{m}}{\text{s}}$ on $0{,}42\text{–}0{,}58\,\tfrac{\text{m}}{\text{s}}$, eli täsmälleen loivemman ja jyrkemmän suoran kulmakertoimet. Kaikkiin kuuteen pisteeseen sovitetun parhaan suoran kulmakerroin on noin $0{,}51\,\tfrac{\text{m}}{\text{s}}$. Se on välin sisällä. Pisteiden hajonta on noin $\pm 0{,}2\,\text{m}$. Se on noin $7\,\%$ koko nousun $2{,}75\,\text{m}$:stä. Koko kaistan leveys noin $0{,}4\,\text{m}$ on noin $15\,\%$ noususta. Reunoille piirrettyjen suorien kulmakertoimen epävarmuus on samaa luokkaa, joten noin $16\,\%$ on järkevä.
 
 ## fy1-4-L2-08
 **Kysytty:** millä rivillä kulmakertoimen laskussa on virhe.
@@ -222,17 +222,17 @@ Rivit 1 ja 2 ovat oikein: pisteet luetaan sovitetulta suoralta kaukana toisistaa
 **Järkevyys:** Alumiini on noin kolme kertaa vettä tiheämpää. Jos vettä olisi $45\,\text{cm}^3$, sen massa olisi noin $45\,\text{g}$. Tulos $121{,}5\,\text{g}$ on noin $2{,}7$-kertainen siihen nähden.
 
 ## fy1-4-L2-09
-**Annettu:** ilman lämpötila $T$ kahden tunnin välein yhden vuorokauden ajan. Oma aineistosi riippuu asemasta ja päivästä, joten tässä on ratkaisutapa tehtävän taulukon esimerkkiaineistolla. Kohdan b) aikavälin alussa $t_1 = 6\,\text{h}$, $T_1 = 7{,}2\,{}^\circ\text{C}$ ja lopussa $t_2 = 12\,\text{h}$, $T_2 = 16{,}3\,{}^\circ\text{C}$.
+**Annettu:** ilman lämpötila $T$ kahden tunnin välein yhden vuorokauden ajan. Oma aineistosi riippuu asemasta ja päivästä, joten tässä on ratkaisutapa tehtävän taulukon esimerkkiaineistolla. Kohdan b) aikavälin $6\text{–}12\,\text{h}$ mittauspisteet ovat $(6\,\text{h};\ 7{,}2\,{}^\circ\text{C})$, $(8\,\text{h};\ 10{,}4\,{}^\circ\text{C})$, $(10\,\text{h};\ 13{,}5\,{}^\circ\text{C})$ ja $(12\,\text{h};\ 16{,}3\,{}^\circ\text{C})$.
 
 **Kysytty:** a) kuvaaja $T(t)$; b) keskimääräinen muutosnopeus $k = \dfrac{\Delta T}{\Delta t}$; c) lineaarinen malli ja sen vertailu mittauksiin; d) mallin pätevyysalue
 
-**Periaate:** Keskimääräinen muutosnopeus on lämpötilan muutos jaettuna sen vaatimalla ajalla, eli kuvaajalle aikavälin päätepisteiden kautta piirretyn suoran kulmakerroin. Lineaarinen malli kuvaa mittauksia vain sillä alueella, jolla pisteet ovat likimain suoralla.
+**Periaate:** Keskimääräinen muutosnopeus on lämpötilan muutos jaettuna sen vaatimalla ajalla, eli aikavälin pisteisiin sovitetun suoran kulmakerroin. Lineaarinen malli kuvaa mittauksia vain sillä alueella, jolla pisteet ovat likimain suoralla.
 
-**Mallivastaus a):** Akselien nimet ja yksiköt: $t\,(\text{h})$ ja $T\,({}^\circ\text{C})$. Pisteet merkitään erillisinä, ja niiden kautta voi piirtää ohuen käyrän, koska lämpötila muuttuu jatkuvasti myös mittausten välillä.
+**Mallivastaus a):** Akselien nimet ja yksiköt: $t\,(\text{h})$ ja $T\,({}^\circ\text{C})$. Pisteet merkitään erillisinä. Niitä ei yhdistetä viivalla eikä käyrällä, koska jokaisessa mittauksessa on epävarmuutta.
 
 **Kuvaajan lukeminen:** Vaaka-akselille tulee aika $t$ tunteina ja pystyakselille lämpötila $T$ Celsius-asteina. Pisteet nousevat aamuyöstä iltapäivään ja laskevat sen jälkeen, joten kuvaaja on kaari eikä suora. Lämpötila on alimmillaan klo $4$. Lämpötila on korkeimmillaan klo $16$.
 
-Klo $6$–$12$ pisteet ovat likimain suoralla: kahden tunnin muutokset ovat $3{,}2$; $3{,}1$ ja $2{,}8\,{}^\circ\text{C}$.
+Klo $6$–$12$ pisteet ovat likimain suoralla: kahden tunnin muutokset ovat $3{,}2$; $3{,}1$ ja $2{,}8\,{}^\circ\text{C}$. Sovitetaan näihin neljään pisteeseen silmämääräisesti suora. Suoran ei tarvitse osua mittauspisteisiin. Suoralta luetaan kaksi pistettä, jotka ovat kaukana toisistaan: $(6\,\text{h};\ 7{,}3\,{}^\circ\text{C})$ ja $(12\,\text{h};\ 16{,}4\,{}^\circ\text{C})$.
 
 **Kaava:** $$\begin{aligned} k &= \dfrac{\Delta T}{\Delta t} \\ &= \dfrac{T_2 - T_1}{t_2 - t_1} \\ T - T_1 &= k\,(t - t_1) \\ T(t) &= T_1 + k\,(t - t_1) \end{aligned}$$
 
@@ -242,18 +242,18 @@ Klo $6$–$12$ pisteet ovat likimain suoralla: kahden tunnin muutokset ovat $3{,
 
 $$\begin{aligned}
 k &= \dfrac{T_2 - T_1}{t_2 - t_1} \\
-&= \dfrac{16{,}3\,{}^\circ\text{C} - 7{,}2\,{}^\circ\text{C}}{12\,\text{h} - 6\,\text{h}} \\
+&= \dfrac{16{,}4\,{}^\circ\text{C} - 7{,}3\,{}^\circ\text{C}}{12\,\text{h} - 6\,\text{h}} \\
 &\approx 1{,}52\,{}^\circ\text{C/h}
 \end{aligned}$$
 
-**Mallivastaus c):** Malli on $T(t) = T_1 + k(t - t_1)$, missä $T_1 = 7{,}2\,{}^\circ\text{C}$, $k = 1{,}52\,{}^\circ\text{C/h}$ ja $t_1 = 6\,\text{h}$. Se antaa klo $8$ lämpötilan $10{,}2\,{}^\circ\text{C}$ (mitattu $10{,}4\,{}^\circ\text{C}$) ja klo $10$ lämpötilan $13{,}3\,{}^\circ\text{C}$ (mitattu $13{,}5\,{}^\circ\text{C}$). Aikavälillä ero on enintään $0{,}2\,{}^\circ\text{C}$, joten malli kuvaa mittauksia hyvin.
+**Mallivastaus c):** Malli on $T(t) = T_1 + k(t - t_1)$, missä $T_1 = 7{,}3\,{}^\circ\text{C}$ on suoralta luettu lämpötila, $k = 1{,}52\,{}^\circ\text{C/h}$ ja $t_1 = 6\,\text{h}$. Se antaa klo $8$ lämpötilan $10{,}3\,{}^\circ\text{C}$ (mitattu $10{,}4\,{}^\circ\text{C}$) ja klo $10$ lämpötilan $13{,}4\,{}^\circ\text{C}$ (mitattu $13{,}5\,{}^\circ\text{C}$). Suora ei osu tarkasti mittauspisteisiin. Aikavälillä ero on enintään $0{,}1\,{}^\circ\text{C}$, joten malli kuvaa mittauksia hyvin.
 
-Aikavälin ulkopuolella malli epäonnistuu. Klo $16$ se antaa $22{,}4\,{}^\circ\text{C}$, vaikka mitattu lämpötila on $18{,}1\,{}^\circ\text{C}$, ja klo $0$ se antaisi $-1{,}9\,{}^\circ\text{C}$, vaikka mitattu on $8{,}1\,{}^\circ\text{C}$. Malli on hyvä vain sillä alueella, jonka mittauksista se tehtiin.
+Aikavälin ulkopuolella malli epäonnistuu. Klo $16$ se antaa $22{,}5\,{}^\circ\text{C}$, vaikka mitattu lämpötila on $18{,}1\,{}^\circ\text{C}$, ja klo $0$ se antaisi $-1{,}8\,{}^\circ\text{C}$, vaikka mitattu on $8{,}1\,{}^\circ\text{C}$. Malli on hyvä vain sillä alueella, jonka mittauksista se tehtiin.
 
 **Mallivastaus d):** Aamupäivän nousu johtuu siitä, että aurinko lämmittää maanpintaa ja ilmaa yhä tehokkaammin. Iltapäivällä lämmitys heikkenee ja yöllä ilma jäähtyy, joten lämpötila ei voi kasvaa tasaisesti koko vuorokautta. Seuraavan vuorokauden lämpötilaan vaikuttavat lisäksi pilvisyys ja tuuli. Myös se vaikuttaa, saapuuko alueelle lämmintä vai kylmää ilmaa.
 
 Yhden aamupäivän suora ei sisällä näistä mitään, joten sillä ei voi ennustaa toista vuorokautta. Siihen tarvitaan sääennuste, joka perustuu ilmakehän fysiikan malleihin ja laajaan havaintoaineistoon.
 
-**Vastaus:** Lämpötilan keskimääräinen muutosnopeus klo $6$–$12$ on $1{,}5\,{}^\circ\text{C/h}$ (laskettu arvo $1{,}517\,{}^\circ\text{C/h}$), kaksi merkitsevää numeroa, koska lämpötilan muutos $9{,}1\,{}^\circ\text{C}$ on kahden numeron tarkkuudella ja aikaväli $6\,\text{h}$ on tarkka. Omalla aineistollasi muutosnopeus ja aikaväli ovat toiset, mutta ratkaisutapa on sama.
+**Vastaus:** Lämpötilan keskimääräinen muutosnopeus klo $6$–$12$ on $1{,}5\,{}^\circ\text{C/h}$ (suoralta luettujen pisteiden antama arvo $1{,}517\,{}^\circ\text{C/h}$), kaksi merkitsevää numeroa, koska lämpötilan muutos $9{,}1\,{}^\circ\text{C}$ on kahden numeron tarkkuudella ja aikaväli $6\,\text{h}$ on tarkka. Omalla aineistollasi muutosnopeus ja aikaväli ovat toiset, mutta ratkaisutapa on sama.
 
 **Järkevyys:** Kuuden tunnin aikana lämpötila nousee $6\,\text{h} \cdot 1{,}52\,{}^\circ\text{C/h} \approx 9{,}1\,{}^\circ\text{C}$, mikä vastaa taulukon arvojen eroa. Kevätpäivänä noin $10\,{}^\circ\text{C}$:n vuorokausivaihtelu sisämaassa on tavallinen, joten nousunopeus noin $1$–$2\,{}^\circ\text{C}$ tunnissa on uskottava.

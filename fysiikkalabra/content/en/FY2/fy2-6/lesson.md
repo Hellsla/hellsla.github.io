@@ -84,7 +84,7 @@ Large amounts of electricity cannot be stored directly in the grid, so productio
 
 | Property | Typical power plants | Power |
 |---|---|---|
-| Weather-&shy;dependent | wind, solar | varies with the weather |
+| Weather-dependent | wind, solar | varies with the weather |
 | Controllable | water, fuel | can be adjusted |
 | Base load | nuclear power | almost constant |
 

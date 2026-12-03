@@ -1,27 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 582d44321836547e
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from a72da2feb382aa9f base 5b3ca4f
+CONTENT-HASH: a6d0ea5febd9794a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- The hash `--exercises --lang en` was 582d44321836547e both at the start and at the end.
-- I recomputed all 20 numeric answers. All are within tolerance of answers.py and exercises.json. My own values:
-  - L1-04: $21.1/79.9 = 26.4\,\%$
-  - L2-01: $0.32 \cdot 25 \cdot 8760 = 70.08\,\text{GWh}$
-  - L2-04: $1.6 \cdot 10^{6} \cdot 8760 / 5000 = 2.80$ million
-  - L2-05: $25.0 - 2.21 = 22.8$ points
-  - L2-07: $808 \cdot 2.0 \cdot 10^{9}\,\text{g} = 1.616$ Mt
-  - L3-01: $11 - 3.5 - 0.36 = 7.14\,\text{GW}$
-  - L3-02: $0.90/0.33 = 2.73$
-  - L3-03: $0.90 \cdot 1600 / 0.11 = 13.1\,\text{GW}$
-  - L3-04: wind share $20.4 \cdot 24 / 168 / 9.0 = 0.32$
-  - L3-05: $16.6$ and $10.6$ €/MWh
-- The rewritten Formula lines start from $E = Pt$, from share = part/whole, from $m = kE$ or from the power balance $P_\text{cons} = P_\text{nuc} + P_\text{wind} + P_\text{other}$. Each is reduced symbolically and correctly to the form that is substituted.
-- L3-02 and L3-03: $E = o\,P_\text{rated}\,t$ gives the ratio $o_\text{nuc}/o_\text{wind}$ because the rated power and the time cancel. The solar-park equality $o_\text{a}P_\text{a}t = o_\text{O}P_\text{O}t$ is also right.
-- L2-07: $\Delta m = (k_\text{coal} - k_\text{wind})E$ follows from $m = kE$ for the same energy.
-- L3-04: the balance equation also covers Sunday's negative $P_\text{other}$ (export or surplus), and the answer says so.
-- L1-06, L1-07, L1-09, L2-05, L3-03 and L3-05: only paragraph splits; claims and numbers are unchanged. Wind is renewable but weather-dependent, hydro is regulating power and nuclear is base load, as the glossary has it.
-- Scope: production methods and $E = Pt$ orders of magnitude, inside FY2. The diff introduces no guardrail break (A or B).
+- Hash a6d0ea5febd9794a identical at start and end.
+- Recomputed in one script with my own formulas: L2-02 t = E/P = 14·10⁹ kWh : 1.6·10⁶ kW = 8750 h → 8800 h (two figures, from 14 TWh and 1.6 GW); stored 8800 and answers.py round(…, -2) = 8800 agree; ±2 % still accepts the unrounded 8750 (0.57 % off).
+- L2-02 solution (unchanged) already shows 8750 h → 8800 h with the two-figure reason, and its check against the 8760 h year is right.
+- L3-02 check: 0.90 · 600 MW · 8760 h = 4.73 TWh, 0.33 · 600 MW · 8760 h = 1.73 TWh, ratio 2.727 → 2.7; the check now lands on the answer (my earlier polish item closed).
+- L2-09 (was L1-09), content unchanged: 0.33 · 3000 kW · 8760 h : 5000 kWh = 1734 → nearest option 2000, exactly one correct; distractors 2 (MWh slip, 1.7), 200 (3.3 % slip, 173) and 5000 (rated power, 5256) and their feedback right.
+- L2-10 (was L1-10), content unchanged: m = Pt/H = 2.0 MW · 3600 s : 10 MJ/kg = 720 kg; answers.py agrees.
+- The level move fits the level definitions: both need two steps or a conversion (kW·h → kWh → houses; MW·h → MJ with a table look-up). Counts now 8/10/5 = 23, above the 5/4/3 and 20 minimums; every id's prefix matches its level array; no L1-09/L1-10 left in exercises.json, solutions.md or answers.py.
+- Every numeric answer in exercises.json lies within its tolerance of answers.py; answers.py has no key without an exercise.

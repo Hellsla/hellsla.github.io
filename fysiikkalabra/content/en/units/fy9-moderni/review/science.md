@@ -1,15 +1,26 @@
 VERDICT: PASS
-CONTENT-HASH: e80d32c641f41c3c
+CONTENT-HASH: 245c6dff65a38747
 
-Delta review, round 2 (work queue 11c): only the `hints` of `sovella/tasks.json`, all 105 hints of the 35 written parts (s1–s9) read and compared with the Finnish hints, each part's rubric, `sovella/solutions.md` and answer. Diff `git diff origin/main -- content/en/units/fy9-moderni` (review/ ignored). Changes since round 1 re-checked (s1 b/c display formulas, single-question hint 1s, s9 c h2, s2 c h3, s7 d h3).
+Full review, round 2 (en). Round 1 (hash 8dec4665f0e7d57a) passed the unit texts, inquiry.json, teacher.md, the Sovella tasks, the solutions, answers.py and the figures. The only content change since then is one paragraph of the s4 b solution (`git diff HEAD~3`: solutions.md, 1 line). The unit hash was the same at the start and at the end.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor, consistency] Still open from round 1: teacher.md says "All the data are invented examples". That sentence should exempt s7's sourced figures.
+- [Minor] Still open from round 1: answers.py s1 uses 1 u = 1.66054e-27 kg, but the task gives 1.66e-27 kg. The answer is inside the tolerance.
 
 ## Checked
-1. Same physics as the Finnish hints, with the English solution's symbols: s1 $k_\text{dose}$; s6 $P_\text{e}$, $P_\text{th}$, $c_\text{w}$, $\eta_\text{c} H m_\text{c} = E_\text{e}$ (as in the solution's Given/Formula rows); s7 c $c_\text{v}$ (as the English solution); s2 $v = cz$ for small $z$; s3 $eU = hf - W$, intercept $-W/e$, $hf_0 = W$; s5 background first, slope $-\lambda$; s8 unrounded $\mu$, $\dot{H}_\text{max} = H_\text{max}/t$; s9 $d/v = 1/H_0$.
-2. Every stated number recomputed in one script with the task data and the answers (for example $1.873\,\text{pm}$, $656.5\,\text{nm}$, $1.342 \cdot 10^{20}\,\text{1/s}$, $9.4\,\text{kg}$, $23.6\,\text{cm}$, $1.36 \cdot 10^{10}\,\text{a}$ as answers, none stated in a hint): $30.1 \cdot 3.156 \cdot 10^{7}\,\text{s}$, $200\,\text{MeV} = 2.00 \cdot 10^{8}\,\text{eV}$, $4300 \cdot 10^{6}\,\text{J/s}$, $235 \cdot 1.661 \cdot 10^{-27}\,\text{kg}$, $30/3.8$ half-lives, background $5$ vs $398$ and $104$, $\Delta T = 100 - 20$, $1.5\,\text{h} \cdot 220$, $1.0\,\text{mSv} = 1000\,\mu\text{Sv}$, $1\,\text{Mpc} = 3.086 \cdot 10^{19}\,\text{km}$, $590\,\text{nm}$ below the threshold frequency. All match.
-3. No hint gives a part's final answer; word-part hints guide without dictating the conclusion. LaTeX and decimal point throughout.
+1. s4 b, new sentence: "The mean life of radon is about 5.5 days, so decay removes only a little of it; most radon leaves with the exchange of air."
+   - I recomputed τ = T½/ln 2 = 3.8 d/0.693 = 5.48 d ≈ 5.5 d. With the true value of 3.82 d, τ = 5.51 d.
+   - Decay rate: λ = 0.0076 1/h. A typical dwelling exchanges about 0.5 of its air per hour, so air exchange removes about 65 times as much radon as decay does. The new mechanism is correct.
+   - It replaces the old statement that, with the windows shut, "as much radon decays as comes in". That statement was wrong: decay is not the main sink.
+   - The causal chain is right. With the windows shut, inflow stays the same and outflow by air exchange drops, so the steady-state concentration rises. Ventilation, sealing the cracks and a radon extraction fan are the right remedies.
+2. Consistency with the rubric: the s4 b conclusion criterion ("as much new radon comes in as before but less of it leaves, so the concentration increases") now matches the solution. Hints h1–h3 and the common mistakes do not contradict it either.
+3. s4 numbers recomputed:
+   - 30/3.8 = 7.89 half-lives
+   - (1/2)^7.89 = 0.0042, that is 0.4 %
+   - 450/300 = 1.5
+   - the Ra-226 half-life of about 1600 a is correct
+4. s4 a and c are unchanged and still correct: the inhaled alpha-emitting progeny with w_R = 20, and a 60 keV photon cannot activate nuclei (MeV binding energies).
+5. Everything else is unchanged from the round-1 full review, whose recomputation, figure checks, points total (136), choice keys, rubrics and scope checks stand. No guardrail breach.

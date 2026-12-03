@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a661cc1d34f1b0b1
+CONTENT-HASH: 6f64a2b8155bf2e9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- data-fi: kehote kertoo karkausvuoden ja 8784 h; 20,2·10^9 kWh : 8784 h = 2 299 636 kW = 2,30 GW, vastaa vastausta 2,3 (toleranssi 0,02), vihjeitä, ratkaisua ja arviota (8800 h antaa 2,3).
-- Teoriateksti (lesson.md:153) kertoo jo, että tavallisessa vuodessa on 8760 h ja karkausvuodessa 8784 h ja että esimerkit käyttävät 8760 h, joten muutos ei ole ristiriidassa.
-- Virhearvot 2300 ja 0,0023 vastaavat edelleen todellisia virheitä (MW/GW, TWh-muunnos).
-- Muut tehtävät (virheenetsintä, siirto) käyttävät 8760 h ja sanovat sen kehotteessa; ne eivät muutu.
-- Ratkaisu perustelee merkitsevät numerot (8784 h on tarkka luku).
-- Delta only (data-fi answer 2.31 to 2.30 GW, leap-year hours); earlier Polish items stand unchanged.
+- Delta only: inquiry.json check titles 4 and 5 renamed "4. Laskutehtävä" and "5. Selitä ja vertaile" (lines 348, 370).
+- The numbering now continues the three earlier checks (1. Käsite, 2. Nimellisteho ja tuotanto, 3. Ominaisuudet eivät sulje toisiaan pois) with no repeated or missing number; the task text, answer 8,8 GWh (1,0 MW · 8760 h) and criteria are unchanged.
+- Titles are short plain Finnish; NOTES.md section 12 (same physics, physics terms kept, no step dropped) is met, since only the number label changed.

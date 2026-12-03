@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: bf9d8cb844f7a5a2
-SCOPE: delta simulation,teacher-figure,tests-weakened from 84f5be0ad7226b0f base b3ee786
+CONTENT-HASH: 8cff4b0d75d2b449
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim 390 px — the colour note (violet alpha, blue beta, orange gamma, grey background) was removed from under the simulation (UI rule: less interface text). The particles are still drawn in those colours but only the theory figures name them. Check that the particle colours match the legend in fig 3/6 (alpha violet, beta blue, gamma orange), or put the names in the closed Käyttöohje box.
-- [Minor] sim 390 px — the Lähde and Este selects and the slider sit at different heights and left edges in the two-column control grid (the Lähde label is above its select, Este is to the left). Align the rows in the shared component.
-- [Minor] sim readout — "N = –" ("Valmis mittaus: $N = -$ pulssia") reads like a minus sign before any measurement. Show "ei vielä" or leave the value out.
+- [Minor] lesson.md Pysähdy ja mieti (ionisaatio), answer — "4761,9" is followed by "noin $4{,}7 \cdot 10^{3}$", which rounds down to two figures as the "at most" rule requires; readable. For science: confirm that rounding the "at most" value to two figures (4,7·10³ rather than 4761) is intended.
+- [Minor] exit ticket question 2 — two unrelated questions in one item; consider a line break between the answers (unchanged from the earlier report).
+- [Minor] sim 390 px — the earlier polish items (select alignment, "N = –" readout) are unchanged and still open.
 
 ## Checked
-- fy8-12-top-390, sim-390, sim-1280, fig-5-390, contact-1 (figs 1–6, 9, example part, Pohdinta). Delta covered the simulation note removal and the four teacher-approved pictures (hero, gm, jaljet, lapaisy), which are unchanged in layout and legible. The lesson.md diff is figure-body only (approved).
+- fy8-12-theory-1280-1: the changed paragraph "Ionisaatio siirtää säteilyn energiaa aineeseen". It reads fluently with the new sentence about the slowest electrons and internal energy. $W \approx 34\,\text{eV}$ and the display formula $n_\text{i} = E/W$ render correctly. The Pysähdy ja mieti box, the energy-scale figure and the track figure beside it show no clipping or overlap.
+- Delta covered: the Pysähdy ja mieti answer (a text change inside the closed "Vastaus" box) and the rewritten paragraph. The capture shows the "Vastaus" box closed, so the changed answer text was judged from the source diff only. Every number carries its unit as LaTeX with a thin space and a decimal comma. The figures are unchanged (teacher-approved).
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

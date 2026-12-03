@@ -2534,7 +2534,17 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 .koetila button:focus-visible,.kt-bar button:focus-visible{outline:3px solid var(--accent-deep);outline-offset:2px}
 .kt-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;padding:.55rem max(1rem,env(safe-area-inset-left));padding-bottom:max(.55rem,env(safe-area-inset-bottom));background:var(--surface);border-top:2px solid var(--accent-deep)}
 .kt-time{margin-right:auto;font:700 1.15rem var(--sans);font-variant-numeric:tabular-nums}
-.kt-on body{padding-bottom:5.5rem}
+.kt-on body{padding-bottom:calc(var(--kt-h,5.5rem) + 1rem)}
+/* 40.5: while the exam runs the breadcrumb and the Kuuntele bar are out of the way; the task numbers sit in the bottom bar (a phone: their own row above
+   the clock, scrolling sideways; from 700 px beside the clock) */
+.kt-on .crumbs,.kt-on .toc-tools,.kt-on .ra-ui{display:none!important}
+.kt-nums{order:-1;flex:1 1 100%;display:flex;gap:.4rem;overflow-x:auto;padding:.15rem .15rem .25rem;scrollbar-width:thin}
+.kt-n{flex:none;min-width:40px;min-height:40px;display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--ink-2);border-radius:999px;color:var(--ink);font:700 var(--fs-ui) var(--sans);font-variant-numeric:tabular-nums;text-decoration:none}
+.kt-n.is-answered{background:var(--accent-deep);border-color:var(--accent-deep);color:#fff}
+.kt-n[aria-current]{outline:3px solid var(--accent-deep);outline-offset:2px}
+.kt-n:focus-visible{outline:3px solid var(--accent-deep);outline-offset:2px}
+.kt-pause{display:inline-flex;align-items:center;justify-content:center;min-width:44px;padding:0}
+@media (min-width:700px){.kt-nums{order:0;flex:1 1 auto;margin:0 .4rem}.kt-time{margin-right:0}}
 .kt-nostore{margin:1rem 0}
 .kt-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.3rem 0 .8rem}
 .kt-current{outline:2px solid var(--accent-deep);outline-offset:3px}

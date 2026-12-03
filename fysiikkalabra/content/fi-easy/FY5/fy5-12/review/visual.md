@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 35eba6679b24fc5b
+CONTENT-HASH: ae10ece71036be27
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 — the checkbox sits on its own row above its label "Näytä solmuviivat", so the control and label look detached — put the label beside the box (shared component).
 
 ## Checked
-- sim-390 and sim-1280: the button now reads "Tauko" (a clear label, and the toggle to "Käynnistä" is consistent). The removed note under the simulation leaves no gap; readout, controls and closed boxes are intact with no clipping.
-- fig-1-390, fig-2-390, fig-3-390, fig-4-390 and intro-1280 (the new pictures): legible, nothing clipped, labels in LaTeX, and the opening illustration matches the Miksi question.
-- Not opened: fig-5 (not in the diff) and the exercises (unchanged). The lesson.md change is teacher-approved text; layout was checked through the captures above.
+- Delta: only inquiry.json changed (a pending line "Teoriasta" and a model answer with "noin $4{,}0\,\text{cm}$"). Both are wording only.
+- fy5-12-stage-ennusta-390-1: the Ennusta stage layout is intact, with no clipping and maths rendering correctly.
+- fy5-12-stage-tutki-390-3: the Johtopäätös task shows $\tfrac{\Delta s}{\lambda}$ correctly. The model answer is locked, so the changed model text is not visible in the capture.
+- The model answer's source has every number with its unit in LaTeX. The "noin" is plain text outside the formula, which is acceptable. The Finnish reads naturally.
+- Not opened: figures and exercises (unchanged, not in the diff).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

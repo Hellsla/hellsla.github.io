@@ -28,7 +28,7 @@
         {
           "text": "$20\\,{}^\\circ\\text{C}$",
           "correct": true,
-          "feedback": "Correct: $$\\begin{aligned} \\Delta T &= 14\\,{}^\\circ\\text{C} - (-6\\,{}^\\circ\\text{C}) \\\\ &= 20\\,{}^\\circ\\text{C} \\end{aligned}$$. The zero of the Celsius scale is the freezing point of water. The morning reading is below zero, so the rise is first $6$ degrees up to zero and then $14$ degrees from zero to the afternoon reading."
+          "feedback": "Correct: $$\\begin{aligned} \\Delta T &= 14\\,{}^\\circ\\text{C} - (-6\\,{}^\\circ\\text{C}) \\\\ &= 20\\,\\text{K} \\end{aligned}$$. The zero of the Celsius scale is the freezing point of water. The morning reading is below zero, so the rise is first $6$ degrees up to zero and then $14$ degrees from zero to the afternoon reading."
         },
         {
           "text": "$8\\,{}^\\circ\\text{C}$",

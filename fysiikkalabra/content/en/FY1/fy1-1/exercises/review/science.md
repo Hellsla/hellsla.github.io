@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b9c63226fe777121
+CONTENT-HASH: 1b97c23add0385c7
 
 ## Blocking
 - none
@@ -8,9 +8,11 @@ CONTENT-HASH: b9c63226fe777121
 - none
 
 ## Checked
-- Delta (work queue 8g): only the Formula steps of solutions.md changed (aligned blocks from the basic equation); every other changed line in the diff is a paragraph split or spacing, no number, sign or unit changed.
-- Each new Formula block checked line by line: every equality and rearrangement is algebraically valid and leads to the formula the unchanged Substitution uses.
-- Script comparison with the Finnish Kaava steps (which passed science review): same number of aligned rows, inequalities and numerals in every solution.
-- answers.py and exercises.json values not in the diff; answers, units and tolerances unchanged from the passed version.
-- Hash recomputed at start and end with --exercises --lang en: unchanged.
-- fy1-1-L1-09 feedback in exercises.json: spacing before \approx only.
+- Delta: only solutions.md:192 changed: the uncertainty of reading is now "half of the reading precision 0.5 mm, here about 0.25 mm" (was "half of the smallest reading interval").
+- The task text (exercises.json:276) and the solution's Given (solutions.md:180) both state that the ruler is read to half a millimetre, so the reading precision 0.5 mm is given data, and half of it is 0.25 mm. The number is the same as before; only the wording changed.
+- The wording keeps "in a simple case" (the guardrail on reading a scale). Line 194 still says that this is only the reading's share of the uncertainty. Measuring to half a scale division, then taking half of that reading step, is a fair estimate when the task states the reading precision (C, not a finding).
+- Line 190 still names the scale division 1 mm separately, so scale division and reading precision stay distinct terms.
+- Recomputed: 0.25 mm / 300 = 0.00083 mm ≈ 0.001 mm per sheet, as on line 194.
+- Agrees with the Finnish solutions.md:182 ("puoleksi lukematarkkuudesta 0,5 mm, eli noin 0,25 mm").
+- No answer, unit, tolerance or answers.py line is in the diff.
+- Hash with --exercises --lang en at start and end: 1b97c23add0385c7, same as the packet.
