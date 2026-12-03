@@ -1,18 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: a06061f1b4a8852f
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,typography,wording from 04d9947faaf13eb6 base 64d4935
+CONTENT-HASH: 9dfcbc5a530600c3
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md (L2, $\lambda_\text{max}$) — the block goes from $\lambda_\text{max} = \tfrac{c}{f_\text{min}}$ straight to $\tfrac{hc}{\Delta E_\text{min}}$. Add the row $f_\text{min} = \tfrac{\Delta E_\text{min}}{h}$.
-- exercises/solutions.md (L3-03) — $E_2$ means the second photon's energy here, but in the rest of the chapter $E_2$ is an energy level. A name like $E_\text{f,2}$ avoids the clash.
 
 ## Checked
-- Hash a06061f1b4a8852f at the start and the end. `git diff 64d4935`: solutions.md has new Kaava blocks and split paragraphs. exercises.json only drops ", esimerkkiaineisto" from five table captions. answers.py is unchanged.
-- The captions without the provenance word follow the house rule. The tables are still clearly a task's data: the Hg and H lines are real values, and the model atom is named as a model.
-- The derivations are right: $hf = \Delta E$ with $c = f\lambda$ gives $\lambda = \tfrac{hc}{\Delta E}$; ionisation from level 2 gives $hf = 0 - E_2$; absorption gives $E_\text{y} = E_2 + \tfrac{hc}{\lambda}$.
-- Fluorescence: $p = \tfrac{Q}{E_\text{abs}} = 1 - \tfrac{E_\text{fl}}{E_\text{abs}} = 1 - \tfrac{\lambda_\text{abs}}{\lambda_\text{fl}}$ is right.
-- Violet and green lines from the same upper level: $E_\text{viol} - E_\text{vihr} = E_\text{a,vihr} - E_\text{a,viol}$ follows from the two emission equations.
-- The six-line task: $E_1 = E_3 - (E_3 - E_1)$ and $\lambda_6 = \tfrac{hc}{E_1} = 1127\,\text{nm}$ are unchanged.
-- The split paragraphs keep every claim and number.
+- Delta only: L1-01 (replaced), L3-02 (turned into a reasoning task) and the matching answers.py lines. The hash was 9dfcbc5a530600c3 at both the start and the end.
+- I recomputed both tasks in one script with my own formulas (scratchpad rc.py), side by side with answers.py:
+  - L1-01: 4,50·10⁻¹⁹ J / 1,602·10⁻¹⁹ J/eV = 2,8090 eV, rounded to 2,81 eV. answers.py also gives 2,808989.
+  - Three significant figures, as in 4,50·10⁻¹⁹ J, is the right rounding. Tolerance 0,02 is fine.
+- L1-01 physics: ΔE = E_fotoni follows from energy conservation in emission. The reasonableness check is a real one (4,5/1,6 ≈ 2,8). The claim "näkyvää valoa" is right, since the photon is at 441 nm.
+- L3-02 numbers:
+  - E = hc/λ = 0,08267 eV, and 1240/15 000 = 0,0827 eV (82,7 meV).
+  - This lies inside the given 0,08–0,5 eV.
+  - 1,7/0,5 = 3,4, which supports "yli kolme kertaa".
+  - 1,7/0,083 ≈ 20,6 and 15 000/730 ≈ 20,5, so the ratio check is consistent.
+- L3-02 physics:
+  - Absorption needs an exact match with a state difference, as the lesson teaches.
+  - That visible photons match no vibrational gap is a fair simplification (C): CO₂ has no electronic absorption in the visible either.
+  - The task gives every datum the model answer uses.
+- L3-02 form: it is a text task with unit "" and tolerance 0,02, the same pattern as L1-07 and the set's other written tasks. answers.py rightly gives no number.
+- The notation (ΔE, E_y, E_a, hc/λ) is the same as in the brief's Kaava section. There is no later-course physics.

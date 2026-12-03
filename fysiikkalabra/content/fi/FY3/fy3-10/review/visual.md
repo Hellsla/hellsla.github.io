@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c0d1896aa5c3019c
+CONTENT-HASH: f99681c7f858e5ae
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md Pysähdy (helium) — "$n = m/M$" and "$8{,}0\,\text{g}/4{,}00\,\text{g/mol}$" use slashes; a colon between the values is the house notation for a written division.
 
 ## Checked
-batch delta review: three new Pysähdy ja mieti blocks (moolimäärä, helium/ilma, $p \propto NT/V$) read from the source; box layout verified in shared captures (fy3-1 390/1280, fy3-12, fy3-15); figures unchanged.
+- Delta: only the check-1 feedback wording in inquiry.json changed (two choices); read from the diff. Figures and pictures unchanged (teacher-approved).
+- Opened fy3-10-open-ennusta-1280 and (fi) fy3-10-stage-ennusta-390 to confirm the surrounding inquiry card layout survived (no clipping, options as whole rows). The feedback text itself only appears after answering and is not in a capture, so it was judged from source: no numbers or symbols, fluent, ends on the cause (more particles hit each unit of wall area per second), one voice, terms consistent with the glossary.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -49,7 +49,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Prediction 1: the lines to level 2",
-      "prompt": "The energy of the electron shell of an atom can have only certain values. These states are called energy states or energy levels, and the lowest of them is the ground state. In hot hydrogen gas the atoms move to level $n = 2$ from the higher levels $n = 3$, $4$, $5$ and $6$, and every transition emits a photon. How do the wavelengths of the photons change as the starting level is higher and higher?",
+      "prompt": "The energy of the electron shell of an atom can have only certain values. These states are called energy states or energy levels, and the lowest of them is the ground state. In hot hydrogen gas the atoms move to level $n = 2$ from the higher levels $n = 3$, $4$, $5$ and $6$, and every transition emits a photon. The energy of state $n$ is $E_n = -\\tfrac{13.6\\,\\text{eV}}{n^2}$. How do the wavelengths of the photons change as the starting level is higher and higher?",
       "justify": true,
       "reveal": {
         "after": "koe-1",
@@ -80,7 +80,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Prediction 2: cold hydrogen gas",
-      "prompt": "In hydrogen gas at room temperature almost all atoms are in the ground state $n = 1$. White light that also contains ultraviolet is passed through such a gas. Where are the dark lines of the absorption spectrum?",
+      "prompt": "In hydrogen gas at room temperature almost all atoms are in the ground state $n = 1$. White light that also contains ultraviolet is passed through such a gas. The energy difference between the ground state $n = 1$ and the next state $n = 2$ is $10.2\\,\\text{eV}$, and the energy of a photon of visible light is $1.7$–$3.3\\,\\text{eV}$. Where are the dark lines of the absorption spectrum?",
       "justify": true,
       "reveal": {
         "after": "koe-2",

@@ -102,16 +102,16 @@ t7c = m7 * c7 * (100.0 - 20.0) / P7                 # s to reach 100 °C
 out.update({"fy9-lampo-s7-a": round(rate7, 3), "fy9-lampo-s7-b": round(c7, 1), "fy9-lampo-s7-b-diff": round(100 * (c7 / c_al - 1), 2),
             "fy9-lampo-s7-c": round(t7c, 1), "fy9-lampo-s7-c-Q": m7 * c7 * 80.0, "fy9-lampo-s7-c-al": round(m7 * c_al * 80.0 / P7, 1)})
 
-# s8: heating 0,60 kg of ice (fy3-7/melting-curve; values read from the graph): (0 kJ; -16 °C), (20 kJ; 0 °C), (220 kJ; 0 °C)
-m8 = 0.60
-Q1_8, Q2_8, dT8 = 20e3, 220e3, 16.0
-c8 = Q1_8 / (m8 * dT8)                              # J/(kg K)
-s8 = (Q2_8 - Q1_8) / m8                             # J/kg
-c_w8 = 4182.0                                       # MAFY: water, J/(kg K)
-Q_w8 = c_w8 * m8 * 20.0
-Q8c = Q2_8 + Q_w8
-m_melt8 = (120e3 - Q1_8) / s8                       # kg melted at 120 kJ
-out.update({"fy9-lampo-s8-a": round(c8, 1), "fy9-lampo-s8-b": round(s8 / 1000, 1), "fy9-lampo-s8-c": round(Q8c / 1000, 1),
-            "fy9-lampo-s8-c-Qw": round(Q_w8 / 1000, 1), "fy9-lampo-s8-d": round(m_melt8, 3), "fy9-lampo-s8-d-wrong": round(120e3 / s8, 3)})
+# s8: ice dropped into water in an insulated vessel (example data): does all the ice melt?
+m_w8, T_w8, m_i8, T_i8 = 0.200, 24.0, 0.150, -12.0
+Q1_8 = c_i * m_i8 * (0.0 - T_i8)                    # J: warming the ice to 0 °C
+Q2_8 = s_i * m_i8                                   # J: melting all of it
+Qa8 = Q1_8 + Q2_8
+Qv8 = c_w * m_w8 * (T_w8 - 0.0)                     # J: the most the water can give while cooling to 0 °C
+ms8 = (Qv8 - Q1_8) / s_i                            # kg melted (Qv8 < Qa8, so the final state is 0 °C with ice left)
+left8 = m_i8 - ms8
+out.update({"fy9-lampo-s8-a": round(Qa8 / 1000, 2), "fy9-lampo-s8-a-Q1": round(Q1_8 / 1000, 2), "fy9-lampo-s8-a-Q2": round(Q2_8 / 1000, 2),
+            "fy9-lampo-s8-b": round(Qv8 / 1000, 2), "fy9-lampo-s8-c-ok": Qv8 < Qa8 and Qv8 > Q1_8,
+            "fy9-lampo-s8-d": round(left8, 4), "fy9-lampo-s8-d-ms": round(ms8, 4), "fy9-lampo-s8-d-wrong": round(m_i8 - Qv8 / s_i, 4)})
 
 print(json.dumps(out))

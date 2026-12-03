@@ -300,16 +300,16 @@
     {
       "id": "fy2-1-L3-01",
       "level": 3,
-      "text": "The energies of a skateboarder are measured at three points in a half-pipe.\n\nAt point A the skateboarder is at rest and her potential energy is $900\\,\\text{J}$. At point B the potential energy is $400\\,\\text{J}$ and the kinetic energy $480\\,\\text{J}$. At point C the potential energy is zero and the kinetic energy $750\\,\\text{J}$. Friction keeps changing mechanical energy into thermal energy.\n\nHow much energy is changed into thermal energy between points B and C?",
-      "answer": 130,
+      "text": "A sledge slides from rest from the top A of a hill to the bottom C through two slope sections of equal length (A–B and B–C). Point B is exactly halfway in height, and the zero level is at the bottom. On each section friction changes the same amount of mechanical energy into thermal energy.\n\nAt the top A the potential energy of the sledge and the child is $2.4\\,\\text{kJ}$. At the bottom C their kinetic energy is $1.8\\,\\text{kJ}$.\n\nWhat is the kinetic energy at point B? Give the answer in joules.",
+      "answer": 900,
       "unit": "J",
       "tolerance": 0.02
     },
     {
       "id": "fy2-1-L3-02",
       "level": 3,
-      "text": "A rubber ball is dropped on the floor. The mechanical energy of the ball is $5.00\\,\\text{J}$ when dropped, $4.00\\,\\text{J}$ after the first bounce and $3.20\\,\\text{J}$ after the second bounce. How much more energy is changed into thermal energy in the first bounce than in the second?",
-      "answer": 0.2,
+      "text": "A rubber ball is dropped on the floor, and its mechanical energy is $5.00\\,\\text{J}$ when dropped. Measurements show that in every bounce a fifth of the ball's mechanical energy at that moment changes into thermal energy. The bounces are high enough while the mechanical energy is at least $2.00\\,\\text{J}$.\n\nAfter the first bounce the energy is $4.00\\,\\text{J}$. Predict after which bounce the energy is below $2.00\\,\\text{J}$ for the first time. How much energy has changed into thermal energy by then? Use the law of conservation of energy to justify why this amount is the difference between the initial energy of the ball and its remaining energy.",
+      "answer": 3.36,
       "unit": "J",
       "tolerance": 0.02
     },
@@ -324,7 +324,7 @@
     {
       "id": "fy2-1-L3-04",
       "level": 3,
-      "text": "The table gives the total yearly energy consumption of an imaginary country by source (rounded example figures, not the statistics of a real country). The country has $5.5 \\cdot 10^{6}$ inhabitants. Oil, coal and natural gas are fossil fuels.\n\na) Calculate the share of fossil fuels in the total consumption as a percentage.\n\nb) Calculate the total consumption per inhabitant in gigajoules; $1\\,\\text{PJ} = 10^{15}\\,\\text{J}$ and $1\\,\\text{GJ} = 10^{9}\\,\\text{J}$.\n\nc) The country wants to bring the share of fossil fuels below a third of the total consumption by replacing part of the fossil energy with hydro and wind power. The total consumption stays the same. At least how many petajoules of fossil energy must be replaced? Justify with a calculation and use the law of conservation of energy to explain why the total consumption can stay the same.",
+      "text": "The table gives the total yearly energy consumption of an imaginary country by source (rounded example figures, not the statistics of a real country). The country has $5.5 \\cdot 10^{6}$ inhabitants. Oil, coal and natural gas are fossil fuels.\n\na) Calculate the share of fossil fuels in the total consumption as a percentage.\n\nb) Calculate the total consumption per inhabitant in gigajoules; $1\\,\\text{PJ} = 10^{15}\\,\\text{J}$ and $1\\,\\text{GJ} = 10^{9}\\,\\text{J}$.\n\nc) Assume that the total consumption of the country stays the same. The country wants to bring the share of fossil fuels below a third of the total consumption by replacing part of the fossil energy with hydro and wind power. At least how many petajoules of fossil energy must be replaced? Justify with a calculation and use the law of conservation of energy to tell where the replaced energy must come from and how much hydro and wind power must produce at least.",
       "kind": [
         "data",
         "reasoning"

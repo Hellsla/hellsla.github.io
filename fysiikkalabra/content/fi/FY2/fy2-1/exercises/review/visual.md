@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 488edba2bc8932a7
-SCOPE: delta numbers,wording from 2c00ef9907576d3e base 3076572c597d
+CONTENT-HASH: 60c7a58f80cc818c
 
 ## Blocking
 - none
@@ -9,9 +8,10 @@ SCOPE: delta numbers,wording from 2c00ef9907576d3e base 3076572c597d
 - none
 
 ## Checked
-- Delta only: solutions.md Kaava lines rewritten to start from $E_\text{alussa} = E_\text{lopussa}$ or the defining relation (H = E/m, osuus).
-- fy2-1-open-exercises-1280-1.png (1-2), -5.png (1-5 end, 1-6), L2-1280-1.png (1-12), L2-1280-6.png (LED/hehku with display block, 1-18 start), L3-1280-2.png (1-19 end, 1-20): new Kaava rows render in KaTeX, "eli ... joten" runs read fluently, display blocks sit between the words, units upright with thin space, no clipping, spacing as the other rows.
-- Not re-opened: unchanged parts of the set (passed earlier).
+- Delta only (solutions.md: 1-19 Vastaus/Answer as $9{,}0 \cdot 10^{2}\,\text{J}$, 1-20 Periaate/Principle wording, 1-21 c) sentence "over / yli 70 PJ"), captures at 1280 px with every solution open: fy2-1-open-exercises-L3-1280-1.png, -2.png, -3.png, -8.png
+- 1-19: the answer box and the Vastaus line now read E_k,B = 9.0 · 10^2 J, superscript legible, units upright with thin space, consistent with the significant-figure sentence; chain 2400 J - 1200 J - 300 J = 900 J stays as the intermediate step; Järkevyys still shows 900 J, which is fine.
+- 1-20: the new "0.80 times (decreases by a fifth)" wording renders cleanly, no clipping, rows aligned.
+- Layout around the changes survived; no overflow or clipped formulas.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -102,16 +102,21 @@ The readings vary slightly because of random error, so the error is estimated as
 **Reasonableness:** The results of instrument B fit in an interval $0.04\,\text{cm}$ wide and the results of instrument A in one $0.4\,\text{cm}$ wide, that is, ten times wider. Good repeatability still does not tell whether the mean of instrument B is accurate.
 
 ## fy1-3-L3-01
-**Given:** starting delay $\tau_1 = 0.18\,\text{s}$ (the stopwatch starts too late), stopping delay $\tau_2 = 0.12\,\text{s}$ (the stopwatch stops too late)
-**Find:** the systematic error $\Delta t_\text{sys}$ = reading − true time, with its sign, in the unit $\text{s}$
-**Principle:** The delays are the same in every measurement, so they are systematic. A stopwatch that starts late lags behind and the reading is too short, and a stopwatch that stops late shows too much. So the delays act in opposite directions.
-**Formula:** $$\begin{aligned} t_\text{reading} &= t_\text{true} - \tau_1 + \tau_2 \\ \Delta t_\text{sys} &= t_\text{reading} - t_\text{true} \\ &= \tau_2 - \tau_1 \end{aligned}$$
-**Conversions:** Both delays are in seconds, so no conversions are needed.
-**Substitution:** $\Delta t_\text{sys} = 0.12\,\text{s} - 0.18\,\text{s} = -0.06\,\text{s}$
-**Answer:** $-0.06\,\text{s}$, two decimal places like the delays. The minus sign tells that the reading is too short.
-**Reasonableness:** The starting delay is larger than the stopping delay, so the reading comes out short, and the sign is negative. The delays cancel each other for the most part: the error is only a third of the starting delay.
+**Given:** starting delay $\tau_1 = 0.18\,\text{s}$ (the stopwatch starts too late), stopping delay $\tau_2 = 0.12\,\text{s}$ (the stopwatch stops too late), reading $t_\text{reading} = 3.44\,\text{s}$
 
-If the reading were $3.44\,\text{s}$, the true time would be $3.50\,\text{s}$.
+**Find:** the share of the systematic error $\Delta t_\text{sys}$ (reading − true time) in the true time, $\varepsilon_\text{sys}$ as a percentage, with its sign
+
+**Principle:** The delays are the same in every measurement, so they are systematic. A stopwatch that starts late lags behind and the reading is too short, and a stopwatch that stops late shows too much. So the delays act in opposite directions. The true time is obtained by subtracting the error from the reading, and the relative share is compared with the true time.
+
+**Formula:** $$\begin{aligned} t_\text{reading} &= t_\text{true} - \tau_1 + \tau_2 \\ \Delta t_\text{sys} &= t_\text{reading} - t_\text{true} = \tau_2 - \tau_1 \\ t_\text{true} &= t_\text{reading} - \Delta t_\text{sys} \\ \varepsilon_\text{sys} &= \dfrac{\Delta t_\text{sys}}{t_\text{true}} \cdot 100\,\% \end{aligned}$$
+
+**Conversions:** All times are in seconds, so no conversions are needed.
+
+**Substitution:** $\Delta t_\text{sys} = 0.12\,\text{s} - 0.18\,\text{s} = -0.06\,\text{s}$, so $t_\text{true} = 3.44\,\text{s} - (-0.06\,\text{s}) = 3.50\,\text{s}$ and $\varepsilon_\text{sys} = \dfrac{-0.06\,\text{s}}{3.50\,\text{s}} \cdot 100\,\% = -1.714\,\%$
+
+**Answer:** $-2\,\%$, because the difference of the delays, $-0.06\,\text{s}$, has only one significant figure, and the relative share cannot be more precise than that. Two figures, $-1.7\,\%$, is also accepted. The minus sign tells that the reading is too short.
+
+**Reasonableness:** The starting delay is larger than the stopping delay, so the reading comes out short, and the sign is negative. The delays cancel each other for the most part: the error is only a third of the starting delay. Check: the true time $3.50\,\text{s}$ gives, after the delays, the reading $3.44\,\text{s}$, and $0.06\,\text{s} : 3.5\,\text{s} \approx 0.017$.
 
 ## fy1-3-L3-02
 **Given:** the number of sheets $n = 250$, the smallest scale division $d = 1.0\,\text{mm}$
@@ -124,16 +129,21 @@ If the reading were $3.44\,\text{s}$, the true time would be $3.50\,\text{s}$.
 **Reasonableness:** The thickness of ordinary copy paper is about $0.1\,\text{mm} = 100\,\mu\text{m}$, so the relative uncertainty is about $2\,\%$. Measuring one sheet directly with a ruler would give an uncertainty of $0.5\,\text{mm}$, that is, about $500\,\%$ of its thickness, so measuring the stack reduces the relative uncertainty to a 250th.
 
 ## fy1-3-L3-03
-**Given:** true value $x_\text{true} = 8.00\,\text{cm}$; readings $8.04$, $8.07$, $8.05$, $8.09$ and $8.05\,\text{cm}$; $n = 5$
-**Find:** the estimate of the systematic error $\Delta x_\text{sys}$ in the unit $\text{cm}$
-**Principle:** The readings are close together but all clearly above the true value. The mean reduces random error, so its difference from the true value describes the systematic error that remains.
-**Formula:** $$\begin{aligned} \bar{x} &= \dfrac{x_1 + \dots + x_5}{5} \\ \Delta x_\text{sys} &= \bar{x} - x_\text{true} \end{aligned}$$
-**Conversions:** All lengths are in centimetres, so no conversions are needed.
-**Substitution:** The sum is $$\begin{aligned} &8.04\,\text{cm} + 8.07\,\text{cm} + 8.05\,\text{cm} \\ &+ 8.09\,\text{cm} + 8.05\,\text{cm} \\ &= 40.30\,\text{cm} \end{aligned}$$, so $\bar{x} = \dfrac{40.30\,\text{cm}}{5} = 8.06\,\text{cm}$ and $\Delta x_\text{sys} = 8.06\,\text{cm} - 8.00\,\text{cm} = 0.06\,\text{cm}$
-**Answer:** $0.06\,\text{cm}$, one significant figure; the difference is to two decimal places.
-**Reasonableness:** The estimate of random error $\dfrac{8.09\,\text{cm} - 8.04\,\text{cm}}{2} = 0.025\,\text{cm} \approx 0.03\,\text{cm}$ is about half of the systematic error. Still, all the readings are above the true value, so they contain a systematic error, for example a wrong zero of the callipers or dirt between their jaws. Its size $0.6\,\text{mm}$ is plausible for vernier callipers.
+**Given:** true value $x_\text{true} = 8.00\,\text{cm}$; readings $8.04\,\text{cm}$, $8.07\,\text{cm}$, $80.5\,\text{mm}$, $0.0809\,\text{m}$ and $8.05\,\text{cm}$; $n = 5$
 
-If $0.06\,\text{cm}$ is subtracted from all the readings, they are $7.98\,\text{cm}$–$8.03\,\text{cm}$, that is, close to the true value.
+**Find:** a) the estimate of the systematic error $\Delta x_\text{sys}$ in the unit $\text{cm}$; b) the estimate of random error $\Delta x$ and its comparison with the systematic error
+
+**Principle:** The readings are close together but all above the true value. The mean reduces random error, so its difference from the true value describes the systematic error that remains. Random error is estimated with half of the range, and the error is clear only if it exceeds this scatter.
+
+**Formula:** $$\begin{aligned} \bar{x} &= \dfrac{x_1 + \dots + x_5}{5} \\ \Delta x_\text{sys} &= \bar{x} - x_\text{true} \\ \Delta x &= \dfrac{x_\text{max} - x_\text{min}}{2} \end{aligned}$$
+
+**Conversions:** The readings are converted to centimetres: $80.5\,\text{mm} = 8.05\,\text{cm}$ and $0.0809\,\text{m} = 8.09\,\text{cm}$.
+
+**Substitution:** The sum is $$\begin{aligned} &8.04\,\text{cm} + 8.07\,\text{cm} + 8.05\,\text{cm} \\ &+ 8.09\,\text{cm} + 8.05\,\text{cm} \\ &= 40.30\,\text{cm} \end{aligned}$$, so $\bar{x} = \dfrac{40.30\,\text{cm}}{5} = 8.06\,\text{cm}$ and $\Delta x_\text{sys} = 8.06\,\text{cm} - 8.00\,\text{cm} = 0.06\,\text{cm}$. In part b) $\Delta x = \dfrac{8.09\,\text{cm} - 8.04\,\text{cm}}{2} = 0.025\,\text{cm}$.
+
+**Answer:** a) $0.06\,\text{cm}$, one significant figure; the difference is to two decimal places. b) $\Delta x = 0.025\,\text{cm} \approx 0.03\,\text{cm}$, so the systematic error is about twice the scatter, that is, clearly larger than the scatter.
+
+**Reasonableness:** All the readings are above the true value and the shift is larger than the scatter, so this is not chance but a systematic error, for example a wrong zero of the callipers. Its size $0.6\,\text{mm}$ is plausible for vernier callipers. If $0.06\,\text{cm}$ is subtracted from all the readings, they are $7.98\,\text{cm}$–$8.03\,\text{cm}$, that is, close to the true value.
 
 ## fy1-3-L1-06
 **Find:** which of the situations is a systematic error.
@@ -237,7 +247,7 @@ The cause of the difference is worth looking for, for example in a systematic er
 **Given:** light ball: $14.3\,\text{s}$, $14.1\,\text{s}$, $14.4\,\text{s}$, $14.2\,\text{s}$, $14.5\,\text{s}$; heavy ball: $14.4\,\text{s}$, $14.2\,\text{s}$, $14.5\,\text{s}$, $14.3\,\text{s}$, $14.4\,\text{s}$; uncertainty of the hand-timed measurement $\Delta t = 0.2\,\text{s}$ for each result
 **Find:** which conclusion the data support when the difference of the averages is compared with the uncertainty $\Delta t$
 **Principle:** The difference of two averages is compared with the uncertainty. If the difference is smaller than the uncertainty, a difference cannot be shown by the measurement; this does not, however, prove that the quantities are equal. A result must also not be given more precisely than the uncertainty allows.
-**Model answer:** The averages given by the calculator are $\bar{t}_\text{light} = \dfrac{71.5\,\text{s}}{5} = 14.30\,\text{s}$ and $\bar{t}_\text{heavy} = \dfrac{71.8\,\text{s}}{5} = 14.36\,\text{s}$, so the difference is $14.36\,\text{s} - 14.30\,\text{s} = 0.06\,\text{s}$. This is a third of the uncertainty $0.2\,\text{s}$. The spread within a series is described by the gap between the largest and smallest result: $14.5\,\text{s} - 14.1\,\text{s} = 0.4\,\text{s}$ for the light ball and $14.5\,\text{s} - 14.2\,\text{s} = 0.3\,\text{s}$ for the heavy ball. The spread of each series is more than five times the difference of the averages and the series largely overlap, so the difference can be mere random variation.
+**Model answer:** The averages given by the calculator are $\bar{t}_\text{light} = \dfrac{71.5\,\text{s}}{5} = 14.30\,\text{s}$ and $\bar{t}_\text{heavy} = \dfrac{71.8\,\text{s}}{5} = 14.36\,\text{s}$, so the difference is $14.36\,\text{s} - 14.30\,\text{s} = 0.06\,\text{s}$. This is a third of the uncertainty $0.2\,\text{s}$. The variation within a series is described by the range, the difference between the largest and smallest result: $14.5\,\text{s} - 14.1\,\text{s} = 0.4\,\text{s}$ for the light ball and $14.5\,\text{s} - 14.2\,\text{s} = 0.3\,\text{s}$ for the heavy ball. The range of each series is at least five times the difference of the averages and the series largely overlap, so the difference can be mere random variation.
 
 The correct conclusion is that the data do not show that the mass of the ball affects the swing time. The claim "the heavy ball swings more slowly" goes beyond the data, because it treats a difference within the uncertainty as real.
 
@@ -259,7 +269,7 @@ To detect a difference, more accurate timing would be needed, for example a ligh
 Additionally: the error estimate is $$\begin{aligned} \Delta x &= \tfrac{1.014 - 1.004}{2}\,\text{g/cm}^3 \\ &= 0.005\,\text{g/cm}^3 \end{aligned}$$, so the interval $\bar{x} \pm \Delta x$ is $1.005\ldots1.015\,\text{g/cm}^3$ and does not contain the table value: the measurements probably have a systematic error.
 **Reasonableness:** All measurements are above the table value and the deviation is over one percent, but the density of water is about $1\,\text{g/cm}^3$, so the mean is of the right size and the deviation is small.
 
-## fy1-3-L2-09
+## fy1-3-L3-06
 **Given:** CERN's press release of 23 September 2011 and its updates: a distance of about $730\,\text{km}$ between the source and the detector, measured with an uncertainty of $20\,\text{cm}$; the neutrinos' time of flight measured to better than $10\,\text{ns}$; over $15\,000$ neutrino events.
 
 The speed of light in a vacuum $c = 2.998\cdot10^{8}\,\text{m/s}$ and the deviation $\Delta t = 60\,\text{ns}$.

@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 377023ae1fb31127
+CONTENT-HASH: 0a39ca962c2979e8
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: the three pred-1 option feedbacks (inquiry.json:118, 123, 127) now say "Teoria-osa(ssa)" instead of "Teoriatiivistelmä(ssä)". That matches the stage name "Teoria" in CLAUDE.md "Lesson page" 5. No number, symbol or physical claim changed.
-- The text they point to is there: lesson.md:62 ("Ydinajatus", in the Teoria stage) divides the column's weight ρAhg by A, so the area cancels and leaves ρgh. The water-column figure (lesson.md:64) shows the same thing.
-- pred-1 still has exactly one correct option (Bea: the pressure is the same at equal depth). Both distractor feedbacks still give the right reason: the weight and the area grow or shrink together and cancel.
-- Hash fy3-4 --lang fi-easy was 377023ae1fb31127 at the start and at the end.
-- The rest of the lesson is unchanged since my PASS at 129dcdd5c074199d. The earlier Polish items are still open (not blocking).
+- Delta: the feedback of pred-1's two wrong options (inquiry.json:62, 71) now says "Mallin arvot näyttävät" instead of "Mittauksesi näyttävät". The numbers are simulation values, so the new wording is right and matches the other options and pred-2. No number or physical claim changed.
+- I recomputed the numbers in the changed text: $150{,}05 \approx 150\,\text{kPa}$, $199{,}1\,\text{kPa}$, ratio 1,33 ("noin 1,3-kertainen"), and a rise of $49\,\text{kPa}$ over $5\,\text{m}$. All are correct.
+- pred-1 still has exactly one correct option, and each distractor's feedback gives the right reason.
+- The picture and lesson.md changes are teacher-approved figures (teacher-figure carry).
+- The hash (`--lang fi-easy`) was 0a39ca962c2979e8 at the start and at the end.

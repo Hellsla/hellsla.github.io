@@ -203,7 +203,7 @@ An independent check: if the pressure is proportional to the temperature in kelv
 According to the micro model, at zero pressure the motion of the particles would be so small that no pressure would arise any more. Real gases liquefy before this temperature is reached, so the continuation of the line is only a model and describes a limiting value.
 
 ## Common misconception
-Many people think that the temperature doubles when it rises from $10\,{}^\circ\text{C}$ to $20\,{}^\circ\text{C}$. The physically correct comparison is made in kelvins: from $283\,\text{K}$ to $293\,\text{K}$. The ratio of the temperatures is 293/283 ≈ 1.035, so the increase is about $3.5\,\%$. This is why the average kinetic energy of the particles does not double. Another mistake is to think that $0\,{}^\circ\text{C}$ is the lowest possible temperature. It is only the freezing point of water, and the lowest possible temperature is $0\,\text{K}$.
+Many people think that the temperature doubles when it rises from $10\,{}^\circ\text{C}$ to $20\,{}^\circ\text{C}$. The physically correct comparison is made in kelvins: from $283\,\text{K}$ to $293\,\text{K}$. The ratio of the temperatures is $293/283 \approx 1.035$, so the increase is about $3.5\,\%$. This is why the average kinetic energy of the particles does not double. Another mistake is to think that $0\,{}^\circ\text{C}$ is the lowest possible temperature. It is only the freezing point of water, and the lowest possible temperature is $0\,\text{K}$.
 
 ## Summary
 - A thermodynamic system is a separated part of the world. Its state is described by state variables: temperature, pressure, volume and amount of substance.

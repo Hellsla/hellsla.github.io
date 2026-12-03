@@ -13,7 +13,7 @@ a = {}
 a["fy8-8-L1-01"] = 235 - 92                   # U-235: N = A - Z = 143
 a["fy8-8-L1-02"] = 222 - 4                    # Rn-222 alpha: A' = A - 4 = 218
 a["fy8-8-L1-03"] = 6 + 1                      # C-14 beta-minus: Z' = Z + 1 = 7 (nitrogen)
-a["fy8-8-L1-04"] = lam_pm(59.54)              # Am-241 gamma 59,54 keV: lambda = 20,83 pm
+a["fy8-8-L1-04"] = 7 - 1                      # N-13 beta-plus -> C-13: Z' = Z - 1 = 6, A' = 13
 a["fy8-8-L1-05"] = 18 - (9 - 1)               # F-18 beta-plus: Z' = 8, A' = 18, N' = 10
 a["fy8-8-L1-06"] = "Beeta miinus -hajoaminen, koska ytimessä neutroni muuttuu protoniksi ja elektroni lähtee pois"   # MC: beta-minus gives Z + 1, A unchanged
 a["fy8-8-L1-07"] = (226 - 4) - (88 - 2)       # Ra-226 alpha -> Rn-222: N' = 222 - 86 = 136
@@ -49,5 +49,9 @@ a["fy8-8-L3-05"] = lam_pm(1501.4 - 351.2)     # 1,078 pm
 # L3-06: A = 1332,5 (A -> ground), B = A + 826,1 = 2158,6, C = B + 347,1 = 2505,7 = A + 1173,2; direct C -> ground line
 EC = 1332.5 + 1173.2                          # 2505,7 keV
 a["fy8-8-L3-06"] = lam_pm(EC)                 # 0,4949 pm
+# mistakes (wrong values the tasks answer in feedback; each outside the 2 % tolerance)
+# L1-02: 222 (A unchanged; the hint is the teacher's wording, scripts/test_tarkka.py); L1-05: 9 (parent N), 8 (Z'); L1-07: 138 (parent N), 134 (N - 4)
+# L2-02: 84 (beta only: 83 + 1), 80 (83 - 1 - 2); L2-04: 142 (parent N = 232 - 90), 140 (after alpha: 228 - 88)
+# L3-01: 6 (alpha count), 8 (90 - 82); L3-03: 88 (Y's Z), 89 (wrong direction: 88 + 1)
 # fy8-8-L2-08 is a find-the-error task without a number: row 3, I-131 beta-minus, Z = 52 - 1 = 51 != 53; correct daughter Xe-131 (Z = 54)
 print(json.dumps({i: (round(v, 6) if not isinstance(v, str) else v) for i, v in a.items()}, ensure_ascii=False))

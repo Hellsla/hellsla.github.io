@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7a46917d3f0bf707
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 86db7651c7e4bc48 base 64d4935
+CONTENT-HASH: b6ea210b3a13cc30
 
 ## Blocking
 
 ## Polish
-- solutions.md:~423 (L3-04 Kaava) — the sentence now starts with `eU_k \approx hf`, but the single-LED part still says `eU_k = hf`; use ≈ there too (or "kun $eU_k \approx hf$ otetaan yhtäsuureksi").
+- solutions.md (L3-04 Kaava) — carried from the last round: the single-LED part still says `eU_k = hf` where the lesson says ≈; use ≈ or "kun $eU_k \approx hf$ otetaan yhtäsuureksi".
+- exercises.json (L2-06 c) — "Poikkeama kertoo vain virheen suuruuden" is good; also say in the solution that Salla's small percentage is a coincidence of two errors cancelling, if it is not there already.
 
 ## Checked
-- L2-06 (Salla): the extra ~0,16 V cancels the ~0,1 V gap and overshoots by ~0,06 V. This matches the lesson's ~0,1 V gap and the explanation that Salla's value lands closer by coincidence. The misconception is repaired, since a close result does not prove the reading method.
-- L3-04: ≈ in the first Kaava equation matches the lesson's model wording (eU_k ≈ hf). The slope step h = ek is unchanged.
-- Numbers, answers and tolerances are unchanged. The diff touches only wording.
-- Method: delta; diff read in context. The hash matched at the start and the end.
+- L2-06 diff: the added "Perustele kynnysjännitteen määritelmällä, ei sillä, kumman tulos on lähempänä hyväksyttyä arvoa" and "Poikkeama kertoo vain virheen suuruuden" repair the misconception that a result near the accepted value validates the method. The question stays last and is a single sentence.
+- L1-04 diff: "näkyvän valon punaisen reunan fotonin energia, noin 1,8 eV" is more accurate than "punaisen valon fotonin" (infrared gap below red edge); the step is unchanged and the case is correct.
+- L1-05 diff: the sentence order now states the general rule first and then the chapter's 0,1 V gap; no change in the numbers.
+- L2-02 diff: the answer 520 nm (two figures, computed 516,9 nm) matches the read frequency 5,8·10^14 Hz and says why; the green-region check remains.
+- Numbers, answers and tolerances are unchanged by the diff except the stated rounding in L2-02.
+- Method: delta; diff read in context. Hash matched at the start and end.

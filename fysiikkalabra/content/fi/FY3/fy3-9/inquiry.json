@@ -56,7 +56,7 @@
       "choices": [
         {
           "text": "$100\\,\\text{kPa}$, koska ilmaa ei lisätty eikä poistettu.",
-          "feedback": "Mallin arvoissa paine nousi $25\\,\\text{ml}$:ssa $200\\,000\\,\\text{Pa}$:iin. Ilman määrä pysyi samana, mutta samat hiukkaset ovat nyt puolet pienemmässä tilassa ja osuvat seinämiin kaksi kertaa niin usein."
+          "feedback": "Mallin arvoissa paine nousi $25\\,\\text{ml}$:ssa $200\\,000\\,\\text{Pa}$:iin. Ilman määrä pysyi samana, mutta samat hiukkaset ovat nyt puolet pienemmässä tilassa ja osuvat seinämiin kaksi kertaa niin usein pinta-alaa kohti."
         },
         {
           "text": "$150\\,\\text{kPa}$, koska tilavuus pieneni $50\\,\\%$ ja paine kasvaa $50\\,\\%$.",
@@ -69,7 +69,7 @@
         },
         {
           "text": "$400\\,\\text{kPa}$, koska hiukkaset osuvat seiniin useammin ja myös kovempaa.",
-          "feedback": "Mallin arvoissa paine oli $25\\,\\text{ml}$:ssa $200\\,\\text{kPa}$, ei $400\\,\\text{kPa}$. Lämpötila pysyi samana, joten hiukkasten nopeus ei muuttunut eivätkä ne osu kovempaa; vain osumia tulee kaksi kertaa niin usein."
+          "feedback": "Mallin arvoissa paine oli $25\\,\\text{ml}$:ssa $200\\,\\text{kPa}$, ei $400\\,\\text{kPa}$. Lämpötila pysyi samana, joten hiukkasten nopeus ei muuttunut eivätkä ne osu kovempaa; vain osumia tulee kaksi kertaa niin usein pinta-alaa kohti."
         }
       ]
     },
@@ -405,7 +405,7 @@
           "feedback": "Hiukkasten nopeus riippuu lämpötilasta, ja lämpötila pysyy samana. Nopeus ei siis muutu; muuttuu se, kuinka usein hiukkaset osuvat seinämiin."
         },
         {
-          "text": "Samat hiukkaset osuvat seinämiin kaksi kertaa niin usein, mutta yhtä kovaa kuin ennen.",
+          "text": "Samat hiukkaset osuvat seinämiin kaksi kertaa niin usein pinta-alaa kohti, mutta yhtä kovaa kuin ennen.",
           "correct": true,
           "feedback": "Oikein. Puolet pienemmässä tilassa hiukkasia on tilavuusyksikössä kaksi kertaa niin paljon, joten seinämän pinta-alaa kohti osumia tulee sekunnissa kaksi kertaa niin monta. Nopeus ja osumien voimakkuus pysyvät samoina, koska lämpötila ei muutu."
         },

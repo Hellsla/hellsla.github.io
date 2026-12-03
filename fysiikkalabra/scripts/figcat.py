@@ -4,7 +4,7 @@
                                                     one line per matching figure: id, kind, use, description
   python scripts/figcat.py show <id>                one figure's catalog entry and the source code that draws it
   python scripts/figcat.py list [<COURSE>]          every figure of a course, one line each
-  python scripts/figcat.py build [--check]          write docs/figures/catalog.json (CI: --check, exit 1 if stale)
+  python scripts/figcat.py build                   write docs/figures/catalog.json (generated, git-ignored: CI builds it with --gate; work queue 0h PR 2)
   python scripts/figcat.py build --gate [--out F]   CI: builds twice in two processes, writes no tracked file, exit 1 on a failure or a difference
   (find/show/list use docs/figures/catalog.json as a cache, rebuilt when an input is newer; find --refresh rebuilds at once)
   python scripts/figcat.py render <id> [--lang en]  the SVG of one figure (what the page shows)
@@ -470,9 +470,6 @@ if __name__ == "__main__":
         print(f"figure catalog builds and is deterministic: {len(json.loads(first)['figures'])} figures")
     elif cmd == "build":
         text = dump(build())
-        if "--check" in a:
-            ok = CATALOG.is_file() and CATALOG.read_text() == text
-            print("figure catalog up to date" if ok else "docs/figures/catalog.json is stale: python scripts/figcat.py build"); sys.exit(0 if ok else 1)
         CATALOG.parent.mkdir(parents=True, exist_ok=True); CATALOG.write_text(text)
         print(f"wrote {CATALOG.relative_to(ROOT)}: {len(json.loads(text)['figures'])} figures")
     elif cmd in ("find", "list"):

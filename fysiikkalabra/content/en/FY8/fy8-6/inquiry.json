@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "A red, a green and a blue LED are connected in parallel to the same adjustable voltage source, and the voltage is raised slowly from zero. The LEDs do not light up at the same time, although their voltage is the same at every moment.",
+      "text": "A red, a green and a blue LED are connected in parallel to the same adjustable voltage source, and the voltage is raised slowly from zero. The LEDs do not light up at the same time, although the voltage of the source is the same for all of them (the protective resistors are left out of the picture).",
       "question": "What decides the voltage at which an LED lights up, and how can the Planck constant be measured from this?"
     },
     {
@@ -50,7 +50,7 @@
       "justify": true,
       "reveal": {
         "after": "koe-1",
-        "min": 3
+        "min": 5
       },
       "prompt": "Six LEDs of different colours, from red to violet, are connected in turn to the same voltage of $2.20\\,\\text{V}$. How do the currents through the LEDs differ from each other?",
       "choices": [
@@ -110,7 +110,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the same voltage, six LEDs",
-      "intro": "Test prediction 1. The voltage is locked at $2.20\\,\\text{V}$; change only the LED. Record the current for each of the six LEDs, at least three. Which LEDs light up, and what is their order?",
+      "intro": "Test prediction 1. The voltage is locked at $2.20\\,\\text{V}$; change only the LED. Record the current for each of the six LEDs, at least five. Which LEDs light up, and what is their order?",
       "initial": {
         "lambda": 630,
         "U": 2.2
@@ -143,7 +143,7 @@
           "label": "$I$ (mA)"
         }
       ],
-      "min": 3
+      "min": 5
     },
     {
       "id": "koe-2",

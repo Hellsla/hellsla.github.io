@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8222993559c4d413
-SCOPE: delta teacher-figure,wording from 8acc38b619a83b3b base ecb138f
+CONTENT-HASH: 1220eb0842aef996
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- inquiry.json:168 — the conclusion now asks "Why can a gamma photon also leave the nucleus?" right after koe-1, but the experiment shows only alpha and beta steps, so the student can answer only from the opening question and prior knowledge, and the theory comes later. Fix: add "Use the opening question about americium" or keep it as is; the model answer and criterion are sound.
 
 ## Checked
-- The diff is one bullet in the lesson.md theory summary, lines 241-243. It changes sentence order and splits one sentence into two. Numbers, symbols and terms are unchanged.
-- The new first sentence ("quantised, so the gamma spectrum is a line spectrum") states the cause and the effect in the right order. It matches the slot clarification: levels of the nucleus, read from the gamma spectrum, by analogy with the atom.
-- The sentence on E_gamma = E_u - E_l and the sentence on typical energies are each short and clear at reading level. The glossary term gammasäteily is used as before.
-- The change touches no figure, inquiry item, exercise or solution. The earlier pass still holds for those.
-- I did not re-read the rest of the lesson in this round.
+- ennuste-1: dropping "two protons and two neutrons" from the prompt stops the question giving away the Z and N change; the student must now recall what a helium nucleus is. Good.
+- koe-1: recording up to k = 14 gives the whole series, so the student can count 8 alpha and 6 beta steps and see the end at lead-206. The intro matches the slider range 0-14 in the howto; min 6 is still met.
+- Conclusion criteria now name Z, N and A for both decays and add a gamma criterion; they are observable and match the model answer. The gamma criterion states that Z and A do not change.
+- Sim model text "metastable excited state" for Pa-234 is the correct term and fits the glossary idea of excited levels.
+- gammaspektri: the added figure description (schematic, axes, background) gives a reader who cannot see it the same data without the answer. The solution's "no other strong peaks" and the link to discrete levels, as in hydrogen, fit the slot clarification.
+- The diff adds no new stage and little workload; the lesson stays an hour long.
+- I did not re-read the unchanged parts of the lesson.

@@ -446,7 +446,7 @@
         {
           "text": "The particles hit the walls more often, because they travel a shorter distance from wall to wall.",
           "correct": true,
-          "feedback": "Correct. The speed is the same, but the distance between the walls becomes shorter, so each particle hits the walls more often. Each hit pushes the wall as much as before, so the pressure grows with the collision rate."
+          "feedback": "Correct. The speed is the same, but the distance between the walls becomes shorter, so each particle hits the walls more often. Each hit pushes the wall as much as before, and more particles hit each unit of wall area every second, so the pressure grows."
         },
         {
           "text": "The particles collide with each other more often, and that increases the pressure.",
@@ -454,7 +454,7 @@
         },
         {
           "text": "The particles are squeezed smaller and push the walls harder.",
-          "feedback": "The particles do not change: in the ideal gas model they are points, and each hit pushes the wall as much as before, because the speed is the same. The pressure grows because there are more hits."
+          "feedback": "The particles do not change: in the ideal gas model they are points, and each hit pushes the wall as much as before, because the speed is the same. The pressure grows because more particles hit each unit of wall area every second."
         }
       ]
     },

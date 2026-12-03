@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b223f2546625e0bc
-SCOPE: delta numbers,wording from 4fb09e1c40a5d733 base 29052af
+CONTENT-HASH: 036346551f043b4d
 
 ## Blocking
+
 (none)
 
 ## Polish
+
 (none)
 
 ## Checked
-- Delta: "exact": true on whole-number tasks (nucleon, proton, neutron and decay counts) is right: a near miss such as 217 must not count as correct.
-- fy8-8-L1-02 mistake 222 (parent mass number, alpha not subtracted): the feedback is a guiding question that repairs the error without giving 218.
-- Easy Finnish: "nukleoneja eli ytimen protoneja ja neutroneja" explains the term at first use; short sentences, correct grammar.
+
+- L1-02: the 222 hint is now a question ("how many nucleons leave with the alpha particle?"). It names the misconception (A unchanged), points to the principle and does not give 218. Protected teacher wording, not contested.
+- Removing the 220 distractor leaves L1-02 with one real mistake; the other tasks' mistakes are unchanged and still match answers.py.
+- The change touches nothing else (levels, solutions, language, phone layout); the previous pass stands.

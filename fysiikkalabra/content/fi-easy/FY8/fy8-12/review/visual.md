@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: cf7b1ed5b2d296a8
-SCOPE: delta simulation,teacher-figure,tests-weakened from 45c4d918e6c2967c base b3ee786
+CONTENT-HASH: 9ce014184e06c008
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 — the colour legend line (alfa violetti, beeta sininen, gamma oranssi aalto) was removed from the sim; the canvas labels (lähde, este, GM-putki) carry the meaning, but check that alpha and beta sources are still told apart in the canvas by label, not colour alone.
-
-## Vanhan sisällön löydökset
-- ei
+- [Minor] lesson.md, "Pysähdy ja mieti" answer — the answer rounds 4761 down to $4{,}7 \cdot 10^{3}$ (safe-side rule for an "at most" value); the sentence "enintään-arvo pyöristetään alas" is clumsy. Suggest "enimmäismäärä pyöristetään alas".
+- [Minor] Ionisation paragraph — the new text is 6 sentences and about 85 words, within the limit. "mutta hitaimmat elektronit eivät enää pysty ionisoimaan" reads fluently, so no change is needed. A later check could look at the term "sisäenergia", which is used without an explanation at its first appearance for S2 readers (for pedagogy).
 
 ## Checked
-- sim-390 and sim-1280: after removing the note the layout holds (canvas, readout, controls, closed boxes Käyttöohje, Mallin oletukset, Laskennan selitys); no clipping, LaTeX values readable.
-- fig-1 (hero), fig-3 (jäljet), fig-4 (läpäisykyky), fig-5 (GM-putki) at 390 px: legible, nothing clipped, labels and units in LaTeX, colours consistent; teacher-approved pictures.
-- The lesson text did not change in wording (diff has only the figures approved by the teacher).
+- fy8-12-stage-selita-390-1: Teoria opening, ionisation-energy figure, the "Pysähdy ja mieti" box (the changed answer is closed in the capture, so I read it in the diff) and the start of the changed ionisation paragraph. Units upright, no clipping.
+- fy8-12-stage-selita-390-2: the rest of the changed paragraph (the new sentence about the slowest electrons), the display formula $n_\text{i} = E/W$ and the numbers with their units render correctly. The alpha/beta/gamma figure is unchanged and intact.
+- fy8-12-example-390-1: the worked example is unchanged and its layout survived.
+- The diff touches only two text passages, with no figure changes.
+- The hash was run at the start and is unchanged at the end.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

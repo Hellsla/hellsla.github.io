@@ -255,8 +255,12 @@ def forms_title(): return T("site.returns_title", period=FORMS["period"], year=F
 
 
 def grading_file():
-    """The running period's local grading page (palautus/arviointi-<year>-p<n>.html, scripts/palautus_tasks.py), the
-    newest by name; None when there is none."""
+    """The running period's local grading page (palautus/arviointi-<year>-p<n>.html, scripts/palautus_tasks.py). It is
+    generated and git-ignored (work queue 0h PR 2), and it is made from the built site, so the name comes from
+    palautukset.json and the links to it do not wait for the file: the same site whether or not the file exists yet.
+    CI (and a developer) runs palautus_tasks.py after build.py, which copies it into site/tyokalut/. Without a period,
+    the newest file by name; None when there is none."""
+    if FORMS: return ROOT / "palautus" / f"arviointi-{FORMS['year']}-p{FORMS['period']}.html"
     fs = sorted((ROOT / "palautus").glob("arviointi-*.html"))
     return fs[-1] if fs else None
 
@@ -1789,7 +1793,8 @@ def build_language(lang):
         if lang == i18n.SOURCE:   # the tools once, beside the Finnish pages in their own folder; the other languages' pages link there (rebase)
             shutil.rmtree(out / "tyokalut", ignore_errors=True)
             if TOOLS.is_dir(): shutil.copytree(TOOLS, out / "tyokalut")
-            (out / "tyokalut").mkdir(exist_ok=True); shutil.copyfile(gf, out / "tyokalut" / gf.name)
+            (out / "tyokalut").mkdir(exist_ok=True)
+            if gf.is_file(): shutil.copyfile(gf, out / "tyokalut" / gf.name)   # else palautus_tasks.py adds it after this build
         (out / TEACHER_PAGE).write_text(page(T("teacher.title"), teacher_page_body(gf.name), f'<a href="index.html">{T("site.name")}</a> › {esc(T("teacher.title"))}',
                                              TEACHER_PAGE, T("teacher.desc"), main_class="reading teacher-page"))
         teacher_built = True

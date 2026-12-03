@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0dca5b5e4df10101
+CONTENT-HASH: e4054865144dd889
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- The five Polish items of round 1 still apply. This delta does not touch them.
+- The round-1 polish item is resolved: "the deviations roughly cancelled each other" replaces the count-only rule of thumb in the experiment-3 model answer. The earlier lesson.md "roughly equal numbers of points above and below" wording in the worked example is still the count rule. It is fine for fitting by eye.
 
 ## Checked
-- Delta: the distractor "It does not fit, because no line passes through all the points" lost its clause "even if the measurements were accurate". It is still a misconception distractor (a line must hit every point).
-- Its feedback is unchanged. It still repairs the misconception: random error means a line seldom passes through every point, and the pattern of deviations decides.
-- The clause was a mild hint that the sentence was wrong. Without it the distractor is more tempting, and it is still wrong.
-- The correct option (pattern of deviations) and the other options are untouched. The change adds no number, symbol or disclosure.
-- Hash at the start and at the end: 0dca5b5e4df10101 (en).
+- Delta: the experiment-3 explain prompt now also asks whether a straight line fits experiment 3 and how you could tell. The model answer already answered this (smallest d still about 5.8 degrees C, a pattern in the deviations, a curved relationship), so prompt, model answer and criteria now agree.
+- The added question is observable (read d and the pattern of the points about the line from the student's own table). It asks for a conclusion the evidence supports and does not give the answer away.
+- Workload: one extra sentence in an existing task, no new activity.
+- Hash at the start: e4054865144dd889 (en). Hash at the end: unchanged.

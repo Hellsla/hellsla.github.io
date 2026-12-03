@@ -1,22 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 07f5a40aa7a1ccdb
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 7e098a62279429a4 base 64d4935
+CONTENT-HASH: 82b8bc39f3d5254e
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises/solutions.md:535 (L3-06, carried over) — "$4.2 \cdot 10^{2}\,\text{Mpc}$, about $416\,\text{Mpc}$" gives two precisions side by side. The two-figure reason is right. Fix: keep 416 only as the unrounded intermediate result.
-- exercises/solutions.md:401–415 — the substitution rows of this solution still use `\frac` while the Kaava rows now use `\dfrac`. This is style only; change it if the convention is meant to cover every aligned row.
+- exercises/solutions.md:535 (L3-06, carried over) — "$4.2 \cdot 10^{2}\,\text{Mpc}$, about $416\,\text{Mpc}$" gives two precisions side by side. Fix: keep 416 only as the unrounded intermediate result.
 
 ## Checked
-- Hash 07f5a40aa7a1ccdb (`--exercises --lang en`) at the start (same as the packet's) and at the end.
-- Mechanical check of the diff: when `\dfrac` is replaced back by `\frac`, every removed line equals an added line. So the change is purely `\frac`→`\dfrac` in the Kaava rows; no symbol, number, sign or unit changed.
-- The physics of the affected Formula steps was re-read and is unchanged and correct:
-  - $E = hc/\lambda$.
-  - $d = cz/H_0 = c(\lambda-\lambda_0)/(H_0\lambda_0)$, with the small-$z$ condition stated.
-  - $t = 1/H_0$, with constant expansion speed stated.
-  - $E = 1100\,hc/\lambda_\text{now}$.
-  - $d_\text{B} = d_\text{A} v_\text{B}/v_\text{A}$.
-  - $Y = m_\text{He}/m_\text{tot}$.
-- exercises.json and answers.py are not in the diff, so the answers and tolerances that were verified last round still hold.
+- Hash 82b8bc39f3d5254e (`--exercises --lang en`) at the start (same as the packet's) and at the end.
+- Diff 1, solutions.md L2-05: the by-eye range changed from 65–72 to 65–71 km/s/Mpc. Recomputed from the task table: least-squares slope through the origin 68.45 km/s/Mpc; the answer tolerance 0.05 accepts 65.0–71.9, so the new range lies inside it (72 lay just outside). The per-point ratios v/d are 66.4–80.7, as the solution says.
+- answers.py L2-05 line not changed; its value 68.45 equals my recomputation.
+- Diff 2, figures.json: only the English translation of the binding-energy figure's description was added; it matches the figure (32 nuclei, peak about 8.8 MeV at iron/nickel, Fe-56 marked, fusion arrow to iron, neutron-capture arrow beyond) and the lesson's text. No task depends on it.
+- No other exercise, answer, tolerance or unit is in the diff; the earlier verification holds.

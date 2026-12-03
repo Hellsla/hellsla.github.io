@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: cc078aeb3697aa69
+CONTENT-HASH: b7084879a8acfcb4
 
-Round 2 (hints delta, en). The ladder works on every part: hint 1 a guiding question, hint 2 the relation, hint 3 one step that still leaves work. The round 1 blocking item is closed: s5 c hint 3 no longer lists the improvements and asks which measured or assumed points can distort the result. The round 1 polish items (s3 a, s3 d, s4 c, s6 d, fi-easy wording) are revised and read well.
+## Blocking
+None.
 
-Polish
-1. s5 c, hint 3 (all languages): it names the ice surface and temperature and the ice mass, which are the first two rubric points. It leaves the improvement and the reasoning to the student, so it is acceptable. If you want it less leading, replace it with "Käy mittauksen vaiheet läpi: jään valmistelu, punnitus, sekoitus ja lämpötilan luku. Missä kohdassa virhe tulee, ja miten sen voisi välttää?"
-2. Evaluation parts (s2 c, s5 b/d, s6 d): hint 3 asks for the shares or the steps and not for the conclusion, as the brief requires.
-3. No hint states a part's final answer. The numbers in the hints are conversions or given data.
+## Polish
+- s8 a) Substitution now breaks across three lines in the aligned block. It is easy to follow and the arithmetic checks (3780 J + 50 100 J = 53 880 J; Q_w = 20 112 J; m_left ≈ 0.101 kg; the common-mistake value 0.0898 kg also checks).
+- Minor: the section headings "Yleisiä virheitä" and "Hyväksytään myös" stay in Finnish in the English solutions. This is probably a house convention, so it is not a blocker.
 
-Checked: all hints against rubrics and solutions.md (fi); fi-easy and en carry the same physics; the s5 c hint 3 wording in all three languages.
+## Checked
+Hash verified: b7084879a8acfcb4. Deterministic check OK. This was a delta check: the only change is the s8 a) re-break. I re-read the s8 solutions a–d and their common mistakes and accepted answers, and the data, hints and rubric are consistent. The tasks give a 16–19-year-old everything needed in the task text, with rising demand across the parts. The earlier PASS stands for s1–s7.

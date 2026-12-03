@@ -1,22 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: e6ea08ad0fd74bf3
+CONTENT-HASH: ba5d92194c8354ae
 
 ## Blocking
 
 ## Polish
-- lesson.md:202 (paragraph "Todellisessa mittauksessa kynnysjännite on menetelmällä määritetty likiarvo…") — about 150 words and several ideas (error sources, constant offset, uncertainty, spectral width) — split into two paragraphs: sources of the offset, then why h comes from many LEDs; the S2 reader gains most.
-- inquiry.json hook — "LEDit eivät syty yhtä aikaa" already tells the outcome before the student predicts — word it as "Mitä luulet tapahtuvan?" or drop the sentence; ennuste-1 still carries the commitment.
-- inquiry.json ennuste-1 and ennuste-2 — wrong-option feedback quotes model values (17,8 mA) — fine once revealed after the experiment; check in the preview that no feedback shows before the student has committed and the min records (tests report it green).
-- lesson.md:162 — "Mitattu kynnysjännite on yleensä hieman pienempi, esimerkiksi 1,88 V" comes before the student has seen the offset; one clause saying "ero selvitetään tutkimuksessa" would help an S2 reader.
-- Workload — two predictions, two experiments, a six-LED Graphical Analysis fit, example, transfer and exercises are near the upper limit of one lesson; the optional items (kertaus, virhe, tarkistus-3, pohdi) are correctly optional.
+- lesson.md hero figure (and its alt text) — shows red and yellow bright, green dim, blue dark before the student predicts; it gives away the outcome of ennuste 1 (not the reason) — keep, or show all LEDs lit equally dim/neutral and let the experiment reveal the order.
+- lesson.md "Kynnysjännitteen määrittäminen" — "jolla LED näyttää alkavan hehkua" is ungrammatical — write "jolla LED näyttää alkavan hehkua" as "jolla LED alkaa näyttää hehkuvan".
+- lesson.md pysahdy 1 uses blue 450 nm and energy-gap 2,6 eV, the simulation and tasks use 470 nm; ennuste-1 feedback says red photon about 2,0 eV, text says gap 1,9 eV — use 470 nm and one rounded value throughout.
+- inquiry.json spectra: the slot goal "spektrejä vertaileva mittaus" is met by a figure and the exit ticket only; no student action on spectra — optional small question reading the figure.
+- inquiry.json aineisto: Graphical Analysis Pro steps are four dense list items; acceptable, but a phone student without the program has no fallback (hint 3 gives the slope, fine).
 
 ## Checked
-- Path: prerequisites (photon energy, eV, levels, orbitals) match; the Miksi question is answered in Ydinajatus, koe-1 and tarkistus-3; slot goals (threshold voltage, photon energy, h from data, LED/laser/lamp spectra) all covered, nothing extra.
-- Predictions are arguable before evidence and the experiments can refute them: koe-1 locks U at 2,20 V and varies the LED; koe-2 locks the LED and varies U; both with min before the reveal.
-- The sim shows real measuring: virtual points build the (U, I) graph, and the threshold is read from the extended straight part, not from the first glow.
-- Misconception (colour changes with voltage) is repaired in text, tarkistus-1 and the "Etsi virhe" item on a nonzero intercept; distractors are misconception-based.
-- Worked example: seven stages, one step each, data from a fitted line, not repeating the exercises; solutions have all seven parts with symbolic form first.
-- tarkistus-2 figure is needed to answer; its description and the hint give the points without the answer; explain criteria are observable and match the questions.
-- Exit ticket tests the core idea (threshold from wavelength; why a laser's wavelength is more precise).
-- Finnish and S2 reading level: terms from the glossary, short sentences, terms explained at first use; no errors found.
-- Phone and wide captures: not opened in full; the packet's checks cover layout and I found no reason to doubt them.
+- Path: prior chapters (photon energy, levels, orbitals) suffice; opening question answered by koe-1, koe-2, theory and tarkistus-3.
+- Two predictions, each with a refutable experiment (U locked in koe-1, lambda locked in koe-2, min 5); wrong options repair the misconception with model values.
+- Koe-2 asks the student to draw the (U, I) graph and extend the line: the threshold is acted on, not read off.
+- Aineisto/Planck fit from six LEDs; offset and non-origin line explained (virhe task, misconception box).
+- Worked example: seven staged steps, symbolic before numeric, units and sanity check; staged captures read well at 390 px.
+- Simulation at 390 px: circuit, graph, controls and readout clear; usage, assumptions, calculation behind boxes; points persist on the graph.
+- Figures (energy bands, I-U, fit, fy8-6/ryhma) legible; descriptions carry the data without the answer (ryhma gives points, not slope).
+- Checks: concept choice with misconception distractors; graph calculation; explain with observable criteria; workload about one lesson with optional items.
+- Finnish and selkeä suomi reading level fine; number+unit LaTeX throughout.

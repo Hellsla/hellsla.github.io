@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1dfb1a574333e934
+CONTENT-HASH: 1c1547d91593a830
 
 ## Blocking
+(none)
 
 ## Polish
+- [Minor] Kaava paragraph — "Vakiopaineessa puhtaan aineen lämpötila ei muutu" is correct and fluent. In the same paragraph the units "(J)", "(J/kg)" and "(kg)" are plain text. This is old, untouched text, so it is not a finding for this delta. If the paragraph is edited again, set them as maths.
 
 ## Checked
-- Delta: sim.js button label "Nollaa" -> "Alusta" (fy3-7-sim-390, fy3-7-sim-1280: the label fits the button, nothing is clipped, the controls row is intact at both widths).
-- Teacher-approved pictures (hero, micro model, scene) opened at fy3-7-fig-1-390, fy3-7-fig-2-390 and fy3-7-intro-1280: readable, nothing clipped, consistent style and palette.
-- lesson.md has only teacher-approved figure changes. I did not open the other captures; they were not in the diff.
+- Both changed passages, in the fi-easy captures: fy3-7-theory-1280-1 (Ydinajatus: "Kaasussa hiukkaset liikkuvat vapaasti ja ovat enimmäkseen kaukana toisistaan") and fy3-7-theory-1280-3 (Kaava paragraph: "puhtaan aineen lämpötila"). Both read naturally and agree with the glossary terms and the micro model figure, whose gas particles are drawn far apart.
+- Layout around the changes: fy3-7-theory-1280-2, fy3-7-fig-2-390 (micro model) and fy3-7-intro-1280. The paragraph breaks are unchanged, the figures sit beside their paragraphs, and nothing is clipped or overflowing.
+- I did not open the other captures, because the diff does not touch them.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

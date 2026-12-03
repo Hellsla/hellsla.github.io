@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 820f5de69c61d207
+CONTENT-HASH: 474895944b55972d
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] sim 1280 (fy8-2-sim-1280) — the readout sits above the Mode/level controls while at 390 px it sits below them; unchanged by this diff, so no action needed here. Consider the same order at both widths in a shared-component pass.
-- [Minor] sim canvas — the number format switches between the decimal comma on the canvas ("-13,6") and the decimal point in the readout ("-1.51 eV"). Teacher 2026-10-31 allows this, so it is not a finding.
+- [Minor] inquiry.json Prediction 2: the range $1.7$–$3.3\,\text{eV}$ is split into two formulas; set it as one formula so it cannot break at the dash.
 
 ## Checked
-- Delta: the only text change is the removal of the line "The arrow is the transition..." from sim.js. Opened fy8-2-sim-390 and fy8-2-sim-1280. The canvas, the legend, the spectrum and the readout are clear. The lead text and the three closed boxes sit below the canvas. No clipping or overflow, and no gap where the line was.
-- Teacher-approved pictures: opened the hero in fy8-2-intro-1280, and fy8-2-fig-4-390 (fluorescence) and fy8-2-fig-5-390 (levels). All three are legible, with consistent style, LaTeX labels and units. I did not open the greenhouse picture separately; it is a teacher-approved picture (teacher-figure).
+Delta. Opened en open-ennusta-1280-1: both new premises (E_n with fraction, $10.2\,\text{eV}$, the range) render cleanly with decimal points. The cooler-gas wording and the paragraph split were judged from the diff; layout checks are green at all widths.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

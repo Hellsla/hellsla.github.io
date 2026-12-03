@@ -1,6 +1,6 @@
 # Thermal balance during a change of state
 
-> **Why** do ice cubes cool a drink so effectively, even though the ice itself is only at zero degrees? And why can some ice be left in the glass, even though the drink was at room temperature?
+> **Why** do ice cubes cool a drink so effectively, even though the ice itself is at zero degrees or colder? And why can some ice be left in the glass, even though the drink was at room temperature?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a tall glass of a cold drink stands on a table, with ice cubes and a straw floating in it. Water droplets have condensed on the outside of the glass, and a box of ice cubes stands next to the glass." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-14-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -79,7 +79,7 @@ The possible end states are:
 
 1. If $Q_\text{w} > Q_\text{i}$, all the ice melts and the resulting water warms to above $0\,{}^\circ\text{C}$.
 2. If $Q_\text{i,warm} \le Q_\text{w} \le Q_\text{i}$, the final temperature is $0\,{}^\circ\text{C}$. Some ice may be left, or all the ice may only just melt.
-3. If $Q_\text{w} < Q_\text{i,warm}$, the water cooling to zero degrees is not enough on its own to warm all the ice to the melting point. Then part of the water may freeze and give out energy as it solidifies.
+3. If $Q_\text{w} < Q_\text{i,warm}$, the water cooling to zero degrees is not enough on its own to warm all the ice to the melting point. Then part of the water freezes and gives out energy as it solidifies.
 4. If even the energy released when all the water freezes is not enough to warm the ice to the melting point, the end state is ice only, at a temperature below $0\,{}^\circ\text{C}$.
 
 So before calculating the temperature, you must work out which phases are present in the end state.

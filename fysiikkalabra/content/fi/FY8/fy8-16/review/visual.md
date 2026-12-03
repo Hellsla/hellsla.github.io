@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 89896b2ef9f02d32
+CONTENT-HASH: 08d9df1f43dcd78b
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
-
-## Vanhan sisällön löydökset
-(none)
+- [Minor] Teoria at 1280 px, "Ensimmäiset ytimet" — the heading sits beside the timeline figure with a tall empty gap above and below it — pre-existing, layout check passes; let the heading stay with its paragraph.
 
 ## Checked
-batch delta review: changed box read in source: $3000\,\text{K}$:n, $0{,}7\,\text{eV}$, $6\cdot 10^{-4}\,\text{eV}$ and $13{,}6\,\text{eV}$ are whole inline quantities with thin space, \cdot for multiplication, case ending after maths. Opened fy8-16-fig-row-1280.png (layout of the theory figure beside its paragraph survived). The box's opened answer was not in a capture.
+- Opened top-390, intro-1280 and fig-1-390 (new hero picture: galaxies over an observatory, clean, legible at 390 px, nothing clipped).
+- Opened theory-1280-1, -2 and -3: the new Doppler paragraph and the "laajeneminen" figure sit in the layout without damage; the rewritten pysahdy boxes (Mpc definition, 70\,\text{nm}$, {,}3\,\text{eV}$, {,}2\cdot 10^{-3}\,\text{eV}$) render with thin spaces and \cdot, no overflow.
+- Opened fig-5-390 (alkuaineet graph, 56Fe label and arrows readable) and fig-row-1280.
+- Opened open-tarkista-1280-2 (task with the 0,01 tolerance; graph, hints, units fine).
+- The changed solution text and the removed optional flag were read in the diff only.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

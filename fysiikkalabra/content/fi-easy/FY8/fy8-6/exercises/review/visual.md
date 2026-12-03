@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: cea2d4f0fbef37cb
-SCOPE: delta numbers,reflow,wording from 5ef1aa9cbcaed9b2 base 4b05399
+CONTENT-HASH: ecb79695644f2261
 
 ## Blocking
 
 ## Polish
-- [Minor] open-solution captures exist only at 1280 px; check_layout covers 360 px. Rows are short, no clipping expected.
+- [Minor] open-solution captures exist only at 1280 px; check_layout covers 360 px.
 
 ## Checked
-- Hash run at start and end: cea2d4f0fbef37cb, unchanged.
-- Delta: L3-04 Kaava (open-exercises-L3-1280-6): "eU_k ≈ hf" renders correctly, aligned rows, fractions and units clean, nothing clipped.
-- L2-06 changed sentence is prose with LaTeX numbers and units ($0{,}16\,\text{V}$, $\tfrac{hf}{e}$); the sentence reads correctly in Finnish. Context captures L2-1280-11 and -13, L3-1280-5 opened: layout intact.
+- Hash run at start and end: ecb79695644f2261, unchanged.
+- Delta: L1-04 (open-exercises-1280-4: "näkyvän valon punaisen reunan fotonin energia" sentence, aligned rows, units clean).
+- L2-06 changed task text read from the diff (b and c sentences, LaTeX numbers/units intact, fluent Finnish); context captures L2-1280-11 and L3-1280-5 opened, layout intact.
+- L2-10 (L2-1280-16 context): Vastaus "$\lambda \approx 520\,\text{nm}$ (laskettu $516{,}9\,\text{nm}$)" is in LaTeX, reads clearly; blue-LED solution sentence in L2-01 reads fluently.
+- figures.json changes are only alt-text sentence splits.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -37,10 +37,11 @@
     {
       "id": "fy8-8-L1-04",
       "level": 1,
-      "text": "Savuilmaisimen americium-241 lähettää gammafotoneja, joiden energia on $59{,}54\\,\\text{keV}$ (NNDC NuDat 3). Laske fotonin aallonpituus pikometreinä ($1\\,\\text{pm} = 10^{-12}\\,\\text{m}$). Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{keV} = 1000\\,\\text{eV}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.",
-      "answer": 20.8,
-      "unit": "pm",
-      "tolerance": 0.02
+      "text": "Typpi-13 ${}^{13}_{7}\\text{N}$ on lääketieteessä käytetty lyhytikäinen positronilähde. Se hajoaa beeta plus -hajoamisella. Kirjoita täydellinen hajoamisyhtälö. Siinä ovat tytärydin, positroni ${}^{0}_{+1}\\text{e}$ ja neutriino $\\nu$.\n\nKirjoita tytärytimen järjestysluku vastauskenttään.",
+      "answer": 6,
+      "unit": "",
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-8-L1-05",
@@ -49,7 +50,17 @@
       "answer": 10,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 9,
+          "feedback": "Luku 9 on emoytimen neutronien määrä. Protoni muuttuu neutroniksi, joten neutroneja on yksi enemmän."
+        },
+        {
+          "value": 8,
+          "feedback": "Luku 8 on tytärytimen protonien määrä. Neutronien määrä on massaluku miinus protonien määrä."
+        }
+      ]
     },
     {
       "id": "fy8-8-L1-06",
@@ -92,7 +103,17 @@
       "answer": 136,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 138,
+          "feedback": "Luku 138 on emoytimen neutronien määrä. Alfahiukkanen vie ytimestä kaksi neutronia."
+        },
+        {
+          "value": 134,
+          "feedback": "Alfahiukkasessa on neljä nukleonia mutta vain kaksi neutronia. Neutroneja ei siis vähennetä neljää."
+        }
+      ]
     },
     {
       "id": "fy8-8-L1-08",
@@ -125,7 +146,17 @@
       "answer": 82,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 84,
+          "feedback": "Luku 84 on järjestysluku vain beeta miinus -hajoamisen jälkeen. Alfahajoaminen pienentää sitä vielä kahdella."
+        },
+        {
+          "value": 80,
+          "feedback": "Beeta miinus -hajoaminen kasvattaa järjestyslukua yhdellä. Se ei pienennä sitä."
+        }
+      ]
     },
     {
       "id": "fy8-8-L2-03",
@@ -142,12 +173,22 @@
       "answer": 138,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 142,
+          "feedback": "Luku 142 on emoytimen neutronien määrä. Kolme hajoamista muuttavat sitä."
+        },
+        {
+          "value": 140,
+          "feedback": "Luku 140 on neutronien määrä alfahajoamisen jälkeen. Kumpikin beeta miinus -hajoaminen vähentää neutroneja vielä yhdellä."
+        }
+      ]
     },
     {
       "id": "fy8-8-L2-05",
       "level": 2,
-      "text": "Taulukossa on kuuden radioaktiivisen ytimen protoniluku $Z$ ja neutroniluku $N$ ennen hajoamista. Siinä ovat myös tytärytimen luvut $Z'$ ja $N'$ hajoamisen jälkeen. Luvut ovat ytimien pääasiallisista hajoamistavoista (NNDC NuDat 3).\n\na) Päättele jokaisen rivin hajoamistapa: alfa-, beeta miinus -, beeta plus - tai gammahajoaminen.\n\nb) Laske, kuinka monessa riveistä ydin hajoaa beeta miinus -hajoamisella.\n\nc) (vapaaehtoinen) Mitä pitäisi vielä havaita, jotta voisit päätellä, että hajoaminen oli juuri β⁺-hajoaminen?\n\nKirjoita b-kohdan tulos vastauskenttään.",
+      "text": "Taulukossa on kuuden radioaktiivisen ytimen protoniluku $Z$ ja neutroniluku $N$ ennen hajoamista. Siinä ovat myös tytärytimen luvut $Z'$ ja $N'$ hajoamisen jälkeen. Luvut ovat ytimien pääasiallisista hajoamistavoista (NNDC NuDat 3).\n\na) Päättele jokaisen rivin hajoamistapa: alfa-, beeta miinus -, beeta plus - tai gammahajoaminen.\n\nb) Laske, kuinka monessa riveistä ydin hajoaa beeta miinus -hajoamisella.\n\nc) (vapaaehtoinen) Mitä pitäisi vielä havaita, jotta voisit päätellä, että Na-22:n rivin hajoaminen oli juuri $\\beta^{+}$-hajoaminen?\n\nKirjoita b-kohdan tulos vastauskenttään.",
       "kind": [
         "data",
         "reasoning"
@@ -228,7 +269,7 @@
       "id": "fy8-8-L2-07",
       "level": 2,
       "core": true,
-      "text": "Gammaspektrometri jakaa ilmaisimen pulssit kanaviin pulssin korkeuden mukaan. Siksi sen kanavanumero on verrannollinen fotonin energiaan. Energia-asteikko saadaan kalibroimalla laite lähteillä, joiden gammaviivojen energiat tunnetaan. Taulukossa on neljän viivan piikin kohdan kanavanumero (esimerkkiaineisto, energiat NNDC NuDat 3). Tuntemattoman lähteen piikki osuu kanavalle $1531$.\n\na) Piirrä kuvaaja, jossa $E_\\gamma$ on kanavanumeron funktiona. Sovita pisteisiin suora.\n\nb) Lue suoralta tuntemattoman piikin energia $E_\\gamma$ kiloelektronivoltteina.\n\nc) Selitä, miksi suoran sovittaminen on parempi kuin kahden pisteen yhdistäminen.\n\nKirjoita b-kohdan tulos vastauskenttään.",
+      "text": "Gammaspektrometri jakaa ilmaisimen pulssit kanaviin pulssin korkeuden mukaan. Siksi sen kanavanumero riippuu lineaarisesti fotonin energiasta. Energia-asteikko saadaan kalibroimalla laite lähteillä, joiden gammaviivojen energiat tunnetaan. Taulukossa on neljän viivan piikin kohdan kanavanumero (esimerkkiaineisto, energiat NNDC NuDat 3). Tuntemattoman lähteen piikki osuu kanavalle $1531$.\n\na) Piirrä kuvaaja, jossa $E_\\gamma$ on kanavanumeron funktiona. Sovita pisteisiin suora.\n\nb) Lue suoralta tuntemattoman piikin energia $E_\\gamma$ kiloelektronivoltteina.\n\nc) Selitä, miksi suoran sovittaminen on parempi kuin kahden pisteen yhdistäminen.\n\nKirjoita b-kohdan tulos vastauskenttään.",
       "kind": [
         "experiment",
         "data",
@@ -325,7 +366,17 @@
       "answer": 4,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 6,
+          "feedback": "Luku 6 on alfahajoamisten määrä. Kysytään beeta miinus -hajoamisia."
+        },
+        {
+          "value": 8,
+          "feedback": "Luku 8 on järjestysluvun kokonaismuutos $90 - 82$. Alfahajoamiset pienentävät sitä $12$:lla, ja se on otettava huomioon."
+        }
+      ]
     },
     {
       "id": "fy8-8-L3-02",
@@ -342,12 +393,22 @@
       "answer": 87,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 88,
+          "feedback": "Luku 88 on alfahajoamisen emoytimen järjestysluku. Ydin X hajosi ensin beeta miinus -hajoamisella, joka kasvattaa järjestyslukua yhdellä."
+        },
+        {
+          "value": 89,
+          "feedback": "Beeta miinus -hajoaminen kasvattaa järjestyslukua. X:n järjestysluku on siis pienempi kuin alfahajoavan ytimen, ei suurempi."
+        }
+      ]
     },
     {
       "id": "fy8-8-L3-04",
       "level": 3,
-      "text": "Radon-222 ${}^{222}_{86}\\text{Rn}$ on uraanisarjan jäsen. Sarja päättyy pysyvään lyijy-206:een ${}^{206}_{82}\\text{Pb}$. Taulukossa on sarjan jäseniä järjestyksessä, ja jokainen ydin on edellisen tytärydin (NNDC NuDat 3). Sarjassa on vain alfa- ja beeta miinus -hajoamisia.\n\na) Päättele taulukosta jokaisen siirtymän hajoamistapa.\n\nb) Pb-210:n ja Pb-206:n välistä puuttuvat ytimet. Laske, montako alfa- ja montako beeta miinus -hajoamista niiden välillä on.\n\nc) Laske, montako beeta miinus -hajoamista on koko sarjassa Rn-222:sta Pb-206:een. Tarkista tulos. Laske alfahajoamisten määrä massaluvun muutoksesta ja sijoita se järjestysluvun muutokseen.\n\nd) Perustele, miksi pelkät alfahajoamiset eivät voisi viedä radonista lyijy-206:een.\n\nKirjoita c-kohdan beeta miinus -hajoamisten määrä vastauskenttään.",
+      "text": "Radon-222 ${}^{222}_{86}\\text{Rn}$ on uraanisarjan jäsen. Sarja päättyy pysyvään lyijy-206:een ${}^{206}_{82}\\text{Pb}$. Taulukossa on sarjan jäseniä järjestyksessä, ja jokainen ydin on edellisen tytärydin viimeistä lukuun ottamatta. Pb-210:n ja Pb-206:n välissä on vielä muita ytimiä (NNDC NuDat 3). Sarjassa on vain alfa- ja beeta miinus -hajoamisia.\n\na) Päättele taulukosta jokaisen siirtymän hajoamistapa.\n\nb) Pb-210:n ja Pb-206:n välistä puuttuvat ytimet. Laske, montako alfa- ja montako beeta miinus -hajoamista niiden välillä on.\n\nc) Laske, montako beeta miinus -hajoamista on koko sarjassa Rn-222:sta Pb-206:een. Tarkista tulos. Laske alfahajoamisten määrä massaluvun muutoksesta ja sijoita se järjestysluvun muutokseen.\n\nd) Perustele, miksi pelkät alfahajoamiset eivät voisi viedä radonista lyijy-206:een.\n\nKirjoita c-kohdan beeta miinus -hajoamisten määrä vastauskenttään.",
       "kind": [
         "data",
         "reasoning",

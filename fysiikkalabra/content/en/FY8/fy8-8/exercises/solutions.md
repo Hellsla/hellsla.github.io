@@ -29,27 +29,14 @@
 **Reasonableness:** The mass number stays at $14$ and the charge number balances: $6 = 7 - 1$. Carbon-14 has eight neutrons and six protons, that is, more neutrons than suits a light stable nucleus, so beta minus decay moves it towards the band of stable nuclei.
 
 ## fy8-8-L1-04
-**Given:** the energy of the gamma photon $E_\gamma = 59.54\,\text{keV}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{keV} = 1000\,\text{eV}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
-**Find:** the wavelength $\lambda$ of the photon in picometres
-**Principle:** Gamma radiation is electromagnetic radiation, so the energy of a photon is $\tfrac{hc}{\lambda}$, as for a photon of visible light.
-**Formula:** Photon energy $E_\gamma = hf$ and the wave relation $c = f\lambda$, so: $$
-\begin{aligned}
-f &= \frac{c}{\lambda} \\
-E_\gamma &= hf \\
-&= \frac{hc}{\lambda} \\
-\lambda &= \frac{hc}{E_\gamma}
-\end{aligned}
-$$
-**Conversions:** $E_\gamma = 59.54\,\text{keV} = 59.54 \cdot 1000 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 9.5383 \cdot 10^{-15}\,\text{J}$; finally $1\,\text{m} = 10^{12}\,\text{pm}$.
-**Substitution:** The product $$
-\begin{aligned}
-hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
-&\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\
-&= 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}
-\end{aligned}
-$$. $\lambda = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{9.5383 \cdot 10^{-15}\,\text{J}} = 2.0826 \cdot 10^{-11}\,\text{m} = 20.826\,\text{pm}$
-**Answer:** $20.8\,\text{pm}$, three significant figures; the energy is given with four figures, and $20.83\,\text{pm}$ is just as correct.
-**Reasonableness:** The caesium photon of the example, $661.7\,\text{keV}$, has about $11$ times more energy, and its wavelength of $1.874\,\text{pm}$ is about $11$ times shorter: $20.8 : 1.874 \approx 11$. The wavelength is smaller than the diameter of an atom, about $100\,\text{pm}$.
+**Given:** parent nucleus ${}^{13}_{7}\text{N}$, beta plus decay; the positron is ${}^{0}_{+1}\text{e}$ and the neutrino $\nu$ has mass number $0$ and charge number $0$
+**Find:** the complete decay equation and the atomic number $Z'$ of the daughter nucleus
+**Principle:** In beta plus decay a proton turns into a neutron and a positron and a neutrino leave the nucleus. In a decay equation the mass number and the charge number are conserved when the charge number $+1$ of the positron is counted.
+**Formula:** $A = A' + 0$ and $Z = Z' + 1$, so $A' = A$ and $Z' = Z - 1$
+**Conversions:** None needed, because the numbers are counts.
+**Substitution:** $A' = 13$ and $Z' = 7 - 1 = 6$, so the daughter nucleus is carbon-13 ${}^{13}_{6}\text{C}$ and the equation is ${}^{13}_{7}\text{N} \to {}^{13}_{6}\text{C} + {}^{0}_{+1}\text{e} + \nu$
+**Answer:** $6$. The result is an exact integer, because charge numbers are counted as pieces.
+**Reasonableness:** The equation balances: mass numbers $13 = 13 + 0$ and charge numbers $7 = 6 + 1$. The parent has $13 - 7 = 6$ neutrons and the daughter $13 - 6 = 7$, so a proton has turned into a neutron. Carbon-13 is a stable isotope of carbon.
 
 ## fy8-8-L1-05
 **Given:** the parent nucleus ${}^{18}_{9}\text{F}$, beta plus decay; the positron is ${}^{0}_{+1}\text{e}$
@@ -154,10 +141,10 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\
 &= 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
-$$. $E_\text{g} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 3.6118 \cdot 10^{-19}\,\text{J} = 2.2545\,\text{eV}$ and $$
+$$. $E_\text{g} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 3.6118 \cdot 10^{-19}\,\text{J} = 2.25454\,\text{eV}$ and $$
 \begin{aligned}
-&661\,700\,\text{eV} : 2.2545\,\text{eV} \\
-&= 293\,500
+&661\,700\,\text{eV} : 2.25454\,\text{eV} \\
+&= 293\,497
 \end{aligned}
 $$
 **Answer:** about $293\,000$, that is, $2.93 \cdot 10^{5}$ times greater, three significant figures like the wavelength $550\,\text{nm}$.
@@ -211,7 +198,7 @@ $$). In beta decays the mass number is conserved, as it should be.
 ## fy8-8-L2-07
 **Given:** the calibration points (channel, energy): $(98;\ 59.54\,\text{keV})$, $(1104;\ 661.7\,\text{keV})$, $(1961;\ 1173.2\,\text{keV})$ and $(2227;\ 1332.5\,\text{keV})$; the channel of the unknown peak $1531$
 **Find:** the energy $E_\gamma$ of the unknown peak in kiloelectronvolts
-**Principle:** The channel number is proportional to the energy of the photon, so the points lie on a straight line $E_\gamma = k \cdot K + b$, where $K$ is the channel number. The measurements have small random variation, so the line is fitted to all the points instead of joining only two points.
+**Principle:** The channel number depends linearly on the energy of the photon, so the points lie on a straight line $E_\gamma = k \cdot K + b$, where $K$ is the channel number. The measurements have small random variation, so the line is fitted to all the points instead of joining only two points.
 **Reading the graph:** Draw the channel number $K$ on the horizontal axis from $0 \dots 2500$ and the energy $E_\gamma$ on the vertical axis from $0 \dots 1500\,\text{keV}$. The four points lie almost on a straight line, and the line passes close to the origin: the points deviate from the line by less than $1\,\text{keV}$.
 
 The slope of the line is about $0.598\,\text{keV}$ per channel, and it crosses the vertical axis near $1.2\,\text{keV}$. From channel $1531$ a vertical line is raised to the straight line and the energy is read from the vertical axis.
@@ -357,6 +344,8 @@ $$, which is the line $681.3\,\text{keV}$. All five lines are explained when the
 
 No other order works: if the second level were $681.3\,\text{keV}$, the transition $E_2 - E_1 = 330.1\,\text{keV}$ would be missing from the table and the line $468.9\,\text{keV}$ would remain unexplained.
 
+The other candidate, $E_2 = 351.2 + 681.3 = 1032.5\,\text{keV}$, explains the lines $351.2$, $468.9$, $681.3$ and $1501.4\,\text{keV}$, but the line $820.5\,\text{keV}$ would remain unexplained and two transitions, $1032.5\,\text{keV}$ and $1150.2\,\text{keV}$, would be missing from the table although only one may be missing.
+
 b) The missing transition is from the top level to the lowest excited level: $E_\text{m} = E_3 - E_1 = 1501.4 - 351.2 = 1150.2\,\text{keV}$.
 
 c) $$
@@ -388,7 +377,7 @@ The photon of lower energy is emitted first and the photon of higher energy take
 
 **Substitution:** $E_\text{X} = E_1 + E_\gamma = 1332.5\,\text{keV} + 826.1\,\text{keV} = 2158.6\,\text{keV}$. In the level diagram the ground state is at the bottom, above it is the level $1332.5\,\text{keV}$ and at the top level X, $2158.6\,\text{keV}$. The arrows are X $\to$ lowest excited level ($826.1\,\text{keV}$) and lowest excited level $\to$ ground state ($1332.5\,\text{keV}$).
 
-**Answer:** $2159\,\text{keV}$ or $2.159\,\text{MeV}$ above the ground state, four significant figures as in the given energies.
+**Answer:** $2159\,\text{keV}$ or $2.159\,\text{MeV}$ above the ground state, four significant figures; the given energies $1332.5$ and $826.1\,\text{keV}$ have five and four figures, so the more exact $2158.6\,\text{keV}$ is just as correct.
 
 **Reasonableness:** Level X is above the lowest excited level, as it should be. It is also below the top level from which the strong peaks start: $$
 \begin{aligned}
@@ -450,6 +439,6 @@ $$ and $$
 \end{aligned}
 $$
 
-**Answer:** $0.495\,\text{pm}$, three significant figures as in the given constants. The levels are $1332.5$, $2158.6$ and $2505.7\,\text{keV}$ above the ground state, and the energy of the direct transition is $2505.7\,\text{keV}$.
+**Answer:** $0.495\,\text{pm}$, three significant figures, the default precision of a final result. The levels are $1332.5$, $2158.6$ and $2505.7\,\text{keV}$ above the ground state, and the energy of the direct transition is $2505.7\,\text{keV}$.
 
 **Reasonableness:** The energy of the direct transition is greater than either strong peak ($1332.5\,\text{keV}$ and $1173.2\,\text{keV}$), so the wavelength has to be shorter than theirs, $0.93\,\text{pm}$ and $1.06\,\text{pm}$. The result $0.495\,\text{pm}$ is shorter. Also $347.1 + 826.1 = 1173.2$, so the two routes from level C to level A give the same energy.

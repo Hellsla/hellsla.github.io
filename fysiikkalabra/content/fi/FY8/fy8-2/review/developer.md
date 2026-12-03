@@ -1,8 +1,9 @@
 VERDICT: DONE
 
-Round 2: the Blocking item and the listed Polish items.
-
-- inquiry.json: `virhe` prompt now has real paragraph breaks (3 literal "\\n\\n" replaced; no other literal `\n` in student text). Experiment labels n_a, n_y now `$n_\text{a}$`, `$n_\text{y}$`. Conclusion model answer says the level energies are given data.
-- lesson.md: "pieni osa vetyatomeista"; greenhouse aria-label describes both re-emitted photons (same in figures.py).
-- sim-spec.md: absorption gas is cold when n_a = 1, hot when n_a > 1.
-- exercises/solutions.md: L2-01 Järkevyys introduces hc ≈ 1240 eV·nm with units.
+Changed in fi, en and fi-easy (same numbers):
+- inquiry.json: ennuste-1 prompt now gives $E_n = -13{,}6\,\text{eV}/n^2$; ennuste-2 prompt gives the $n=1\to2$ gap $10{,}2\,\text{eV}$ and the visible range $1{,}7$–$3{,}3\,\text{eV}$. Correct options unchanged.
+- exercises.json and solutions.md: fy8-2-L1-01 is now a one-step J to eV task ($4{,}50 \cdot 10^{-19}\,\text{J}$, answer 2,81 eV, complete solution). fy8-2-L3-02 is now a concept/reasoning task (why CO2 absorbs $15{,}0\,\mu\text{m}$ but not visible light) with a model answer and a Periaate/Mallivastaus/Järkevyys solution. Level 3 kept.
+- lesson.md: the "Energiatilat selittävät viivat" paragraph is split into two in fi and en, after "tumma viiva"; no step removed. fi-easy was already split by the pysahdy block and is unchanged there. Line 14 now says "lähdettä viileämmän kaasun" (en: a gas that is cooler than the light source; fi-easy likewise).
+- lessons/FY8/fy8-2/answers.py: L1-01 recomputed, L3-02 number removed.
+- Not changed: the `spectra` figure has no such text label (only an aria-label), so figures.py is untouched.
+lint, check_solutions and check_i18n are clean. The 6 lint warnings were already there.

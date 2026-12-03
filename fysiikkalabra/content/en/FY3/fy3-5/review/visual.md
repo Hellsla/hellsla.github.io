@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e6d1727311bbf565
+CONTENT-HASH: c260faafaa246f25
 
 ## Blocking
 
 ## Polish
-- [Minor] sim control labels — "Speed" (animation pace) sits beside "Piston speed" (carried from round 1). Fix: "Playback speed".
-- [Minor] sim canvas — the green-ring key is not on the page beside the simulation (carried from round 1; the howto explains it).
 
 ## Checked
-- Delta: the diff is a paragraph split (md-paragraphs) plus figures the teacher approved. The delta is judgeable, so no escalation.
-- fy3-5-stage-selita-390-1 and -2 (Theory): the Key idea text is now in short paragraphs. Fig. 2 sits right after the paragraph it explains. The Stop and think boxes, the dotted glossary terms and the LaTeX symbols $U$, $Q$ and $0\,^\circ\text{C}$ render cleanly. Nothing is clipped.
-- fy3-5-fig-2-390 and fy3-5-fig-4-390: the labels W, Q, $W>0$ and $W<0$ are legible. The arrows are orange and separate from the other elements. Nothing overlaps. Both are marked schematic.
-- Not opened: the other captures. The diff does not touch them, and the round 1 PASS covered them.
+- fy3-5-stage-ennusta-390-2.png (en): the shortened correct option "The work done: the gas warms more the time more work is done" reads cleanly, its card is intact, no clipping, no horizontal overflow, the Vastaa button and the justification field are unchanged.
+- Delta covers one changed option text and no figure, formula or number was touched. The feedback text is unchanged. The option now contains no maths, so there is no plain-quantity issue.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

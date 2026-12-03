@@ -4,7 +4,7 @@
     "a": "Only the X-ray photon, because its energy exceeds the ionisation energy many times over. The energy of a single green photon, $2.5\\,\\text{eV}$, is too small, and brighter light only means more photons of the same kind: a single photon still cannot remove an electron."
   },
   {
-    "q": "Medical supplies are sterilised with gamma radiation. Do they become radioactive?",
-    "a": "No. Gamma radiation ionises atoms and kills microbes by breaking their molecules. In ordinary sterilisation, for example with the gamma radiation of cobalt-60, the photon energy is not enough to change nuclei, so the supplies do not become radioactive. Radioactivity can arise mainly from neutron radiation. Gamma radiation can still be dangerous without radioactive contamination: near a strong gamma source the whole body is exposed to penetrating external radiation, even if no radioactive material gets onto the skin or into the body. That is why the source of a sterilisation plant is behind thick shielding."
+    "q": "The half-value thickness of lead for gamma radiation is $5.5\\,\\text{mm}$. What fraction of the gamma radiation passes through $11\\,\\text{mm}$ of lead? Why does a sheet of paper stop alpha radiation but not gamma radiation?",
+    "a": "$11\\,\\text{mm}$ is two half-value thicknesses, so $\\left(\\tfrac{1}{2}\\right)^2 = 0.25$ gets through, one quarter ($25\\,\\%$). An alpha particle is heavy and doubly charged, so it ionises densely and loses its energy within a few centimetres of air or in thin paper. A gamma photon is neutral and interacts rarely: every layer attenuates the same fraction, so paper lets it through almost unhindered and no thickness stops it completely."
   }
 ]

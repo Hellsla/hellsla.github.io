@@ -61,17 +61,15 @@ The points are on the line and far apart, so the reading error has only a small 
 **Reasonableness:** The result is about $2.5\,\text{m/s} = 2.5 \cdot 3.6\,\text{km/h} = 9\,\text{km/h}$. Check with kilometres and minutes: $1.20\,\text{km} : 8.0\,\text{min} = 0.15\,\text{km/min} = 9\,\text{km/h}$, which is the speed of leisurely cycling.
 
 ## fy1-4-L2-02
-**Given:** the measured points $(t;\ s)$ of the graph: $(1\,\text{s};\ 0.6\,\text{m})$, $(2\,\text{s};\ 0.8\,\text{m})$, $(3\,\text{s};\ 1.6\,\text{m})$, $(4\,\text{s};\ 2.1\,\text{m})$, $(5\,\text{s};\ 2.4\,\text{m})$ and $(6\,\text{s};\ 2.9\,\text{m})$; the time asked about is $t = 8.0\,\text{s}$
+**Given:** the measured points $(t;\ s)$: $(1.0\,\text{s};\ 1.3\,\text{m})$, $(2.0\,\text{s};\ 2.0\,\text{m})$, $(3.0\,\text{s};\ 3.1\,\text{m})$, $(4.0\,\text{s};\ 3.6\,\text{m})$, $(5.0\,\text{s};\ 4.6\,\text{m})$ and $(6.0\,\text{s};\ 5.2\,\text{m})$; the time asked about is $t = 8.0\,\text{s}$
 **Find:** the distance $s$ travelled by the trolley at $8.0\,\text{s}$ in metres
-**Principle:** The trolley moves steadily, so the distance increases linearly with time and a line $s = kt + b$ is fitted to the points. The points deviate randomly from the line, so the line is drawn through the middle of the points, with points on both sides of it, and not through any two points.
-
-The prediction assumes that the motion continues in the same way after the measured range too.
-**Reading the graph:** The line drawn through the middle of the points passes almost through the origin, and at $6.0\,\text{s}$ it is at $2.9\,\text{m}$. Read these two points from the line, far apart, $(0\,\text{s};\ 0.0\,\text{m})$ and $(6.0\,\text{s};\ 2.9\,\text{m})$, and extend the line to the time $8.0\,\text{s}$.
+**Principle:** The trolley moves steadily, so the distance increases linearly with time and a line $s = kt + b$ is fitted to the points. The points deviate randomly from the line, so the line is drawn through the middle of the set of points, with roughly equal numbers of points on both sides of it. The line does not have to hit the data points. The prediction assumes that the motion continues in the same way after the measured range too.
+**Reading the graph:** The line drawn runs through the middle of the points: there are points on both sides of it, and it passes close to the points but not necessarily through any of them. Read two points from the line, far apart, $(1.0\,\text{s};\ 1.3\,\text{m})$ and $(6.0\,\text{s};\ 5.3\,\text{m})$, and extend the line to the time $8.0\,\text{s}$.
 **Formula:** $$\begin{aligned} k &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \\ s - s_1 &= k\,(t - t_1) \\ s &= s_1 + k\,(t - t_1) \end{aligned}$$
 **Conversions:** None needed: the times are in seconds and the distances in metres.
-**Substitution:** $k = \dfrac{2.9\,\text{m} - 0.0\,\text{m}}{6.0\,\text{s} - 0\,\text{s}} = 0.4833\,\tfrac{\text{m}}{\text{s}}$, so $s = 0.0\,\text{m} + 0.4833\,\tfrac{\text{m}}{\text{s}} \cdot 8.0\,\text{s} = 3.87\,\text{m}$
-**Answer:** $s \approx 3.9\,\text{m}$, two significant figures, because the values read from the line are known to two figures. A fit by eye varies, so about $3.6\ldots4.2\,\text{m}$ is a good answer.
-**Reasonableness:** The trolley travels about half a metre per second, so from about $2.9\,\text{m}$ at $6\,\text{s}$ it moves about a metre further in two seconds: $2.9\,\text{m} + 1.0\,\text{m} \approx 3.9\,\text{m}$. A prediction outside the measured range is more uncertain than a value read within the measured range.
+**Substitution:** $k = \dfrac{5.3\,\text{m} - 1.3\,\text{m}}{6.0\,\text{s} - 1.0\,\text{s}} = 0.80\,\tfrac{\text{m}}{\text{s}}$, so $s = 1.3\,\text{m} + 0.80\,\tfrac{\text{m}}{\text{s}} \cdot (8.0\,\text{s} - 1.0\,\text{s}) = 6.9\,\text{m}$
+**Answer:** $s \approx 6.9\,\text{m}$, two significant figures, because the values read from the line are known to two figures. A fit by eye varies, so an answer of $6.5\ldots7.3\,\text{m}$ is accepted, and it is within the tolerance of the task.
+**Reasonableness:** The trolley travels about $0.8\,\text{m}$ every second, so from $6.0\,\text{s}$ ($5.3\,\text{m}$) it moves about $1.6\,\text{m}$ further in two seconds: $5.3\,\text{m} + 1.6\,\text{m} \approx 6.9\,\text{m}$. A prediction outside the measured range is more uncertain than a value read within the measured range.
 
 ## fy1-4-L2-03
 **Given:** points on the line $(V_1;\ m_1) = (3.0\,\textsf{l};\ 3.9\,\text{kg})$ and $(V_2;\ m_2) = (9.0\,\textsf{l};\ 9.9\,\text{kg})$, where $m$ is the combined mass of the canister and the water
@@ -129,7 +127,7 @@ On a straight line $\Delta y = k\,\Delta x$, so the difference grows with the di
 **Conversions:** None needed: the ratio has no unit.
 **Substitution:** Near: $\Delta y = 2.0 \cdot 0.5 = 1.0$ and $\dfrac{\Delta k}{k} = \dfrac{0.2}{1.0} = 0.20$. Far: $\Delta y = 2.0 \cdot 8.0 = 16$ and $\dfrac{\Delta k}{k} = \dfrac{0.2}{16} = 0.0125$. The ratio is $\dfrac{0.20}{0.0125} = \dfrac{8.0}{0.5} = 16$.
 **Answer:** $16$ times. The reading error cancels out of the ratio, so the number is determined only by the ratio of the $\Delta x$ values, $8.0 : 0.5 = 16$, which is exact; two significant figures are enough. Points far apart are the better choice, because the difference $\Delta y$ is large compared with the reading error.
-**Reasonableness:** An error of $20\,\%$ for the close points is too large, while about $1.3\,\%$ for the far points is good. The ratio 16 is the same as the ratio of the $\Delta x$ values, $8.0 : 0.5$, as it must be according to the formula.
+**Reasonableness:** An uncertainty of $20\,\%$ for the close points is too large, while about $1.3\,\%$ for the far points is good. The ratio 16 is the same as the ratio of the $\Delta x$ values, $8.0 : 0.5$, as it must be according to the formula.
 
 ## fy1-4-L1-06
 **Find:** how a line is fitted to scattered data points.
@@ -230,25 +228,21 @@ The line must not be extended to this range of loads.
 **Reasonableness:** The slope of the first part, $0.080\,\text{mm/g}$, corresponds to a spring under a small load (compare $8\,\text{mm}$ with a load of $100\,\text{g}$). If a line were fitted to all seven points, the slope would increase and the range $100\text{–}500\,\text{g}$ would be described worse.
 
 ## fy1-4-L3-05
-**Given:** the data points of the table $(t;\ s)$: $(1.0\,\text{s};\ 0.75\,\text{m})$, $(2.0\,\text{s};\ 1.40\,\text{m})$, $(3.0\,\text{s};\ 1.80\,\text{m})$, $(4.0\,\text{s};\ 2.30\,\text{m})$, $(5.0\,\text{s};\ 2.60\,\text{m})$ and $(6.0\,\text{s};\ 3.50\,\text{m})$; the steepest line through the points $(1.0\,\text{s};\ 0.75\,\text{m})$ and $(6.0\,\text{s};\ 3.50\,\text{m})$, the gentlest line through the points $(2.0\,\text{s};\ 1.40\,\text{m})$ and $(5.0\,\text{s};\ 2.60\,\text{m})$
-**Find:** the student's error and the uncertainty of the slope as a percentage of the slope
-**Principle:** The steepest and the gentlest line that still fit among the points bound an estimated range for the slope.
+**Given:** the data points of the table $(t;\ s)$: $(1.0\,\text{s};\ 0.75\,\text{m})$, $(2.0\,\text{s};\ 1.40\,\text{m})$, $(3.0\,\text{s};\ 1.80\,\text{m})$, $(4.0\,\text{s};\ 2.30\,\text{m})$, $(5.0\,\text{s};\ 2.60\,\text{m})$ and $(6.0\,\text{s};\ 3.50\,\text{m})$; the steeper line passes through the points $(1.0\,\text{s};\ 0.55\,\text{m})$ and $(6.0\,\text{s};\ 3.45\,\text{m})$, the gentler line through the points $(1.0\,\text{s};\ 0.95\,\text{m})$ and $(6.0\,\text{s};\ 3.05\,\text{m})$
+**Find:** the uncertainty of the slope as a percentage of the slope, and a comparison with the slope read from your own fitted line
+**Principle:** The steeper and the gentler line pass through the band of points so that measurement points are left on both sides, and they are drawn along the edges of the band; they need not pass through any data point. They bound an estimated range for the slope.
 
-The value of the slope is the middle of the range and the uncertainty is half the width of the range, because the value is in the middle and the range extends by the uncertainty to both sides.
+The value of the slope is the middle of the range and the uncertainty is half the width of the range, because the range extends by the uncertainty to both sides of the middle.
 
 The estimate is simple and does not guarantee that the true value is within the range.
-**Reading the graph:** The plotted points rise steadily, and the steepest and the gentlest line both pass through the set of points so that points are left on both sides.
-
-Between the times $1.0\,\text{s}$ and $6.0\,\text{s}$ the steepest line rises $3.50\,\text{m} - 0.75\,\text{m} = 2.75\,\text{m}$, and between the times $2.0\,\text{s}$ and $5.0\,\text{s}$ the gentlest rises $2.60\,\text{m} - 1.40\,\text{m} = 1.20\,\text{m}$. The student's mean and slopes are correct; the error is in the calculation of the uncertainty.
-**Formula:** $$\begin{aligned} k_\text{max} &= \dfrac{\Delta s_\text{max}}{\Delta t_\text{max}} \\ k_\text{min} &= \dfrac{\Delta s_\text{min}}{\Delta t_\text{min}} \\ k &= \dfrac{k_\text{max} + k_\text{min}}{2} \\ \Delta k &= \dfrac{k_\text{max} - k_\text{min}}{2} \\ \varepsilon_k &= \dfrac{\Delta k}{k} \cdot 100\,\% \end{aligned}$$
+**Reading the graph:** The plotted points rise roughly along a line. Between the times $1.0\,\text{s}$ and $6.0\,\text{s}$ the steeper line rises $3.45\,\text{m} - 0.55\,\text{m} = 2.90\,\text{m}$ and the gentler line over the same interval $3.05\,\text{m} - 0.95\,\text{m} = 2.10\,\text{m}$. The slope read from a line fitted by eye through the middle of the set of points is about $0.5\,\tfrac{\text{m}}{\text{s}}$.
+**Formula:** $$\begin{aligned} k_\text{max} &= \dfrac{\Delta s_\text{max}}{\Delta t} \\ k_\text{min} &= \dfrac{\Delta s_\text{min}}{\Delta t} \\ k &= \dfrac{k_\text{max} + k_\text{min}}{2} \\ \Delta k &= \dfrac{k_\text{max} - k_\text{min}}{2} \\ \varepsilon_k &= \dfrac{\Delta k}{k} \cdot 100\,\% \end{aligned}$$
 **Conversions:** None needed: the slopes come out in $\text{m/s}$, and the percentage is a ratio without a unit multiplied by $100$.
-**Substitution:** $k_\text{max} = \dfrac{2.75\,\text{m}}{5.0\,\text{s}} = 0.55\,\tfrac{\text{m}}{\text{s}}$ and $k_\text{min} = \dfrac{1.20\,\text{m}}{3.0\,\text{s}} = 0.40\,\tfrac{\text{m}}{\text{s}}$. The mean is $k = \dfrac{0.55 + 0.40}{2}\,\tfrac{\text{m}}{\text{s}} = 0.475\,\tfrac{\text{m}}{\text{s}}$ and $\Delta k = \dfrac{0.55 - 0.40}{2}\,\tfrac{\text{m}}{\text{s}} = 0.075\,\tfrac{\text{m}}{\text{s}}$, so $\dfrac{\Delta k}{k} \cdot 100\,\% = \dfrac{0.075}{0.475} \cdot 100\,\% = 15.8\,\%$
-**Answer:** The student used the whole difference of the slopes, $0.15\,\tfrac{\text{m}}{\text{s}}$, as the uncertainty instead of half of it; the correct uncertainty is $16\,\%$, two significant figures, like the coordinates of the points (for example $0.75\,\text{m}$). The slope is therefore about $(0.48 \pm 0.08)\,\tfrac{\text{m}}{\text{s}}$.
+**Substitution:** $k_\text{max} = \dfrac{2.90\,\text{m}}{5.0\,\text{s}} = 0.58\,\tfrac{\text{m}}{\text{s}}$ and $k_\text{min} = \dfrac{2.10\,\text{m}}{5.0\,\text{s}} = 0.42\,\tfrac{\text{m}}{\text{s}}$. The mean is $k = \dfrac{0.58 + 0.42}{2}\,\tfrac{\text{m}}{\text{s}} = 0.50\,\tfrac{\text{m}}{\text{s}}$ and $\Delta k = \dfrac{0.58 - 0.42}{2}\,\tfrac{\text{m}}{\text{s}} = 0.080\,\tfrac{\text{m}}{\text{s}}$, so $\dfrac{\Delta k}{k} \cdot 100\,\% = \dfrac{0.080}{0.50} \cdot 100\,\% = 16\,\%$
+**Answer:** The uncertainty is $16\,\%$ of the slope, two significant figures, like the coordinates of the points (for example $0.75\,\text{m}$). The slope is therefore about $(0.50 \pm 0.08)\,\tfrac{\text{m}}{\text{s}}$. The slope read from your own fitted line, about $0.5\,\tfrac{\text{m}}{\text{s}}$, is in the middle of this range.
 
-The estimate tells you how much the slope can vary because of the scatter, but it does not guarantee that the true speed is within this range: the range is an estimated bound and not a certain limit.
-**Reasonableness:** The correct range $(0.475 \pm 0.075)\,\tfrac{\text{m}}{\text{s}}$ is $0.40\text{–}0.55\,\tfrac{\text{m}}{\text{s}}$, that is, exactly the gentlest and the steepest line. The student's range $(0.475 \pm 0.15)\,\tfrac{\text{m}}{\text{s}}$ would be $0.33\text{–}0.63\,\tfrac{\text{m}}{\text{s}}$, which extends clearly beyond both lines, so $32\,\%$ is double.
-
-The slope of the best line fitted to all six points, about $0.51\,\tfrac{\text{m}}{\text{s}}$, is inside the range.
+The estimate tells you how much the slope can vary because of the scatter of the points, but it does not guarantee that the true speed is within this range: the range is an estimated bound and not a certain limit.
+**Reasonableness:** The range $(0.50 \pm 0.08)\,\tfrac{\text{m}}{\text{s}}$ is $0.42\text{–}0.58\,\tfrac{\text{m}}{\text{s}}$, that is, exactly the slopes of the gentler and the steeper line. The slope of the best line fitted to all six points, about $0.51\,\tfrac{\text{m}}{\text{s}}$, is inside the range. The scatter of the points is about $\pm 0.2\,\text{m}$, which is about $7\,\%$ of the whole rise of $2.75\,\text{m}$, and the full width of the band, about $0.4\,\text{m}$, is about $15\,\%$ of the rise. The slope uncertainty of lines drawn along the edges is of the same order, so about $16\,\%$ is reasonable.
 
 ## fy1-4-L2-08
 **Find:** on which line the calculation of the slope has an error.
@@ -274,17 +268,17 @@ The formula and the division on line 4 are correct, but it uses the wrong number
 ## fy1-4-L2-09
 **Given:** the air temperature $T$ every two hours for one day. Your own data depends on the station and the day, so here is the method with the example table of the task.
 
-At the start of the interval of part b) $t_1 = 6\,\text{h}$, $T_1 = 7.2\,{}^\circ\text{C}$, and at its end $t_2 = 12\,\text{h}$, $T_2 = 16.3\,{}^\circ\text{C}$.
+The measured points of the interval $6\text{–}12\,\text{h}$ of part b) are $(6\,\text{h};\ 7.2\,{}^\circ\text{C})$, $(8\,\text{h};\ 10.4\,{}^\circ\text{C})$, $(10\,\text{h};\ 13.5\,{}^\circ\text{C})$ and $(12\,\text{h};\ 16.3\,{}^\circ\text{C})$.
 
 **Find:** a) the graph $T(t)$; b) the mean rate of change $k = \dfrac{\Delta T}{\Delta t}$; c) a linear model and its comparison with the measurements; d) the range in which the model is valid
 
-**Principle:** The mean rate of change is the change in temperature divided by the time it takes, that is, the slope of the straight line drawn through the end points of the interval. A linear model describes the measurements only in the range where the points lie roughly on a line.
+**Principle:** The mean rate of change is the change in temperature divided by the time it takes, that is, the slope of the straight line fitted to the points of the interval. A linear model describes the measurements only in the range where the points lie roughly on a line.
 
-**Model answer a):** Axis names and units: $t\,(\text{h})$ and $T\,({}^\circ\text{C})$. The points are marked separately, and a thin curve may be drawn through them, because the temperature changes continuously between the measurements too.
+**Model answer a):** Axis names and units: $t\,(\text{h})$ and $T\,({}^\circ\text{C})$. The points are marked separately and they are not joined with a line or a curve, because every measurement has an uncertainty.
 
 **Reading the graph:** Time $t$ in hours goes on the horizontal axis and temperature $T$ in degrees Celsius on the vertical axis. The points rise from the early morning to the afternoon and fall after that, so the graph is an arc, not a line.
 
-The temperature is lowest at $4$ o'clock and highest at $16$ o'clock. From $6$ to $12$ o'clock the points lie roughly on a line: the two-hour changes are $3.2$, $3.1$ and $2.8\,{}^\circ\text{C}$.
+The temperature is lowest at $4$ o'clock and highest at $16$ o'clock. From $6$ to $12$ o'clock the points lie roughly on a line: the two-hour changes are $3.2$, $3.1$ and $2.8\,{}^\circ\text{C}$. Fit a straight line by eye to these four points; it does not have to hit the data points. Read two points far apart from the line, $(6\,\text{h};\ 7.3\,{}^\circ\text{C})$ and $(12\,\text{h};\ 16.4\,{}^\circ\text{C})$.
 
 **Formula:** $$\begin{aligned} k &= \dfrac{\Delta T}{\Delta t} \\ &= \dfrac{T_2 - T_1}{t_2 - t_1} \\ T - T_1 &= k\,(t - t_1) \\ T(t) &= T_1 + k\,(t - t_1) \end{aligned}$$
 
@@ -294,13 +288,13 @@ The temperature is lowest at $4$ o'clock and highest at $16$ o'clock. From $6$ t
 
 $$\begin{aligned}
 k &= \dfrac{T_2 - T_1}{t_2 - t_1} \\
-&= \dfrac{16.3\,{}^\circ\text{C} - 7.2\,{}^\circ\text{C}}{12\,\text{h} - 6\,\text{h}} \\
+&= \dfrac{16.4\,{}^\circ\text{C} - 7.3\,{}^\circ\text{C}}{12\,\text{h} - 6\,\text{h}} \\
 &\approx 1.52\,{}^\circ\text{C/h}
 \end{aligned}$$
 
-**Model answer c):** The model is $T(t) = T_1 + k(t - t_1)$, where $T_1 = 7.2\,{}^\circ\text{C}$, $k = 1.52\,{}^\circ\text{C/h}$ and $t_1 = 6\,\text{h}$. It gives $10.2\,{}^\circ\text{C}$ at $8$ o'clock (measured $10.4\,{}^\circ\text{C}$) and $13.3\,{}^\circ\text{C}$ at $10$ o'clock (measured $13.5\,{}^\circ\text{C}$). Inside the interval the difference is at most $0.2\,{}^\circ\text{C}$, so the model describes the measurements well.
+**Model answer c):** The model is $T(t) = T_1 + k(t - t_1)$, where $T_1 = 7.3\,{}^\circ\text{C}$ is the temperature read from the line, $k = 1.52\,{}^\circ\text{C/h}$ and $t_1 = 6\,\text{h}$. It gives $10.3\,{}^\circ\text{C}$ at $8$ o'clock (measured $10.4\,{}^\circ\text{C}$) and $13.4\,{}^\circ\text{C}$ at $10$ o'clock (measured $13.5\,{}^\circ\text{C}$). The line does not hit the data points exactly, and inside the interval the difference is at most $0.1\,{}^\circ\text{C}$, so the model describes the measurements well.
 
-Outside the interval the model fails. At $16$ o'clock it gives $22.4\,{}^\circ\text{C}$, although the measured temperature is $18.1\,{}^\circ\text{C}$, and at $0$ o'clock it would give $-1.9\,{}^\circ\text{C}$, although the measured one is $8.1\,{}^\circ\text{C}$. The model is good only in the range of the measurements it was made from.
+Outside the interval the model fails. At $16$ o'clock it gives $22.5\,{}^\circ\text{C}$, although the measured temperature is $18.1\,{}^\circ\text{C}$, and at $0$ o'clock it would give $-1.8\,{}^\circ\text{C}$, although the measured one is $8.1\,{}^\circ\text{C}$. The model is good only in the range of the measurements it was made from.
 
 **Model answer d):** The morning rise happens because the Sun heats the ground and the air more and more effectively. In the afternoon the heating weakens and at night the air cools, so the temperature cannot rise evenly all day.
 
@@ -308,6 +302,6 @@ The next day's temperature also depends on the cloud cover, the wind and the kin
 
 That needs a weather forecast based on models of the physics of the atmosphere and on a large body of observations.
 
-**Answer:** The mean rate of change of the temperature between $6$ and $12$ o'clock is $1.5\,{}^\circ\text{C/h}$ (calculated value $1.517\,{}^\circ\text{C/h}$), two significant figures, because the change $9.1\,{}^\circ\text{C}$ has two and the interval $6\,\text{h}$ is exact. With your own data the rate and the interval are different, but the method is the same.
+**Answer:** The mean rate of change of the temperature between $6$ and $12$ o'clock is $1.5\,{}^\circ\text{C/h}$ (value given by the points read from the line, $1.517\,{}^\circ\text{C/h}$), two significant figures, because the change $9.1\,{}^\circ\text{C}$ has two and the interval $6\,\text{h}$ is exact. With your own data the rate and the interval are different, but the method is the same.
 
 **Reasonableness:** In six hours the temperature rises by $6\,\text{h} \cdot 1.52\,{}^\circ\text{C/h} \approx 9.1\,{}^\circ\text{C}$, which matches the difference in the table. A daily range of about $10\,{}^\circ\text{C}$ inland on a spring day is common, so a rise of about $1$–$2\,{}^\circ\text{C}$ per hour is plausible.
