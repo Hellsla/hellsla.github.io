@@ -136,13 +136,28 @@
     root.hidden = false;
     cards.forEach((c) => { lock(c.el); restore(c.el, (rec.ans || {})[c.id]); });
     const live = el('div', 'visually-hidden kt-live'); live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite');
-    const bar = el('div', 'kt-bar'), time = el('span', 'kt-time'), pause = el('button', 'kt-pause'), end = el('button', 'kt-end', T.end);
+    const bar = el('div', 'kt-bar'), time = el('span', 'kt-time'), pause = el('button', 'kt-pause'), end = el('button', 'kt-end', T.end), nums = el('div', 'kt-nums');
     bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', T.time_h);
     time.setAttribute('role', 'timer'); time.setAttribute('aria-live', 'off');
     pause.type = 'button'; end.type = 'button';
-    bar.append(time, pause, end); document.body.append(bar, live); document.documentElement.classList.add('kt-on');
+    // the task numbers beside the clock: a link to the card; answered = filled, the task being worked on = ringed and aria-current, the rest hollow (the number is
+    // the only text: no new interface text, work queue 40.5)
+    cards.forEach((c, i) => {
+      const h = c.el.querySelector('h3'), m = h && /^\s*(\d+)\./.exec(h.textContent);
+      c.n = el('a', 'kt-n', m ? m[1] : String(i + 1)); c.n.href = '#' + c.id;
+      nums.append(c.n);
+    });
+    bar.append(time, nums, pause, end); document.body.append(bar, live); document.documentElement.classList.add('kt-on');
+    const barH = () => document.documentElement.style.setProperty('--kt-h', bar.offsetHeight + 'px');
+    window.addEventListener('resize', barH);
 
-    const paintPause = () => { pause.textContent = rec.paused ? T.resume : T.pause; pause.setAttribute('aria-pressed', rec.paused ? 'true' : 'false'); };
+    // Tauko is a symbol (pause bars; a triangle while paused); its words stay as the button's name for a screen reader
+    const SVG = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="currentColor">';
+    const paintPause = () => {
+      pause.innerHTML = rec.paused ? SVG + '<path d="M7 4.5v15l12-7.5z"/></svg>' : SVG + '<rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+      const name = rec.paused ? T.resume : T.pause;
+      pause.setAttribute('aria-label', name); pause.title = name; pause.setAttribute('aria-pressed', rec.paused ? 'true' : 'false');
+    };
     pause.addEventListener('click', () => { advance(); rec.paused = !rec.paused; rec.tick = now(); paintPause(); save(); });
     end.addEventListener('click', () => { if (window.confirm(T.end_confirm)) finish('user'); });
 
@@ -188,12 +203,19 @@
           c.body.inert = !on; c.el.classList.toggle('kt-off', !on);
         }
         c.go.disabled = !on; c.go.setAttribute('aria-pressed', rec.cur === c.id ? 'true' : 'false');
+        const done = on && answered(c);
+        c.n.classList.toggle('is-answered', done);
+        c.n.setAttribute('aria-label', done ? c.n.textContent + ' ' + T.answered : c.n.textContent);   // the state word for a screen reader; the sighted see it as a filled number
+        if (rec.cur === c.id) c.n.setAttribute('aria-current', 'true'); else c.n.removeAttribute('aria-current');
       });
+      const cur = cards.find((c) => c.id === rec.cur);
+      if (cur && nums.scrollWidth > nums.clientWidth) nums.scrollLeft = Math.max(0, cur.n.offsetLeft - (nums.clientWidth - cur.n.offsetWidth) / 2);
+      barH();
     };
     const tick = () => {
       advance();
       const left = LIMIT - rec.spent;
-      time.textContent = fmt(T.left, { t: clock(left) });
+      time.textContent = clock(left); time.setAttribute('aria-label', fmt(T.left, { t: clock(left) }));   // the word "jäljellä" is only the name for a screen reader
       for (const m of [10, 5, 1]) if (LIMIT > m * 60000 * 1.5 && left <= m * 60000 && !(rec.warned || []).includes(m)) { rec.warned = (rec.warned || []).concat([m]); live.textContent = fmt(T.warn, { n: m }); }
       if (left <= 0) { finish('time'); return; }
       save();

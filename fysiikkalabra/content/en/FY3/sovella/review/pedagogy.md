@@ -1,21 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: efc68d20d4e31a89
+CONTENT-HASH: 87c075867f6db72b
 
 ## Blocking
-None.
 
 ## Polish
-- fy3-s3-c Principle: the stray bracket is still there, "(part d) estimates the effect of warming)". Reword to "part d estimates the effect of warming".
-- fy3-s3-d: the third bullet still carries the closing conclusion ("rough estimate, not a guarantee, leave a reserve"), and the ideal-gas note sits in the same bullet. The rubric awards a point for the conclusion, so give it its own paragraph.
-- fy3-s3-c Principle: say in a word that "the air used from the tank" is what Δp V = Δn RT describes. The Principle does this already, but the Formula could carry a short label on that row.
-- fy3-s1-c Formula: the P_o, P_a, eta rows are a chain of definitions. A short word label on "P_a = P" would help.
-- fy3-s2: the table's source line (source_note) is not in the packet. Check that the page shows it.
+- fy3-s3 a tolerance: 10 cm3 sits at the very edge (9.99); say in the solution that 10 is accepted, or use 0.04, so a correctly rounded answer never falls outside.
 
 ## Checked
-- Round 2, s3 c Formula: it now starts from the tank's two states, p_1 V = n_1 RT and p_2 V = n_2 RT. It subtracts them to get Δp V = Δn RT, sets pV = Δn RT at the depth pressure, and solves symbolically for V and then t. The earlier problem, where Δp V = nRT could be read as the whole tank's air, is fixed. A student can follow every step.
-- Numbers: 15 000 kPa · 12.0 l / 248 kPa = 725 l, and 725 / 20 = 36 min. This matches the answer and the tolerance.
-- The litre is written \textsf{l} in the task text, the solution and the criteria. The unit "l/min" is plain text, which is acceptable.
-- The task still demands independent application. No heading or prompt names a formula, and the assumption that the tank and the lungs are equally warm is stated and then evaluated in d.
-- The criteria are specific and fair, with no points for irrelevant things. The common mistakes are real, for example using only ρgh, using Celsius, and comparing the tank with the surface pressure, which gives 89 min.
-- The workload fits a 2-credit module, and the three tasks differ (graph, phase change, gas laws).
-- Hash confirmed with practice.py hash FY3 --lang en.
+- The task order and tasks (solar collector, pressure cooker, diving) are unchanged: authentic situations, data to interpret, connected parts of rising demand, no model named in headings.
+- fy3-s3 d: the direction is now right. Tank air is at water temperature, consumption is measured at body temperature, so warming makes the same amount of air occupy about 10 % more, less tank air is used per minute and the time is longer; the descent and the rising consumption shorten it. The task asks for the direction of each assumption, so a mixed answer is fair.
+- fy3-s3 a: tolerance 0.03 relative around 10.3 cm3 (9.99–10.6) accepts the 2-significant-figure answer 10 cm3 and rejects using Celsius or omitting the temperature factor (about 9.9 and 9.7 only borderline for the first). The rubric awards no points for irrelevant things.
+- Solutions follow the seven steps, with the diagram-free principle explained; common mistakes are real ones (gauge pressure only, Celsius, water temperature in the lungs, surface pressure for the tank).
+- Workload fits a 2 op course; variety across the three tasks (graph analysis, table interpolation and energy, gas laws).

@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 3abfc7b88b1a237c
+CONTENT-HASH: b48295537ade458b
 ## Blocking
 (none)
 
 ## Polish
-1. Box 3 (etuvastus) — the answer only restates the formula and substitution; one reason step ("U_R = U − U_D by Kirchhoff, so R = U_R : I") would help a student who missed it. Optional.
-2. Box 2 (light halves) — "Miksi?" is answered by restating the lesson text; a prediction form ("what happens to each of the two values?") would test more. Optional.
-3. OLD: figure ominaiskayra — legend text "sininen LED" touches the blue curve at 390 px; for the visual review.
-4. OLD: opening question, exercises and the rest were outside this PR's scope and not judged.
+1. koe-4 has no prediction of its own (the intro asks "Miten komponentit eroavat toisistaan?"). A one-line "which LED needs the higher voltage?" before the runs would let the student argue first. Optional.
+2. koe-4 now precedes the conclusion as a core step, so the four core experiments are about 12 runs in total (min 3 each). That is still one lesson's work; koe-5 stays optional, which keeps the load down.
 
 ## Checked
-- Four pysahdy boxes, each right after the paragraph and figure carrying its idea (characteristic curve, solar-cell curve, resistor formula); one short question each, answer behind a closed "Vastaus", so nothing is disclosed before the student reads.
-- Box 1 (0,30 V forward) targets the real misconception that any forward voltage gives current; the answer names the threshold range.
-- Box 3 uses different numbers from the worked example (3,3 V, 1,8 V, 10 mA vs 6,0 V, 2,0 V, 20 mA) and converts mA to A.
-- Box 2 matches the figure "kenno" and the text before it; physics is correct.
-- Rendering at 390 px (selita capture): heading, question and Vastaus legible, unclipped, one reading column.
-- Boxes add little workload; paragraph lengths unchanged.
-- Easy Finnish keeps short sentences, one idea each, in the boxes; no old spot stops the boxes working.
-- Hash unchanged at start and end.
+- The diff only removes `"optional": true` from koe-4 (the picture and lesson.md lines are approval notes only).
+- koe-4 serves the slot goal: the threshold voltage of a diode, a red LED and a blue LED (the glossary says about 0,6–0,7 V and 1,8–3,3 V). Making it core is justified.
+- Variable control is sound: piiri, U, R and suunta are locked, and only komponentti varies. `min: 3` gives one run per component.
+- The measured quantities (U_D, I) let the student see the different thresholds. The result comes from the model, not from a formula the student is asked to predict.
+- The experiment can show a difference (the blue LED has a higher U_D and a lower current), so it does not confirm a trivial prediction.
+- The wording is easy Finnish: short sentences, no new terms.
+- The 390 px capture of koe-4 was not changed by the diff.
+- The hash was b48295537ade458b at the start and at the end.
