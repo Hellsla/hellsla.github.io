@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 3da39fd69be8f71f
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,typography,wording from c8d58abe3c8d97bc base 64d4935
+CONTENT-HASH: 25ee71bcdeb03532
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Diff parsed hunk by hunk: only Formula lines and paragraph breaks changed; no number dropped from a Formula line; answers.py, answers and tolerances untouched.
-- Every Formula block starts from ΔE = hf (photon energy = level difference) and c = fλ, then solves λ = hc/ΔE symbolically (L1-02, L1-05, L2-01, L2-03, L3-01).
-- L2-02: smallest energy gap gives the longest wavelength, λ_max = hc/ΔE_min: correct.
-- L3-01: ionisation from level 2, hc/λ_min = 0 − E_2: correct.
-- L3-03 (fluorescence cascade): E_UV = E_1 + E_2, λ_2 = hc/(hc/λ_UV − E_1): correct energy conservation.
-- L3-04: levels above ground E_1 < E_2 < E_3, E_1 = E_3 − (E_3 − E_1), λ_6 = hc/E_1; checked against the pairing argument in the Principle (E_1 = 1.10 eV, longest line).
-- L3-05: lost fraction p = 1 − E_fl/E_abs = 1 − λ_abs/λ_fl: correct.
-- L3-06: E_viol − E_green = E_l,green − E_l,viol: correct.
-- Hash 3da39fd69be8f71f at start and end.
+- Delta only: L1-01 (replaced), L3-02 (turned into a reasoning task) and answers.py. The hash was 25ee71bcdeb03532 at both the start and the end.
+- I recomputed both tasks in one script (scratchpad rc.py):
+  - L1-01: 4.50e-19 J / 1.602e-19 J/eV = 2.809 eV, rounded to 2.81 eV. answers.py also gives 2.808989.
+  - Three significant figures is right, and tolerance 0.02 is fine.
+  - The photon is at 441 nm, so the "visible" claim in the reasonableness check is right.
+- L3-02 numbers:
+  - hc/λ = 0.0827 eV (82.7 meV), which lies inside the given 0.08–0.5 eV.
+  - 1.7/0.5 = 3.4 supports "more than three times".
+  - The ratio check holds: 1.7/0.083 ≈ 20.6 and 15 000/730 ≈ 20.5.
+- L3-02 physics: it uses the exact-match absorption condition of the lesson. "No vibrational gap matches a visible photon" is a fair simplification (C). The task gives every datum the model answer uses.
+- The text-task fields (unit "", tolerance 0.02) follow the set's pattern, and answers.py rightly gives no number.
+- The numbers and claims are the same as in the Finnish set.

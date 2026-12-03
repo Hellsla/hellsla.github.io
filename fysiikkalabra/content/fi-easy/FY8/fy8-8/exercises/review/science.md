@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4fb09e1c40a5d733
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 745807716c462177 base 64d4935
+CONTENT-HASH: 036346551f043b4d
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY8/fy8-8/exercises/solutions.md (fy8-8-L3-06 Vastaus) — the earlier Polish item still stands. The reason "kolme merkitsevää numeroa kuten annetuissa aallonpituuden vakioissa" is wrong, because h, c and 1 eV have four figures. — Give a correct reason.
+- solutions.md:177 (L2-05 c) — the round-1 item still applies: the solution says "elektronisieppaus", but the lesson says "elektroninsieppaus". Use one form.
+- lessons/FY8/fy8-8/answers.py:24-25 — the comments still say "2,2546 eV", but the value is 2,25454 eV. Correct the comments.
 
 ## Checked
-- Delta (work queue 8g): I read the changed Kaava steps of L1-04, L2-01, L2-03, L3-02, L3-05 and L3-06 on disk. They start from $E_\gamma = hf$ (or from $E_\gamma = E_\text{y} - E_\text{a}$) and the wave equation $c = f\lambda$, and they reach $\lambda = hc/E_\gamma$ before substitution. The algebra is correct.
-- L3-06: $E_\text{y} = E_\text{a} + E_\gamma$ gives the level chain A, B, C. The direct transition C → ground state has photon energy $E_\text{C}$, so $\lambda = c/f = hc/E_\text{C}$. This is right.
-- L3-02: the shortest wavelength comes from the largest transition energy. This is stated correctly.
-- The other changes only split paragraphs (L1-06, L1-08 Järkevyys, L3-04, L3-05, L3-06). No numbers or claims changed.
-- One script recomputed the numbers: 20,826 pm; 1,0568 pm; 2,935·10^5; 1,2400 pm; 1,0781 pm; 0,49487 pm. These agree with the solutions. All 22 stored answers agree with answers.py within tolerance.
-- The hash was the same at the start and at the end.
+- The delta is in L1-02. I recomputed it: Rn-222 (Z = 86) decays by α to A' = 222 − 4 = 218 and Z' = 84. The answer 218 and answers.py line 14 agree.
+- The only mistake value left is 222, which means A unchanged. The new hint defines a nucleon correctly (a proton or a neutron of the nucleus), then asks how many leave with the α. It points to the right physics and makes no wrong claim.
+- With 220 removed, that answer now gets the generic wrong-answer response. This is a loss of feedback, not a physics error.
+- 222 is 1,8 % from 218, which is inside 2 %, but the task is `exact: true`, so 222 is still rejected.
+- answers.py: only the comment changed, and it matches the remaining mistake value.
+- Nothing else changed since my round-1 PASS.
+- The hash was 036346551f043b4d at the start and at the end.

@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 048c15375d56ceaf
-SCOPE: delta teacher-figure,wording from 8b072e1e47e3d6e1 base ecb138f
+CONTENT-HASH: 51f04ef63f391426
 
 ## Blocking
 
 ## Polish
-- lesson.md:108 — the formula label is still "elektroninsieppaus", while the text and the summary say "elektronisieppaus". Use one form, the MAFY name from kaavanimet.tsv (carried over from round 1).
-- inquiry.json siirto solution, Järkevyys — "jotka kumpikin kasvattavat" refers to four decays. Write "kukin" (carried over).
-- lessons/FY8/fy8-8/lesson-answers.py:33-34 — `kert` (hydrogen 3 → 2) belongs to a retrieval item that no longer exists. Delete it (carried over).
+- lesson.md:271, 276 — the Yleinen virhekäsitys and the Tiivistelmä still say "elektronisieppauksessa", while the text and the formula label at lines 106 and 108 now say "elektroninsieppaus". Use one form throughout.
+- inquiry.json siirto solution, Järkevyys — "jotka kumpikin kasvattavat" still refers to four decays. Write "kukin" (carried over).
+- lessons/FY8/fy8-8/lesson-answers.py:33-34 — `kert` (hydrogen 3 → 2) still belongs to a retrieval item that no longer exists. Delete it (carried over).
 
 ## Checked
-- Diff (lesson.md:278, Tiivistelmä): the bullet now names the cause correctly. The nuclear energy is quantised, so a photon carries only a level difference and the spectrum consists of lines. This was the round 1 point.
-- The bullet matches the theory at lesson.md:130 (quantised levels, photon energy = level difference, so a line spectrum). It also matches the glossary entry "gammasäteily" and the Co-60 transfer solution's Periaate.
-- The magnitude "kymmeniä tai satoja keV tai MeV" is unchanged and correct: Am-241 59,5 keV, Tc-99m 140,5 keV, Cs-137 661,7 keV, Co-60 1,17 and 1,33 MeV. It still fits the "kymmeniä kiloelektronivoltteja tai enemmän" at lesson.md:130.
-- $E_\gamma = E_\text{y} - E_\text{a}$ keeps the same symbols and the same sign as before, and the photon energy is positive.
-- The diff changes no number, no symbol and nothing of inquiry.json, the simulation or the figures. The figure category is teacher-approved, so the round 1 recomputations still stand: Cs-137 1,874 pm, Co-60 2505,7 keV, U-235 → Pb-207 by 7 α + 4 β⁻.
-- The content hash was 048c15375d56ceaf at both the start and the end.
+- ennuste-1: the prompt now names only "heliumydin" and no longer tells the composition, so the prediction tests it. The correct option (Z = 90, A = 234) and all three distractor feedbacks still state the 2 p + 2 n content themselves, so nothing depends on the removed clause.
+- koe-1 "k = 14": the sim's CHAIN has 15 entries, k 0–14. My script checks every step against its mode (α: ΔZ = −2, ΔA = −4; β⁻: ΔZ = +1, ΔA = 0). It finds 8 α and 6 β⁻, ending at stable Pb-206 (k = 14), which matches the johtopaatos model answer.
+- johtopaatos: the criteria now ask for ΔN (−2 for α, −1 for β⁻), and the model answer gives it. The new gamma criterion (daughter left excited, photon energy = level difference, Z and A unchanged) matches the model answer, the glossary entry "gammasäteily" and the theory's E_γ = E_y − E_a. The criterion asks only what the new prompt question asks.
+- Pa-234 "metastabiiliin viritystilaansa": correct. Th-234 β⁻ feeds mainly Pa-234m (73,9 keV, about 1,2 min), and that state decays almost entirely by β⁻ to U-234.
+- Gamma spectrum text: it says the figure is schematic (energies measured, shape and height drawn), and the figure matches that (fig-2 capture; the low-energy continuum ends near 1050 keV). Calling the continuum "ilmaisimen tausta" is a fair level-C simplification of the Compton continuum.
+- Gamma solution: "Muita vahvoja piikkejä ei ole … lähes aina" is right, because Co-60 has very weak extra lines (for example 826 keV, at about 0,008 %). "Kaksi kapeaa piikkiä eikä jatkuvaa jakaumaa → erilliset tasot" gives the right cause, and the hydrogen analogy fits the slot's täsmennys. The answer recomputes to 1173,2 + 1332,5 = 2505,7 keV.
+- lesson.md:106: the text now says "elektroninsieppaus" like the formula label. "tyttärytimen" → "tytärytimen" is spelling only, and no number changed.
+- Recomputed in one script: chain counts, Co-60 sum.
+- The content hash was 51f04ef63f391426 at the start and at the end.

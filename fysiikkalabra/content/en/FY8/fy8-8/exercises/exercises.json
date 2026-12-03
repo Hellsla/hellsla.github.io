@@ -37,10 +37,11 @@
     {
       "id": "fy8-8-L1-04",
       "level": 1,
-      "text": "The americium-241 of a smoke detector emits gamma photons with an energy of $59.54\\,\\text{keV}$ (NNDC NuDat 3). Calculate the wavelength of the photon in picometres ($1\\,\\text{pm} = 10^{-12}\\,\\text{m}$) ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{keV} = 1000\\,\\text{eV}$, $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$).",
-      "answer": 20.8,
-      "unit": "pm",
-      "tolerance": 0.02
+      "text": "Nitrogen-13 ${}^{13}_{7}\\text{N}$ is a short-lived source of positrons used in medicine. It decays by beta plus decay. Write the complete decay equation, with the daughter nucleus, the positron ${}^{0}_{+1}\\text{e}$ and the neutrino $\\nu$.\n\nThe atomic number of the daughter nucleus is entered in the answer field.",
+      "answer": 6,
+      "unit": "",
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-8-L1-05",
@@ -49,7 +50,17 @@
       "answer": 10,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 9,
+          "feedback": "The number 9 is the neutron number of the parent nucleus; a proton turns into a neutron, so there is one more neutron."
+        },
+        {
+          "value": 8,
+          "feedback": "The number 8 is the proton number of the daughter nucleus; the neutron number is the mass number minus the proton number."
+        }
+      ]
     },
     {
       "id": "fy8-8-L1-06",
@@ -92,7 +103,17 @@
       "answer": 136,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 138,
+          "feedback": "The number 138 is the neutron number of the parent nucleus; the alpha particle takes two neutrons out of the nucleus."
+        },
+        {
+          "value": 134,
+          "feedback": "An alpha particle has four nucleons but only two neutrons, so four neutrons are not subtracted."
+        }
+      ]
     },
     {
       "id": "fy8-8-L1-08",
@@ -125,7 +146,17 @@
       "answer": 82,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 84,
+          "feedback": "The number 84 is the atomic number after the beta minus decay only; the alpha decay lowers it by two more."
+        },
+        {
+          "value": 80,
+          "feedback": "A beta minus decay raises the atomic number by one; it does not lower it."
+        }
+      ]
     },
     {
       "id": "fy8-8-L2-03",
@@ -142,12 +173,22 @@
       "answer": 138,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 142,
+          "feedback": "The number 142 is the neutron number of the parent nucleus; the three decays change it."
+        },
+        {
+          "value": 140,
+          "feedback": "The number 140 is the neutron number after the alpha decay; each beta minus decay removes one more neutron."
+        }
+      ]
     },
     {
       "id": "fy8-8-L2-05",
       "level": 2,
-      "text": "The table gives the proton number $Z$ and the neutron number $N$ of six radioactive nuclei before decay, and the numbers $Z'$ and $N'$ of the daughter nucleus after decay. The numbers are from the main decay modes of the nuclei (NNDC NuDat 3).\n\na) Deduce the decay mode of each row: alpha, beta minus, beta plus or gamma decay.\n\nb) Calculate in how many of the rows the nucleus decays by beta minus decay.\n\nc) (optional) What else would have to be observed to conclude that this decay was specifically a β⁺ decay?\n\nThe result of part b) is entered in the answer field.",
+      "text": "The table gives the proton number $Z$ and the neutron number $N$ of six radioactive nuclei before decay, and the numbers $Z'$ and $N'$ of the daughter nucleus after decay. The numbers are from the main decay modes of the nuclei (NNDC NuDat 3).\n\na) Deduce the decay mode of each row: alpha, beta minus, beta plus or gamma decay.\n\nb) Calculate in how many of the rows the nucleus decays by beta minus decay.\n\nc) (optional) What else would have to be observed to conclude that the decay in the Na-22 row was specifically a $\\beta^{+}$ decay?\n\nThe result of part b) is entered in the answer field.",
       "kind": [
         "data",
         "reasoning"
@@ -228,7 +269,7 @@
       "id": "fy8-8-L2-07",
       "level": 2,
       "core": true,
-      "text": "A gamma spectrometer sorts the pulses of the detector into channels according to the height of the pulse, so its channel number is proportional to the energy of the photon. The energy scale is obtained by calibrating the device with sources whose gamma line energies are known. The table gives the channel number of the peak for four lines (example data, energies NNDC NuDat 3). The peak of an unknown source falls on channel $1531$.\n\na) Draw a graph in which $E_\\gamma$ is a function of the channel number, and fit a straight line to the points.\n\nb) Read from the line the energy $E_\\gamma$ of the unknown peak in kiloelectronvolts.\n\nc) Explain why fitting a straight line is better than joining two points.\n\nThe result of part b) is entered in the answer field.",
+      "text": "A gamma spectrometer sorts the pulses of the detector into channels according to the height of the pulse, so its channel number depends linearly on the energy of the photon. The energy scale is obtained by calibrating the device with sources whose gamma line energies are known. The table gives the channel number of the peak for four lines (example data, energies NNDC NuDat 3). The peak of an unknown source falls on channel $1531$.\n\na) Draw a graph in which $E_\\gamma$ is a function of the channel number, and fit a straight line to the points.\n\nb) Read from the line the energy $E_\\gamma$ of the unknown peak in kiloelectronvolts.\n\nc) Explain why fitting a straight line is better than joining two points.\n\nThe result of part b) is entered in the answer field.",
       "kind": [
         "experiment",
         "data",
@@ -325,7 +366,17 @@
       "answer": 4,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 6,
+          "feedback": "The number 6 is the number of alpha decays; the question asks for beta minus decays."
+        },
+        {
+          "value": 8,
+          "feedback": "The number 8 is the total change $90 - 82$ of the atomic number; the alpha decays lower it by $12$, which must be taken into account."
+        }
+      ]
     },
     {
       "id": "fy8-8-L3-02",
@@ -342,12 +393,22 @@
       "answer": 87,
       "unit": "",
       "tolerance": 0.02,
-      "exact": true
+      "exact": true,
+      "mistakes": [
+        {
+          "value": 88,
+          "feedback": "The number 88 is the atomic number of the nucleus that undergoes the alpha decay; X first decayed by beta minus decay, which raises the atomic number by one."
+        },
+        {
+          "value": 89,
+          "feedback": "A beta minus decay raises the atomic number, so the atomic number of X is smaller than that of the nucleus that decays by alpha decay, not larger."
+        }
+      ]
     },
     {
       "id": "fy8-8-L3-04",
       "level": 3,
-      "text": "Radon-222 ${}^{222}_{86}\\text{Rn}$ is a member of the uranium series, and the series ends in stable lead-206, ${}^{206}_{82}\\text{Pb}$. The table lists members of the series in order, and each nucleus is the daughter nucleus of the previous one (NNDC NuDat 3). The series has only alpha and beta minus decays.\n\na) Deduce the decay mode of each transition from the table.\n\nb) The nuclei between Pb-210 and Pb-206 are missing. Calculate how many alpha and how many beta minus decays there are between them.\n\nc) Calculate how many beta minus decays there are in the whole series from Rn-222 to Pb-206. Check the result by calculating the number of alpha decays from the change in the mass number and substituting it into the change in the atomic number.\n\nd) Justify why alpha decays alone could not take radon to lead-206.\n\nThe number of beta minus decays in part c) is entered in the answer field.",
+      "text": "Radon-222 ${}^{222}_{86}\\text{Rn}$ is a member of the uranium series, and the series ends in stable lead-206, ${}^{206}_{82}\\text{Pb}$. The table lists members of the series in order, and each nucleus is the daughter nucleus of the previous one except the last: there are further nuclei between Pb-210 and Pb-206 (NNDC NuDat 3). The series has only alpha and beta minus decays.\n\na) Deduce the decay mode of each transition from the table.\n\nb) The nuclei between Pb-210 and Pb-206 are missing. Calculate how many alpha and how many beta minus decays there are between them.\n\nc) Calculate how many beta minus decays there are in the whole series from Rn-222 to Pb-206. Check the result by calculating the number of alpha decays from the change in the mass number and substituting it into the change in the atomic number.\n\nd) Justify why alpha decays alone could not take radon to lead-206.\n\nThe number of beta minus decays in part c) is entered in the answer field.",
       "kind": [
         "data",
         "reasoning",
