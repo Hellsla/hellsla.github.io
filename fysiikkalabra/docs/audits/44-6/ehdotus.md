@@ -14,23 +14,21 @@ Opettajan päätös (B 190): piirakka julkaistaan epävarmuusmerkinnän kanssa. 
 
 `pie` (`lessons/units/fy9-koe/figures.py`): piirakka kahdeksasta moduulista, myötäpäivään FY1…FY8 kellon 12:sta 40° kierrettynä. Moduulitunnus ja kokonaisprosentti suoraan kuvassa johdeviivan päässä (väri ei ole ainoa tieto), ei erillistä selitetaulukkoa, tausta läpinäkyvä (SVG:llä ei ole taustasuorakulmiota; sivun kortti on sivuston oma), kuvan värit ovat sivuston kuvapaletista, tekstit LaTeX:lla. Kuvat: `fi-jalkeen-390.png`, `fi-jalkeen-1280.png` (ja `en-` ja `fi-easy-`). Ennen-tila: sama kohta ilman tätä lohkoa (*Tehtävien valinta* → *Ajankäyttö*); ulkoasun muutosta ei ole muualla. `check_layout.py` hyväksyi sivun 390 px:ssä kaikilla kolmella kielellä.
 
-## Luvut (52 tehtävän otos, oma luokittelu)
+## Luvut (160 tehtävää, opettajan jakauma; opettajan valinta b, 2026-12-03)
 
-Lähde: `docs/audits/2026-12-02-yo-fysiikka-luokittelu-tarkistus.md`, kohta 6. FY1 1 · FY2 2 · FY3 9 · FY4 9 · FY5 10 · FY6 8 · FY7 3 · FY8 10 tehtävää → **2 · 4 · 17 · 17 · 19 · 15 · 6 · 19 %** (kokonaisprosentit; summa 99 pyöristyksen takia).
-
-**Huomio opettajalle:** toimeksiannon §5 lukujakauma (FY1 4 · FY2 9 · FY3 24 · FY4 25 · FY5 27 · FY6 22 · FY7 24 · FY8 25 / 160 eli 3 · 6 · 15 · 16 · 17 · 14 · 15 · 16 %) on eri aineisto kuin 52 tehtävän otos; otoksessa FY7 on 6 % (odotus 15 %). Koordinaattorin ohjeen mukaan kuva käyttää otosta. Jos opettaja haluaa kuvaan oman 160 tehtävän jakaumansa, vaihto on yksi rivi (`PIE` `figures.py`:ssä), mutta silloin johdannon sanat "52 tehtävän otoksessa" muuttuvat. Opettaja päättää kumpi.
+Lähde: toimeksiannon §5 (`docs/fy9/kehittaminen-toimeksianto-2026-12-02.md`): FY1 4 · FY2 9 · FY3 24 · FY4 25 · FY5 27 · FY6 22 · FY7 24 · FY8 25 tehtävää, yhteensä 160 → **3 · 6 · 15 · 16 · 17 · 14 · 15 · 16 %** (kokonaisprosentit, tavallinen pyöristys; summa 102 pyöristyksen takia). Kuva ei käytä 52 tehtävän otokseni luokitusta (`docs/audits/2026-12-02-yo-fysiikka-luokittelu-tarkistus.md`), jossa FY7 oli vain 6 %. Tämä jakauma on opettajan oma, eikä sitä ole tehtävä tehtävältä tarkistettu (raportti: 52 tehtävän otoksessa oma luokitukseni poikkesi FY7:n osalta).
 
 ## Tekstit (fi; en ja fi-easy pysyvän hyväksynnän A1 mukaan, jos fi hyväksytään)
 
 **Alaotsikko:** *Mihin moduuleihin tehtävät jakautuvat*
 
-**Johdanto:** Kuvassa on valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 52 tehtävän otoksessa. Otos on poimittu kaikista 16 kokeesta (kevät 2019 – syksy 2026). Jokainen tehtävä on luokiteltu yhteen pääosaan, vaikka moni tehtävä yhdistää useita moduuleja.
+**Johdanto:** Kuvassa on valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 16 kokeessa (kevät 2019 – syksy 2026), yhteensä 160 tehtävää. Jokainen tehtävä on luokiteltu yhteen pääosaan, vaikka moni tehtävä yhdistää useita moduuleja.
 
 **Epävarmuusmerkintä (opettajan pyynnöstä lyhennetty 2026-12-03):** **Alustava luokittelu, ei YTL:n virallinen tilasto.** Osuudet ovat suuntaa antavia.
 
 (en: *A preliminary classification, not an official YTL statistic. The shares are only a guide.* fi-easy: *Tämä on alustava luokittelu, ei YTL:n virallinen tilasto. Luvut näyttävät vain suunnan.*)
 
-**Kuvan kuvaus (aria-label, fi):** Piirakkadiagrammi: fysiikan ylioppilaskokeen valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 52 tehtävän otoksessa, pyöristetyt osuudet. FY1 2 prosenttia, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, FY7 6 ja FY8 19 prosenttia. Alustava luokittelu, ei virallinen tilasto.
+**Kuvan kuvaus (aria-label, fi):** Piirakkadiagrammi: fysiikan ylioppilaskokeen valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 16 kokeessa, yhteensä 160 tehtävää, pyöristetyt osuudet. FY1 3 prosenttia, FY2 6, FY3 15, FY4 16, FY5 17, FY6 14, FY7 15 ja FY8 16 prosenttia. Alustava luokittelu, ei virallinen tilasto.
 
 English and Selkeä suomi versions are in `content/en/units/fy9-koe/unit.md` and `content/fi-easy/units/fy9-koe/unit.md` (same place, same figure; the aria-labels in the `figures.json` files).
 

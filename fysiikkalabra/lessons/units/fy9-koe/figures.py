@@ -145,10 +145,10 @@ def graph():
     return f.svg()
 
 
-# pie: the module shares of the optional exam tasks (2-11) of a 52-task sample of the 16 exams 2019 spring - 2026 autumn,
-# classified by one reader into one main module each (docs/audits/2026-12-02-yo-fysiikka-luokittelu-tarkistus.md, section 6).
+# pie: the module shares of the 160 optional exam tasks (2-11) of the 16 exams 2019 spring - 2026 autumn, the teacher's
+# classification into one main module each (docs/fy9/kehittaminen-toimeksianto-2026-12-02.md section 5; B 190 and the teacher's choice b 2026-12-03).
 # A preliminary pedagogical classification, not an official YTL statistic; the shares are whole percent, never more exact.
-PIE = [("FY1", 1), ("FY2", 2), ("FY3", 9), ("FY4", 9), ("FY5", 10), ("FY6", 8), ("FY7", 3), ("FY8", 10)]
+PIE = [("FY1", 4), ("FY2", 9), ("FY3", 24), ("FY4", 25), ("FY5", 27), ("FY6", 22), ("FY7", 24), ("FY8", 25)]
 PIE_FILL = [SAND_LIGHT, HEAT_LIGHT, COLD_LIGHT, GOOD_LIGHT, ICE, HOT_LIGHT, WATER_LIGHT, ALUMINIUM]
 
 
@@ -158,8 +158,8 @@ def pie():
     Labels sit outside on leader lines; labels of small neighbouring slices are pushed apart. No background."""
     total = sum(v for _, v in PIE)
     f = Fig("fy9koe-pie", 330, "Piirakkadiagrammi: fysiikan ylioppilaskokeen valinnaisten tehtävien (tehtävät 2–11) jakautuminen "
-            "moduuleihin 52 tehtävän otoksessa, pyöristetyt osuudet. FY1 2 prosenttia, FY2 4, FY3 17, FY4 17, FY5 19, FY6 15, "
-            "FY7 6 ja FY8 19 prosenttia. Alustava luokittelu, ei virallinen tilasto.")
+            "moduuleihin 16 kokeessa, yhteensä 160 tehtävää, pyöristetyt osuudet. FY1 3 prosenttia, FY2 6, FY3 15, FY4 16, FY5 17, FY6 14, "
+            "FY7 15 ja FY8 16 prosenttia. Alustava luokittelu, ei virallinen tilasto.")
     cx, cy, r = 300, 165, 100
     a = math.radians(40)                        # the first slice starts 40 degrees clockwise from the top
     labels = []
@@ -170,7 +170,7 @@ def pie():
         big = 1 if da > math.pi else 0
         f.path(f"M{n(cx)},{n(cy)} L{n(x1)},{n(y1)} A{r},{r} 0 {big} 1 {n(x2)},{n(y2)} Z", fill=fill, stroke=INK, w=2)
         m = a + da / 2
-        labels.append((name, round(100 * v / total), m))
+        labels.append((name, int(100 * v / total + 0.5), m))
         a += da
     for side in (1, -1):                         # right side labels, then left side labels
         side_l = sorted((L for L in labels if (math.sin(L[2]) >= 0) == (side == 1)), key=lambda L: -math.cos(L[2]))
