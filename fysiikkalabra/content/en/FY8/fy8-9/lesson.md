@@ -138,6 +138,17 @@ A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}
 ```
 where $A_0$ is the activity at the time $t = 0$. The mass of the undecayed substance decreases in the same way, because it is proportional to the number of nuclei.
 
+### Time from the decay law
+If the fraction of nuclei that remains is known and the elapsed time is wanted, the exponent $t/T_{1/2}$ has to be brought out of the power. This is done by taking the natural logarithm $\ln$ of both sides, because $\ln(a^b) = b\ln a$. The starting point is $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$, which is first divided by $N_0$:
+```latex
+\begin{aligned}
+\frac{N}{N_0} &= \left(\frac{1}{2}\right)^{t/T_{1/2}} \\
+\ln\frac{N}{N_0} &= \frac{t}{T_{1/2}}\ln\frac{1}{2} = -\frac{t}{T_{1/2}}\ln 2 \\
+t &= T_{1/2}\,\frac{\ln(N_0/N)}{\ln 2}
+\end{aligned}
+```
+The same formula works for activity when $N_0/N$ is replaced by the ratio $A_0/A$, and for mass with the ratio $m_0/m$. When the time is solved with this formula, $T_{1/2}$ and $t$ are in the same unit, and the ratio $N_0/N$ must be greater than $1$.
+
 ```pysahdy
 The half-life of substance B is twice the half-life of substance A. Which has the larger decay constant, and by what factor?
 ---

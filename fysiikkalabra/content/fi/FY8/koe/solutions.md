@@ -314,7 +314,7 @@ Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa kaist
 
 ### Hyväksytään myös
 - Kohdassa a $\ln N$ ajan funktiona ja siihen sovitettu suora; tällöin kulmakertoimen vastaluku on $\lambda$.
-- Kohdassa c eksponenttisovitus mittausaineistoon (esimerkiksi taulukkolaskennalla); tulos $\lambda = 0{,}21\text{–}0{,}23\,\text{min}^{-1}$ ja $N = 28\text{–}34$.
+- Kohdassa c eksponenttisovitus mittausaineistoon (esimerkiksi taulukkolaskennalla); tulos $\lambda = 0{,}21\text{–}0{,}23\,\text{min}^{-1}$ ja $N = 26\text{–}35$.
 
 ## fy8-k4
 
