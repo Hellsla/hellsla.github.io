@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Falling is the first motion in which the speed itself changes: the $(t, v)$ graph of free fall is a straight line through the origin whose slope is the acceleration of free fall $g = 9.81\\,\\text{m/s}^2$, and experiments show that in a vacuum mass does not affect falling but in air air resistance does.",
+  "contribution": "Falling is the first motion in which the speed itself changes: the $(t, v)$ graph of free fall is a straight line through the origin whose slope is the acceleration of free fall $g = 9.81\\,\\text{m/s}^2$, and in the simulation model mass does not affect falling in a vacuum, but in air air resistance slows a light ball more.",
   "learn": [
     "calculate the speed of a freely falling object with the formula $v = g\\,t$.",
     "read the acceleration of free fall from the slope of the $(t, v)$ graph.",
@@ -30,17 +30,17 @@
           "feedback": "You multiplied the distance by the time. Average speed is the distance divided by the time, $v = s : t$, and the unit $\\text{m} \\cdot \\text{s}$ of the product is not a unit of speed."
         },
         {
-          "text": "$1.1\\,\\text{m/s}$",
-          "feedback": "Correct: $$\\begin{aligned} v &= \\frac{s}{t} \\\\ &= \\frac{1.4\\,\\text{m}}{1.3\\,\\text{s}} \\\\ &= 1.1\\,\\text{m/s} \\end{aligned}$$. In uniform motion the speed stays the same. The speed of the falling hammer changes, so this is the average speed over the whole interval. In this chapter you investigate motion in which the speed itself changes.",
-          "correct": true
+          "text": "$2.7\\,\\text{m/s}$",
+          "feedback": "You added the distance and the time. Distance and time are different quantities (units $\\text{m}$ and $\\text{s}$), so they cannot be added. Speed comes from the quotient $v = s : t$."
         },
         {
           "text": "$0.93\\,\\text{m/s}$",
           "feedback": "You divided the time by the distance. Speed tells the distance per unit of time, so the distance is divided by the time: $v = s : t$."
         },
         {
-          "text": "$2.7\\,\\text{m/s}$",
-          "feedback": "You added the distance and the time. Distance and time are different quantities (units $\\text{m}$ and $\\text{s}$), so they cannot be added. Speed comes from the quotient $v = s : t$."
+          "text": "$1.1\\,\\text{m/s}$",
+          "feedback": "Correct: $$\\begin{aligned} v &= \\frac{s}{t} \\\\ &= \\frac{1.4\\,\\text{m}}{1.3\\,\\text{s}} \\\\ &= 1.1\\,\\text{m/s} \\end{aligned}$$. In uniform motion the speed stays the same. The speed of the falling hammer changes, so this is the average speed over the whole interval. In this chapter you investigate motion in which the speed itself changes.",
+          "correct": true
         }
       ]
     },
@@ -113,7 +113,7 @@
       "type": "sim",
       "text": "In the simulation two balls of the same size fall from rest, and their speeds are plotted on the $(t, v)$ graph.",
       "howto": "Press *Drop* or drag the *Moment $t$* slider and watch how the balls fall and how the graph is drawn. Choose the *Environment* (vacuum or air) and adjust the masses of the balls. The length of the arrow is the speed, and the points mark whole seconds. The dashed line is the formula $v = g\\,t$.",
-      "model": "The values are model values calculated by the simulation, not measurements. The balls are the same size, and they start from rest. In a vacuum the acceleration of the balls is always the acceleration of free fall $g = 9.81\\,\\text{m/s}^2$. In air the diameter of the ball is $0.20\\,\\text{m}$, and the air slows the ball more the faster it moves. Wind and the rotation of the ball are ignored.",
+      "model": "The values are model values calculated by the simulation, not measurements. The balls are the same size, and they start from rest. In a vacuum the acceleration of the balls is always the acceleration of free fall $g = 9.81\\,\\text{m/s}^2$. In air the diameter of the ball is $0.20\\,\\text{m}$, and the air slows the ball more the faster it moves. Wind, the rotation of the ball and buoyancy are ignored.",
       "calc": "In a vacuum the speed is calculated with the formula $v = g\\,t$. The quotient $v : t$ tells how much the speed has increased per second on average since the ball started from rest. In air the increase in speed slows down as the speed grows, and the speed approaches a terminal speed. For a light ball the terminal speed is smaller than for a heavy one, so $v : t$ stays smaller for the light ball."
     },
     {
@@ -224,11 +224,11 @@
       "min": 3,
       "question": {
         "type": "choice",
-        "prompt": "What does the table show about the effect of mass on speed in a vacuum?",
+        "prompt": "What does the model's table tell about the effect of mass on speed in a vacuum?",
         "choices": [
           {
             "text": "The speed is the same for all masses, about $29.4\\,\\text{m/s}$.",
-            "feedback": "Correct. The mass of ball B was changed to many times its value, but its speed did not change and was the same as that of ball A on every row. In a vacuum mass does not affect the speed.",
+            "feedback": "Correct. The mass of ball B was changed to many times its value, but its speed did not change and was the same as that of ball A on every row. In this model (the simulation) mass does not affect the speed in a vacuum. The table is calculated by the model, not measured, so it does not prove the fact but shows what the model gives; in nature the fact is shown by experiments in a vacuum, such as the hammer and the feather dropped on the Moon.",
             "correct": true
           },
           {
@@ -241,7 +241,7 @@
           },
           {
             "text": "Nothing can be concluded from the table, because ball A stays the same all the time.",
-            "feedback": "Ball A is the point of comparison: its speed stays the same, and the speed of ball B is the same as the speed of ball A on every row. This is exactly what shows that mass does not matter."
+            "feedback": "Ball A is the point of comparison: its speed stays the same, and the speed of ball B is the same as the speed of ball A on every row. This is exactly what tells that mass does not matter in the model."
           }
         ]
       }
@@ -293,7 +293,7 @@
         "choices": [
           {
             "text": "In air, of two balls of the same size the heavier one is faster, but both stay below the value $g\\,t = 39.2\\,\\text{m/s}$.",
-            "feedback": "Correct. The speed of ball B increases with mass but does not exceed $39.2\\,\\text{m/s}$. Air slows a light ball more, so in air the speed differs from the formula $v = g\\,t$ more the lighter the ball is.",
+            "feedback": "Correct. The speed of ball B increases with mass but does not exceed $39.2\\,\\text{m/s}$. The balls are of the same size, but air resistance slows the fall more the smaller the mass of the ball is. Mass matters in air only because air resistance is also acting.",
             "correct": true
           },
           {
@@ -336,7 +336,7 @@
             "feedback": "You divided the time by the speed. The slope is the rise divided by the run: $\\dfrac{\\Delta v}{\\Delta t}$."
           }
         ],
-        "solution": "**Given:** two points on the fitted line: the origin $(t_1;\\, v_1) = (0\\,\\text{s};\\, 0\\,\\text{m/s})$ and a point read from the graph $(t_2;\\, v_2) \\approx (0.50\\,\\text{s};\\, 4.9\\,\\text{m/s})$\n\n**Find:** the slope of the line, that is, the acceleration of free fall $g$ in $\\text{m/s}^2$\n\n**Principle:** The ball is in free fall, so its $(t, v)$ graph is a straight line, and the slope of the line is the acceleration of free fall. The measurements contain error, so the slope is calculated from points on the fitted line and not from a single measurement.\n\n**Reading the graph:** The origin is given. Read the other point at the moment $t = 0.50\\,\\text{s}$: from this position go up to the line and from there left to the $v$ axis. The line is slightly below the grid line $5\\,\\text{m/s}$, so we read $v_2 \\approx 4.9\\,\\text{m/s}$. The grid lines are $1\\,\\text{m/s}$ apart, so the value can be read to about a tenth. For points far apart the reading error is small compared with the change.\n\n**Formula:** $g = \\dfrac{\\Delta v}{\\Delta t} = \\dfrac{v_2 - v_1}{t_2 - t_1}$\n\n**Conversions:** The speed is in $\\text{m/s}$ and the time in seconds, so no conversions are needed.\n\n**Substitution:** $g = \\dfrac{4.9\\,\\text{m/s} - 0\\,\\text{m/s}}{0.50\\,\\text{s} - 0\\,\\text{s}} = \\dfrac{4.9\\,\\text{m/s}}{0.50\\,\\text{s}} = 9.8\\,\\text{m/s}^2$\n\n**Answer:** $9.8\\,\\text{m/s}^2$, two significant figures, because the value read from the graph, $4.9\\,\\text{m/s}$, and the time $0.50\\,\\text{s}$ have two figures. The measured points deviate from the line by about $0.1\\,\\text{m/s}$, so as a rough estimate the uncertainty of the slope with this data is about $0.2\\,\\text{m/s}^2$.\n\n**Reasonableness:** The result is close to the table value $9.81\\,\\text{m/s}^2$. Check from the table: the last measurement gives $\\dfrac{4.9\\,\\text{m/s}}{0.5\\,\\text{s}} = 9.8\\,\\text{m/s}^2$ and the middle one $\\dfrac{2.9\\,\\text{m/s}}{0.3\\,\\text{s}} = 9.7\\,\\text{m/s}^2$, which is almost the same value. The slope is positive, because the graph rises."
+        "solution": "**Given:** two points on the fitted line: the origin $(t_1;\\, v_1) = (0\\,\\text{s};\\, 0\\,\\text{m/s})$ and a point read from the graph $(t_2;\\, v_2) \\approx (0.50\\,\\text{s};\\, 4.9\\,\\text{m/s})$\n\n**Find:** the slope of the line, that is, the acceleration of free fall $g$ in $\\text{m/s}^2$\n\n**Principle:** The ball is in free fall, so its $(t, v)$ graph is a straight line, and the slope of the line is the acceleration of free fall. The measurements contain error, so the slope is calculated from points on the fitted line and not from a single measurement.\n\n**Reading the graph:** The origin is given. Read the other point at the moment $t = 0.50\\,\\text{s}$: from this position go up to the line and from there left to the $v$ axis. The line is slightly below the grid line $5\\,\\text{m/s}$, so we read $v_2 \\approx 4.9\\,\\text{m/s}$. The grid lines are $1\\,\\text{m/s}$ apart, so the value can be read to about a tenth. For points far apart the reading error is small compared with the change.\n\n**Formula:** $g = \\dfrac{\\Delta v}{\\Delta t} = \\dfrac{v_2 - v_1}{t_2 - t_1}$\n\n**Conversions:** The speed is in $\\text{m/s}$ and the time in seconds, so no conversions are needed.\n\n**Substitution:** $g = \\dfrac{4.9\\,\\text{m/s} - 0\\,\\text{m/s}}{0.50\\,\\text{s} - 0\\,\\text{s}} = \\dfrac{4.9\\,\\text{m/s}}{0.50\\,\\text{s}} = 9.8\\,\\text{m/s}^2$\n\n**Answer:** $9.8\\,\\text{m/s}^2$, two significant figures, because the value read from the graph, $4.9\\,\\text{m/s}$, and the time $0.50\\,\\text{s}$ have two figures. The measured points deviate from the line by at most about $0.04\\,\\text{m/s}$, so as a rough estimate the uncertainty of the slope with this data is about $0.1\\,\\text{m/s}^2$.\n\n**Reasonableness:** The result is close to the table value $9.81\\,\\text{m/s}^2$. Check from the table: the last measurement gives $\\dfrac{4.9\\,\\text{m/s}}{0.5\\,\\text{s}} = 9.8\\,\\text{m/s}^2$ and the middle one $\\dfrac{2.9\\,\\text{m/s}}{0.3\\,\\text{s}} = 9.7\\,\\text{m/s}^2$, which is almost the same value. The slope is positive, because the graph rises."
       }
     },
     {
@@ -356,7 +356,7 @@
         "I say that in air the speed stays smaller than $g\\,t$ and that the difference is larger for the light ball.",
         "I say that the numbers are values from the simulation model, not measurements."
       ],
-      "model": "According to the values of the simulation model, in a vacuum the speed increases by the same amount every second: at the moments $1.0\\,\\text{s}$, $2.0\\,\\text{s}$ and $3.0\\,\\text{s}$ the speed was about $9.8\\,\\text{m/s}$, $19.6\\,\\text{m/s}$ and $29.4\\,\\text{m/s}$. The increase in speed per second is therefore constant, $g = 9.81\\,\\text{m/s}^2$, and the speed is $v = g\\,t$. The mass of the ball did not matter: when the mass of ball B changed, its speed on every row was the same as the speed of ball A. In air the speed stayed smaller than $g\\,t$: at the moment $4.0\\,\\text{s}$ the speed of the light ball ($0.1\\,\\text{kg}$) was only about $10.5\\,\\text{m/s}$, whereas that of the heavy ball ($10\\,\\text{kg}$) was about $37.5\\,\\text{m/s}$ and the value of the formula is $39.2\\,\\text{m/s}$. The difference comes from the air, not from mass as such. The numbers in experiments 1 and 2 are values of the simulation model, and they repeat the formula $v = g\\,t$ rather than prove it; the effect of air shows only in experiment 3."
+      "model": "According to the values of the simulation model, in a vacuum the speed increases by the same amount every second: at the moments $1.0\\,\\text{s}$, $2.0\\,\\text{s}$ and $3.0\\,\\text{s}$ the speed was about $9.8\\,\\text{m/s}$, $19.6\\,\\text{m/s}$ and $29.4\\,\\text{m/s}$. The increase in speed per second is therefore constant, $g = 9.81\\,\\text{m/s}^2$, and the speed is $v = g\\,t$. In the model the mass of the ball did not matter: when the mass of ball B changed, its speed on every row was the same as the speed of ball A. In air the speed stayed smaller than $g\\,t$: at the moment $4.0\\,\\text{s}$ the speed of the light ball ($0.1\\,\\text{kg}$) was only about $10.5\\,\\text{m/s}$, whereas that of the heavy ball ($10\\,\\text{kg}$) was about $37.5\\,\\text{m/s}$ and the value of the formula is $39.2\\,\\text{m/s}$. The balls were of the same size, so the difference comes from air resistance: it slows the fall more the smaller the mass is, and mass matters only because air is present. The numbers in experiments 1 and 2 are values of the simulation model, and they repeat the formula $v = g\\,t$ rather than prove it; the effect of air shows only in experiment 3."
     },
     {
       "id": "theory",
@@ -540,11 +540,11 @@
       "prompt": "Explain in your own words why a feather falls more slowly than a hammer in air but equally fast in a vacuum, and how the acceleration of free fall can be read from a $(t, v)$ graph.",
       "criteria": [
         "I say that in a vacuum all objects have the same acceleration of free fall $g$ regardless of mass.",
-        "I say that air slows a light, wide object, the feather, more than a small, dense object.",
+        "I say that air resistance slows the fall more the smaller the mass is for objects of the same size at the same speed, and that a feather has a large surface and a small mass, so it falls more slowly in air.",
         "I say that the acceleration of free fall is the slope $\\dfrac{\\Delta v}{\\Delta t}$ of the line on the $(t, v)$ graph.",
         "I use the units correctly: speed in $\\text{m/s}$ and acceleration in $\\text{m/s}^2$."
       ],
-      "model": "The acceleration of free fall $g = 9.81\\,\\text{m/s}^2$ is the same for all objects when there is no air resistance, so in a vacuum a feather and a hammer fall equally fast, as was seen on the Moon. In air the air slows a wide, light feather much more than a hammer, so the feather falls more slowly. The difference is caused by the air, not by mass as such. The acceleration of free fall is read from the $(t, v)$ graph as the slope of the line: choose two points on the line far apart from each other and calculate $g = \\dfrac{\\Delta v}{\\Delta t}$. When the object starts from rest, the line starts from the origin."
+      "model": "The acceleration of free fall $g = 9.81\\,\\text{m/s}^2$ is the same for all objects when there is no air resistance, so in a vacuum a feather and a hammer fall equally fast, as was seen on the Moon. In air air resistance slows a feather much more than a hammer, because a feather has a large surface and a small mass, so the feather falls more slowly. Mass matters in air only because air resistance is also acting. The acceleration of free fall is read from the $(t, v)$ graph as the slope of the line: choose two points on the line far apart from each other and calculate $g = \\dfrac{\\Delta v}{\\Delta t}$. When the object starts from rest, the line starts from the origin."
     },
     {
       "id": "lahtolippu",

@@ -56,7 +56,7 @@ The centripetal force is not a new kind of force, and it is not drawn in the fre
   <foreignObject x="331.5" y="113.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}_\text{n}$</div></foreignObject>
 </svg>
 
-In the free-body diagram the car is drawn from behind, so the centre of the bend is on the left. In the vertical direction the car does not accelerate, so the support force $\overline{N}$ and the weight $\overline{G}$ cancel each other. The friction force $\overline{F}_\mu$ is left as the net force. If the road is slippery, static friction is not enough for this. Then the car turns less than the road does and drifts towards the outside of the bend, although nothing pushes it outwards.
+In the free-body diagram the car is drawn from behind, so the centre of the bend is on the left. In the vertical direction the car does not accelerate, so the support force $\overline{N}$ and the weight $\overline{G}$ cancel each other. The friction force $\overline{F}_\mu$ is left as the net force. If the road is slippery or the speed is too high, static friction is not enough for this. Then the car turns less than the road does and drifts towards the outside of the bend, although nothing pushes it outwards.
 
 ## Formula: Centripetal acceleration
 When an object moves in uniform circular motion, the magnitude of its centripetal acceleration is

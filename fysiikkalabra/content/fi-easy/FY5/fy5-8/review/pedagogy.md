@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e9d06d76f1718ba1
-
-Scope (teacher 2026-11-20, round 1): only the three new Pysähdy ja mieti blocks (fi-easy). Placement, physics, answerability and the opened state at 360 px were checked.
+CONTENT-HASH: e4543fab13d1c6f0
 
 ## Blocking
 None.
 
 ## Polish
-- Block 1 (palauttava voima, after the opening photo): answerable from the paragraph just above the figures, which says "siksi jousen voimaa kutsutaan myös palauttavaksi voimaksi"; the question mostly asks to recall that sentence. Placed after the photo and caption, a little far from that paragraph, but it works and gives nothing away that later tasks ask.
-- Block 2 (x-component positive: stretched or compressed?): it needs the sign rule, which the preceding paragraph states ("kun x < 0, F > 0"), so it is a one-step inversion. Fine as a pause; the later exercises and the inquiry check ask other cases.
-- Block 3 (stretched 2,0 cm stores 0,10 J, then 6,0 cm): good test of the quadratic idea against the linear-scaling slip; answer 9 · 0,10 J = 0,90 J is right and the reasoning is shown. It comes right after the paragraph explaining the 4x triangle, so it is answerable. The same numbers are not used in the exercises or the inquiry.
+- lesson.md:108 — "montako newtonia voimaa tarvitaan, kun jousta venytetään yhden metrin" is clear; "jousivakio kertoo" appears twice in a row (two sentences begin "Se kertoo"), which a short merge would smooth. Taste only.
 
 ## Checked
-- Physics of all three answers (F = -kx sign, E_p proportional to x^2): correct. Wording is clear and the language reads naturally (fi-easy); numbers with units are LaTeX; the three blocks are identical in meaning across the languages.
-- Rendering: each block opened at 360 px (own screenshot): fits the 328 px column, no horizontal scroll (page width 360), the answer button has a comfortable height, maths legible.
-- Nothing later asked by the chapter is answered by a block; the blocks do not give away the opening prediction.
-
-## Vanhan sisällön löydökset
-- Ei havaintoja (vanhaa sisältöä ei tutkittu muuten kuin uusien lohkojen ympäristön osalta).
+- Delta 1 (inquiry.json, Etsi virhe option feedback): the old text said the stretched spring pulls toward "tasapainoasemaansa". For a hanging body the equilibrium position is not the spring's rest length, so the old wording could confuse the student. The new "kohti asentoa, jossa jousi on lepopituudessaan" is the correct physics. It also matches the lesson's own x measured from the rest length. It still repairs the misconception (the force points opposite to the extension) and still names the real error, F2 acting on the spring.
+- Delta 2 (lesson.md:108, jousivakio): "yhtä venymämetriä kohti" was an awkward compound. "kun jousta venytetään yhden metrin" is natural Finnish, easier for the fi-easy reading level, and says the same thing as the glossary (N/m).
+- Neither change adds numbers, symbols or new terms. Nothing is disclosed before the student acts. The surrounding paragraph, the Pysähdy blocks and the figures keep their meaning.
+- Case endings and glossary terms (jousivakio, harmoninen voima, lepopituus) are correct in the changed sentences.
+- The earlier approval of the rest of the lesson stands. No capture was needed, because the change is wording only and the layout is unchanged.
