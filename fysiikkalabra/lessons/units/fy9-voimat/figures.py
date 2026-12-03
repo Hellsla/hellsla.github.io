@@ -70,53 +70,187 @@ def hero():
     return f.svg()
 
 
+# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
+# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
+# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
+# a quantity is always named by its label, never by its colour alone.
+from fbd import FORCE, VELOCITY, ACCEL
+PW, PH, FLOOR = 144, 74, "#fbfaf6"
+
+
+def _pic(f, x, y, draw):
+    f.rect(x, y, PW, PH, FLOOR, RULE, 1.5, 8)
+    f.add(f'<g transform="translate({n(x)},{n(y)})">'); draw(f); f.add("</g>")
+
+
+def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
+    return f.tex(x, y, tex, anchor, col, size=15, w=w)
+
+
+def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
+    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
+    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
+    for s in (1, -1):
+        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
+
+
+def _floor(f, y, rough=False, x0=8, x1=136):
+    f.line(x0, y, x1, y, INK, 2.5, cap="round")
+    if rough:
+        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
+
+
+def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
+    f.rect(cx - w / 2, yb - h, w, h, fill, WOOD_DARK, 2, 2)
+
+
+def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
+    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
+    f.line(x1, y, x2, y, col, 1.5)
+    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
+    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
+
+
+def _axes(f, x0, y0, x1, y1, xl, yl):
+    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
+    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
+    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
+
+
+def _layout(rows, top=98, gap=14, ch=126, extra=32):
+    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide) and `wide` puts the law on a line of its own."""
+    hs = [ch + (extra if r[5] else 0) for r in rows]
+    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
+    return ys, hs, ys[-1] + hs[-1] + 8
+
+
+def _cards(f, rows, ys, hs, x0=30, x1=372):
+    """One card per sign: the sign on top, then the choice and the law's pill on the left and the situation picture on the right."""
+    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
+        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
+        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
+        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
+        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
+        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
+        py = y + 126 + 16 if wide else y + 46 + PH - 16
+        f.rect(x0 + 14, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
+        f.tex(x0 + 14 + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
+        _pic(f, x1 - PW - 10, y + 46, pic)
+
+
+def _vo_tasapaino(f):
+    _floor(f, 46); _box(f, 48, 46)
+    _arr(f, 48, 36, 48, 62); _t(f, 54, 61, r"\overline{G}", FORCE, "start")
+    _arr(f, 58, 46, 58, 20); _t(f, 64, 14, r"\overline{N}", FORCE, "start")
+    _arr(f, 70, 36, 106, 36, VELOCITY, "motion"); _t(f, 112, 36, r"\overline{v}", VELOCITY, "start")
+
+
+def _vo_kiihtyy(f):
+    _floor(f, 46); _box(f, 62, 46)
+    _arr(f, 62, 36, 62, 62); _t(f, 68, 61, r"\overline{G}", FORCE, "start")
+    _arr(f, 72, 46, 72, 20); _t(f, 78, 14, r"\overline{N}", FORCE, "start")
+    _arr(f, 77, 36, 119, 36); _t(f, 124, 36, r"\overline{F}", FORCE, "start")
+    _arr(f, 47, 46, 25, 46); _t(f, 36, 58, r"\overline{F}_{\mu}", FORCE)
+    _arr(f, 8, 8, 40, 8, ACCEL, "motion"); _t(f, 46, 8, r"\overline{a}", ACCEL, "start")
+
+
+def _vo_momentit(f):
+    f.rect(10, 30, 124, 6, SAND_LIGHT, WOOD_DARK, 2, 1)                              # the plank
+    f.path("M62,36 L50,54 L74,54 Z", GRAIN, INK, 2)                                  # the support point
+    f.circle(62, 33, 3.5, INK)
+    for cx, w in ((38, 22), (110, 14)): f.rect(cx - w / 2, 18, w, 12, WHITE, MUTED, 2, 2)
+    _arr(f, 38, 24, 38, 50); _t(f, 33, 46, r"\overline{G}_1", FORCE, "end")
+    _arr(f, 110, 24, 110, 37); _t(f, 120, 45, r"\overline{G}_2", FORCE)
+    _dim(f, 38, 62, 57, r"r_1", MUTED, 9); _dim(f, 62, 110, 57, r"r_2", MUTED, 9)
+
+
+def _vo_koysi(f):
+    _floor(f, 48)
+    _box(f, 26, 48, 24, 18); _box(f, 96, 48, 32, 22)
+    _t(f, 26, 43, r"m_1", INK, "middle", 22); _t(f, 96, 44, r"m_2", INK, "middle", 22)
+    f.line(38, 38, 80, 38, MUTED, 1.5)
+    _arr(f, 38, 38, 58, 38); _arr(f, 80, 38, 60, 38)
+    _t(f, 44, 23, r"\overline{T}_1", FORCE); _t(f, 76, 23, r"\overline{T}_2", FORCE)
+    _arr(f, 112, 38, 136, 38); _t(f, 124, 24, r"\overline{F}", FORCE)
+    _arr(f, 30, 4, 66, 4, ACCEL, "motion"); _t(f, 72, 4, r"\overline{a}", ACCEL, "start")
+
+
+def _vo_kitkaton(f):
+    f.rect(8, 46, 128, 8, "#dbeaf5", None, 0, 3); _floor(f, 46)
+    for x in (30, 70, 108): f.line(x, 50, x + 12, 50, WHITE, 2, cap="round")
+    _box(f, 48, 46)
+    _arr(f, 48, 36, 48, 62); _t(f, 54, 61, r"\overline{G}", FORCE, "start")
+    _arr(f, 58, 46, 58, 20); _t(f, 64, 14, r"\overline{N}", FORCE, "start")
+    _arr(f, 70, 36, 106, 36, VELOCITY, "motion"); _t(f, 112, 36, r"\overline{v}", VELOCITY, "start")
+
+
+def _vo_liukuu(f):
+    _floor(f, 46, True); _box(f, 78, 46)
+    _arr(f, 78, 36, 78, 62); _t(f, 84, 61, r"\overline{G}", FORCE, "start")
+    _arr(f, 88, 46, 88, 20); _t(f, 94, 14, r"\overline{N}", FORCE, "start")
+    _arr(f, 63, 46, 36, 46); _t(f, 40, 33, r"\overline{F}_{\mu}", FORCE)
+    _arr(f, 14, 10, 48, 10, VELOCITY, "motion"); _t(f, 54, 10, r"\overline{v}", VELOCITY, "start")
+
+
+def _vo_lepo(f, dx=30, lab=r"\overline{F}_{\mu}"):
+    _floor(f, 46, True); _box(f, 70, 46)
+    _arr(f, 70, 36, 70, 62); _t(f, 76, 61, r"\overline{G}", FORCE, "start")
+    _arr(f, 80, 46, 80, 20); _t(f, 86, 14, r"\overline{N}", FORCE, "start")
+    _arr(f, 85, 36, 85 + dx, 36); _t(f, 91 + dx, 36, r"\overline{F}", FORCE, "start")
+    _arr(f, 55, 46, 55 - dx, 46); _t(f, 55 - dx / 2 - 2, 33, lab, FORCE)
+
+
+def _vo_lahto(f): _vo_lepo(f, 38, r"\overline{F}_{\mu_0}")
+
+
+def _vo_putoaa(f):
+    f.rect(59, 26, 26, 20, SAND_LIGHT, WOOD_DARK, 2, 2)
+    _arr(f, 72, 36, 72, 62); _t(f, 78, 62, r"\overline{G}", FORCE, "start")
+    _arr(f, 80, 26, 80, 2); _t(f, 86, 8, r"\overline{F}_{\text{v}}", FORCE, "start")
+    _arr(f, 112, 14, 112, 50, VELOCITY, "motion"); _t(f, 118, 50, r"\overline{v}", VELOCITY, "start")
+
+
 def kartta():
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
     card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
-    pill in the site's dark green, the law or method; no list of formulas. Stacked for a phone: a spine down the left from the start box."""
+    pill in the site's dark green, the law or method (no list of formulas), and beside them a small situation picture of
+    the sign (work queue 44.7, teacher 2026-12-03: a plank, two bodies, the support point marked, the forces and their
+    distances from the axis marked). A row is (sign, choice lines, law, pill width, picture, law on a line of its own).
+    Stacked for a phone: a spine down the left from the start box."""
     rows = [
-        (r"\text{vakionopeus tai levossa}", r"\to\ a = 0", r"\Sigma\overline{F} = \overline{0}"),
-        (r"\text{lähtee levosta tai kiihtyy}", r"\to\ a \neq 0", r"\Sigma\overline{F} = m\overline{a}"),
-        (r"\text{tanko tai vipu pysyy paikallaan}", r"\to\ \text{myös momentit}", r"\Sigma M = 0"),
-        (r"\text{kaksi kappaletta köydellä}", r"\to\ \text{yhtälö kummallekin}", r"\Sigma F_i = m_i a_i"),
-        (r"\text{kitkaton pinta}", r"\to\ \text{ei kitkavoimaa}", r"F_\mu = 0"),
-        (r"\text{liukuu karhealla pinnalla}", r"\to\ \text{liukukitka}", r"F_\mu = \mu N"),
-        (r"\text{pysyy paikallaan vaikka vedetään}", r"\to\ \text{lepokitka}", r"F \le F_{\mu_0}"),
-        (r"\text{alkaa juuri liukua}", r"\to\ \text{lähtökitka}", r"F_{\mu_0} = \mu_0 N", r"\text{täysin kehittynyt lepokitka}"),
-        (r"\text{putoaa, ilmanvastus, nopeus tasaantuu}", r"\to\ \text{voimat tasapainossa}", r"F_\text{v} = G"),
+        (r"\text{vakionopeus tai levossa}", [r"\to\ a = 0"], r"\Sigma\overline{F} = \overline{0}", 124, _vo_tasapaino, False),
+        (r"\text{lähtee levosta tai kiihtyy}", [r"\to\ a \neq 0"], r"\Sigma\overline{F} = m\overline{a}", 124, _vo_kiihtyy, False),
+        (r"\text{tanko tai vipu pysyy paikallaan}", [r"\to\ \text{myös momentit}"], r"\Sigma M = 0", 124, _vo_momentit, False),
+        (r"\text{kaksi kappaletta köydellä}", [r"\to\ \text{yhtälö kummallekin}"], r"\Sigma F_i = m_i a_i", 124, _vo_koysi, False),
+        (r"\text{kitkaton pinta}", [r"\to\ \text{ei kitkavoimaa}"], r"F_\mu = 0", 124, _vo_kitkaton, False),
+        (r"\text{liukuu karhealla pinnalla}", [r"\to\ \text{liukukitka}"], r"F_\mu = \mu N", 124, _vo_liukuu, False),
+        (r"\text{pysyy paikallaan vaikka vedetään}", [r"\to\ \text{lepokitka}"], r"F \le F_{\mu_0}", 124, _vo_lepo, False),
+        (r"\text{alkaa juuri liukua}", [r"\to\ \text{täysin kehittynyt}", r"\text{lepokitka}", r"\text{eli lähtökitka}"], r"F_{\mu_0} = \mu_0 N", 124, _vo_lahto, True),
+        (r"\text{putoaa, ilmanvastus, nopeus tasaantuu}", [r"\to\ \text{voimat tasapainossa}"], r"F_\text{v} = G", 124, _vo_putoaa, False),
     ]
-    hub_h, x0, x1, ch, gap, top = 72, 30, 372, 72, 14, 98
-    heights = [ch + (22 if len(r) > 3 else 0) for r in rows]
-    ys = [top + sum(heights[:k]) + gap * k for k in range(len(rows))]
-    height = ys[-1] + heights[-1] + 8
+    hub_h, x0, x1 = 72, 30, 372
+    ys, hs, height = _layout(rows)
     f = Fig("fy9vo-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + heights[-1] / 2, RULE, 3)
+    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
     f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
     f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
     f.tex(190, 8 + 54, r"\text{voimakuvio ensin, sitten tunnusmerkki}", "middle", INK, size=17, w=340)
-    for (sign, choice, law, *more), y, ch_ in zip(rows, ys, heights):
-        f.line(14, y + ch_ / 2, x0, y + ch_ / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, ch_, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        yy = y + 55
-        if more:                                               # a longer name of the choice on a line of its own
-            f.tex(x0 + 14, yy, r"\to\ " + more[0], "start", MUTED, size=17, w=300)
-            yy += 22; choice = r"\text{eli lähtökitka}"
-        f.tex(x0 + 14, yy, choice, "start", MUTED, size=17, w=170)
-        f.rect(x1 - 134, yy - 11, 124, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(x1 - 72, yy + 1, law, "middle", WHITE, size=17, w=116)
+    _cards(f, rows, ys, hs)
     return f.svg()
 
 
-ARIA_KARTTA = ("Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita voimakuviosta ja katso, mikä tehtävän tunnusmerkki sopii. "
-               "Vakionopeus tai levossa: kiihtyvyys on nolla, joten voimien summa on nolla. Lähtee levosta tai kiihtyy: kiihtyvyys ei "
-               "ole nolla, joten voimien summa on massa kertaa kiihtyvyys. Tanko tai vipu pysyy paikallaan: myös momenttien summa on nolla. "
-               "Kaksi kappaletta köydellä: oma liikeyhtälö kummallekin kappaleelle. Kitkaton pinta: ei kitkavoimaa. Liukuu karhealla "
-               "pinnalla: liukukitka on kitkakerroin kertaa tukivoima. Pysyy paikallaan vaikka vedetään: lepokitka, enintään lähtökitkan "
-               "suuruinen. Alkaa juuri liukua: täysin kehittynyt lepokitka eli lähtökitka on lepokitkakerroin kertaa tukivoima. "
-               "Putoaa, ilmanvastus ja nopeus tasaantuu: voimat ovat tasapainossa ja "
-               "ilmanvastus on yhtä suuri kuin paino.")
+ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita voimakuviosta ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on pieni tilannekuva. '
+               'Vakionopeus tai levossa: kiihtyvyys on nolla, joten voimien summa on nolla. Kuvassa laatikko liikkuu tasaisella nopeudella oikealle; paino ja tukivoima ovat yhtä pitkät. '
+               'Lähtee levosta tai kiihtyy: voimien summa on massa kertaa kiihtyvyys. Kuvassa laatikkoa vedetään oikealle voimalla, joka on kitkaa suurempi, ja kiihtyvyys osoittaa oikealle. '
+               'Tanko tai vipu pysyy paikallaan: myös momenttien summa on nolla. Kuvassa lankku lepää kolmion muotoisen tukipisteen päällä; vasemmalla lähellä tukipistettä on painava kappale ja oikealla kaukana kevyt kappale, painot G yksi ja G kaksi nuolina ja etäisyydet tukipisteestä r yksi ja r kaksi merkittyinä. '
+               'Kaksi kappaletta köydellä: oma liikeyhtälö kummallekin kappaleelle. Kuvassa massat m yksi ja m kaksi on yhdistetty köydellä, köyden voimat T yksi ja T kaksi osoittavat köyttä pitkin ja oikeaa kappaletta vedetään voimalla F, kiihtyvyys oikealle. '
+               'Kitkaton pinta: ei kitkavoimaa. Kuvassa laatikko liukuu jäällä oikealle, ja vain paino ja tukivoima vaikuttavat. '
+               'Liukuu karhealla pinnalla: liukukitka on kitkakerroin kertaa tukivoima. Kuvassa laatikko liukuu karhealla pinnalla oikealle ja liukukitka osoittaa vasemmalle. '
+               'Pysyy paikallaan vaikka vedetään: lepokitka, enintään lähtökitkan suuruinen. Kuvassa laatikkoa vedetään oikealle voimalla F ja lepokitka vasemmalle on yhtä suuri. '
+               'Alkaa juuri liukua: täysin kehittynyt lepokitka eli lähtökitka on lepokitkakerroin kertaa tukivoima. Kuvassa vetävä voima ja lähtökitka ovat suurimmillaan ja yhtä suuret. '
+               'Putoaa, ilmanvastus ja nopeus tasaantuu: voimat ovat tasapainossa ja ilmanvastus on yhtä suuri kuin paino. Kuvassa putoavaan kappaleeseen vaikuttaa alas paino ja ylös yhtä suuri ilmanvastus, nopeus osoittaa alas.')
 
 
 def _sled(f, x0, y0, s, deg, L=92, hh=30):
