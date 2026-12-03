@@ -573,3 +573,14 @@ Koordinaattori lähetti chatissa kahdeksan FY9-yksikön "mistä tunnistan lain?"
 
 Opettajan vastaus sanatarkasti: "hyväksyn tilannekuvat".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 198–200, docs/hyvaksynnat.md`. Myöhempi muutos kuviin (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-03 klo 11.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kertoi chatissa, että fy9-lammon viides kierros (#1058, B 193) meni läpi muuten, mutta fi-easy science FAIL: tehtävän s2 lause "Varaava takka varastoi lämpöä kiveen ja antaa sitä huoneeseen pitkään." Ehdotettu korjaus (vain selkeä suomi): "Varaava takka varastoi energiaa kiveen ja luovuttaa sitä lämpönä huoneeseen pitkään." Kysymys: "sallitko kuudennen katselmointikierroksen, joka koskee vain selkeän suomen versiota ja tätä yhtä lausetta?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 201 | #1058 (fy9-lampo) | fi-easy sovella s2 ja katselmointikierrokset | Kuudes katselmointikierros vain selkeän suomen versiolle; lauseen korjaus ehdotetussa muodossa. |
+
+Opettajan vastaus sanatarkasti: "saa kuudennen".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 201, docs/hyvaksynnat.md`.
