@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5f393ded3780a5f2
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 9158eb3d0bed35c9 base 5b3ca4f
+CONTENT-HASH: 7bfa9d44cb725117
 
 ## Blocking
-- none
 
 ## Polish
-- solutions.md fy2-6-L3-02 Järkevyys still reads "4,7 : 1,7 ≈ 2,8" beside the answer 2,7 (earlier Polish, not fixed); write "noin 2,7–2,8 pyöristyksistä riippuen".
-- solutions.md fy2-6-L3-04 Kaava: a comma is missing before "joten" ("... + P_muut joten P_muut = ...").
-- solutions.md fy2-6-L2-05 Sijoitus is only "P_ka = E : t ja o = P_ka : P_nim" with no numbers in the part shown; check that the numbers for A, B and C follow below it.
+- solutions.md — L2-09, L2-10 and L2-08 sit out of order, as in the Finnish set — order them by id.
+- exercises.json L2-09 — "nimellisteho" is explained in the first sentence, good; L2-05 could likewise explain "prosenttiyksikkö" (osuuden muutos luvun $25\,\%$ ja $2{,}2\,\%$ erotuksena) once.
 
 ## Checked
-- Rewritten Kaava lines now begin with the basic law (E = P_ka t, P_ka = o P_nim, m = kE, E = Pt, teho tasapainossa P_kulutus = P_ydin + P_tuuli + P_muut) and then combine, as the house rule requires; no step is skipped.
-- L2-01: E = 0,32 P_nim t substituted directly, intermediate 8,0 MW still visible; answer 70 GWh unchanged.
-- Emission task (L2-07): Δm = k_hiili E − k_tuuli E factorised on the Kaava line before substitution; clear and correct.
-- L3-01 ratio: o_ydin P_nim t / (o_tuuli P_nim t) shows why nominal power and time cancel; the claim "sama nimellisteho ei tarkoita samaa vuosienergiaa" follows.
-- L3-03 solar park: the equal-energy condition now derived from E = o P_nim t; answer 13 GW unchanged.
-- Long Mallivastaus, Vastaus and Järkevyys blocks split by idea (L1-05, L1-07, L1-08, L2-04, L2-07, L3-03, L3-04, L3-05); content and order unchanged, much easier on a phone.
-- No numbers, units or answers changed; task texts and figures untouched.
+- Levels: L1 (8) one formula or reading step; L2 (10) two steps, a conversion, data or a lookup; L3 (5) modelling, several parts, interpretation. The moved L2-09 (choice with four misconception distractors) and L2-10 (E = Pt then E = Hm, MAFY lookup) fit level 2 and do not repeat the worked example.
+- Recomputed answers: L2-02 14 TWh / 1,6 GW = 8750 h, answer 8800 within 2 %; L2-08 2,30 GW; L3-02 0,90/0,33 = 2,7; L3-04 6,7 GW; L3-05 16,6 €/MWh; L2-10 720 kg.
+- Same physics as the Finnish set: ids, levels, answers, tolerances and choices equal; no step dropped from solutions.
+- Clear Finnish: long tasks split into short sentences, hiilidioksidiekvivalentti and nimellisteho explained at first use, terms kept (keskiteho, säätövoima, perusvoima).
+- Distractor feedback in L1-06, L1-07, L2-09 is short and repairs the misconception.
+- Case after number+unit correct ($3{,}5\,\text{h}$:ssa, $2{,}0\,\text{MW}$:n).

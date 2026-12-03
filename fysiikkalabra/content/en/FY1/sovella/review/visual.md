@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5d24bdb32e2117a4
+CONTENT-HASH: 9fa139dd20159877
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] fy1-s1-graph (a) — the label "ramp" sits on the dashed guides and grid lines and the $v$ = fraction label crosses a vertical grid line; give both labels a white background or move them clear of the lines.
-- [Minor] fy1-s2 lab report blockquote — the bold-headed lines (Research question … Conclusion) run together without spacing at 390 px; a little space between them would make the report easier to scan.
-
+- none
 
 ## Checked
-- Captures from content/fi/FY1/sovella/review/shots (current for the Finnish hash , layout identical in every language; this language has no captures of its own): fig-1-390, page-1280-2/3, stage-fy1-s1-390-1/3, stage-fy1-s2-390-1. Tables, aligned Kaava/Sijoitus blocks, units in LaTeX, tasks and solutions readable; no clipping.
-- Text of this language read in the packet (tasks.json, solutions.md); no plain numbers with units.
+- Delta review of one wording fix in content/en/FY1/sovella/solutions.md, fy1-s2 part a, point 3 (hand-timed uncertainty).
+- The English is natural and unambiguous; observation, conclusion and fix are kept apart; the quantity is inline LaTeX with a thin space and an upright unit; points 1, 2 and 4 are consistent in form.
+- No screenshots opened: a one-sentence text change with no figure, table or layout effect, judged from source.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

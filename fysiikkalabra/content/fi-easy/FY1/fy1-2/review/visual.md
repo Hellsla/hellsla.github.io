@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b74aea10f0a5ec54
+CONTENT-HASH: 2d618a6c30d933c3
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] lesson.md, Yksikkö kertoo kaavan oikeellisuuden — gap between h3 and first paragraph larger than elsewhere; shared component, no lesson change.
+- [Minor] fy1-2-open-ennusta-1280 — the capture does not show the changed feedback text (it opens only after an answer); judged from source: the sentence "Malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\,\text{AU}$" is fluent, the number and unit are in LaTeX with decimal comma and thin space, and it matches the "$143{,}05\,\text{AU}$" that follows. No change needed.
 
 ## Checked
-- Delta: fy1-2-theory-1280-4 (Merkitsevät numerot tail, the new subsection in short plain sentences, formulas inline, figure row intact), fy1-2-open-ennusta-1280 (Ennuste 2 with (AU) explained in the prompt, options, KaTeX).
-- The earlier Major ($6{,}68\,\text{AU}$:na) is fixed in inquiry.json. No figures changed.
+- Delta: the one changed line in inquiry.json (Ennuste 2 feedback: date added, 142,5 changed to 142,6 AU, "noin" dropped).
+- Opened fy1-2-open-ennusta-1280.png: Ennuste 1 and the closed "Lisää ennusteita" box with Ennuste 2, options, KaTeX ($10^9\,\text{km}$, $1{,}5\cdot10^8\,\text{km}$), the "Vastaa" buttons and the layout are intact.
+- No figures changed, so none were re-inspected.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

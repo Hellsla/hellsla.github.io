@@ -16,67 +16,188 @@ Milloin liikemäärä säilyy, ja miksi mekaaninen energia voi silti vähentyä?
 Liikemäärä säilyy, kun ulkoisten voimien summa on nolla tai niiden impulssi on merkityksettömän pieni. Mekaaninen energia vähenee, kun kitka, ilmanvastus tai muodonmuutos muuttaa sitä sisäenergiaksi; kokonaisenergia säilyy.
 ```
 
-<svg data-fig="kartta" viewBox="0 0 380 870" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso ensin tehtävän tunnusmerkki. Ei kitkaa, vain painovoima: mekaaninen energia säilyy, eli alun potentiaali- ja liike-energian summa on yhtä suuri kuin lopun. Kitka tai moottori tekee työtä: energiaperiaate, jossa alun mekaaniseen energiaan lisätään muiden voimien työ. Kappale liikkuu: liike-energia on puolet m v toiseen. Korkeus muuttuu: potentiaalienergia on m g h. Törmäys tai räjähdys: liikemäärä säilyy, ennen on yhtä suuri kuin jälkeen. Kimmoisa törmäys: myös liike-energia säilyy, sen muutos on nolla. Voima vaikuttaa tietyn ajan: impulssi on liikemäärän muutos. Teho tai hyötysuhde kysytään: hyötysuhde on antoteho jaettuna ottotehoon." style="max-width:100%;font-size:21px">
-  <line x1="14" y1="80" x2="14" y2="826" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+<svg data-fig="kartta" viewBox="0 0 380 1958" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso ensin tehtävän tunnusmerkki. Jokaisen tunnusmerkin alla on tilannekuva. Ei kitkaa, vain painovoima: mekaaninen energia säilyy, eli alun potentiaali- ja liike-energian summa on yhtä suuri kuin lopun. Kuvassa pallo on radan korkeimmassa kohdassa korkeudella h ja radan alapäässä, jossa sen nopeus on suuri. Kitka tai moottori tekee työtä: energiaperiaate, jossa alun mekaaniseen energiaan lisätään muiden voimien työ. Kuvassa laatikkoa vedetään oikealle voimalla F matka s ja kitka F mu vaikuttaa vasemmalle. Kappale liikkuu: liike-energia on puolet m v toiseen. Kuvassa on massan m laatikko, joka liikkuu nopeudella v oikealle. Korkeus muuttuu: potentiaalienergia on m g h. Kuvassa massan m laatikko on korkeudella h ja siihen vaikuttaa paino G alas. Törmäys tai räjähdys: liikemäärä säilyy, ennen on yhtä suuri kuin jälkeen. Kuvassa kaksi vaunua, massat m yksi ja m kaksi, liikkuvat toisiaan kohti nopeuksilla v yksi ja v kaksi. Kimmoisa törmäys: myös liike-energia säilyy, sen muutos on nolla. Kuvassa kaksi kimmoisaa palloa kimpoaa törmäyksen jälkeen erilleen nopeuksilla v yksi ja v kaksi. Voima vaikuttaa tietyn ajan: impulssi on liikemäärän muutos. Kuvassa pallo osuu seinään nopeudella v ja palaa takaisin nopeudella v pilkku, ja seinä vaikuttaa palloon voimalla F. Teho tai hyötysuhde kysytään: hyötysuhde on antoteho jaettuna ottotehoon. Kuvassa leveä nuoli, ottoteho P o, jakautuu kapeaksi antotehon nuoleksi P a ja harmaaksi hukkatehon nuoleksi." style="max-width:100%;font-size:21px">
+  <line x1="14" y1="80" x2="14" y2="1846" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
   <rect x="8" y="8" width="364" height="72" rx="12" fill="#f1dfb5" stroke="#d9b26a" stroke-width="2.5"/>
   <foreignObject x="25" y="21.5" width="330" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:21px">$\textbf{mistä tunnistan lain?}$</div></foreignObject>
   <foreignObject x="20" y="52" width="340" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px">$\text{ensin tunnusmerkki, sitten laki}$</div></foreignObject>
-  <line x1="14" y1="149" x2="30" y2="149" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="98" width="342" height="102" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <line x1="14" y1="217" x2="30" y2="217" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="98" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
   <foreignObject x="44" y="108.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{ei kitkaa, vain painovoima}$</div></foreignObject>
   <line x1="40" y1="138" x2="362" y2="138" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="143" width="304" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{mekaaninen energia säilyy}$</div></foreignObject>
-  <rect x="132" y="171" width="230" height="26" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="136" y="174" width="222" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}$</div></foreignObject>
-  <line x1="14" y1="265" x2="30" y2="265" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="214" width="342" height="102" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="224.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{kitka tai moottori tekee työtä}$</div></foreignObject>
-  <line x1="40" y1="254" x2="362" y2="254" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="259" width="304" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{energiaperiaate}$</div></foreignObject>
-  <rect x="72" y="287" width="290" height="26" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="76" y="290" width="282" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$</div></foreignObject>
-  <line x1="14" y1="366" x2="30" y2="366" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="330" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="340.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{kappale liikkuu}$</div></foreignObject>
-  <line x1="40" y1="370" x2="362" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="375" width="180" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{liike-energia}$</div></foreignObject>
-  <rect x="238" y="374" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="376" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_\text{k} = \tfrac12 mv^2$</div></foreignObject>
-  <line x1="14" y1="452" x2="30" y2="452" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="416" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="426.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{korkeus muuttuu}$</div></foreignObject>
-  <line x1="40" y1="456" x2="362" y2="456" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="461" width="198" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{potentiaalienergia}$</div></foreignObject>
-  <rect x="256" y="460" width="106" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="260" y="462" width="98" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_\text{p} = mgh$</div></foreignObject>
-  <line x1="14" y1="553" x2="30" y2="553" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="502" width="342" height="102" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="512.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{törmäys tai räjähdys}$</div></foreignObject>
-  <line x1="40" y1="542" x2="362" y2="542" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="547" width="304" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{liikemäärä säilyy}$</div></foreignObject>
-  <rect x="152" y="575" width="210" height="26" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="156" y="578" width="202" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\overline{p}_\text{ennen} = \overline{p}_\text{jälkeen}$</div></foreignObject>
-  <line x1="14" y1="654" x2="30" y2="654" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="618" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="628.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{kimmoisa törmäys}$</div></foreignObject>
-  <line x1="40" y1="658" x2="362" y2="658" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="663" width="204" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{liike-energia säilyy}$</div></foreignObject>
-  <rect x="262" y="662" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="266" y="664" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta E_\text{k} = 0$</div></foreignObject>
-  <line x1="14" y1="740" x2="30" y2="740" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="704" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="714.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{voima vaikuttaa tietyn ajan}$</div></foreignObject>
-  <line x1="40" y1="744" x2="362" y2="744" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="749" width="188" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{impulssi}$</div></foreignObject>
-  <rect x="246" y="748" width="116" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="250" y="750" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\overline{I} = \Delta\overline{p}$</div></foreignObject>
-  <line x1="14" y1="826" x2="30" y2="826" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="790" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="800.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{teho tai hyötysuhde kysytään}$</div></foreignObject>
-  <line x1="40" y1="830" x2="362" y2="830" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="835" width="180" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{hyötysuhde}$</div></foreignObject>
-  <rect x="238" y="834" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="836" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = P_\text{a}/P_\text{o}$</div></foreignObject>
+  <foreignObject x="44" y="144" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{mekaaninen energia säilyy}$</div></foreignObject>
+  <rect x="44" y="170" width="230" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="48" y="173" width="222" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}$</div></foreignObject>
+  <rect x="40" y="202" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,206) scale(1.6)">
+  <path d="M10,14 C26,50 44,58 70,58 L134,58" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="10" y1="12" x2="118" y2="12" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 3"/>
+  <circle cx="12" cy="10" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <circle cx="60" cy="52" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <line x1="70" y1="46" x2="95" y2="46" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="96" y1="46" x2="88" y2="50.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="96" y1="46" x2="88" y2="41.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="100" y="39.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="122" y1="14" x2="122" y2="58" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="118" y1="14" x2="126" y2="14" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="118" y1="58" x2="126" y2="58" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="129" y="29.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$h$</div></foreignObject>
+  </g>
+  <line x1="14" y1="469" x2="30" y2="469" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="350" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="360.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{kitka tai moottori tekee työtä}$</div></foreignObject>
+  <line x1="40" y1="390" x2="362" y2="390" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="396" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{energiaperiaate}$</div></foreignObject>
+  <rect x="44" y="422" width="290" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="48" y="425" width="282" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$</div></foreignObject>
+  <rect x="40" y="454" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,458) scale(1.6)">
+  <line x1="8" y1="48" x2="136" y2="48" stroke="#1f2933" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="12" y1="49" x2="7" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="21" y1="49" x2="16" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="30" y1="49" x2="25" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="39" y1="49" x2="34" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="48" y1="49" x2="43" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="57" y1="49" x2="52" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="66" y1="49" x2="61" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="75" y1="49" x2="70" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="84" y1="49" x2="79" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="93" y1="49" x2="88" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="102" y1="49" x2="97" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="111" y1="49" x2="106" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="120" y1="49" x2="115" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="129" y1="49" x2="124" y2="55" stroke="#6b7480" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="36" y="30" width="28" height="18" rx="2" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <line x1="64" y1="38" x2="93" y2="38" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,38 L92,41.5 L92,34.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="112" y="31.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="36" y1="48" x2="21" y2="48" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M14,48 L22,44.5 L22,51.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="11.5" y="27.5" width="25" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
+  <line x1="50" y1="62" x2="100" y2="62" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="50" y1="58" x2="50" y2="66" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="58" x2="100" y2="66" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="71" y="63.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$s$</div></foreignObject>
+  </g>
+  <line x1="14" y1="706" x2="30" y2="706" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="602" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="612.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{kappale liikkuu}$</div></foreignObject>
+  <line x1="40" y1="642" x2="362" y2="642" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="648" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{liike-energia}$</div></foreignObject>
+  <rect x="238" y="646" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="242" y="649" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_\text{k} = \tfrac12 mv^2$</div></foreignObject>
+  <rect x="40" y="676" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,680) scale(1.6)">
+  <line x1="8" y1="50" x2="136" y2="50" stroke="#1f2933" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="34" y="30" width="32" height="20" rx="2" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <foreignObject x="44" y="33.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
+  <line x1="70" y1="40" x2="111" y2="40" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="112" y1="40" x2="104" y2="44.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="112" y1="40" x2="104" y2="35.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="118" y="33.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  </g>
+  <line x1="14" y1="928" x2="30" y2="928" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="824" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="834.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{korkeus muuttuu}$</div></foreignObject>
+  <line x1="40" y1="864" x2="362" y2="864" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="870" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{potentiaalienergia}$</div></foreignObject>
+  <rect x="256" y="868" width="106" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="260" y="871" width="98" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_\text{p} = mgh$</div></foreignObject>
+  <rect x="40" y="898" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,902) scale(1.6)">
+  <line x1="8" y1="62" x2="136" y2="62" stroke="#1f2933" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="46" y="8" width="28" height="20" rx="2" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <foreignObject x="54" y="11.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
+  <line x1="72" y1="28" x2="72" y2="51" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M72,58 L68.5,50 L75.5,50 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="80" y="45.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="110" y1="28" x2="110" y2="62" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="106" y1="28" x2="114" y2="28" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="106" y1="62" x2="114" y2="62" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="118" y="39.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$h$</div></foreignObject>
+  <line x1="88" y1="28" x2="106" y2="28" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 3"/>
+  </g>
+  <line x1="14" y1="1165" x2="30" y2="1165" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="1046" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="1056.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{törmäys tai räjähdys}$</div></foreignObject>
+  <line x1="40" y1="1086" x2="362" y2="1086" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1092" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{liikemäärä säilyy}$</div></foreignObject>
+  <rect x="44" y="1118" width="210" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="48" y="1121" width="202" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\overline{p}_\text{ennen} = \overline{p}_\text{jälkeen}$</div></foreignObject>
+  <rect x="40" y="1150" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1154) scale(1.6)">
+  <line x1="8" y1="50" x2="136" y2="50" stroke="#1f2933" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="22" y="30" width="28" height="20" rx="2" fill="#d0e6fb" stroke="#a97a35" stroke-width="2"/>
+  <rect x="94" y="30" width="28" height="20" rx="2" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <foreignObject x="29" y="33.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m_1$</div></foreignObject>
+  <foreignObject x="101" y="33.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m_2$</div></foreignObject>
+  <line x1="50" y1="24" x2="69" y2="24" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="70" y1="24" x2="62" y2="28.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="70" y1="24" x2="62" y2="19.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="33.5" y="5.5" width="25" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1971c2">$\overline{v}_1$</div></foreignObject>
+  <line x1="94" y1="24" x2="75" y2="24" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="74" y1="24" x2="82" y2="19.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="74" y1="24" x2="82" y2="28.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="87.5" y="5.5" width="25" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1971c2">$\overline{v}_2$</div></foreignObject>
+  </g>
+  <line x1="14" y1="1402" x2="30" y2="1402" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="1298" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="1308.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{kimmoisa törmäys}$</div></foreignObject>
+  <line x1="40" y1="1338" x2="362" y2="1338" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1344" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{liike-energia säilyy}$</div></foreignObject>
+  <rect x="262" y="1342" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="266" y="1345" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta E_\text{k} = 0$</div></foreignObject>
+  <rect x="40" y="1372" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1376) scale(1.6)">
+  <circle cx="56" cy="37" r="10" fill="#d0e6fb" stroke="#a97a35" stroke-width="2"/>
+  <circle cx="86" cy="37" r="10" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <line x1="44" y1="37" x2="15" y2="37" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="14" y1="37" x2="22" y2="32.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="14" y1="37" x2="22" y2="41.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="11.5" y="17.5" width="25" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1971c2">$\overline{v}_1$</div></foreignObject>
+  <line x1="98" y1="37" x2="127" y2="37" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="128" y1="37" x2="120" y2="41.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="128" y1="37" x2="120" y2="32.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="105.5" y="17.5" width="25" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1971c2">$\overline{v}_2$</div></foreignObject>
+  </g>
+  <line x1="14" y1="1624" x2="30" y2="1624" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="1520" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="1530.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{voima vaikuttaa tietyn ajan}$</div></foreignObject>
+  <line x1="40" y1="1560" x2="362" y2="1560" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1566" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{impulssi}$</div></foreignObject>
+  <rect x="246" y="1564" width="116" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="250" y="1567" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\overline{I} = \Delta\overline{p}$</div></foreignObject>
+  <rect x="40" y="1594" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1598) scale(1.6)">
+  <rect x="114" y="8" width="10" height="58" rx="1" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="92" cy="37" r="8" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <line x1="30" y1="28" x2="69" y2="28" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="70" y1="28" x2="62" y2="32.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="70" y1="28" x2="62" y2="23.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="40.5" y="9.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="70" y1="48" x2="31" y2="48" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="30" y1="48" x2="38" y2="43.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="30" y1="48" x2="38" y2="52.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="37.5" y="53.5" width="25" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1971c2">$\overline{v}'$</div></foreignObject>
+  <line x1="100" y1="37" x2="85" y2="37" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M78,37 L86,33.5 L86,40.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="78.5" y="7.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  </g>
+  <line x1="14" y1="1846" x2="30" y2="1846" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="1742" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="1752.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{teho tai hyötysuhde kysytään}$</div></foreignObject>
+  <line x1="40" y1="1782" x2="362" y2="1782" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1788" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{hyötysuhde}$</div></foreignObject>
+  <rect x="238" y="1786" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="242" y="1789" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = P_\text{a}/P_\text{o}$</div></foreignObject>
+  <rect x="40" y="1816" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1820) scale(1.6)">
+  <path d="M4,45 L48,45 L48,45 L48,34 L48,23 L48,23 L4,23 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <path d="M48,33 L98,33 L98,38 L112,26 L98,14 L98,19 L48,19 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <path d="M46.5,45.5 L89,62 L88,66 L100,62 L93.5,51 L92,54.5 L49.5,38.5 Z" fill="#d0d5da" stroke-linejoin="round"/>
+  <foreignObject x="14.5" y="7.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$P_\text{o}$</div></foreignObject>
+  <foreignObject x="114" y="19.5" width="28" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$P_\text{a}$</div></foreignObject>
+  </g>
 </svg>
 
 Ratkaisu alkaa siitä, että valitset lain tilanteen mukaan. Kun kysytään nopeutta tai korkeutta eri kohdissa ja tunnetaan voimien tekemä työ, käytä energiaperiaatetta. Kun kappaleet törmäävät tai työntävät toisiaan, käytä liikemäärän säilymistä. Kun kysytään voimaa ja tunnetaan aika, käytä impulssiperiaatetta. Moni tehtävä yhdistää ne: ensin energia, sitten törmäys, sitten taas energia.

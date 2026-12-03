@@ -87,7 +87,7 @@
     {
       "id": "fy1-5-L1-08",
       "level": 1,
-      "text": "A cyclist travels uniformly $2.4\\,\\text{km}$ in $16\\,\\text{min}$. What is the cyclist's speed? Give the answer in m/s.",
+      "text": "A cyclist travels uniformly $2.4\\,\\text{km}$ in $16\\,\\text{min}$. What is the cyclist's speed? Give the answer in $\\text{m/s}$.",
       "kind": [
         "model"
       ],
@@ -98,7 +98,7 @@
     {
       "id": "fy1-5-L1-09",
       "level": 1,
-      "text": "A loudspeaker's sound travels through water at a constant speed for $2.0\\,\\text{s}$. Look up the speed of sound in water ($20\\,{}^\\circ\\text{C}$) in the MAFY table (mafytaulukot.fi). How far does the sound travel? Give the answer in km.",
+      "text": "A loudspeaker's sound travels through water at a constant speed for $2.0\\,\\text{s}$. Look up the speed of sound in water ($20\\,{}^\\circ\\text{C}$) in the MAFY table (mafytaulukot.fi). How far does the sound travel? Give the answer in $\\text{km}$.",
       "lookup": "MAFY",
       "answer": 2.9646,
       "unit": "km",

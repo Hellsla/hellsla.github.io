@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 701e0aec24644832
+CONTENT-HASH: cb6dadec45be8cc4
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] block 1 (restoring force) — the answer repeats the sentence just before the figure almost verbatim — optional: ask why the force of a spring on a displaced cart points the way it does (not required).
-
-## Vanhan sisällön löydökset
 - none
 
 ## Checked
-- Lesson-scope delta: the three new pysahdy blocks rendered at 360 px with the answer opened (own render of preview build; no horizontal overflow, scrollWidth 360); stage capture fy5-8-stage-selita-390-1 and -2 for block 1 placement and the closed state.
-- Stop and think blocks (3): correct physics, answerable from the paragraph just read, sensibly placed. Block 1 repeats the previous paragraph's last sentence (light recall, gives away nothing later).
-- Maths in the blocks ($, =-kx$, {,}0\,\text{cm}$, ^2=9$, \cdot0{,}10\,\text{J}$) renders cleanly, units in LaTeX, decimal comma correct in Finnish versions.
+- Delta (teacher-approved figures hero, pari, virhe; one wording change in the Example 3 feedback).
+- fy5-8-top-390 and fy5-8-intro-1280: the pinball hero fits both widths, ball above the compressed spring, hand at the plunger, and it sits cleanly beside "In this lesson, you will learn to" at 1280 px.
+- fy5-8-fig-3-390: the pari figure, "hand pulls spring" and "spring pulls hand", is clear. The forces are red, the labels are LaTeX, nothing is clipped.
+- fy5-8-fig-8-390: the virhe figure, with F1 up, F2 down and G down, is legible and has no overlap. The labels are LaTeX and the arrows are red as the force convention requires.
+- The changed feedback sentence ("the position where the spring has its rest length") reads naturally and uses the glossary's term; the maths is unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

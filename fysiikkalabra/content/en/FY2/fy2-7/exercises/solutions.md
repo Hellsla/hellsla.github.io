@@ -247,7 +247,7 @@ $$.
 **Substitution:** The sum of the sent energies is $2650\,\text{MWh}$ and that of the arrived energies $2395\,\text{MWh}$. So $E_\text{loss} = 2650\,\text{MWh} - 2395\,\text{MWh} = 255\,\text{MWh}$ and $p = \dfrac{255\,\text{MWh}}{2650\,\text{MWh}} = 0.0962 = 9.62\,\%$
 **Answer:** $9.62\,\%$, three significant figures, because the energies are given with three digits (example data set). The monthly share of the loss is $9.1\,\%$ in January, $8.9\,\%$ in February, $9.8\,\%$ in March and $11\,\%$ in April, so it is greatest in April.
 
-Explanation: the need for heat decreases in spring, but the loss decreases ($75 \to 49\,\text{MWh}$) much less than the energy fed in ($820 \to 430\,\text{MWh}$), because the pipes are hot and the ground is cold in spring too, so the loss is a greater share of a smaller energy.
+Explanation: the need for heat decreases in spring. The energy fed in decreases ($820 \to 430\,\text{MWh}$) by about $48\,\%$, but the loss ($75 \to 49\,\text{MWh}$) only by about $35\,\%$. The loss decreases less because the pipes are hot and the ground is cold in spring too, so the loss is a greater share of a smaller energy.
 
 **Reasonableness:** The monthly shares are between $8.9\,\%$ and $11\,\%$, so the $9.62\,\%$ of the whole period lies between them. Also $$
 \begin{aligned}
@@ -265,7 +265,7 @@ $$.
 **Substitution:** $k = \dfrac{16\,\text{MW}}{4.0\,\text{MW}} = \dfrac{4.0\,\text{MW}}{1.0\,\text{MW}} = \dfrac{1.0\,\text{MW}}{0.25\,\text{MW}} = 4.0$, so $P_\text{loss,320} = \dfrac{0.25\,\text{MW}}{4.0} = 0.0625\,\text{MW}$
 **Answer:** about $0.063\,\text{MW}$, two significant figures as in the table value $0.25\,\text{MW}$. When the voltage is doubled, the loss power becomes one quarter.
 
-Justification: at a higher voltage the same power is transmitted with a smaller current, and a smaller current heats the conductors less.
+The values in the table are idealised model values in which the loss power is inversely proportional to the square of the voltage. Justification: at a higher voltage the same power is transmitted with a smaller current, and a smaller current heats the conductors less.
 
 When the voltage doubles, the current halves, and the loss decreases faster than the current: a current half as great gives a quarter of the loss.
 
@@ -306,7 +306,7 @@ $$. A saves the most, and $\Delta E_\text{plant} = \dfrac{0.50 \cdot 2.4\,\text{
 
 Choice: insulating the external walls, because the loss power of the walls is the greatest and its reduction of $50\,\%$ is large, so the saving of $6000\,\text{kWh}$ beats improvements B ($3600\,\text{kWh}$) and C ($4500\,\text{kWh}$).
 
-The saving of the plant is greater than the saving of the house, because the heat that the house needs passes through the network: when the house needs $6.0\,\text{MWh}$ less, the plant also saves the part that would be lost on the way.
+The extra saving of the plant is a result of this model: it follows from the assumption that the loss of the network is always $9.0\,\%$ of the sent energy. The loss of a real pipe depends mainly on its temperature and hardly at all on the demand of one house, so in practice the extra saving may be smaller. In the model the saving of the plant is greater than the saving of the house, because the heat that the house needs passes through the network: when the house needs $6.0\,\text{MWh}$ less, the plant also saves the part that would be lost on the way.
 
 The improvement should be aimed at the greatest loss, and in reality the price and the effect on living also influence the decision.
 
@@ -375,32 +375,16 @@ $$ matches the sum $42.09\,\text{MWh}$.
 **Reasonableness:** The difference of the shares is $9\,\% - 4\,\% = 5\,\%$, and $5\,\%$ of $250\,\text{MWh}$ is $12.5\,\text{MWh}$. More is lost in the district heating network, as the wider loss flow in the figure shows.
 ## fy2-7-L2-10
 **Given:** from the table (Fingrid, read 16.11.2026 at 10.48) consumption power $P_\text{c} = 11\,603\,\text{MW}$, production power $P_\text{p} = 11\,341\,\text{MW}$, net import $210\,\text{MW}$ (the table value is $-210\,\text{MW}$, because import is negative), wind power $5571\,\text{MW}$ and nuclear power $2594\,\text{MW}$; the time interval $\Delta t = 1\,\text{h}$ is set by the task and exact.
-**Find:** a) the comparison of consumption, production and import; b) the energy consumed $E$ in $\text{GWh}$; c) why production need not match consumption at every moment; d) the shares of wind and nuclear power and why one moment does not show the annual structure
+**Find:** a) the difference between consumption power and production power compared with the net import; b) the energy consumed $E$ in $\text{GWh}$; c) the shares of wind and nuclear power in the production
 **Principle:** Power is energy divided by time, $P = \Delta E : \Delta t$, so at a steady power $E = P\,\Delta t$. The consumption power in the table is the reading of one moment; when it is assumed to stay the same for an hour, the formula for a steady power applies. A share is the ratio of a part to the whole.
-**Formula:** $P = \dfrac{\Delta E}{\Delta t}$, so $E = P\,\Delta t$, hence $E = P_\text{c}\,\Delta t$. In part a) the difference is $\Delta P = P_\text{c} - P_\text{p}$ and in part d) the share is $p = P_\text{source} : P_\text{p}$.
+**Formula:** $P = \dfrac{\Delta E}{\Delta t}$, so $E = P\,\Delta t$, hence $E = P_\text{c}\,\Delta t$. In part a) the difference is $\Delta P = P_\text{c} - P_\text{p}$ and in part c) the share is $p = P_\text{source} : P_\text{p}$.
 **Conversions:** $1\,\text{MW} \cdot 1\,\text{h} = 1\,\text{MWh}$ and $1000\,\text{MWh} = 1\,\text{GWh}$.
 **Substitution:** b)
 
 $$\begin{aligned} E &= 11\,603\,\text{MW} \cdot 1\,\text{h} \\ &= 11\,603\,\text{MWh} \\ &= 11.603\,\text{GWh} \end{aligned}$$
 
-a) $\Delta P = 11\,603\,\text{MW} - 11\,341\,\text{MW} = 262\,\text{MW}$ and the net import is $210\,\text{MW}$. d) Wind power $p = 5571\,\text{MW} : 11\,341\,\text{MW} = 0.491$ and nuclear power $p = 2594\,\text{MW} : 11\,341\,\text{MW} = 0.229$.
-**Answer:** b) $E \approx 11.6\,\text{GWh}$, three significant figures. The time $1\,\text{h}$ is exact, but the small inaccuracy of real-time measurements shows in the difference of $52\,\text{MW}$ in part a), about $0.45\,\%$ of the consumption, so relying on more figures is not justified.
+a) $\Delta P = 11\,603\,\text{MW} - 11\,341\,\text{MW} = 262\,\text{MW}$, and the net import is $210\,\text{MW}$. c) Wind power $p = 5571\,\text{MW} : 11\,341\,\text{MW} = 0.491$ and nuclear power $p = 2594\,\text{MW} : 11\,341\,\text{MW} = 0.229$.
+**Answer:** b) $E \approx 11.6\,\text{GWh}$, three significant figures. The time $1\,\text{h}$ is exact, but the small inaccuracy of real-time measurements shows in the difference $262\,\text{MW} - 210\,\text{MW} = 52\,\text{MW}$ in part a), about $0.45\,\%$ of the consumption, so relying on more figures is not justified.
 
-In addition: a) The consumption is $262\,\text{MW}$, about $2.3\,\%$ more than the production, and the shortfall was covered by the net import of $210\,\text{MW}$.
-
-The numbers do not match quite exactly: the difference $262\,\text{MW} - 210\,\text{MW}$ is $52\,\text{MW}$, which is only about $0.45\,\%$ of the consumption. The difference comes from small differences between real-time measurements and needs no other explanation.
-
-c) The Finnish grid is connected to the grids of the neighbouring countries. When Finland produces less than it consumes, the difference is imported, as in the table ($210\,\text{MW}$). When there is more production than consumption, the surplus is exported.
-
-In Fingrid's view of the same day, wind power at 1.00 was $7639\,\text{MW}$, production $12\,791\,\text{MW}$ and consumption $10\,647\,\text{MW}$, so there was more production than consumption and the net export was $2142\,\text{MW}$. Electricity storage and the adjustment of production also balance momentary differences.
-
-d) Wind power was about $49\,\%$ and nuclear power about $23\,\%$ of the production. The amount of wind power depends on the weather: on the same day it was $7639\,\text{MW}$ at 1.00 and $5885\,\text{MW}$ at 10.00.
-
-The shares of one moment change from hour to hour and with the season, so they are not an average.
-
-The annual structure needs the production of the whole year (for example statistics where the energy has been added up over the year); one moment gives only the power at that moment.
-
-**Reasonableness:** The result is $11\,603\,\text{MWh}$, and $1\,\text{GWh} = 1000\,\text{MWh}$, so the conversion is right. The consumption power is about $7.3$ times the power of Olkiluoto 3, since $11\,603 : 1600 = 7.25$, a believable order of magnitude for the consumption of a whole country.
-
-The shares $0.491$ and $0.229$ add up to less than $1$, as they should, because there are other sources too. The model assumes that the power stays the same for an hour, but consumption changes all the time, so the result is an estimate.
-
+In addition: a) The consumption is $262\,\text{MW}$, about $2.3\,\%$ more than the production. The net import of $210\,\text{MW}$ is almost as large as this difference; the remaining $52\,\text{MW}$ comes from small differences between real-time measurements. c) Wind power is about $49\,\%$ and nuclear power about $23\,\%$ of the production. These are shares of one moment, not annual averages.
+**Reasonableness:** The result is $11\,603\,\text{MWh}$, and $1\,\text{GWh} = 1000\,\text{MWh}$, so the conversion is right. The shares $0.491$ and $0.229$ add up to less than $1$, as they should, because there are other sources too. The model assumes that the power stays the same for an hour, but consumption changes all the time, so the result is an estimate.

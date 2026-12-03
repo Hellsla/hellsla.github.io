@@ -55,7 +55,7 @@ A power line has resistance, and the current flowing in the line heats it. The p
   <foreignObject x="51" y="197.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$230\,\text{V}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/transformer-750kv.webp" alt="A large pale transformer on grass, with long insulators and a tank on top; behind it are the steel structures and lines of a substation."><figcaption>A transformer whose higher voltage is $750\,\text{kV}$. When power is transmitted at high voltage, the current in the lines is small, and the transmission loss $P = RI^2$ stays small.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/transformer-750kv.webp" alt="A large pale transformer on grass, with long insulators and a tank on top; behind it are the steel structures and lines of a substation."><figcaption>A transformer whose higher voltage is $750\,\text{kV}$. When power is transmitted at high voltage, the current in the lines is small, and the transmission loss $P_\text{h} = RI^2$ stays small.</figcaption></figure>
 
 ### The voltage is lowered step by step
 At substations, transformers lower the voltage to $110\,\text{kV}$ in the regional network and $20\,\text{kV}$ in the distribution network, and the distribution transformer of a residential area lowers, for example, the $20\,\text{kV}$ voltage to the voltage of the low-voltage network. In the low-voltage network there is about $400\,\text{V}$ between the phase conductors and about $230\,\text{V}$ between a phase conductor and the neutral conductor, which is the voltage of a socket at home.

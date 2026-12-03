@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Tasainen liike on liikettä suoraa pitkin vakionopeudella: kappale kulkee yhtä pitkissä ajoissa yhtä pitkät matkat. Nopeus kertoo, kuinka pitkän matkan kappale kulkee yhdessä sekunnissa, joten sen yksikkö on metri sekunnissa (m/s). Jos kärry etenee joka sekunti kaksi metriä, sen nopeus on $2\,\text{m/s}$.
+Tasainen liike on liikettä suoraa pitkin vakionopeudella: kappale kulkee yhtä pitkissä ajoissa yhtä pitkät matkat. Nopeus kertoo, kuinka pitkän matkan kappale kulkee yhdessä sekunnissa, joten sen yksikkö on metri sekunnissa ($\text{m/s}$). Jos kärry etenee joka sekunti kaksi metriä, sen nopeus on $2\,\text{m/s}$.
 
 <svg data-fig="motion" data-style="house" viewBox="0 0 600 330" role="img" aria-label="Liikekuva, jossa sama kärry on piirretty viidelle peräkkäiselle hetkelle 0 s, 1 s, 2 s, 3 s ja 4 s. Kärryjen välit ovat yhtä pitkät, ja jokaisen välin alla on yhtä pitkä sulku Δs: tasaisessa liikkeessä kappale kulkee yhtä pitkissä ajoissa yhtä pitkät matkat. Välit on piirretty mittakaavassa, kärryt ovat samankokoisia." style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-5-motion.webp" x="0" y="-1.2" width="600" height="337.5" preserveAspectRatio="none"/>
@@ -49,7 +49,7 @@ Oletetaan, että kappale on tarkastelun alussa ($t = 0$) paikassa $s_0$ ja liikk
 ```latex
 s = s_0 + v t
 ```
-missä $s$ on paikka (m) valitusta nollakohdasta mitattuna, $s_0$ alkupaikka (m), $v$ nopeus (m/s) ja $t$ aika alusta (s). Kappaleen kulkema matka on $\Delta s = s - s_0 = vt$. Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan, joten nopeus on positiivinen.
+missä $s$ on paikka ($\text{m}$) valitusta nollakohdasta mitattuna, $s_0$ alkupaikka ($\text{m}$), $v$ nopeus ($\text{m/s}$) ja $t$ aika alusta ($\text{s}$). Kappaleen kulkema matka on $\Delta s = s - s_0 = vt$. Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan, joten nopeus on positiivinen.
 
 ### Nopeus kuvaajasta
 $(t, s)$-kuvaaja on suora, ja suoran kulmakerroin on nopeus:
@@ -173,7 +173,7 @@ Sama malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\,\text{AU
 
 Maa kiertää Aurinkoa, joten luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta vuoden mittaan jopa noin $1\,\text{AU}$.
 
-Ero $0{,}5\,\text{AU}$ on tätä pienempi: malli ja havainto täsmäävät noin $1\,\text{AU}$:n tarkkuudella, ja tarkemmin tämä vertailu ei mallia testaa. Se on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
+Mallin ja havainnon ero on noin $0{,}5\,\text{AU}$, mikä on pienempi kuin etäisyyden vaihtelu vuoden aikana (noin $1\,\text{AU}$): malli ja havainto täsmäävät noin $1\,\text{AU}$:n tarkkuudella, ja tarkemmin tämä vertailu ei mallia testaa. Se on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että tasaisessa liikkeessä paikka kaksinkertaistuu, kun aika kaksinkertaistuu. Näin käy vain, jos liike alkaa nollakohdasta. Kun kärry on alussa kohdassa $s_0 = 6\,\text{m}$ ja etenee nopeudella $2{,}0\,\text{m/s}$, se on hetkellä $2{,}0\,\text{s}$ paikassa $10\,\text{m}$ ja hetkellä $4{,}0\,\text{s}$ paikassa $14\,\text{m}$, ei $20\,\text{m}$:ssä. Matka sen sijaan kaksinkertaistuu: $4{,}0\,\text{m}$ muuttuu $8{,}0\,\text{m}$:ksi. Toinen virhe on laskea nopeus paikan ja ajan osamääränä $s : t$ eikä paikan muutoksen ja aikavälin osamääränä: nopeus on $\Delta s : \Delta t$, ei $s : t$, kun $s_0 \neq 0$.

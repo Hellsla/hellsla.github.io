@@ -42,7 +42,7 @@ Muutoksen suuruutta mitataan **magneettivuolla**. Magneettivuo kertoo, kuinka pa
 ```kaavat
 magneettivuo :: \Phi = BA
 ```
-Kaavassa $\Phi$ on magneettivuo, $B$ on magneettivuon tiheys (T) ja $A$ on silmukan pinta-ala (m²). Vuon yksikkö on weber: $1\,\text{Wb} = 1\,\text{T}\cdot\text{m}^2$. Vuo on sitä suurempi, mitä voimakkaampi kenttä on ja mitä suurempi silmukka on. Jos silmukka käännetään vinoon, sen läpi kulkee vähemmän kenttäviivoja ja vuo pienenee. Kun silmukan taso on kentän suuntainen, yksikään kenttäviiva ei kulje silmukan läpi. Silloin vuo on nolla.
+Kaavassa $\Phi$ on magneettivuo, $B$ on magneettivuon tiheys $(\text{T})$ ja $A$ on silmukan pinta-ala $(\text{m}^2)$. Vuon yksikkö on weber: $1\,\text{Wb} = 1\,\text{T}\cdot\text{m}^2$. Vuo on sitä suurempi, mitä voimakkaampi kenttä on ja mitä suurempi silmukka on. Jos silmukka käännetään vinoon, sen läpi kulkee vähemmän kenttäviivoja ja vuo pienenee. Kun silmukan taso on kentän suuntainen, yksikään kenttäviiva ei kulje silmukan läpi. Silloin vuo on nolla.
 
 <svg data-fig="flux" viewBox="0 0 600 340" role="img" aria-label="Periaatekuva sivulta, kolme osaa: vaakasuorat vihreät kenttäviivat osoittavat vasemmalta oikealle. Johdinsilmukka nähdään syrjästä kapeana soikiona. Vasemmalla silmukan taso on kohtisuorassa kenttää vastaan, ja viisi kenttäviivaa kulkee silmukan läpi. Vuo on B kertaa A. Keskellä silmukka on vinossa, ja sen läpi kulkee vain kolme viivaa. Vuo on pienempi. Oikealla silmukan taso on kentän suuntainen, eikä yksikään viiva kulje silmukan läpi. Vuo on nolla." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-5-flux.webp" x="-1.3" y="0" width="603" height="353" preserveAspectRatio="none"/>
@@ -159,11 +159,11 @@ Osamäärä $\Delta\Phi : \Delta t$ on vuon kuvaajan $(t, \Phi)$ kulmakerroin. K
 </svg>
 
 ### Liikkuvan johtimen induktiojännite
-Suora metallitanko liikkuu nopeudella $v$ kohtisuoraan homogeenista magneettikenttää $B$ vastaan. Tangon mukana liikkuvat myös sen johtavuuselektronit. Luvussa *Varatun hiukkasen liike sähkö- ja magneettikentässä* todettiin, että magneettikenttä kohdistaa liikkuvaan varaukseen voiman $F_\text{m} = evB$. Voima osoittaa tangon suuntaan, joten elektronit siirtyvät tangon toiseen päähän. Toiseen päähän jää elektronivajaus. Päiden välille syntyy sähkökenttä $E$, joka vetää elektroneja takaisin. Siirtyminen loppuu, kun sähköinen voima $F_\text{s} = eE$ kumoaa magneettisen voiman. Silloin $eE = evB$ eli $E = vB$. Homogeenisessa kentässä jännite on kentän ja pituuden tulo (luku *Homogeeninen sähkökenttä*). Tangon päiden välinen induktiojännite on siis
+Suora metallitanko liikkuu nopeudella $v$ kohtisuoraan homogeenista magneettikenttää $B$ vastaan. Tangon mukana liikkuvat myös sen johtavuuselektronit. Luvussa *Varatun hiukkasen liike sähkö- ja magneettikentässä* todettiin, että magneettikenttä kohdistaa liikkuvaan varaukseen voiman $F_\text{m} = |q|vB$. Voima osoittaa tangon suuntaan, joten elektronit siirtyvät tangon toiseen päähän. Toiseen päähän jää elektronivajaus. Päiden välille syntyy sähkökenttä $E$, joka vetää elektroneja takaisin. Siirtyminen loppuu, kun sähköinen voima $F_\text{s} = |q|E$ kumoaa magneettisen voiman. Silloin $|q|E = |q|vB$ eli $E = vB$. Homogeenisessa kentässä jännite on kentän ja pituuden tulo (luku *Homogeeninen sähkökenttä*). Tangon päiden välinen induktiojännite on siis
 ```latex
 e = vBl
 ```
-Kaavassa $v$ on tangon nopeus (m/s), $B$ on magneettivuon tiheys (T) ja $l$ on kentässä olevan tangon pituus (m). Kaava pätee, kun nopeus, tanko ja kenttä ovat keskenään kohtisuorassa.
+Kaavassa $v$ on tangon nopeus (m/s), $B$ on magneettivuon tiheys $(\text{T})$ ja $l$ on kentässä olevan tangon pituus (m). Kaava pätee, kun nopeus, tanko ja kenttä ovat keskenään kohtisuorassa.
 
 <svg data-fig="rod" viewBox="0 0 600 360" role="img" aria-label="Periaatekuva ylhäältä, ei mittakaavassa: kaksi vaakasuoraa metallikiskoa. Kiskojen vasemmat päät on yhdistetty jännitemittariin. Kiskojen päällä on pystysuora kuparitanko, joka liikkuu oikealle nopeudella v. Magneettikenttä osoittaa paperiin päin. Sitä kuvaavat tasavälein piirretyt vihreät ristit. Tangon keskellä on elektroni. Siihen magneettinen voima osoittaa alaspäin ja sähköinen voima ylöspäin. Elektroneja on kertynyt tangon alapäähän, joka on negatiivinen. Yläpää on positiivinen. Tangossa sähkökenttä osoittaa ylhäältä alas. Kiskojen välinen etäisyys on l. Se on tangon kenttään kuuluva pituus." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-5-rod.webp" x="1.2" y="0" width="597" height="365.7" preserveAspectRatio="none"/>
@@ -239,7 +239,7 @@ Moni ajattelee, että magneettikenttä itse synnyttää jännitteen. Moni ajatte
 - Sähkömagneettisessa induktiossa käämiin syntyy induktiojännite, kun sen läpi kulkeva magneettivuo muuttuu. Jos vuo ei muutu, jännitettä ei synny.
 - Magneettivuo on $\Phi = BA$, kun kenttä on kohtisuorassa silmukan tasoa vastaan. Yksikkö on weber, $1\,\text{Wb} = 1\,\text{T}\cdot\text{m}^2$.
 - Induktiolain mukaan keskimääräinen induktiojännite on $e_\text{ka} = -N \cdot \Delta\Phi : \Delta t$. Sen suuruus on $|e_\text{ka}| = N \cdot |\Delta\Phi| : \Delta t$. Kun vuo muuttuu tasaisesti, jännite on vakio ja yhtä suuri kuin keskiarvonsa. Miinusmerkki kertoo suunnan.
-- Kenttää vastaan kohtisuoraan liikkuvan tangon päiden välinen jännite on $e = vBl$. Magneettinen voima siirtää tangon elektroneja toiseen päähän.
+- Kenttää vastaan kohtisuoraan liikkuvan tangon päiden välinen jännite on $e = vBl$, kun tanko, nopeus ja kenttä ovat keskenään kohtisuorassa. Magneettinen voima siirtää tangon elektroneja toiseen päähän.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: ravistelutaskulamppu pöydällä. Läpinäkyvän rungon sisällä on lieriön muotoinen magneetti, ja rungon keskellä on kuparinen käämi. Kun lamppua ravistellaan, magneetti liukuu käämin läpi edestakaisin. Lampun etupäässä oleva valodiodi loistaa." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-5-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>

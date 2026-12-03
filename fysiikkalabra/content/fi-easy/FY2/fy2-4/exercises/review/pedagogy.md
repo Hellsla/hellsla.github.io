@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 1cbb64c4124fa188
-SCOPE: delta md-paragraphs,wording from 290ca9ff5936acc5 base aaf195f064
+CONTENT-HASH: 97c334d25d23e9f0
 
 ## Blocking
-- none
 
 ## Polish
-- solutions.md L1-01, L2-05, L2-06 Kaava: "ratkaistavaa ei tarvitse sieventää" / "kysytty η on jo yksin, joten sieventämistä ei tarvita" is stiff; "η on jo ratkaistu" suffices.
-- L3-05 Kaava: "lämmön osuus on sama kuin joka rivillä" reads oddly; "lämmön osuus on joka rivillä sama" is clearer.
+- solutions.md fy2-4-L3-01 — the field "Kuvaajan lukeminen" is used for a table; "Taulukon lukeminen" fits.
+- solutions.md fy2-4-L3-01 — the Vastaus paragraph is long and has one sentence of about 50 words (the percentage-point remark); split it into two or three short sentences for the easy-Finnish reader.
+- exercises.json fy2-4-L3-01 — the engineer's idea ("Pumppu B on huonompi, joten…") comes before the question; fine, but ending with a single question sentence would be clearer than the final "Perustele…" instruction.
 
 ## Checked
-- Every rewritten Kaava starts from the definition of η, E = Pt or E_o = E_a + E_h, then solves symbolically; correct (L1-05/06/07, L2-03/04/07/09, L3-04/05).
-- Substitutions unchanged and consistent with the new Kaava; answers unchanged.
-- Split Mallivastaus/Vastaus/Järkevyys paragraphs (L1-06, L2-05, L2-06, L2-07, L3-04, L3-05) keep content and order.
-- Splitting Periaate before the Kaava field (L2-06, L3-05) leaves the field order intact.
+- L3-01: justification by each pump's useful-energy gain in kJ (A 150, B 100) supports the answer; "hyötysuhde kertoo hyötyosuuden eikä häviön suuruutta" is correct; table sums are consistent; the sentences are short, one idea each.
+- L3-01: the bait (halve B's biggest loss) is refuted by calculation; a good level-3 reasoning task.
+- L3-03: two ideas (read E_a from the scaled arrows, then E_o' = E_a/η'); assumptions are separate short sentences; the figure gives 8 and 2 squares and 240 J, its description matches and does not state the answer; 72 % within 3 %.
+- L3-03 solution: stages, assumptions, plausibility check on the new losses (6,7 J, a tenth).
+- L3-04: the added assumption (similar size, same driving) fits the argument; solution echoes it.
+- L3-02: rounded answer 2,1 · 10^3 s with the reason stated.
+- "lämmöksi" to "lämpöenergiaksi" changes consistent with FY2 usage; no number changed.
+- answers.py matches exercises.json.

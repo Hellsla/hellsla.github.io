@@ -8,7 +8,7 @@
 
 ## Key idea
 
-The mass $m$ of an object tells you how much matter the object contains, and its unit is the kilogram. The volume $V$ tells you how much space the object takes up; its SI unit is the cubic metre ($\text{m}^3$). Two objects of the same size may differ in mass if they are made of different substances: a ten-cubic-centimetre pine cube is light, an aluminium cube is clearly heavier and an iron cube is the heaviest.
+The mass $m$ of an object tells you how much matter the object contains, and its unit is the kilogram. The volume $V$ tells you how much space the object takes up; its SI unit is the cubic metre ($\text{m}^3$). Two objects of the same size may differ in mass if they are made of different substances: a pine cube with a volume of $10\,\text{cm}^3$ is light, an aluminium cube is clearly heavier and an iron cube is the heaviest.
 
 <svg data-fig="cubes" data-style="house" viewBox="0 0 600 372" role="img" aria-label="Schematic figure: three equally large cubes, each with a volume of 10 cm³, made of pine, aluminium and iron. The cubes are the same size, but their masses are 5.0 g, 27 g and 79 g. The lengths of the horizontal bars showing mass are to scale: the bar of the iron cube is more than ten times as long as the bar of the pine cube." style="max-width:100%;font-size:24px">
   <defs><pattern id="fy17-grain" width="14" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#a97a35"/><circle cx="10" cy="8" r="1" fill="#a97a35"/></pattern><linearGradient id="fy17-pine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1dfb5"/><stop offset="1" stop-color="#d9b26a"/></linearGradient></defs>
@@ -250,7 +250,7 @@ We are asked for the mass $m$ of the beam.
 m &= \rho a^2 L \\
 &= 7870\,\tfrac{\text{kg}}{\text{m}^3} \cdot (0.040\,\text{m})^2 \cdot 1.20\,\text{m} \\
 &= 7870\,\tfrac{\text{kg}}{\text{m}^3} \cdot 1.92 \cdot 10^{-3}\,\text{m}^3 \\
-&\approx 15.11\,\text{kg}
+&\approx 15.1\,\text{kg}
 \end{aligned}
 ```
 

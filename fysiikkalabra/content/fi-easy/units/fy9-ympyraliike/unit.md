@@ -147,7 +147,7 @@ Nopeus on radan tangentin suuntainen. Normaalikiihtyvyys osoittaa radan keskipis
 
 Tasaisessa ympyräliikkeessä vauhti on vakio eli pysyy samana. Nopeus on radan tangentin suuntainen. Normaalikiihtyvyys osoittaa radan keskipisteeseen.
 
-Newtonin 2. lain mukaan kokonaisvoima $\Sigma F$ ($\text{N}$) antaa kappaleelle normaalikiihtyvyyden. Siksi kokonaisvoima osoittaa keskipisteeseen. Normaalikiihtyvyys $a_\text{n} = \tfrac{v^2}{r}$ pätee hetkellisesti myös silloin, kun vauhti muuttuu. Radan ylimmässä ja alimmassa kohdassa ei ole tangentin suuntaista voimaa.
+Newtonin 2. lain mukaan kokonaisvoima $\Sigma F$ ($\text{N}$) antaa kappaleelle normaalikiihtyvyyden. Siksi kokonaisvoima osoittaa keskipisteeseen. Normaalikiihtyvyys $a_\text{n} = \tfrac{v^2}{r}$ pätee joka hetki myös silloin, kun vauhti muuttuu. Esimerkki on pystysuora ympyrä, jossa ei ole kitkaa eikä vetoa. Radan ylimmässä ja alimmassa kohdassa ei ole tangentin suuntaista voimaa. Siellä kokonaisvoima osoittaa kokonaan keskipisteeseen.
 
 Liikeyhtälössä keskipisteeseen osoittavat voimat ovat positiivisia. Ratatasoa vastaan kohtisuorassa suunnassa voimien summa on nolla.
 
@@ -213,7 +213,7 @@ Se pienenee neljäsosaan. $F_\text{g}$ on verrannollinen suureeseen $\tfrac{1}{r
 
 Gravitaatiolaki pätee pistemäisille kappaleille ja pallosymmetrisille kappaleille. Pallosymmetrisessä kappaleessa massa on jakautunut samalla tavalla joka suuntaan keskipisteestä, kuten Maassa.
 
-Keskuskappale on se kappale, jota satelliitti kiertää. Sen massa on $M$ ($\text{kg}$). Gravitaatiokentän voimakkuus $g$ ($\text{N/kg}$ eli $\text{m/s}^2$) on gravitaatiovoima kappaleen massaa kohden. Maan pinnalla se on putoamiskiihtyvyys.
+Keskuskappale on se kappale, jota satelliitti kiertää. Sen massa on $M$ ($\text{kg}$). Gravitaatiokentän voimakkuus $g$ ($\text{m/s}^2$) on gravitaatiovoima massayksikköä kohti. Maan pinnalla se on putoamiskiihtyvyys.
 
 ```johda
 Kappaleen massa on $m$. Se on etäisyydellä $r$ keskuskappaleen keskipisteestä. Keskuskappaleen massa on $M$. Johda gravitaatiokentän voimakkuus $g$ eli putoamiskiihtyvyys tällä etäisyydellä.
