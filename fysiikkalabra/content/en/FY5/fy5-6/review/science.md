@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b12f7590658847c0
+CONTENT-HASH: 39b3aef8df7e920f
 
 ## Blocking
 
 ## Polish
-- lesson.md:611 — the 3,0 km/s / 4,0 h block names no central body; its radius vT/(2π) ≈ 6880 km is not a possible Earth orbit (circular speed there ≈ 7,6 km/s; the data imply a central mass of about 9,3·10²³ kg). Fine as an unnamed body; naming one (for example "planeetta") would stop a reader assuming the Earth.
+- lesson.md:35: the paragraph now limits the returning, elliptical path to a speed only "slightly" above the circular speed, but it does not say what happens at a much higher speed (at or above $\sqrt{2}$ times the circular speed the body does not return). This is acceptable at this level because escape is outside the slot's central contents. One clause ("at a much higher speed it would leave the Earth for good") would close the gap if it is wanted.
+- (carried from the previous report) the 3,0 km/s / 4,0 h block names no central body; its radius ≈ 6880 km is not a possible Earth orbit.
 
 ## Checked
-- New block 1 (gravity switched off): no force, so straight on along the tangent at the same speed (first law); it is answered by the paragraph just before it ("ilman gravitaatiota … tangentin suuntaan"); matches inquiry feedback ("lentäisi suoraan pois"); gives no inquiry or exit-ticket answer away.
-- New block 2: 2πr = vT from v = 2πr/T just introduced; 3,0·10³ m/s · 14 400 s = 4,32·10⁷ m → 4,3·10⁷ m = 43 000 km, two figures as the data; 4,0 h = 14 400 s right.
-- New block 3 (Halley): 5250/88 = 59,7 ≈ 60; reasoning (constant distance on a circle) is the right criterion; the numbers match the table and figure 6 above it. The exit ticket's Halley example is already given by the theory paragraph and table, so the block discloses nothing new.
-- No later-course physics, no angular quantities; units in LaTeX.
-- Hash recomputed at start and end: unchanged.
-
-## Vanhan sisällön löydökset
-- (none)
+- Diff lesson.md:35, "higher" → "slightly higher": now correct physics. Between the circular speed and escape speed ($\sqrt{2}\,v_\text{c}$) a horizontal launch gives an ellipse with its periapsis at the launch point, so the body rises and comes back. Without "slightly", the old sentence wrongly said that every higher speed returns (a B-type missing condition, now fixed).
+- The lower-speed half is unchanged and right: the launch point is the apoapsis, the body descends and returns to the launch altitude, or hits the Earth if the speed is much too low.
+- Consistent with the surrounding text (line 33, the speed "just right" for a circle), with the inquiry prediction at inquiry.json:53 (a slightly lower speed), and with the sim experiment's reasoning at inquiry.json:216 (at 7,68 km/s the highest altitude rises to about 432 km and the body returns).
+- The changed pictures and figure-only edits are teacher-approved figures (category teacher-figure). Their physics was not re-judged.
+- No later-course physics and no angular quantities were added.
+- Hash with --lang en was recomputed at the start and the end: 39b3aef8df7e920f both times.

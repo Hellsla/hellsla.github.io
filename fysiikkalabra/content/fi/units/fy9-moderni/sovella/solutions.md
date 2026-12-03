@@ -311,7 +311,7 @@ Radon on Suomessa suurin yksittäinen säteilyannoksen lähde ja tupakoinnin jä
 
 Radonin emoaine radium-226, jonka puoliintumisaika on noin $1600$ vuotta, ja hajoamissarjan alku uraani-238 ovat maaperässä ja kalliossa, joten radonia syntyy koko ajan uudelleen.
 
-Kun lämmin sisäilma nousee ylös ja poistuu, talon alaosaan syntyy alipaine, joka imee maaperän radonpitoista ilmaa perustusten raoista sisään. Kun ikkunat ovat kiinni, radonia hajoaa ja tulee sisään yhtä paljon, ja pitoisuus asettuu korkealle tasolle. Tiiviisti suljetussa asunnossa pitoisuus yleensä kasvaa, koska ilma vaihtuu vähemmän.
+Kun lämmin sisäilma nousee ylös ja poistuu, talon alaosaan syntyy alipaine, joka imee maaperän radonpitoista ilmaa perustusten raoista sisään. Radonin keskimääräinen elinaika on noin $5{,}5$ vuorokautta, joten hajoaminen poistaa sitä vain vähän; pääasiassa radonia poistuu ilmanvaihdon mukana. Kun ikkunat ovat kiinni, ilmanvaihto on hidasta ja pitoisuus asettuu korkealle tasolle. Tiiviisti suljetussa asunnossa pitoisuus yleensä kasvaa, koska ilma vaihtuu vähemmän.
 
 Pitoisuutta pienennetään tehostamalla ilmanvaihtoa, tiivistämällä perustusten raot ja asentamalla radonimuri, joka imee ilman talon alta ulos.
 
@@ -642,7 +642,7 @@ d &= \dfrac{8400\,\text{km/s}}{72\,\tfrac{\text{km/s}}{\text{Mpc}}} \\
 &= 116{,}7\,\text{Mpc}
 \end{aligned}
 $$
-**Vastaus:** $d \approx 1{,}2 \cdot 10^{2}\,\text{Mpc}$ eli noin $120\,\text{Mpc}$. Kaksi merkitsevää numeroa, kuten nopeudessa $8400\,\text{km/s}$ ja Hubblen vakiossa.
+**Vastaus:** $d \approx 1{,}2 \cdot 10^{2}\,\text{Mpc}$ eli noin $120\,\text{Mpc}$. Kaksi merkitsevää numeroa, koska Hubblen vakio on annettu kahden numeron tarkkuudella.
 **Järkevyys:** Etäisyys $117\,\text{Mpc}$ on kuvaajan alueella, ja kuvaajan suora antaa etäisyydellä $120\,\text{Mpc}$ nopeuden noin $8600\,\text{km/s}$. Se on lähellä annettua nopeutta $8400\,\text{km/s}$, joten tulos on oikean suuruinen.
 
 ### c)
