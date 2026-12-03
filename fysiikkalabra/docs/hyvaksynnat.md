@@ -526,3 +526,15 @@ Koordinaattori kertoi chatissa, että fy9-lammon neljäs kierros (PR #1058, B 18
 
 Opettajan vastaus sanatarkasti: "sallin vielä katselmointikierroksen".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 193, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 06.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori selitti chatissa, miksi PR:t yhdistetään noin tunnin välein (sääntö 4: haara ajan tasalla mainin kanssa, uusi CI-ajo jokaisen yhdistyksen jälkeen), ja kysyi vaihtoehdot: "a) Nopeutus (suosittelen): kurssin sisältö-PR saa mennä mainiin, vaikka haara on jäljessä, kun se muuttaa vain yhden kurssin omia tiedostoja eikä yhteisiä tiedostoja, sen omat testit ovat menneet läpi ja GitHubin mukaan siinä ei ole konfliktia. Tarkistaisin mainin testit jokaisen yhdistyksen jälkeen. Jos main menee punaiseksi, yhdistäminen pysähtyy ja vika korjataan ensin. b) Niputus. c) Nykyinen tapa." Lisäksi: "Pikkukuvat FY9:n 'mistä tunnistan lain?' -kaavioon … Käynnistänkö pilotin?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 194 | (tämä PR) | Juuren `CLAUDE.md` sääntö 4 | Vaihtoehto a: kurssin sisältö-PR, joka muuttaa vain kurssin omia tiedostoja (ei säännön 3 jaettuja eikä muiden kurssien käyttämiä generoituja tiedostoja), saa yhdistää mainista jäljessä, kun oma CI on vihreä ja konfliktia ei ole; mainin ajo katsotaan jokaisen yhdistyksen jälkeen, punainen main pysäyttää yhdistämisen. |
+| 195 | työjono 44.7 (uusi) | FY9:n "mistä tunnistan lain?" -kaaviot | Jokaisen laatikon viereen yksinkertainen tilannekuva (esim. lankku, tukipiste, voimat ja etäisyydet akselista; kaksi kappaletta ja etäisyys) kaikkiin FY9-yksiköihin suoraan, ilman erillistä pilottia. Kuvat hyväksytään vielä PR:ssä ennen yhdistämistä. |
+
+Opettajan vastaus sanatarkasti: "a, käynnistä pilotti, 2 tee suoraan kaikkiin".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 194–195, docs/hyvaksynnat.md`.

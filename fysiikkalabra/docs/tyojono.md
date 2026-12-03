@@ -266,6 +266,7 @@ Toimintatapa (kartoitus ja suunnitelma ensin, pysähdys hyväksyntään, sitten 
 - 44.1 P0-2 + P0-3 `fy9-koe`: kokeen rakenne ja tehtävätyypit (§4) ja vastaustekniikka (§8) samaan yksikköön.
 - 44.2 §5:n tarkistus (vain docs): (a) kaikki 16 koetta, (b) 40 tehtävän otos. TEHTY osin (PR #1051): 11/16 koetta ja otos; kevät 2019 – kevät 2021 tarkistamatta. Opettaja 2026-12-03 (B 185): info.ylioppilastutkinto.fi sallittu, vaihtoehto a: piirakka vasta kun loput 5 koetta tarkistettu (jatko-PR, vain docs). Jatko PR #1056: 16/16 koetta rakenteeltaan varmistettu, 52 tehtävän otos, tulkinnanvaraisia 23 %. Opettaja 2026-12-03 (B 190): piirakka julkaistaan epävarmuusmerkinnän kanssa; paikka, kuva ja tekstit hyväksytään sen PR:ssä.
 - 44.3 P0-4 taidot (a `fy9-mittaaminen`, b `fy9-kokeellisuus` + piirrokset), 44.4 P0-5 etusivu (jaettu, 40.3:n jälkeen).
+- 44.7 Tilannekuvat "mistä tunnistan lain?" -kaavioihin (opettaja 2026-12-03, B 195): jokaisen laatikon viereen yksinkertainen tilannekuva kaikissa FY9-yksiköissä; kuvat opettajalle ennen yhdistämistä.
 - 44.5– P0 suunnitelman mukaan (rakenne, vastaustekniikka, taidot, YO-kokeen rakenne ja tehtävätyypit), sitten P1 ja P2. FY9:n sisältö-PR:t peräkkäin, jaetut yksin.
 
 ## 38. Pedagoginen viitekehys tekijöille (opettaja 2026-11-28 koordinaattorin chatissa: "Add theoretical framework")
