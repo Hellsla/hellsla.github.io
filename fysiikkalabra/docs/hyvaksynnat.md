@@ -560,3 +560,16 @@ Koordinaattori näytti chatissa PR #1060:n kuvat (head 2213f6f; `docs/audits/44-
 
 Opettajan vastaus sanatarkasti: "ok"; tarkennus heti perään: "tyyli kelpaa malliksi, korjaa kolme kohtaa.".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 197, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 08.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori lähetti chatissa kahdeksan FY9-yksikön "mistä tunnistan lain?" -kaaviot tilannekuvineen (1280 px:n kuvakaappaukset `docs/audits/44-7/<yksikkö>/jalkeen-fi-1280.png`) ja kysyi: "hyväksytkö nämä kahdeksan? Voit myös hyväksyä ne niin, että heilurin θ siirretään irti langasta." Sen jälkeen: "Vastaa 'hyväksyn tilannekuvat', jos lähettämäni kahdeksan yksikön kuvat kelpaavat".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 198 | #1060 (head bd24a9e) | fy9-voimat: tilannekuvat kaavioon | Kuvat sellaisinaan (fi; en ja fi-easy samat kuvat, aria-tekstit A1:n mukaan). |
+| 199 | #1062 (head 7ce6129) | fy9-liike, fy9-energia, fy9-tasavirta: tilannekuvat | Kuvat sellaisinaan. |
+| 200 | #1063 (head 1de1eef) | fy9-aallot, fy9-sahkokentta, fy9-mittaaminen, fy9-kokeellisuus: tilannekuvat | Kuvat sellaisinaan (heilurin θ ennallaan). |
+
+Opettajan vastaus sanatarkasti: "hyväksyn tilannekuvat".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 198–200, docs/hyvaksynnat.md`. Myöhempi muutos kuviin (muu kuin main-merge) tarvitsee uuden hyväksynnän.
