@@ -2,20 +2,20 @@
 
 ### a)
 **Given:** turns $N = 60$, area $A = 0.060\,\text{m}^2$, magnetic flux density $B = 0.50\,\text{T}$, rotation frequency $f = 50\,\text{Hz}$
-**Find:** the peak value $e_0$ and the rms value $U$ of the voltage
+**Find:** the peak value $u_0$ and the rms value $U$ of the voltage
 **Principle:** When a coil rotates steadily in a uniform field, the flux through it varies periodically, and by the law of induction a sinusoidal voltage is induced in the coil. The voltage is at its peak when the plane of the coil is parallel to the field, because the flux then changes fastest (chapters *Electromagnetic induction* and *The generator and alternating current*).
 
 The rms value is the direct voltage that would give the same average power in a resistor; for a sinusoidal voltage it is the peak value divided by $\sqrt{2}$.
-**Formula:** $e_0 = NBA \cdot 2\pi f$ and $U = \dfrac{e_0}{\sqrt{2}}$
+**Formula:** $u_0 = NBA \cdot 2\pi f$ and $U = \dfrac{u_0}{\sqrt{2}}$
 **Conversions:** The quantities are in base units, so no conversions are needed.
 **Substitution:** $$
 \begin{aligned}
-e_0 &= 60 \cdot 0.50\,\text{T} \cdot 0.060\,\text{m}^2 \\
+u_0 &= 60 \cdot 0.50\,\text{T} \cdot 0.060\,\text{m}^2 \\
 &\cdot 2\pi \cdot 50\,\tfrac{1}{\text{s}} \\
 &= 565.5\,\text{V}
 \end{aligned}
 $$ and $U = \dfrac{565.5\,\text{V}}{\sqrt{2}} = 399.9\,\text{V}$
-**Answer:** The peak value is $e_0 \approx 570\,\text{V}$ and the rms value $U \approx 400\,\text{V}$, two significant figures like the magnetic flux density $0.50\,\text{T}$ and the area $0.060\,\text{m}^2$.
+**Answer:** The peak value is $u_0 \approx 570\,\text{V}$ and the rms value $U \approx 400\,\text{V}$, two significant figures like the magnetic flux density $0.50\,\text{T}$ and the area $0.060\,\text{m}^2$.
 **Reasonableness:** The units match: $\text{T} \cdot \text{m}^2 \cdot \tfrac{1}{\text{s}} = \tfrac{\text{Wb}}{\text{s}} = \text{V}$. The rms value is smaller than the peak value, as it should be, and $400\,\text{V}$ is a common industrial voltage.
 
 ### b)
@@ -44,8 +44,8 @@ $$ and $U = \dfrac{565.5\,\text{V}}{\sqrt{2}} = 399.9\,\text{V}$
 **Model answer:** The suggestion does not work. Direct current produces a constant flux in the iron core, and an unchanging flux induces no voltage in the secondary coil. Only at the moment the current is switched on does the flux change, and a short voltage spike appears in the secondary. That is why the direct voltage of the solar panels is first converted into an alternating voltage with an inverter, and only after that can the transformer step it up to the line voltage. In addition, with direct current the current in the primary coil is limited only by its small resistance, so the coil could overheat.
 
 ### Yleisiä virheitä
-- In part a the peak value is given as the rms value, or the division goes the wrong way, $e_0 \cdot \sqrt{2} \approx 800\,\text{V}$.
-- In part a the factor $2\pi$ is forgotten, which gives $e_0 = 90\,\text{V}$.
+- In part a the peak value is given as the rms value, or the division goes the wrong way, $u_0 \cdot \sqrt{2} \approx 800\,\text{V}$.
+- In part a the factor $2\pi$ is forgotten, which gives $u_0 = 90\,\text{V}$.
 - In part b the currents are swapped: on the side of the higher voltage the current is smaller.
 - In part c the loss is calculated from the expression $\tfrac{U^2}{R} = \tfrac{(20\,000\,\text{V})^2}{6.0\,\Omega} \approx 67\,\text{MW}$; the transmission voltage is not across the resistance of the line.
 
@@ -471,7 +471,7 @@ $$, the same result. The acceleration is enormous because the mass of the proton
 ## fy9-magnetismi-valo-s7
 
 ### a)
-**Given:** from the source (CERN, checked 16 Nov 2026) the circumference of the LHC $l = 26\,659\,\text{m}$ and the number of turns $N = 11\,245$ in the time $t = 1\,\text{s}$; the speed of light $c = 2.99792458 \cdot 10^8\,\text{m/s}$
+**Given:** from the source (CERN, checked 16 Nov 2026) the circumference of the LHC $\ell = 26\,659\,\text{m}$ and the number of turns $N = 11\,245$ in the time $t = 1\,\text{s}$; the speed of light $c = 2.99792458 \cdot 10^8\,\text{m/s}$
 **Find:** the speed $v$ of the protons and its comparison with the speed of light
 **Principle:** After the acceleration the protons go round the ring at constant speed, so the speed is the distance travelled divided by the time taken (chapter *Moving in a circle: period and speed*). In one turn a proton travels the circumference, so in one second it travels the distance $s = Nl$.
 **Formula:** $v = \dfrac{s}{t} = \dfrac{Nl}{t}$

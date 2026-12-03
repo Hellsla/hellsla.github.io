@@ -213,7 +213,7 @@
           {
             "text": "Arvot on laskettu lähtötiedoista olettamalla vakionopeus. Todellinen etäisyys voi poiketa niistä hieman. Laskettujen arvojen tarkkuutta rajoittavat sekä lähtötiedot että oletus vakionopeudesta.",
             "correct": true,
-            "feedback": "Oikein. Signaalin kulkuaika on laskettu Auringosta, ei Maasta. Malli antaa helmikuulle 2026 etäisyydeksi Auringosta noin $142{,}5\\,\\text{AU}$. JPL ilmoitti helmikuussa 2026 luotaimen etäisyydeksi Maasta $143{,}05\\,\\text{AU}$. Maan etäisyys luotaimesta poikkeaa Auringon etäisyydestä vuoden aikana enintään noin $1\\,\\text{AU}$. Siksi malli ja havainto sopivat yhteen noin $1\\,\\text{AU}$:n tarkkuudella. Tarkempaa tarkistusta tämä vertailu ei salli. Mallin lukuja ei silti pidä ilmoittaa useammalla merkitsevällä numerolla kuin lähtötiedoissa on."
+            "feedback": "Oikein. Signaalin kulkuaika on laskettu Auringosta, ei Maasta. Malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\\,\\text{AU}$. JPL ilmoitti helmikuussa 2026 luotaimen etäisyydeksi Maasta $143{,}05\\,\\text{AU}$. Maan etäisyys luotaimesta poikkeaa Auringon etäisyydestä vuoden aikana enintään noin $1\\,\\text{AU}$. Siksi malli ja havainto sopivat yhteen noin $1\\,\\text{AU}$:n tarkkuudella. Tarkempaa tarkistusta tämä vertailu ei salli. Mallin lukuja ei silti pidä ilmoittaa useammalla merkitsevällä numerolla kuin lähtötiedoissa on."
           },
           {
             "text": "Arvot on keksitty havainnollistamaan, eikä niillä ole yhteyttä todellisiin tietoihin.",

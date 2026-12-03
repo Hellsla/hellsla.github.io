@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e37e5b90dd1278d1
+CONTENT-HASH: 6b203ae8e7ceaad3
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, subsection "Kaksi tapaa valita systeemi" — the paragraph is about 125 words and holds definition, two cases and the sum; consider splitting after "Se piirretään A:n voimakuvioon." and before "Koko systeemin kannalta".
-- [Minor] lesson.md, end of the Newtonin kolmas laki paragraph — two sentences in a row start with "Siksi" — join: "Siksi ne eivät kumoa toisiaan kummankaan kappaleen voimakuviossa, eikä niitä piirretä saman kappaleen voimakuvioon."
-- [Minor] fig systeemit at 390 px — the labels are small (about the size of the other force diagrams of the chapter), but legible; nothing clipped.
-- for science: the right-hand diagram draws the pair only as the caption's sum $\overline{F}_{AB}+\overline{F}_{BA}=\overline{0}$ above the box; the claim is consistent with the text.
+- [Minor] lesson.md, "Kaksi tapaa valita systeemi" — "Siksi kun systeemi on A ja B yhdessä, vuorovaikutusparin voimia ei piirretä…" is clumsy, and "Siksi" starts two sentences in a row in the paragraph above (carried over from the previous report) — write: "Kun systeemi on A ja B yhdessä, vuorovaikutusparin voimia ei piirretä systeemin voimakuvioon."
+- [Minor] same paragraph — the new parentheses "(voima tulee systeemin ulkopuolelta)" sit between the name and the symbol $\overline{F}_{BA}$, which breaks the line of thought — move after the symbol: "…on ulkopuolinen voima $\overline{F}_{BA}$ (se tulee systeemin ulkopuolelta), joka vaikuttaa A:han."
+- [Minor] same paragraph, about 125 words, as before; could be split before "Koko systeemin kannalta".
+- [Minor] lesson text and figure labels "A", "B", "A ja B" are plain letters, not LaTeX (existing, untouched).
 
 ## Checked
-- fy4-3-fig-5-390.png (systeemit): two panels, dashed system boundaries, force diagrams in red, no overlap or clipping, labels LaTeX, $\overline{N}$ and $\overline{G}$ set apart from the interaction force, colour convention kept.
-- fy4-3-theory-1280-2.png: new subsection beside its figure, the changed paragraph above it, layout survived.
-- fy4-3-theory-1280-1.png: opening of the theory; unchanged blocks intact.
-- Changed lesson.md lines read in the diff (typography of $\overline{F}_{AB}$, $\overline{0}$ is correct). The four changed webp pictures were not opened separately (teacher-approved figures).
+- fy4-3-theory-1280-2.png: the changed paragraph with its parentheses beside the systeemit figure; layout intact, $\overline{F}_{AB}+\overline{F}_{BA}=\overline{0}$ renders correctly.
+- fy4-3-fig-5-390.png: figure unchanged, no clipping, force colours kept.
+- fy4-3-stage-sovella-390-3.png: task text with $420\,\text{N}$ and $260\,\text{N}$ in LaTeX; the solution is locked in the capture, so I read the changed solution text in the diff (the new $\overline{F}_{\text{PA}}$ sentence is typographically correct and uses the same notation as the Voimakuvio block).
+- fy4-3-open-tarkista-1280-2.png: surrounding task cards intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

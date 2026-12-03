@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 04d1bf6019480b66
+CONTENT-HASH: cf4f39483bad8249
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md, "Kaava: Induktiolaki" and "Liikkuvan johtimen induktiojännite" — the edit set `(T)` and `(m²)` as maths, but the units in the same sentences stay plain: "(V)", "(Wb)", "(s)", "(m/s)", "(m)". The page now mixes upright maths units with Finnish-font text units — set them all as `$(\text{V})$` etc.
+- [Minor] theory-1280-1 — `$(\text{T})$` renders with taller parentheses than the surrounding text; the lines stay even and nothing is clipped. Optional: keep the parentheses outside the maths, `($\text{T}$)`.
 
 ## Checked
-- Delta round 5. Contact sheets 1 and 3; open-tarkista-1280-2 and -3 (the changed Laskutehtävä "Laske: liikkuva tanko" with hints and solution open): Sijoitus as two aligned rows, answer boxed, Järkevyys with unit check and the new sweep-area chain $0{,}50\,\text{m}\cdot4{,}0\,\tfrac{\text{m}}{\text{s}}=2{,}0\,\tfrac{\text{m}^2}{\text{s}}$ and $0{,}25\,\text{T}\cdot2{,}0\,\tfrac{\text{m}^2}{\text{s}}=0{,}50\,\tfrac{\text{Wb}}{\text{s}}$ render cleanly, units upright, decimal comma, no clipping.
-- Teacher-approved pictures (hero, faraday, flux, rod, scene) seen in the contact sheet (#1, #3-#7, #36): legible, consistent, nothing clipped; not restyled.
+- Delta round 1, hash cf4f39483bad8249. Opened theory-1280-1, -2 and -3: the new Muutos paragraph, the Magneettivuo and Induktiolaki unit sentences, the "positiivinen tai nolla" sentences and the rod paragraph with $|q|vB$, $|q|E$ and the "kun tanko, nopeus ja kenttä ovat keskenään kohtisuorassa" clause.
+- open-tarkista-1280-2: the Laskutehtävä with its solution's Periaate now showing $|q|vB$ and $|q|E$.
+- open-exit-1280: the exit ticket.
+- Figures (flux, graph, rod) seen in the theory captures: unchanged, legible, nothing clipped.
+- Not opened: the Ennusta and Tutki captures for the two reworded choices (text-only changes, no layout effect).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

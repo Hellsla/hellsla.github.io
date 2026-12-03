@@ -11,7 +11,6 @@
  "säilyminen": "säilyminen",
  "hyötysuhde": "hyötysuhde",
  "Pylväskuvio mittakaavassa: renkaan ilman kokonaispaine kahdessa lämpötilassa. Kumpikin vaakapylväs on jaettu kahteen osaan: ilmanpaine 101 kPa ja mittarin näyttämä ylipaine. Lämpimässä autotallissa, +20 °C, ylipaine on 230 kPa ja kokonaispaine 331 kPa. Pakkasyön jälkeen, −20 °C, kokonaispaine on 286 kPa ja ylipaine 185 kPa. Kokonaispaine on pienentynyt kelvinlämpötilan suhteessa, mutta mittarin lukema on pienentynyt 45 kPa eli noin viidenneksen.": "Pylväskuvio mittakaavassa: renkaan ilman kokonaispaine kahdessa lämpötilassa. Kumpikin vaakapylväs on jaettu kahteen osaan: ilmanpaine 101 kPa ja ylipaine, jonka mittari näyttää. Lämpimässä autotallissa, +20 °C, ylipaine on 230 kPa ja kokonaispaine 331 kPa. Pakkasyön jälkeen, −20 °C, kokonaispaine on 286 kPa ja ylipaine 185 kPa. Kokonaispaine on pienentynyt samassa suhteessa kuin kelvinlämpötila. Mittarin lukema on kuitenkin pienentynyt 45 kPa eli noin viidenneksen.",
- "Lämpövoimakoneen energiavirrat yhden kierroksen aikana, nuolten leveydet mittakaavassa. Ylhäällä kuuma lähde, jonka lämpötila on T1. Siitä tulee alas koneeseen leveä lämpönuoli Q1 = 1000 J. Koneesta lähtee oikealle kapea vihreä nuoli, työ W = 350 J, ja alas kylmempään ympäristöön, jonka lämpötila on T2, lämpönuoli Q2 = 650 J. Lähtevät nuolet ovat yhteensä yhtä leveät kuin tuleva nuoli.": "Lämpövoimakoneen energiavirrat yhden kierroksen aikana. Nuolten leveydet ovat mittakaavassa. Ylhäällä on kuuma lähde, jonka lämpötila on T1. Siitä tulee alas koneeseen leveä lämpönuoli Q1 = 1000 J. Koneesta lähtee oikealle kapea vihreä nuoli, työ W = 350 J. Koneesta lähtee myös alas lämpönuoli Q2 = 650 J kylmempään ympäristöön, jonka lämpötila on T2. Lähtevät nuolet ovat yhteensä yhtä leveät kuin tuleva nuoli.",
  "kuuma lähde ": "kuuma lähde ",
  "kone": "kone",
  "kylmempi ympäristö ": "kylmempi ympäristö ",
@@ -45,5 +44,6 @@
  "sisäenergia muuttuu": "sisäenergia muuttuu",
  "paine vakio, tilavuus muuttuu": "paine pysyy, tilavuus muuttuu",
  "kaasuun tehty työ": "kaasuun tehty työ",
- "työn suuruus": "työn suuruus"
+ "työn suuruus": "työn suuruus",
+ "Lämpövoimakoneen energiavirrat yhden kierroksen aikana, nuolten leveydet mittakaavassa. Ylhäällä kuuma lähde, jonka lämpötila on T1. Siitä tulee alas koneeseen leveä lämpönuoli Q1 = 1000 J. Koneesta lähtee oikealle kapea vihreä nuoli, työ W_k = 350 J, ja alas kylmempään ympäristöön, jonka lämpötila on T2, lämpönuoli Q2 = 650 J. Lähtevät nuolet ovat yhteensä yhtä leveät kuin tuleva nuoli.": "Lämpövoimakoneen energiavirrat yhden kierroksen aikana. Nuolten leveydet ovat mittakaavassa. Ylhäällä on kuuma lähde, jonka lämpötila on T1. Siitä tulee alas koneeseen leveä lämpönuoli Q1 = 1000 J. Koneesta lähtee oikealle kapea vihreä nuoli, työ W_k = 350 J. Koneesta lähtee myös alas lämpönuoli Q2 = 650 J kylmempään ympäristöön, jonka lämpötila on T2. Lähtevät nuolet ovat yhteensä yhtä leveät kuin tuleva nuoli."
 }

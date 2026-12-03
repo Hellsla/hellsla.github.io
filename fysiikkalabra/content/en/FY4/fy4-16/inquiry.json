@@ -256,30 +256,34 @@
       "type": "numeric",
       "title": "Apply to a new situation",
       "fbd": "equations",
-      "prompt": "A skydiver whose mass with equipment is $78.0\\,\\text{kg}$ descends under an open parachute at a steady speed of $5.0\\,\\text{m/s}$. How much mechanical energy is changed into other forms of energy as the skydiver descends $125\\,\\text{m}$? First draw the free-body diagram. Give the answer in kilojoules.",
-      "answer": 95.6475,
+      "prompt": "A skydiver's mass with equipment is $78.0\\,\\text{kg}$. When the parachute opens, the speed decreases from $20.0\\,\\text{m/s}$ to $5.0\\,\\text{m/s}$ while the skydiver descends $60\\,\\text{m}$. How much mechanical energy is changed into other forms of energy? First draw the free-body diagram and decide whether to solve the task with the equation of motion or with the work–energy principle. Give the answer in kilojoules.",
+      "answer": 60.5358,
       "unit": "kJ",
       "tolerance": 0.02,
       "hints": [
-        "What happens to the kinetic energy and the potential energy of the skydiver when the speed is constant?",
-        "The speed is constant, so $F_\\text{d} = mg$. The work done by air resistance is $W_\\text{d} = -F_\\text{d} h$, and it is the change in mechanical energy.",
-        "$mgh = 78.0\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2\\cdot 125\\,\\text{m}$. Change the joules into kilojoules."
+        "Which two parts of the mechanical energy change when the skydiver descends and slows down? The force of air resistance is not given, so which tool fits?",
+        "By the work–energy principle the work done by air resistance equals the change in mechanical energy $\\Delta E_\\text{mech}$ (end minus start). The potential energy decreases by $mgh$ and the kinetic energy decreases by $\\tfrac12 m(v_1^2 - v_2^2)$.",
+        "Calculate $mgh$ and the decrease in kinetic energy $\\tfrac12 m(v_1^2 - v_2^2)$ separately and add them. Finally change the joules into kilojoules."
       ],
       "mistakes": [
         {
-          "value": 0.975,
-          "feedback": "You calculated the kinetic energy $\\tfrac12 mv^2$. It does not change, because the speed is constant. The mechanical energy decreases because the potential energy decreases: $mgh$."
+          "value": 45.9108,
+          "feedback": "You calculated only the change in potential energy $mgh$. The skydiver also slows down, so the kinetic energy decreases too and is also changed into other forms of energy."
         },
         {
-          "value": 96.62,
-          "feedback": "You added the kinetic energy to the change in potential energy. The kinetic energy is the same at the end as at the start, so it does not turn into other forms of energy."
+          "value": 14.625,
+          "feedback": "You calculated only the decrease in kinetic energy. The skydiver also descends $60\\,\\text{m}$, so the potential energy decreases too."
         },
         {
-          "value": 95647.5,
+          "value": 31.2858,
+          "feedback": "You subtracted the change in kinetic energy from the change in potential energy. Both energies decrease and both are changed into other forms, so they are added."
+        },
+        {
+          "value": 60535.8,
           "feedback": "The result is in joules. Change it into kilojoules: $1\\,\\text{kJ} = 1000\\,\\text{J}$."
         }
       ],
-      "solution": "**Given:** $m = 78.0\\,\\text{kg}$, the speed is constant $v = 5.0\\,\\text{m/s}$, the change in height $h = 125\\,\\text{m}$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the mechanical energy changed into other forms of energy $|\\Delta E_\\text{mech}|$ in $\\text{kJ}$\n\n**Principle:** By the work–energy principle the change in mechanical energy is the work done by forces other than the weight, here the work $W_\\text{d}$ done by air resistance. The magnitude of the air resistance comes from the equation of motion: the speed is constant, so the net force is zero.\n\n**Free-body diagram:** The skydiver with the parachute as a rectangle, positive direction down. The weight $\\overline{G}$ from the centre down and the air resistance $\\overline{F}_\\text{d}$ from the top surface up, equally long. The velocity down is marked separately and not as a force.\n```voimakuvio\nG 765,2\nF_v 765,2 ylös\na 0\nv alas\n```\n\n**Formula:** $mg - F_\\text{d} = 0$, so $F_\\text{d} = mg$. The air resistance points against the motion, so $W_\\text{d} = -F_\\text{d} h = -mgh$, and $|\\Delta E_\\text{mech}| = mgh$\n\n**Conversions:** We calculate in joules and finally change to kilojoules: $1\\,\\text{kJ} = 1000\\,\\text{J}$. The speed is not needed, because the kinetic energy does not change.\n\n**Substitution:** $|\\Delta E_\\text{mech}| = 78.0\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2\\cdot 125\\,\\text{m} = 95\\,647.5\\,\\text{J} \\approx 95.6\\,\\text{kJ}$\n\n**Answer:** $95.6\\,\\text{kJ}$, three significant figures like the mass $78.0\\,\\text{kg}$ and the height $125\\,\\text{m}$.\n\n**Reasonableness:** The weight of one kilogram is about $10\\,\\text{N}$, so $80\\,\\text{kg}$ and $125\\,\\text{m}$ give the estimate $800\\,\\text{N}\\cdot 125\\,\\text{m} = 100\\,\\text{kJ}$. The kinetic energy $\\tfrac12 mv^2 \\approx 1\\,\\text{kJ}$ stays the same, so the whole change in potential energy is changed into other forms of energy. Without air resistance this energy would turn into kinetic energy."
+      "solution": "**Given:** $m = 78.0\\,\\text{kg}$, $v_1 = 20.0\\,\\text{m/s}$, $v_2 = 5.0\\,\\text{m/s}$, the change in height $h = 60\\,\\text{m}$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the mechanical energy changed into other forms of energy $|\\Delta E_\\text{mech}|$ in $\\text{kJ}$\n\n**Principle:** The force of air resistance is not given and it does not stay constant, so the equation of motion is not enough: it would need a force or an acceleration. The work–energy principle gives the work done by air resistance directly as the difference of the mechanical energy at the end and at the start: $W_\\text{d} = \\Delta E_\\text{mech}$. That is why the work–energy principle is chosen here.\n\n**Free-body diagram:** The skydiver with the parachute as a rectangle. The weight $\\overline{G}$ from the centre down and the air resistance $\\overline{F}_\\text{d}$ from the top surface up. The skydiver slows down, so the acceleration points up and the air resistance is larger than the weight (on average $60\\,\\text{kJ} / 60\\,\\text{m} \\approx 1.0\\,\\text{kN}$). The velocity down is marked separately and not as a force.\n```voimakuvio\nG 765,2\nF_v 1008,9 ylös\na ylös\nv alas\n```\n\n**Formula:** $E_\\text{mech} = \\tfrac12 mv^2 + mgy$, so in the descent the mechanical energy decreases by $mgh + \\tfrac12 m(v_1^2 - v_2^2)$\n\n**Conversions:** We calculate in joules and finally change to kilojoules: $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Substitution:**\n```latex\n\\begin{aligned}\n\\Delta E_\\text{p} &= 78.0\\,\\text{kg} \\\\\n&\\quad \\cdot 9.81\\,\\text{m/s}^2 \\\\\n&\\quad \\cdot 60\\,\\text{m} \\\\\n&= 45\\,910.8\\,\\text{J} \\\\\n\\Delta E_\\text{k} &= \\tfrac12\\cdot 78.0\\,\\text{kg} \\\\\n&\\quad \\cdot (400 - 25)\\,\\text{m}^2/\\text{s}^2 \\\\\n&= 14\\,625\\,\\text{J} \\\\\n|\\Delta E_\\text{mech}| &= 45\\,910.8\\,\\text{J} + 14\\,625\\,\\text{J} \\\\\n&= 60\\,535.8\\,\\text{J} \\approx 61\\,\\text{kJ}\n\\end{aligned}\n```\n\n**Answer:** $61\\,\\text{kJ}$, two significant figures like the speed $5.0\\,\\text{m/s}$ and the height $60\\,\\text{m}$.\n\n**Reasonableness:** The potential energy decreases by about $46\\,\\text{kJ}$ and the kinetic energy by about $15\\,\\text{kJ}$, about $61\\,\\text{kJ}$ in total. The average air resistance is $61\\,\\text{kJ} / 60\\,\\text{m} \\approx 1.0\\,\\text{kN}$, about $1.3$ times the weight ($765\\,\\text{N}$), so the skydiver slows down, as in the task."
     },
     {
       "id": "tehtavat",

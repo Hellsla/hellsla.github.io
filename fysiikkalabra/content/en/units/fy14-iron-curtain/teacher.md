@@ -4,10 +4,10 @@
 - **7–12 min, Predict.** Both predictions individually, committed, with a short reason.
 - **12–42 min, Investigate.** The introduction together (3 min). Pairs split the sources: A reads Sources A and C, B reads Sources B and D, both read E (9 min); they explain their sources to each other (5 min). After the exchange: the question on Sources A and B, the evidence-or-circumstance sorting and the source question on the invitation (7 min). Then pairs read the spectrum-width table (*Investigate the evidence: reading the width*, 2 min), the evidence for Prediction 2, and *How Thomson scattering works* with the figure (3 min).
 - **42–50 min, Theory summary.** The key idea and the misconception; back to the predictions.
-- **50–65 min, Apply.** The keV-to-kelvin calculation (4 min), the Culham role-play in groups of three or four (8 min), the find-the-error task (1 min). The magazine report is started in class and finished at home if needed.
-- **65–75 min, Check your understanding.** Three checks individually, the transfer task, the summary and the French corner.
+- **50–65 min, Apply.** The keV-to-kelvin calculation (4 min), the Culham role-play in groups of three or four (8 min). The magazine report is started in class and finished at home if needed.
+- **65–75 min, Check your understanding.** Three checks individually, the transfer task and the summary. The French corner is optional.
 
-**Fast pairs** read the extension below (the Doppler width estimate) or open the course timeline at *Surprise results at Novosibirsk* and *The Culham Five confirm T-3* and compare the timeline's wording with the sources. **If time runs short**, shorten the role-play to the director's decision after two speakers, make the magazine report homework, and leave the French corner for the next lesson.
+**Fast pairs** read the extension below (the Doppler width estimate) or open the course timeline at *Surprise results at Novosibirsk* and *The Culham Five confirm T-3* and compare the timeline's wording with the sources. **If time runs short**, shorten the role-play to the director's decision after two speakers, make the magazine report homework, and skip the optional French corner.
 
 ## Organisation and preparation
 - The sources are short texts written for this course from the documents in *Sources and verification* (ITER Newsline, UKAEA, the 1969 *Nature* paper, histories of the tokamak). Tell the students so: it is part of source criticism to ask what a summary is based on.
