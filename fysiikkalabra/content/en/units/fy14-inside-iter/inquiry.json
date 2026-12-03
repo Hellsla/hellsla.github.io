@@ -24,7 +24,7 @@
    "stage": "herata",
    "type": "choice",
    "title": "Review: the D–T neutron",
-   "prompt": "In $\\text{D–T}$ fusion, $^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} \\to {}^{4}_{2}\\text{He}\\ (3.5\\ \\text{MeV}) + \\text{n}\\ (14.1\\ \\text{MeV})$. Why can the magnetic field of a tokamak hold the helium nucleus in the plasma but not the neutron?",
+   "prompt": "In $\\text{D–T}$ fusion, a deuterium nucleus and a tritium nucleus fuse into a helium nucleus (with $3.5\\,\\text{MeV}$ of energy) and a neutron (with $14.1\\,\\text{MeV}$). Why can the magnetic field of a tokamak hold the helium nucleus in the plasma but not the neutron?",
    "choices": [
     {
      "text": "The neutron has no charge, so no magnetic force acts on it.",
@@ -195,6 +195,32 @@
    ]
   },
   {
+   "id": "gain-alpha",
+   "stage": "sovella",
+   "type": "numeric",
+   "title": "Gain and helium power of a smaller design",
+   "prompt": "A design study for a smaller tokamak plans a $\\text{D–T}$ pulse with $80\\,\\text{MW}$ of heating reaching the plasma and $240\\,\\text{MW}$ of fusion power. In each reaction the helium nucleus carries $3.5\\,\\text{MeV}$ of the $17.6\\,\\text{MeV}$. Find the fusion gain $Q$ and the power carried by the helium nuclei. Give the helium power in megawatts.",
+   "answer": 47.7,
+   "unit": "MW",
+   "tolerance": 0.03,
+   "hints": [
+    "First find $Q$ as the ratio of the two powers: fusion power divided by heating power.",
+    "The helium nuclei carry the same share of the fusion power as each helium nucleus carries of the energy of one reaction: $3.5\\,\\text{MeV} / 17.6\\,\\text{MeV}$.",
+    "Multiply that share by the fusion power, not by the heating power. It is about one fifth."
+   ],
+   "mistakes": [
+    {
+     "value": 15.9,
+     "feedback": "You multiplied the share by the *heating* power. The helium nuclei carry a share of the *fusion* power, $240\\,\\text{MW}$."
+    },
+    {
+     "value": 192,
+     "feedback": "This is the power carried by the neutrons. The helium nuclei carry the smaller share, $3.5\\,\\text{MeV}$ of $17.6\\,\\text{MeV}$."
+    }
+   ],
+   "solution": "**Given:** heating power $P_\\text{heating} = 80\\,\\text{MW}$, fusion power $P_\\text{fusion} = 240\\,\\text{MW}$, energy of the helium nucleus $E_\\alpha = 3.5\\,\\text{MeV}$, energy of one reaction $E_\\text{total} = 17.6\\,\\text{MeV}$\n\n**Find:** the fusion gain $Q$ and the helium power $P_\\alpha$\n\n**Principle:** $Q$ is the ratio of the fusion power to the heating power. Every reaction gives the same share of its energy to the helium nucleus, so the helium nuclei carry the same share of the fusion power.\n\n**Formula:**\n\n$$Q = \\frac{P_\\text{fusion}}{P_\\text{heating}}, \\qquad P_\\alpha = \\frac{E_\\alpha}{E_\\text{total}}\\,P_\\text{fusion}$$\n\n**Unit conversions:** None are needed: the powers are both in megawatts and the energies both in megaelectronvolts, so the units cancel in each ratio.\n\n**Substitution:**\n\n$$\\begin{aligned} Q &= \\frac{240\\,\\text{MW}}{80\\,\\text{MW}} = 3.0 \\\\[6pt] P_\\alpha &= \\frac{3.5\\,\\text{MeV}}{17.6\\,\\text{MeV}} \\cdot 240\\,\\text{MW} \\\\ &= 0.1989 \\cdot 240\\,\\text{MW} \\\\ &= 47.7\\,\\text{MW} \\end{aligned}$$\n\n**Answer:** $Q = 3.0$ and $P_\\alpha \\approx 48\\,\\text{MW}$, two significant figures as in $3.5\\,\\text{MeV}$. The helium nuclei supply about $48\\,\\text{MW}$, which is about $60\\,\\%$ of the external $80\\,\\text{MW}$, so this plasma is not yet dominated by its own heating.\n\n**Reasonableness:** The helium nucleus carries about one fifth of the energy, and one fifth of $240\\,\\text{MW}$ is $48\\,\\text{MW}$. The result is less than the fusion power and less than the heating power, as it should be at $Q = 3$. At ITER's $Q = 10$ the helium power ($99\\,\\text{MW}$) exceeds the heating."
+  },
+  {
    "id": "tritium",
    "stage": "sovella",
    "type": "numeric",
@@ -349,13 +375,13 @@
    "stage": "tarkista",
    "type": "explain",
    "title": "4. Explain and argue",
-   "prompt": "Your friend says: \"ITER makes $500\\ \\text{MW}$. That is enough for a city, so why don't they connect it to the grid?\" Answer your friend in four or five sentences. Use $Q$, numbers and at least one reason why a power plant needs more than ITER can show.\n\n<div class=\"wordbank\"><h4>Word bank</h4><p>fusion power · heat · turbine · gain $Q$ · experiment · to draw power from the grid · to breed · pulse</p></div>\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>That is a good question, but …</li><li>The $500\\ \\text{MW}$ is …, not …</li><li>ITER is built to …, whereas a power plant …</li><li>Even if …, it would still …</li></ul></div>",
-   "model": "That is a good question, but the $500\\ \\text{MW}$ is fusion power, heat in the plasma, not electricity. ITER has no turbines, and during plasma operation the whole plant draws up to $620\\ \\text{MW}$ from the grid, far more than the $50\\ \\text{MW}$ of heating that reaches the plasma. Even if turbines turned about a third of the heat into electricity, $500\\ \\text{MW}$ would give only about $170\\ \\text{MW}$, far less than ITER's peak demand. ITER is built to show a burning plasma with $Q = 10$ and to test the technology; a power plant must also run for months, breed its own tritium and be affordable.",
+   "prompt": "A future power plant is planned to have $Q = 20$ with $100\\,\\text{MW}$ of heating reaching the plasma. Assume that the heating systems turn electricity into heating of the plasma with an efficiency of $40\\,\\%$ and that turbines turn one third of the fusion heat into electricity. Does the plant make electricity for the grid? Explain in four or five sentences, using numbers, and name one thing the plant still needs besides a high $Q$.\n\n<div class=\"wordbank\"><h4>Word bank</h4><p>fusion power · heat · turbine · gain $Q$ · efficiency · to draw power from the grid · to breed · net electricity</p></div>\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>The fusion power is …, so the turbines …</li><li>To heat the plasma, the plant must …</li><li>What is left is …, but …</li><li>Besides a high $Q$, the plant …</li></ul></div>",
+   "model": "The fusion power is $20 \\cdot 100\\,\\text{MW} = 2000\\,\\text{MW}$, so the turbines would make about $2000\\,\\text{MW} / 3 \\approx 670\\,\\text{MW}$ of electricity. To put $100\\,\\text{MW}$ of heating into the plasma, the heating systems must draw $100\\,\\text{MW} / 0.40 = 250\\,\\text{MW}$. So the plant can make electricity for the grid: about $670 - 250 = 420\\,\\text{MW}$ is left, but cooling, cryogenics and pumps must still be paid from this, so the net electricity is smaller. Besides a high $Q$, the plant must breed its own tritium, run for months and be affordable.",
    "criteria": [
-    "The answer says that $500\\ \\text{MW}$ is fusion power (heat), not electricity, and that ITER has no turbines.",
-    "It uses $Q = 10$ or the numbers $500\\ \\text{MW}$ and $50\\ \\text{MW}$ correctly.",
-    "It mentions that the plant draws far more electricity than it could make (up to $620\\ \\text{MW}$), or that conversion to electricity loses most of the heat.",
-    "It gives at least one more requirement for a power plant (long operation, tritium breeding, cost, materials)."
+    "The answer finds the fusion power ($2000\\,\\text{MW}$) and the electricity from the turbines (about $670\\,\\text{MW}$).",
+    "It finds the electricity needed for the heating ($250\\,\\text{MW}$) and compares it with the output.",
+    "It says that other plant systems (cooling, cryogenics, pumps) also use electricity, so the net electricity is less than the difference.",
+    "It names one more requirement for a power plant (tritium breeding, long operation, cost, materials)."
    ]
   },
   {
@@ -370,7 +396,8 @@
    "id": "french-corner",
    "stage": "tarkista",
    "type": "text",
-   "text": "<div class=\"french-corner\"><h4>Le coin français</h4><p>The French name of the tokamak is the same word, <span lang=\"fr\">le tokamak</span>, and many words of the machine look like English ones. Listen, repeat, and say the last sentence to your partner.</p></div>\n\n<div class=\"fx\" data-fx=\"say\" id=\"fx-ii-french\"><script type=\"application/json\">{\"lang\": \"fr-FR\", \"title\": \"Le coin français: inside the machine\", \"phrases\": [{\"fr\": \"un aimant\", \"en\": \"a magnet\", \"tip\": \"*uh-neh-MAHN*: the final *-ant* is nasal, without a *t* or *n* sound.\"}, {\"fr\": \"supraconducteur\", \"en\": \"superconducting\", \"tip\": \"*sew-pra-kon-dewk-TUR*: both *u* sounds are like the Finnish *y*.\"}, {\"fr\": \"la chambre à vide\", \"en\": \"the vacuum vessel\", \"tip\": \"*la SHAHM-bruh a VEED*: *ch* is said like English *sh*.\"}, {\"fr\": \"le gain\", \"en\": \"the gain\", \"tip\": \"*luh GAN*: a nasal vowel, no *n* sound at the end.\"}, {\"fr\": \"Le plasma est très chaud, les aimants sont très froids.\", \"en\": \"The plasma is very hot, the magnets are very cold.\", \"tip\": \"*lay-zeh-MAHN*: the *s* of *les* links to *aimants* and sounds like *z*.\"}]}</script></div>"
+   "text": "<div class=\"french-corner\"><h4>Le coin français</h4><p>The French name of the tokamak is the same word, <span lang=\"fr\">le tokamak</span>, and many words of the machine look like English ones. Listen, repeat, and say the last sentence to your partner.</p></div>\n\n<div class=\"fx\" data-fx=\"say\" id=\"fx-ii-french\"><script type=\"application/json\">{\"lang\": \"fr-FR\", \"title\": \"Le coin français: inside the machine\", \"phrases\": [{\"fr\": \"un aimant\", \"en\": \"a magnet\", \"tip\": \"*uh-neh-MAHN*: the final *-ant* is nasal, without a *t* or *n* sound.\"}, {\"fr\": \"supraconducteur\", \"en\": \"superconducting\", \"tip\": \"*sew-pra-kon-dewk-TUR*: both *u* sounds are like the Finnish *y*.\"}, {\"fr\": \"la chambre à vide\", \"en\": \"the vacuum vessel\", \"tip\": \"*la SHAHM-bruh a VEED*: *ch* is said like English *sh*.\"}, {\"fr\": \"le gain\", \"en\": \"the gain\", \"tip\": \"*luh GAN*: a nasal vowel, no *n* sound at the end.\"}, {\"fr\": \"Le plasma est très chaud, les aimants sont très froids.\", \"en\": \"The plasma is very hot, the magnets are very cold.\", \"tip\": \"*lay-zeh-MAHN*: the *s* of *les* links to *aimants* and sounds like *z*.\"}]}</script></div>",
+   "optional": true
   }
  ]
 }

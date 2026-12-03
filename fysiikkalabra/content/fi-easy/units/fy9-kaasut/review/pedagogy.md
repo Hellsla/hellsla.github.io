@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0ad61480ae1b2f96
+CONTENT-HASH: 123879023b4243ab
 
-Delta review of the new `hints` (fi-easy, fy9-kaasut sovella). The ladder works: hint 1 asks a guiding question, hint 2 gives the relation, hint 3 gives a unit conversion or one intermediate step, and the work still remains. No hint states a final answer. The evaluation and design parts (brochure, cooling water, error sources, improved experiment) guide the reasoning and do not dictate the conclusion.
+## Blocking
+None.
 
-Blocking: none.
+## Polish
+None.
 
-Polish
-1. Several hint 3 texts hold four to six instructions (air lift part on pressure, heat-recovery part on efficiency, and the line fit with the steepest and shallowest lines). For a student who is stuck, shorter is better. Keep the two or three key steps, for example in the air lift hint 3: "Käytä kokonaispaineita: lisää mittarin lukemaan ilmanpaine. Muunna $\Delta V$ litroiksi."
-2. Difficult words are not explained: "lomitse" (straight line part, hint 2), "epävarmuusjana" (explain once: "janan pituus kertoo mittauksen epävarmuuden"), "varmuuskerroin" (plate part, hint 3: "kuinka monta kertaa pitovoima riittää"), "lepokitka" (hint 2: "kitka, joka estää levyn liukumisen").
-3. Brochure part, hint 3: "Arvioi lopuksi, kannattaako hanketta rahoittaa. Perustele." This repeats the task and gives no help. Replace it with "Mieti, mikä kylmä ympäristö moottorilla olisi."
-4. Heat-pump part, hint 3: "Onko se hyötysuhde?" nearly gives the point away. Rephrase to "Mitä tämä suhde kertoo? Voiko se olla suurempi kuin 1?"
+## Checked
+Delta-in-full, round 3. Since my last PASS only formula layout changed (s8 and s9 solution rows split into aligned lines, s8 rubric detail shortened). The split rows keep the same steps in the same order. The shortened rubric detail still names the observable criterion. The unit text, inquiry and task set keep their earlier pedagogical shape: the Miksi hook and the two checks (kelvin, kokonaispaine), staged derivation, misconception-based Virheet, and Selkeä suomi wording. practice.py check is OK and the hash matches.
+
+## Scores
+Learning path 5/5; activities 4/5; lesson and page form 4/5; Finnish 5/5; phone usability 4/5.

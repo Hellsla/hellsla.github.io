@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: cdd4d85f8949dd84
+CONTENT-HASH: 283aa8848aeb4d73
+
 ## Blocking
 
 ## Polish
-- (none)
-
-## Vanhan sisällön löydökset
-(none)
+- None.
 
 ## Checked
-batch delta review (round 2): new `pysahdy` solution now states the right-hand rule with fingers along the current; physics checked (clockwise seen from P, thumb away from P, P is the south end).
+batch delta review: feedback wording (lähellä olevat kierrokset), clearer hint naming B(I) slope, transfer task rephrased with an authentic purpose and same numbers/answer; all consistent with the lesson, figures unchanged.

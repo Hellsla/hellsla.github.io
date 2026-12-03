@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4e7c5cec5ef77cce
-SCOPE: delta numbers,reflow from 5d123ece9cf19afa base 64d4935
+CONTENT-HASH: c9585195d61ae4a7
 
 ## Blocking
 
 ## Polish
-- solutions.md:235 (L3-05 Kaava) — the new symbol $H$ for "energy per kilogram of fat" is the heating-value symbol of the later chapter on fuels, and the guardrails keep a food's energy content apart from a fuel's heating value; this chapter's brief never defines $H$. Write the relation in the task's own words ("rasvakilon energia $E_\text{kg} = 37\,\text{MJ/kg}$", $30 \cdot \Delta E = m \cdot E_\text{kg}$) or name $H$ explicitly as energy per kilogram (C, the physics is right).
-- solutions.md L1-10 Vastaus: the thermochemical kilocalorie (4,184 J) point from earlier is still open (0,07 %, C).
+- solutions.md L1-11 Järkevyys — "noin $90\,\text{kJ}$" for $0{,}25\,\text{kg}$ water from room temperature to boiling: $4190 \cdot 0{,}25 \cdot 80\,\text{J} \approx 84\,\text{kJ}$ (from 20 °C), so "noin $80$–$90\,\text{kJ}$" is closer; the check also quotes a heat value the FY2 student cannot compute ($Q = cm\Delta T$ is FY3), so it works only as a stated fact. The conclusion (order $100\,\text{kJ}$) is right (C).
+- solutions.md:235 (L3-05 Kaava) — symbol $H$ for fat's energy per kilogram is still the fuel heating-value symbol; write $E_\text{kg}$ or name $H$ as energy per kilogram (C, carried from the previous report).
+- solutions.md L1-10 — the thermochemical kilocalorie (4,184 J) note from earlier is still open (0,07 %, C).
 
 ## Checked
-- Hash 4e7c5cec5ef77cce at the start and the end; only solutions.md changed (four Kaava lines), exercises.json and answers.py untouched.
-- L1-07: $E/m = E_{100}/m_{100}$ is the right proportionality, $E = 0{,}50 \cdot 2400\,\text{kJ} = 1200\,\text{kJ}$.
-- L2-05: the proportionality per food and $E = s \cdot E_\text{km}$ give $1610\,\text{kJ}$ and $s = 7{,}3\,\text{km}$ (recomputed 7,32).
-- L2-07: $E = k s$ from the fitted line, $k = (1260 - 8)\,\text{kJ} : 5{,}0\,\text{km} \approx 250\,\text{kJ/km}$, $s = 6{,}0\,\text{km}$; a fitted line not through the origin is still fine at this precision (8 kJ offset ≪ 1500 kJ).
-- L3-05: energy balance $30\,\Delta E = m \cdot 37\,\text{MJ/kg}$, $\Delta E = 11{,}45 - 10{,}35 = 1{,}10\,\text{MJ}$, $m = 0{,}892 \approx 0{,}89\,\text{kg}$; 37 MJ/kg is a realistic value for fat.
-- Recomputed all 21 numeric answers in one script: every answers.py value agrees with exercises.json within its tolerance (L1-02 2,27 → 2,3; L2-04 954,5 → 950; L3-02 3194 → 3200; L3-03 1,16·10⁷ → 1,2·10⁷ l within 5 %).
-- No unit, tolerance or answer changed; every changed Kaava solves symbolically before substitution.
+- Hash c9585195d61ae4a7 at the start and the end; the diff touches exercises.json (L3-05 text) and solutions.md (L3-01, L3-04, L1-11 Järkevyys); no answer, unit, tolerance or answers.py line changed.
+- L3-05 text: "kilossa puhdasta rasvaa … $37\,\text{MJ}$" now matches the value (pure fat ≈ 37–39 MJ/kg; body fat tissue would be lower), and the solution's $m = 30 \cdot 1{,}10\,\text{MJ} : 37\,\text{MJ/kg} = 0{,}89\,\text{kg}$ is unchanged and recomputed (0,892).
+- L3-01 Järkevyys: the added caveat (six units suffice only on average; peak demand and maintenance outages need more) is correct and removes an implicit missing condition (B fixed).
+- L3-04: "lukuarvoja ei voi verrata ennen yksiköiden muuntamista" is correct and agrees with the Vastaus and the lesson's rule that energies are compared in one unit.
+- L1-11 Järkevyys: replacing the kettle-time check with a water-heating estimate keeps the same order of magnitude ($10^5\,\text{J}$); no contradiction with the figure (two decades right of 1 kJ).

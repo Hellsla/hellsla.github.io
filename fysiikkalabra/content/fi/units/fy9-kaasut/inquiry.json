@@ -19,7 +19,33 @@
    "stage": "herata",
    "type": "hook",
    "text": "Auton renkaat pumpattiin illalla lämpimässä autotallissa, jossa oli $+20\\,{}^\\circ\\text{C}$. Rengaspainemittari näytti $230\\,\\text{kPa}$, kuten auton ohjekirjassa neuvotaan. Yöllä auto seisoi pihalla $-20\\,{}^\\circ\\text{C}$:n pakkasessa, eikä renkaista vuotanut ilmaa. Ilmanpaine on $101\\,\\text{kPa}$. Ylioppilaskokeessa tällainen tilanne voi olla tehtävän alku: luvut on annettu, mutta kaavoja ei.",
-   "question": "Mitä mittari näyttää aamulla, ja miksi lukema muuttuu suhteessa enemmän kuin kelvinlämpötila?"
+   "question": "Mitä mittari näyttää aamulla?"
+  },
+  {
+   "id": "ennuste-mittari",
+   "stage": "ennusta",
+   "type": "choice",
+   "title": "Ennuste: mittarin lukema aamulla",
+   "prompt": "Valitse ennustus, ennen kuin laskemme. Mitä rengaspainemittari näyttää aamulla, kun ilmaa ei ole vuotanut ja renkaan tilavuus pysyy lähes samana?",
+   "choices": [
+    {
+     "text": "Edelleen noin $230\\,\\text{kPa}$, koska ilmaa ei vuotanut renkaasta.",
+     "feedback": "Ilman määrä pysyy samana, mutta kylmässä hiukkaset liikkuvat hitaammin ja törmäävät seinämiin harvemmin ja heikommin. Paine pienenee, vaikka ilmaa ei vuodakaan. Katso laskenta Ydinajatuksesta."
+    },
+    {
+     "text": "Noin $200\\,\\text{kPa}$, sillä lukema pienenee suhteessa saman verran kuin kelvinlämpötila, noin $14\\,\\%$.",
+     "feedback": "Kelvinlämpötila pienenee noin $14\\,\\%$ ($253\\,\\text{K} : 293\\,\\text{K} \\approx 0{,}86$), ja kokonaispaine pienenee yhtä paljon. Mittari ei kuitenkaan näytä kokonaispaineen koko arvoa vaan ylipaineen, joten sen lukema pienenee suhteessa enemmän: $185\\,\\text{kPa}$, noin $20\\,\\%$ pienempi. Katso laskenta Ydinajatuksesta."
+    },
+    {
+     "text": "Noin $185\\,\\text{kPa}$, koska ilmanpaine pysyy samana ja vain renkaan sisällä oleva paine laskee.",
+     "feedback": "Oikein. Kokonaispaine pienenee kelvinlämpötilan suhteessa $331\\,\\text{kPa} \\to 286\\,\\text{kPa}$, mutta ilmanpaine $101\\,\\text{kPa}$ pysyy samana. Mittarin ylipaine on $185\\,\\text{kPa}$, noin $20\\,\\%$ pienempi kuin illalla.",
+     "correct": true
+    }
+   ],
+   "reveal": {
+    "after": "teoriatiivistelma",
+    "pending": "Palaute aukeaa, kun olet lukenut Ydinajatuksen laskun."
+   }
   },
   {
    "id": "lt-1",
@@ -156,7 +182,7 @@
     },
     {
      "text": "Väite ei pidä: osa lämmöstä menee kylmempään.",
-     "feedback": "Oikein. Kitkattomankin lämpövoimakoneen on luovutettava lämpö $Q_2$ kylmempään, joten $W = Q_1 - Q_2 < Q_1$. Kertaa tarvittaessa luvussa *Kaasun tekemä työ ja lämpövoimakone*.",
+     "feedback": "Oikein. Kitkattomankin lämpövoimakoneen on luovutettava lämpö $Q_2$ kylmempään, joten $W_\\text{k} = Q_1 - Q_2 < Q_1$. Kertaa tarvittaessa luvussa *Kaasun tekemä työ ja lämpövoimakone*.",
      "correct": true
     }
    ]
@@ -401,7 +427,7 @@
      "feedback": "Tämä on poistuva ainemäärä mooleina. Muunna se massaksi: $m = nM$, kun $M = 0{,}0290\\,\\text{kg/mol}$."
     }
    ],
-   "solution": "**Annettu:** paine $p = 100\\,\\text{kPa}$ (sama ennen ja jälkeen), tilavuus $V = 2800\\,\\text{m}^3$, lämpötilat $\\theta_1 = 10\\,{}^\\circ\\text{C}$ ja $\\theta_2 = 100\\,{}^\\circ\\text{C}$, moolimassa $M = 29{,}0\\,\\text{g/mol}$, $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$\n\n**Kysytty:** poistuvan ilman massa $\\Delta m$ kilogrammoina\n\n**Periaate:** Kuori on auki, joten sisällä on koko ajan ulkoilman paine, ja kuoren tilavuus pysyy samana. Kun ilma lämpenee, sama tilavuus mahtuu samaan paineeseen vähemmän hiukkasia, ja ylimäärä virtaa ulos alhaalta. Ilmaa kuvataan ideaalikaasuna, mikä sopii tavalliseen paineeseen (luku *Ideaalikaasun tilanyhtälö $pV = nRT$*).\n\n**Kaava:** $pV = nRT$ ja $n = \\dfrac{m}{M}$, joten $m = \\dfrac{pVM}{RT}$ ja $\\Delta m = \\dfrac{pVM}{R}\\left(\\dfrac{1}{T_1} - \\dfrac{1}{T_2}\\right)$\n\n**Muunnokset:** $p = 100 \\cdot 1000\\,\\text{Pa} = 100\\,000\\,\\text{Pa}$, $M = 29{,}0 \\cdot 0{,}001\\,\\text{kg/mol} = 0{,}0290\\,\\text{kg/mol}$, $T_1 = (10 + 273{,}15)\\,\\text{K} = 283{,}15\\,\\text{K}$ ja $T_2 = (100 + 273{,}15)\\,\\text{K} = 373{,}15\\,\\text{K}$\n\n**Sijoitus:** $m_1 = \\dfrac{100\\,000\\,\\text{Pa} \\cdot 2800\\,\\text{m}^3 \\cdot 0{,}0290\\,\\tfrac{\\text{kg}}{\\text{mol}}}{8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}} \\cdot 283{,}15\\,\\text{K}} = 3451\\,\\text{kg}$ ja $m_2 = m_1 \\cdot \\dfrac{T_1}{T_2} = 3451\\,\\text{kg} \\cdot \\dfrac{283{,}15\\,\\text{K}}{373{,}15\\,\\text{K}} = 2619\\,\\text{kg}$, joten $\\Delta m = 3451\\,\\text{kg} - 2619\\,\\text{kg} = 832\\,\\text{kg}$\n\n**Vastaus:** $\\Delta m \\approx 830\\,\\text{kg}$. Paine $100\\,\\text{kPa}$, tilavuus $2800\\,\\text{m}^3$ ja lämpötila $10\\,{}^\\circ\\text{C}$ on annettu noin kahden merkitsevän numeron tarkkuudella, joten tulos ilmoitetaan kahdella merkitsevällä numerolla, vaikka moolimassa $29{,}0\\,\\text{g/mol}$ on tarkempi.\n\n**Järkevyys:** Ilmaa poistuu noin neljännes, koska kelvinlämpötila kasvaa suhteessa $373 : 283 \\approx 1{,}32$ ja massa pienenee suhteessa $283 : 373 \\approx 0{,}76$. Alkumassa $3450\\,\\text{kg}$ vastaa ilman tiheyttä $$\n\\begin{aligned}\n&3450\\,\\text{kg} : 2800\\,\\text{m}^3 \\\\\n&\\approx 1{,}2\\,\\text{kg/m}^3\n\\end{aligned}\n$$, joka on ilman tavallinen tiheys."
+   "solution": "**Annettu:** paine $p = 100\\,\\text{kPa}$ (sama ennen ja jälkeen), tilavuus $V = 2800\\,\\text{m}^3$, lämpötilat $\\theta_1 = 10\\,{}^\\circ\\text{C}$ ja $\\theta_2 = 100\\,{}^\\circ\\text{C}$, moolimassa $M = 29{,}0\\,\\text{g/mol}$, $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$\n\n**Kysytty:** poistuvan ilman massa $\\Delta m$ kilogrammoina\n\n**Periaate:** Kuori on auki, joten sisällä on koko ajan ulkoilman paine, ja kuoren tilavuus pysyy samana. Kun ilma lämpenee, sama tilavuus mahtuu samaan paineeseen vähemmän hiukkasia, ja ylimäärä virtaa ulos alhaalta. Ilmaa kuvataan ideaalikaasuna, mikä sopii tavalliseen paineeseen (luku *Ideaalikaasun tilanyhtälö $pV = nRT$*).\n\n**Kaava:** $pV = nRT$ ja $n = \\dfrac{m}{M}$, joten $m = \\dfrac{pVM}{RT}$ ja $\\Delta m = \\dfrac{pVM}{R}\\left(\\dfrac{1}{T_1} - \\dfrac{1}{T_2}\\right)$\n\n**Muunnokset:** $p = 100 \\cdot 1000\\,\\text{Pa} = 100\\,000\\,\\text{Pa}$, $M = 29{,}0 \\cdot 0{,}001\\,\\text{kg/mol} = 0{,}0290\\,\\text{kg/mol}$, $T_1 = (10 + 273{,}15)\\,\\text{K} = 283{,}15\\,\\text{K}$ ja $T_2 = (100 + 273{,}15)\\,\\text{K} = 373{,}15\\,\\text{K}$\n\n**Sijoitus:** $m_1 = \\dfrac{100\\,000\\,\\text{Pa} \\cdot 2800\\,\\text{m}^3 \\cdot 0{,}0290\\,\\tfrac{\\text{kg}}{\\text{mol}}}{8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}} \\cdot 283{,}15\\,\\text{K}} = 3451\\,\\text{kg}$ ja $m_2 = m_1 \\cdot \\dfrac{T_1}{T_2} = 3451\\,\\text{kg} \\cdot \\dfrac{283{,}15\\,\\text{K}}{373{,}15\\,\\text{K}} = 2619\\,\\text{kg}$, joten $\\Delta m = 3451\\,\\text{kg} - 2619\\,\\text{kg} = 832\\,\\text{kg}$\n\n**Vastaus:** $\\Delta m \\approx 830\\,\\text{kg}$. Tulos riippuu ratkaisevasti lämpötilojen käänteislukujen erotuksesta $1/T_1 - 1/T_2$, ja alkulämpötila $10\\,{}^\\circ\\text{C}$ on annettu kahdella merkitsevällä numerolla, joten tulos ilmoitetaan kahdella merkitsevällä numerolla, vaikka moolimassa $29{,}0\\,\\text{g/mol}$ on tarkempi.\n\n**Järkevyys:** Ilmaa poistuu noin neljännes, koska kelvinlämpötila kasvaa suhteessa $373 : 283 \\approx 1{,}32$ ja massa pienenee suhteessa $283 : 373 \\approx 0{,}76$. Alkumassa $3450\\,\\text{kg}$ vastaa ilman tiheyttä $$\n\\begin{aligned}\n&3450\\,\\text{kg} : 2800\\,\\text{m}^3 \\\\\n&\\approx 1{,}2\\,\\text{kg/m}^3\n\\end{aligned}\n$$, joka on ilman tavallinen tiheys."
   },
   {
    "id": "manta",

@@ -420,7 +420,7 @@
         },
         {
           "text": "Se kapenee, koska kapeampi rako päästää läpi kapeamman valokimpun.",
-          "feedback": "Näin kävisi, jos valo kulkisi aina suoraan, kuten leveästä aukosta. Kun rako on aallonpituuden suuruusluokkaa, diffraktio levittää valoa sitä enemmän, mitä kapeampi rako on. Siksi keskialue levenee."
+          "feedback": "Näin kävisi, jos valo kulkisi aina suoraan, kuten leveästä aukosta. Kun rako on suunnilleen yhtä leveä kuin aallonpituus, diffraktio levittää valoa sitä enemmän, mitä kapeampi rako on. Siksi keskialue levenee."
         }
       ]
     },

@@ -189,7 +189,7 @@ The height of the stack is read from the fitted line at $N = 300$, not directly 
 **Answer:** $0.10\,\text{mm}$, two significant figures, because the line is fitted by eye and the height of the stack has other sources of error besides reading the ruler. A fit by eye varies, so about $0.097\text{–}0.107\,\text{mm}$ is a good answer.
 **Model answer on the advantage of a stack:** The thickness of one sheet is about $0.1\,\text{mm}$, much smaller than the scale division of the ruler, $1\,\text{mm}$, so nothing could be read from a single sheet.
 
-When a value is read from the scale of an instrument, the uncertainty of the reading can in a simple case be estimated as half of the smallest reading interval, here about $0.25\,\text{mm}$.
+When a value is read from the scale of an instrument, the uncertainty of the reading can in a simple case be estimated as half of the reading precision $0.5\,\text{mm}$, here about $0.25\,\text{mm}$.
 
 The height of the stack, $30.6\,\text{mm}$, is large compared with that, and the share of the reading is divided among $300$ sheets: $0.25\,\text{mm} : 300 \approx 0.001\,\text{mm}$ per sheet. This is only the share of the reading.
 

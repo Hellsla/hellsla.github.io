@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: abff12701a0ab5c6
+CONTENT-HASH: 27af25f373d5c0df
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Ennuste 1 (inquiry.json) — first time "0" has no unit; write $0\,\text{s}$ (carried over, optional).
+- [Minor] inquiry.json Ennuste 1 — first "0" has no unit; write $0\,\text{s}$ (carried over, optional).
 
 ## Checked
-- Delta (fi, inquiry.json only: the Aineisto/Data task feedback in Tutki, two changed numbers or words): fy1-5-stage-tutki-390-3 opened. Table, choices and Vastaa button intact.
-- The feedback itself is closed in that capture, so it was judged from the diff: the series 0.90, 0.75, 0.63, 0.63, 0.56 now matches the table (0.9/1.0, 1.5/2.0, 1.9/3.0, 2.5/4.0, 2.8/5.0). Units are LaTeX, nothing else changed.
-- Layout around the change is intact: table readable at 390 px, choices as whole rows, nothing clipped.
+- Delta (lesson.md, one changed number: "noin $0{,}5\,\text{AU}$"): fy1-5-example-390-2 (Vertailu havaintoon). The number is LaTeX with its unit and "noin", the decimal comma is correct, and the case ending ":n" follows the maths. The paragraph reads fluently and nothing is clipped or overflowing. The stages around it survived.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

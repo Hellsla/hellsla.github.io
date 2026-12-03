@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: db55e2dc70beaed5
-
+CONTENT-HASH: df0c81bb4f76cd0b
 ## Blocking
-- None.
-
+None.
 ## Polish
-- check-1 (round 4 delta): the correct option now names the axes (force vertical, extension horizontal), so the slope is k and the option is unambiguous. It is the only option that names axes and the longest, which may hint that it is right. Optional: give the others a comparable level of detail. Not blocking.
-- s2 a, hint 2 and the model answer name the contact resistance of the clamps and leads. Part d asks the student to find that as the cause of the intercept. The hint is opt-in and nothing is disclosed unasked, but a student who opens it in a gets d's answer. Say "mittarien erotuskyky" in a, or keep contact resistance for d. The b hint "Älä pakota suoraa origon kautta" also anticipates d, and could say only "Sovita suora pisteiden lomitse".
-- s2 a's rubric says the wire's resistance is "selvästi suurempi kuin kosketusresistanssi". Part d then finds a contact resistance of about $0{,}4\,\Omega$, close to the wire's own $0{,}5\,\Omega$ at $0{,}200\,\text{m}$. Soften a to "suurempi kuin mittarien erotuskyky ja kosketusresistanssi pitemmillä langoilla", or the two parts contradict each other.
-- s2 c: the "Hyväksytään myös" range $4{,}7$–$5{,}1\cdot 10^{-7}$ is wider than the answer tolerance of 3 % (4,74–5,04). Align the two.
-- Part d of s3 ("Pitääkö termospullo myös jääveden kylmänä?") has the answer inside the question. A justified comparison of the two directions of energy transfer is the real task, so the rubric is fine.
-- Hook text and `vastaukset` are strong, but the scored answer B has 4 of 6 points and the correct one is A's "71". State in the model that B's last point also needs the correct value, so students do not score the multiplication leniently.
-
+1. Unit text: the structure paragraph says task maxima are "15, 20 tai 30 pistettä", but no listed part has a 30-point task and teacher.md's "Kokeen tiedot" omits it. Name where 30 occurs or drop it.
+2. Tyypit ends "Seuraavat luvut näyttävät, miten kukin tyyppi vastataan", but Monivalinta and Aihealueita yhdistävä have no section. Write "useimmat tyypit".
+3. teacher.md's 75-minute plan (30-42 min) names the seven steps, task words and graph requirements, but not the new Tyypit, Sanallinen and Aineisto sections or the new Koe subsections. Say what is skimmed or left for self-study, so the workload stays at an hour.
+4. s3 (Termospullo) is the weakest at course level: no source material, and parts a, b and d are FY3 recall. A cooling data table would let b be read from data. Its c solution should not cite the exact six-hour span as a reason for two figures; the mass 0,50 kg is reason enough.
+5. s2-a hint 2 names the contact resistance that s2-d asks the student to find. Reword the hint ("meter resolution"). Align s2 "Hyväksytään myös" (4,7-5,1·10⁻⁷) with the 3 % tolerance (4,74-5,04).
+6. Pie block: the intro does not say the shares are rounded, so a student adding them gets 102 %. The note is short by decision; if wording ever reopens, "pyöristetyt osuudet" in the intro would remove the doubt. Not a defect now (the aria-label says it).
 ## Checked
-- Round 4 delta: only check-1 changed. The fix is correct physics (F = kx, slope k), the feedback still repairs the misconception, and the distractors stay misconception-based. The rest is carried over from round 3.
-- Learning path: Pohdinta (two answers, different scores), six prior-knowledge predictions with misconception distractors and repairing feedback, then the scoring task Tutki. The student scores two answers against a rubric before the theory is read, so no answer is disclosed beforehand. The explain criteria are observable and match the question. The workload fits 75 min, and teacher.md gives a workable plan and differentiation.
-- unit.md: exam structure, time budget (50+60+4·35+2·55 = 360 min) and points (20+60+40 = 120) are consistent. The seven steps map onto the model-answer headings. The worked example is staged, its arithmetic is correct and its check is sensible. Terms and Finnish are correct.
-- Review test (24 tasks, spot-checked 1–24): one concept per task, misconception-based distractors and mistake values, and a complete 7-step solution for every number task. Each task points to a chapter to revise. check-1 to check-3 and the exit ticket fit Tarkista.
-- Sovella s1–s4 (each rebuilt from its data): point sums (15, 16, 14, 16) match the criteria. s1 a: 36 199 J and the hint steering away from the road length. c: the resistive work uses the road length, and is the real step of independent application. d: the efficiency is applied correctly. e: a justified comparison. s2 (new): the data fit gives $k = 2{,}49\,\Omega/\text{m}$, an intercept of $0{,}41\,\Omega$ and $\rho = 4{,}89\cdot 10^{-7}\,\Omega\cdot\text{m}$. Four connected parts: choice of material, graph, reading the slope, interpreting the intercept as a systematic error. No heading or prompt names $R = \rho L/A$ (only the hints do), and it tests exactly the coverage gap of graph/experiment. s3: a mixed concept and calculation task; the solution gives the correct physics, so vacuum does not stop radiation. s4: a design task with variable control, an error analysis and a graph with uncertainty. Task variety is good: calculation, graph, explanation, experiment design. The rubric awards no points for irrelevant things, the common mistakes are real, and the solutions have the 7-step layout with a figure in s2 b.
-- Not examined: the captures (figures, layout at 390 and 1280 px), which belong to the visual reviewer.
+- Read the fi block (intro, figure source attributes, note) in unit.md and the fi-easy 390 px capture; the fi and en 390/1280 px captures were not opened, so fi layout is judged from the source and the shared figure.
+- Use: the block shows the spread of 160 tasks over FY1–FY8 and says each task is placed in one main module. The note ("alustava, ei virallinen, suuntaa antavia") and the intro give no hint that a task type will come up, so no prediction is implied. It helps a student see that no module is rare enough to skip, except that FY1 is small; it does not conflict with the advice above it (choose by reachable points, not by familiar topic).
+- Placement: right after Tehtävien valinta and before Ajankäyttö; it reads as context for choosing, one short paragraph, figure right after it, no wall of text.
+- Note: stays a one-line bold sentence; it leaves no impression of a statistic or forecast. Slice values 3, 6, 15, 16, 17, 14, 15, 16 % match the packet; the aria-label carries the same data and the caveat.
+- Colour is not the only carrier: each slice has its code and percent on a leader line (seen in the capture).

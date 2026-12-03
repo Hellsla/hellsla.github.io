@@ -1,7 +1,7 @@
 VERDICT: DONE
 
-lesson.md: worked example Tulos and Järkevyys show 36 000 J = 36 · 1000 J = 36 kJ and 360 000 J = 360 · 1000 J = 360 kJ; "aina alle 100 %" qualified in the table paragraph and Tiivistelmä (electric heater is close to 100 %, still below).
-inquiry.json: kertaus 1,3 J feedback now says the unit would be W : s, not joule; koe-1 intro says the 25 % is a typical value fed into the model, not a result of the sim; koe-1 question now asks the loss share E_h : E_o (answer 75 %, so η is not on screen as the answer), with new hints, mistakes (25 %, 0,75) and complete solution. Kertaus feedback sentence follows pedagogy item 2.
-lesson-answers.py: stale inq-tulkinta-eta replaced by inq-koe1-haviot-osuus (75 %), fig-sankey-eta (80 %) and misc-bulb100-Pa (5 W).
-Not touched: exercises/, answers.py, sim, tests. No plain-text number-with-unit lines remained outside aria-labels; lint ok.
-check_lesson.py fy2-4: all ok.
+Audit fix, fy2-4 (fi, en, fi-easy).
+- inquiry.json: ennuste-2 is now "hehkulampun hyötysuhde" (40 W bulb, share that becomes light; 90/60/30/5 %, correct 5 %); koe-2 intro ties the experiment to it; ennuste-1 distractor (option text and feedback) no longer gives the bulb's 5 %; "3 W + 57 W" now says the powers add up; "lämmöksi" -> "lämpöenergiaksi" (fi, fi-easy).
+- lesson.md: same power wording; "lämpöenergiaksi" (fi, fi-easy).
+- exercises.json / solutions.md: L3-01 (pump comparison, which loss to halve, data table, 150 kJ), L3-03 (fy2-4/grid, motor swap with assumptions, 72 %) replaced with 7-stage solutions; L3-04 states similar cars driven alike; L3-02 answer 2,1·10^3 s (two sf).
+- answers.py, lesson-answers.py updated.

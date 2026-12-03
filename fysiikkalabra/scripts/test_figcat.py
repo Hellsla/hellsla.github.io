@@ -1,6 +1,6 @@
 """Tests of the figure catalog and of figures in tasks (scripts/figcat.py). Usage: python scripts/test_figcat.py
 Copies the project's sources into a temporary folder and changes one thing at a time there; the real project is not
-touched. Checks: the committed catalog is current and deterministic, every figure is found without reading a lesson,
+touched. Checks: the catalog (generated, git-ignored, work queue 0h PR 2) builds and is deterministic, every figure is found without reading a lesson,
 a reference resolves and renders in a task, a wrong or decorative reference fails the lint, the exercise set's hash
 follows the referenced figure's data and drawing but not another figure of the same figures.py nor the lesson's hash,
 a changed figure is the review category "figure", and a translation draws the same figure with its own words."""
@@ -19,6 +19,7 @@ T = pathlib.Path(tempfile.mkdtemp(prefix="fysiikkalabra-figcat-"))
 for f in ("curriculum.json", "competencies.json", "glossary.json"): shutil.copy(SRC / f, T / f)
 for d in ("scripts", "templates", "content", "lessons", "lang", "assets", "docs"):
     shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__", "packet-*", "shots*", "lops2019"))
+(T / "docs/figures/catalog.json").unlink(missing_ok=True)   # a developer's cache is not part of the test: every build here starts from the sources
 ENV = {**os.environ, "FYSIIKKALABRA_ROOT": str(T)}
 
 
@@ -28,8 +29,9 @@ def run(*args):
 
 
 S = T / "scripts"
-code, out = run(S / "figcat.py", "build", "--check")
-expect("the committed catalog is a fresh build", code == 0, out)
+code, out = run(S / "figcat.py", "build", "--gate")
+expect("the catalog builds without a catalog file and is deterministic (two builds in two processes)", code == 0 and not (T / "docs/figures/catalog.json").exists(), out)
+run(S / "figcat.py", "build")
 a = (T / "docs/figures/catalog.json").read_text(); run(S / "figcat.py", "build"); b = (T / "docs/figures/catalog.json").read_text()
 expect("building twice gives the same bytes", a == b)
 cat = json.loads(b)

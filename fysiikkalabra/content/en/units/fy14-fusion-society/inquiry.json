@@ -55,14 +55,15 @@
    "stage": "herata",
    "type": "explain",
    "title": "Think about it: when will fusion arrive?",
-   "pair": "Pair work: share your ideas aloud first, then each of you writes your own answer.",
+   "pair": "Pair work, aloud: share your ideas with a partner. Writing is optional.",
    "prompt": "Discuss the opening question with a partner. List two or three reasons why nobody can give a reliable year for fusion electricity. Write two or three sentences. It is fine to be unsure: you will test your ideas today.",
    "model": "I think nobody can give a year because no fusion machine has yet produced electricity, so we do not know how long the engineering will take. One problem could be the fuel: tritium is rare and radioactive. Another reason may be money: fusion machines are very expensive, and their costs and schedules have grown before. Maybe it is also important who says the year: a company that needs investors may be more optimistic than a laboratory.",
    "criteria": [
     "The answer gives at least two different reasons (for example engineering, fuel, cost, time).",
     "The answer separates what has already happened from what is hoped for.",
     "The answer uses a sentence starter or a clear *because*."
-   ]
+   ],
+   "optional": true
   },
   {
    "id": "pred-fuel",
@@ -177,13 +178,71 @@
    "title": "Discuss: what could fusion add?",
    "pair": "Pair work: one of you argues for a role for fusion, the other looks for problems; then each of you writes.",
    "prompt": "Discuss with a partner, then write four or five sentences. Use at least one number from the table. What kind of power does a grid with a lot of wind and solar need? What could a fusion power plant add, and why can it not help with today's emissions?",
-   "model": "The table shows that coal and gas still gave more than half of the world's electricity in 2025, while wind and solar gave about one sixth, $17.2\\ \\%$. Wind and solar are useful because they are low-carbon, but their output depends on the weather, so the grid also needs storage and firm power. A fusion plant could complement them, because it would be low-carbon and could run whatever the weather, like a fission plant. A limitation of fusion is that no fusion plant has produced electricity yet, and the UK's public prototype STEP targets 2040, so climate plans for 2030 cannot count on it.",
+   "model": "The table shows that coal and gas still gave more than half of the world's electricity in 2025, while wind and solar gave about one sixth, $17.2\\ \\%$. Wind and solar are useful because they are low-carbon, but their output depends on the weather, so the grid also needs storage and firm power. A fusion plant could complement them, because it would be low-carbon and could run whatever the weather, like a fission plant. A limitation is timing: no fusion plant has produced electricity yet, the UK's public prototype STEP targets 2040, and the IPCC asked for emissions about $45\\ \\%$ lower already by 2030, so fusion cannot help with those cuts.",
    "criteria": [
     "The answer uses a number from the table correctly.",
     "The answer explains the difference between variable and firm (or dispatchable) power.",
     "The answer gives a possible role for fusion and one limitation, such as timing or the lack of any working plant.",
     "The answer uses at least two words from the word bank."
    ]
+  },
+  {
+   "id": "fuel-data",
+   "stage": "tutki",
+   "type": "interpret",
+   "title": "Evidence: the fuel of JET's record pulse",
+   "source": "statistics",
+   "source_note": "EUROfusion, 8 February 2024 (JET's final tritium experiments, autumn 2023); petrol: Energy density (Wikipedia), $46.4\\ \\text{MJ/kg}$.",
+   "text": "| Quantity | Value |\n| --- | --- |\n| heat released in one pulse (about six seconds) | $69.26\\ \\text{MJ}$ |\n| fusion fuel used (deuterium and tritium) | $0.21\\ \\text{mg}$ |\n| petrol, energy per kilogram when it burns | $46.4\\ \\text{MJ/kg}$ |\n\nCompare this with your first prediction.",
+   "question": {
+    "type": "numeric",
+    "prompt": "Compute the energy released per kilogram of fuel in the JET pulse. How many times as much is that as the energy of one kilogram of petrol?",
+    "answer": 7100000.0,
+    "unit": "",
+    "tolerance": 0.03,
+    "hints": [
+     "Change the mass to kilograms: $0.21\\ \\text{mg} = 0.21 \\cdot 10^{-6}\\ \\text{kg}$.",
+     "The energy per kilogram is $e = E : m$; the ratio is $e : e_\\text{petrol}$."
+    ],
+    "mistakes": [
+     {
+      "value": 7100.0,
+      "feedback": "You changed milligrams to kilograms as if $1\\ \\text{mg} = 10^{-3}\\ \\text{kg}$. A milligram is $10^{-6}\\ \\text{kg}$."
+     }
+    ],
+    "solution": "**Given:** Energy ${E = 69.26\\ \\text{MJ} = 6.926 \\cdot 10^{7}\\ \\text{J}}$, fuel mass ${m = 0.21\\ \\text{mg}}$, petrol ${e_\\text{petrol} = 46.4\\ \\text{MJ/kg}}$. We want the ratio of the energy per kilogram of the JET fuel to that of petrol.\n\n**Principle:** Energy per kilogram is the energy released divided by the mass that released it, so the two fuels can be compared per kilogram.\n\n**Formula:**\n```latex\n\\begin{aligned}\ne_\\text{JET} &= \\frac{E}{m} \\\\\n\\text{ratio} &= \\frac{e_\\text{JET}}{e_\\text{petrol}}\n\\end{aligned}\n```\n\n**Unit conversions:** ${m = 0.21 \\cdot 10^{-6}\\ \\text{kg}}$ and ${e_\\text{petrol} = 4.64 \\cdot 10^{7}\\ \\text{J/kg}}$.\n\n**Substitution:**\n```latex\n\\begin{aligned}\ne_\\text{JET} &= \\frac{6.926 \\cdot 10^{7}\\ \\text{J}}{0.21 \\cdot 10^{-6}\\ \\text{kg}} \\\\\n&= 3.298 \\cdot 10^{14}\\ \\text{J/kg} \\\\[6pt]\n\\text{ratio} &= \\frac{3.298 \\cdot 10^{14}\\ \\text{J/kg}}{4.64 \\cdot 10^{7}\\ \\text{J/kg}} \\\\\n&= 7.1 \\cdot 10^{6}\n\\end{aligned}\n```\n\n**Answer:** JET's fuel released about ${3.3 \\cdot 10^{14}\\ \\text{J/kg}}$, about seven million times as much per kilogram as petrol. Two significant figures fit, because the fuel mass $0.21\\ \\text{mg}$ has two.\n\n**Reasonableness:** One kilogram of petrol gives $46.4\\ \\text{MJ}$, so $69.26\\ \\text{MJ}$ is about $1.5\\ \\text{kg}$ of petrol, while the fuel was a fraction of a milligram: millions of times less mass, as expected from millions of electronvolts per reaction against a few electronvolts for a chemical one."
+   }
+  },
+  {
+   "id": "waste-data",
+   "stage": "tutki",
+   "type": "interpret",
+   "title": "Evidence: where does the energy of one reaction go?",
+   "source": "model",
+   "text": "One D–T reaction releases $17.6\\ \\text{MeV}$ in total.\n\n| Product | Energy | Charge |\n| --- | --- | --- |\n| helium-4 nucleus | $3.5\\ \\text{MeV}$ | positive (held by the magnetic field) |\n| neutron | $14.1\\ \\text{MeV}$ | none (the magnetic field does not hold it) |\n\nCompare this with your second prediction.",
+   "question": {
+    "type": "choice",
+    "prompt": "What share of the energy does the neutron carry, and what does that mean for the machine around the plasma?",
+    "choices": [
+     {
+      "text": "About $80\\ \\%$: it flies out of the plasma and strikes the walls, which become radioactive.",
+      "correct": true,
+      "feedback": "Right: $14.1 : 17.6 \\approx 0.80$. The neutron has no charge, so it leaves the plasma and hits the surrounding material, which it can make radioactive (neutron activation)."
+     },
+     {
+      "text": "About $20\\ \\%$: so the neutrons matter little for the machine.",
+      "feedback": "The helium nucleus carries $3.5\\ \\text{MeV}$, which is about $20\\ \\%$. The neutron carries the rest, $14.1 : 17.6 \\approx 80\\ \\%$."
+     },
+     {
+      "text": "About $80\\ \\%$: it is held in the plasma and heats it.",
+      "feedback": "The share is right, but the neutron has no charge, so the magnetic field cannot hold it. It is the helium nucleus that stays and heats the plasma."
+     },
+     {
+      "text": "About $50\\ \\%$: the two products share the energy equally.",
+      "feedback": "Momentum is shared, not energy: the light neutron moves much faster and takes most of the energy, $14.1\\ \\text{MeV}$ of $17.6\\ \\text{MeV}$."
+     }
+    ]
+   }
   },
   {
    "id": "theory-claims",
@@ -199,13 +258,13 @@
    "stage": "tutki",
    "type": "text",
    "title": "Evaluate: result, plan or claim?",
-   "text": "All nine statements were really reported or announced; decide what kind of statement each one is.\n\n<div class=\"fx\" data-fx=\"match\" id=\"fx-fs-sort\"><script type=\"application/json\">{\"prompt\": \"Sort each statement: is it an established result, an institutional plan or a corporate claim? The date in brackets says when the statement was made or the event happened.\", \"options\": [\"established result\", \"institutional plan\", \"corporate claim\"], \"items\": [{\"text\": \"On 5 December 2022, the National Ignition Facility (NIF) released $3.15\\\\ \\\\text{MJ}$ from a fuel target hit by $2.05\\\\ \\\\text{MJ}$ of laser light.\", \"answer\": \"established result\", \"feedback\": \"This happened and was measured. It is a result reported by a national laboratory (Lawrence Livermore) and repeated in later shots. Check the meaning: the gain compares fusion energy with laser light, not with the electricity used.\"}, {\"text\": \"JET released $69\\\\ \\\\text{MJ}$ of fusion heat in a single pulse (experiment in autumn 2023, reported by EUROfusion in February 2024).\", \"answer\": \"established result\", \"feedback\": \"A measured event in a public research programme, so it is a result. The future tense is missing: nothing here is promised.\"}, {\"text\": \"The WEST tokamak in France held a plasma for $1337\\\\ \\\\text{s}$ (12 February 2025).\", \"answer\": \"established result\", \"feedback\": \"A measured record of a public laboratory (CEA). A record is a result, even if a later machine beats it.\"}, {\"text\": \"Tritium decays to helium-3 with a half-life of $12.3$ years (measured many times).\", \"answer\": \"established result\", \"feedback\": \"A well-tested measurement of nuclear physics, as established as a result can be.\"}, {\"text\": \"ITER's baseline (2024): deuterium–tritium operation will start in 2039.\", \"answer\": \"institutional plan\", \"feedback\": \"This is an intergovernmental organisation's schedule. It is a plan, and it has changed before: an earlier plan had first plasma in 2025.\"}, {\"text\": \"The UK government (June 2025): the STEP prototype plant at West Burton targets first operations in 2040.\", \"answer\": \"institutional plan\", \"feedback\": \"A government programme with public money: an institutional plan. The word *targets* shows that it is about the future.\"}, {\"text\": \"Helion Energy (2023): it will supply Microsoft with $50\\\\ \\\\text{MW}$ of fusion electricity from 2028.\", \"answer\": \"corporate claim\", \"feedback\": \"A private company's announcement. Helion had also aimed to show net electricity in 2024, and that goal was not met. A claim is not evidence until it happens.\"}, {\"text\": \"Commonwealth Fusion Systems (as of 2026): SPARC will make its first plasma in 2027 and reach a gain above 1 soon after.\", \"answer\": \"corporate claim\", \"feedback\": \"A company's goal for its own machine. It may well happen, but today it is a claim about the future, not a result.\"}, {\"text\": \"Fusion Industry Association survey (July 2026): $71\\\\ \\\\%$ of fusion companies expect to deliver power to the grid by the 2030s.\", \"answer\": \"corporate claim\", \"feedback\": \"The survey itself is real, but what it reports are the companies' own expectations. Many expectations do not make a result.\"}], \"done\": \"All sorted. Notice the signal words: results use the past tense and numbers that were measured; plans and claims use will, aims, targets and expects.\"}</script></div>"
+   "text": "Seven of the nine statements were really reported or announced; two are typical examples. Decide what kind of statement each one is, and do not trust the tense alone.\n\n<div class=\"fx\" data-fx=\"match\" id=\"fx-fs-sort\"><script type=\"application/json\">{\"prompt\": \"Sort each statement: is it an established result, an institutional plan or a corporate claim? A date in brackets says when the statement was made or the event happened.\", \"options\": [\"established result\", \"institutional plan\", \"corporate claim\"], \"items\": [{\"text\": \"A fusion company's press release says that its machine \\\"has reached\\\" a gain above $1$. The release gives no data, and no outside laboratory has checked the claim (typical example, no date).\", \"answer\": \"corporate claim\", \"feedback\": \"The sentence is in the past tense, but the source is a company and nothing can be checked. Until independent scientists see the data, it is a corporate claim, not an established result.\"}, {\"text\": \"JET released $69\\\\ \\\\text{MJ}$ of fusion heat in a single pulse (experiment in autumn 2023, reported by EUROfusion in February 2024).\", \"answer\": \"established result\", \"feedback\": \"A measured event in a public research programme, so it is a result. The future tense is missing: nothing here is promised.\"}, {\"text\": \"The WEST tokamak in France held a plasma for $1337\\\\ \\\\text{s}$ (12 February 2025).\", \"answer\": \"established result\", \"feedback\": \"A measured record of a public laboratory (CEA). A record is a result, even if a later machine beats it.\"}, {\"text\": \"Tritium decays to helium-3 with a half-life of $12.3$ years (measured many times).\", \"answer\": \"established result\", \"feedback\": \"A well-tested measurement of nuclear physics, as established as a result can be.\"}, {\"text\": \"ITER Organization (2024 baseline): the machine is expected to produce $500\\\\ \\\\text{MW}$ of fusion heat from $50\\\\ \\\\text{MW}$ of heating.\", \"answer\": \"institutional plan\", \"feedback\": \"\\\"Is expected to\\\" sounds like a forecast, but the source is an international public organisation describing its own machine. It is an institutional plan, not a result, and plans change.\"}, {\"text\": \"The UK government (June 2025): the STEP prototype plant at West Burton targets first operations in 2040.\", \"answer\": \"institutional plan\", \"feedback\": \"A government programme with public money: an institutional plan. The word *targets* shows that it is about the future.\"}, {\"text\": \"A public laboratory publishes the measured fusion energy of an experiment together with its method and data, and other laboratories repeat the measurement (typical example, no date given).\", \"answer\": \"established result\", \"feedback\": \"No tense or date is needed to see this: the energy was measured, the method is open and others have repeated it. The source is checkable, so it is an established result. The date would still be worth finding.\"}, {\"text\": \"Commonwealth Fusion Systems (as of 2026): SPARC will make its first plasma in 2027 and reach a gain above 1 soon after.\", \"answer\": \"corporate claim\", \"feedback\": \"A company's goal for its own machine. It may well happen, but today it is a claim about the future, not a result.\"}, {\"text\": \"Fusion Industry Association survey (July 2026): $71\\\\ \\\\%$ of fusion companies expect to deliver power to the grid by the 2030s.\", \"answer\": \"corporate claim\", \"feedback\": \"The survey itself is real, but what it reports are the companies' own expectations. Many expectations do not make a result.\"}], \"done\": \"All sorted. The tense can mislead: a company can say \\\"has reached\\\" and a public body \\\"is expected to\\\". Decide by who says it and whether others can check it: results are measured and checked; plans come from public bodies and may change; a company's own statement is a claim until someone independent checks it.\"}</script></div>"
   },
   {
    "id": "sort-help",
    "stage": "tutki",
    "type": "text",
-   "text": "<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>… is an established result, because it has already …</li><li>… is only a plan, because the words … show that …</li><li>This is a corporate claim: the company …</li><li>I was not sure about …, because …</li><li>The date matters here because …</li></ul></div>"
+   "text": "<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>… is an established result, because it has already …</li><li>… is only a plan, because the source … says what it intends to do</li><li>This is a corporate claim: the company … and nobody independent has …</li><li>I was not sure about …, because …</li><li>The date matters here because …</li></ul></div>"
   },
   {
    "id": "sort-explain",
@@ -214,10 +273,10 @@
    "title": "Justify two of your choices",
    "pair": "Pair work: compare your sorting with a partner and talk about any statement you sorted differently.",
    "prompt": "Discuss with a partner, then write three or four sentences. Choose one statement you found easy and one you found difficult to sort. For each one, explain which words or facts decided the category. Why does the date of a statement matter?",
-   "model": "The NIF statement is an established result, because it has already happened: the energies were measured on 5 December 2022 by a national laboratory. The survey of fusion companies was harder, because the survey itself is real, but it only reports what the companies expect. So it is a corporate claim: the words *expect* and *by the 2030s* show that it is about the future. The date matters because plans change; ITER's schedule has moved several times.",
+   "model": "The JET statement is an established result, because it has already happened: the energy was measured in an experiment in 2023 and reported by EUROfusion. The ITER statement was harder, because *is expected to* sounds like a forecast, but the source is an international public organisation, so it is an institutional plan. The company that \"has reached\" a gain above $1$ without data was also tricky: the past tense does not make it a result, because nobody independent has checked it. The date matters because plans change; ITER's schedule has moved several times.",
    "criteria": [
-    "The answer names a signal for a result (past event, measured numbers, a laboratory or a check by others).",
-    "The answer names a signal for a plan or a claim (future tense, words such as *will*, *aims*, *targets*, *expects*, a company as the source).",
+    "The answer names a signal for a result (a measurement, a laboratory or other scientists who can check it).",
+    "The answer names a signal for a plan or a claim (a public body's intention, or a company as the source with nothing independently checked) and notes that the tense alone can mislead.",
     "The answer explains why the date of a statement matters.",
     "The answer uses a sentence starter or a clear *because*."
    ]
@@ -263,7 +322,7 @@
    "stage": "sovella",
    "type": "numeric",
    "title": "How much tritium does a power plant burn?",
-   "prompt": "A fusion power plant releases a fusion power of $1.0\\ \\text{GW}$ for one year, $3.156 \\cdot 10^{7}\\ \\text{s}$. Each D–T reaction releases $17.6\\ \\text{MeV}$ and burns one tritium nucleus of mass $3.016\\ \\text{u}$. How many kilograms of tritium does the plant burn in a year? Compare your answer with the world's civilian stock of about $25\\ \\text{kg}$ (2024).",
+   "prompt": "A fusion power plant releases a fusion power of $1.0\\ \\text{GW}$ for one year, $3.156 \\cdot 10^{7}\\ \\text{s}$. Each D–T reaction releases $17.6\\ \\text{MeV}$ and burns one tritium atom of atomic mass $3.016\\ \\text{u}$. How many kilograms of tritium does the plant burn in a year? Compare your answer with the world's civilian stock of about $25\\ \\text{kg}$ (2024).",
    "answer": 56.1,
    "unit": "$\\text{kg}$",
    "tolerance": 0.03,
@@ -275,14 +334,14 @@
    "mistakes": [
     {
      "value": 93.5,
-     "feedback": "You used the mass of a deuterium nucleus and a tritium nucleus together, $5.030\\ \\text{u}$. The question asks only for the tritium: use $3.016\\ \\text{u}$ for each reaction."
+     "feedback": "You used the atomic masses of deuterium and tritium together, $5.030\\ \\text{u}$. The question asks only for the tritium: use $3.016\\ \\text{u}$ for each reaction."
     },
     {
      "value": 1.78e-06,
      "feedback": "This is the tritium burned in one second. Multiply the power by the time of one year, $3.156 \\cdot 10^{7}\\ \\text{s}$, first."
     }
    ],
-   "solution": "**Given:** Fusion power ${P = 1.0\\ \\text{GW} = 1.0 \\cdot 10^{9}\\ \\text{W}}$, time ${t = 3.156 \\cdot 10^{7}\\ \\text{s}}$, energy of one reaction ${E_1 = 17.6\\ \\text{MeV}}$, mass of a tritium nucleus ${m_\\text{T} = 3.016\\ \\text{u}}$. We want the mass of tritium $m$ burned in a year.\n\n**Principle:** Every reaction burns one tritium nucleus. The number of reactions is the total energy divided by the energy of one reaction, and the mass is that number times the mass of one nucleus.\n\n**Formula:**\n```latex\n\\begin{aligned}\nN &= \\frac{Pt}{E_1} \\\\\nm &= N m_\\text{T} = \\frac{Pt\\, m_\\text{T}}{E_1}\n\\end{aligned}\n```\n\n**Unit conversions:** ${E_1 = 17.6 \\cdot 1.602 \\cdot 10^{-13}\\ \\text{J}}$ ${= 2.820 \\cdot 10^{-12}\\ \\text{J}}$ and ${m_\\text{T} = 3.016 \\cdot 1.661 \\cdot 10^{-27}\\ \\text{kg}}$ ${= 5.010 \\cdot 10^{-27}\\ \\text{kg}}$.\n\n**Substitution:**\n```latex\n\\begin{aligned}\nN &= \\frac{1.0 \\cdot 10^{9}\\ \\text{W} \\cdot 3.156 \\cdot 10^{7}\\ \\text{s}}{2.820 \\cdot 10^{-12}\\ \\text{J}} \\\\\n&= 1.119 \\cdot 10^{28} \\\\[6pt]\nm &= 1.119 \\cdot 10^{28} \\cdot 5.010 \\cdot 10^{-27}\\ \\text{kg} \\\\\n&= 56.1\\ \\text{kg}\n\\end{aligned}\n```\n\n**Answer:** The plant burns about ${m \\approx 56\\ \\text{kg}}$ of tritium a year. Two significant figures are enough, because the power $1.0\\ \\text{GW}$ has two.\n\n**Reasonableness:** One gigawatt for a year is $3.2 \\cdot 10^{16}\\ \\text{J}$; with $3.4 \\cdot 10^{14}\\ \\text{J}$ per kilogram of D–T fuel this is about $94\\ \\text{kg}$ of fuel, and tritium is $3.016 : 5.030 \\approx 60\\ \\%$ of that mass, about $56\\ \\text{kg}$. It is more than twice the world's civilian stock of about $25\\ \\text{kg}$: a power plant cannot buy its tritium, it must breed it."
+   "solution": "**Given:** Fusion power ${P = 1.0\\ \\text{GW} = 1.0 \\cdot 10^{9}\\ \\text{W}}$, time ${t = 3.156 \\cdot 10^{7}\\ \\text{s}}$, energy of one reaction ${E_1 = 17.6\\ \\text{MeV}}$, atomic mass of tritium ${m_\\text{T} = 3.016\\ \\text{u}}$. We want the mass of tritium $m$ burned in a year.\n\n**Principle:** Every reaction burns one tritium atom. The number of reactions is the total energy divided by the energy of one reaction, and the mass is that number times the atomic mass. The atomic mass includes the electron, which changes the result by less than $0.02\\ \\%$.\n\n**Formula:**\n```latex\n\\begin{aligned}\nN &= \\frac{Pt}{E_1} \\\\\nm &= N m_\\text{T} = \\frac{Pt\\, m_\\text{T}}{E_1}\n\\end{aligned}\n```\n\n**Unit conversions:** ${E_1 = 17.6 \\cdot 1.602 \\cdot 10^{-13}\\ \\text{J}}$ ${= 2.820 \\cdot 10^{-12}\\ \\text{J}}$ and ${m_\\text{T} = 3.016 \\cdot 1.661 \\cdot 10^{-27}\\ \\text{kg}}$ ${= 5.010 \\cdot 10^{-27}\\ \\text{kg}}$.\n\n**Substitution:**\n```latex\n\\begin{aligned}\nN &= \\frac{1.0 \\cdot 10^{9}\\ \\text{W} \\cdot 3.156 \\cdot 10^{7}\\ \\text{s}}{2.820 \\cdot 10^{-12}\\ \\text{J}} \\\\\n&= 1.119 \\cdot 10^{28} \\\\[6pt]\nm &= 1.119 \\cdot 10^{28} \\cdot 5.010 \\cdot 10^{-27}\\ \\text{kg} \\\\\n&= 56.1\\ \\text{kg}\n\\end{aligned}\n```\n\n**Answer:** The plant burns about ${m \\approx 56\\ \\text{kg}}$ of tritium a year. Two significant figures are enough, because the power $1.0\\ \\text{GW}$ has two.\n\n**Reasonableness:** One gigawatt for a year is $3.2 \\cdot 10^{16}\\ \\text{J}$; with $3.4 \\cdot 10^{14}\\ \\text{J}$ per kilogram of D–T fuel this is about $94\\ \\text{kg}$ of fuel, and tritium is $3.016 : 5.030 \\approx 60\\ \\%$ of that mass, about $56\\ \\text{kg}$. It is more than twice the world's civilian stock of about $25\\ \\text{kg}$: a power plant cannot buy its tritium, it must breed it."
   },
   {
    "id": "find-error",
@@ -307,7 +366,7 @@
     },
     {
      "text": "The date is wrong: this result was first reached in 2025.",
-     "feedback": "The date is right: 5 December 2022. In 2025 NIF reached a larger yield, $8.6\\ \\text{MJ}$. The error is in the conclusion about electricity."
+     "feedback": "The date is right: 5 December 2022. The error is in the conclusion about electricity."
     }
    ]
   },
@@ -355,7 +414,7 @@
     {
      "text": "About $14\\ \\text{kg}$",
      "correct": true,
-     "feedback": "Right. $m = 25\\ \\text{kg} \\cdot (1/2)^{10/12.3} = 25\\ \\text{kg} \\cdot 0.570 \\approx 14\\ \\text{kg}$. Stored tritium loses about $5\\ \\%$ a year, another reason why a power plant must breed its own."
+     "feedback": "Right. The factor is $(1/2)^{10/12.3} = 0.569$, so $m = 25\\ \\text{kg} \\cdot 0.569 \\approx 14\\ \\text{kg}$. Stored tritium loses about $5.5\\ \\%$ a year, another reason why a power plant must breed its own."
     },
     {
      "text": "About $12.5\\ \\text{kg}$",
@@ -363,11 +422,11 @@
     },
     {
      "text": "About $5\\ \\text{kg}$",
-     "feedback": "Decay is not that fast. After $10$ years the factor is $(1/2)^{10/12.3} = 0.570$, so about $14\\ \\text{kg}$ is left."
+     "feedback": "Decay is not that fast. After $10$ years the factor is $(1/2)^{10/12.3} = 0.569$, so about $14\\ \\text{kg}$ is left."
     },
     {
      "text": "About $25\\ \\text{kg}$",
-     "feedback": "Tritium decays whether it is used or not: about $5\\ \\%$ a year. After ten years, $25\\ \\text{kg} \\cdot (1/2)^{10/12.3} \\approx 14\\ \\text{kg}$ remain."
+     "feedback": "Tritium decays whether it is used or not: about $5.5\\ \\%$ a year. After ten years, $25\\ \\text{kg} \\cdot (1/2)^{10/12.3} \\approx 14\\ \\text{kg}$ remain."
     }
    ]
   },
@@ -430,7 +489,8 @@
    "id": "french-corner",
    "stage": "tarkista",
    "type": "text",
-   "text": "<div class=\"french-corner\"><h4>Le coin français</h4><p>France hosts ITER, so energy debates there often include <span lang=\"fr\">la fusion</span>. Listen, repeat, and say the last sentence to your partner. In the hints, capitals show the stressed syllable, and <em>õ</em> is a nasal vowel: the air goes through the nose and no <em>n</em> is heard.</p></div>\n\n<div class=\"fx\" data-fx=\"say\" id=\"fx-fs-french\"><script type=\"application/json\">{\"lang\": \"fr-FR\", \"title\": \"Le coin français: energy words\", \"phrases\": [{\"fr\": \"l'énergie\", \"en\": \"energy\", \"tip\": \"*le-ner-ŽI*: the *g* before *i* (*ž*) sounds like the *s* in English *measure*.\"}, {\"fr\": \"la fusion\", \"en\": \"fusion\", \"tip\": \"*la fy-ZJÕ*: the French *u* is the Finnish *y*, the *s* between vowels is a *z*, and *on* is nasal.\"}, {\"fr\": \"le réseau électrique\", \"en\": \"the electricity grid\", \"tip\": \"*lö re-ZO e-lek-TRIK*: *eau* is a short Finnish *o*; the *e* of *{fr}le{/fr}* is close to the Finnish *ö*.\"}, {\"fr\": \"les déchets\", \"en\": \"waste\", \"tip\": \"*le de-ŠE*: *ch* is the Finnish *š* in *šakki*, and the final *ts* is silent.\"}, {\"fr\": \"La fusion pourrait aider le climat.\", \"en\": \"Fusion could help the climate.\", \"tip\": \"*la fy-ZJÕ pu-RE e-DE lö kli-MA*: the final *t* of {fr}pourrait{/fr} and {fr}climat{/fr} is silent.\"}]}</script></div>"
+   "text": "<div class=\"french-corner\"><h4>Le coin français</h4><p>France hosts ITER, so energy debates there often include <span lang=\"fr\">la fusion</span>. Listen, repeat, and say the last sentence to your partner. In the hints, capitals show the stressed syllable, and <em>õ</em> is a nasal vowel: the air goes through the nose and no <em>n</em> is heard.</p></div>\n\n<div class=\"fx\" data-fx=\"say\" id=\"fx-fs-french\"><script type=\"application/json\">{\"lang\": \"fr-FR\", \"title\": \"Le coin français: energy words\", \"phrases\": [{\"fr\": \"l'énergie\", \"en\": \"energy\", \"tip\": \"*le-ner-ŽI*: the *g* before *i* (*ž*) sounds like the *s* in English *measure*.\"}, {\"fr\": \"la fusion\", \"en\": \"fusion\", \"tip\": \"*la fy-ZJÕ*: the French *u* is the Finnish *y*, the *s* between vowels is a *z*, and *on* is nasal.\"}, {\"fr\": \"le réseau électrique\", \"en\": \"the electricity grid\", \"tip\": \"*lö re-ZO e-lek-TRIK*: *eau* is a short Finnish *o*; the *e* of *{fr}le{/fr}* is close to the Finnish *ö*.\"}, {\"fr\": \"les déchets\", \"en\": \"waste\", \"tip\": \"*le de-ŠE*: *ch* is the Finnish *š* in *šakki*, and the final *ts* is silent.\"}, {\"fr\": \"La fusion pourrait aider le climat.\", \"en\": \"Fusion could help the climate.\", \"tip\": \"*la fy-ZJÕ pu-RE e-DE lö kli-MA*: the final *t* of {fr}pourrait{/fr} and {fr}climat{/fr} is silent.\"}]}</script></div>",
+   "optional": true
   }
  ]
 }

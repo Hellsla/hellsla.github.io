@@ -13,7 +13,10 @@
 #
 # Jobs (2026-11-11; the same commands, pages, widths and verdicts as the one job this workflow was until then):
 #   plan                    which pages the browser checks test, and in how many jobs (scripts/ci_scope.py, ci_parallel.py plan)
-#   checks-1, -2, -3        every check that is not one of the three browser checks, in their old order, in three jobs
+#   checks-1 to -5, figrow  every check that is not one of the browser checks above, in five jobs and the two shards of test_fig_row.py
+#                           (2026-12-03, B 196: checks-2 took 47-65 minutes, 19-28 of them test_fig_row.py in one browser; the lint, the
+#                           submission trial and the unit translation pipeline moved out of checks-1, -2 and -3 into checks-4 and -5; no check
+#                           was removed or changed, and qa needs every job)
 #   sims, layout, inquiry   the browser checks: scripts/ci_parallel.py runs the unchanged test_sims.py, check_layout.py
 #                           and test_inquiry.py page by page, two at a time (each browser keeps the cores it had
 #                           when it ran alone); a full run has eight simulation jobs, two layout jobs for each
@@ -87,6 +90,13 @@ jobs:
           { echo "### Browser checks: ${pages:-no page changed}"; sed 's/^/    /' /tmp/scope.txt
             echo "### Builds: $(tr '\n' ',' < /tmp/build-times.txt)"
             if [ -d /tmp/base-tree/fysiikkalabra/site ]; then echo "### Pages this change alters (two renders)"; python scripts/ci_scope.py --changed /tmp/base-tree/fysiikkalabra/site site | sed 's/^/    /'; fi; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: the grading page into the built site (palautus/arviointi-*.html is made from the built pages in a browser and is not committed; build.py links it by name, this adds the file to site/tyokalut/ before the artifact is taken; work queue 0h PR 2)
+        run: |
+          python -m playwright install --with-deps chromium > /tmp/playwright-install.log 2>&1 || { tail -20 /tmp/playwright-install.log; exit 1; }
+          t0=$(date +%s)
+          python scripts/palautus_tasks.py
+          ls site/tyokalut/arviointi-*.html
+          echo "### Grading page for site/tyokalut/: $(( $(date +%s) - t0 )) s" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: a pull request removes no published page without a row in docs/site-removals.tsv (work queue 20; the pages the base render has and this one lacks)
         if: github.event_name == 'pull_request'
         run: python scripts/check_site_removals.py --built /tmp/base-tree/fysiikkalabra/site site
@@ -95,6 +105,11 @@ jobs:
           n=$(git ls-files fysiikkalabra/site | wc -l)
           if [ "$n" != 0 ]; then echo "::error::$n files of fysiikkalabra/site/ are tracked: site/ is git-ignored and built by CI. Run scripts/site_migrate.sh (git rm -r --cached fysiikkalabra/site)"; git ls-files fysiikkalabra/site | head -10; exit 1; fi
           echo "### No tracked site/: OK" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: no tracked generated files (the figure catalog, docs/assessment/, docs/coverage/, palautus/'s Tehtavat.gs, Virhe.gs and arviointi-*.html are built by CI; a committed copy would again make every pull request conflict; work queue 0h PR 2)
+        run: |
+          n=$(git ls-files fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | wc -l)
+          if [ "$n" != 0 ]; then echo "::error::$n generated files are tracked. Run scripts/generated_migrate.sh (git rm --cached; the files stay in your working folder as git-ignored caches)"; git ls-files fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | head -10; exit 1; fi
+          echo "### No tracked generated files: OK" | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4   # the site to open (a pull request: site-preview, 14 days) and, on main, the site ruukkilabra-deploy.yml publishes (site)
         with: { name: "${{ github.event_name == 'pull_request' && 'site-preview' || 'site' }}", path: fysiikkalabra/site, if-no-files-found: error, retention-days: 14 }
   checks-1:   # the sources, the build and the built pages
@@ -111,7 +126,6 @@ jobs:
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
       - name: one Playwright version in requirements-ci.txt, the workflow's images and the instructions (scripts/ci_env.py, work queue 5)
         run: python scripts/ci_env.py check
-      - run: python scripts/lint_lesson.py --all
       - name: the check that a pull request removes no published page without a row in docs/site-removals.tsv (work queue 20; the check itself runs in the plan job, from two renders)
         run: python scripts/test_check_site_removals.py
       - name: every worked example and exercise has a complete model solution (teacher 2026-10-27)
@@ -136,13 +150,7 @@ jobs:
         run: python scripts/guides.py check
       - name: course units of local courses (FY14 Road to Fusion; fields, chapters, inquiry, components, sources, figures; teacher 2026-11-01)
         run: python scripts/units.py check
-      - name: the figure catalog is current and figures in tasks resolve, render and hash as they should (scripts/figcat.py)
-        run: python scripts/figcat.py build --check && python scripts/test_figcat.py
-      - name: assessment audits are current (docs/assessment/)
-        run: python scripts/assessment.py --all --check
-      - name: competency coverage reports are current (docs/coverage/)
-        run: python scripts/coverage.py --all --check
-      - name: "work queue 0h PR 1 (shadow, next to the checks above): the generated reports build as CI's own, the catalog is deterministic, the force-diagram gate holds, and the cache of figcat.load() works"
+      - name: "the generated reports (none is committed; work queue 0h PR 2): the figure catalog builds and is deterministic, the assessment and coverage reports build, the force-diagram gate holds, the cache of figcat.load() works, and figures in tasks resolve, render and hash as they should"
         run: |
           t0=$(date +%s)
           python scripts/figcat.py build --gate --out generated-docs/figures/catalog.json
@@ -150,10 +158,11 @@ jobs:
           python scripts/coverage.py --all --gate --out generated-docs/coverage
           t1=$(date +%s)
           python scripts/test_generated.py
+          python scripts/test_figcat.py
           t2=$(date +%s)
           du -sk generated-docs
-          echo "### Generated reports (0h PR 1): gates $((t1-t0)) s, test_generated.py $((t2-t1)) s, generated-docs $(du -sk generated-docs | cut -f1) kB" | tee -a "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4   # the reports to read without a local run (replaces the tracked docs/ copies in PR 2)
+          echo "### Generated reports (0h PR 2): gates $((t1-t0)) s, test_generated.py $((t2-t1)) s, generated-docs $(du -sk generated-docs | cut -f1) kB" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4   # the reports to read without a local run (they replace the tracked docs/ copies, work queue 0h PR 2)
         with: { name: generated-docs, path: fysiikkalabra/generated-docs, if-no-files-found: error, retention-days: 14 }
       - run: python scripts/build.py --all && python scripts/build.py   # preview/ (every lesson) and site/ (the published ones; it is not committed fresh any more, work queue 0g PR 2)
       - name: the browser checks' runner and gate (plan, shards, verdicts; a page not tested, tested twice or failed fails the gate; scripts/ci_parallel.py, 2026-11-11)
@@ -199,12 +208,10 @@ jobs:
       - run: python scripts/build.py --all && python scripts/build.py   # preview/ (every lesson) and site/ (the published ones; it is not committed fresh any more, work queue 0g PR 2)
       - name: the solution editor under every exercise (Abitti's Digabi editor, loaded on the first click; copy for L'Math; teacher 2026-11-01)
         run: python scripts/test_writepad.py
-      - name: "work queue 0h PR 1 (shadow, next to the check below): Tehtavat.gs, Virhe.gs and the grading page build from the built site"
-        run: python scripts/palautus_tasks.py --gate --out generated-palautus
+      - name: "Tehtavat.gs, Virhe.gs and the grading page are generated from the built site (none is committed; work queue 0h PR 2); the tests below and the site's tyokalut/ read them"
+        run: python scripts/palautus_tasks.py && mkdir -p generated-palautus && cp -r palautus/apps-script/Tehtavat.gs palautus/apps-script/Virhe.gs palautus/arviointi-*.html generated-palautus/
       - uses: actions/upload-artifact@v4
         with: { name: generated-palautus, path: fysiikkalabra/generated-palautus, if-no-files-found: error, retention-days: 14 }
-      - name: submission and grading trial, FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
-        run: python scripts/palautus_tasks.py --check && python scripts/test_palautus.py && python scripts/test_luokka.py && python scripts/test_tehty.py && python scripts/test_koko.py && python scripts/test_kaikki.py && python scripts/test_valmentaja_log.py && python scripts/test_valmentaja_coach.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/test_fy9_start.py && python scripts/test_lahtotaso.py && python scripts/test_oikotiet.py && python scripts/test_itsearviointi.py
       - name: the FY9 exam mode's pages (the minikoe pages and the practice exam, closed, started and ended; work queue 11b PR 6; ci_scope.py leaves them out of the page plan)
         run: python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 360 --site && python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 1280 --site
       - name: offline use (service worker, visited pages, KaTeX, simulation and answer check without a network; newest page wins; old caches removed; emergency switch; work queue 17a PR 1)
@@ -222,8 +229,6 @@ jobs:
         run: python scripts/test_check_layout.py
       - name: a long formula in a long task's hint scrolls in the box and never widens the page (11c, 2026-11-25)
         run: python scripts/test_hint_formula.py
-      - name: a figure beside its text never squeezes the text (fy3-6, fy7-14 at 1280 px, 2026-11-18)
-        run: python scripts/test_fig_row.py
       - name: named formulas (```kaavat, FY9's names from mafytaulukot.fi) and the carry over approved formula names (teacher 2026-11-12)
         run: python scripts/test_kaavat.py
       - name: Pysähdy ja mieti (```pysahdy, work queue 0i)
@@ -250,6 +255,7 @@ jobs:
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
       - run: python scripts/build.py --all && python scripts/build.py   # site/ too: test_courses.py compares its copy of fy3-2 with it, and test_unit_i18n.py its FY14 units (site/ is built, not committed; work queue 0g PR 3)
+      - run: python scripts/palautus_tasks.py   # the grading page into site/tyokalut/ (generated, not committed; work queue 0h PR 2): the link check below finds it
       - run: python scripts/reviews.py verify
       - name: a temporary FY4 course through the whole pipeline (nothing is published)
         run: python scripts/test_courses.py
@@ -259,8 +265,6 @@ jobs:
         run: python scripts/check_i18n.py
       - name: a trial English lesson through the language check, the reviews and the build into site/en/ (nothing is published)
         run: python scripts/test_i18n.py
-      - name: a course unit's translation through translate_kit, the checks, the reviews and the build (nothing is published)
-        run: python scripts/test_unit_i18n.py
       - name: which lessons this pull request touches, and which review each needs
         if: github.event_name == 'pull_request'
         run: python scripts/reviews.py impact "origin/${{ github.base_ref }}" | tee -a "$GITHUB_STEP_SUMMARY"
@@ -279,6 +283,52 @@ jobs:
             case "$d" in *_gold*) continue;; esac
             python scripts/check_latex.py "$d"
           done
+
+  checks-4:   # the lesson lint of every lesson (no build, no browser; its own job since 2026-12-03, B 196: it took 14-17 minutes of checks-1)
+    runs-on: ubuntu-latest
+    container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
+        working-directory: .
+      - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
+      - run: python scripts/lint_lesson.py --all
+  checks-5:   # the submission and grading trial and the course unit's translation pipeline (their own job since 2026-12-03, B 196: 9-11 and 8-11 minutes of checks-2 and checks-3)
+    runs-on: ubuntu-latest
+    container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
+        working-directory: .
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
+      - run: python scripts/build.py --all && python scripts/build.py   # preview/ (every lesson) and site/ (the published ones; it is not committed fresh any more, work queue 0g PR 2)
+      - name: submission and grading trial, FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
+        run: python scripts/palautus_tasks.py && python scripts/test_palautus.py && python scripts/test_luokka.py && python scripts/test_tehty.py && python scripts/test_koko.py && python scripts/test_kaikki.py && python scripts/test_valmentaja_log.py && python scripts/test_valmentaja_coach.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/test_fy9_start.py && python scripts/test_lahtotaso.py && python scripts/test_oikotiet.py && python scripts/test_itsearviointi.py
+      - name: a course unit's translation through translate_kit, the checks, the reviews and the build (nothing is published)
+        run: python scripts/test_unit_i18n.py
+  figrow:   # test_fig_row.py: one browser, one page after another, 19-28 minutes as a step of checks-2 until 2026-12-03 (B 196); now two jobs (--shard i/2), each page in exactly one
+    name: figure units ${{ matrix.shard }} (scripts/test_fig_row.py)
+    strategy: { fail-fast: false, matrix: { shard: ["0/2", "1/2"] } }
+    runs-on: ubuntu-latest
+    container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
+        working-directory: .
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
+      - run: python scripts/build.py   # site/ only: the check opens the published pages
+      - name: a figure beside its text never squeezes the text (fy3-6, fy7-14 at 1280 px, 2026-11-18; every page with a figure unit or a pair of tables, every other page of the sorted list per shard)
+        run: python scripts/test_fig_row.py --shard "${{ matrix.shard }}"
 
   sims:
     name: simulations ${{ matrix.shard }} (every page, or the pull request's pages)
@@ -374,7 +424,7 @@ jobs:
         if: always()
         with: { name: "report-layout-${{ strategy.job-index }}", path: "ci-report", if-no-files-found: error, retention-days: 14 }
   qa:   # the required check of a pull request, and the run ruukkilabra-deploy.yml waits for on main
-    needs: [plan, checks-1, checks-2, checks-3, sims, simtext, inquiry, layout]
+    needs: [plan, checks-1, checks-2, checks-3, checks-4, checks-5, figrow, sims, simtext, inquiry, layout]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 15

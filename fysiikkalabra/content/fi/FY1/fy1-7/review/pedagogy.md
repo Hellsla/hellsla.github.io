@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 225a7ea28ac9d623
+CONTENT-HASH: 50ac8f4fb4e80e69
 
 ## Blocking
 (none)
 
 ## Polish
-1. inquiry.json (Tuntematon metalli prompt) — "ja nimeä metalli" asks for a name, but the numeric field checks only 8,96; the naming is unchecked. Fix: drop it from the prompt (the solution already names copper) or leave it as a self-check.
-2. lesson.md:9 — "massaltaan erisuuria" is stiff; fix: "Kaksi samankokoista kappaletta voivat olla eri massaisia" or "painaa eri verran".
-3. Earlier polish items 1-5 (iron graph evidence, kertaus on slope, nickel in tarkistus-3, iceberg placement, glossary "viemää") are not addressed by this diff; still open.
+1. lesson.md:11 — "massaltaan erisuuria" is still stiff; fix: "Kaksi samankokoista kappaletta voivat painaa eri verran, jos ne ovat eri ainetta".
+2. inquiry.json (Tuntematon metalli prompt) — "ja nimeä metalli" is not checked by the numeric field; drop it from the prompt or leave it as a self-check (carried over from the previous report).
+3. Earlier open polish items (iron graph evidence, kertaus on slope, nickel in tarkistus-3, iceberg placement, glossary "viemää") are not addressed by this diff and are still open.
 
 ## Checked
-- The new "Piirrä itse" step makes the student build the m-V graph and read the slope before the numeric answer; it fits the slot goals (direct proportionality, slope as density) and addresses the earlier gap that the lesson never plotted data.
-- Prompt and solution agree: first and last row, 179,2 g / 20,0 cm³ = 8,96; the new "Kuvaajan lukeminen" step in the solution explains axes from zero and the line through the origin.
-- Tool-free drawing on paper adds a few minutes only; workload stays one lesson.
-- The Ydinajatus wording change keeps the meaning; the swapped pictures are teacher-approved.
+- The Ydinajatus change ("mäntykuutio, jonka tilavuus on 10 cm³") puts the 10 cm³ in a relative clause. The sentence reads clearly, and it agrees with the cubes figure caption, which gives 10 cm³ for each cube.
+- The new wording is no harder to read and keeps its meaning. It also adds no new term.
+- The worked example now rounds to 15,1 kg. 7870 · 1,92·10⁻³ = 15,1104, so 15,1 is correct. The data (0,040 m) has two significant figures and the answer has three, which is acceptable.
+- The rounding change does not touch the step structure of the example.
+- The rest of the lesson is unchanged from the version I passed.

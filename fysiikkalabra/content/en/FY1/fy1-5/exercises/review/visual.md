@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8a589c3a2cf983a0
+CONTENT-HASH: 13dfd642d53caeba
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy1-5-L3-01 (5-18), Reasonableness — "the result $7.9\,\text{a}$" while the answer is now $7.90\,\text{a}$; use one precision.
+(none)
 
 ## Checked
-- Delta (solutions.md, Answer $7.9 \to 7.90$): fy1-5-open-exercises-L3-1280-2 opened (en). Answer box, Answer line and the aligned Substitution rows show $7.90\,\text{a}$ consistently; nothing clipped, 5-19 intact.
+- Delta (exercises.json: unit "m/s" in L1-08 and "km" in L1-09 turned into inline maths): fy1-5-open-exercises-1280-5 and -6 opened (en, lesson shots folder). Both task texts now render "m/s" and "km" as upright KaTeX, like the other quantities, with no red source; the answer fields, the solutions below (Find line, Answer box) and the layout of tasks 5-7 to 5-9 are intact, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
