@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 224e52aa680148ae
+CONTENT-HASH: 5d64f205c777a673
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY5/fy5-14/lesson.md:223 — the "pitkittainen" figure's label still reads $\text{harvennus}$ (figures.json:5 maps "harvennus" to "harvennus"), but the text, its alt text and the summary now say "harventuma". The physics is the same, but an S2 reader meets two words for one concept. Fix: relabel `\text{harventuma}` in lessons/FY5/fy5-14/figures.py:67 and in figures.json (the figure needs the teacher's approval again).
-- content/fi-easy/FY5/fy5-14/lesson.md:571 — (unchanged from the last round) the Doppler answer gives a reason only for the front.
+- content/fi-easy/FY5/fy5-14/lesson.md:571 — (unchanged from earlier rounds) the Doppler answer gives a reason only for the front of the source.
 
 ## Checked
-- Scope: the diff only, at lesson.md:12 and :531, plus the alt text of the "pitkittainen" figure (lesson.md:14, figures.json:3). No numbers, symbols or formulas changed.
-- Definition: a harventuma is the low-pressure region between compressions (p < p0). This is correct and matches the glossary term "ääni".
-- Inflection: harventuma / harventumat / harventumia is used in the same way in the text, the alt text and the summary.
-- The fi-easy text says the same as the Finnish version.
-- Cross-chapter: fy5-10 was also moved to "harventuma" in the same change.
-- Hash run at the start and at the end: 224e52aa680148ae, unchanged.
-
-## Vanhan sisällön löydökset
-- none
+- Scope: the diff only. It changes the inquiry `explain` "Tee itse FFT-kuvaaja" (inquiry.json:258 prompt, :261 first criterion) and nothing else. The figures in figures.json and lesson.md carry the teacher's approval. No number, symbol or formula changed.
+- Physics of the change: the old wording asked for "kolmen seuraavan piikin" or "ainakin kolmen muun piikin" for both sounds. That could not be done for a tuning fork, whose spectrum has practically one peak. The new wording, "muiden näkyvien piikkien taajuudet (enintään kolme)", fits a nearly pure tone and a voice with overtones. It removes an impossible demand.
+- Consistency: the criterion now matches the prompt and the model answer. The fork gives one peak, and the sung note gives 440, 880, 1320 and 1760 Hz, which is three peaks beyond the fundamental.
+- The unchanged numbers in the context are still right. 880, 1320 and 1760 Hz are 2, 3 and 4 × 440 Hz. A sampling rate of 20 000 samples/s shows frequencies up to 10 kHz (Nyquist). A 0,1 s measurement resolves frequencies about 1/0,1 s = 10 Hz apart.
+- The criteria ask only what the prompt gives and asks.
+- The fi-easy text is the same as the Finnish version (content/fi/FY5/fy5-14/inquiry.json:258, :261).
+- Hash run at the start and at the end: 5d64f205c777a673, unchanged.

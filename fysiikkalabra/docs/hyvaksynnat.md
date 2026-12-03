@@ -446,3 +446,130 @@ Koordinaattori julkaisi PR #1039:n esitysluonnoksen (head f446d65) katseltavaksi
 
 Opettajan vastaus sanatarkasti: "hyväksyn 1039 muutoksin jossa tuo "opettajan lähde, tarkistettava (täydet tiedot puuttuvat reposta) poistetaan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 183, docs/hyvaksynnat.md`.
+
+### B 2026-12-02 klo 20.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa PR #1049:n (työjono 44.0, `docs/audits/2026-12-02-fy9-kehittaminen-kartoitus.md`) kysymykset 1–11 suosituksineen. Kysymys 6: "hyväksytäänkö osaamistasojen (4), YO-tilojen (3), opiskelusyklin (6) ja 14 taitotunnisteen nimet sellaisinaan toimeksiannosta?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 184 | työjono 44 (FY9) | Opiskelijalle näkyvät tekstit (fi; en ja fi-easy pysyvän hyväksynnän A1 mukaan) | Osaamistasot: "En ole vielä harjoitellut", "Tarvitsen harjoitusta", "Osaan tuettuna", "Osaan itsenäisesti". YO-tehtävän tilat: "Ratkaistu itsenäisesti", "Tarkistettu ja pisteytetty", "Ratkaistu uudelleen". Opiskelusykli: "Palauta keskeiset asiat mieleen ilman materiaalia", "Ratkaise tehtävä itsenäisesti", "Tarkista vastaus", "Arvioi vastaus pisteytysohjeen avulla", "Tunnista ja korjaa virheet", "Ratkaise tehtävä myöhemmin uudelleen". Taitotunnisteet: "Kuvaajan piirtäminen", "Laskettu sarake", "Linearisointi", "Sovite", "Kulmakerroin", "Derivointi", "Integrointi", "Voimakuvio", "Kytkentäkaavio", "Tutkimuksen suunnittelu", "Luotettavuuden arviointi", "Fysikaalinen perusteleminen", "Suureyhtälön johtaminen", "Aineiston tulkinta". |
+
+Opettajan vastaus sanatarkasti: "lisää fy9-koe-yksikköön, 2 suosituksen mukaan, sallitaan, 3 kyllä, 4 kyllä, 5 kyllä 6 kyllä 7 kyllä, 8 suosituksen mukaan, 9 kyllä, 10 kylllä, 11 kyl".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 184, docs/hyvaksynnat.md`. Muut kohdan 5 tekstit (suodattimen otsikko, painikkeet, sensoritehtävien ohjeet, kalenterin kentät, piirakan huomautus) hyväksytään PR kerrallaan.
+
+### B 2026-12-03 klo 03.2x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi chatissa avoimet päätökset suosituksineen (viesti klo 02.5x): "#1051: saako info.ylioppilastutkinto.fi avata ympäristöön, ja mikä piirakkavaihtoehto: a odotetaan kaikkien kokeiden tarkistusta (suositus), b julkaistaan nyt alustavana, c ei piirakkaa?" ja "#1050: saako fy9-lammolle tehdä neljännen katselmointikierroksen (suositus kyllä)?". Kysymyksissä #1052 ja #1053 ei ollut suositusta, joten tämä kirjaus ei koske niitä.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 185 | #1051 (työjono 44.2) | §5:n kurssipiirakka | Verkko-osoite info.ylioppilastutkinto.fi sallitaan (lisätty ympäristöön). Vaihtoehto a: piirakkaa ei julkaista ennen kuin kaikki 16 koetta (myös kevät 2019 – kevät 2021) on tarkistettu. |
+| 186 | #1050 | fy9-lampo (haara fy9-audit-3-lampo-wip) | Neljäs katselmointikierros sallitaan. |
+
+Opettajan vastaus sanatarkasti: "Suositusten mukaan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 185–186, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 03.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori lähetti chatissa PR #1053:n kuvat (minikoe fi, 390 ja 1280 px, ennen ja jälkeen; kaikki kuvat `docs/audits/40-5/`) ja kysyi kolme kohtaa, jotka opettaja lainasi vastaukseensa.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 187 | #1053 (head 4633b56, työjono 40.5) | Koetila: kuvat `docs/audits/40-5/` | Murupolku ja Kuuntele-palkki piiloon kokeen ajaksi; tehtävänumerot alapalkissa (täytetty = vastattu, rengas = nykyinen, ontto = vastaamatta); taukosymboli; ajasta "jäljellä" pois; "Lopeta koe" sanana. |
+| 188 | #1053 | Uusi ruudunlukijan teksti `koetila.answered` (fi) | "Vastattu" tehtävänumeropainikkeen tilaksi; en ja fi-easy pysyvän hyväksynnän A1 mukaan. |
+| 189 | #1052 (head 8bf5391, työjono 44.1) | fy9-koe: kokeen rakenne, tehtävätyypit ja vastaustekniikka | Lupa yhdistää (PR:n sisältö sellaisinaan, kolme katselmointia PASS kaikilla kielillä). |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn nämä "1. #1053 (40.5 koetila): hyväksytkö lähettämäni kuvat? 2. #1053: lisätäänkö ruudunlukijalle tehtävänumeroon teksti "Vastattu"? Ilman sitä ruudunlukija ei kerro, onko tehtävään vastattu. Suosittelen lisäämistä. 3. #1052 (44.1 fy9-koe): saako sen yhdistää? Kaikki kolme katselmointia hyväksyivät sen kaikilla kolmella kielellä, ja testit menivät läpi. Suosittelen yhdistämistä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 187–189, docs/hyvaksynnat.md`. Kattaa PR:ien sisällön hyväksyntähetkellä (#1053 lisäksi kohdan 188 tekstin); myöhempi muu muutos kuin main-merge tarvitsee uuden hyväksynnän.
+
+### B 2026-12-03 klo 05.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kertoi chatissa PR #1056:n tuloksen (kaikki 16 koetta rakenteeltaan tarkistettu; 52 tehtävän otos, FY7 poikkeaa, tulkinnanvaraisia 23 %) ja kysyi kolme vaihtoehtoa: "luokitellaan kaikki 160 tehtävää; julkaistaan piirakka, jossa on epävarmuusmerkintä; jätetään piirakka kokonaan pois."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 190 | työjono 44.2 (§5) | Kurssipiirakka | Piirakka julkaistaan epävarmuusmerkinnän kanssa (toinen vaihtoehto). Korvaa B 185:n vaihtoehdon a. Piirakan paikka, kuva ja tekstit (myös epävarmuusmerkinnän sanamuoto) hyväksytään erikseen siinä PR:ssä, joka sen tekee. |
+
+Opettajan vastaus sanatarkasti: "toinen".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 190, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 05.2x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa PR #1059:n kuvat (head 75e44dd; `docs/audits/44-6/fi-jalkeen-390.png` ja `-1280.png`) ja tekstit. Opettaja oli ensin pyytänyt lyhentämään merkintää ("pienennä tuota epävarmuusmerkintää. eiköhä tuo ole selvä että se on tulkinnanvarainen") ja valinnut jakaumaksi toimeksiannon §5:n 160 tehtävää ("b"). Kysymys: "hyväksytkö kuvan ja tekstit tällaisinaan?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 191 | #1059 (head 75e44dd, työjono 44.2 §5) | fy9-koe, *Koe ja ajankäyttö*, kohdan *Tehtävien valinta* jälkeen: piirakka (FY1 4, FY2 9, FY3 24, FY4 25, FY5 27, FY6 22, FY7 24, FY8 25 / 160; 3 · 6 · 15 · 16 · 17 · 14 · 15 · 16 %) ja tekstit (fi; en ja fi-easy A1:n mukaan) | Alaotsikko "Mihin moduuleihin tehtävät jakautuvat". Johdanto "Kuvassa on valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 16 kokeessa (kevät 2019 – syksy 2026), yhteensä 160 tehtävää. Jokainen tehtävä on luokiteltu yhteen pääosaan, vaikka moni tehtävä yhdistää useita moduuleja." Merkintä "Alustava luokittelu, ei YTL:n virallinen tilasto. Osuudet ovat suuntaa antavia." Kuva sellaisenaan. |
+
+Opettajan vastaus sanatarkasti: "joo".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 191, docs/hyvaksynnat.md`. Myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-03 klo 05.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa PR #1055:n kuvat (head 3b79ee1; `docs/audits/esitys-pedagogiikka/simulaatio/jalkeen-1280-askel1.png`, `-askel2.png`, `jalkeen-390-askel1.png`) ja kaksi huomiota (voimamittarin asteikko 0–2500 N; askeleen 2 kysymys viittaa "taulukoidesi" riveihin). Kysymys: "hyväksytkö dian sellaisenaan, vai korjataanko jompikumpi kohta?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 192 | #1055 (head 3b79ee1) | Esitys `ruukkilabran-pedagogiikka.html`: uusi dia 5 "Ensin ennuste, sitten simulaatio." (kaksi askelta) | Dia sellaisenaan: otsikko, tunniste "Vaiheet 2 ja 3", askelmerkinnät, FY3-luvun 1 kysymykset sanatarkasti ja simulaation kuvakaappaukset kuvateksteineen. |
+
+Opettajan vastaus sanatarkasti: "hyväksyn, hyväksyn".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 192, docs/hyvaksynnat.md`. Myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-03 klo 05.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kertoi chatissa, että fy9-lammon neljäs kierros (PR #1058, B 186) meni katselmoinneissa läpi, mutta uuden s8-tehtävän mallivastauksissa kaavoja leikkautui 360 px:llä; korjaus (haara fy9-lampo-layoutfix) muuttaa tekstiä, joten se vaatii viidennen kierroksen. Kysymys: "Sallitko fy9-lammolle viidennen katselmointikierroksen?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 193 | #1058 (fy9-lampo, haara fy9-lampo-layoutfix) | Katselmointikierrokset | Viides katselmointikierros sallitaan (asettelukorjaus: ΔT-rivit ja laskurivit, fi/en/fi-easy). |
+
+Opettajan vastaus sanatarkasti: "sallin vielä katselmointikierroksen".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 193, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 06.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori selitti chatissa, miksi PR:t yhdistetään noin tunnin välein (sääntö 4: haara ajan tasalla mainin kanssa, uusi CI-ajo jokaisen yhdistyksen jälkeen), ja kysyi vaihtoehdot: "a) Nopeutus (suosittelen): kurssin sisältö-PR saa mennä mainiin, vaikka haara on jäljessä, kun se muuttaa vain yhden kurssin omia tiedostoja eikä yhteisiä tiedostoja, sen omat testit ovat menneet läpi ja GitHubin mukaan siinä ei ole konfliktia. Tarkistaisin mainin testit jokaisen yhdistyksen jälkeen. Jos main menee punaiseksi, yhdistäminen pysähtyy ja vika korjataan ensin. b) Niputus. c) Nykyinen tapa." Lisäksi: "Pikkukuvat FY9:n 'mistä tunnistan lain?' -kaavioon … Käynnistänkö pilotin?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 194 | (tämä PR) | Juuren `CLAUDE.md` sääntö 4 | Vaihtoehto a: kurssin sisältö-PR, joka muuttaa vain kurssin omia tiedostoja (ei säännön 3 jaettuja eikä muiden kurssien käyttämiä generoituja tiedostoja), saa yhdistää mainista jäljessä, kun oma CI on vihreä ja konfliktia ei ole; mainin ajo katsotaan jokaisen yhdistyksen jälkeen, punainen main pysäyttää yhdistämisen. |
+| 195 | työjono 44.7 (uusi) | FY9:n "mistä tunnistan lain?" -kaaviot | Jokaisen laatikon viereen yksinkertainen tilannekuva (esim. lankku, tukipiste, voimat ja etäisyydet akselista; kaksi kappaletta ja etäisyys) kaikkiin FY9-yksiköihin suoraan, ilman erillistä pilottia. Kuvat hyväksytään vielä PR:ssä ennen yhdistämistä. |
+
+Opettajan vastaus sanatarkasti: "a, käynnistä pilotti, 2 tee suoraan kaikkiin".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 194–195, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 06.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori listasi chatissa lisänopeutukset: "1. Kaikki sisältö-PR:t päivitetään yhtä aikaa … 2. Testien nopeutus (suositus, vaatii lupasi): hidas testijoukko checks-2 … jakaa useampaan rinnakkaiseen osaan … 20–30 minuuttia … oma yhteinen PR, kohta 0g–0h. 3. Useampi tekijä samaan aikaan (vaatii lupasi): … esimerkiksi viisi tekijää rinnakkain … 4. Kuvien ja tekstien hyväksyntä erissä: … kerran päivässä yhteen näkymään, jossa ne on numeroitu."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 196 | (tämä PR) ja tuleva CI-PR | Työtavat | (2) CI:n hitaan checks-2-jobin jakaminen useampaan rinnakkaiseen jobiin (jaettu PR, kohta 0g–0h); (3) enintään viisi tekijää kerrallaan (juuren `CLAUDE.md` sääntö 3); (4) hyväksyttävät kuvat ja tekstit kootaan kerran päivässä yhteen numeroituun näkymään (B-menettely ennallaan). |
+
+Opettajan vastaus sanatarkasti: "ok hyväksyn kaikki nopeuttavat muutokset, päivitä sitten aikataulu".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 196, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 06.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa PR #1060:n kuvat (head 2213f6f; `docs/audits/44-7/fy9-voimat/ennen-fi-390.png`, `jalkeen-fi-390.png`, `jalkeen-fi-1280.png`) ja kysyi: "1. Kelpaako tyyli malliksi kaikkiin muihin 13 yksikköön? 2. Korjataanko yllä mainitut kolme kohtaa ennen jatkoa? Suosittelen korjausta." Kohdat: köysikuvan päällekkäiset merkinnät (T₂, m₁), selitystekstit ulottuvat kuvan reunaan, kuvat suuremmiksi (laatikon alle).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 197 | #1060 ja työjono 44.7:n muut PR:t | FY9 "mistä tunnistan lain?" -tilannekuvat | Tyyli malliksi kaikkiin FY9-yksiköihin, kolmella korjauksella: köysikuvan merkinnät erilleen, tekstit eivät kosketa kuvaa, kuvat suuremmiksi laatikon alle. Valmiit kuvat näytetään opettajalle vielä koottuna (B 196 kohta 4) ennen kuin ne kirjataan teacher-figure-hyväksynnäksi. |
+
+Opettajan vastaus sanatarkasti: "ok"; tarkennus heti perään: "tyyli kelpaa malliksi, korjaa kolme kohtaa.".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 197, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 08.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori lähetti chatissa kahdeksan FY9-yksikön "mistä tunnistan lain?" -kaaviot tilannekuvineen (1280 px:n kuvakaappaukset `docs/audits/44-7/<yksikkö>/jalkeen-fi-1280.png`) ja kysyi: "hyväksytkö nämä kahdeksan? Voit myös hyväksyä ne niin, että heilurin θ siirretään irti langasta." Sen jälkeen: "Vastaa 'hyväksyn tilannekuvat', jos lähettämäni kahdeksan yksikön kuvat kelpaavat".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 198 | #1060 (head bd24a9e) | fy9-voimat: tilannekuvat kaavioon | Kuvat sellaisinaan (fi; en ja fi-easy samat kuvat, aria-tekstit A1:n mukaan). |
+| 199 | #1062 (head 7ce6129) | fy9-liike, fy9-energia, fy9-tasavirta: tilannekuvat | Kuvat sellaisinaan. |
+| 200 | #1063 (head 1de1eef) | fy9-aallot, fy9-sahkokentta, fy9-mittaaminen, fy9-kokeellisuus: tilannekuvat | Kuvat sellaisinaan (heilurin θ ennallaan). |
+
+Opettajan vastaus sanatarkasti: "hyväksyn tilannekuvat".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 198–200, docs/hyvaksynnat.md`. Myöhempi muutos kuviin (muu kuin main-merge) tarvitsee uuden hyväksynnän.

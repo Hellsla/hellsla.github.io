@@ -222,7 +222,7 @@
     {
       "id": "fy1-8-L2-05",
       "level": 2,
-      "text": "Oppilas tutkii, vierivätkö kevyt ($50\\,\\text{g}$) ja raskas ($200\\,\\text{g}$) pallo saman rinteen alas yhtä nopeasti. Hän muuttaa vain massaa. Hän mittaa kummallakin pallolla viisi kulkuaikaa käsikellolla.\n\nHän päättelee: ”Raskas pallo on nopeampi, koska sen keskimääräinen aika on lyhyempi.”\n\nLaske kummankin pallon aikojen keskiarvo ja epävarmuus (puolet vaihteluvälistä). Kuinka monta prosenttia keskiarvojen erotus on epävarmuudesta? Päättele lisäksi, tukeeko aineisto oppilaan päätelmää.",
+      "text": "Oppilas tutkii, vierivätkö kevyt ($50\\,\\text{g}$) ja raskas ($200\\,\\text{g}$) pallo saman rinteen alas yhtä nopeasti. Kuvassa pallot eroavat massan lisäksi myös koossa ja materiaalissa. Hän mittaa kummallakin pallolla viisi kulkuaikaa käsikellolla.\n\nHän päättelee: ”Raskas pallo on nopeampi, koska sen keskimääräinen aika on lyhyempi.”\n\nLaske kummankin pallon aikojen keskiarvo ja epävarmuus (puolet vaihteluvälistä). Kuinka monta prosenttia keskiarvojen erotus on epävarmuudesta? Päättele lisäksi, tukeeko aineisto oppilaan päätelmää. Nimeä myös yksi muuttuja, jota ei ole vakioitu.",
       "figure": "fy1-8/two-balls-ramp",
       "kind": [
         "data",
@@ -362,7 +362,7 @@
     {
       "id": "fy1-8-L3-03",
       "level": 3,
-      "text": "Tutkimukseen on varattu $60\\,\\text{min}$. Laitteiden kasaamiseen ja testaamiseen menee $12\\,\\text{min}$. Mittaus tehdään kuudella eri matkalla. Jokainen mittaustoisto kestää $2{,}0\\,\\text{min}$. Tähän aikaan kuuluu myös palautus alkuun ja kirjaaminen. Jokaisella matkalla on yhtä monta toistoa. Kuinka monta toistoa jokaiselle matkalle ehtii?",
+      "text": "Tutkimukseen on varattu $60\\,\\text{min}$. Laitteiden kasaamiseen ja testaamiseen menee $12\\,\\text{min}$. Mittaus tehdään kuudella eri matkalla. Jokainen mittauskerta kestää $2{,}0\\,\\text{min}$. Tähän aikaan kuuluu myös palautus alkuun ja kirjaaminen. Jokaisella matkalla on yhtä monta toistoa. Kuinka monta toistoa jokaiselle matkalle ehtii?",
       "answer": 4.0,
       "unit": "toistoa",
       "tolerance": 0.02

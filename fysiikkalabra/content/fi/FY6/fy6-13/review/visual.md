@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3475dab96fa14cf3
+CONTENT-HASH: 8f1ae415e2c492ed
 
 ## Blocking
 
 ## Polish
-- [Minor] example stage 5, `6750 W` has no thin-space grouping or significant-figure note; harmless since stage 6 states the rounding (6,8 kW).
+- [Minor] example stage 5, `6750 W` has no thin-space grouping; stage 6 states the rounding (6,8 kW), so it is harmless.
 
 ## Checked
-- delta round 2: only the worked example's Tulos stage changed (6,75 J, three and two significant figures). Opened example-390-1 and example-390-2: stages 5-7 render cleanly; 6,75 J is consistent between substitution, result and check (stage 7); LaTeX units with thin spaces, decimal comma, no clipping or overflow. Surrounding layout intact.
+- Delta round 1. Opened example-390-2 (stages 6-7): the Järkevyys line "Jos kondensaattoriin siirtyy noin 2 W" renders cleanly, with LaTeX units and decimal comma, and the chain 6,75 J : 2 W ≈ 3,4 s is unchanged; no clipping.
+- Opened theory-1280-1: the changed Lataus ja purkautuminen paragraph ("käytännössä valmis … lähes yhtä suuri … ei enää juuri kulje") reads fluently, with U_C and U_0 as inline maths; the figures beside it are unchanged and the layout is intact.
+- Opened stage-ennusta-390-1: the inquiry.json edit (E to W in the feedback) touches only the feedback texts, which this capture does not open; the source diff shows consistent W = Pt with LaTeX units.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
