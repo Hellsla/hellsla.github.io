@@ -457,3 +457,15 @@ Koordinaattori näytti chatissa PR #1049:n (työjono 44.0, `docs/audits/2026-12-
 
 Opettajan vastaus sanatarkasti: "lisää fy9-koe-yksikköön, 2 suosituksen mukaan, sallitaan, 3 kyllä, 4 kyllä, 5 kyllä 6 kyllä 7 kyllä, 8 suosituksen mukaan, 9 kyllä, 10 kylllä, 11 kyl".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-02 184, docs/hyvaksynnat.md`. Muut kohdan 5 tekstit (suodattimen otsikko, painikkeet, sensoritehtävien ohjeet, kalenterin kentät, piirakan huomautus) hyväksytään PR kerrallaan.
+
+### B 2026-12-03 klo 03.2x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi chatissa avoimet päätökset suosituksineen (viesti klo 02.5x): "#1051: saako info.ylioppilastutkinto.fi avata ympäristöön, ja mikä piirakkavaihtoehto: a odotetaan kaikkien kokeiden tarkistusta (suositus), b julkaistaan nyt alustavana, c ei piirakkaa?" ja "#1050: saako fy9-lammolle tehdä neljännen katselmointikierroksen (suositus kyllä)?". Kysymyksissä #1052 ja #1053 ei ollut suositusta, joten tämä kirjaus ei koske niitä.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 185 | #1051 (työjono 44.2) | §5:n kurssipiirakka | Verkko-osoite info.ylioppilastutkinto.fi sallitaan (lisätty ympäristöön). Vaihtoehto a: piirakkaa ei julkaista ennen kuin kaikki 16 koetta (myös kevät 2019 – kevät 2021) on tarkistettu. |
+| 186 | #1050 | fy9-lampo (haara fy9-audit-3-lampo-wip) | Neljäs katselmointikierros sallitaan. |
+
+Opettajan vastaus sanatarkasti: "Suositusten mukaan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 185–186, docs/hyvaksynnat.md`.
