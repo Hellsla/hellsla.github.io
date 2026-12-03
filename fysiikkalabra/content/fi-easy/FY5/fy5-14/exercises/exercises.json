@@ -278,7 +278,7 @@
     {
       "id": "fy5-14-L2-07",
       "level": 2,
-      "text": "Syventävä tehtävä. Opiskelija ratkaisee tehtävän: auto ajaa nopeudella $30{,}0\\,\\text{m/s}$ suoraan kohti paikallaan olevaa kuulijaa ja soittaa torvea, jonka taajuus on $500\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nOpiskelija käyttää kaavaa $f = f_0 \\cdot \\tfrac{v + v_\\text{L}}{v}$ ja saa kuulluksi taajuudeksi $544\\,\\text{Hz}$.\n\nMikä virhe opiskelijan ratkaisussa on? Laske oikea kuultu taajuus.",
+      "text": "Syventävä tehtävä. Opiskelija ratkaisee tehtävän: auto ajaa nopeudella $30{,}0\\,\\text{m/s}$ suoraan kohti paikallaan olevaa kuulijaa ja soittaa torvea, jonka taajuus on $500\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nOpiskelija käyttää kaavaa $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ ja saa kuulluksi taajuudeksi $544\\,\\text{Hz}$.\n\nMikä virhe opiskelijan ratkaisussa on? Laske oikea kuultu taajuus.",
       "kind": [
         "error"
       ],

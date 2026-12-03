@@ -1,21 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 297c79ec484ee192
+CONTENT-HASH: c255eb8f221c3b21
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md, pysahdy 1 (after the strobe figure) — the paragraph just above states the answer ("jos kappale liikkuu negatiiviseen suuntaan ja a < 0, vauhti kasvaa"), so the box checks reading, not thinking — ask the unseen case instead (v < 0, a > 0: speeding up or slowing down?) or move the sentence out of the paragraph so the box is the first place the student reasons it; the exit ticket's first question then no longer repeats it.
-- lesson.md, pysahdy 3 (Vapaa pudotus) — the preceding paragraph says all bodies fall with the same acceleration, and the exit ticket's second question is the same steel/wooden-ball case — change the box to a new case (a stone thrown down vs dropped: which has the greater acceleration? or why do the 1 : 3 : 5 : 7 distances not depend on mass) and keep the exit ticket as is.
-- lesson.md, pysahdy 2 (tangent) — good question and placement (it catches the secant misconception just after the text); add the reason in the answer ("a chord of two curve points gives only the average velocity, the slope changes along the curve") only if the text drops that sentence.
-- inquiry.json exp-3 prompt — the right tangent end is "16 m" but the hint and solution use 16,2 m; give 16,2 m in the prompt. Also "Piirrä kuvaajasta lukemillasi pisteillä" is unclear: say "Laske tangentin kulmakerroin näistä pisteistä".
+- inquiry.json exp-3 question — the tangent end points are given in the prompt, so the student never reads them from the graph and the "read two points far apart" step is only described. Let the student read the points or enter them, or say the given points match the tangent the sim draws.
+- inquiry.json exp-1/exp-2 — the sim only evaluates x = v0 t + ½at², so the experiments confirm the formula's arithmetic rather than letting a result emerge. They still refute the wrong predictions (1 : 3 : 5, rest at v = 0), so this is acceptable; a short note in the conclusion that the model assumes constant acceleration would make the limit explicit.
+- lesson.md gull multiple-exposure photo — it sits after the polynomial-fit text with a caption that never connects it to the physics (no acceleration, no spacing), so it is decoration. Tie the caption to uneven gaps between exposures, or move it beside the strobe figure.
+- Simulation at 390 px — English page shows decimal commas ("2,0 m/s²") and a redundant closed box "Assumptions of the model and explanation" above the three named boxes. Check the language setting and remove the duplicate box.
+- Workload — two predictions, three experiments, a fitting task, reflection, find-the-error, transfer, exercises, three checks and an exit ticket. Consider marking Etsi virhe and exp-3 optional (core path) to keep it to one hour.
 
 ## Checked
-- Three boxes in Teoria, one per idea, each after the paragraph and figure it follows; closed answer lets the student commit first; none is a wall of text.
-- Question 2 (secant versus tangent) is the strongest: it targets a real misconception and is not answered by a figure.
-- Learning path, three predictions and experiments, the fall-data fit (interpret task) and the exercise ladder fit the slot's goals and one lesson's workload.
-- Sim text sits behind Käyttöohje, Mallin oletukset and Laskennan selitys; model values called model values.
-- Worked example staged in seven steps with sensible check; solutions complete with principle explained.
-- Option feedback repairs the misconception (pred-1, pred-2, virhe); exit ticket tests the core ideas.
-- Figures and layout from the 390 and 1280 captures (contact sheets, hero, strobe) legible; no clipping seen.
-- English version has the same structure; terms consistent with the glossary.
+- Hook gives data (1.2 m, about 5 m) but not the cause; the question is answered only by the experiments and theory, after commitment.
+- Retrieval pr-nopeus matches fy4-1 and each wrong option's feedback names the slip.
+- pred-1 and pred-2 are arguable beforehand; each distractor is a real misconception (a = 0 at v = 0, 3x, 9x, constant distance) and feedback repairs it using model values.
+- Experiment tables can refute both predictions; values checked: 1, 4, 9 m and 6t - t² = 9 m at 3 s, origin at 6 s.
+- Free-fall fit task: data, figure (legible at 390 px), hints in rising order, mistake values 4.88 and 10.4 match the data; answer 9.77 plausible.
+- Worked example: seven stages, one step each, quadratic root choice explained, reasonableness check present.
+- Checks: concept distractors misconception-based; the graph task has the figure needed; explain criteria observable and match the question.
+- Exit ticket covers sign of a, mass independence and tangent reading.
+- Theory figures follow their paragraphs; slot goals (tangent, quadratic fit, quadratic solving, g experiment) all covered, nothing beyond.
+- Simulation at 390 px: controls and readout usable, labels LaTeX, speed control present.

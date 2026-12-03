@@ -992,7 +992,7 @@
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "Calculate the speed of the sled at the bottom of the slope. How large would the speed be without friction?",
+          "text": "Calculate the speed of the sled at the bottom of the slope. How large would the speed be without friction, and by what percentage does friction reduce the speed?",
           "hints": [
             "What energy does the sled have at the bottom of the slope, and how is the speed obtained from it?",
             "The kinetic energy is $E_\\text{k} = \\tfrac12 mv^2$. Without friction mechanical energy would be conserved: $E_{\\text{p}0} = \\tfrac12 mv_0^2$.",
