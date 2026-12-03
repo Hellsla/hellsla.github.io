@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3abfc7b88b1a237c
+CONTENT-HASH: b48295537ade458b
 
 ## Blocking
 (none)
@@ -8,4 +8,9 @@ CONTENT-HASH: 3abfc7b88b1a237c
 (none)
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti -laatikot): pakettikaappaukset eivät sisällä laatikoita, joten renderöin sivun (build.py → preview/fi-easy/fy6-14.html) Chromiumilla 360 px:llä, avasin kaikki aside.stop-think-vastaukset ja mittasin: 3 laatikkoa, ei leikkautumista, ei vaakavieritystä, ei KaTeX-virheitä; avasin kuvakaappaukset laatikoista (yksiköt, desimaalipilkku {,}, \cdot, kaksoispisteet kunnossa). Sisältö hash-vaihto vain fy6-10 ja fy6-13 (yksi vastauslause muutettu kesken, ulkoasuun vaikuttamaton).
+- Delta (teacher-figure, wording): opened fy6-14-top-390, fy6-14-intro-1280 (new hero picture, beside the learning goals), fy6-14-fig-1-390 (hero), fy6-14-fig-2-390 and fy6-14-fig-row-1280 (new suunnat picture beside its paragraph), fy6-14-stage-tutki-390-3 (Koe 3 and Koe 4, "optional" removed).
+- Pictures are teacher-approved, legible at 390 px, not clipped; labels (U, R, I, anodi, katodi, I = 0) are readable; the current arrows are violet, which is consistent with the existing figure.
+- Layout survived: the figure sits beside its paragraph at 1280 px, no overflow or clipping, Koe 4 renders like the other experiments.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

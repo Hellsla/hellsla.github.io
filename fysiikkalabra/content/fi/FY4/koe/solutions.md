@@ -408,7 +408,7 @@ Siellä missä käyrä on painon viivan yläpuolella, kokonaisvoima osoittaa yl�
 **Periaate:** Opiskelija laskeutuu samaan asentoon, jossa hän irtosi, joten ilmalento on symmetrinen: nousu kestää puolet lentoajasta. Lakipisteestä alas painopiste putoaa levosta ajassa $\tfrac{t}{2}$.
 **Kaava:** vapaassa putoamisessa levosta $s = \tfrac{1}{2}at^2$ ja $a = g$; putoamisaika on $\tfrac{t}{2}$, joten $h = \tfrac{1}{2}g\left(\dfrac{t}{2}\right)^2 = \dfrac{g\,t^2}{8}$
 **Muunnokset:** Yhden kuvan kesto on $\tfrac{1}{30}\,\text{s} \approx 0{,}033\,\text{s}$.
-**Sijoitus:** $h = \dfrac{9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot (0{,}49\,\text{s})^2}{8} \approx 0{,}29\,\text{m}$. Kun lentoaika on yhden kuvan verran pidempi tai lyhyempi, $0{,}52\,\text{s}$ tai $0{,}46\,\text{s}$, saadaan $0{,}34\,\text{m}$ ja $0{,}26\,\text{m}$.
+**Sijoitus:** $h = \dfrac{9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot (0{,}49\,\text{s})^2}{8} \approx 0{,}29\,\text{m}$. Kun lentoaika on yhden kuvan verran pidempi tai lyhyempi, $0{,}523\,\text{s}$ tai $0{,}457\,\text{s}$, saadaan $0{,}34\,\text{m}$ ja $0{,}26\,\text{m}$.
 **Vastaus:** Lentoajan mukaan nousukorkeus on noin $0{,}29\,\text{m}$ ja sen epävarmuus noin $0{,}04\,\text{m}$ eli noin $14\,\%$. Voimalevyn tulos $0{,}31\,\text{m}$ on tällä välillä, joten tulokset sopivat yhteen.
 
 Videon tarkkuutta rajoittaa kuvanopeus: suurempi kuvanopeus pienentäisi epävarmuutta selvästi. Voimalevyn tulokseen vaikuttavat harva mittausväli ja pinta-alan arvio, ja koska kokonaisvoiman impulssi on kahden suuren luvun erotus, $1\,\%$:n virhe pinta-alassa muuttaa nopeutta noin $3\,\%$ ja korkeutta noin $5\,\%$. Kumpaakin voi parantaa: voimalevyllä tiheämmällä mittausvälillä ja videolla suuremmalla kuvanopeudella.

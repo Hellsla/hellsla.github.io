@@ -1,5 +1,5 @@
 """Oikotiet (work queue 33.3): the row of shortcuts at the start of a FY9 unit's page, straight to the part a student came for. A regular review unit
-(its chapter, "Liike kuvaajina" first): "Testaa lähtötasosi" (the unit's Lähtötaso predictions, stage Ennusta), "Kertaa teoria" (Teoria) and "Ratkaise yo-tyylinen tehtävä"
+(its chapter, "Liike kuvaajina" first): "Testaa lähtötasosi" (the unit's Lähtötaso predictions, stage Ennusta), "Kertaa teoria" (Teoria) and "Yo-tehtävä"
 (the unit's first long task, its core task, whose situation is in view at once). The practice exam (fy9-harjoituskoe) uses its own names, taken from its own
 headings: "Kokeen ohjeet", "Osa I", "Osa II", "Osa III" (nothing is written for them). Presentation only: no id, text or answer of a unit changes."""
 import json, re

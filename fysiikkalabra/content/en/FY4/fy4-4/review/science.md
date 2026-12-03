@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5c04f349d4da89af
+CONTENT-HASH: 83e0c8d96f95b38a
 
 ## Blocking
 
 ## Polish
+- `contribution` (inquiry.json line 3) still says the law "is discovered from measurements on a cart", while the theory now says "the simulation's model values". This is not wrong, because the students do measure in the simulation, but the two phrasings could be brought in line.
 
 ## Checked
-- inquiry.json exp-2 `min` 2 -> 3 and pred-2 `reveal.min` 2 -> 3: the sim's mass selector offers exactly three values (0.50, 1.0, 1.5 kg, sim.js:52), so three distinct rows with F = 1.0 N locked are reachable; simState gives `m` and `a`, so the measured keys exist at those values. Expected model values a = 2.0, 1.0, 0.67 m/s^2 show the inverse relation better than two points.
-- The change brings the English version into line with the Finnish inquiry.json, which already has `min` 3 for exp-2 and pred-2.
-- pred-2's correct option and feedback (2.0 m/s^2 at 0.50 kg, 1.0 m/s^2 at 1.0 kg) are unchanged and still agree with a = F/m.
-- lesson.md crane example: only the alignment points of the two aligned blocks moved (`&` before `=`); the equations, order (sigma F = ma, then T - mg = ma, then a symbolically) and numbers are unchanged. Recomputed: mg = 480 kg * 9.81 m/s^2 = 4708.8 N, a = (5200 - 4708.8) N / 480 kg = 1.023, about 1.02 m/s^2.
-- The continuation rows `&= 4708.8 N` and `&\approx 1.02 m/s^2` still read as mg and a, the same as the removed `\phantom` rows.
+batch delta review: in lesson.md, "Measurements with a cart" now reads "The simulation's model values for a cart". This is accurate, because the values come from the ideal model a = ΣF/m, and the two regularities and the slope statement (twice the mass gives a line half as steep) are unchanged and correct. Prediction 3 and Experiment 3 are no longer `optional`. Their physics, options, feedback and setup (F = 2.0 N, m = 1.0 kg, moving right, only the string direction varied) are unchanged and still isolate the direction. The figure fy4-4/valitse-d and its picture were approved by the teacher (carry). Hash at start and end: 83e0c8d96f95b38a.

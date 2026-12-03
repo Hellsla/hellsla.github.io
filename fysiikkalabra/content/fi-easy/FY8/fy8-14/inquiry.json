@@ -9,14 +9,15 @@
   "prior": [
     "Gammasäteilyn intensiteetti puolittuu jokaisessa puoliintumispaksuuden $d_{1/2}$ paksuisessa kerroksessa (luku *Ionisoiva säteily ja elimistö*)",
     "Aktiivisuus pienenee hajoamislain $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$ mukaan (luku *Hajoamislaki ja puoliintumisaika*)",
-    "Efektiivinen annos mitataan sievertteinä. Suojautua voi ajalla, etäisyydellä ja suojalla (luku *Säteilyannos ja säteilyturvallisuus Suomessa*)"
+    "Efektiivinen annos mitataan sievertteinä. Suojautua voi ajalla, etäisyydellä ja suojalla (luku *Säteilyannos ja säteilyturvallisuus Suomessa*)",
+    "Beeta plus -hajoamisessa ytimestä lähtee positroni. Se on elektronin antihiukkanen (luku *Atomiydin ja radioaktiivinen hajoaminen*)"
   ],
   "activities": [
     {
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Sairaalan PET-kuvauksessa potilaaseen ruiskutetaan pieni määrä radioaktiivista sokeria. Tunnin kuluttua potilas makaa renkaan muotoisen laitteen sisällä. Ruudulle piirtyy kuva, jossa syöpäkasvain hehkuu kirkkaana. Laite ei näe kehon sisään. Se havaitsee vain fotoneja, jotka tulevat kehosta ulos. Toisessa huoneessa sama sairaala hoitaa syöpää säteilyllä. Säteily tappaa kasvaimen soluja mutta säästää ympäröivän kudoksen.",
+      "text": "Sairaalan PET-kuvauksessa potilaaseen ruiskutetaan pieni määrä radioaktiivista sokeria. Tunnin kuluttua potilas makaa renkaan muotoisen laitteen sisällä. Ruudulle piirtyy kuva, jossa syöpäkasvain hehkuu kirkkaana. Laite ei näe kehon sisään. Se havaitsee vain fotoneja, jotka tulevat kehosta ulos. Sokerin radioaktiivinen aine lähettää positroneja. Kun positroni kohtaa elektronin, ne tuhoutuvat ja syntyy kaksi fotonia, joiden energia on $511\\,\\text{keV}$ ja jotka lähtevät lähes vastakkaisiin suuntiin. Toisessa huoneessa sama sairaala hoitaa syöpää säteilyllä. Säteily tappaa kasvaimen soluja mutta säästää ympäröivän kudoksen.",
       "question": "Miten kehon ulkopuolinen laite voi päätellä, mistä kohdasta kehon sisältä säteily tuli? Miten säteilyllä voi tuhota kasvaimen niin, ettei terve kudos vahingoitu liikaa?"
     },
     {
@@ -190,7 +191,7 @@
       "model": "Yksi koinsidenssi kertoo, että annihilaatio tapahtui jossain kahden ilmaisimen välisellä janalla, koska fotonit lähtevät vastakkaisiin suuntiin. Malli ei käytä saapumisaikojen eroa. Mallin arvoilla kuvan kirkkain kohta oli $10$ koinsidenssin jälkeen noin $18\\,\\text{cm}$:n päässä kasvaimesta ja $20$ koinsidenssin jälkeen $4{,}0\\,\\text{cm}$:n päässä. Kun koinsidensseja oli $50$, etäisyys oli enää $1{,}4\\,\\text{cm}$, ja kun niitä oli $200$, etäisyys oli $0\\,\\text{cm}$. Suurilla $N$:n arvoilla kasvaimen kautta kulki noin neljäsosa janoista, koska merkkiainetta on koko kehossa. Kun janoja on vähän, satunnaiset leikkauskohdat ovat yhtä kirkkaita kuin kasvain. Vasta kymmenien janojen jälkeen kasvaimen kautta kulkevat janat erottuvat. Pienillä $N$:n arvoilla tulos vaihtelee sattumalta. Hyvä kuva vaatii siis paljon hajoamisia eli riittävän suuren aktiivisuuden. Tämä on optimointia: aktiivisuus valitaan niin suureksi, että kuva vastaa kysymykseen, mutta ei suuremmaksi.",
       "criteria": [
         "Kerron, että yksi koinsidenssi rajaa lähteen kahden ilmaisimen väliselle janalle, ja perustelen sen sillä, että fotonit lähtevät vastakkaisiin suuntiin.",
-        "Kerron mallin arvoilla, että kirkkain kohta osui kasvaimeen vasta, kun koinsidensseja oli kymmeniä. Kerron myös, että pienillä määrillä tulos vaihtelee sattumalta.",
+        "Kerron mallin arvoilla, että kirkkain kohta osui kasvaimeen vasta, kun koinsidensseja oli kymmeniä. Kerron myös, että kuva muuttuu tarkemmaksi koinsidenssien määrän kasvaessa.",
         "Selitän, että vain osa janoista kulkee kasvaimen kautta, koska merkkiainetta on myös muualla kehossa.",
         "Yhdistän tarvittavan koinsidenssien määrän aktiivisuuteen ja potilaan annokseen.",
         "Kutsun simulaation lukuja mallin arvoiksi enkä mittauksiksi."
