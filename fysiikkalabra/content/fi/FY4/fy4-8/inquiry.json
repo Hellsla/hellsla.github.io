@@ -315,10 +315,10 @@
    ],
    "prompt": "Selitä mittaustesi avulla, milloin vaunun mekaaninen energia säilyy ja kuinka paljon se pienenee, kun vastusvoima vaikuttaa. Selitä sitten, miksi tyhjä ja täysi vaunu ovat laakson pohjalla yhtä nopeita, kun vastusvoimaa ei ole.",
    "criteria": [
-    "Vastus kertoo, että ilman vastusvoimaa vaunu nousi lähtökorkeudelle eli mekaaninen energia säilyi.",
-    "Vastus kertoo, että vastusvoiman kanssa mekaaninen energia pieneni tulon $F_\\text{vast}\\,s$ verran, ja käyttää omaa mittausriviä.",
-    "Vastus selittää massan merkityksettömyyden sillä, että sekä potentiaalienergia että liike-energia ovat verrannollisia massaan.",
-    "Vastus kertoo, että hävinnyt mekaaninen energia muuttui sisäenergiaksi eikä kadonnut."
+    "Vastaus kertoo, että ilman vastusvoimaa vaunu nousi lähtökorkeudelle eli mekaaninen energia säilyi.",
+    "Vastaus kertoo, että vastusvoiman kanssa mekaaninen energia pieneni tulon $F_\\text{vast}\\,s$ verran, ja käyttää omaa mittausriviä.",
+    "Vastaus selittää massan merkityksettömyyden sillä, että sekä potentiaalienergia että liike-energia ovat verrannollisia massaan.",
+    "Vastaus kertoo, että hävinnyt mekaaninen energia muuttui sisäenergiaksi eikä kadonnut."
    ],
    "model": "Kokeessa 1 vastusvoimaa ei ollut. Mallin arvoissa nopeus pohjalla oli $14{,}0\\,\\text{m/s}$ sekä $400\\,\\text{kg}$:n että $800\\,\\text{kg}$:n vaunulla, ja vaunu nousi takaisin $10{,}0\\,\\text{m}$:n korkeuteen: mekaaninen energia säilyi. Massa ei vaikuta, koska yhtälön $mgh = \\tfrac{1}{2} mv^2$ molemmat puolet ovat verrannollisia massaan, joten $v = \\sqrt{2gh}$. Kokeessa 2 vastusvoima $200\\,\\text{N}$ vaikutti $45{,}9\\,\\text{m}$:n matkan, ja mekaaninen energia pieneni $9{,}19\\,\\text{kJ}$, mikä on täsmälleen $200\\,\\text{N} \\cdot 45{,}9\\,\\text{m}$. Vaunu nousi vain $7{,}66\\,\\text{m}$:n korkeuteen. Mekaaninen energia pienenee siis vastusvoiman tekemän työn verran, $\\Delta E_\\text{mek} = -F_\\text{vast}\\,s$. Hävinnyt mekaaninen energia muuttui pyörien, kiskojen ja ilman sisäenergiaksi."
   },

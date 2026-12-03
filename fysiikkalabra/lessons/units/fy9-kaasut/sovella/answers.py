@@ -135,25 +135,35 @@ out.update({"fy9-kaasut-s7-a": round(100 * eta7, 2), "fy9-kaasut-s7-b-P2": round
 # gas A (200 K; 50 kPa), (400 K; 100 kPa); gas B (200 K; 30 kPa), (400 K; 60 kPa)
 V8 = 2.0e-3                                              # m^3
 pA8, pB8, T8 = 100.0e3, 60.0e3, 400.0                    # Pa, Pa, K (the points at 400 K)
-nA8 = pA8 * V8 / (R * T8)                                # mol
+nA8 = pA8 * V8 / (R * T8)                                # mol (a check of a)
 nB8 = pB8 * V8 / (R * T8)                                # mol
 ratio8 = pB8 / pA8                                       # n_B / n_A at the same V and T
+kA8 = (100.0 - 50.0) / (400.0 - 200.0)                   # kPa/K, slope of line A
+kB8 = (60.0 - 30.0) / (400.0 - 200.0)                    # kPa/K, slope of line B
+T0A8 = 200.0 - 50.0 / kA8                                # K: p = 0 on line A
+T0B8 = 200.0 - 30.0 / kB8                                # K: p = 0 on line B
+th0_8 = T0A8 - K                                         # deg C
 T8c = -20.0 + K                                          # K
 p8c = pA8 * T8c / T8                                     # Pa: p/T constant (V and n constant)
-p8c_check = nA8 * R * T8c / V8                           # Pa: from pV = nRT
-out.update({"fy9-kaasut-s8-a": round(nA8, 4), "fy9-kaasut-s8-a-200": round(50.0e3 * V8 / (R * 200.0), 4),
-            "fy9-kaasut-s8-b-nB": round(nB8, 4), "fy9-kaasut-s8-b": round(100 * (1 - ratio8), 1),
+p8c_slope = kA8 * T8c                                    # kPa: the same from the slope
+out.update({"fy9-kaasut-s8-a": round(100 * ratio8, 1), "fy9-kaasut-s8-a-nA": round(nA8, 4), "fy9-kaasut-s8-a-nB": round(nB8, 4),
+            "fy9-kaasut-s8-a-200": round(30.0 / 50.0, 2),
+            "fy9-kaasut-s8-b-kA": round(kA8, 2), "fy9-kaasut-s8-b-kB": round(kB8, 2), "fy9-kaasut-s8-b-T0A": round(T0A8, 1),
+            "fy9-kaasut-s8-b-T0B": round(T0B8, 1), "fy9-kaasut-s8-b": round(th0_8, 2),
             "fy9-kaasut-s8-c-T": round(T8c, 2), "fy9-kaasut-s8-c": round(p8c / 1e3, 1),
-            "fy9-kaasut-s8-c-check": round(p8c_check / 1e3, 1)})
+            "fy9-kaasut-s8-c-check": round(p8c_slope, 1)})
 
 # s9 (FY9 B figure task): fy3-11/pv-isobaari, constant pressure 250 kPa, V from 1,0 l to 4,0 l (values read from the graph)
-p9, V9a, V9b, th9 = 250.0e3, 1.0e-3, 4.0e-3, 20.0       # Pa, m^3, m^3, °C (start temperature given in the task)
-W9 = p9 * (V9b - V9a)                                    # J
+p9, V9a, V9b, th9, Q9 = 250.0e3, 1.0e-3, 4.0e-3, 20.0, 2600.0   # Pa, m^3, m^3, deg C (start temperature), J (heat given in a)
+W9 = p9 * (V9b - V9a)                                    # J, the work of the gas W_k
+dU9 = Q9 - W9                                            # J, first law: dU = Q - W_k
 T9a = th9 + K                                            # K
 n9 = p9 * V9a / (R * T9a)                                # mol
 T9b = p9 * V9b / (n9 * R)                                # K
 T9b_check = T9a * V9b / V9a                              # K: Charles's law
-out.update({"fy9-kaasut-s9-a": round(W9, 0), "fy9-kaasut-s9-b-T1": round(T9a, 2), "fy9-kaasut-s9-b": round(n9, 4),
+out.update({"fy9-kaasut-s9-a": round(dU9, 0), "fy9-kaasut-s9-a-W": round(W9, 0), "fy9-kaasut-s9-a-share": round(100 * dU9 / Q9, 0),
+            "fy9-kaasut-s9-a-wrong-sum": round(Q9 + W9, 0),
+            "fy9-kaasut-s9-b-T1": round(T9a, 2), "fy9-kaasut-s9-b": round(n9, 4),
             "fy9-kaasut-s9-c": round(T9b, 1), "fy9-kaasut-s9-c-check": round(T9b_check, 1),
             "fy9-kaasut-s9-c-th": round(T9b - K, 1), "fy9-kaasut-s9-c-dT": round(T9b - T9a, 1)})
 

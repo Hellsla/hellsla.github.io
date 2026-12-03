@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 52b2f576c5d9dea2
+CONTENT-HASH: c060a083accc6da4
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi/FY1/fy1-1/exercises/solutions.md:56 — the Kaava step $N = D/d$ is the only changed one that does not start from the lesson's ratio $k = d_\text{suurempi}/d_\text{pienempi}$ (as L1-02, L1-03 now do) — begin with $N = \dfrac{d_\text{suurempi}}{d_\text{pienempi}} = \dfrac{D}{d}$.
+- none
 
 ## Checked
-- I checked every changed Kaava step on disk, in its aligned form: L1-01, L1-02, L1-03, L1-04, L1-05, L1-07, L1-08, L1-09, L2-01–L2-05, L3-01, L3-02. Each starts from a basic equation ($s = ct$, $s = Nh$, $V \propto d^3$, the scale ratio $r_\text{malli}/r = d_\text{malli}/d_\text{M}$, the exponent difference), solves for the asked quantity, and ends on the form the Sijoitus uses.
-- I recomputed the numbers myself: 2,5·10⁴; 9,33; 930 thousand; 4,23 a; 23,5 million; 1,31 million; 118 m; 34,6 cm; 1,19·10⁹; 142,46 AU. All agree with the solutions. No number, answer or tolerance changed.
-- The paragraph splits in L1-06, L3-02, L3-03 and L3-04 keep every sentence. The conditions (air resistance small, the 10 min duration exact, the Earth–Sun versus Earth–Voyager distances) are all still there.
-- The L3-05 feedback change is spacing only.
-- The hash was 52b2f576c5d9dea2 at the start and at the end.
+- The only change is solutions.md:182 in L2-07. The old text said "half of the smallest scale division, here about 0,25 mm". With the ruler's 1 mm division that half would be 0,5 mm, so the sentence contradicted itself. The new text takes half of the 0,5 mm reading resolution and gets 0,25 mm. That matches the task text in exercises.json ("puolen millimetrin tarkkuudella"), the Annettu line (solutions.md:172) and the comment in answers.py.
+- Guardrail on reading a scale: the sentence keeps the guardrail's frame ("yksinkertaisessa tilanteessa", "esimerkiksi"). The next paragraph still says that other error sources make the total uncertainty larger. Half the 0,5 mm reading step is a fair level-C version of the "half the smallest division" rule.
+- I recomputed: 0,5 mm / 2 = 0,25 mm; 0,25 mm / 300 = 8,3·10⁻⁴ mm ≈ 0,001 mm per sheet (right). The least-squares line through the origin gives 0,1019 mm per sheet, so h(300) ≈ 30,56 mm ≈ 30,6 mm, and 30,6 mm / 300 = 0,102 mm. This agrees with answers.py and with the solution. The answer and the tolerance did not change.
+- The hash was c060a083accc6da4 at the start and at the end.

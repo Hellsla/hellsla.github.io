@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: cdd4d85f8949dd84
+CONTENT-HASH: 283aa8848aeb4d73
 
 ## Blocking
 
-
 ## Polish
-- Pysähdy: kysymys "pohjoisnapa vai eteläpää" ja vastaus "pohjoisnapa … eteläpää" käyttävät yhä kahta eri sanaa; käytä samaa sanaparia (pohjoisnapa/etelänapa).
 
 ## Checked
-batch delta review: fy7-3 round 2: käämin oikean käden sääntö nyt kokonaan (sormet virran suuntaan, peukalo kentän suuntaan); myötäpäivään päästä P katsottuna kenttä sisällä poispäin P:stä, joten P on etelänapa — oikein. Scope: only the pysahdy blocks (teacher 2026-11-20).
+batch delta review: prediction feedback (the nearby turns give most of the field at the centre; 2,46 → 1,25 mT as n halves 1000 → 500 1/m, physically right for a long coil), the μ0 hint (B = μ0 (N/l) I, slope A = μ0 N/l against I), the reworded Sovella prompt (sensor nulling instead of an electron beam; same data, recomputed I = Bl/(μ0 N) = 0,265 A → 0,27 A, two significant figures from 50 μT); teacher-approved figures not judged.

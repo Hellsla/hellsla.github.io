@@ -325,7 +325,7 @@
           "feedback": "Taso $0\\,\\text{dB}$ ei tarkoita nollaintensiteettiä. Koska $\\lg 1 = 0$, taso on $0\\,\\text{dB}$, kun $I = I_0 = 1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$. Vielä heikommilla äänillä taso on negatiivinen."
         },
         {
-          "text": "Intensiteetti on kuulokynnyksen suuruinen, noin $1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$, eli juuri ja juuri kuultava.",
+          "text": "Intensiteetti on kuulokynnyksen suuruinen, noin $1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$, eli juuri ja juuri kuultava, kun taajuus on noin $1000\\,\\text{Hz}$.",
           "correct": true,
           "feedback": "Oikein. Kuulokynnys $I_0$ on intensiteettitason vertailuarvo, ja $\\tfrac{I}{I_0} = 1$ antaa tason $0\\,\\text{dB}$. Se on heikoin ääni, jonka normaalikuuloinen ihminen erottaa noin $1000\\,\\text{Hz}$:n taajuudella."
         },

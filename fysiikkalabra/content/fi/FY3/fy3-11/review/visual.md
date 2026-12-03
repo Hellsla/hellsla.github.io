@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 510f01b807962dbd
+CONTENT-HASH: 49dbef33123b18fa
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 — the Lämmitä/Alusta buttons sit tight against the canvas bottom edge; a little space above them would help (shared sim-embed layout).
-- [Minor] sim-390/1280 — the readout shows $\Delta V = \mathbf{0{,}001}\,\text{l}$ in bold; consider the same weight as the other values (sim canvas, not blocking).
-- [Minor] lesson.md Pysähdy (kaasun työ) — carried over from the earlier report: write $W = p\,\Delta V = 100\,000\,\text{Pa} \cdot 0{,}010\,\text{m}^3 = 1{,}0\,\text{kJ}$ (symbolic, substitution, result).
+- [Minor] lesson.md Ydinajatus, "Kokemus osoittaa" — the changed sentence reads well; for clarity the parenthesis could say "(lämpötilat kelvineinä)" right after "lämpötilaero" is not needed, optional only.
+- [Minor] lesson.md Pysähdy (kaasun työ) — carried over: model solution order symbolic → substitution → result could be shown as $W = p\,\Delta V = 100\,000\,\text{Pa} \cdot 0{,}010\,\text{m}^3 = 1{,}0\,\text{kJ}$.
 
 ## Checked
-- contact-1; sim-390, sim-1280 (the removed colour note: Q and $\Delta U + p\Delta V$ labels are coloured on the canvas, so nothing essential is lost; layout intact, no clipping).
-- fig-1 (power plant, same as hero), fig-2 (piston work), fig-3 (heat engine), fig-4 (heat pump) at 390: legible, labels LaTeX, arrow widths and colours consistent, nothing clipped.
-- Figure webps (hero, engine, pump, piston) judged through the page captures; teacher-approved, unchanged in look.
+- Delta: one sentence in Ydinajatus changed (lämpötilaero suhteessa kuuman lähteen lämpötilaan, lämpötilat kelvineinä) beside the heat-engine figure.
+- theory-1280-1 (changed paragraph in context, figure beside text, layout intact), fig-row-1280, fig-3-390 (heat-engine figure unchanged, legible, LaTeX labels, nothing clipped).
+- Deterministic layout checks at 360/390/768/1280 are green in the packet.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: e749bb3a8e234fac
+CONTENT-HASH: 6f06a00f3e849f28
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md "A change produces a voltage" — the paragraph is now about 170 words (guide: about 120, lint warns over 130) after the added flux sentences — split before "The change can come about in many ways" or before "In the hub dynamo…".
+- [Minor] lesson.md Formula section — units are now set as $(\text{T})$ and $(\text{m}^2)$ but the rod paragraph still has plain "(m/s)" and "(m)" beside $(\text{T})$ — set them all alike, e.g. $(\text{m/s})$.
 
 ## Checked
-- Delta round 5 (changed: five approved figure pictures, the rod task's solution in inquiry.json, lesson.md figure markup).
-- fig-1-390 (hero/dynamo cyclist), fig-2-390 (Faraday), fig-3-390 (flux), fig-5-390 (rod): clean, legible, no clipping; labels in LaTeX, colours consistent (v blue, F red, B green, E brown), figure 5 shows the + and - ends and the l dimension.
-- top-1280 (opening with hero beside the goals): layout intact.
-- open-tarkista-1280-2 and -3: the rod task with hints and the opened solution; the aligned substitution rows, Answer box and Reasonableness chains render cleanly with upright units and thin spaces.
+- Delta round 1 (changed: flux wording, $|q|$ in the rod derivation, unit brackets in maths, summary bullet, inquiry.json texts).
+- theory-1280-1 and theory-1280-3: the changed paragraphs, the flux formula row and the rod derivation. $|q|vB$ and $|q|E = |q|vB$ render cleanly, equation and figure are placed correctly, nothing clipped.
+- fig-3-390 (flux, unchanged): legible, labels in LaTeX.
+- The inquiry.json changes are text only (one choice, the rod solution with $|q|$). The aligned rows were judged in the previous round and only symbols changed.
 - Hash identical at start and end.
 
 ## Scores

@@ -201,9 +201,12 @@
    "type": "theory",
    "sections": [
     "Koe",
+    "Tyypit",
     "Ydinajatus",
+    "Sanallinen",
     "Tehtavasanat",
     "Kuvaajat",
+    "Aineisto",
     "Virheet",
     "Kertaa"
    ]
