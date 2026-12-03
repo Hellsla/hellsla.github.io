@@ -151,7 +151,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$N \\approx 1.4 \\cdot 10^{12}$ and $m \\approx 0.33\\,\\text{ng}$"
+              "detail": "$N \\approx 1.44 \\cdot 10^{12}$ and $m \\approx 0.327\\,\\text{ng}$, three significant figures like the half-life"
             }
           ]
         }
@@ -254,7 +254,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$v \\approx 7.1 \\cdot 10^{3}\\,\\text{km/s}$ and $d \\approx 100\\,\\text{Mpc}$, two significant figures like the Hubble constant"
+              "detail": "$v \\approx 7080\\,\\text{km/s}$, three significant figures like the difference of the wavelengths $15.5\\,\\text{nm}$, and $d \\approx 1.0 \\cdot 10^{2}\\,\\text{Mpc}$, two significant figures like the Hubble constant"
             }
           ]
         },
@@ -429,7 +429,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$h \\approx 6.6 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$; results $6.4$–$6.8 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ are accepted; $\\text{C} \\cdot \\text{V}\\,\\text{s} = \\text{J}\\,\\text{s}$."
+              "detail": "$h \\approx 6.61 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, three significant figures because the voltages are read to about a hundredth of a volt; results $6.4$–$6.8 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ are accepted; $\\text{C} \\cdot \\text{V}\\,\\text{s} = \\text{J}\\,\\text{s}$."
             },
             {
               "key": "reasonableness",
@@ -794,7 +794,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$\\eta \\approx 37\\,\\%$ and $1.3 \\cdot 10^{20}$ fissions per second"
+              "detail": "$\\eta \\approx 37.2\\,\\%$ and $1.34 \\cdot 10^{20}$ fissions per second, three significant figures like the powers"
             }
           ]
         },
@@ -841,7 +841,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$m \\approx 1.7 \\cdot 10^{3}\\,\\text{kg}$ and $\\Delta m \\approx 1.5\\,\\text{kg}$"
+              "detail": "$m \\approx 1650\\,\\text{kg}$ and $\\Delta m \\approx 1.51\\,\\text{kg}$, three significant figures like the powers"
             }
           ]
         },
@@ -1114,7 +1114,7 @@
         "fy1-4"
       ],
       "figure": "fy8-13/vaimennus",
-      "text": "A concrete wall separates a corridor of an isotope laboratory from a room with a gamma radiation source. The figure shows the dose rate $\\dot{H}$ of gamma radiation on the corridor side as a function of the thickness $d$ of the wall. The dose rate decreases exponentially: $\\dot{H} = \\dot{H}_0\\,e^{-\\mu d}$. Here $\\dot{H}_0$ is the dose rate without the wall and $\\mu$ is the attenuation coefficient of concrete.\n\n- the thickness of the wall is $18\\,\\text{cm}$\n- a person stays in the corridor behind the wall $1.5\\,\\text{h}$ per working day, and there are $220$ working days a year\n- the person is not a radiation worker, so their annual dose may be at most $1.0\\,\\text{mSv}$\n- the dose rate is constant, and other radiation sources are not taken into account",
+      "text": "A concrete wall separates a corridor of an isotope laboratory from a room with a gamma radiation source. The figure shows the dose rate $\\dot{H}$ of gamma radiation on the corridor side as a function of the thickness $d$ of the wall. The dose rate decreases exponentially as the wall gets thicker. Let $\\dot{H}_0$ be the dose rate without the wall and $\\mu$ the attenuation coefficient of concrete.\n\n- the thickness of the wall is $18\\,\\text{cm}$\n- a person stays in the corridor behind the wall $1.5\\,\\text{h}$ per working day, and there are $220$ working days a year\n- the person is not a radiation worker, so their annual dose may be at most $1.0\\,\\text{mSv}$\n- the dose rate is constant, and other radiation sources are not taken into account",
       "parts": [
         {
           "id": "a",
@@ -1272,7 +1272,7 @@
         "fy1-2"
       ],
       "figure": "fy8-16/hubble-t",
-      "text": "An astronomer has measured the recession velocity $v$ and the distance $d$ of nine galaxies. The figure shows the data points and a fitted line through the origin. According to Hubble's law $v = H_0\\,d$, where $H_0$ is the Hubble constant.\n\n- $1\\,\\text{Mpc} = 3.086 \\cdot 10^{19}\\,\\text{km}$ and $1\\,\\text{a} = 3.156 \\cdot 10^{7}\\,\\text{s}$\n- the astronomer observes a new galaxy that recedes from us at the velocity $8400\\,\\text{km/s}$",
+      "text": "An astronomer has measured the recession velocity $v$ and the distance $d$ of nine galaxies. The figure shows the data points and a fitted line through the origin. The Hubble constant $H_0$ describes the connection between the recession velocity of galaxies and their distance.\n\n- $1\\,\\text{Mpc} = 3.086 \\cdot 10^{19}\\,\\text{km}$ and $1\\,\\text{a} = 3.156 \\cdot 10^{7}\\,\\text{s}$\n- the astronomer observes a new galaxy that recedes from us at the velocity $8400\\,\\text{km/s}$",
       "parts": [
         {
           "id": "a",
@@ -1336,7 +1336,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$d \\approx 120\\,\\text{Mpc}$, two significant figures like the velocity."
+              "detail": "$d \\approx 120\\,\\text{Mpc}$, two significant figures because the Hubble constant is given to two figures."
             }
           ]
         },
