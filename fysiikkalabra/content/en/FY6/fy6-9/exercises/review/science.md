@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 11a5edfc26a94f6a
-SCOPE: delta wording from 750761aac39f869c base a2442fe
+CONTENT-HASH: 5aead1b0a6495138
 
 ## Blocking
 - none
 
 ## Polish
-- content/en/FY6/fy6-9/exercises/solutions.md (internal-energy task, Formula) — $U = R_\text{s} I$ reuses $U$, the terminal voltage in this chapter — write $U_\text{s} = R_\text{s} I$, as in fi.
+- content/en/FY6/fy6-9/exercises/solutions.md (internal-energy task, Formula) — $U = R_\text{s} I$ reuses $U$, the terminal voltage in this chapter — write $U_\text{s} = R_\text{s} I$, as in fi (carried from the previous report).
 
 ## Checked
-- Hash 11a5edfc26a94f6a at start and end. The diff changes only the first row of five voltage-law Formula blocks, $\Sigma U = 0$ to $\sum \Delta V = 0$, matching the lesson's Kirchhoff notation (signed potential changes) and the Finnish version; no $\Sigma U = 0$ is left.
-- The signed rows that follow, $U_\text{ch} - RI - R_\text{s}I - E = 0$ and $U_\text{ch} - R_\text{tot}I - E = 0$, have the right signs for charging; the rearrangements to $I$, $R_\text{s}$, $R_\text{tot}$ and $I_k$ are unchanged and correct.
-- Recomputed the touched answers: 5.0 A, 0.20 Ω, 33.3 %, 0.40 Ω, 7.125 h; they agree with answers.py.
+- Hash 5aead1b0a6495138 at start and end (`--exercises --lang en`).
+- The diff changes only the `unit` of the car-battery vs. scooter-battery task from the Finnish "kertaa" to "times"; a dimensionless ratio, so the English unit word is right and the answer and tolerance are unchanged.
+- Recomputed the answer: usable car-battery energy $12\,\text{V} \cdot 30\,\text{Ah} = 360\,\text{Wh}$, scooter $36\,\text{V} \cdot 7.8\,\text{Ah} = 280.8\,\text{Wh}$, ratio $1.282$; it matches the answer 1.28, and the tolerance 0.02 fits two-significant-figure data (7.8 Ah).
+- No other "kertaa" unit is left in the English exercises.json.
