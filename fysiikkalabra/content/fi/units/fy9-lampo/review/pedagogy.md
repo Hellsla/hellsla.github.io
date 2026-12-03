@@ -1,19 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: e0d799d2c32fa286
+CONTENT-HASH: 3267887ee9b98670
 
 ## Blocking
-None.
+Ei estäviä löydöksiä.
 
 ## Polish
-- s1: the ice master's claim is stated in the task text. A student can argue with it before calculating, which is good. The final hint in part c nearly spells out the comparison (shares and times). Keep it as a last hint only.
-- s3d: the "which result is more reliable" demand is clear, but the source note says the data were built from a model with noise. The rubric should accept any well-argued reason (the single point ignores P_h; the graph averages the scatter).
-- s6b and s7a-c: the steps are close to routine. Both are tied to the interpreting parts (s6c, s7d), so the independence demand holds.
-- Variety: s4 has three word parts and no calculation. That suits the course, since the other seven tasks carry the calculations.
+- s6 b: putoamiskiihtyvyyttä $g = 9{,}81\,\text{m/s}^2$ ei anneta tehtävätekstissä, vain mallivastauksessa. Kokeessa arvo on taulukossa, joten ei estä, mutta se voisi olla tekstissä tai vihjeessä 3.
+- s8 c: kolmannen kriteerin loppu ("jos se olisi pienempi, kaiken veden pitäisi jäätyä, mutta vesi ehtii lämmittää jään ... ja nestemäistä vettä jää jäljelle") on sekava. Yksinkertaisempi muotoilu: lämpötila ei voi olla alle 0 °C, koska vesi on vielä nestettä, eikä yli 0 °C, koska jäätä on vielä.
+- s3: oletus vakiona pysyvästä häviötehosta on vain lähdehuomautuksessa ja vihjeissä. Se on tarkoituksellinen (opiskelija päättelee sen c-kohdassa), mutta d-kohdan perustelu "vesi on aina 100 °C:ssa" toimii vasta c:n jälkeen, mikä on tehtävän järjestyksessä hyvä.
+- s6 d: mallivastaus nojaa moottorin jäähdytykseen. Kriteeri hyväksyy vain tämän, joten kannattaa mainita hyväksyttäväksi myös "polttoaineen syötön katkeaminen / pumppaushäviöt" tai pitää kriteeri väljänä.
+- s1 c on `word`, mutta vihje 3 vaatii laskemaan osuudet. Tämä sopii, kunhan pisteytys (1 p laskuille) pysyy.
 
 ## Checked
-- Round-4 change: s5 now gives the mug's start temperature (21,0 °C) and the final temperature 14,3 °C. The solution's claim holds. The mug cools, so it gives energy to the ice. Leaving it out makes the group's result too small, and it cannot explain a result that is too large. Part b's argument (333 against 334 kJ/kg, the 38 kJ/kg gap equal to the ice warming) is consistent with the data.
-- Eight authentic or realistic situations (rink, soapstone fireplace, evaporation data, lake, lab report, brakes, heating curve, mixing ice and water). No heading or prompt names the formula. Parts rise from calculation to interpretation.
-- s5a requires finding the group's hidden assumption, and s6c and s6d require interpreting results. s1c, s4c and s5b ask the student to evaluate a claim, a good transfer demand.
-- Rubrics: points are tied to observable steps. Shared keys are used with specific detail. No points go to irrelevant things. Solutions follow a given/asked/principle/formula/substitution/answer/reasonableness order and state common mistakes that are real (forgetting the melt-water warming gives about 431 kJ/kg, using the wrong c for ice, "a more accurate thermometer" with no named error source).
-- Workload is suitable for a 75-minute review unit with eight tasks in the unit's own time frame. Hints go from a question to the formula to unit conversions in three steps.
-- The deterministic checks passed (practice.py check: OK).
+Hash luettu ennen työtä: 3267887ee9b98670 (täsmää). Kaikki Sovella-tehtävät s1–s8 lasketty uudelleen annetuista lähtötiedoista, ja kaikki vastaukset, virheelliset arvot, vihjeet, kriteerit ja mallivastaukset täsmäävät:
+- s1: 54 000 kg, 21,9 GJ, 17,4 h, osuudet 82/16/2 %, ajat 2,7 h ja 14 h.
+- s2: 81,6 K, 1,67 kW, 35,8 %.
+- s3: aineisto, r = 2,26 MJ/kg ja P_h ≈ 70 W; yhden mittauksen 2,54 MJ/kg ja ero 13 %.
+- s5 a ja b: 370,8 kJ/kg ja 333 kJ/kg; mukin suunnan perustelu pitää (muki 21 °C, loppu 14,3 °C).
+- s6: 31,5 K, 133,7 K, 40,2 %.
+- s7: kuvaaja fy3-6/heating-line antaa pisteet (0 s; 20 °C) ja (180 s; 60 °C); 0,22 K/s, 900 J/(kg·K), 360 s.
+- s8: 53,9 kJ, 20,1 kJ, jäätä jäljellä 0,101 kg ja lämpötila 0 °C.
+
+Kaikki tarvittavat lähtötiedot ovat tehtävätekstissä tai tehtävään kuuluvassa kuvassa (aineiden c, s ja r, massat, lämpötilat, tehot). Poikkeus on pieni: s6:n g. Vihjeet etenevät kysymyksestä kaavaan ja yksikkömuunnoksiin eivätkä paljasta vastausta ennen toimintaa. Pisteytys vastaa kysyttyä (kriteerit ovat havaittavia, ei pisteitä epäolennaisesta). Tehtävissä on vaihtelua: laskut, kuvaajan sovitus, kokeen arviointi, väitteen arviointi ja selitys. Uusi s8 täydentää lopputilan päättelyn (riittääkö energia, jäännöksenä jää) ja noudattaa kerran s5:n a–b-periaatetta, jäädyttämättä vettä. Revisioidut s3 a, s5 b/c ja s6 b ovat yhdenmukaisia tekstin, vihjeiden ja ratkaisujen kanssa. Työmäärä (8 tehtävää, joista osa on kotitehtäviä) sopii kertaustuntiin.

@@ -1,17 +1,31 @@
-VERDICT: PASS
-CONTENT-HASH: a8be852d63722896
+VERDICT: FAIL
+CONTENT-HASH: 9678d2ee3998814b
 
 ## Blocking
-None.
+- **s2 task text (tasks.json), A, definition and internal consistency:** "Varaava takka varastoi lämpöä kiveen ja antaa sitä huoneeseen" says the stone stores heat. The unit's key concept says "Kappaleessa ei ole lämpöä, vaan sisäenergiaa", and the guardrails say the same. The s2 solution's own Yleisiä virheitä marks "kivi sisältää lämpöä" as a mistake ("Kivi varastoi sisäenergiaa"). A student who copies the task's wording into d would lose marks for it. Fix: "varastoi energiaa kiveen ja luovuttaa sitä lämpönä huoneeseen pitkään". "Kivimassa luovuttaa lämpöä" can stay as it is.
 
 ## Polish
-- s6 d (tasks.json criterion and solution): engine braking is described as "moottorin kitka" only. In a petrol engine with the throttle closed, most of the braking comes from pumping losses (the engine works the air through a nearly closed throttle), and part of the energy leaves with that air. Something like "moottorin kitka ja ilman pumppaaminen moottorin läpi" would be more accurate. The energy argument and the conclusion are right as written (C).
-- inquiry `aineisto` mistake value 129.6: 20 000 J : (0,60 kg · 257 K) = 129.7. This is harmless within any mistake tolerance.
+- s2: a Järkevyys says the surface "tuntuu kuumalta", while the d model answer and criterion say "Takan pinta on vain vähän lämmin". Something like "selvästi viileämpi kuin kamiinan pinta" would make them agree.
+- s5 c: the rubric credits only the three listed improvements, and Hyväksytään myös covers only a. Accept any other justified improvement as well, for example a larger ice mass to cut the relative error, reading the lowest temperature reached, or stirring.
+- s6 d (repeated from the last report): engine braking comes mostly from pumping losses, not only from "moottorin kitka" (C).
+- inquiry aineisto mistake 129.6 should be 129.7 (harmless).
 
 ## Checked
-- Recomputed every number in one script from the task text with my own formulas, and compared them with answers.py and the stated answers. All agree: s1 21.88 GJ, 17.37 h, 82/16/2 %, 2.7 h and 14 h; s2 81.6 K, 1.667 kW, 35.8 %, 33 kg; s3 least-squares k = 0.1326 g/W, r = 2.26 MJ/kg, P_h = 69 W, read-off line 2.256 and 69.9, single run 2.54 (+12–13 %); s5 370.8 and 333.0 kJ/kg; s6 31.5 K, 133.7 K, 40.2 %, 240 s, 7.5 kW and 3 kW; s7 0.222 K/s, 900, 360 s and 358 s; s8 53.88 kJ, 20.11 kJ, 0.1011 kg. In the inquiry: amme, juhlajäät, masto, katko and kouru, and every listed mistake value; lt-5 8.4 kJ, 33.4 kJ and 25 g; aineisto 2083, 4.17 kJ/(kg·K) and 333 kJ/kg; tarkistus-3 17 kJ ≈ 80 K of water.
-- The s5 change: the mug, at 21.0 °C at the start and 14.3 °C at the end, gives energy to the ice. Leaving it out makes s too small, so it cannot explain a result that is too large. This is correct, and the solution, the b conclusion criterion, Yleisiä virheitä and teacher.md now say the same thing. The 1 kJ/kg left over would need C ≈ 7 J/K, which fits "muutama J/K" for a styrofoam mug.
-- Rubric points add up in every part (s3 = 20, as teacher.md says). Every criterion asks only what its part gives and asks. The significant-figure reasons are sound, including the exact 24 h span.
-- Theory: the conditions are stated for Q = cmΔT (no change of state), for a constant-temperature change of state (constant pressure), for ΔU = Q + W (sign convention; no change in kinetic or potential energy), for the expansion formulas (≲100 K; water's 4 °C anomaly) and for P = UAΔT (steady temperatures). Lämpö, sisäenergia and lämpötila are kept apart throughout. "Lämmöksi" does not appear. The kayra heating-curve figure is to scale: 21, 355 and 774 kJ match the axes.
-- Predictions: exactly one correct option in each, every distractor is wrong, and each feedback gives the right physics.
-- Scope is FY3 heat with FY2 and FY4 energy. Nothing comes from a later course.
+- I recomputed every answer in one script from the task data with my own formulas, and every one agrees with answers.py and the stated answers:
+  - s1: 21.88 GJ, 17.37 h, 82/16/2 %, 2.7 h and 14.3 h, about 6100 kWh.
+  - s2: 81.6 K, 1.667 kW, 35.8 %, 33 kg.
+  - s3: least-squares r = 2.263 MJ/kg and P_h = 68.9 W; read off the line, 2.256 MJ/kg and 69.9 W. The accepted slope range 0.128–0.138 g/W gives 2.17–2.34 MJ/kg and 50–90 W, so the ranges are consistent. The single run gives 2.54 MJ/kg (+12.7 %).
+  - s5: 370.8 and 333.0 kJ/kg.
+  - s6: 31.5 K, 133.7 K (g = 9,81 m/s²), 40.2 %.
+  - s7: 0.222 K/s, 900 J/(kg·K), 360 s.
+  - s8: 53.88 kJ, 20.11 kJ, 0.0489 kg melted and 0.1011 kg left (33 % against 37 %).
+- Revised parts:
+  - s3 a: the extended line and axes from zero are consistent with c.
+  - s5 b: the mug argument is right. The mug cools from 21.0 to 14.3 °C and gives energy to the ice, so leaving it out lowers s.
+  - s5 c: the criteria match the model answer.
+  - s6 b: mgh = Fs + Q_jarrut at constant speed is the right energy principle.
+- New s8: the lopputila logic covers the boundary cases correctly (0 °C with ice left). Every criterion asks only what the task gives. Points add up: a 4, b 3, c 4, d 5.
+- Rubric sums: s1 15, s2 15, s3 20, s4 15, s5 15, s6 15, s7 14, s8 16.
+- Significant figures and "vähintään" rounding are right in every part.
+- No "lämmöksi" anywhere.
+- Scope is FY3 heat with FY1, FY2 and FY4 energy. Nothing comes from a later course.

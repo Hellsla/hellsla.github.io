@@ -1,23 +1,35 @@
 VERDICT: PASS
-CONTENT-HASH: e0d799d2c32fa286
+CONTENT-HASH: 3267887ee9b98670
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- unit.md, Lämpötasapaino: "Jos ei riitä, jäätä jää jäljelle ja lämpötila on tasan 0 °C" does not hold when very cold ice freezes all of the water. The next sentence names that case but does not give its result. Suggest adding "…tai kaiken veden, jolloin lopputila on alle 0 °C". This is unchanged from round 2.
-- s6 b Järkevyys: "noin 150 °C:seen" assumes a starting temperature of about 20 °C that the text never states. This is unchanged.
-- s6 d: engine braking is put down to "moottorin kitka" alone. Pumping and compression work should be named too, with a matching Hyväksytään myös line. This is unchanged.
-- Notation: lt-6 and masto write ΔL and L₀, but the unit text writes Δl and l₀. This is unchanged.
+- s8 b, Periaate: "Jos jäätä on jäljellä, vesi ei voi jäähtyä alle 0 °C:n, joten luovutettava energia on enintään c m ΔT" leaves out one case. The rule holds only if no water freezes, and unit.md itself says very cold ice can freeze water. Here it holds because Q1 = 3,78 kJ < 20,1 kJ. Suggest adding "eikä vettä jäädy". Not a wrong answer, because c-kohta argues the point later.
+- s6 c: the question says "siirtyi ilmaan", but the rubric and the solution also accept conduction through the hub and wheel, which is not to air. Suggest "siirtyi levyistä pois (ympäristöön)".
+- s6 b, Järkevyys: "kuumenisivat noin 150 °C:seen" assumes a starting temperature of about 20 °C, which is not given. Suggest saying so.
+- s6 d: engine braking is put down to engine friction alone. In a petrol engine with the throttle closed, much of the effect is pumping losses (work done on the intake and exhaust gases), and part of the energy leaves with the exhaust. Suggest "moottorin kitka ja kaasunvaihtotyö". The conclusion does not change.
+- s3 c/d: "kiehuva vesi on aina 100 °C:ssa" should add "normaalipaineessa".
 
 ## Checked
-- Full review, every file in the packet. The previous hash is not in git history.
-- s5, the new mug temperature (21,0 °C). The physics is correct. The mug ends at 14,3 °C, so whatever its path, it gives net energy to the ice. Leaving it out makes the computed s too small, not too large, so the mug cannot explain the group's 371 kJ/kg. The solution b, criterion 4 of b and Yleisiä virheitä all say this. They agree with teacher.md's extra question: about 7,5 J/K of mug would close the remaining 1 kJ/kg. A 4 J/K mug gives 333,6 kJ/kg, so "muutama J/K" holds.
-- One script recomputes every answer from the task text with my own formulas and prints it beside answers.py. All of them agree.
-  - Tasks: s1 21,88 GJ and 17,37 h; s2 81,6 K, 1,667 kW and 35,8 %; s3 2,256 MJ/kg, 69,9 W and 2,542 MJ/kg (the least-squares line passes 4,1 g and 136,7 g at the read points); s5 370,8 and 333,0 kJ/kg; s6 31,5 K, 133,7 K and 40,2 %; s7 0,222 K/s, 900 J/(kg·K) and 360 s; s8 53,88 kJ, 20,11 kJ and 0,1011 kg.
-  - Inquiry: aineisto 2083, amme 13,79, juhlajaat 2,027, masto 180 mm, katko 0,886 K, tarkistus-2 3,88 kg, lt-5 8,4 kJ and 25 g, tarkistus-3 80 K.
-  - Every listed mistake value was recomputed too.
-- Figure data: fy3-7/melting-curve (catalog: (0; −16), (20; 0), (220; 0), (300; 31,9)) gives c = 2083 and s ≈ 333 kJ/kg, and the water part ≈ 4,2 kJ/(kg·K). fy3-6/heating-line (0 s; 20 °C) to (180 s; 60 °C) matches s7. The kayra polyline is to scale: 21, 355 and 774 kJ, and −10 and 100 °C.
-- Choice keys: exactly one option is correct in lt-1 to lt-6, virhe-sulaminen, kaide, kansi, jaalasi and tarkistus-1, and every distractor's feedback is correct. The boundary cases follow the guardrails (≥ 0 °C when the energy is enough). No "lämmöksi" anywhere; heat is always energy in transfer.
-- The rubric points add up in s1 to s8. Every criterion asks only what its part asks and its solution shows.
-- The unit hash was e0d799d2c32fa286 at the start and at the end of the review.
+- Content hash 3267887ee9b98670 at the start and at the end.
+- One script recomputed every number of s1–s8 from the task text with my own formulas, side by side with the output of answers.py. Everything agrees:
+  - s1: 21,88 GJ; 17,37 h; shares 82/16/2 %; 2,7 h and 14 h.
+  - s2: 81,6 K; 1,667 kW; 35,8 %; 33 kg of wood.
+  - s3: least-squares fit k = 0,1326 g/W, r = 2,26 MJ/kg, P_h = 69 W. The two read line points (100; 4,0) and (1100; 137,0) match the line to within 0,3 g. Results from them: 2,256 MJ/kg and 69,9 W. The accepted ranges 0,128–0,138 g/W, 2,2–2,3 MJ/kg and 50–90 W are consistent. The single-run result 2,54 MJ/kg is 12,5–13 % too high.
+  - s4: 3,06 MJ per cm of ice per m².
+  - s5: 370,8 and 333,0 kJ/kg; 1890 J is 8,8 % of the energy the water gives.
+  - s6: 31,5 K; 133,7 K; 40,2 %; 7,5 kW into the discs and 3,0 kW out.
+  - s7: 0,222 K/s; 900 J/(kg·K); 360 s (358 s with the table value).
+  - s8: 53,88 kJ; 20,11 kJ; 0,1011 kg left. The listed wrong answers 0,0602 and 0,0898 kg are right. The shares 33 % and 37 % and their explanation are right.
+- s5 b, the cup argument: the cup goes from 21,0 to 14,3 °C, so it gives energy to the ice. Leaving it out makes s too small, so the argument is correct.
+- s8 c: the 0 °C reasoning (Qv > Q1, Qv < Qa) is correct, and the reason given for ruling out total freezing is correct.
+- Rubric points add up in every part (s3 = 20). Every criterion asks only what its part asks.
+- Significant figures and rounding reasons are right.
+- Scope stays within FY2–FY4.
+- g = 9,81 m/s². "lämmöksi" is never used for an energy conversion.
+- unit.md and inquiry.json:
+  - The kayra figure is to scale (21, 355 and 774 kJ; −10 and 100 °C).
+  - Every inquiry numeric answer and mistake value was recomputed (amme, juhlajaat, masto, katko, tarkistus-2, aineisto).
+  - Every inquiry choice has exactly one correct option.
+- Not verified: the values of figure fy3-6/heating-line, (0 s; 20 °C) and (180 s; 60 °C), were taken from the packet. No capture was listed.
