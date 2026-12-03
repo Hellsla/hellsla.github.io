@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c768525a69b2d6df
+CONTENT-HASH: 09de08280b31d094
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Round 2 delta (sign fix `r = -ΔT/Δt` in two Kaava blocks). Opened fy1-8-open-exercises-L3-1280-7 (six-row Kaava with the fix) and L2-1280-7 (a plain aligned block).
-- Rows align at the relation sign, the leading minus before the fraction reads clearly, nothing clipped or overflowing; Muunnokset, Sijoitus, Vastaus and Järkevyys survived.
+- delta (exercises.json and solutions.md): opened open-exercises-L2-1280-4 and -5 (L2-05 text, the two-balls-ramp figure and table, and the solution with the new fairness sentence). The new wording is fluent, the figure matches "koossa ja materiaalissa", and the formulas are aligned and legible. L3-03 changed only "mittaustoisto" to "mittauskerta", a one-word fix that leaves the layout intact.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

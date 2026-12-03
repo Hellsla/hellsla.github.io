@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 302aa15b7ea1ea87
+CONTENT-HASH: 6a31457270b02d57
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] steps figure (selita-390-2) — the right-hand descriptions inside the cards are small on a phone (about 9–10 px) though legible; enlarge or drop to one line of larger type.
-- [Minor] fy9-koe-s2-graph — still not shown in any capture I opened (labels are LaTeX, point labels 20 px under the 24 px minimum); show it once in an opened solution capture.
-- [Minor] Hint 3 of the "Parallel connection" task (contact-6 #36, #79) — the formula is followed by a bare ": remember to take the reciprocal at the end." that wraps to its own line starting with a colon; write the remark as a sentence under the formula without the colon.
-- [Minor] "Exam details" box (#53) — point values "20 p", "15 p", "120 p" are plain text while "6 h" is LaTeX; make the points consistent ($20\,\text{p}$).
-- [Minor] graph (selita-1280-2/3) — at 1280 px the figure floats to the right of text with a gap below it; acceptable, optional tightening.
+- [Minor] Command-word table (selita-1280-5/-6) — the Word column breaks short words mid-word ("calcu-late", "esti-mate", "com-pare", "dis-cuss") even at 1280 px — hard to scan — shared table component: a minimum width for the first column or no hyphenation of words under about 12 letters.
+- [Minor] Graph `graph` — data and fit end at 6 s, the axis runs to 7 s, and "invented example values" is only in the aria-label — add a short visible "example data" note.
+- [Minor] "A straight line is fitting when the points lie near a line" — "fitting" reads oddly — "suitable" / "appropriate".
+- [Minor] Answer A in "Why a bare number is not enough" has no units on purpose; a reader may take it as a slip — optionally flag it in the text.
+- [Minor] sovella/solutions.md figure `fy9-koe-s2-graph` sits only in a closed solution and was not captured; check it when the exercise set is reviewed.
+- [Minor] pie figure — FY5 (#a5d8ff) and FY7 (#a9d1f0) are almost the same pale blue; they are not adjacent and each slice is labelled, so colour is never the carrier, but a slightly different tint would help — optional.
+- [Minor] note under the pie — the bold lead sentence looks like a heading at 390 px just above the next ### heading — acceptable, the wording is approved.
 
 ## Checked
-- contact-1, -3, -5, -6, -7 (top, opening, Ennusta, Tutki, Teoria, examples, diagnostic tasks, solutions, self-assessment, teacher view, 1280 overviews).
-- intro-390, selita-390-2, selita-390-3, selita-1280-2, selita-1280-3 at readable size: hero illustration, seven-step figure, formula blocks, command-word table, graph (axes with units, points distinct from the fitted line, dashed Δt and Δx), lists.
-- Round 4 delta: tarkista-390-1 and -2 (check-1 "Command word", the lengthened option wraps to six lines in its card, no clipping, no overflow, layout intact); the rest carried over from round 3.
-- Notation, aligned solution rows, checkboxes and answer buttons read cleanly at 390 and 1280 px; no clipping or overflow seen.
-
-## Scores
-illustrations 4 · typography 4 · Finnish (English text) 4 · accessibility 4
+- Opened en-jalkeen-390.png and en-jalkeen-1280.png (docs/audits/44-6/); also fi, en, fi-easy at both widths compared with each other.
+- Pie: eight slices clockwise, labels "FY n p %" in LaTeX on leader lines, left/right columns, no overlap among FY8/FY1/FY2 (pushed 32 units apart), nothing clipped, leader lines clear of slices, muted grey lines readable, dark outlines give slice contrast, transparent background (sits on the white figure card like neighbours).
+- Figure code read (figures.py pie, SVG in unit.md): thin space in `\,\%`, labels via fig-tex foreignObject, aria-label matches the facts, percents 3·6·15·16·17·14·15·16 match the data.
+- Heading, intro paragraph (about 40 words) and note read; language of the block judged for en; no mistranslation or inconsistency found. Preview build not rendered; relied on the six captures.
