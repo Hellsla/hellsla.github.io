@@ -240,7 +240,7 @@ Hetkellä $2{,}0\,\text{h}$ se antaa $800\,\text{kBq} \cdot e^{-1} \approx 294\,
 
 **Sijoitus:** b) Alussa $R_0 = 283$ ja kohdassa $t = 320\,\text{s}$ on $R = 64$. Suhde on $\tfrac{283}{64} = 4{,}42$. Se on hieman yli kaksi puoliintumisaikaa ($2^2 = 4$), ja $64$ on noin $23\,\%$ luvusta $283$. Siis $T_{1/2} = \dfrac{320\,\text{s} \cdot 0{,}69315}{\ln 4{,}42} = \dfrac{221{,}8\,\text{s}}{1{,}4865} = 149{,}2\,\text{s}$
 
-**Vastaus:** $149\,\text{s}$ eli noin $150\,\text{s}$. Kahden pisteen arvion tarkkuus on noin $\pm 8\,\%$. Mitatun pulssimäärän $72$ vaihtelu on noin $\sqrt{72} \approx 8{,}5$ eli suhteessa nettomäärään $\tfrac{8{,}5}{64} \approx 13\,\%$. Puoliintumisaikaan se vaikuttaa jaettuna luvulla $\ln 4{,}42 \approx 1{,}5$.
+**Vastaus:** $149\,\text{s}$ eli noin $150\,\text{s}$. Kahden pisteen arvion tarkkuus on noin $\pm 9\,\%$. Mitatun pulssimäärän $72$ vaihtelu on noin $\sqrt{72} \approx 8{,}5$ eli suhteessa nettomäärään $\tfrac{8{,}5}{64} \approx 13\,\%$. Puoliintumisaikaan se vaikuttaa jaettuna luvulla $\ln 4{,}42 \approx 1{,}5$.
 
 **Järkevyys:** Alkuarvon puolikas on $\tfrac{283}{2} = 141{,}5$. Taulukossa nettopulssimäärä on $170$ hetkellä $120\,\text{s}$ ja $135$ hetkellä $160\,\text{s}$. Puolittuminen tapahtuu siis noin $150\,\text{s}$:n kohdalla. Se sopii tulokseen. Pisteet eivät ole tarkalleen käyrällä, koska pulssimäärät vaihtelevat satunnaisesti.
 
