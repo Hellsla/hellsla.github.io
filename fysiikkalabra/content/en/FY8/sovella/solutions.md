@@ -393,6 +393,7 @@ Far from the source the radiation is still very weak, so distance is a good mean
 - The background is not subtracted, or the $112$ pulses of the background are subtracted as such, even though they were counted in five minutes.
 - In part a the points are joined into a broken line or a line through the origin is forced through all the points.
 - In part b $d$ is read from the intercept on the vertical axis.
+- In part b $d$ is read from two neighbouring data points or from two points of the line close to each other: $d$ is then unreliable (for example the points $r = 5.0\,\text{cm}$ and $6.0\,\text{cm}$ give $d \approx 2.3\,\text{cm}$). Read the points from the fitted line at the ends of the range.
 - In part c the nearest point is named the most uncertain, because its number of pulses is the greatest.
 - In part d it is concluded that the radiation ends at some distance.
 

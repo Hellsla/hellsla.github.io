@@ -109,6 +109,38 @@ def main():
                 r = subprocess.run([sys.executable, str(HERE / "check_layout.py"), "fy8-2", "--width", str(width), "--dir", str(side)], capture_output=True, text=True)
                 if label == "as built": expect(f"the Avaa isoksi icon passes the layout check at {width} px", "bigbtn" not in r.stdout, r.stdout + r.stderr)
                 else: expect(f"the Avaa isoksi icon over the task text fails the layout check at {width} px", r.returncode == 1 and "bigbtn" in r.stdout, r.stdout + r.stderr)
+        # the self-assessment levels are one row on a phone (work queue 40.4): in two columns (the old grid) "sarow" fails the page at 390 px
+        old = css.replace("grid-template-columns:repeat(5,minmax(0,1fr));gap:4px", "grid-template-columns:repeat(2,minmax(0,1fr));gap:4px")
+        expect("the old self-assessment grid is found in site.css", old != css)
+        for label, text in (("old css", old), ("as built", css)):
+            (side / "site.css").write_text(text)
+            r = subprocess.run([sys.executable, str(HERE / "check_layout.py"), "fy8-2", "--width", "390", "--dir", str(side)], capture_output=True, text=True)
+            if label == "as built": expect("the self-assessment row passes the layout check at 390 px", "sarow" not in r.stdout, r.stdout + r.stderr)
+            else: expect("the self-assessment levels in two rows fail the layout check at 390 px", r.returncode == 1 and "sarow" in r.stdout, r.stdout + r.stderr)
+        # Näin opiskelet (teacher 2026-12-02, work queue 35): the groups of tips "When you are stuck" and "If you use AI" are cards with
+        # space above, a heading a level above and larger than their items, closed on a phone. As built the page passes in fi and en
+        # at 390 and 1280 px; with the group rules cut from site.css, or without the script that closes the groups on a phone, "study" fails
+        grp = re.sub(r"\.study-group\{.*?\.study-group \.study-tips>li:nth-last-child\(-n\+1\)\{[^}]*\}\n", "", css, flags=re.S)
+        expect("the group rules are found in site.css", grp != css and ".study-group{" in css and ".study-group{" not in grp)
+        study = tmp / "study"; study.mkdir()
+        for f in SITE.iterdir():
+            if f.suffix != ".html" and f.name not in ("site.css", "en", "fi-easy") and not f.name.startswith("."): (study / f.name).symlink_to(f)
+        (study / "en").mkdir()   # the English page links ../site.css
+        for lang in ("", "en/"):
+            src = SITE / (lang + "nain-opiskelet.html")
+            if not src.is_file(): sys.exit(f"{src} is needed for the study page tests")
+            html = src.read_text()
+            nojs = re.sub(r"<script>\(function\(\)\{if\(!window\.matchMedia.*?</script>", "", html, flags=re.S)
+            expect("the script that closes the groups is found in the study page", nojs != html and "<details class=\"study-group\"" in html)
+            for width in (390, 1280):
+                for label, css_, page_ in (("as built", css, html), ("without the group rules", grp, html), ("without the closing script", css, nojs)):
+                    (study / "site.css").write_text(css_); (study / (lang + "nain-opiskelet.html")).write_text(page_)
+                    r = subprocess.run([sys.executable, str(HERE / "check_layout.py"), "nain-opiskelet", "--width", str(width), "--dir", str(study / lang.rstrip("/"))], capture_output=True, text=True)
+                    out = r.stdout + r.stderr
+                    where = f"{lang or 'fi/'}nain-opiskelet at {width} px {label}"
+                    if label == "as built": expect(f"the study page passes the layout check: {where}", r.returncode == 0 and not re.search(r"^\s+study\s", out, re.M), out)
+                    elif label == "without the closing script" and width == 1280: expect(f"open groups on a wide window are fine: {where}", "open on a phone" not in out, out)
+                    else: expect(f"the study page fails the layout check: {where}", r.returncode == 1 and re.search(r"^\s+study\s", out, re.M), out)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     print(f"\n{len(failures)} FAILED: " + ", ".join(failures) if failures else "\nall check_layout tests passed")

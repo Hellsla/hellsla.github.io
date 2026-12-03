@@ -22,11 +22,17 @@ kWh = 3.6e6
 out["fy2-k3-a"] = round(need / ep * kWh / Hp, 0)
 out["fy2-k3-b"] = round(need / eo * kWh / Ho, 0)
 out["k3-fuel-energy"] = (round(need / ep), round(need / eo))
+ef_p, ef_o = 112.0, 74.0                    # g CO2 / MJ (IPCC defaults)
+out["fy2-k3-c-pellet"] = round(need / ep * 3.6 * ef_p / 1000, 0)   # kg CO2 per year
+out["fy2-k3-c-oil"] = round(need / eo * 3.6 * ef_o / 1000, 0)
 # fy2-k4: solar panels
 M4 = [40, 150, 420, 680, 870, 880, 860, 700, 440, 210, 60, 15]   # kWh per month
 out["fy2-k4-b-E"] = sum(M4); out["fy2-k4-b-share"] = round(100 * sum(M4) / 15000, 1)
 out["fy2-k4-c-P"] = round(sum(M4) / 8760, 2); out["fy2-k4-c-f"] = round(100 * sum(M4) / 8760 / 6.0, 1)
 out["k4-winter"] = sum(M4[i] for i in (0, 1, 10, 11))
+dx4 = 20                                    # kWh, reading uncertainty of each month
+out["k4-e-diff-jun-jul"] = (M4[5] - M4[6], 2 * dx4)   # difference vs worst-case uncertainty of a difference
+out["k4-e-diff-jun-sep"] = (M4[5] - M4[8], 2 * dx4)
 # fy2-k5: data centre
 P5, rec, home = 20.0, 0.70, 15000.0
 E5 = P5 * 8760 / 1000                        # GWh

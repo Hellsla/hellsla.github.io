@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3abf4d8724bef942
-SCOPE: delta numbers from c66dc1298fe0e516 base 3076572c597d
+CONTENT-HASH: 742c0b0431692fe6
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 8-22 Kaava (fy2-8-open-exercises-L3-1280-3.png) — the ratio chain has $\dfrac{E/q_\text{b}}{E/q_\text{a}}$, a slash inside a fraction, which reads small — optional: $\dfrac{E : q_\text{b}}{E : q_\text{a}}$ or cancel the fraction in words.
+- [Minor] 8-20 task text: the quoted view name still has straight quotes ("Tänään") — use typographic quotes.
 
 ## Checked
-- fy2-8-open-exercises-L3-1280-1.png (8-21 Kaava with display blocks), -3.png (8-22 ratio chain, Muunnokset, Sijoitus), -4.png (8-23 long Kaava split into display fractions). KaTeX intact, units upright, nothing clipped or overflowing, display blocks inside the card.
+- Delta (8-20 solution, Conclusion c): fy2-8-open-exercises-L2-1280-11, -12 and -13 opened; the new sentence on life-cycle emission reads fluently, maths, units and answer blocks intact, nothing clipped); the exercise set has no shots folder of its own, so the lesson's current captures of the same page were used.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
