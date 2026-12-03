@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: f4b7d6175c40087d
+CONTENT-HASH: 0ba2a10bd5c39ac9
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim-390 — the label "Lähteen jännite U = 9,0 V" sits right against the canvas's lower edge — add a little top margin to the first control row (shared component).
-- [Minor] sim-1280 — the voltmeter's red and grey leads curve across the circuit (the red one over B–C, the grey one under E–D) and look untidy beside the 390 px layout, where they run round the outside — route the leads along the outside at 1280 px too. They are readable as they are.
+- [Minor] Yleinen virhekäsitys — the second mistake no longer gives the numbers, only "haaran oikea jännite on pienempi". It is correct and clear. The text, the figure and the worked example give the numbers elsewhere, so nothing is needed.
 
 ## Checked
-- Delta (sim.js: the note line "Sininen: potentiaali…" removed; the five webp pictures and two figures are teacher-approved, so I only checked their layout).
-- Opened sim-390, sim-1280 (canvas, graph, controls, readout, closed boxes), top-390 (hero), fig-2-390 (junction-q), fig-3-390 (circuit-q).
-- With the note gone, the colour key (blue = potential, violet = current) is no longer on the canvas. The V labels are blue and the current arrows violet, and the lesson text and the closed boxes explain them. Not blocking.
-- No clipping or overflow is visible, the LaTeX labels render, and the units are upright with a thin space.
+- Delta (lesson.md wording): the "silmukka" paragraph, the second-law explanation with the added "virtaa vastaan ΔV = +RI", the misconception box and the summary line. I judged these in the captures, with the surrounding page.
+- Opened theory-1280-1 (Ydinajatus with the junction and circuit figures) and theory-1280-3 (Kirchhoffin lait: the changed formula line, the potential graph and the closed boxes).
+- Opened fig-5-390 (the circuit with its V labels).
+- The new formula line "ΔV = −RI … ΔV = +RI" renders in KaTeX with correct operator spacing, and no source or red text shows. The units are upright with a thin space.
+- No clipping or overflow, and the figures sit beside their paragraphs. The layout survived the change.
+- The misconception box is closed in the captures, so I judged its changed text from the source. No figure or picture changed.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4
