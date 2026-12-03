@@ -1,8 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5c8ddd646927cde8
+CONTENT-HASH: a85342dc6fae097f
 ## Blocking
 (none)
 ## Polish
-- The wrong option "1000 m" feedback is good; consider noting that a millimetre is 1000 times smaller than a metre to link to the lesson's "how many times larger" idea.
+(none)
 ## Checked
-batch delta review: the optional review choice now asks "How many metres is 1 mm?", which fits the lesson's scale theme and the powers of ten. Each distractor is a real misconception (inverted ratio, cm, extra zero) and its feedback repairs it. The answer 0.001 m matches answers.py, the correct feedback is not shown before the student acts, and the units are in LaTeX.
+- Delta review: one correct-option feedback in inquiry.json lost the sentence "each next structure is several orders of magnitude larger than the previous one" and keeps "from the orbit of Neptune to the Milky Way is eight orders of magnitude".
+- The change removes a vague generalisation, so it is an improvement: the general claim was loose, since steps in the nesting differ a lot in size.
+- The feedback still names the evidence (the table) and still explains the nesting, so it repairs the misconception.
+- The feedback appears only after the student commits, so nothing is disclosed early. No numbers or symbols changed.
+- The hash at the end is the same as at the start.

@@ -595,3 +595,26 @@ Koordinaattori kysyi chatissa: "fy1-3 (FY1:n kolmas otos, #1004 ja #1005): tekij
 
 Opettajan vastaus sanatarkasti: "sallin neljännen kierroksen.".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 202, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 16.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi chatissa kaksi avointa asiaa: "1. 0h PR 2: siirretäänkö generoidut tiedostot CI:n tehtäväksi heti (a) vai myöhemmin (b)? Suositan a:ta. 2. #1058 (FY9, lämpö): saako tehdä 7. katselmointikierroksen? Siinä korjataan vain yhden rivin asettelu 390 px:n leveydellä."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 203 | työjono 0h PR 2 | Generoidut tiedostot CI:n tehtäväksi | Vaihtoehto a: tehdään nyt, jaettuna muutoksena yksin ja ensimmäisenä yhdistettävänä (sääntö 3). |
+| 204 | #1058 (fy9-lampo) | Sovella s8, Sijoitus-rivi 390 px, ja katselmointikierrokset | Seitsemäs katselmointikierros vain tämän rivin asettelukorjaukselle (ei tekstimuutoksia). |
+
+Opettajan vastaus sanatarkasti: "a ja joo".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 203–204, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 16.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa #1067:n (44.7 PR 4) jälkeen-kuvat yksiköistä fy9-moderni (9 tilannekuvaa) ja fy9-sailymislait (8 tilannekuvaa) ja kysyi: "Hyväksytkö kuvat? Jos hyväksyt, lisätäänkö heikkenemiskuvaan tuleva säde I₀?" (ehdotus: levyyn tuleva paksumpi nuoli I₀; kuvassa oli vain merkintä I₀). Lisäyksen jälkeen koordinaattori näytti muutetun heikkenemiskuvan chatissa.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 205 | #1067 (head b1776d63) | fy9-moderni, fy9-sailymislait: tilannekuvat "mistä tunnistan lain?" -kaavioon | Kuvat sellaisinaan; fy9-modernin heikkenemiskuvaan lisätty levyyn tuleva säde I₀ (ehdotettu muoto). en ja fi-easy samat kuvat, aria-tekstit A1:n mukaan. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 205, docs/hyvaksynnat.md`. Myöhempi muutos kuviin (muu kuin main-merge) tarvitsee uuden hyväksynnän.

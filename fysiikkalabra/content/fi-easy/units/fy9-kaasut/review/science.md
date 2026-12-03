@@ -1,7 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0ad61480ae1b2f96
-
-Delta review (work queue 11c): only the new `hints` in `sovella/tasks.json` (fi-easy), diff against origin/main. Task texts, answers, rubrics and solutions are unchanged and were reviewed in full before.
+CONTENT-HASH: 123879023b4243ab
 
 ## Blocking
 
@@ -9,16 +7,19 @@ None.
 
 ## Polish
 
-1. s1 b, hint 3 (fi-easy, the same in fi): "Muunna tilavuus kuutiometreiksi ja paine pascaleiksi" names only one route, but the rubric's units_precision also accepts $\text{kPa} \cdot \textsf{l} = \text{J}$. This is optional. A possible replacement: "Muunna tilavuus kuutiometreiksi ja paine pascaleiksi. Voit myös käyttää sitä, että $1\,\text{kPa} \cdot 1\,\textsf{l} = 1\,\text{J}$. …" (rest unchanged).
-
-## Shared issues
-
-None.
+1. inquiry `pallo`, Vastaus (carried over, unchanged): the reason given for two significant figures does not hold up. ±1 K in $T_1$ changes $\Delta m$ by only about 1,5 %. The two figures really come from $V = 2800\,\text{m}^3$ and $p = 100\,\text{kPa}$. The answer and the tolerance are right. The fi text says the same.
+2. s8 b, rubric `calculation` detail: the shortened form $T_0 = 200\,\text{K} - 200\,\text{K}$ no longer shows where the second 200 K comes from. This is acceptable, because the `equation` criterion just above it gives $T_0 = T_1 - p_1/k$ and the solution shows the step $p_1/k = 200\,\text{K}$. Not an error.
 
 ## Checked
 
-- 27 parts (s1–s9), each with three hints. Every relation agrees with its part's rubric and model solution, using the same symbols and conventions: $\Delta p\,A = mg$ (s1 a); $W = mgh = \Delta p\,\Delta V$ and the remainder going to pushing back the outside air (s1 b); $p_1V_\text{s} = p_2V_\text{s} + p_\text{c}\,\Delta V$ with absolute pressures (s1 c); $n = pV/(RT)$, $m = nM$, $P_0 = Hm/t$, $P_\text{s} = \eta_\text{s}P_0$ and $\eta_\text{kok}$ (s2); $V = V_0 + k\theta$, $\theta_0 = -V_0/k$, $k = nR/p$ and a systematic offset that changes $V_0$ but not $k$ (s3); $W = Q_1 - Q_2$, $P_1 = P_W + P_2$ and the heat pump's energy balance (s4); $\Delta n = \Delta p\,V/(RT)$, $M = \Delta m/\Delta n$ and $\Delta m = \tfrac{MV}{RT}\Delta p$ (s5); $F_\text{p} - mg = ma$, $N = F_\text{p}$, $F_{\mu0} \le \mu_0 N$ with the limiting case and the safety factor (s6); $P_2 = P_1 - P_\text{s}$, $Q_2 = P_2t$, $\Delta T = P_2t/(c\rho V)$, the upper-bound assumption and the second-law argument (s7); $p/T$ constant and the ratio method (s8); $W = p\,\Delta V$, $V/T$ constant and $Q = \Delta U + W$ (s9).
-- Numbers the hints state, checked by script: $104\,\text{kPa} = 104\,000\,\text{Pa}$, $298{,}15\,\text{K}$, $0{,}0160\,\text{kg/mol}$, $3600\,\text{s}$, $1\,\text{ml} = 10^{-6}\,\text{m}^3$, $(-20 + 273{,}15)\,\text{K}$, $\pm 0{,}3\,\text{ml}$ and $75\,\%$. The answers recomputed from the hints' route: 562 kPa, 650 kPa, 34,9 kg, 1,64 mmol, 18,7 kPa, 63,3 kPa and 1173 K. All match.
-- No hint states a part's final answer. The s9 c "moninkertaiseksi" check leaves the calculation to the student.
-- Number formatting: all LaTeX, with a decimal comma.
-- Hint by hint, fi-easy has the same physics as fi. Only the sentences are split, and no condition is dropped.
+- Delta since my last PASS (19e907d9a132dd24, commit 166be0d2a2): only commit 339950e174 changes the fi-easy unit, and it touches only `sovella/solutions.md` (s8 b, s9) and `sovella/tasks.json` (the s8 b rubric detail). No other file in the unit or in `lessons/units/fy9-kaasut` changed.
+- s8 b, solution: the row $T_0 = 200\,\text{K} - \dfrac{50\,\text{kPa}}{0{,}25\,\text{kPa/K}}$ is now two rows, $p_1/k = 200\,\text{K}$ and then $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$. This follows the stated formula $T_0 = T_1 - p_1/k$ in order. In the Vastaus, gas B is $k = 0{,}15\,\text{kPa/K}$, so $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$. I recomputed it: $30/0{,}15 = 200$ ✓. Then $\theta_0 = -273{,}15\,{}^\circ\text{C}$, which matches the task's answer value −273,15 (tolerance 0,03).
+- s8 b, rubric: the `calculation` detail is the same result (0 K, −273 °C). The rubric is still complete together with `graph_read` ($k$) and `equation` ($T_0 = T_1 - p_1/k$). The points are unchanged.
+- s9 a: the $W_\text{k}$ row is now split. $250\,000\,\text{Pa} \cdot 3{,}0 \cdot 10^{-3}\,\text{m}^3 = 750\,\text{J}$ and $\Delta U = 2600 - 750 = 1850\,\text{J}$, recomputed ✓.
+- Equal to fi: the fi commit makes the same three changes (the same LaTeX rows and the same rubric detail). The only wording difference is "silloin" in fi-easy where fi has "jolloin", which is a language choice. The physics, the numbers and the points are identical.
+- Everything else is unchanged from my round-2 full review, which recomputed all the answers.
+- The hash is the same at the start and the end (123879023b4243ab).
+
+## Scores
+
+Definitions 5 · Models and conditions 5 · Causality 5 · Quantitative 5 · Simplifications 5 · Consistency 5 · Assessment 5
