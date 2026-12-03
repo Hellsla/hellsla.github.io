@@ -1,7 +1,5 @@
 VERDICT: DONE
 
-Round 2 fixes (Blocking plus listed Polish).
-- exercises.json: $15\,\text{Wh}$ (L2-02) and $365\,\text{vrk}$ (L3-01) as maths.
-- solutions.md: $365\,\text{vrk}$ (L2-04 check, L3-01 given), $100\,\text{km}$ (L3-03 check); L1-05 aside rounded to $\approx 1{,}1 \cdot 10^{7}\,\text{J}$ (two figures); L2-01 conversion written $1\,\text{min} = 1\,\text{h} : 60$.
-- answers.py unchanged (no number changed).
-Checked: lint_lesson.py fy2-3 0 errors; check_solutions.py fy2-3 0 missing.
+- exercises.json (fi, en, fi-easy): L2-09 moved to level 3 and renamed fy2-3-L3-06 (lint requires id to match level); Oomi 0,25 and Vattenfall 0,50 snt/kWh added to the task text; sentence on self-assessing parts a), c), d) against the model answer.
+- solutions.md (all languages): section renamed and moved after L3-05; d) "lämpöenergiaksi, joka karkaa ympäristöön" (en: thermal energy); L1-04 microwave -> small heater; L3-04 hydro plant "kymmeniä megawatteja (enintään noin 200 MW)".
+- answers.py: key renamed to fy2-3-L3-06 (value unchanged).
