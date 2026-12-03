@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7fd2046853f3baf4
+CONTENT-HASH: c0d328d3677b6aa2
 
 ## Blocking
 (none)
@@ -8,8 +8,10 @@ CONTENT-HASH: 7fd2046853f3baf4
 (none)
 
 ## Checked
-- Delta only: prefix "Esimerkkiaineisto: " removed, first letter capitalised. Opened inquiry step title (Tutki, optional box "Kuulan nopeus kuvista"): fy1-6-stage-tutki-390-2/-3, fy1-6-lab-1280; text reads naturally, layout (cards, tables, formulas, answer fields) intact, no clipping or overflow.
-- Source diff read for the changed tasks; no numbers, units or formulas changed.
+- Delta: lesson.md ilmanvastuksen sanamuoto (Ydinajatus, Pysähdy ja mieti, Yleinen virhekäsitys, Tiivistelmä) ja inquiry.json (malli: nostevoima, kriteeri, mallivastaus).
+- Avattu fy1-6-theory-1280-1 (kappale ja Pysähdy ja mieti kuvan 4 vieressä): asettelu ehjä, kuvat paikallaan, ei leikkautumista.
+- Avattu fy1-6-open-exercises-1280-4 (ratkaisut auki): asettelu ehjä. Kuvat eivät muuttuneet.
+- Suure on LaTeXissa, sanasto (ilmanvastus, putoamiskiihtyvyys) johdonmukainen; "samankokoisista kappaleista kevyttä enemmän" ja "suuri pinta ja pieni massa" sujuvaa suomea.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
