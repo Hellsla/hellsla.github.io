@@ -45,7 +45,7 @@ $500\,\text{kJ} - 120\,\text{kJ} = 380\,\text{kJ}$ turns into thermal energy. Th
 ```
 
 ### Joule
-The symbol of energy is $E$ and its unit is the joule, whose symbol is J. One joule is a small amount of energy: it is roughly what is needed to lift an apple of about $0.1\,\text{kg}$ by one metre. In this chapter you learn the size of the joule through examples.
+The symbol of energy is $E$ and its unit is the joule, whose symbol is J. One joule is a small amount of energy: it is roughly what is needed to lift an apple of about $0.1\,\text{kg}$ by one metre.
 
 <figure class="unit-photo"><img src="pics/fy2/artemis-i-launch.webp" alt="A rocket lifts off from its launch pad at night above a bright flame and a huge cloud of smoke."><figcaption>Launch of the Artemis I rocket in Florida in November 2022. The chemical energy of the fuel turns into the rocket's kinetic energy, thermal energy, light and sound.</figcaption></figure>
 

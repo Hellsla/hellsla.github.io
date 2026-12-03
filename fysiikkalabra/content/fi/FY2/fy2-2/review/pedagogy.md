@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0ab3b882243e0419
+CONTENT-HASH: da3734c72ae89336
 ## Blocking
 
 ## Polish
-- Tulos-vaiheen loppu "ja pyöristetään tulokseen $340\,\text{kJ}$" on kömpelö, koska erotus $450-110$ on jo tasan $340$; riittäisi "joten erotus ilmoitetaan kymmenen kilojoulen tarkkuudella."
-- Mallivastauksen "toiseen muotoon, ja jokaisessa vaiheessa osa päätyy lämpöenergiaksi" on selkeä ja täsmällinen, mutta toistaa "vaiheessa"; voisi yhdistää yhdeksi lauseeksi.
+- Aiempi huomio (akku-vaihtoehdon palaute: "pienenee yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa ...") on edelleen voimassa, mutta ei estä hyväksyntää.
+
 ## Checked
-batch delta review: "lähes kaikki" korjaa liioittelun ja sopii tehtävän ja mallivastauksen kanssa; "lämpöenergiaksi" yhtenäistää termin kuvatekstissä; Tulos-vaiheen tarkkuusperustelu (epätarkin tieto, vähennyslasku) on oikea ja opettavampi kuin aiempi.
+- Delta: pysähdy-kysymys "Kuinka moninkertainen tankin energia on ruoan energiaan verrattuna?" on kieliopillisesti sujuvampi kuin "Moninkertainenko ...".
+- Muutos ei vaikuta lukuihin, ratkaisuun (1600 MJ : 10 MJ = 160), vaiheistukseen, tavoitteisiin eikä kuviin.
+- Kysymys ei paljasta vastausta ennen kuin opiskelija on yrittänyt.
