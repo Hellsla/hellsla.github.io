@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 43c25fc0f0996ddb
+CONTENT-HASH: 727ccaa1d6c516da
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] exercise cards 3-18, 3-19 (shared component) — the expand icon at the top right still overlaps the last word of a long first line ("Kello", "viivaimella."); give the task text a right margin for the icon in the shared card CSS (carried).
+- [Minor] exercise cards (shared component) — the expand icon at the top right can still touch the last word of a long first line (carried); give the task text a right margin for the icon in the shared card CSS.
 
 ## Checked
-- delta round 2: exercises.json and solutions.md (L2-08 feedback and model answer: "vaihteluväli" replaces "hajonta"; L3-01 Vastaus sentence and tolerance).
-- fy1-3-open-exercises-L2-1280-9.png: L2-08 Mallivastaus has the new range sentence set in running text with inline formulas. Units are upright with a thin space, the decimal comma is used, and nothing is clipped.
-- fy1-3-open-exercises-L3-1280-1.png and -2.png: 3-18 Kaava rows aligned, Sijoitus chains, the Vastaus box with the new sentence ("$-2\,\%$ kelpaa myös"), the Järkevyys block with the `:` division. All fluent, no overflow.
-- The tolerance change is not visible on the page.
+- delta round 4: exercises.json (3-18 tolerance, not visible on the page) and solutions.md (3-18 Vastaus).
+- fy1-3-open-exercises-L3-1280-1.png and -2.png (fi-easy review/shots, current for this hash): 3-18 Vastaus box now "-2 %", the new Vastaus sentence ("yksi merkitsevä numero ... Kaksi numeroa, -1,7 %, kelpaa myös"), Järkevyys block, and the start of 3-19 for layout. Units upright with thin space, decimal comma, "-" as a proper minus, no clipping or overflow.
+- The shown Sijoitus chain keeps -1,714 % and the answer -2 % reads consistently with the justification.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4
