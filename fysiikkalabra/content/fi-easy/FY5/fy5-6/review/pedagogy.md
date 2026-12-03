@@ -1,21 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5260da62c1bb9f81
+CONTENT-HASH: 55d6c94192585420
 
 ## Blocking
 None.
 
 ## Polish
-- Block 1 (gravity stops) and block 3 (Halley) re-ask what the paragraph just before states outright (straight along the tangent; Halley's orbit is "not circular at all"). They test recall, not reasoning; block 3 is saved by the table (the 60-fold ratio is the student's own step).
-- Block 2 is a one-step check (2πr = vT); a student may wonder whether r is needed. The answer addresses this. Fine.
-- Selkeä suomi: sentences are shorter than in the Finnish version, no new difficult terms (tangentti already explained in the lesson).
+- lesson.md:35 — "Jos nopeus on pienempi" has no "hieman" while the next case has; the contrast "paljon liian pieni" follows, so it reads fine. Optional: "hieman pienempi" for symmetry.
 
 ## Checked
-- Scope: only the three new pysahdy blocks (round 1, scope note 2026-11-20).
-- Physics: 3.0 km/s x 14 400 s = 4.32e7 m = 43 000 km (two figures right); 5250/88 = 59.7, about 60; the tangent answer matches the lesson.
-- Each is answerable from the paragraph just read; none gives away the opening question, predictions or later exercises (Ennuste 3 on weightlessness is untouched; block 1 does not preview the cannon experiments).
-- Placement: after the orbit paragraph, after the T paragraph, after the table and figure; between ideas, not in the middle of a derivation.
-- Rendering at 360 px (Playwright, opened answers): label, question and answer inside one 328 px card, formulas unclipped, page scrollWidth 360, no overflow.
-- Language: clear, correct terms, units as LaTeX.
-
-## Vanhan sisällön löydökset
-None found in the blocks' surroundings.
+- Diff is one word: "suurempi" became "hieman suurempi". It is physically correct, because a small excess gives a bound ellipse and a large one an escape orbit.
+- It removes a possible misreading that any larger speed gives a closed ellipse. The sentence still says the model does not fit.
+- Plain Finnish, grammar correct. No numbers, symbols or terms changed.
+- The cannon figure and the experiments do not depend on this word. The earlier PASS stands for the rest of the lesson.

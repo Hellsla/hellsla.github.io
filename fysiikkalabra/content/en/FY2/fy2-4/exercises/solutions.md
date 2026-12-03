@@ -94,14 +94,15 @@ $$.
 **Reasonableness:** An efficiency of $25\,\%$ means that the losses are $75\,\%$ of the power taken, and $0.75 \cdot 60\,\text{kW} = 45\,\text{kW}$. The loss power is three times the useful power, which explains why the engine and the exhaust gases get very hot.
 
 ## fy2-4-L3-01
-**Given:** device A: $E_\text{o,A} = 200\,\text{J}$ and $E_\text{a,A} = 150\,\text{J}$; device B: $E_\text{o,B} = 4.0\,\text{kJ}$ and $E_\text{h,B} = 2.0\,\text{kJ}$
-**Find:** the ratio of the efficiencies $\eta_\text{A} : \eta_\text{B}$, that is, how many times as large $\eta_\text{A}$ is compared with $\eta_\text{B}$
-**Principle:** The efficiency of device A is found directly from the useful energy. For device B the losses were given, so the useful energy is found from conservation of energy: $E_\text{a} = E_\text{o} - E_\text{h}$. The comparison is made by dividing the efficiencies by each other.
-**Formula:** Definition of efficiency $\eta = \dfrac{E_\text{a}}{E_\text{o}}$; for device A directly $\eta_\text{A} = \dfrac{E_\text{a,A}}{E_\text{o,A}}$; for device B conservation of energy $E_\text{o,B} = E_\text{a,B} + E_\text{h,B}$, so $E_\text{a,B} = E_\text{o,B} - E_\text{h,B}$ and $\eta_\text{B} = \dfrac{E_\text{o,B} - E_\text{h,B}}{E_\text{o,B}}$; the comparison $\eta_\text{A} : \eta_\text{B}$
-**Conversions:** Efficiencies are ratios, so the unit does not affect them as long as the energies of each device are in the same unit. So the kilojoules of device B do not need to be converted to joules.
-**Substitution:** $\eta_\text{A} = \dfrac{150\,\text{J}}{200\,\text{J}} = 0.75$ and $\eta_\text{B} = \dfrac{4.0\,\text{kJ} - 2.0\,\text{kJ}}{4.0\,\text{kJ}} = 0.50$, so $\eta_\text{A} : \eta_\text{B} = 0.75 : 0.50 = 1.5$
-**Answer:** $1.5$ times, two significant figures, as in the given values.
-**Reasonableness:** Device A turns $75\,\%$ and device B $50\,\%$ of the energy taken into useful energy, so A is better and the ratio is greater than one. Check: $1.5 \cdot 50\,\% = 75\,\%$.
+**Given:** from the table, pump A: energy taken $E_\text{o,A} = 800\,\text{kJ}$, useful energy $400\,\text{kJ}$ and losses friction $300\,\text{kJ}$, windings $80\,\text{kJ}$ and other $20\,\text{kJ}$; pump B: $E_\text{o,B} = 400\,\text{kJ}$, useful energy $160\,\text{kJ}$ and losses friction $40\,\text{kJ}$ and windings $200\,\text{kJ}$. Assumption: the energy taken stays the same and the energy of the halved loss becomes useful energy.
+**Find:** which loss should be halved so that the useful energy grows the most, and the size of the growth $\Delta E_\text{a}$ in kilojoules; the justification with the useful energy each pump gains, in kilojoules
+**Reading the graph:** I check the table: $400 + 300 + 80 + 20 = 800$ and $160 + 40 + 200 = 400$, so the energies of both pumps match the energy taken. The worse efficiency of pump B ($40\,\%$ against $50\,\%$) does not yet tell which loss is the largest in size.
+**Principle:** Energy is conserved, so halving a loss frees half of it as useful energy. The growth is therefore half of the energy of the loss that is halved, and the most worthwhile loss is the one with the largest energy (not the one in the pump with the worse efficiency). The new efficiency comes from the new useful energy.
+**Formula:** $\Delta E_\text{a} = \dfrac{E_\text{h}}{2}$ and $\eta' = \dfrac{E_\text{a} + \Delta E_\text{a}}{E_\text{o}}$
+**Conversions:** Not needed: all energies are in kilojoules. Percentages are obtained by multiplying the ratio by $100\,\%$.
+**Substitution:** Halving the losses of pump A gives the growths $300 : 2 = 150\,\text{kJ}$, $80 : 2 = 40\,\text{kJ}$ and $20 : 2 = 10\,\text{kJ}$; for pump B the growths are $40 : 2 = 20\,\text{kJ}$ and $200 : 2 = 100\,\text{kJ}$. The greatest growth comes from halving the friction of pump A, $\Delta E_\text{a} = 150\,\text{kJ}$. The new efficiency is $\eta'_\text{A} = \dfrac{400\,\text{kJ} + 150\,\text{kJ}}{800\,\text{kJ}} = 0.6875 = 69\,\%$. The engineer's proposal, halving the windings of pump B, gives $\eta'_\text{B} = \dfrac{160\,\text{kJ} + 100\,\text{kJ}}{400\,\text{kJ}} = 0.65 = 65\,\%$.
+**Answer:** The friction in the bearings of pump A should be halved. The useful energy then grows by $1.5 \cdot 10^{2}\,\text{kJ}$, that is $150\,\text{kJ}$, to the precision of the table values, and the efficiency of pump A rises from $50\,\%$ to $69\,\%$. The engineer's proposal would add only $100\,\text{kJ}$ of useful energy, although pump B has the worse efficiency, because efficiency tells the useful share, not the size of a loss in joules. Pump B gains more percentage points ($25$ against $19$), but pump A, being fed more energy, gains more useful energy, $150\,\text{kJ}$ against $100\,\text{kJ}$; the values of both pumps cover the same running time, so the kilojoules are comparable.
+**Reasonableness:** The new energy distribution of pump A is useful $550\,\text{kJ}$ and losses $150 + 80 + 20 = 250\,\text{kJ}$, in total $800\,\text{kJ}$ like the energy taken. The growth of $150\,\text{kJ}$ is smaller than all the losses of pump A, $400\,\text{kJ}$, as it must be. The result holds only with the assumption that the saved energy becomes useful.
 
 ## fy2-4-L3-02
 **Given:** power taken $P_\text{o} = 1.2\,\text{kW}$, efficiency $\eta = 20\,\%$ and electrical energy to be produced $E_\text{a} = 0.50\,\text{MJ}$
@@ -110,7 +111,7 @@ $$.
 **Formula:** Definition of efficiency $\eta = \dfrac{P_\text{a}}{P_\text{o}}$, so $P_\text{a} = \eta \cdot P_\text{o}$; at constant power $E_\text{a} = P_\text{a} \cdot t$, so $t = \dfrac{E_\text{a}}{P_\text{a}} = \dfrac{E_\text{a}}{\eta \cdot P_\text{o}}$
 **Conversions:** $1.2\,\text{kW} = 1.2 \cdot 1000\,\text{W} = 1200\,\text{W}$, $0.50\,\text{MJ} = 0.50 \cdot 10^{6}\,\text{J} = 500\,000\,\text{J}$ and $20\,\% = 20 \cdot 0.01 = 0.20$.
 **Substitution:** $t = \dfrac{500\,000\,\text{J}}{0.20 \cdot 1200\,\text{W}} = \dfrac{500\,000\,\text{J}}{240\,\text{W}} = 2083\,\text{s}$
-**Answer:** $2083\,\text{s}$ or about $2.1 \cdot 10^{3}\,\text{s}$, two significant figures, as in the given values.
+**Answer:** $2.1 \cdot 10^{3}\,\text{s}$ (the calculator result $2083\,\text{s}$ rounded), two significant figures, as in the given values.
 **Reasonableness:** The useful power is only $240\,\text{W}$, so $0.50\,\text{MJ}$ takes more than half an hour: $2083\,\text{s} : 60 = 35\,\text{min}$. If the efficiency were $100\,\%$, it would take $$
 \begin{aligned}
 &500\,000\,\text{J} : 1200\,\text{W} \\
@@ -119,15 +120,15 @@ $$.
 $$, and a time five times as long corresponds to an efficiency of $20\,\%$.
 
 ## fy2-4-L3-03
-**Given:** from the figure, the electrical energy entering the motor $E_\text{o} = 240\,\text{J}$, and the thicknesses of the arrows in squares: incoming arrow $d_\text{o} = 8$ squares, useful energy arrow $d_\text{a} = 2$ squares and loss arrow $d_\text{h} = 6$ squares
-**Find:** the energy that becomes losses, $E_\text{h}$, in joules
-**Principle:** In an energy flow diagram drawn to scale, the thickness of an arrow is proportional to energy. So one square always corresponds to the same energy, and the thickness and the energy of the incoming arrow tell how much. Energy is conserved, so the thicknesses of the outgoing arrows add up to the thickness of the incoming arrow.
-**Reading the graph:** The incoming arrow spans eight squares from top to bottom. The green arrow of useful energy on the right edge is two squares thick and the orange loss arrow is six squares thick; the thickness is read from the straight part of the arrow, before the head. Check: $2 + 6 = 8$ squares.
-**Formula:** Arrow thickness is proportional to energy, so $\dfrac{E_\text{h}}{E_\text{o}} = \dfrac{d_\text{h}}{d_\text{o}}$, so $E_\text{h} = \dfrac{d_\text{h}}{d_\text{o}} \cdot E_\text{o}$
-**Conversions:** Not needed: the thicknesses are in the same unit (squares), so they cancel, and the energy is in joules.
-**Substitution:** $E_\text{h} = \dfrac{6}{8} \cdot 240\,\text{J} = 0.75 \cdot 240\,\text{J} = 180\,\text{J}$
-**Answer:** $180\,\text{J}$ or $1.8 \cdot 10^{2}\,\text{J}$, two significant figures, as in the incoming energy $240\,\text{J}$.
-**Reasonableness:** One square corresponds to the energy $240\,\text{J} : 8 = 30\,\text{J}$, so the useful energy is $2 \cdot 30\,\text{J} = 60\,\text{J}$ and the losses $6 \cdot 30\,\text{J} = 180\,\text{J}$; together $240\,\text{J}$, as conservation of energy requires. The efficiency is $60\,\text{J} : 240\,\text{J} = 25\,\%$, which is possible for a small toy motor, for example.
+**Given:** from the figure the electrical energy entering the motor $E_\text{o} = 240\,\text{J}$ and the thicknesses of the arrows in squares: incoming arrow $d_\text{o} = 8$ squares and useful-energy arrow $d_\text{a} = 2$ squares; efficiency of the new motor $\eta' = 90\,\%$. Assumptions: the new motor produces the same useful energy and its efficiency is $90\,\%$ also at this load.
+**Find:** what share of the electrical energy taken by the motor in the figure is saved, as a percentage
+**Principle:** In an energy-flow diagram drawn to scale the thickness of an arrow is proportional to the energy, so the useful energy is obtained from the thicknesses. The new motor produces the same useful energy $E_\text{a}$ but takes for it the energy $E_\text{o}' = E_\text{a} : \eta'$. The saving is the difference between the old and the new energy taken compared with the old energy taken.
+**Reading the graph:** The incoming arrow spans eight squares from top to bottom and the green useful-energy arrow at the right edge is two squares thick; the thickness is read from the straight part of the arrow before the head. The orange loss arrow is six squares thick, so the check $2 + 6 = 8$ squares matches.
+**Formula:** $E_\text{a} = \dfrac{d_\text{a}}{d_\text{o}} \cdot E_\text{o}$, $E_\text{o}' = \dfrac{E_\text{a}}{\eta'}$ and the share saved $s = \dfrac{E_\text{o} - E_\text{o}'}{E_\text{o}} = 1 - \dfrac{E_\text{o}'}{E_\text{o}}$
+**Conversions:** The thicknesses are in the same unit (squares), so they cancel. Efficiency $90\,\% = 0.90$, and the ratio is converted to a percentage by multiplying it by $100\,\%$.
+**Substitution:** $E_\text{a} = \dfrac{2}{8} \cdot 240\,\text{J} = 60\,\text{J}$ and $E_\text{o}' = \dfrac{60\,\text{J}}{0.90} = 66.7\,\text{J}$, so $s = 1 - \dfrac{66.7\,\text{J}}{240\,\text{J}} = 1 - 0.278 = 0.722 = 72\,\%$
+**Answer:** About $72\,\%$ of the electrical energy taken would be saved, two significant figures like the incoming energy $240\,\text{J}$. The result holds under the assumptions that the useful energy stays the same and the efficiency of the new motor is $90\,\%$ also at this load; the efficiency of a real motor depends on the load.
+**Reasonableness:** The new motor takes $66.7\,\text{J}$ and the saving is $240\,\text{J} - 66.7\,\text{J} = 173.3\,\text{J}$, and $66.7 + 173.3 = 240$. The losses of the new motor are only $66.7\,\text{J} - 60\,\text{J} = 6.7\,\text{J}$, a tenth of the energy taken, as an efficiency of $90\,\%$ requires. The saving is below $100\,\%$.
 
 
 ## fy2-4-L1-06
@@ -216,7 +217,7 @@ $$, so $1\,\text{MJ} = \dfrac{1}{3.6}\,\text{kWh}$. Efficiencies: $90\,\% = 0.90
 **Substitution:** The energy of the petrol is $E_\text{p} = 6.0 \text{ litres} \cdot 32\,\text{MJ/l} = 192\,\text{MJ}$. In kilowatt-hours $E_\text{p} = \dfrac{192\,\text{MJ}}{3.6\,\text{MJ/kWh}} = 53.3\,\text{kWh}$. The ratio is $\dfrac{E_\text{p}}{E_\text{e}} = \dfrac{53.3\,\text{kWh}}{17\,\text{kWh}} = 3.1$. The useful energies are $E_\text{a,e} = 0.90 \cdot 17\,\text{kWh} = 15.3\,\text{kWh}$ for the electric car and $E_\text{a,p} = 0.25 \cdot 53.3\,\text{kWh} = 13.3\,\text{kWh}$ for the petrol car.
 **Answer:** The petrol car takes about $3.1$ times as much energy from its tank as the electric car takes from its battery, two significant figures.
 
-The useful energies of cars of similar size are almost equal, $15\,\text{kWh}$ and $13\,\text{kWh}$, because both have to drive the same distance.
+Because the cars are of similar size and are driven in the same way (the assumption of the task), their useful energies are almost equal, $15\,\text{kWh}$ and $13\,\text{kWh}$, because both have to drive the same distance.
 
 The difference in the energy taken is due to the efficiency: the electric car uses $90\,\%$ of the energy taken, the petrol car only $25\,\%$, and the remaining $75\,\%$, about $40\,\text{kWh}$, becomes heat.
 **Reasonableness:** The ratio of the efficiencies $0.90 : 0.25 = 3.6$ and the ratio of the useful energies $15.3 : 13.3 = 1.15$ give $3.6 : 1.15 = 3.1$, as they should. The examination covers only the cars' own use of energy, and the losses in the production of electricity and petrol are not included, so the result alone does not decide which is better for the environment.

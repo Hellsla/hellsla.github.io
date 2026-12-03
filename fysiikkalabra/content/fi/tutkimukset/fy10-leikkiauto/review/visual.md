@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 51f2d93b9c7b245c
+CONTENT-HASH: 9de349888d1f37fa
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] model-v and model-v2 figures — axis titles are `$h$`, `$v$`, `$v^2$` without units, unlike the project graph rule (`$h\ (\text{m})$`). The graphs are qualitative, but the units are worth adding: they make the slope unit `m/s^2` in the text visible. Add `\ (\text{m})`, `\ (\text{m/s})` and `\ (\text{m}^2/\text{s}^2)`.
-- [Minor] hero (fig-1-390) — the ghost cars at the top of the slope overlap at 390 px, so the growing spacing is hard to read there. Space the first positions apart or draw fewer ghosts.
-- [Minor] setup figure (fig-3-390) — the description does not say that it is a schematic and not to scale. Add this to the aria-label.
-- [Minor] model-v figure — the label `v = \sqrt{2gh}` sits right under the curve (a gap of about 10 px). Move it a few px lower.
+- [Minor] fig-4 (v² = 2gh, dashed grey) — the grey label and dashed line are faint at 390 px; the model line v² = kh is clear, so the point reads — darken the label to the muted ink if figures are ever touched (no redraw proposed, FY10 limit).
+- [Minor] fig-3/fig-4 at 390 px — axis and curve labels render about 11 px (figure scaled to 330 px); legible but small — accept.
+- [Minor] Johtopäätökset — the quoted example "kuvaajasta 2 nähdään, että …" refers to a graph number the student has not been told is graph 2 on the page; consider "kuvaajasta nähdään, että …".
+- [Minor] Fig-2 — the car at the gate is drawn with the marker above the strip, but the caption text names the marker only for the start car; fine for sight, description covers it.
 
 ## Checked
-- contact-1, top and intro at 390 and 1280 (page-390-8, page-1280-3), fig-1, fig-3, fig-7 and fig-10 at 390 (the rest of the fig-N captures are 28–61 px wrapper fragments with nothing to judge), and the vertical measurement table at 390.
-- Formulas (display and inline), the `\overline` convention (no vectors in use), the units in LaTeX in prose, the decimal comma: no plain quantities found. Finnish read in full.
-- Not opened separately: the open-ennusta capture (the Ennusta box is plain text).
+- contact-1, contact-3 (page overview at 390 and 1280, all stages).
+- fig-1-390 (hero), fig-2-390 (set-up), fig-3-390 (v(h)), fig-4-390 (v²(h)), all opened.
+- page-390-7 and page-390-11 (reworded Ennusta/Käsittele/Johtopäätökset text, formulas, uncertainty chain), page-1280-4 (theory with set-up figure and display formulas), open-ennusta-1280.
+- Reworded text reads fluent, one voice (you); the linearisation is left for the student; formulas render with no red source, units and Δk notation consistent, no clipping seen.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
