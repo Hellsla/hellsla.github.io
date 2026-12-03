@@ -71,8 +71,8 @@
           "feedback": "Right. The typical efficiency is about $25\\,\\%$ (the value of the simulation model), so the useful power is $15\\,\\text{kW}$ and the loss power $45\\,\\text{kW}$. The real efficiency depends on the driving situation: at a small load, such as in city driving, it is clearly lower."
         },
         {
-          "text": "About $5\\,\\%$, because the engine gets as hot as an incandescent lamp.",
-          "feedback": "Not quite. The efficiency of an incandescent lamp is about $5\\,\\%$, but the typical efficiency of a petrol engine is about $25\\,\\%$ (the value of the simulation model). Still, getting hot is a sign of losses, and an engine has them too."
+          "text": "About $5\\,\\%$, because the engine gets very hot.",
+          "feedback": "Not quite. The efficiency of a petrol engine is greater than that of an incandescent lamp: the typical value is about $25\\,\\%$ (the value of the simulation model). Still, getting hot is a sign of losses, and an engine has them too."
         }
       ],
       "optional": true
@@ -81,8 +81,8 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Prediction 2: running time and efficiency",
-      "prompt": "An incandescent lamp burns first for $10\\,\\text{s}$ and then, at the same power, for $20\\,\\text{s}$. How does the efficiency of the lamp $\\eta = E_\\text{a} : E_\\text{o}$ change when it is calculated for each time?",
+      "title": "Prediction 2: efficiency of an incandescent lamp",
+      "prompt": "An incandescent lamp takes an electrical power of $40\\,\\text{W}$. What share of the electrical energy taken becomes light?",
       "justify": true,
       "reveal": {
         "after": "koe-2",
@@ -90,17 +90,21 @@
       },
       "choices": [
         {
-          "text": "Efficiency doubles, because the lamp gives light for twice as long.",
-          "feedback": "Not quite. A lamp that burns for longer gives more light energy, but it also takes more electrical energy. At constant power both energies are power multiplied by time, $E = P \\cdot t$, so they both double and their ratio does not change."
+          "text": "About $90\\,\\%$, because the job of a lamp is to produce light.",
+          "feedback": "Not quite. The filament of an incandescent lamp is glowing hot, and most of the electrical energy leaves as heat and infrared radiation, not as visible light. The value of the simulation model is about $5\\,\\%$. About $90\\,\\%$ is typical for a kettle and an electric motor."
         },
         {
-          "text": "Efficiency stays the same, because both energies double.",
-          "correct": true,
-          "feedback": "Right. At constant power $E_\\text{a} = P_\\text{a} \\cdot t$ and $E_\\text{o} = P_\\text{o} \\cdot t$, so the time cancels from the ratio. The reason is this calculation, not the simulation: the model of the simulation assumes that efficiency is constant, so it only repeats the assumption. A real lamp runs steadily once it has warmed up."
+          "text": "About $60\\,\\%$, because light is the main product of a lamp, but some is lost as heat.",
+          "feedback": "Not quite. Then $24\\,\\text{W}$ would become light and only $16\\,\\text{W}$ would be heat. A hot filament, however, radiates most of its energy as heat and infrared radiation: the value of the simulation model is about $5\\,\\%$."
         },
         {
-          "text": "Efficiency decreases, because the lamp heats up for longer and the losses grow.",
-          "feedback": "The idea is physical, but it does not fit a lamp that burns steadily. The loss energy grows with time, but the useful energy and the energy taken grow in the same proportion, because at constant power $E = P \\cdot t$. The lamp warms up only in the moment right after switching on; the model of the simulation assumes that efficiency is constant, so it cannot test this."
+          "text": "About $30\\,\\%$, because the lamp is almost as good as an LED lamp.",
+          "feedback": "Not quite. About $30\\,\\%$ is the value of the simulation model for an LED lamp. The filament of an incandescent lamp is much hotter and the losses are greater: the value of the model is about $5\\,\\%$."
+        },
+        {
+          "text": "About $5\\,\\%$, because the filament gets hot and most of the energy becomes thermal energy.",
+          "feedback": "Right. The efficiency of an incandescent lamp is about $5\\,\\%$ (the value of the simulation model), so the light is $2\\,\\text{W}$ and the thermal power $38\\,\\text{W}$. The real efficiency depends on the device: the values of different lamps differ from this.",
+          "correct": true
         }
       ]
     },
@@ -189,7 +193,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: energy and power",
-      "intro": "Test prediction 2. The device is an incandescent lamp and its input power is locked at $40\\,\\text{W}$. Change only the time $t$ and record at least three measurements. Look at the input energy $E_\\text{o}$ and the useful energy $E_\\text{a}$.",
+      "intro": "Test prediction 2. The device is an incandescent lamp and its input power is locked at $40\\,\\text{W}$. Change only the time $t$ and record at least three measurements. Look at the input energy $E_\\text{o}$ and the useful energy $E_\\text{a}$. Prediction 2 is about the efficiency of an incandescent lamp. Read the useful power $P_\\text{a}$ from the readout of the simulation and compare the ratio of the energies $E_\\text{a} : E_\\text{o}$ with your prediction.",
       "initial": {
         "laite": "lamppu",
         "Po": 40,
@@ -439,7 +443,7 @@
         "I say that the heat is a loss here, because the purpose of the lamp is to give light.",
         "I give an example with numbers, for instance $60\\,\\text{W}$ power taken, $3\\,\\text{W}$ of light and $57\\,\\text{W}$ of heat."
       ],
-      "model": "Energy is conserved, so the energy taken by an incandescent lamp divides into useful energy, that is, light, and losses. In the lamp an electric current heats the filament very hot, and only a small part of the energy leaves as light. For example, of a $60\\,\\text{W}$ lamp about $3\\,\\text{W}$ is light and the remaining $57\\,\\text{W}$ is heat that spreads into the surroundings. The heat is a loss here, because the purpose of the lamp is to give light. The efficiency $3\\,\\text{W} : 60\\,\\text{W} = 5\\,\\%$ is below $100\\,\\%$, because the useful energy is only a part of the energy taken. No energy is lost: $3\\,\\text{W} + 57\\,\\text{W} = 60\\,\\text{W}$.",
+      "model": "Energy is conserved, so the energy taken by an incandescent lamp divides into useful energy, that is, light, and losses. In the lamp an electric current heats the filament very hot, and only a small part of the energy leaves as light. For example, of a $60\\,\\text{W}$ lamp about $3\\,\\text{W}$ is light and the remaining $57\\,\\text{W}$ is heat that spreads into the surroundings. The heat is a loss here, because the purpose of the lamp is to give light. The efficiency $3\\,\\text{W} : 60\\,\\text{W} = 5\\,\\%$ is below $100\\,\\%$, because the useful energy is only a part of the energy taken. No energy is lost, so the powers add up: $3\\,\\text{W} + 57\\,\\text{W} = 60\\,\\text{W}$.",
       "optional": true
     },
     {

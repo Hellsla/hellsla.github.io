@@ -183,26 +183,29 @@ Monessa piirissä on sekä sarjaan että rinnan kytkettyjä vastuksia. Ratkaisu 
 </svg>
 
 ## Esimerkki
-Kaksi vastusta, $R_1 = 120\,\Omega$ ja $R_2 = 60\,\Omega$, kytketään rinnan $9{,}0\,\text{V}$:n paristoon. Kuinka suuri virta paristosta lähtee? Paristoa pidetään ihanteellisena, ja johtimien resistanssi jätetään huomiotta.
+Vastus $R_1 = 60\,\Omega$ on kytketty sarjaan kahden rinnakkaisen vastuksen, $R_2 = 90\,\Omega$ ja $R_3 = 45\,\Omega$, kanssa. Kytkentä on $9{,}0\,\text{V}$:n paristossa. Kuinka suuri virta paristosta lähtee ja kuinka suuri virta kulkee vastuksen $R_2$ läpi? Paristoa pidetään ihanteellisena, ja johtimien resistanssi jätetään huomiotta.
 
 <!-- vaihe -->
 
-**Tunnetut ja kysytty.** $R_1 = 120\,\Omega$, $R_2 = 60\,\Omega$ ja $U = 9{,}0\,\text{V}$.
+**Tunnetut ja kysytty.** $R_1 = 60\,\Omega$, $R_2 = 90\,\Omega$, $R_3 = 45\,\Omega$ ja $U = 9{,}0\,\text{V}$.
 
-Kysytään paristosta lähtevää virtaa $I$.
-
-<!-- vaihe -->
-
-**Periaate.** Vastukset ovat rinnan, joten kummankin yli on pariston jännite. Kytkentä voidaan korvata kokonaisresistanssilla $R$, jolloin Ohmin laki antaa paristosta lähtevän virran $I = U : R$.
+Kysytään paristosta lähtevää virtaa $I$ ja vastuksen $R_2$ läpi kulkevaa virtaa $I_2$.
 
 <!-- vaihe -->
 
-**Kaava ratkaistuna.** Ratkaistaan rinnankytkennän yhtälöstä $R$ ja sen avulla virta $I$:
+**Periaate.** Rinnakkaiset vastukset $R_2$ ja $R_3$ korvataan yhdellä vastuksella $R_{23}$. Se on sarjassa vastuksen $R_1$ kanssa, joten kokonaisresistanssi on $R = R_1 + R_{23}$ ja Ohmin laki antaa paristosta lähtevän virran $I = U : R$. Sama virta kulkee vastuksen $R_1$ ja rinnakkaisosan läpi. Rinnakkaisosan jännite $U_{23}$ on sama kummankin haaran yli, joten siitä saadaan haaravirta $I_2$.
+
+<!-- vaihe -->
+
+**Kaava ratkaistuna.** Ratkaistaan ensin $R_{23}$, sitten $R$ ja $I$ ja lopuksi $I_2$:
 ```latex
 \begin{aligned}
-&\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2} \\[4pt]
-&R = \frac{R_1 R_2}{R_1 + R_2} \\[4pt]
-&I = \frac{U}{R}
+&\frac{1}{R_{23}} = \frac{1}{R_2} + \frac{1}{R_3} \\[4pt]
+&R_{23} = \frac{R_2 R_3}{R_2 + R_3} \\[4pt]
+&R = R_1 + R_{23} \\[4pt]
+&I = \frac{U}{R} \\[4pt]
+&U_{23} = R_{23} I \\[4pt]
+&I_2 = \frac{U_{23}}{R_2}
 \end{aligned}
 ```
 
@@ -215,20 +218,28 @@ Kysytään paristosta lähtevää virtaa $I$.
 **Sijoitus.**
 ```latex
 \begin{aligned}
-R &= \frac{120\,\Omega \cdot 60\,\Omega}{120\,\Omega + 60\,\Omega} \\
-&= 40\,\Omega \\[6pt]
-I &= \frac{9{,}0\,\text{V}}{40\,\Omega} \\
-&= 0{,}225\,\text{A}
+R_{23} &= \frac{90\,\Omega \cdot 45\,\Omega}{90\,\Omega + 45\,\Omega} \\
+&= 30\,\Omega \\[6pt]
+R &= 60\,\Omega + 30\,\Omega \\
+&= 90\,\Omega \\[6pt]
+I &= \frac{9{,}0\,\text{V}}{90\,\Omega} \\
+&= 0{,}10\,\text{A} \\[6pt]
+U_{23} &= 30\,\Omega \cdot 0{,}10\,\text{A} \\
+&= 3{,}0\,\text{V} \\[6pt]
+I_2 &= \frac{3{,}0\,\text{V}}{90\,\Omega} \\
+&= 0{,}033\,\text{A}
 \end{aligned}
 ```
 
 <!-- vaihe -->
 
-**Tulos.** Paristosta lähtee virta $0{,}23\,\text{A}$ eli noin $230\,\text{mA}$. Tulos ilmoitetaan kahdella merkitsevällä numerolla kuten jännite $9{,}0\,\text{V}$.
+**Tulos.** Paristosta lähtee virta $0{,}10\,\text{A}$ eli $100\,\text{mA}$, ja vastuksen $R_2$ läpi kulkee virta $0{,}033\,\text{A}$ eli noin $33\,\text{mA}$. Tulokset ilmoitetaan kahdella merkitsevällä numerolla kuten jännite $9{,}0\,\text{V}$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Haaravirroista saadaan sama tulos: $9{,}0\,\text{V} : 120\,\Omega = 0{,}075\,\text{A}$ ja $9{,}0\,\text{V} : 60\,\Omega = 0{,}15\,\text{A}$, yhteensä $0{,}225\,\text{A}$. Kokonaisresistanssi $40\,\Omega$ on pienempi kuin pienempi vastuksista, $60\,\Omega$, kuten rinnankytkennässä pitääkin.
+**Järkevyys.** Vastuksen $R_3$ läpi kulkee virta $3{,}0\,\text{V} : 45\,\Omega = 0{,}067\,\text{A}$, ja $0{,}033\,\text{A} + 0{,}067\,\text{A} = 0{,}10\,\text{A}$ eli haaravirrat summautuvat paristosta lähtevän virran suuruisiksi.
+
+Vastuksen $R_1$ yli on jännite $U_1 = R_1 I = 6{,}0\,\text{V}$. Yhdessä jännitteen $U_{23} = 3{,}0\,\text{V}$ kanssa se antaa pariston jännitteen $9{,}0\,\text{V}$.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että virta kuluu vastuksessa, jolloin sarjaankytkennän ensimmäinen vastus saisi eniten virtaa ja seuraaville jäisi vähemmän. Kun $10\,\Omega$:n ja $20\,\Omega$:n vastukset kytketään sarjaan $6{,}0\,\text{V}$:n paristoon, kummankin läpi kulkee kuitenkin sama virta $0{,}20\,\text{A}$. Vastuksessa ei häviä varausta, vaan varausten sähköistä energiaa muuttuu sisäenergiaksi, ja lampussa myös valoksi.
