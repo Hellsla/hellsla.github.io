@@ -96,5 +96,19 @@
   "pages": 200,
   "bytes": 7312547,
   "date": "2026-12-03"
+ },
+ "FY8-en": {
+  "course": "FY8",
+  "lang": "en",
+  "pages": 220,
+  "bytes": 7206765,
+  "date": "2026-12-03"
+ },
+ "FY8-fi": {
+  "course": "FY8",
+  "lang": "fi",
+  "pages": 212,
+  "bytes": 7199283,
+  "date": "2026-12-03"
  }
 }
