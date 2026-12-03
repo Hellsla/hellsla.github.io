@@ -5,8 +5,9 @@
   python scripts/round.py <unit id>[,…] [--sovella] [--lang …] [--finish]     a course unit (FY9, scripts/units.py)
 
 Runs, in this order, what /lesson, /exercises and /quality-audit used to run one command (one orchestrator turn) at a time:
-  1. the generated files CI compares: docs/figures/catalog.json (figcat.py build), docs/assessment/<COURSE>.md and
-     docs/coverage/<COURSE>.md of every course the ids belong to (their --check fails CI when they are stale);
+  1. the generated reports CI builds (none is committed any more, work queue 0h PR 2): the figure catalogue cache
+     (docs/figures/catalog.json, figcat.py build, git-ignored) and, for every course the ids belong to, assessment.py and
+     coverage.py in --gate mode (an error or a planned force-diagram skill no task practises fails; nothing is written);
   2. check_lesson.py <id> for every id (every language of the lesson), then the quick site-wide checks CI runs that a
      lesson's text can break (test_notation, answers_shown, objectives, exercise_bank, test_physics_phrases); an id
      whose checks fail gets no packets: fix it first (--skip-checks skips this step, e.g. to remake a packet after an
@@ -47,7 +48,6 @@ ROOT = courses.ROOT
 PY = sys.executable
 LOG = ROOT / "preview" / "round.log"
 QUICK = [["test_notation.py"], ["answers_shown.py"], ["objectives.py"], ["test_physics_phrases.py"]]
-GENERATED = ["docs/figures/catalog.json", "docs/assessment", "docs/coverage"]
 ROLES = ("science", "pedagogy", "visual")
 
 
@@ -94,18 +94,13 @@ def lang_args(lang):
     return [] if lang == courses.SOURCE_LANG else ["--lang", lang]
 
 
-def changed_generated():
-    r = subprocess.run(["git", "status", "--short", "--", *GENERATED], capture_output=True, text=True, cwd=ROOT)
-    return [l[3:] for l in r.stdout.splitlines()]
-
-
 def generate(ids, log, say):
     bad = 0
     for args in [["figcat.py", "build"]] + [[s, c] for c in sorted({courses.course_of(i) for i in ids if not is_unit(i)}) for s in ("assessment.py", "coverage.py")]:
+        if args[0] != "figcat.py": args = [args[0], args[1], "--gate"]
         rc, out = run(args, log)
         if rc: bad += 1; say(f"FAIL {' '.join(args)}: " + (out[-1] if out else f"exit {rc}"))
-    ch = changed_generated()
-    say("generated: " + (", ".join(ch) + " changed: commit them" if ch else "up to date"))
+    say("generated: " + ("FAILED" if bad else "build, nothing to commit (CI builds them; work queue 0h PR 2)"))
     return bad
 
 

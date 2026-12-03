@@ -1,6 +1,6 @@
 """Task statements for the teacher's grading view (submission trial, teacher 2026-11-05; palautus/README.md).
 
-Usage: python scripts/palautus_tasks.py [site] [--check | --gate [--out DIR]]
+Usage: python scripts/palautus_tasks.py [site] [--gate [--out DIR]]
 
 Reads the built Finnish chapter pages that carry the button (build.py SUBMISSION_CHAPTER: every FY1-FY8 chapter) in a
 browser, course by course, after their own KaTeX has run, and writes palautus/apps-script/Tehtavat.gs: the course's chapters in the
@@ -9,21 +9,21 @@ running number ("1-4"), level, statement (text, data table and choices, formulas
 so the Apps Script view needs no fonts, styles or scripts from outside) and the short model answer. The answer
 checks, hints, solutions, feedback and which choice is correct are left out. Since file version 3 (teacher 2026-11-06
 evening) the lesson's own tasks with an answer follow too (lesson: true, named "Itsearvio: 4. Laskutehtävä"): the grading
-page shows their answers but gives them no points. --check fails when the file is not
-up to date (the build changed an exercise and the generator was not run).
+page shows their answers but gives them no points. The files are generated and git-ignored (work queue 0h PR 2): CI
+and a developer run this after build.py; nothing is compared with a committed copy. With the built site's tyokalut/ folder
+the grading page is copied into it, where build.py links it. --gate builds in memory and writes nothing tracked.
 One local grading page for the running period, palautus/arviointi-<year>-p<period>.html, with the courses that
 palautukset.json has forms for (teacher 2026-11-06: one file, a new one each period); Tehtavat.gs (the Apps Script
 version, blocked in eduespoo) stays FY3."""
-import base64, functools, http.server, json, pathlib, re, sys, threading
+import base64, functools, http.server, json, pathlib, re, shutil, sys, threading
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 from _browser import launch
 
 args = sys.argv[1:]
-check = "--check" in args
 gate = "--gate" in args   # work queue 0h PR 1: build in memory; compare nothing, write nothing tracked (--out DIR: write there)
 GATE_OUT = pathlib.Path(args[args.index("--out") + 1]) if "--out" in args else None
-args = [a for i, a in enumerate(args) if a not in ("--check", "--gate", "--out") and not (i and args[i - 1] == "--out")]
+args = [a for i, a in enumerate(args) if a not in ("--gate", "--out") and not (i and args[i - 1] == "--out")]
 SITE = ROOT / (args[0] if args else "site")
 OUT = ROOT / "palautus/apps-script/Tehtavat.gs"
 GAS_COURSE = "FY3"   # Tehtavat.gs
@@ -319,15 +319,7 @@ def local_page(courses, name):
             + page.replace("<head>", "<head>" + head, 1))
 
 
-def explain(old, new, path):
-    """Where a stale file differs (CI shows it in the log, so a difference is never a guess)."""
-    i = next((k for k, (x, y) in enumerate(zip(old, new)) if x != y), min(len(old), len(new)))
-    print(f"DIFF {path.relative_to(ROOT)} at character {i} (lengths {len(old)}, {len(new)}):\n  committed: {old[max(0, i - 200):i + 200]!r}\n  built:     {new[max(0, i - 200):i + 200]!r}")
-
-
 if __name__ == "__main__":
-    strip = lambda s: re.sub(r"data:image/png;base64,[A-Za-z0-9+/=]+", "PNG", s)   # screenshots differ by a pixel between machines
-    bad = []
     per = period()
     have = courses_with_button()
     wanted = [c for c in have if c == GAS_COURSE or (per and c in per["courses"])]
@@ -340,10 +332,6 @@ if __name__ == "__main__":
             if gate:
                 print(f"ok   {OUT.relative_to(ROOT)} builds ({len(text) // 1024} kB)")
                 if GATE_OUT: (GATE_OUT / OUT.parent.name).mkdir(parents=True, exist_ok=True); (GATE_OUT / OUT.parent.name / OUT.name).write_text(text)
-            elif check:
-                if strip(OUT.read_text() if OUT.is_file() else "") != strip(text):
-                    bad.append(OUT); explain(strip(OUT.read_text() if OUT.is_file() else ""), strip(text), OUT)
-                else: print(f"ok   {OUT.relative_to(ROOT)} is up to date")
             else:
                 OUT.parent.mkdir(parents=True, exist_ok=True); OUT.write_text(text)
                 print("wrote", OUT.relative_to(ROOT), f"({len(text) // 1024} kB)")
@@ -351,9 +339,6 @@ if __name__ == "__main__":
     if gate:
         print(f"ok   {VIRHE_GS.relative_to(ROOT)} builds")
         if GATE_OUT: (GATE_OUT / VIRHE_GS.parent.name).mkdir(parents=True, exist_ok=True); (GATE_OUT / VIRHE_GS.parent.name / VIRHE_GS.name).write_text(vg)
-    elif check:
-        if not VIRHE_GS.is_file() or VIRHE_GS.read_text() != vg: bad.append(VIRHE_GS); explain(VIRHE_GS.read_text() if VIRHE_GS.is_file() else "", vg, VIRHE_GS)
-        else: print(f"ok   {VIRHE_GS.relative_to(ROOT)} is up to date")
     else:
         VIRHE_GS.write_text(vg); print("wrote", VIRHE_GS.relative_to(ROOT))
     if per:
@@ -363,17 +348,12 @@ if __name__ == "__main__":
         if gate:
             print(f"ok   {local.relative_to(ROOT)} builds ({len(page) // 1024} kB)")
             if GATE_OUT: GATE_OUT.mkdir(parents=True, exist_ok=True); (GATE_OUT / local.name).write_text(page)
-        elif check:
-            if not local.is_file() or strip(local.read_text()) != strip(page):
-                bad.append(local); explain(strip(local.read_text()) if local.is_file() else "", strip(page), local)
-            else: print(f"ok   {local.relative_to(ROOT)} is up to date")
         else:
             local.write_text(page)
             print("wrote", local.relative_to(ROOT), f"({len(page) // 1024} kB)")
+            if (SITE / "tyokalut").is_dir():   # the built site's Työkalut folder: build.py links it by name, CI adds the file here (work queue 0h PR 2)
+                shutil.copyfile(local, SITE / "tyokalut" / local.name); print("copied", local.name, "to", (SITE / "tyokalut").relative_to(ROOT))
     # one grading file at a time: the running period's (teacher 2026-11-06)
     stale = [f for f in (ROOT / "palautus").glob("arviointi-*.html") if not per or f != per["path"]]
     if stale and not gate:
-        if check: bad += stale; print("stale grading pages (run python scripts/palautus_tasks.py):", ", ".join(f.name for f in stale))
-        else:
-            for f in stale: f.unlink(); print("removed", f.relative_to(ROOT))
-    if bad: sys.exit("out of date (run python scripts/palautus_tasks.py): " + ", ".join(str(p.relative_to(ROOT)) for p in bad))
+        for f in stale: f.unlink(); print("removed", f.relative_to(ROOT))
