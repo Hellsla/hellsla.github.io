@@ -295,7 +295,7 @@ s &= \dfrac{21\,537\,\text{J} - 1890\,\text{J} - 2996\,\text{J}}{0{,}0500\,\text
 &= 333\,\text{kJ/kg}
 \end{aligned}
 $$
-**Vastaus:** $333\,\text{kJ/kg}$. Vastauksessa on kolme merkitsevää numeroa, kuten mittaustuloksissa. Ryhmän johtopäätös ei pidä. Korjattu tulos on sama kuin taulukkoarvo $334\,\text{kJ/kg}$. Ero johtui väärästä oletuksesta, ei taulukosta. Muki ei myöskään selitä eroa. Jos muki ottaisi lämpöä, ryhmän kaava laskisi senkin jään hyväksi. Tulos olisi silloin liian suuri. Ero $1890\,\text{J}$ vaatisi kuitenkin, että mukin lämpökapasiteetti on noin $1890\,\text{J} : 25{,}7\,\text{K} \approx 73{,}5\,\text{J/K}$. Styroksimuki painaa vain muutaman gramman, ja sen lämpökapasiteetti on vain muutama $\text{J/K}$. Lisäksi korjattu arvo on jo sama kuin taulukossa.
+**Vastaus:** $333\,\text{kJ/kg}$. Vastauksessa on kolme merkitsevää numeroa, kuten mittaustuloksissa. Ryhmän johtopäätös ei pidä. Korjattu tulos on sama kuin taulukkoarvo $334\,\text{kJ/kg}$. Ero johtui väärästä oletuksesta, ei taulukosta. Muki ei myöskään selitä eroa. Muki oli alussa huoneenlämpöinen ($21{,}0\,{}^\circ\text{C}$). Loppulämpötila $14{,}3\,{}^\circ\text{C}$ on alempi, joten muki jäähtyy ja antaa energiaa jäälle. Ryhmä ei laskenut tätä mukaan. Siksi ryhmän tulos on liian pieni, ei liian suuri. Muki ei siis voi selittää liian suurta tulosta. Styroksimuki painaa lisäksi vain muutaman gramman, ja sen lämpökapasiteetti on vain muutama $\text{J/K}$. Lisäksi korjattu arvo on jo sama kuin taulukossa.
 **Järkevyys:** Jään lämpeneminen vie $1890\,\text{J}$. Se on vain noin $9\,\%$ veden luovuttamasta lämmöstä. Kun se jaetaan pienellä jään massalla, saadaan $38\,\text{kJ/kg}$. Se on juuri tulosten ero $371 - 333$. Korjattu arvo poikkeaa taulukosta alle prosentin. Se on mittausten tarkkuuden rajoissa.
 
 ### c)
@@ -306,7 +306,7 @@ $$
 ### Yleisiä virheitä
 - Sulamisveden lämpeneminen $0\,{}^\circ\text{C}$:sta lopun lämpötilaan unohdetaan. Silloin a-kohdassa saadaan noin $431\,\text{kJ/kg}$.
 - b-kohdassa jään lämpenemiseen käytetään veden ominaislämpökapasiteettia.
-- Muki hyväksytään selitykseksi, mutta ei arvioida, kuinka suuri sen lämpökapasiteetin pitäisi olla. Styroksimukin lämpökapasiteetti on liian pieni selittämään $38\,\text{kJ/kg}$:n eroa.
+- Muki hyväksytään selitykseksi, vaikka muki jäähtyy veden mukana ja antaa energiaa jäälle. Jos mukin jättää laskusta pois, tulos pienenee. Muki ei siis voi selittää liian suurta tulosta.
 - c-kohdassa ehdotetaan vain ”tarkempaa lämpömittaria”. Vastaus ei kerro, mihin virheeseen se vaikuttaa.
 
 ### Hyväksytään myös
@@ -338,7 +338,7 @@ $$ ja $85\,\% = 0{,}85$.
 **Muunnokset:** $4{,}0\,\text{km} = 4{,}0 \cdot 1000\,\text{m} = 4000\,\text{m}$.
 **Sijoitus:** $mgh = 1600\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 250\,\text{m} = 3\,924\,000\,\text{J}$, $Fs = 450\,\text{N} \cdot 4000\,\text{m} = 1\,800\,000\,\text{J}$ ja $\Delta T = \dfrac{0{,}85 \cdot 2\,124\,000\,\text{J}}{13\,500\,\tfrac{\text{J}}{\text{K}}} = \dfrac{1\,805\,400\,\text{J}}{13\,500\,\tfrac{\text{J}}{\text{K}}} = 133{,}7\,\text{K}$
 **Vastaus:** noin $1{,}3 \cdot 10^{2}\,\text{K}$ eli $130\,\text{K}$. Vastauksessa on kaksi merkitsevää numeroa, kuten matkassa $4{,}0\,\text{km}$.
-**Järkevyys:** Alamäessä jarruihin tulee noin neljä kertaa enemmän energiaa kuin yhdessä pysäytyksessä nopeudesta $90\,\text{km/h}$ ($1{,}81\,\text{MJ}$ ja $0{,}43\,\text{MJ}$). Siksi lämpötila nousee noin neljä kertaa enemmän. Jos levyt eivät jäähtyisi, ne kuumenisivat noin $150\,{}^\circ\text{C}$:seen. Se on mahdollista, mutta jo lähellä lämpötilaa, jossa tavallinen jarru vielä toimii hyvin.
+**Järkevyys:** Alamäessä jarruihin tulee noin neljä kertaa enemmän energiaa kuin yhdessä pysäytyksessä nopeudesta $90\,\text{km/h}$ ($1{,}81\,\text{MJ}$ ja $0{,}43\,\text{MJ}$). Siksi lämpötila nousee noin neljä kertaa enemmän. Jos levyt eivät jäähtyisi, ne kuumenisivat noin $150\,{}^\circ\text{C}$:seen. Se on mahdollista: jarrulevyt kuumenevat ajossa usein satoihin asteisiin.
 
 ### c)
 **Annettu:** b-kohdassa levyihin tullut energia $Q = 1{,}805\,\text{MJ}$; levyjen lämpötila nousi $80\,\text{K}$; $c\,m_\text{l} = 13\,500\,\text{J/K}$
@@ -455,76 +455,70 @@ $$
 ## fy9-lampo-s8
 
 ### a)
-**Annettu:** $m = 0{,}60\,\text{kg}$; kuvaajan ensimmäinen osa kulkee pisteestä $(0\,\text{kJ};\ -16\,{}^\circ\text{C})$ pisteeseen $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$
-**Kysytty:** jään ominaislämpökapasiteetti $c$
-**Periaate:** Kun lämpötila muuttuu eikä olomuoto muutu, siirretty energia on $Q = cm\Delta T$ (luku *Aineen lämpeneminen ja jäähtyminen*). Kuvaajan ensimmäisessä osassa jää lämpenee pakkasesta $0\,{}^\circ\text{C}$:seen.
-**Kuvaajan lukeminen:** Ensimmäisen osan päätepisteet ovat kaukana toisistaan: $(0\,\text{kJ};\ -16\,{}^\circ\text{C})$ ja $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$. Niistä $Q = 20\,\text{kJ}$ ja $\Delta T = 0\,{}^\circ\text{C} - (-16\,{}^\circ\text{C}) = 16\,\text{K}$.
-**Kaava:** $Q = cm\Delta T$, joten $c = \dfrac{Q}{m\,\Delta T}$
-**Muunnokset:** $20\,\text{kJ} = 20 \cdot 1000\,\text{J} = 20\,000\,\text{J}$.
+**Annettu:** $m_\text{j} = 0{,}150\,\text{kg}$, $\Delta T_\text{j} = 0\,{}^\circ\text{C} - (-12{,}0\,{}^\circ\text{C}) = 12{,}0\,\text{K}$, $c_\text{j} = 2100\,\text{J/(kg}\cdot\text{K)}$, $s = 334\,\text{kJ/kg}$
+**Kysytty:** energia $Q$, joka tarvitaan jään lämmittämiseen $0\,{}^\circ\text{C}$:seen ja sen sulattamiseen kokonaan
+**Periaate:** Jää on ensin pakkasessa, joten sen lämpötila nousee ensin ($Q = cm\Delta T$, luku *Aineen lämpeneminen ja jäähtyminen*). Vasta kun jää on $0\,{}^\circ\text{C}$:ssa, energia sulattaa sen ($Q = sm$, luku *Olomuodon muutokset*). Kokonaisenergia on näiden energioiden summa.
+**Kaava:** $Q = c_\text{j} m_\text{j}\,\Delta T_\text{j} + s\,m_\text{j}$
+**Muunnokset:** $334\,\text{kJ/kg} = 334\,000\,\text{J/kg}$; tulokset annetaan kilojouleina.
 **Sijoitus:** $$
 \begin{aligned}
-c &= \dfrac{20\,000\,\text{J}}{0{,}60\,\text{kg} \cdot 16\,\text{K}} \\
-&= \dfrac{20\,000\,\text{J}}{9{,}6\,\text{kg} \cdot \text{K}} \\
-&\approx 2083\,\text{J/(kg}\cdot\text{K)}
+Q &= 2100\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}150\,\text{kg} \cdot 12{,}0\,\text{K} + 334\,000\,\text{J/kg} \cdot 0{,}150\,\text{kg} \\
+&= 3780\,\text{J} + 50\,100\,\text{J} \\
+&= 53\,880\,\text{J} \\
+&\approx 53{,}9\,\text{kJ}
 \end{aligned}
 $$
-**Vastaus:** $c \approx 2{,}1 \cdot 10^{3}\,\text{J/(kg}\cdot\text{K)}$, kaksi merkitsevää numeroa kuten luetuissa arvoissa.
-**Järkevyys:** Tulos on sama kuin taulukon arvo $2{,}1\,\text{kJ/(kg}\cdot\text{K)}$ ja noin puolet veden arvosta $4{,}18\,\text{kJ/(kg}\cdot\text{K)}$, mikä on jäälle tuttua.
+**Vastaus:** $Q \approx 53{,}9\,\text{kJ}$, kolme merkitsevää numeroa kuten lähtötiedot.
+**Järkevyys:** Jään sulattaminen ($50{,}1\,\text{kJ}$) vie yli kymmenkertaisesti sen energian, joka tarvitaan jään lämmittämiseen ($3{,}78\,\text{kJ}$), vaikka lämpötila ei muutu: sulaminen on energiavaltainen vaihe.
 
 ### b)
-**Annettu:** $m = 0{,}60\,\text{kg}$; kuvaajan vaakasuora osa alkaa kohdasta $Q = 20\,\text{kJ}$ ja päättyy kohtaan $Q = 220\,\text{kJ}$, lämpötila $0\,{}^\circ\text{C}$
-**Kysytty:** jään ominaissulamislämpö $s$
-**Periaate:** Kun lämpötila pysyy vakiona ja siirrettyä energiaa kertyy, energia ei nosta lämpötilaa vaan muuttaa olomuotoa: se sulattaa jään. Sulamiseen tarvittava energia on $Q = sm$ (luku *Olomuodon muutokset*).
-**Kuvaajan lukeminen:** Vaakasuoran osan päätepisteet ovat kaukana toisistaan, joten niistä luetaan $Q_1 = 20\,\text{kJ}$ ja $Q_2 = 220\,\text{kJ}$. Sulamiseen kuluu $Q_\text{s} = Q_2 - Q_1 = 200\,\text{kJ}$.
-**Kaava:** $Q_\text{s} = sm$, joten $s = \dfrac{Q_\text{s}}{m}$
-**Muunnokset:** Ei tarvita, koska vastaus halutaan yksikössä $\text{kJ/kg}$.
+**Annettu:** $m_\text{v} = 0{,}200\,\text{kg}$, $\Delta T_\text{v} = 24{,}0\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 24{,}0\,\text{K}$, $c_\text{v} = 4190\,\text{J/(kg}\cdot\text{K)}$
+**Kysytty:** energia $Q_\text{v}$, jonka vesi voi enintään luovuttaa
+**Periaate:** Jos jäätä on vielä jäljellä, vesi ei voi jäähtyä alle $0\,{}^\circ\text{C}$:n. Siksi vesi antaa energiaa enintään sen verran, kuin vapautuu, kun vesi jäähtyy $0\,{}^\circ\text{C}$:seen ($Q = cm\Delta T$, luku *Lämpötasapaino olomuodon muuttuessa*).
+**Kaava:** $Q_\text{v} = c_\text{v} m_\text{v}\,\Delta T_\text{v}$
+**Muunnokset:** Ei tarvita; tulos muutetaan lopuksi kilojouleiksi.
 **Sijoitus:** $$
 \begin{aligned}
-s &= \dfrac{200\,\text{kJ}}{0{,}60\,\text{kg}} \\
-&\approx 333\,\text{kJ/kg}
+Q_\text{v} &= 4190\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}200\,\text{kg} \cdot 24{,}0\,\text{K} \\
+&= 20\,112\,\text{J} \\
+&\approx 20{,}1\,\text{kJ}
 \end{aligned}
 $$
-**Vastaus:** $s \approx 3{,}3 \cdot 10^{2}\,\text{kJ/kg}$, kaksi merkitsevää numeroa. Taulukon arvo on $334\,\text{kJ/kg}$, joten tulos on sama kahden merkitsevän numeron tarkkuudella.
-**Järkevyys:** Sulamiseen kuluu $200\,\text{kJ}$ eli kymmenkertainen määrä jään lämmittämiseen kuluneeseen $20\,\text{kJ}$:iin verrattuna, vaikka lämpötila ei muutu: sulaminen on energiavaltainen vaihe. $333\,\text{kJ/kg}$ vastaa veden lämmittämistä noin $80\,\text{K}$.
+**Vastaus:** $Q_\text{v} \approx 20{,}1\,\text{kJ}$, kolme merkitsevää numeroa.
+**Järkevyys:** Sama energia riittäisi nostamaan koko veden lämpötilaa vain $24\,\text{K}$, ja se on selvästi vähemmän kuin kaiken jään sulattamiseen tarvittava $53{,}9\,\text{kJ}$.
 
 ### c)
-**Annettu:** $m = 0{,}60\,\text{kg}$, $c_\text{v} = 4{,}18\,\text{kJ/(kg}\cdot\text{K)}$; jää on sulanut kokonaan kohdassa $Q_2 = 220\,\text{kJ}$ (b-kohta); lopuksi $\Delta T = 20\,\text{K}$
-**Kysytty:** siirretty kokonaisenergia $Q$, kun lämpötila on $20\,{}^\circ\text{C}$
-**Periaate:** Energia säilyy: kokonaisenergia on jään lämmittämiseen, sulattamiseen ja sulamisveden lämmittämiseen siirretty energia. Kuvaajan mukaan kaksi ensimmäistä vaihetta vievät yhteensä $220\,\text{kJ}$, ja sen jälkeen veden lämpötila nousee $0\,{}^\circ\text{C}$:sta ($Q = cm\Delta T$, luku *Lämpötasapaino olomuodon muuttuessa*).
-**Kaava:** $Q = Q_2 + c_\text{v} m\,\Delta T$
-**Muunnokset:** Lämpötilan muutos $20\,{}^\circ\text{C} - 0\,{}^\circ\text{C} = 20\,{}^\circ\text{C}$ on $20\,\text{K}$.
-**Sijoitus:** $$
-\begin{aligned}
-Q &= 220\,\text{kJ} + 4{,}18\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 0{,}60\,\text{kg} \cdot 20\,\text{K} \\
-&= 220\,\text{kJ} + 50{,}2\,\text{kJ} \\
-&\approx 270\,\text{kJ}
-\end{aligned}
-$$
-**Vastaus:** $Q \approx 2{,}7 \cdot 10^{2}\,\text{kJ}$, kaksi merkitsevää numeroa.
-**Järkevyys:** Kuvaajan jatkuessa kohdan $220\,\text{kJ}$ jälkeen lämpötila nousee noin $0{,}40\,\text{K}$ kilojoulea kohti ($1 : (4{,}18 \cdot 0{,}60)$), joten $20\,\text{K}$ vaatii noin $50\,\text{kJ}$ lisää. Vesi lämpenee jäähän verrattuna loivemmin, koska veden $c$ on noin kaksinkertainen.
+**Kysytty:** lopputilanteen lämpötila ja se, onko jäätä jäljellä
+**Periaate:** Energia säilyy. Veden antama energia kuluu jään lämmittämiseen ja sulattamiseen. Verrataan sitä, kuinka paljon vesi voi enintään antaa ($Q_\text{v}$), siihen, kuinka paljon kukin vaihe tarvitsee.
+**Mallivastaus:** Vesi voi luovuttaa enintään $20{,}1\,\text{kJ}$ (b-kohta), mutta kaiken jään lämmittämiseen ja sulattamiseen tarvitaan $53{,}9\,\text{kJ}$ (a-kohta). Kaikki jää ei siis sula. Jään lämmittäminen $0\,{}^\circ\text{C}$:seen vie vain $3{,}78\,\text{kJ}$, joten se onnistuu, ja loput energiasta sulattaa osan jäästä. Lopputilassa astiassa on sekä jäätä että vettä. Jään ja veden yhteinen tasapainolämpötila on $0\,{}^\circ\text{C}$: jos se olisi suurempi, jään pitäisi sulaa kokonaan, ja jos se olisi pienempi, kaiken veden pitäisi jäätyä. Vesi voi kuitenkin luovuttaa $20{,}1\,\text{kJ}$, mikä on enemmän kuin jään lämmittämiseen $0\,{}^\circ\text{C}$:seen tarvittava $3{,}78\,\text{kJ}$, Siksi jää ehtii lämmetä $0\,{}^\circ\text{C}$:seen ja nestemäistä vettä jää jäljelle. Lopputila on siis $0\,{}^\circ\text{C}$, osa jäästä on sulanut ja osa jäänyt jäljelle.
 
 ### d)
-**Annettu:** $Q = 120\,\text{kJ}$; jään lämmittämiseen kului $Q_1 = 20\,\text{kJ}$ (a-kohta); $s = 333\,\text{kJ/kg}$ (b-kohta)
-**Kysytty:** sulanut massa $m_\text{s}$
-**Periaate:** Kohta $120\,\text{kJ}$ on kuvaajan vaakasuoralla osalla ($20\,\text{kJ} \ldots 220\,\text{kJ}$), joten lämpötila on $0\,{}^\circ\text{C}$ ja jää on osittain sulanut. Sulamiseen on käytetty energia $Q - Q_1$, ja se on $Q = sm$ sulaneelle massalle (luku *Olomuodon muutokset*).
-**Kaava:** $Q - Q_1 = s\,m_\text{s}$, joten $m_\text{s} = \dfrac{Q - Q_1}{s}$
+**Annettu:** $Q_\text{v} = 20{,}1\,\text{kJ}$ (b-kohta), jään lämmittämiseen kuluva energia $Q_1 = 3{,}78\,\text{kJ}$ (a-kohta), $s = 334\,\text{kJ/kg}$, $m_\text{j} = 0{,}150\,\text{kg}$
+**Kysytty:** jäljelle jäävä jään massa $m_\text{jäljellä}$
+**Periaate:** Lopputilassa lämpötila on $0\,{}^\circ\text{C}$ (c-kohta). Veden luovuttamasta energiasta $Q_1$ lämmittää jään $0\,{}^\circ\text{C}$:seen ja loppu sulattaa jäätä: $Q_\text{v} - Q_1 = s\,m_\text{s}$.
+**Kaava:** $m_\text{s} = \dfrac{Q_\text{v} - Q_1}{s}$ ja $m_\text{jäljellä} = m_\text{j} - m_\text{s}$
 **Muunnokset:** Ei tarvita: energiat ja $s$ ovat kilojouleina.
 **Sijoitus:** $$
 \begin{aligned}
-m_\text{s} &= \dfrac{120\,\text{kJ} - 20\,\text{kJ}}{333\,\text{kJ/kg}} \\
-&\approx 0{,}30\,\text{kg}
+m_\text{s} &= \dfrac{20{,}1\,\text{kJ} - 3{,}78\,\text{kJ}}{334\,\text{kJ/kg}} \\
+&\approx 0{,}0489\,\text{kg}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+m_\text{jäljellä} &= 0{,}150\,\text{kg} - 0{,}0489\,\text{kg} \\
+&\approx 0{,}101\,\text{kg}
 \end{aligned}
 $$
-**Vastaus:** Sulanutta jäätä on noin $0{,}30\,\text{kg}$, puolet massasta; kaksi merkitsevää numeroa. Lämpötila on edelleen $0\,{}^\circ\text{C}$.
-**Järkevyys:** Kohta $120\,\text{kJ}$ on vaakasuoran osan puolivälissä ($(20 + 220) : 2 = 120$), joten puolet jäästä on sulanut: $0{,}30\,\text{kg}$ on puolet massasta $0{,}60\,\text{kg}$.
+**Vastaus:** Jäätä on jäljellä noin $0{,}101\,\text{kg}$, kolme merkitsevää numeroa kuten lähtötiedot; lämpötila on $0\,{}^\circ\text{C}$.
+**Järkevyys:** Sulaneen jään osuus on $0{,}0489 : 0{,}150 \approx 33\,\%$, ja vesi luovutti $20{,}1\,\text{kJ}$ eli noin $37\,\%$ kaiken jään sulattamiseen tarvittavasta $53{,}9\,\text{kJ}$:sta; sulaneen jään osuus on pienempi kuin veden luovuttama osuus, koska osa luovutetusta energiasta kului jään lämmittämiseen eikä sulattamiseen.
 
 ### Yleisiä virheitä
-- a-kohdassa lämpötilan muutokseksi otetaan $0\,{}^\circ\text{C}$ tai $16\,{}^\circ\text{C}$ ja unohdetaan, että kuvaajan ensimmäinen osa alkaa miinusasteista, tai kilojoulet jätetään muuntamatta jouleiksi.
-- b-kohdassa sulamisenergiaksi otetaan koko $220\,\text{kJ}$ eikä vaakasuoran osan pituus $200\,\text{kJ}$.
-- c-kohdassa lasketaan vain veden lämmittäminen $50\,\text{kJ}$ ja unohdetaan jään lämmitys ja sulaminen.
-- d-kohdassa sulamisenergiaksi otetaan $120\,\text{kJ}$, jolloin tulos on $0{,}36\,\text{kg}$.
+- a-kohdassa jään lämmitys $3{,}78\,\text{kJ}$ unohdetaan tai lämpötilan muutokseksi otetaan $0\,{}^\circ\text{C}$ jään $-12{,}0\,{}^\circ\text{C}$:n sijasta.
+- b-kohdassa veden lämpötilan muutokseksi otetaan jään $12{,}0\,\text{K}$ veden $24{,}0\,\text{K}$:n sijasta.
+- c-kohdassa oletetaan, että kaikki jää sulaa tai että lopputilassa on pelkkää vettä, vaikka b-kohdan energia ei riitä sulattamaan kaikkea.
+- d-kohdassa jään lämmittäminen $0\,{}^\circ\text{C}$:seen unohdetaan, jolloin sulaneeksi saadaan $0{,}0602\,\text{kg}$ ja jäljelle $0{,}0898\,\text{kg}$.
 
 
 ### Hyväksytään myös
-- a-kohdassa taulukon arvo $2100\,\text{J/(kg}\cdot\text{K)}$ kuvaajalta luetun arvon sijasta, kunhan lukeminen on näkyvissä.
-- c-kohdassa vastaus $2{,}7 \cdot 10^{2}\,\text{kJ}$ tai $270\,\text{kJ}$.
+- a-kohdassa vastaus $54\,\text{kJ}$ ja b-kohdassa $20\,\text{kJ}$.
+- d-kohdassa jäljellä olevalle jäälle vastaus $0{,}10\,\text{kg}$ tai sulaneen jään massa $0{,}049\,\text{kg}$ perusteltuna jäljelle jäävän massan laskulla.

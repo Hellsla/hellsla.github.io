@@ -298,7 +298,7 @@
           "id": "a",
           "kind": "graph",
           "points": 5,
-          "text": "Draw a graph of the mass of water vaporised as a function of the power of the heater, and fit a suitable model to the points.",
+          "text": "Draw a graph of the mass of water vaporised as a function of the power of the heater, fit a suitable model to the points and extend the fitted line as a dashed line to the horizontal axis.",
           "hints": [
             "Which quantity does the group set and which is the measured result? Which one belongs on the horizontal axis?",
             "Plot the five points $(P,\\ \\Delta m)$ and fit a line that runs between the points. Look at whether it passes through the origin.",
@@ -548,7 +548,7 @@
         "fy3-6",
         "fy1-3"
       ],
-      "text": "An extract from a student group's report:\n\n> We poured $0.200\\,\\text{kg}$ of water at $40.0\\,{}^\\circ\\text{C}$ into a polystyrene cup. We took ice cubes from the freezer, weighed them quickly ($0.0500\\,\\text{kg}$) and dropped them into the water. We stirred until the ice had melted, and the temperature settled at $14.3\\,{}^\\circ\\text{C}$. We calculated the specific latent heat of fusion of ice to be $371\\,\\text{kJ/kg}$. So the table value $334\\,\\text{kJ/kg}$ is wrong, or the cup takes heat.\n\nThe temperature of the freezer was $-18.0\\,{}^\\circ\\text{C}$. For water $c = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$ and for ice $c = 2100\\,\\text{J/(kg}\\cdot\\text{K)}$.",
+      "text": "An extract from a student group's report:\n\n> We poured $0.200\\,\\text{kg}$ of water at $40.0\\,{}^\\circ\\text{C}$ into a polystyrene cup. We took ice cubes from the freezer, weighed them quickly ($0.0500\\,\\text{kg}$) and dropped them into the water. We stirred until the ice had melted, and the temperature settled at $14.3\\,{}^\\circ\\text{C}$. We calculated the specific latent heat of fusion of ice to be $371\\,\\text{kJ/kg}$. So the table value $334\\,\\text{kJ/kg}$ is wrong, or the cup takes heat.\n\nThe temperature of the freezer was $-18.0\\,{}^\\circ\\text{C}$. The cup was at room temperature ($21.0\\,{}^\\circ\\text{C}$) before the water was poured in. For water $c = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$ and for ice $c = 2100\\,\\text{J/(kg}\\cdot\\text{K)}$.",
       "parts": [
         {
           "id": "a",
@@ -617,7 +617,7 @@
             {
               "key": "conclusion",
               "points": 2,
-              "detail": "The conclusion does not hold: the corrected result agrees with the table value, and the difference came from a wrong assumption, not from the table. The cup does not explain the difference: it would have to take about $1890\\,\\text{J}$, but the heat capacity of a polystyrene cup is only a few $\\text{J/K}$."
+              "detail": "The conclusion does not hold: the corrected result agrees with the table value, and the difference came from a wrong assumption, not from the table. The cup does not explain the difference: it cools with the water and gives energy to the ice, so leaving it out would make the result smaller, not larger."
             }
           ]
         },
@@ -625,7 +625,7 @@
           "id": "c",
           "kind": "word",
           "points": 5,
-          "text": "The group wants to repeat the measurement more reliably. Suggest three improvements and justify which source of error each one affects.",
+          "text": "The group wants to repeat the measurement more reliably. Suggest three improvements, justify which source of error each one affects, and say how the uncertainty of the result can be estimated.",
           "hints": [
             "Go through the group's report step by step: at which steps can an error arise that affects the result?",
             "Write each improvement in the form: what the source of error is, how it distorts the result, and how the improvement removes or reduces it. The energy balance assumes that all the heat exchange takes place in the cup.",
@@ -963,148 +963,126 @@
     },
     {
       "id": "fy9-lampo-s8",
-      "title": "Heating a piece of ice",
+      "title": "Ice into water",
       "source": "example",
-      "source_note": "The experiment and its numbers are invented examples. The specific heat capacity of water is the MAFY table value.",
+      "source_note": "The situation and its numbers are invented examples. The specific heat capacities and the specific latent heat of fusion are table values.",
       "skills": [
         "fy3-7",
-        "fy3-14",
-        "fy3-6"
+        "fy3-14"
       ],
-      "figure": "fy3-7/melting-curve",
-      "text": "A piece of ice that has been in a freezer, of mass $0.60\\,\\text{kg}$, is heated steadily. The temperature of the ice at the start is $-16\\,{}^\\circ\\text{C}$. The graph shows the temperature $T$ of the ice as a function of the energy $Q$ transferred. Assume that all the energy transferred goes into the piece of ice and its meltwater. The specific heat capacity of water is $4.18\\,\\text{kJ/(kg}\\cdot\\text{K)}$.",
+      "text": "$0.200\\,\\text{kg}$ of water at $24.0\\,{}^\\circ\\text{C}$ is poured into an insulated container. $0.150\\,\\text{kg}$ of ice at $-12.0\\,{}^\\circ\\text{C}$ is dropped into the water. Assume that energy is transferred only between the water and the ice. The specific heat capacity of water is $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, that of ice $2100\\,\\text{J/(kg}\\cdot\\text{K)}$, and the specific latent heat of fusion of ice is $334\\,\\text{kJ/kg}$.",
       "parts": [
         {
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Determine the specific heat capacity of ice from the graph.",
+          "text": "How much energy is needed to warm the ice to $0\\,{}^\\circ\\text{C}$ and to melt all of it?",
           "hints": [
-            "On the first part of the graph the ice warms but does not melt. What is the relation between the energy and the change in temperature, and what must you read from the graph?",
-            "The energy needed for warming is $Q = cm\\Delta T$, so $c = \\dfrac{Q}{m\\,\\Delta T}$.",
-            "Read the end points of the first part: the energy $Q$ and the change in temperature. Convert kilojoules to joules before calculating and use the mass of the ice, $0.60\\,\\text{kg}$."
+            "The ice is below freezing. Which two stages must the ice go through before it is all water at $0\\,{}^\\circ\\text{C}$?",
+            "Warming the ice takes $Q_1 = c_\\text{i} m\\,\\Delta T$ and melting it takes $Q_2 = sm$. The total energy is their sum.",
+            "First find the change in temperature from $-12.0\\,{}^\\circ\\text{C}$ to $0\\,{}^\\circ\\text{C}$. Then calculate each energy and add them; keep the units consistent (joules or kilojoules)."
           ],
           "answer": {
-            "value": 2083,
-            "unit": "J/(kg·K)",
+            "value": 53.88,
+            "unit": "kJ",
             "tolerance": 0.02
           },
           "criteria": [
             {
-              "key": "graph_read",
-              "points": 1,
-              "detail": "The warming of the ice is read from the first part of the graph: $(0\\,\\text{kJ};\\ -16\\,{}^\\circ\\text{C})$ and $(20\\,\\text{kJ};\\ 0\\,{}^\\circ\\text{C})$."
-            },
-            {
               "key": "equation",
               "points": 1,
-              "detail": "$Q = cm\\Delta T$, so $c = \\dfrac{Q}{m\\,\\Delta T}$"
+              "detail": "$Q = c_\\text{i} m\\,\\Delta T + sm$"
             },
             {
               "key": "calculation",
-              "points": 1,
-              "detail": "$$\n\\begin{aligned}\nc &= \\dfrac{20\\,000\\,\\text{J}}{0.60\\,\\text{kg} \\cdot 16\\,\\text{K}} \\\\\n&\\approx 2083\\,\\text{J/(kg}\\cdot\\text{K)}\n\\end{aligned}\n$$"
+              "points": 2,
+              "detail": "$$\n\\begin{aligned}\nQ &= 2100\\,\\text{J/(kg}\\cdot\\text{K)} \\cdot 0.150\\,\\text{kg} \\cdot 12.0\\,\\text{K} + 334\\,\\text{kJ/kg} \\cdot 0.150\\,\\text{kg} \\\\\n&= 3.78\\,\\text{kJ} + 50.1\\,\\text{kJ} \\\\\n&\\approx 53.9\\,\\text{kJ}\n\\end{aligned}\n$$"
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$c \\approx 2.1 \\cdot 10^{3}\\,\\text{J/(kg}\\cdot\\text{K)}$, two significant figures"
+              "detail": "$Q \\approx 53.9\\,\\text{kJ}$, three significant figures like the data"
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 5,
-          "text": "Determine the specific latent heat of fusion of ice from the graph.",
+          "points": 3,
+          "text": "What is the most energy the water can give out while it cools to $0\\,{}^\\circ\\text{C}$?",
           "hints": [
-            "The graph has a part where the temperature does not change although energy is transferred. What happens to the ice then, and which interval must you read from the graph?",
-            "The energy needed for melting is $Q = sm$, so $s = \\dfrac{Q}{m}$.",
-            "Read the start and end points of the horizontal part on the horizontal axis. The energy used for melting is their difference. Use kilojoules or joules consistently."
+            "The temperature of the water falls as it gives energy to the ice. How far can the water cool if some ice is still left?",
+            "The energy given out by the water is $Q_\\text{w} = c_\\text{w} m_\\text{w}\\,\\Delta T_\\text{w}$.",
+            "Use the mass of the water, $0.200\\,\\text{kg}$, and the change in temperature $24.0\\,{}^\\circ\\text{C} - 0\\,{}^\\circ\\text{C}$."
           ],
           "answer": {
-            "value": 333,
-            "unit": "kJ/kg",
-            "tolerance": 0.02
-          },
-          "criteria": [
-            {
-              "text": "Recognises that while the temperature stays constant at $0\\,{}^\\circ\\text{C}$ the energy transferred melts the ice and does not raise the temperature.",
-              "tag": "concept",
-              "points": 1
-            },
-            {
-              "key": "graph_read",
-              "points": 1,
-              "detail": "The end points of the flat part are $20\\,\\text{kJ}$ and $220\\,\\text{kJ}$, so melting takes $200\\,\\text{kJ}$."
-            },
-            {
-              "key": "equation",
-              "points": 1,
-              "detail": "$Q = sm$, so $s = \\dfrac{Q}{m}$"
-            },
-            {
-              "key": "calculation",
-              "points": 1,
-              "detail": "$s = \\dfrac{200\\,\\text{kJ}}{0.60\\,\\text{kg}} \\approx 333\\,\\text{kJ/kg}$"
-            },
-            {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "$s \\approx 3.3 \\cdot 10^{2}\\,\\text{kJ/kg}$, two significant figures; the same as the table value $334\\,\\text{kJ/kg}$ to two significant figures."
-            }
-          ]
-        },
-        {
-          "id": "c",
-          "kind": "calc",
-          "points": 4,
-          "text": "The heating is continued until the temperature is $20\\,{}^\\circ\\text{C}$. How much energy has then been transferred in total?",
-          "hints": [
-            "The temperature rises above the melting point. What must have happened to the ice before the temperature can rise above $0\\,{}^\\circ\\text{C}$, and what is warming now?",
-            "The total energy is the sum of the energies of the stages: $Q = Q_\\text{ice+melting} + c_\\text{w} m\\,\\Delta T$, where the latter term is the warming of the meltwater.",
-            "Read from the graph how much energy has been transferred when the ice has just melted. Then calculate the warming of the water from $0\\,{}^\\circ\\text{C}$ to $20\\,{}^\\circ\\text{C}$ and add it."
-          ],
-          "answer": {
-            "value": 270.2,
+            "value": 20.11,
             "unit": "kJ",
             "tolerance": 0.02
           },
           "criteria": [
             {
-              "key": "graph_read",
-              "points": 1,
-              "detail": "The ice has melted completely at $220\\,\\text{kJ}$, and after that the temperature of the water rises from $0\\,{}^\\circ\\text{C}$."
-            },
-            {
               "key": "equation",
               "points": 1,
-              "detail": "$Q = Q_\\text{ice+melting} + c_\\text{w} m\\,\\Delta T$"
+              "detail": "$Q_\\text{w} = c_\\text{w} m_\\text{w}\\,\\Delta T_\\text{w}$"
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\nc_\\text{w} m\\,\\Delta T &= 4.18\\,\\text{kJ/(kg}\\cdot\\text{K)} \\\\\n&\\cdot 0.60\\,\\text{kg} \\cdot 20\\,\\text{K} \\\\\n&\\approx 50\\,\\text{kJ}\n\\end{aligned}\n$$ and $$\n\\begin{aligned}\nQ &\\approx 220\\,\\text{kJ} + 50\\,\\text{kJ} \\\\\n&\\approx 270\\,\\text{kJ}\n\\end{aligned}\n$$"
+              "detail": "$$\n\\begin{aligned}\nQ_\\text{w} &= 4190\\,\\text{J/(kg}\\cdot\\text{K)} \\cdot 0.200\\,\\text{kg} \\cdot 24.0\\,\\text{K} \\\\\n&\\approx 20.1\\,\\text{kJ}\n\\end{aligned}\n$$"
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$Q \\approx 2.7 \\cdot 10^{2}\\,\\text{kJ}$, two significant figures"
+              "detail": "$Q_\\text{w} \\approx 20.1\\,\\text{kJ}$, three significant figures"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 4,
+          "text": "What is the final state: what is the temperature in the container, and is there still ice? Justify your answer by comparing the results of parts a and b.",
+          "hints": [
+            "Is the energy given out by the water enough to melt all the ice?",
+            "Compare the energy of part b with the energy of part a. Is it at least enough to warm the ice to $0\\,{}^\\circ\\text{C}$?",
+            "If the container holds both ice and water at the same temperature, what must that temperature be? Explain why it cannot be higher or lower."
+          ],
+          "criteria": [
+            {
+              "text": "Compares the energy given out by the water ($20.1\\,\\text{kJ}$) with the energy needed to warm and melt the ice ($53.9\\,\\text{kJ}$) and concludes that not all the ice melts.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Concludes that $20.1\\,\\text{kJ}$ is enough to warm the ice to $0\\,{}^\\circ\\text{C}$ ($3.78\\,\\text{kJ}$), so part of the ice melts.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "The final state holds both ice and water, so the temperature is $0\\,{}^\\circ\\text{C}$: if it were higher, all the ice would have to melt, and if it were lower, all the water would have to freeze, but the water has time to warm the ice to $0\\,{}^\\circ\\text{C}$ and liquid water is left.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "The conclusion is justified by comparing the energies, not just stated: the temperature is $0\\,{}^\\circ\\text{C}$ and ice is left."
             }
           ]
         },
         {
           "id": "d",
           "kind": "calc",
-          "points": 3,
-          "text": "What mass of the piece of ice has melted when the energy transferred is $120\\,\\text{kJ}$?",
+          "points": 5,
+          "text": "How much ice is left when the temperature has settled?",
           "hints": [
-            "During melting the temperature does not change. How large a part of the $120\\,\\text{kJ}$ has already gone to something other than melting?",
-            "The energy used for melting is the total energy minus the energy $Q_1$ used to warm the ice: $m_\\text{m} = \\dfrac{Q - Q_1}{s}$.",
-            "Read from the graph how much energy warming the ice to $0\\,{}^\\circ\\text{C}$ required. Subtract it from $120\\,\\text{kJ}$ and divide by the latent heat of fusion. Check on the graph that $120\\,\\text{kJ}$ lies on the horizontal part."
+            "Part of the energy given out by the water goes to warming the ice to $0\\,{}^\\circ\\text{C}$. Where does the rest go?",
+            "The mass of ice that melts is $m_\\text{melt} = \\dfrac{Q_\\text{w} - Q_1}{s}$, and the mass left is $m_\\text{i} - m_\\text{melt}$.",
+            "Calculate the energy $Q_1$ that warms the ice as in part a, subtract it from the energy of part b and divide by the specific latent heat of fusion. Finally subtract the result from the initial mass of the ice."
           ],
           "answer": {
-            "value": 0.3,
+            "value": 0.1011,
             "unit": "kg",
             "tolerance": 0.03
           },
@@ -1112,17 +1090,22 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "The energy used for melting is $Q - Q_1$, and $m_\\text{melted} = \\dfrac{Q - Q_1}{s}$, where $Q_1 = 20\\,\\text{kJ}$ went into warming the ice."
+              "detail": "$m_\\text{melt} = \\dfrac{Q_\\text{w} - c_\\text{i} m_\\text{i}\\,\\Delta T_\\text{i}}{s}$ and $m_\\text{left} = m_\\text{i} - m_\\text{melt}$"
             },
             {
               "key": "calculation",
-              "points": 1,
-              "detail": "$$\n\\begin{aligned}\nm_\\text{melted} &= \\dfrac{(120 - 20)\\,\\text{kJ}}{333\\,\\text{kJ/kg}} \\\\\n&\\approx 0.30\\,\\text{kg}\n\\end{aligned}\n$$"
+              "points": 2,
+              "detail": "$$\n\\begin{aligned}\nm_\\text{melt} &= \\dfrac{20.1\\,\\text{kJ} - 3.78\\,\\text{kJ}}{334\\,\\text{kJ/kg}} \\\\\n&\\approx 0.0489\\,\\text{kg}\n\\end{aligned}\n$$ and $$\n\\begin{aligned}\nm_\\text{i} &= 0.150\\,\\text{kg} - 0.0489\\,\\text{kg} \\\\\n&\\approx 0.101\\,\\text{kg}\n\\end{aligned}\n$$"
             },
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "$0.30\\,\\text{kg}$ is half of the mass, and $120\\,\\text{kJ}$ is halfway along the flat part; the temperature is $0\\,{}^\\circ\\text{C}$."
+              "detail": "$0.101\\,\\text{kg}$ is less than the initial mass of ice, $0.150\\,\\text{kg}$, but more than half of it: the water gave out only about $20\\,\\text{kJ}$ while melting all the ice would have needed $54\\,\\text{kJ}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$m \\approx 0.101\\,\\text{kg}$, three significant figures like the data"
             }
           ]
         }
@@ -1130,8 +1113,7 @@
       "links": {
         "math": "fy3-7",
         "concept": "fy3-7",
-        "communication": "fy3-6",
-        "graph": "fy3-7"
+        "communication": "fy3-14"
       }
     }
   ]

@@ -1,22 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: cc078aeb3697aa69
+CONTENT-HASH: f601a77c04af2a8d
 
-This is a round 2 delta review of the `hints` in `sovella/tasks.json`. I judged them against each part's rubric, answer and `sovella/solutions.md`.
+This is a round 3 full review of the unit texts and the Sovella set (en). The round 2 blocking item is fixed.
 
 ## Blocking
 
-None. The three round 1 findings are resolved:
-- s3 a, hint 2: it now says to fit a line between the points and to check whether it passes through the origin. It no longer points to the vertical axis. This agrees with rubric criterion 3 (the line is not forced through the origin) and with the horizontal-axis intercept used in c.
-- s3 b, hint 2: it now gives the solution's energy balance $(P - P_\text{h})\,t = r\,\Delta m$, so the slope is $t/r$. This is the same model as rubric criterion 2, not the one-point model that d criticises.
-- s6 d, hint 2: it now asks which object can give energy to the air at a high power for the whole descent. It no longer implies that the brake discs give no energy to the air, so it agrees with c (about $40\,\%$ goes to the air) and with the rubric.
+None.
 
 ## Polish
 
-1. s3 b, hint 1 (en). "The heater supplies energy that the water takes as it vaporises" still suggests that all of the heater energy goes into vaporisation. Hint 2 corrects this, so it is not an error. Suggested text: "Most of the heater's energy vaporises water. Which feature of the graph tells how much more water vaporises when the power increases?"
+1. s3 d model answer and the s3 figure: they use $P_\text{h}$, but English defines no such symbol (elsewhere it is $P_\text{loss}$).
+2. s7 d, hint 2: it says "resistor", but the task says "element".
+3. s8 d, calculation criterion: the second line writes $m_\text{i} = 0.150 - 0.0489$. It should be $m_\text{left}$, as in the solution.
+4. s8 b reasonableness: "would raise the temperature of all the water by only 24 K" is circular. Only the comparison with $53.9\,\text{kJ}$ is needed.
 
 ## Checked
 
-- I recomputed s3 with a least-squares fit: the slope is $0.1326\,\text{g/W}$, the intercept is $-9.1\,\text{g}$, the horizontal-axis intercept is $69\,\text{W}$, $r = 2.26\,\text{MJ/kg}$, and the one-point result is $12$–$13\,\%$ too high. These agree with the answers and the rubric's accepted ranges. No hint states a part's final answer.
-- s6 a–d: the $0.85$ share, the conversions $h = 250\,\text{m}$ and $s = 4.0\,\text{km}$, and the energy chain are unchanged from round 1 and correct.
-- The symbols match the solutions: $P_\text{loss}$ (as in the English solutions), $m_\text{discs}$, $Q_\text{brakes}$. Numbers with units are in LaTeX with a decimal point. The physics is the same as in the fi hints.
-- I ran the hash at the start and at the end, and it was the same both times.
+- s8 c model answer and criterion 3 (the changed text). The physics is now right. Below $0\,{}^\circ\text{C}$ no liquid can stay, so all the water would have to freeze. Cooling the water to $0\,{}^\circ\text{C}$ alone already gives $20.1\,\text{kJ}$, which is more than the $3.78\,\text{kJ}$ the ice can take before it reaches $0\,{}^\circ\text{C}$, so the ice reaches $0\,{}^\circ\text{C}$ and water is left. The false "the water only gives out energy" argument is gone. Criterion 3 matches the model answer and asks only what the task gives. Part c has 4 points (1+1+1+1).
+- I recomputed every answer in one script with my own formulas from the task data, and also ran answers.py. Results: s1 21.88 GJ and 17.37 h; s2 81.6 K, 1.67 kW, 35.8 % and 33.5 kg; s3 least-squares slope 0.1326 g/W, r = 2.26 MJ/kg, intercept 68.9 W, one-run value 2.54 MJ/kg; s5 370.8 and 333.0 kJ/kg; s6 31.5 K, 133.7 K, 7.52 kW and 40.2 %; s7 0.222 K/s, 900 J/(kg·K) and 360 s; s8 53.88 kJ, 20.11 kJ, 0.0489 kg melted, 0.1011 kg left, and the wrong-path value 0.0898 kg. These agree with tasks.json and the solutions.
+- inquiry.json numerics and every mistake value, recomputed: aineisto 2083 (1250, 20833, 129.6); amme 13.79 (11.76, 10.81, 464); juhlajaat 2.027 (12.78, 2.24, 2.164); masto 180 mm (0, 1073, 90); katko 0.886 K (0.000246, 0.454, 886); tarkistus-2 3.88 kg (0.573, 0.00108, 0.0647); lt-5 8.4 kJ, 33.4 kJ and 25 g. Every choice task has exactly one correct option, and its feedback is right.
+- In unit.md the formulas and their conditions are correct, and the heating-curve figure is to scale (21, 355 and 774 kJ).
+- The rubric points add up for every part of s8. The scope is FY3.
+- The hash was the same at the start and at the end (f601a77c04af2a8d).
