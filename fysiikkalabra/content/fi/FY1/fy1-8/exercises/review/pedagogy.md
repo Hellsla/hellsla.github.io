@@ -1,13 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: c768525a69b2d6df
-
+CONTENT-HASH: 09de08280b31d094
 ## Blocking
-- none
-
 ## Polish
-- none
-
+- L2-05 now asks for a fourth thing (name an uncontrolled variable) in a task that already has three calculations plus a judgement; acceptable at level 2, but watch the load.
 ## Checked
-- Delta: the sign fix r = -ΔT/Δt in the cooling-rate steps (two places) judged in context: with ΔT = T_end - T_start negative, the next line (T_start - T_end)/(t_end - t_start) follows exactly and r is positive.
-- Matches the Sijoitus values (2,4 / 1,0 K/min; 2,0 K/min) and the rest of the solution; no answer disclosed, no step skipped.
-- No exercise, figure or feedback text changed; earlier PASS stands for the rest.
+delta L2-05: the removed "changes only mass" claim would have contradicted the figure; the text now says the balls differ in size and material, and the new question (name one uncontrolled variable) is answerable from the figure description (orange plastic ball, steel ball) and the solution names it.
+solution adds the fairness point after the overlap conclusion, so the statistics and variable-control reasoning stay in order; answer 100 % unchanged.
+delta L3-03: "mittaustoisto" to "mittauskerta" (fi, fi-easy) removes a wrong word; answer 4 repetitions unchanged.
