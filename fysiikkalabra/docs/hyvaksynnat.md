@@ -504,3 +504,14 @@ Koordinaattori näytti chatissa PR #1059:n kuvat (head 75e44dd; `docs/audits/44-
 
 Opettajan vastaus sanatarkasti: "joo".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 191, docs/hyvaksynnat.md`. Myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-03 klo 05.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa PR #1055:n kuvat (head 3b79ee1; `docs/audits/esitys-pedagogiikka/simulaatio/jalkeen-1280-askel1.png`, `-askel2.png`, `jalkeen-390-askel1.png`) ja kaksi huomiota (voimamittarin asteikko 0–2500 N; askeleen 2 kysymys viittaa "taulukoidesi" riveihin). Kysymys: "hyväksytkö dian sellaisenaan, vai korjataanko jompikumpi kohta?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 192 | #1055 (head 3b79ee1) | Esitys `ruukkilabran-pedagogiikka.html`: uusi dia 5 "Ensin ennuste, sitten simulaatio." (kaksi askelta) | Dia sellaisenaan: otsikko, tunniste "Vaiheet 2 ja 3", askelmerkinnät, FY3-luvun 1 kysymykset sanatarkasti ja simulaation kuvakaappaukset kuvateksteineen. |
+
+Opettajan vastaus sanatarkasti: "hyväksyn, hyväksyn".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 192, docs/hyvaksynnat.md`. Myöhempi muutos (muu kuin main-merge) tarvitsee uuden hyväksynnän.
