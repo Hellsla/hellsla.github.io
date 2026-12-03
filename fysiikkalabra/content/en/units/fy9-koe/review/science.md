@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 049d6110ec8ce1a0
+CONTENT-HASH: 6a31457270b02d57
 
-Blocking:
-None. The only change since the round-2 PASS (0b94217cb456d44d) is the last item of *Common mistakes*: "More answers are left than are allowed, so only the lowest-scoring ones are counted." The rule under *Limits and rules worth knowing* says the score is counted from the allowed number of answers with the lowest points, and the new item agrees with it. The old wording contradicted it; the change removes that inconsistency.
+## Blocking
+None. This is a delta review of the new block *Which modules the tasks come from* (pie figure and note) since base 8bf5391efe. The rest of the unit's PASS stands.
 
-Polish:
+## Polish
 - Carried, still open: in s1 *Hyväksytään myös*, accepting 214 W with its precision "justified by the result of part a" contradicts the c rubric, which asks for two figures because of the 18 N force.
 - Carried, still open: in s3 c, the answer and *Hyväksytään myös* justify two figures partly by "the time 6.0 h". The task sets that time span ("six hours later"), so it is exact (NOTES §2). The mass 0.50 kg alone gives two figures.
-- Experimental example: adding "timing from the moment of release" and "air resistance negligible" would complete the conditions of h = ½gt². (C-level.)
+- Carried: in the experimental example, adding "timing from the moment of release" and "air resistance negligible" would complete the conditions of h = ½gt². (C-level.)
 
-Checked:
-- `units.py hash fy9-koe --lang en` gave 049d6110ec8ce1a0 at the start and at the end.
-- Full re-read of unit.md, inquiry.json, teacher.md, tasks.json, solutions.md and answers.py. One script recomputed every number with my own formulas beside the stated ones. That covers the fall (9.90 m/s, 35.7 km/h), the worked example (4.725 kWh; estimate 18 MJ; 2.4 h at 2 kW), the time budget (sums to 360 min), the hook and "Two answers" (71.1 N; 7.1 N gives 0.111 m/s²), and pred-1/3/4/6. It also covers all 12 numeric review-test answers with every mistake value and check-2. For the task set it covers s1 a–e (36 198.9 J, 134.07 W, 214.07 W, 262.7 kJ, 12 %, 321 kJ at 18 %) and s2 (k = 2.490 Ω/m, b = 0.409 Ω, ρ = 4.89·10⁻⁷ Ω·m, single-point 8.93·10⁻⁷). It also covers s3 (1.455 W) and s4 (86.2 %, 97 s, 1.9 %). All agree, and answers.py prints the same values.
-- Every choice item (pred-1…6, the 12 choice items of the review test, check-1) has exactly one correct option, and each distractor's feedback is physically right. Rubric totals: s1 15, s2 16, s3 14, s4 16. Every criterion asks only for what its task gives. The scope stays within FY1–FY8, and P1 wording holds (energy becomes internal energy).
+## Checked
+- Hash at start and end: `units.py hash fy9-koe --lang en` gave 6a31457270b02d57 both times. `git diff 8bf5391efe 75e44dddf4` covers the whole delta; nothing in the unit changed between 75e44dd and HEAD.
+- Percentages: one script computed 100·n/160 from `PIE` (4, 9, 24, 25, 27, 22, 24, 25; sum 160): 2,5 · 5,625 · 15,0 · 15,625 · 16,875 · 13,75 · 15,0 · 15,625. Round half up gives 3 · 6 · 15 · 16 · 17 · 14 · 15 · 16, which sum to 102 (rounding only). The code's `int(100*v/total + 0.5)` is round half up, and 2,5 is exact in binary, so FY1 gives 3.
+- Slices: the same script recomputed every arc end point from 40° clockwise from the top. All eight `path`s match within 0,5 SVG units (the `n()` rounding), so each slice angle is proportional to its count.
+- Figure = text = aria-label: the labels FY1…FY8 with their percentages, the aria-label's eight values, "2–11", "16", "160" and "pyöristetyt/rounded" agree with each other and with the intro sentence. The leader line of each label starts at its own slice's mid-angle.
+- Exam-structure consistency: Kokeen rakenne says 11 tasks, with Osa I compulsory (one task), Osa II 4 of 7 and Osa III 2 of 3. So tasks 2–11 are the 10 optional tasks, of which 6 are answered, and 16 × 10 = 160. Spring 2019 – autumn 2026 is 8 years × 2 = 16 exams. "Optional tasks" is right. Whether every exam since 2019 numbered its optional tasks exactly 2–11 is the teacher's data; I could not verify it here (no source in the repo), and the block's note marks it as a preliminary classification.
+- The claim "one main module, although many tasks combine several" is correct framing for a single-label count and leaves no wrong picture. No physics claim is made.
+- Screenshots `docs/audits/44-6/fi-jalkeen-390.png`, `en-jalkeen-1280.png` and `fi-easy-jalkeen-1280.png` show the rendered labels with the same eight values, and no label overlaps another or a slice.
+- Translation against fi: same facts and numbers (tasks 2–11, 16 exams, spring 2019 – autumn 2026, 160 tasks, one main module, eight percentages, "preliminary classification, not an official YTL statistic"). "Main module" renders "pääosa" correctly. figures.json maps the fi aria-label to the en one word for word in meaning.

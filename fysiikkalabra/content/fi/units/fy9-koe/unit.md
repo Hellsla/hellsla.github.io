@@ -109,6 +109,38 @@ Selaa kaikki tehtävät ennen kuin valitset yhtäkään. Merkitse jokaisen viere
 
 Vaativankin tehtävän alakohdat voivat olla sinun saavutettavissasi. Tehtävän pisteet kertyvät yleensä kohdittain, ja alkukohdat ovat usein helpompia kuin loppu. Lue siis kaikki alakohdat, ennen kuin hylkäät tehtävän. Toisaalta tehtävä, joka näyttää helpolta ensimmäisellä rivillä, voi vaatia jotain, mitä et osaa. Tarkista siis myös, ettei mikään kohta vaadi sellaista, mitä et osaa.
 
+### Mihin moduuleihin tehtävät jakautuvat
+Kuvassa on valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 16 kokeessa (kevät 2019 – syksy 2026), yhteensä 160 tehtävää. Jokainen tehtävä on luokiteltu yhteen pääosaan, vaikka moni tehtävä yhdistää useita moduuleja.
+
+<svg data-fig="pie" viewBox="0 0 600 330" role="img" aria-label="Piirakkadiagrammi: fysiikan ylioppilaskokeen valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 16 kokeessa, yhteensä 160 tehtävää, pyöristetyt osuudet. FY1 3 prosenttia, FY2 6, FY3 15, FY4 16, FY5 17, FY6 14, FY7 15 ja FY8 16 prosenttia. Alustava luokittelu, ei virallinen tilasto." style="max-width:100%;font-size:24px">
+  <path d="M300,165 L364.5,88.5 A100,100 0 0 1 375.5,99.5 Z" fill="#f1dfb5" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M300,165 L375.5,99.5 A100,100 0 0 1 393.5,129.5 Z" fill="#ffc078" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M300,165 L393.5,129.5 A100,100 0 0 1 383.5,220 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M300,165 L383.5,220 A100,100 0 0 1 301,265 Z" fill="#b2f2bb" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M300,165 L301,265 A100,100 0 0 1 213,214.5 Z" fill="#a5d8ff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M300,165 L213,214.5 A100,100 0 0 1 206,131 Z" fill="#f2a69c" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M300,165 L206,131 A100,100 0 0 1 272,69 Z" fill="#a9d1f0" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M300,165 L272,69 A100,100 0 0 1 364.5,88.5 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="321.5" y1="63" x2="434" y2="34" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="440" y="21" width="92" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{FY8}\ 16\,\%$</div></foreignObject>
+  <line x1="373" y1="91" x2="434" y2="69.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="440" y="56.5" width="80" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{FY1}\ 3\,\%$</div></foreignObject>
+  <line x1="389.5" y1="111.5" x2="434" y2="101.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="440" y="88.5" width="80" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{FY2}\ 6\,\%$</div></foreignObject>
+  <line x1="403.5" y1="176.5" x2="434" y2="179.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="440" y="166.5" width="92" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{FY3}\ 15\,\%$</div></foreignObject>
+  <line x1="350" y1="256.5" x2="434" y2="282.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="440" y="269.5" width="92" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{FY4}\ 16\,\%$</div></foreignObject>
+  <line x1="228.5" y1="89" x2="166" y2="67.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="68" y="54.5" width="92" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:22px">$\text{FY7}\ 15\,\%$</div></foreignObject>
+  <line x1="196.5" y1="174" x2="166" y2="176.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="68" y="163.5" width="92" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:22px">$\text{FY6}\ 14\,\%$</div></foreignObject>
+  <line x1="248" y1="255" x2="166" y2="281" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="68" y="268" width="92" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:22px">$\text{FY5}\ 17\,\%$</div></foreignObject>
+</svg>
+
+**Alustava luokittelu, ei YTL:n virallinen tilasto.** Osuudet ovat suuntaa antavia.
+
 ### Ajankäyttö
 Lue kokeen ohjeet ensin: niissä sanotaan, mihin tehtäviin vastataan ja kuinka moneen. Jaa aika suunnilleen tehtävien pisteiden mukaan. Kuudessa tunnissa on $360\,\text{min}$. Jos varaat lukemiseen, valintaan ja tarkistukseen yhteensä noin $50\,\text{min}$, Osalle I jää noin $60\,\text{min}$, kullekin Osan II tehtävälle noin $35\,\text{min}$ ja kullekin Osan III tehtävälle noin $55\,\text{min}$. Jos jumiudut, kirjoita se, minkä osaat, ja palaa tehtävään myöhemmin.
 
