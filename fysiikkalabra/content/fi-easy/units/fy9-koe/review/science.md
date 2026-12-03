@@ -1,38 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: a17583bef5e19653
-
-This is the full review for round 2 of the fi-easy unit and its task set. The hash was a17583bef5e19653 at the start and at the end.
+CONTENT-HASH: 8f14c57c2ec72c85
 
 ## Blocking
-None.
+None. This is a delta review of the new block *Mihin moduuleihin tehtävät kuuluvat* (pie figure and note) since base 8bf5391efe. The rest of the unit's PASS stands.
 
 ## Polish
-These items from round 1 are still open. None of them is an error in the physics.
 - **s1 c and s3 c, "Hyväksytään myös":** both still give the precision point for a reason that is wrong. In s1 c the reason is a-kohdan tulos, but $18\,\text{N}$ is the value that limits the answer. In s3 c the reason is $15{,}0\,\text{K}$, but $0{,}50\,\text{kg}$ limits the answer.
 - **s3 c Vastaus:** it names "ajassa $6{,}0\,\text{h}$" as a value that limits the answer. The task sets this time, so it is exact.
 - **s4 a:** the plan heats the water to $90\,{}^\circ\text{C}$, but it reads the end temperature "kun keitin on sammunut".
 - **testi-16, option 4 feedback:** it gives where the meters are connected as the reason they barely change the circuit. The real reason is their resistances.
 - **pred-2:** the prompt does not say the sled starts from rest (category C).
+- New, not blocking (approved wording, only a note): "laitettu yhteen pääosaan" means a main module. Right after the exam's "Osa I–III", an S2 reader may take "pääosa" to mean an exam part. "Päämoduuliin" would be clearer, if the teacher reopens the text. (6)
 
 ## Checked
-- **The fix in "Vastauksen tarkkuus".** The text now says "kaavan kokonaislukukertoimet, kuten $2$ kaavassa $a = \tfrac{2s}{t^2}$". This is correct, and the formula it cites appears earlier in the same section. The rule now agrees with every precision statement in the unit:
-  - $145\,\text{kg}$ gives three significant figures (Esimerkki);
-  - $18\,\text{N}$ gives two (s1 c and s1 d);
-  - $120\,\Omega$ and $315\,\text{kPa}$ give three (kertaustesti).
-- **Recomputation.** One script of my own recomputed every number. The results are printed next to the text's values, and all agree within rounding:
-  - the fall example: $9{,}9\,\text{m/s}$, which is $36\,\text{km/h}$;
-  - the time budget: $310 + 50 = 360\,\text{min}$;
-  - the graph figure: slope $0{,}62\,\text{m/s}$, and both read points lie on the drawn line in SVG coordinates;
-  - the bath: $4{,}73\,\text{kWh}$, and more than $2\,\text{h}$ at $2\,\text{kW}$;
-  - the hook and Tutki A/B: $71\,\text{N}$, $7{,}1\,\text{N}$ and $0{,}11\,\text{m/s}^2$;
-  - pred-1, pred-3, pred-4 and pred-6;
-  - all 12 numeric answers of the kertaustesti, every `mistakes` value and every reasonableness figure (for example $38\,\text{kPa}$, $1{,}68$, $3{,}2\,\text{s}$, $30\,\text{g}$ and $1{,}89\,\text{eV}$);
-  - check-2: $0{,}44\,\text{m/s}^2$, and mistakes $1{,}6$ and $900$;
-  - Sovella s1: $36{,}2\,\text{kJ}$, $134\,\text{W}$, $214\,\text{W}$, $80\,\text{W}$, $263\,\text{kJ}$, $12\,\%$, about 8 climbs and $320\,\text{kJ}$;
-  - Sovella s2: fit $k = 2{,}49\,\Omega/\text{m}$ and $b = 0{,}41\,\Omega$, line values $0{,}91$ and $2{,}90\,\Omega$, $\rho = 4{,}89\cdot10^{-7}\,\Omega\,\text{m}$, single-point value $8{,}9\cdot10^{-7}$, copper $0{,}02$–$0{,}1\,\Omega$, ratio about 30;
-  - Sovella s3: $31\,425\,\text{J}$, $1{,}45\,\text{W}$, and more than $5000\,\text{W}$ for the hours mistake;
-  - Sovella s4: $86\,\%$, $97\,\text{s}$ and $1{,}9\,\%$.
-- **answers.py and figures.py** match the task data.
-- **Choice items.** Every choice item has exactly one correct option, and every distractor's feedback is correct. The ice–water, 3 dB, induction, photoelectric and line-spectrum items follow the guardrails, and energy goes to "sisäenergiaksi".
-- **Rubrics.** They total 15, 16, 14 and 16 points. Each criterion asks only for what its task gives.
-- **Data.** Every Sovella data set is marked "source: example". The exam structure is internally consistent: 1 + 4 + 2 = 7 answers, and 20 + 60 + 40 = 120 points.
+- Hash at start and end: `units.py hash fy9-koe --lang fi-easy` gave 8f14c57c2ec72c85 both times. `git diff 8bf5391efe 75e44dddf4` covers the whole delta; nothing in the unit changed between 75e44dd and HEAD.
+- Percentages: one script computed 100·n/160 from `PIE` (4, 9, 24, 25, 27, 22, 24, 25; sum 160): 2,5 · 5,625 · 15,0 · 15,625 · 16,875 · 13,75 · 15,0 · 15,625. Round half up gives 3 · 6 · 15 · 16 · 17 · 14 · 15 · 16, which sum to 102 (rounding only). The code's `int(100*v/total + 0.5)` is round half up, and 2,5 is exact in binary, so FY1 gives 3.
+- Slices: the same script recomputed every arc end point from 40° clockwise from the top. All eight `path`s match within 0,5 SVG units (the `n()` rounding), so each slice angle is proportional to its count.
+- Figure = text = aria-label: the labels FY1…FY8 with their percentages, the aria-label's eight values, "2–11", "16", "160" and "pyöristetyt/rounded" agree with each other and with the intro sentence. The leader line of each label starts at its own slice's mid-angle.
+- Exam-structure consistency: Kokeen rakenne says 11 tasks, with Osa I compulsory (one task), Osa II 4 of 7 and Osa III 2 of 3. So tasks 2–11 are the 10 optional tasks, of which 6 are answered, and 16 × 10 = 160. Spring 2019 – autumn 2026 is 8 years × 2 = 16 exams. "Optional tasks" is right. Whether every exam since 2019 numbered its optional tasks exactly 2–11 is the teacher's data; I could not verify it here (no source in the repo), and the block's note marks it as a preliminary classification.
+- The claim "one main module, although many tasks combine several" is correct framing for a single-label count and leaves no wrong picture. No physics claim is made.
+- Screenshots `docs/audits/44-6/fi-jalkeen-390.png`, `en-jalkeen-1280.png` and `fi-easy-jalkeen-1280.png` show the rendered labels with the same eight values, and no label overlaps another or a slice.
+- Translation against fi: same facts and numbers (tasks 2–11, 16 exams, spring 2019 – autumn 2026, 160 tasks, eight percentages, "Luvut on pyöristetty", preliminary and not official). The aria-label in unit.md equals the figures.json translation.

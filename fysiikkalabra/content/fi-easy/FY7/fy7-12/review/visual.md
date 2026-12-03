@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 59e006ea546b1e0a
+CONTENT-HASH: 221fb99fe8d3de32
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- batch delta review (round 2): fy7-12 (fi-easy) built page, every "Pysähdy ja mieti" block rendered with the answer open and photographed at 360 px (examined for the long chains) and measured at 360 and 1280 px: label, question, Vastaus summary, KaTeX (no red source, no clipped formula, no overflow), decimal comma, units, answer chains laid out as rows; check_layout.py clean at 360/390/1280. The round 1 clip in fy7-1 block 3 is fixed by the shared component. Listed older captures not reopened (unchanged old content). Vanhan sisällön löydökset: none.
+- batch delta review: opened fig-row-1280 (total internal reflection figure; labels legible, nothing clipped); the packet showed no text diff for this lesson, only teacher-approved figures.

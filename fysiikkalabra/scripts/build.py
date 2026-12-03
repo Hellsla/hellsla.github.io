@@ -1907,6 +1907,7 @@ for _page in SITE.rglob("*.html"):
     if "<table" in _new: _new = tablefit.fit(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # no table scrolls sideways (2026-11-08)
     if 'class="ch-box"' in _new: _new = tablefit.cards(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # a card's very long word breaks at a syllable (2026-11-11)
     if 'class="kc-item"' in _new: _new = tablefit.kc_items(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # the card list without scripts (work queue 8d)
+    if 'practice-task' in _new: _new = tablefit.practice_titles(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # a Sovella task title's very long word breaks at a syllable (work queue 44.7)
     if _new != _old: _page.write_text(_new)
 if SITE.name == "site.tmp":                      # check the render, then swap it in; the old site comes back if the swap fails
     expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "jatka.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + "manifest.webmanifest" for l in LANGS] + card_files + assets

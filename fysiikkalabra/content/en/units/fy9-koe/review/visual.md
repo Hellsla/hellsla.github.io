@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 049d6110ec8ce1a0
+CONTENT-HASH: 6a31457270b02d57
 
 ## Blocking
 (none)
@@ -10,13 +10,11 @@ CONTENT-HASH: 049d6110ec8ce1a0
 - [Minor] "A straight line is fitting when the points lie near a line" — "fitting" reads oddly — "suitable" / "appropriate".
 - [Minor] Answer A in "Why a bare number is not enough" has no units on purpose; a reader may take it as a slip — optionally flag it in the text.
 - [Minor] sovella/solutions.md figure `fy9-koe-s2-graph` sits only in a closed solution and was not captured; check it when the exercise set is reviewed.
+- [Minor] pie figure — FY5 (#a5d8ff) and FY7 (#a9d1f0) are almost the same pale blue; they are not adjacent and each slice is labelled, so colour is never the carrier, but a slightly different tint would help — optional.
+- [Minor] note under the pie — the bold lead sentence looks like a heading at 390 px just above the next ### heading — acceptable, the wording is approved.
 
 ## Checked
-- contact-1 (triage of opening, Ennusta, Tutki, Teoria start).
-- intro-1280: hero (laptop with graph, notebook with force diagram, clock, bottle) clear, no labels, palette respected; learn list and prior knowledge fit.
-- selita-1280-3: both tables, `steps` figure (seven cards legible, aria-label matches).
-- selita-1280-5, -6: verbal-answer text with inline maths, command-word table, `graph` figure (axes with units, points distinct from fit, ringed read points, dashed Δt/Δx) and display k = Δx/Δt.
-- The round-2 changes are wording only; no layout, overflow or maths regression is visible in these captures. Other stages were judged in round 1 and are unchanged in structure.
-
-## Scores
-illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4
+- Opened en-jalkeen-390.png and en-jalkeen-1280.png (docs/audits/44-6/); also fi, en, fi-easy at both widths compared with each other.
+- Pie: eight slices clockwise, labels "FY n p %" in LaTeX on leader lines, left/right columns, no overlap among FY8/FY1/FY2 (pushed 32 units apart), nothing clipped, leader lines clear of slices, muted grey lines readable, dark outlines give slice contrast, transparent background (sits on the white figure card like neighbours).
+- Figure code read (figures.py pie, SVG in unit.md): thin space in `\,\%`, labels via fig-tex foreignObject, aria-label matches the facts, percents 3·6·15·16·17·14·15·16 match the data.
+- Heading, intro paragraph (about 40 words) and note read; language of the block judged for en; no mistranslation or inconsistency found. Preview build not rendered; relied on the six captures.
