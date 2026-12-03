@@ -1,17 +1,38 @@
 VERDICT: PASS
-CONTENT-HASH: fd8b16d7df33e741
+CONTENT-HASH: a17583bef5e19653
 
-Closing delta (round 4) on the round-3 full review (hash c948c7774cc80f1b). The only change is inquiry.json check-1's correct option. The hash was the same at start and end.
+This is the full review for round 2 of the fi-easy unit and its task set. The hash was a17583bef5e19653 at the start and at the end.
 
 ## Blocking
-- none. check-1: the option now says the force is on the vertical axis and the extension on the horizontal axis. With F = kx the slope F/x is then k, so "jousivakio on suoran kulmakerroin" is true under the axis condition it states. The three distractors stay wrong (row-by-row mean, polyline with the last point, slope of the first two rows), and their feedback is still right. Exactly one option is correct. The feedback of the correct option does not contradict the new wording.
+None.
 
 ## Polish
-- s1 c and s3 c "Hyväksytään myös" still accept $214\,\text{W}$ and $1{,}45\,\text{W}$ when the precision is justified by the a-result or by $15{,}0\,\text{K}$. That rewards a wrong justification, because $18\,\text{N}$ and $0{,}50\,\text{kg}$ limit the answers to two figures. Better: accept one extra figure without the precision point.
-- s3 c Vastaus: "kuten … ajassa $6{,}0\,\text{h}$". The time span is set by the task and is exact, so the mass alone gives the two figures.
-- s2 d: the lead wires add to the intercept only if the voltmeter is outside the clips, and the setup does not say where it is.
-- s4 a model: the water is heated "90 °C:een, ennen kuin se kiehuu", but the final temperature is read "kun keitin on sammunut". A kettle switches off by itself only at boiling, so the model should say that the group switches it off.
-- s1: $18\,\text{N}$ at $4{,}4\,\text{m/s}$ is about twice a road bike's usual resistance, and the Järkevyys line calls the air drag "pieni". This is plausible on a rough road, so it is not wrong.
+These items from round 1 are still open. None of them is an error in the physics.
+- **s1 c and s3 c, "Hyväksytään myös":** both still give the precision point for a reason that is wrong. In s1 c the reason is a-kohdan tulos, but $18\,\text{N}$ is the value that limits the answer. In s3 c the reason is $15{,}0\,\text{K}$, but $0{,}50\,\text{kg}$ limits the answer.
+- **s3 c Vastaus:** it names "ajassa $6{,}0\,\text{h}$" as a value that limits the answer. The task sets this time, so it is exact.
+- **s4 a:** the plan heats the water to $90\,{}^\circ\text{C}$, but it reads the end temperature "kun keitin on sammunut".
+- **testi-16, option 4 feedback:** it gives where the meters are connected as the reason they barely change the circuit. The real reason is their resistances.
+- **pred-2:** the prompt does not say the sled starts from rest (category C).
 
 ## Checked
-Round 3 findings carried over unchanged: the unit texts, the Sovella tasks s1–s4, solutions.md and answers.py were recomputed in one script and all agree. The rubrics add up to 15/16/14/16, and no data presented as measured is invented. I read check-1 in inquiry.json at HEAD, and the git diff shows no other change.
+- **The fix in "Vastauksen tarkkuus".** The text now says "kaavan kokonaislukukertoimet, kuten $2$ kaavassa $a = \tfrac{2s}{t^2}$". This is correct, and the formula it cites appears earlier in the same section. The rule now agrees with every precision statement in the unit:
+  - $145\,\text{kg}$ gives three significant figures (Esimerkki);
+  - $18\,\text{N}$ gives two (s1 c and s1 d);
+  - $120\,\Omega$ and $315\,\text{kPa}$ give three (kertaustesti).
+- **Recomputation.** One script of my own recomputed every number. The results are printed next to the text's values, and all agree within rounding:
+  - the fall example: $9{,}9\,\text{m/s}$, which is $36\,\text{km/h}$;
+  - the time budget: $310 + 50 = 360\,\text{min}$;
+  - the graph figure: slope $0{,}62\,\text{m/s}$, and both read points lie on the drawn line in SVG coordinates;
+  - the bath: $4{,}73\,\text{kWh}$, and more than $2\,\text{h}$ at $2\,\text{kW}$;
+  - the hook and Tutki A/B: $71\,\text{N}$, $7{,}1\,\text{N}$ and $0{,}11\,\text{m/s}^2$;
+  - pred-1, pred-3, pred-4 and pred-6;
+  - all 12 numeric answers of the kertaustesti, every `mistakes` value and every reasonableness figure (for example $38\,\text{kPa}$, $1{,}68$, $3{,}2\,\text{s}$, $30\,\text{g}$ and $1{,}89\,\text{eV}$);
+  - check-2: $0{,}44\,\text{m/s}^2$, and mistakes $1{,}6$ and $900$;
+  - Sovella s1: $36{,}2\,\text{kJ}$, $134\,\text{W}$, $214\,\text{W}$, $80\,\text{W}$, $263\,\text{kJ}$, $12\,\%$, about 8 climbs and $320\,\text{kJ}$;
+  - Sovella s2: fit $k = 2{,}49\,\Omega/\text{m}$ and $b = 0{,}41\,\Omega$, line values $0{,}91$ and $2{,}90\,\Omega$, $\rho = 4{,}89\cdot10^{-7}\,\Omega\,\text{m}$, single-point value $8{,}9\cdot10^{-7}$, copper $0{,}02$–$0{,}1\,\Omega$, ratio about 30;
+  - Sovella s3: $31\,425\,\text{J}$, $1{,}45\,\text{W}$, and more than $5000\,\text{W}$ for the hours mistake;
+  - Sovella s4: $86\,\%$, $97\,\text{s}$ and $1{,}9\,\%$.
+- **answers.py and figures.py** match the task data.
+- **Choice items.** Every choice item has exactly one correct option, and every distractor's feedback is correct. The ice–water, 3 dB, induction, photoelectric and line-spectrum items follow the guardrails, and energy goes to "sisäenergiaksi".
+- **Rubrics.** They total 15, 16, 14 and 16 points. Each criterion asks only for what its task gives.
+- **Data.** Every Sovella data set is marked "source: example". The exam structure is internally consistent: 1 + 4 + 2 = 7 answers, and 20 + 60 + 40 = 120 points.

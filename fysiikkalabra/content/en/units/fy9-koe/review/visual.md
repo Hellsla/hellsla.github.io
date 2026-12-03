@@ -1,21 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 302aa15b7ea1ea87
+CONTENT-HASH: 049d6110ec8ce1a0
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] steps figure (selita-390-2) — the right-hand descriptions inside the cards are small on a phone (about 9–10 px) though legible; enlarge or drop to one line of larger type.
-- [Minor] fy9-koe-s2-graph — still not shown in any capture I opened (labels are LaTeX, point labels 20 px under the 24 px minimum); show it once in an opened solution capture.
-- [Minor] Hint 3 of the "Parallel connection" task (contact-6 #36, #79) — the formula is followed by a bare ": remember to take the reciprocal at the end." that wraps to its own line starting with a colon; write the remark as a sentence under the formula without the colon.
-- [Minor] "Exam details" box (#53) — point values "20 p", "15 p", "120 p" are plain text while "6 h" is LaTeX; make the points consistent ($20\,\text{p}$).
-- [Minor] graph (selita-1280-2/3) — at 1280 px the figure floats to the right of text with a gap below it; acceptable, optional tightening.
+- [Minor] Command-word table (selita-1280-5/-6) — the Word column breaks short words mid-word ("calcu-late", "esti-mate", "com-pare", "dis-cuss") even at 1280 px — hard to scan — shared table component: a minimum width for the first column or no hyphenation of words under about 12 letters.
+- [Minor] Graph `graph` — data and fit end at 6 s, the axis runs to 7 s, and "invented example values" is only in the aria-label — add a short visible "example data" note.
+- [Minor] "A straight line is fitting when the points lie near a line" — "fitting" reads oddly — "suitable" / "appropriate".
+- [Minor] Answer A in "Why a bare number is not enough" has no units on purpose; a reader may take it as a slip — optionally flag it in the text.
+- [Minor] sovella/solutions.md figure `fy9-koe-s2-graph` sits only in a closed solution and was not captured; check it when the exercise set is reviewed.
 
 ## Checked
-- contact-1, -3, -5, -6, -7 (top, opening, Ennusta, Tutki, Teoria, examples, diagnostic tasks, solutions, self-assessment, teacher view, 1280 overviews).
-- intro-390, selita-390-2, selita-390-3, selita-1280-2, selita-1280-3 at readable size: hero illustration, seven-step figure, formula blocks, command-word table, graph (axes with units, points distinct from the fitted line, dashed Δt and Δx), lists.
-- Round 4 delta: tarkista-390-1 and -2 (check-1 "Command word", the lengthened option wraps to six lines in its card, no clipping, no overflow, layout intact); the rest carried over from round 3.
-- Notation, aligned solution rows, checkboxes and answer buttons read cleanly at 390 and 1280 px; no clipping or overflow seen.
+- contact-1 (triage of opening, Ennusta, Tutki, Teoria start).
+- intro-1280: hero (laptop with graph, notebook with force diagram, clock, bottle) clear, no labels, palette respected; learn list and prior knowledge fit.
+- selita-1280-3: both tables, `steps` figure (seven cards legible, aria-label matches).
+- selita-1280-5, -6: verbal-answer text with inline maths, command-word table, `graph` figure (axes with units, points distinct from fit, ringed read points, dashed Δt/Δx) and display k = Δx/Δt.
+- The round-2 changes are wording only; no layout, overflow or maths regression is visible in these captures. Other stages were judged in round 1 and are unchanged in structure.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish (English text) 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4
