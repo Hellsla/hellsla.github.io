@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: a917217e8dc6bbae
+CONTENT-HASH: 06e5d0e07a56c42c
 
 ## Blocking
 
 ## Polish
+- [Minor] fy4-11-fig-3-390 — the unit "m" on the distance axis is set a little apart from the last tick; could sit at the arrow end.
 
 ## Checked
-batch delta review: fy4-11-theory-1280-2 (Stop and think box with the changed "from 40 km/h instead of from 80 km/h" question: units in KaTeX with thin space, nothing clipped, reads unambiguously), theory-1280-3, fig-6 context.
+batch delta review: opened hero (fig-1), fig-2, fig-3, fig-6 and fig-row-1280; new hero and braking pictures are clean and legible at 390 px, the reworded solution sentence ("a little over half") and its maths render correctly, nothing clipped.

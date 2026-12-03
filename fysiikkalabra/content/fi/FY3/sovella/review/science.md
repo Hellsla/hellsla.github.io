@@ -1,27 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2bcc336fe1b09523
+CONTENT-HASH: 7ba72b23413194f3
 
 ## Blocking
-None.
 
 ## Polish
-- s3 c: the Kaava writes the tank states as p_1 and p_2, but in s3 a and b, p_1 and p_2 mean the pressure at depth and at the surface. A subscript such as p_alku and p_loppu, or "absolute tank pressure" named in Annettu, would avoid the clash. The Periaate already says that the total-pressure difference equals the gauge difference, so the physics is clear.
-- s3 c: the litre is \textsf{l} in V_s, V and the task text, but the consumption is still `20\,\text{l/min}` in Annettu, Sijoitus and Vastaus. s3 d (`20\,\text{l/min}`) does the same.
-- From round 1, still open: s1 c keeps 800 W/m² as a number inside the symbolic chain. The s3 c substitution uses V and then t, not the single final form t = Δp_s V_s/(p q).
 
 ## Checked
-- The round-1 Blocking item is fixed. The s3 c Kaava now starts from the tank's two states, p_1 V_s = n_1 RT and p_2 V_s = n_2 RT, and defines Δp_s = p_1 − p_2 and Δn = n_1 − n_2. From these it gets Δp_s V_s = Δn RT. With pV = Δn RT at depth (same T, as the task states), this gives V = Δp_s V_s/p and t = V/q.
-  - Each step is correct, and the condition (same amount Δn, same T) is now visible.
-  - The step agrees with the rubric criterion "kokonaispaineet tai perustelu" and with the Periaate (the air pressure cancels).
-- My own script recomputed from the task data, using absolute tank pressures (200 bar + p_0, 50 bar + p_0) and Δn explicitly:
-  - p = 248,15 kPa
-  - V = 725,4 l
-  - t = 36,27 min (answer 36 min, tolerance 5 %)
-  - 89,1 min at the surface
-  - 14,74 l and 10,32 cm³ for b and a
-
-  All agree with answers.py and the solutions.
-- The other changed Kaava steps (s1 b–d, s2 a, c, d, s3 a) are unchanged in physics since round 1 and still correct.
-- Changing the litre to \textsf{l} changes no number or unit.
-- Scope stays in FY3, and the significant-figure reasons are unchanged.
-- The content hash is the same at the start and at the end (2bcc336fe1b09523).
+- One script recomputed every number: s1 237 W (0,85 K/min), η 0,594, late slope 0,425 K/min, loss 118,7 W, 5-min check 229 W, mean slope 0,58 K/min, levelling ≈81 °C; s2 181 kPa → 117,0 °C, 0,127 kg, 3,15 %, 43 g, 73 l steam; s3 248,15 kPa, 10,32 cm³, 14,7 l, 725 l, 36,3 min, 89 min at the surface, 37 °C/6 °C volume ratio 1,11.
+- answers.py implements the same models; tasks.json keys agree; every part's points equal its criteria (15 + 15 + 15).
+- s3 a tolerance 0,03 (relative): the key 10,3 accepts answers.py 10,32 and the solution's two-figure answer 10 cm³ (|10 − 10,3| = 0,30 ≤ 0,309); not a long-check unit, so no field depends on it.
+- s3 d: the descent-time bullet now says the time at 15,0 m is shorter than calculated (air is used on the way down), with the whole dive possibly longer: correct direction. The temperature bullet (tank at water temperature, consumption at 37 °C → about 10 % longer) is consistent with c's stated assumption.
+- Models and their conditions stated in the tasks: total pressure under the valve (air expelled), potatoes already at cooker temperature, bubble at water temperature, lung air at body temperature, same temperature in tank and lungs.
+- Diving safety sentence in the guardrail wording; pressure cooker opened only after the pressure has dropped.
+- Rounding reasons right (graph readings two figures, 6,0 l and 4,0 cm³ two figures, 20 l/min two figures; 3 % one figure with the stated bias).
+- Hyväksytään myös: r at 117 °C, a-part read 116–118 °C carried into d; b's accepted range 220–250 W covers the 5–10 min secants (223–229 W).
+- Scope: FY3 only (Q = cmΔT, Q = rm, η, pV = nRT, p = p0 + ρgh); no FY4 physics. Data source notes honest (s1 model-generated, s2 table values).
+- Content hash at the start and at the end: 7ba72b23413194f3.

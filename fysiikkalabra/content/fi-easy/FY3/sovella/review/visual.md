@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 51c86aaf9a3b697c
+CONTENT-HASH: 7930c68349d99fde
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md s3 b/c (rows 197, 202, 203, 213) — the rate `20\,\text{l/min}` still sets the litre as a roman `l`; next to `\textsf{l}` quantities it is inconsistent and can read as "1/min" — write `20\,\textsf{l}/\text{min}` (lint does not flag it).
-- [Minor] Kaava blocks (s1 c, s2 d, s3 a): rows with a fraction sit slightly off the `=` column of the plain rows; acceptable.
-- [Minor] fi-easy Sovella cannot be captured; judged from the Finnish captures of the same layout plus the fi-easy source.
+- [Minor] Mallivastaus Kaava rows (s1 b): the four-row derivation (Q = PΔt, Q = cmΔT, ...) is aligned at "=" but the first rows sit indented relative to the last; acceptable, could share one left edge.
+- [Minor] fig fy3-s1-graph at 390 px: labels render at about 12 px (figure shown at half scale); readable, but a larger tick/label size would help on phones.
+- [Minor] Wide screens: the Mallivastaus column leaves the right half empty at 1280 px (one-column rule, not a defect).
 
 ## Checked
-- Round 2 delta: all `\text{l}` quantities are now `\textsf{l}` (grep over fi-easy/FY3/sovella: tasks and solutions; `6{,}0`, `12{,}0`, `725` litre values fixed). The s3 d Kaava is a one-step-per-row aligned block (source read).
-- Earlier round captures: contact-1; page-390-5, -8, -12, -14, -22 (Finnish): Kaava/Sijoitus/Vastaus blocks, no clipping or horizontal overflow. The figure is unchanged and was not reopened.
-- The fi-easy captures were not re-made, as instructed.
+- Captures opened (Finnish folder): top-390, fig-1-390, stage-fy3-s1-390-1/-2/-7, stage-fy3-s2-390-1/-5, stage-fy3-s3-390-1/-6, page-1280-3 and -12.
+- Task statements, data tables, parts a-e, open model answers, formulas (aligned chains, thin-space units, fractions), the graph (axes with units, data markers distinct from the curve, dashed tangent and line labelled) all readable, nothing clipped or overflowing.
+- The graph's labels and prose were judged for the Finnish version from the packet text (same LaTeX labels, same structure); no captures exist for it.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

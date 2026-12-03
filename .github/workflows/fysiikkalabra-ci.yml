@@ -142,6 +142,19 @@ jobs:
         run: python scripts/assessment.py --all --check
       - name: competency coverage reports are current (docs/coverage/)
         run: python scripts/coverage.py --all --check
+      - name: "work queue 0h PR 1 (shadow, next to the checks above): the generated reports build as CI's own, the catalog is deterministic, the force-diagram gate holds, and the cache of figcat.load() works"
+        run: |
+          t0=$(date +%s)
+          python scripts/figcat.py build --gate --out generated-docs/figures/catalog.json
+          python scripts/assessment.py --all --gate --out generated-docs/assessment
+          python scripts/coverage.py --all --gate --out generated-docs/coverage
+          t1=$(date +%s)
+          python scripts/test_generated.py
+          t2=$(date +%s)
+          du -sk generated-docs
+          echo "### Generated reports (0h PR 1): gates $((t1-t0)) s, test_generated.py $((t2-t1)) s, generated-docs $(du -sk generated-docs | cut -f1) kB" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4   # the reports to read without a local run (replaces the tracked docs/ copies in PR 2)
+        with: { name: generated-docs, path: fysiikkalabra/generated-docs, if-no-files-found: error, retention-days: 14 }
       - run: python scripts/build.py --all && python scripts/build.py   # preview/ (every lesson) and site/ (the published ones; it is not committed fresh any more, work queue 0g PR 2)
       - name: the browser checks' runner and gate (plan, shards, verdicts; a page not tested, tested twice or failed fails the gate; scripts/ci_parallel.py, 2026-11-11)
         run: python scripts/test_ci_parallel.py
@@ -161,6 +174,8 @@ jobs:
         run: python scripts/test_chapter_nav.py site
       - name: front page and module pages list what each language published, one link per row, language links land on a note (teacher 2026-10-29)
         run: python scripts/test_home.py
+      - name: every page has its share image (og:image, size, twitter:card) and the front pages' og:url is the folder (teacher 2026-12-02)
+        run: python scripts/test_share.py
       - name: Ahjo Makerspace pages (original logo, links, no equipment outside the list, safety draft, widths, keyboard; teacher 2026-11-08)
         run: python scripts/ahjo.py && python scripts/test_ahjo.py
       - name: Kilparobotiikka's team pages (five pages, links only to VEX/RECF, photos and quotes kept, safety roles, widths; teacher 2026-11-09)
@@ -184,6 +199,10 @@ jobs:
       - run: python scripts/build.py --all && python scripts/build.py   # preview/ (every lesson) and site/ (the published ones; it is not committed fresh any more, work queue 0g PR 2)
       - name: the solution editor under every exercise (Abitti's Digabi editor, loaded on the first click; copy for L'Math; teacher 2026-11-01)
         run: python scripts/test_writepad.py
+      - name: "work queue 0h PR 1 (shadow, next to the check below): Tehtavat.gs, Virhe.gs and the grading page build from the built site"
+        run: python scripts/palautus_tasks.py --gate --out generated-palautus
+      - uses: actions/upload-artifact@v4
+        with: { name: generated-palautus, path: fysiikkalabra/generated-palautus, if-no-files-found: error, retention-days: 14 }
       - name: submission and grading trial, FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
         run: python scripts/palautus_tasks.py --check && python scripts/test_palautus.py && python scripts/test_luokka.py && python scripts/test_tehty.py && python scripts/test_koko.py && python scripts/test_kaikki.py && python scripts/test_valmentaja_log.py && python scripts/test_valmentaja_coach.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/test_fy9_start.py && python scripts/test_lahtotaso.py && python scripts/test_oikotiet.py && python scripts/test_itsearviointi.py
       - name: the FY9 exam mode's pages (the minikoe pages and the practice exam, closed, started and ended; work queue 11b PR 6; ci_scope.py leaves them out of the page plan)
