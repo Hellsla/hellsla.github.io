@@ -68,7 +68,7 @@
         },
         {
           "text": "Se laskisi vain muutaman asteen, koska kasvihuonekaasuja on ilmakehässä hyvin vähän.",
-          "feedback": "Pieni pitoisuus ei tarkoita pientä vaikutusta. Kasvihuonekaasut imevät lämpösäteilyä erittäin tehokkaasti. Tärkein niistä on vesihöyry. Hiilidioksidia on alle puoli promillea ilmakehästä. Yhdessä ne nostavat lämpötilaa luonnollisen kasvihuoneilmiön kautta noin $33\\,\\text{K}$."
+          "feedback": "Pieni pitoisuus ei tarkoita pientä vaikutusta. Kasvihuonekaasut imevät lämpösäteilyä erittäin tehokkaasti. Tärkein niistä on vesihöyry, ja hiilidioksidia on alle puoli promillea ilmakehästä, mutta yhdessä ne pitävät maanpinnan paljon lämpimämpänä kuin ilman niitä. Yksinkertainen malli antaa eroksi noin $33\\,\\text{K}$, mikä havainnollistaa vaikutuksen suuruutta."
         }
       ],
       "reveal": {
@@ -80,28 +80,32 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Ennuste 2: suurimmat ja pienimmät päästöt",
+      "title": "Ennuste 2: kuinka paljon suuremmat kivihiilen päästöt ovat?",
       "justify": true,
-      "prompt": "Tuotetaan sama määrä sähköä kivihiilellä, maakaasulla, biomassalla tai tuulivoimalla. Millä näistä elinkaaren päästöt tuotettua kilowattituntia kohti ovat suurimmat? Millä ne ovat pienimmät?",
+      "prompt": "IPCC:n elinkaarivertailussa lasketaan yhteen kaikkien vaiheiden päästöt: voimalan rakentaminen, polttoaine, käyttö ja purku. Biomassan polton hiilidioksidi lasketaan tässä vertailussa nollaksi. Se selitetään Teoriassa. Tuotetaan sama määrä sähköä kivihiilellä ja tuulivoimalla. Kuinka monta kertaa suuremmat ovat kivihiilisähkön elinkaaripäästöt yhtä tuotettua kilowattituntia kohti kuin tuulivoimasähkön?",
       "choices": [
         {
-          "text": "Suurimmat kivihiilellä ja pienimmät tuulivoimalla, koska tuulivoimalassa ei polteta polttoainetta.",
-          "correct": true,
-          "feedback": "Oikein. IPCC:n elinkaarivertailun mukaan kivihiilisähkön elinkaaripäästöt ovat suurimmat ja tuulivoiman pienimmät. Kivihiilen energia tulee suurimmaksi osaksi hiilen palamisesta. Maakaasussa on hiilen lisäksi paljon vetyä. Vety palaa vedeksi. Siksi maakaasun päästö on pienempi. Tuulivoimalassa ei polteta polttoainetta. Voimalan rakentamisesta ja materiaalien tuotannosta syntyy kuitenkin elinkaaripäästöjä. Biomassan päästöt riippuvat esimerkiksi raaka-aineesta ja siitä, miten hiilivarastot muuttuvat. Seuraavassa vaiheessa näet taulukosta, kuinka suuria erot ovat."
+          "text": "Noin $2$-kertaiset, koska molemmissa tuotetaan sama energia ja kaikissa voimaloissa syntyy jonkin verran päästöjä.",
+          "feedback": "Sama energia ei tarkoita samoja päästöjä. Kivihiilessä energia vapautuu polttamalla, ja jokaista kilowattituntia kohti vapautuu hiilidioksidia. Tuulivoimalassa ei polteta mitään. Taulukon luvut $820\\,\\text{g/kWh}$ ja $11\\text{–}12\\,\\text{g/kWh}$ ovat paljon kauempana toisistaan kuin kaksinkertaiset."
         },
         {
-          "text": "Suurimmat biomassalla ja pienimmät tuulivoimalla, koska puussa on enemmän hiiltä kuin kivihiilessä.",
-          "feedback": "Kivihiilessä on hiiltä massaa kohti enemmän kuin puussa. Vertailuaineistossa kivihiilisähkön elinkaaripäästöt ovat suurimmat. Biomassan päästöt eivät ole nolla. Ne riippuvat esimerkiksi raaka-aineesta, hiilivarastojen muutoksista ja siitä, kuinka nopeasti hiili sitoutuu takaisin. Tarkista järjestys seuraavan vaiheen taulukosta."
+          "text": "Noin $10$-kertaiset, koska tuulivoimankin rakentamisessa syntyy melko paljon päästöjä.",
+          "feedback": "Tuulivoiman päästöt syntyvät rakentamisesta ja materiaaleista, mutta ne jaetaan voimalan koko eliniän aikana tuottamalle energialle, joten kerroin on pieni. Taulukossa suhde on selvästi suurempi kuin $10$: $820 : 12 \\approx 68$."
         },
         {
-          "text": "Suurimmat maakaasulla ja pienimmät biomassalla, koska kaasu karkaa helposti ja puu kasvaa uudelleen.",
-          "feedback": "Kaasuvuodot lisäävät maakaasun päästöjä. Kivihiili tuottaa kuitenkin samaa energiaa kohti vielä enemmän hiilidioksidia, koska sen energia tulee suurimmaksi osaksi hiilen palamisesta. Biomassan päästöt eivät ole pienimmät: viljely, korjuu ja kuljetus aiheuttavat päästöjä. Puun uusiutuvuus ei yksin tee elinkaaripäästöistä pieniä. Tuulivoimalassa ei polteta polttoainetta, joten sen elinkaaripäästöt syntyvät lähinnä voimalan rakentamisesta ja materiaaleista."
+          "text": "Tuulivoiman päästöt ovat nolla, joten kivihiilen päästöt ovat äärettömän moninkertaiset.",
+          "feedback": "Tuulivoiman elinkaaripäästöt eivät ole nolla. Teräksen, betonin ja kuparin valmistus, kuljetukset, rakentaminen ja purku aiheuttavat päästöjä, ja taulukossa tuulivoiman luku on $11\\text{–}12\\,\\text{g/kWh}$. Siksi suhde on suuri mutta äärellinen."
         },
         {
-          "text": "Kaikilla suunnilleen yhtä suuret, koska jokaisella tuotetaan sama määrä sähköenergiaa.",
-          "feedback": "Sama energia ei tarkoita samoja päästöjä. Päästö riippuu siitä, vapautuuko hiilidioksidia polttamisesta jokaista tuotettua kilowattituntia kohti. Kivihiilellä ja maakaasulla vapautuu. Tuulivoimalla ei vapaudu, koska siinä ei polteta polttoainetta. Sen elinkaaripäästöt syntyvät lähinnä voimalan rakentamisesta."
+          "text": "Noin $70$-kertaiset, koska kivihiilen poltto vapauttaa hiilidioksidia mutta tuulivoimala ei polta mitään.",
+          "feedback": "Oikein. Taulukossa kivihiilen luku on $820\\,\\text{g/kWh}$ ja tuulivoiman $11\\text{–}12\\,\\text{g/kWh}$, joten suhde on $820 : 12 \\approx 68$, eli noin $70$-kertainen. Vertailu koskee elinkaaren päästöjä, ja siinä biomassan polton hiilidioksidi on laskettu nollaksi. Siksi biomassan luku $230\\,\\text{g/kWh}$ on pienempi kuin kivihiilen, vaikka puun poltto vapauttaa energiayksikköä kohti yhtä paljon tai enemmän hiilidioksidia kuin kivihiilen poltto.",
+          "correct": true
         }
-      ]
+      ],
+      "reveal": {
+        "after": "teoria-osa",
+        "pending": "Palaute aukeaa, kun olet tutkinut taulukon vaiheessa Tutki ja lukenut Teorian."
+      }
     },
     {
       "id": "simulaatio",
@@ -222,7 +226,8 @@
             "feedback": "Luku ei ole mittausvirhe. Se on elinkaaren päästöjen mediaani useista tutkimuksista. Se on pieni, mutta ei nolla."
           }
         ]
-      }
+      },
+      "optional": true
     },
     {
       "id": "muut-perusteet",
@@ -364,7 +369,8 @@
           "feedback": "Tämä on päästö grammoina. Tehtävässä pyydetään tonneja. Koska $1\\,\\text{t} = 10^{6}\\,\\text{g}$, saadaan $4{,}9 \\cdot 10^{10}\\,\\text{g} = 4{,}9 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} = 4{,}9 \\cdot 10^{4}\\,\\text{t}$."
         }
       ],
-      "solution": "**Annettu:** energia $E = 100\\,\\text{GWh}$; päästökerroin $e = 490\\,\\text{g/kWh}$\n\n**Kysytty:** päästö $m$ tonneina\n\n**Periaate:** Päästö on suoraan verrannollinen tuotettuun energiaan. Kaikki kilowattitunnit tuotetaan samalla tavalla. Siksi jokaisesta kilowattitunnista syntyy sama päästö $e$.\n\n**Kaava:** $m = e \\cdot E$\n\n**Muunnokset:** $1\\,\\text{GWh} = 10^{6}\\,\\text{kWh}$, joten $E = 100 \\cdot 10^{6}\\,\\text{kWh}$. Lopuksi $1\\,\\text{g} = 10^{-6}\\,\\text{t}$.\n\n**Sijoitus:** $$\n\\begin{aligned}\nm &= 490\\,\\text{g/kWh} \\cdot 100 \\\\\n&\\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 4{,}9 \\cdot 10^{10}\\,\\text{g} \\\\\n&= 4{,}9 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 4{,}9 \\cdot 10^{4}\\,\\text{t}\n\\end{aligned}\n$$\n\n**Vastaus:** $4{,}9 \\cdot 10^{4}\\,\\text{t} = 49\\,000\\,\\text{t}$. Tuloksessa on kaksi merkitsevää numeroa, kuten päästökertoimessa $490\\,\\text{g/kWh}$.\n\n**Järkevyys:** Pyöristetyillä luvuilla $500\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} = 5 \\cdot 10^{10}\\,\\text{g} = 5 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} = 50\\,000\\,\\text{t}$. Tämä on lähellä tulosta. Yksi kilowattitunti tuottaa alle kilogramman päästön. Kilowattitunteja on sata miljoonaa. Siksi tonneja on kymmeniä tuhansia."
+      "solution": "**Annettu:** energia $E = 100\\,\\text{GWh}$; päästökerroin $e = 490\\,\\text{g/kWh}$\n\n**Kysytty:** päästö $m$ tonneina\n\n**Periaate:** Päästö on suoraan verrannollinen tuotettuun energiaan. Kaikki kilowattitunnit tuotetaan samalla tavalla. Siksi jokaisesta kilowattitunnista syntyy sama päästö $e$.\n\n**Kaava:** $m = e \\cdot E$\n\n**Muunnokset:** $1\\,\\text{GWh} = 10^{6}\\,\\text{kWh}$, joten $E = 100 \\cdot 10^{6}\\,\\text{kWh}$. Lopuksi $1\\,\\text{g} = 10^{-6}\\,\\text{t}$.\n\n**Sijoitus:** $$\n\\begin{aligned}\nm &= 490\\,\\text{g/kWh} \\cdot 100 \\\\\n&\\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 4{,}9 \\cdot 10^{10}\\,\\text{g} \\\\\n&= 4{,}9 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 4{,}9 \\cdot 10^{4}\\,\\text{t}\n\\end{aligned}\n$$\n\n**Vastaus:** $4{,}9 \\cdot 10^{4}\\,\\text{t} = 49\\,000\\,\\text{t}$. Tuloksessa on kaksi merkitsevää numeroa, kuten päästökertoimessa $490\\,\\text{g/kWh}$.\n\n**Järkevyys:** Pyöristetyillä luvuilla $500\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} = 5 \\cdot 10^{10}\\,\\text{g} = 5 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} = 50\\,000\\,\\text{t}$. Tämä on lähellä tulosta. Yksi kilowattitunti tuottaa alle kilogramman päästön. Kilowattitunteja on sata miljoonaa. Siksi tonneja on kymmeniä tuhansia.",
+      "optional": true
     },
     {
       "id": "perustele",
@@ -372,16 +378,14 @@
       "type": "explain",
       "core": true,
       "title": "Perustele: miten kaupunki tuottaa sähkönsä?",
-      "prompt": "Kaupunki korvaa vanhan kivihiilivoimalansa. Jatkossa se tuottaa $100\\,\\text{GWh}$ sähköä vuodessa. Vaihtoehtoja ovat maakaasuvoimala, tuulivoimala-alue, ydinvoimala tai biomassalla toimiva voimala. Valitse yksi vaihtoehto ja kirjoita perustelu tässä järjestyksessä:\n\n1. **Väite:** minkä vaihtoehdon valitset?\n2. **Tieto:** laske vuosittaiset päästöt valitsemallesi tavalle ja vertaa ne yhteen toiseen vaihtoehtoon. Mainitse lisäksi vähintään kaksi muuta vertailuperustetta (esimerkiksi maankäyttö, jäte, turvallisuus, säästä riippuvuus).\n3. **Fysiikan peruste:** miksi valittu tapa on ilmaston kannalta parempi tai huonompi?\n4. **Vastaväite:** mikä on vahvin peruste valintaasi vastaan, ja miten vastaat siihen?\n5. **Rajaus:** mitä et ottanut huomioon (esimerkiksi hinta), ja miksi sillä voisi olla väliä?",
-      "pair": "Vaihtakaa perustelut parin kanssa. Löytyykö parin tekstistä jokainen viidestä osasta? Mikä oli vahvin peruste? Muuttaisiko se omaa valintaasi?",
-      "model": "Valitsen tuulivoiman. Päästöt: $$\n\\begin{aligned}\n&12\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 1{,}2 \\cdot 10^{9}\\,\\text{g} \\\\\n&= 1{,}2 \\cdot 10^{9} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 1200\\,\\text{t}\n\\end{aligned}\n$$. Maakaasulla ne olisivat $$\n\\begin{aligned}\n&490\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 4{,}9 \\cdot 10^{10}\\,\\text{g} \\\\\n&= 4{,}9 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 49\\,000\\,\\text{t}\n\\end{aligned}\n$$, eli noin $41$-kertaiset. Tuulivoimalla päästökerroin on pieni, koska päästöjä syntyy vain valmistuksessa ja rakentamisessa. Polttamista ei ole. Kaasua poltettaessa hiili yhtyy happeen, ja hiilidioksidia vapautuu joka tuotettua kilowattituntia kohti. Muut perusteet: tuulivoima vaatii paljon pinta-alaa ja vaikuttaa maisemaan. Se ei kuitenkaan tuota radioaktiivista jätettä eikä käytä polttoainetta, joten polttoainekuljetuksia ei tarvita. Tuotanto riippuu säästä, joten tarvitaan säätövoimaa tai varastointia. Vahvin vastaväite on, ettei tuuli aina puhalla. Vastaan, että tuulivoimaa voi täydentää esimerkiksi vesivoimalla, jonka tuotantoa voi säätää, ja yhteen kytketyllä sähköverkolla. Rajasin pois hinnan ja sähkön siirron. Niillä voi olla ratkaiseva merkitys lopulliselle päätökselle.",
+      "prompt": "Kaupunki korvaa vanhan kivihiilivoimalansa ja tuottaa jatkossa $100\\,\\text{GWh}$ sähköä vuodessa. Vaihtoehtoja ovat maakaasuvoimala, tuulivoimala-alue, ydinvoimala tai biomassalla toimiva voimala. Valitse yksi ja kirjoita perustelu seuraavassa järjestyksessä:\n\n1. **Väite:** minkä vaihtoehdon valitset?\n2. **Tieto:** laske vuosittaiset päästöt valitsemallesi tavalle ja vertaa ne yhteen toiseen vaihtoehtoon. Mainitse lisäksi vähintään yksi muu vertailuperuste (esimerkiksi maankäyttö, jäte, turvallisuus, säästä riippuvuus).\n3. **Perustelu:** miksi valittu tapa on ilmaston kannalta parempi tai huonompi, ja mikä on vahvin peruste valintaasi vastaan?",
+      "pair": "Vaihtakaa perustelut parin kanssa. Löytyykö parin tekstistä jokainen kolmesta osasta? Mikä oli vahvin peruste, ja muuttaisiko se omaa valintaasi?",
+      "model": "Valitsen tuulivoiman. Päästöt: $$\n\\begin{aligned}\n&12\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 1{,}2 \\cdot 10^{9}\\,\\text{g} \\\\\n&= 1{,}2 \\cdot 10^{9} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 1200\\,\\text{t}\n\\end{aligned}\n$$. Maakaasulla ne olisivat $$\n\\begin{aligned}\n&490\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 4{,}9 \\cdot 10^{10}\\,\\text{g} \\\\\n&= 4{,}9 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 49\\,000\\,\\text{t}\n\\end{aligned}\n$$. Se on noin $41$-kertainen määrä. Tuulivoiman päästökerroin on pieni, koska päästöjä syntyy vain valmistuksessa ja rakentamisessa. Mitään ei polteta. Kaasua poltettaessa hiili yhtyy happeen, ja hiilidioksidia vapautuu joka tuotettua kilowattituntia kohti. Muu peruste: tuulivoima vaatii paljon tilaa ja vaikuttaa maisemaan. Se ei kuitenkaan tuota radioaktiivista jätettä eikä tarvitse polttoainekuljetuksia. Vahvin vastaväite on, ettei tuuli aina puhalla. Vastaan, että tuulivoimaa voi täydentää vesivoimalla, jonka tuotantoa voi säätää, ja yhteen kytketyllä sähköverkolla. En väitä tuulivoimaa päästöttömäksi.",
       "criteria": [
         "Esitin selvän väitteen ja valitsin yhden vaihtoehdon.",
-        "Laskin päästön kaavalla $m = e \\cdot E$ oikein. Muunsin gigawattitunnit kilowattitunneiksi ja grammat tonneiksi. Vertasin tulosta toiseen vaihtoehtoon.",
-        "Käytin vähintään kahta muuta vertailuperustetta (maankäyttö, jäte, turvallisuus, kuljetukset, säästä riippuvuus).",
-        "Selitin fysiikalla, miksi päästökerroin on pieni tai suuri (hiilipitoisen polttoaineen polttaminen vapauttaa hiilidioksidia, elinkaaren päästöt syntyvät valmistuksesta ja kuljetuksista).",
-        "Esitin vahvimman vastaväitteen ja vastasin siihen, enkä väittänyt mitään vaihtoehtoa päästöttömäksi.",
-        "Sanoin, mitä jätin huomiotta (esimerkiksi hinnan)."
+        "Laskin päästön kaavalla $m = e \\cdot E$ oikein: muunsin gigawattitunnit kilowattitunneiksi ja grammat tonneiksi, ja vertasin tulosta toiseen vaihtoehtoon.",
+        "Käytin vähintään yhtä muuta vertailuperustetta (maankäyttö, jäte, turvallisuus, kuljetukset, säästä riippuvuus).",
+        "Selitin fysiikalla, miksi päästökerroin on pieni tai suuri (hiilipitoisen polttoaineen polttaminen vapauttaa hiilidioksidia, elinkaaren päästöt syntyvät valmistuksesta ja kuljetuksista), esitin vahvimman vastaväitteen ja vastasin siihen, enkä väittänyt mitään vaihtoehtoa päästöttömäksi."
       ]
     },
     {
@@ -408,7 +412,7 @@
         },
         {
           "text": "Kasvihuoneilmiö on kokonaan ihmisen aiheuttama ilmiö, joka alkoi vasta teollistumisen aikana 1800-luvulla.",
-          "feedback": "Luonnollinen kasvihuoneilmiö on ollut olemassa niin kauan kuin ilmakehässä on ollut kasvihuonekaasuja. Se nostaa lämpötilaa noin $33\\,\\text{K}$. Ihminen on voimistanut sitä."
+          "feedback": "Luonnollinen kasvihuoneilmiö on ollut olemassa niin kauan kuin ilmakehässä on ollut kasvihuonekaasuja. Yksinkertaisen mallin ero $-18\\,{}^\\circ\\text{C}$ ja $+15\\,{}^\\circ\\text{C}$ (noin $33\\,\\text{K}$) havainnollistaa sen merkitystä. Ihminen on voimistanut ilmiötä."
         },
         {
           "text": "Kasvihuoneilmiö tarkoittaa otsonikerroksen ohenemista, joka päästää enemmän auringon säteilyä läpi.",
