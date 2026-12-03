@@ -595,3 +595,15 @@ Koordinaattori kysyi chatissa: "fy1-3 (FY1:n kolmas otos, #1004 ja #1005): tekij
 
 Opettajan vastaus sanatarkasti: "sallin neljännen kierroksen.".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 202, docs/hyvaksynnat.md`.
+
+### B 2026-12-03 klo 16.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi chatissa kaksi avointa asiaa: "1. 0h PR 2: siirretäänkö generoidut tiedostot CI:n tehtäväksi heti (a) vai myöhemmin (b)? Suositan a:ta. 2. #1058 (FY9, lämpö): saako tehdä 7. katselmointikierroksen? Siinä korjataan vain yhden rivin asettelu 390 px:n leveydellä."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 203 | työjono 0h PR 2 | Generoidut tiedostot CI:n tehtäväksi | Vaihtoehto a: tehdään nyt, jaettuna muutoksena yksin ja ensimmäisenä yhdistettävänä (sääntö 3). |
+| 204 | #1058 (fy9-lampo) | Sovella s8, Sijoitus-rivi 390 px, ja katselmointikierrokset | Seitsemäs katselmointikierros vain tämän rivin asettelukorjaukselle (ei tekstimuutoksia). |
+
+Opettajan vastaus sanatarkasti: "a ja joo".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 203–204, docs/hyvaksynnat.md`.
