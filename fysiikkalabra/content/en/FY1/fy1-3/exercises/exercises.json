@@ -330,7 +330,7 @@
       "text": "In hand timing the stopwatch is always started $0.18\\,\\text{s}$ too late and always stopped $0.12\\,\\text{s}$ too late (the delays are the same every time). In one measurement the stopwatch reading is $3.44\\,\\text{s}$. What percentage of the true time is the systematic error, that is, the reading minus the true time? Give the answer with its sign.",
       "answer": -1.714,
       "unit": "%",
-      "tolerance": 0.17
+      "tolerance": 0.3
     },
     {
       "id": "fy1-3-L3-02",

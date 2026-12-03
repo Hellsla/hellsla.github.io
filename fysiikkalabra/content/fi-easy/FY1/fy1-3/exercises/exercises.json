@@ -330,7 +330,7 @@
       "text": "Käsin tehdyssä ajanotossa kello käynnistetään aina $0{,}18\\,\\text{s}$ liian myöhään. Kello pysäytetään aina $0{,}12\\,\\text{s}$ liian myöhään. Viiveet ovat joka kerralla samat. Yhdessä mittauksessa kellon lukema on $3{,}44\\,\\text{s}$. Systemaattinen virhe on lukema miinus oikea aika. Kuinka monta prosenttia se on oikeasta ajasta? Anna vastaus etumerkkeineen.",
       "answer": -1.714,
       "unit": "%",
-      "tolerance": 0.17
+      "tolerance": 0.3
     },
     {
       "id": "fy1-3-L3-02",

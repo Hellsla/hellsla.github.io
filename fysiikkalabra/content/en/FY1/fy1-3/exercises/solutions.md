@@ -114,7 +114,7 @@ The readings vary slightly because of random error, so the error is estimated as
 
 **Substitution:** $\Delta t_\text{sys} = 0.12\,\text{s} - 0.18\,\text{s} = -0.06\,\text{s}$, so $t_\text{true} = 3.44\,\text{s} - (-0.06\,\text{s}) = 3.50\,\text{s}$ and $\varepsilon_\text{sys} = \dfrac{-0.06\,\text{s}}{3.50\,\text{s}} \cdot 100\,\% = -1.714\,\%$
 
-**Answer:** $-1.7\,\%$, two significant figures, because the reading $3.44\,\text{s}$ and the correct time $3.50\,\text{s}$ are given to hundredths of a second. The rounding $-2\,\%$ is also accepted. The minus sign tells that the reading is too short.
+**Answer:** $-2\,\%$, because the difference of the delays, $-0.06\,\text{s}$, has only one significant figure, and the relative share cannot be more precise than that. Two figures, $-1.7\,\%$, is also accepted. The minus sign tells that the reading is too short.
 
 **Reasonableness:** The starting delay is larger than the stopping delay, so the reading comes out short, and the sign is negative. The delays cancel each other for the most part: the error is only a third of the starting delay. Check: the true time $3.50\,\text{s}$ gives, after the delays, the reading $3.44\,\text{s}$, and $0.06\,\text{s} : 3.5\,\text{s} \approx 0.017$.
 

@@ -102,7 +102,7 @@
 
 **Sijoitus:** $\Delta t_\text{sys} = 0{,}12\,\text{s} - 0{,}18\,\text{s} = -0{,}06\,\text{s}$, joten $t_\text{oikea} = 3{,}44\,\text{s} - (-0{,}06\,\text{s}) = 3{,}50\,\text{s}$ ja $\varepsilon_\text{sys} = \dfrac{-0{,}06\,\text{s}}{3{,}50\,\text{s}} \cdot 100\,\% = -1{,}714\,\%$
 
-**Vastaus:** $-1{,}7\,\%$, kaksi merkitsevää numeroa, koska lukema $3{,}44\,\text{s}$ ja oikea aika $3{,}50\,\text{s}$ on annettu sadasosasekunnin tarkkuudella. Pyöristys $-2\,\%$ kelpaa myös. Miinus kertoo, että lukema on liian lyhyt.
+**Vastaus:** $-2\,\%$, koska viiveiden erotuksessa $-0{,}06\,\text{s}$ on vain yksi merkitsevä numero, eikä suhteellinen osuus voi olla sitä tarkempi. Kaksi numeroa, $-1{,}7\,\%$, kelpaa myös. Miinus kertoo, että lukema on liian lyhyt.
 
 **Järkevyys:** Aloitusviive on suurempi kuin lopetusviive, joten lukema jää lyhyeksi ja etumerkki on negatiivinen. Viiveet kumoavat toisensa suurelta osin: virhe on vain kolmasosa aloitusviiveestä. Tarkistus: oikea aika $3{,}50\,\text{s}$ antaa viiveiden jälkeen lukeman $3{,}44\,\text{s}$, ja $0{,}06\,\text{s} : 3{,}5\,\text{s} \approx 0{,}017$.
 
