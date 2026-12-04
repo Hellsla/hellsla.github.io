@@ -40,6 +40,7 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
                                                                steps; test_home.py checks them on every run)
   content/<lang>/lukuvinkit.json, site/<lang>/lukuvinkit.html  nothing (the reading list; test_home.py checks it)
   booklets/**, site/vihkot/**, site/<lang>/vihkot.html          nothing (Vihkot, the printable books; test_home.py checks it)
+  site/<lang>/korjaukset.html                                  nothing (the booklets' correction list, scripts/korjaukset.py, 45a; test_home.py checks it)
   content/<lang>/tietoa.md, site/<lang>/tietoa.html          nothing (Sivustosta, the about page; test_home.py checks it)
   content/<lang>/tietosuoja.md, site/<lang>/tietosuoja.html  nothing (Tietosuoja, the privacy page; test_home.py checks it)
   site/<lang>/nain-opiskelet.html                              nothing (the study guide; test_home.py checks it)
@@ -68,10 +69,10 @@ import courses
 from courses import ROOT
 
 LANG = r"[a-z]{2,3}(?:-[a-z]+)?"
-REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
+REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija|test_korjaukset)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
 SMOKE = ("fy1-1", "fy2-1", "fy3-5", "fy3-10", "fy4-14", "fy5-8", "fy5-14", "fy6-2", "fy7-3", "fy8-15", "FY3-sovella", "lumatutor-tyopaja-ilmastodata")   # one or two pages of every course and kind, the ones that have failed before first; at most 12, so one job per check
 NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
-                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|FY\d+(?:-valmentaja)?|lukuvinkit|vihkot|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
+                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|FY\d+(?:-valmentaja)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
 
 
 def git(*a):
