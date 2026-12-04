@@ -57,6 +57,14 @@ figure.unit-photo{width:62mm!important;margin:.5em auto!important}.intro-media i
 details.solution,.solution,.pad,.pad-open,button,.stage-no,.skip-link,
 .activity:not(.act-theory):not(.act-hook),details.opt:has(.activity:not(.act-theory):not(.act-hook)),
 a[href*="kasitetakomo"],a[href*="takomo"],#credits,.unit-credits{display:none!important}
+/* Chromium's PDF output sets this font's word spaces too narrow at book size (\"Q = 0.Siis\", \"J:sisäenergia\"; teacher 2026-12-04):
+   a little extra space between words gives the normal look (measured 0.10em; 0.16em is already wide) */
+main{word-spacing:.1em!important}
+/* a "Pysähdy ja mieti" answer is printed upside down in its place (teacher 2026-12-04, B 210), so it is not read at once;
+   the label "Vastaus" stays upright. The other answers, solutions and hints are left out of the book altogether. */
+.stop-think-a>p{transform:rotate(180deg)!important;text-align:right!important}
+/* a concept-card term is a bold word of the sentence that kortit.js wraps in a button: the word stays, the button look goes */
+main button.kc-term-btn,main .kc-term-btn{display:inline!important;border:0!important;background:none!important;padding:0!important;margin:0!important;font:inherit!important;color:inherit!important;text-decoration:none!important;box-shadow:none!important}
 /* the photo credits list at the end of a chapter is left out: every photo's caption names its author and licence */
 /* a table prints flat: no scroll-cue shadows at its edges (they printed as grey bands), nothing hidden by scrolling */
 table{background:#fff!important;overflow:visible!important}
@@ -128,6 +136,18 @@ def render_chapter(page, f, url, label):
         const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
         img.removeAttribute('srcset'); img.src = c.toDataURL('image/jpeg', 0.82);
         await img.decode().catch(() => {});
+      }
+      // a raster picture inside an inline SVG figure (<image href>) is the same: 1600 px lossless otherwise
+      for (const el of document.querySelectorAll('main svg image')) {
+        const src = el.getAttribute('href') || el.getAttributeNS('http://www.w3.org/1999/xlink', 'href') || '';
+        if (!src || /\\.svg($|[?#])/i.test(src) || src.startsWith('data:image/svg')) continue;
+        const im = new Image(); im.src = new URL(src, document.baseURI).href;
+        if (!await im.decode().then(() => true, () => false) || !im.naturalWidth) continue;
+        const scale = Math.min(1, 900 / im.naturalWidth);
+        const c = document.createElement('canvas');
+        c.width = Math.round(im.naturalWidth * scale); c.height = Math.round(im.naturalHeight * scale);
+        const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height);
+        el.removeAttribute('xlink:href'); el.setAttribute('href', c.toDataURL('image/jpeg', 0.82));
       } }""")
     page.evaluate("(b) => { const h = document.querySelector('main h1'); "
                   "const q = h.closest('.intro-head')?.querySelector('blockquote') || h; q.insertAdjacentHTML('afterend', b); }", box)
