@@ -1,5 +1,5 @@
 {
- "intro": "Kahdeksan ylioppilaskokeen tyylistä tehtävää kokoaa mittaamisen, epävarmuuden ja kuvaajien taidot. Päätä itse, miten aineisto kannattaa esittää ja mitä kuvaajasta luetaan, ja perustele tuloksen tarkkuus. Kaksi tehtävää alkaa valmiista kuvaajasta, ja yksi tehtävä yhdistää mittaamisen kaasujen tilanyhtälöön.",
+ "intro": "Kymmenen ylioppilaskokeen tyylistä tehtävää kokoaa mittaamisen, epävarmuuden ja kuvaajien taidot. Päätä itse, miten aineisto kannattaa esittää ja mitä kuvaajasta luetaan, ja perustele tuloksen tarkkuus. Kaksi tehtävää alkaa valmiista kuvaajasta, ja yksi tehtävä yhdistää mittaamisen kaasujen tilanyhtälöön. Kaksi tehtävää harjoittelee aineistosta kuvaajaan ja analyysiin etenemistä.",
  "tasks": [
   {
    "id": "fy9-mittaaminen-s1",
@@ -1200,6 +1200,262 @@
     "math": "fy4-2",
     "communication": "fy1-3",
     "concept": "fy4-2"
+   }
+  },
+  {
+   "id": "fy9-mittaaminen-s9",
+   "title": "Heilurin pituus ja jaksonaika",
+   "source": "example",
+   "source_note": "Keksitty esimerkkiaineisto: luvut on laskettu mallista, ja niihin on lisätty pientä satunnaista vaihtelua mittauksen tapaan.",
+   "skills": [
+    "fy1-3",
+    "fy1-4",
+    "fy1-8"
+   ],
+   "text": "Ryhmä tutkii, miten matemaattisen heilurin jaksonaika $T$ riippuu langan pituudesta $L$. Jokaisella pituudella mitattiin sekuntikellolla kymmenen heilahduksen aika $t_{10}$ pienellä heilahduskulmalla (alle $10^\\circ$). Pituudet on mitattu langan kiinnityskohdasta kuulan keskipisteeseen.\n\n| $L\\ (\\text{cm})$ | $20{,}0$ | $30{,}0$ | $40{,}0$ | $50{,}0$ | $60{,}0$ | $80{,}0$ |\n|---|---|---|---|---|---|---|\n| $t_{10}\\ (\\text{s})$ | $9{,}0$ | $11{,}0$ | $12{,}7$ | $14{,}2$ | $15{,}5$ | $18{,}0$ |\n\nHeilurin jaksonaikaa kuvaa malli $T = 2\\pi\\sqrt{L/g}$, kun heilahduskulma on pieni.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 5,
+     "text": "Päätä, mitä suureita laskemalla ja mille akseleille kuvaaja piirretään, jotta putoamiskiihtyvyys $g$ saadaan suoran kulmakertoimesta. Laske tarvittavat sarakkeet ja perustele valinta.",
+     "hints": [
+      "Taulukossa on kymmenen heilahduksen aika senttimetrien pituuksilla. Mikä suure mallissa on jaksonaika, ja missä yksikössä pituus kuuluu olla?",
+      "Neliöi malli: $T^2 = \\dfrac{4\\pi^2}{g}\\,L$. Minkä kahden suureen välillä riippuvuus on suora, ja mikä on kulmakerroin?",
+      "Laske $T = t_{10} / 10$, $L$ metreinä ja $T^2$ jokaiselle riville. Merkitse pisteet $(L,\\ T^2)$ kuvaajaan erillisinä ja sovita suora."
+     ],
+     "criteria": [
+      {
+       "text": "Laskee jaksonajan $T = \\tfrac{t_{10}}{10}$: $0{,}900$, $1{,}10$, $1{,}27$, $1{,}42$, $1{,}55$ ja $1{,}80\\,\\text{s}$, ja muuntaa pituudet metreiksi: $0{,}200$–$0{,}800\\,\\text{m}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Perustelee: mallista $T^2 = \\tfrac{4\\pi^2}{g}\\,L$, joten $T^2$ on suoraan verrannollinen pituuteen $L$ ja $(L,\\ T^2)$-kuvaaja on suora, jonka kulmakerroin on $\\tfrac{4\\pi^2}{g}$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "graph_axes",
+       "points": 1,
+       "detail": "Vaaka-akselilla $L\\ (\\text{m})$ ja pystyakselilla $T^2\\ (\\text{s}^2)$, tasaiset asteikot."
+      },
+      {
+       "key": "graph_points",
+       "points": 1,
+       "detail": "$T^2$ on laskettu oikein: $0{,}810$, $1{,}21$, $1{,}61$, $2{,}02$, $2{,}40$ ja $3{,}24\\,\\text{s}^2$, ja pisteet on merkitty erillisinä."
+      },
+      {
+       "key": "graph_fit",
+       "points": 1,
+       "detail": "Yksi suora pisteiden lomaan; vakiotermi on lähellä nollaa ($-0{,}003\\,\\text{s}^2$), mutta suoraa ei ole pakotettu origon kautta."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "Määritä kuvaajan suorasta putoamiskiihtyvyys $g$.",
+     "hints": [
+      "Mihin suureisiin kulmakerroin liittyy yhtälössä $T^2 = \\tfrac{4\\pi^2}{g}\\,L$? Ratkaise $g$ symbolein.",
+      "$k = \\dfrac{\\Delta (T^2)}{\\Delta L} = \\dfrac{4\\pi^2}{g}$, joten $g = \\dfrac{4\\pi^2}{k}$. Lue $k$ suoran kahdesta kaukana toisistaan olevasta pisteestä.",
+      "Lue esimerkiksi suoralta pisteet kohdista $L = 0{,}20\\,\\text{m}$ ja $L = 0{,}80\\,\\text{m}$ ja laske $k$ yksikössä $\\text{s}^2/\\text{m}$."
+     ],
+     "answer": {
+      "value": 9.78,
+      "unit": "m/s^2",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "graph_read",
+       "points": 1,
+       "detail": "Kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, esimerkiksi $(0{,}20\\,\\text{m};\\ 0{,}805\\,\\text{s}^2)$ ja $(0{,}80\\,\\text{m};\\ 3{,}228\\,\\text{s}^2)$: $k \\approx 4{,}04\\,\\text{s}^2/\\text{m}$."
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$k = \\tfrac{4\\pi^2}{g}$, joten $g = \\tfrac{4\\pi^2}{k}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$g = \\dfrac{4\\pi^2}{4{,}038\\,\\text{s}^2/\\text{m}} \\approx 9{,}78\\,\\text{m/s}^2$"
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$g \\approx 9{,}8\\,\\text{m/s}^2$: kolme merkitsevää numeroa on kulmakertoimen tarkkuus, ja yksikkö on $\\text{m/s}^2$ eli $\\tfrac{\\text{m}}{\\text{s}^2}$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 3,
+     "text": "Arvioi, mikä olisi jaksonaika, kun $L = 1{,}50\\,\\text{m}$, ja kuinka luotettava arvio on. Missä tilanteessa malli ei enää kuvaa heiluria?",
+     "hints": [
+      "Mikä on suurin mitattu pituus? Onko $1{,}50\\,\\text{m}$ mitatulla alueella vai sen ulkopuolella?",
+      "Jatka suoraa tai sijoita $L = 1{,}50\\,\\text{m}$ suoran yhtälöön ja ota neliöjuuri: $T = \\sqrt{T^2}$. Mieti, mitä malli olettaa heilahduskulmasta.",
+      "Malli $T = 2\\pi\\sqrt{L/g}$ on johdettu pienille kulmille. Mitä tapahtuu jaksonajalle, kun heilahduskulma kasvaa suureksi?"
+     ],
+     "criteria": [
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "Suoran yhtälöstä $T^2 \\approx 4{,}04\\,\\text{s}^2/\\text{m} \\cdot 1{,}50\\,\\text{m} \\approx 6{,}06\\,\\text{s}^2$, joten $T \\approx 2{,}5\\,\\text{s}$."
+      },
+      {
+       "text": "Toteaa arvion ekstrapoloinniksi: $1{,}50\\,\\text{m}$ on noin $1{,}9$-kertainen suurimpaan mitattuun pituuteen $0{,}80\\,\\text{m}$ nähden, joten tulos on mallin ennuste eikä mitattu arvo.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "key": "assumptions",
+       "points": 1,
+       "detail": "Malli pätee pienillä heilahduskulmilla (alle noin $10^\\circ$) ja kevyellä langalla. Suurella kulmalla jaksonaika kasvaa, eikä $(L,\\ T^2)$-kuvaaja ole enää suora."
+      }
+     ]
+    }
+   ],
+   "links": {
+    "graph": "fy1-4",
+    "experiment": "fy1-3",
+    "math": "fy1-4",
+    "communication": "fy1-4",
+    "concept": "fy4-2",
+    "transfer": "fy4-2"
+   }
+  },
+  {
+   "id": "fy9-mittaaminen-s10",
+   "title": "Auton jarrutus",
+   "source": "example",
+   "source_note": "Keksitty esimerkkiaineisto: luvut on laskettu mallista, ja niihin on lisätty pientä satunnaista vaihtelua mittauksen tapaan.",
+   "skills": [
+    "fy1-4",
+    "fy4-2"
+   ],
+   "text": "Auto ajaa suoraa tietä, ja kuljettaja huomaa esteen hetkellä $t = 0$. Auton nopeus kirjattiin sekunnin välein nopeusmittarin lokiin yksikössä $\\text{km/h}$.\n\n| $t\\ (\\text{s})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ |\n|---|---|---|---|---|---|---|---|---|---|\n| $v\\ (\\text{km/h})$ | $54{,}0$ | $54{,}0$ | $54{,}0$ | $43{,}0$ | $32{,}5$ | $21{,}5$ | $11{,}0$ | $0$ | $0$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 4,
+     "text": "Muunna nopeudet yksikköön $\\text{m/s}$ ja määritä auton kiihtyvyys jarrutuksen aikana $(t, v)$-kuvaajan suoran kulmakertoimesta rivien $t = 2\\,\\text{s}$ ja $t = 6\\,\\text{s}$ avulla.",
+     "hints": [
+      "Mitä suuretta $(t, v)$-kuvaajan kulmakerroin kuvaa? Missä yksikössä nopeus pitää antaa, jotta kulmakertoimen yksikkö on $\\text{m/s}^2$?",
+      "$a = \\dfrac{\\Delta v}{\\Delta t}$. Muunna ensin: $1\\,\\text{km/h} = \\dfrac{1}{3{,}6}\\,\\text{m/s}$.",
+      "Nopeudet ovat riveillä $t = 2\\,\\text{s}$ ja $t = 6\\,\\text{s}$ $54{,}0\\,\\text{km/h}$ ja $11{,}0\\,\\text{km/h}$. Huomaa kiihtyvyyden merkki."
+     ],
+     "answer": {
+      "value": -2.99,
+      "unit": "m/s^2",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$a = \\tfrac{\\Delta v}{\\Delta t}$, kulmakerroin $(t, v)$-kuvaajan suoralta."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "Muunnos jakamalla luvulla $3{,}6$: $v(2\\,\\text{s}) = 15{,}0\\,\\text{m/s}$ ja $v(6\\,\\text{s}) = 3{,}06\\,\\text{m/s}$; $a = \\tfrac{3{,}06 - 15{,}0}{6 - 2}\\,\\text{m/s}^2 \\approx -2{,}99\\,\\text{m/s}^2$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Kolme merkitsevää numeroa; kiihtyvyys on negatiivinen, koska auto hidastuu, ja yksikkö on $\\text{m/s}^2$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Hidastuvuus noin $3\\,\\text{m/s}^2$ on selvästi alle $g$:n ja sopii kuivan tien jarrutukseen."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 5,
+     "text": "Kuinka pitkän matkan auto kulkee hetkestä $t = 0$ pysähtymiseen? Laske matka $(t, v)$-kuvaajan pinta-alana.",
+     "hints": [
+      "Matka on nopeuden ja ajan tulon summa, eli $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala. Mihin hetkeen laskenta päättyy?",
+      "Jaa alue osiin: tasainen nopeus hetkillä $0\\ldots 2\\,\\text{s}$ on suorakulmio ja jarrutus on kolmio. Mikä hetki on kolmion loppu?",
+      "Suorakulmio: $15{,}0\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s}$. Kolmio: $\\tfrac{1}{2} \\cdot 5{,}0\\,\\text{s} \\cdot 15{,}0\\,\\text{m/s}$, kun auto pysähtyy hetkellä $7\\,\\text{s}$."
+     ],
+     "answer": {
+      "value": 67.5,
+      "unit": "m",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "text": "Matka on $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala. Laskenta päättyy pysähtymiseen hetkellä $t = 7\\,\\text{s}$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "Alue jaetaan suorakulmioon $0\\ldots 2\\,\\text{s}$ ja kolmioon $2\\ldots 7\\,\\text{s}$: $s = v_0 t_1 + \\tfrac{1}{2} v_0 t_2$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$s = 15{,}0\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} + \\tfrac{1}{2} \\cdot 15{,}0\\,\\text{m/s} \\cdot 5{,}0\\,\\text{s} = 30{,}0\\,\\text{m} + 37{,}5\\,\\text{m} = 67{,}5\\,\\text{m}$"
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$s \\approx 68\\,\\text{m}$ tai $67{,}5\\,\\text{m}$; yksikkö $\\text{m}$ on nopeuden ja ajan yksiköiden tulo $\\text{m/s} \\cdot \\text{s}$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Jarrutusmatka $37{,}5\\,\\text{m}$ vastaa kaavaa $\\tfrac{v_0^2}{2|a|} = \\tfrac{(15{,}0\\,\\text{m/s})^2}{2 \\cdot 3{,}0\\,\\text{m/s}^2} = 37{,}5\\,\\text{m}$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 3,
+     "text": "Lokin viimeiset rivit ovat $t = 7\\,\\text{s}$ ja $t = 8\\,\\text{s}$, ja kolme ensimmäistä riviä ovat samat. Miksi jarrutuksen suoraan sovitetaan vain osa rivejä? Mitä tapahtuisi, jos jarrutuksen suoraa jatkettaisiin hetkeen $t = 8\\,\\text{s}$?",
+     "hints": [
+      "Katso rivejä: milloin nopeus muuttuu, ja milloin se on vakio? Mitkä rivit kuvaavat jarrutusta?",
+      "Jarrutuksen suora on $v = v_0 + a(t - 2\\,\\text{s})$ välillä, jolla auto liikkuu ja jarruttaa. Laske sen arvo hetkellä $8\\,\\text{s}$.",
+      "Nopeus ei voi muuttua negatiiviseksi pysähtymisen jälkeen, jos jarru vain hidastaa. Mikä on mallin pätevyysalue?"
+     ],
+     "criteria": [
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "Rivit $t = 0\\ldots 2\\,\\text{s}$ ovat reaktioaikaa, vakionopeutta, ja rivit $t = 7$ ja $8\\,\\text{s}$ pysähtyneen auton nopeus $0$: kumpikaan ei kuulu jarrutuksen suoralle, joka on välillä $2\\ldots 7\\,\\text{s}$."
+      },
+      {
+       "key": "assumptions",
+       "points": 1,
+       "detail": "Suora olettaa vakiohidastuvuuden ja pätee vain, kun auto liikkuu: se leikkaa $v = 0$ hetkellä $t \\approx 7{,}0\\,\\text{s}$."
+      },
+      {
+       "text": "Jatkettuna hetkeen $8\\,\\text{s}$ suora antaisi nopeuden $-2{,}9\\,\\text{m/s}$, eli auto peruuttaisi. Se on mallin ekstrapolointi pätevyysalueen ulkopuolelle, ei fysikaalinen tulos.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "graph": "fy1-4",
+    "experiment": "fy1-3",
+    "math": "fy1-4",
+    "communication": "fy1-4",
+    "concept": "fy4-2",
+    "transfer": "fy4-2"
    }
   }
  ]

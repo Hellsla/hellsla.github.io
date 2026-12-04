@@ -377,4 +377,44 @@ def linearisointi():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "kartta": kartta, "anatomia": anatomia, "linearisointi": linearisointi}
+# the skill path (Taitopolku): a cart rolling down a slope, a logger reads the position every 0,5 s (invented example data);
+# s = 0,25 t^2 m, so v = 0,50 t m/s. The table of the text has the readings in cm, rounded to whole centimetres.
+EX_T = [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0]                      # s
+EX_S = [0.25 * t * t for t in EX_T]                              # m
+EX_A = 0.50                                                     # m/s^2
+
+
+def tangentti():
+    """s(t) of the example cart with the tangent at t = 2,0 s and its slope triangle: the slope is the speed."""
+    f = Fig("fy9m-tangentti", 340, "Kuvaaja mittakaavassa, keksitty esimerkkiaineisto: vaunun paikka s metreinä ajan t funktiona sekunteina. "
+            "Seitsemän mittauspistettä hetkillä 0–3,0 s asettuu ylöspäin kaartuvalle käyrälle. Hetkeen t = 2,0 s on piirretty käyrän tangentti, "
+            "joka kulkee pisteiden (1,0 s; 0,00 m) ja (3,0 s; 2,00 m) kautta. Tangentin alle on piirretty kolmio: vaakasivu Δt = 2,0 s ja "
+            "pystysivu Δs = 2,00 m. Tangentin kulmakerroin Δs/Δt = 1,0 m/s on vaunun nopeus hetkellä 2,0 s.", size=27)
+    ax = Axes(f, (84, 284), (440, 52), x=(0, 3.5), y=(0, 2.5), xticks=[1, 2, 3], yticks=[1, 2],
+              xlabel=r"t\ (\text{s})", ylabel=r"s\ (\text{m})")
+    ax.curve(lambda t: 0.25 * t * t, 0, 3.3, MUTED, 2, dash="7 6")
+    ax.line([(1.0, 0.0), (3.3, 2.3)], INK, 3)
+    f.line(ax.X(1), ax.Y(0), ax.X(3), ax.Y(0), HEAT, 2.5)
+    f.line(ax.X(3), ax.Y(0), ax.X(3), ax.Y(2), HEAT, 2.5)
+    for t, s in zip(EX_T, EX_S): ax.point(t, s, COLD)
+    f.tex(ax.X(2), ax.Y(0) - 16, r"\Delta t = " + fi(2.0, 1) + r"\,\text{s}", "middle", HEAT)
+    f.tex(ax.X(3) + 12, ax.Y(1.0), r"\Delta s = " + fi(2.0, 2) + r"\,\text{m}", "start", HEAT)
+    f.tex(ax.X(0.15), ax.Y(2.3), r"v = \dfrac{\Delta s}{\Delta t} = " + fi(1.0, 1) + r"\,\text{m/s}", "start", INK)
+    return f.svg()
+
+
+def pinta_ala():
+    """v(t) of the example cart: the area under the line from 0 to 3,0 s is the distance travelled."""
+    f = Fig("fy9m-pinta-ala", 340, "Kuvaaja mittakaavassa, keksitty esimerkkiaineisto: vaunun nopeus v metreinä sekunnissa ajan t funktiona sekunteina. "
+            "Nopeus kasvaa tasaisesti origosta suoraa pitkin arvoon 1,5 m/s hetkellä 3,0 s. Suoran ja vaaka-akselin välinen kolmio hetkien 0 ja 3,0 s välillä "
+            "on väritetty: sen pinta-ala, puolet kannasta 3,0 s ja korkeudesta 1,5 m/s, on 2,25 m eli vaunun kulkema matka.", size=27)
+    ax = Axes(f, (84, 284), (440, 52), x=(0, 3.5), y=(0, 2.5), xticks=[1, 2, 3], yticks=[0.5, 1.0, 1.5, 2.0],
+              xlabel=r"t\ (\text{s})", ylabel=r"v\ (\text{m/s})")
+    ax.area([(0, 0), (3, 0), (3, EX_A * 3)], HEAT_LIGHT, 0.9)
+    ax.line([(0, 0), (3.3, EX_A * 3.3)], INK, 3)
+    f.tex(ax.X(0.1), ax.Y(2.25), r"s = \tfrac{1}{2} \cdot " + fi(3.0, 1) + r"\,\text{s} \cdot " + fi(1.5, 1) + r"\,\text{m/s}", "start", INK)
+    f.tex(ax.X(0.1), ax.Y(1.75), r"= " + fi(2.25, 2) + r"\,\text{m}", "start", INK)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "kartta": kartta, "anatomia": anatomia, "linearisointi": linearisointi, "tangentti": tangentti, "pinta-ala": pinta_ala}

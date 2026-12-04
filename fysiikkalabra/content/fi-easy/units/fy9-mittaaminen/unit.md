@@ -550,6 +550,126 @@ Kulmakerroin on $k = \tfrac{a}{2}$. Kiihtyvyys on siis kaksi kertaa kulmakerroin
   <foreignObject x="480" y="133.5" width="78" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px">$k = a/2$</div></foreignObject>
 </svg>
 
+## Taitopolku: aineistosta tulokseen
+
+Aineiston käsittelyssä edetään näin: *taulukko → laskettu sarake → kuvaaja → analyysi*. Tehtävissä saat yhä vähemmän apua. Ensin tehtävä on ohjattu. Sitten tunnistat itse, mikä muunnos tarvitaan. Lopuksi tehtävä on toisesta moduulista.
+
+**Aineisto.** Muunna yksiköt ja laske tarvittava suure uudeksi sarakkeeksi, esimerkiksi $s\ (\text{m}) = s\ (\text{cm}) \cdot 0{,}01\,\text{m/cm}$ tai $T = t_{10}/10$. Toistetuista mittauksista lasketaan keskiarvo. Suuressa aineistossa etsi olennainen kohta. Lajittele tai suodata rivit niin, että näet, missä tilanne muuttuu. Liike voi alkaa tai loppua, tai anturi voi kyllästyä. Poikkeavaa riviä ei poisteta ilman perustetta.
+
+**Kuvaaja.** Valitse akseleille suureet, joiden riippuvuus on suora. Laskettu sarake voi olla esimerkiksi $t^2$ tai $1/V$. Jos tulkitset tangenttia tai pinta-alaa, piirrä käyrä.
+
+**Analyysi.** Kuvaajasta luettavilla suureilla on fysikaalinen merkitys ja yksikkö.
+
+| Luetaan | Mitä se kertoo | Yksikkö |
+|---|---|---|
+| suoran kulmakerroin $\tfrac{\Delta y}{\Delta x}$ | muutosnopeus, jos riippuvuus on lineaarinen | $[y]/[x]$ |
+| käyrän tangentin kulmakerroin (graafinen derivointi) | muutosnopeus kyseisellä hetkellä: $s(t)$-kuvaajasta nopeus $v$, $v(t)$-kuvaajasta kiihtyvyys $a$ | $[y]/[x]$ |
+| käyrän ja vaaka-akselin välinen pinta-ala (graafinen integrointi) | tulon $y \cdot x$ summa: $v(t)$-kuvaajasta matka $s$, $F(x)$-kuvaajasta työ $W$ | $[y] \cdot [x]$ |
+
+Tangentti piirretään kosketuspisteeseen. Sen kulmakerroin luetaan tangentin kahdesta kaukana toisistaan olevasta pisteestä, ei mittauspisteistä. Pinta-ala jaetaan suorakulmioihin ja kolmioihin. Koevastaukseen kirjoitetaan, mistä luettiin ja mitä se tarkoittaa. "Tangentti kulkee pisteiden $(\ldots)$ ja $(\ldots)$ kautta, joten nopeus $v = \tfrac{\Delta s}{\Delta t} = \ldots$" tai "Suoran alle jäävä kolmio: matka $s = \tfrac{1}{2} \cdot \ldots \cdot \ldots = \ldots$".
+
+**Pätevyysalue.** Sovite pätee mitatulla alueella. Interpolointi tarkoittaa arvoa mitattujen pisteiden välissä, ja se on luotettavaa. Ekstrapolointi tarkoittaa arvoa alueen ulkopuolella, ja se on vain mallin ennuste. Malli lakkaa pätemästä, kun sen oletus ei enää toteudu. Jousi voi ylittää kimmorajansa. Heilurin heilahduskulma voi kasvaa suureksi. Auto voi pysähtyä, jolloin sen nopeus ei muutu negatiiviseksi. Ilmoita siksi väli, jolla tulos on mitattu.
+
+**Malliesimerkki.** Vaunu vierii rinnettä alas. Loggeri lukee sen paikan $s$ puolen sekunnin välein (keksitty aineisto):
+
+| $t\ (\text{s})$ | $0$ | $0{,}5$ | $1{,}0$ | $1{,}5$ | $2{,}0$ | $2{,}5$ | $3{,}0$ |
+|---|---|---|---|---|---|---|---|
+| $s\ (\text{cm})$ | $0$ | $6$ | $25$ | $56$ | $100$ | $156$ | $225$ |
+| $s\ (\text{m})$ | $0$ | $0{,}06$ | $0{,}25$ | $0{,}56$ | $1{,}00$ | $1{,}56$ | $2{,}25$ |
+
+Alin rivi on laskettu sarake: $s\ (\text{m}) = s\ (\text{cm}) \cdot 0{,}01\,\text{m/cm}$. Määritä vaunun nopeus hetkellä $t = 2{,}0\,\text{s}$. Tarkista tulos pinta-alalla.
+
+<svg data-fig="tangentti" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa, keksitty esimerkkiaineisto: vaunun paikka s metreinä ajan t funktiona sekunteina. Seitsemän mittauspistettä hetkillä 0–3,0 s on ylöspäin kaartuvalla käyrällä. Hetkeen t = 2,0 s on piirretty käyrän tangentti. Se kulkee pisteiden (1,0 s; 0,00 m) ja (3,0 s; 2,00 m) kautta. Tangentin alle on piirretty kolmio. Sen vaakasivu on Δt = 2,0 s ja pystysivu Δs = 2,00 m. Tangentin kulmakerroin Δs/Δt = 1,0 m/s on vaunun nopeus hetkellä 2,0 s." style="max-width:100%;font-size:27px">
+  <line x1="185.5" y1="284" x2="185.5" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="287.5" y1="284" x2="287.5" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="389" y1="284" x2="389" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="84" y1="191" x2="440" y2="191" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="84" y1="98.5" x2="440" y2="98.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="83" y1="284" x2="454" y2="284" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M466,284 L453,290 L453,278 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="84" y1="285" x2="84" y2="38" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M84,26 L90,39 L78,39 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="185.5" y1="284" x2="185.5" y2="291" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="174.5" y="292" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:27px">$1$</div></foreignObject>
+  <line x1="287.5" y1="284" x2="287.5" y2="291" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="276.5" y="292" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:27px">$2$</div></foreignObject>
+  <line x1="389" y1="284" x2="389" y2="291" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="378" y="292" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:27px">$3$</div></foreignObject>
+  <line x1="77" y1="191" x2="84" y2="191" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="50" y="175" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:27px">$1$</div></foreignObject>
+  <line x1="77" y1="98.5" x2="84" y2="98.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="50" y="82.5" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:27px">$2$</div></foreignObject>
+  <foreignObject x="52" y="288" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:27px">$0$</div></foreignObject>
+  <foreignObject x="472" y="268" width="68" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px">$t\ (\text{s})$</div></foreignObject>
+  <foreignObject x="98" y="16" width="68" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$s\ (\text{m})$</span></div></foreignObject>
+  <polyline points="84,284 87,284 89.5,284 92.5,284 95,283.5 98,283.5 101,283.5 103.5,283 106.5,283 109,282.5 112,282 115,282 117.5,281.5 120.5,281 123,280.5 126,280 129,279.5 131.5,279 134.5,278.5 137,277.5 140,277 142.5,276.5 145.5,275.5 148.5,274.5 151,274 154,273 156.5,272 159.5,271 162.5,270 165,269 168,268 170.5,267 173.5,266 176.5,265 179,263.5 182,262.5 184.5,261.5 187.5,260 190.5,258.5 193,257.5 196,256 198.5,254.5 201.5,253 204.5,251.5 207,250 210,248.5 212.5,247 215.5,245 218.5,243.5 221,242 224,240 226.5,238.5 229.5,236.5 232,234.5 235,233 238,231 240.5,229 243.5,227 246,225 249,223 252,221 254.5,218.5 257.5,216.5 260,214.5 263,212 266,210 268.5,207.5 271.5,205 274,203 277,200.5 280,198 282.5,195.5 285.5,193 288,190.5 291,188 294,185.5 296.5,182.5 299.5,180 302,177.5 305,174.5 308,171.5 310.5,169 313.5,166 316,163 319,160 322,157 324.5,154 327.5,151 330,148 333,145 335.5,142 338.5,138.5 341.5,135.5 344,132.5 347,129 349.5,125.5 352.5,122.5 355.5,119 358,115.5 361,112 363.5,108.5 366.5,105 369.5,101.5 372,98 375,94 377.5,90.5 380.5,87 383.5,83 386,79.5 389,75.5 391.5,71.5 394.5,68 397.5,64 400,60 403,56 405.5,52 408.5,48 411.5,44 414,39.5 417,35.5 419.5,31.5" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+  <polyline points="185.5,284 419.5,70.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="185.5" y1="284" x2="389" y2="284" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="389" y1="284" x2="389" y2="98.5" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="84" cy="284" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="135" cy="278" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="185.5" cy="261" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="236.5" cy="232" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="287.5" cy="191" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="338.5" cy="139" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="389" cy="75" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="227.5" y="252" width="120" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:27px;color:#e8590c">$\Delta t = 2{,}0\,\text{s}$</div></foreignObject>
+  <foreignObject x="401" y="175" width="134" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px;color:#e8590c">$\Delta s = 2{,}00\,\text{m}$</div></foreignObject>
+  <foreignObject x="99.5" y="38" width="176" height="65" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px">$v = \dfrac{\Delta s}{\Delta t} = 1{,}0\,\text{m/s}$</div></foreignObject>
+</svg>
+
+**Annettu:** $(t, s)$-aineisto yllä. **Kysytty:** nopeus $v$ hetkellä $2{,}0\,\text{s}$ yksikössä $\text{m/s}$.
+**Periaate:** Pisteet kaartuvat, joten nopeus on käyrän tangentin kulmakerroin: $v = \tfrac{\Delta s}{\Delta t}$ tangentilla.
+**Kuvaajan lukeminen:** Tangentti kulkee pisteiden $(1{,}0\,\text{s};\ 0{,}00\,\text{m})$ ja $(3{,}0\,\text{s};\ 2{,}00\,\text{m})$ kautta.
+**Sijoitus:** $v = \dfrac{2{,}00\,\text{m} - 0{,}00\,\text{m}}{3{,}0\,\text{s} - 1{,}0\,\text{s}} = 1{,}0\,\dfrac{\text{m}}{\text{s}}$
+**Vastaus:** $v \approx 1{,}0\,\text{m/s}$, kaksi merkitsevää numeroa, koska tangentti luetaan kuvaajasta.
+**Järkevyys:** Pisteiden $1{,}5\,\text{s}$ ja $2{,}5\,\text{s}$ välinen keskinopeus on $\tfrac{1{,}56\,\text{m} - 0{,}56\,\text{m}}{1{,}0\,\text{s}} = 1{,}0\,\text{m/s}$, sama arvo.
+
+Nopeus kasvaa tasaisesti. Siksi $v(t)$ on origon kautta kulkeva suora, ja sen kulmakerroin on kiihtyvyys $0{,}50\,\text{m/s}^2$. Pinta-ala kertoo matkan:
+
+<svg data-fig="pinta-ala" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa, keksitty esimerkkiaineisto: vaunun nopeus v metreinä sekunnissa ajan t funktiona sekunteina. Nopeus kasvaa tasaisesti origosta suoraa pitkin arvoon 1,5 m/s hetkellä 3,0 s. Suoran ja vaaka-akselin välinen kolmio väliltä 0–3,0 s on värillinen. Sen pinta-ala on puolet kannasta 3,0 s ja korkeudesta 1,5 m/s. Se on 2,25 m eli vaunun kulkema matka." style="max-width:100%;font-size:27px">
+  <line x1="185.5" y1="284" x2="185.5" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="287.5" y1="284" x2="287.5" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="389" y1="284" x2="389" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="84" y1="237.5" x2="440" y2="237.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="84" y1="191" x2="440" y2="191" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="84" y1="145" x2="440" y2="145" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="84" y1="98.5" x2="440" y2="98.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="83" y1="284" x2="454" y2="284" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M466,284 L453,290 L453,278 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="84" y1="285" x2="84" y2="38" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M84,26 L90,39 L78,39 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="185.5" y1="284" x2="185.5" y2="291" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="174.5" y="292" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:27px">$1$</div></foreignObject>
+  <line x1="287.5" y1="284" x2="287.5" y2="291" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="276.5" y="292" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:27px">$2$</div></foreignObject>
+  <line x1="389" y1="284" x2="389" y2="291" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="378" y="292" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:27px">$3$</div></foreignObject>
+  <line x1="77" y1="237.5" x2="84" y2="237.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="22" y="221.5" width="50" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:27px">$0{,}5$</div></foreignObject>
+  <line x1="77" y1="191" x2="84" y2="191" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="50" y="175" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:27px">$1$</div></foreignObject>
+  <line x1="77" y1="145" x2="84" y2="145" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="22" y="129" width="50" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:27px">$1{,}5$</div></foreignObject>
+  <line x1="77" y1="98.5" x2="84" y2="98.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="50" y="82.5" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:27px">$2$</div></foreignObject>
+  <foreignObject x="52" y="288" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:27px">$0$</div></foreignObject>
+  <foreignObject x="472" y="268" width="68" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px">$t\ (\text{s})$</div></foreignObject>
+  <foreignObject x="98" y="16" width="96" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$v\ (\text{m/s})$</span></div></foreignObject>
+  <polygon points="84,284 389,284 389,145" fill="#ffc078" fill-opacity="0.9"/>
+  <polyline points="84,284 419.5,131" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="94" y="59" width="247" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px">$s = \tfrac{1}{2} \cdot 3{,}0\,\text{s} \cdot 1{,}5\,\text{m/s}$</div></foreignObject>
+  <foreignObject x="94" y="105.5" width="106" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px">$= 2{,}25\,\text{m}$</div></foreignObject>
+</svg>
+
+Kolmion pinta-ala on $s = \tfrac{1}{2} \cdot 3{,}0\,\text{s} \cdot 1{,}5\,\text{m/s} = 2{,}25\,\text{m}$. Se on yhtä suuri kuin taulukon viimeinen paikka. Derivointi ja integrointi vievät siis kuvaajasta toiseen ja takaisin.
+
+```pysahdy
+Kuvaajassa $F(x)$ on vakiovoima $F = 12\,\text{N}$ välillä $0\ldots 0{,}50\,\text{m}$. Mikä on pinta-ala yksikköineen ja mitä se kertoo?
+---
+Suorakulmion ala on $12\,\text{N} \cdot 0{,}50\,\text{m} = 6{,}0\,\text{J}$. Se on voiman tekemä työ.
+```
+
 ## Yleisiä virheitä
 
 - Pisteet yhdistetään murtoviivaksi. Tai suora pakotetaan kulkemaan origon kautta, vaikka siihen ei ole fysikaalista syytä.

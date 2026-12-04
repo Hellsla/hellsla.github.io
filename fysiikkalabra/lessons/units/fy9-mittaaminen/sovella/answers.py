@@ -157,5 +157,58 @@ out.update({"fy9-mittaaminen-s8-b": round(g8, 3), "fy9-mittaaminen-s8-slope": ro
             "fy9-mittaaminen-s8-c-rel": round(diff8 / 9.81 * 100, 2), "fy9-mittaaminen-s8-c-times": round(diff8 / dg8, 2),
             "fy9-mittaaminen-s8-c-tscale": round((g8 / 9.81) ** 0.5, 4)})
 
+# s9: a pendulum, the time of 10 swings t10 for six lengths L (cm); the model T = 2 pi sqrt(L/g) is linearised as T^2 = (4 pi^2/g) L.
+L9 = [20.0, 30.0, 40.0, 50.0, 60.0, 80.0]                     # cm
+t10_9 = [9.0, 11.0, 12.7, 14.2, 15.5, 18.0]                   # s, ten swings
+T9 = [t_ / 10 for t_ in t10_9]                                # s
+T9sq = [t_ * t_ for t_ in T9]                                 # s^2
+L9m = [l_ / 100 for l_ in L9]                                 # m
+k9, b9 = fit(L9m, T9sq)                                       # s^2/m and s^2
+g9 = 4 * math.pi ** 2 / k9
+P1, P2 = 0.20, 0.80                                           # the line read at L = 0,20 m and 0,80 m
+y1, y2 = k9 * P1 + b9, k9 * P2 + b9
+k9read = (round(y2, 3) - round(y1, 3)) / (P2 - P1)
+g9read = 4 * math.pi ** 2 / k9read
+L_ex = 1.50                                                   # m, the extrapolation of part c
+T_ex = math.sqrt(k9 * L_ex + b9)
+out.update({"fy9-mittaaminen-s9-b": round(g9, 3), "fy9-mittaaminen-s9-k": round(k9, 4), "fy9-mittaaminen-s9-b0": round(b9, 4),
+            "fy9-mittaaminen-s9-y1": round(y1, 3), "fy9-mittaaminen-s9-y2": round(y2, 3), "fy9-mittaaminen-s9-kread": round(k9read, 3),
+            "fy9-mittaaminen-s9-gread": round(g9read, 3), "fy9-mittaaminen-s9-T2-last": round(T9sq[-1], 4),
+            "fy9-mittaaminen-s9-c-T": round(T_ex, 3), "fy9-mittaaminen-s9-c-ratio": round(L_ex / max(L9m), 3),
+            "fy9-mittaaminen-s9-T1": round(T9[0], 3), "fy9-mittaaminen-s9-T2sq1": round(T9sq[0], 4)})
+
+# s10: braking of a car, speed read from a logger every second in km/h; the braking line is read at t = 2 s and t = 6 s.
+t10_ = list(range(9))                                         # s
+vkmh = [54.0, 54.0, 54.0, 43.0, 32.5, 21.5, 11.0, 0.0, 0.0]  # km/h
+vms = [v_ / 3.6 for v_ in vkmh]                               # m/s
+a10 = (vms[6] - vms[2]) / (t10_[6] - t10_[2])                 # m/s^2, from the rows t = 2 s and t = 6 s
+area_rect = vms[0] * 2
+A10 = sum((vms[i] + vms[i + 1]) / 2 * (t10_[i + 1] - t10_[i]) for i in range(7))   # trapezoids over 0..7 s
+A10_late = sum((vms[i] + vms[i + 1]) / 2 for i in range(7, 8))                    # the rows t = 7, 8 s: zero
+t_stop = 2 + vms[2] / -a10                                    # s, where the braking line reaches zero
+v_back = vms[2] + a10 * (8 - 2)                               # m/s: the braking line extended to t = 8 s
+out.update({"fy9-mittaaminen-s10-a": round(a10, 3), "fy9-mittaaminen-s10-v2": round(vms[2], 3), "fy9-mittaaminen-s10-v6": round(vms[6], 3),
+            "fy9-mittaaminen-s10-v3": round(vms[3], 3), "fy9-mittaaminen-s10-b": round(A10, 2), "fy9-mittaaminen-s10-b-rect": round(area_rect, 2),
+            "fy9-mittaaminen-s10-b-brake": round(A10 - area_rect, 2), "fy9-mittaaminen-s10-b-late": round(A10_late, 2),
+            "fy9-mittaaminen-s10-c-tstop": round(t_stop, 2), "fy9-mittaaminen-s10-c-vback": round(v_back, 2)})
+
+# the inquiry tasks of the skill path (Taitopolku): every number of their solutions
+# example (unit.md): s = 0,25 t^2 m; the tangent at t = 2,0 s through (1,0 s; 0,00 m) and (3,0 s; 2,00 m); the area under v = 0,50 t
+ex_s = lambda t_: 0.25 * t_ * t_
+ex_v = (2.00 - 0.00) / (3.0 - 1.0)
+ex_area = 0.5 * 3.0 * (0.5 * 3.0)
+# tangent task (hissi): points in cm and s
+tg_v = ((870 - 120) / 100) / (7.0 - 2.0)
+# spring work: the line F(x) through (4,0 cm; 3,0 N) and (12,0 cm; 9,0 N)
+k_sp = 3.0 / 0.040
+W_sp = 0.5 * (3.0 + 9.0) * (0.120 - 0.040)
+F_chk = k_sp * 0.120
+# self-assessment: v rises evenly 0 -> 12 m/s in 6,0 s
+s_car = 0.5 * 6.0 * 12.0
+a_car = 12.0 / 6.0
+out.update({"inq-ex-s2": round(ex_s(2.0), 3), "inq-ex-s3": round(ex_s(3.0), 3), "inq-ex-v": round(ex_v, 3), "inq-ex-area": round(ex_area, 3),
+            "inq-tangent-v": round(tg_v, 3), "inq-spring-k": round(k_sp, 2), "inq-spring-W": round(W_sp, 3), "inq-spring-F12": round(F_chk, 2),
+            "inq-car-s": round(s_car, 2), "inq-car-a": round(a_car, 2)})
+
 out = {k_: v_ for k_, v_ in out.items() if not isinstance(v_, list)}
 print(json.dumps(out))

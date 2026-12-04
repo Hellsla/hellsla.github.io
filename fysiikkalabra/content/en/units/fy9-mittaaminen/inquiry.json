@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "contribution": "This review lesson gathers the FY1 skills of measuring and graphing from the point of view of the exam's problem types: the uncertainty and precision of a result, a graph from a table, fitting a straight line and linearisation, the units and meaning of the slope and the constant term, interpolation and extrapolation, and original long problems, one of which combines measuring with the ideal gas law.",
+  "contribution": "This review lesson gathers the FY1 skills of measuring and graphing from the point of view of the exam's problem types: the uncertainty and precision of a result, a graph from a table, fitting a straight line and linearisation, the units and meaning of the slope and the constant term, interpolation and extrapolation, and original long problems, one of which combines measuring with the ideal gas law. The skill path leads from data to a graph and to reading a tangent and an area.",
   "learn": [
     "draw a graph of a data set and choose a suitable fit for it.",
-    "interpret the slope and the constant term with their units and their physical meaning.",
+    "interpret the slope, the tangent and the area with their units and their physical meaning.",
     "estimate the uncertainty of a result and state the result to a justified precision."
   ],
   "prior": [
@@ -214,6 +214,7 @@
       "sections": [
         "Kokonaiskuva",
         "Kaava",
+        "Taitopolku: aineistosta tulokseen",
         "Yleisiä virheitä",
         "Kertaa tarvittaessa"
       ]
@@ -433,6 +434,77 @@
         }
       ],
       "solution": "**Given:** the fitted line $\\theta = kt + b$, where $k = 4.6\\,\\tfrac{{}^\\circ\\text{C}}{\\text{min}}$ and $b = 14\\,{}^\\circ\\text{C}$; measured range $0$–$12\\,\\text{min}$; temperature $\\theta = 60\\,{}^\\circ\\text{C}$\n\n**Find:** the moment $t$ when the temperature is $60\\,{}^\\circ\\text{C}$, in minutes\n\n**Principle:** The fitted line is a model of the heating, so the moment is solved from the equation of the line. The slope is the rate of heating and the constant term the initial temperature of the water.\n\n**Formula:** $\\theta = kt + b$, from which $t = \\dfrac{\\theta - b}{k}$\n\n**Conversions:** Not needed: the degrees Celsius cancel and the time comes out in minutes.\n\n**Substitution:** $t = \\dfrac{60\\,{}^\\circ\\text{C} - 14\\,{}^\\circ\\text{C}}{4.6\\,\\tfrac{{}^\\circ\\text{C}}{\\text{min}}} = \\dfrac{46\\,{}^\\circ\\text{C}}{4.6\\,\\tfrac{{}^\\circ\\text{C}}{\\text{min}}} = 10.0\\,\\text{min}$\n\n**Answer:** $t \\approx 10\\,\\text{min}$, two significant figures as in the slope $4.6\\,{}^\\circ\\text{C/min}$.\n\n**Reasonableness:** The moment is inside the measured range $0$–$12\\,\\text{min}$, so this is interpolation and the model has been tested there. In ten minutes the temperature rises by $46\\,{}^\\circ\\text{C}$ from the initial temperature $14\\,{}^\\circ\\text{C}$, and $14 + 46 = 60$."
+    },
+    {
+      "id": "tangentti-nopeus",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Speed from a tangent",
+      "prompt": "The height $s$ of a lift was measured as a function of time $t$ (invented data), and a curve was drawn through the points. The tangent of the curve at $t = 4.0\\,\\text{s}$ passes through the points $(2.0\\,\\text{s};\\ 120\\,\\text{cm})$ and $(7.0\\,\\text{s};\\ 870\\,\\text{cm})$. What is the speed of the lift at that moment? Answer in $\\text{m/s}$.",
+      "answer": 1.5,
+      "unit": "m/s",
+      "tolerance": 0.02,
+      "hints": [
+        "The speed is the slope of the tangent of the $s(t)$ curve. Which quantities of the tangent's points do you need, and in which unit is $s$?",
+        "$v = \\dfrac{\\Delta s}{\\Delta t}$ on the tangent. First convert centimetres to metres: $1\\,\\text{cm} = 0.01\\,\\text{m}$.",
+        "$v = \\dfrac{8.70\\,\\text{m} - 1.20\\,\\text{m}}{7.0\\,\\text{s} - 2.0\\,\\text{s}}$"
+      ],
+      "mistakes": [
+        {
+          "value": 150,
+          "feedback": "The number is right in $\\text{cm/s}$. Convert the distance to metres before dividing: $750\\,\\text{cm} = 7.50\\,\\text{m}$."
+        },
+        {
+          "value": 124.3,
+          "feedback": "You divided the distance of one point by its time. That is the average speed from the origin, not the speed at $4.0\\,\\text{s}$. Calculate the slope of the tangent $\\tfrac{\\Delta s}{\\Delta t}$ from the differences of two points."
+        }
+      ],
+      "solution": "**Given:** points of the tangent $(t_1;\\ s_1) = (2.0\\,\\text{s};\\ 120\\,\\text{cm})$ and $(t_2;\\ s_2) = (7.0\\,\\text{s};\\ 870\\,\\text{cm})$\n\n**Asked:** the speed $v$ at $t = 4.0\\,\\text{s}$ in $\\text{m/s}$\n\n**Principle:** Speed is the rate of change of position. When the $s(t)$ graph is a curve, the speed at the moment $t$ is the slope of the tangent of the curve (graphical differentiation), read from two points of the tangent far apart.\n\n**Formula:** $v = \\dfrac{\\Delta s}{\\Delta t} = \\dfrac{s_2 - s_1}{t_2 - t_1}$\n\n**Conversions:** $s_1 = 120\\,\\text{cm} \\cdot 0.01\\,\\text{m/cm} = 1.20\\,\\text{m}$ and $s_2 = 870 \\cdot 0.01\\,\\text{m} = 8.70\\,\\text{m}$\n\n**Substitution:** $v = \\dfrac{8.70\\,\\text{m} - 1.20\\,\\text{m}}{7.0\\,\\text{s} - 2.0\\,\\text{s}} = \\dfrac{7.50\\,\\text{m}}{5.0\\,\\text{s}} = 1.5\\,\\dfrac{\\text{m}}{\\text{s}}$\n\n**Answer:** $v \\approx 1.5\\,\\text{m/s}$, two significant figures like the times $2.0\\,\\text{s}$ and $7.0\\,\\text{s}$.\n\n**Reasonableness:** $1.5\\,\\text{m/s}$ is of the order of the speed of an ordinary lift. The slope of the tangent is positive because the lift rises."
+    },
+    {
+      "id": "tyo-pinta-ala",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Work from an area",
+      "prompt": "When a spring is stretched, the stretching force $F$ is proportional to the extension $x$. The line of the $(x, F)$ graph passes through the origin and through the points $(4.0\\,\\text{cm};\\ 3.0\\,\\text{N})$ and $(12.0\\,\\text{cm};\\ 9.0\\,\\text{N})$ (invented data). How much work does the stretching force do when the extension grows from $4.0\\,\\text{cm}$ to $12.0\\,\\text{cm}$? Answer in $\\text{J}$.",
+      "answer": 0.48,
+      "unit": "J",
+      "tolerance": 0.02,
+      "hints": [
+        "Work is the area between the $F(x)$ graph and the $x$ axis. What shape is the region between the extensions $4.0\\,\\text{cm}$ and $12.0\\,\\text{cm}$?",
+        "The region is a trapezium. Its area is $W = \\tfrac{1}{2}(F_1 + F_2)\\,\\Delta x$. Convert the extensions to metres.",
+        "$W = \\dfrac{1}{2}\\,(3.0\\,\\text{N} + 9.0\\,\\text{N}) \\cdot (0.120\\,\\text{m} - 0.040\\,\\text{m})$"
+      ],
+      "mistakes": [
+        {
+          "value": 48,
+          "feedback": "The number is right in $\\text{N·cm}$. Convert centimetres to metres: $8.0\\,\\text{cm} = 0.080\\,\\text{m}$, and the product is in joules."
+        },
+        {
+          "value": 0.54,
+          "feedback": "You calculated the triangle from the origin ($0$–$12\\,\\text{cm}$). The work asked for is only over $4.0$–$12.0\\,\\text{cm}$, so the triangle $0$–$4.0\\,\\text{cm}$ on the left must be left out."
+        },
+        {
+          "value": 0.72,
+          "feedback": "You multiplied the final force by the whole interval, but the force grows over it. The region is a trapezium: use the mean of the forces $\\tfrac{3.0\\,\\text{N} + 9.0\\,\\text{N}}{2}$."
+        }
+      ],
+      "solution": "**Given:** the line passes through the points $(x_1;\\ F_1) = (4.0\\,\\text{cm};\\ 3.0\\,\\text{N})$ and $(x_2;\\ F_2) = (12.0\\,\\text{cm};\\ 9.0\\,\\text{N})$\n\n**Asked:** the work $W$ done by the force over $x_1 \\ldots x_2$ in $\\text{J}$\n\n**Principle:** Work is the product of force and displacement, and when the force changes, work is the area between the $F(x)$ graph and the $x$ axis (graphical integration). The region under a line is a trapezium.\n\n**Formula:** $W = \\tfrac{1}{2}(F_1 + F_2)\\,(x_2 - x_1)$\n\n**Conversions:** $x_1 = 4.0 \\cdot 0.01\\,\\text{m} = 0.040\\,\\text{m}$ and $x_2 = 12.0 \\cdot 0.01\\,\\text{m} = 0.120\\,\\text{m}$\n\n**Substitution:** $W = \\dfrac{1}{2}\\,(3.0\\,\\text{N} + 9.0\\,\\text{N}) \\cdot (0.120\\,\\text{m} - 0.040\\,\\text{m}) = 6.0\\,\\text{N} \\cdot 0.080\\,\\text{m} = 0.48\\,\\text{N·m} = 0.48\\,\\text{J}$\n\n**Answer:** $W \\approx 0.48\\,\\text{J}$, two significant figures like the forces.\n\n**Reasonableness:** The spring constant is $k = \\tfrac{3.0\\,\\text{N}}{0.040\\,\\text{m}} = 75\\,\\text{N/m}$, and the change in the energy of the spring is $\\tfrac{1}{2}\\cdot 75\\,\\tfrac{\\text{N}}{\\text{m}}\\,\\big((0.120\\,\\text{m})^2 - (0.040\\,\\text{m})^2\\big) = 0.48\\,\\text{J}$, the same value. The work is smaller than the work $0.54\\,\\text{J}$ over the whole $0$–$12\\,\\text{cm}$, as it should be."
+    },
+    {
+      "id": "koevastaus",
+      "stage": "sovella",
+      "type": "explain",
+      "title": "Write an exam answer",
+      "prompt": "The speed of a car grows evenly from $0$ to $12\\,\\text{m/s}$ in $6.0\\,\\text{s}$, so the $(t, v)$ graph is a straight line (invented data). Write an exam answer: what distance does the car travel in this time, and what is its acceleration? Justify with the graph.",
+      "practice": "Review the area and the slope in the *Skill path* section of this unit and graphs in the chapter [*Acceleration and uniformly accelerated motion*](fy4-2.html).",
+      "criteria": [
+        "The answer says that the distance is the area between the $(t, v)$ graph and the horizontal axis, because speed times time is distance.",
+        "The answer calculates the area as a triangle, $\\tfrac{1}{2} \\cdot 6.0\\,\\text{s} \\cdot 12\\,\\text{m/s} = 36\\,\\text{m}$, and gives the distance with its unit.",
+        "The answer says that the acceleration is the slope of the line, $\\tfrac{\\Delta v}{\\Delta t} = \\tfrac{12\\,\\text{m/s}}{6.0\\,\\text{s}} = 2.0\\,\\text{m/s}^2$, and gives its unit.",
+        "The answer says which points or parts of the graph the numbers were read from before calculating."
+      ],
+      "model": "The $(t, v)$ graph is a straight line rising from the origin, so I read two quantities from it. The distance is the area between the line and the horizontal axis, because speed times time is distance. The region is a triangle with the base $6.0\\,\\text{s}$ and the height $12\\,\\text{m/s}$: $s = \\tfrac{1}{2} \\cdot 6.0\\,\\text{s} \\cdot 12\\,\\text{m/s} = 36\\,\\text{m}$. The acceleration is the slope of the line, which I read from the points $(0;\\ 0)$ and $(6.0\\,\\text{s};\\ 12\\,\\text{m/s})$: $a = \\tfrac{\\Delta v}{\\Delta t} = \\tfrac{12\\,\\text{m/s}}{6.0\\,\\text{s}} = 2.0\\,\\text{m/s}^2$. So the car travels $36\\,\\text{m}$ and its acceleration is $2.0\\,\\text{m/s}^2$. Check: $s = \\tfrac{1}{2}at^2 = \\tfrac{1}{2} \\cdot 2.0\\,\\text{m/s}^2 \\cdot (6.0\\,\\text{s})^2 = 36\\,\\text{m}$."
     },
     {
       "id": "tarkista-1",

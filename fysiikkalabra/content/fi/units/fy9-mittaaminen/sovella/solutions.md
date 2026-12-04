@@ -909,3 +909,83 @@ $$ eli noin $2{,}7\,\%$ pidempi kuin oletettu. Kuvataajuus olisi silloin nimelli
 ### Hyväksytään myös
 - a-kohdassa kuvaaja $(t^2,\,s)$ voidaan piirtää myös niin, että $s$ on vaaka-akselilla; kulmakerroin on silloin $\tfrac{2}{g}$.
 - b-kohdassa laskimen sovitus antaa $g = 10{,}35\,\text{m/s}^2$; arvot $10{,}2$–$10{,}5\,\text{m/s}^2$ ja epävarmuus $0{,}1$–$0{,}2\,\text{m/s}^2$ hyväksytään.
+
+## fy9-mittaaminen-s9
+
+### a)
+**Kysytty:** kuvaaja, jonka kulmakertoimesta $g$ saadaan, ja sen vaatimat lasketut sarakkeet
+**Periaate:** Mittaus antaa kymmenen heilahduksen ajan senttimetrien pituuksilla, mutta malli kertoo jaksonajan ja pituuden metreinä. Malli $T = 2\pi\sqrt{L/g}$ ei ole suora, joten se neliöidään: $T^2 = \dfrac{4\pi^2}{g}\,L$. Tämä on muotoa $y = kx$, kun $y = T^2$ ja $x = L$, joten kulmakerroin on $k = \tfrac{4\pi^2}{g}$ (luku *Graafinen esitys ja suoran sovittaminen*).
+**Mallivastaus:** Lasketaan kolme uutta saraketta: jaksonaika $T = \dfrac{t_{10}}{10}$, pituus metreinä $L = L_\text{cm} \cdot 0{,}01\,\text{m/cm}$ ja $T^2$.
+
+| $L\ (\text{m})$ | $0{,}200$ | $0{,}300$ | $0{,}400$ | $0{,}500$ | $0{,}600$ | $0{,}800$ |
+|---|---|---|---|---|---|---|
+| $T\ (\text{s})$ | $0{,}900$ | $1{,}10$ | $1{,}27$ | $1{,}42$ | $1{,}55$ | $1{,}80$ |
+| $T^2\ (\text{s}^2)$ | $0{,}810$ | $1{,}21$ | $1{,}61$ | $2{,}02$ | $2{,}40$ | $3{,}24$ |
+
+Vaaka-akselille tulee $L\ (\text{m})$ ja pystyakselille $T^2\ (\text{s}^2)$, tasaiset asteikot. Pisteet $(L,\ T^2)$ merkitään erillisinä ja niiden lomaan sovitetaan yksi suora. Jos $(L,\ T)$ piirrettäisiin, pisteet muodostaisivat käyrän, josta kulmakerrointa ei voisi lukea. Suoran vakiotermi on noin $-0{,}003\,\text{s}^2$, eli lähes nolla, kuten malli ennustaa. Suoraa ei silti pakoteta origon kautta.
+
+### b)
+**Annettu:** a-kohdan $(L,\ T^2)$-suora
+**Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\text{m/s}^2$
+**Periaate:** Suoran kulmakerroin on $\tfrac{4\pi^2}{g}$, joten $g$ saadaan kulmakertoimesta (luku *Graafinen esitys ja suoran sovittaminen*).
+**Kuvaajan lukeminen:** Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä: $(0{,}20\,\text{m};\ 0{,}805\,\text{s}^2)$ ja $(0{,}80\,\text{m};\ 3{,}228\,\text{s}^2)$.
+**Kaava:** $k = \dfrac{\Delta(T^2)}{\Delta L} = \dfrac{4\pi^2}{g}$, joten $g = \dfrac{4\pi^2}{k}$
+**Muunnokset:** Ei tarvita: pituudet ovat jo metreinä ja ajat sekunteina.
+**Sijoitus:** $k = \dfrac{3{,}228\,\text{s}^2 - 0{,}805\,\text{s}^2}{0{,}80\,\text{m} - 0{,}20\,\text{m}} = 4{,}038\,\dfrac{\text{s}^2}{\text{m}}$ ja $g = \dfrac{4\pi^2}{4{,}038\,\text{s}^2/\text{m}} = \dfrac{39{,}48}{4{,}038}\,\dfrac{\text{m}}{\text{s}^2} = 9{,}78\,\dfrac{\text{m}}{\text{s}^2}$
+**Vastaus:** $g \approx 9{,}78\,\text{m/s}^2$, kolme merkitsevää numeroa kuten kulmakertoimessa ja jaksonajoissa.
+**Järkevyys:** Tulos on lähellä paikallista arvoa $9{,}81\,\text{m/s}^2$: ero on $0{,}03\,\text{m/s}^2$ eli noin $0{,}3\,\%$.
+
+### c)
+**Kysytty:** jaksonaika pituudella $1{,}50\,\text{m}$, arvion luotettavuus ja mallin rajat
+**Periaate:** Mitattu alue on $0{,}20\ldots 0{,}80\,\text{m}$. Sen ulkopuolella suoran jatkaminen on ekstrapolointia, jonka luotettavuus riippuu siitä, pätevätkö mallin oletukset siellä.
+**Mallivastaus:** Suoran yhtälön mukaan $T^2 = 4{,}04\,\text{s}^2/\text{m} \cdot 1{,}50\,\text{m} - 0{,}003\,\text{s}^2 \approx 6{,}06\,\text{s}^2$, joten $T = \sqrt{6{,}06\,\text{s}^2} \approx 2{,}5\,\text{s}$.
+
+Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1{,}9$-kertainen suurimpaan mitattuun pituuteen nähden, joten tulos on mallin ennuste. Se on kohtuullisen luotettava, koska ekstrapolointi on alle kaksinkertainen ja pisteet ovat hyvin suoralla. Malli pätee vain pienillä heilahduskulmilla, alle noin $10^\circ$, ja kun lanka on kevyt ja kuula pieni. Suurella heilahduskulmalla jaksonaika on pidempi kuin malli antaa, joten $(L,\ T^2)$-kuvaaja ei ole enää suora.
+
+### Yleisiä virheitä
+- a-kohdassa piirretään $(L,\ T)$-kuvaaja ja sovitetaan siihen suora, tai pituutta ei muuteta metreiksi.
+- a-kohdassa kymmenen heilahduksen aikaa $t_{10}$ käytetään jaksonaikana jakamatta kymmenellä.
+- b-kohdassa kulmakerroin otetaan suoraan $g$:ksi ($4{,}04$) eikä jaeta $4\pi^2$ sillä: $g = \tfrac{4\pi^2}{k}$, ei $k$.
+- c-kohdassa arvo annetaan varmana mitatuksi, vaikka se on ekstrapolointia, tai unohdetaan pienen heilahduskulman oletus.
+
+### Hyväksytään myös
+- b-kohdassa laskimen sovitus antaa $g = 9{,}78\,\text{m/s}^2$; arvot $9{,}6$–$10{,}0\,\text{m/s}^2$ hyväksytään silmämääräisellä suoralla.
+- c-kohdassa $T \approx 2{,}4$–$2{,}5\,\text{s}$ hyväksytään.
+
+## fy9-mittaaminen-s10
+
+### a)
+**Annettu:** nopeus $54{,}0\,\text{km/h}$ hetkellä $t = 2\,\text{s}$ ja $11{,}0\,\text{km/h}$ hetkellä $t = 6\,\text{s}$; jarrutus on tasaista, joten $(t, v)$-kuvaajalla pisteet ovat suoralla
+**Kysytty:** kiihtyvyys $a$ jarrutuksen aikana yksikössä $\text{m/s}^2$
+**Periaate:** $(t, v)$-kuvaajan suoran kulmakerroin on kiihtyvyys (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*). Kulmakerroin saa yksikön $\text{m/s}^2$ vain, jos nopeus on yksikössä $\text{m/s}$, joten laskettu sarake tarvitaan.
+**Kaava:** $a = \dfrac{\Delta v}{\Delta t} = \dfrac{v_2 - v_1}{t_2 - t_1}$
+**Muunnokset:** $1\,\tfrac{\text{km}}{\text{h}} = \dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3{,}6}\,\tfrac{\text{m}}{\text{s}}$, joten $v_1 = \dfrac{54{,}0}{3{,}6}\,\text{m/s} = 15{,}0\,\text{m/s}$ ja $v_2 = \dfrac{11{,}0}{3{,}6}\,\text{m/s} = 3{,}06\,\text{m/s}$
+**Sijoitus:** $a = \dfrac{3{,}06\,\text{m/s} - 15{,}0\,\text{m/s}}{6\,\text{s} - 2\,\text{s}} = \dfrac{-11{,}9\,\text{m/s}}{4{,}0\,\text{s}} = -2{,}99\,\dfrac{\text{m}}{\text{s}^2}$
+**Vastaus:** $a \approx -2{,}99\,\text{m/s}^2$, kolme merkitsevää numeroa kuten nopeuksissa. Miinusmerkki kertoo, että kiihtyvyys on vastakkainen nopeudelle eli auto hidastuu.
+**Järkevyys:** Hidastuvuus noin $3\,\text{m/s}^2$ on selvästi alle $g$:n ja sopii jarrutukseen kuivalla tiellä. Riveillä $t = 3\,\text{s}$ ja $t = 5\,\text{s}$ saadaan $a = \dfrac{(21{,}5 - 43{,}0)/3{,}6\,\text{m/s}}{2\,\text{s}} = -2{,}99\,\text{m/s}^2$, sama arvo.
+
+### b)
+**Annettu:** a-kohdan nopeudet $\text{m/s}$: $15{,}0$ hetkillä $0$–$2\,\text{s}$, sitten tasainen laskeminen nollaan hetkellä $7\,\text{s}$; $a = -3{,}0\,\text{m/s}^2$
+**Kysytty:** kuljettu matka $s$ hetkestä $t = 0$ pysähtymiseen
+**Periaate:** Nopeus kertaa aika on matka, joten matka on $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala (graafinen integrointi). Auto pysähtyy hetkellä $t = 7\,\text{s}$, eikä sen jälkeen kuljeta matkaa. Alue jaetaan suorakulmioon ja kolmioon.
+**Kaava:** $s = v_0\,t_1 + \tfrac{1}{2}\,v_0\,t_2$, missä $t_1 = 2{,}0\,\text{s}$ on vakionopeusaika ja $t_2 = 5{,}0\,\text{s}$ jarrutusaika
+**Muunnokset:** Nopeus $v_0 = 54{,}0\,\text{km/h} = 15{,}0\,\text{m/s}$ (a-kohta).
+**Sijoitus:** $s = 15{,}0\,\dfrac{\text{m}}{\text{s}} \cdot 2{,}0\,\text{s} + \dfrac{1}{2} \cdot 15{,}0\,\dfrac{\text{m}}{\text{s}} \cdot 5{,}0\,\text{s} = 30{,}0\,\text{m} + 37{,}5\,\text{m} = 67{,}5\,\text{m}$
+**Vastaus:** $s \approx 68\,\text{m}$ (tarkemmin $67{,}5\,\text{m}$), kolme merkitsevää numeroa kuten nopeuksissa.
+**Järkevyys:** Jarrutusmatka $\dfrac{v_0^2}{2|a|} = \dfrac{(15{,}0\,\text{m/s})^2}{2 \cdot 3{,}0\,\text{m/s}^2} = 37{,}5\,\text{m}$ vastaa kolmion alaa. Keskinopeus on $\tfrac{67{,}5\,\text{m}}{7\,\text{s}} = 9{,}6\,\text{m/s}$, alle alkunopeuden $15\,\text{m/s}$, kuten pitää.
+
+### c)
+**Kysytty:** miksi vain osa riveistä kuuluu jarrutuksen suoralle, ja mitä jatkaminen hetkeen $8\,\text{s}$ antaisi
+**Periaate:** Sovite pätee vain välillä, jolla sen oletus toteutuu. Jarrutuksen malli on tasainen hidastuvuus, ja se kuvaa autoa vain, kun auto liikkuu ja jarruttaa.
+**Mallivastaus:** Rivit $t = 0\ldots 2\,\text{s}$ ovat reaktioaikaa: nopeus on vakio, $54{,}0\,\text{km/h}$, joten jarrutus ei ole vielä alkanut. Rivit $t = 7$ ja $8\,\text{s}$ ovat pysähtyneen auton nopeus $0$. Olennainen havainto on, että nopeus muuttuu tasaisesti vain välillä $2\ldots 7\,\text{s}$, joten jarrutuksen suora sovitetaan riveihin $t = 2\ldots 6\,\text{s}$. Koko aineistoon ei soviteta yhtä suoraa.
+
+Jarrutuksen suora leikkaa nolla-akselin hetkellä $t \approx 7{,}0\,\text{s}$. Jatkettuna hetkeen $8\,\text{s}$ se antaisi nopeuden $15{,}0\,\text{m/s} - 3{,}0\,\text{m/s}^2 \cdot 6\,\text{s} \approx -2{,}9\,\text{m/s}$, eli auto peruuttaisi. Se on mallin ekstrapolointi pätevyysalueen ulkopuolelle: jarru pysäyttää auton, mutta ei käännä sitä takaisin.
+
+### Yleisiä virheitä
+- a-kohdassa nopeuksia ei muunneta yksikköön $\text{m/s}$ ennen jakamista, jolloin kiihtyvyys tulee yksikössä $\text{km/h}$ sekunnissa, tai kiihtyvyyden merkki unohtuu.
+- b-kohdassa koko aikaväli $0\ldots 8\,\text{s}$ lasketaan kolmiona tai pinta-ala lasketaan vain jarrutuksesta ($37{,}5\,\text{m}$) ja jätetään vakionopeusosa pois.
+- c-kohdassa suora sovitetaan kaikkiin yhdeksään riviin, tai negatiivinen nopeus hyväksytään tuloksena.
+
+### Hyväksytään myös
+- b-kohdassa puolisuunnikassäännöllä jokaiselle sekunnin välille saadaan sama arvo $67{,}5\,\text{m}$; silmämääräisellä tulkinnalla $66$–$69\,\text{m}$ hyväksytään.
+- a-kohdassa muilla jarrutusrivien pareilla, esimerkiksi $t = 3\ldots 6\,\text{s}$, saadaan $-2{,}96\,\text{m/s}^2$ eli sama arvo kahden numeron tarkkuudella; $-3{,}0\,\text{m/s}^2$ hyväksytään.
