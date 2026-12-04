@@ -1,6 +1,6 @@
 # Satunnaistetut rutiiniharjoitukset — suunnitelma
 
-Tila: **odottaa opettajan päätöksiä (osa 11).** Tämä PR on vain suunnitelma: ei koodia, sisältöä, käyttöliittymätekstiä eikä sääntötiedostojen muutoksia. `docs/tyojono.md`:ää ei muokata; valmis jonokohta on osassa 13.
+Tila: **opettaja on päättänyt kohdat 1–14 ja tekstit T1–T7 (osa 11b, B 230–231).** Tämä PR on vain suunnitelma: ei koodia, sisältöä, käyttöliittymätekstiä eikä sääntötiedostojen muutoksia. `docs/tyojono.md`:ää ei muokata tässä PR:ssä; koordinaattori vie jonokohdan (osa 13, numero 46) jonoon.
 Laatija: suunnittelija-istunto, 2026-12-04. Luettu: juuren ja `fysiikkalabra/CLAUDE.md`, `docs/exercise-types.md`, `docs/tyojono.md`, `NOTES.md` §2, README "Exercise schema", `templates/virhe.js`, `templates/inquiry.js` (numeeristen tehtävien tarkistus), `templates/kaikki.js`, FY1:n `exercises.json` ja `lessons/FY1/fy1-1/answers.py`, `docs/audits/2026-11-30-0h-suunnitelma.md` (muoto).
 
 ## 0. Tiivistelmä: viisi tärkeintä kohtaa
@@ -11,7 +11,7 @@ Laatija: suunnittelija-istunto, 2026-12-04. Luettu: juuren ja `fysiikkalabra/CLA
 4. **Näkymä: kurssin oma sivu "Rutiiniharjoitukset"** (malli: `FY9-valmentaja.html`) yhdellä laatalla kurssisivulla; lukuihin vain automaattinen linkki. Lukusivujen "N/M tehty" -laskurit, palautustiedosto ja FY9-valmentajan loki eivät koske näitä tehtäviä (osa 7).
 5. **Pilotti: FY1, viisi pohjaa** (yksikönmuunnokset; etuliitteet ja kymmenpotenssit; merkitsevät numerot; kaavan ratkaiseminen; suora sijoitus), kukin 2–4 varianttia. Pohja julkaistaan vasta, kun sen kolme katselmointia (fysiikka, pedagogiikka, ulkoasu) ovat PASS sen sisältösormenjäljelle (osat 8–9).
 
-Päätettävää on 14 kohtaa (osa 11); suositukset ovat siellä.
+Päätettäviä oli 14 kohtaa (osa 11); opettaja hyväksyi kaikki suositukset (osa 11b).
 
 ## 1. Lähtötilanne (luettu tiedostoista; ei kysymyksiä koordinaattorille)
 
@@ -303,7 +303,7 @@ Pilotin jälkeen arvioidaan: opettaja kokeilee puhelimella (360 px) ja tietokone
 
 ## 10. Uudet näkyvät tekstit (kaikki hyväksyttäväksi: fi / en / fi-easy)
 
-Kaikki ovat ehdotuksia; ei viedä `lang/`-tiedostoihin ennen opettajan sanaa (työ jonossa: PR 2 odottaa hyväksyntää). Käännökset (en, fi-easy) kuuluvat pysyvään hyväksyntään A1, kun suomi on hyväksytty ja `check_i18n.py` menee läpi. Nykyiset tekstit "Tarkista", "Näytä ratkaisu", "Oikein", "Lähellä…" ja yleinen virheteksti **käytetään sellaisenaan** (avaimet tarkistetaan `lang/fi.json`:sta PR 2:ssa).
+T1–T7 on hyväksytty sellaisinaan (opettaja 2026-12-04, B 231); viedään `lang/`-tiedostoihin PR 2:ssa. Käännökset (en, fi-easy) kuuluvat pysyvään hyväksyntään A1, kun suomi on hyväksytty ja `check_i18n.py` menee läpi. Nykyiset tekstit "Tarkista", "Näytä ratkaisu", "Oikein", "Lähellä…" ja yleinen virheteksti **käytetään sellaisenaan** (avaimet tarkistetaan `lang/fi.json`:sta PR 2:ssa).
 
 | # | Paikka | fi | en | fi-easy |
 |---|---|---|---|---|
@@ -336,6 +336,29 @@ T8 ja T9 hyväksytään pohjakohtaisesti pohjan katselmoinnin yhteydessä (koott
 13. **Ilmentymien määrä N per variantti:** 200 / 300 (suositus) / koko ruudukko (kun ≤ 2 000).
 14. **Generoitu tiedosto:** CI generoi ja build käyttää (suositus, 0g/0h-linja: ei committoitua generoitua tiedostoa) vai committoidaan ilmentymätaulukko.
 
+## 11b. Päätökset (opettaja 2026-12-04, B 230–231)
+
+Opettaja: "Mennään suositusten mukaan." Kirjaus `docs/hyvaksynnat.md` (koordinaattorin PR #1092, B 230 päätökset 1–14, B 231 tekstit T1–T7). Kaikki osan 11 kohdat ovat ratkaistu:
+
+| # | Päätös | Ratkaisu |
+|---|---|---|
+| 1 | Laskentapaikka | **B**: vain Python; Python generoi ilmentymätaulukon, selain arpoo ja muotoilee |
+| 2 | Näkymä | **(b)** kurssin oma sivu, laatta ja automaattinen linkki luvuista |
+| 3 | Hyväksymispolitiikka | **(a)** kuten muissa tehtävissä; `sn`-huomautus (T7) vain `sn`-pohjassa |
+| 4 | Suuruusluokan raja | väli $2{,}5\ldots3{,}5$ pois pohjasta; FY1-tekstin sääntö pysyy |
+| 5 | Pyöristys | puoliksi ylöspäin, tasapelit pois |
+| 6 | Edistyminen | **(b)** vain laskurit per pohja (viimeiset 20) |
+| 7 | Tekstit | T1–T7 hyväksytty sellaisinaan (en, fi-easy: pysyvä hyväksyntä A1) |
+| 8 | Pilotin laajuus | viisi pohjaa kahdessa sisältö-PR:ssä (PR 4 ja PR 5) |
+| 9 | Vaikeustasot | yksi sekoitettu taso |
+| 10 | Linkit luvuista | linkki fy1-2:een ja fy1-5…7:ään (T4) |
+| 11 | Julkaisuportti | kolme katselmointia per pohja |
+| 12 | Kirjoittaja | uusi lyhyt komento `/rutiinit` (PR 5) |
+| 13 | Ilmentymiä per variantti | N = 300 |
+| 14 | Generoitu tiedosto | CI generoi; ilmentymätaulukkoa ei committoida |
+
+Toteutus voidaan aloittaa osan 12 mukaan (PR 1 ensin) ja jonokohdasta 46 (osa 13).
+
 ## 12. Toteutus pull requesteina (järjestys)
 
 Jaettujen tiedostojen muutokset yksin ja ensin (`CLAUDE.md` sääntö 3); sisältö-PR:t vasta niiden jälkeen. Jokainen PR on oma haaransa ja luonnos-PR heti.
@@ -353,15 +376,15 @@ Jaettujen tiedostojen muutokset yksin ja ensin (`CLAUDE.md` sääntö 3); sisäl
 
 Yhdistämisjärjestys: 1 → 2 → 3 (jaetut, yksi kerrallaan, kuten sääntö 3 ja 4), sen jälkeen 4 → 5 → 6 (saman kurssin tiedostot, peräkkäin; sisältö-PR saa yhdistyä mainin takana poikkeuksen B 194 mukaan, kun se koskee vain kurssin omia tiedostoja eikä jaettuja tai muiden kurssien käyttämiä generoituja). Jokaisen yhdistyksen jälkeen katsotaan `main`in ajo (sääntö 6). Viimeinen ajo, jossa kaikki pohjat testataan koko sivustolla, on viikoittainen.
 
-## 13. Valmis työjonokohta (kirjoita `docs/tyojono.md`:ään vasta opettajan hyväksynnän jälkeen; ei muokata tässä PR:ssä)
+## 13. Työjonokohta (koordinaattori vie `docs/tyojono.md`:ään; ei muokata tässä PR:ssä)
 
 ```markdown
-## 45. Satunnaistetut rutiiniharjoitukset, pilotti FY1 (opettaja 2026-12-04; suunnitelma `docs/audits/2026-12-04-satunnaistetut-harjoitukset-suunnitelma.md`)
-Satunnaistetut tehtäväpohjat (yksikönmuunnokset, etuliitteet ja kymmenpotenssit, merkitsevät numerot, kaavan ratkaiseminen, suora sijoitus), joiden lukuarvot arvotaan selaimessa: samasta taidosta uusi tehtävä niin monta kertaa kuin haluaa. Ei palvelinta, ei kirjautumista, ei opiskelijatietojen keruuta; edistyminen vain selaimen `localStorage`:ssa (laskurit). Päätökset 1–14: opettaja vastaa koordinaattorin chatissa; koordinaattori kirjaa ne tähän (ja sanatarkasti `docs/hyvaksynnat.md`:hen, jos käytetään B:tä). Vastauksen laskenta ja viimeinen tarkistus: vain Python (suositus B) tai yhteinen lausekekieli ja Python–Node-vertailu (A), päätöksen 1 mukaan. Jaetut muutokset (scripts/, templates/, lang/, reviews.py) yksin ja ensin; sisältö vasta niiden jälkeen; kurssikohtaiset tiedostot erillään.
+## 46. Satunnaistetut rutiiniharjoitukset, pilotti FY1 (opettaja 2026-12-04, B 230–231; suunnitelma `docs/audits/2026-12-04-satunnaistetut-harjoitukset-suunnitelma.md`)
+Satunnaistetut tehtäväpohjat (yksikönmuunnokset, etuliitteet ja kymmenpotenssit, merkitsevät numerot, kaavan ratkaiseminen, suora sijoitus), joiden lukuarvot arvotaan selaimessa ennalta generoidusta ilmentymätaulukosta: samasta taidosta uusi tehtävä niin monta kertaa kuin haluaa. Ei palvelinta, ei kirjautumista, ei opiskelijatietojen keruuta; edistyminen vain selaimen `localStorage`:ssa (laskurit). Päätökset 1–14 ja tekstit T1–T7 hyväksytty (B 230–231, `docs/hyvaksynnat.md`; suunnitelman osa 11b): vastaus lasketaan vain Pythonissa (`scripts/rutiini.py`, N = 300 per variantti, CI generoi taulukon), kurssin oma sivu, yksi taso, kolme katselmointia per pohja, `/rutiinit`-komento. Jaetut muutokset (scripts/, templates/, lang/, reviews.py) yksin ja ensin; sisältö vasta niiden jälkeen; kurssikohtaiset tiedostot erillään.
 - PR 1 (jaettu): `scripts/rutiini.py` + `rutiinit/yksikot.json` + `docs/rutiinit.md` + `test_rutiini.py` + `ci_scope.py`-rivi. Ei sisältöä, ei tekstiä.
-- PR 2 (jaettu, vaatii T1–T7-hyväksynnän): `templates/rutiini.js`, kurssin sivu ja laatta, `kaikki.js`- ja Tietosuoja-tarkistus, `test_rutiini_selain.py`, `check_layout.py`.
+- PR 2 (jaettu; tekstit T1–T7 hyväksytty B 231): `templates/rutiini.js`, kurssin sivu ja laatta, `kaikki.js`- ja Tietosuoja-tarkistus, `test_rutiini_selain.py`, `check_layout.py`.
 - PR 3 (jaettu): `reviews.py` rutiinisarjan sormenjälki ja kolme katselmointia, `check_i18n.py`, `build.py` julkaisee vain PASS-pohjat.
-- PR 4: `fy1-r-yksikot`, `fy1-r-etuliitteet` kolmella kielellä, käsin lasketut testit, katselmoinnit (fysiikka, pedagogiikka, ulkoasu); palautetekstit koottuun hyväksyntään B.
+- PR 4: `fy1-r-yksikot`, `fy1-r-etuliitteet` kolmella kielellä, käsin lasketut testit, katselmoinnit (fysiikka, pedagogiikka, ulkoasu); pohjakohtaiset palautetekstit (T8, T9) koottuun hyväksyntään B.
 - PR 5: `fy1-r-sn`, `fy1-r-ratkaise`, `fy1-r-sijoitus` samoin; `/rutiinit`-komento omana PR:nään ennen sisältöä.
 - PR 6: automaattinen linkki lukuihin fy1-2 ja fy1-5…7 ja laatta käyttöön (T4).
 - PR 7: opettajan kokeilu puhelimella 360 px ja tietokoneella; päätös FY2:een siirrosta.
