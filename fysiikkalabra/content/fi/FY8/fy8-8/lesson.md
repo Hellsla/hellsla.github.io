@@ -98,12 +98,12 @@ Vain tietyt protonien ja neutronien yhdistelmät ovat pysyviä. Kun ytimiä piir
 **Beetahajoamisessa** ytimessä on liikaa tai liian vähän neutroneja suhteessa protoneihin. Beeta miinus -hajoamisessa ytimen neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Elektroni ei ole ollut ytimessä valmiina, vaan se syntyy hajoamisessa. Beeta plus -hajoamisessa protoni muuttuu neutroniksi, ja ytimestä lähtee positroni eli elektronin antihiukkanen sekä neutriino. Beetahajoamisen aiheuttaa heikko vuorovaikutus.
 
 ```pysahdy
-Hiili-14 ${}^{14}_{6}\text{C}$ hajoaa beeta miinus -hajoamisella. Mikä on tyttärytimen massaluku ja järjestysluku, ja mikä alkuaine se on?
+Hiili-14 ${}^{14}_{6}\text{C}$ hajoaa beeta miinus -hajoamisella. Mikä on tytärytimen massaluku ja järjestysluku, ja mikä alkuaine se on?
 ---
 Neutroni muuttuu protoniksi, joten $Z = 6 + 1 = 7$, ja nukleonien määrä pysyy samana: $A = 14$. Tytärydin on typpi-14, ${}^{14}_{7}\text{N}$.
 ```
 
-Beetahajoamisen kaltainen on **elektronisieppaus**: ydin sieppaa atomin sisimmältä elektronikuorelta elektronin, protoni muuttuu neutroniksi ja ytimestä lähtee elektronineutriino ${}^{0}_{0}\nu_\text{e}$. Yleisesti
+Beetahajoamisen kaltainen on **elektroninsieppaus**: ydin sieppaa atomin sisimmältä elektronikuorelta elektronin, protoni muuttuu neutroniksi ja ytimestä lähtee elektronineutriino ${}^{0}_{0}\nu_\text{e}$. Yleisesti
 ```kaavat
 elektroninsieppaus :: {}^{A}_{Z}\text{X} + {}^{0}_{-1}\text{e} \to {}^{A}_{Z-1}\text{Y} + {}^{0}_{0}\nu_\text{e}
 ```
@@ -163,7 +163,7 @@ ja gammahajoaminen
 missä X on hajoava emoydin, Y syntyvä tytärydin, $A$ massaluku, $Z$ järjestysluku, $\bar{\nu}$ antineutriino, $\nu$ neutriino ja $\gamma$ gammafotoni. Tyttärytimen alkuaine luetaan jaksollisesta järjestelmästä sen järjestysluvusta.
 
 ```pysahdy
-Uraani-238 ${}^{238}_{92}\text{U}$ hajoaa alfahajoamisella. Mikä on tyttärytimen massaluku ja järjestysluku?
+Uraani-238 ${}^{238}_{92}\text{U}$ hajoaa alfahajoamisella. Mikä on tytärytimen massaluku ja järjestysluku?
 ---
 Alfahiukkanen ${}^{4}_{2}\text{He}$ vie neljä nukleonia ja kaksi protonia: $A = 238 - 4 = 234$ ja $Z = 92 - 2 = 90$.
 ```
@@ -222,7 +222,7 @@ Cesium-137 ${}^{137}_{55}\text{Cs}$ hajoaa beeta miinus -hajoamisella. Tytärydi
 
 **Tunnetut ja kysytty.** Emoydin ${}^{137}_{55}\text{Cs}$, beeta miinus -hajoaminen, gammafotonin energia $E_\gamma = 661{,}7\,\text{keV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ ja $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$.
 
-Kysytään tyttärytimen järjestyslukua $Z'$ ja massalukua $A'$ sekä fotonin aallonpituutta $\lambda$.
+Kysytään tytärytimen järjestyslukua $Z'$ ja massalukua $A'$ sekä fotonin aallonpituutta $\lambda$.
 
 <!-- vaihe -->
 

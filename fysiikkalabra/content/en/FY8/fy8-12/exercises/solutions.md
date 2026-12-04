@@ -561,10 +561,10 @@ When a $5.0\,\text{MeV}$ photon produces a pair, the electron and the positron r
 
 **Conversions:** None needed: $d$ and $d_{1/2}$ are both in millimetres, so their quotient is a pure number.
 
-The number of half-value thicknesses is $\dfrac{30\,\text{mm}}{12\,\text{mm}} = 2{,}5$.
+The number of half-value thicknesses is $\dfrac{30\,\text{mm}}{12\,\text{mm}} = 2.5$.
 
-**Substitution:** $R = 800\,\text{pulses/min} \cdot \left(\tfrac{1}{2}\right)^{2{,}5} = 800\,\text{pulses/min} \cdot 0{,}17678 = 141{,}42\,\text{pulses/min}$
-**Answer:** $140\,\text{pulses/min}$ ($141{,}4$ is accepted too), two significant figures like the half-value thickness $12\,\text{mm}$ read off the graph.
+**Substitution:** $R = 800\,\text{pulses/min} \cdot \left(\tfrac{1}{2}\right)^{2.5} = 800\,\text{pulses/min} \cdot 0.17678 = 141.42\,\text{pulses/min}$
+**Answer:** $140\,\text{pulses/min}$ ($141.4$ is accepted too), two significant figures like the half-value thickness $12\,\text{mm}$ read off the graph.
 **Reasonableness:** At $24\,\text{mm}$ there are two half-value thicknesses and $200\,\text{pulses/min}$, at $36\,\text{mm}$ three and $100\,\text{pulses/min}$. $30\,\text{mm}$ lies halfway between, so $140\,\text{pulses/min}$ is between $200$ and $100$.
 
 ## fy8-12-L3-07
@@ -589,11 +589,11 @@ $$\begin{aligned}
 
 $d = 12\,\text{mm} \cdot \dfrac{\ln 50}{\ln 2}$
 
-$d = 12\,\text{mm} \cdot \dfrac{3{,}9120}{0{,}69315}$
+$d = 12\,\text{mm} \cdot \dfrac{3.9120}{0.69315}$
 
-$d = 12\,\text{mm} \cdot 5{,}6439 = 67{,}73\,\text{mm}$
+$d = 12\,\text{mm} \cdot 5.6439 = 67.73\,\text{mm}$
 
-**Answer:** $68\,\text{mm}$. The limit is "at most", so the thickness is rounded up to the safe side ($67{,}73 \to 68$); two significant figures like the value $12\,\text{mm}$ read off. Conclusion: the graph's greatest thickness $48\,\text{mm}$ is not enough, because behind it the rate is $R = 50\,\text{pulses/min}$ (four halvings), above the allowed $16\,\text{pulses/min}$. At least $68\,\text{mm}$ of plates is needed.
+**Answer:** $68\,\text{mm}$. The limit is "at most", so the thickness is rounded up to the safe side ($67.73 \to 68$); two significant figures like the value $12\,\text{mm}$ read off. Conclusion: the graph's greatest thickness $48\,\text{mm}$ is not enough, because behind it the rate is $R = 50\,\text{pulses/min}$ (four halvings), above the allowed $16\,\text{pulses/min}$. At least $68\,\text{mm}$ of plates is needed.
 
 **Reasonableness:** Five half-value thicknesses ($60\,\text{mm}$) give the fraction $\tfrac{1}{32}$ and six ($72\,\text{mm}$) give $\tfrac{1}{64}$. The fraction $\tfrac{1}{50}$ lies between them, so the thickness must be between $60\,\text{mm}$ and $72\,\text{mm}$; $68\,\text{mm}$ fits.
 

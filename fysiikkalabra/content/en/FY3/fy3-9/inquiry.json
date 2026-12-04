@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "$100\\,\\text{kPa}$, because no air was added or removed.",
-          "feedback": "In the model's values the pressure rose to $200\\,000\\,\\text{Pa}$ at $25\\,\\text{ml}$. The amount of air stayed the same, but the same particles are now in a space half as large and hit the walls twice as often."
+          "feedback": "In the model's values the pressure rose to $200\\,000\\,\\text{Pa}$ at $25\\,\\text{ml}$. The amount of air stayed the same, but the same particles are now in a space half as large and hit the walls twice as often per unit area."
         },
         {
           "text": "$150\\,\\text{kPa}$, because the volume decreased by $50\\,\\%$ and the pressure increases by $50\\,\\%$.",
@@ -73,7 +73,7 @@
         },
         {
           "text": "$400\\,\\text{kPa}$, because the particles hit the walls more often and also harder.",
-          "feedback": "In the model's values the pressure at $25\\,\\text{ml}$ was $200\\,\\text{kPa}$, not $400\\,\\text{kPa}$. The temperature stayed the same, so the speed of the particles did not change and they do not hit harder; they only hit twice as often."
+          "feedback": "In the model's values the pressure at $25\\,\\text{ml}$ was $200\\,\\text{kPa}$, not $400\\,\\text{kPa}$. The temperature stayed the same, so the speed of the particles did not change and they do not hit harder; they only hit twice as often per unit area."
         }
       ]
     },
@@ -409,7 +409,7 @@
           "feedback": "The speed of the particles depends on the temperature, and the temperature stays the same. So the speed does not change; what changes is how often the particles hit the walls."
         },
         {
-          "text": "The same particles hit the walls twice as often, but as hard as before.",
+          "text": "The same particles hit the walls twice as often per unit area, but as hard as before.",
           "correct": true,
           "feedback": "Correct. In a space half as large there are twice as many particles per unit volume, so per unit area of wall there are twice as many hits per second. The speed and the strength of the hits stay the same, because the temperature does not change."
         },

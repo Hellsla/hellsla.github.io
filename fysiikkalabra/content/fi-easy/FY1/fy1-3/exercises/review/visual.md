@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1960f3d142d2a266
+CONTENT-HASH: 727ccaa1d6c516da
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] exercise cards (shared component) — the expand icon at the top right can still touch the last word of a long first line (carried); give the task text a right margin for the icon in the shared card CSS.
 
 ## Checked
-- delta 8g (Kaava steps as aligned display blocks), economical sample from the lesson's review/shots (current for this hash): fi fy1-5 open-exercises-L3-1280-4 (seven rows), fi fy1-6 L3-1280-7 (five rows with a subscripted left side), en fy1-1 L3-1280-4 and fy1-3 L3-1280-3 (Substitution blocks), fi-easy fy1-7 L3-1280-5 (five single-relation rows).
-- Rows align at the relation sign, fractions and subscripts legible, no clipping or overflow, blocks sit apart from the text, trailing sentences read as their own line; Muunnokset/Sijoitus/Vastaus/Reasonableness survived. This lesson's own capture was not opened; judged from the sampled blocks, which use the same shared component. No figures in the delta.
+- delta round 4: exercises.json (3-18 tolerance, not visible on the page) and solutions.md (3-18 Vastaus).
+- fy1-3-open-exercises-L3-1280-1.png and -2.png (fi-easy review/shots, current for this hash): 3-18 Vastaus box now "-2 %", the new Vastaus sentence ("yksi merkitsevä numero ... Kaksi numeroa, -1,7 %, kelpaa myös"), Järkevyys block, and the start of 3-19 for layout. Units upright with thin space, decimal comma, "-" as a proper minus, no clipping or overflow.
+- The shown Sijoitus chain keeps -1,714 % and the answer -2 % reads consistently with the justification.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

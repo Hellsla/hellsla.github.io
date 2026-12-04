@@ -54,11 +54,11 @@ Radiation is **ionising** when a single particle or photon of it can remove an e
 ```pysahdy
 An X-ray photon of $60\,\text{keV}$ gives all its energy to water, and ionising one molecule takes $12.6\,\text{eV}$. At most how many molecules can it ionise?
 ---
-$n = \tfrac{6.0 \cdot 10^{4}\,\text{eV}}{12.6\,\text{eV}} = 4762$, and an at-most value is rounded down. The photon can ionise at most about $4.7 \cdot 10^{3}$ molecules. A single photon of visible light ($1.7\,\text{eV} - 3.3\,\text{eV}$) could not ionise even one.
+$n = \tfrac{6.0 \cdot 10^{4}\,\text{eV}}{12.6\,\text{eV}} \approx 4761.9$. The number of molecules is an integer, so an at-most value is rounded down: the photon can ionise at most about $4.7 \cdot 10^{3}$ molecules. A single photon of visible light ($1.7\,\text{eV} - 3.3\,\text{eV}$) could not ionise even one.
 ```
 
 ### Ionisation transfers the energy of radiation to matter
-An ionising particle does not usually lose its energy all at once, but removes one electron after another along its path. In air one ion pair takes on average an energy of $W \approx 34\,\text{eV}$. This is more than the ionisation energy of the molecules, because part of the energy goes to exciting the molecules and to the kinetic energy of the released electrons. When the whole kinetic energy $E$ of a particle is transferred to matter, the number of ion pairs is
+An ionising particle does not usually lose its energy all at once, but removes one electron after another along its path. In air one ion pair takes on average an energy of $W \approx 34\,\text{eV}$. This is more than the ionisation energy of the molecules, because part of the energy goes to exciting the molecules and part stays as the kinetic energy of the released electrons. Some of that is spent later on further ionisations, but the slowest electrons can no longer ionise, and their energy stays in the matter as internal energy. When the whole kinetic energy $E$ of a particle is transferred to matter, the number of ion pairs is
 ```latex
 n_\text{i} = \frac{E}{W}
 ```
@@ -127,7 +127,7 @@ Humans cannot sense ionising radiation, so it is detected with an instrument. Th
   <foreignObject x="300" y="301.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U \approx 500\,\text{V}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy8/dosimeter-chernobyl.webp" alt="A hand holds a yellow pocket-sized radiation meter on a knee; the photo is a close-up with a blurred background."><figcaption>A radiation meter in the Chernobyl area. A pocket meter like this usually contains a Geiger–Müller tube, which counts ionising events and converts their number into a dose rate.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy8/dosimeter-chernobyl.webp" alt="A hand holds a yellow pocket-sized radiation meter on a knee; the photo is a close-up with a blurred background."><figcaption>A radiation meter in the Chernobyl area. A pocket meter like this usually contains a Geiger–Müller tube, which counts ionising events and, with a calibration, converts their number into a dose rate.</figcaption></figure>
 
 Every ionising event triggers a similar avalanche, so the pulse is equally large regardless of the type and energy of the radiation. A GM counter therefore counts events but does not tell what radiation it detects. The counter always also counts **background radiation**, which comes from the ground, building materials, radon in the air and space. The background is measured separately without the source and subtracted from the result. The pulse count varies randomly, so the measurements to be compared must be long enough.
 
@@ -235,7 +235,7 @@ The half-value thickness depends on the density and composition of the material 
 | concrete | $39\,\text{mm}$ |
 | water | $81\,\text{mm}$ |
 
-Source: calculated from the attenuation coefficients of the NIST XCOM database for a narrow beam, rounded. In a wide beam some of the scattered photons still reach the counter, so a real shield lets through slightly more than the equation gives.
+Source: calculated from the attenuation coefficients of the NIST XCOM database for a narrow beam, rounded. In a wide beam some of the scattered photons still reach the counter, so a real shield lets through more than the equation gives; the difference grows with a thick barrier and a wide beam.
 
 The equation applies only to photon radiation. Alpha and beta particles lose their energy gradually in every ionisation, so they have a range: after a certain thickness none of them gets through.
 
@@ -294,7 +294,7 @@ d = d_{1/2} \cdot \frac{\ln (I_0 : I)}{\ln 2}
 **Reasonableness.** Four half-value thicknesses, that is $22\,\text{mm}$, would let through $\left(\tfrac{1}{2}\right)^{4} = 6.25\,\%$ and five, that is $27.5\,\text{mm}$, about $3.1\,\%$. The target $5.0\,\%$ lies between these, and so does the thickness $24\,\text{mm}$.
 
 ## Common misconception
-Many people think that an irradiated object or food itself becomes radioactive. However, the gamma, X-ray and electron radiation used in conventional sterilisation (for example the gamma radiation of cobalt-60) and in medicine only ionises atoms or transfers energy to them; its energy is not enough to change nuclei, so the material does not become radioactive. For example, hospital supplies are sterilised with gamma radiation, and afterwards they are as safe to handle as before. Material can be made radioactive mainly by neutron radiation, whose neutrons are bound into nuclei (chapter *Fission, fusion and nuclear power*). What is harmful is that radioactive *material* gets onto the skin or into the body, not that an object has been in radiation.
+Many people think that an irradiated object or food itself becomes radioactive. However, the gamma, X-ray and electron radiation used in conventional sterilisation (for example the gamma radiation of cobalt-60) and in X-ray imaging, with an energy below about $10\,\text{MeV}$, only ionises atoms or transfers energy to them; its energy is not enough to change nuclei, so the material does not become radioactive. For example, hospital supplies are sterilised with gamma radiation, and afterwards they are as safe to handle as before. Material can be made radioactive mainly by neutron radiation, whose neutrons are bound into nuclei (chapter *Fission, fusion and nuclear power*). What is harmful is that radioactive *material* gets onto the skin or into the body, not that an object has been in radiation.
 
 Another mistake is to think that two half-value thicknesses stop all the gamma radiation. The second layer attenuates half of the radiation that *got through the first*, so a quarter gets through.
 

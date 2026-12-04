@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a8031a30849ae43f
+CONTENT-HASH: 48c7a0e81f9dcfea
 
 ## Blocking
 
 ## Polish
-- inquiry.json koe-1 intro — "*Nopeus: nopea* nopeuttaa katselua". The sim now has two controls named with "nopeus" (*Männän nopeus* and *Nopeus*), and both have an option "nopea". The sentence does say that this one changes only the viewing, so the physics is not wrong. Still, the control's option reads "nopea (3×)", and a student could set the piston speed by mistake. If the label is ever reworded, something like "animaation nopeus" would keep the two apart. This is a lang/ interface matter, not the lesson's.
-- My earlier Polish items (kokeile `model` 11–15 J → about 12–16 J and the finite piston speed; check-c2 "keskimääräistä liike-energiaa" for a stone and water; lesson.md:153 "(vakio- tai keskimääräisen)"; lesson.md:124 "nettomääräisesti"; lesson-answers.py does not compute the lesson's other numbers) are unchanged. None is blocking.
+- My earlier Polish items still stand, and none is blocking.
 
 ## Checked
-- Diff: only koe-1's intro changes, "*Animaatio: nopea*" → "*Nopeus: nopea*". It has no numbers or symbols.
-- lang/fi.json `sims.fy3-5`: `animaatio` is now "Nopeus" and its options are "hidas (0,5×)", "normaali (1×)", "nopea (3×)". The text names the control and its option as the sim shows them.
-- sim.js:105, 152: `advance` runs whole fixed `DT` steps, and the speed factor sets only how many steps run per frame. So "muuttamatta lukemia" is still true: W, Q, ΔU and ΔT do not depend on the animation speed.
-- koe-1's setup (walls locked as insulated, only the piston speed varied) and the simState keys are as I passed them.
-- Content hash a8031a30849ae43f at the start and at the end.
+- Diff: the only change is pred-2's correct option (inquiry.json:97). It now reads "Tehty työ: kaasu lämpenee enemmän sillä kerralla, jolla työtä tehdään enemmän.". It drops the clause that says in an insulated cylinder ΔU = W. No number, symbol or unit was added.
+- It is still right. The prompt says the walls are insulated (Q = 0), so ΔU = W, and the same amount of gas heats more when more work is done. The option's feedback still gives ΔU = W with the model values.
+- It is still the only correct option. The "piston speed itself, even at equal work" distractor stays wrong: ΔT/W is about 2.8 K/J for both pushes, recomputed as 37/13.1 = 2.82 and 53/19.1 = 2.77, and 1/C = 1/(0.50 g · 718 J/(kg·K)) = 2.79 K/J. The other three distractors and their feedback did not change and are still right.
+- The prediction no longer gives away the model (ΔU = W) before the experiment. ΔU = W still appears in the feedback, the "neither" option's feedback and the theory, so the lesson stays consistent.
+- The content hash was 48c7a0e81f9dcfea at the start and at the end.

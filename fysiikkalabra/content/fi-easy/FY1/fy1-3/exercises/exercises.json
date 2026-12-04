@@ -310,7 +310,7 @@
         {
           "text": "Aineisto ei osoita kuulan massan vaikuttavan heilahdusaikaan, koska keskiarvojen ero on pienempi kuin käsin otetun ajan epävarmuus.",
           "correct": true,
-          "feedback": "Oikein. Ero $0{,}06\\,\\text{s}$ jää epävarmuuden $0{,}2\\,\\text{s}$ sisään, joten eroa ei voida osoittaa. Myös sarjojen sisäinen vaihtelu ($0{,}4\\,\\text{s}$ ja $0{,}3\\,\\text{s}$) on yli viisinkertainen eroon verrattuna. Tämä ei kuitenkaan todista, että ajat ovat yhtä suuret. Se kertoo vain, että tämä mittaus ei erota niitä."
+          "feedback": "Oikein. Ero $0{,}06\\,\\text{s}$ jää epävarmuuden $0{,}2\\,\\text{s}$ sisään, joten eroa ei voida osoittaa. Myös sarjojen vaihteluväli ($0{,}4\\,\\text{s}$ ja $0{,}3\\,\\text{s}$) on vähintään viisinkertainen eroon verrattuna. Tämä ei kuitenkaan todista, että ajat ovat yhtä suuret. Se kertoo vain, että tämä mittaus ei erota niitä."
         },
         {
           "text": "Kuulan massa ei vaikuta heilahdusaikaan, koska keskiarvot ovat melkein samat.",
@@ -321,29 +321,16 @@
           "feedback": "Tämä väite on liian tarkka. Keskiarvolla ei saa olla enempää merkitseviä numeroita kuin epävarmuus sallii. Laskimen antamat keskiarvot $14{,}30\\,\\text{s}$ ja $14{,}36\\,\\text{s}$ pidetään vertailussa täsmällisinä, mutta tulos ilmoitetaan pyöristettynä. Tulosten epävarmuus on $0{,}2\\,\\text{s}$, joten tulos voidaan ilmoittaa vain kymmenesosasekunnin tarkkuudella. Toistot pienentävät satunnaisvirhettä, mutta ne eivät tee tuloksesta tuhannesosasekunnin tarkkaa."
         }
       ]
-    },
-    {
-      "id": "fy1-3-L2-09",
-      "level": 2,
-      "text": "Aineisto: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (luettu 16. marraskuuta 2026)\n\nKulkivatko neutriinot valoa nopeammin? Neutriino on hyvin pieni hiukkanen. CERN on eurooppalainen tutkimuskeskus. Vuonna 2011 OPERA-kokeen tutkijat kertoivat mittauksista. CERNistä lähetettiin neutriinoja Italiaan Gran Sasson laboratorioon. Mittausten mukaan neutriinot näyttivät kulkevan valoa nopeammin. CERNin sivulla on ensin myöhemmät päivitykset. Alkuperäinen tiedote on sivulla niiden alapuolella.\n\na) Mitä tutkijat mittasivat? Kuinka tarkasti he ilmoittivat matkan ja ajan? Miksi tulos oli yllättävä?\n\nb) Laske, kuinka kauan valolta kuluu $730\\,\\text{km}$:n matkaan tyhjiössä. Kuinka suuri on $60\\,\\text{ns}$:n poikkeaman suhteellinen osuus kulkuajasta prosentteina? Kuinka pitkän matkan valo kulkee $60\\,\\text{ns}$:ssa?\n\nc) Mitä mittauslaitteistosta löydettiin myöhemmin? Mitä muut kokeet mittasivat? Oliko alkuperäisen tuloksen virhe satunnaisvirhe vai systemaattinen virhe? Perustele.\n\nd) Fysiikan teoriaa on usein testattu monissa kokeissa. Selitä esimerkin avulla, miksi yksi poikkeava mittaustulos ei riitä osoittamaan, että tällainen teoria on väärä.\n\nVastauskenttään tulee kohdan b) suhteellinen poikkeama prosentteina.",
-      "kind": [
-        "data",
-        "error",
-        "reasoning"
-      ],
-      "answer": 0.002464,
-      "unit": "%",
-      "tolerance": 0.03
     }
   ],
   "level3": [
     {
       "id": "fy1-3-L3-01",
       "level": 3,
-      "text": "Käsin tehdyssä ajanotossa kello käynnistetään aina $0{,}18\\,\\text{s}$ liian myöhään. Kello pysäytetään aina $0{,}12\\,\\text{s}$ liian myöhään. Viiveet ovat joka kerralla samat. Mikä on ajanoton systemaattinen virhe eli lukema miinus oikea aika? Anna vastaus etumerkkeineen.",
-      "answer": -0.06,
-      "unit": "s",
-      "tolerance": 0.02
+      "text": "Käsin tehdyssä ajanotossa kello käynnistetään aina $0{,}18\\,\\text{s}$ liian myöhään. Kello pysäytetään aina $0{,}12\\,\\text{s}$ liian myöhään. Viiveet ovat joka kerralla samat. Yhdessä mittauksessa kellon lukema on $3{,}44\\,\\text{s}$. Systemaattinen virhe on lukema miinus oikea aika. Kuinka monta prosenttia se on oikeasta ajasta? Anna vastaus etumerkkeineen.",
+      "answer": -1.714,
+      "unit": "%",
+      "tolerance": 0.3
     },
     {
       "id": "fy1-3-L3-02",
@@ -357,7 +344,7 @@
     {
       "id": "fy1-3-L3-03",
       "level": 3,
-      "text": "Terästangon pituus tunnetaan vertailumittauksesta tarkasti: se on $8{,}00\\,\\text{cm}$. Tanko mitataan työntömitalla viisi kertaa. Lukemat ovat $8{,}04\\,\\text{cm}$, $8{,}07\\,\\text{cm}$, $8{,}05\\,\\text{cm}$, $8{,}09\\,\\text{cm}$ ja $8{,}05\\,\\text{cm}$. Laske systemaattisen virheen arvio eli keskiarvon ja oikean arvon erotus.",
+      "text": "Terästangon pituus tunnetaan vertailumittauksesta tarkasti: se on $8{,}00\\,\\text{cm}$. Tanko mitataan työntömitalla viisi kertaa. Lukemat kirjataan eri yksiköissä: $8{,}04\\,\\text{cm}$, $8{,}07\\,\\text{cm}$, $80{,}5\\,\\text{mm}$, $0{,}0809\\,\\text{m}$ ja $8{,}05\\,\\text{cm}$.\n\na) Laske systemaattisen virheen arvio eli keskiarvon ja oikean arvon erotus senttimetreinä.\n\nb) Laske satunnaisvirheen arvio vaihteluvälin puolikkaana. Onko systemaattinen virhe suurempi kuin tämä hajonta?\n\nVastauskenttään tulee kohdan a) tulos.",
       "answer": 0.06,
       "unit": "cm",
       "tolerance": 0.02
@@ -426,6 +413,19 @@
       "answer": 0.04,
       "unit": "g/cm³",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy1-3-L3-06",
+      "level": 3,
+      "text": "Aineisto: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (luettu 16. marraskuuta 2026)\n\nKulkivatko neutriinot valoa nopeammin? Neutriino on hyvin pieni hiukkanen. CERN on eurooppalainen tutkimuskeskus. Vuonna 2011 OPERA-kokeen tutkijat kertoivat mittauksista. CERNistä lähetettiin neutriinoja Italiaan Gran Sasson laboratorioon. Mittausten mukaan neutriinot näyttivät kulkevan valoa nopeammin. CERNin sivulla on ensin myöhemmät päivitykset. Alkuperäinen tiedote on sivulla niiden alapuolella.\n\na) Mitä tutkijat mittasivat? Kuinka tarkasti he ilmoittivat matkan ja ajan? Miksi tulos oli yllättävä?\n\nb) Laske, kuinka kauan valolta kuluu $730\\,\\text{km}$:n matkaan tyhjiössä. Kuinka suuri on $60\\,\\text{ns}$:n poikkeaman suhteellinen osuus kulkuajasta prosentteina? Kuinka pitkän matkan valo kulkee $60\\,\\text{ns}$:ssa?\n\nc) Mitä mittauslaitteistosta löydettiin myöhemmin? Mitä muut kokeet mittasivat? Oliko alkuperäisen tuloksen virhe satunnaisvirhe vai systemaattinen virhe? Perustele.\n\nd) Fysiikan teoriaa on usein testattu monissa kokeissa. Selitä esimerkin avulla, miksi yksi poikkeava mittaustulos ei riitä osoittamaan, että tällainen teoria on väärä.\n\nVastauskenttään tulee kohdan b) suhteellinen poikkeama prosentteina.",
+      "kind": [
+        "data",
+        "error",
+        "reasoning"
+      ],
+      "answer": 0.002464,
+      "unit": "%",
+      "tolerance": 0.03
     }
   ]
 }

@@ -1,24 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 820f5de69c61d207
+CONTENT-HASH: 474895944b55972d
 
 ## Blocking
 (none)
 
 ## Polish
-1. inquiry.json `koe-1`, `koe-2` — the sim only computes lambda = hc/dE from given levels, so the experiments confirm arithmetic. The conclusion's model answer says so honestly, and the crowding of lines and the UV range of ground-state absorption do emerge. Fix: add a line to `intro` of koe-1 asking for the predicted gap sizes before recording.
-2. lesson.md, first pysahdy item (after the "Energy states explain the lines" section) — the solution uses `hc ≈ 1240 eV nm` without saying where it comes from, and hc in eV nm is not built anywhere earlier. Fix: add "(hc = 1.9865·10^-25 J m ÷ 1.602·10^-19 J/eV, about 1240 eV nm)".
-3. Slot goal "Experimentally: measuring a spectrum; fluorescence" — only one paragraph on the spectroscope, and no activity with a real spectrum or UV lamp. The hydrogen sim and the fluorescence numeric task cover the modelling. Fix: an optional "More to investigate" task (phone grating, or a highlighter under a UV lamp) with an observable result to record.
-4. inquiry.json `ennuste-2` — option 2 (same places as the visible lines) is a good misconception. But koe-2 locks n_l = 1, so the student never sees that absorption from n_l = 2 gives the visible lines. Fix: a one-line optional extra (n_l = 2, absorption) in More to investigate. Today only the reflect item and the theory text cover it.
-5. lesson.md, paragraph "The energy difference ... is a necessary condition ..." — it adds line strengths and widths beyond the slot, between two worked mini-examples. Fix: shorten to one sentence, or move it behind the closed Common misconception box.
+- inquiry.json ennuste-1/ennuste-2: the added premises (E_n formula; 10,2 eV vs 1,7–3,3 eV) make ennuste-2 nearly derivable by comparison alone. It still needs the rule "absorption needs a transition from an occupied state", so it stays a real prediction. No change required.
+- Earlier polish items (tunnista 5 nm read-off, pohdi optional, siirto "luovuttaa lämpönä") are unchanged and still open.
 
 ## Checked
-- Learning path: retrieval (photon energy), then two predictions, sim, conclusion, interpret, theory, example and checks. The Pohdinta question is answered in the theory (same state difference in emission and absorption) and in the reflect item.
-- Predictions: 4 options each, with misconception-based distractors. The wrong options' feedback repairs the idea using model values and does not restate the answer. The experiments can refute both predictions (koe-1 min 3, koe-2 min 2).
-- Variable control: mode and n_l locked, n_u varied. The 390 px and 1280 px captures show the sim, readout and table in one column, with controls usable.
-- Tunnista: the figure is needed (the lines must be read), the table is sourced, and the distractors are near-miss reasoning (hydrogen by the violet and blue lines, sodium by the yellow line). The 390 px capture is legible; the 577 and 579 nm doublet shows as one line, and the feedback names both.
-- Worked example: seven staged steps, symbolic before numeric, and a reasonableness check.
-- Find-the-mistake and transfer: three hints, four common-mistake values (9.92 eV is traced to subtracting wavelengths), and a complete solution.
-- Explain criteria are observable and match the prompts. Checks 1–2 test the concept and the calculation. The exit ticket tests the three-level count and the energy argument for fluorescence.
-- Workload: about an hour. The optional items are retrieval, reflect, greenhouse and check 3.
-- The goals stay within the slot. The greenhouse part is an optional box.
-- Finnish was not judged (English packet).
+- Delta only: ennuste-1 and ennuste-2 premises, the "cooler than the source" condition, and the split paragraph.
+- Ennuste 1: E_n given as data (as the scope says); a student can compute the 3->2 and 6->2 energies before the experiment. koe-1 can still refute the "equal spacing" rival.
+- Ennuste 2: 10,2 eV is correct (13,6·3/4); visible 1,7–3,3 eV is correct. koe-2 (UV only, 94–122 nm) can still refute "visible dark lines". Wording makes sense when the box is reopened.
+- "Cooler than the source" is the physically needed condition for absorption lines. It matches the Sun example and fixes a missing assumption.
+- The split paragraph separates the mechanism from the "which transitions" point; both are under 120 words and read in order.
+- Premises add two short sentences, no new stage and no extra workload.
+- Not judged: exercises (reviewed apart).

@@ -1,21 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5b44d9571400229b
+CONTENT-HASH: dfd0545b233d86f9
 
 ## Blocking
 
 ## Polish
-- lesson.md:211 — "Hajonta on sama asia kuin satunnaisvirheen suuruus" runs together two terms the guardrails keep apart: hajonta is the spread of the results, and random error is what causes it (C-level wording, no wrong numbers) — write "Hajonta kertoo satunnaisvirheen suuruudesta".
-- lesson.md:267–273, inquiry.json `johtopaatos` model — the correction $x = x_\text{lukema} - \Delta x_\text{sys}$ assumes the error has the same size over the whole measured range (a zero offset). The definition at line 114 implies this, but a thermometer checked only in ice water shows the offset at $0\,{}^\circ\text{C}$ only — consider adding "kun virhe on koko mittausalueella sama (nollakohdan virhe)".
-- lessons/FY1/fy1-3/lesson-answers.py:38 — `inq-ice-corrected` (62,3 °C → 60,8 °C) matches no number in the lesson or inquiry — delete it or add the task it belongs to.
-- inquiry.json exp-1 feedback "noin $0{,}25\,\text{s}$" — the model gives 0,250 s at n = 5 but 0,260 s at n = 40. "noin" covers this; it could say "$0{,}25$–$0{,}26\,\text{s}$".
+- inquiry.json:283 and :291 — the hint and the solution now quote $0{,}085\,\text{s}$. The experiment table prints the value with `toPrecision(3)` as $0{,}0850$, so the student reads "0,0850" in the table, while the sim readout shows 0,085. The value and the ratio are unchanged, and the sentence "vaikka taulukko näyttää kolme numeroa" still describes the table correctly. A student may still wonder why the hint and the table differ — consider "Riveiltä 0,525 s ja 0,0850 s" in the hint, or keep 0,085 and say that the table shows it as 0,0850.
+- lesson.md:121 — "Hajonta on sama asia kuin satunnaisvirheen suuruus" (C, carried over from the earlier reports) — "Hajonta kertoo satunnaisvirheen suuruudesta".
 
 ## Checked
-- One script recomputed every number from the task data with my own formulas, independently of lesson-answers.py. It checked: worked example (sum 19,09 s, mean 3,1817 s, Δt 0,12 s, ε 3,77 % → 3,8 %, 5/6 inside the interval), Pysähdy 4,4 ± 0,2 s, karkea virhe (mean shift 0,19 s, Δt 0,09 → 0,62 s ≈ 7×), coin task (5,44 g and the mistakes 5,6 / 27,2 / 4,8 g), check-2 (2,08 % → 2 %, mistake 4,2 %), ice data (1,5 °C, 0,1 °C, 15×), exit ticket (19,9 g, Δm 0,1 g, 2 %). All are correct.
-- Sim readings reproduced with JS-style rounding. The hook data = model readings 1–5. Exp-1: n = 1 gives an error of −0,22 s and n = 40 gives −0,0005 s. Exp-2: mean at n = 40 is 2,6995 s, so the error is 0,2995 s. Exp-3: 0,525/0,085 = 6,18. All claims in the predictions, feedback and model answers match.
-- Numeric tolerances (relative): accepted answers rounded to the data's precision fall inside them. Every listed mistake value falls outside, so it can trigger.
-- Experiments: each locks the other two parameters and varies one. `simState` holds `mean`, `puoli` and `vir`, and the slider steps reach every requested value.
-- sim.js implements $t_i = T + \Delta t_\text{sys} + \Delta t_\text{sat} g_i$ (G: mean ≈ 0, sd 0,97). The Mallin oletukset box states the model, says the values are model values and notes that T is known only in the model.
-- error-types figure is to scale (means 2,408 / 2,595 s, arrow 0,19 s). example-plot dots and bar (3,06–3,30 s) are to scale. Zero-scale 48,7 − 1,2 = 47,5 g.
-- Definitions follow the guardrails: error vs uncertainty, resolution vs uncertainty (stopwatch 0,01 s vs about 0,2 s), half-range described as a cautious estimate for the mean, and outlier handling worded as the guardrails require.
-- Each choice item has exactly one correct option, and every distractor's feedback explains why it is wrong.
-- Scope is within FY1's central contents.
+- Diff: in exp-3's hint 3 and solution, 0,0850 s became 0,085 s. No other number, symbol or unit changed.
+- I recomputed the half-ranges from the sim's fixed deviate series, T = 2,40 s, n = 40, rounded to 0,01 s (independent script). At δ_sat = 0,05 s the readings run 2,32…2,49 s, so the half-range is 0,085 s. At 0,30 s they run 1,92…2,97 s, so the half-range is 0,525 s. k = 6,176 ≈ 6,2, which matches the answer 6.2, lesson-answers.py and the solution.
+- Tolerance 0,03 (relative) accepts 6,01…6,39. The mistake value 6 (the ratio of the random errors) falls outside it and gets its own feedback, and that feedback's reason (rounding to hundredths) is right.
+- The two-significant-figure answer is justified: 0,085 s comes from readings rounded to 0,01 s, so it is uncertain in its second figure.
+- simState.puoli = (tmax − tmin)/2 is the measured key at those initial values. n and sys are locked, so only sat varies.
+- Hash dfd0545b233d86f9 (`--lang fi-easy`) was the same at the start and at the end.

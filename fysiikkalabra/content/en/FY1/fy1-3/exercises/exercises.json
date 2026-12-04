@@ -310,7 +310,7 @@
         {
           "text": "The data do not show that the mass of the ball affects the swing time, because the difference of the averages is smaller than the uncertainty of the hand-timed measurement.",
           "correct": true,
-          "feedback": "Correct: the difference $0.06\\,\\text{s}$ is within the uncertainty $0.2\\,\\text{s}$, so a difference cannot be shown. The spread within each series ($0.4\\,\\text{s}$ and $0.3\\,\\text{s}$) is also more than five times the difference. However, this does not prove that the times are equal, only that this measurement does not tell them apart."
+          "feedback": "Correct: the difference $0.06\\,\\text{s}$ is within the uncertainty $0.2\\,\\text{s}$, so a difference cannot be shown. The range within each series ($0.4\\,\\text{s}$ and $0.3\\,\\text{s}$) is also at least five times the difference. However, this does not prove that the times are equal, only that this measurement does not tell them apart."
         },
         {
           "text": "The mass of the ball does not affect the swing time, because the averages are almost the same.",
@@ -318,32 +318,19 @@
         },
         {
           "text": "The time of ten swings of the light ball is $14.300\\,\\text{s}$, because the average is calculated from five results.",
-          "feedback": "An over-precise claim. An average must not have more significant figures than the uncertainty allows (the averages given by the calculator, $14.30\\,\\text{s}$ and $14.36\\,\\text{s}$, are treated as exact in the comparison, but the result is given rounded): the uncertainty of the results is $0.2\\,\\text{s}$, so the result can only be given to a tenth of a second. Repetition reduces random error but does not make the result accurate to a thousandth of a second."
+          "feedback": "An over-precise claim. An average must not have more significant figures than the uncertainty allows. The averages given by the calculator, $14.30\\,\\text{s}$ and $14.36\\,\\text{s}$, are treated as exact in the comparison, but the result is given rounded, because the uncertainty of the results is $0.2\\,\\text{s}$, so the result can only be given to a tenth of a second. Repetition reduces random error but does not make the result accurate to a thousandth of a second."
         }
       ]
-    },
-    {
-      "id": "fy1-3-L2-09",
-      "level": 2,
-      "text": "Source material: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (read 16 November 2026)\n\nDid neutrinos travel faster than light? In 2011 the OPERA experiment reported measurements by which neutrinos sent from CERN to Gran Sasso in Italy seemed to travel faster than light. CERN's page has the original press release and, above it, the later updates.\n\na) What did the researchers measure, and how accurately did they state the distance and the time? Why was the result surprising?\n\nb) Calculate how long light takes to travel $730\\,\\text{km}$ in a vacuum. How large is a deviation of $60\\,\\text{ns}$ relative to the travel time, as a percentage? How far does light travel in $60\\,\\text{ns}$?\n\nc) What was later found in the measuring system, and what did the other experiments measure? Was the error in the original result a random error or a systematic error? Justify.\n\nd) Explain with an example why a single deviating measurement is not enough to overturn a widely tested physical theory.\n\nEnter in the answer box the relative deviation of part b) as a percentage.",
-      "kind": [
-        "data",
-        "error",
-        "reasoning"
-      ],
-      "answer": 0.002464,
-      "unit": "%",
-      "tolerance": 0.03
     }
   ],
   "level3": [
     {
       "id": "fy1-3-L3-01",
       "level": 3,
-      "text": "In hand timing the stopwatch is always started $0.18\\,\\text{s}$ too late and always stopped $0.12\\,\\text{s}$ too late (the delays are the same every time). What is the systematic error of the timing, that is, the reading minus the true time? Give the answer with its sign.",
-      "answer": -0.06,
-      "unit": "s",
-      "tolerance": 0.02
+      "text": "In hand timing the stopwatch is always started $0.18\\,\\text{s}$ too late and always stopped $0.12\\,\\text{s}$ too late (the delays are the same every time). In one measurement the stopwatch reading is $3.44\\,\\text{s}$. What percentage of the true time is the systematic error, that is, the reading minus the true time? Give the answer with its sign.",
+      "answer": -1.714,
+      "unit": "%",
+      "tolerance": 0.3
     },
     {
       "id": "fy1-3-L3-02",
@@ -357,7 +344,7 @@
     {
       "id": "fy1-3-L3-03",
       "level": 3,
-      "text": "The length of a steel rod is known exactly from a reference measurement: it is $8.00\\,\\text{cm}$. The rod is measured five times with vernier callipers, and the readings are $8.04\\,\\text{cm}$, $8.07\\,\\text{cm}$, $8.05\\,\\text{cm}$, $8.09\\,\\text{cm}$ and $8.05\\,\\text{cm}$. Calculate the estimate of the systematic error, that is, the difference between the mean and the true value.",
+      "text": "The length of a steel rod is known exactly from a reference measurement: it is $8.00\\,\\text{cm}$. The rod is measured five times with vernier callipers, and the readings are recorded in different units: $8.04\\,\\text{cm}$, $8.07\\,\\text{cm}$, $80.5\\,\\text{mm}$, $0.0809\\,\\text{m}$ and $8.05\\,\\text{cm}$.\n\na) Calculate the estimate of the systematic error, that is, the difference between the mean and the true value, in centimetres.\n\nb) Calculate the estimate of the random error as half of the range. Is the systematic error larger than this scatter?\n\nThe answer field takes the result of part a).",
       "answer": 0.06,
       "unit": "cm",
       "tolerance": 0.02
@@ -426,6 +413,19 @@
       "answer": 0.04,
       "unit": "g/cm³",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy1-3-L3-06",
+      "level": 3,
+      "text": "Source material: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (read 16 November 2026)\n\nDid neutrinos travel faster than light? In 2011 the OPERA experiment reported measurements by which neutrinos sent from CERN to Gran Sasso in Italy seemed to travel faster than light. CERN's page has the original press release and, above it, the later updates.\n\na) What did the researchers measure, and how accurately did they state the distance and the time? Why was the result surprising?\n\nb) Calculate how long light takes to travel $730\\,\\text{km}$ in a vacuum. How large is a deviation of $60\\,\\text{ns}$ relative to the travel time, as a percentage? How far does light travel in $60\\,\\text{ns}$?\n\nc) What was later found in the measuring system, and what did the other experiments measure? Was the error in the original result a random error or a systematic error? Justify.\n\nd) Explain with an example why a single deviating measurement is not enough to overturn a widely tested physical theory.\n\nEnter in the answer box the relative deviation of part b) as a percentage.",
+      "kind": [
+        "data",
+        "error",
+        "reasoning"
+      ],
+      "answer": 0.002464,
+      "unit": "%",
+      "tolerance": 0.03
     }
   ]
 }

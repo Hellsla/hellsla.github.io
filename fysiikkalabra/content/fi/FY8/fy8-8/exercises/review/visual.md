@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3dd68982403477e9
+CONTENT-HASH: e2a89e3d7bac1044
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] L2-05 solution (open-exercises-L2-1280-6) — the aligned chain sits inside parentheses (carried from earlier report, not in this diff) — write the sum outside the parentheses.
 
 ## Checked
-- Delta: exercises.json: exact flags, plus fy8-8-L1-02 feedback for the wrong value 222 read from source: "Kuinka monta nukleonia emoytimestä poistuu alfahiukkasen mukana?" is correct, natural Finnish, a guiding question that does not give the answer, no number or unit needing LaTeX.
-- No rendered change: the "exact": true flag is data only; the layout checks (360-1280 px) are green in the packet.
-- Exercise captures are not present on disk for this packet (no review/shots); judged from the diff, since nothing visible changed.
+- Delta: L1-02 mistake hint for 222 replaced by a question (Kuinka monta nukleonia emoytimestä poistuu alfahiukkasen mukana?); the old 220 hint removed; answers.py comment only. The hint shows only after a wrong answer, so no capture contains it: judged from the diff; the text is fluent, one sentence, no number or unit to typeset.
+- Opened fi fy8-8-open-exercises-1280-1.png (level 1, tasks 8-1 and 8-2, full solution): layout intact, formulas and the nuclide notation render cleanly, nothing clipped.
+- Earlier-PR changes (new L1-04 beta plus, added mistakes, wording fixes) were passed in my previous report; the layout checks at 360 to 1280 px are green in the packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

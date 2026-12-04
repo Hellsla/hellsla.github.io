@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Aine esiintyy kolmessa olomuodossa: kiinteänä, nesteenä ja kaasuna. Mikromallin mukaan kiinteässä aineessa hiukkaset värähtelevät paikoillaan toistensa sitomina, nesteessä ne liikkuvat toistensa ohi mutta pysyvät yhdessä, ja kaasussa ne liikkuvat vapaasti ja törmäilevät vain harvoin. Olomuodon muutoksessa muuttuvat hiukkasten keskinäiset vuorovaikutukset: sulamisessa kiinteän aineen säännöllinen järjestys purkautuu, ja höyrystymisessä hiukkaset etääntyvät kauas toisistaan. Hiukkaset itse eivät muutu: kun jää sulaa tai vesi kiehuu, vesimolekyylien sisäiset kemialliset sidokset eivät katkea. Vastakkaiset muutokset ovat jähmettyminen ja tiivistyminen. Jää voi myös sublimoitua suoraan höyryksi, kuten pakkasella kuivuvassa pyykissä.
+Aine esiintyy kolmessa olomuodossa: kiinteänä, nesteenä ja kaasuna. Mikromallin mukaan kiinteässä aineessa hiukkaset värähtelevät paikoillaan toistensa sitomina, nesteessä ne liikkuvat toistensa ohi mutta pysyvät yhdessä, ja kaasussa ne liikkuvat vapaasti ja ovat enimmäkseen kaukana toisistaan. Olomuodon muutoksessa muuttuvat hiukkasten keskinäiset vuorovaikutukset: sulamisessa kiinteän aineen säännöllinen järjestys purkautuu, ja höyrystymisessä hiukkaset etääntyvät kauas toisistaan. Hiukkaset itse eivät muutu: kun jää sulaa tai vesi kiehuu, vesimolekyylien sisäiset kemialliset sidokset eivät katkea. Vastakkaiset muutokset ovat jähmettyminen ja tiivistyminen. Jää voi myös sublimoitua suoraan höyryksi, kuten pakkasella kuivuvassa pyykissä.
 
 <svg data-fig="micro-model" viewBox="0 0 600 306" role="img" aria-label="Mikromalli, kaavakuva: kiinteässä aineessa hiukkaset ovat säännöllisessä järjestyksessä toisissaan kiinni, nesteessä ne ovat epäjärjestyksessä mutta yhä kosketuksissa, kaasussa ne ovat kaukana toisistaan ja liikkuvat vapaasti. Nuolet: kiinteä sulaa nesteeksi, neste höyrystyy kaasuksi." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-7-micro-model.webp" x="1.2" y="0" width="597" height="317.2" preserveAspectRatio="none"/>
@@ -85,7 +85,7 @@ Massan $m$ sulattamiseen tai höyrystämiseen tarvittava lämpömäärä on
 sulamislämpö :: Q = s m
 höyrystymislämpö :: Q = r m
 ```
-missä $Q$ on lämpömäärä (J), $s$ aineen ominaissulamislämpö (J/kg), $r$ ominaishöyrystymislämpö (J/kg) ja $m$ sulavan tai höyrystyvän aineen massa (kg). Sama lämpömäärä vapautuu, kun aine jähmettyy tai tiivistyy. Vakiopaineessa lämpötila ei muutu olomuodon muutoksen aikana, joten kaavassa ei ole lämpötilan muutosta $\Delta T$.
+missä $Q$ on lämpömäärä (J), $s$ aineen ominaissulamislämpö (J/kg), $r$ ominaishöyrystymislämpö (J/kg) ja $m$ sulavan tai höyrystyvän aineen massa (kg). Sama lämpömäärä vapautuu, kun aine jähmettyy tai tiivistyy. Vakiopaineessa puhtaan aineen lämpötila ei muutu olomuodon muutoksen aikana, joten kaavassa ei ole lämpötilan muutosta $\Delta T$.
 
 | Vesi | Arvo |
 |---|---|

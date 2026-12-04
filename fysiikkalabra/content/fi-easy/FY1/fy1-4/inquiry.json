@@ -102,7 +102,7 @@
       "text": "Säädä suoraa niin, että se kulkee pisteiden joukon keskeltä, ja seuraa keskimääräistä poikkeamaa $d$.",
       "howto": "Valitse aineisto. Säädä kulmakerrointa $k$ ja vakiotermiä $b$ liukusäätimillä, kunnes oranssi suora kulkee pisteiden joukon keskeltä. Punaiset janat näyttävät kunkin pisteen poikkeaman suorasta. Keskimääräinen poikkeama $d$ päivittyy lukemiin. Valintaruudulla voit piirtää laskennan antaman parhaan suoran katkoviivalla. Voit verrata sitä omaasi.",
       "model": "Aineistot ovat esimerkkiaineistoa, eivät oikeita mittauksia. Niiden arvot ovat mallin arvoja. Malli olettaa, että $x$-arvot ovat tarkkoja ja satunnaisvirhe on vain $y$-arvoissa. Malli olettaa myös, että suureiden riippuvuus on suora $y = kx + b$. Aineistossa 3 riippuvuus on kaareva, joten suora kuvaa sitä vain karkeasti.",
-      "calc": "Kunkin pisteen poikkeama suorasta on $e_i = y_i - (kx_i + b)$. Keskimääräinen poikkeama on neliöiden keskiarvon neliöjuuri:\n\n$$d = \\sqrt{\\frac{e_1^2 + e_2^2 + \\dots + e_N^2}{N}}$$\n\nSe on pieni, kun suora on lähellä kaikkia pisteitä. Laskettu paras suora on se, jolla $d$ on pienin mahdollinen. Se on pienimmän neliösumman suora:\n\n$$\\begin{aligned} k &= \\frac{S_{xy}}{S_{xx}} \\\\ b &= \\bar{y} - k\\bar{x} \\end{aligned}$$\n\nTässä $\\bar{x}$ ja $\\bar{y}$ ovat keskiarvoja. $S_{xy}$ on tulojen $(x_i - \\bar{x})(y_i - \\bar{y})$ summa. $S_{xx}$ on neliöiden $(x_i - \\bar{x})^2$ summa. Tätä laskua ei tarvitse osata. Lukiossa suora sovitetaan silmämääräisesti tai laskimen avulla."
+      "calc": "Kunkin pisteen poikkeama suorasta on $e_i = y_i - (kx_i + b)$. Keskimääräinen (neliöllinen) poikkeama on neliöiden keskiarvon neliöjuuri:\n\n$$d = \\sqrt{\\frac{e_1^2 + e_2^2 + \\dots + e_N^2}{N}}$$\n\nSe on pieni, kun suora on lähellä kaikkia pisteitä. Laskettu paras suora on se, jolla $d$ on pienin mahdollinen. Se on pienimmän neliösumman suora:\n\n$$\\begin{aligned} k &= \\frac{S_{xy}}{S_{xx}} \\\\ b &= \\bar{y} - k\\bar{x} \\end{aligned}$$\n\nTässä $\\bar{x}$ ja $\\bar{y}$ ovat keskiarvoja. $S_{xy}$ on tulojen $(x_i - \\bar{x})(y_i - \\bar{y})$ summa. $S_{xx}$ on neliöiden $(x_i - \\bar{x})^2$ summa. Tätä laskua ei tarvitse osata. Lukiossa suora sovitetaan silmämääräisesti tai laskimen avulla."
     },
     {
       "id": "koe-1",
@@ -239,13 +239,14 @@
         "koe-2",
         "koe-3"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten löysit suoran, joka sopii pisteisiin parhaiten? Mitä kulmakertoimelle ja vakiotermille tapahtui? Mitä ne kertovat kärrystä ja mittalasista?",
-      "model": "Kokeessa 1 keskimääräinen poikkeama oli pienin, kun kulmakerroin oli noin $0{,}5\\,\\text{m/s}$ ($d \\approx 0{,}12\\,\\text{m}$). Poikkeama kasvoi molempiin suuntiin: $0{,}76\\,\\text{m}$ kulmakertoimella $0{,}30\\,\\text{m/s}$ ja $0{,}44\\,\\text{m}$ kulmakertoimella $0{,}60\\,\\text{m/s}$. Kulmakerroin kertoo, että kärry liikkui noin $0{,}5\\,\\text{m}$ jokaisessa sekunnissa. Kokeessa 2 poikkeama oli noin $61\\,\\text{g}$, kun $b = 0$. Se pieneni pienimpään arvoonsa noin $1\\,\\text{g}$, kun $b \\approx 61\\,\\text{g}$. Vakiotermi on siis tyhjän mittalasin massa, koska kun nestettä on nolla, jäljelle jää lasi. Suora ei kulkenut yhdenkään pisteen kautta, mutta pisteitä oli sen molemmin puolin. Arvot ovat esimerkkiaineiston mallin laskemia.",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten löysit suoran, joka sopii pisteisiin parhaiten? Mitä kulmakertoimelle ja vakiotermille tapahtui? Mitä ne kertovat kärrystä ja mittalasista? Sopiiko suora kokeen 3 pisteisiin? Mistä sen huomasit?",
+      "model": "Kokeessa 1 keskimääräinen poikkeama oli pienin, kun kulmakerroin oli noin $0{,}5\\,\\text{m/s}$ ($d \\approx 0{,}12\\,\\text{m}$). Poikkeama kasvoi molempiin suuntiin: $0{,}76\\,\\text{m}$ kulmakertoimella $0{,}30\\,\\text{m/s}$ ja $0{,}44\\,\\text{m}$ kulmakertoimella $0{,}60\\,\\text{m/s}$. Kulmakerroin kertoo, että kärry liikkui noin $0{,}5\\,\\text{m}$ jokaisessa sekunnissa. Kokeessa 2 poikkeama oli noin $61\\,\\text{g}$, kun $b = 0$. Se pieneni pienimpään arvoonsa noin $1\\,\\text{g}$, kun $b \\approx 61\\,\\text{g}$. Vakiotermi on siis tyhjän mittalasin massa, koska kun nestettä on nolla, jäljelle jää lasi. Suora ei kulkenut yhdenkään pisteen kautta, mutta pisteitä oli sen molemmin puolin. Kun $d$ oli pienin, suunnilleen yhtä monta pistettä oli suoran ylä- ja alapuolella, ja poikkeamat kumosivat suunnilleen toisensa. Kokeessa 3 pienin $d$ oli silti noin $5{,}8\\,{}^\\circ\\text{C}$, eikä suora sopinut. Pisteet olivat suoran yläpuolella päissä ja alapuolella keskellä. Poikkeamat eivät siis olleet satunnaisia vaan muodostivat kuvion. Silloin riippuvuus on kaareva eikä lineaarinen malli sovi. Arvot ovat esimerkkiaineiston mallin laskemia.",
       "criteria": [
         "Ilmoitin, millä kulmakertoimella ja vakiotermillä $d$ oli pienin, ja annoin luvut.",
         "Selitin, että poikkeama kasvaa, kun suora siirtyy pois pisteiden joukon keskeltä.",
         "Tulkitsin kulmakertoimen (nopeus) ja vakiotermin (tyhjän lasin massa) fysikaalisesti.",
-        "Totesin, että suora ei kulje jokaisen pisteen kautta mutta sovitus on silti hyvä."
+        "Totesin, että suora ei kulje jokaisen pisteen kautta mutta sovitus on silti hyvä, koska pisteitä on suunnilleen yhtä monta suoran ylä- ja alapuolella pienimmällä $d$:n arvolla.",
+        "Kokeen 3 osalta totesin, että suora ei sovi, kun poikkeamat ovat systemaattisia (päissä ylä-, keskellä alapuolella tai päinvastoin), vaikka $d$ olisi pienin."
       ]
     },
     {
@@ -450,10 +451,10 @@
       "criteria": [
         "Sanon, että jokaisessa mittauksessa on satunnaisvirhe, jonka murtoviiva toistaisi.",
         "Sanon, että sovitettu suora kuvaa yleistä riippuvuutta ja kulkee pisteiden joukon keskeltä.",
-        "Perustelen, että kaukana toisistaan olevilla pisteillä $\\Delta y$ on suuri verrattuna lukemavirheeseen. Siksi kulmakertoimen virhe on pieni.",
+        "Perustelen, että kaukana toisistaan olevilla pisteillä $\\Delta y$ on suuri verrattuna lukemavirheeseen. Siksi kulmakertoimen epävarmuus on pieni.",
         "Sanon, että pisteet luetaan sovitetulta suoralta eikä yksittäisistä mittauspisteistä."
       ],
-      "model": "Jokaisessa mittauksessa on satunnaisvirhe, joten pisteet hajaantuvat mallin ympärille. Murtoviiva yhdistäisi myös nämä virheet. Se antaisi jyrkästi vaihtelevan, epäuskottavan riippuvuuden. Sovitettu suora kulkee pisteiden joukon keskeltä ja kuvaa ilmiön yleistä riippuvuutta. Kulmakerroin $k = \\Delta y : \\Delta x$ lasketaan suoran kahdesta pisteestä, koska suoralla virheet on jo tasattu. Pisteet valitaan kaukana toisistaan. Silloin $\\Delta y$ on suuri verrattuna lukemavirheeseen, ja kulmakertoimen suhteellinen virhe pienenee. Esimerkiksi $\\Delta x$:n kymmenkertaistaminen pienentää suhteellisen virheen kymmenesosaan.",
+      "model": "Jokaisessa mittauksessa on satunnaisvirhe, joten pisteet hajaantuvat mallin ympärille. Murtoviiva yhdistäisi myös nämä virheet. Se antaisi jyrkästi vaihtelevan, epäuskottavan riippuvuuden. Sovitettu suora kulkee pisteiden joukon keskeltä ja kuvaa ilmiön yleistä riippuvuutta. Kulmakerroin $k = \\Delta y : \\Delta x$ lasketaan suoran kahdesta pisteestä, koska suoralla virheet on jo tasattu. Pisteet valitaan kaukana toisistaan. Silloin $\\Delta y$ on suuri verrattuna lukemavirheeseen, ja kulmakertoimen suhteellinen epävarmuus pienenee. Esimerkiksi $\\Delta x$:n kymmenkertaistaminen pienentää suhteellisen epävarmuuden kymmenesosaan.",
       "optional": true
     },
     {

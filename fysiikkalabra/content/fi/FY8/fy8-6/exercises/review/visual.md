@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7a46917d3f0bf707
-SCOPE: delta numbers,reflow,wording from 3d69ecbee253c3bb base 4b05399
+CONTENT-HASH: b6ea210b3a13cc30
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md L3-04 Kaava: the line now reads eU_k ≈ hf and then eU_k = hf = hc/λ; the switch from ≈ to = within one step is fine for a single LED, but "yhden LEDin" could say so. Optional.
+(none)
 
 ## Checked
-- Delta: L3-04 Kaava (open-exercises-L3-1280-5/-6): fractions full size, aligned rows, nothing clipped; the opening line "eU_k ≈ hf" renders correctly. check_layout at 360 px passes (packet), so the phone width is covered by that check; I did not open a 360/390 px capture of these blocks, since the shots are 1280 px only.
-- L2-06 changed sentence is plain prose with inline LaTeX units (0,16 V, 0,1 V, hf/e), all in LaTeX, no layout change. Source diff read; its own 1280 px capture not opened.
-- Content hash unchanged at the end.
+- Round 2 delta. The hash was b6ea210b3a13cc30 at the start and again at the end. The source has one occurrence of "Perustele kynnysjännitteen määritelmällä…", so the duplicate is gone.
+- fy8-6-open-exercises-L2-1280-6.png: task 6-14 now reads cleanly. Part b) has the one added sentence, and part c) has "Poikkeama kertoo vain virheen suuruuden…". The LaTeX quantities render correctly.
+- fy8-6-open-exercises-L2-1280-7.png and -8.png: table, answer box, opened solution, aligned rows and the Vastaus text are intact. There is no clipping.
+- Round-1 changes (L1-04 solution, L2-01 and L2-02 answers) were already read and found fluent.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

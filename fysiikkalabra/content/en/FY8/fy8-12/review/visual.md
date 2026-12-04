@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 09416bd473bec29b
-SCOPE: delta simulation,teacher-figure,tests-weakened from 02a1a1495782bf10 base b3ee786
+CONTENT-HASH: 564d9e0536b4c56e
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas — the colour key (violet alpha, blue beta, orange gamma, grey background) now lives only in the closed *How to use* box, so a student who does not open it sees coloured particles with no key. Acceptable under the teacher's "no text in the interface" line; consider keeping the key in the lead text if it fits in 30 words.
+- [Minor] lesson.md ionisation paragraph — "part stays as the kinetic energy of the released electrons. Some of that is spent later…" is clear; "internal energy" is correct per the project convention. No change needed. Optional: end the answer's last sentence with the unit in the same LaTeX span as the number.
+- [Minor] sim canvas — the colour key still lives only in the closed *How to use* box (carried over from the earlier report).
+- Not opened: the 60 keV Answer text, which is closed in every capture. Read from the diff only: `$4.7 \cdot 10^{3}$` and `\text{eV}` are set correctly in the source, and the earlier two-roundings Polish item is resolved.
 
 ## Checked
-- fy8-12-sim-390.png and fy8-12-sim-1280.png (opened): the removed legend line leaves the layout intact, with canvas, controls, readout and closed boxes in order, and the lead text is readable.
-- Diff read: sim.js loses only the legend paragraph; the test now expects no note; the legend text is in inquiry.json `howto`. Teacher-approved pictures not re-judged.
+- Diff read in full: the 60 keV answer now says "at most about $4.7 \cdot 10^{3}$ molecules" (rounded down, one value only), and the ionisation paragraph is reworded. No figure body changed.
+- Opened fy8-12-theory-1280-1: the edited ionisation paragraph, the display formula $n_\text{i} = E/W$ and the Stop-and-think card render cleanly. Units have thin spaces and KaTeX is intact, with no clipping or overflow.
+- Opened fy8-12-theory-1280-2: the layout after the edit survived (penetrating-power table, barrier and GM-tube figures, photos).
+- Captures match hash 564d9e0536b4c56e (checked with `--lang en`).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

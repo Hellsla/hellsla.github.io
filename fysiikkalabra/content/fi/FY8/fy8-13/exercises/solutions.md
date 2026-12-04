@@ -123,11 +123,12 @@ $$
 
 **Sijoitus:** $t = \dfrac{100\,\mu\text{Sv}}{150\,\mu\text{Sv/h}} \cdot \left(\dfrac{2{,}5\,\text{m}}{1{,}0\,\text{m}}\right)^2 = 0{,}66667\,\text{h} \cdot 6{,}25 = 4{,}1667\,\text{h}$
 
-**Vastaus:** $4{,}2\,\text{h}$, kaksi merkitsevää numeroa kuten etäisyyksissä $1{,}0\,\text{m}$ ja $2{,}5\,\text{m}$.
+**Vastaus:** $4{,}1\,\text{h}$. Tarkka tulos $4{,}1667\,\text{h}$ pyöristetään alaspäin, koska annosraja $100\,\mu\text{Sv}$ on enimmäisarvo: pyöristys ylös antaisi $4{,}2\,\text{h}$ ja annoksen $100{,}8\,\mu\text{Sv}$, joka ylittäisi rajan.
 
 **Järkevyys:** Työpisteen annosnopeus on $150 : 6{,}25 = 24\,\mu\text{Sv/h}$, ja $$
 \begin{aligned}
-4{,}2\,\text{h} \cdot 24\,\mu\text{Sv/h} &\approx 100\,\mu\text{Sv}
+H &= \dot{H}t = 4{,}1\,\text{h} \cdot 24\,\mu\text{Sv/h} \\
+&= 98{,}4\,\mu\text{Sv} \le 100\,\mu\text{Sv}
 \end{aligned}
 $$. Metrin päässä sama annos kertyisi alle tunnissa, joten etäisyys pidentää työaikaa moninkertaisesti.
 
@@ -241,7 +242,7 @@ $$
 ## fy8-13-L1-06
 **Kysytty:** mikä väite kuvaa absorboituneen annoksen (gray) ja efektiivisen annoksen (sievert) eroa oikein
 
-**Periaate:** Absorboitunut annos $D = \tfrac{E}{m}$ kertoo vain, paljonko energiaa massayksikköön absorboituu. Ekvivalenttiannoksessa se kerrotaan säteilyn painotuskertoimella $w_\text{R}$ ja efektiivisessä annoksessa lisäksi kudosten painotuskertoimilla $w_\text{T}$, joten sievert kuvaa säteilyn terveysriskiä.
+**Periaate:** Absorboitunut annos $D = \tfrac{E}{m}$ kertoo vain, paljonko energiaa massayksikköön absorboituu. Ekvivalenttiannoksessa se kerrotaan säteilyn painotuskertoimella $w_\text{R}$ ja efektiivisessä annoksessa lisäksi kudosten painotuskertoimilla $w_\text{T}$, joten sievert kuvaa säteilyn keskimääräistä pitkän aikavälin terveysriskiä.
 
 **Mallivastaus:** Oikea väite on se, jonka mukaan gray kertoo kudokseen absorboituneen energian massaa kohti ja sievert huomioi myös säteilylajin ja kudoksen herkkyyden. Yksiköt $\text{Gy}$ ja $\text{Sv}$ ovat molemmat muotoa $\tfrac{\text{J}}{\text{kg}}$, mutta suureet eivät ole samat: alfasäteilyn absorboitunut annos $0{,}30\,\text{mGy}$ antaa ekvivalenttiannoksen $6{,}0\,\text{mSv}$.
 
@@ -378,7 +379,7 @@ $$ (vain uloimman mittauksen perusteella; keskiarvomenetelmä antaa hieman piene
 \end{aligned}
 $$, joten $c_\text{ka} = \dfrac{1080\,\tfrac{\text{Bq}}{\text{m}^3}}{4} = 270\,\tfrac{\text{Bq}}{\text{m}^3}$; b) $H = 4{,}0\,\text{mSv} \cdot \dfrac{270\,\tfrac{\text{Bq}}{\text{m}^3}}{94\,\tfrac{\text{Bq}}{\text{m}^3}} \cdot 0{,}80 = 4{,}0\,\text{mSv} \cdot 2{,}8723 \cdot 0{,}80 = 9{,}19\,\text{mSv}$; d) $c = \dfrac{2{,}0\,\text{mSv}}{4{,}0\,\text{mSv} \cdot 0{,}80} \cdot 94\,\tfrac{\text{Bq}}{\text{m}^3} = 0{,}625 \cdot 94\,\tfrac{\text{Bq}}{\text{m}^3} = 58{,}75\,\tfrac{\text{Bq}}{\text{m}^3}$
 
-**Vastaus:** $59\,\tfrac{\text{Bq}}{\text{m}^3}$, kaksi merkitsevää numeroa kuten tavoiteannoksessa $2{,}0\,\text{mSv}$. Kohdan b) annos on noin $9{,}2\,\text{mSv}$.
+**Vastaus:** $58\,\tfrac{\text{Bq}}{\text{m}^3}$. Tarkka tulos $58{,}75\,\tfrac{\text{Bq}}{\text{m}^3}$ pyöristetään alaspäin, koska pitoisuus on enimmäisarvo: pyöristys ylös antaisi suuremman annoksen kuin tavoite $2{,}0\,\text{mSv}$. Kohdan b) annos on noin $9{,}2\,\text{mSv}$.
 
 **Mallivastaus kohtaan c):** Talvella radonpitoisuus on suurin, koska lämmin sisäilma nousee ja imee radonia maaperästä (savupiippuilmiö) ja ikkunat ovat kiinni.
 
@@ -423,13 +424,14 @@ $$
 \end{aligned}
 $$; c) $t = \dfrac{25\,\mu\text{Sv}}{10{,}61\,\mu\text{Sv/h}} = 2{,}357\,\text{h}$
 
-**Vastaus:** $2{,}4\,\text{h}$, kaksi merkitsevää numeroa kuten annosrajoitteessa $25\,\mu\text{Sv}$ ja seinän paksuudessa $10\,\text{cm}$. Kohdan b) annosnopeus on noin $11\,\mu\text{Sv/h}$.
+**Vastaus:** $2{,}3\,\text{h}$. Tarkka tulos $2{,}357\,\text{h}$ pyöristetään alaspäin, koska annosrajoite $25\,\mu\text{Sv}$ on enimmäisarvo: pyöristys ylös antaisi $2{,}4\,\text{h}$ ja annoksen $25{,}5\,\mu\text{Sv}$, joka ylittäisi rajan. Kohdan b) annosnopeus on noin $11\,\mu\text{Sv/h}$.
 
 **Mallivastaus kohtaan d):** Kaava olettaa, että betoniin osuneet fotonit joko absorboituvat tai pääsevät läpi samalla osuudella. Todellisuudessa osa gammasäteilystä siroaa seinässä ja ympäristössä, ja sironnut säteily voi nostaa annosnopeuden työpisteessä laskettua suuremmaksi. Myös lähteen pistemäisyys ja puoliintumispaksuuden lukeminen taulukosta ovat likimääräisiä. Siksi työaika kannattaa valita laskettua lyhyemmäksi, esimerkiksi puolet siitä, ja seurata annosta annosmittarilla.
 
 **Järkevyys:** Seinän takana $1{,}0\,\text{m}$:n etäisyydellä annosnopeus olisi $240 \cdot \left(\tfrac{1}{2}\right)^{2{,}5} = 42{,}4\,\mu\text{Sv/h}$, joka on taulukon arvojen $60{,}5$ ja $29{,}8\,\mu\text{Sv/h}$ välissä, kuten $10\,\text{cm}$ on paksuuksien $8{,}0\,\text{cm}$ ja $12{,}0\,\text{cm}$ välissä. Etäisyys $2{,}0\,\text{m}$ pienentää sen neljäsosaan eli $10{,}6\,\mu\text{Sv/h}$, ja $$
 \begin{aligned}
-2{,}4\,\text{h} \cdot 10{,}6\,\mu\text{Sv/h} &\approx 25\,\mu\text{Sv}
+H &= \dot{H}t = 2{,}3\,\text{h} \cdot 10{,}6\,\mu\text{Sv/h} \\
+&= 24{,}4\,\mu\text{Sv} \le 25\,\mu\text{Sv}
 \end{aligned}
 $$.
 

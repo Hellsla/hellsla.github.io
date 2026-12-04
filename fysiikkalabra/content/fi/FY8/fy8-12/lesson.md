@@ -54,11 +54,11 @@ Säteily on **ionisoivaa**, kun sen yksittäinen hiukkanen tai fotoni pystyy irr
 ```pysahdy
 Röntgenfotoni, jonka energia on $60\,\text{keV}$, luovuttaa kaiken energiansa vedelle, ja yhden molekyylin ionisointi vaatii $12{,}6\,\text{eV}$. Kuinka monta molekyyliä se voi enintään ionisoida?
 ---
-$n = \tfrac{6{,}0 \cdot 10^{4}\,\text{eV}}{12{,}6\,\text{eV}} = 4762$, ja enintään-arvo pyöristetään alas. Fotoni voi ionisoida enintään noin $4{,}7 \cdot 10^{3}$ molekyyliä. Näkyvän valon fotoni ($1{,}7\,\text{eV} - 3{,}3\,\text{eV}$) ei ionisoisi yhtäkään.
+$n = \tfrac{6{,}0 \cdot 10^{4}\,\text{eV}}{12{,}6\,\text{eV}} \approx 4761{,}9$. Molekyylejä on kokonaisluku, joten enintään-arvo pyöristetään alas: fotoni voi ionisoida enintään noin $4{,}7 \cdot 10^{3}$ molekyyliä. Näkyvän valon fotoni ($1{,}7\,\text{eV} - 3{,}3\,\text{eV}$) ei ionisoisi yhtäkään.
 ```
 
 ### Ionisaatio siirtää säteilyn energiaa aineeseen
-Ionisoiva hiukkanen ei yleensä menetä energiaansa kerralla, vaan se irrottaa matkallaan elektronin toisensa perään. Ilmassa yksi ionipari vie keskimäärin energian $W \approx 34\,\text{eV}$. Se on enemmän kuin molekyylien ionisaatioenergia, koska osa energiasta kuluu molekyylien virittämiseen ja irronneiden elektronien liike-energiaksi. Kun hiukkasen koko liike-energia $E$ siirtyy aineeseen, ioniparien määrä on
+Ionisoiva hiukkanen ei yleensä menetä energiaansa kerralla, vaan se irrottaa matkallaan elektronin toisensa perään. Ilmassa yksi ionipari vie keskimäärin energian $W \approx 34\,\text{eV}$. Se on enemmän kuin molekyylien ionisaatioenergia, koska osa energiasta kuluu molekyylien virittämiseen ja osa jää irronneiden elektronien liike-energiaksi. Siitä osa kuluu myöhemmin uusiin ionisaatioihin, mutta hitaimmat elektronit eivät enää pysty ionisoimaan, vaan niiden energia jää aineen sisäenergiaksi. Kun hiukkasen koko liike-energia $E$ siirtyy aineeseen, ioniparien määrä on
 ```latex
 n_\text{i} = \frac{E}{W}
 ```
@@ -127,7 +127,7 @@ Ihminen ei aisti ionisoivaa säteilyä, joten se havaitaan mittalaitteella. Tava
   <foreignObject x="300" y="301.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U \approx 500\,\text{V}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy8/dosimeter-chernobyl.webp" alt="Käsi pitää keltaista taskukokoista säteilymittaria polven päällä; kuva on otettu läheltä, ja tausta on sumea."><figcaption>Säteilymittari Tšernobylin alueella. Tällaisessa taskumittarissa on yleensä Geigerin ja Müllerin putki, joka laskee ionisoivia tapahtumia ja muuntaa niiden määrän annosnopeudeksi.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy8/dosimeter-chernobyl.webp" alt="Käsi pitää keltaista taskukokoista säteilymittaria polven päällä; kuva on otettu läheltä, ja tausta on sumea."><figcaption>Säteilymittari Tšernobylin alueella. Tällaisessa taskumittarissa on yleensä Geigerin ja Müllerin putki, joka laskee ionisoivia tapahtumia ja kalibroinnin avulla muuntaa niiden määrän annosnopeudeksi.</figcaption></figure>
 
 Jokainen ionisoiva tapahtuma laukaisee samanlaisen vyöryn, joten pulssi on yhtä suuri riippumatta säteilyn lajista ja energiasta. GM-mittari siis laskee tapahtumia mutta ei kerro, mitä säteilyä se havaitsee. Mittari laskee aina myös **taustasäteilyä**, jota tulee maaperästä, rakennusmateriaaleista, ilman radonista ja avaruudesta. Tausta mitataan erikseen ilman lähdettä ja vähennetään tuloksesta. Pulssimäärä vaihtelee satunnaisesti, joten vertailtavien mittausten on oltava riittävän pitkiä.
 
@@ -235,7 +235,7 @@ Puoliintumispaksuus riippuu aineen tiheydestä, koostumuksesta ja säteilyn ener
 | betoni | $39\,\text{mm}$ |
 | vesi | $81\,\text{mm}$ |
 
-Lähde: laskettu NIST XCOM -tietokannan vaimennuskertoimista kapealle säteelle, pyöristetty. Leveässä säteessä osa sironneista fotoneista osuu silti mittariin, joten todellinen suoja päästää läpi hieman enemmän kuin yhtälö antaa.
+Lähde: laskettu NIST XCOM -tietokannan vaimennuskertoimista kapealle säteelle, pyöristetty. Leveässä säteessä osa sironneista fotoneista osuu silti mittariin, joten todellinen suoja päästää läpi enemmän kuin yhtälö antaa; ero kasvaa, kun este on paksu ja säde leveä.
 
 Yhtälö koskee vain fotonisäteilyä. Alfa- ja beetahiukkaset menettävät energiaansa vähitellen jokaisessa ionisaatiossa, joten niillä on kantama: tietyn paksuuden jälkeen yksikään ei pääse läpi.
 
@@ -296,7 +296,7 @@ d = d_{1/2} \cdot \frac{\ln (I_0 : I)}{\ln 2}
 **Järkevyys.** Neljä puoliintumispaksuutta eli $22\,\text{mm}$ päästäisi läpi $\left(\tfrac{1}{2}\right)^{4} = 6{,}25\,\%$ ja viisi eli $27{,}5\,\text{mm}$ noin $3{,}1\,\%$. Tavoite $5{,}0\,\%$ on näiden välissä, ja niin on myös paksuus $24\,\text{mm}$.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että säteilytetty esine tai ruoka muuttuu itse radioaktiiviseksi. Tavanomaisessa steriloinnissa (esimerkiksi koboltti-60:n gammasäteily) ja lääketieteessä käytetty gamma-, röntgen- ja elektronisäteily kuitenkin vain ionisoi atomeja tai siirtää niille energiaa; sen energia ei riitä muuttamaan ytimiä, joten aine ei muutu radioaktiiviseksi. Esimerkiksi sairaalatarvikkeet steriloidaan gammasäteilyllä, ja ne ovat sen jälkeen yhtä turvallisia käsitellä kuin ennenkin. Ainetta voi tehdä radioaktiiviseksi lähinnä neutronisäteily, jonka neutronit sitoutuvat ytimiin (luku *Fissio, fuusio ja ydinvoima*). Haitallista on se, että radioaktiivista *ainetta* joutuu iholle tai elimistöön, ei se, että esine on ollut säteilyssä.
+Moni ajattelee, että säteilytetty esine tai ruoka muuttuu itse radioaktiiviseksi. Tavanomaisessa steriloinnissa (esimerkiksi koboltti-60:n gammasäteily) ja röntgenkuvauksessa käytetty gamma-, röntgen- tai elektronisäteily, jonka energia on alle noin $10\,\text{MeV}$, kuitenkin vain ionisoi atomeja tai siirtää niille energiaa; sen energia ei riitä muuttamaan ytimiä, joten aine ei muutu radioaktiiviseksi. Esimerkiksi sairaalatarvikkeet steriloidaan gammasäteilyllä, ja ne ovat sen jälkeen yhtä turvallisia käsitellä kuin ennenkin. Ainetta voi tehdä radioaktiiviseksi lähinnä neutronisäteily, jonka neutronit sitoutuvat ytimiin (luku *Fissio, fuusio ja ydinvoima*). Haitallista on se, että radioaktiivista *ainetta* joutuu iholle tai elimistöön, ei se, että esine on ollut säteilyssä.
 
 Toinen virhe on ajatella, että kaksi puoliintumispaksuutta pysäyttää kaiken gammasäteilyn. Toinen kerros vaimentaa puolet siitä säteilystä, joka *pääsi ensimmäisen läpi*, joten läpi pääsee neljäsosa.
 

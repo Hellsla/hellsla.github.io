@@ -35,9 +35,11 @@ a["fy1-3-L2-02"] = (mean(tape) - 1.000) * 1000                     # tape zero e
 a["fy1-3-L2-03"] = mean([12.4, 0.125 * 100, 123 / 10])             # 12,4 cm; 0,125 m = 12,5 cm; 123 mm = 12,3 cm; mean 12,4 cm
 a["fy1-3-L2-04"] = half([5.2, 5.6, 5.4, 5.3, 5.5]) / half([5.40, 5.43, 5.41, 5.42, 5.44])   # 0,2 cm / 0,02 cm = 10
 # Level 3: reasoning and combining ideas
-a["fy1-3-L3-01"] = -0.18 + 0.12                                    # reading = true − start delay + stop delay: error = −0,18 s + 0,12 s = −0,06 s
+_e1 = -0.18 + 0.12                                             # reading = true − start delay + stop delay: error = −0,18 s + 0,12 s = −0,06 s
+a["fy1-3-L3-01"] = _e1 / (3.44 - _e1) * 100                       # true time = 3,44 s + 0,06 s = 3,50 s; relative error = −0,06 s / 3,50 s = −1,714 % -> −1,7 %
 a["fy1-3-L3-02"] = 0.5 / 250 * 1000                                # one sheet: 0,5 mm / 250 = 0,002 mm = 2,0 µm
-a["fy1-3-L3-03"] = mean([8.04, 8.07, 8.05, 8.09, 8.05]) - 8.00    # systematic error = mean − true = 8,06 cm − 8,00 cm = 0,06 cm (a plausible calliper zero error)
+_r3 = [8.04, 8.07, 80.5 / 10, 0.0809 * 100, 8.05]              # 80,5 mm = 8,05 cm; 0,0809 m = 8,09 cm; half-range 0,025 cm < systematic error
+a["fy1-3-L3-03"] = mean(_r3) - 8.00                                # systematic error = mean − true = 8,06 cm − 8,00 cm = 0,06 cm (a plausible calliper zero error)
 # Exercise bank additions (teacher 2026-11-04): L1-06 is multiple choice (no number); L2-08 too
 w = [5.41, 5.47, 5.39, 5.44, 5.43]                                 # block width (cm): mean 5,428 cm, half-range 0,04 cm (one figure) -> mean to hundredths
 a["fy1-3-L1-07"] = round(mean(w), 2)                               # 27,14 cm / 5 = 5,428 cm -> 5,43 cm (± 0,04 cm)
@@ -51,7 +53,7 @@ cart = [2.41, 2.38, 2.44, 2.40, 2.43, 2.39, 2.42]                  # data of L3-
 a["fy1-3-L3-04"] = round(mean(cart), 2)                            # 2,41 s (with the outlier 19,84 s / 8 = 2,48 s)
 a["fy1-3-L3-05"] = round((2.74 - 2.60) - (0.05 + 0.05), 2)         # difference 0,14 g/cm³ − 0,10 g/cm³ = 0,04 g/cm³ (intervals 2,69…2,79 and 2,55…2,65 do not overlap)
 a["fy1-3-L1-09"] = round((mean([1.004, 1.012, 1.008, 1.014, 1.012]) - 0.998206) / 0.998206 * 100, 2)   # MAFY table: water 20 °C 0,998206 g/cm³; mean 1,010 -> deviation 1,18 %
-# FY1-A3 (work queue 19): CERN OPERA, s = 730 km, dt = 60 ns
+# FY1-A3 (work queue 19; level 3 since the audit of 2026-12-01, was L2-09): CERN OPERA, s = 730 km, dt = 60 ns
 _t = 730e3 / 2.998e8                              # t = s/c = 2,435e-3 s
-a["fy1-3-L2-09"] = 60e-9 / _t * 100               # dt/t = 2,46e-5 = 0,00246 % -> 0,0025 %; c·dt = 18 m
+a["fy1-3-L3-06"] = 60e-9 / _t * 100               # dt/t = 2,46e-5 = 0,00246 % -> 0,0025 %; c·dt = 18 m
 print(json.dumps(a))

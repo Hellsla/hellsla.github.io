@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Punainen, vihreä ja sininen LED kytketään rinnan samaan säädettävään jännitelähteeseen, ja jännitettä nostetaan hitaasti nollasta. LEDit eivät syty yhtä aikaa, vaikka niiden jännite on joka hetki sama.",
+      "text": "Punainen, vihreä ja sininen LED kytketään rinnan samaan säädettävään jännitelähteeseen, ja jännitettä nostetaan hitaasti nollasta. LEDit eivät syty yhtä aikaa, vaikka jännitelähteen jännite on kaikille sama (suojavastukset on jätetty pois kuvasta).",
       "question": "Mikä ratkaisee, millä jännitteellä LED syttyy, ja miten tästä voi mitata Planckin vakion?"
     },
     {
@@ -50,7 +50,7 @@
       "justify": true,
       "reveal": {
         "after": "koe-1",
-        "min": 3
+        "min": 5
       },
       "prompt": "Kuusi eri väristä LEDiä, punaisesta violettiin, kytketään vuorotellen samaan jännitteeseen $2{,}20\\,\\text{V}$. Miten LEDien läpi kulkevat virrat eroavat toisistaan?",
       "choices": [
@@ -110,7 +110,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: sama jännite, kuusi LEDiä",
-      "intro": "Testaa ennuste 1. Jännite on lukittu arvoon $2{,}20\\,\\text{V}$; vaihda vain LEDiä. Kirjaa virta jokaisella kuudella LEDillä, ainakin kolmella. Mitkä LEDit syttyvät, ja mikä on niiden järjestys?",
+      "intro": "Testaa ennuste 1. Jännite on lukittu arvoon $2{,}20\\,\\text{V}$; vaihda vain LEDiä. Kirjaa virta jokaisella kuudella LEDillä, ainakin viidellä. Mitkä LEDit syttyvät, ja mikä on niiden järjestys?",
       "initial": {
         "lambda": 630,
         "U": 2.2
@@ -143,7 +143,7 @@
           "label": "$I$ (mA)"
         }
       ],
-      "min": 3
+      "min": 5
     },
     {
       "id": "koe-2",
