@@ -207,7 +207,10 @@ JS = """() => {
     // the 1 px allowance in the page's own scale (K), like the overlap below; an enlarged drawing is also placed on whole
     // pixels again, which moved a label 0.09 px past K (FY4-sovella, 0.92 px at 1280 px, 1.27 px at 1920 px), so the
     // enlarged page gets a quarter pixel for that. Under 1600 px the allowance is 1 px as before.
-    const E = K > 1 ? K + 0.25 : 1;
+    // a figure drawn on a picture file has no padding (site.css `article svg:has(> image)`, teacher 2026-12-04: no white edge round the
+    // picture), so a label box that used to end in the 0.4 rem padding (the empty slack of a left-aligned label's box, 3 px of fy3-2
+    // carry-lift at 1280 px) now meets the figure's edge: it gets the 4 px that padding gave, still far under a clipped label
+    const E = (K > 1 ? K + 0.25 : 1) + (s.querySelector(':scope > image') ? 4 : 0);
     for (const x of T) if (x.b.left < r.left - E || x.b.right > r.right + E || x.b.top < r.top - E || x.b.bottom > r.bottom + E)
       out.push({at: W(s), what: 'svg-text', over: Math.round(Math.max(r.left - x.b.left, x.b.right - r.right, r.top - x.b.top, x.b.bottom - r.bottom)), text: `"${x.t}" leaves the figure`});
     for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) { const a = T[i].b, b = T[j].b;
