@@ -317,3 +317,4 @@ Kaikki päätökset ja tekstit T1–T4 hyväksytty. Alikohdat 47.0–47.7 suunni
 
 ## 48. Esitietokartta, pilotti FY4 (opettaja 2026-12-04, B 234–235; suunnitelma `docs/audits/2026-12-04-esitietokartta-suunnitelma.md`)
 P1–P10 ja tekstit T2, T4 hyväksytty. PR 1–2 jaettuja yksin, PR 3 pilotti FY4, PR 4–10 kurssit; kurssikohtaiset täyttö-PR:t saavat kulkea rinnakkain (P7 B). Kohta 25 alkaa, kun PR 3 on yhdistetty.
+Varattu: claude/48-esitietokartta-pr1 (PR 1, jaettu: needs.py, lukija, reviews.py, check_i18n.py, CI, ci_scope.py; luonnos-PR).
