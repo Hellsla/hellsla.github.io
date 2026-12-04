@@ -1304,7 +1304,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "From the equation of the line $T^2 \\approx 4.04\\,\\text{s}^2/\\text{m} \\cdot 1.50\\,\\text{m} \\approx 6.06\\,\\text{s}^2$, so $T \\approx 2.5\\,\\text{s}$."
+              "detail": "From the equation of the line $$\\begin{aligned} T^2 &\\approx 4.04\\,\\text{s}^2/\\text{m} \\cdot 1.50\\,\\text{m} \\\\ &\\approx 6.06\\,\\text{s}^2, \\end{aligned}$$\n\nso $T \\approx 2.5\\,\\text{s}$."
             },
             {
               "text": "States that the estimate is an extrapolation: $1.50\\,\\text{m}$ is about $1.9$ times the greatest measured length $0.80\\,\\text{m}$, so the result is a prediction of the model, not a measured value.",
@@ -1406,7 +1406,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$s = 15.0\\,\\text{m/s} \\cdot 2.0\\,\\text{s} + \\tfrac{1}{2} \\cdot 15.0\\,\\text{m/s} \\cdot 5.0\\,\\text{s} = 30.0\\,\\text{m} + 37.5\\,\\text{m} = 67.5\\,\\text{m}$"
+              "detail": "$$\\begin{aligned} s &= 15.0\\,\\text{m/s} \\cdot 2.0\\,\\text{s} \\\\ &\\quad + \\tfrac{1}{2} \\cdot 15.0\\,\\text{m/s} \\cdot 5.0\\,\\text{s} \\\\ &= 30.0\\,\\text{m} + 37.5\\,\\text{m} \\\\ &= 67.5\\,\\text{m} \\end{aligned}$$"
             },
             {
               "key": "units_precision",

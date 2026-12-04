@@ -1304,7 +1304,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Suoran yhtälöstä $T^2 \\approx 4{,}04\\,\\text{s}^2/\\text{m} \\cdot 1{,}50\\,\\text{m} \\approx 6{,}06\\,\\text{s}^2$, joten $T \\approx 2{,}5\\,\\text{s}$."
+       "detail": "Suoran yhtälöstä $$\\begin{aligned} T^2 &\\approx 4{,}04\\,\\text{s}^2/\\text{m} \\cdot 1{,}50\\,\\text{m} \\\\ &\\approx 6{,}06\\,\\text{s}^2, \\end{aligned}$$\n\njoten $T \\approx 2{,}5\\,\\text{s}$."
       },
       {
        "text": "Toteaa arvion ekstrapoloinniksi: $1{,}50\\,\\text{m}$ on noin $1{,}9$-kertainen suurimpaan mitattuun pituuteen $0{,}80\\,\\text{m}$ nähden, joten tulos on mallin ennuste eikä mitattu arvo.",
@@ -1406,7 +1406,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$s = 15{,}0\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} + \\tfrac{1}{2} \\cdot 15{,}0\\,\\text{m/s} \\cdot 5{,}0\\,\\text{s} = 30{,}0\\,\\text{m} + 37{,}5\\,\\text{m} = 67{,}5\\,\\text{m}$"
+       "detail": "$$\\begin{aligned} s &= 15{,}0\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} \\\\ &\\quad + \\tfrac{1}{2} \\cdot 15{,}0\\,\\text{m/s} \\cdot 5{,}0\\,\\text{s} \\\\ &= 30{,}0\\,\\text{m} + 37{,}5\\,\\text{m} \\\\ &= 67{,}5\\,\\text{m} \\end{aligned}$$"
       },
       {
        "key": "units_precision",

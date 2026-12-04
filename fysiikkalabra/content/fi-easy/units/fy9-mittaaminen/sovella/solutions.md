@@ -940,7 +940,9 @@ Vaaka-akselille tulee $L\ (\text{m})$ ja pystyakselille $T^2\ (\text{s}^2)$, tas
 ### c)
 **Kysytty:** jaksonaika pituudella $1{,}50\,\text{m}$, arvion luotettavuus ja mallin rajat
 **Periaate:** Mitattu alue on $0{,}20\ldots 0{,}80\,\text{m}$. Sen ulkopuolella suoran jatkaminen on ekstrapolointia, jonka luotettavuus riippuu siitä, pätevätkö mallin oletukset siellä.
-**Mallivastaus:** Suoran yhtälön mukaan $T^2 = 4{,}04\,\text{s}^2/\text{m} \cdot 1{,}50\,\text{m} - 0{,}003\,\text{s}^2 \approx 6{,}06\,\text{s}^2$, joten $T = \sqrt{6{,}06\,\text{s}^2} \approx 2{,}5\,\text{s}$.
+**Mallivastaus:** Suoran yhtälön mukaan $$\begin{aligned} T^2 &= 4{,}04\,\text{s}^2/\text{m} \cdot 1{,}50\,\text{m} \\ &\quad - 0{,}003\,\text{s}^2 \\ &\approx 6{,}06\,\text{s}^2, \end{aligned}$$
+
+joten $T = \sqrt{6{,}06\,\text{s}^2} \approx 2{,}5\,\text{s}$.
 
 Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1{,}9$-kertainen suurimpaan mitattuun pituuteen nähden, joten tulos on mallin ennuste. Se on kohtuullisen luotettava, koska ekstrapolointi on alle kaksinkertainen ja pisteet ovat hyvin suoralla. Malli pätee vain pienillä heilahduskulmilla, alle noin $10^\circ$, ja kun lanka on kevyt ja kuula pieni. Suurella heilahduskulmalla jaksonaika on pidempi kuin malli antaa, joten kulmakerroin kasvaa ja $g$ saadaan liian pieneksi.
 
@@ -981,7 +983,9 @@ Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1
 **Periaate:** Sovite pätee vain välillä, jolla sen oletus toteutuu. Jarrutuksen malli on tasainen hidastuvuus, ja se kuvaa autoa vain, kun auto liikkuu ja jarruttaa.
 **Mallivastaus:** Rivit $t = 0\ldots 2\,\text{s}$ ovat reaktioaikaa: nopeus on vakio, $54{,}0\,\text{km/h}$, joten jarrutus ei ole vielä alkanut. Rivit $t = 7$ ja $8\,\text{s}$ ovat pysähtyneen auton nopeus $0$. Olennainen havainto on, että nopeus muuttuu tasaisesti vain välillä $2\ldots 7\,\text{s}$, joten jarrutuksen suora sovitetaan riveihin $t = 2\ldots 6\,\text{s}$. Koko aineistoon ei soviteta yhtä suoraa.
 
-Jarrutuksen suora leikkaa nolla-akselin hetkellä $t \approx 7{,}0\,\text{s}$. Jatkettuna hetkeen $8\,\text{s}$ se antaisi nopeuden $15{,}0\,\text{m/s} - 2{,}99\,\text{m/s}^2 \cdot 6\,\text{s} \approx -2{,}9\,\text{m/s}$, eli auto peruuttaisi. Se on mallin ekstrapolointi pätevyysalueen ulkopuolelle: jarru pysäyttää auton, mutta ei käännä sitä takaisin.
+Jarrutuksen suora leikkaa nolla-akselin hetkellä $t \approx 7{,}0\,\text{s}$. Jatkettuna hetkeen $8\,\text{s}$ se antaisi nopeuden $$\begin{aligned} &15{,}0\,\text{m/s} \\ &\quad - 2{,}99\,\text{m/s}^2 \cdot 6\,\text{s} \\ &\approx -2{,}9\,\text{m/s}, \end{aligned}$$
+
+eli auto peruuttaisi. Se on mallin ekstrapolointi pätevyysalueen ulkopuolelle: jarru pysäyttää auton, mutta ei käännä sitä takaisin.
 
 ### Yleisiä virheitä
 - a-kohdassa nopeuksia ei muunneta yksikköön $\text{m/s}$ ennen jakamista, jolloin kiihtyvyys tulee yksikössä $\text{km/h}$ sekunnissa, tai kiihtyvyyden merkki unohtuu.

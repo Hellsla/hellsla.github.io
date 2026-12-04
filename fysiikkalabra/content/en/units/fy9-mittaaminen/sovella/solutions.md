@@ -940,7 +940,9 @@ The horizontal axis is $L\ (\text{m})$ and the vertical axis $T^2\ (\text{s}^2)$
 ### c)
 **Find:** the period at the length $1.50\,\text{m}$, the reliability of the estimate and the limits of the model
 **Principle:** The measured range is $0.20\ldots 0.80\,\text{m}$. Outside it, extending the line is extrapolation, whose reliability depends on whether the assumptions of the model hold there.
-**Model answer:** From the equation of the line $T^2 = 4.04\,\text{s}^2/\text{m} \cdot 1.50\,\text{m} - 0.003\,\text{s}^2 \approx 6.06\,\text{s}^2$, so $T = \sqrt{6.06\,\text{s}^2} \approx 2.5\,\text{s}$.
+**Model answer:** From the equation of the line $$\begin{aligned} T^2 &= 4.04\,\text{s}^2/\text{m} \cdot 1.50\,\text{m} \\ &\quad - 0.003\,\text{s}^2 \\ &\approx 6.06\,\text{s}^2, \end{aligned}$$
+
+so $T = \sqrt{6.06\,\text{s}^2} \approx 2.5\,\text{s}$.
 
 The estimate is an extrapolation: $1.50\,\text{m}$ is $\tfrac{1.50}{0.80} \approx 1.9$ times the greatest measured length, so the result is a prediction of the model. It is fairly reliable, because the extrapolation is less than double and the points lie well on a line. The model holds only for small amplitudes, below about $10^\circ$, with a light string and a small bob. At a large amplitude the period is longer than the model gives, so the slope grows and $g$ comes out too small.
 
@@ -981,7 +983,9 @@ The estimate is an extrapolation: $1.50\,\text{m}$ is $\tfrac{1.50}{0.80} \appro
 **Principle:** A fit holds only over the interval in which its assumption is true. The model of the braking is a steady deceleration, and it describes the car only while it moves and brakes.
 **Model answer:** The rows $t = 0\ldots 2\,\text{s}$ are the reaction time: the speed is constant, $54.0\,\text{km/h}$, so the braking has not started yet. The rows $t = 7$ and $8\,\text{s}$ are the speed $0$ of a stopped car. The essential observation is that the speed changes steadily only over $2\ldots 7\,\text{s}$, so the line of the braking is fitted to the rows $t = 2\ldots 6\,\text{s}$. One line is not fitted to the whole data set.
 
-The line of the braking reaches zero at $t \approx 7.0\,\text{s}$. Extended to $8\,\text{s}$ it would give the speed $15.0\,\text{m/s} - 2.99\,\text{m/s}^2 \cdot 6\,\text{s} \approx -2.9\,\text{m/s}$, that is the car would reverse. This is an extrapolation of the model outside its range of validity: a brake stops the car but does not turn it back.
+The line of the braking reaches zero at $t \approx 7.0\,\text{s}$. Extended to $8\,\text{s}$ it would give the speed $$\begin{aligned} &15.0\,\text{m/s} \\ &\quad - 2.99\,\text{m/s}^2 \cdot 6\,\text{s} \\ &\approx -2.9\,\text{m/s}, \end{aligned}$$
+
+that is the car would reverse. This is an extrapolation of the model outside its range of validity: a brake stops the car but does not turn it back.
 
 ### Yleisiä virheitä
 - In part a the speeds are not converted to $\text{m/s}$ before dividing, so the acceleration comes out in $\text{km/h}$ per second, or the sign of the acceleration is forgotten.
