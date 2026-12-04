@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 74db1531ca3d16e8
+CONTENT-HASH: aa8a202468d79f74
 
-Delta review, round 2 (work queue 11c): the hint corrections since df89c4b3 in `sovella/tasks.json` (s1 a, s1 d, s2 c, s2 d, s3 a, s4 b, s5 c), checked against rubric, answers, `sovella/solutions.md` and the fi hints.
+Full review, round 2 (work queue 44.3 a): en unit with the skill path (Taitopolku), the recognition chart with pictures, three new inquiry tasks, teacher.md at 90 min and the new Sovella tasks s9 and s10; s1–s8 recomputed again.
 
 ## Blocking
-None. Round 1 blocking item 1 (s1 d, hint 2) is fixed: the hint now uses $\tau_\text{start}$ and $\tau_\text{stop}$, the symbols of the en rubric criteria and the model solution ($t_\text{meas} = t_\text{true} + \tau_\text{stop} - \tau_\text{start}$). The question of which delay adds and which subtracts leaves the sign for the student.
-
-## Polish
 None.
 
+## Polish
+1. s9 a (solution table and criterion 1): $t_{10} = 9.0\,\text{s}$ has two significant figures, so $T = 0.90\,\text{s}$ and $T^2 = 0.81\,\text{s}^2$, not $0.900$ and $0.810$. This does not change the answer.
+2. s10 a, reasonableness (solution and rubric): $3\,\text{m/s}^2$ is moderate braking. Emergency braking on a dry road is about $7$–$9\,\text{m/s}^2$, and the driver here "notices an obstacle". "Moderate braking, clearly below $g$" would be safer.
+3. Recognition chart, "uncertainty of the slope" picture: the gentlest line $k_2$ passes well below the last point. Extreme lines should still pass through every point's error bar. It is a pictogram, not stated to scale.
+
 ## Checked
-- s1 a, hint 2: wording only; $v = s/t$ with the mean time, as in the solution (7.294 m/s, not stated).
-- s2 c, hint 3: "by calculating the ratio" (783 kg/m³, ratio 0.78), not stated.
-- s2 d, hint 2: "how many sheets share the uncertainty of the ruler reading" is correct: Δd = Δh/N, so the relative uncertainty is the stack's, N times smaller than for one sheet.
-- s3 a, hint 2: guiding question on the extension of the line and the axes; agrees with the rubric (horizontal axis to zero, marked vertical start, points fill the graph).
-- s4 b, hint 2: "ratio $k$" and $m_\text{weight}$ match the solution; k = 1.0207, 765 g → 749.5 g, not stated. Round 1 polish 1 fixed.
-- s5 c, hint 2: symbol $c$ removed, factor $1.00\,\text{m}/L$ correct. Round 1 polish 2 fixed.
-- Same physics as fi; LaTeX and decimal points correct. Content hash the same at the start and the end.
+- One independent script (numpy fits, my own formulas) against answers.py: s1–s10 and the inquiry numbers all agree. s9: $k = 4.039\,\text{s}^2/\text{m}$, $b = -0.0027\,\text{s}^2$, $g = 9.78\,\text{m/s}^2$ (read points $0.805$ and $3.228\,\text{s}^2$ give $9.78$), $T(1.50\,\text{m}) = 2.46\,\text{s} \to 2.5\,\text{s}$. s10: $a = -2.99\,\text{m/s}^2$ (least squares over rows 2–6 s gives the same), trapezium area $67.5\,\text{m}$ equals the rectangle plus the triangle, the stop at $7.02\,\text{s}$, $v(8\,\text{s}) = -2.9\,\text{m/s}$. `practice.py check`: OK, 140 points.
+- s9 physics: linearising to $T^2 = (4\pi^2/g)L$, the small-amplitude condition stated, and the direction "large amplitude → longer $T$ → larger slope → $g$ too small" is correct. s10: the reaction-time rows, the range of validity and the negative-speed extrapolation are correct. The rubric points match the part points.
+- Skill path worked example: the table fits $s = 0.25t^2$. The tangent at $2.0\,\text{s}$ through $(1.0;\,0.00)$ and $(3.0;\,2.00)$ gives $1.0\,\text{m/s}$, which is correct, and the check by the average over $1.5$–$2.5\,\text{s}$ is also correct. The area $\tfrac12 \cdot 3.0 \cdot 1.5 = 2.25\,\text{m}$ equals $s(3.0\,\text{s})$. Both figures are to scale (I checked their pixel coordinates). The Pysähdy answer $6.0\,\text{J}$ is correct.
+- Inquiry: tangent $1.5\,\text{m/s}$; the mistakes 150 (cm/s) and 124.3/1.243 ($870/7.0$) and their feedback are correct. Spring work $0.48\,\text{J}$ (½k·Δx² check, $k = 75\,\text{N/m}$); the distractors 0.54 (triangle 0–12 cm) and 0.72 ($9.0\,\text{N} \cdot 0.080\,\text{m}$) are correct. Exam answer: $36\,\text{m}$, $2.0\,\text{m/s}^2$.
+- Scope: earlier-course content, which fits FY9 review.
+- The content hash was the same at the start and the end.
