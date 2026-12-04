@@ -759,3 +759,14 @@ Koordinaattori kysyi, generoidaanko #1084:n nidontatiedostot (A4-nidontaarkki-PD
 
 Opettajan vastaus sanatarkasti: "Ehdotuksen mukaan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 227, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 17.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kertoi chatissa, että #1079:n (44.3 a, fy9-mittaaminen) `check_i18n` löysi en-yksikössä (rivi 630, Substitution) kaavan `1.0\,\text{m/s}`, joka erosi fi:n ja fi-easy:n muodosta `1,0\,\dfrac{\text{m}}{\text{s}}`. Tekijä asetti en:n täsmälleen fi:n muotoon (ei sanamuutosta) ja ajoi vain en:n kolme katselmointia (seitsemäs kierros, kaikki PASS; en-hash a7223b85e5df2a79; head f9a51c883f). B 219 kattoi vain kuudennen kierroksen.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 228 | #1079 (head f9a51c883f) | fy9-mittaaminen en, katselmoinnin 7. kierros | Seitsemäs katselmointikierros vain en:lle ja en-kaavan asettaminen fi:n muotoon (`1.0\,\dfrac{\text{m}}{\text{s}}`). Ei sanamuutosta. |
+
+Opettajan vastaus sanatarkasti: "A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 228, docs/hyvaksynnat.md`.

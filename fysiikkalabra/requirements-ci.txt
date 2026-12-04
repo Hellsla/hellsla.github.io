@@ -7,3 +7,5 @@ markdown
 numpy
 Pillow
 playwright==1.65.0
+pypdf          # the stapling sheets of the booklets are imposed in the build (scripts/booklet_parts.py, work queue 16b, B 227)
+reportlab      # the booklet imposition test draws its pages (scripts/test_booklet_imposition.py)

@@ -3312,13 +3312,15 @@
     "link": "Simulations: the chapters that have a simulation"
   },
   "booklets": {
-    "lead": "Printable A5 booklets: the theory and worked examples of each course in one book. Tasks, simulations and model solutions are online: every chapter starts with a QR code to its page.",
-    "download": "Download PDF",
-    "meta": "{{pages}} pages · {{size}}",
+    "lead": "Printable A5 booklets: the theory and worked examples of each course in parts, so that the printer can fold and staple them. Tasks, simulations and model solutions are online: every chapter starts with a QR code to its page.",
+    "part": "Part {{k}}/{{n}} · chapters {{a}}–{{b}}",
+    "part_meta": "{{pages}} pages · {{sheets}} sheets · {{size}}",
+    "download_a5": "Download A5 pages (PDF)",
+    "download_a4": "Download stapling sheets (PDF)",
     "none": "No booklets yet.",
     "print_h": "How to print",
-    "print_1": "Print as a booklet: paper A4, page size A5, double-sided. The printer orders the pages so that the folded sheets make a booklet.",
-    "print_2": "Without a booklet mode, print two pages per sheet double-sided, cut the sheets in half and bind the left edge. The figures are in colour: velocity, acceleration and force are told apart by colour."
+    "print_1": "Print the stapling file on A4 paper, double-sided, flipped on the short edge. In the driver choose only fold and staple, not booklet.",
+    "print_2": "Without stapling: print the A5 pages as a booklet, or two pages to a sheet, then fold and staple by hand. The figures are in colour: velocity, acceleration and force are told apart by colour."
   },
   "teacher": {
     "title": "Tools",
