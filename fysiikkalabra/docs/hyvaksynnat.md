@@ -731,3 +731,20 @@ Koordinaattori kertoi chatissa, että #1079:n (44.3 a, fy9-mittaaminen) layout-k
 
 Opettajan vastaus sanatarkasti: "#1079 kyllä".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 219, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 15.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa #1084:n (vihkot osiin satulanidontaa varten, head e35e476107) kuvat (osan kansi, sisäkansi eli sisällys, uloin ja sisin nidontaarkki, Vihkot-sivu leveänä ja puhelimella) ja kysyi: hyväksytäänkö alla olevat uudet tekstit (fi, en ja fi-easy), ja pidetäänkö nidonta-PDF:t gitissä (suositus: ei, vaan generoidaan buildissa). Tekstit (fi; en ja fi-easy sisällöltään samat, fi-easy yksinkertaistettu A1:n mukaan):
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 220 | #1084 | kansi | "FY3, osa 2/4" / "FY3, part 2/4" |
+| 221 | #1084 | sisällyksen osaotsikko ja Vihkot-sivun osarivi | "Osa 2/4 · luvut 5–9" / "Part 2/4 · chapters 5–9"; Vihkot-sivulla "Osa {k}/{n} · luvut {a}–{b}" |
+| 222 | #1084 | Vihkot-sivun osan tiedot | "{pages} sivua · {sheets} arkkia · {size}" / "{pages} pages · {sheets} sheets · {size}" |
+| 223 | #1084 | painikkeet | "Lataa A5-sivut (PDF)", "Lataa nidontaarkit (PDF)" / "Download A5 pages (PDF)", "Download stapling sheets (PDF)" |
+| 224 | #1084 | booklets.lead (korvaa) | "Tulostettavat A5-vihkot: kunkin opintojakson teoria ja esimerkit osiin jaettuina, jotta tulostin voi taittaa ja nitoa ne. Tehtävät, simulaatiot ja malliratkaisut ovat verkossa: jokaisen luvun alussa on QR-koodi lukuun." / "Printable A5 booklets: the theory and worked examples of each course in parts, so that the printer can fold and staple them. Tasks, simulations and model solutions are online: every chapter starts with a QR code to its page." |
+| 225 | #1084 | print_1 (korvaa) | "Tulosta nidontatiedosto: paperi A4 (lokero 1, pitkä reuna edellä), kaksipuolinen, kääntö lyhyen reunan ympäri. Valitse ajurista vain taitto ja nidonta, älä vihkotoimintoa." / "Print the stapling file on A4 paper, double-sided, flipped on the short edge. In the driver choose only fold and staple, not booklet." |
+| 226 | #1084 | print_2 (korvaa) | "Ilman nidontaa: tulosta A5-sivut vihkotulostuksena tai kaksi sivua arkille, taita ja nido käsin. Kuvat ovat värillisiä: nopeus, kiihtyvyys ja voima erottuvat väreistä." / "Without stapling: print the A5 pages as a booklet, or two pages to a sheet, then fold and staple by hand. The figures are in colour: velocity, acceleration and force are told apart by colour." |
+
+Opettajan vastaus sanatarkasti: "#1084 kyllä". Tulkinta: hyväksyy tekstit 220–226 ja kuvat. Vastaus ei sano erikseen, pidetäänkö nidonta-PDF:t gitissä; sitä ei ole hyväksytty tässä, ja koordinaattori kysyy sen erikseen.
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 220–226, docs/hyvaksynnat.md`.
