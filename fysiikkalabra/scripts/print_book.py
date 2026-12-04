@@ -62,7 +62,12 @@ a[href*="kasitetakomo"],a[href*="takomo"],#credits,.unit-credits{display:none!im
 main{word-spacing:.1em!important}
 /* a "Pysähdy ja mieti" answer is printed upside down in its place (teacher 2026-12-04, B 210), so it is not read at once;
    the label "Vastaus" stays upright. The other answers, solutions and hints are left out of the book altogether. */
-.stop-think-a>p{transform:rotate(180deg)!important;text-align:right!important}
+.st-flip{transform:rotate(180deg)!important;text-align:right!important}
+/* a formula card inside a coloured box (Pysähdy ja mieti, example, goals, misconception, notice, concept card) has no white
+   card, border or shadow of its own in print (teacher 2026-12-04: "no reason for the white background"); a table keeps its white */
+.stop-think .eq-chain,.example .eq-chain,.worked .eq-chain,.intro-aside .eq-chain,details.opt .eq-chain,.notice .eq-chain,.kc .eq-chain,
+.stop-think .katex-display,.example .katex-display,.intro-aside .katex-display,details.opt .katex-display,.notice .katex-display
+{background:transparent!important;border:0!important;box-shadow:none!important}
 /* a concept-card term is a bold word of the sentence that kortit.js wraps in a button: the word stays, the button look goes */
 main button.kc-term-btn,main .kc-term-btn{display:inline!important;border:0!important;background:none!important;padding:0!important;margin:0!important;font:inherit!important;color:inherit!important;text-decoration:none!important;box-shadow:none!important}
 /* the photo credits list at the end of a chapter is left out: every photo's caption names its author and licence */
@@ -112,6 +117,12 @@ def render_chapter(page, f, url, label):
     title = page.evaluate("() => { const h = document.querySelector('main h1'); if (!h) return document.title; "
                           "const c = h.cloneNode(true); c.querySelectorAll('.katex-mathml').forEach((m) => m.remove()); "
                           "return c.innerHTML.trim(); }")
+    # the whole content of a "Pysähdy ja mieti" answer (paragraphs, formulas, lists) is one block turned 180 degrees (teacher
+    # 2026-12-04, B 210); the summary "Vastaus" stays upright
+    page.evaluate("""() => { for (const d of document.querySelectorAll('.stop-think-a')) {
+      const w = document.createElement('div'); w.className = 'st-flip';
+      for (const c of [...d.childNodes]) if (!(c.nodeType === 1 && c.tagName === 'SUMMARY')) w.appendChild(c);
+      d.appendChild(w); } }""")
     page.add_style_tag(content=BOOK_CSS)
     box = (f'<div class="book-qr">{qr_svg(url)}<p>{html.escape(label)}:<br>'
            f'<span class="u">{html.escape(url.replace("https://", ""))}</span></p></div>')
@@ -157,7 +168,7 @@ def render_chapter(page, f, url, label):
 FONTS = SITE / "vendor/fonts"
 BRAND = SITE / "brand"
 SITE_HOME = "https://ruukkilab.fi/"
-# the covers in the site's colours, kept light for a school printer (teacher 2026-11-07): cream paper with the
+# the covers in the site's colours, kept light for a school printer (teacher 2026-11-07): white paper (teacher 2026-12-04: no cream, the printer's unprinted edge must not show) with the
 # Ruukkilabra wordmark (its subtitle is part of the logo), the course in forest green over a thin green and copper
 # rule, the school's logo in black; the back cover has the site's address with a QR code. Covers have no margins.
 FRONT_CSS = """
@@ -165,7 +176,7 @@ FRONT_CSS = """
 @font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;src:url(%(jakarta)s) format("woff2")}
 @page{size:A5;margin:16mm 15mm}@page cover{margin:0}
 html,body{margin:0}body{font-family:"Plus Jakarta Sans",Arial,sans-serif;color:#14171e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.cover{page:cover;box-sizing:border-box;width:148mm;height:209.5mm;display:flex;flex-direction:column;background:#f7f3ec;
+.cover{page:cover;box-sizing:border-box;width:148mm;height:209.5mm;display:flex;flex-direction:column;background:#fff;
   padding:22mm 16mm 16mm;overflow:hidden}
 .logo{display:block;width:92mm;height:auto}
 .rule{height:1.6mm;margin:30mm 0 9mm;background:linear-gradient(to right,#1a4b2e 0 72%%,#d76a10 72%% 100%%);width:40mm}
