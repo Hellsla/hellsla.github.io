@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3d201d15eeee0bda
-SCOPE: delta numbers from f84ec544751b6b2e base d2a2c56
+CONTENT-HASH: 6208a74f43bed2d5
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] none from the diff.
+(none)
 
 ## Checked
-Delta (Kaava step of solutions.md re-set as aligned rows). Opened open-exercises captures at 1280 px (column ~664 px): the aligned Formula blocks, one equation per row, = signs in one column, fractions and subscripts legible, no clipping, no overlap with Substitution/Conversions blocks. Only the 1280 px captures exist for open solutions; the rows are short (widest ~270 px), so a 360 px phone should hold them. Opened fy8-9 L2-3 (9-13: m, N, m0 rows aligned) and L3-4 (iodine/caesium share p: aligned, trailing comma set correctly).
+- Delta: one number in solutions.md Answer line of the core exercise with the half-life estimate from two points: "±8 %" became "±9 %". The line is plain inline LaTeX, $\pm 9\,\%$ set correctly; layout-neutral. It is arithmetically consistent with the sentence (13 % / 1.49 ≈ 8.7 ≈ 9 %).
+- Opened open-exercises-1280-2 (level 1, task 9-3) and open-exercises-L2-1280-6 (task 9-16) at 1280 px: aligned Formula/Substitution blocks, thin-space units, decimals and layout intact.
+- The core card holding the changed solution is not in the open-state captures, so the changed sentence was judged from source.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

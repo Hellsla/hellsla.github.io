@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3d201d15eeee0bda
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 9136b7411732c7ca base 64d4935
+CONTENT-HASH: 6208a74f43bed2d5
 
 ## Blocking
 (none)
@@ -9,8 +8,7 @@ SCOPE: delta md-paragraphs,numbers,reflow,typography from 9136b7411732c7ca base 
 (none)
 
 ## Checked
-- Delta: the Kaava step of the solutions now runs basic law, then derived formula, then symbolic simplification, and the substitution uses the last symbolic form, as CLAUDE.md "Start from the basic principle and derive" asks.
-- Each chain ends in the same formula as before the change, so the substitution rows, answers and tolerances still follow from it.
-- Each Kaava step is a short aligned chain (one relation per step), a student who could not solve the task can follow it.
-- Paragraph splitting in Principle, Reading the graph and Model answer keeps one idea per paragraph and drops no reason or step.
-- Level mix, task wording and figures are untouched by the change.
+- Delta, solutions.md L2 pulse-count answer: the stated accuracy changes from plus or minus 8 % to plus or minus 9 %.
+- The arithmetic now agrees with the chain in the same sentence: 8.5/64 = 13.3 %, divided by ln 4.42 = 1.4865, gives 8.9 %, which rounds to 9 %. The old 8 % did not follow from the stated steps.
+- The change touches no task, data, figure, answer value or tolerance, so the level mix and the earlier passed checks stand.
+- The solution layout is unchanged, so the earlier phone captures still apply.
