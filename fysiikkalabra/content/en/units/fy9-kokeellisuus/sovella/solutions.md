@@ -564,3 +564,189 @@ Another weakness is that there is only one reading at each current. The measurem
 ### Hyväksytään myös
 - In part a a slope of $2.4\text{–}2.5\,\text{mT/A}$ and a turn density of $1.9 \cdot 10^3\text{–}2.0 \cdot 10^3\,\text{1/m}$.
 - In part b $4.8\text{–}5.0\,\text{A}$, when the slope has been read from other points of the line.
+
+## fy9-kokeellisuus-s9
+
+### a)
+**Find:** the circuit diagram of the measurement
+**Graph:** The circuit symbols are the standard ones: in the battery the long thin line is the plus terminal and the short thick line the minus terminal, the meters are circles and the variable resistor has a slanted arrow. The ammeter measures current, so it is connected in series with the battery and the variable resistor. The voltmeter measures voltage, so it is connected in parallel with the variable resistor (chapter *Measurements in an electric circuit*).
+
+<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 300" role="img" aria-label="Circuit diagram of the measurement. A rectangular loop has on the left a battery standing upright with the plus terminal at the top, at the top an ammeter, that is, a circle with A, and on the right a variable resistor, that is, a rectangle with a slanted arrow through it. The voltmeter, a circle with V, is on a wire of its own in parallel with the variable resistor: its leads join the top wire to the right of the ammeter and the bottom wire. So the ammeter is in series between the battery and the variable resistor, and it is not between the voltmeter and the battery." style="max-width:100%;font-size:24px">
+  <polyline points="160,80 470,80 470,270 160,270 160,80" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
+  <polyline points="380,80 380,270" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
+  <circle cx="380" cy="80" r="6" fill="#1f2933"/>
+  <circle cx="380" cy="270" r="6" fill="#1f2933"/>
+  <rect x="130" y="162" width="60" height="16" fill="#ffffff"/>
+  <line x1="136" y1="164" x2="184" y2="164" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="149" y1="176" x2="171" y2="176" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <circle cx="260" cy="80" r="21" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="245" y="65.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
+  <circle cx="380" cy="175" r="21" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="365" y="160.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{V}$</div></foreignObject>
+  <rect x="460" y="150" width="20" height="50" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="446" y1="214" x2="488" y2="147.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M494,138 L492,151 L483,145.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="105" y="135.5" width="22" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="105" y="175.5" width="22" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="30" y="217.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{battery}$</div></foreignObject>
+  <foreignObject x="357" y="227.5" width="210" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{variable resistor}$</div></foreignObject>
+</svg>
+
+**Model answer:** The loop has the battery, the ammeter and the variable resistor in series. The leads of the voltmeter join on both sides of the variable resistor, so the voltmeter is in parallel with it. The ammeter is between the battery and the junction of the voltmeter.
+
+### b)
+**Given:** the $(I, U)$ table; the model $U = E - R I$; the first row $(0.10\,\text{A};\ 4.29\,\text{V})$ and the last row $(0.50\,\text{A};\ 3.37\,\text{V})$
+**Find:** the source voltage $E$ and the resistance $R$ that reduces the voltage
+**Principle:** The model $U = E - R I$ is the equation of a straight line: when $U$ is plotted as a function of the current $I$, the slope is $-R$ and the value of the line at zero current is $E$. The slope is read from two rows far apart (chapter *Electromotive force and internal resistance*).
+**Formula:** $R = -\dfrac{\Delta U}{\Delta I}$ and $E = U + R I$
+**Conversions:** None needed: the quantities are already in volts and amperes.
+**Substitution:** $$
+\begin{aligned}
+R &= -\dfrac{3.37\,\text{V} - 4.29\,\text{V}}{0.50\,\text{A} - 0.10\,\text{A}} \\
+&= 2.30\,\Omega
+\end{aligned}
+$$ $$
+\begin{aligned}
+E &= 4.29\,\text{V} + 2.30\,\Omega \cdot 0.10\,\text{A} \\
+&= 4.52\,\text{V}
+\end{aligned}
+$$
+**Answer:** $R \approx 2.30\,\Omega$ and $E \approx 4.52\,\text{V}$. Three significant figures, because the readings have three.
+**Reasonableness:** $E$ agrees with the marking $4.5\,\text{V}$ of the battery. The last row gives the same: $E = 3.37\,\text{V} + 2.30\,\Omega \cdot 0.50\,\text{A} = 4.52\,\text{V}$.
+
+### c)
+**Given:** $R = 2.30\,\Omega$, the resistance of the ammeter $R_\text{A} = 0.50\,\Omega$
+**Find:** the internal resistance $R_\text{s}$ of the battery and the error of the result of part b as a percentage
+**Principle:** The ammeter is between the battery and the junction of the voltmeter, so the voltage drops across both the internal resistance of the battery and the ammeter: $U = E - (R_\text{s} + R_\text{A}) I$. The slope of the line is therefore $-(R_\text{s} + R_\text{A})$, and $R = R_\text{s} + R_\text{A}$ (chapter *Electromotive force and internal resistance*). The error is systematic.
+**Formula:** $R_\text{s} = R - R_\text{A}$ and the error $\dfrac{R - R_\text{s}}{R_\text{s}} \cdot 100\,\% = \dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\%$
+**Conversions:** None needed: all quantities are in ohms.
+**Substitution:** $$
+\begin{aligned}
+R_\text{s} &= 2.30\,\Omega - 0.50\,\Omega \\
+&= 1.80\,\Omega
+\end{aligned}
+$$ $$
+\begin{aligned}
+\dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\% &= \dfrac{0.50\,\Omega}{1.80\,\Omega} \cdot 100\,\% \\
+&\approx 27.8\,\%
+\end{aligned}
+$$
+**Answer:** The internal resistance of the battery is $1.80\,\Omega$ and the result of part b is about $28\,\%$ too large. The difference has two decimals, because the resistance of the ammeter is known to $0.01\,\Omega$.
+**Reasonableness:** The share of the ammeter in the result of part b is $\tfrac{0.50}{2.30} \approx 22\,\%$, and it is significant because the internal resistance of the battery is as small as that of the meter. The resistance $1.8\,\Omega$ of an old battery is larger than that of a new one, which fits.
+
+### d)
+**Find:** whether repeating is enough, the change in the connection and how it shows in the data
+**Principle:** Repeating damps a random error, but a systematic error is in the same direction in every measurement and stays in the mean. A systematic error is removed by changing the method (chapter *Measuring and the reliability of a measurement*).
+**Model answer:** Repeating is not enough. The $0.50\,\Omega$ of the ammeter reduces the voltmeter reading by the same amount every time, so the error is still in the mean of five measurements. It is a systematic error.
+
+The voltmeter is connected directly across the terminals of the battery, so it measures only the terminal voltage. The ammeter stays in series with the variable resistor and still measures the whole current.
+
+The improvement would show in the data. At $0.50\,\text{A}$ the voltage drop in the battery itself is $R_\text{s} I = 1.80\,\Omega \cdot 0.50\,\text{A} = 0.90\,\text{V}$ and the voltage would be $3.62\,\text{V}$, not $3.37\,\text{V}$. The slope of the line would be $-1.80\,\Omega$, not $-2.30\,\Omega$, but the source voltage $4.52\,\text{V}$ would not change. The result $R_\text{s} = 2.30\,\Omega$ was about $28\,\%$ too large, whereas the source voltage was reliable.
+
+### Yleisiä virheitä
+- In part a the voltmeter is drawn in series or the ammeter in parallel, or the circuit is left open.
+- In part b the sign of the slope is forgotten and $R$ comes out negative, or $E$ is read from the first voltage without taking the current into account.
+- In part c the resistance of the ammeter is added instead of subtracted ($2.80\,\Omega$), or the error is calculated relative to the result of part b ($22\,\%$) and not to the correct value.
+- In part d it is claimed that repeating removes the error, or the error is named random.
+
+### Hyväksytään myös
+- In part b $R$ between $2.2\text{–}2.4\,\Omega$, when the slope is calculated from other rows or from a fit, and $E$ between $4.50\text{–}4.54\,\text{V}$.
+- In part c the error $22\,\%$, if the justification is that the share of the ammeter in the result of part b is $22\,\%$, when this is stated clearly.
+
+## fy9-kokeellisuus-s10
+
+### a)
+**Given:** $\alpha_1 = 22^\circ \ldots 72^\circ$ and $\alpha_2 = 15^\circ \ldots 41^\circ$; the model $n = \dfrac{\sin\alpha_1}{\sin\alpha_2}$
+**Find:** the refractive index $n$
+**Principle:** The law of refraction $\sin\alpha_1 = n \sin\alpha_2$ is the equation of a straight line: when $\sin\alpha_1$ is plotted as a function of $\sin\alpha_2$, the slope is $n$. The slope is calculated from two rows far apart (chapter *Reflection and refraction of light*).
+**Formula:** $n = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)} = \dfrac{\sin\alpha_{1,6} - \sin\alpha_{1,1}}{\sin\alpha_{2,6} - \sin\alpha_{2,1}}$
+**Conversions:** None needed: the angles are in degrees and the calculator uses degrees.
+**Substitution:** $$
+\begin{aligned}
+n &= \dfrac{\sin 72^\circ - \sin 22^\circ}{\sin 41^\circ - \sin 15^\circ} \\
+&= \dfrac{0.951 - 0.375}{0.656 - 0.259} \\
+&= \dfrac{0.576}{0.397} \\
+&\approx 1.45
+\end{aligned}
+$$
+**Answer:** $n \approx 1.45$. The angles were read in whole degrees, so the result is accurate to about three significant figures.
+**Reasonableness:** The refractive index is greater than $1$, because light travels more slowly in the block than in air, and about $1.5$ is a usual value for plastic.
+
+### b)
+**Find:** a ray diagram with the angle of incidence $50^\circ$ and the angle of refraction $\alpha_2$
+**Graph:** First the surface and its normal, dashed, at the point where the ray hits are drawn. The incident ray is drawn from the air at the angle $50^\circ$ to the normal. Light travels more slowly in the block than in air, so the ray bends towards the normal. The angle of refraction comes from the law of refraction: $$
+\begin{aligned}
+\sin\alpha_2 &= \dfrac{\sin\alpha_1}{n} \\
+&= \dfrac{\sin 50^\circ}{1.49} \\
+&= 0.514
+\end{aligned}
+$$ So $\alpha_2 = \sin^{-1}(0.514) \approx 30.9^\circ$.
+
+
+<svg data-fig="fy9ko-s10-kuvio" viewBox="0 0 600 350" role="img" aria-label="Ray diagram: a light ray arrives from air into an acrylic block. The surface of the block is a horizontal line and the block is below it. The normal of the surface is a vertical dashed line at the point where the ray hits. The incident ray arrives from the upper left and makes the angle alpha one, 50 degrees, with the normal. The refracted ray continues in the block to the lower right and makes the smaller angle alpha two, about 31 degrees, with the normal. Both angles are measured from the normal and not from the surface, and the rays have arrows in the direction of travel. Air is above the surface and acrylic below it." style="max-width:100%;font-size:24px">
+  <rect x="60" y="170" width="480" height="170" fill="#eef5f9" stroke="none" stroke-width="0"/>
+  <line x1="60" y1="170" x2="540" y2="170" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="300" y1="30" x2="300" y2="340" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 6"/>
+  <path d="M300,90 A80,80 0 0 1 238.5,118.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M300,240 A70,70 0 0 0 336,230" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="185" y1="73.5" x2="285" y2="157" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M298,168 L279,162.5 L289.5,150 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="300" y1="170" x2="368.5" y2="284" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M377,298.5 L361,287.5 L375,279 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="221.5" y="47.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\alpha_1$</div></foreignObject>
+  <foreignObject x="323.5" y="275.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\alpha_2$</div></foreignObject>
+  <foreignObject x="314" y="25.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{normal}$</div></foreignObject>
+  <foreignObject x="70" y="133.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{air}$</div></foreignObject>
+  <foreignObject x="70" y="179.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{acrylic}$</div></foreignObject>
+</svg>
+
+**Model answer:** In the figure the normal is dashed and both angles are measured from it. The incident ray arrives from air at $50^\circ$, and the refracted ray continues in the block on the other side of the normal at $30.9^\circ$. The angle of refraction is smaller than the angle of incidence, and the rays have arrows in the direction of travel.
+
+### c)
+**Given:** $\Delta\alpha = 0.5^\circ$; angles of incidence $20^\circ$ and $70^\circ$
+**Find:** the relative uncertainty $\varepsilon$ of $\sin\alpha$ at both angles
+**Principle:** A small change $\Delta\alpha$ of the angle changes the value of the sine by $\Delta(\sin\alpha) \approx \cos\alpha \cdot \Delta\alpha$ when $\Delta\alpha$ is in radians. The relative uncertainty is the uncertainty divided by the measured value (chapter *Measuring and the reliability of a measurement*).
+**Formula:** $\varepsilon = \dfrac{\Delta(\sin\alpha)}{\sin\alpha} = \dfrac{\cos\alpha \cdot \Delta\alpha}{\sin\alpha} = \dfrac{\Delta\alpha}{\tan\alpha}$
+**Conversions:** $\Delta\alpha = 0.5^\circ \cdot \dfrac{\pi}{180^\circ} = 0.00873$
+**Substitution:** $$
+\begin{aligned}
+\varepsilon(20^\circ) &= \dfrac{0.00873}{\tan 20^\circ} \\
+&\approx 0.0240 \\
+&= 2.4\,\%
+\end{aligned}
+$$ $$
+\begin{aligned}
+\varepsilon(70^\circ) &= \dfrac{0.00873}{\tan 70^\circ} \\
+&\approx 0.00318 \\
+&= 0.32\,\%
+\end{aligned}
+$$
+**Answer:** $\varepsilon(20^\circ) \approx 2.4\,\%$ and $\varepsilon(70^\circ) \approx 0.32\,\%$. Two significant figures, because $\Delta\alpha = 0.5^\circ$ is a one-figure estimate. At the large angle the uncertainty is about $7.5$ times smaller, so the measurement is more accurate.
+**Reasonableness:** The sine of an angle grows steeply at small angles and slowly at large ones, so the same reading error is relatively larger when the angle is small. The measuring range is therefore chosen mostly at large angles of incidence. Very close to $90^\circ$ the ray runs along the surface and its direction is hard to read, so the extreme end is not used.
+
+### d)
+**Given:** the zero reading $2^\circ$; the corrected angles $\alpha_1 = 20^\circ \ldots 70^\circ$ and $\alpha_2 = 13^\circ \ldots 39^\circ$ ($2^\circ$ is subtracted from every reading)
+**Find:** the corrected refractive index, and the kind, direction and prevention of the error
+**Principle:** When the beam goes along the normal, the angle of incidence should be zero. The reading $2^\circ$ shows that the zero point of the angle disc is $2^\circ$ off, and every reading is $2^\circ$ too large. The error is systematic, because it is in the same direction in every reading (chapter *Measuring and the reliability of a measurement*).
+**Formula:** $n = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)}$
+**Conversions:** None needed: the angles are in degrees.
+**Substitution:** $$
+\begin{aligned}
+n &= \dfrac{\sin 70^\circ - \sin 20^\circ}{\sin 39^\circ - \sin 13^\circ} \\
+&= \dfrac{0.940 - 0.342}{0.629 - 0.225} \\
+&= \dfrac{0.598}{0.404} \\
+&\approx 1.48
+\end{aligned}
+$$
+**Answer:** The corrected refractive index is $n \approx 1.48$. The error was systematic and moved the result down: the uncorrected $1.45$ was about $2.6\,\%$ too small, and the corrected value is only about $0.8\,\%$ below the manufacturer's value $1.49$. Repeating would not remove the error, because it is the same every time. It is prevented by checking the zero point before the measurement by sending the beam along the normal and subtracting the reading from all angles, or by setting the disc again.
+**Reasonableness:** The corrected result is closer to the manufacturer's value, and the remaining difference $0.01$ is of the order of the accuracy of whole-degree readings.
+
+### Yleisiä virheitä
+- In part a the angles are measured from the surface and not from the normal, or $n$ is calculated as the ratio of the angles $\alpha_1 : \alpha_2$ and not of the sines.
+- In part b the refracted ray is drawn away from the normal or on the same side as the incident ray, and the normal is missing.
+- In part c the uncertainty is left in degrees and not converted to radians, or it is stated that at a small angle the measurement is more accurate.
+- In part d the error of the angle disc is considered random, or $2^\circ$ is subtracted from only one angle.
+
+### Hyväksytään myös
+- In part a $n$ between $1.43\text{–}1.47$, when the sines are rounded differently.
+- In part d $n$ between $1.46\text{–}1.50$, when the sines are rounded differently.

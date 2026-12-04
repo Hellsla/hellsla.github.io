@@ -109,4 +109,58 @@ B05, B25, B00 = 1.3, 6.2, 0.04                                                 #
 out["fy9-kokeellisuus-s8-c-r05"] = round(B00 / B05 * 100, 2)
 out["fy9-kokeellisuus-s8-c-r25"] = round(B00 / B25 * 100, 3)
 
+# s9: the internal resistance of an old battery (invented data): E = 4,52 V, r = 1,8 Ω, ammeter 0,50 Ω inside the voltmeter's span,
+# so the voltmeter shows U = E - (r + R_A) I; rounded to 0,01 V with the small scatter of a real reading
+I9 = [0.10, 0.20, 0.30, 0.40, 0.50]                                            # A
+U9 = [4.29, 4.06, 3.84, 3.60, 3.37]                                            # V
+RA9 = 0.50                                                                     # Ω, printed on the ammeter
+k9 = (U9[-1] - U9[0]) / (I9[-1] - I9[0])                                       # V/A, two far points: -2,30
+r9 = -k9
+E9 = U9[0] - k9 * I9[0]                                                        # V, the line's value at I = 0
+out["fy9-kokeellisuus-s9-b-r"] = round(r9, 2)
+out["fy9-kokeellisuus-s9-b-E"] = round(E9, 2)
+out["fy9-kokeellisuus-s9-c-r"] = round(r9 - RA9, 2)                            # Ω, the battery's own resistance
+out["fy9-kokeellisuus-s9-c-share"] = round(RA9 / r9 * 100, 1)                  # % of the apparent r that is the ammeter's
+out["fy9-kokeellisuus-s9-c-err"] = round(RA9 / (r9 - RA9) * 100, 1)           # % too large relative to the true r
+out["fy9-kokeellisuus-s9-d-U05"] = round(E9 - (r9 - RA9) * 0.50, 2)               # V, the reading at 0,50 A with the voltmeter across the battery
+out["fy9-kokeellisuus-s9-d-Ik"] = round(E9 / (r9 - RA9), 2)                    # A, short-circuit current of the battery itself
+out["fy9-kokeellisuus-s9-d-Ik-meas"] = round(E9 / r9, 2)                       # A, from the apparent r
+
+# s10: refraction in an acrylic block (invented data): n = 1,49; the protractor's zero is 2° off, so every reading is 2° too large
+n10 = 1.49
+A1 = [22, 32, 42, 52, 62, 72]                                                  # °, readings of the incident angle
+A2 = [15, 22, 28, 33, 38, 41]                                                  # °, readings of the refracted angle
+for true, a2 in zip([20, 30, 40, 50, 60, 70], A2):                             # the readings follow the true angles (rounded to 1°)
+    assert abs(math.degrees(math.asin(math.sin(math.radians(true)) / n10)) + 2 - a2) < 0.6, (true, a2)
+sd = lambda x: math.sin(math.radians(x))
+nA = (sd(A1[-1]) - sd(A1[0])) / (sd(A2[-1]) - sd(A2[0]))                        # a: from rows 1 and 6
+out["fy9-kokeellisuus-s10-a-dsin1"] = round(sd(A1[-1]) - sd(A1[0]), 4)
+out["fy9-kokeellisuus-s10-a-dsin2"] = round(sd(A2[-1]) - sd(A2[0]), 4)
+out["fy9-kokeellisuus-s10-a"] = round(nA, 3)
+d1 = math.radians(0.5)                                                         # half a degree: the protractor's reading uncertainty
+eps = lambda a: d1 * math.cos(math.radians(a)) / sd(a) * 100                   # % of sin(alpha)
+out["fy9-kokeellisuus-s10-c-e20"] = round(eps(20), 2); out["fy9-kokeellisuus-s10-c-e70"] = round(eps(70), 2)
+out["fy9-kokeellisuus-s10-c-ratio"] = round(eps(20) / eps(70), 1)
+B1 = [a - 2 for a in A1]; B2 = [a - 2 for a in A2]                             # d: the corrected readings
+nB = (sd(B1[-1]) - sd(B1[0])) / (sd(B2[-1]) - sd(B2[0]))
+out["fy9-kokeellisuus-s10-d-dsin1"] = round(sd(B1[-1]) - sd(B1[0]), 4)
+out["fy9-kokeellisuus-s10-d-dsin2"] = round(sd(B2[-1]) - sd(B2[0]), 4)
+out["fy9-kokeellisuus-s10-d"] = round(nB, 3)
+out["fy9-kokeellisuus-s10-d-low"] = round((n10 - nA) / n10 * 100, 1)           # % the uncorrected n is below the stated 1,49
+out["fy9-kokeellisuus-s10-d-low2"] = round((n10 - nB) / n10 * 100, 1)
+out["fy9-kokeellisuus-s10-b-a2"] = round(math.degrees(math.asin(sd(50) / n10)), 1)   # the model drawing: 50° in, refracted angle
+
+# the inquiry activities of the skill path (content/fi/units/fy9-kokeellisuus/inquiry.json)
+c_w, m_w, P_w, e_w = 4190.0, 0.300, 60.0, 0.020                                # lampotilan-nousu: water 0,300 kg, 60,0 W, epsilon at most 2,0 %
+dT_min = 0.2 / e_w                                                             # K: 0,2 K is two readings of 0,1 K
+out["fy9-kokeellisuus-inq-dTmin"] = round(dT_min, 1)
+out["fy9-kokeellisuus-inq-t"] = round(c_w * m_w * dT_min / P_w, 1)             # s: 209,5 -> 210
+out["fy9-kokeellisuus-inq-Q"] = round(c_w * m_w * dT_min, 0)                   # J: 12 570
+out["fy9-kokeellisuus-inq-t-oneReading"] = round(c_w * m_w * (0.1 / e_w) / P_w, 1)   # the mistake: 5 K -> 105 s
+# parannus-kappale: glass n = 1,50, angles read from the surface (90 - alpha) by mistake, then from the normal
+a1s, a2s = [60, 50, 40, 30], [71, 65, 59, 55]
+out["fy9-kokeellisuus-inq-n-wrong"] = [round(sd(a) / sd(b), 2) for a, b in zip(a1s, a2s)]          # 0,92 0,85 0,75 0,61
+a1n, a2n = [90 - a for a in a1s], [19, 25, 31, 35]                              # from the normal: 30..60 and 19..35 (rounded)
+out["fy9-kokeellisuus-inq-n-right"] = [round(sd(a) / sd(b), 2) for a, b in zip(a1n, a2n)]          # 1,54 1,52 1,49 1,51
+
 print(json.dumps(out))

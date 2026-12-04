@@ -1,5 +1,5 @@
 {
-  "intro": "Kahdeksan tehtävää kokeellisesta työstä: kaksi koesuunnitelmaa, raportin arviointi, mittausaineisto kuvaajana, laskutehtävä epävarmuuksineen ja tehtävä, joka yhdistää moduuleja.",
+  "intro": "Kymmenen tehtävää kokeellisesta työstä: kaksi koesuunnitelmaa, raportin arviointi, mittausaineisto kuvaajana, laskutehtävä epävarmuuksineen ja moduuleja yhdistävät tehtävät, joissa piirretään kuvio ja arvioidaan mittauksen luotettavuutta.",
   "tasks": [
     {
       "id": "fy9-kokeellisuus-s1",
@@ -1161,6 +1161,354 @@
         "math": "fy7-3",
         "concept": "fy7-3",
         "communication": "fy1-8"
+      }
+    },
+    {
+      "id": "fy9-kokeellisuus-s9",
+      "title": "Vanhan pariston sisäinen resistanssi",
+      "source": "example",
+      "source_note": "Tilanne ja mittausaineisto ovat keksittyjä esimerkkejä.",
+      "skills": [
+        "fy6-8",
+        "fy6-2",
+        "fy1-3"
+      ],
+      "text": "Opiskelija tutkii vanhan $4{,}5\\,\\text{V}$:n pariston lähdejännitettä $E$ ja sisäistä resistanssia $R_\\text{s}$. Pariston napoihin on kytketty muuttuva vastus, jonka resistanssia säätämällä virtaa $I$ muutetaan. Ampeerimittari on pariston ja muuttuvan vastuksen välisessä johdossa, ja volttimittari on kytketty muuttuvan vastuksen rinnalle. Ampeerimittarin kyljessä ilmoitettu resistanssi on $0{,}50\\,\\Omega$. Mittarit näyttivät seuraavat lukemat.\n\n| $I\\ (\\text{A})$ | $0{,}10$ | $0{,}20$ | $0{,}30$ | $0{,}40$ | $0{,}50$ |\n|---|---|---|---|---|---|\n| $U\\ (\\text{V})$ | $4{,}29$ | $4{,}06$ | $3{,}84$ | $3{,}60$ | $3{,}37$ |\n\nMittausten malli on $U = E - R I$, missä $R$ on virran kulkemisen vuoksi jännitettä pienentävä resistanssi.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "graph",
+          "points": 3,
+          "text": "Piirrä kytkentäkaavio tehdystä mittauksesta. Merkitse piirrosmerkeillä pariston, muuttuvan vastuksen ja molempien mittarien paikat.",
+          "hints": [
+            "Mitkä laitteet ovat samassa silmukassa? Kumpi mittareista kytketään sarjaan ja kumpi rinnalle?",
+            "Ampeerimittari mittaa virtaa, joten sen läpi kulkee koko virta. Volttimittari mittaa jännitettä kahden pisteen välillä.",
+            "Tehtävän tekstin mukaan ampeerimittari on pariston ja muuttuvan vastuksen välissä ja volttimittari muuttuvan vastuksen rinnalla. Muista pariston napojen merkit."
+          ],
+          "criteria": [
+            {
+              "text": "Kaaviossa on suljettu piiri, jossa ovat paristo, muuttuva vastus ja ampeerimittari sarjassa.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Volttimittari on kytketty muuttuvan vastuksen rinnalle, ei sarjaan: sen johdot liittyvät vastuksen molemmille puolille.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Piirrosmerkit ovat oikein: paristossa plusnapa on pitkä ohut viiva, mittarit ovat ympyröitä, joissa on A ja V, ja muuttuvassa vastuksessa on nuoli.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Määritä pariston lähdejännite ja sisäinen resistanssi mittauksista. Käytä taulukon ensimmäistä ja viimeistä riviä.",
+          "hints": [
+            "Mikä suure on kulmakerroin, kun $U$ piirretään virran $I$ funktiona? Mikä suoran kohta kertoo suuruuden $E$?",
+            "$U = E - R I$ on suoran yhtälö, jonka kulmakerroin on $-R$. Laske $\\dfrac{\\Delta U}{\\Delta I}$ kahden kaukana toisistaan olevan rivin avulla.",
+            "Ratkaise $E$ yhden rivin arvoista: $E = U + R I$."
+          ],
+          "answer": [
+            {
+              "name": "r",
+              "value": 2.3,
+              "unit": "Ω",
+              "tolerance": 0.03
+            },
+            {
+              "name": "E",
+              "value": 4.52,
+              "unit": "V",
+              "tolerance": 0.02
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$U = E - R I$, joten kulmakerroin on $-R$ ja $E = U + R I$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$R = -\\dfrac{3{,}37\\,\\text{V} - 4{,}29\\,\\text{V}}{0{,}50\\,\\text{A} - 0{,}10\\,\\text{A}} = 2{,}30\\,\\Omega$ ja $$\\begin{aligned}\nE &= 4{,}29\\,\\text{V} + 2{,}30\\,\\Omega \\cdot 0{,}10\\,\\text{A} \\\\\n&= 4{,}52\\,\\text{V}\n\\end{aligned}$$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Kolme merkitsevää numeroa, koska lukemat ovat kolminumeroisia; yksiköt $\\Omega$ ja $\\text{V}$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "$E = 4{,}52\\,\\text{V}$ vastaa pariston merkintää $4{,}5\\,\\text{V}$, ja viimeinen rivi antaa saman: $$\\begin{aligned}\nE &= 3{,}37\\,\\text{V} + 2{,}30\\,\\Omega \\cdot 0{,}50\\,\\text{A} \\\\\n&= 4{,}52\\,\\text{V}\n\\end{aligned}$$"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "Ampeerimittarin resistanssi on mukana b-kohdan tuloksessa. Laske pariston oma sisäinen resistanssi. Kuinka monta prosenttia b-kohdan tulos on liian suuri pariston omaan sisäiseen resistanssiin verrattuna?",
+          "hints": [
+            "Mikä virtaa läpi sekä ampeerimittarin että pariston? Mihin kohtaan piiriä volttimittari on kytketty, ja mitkä resistanssit sen ja pariston välissä ovat?",
+            "Virran $I$ kulkiessa jännite pienenee pariston sisäisen resistanssin ja ampeerimittarin resistanssin yli: $R = R_\\text{s} + R_\\text{A}$.",
+            "$R_\\text{s} = R - R_\\text{A}$. Virhe suhteessa oikeaan arvoon on $\\dfrac{R - R_\\text{s}}{R_\\text{s}} \\cdot 100\\,\\%$."
+          ],
+          "answer": [
+            {
+              "name": "r",
+              "value": 1.8,
+              "unit": "Ω",
+              "tolerance": 0.04
+            },
+            {
+              "name": "err",
+              "value": 27.8,
+              "unit": "%",
+              "tolerance": 0.05
+            }
+          ],
+          "criteria": [
+            {
+              "key": "error_sources",
+              "points": 1,
+              "detail": "Ampeerimittari on pariston ja volttimittarin välissä, joten volttimittarin näyttämä pienenee myös ampeerimittarin yli: $R = R_\\text{s} + R_\\text{A}$."
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$R_\\text{s} = R - R_\\text{A}$ ja virhe $\\dfrac{R - R_\\text{s}}{R_\\text{s}} = \\dfrac{R_\\text{A}}{R_\\text{s}}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$R_\\text{s} = 2{,}30\\,\\Omega - 0{,}50\\,\\Omega = 1{,}80\\,\\Omega$ ja $\\dfrac{0{,}50\\,\\Omega}{1{,}80\\,\\Omega} \\cdot 100\\,\\% \\approx 27{,}8\\,\\%$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$R_\\text{s} = 1{,}80\\,\\Omega$ kahdella desimaalilla, koska erotuksessa $0{,}01\\,\\Omega$ on pienin yhteinen desimaali; virhe noin $28\\,\\%$."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 4,
+          "text": "Opiskelija aikoo toistaa mittauksen viisi kertaa ja ottaa tuloksista keskiarvon. Riittääkö se virheen poistamiseen? Kuvaile, miten kytkentää muutetaan niin, että ampeerimittari ei vääristä tulosta, ja miten parannus näkyisi aineistossa.",
+          "hints": [
+            "Onko ampeerimittarin vaikutus joka mittauksessa samansuuntainen vai vaihteleeko se? Mitä toistaminen poistaa?",
+            "Mihin kahteen pisteeseen volttimittari pitäisi kytkeä, jotta se mittaa vain pariston napajännitteen? Pysyykö ampeerimittari sarjassa?",
+            "Laske, mitä jännitettä volttimittari näyttäisi parannetussa kytkennässä virralla $0{,}50\\,\\text{A}$, kun $E = 4{,}52\\,\\text{V}$ ja $R_\\text{s} = 1{,}80\\,\\Omega$. Miten suoran kulmakerroin muuttuisi?"
+          ],
+          "criteria": [
+            {
+              "key": "error_sources",
+              "points": 1,
+              "detail": "Ampeerimittarin vaikutus on systemaattinen: se on joka mittauksessa samansuuntainen, joten toistaminen ja keskiarvo eivät poista sitä."
+            },
+            {
+              "text": "Volttimittari kytketään suoraan pariston napojen yli, jolloin se mittaa vain napajännitteen. Ampeerimittari jää sarjaan muuttuvan vastuksen kanssa ja mittaa edelleen koko virran.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Parannus näkyisi aineistossa: jännite virralla $0{,}50\\,\\text{A}$ olisi $3{,}62\\,\\text{V}$ ($R_\\text{s} I = 0{,}90\\,\\text{V}$) eikä $3{,}37\\,\\text{V}$, ja suoran kulmakerroin olisi $-1{,}80\\,\\Omega$ eikä $-2{,}30\\,\\Omega$. Lähdejännite $E$ ei muuttuisi.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "Johtopäätös: b-kohdan sisäinen resistanssi on noin $28\\,\\%$ liian suuri, kun taas lähdejännite on luotettava."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "graph": "fy1-4",
+        "experiment": "fy1-3",
+        "math": "fy6-8",
+        "concept": "fy6-8",
+        "communication": "fy6-1"
+      }
+    },
+    {
+      "id": "fy9-kokeellisuus-s10",
+      "title": "Akryylilevyn taitekerroin",
+      "source": "example",
+      "source_note": "Tilanne ja mittausaineisto ovat keksittyjä esimerkkejä.",
+      "skills": [
+        "fy7-10",
+        "fy1-3",
+        "fy1-4"
+      ],
+      "text": "Ryhmä mittaa akryylilevyn taitekerrointa lasersäteellä ja kulmakiekolla. Säde tulee ilmasta levyyn. Kulmakiekolta luetaan tulokulma $\\alpha_1$ ilmassa ja taitekulma $\\alpha_2$ levyssä, ja kiekon pienin asteikkoväli on $1^\\circ$. Levyn valmistaja ilmoittaa taitekertoimeksi $1{,}49$. Lukemat ovat taulukossa, ja taitekertoimelle pätee $n = \\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2}$.\n\n| $\\alpha_1$ | $22^\\circ$ | $32^\\circ$ | $42^\\circ$ | $52^\\circ$ | $62^\\circ$ | $72^\\circ$ |\n|---|---|---|---|---|---|---|\n| $\\alpha_2$ | $15^\\circ$ | $22^\\circ$ | $28^\\circ$ | $33^\\circ$ | $38^\\circ$ | $41^\\circ$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 4,
+          "text": "Määritä taitekerroin mittauksista käyttämällä taulukon ensimmäistä ja viimeistä riviä.",
+          "hints": [
+            "Mikä malli yhdistää $\\sin\\alpha_1$:n ja $\\sin\\alpha_2$:n? Mikä suure on suoran kulmakerroin, kun $\\sin\\alpha_1$ piirretään $\\sin\\alpha_2$:n funktiona?",
+            "$\\sin\\alpha_1 = n \\sin\\alpha_2$, joten $n = \\dfrac{\\Delta(\\sin\\alpha_1)}{\\Delta(\\sin\\alpha_2)}$ kahden kaukana toisistaan olevan rivin avulla.",
+            "Laske sinit rivien $\\alpha_1 = 22^\\circ$ ja $72^\\circ$ sekä $\\alpha_2 = 15^\\circ$ ja $41^\\circ$ kulmille ja niiden erotukset."
+          ],
+          "answer": {
+            "value": 1.45,
+            "unit": "",
+            "tolerance": 0.02
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$\\sin\\alpha_1 = n \\sin\\alpha_2$ on suoran yhtälö, jonka kulmakerroin on $n$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\\begin{aligned}\n\\Delta(\\sin\\alpha_1) &= \\sin 72^\\circ - \\sin 22^\\circ \\\\\n&= 0{,}576\n\\end{aligned}$$ ja $$\\begin{aligned}\n\\Delta(\\sin\\alpha_2) &= \\sin 41^\\circ - \\sin 15^\\circ \\\\\n&= 0{,}397\n\\end{aligned}$$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$n = \\dfrac{0{,}576}{0{,}397} \\approx 1{,}45$ ilman yksikköä; kulmat on luettu kokonaisina asteina, joten tulos on noin kolmen merkitsevän numeron tarkkuudella."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Akryylin taitekerroin on suurempi kuin ilman, $n > 1$, ja noin $1{,}5$ on tavallinen muovin arvo."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "graph",
+          "points": 3,
+          "text": "Piirrä sädekuvio tilanteesta, jossa säde tulee ilmasta levyyn kulmassa $\\alpha_1 = 50^\\circ$. Laske taitekulma valmistajan taitekertoimella $1{,}49$ ja merkitse se kuvaan.",
+          "hints": [
+            "Mistä viivasta kulmat mitataan? Mitä pinnalle piirretään ensin?",
+            "Taittuessaan optisesti tiheämpään aineeseen säde kääntyy normaalia kohti. Ratkaise $\\sin\\alpha_2$ ehdosta $\\sin\\alpha_1 = n\\sin\\alpha_2$.",
+            "$\\alpha_2 = \\sin^{-1}\\!\\left(\\dfrac{\\sin 50^\\circ}{1{,}49}\\right)$. Piirrä tuleva ja taittunut säde nuolineen normaalin eri puolille."
+          ],
+          "criteria": [
+            {
+              "text": "Kuvassa on pinnan normaali katkoviivalla ja kulmat $\\alpha_1$ ja $\\alpha_2$ on mitattu normaalista, ei pinnasta.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Tuleva ja taittunut säde ovat suoria viivoja, joissa on nuolet etenemissuuntaan; taittunut säde on levyssä normaalin toisella puolella ja kääntyy normaalia kohti.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$\\alpha_2 = \\sin^{-1}\\!\\left(\\dfrac{\\sin 50^\\circ}{1{,}49}\\right) \\approx 30{,}9^\\circ$, ja kulma on merkitty kuvaan."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "Kulmakiekon lukeman epävarmuus on puoli asteikkoväliä, $\\Delta\\alpha = 0{,}5^\\circ$. Laske, kuinka monta prosenttia tämä on suuruudesta $\\sin\\alpha_1$, kun tulokulma on $20^\\circ$ ja kun se on $70^\\circ$. Kummalla kulmalla mittaus on tarkempi, ja mitä se kertoo mittausalueen valinnasta?",
+          "hints": [
+            "Kuinka paljon $\\sin\\alpha$ muuttuu, kun kulma muuttuu hieman? Muunna epävarmuus asteista radiaaneiksi.",
+            "$\\Delta(\\sin\\alpha) \\approx \\cos\\alpha \\cdot \\Delta\\alpha$, kun $\\Delta\\alpha$ on radiaaneina, ja $\\varepsilon = \\dfrac{\\Delta(\\sin\\alpha)}{\\sin\\alpha}$.",
+            "$\\Delta\\alpha = 0{,}5 \\cdot \\dfrac{\\pi}{180} = 0{,}00873$. Laske $\\varepsilon$ molemmilla kulmilla ja vertaa."
+          ],
+          "answer": [
+            {
+              "name": "e20",
+              "value": 2.4,
+              "unit": "%",
+              "tolerance": 0.05
+            },
+            {
+              "name": "e70",
+              "value": 0.32,
+              "unit": "%",
+              "tolerance": 0.05
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$\\Delta(\\sin\\alpha) \\approx \\cos\\alpha \\cdot \\Delta\\alpha$ ja $\\varepsilon = \\dfrac{\\cos\\alpha \\cdot \\Delta\\alpha}{\\sin\\alpha} = \\dfrac{\\Delta\\alpha}{\\tan\\alpha}$, kun $\\Delta\\alpha$ on radiaaneina."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$\\Delta\\alpha = 0{,}5^\\circ \\cdot \\dfrac{\\pi}{180^\\circ} = 0{,}00873$; $\\varepsilon(20^\\circ) = \\dfrac{0{,}00873}{\\tan 20^\\circ} \\approx 2{,}4\\,\\%$ ja $\\varepsilon(70^\\circ) = \\dfrac{0{,}00873}{\\tan 70^\\circ} \\approx 0{,}32\\,\\%$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Tulokset ovat prosentteja ja kahden merkitsevän numeron tarkkuudella, koska $\\Delta\\alpha = 0{,}5^\\circ$ on yksinumeroinen."
+            },
+            {
+              "key": "uncertainty",
+              "points": 1,
+              "detail": "Suurella kulmalla suhteellinen epävarmuus on noin $7{,}5$ kertaa pienempi, joten mittaus tehdään pääosin suurilla tulokulmilla. Aivan lähellä $90^\\circ$ säde kulkee pinnan suuntaisesti ja sen suunta on vaikea lukea."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 4,
+          "text": "Kun lasersäde ohjattiin pitkin pinnan normaalia, kulmakiekko näytti $2^\\circ$ ja säde kulki suoraan levyyn. Korjaa a-kohdan lukemat ja laske taitekerroin uudelleen. Minkälainen virhe lukemissa oli, mihin suuntaan se vei tulosta ja mikä muutos mittaustapaan estäisi sen?",
+          "hints": [
+            "Kun säde kulkee normaalia pitkin, tulokulman pitäisi olla nolla. Mitä $2^\\circ$ kertoo jokaisesta lukemasta?",
+            "Vähennä $2^\\circ$ molemmista kulmista ja laske $n = \\dfrac{\\Delta(\\sin\\alpha_1)}{\\Delta(\\sin\\alpha_2)}$ kuten a-kohdassa.",
+            "Vertaa korjattua ja korjaamatonta tulosta valmistajan arvoon $1{,}49$. Toistaako mittaus saman virheen joka kerta?"
+          ],
+          "answer": {
+            "value": 1.48,
+            "unit": "",
+            "tolerance": 0.02
+          },
+          "criteria": [
+            {
+              "key": "error_sources",
+              "points": 1,
+              "detail": "Nollakohdan virhe on systemaattinen: jokainen lukema on $2^\\circ$ liian suuri, joten toistaminen ei poista sitä."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "Korjatut kulmat ovat $20^\\circ \\ldots 70^\\circ$ ja $13^\\circ \\ldots 39^\\circ$: $$\\begin{aligned}\nn &= \\dfrac{\\sin 70^\\circ - \\sin 20^\\circ}{\\sin 39^\\circ - \\sin 13^\\circ} \\\\\n&= \\dfrac{0{,}598}{0{,}404} \\\\\n&\\approx 1{,}48\n\\end{aligned}$$"
+            },
+            {
+              "text": "Korjaamaton tulos $1{,}45$ oli noin $2{,}6\\,\\%$ liian pieni, korjattu $1{,}48$ on enää noin $0{,}8\\,\\%$ alle arvon $1{,}49$.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "Parannus: ennen mittausta tarkistetaan kulmakiekon nollakohta lähettämällä säde pitkin normaalia ja vähennetään lukema kaikista kulmista tai kiekko asetetaan uudelleen."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "graph": "fy1-4",
+        "experiment": "fy1-3",
+        "math": "fy7-10",
+        "concept": "fy7-10",
+        "communication": "fy7-10"
       }
     }
   ]

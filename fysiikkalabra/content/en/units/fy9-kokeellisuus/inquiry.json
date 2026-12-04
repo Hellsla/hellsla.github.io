@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "contribution": "Brings the investigation skills of FY1 and the experiments of FY3–FY5 together into the experimental question types of the matriculation exam: an experiment plan with its equipment, variables and a result calculated from a graph, choosing a measuring instrument and its resolution, repetitions, recognising a systematic error from the constant term of a graph, and assessing a report.",
+  "contribution": "Brings the investigation skills of FY1 and the experiments of FY3–FY5 together into the experimental question types of the matriculation exam: an experiment plan with its equipment, variables and a result calculated from a graph, choosing a measuring instrument and its resolution, repetitions, recognising a systematic error from the constant term of a graph, and assessing a report. The skill path leads from the research question to the conclusion, the assessment of reliability and the improvement of the method, and shows what a physical drawing must contain.",
   "learn": [
-    "plan an experiment in which the variables are controlled and the result is calculated from a graph",
-    "identify sources of error and a systematic error from a graph",
-    "assess the shortcomings of an investigation report and write a justified conclusion"
+    "plan an experiment, choose a measuring instrument on the basis of uncertainty and calculate the result from a graph",
+    "identify sources of error and assess in which direction and how much they move the result",
+    "write a justified conclusion and a suggestion for improvement and draw the figure a task requires"
   ],
   "prior": [
     "A measurement result is given as a mean and an error estimate, and errors are gross, random or systematic (chapter *Measuring and the reliability of a measurement*)",
@@ -202,6 +202,8 @@
       "sections": [
         "Ydinajatus",
         "Kaava",
+        "Taitopolku: tutkimuksesta luotettavaan johtopäätökseen",
+        "Taitopolku: fysikaaliset piirrokset",
         "Yleisiä virheitä",
         "Kertaa tarvittaessa"
       ]
@@ -425,6 +427,77 @@
         }
       ],
       "solution": "**Given:** speed $v = 1.4\\,\\text{m/s}$, uncertainty of the time $\\Delta t = 0.2\\,\\text{s}$, largest allowed relative uncertainty $\\varepsilon_\\text{max} = 2\\,\\%$\n\n**Find:** the shortest measured distance $s_\\text{min}$ in metres\n\n**Principle:** The uncertainty of timing by hand comes from the reaction time, and it is almost the same in a short and a long measurement. The relative uncertainty $\\tfrac{\\Delta t}{t}$ therefore decreases as the measured time increases. The walker moves at an almost constant speed, so the model of uniform motion $s = vt$ gives the distance from the time.\n\n**Formula:** $\\varepsilon = \\dfrac{\\Delta t}{t} \\le \\varepsilon_\\text{max}$, so $t_\\text{min} = \\dfrac{\\Delta t}{\\varepsilon_\\text{max}}$ and $s_\\text{min} = v\\,t_\\text{min} = \\dfrac{v\\,\\Delta t}{\\varepsilon_\\text{max}}$\n\n**Conversions:** $\\varepsilon_\\text{max} = 2\\,\\% = 0.02$; the other quantities are in base units.\n\n**Substitution:** $t_\\text{min} = \\dfrac{0.2\\,\\text{s}}{0.02} = 10\\,\\text{s}$ and $s_\\text{min} = 1.4\\,\\text{m/s} \\cdot 10\\,\\text{s} = 14\\,\\text{m}$\n\n**Answer:** $s_\\text{min} \\approx 14\\,\\text{m}$, two significant figures as in the speed $1.4\\,\\text{m/s}$; the uncertainty $0.2\\,\\text{s}$ is only an estimate, so in practice a round distance is chosen, for example $15\\,\\text{m}$.\n\n**Reasonableness:** Walking $14\\,\\text{m}$ takes about $10\\,\\text{s}$, and $0.2\\,\\text{s}$ is $2\\,\\%$ of that. Over a distance of three metres the uncertainty would be about $9\\,\\%$."
+    },
+    {
+      "id": "lampotilan-nousu",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Choosing the temperature rise",
+      "prompt": "A student heats $0.300\\,\\text{kg}$ of water with a heater whose power is $60.0\\,\\text{W}$ and whose energy all goes to the water. The specific heat capacity of water is $4190\\,\\text{J/(kg}\\cdot\\text{K)}$. The resolution of the digital thermometer is $0.1\\,\\text{K}$, so the uncertainty of the temperature difference $\\Delta T = T_2 - T_1$ is the uncertainty of two readings, $0.2\\,\\text{K}$. The relative uncertainty must be at most $2.0\\,\\%$. For how long must the water be heated at least? Give the answer in seconds.",
+      "answer": 210,
+      "unit": "s",
+      "tolerance": 0.03,
+      "hints": [
+        "What temperature change $\\Delta T$ is needed so that the uncertainty $0.2\\,\\text{K}$ is at most $2.0\\,\\%$ of it? Use $\\varepsilon = \\tfrac{\\Delta(\\Delta T)}{\\Delta T}$.",
+        "When $\\Delta T$ is known, the energy received by the water is $Q = cm\\Delta T$. For how long does the power $P$ produce this energy?",
+        "$t = \\tfrac{cm\\Delta T}{P}$, when $\\Delta T = \\tfrac{0.2\\,\\text{K}}{0.020} = 10\\,\\text{K}$."
+      ],
+      "mistakes": [
+        {
+          "value": 10,
+          "feedback": "This is the smallest temperature rise in kelvins. The question is the time: calculate the corresponding energy $Q = cm\\Delta T$ and divide by the power."
+        },
+        {
+          "value": 105,
+          "feedback": "You used the resolution of one reading, $0.1\\,\\text{K}$, as the uncertainty of the temperature difference. A difference has two readings, so the uncertainty is $0.2\\,\\text{K}$ and the required rise is $10\\,\\text{K}$."
+        },
+        {
+          "value": 12570,
+          "feedback": "This is the energy in joules. The time is obtained by dividing the energy by the power: $t = \\tfrac{Q}{P}$."
+        }
+      ],
+      "solution": "**Given:** $m = 0.300\\,\\text{kg}$, $P = 60.0\\,\\text{W}$, $c = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, $\\Delta(\\Delta T) = 0.2\\,\\text{K}$ and $\\varepsilon_\\text{max} = 2.0\\,\\%$\n\n**Asked:** the shortest heating time $t$ in seconds\n\n**Principle:** The relative uncertainty becomes smaller as the measured temperature change grows, so the uncertainty requirement gives the smallest rise $\\Delta T$. The energy $Pt$ of the heater becomes internal energy of the water, and losses are ignored, so $Pt = cm\\Delta T$.\n\n**Formula:** $\\varepsilon = \\dfrac{\\Delta(\\Delta T)}{\\Delta T} \\le \\varepsilon_\\text{max}$, so $\\Delta T_\\text{min} = \\dfrac{\\Delta(\\Delta T)}{\\varepsilon_\\text{max}}$, and $Pt = cm\\Delta T$ gives $t = \\dfrac{cm\\Delta T_\\text{min}}{P}$\n\n**Conversions:** $\\varepsilon_\\text{max} = 2.0\\,\\% = 0.020$; the other quantities are in base units.\n\n**Substitution:** $\\Delta T_\\text{min} = \\dfrac{0.2\\,\\text{K}}{0.020} = 10\\,\\text{K}$ and $cm = 4190\\,\\text{J/(kg}\\cdot\\text{K)} \\cdot 0.300\\,\\text{kg} = 1257\\,\\text{J/K}$ and $t = \\dfrac{cm\\Delta T_\\text{min}}{P} = \\dfrac{1257\\,\\text{J/K} \\cdot 10\\,\\text{K}}{60.0\\,\\text{W}} = \\dfrac{12\\,570\\,\\text{J}}{60.0\\,\\text{W}} \\approx 210\\,\\text{s}$\n\n**Answer:** $t \\approx 210\\,\\text{s}$ or about $3.5\\,\\text{min}$. The uncertainty $0.2\\,\\text{K}$ has one significant figure, so the result is given with two figures.\n\n**Reasonableness:** The temperature rises $10\\,\\text{K}$ in a few minutes, which suits a $60\\,\\text{W}$ heater and a small amount of water. In a long heating more and more heat is transferred to the surroundings, so the rise should not be chosen larger than necessary."
+    },
+    {
+      "id": "virhe-ja-muutos",
+      "stage": "sovella",
+      "type": "choice",
+      "title": "Which error and which change?",
+      "prompt": "A group measures the resistance of a resistor by measuring the voltage $U$ and the current $I$ and fits a straight line to the points. The points are on both sides of the line, but the line cuts the voltage axis at $U = 0.20\\,\\text{V}$ and not at the origin, although by Ohm's law the voltage is zero when the current is zero. Which source of error explains this, and which change in the measurement removes it?",
+      "choices": [
+        {
+          "text": "A random reading error; the measurements are repeated many times and the mean is taken, so the line moves to the origin.",
+          "feedback": "A random error scatters the points in both directions and does not move the whole line. A permanent shift of $0.20\\,\\text{V}$ is the same at every point, so repeating does not remove it. Review the kinds of error in the chapter *Measuring and the reliability of a measurement*."
+        },
+        {
+          "text": "Heating of the resistor; the current is kept on only for a short time so that the resistor does not warm up.",
+          "feedback": "Heating would increase the resistance as the current grows, and the line would curve upwards. It does not shift the line by a constant amount when the current is small. A constant shift points to an error of the meter or the connection."
+        },
+        {
+          "text": "The zero point of the voltmeter is off; the reading is taken with no current and subtracted from all voltages.",
+          "feedback": "Correct. A zero-point error is systematic: all voltage readings are too large by the same amount, so the line shifts along the vertical axis but its slope, the resistance, stays the same. The error is removed by measuring the zero reading and subtracting it.",
+          "correct": true
+        },
+        {
+          "text": "The internal resistance of the ammeter; the ammeter is replaced with a more accurate one, which makes the line steeper.",
+          "feedback": "The resistance of the ammeter would add a constant to the measured resistance, that is, change the slope, but the line would still pass through the origin. Changing the meter does not shift the line along the vertical axis."
+        }
+      ]
+    },
+    {
+      "id": "parannus-kappale",
+      "stage": "sovella",
+      "type": "explain",
+      "title": "Write the improvement paragraph",
+      "prompt": "A student measures the refractive index of a glass block with a laser beam. She reads the angles from the angle disc from the line along the surface and not from the normal of the surface, and calculates the refractive index $n = \\tfrac{\\sin\\alpha_1}{\\sin\\alpha_2}$ for each row (invented data).\n\n| $\\alpha_1$ | $60^\\circ$ | $50^\\circ$ | $40^\\circ$ | $30^\\circ$ |\n|---|---|---|---|---|\n| $\\alpha_2$ | $71^\\circ$ | $65^\\circ$ | $59^\\circ$ | $55^\\circ$ |\n| $n$ | $0.92$ | $0.85$ | $0.75$ | $0.61$ |\n\nWrite the improvement paragraph of an exam answer: name the source of error and its kind, assess the direction and size of the error, describe the ray diagram with which the measurement is done correctly, and say how the improvement would show in the data.",
+      "practice": "Review the law of refraction and drawing a ray diagram in the chapter [*Reflection and refraction of light*](fy7-10.html) and the kinds of error in the chapter [*Measuring and the reliability of a measurement*](fy1-3.html). The requirements of drawings are in the *Skill path* part of this unit.",
+      "criteria": [
+        "The answer names the error: the angles were measured from the surface and not from the normal, and says that the error is systematic because it is similar in every row.",
+        "The answer assesses the direction and size: the results $0.92 \\ldots 0.61$ are too small and below $1$, which is impossible, and the value changes with the angle.",
+        "The answer describes the drawing: the normal of the surface dashed, the rays with arrows and the angles from the normal, for example $90^\\circ - 60^\\circ = 30^\\circ$.",
+        "The answer says how the improvement would show: the angles would be $30^\\circ \\ldots 60^\\circ$ and $19^\\circ \\ldots 35^\\circ$ and $n$ would be about $1.5$ in every row; repeating would not have corrected the error."
+      ],
+      "model": "The source of error is that the angles were measured from the line along the surface instead of the normal. It is a systematic error, because it is similar in every row, so repeating and averaging do not remove it. The error moves the result too low: the calculated values $0.92$, $0.85$, $0.75$ and $0.61$ are all below $1$, although a refractive index is always above $1$, and they change with the angle, although $n$ is constant. As an improvement I first draw the normal of the surface, dashed and perpendicular to it, and measure the angles from it: the incident ray with an arrow on one side of the normal and the refracted ray with an arrow on the other. The angles of incidence are then $90^\\circ - 60^\\circ = 30^\\circ$, $40^\\circ$, $50^\\circ$ and $60^\\circ$ and the angles of refraction about $19^\\circ$, $25^\\circ$, $31^\\circ$ and $35^\\circ$. In the data $n$ would be about $1.5$ in every row ($1.54$; $1.52$; $1.49$ and $1.51$) and would no longer change with the angle."
     },
     {
       "id": "tehtavat",

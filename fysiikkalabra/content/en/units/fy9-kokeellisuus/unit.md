@@ -426,6 +426,197 @@ If according to the model the line should pass through the origin but $b$ clearl
   <foreignObject x="182" y="74" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k = \tfrac{\Delta m}{\Delta V} = \rho$</span></div></foreignObject>
 </svg>
 
+## Skill path: from investigation to a reliable conclusion {Taitopolku: tutkimuksesta luotettavaan johtopäätökseen}
+
+The chain of an investigation is *research question → experimental set-up and choice of instrument → measured and controlled quantities → processing the results → conclusion → assessing reliability → improving the method*. The table and graph skills are reviewed in the unit [*Measurement, uncertainty and graphs*](fy9-mittaaminen.html). Here you practise the other parts of the chain. In the tasks the support fades: first a guided task, then a task in which you identify the skill you need yourself, and finally a task from another module.
+
+**Choosing an instrument.** Choose the instrument and the measuring range so that the relative uncertainty $\varepsilon = \tfrac{\Delta x}{\bar{x}}$ stays small. A small quantity is measured with a precise instrument, or so that the measured quantity is large: a temperature change should be tens of kelvins, not a few. The uncertainty of a difference $T_2 - T_1$ is of the order of the uncertainty of two readings.
+
+**Conclusion.** Compare the result with the hypothesis within the uncertainty. If the reference value lies inside the interval $\bar{x} \pm \Delta x$, the measurement supports the hypothesis but does not prove it. If the value lies outside the interval, the scatter does not explain the difference, and the cause is probably a systematic error.
+
+**Assessing reliability.** Go through the sources of error one at a time: name the source, its kind (random or systematic), its direction (result too large or too small) and its size. Estimate the size by calculation, for example as a relative share. "Human error" is not a source of error.
+
+**Improving the method.** Choose a change that targets a named source of error, and say how it would show in the data: in which direction the result or the graph would change.
+
+### Worked example: the specific heat capacity of water
+
+A student measures the specific heat capacity $c$ of water with an electric heater (invented data). An open cup holds $0.200\,\text{kg}$ of water, the voltage across the heater is $12.0\,\text{V}$ and the current $5.00\,\text{A}$, and the water is heated for $300\,\text{s}$. Hypothesis: the result is the table value for water, $4190\,\text{J/(kg}\cdot\text{K)}$, within the uncertainty.
+
+<svg data-fig="asetelma" viewBox="0 0 600 440" role="img" aria-label="Experimental set-up, invented example: an insulated cup holds 0.200 kg of water with an electric heater and a thermometer in it. The heater is connected to a voltage source whose voltage U and current I are read from meters; the power is P = UI. A stopwatch measures the time t. The orange arrows from the wall and the surface of the cup show the heat transferred to the surroundings, which makes the result systematically too large. In the legend at the bottom the measured quantities U, I, t and T are marked with a circle and the quantities kept constant, m, P and the initial temperature, with a square." style="max-width:100%;font-size:24px">
+  <path d="M120,150 L136,330 Q138,342 150,342 L270,342 Q282,342 284,330 L300,150" fill="#eef5f9" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M126,190 L137,328 Q139,336 150,336 L270,336 Q281,336 283,328 L294,190 Z" fill="#a9d1f0" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="126" y1="190" x2="294" y2="190" stroke="#2f74b5" stroke-width="2.5" stroke-linecap="butt"/>
+  <polyline points="150,286 154,314 158,286 162,314 166,286 170,314 174,286 178,314 182,286 186,314 190,286 194,314 198,286 202,314 206,286 210,314 214,286" fill="none" stroke="#c92a2a" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="150" y1="300" x2="150" y2="120" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="214" y1="300" x2="214" y2="120" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M150,120 L150,96 L384,96" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M214,120 L214,80 L384,80" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="120" y1="304" x2="146" y2="304" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <foreignObject x="14" y="289.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{heater}$</div></foreignObject>
+  <line x1="110" y1="236" x2="128" y2="236" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <foreignObject x="14" y="221.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$m$</div></foreignObject>
+  <rect x="246" y="110" width="14" height="210" rx="7" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="250" y="190" width="6" height="130" fill="#c92a2a" stroke="none" stroke-width="0"/>
+  <circle cx="253" cy="326" r="12" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="260" y1="126" x2="268" y2="126" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="154" x2="268" y2="154" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="182" x2="268" y2="182" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="210" x2="268" y2="210" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="238" x2="268" y2="238" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="266" x2="268" y2="266" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="294" x2="268" y2="294" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="272" y="93.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T$</div></foreignObject>
+  <rect x="384" y="60" width="190" height="150" rx="10" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="430" cy="108" r="30" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="415" y="93.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$V$</div></foreignObject>
+  <circle cx="528" cy="108" r="30" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="513" y="93.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$A$</div></foreignObject>
+  <foreignObject x="415" y="141.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$U$</div></foreignObject>
+  <foreignObject x="513" y="141.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I$</div></foreignObject>
+  <foreignObject x="429" y="177" width="100" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px">$P = UI$</div></foreignObject>
+  <rect x="514.5" y="225" width="11" height="8" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="517.5" y="232.5" width="5" height="5" fill="#6c757d"/>
+  <circle cx="520" cy="270" r="34" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="520" cy="270" r="27.88" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <line x1="520" y1="247" x2="520" y2="243.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="531.5" y1="250" x2="533.5" y2="247" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="540" y1="258.5" x2="543" y2="256.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="543" y1="270" x2="546.5" y2="270" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="540" y1="281.5" x2="543" y2="283.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="531.5" y1="290" x2="533.5" y2="293" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="520" y1="293" x2="520" y2="296.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="508.5" y1="290" x2="506.5" y2="293" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="500" y1="281.5" x2="497" y2="283.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="497" y1="270" x2="493.5" y2="270" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="500" y1="258.5" x2="497" y2="256.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="508.5" y1="250" x2="506.5" y2="247" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="520" y1="270" x2="520" y2="247.5" stroke="#c92a2a" stroke-width="2.38" stroke-linecap="round"/>
+  <circle cx="520" cy="270" r="2.72" fill="#1f2933"/>
+  <foreignObject x="505" y="315.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$t$</div></foreignObject>
+  <line x1="302" y1="250" x2="329" y2="250" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M344,250 L328,257 L328,243 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="290" y1="330" x2="317" y2="330" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M332,330 L316,337 L316,323 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="180" y1="186" x2="180" y2="165" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M180,150 L187,166 L173,166 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="352" y="235.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$Q_\text{loss}$</div></foreignObject>
+  <line x1="20" y1="372" x2="580" y2="372" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <circle cx="32" cy="394" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <foreignObject x="50" y="381" width="320" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{measured: } U,\ I,\ t,\ T$</div></foreignObject>
+  <rect x="24" y="414" width="16" height="16" fill="#2b8a3e" stroke="#ffffff" stroke-width="1.5"/>
+  <foreignObject x="50" y="409" width="320" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{constant: } m,\ P,\ T_\text{initial}$</div></foreignObject>
+</svg>
+
+**Research question.** Does the measurement give the same specific heat capacity of water as the table value $4190\,\text{J/(kg}\cdot\text{K)}$?
+
+**Set-up and choice of instrument.** The heater changes electrical energy into internal energy of the water. The resolution of a digital thermometer is $0.1\,\text{K}$, so the uncertainty of the temperature difference $\Delta T = T_2 - T_1$ is at most $0.2\,\text{K}$. When $\Delta T \approx 19\,\text{K}$, the relative uncertainty is $\varepsilon = \tfrac{0.2\,\text{K}}{18.9\,\text{K}} \approx 1.1\,\%$. With an alcohol thermometer of resolution $1\,\text{K}$ it would be $\tfrac{2\,\text{K}}{18.9\,\text{K}} \approx 11\,\%$. With a small rise of $5\,\text{K}$ even the digital one would give $\tfrac{0.2\,\text{K}}{5\,\text{K}} = 4.0\,\%$. So a digital thermometer and a rise of about $19\,\text{K}$ are chosen.
+
+**Measured and controlled quantities.** The voltage $U$, current $I$, time $t$ and temperatures $T_1$ and $T_2$ are measured; the mass of the water is weighed once. The power, the mass, the initial temperature $T_1 = 20.0\,{}^\circ\text{C}$ and the stirring are kept constant. The measurement is repeated three times.
+
+**Processing the results.** The power is $P = UI = 12.0\,\text{V} \cdot 5.00\,\text{A} = 60.0\,\text{W}$. If all the electrical energy $E = Pt$ becomes internal energy of the water, then $Pt = cm\Delta T$, which gives $c = \dfrac{Pt}{m\Delta T}$. The values are substituted with their units.
+
+**Substitution.** The energy of the heater is $E = Pt = 60.0\,\text{W} \cdot 300\,\text{s} = 18.0\,\text{kJ}$. So $$
+\begin{aligned}
+c &= \dfrac{E}{m\Delta T} \\
+&= \dfrac{18.0\,\text{kJ}}{0.200\,\text{kg} \cdot 18.9\,\text{K}} \\
+&= 4760\,\text{J/(kg}\cdot\text{K)}
+\end{aligned}
+$$
+
+The results of the three measurements are in the table.
+
+| Measurement | $T_2\ (^\circ\text{C})$ | $\Delta T\ (\text{K})$ | $c\ (\text{J/(kg}\cdot\text{K)})$ |
+|---|---|---|---|
+| 1 | $38.9$ | $18.9$ | $4760$ |
+| 2 | $39.3$ | $19.3$ | $4660$ |
+| 3 | $38.6$ | $18.6$ | $4840$ |
+
+The mean is $\bar{c} = 4750\,\text{J/(kg}\cdot\text{K)}$ and the error estimate is $\Delta c = \tfrac{4840 - 4660}{2} = 90\,\text{J/(kg}\cdot\text{K)}$. The result is $c = (4750 \pm 90)\,\text{J/(kg}\cdot\text{K)}$ and $\varepsilon = \tfrac{90}{4750} \approx 1.9\,\%$.
+
+**Conclusion.** The interval $4660\ldots 4840\,\text{J/(kg}\cdot\text{K)}$ does not contain the table value $4190\,\text{J/(kg}\cdot\text{K)}$, although the scatter is small. The measurement does not support the hypothesis: the result is about $13\,\%$ too large. A small scatter and a large difference point to a systematic error.
+
+**Assessing reliability.** Three sources of error:
+
+| Source of error | Kind | Direction and size |
+|---|---|---|
+| heat is transferred from the wall and surface of the cup to the surroundings | systematic | $\Delta T$ stays too small, so $c$ comes out too large; the energy received by the water is about $15.8\,\text{kJ}$, so about $2.2\,\text{kJ}$ or $12\,\%$ of the heater's $18.0\,\text{kJ}$ is missing |
+| resolution of the thermometer | random | in both directions; $\varepsilon \approx 1.1\,\%$, and the mean damps it |
+| timing by hand | random | $\tfrac{0.2\,\text{s}}{300\,\text{s}} \approx 0.07\,\%$, negligible |
+
+The heat loss is clearly the largest. It also shows in the rise of temperature: minute by minute the water warmed by $4.2$, $4.0$, $3.8$, $3.6$ and $3.4\,\text{K}$, so the rise slows down as the water warms above room temperature.
+
+**Improving the method.** Aim the change at the heat loss: put a lid and a layer of insulation on the cup and start from a temperature about $10\,\text{K}$ below room temperature, so that the water warms on both sides of room temperature and the loss is smaller. In the data $\Delta T$ would grow, the slope of the graph would stay nearly constant and the result would approach the table value: according to the invented model $\Delta T \approx 21.4\,\text{K}$, so $c = \tfrac{18.0\,\text{kJ}}{0.200\,\text{kg} \cdot 21.4\,\text{K}} \approx 4200\,\text{J/(kg}\cdot\text{K)}$.
+
+## Skill path: physical drawings {Taitopolku: fysikaaliset piirrokset}
+
+A drawing is graded by what it must show. The table says what each drawing requires, what is usually missing from it and in which chapter you practise it.
+
+| Drawing | What it must show | Common flaw | Practise in the chapter |
+|---|---|---|---|
+| free-body diagram | only the body as a rectangle; each force as an arrow from its point of application, named and in the right direction; in uniform motion the arrows cancel | weight or normal force missing, friction in the wrong direction, a "force of motion", normal force always as long as the weight | [*Free-body diagrams and the combined effect of forces*](fy4-5.html), [*Equilibrium of a body: forces and moments*](fy5-2.html) |
+| circuit diagram | circuit symbols, a closed circuit, the ammeter in series and the voltmeter in parallel with the part being measured | voltmeter in series, circuit open | [*Circuit, electric current and voltage*](fy6-1.html) |
+| electric and magnetic field | field lines with a direction arrow and a density that tells the strength; lines do not cross | direction missing, lines cross | [*Uniform electric field*](fy6-11.html), [*Magnetic field of a wire and a coil*](fy7-3.html) |
+| ray diagram | rays as straight arrows, the normal of the surface dashed, angles measured from the normal | angle measured from the surface, normal missing | [*Reflection and refraction of light*](fy7-10.html) |
+| energy-level diagram | energy on the vertical axis with its unit, levels named, a transition as an arrow (absorption up, emission down) | direction of the transition wrong, energy axis missing | [*Energy levels of the hydrogen atom and the Bohr model*](fy8-3.html) |
+| situation picture and sketch graph | in the situation picture the bodies, directions and chosen quantities; in the graph the axes with quantities and units, the shape and special points without numbers | unit of an axis missing, shape does not match the model | [*Acceleration and uniformly accelerated motion*](fy4-2.html) |
+
+The drawing in an exam answer needs: the object separated from its surroundings, every quantity named, arrows with direction and length (arrows to scale, or a note "not to scale"), a quantity and a unit on the axes, and a reference to the drawing in the text ("the forces in the figure…").
+
+### Worked example: a crate being pulled
+
+The mass of a crate is $20\,\text{kg}$. It is pulled along the floor by a rope with a force of $80\,\text{N}$ at $30^\circ$ above the horizontal, and the crate moves at a constant velocity (invented situation). On the left is a student's drawing and on the right the correct force diagram.
+
+<svg data-fig="voimakuvio" viewBox="0 0 600 312" role="img" aria-label="Two force diagrams of the same situation: a crate of 20 kg is pulled along the floor by a rope at a constant velocity. On the left is the student&#x27;s incorrect diagram: the crate is a rectangle, with the weight G from its centre pointing down and the normal force N from the lower surface pointing up, as long as the weight, although the rope lifts the crate. In addition an arrow starts from the centre forward, which does not exist, because no force of its own acts in the direction of motion. On the right is the correct diagram: the weight 196 N down, the normal force 156 N up, that is, shorter than the weight, the tension of the rope 80 N up and to the right at an angle of 30 degrees and the friction 69 N to the left from the lower left corner of the crate. A blue velocity arrow points to the right above the crate." style="max-width:100%;font-size:24px">
+  <line x1="300" y1="12" x2="300" y2="300" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="46" y="7.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{student's drawing}$</div></foreignObject>
+  <foreignObject x="302.5" y="7.5" width="295" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{correct free-body diagram}$</div></foreignObject>
+  <line x1="160" y1="212" x2="218" y2="212" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M207,218.5 L220,212 L207,205.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="227.5" y="197.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <rect x="80" y="112" width="100" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="130" y1="140" x2="130" y2="221" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M130,238 L122,220 L138,220 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="135.5" y="223.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="100" y1="168" x2="100" y2="87" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M100,70 L108,88 L92,88 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="61.5" y="55.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <line x1="180" y1="154" x2="190.5" y2="154" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M207.5,154 L189.5,162 L189.5,146 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="187.5" y="143.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{motion}$</div></foreignObject>
+  <line x1="180" y1="130" x2="200" y2="118.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M214.5,110 L203,126 L195,112 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="220" y="87.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}$</div></foreignObject>
+  <line x1="80" y1="168" x2="62.5" y2="168" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M45.5,168 L63.5,160 L63.5,176 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="15" y="131.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
+  <line x1="460" y1="212" x2="518" y2="212" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M507,218.5 L520,212 L507,205.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="527.5" y="197.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <rect x="380" y="112" width="100" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="430" y1="140" x2="430" y2="221" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M430,238 L422,220 L438,220 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="435.5" y="223.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="400" y1="168" x2="400" y2="107" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M400,90 L408,108 L392,108 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="361.5" y="75.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <line x1="480" y1="140" x2="500" y2="128.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M514.5,120 L503,136 L495,122 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="520" y="97.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}$</div></foreignObject>
+  <line x1="380" y1="168" x2="362.5" y2="168" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M345.5,168 L363.5,160 L363.5,176 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="315" y="131.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
+  <foreignObject x="15" y="273" width="270" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$N = G\ \text{is wrong}$</div></foreignObject>
+  <foreignObject x="315" y="273" width="270" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#2b8a3e">$\Sigma\overline{F} = \overline{0}$</div></foreignObject>
+</svg>
+
+The student's drawing has two errors. The normal force is drawn as long as the weight, although the rope lifts the crate. In addition an arrow $\overline{F}_\text{motion}$ starts from the front of the crate; it does not exist, because no body pushes the crate in the direction of motion. The tension of the rope is drawn correctly.
+
+In the correct free-body diagram the crate is alone, and the forces on it are the weight $\overline{G}$, the normal force $\overline{N}$, the tension of the rope $\overline{T}$ and the sliding friction $\overline{F}_{\mu}$. Choose the $x$-axis to the right and the $y$-axis up. The velocity is constant, so the sum of the forces is zero in both directions.
+
+In the horizontal direction $\Sigma F_x = T\cos 30^\circ - F_{\mu} = 0$ and in the vertical direction $\Sigma F_y = N + T\sin 30^\circ - G = 0$.
+
+The weight is $G = mg = 20\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 196\,\text{N}$. The components of the rope force are $T\sin 30^\circ = 40.0\,\text{N}$ and $T\cos 30^\circ = 69.3\,\text{N}$. The normal force is $N = G - T\sin 30^\circ = 156\,\text{N}$, so it is shorter than the weight. The friction is $F_{\mu} = T\cos 30^\circ = 69.3\,\text{N}$, and its arrow starts at the lower corner of the crate and points opposite to the motion. The arrows in the figure are to scale, and the blue velocity arrow is beside the crate because velocity is not a force.
+
 ## Common mistakes {Yleisiä virheitä}
 - The plan says “measure and calculate”, but it does not say what is kept constant, what is measured with and how the result is obtained from a graph.
 - Two variables change at the same time, so the cause of the change in the result cannot be inferred.

@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "contribution": "Tunti kokoaa FY1:n tutkimustaidot ja FY3–FY5:n kokeet. Ne ovat ylioppilaskokeen kokeellisia tehtävätyyppejä: koesuunnitelma (välineet, muuttujat ja kuvaajasta laskettava tulos), mittausvälineen ja sen resoluution valinta, toistot, systemaattisen virheen tunnistaminen kuvaajan vakiotermistä ja raportin arviointi.",
+  "contribution": "Kokoaa FY1:n tutkimustaidot ja FY3–FY5:n kokeet ylioppilaskokeen kokeellisiksi tehtävätyypeiksi: koesuunnitelma välineineen, muuttujineen ja kuvaajasta laskettavine tuloksineen, mittausvälineen ja sen resoluution valinta, toistot, systemaattisen virheen tunnistaminen kuvaajan vakiotermistä ja raportin arviointi. Taitopolku vie tutkimuskysymyksestä johtopäätökseen, luotettavuuden arviointiin ja menetelmän parantamiseen sekä näyttää, mitä fysikaalisen piirroksen pitää sisältää.",
   "learn": [
-    "suunnittelemaan kokeen, jossa muuttujat ovat hallinnassa ja tulos lasketaan kuvaajasta",
-    "tunnistamaan virhelähteet eli virheiden syyt ja systemaattisen virheen kuvaajasta",
-    "arvioimaan, mitä tutkimusraportista puuttuu, ja kirjoittamaan perustellun johtopäätöksen"
+    "suunnittelemaan kokeen, valitsemaan mittausvälineen epävarmuuden perusteella ja laskemaan tuloksen kuvaajasta",
+    "tunnistamaan virhelähteet ja arvioimaan, mihin suuntaan ja kuinka paljon ne vievät tulosta",
+    "kirjoittamaan perustellun johtopäätöksen ja parannusehdotuksen sekä piirtämään tehtävän vaatiman kuvion"
   ],
   "prior": [
     "Mittaustulos ilmoitetaan keskiarvona ja virhearviona. Virheet ovat karkeita, satunnaisia tai systemaattisia (luku *Mittaaminen ja mittauksen luotettavuus*)",
@@ -202,6 +202,8 @@
       "sections": [
         "Ydinajatus",
         "Kaava",
+        "Taitopolku: tutkimuksesta luotettavaan johtopäätökseen",
+        "Taitopolku: fysikaaliset piirrokset",
         "Yleisiä virheitä",
         "Kertaa tarvittaessa"
       ]
@@ -425,6 +427,77 @@
         }
       ],
       "solution": "**Annettu:** nopeus $v = 1{,}4\\,\\text{m/s}$, ajan epävarmuus $\\Delta t = 0{,}2\\,\\text{s}$, suurin sallittu suhteellinen epävarmuus $\\varepsilon_\\text{max} = 2\\,\\%$\n\n**Kysytty:** lyhin mittausmatka $s_\\text{min}$ metreinä\n\n**Periaate:** Kun aika otetaan käsin, epävarmuus johtuu reaktioajasta. Se on lähes sama lyhyessä ja pitkässä mittauksessa. Siksi suhteellinen epävarmuus $\\tfrac{\\Delta t}{t}$ pienenee, kun mitattava aika kasvaa. Kävelijä liikkuu lähes vakionopeudella. Siksi tasaisen liikkeen malli $s = vt$ antaa matkan ajasta.\n\n**Kaava:** $\\varepsilon = \\dfrac{\\Delta t}{t} \\le \\varepsilon_\\text{max}$, joten $t_\\text{min} = \\dfrac{\\Delta t}{\\varepsilon_\\text{max}}$ ja $s_\\text{min} = v\\,t_\\text{min} = \\dfrac{v\\,\\Delta t}{\\varepsilon_\\text{max}}$\n\n**Muunnokset:** $\\varepsilon_\\text{max} = 2\\,\\% = 0{,}02$; muut suureet ovat perusyksiköissä.\n\n**Sijoitus:** $t_\\text{min} = \\dfrac{0{,}2\\,\\text{s}}{0{,}02} = 10\\,\\text{s}$ ja $s_\\text{min} = 1{,}4\\,\\text{m/s} \\cdot 10\\,\\text{s} = 14\\,\\text{m}$\n\n**Vastaus:** $s_\\text{min} \\approx 14\\,\\text{m}$. Siinä on kaksi merkitsevää numeroa kuten nopeudessa $1{,}4\\,\\text{m/s}$. Epävarmuus $0{,}2\\,\\text{s}$ on vain arvio. Siksi käytännössä valitaan pyöreä matka, esimerkiksi $15\\,\\text{m}$.\n\n**Järkevyys:** $14\\,\\text{m}$:n kävelyyn menee noin $10\\,\\text{s}$, ja $0{,}2\\,\\text{s}$ on siitä $2\\,\\%$. Kolmen metrin matkalla epävarmuus olisi noin $9\\,\\%$."
+    },
+    {
+      "id": "lampotilan-nousu",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Lämpötilan nousun valinta",
+      "prompt": "Opiskelija lämmittää $0{,}300\\,\\text{kg}$ vettä vastuksella, jonka teho on $60{,}0\\,\\text{W}$ ja jonka energia siirtyy kokonaan veteen. Veden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$. Digitaalisen lämpömittarin resoluutio on $0{,}1\\,\\text{K}$, joten lämpötilaeron $\\Delta T = T_2 - T_1$ epävarmuus on kahden lukeman epävarmuus eli $0{,}2\\,\\text{K}$. Suhteellisen epävarmuuden pitää olla enintään $2{,}0\\,\\%$. Kuinka kauan vettä pitää vähintään lämmittää? Vastaa sekunteina.",
+      "answer": 210,
+      "unit": "s",
+      "tolerance": 0.03,
+      "hints": [
+        "Mikä lämpötilan muutos $\\Delta T$ tarvitaan, jotta epävarmuus $0{,}2\\,\\text{K}$ on enintään $2{,}0\\,\\%$ siitä? Käytä $\\varepsilon = \\tfrac{\\Delta(\\Delta T)}{\\Delta T}$.",
+        "Kun $\\Delta T$ on tiedossa, veden saama energia on $Q = cm\\Delta T$. Kuinka kauan teho $P$ tuottaa tämän energian?",
+        "$t = \\tfrac{cm\\Delta T}{P}$, kun $\\Delta T = \\tfrac{0{,}2\\,\\text{K}}{0{,}020} = 10\\,\\text{K}$."
+      ],
+      "mistakes": [
+        {
+          "value": 10,
+          "feedback": "Tämä on pienin lämpötilan nousu kelvineinä. Kysytty on aika: laske sitä vastaava energia $Q = cm\\Delta T$ ja jaa teholla."
+        },
+        {
+          "value": 105,
+          "feedback": "Käytit lämpötilaeron epävarmuutena yhden lukeman resoluutiota $0{,}1\\,\\text{K}$. Erotuksessa on kaksi lukemaa, joten epävarmuus on $0{,}2\\,\\text{K}$ ja tarvittava nousu $10\\,\\text{K}$."
+        },
+        {
+          "value": 12570,
+          "feedback": "Tämä on energia jouleina. Aika saadaan, kun energia jaetaan teholla: $t = \\tfrac{Q}{P}$."
+        }
+      ],
+      "solution": "**Annettu:** $m = 0{,}300\\,\\text{kg}$, $P = 60{,}0\\,\\text{W}$, $c = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, $\\Delta(\\Delta T) = 0{,}2\\,\\text{K}$ ja $\\varepsilon_\\text{max} = 2{,}0\\,\\%$\n\n**Kysytty:** lyhin lämmitysaika $t$ sekunteina\n\n**Periaate:** Suhteellinen epävarmuus pienenee, kun mitattava lämpötilan muutos kasvaa, joten epävarmuusvaatimus antaa pienimmän nousun $\\Delta T$. Vastuksen energia $Pt$ muuttuu veden sisäenergiaksi, ja häviöitä ei oteta huomioon, joten $Pt = cm\\Delta T$.\n\n**Kaava:** $\\varepsilon = \\dfrac{\\Delta(\\Delta T)}{\\Delta T} \\le \\varepsilon_\\text{max}$, joten $\\Delta T_\\text{min} = \\dfrac{\\Delta(\\Delta T)}{\\varepsilon_\\text{max}}$, ja $Pt = cm\\Delta T$ antaa $t = \\dfrac{cm\\Delta T_\\text{min}}{P}$\n\n**Muunnokset:** $\\varepsilon_\\text{max} = 2{,}0\\,\\% = 0{,}020$; muut suureet ovat perusyksiköissä.\n\n**Sijoitus:** $\\Delta T_\\text{min} = \\dfrac{0{,}2\\,\\text{K}}{0{,}020} = 10\\,\\text{K}$ ja $cm = 4190\\,\\text{J/(kg}\\cdot\\text{K)} \\cdot 0{,}300\\,\\text{kg} = 1257\\,\\text{J/K}$ ja $t = \\dfrac{cm\\Delta T_\\text{min}}{P} = \\dfrac{1257\\,\\text{J/K} \\cdot 10\\,\\text{K}}{60{,}0\\,\\text{W}} = \\dfrac{12\\,570\\,\\text{J}}{60{,}0\\,\\text{W}} \\approx 210\\,\\text{s}$\n\n**Vastaus:** $t \\approx 210\\,\\text{s}$ eli noin $3{,}5\\,\\text{min}$. Epävarmuudessa $0{,}2\\,\\text{K}$ on yksi merkitsevä numero, joten tulos annetaan kahdella numerolla.\n\n**Järkevyys:** Lämpötila nousee $10\\,\\text{K}$ muutamassa minuutissa, mikä sopii $60\\,\\text{W}$:n vastukselle ja pienelle vesimäärälle. Pitkässä lämmityksessä lämpöä siirtyy yhä enemmän ympäristöön, joten nousua ei kannata valita tarpeettoman suureksi."
+    },
+    {
+      "id": "virhe-ja-muutos",
+      "stage": "sovella",
+      "type": "choice",
+      "title": "Mikä virhe ja mikä muutos?",
+      "prompt": "Ryhmä mittaa vastuksen resistanssia mittaamalla jännitteen $U$ ja virran $I$ ja sovittaa pisteisiin suoran. Pisteet ovat suoran molemmin puolin, mutta suora leikkaa jänniteakselin kohdassa $U = 0{,}20\\,\\text{V}$ eikä origossa, vaikka Ohmin lain mukaan jännite on nolla, kun virta on nolla. Mikä virhelähde selittää tämän ja mikä muutos mittaukseen poistaa sen?",
+      "choices": [
+        {
+          "text": "Satunnainen lukemisvirhe; mittaukset toistetaan monta kertaa ja lasketaan keskiarvo, jolloin suora siirtyy origoon.",
+          "feedback": "Satunnaisvirhe hajottaa pisteitä molempiin suuntiin eikä siirrä koko suoraa. Pysyvä $0{,}20\\,\\text{V}$:n siirtymä on joka pisteessä sama, joten toistaminen ei poista sitä. Kertaa virhelajit luvussa *Mittaaminen ja mittauksen luotettavuus*."
+        },
+        {
+          "text": "Vastuksen lämpeneminen; virta pidetään päällä vain lyhyen aikaa, jotta vastus ei lämpene.",
+          "feedback": "Lämpeneminen kasvattaisi resistanssia virran kasvaessa, ja suora kaareutuisi ylöspäin. Se ei siirrä suoraa vakiomäärällä, kun virta on pieni. Vakiosiirtymä kertoo mittarin tai kytkennän virheestä."
+        },
+        {
+          "text": "Volttimittarin nollakohta on pielessä; lukema otetaan ilman virtaa ja vähennetään kaikista jännitteistä.",
+          "feedback": "Oikein. Nollakohdan virhe on systemaattinen: kaikki jännitelukemat ovat saman verran liian suuria, joten suora siirtyy pystyakselilla mutta sen kulmakerroin eli resistanssi pysyy ennallaan. Virhe poistetaan mittaamalla nollalukema ja vähentämällä se.",
+          "correct": true
+        },
+        {
+          "text": "Ampeerimittarin sisäinen resistanssi; ampeerimittari vaihdetaan tarkempaan, jolloin suora kääntyy jyrkemmäksi.",
+          "feedback": "Ampeerimittarin resistanssi lisäisi mitattuun resistanssiin vakion eli muuttaisi kulmakerrointa, mutta suora kulkisi silti origon kautta. Mittarin vaihtaminen ei siirrä suoraa pystyakselilla."
+        }
+      ]
+    },
+    {
+      "id": "parannus-kappale",
+      "stage": "sovella",
+      "type": "explain",
+      "title": "Kirjoita parannuskappale",
+      "prompt": "Opiskelija mittaa lasilevyn taitekertoimen lasersäteellä. Hän lukee kulmat kulmakiekolta pinnan suuntaisesta viivasta eikä pinnan normaalista, ja laskee jokaiselta riviltä taitekertoimen $n = \\tfrac{\\sin\\alpha_1}{\\sin\\alpha_2}$ (keksitty aineisto).\n\n| $\\alpha_1$ | $60^\\circ$ | $50^\\circ$ | $40^\\circ$ | $30^\\circ$ |\n|---|---|---|---|---|\n| $\\alpha_2$ | $71^\\circ$ | $65^\\circ$ | $59^\\circ$ | $55^\\circ$ |\n| $n$ | $0{,}92$ | $0{,}85$ | $0{,}75$ | $0{,}61$ |\n\nKirjoita koevastauksen parannuskappale: nimeä virhelähde ja sen laji, arvioi virheen suunta ja suuruus, kuvaile sädekuvio, jolla mittaus tehdään oikein, ja kerro, miten parannus näkyisi aineistossa.",
+      "practice": "Kertaa taittumislaki ja sädekuvion piirtäminen luvussa [*Valon heijastuminen ja taittuminen*](fy7-10.html) ja virhelajit luvussa [*Mittaaminen ja mittauksen luotettavuus*](fy1-3.html). Piirrosten vaatimukset ovat tämän yksikön *Taitopolku*-osassa.",
+      "criteria": [
+        "Vastaus nimeää virheen: kulmat on mitattu pinnasta eikä normaalista, ja kertoo, että virhe on systemaattinen, koska se on samanlainen jokaisella rivillä.",
+        "Vastaus arvioi suunnan ja suuruuden: tulokset $0{,}92 \\ldots 0{,}61$ ovat liian pieniä ja alle $1$, mikä on mahdotonta, ja arvo muuttuu kulman mukana.",
+        "Vastaus kuvaa piirroksen: pinnan normaali katkoviivalla, säteet nuolineen ja kulmat normaalista, esimerkiksi $90^\\circ - 60^\\circ = 30^\\circ$.",
+        "Vastaus sanoo, miten parannus näkyisi: kulmat olisivat $30^\\circ \\ldots 60^\\circ$ ja $19^\\circ \\ldots 35^\\circ$ ja $n$ olisi kaikilla riveillä noin $1{,}5$; toistaminen ei olisi korjannut virhettä."
+      ],
+      "model": "Virhelähde on kulmien mittaus pinnan suuntaisesta viivasta normaalin sijasta. Se on systemaattinen virhe, koska se toistuu samanlaisena jokaisella rivillä, joten toistaminen ja keskiarvo eivät poista sitä. Virhe vie tuloksen liian pieneksi: lasketut arvot $0{,}92$, $0{,}85$, $0{,}75$ ja $0{,}61$ ovat kaikki alle $1$, vaikka taitekerroin on aina yli $1$, ja ne muuttuvat kulman mukana, vaikka $n$ on vakio. Parannukseksi piirrän ensin pinnalle kohtisuoran normaalin katkoviivalla ja mittaan kulmat siitä: tuleva säde nuolineen normaalin toisella puolella ja taittunut säde nuolineen toisella. Tulokulmat ovat silloin $90^\\circ - 60^\\circ = 30^\\circ$, $40^\\circ$, $50^\\circ$ ja $60^\\circ$ ja taitekulmat noin $19^\\circ$, $25^\\circ$, $31^\\circ$ ja $35^\\circ$. Aineistossa $n$ olisi kaikilla riveillä noin $1{,}5$ ($1{,}54$; $1{,}52$; $1{,}49$ ja $1{,}51$) eikä enää muuttuisi kulman mukana."
     },
     {
       "id": "tehtavat",

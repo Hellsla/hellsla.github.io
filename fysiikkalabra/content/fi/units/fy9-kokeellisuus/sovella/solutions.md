@@ -564,3 +564,189 @@ Toinen heikkous on, että jokaisella virralla on vain yksi lukema. Mittaukset to
 ### Hyväksytään myös
 - a-kohdassa kulmakertoimeksi $2{,}4\text{–}2{,}5\,\text{mT/A}$ ja kierrostiheydeksi $1{,}9 \cdot 10^3\text{–}2{,}0 \cdot 10^3\,\text{1/m}$.
 - b-kohdassa $4{,}8\text{–}5{,}0\,\text{A}$, kun kulmakerroin on luettu muista suoran pisteistä.
+
+## fy9-kokeellisuus-s9
+
+### a)
+**Kysytty:** kytkentäkaavio mittauksesta
+**Kuvaaja:** Piirrosmerkit ovat standardin mukaiset: paristossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa, mittarit ovat ympyröitä ja muuttuvassa vastuksessa on vino nuoli. Ampeerimittari mittaa virtaa, joten se kytketään sarjaan pariston ja muuttuvan vastuksen kanssa. Volttimittari mittaa jännitettä, joten se kytketään rinnalle muuttuvan vastuksen kanssa (luku *Mittaukset virtapiirissä*).
+
+<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 300" role="img" aria-label="Kytkentäkaavio mittauksesta. Suorakulmion muotoisessa silmukassa on vasemmalla pystyssä paristo, plusnapa ylhäällä, yläreunassa ampeerimittari eli ympyrä, jossa on A, ja oikeassa reunassa muuttuva vastus eli suorakulmio, jonka läpi on piirretty vino nuoli. Volttimittari eli ympyrä, jossa on V, on omalla johdollaan muuttuvan vastuksen rinnalla: sen johdot liittyvät pisteissä ampeerimittarin oikealla puolella olevaan yläreunan johtoon ja alareunan johtoon. Ampeerimittari on siis pariston ja muuttuvan vastuksen välissä sarjassa, eikä se ole volttimittarin ja pariston välissä." style="max-width:100%;font-size:24px">
+  <polyline points="160,80 470,80 470,270 160,270 160,80" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
+  <polyline points="380,80 380,270" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
+  <circle cx="380" cy="80" r="6" fill="#1f2933"/>
+  <circle cx="380" cy="270" r="6" fill="#1f2933"/>
+  <rect x="130" y="162" width="60" height="16" fill="#ffffff"/>
+  <line x1="136" y1="164" x2="184" y2="164" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="149" y1="176" x2="171" y2="176" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <circle cx="260" cy="80" r="21" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="245" y="65.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
+  <circle cx="380" cy="175" r="21" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="365" y="160.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{V}$</div></foreignObject>
+  <rect x="460" y="150" width="20" height="50" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="446" y1="214" x2="488" y2="147.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M494,138 L492,151 L483,145.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="105" y="135.5" width="22" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="105" y="175.5" width="22" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="30" y="217.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{paristo}$</div></foreignObject>
+  <foreignObject x="357" y="227.5" width="210" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{muuttuva vastus}$</div></foreignObject>
+</svg>
+
+**Mallivastaus:** Silmukassa ovat paristo, ampeerimittari ja muuttuva vastus sarjassa. Volttimittarin johdot liittyvät muuttuvan vastuksen molemmille puolille, joten volttimittari on sen rinnalla. Ampeerimittari on pariston ja volttimittarin liitoskohdan välissä.
+
+### b)
+**Annettu:** $(I, U)$-taulukko; malli $U = E - R I$; ensimmäinen rivi $(0{,}10\,\text{A};\ 4{,}29\,\text{V})$ ja viimeinen rivi $(0{,}50\,\text{A};\ 3{,}37\,\text{V})$
+**Kysytty:** lähdejännite $E$ ja vastus $R$, joka pienentää jännitettä
+**Periaate:** Malli $U = E - R I$ on suoran yhtälö: kun $U$ esitetään virran $I$ funktiona, kulmakerroin on $-R$ ja suoran arvo virralla nolla on $E$. Kulmakerroin luetaan kahdesta kaukana toisistaan olevasta rivistä (luku *Lähdejännite ja sisäinen resistanssi*).
+**Kaava:** $R = -\dfrac{\Delta U}{\Delta I}$ ja $E = U + R I$
+**Muunnokset:** Ei tarvita: suureet ovat jo voltteina ja ampeereina.
+**Sijoitus:** $$
+\begin{aligned}
+R &= -\dfrac{3{,}37\,\text{V} - 4{,}29\,\text{V}}{0{,}50\,\text{A} - 0{,}10\,\text{A}} \\
+&= 2{,}30\,\Omega
+\end{aligned}
+$$ $$
+\begin{aligned}
+E &= 4{,}29\,\text{V} + 2{,}30\,\Omega \cdot 0{,}10\,\text{A} \\
+&= 4{,}52\,\text{V}
+\end{aligned}
+$$
+**Vastaus:** $R \approx 2{,}30\,\Omega$ ja $E \approx 4{,}52\,\text{V}$. Kolme merkitsevää numeroa, koska lukemat ovat kolminumeroisia.
+**Järkevyys:** $E$ vastaa pariston merkintää $4{,}5\,\text{V}$. Viimeinen rivi antaa saman: $E = 3{,}37\,\text{V} + 2{,}30\,\Omega \cdot 0{,}50\,\text{A} = 4{,}52\,\text{V}$.
+
+### c)
+**Annettu:** $R = 2{,}30\,\Omega$, ampeerimittarin resistanssi $R_\text{A} = 0{,}50\,\Omega$
+**Kysytty:** pariston sisäinen resistanssi $R_\text{s}$ ja b-kohdan tuloksen virhe prosentteina
+**Periaate:** Ampeerimittari on pariston ja volttimittarin liitoskohdan välissä, joten jännite pienenee sekä pariston sisäisen resistanssin että ampeerimittarin yli: $U = E - (R_\text{s} + R_\text{A}) I$. Suoran kulmakerroin on siis $-(R_\text{s} + R_\text{A})$, ja $R = R_\text{s} + R_\text{A}$ (luku *Lähdejännite ja sisäinen resistanssi*). Virhe on systemaattinen.
+**Kaava:** $R_\text{s} = R - R_\text{A}$ ja virhe $\dfrac{R - R_\text{s}}{R_\text{s}} \cdot 100\,\% = \dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\%$
+**Muunnokset:** Ei tarvita: kaikki suureet ovat ohmeina.
+**Sijoitus:** $$
+\begin{aligned}
+R_\text{s} &= 2{,}30\,\Omega - 0{,}50\,\Omega \\
+&= 1{,}80\,\Omega
+\end{aligned}
+$$ $$
+\begin{aligned}
+\dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\% &= \dfrac{0{,}50\,\Omega}{1{,}80\,\Omega} \cdot 100\,\% \\
+&\approx 27{,}8\,\%
+\end{aligned}
+$$
+**Vastaus:** Pariston sisäinen resistanssi on $1{,}80\,\Omega$ ja b-kohdan tulos on noin $28\,\%$ liian suuri. Erotus on kahdella desimaalilla, koska ampeerimittarin resistanssin tarkkuus on $0{,}01\,\Omega$.
+**Järkevyys:** Ampeerimittarin osuus b-kohdan tuloksesta on $\tfrac{0{,}50}{2{,}30} \approx 22\,\%$, ja se on merkittävä, koska pariston sisäinen resistanssi on yhtä pieni kuin mittarin. Vanhan pariston resistanssi $1{,}8\,\Omega$ on uutta suurempi, mikä sopii.
+
+### d)
+**Kysytty:** riittääkö toistaminen, kytkennän muutos ja sen näkyminen aineistossa
+**Periaate:** Toistaminen vaimentaa satunnaisvirhettä, mutta systemaattinen virhe on joka mittauksessa samansuuntainen ja pysyy keskiarvossa. Systemaattinen virhe poistetaan muuttamalla menetelmää (luku *Mittaaminen ja mittauksen luotettavuus*).
+**Mallivastaus:** Toistaminen ei riitä. Ampeerimittarin $0{,}50\,\Omega$ pienentää volttimittarin näyttämää joka kerta saman verran, joten viiden mittauksen keskiarvossa virhe on yhä mukana. Se on systemaattinen virhe.
+
+Volttimittari kytketään suoraan pariston napojen yli, jolloin se mittaa vain napajännitteen. Ampeerimittari jää sarjaan muuttuvan vastuksen kanssa ja mittaa edelleen koko virran.
+
+Parannus näkyisi aineistossa. Virralla $0{,}50\,\text{A}$ pariston oma jännitehäviö on $R_\text{s} I = 1{,}80\,\Omega \cdot 0{,}50\,\text{A} = 0{,}90\,\text{V}$ ja jännite olisi $3{,}62\,\text{V}$ eikä $3{,}37\,\text{V}$. Suoran kulmakerroin olisi $-1{,}80\,\Omega$ eikä $-2{,}30\,\Omega$, mutta lähdejännite $4{,}52\,\text{V}$ ei muuttuisi. Tulos $R_\text{s} = 2{,}30\,\Omega$ oli noin $28\,\%$ liian suuri, kun taas lähdejännite oli luotettava.
+
+### Yleisiä virheitä
+- a-kohdassa volttimittari piirretään sarjaan tai ampeerimittari rinnalle, tai piiri jää auki.
+- b-kohdassa kulmakertoimen merkki unohtuu ja $R$ tulee negatiiviseksi, tai $E$ luetaan taulukon ensimmäisestä jännitteestä ilman virran huomioimista.
+- c-kohdassa ampeerimittarin resistanssi lisätään eikä vähennetä ($2{,}80\,\Omega$), tai virhe lasketaan suhteessa b-kohdan tulokseen ($22\,\%$) eikä oikeaan arvoon.
+- d-kohdassa väitetään, että toistaminen poistaa virheen, tai nimetään virhe satunnaiseksi.
+
+### Hyväksytään myös
+- b-kohdassa $R$ välillä $2{,}2\text{–}2{,}4\,\Omega$, kun kulmakerroin on laskettu muista riveistä tai sovitteesta, ja $E$ välillä $4{,}50\text{–}4{,}54\,\text{V}$.
+- c-kohdassa virheeksi $22\,\%$, jos perusteluna on, että ampeerimittarin osuus b-kohdan tuloksesta on $22\,\%$, kun tämä sanotaan selvästi.
+
+## fy9-kokeellisuus-s10
+
+### a)
+**Annettu:** $\alpha_1 = 22^\circ \ldots 72^\circ$ ja $\alpha_2 = 15^\circ \ldots 41^\circ$; malli $n = \dfrac{\sin\alpha_1}{\sin\alpha_2}$
+**Kysytty:** taitekerroin $n$
+**Periaate:** Taittumislaki $\sin\alpha_1 = n \sin\alpha_2$ on suoran yhtälö: kun $\sin\alpha_1$ esitetään $\sin\alpha_2$:n funktiona, kulmakerroin on $n$. Kulmakerroin lasketaan kahdesta kaukana toisistaan olevasta rivistä (luku *Valon heijastuminen ja taittuminen*).
+**Kaava:** $n = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)} = \dfrac{\sin\alpha_{1,6} - \sin\alpha_{1,1}}{\sin\alpha_{2,6} - \sin\alpha_{2,1}}$
+**Muunnokset:** Ei tarvita: kulmat ovat asteina ja laskin käyttää asteita.
+**Sijoitus:** $$
+\begin{aligned}
+n &= \dfrac{\sin 72^\circ - \sin 22^\circ}{\sin 41^\circ - \sin 15^\circ} \\
+&= \dfrac{0{,}951 - 0{,}375}{0{,}656 - 0{,}259} \\
+&= \dfrac{0{,}576}{0{,}397} \\
+&\approx 1{,}45
+\end{aligned}
+$$
+**Vastaus:** $n \approx 1{,}45$. Kulmat on luettu kokonaisina asteina, joten tulos on noin kolmen merkitsevän numeron tarkkuudella.
+**Järkevyys:** Taitekerroin on suurempi kuin $1$, koska valo kulkee levyssä ilmaa hitaammin, ja noin $1{,}5$ on tavallinen muovin arvo.
+
+### b)
+**Kysytty:** sädekuvio tulokulmalla $50^\circ$ ja taitekulma $\alpha_2$
+**Kuvaaja:** Piirretään ensin pinta ja sen normaali katkoviivalla säteen osumapisteeseen. Tuleva säde piirretään ilmasta normaaliin nähden kulmaan $50^\circ$. Valo kulkee levyssä ilmaa hitaammin, joten säde taittuu normaalia kohti. Taitekulma saadaan taittumislaista: $$
+\begin{aligned}
+\sin\alpha_2 &= \dfrac{\sin\alpha_1}{n} \\
+&= \dfrac{\sin 50^\circ}{1{,}49} \\
+&= 0{,}514
+\end{aligned}
+$$ Siis $\alpha_2 = \sin^{-1}(0{,}514) \approx 30{,}9^\circ$.
+
+
+<svg data-fig="fy9ko-s10-kuvio" viewBox="0 0 600 350" role="img" aria-label="Sädekuvio: valonsäde tulee ilmasta akryylilevyyn. Levyn pinta on vaakasuora viiva ja levy sen alapuolella. Pinnan normaali on pystysuora katkoviiva säteen osumapisteessä. Tuleva säde saapuu ylävasemmalta ja muodostaa normaalin kanssa kulman alfa yksi, 50 astetta. Taittunut säde jatkuu levyssä alaoikealle ja muodostaa normaalin kanssa pienemmän kulman alfa kaksi, noin 31 astetta. Molemmat kulmat on mitattu normaalista eikä pinnasta, ja säteissä on nuolet etenemissuuntaan. Ilma on pinnan yläpuolella ja akryyli alapuolella." style="max-width:100%;font-size:24px">
+  <rect x="60" y="170" width="480" height="170" fill="#eef5f9" stroke="none" stroke-width="0"/>
+  <line x1="60" y1="170" x2="540" y2="170" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="300" y1="30" x2="300" y2="340" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 6"/>
+  <path d="M300,90 A80,80 0 0 1 238.5,118.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M300,240 A70,70 0 0 0 336,230" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="185" y1="73.5" x2="285" y2="157" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M298,168 L279,162.5 L289.5,150 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="300" y1="170" x2="368.5" y2="284" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M377,298.5 L361,287.5 L375,279 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="221.5" y="47.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\alpha_1$</div></foreignObject>
+  <foreignObject x="323.5" y="275.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\alpha_2$</div></foreignObject>
+  <foreignObject x="314" y="25.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{normaali}$</div></foreignObject>
+  <foreignObject x="70" y="133.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{ilma}$</div></foreignObject>
+  <foreignObject x="70" y="179.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{akryyli}$</div></foreignObject>
+</svg>
+
+**Mallivastaus:** Kuvassa normaali on katkoviivalla ja molemmat kulmat on mitattu siitä. Tuleva säde saapuu ilmasta kulmassa $50^\circ$, ja taittunut säde jatkuu levyssä normaalin toisella puolella kulmassa $30{,}9^\circ$. Taitekulma on tulokulmaa pienempi, ja säteissä on nuolet etenemissuuntaan.
+
+### c)
+**Annettu:** $\Delta\alpha = 0{,}5^\circ$; tulokulmat $20^\circ$ ja $70^\circ$
+**Kysytty:** $\sin\alpha$:n suhteellinen epävarmuus $\varepsilon$ kummallakin kulmalla
+**Periaate:** Kulman pieni muutos $\Delta\alpha$ muuttaa sinin arvoa $\Delta(\sin\alpha) \approx \cos\alpha \cdot \Delta\alpha$, kun $\Delta\alpha$ on radiaaneina. Suhteellinen epävarmuus on epävarmuus jaettuna mitatulla arvolla (luku *Mittaaminen ja mittauksen luotettavuus*).
+**Kaava:** $\varepsilon = \dfrac{\Delta(\sin\alpha)}{\sin\alpha} = \dfrac{\cos\alpha \cdot \Delta\alpha}{\sin\alpha} = \dfrac{\Delta\alpha}{\tan\alpha}$
+**Muunnokset:** $\Delta\alpha = 0{,}5^\circ \cdot \dfrac{\pi}{180^\circ} = 0{,}00873$
+**Sijoitus:** $$
+\begin{aligned}
+\varepsilon(20^\circ) &= \dfrac{0{,}00873}{\tan 20^\circ} \\
+&\approx 0{,}0240 \\
+&= 2{,}4\,\%
+\end{aligned}
+$$ $$
+\begin{aligned}
+\varepsilon(70^\circ) &= \dfrac{0{,}00873}{\tan 70^\circ} \\
+&\approx 0{,}00318 \\
+&= 0{,}32\,\%
+\end{aligned}
+$$
+**Vastaus:** $\varepsilon(20^\circ) \approx 2{,}4\,\%$ ja $\varepsilon(70^\circ) \approx 0{,}32\,\%$. Kaksi merkitsevää numeroa, koska $\Delta\alpha = 0{,}5^\circ$ on yksinumeroinen arvio. Suurella kulmalla epävarmuus on noin $7{,}5$ kertaa pienempi, joten mittaus on tarkempi.
+**Järkevyys:** Kulman sini kasvaa jyrkästi pienillä kulmilla ja hitaasti suurilla, joten sama lukemisvirhe on suhteessa suurempi, kun kulma on pieni. Mittausalue valitaan siis pääosin suurille tulokulmille. Aivan lähellä $90^\circ$ säde kulkee pinnan suuntaisesti ja sen suunta on vaikea lukea, joten ääripäätä ei käytetä.
+
+### d)
+**Annettu:** nollakohdan lukema $2^\circ$; korjatut kulmat $\alpha_1 = 20^\circ \ldots 70^\circ$ ja $\alpha_2 = 13^\circ \ldots 39^\circ$ (jokaisesta lukemasta vähennetään $2^\circ$)
+**Kysytty:** korjattu taitekerroin sekä virheen laji, suunta ja torjuntakeino
+**Periaate:** Kun säde kulkee normaalia pitkin, tulokulman pitäisi olla nolla. Lukema $2^\circ$ osoittaa, että kulmakiekon nollakohta on $2^\circ$ pielessä, ja jokainen lukema on $2^\circ$ liian suuri. Virhe on systemaattinen, koska se on joka lukemassa samansuuntainen (luku *Mittaaminen ja mittauksen luotettavuus*).
+**Kaava:** $n = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)}$
+**Muunnokset:** Ei tarvita: kulmat ovat asteina.
+**Sijoitus:** $$
+\begin{aligned}
+n &= \dfrac{\sin 70^\circ - \sin 20^\circ}{\sin 39^\circ - \sin 13^\circ} \\
+&= \dfrac{0{,}940 - 0{,}342}{0{,}629 - 0{,}225} \\
+&= \dfrac{0{,}598}{0{,}404} \\
+&\approx 1{,}48
+\end{aligned}
+$$
+**Vastaus:** Korjattu taitekerroin on $n \approx 1{,}48$. Virhe oli systemaattinen ja vei tulosta alaspäin: korjaamaton $1{,}45$ oli noin $2{,}6\,\%$ liian pieni ja korjattu on enää noin $0{,}8\,\%$ alle valmistajan arvon $1{,}49$. Toistaminen ei poistaisi virhettä, koska se on joka kerta sama. Se estetään tarkistamalla nollakohta ennen mittausta lähettämällä säde pitkin normaalia ja vähentämällä lukema kaikista kulmista tai asettamalla kiekko uudelleen.
+**Järkevyys:** Korjattu tulos on lähempänä valmistajan arvoa, ja jäljelle jäävä ero $0{,}01$ on kulmien kokonaislukulukemien tarkkuuden luokkaa.
+
+### Yleisiä virheitä
+- a-kohdassa kulmat mitataan pinnasta eikä normaalista, tai $n$ lasketaan kulmien suhteena $\alpha_1 : \alpha_2$ eikä sinien suhteena.
+- b-kohdassa taittunut säde piirretään normaalista poispäin tai samalle puolelle kuin tuleva säde, ja normaali puuttuu.
+- c-kohdassa epävarmuus jätetään asteiksi laskematta radiaaneiksi, tai todetaan, että pienellä kulmalla mittaus on tarkempi.
+- d-kohdassa kulmakiekon virhe pidetään satunnaisena tai vähennetään vain toisesta kulmasta.
+
+### Hyväksytään myös
+- a-kohdassa $n$ välillä $1{,}43\text{–}1{,}47$, kun sinit on pyöristetty eri tavalla.
+- d-kohdassa $n$ välillä $1{,}46\text{–}1{,}50$, kun sinit on pyöristetty eri tavalla.
