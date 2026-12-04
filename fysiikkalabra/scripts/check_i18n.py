@@ -29,7 +29,7 @@ Exit 1 on any error."""
 import json, re, subprocess, sys, pathlib
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import courses, i18n, inquiry, kaavat
+import courses, i18n, inquiry, kaavat, needs
 
 ROOT = courses.ROOT
 TEXT_KEYS = {"text", "reason_prompt", "pending", "detail", "q", "a", "title", "question", "prompt", "feedback", "model", "hint", "hints", "howto", "calc", "label",
@@ -150,6 +150,9 @@ def check_lesson(fi, tr, lang, errs):
     rel = tr.relative_to(ROOT); S2 = lang in S2_LANGS
     try: key_concepts(json.loads((fi / "meta.json").read_text()), json.loads((tr / "meta.json").read_text()).get("key_concepts"), lang, f"{rel}/meta.json", errs)
     except (OSError, json.JSONDecodeError) as e: errs.append(f"{rel}/meta.json: {e}")
+    try:   # the prerequisite map (work queue 48): the translation's meta.json `prior` has exactly curriculum.json's targets, each with a line
+        for e in needs.lang_problems(fi.name, lang, json.loads((tr / "meta.json").read_text())): errs.append(f"{rel}/{e}")
+    except (OSError, json.JSONDecodeError): pass   # reported above
     for n in courses.TEXT_FILES:
         if n in courses.CODE_FILES: continue
         a, b = courses.lesson_file(fi, n), courses.lesson_file(tr, n)
@@ -159,7 +162,10 @@ def check_lesson(fi, tr, lang, errs):
         if spec.findall(a.read_text()) != spec.findall(b.read_text()):
             errs.append(f"{b.relative_to(ROOT)}: its ```voimakuvio force-diagram specs differ from the Finnish ones (copy them unchanged)")
         if n.endswith(".json"):
-            try: same_data(json.loads(a.read_text()), json.loads(b.read_text()), f"{rel}/{n}", errs)
+            try:
+                ja, jb = json.loads(a.read_text()), json.loads(b.read_text())
+                if n == "meta.json": ja.pop("prior", None); jb.pop("prior", None)   # the prerequisite map is checked above (needs.lang_problems): a list of rows in Finnish, {target: line} in a translation
+                same_data(ja, jb, f"{rel}/{n}", errs)
             except json.JSONDecodeError as e: errs.append(f"{rel}/{n}: {e}")
         else:
             sa, sb = md_shape(a.read_text()), md_shape(b.read_text())
