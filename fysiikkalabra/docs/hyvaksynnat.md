@@ -630,7 +630,7 @@ Koordinaattori näytti chatissa #1070:n (44.7 PR 5) jälkeen-kuvat yksiköistä 
 Opettajan vastaus sanatarkasti: "hyväksyn kuvat ja planeetan pienennyksen".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 206, docs/hyvaksynnat.md`. Myöhempi muutos kuviin (muu kuin main-merge ja tämä pienennys) tarvitsee uuden hyväksynnän.
 
-### B 2026-12-04 klo 03.3x (Suomen aikaa), koordinaattorin chat
+### B 2026-12-04 klo 04.5x (Suomen aikaa), koordinaattorin chat
 
 Koordinaattori kysyi chatissa: "#1072: hyväksytkö lämpöyksikön tilannekuvat? #1073: hyväksytkö FY8:n neljä tekstikorjausta?" Aiemmin näytetyt: #1072:n jälkeen-kuva (fy9-lampo, 7 tilannekuvaa: lämpeneminen, sulaminen, kiehuminen, lämpötasapaino, pituuden ja tilavuuden lämpölaajeneminen, johtuminen) ja #1073:n muutostaulukko alla.
 
