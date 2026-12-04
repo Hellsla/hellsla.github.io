@@ -137,6 +137,7 @@ def page_body(T, m, by_id, pages, chapters):
     title = title_of(T, m, chapters)
     head = (f'<header class="practice-head exam-head"><span class="eyebrow">{T("koetila.eyebrow")}</span><h1>{_h.escape(title)}</h1>'
             f'<p class="lead">{T("koetila.mini_lead", minutes=m["minutes"], points=m["points"])}</p>'
+            f'<p class="kt-abitti"><a href="tvt-abitti2.html">{T("koetila.abitti_link")}</a></p>'   # teacher 2026-12-04 (B 214): same words as the fy9-koe link, under the lead
             + (f'<ul class="kt-rules">{rule}</ul>' if rule else "") + "</header>")
     root = (f'<div class="koetila" id="koetila" data-t="{ui_json(T)}" data-spec=\'{_h.escape(json.dumps(spec, ensure_ascii=False, separators=(",", ":")), quote=True)}\' data-page="mini">'
             f'<noscript><p class="notice" role="note">{T("koetila.nojs")}</p></noscript></div>')
