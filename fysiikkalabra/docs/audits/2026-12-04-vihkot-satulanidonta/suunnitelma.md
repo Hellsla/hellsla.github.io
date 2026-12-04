@@ -1,12 +1,12 @@
 # Vihkot satulanidontaan: osiin jaettu suunnitelma (työjono 16b, vaihe 1)
 
-Opettajan toimeksianto 2026-12-04: koulun monitoimitulostin ei taittanut eikä nitonut 21–56 arkin vihkoa. Jokainen kurssi (FY1–FY8, fi ja en) jaetaan osiin, joissa on enintään N A4-arkkia (4 × N A5-sivua), sivumäärä on neljällä jaollinen ja jako on lukujen rajoilla, mieluiten moduulien rajoilla. **N ei ole vielä varmistettu laitteella**; oletus on 15, ja N tulee yhdeksi vakioksi ja komentorivin valitsimeksi (`--max-sheets`).
+Opettajan toimeksianto 2026-12-04: koulun monitoimitulostin ei taittanut eikä nitonut 21–56 arkin vihkoa. Jokainen kurssi (FY1–FY8, fi ja en) jaetaan osiin, joissa on enintään N A4-arkkia (4 × N A5-sivua), sivumäärä on neljällä jaollinen ja jako on lukujen rajoilla, mieluiten moduulien rajoilla. **N ei ole vielä varmistettu laitteella**; oletus on 16 (päivitetty koordinaattorin viestillä, opettajan tieto A3-nidonnasta), ja N tulee yhdeksi vakioksi ja komentorivin valitsimeksi (`--max-sheets`).
 
 Tämä on vaihe 1: ei vielä koodia. Toteutus alkaa, kun #1082 on mainissa ja uudet tekstit on kirjattu (B).
 
 ## 1. Osan rakenne
 
-Osa = kansi, tyhjä sisäkansi, osan sisällys (1 sivu), luvut, tarvittavat tyhjät sivut, takakansi. Kehys vie 4 sivua, joten osan lukuja mahtuu 4 × N − 4 sivua (N = 15: 56, N = 20: 76). Tyhjät sivut tulevat ennen takakantta, jotta takakansi on viimeinen sivu. Tyhjä sivu on valkoinen, numeroimaton eikä siinä ole tekstiä (turvallisin; mitään tekstiä ei lisätä ilman hyväksyntää).
+Osa = kansi, tyhjä sisäkansi, osan sisällys (1 sivu), luvut, tarvittavat tyhjät sivut, takakansi. Kehys vie 4 sivua, joten osan lukuja mahtuu 4 × N − 4 sivua (N = 16: 60, N = 12: 44, N = 20: 76). Tyhjät sivut tulevat ennen takakantta, jotta takakansi on viimeinen sivu. Tyhjä sivu on valkoinen, numeroimaton eikä siinä ole tekstiä (turvallisin; mitään tekstiä ei lisätä ilman hyväksyntää).
 
 Jako: pienin osamäärä, jossa jokainen osa mahtuu rajaan; sen jälkeen mahdollisimman vähän jakoja, jotka halkaisevat moduulin (curriculum.json `themes`); sen jälkeen tasaisimmat osat. Sama jako fi- ja en-vihkoille (lasketaan suuremmista sivumääristä), joten "FY3, osa 2/4" on sama kummallakin kielellä. Sivumäärät ovat nykyisistä julkaistuista PDF:istä (booklets/, 2026-12-04); toteutus laskee ne uudelleen kunkin luvun oikeasta renderöinnistä, joten luvut voivat heilahtaa sivun tai kaksi.
 
@@ -14,7 +14,7 @@ Jako: pienin osamäärä, jossa jokainen osa mahtuu rajaan; sen jälkeen mahdoll
 
 Sisältösivuja = osan luvut; arkkeja = (sisältö + 4 kehyssivua + tyhjät) / 4.
 
-### N = 15: enintään 15 arkkia = 60 A5-sivua, sisältösivuja enintään 56
+### N = 16: enintään 16 arkkia = 64 A5-sivua, sisältösivuja enintään 60
 
 | Kurssi | Osa | Luvut | Moduuli(t) | Sisältösivuja fi / en | Arkkeja fi / en | Tyhjiä sivuja fi / en |
 |---|---|---|---|---|---|---|
@@ -22,10 +22,9 @@ Sisältösivuja = osan luvut; arkkeja = (sisältö + 4 kehyssivua + tyhjät) / 4
 | FY1 | 2/2 | 5–8 | Liike ja aine; Oma tutkimus | 39 / 39 | 11 / 11 | 1 / 1 |
 | FY2 | 1/2 | 1–4 | Energia ja teho | 36 / 36 | 10 / 10 | 0 / 0 |
 | FY2 | 2/2 | 5–8 | Energiantuotanto ja ympäristö | 42 / 43 | 12 / 12 | 2 / 1 |
-| FY3 | 1/4 | 1–4 | Voima, työ ja lämpötila | 41 / 41 | 12 / 12 | 3 / 3 |
-| FY3 | 2/4 | 5–9 | Paine, lämpö ja olomuodot | 52 / 53 | 14 / 15 | 0 / 3 |
-| FY3 | 3/4 | 10–13 | Laajeneminen ja kaasut | 44 / 44 | 12 / 12 | 0 / 0 |
-| FY3 | 4/4 | 14–16 | Energia ja ympäristö | 32 / 33 | 9 / 10 | 0 / 3 |
+| FY3 | 1/3 | 1–6 | Voima, työ ja lämpötila; Paine, lämpö ja olomuodot (osa) | 59 / 60 | 16 / 16 | 1 / 0 |
+| FY3 | 2/3 | 7–11 | Paine, lämpö ja olomuodot (osa); Laajeneminen ja kaasut (osa) | 55 / 55 | 15 / 15 | 1 / 1 |
+| FY3 | 3/3 | 12–16 | Laajeneminen ja kaasut (osa); Energia ja ympäristö | 55 / 56 | 15 / 15 | 1 / 0 |
 | FY4 | 1/4 | 1–5 | Liikkeen kuvaaminen; Newtonin lait ja voimat (osa) | 50 / 51 | 14 / 14 | 2 / 1 |
 | FY4 | 2/4 | 6–9 | Newtonin lait ja voimat (osa) | 43 / 43 | 12 / 12 | 1 / 1 |
 | FY4 | 3/4 | 10–12 | Mekaaninen energia | 32 / 33 | 9 / 10 | 0 / 3 |
@@ -42,13 +41,54 @@ Sisältösivuja = osan luvut; arkkeja = (sisältö + 4 kehyssivua + tyhjät) / 4
 | FY7 | 2/4 | 5–8 | Induktio ja sähköenergia | 46 / 49 | 13 / 14 | 2 / 3 |
 | FY7 | 3/4 | 9–12 | Säteily ja valon eteneminen | 48 / 51 | 13 / 14 | 0 / 1 |
 | FY7 | 4/4 | 13–16 | Valon aaltoilmiöt | 52 / 52 | 14 / 14 | 0 / 0 |
-| FY8 | 1/5 | 1–4 | Kvantittuminen ja atomi (osa) | 46 / 47 | 13 / 13 | 2 / 1 |
-| FY8 | 2/5 | 5–7 | Kvantittuminen ja atomi (osa); Kvanttiteknologia | 37 / 40 | 11 / 11 | 3 / 0 |
-| FY8 | 3/5 | 8–11 | Atomiydin ja ydinenergia | 50 / 52 | 14 / 14 | 2 / 0 |
-| FY8 | 4/5 | 12–14 | Säteily ja ihminen | 46 / 47 | 13 / 13 | 2 / 1 |
-| FY8 | 5/5 | 15–16 | Hiukkaset ja maailmankaikkeus | 30 / 31 | 9 / 9 | 2 / 1 |
+| FY8 | 1/4 | 1–5 | Kvantittuminen ja atomi | 57 / 59 | 16 / 16 | 3 / 1 |
+| FY8 | 2/4 | 6–9 | Kvanttiteknologia; Atomiydin ja ydinenergia (osa) | 50 / 52 | 14 / 14 | 2 / 0 |
+| FY8 | 3/4 | 10–13 | Atomiydin ja ydinenergia (osa); Säteily ja ihminen (osa) | 56 / 59 | 15 / 16 | 0 / 1 |
+| FY8 | 4/4 | 14–16 | Säteily ja ihminen (osa); Hiukkaset ja maailmankaikkeus | 46 / 47 | 13 / 13 | 2 / 1 |
 
-Yhteensä arkkeja kaikissa osissa: fi 358, en 366. Osia: 29 kieltä kohti.
+
+### N = 12: enintään 12 arkkia = 48 A5-sivua, sisältösivuja enintään 44
+
+| Kurssi | Osa | Luvut | Moduuli(t) | Sisältösivuja fi / en | Arkkeja fi / en | Tyhjiä sivuja fi / en |
+|---|---|---|---|---|---|---|
+| FY1 | 1/3 | 1–2 | Fysiikka ja mittaaminen (osa) | 25 / 25 | 8 / 8 | 3 / 3 |
+| FY1 | 2/3 | 3–4 | Fysiikka ja mittaaminen (osa) | 21 / 22 | 7 / 7 | 3 / 2 |
+| FY1 | 3/3 | 5–8 | Liike ja aine; Oma tutkimus | 39 / 39 | 11 / 11 | 1 / 1 |
+| FY2 | 1/2 | 1–4 | Energia ja teho | 36 / 36 | 10 / 10 | 0 / 0 |
+| FY2 | 2/2 | 5–8 | Energiantuotanto ja ympäristö | 42 / 43 | 12 / 12 | 2 / 1 |
+| FY3 | 1/5 | 1–4 | Voima, työ ja lämpötila | 41 / 41 | 12 / 12 | 3 / 3 |
+| FY3 | 2/5 | 5–7 | Paine, lämpö ja olomuodot (osa) | 31 / 32 | 9 / 9 | 1 / 0 |
+| FY3 | 3/5 | 8–9 | Paine, lämpö ja olomuodot (osa) | 21 / 21 | 7 / 7 | 3 / 3 |
+| FY3 | 4/5 | 10–13 | Laajeneminen ja kaasut | 44 / 44 | 12 / 12 | 0 / 0 |
+| FY3 | 5/5 | 14–16 | Energia ja ympäristö | 32 / 33 | 9 / 10 | 0 / 3 |
+| FY4 | 1/5 | 1–3 | Liikkeen kuvaaminen | 30 / 31 | 9 / 9 | 2 / 1 |
+| FY4 | 2/5 | 4–6 | Newtonin lait ja voimat (osa) | 30 / 30 | 9 / 9 | 2 / 2 |
+| FY4 | 3/5 | 7–9 | Newtonin lait ja voimat (osa) | 33 / 33 | 10 / 10 | 3 / 3 |
+| FY4 | 4/5 | 10–13 | Mekaaninen energia; Liikemäärä ja soveltaminen (osa) | 43 / 44 | 12 / 12 | 1 / 0 |
+| FY4 | 5/5 | 14–16 | Liikemäärä ja soveltaminen (osa) | 34 / 36 | 10 / 10 | 2 / 0 |
+| FY5 | 1/5 | 1–4 | Pyöriminen ja tasapaino; Ympyräliike ja gravitaatio (osa) | 39 / 41 | 11 / 12 | 1 / 3 |
+| FY5 | 2/5 | 5–7 | Ympyräliike ja gravitaatio (osa); Värähtelyt (osa) | 33 / 34 | 10 / 10 | 3 / 2 |
+| FY5 | 3/5 | 8–11 | Värähtelyt (osa); Aaltoliike (osa) | 42 / 43 | 12 / 12 | 2 / 1 |
+| FY5 | 4/5 | 12–14 | Aaltoliike (osa); Ääni (osa) | 37 / 38 | 11 / 11 | 3 / 2 |
+| FY5 | 5/5 | 15–17 | Ääni (osa) | 35 / 36 | 10 / 10 | 1 / 0 |
+| FY6 | 1/5 | 1–3 | Tasavirtapiirit (osa) | 31 / 32 | 9 / 9 | 1 / 0 |
+| FY6 | 2/5 | 4–7 | Tasavirtapiirit (osa); Sähköenergia ja jännitelähteet (osa) | 42 / 42 | 12 / 12 | 2 / 2 |
+| FY6 | 3/5 | 8–10 | Sähköenergia ja jännitelähteet (osa); Sähkövaraus ja sähkökenttä (osa) | 34 / 36 | 10 / 10 | 2 / 0 |
+| FY6 | 4/5 | 11–13 | Sähkövaraus ja sähkökenttä (osa) | 39 / 40 | 11 / 11 | 1 / 0 |
+| FY6 | 5/5 | 14–16 | Komponentit ja turvallisuus | 37 / 40 | 11 / 11 | 3 / 0 |
+| FY7 | 1/6 | 1–2 | Magneettikenttä ja magneettinen voima (osa) | 27 / 28 | 8 / 8 | 1 / 0 |
+| FY7 | 2/6 | 3–5 | Magneettikenttä ja magneettinen voima (osa); Induktio ja sähköenergia (osa) | 33 / 34 | 10 / 10 | 3 / 2 |
+| FY7 | 3/6 | 6–8 | Induktio ja sähköenergia (osa) | 35 / 37 | 10 / 11 | 1 / 3 |
+| FY7 | 4/6 | 9–10 | Säteily ja valon eteneminen (osa) | 24 / 26 | 7 / 8 | 0 / 2 |
+| FY7 | 5/6 | 11–13 | Säteily ja valon eteneminen (osa); Valon aaltoilmiöt (osa) | 38 / 39 | 11 / 11 | 2 / 1 |
+| FY7 | 6/6 | 14–16 | Valon aaltoilmiöt (osa) | 38 / 38 | 11 / 11 | 2 / 2 |
+| FY8 | 1/6 | 1–3 | Kvantittuminen ja atomi (osa) | 35 / 36 | 10 / 10 | 1 / 0 |
+| FY8 | 2/6 | 4–6 | Kvantittuminen ja atomi (osa); Kvanttiteknologia (osa) | 34 / 37 | 10 / 11 | 2 / 3 |
+| FY8 | 3/6 | 7–9 | Kvanttiteknologia (osa); Atomiydin ja ydinenergia (osa) | 38 / 38 | 11 / 11 | 2 / 2 |
+| FY8 | 4/6 | 10–12 | Atomiydin ja ydinenergia (osa); Säteily ja ihminen (osa) | 42 / 44 | 12 / 12 | 2 / 0 |
+| FY8 | 5/6 | 13–14 | Säteily ja ihminen (osa) | 30 / 31 | 9 / 9 | 2 / 1 |
+| FY8 | 6/6 | 15–16 | Hiukkaset ja maailmankaikkeus | 30 / 31 | 9 / 9 | 2 / 1 |
+
 
 ### N = 20: enintään 20 arkkia = 80 A5-sivua, sisältösivuja enintään 76
 
@@ -78,12 +118,11 @@ Yhteensä arkkeja kaikissa osissa: fi 358, en 366. Osia: 29 kieltä kohti.
 | FY8 | 3/4 | 11–14 | Atomiydin ja ydinenergia (osa); Säteily ja ihminen | 60 / 62 | 16 / 17 | 0 / 2 |
 | FY8 | 4/4 | 15–16 | Hiukkaset ja maailmankaikkeus | 30 / 31 | 9 / 9 | 2 / 1 |
 
-Yhteensä arkkeja kaikissa osissa: fi 349, en 359. Osia: 23 kieltä kohti.
-
-Havainnot:
-- N = 15: 29 osaa kieltä kohti (358 arkkia fi). Vain FY4, FY5 ja FY8 halkaisevat moduulin kerran; muiden kurssien kaikki jaot ovat moduulirajoilla. Yksikään osa ei ylitä 14 arkkia (en 15).
-- N = 20: 23 osaa kieltä kohti (349 arkkia fi), mutta kuusi kurssia (FY3–FY8) halkaisee moduulin, koska kaksi moduulia ei mahdu yhteen. Jos moduulirajat halutaan N = 20:lläkin, jako on sama kuin N = 15:llä (enemmän, pienempiä osia); valitaan, kun laitteen raja tiedetään.
-- FY3-en N = 15: osa 2/4 on 15 arkkia (raja). FY7 N = 20: osa 2/3 on 76 sisältösivua en (raja); pienikin kasvu lisäisi osan, minkä työkalu hoitaa itse (jako lasketaan aina toteutuneista sivumääristä).
+Yhteenveto:
+- N = 16: 27 osaa kieltä kohti, arkkeja yhteensä fi 355, en 362; moduulin halkaisevat kurssit: FY3, FY4, FY5, FY8.
+- N = 12: 37 osaa kieltä kohti, arkkeja yhteensä fi 372, en 377; moduulin halkaisevat kurssit: FY1, FY3, FY4, FY5, FY6, FY7, FY8.
+- N = 20: 23 osaa kieltä kohti, arkkeja yhteensä fi 349, en 359; moduulin halkaisevat kurssit: FY3, FY4, FY5, FY6, FY7, FY8.
+- Oletus N = 16 (opettaja: tulostin on nitonut 64-sivuisen A4-vihkon A3-arkeille = 16 A3-arkkia keskinidottuna). N on varmistettu vain A3-arkeille; A4-R-syötöllä raja voi olla pienempi tai tuki eri. Opettaja testaa 2 arkin (sivut 1–8) tulosteen A4-R:llä; N 12 ja 20 ovat vertailu. N vaihtuu yhdellä vakiolla.
 
 ## 3. Mitä jokaisesta osasta syntyy
 
@@ -125,4 +164,4 @@ Kohtien 1 ja 3 muoto "osa 2/4" on opettajan oma esimerkki. Kohdat 6–9 ovat var
 ## 7. Aikataulu ja riippuvuudet
 
 - Vaihe 1 (nyt): tämä suunnitelma, taulukko ja kuvat; opettajan hyväksyntä ja B-kirjaus teksteille 1–9.
-- Vaihe 2: kun #1082 (kansi) on mainissa: yhdistä main haaraan, toteuta `print_book.py` (osat, asemointi, `--max-sheets`, oletus 15), `booklets.py` ja `booklets.json` (osat) sekä Vihkot-sivu, tee kaikki vihkot, lisää testi.
+- Vaihe 2: kun #1082 (kansi) on mainissa: yhdistä main haaraan, toteuta `print_book.py` (osat, asemointi, `--max-sheets`, oletus 16), `booklets.py` ja `booklets.json` (osat) sekä Vihkot-sivu, tee kaikki vihkot, lisää testi.
