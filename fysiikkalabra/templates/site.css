@@ -1038,6 +1038,10 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
    lesson.js sets --toc-h to the bar's height. */
 @media (max-width:37.5rem) and (min-height:34rem){
   .sim-stick #sim.sim-fits:not(.sim-expanded) #sim-root>.sim-canvas{position:sticky;top:var(--toc-h,3.6rem);z-index:4;background:var(--surface);padding-bottom:.35rem;margin-bottom:-.35rem;box-shadow:0 .5rem .45rem -.45rem rgba(20,23,30,.18)}
+  /* the shadow reaches .5rem under the picture and is painted over what follows (z-index 4): with the canvas's own
+     -.35rem margin the next block began only .15rem under it, so the shadow lay across the tops of the buttons (FY5
+     finding, en fy5-3 at 390 px). The block after the picture now starts .5rem under the picture's edge. */
+  .sim-stick #sim.sim-fits:not(.sim-expanded) #sim-root>.sim-canvas+*{margin-top:.85rem}
 }
 @container content (min-width:62.5rem){
   /* a figure beside the paragraph it explains, when the two are about as tall (build.py fig_side); the text after the
