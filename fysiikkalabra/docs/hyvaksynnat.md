@@ -770,3 +770,32 @@ Koordinaattori kertoi chatissa, että #1079:n (44.3 a, fy9-mittaaminen) `check_i
 
 Opettajan vastaus sanatarkasti: "A".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 228, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 18.0x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori esitti chatissa päätöslistan neljästä suunnitelmasta (A painosmalli 2027, päätökset 1–7; B satunnaistetut rutiiniharjoitukset, PR #1089, päätökset 1–14 ja tekstit T1–T7; C YO-tehtävien hakemisto, PR #1090, jäljellä päätökset 3, 4, 5, 7, 9, 10, 11 ja tekstit T1–T4; D esitietokartta, PR #1091, P1–P10 ja tekstit T2, T4), jokaiselle koordinaattorin suositus ("Suositus"), ja kirjoitti: "Voit vastata kaikkeen yhdellä sanalla, 'suositusten mukaan', tai poiketa numeroidusta kohdasta." Teksti T1–T7 (B) ja T1–T4 (C) sekä T2 ja T4 (D) olivat listassa sellaisinaan fi; en ja fi-easy on suunnitelmien tauluissa (kuuluvat A1:een, kun suomi on hyväksytty).
+
+| # | PR | kohde | mitä hyväksytään (koordinaattorin suositus) |
+|---|---|---|---|
+| 229 | – | A painosmalli 2027, päätökset 1–7 | (1) fi ja en jäädytetään, fi-easy seuraa fi:tä; (2) auditointien Minor-löydökset ja uudet piirrokset vuosikierrokseen, paitsi piirrosvirheet; (3) korjauksen PDF päivitetään heti versionumerolla (2027.1, …); (4) kirjoitusvirheet, jotka eivät muuta merkitystä, odottavat vuosikierrosta; (5) heti-korjaus saa rajatun delta-katselmoinnin; (6) CI-vartija: jäädytettyyn yksikköön koskeva PR vaatii korjaus- tai ehdotusrivin; (7) painosten nimet 2027 ja 2028. Jäädytys alkaa, kun FY8:n vihko on tulostettu ja hyväksytty; vihkon sisältö = teoria, esimerkit, kaavat, kuvat; vuosikierros kesä–heinäkuussa; ehdotukset `docs/painos/2027/ehdotukset.tsv`:ään. |
+| 230 | #1089 | B rutiiniharjoitukset, päätökset 1–14 | (1) B: vastaus lasketaan vain Pythonissa, Python generoi ilmentymätaulukon (200–300 riviä/variantti), selain arpoo; (2) (b) kurssin oma sivu + laatta + automaattinen linkki luvuista; (3) (a) sama kuin muissa tehtävissä, `sn`-huomautus vain `sn`-pohjassa; (4) suuruusluokan väli 2,5…3,5 pois pohjasta, FY1-tekstin sääntö opettajan vahvistettavaksi; (5) pyöristys puoliksi ylöspäin, tasapelit pois; (6) (b) vain laskurit per pohja; (8) pilotti viisi pohjaa FY1:lle kahdessa sisältö-PR:ssä; (9) yksi sekoitettu vaikeustaso; (10) automaattinen linkki fy1-2:een ja fy1-5…7:ään; (11) kolme katselmointia per pohja; (12) uusi `/rutiinit`-komento; (13) N = 300; (14) CI generoi tiedoston, ei committoida. |
+| 231 | #1089 | B rutiiniharjoitukset, tekstit T1–T7 | Hyväksytään sellaisinaan (fi): T1 "Rutiiniharjoitukset"; T2 "Uusi tehtävä"; T3 "Heti oikein: {{ok}}/{{n}}"; T4 "Harjoittele lisää: …" (taidon nimi pohjasta); T5 Tietosuoja-rivi "Rutiiniharjoitusten laskurit (oikein ja yritetty, ei vastauksia)"; T6 "Tyhjennä rutiiniharjoitusten tiedot"; T7 "Arvo on oikein. Vastauksessa pitää olla {{n}} merkitsevää numeroa." Pohjakohtaiset tekstit T8–T9 hyväksytään pohjan katselmoinnin yhteydessä. |
+| 232 | #1090 | C YO-hakemisto, päätökset 3, 4, 5, 7, 9, 10, 11 | (3) lohko *Testaa ja arvioi* -vaiheen viimeisenä; (4) T1–T4 sellaisinaan, `aihe`-rivit vain suomeksi; (5) 0–6 riviä per luku, uusimmat ensin; (7) hyvän vastauksen piirteet vain linkkinä; (9) vanhan opetussuunnitelman tehtävät mukaan, kun sisältö kuuluu LOPS 2019:n moduuliin, ero merkitään; (10) linkkivalvonta omana viikkotyönkulkunaan, ei estä yhdistämistä; (11) päivitys kaksi kertaa vuodessa lopullisten piirteiden jälkeen. Aiemmin ratkaistu (2026-12-04): YTL:ltä ei kysytä; pilotissa vain Osa II; pilotti FY6; luokittelu tehdään itse. |
+| 233 | #1090 | C YO-hakemisto, tekstit T1–T4 | Hyväksytään sellaisinaan suunnitelman kohdan 6 mukaan (fi; en ja fi-easy A1). |
+| 234 | #1091 | D esitietokartta, P1–P10 | P1 *Pohjatiedot* säilyy (ei uutta tekstiä); P2 tallennus `curriculum.json`:n `prior`-kenttään, käännökset `meta.json`:eissa; P3 kohde (ensisijaisesti kortti) + yksi `use`-rivi; P4 matematiikka omana merkintänään, arkitiedon rivit pudotetaan; P5 käänteinen näkymä vain indeksinä ja raporttina; P6 pilotti FY4, FY1 heti perään; P7 kurssikohtaiset täyttö-PR:t (vain yhden kurssin `prior`-kentät ja `meta.json`:it) saavat kulkea rinnakkain ja yhdistyä jäljessä, kun oma CI on vihreä; P8 linkki kortin luvun sivulle; P9 käsite on kortti; P10 vanhat rivit sanasta sanaan, uudet ja muutetut kurssikohtaisena hyväksyntätaulukkona opettajalle. |
+| 235 | #1091 | D esitietokartta, tekstit T2 ja T4 | T2 "Matematiikka" (en "Maths", fi-easy "Matematiikka"); T4 rekisterin pilottiaiheet: Vektorit; Suorakulmaisen kolmion sini ja kosini; Toisen asteen yhtälön ratkaisukaava; Potenssit. Jokainen uusi `use`-rivi hyväksytään erikseen taulukossa (P10). |
+
+Opettajan vastaus sanatarkasti: "Mennään suositusten mukaan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 229–235, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 18.1x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi chatissa, haluaako opettaja vihkojen kansiin Ruukkilabran taustavärin (#f7f3ec); kannet ovat nyt valkoiset (B 216: "Se jättää myös vaaleat reunat, haluan ne pois."), ja koordinaattori kertoi, että ilman vastausta kannet jäävät valkoisiksi. Koordinaattori huomautti, että tulostin jättää tulostumattoman reunan, joka voi näkyä värillisen kannen ympärillä.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 236 | (uusi vihkojen PR) | Vihkojen kansien väri | Kansista tehdään värilliset: kannen tausta on Ruukkilabran taustaväri (#f7f3ec, `--bg`), ei valkoinen. Korvaa B 216:n valkoisen kannen. Kuvien tausta (88 kermataustaista piirrettyä kuvaa ja avaus-SVG:t) muutetaan valkoiseksi vain vihkoissa. Tulostettaessa reunan tulostumattomuus voi näkyä; opettaja päättää tulostuksen jälkeen, jos haluaa muuttaa. |
+
+Opettajan vastaus sanatarkasti: "Haluan värilliset kannet".
+Tulkinta: "värilliset" = Ruukkilabran taustaväri #f7f3ec (koordinaattorin ehdotus; opettaja kirjoitti aiemmin "kannet voisi olla ruukkilab taustavärillä"). Jos tarkoitus oli jokin muu väri, opettaja sanoo ennen toteutusta.
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 236, docs/hyvaksynnat.md`.
