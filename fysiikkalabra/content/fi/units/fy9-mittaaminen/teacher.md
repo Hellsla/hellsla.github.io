@@ -1,12 +1,12 @@
-## Tuntisuunnitelma (75 minuuttia)
+## Tuntisuunnitelma (90 minuuttia)
 
 - **$0$–$5\,\text{min}$, Pohdinta.** Lue alun tilanne ääneen. Parit päättävät, kumman tapa antaa tiheyden, ja kirjoittavat perustelun yhdellä lauseella. Vastausta ei kerrota vielä: tunnin viimeinen tarkistustehtävä palaa samaan kysymykseen.
 - **$5$–$15\,\text{min}$, Ennusta (lähtötasotesti).** Kuusi kysymystä yksin, ilman muistiinpanoja. Pyydä opiskelijoita kirjaamaan, mihin kysymyksiin he vastasivat väärin; palaute kertoo jokaisesta, minkä luvun asia se on.
 - **$15$–$25\,\text{min}$, Tutki.** Parityö: kaasun paine ja lämpötila. Toinen piirtää suoran vihkoon tai kuvaajaohjelmaan, toinen lukee kulmakertoimen ja vakiotermin ja selittää niiden merkityksen. Purkakaa yhdessä, miksi kolmen sadan asteen ekstrapolointi on vain mallin ennuste.
 - **$25$–$35\,\text{min}$, Teoriatiivistelmä.** Käy läpi vaiheketju ja kuvaajan osat. Pysähdy linearisointiin: kysy, mitä akseleille pitäisi laittaa, jos suure on kääntäen verrannollinen toiseen.
-- **$35$–$57\,\text{min}$, Sovella.** Neljä monivalintaa yksin tai pareittain, sitten neljä laskua yksin. Jos aika ei riitä, jätä tunnilta pois *Kolikkopino* ja *Kuula kourussa*; ne jäävät kotiin.
-- **$57$–$70\,\text{min}$, Tarkista osaamisesi.** Kolme tarkistusta yksin ja exit ticket. Selitystehtävään varataan noin viisi minuuttia.
-- **$70$–$75\,\text{min}$, Tehtävät.** Käy yhdessä läpi tehtävän *Tuntematon neste* aineisto: mitä akseleille tulee, mistä pystyakseli kannattaa aloittaa ja miksi rivi $60\,\text{ml}$ on epäilyttävä. Kuvaajan piirtäminen ja sovitus (a- ja b-kohdat, noin $15\,\text{min}$) tehdään kotona paperille. Muut tehtävät ovat kotitehtäviä: *Käsiajanotto urheilupäivänä* ja *Kopiopaperin paksuus ja tiheys* ensin, sitten *Keittiövaa'an tarkistus*, *Leluauton nopeus videolta* ja *Ilma ruiskussa*.
+- **$35$–$72\,\text{min}$, Sovella.** Neljä monivalintaa yksin tai pareittain, sitten neljä laskua yksin. Lisäksi Taitopolku (noin $15\,\text{min}$): käykää läpi teoriatiivistelmän malliesimerkki ja tehkää tehtävät *Nopeus tangentista*, *Työ pinta-alasta* ja *Kirjoita koevastaus*; viimeisessä opiskelija vertaa omaa vastaustaan kriteereihin. Jos aika ei riitä, jätä tunnilta pois *Kolikkopino* ja *Kuula kourussa*; ne jäävät kotiin.
+- **$72$–$85\,\text{min}$, Tarkista osaamisesi.** Kolme tarkistusta yksin ja exit ticket. Selitystehtävään varataan noin viisi minuuttia.
+- **$85$–$90\,\text{min}$, Tehtävät.** Käy yhdessä läpi tehtävän *Tuntematon neste* aineisto: mitä akseleille tulee, mistä pystyakseli kannattaa aloittaa ja miksi rivi $60\,\text{ml}$ on epäilyttävä. Kuvaajan piirtäminen ja sovitus (a- ja b-kohdat, noin $15\,\text{min}$) tehdään kotona paperille. Muut tehtävät ovat kotitehtäviä: *Käsiajanotto urheilupäivänä* ja *Kopiopaperin paksuus ja tiheys* ensin, sitten *Heilurin pituus ja jaksonaika* (laskettu sarake ja linearisointi) ja *Auton jarrutus* (suoran kulmakerroin, pinta-ala, pätevyysalue), sitten *Keittiövaa'an tarkistus*, *Leluauton nopeus videolta* ja *Ilma ruiskussa*.
 
 ## Lähtötasotestin käyttö
 - Lähtötaso 1 ja 2 kertaavat tarkkuuden ja virhelajit, 3, 4 ja 6 kuvaajan ja suoran tulkinnan, ja 5 linearisoinnin. Jos yli kolmasosa ryhmästä vastaa väärin samaan kysymykseen, käy asia läpi taululla ennen Sovella-vaihetta.

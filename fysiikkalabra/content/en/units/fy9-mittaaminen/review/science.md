@@ -1,19 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 74db1531ca3d16e8
+CONTENT-HASH: a7223b85e5df2a79
 
-Delta review, round 2 (work queue 11c): the hint corrections since df89c4b3 in `sovella/tasks.json` (s1 a, s1 d, s2 c, s2 d, s3 a, s4 b, s5 c), checked against rubric, answers, `sovella/solutions.md` and the fi hints.
+Full review, round 7: en unit (unit.md, unit.json, inquiry.json, teacher.md) together with the Sovella task set s1–s10. My round-6 PASS was for hash 63bbcdac556a018a (commit c0302db26). Since then the en unit has one changed line, in unit.md.
 
 ## Blocking
-None. Round 1 blocking item 1 (s1 d, hint 2) is fixed: the hint now uses $\tau_\text{start}$ and $\tau_\text{stop}$, the symbols of the en rubric criteria and the model solution ($t_\text{meas} = t_\text{true} + \tau_\text{stop} - \tau_\text{start}$). The question of which delay adds and which subtracts leaves the sign for the student.
-
-## Polish
 None.
 
+## Polish
+1. s10 c (solutions.md) and the reasonableness step of the inquiry task on the work done by a spring force (carried over from round 6): the first aligned row is a bare expression. The house rule "every chain shows what it computes" would prefer $v(8\,\text{s}) =$ and $\Delta E_\text{p} =$ as row openers. This is presentation only.
+2. s8 c and s2 c (carried over from round 5): $3.6$ vs $3.7$, and about $\pm 20\,\text{kg/m}^3$.
+
 ## Checked
-- s1 a, hint 2: wording only; $v = s/t$ with the mean time, as in the solution (7.294 m/s, not stated).
-- s2 c, hint 3: "by calculating the ratio" (783 kg/m³, ratio 0.78), not stated.
-- s2 d, hint 2: "how many sheets share the uncertainty of the ruler reading" is correct: Δd = Δh/N, so the relative uncertainty is the stack's, N times smaller than for one sheet.
-- s3 a, hint 2: guiding question on the extension of the line and the axes; agrees with the rubric (horizontal axis to zero, marked vertical start, points fill the graph).
-- s4 b, hint 2: "ratio $k$" and $m_\text{weight}$ match the solution; k = 1.0207, 765 g → 749.5 g, not stated. Round 1 polish 1 fixed.
-- s5 c, hint 2: symbol $c$ removed, factor $1.00\,\text{m}/L$ correct. Round 1 polish 2 fixed.
-- Same physics as fi; LaTeX and decimal points correct. Content hash the same at the start and the end.
+- The diff is only the tangent example, Substitution: `= 1.0\,\text{m/s}` became `= 1.0\,\dfrac{\text{m}}{\text{s}}`.
+  - It is the same unit, written stacked.
+  - The value, $(2.00 - 0.00)\,\text{m}/(3.0 - 1.0)\,\text{s} = 1.0\,\text{m/s}$, is unchanged and correct.
+  - It matches the Finnish source (fi unit.md line 630: `1{,}0\,\dfrac{\text{m}}{\text{s}}`).
+  - The Answer line still reads $v \approx 1.0\,\text{m/s}$. Mixing the stacked form and the slash form between the substitution and the answer does not change the meaning.
+- Nothing else changed:
+  - `git diff --stat c0302db26 HEAD -- content/en/units/fy9-mittaaminen` is empty.
+  - `git diff HEAD -- content/en/units/fy9-mittaaminen` shows only this line, in unit.md.
+  - The numeric checks of s1–s10 from rounds 5 and 6 stand.
+- `practice.py check`: OK.
+- `units.py hash fy9-mittaaminen --lang en` gave a7223b85e5df2a79, the hash in the packet.

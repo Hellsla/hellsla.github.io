@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "contribution": "Tällä kertaustunnilla kerrataan FY1:n taitoja: mittaamista ja kuvaajia. Taitoja harjoitellaan ylioppilaskokeen tehtävätyyppien avulla. Tunnilla käsitellään tuloksen epävarmuutta ja tarkkuutta, kuvaajan piirtämistä taulukosta, suoran sovitusta ja linearisointia sekä kulmakertoimen ja vakiotermin yksikköjä ja merkitystä. Lisäksi käsitellään interpolointia ja ekstrapolointia. Lopussa on alkuperäisiä pitkiä tehtäviä. Yksi niistä yhdistää mittaamisen kaasujen tilanyhtälöön.",
+  "contribution": "Tällä kertaustunnilla kerrataan FY1:n taitoja: mittaamista ja kuvaajia. Taitoja harjoitellaan ylioppilaskokeen tehtävätyyppien avulla. Tunnilla käsitellään tuloksen epävarmuutta ja tarkkuutta, kuvaajan piirtämistä taulukosta, suoran sovitusta ja linearisointia sekä kulmakertoimen ja vakiotermin yksikköjä ja merkitystä. Lisäksi käsitellään interpolointia ja ekstrapolointia. Lopussa on alkuperäisiä pitkiä tehtäviä. Yksi niistä yhdistää mittaamisen kaasujen tilanyhtälöön. Taitopolku näyttää, miten aineistosta tehdään kuvaaja ja mitä tangentti ja pinta-ala kertovat.",
   "learn": [
     "piirtämään mittausaineistosta kuvaajan ja valitsemaan siihen sopivan sovituksen.",
-    "tulkitsemaan kulmakertoimen ja vakiotermin yksiköineen eli kertomaan, mitä ne fysiikassa tarkoittavat.",
+    "tulkitsemaan kulmakertoimen, tangentin ja pinta-alan yksiköineen eli kertomaan, mitä ne fysiikassa tarkoittavat.",
     "arvioimaan tuloksen epävarmuuden ja ilmoittamaan tuloksen perustellulla tarkkuudella."
   ],
   "prior": [
@@ -214,6 +214,7 @@
       "sections": [
         "Kokonaiskuva",
         "Kaava",
+        "Taitopolku: aineistosta tulokseen",
         "Yleisiä virheitä",
         "Kertaa tarvittaessa"
       ]
@@ -433,6 +434,81 @@
         }
       ],
       "solution": "**Annettu:** sovitettu suora $\\theta = kt + b$, jossa $k = 4{,}6\\,\\tfrac{{}^\\circ\\text{C}}{\\text{min}}$ ja $b = 14\\,{}^\\circ\\text{C}$. Mittausalue on $0$–$12\\,\\text{min}$. Lämpötila on $\\theta = 60\\,{}^\\circ\\text{C}$.\n\n**Kysytty:** hetki $t$, jolloin lämpötila on $60\\,{}^\\circ\\text{C}$, minuutteina\n\n**Periaate:** Sovitettu suora on veden lämpenemisen malli. Siksi hetki ratkaistaan suoran yhtälöstä. Kulmakerroin on lämpenemisnopeus. Vakiotermi on veden alkulämpötila.\n\n**Kaava:** $\\theta = kt + b$, josta saadaan $t = \\dfrac{\\theta - b}{k}$\n\n**Muunnokset:** Ei tarvita. Celsiusasteet supistuvat, ja aika saadaan minuutteina.\n\n**Sijoitus:** $t = \\dfrac{60\\,{}^\\circ\\text{C} - 14\\,{}^\\circ\\text{C}}{4{,}6\\,\\tfrac{{}^\\circ\\text{C}}{\\text{min}}} = \\dfrac{46\\,{}^\\circ\\text{C}}{4{,}6\\,\\tfrac{{}^\\circ\\text{C}}{\\text{min}}} = 10{,}0\\,\\text{min}$\n\n**Vastaus:** $t \\approx 10\\,\\text{min}$. Vastauksessa on kaksi merkitsevää numeroa, kuten kulmakertoimessa $4{,}6\\,{}^\\circ\\text{C/min}$.\n\n**Järkevyys:** Hetki on mittausalueen $0$–$12\\,\\text{min}$ sisällä. Siksi kyse on interpoloinnista eli arvon lukemisesta mitattujen pisteiden väliltä. Malli on testattu tällä alueella. Kymmenessä minuutissa lämpötila nousee $46\\,{}^\\circ\\text{C}$ alkulämpötilasta $14\\,{}^\\circ\\text{C}$, ja $14 + 46 = 60$."
+    },
+    {
+      "id": "tangentti-nopeus",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Nopeus tangentista",
+      "prompt": "Hissin korkeutta $s$ mitattiin ajan $t$ funktiona (keksitty aineisto). Pisteisiin piirrettiin käyrä. Käyrän tangentti hetkellä $t = 4{,}0\\,\\text{s}$ kulkee pisteiden $(2{,}0\\,\\text{s};\\ 120\\,\\text{cm})$ ja $(7{,}0\\,\\text{s};\\ 870\\,\\text{cm})$ kautta. Mikä on hissin nopeus tuolla hetkellä? Vastaa yksikössä $\\text{m/s}$.",
+      "answer": 1.5,
+      "unit": "m/s",
+      "tolerance": 0.02,
+      "hints": [
+        "Nopeus on $s(t)$-käyrän tangentin kulmakerroin. Mitkä suureet tangentin pisteistä tarvitset, ja missä yksikössä $s$ on?",
+        "$v = \\dfrac{\\Delta s}{\\Delta t}$ tangentilla. Muunna ensin senttimetrit metreiksi: $1\\,\\text{cm} = 0{,}01\\,\\text{m}$.",
+        "$v = \\dfrac{8{,}70\\,\\text{m} - 1{,}20\\,\\text{m}}{7{,}0\\,\\text{s} - 2{,}0\\,\\text{s}}$"
+      ],
+      "mistakes": [
+        {
+          "value": 150,
+          "feedback": "Lukuarvo on oikein yksikössä $\\text{cm/s}$. Muunna matka metreiksi ennen jakamista: $750\\,\\text{cm} = 7{,}50\\,\\text{m}$."
+        },
+        {
+          "value": 124.3,
+          "feedback": "Jaoit tangentin yhden pisteen korkeuden sen ajalla etkä muuntanut senttimetrejä metreiksi. Nopeus hetkellä $4{,}0\\,\\text{s}$ on tangentin kulmakerroin $\\tfrac{\\Delta s}{\\Delta t}$. Muunna matka metreiksi ja laske kulmakerroin kahden pisteen erotuksista."
+        },
+        {
+          "value": 1.243,
+          "feedback": "Jaoit tangentin yhden pisteen korkeuden sen ajalla. Nopeus hetkellä $4{,}0\\,\\text{s}$ on tangentin kulmakerroin $\\tfrac{\\Delta s}{\\Delta t}$, joka lasketaan kahden pisteen erotuksista metreinä."
+        }
+      ],
+      "solution": "**Annettu:** tangentin pisteet $(t_1;\\ s_1) = (2{,}0\\,\\text{s};\\ 120\\,\\text{cm})$ ja $(t_2;\\ s_2) = (7{,}0\\,\\text{s};\\ 870\\,\\text{cm})$\n\n**Kysytty:** nopeus $v$ hetkellä $t = 4{,}0\\,\\text{s}$ yksikössä $\\text{m/s}$\n\n**Periaate:** Nopeus on matkan muutosnopeus. Kun $s(t)$-kuvaaja on käyrä, nopeus hetkellä $t$ on käyrän tangentin kulmakerroin (graafinen derivointi), ja se luetaan tangentin kahdesta kaukana toisistaan olevasta pisteestä.\n\n**Kaava:** $v = \\dfrac{\\Delta s}{\\Delta t} = \\dfrac{s_2 - s_1}{t_2 - t_1}$\n\n**Muunnokset:** $s_1 = 120\\,\\text{cm} \\cdot 0{,}01\\,\\text{m/cm} = 1{,}20\\,\\text{m}$ ja $s_2 = 870 \\cdot 0{,}01\\,\\text{m} = 8{,}70\\,\\text{m}$\n\n**Sijoitus:** $v = \\dfrac{8{,}70\\,\\text{m} - 1{,}20\\,\\text{m}}{7{,}0\\,\\text{s} - 2{,}0\\,\\text{s}} = \\dfrac{7{,}50\\,\\text{m}}{5{,}0\\,\\text{s}} = 1{,}5\\,\\dfrac{\\text{m}}{\\text{s}}$\n\n**Vastaus:** $v \\approx 1{,}5\\,\\text{m/s}$, kaksi merkitsevää numeroa kuten ajoissa $2{,}0\\,\\text{s}$ ja $7{,}0\\,\\text{s}$.\n\n**Järkevyys:** $1{,}5\\,\\text{m/s}$ on tavallisen hissin nopeuden suuruusluokkaa. Tangentin kulmakerroin on positiivinen, koska hissi nousee."
+    },
+    {
+      "id": "tyo-pinta-ala",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Työ pinta-alasta",
+      "prompt": "Jousta venytetään. Venyttävä voima $F$ on verrannollinen venymään $x$. $(x, F)$-kuvaajan suora kulkee origon sekä pisteiden $(4{,}0\\,\\text{cm};\\ 3{,}0\\,\\text{N})$ ja $(12{,}0\\,\\text{cm};\\ 9{,}0\\,\\text{N})$ kautta (keksitty aineisto). Venymä kasvaa arvosta $4{,}0\\,\\text{cm}$ arvoon $12{,}0\\,\\text{cm}$. Kuinka suuren työn venyttävä voima tekee? Vastaa yksikössä $\\text{J}$.",
+      "answer": 0.48,
+      "unit": "J",
+      "tolerance": 0.02,
+      "hints": [
+        "Työ on $F(x)$-kuvaajan ja $x$-akselin välinen pinta-ala. Minkä muotoinen alue venymien $4{,}0\\,\\text{cm}$ ja $12{,}0\\,\\text{cm}$ välille jää?",
+        "Alue on puolisuunnikas. Sen ala on $W = \\tfrac{1}{2}(F_1 + F_2)\\,\\Delta x$. Muunna venymät metreiksi.",
+        "$\\Delta x = 0{,}120\\,\\text{m} - 0{,}040\\,\\text{m}$ ja $W = \\dfrac{1}{2}\\,(3{,}0\\,\\text{N} + 9{,}0\\,\\text{N}) \\cdot \\Delta x$"
+      ],
+      "mistakes": [
+        {
+          "value": 48,
+          "feedback": "Lukuarvo on oikein yksikössä $\\text{N} \\cdot \\text{cm}$. Muunna senttimetrit metreiksi: $8{,}0\\,\\text{cm} = 0{,}080\\,\\text{m}$, jolloin tulo on jouleja."
+        },
+        {
+          "value": 0.54,
+          "feedback": "Laskit kolmion origosta asti ($0$–$12\\,\\text{cm}$). Kysytty työ on vain välillä $4{,}0$–$12{,}0\\,\\text{cm}$, joten alueen vasemmasta reunasta jää pois kolmio $0$–$4{,}0\\,\\text{cm}$."
+        },
+        {
+          "value": 0.72,
+          "feedback": "Kerroit loppuvoiman koko välillä, mutta voima kasvaa välillä. Alue on puolisuunnikas: käytä voimien keskiarvoa $\\tfrac{3{,}0\\,\\text{N} + 9{,}0\\,\\text{N}}{2}$."
+        }
+      ],
+      "solution": "**Annettu:** suora kulkee pisteiden $(x_1;\\ F_1) = (4{,}0\\,\\text{cm};\\ 3{,}0\\,\\text{N})$ ja $(x_2;\\ F_2) = (12{,}0\\,\\text{cm};\\ 9{,}0\\,\\text{N})$ kautta\n\n**Kysytty:** voiman tekemä työ $W$ välillä $x_1 \\ldots x_2$ yksikössä $\\text{J}$\n\n**Periaate:** Työ on voiman ja siirtymän tulo, ja kun voima muuttuu, työ on $F(x)$-kuvaajan ja $x$-akselin välinen pinta-ala (graafinen integrointi). Suoran alle jäävä alue on puolisuunnikas.\n\n**Kaava:** $W = \\tfrac{1}{2}(F_1 + F_2)\\,(x_2 - x_1)$\n\n**Muunnokset:** $x_1 = 4{,}0 \\cdot 0{,}01\\,\\text{m} = 0{,}040\\,\\text{m}$ ja $x_2 = 12{,}0 \\cdot 0{,}01\\,\\text{m} = 0{,}120\\,\\text{m}$\n\n**Sijoitus:** $\\Delta x = 0{,}120\\,\\text{m} - 0{,}040\\,\\text{m} = 0{,}080\\,\\text{m}$\n\n$W = \\dfrac{1}{2}\\,(3{,}0\\,\\text{N} + 9{,}0\\,\\text{N}) \\cdot 0{,}080\\,\\text{m} = 6{,}0\\,\\text{N} \\cdot 0{,}080\\,\\text{m} = 0{,}48\\,\\text{N} \\cdot \\text{m} = 0{,}48\\,\\text{J}$\n\n**Vastaus:** $W \\approx 0{,}48\\,\\text{J}$, kaksi merkitsevää numeroa kuten voimissa.\n\n**Järkevyys:** Jousivakio on $k = \\tfrac{3{,}0\\,\\text{N}}{0{,}040\\,\\text{m}} = 75\\,\\text{N/m}$, ja jousen energian muutos on $$\\begin{aligned} &\\tfrac{1}{2}\\cdot 75\\,\\text{N/m}\\cdot (0{,}120\\,\\text{m})^2 \\\\ &\\quad - \\tfrac{1}{2}\\cdot 75\\,\\text{N/m}\\cdot (0{,}040\\,\\text{m})^2 \\\\ &= 0{,}48\\,\\text{J}, \\end{aligned}$$ sama arvo. Työ on pienempi kuin koko matkan $0$–$12\\,\\text{cm}$ työ $0{,}54\\,\\text{J}$, kuten pitää."
+    },
+    {
+      "id": "koevastaus",
+      "stage": "sovella",
+      "type": "explain",
+      "title": "Kirjoita koevastaus",
+      "prompt": "Auton nopeus kasvaa tasaisesti arvosta $0$ arvoon $12\\,\\text{m/s}$ ajassa $6{,}0\\,\\text{s}$. Siksi $(t, v)$-kuvaaja on suora (keksitty aineisto). Kirjoita koevastaus: kuinka pitkän matkan auto kulkee tänä aikana, ja mikä on sen kiihtyvyys? Perustele kuvaajan avulla.",
+      "practice": "Kertaa pinta-ala ja kulmakerroin tämän yksikön *Taitopolku*-osasta ja kuvaajat luvusta [*Kiihtyvyys ja tasaisesti kiihtyvä liike*](fy4-2.html).",
+      "criteria": [
+        "Vastaus kertoo, että matka on $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala, koska nopeus kertaa aika on matka.",
+        "Vastaus laskee pinta-alan kolmiona $\\tfrac{1}{2} \\cdot 6{,}0\\,\\text{s} \\cdot 12\\,\\text{m/s} = 36\\,\\text{m}$ ja antaa matkan yksikköineen.",
+        "Vastaus kertoo, että kiihtyvyys on suoran kulmakerroin $\\tfrac{\\Delta v}{\\Delta t} = \\tfrac{12\\,\\text{m/s}}{6{,}0\\,\\text{s}} = 2{,}0\\,\\text{m/s}^2$ ja antaa sen yksikön.",
+        "Vastaus sanoo, mistä kuvaajan kohdista luvut luettiin, ennen kuin laskee."
+      ],
+      "model": "Kuvaaja $(t, v)$ on origosta nouseva suora, joten luen siitä kaksi suuretta. Matka on suoran ja vaaka-akselin välisen alueen pinta-ala, koska nopeus kertaa aika on matka. Alue on kolmio, jonka kanta on $6{,}0\\,\\text{s}$ ja korkeus $12\\,\\text{m/s}$: $s = \\tfrac{1}{2} \\cdot 6{,}0\\,\\text{s} \\cdot 12\\,\\text{m/s} = 36\\,\\text{m}$. Kiihtyvyys on suoran kulmakerroin, jonka luen pisteistä $(0;\\ 0)$ ja $(6{,}0\\,\\text{s};\\ 12\\,\\text{m/s})$: $a = \\tfrac{\\Delta v}{\\Delta t} = \\tfrac{12\\,\\text{m/s}}{6{,}0\\,\\text{s}} = 2{,}0\\,\\text{m/s}^2$. Auto kulkee siis $36\\,\\text{m}$ ja kiihtyvyys on $2{,}0\\,\\text{m/s}^2$. Tarkistus: $$\\begin{aligned} s &= \\tfrac{1}{2}at^2 \\\\ &= \\tfrac{1}{2} \\cdot 2{,}0\\,\\text{m/s}^2 \\cdot (6{,}0\\,\\text{s})^2 \\\\ &= 36\\,\\text{m} \\end{aligned}$$"
     },
     {
       "id": "tarkista-1",

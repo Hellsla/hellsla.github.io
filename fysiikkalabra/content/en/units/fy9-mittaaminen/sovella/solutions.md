@@ -677,7 +677,7 @@ $$ on the last, that is, almost constant.
 
 *The whole volume is included.* Without $V_0$ the product $pV$ would seem to grow with the volume, and one could wrongly conclude from the data that Boyle's law does not hold. The amount of substance would also be calculated from the wrong volume.
 
-*Conclusion.* When $V_0 = 1.8\,\text{ml}$ is added to the reading, $p(V + V_0)$ is about $2600\,\text{kPa} \cdot \text{ml}$ over the whole measured range, with less than half a percent of variation. So the data agree with the model, which supports the view that the assumptions held.
+*Conclusion.* When $V_0 = 1.8\,\text{ml}$ is added to the reading, $p(V + V_0)$ is about $2600\,\text{kPa} \cdot \text{ml}$ over the whole measured range, with about half a percent of variation. So the data agree with the model, which supports the view that the assumptions held.
 
 ### Hyväksytään myös
 - In part b, a $(\tfrac{1}{p}, V)$ graph in the unit $\tfrac{1}{\text{kPa}}$, in which case the slope is $2600\,\text{kPa} \cdot \text{ml} = 2.60\,\text{J}$.
@@ -787,7 +787,7 @@ $$, the same range as $15.0 \pm 0.6\,\text{cm}$. The result is, however, an extr
 
 ### a)
 **Find:** a graph whose slope gives $g$, and the line fitted to it
-**Graph:** When a ball falls from rest the acceleration is constant (chapter *Acceleration and uniformly accelerated motion*), so $s = \tfrac{1}{2}gt^2$. Therefore $s$ is directly proportional to $t^2$. $t^2\ (\text{s}^2)$ is chosen for the horizontal axis and $s\ (\text{m})$ for the vertical axis, so that the points lie on a straight line whose slope is $\tfrac{1}{2}g$ (chapter *Graphing and fitting a straight line*). The time is squared for each point, and the points $(t^2,\,s)$ are marked in the graph:
+**Graph:** The acceleration of a falling ball is constant (chapter *Acceleration and uniformly accelerated motion*). When the initial speed is small, $s \approx \tfrac{1}{2}gt^2$, so $s$ is approximately proportional to $t^2$. $t^2\ (\text{s}^2)$ is chosen for the horizontal axis and $s\ (\text{m})$ for the vertical axis, so that the points lie on a straight line whose slope is $\tfrac{1}{2}g$ (chapter *Graphing and fitting a straight line*). The time is squared for each point, and the points $(t^2,\,s)$ are marked in the graph:
 
 | $t\ (\text{s})$ | $0$ | $0.05$ | $0.10$ | $0.15$ | $0.20$ | $0.25$ | $0.30$ | $0.35$ | $0.40$ |
 |---|---|---|---|---|---|---|---|---|---|
@@ -841,9 +841,9 @@ $$, the same range as $15.0 \pm 0.6\,\text{cm}$. The result is, however, an extr
   <foreignObject x="121.5" y="92" width="226" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$\tfrac{1}{2}g = k \approx 5.18\,\text{m/s}^2$</div></foreignObject>
 </svg>
 
-**Model answer:** The points lie well on a straight line, so the model $s \propto t^2$ fits the data.
+**Model answer:** The points lie well on a straight line, so the model $s \propto t^2$ fits the data approximately. The points are, however, slightly concave, which is due to the initial speed of the ball (part c).
 
-The line is not forced through the origin. Its constant term is about $0.01\,\text{m}$, roughly the size of the reading uncertainty of the distance, $0.01\,\text{m}$. It is small, and because the line is not forced through the origin, it does not affect the slope.
+The line is not forced through the origin. Its constant term is about $0.01\,\text{m}$, and no line through the origin fits the points within $\pm 0.01\,\text{m}$, so $s$ is not exactly proportional to $t^2$. The cause is the initial speed (part c).
 
 The vertical differences between the line and the points are at most about $0.008\,\text{m}$, less than the reading uncertainty. The line of the graph is $s \approx 5.18\,\text{m/s}^2 \cdot t^2 + 0.01\,\text{m}$.
 
@@ -885,11 +885,13 @@ $$
 10.35\,\text{m/s}^2 - 9.81\,\text{m/s}^2 &= 0.54\,\text{m/s}^2 \\
 \dfrac{0.54\,\text{m/s}^2}{9.81\,\text{m/s}^2} &\approx 5.5\,\%
 \end{aligned}
-$$ that is $0.54 : 0.147 \approx 3.7$ times the uncertainty. The value $9.81\,\text{m/s}^2$ is outside the uncertainty range $10.19\ldots 10.48\,\text{m/s}^2$, so the difference is not explained by random reading error. The measurement probably has a systematic error.
+$$ that is $0.54 : 0.15 \approx 3.6$ times the uncertainty. The value $9.81\,\text{m/s}^2$ is outside the uncertainty range $10.20\ldots 10.50\,\text{m/s}^2$, so the difference is not explained by random reading error. The measurement probably has a systematic error.
 
 *Air resistance.* Air resistance opposes the motion of the ball, so it would decrease the measured acceleration. The measured value is, however, too large, so air resistance does not explain the difference.
 
-*Possible causes.* An error in the scale: if the distances were measured from the video with a scale in which length is overestimated by about $5.5\,\%$, $g$ is overestimated too.
+*Initial speed.* The first frame is taken only after release, so the ball already has a small speed $v_0$ and $s = \tfrac{1}{2}gt^2 + v_0 t + s_0$ (chapter *Acceleration and uniformly accelerated motion*). Then $s$ is not exactly a linear function of $t^2$: the term $v_0 t = v_0\sqrt{t^2}$ makes the points $(t^2,\,s)$ slightly concave, and a line fitted to them is too steep. A quadratic fit of the $s(t)$ data gives $s \approx 4.88\,t^2 + 0.126\,t + 0.001$, that is $g = 2 \cdot 4.88\,\text{m/s}^2 = 9.77\,\text{m/s}^2$ and $v_0 \approx 0.13\,\text{m/s}$. This differs from the local value by only about $0.4\,\%$. The $5.5\,\%$ difference is therefore an error of the model, not of random reading: the model $s = \tfrac{1}{2}gt^2$ through the origin does not describe a motion with an initial speed, and the slope of the $(t^2,\,s)$ line comes out too large. The constant term $0.01\,\text{m}$ of the line belongs to the same effect.
+
+*Other possible causes.* The initial speed is enough to explain the whole difference, but other systematic errors would also increase the result. An error in the scale: if the distances were measured from the video with a scale in which length is overestimated by about $5.5\,\%$, $g$ is overestimated too.
 
 An error in the time scale: $g = 2s/t^2$, so if the real frame interval is longer than the assumed $0.05\,\text{s}$, the times are underestimated and the calculated $g$ is too large. For the measured $10.35\,\text{m/s}^2$ to really be $9.81\,\text{m/s}^2$, the frame interval would have to be $$
 \begin{aligned}
@@ -898,7 +900,7 @@ An error in the time scale: $g = 2s/t^2$, so if the real frame interval is longe
 \end{aligned}
 $$ that is, about $2.7\,\%$ longer than assumed. The frame rate would then be lower than the nominal one.
 
-*Improvements.* The scale is calibrated with a known length in the plane of the falling line, the frame rate is checked and the drop is repeated several times.
+*Improvements.* The initial speed is allowed for by fitting $s(t)$ with a quadratic polynomial or by starting the measurement exactly at the moment of release. The scale is calibrated with a known length in the plane of the falling line, the frame rate is checked and the drop is repeated several times.
 
 ### Yleisiä virheitä
 - In part a a $(t,s)$ graph is drawn and a line is fitted to it although the points form a curve, or the points are joined with a broken line.
@@ -908,4 +910,88 @@ $$ that is, about $2.7\,\%$ longer than assumed. The frame rate would then be lo
 
 ### Hyväksytään myös
 - In part a the $(t^2,\,s)$ graph can also be drawn with $s$ on the horizontal axis; the slope is then $\tfrac{2}{g}$.
-- In part b a calculator fit gives $g = 10.35\,\text{m/s}^2$; values $10.2$–$10.5\,\text{m/s}^2$ and an uncertainty $0.1$–$0.2\,\text{m/s}^2$ are accepted.
+- In part b a calculator fit gives $g = 10.35\,\text{m/s}^2$; values $10.2$–$10.5\,\text{m/s}^2$ and an uncertainty $0.1$–$0.2\,\text{m/s}^2$ are accepted. A justified quadratic fit to the $s(t)$ data ($g \approx 9.77\,\text{m/s}^2$) is also accepted.
+
+## fy9-mittaaminen-s9
+
+### a)
+**Find:** a graph from whose slope $g$ is obtained, and the calculated columns it needs
+**Principle:** The measurement gives the time of ten swings at lengths in centimetres, but the model gives the period and the length in metres. The model $T = 2\pi\sqrt{L/g}$ is not a line, so it is squared: $T^2 = \dfrac{4\pi^2}{g}\,L$. This has the form $y = kx$ when $y = T^2$ and $x = L$, so the slope is $k = \tfrac{4\pi^2}{g}$ (chapter *Graphing and fitting a straight line*).
+**Model answer:** Three new columns are calculated: the period $T = \dfrac{t_{10}}{10}$, the length in metres $L = L_\text{cm} \cdot 0.01\,\text{m/cm}$ and $T^2$.
+
+| $L\ (\text{m})$ | $0.200$ | $0.300$ | $0.400$ | $0.500$ | $0.600$ | $0.800$ |
+|---|---|---|---|---|---|---|
+| $T\ (\text{s})$ | $0.90$ | $1.10$ | $1.27$ | $1.42$ | $1.55$ | $1.80$ |
+| $T^2\ (\text{s}^2)$ | $0.81$ | $1.21$ | $1.61$ | $2.02$ | $2.40$ | $3.24$ |
+
+The horizontal axis is $L\ (\text{m})$ and the vertical axis $T^2\ (\text{s}^2)$, with evenly spaced scales. The points $(L,\ T^2)$ are marked as separate points and one line is fitted between them. If $(L,\ T)$ were drawn, the points would form a curve from which a slope could not be read. The constant term of the line is about $-0.003\,\text{s}^2$, almost zero, as the model predicts. The line is still not forced through the origin.
+
+### b)
+**Given:** the $(L,\ T^2)$ line of part a
+**Find:** the acceleration of free fall $g$ in $\text{m/s}^2$
+**Principle:** The slope of the line is $\tfrac{4\pi^2}{g}$, so $g$ is obtained from the slope (chapter *Graphing and fitting a straight line*).
+**Reading the graph:** Two points of the line far apart are read: $(0.20\,\text{m};\ 0.805\,\text{s}^2)$ and $(0.80\,\text{m};\ 3.228\,\text{s}^2)$.
+**Formula:** $k = \dfrac{\Delta(T^2)}{\Delta L} = \dfrac{4\pi^2}{g}$, so $g = \dfrac{4\pi^2}{k}$
+**Conversions:** None needed: the lengths are already in metres and the times in seconds.
+**Substitution:** $k = \dfrac{3.228\,\text{s}^2 - 0.805\,\text{s}^2}{0.80\,\text{m} - 0.20\,\text{m}} = 4.038\,\dfrac{\text{s}^2}{\text{m}}$ and $g = \dfrac{4\pi^2}{4.038\,\text{s}^2/\text{m}} = \dfrac{39.48}{4.038}\,\dfrac{\text{m}}{\text{s}^2} = 9.78\,\dfrac{\text{m}}{\text{s}^2}$
+**Answer:** $g \approx 9.78\,\text{m/s}^2$, three significant figures like the slope and the periods.
+**Reasonableness:** The result is close to the local value $9.81\,\text{m/s}^2$: the difference is $0.03\,\text{m/s}^2$, about $0.3\,\%$.
+
+### c)
+**Find:** the period at the length $1.50\,\text{m}$, the reliability of the estimate and the limits of the model
+**Principle:** The measured range is $0.20\ldots 0.80\,\text{m}$. Outside it, extending the line is extrapolation, whose reliability depends on whether the assumptions of the model hold there.
+**Model answer:** From the equation of the line $$\begin{aligned} T^2 &= 4.04\,\text{s}^2/\text{m} \cdot 1.50\,\text{m} \\ &\quad - 0.003\,\text{s}^2 \\ &\approx 6.06\,\text{s}^2, \end{aligned}$$
+
+so $T = \sqrt{6.06\,\text{s}^2} \approx 2.5\,\text{s}$.
+
+The estimate is an extrapolation: $1.50\,\text{m}$ is $\tfrac{1.50}{0.80} \approx 1.9$ times the greatest measured length, so the result is a prediction of the model. It is fairly reliable, because the extrapolation is less than double and the points lie well on a line. The model holds only for small amplitudes, below about $10^\circ$, with a light string and a small bob. At a large amplitude the period is longer than the model gives, so the slope grows and $g$ comes out too small.
+
+### Yleisiä virheitä
+- In part a an $(L,\ T)$ graph is drawn and a line is fitted to it, or the length is not converted to metres.
+- In part a the time of ten swings $t_{10}$ is used as the period without dividing by ten.
+- In part b the slope is taken directly as $g$ ($4.04$) instead of dividing $4\pi^2$ by it: $g = \tfrac{4\pi^2}{k}$, not $k$.
+- In part c the value is given as a certain measured one although it is an extrapolation, or the assumption of a small amplitude is forgotten.
+
+### Hyväksytään myös
+- In part b the calculator's fit gives $g = 9.78\,\text{m/s}^2$; values $9.6$–$10.0\,\text{m/s}^2$ are accepted for a line fitted by eye.
+- In part c $T \approx 2.4$–$2.5\,\text{s}$ is accepted.
+
+## fy9-mittaaminen-s10
+
+### a)
+**Given:** the speed $54.0\,\text{km/h}$ at $t = 2\,\text{s}$ and $11.0\,\text{km/h}$ at $t = 6\,\text{s}$; the braking is steady, so the points of the $(t, v)$ graph lie on a line
+**Find:** the acceleration $a$ during braking in $\text{m/s}^2$
+**Principle:** The slope of the line of the $(t, v)$ graph is the acceleration (chapter *Acceleration and uniformly accelerated motion*). The slope has the unit $\text{m/s}^2$ only if the speed is in $\text{m/s}$, so a calculated column is needed.
+**Formula:** $a = \dfrac{\Delta v}{\Delta t} = \dfrac{v_2 - v_1}{t_2 - t_1}$
+**Conversions:** $1\,\tfrac{\text{km}}{\text{h}} = \dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3.6}\,\tfrac{\text{m}}{\text{s}}$, so $v_1 = \dfrac{54.0}{3.6}\,\text{m/s} = 15.0\,\text{m/s}$ and $v_2 = \dfrac{11.0}{3.6}\,\text{m/s} = 3.06\,\text{m/s}$
+**Substitution:** $a = \dfrac{3.06\,\text{m/s} - 15.0\,\text{m/s}}{6\,\text{s} - 2\,\text{s}} = \dfrac{-11.9\,\text{m/s}}{4.0\,\text{s}} = -2.99\,\dfrac{\text{m}}{\text{s}^2}$
+**Answer:** $a \approx -2.99\,\text{m/s}^2$, three significant figures like the speeds. The minus sign tells that the acceleration is opposite to the velocity, that is the car slows down.
+**Reasonableness:** A deceleration of about $3\,\text{m/s}^2$ is moderate braking, clearly below $g$ (emergency braking is $7$–$9\,\text{m/s}^2$). The rows $t = 3\,\text{s}$ and $t = 5\,\text{s}$ give $a = \dfrac{(21.5 - 43.0)/3.6\,\text{m/s}}{2\,\text{s}} = -2.99\,\text{m/s}^2$, the same value.
+
+### b)
+**Given:** the speeds of part a in $\text{m/s}$: $15.0$ at $0$–$2\,\text{s}$, then a steady decrease to zero at $7\,\text{s}$; $a = -3.0\,\text{m/s}^2$
+**Find:** the distance $s$ travelled from $t = 0$ until the car stops
+**Principle:** Speed times time is distance, so the distance is the area between the $(t, v)$ graph and the horizontal axis (graphical integration). The car stops at $t = 7\,\text{s}$ and travels no distance after that. The region is split into a rectangle and a triangle.
+**Formula:** $s = v_0\,t_1 + \tfrac{1}{2}\,v_0\,t_2$, where $t_1 = 2.0\,\text{s}$ is the time of constant speed and $t_2 = 5.0\,\text{s}$ the braking time
+**Conversions:** The speed $v_0 = 54.0\,\text{km/h} = 15.0\,\text{m/s}$ (part a).
+**Substitution:** $s = 15.0\,\dfrac{\text{m}}{\text{s}} \cdot 2.0\,\text{s} + \dfrac{1}{2} \cdot 15.0\,\dfrac{\text{m}}{\text{s}} \cdot 5.0\,\text{s} = 30.0\,\text{m} + 37.5\,\text{m} = 67.5\,\text{m}$
+**Answer:** $s \approx 67.5\,\text{m}$. Two significant figures ($68\,\text{m}$) are also justified, because the times $2.0\,\text{s}$ and $5.0\,\text{s}$ are given to two figures; both are accepted.
+**Reasonableness:** The braking distance $\dfrac{v_0^2}{2|a|} = \dfrac{(15.0\,\text{m/s})^2}{2 \cdot 3.0\,\text{m/s}^2} = 37.5\,\text{m}$ agrees with the area of the triangle. The mean speed is $\tfrac{67.5\,\text{m}}{7\,\text{s}} = 9.6\,\text{m/s}$, below the initial speed $15\,\text{m/s}$, as it should be.
+
+### c)
+**Find:** why only some of the rows belong to the line of the braking, and what extending it to $8\,\text{s}$ would give
+**Principle:** A fit holds only over the interval in which its assumption is true. The model of the braking is a steady deceleration, and it describes the car only while it moves and brakes.
+**Model answer:** The rows $t = 0\ldots 2\,\text{s}$ are the reaction time: the speed is constant, $54.0\,\text{km/h}$, so the braking has not started yet. The rows $t = 7$ and $8\,\text{s}$ are the speed $0$ of a stopped car. The essential observation is that the speed changes steadily only over $2\ldots 7\,\text{s}$, so the line of the braking is fitted to the rows $t = 2\ldots 6\,\text{s}$. One line is not fitted to the whole data set.
+
+The line of the braking reaches zero at $t \approx 7.0\,\text{s}$. Extended to $8\,\text{s}$ it would give the speed $$\begin{aligned} &15.0\,\text{m/s} \\ &\quad - 2.99\,\text{m/s}^2 \cdot 6\,\text{s} \\ &\approx -2.9\,\text{m/s}, \end{aligned}$$
+
+that is the car would reverse. This is an extrapolation of the model outside its range of validity: a brake stops the car but does not turn it back.
+
+### Yleisiä virheitä
+- In part a the speeds are not converted to $\text{m/s}$ before dividing, so the acceleration comes out in $\text{km/h}$ per second, or the sign of the acceleration is forgotten.
+- In part b the whole interval $0\ldots 8\,\text{s}$ is calculated as one triangle, or only the braking ($37.5\,\text{m}$) is calculated and the constant-speed part is left out.
+- In part c a line is fitted to all nine rows, or a negative speed is accepted as a result.
+
+### Hyväksytään myös
+- In part b the trapezium rule for each one-second interval gives the same value $67.5\,\text{m}$; $66$–$69\,\text{m}$ is accepted for a reading by eye.
+- In part a other pairs of braking rows, for example $t = 3\ldots 6\,\text{s}$, give $-2.96\,\text{m/s}^2$, the same to two figures; $-3.0\,\text{m/s}^2$ is accepted.

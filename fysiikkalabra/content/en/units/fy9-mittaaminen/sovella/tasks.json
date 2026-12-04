@@ -1,5 +1,5 @@
 {
-  "intro": "Eight problems in the style of the matriculation exam bring together the skills of measuring, uncertainty and graphs. Decide yourself how the data should be presented and what is read from the graph, and justify the precision of the result. Two problems start from a ready graph, and one combines measuring with the ideal gas law.",
+  "intro": "Ten problems in the style of the matriculation exam bring together the skills of measuring, uncertainty and graphs. Decide yourself how the data should be presented and what is read from the graph, and justify the precision of the result. Two problems start from a ready graph, and one combines measuring with the ideal gas law. Two tasks practise the path from data to a graph and to analysis.",
   "tasks": [
     {
       "id": "fy9-mittaaminen-s1",
@@ -1077,7 +1077,7 @@
         "fy4-2"
       ],
       "figure": "fy4-2/fall-points",
-      "text": "A steel ball is dropped from a height and filmed on video. From the video the distance $s$ the ball has fallen is measured at nine moments $t$ in the range $0\\ldots 0.40\\,\\text{s}$, at intervals of $0.05\\,\\text{s}$; at $t = 0$ the ball leaves the holder. The uncertainty of reading the distance is estimated to be $0.01\\,\\text{m}$; the times are known exactly from the frame rate. The graph shows the measured points.",
+      "text": "A steel ball is dropped from a height and filmed on video. From the video the distance $s$ the ball has fallen is measured at nine moments $t$ in the range $0\\ldots 0.40\\,\\text{s}$, at intervals of $0.05\\,\\text{s}$; the first frame ($t = 0$) is taken just after the ball has left the holder, so the ball already has a small speed. The uncertainty of reading the distance is estimated to be $0.01\\,\\text{m}$; the times are known exactly from the frame rate. The graph shows the measured points.",
       "parts": [
         {
           "id": "a",
@@ -1085,8 +1085,8 @@
           "points": 5,
           "text": "Present the data as a graph from which the acceleration of free fall can be determined, and fit a straight line to the points. Justify your choice of graph.",
           "hints": [
-            "The ball falls from rest. Which equation describes the distance as a function of time, and how do you turn it into the equation of a line?",
-            "For motion from rest with uniform acceleration $s = \\tfrac{1}{2}gt^2$. Which quantity must go on the horizontal axis for $s$ to be a straight-line function of it, and what is the slope?",
+            "The ball falls freely and its initial speed is small. Which equation describes the distance as a function of time, approximately, and how do you turn it into the equation of a line?",
+            "For uniformly accelerated motion starting almost from rest $s \\approx \\tfrac{1}{2}gt^2$. Which quantity must go on the horizontal axis for $s$ to be a straight-line function of it, and what is the slope?",
             "Calculate $t^2$ for each time (unit $\\text{s}^2$) and mark the points as separate points. Fit one line through the middle of the points and see how close to the origin it crosses the vertical axis compared with the reading uncertainty $0.01\\,\\text{m}$."
           ],
           "criteria": [
@@ -1101,7 +1101,7 @@
               "detail": "$t^2$ has been calculated correctly for each time: $0$, $0.0025$, $0.0100$, $0.0225$, $0.0400$, $0.0625$, $0.0900$, $0.1225$ and $0.1600\\,\\text{s}^2$, and the points are marked as separate points."
             },
             {
-              "text": "Justifies: the ball falls from rest with uniform acceleration, $s = \\tfrac{1}{2}gt^2$, so $s$ is directly proportional to $t^2$ and the graph is a straight line whose slope is $\\tfrac{1}{2}g$.",
+              "text": "Justifies: the ball falls with uniform acceleration and its initial speed is small, so $s \\approx \\tfrac{1}{2}gt^2$, so $s$ is approximately proportional to $t^2$ and the graph is approximately a straight line whose slope is $\\tfrac{1}{2}g$.",
               "tag": "concept",
               "points": 1
             },
@@ -1111,7 +1111,7 @@
               "detail": "One straight line through the points; the line is not forced through the origin and the points are not joined with a broken line."
             },
             {
-              "text": "The constant term of the line is about $0.01\\,\\text{m}$, the size of the reading uncertainty. It is small: every line through the $\\pm 0.01\\,\\text{m}$ ranges of the points crosses the $s$ axis between $+0.003\\ldots{+}0.012\\,\\text{m}$, and no line through the origin fits. Because the line is not forced through the origin, the constant term does not affect the slope.",
+              "text": "The constant term of the line is about $+0.01\\,\\text{m}$. Every line through the $\\pm 0.01\\,\\text{m}$ ranges of the points crosses the $s$ axis between $+0.003\\ldots{+}0.012\\,\\text{m}$, and no line through the origin fits within $\\pm 0.01\\,\\text{m}$. So $s$ is not exactly proportional to $t^2$ (cause: part c).",
               "tag": "graph",
               "points": 1
             }
@@ -1168,13 +1168,13 @@
           "hints": [
             "How large is the difference as a percentage? Is the local value $9.81\\,\\text{m/s}^2$ inside your own uncertainty interval?",
             "Compare the difference with the uncertainty $\\Delta g$: a small difference can come from reading errors, a large one cannot. Which sources of error in video measurement move all the points in the same direction?",
-            "Try how $g = 2\\,\\dfrac{\\Delta s}{\\Delta(t^2)}$ changes if the distance scale or the time interval is wrong by some percentage. Also think in which direction air resistance would change the result."
+            "Try how $g = 2\\,\\dfrac{\\Delta s}{\\Delta(t^2)}$ changes if the distance scale or the time interval is wrong by some percentage. Also think in which direction air resistance would change the result, and whether the ball is exactly at rest in the first frame."
           ],
           "criteria": [
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The difference is $0.54\\,\\text{m/s}^2$, about $5.5\\,\\%$ and more than three times the uncertainty; the value $9.81\\,\\text{m/s}^2$ is outside the uncertainty range $10.19\\ldots 10.48\\,\\text{m/s}^2$, so the difference is not explained by random reading error but points to a systematic error."
+              "detail": "The difference is $0.54\\,\\text{m/s}^2$, about $5.5\\,\\%$ and more than three times the uncertainty; the value $9.81\\,\\text{m/s}^2$ is outside the uncertainty range $10.20\\ldots 10.50\\,\\text{m/s}^2$, so the difference is not explained by random reading error but points to a systematic error."
             },
             {
               "text": "Air resistance would decrease the measured acceleration, not increase it, so it does not explain a result that is too large.",
@@ -1184,10 +1184,10 @@
             {
               "key": "error_sources",
               "points": 1,
-              "detail": "A possible systematic error: an error of about $5.5\\,\\%$ in the length scale, or a frame interval about $2.7\\,\\%$ longer than assumed ($0.0514\\,\\text{s}$ instead of $0.05\\,\\text{s}$)."
+              "detail": "Recognises that the ball already has an initial speed in the first frame ($v_0 \\approx 0.13\\,\\text{m/s}$), so $s = \\tfrac{1}{2}gt^2 + v_0 t + s_0$ is not exactly a straight line against $t^2$ and the slope comes out too large; a quadratic fit of $s(t)$ gives $g \\approx 9.77\\,\\text{m/s}^2$, about $0.4\\,\\%$ from the local value. An error in the length scale ($5.5\\,\\%$) or the frame interval ($2.7\\,\\%$) is also accepted as a possible additional cause."
             },
             {
-              "text": "Proposes a check: calibrating the scale with a known length in the plane of the falling line, checking the frame rate, and repeated drops.",
+              "text": "Proposes a check: allowing for the initial speed with a quadratic fit or starting the measurement at the moment of release, calibrating the scale with a known length in the plane of the falling line, checking the frame rate, and repeated drops.",
               "tag": "experiment",
               "points": 1
             }
@@ -1200,6 +1200,262 @@
         "math": "fy4-2",
         "communication": "fy1-3",
         "concept": "fy4-2"
+      }
+    },
+    {
+      "id": "fy9-mittaaminen-s9",
+      "title": "Pendulum length and period",
+      "source": "example",
+      "source_note": "Invented example data: the numbers are calculated from a model, and small random variation has been added to them, as in a measurement.",
+      "skills": [
+        "fy1-3",
+        "fy1-4",
+        "fy1-8"
+      ],
+      "text": "A group studies how the period $T$ of a simple pendulum depends on the length $L$ of the string. At each length the time of ten swings $t_{10}$ was measured with a stopwatch at a small amplitude (below $10^\\circ$). The lengths are measured from the point of suspension to the centre of the bob.\n\n| $L\\ (\\text{cm})$ | $20.0$ | $30.0$ | $40.0$ | $50.0$ | $60.0$ | $80.0$ |\n|---|---|---|---|---|---|---|\n| $t_{10}\\ (\\text{s})$ | $9.0$ | $11.0$ | $12.7$ | $14.2$ | $15.5$ | $18.0$ |\n\nThe period of a pendulum is described by the model $T = 2\\pi\\sqrt{L/g}$ when the amplitude is small.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "word",
+          "points": 5,
+          "text": "Decide which quantities to calculate and which axes to use so that the acceleration of free fall $g$ can be found from the slope of a line. Calculate the columns you need and justify your choice.",
+          "hints": [
+            "The table has the time of ten swings at lengths in centimetres. Which quantity of the model is the period, and in which unit should the length be?",
+            "Square the model: $T^2 = \\dfrac{4\\pi^2}{g}\\,L$. Between which two quantities is the dependence a line, and what is the slope?",
+            "Calculate $T = t_{10} / 10$, $L$ in metres and $T^2$ for every row. Mark the points $(L,\\ T^2)$ as separate points and fit a line."
+          ],
+          "criteria": [
+            {
+              "text": "Calculates the period $T = \\tfrac{t_{10}}{10}$: $0.90$, $1.10$, $1.27$, $1.42$, $1.55$ and $1.80\\,\\text{s}$, and converts the lengths to metres: $0.200$–$0.800\\,\\text{m}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Justifies: from the model $T^2 = \\tfrac{4\\pi^2}{g}\\,L$, so $T^2$ is directly proportional to the length $L$ and the $(L,\\ T^2)$ graph is a line with the slope $\\tfrac{4\\pi^2}{g}$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "key": "graph_axes",
+              "points": 1,
+              "detail": "$L\\ (\\text{m})$ on the horizontal axis and $T^2\\ (\\text{s}^2)$ on the vertical axis, evenly spaced scales."
+            },
+            {
+              "key": "graph_points",
+              "points": 1,
+              "detail": "$T^2$ is calculated correctly: $0.81$, $1.21$, $1.61$, $2.02$, $2.40$ and $3.24\\,\\text{s}^2$, and the points are marked as separate points."
+            },
+            {
+              "key": "graph_fit",
+              "points": 1,
+              "detail": "One line between the points; the constant term is close to zero ($-0.003\\,\\text{s}^2$), but the line is not forced through the origin."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Determine the acceleration of free fall $g$ from the line of the graph.",
+          "hints": [
+            "Which quantities does the slope relate to in the equation $T^2 = \\tfrac{4\\pi^2}{g}\\,L$? Solve $g$ in symbols.",
+            "$k = \\dfrac{\\Delta (T^2)}{\\Delta L} = \\dfrac{4\\pi^2}{g}$, so $g = \\dfrac{4\\pi^2}{k}$. Read $k$ from two points of the line far apart.",
+            "For example, read the points of the line at $L = 0.20\\,\\text{m}$ and $L = 0.80\\,\\text{m}$ and calculate $k$ in $\\text{s}^2/\\text{m}$."
+          ],
+          "answer": {
+            "value": 9.78,
+            "unit": "m/s^2",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "key": "graph_read",
+              "points": 1,
+              "detail": "The slope is read from two points of the line far apart, for example $(0.20\\,\\text{m};\\ 0.805\\,\\text{s}^2)$ and $(0.80\\,\\text{m};\\ 3.228\\,\\text{s}^2)$: $k \\approx 4.04\\,\\text{s}^2/\\text{m}$."
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$k = \\tfrac{4\\pi^2}{g}$, so $g = \\tfrac{4\\pi^2}{k}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$g = \\dfrac{4\\pi^2}{4.038\\,\\text{s}^2/\\text{m}} \\approx 9.78\\,\\text{m/s}^2$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$g \\approx 9.78\\,\\text{m/s}^2$: three significant figures is the precision of the slope, and the unit is $\\text{m/s}^2$, that is $\\tfrac{\\text{m}}{\\text{s}^2}$."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 3,
+          "text": "Estimate the period when $L = 1.50\\,\\text{m}$ and how reliable the estimate is. In which situation does the model no longer describe the pendulum?",
+          "hints": [
+            "What is the greatest measured length? Is $1.50\\,\\text{m}$ inside the measured range or outside it?",
+            "Extend the line or substitute $L = 1.50\\,\\text{m}$ into the equation of the line and take the square root: $T = \\sqrt{T^2}$. Think about what the model assumes about the amplitude.",
+            "The model $T = 2\\pi\\sqrt{L/g}$ is derived for small angles. What happens to the period when the amplitude grows large, and how does that change the slope and the $g$ calculated from it?"
+          ],
+          "criteria": [
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "From the equation of the line $$\\begin{aligned} T^2 &\\approx 4.04\\,\\text{s}^2/\\text{m} \\cdot 1.50\\,\\text{m} \\\\ &\\approx 6.06\\,\\text{s}^2, \\end{aligned}$$\n\nso $T \\approx 2.5\\,\\text{s}$."
+            },
+            {
+              "text": "States that the estimate is an extrapolation: $1.50\\,\\text{m}$ is about $1.9$ times the greatest measured length $0.80\\,\\text{m}$, so the result is a prediction of the model, not a measured value.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "key": "assumptions",
+              "points": 1,
+              "detail": "The model holds for small amplitudes (below about $10^\\circ$) and a light string. At a large amplitude the period grows, so the slope grows and $g$ comes out too small."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "graph": "fy1-4",
+        "experiment": "fy1-3",
+        "math": "fy1-4",
+        "communication": "fy1-4",
+        "concept": "fy5-9",
+        "transfer": "fy5-9"
+      }
+    },
+    {
+      "id": "fy9-mittaaminen-s10",
+      "title": "Braking of a car",
+      "source": "example",
+      "source_note": "Invented example data: the numbers are calculated from a model, and small random variation has been added to them, as in a measurement.",
+      "skills": [
+        "fy1-4",
+        "fy4-2"
+      ],
+      "text": "A car drives along a straight road and the driver notices an obstacle at the moment $t = 0$. The speed of the car was recorded every second in the log of the speedometer in $\\text{km/h}$.\n\n| $t\\ (\\text{s})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ |\n|---|---|---|---|---|---|---|---|---|---|\n| $v\\ (\\text{km/h})$ | $54.0$ | $54.0$ | $54.0$ | $43.0$ | $32.5$ | $21.5$ | $11.0$ | $0$ | $0$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 4,
+          "text": "Convert the speeds to $\\text{m/s}$ and determine the acceleration of the car during braking from the slope of the line of the $(t, v)$ graph, using the rows $t = 2\\,\\text{s}$ and $t = 6\\,\\text{s}$.",
+          "hints": [
+            "What does the slope of a $(t, v)$ graph describe? In which unit must the speed be given so that the unit of the slope is $\\text{m/s}^2$?",
+            "$a = \\dfrac{\\Delta v}{\\Delta t}$. Convert first: $1\\,\\text{km/h} = \\dfrac{1}{3.6}\\,\\text{m/s}$.",
+            "In the rows $t = 2\\,\\text{s}$ and $t = 6\\,\\text{s}$ the speeds are $54.0\\,\\text{km/h}$ and $11.0\\,\\text{km/h}$. Note the sign of the acceleration."
+          ],
+          "answer": {
+            "value": -2.99,
+            "unit": "m/s^2",
+            "tolerance": 0.02
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$a = \\tfrac{\\Delta v}{\\Delta t}$, the slope of the line of the $(t, v)$ graph."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "Conversion by dividing by $3.6$: $v(2\\,\\text{s}) = 15.0\\,\\text{m/s}$ and $v(6\\,\\text{s}) = 3.06\\,\\text{m/s}$; $a = \\tfrac{3.06 - 15.0}{6 - 2}\\,\\text{m/s}^2 \\approx -2.99\\,\\text{m/s}^2$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Three significant figures; the acceleration is negative because the car slows down, and the unit is $\\text{m/s}^2$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "A deceleration of about $3\\,\\text{m/s}^2$ is moderate braking, clearly below $g$ (emergency braking is $7$–$9\\,\\text{m/s}^2$)."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 5,
+          "text": "What distance does the car travel from $t = 0$ until it stops? Calculate the distance as the area of the $(t, v)$ graph.",
+          "hints": [
+            "The distance is the sum of the products of speed and time, that is the area between the $(t, v)$ graph and the horizontal axis. At which moment does the calculation end?",
+            "Split the region: the constant speed over $0\\ldots 2\\,\\text{s}$ is a rectangle and the braking is a triangle. Which moment ends the triangle?",
+            "Rectangle: $15.0\\,\\text{m/s} \\cdot 2.0\\,\\text{s}$. Triangle: $\\tfrac{1}{2} \\cdot 5.0\\,\\text{s} \\cdot 15.0\\,\\text{m/s}$, when the car stops at $7\\,\\text{s}$."
+          ],
+          "answer": {
+            "value": 67.5,
+            "unit": "m",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "text": "The distance is the area between the $(t, v)$ graph and the horizontal axis. The calculation ends at the stop at $t = 7\\,\\text{s}$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "The region is split into a rectangle $0\\ldots 2\\,\\text{s}$ and a triangle $2\\ldots 7\\,\\text{s}$: $s = v_0 t_1 + \\tfrac{1}{2} v_0 t_2$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\\begin{aligned} s &= 15.0\\,\\text{m/s} \\cdot 2.0\\,\\text{s} \\\\ &\\quad + \\tfrac{1}{2} \\cdot 15.0\\,\\text{m/s} \\cdot 5.0\\,\\text{s} \\\\ &= 30.0\\,\\text{m} + 37.5\\,\\text{m} \\\\ &= 67.5\\,\\text{m} \\end{aligned}$$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$s \\approx 68\\,\\text{m}$ or $67.5\\,\\text{m}$; the unit $\\text{m}$ is the product of the units $\\text{m/s} \\cdot \\text{s}$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The braking distance $37.5\\,\\text{m}$ agrees with the formula $\\tfrac{v_0^2}{2|a|} = \\tfrac{(15.0\\,\\text{m/s})^2}{2 \\cdot 3.0\\,\\text{m/s}^2} = 37.5\\,\\text{m}$."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 3,
+          "text": "The last rows of the log are $t = 7\\,\\text{s}$ and $t = 8\\,\\text{s}$, and the first three rows are the same. Why is the line of the braking fitted to only some of the rows? What would happen if the line of the braking were extended to $t = 8\\,\\text{s}$?",
+          "hints": [
+            "Look at the rows: when does the speed change and when is it constant? Which rows describe the braking?",
+            "The line of the braking is $v = v_0 + a(t - 2\\,\\text{s})$ over the interval in which the car moves and brakes. Calculate its value at $8\\,\\text{s}$.",
+            "The speed cannot become negative after stopping if the brake only slows the car. What is the range of validity of the model?"
+          ],
+          "criteria": [
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "The rows $t = 0\\ldots 2\\,\\text{s}$ are the reaction time, constant speed, and the rows $t = 7$ and $8\\,\\text{s}$ are the speed $0$ of a stopped car: neither belongs to the line of the braking, which covers $2\\ldots 7\\,\\text{s}$."
+            },
+            {
+              "key": "assumptions",
+              "points": 1,
+              "detail": "The line assumes a constant deceleration and holds only while the car moves: it reaches $v = 0$ at $t \\approx 7.0\\,\\text{s}$."
+            },
+            {
+              "text": "Extended to $8\\,\\text{s}$ the line would give the speed $-2.9\\,\\text{m/s}$, that is the car would reverse. This is an extrapolation of the model outside its range of validity, not a physical result.",
+              "tag": "graph",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "graph": "fy1-4",
+        "experiment": "fy1-3",
+        "math": "fy1-4",
+        "communication": "fy1-4",
+        "concept": "fy4-2",
+        "transfer": "fy4-2"
       }
     }
   ]

@@ -1,17 +1,25 @@
 VERDICT: PASS
-CONTENT-HASH: 7a3b9bcc0537b512
+CONTENT-HASH: 877fbf294b61c65a
 
-Delta review, round 2 (work queue 11c): the hint corrections since df89c4b3 in `sovella/tasks.json` (s2 c, s3 a, s4 b, s5 c), checked against rubric, answers and `sovella/solutions.md`.
+Round 6. Since the round-5 PASS (41028175406a58f6, commit c183fe06e), only the math layout has changed (`git diff c183fe06e HEAD`). Long formulas were split into `aligned` rows in four places: inquiry "Työ pinta-alasta" (the Järkevyys step), inquiry "Kirjoita koevastaus" (the model answer's check), and Sovella s9 c and s10 (the model answers and one criterion detail each). Everything else is as it was when it passed in round 5.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- Carried from round 5, unchanged: in s8 b, Hyväksytään myös, a student who uses the accepted quadratic fit is still marked on the uncertainty criterion against extreme lines on $(t^2, s)$.
 
 ## Checked
-- s2 c, hint 3: "laskemalla suhde" is the same physics as before; ρ = 783 kg/m³, ratio 0,78 to water, not stated in the hint.
-- s3 a, hint 2: now a guiding question about the line's extension, the horizontal axis and the start of the vertical axis. It agrees with the rubric (horizontal axis to zero, vertical axis may start e.g. at 100 g when marked, points fill the graph) and no longer states the criterion outright.
-- s4 b, hint 2: "suhteella $k$" and $m_\text{punnus}$ now match the solution (line 414, $m_\text{lukema}$, $m_\text{punnus}$). Through the origin the ratio equals the slope of a; k = 918,6 g / 900 g = 1,0207, corrected 765 g → 749,5 g, not stated in the hint. Round 1 polish 1 is fixed.
-- s5 c, hint 2: the symbol $c$ removed; the factor $1{,}00\,\text{m}/L$ is correct. Round 1 polish 2 is fixed.
-- LaTeX and decimal commas correct. Content hash the same at the start and the end.
+I recomputed every changed value with my own formulas:
+- **Työ pinta-alasta, Järkevyys:** $k = 3{,}0/0{,}040 = 75\,\text{N/m}$. Spreading $\tfrac12 \cdot 75\,\text{N/m}$ over both terms gives $\tfrac12 k(0{,}120)^2 - \tfrac12 k(0{,}040)^2 = 0{,}540 - 0{,}060 = 0{,}48\,\text{J}$, the same as the trapezoid value $6{,}0 \cdot 0{,}080 = 0{,}48\,\text{J}$. The minus sign is on the second row, where it belongs. The unit $\tfrac{\text{N}}{\text{m}}$ is now written $\text{N/m}$, which is the same unit. The comparison value $0{,}54\,\text{J}$ for the full $0$–$12\,\text{cm}$ is unchanged.
+- **Koevastaus:** the check $\tfrac12 \cdot 2{,}0 \cdot 6{,}0^2 = 36\,\text{m}$ is unchanged and equals the triangle area $\tfrac12 \cdot 6{,}0 \cdot 12 = 36\,\text{m}$.
+- **s9 c model answer:** $4{,}04 \cdot 1{,}50 - 0{,}003 = 6{,}057 \approx 6{,}06\,\text{s}^2$, so $T = 2{,}46 \approx 2{,}5\,\text{s}$. The −0,003 term is still there.
+- **s9 c criterion:** $4{,}04 \cdot 1{,}50 = 6{,}06$. As before, it leaves out the intercept, which does not change the value at the stated precision.
+- **s10 model answer:** $15{,}0 - 2{,}99 \cdot 6 = -2{,}94 \approx -2{,}9\,\text{m/s}$. The sign and the conclusion (the car would reverse, i.e. extrapolation beyond the model's range) are unchanged.
+- **s10 criterion:** $15{,}0 \cdot 2{,}0 + \tfrac12 \cdot 15{,}0 \cdot 5{,}0 = 30{,}0 + 37{,}5 = 67{,}5\,\text{m}$, unchanged.
+
+Other checks:
+- **Diff by character:** apart from the `aligned` markup, row breaks and the $\tfrac{\text{N}}{\text{m}} \to \text{N/m}$ notation, no digit, sign or unit changed.
+- **en and fi-easy:** they carry the same re-cut with the same values (decimal point in en).
+- **practice.py check:** OK.
+- **Content hash:** `units.py hash fy9-mittaaminen --lang fi` gave 877fbf294b61c65a at the start and at the end.

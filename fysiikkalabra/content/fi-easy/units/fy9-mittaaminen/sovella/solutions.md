@@ -677,7 +677,7 @@ $$. Tulo on siis melkein vakio.
 
 *Koko tilavuus on mukana.* Ilman $V_0$:aa tulo $pV$ näyttäisi kasvavan, kun tilavuus kasvaa. Silloin aineistosta voisi päätellä väärin, että Boylen laki ei päde. Myös ainemäärä laskettaisiin väärästä tilavuudesta.
 
-*Johtopäätös.* Kun $V_0 = 1{,}8\,\text{ml}$ lisätään lukemaan, $p(V + V_0)$ on koko mittausalueella noin $2600\,\text{kPa} \cdot \text{ml}$. Vaihtelu on alle puoli prosenttia. Aineisto sopii siis yhteen mallin kanssa. Tämä tukee sitä, että oletukset pitivät paikkansa.
+*Johtopäätös.* Kun $V_0 = 1{,}8\,\text{ml}$ lisätään lukemaan, $p(V + V_0)$ on koko mittausalueella noin $2600\,\text{kPa} \cdot \text{ml}$. Vaihtelu on noin puoli prosenttia. Aineisto sopii siis yhteen mallin kanssa. Tämä tukee sitä, että oletukset pitivät paikkansa.
 
 ### Hyväksytään myös
 - b-kohdassa $(\tfrac{1}{p}, V)$-kuvaaja yksikössä $\tfrac{1}{\text{kPa}}$. Silloin kulmakerroin on $2600\,\text{kPa} \cdot \text{ml} = 2{,}60\,\text{J}$.
@@ -787,7 +787,7 @@ $$. Väli on sama kuin $15{,}0 \pm 0{,}6\,\text{cm}$. Tulos on kuitenkin ekstrap
 
 ### a)
 **Kysytty:** kuvaaja, jonka kulmakertoimesta $g$ saadaan, ja siihen sovitettu suora
-**Kuvaaja:** Levosta lähtevän kuulan kiihtyvyys on vakio (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*), joten $s = \tfrac{1}{2}gt^2$. Siksi $s$ on suoraan verrannollinen suureeseen $t^2$. Vaaka-akselille valitaan $t^2\ (\text{s}^2)$ ja pystyakselille $s\ (\text{m})$, jolloin pisteet asettuvat suoralle, jonka kulmakerroin on $\tfrac{1}{2}g$ (luku *Graafinen esitys ja suoran sovittaminen*). Jokainen aika korotetaan toiseen potenssiin, ja pisteet $(t^2,\,s)$ merkitään kuvaajaan:
+**Kuvaaja:** Putoavan kuulan kiihtyvyys on vakio (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*). Kun alkunopeus on pieni, $s \approx \tfrac{1}{2}gt^2$, joten $s$ on likimain suoraan verrannollinen suureeseen $t^2$. Vaaka-akselille valitaan $t^2\ (\text{s}^2)$ ja pystyakselille $s\ (\text{m})$, jolloin pisteet asettuvat suoralle, jonka kulmakerroin on $\tfrac{1}{2}g$ (luku *Graafinen esitys ja suoran sovittaminen*). Jokainen aika korotetaan toiseen potenssiin, ja pisteet $(t^2,\,s)$ merkitään kuvaajaan:
 
 | $t\ (\text{s})$ | $0$ | $0{,}05$ | $0{,}10$ | $0{,}15$ | $0{,}20$ | $0{,}25$ | $0{,}30$ | $0{,}35$ | $0{,}40$ |
 |---|---|---|---|---|---|---|---|---|---|
@@ -841,9 +841,9 @@ $$. Väli on sama kuin $15{,}0 \pm 0{,}6\,\text{cm}$. Tulos on kuitenkin ekstrap
   <foreignObject x="121.5" y="92" width="226" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$\tfrac{1}{2}g = k \approx 5{,}18\,\text{m/s}^2$</div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet asettuvat hyvin suoralle, joten malli $s \propto t^2$ sopii aineistoon.
+**Mallivastaus:** Pisteet asettuvat hyvin suoralle, joten malli $s \propto t^2$ sopii aineistoon likimain. Pisteet ovat kuitenkin hieman koveria, mikä johtuu kuulan alkunopeudesta (c-kohta).
 
-Suora ei ole pakotettu origon kautta. Sen vakiotermi on noin $0{,}01\,\text{m}$. Se on suunnilleen yhtä suuri kuin matkan lukemisen epävarmuus $0{,}01\,\text{m}$. Vakiotermi on pieni. Suoraa ei ole pakotettu origon kautta, joten vakiotermi ei vaikuta kulmakertoimeen.
+Suora ei ole pakotettu origon kautta. Sen vakiotermi on noin $0{,}01\,\text{m}$. Mikään origon kautta kulkeva suora ei sovi pisteisiin $\pm 0{,}01\,\text{m}$:n sisällä, joten $s$ ei ole tarkasti verrannollinen suureeseen $t^2$. Syy on alkunopeus (c-kohta).
 
 Suoran ja pisteiden pystyerot ovat enintään noin $0{,}008\,\text{m}$, alle lukemisen epävarmuuden. Kuvaajan suora on $s \approx 5{,}18\,\text{m/s}^2 \cdot t^2 + 0{,}01\,\text{m}$.
 
@@ -885,11 +885,13 @@ $$
 10{,}35\,\text{m/s}^2 - 9{,}81\,\text{m/s}^2 &= 0{,}54\,\text{m/s}^2 \\
 \dfrac{0{,}54\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} &\approx 5{,}5\,\%
 \end{aligned}
-$$ Ero on $0{,}54 : 0{,}147 \approx 3{,}7$-kertainen epävarmuuteen verrattuna. Arvo $9{,}81\,\text{m/s}^2$ on epävarmuusvälin $10{,}19\ldots 10{,}48\,\text{m/s}^2$ ulkopuolella. Satunnainen lukemisvirhe ei siis selitä eroa. Mittauksessa on todennäköisesti systemaattinen virhe eli virhe, joka vaikuttaa joka kerta samaan suuntaan.
+$$ Ero on $0{,}54 : 0{,}15 \approx 3{,}6$-kertainen epävarmuuteen verrattuna. Arvo $9{,}81\,\text{m/s}^2$ on epävarmuusvälin $10{,}20\ldots 10{,}50\,\text{m/s}^2$ ulkopuolella. Satunnainen lukemisvirhe ei siis selitä eroa. Mittauksessa on todennäköisesti systemaattinen virhe eli virhe, joka vaikuttaa joka kerta samaan suuntaan.
 
 *Ilmanvastus.* Ilmanvastus vastustaa kuulan liikettä. Se pienentäisi mitattua kiihtyvyyttä. Mitattu arvo on kuitenkin liian suuri, joten ilmanvastus ei selitä eroa.
 
-*Mahdolliset syyt.* Mittakaavan virhe: jos videon mittakaava yliarvioi pituudet noin $5{,}5\,\%$, myös $g$ on liian suuri.
+*Alkunopeus.* Ensimmäinen kuva on otettu vasta irtoamisen jälkeen, joten kuulalla on jo pieni nopeus $v_0$ ja $s = \tfrac{1}{2}gt^2 + v_0 t + s_0$ (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*). Silloin $s$ ei ole tarkasti suora funktio suureesta $t^2$: termi $v_0 t = v_0\sqrt{t^2}$ tekee $(t^2,\,s)$-pisteistä hieman koveria, ja niihin sovitettu suora on liian jyrkkä. Sovitus $s(t)$-aineistoon toisen asteen polynomilla antaa $s \approx 4{,}88\,t^2 + 0{,}126\,t + 0{,}001$ eli $g = 2 \cdot 4{,}88\,\text{m/s}^2 = 9{,}77\,\text{m/s}^2$ ja $v_0 \approx 0{,}13\,\text{m/s}$. Tämä poikkeaa paikallisesta arvosta vain noin $0{,}4\,\%$. Ero $5{,}5\,\%$ on siis mallin eikä satunnaisen lukemisen virhe: origon kautta kulkeva malli $s = \tfrac{1}{2}gt^2$ ei kuvaa liikettä, jolla on alkunopeus, ja $(t^2,\,s)$-suoran kulmakerroin tulee liian suureksi. Suoran vakiotermi $0{,}01\,\text{m}$ kuuluu samaan ilmiöön.
+
+*Muut mahdolliset syyt.* Alkunopeus riittää selittämään koko eron, mutta muutkin systemaattiset virheet kasvattaisivat tulosta. Mittakaavan virhe: jos videon mittakaava yliarvioi pituudet noin $5{,}5\,\%$, myös $g$ on liian suuri.
 
 Aikaskaalan virhe: $g = 2s/t^2$. Jos todellinen kuvaväli on pidempi kuin oletettu $0{,}05\,\text{s}$, ajat on arvioitu liian pieniksi. Silloin laskettu $g$ on liian suuri. Jotta mitattu $10{,}35\,\text{m/s}^2$ olisi todellisuudessa $9{,}81\,\text{m/s}^2$, kuvavälin pitäisi olla $$
 \begin{aligned}
@@ -898,14 +900,98 @@ Aikaskaalan virhe: $g = 2s/t^2$. Jos todellinen kuvaväli on pidempi kuin oletet
 \end{aligned}
 $$ Se on noin $2{,}7\,\%$ pidempi kuin oletettu. Kuvataajuus olisi silloin pienempi kuin nimellinen.
 
-*Parannukset.* Mittakaava kalibroidaan tunnetulla pituudella kuulan putoamissuoran tasossa. Kuvataajuus tarkistetaan. Pudotus toistetaan useita kertoja.
+*Parannukset.* Alkunopeus otetaan huomioon sovittamalla $s(t)$ toisen asteen polynomilla tai aloittamalla mittaus täsmälleen irtoamishetkestä. Mittakaava kalibroidaan tunnetulla pituudella kuulan putoamissuoran tasossa. Kuvataajuus tarkistetaan. Pudotus toistetaan useita kertoja.
 
 ### Yleisiä virheitä
 - a-kohdassa piirretään $(t,s)$-kuvaaja ja sovitetaan siihen suora, vaikka pisteet muodostavat käyrän, tai pisteet yhdistetään murtoviivaksi.
 - b-kohdassa kulmakerroin otetaan suoraan $g$:ksi ($5{,}18\,\text{m/s}^2$) eikä kerrota kahdella, tai kulmakerroin luetaan vierekkäisistä pisteistä.
 - b-kohdassa epävarmuus unohtuu, tai tulos annetaan liian monella numerolla, esimerkiksi $10{,}354\,\text{m/s}^2$.
-- c-kohdassa selitetään liian suuri tulos ilmanvastuksella, vaikka se pienentäisi tulosta, tai ero todetaan "mittausvirheeksi" arvioimatta sen suuruutta epävarmuuteen nähden.
+- c-kohdassa selitetään liian suuri tulos ilmanvastuksella, vaikka se pienentäisi tulosta, tai ero todetaan ”mittausvirheeksi” arvioimatta sen suuruutta epävarmuuteen nähden.
 
 ### Hyväksytään myös
 - a-kohdassa kuvaaja $(t^2,\,s)$ voidaan piirtää myös niin, että $s$ on vaaka-akselilla; kulmakerroin on silloin $\tfrac{2}{g}$.
-- b-kohdassa laskimen sovitus antaa $g = 10{,}35\,\text{m/s}^2$; arvot $10{,}2$–$10{,}5\,\text{m/s}^2$ ja epävarmuus $0{,}1$–$0{,}2\,\text{m/s}^2$ hyväksytään.
+- b-kohdassa laskimen sovitus antaa $g = 10{,}35\,\text{m/s}^2$; arvot $10{,}2$–$10{,}5\,\text{m/s}^2$ ja epävarmuus $0{,}1$–$0{,}2\,\text{m/s}^2$ hyväksytään. Myös perusteltu toisen asteen sovitus $s(t)$-aineistoon ($g \approx 9{,}77\,\text{m/s}^2$) hyväksytään.
+
+## fy9-mittaaminen-s9
+
+### a)
+**Kysytty:** kuvaaja, jonka kulmakertoimesta $g$ saadaan, ja sen vaatimat lasketut sarakkeet
+**Periaate:** Mittaus antaa kymmenen heilahduksen ajan senttimetrien pituuksilla, mutta malli kertoo jaksonajan ja pituuden metreinä. Malli $T = 2\pi\sqrt{L/g}$ ei ole suora, joten se neliöidään: $T^2 = \dfrac{4\pi^2}{g}\,L$. Tämä on muotoa $y = kx$, kun $y = T^2$ ja $x = L$, joten kulmakerroin on $k = \tfrac{4\pi^2}{g}$ (luku *Graafinen esitys ja suoran sovittaminen*).
+**Mallivastaus:** Lasketaan kolme uutta saraketta: jaksonaika $T = \dfrac{t_{10}}{10}$, pituus metreinä $L = L_\text{cm} \cdot 0{,}01\,\text{m/cm}$ ja $T^2$.
+
+| $L\ (\text{m})$ | $0{,}200$ | $0{,}300$ | $0{,}400$ | $0{,}500$ | $0{,}600$ | $0{,}800$ |
+|---|---|---|---|---|---|---|
+| $T\ (\text{s})$ | $0{,}90$ | $1{,}10$ | $1{,}27$ | $1{,}42$ | $1{,}55$ | $1{,}80$ |
+| $T^2\ (\text{s}^2)$ | $0{,}81$ | $1{,}21$ | $1{,}61$ | $2{,}02$ | $2{,}40$ | $3{,}24$ |
+
+Vaaka-akselille tulee $L\ (\text{m})$ ja pystyakselille $T^2\ (\text{s}^2)$, tasaiset asteikot. Pisteet $(L,\ T^2)$ merkitään erillisinä ja niiden lomaan sovitetaan yksi suora. Jos $(L,\ T)$ piirrettäisiin, pisteet muodostaisivat käyrän, josta kulmakerrointa ei voisi lukea. Suoran vakiotermi on noin $-0{,}003\,\text{s}^2$, eli lähes nolla, kuten malli ennustaa. Suoraa ei silti pakoteta origon kautta.
+
+### b)
+**Annettu:** a-kohdan $(L,\ T^2)$-suora
+**Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\text{m/s}^2$
+**Periaate:** Suoran kulmakerroin on $\tfrac{4\pi^2}{g}$, joten $g$ saadaan kulmakertoimesta (luku *Graafinen esitys ja suoran sovittaminen*).
+**Kuvaajan lukeminen:** Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä: $(0{,}20\,\text{m};\ 0{,}805\,\text{s}^2)$ ja $(0{,}80\,\text{m};\ 3{,}228\,\text{s}^2)$.
+**Kaava:** $k = \dfrac{\Delta(T^2)}{\Delta L} = \dfrac{4\pi^2}{g}$, joten $g = \dfrac{4\pi^2}{k}$
+**Muunnokset:** Ei tarvita: pituudet ovat jo metreinä ja ajat sekunteina.
+**Sijoitus:** $k = \dfrac{3{,}228\,\text{s}^2 - 0{,}805\,\text{s}^2}{0{,}80\,\text{m} - 0{,}20\,\text{m}} = 4{,}038\,\dfrac{\text{s}^2}{\text{m}}$ ja $g = \dfrac{4\pi^2}{4{,}038\,\text{s}^2/\text{m}} = \dfrac{39{,}48}{4{,}038}\,\dfrac{\text{m}}{\text{s}^2} = 9{,}78\,\dfrac{\text{m}}{\text{s}^2}$
+**Vastaus:** $g \approx 9{,}78\,\text{m/s}^2$, kolme merkitsevää numeroa kuten kulmakertoimessa ja jaksonajoissa.
+**Järkevyys:** Tulos on lähellä paikallista arvoa $9{,}81\,\text{m/s}^2$: ero on $0{,}03\,\text{m/s}^2$ eli noin $0{,}3\,\%$.
+
+### c)
+**Kysytty:** jaksonaika pituudella $1{,}50\,\text{m}$, arvion luotettavuus ja mallin rajat
+**Periaate:** Mitattu alue on $0{,}20\ldots 0{,}80\,\text{m}$. Sen ulkopuolella suoran jatkaminen on ekstrapolointia, jonka luotettavuus riippuu siitä, pätevätkö mallin oletukset siellä.
+**Mallivastaus:** Suoran yhtälön mukaan $$\begin{aligned} T^2 &= 4{,}04\,\text{s}^2/\text{m} \cdot 1{,}50\,\text{m} \\ &\quad - 0{,}003\,\text{s}^2 \\ &\approx 6{,}06\,\text{s}^2, \end{aligned}$$
+
+joten $T = \sqrt{6{,}06\,\text{s}^2} \approx 2{,}5\,\text{s}$.
+
+Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1{,}9$-kertainen suurimpaan mitattuun pituuteen nähden, joten tulos on mallin ennuste. Se on kohtuullisen luotettava, koska ekstrapolointi on alle kaksinkertainen ja pisteet ovat hyvin suoralla. Malli pätee vain pienillä heilahduskulmilla, alle noin $10^\circ$, ja kun lanka on kevyt ja kuula pieni. Suurella heilahduskulmalla jaksonaika on pidempi kuin malli antaa, joten kulmakerroin kasvaa ja $g$ saadaan liian pieneksi.
+
+### Yleisiä virheitä
+- a-kohdassa piirretään $(L,\ T)$-kuvaaja ja sovitetaan siihen suora, tai pituutta ei muuteta metreiksi.
+- a-kohdassa kymmenen heilahduksen aikaa $t_{10}$ käytetään jaksonaikana jakamatta kymmenellä.
+- b-kohdassa kulmakerroin otetaan suoraan $g$:ksi ($4{,}04$) eikä jaeta $4\pi^2$ sillä: $g = \tfrac{4\pi^2}{k}$, ei $k$.
+- c-kohdassa arvo annetaan varmana mitatuksi, vaikka se on ekstrapolointia, tai unohdetaan pienen heilahduskulman oletus.
+
+### Hyväksytään myös
+- b-kohdassa laskimen sovitus antaa $g = 9{,}78\,\text{m/s}^2$; arvot $9{,}6$–$10{,}0\,\text{m/s}^2$ hyväksytään silmämääräisellä suoralla.
+- c-kohdassa $T \approx 2{,}4$–$2{,}5\,\text{s}$ hyväksytään.
+
+## fy9-mittaaminen-s10
+
+### a)
+**Annettu:** nopeus $54{,}0\,\text{km/h}$ hetkellä $t = 2\,\text{s}$ ja $11{,}0\,\text{km/h}$ hetkellä $t = 6\,\text{s}$; jarrutus on tasaista, joten $(t, v)$-kuvaajalla pisteet ovat suoralla
+**Kysytty:** kiihtyvyys $a$ jarrutuksen aikana yksikössä $\text{m/s}^2$
+**Periaate:** $(t, v)$-kuvaajan suoran kulmakerroin on kiihtyvyys (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*). Kulmakerroin saa yksikön $\text{m/s}^2$ vain, jos nopeus on yksikössä $\text{m/s}$, joten laskettu sarake tarvitaan.
+**Kaava:** $a = \dfrac{\Delta v}{\Delta t} = \dfrac{v_2 - v_1}{t_2 - t_1}$
+**Muunnokset:** $1\,\tfrac{\text{km}}{\text{h}} = \dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3{,}6}\,\tfrac{\text{m}}{\text{s}}$, joten $v_1 = \dfrac{54{,}0}{3{,}6}\,\text{m/s} = 15{,}0\,\text{m/s}$ ja $v_2 = \dfrac{11{,}0}{3{,}6}\,\text{m/s} = 3{,}06\,\text{m/s}$
+**Sijoitus:** $a = \dfrac{3{,}06\,\text{m/s} - 15{,}0\,\text{m/s}}{6\,\text{s} - 2\,\text{s}} = \dfrac{-11{,}9\,\text{m/s}}{4{,}0\,\text{s}} = -2{,}99\,\dfrac{\text{m}}{\text{s}^2}$
+**Vastaus:** $a \approx -2{,}99\,\text{m/s}^2$, kolme merkitsevää numeroa kuten nopeuksissa. Miinusmerkki kertoo, että kiihtyvyys on vastakkainen nopeudelle eli auto hidastuu.
+**Järkevyys:** Hidastuvuus noin $3\,\text{m/s}^2$ on kohtalaista jarrutusta, selvästi alle $g$:n (hätäjarrutuksessa hidastuvuus on $7$–$9\,\text{m/s}^2$). Riveillä $t = 3\,\text{s}$ ja $t = 5\,\text{s}$ saadaan $a = \dfrac{(21{,}5 - 43{,}0)/3{,}6\,\text{m/s}}{2\,\text{s}} = -2{,}99\,\text{m/s}^2$, sama arvo.
+
+### b)
+**Annettu:** a-kohdan nopeudet $\text{m/s}$: $15{,}0$ hetkillä $0$–$2\,\text{s}$, sitten tasainen laskeminen nollaan hetkellä $7\,\text{s}$; $a = -3{,}0\,\text{m/s}^2$
+**Kysytty:** kuljettu matka $s$ hetkestä $t = 0$ pysähtymiseen
+**Periaate:** Nopeus kertaa aika on matka, joten matka on $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala (graafinen integrointi). Auto pysähtyy hetkellä $t = 7\,\text{s}$, eikä sen jälkeen kuljeta matkaa. Alue jaetaan suorakulmioon ja kolmioon.
+**Kaava:** $s = v_0\,t_1 + \tfrac{1}{2}\,v_0\,t_2$, missä $t_1 = 2{,}0\,\text{s}$ on vakionopeusaika ja $t_2 = 5{,}0\,\text{s}$ jarrutusaika
+**Muunnokset:** Nopeus $v_0 = 54{,}0\,\text{km/h} = 15{,}0\,\text{m/s}$ (a-kohta).
+**Sijoitus:** $s = 15{,}0\,\dfrac{\text{m}}{\text{s}} \cdot 2{,}0\,\text{s} + \dfrac{1}{2} \cdot 15{,}0\,\dfrac{\text{m}}{\text{s}} \cdot 5{,}0\,\text{s} = 30{,}0\,\text{m} + 37{,}5\,\text{m} = 67{,}5\,\text{m}$
+**Vastaus:** $s \approx 67{,}5\,\text{m}$. Kaksi merkitsevää numeroa ($68\,\text{m}$) on myös perusteltu, koska aika $2{,}0\,\text{s}$ ja $5{,}0\,\text{s}$ on annettu kahdella numerolla; molemmat hyväksytään.
+**Järkevyys:** Jarrutusmatka $\dfrac{v_0^2}{2|a|} = \dfrac{(15{,}0\,\text{m/s})^2}{2 \cdot 3{,}0\,\text{m/s}^2} = 37{,}5\,\text{m}$ vastaa kolmion alaa. Keskinopeus on $\tfrac{67{,}5\,\text{m}}{7\,\text{s}} = 9{,}6\,\text{m/s}$, alle alkunopeuden $15\,\text{m/s}$, kuten pitää.
+
+### c)
+**Kysytty:** miksi vain osa riveistä kuuluu jarrutuksen suoralle, ja mitä jatkaminen hetkeen $8\,\text{s}$ antaisi
+**Periaate:** Sovite pätee vain välillä, jolla sen oletus toteutuu. Jarrutuksen malli on tasainen hidastuvuus, ja se kuvaa autoa vain, kun auto liikkuu ja jarruttaa.
+**Mallivastaus:** Rivit $t = 0\ldots 2\,\text{s}$ ovat reaktioaikaa: nopeus on vakio, $54{,}0\,\text{km/h}$, joten jarrutus ei ole vielä alkanut. Rivit $t = 7$ ja $8\,\text{s}$ ovat pysähtyneen auton nopeus $0$. Olennainen havainto on, että nopeus muuttuu tasaisesti vain välillä $2\ldots 7\,\text{s}$, joten jarrutuksen suora sovitetaan riveihin $t = 2\ldots 6\,\text{s}$. Koko aineistoon ei soviteta yhtä suoraa.
+
+Jarrutuksen suora leikkaa nolla-akselin hetkellä $t \approx 7{,}0\,\text{s}$. Jatkettuna hetkeen $8\,\text{s}$ se antaisi nopeuden $$\begin{aligned} &15{,}0\,\text{m/s} \\ &\quad - 2{,}99\,\text{m/s}^2 \cdot 6\,\text{s} \\ &\approx -2{,}9\,\text{m/s}, \end{aligned}$$
+
+eli auto peruuttaisi. Se on mallin ekstrapolointi pätevyysalueen ulkopuolelle: jarru pysäyttää auton, mutta ei käännä sitä takaisin.
+
+### Yleisiä virheitä
+- a-kohdassa nopeuksia ei muunneta yksikköön $\text{m/s}$ ennen jakamista, jolloin kiihtyvyys tulee yksikössä $\text{km/h}$ sekunnissa, tai kiihtyvyyden merkki unohtuu.
+- b-kohdassa koko aikaväli $0\ldots 8\,\text{s}$ lasketaan kolmiona tai pinta-ala lasketaan vain jarrutuksesta ($37{,}5\,\text{m}$) ja jätetään vakionopeusosa pois.
+- c-kohdassa suora sovitetaan kaikkiin yhdeksään riviin, tai negatiivinen nopeus hyväksytään tuloksena.
+
+### Hyväksytään myös
+- b-kohdassa puolisuunnikassäännöllä jokaiselle sekunnin välille saadaan sama arvo $67{,}5\,\text{m}$; silmämääräisellä tulkinnalla $66$–$69\,\text{m}$ hyväksytään.
+- a-kohdassa muilla jarrutusrivien pareilla, esimerkiksi $t = 3\ldots 6\,\text{s}$, saadaan $-2{,}96\,\text{m/s}^2$ eli sama arvo kahden numeron tarkkuudella; $-3{,}0\,\text{m/s}^2$ hyväksytään.
