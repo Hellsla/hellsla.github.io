@@ -1,21 +1,27 @@
 VERDICT: FAIL
-CONTENT-HASH: 9f5e24e712b27716
+CONTENT-HASH: 45521987d08eeb5b
 
-Full review, round 2 (44.3 a, Taitopolku, fi-easy). I judged the unit.md section *Taitopolku*, the three new inquiry tasks, the teacher.md timing, and the Sovella tasks s9 and s10 with their solutions and rubrics. s1–s8 are unchanged since the PASS at 79a94d9ff8ddcbdd.
+Full review, round 3 (fi-easy): unit.md, unit.json, inquiry.json, teacher.md, Sovella s1–s10 with rubrics, solutions.md and answers.py.
 
 ## Blocking
-1. **B, inquiry `tangentti-nopeus`, the feedback for mistake 1.243:** "Se on keskinopeus lähtöhetkestä vain, jos hissi lähtee korkeudelta $0\,\text{cm}$". The point $(7{,}0\,\text{s};\ 870\,\text{cm})$ lies on the tangent, not on the lift's $s(t)$ curve. So $870\,\text{cm}/7{,}0\,\text{s}$ is not the lift's mean speed even when $s(0) = 0$. The sentence would be true only if that point were also on the curve, and the text does not say so. It also blurs the unit's own rule that a tangent is read from its own points, not from measured points. Delete the sentence. For example: "Jaoit tangentin yhden pisteen korkeuden sen ajalla. Se ei ole nopeus hetkellä $4{,}0\,\text{s}$. Laske …". The fi version has the same sentence (in the fi-easy wording too) and needs the same fix. The 124.3 feedback is correct.
+1. **A, s8 (task text, c solution, c rubric): the data contradict the stated release time, so the explanation of the 5,5 % error is wrong.** The text says that at $t = 0$ the ball leaves the holder. The data (the shared figure `fy4-2/fall-points`) were made with an initial velocity. A quadratic fit gives $s = 4{,}88\,t^2 + 0{,}126\,t + 0{,}001$ (SI), so $g = 9{,}77\,\text{m/s}^2$ and $v_0 \approx 0{,}13\,\text{m/s}$. The chapter *Kiihtyvyys ja tasaisesti kiihtyvä liike* uses the same points and says that the first frame is just after release, the ball is already moving, and $g \approx 9{,}77$. Here the $(t^2, s)$ line is too steep ($10{,}35$) because the term $v_0 t$ is fitted as part of $t^2$, and the significant intercept ($+0{,}003\ldots{+}0{,}012\,\text{m}$; no line through the origin fits) shows this. The c answer and rubric blame a 5,5 % scale error or a 2,7 % longer frame interval. Neither is in the data, and the real cause is not named or accepted. Fix, for example: say in the text that $t = 0$ is the first frame, taken just after release (as in fy4-2). Make c's leading cause "the ball was already moving at $t = 0$, so $s = \tfrac{1}{2}gt^2$ does not hold exactly; the intercept shows it". Keep scale and frame rate as other possible causes. Do the same in a's intercept criterion and in fi and en, which have the same text.
 
 ## Polish
-- s9 a: $t_{10} = 9{,}0\,\text{s}$ has two significant figures, so $T = 0{,}90\,\text{s}$, not $0{,}900$. The same applies to $T^2 = 0{,}81$ in the table and in the `graph_points` detail. This has no effect on $g$.
-- Taitopolku: "Interpolointi … on luotettavaa" holds only within a model that fits the data. "yleensä luotettavaa" would be safer.
-- Taitopolku: the area $\tfrac{1}{2} \cdot 3{,}0\,\text{s} \cdot 1{,}5\,\text{m/s} = 2{,}25\,\text{m}$ is given with three figures from two-figure data. It is fine here as a check against the table value, but it could say so.
+- s8 c (rubric and solution): the interval $10{,}19\ldots 10{,}48\,\text{m/s}^2$ comes from the two extreme lines. The stated result $(10{,}35 \pm 0{,}15)$ gives $10{,}20\ldots 10{,}50$. Use one of them.
+- s6 d: "Vaihtelu alle puoli prosenttia". With $V_0 = 1{,}8\,\text{ml}$ the range is 2599–2612 kPa·ml, so the spread is $\pm 0{,}25\,\%$ (a range of $0{,}5\,\%$). That is fine, but "noin" would be safer.
 
 ## Checked
-I recomputed everything with my own formulas in one script (scratchpad `rc.py`), from the task text, not from answers.py.
-- **Taitopolku example:** the data follow $s = 0{,}25\,t^2$, so the 6, 56 and 156 cm rows are correctly rounded. The tangent at 2,0 s passes through (1,0; 0) and (3,0; 2,00) and gives 1,0 m/s. The check with the 1,5…2,5 s chord gives 1,00 m/s. $a = 0{,}50\,\text{m/s}^2$ and $v(3) = 1{,}5\,\text{m/s}$. The area 2,25 m equals $s(3)$. In the analysis table the units are $[y]/[x]$ and $[y]\cdot[x]$, and they are correct. The validity-range text (elastic limit, large swing angle, car stopping) is correct. pysähdy: 6,0 J.
-- **Inquiry:** `tangentti-nopeus` gives 1,5 m/s, and the mistakes 150 and 124.3 are what they claim. `tyo-pinta-ala` gives 0,48 J; the mistakes 48 N·cm, 0,54 and 0,72 are right, and so is the spring-energy check (k = 75 N/m). `koevastaus`: 36 m and 2,0 m/s²; the criteria match the model answer.
-- **s9:** $k = 4{,}039\,\text{s}^2/\text{m}$, $b = -0{,}0027\,\text{s}^2$, line values 0,805 and 3,228 s², $g = 9{,}78\,\text{m/s}^2$, $T(1{,}50\,\text{m}) = 2{,}46\,\text{s}$ (2,4–2,5 accepted). The round-1 fixes are correct: large angle → slope grows → $g$ too small, the `units_precision` detail now says 9,78, and the links point to fy5-9.
-- **s10:** $a = -2{,}986$ ($-2{,}96$ for 3…6 s), the stop at 7,02 s, 67,5 m by rectangle plus triangle and by the trapezoid rule, 37,5 m, $v(8) = -2{,}92\,\text{m/s}$ with 2,99 substituted. The b answer now gives one value with a matching reason.
-- Rubric points add up (12 and 12). The scope (FY1, FY4, FY5) is allowed in FY9.
-- The hash was 9f5e24e712b27716 at the start and at the end.
+- The round-2 Blocking item is fixed. The 1,243 feedback in `tangentti-nopeus` now asks for the tangent's slope. The polish items are fixed too: $T = 0{,}90\,\text{s}$ and "yleensä luotettavaa".
+- I recomputed everything in my own script, with my own least-squares fits and feasible-line ranges:
+  - s1: 7,294 m/s, 26,26 km/h, Δv 0,123, intervals overlap.
+  - s2: 102 ± 2 µm, 79,85 g/m², 783 kg/m³.
+  - s3: k 0,918, b 118,65, row 60 is 9,65 g off the line (other residuals ≤ 0,7 g), k from 0,908 to 0,932.
+  - s4: 1,0205, 750 g.
+  - s5: 0,477, 0,358 m, extremes 0,464 and 0,492, origin fit 0,6341.
+  - s6: pV rises on every row, C 2,603 J, $V_0$ 1,77 ml, n 1,06·10⁻³ mol.
+  - s7: data match fy5-8/mittaus; 29,98 N/m, 28,83 and 31,27, x-intercepts −0,20 and +0,27 cm, 15,0 ± 0,6 cm.
+  - s9: g 9,775, T(1,50 m) 2,46 s.
+  - s10: −2,986, 67,5 m (also by trapezoids), $t_\text{stop}$ 7,02 s, −2,92 m/s.
+  - The inquiry numbers: −272 °C, 2,7 %, 79 N/m, 1,24, 10 min, 1,5 m/s, 0,48 J, 36 m and 2,0 m/s², 28 kg/m³, and the mistake values.
+- Points add up, and practice.py check passes. The scope is FY1 and FY3–FY5.
+- The hash was 45521987d08eeb5b at the start and at the end.

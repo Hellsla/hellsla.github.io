@@ -1,20 +1,41 @@
 VERDICT: PASS
-CONTENT-HASH: aa8a202468d79f74
+CONTENT-HASH: 059fa9d5cce35da7
 
-Full review, round 2 (work queue 44.3 a): en unit with the skill path (Taitopolku), the recognition chart with pictures, three new inquiry tasks, teacher.md at 90 min and the new Sovella tasks s9 and s10; s1–s8 recomputed again.
+Full review, round 3 (work queue 44.3 a): en unit (unit.md, inquiry.json, teacher.md) together with the Sovella task set s1–s10. The changes since aa8a202468d79f74 were judged, and every number was recomputed again.
 
 ## Blocking
 None.
 
 ## Polish
-1. s9 a (solution table and criterion 1): $t_{10} = 9.0\,\text{s}$ has two significant figures, so $T = 0.90\,\text{s}$ and $T^2 = 0.81\,\text{s}^2$, not $0.900$ and $0.810$. This does not change the answer.
-2. s10 a, reasonableness (solution and rubric): $3\,\text{m/s}^2$ is moderate braking. Emergency braking on a dry road is about $7$–$9\,\text{m/s}^2$, and the driver here "notices an obstacle". "Moderate braking, clearly below $g$" would be safer.
-3. Recognition chart, "uncertainty of the slope" picture: the gentlest line $k_2$ passes well below the last point. Extreme lines should still pass through every point's error bar. It is a pictogram, not stated to scale.
+1. s2 c, reasonableness: a $2\,\%$ relative uncertainty of $783\,\text{kg/m}^3$ is about $\pm 16\,\text{kg/m}^3$. "About $\pm 20$" is a coarse rounding. It is harmless, but "about $\pm 15\,\text{kg/m}^3$" would match the stated $2\,\%$.
+2. s9 a: the solution table and the rubric now give $T = 0.90\,\text{s}$ and $T^2 = 0.81\,\text{s}^2$, which is correct. The round-2 polish item is fixed.
 
 ## Checked
-- One independent script (numpy fits, my own formulas) against answers.py: s1–s10 and the inquiry numbers all agree. s9: $k = 4.039\,\text{s}^2/\text{m}$, $b = -0.0027\,\text{s}^2$, $g = 9.78\,\text{m/s}^2$ (read points $0.805$ and $3.228\,\text{s}^2$ give $9.78$), $T(1.50\,\text{m}) = 2.46\,\text{s} \to 2.5\,\text{s}$. s10: $a = -2.99\,\text{m/s}^2$ (least squares over rows 2–6 s gives the same), trapezium area $67.5\,\text{m}$ equals the rectangle plus the triangle, the stop at $7.02\,\text{s}$, $v(8\,\text{s}) = -2.9\,\text{m/s}$. `practice.py check`: OK, 140 points.
-- s9 physics: linearising to $T^2 = (4\pi^2/g)L$, the small-amplitude condition stated, and the direction "large amplitude → longer $T$ → larger slope → $g$ too small" is correct. s10: the reaction-time rows, the range of validity and the negative-speed extrapolation are correct. The rubric points match the part points.
-- Skill path worked example: the table fits $s = 0.25t^2$. The tangent at $2.0\,\text{s}$ through $(1.0;\,0.00)$ and $(3.0;\,2.00)$ gives $1.0\,\text{m/s}$, which is correct, and the check by the average over $1.5$–$2.5\,\text{s}$ is also correct. The area $\tfrac12 \cdot 3.0 \cdot 1.5 = 2.25\,\text{m}$ equals $s(3.0\,\text{s})$. Both figures are to scale (I checked their pixel coordinates). The Pysähdy answer $6.0\,\text{J}$ is correct.
-- Inquiry: tangent $1.5\,\text{m/s}$; the mistakes 150 (cm/s) and 124.3/1.243 ($870/7.0$) and their feedback are correct. Spring work $0.48\,\text{J}$ (½k·Δx² check, $k = 75\,\text{N/m}$); the distractors 0.54 (triangle 0–12 cm) and 0.72 ($9.0\,\text{N} \cdot 0.080\,\text{m}$) are correct. Exam answer: $36\,\text{m}$, $2.0\,\text{m/s}^2$.
-- Scope: earlier-course content, which fits FY9 review.
-- The content hash was the same at the start and the end.
+- I wrote my own numpy script (least squares and a brute-force search for the limiting lines through the error bars) and compared it with answers.py and the solutions. Everything agrees:
+  - s1: $7.29\,\text{m/s}$, $26.3\,\text{km/h}$, $\Delta v = 0.123$
+  - s2: $102\,\mu\text{m}$, $79.8\,\text{g/m}^2$, $783\,\text{kg/m}^3$
+  - s3: $0.918$/$118.65$ (read $0.919$/$118.6$), limits $0.9085$–$0.932$; with row 60 the slope is unchanged and $b$ is $119.7$
+  - s4: $1.0205$, $750\,\text{g}$
+  - s5: $0.477$/$0.358$, limits $0.464$–$0.4915$; keeping the point leaves the slope unchanged
+  - s6: $pV$ rises monotonically by $8.1\,\%$, $C = 2.603\,\text{J}$, $V_0 = 1.77\,\text{ml}$, $n = 1.06 \cdot 10^{-3}\,\text{mol}$, $p(V+V_0)$ varies by under $0.5\,\%$
+  - s7: $30.0\,\text{N/m}$, limits $28.83$/$31.27$, $x$ intercepts $-0.20$/$+0.27\,\text{cm}$, $15.0 \pm 0.6\,\text{cm}$
+  - s8: slope $5.175$, $s_0 = 0.010\,\text{m}$, maximum residual $0.008\,\text{m}$, limits $5.094$–$5.2415$, intercept range $+0.003$…$+0.012\,\text{m}$, no line through the origin fits; $5.5\,\%$, frame interval $0.0514\,\text{s}$
+  - s9: $k = 4.039$, $g = 9.78$, $T(1.50\,\text{m}) = 2.46\,\text{s}$
+  - s10: $-2.99\,\text{m/s}^2$, trapezium area $67.5\,\text{m}$, stop at $7.02\,\text{s}$, $-2.9\,\text{m/s}$ at $8\,\text{s}$
+- Physics and the direction of each error are correct:
+  - s1 d: start and stop delays
+  - s6 d: fast compression raises the product and a leak lowers it
+  - s8 c: air resistance cannot explain a $g$ that is too large; a longer real frame interval gives a $g$ that is too large
+  - s9 c: a large amplitude makes $g$ come out too small
+  - s10 c: extrapolating past the stop is invalid
+- Rubrics: every criterion asks only what the task gives and what the solution shows. `practice.py check` OK, 140 points.
+- Diff since round 2:
+  - "Interpolation is usually reliable" is a correct qualification.
+  - $1.0\,\text{m/s}$ is unchanged in value.
+  - Lift feedback: $870/7.0 = 124.3\,\text{cm/s}$ is indeed a tangent point's height over its time, and the new wording is correct.
+  - Spring hint and solution: $\Delta x = 0.080\,\text{m}$ and $W = 0.48\,\text{J}$ are correct.
+  - teacher.md "slope of a straight line" matches s10 a.
+- Inquiry numeric answers recomputed: $2.7\,\%$, $79\,\text{N/m}$, $1.24\,\text{m/s}^2$, $10.0\,\text{min}$, $1.5\,\text{m/s}$, $0.48\,\text{J}$, $28\,\text{kg/m}^3$.
+- Unit text: the formulas, the linearisations and their conditions (from rest, $t$ from the start; constant $n$ and $T$), the rounding rules and the worked example ($1.0\,\text{m/s}$, area $2.25\,\text{m}$) are correct.
+- Scope: earlier-course content only.
+- The content hash was the same at the start and at the end.
