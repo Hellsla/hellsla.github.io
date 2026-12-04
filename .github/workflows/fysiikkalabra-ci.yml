@@ -270,7 +270,7 @@ jobs:
       - name: which lessons this pull request touches, and which review each needs
         if: github.event_name == 'pull_request'
         run: python scripts/reviews.py impact "origin/${{ github.base_ref }}" | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: the Korjausluettelo of the booklets: the list's checks, the PDF version numbers 2027.1..., the generated page (work queue 45a, B 229)
+      - name: the Korjausluettelo of the booklets (the list's checks, the PDF version numbers 2027.1..., the generated page; work queue 45a, B 229)
         run: python scripts/test_korjaukset.py && python scripts/korjaukset.py
       - name: the frozen booklet content of FY1-FY8 needs a correction or proposal row once the edition guard is on (work queue 45b, B 229; docs/painos/2027/jaadytys.json)
         run: python scripts/test_painos_vartija.py
