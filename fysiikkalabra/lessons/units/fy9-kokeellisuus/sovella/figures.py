@@ -53,7 +53,9 @@ def braking():
             "kulkevaa suoraa. Suoralta on luettu piste (60 m²/s²; 7,2 m), joten kulmakerroin on 0,12 s²/m.")
     ax = Axes(f, (80, 380), (430, 70), x=(0, 80), y=(0, 10), xticks=[0, 10, 20, 30, 40, 50, 60, 70, 80], yticks=[0, 2, 4, 6, 8, 10],
               xlabel=r"v^2\ (\text{m}^2/\text{s}^2)", ylabel=r"s\ (\text{m})", xfmt=lambda v: fi(v) if v % 20 == 0 else "")
-    ax.line([(0, 0), (77, 77 * k)], INK, 3)
+    ax.line([(0, 0), (v2[0], v2[0] * k)], INK, 2.5, dash="8 6")
+    ax.line([(v2[0], v2[0] * k), (v2[-1], v2[-1] * k)], INK, 3)
+    ax.line([(v2[-1], v2[-1] * k), (77, 77 * k)], INK, 2.5, dash="8 6")
     for x, s in zip(v2, S6): ax.point(x, s)
     ax.guide(60, 7.2, COLD)
     f.circle(ax.X(60), ax.Y(7.2), 9, "none", COLD, 2)
@@ -70,7 +72,7 @@ def circuit():
     """s9 a: the student's circuit: battery, ammeter in the wire between the battery and the variable resistor, voltmeter
     across the variable resistor (IEC symbols: a cell with a long thin plus plate, circles with A and V, a rectangle
     with a slanted arrow)."""
-    f = Fig("fy9ko-s9-kaavio", 300, "Kytkentäkaavio mittauksesta. Suorakulmion muotoisessa silmukassa on vasemmalla pystyssä paristo, plusnapa ylhäällä, "
+    f = Fig("fy9ko-s9-kaavio", 320, "Kytkentäkaavio mittauksesta. Suorakulmion muotoisessa silmukassa on vasemmalla pystyssä paristo, plusnapa ylhäällä, "
             "yläreunassa ampeerimittari eli ympyrä, jossa on A, ja oikeassa reunassa muuttuva vastus eli suorakulmio, jonka läpi on piirretty vino nuoli. "
             "Volttimittari eli ympyrä, jossa on V, on omalla johdollaan muuttuvan vastuksen rinnalla: sen johdot liittyvät pisteissä ampeerimittarin "
             "oikealla puolella olevaan yläreunan johtoon ja alareunan johtoon. Ampeerimittari on siis pariston ja muuttuvan vastuksen välissä sarjassa, "
@@ -84,8 +86,8 @@ def circuit():
         f.circle(cx, cy, 21, WHITE, INK, 3); f.tex(cx, cy, sym, "middle", INK, w=30)
     f.rect(R - 10, 150, 20, 50, WHITE, INK, 3); f.arrow(R - 24, 214, R + 24, 138, INK, 2.5, 12)
     f.tex(L - 44, 150, "+", "middle", INK, w=22); f.tex(L - 44, 190, "-", "middle", INK, w=22)
-    f.tex(L - 40, 232, r"\text{paristo}", "end", MUTED, w=90)
-    f.tex(R - 8, 242, r"\text{muuttuva vastus}", "middle", MUTED, w=210)
+    f.tex(L + 36, 170, r"\text{paristo}", "start", MUTED, w=90)
+    f.tex(R, 298, r"\text{muuttuva vastus}", "middle", MUTED, w=210)
     return f.svg()
 
 

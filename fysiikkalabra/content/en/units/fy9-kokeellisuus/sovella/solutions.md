@@ -350,7 +350,9 @@ The assumption can be tested by drawing the $(v^2, s)$ graph. If the assumption 
   <foreignObject x="50" y="385.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="462" y="365.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v^2\ (\text{m}^2/\text{s}^2)$</div></foreignObject>
   <foreignObject x="70" y="13.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$s\ (\text{m})$</div></foreignObject>
-  <polyline points="80,380 417,92" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="80,380 114,351" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <polyline points="114,351 384,120.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="384,120.5 417,92" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
   <circle cx="114" cy="349" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="156" cy="318" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="215" cy="262" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
@@ -383,7 +385,7 @@ two significant figures as in the braking distances and the slope.
 **Formula:** The positive direction is the direction of the deceleration, against the motion. Horizontally $\Sigma F_x = F_{\mu 0} = ma$ and vertically $\Sigma F_y = N - mg = 0$, so $N = mg$. For static friction $F_{\mu 0} \le \mu_0 N$, so $ma \le \mu_0 mg$. The mass cancels, so $\mu_0 \ge \dfrac{a}{g}$
 **Conversions:** None needed, the accelerations are in $\text{m/s}^2$.
 **Substitution:** $\mu_0 \ge \dfrac{4.1667\,\text{m/s}^2}{9.81\,\text{m/s}^2} = 0.4247$
-**Answer:** $\mu_0 \ge 0.42$, two significant figures as in the deceleration $4.2\,\text{m/s}^2$. A coefficient of friction has no unit.
+**Answer:** $\mu_0 \ge 0.43$. Two significant figures as in the deceleration $4.2\,\text{m/s}^2$; the lower limit is rounded up, because the smaller value ($0.42$) would not be enough. A coefficient of friction has no unit.
 **Reasonableness:** The coefficient of static friction between dry asphalt and rubber is typically clearly larger, about $0.7\text{–}0.9$, so the braking is possible without the wheels locking. A deceleration of $4.2\,\text{m/s}^2$ is a little under half the free-fall acceleration, which fits the braking of a bicycle.
 
 ### d)
@@ -571,7 +573,7 @@ Another weakness is that there is only one reading at each current. The measurem
 **Find:** the circuit diagram of the measurement
 **Graph:** The circuit symbols are the standard ones: in the battery the long thin line is the plus terminal and the short thick line the minus terminal, the meters are circles and the variable resistor has a slanted arrow. The ammeter measures current, so it is connected in series with the battery and the variable resistor. The voltmeter measures voltage, so it is connected in parallel with the variable resistor (chapter *Measurements in an electric circuit*).
 
-<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 300" role="img" aria-label="Circuit diagram of the measurement. A rectangular loop has on the left a battery standing upright with the plus terminal at the top, at the top an ammeter, that is, a circle with A, and on the right a variable resistor, that is, a rectangle with a slanted arrow through it. The voltmeter, a circle with V, is on a wire of its own in parallel with the variable resistor: its leads join the top wire to the right of the ammeter and the bottom wire. So the ammeter is in series between the battery and the variable resistor, and it is not between the voltmeter and the battery." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 320" role="img" aria-label="Circuit diagram of the measurement. A rectangular loop has on the left a battery standing upright with the plus terminal at the top, at the top an ammeter, that is, a circle with A, and on the right a variable resistor, that is, a rectangle with a slanted arrow through it. The voltmeter, a circle with V, is on a wire of its own in parallel with the variable resistor: its leads join the top wire to the right of the ammeter and the bottom wire. So the ammeter is in series between the battery and the variable resistor, and it is not between the voltmeter and the battery." style="max-width:100%;font-size:24px">
   <polyline points="160,80 470,80 470,270 160,270 160,80" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
   <polyline points="380,80 380,270" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
   <circle cx="380" cy="80" r="6" fill="#1f2933"/>
@@ -588,8 +590,8 @@ Another weakness is that there is only one reading at each current. The measurem
   <path d="M494,138 L492,151 L483,145.5 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="105" y="135.5" width="22" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
   <foreignObject x="105" y="175.5" width="22" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
-  <foreignObject x="30" y="217.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{battery}$</div></foreignObject>
-  <foreignObject x="357" y="227.5" width="210" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{variable resistor}$</div></foreignObject>
+  <foreignObject x="196" y="155.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{battery}$</div></foreignObject>
+  <foreignObject x="365" y="283.5" width="210" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{variable resistor}$</div></foreignObject>
 </svg>
 
 **Model answer:** The loop has the battery, the ammeter and the variable resistor in series. The leads of the voltmeter join on both sides of the variable resistor, so the voltmeter is in parallel with it. The ammeter is between the battery and the junction of the voltmeter.
@@ -603,36 +605,37 @@ Another weakness is that there is only one reading at each current. The measurem
 **Substitution:** $$
 \begin{aligned}
 R &= -\dfrac{3.37\,\text{V} - 4.29\,\text{V}}{0.50\,\text{A} - 0.10\,\text{A}} \\
-&= 2.30\,\Omega
+&= 2.3\,\Omega
 \end{aligned}
 $$ $$
 \begin{aligned}
-E &= 4.29\,\text{V} + 2.30\,\Omega \cdot 0.10\,\text{A} \\
+E &= 4.29\,\text{V} + 2.3\,\Omega \cdot 0.10\,\text{A} \\
 &= 4.52\,\text{V}
 \end{aligned}
 $$
-**Answer:** $R \approx 2.30\,\Omega$ and $E \approx 4.52\,\text{V}$. Three significant figures, because the readings have three.
-**Reasonableness:** $E$ agrees with the marking $4.5\,\text{V}$ of the battery. The last row gives the same: $E = 3.37\,\text{V} + 2.30\,\Omega \cdot 0.50\,\text{A} = 4.52\,\text{V}$.
+**Answer:** $R \approx 2.3\,\Omega$ and $E \approx 4.52\,\text{V}$. $R$ has two significant figures, because $\Delta U = 0.92\,\text{V}$ and $\Delta I = 0.40\,\text{A}$ have two; $E$ has two decimals like the voltage readings.
+**Reasonableness:** $E$ agrees with the marking $4.5\,\text{V}$ of the battery. The last row gives the same: $E = 3.37\,\text{V} + 2.3\,\Omega \cdot 0.50\,\text{A} = 4.52\,\text{V}$.
 
 ### c)
-**Given:** $R = 2.30\,\Omega$, the resistance of the ammeter $R_\text{A} = 0.50\,\Omega$
+**Given:** $R = 2.3\,\Omega$, the resistance of the ammeter $R_\text{A} = 0.50\,\Omega$
 **Find:** the internal resistance $R_\text{s}$ of the battery and the error of the result of part b as a percentage
 **Principle:** The ammeter is between the battery and the junction of the voltmeter, so the voltage drops across both the internal resistance of the battery and the ammeter: $U = E - (R_\text{s} + R_\text{A}) I$. The slope of the line is therefore $-(R_\text{s} + R_\text{A})$, and $R = R_\text{s} + R_\text{A}$ (chapter *Electromotive force and internal resistance*). The error is systematic.
 **Formula:** $R_\text{s} = R - R_\text{A}$ and the error $\dfrac{R - R_\text{s}}{R_\text{s}} \cdot 100\,\% = \dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\%$
 **Conversions:** None needed: all quantities are in ohms.
 **Substitution:** $$
 \begin{aligned}
-R_\text{s} &= 2.30\,\Omega - 0.50\,\Omega \\
-&= 1.80\,\Omega
+R_\text{s} &= 2.3\,\Omega - 0.50\,\Omega \\
+&= 1.8\,\Omega
 \end{aligned}
 $$ $$
 \begin{aligned}
-\dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\% &= \dfrac{0.50\,\Omega}{1.80\,\Omega} \cdot 100\,\% \\
-&\approx 27.8\,\%
+\dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\% &= \dfrac{0.50\,\Omega}{1.8\,\Omega} \cdot 100\,\% \\
+&= 27.8\,\% \\
+&\approx 28\,\%
 \end{aligned}
 $$
-**Answer:** The internal resistance of the battery is $1.80\,\Omega$ and the result of part b is about $28\,\%$ too large. The difference has two decimals, because the resistance of the ammeter is known to $0.01\,\Omega$.
-**Reasonableness:** The share of the ammeter in the result of part b is $\tfrac{0.50}{2.30} \approx 22\,\%$, and it is significant because the internal resistance of the battery is as small as that of the meter. The resistance $1.8\,\Omega$ of an old battery is larger than that of a new one, which fits.
+**Answer:** The internal resistance of the battery is $1.8\,\Omega$ and the result of part b is about $28\,\%$ too large. The difference has one decimal, because $R$ is given to only two significant figures; the percentage has two significant figures.
+**Reasonableness:** The share of the ammeter in the result of part b is $\tfrac{0.50}{2.3} \approx 22\,\%$, so its effect is significant: the $0.50\,\Omega$ of the meter is more than a quarter of the battery's own resistance $1.8\,\Omega$. The resistance $1.8\,\Omega$ of an old battery is larger than that of a new one, which fits.
 
 ### d)
 **Find:** whether repeating is enough, the change in the connection and how it shows in the data
@@ -641,22 +644,21 @@ $$
 
 The voltmeter is connected directly across the terminals of the battery, so it measures only the terminal voltage. The ammeter stays in series with the variable resistor and still measures the whole current.
 
-The improvement would show in the data. At $0.50\,\text{A}$ the voltage drop in the battery itself is $R_\text{s} I = 1.80\,\Omega \cdot 0.50\,\text{A} = 0.90\,\text{V}$ and the voltage would be $3.62\,\text{V}$, not $3.37\,\text{V}$. The slope of the line would be $-1.80\,\Omega$, not $-2.30\,\Omega$, but the source voltage $4.52\,\text{V}$ would not change. The result $R_\text{s} = 2.30\,\Omega$ was about $28\,\%$ too large, whereas the source voltage was reliable.
+The improvement would show in the data. At $0.50\,\text{A}$ the voltage drop in the battery itself is $R_\text{s} I = 1.8\,\Omega \cdot 0.50\,\text{A} = 0.90\,\text{V}$ and the voltage would be $3.62\,\text{V}$, not $3.37\,\text{V}$. The slope of the line would be $-1.8\,\Omega$, not $-2.3\,\Omega$, but the source voltage $4.52\,\text{V}$ would not change. The result $R_\text{s} = 2.3\,\Omega$ was about $28\,\%$ too large, whereas the source voltage was reliable.
 
 ### Yleisiä virheitä
 - In part a the voltmeter is drawn in series or the ammeter in parallel, or the circuit is left open.
 - In part b the sign of the slope is forgotten and $R$ comes out negative, or $E$ is read from the first voltage without taking the current into account.
-- In part c the resistance of the ammeter is added instead of subtracted ($2.80\,\Omega$), or the error is calculated relative to the result of part b ($22\,\%$) and not to the correct value.
+- In part c the resistance of the ammeter is added instead of subtracted ($2.8\,\Omega$), or the error is calculated relative to the result of part b ($22\,\%$) and not to the correct value.
 - In part d it is claimed that repeating removes the error, or the error is named random.
 
 ### Hyväksytään myös
 - In part b $R$ between $2.2\text{–}2.4\,\Omega$, when the slope is calculated from other rows or from a fit, and $E$ between $4.50\text{–}4.54\,\text{V}$.
-- In part c the error $22\,\%$, if the justification is that the share of the ammeter in the result of part b is $22\,\%$, when this is stated clearly.
 
 ## fy9-kokeellisuus-s10
 
 ### a)
-**Given:** $\alpha_1 = 22^\circ \ldots 72^\circ$ and $\alpha_2 = 15^\circ \ldots 41^\circ$; the model $n = \dfrac{\sin\alpha_1}{\sin\alpha_2}$
+**Given:** $\alpha_1 = 22^\circ \ldots 72^\circ$ and $\alpha_2 = 15^\circ \ldots 41^\circ$
 **Find:** the refractive index $n$
 **Principle:** The law of refraction $\sin\alpha_1 = n \sin\alpha_2$ is the equation of a straight line: when $\sin\alpha_1$ is plotted as a function of $\sin\alpha_2$, the slope is $n$. The slope is calculated from two rows far apart (chapter *Reflection and refraction of light*).
 **Formula:** $n = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)} = \dfrac{\sin\alpha_{1,6} - \sin\alpha_{1,1}}{\sin\alpha_{2,6} - \sin\alpha_{2,1}}$
@@ -669,7 +671,7 @@ n &= \dfrac{\sin 72^\circ - \sin 22^\circ}{\sin 41^\circ - \sin 15^\circ} \\
 &\approx 1.45
 \end{aligned}
 $$
-**Answer:** $n \approx 1.45$. The angles were read in whole degrees, so the result is accurate to about three significant figures.
+**Answer:** $n \approx 1.45$. The angles were read in whole degrees, so the result has only two significant figures: the uncertainty is about $\pm 0.06$. The intermediate value $1.45$ is kept for the comparison in part d.
 **Reasonableness:** The refractive index is greater than $1$, because light travels more slowly in the block than in air, and about $1.5$ is a usual value for plastic.
 
 ### b)
@@ -705,7 +707,7 @@ $$ So $\alpha_2 = \sin^{-1}(0.514) \approx 30.9^\circ$.
 ### c)
 **Given:** $\Delta\alpha = 0.5^\circ$; angles of incidence $20^\circ$ and $70^\circ$
 **Find:** the relative uncertainty $\varepsilon$ of $\sin\alpha$ at both angles
-**Principle:** A small change $\Delta\alpha$ of the angle changes the value of the sine by $\Delta(\sin\alpha) \approx \cos\alpha \cdot \Delta\alpha$ when $\Delta\alpha$ is in radians. The relative uncertainty is the uncertainty divided by the measured value (chapter *Measuring and the reliability of a measurement*).
+**Principle:** A small change $\Delta\alpha$ of the angle changes the value of the sine by $\Delta(\sin\alpha) \approx \cos\alpha \cdot \Delta\alpha$ when $\Delta\alpha$ is in radians. (The same can be calculated from the extreme values, for example $\sin 20.5^\circ - \sin 20^\circ$.) The relative uncertainty is the uncertainty divided by the measured value (chapter *Measuring and the reliability of a measurement*).
 **Formula:** $\varepsilon = \dfrac{\Delta(\sin\alpha)}{\sin\alpha} = \dfrac{\cos\alpha \cdot \Delta\alpha}{\sin\alpha} = \dfrac{\Delta\alpha}{\tan\alpha}$
 **Conversions:** $\Delta\alpha = 0.5^\circ \cdot \dfrac{\pi}{180^\circ} = 0.00873$
 **Substitution:** $$
@@ -749,4 +751,5 @@ $$
 
 ### Hyväksytään myös
 - In part a $n$ between $1.43\text{–}1.47$, when the sines are rounded differently.
+- In part c the uncertainty of the sine from the extreme values ($\sin 20.5^\circ - \sin 20^\circ$ and $\sin 70.5^\circ - \sin 70^\circ$): $\varepsilon \approx 2.4\,\%$ and $0.31\,\%$.
 - In part d $n$ between $1.46\text{–}1.50$, when the sines are rounded differently.

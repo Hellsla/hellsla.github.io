@@ -220,7 +220,7 @@ def _da_suora(f): _scatter(f)
 def _da_kulmakerroin(f):
     _scatter(f)
     f.line(30, 52, 118, 52, INK, 1.5, "4 3"); f.line(118, 52, 118, 14, INK, 1.5, "4 3")
-    _t(f, 74, 43, r"\Delta x", INK, "middle", 18); _t(f, 124, 34, r"\Delta y", INK, "start", 18)
+    _t(f, 100, 43, r"\Delta x", INK, "middle", 18); _t(f, 124, 34, r"\Delta y", INK, "start", 18)
 
 
 def _da_aariviivat(f):
@@ -347,7 +347,7 @@ W_C_BETTER = W_Q / (W_M * W_DT_ONE)                              # 4205: 0,35 % 
 def asetelma():
     """The measurement set-up of the example: insulated cup with water, heater, thermometer, meters, stopwatch, the heat
     leaking out, and a legend of what is measured and what is kept constant."""
-    f = Fig("fy9ko-asetelma", 440, "Koejärjestely, keksitty esimerkki: eristetyssä kupissa on 0,200 kg vettä, jossa on sähkövastus ja lämpömittari. "
+    f = Fig("fy9ko-asetelma", 440, "Koejärjestely, keksitty esimerkki: avoimessa kupissa on 0,200 kg vettä, jossa on sähkövastus ja lämpömittari. "
             "Vastus on kytketty jännitelähteeseen, jonka jännite U ja virta I luetaan mittareista; teho on P = UI. Sekuntikello mittaa ajan t. "
             "Oranssit nuolet kupin seinästä ja pinnasta näyttävät ympäristöön siirtyvän lämpömäärän, joka tekee tuloksesta systemaattisesti liian suuren. "
             "Alareunan selitteessä mitattavat suureet U, I, t ja T on merkitty ympyrällä ja vakiona pidettävät m, P ja alkulämpötila neliöllä.", size=24)
@@ -399,7 +399,7 @@ def voimakuvio():
     motion" that does not exist) and the right diagram (G, N, T, f cancel: N = G - T sin 30, f = T cos 30)."""
     f = Fig("fy9ko-voimakuvio", 312, "Kaksi voimakuviota samasta tilanteesta: 20 kg:n laatikkoa vedetään köydellä lattialla tasaisella nopeudella. "
             "Vasemmalla opiskelijan virheellinen kuvio: laatikko on suorakulmio, jonka keskipisteestä lähtee paino G alas ja alapinnasta tukivoima N ylös yhtä pitkänä kuin paino, "
-            "vaikka köysi nostaa laatikkoa. Lisäksi keskipisteestä lähtee eteenpäin nuoli, jota ei ole olemassa, koska liikkeen suuntaan ei vaikuta mitään omaa voimaa. "
+            "vaikka köysi nostaa laatikkoa. Lisäksi laatikon etupinnasta lähtee eteenpäin nuoli, jota ei ole olemassa, koska liikkeen suuntaan ei vaikuta mitään omaa voimaa. "
             "Oikealla oikea kuvio: paino 196 N alas, tukivoima 156 N ylös eli lyhyempi kuin paino, köyden jännitysvoima 80 N ylös oikealle 30 asteen kulmassa ja kitka 69 N vasemmalle laatikon vasemmasta alakulmasta. "
             "Sininen nopeusnuoli osoittaa oikealle laatikon yläpuolella.", size=24)
     S = 0.5

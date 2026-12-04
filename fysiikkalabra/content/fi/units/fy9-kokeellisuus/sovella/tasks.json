@@ -755,7 +755,7 @@
       "Sijoita $N = mg$ ja supista massa. Mikä ehto $\\mu_0$:lle jää, kun käytät b-kohdan hidastuvuutta? Mieti, onko kysytty arvo ylä- vai alaraja, ja mikä on kertoimen yksikkö."
      ],
      "answer": {
-      "value": 0.42,
+      "value": 0.43,
       "unit": "",
       "tolerance": 0.05
      },
@@ -773,7 +773,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$\\mu_0 \\ge 0{,}42$, ilman yksikköä."
+       "detail": "$\\mu_0 \\ge 0{,}43$ (alaraja pyöristetään ylöspäin), ilman yksikköä."
       }
      ]
     },
@@ -876,7 +876,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Määritä liukukitkakerroin ja sen virhearvio kuvaajan perusteella.",
+     "text": "Määritä liukukitkakerroin ja sen virhearvio kuvaajan perusteella. Käytä pisteiden suhteiden keskiarvoa ja vaihteluvälin puolikasta; suoran kulmakertoimen lukeminen hyväksytään myös.",
      "hints": [
       "Mikä kuvaajan ominaisuus kertoo kitkavoiman ja tukivoiman suhteen? Miten virhearvion voi arvioida usean pisteen avulla?",
       "Liukukitkalle $F_\\mu = \\mu N$, joten $(N, F_\\mu)$-kuvaajan suoran kulmakerroin on $\\mu$. Virhearvio on vaihteluvälin puolikas.",
@@ -1207,7 +1207,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Määritä pariston lähdejännite ja sisäinen resistanssi mittauksista. Käytä taulukon ensimmäistä ja viimeistä riviä.",
+     "text": "Määritä pariston lähdejännite ja sisäinen resistanssi mittauksista.",
      "hints": [
       "Mikä suure on kulmakerroin, kun $U$ piirretään virran $I$ funktiona? Mikä suoran kohta kertoo suuruuden $E$?",
       "$U = E - R I$ on suoran yhtälö, jonka kulmakerroin on $-R$. Laske $\\dfrac{\\Delta U}{\\Delta I}$ kahden kaukana toisistaan olevan rivin avulla.",
@@ -1236,17 +1236,17 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$R = -\\dfrac{3{,}37\\,\\text{V} - 4{,}29\\,\\text{V}}{0{,}50\\,\\text{A} - 0{,}10\\,\\text{A}} = 2{,}30\\,\\Omega$ ja $$\\begin{aligned}\nE &= 4{,}29\\,\\text{V} + 2{,}30\\,\\Omega \\cdot 0{,}10\\,\\text{A} \\\\\n&= 4{,}52\\,\\text{V}\n\\end{aligned}$$"
+       "detail": "$R = -\\dfrac{3{,}37\\,\\text{V} - 4{,}29\\,\\text{V}}{0{,}50\\,\\text{A} - 0{,}10\\,\\text{A}} = 2{,}3\\,\\Omega$ ja $$\\begin{aligned}\nE &= 4{,}29\\,\\text{V} + 2{,}3\\,\\Omega \\cdot 0{,}10\\,\\text{A} \\\\\n&= 4{,}52\\,\\text{V}\n\\end{aligned}$$"
       },
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Kolme merkitsevää numeroa, koska lukemat ovat kolminumeroisia; yksiköt $\\Omega$ ja $\\text{V}$."
+       "detail": "$R$ kahdella merkitsevällä numerolla, koska $\\Delta U = 0{,}92\\,\\text{V}$ ja $\\Delta I = 0{,}40\\,\\text{A}$ ovat kaksinumeroisia; $E$ kahdella desimaalilla kuten jännitelukemat; yksiköt $\\Omega$ ja $\\text{V}$."
       },
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "$E = 4{,}52\\,\\text{V}$ vastaa pariston merkintää $4{,}5\\,\\text{V}$, ja viimeinen rivi antaa saman: $$\\begin{aligned}\nE &= 3{,}37\\,\\text{V} + 2{,}30\\,\\Omega \\cdot 0{,}50\\,\\text{A} \\\\\n&= 4{,}52\\,\\text{V}\n\\end{aligned}$$"
+       "detail": "$E = 4{,}52\\,\\text{V}$ vastaa pariston merkintää $4{,}5\\,\\text{V}$, ja viimeinen rivi antaa saman: $$\\begin{aligned}\nE &= 3{,}37\\,\\text{V} + 2{,}3\\,\\Omega \\cdot 0{,}50\\,\\text{A} \\\\\n&= 4{,}52\\,\\text{V}\n\\end{aligned}$$"
       }
      ]
     },
@@ -1254,7 +1254,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Ampeerimittarin resistanssi on mukana b-kohdan tuloksessa. Laske pariston oma sisäinen resistanssi. Kuinka monta prosenttia b-kohdan tulos on liian suuri pariston omaan sisäiseen resistanssiin verrattuna?",
+     "text": "Mikä osa b-kohdan tuloksesta ei kuulu paristolle? Laske pariston oma sisäinen resistanssi. Kuinka monta prosenttia b-kohdan tulos on liian suuri pariston omaan sisäiseen resistanssiin verrattuna?",
      "hints": [
       "Mikä virtaa läpi sekä ampeerimittarin että pariston? Mihin kohtaan piiriä volttimittari on kytketty, ja mitkä resistanssit sen ja pariston välissä ovat?",
       "Virran $I$ kulkiessa jännite pienenee pariston sisäisen resistanssin ja ampeerimittarin resistanssin yli: $R = R_\\text{s} + R_\\text{A}$.",
@@ -1288,12 +1288,12 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$R_\\text{s} = 2{,}30\\,\\Omega - 0{,}50\\,\\Omega = 1{,}80\\,\\Omega$ ja $\\dfrac{0{,}50\\,\\Omega}{1{,}80\\,\\Omega} \\cdot 100\\,\\% \\approx 27{,}8\\,\\%$."
+       "detail": "$R_\\text{s} = 2{,}3\\,\\Omega - 0{,}50\\,\\Omega = 1{,}8\\,\\Omega$ ja $\\dfrac{0{,}50\\,\\Omega}{1{,}8\\,\\Omega} \\cdot 100\\,\\% = 27{,}8\\,\\% \\approx 28\\,\\%$."
       },
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$R_\\text{s} = 1{,}80\\,\\Omega$ kahdella desimaalilla, koska erotuksessa $0{,}01\\,\\Omega$ on pienin yhteinen desimaali; virhe noin $28\\,\\%$."
+       "detail": "$R_\\text{s} = 1{,}8\\,\\Omega$ yhdellä desimaalilla, koska $R = 2{,}3\\,\\Omega$ on annettu yhdellä desimaalilla; virhe noin $28\\,\\%$ kahdella merkitsevällä numerolla."
       }
      ]
     },
@@ -1305,7 +1305,7 @@
      "hints": [
       "Onko ampeerimittarin vaikutus joka mittauksessa samansuuntainen vai vaihteleeko se? Mitä toistaminen poistaa?",
       "Mihin kahteen pisteeseen volttimittari pitäisi kytkeä, jotta se mittaa vain pariston napajännitteen? Pysyykö ampeerimittari sarjassa?",
-      "Laske, mitä jännitettä volttimittari näyttäisi parannetussa kytkennässä virralla $0{,}50\\,\\text{A}$, kun $E = 4{,}52\\,\\text{V}$ ja $R_\\text{s} = 1{,}80\\,\\Omega$. Miten suoran kulmakerroin muuttuisi?"
+      "Laske, mitä jännitettä volttimittari näyttäisi parannetussa kytkennässä virralla $0{,}50\\,\\text{A}$, kun $E = 4{,}52\\,\\text{V}$ ja $R_\\text{s} = 1{,}8\\,\\Omega$. Miten suoran kulmakerroin muuttuisi?"
      ],
      "criteria": [
       {
@@ -1319,7 +1319,7 @@
        "points": 1
       },
       {
-       "text": "Parannus näkyisi aineistossa: jännite virralla $0{,}50\\,\\text{A}$ olisi $3{,}62\\,\\text{V}$ ($R_\\text{s} I = 0{,}90\\,\\text{V}$) eikä $3{,}37\\,\\text{V}$, ja suoran kulmakerroin olisi $-1{,}80\\,\\Omega$ eikä $-2{,}30\\,\\Omega$. Lähdejännite $E$ ei muuttuisi.",
+       "text": "Parannus näkyisi aineistossa: jännite virralla $0{,}50\\,\\text{A}$ olisi $3{,}62\\,\\text{V}$ ($R_\\text{s} I = 0{,}90\\,\\text{V}$) eikä $3{,}37\\,\\text{V}$, ja suoran kulmakerroin olisi $-1{,}8\\,\\Omega$ eikä $-2{,}3\\,\\Omega$. Lähdejännite $E$ ei muuttuisi.",
        "tag": "graph",
        "points": 1
       },
@@ -1349,13 +1349,13 @@
     "fy1-3",
     "fy1-4"
    ],
-   "text": "Ryhmä mittaa akryylilevyn taitekerrointa lasersäteellä ja kulmakiekolla. Säde tulee ilmasta levyyn. Kulmakiekolta luetaan tulokulma $\\alpha_1$ ilmassa ja taitekulma $\\alpha_2$ levyssä, ja kiekon pienin asteikkoväli on $1^\\circ$. Levyn valmistaja ilmoittaa taitekertoimeksi $1{,}49$. Lukemat ovat taulukossa, ja taitekertoimelle pätee $n = \\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2}$.\n\n| $\\alpha_1$ | $22^\\circ$ | $32^\\circ$ | $42^\\circ$ | $52^\\circ$ | $62^\\circ$ | $72^\\circ$ |\n|---|---|---|---|---|---|---|\n| $\\alpha_2$ | $15^\\circ$ | $22^\\circ$ | $28^\\circ$ | $33^\\circ$ | $38^\\circ$ | $41^\\circ$ |",
+   "text": "Ryhmä mittaa akryylilevyn taitekerrointa lasersäteellä ja kulmakiekolla. Säde tulee ilmasta levyyn. Kulmakiekolta luetaan tulokulma $\\alpha_1$ ilmassa ja taitekulma $\\alpha_2$ levyssä, ja kiekon pienin asteikkoväli on $1^\\circ$. Levyn valmistaja ilmoittaa taitekertoimeksi $1{,}49$. Lukemat ovat taulukossa.\n\n| $\\alpha_1$ | $22^\\circ$ | $32^\\circ$ | $42^\\circ$ | $52^\\circ$ | $62^\\circ$ | $72^\\circ$ |\n|---|---|---|---|---|---|---|\n| $\\alpha_2$ | $15^\\circ$ | $22^\\circ$ | $28^\\circ$ | $33^\\circ$ | $38^\\circ$ | $41^\\circ$ |",
    "parts": [
     {
      "id": "a",
      "kind": "calc",
      "points": 4,
-     "text": "Määritä taitekerroin mittauksista käyttämällä taulukon ensimmäistä ja viimeistä riviä.",
+     "text": "Määritä akryylin taitekerroin mittauksista.",
      "hints": [
       "Mikä malli yhdistää $\\sin\\alpha_1$:n ja $\\sin\\alpha_2$:n? Mikä suure on suoran kulmakerroin, kun $\\sin\\alpha_1$ piirretään $\\sin\\alpha_2$:n funktiona?",
       "$\\sin\\alpha_1 = n \\sin\\alpha_2$, joten $n = \\dfrac{\\Delta(\\sin\\alpha_1)}{\\Delta(\\sin\\alpha_2)}$ kahden kaukana toisistaan olevan rivin avulla.",
@@ -1380,7 +1380,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$n = \\dfrac{0{,}576}{0{,}397} \\approx 1{,}45$ ilman yksikköä; kulmat on luettu kokonaisina asteina, joten tulos on noin kolmen merkitsevän numeron tarkkuudella."
+       "detail": "$n = \\dfrac{0{,}576}{0{,}397} \\approx 1{,}45$ ilman yksikköä; kulmat on luettu kokonaisina asteina, joten tulos on vain kahden merkitsevän numeron tarkkuudella: epävarmuus on noin $\\pm 0{,}06$. Väliarvo $1{,}45$ pidetään mukana d-kohdan vertailua varten."
       },
       {
        "key": "reasonableness",
@@ -1445,12 +1445,12 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$\\Delta(\\sin\\alpha) \\approx \\cos\\alpha \\cdot \\Delta\\alpha$ ja $\\varepsilon = \\dfrac{\\cos\\alpha \\cdot \\Delta\\alpha}{\\sin\\alpha} = \\dfrac{\\Delta\\alpha}{\\tan\\alpha}$, kun $\\Delta\\alpha$ on radiaaneina."
+       "detail": "Sinin epävarmuus lasketaan kulman ääriarvoista, esimerkiksi $\\sin 20{,}5^\\circ - \\sin 20^\\circ$, tai likiarvolla $\\Delta(\\sin\\alpha) \\approx \\cos\\alpha \\cdot \\Delta\\alpha$, kun $\\Delta\\alpha$ on radiaaneina. Suhteellinen epävarmuus on $\\varepsilon = \\dfrac{\\Delta(\\sin\\alpha)}{\\sin\\alpha}$."
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$\\Delta\\alpha = 0{,}5^\\circ \\cdot \\dfrac{\\pi}{180^\\circ} = 0{,}00873$; $\\varepsilon(20^\\circ) = \\dfrac{0{,}00873}{\\tan 20^\\circ} \\approx 2{,}4\\,\\%$ ja $\\varepsilon(70^\\circ) = \\dfrac{0{,}00873}{\\tan 70^\\circ} \\approx 0{,}32\\,\\%$."
+       "detail": "$\\Delta\\alpha = 0{,}5^\\circ \\cdot \\dfrac{\\pi}{180^\\circ} = 0{,}00873$; $\\varepsilon(20^\\circ) = \\dfrac{0{,}00873}{\\tan 20^\\circ} \\approx 2{,}4\\,\\%$ ja $\\varepsilon(70^\\circ) = \\dfrac{0{,}00873}{\\tan 70^\\circ} \\approx 0{,}32\\,\\%$. Ääriarvomenetelmä antaa $2{,}4\\,\\%$ ja $0{,}31\\,\\%$."
       },
       {
        "key": "units_precision",

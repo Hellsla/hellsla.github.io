@@ -72,6 +72,7 @@ k6 = 7.2 / 60.0                                                                #
 a6 = 1 / (2 * k6)
 out["fy9-kokeellisuus-s6-b"] = round(a6, 3)
 out["fy9-kokeellisuus-s6-c"] = round(a6 / g, 4)
+out["fy9-kokeellisuus-s6-c-min"] = math.ceil(a6 / g * 100) / 100                  # the lower limit rounds up: 0,43
 out["fy9-kokeellisuus-s6-d"] = round((1.05 ** 2 - 1) * 100, 2)                # %
 out["fy9-kokeellisuus-s6-atrue"] = round(a6 / 1.05 ** 2, 3)
 

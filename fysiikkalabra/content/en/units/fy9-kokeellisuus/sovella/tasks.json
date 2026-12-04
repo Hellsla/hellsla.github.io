@@ -755,7 +755,7 @@
             "Substitute $N = mg$ and cancel the mass. What condition remains for $\\mu_0$ when you use the deceleration of part b? Think whether the asked value is an upper or a lower limit, and what the unit of the coefficient is."
           ],
           "answer": {
-            "value": 0.42,
+            "value": 0.43,
             "unit": "",
             "tolerance": 0.05
           },
@@ -773,7 +773,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$\\mu_0 \\ge 0.42$, without a unit."
+              "detail": "$\\mu_0 \\ge 0.43$ (the lower limit is rounded up), without a unit."
             }
           ]
         },
@@ -876,7 +876,7 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "Determine the coefficient of sliding friction and its error estimate from the graph.",
+          "text": "Determine the coefficient of sliding friction and its error estimate from the graph. Use the mean of the ratios of the points and half the range; reading the slope of the line is also accepted.",
           "hints": [
             "Which property of the graph tells the ratio of the friction force to the normal force? How can the error estimate be found from several points?",
             "For sliding friction $F_\\mu = \\mu N$, so the slope of the line in the $(N, F_\\mu)$ graph is $\\mu$. The error estimate is half the range.",
@@ -1207,7 +1207,7 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "Determine the source voltage and the internal resistance of the battery from the measurements. Use the first and the last row of the table.",
+          "text": "Determine the source voltage and the internal resistance of the battery from the measurements.",
           "hints": [
             "What quantity is the slope when $U$ is plotted as a function of the current $I$? Which point of the line tells the value of $E$?",
             "$U = E - R I$ is the equation of a straight line whose slope is $-R$. Calculate $\\dfrac{\\Delta U}{\\Delta I}$ using two rows far apart.",
@@ -1236,17 +1236,17 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$R = -\\dfrac{3.37\\,\\text{V} - 4.29\\,\\text{V}}{0.50\\,\\text{A} - 0.10\\,\\text{A}} = 2.30\\,\\Omega$ and $$\\begin{aligned}\nE &= 4.29\\,\\text{V} + 2.30\\,\\Omega \\cdot 0.10\\,\\text{A} \\\\\n&= 4.52\\,\\text{V}\n\\end{aligned}$$"
+              "detail": "$R = -\\dfrac{3.37\\,\\text{V} - 4.29\\,\\text{V}}{0.50\\,\\text{A} - 0.10\\,\\text{A}} = 2.3\\,\\Omega$ and $$\\begin{aligned}\nE &= 4.29\\,\\text{V} + 2.3\\,\\Omega \\cdot 0.10\\,\\text{A} \\\\\n&= 4.52\\,\\text{V}\n\\end{aligned}$$"
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Three significant figures, because the readings have three; the units are $\\Omega$ and $\\text{V}$."
+              "detail": "$R$ has two significant figures, because $\\Delta U = 0.92\\,\\text{V}$ and $\\Delta I = 0.40\\,\\text{A}$ have two; $E$ has two decimals like the voltage readings; the units are $\\Omega$ and $\\text{V}$."
             },
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "$E = 4.52\\,\\text{V}$ agrees with the marking $4.5\\,\\text{V}$ of the battery, and the last row gives the same: $$\\begin{aligned}\nE &= 3.37\\,\\text{V} + 2.30\\,\\Omega \\cdot 0.50\\,\\text{A} \\\\\n&= 4.52\\,\\text{V}\n\\end{aligned}$$"
+              "detail": "$E = 4.52\\,\\text{V}$ agrees with the marking $4.5\\,\\text{V}$ of the battery, and the last row gives the same: $$\\begin{aligned}\nE &= 3.37\\,\\text{V} + 2.3\\,\\Omega \\cdot 0.50\\,\\text{A} \\\\\n&= 4.52\\,\\text{V}\n\\end{aligned}$$"
             }
           ]
         },
@@ -1254,7 +1254,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "The resistance of the ammeter is included in the result of part b. Calculate the battery's own internal resistance. By how many percent is the result of part b too large compared with the battery's own internal resistance?",
+          "text": "Which part of the result of part b does not belong to the battery? Calculate the battery's own internal resistance. By how many percent is the result of part b too large compared with the battery's own internal resistance?",
           "hints": [
             "What current flows through both the ammeter and the battery? Where is the voltmeter connected, and which resistances are between it and the battery?",
             "When a current $I$ flows, the voltage drops across the internal resistance of the battery and the resistance of the ammeter: $R = R_\\text{s} + R_\\text{A}$.",
@@ -1288,12 +1288,12 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$R_\\text{s} = 2.30\\,\\Omega - 0.50\\,\\Omega = 1.80\\,\\Omega$ and $\\dfrac{0.50\\,\\Omega}{1.80\\,\\Omega} \\cdot 100\\,\\% \\approx 27.8\\,\\%$."
+              "detail": "$R_\\text{s} = 2.3\\,\\Omega - 0.50\\,\\Omega = 1.8\\,\\Omega$ and $\\dfrac{0.50\\,\\Omega}{1.8\\,\\Omega} \\cdot 100\\,\\% = 27.8\\,\\% \\approx 28\\,\\%$."
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$R_\\text{s} = 1.80\\,\\Omega$ with two decimals, because in a difference the common decimal place is $0.01\\,\\Omega$; the error is about $28\\,\\%$."
+              "detail": "$R_\\text{s} = 1.8\\,\\Omega$ with one decimal, because $R = 2.3\\,\\Omega$ is known to one decimal; the error is about $28\\,\\%$, with two significant figures."
             }
           ]
         },
@@ -1305,7 +1305,7 @@
           "hints": [
             "Is the effect of the ammeter in the same direction in every measurement, or does it vary? What does repeating remove?",
             "Between which two points should the voltmeter be connected so that it measures only the terminal voltage of the battery? Does the ammeter stay in series?",
-            "Calculate the voltage the voltmeter would show in the improved connection at $0.50\\,\\text{A}$, when $E = 4.52\\,\\text{V}$ and $R_\\text{s} = 1.80\\,\\Omega$. How would the slope of the line change?"
+            "Calculate the voltage the voltmeter would show in the improved connection at $0.50\\,\\text{A}$, when $E = 4.52\\,\\text{V}$ and $R_\\text{s} = 1.8\\,\\Omega$. How would the slope of the line change?"
           ],
           "criteria": [
             {
@@ -1319,7 +1319,7 @@
               "points": 1
             },
             {
-              "text": "The improvement would show in the data: the voltage at $0.50\\,\\text{A}$ would be $3.62\\,\\text{V}$ ($R_\\text{s} I = 0.90\\,\\text{V}$), not $3.37\\,\\text{V}$, and the slope of the line would be $-1.80\\,\\Omega$, not $-2.30\\,\\Omega$. The source voltage $E$ would not change.",
+              "text": "The improvement would show in the data: the voltage at $0.50\\,\\text{A}$ would be $3.62\\,\\text{V}$ ($R_\\text{s} I = 0.90\\,\\text{V}$), not $3.37\\,\\text{V}$, and the slope of the line would be $-1.8\\,\\Omega$, not $-2.3\\,\\Omega$. The source voltage $E$ would not change.",
               "tag": "graph",
               "points": 1
             },
@@ -1349,13 +1349,13 @@
         "fy1-3",
         "fy1-4"
       ],
-      "text": "A group measures the refractive index of an acrylic block with a laser beam and an angle disc. The beam arrives from air into the block. The angle of incidence $\\alpha_1$ in air and the angle of refraction $\\alpha_2$ in the block are read from the angle disc, and the smallest division of the disc is $1^\\circ$. The manufacturer states the refractive index of the block as $1.49$. The readings are in the table, and the refractive index obeys $n = \\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2}$.\n\n| $\\alpha_1$ | $22^\\circ$ | $32^\\circ$ | $42^\\circ$ | $52^\\circ$ | $62^\\circ$ | $72^\\circ$ |\n|---|---|---|---|---|---|---|\n| $\\alpha_2$ | $15^\\circ$ | $22^\\circ$ | $28^\\circ$ | $33^\\circ$ | $38^\\circ$ | $41^\\circ$ |",
+      "text": "A group measures the refractive index of an acrylic block with a laser beam and an angle disc. The beam arrives from air into the block. The angle of incidence $\\alpha_1$ in air and the angle of refraction $\\alpha_2$ in the block are read from the angle disc, and the smallest division of the disc is $1^\\circ$. The manufacturer states the refractive index of the block as $1.49$. The readings are in the table.\n\n| $\\alpha_1$ | $22^\\circ$ | $32^\\circ$ | $42^\\circ$ | $52^\\circ$ | $62^\\circ$ | $72^\\circ$ |\n|---|---|---|---|---|---|---|\n| $\\alpha_2$ | $15^\\circ$ | $22^\\circ$ | $28^\\circ$ | $33^\\circ$ | $38^\\circ$ | $41^\\circ$ |",
       "parts": [
         {
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Determine the refractive index from the measurements, using the first and the last row of the table.",
+          "text": "Determine the refractive index of the acrylic from the measurements.",
           "hints": [
             "Which model connects $\\sin\\alpha_1$ and $\\sin\\alpha_2$? What quantity is the slope of the line when $\\sin\\alpha_1$ is plotted as a function of $\\sin\\alpha_2$?",
             "$\\sin\\alpha_1 = n \\sin\\alpha_2$, so $n = \\dfrac{\\Delta(\\sin\\alpha_1)}{\\Delta(\\sin\\alpha_2)}$ using two rows far apart.",
@@ -1380,7 +1380,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$n = \\dfrac{0.576}{0.397} \\approx 1.45$ with no unit; the angles are read in whole degrees, so the result is accurate to about three significant figures."
+              "detail": "$n = \\dfrac{0.576}{0.397} \\approx 1.45$ with no unit; the angles are read in whole degrees, so the result has only two significant figures: the uncertainty is about $\\pm 0.06$. The intermediate value $1.45$ is kept for the comparison in part d."
             },
             {
               "key": "reasonableness",
@@ -1445,12 +1445,12 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\Delta(\\sin\\alpha) \\approx \\cos\\alpha \\cdot \\Delta\\alpha$ and $\\varepsilon = \\dfrac{\\cos\\alpha \\cdot \\Delta\\alpha}{\\sin\\alpha} = \\dfrac{\\Delta\\alpha}{\\tan\\alpha}$ when $\\Delta\\alpha$ is in radians."
+              "detail": "The uncertainty of the sine is calculated from the extreme values of the angle, for example $\\sin 20.5^\\circ - \\sin 20^\\circ$, or with the approximation $\\Delta(\\sin\\alpha) \\approx \\cos\\alpha \\cdot \\Delta\\alpha$ when $\\Delta\\alpha$ is in radians. The relative uncertainty is $\\varepsilon = \\dfrac{\\Delta(\\sin\\alpha)}{\\sin\\alpha}$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$\\Delta\\alpha = 0.5^\\circ \\cdot \\dfrac{\\pi}{180^\\circ} = 0.00873$; $\\varepsilon(20^\\circ) = \\dfrac{0.00873}{\\tan 20^\\circ} \\approx 2.4\\,\\%$ and $\\varepsilon(70^\\circ) = \\dfrac{0.00873}{\\tan 70^\\circ} \\approx 0.32\\,\\%$."
+              "detail": "$\\Delta\\alpha = 0.5^\\circ \\cdot \\dfrac{\\pi}{180^\\circ} = 0.00873$; $\\varepsilon(20^\\circ) = \\dfrac{0.00873}{\\tan 20^\\circ} \\approx 2.4\\,\\%$ and $\\varepsilon(70^\\circ) = \\dfrac{0.00873}{\\tan 70^\\circ} \\approx 0.32\\,\\%$. The extreme-value method gives $2.4\\,\\%$ and $0.31\\,\\%$."
             },
             {
               "key": "units_precision",

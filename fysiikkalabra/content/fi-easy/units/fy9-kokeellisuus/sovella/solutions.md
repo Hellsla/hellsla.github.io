@@ -350,7 +350,9 @@ Oletuksen voi testata piirtämällä $(v^2, s)$-kuvaajan. Jos oletus pitää, pi
   <foreignObject x="50" y="385.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="462" y="365.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$v^2\ (\text{m}^2/\text{s}^2)$</div></foreignObject>
   <foreignObject x="70" y="13.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$s\ (\text{m})$</div></foreignObject>
-  <polyline points="80,380 417,92" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="80,380 114,351" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <polyline points="114,351 384,120.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="384,120.5 417,92" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
   <circle cx="114" cy="349" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="156" cy="318" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="215" cy="262" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
@@ -383,7 +385,7 @@ kaksi merkitsevää numeroa kuten jarrutusmatkoissa ja kulmakertoimessa.
 **Kaava:** Positiivinen suunta on hidastuvuuden suunta, liikettä vastaan. Vaakasuunnassa $\Sigma F_x = F_{\mu 0} = ma$ ja pystysuunnassa $\Sigma F_y = N - mg = 0$, joten $N = mg$. Lepokitkalle $F_{\mu 0} \le \mu_0 N$, joten $ma \le \mu_0 mg$. Massa supistuu, joten $\mu_0 \ge \dfrac{a}{g}$
 **Muunnokset:** Ei tarvita, kiihtyvyydet ovat yksikössä $\text{m/s}^2$.
 **Sijoitus:** $\mu_0 \ge \dfrac{4{,}1667\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} = 0{,}4247$
-**Vastaus:** $\mu_0 \ge 0{,}42$, kaksi merkitsevää numeroa kuten hidastuvuudessa $4{,}2\,\text{m/s}^2$. Kitkakertoimella ei ole yksikköä.
+**Vastaus:** $\mu_0 \ge 0{,}43$. Kaksi merkitsevää numeroa kuten hidastuvuudessa $4{,}2\,\text{m/s}^2$. Alaraja pyöristetään ylöspäin, koska pienempi arvo ($0{,}42$) ei riittäisi. Kitkakertoimella ei ole yksikköä.
 **Järkevyys:** Kuivan asfaltin ja kumin lepokitkakerroin on yleensä selvästi suurempi, noin $0{,}7\text{–}0{,}9$. Siksi jarrutus on mahdollinen niin, että pyörät eivät lukkiudu. Hidastuvuus $4{,}2\,\text{m/s}^2$ on vähän alle puolet putoamiskiihtyvyydestä. Se sopii polkupyörän jarrutukseen.
 
 ### d)
@@ -573,7 +575,7 @@ Toinen heikkous on, että jokaisella virralla on vain yksi lukema. Mittaukset to
 **Kysytty:** kytkentäkaavio mittauksesta
 **Kuvaaja:** Piirrosmerkit ovat standardin mukaiset: paristossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa, mittarit ovat ympyröitä ja muuttuvassa vastuksessa on vino nuoli. Ampeerimittari mittaa virtaa, joten se kytketään sarjaan pariston ja muuttuvan vastuksen kanssa. Volttimittari mittaa jännitettä, joten se kytketään rinnalle muuttuvan vastuksen kanssa (luku *Mittaukset virtapiirissä*).
 
-<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 300" role="img" aria-label="Kytkentäkaavio mittauksesta. Suorakulmion muotoisessa silmukassa on vasemmalla pystyssä paristo, plusnapa ylhäällä, yläreunassa ampeerimittari eli ympyrä, jossa on A, ja oikeassa reunassa muuttuva vastus eli suorakulmio, jonka läpi on piirretty vino nuoli. Volttimittari eli ympyrä, jossa on V, on omalla johdollaan muuttuvan vastuksen rinnalla: sen johdot liittyvät pisteissä ampeerimittarin oikealla puolella olevaan yläreunan johtoon ja alareunan johtoon. Ampeerimittari on siis pariston ja muuttuvan vastuksen välissä sarjassa, eikä se ole volttimittarin ja pariston välissä." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 320" role="img" aria-label="Kytkentäkaavio mittauksesta. Suorakulmion muotoisessa silmukassa on vasemmalla pystyssä paristo, plusnapa ylhäällä, yläreunassa ampeerimittari eli ympyrä, jossa on A, ja oikeassa reunassa muuttuva vastus eli suorakulmio, jonka läpi on piirretty vino nuoli. Volttimittari eli ympyrä, jossa on V, on omalla johdollaan muuttuvan vastuksen rinnalla: sen johdot liittyvät pisteissä ampeerimittarin oikealla puolella olevaan yläreunan johtoon ja alareunan johtoon. Ampeerimittari on siis pariston ja muuttuvan vastuksen välissä sarjassa, eikä se ole volttimittarin ja pariston välissä." style="max-width:100%;font-size:24px">
   <polyline points="160,80 470,80 470,270 160,270 160,80" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
   <polyline points="380,80 380,270" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
   <circle cx="380" cy="80" r="6" fill="#1f2933"/>
@@ -590,8 +592,8 @@ Toinen heikkous on, että jokaisella virralla on vain yksi lukema. Mittaukset to
   <path d="M494,138 L492,151 L483,145.5 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="105" y="135.5" width="22" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
   <foreignObject x="105" y="175.5" width="22" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
-  <foreignObject x="30" y="217.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{paristo}$</div></foreignObject>
-  <foreignObject x="357" y="227.5" width="210" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{muuttuva vastus}$</div></foreignObject>
+  <foreignObject x="196" y="155.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{paristo}$</div></foreignObject>
+  <foreignObject x="365" y="283.5" width="210" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{muuttuva vastus}$</div></foreignObject>
 </svg>
 
 **Mallivastaus:** Silmukassa ovat paristo, ampeerimittari ja muuttuva vastus sarjassa. Volttimittarin johdot liittyvät muuttuvan vastuksen molemmille puolille, joten volttimittari on sen rinnalla. Ampeerimittari on pariston ja volttimittarin liitoskohdan välissä.
@@ -605,36 +607,37 @@ Toinen heikkous on, että jokaisella virralla on vain yksi lukema. Mittaukset to
 **Sijoitus:** $$
 \begin{aligned}
 R &= -\dfrac{3{,}37\,\text{V} - 4{,}29\,\text{V}}{0{,}50\,\text{A} - 0{,}10\,\text{A}} \\
-&= 2{,}30\,\Omega
+&= 2{,}3\,\Omega
 \end{aligned}
 $$ $$
 \begin{aligned}
-E &= 4{,}29\,\text{V} + 2{,}30\,\Omega \cdot 0{,}10\,\text{A} \\
+E &= 4{,}29\,\text{V} + 2{,}3\,\Omega \cdot 0{,}10\,\text{A} \\
 &= 4{,}52\,\text{V}
 \end{aligned}
 $$
-**Vastaus:** $R \approx 2{,}30\,\Omega$ ja $E \approx 4{,}52\,\text{V}$. Kolme merkitsevää numeroa, koska lukemat ovat kolminumeroisia.
-**Järkevyys:** $E$ vastaa pariston merkintää $4{,}5\,\text{V}$. Viimeinen rivi antaa saman: $E = 3{,}37\,\text{V} + 2{,}30\,\Omega \cdot 0{,}50\,\text{A} = 4{,}52\,\text{V}$.
+**Vastaus:** $R \approx 2{,}3\,\Omega$ ja $E \approx 4{,}52\,\text{V}$. $R$ saa kaksi merkitsevää numeroa, koska $\Delta U = 0{,}92\,\text{V}$ ja $\Delta I = 0{,}40\,\text{A}$ ovat kaksinumeroisia. $E$ saa kaksi desimaalia kuten jännitelukemat.
+**Järkevyys:** $E$ vastaa pariston merkintää $4{,}5\,\text{V}$. Viimeinen rivi antaa saman: $E = 3{,}37\,\text{V} + 2{,}3\,\Omega \cdot 0{,}50\,\text{A} = 4{,}52\,\text{V}$.
 
 ### c)
-**Annettu:** $R = 2{,}30\,\Omega$, ampeerimittarin resistanssi $R_\text{A} = 0{,}50\,\Omega$
+**Annettu:** $R = 2{,}3\,\Omega$, ampeerimittarin resistanssi $R_\text{A} = 0{,}50\,\Omega$
 **Kysytty:** pariston sisäinen resistanssi $R_\text{s}$ ja b-kohdan tuloksen virhe prosentteina
 **Periaate:** Ampeerimittari on pariston ja volttimittarin liitoskohdan välissä, joten jännite pienenee sekä pariston sisäisen resistanssin että ampeerimittarin yli: $U = E - (R_\text{s} + R_\text{A}) I$. Suoran kulmakerroin on siis $-(R_\text{s} + R_\text{A})$, ja $R = R_\text{s} + R_\text{A}$ (luku *Lähdejännite ja sisäinen resistanssi*). Virhe on systemaattinen.
 **Kaava:** $R_\text{s} = R - R_\text{A}$ ja virhe $\dfrac{R - R_\text{s}}{R_\text{s}} \cdot 100\,\% = \dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\%$
 **Muunnokset:** Ei tarvita: kaikki suureet ovat ohmeina.
 **Sijoitus:** $$
 \begin{aligned}
-R_\text{s} &= 2{,}30\,\Omega - 0{,}50\,\Omega \\
-&= 1{,}80\,\Omega
+R_\text{s} &= 2{,}3\,\Omega - 0{,}50\,\Omega \\
+&= 1{,}8\,\Omega
 \end{aligned}
 $$ $$
 \begin{aligned}
-\dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\% &= \dfrac{0{,}50\,\Omega}{1{,}80\,\Omega} \cdot 100\,\% \\
-&\approx 27{,}8\,\%
+\dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\% &= \dfrac{0{,}50\,\Omega}{1{,}8\,\Omega} \cdot 100\,\% \\
+&= 27{,}8\,\% \\
+&\approx 28\,\%
 \end{aligned}
 $$
-**Vastaus:** Pariston sisäinen resistanssi on $1{,}80\,\Omega$ ja b-kohdan tulos on noin $28\,\%$ liian suuri. Erotus on kahdella desimaalilla, koska ampeerimittarin resistanssin tarkkuus on $0{,}01\,\Omega$.
-**Järkevyys:** Ampeerimittarin osuus b-kohdan tuloksesta on $\tfrac{0{,}50}{2{,}30} \approx 22\,\%$, ja se on merkittävä, koska pariston sisäinen resistanssi on yhtä pieni kuin mittarin. Vanhan pariston resistanssi $1{,}8\,\Omega$ on uutta suurempi, mikä sopii.
+**Vastaus:** Pariston sisäinen resistanssi on $1{,}8\,\Omega$ ja b-kohdan tulos on noin $28\,\%$ liian suuri. Erotus on yhdellä desimaalilla, koska $R$ on annettu vain kahdella merkitsevällä numerolla. Prosentti on kahdella merkitsevällä numerolla.
+**Järkevyys:** Ampeerimittarin osuus b-kohdan tuloksesta on $\tfrac{0{,}50}{2{,}3} \approx 22\,\%$, joten sen vaikutus on merkittävä: mittarin $0{,}50\,\Omega$ on yli neljännes pariston omasta resistanssista $1{,}8\,\Omega$. Vanhan pariston resistanssi $1{,}8\,\Omega$ on uutta suurempi, mikä sopii.
 
 ### d)
 **Kysytty:** riittääkö toistaminen, kytkennän muutos ja sen näkyminen aineistossa
@@ -643,22 +646,21 @@ $$
 
 Volttimittari kytketään suoraan pariston napojen yli, jolloin se mittaa vain napajännitteen. Ampeerimittari jää sarjaan muuttuvan vastuksen kanssa ja mittaa edelleen koko virran.
 
-Parannus näkyisi aineistossa. Virralla $0{,}50\,\text{A}$ pariston oma jännitehäviö on $R_\text{s} I = 1{,}80\,\Omega \cdot 0{,}50\,\text{A} = 0{,}90\,\text{V}$ ja jännite olisi $3{,}62\,\text{V}$ eikä $3{,}37\,\text{V}$. Suoran kulmakerroin olisi $-1{,}80\,\Omega$ eikä $-2{,}30\,\Omega$, mutta lähdejännite $4{,}52\,\text{V}$ ei muuttuisi. Tulos $R_\text{s} = 2{,}30\,\Omega$ oli noin $28\,\%$ liian suuri, kun taas lähdejännite oli luotettava.
+Parannus näkyisi aineistossa. Virralla $0{,}50\,\text{A}$ pariston oma jännitehäviö on $R_\text{s} I = 1{,}8\,\Omega \cdot 0{,}50\,\text{A} = 0{,}90\,\text{V}$ ja jännite olisi $3{,}62\,\text{V}$ eikä $3{,}37\,\text{V}$. Suoran kulmakerroin olisi $-1{,}8\,\Omega$ eikä $-2{,}3\,\Omega$, mutta lähdejännite $4{,}52\,\text{V}$ ei muuttuisi. Tulos $R_\text{s} = 2{,}3\,\Omega$ oli noin $28\,\%$ liian suuri, kun taas lähdejännite oli luotettava.
 
 ### Yleisiä virheitä
 - a-kohdassa volttimittari piirretään sarjaan tai ampeerimittari rinnalle, tai piiri jää auki.
 - b-kohdassa kulmakertoimen merkki unohtuu ja $R$ tulee negatiiviseksi, tai $E$ luetaan taulukon ensimmäisestä jännitteestä ilman virran huomioimista.
-- c-kohdassa ampeerimittarin resistanssi lisätään eikä vähennetä ($2{,}80\,\Omega$), tai virhe lasketaan suhteessa b-kohdan tulokseen ($22\,\%$) eikä oikeaan arvoon.
+- c-kohdassa ampeerimittarin resistanssi lisätään eikä vähennetä ($2{,}8\,\Omega$), tai virhe lasketaan suhteessa b-kohdan tulokseen ($22\,\%$) eikä oikeaan arvoon.
 - d-kohdassa väitetään, että toistaminen poistaa virheen, tai nimetään virhe satunnaiseksi.
 
 ### Hyväksytään myös
 - b-kohdassa $R$ välillä $2{,}2\text{–}2{,}4\,\Omega$, kun kulmakerroin on laskettu muista riveistä tai sovitteesta, ja $E$ välillä $4{,}50\text{–}4{,}54\,\text{V}$.
-- c-kohdassa virheeksi $22\,\%$, jos perusteluna on, että ampeerimittarin osuus b-kohdan tuloksesta on $22\,\%$, kun tämä sanotaan selvästi.
 
 ## fy9-kokeellisuus-s10
 
 ### a)
-**Annettu:** $\alpha_1 = 22^\circ \ldots 72^\circ$ ja $\alpha_2 = 15^\circ \ldots 41^\circ$; malli $n = \dfrac{\sin\alpha_1}{\sin\alpha_2}$
+**Annettu:** $\alpha_1 = 22^\circ \ldots 72^\circ$ ja $\alpha_2 = 15^\circ \ldots 41^\circ$
 **Kysytty:** taitekerroin $n$
 **Periaate:** Taittumislaki $\sin\alpha_1 = n \sin\alpha_2$ on suoran yhtälö: kun $\sin\alpha_1$ esitetään $\sin\alpha_2$:n funktiona, kulmakerroin on $n$. Kulmakerroin lasketaan kahdesta kaukana toisistaan olevasta rivistä (luku *Valon heijastuminen ja taittuminen*).
 **Kaava:** $n = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)} = \dfrac{\sin\alpha_{1,6} - \sin\alpha_{1,1}}{\sin\alpha_{2,6} - \sin\alpha_{2,1}}$
@@ -671,7 +673,7 @@ n &= \dfrac{\sin 72^\circ - \sin 22^\circ}{\sin 41^\circ - \sin 15^\circ} \\
 &\approx 1{,}45
 \end{aligned}
 $$
-**Vastaus:** $n \approx 1{,}45$. Kulmat on luettu kokonaisina asteina, joten tulos on noin kolmen merkitsevän numeron tarkkuudella.
+**Vastaus:** $n \approx 1{,}45$. Kulmat on luettu kokonaisina asteina, joten tulos on vain kahden merkitsevän numeron tarkkuudella: epävarmuus on noin $\pm 0{,}06$. Väliarvo $1{,}45$ pidetään mukana d-kohdan vertailua varten.
 **Järkevyys:** Taitekerroin on suurempi kuin $1$, koska valo kulkee levyssä ilmaa hitaammin, ja noin $1{,}5$ on tavallinen muovin arvo.
 
 ### b)
@@ -707,7 +709,7 @@ $$ Siis $\alpha_2 = \sin^{-1}(0{,}514) \approx 30{,}9^\circ$.
 ### c)
 **Annettu:** $\Delta\alpha = 0{,}5^\circ$; tulokulmat $20^\circ$ ja $70^\circ$
 **Kysytty:** $\sin\alpha$:n suhteellinen epävarmuus $\varepsilon$ kummallakin kulmalla
-**Periaate:** Kulman pieni muutos $\Delta\alpha$ muuttaa sinin arvoa $\Delta(\sin\alpha) \approx \cos\alpha \cdot \Delta\alpha$, kun $\Delta\alpha$ on radiaaneina. Suhteellinen epävarmuus on epävarmuus jaettuna mitatulla arvolla (luku *Mittaaminen ja mittauksen luotettavuus*).
+**Periaate:** Kulman pieni muutos $\Delta\alpha$ muuttaa sinin arvoa $\Delta(\sin\alpha) \approx \cos\alpha \cdot \Delta\alpha$, kun $\Delta\alpha$ on radiaaneina. (Saman voi laskea ääriarvoista, esimerkiksi $\sin 20{,}5^\circ - \sin 20^\circ$.) Suhteellinen epävarmuus on epävarmuus jaettuna mitatulla arvolla (luku *Mittaaminen ja mittauksen luotettavuus*).
 **Kaava:** $\varepsilon = \dfrac{\Delta(\sin\alpha)}{\sin\alpha} = \dfrac{\cos\alpha \cdot \Delta\alpha}{\sin\alpha} = \dfrac{\Delta\alpha}{\tan\alpha}$
 **Muunnokset:** $\Delta\alpha = 0{,}5^\circ \cdot \dfrac{\pi}{180^\circ} = 0{,}00873$
 **Sijoitus:** $$
@@ -751,4 +753,5 @@ $$
 
 ### Hyväksytään myös
 - a-kohdassa $n$ välillä $1{,}43\text{–}1{,}47$, kun sinit on pyöristetty eri tavalla.
+- c-kohdassa sinin epävarmuus ääriarvoista ($\sin 20{,}5^\circ - \sin 20^\circ$ ja $\sin 70{,}5^\circ - \sin 70^\circ$): $\varepsilon \approx 2{,}4\,\%$ ja $0{,}31\,\%$.
 - d-kohdassa $n$ välillä $1{,}46\text{–}1{,}50$, kun sinit on pyöristetty eri tavalla.
