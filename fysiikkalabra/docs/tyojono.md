@@ -297,6 +297,3 @@ Mittaus 390 px:llä: fy9-liike 177 näkyvää painiketta ja riviä, joista 108 v
 Varattu: ci-qa-gate-universe
 1. qa-portti (`ci_parallel.py gate`, full-ajo) luki layout-universumin `site/`-kansiosta, jota qa-jobin checkoutissa ei ole (git-ignored 0g PR 3:n jälkeen): "lists 310 pages, the checkout has 0". Korjaus: qa lataa plan-jobin rakentaman sivuston (`site-preview` / `site`).
 2. `ci_scope.py`: poistettu `assets/pics/...`-kuva, jota head ei käytä, antoi "full"; nyt testataan base-renderin sivut, jotka sitä käyttivät (#904).
-
-## 45. Organisointiesityksen päivitys (opettaja 2026-12-04, B 211)
-Varattu: claude/organisointiesitys-b211 (B 211, kirjaus PR #1077): `assets/shared/esitykset/kehitystyon-organisointi.html` fi + en, viisi kohtaa; kuvat opettajalle. Poista kohta tässä PR:ssä, kun valmis.
