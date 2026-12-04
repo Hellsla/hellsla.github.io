@@ -1,35 +1,25 @@
 VERDICT: PASS
-CONTENT-HASH: 41028175406a58f6
+CONTENT-HASH: 877fbf294b61c65a
 
-Round 5 was a full review. It covered unit.md, unit.json, inquiry.json, teacher.md, Sovella s1–s10 with their rubrics, solutions.md and answers.py. Since round 4 (FAIL 7f5e97ae5d1fe1e5), only s8 has changed (tasks.json and solutions.md).
+Round 6. Since the round-5 PASS (41028175406a58f6, commit c183fe06e), only the math layout has changed (`git diff c183fe06e HEAD`). Long formulas were split into `aligned` rows in four places: inquiry "Työ pinta-alasta" (the Järkevyys step), inquiry "Kirjoita koevastaus" (the model answer's check), and Sovella s9 c and s10 (the model answers and one criterion detail each). Everything else is as it was when it passed in round 5.
 
 ## Blocking
 None.
 
 ## Polish
-- s8 b, Hyväksytään myös: if a student uses the accepted quadratic fit ($g \approx 9{,}77\,\text{m/s}^2$), the uncertainty criterion still expects extreme lines on $(t^2, s)$. A student who used the quadratic fit could instead estimate the uncertainty from the spread of repeated fits or say that it cannot be read from one fit.
+- Carried from round 5, unchanged: in s8 b, Hyväksytään myös, a student who uses the accepted quadratic fit is still marked on the uncertainty criterion against extreme lines on $(t^2, s)$.
 
 ## Checked
-- Round-4 Blocking item (s8 a, criterion 5 and the model answer) is fixed. The words "pieni" and "ei vaikuta kulmakertoimeen" are gone. The text now says the intercept is about $+0{,}01\,\text{m}$, that no line through the origin fits within $\pm 0{,}01\,\text{m}$, and that $s$ is therefore not exactly proportional to $t^2$, with the cause pointed to c. This matches c ("vakiotermi kuuluu samaan ilmiöön").
-- Round-4 Polish items are fixed. c now uses one interval, $10{,}20\ldots 10{,}50$, which equals $10{,}35 \pm 0{,}15$, and the ratio is $0{,}54 : 0{,}15 = 3{,}6$. b's Hyväksytään myös now credits a justified quadratic fit.
-- s8 recomputed independently with numpy:
-  - Linear fit on $t^2$: slope $5{,}175\,\text{m/s}^2$, intercept $0{,}0100\,\text{m}$, largest residual $0{,}0080\,\text{m}$.
-  - Feasible lines through every $\pm 0{,}01\,\text{m}$ bar: slopes $5{,}094\ldots 5{,}2416$, giving $g$ from $10{,}19$ to $10{,}48$; intercepts $+0{,}0033\ldots{+}0{,}012\,\text{m}$.
-  - Lines through the origin: none is feasible. The best origin fit misses a point by $0{,}0123\,\text{m}$, so the statement is true.
-  - Quadratic fit: $4{,}884\,t^2 + 0{,}1257\,t + 0{,}0013$, which gives $g = 9{,}77\,\text{m/s}^2$ (0,43 %).
-  - Values read from the line: $0{,}673/0{,}130 = 5{,}177$; at $0{,}020$ and $0{,}150\,\text{s}^2$ the line gives $0{,}1135$ and $0{,}7862\,\text{m}$.
-  - Comparison: the difference is 5,50 %, and $\sqrt{10{,}35/9{,}81} = 1{,}027$.
-  - All of these agree with the solution and answers.py.
-- The physics is right. The $v_0 t$ term makes the $(t^2, s)$ points concave. That makes the fitted slope too steep and the intercept positive, and air resistance would act in the opposite direction. The direction of each cause is stated correctly.
-- Other tasks recomputed independently; all agree with answers.py and the solutions:
-  - s1: 7,294 m/s, 26,26 km/h, Δv 0,123.
-  - s2: 102 µm, 79,85 g/m², 783 kg/m³.
-  - s3: 0,9183 g/ml, 118,65 g, row 60 is 9,65 g off, 1,38 kg.
-  - s5: 0,477 m/s, 0,358 m.
-  - s6: 2,603 J, $V_0$ 1,77 ml, $n = 1{,}06 \cdot 10^{-3}$ mol; $p(V+V_0)$ spread 0,50 %.
-  - s7: 29,98 N/m, 15,0 cm.
-  - s9: 9,775 m/s², 2,46 s.
-  - s10: −2,986 m/s², 67,5 m, $t \approx 7{,}0$ s, −2,9 m/s.
-- The points add up: practice.py check is OK for fi, en and fi-easy (140 points). Scope is FY1 and FY3–FY5.
-- The unit texts and inquiry have not changed since round 3, where they passed.
-- `units.py hash` gave 41028175406a58f6 at the start and at the end.
+I recomputed every changed value with my own formulas:
+- **Työ pinta-alasta, Järkevyys:** $k = 3{,}0/0{,}040 = 75\,\text{N/m}$. Spreading $\tfrac12 \cdot 75\,\text{N/m}$ over both terms gives $\tfrac12 k(0{,}120)^2 - \tfrac12 k(0{,}040)^2 = 0{,}540 - 0{,}060 = 0{,}48\,\text{J}$, the same as the trapezoid value $6{,}0 \cdot 0{,}080 = 0{,}48\,\text{J}$. The minus sign is on the second row, where it belongs. The unit $\tfrac{\text{N}}{\text{m}}$ is now written $\text{N/m}$, which is the same unit. The comparison value $0{,}54\,\text{J}$ for the full $0$–$12\,\text{cm}$ is unchanged.
+- **Koevastaus:** the check $\tfrac12 \cdot 2{,}0 \cdot 6{,}0^2 = 36\,\text{m}$ is unchanged and equals the triangle area $\tfrac12 \cdot 6{,}0 \cdot 12 = 36\,\text{m}$.
+- **s9 c model answer:** $4{,}04 \cdot 1{,}50 - 0{,}003 = 6{,}057 \approx 6{,}06\,\text{s}^2$, so $T = 2{,}46 \approx 2{,}5\,\text{s}$. The −0,003 term is still there.
+- **s9 c criterion:** $4{,}04 \cdot 1{,}50 = 6{,}06$. As before, it leaves out the intercept, which does not change the value at the stated precision.
+- **s10 model answer:** $15{,}0 - 2{,}99 \cdot 6 = -2{,}94 \approx -2{,}9\,\text{m/s}$. The sign and the conclusion (the car would reverse, i.e. extrapolation beyond the model's range) are unchanged.
+- **s10 criterion:** $15{,}0 \cdot 2{,}0 + \tfrac12 \cdot 15{,}0 \cdot 5{,}0 = 30{,}0 + 37{,}5 = 67{,}5\,\text{m}$, unchanged.
+
+Other checks:
+- **Diff by character:** apart from the `aligned` markup, row breaks and the $\tfrac{\text{N}}{\text{m}} \to \text{N/m}$ notation, no digit, sign or unit changed.
+- **en and fi-easy:** they carry the same re-cut with the same values (decimal point in en).
+- **practice.py check:** OK.
+- **Content hash:** `units.py hash fy9-mittaaminen --lang fi` gave 877fbf294b61c65a at the start and at the end.
