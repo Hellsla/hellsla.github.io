@@ -799,3 +799,14 @@ Koordinaattori kysyi chatissa, haluaako opettaja vihkojen kansiin Ruukkilabran t
 Opettajan vastaus sanatarkasti: "Haluan värilliset kannet".
 Tulkinta: "värilliset" = Ruukkilabran taustaväri #f7f3ec (koordinaattorin ehdotus; opettaja kirjoitti aiemmin "kannet voisi olla ruukkilab taustavärillä"). Jos tarkoitus oli jokin muu väri, opettaja sanoo ennen toteutusta.
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 236, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 19.0x (Suomen aikaa), koordinaattorin chat
+
+Opettaja lähetti chatissa kuvakaappauksen sivusta ruukkilab.fi/fy3-2.html (puhelimella): luvun kuva (reppu, "kanto sivulle / nosto ylös") on kermanvärinen kuva valkoisen kortin sisällä, ja kuvan ja kortin reunan välissä on valkoinen kehys. Koordinaattori ehdotti, että kermanvärinen kuva ulottuu kortin reunaan asti ilman valkoista väliä (natiivit SVG-kuvat ennallaan), ja kertoi aloittavansa tekijän.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 237 | #1093 | Sivuston kuvien valkoiset reunat | Raster-kuvaa sisältävän SVG-kuvan ympäriltä poistetaan valkoinen täyte ja tausta (kermanvärinen kuva ulottuu kortin reunaan, kulma pyöristetty); natiivit viivapiirros-SVG:t ennallaan. Opettaja hyväksyy tuloksen erikseen ennen–jälkeen-kuvista ennen yhdistämistä. |
+
+Opettajan sanat sanatarkasti: "Nää valkoiset reunat on turhia kuvissa". Vastaus koordinaattorin ehdotukseen: "Ok".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 237, docs/hyvaksynnat.md`.
