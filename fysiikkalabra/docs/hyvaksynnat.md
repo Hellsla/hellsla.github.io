@@ -629,3 +629,18 @@ Koordinaattori näytti chatissa #1070:n (44.7 PR 5) jälkeen-kuvat yksiköistä 
 
 Opettajan vastaus sanatarkasti: "hyväksyn kuvat ja planeetan pienennyksen".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-03 206, docs/hyvaksynnat.md`. Myöhempi muutos kuviin (muu kuin main-merge ja tämä pienennys) tarvitsee uuden hyväksynnän.
+
+### B 2026-12-04 klo 03.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi chatissa: "#1072: hyväksytkö lämpöyksikön tilannekuvat? #1073: hyväksytkö FY8:n neljä tekstikorjausta?" Aiemmin näytetyt: #1072:n jälkeen-kuva (fy9-lampo, 7 tilannekuvaa: lämpeneminen, sulaminen, kiehuminen, lämpötasapaino, pituuden ja tilavuuden lämpölaajeneminen, johtuminen) ja #1073:n muutostaulukko alla.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 207 | #1072 (head 148ef846) | fy9-lampo: tilannekuvat "mistä tunnistan lain?" -kaavioon | Kuvat sellaisinaan; en ja fi-easy samat kuvat, aria-tekstit A1:n mukaan. |
+| 208a | #1073 (head e85ac681) | fy8-9 teoria, puoliintumisaika | "…neljäsosa eikä mitään." → "…neljäsosa eikä nolla." |
+| 208b | #1073 | fy8-9 tehtävä L2-05, vastaus | "±8 %: nettomäärän 64 hajonta on noin √64 = 8 eli suhteellisesti 8/64 ≈ 13 %" → "±9 %: mitatun pulssimäärän 72 hajonta on noin √72 ≈ 8,5 eli suhteessa nettomäärään 8,5/64 ≈ 13 %" |
+| 208c | #1073 | fy8-9 tehtävä, järkevyys | "tulos pysyy samana" → "tulos pysyy lähes samana" |
+| 208d | #1073 | fy8-16 tutkimuksen pending-teksti | "Teoriatiivistelmän kohdan" → "Teorian kohdan" |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 207–208, docs/hyvaksynnat.md`. en- ja fi-easy-versiot A1:n mukaan.
