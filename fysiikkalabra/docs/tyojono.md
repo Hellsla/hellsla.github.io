@@ -304,16 +304,14 @@ Varattu: ci-qa-gate-universe
 2. `ci_scope.py`: poistettu `assets/pics/...`-kuva, jota head ei käytä, antoi "full"; nyt testataan base-renderin sivut, jotka sitä käyttivät (#904).
 
 ## 45. Painosmalli 2027: FY1–FY8:n jäädytys ja vuosikierros (opettaja 2026-12-04, B 229)
-Varattu: claude/painos-2027-ci-vartija (45b, sen jälkeen 45a samassa sessiossa)
 Jäädytys alkaa, kun FY8:n vihko on tulostettu ja hyväksytty. Jäädytetään fi:n ja en:n vihkon sisältö (teoria, esimerkit, kaavat, kuvat); fi-easy seuraa fi:tä. Ei koske tehtäviä, Sovellaa, kokeita, simulaatioita, FY9:ää, FY10:tä, FY14:ää, Ahjoa, LUMA-tutoria eikä sivuston tekniikkaa. Virhe (fysiikka, väärä vastaus, rikkinäinen sivu, fi/en-merkityksen ero) korjataan heti delta-katselmoinnilla ja kirjataan korjausluetteloon; parannus kirjataan `docs/painos/2027/ehdotukset.tsv`:ään eikä työjonoon. Vuosikierros kesä–heinäkuussa, kurssi kerrallaan FY1 → FY8, yksi PR ja yksi täysi katselmointikierros per kurssi; painos 2028 tulostetaan elokuussa.
-- 45a Korjausluettelo-sivu (`docs/painos/2027/korjaukset.tsv`, linkki Vihkot-sivulle; uudet tekstit opettajalle) ja PDF-versionumerointi 2027.1…. Jaettu, yksin.
-- 45b CI-vartija: jäädytettyyn yksikköön koskeva PR vaatii korjaus- tai ehdotusrivin. Jaettu, yksin.
 - 45c Ennen jäädytystä tarkistetaan: kohtien 15 ja 29 jäljellä olevat löydökset, fy6-15 luokat -kuva ja auditointien Minor-löydökset (päätös 2: vuosikierrokseen, paitsi piirrosvirheet).
 
 ## 46. Satunnaistetut rutiiniharjoitukset, pilotti FY1 (opettaja 2026-12-04, B 230–231; suunnitelma `docs/audits/2026-12-04-satunnaistetut-harjoitukset-suunnitelma.md`)
 Päätökset 1–14 ja tekstit T1–T7 hyväksytty. PR-jako ja sisältö: suunnitelman osa 12–13. Jaetut PR 1–3 yksin, sisältö PR 4–6 vasta niiden jälkeen.
 
 ## 47. YO-tehtävien hakemisto, pilotti FY6 (opettaja 2026-12-04, B 232–233; suunnitelma `docs/audits/2026-12-04-yo-hakemisto-suunnitelma.md`)
+47.1 TEHTY (luonnos-PR #1097): `yo/kerrat.json`, `yo/tehtavat.json` (170 tehtävätason riviä, 17 kertaa, kaikki `luonnos`), `yo/schema.json`, `scripts/yo_index.py`, `scripts/test_yo_index.py`; `check --online` PASS 2026-12-04. Jäljellä 47.2–47.7. Korjaus suunnitelmaan: syksyn 2018 kokeessa on tehtävät 2–11 (ei 2–10), joten numeroituja tehtäviä on 170 eikä 169.
 Kaikki päätökset ja tekstit T1–T4 hyväksytty. Alikohdat 47.0–47.7 suunnitelman kohdassa 13. Ei YTL:n tehtävien kopiointia.
 
 ## 48. Esitietokartta, pilotti FY4 (opettaja 2026-12-04, B 234–235; suunnitelma `docs/audits/2026-12-04-esitietokartta-suunnitelma.md`)
