@@ -1,29 +1,35 @@
-VERDICT: FAIL
-CONTENT-HASH: 7f5e97ae5d1fe1e5
+VERDICT: PASS
+CONTENT-HASH: 41028175406a58f6
 
-Full review, round 4: unit.md, unit.json, inquiry.json, teacher.md, Sovella s1–s10 with rubrics, solutions.md and answers.py. Since round 3 (PASS a2f518cd9bdface3), s8 (initial speed) and s6 d have changed.
+Round 5 was a full review. It covered unit.md, unit.json, inquiry.json, teacher.md, Sovella s1–s10 with their rubrics, solutions.md and answers.py. Since round 4 (FAIL 7f5e97ae5d1fe1e5), only s8 has changed (tasks.json and solutions.md).
 
 ## Blocking
-1. **B, s8 a (rubric criterion 5 and the model answer's intercept paragraph): the intercept is called small and harmless, but c now names it as the sign of the error.** The a criterion gives a point for "Se on pieni … Koska suoraa ei ole pakotettu origon kautta, vakiotermi ei vaikuta kulmakertoimeen". The model answer says the same. That holds only for a constant offset in $s$, and this offset is not constant. Fitting a line to the quadratic fit $4{,}884\,t^2 + 0{,}126\,t + 0{,}0013$ gives exactly the line from the data: slope $5{,}175\,\text{m/s}^2$ and intercept $0{,}0100\,\text{m}$. So the whole intercept and the whole 5,5 % excess in the slope come from $v_0 t$. The same criterion also says that no line through the origin fits ($+0{,}003\ldots{+}0{,}012\,\text{m}$), so the intercept is significant, not "pieni". c then says "Suoran vakiotermi … kuuluu samaan ilmiöön". The round-3 fi-easy report asked for this criterion to change along with c, but only c changed. Fix (fi, en, fi-easy): give the point for noting that the intercept is about $+0{,}01\,\text{m}$, that no line through the origin fits within $\pm 0{,}01\,\text{m}$, and so $s$ is not exactly proportional to $t^2$ (cause: c). Remove "pieni" and "ei vaikuta kulmakertoimeen".
+None.
 
 ## Polish
-- s8 c (criterion 1 and the solution): the interval $10{,}19\ldots 10{,}48$ (from the extreme lines) and the stated $(10{,}35 \pm 0{,}15)$, which gives $10{,}20\ldots 10{,}50$, still differ. Use one of them.
-- s8 b, Hyväksytään myös: the text now says that the ball is already moving. A student who justifies a quadratic $s(t)$ fit ($g \approx 9{,}77\,\text{m/s}^2$) could be credited in b or c.
+- s8 b, Hyväksytään myös: if a student uses the accepted quadratic fit ($g \approx 9{,}77\,\text{m/s}^2$), the uncertainty criterion still expects extreme lines on $(t^2, s)$. A student who used the quadratic fit could instead estimate the uncertainty from the spread of repeated fits or say that it cannot be read from one fit.
 
 ## Checked
-- The round-3 fix is correct. In my quadratic fit, $c_2 = 4{,}884$, $v_0 = 0{,}126\,\text{m/s}$, $s_0 = 0{,}0013\,\text{m}$, $g = 9{,}77\,\text{m/s}^2$ (0,43 %). That is consistent with release just before $t = 0$: $v_0^2/2g \approx 0{,}8\,\text{mm}$. $s$ against $t^2$ is concave, so the fitted line is too steep, and the sign is right. Air resistance is correctly ruled out. The task text and hints are consistent with the data.
-- s6 d: with $V_0 = 1{,}8\,\text{ml}$, $p(V+V_0)$ runs from 2599 to 2612 kPa·ml, a spread of 0,50 % of the mean, so "noin puolen prosentin" is right.
-- Recomputed independently with numpy and compared with answers.py:
+- Round-4 Blocking item (s8 a, criterion 5 and the model answer) is fixed. The words "pieni" and "ei vaikuta kulmakertoimeen" are gone. The text now says the intercept is about $+0{,}01\,\text{m}$, that no line through the origin fits within $\pm 0{,}01\,\text{m}$, and that $s$ is therefore not exactly proportional to $t^2$, with the cause pointed to c. This matches c ("vakiotermi kuuluu samaan ilmiöön").
+- Round-4 Polish items are fixed. c now uses one interval, $10{,}20\ldots 10{,}50$, which equals $10{,}35 \pm 0{,}15$, and the ratio is $0{,}54 : 0{,}15 = 3{,}6$. b's Hyväksytään myös now credits a justified quadratic fit.
+- s8 recomputed independently with numpy:
+  - Linear fit on $t^2$: slope $5{,}175\,\text{m/s}^2$, intercept $0{,}0100\,\text{m}$, largest residual $0{,}0080\,\text{m}$.
+  - Feasible lines through every $\pm 0{,}01\,\text{m}$ bar: slopes $5{,}094\ldots 5{,}2416$, giving $g$ from $10{,}19$ to $10{,}48$; intercepts $+0{,}0033\ldots{+}0{,}012\,\text{m}$.
+  - Lines through the origin: none is feasible. The best origin fit misses a point by $0{,}0123\,\text{m}$, so the statement is true.
+  - Quadratic fit: $4{,}884\,t^2 + 0{,}1257\,t + 0{,}0013$, which gives $g = 9{,}77\,\text{m/s}^2$ (0,43 %).
+  - Values read from the line: $0{,}673/0{,}130 = 5{,}177$; at $0{,}020$ and $0{,}150\,\text{s}^2$ the line gives $0{,}1135$ and $0{,}7862\,\text{m}$.
+  - Comparison: the difference is 5,50 %, and $\sqrt{10{,}35/9{,}81} = 1{,}027$.
+  - All of these agree with the solution and answers.py.
+- The physics is right. The $v_0 t$ term makes the $(t^2, s)$ points concave. That makes the fitted slope too steep and the intercept positive, and air resistance would act in the opposite direction. The direction of each cause is stated correctly.
+- Other tasks recomputed independently; all agree with answers.py and the solutions:
   - s1: 7,294 m/s, 26,26 km/h, Δv 0,123.
   - s2: 102 µm, 79,85 g/m², 783 kg/m³.
-  - s3: k 0,9183, b 118,65, row 60 is 9,65 g off the line, 1496 g at 1,50 l.
-  - s5: 0,477 m/s, 0,358 m, origin fit 0,6341.
-  - s6: $pV$ 2269 and 2454, C 2,603 J, $V_0$ 1,77 ml, $n = 1{,}06 \cdot 10^{-3}\,\text{mol}$.
+  - s3: 0,9183 g/ml, 118,65 g, row 60 is 9,65 g off, 1,38 kg.
+  - s5: 0,477 m/s, 0,358 m.
+  - s6: 2,603 J, $V_0$ 1,77 ml, $n = 1{,}06 \cdot 10^{-3}$ mol; $p(V+V_0)$ spread 0,50 %.
   - s7: 29,98 N/m, 15,0 cm.
-  - s8: slope 5,175, extreme lines 5,094 and 5,2415, intercepts 0,0033 to 0,012, largest residual 0,0080 m, read slope 5,177.
-  - s9: g 9,775, 2,46 s.
-  - s10: −2,986 m/s², 67,5 m, −2,94 m/s.
-  - All agree.
-- Unit texts and inquiry: unchanged since round 3, where they passed.
-- The points add up, and practice.py check passes. The scope is FY1 and FY3–FY5.
-- `units.py hash` gave 7f5e97ae5d1fe1e5 at the start and at the end.
+  - s9: 9,775 m/s², 2,46 s.
+  - s10: −2,986 m/s², 67,5 m, $t \approx 7{,}0$ s, −2,9 m/s.
+- The points add up: practice.py check is OK for fi, en and fi-easy (140 points). Scope is FY1 and FY3–FY5.
+- The unit texts and inquiry have not changed since round 3, where they passed.
+- `units.py hash` gave 41028175406a58f6 at the start and at the end.

@@ -1,27 +1,37 @@
 VERDICT: PASS
-CONTENT-HASH: 3c83167fcb698441
+CONTENT-HASH: e9b7168c14a6f2c9
 
-Full review, round 4 (work queue 44.3 a): en unit (unit.md, inquiry.json, teacher.md) together with the Sovella task set s1–s10. The changes since 059fa9d5cce35da7 (commit 3491af6133: s8 initial speed, s6 d wording, quotation marks in unit.md) were judged, and the changed numbers were recomputed.
+Full review, round 5 (work queue 44.3 a): en unit (unit.md, unit.json, inquiry.json, teacher.md) together with the Sovella task set s1–s10. Since my round-4 PASS (3c83167fcb698441) only commit 4367347ae3 changed: s8 a (intercept criterion and model answer), s8 c (uncertainty range) and s8 Hyväksytään myös.
 
 ## Blocking
 None.
 
 ## Polish
-1. s8 c, rubric `error_sources`: the detail lists the quadratic-fit numbers ($g \approx 9.77\,\text{m/s}^2$, $0.4\,\%$). It could say that recognising the initial speed and the direction of its effect is enough for the point, and that the fit itself is not required.
-2. s2 c (carried over from round 3): "about $\pm 20\,\text{kg/m}^3$" is a coarse rounding of $2\,\%$ of $783\,\text{kg/m}^3$ ($\approx 16$).
+1. s8 c: "$0.54 : 0.15 \approx 3.6$" uses the rounded $\Delta g$; with the unrounded $0.147$ it is $3.7$. Both are right for the stated numbers, and "more than three times" holds either way.
+2. s2 c (carried over): "about $\pm 20\,\text{kg/m}^3$" is a coarse rounding of $15\,\text{kg/m}^3$.
 
 ## Checked
-- I wrote my own numpy script and compared it with answers.py and the solutions:
-  - s8, linear $(t^2, s)$ fit: slope $5.175$, intercept $0.0100\,\text{m}$, $g = 10.35\,\text{m/s}^2$, maximum residual $0.008\,\text{m}$.
-  - The residuals are negative at both ends and positive in the middle, so the points really are concave, as part a now says.
-  - s8, quadratic fit of $s(t)$: $4.884\,t^2 + 0.1257\,t + 0.0013$, so $g = 9.77\,\text{m/s}^2$, $v_0 = 0.126\,\text{m/s}$ and the difference is $0.43\,\%$. The quadratic residuals are at most $0.0024\,\text{m}$.
-  - Consistency: $v_0/g = 0.013\,\text{s}$ after release, which gives a drop of $0.8\,\text{mm}$. This agrees with $s_0 \approx 0.001\,\text{m}$ and the first reading $0.002\,\text{m}$.
-  - Physics: $v_0\sqrt{t^2}$ is concave in $t^2$, so the fitted line is too steep and its intercept is positive. The new explanation, "error of the model", is correct, and it accounts for the whole difference.
-  - The task text now states that the ball already has a speed in the first frame. Hints, criteria and the model answer of part a now say "approximately" consistently, and there is no leftover "from rest".
-  - s8 points still add up: a 5, b 5, c 4.
-- s6 d: $p(V+V_0)$ varies by $0.50\,\%$ with $V_0 = 1.8\,\text{ml}$ and by $0.52\,\%$ with the fitted $1.772\,\text{ml}$. "About half a percent" is correct, and the round-3 "less than half a percent" was not.
-- unit.md: the diff only changes quotation marks, with no change of content.
-- The rest of the set is unchanged from round 3, and its numbers (s1–s10, inquiry numeric answers) agree with answers.py as reported then.
-- `practice.py check` OK.
-- Scope: earlier-course content only. The quadratic fit is offered as an improvement or check, not as a requirement.
-- The content hash was the same at the start and at the end.
+- The fi round-4 blocking item (B, s8 a) is fixed in en. The criterion now gives the point for an intercept of about $+0.01\,\text{m}$ and for noting that no line through the origin fits within $\pm 0.01\,\text{m}$, so $s$ is not exactly proportional to $t^2$ (cause: c). "Small" and "does not affect the slope" are gone from the criterion and the model answer. No other en text repeats them; the only "constant term is small" left is a wrong option in inquiry.json, as it should be.
+- My own numpy script (independent of answers.py), s8:
+  - Linear $(t^2, s)$ fit: slope $5.175$, intercept $0.0100\,\text{m}$, $g = 10.35\,\text{m/s}^2$, largest residual $0.0080\,\text{m}$.
+  - Extreme lines through every $\pm 0.01\,\text{m}$ bar: slopes $5.094$ and $5.2415$, so $g$ is between $10.19$ and $10.48$ and $\Delta g = 0.147$.
+  - Intercepts of the feasible lines: $+0.0033\ldots{+}0.012\,\text{m}$, and no line through the origin is feasible. This confirms the new criterion.
+  - Read points $(0.020;\ 0.113)$ and $(0.150;\ 0.786)$ lie on the fit. Slope $5.177$.
+  - Quadratic $s(t)$: $4.884\,t^2 + 0.1257\,t + 0.0013$, so $g = 9.77\,\text{m/s}^2$ (0.4 %).
+  - Time scale $\sqrt{10.35/9.81} = 1.027$.
+- The range $10.20\ldots 10.50$ now follows from the stated $(10.35 \pm 0.15)\,\text{m/s}^2$, the same in c's solution and its rubric. $9.81$ is outside both ranges.
+- Accepting a justified quadratic fit in b is physically correct: it is the better model for the stated initial speed.
+- s8 points: a 5, b 5, c 4.
+- Rest of the set recomputed with the same script, and all values agree with answers.py and the solutions:
+  - s1: 7.294 m/s, 26.26 km/h, $\Delta v$ 0.123.
+  - s2: 102 µm, 79.85 g/m², 783 kg/m³.
+  - s3: k 0.9183, b 118.65, row 60 is 9.65 g off the line, 1.38 kg.
+  - s5: 0.477 m/s, 0.358 m, origin fit 0.634.
+  - s6: $pV$ 2269 and 2454, C 2.603 J, $V_0$ 1.77 ml, $n = 1.06 \cdot 10^{-3}\,\text{mol}$, spread of $p(V+V_0)$ 0.50 %.
+  - s7: 29.98 N/m, 15.0 cm.
+  - s9: 9.775 m/s², 2.46 s.
+  - s10: −2.986 m/s², 67.5 m, −2.94 m/s.
+- Unit texts and inquiry: unchanged since round 4.
+- `practice.py check`: OK in all three languages, 140 points.
+- Scope: FY1 and FY3–FY5 only.
+- `units.py hash fy9-mittaaminen --lang en` gave e9b7168c14a6f2c9 at the start and at the end.
