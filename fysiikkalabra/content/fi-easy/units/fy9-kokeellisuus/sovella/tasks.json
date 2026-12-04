@@ -427,7 +427,7 @@
           "answer": {
             "value": 9.84,
             "unit": "m/s²",
-            "tolerance": 0.02
+            "tolerance": 0.03
           },
           "criteria": [
             {
@@ -1189,12 +1189,7 @@
             {
               "text": "Kaaviossa on suljettu piiri, jossa ovat paristo, muuttuva vastus ja ampeerimittari sarjassa.",
               "tag": "concept",
-              "points": 1
-            },
-            {
-              "text": "Volttimittari on kytketty muuttuvan vastuksen rinnalle, ei sarjaan: sen johdot liittyvät vastuksen molemmille puolille.",
-              "tag": "concept",
-              "points": 1
+              "points": 2
             },
             {
               "text": "Piirrosmerkit ovat oikein: paristossa plusnapa on pitkä ohut viiva, mittarit ovat ympyröitä, joissa on A ja V, ja muuttuvassa vastuksessa on nuoli.",
@@ -1218,7 +1213,7 @@
               "name": "r",
               "value": 2.3,
               "unit": "Ω",
-              "tolerance": 0.03
+              "tolerance": 0.045
             },
             {
               "name": "E",
@@ -1380,7 +1375,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$n = \\dfrac{0{,}576}{0{,}397} \\approx 1{,}45$ ilman yksikköä; kulmat on luettu kokonaisina asteina, joten tulos on vain kahden merkitsevän numeron tarkkuudella: epävarmuus on noin $\\pm 0{,}06$. Väliarvo $1{,}45$ pidetään mukana d-kohdan vertailua varten."
+              "detail": "$n = \\dfrac{0{,}576}{0{,}397} \\approx 1{,}45$ ilman yksikköä; kulmat on luettu kokonaisina asteina, joten tulos on vain kahden merkitsevän numeron tarkkuudella: kun jokaista lukemaa siirretään $\\pm 0{,}5^\\circ$ haitallisimmalla tavalla, $n$ vaihtelee välillä noin $1{,}37\\text{–}1{,}54$, joten epävarmuus on noin $\\pm 0{,}08$. Väliarvo $1{,}45$ pidetään mukana d-kohdan vertailua varten."
             },
             {
               "key": "reasonableness",
@@ -1455,7 +1450,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Tulokset ovat prosentteja ja kahden merkitsevän numeron tarkkuudella, koska $\\Delta\\alpha = 0{,}5^\\circ$ on yksinumeroinen."
+              "detail": "Tulokset ovat prosentteja ja kahden merkitsevän numeron tarkkuudella, koska tulokulmat $20^\\circ$ ja $70^\\circ$ on annettu kahdella numerolla. Epävarmuuden $0{,}5^\\circ$ arvio on karkea, joten tuloksen kaksi numeroa kertovat lähinnä suhteen $7{,}5$."
             },
             {
               "key": "uncertainty",

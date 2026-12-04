@@ -543,7 +543,7 @@ The mean is $\bar{c} = 4750\,\text{J/(kg}\cdot\text{K)}$ and the error estimate 
 | resolution of the thermometer | random | in both directions; $\varepsilon \approx 1.1\,\%$, and the mean damps it |
 | timing by hand | random | $\tfrac{0.2\,\text{s}}{300\,\text{s}} \approx 0.07\,\%$, negligible |
 
-The heat loss is clearly the largest. It also shows in the rise of temperature: minute by minute the water warmed by $4.2$, $4.0$, $3.8$, $3.6$ and $3.4\,\text{K}$, so the rise slows down as the water warms above room temperature.
+The heat loss is clearly the largest. It also shows in the rise of temperature: minute by minute the water warmed by $4.19$, $3.97$, $3.77$, $3.58$ and $3.40\,\text{K}$, so the rise slows down as the water warms above room temperature.
 
 **Improving the method.** Aim the change at the heat loss: put a lid and a layer of insulation on the cup and start from a temperature about $10\,\text{K}$ below room temperature, so that the water warms on both sides of room temperature and the loss is smaller. In the data $\Delta T$ would grow, the slope of the graph would stay nearly constant and the result would approach the table value: according to the invented model $\Delta T \approx 21.4\,\text{K}$, so $c = \tfrac{18.0\,\text{kJ}}{0.200\,\text{kg} \cdot 21.4\,\text{K}} \approx 4200\,\text{J/(kg}\cdot\text{K)}$.
 

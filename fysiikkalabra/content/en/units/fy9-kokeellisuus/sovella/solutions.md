@@ -644,7 +644,7 @@ $$
 
 The voltmeter is connected directly across the terminals of the battery, so it measures only the terminal voltage. The ammeter stays in series with the variable resistor and still measures the whole current.
 
-The improvement would show in the data. At $0.50\,\text{A}$ the voltage drop in the battery itself is $R_\text{s} I = 1.8\,\Omega \cdot 0.50\,\text{A} = 0.90\,\text{V}$ and the voltage would be $3.62\,\text{V}$, not $3.37\,\text{V}$. The slope of the line would be $-1.8\,\Omega$, not $-2.3\,\Omega$, but the source voltage $4.52\,\text{V}$ would not change. The result $R_\text{s} = 2.3\,\Omega$ was about $28\,\%$ too large, whereas the source voltage was reliable.
+The improvement would show in the data. At $0.50\,\text{A}$ the voltage drop in the battery itself is $R_\text{s} I = 1.8\,\Omega \cdot 0.50\,\text{A} = 0.90\,\text{V}$ and the voltage would be $3.62\,\text{V}$, not $3.37\,\text{V}$. The slope of the line would be $-1.8\,\Omega$, not $-2.3\,\Omega$, but the source voltage $4.52\,\text{V}$ would not change. The result $R = 2.3\,\Omega$ was about $28\,\%$ too large, whereas the source voltage was reliable.
 
 ### Yleisiä virheitä
 - In part a the voltmeter is drawn in series or the ammeter in parallel, or the circuit is left open.
@@ -671,7 +671,7 @@ n &= \dfrac{\sin 72^\circ - \sin 22^\circ}{\sin 41^\circ - \sin 15^\circ} \\
 &\approx 1.45
 \end{aligned}
 $$
-**Answer:** $n \approx 1.45$. The angles were read in whole degrees, so the result has only two significant figures: the uncertainty is about $\pm 0.06$. The intermediate value $1.45$ is kept for the comparison in part d.
+**Answer:** $n \approx 1.45$. The angles were read in whole degrees, so the result has only two significant figures: when every reading is moved by $\pm 0.5^\circ$ in the worst way, $n$ varies between about $1.37\text{–}1.54$, so the uncertainty is about $\pm 0.08$. The intermediate value $1.45$ is kept for the comparison in part d.
 **Reasonableness:** The refractive index is greater than $1$, because light travels more slowly in the block than in air, and about $1.5$ is a usual value for plastic.
 
 ### b)
@@ -723,7 +723,7 @@ $$ $$
 &= 0.32\,\%
 \end{aligned}
 $$
-**Answer:** $\varepsilon(20^\circ) \approx 2.4\,\%$ and $\varepsilon(70^\circ) \approx 0.32\,\%$. Two significant figures, because $\Delta\alpha = 0.5^\circ$ is a one-figure estimate. At the large angle the uncertainty is about $7.5$ times smaller, so the measurement is more accurate.
+**Answer:** $\varepsilon(20^\circ) \approx 2.4\,\%$ and $\varepsilon(70^\circ) \approx 0.32\,\%$. Two significant figures, because the angles $20^\circ$ and $70^\circ$ are given with two. The estimate $0.5^\circ$ is rough, so the two figures mainly show the ratio $7.5$. At the large angle the uncertainty is about $7.5$ times smaller, so the measurement is more accurate.
 **Reasonableness:** The sine of an angle grows steeply at small angles and slowly at large ones, so the same reading error is relatively larger when the angle is small. The measuring range is therefore chosen mostly at large angles of incidence. Very close to $90^\circ$ the ray runs along the surface and its direction is hard to read, so the extreme end is not used.
 
 ### d)

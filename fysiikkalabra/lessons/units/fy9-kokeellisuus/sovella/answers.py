@@ -1,7 +1,7 @@
 """fy9-kokeellisuus task set: every number of the worked solutions, recomputed from the task data.
 Prints {"<task>-<part>[-<name>]": value} for the parts with an answer in tasks.json (and the intermediate values the
 solutions quote); `python scripts/practice.py check units/fy9-kokeellisuus` compares them with tasks.json."""
-import json, math
+import itertools, json, math
 
 g = 9.81
 PI4 = 4 * math.pi ** 2
@@ -138,6 +138,10 @@ nA = (sd(A1[-1]) - sd(A1[0])) / (sd(A2[-1]) - sd(A2[0]))                        
 out["fy9-kokeellisuus-s10-a-dsin1"] = round(sd(A1[-1]) - sd(A1[0]), 4)
 out["fy9-kokeellisuus-s10-a-dsin2"] = round(sd(A2[-1]) - sd(A2[0]), 4)
 out["fy9-kokeellisuus-s10-a"] = round(nA, 3)
+_ns = [(sd(A1[-1] + a) - sd(A1[0] + b)) / (sd(A2[-1] + c) - sd(A2[0] + d)) for a, b, c, d in itertools.product([-0.5, 0.5], repeat=4)]
+out["fy9-kokeellisuus-s10-a-nmin"] = round(min(_ns), 2)                          # 1,37: every reading moved by 0,5° the worst way
+out["fy9-kokeellisuus-s10-a-nmax"] = round(max(_ns), 2)                          # 1,54
+out["fy9-kokeellisuus-s10-a-dn"] = round((max(_ns) - min(_ns)) / 2, 2)           # 0,08
 d1 = math.radians(0.5)                                                         # half a degree: the protractor's reading uncertainty
 eps = lambda a: d1 * math.cos(math.radians(a)) / sd(a) * 100                   # % of sin(alpha)
 out["fy9-kokeellisuus-s10-c-e20"] = round(eps(20), 2); out["fy9-kokeellisuus-s10-c-e70"] = round(eps(70), 2)

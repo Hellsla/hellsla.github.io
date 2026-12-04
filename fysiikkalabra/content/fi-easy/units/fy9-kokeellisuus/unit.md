@@ -552,7 +552,7 @@ Keskiarvo on $\bar{c} = 4750\,\text{J/(kg}\cdot\text{K)}$ ja virhearvio $\Delta 
 | lämpömittarin resoluutio | satunnainen | molempiin suuntiin; $\varepsilon \approx 1{,}1\,\%$, ja keskiarvo vaimentaa |
 | ajanotto käsin | satunnainen | $\tfrac{0{,}2\,\text{s}}{300\,\text{s}} \approx 0{,}07\,\%$, vähäinen |
 
-Lämpöhäviö on selvästi suurin. Sen näkee myös lämpötilan nousussa. Minuutin välein vesi lämpeni $4{,}2$, $4{,}0$, $3{,}8$, $3{,}6$ ja $3{,}4\,\text{K}$. Nousu hidastuu, kun vesi lämpenee huoneenlämmön yli.
+Lämpöhäviö on selvästi suurin. Sen näkee myös lämpötilan nousussa. Minuutin välein vesi lämpeni $4{,}19$, $3{,}97$, $3{,}77$, $3{,}58$ ja $3{,}40\,\text{K}$. Nousu hidastuu, kun vesi lämpenee huoneenlämmön yli.
 
 **Menetelmän kehittäminen.** Kohdistetaan muutos lämpöhäviöön. Kuppiin laitetaan kansi ja eristekerros, ja aloitetaan lämpötilasta noin $10\,\text{K}$ huoneenlämpöä alempaa. Silloin vesi lämpenee huoneenlämmön molemmin puolin ja häviö pienenee. Aineistossa $\Delta T$ kasvaisi, kuvaajan kulmakerroin pysyisi lähes vakiona ja tulos lähestyisi taulukkoarvoa. Keksityn mallin mukaan $\Delta T \approx 21{,}4\,\text{K}$, jolloin $c = \tfrac{18{,}0\,\text{kJ}}{0{,}200\,\text{kg} \cdot 21{,}4\,\text{K}} \approx 4200\,\text{J/(kg}\cdot\text{K)}$.
 

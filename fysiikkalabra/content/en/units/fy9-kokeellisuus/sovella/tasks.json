@@ -427,7 +427,7 @@
           "answer": {
             "value": 9.84,
             "unit": "m/s²",
-            "tolerance": 0.02
+            "tolerance": 0.03
           },
           "criteria": [
             {
@@ -1189,12 +1189,7 @@
             {
               "text": "The diagram has a closed circuit with the battery, the variable resistor and the ammeter in series.",
               "tag": "concept",
-              "points": 1
-            },
-            {
-              "text": "The voltmeter is connected in parallel with the variable resistor, not in series: its leads join on both sides of the resistor.",
-              "tag": "concept",
-              "points": 1
+              "points": 2
             },
             {
               "text": "The circuit symbols are right: in the battery the plus terminal is the long thin line, the meters are circles with A and V, and the variable resistor has an arrow.",
@@ -1218,7 +1213,7 @@
               "name": "r",
               "value": 2.3,
               "unit": "Ω",
-              "tolerance": 0.03
+              "tolerance": 0.045
             },
             {
               "name": "E",
@@ -1380,7 +1375,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$n = \\dfrac{0.576}{0.397} \\approx 1.45$ with no unit; the angles are read in whole degrees, so the result has only two significant figures: the uncertainty is about $\\pm 0.06$. The intermediate value $1.45$ is kept for the comparison in part d."
+              "detail": "$n = \\dfrac{0.576}{0.397} \\approx 1.45$ with no unit; the angles are read in whole degrees, so the result has only two significant figures: when every reading is moved by $\\pm 0.5^\\circ$ in the worst way, $n$ varies between about $1.37\\text{–}1.54$, so the uncertainty is about $\\pm 0.08$. The intermediate value $1.45$ is kept for the comparison in part d."
             },
             {
               "key": "reasonableness",
@@ -1455,7 +1450,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "The results are percentages with two significant figures, because $\\Delta\\alpha = 0.5^\\circ$ has one."
+              "detail": "The results are percentages with two significant figures, because the angles $20^\\circ$ and $70^\\circ$ are given with two. The estimate $0.5^\\circ$ is rough, so the two figures mainly show the ratio $7.5$."
             },
             {
               "key": "uncertainty",

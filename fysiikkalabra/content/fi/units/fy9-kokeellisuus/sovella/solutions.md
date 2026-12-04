@@ -644,7 +644,7 @@ $$
 
 Volttimittari kytketään suoraan pariston napojen yli, jolloin se mittaa vain napajännitteen. Ampeerimittari jää sarjaan muuttuvan vastuksen kanssa ja mittaa edelleen koko virran.
 
-Parannus näkyisi aineistossa. Virralla $0{,}50\,\text{A}$ pariston oma jännitehäviö on $R_\text{s} I = 1{,}8\,\Omega \cdot 0{,}50\,\text{A} = 0{,}90\,\text{V}$ ja jännite olisi $3{,}62\,\text{V}$ eikä $3{,}37\,\text{V}$. Suoran kulmakerroin olisi $-1{,}8\,\Omega$ eikä $-2{,}3\,\Omega$, mutta lähdejännite $4{,}52\,\text{V}$ ei muuttuisi. Tulos $R_\text{s} = 2{,}3\,\Omega$ oli noin $28\,\%$ liian suuri, kun taas lähdejännite oli luotettava.
+Parannus näkyisi aineistossa. Virralla $0{,}50\,\text{A}$ pariston oma jännitehäviö on $R_\text{s} I = 1{,}8\,\Omega \cdot 0{,}50\,\text{A} = 0{,}90\,\text{V}$ ja jännite olisi $3{,}62\,\text{V}$ eikä $3{,}37\,\text{V}$. Suoran kulmakerroin olisi $-1{,}8\,\Omega$ eikä $-2{,}3\,\Omega$, mutta lähdejännite $4{,}52\,\text{V}$ ei muuttuisi. Tulos $R = 2{,}3\,\Omega$ oli noin $28\,\%$ liian suuri, kun taas lähdejännite oli luotettava.
 
 ### Yleisiä virheitä
 - a-kohdassa volttimittari piirretään sarjaan tai ampeerimittari rinnalle, tai piiri jää auki.
@@ -671,7 +671,7 @@ n &= \dfrac{\sin 72^\circ - \sin 22^\circ}{\sin 41^\circ - \sin 15^\circ} \\
 &\approx 1{,}45
 \end{aligned}
 $$
-**Vastaus:** $n \approx 1{,}45$. Kulmat on luettu kokonaisina asteina, joten tulos on vain kahden merkitsevän numeron tarkkuudella: epävarmuus on noin $\pm 0{,}06$. Väliarvo $1{,}45$ pidetään mukana d-kohdan vertailua varten.
+**Vastaus:** $n \approx 1{,}45$. Kulmat on luettu kokonaisina asteina, joten tulos on vain kahden merkitsevän numeron tarkkuudella: kun jokaista lukemaa siirretään $\pm 0{,}5^\circ$ haitallisimmalla tavalla, $n$ vaihtelee välillä noin $1{,}37\text{–}1{,}54$, joten epävarmuus on noin $\pm 0{,}08$. Väliarvo $1{,}45$ pidetään mukana d-kohdan vertailua varten.
 **Järkevyys:** Taitekerroin on suurempi kuin $1$, koska valo kulkee levyssä ilmaa hitaammin, ja noin $1{,}5$ on tavallinen muovin arvo.
 
 ### b)
@@ -723,7 +723,7 @@ $$ $$
 &= 0{,}32\,\%
 \end{aligned}
 $$
-**Vastaus:** $\varepsilon(20^\circ) \approx 2{,}4\,\%$ ja $\varepsilon(70^\circ) \approx 0{,}32\,\%$. Kaksi merkitsevää numeroa, koska $\Delta\alpha = 0{,}5^\circ$ on yksinumeroinen arvio. Suurella kulmalla epävarmuus on noin $7{,}5$ kertaa pienempi, joten mittaus on tarkempi.
+**Vastaus:** $\varepsilon(20^\circ) \approx 2{,}4\,\%$ ja $\varepsilon(70^\circ) \approx 0{,}32\,\%$. Kaksi merkitsevää numeroa, koska tulokulmat $20^\circ$ ja $70^\circ$ on annettu kahdella numerolla. Epävarmuuden $0{,}5^\circ$ arvio on karkea, joten kaksi numeroa kertovat lähinnä suhteen $7{,}5$. Suurella kulmalla epävarmuus on noin $7{,}5$ kertaa pienempi, joten mittaus on tarkempi.
 **Järkevyys:** Kulman sini kasvaa jyrkästi pienillä kulmilla ja hitaasti suurilla, joten sama lukemisvirhe on suhteessa suurempi, kun kulma on pieni. Mittausalue valitaan siis pääosin suurille tulokulmille. Aivan lähellä $90^\circ$ säde kulkee pinnan suuntaisesti ja sen suunta on vaikea lukea, joten ääripäätä ei käytetä.
 
 ### d)

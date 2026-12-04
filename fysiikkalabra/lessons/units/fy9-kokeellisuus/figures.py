@@ -340,6 +340,9 @@ def warm(h, T0, t):
 
 
 assert abs((warm(W_H, 20.0, W_T) - 20.0) - W_DT[0]) < 0.05
+W_MIN = [warm(W_H, 20.0, 60.0 * (i + 1)) - warm(W_H, 20.0, 60.0 * i) for i in range(5)]   # K per minute: 4,19 3,97 3,77 3,58 3,40
+W_MIN2 = [round(d, 2) for d in W_MIN]
+assert abs(sum(W_MIN2) - W_DT[0]) < 0.05, (W_MIN2, sum(W_MIN2))                                  # the minutes add up to the table's 18,9 K
 W_DT_ONE = warm(W_H / 3, 10.0, W_T) - 10.0                      # a lid and insulation (h/3), start 10 C below the room
 W_C_BETTER = W_Q / (W_M * W_DT_ONE)                              # 4205: 0,35 % above the table value
 
