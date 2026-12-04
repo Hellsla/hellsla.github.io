@@ -30,7 +30,7 @@ def load():
 
 def _save(idx):
     INDEX.write_text(json.dumps(dict(sorted(idx.items(), key=lambda kv: (int(kv[1]["course"][2:]) if kv[1]["course"][2:].isdigit() else 99,
-                                                                          kv[1]["lang"], kv[1]["part"]))), ensure_ascii=False, indent=1) + "\n")
+                                                                          kv[1]["lang"], kv[1].get("part", 0)))), ensure_ascii=False, indent=1) + "\n")
 
 
 def name(course, lang, part, nidonta=False):
