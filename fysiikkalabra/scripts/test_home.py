@@ -290,10 +290,11 @@ for lang in i18n.languages():
     bp = (out / booklets.PAGE).read_text() if (out / booklets.PAGE).is_file() else ""
     want_bk = booklets.books(lang)
     got_bk = re.findall(r'<a class="booklet-get" href="(?:\.\./)?vihkot/([^"]+)" download', bp)   # one copy of the PDFs, site/vihkot/
-    expect(f"{lang} {booklets.PAGE}: the books {[n for _, n, *_ in want_bk]} in course order", got_bk == [n for _, n, *_ in want_bk], got_bk)
+    want_names = [booklets.name(e["course"], e["lang"], e["part"], nid) for _, e, _ in want_bk for nid in (False, True)]
+    expect(f"{lang} {booklets.PAGE}: the parts {want_names} in course and part order, each with its A5 file and its stapling file", got_bk == want_names, got_bk)
     missing = [n for n in got_bk if not (SITE / booklets.PUBLISHED / n).is_file()]
     expect(f"{lang} {booklets.PAGE}: every listed PDF is on the site", not missing, missing)
-    expect(f"{lang} {booklets.PAGE}: pages shown for every book", all(T("booklets.meta", pages=e["pages"], size="X").split("X")[0] in _h.unescape(bp) for _, _, e, _ in want_bk))
+    expect(f"{lang} {booklets.PAGE}: pages shown for every book", all(T("booklets.part_meta", pages=e["pages"], sheets=e["sheets"], size="X").split("X")[0] in _h.unescape(bp) for _, e, _ in want_bk))
     # Kaavahakemisto (work queue 17f PR 1, scripts/kaavahakemisto.py): kaavat.html lists only formulas with a name, each with links to
     # pages this language publishes; Käsitteet and Näin opiskelet link it; no header or menu entry (K9)
     kp = (out / "kaavat.html").read_text() if (out / "kaavat.html").is_file() else ""

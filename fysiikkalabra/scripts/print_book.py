@@ -1,14 +1,16 @@
-"""Print a whole course as one A5 book (teacher 2026-11-03): the theory and worked examples of every chapter exactly as
-the site shows them, no tasks or interactive parts; a QR code at the start of each chapter leads to its page on the
-web (simulation, tasks and model solutions).
+"""Print a course as saddle-stitch booklets (teacher 2026-11-03; in parts 2026-12-04, work queue 16b): the theory and worked
+examples of every chapter exactly as the site shows them, no tasks or interactive parts; a QR code at the start of each chapter
+leads to its page on the web (simulation, tasks and model solutions).
 
-    python scripts/print_book.py FY1 [--lang fi|en|fi-easy] [--out print] [--publish]
+    python scripts/print_book.py FY1 [--lang fi|en|fi-easy] [--out print] [--max-sheets 15] [--publish]
 
-Writes two PDFs:
-  <out>/<C>-<lang>-A5.pdf          the book page by page (for reading on a screen or an A5 printer)
-  <out>/<C>-<lang>-A4-tulostus.pdf two A5 pages on each A4 sheet in cut-and-stack order: print double-sided
-                                    (flip on the short edge), cut the stack in half, put the left half on top of the
-                                    right half and bind the left edge (staples or comb binding).
+The school's finisher folds and staples at most 15 A4 sheets (60 pages), so a course is cut into parts (scripts/booklet_parts.py:
+whole chapters, module boundaries preferred, the pages of every part a multiple of four). Writes two PDFs for each part k:
+  <out>/<C>-<lang>-osa<k>.pdf          the part's A5 pages in reading order (for the screen, or the driver's booklet function)
+  <out>/<C>-<lang>-osa<k>-nidonta.pdf  the same pages imposed on A4 landscape, double-sided, turned on the short edge; in the
+                                        driver choose only fold and staple (saddle stitch), not the booklet function
+A part is: front cover, inside cover (the course contents, with the parts), the chapters (page numbers run through the course,
+chapter 1 is page 1), blank filler pages, back cover.
 Reads the built site/ pages (not committed), so build the site first. Needs playwright, segno, pypdf and reportlab."""
 import argparse, html, io, json, pathlib, re, sys
 
@@ -19,6 +21,7 @@ from reportlab.pdfgen import canvas
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from _browser import launch  # noqa: E402
+import booklet_parts as bp  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -28,11 +31,14 @@ A5 = (148 * MM, 210 * MM)
 
 TEXT = {
     "fi": {"qr": "Simulaatio, tehtävät ja malliratkaisut verkossa", "toc": "Sisällys",
-           "course_qr": "Kurssi verkossa", "note": "Teoria ja esimerkit verkkomateriaalista Ruukkilabra"},
+           "course_qr": "Kurssi verkossa", "note": "Teoria ja esimerkit verkkomateriaalista Ruukkilabra",
+           "cover_part": "{course}, osa {k}/{n}", "toc_part": "Osa {k}/{n} · luvut {a}–{b}", "toc_part_one": "Osa {k}/{n} · luku {a}"},
     "fi-easy": {"qr": "Simulaatio, tehtävät ja ratkaisut verkossa", "toc": "Sisällys",
-                "course_qr": "Kurssi verkossa", "note": "Teoria ja esimerkit verkkomateriaalista Ruukkilabra"},
+                "course_qr": "Kurssi verkossa", "note": "Teoria ja esimerkit verkkomateriaalista Ruukkilabra",
+                "cover_part": "{course}, osa {k}/{n}", "toc_part": "Osa {k}/{n} · luvut {a}–{b}", "toc_part_one": "Osa {k}/{n} · luku {a}"},
     "en": {"qr": "Simulation, tasks and model solutions online", "toc": "Contents",
-           "course_qr": "The course online", "note": "Theory and worked examples from Ruukkilabra"},
+           "course_qr": "The course online", "note": "Theory and worked examples from Ruukkilabra",
+           "cover_part": "{course}, part {k}/{n}", "toc_part": "Part {k}/{n} · chapters {a}–{b}", "toc_part_one": "Part {k}/{n} · chapter {a}"},
 }
 
 # The book keeps the opening (title, question, picture, goals), the theory and the worked examples. Everything a
@@ -189,10 +195,14 @@ h1{font:600 20pt/1.22 "Fraunces",Georgia,serif;margin:4mm 0 0;max-width:112mm;co
 .back .note{font-size:9pt;color:#474c5b;margin:6mm 0 0;max-width:90mm;line-height:1.45}
 .qr{display:flex;flex-direction:column;align-items:center;gap:3mm;font:700 14pt "Plus Jakarta Sans",sans-serif;color:#1a4b2e}
 .qr svg{width:30mm;height:30mm}
-.blank{break-before:page;height:1mm}
+.code span{font-size:22pt;font-weight:600}
+.chs{margin:8mm 0 0;padding:0;list-style:none;font-size:10pt;line-height:1.35}
+.chs li{display:flex;gap:2mm;margin:0 0 1.6mm}.chs b{flex:none;width:7mm;color:#14532d}
+li.part{display:block;margin:4mm 0 2mm;font:700 9pt "Plus Jakarta Sans",sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#d76a10}
+li.part:first-child{margin-top:0}li.here .t,li.here .n,li.here .p{font-weight:700}
 h2{font:700 15pt "Fraunces",Georgia,serif;color:#14532d;margin:0 0 6mm;break-before:page}
 ol{list-style:none;padding:0;margin:0;font-size:10pt}
-li{display:flex;gap:2mm;margin:0 0 2.6mm;line-height:1.3}li .n{flex:none;width:7mm;color:#14532d;font-weight:700}
+li{display:flex;gap:2mm;margin:0 0 2.2mm;line-height:1.3}li .n{flex:none;width:7mm;color:#14532d;font-weight:700}
 li .t{flex:1}li .p{flex:none;width:8mm;text-align:right}""" % {
     "fraunces": (FONTS / "fraunces-latin-wght-normal.woff2").as_uri(),
     "jakarta": (FONTS / "plus-jakarta-sans-latin-wght-normal.woff2").as_uri()}
@@ -204,16 +214,30 @@ def _doc(lang, body):
             f'<body>{body}</body></html>')
 
 
-def front_html(course, lang, course_title, toc, toc_start):
+def _part_label(t, key, k, n, a, b):
+    """'Osa 2/4 · luvut 5-9' (one chapter: 'luku 5')."""
+    return t["toc_part_one" if a == b else key].format(k=k, n=n, a=a, b=b)
+
+
+def front_html(course, lang, course_title, titles, starts, bounds, part):
+    """The front cover and the inside cover of part `part` (1-based). titles: the chapters' titles as HTML; starts: the page number
+    of each chapter (chapter 1 is page 1); bounds: the parts as (first chapter, end chapter) pairs."""
     t = TEXT[lang]
+    n = len(bounds)
+    a, b = bounds[part - 1]
     logo = BRAND / ("ruukkilabra-logo-en.svg" if lang == "en" else "ruukkilabra-logo-fi.svg")
-    rows = "".join(f'<li><span class="n">{i}</span><span class="t">{title}</span>'
-                   f'<span class="p">{p}</span></li>' for i, (title, p) in enumerate(toc, 1))
+    chs = "".join(f'<li><b>{i + 1}</b><span>{titles[i]}</span></li>' for i in range(a, b))
+    rows = ""
+    for k, (pa, pb) in enumerate(bounds, 1):
+        rows += f'<li class="part">{html.escape(_part_label(t, "toc_part", k, n, pa + 1, pb))}</li>'
+        rows += "".join(f'<li class="{"here" if k == part else ""}"><span class="n">{i + 1}</span><span class="t">{titles[i]}</span>'
+                        f'<span class="p">{starts[i]}</span></li>' for i in range(pa, pb))
     return _doc(lang, f'<div class="cover"><img class="logo" src="{logo.as_uri()}" alt="Ruukkilabra">'
-                      f'<div class="rule"></div><div class="code">{course}</div><h1>{html.escape(course_title)}</h1>'
+                      f'<div class="rule"></div><div class="code">{course}<span>{html.escape(t["cover_part"].format(course="", k=part, n=n))}</span></div>'
+                      f'<h1>{html.escape(course_title)}</h1><ul class="chs">{chs}</ul>'
                       f'<div class="foot"><img class="school" src="{(BRAND / "kiviruukin-lukio-rivi-musta.svg").as_uri()}" '
                       f'alt="Kiviruukin lukio"></div></div>'
-                      f'<div class="blank"></div><h2>{t["toc"]}</h2><ol>{rows}</ol>')
+                      f'<h2>{t["toc"]}</h2><ol>{rows}</ol>')
 
 
 def back_html(lang):
@@ -225,40 +249,51 @@ def back_html(lang):
                       f'</div>')
 
 
-def number_pages(reader, skip, stop):
-    """Stamps the page number at the foot of the pages from index `skip` up to `stop`."""
+def stamp(pg, number):
+    """Stamps the page number at the foot of an A5 page."""
+    buf = io.BytesIO()
+    w, h = float(pg.mediabox.width), float(pg.mediabox.height)
+    c = canvas.Canvas(buf, pagesize=(w, h))
+    c.setFont("Helvetica", 8)
+    c.setFillGray(.35)
+    c.drawCentredString(w / 2, 7 * MM, str(number))
+    c.save()
+    pg.merge_page(PdfReader(buf).pages[0])
+    return pg
+
+
+def impose_saddle(src):
+    """The pages of `src` (a multiple of four, A5) imposed for saddle stitch on A4 landscape sheets, double-sided, turned on the
+    short edge (booklet_parts.saddle_pairs): sheet s front = last-but-2s | 2s, back = 2s+1 | last-but-1-2s. Returns a PdfWriter."""
+    pages = list(src.pages)
+    w, h = float(pages[0].mediabox.width), float(pages[0].mediabox.height)
     out = PdfWriter()
-    for i, pg in enumerate(reader.pages):
-        if skip <= i < stop:
-            buf = io.BytesIO()
-            w, h = float(pg.mediabox.width), float(pg.mediabox.height)
-            c = canvas.Canvas(buf, pagesize=(w, h))
-            c.setFont("Helvetica", 8)
-            c.setFillGray(.35)
-            c.drawCentredString(w / 2, 7 * MM, str(i + 1))
-            c.save()
-            pg.merge_page(PdfReader(buf).pages[0])
-        out.add_page(pg).compress_content_streams()   # merging leaves the page's drawing uncompressed (4-5 MB a course)
+    for left, right in bp.saddle_pairs(len(pages)):
+        s = PageObject.create_blank_page(width=2 * w, height=h)
+        s.merge_transformed_page(pages[left], Transformation())
+        s.merge_transformed_page(pages[right], Transformation().translate(w, 0))
+        out.add_page(s).compress_content_streams()
     out.compress_identical_objects()
     return out
 
 
-def cut_and_stack(src):
-    """Two A5 pages on each A4 landscape sheet. With N pages (padded to a multiple of 4) the left halves of the stack
-    hold pages 1..N/2 and the right halves N/2+1..N, so after one cut the left half goes on top of the right half."""
-    pages = list(src.pages)
-    w, h = float(pages[0].mediabox.width), float(pages[0].mediabox.height)
-    n = -(-len(pages) // 4) * 4
-    pages += [PageObject.create_blank_page(width=w, height=h) for _ in range(n - len(pages))]
-    half = n // 2
-    out = PdfWriter()
-    for i in range(n // 4):
-        for left, right in ((2 * i, half + 2 * i), (half + 2 * i + 1, 2 * i + 1)):   # front, back (short-edge flip)
-            s = PageObject.create_blank_page(width=2 * w, height=h)
-            s.merge_transformed_page(pages[left], Transformation())
-            s.merge_transformed_page(pages[right], Transformation().translate(w, 0))
-            out.add_page(s).compress_content_streams()
-    return out, n
+def choose_parts(course, lang, sizes, max_sheets):
+    """The parts of the course as (first chapter, end chapter) pairs. The same parts in every language: when another language of
+    the course is published with the same limit and its parts still fit these page counts, they are kept."""
+    import booklets
+    plan = bp.plan_parts(sizes, bp.module_starts(course), max_sheets)
+    for other in sorted({e["lang"] for e in booklets.load().values() if e["course"] == course and e["lang"] != lang}):
+        es = sorted((e for e in booklets.load().values() if e["course"] == course and e["lang"] == other and e.get("max_sheets") == max_sheets),
+                    key=lambda e: e["part"])
+        if not es:
+            continue
+        theirs = [(e["first"] - 1, e["last"]) for e in es]
+        if theirs[0][0] == 0 and theirs[-1][1] == len(sizes) and all(sum(sizes[a:b]) <= bp.capacity(max_sheets) for a, b in theirs):
+            if theirs != plan:
+                print(f"{course}-{lang}: parts follow the published {other} book ({len(theirs)} parts)", file=sys.stderr)
+            return theirs
+        print(f"WARNING {course}-{lang}: the parts of the {other} book do not fit this language; its parts differ from {other}", file=sys.stderr)
+    return plan
 
 
 def main():
@@ -266,7 +301,9 @@ def main():
     ap.add_argument("course")
     ap.add_argument("--lang", default="fi", choices=sorted(TEXT))
     ap.add_argument("--out", default=str(ROOT / "print"))
-    ap.add_argument("--publish", action="store_true", help="also put the A5 book on the site's Vihkot page (booklets/)")
+    ap.add_argument("--max-sheets", type=int, default=bp.MAX_SHEETS,
+                    help=f"A4 sheets in one part (the finisher's limit; default {bp.MAX_SHEETS} = {4 * bp.MAX_SHEETS} pages)")
+    ap.add_argument("--publish", action="store_true", help="also put the parts on the site's Vihkot page (booklets/)")
     a = ap.parse_args()
     course = a.course.upper()
     chs, sub = chapters(course, a.lang)
@@ -287,52 +324,59 @@ def main():
             page.goto(index.as_uri())
             course_title = page.evaluate("() => document.querySelector('main h1')?.textContent.trim() || ''") or course
             course_title = re.sub(rf"^{course}\s*[:·–-]?\s*", "", course_title)
-        # cover, blank back, contents: render once to count the contents pages, then with the real page numbers
-        front_n = 0
-        for _ in range(2):
-            p, toc = front_n + 1, []
-            for title, r in rendered:
-                toc.append((title, p))
-                p += len(r.pages)
-            front_file = out / f".{course}-{a.lang}-front.html"   # a file, so the page may load KaTeX's file:// CSS
-            front_file.write_text(front_html(course, a.lang, course_title, toc, front_n), encoding="utf-8")
+        sizes = [len(r.pages) for _, r in rendered]
+        titles = [t for t, _ in rendered]
+        starts = [1 + sum(sizes[:i]) for i in range(len(sizes))]       # chapter 1 is page 1
+        bounds = choose_parts(course, a.lang, sizes, a.max_sheets)
+        fronts = []
+        for k in range(1, len(bounds) + 1):
+            front_file = out / f".{course}-{a.lang}-front.html"        # a file, so the page may load KaTeX's file:// CSS
+            front_file.write_text(front_html(course, a.lang, course_title, titles, starts, bounds, k), encoding="utf-8")
             page.goto(front_file.as_uri(), wait_until="networkidle")
             front_file.unlink()
             front = PdfReader(io.BytesIO(page.pdf(format="A5", prefer_css_page_size=True)))
-            if len(front.pages) == front_n:
-                break
-            front_n = len(front.pages)
+            if len(front.pages) != 2:
+                sys.exit(f"{course} part {k}: the cover and the contents take {len(front.pages)} pages, not 2 (the contents must fit the inside cover)")
+            fronts.append(front)
         back_file = out / f".{course}-{a.lang}-back.html"
         back_file.write_text(back_html(a.lang), encoding="utf-8")
         page.goto(back_file.as_uri(), wait_until="networkidle")
         back_file.unlink()
         back = PdfReader(io.BytesIO(page.pdf(format="A5", prefer_css_page_size=True)))
         b.close()
-    book = PdfWriter()
-    for r in [front] + [r for _, r in rendered]:
-        for pg in r.pages:
+    if a.publish:
+        import booklets
+        booklets.forget(course, a.lang)          # an earlier cut of this course and language is replaced as a whole
+    import datetime
+    for k, (fa, fb) in enumerate(bounds, 1):
+        book = PdfWriter()
+        for pg in fronts[k - 1].pages:
             book.add_page(pg)
-    content = len(book.pages)
-    # blank pages before the back cover, so the back cover is the last page of a folded booklet (pages = 4k)
-    w, h = float(book.pages[0].mediabox.width), float(book.pages[0].mediabox.height)
-    for _ in range(-(content + 1) % 4):
-        book.add_blank_page(width=w, height=h)
-    book.add_page(back.pages[0])
-    buf = io.BytesIO()
-    book.write(buf)
-    numbered = number_pages(PdfReader(buf), skip=2, stop=content)
-    a5 = out / f"{course}-{a.lang}-A5.pdf"
-    with open(a5, "wb") as fh:
-        numbered.write(fh)
-    if a.publish:   # Vihkot (teacher 2026-11-07): the page lists booklets/, build.py copies it to site/vihkot/
-        import booklets, datetime
-        dst = booklets.record(course, a.lang, a5, len(PdfReader(a5).pages), datetime.date.today().isoformat())
-        print(f"published {dst.relative_to(ROOT)}; rebuild the site (python scripts/build.py)")
-    sheets, n = cut_and_stack(PdfReader(a5))
-    a4 = out / f"{course}-{a.lang}-A4-tulostus.pdf"
-    with open(a4, "wb") as fh:
-        sheets.write(fh)
-    print(f"{a5}: {len(PdfReader(a5).pages)} A5 pages; {a4}: {n // 4} A4 sheets, double-sided")
+        w, h = float(book.pages[0].mediabox.width), float(book.pages[0].mediabox.height)
+        for i in range(fa, fb):
+            for j, pg in enumerate(rendered[i][1].pages):
+                book.add_page(stamp(pg, starts[i] + j))
+        n, pad = bp.part_pages(sum(sizes[fa:fb]))
+        for _ in range(pad):                     # blank filler pages, so that the back cover is the last page of the folded booklet
+            book.add_blank_page(width=w, height=h)
+        book.add_page(back.pages[0])
+        assert len(book.pages) == n and n % 4 == 0 and n <= 4 * a.max_sheets, (course, k, len(book.pages), n)
+        book.compress_identical_objects()
+        for pg in book.pages:
+            pg.compress_content_streams()
+        a5 = out / f"{course}-{a.lang}-osa{k}.pdf"
+        with open(a5, "wb") as fh:
+            book.write(fh)
+        sheets = impose_saddle(PdfReader(a5))
+        a4 = out / f"{course}-{a.lang}-osa{k}-nidonta.pdf"
+        with open(a4, "wb") as fh:
+            sheets.write(fh)
+        print(f"{course}-{a.lang} part {k}/{len(bounds)}: chapters {fa + 1}-{fb}, {sum(sizes[fa:fb])} chapter pages, "
+              f"{n} A5 pages ({pad} blank), {n // 4} A4 sheets; {a5.name}, {a4.name}")
+        if a.publish:   # Vihkot (teacher 2026-11-07): the page lists booklets/, build.py copies it to site/vihkot/
+            booklets.record(course, a.lang, k, len(bounds), fa + 1, fb, a5, a4, n, a.max_sheets, datetime.date.today().isoformat())
+    if a.publish:
+        print("published to booklets/; rebuild the site (python scripts/build.py)")
 
 
 if __name__ == "__main__":

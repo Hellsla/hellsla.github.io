@@ -1241,6 +1241,13 @@ figure.unit-photo.wide figcaption{display:block;max-width:var(--measure)}
 .booklet-get{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border-radius:999px;background:var(--accent-deep);color:var(--surface);font:600 var(--fs-ui) var(--sans);text-decoration:none}
 .booklet-get:hover{background:var(--accent)}
 @media (max-width:29.99rem){.booklet{flex-wrap:wrap}.booklet-text{flex:1 1 calc(100% - 40px - .9rem)}.booklet-get{margin-left:calc(40px + .9rem)}}
+.booklet{align-items:flex-start}.booklet>img{margin-top:.15rem}
+/* a course lists its parts (work queue 16b): the part and its size on the left, the two files on the right */
+.booklet-parts{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.6rem}
+.booklet-part{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem .9rem;padding-top:.6rem;border-top:1px solid var(--line)}
+.booklet-part-text{display:grid;gap:.1rem;min-width:0}.booklet-part-name{font-weight:600}
+.booklet-gets{display:flex;flex-wrap:wrap;gap:.5rem}
+@media (max-width:29.99rem){.booklet-part .booklet-get{margin-left:0}}
 .booklets-h{margin-top:2rem}
 .reading-tips .lead{margin:0 0 1rem}
 .reading-list-lead{margin:1.8rem 0 .6rem}

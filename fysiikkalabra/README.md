@@ -110,18 +110,23 @@ The other sites of this repository (its root GitHub Pages) are not affected; the
 p5.js 1.9.4 and KaTeX 0.16.11 are vendored in `templates/vendor/` and copied to `site/vendor/` on build; fonts
 are self-hosted. Pages and headless tests work without a CDN.
 
-## Printed A5 book
-`python scripts/print_book.py FY1 [--lang fi|en|fi-easy]` prints a whole course as one A5 book from the committed
-`site/` pages (teacher 2026-11-03): cover, contents, the theory and worked examples of every chapter as the site shows
-them, and a QR code per chapter to its web page for the simulation, tasks and model solutions. Tasks, predictions,
-the investigation and model solutions are left out by print CSS only; the content is not edited. It writes
-`print/<C>-<lang>-A5.pdf` and `print/<C>-<lang>-A4-tulostus.pdf` (git-ignored): two A5 pages per A4 sheet in
-cut-and-stack order. Print the A4 file double-sided, flipped on the short edge, at 100 %; cut the stack in half, put
-the left half on top of the right half and bind the left edge. Needs `pip install playwright segno pypdf reportlab`.
+## Printed A5 booklets (in parts for saddle stitch)
+`python scripts/print_book.py FY1 [--lang fi|en|fi-easy] [--max-sheets 15]` prints a course from the built `site/` pages
+(teacher 2026-11-03): the theory and worked examples of every chapter as the site shows them, and a QR code per chapter to
+its web page for the simulation, tasks and model solutions. Tasks, predictions, the investigation and model solutions are
+left out by print CSS only; the content is not edited. The school's finisher (Toshiba e-STUDIO5516AC) staples at most
+15 A4 sheets = 60 pages, so each course is cut into **parts** of whole chapters (`scripts/booklet_parts.py`: fewest parts,
+module boundaries preferred, the pages of a part a multiple of four; the limit is `MAX_SHEETS`, teacher 2026-12-04).
+A part is front cover, inside cover (the course contents with its parts), the chapters (page numbers run through the course),
+blank filler pages and back cover. For each part it writes (git-ignored `print/`):
+`<C>-<lang>-osa<k>.pdf`, the A5 pages in reading order (screen, or the driver's booklet function), and
+`<C>-<lang>-osa<k>-nidonta.pdf`, the same pages imposed on A4 landscape for saddle stitch: print it double-sided, flipped on
+the short edge, and choose only fold and staple in the driver. `scripts/test_booklet_imposition.py` checks the parts and the
+imposition (CI). Needs `pip install playwright segno pypdf reportlab`.
 
-With `--publish` the A5 book also goes to `booklets/<C>-<lang>.pdf` (recorded in `booklets/booklets.json`) and onto
-the site's **Vihkot** page (`vihkot.html`, scripts/booklets.py, teacher 2026-11-07), linked from every header; rebuild
-the site after it. Photos are embedded as JPEG at print resolution, so a course book is about 2.5 MB.
+With `--publish` the parts also go to `booklets/` (recorded in `booklets/booklets.json`) and onto the site's **Vihkot** page
+(`vihkot.html`, scripts/booklets.py), linked from every header; rebuild the site after it. Run en before fi: a language keeps
+the parts of the other one when its chapters still fit them, so a course has the same parts in every language.
 
 ## Curriculum
 `curriculum.json` covers FY1–FY8 with module goals, central contents and a proposed lesson-slot list per

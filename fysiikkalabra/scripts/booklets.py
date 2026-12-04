@@ -1,10 +1,11 @@
-"""Vihkot (teacher 2026-11-07): the printable A5 books of the courses on one page vihkot.html in every language, linked
-from the header of every page.
+"""Vihkot (teacher 2026-11-07; in parts 2026-12-04, work queue 16b): the printable A5 books of the courses on one page vihkot.html
+in every language, linked from the header of every page.
 
-booklets/<COURSE>-<lang>.pdf are the books scripts/print_book.py writes with --publish (the theory and worked examples
-of a course, a QR code per chapter to its web page); booklets/booklets.json records each one's pages, size and date.
-build.py copies the PDFs to site/vihkot/ and renders the page: the books of the page's language, for fi-easy the
-Finnish ones where it has none of its own.
+A course is published in parts that a saddle-stitch finisher can fold and staple (scripts/booklet_parts.py). For each part
+booklets/<COURSE>-<lang>-osa<k>.pdf holds its A5 pages in reading order and booklets/<COURSE>-<lang>-osa<k>-nidonta.pdf the same
+pages imposed on A4 landscape for stapling; scripts/print_book.py writes them with --publish, and booklets/booklets.json records
+each part's chapters, pages, sheets, sizes and date. build.py copies the PDFs to site/vihkot/ and renders the page: the books of
+the page's language, for fi-easy the Finnish ones where it has none of its own.
   python scripts/booklets.py        check that booklets.json and the PDFs agree
 """
 import json, sys, pathlib, html as _h
@@ -22,34 +23,55 @@ def esc(s): return _h.escape(str(s), quote=True)
 
 
 def load():
-    """{"FY1-fi": {"course": "FY1", "lang": "fi", "pages": 104, "bytes": 2424539, "date": "2026-11-07"}, ...}"""
+    """{"FY1-fi-osa1": {"course": "FY1", "lang": "fi", "part": 1, "parts": 2, "first": 1, "last": 4, "pages": 48, "sheets": 12,
+    "max_sheets": 15, "bytes": 1200000, "bytes_nidonta": 1100000, "date": "2026-12-04"}, ...}"""
     return json.loads(INDEX.read_text()) if INDEX.is_file() else {}
 
 
-def record(course, lang, pdf, pages, date):
-    """Called by print_book.py --publish: copies the book in and records it."""
+def _save(idx):
+    INDEX.write_text(json.dumps(dict(sorted(idx.items(), key=lambda kv: (int(kv[1]["course"][2:]) if kv[1]["course"][2:].isdigit() else 99,
+                                                                          kv[1]["lang"], kv[1]["part"]))), ensure_ascii=False, indent=1) + "\n")
+
+
+def name(course, lang, part, nidonta=False):
+    return f"{course}-{lang}-osa{part}" + ("-nidonta" if nidonta else "") + ".pdf"
+
+
+def forget(course, lang):
+    """Removes every published part (and any whole-course book of the earlier kind) of a course and language."""
     DIR.mkdir(exist_ok=True)
-    dst = DIR / f"{course}-{lang}.pdf"
-    dst.write_bytes(pathlib.Path(pdf).read_bytes())
     idx = load()
-    idx[f"{course}-{lang}"] = {"course": course, "lang": lang, "pages": pages, "bytes": dst.stat().st_size, "date": date}
-    INDEX.write_text(json.dumps(dict(sorted(idx.items(), key=lambda kv: (int(kv[1]["course"][2:]) if kv[1]["course"][2:].isdigit() else 99, kv[0]))),
-                                ensure_ascii=False, indent=1) + "\n")
-    return dst
+    for key in [k for k, e in idx.items() if e["course"] == course and e["lang"] == lang]:
+        del idx[key]
+    for f in DIR.glob(f"{course}-{lang}.pdf"):
+        f.unlink()
+    for f in DIR.glob(f"{course}-{lang}-osa*.pdf"):
+        f.unlink()
+    _save(idx)
+
+
+def record(course, lang, part, parts, first, last, a5, a4, pages, max_sheets, date):
+    """Called by print_book.py --publish: copies the part's two PDFs in and records it."""
+    DIR.mkdir(exist_ok=True)
+    d5, d4 = DIR / name(course, lang, part), DIR / name(course, lang, part, True)
+    d5.write_bytes(pathlib.Path(a5).read_bytes())
+    d4.write_bytes(pathlib.Path(a4).read_bytes())
+    idx = load()
+    idx[f"{course}-{lang}-osa{part}"] = {"course": course, "lang": lang, "part": part, "parts": parts, "first": first, "last": last,
+                                         "pages": pages, "sheets": pages // 4, "max_sheets": max_sheets,
+                                         "bytes": d5.stat().st_size, "bytes_nidonta": d4.stat().st_size, "date": date}
+    _save(idx)
+    return d5, d4
 
 
 def books(lang):
-    """The books shown on the page in `lang`, in course order: (course, file name, entry, own language?)."""
+    """The parts shown on the page in `lang`, in course and part order: (course, entry, own language?)."""
     idx = load()
-    out = []
-    for e in idx.values():
-        if e["lang"] == lang:
-            out.append((e["course"], f'{e["course"]}-{lang}.pdf', e, True))
+    out = [(e["course"], e, True) for e in idx.values() if e["lang"] == lang]
     if lang in FALLBACK:
         have = {c for c, *_ in out}
-        out += [(e["course"], f'{e["course"]}-{e["lang"]}.pdf', e, False) for e in idx.values()
-                if e["lang"] == FALLBACK[lang] and e["course"] not in have]
-    return sorted(out, key=lambda b: int(b[0][2:]) if b[0][2:].isdigit() else 99)
+        out += [(e["course"], e, False) for e in idx.values() if e["lang"] == FALLBACK[lang] and e["course"] not in have]
+    return sorted(out, key=lambda b: (int(b[0][2:]) if b[0][2:].isdigit() else 99, b[1]["part"]))
 
 
 def size_text(n, lang):
@@ -59,15 +81,25 @@ def size_text(n, lang):
 
 
 def body(T, lang, titles, icon):
-    """The page's <main> content. titles = {course: title in this language}; icon(course) -> the module's icon <img>."""
-    rows = ""
-    for course, name, e, own in books(lang):
-        meta = T("booklets.meta", pages=e["pages"], size=size_text(e["bytes"], lang))
-        rows += (f'<li class="booklet">{icon(course)}<div class="booklet-text"><h2 class="booklet-title">'
-                 f'<span class="mod-code">{esc(course)}</span> {esc(titles.get(course, course))}</h2>'
-                 f'<p class="booklet-meta">{esc(meta)}</p></div>'
-                 f'<a class="booklet-get" href="{PUBLISHED}/{name}" download type="application/pdf">'
-                 f'{esc(T("booklets.download"))}<span class="visually-hidden"> {esc(course)}</span></a></li>')
+    """The page's <main> content. titles = {course: title in this language}; icon(course) -> the module's icon <img>.
+    One row for each course with a line for each of its parts: the part, its chapters, pages, sheets and size, and the two files."""
+    rows, course = "", None
+    for c, e, own in books(lang):
+        if c != course:
+            rows += (f'</ul></li>' if course else '') + (f'<li class="booklet">{icon(c)}<div class="booklet-text"><h2 class="booklet-title">'
+                     f'<span class="mod-code">{esc(c)}</span> {esc(titles.get(c, c))}</h2><ul class="booklet-parts">')
+            course = c
+        label = T("booklets.part", course=c, k=e["part"], n=e["parts"], a=e["first"], b=e["last"])
+        meta = T("booklets.part_meta", pages=e["pages"], sheets=e["sheets"], size=size_text(e["bytes"] + e["bytes_nidonta"], lang))
+        name_a5, name_a4 = name(e["course"], e["lang"], e["part"]), name(e["course"], e["lang"], e["part"], True)
+        rows += (f'<li class="booklet-part"><div class="booklet-part-text"><span class="booklet-part-name">{esc(label)}</span>'
+                 f'<span class="booklet-meta">{esc(meta)}</span></div><span class="booklet-gets">'
+                 f'<a class="booklet-get" href="{PUBLISHED}/{name_a5}" download type="application/pdf">{esc(T("booklets.download_a5"))}'
+                 f'<span class="visually-hidden"> {esc(label)}</span></a>'
+                 f'<a class="booklet-get" href="{PUBLISHED}/{name_a4}" download type="application/pdf">{esc(T("booklets.download_a4"))}'
+                 f'<span class="visually-hidden"> {esc(label)}</span></a></span></li>')
+    if course:
+        rows += '</ul></li>'
     lst = f'<ul class="booklets">{rows}</ul>' if rows else f'<p class="booklets-none">{esc(T("booklets.none"))}</p>'
     return (f'<h1>{esc(T("site.booklets"))}</h1><p class="lead">{esc(T("booklets.lead"))}</p>' + lst
             + f'<h2 class="booklets-h">{esc(T("booklets.print_h"))}</h2>'
@@ -77,13 +109,18 @@ def body(T, lang, titles, icon):
 def check():
     errs = []
     idx = load()
+    files = set()
     for key, e in idx.items():
-        f = DIR / f"{key}.pdf"
-        if key != f'{e["course"]}-{e["lang"]}': errs.append(f"{key}: key does not match course and lang")
-        if not f.is_file(): errs.append(f"{key}: {f.name} missing")
-        elif f.stat().st_size != e["bytes"]: errs.append(f"{key}: size {f.stat().st_size} but booklets.json says {e['bytes']}")
+        if key != f'{e["course"]}-{e["lang"]}-osa{e["part"]}': errs.append(f"{key}: key does not match course, lang and part")
+        for nid, field in ((False, "bytes"), (True, "bytes_nidonta")):
+            f = DIR / name(e["course"], e["lang"], e["part"], nid)
+            files.add(f.name)
+            if not f.is_file(): errs.append(f"{key}: {f.name} missing")
+            elif f.stat().st_size != e[field]: errs.append(f"{key}: {f.name} size {f.stat().st_size} but booklets.json says {e[field]}")
+        if e["pages"] % 4 or e["sheets"] * 4 != e["pages"] or e["sheets"] > e["max_sheets"]:
+            errs.append(f"{key}: {e['pages']} pages, {e['sheets']} sheets (limit {e['max_sheets']}) is not a stapleable booklet")
     for f in DIR.glob("*.pdf") if DIR.is_dir() else []:
-        if f.stem not in idx: errs.append(f"{f.name}: not in booklets.json")
+        if f.name not in files: errs.append(f"{f.name}: not in booklets.json")
     return errs
 
 
