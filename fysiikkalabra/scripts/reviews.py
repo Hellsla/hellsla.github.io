@@ -1402,7 +1402,7 @@ def _figure_free(folder, code_folder, texts, code_names, oid, src, names=frozens
     read = lambda n: (tx or (lambda _, t: t))(n, caption_free(src.read(rel(folder / n)) or "") if n.endswith(".json") else src.read(rel(folder / n)) or "")   # the marker "(esimerkkiaineisto)" in a caption is no part of what the reviewers judge (teacher 2026-11-15)
     fit = lambda t: re.sub(r"font-size:\d+px", "", re.sub(r"<foreignObject\b[^>]*>", lambda m: re.sub(r'\s(?:x|y|width|height)="[\d.]+"', "", m.group(0)), t)) if drawn else t   # a label box follows its formula's size
     after = lambda n, t: tx(n, t, True) if tx and n.endswith(".md") else t   # a replacement also on the canonical formulas (an aligned block of the passed version)
-    chains = lambda n, t: chain_view(t, n) if reflow and n.endswith((".md", ".json")) else t   # `reflow`: calculation chains in one form (category "reflow")
+    chains = lambda n, t: chain_view(_merge_equations(t), n) if reflow and n.endswith((".md", ".json")) else t   # `reflow`: calculation chains in one form, and an equation written as two formulas as one (category "reflow"; B 209)
     paras = lambda n, t: para_view(t, n) if paragraphs and n.endswith((".md", ".json")) else t   # `paragraphs`: paragraph breaks and list markers left out (category "md-paragraphs")
     out = [(n, chains(n, paras(n, after(n, md(n, normalized(fit(_strip_approved_svgs(read(n), oid)), n)))))) for n in texts]   # markers first (format_view)
     for n in code_names:
