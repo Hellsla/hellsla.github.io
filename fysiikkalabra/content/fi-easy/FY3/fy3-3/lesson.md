@@ -59,7 +59,7 @@ Celsiuslämpötila $\theta$ ja kelvinlämpötila $T$ liittyvät toisiinsa. Niide
 ```
 Esimerkiksi $20\,{}^\circ\text{C}$ on sama lämpötila kuin $293{,}15\,\text{K}$. Lämpötilaero on kelvineinä ja celsiusasteina sama luku. Kun lämpötila nousee $20\,{}^\circ\text{C}$:sta $30\,{}^\circ\text{C}$:seen, nousu on $10\,\text{K}$. Käytännössä riittää usein luku 273. Kelvineille ei käytetä sanaa aste. Sanotaan ”300 kelviniä”, ei ”300 kelvinastetta”.
 
-Absoluuttinen nollapiste on siis $0\,\text{K}$ = $-273{,}15\,{}^\circ\text{C}$. Kelvinlämpötila ei voi olla negatiivinen. Celsiuslämpötila voi olla negatiivinen.
+Absoluuttinen nollapiste on siis $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$. Kelvinlämpötila ei voi olla negatiivinen. Celsiuslämpötila voi olla negatiivinen.
 
 ```pysahdy
 Lämpötila on $250\,\text{K}$. Mikä se on celsiusasteina?
@@ -210,7 +210,7 @@ Moni ajattelee, että lämpötila kaksinkertaistuu, kun se nousee $10\,{}^\circ\
 - Kaasusysteemissä lämpötila, paine ja tilavuus riippuvat toisistaan. Jos yhtä muutetaan, vähintään yksi muista muuttuu myös.
 - Kaasun mikromalli: lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta. Paine syntyy hiukkasten törmäyksistä seinämään. Nesteessä ja kiinteässä aineessa energiaan kuuluu myös hiukkasten välisten vuorovaikutusten energia. Siksi lämpötila ei ole sama asia kuin aineen energia.
 - Kun tilavuus ja aineen määrä pysyvät samoina, harvan kaasun paine on suoraan verrannollinen kelvinlämpötilaan. Mittapisteiden suoran jatkaminen eli ekstrapolointi antaa arvion absoluuttisesta nollapisteestä.
-- Muunnos on $\tfrac{T}{\text{K}} = \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15$. Absoluuttinen nollapiste on $0\,\text{K}$ = $-273{,}15\,{}^\circ\text{C}$.
+- Muunnos on $\tfrac{T}{\text{K}} = \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15$. Absoluuttinen nollapiste on $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: sama polkupyörä on ulkona lumisena pakkasaamuna. Maassa ja satulalla on lunta. Tolpan lämpömittarin pylväs on matalalla." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-3-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>

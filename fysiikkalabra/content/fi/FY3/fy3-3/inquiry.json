@@ -51,7 +51,7 @@
       "choices": [
         {
           "text": "Paine kasvaa noin 12-kertaiseksi, koska 327 on noin 12 kertaa 27.",
-          "feedback": "Mallin teoria-arvo kasvaa 100:sta 200:aan, eli paine kaksinkertaistuu. Celsiusasteikon nollakohta on vain veden jäätymispiste, eivätkä hiukkaset ole siinä paikallaan. Suhde lasketaan kelvineinä: $27\\,{}^\\circ\\text{C}$ = $300\\,\\text{K}$ ja $327\\,{}^\\circ\\text{C}$ = $600\\,\\text{K}$, ja $600\\,\\text{K} / 300\\,\\text{K} = 2$."
+          "feedback": "Mallin teoria-arvo kasvaa 100:sta 200:aan, eli paine kaksinkertaistuu. Celsiusasteikon nollakohta on vain veden jäätymispiste, eivätkä hiukkaset ole siinä paikallaan. Suhde lasketaan kelvineinä: $27\\,{}^\\circ\\text{C} = 300\\,\\text{K}$ ja $327\\,{}^\\circ\\text{C} = 600\\,\\text{K}$, ja $600\\,\\text{K} / 300\\,\\text{K} = 2$."
         },
         {
           "text": "Paine kaksinkertaistuu.",
@@ -325,12 +325,12 @@
       "choices": [
         {
           "text": "Hiukkaset ovat pysähtyneet, koska lämpötila on nolla.",
-          "feedback": "$0\\,{}^\\circ\\text{C}$ on vain veden jäätymispiste. Kelvineinä se on $273\\,\\text{K}$, joten hiukkaset liikkuvat. Hiukkasten liike on pienimmillään vasta absoluuttisessa nollapisteessä $0\\,\\text{K}$ = $-273{,}15\\,{}^\\circ\\text{C}$."
+          "feedback": "$0\\,{}^\\circ\\text{C}$ on vain veden jäätymispiste. Kelvineinä se on $273\\,\\text{K}$, joten hiukkaset liikkuvat. Hiukkasten liike on pienimmillään vasta absoluuttisessa nollapisteessä $0\\,\\text{K} = -273{,}15\\,{}^\\circ\\text{C}$."
         },
         {
           "text": "Hiukkaset liikkuvat, ja niiden keskimääräinen liike-energia on verrannollinen kelvinlämpötilaan $273\\,\\text{K}$.",
           "correct": true,
-          "feedback": "Oikein. $0\\,{}^\\circ\\text{C}$ = $273{,}15\\,\\text{K}$ on kaukana absoluuttisesta nollapisteestä, ja hiukkasten keskimääräinen liike-energia on verrannollinen kelvinlämpötilaan."
+          "feedback": "Oikein. $0\\,{}^\\circ\\text{C} = 273{,}15\\,\\text{K}$ on kaukana absoluuttisesta nollapisteestä, ja hiukkasten keskimääräinen liike-energia on verrannollinen kelvinlämpötilaan."
         },
         {
           "text": "Hiukkaset ovat jäätyneet kiinni toisiinsa kuten vesi jäässä.",

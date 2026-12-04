@@ -132,7 +132,7 @@
       "id": "fy3-10-L2-01",
       "level": 2,
       "core": true,
-      "text": "The pressure gauge of the oxygen cylinder of an ambulance is broken. The volume of the cylinder is $10.0\\,\\textsf{l}$, and weighing shows that the cylinder contains $2.40\\,\\text{kg}$ of oxygen. The temperature in the garage is $15\\,{}^\\circ\\text{C}$.\n\nWhat is the pressure of the oxygen in the cylinder in bars ($1\\,\\text{bar}$ = $100\\,\\text{kPa}$)?\n\nThe molar mass of oxygen is $32.0\\,\\text{g/mol}$. Use the value $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$ and assume that oxygen obeys the equation of state of an ideal gas.",
+      "text": "The pressure gauge of the oxygen cylinder of an ambulance is broken. The volume of the cylinder is $10.0\\,\\textsf{l}$, and weighing shows that the cylinder contains $2.40\\,\\text{kg}$ of oxygen. The temperature in the garage is $15\\,{}^\\circ\\text{C}$.\n\nWhat is the pressure of the oxygen in the cylinder in bars ($1\\,\\text{bar} = 100\\,\\text{kPa}$)?\n\nThe molar mass of oxygen is $32.0\\,\\text{g/mol}$. Use the value $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$ and assume that oxygen obeys the equation of state of an ideal gas.",
       "answer": 180,
       "unit": "bar",
       "tolerance": 0.02
@@ -368,7 +368,7 @@
     {
       "id": "fy3-10-L3-03",
       "level": 3,
-      "text": "The compressed air tank of a car workshop's compressor has a volume of $200.0\\,\\textsf{l}$. In the evening the pressure gauge of the tank shows $10.0\\,\\text{bar}$, but in the morning only $7.0\\,\\text{bar}$, because air leaks from a joint.\n\nThe gauge shows gauge pressure, that is, how much greater the pressure in the tank is than atmospheric pressure ($1\\,\\text{bar}$ = $100\\,\\text{kPa}$). The temperature of the workshop is $18\\,{}^\\circ\\text{C}$ the whole time.\n\nHow many kilograms of air leaked from the tank during the night? The molar mass of air is $29\\,\\text{g/mol}$, and $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Justify why in this calculation the readings of the gauge can be used without adding atmospheric pressure to them.",
+      "text": "The compressed air tank of a car workshop's compressor has a volume of $200.0\\,\\textsf{l}$. In the evening the pressure gauge of the tank shows $10.0\\,\\text{bar}$, but in the morning only $7.0\\,\\text{bar}$, because air leaks from a joint.\n\nThe gauge shows gauge pressure, that is, how much greater the pressure in the tank is than atmospheric pressure ($1\\,\\text{bar} = 100\\,\\text{kPa}$). The temperature of the workshop is $18\\,{}^\\circ\\text{C}$ the whole time.\n\nHow many kilograms of air leaked from the tank during the night? The molar mass of air is $29\\,\\text{g/mol}$, and $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Justify why in this calculation the readings of the gauge can be used without adding atmospheric pressure to them.",
       "answer": 0.72,
       "unit": "kg",
       "tolerance": 0.02

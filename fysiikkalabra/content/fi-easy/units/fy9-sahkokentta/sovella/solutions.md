@@ -575,7 +575,7 @@ E &= \dfrac{250\,\text{V} - 50\,\text{V}}{0{,}050\,\text{m} - 0{,}010\,\text{m}}
 \end{aligned}
 $$
 **Vastaus:** $E = 5{,}0\,\text{kV/m}$. Kenttä osoittaa positiivisesta levystä negatiiviseen levyyn. Potentiaali pienenee siihen suuntaan, eli $x$-akselia vastaan. Tuloksessa on kaksi merkitsevää numeroa, kuten luetuissa arvoissa.
-**Järkevyys:** Koko levyvälillä $250\,\text{V} : 0{,}050\,\text{m}$ = $5{,}0\,\text{kV/m}$. Tulos on sama, kuten homogeenisessa kentässä pitääkin. Levyt ovat tyhjiössä, joten ilman läpilyönti ei rajoita kenttää. Vertailuksi: kenttä on vain noin $0{,}2\,\%$ ilman läpilyöntikentästä, noin $3\,\text{MV/m}$, joten se on helppo tuottaa.
+**Järkevyys:** Koko levyvälillä $250\,\text{V} : 0{,}050\,\text{m} = 5{,}0\,\text{kV/m}$. Tulos on sama, kuten homogeenisessa kentässä pitääkin. Levyt ovat tyhjiössä, joten ilman läpilyönti ei rajoita kenttää. Vertailuksi: kenttä on vain noin $0{,}2\,\%$ ilman läpilyöntikentästä, noin $3\,\text{MV/m}$, joten se on helppo tuottaa.
 
 ### b)
 **Annettu:** $E = 5{,}0\,\text{kV/m}$ a-kohdasta. Alfahiukkasen varaus on $q = +2e = 2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C}$ ja massa $m = 6{,}645 \cdot 10^{-27}\,\text{kg}$. Vain sähköinen voima vaikuttaa.
@@ -694,7 +694,7 @@ $$ ja $$
 \end{aligned}
 $$
 **Vastaus:** $P_\text{R} \approx 66\,\text{mW}$. Noin $63\,\%$ lähteen tehosta muuttuu vastuksessa sisäenergiaksi. Tuloksessa on kaksi merkitsevää numeroa.
-**Järkevyys:** LEDin teho on $U_\text{D} I \approx 38\,\text{mW}$. Lähteen teho on $UI \approx 104\,\text{mW}$. Summa $66\,\text{mW}$ + $38\,\text{mW}$ = $104\,\text{mW}$ täsmää, ja LEDin osuus on $37\,\%$. Tavallinen $0{,}25\,\text{W}$:n vastus kestää $66\,\text{mW}$:n tehon hyvin.
+**Järkevyys:** LEDin teho on $U_\text{D} I \approx 38\,\text{mW}$. Lähteen teho on $UI \approx 104\,\text{mW}$. Summa $66\,\text{mW} + 38\,\text{mW} = 104\,\text{mW}$ täsmää, ja LEDin osuus on $37\,\%$. Tavallinen $0{,}25\,\text{W}$:n vastus kestää $66\,\text{mW}$:n tehon hyvin.
 
 ### c)
 **Annettu:** $U = 6{,}0\,\text{V}$, $U_\text{D} \approx 2{,}2\,\text{V}$ kuvaajasta ja suurin sallittu virta $I_\text{max} = 30\,\text{mA}$

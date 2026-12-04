@@ -189,7 +189,7 @@ RULES = {                       # category: (science, pedagogy, visual)
     "reflow":         ("none",  "none", "delta"),    # a calculation chain only re-broken into rows (same numbers, signs and units in the same order; line breaks or =-rows differ): the visual reviewer always looks again (teacher 2026-11-15)
     "added-exercise": ("delta", "delta", "delta"),   # whole exercises added or replaced, every other exercise of the set as it was passed (added_exercises; teacher 2026-11-12)
 }
-WHY = {"core-mark": "exercises or activities marked core or unmarked, nothing else", "paragraphs": "a task text cut into paragraphs, its words unchanged", "md-paragraphs": "a text cut into paragraphs or a list, its words in the same order unchanged", "photo": "a licensed illustration photograph added, moved or recaptioned", "typography": "formulas re-set (spacing, fraction style, decimal comma) or a symbol set as maths, or blank lines, without a change of meaning", "tests": "simulation tests added or tightened", "comments": "comments only", "style": "figure or sim styling only",
+WHY = {"core-mark": "exercises or activities marked core or unmarked, nothing else", "paragraphs": "a task text cut into paragraphs, its words unchanged", "md-paragraphs": "a text cut into paragraphs or a list, its words in the same order unchanged", "photo": "a licensed illustration photograph added, moved or recaptioned", "typography": "formulas re-set (spacing, fraction style, decimal comma, an equation written as one formula) or a symbol set as maths, or blank lines, without a change of meaning", "tests": "simulation tests added or tightened", "comments": "comments only", "style": "figure or sim styling only",
        "label-position": "a figure label nudged, text unchanged", "wording": "wording without numbers or symbols",
        "relocated": "the sim's text moved word for word into its lead and boxes",
        "chapter-ref": "a chapter reference follows that chapter's new title",
@@ -683,10 +683,33 @@ SET_SYMBOLS = (("{}^\\circ", "°"), ("^\\circ", "°"), ("^{2}", "²"), ("^{3}", 
                ("\\rho", "ρ"), ("\\lambda", "λ"), ("\\pm", "±"), ("\\approx", "≈"), ("-", "−"))
 
 
+INLINE_MATH = re.compile(r"(?<![$\\])\$(?!\$)((?:[^$\\\n]|\\.)+?)(?<!\\)\$(?!\$)")
+
+
+def _merge_equations(s):
+    """`$a$ = $b$` (also ≈, and a sum `$a$ + $b$ = $c$`) as one formula `$a = b$`: an equation written as two formulas with
+    a text sign between them, set as one (teacher 2026-12-04, B 209). A formula that is only a sign is left alone."""
+    sp = list(INLINE_MATH.finditer(s))
+    out, pos, k = "", 0, 0
+    while k < len(sp):
+        cur, body, end, j = sp[k], sp[k].group(1), sp[k].end(), k
+        while j + 1 < len(sp):
+            gap = s[end:sp[j + 1].start()]
+            sign = gap in (" = ", " ≈ ") or (gap == " + " and j + 2 < len(sp) and s[sp[j + 1].end():sp[j + 2].start()] in (" = ", " ≈ "))
+            if not sign or body.strip() in ("=", "≈") or sp[j + 1].group(1).strip() in ("=", "≈"): break
+            body, end, j = body + gap + sp[j + 1].group(1), sp[j + 1].end(), j + 1
+        out += s[pos:cur.start()] + "$" + body + "$"
+        pos, k = end, j + 1
+    return out + s[pos:]
+
+
 def _typography_pair(old, new):
     """True when two lines differ only inside their $…$ formulas, and there only in how the formula is set (_math_view):
-    the words outside the maths identical, the same number of formulas."""
+    the words outside the maths identical, the same number of formulas. Two formulas with a text "=" between them
+    set as one formula (`$a$ = $b$` → `$a = b$`) is also how the maths is set."""
     if old == new: return False
+    merged = _merge_equations(old)
+    if merged != old and (merged == new or _typography_pair(merged, new)): return True
     if _set_view(old) == _set_view(new):
         fa, fb = [_math_view(x).replace("\\textsf", "\\text") for x in old.split("$")[1::2]], [_math_view(x).replace("\\textsf", "\\text") for x in new.split("$")[1::2]]
         if fa == fb or (len(fa) < len(fb) and all(x in fb for x in fa)): return True   # the old formulas kept as they were ($m$ → $\\text{m}$ is a new meaning, not this)   # a symbol or a value with its unit set as maths ("82 µm" → "$82\\,\\mu\\text{m}$", "(t, s)" → "$(t, s)$", \\text{l} → \\textsf{l}), nothing else (visual audit 2026-10-31)

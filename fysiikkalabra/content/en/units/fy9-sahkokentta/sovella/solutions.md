@@ -575,7 +575,7 @@ E &= \dfrac{250\,\text{V} - 50\,\text{V}}{0.050\,\text{m} - 0.010\,\text{m}} \\
 \end{aligned}
 $$
 **Answer:** $E = 5.0\,\text{kV/m}$. The field points from the positive plate to the negative plate, because the potential decreases in that direction: against the $x$ axis. The result has two significant figures, like the values read from the graph.
-**Reasonableness:** Over the whole gap $250\,\text{V} : 0.050\,\text{m}$ = $5.0\,\text{kV/m}$, the same result, as it must be in a uniform field. The plates are in a vacuum, so the breakdown of air does not limit the field. For comparison, the field is only about $0.2\,\%$ of the breakdown field of air, about $3\,\text{MV/m}$, so it is easy to produce.
+**Reasonableness:** Over the whole gap $250\,\text{V} : 0.050\,\text{m} = 5.0\,\text{kV/m}$, the same result, as it must be in a uniform field. The plates are in a vacuum, so the breakdown of air does not limit the field. For comparison, the field is only about $0.2\,\%$ of the breakdown field of air, about $3\,\text{MV/m}$, so it is easy to produce.
 
 ### b)
 **Given:** $E = 5.0\,\text{kV/m}$ from part a; the charge of the alpha particle is $q = +2e = 2 \cdot 1.602 \cdot 10^{-19}\,\text{C}$ and its mass is $m = 6.645 \cdot 10^{-27}\,\text{kg}$; only the electric force acts
@@ -694,7 +694,7 @@ $$ and $$
 \end{aligned}
 $$
 **Answer:** $P_\text{R} \approx 66\,\text{mW}$, and about $63\,\%$ of the power of the source becomes internal energy in the resistor. Two significant figures, like the given values.
-**Reasonableness:** The power of the LED is $U_\text{D} I \approx 38\,\text{mW}$ and the power of the source $UI \approx 104\,\text{mW}$. The sum $66\,\text{mW}$ + $38\,\text{mW}$ = $104\,\text{mW}$ matches, and the LED's share is $37\,\%$. An ordinary $0.25\,\text{W}$ resistor easily withstands a power of $66\,\text{mW}$.
+**Reasonableness:** The power of the LED is $U_\text{D} I \approx 38\,\text{mW}$ and the power of the source $UI \approx 104\,\text{mW}$. The sum $66\,\text{mW} + 38\,\text{mW} = 104\,\text{mW}$ matches, and the LED's share is $37\,\%$. An ordinary $0.25\,\text{W}$ resistor easily withstands a power of $66\,\text{mW}$.
 
 ### c)
 **Given:** $U = 6.0\,\text{V}$, $U_\text{D} \approx 2.2\,\text{V}$ from the graph and the largest permitted current $I_\text{max} = 30\,\text{mA}$
