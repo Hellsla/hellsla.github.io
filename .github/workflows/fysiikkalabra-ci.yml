@@ -136,6 +136,8 @@ jobs:
         run: python scripts/test_lint_figures.py
       - name: booklets are cut into parts of whole chapters that a saddle-stitch finisher can staple, and every page is imposed once, leaf to leaf (work queue 16b, teacher 2026-12-04)
         run: python scripts/test_booklet_imposition.py
+      - name: booklet covers are the site's background colour and a drawing's cream paper is white in the book, a light part inside the drawing untouched (B 236, teacher 2026-12-04)
+        run: python scripts/test_booklet_whiten.py
       - name: every vector is written with an overline in texts, figures, simulations and interface strings (rule 14, teacher 2026-10-29)
         run: python scripts/test_notation.py
       - name: learning goals complete their heading "Tällä tunnilla opit" / "you will learn to" (teacher 2026-10-29)
