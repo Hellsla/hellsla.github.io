@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 48cae6bb815d65a9
-
-Checked: Tehtävät cards (task 1, hints closed and open) at 390 and 1280 px, fi, fi-easy and en; no horizontal overflow, no clipped formulas in ol.parts; open hint boxes readable, formulas (fractions, units, \cdot) typeset cleanly; language and typography of the new texts read through.
+CONTENT-HASH: f5512945167c42ff
 
 ## Blocking
-None.
 
 ## Polish
-1. All parts, 390 px: the three closed hints stack on three rows (the labels do not fit one row at that width); at 1280 px two fit on the first row and the third wraps. Harmless; optional: shorten the labels on narrow screens. (Shared: templates/site.css ol.parts>li>.hints.)
+
+## Checked
+- contact-1 (opening, Pohjatiedot, Ennusta, Tutki, Teoria start), stage-selita-1280-2 (recognition map figures, spark paragraph, answer block), stage-selita-390-4 (plates figure, formula cards, inline equations), stage-sovella-1280-3 (hints, full solution Annettu to Sijoitus).
+- Merged equations (V = ..., k = ..., 1 eV = ...) render as one formula, sign in maths font, no break inside at 390 or 1280 px; aligned rows and figure labels unchanged and legible; no clipping.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

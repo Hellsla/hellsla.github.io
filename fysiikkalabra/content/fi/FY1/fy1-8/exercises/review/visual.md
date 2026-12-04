@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 09de08280b31d094
+CONTENT-HASH: c7de22f120a64b5b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- delta (exercises.json and solutions.md): opened open-exercises-L2-1280-4 and -5 (L2-05 text, the two-balls-ramp figure and table, and the solution with the new fairness sentence). The new wording is fluent, the figure matches "koossa ja materiaalissa", and the formulas are aligned and legible. L3-03 changed only "mittaustoisto" to "mittauskerta", a one-word fix that leaves the layout intact.
+- delta: fy1-8-open-exercises-L2-1280-6 and -7: the Annettu line of 8-17 now reads (t; s) = (...) as one formula, sign in maths font, wraps cleanly after a comma; surrounding Kaava/Sijoitus aligned, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

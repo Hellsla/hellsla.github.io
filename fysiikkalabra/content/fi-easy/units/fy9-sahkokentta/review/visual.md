@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9731f3837d290bba
+CONTENT-HASH: 0dd76fcfc9a4e1b8
 
 ## Blocking
 
 ## Polish
-- [Minor] Sovella solution s1, "Sijoitus" — mixed precision (7,19 / 43,14 · 10^-6 N) before rounding to 36 µN — keep one number of figures in intermediate rows.
-- [Minor] fy9-sahkokentta-s1-fbd — body drawn as a square while the situation sketch shows a sphere — draw a small circle.
-- [Minor] "Mikä vaihe oli sinusta vaikein?" chips — "Kuvaaja" offered for tasks with no graph — for science/pedagogy: template matter, not this unit.
+- [Minor] The two merged equations (Järkevyys of tasks 5.2-7 and 5.2-8: "$250\,\text{V} : 0{,}050\,\text{m} = 5{,}0\,\text{kV/m}$", "$66\,\text{mW} + 38\,\text{mW} = 104\,\text{mW}$") are not visible in any capture (the exercise solutions are closed in the unit captures); judged from source and from identical inline equations in #29 and #31, which render as one formula on one line.
 
 ## Checked
-- Round 2 full review, brief: contact sheets 1–4 opened (#1–#48): opening, key concepts at 390 px (the changed "potentiaali" phrase fits, no clipping), Pohdinta, Ennusta, Tutki graph, Teoria, figures (kartta, kipina, levyt, etuvastus), Esimerkit, Sovella solutions, Tehtävät, Testaa ja arvioi, teacher page.
-- No overflow, clipped formulas or layout regressions seen; layout unchanged since round 1.
+- contact-1, contact-3, contact-4 (all stages at 390 px and 1280 px, teacher view) triaged; no clipping, overflow or red KaTeX seen.
+- Opened at readable size: none full size beyond the contact sheets (only the sheets: readable for layout, formulas legible in sovella solutions #25–#31, #36).
+- Delta since the earlier PASS is only B 209 (equation as one formula in `sovella/solutions.md`); figures, hero, stage layout and teacher notes unchanged and intact.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

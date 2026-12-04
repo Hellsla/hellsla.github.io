@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3d971b9fce4cf04d
+CONTENT-HASH: b591eb442ab0a8ed
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json feedback (ΔT task) — "= 20 K" after a chain in °C is correct (a difference), but the answer option reads "20 °C"; the unit change K vs °C may puzzle a reader. Consider a short remark or keep as is.
+- [Minor] none of substance; the merged equations read as one formula with the sign in maths font.
 
 ## Checked
-- delta: the contact sheet, fig-4 (kelvin scale) at 390 px, theory-1280-3 (kelvin figure, Pysähdy ja mieti, closed misconception/summary), intro-1280 (hero, learn box) for fi-easy; the other changed pictures (system, micro-model, scene) seen in the contact sheet only; the misconception sentence read from the diff (3d971b9fce4cf04d93/283 \approx 1{,}035$ now maths, decimal comma correct).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- contact-2 (theory, example, exercises at 390 px), fig-row-1280, fig-4-390. Capture #19 shows 0 K = −273,15 °C set as one formula.
+- Delta is only a merge of "$a$ = $b$" into "$a = b$"; words and numbers unchanged. Formulas stay on one line, spacing around "=" is correct and no overflow seen.

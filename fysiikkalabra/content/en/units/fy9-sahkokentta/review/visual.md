@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2c8e64e6c3a1c418
-
-Checked: Tehtävät cards (task 1, hints closed and open) at 390 and 1280 px, fi, fi-easy and en; no horizontal overflow, no clipped formulas in ol.parts; open hint boxes readable, formulas (fractions, units, \cdot) typeset cleanly; language and typography of the new texts read through.
+CONTENT-HASH: a1fd41a65849ff03
 
 ## Blocking
-None.
 
 ## Polish
-1. All parts, 390 px: the three closed hints stack on three rows (the labels do not fit one row at that width); at 1280 px two fit on the first row and the third wraps. Harmless; optional: shorten the labels on narrow screens. (Shared: templates/site.css ol.parts>li>.hints.)
+- [Minor] Recognition chart (selita 1280/390) — the small formula chips and figure labels are small on a phone — acceptable as a chart; no action.
+
+## Checked
+- Efficient full review, the change being only merged equations. Opened contact-1, selita-1280-2 (recognition chart, figures, spark paragraph), selita-390-6 (formula list and capacitor text), sovella-1280-5 and -8 (hints, Given/Formula/Substitution blocks).
+- Merged equations ($d = 8.0\,\text{mm}$, $s = 0.80 - 0.20 = 0.60$, $\eta = 0.90$) read as one formula: sign in maths font, no break inside, wraps only between formulas.
+- Figures legible; colours consistent (force red, velocity blue, energy orange); labels LaTeX; aligned blocks have equals signs in one column; no clipping or overflow seen. Graph figures of s3 not opened separately; not affected by the change.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
