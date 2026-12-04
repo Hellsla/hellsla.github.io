@@ -655,3 +655,14 @@ Opettaja huomasi vihkossa (FY3 s. 30, fy3-3 tiivistelmä), että "Absoluuttinen 
 
 Opettajan vastaus sanatarkasti: "Kyllä".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 209, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 05.4x (Suomen aikaa), koordinaattorin chat
+
+Opettaja kysyi: "Pitäisikö pysähdy pohtimaan vastaus olla väärinpäin ettei sitä ole niin helppo heti lukea?" Koordinaattori antoi vaihtoehdot vihkoille (#1074): a) vastaus ylösalaisin samaan kohtaan, b) vastaukset luvun loppuun omaksi osiokseen (uusi otsikko), c) ennallaan; suositus a.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 210 | #1074 (vihkot) | "Pysähdy ja mieti" -laatikoiden vastaukset kaikissa vihkoissa | Vastaus käännetään tulosteessa 180° (ylösalaisin) samaan kohtaan; teksti ei muutu; vain vihkot (print_book.py), ei sivustoa. |
+
+Opettajan vastaus sanatarkasti: "a".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 210, docs/hyvaksynnat.md`.
