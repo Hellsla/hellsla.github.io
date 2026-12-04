@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 63bbcdac556a018a
+CONTENT-HASH: a7223b85e5df2a79
 
 ## Blocking
 None.
@@ -13,9 +13,6 @@ Carried from round 5, none Blocking:
 - The recognition chart is very tall (viewBox 380 x 1868); the visual reviewer owns the phone check.
 
 ## Checked
-- Round 6, full mode, hash matches the packet. Only change since the round 5 PASS (c183fe06e): git diff c183fe06e..HEAD in en touches inquiry.json, sovella/tasks.json and sovella/solutions.md, layout only.
-- s9 model answer and criterion detail: T^2 = 4.04 s^2/m * 1.50 m - 0.003 s^2 = 6.06 s^2, T = 2.5 s; same numbers, signs and units; the criterion detail keeps the "approx" form without the -0.003 term as before. Now an aligned block, then "so T ...".
-- s10 model answer: 15.0 m/s - 2.99 m/s^2 * 6 s = -2.9 m/s; unchanged. s10 criterion detail: s = 15.0*2.0 + 1/2*15.0*5.0 = 30.0 + 37.5 = 67.5 m; unchanged.
-- Työ pinta-alasta, Reasonableness: 1/2 * 75 N/m * (0.120 m)^2 - 1/2 * 75 N/m * (0.040 m)^2 = 37.5 * 0.0128 = 0.48 J; the factor is distributed over the bracket, value and unit unchanged and equal to the area result 0.48 J. Rest of the solution unchanged.
-- Kirjoita koevastaus model: s = 1/2 a t^2 = 1/2 * 2.0 m/s^2 * (6.0 s)^2 = 36 m; unchanged, now three aligned rows (the closing full stop after the display is gone, harmless).
-- No wording, criteria, task demands or numbers changed; the round 5 judgement of s1 to s10 (authentic contexts, rising demand, shared criteria, real common mistakes, seven-step solutions, 90-minute workload) stands. practice.py check is OK.
+- Round 7, full mode, hash a7223b85e5df2a79 matches the packet (units.py hash). git diff HEAD -- content/en/units/fy9-mittaaminen touches only unit.md, one line.
+- Change since the round 6 PASS (63bbcdac556a018a): tangent example, Substitution, the unit is now \dfrac{\text{m}}{\text{s}} (stacked, as in the Finnish source) instead of \text{m/s}. Value 1.0, numbers, signs and the Answer line (v approx 1.0 m/s, two significant figures) unchanged; 2.00 m / 2.0 s = 1.0 m/s still correct. No effect on wording, criteria, task demands or the Sovella task set.
+- Nothing else changed: tasks.json, solutions.md, inquiry.json, teacher.md and unit.json have no diff. The round 6 judgement of s1 to s10 stands. practice.py check is OK.

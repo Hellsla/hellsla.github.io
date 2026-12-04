@@ -627,7 +627,7 @@ The bottom row is the calculated column: $s\ (\text{m}) = s\ (\text{cm}) \cdot 0
 
 **Reading the graph:** The tangent passes through the points $(1.0\,\text{s};\ 0.00\,\text{m})$ and $(3.0\,\text{s};\ 2.00\,\text{m})$.
 
-**Substitution:** $v = \dfrac{2.00\,\text{m} - 0.00\,\text{m}}{3.0\,\text{s} - 1.0\,\text{s}} = 1.0\,\text{m/s}$
+**Substitution:** $v = \dfrac{2.00\,\text{m} - 0.00\,\text{m}}{3.0\,\text{s} - 1.0\,\text{s}} = 1.0\,\dfrac{\text{m}}{\text{s}}$
 
 **Answer:** $v \approx 1.0\,\text{m/s}$, two significant figures, because the tangent is read from a graph.
 

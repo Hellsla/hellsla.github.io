@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 63bbcdac556a018a
+CONTENT-HASH: a7223b85e5df2a79
 
 ## Blocking
 (none)
@@ -10,10 +10,10 @@ CONTENT-HASH: 63bbcdac556a018a
 - [Minor] fig s8-kuvaaja, linearisointi, anatomia, s3-sovitus — unchanged since round 5 (circled read point beside a data point; small type at 390 px; tight legend/label).
 
 ## Checked
-- Rendered the built page (preview/en) at 390 px with every box and solution open: tasks Work from an area (hints, solution, Reasonableness), Write an exam answer (model answer, criteria, self-assessment rows), s9 (c model answer and criteria) and s10 (b criteria, c model answer). Captures #31-#34 of review/shots read at full size too.
-- Aligned rows read well: = and ≈ in one column, continuation rows with + or − under the column, nothing clipped; measured every formula in the four cards against the card edge: none past it, page scrollWidth 390.
-- Content check against git diff of the re-cut: no number, sign or unit changed. Work from an area: 1/2·75 N/m·(0.120 m)^2 − 1/2·75 N/m·(0.040 m)^2 = 0.48 J, same value as the substitution (the unit is now N/m, same meaning). Exam answer check s = 1/2 at^2 = 36 m, s9 T^2 = 6.06 s^2, s10 s = 67.5 m and v ≈ −2.9 m/s: identical to the previous values.
-- Not re-opened: all other captures, as nothing else changed since the round 5 PASS.
+- Round 7, delta. `git diff HEAD -- content/en/units/fy9-mittaaminen` touches unit.md (one line) and review/pedagogy.md (report only). The unit line: Taitopolku tangent example, Substitution, unit `\text{m/s}` is now `\dfrac{\text{m}}{\text{s}}`. Value, numbers and the Answer line unchanged. Shots stamp matches hash a7223b85e5df2a79.
+- Opened capture stage-selita-1280-6 (1280 px): Substitution row is one line, `v = (2.00 m - 0.00 m)/(3.0 s - 1.0 s) = 1.0 m/s` with the unit stacked at the same size as the main fraction; baseline and = aligned, nothing clipped, reads well and matches the Finnish source.
+- Opened capture stage-selita-390-7 (390 px): the label "Substitution:" is on its own line and the chain wraps below it, as the layout rules do for long chains; the stacked unit sits right after 1.0, aligned with the fraction bar, inside the card, no horizontal overflow. The Answer line still gives `1.0 m/s` inline: consistent.
+- Not re-opened: all other captures, since nothing else changed since the round 6 PASS (63bbcdac556a018a).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 (English judged) · accessibility 4
