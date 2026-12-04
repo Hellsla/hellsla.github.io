@@ -1,6 +1,6 @@
 # Vihkot satulanidontaan: osiin jaettu suunnitelma (työjono 16b, vaihe 1)
 
-Opettajan toimeksianto 2026-12-04: koulun monitoimitulostin ei taittanut eikä nitonut 21–56 arkin vihkoa. Jokainen kurssi (FY1–FY8, fi ja en) jaetaan osiin, joissa on enintään N A4-arkkia (4 × N A5-sivua), sivumäärä on neljällä jaollinen ja jako on lukujen rajoilla, mieluiten moduulien rajoilla. **N ei ole vielä varmistettu laitteella**; oletus on 16 = 64 A5-sivua (opettaja 2026-12-04: "Ota se 64"), ja N tulee yhdeksi vakioksi ja komentorivin valitsimeksi (`--max-sheets`).
+Opettajan toimeksianto 2026-12-04: koulun monitoimitulostin ei taittanut eikä nitonut 21–56 arkin vihkoa. Jokainen kurssi (FY1–FY8, fi ja en) jaetaan osiin, joissa on enintään N A4-arkkia (4 × N A5-sivua), sivumäärä on neljällä jaollinen ja jako on lukujen rajoilla, mieluiten moduulien rajoilla. **N ei ole vielä varmistettu laitteella**; oletus on 15 = 60 A5-sivua (opettaja 2026-12-04: "Vaihda 60"), ja N tulee yhdeksi vakioksi ja komentorivin valitsimeksi (`--max-sheets`).
 
 Tämä on vaihe 1: ei vielä koodia. Toteutus alkaa, kun #1082 on mainissa ja uudet tekstit on kirjattu (B).
 
@@ -114,7 +114,7 @@ Yhteenveto:
 - N = 15: 29 osaa kieltä kohti, arkkeja yhteensä fi 358; moduulin halkaisevat: FY4, FY5, FY8.
 - N = 16: 27 osaa kieltä kohti, arkkeja yhteensä fi 355; moduulin halkaisevat: FY3, FY4, FY5, FY8.
 - N = 20: 23 osaa kieltä kohti, arkkeja yhteensä fi 349; moduulin halkaisevat: FY3, FY4, FY5, FY6, FY7, FY8.
-- Oletus N = 16 (64 A5-sivua): opettaja 2026-12-04 "Ota se 64" (tulostin on nitonut 64-sivuisen vihkon A3-arkeille; netin tieto oli 60 sivua = N = 15). 2 arkin A4-R-testi onnistui; 16 ja 20 arkin A4-R-testit ovat vielä auki. N vaihtuu yhdellä vakiolla (N = 15 on varavaihtoehto).
+- Oletus N = 15 (60 A5-sivua): opettaja 2026-12-04 "Vaihda 60"; viimeistelijän tiedoissa "saddle-stitched booklets of up to 60 pages" (kuvakaappaus). Aiempi tieto 64-sivuisesta A3-nidonnasta (N = 16) ja 16/20 arkin A4-R-testit ovat auki; N vaihtuu yhdellä vakiolla.
 
 ## 3. Mitä jokaisesta osasta syntyy
 
@@ -156,4 +156,4 @@ Kohtien 1 ja 3 muoto "osa 2/4" on opettajan oma esimerkki. Kohdat 6–9 ovat var
 ## 7. Aikataulu ja riippuvuudet
 
 - Vaihe 1 (nyt): tämä suunnitelma, taulukko ja kuvat; opettajan hyväksyntä ja B-kirjaus teksteille 1–9.
-- Vaihe 2: kun #1082 (kansi) on mainissa: yhdistä main haaraan, toteuta `print_book.py` (osat, asemointi, `--max-sheets`, oletus 16), `booklets.py` ja `booklets.json` (osat) sekä Vihkot-sivu, tee kaikki vihkot, lisää testi.
+- Vaihe 2: kun #1082 (kansi) on mainissa: yhdistä main haaraan, toteuta `print_book.py` (osat, asemointi, `--max-sheets`, oletus 15), `booklets.py` ja `booklets.json` (osat) sekä Vihkot-sivu, tee kaikki vihkot, lisää testi.
