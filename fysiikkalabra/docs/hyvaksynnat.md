@@ -644,3 +644,14 @@ Koordinaattori kysyi chatissa: "#1072: hyväksytkö lämpöyksikön tilannekuvat
 
 Opettajan vastaus sanatarkasti: "Hyväksyn".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 207–208, docs/hyvaksynnat.md`. en- ja fi-easy-versiot A1:n mukaan.
+
+### B 2026-12-04 klo 05.3x (Suomen aikaa), koordinaattorin chat
+
+Opettaja huomasi vihkossa (FY3 s. 30, fy3-3 tiivistelmä), että "Absoluuttinen nollapiste on 0 K = −273,15 °C" katkeaa kahdelle riville. Koordinaattori kertoi syyn (lähteessä kaksi erillistä kaavaa ja niiden välissä tekstin "=": `$0\,\text{K}$ = $-273{,}15\,{}^\circ\text{C}$`; sama 39 kohdassa, 13 luvussa: fy1-1, fy1-2, fy1-8, fy3-3, fy3-4, fy4-8, fy5-16, FY5 sovella, fy6-6, fy6-7, fy6-16, fy9-sahkokentta, fy9-liike) ja ehdotti: "yksi pieni korjaus-PR, jossa nämä kohdat yhdistetään yhdeksi kaavaksi. Sanat ja luvut eivät muutu, vain kaavan merkintätapa. Lisäksi lisätään tarkistus, joka estää saman kirjoitustavan jatkossa. … Teenkö näin?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 209 | (tuleva PR) | Muotoa `$a$ = $b$` olevat kohdat kaikissa kursseissa ja kielissä | Yhdistetään yhdeksi kaavaksi `$a = b$` (sanat ja luvut ennallaan); uusi tarkistus estää kirjoitustavan; katselmointi vain ulkoasu. |
+
+Opettajan vastaus sanatarkasti: "Kyllä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 209, docs/hyvaksynnat.md`.
