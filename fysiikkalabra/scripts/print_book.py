@@ -157,7 +157,7 @@ def render_chapter(page, f, url, label):
 FONTS = SITE / "vendor/fonts"
 BRAND = SITE / "brand"
 SITE_HOME = "https://ruukkilab.fi/"
-# the covers in the site's colours, kept light for a school printer (teacher 2026-11-07): cream paper with the
+# the covers in the site's colours, kept light for a school printer (teacher 2026-11-07): white paper (teacher 2026-12-04: no cream, the printer's unprinted edge must not show) with the
 # Ruukkilabra wordmark (its subtitle is part of the logo), the course in forest green over a thin green and copper
 # rule, the school's logo in black; the back cover has the site's address with a QR code. Covers have no margins.
 FRONT_CSS = """
@@ -165,7 +165,7 @@ FRONT_CSS = """
 @font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;src:url(%(jakarta)s) format("woff2")}
 @page{size:A5;margin:16mm 15mm}@page cover{margin:0}
 html,body{margin:0}body{font-family:"Plus Jakarta Sans",Arial,sans-serif;color:#14171e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.cover{page:cover;box-sizing:border-box;width:148mm;height:209.5mm;display:flex;flex-direction:column;background:#f7f3ec;
+.cover{page:cover;box-sizing:border-box;width:148mm;height:209.5mm;display:flex;flex-direction:column;background:#fff;
   padding:22mm 16mm 16mm;overflow:hidden}
 .logo{display:block;width:92mm;height:auto}
 .rule{height:1.6mm;margin:30mm 0 9mm;background:linear-gradient(to right,#1a4b2e 0 72%%,#d76a10 72%% 100%%);width:40mm}
