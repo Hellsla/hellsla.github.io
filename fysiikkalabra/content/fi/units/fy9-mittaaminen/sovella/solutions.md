@@ -843,7 +843,7 @@ $$, siis sama väli kuin $15{,}0 \pm 0{,}6\,\text{cm}$. Tulos on kuitenkin ekstr
 
 **Mallivastaus:** Pisteet asettuvat hyvin suoralle, joten malli $s \propto t^2$ sopii aineistoon likimain. Pisteet ovat kuitenkin hieman koveria, mikä johtuu kuulan alkunopeudesta (c-kohta).
 
-Suora ei ole pakotettu origon kautta. Sen vakiotermi on noin $0{,}01\,\text{m}$ eli suunnilleen matkan lukemisen epävarmuuden $0{,}01\,\text{m}$ suuruinen. Se on pieni, ja koska suoraa ei ole pakotettu origon kautta, se ei vaikuta kulmakertoimeen.
+Suora ei ole pakotettu origon kautta. Sen vakiotermi on noin $0{,}01\,\text{m}$. Mikään origon kautta kulkeva suora ei sovi pisteisiin $\pm 0{,}01\,\text{m}$:n sisällä, joten $s$ ei ole tarkasti verrannollinen suureeseen $t^2$. Syy on alkunopeus (c-kohta).
 
 Suoran ja pisteiden pystyerot ovat enintään noin $0{,}008\,\text{m}$, alle lukemisen epävarmuuden. Kuvaajan suora on $s \approx 5{,}18\,\text{m/s}^2 \cdot t^2 + 0{,}01\,\text{m}$.
 
@@ -885,7 +885,7 @@ $$
 10{,}35\,\text{m/s}^2 - 9{,}81\,\text{m/s}^2 &= 0{,}54\,\text{m/s}^2 \\
 \dfrac{0{,}54\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} &\approx 5{,}5\,\%
 \end{aligned}
-$$ eli $0{,}54 : 0{,}147 \approx 3{,}7$-kertainen epävarmuuteen verrattuna. Arvo $9{,}81\,\text{m/s}^2$ on epävarmuusvälin $10{,}19\ldots 10{,}48\,\text{m/s}^2$ ulkopuolella, joten ero ei selity satunnaisella lukemisvirheellä. Mittauksessa on todennäköisesti systemaattinen virhe.
+$$ eli $0{,}54 : 0{,}15 \approx 3{,}6$-kertainen epävarmuuteen verrattuna. Arvo $9{,}81\,\text{m/s}^2$ on epävarmuusvälin $10{,}20\ldots 10{,}50\,\text{m/s}^2$ ulkopuolella, joten ero ei selity satunnaisella lukemisvirheellä. Mittauksessa on todennäköisesti systemaattinen virhe.
 
 *Ilmanvastus.* Ilmanvastus vastustaa kuulan liikettä, joten se pienentäisi mitattua kiihtyvyyttä. Mitattu arvo on kuitenkin liian suuri, joten ilmanvastus ei selitä eroa.
 
@@ -906,11 +906,11 @@ $$ eli noin $2{,}7\,\%$ pidempi kuin oletettu. Kuvataajuus olisi silloin nimelli
 - a-kohdassa piirretään $(t,s)$-kuvaaja ja sovitetaan siihen suora, vaikka pisteet muodostavat käyrän, tai pisteet yhdistetään murtoviivaksi.
 - b-kohdassa kulmakerroin otetaan suoraan $g$:ksi ($5{,}18\,\text{m/s}^2$) eikä kerrota kahdella, tai kulmakerroin luetaan vierekkäisistä pisteistä.
 - b-kohdassa epävarmuus unohtuu, tai tulos annetaan liian monella numerolla, esimerkiksi $10{,}354\,\text{m/s}^2$.
-- c-kohdassa selitetään liian suuri tulos ilmanvastuksella, vaikka se pienentäisi tulosta, tai ero todetaan "mittausvirheeksi" arvioimatta sen suuruutta epävarmuuteen nähden.
+- c-kohdassa selitetään liian suuri tulos ilmanvastuksella, vaikka se pienentäisi tulosta, tai ero todetaan ”mittausvirheeksi” arvioimatta sen suuruutta epävarmuuteen nähden.
 
 ### Hyväksytään myös
 - a-kohdassa kuvaaja $(t^2,\,s)$ voidaan piirtää myös niin, että $s$ on vaaka-akselilla; kulmakerroin on silloin $\tfrac{2}{g}$.
-- b-kohdassa laskimen sovitus antaa $g = 10{,}35\,\text{m/s}^2$; arvot $10{,}2$–$10{,}5\,\text{m/s}^2$ ja epävarmuus $0{,}1$–$0{,}2\,\text{m/s}^2$ hyväksytään.
+- b-kohdassa laskimen sovitus antaa $g = 10{,}35\,\text{m/s}^2$; arvot $10{,}2$–$10{,}5\,\text{m/s}^2$ ja epävarmuus $0{,}1$–$0{,}2\,\text{m/s}^2$ hyväksytään. Myös perusteltu toisen asteen sovitus $s(t)$-aineistoon ($g \approx 9{,}77\,\text{m/s}^2$) hyväksytään.
 
 ## fy9-mittaaminen-s9
 

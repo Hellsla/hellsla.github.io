@@ -1111,7 +1111,7 @@
               "detail": "Pisteisiin on sovitettu yksi suora. Suoraa ei ole pakotettu origon kautta, eikä pisteitä ole yhdistetty murtoviivaksi."
             },
             {
-              "text": "Suoran vakiotermi on noin $0{,}01\\,\\text{m}$, suunnilleen yhtä suuri kuin lukemisen epävarmuus. Se on pieni. Kaikki suorat, jotka kulkevat pisteiden $\\pm 0{,}01\\,\\text{m}$:n välien kautta, leikkaavat $s$-akselin välillä $+0{,}003\\ldots{+}0{,}012\\,\\text{m}$. Mikään origon kautta kulkeva suora ei sovi. Suoraa ei ole pakotettu origon kautta, joten vakiotermi ei vaikuta kulmakertoimeen.",
+              "text": "Suoran vakiotermi on noin $+0{,}01\\,\\text{m}$. Kaikki suorat, jotka kulkevat pisteiden $\\pm 0{,}01\\,\\text{m}$:n välien kautta, leikkaavat $s$-akselin välillä $+0{,}003\\ldots{+}0{,}012\\,\\text{m}$. Mikään origon kautta kulkeva suora ei sovi $\\pm 0{,}01\\,\\text{m}$:n sisällä. Siis $s$ ei ole tarkasti verrannollinen suureeseen $t^2$ (syy: c-kohta).",
               "tag": "graph",
               "points": 1
             }
@@ -1174,7 +1174,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Ero on $0{,}54\\,\\text{m/s}^2$ eli noin $5{,}5\\,\\%$. Se on yli kolme kertaa epävarmuus. Arvo $9{,}81\\,\\text{m/s}^2$ on epävarmuusvälin $10{,}19\\ldots 10{,}48\\,\\text{m/s}^2$ ulkopuolella. Satunnainen lukemisvirhe ei siis selitä eroa, vaan syy on todennäköisesti systemaattinen virhe eli virhe, joka vaikuttaa joka kerta samaan suuntaan."
+              "detail": "Ero on $0{,}54\\,\\text{m/s}^2$ eli noin $5{,}5\\,\\%$. Se on yli kolme kertaa epävarmuus. Arvo $9{,}81\\,\\text{m/s}^2$ on epävarmuusvälin $10{,}20\\ldots 10{,}50\\,\\text{m/s}^2$ ulkopuolella. Satunnainen lukemisvirhe ei siis selitä eroa, vaan syy on todennäköisesti systemaattinen virhe eli virhe, joka vaikuttaa joka kerta samaan suuntaan."
             },
             {
               "text": "Ilmanvastus pienentäisi mitattua kiihtyvyyttä eikä suurentaisi sitä. Se ei siis selitä liian suurta tulosta.",

@@ -843,7 +843,7 @@ $$, the same range as $15.0 \pm 0.6\,\text{cm}$. The result is, however, an extr
 
 **Model answer:** The points lie well on a straight line, so the model $s \propto t^2$ fits the data approximately. The points are, however, slightly concave, which is due to the initial speed of the ball (part c).
 
-The line is not forced through the origin. Its constant term is about $0.01\,\text{m}$, roughly the size of the reading uncertainty of the distance, $0.01\,\text{m}$. It is small, and because the line is not forced through the origin, it does not affect the slope.
+The line is not forced through the origin. Its constant term is about $0.01\,\text{m}$, and no line through the origin fits the points within $\pm 0.01\,\text{m}$, so $s$ is not exactly proportional to $t^2$. The cause is the initial speed (part c).
 
 The vertical differences between the line and the points are at most about $0.008\,\text{m}$, less than the reading uncertainty. The line of the graph is $s \approx 5.18\,\text{m/s}^2 \cdot t^2 + 0.01\,\text{m}$.
 
@@ -885,7 +885,7 @@ $$
 10.35\,\text{m/s}^2 - 9.81\,\text{m/s}^2 &= 0.54\,\text{m/s}^2 \\
 \dfrac{0.54\,\text{m/s}^2}{9.81\,\text{m/s}^2} &\approx 5.5\,\%
 \end{aligned}
-$$ that is $0.54 : 0.147 \approx 3.7$ times the uncertainty. The value $9.81\,\text{m/s}^2$ is outside the uncertainty range $10.19\ldots 10.48\,\text{m/s}^2$, so the difference is not explained by random reading error. The measurement probably has a systematic error.
+$$ that is $0.54 : 0.15 \approx 3.6$ times the uncertainty. The value $9.81\,\text{m/s}^2$ is outside the uncertainty range $10.20\ldots 10.50\,\text{m/s}^2$, so the difference is not explained by random reading error. The measurement probably has a systematic error.
 
 *Air resistance.* Air resistance opposes the motion of the ball, so it would decrease the measured acceleration. The measured value is, however, too large, so air resistance does not explain the difference.
 
@@ -910,7 +910,7 @@ $$ that is, about $2.7\,\%$ longer than assumed. The frame rate would then be lo
 
 ### Hyväksytään myös
 - In part a the $(t^2,\,s)$ graph can also be drawn with $s$ on the horizontal axis; the slope is then $\tfrac{2}{g}$.
-- In part b a calculator fit gives $g = 10.35\,\text{m/s}^2$; values $10.2$–$10.5\,\text{m/s}^2$ and an uncertainty $0.1$–$0.2\,\text{m/s}^2$ are accepted.
+- In part b a calculator fit gives $g = 10.35\,\text{m/s}^2$; values $10.2$–$10.5\,\text{m/s}^2$ and an uncertainty $0.1$–$0.2\,\text{m/s}^2$ are accepted. A justified quadratic fit to the $s(t)$ data ($g \approx 9.77\,\text{m/s}^2$) is also accepted.
 
 ## fy9-mittaaminen-s9
 

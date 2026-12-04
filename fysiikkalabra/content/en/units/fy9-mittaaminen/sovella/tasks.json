@@ -1111,7 +1111,7 @@
               "detail": "One straight line through the points; the line is not forced through the origin and the points are not joined with a broken line."
             },
             {
-              "text": "The constant term of the line is about $0.01\\,\\text{m}$, the size of the reading uncertainty. It is small: every line through the $\\pm 0.01\\,\\text{m}$ ranges of the points crosses the $s$ axis between $+0.003\\ldots{+}0.012\\,\\text{m}$, and no line through the origin fits. Because the line is not forced through the origin, the constant term does not affect the slope.",
+              "text": "The constant term of the line is about $+0.01\\,\\text{m}$. Every line through the $\\pm 0.01\\,\\text{m}$ ranges of the points crosses the $s$ axis between $+0.003\\ldots{+}0.012\\,\\text{m}$, and no line through the origin fits within $\\pm 0.01\\,\\text{m}$. So $s$ is not exactly proportional to $t^2$ (cause: part c).",
               "tag": "graph",
               "points": 1
             }
@@ -1174,7 +1174,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The difference is $0.54\\,\\text{m/s}^2$, about $5.5\\,\\%$ and more than three times the uncertainty; the value $9.81\\,\\text{m/s}^2$ is outside the uncertainty range $10.19\\ldots 10.48\\,\\text{m/s}^2$, so the difference is not explained by random reading error but points to a systematic error."
+              "detail": "The difference is $0.54\\,\\text{m/s}^2$, about $5.5\\,\\%$ and more than three times the uncertainty; the value $9.81\\,\\text{m/s}^2$ is outside the uncertainty range $10.20\\ldots 10.50\\,\\text{m/s}^2$, so the difference is not explained by random reading error but points to a systematic error."
             },
             {
               "text": "Air resistance would decrease the measured acceleration, not increase it, so it does not explain a result that is too large.",

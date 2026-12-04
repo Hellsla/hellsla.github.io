@@ -1111,7 +1111,7 @@
        "detail": "Yksi suora pisteiden lomaan; suoraa ei ole pakotettu origon kautta eikä pisteitä ole yhdistetty murtoviivaksi."
       },
       {
-       "text": "Suoran vakiotermi on noin $0{,}01\\,\\text{m}$ eli lukemisen epävarmuuden suuruinen. Se on pieni: kaikki pisteiden $\\pm 0{,}01\\,\\text{m}$:n välien kautta kulkevat suorat leikkaavat $s$-akselin välillä $+0{,}003\\ldots{+}0{,}012\\,\\text{m}$, eikä mikään origon kautta kulkeva suora sovi. Koska suoraa ei ole pakotettu origon kautta, vakiotermi ei vaikuta kulmakertoimeen.",
+       "text": "Suoran vakiotermi on noin $+0{,}01\\,\\text{m}$. Kaikki pisteiden $\\pm 0{,}01\\,\\text{m}$:n välien kautta kulkevat suorat leikkaavat $s$-akselin välillä $+0{,}003\\ldots{+}0{,}012\\,\\text{m}$, eikä mikään origon kautta kulkeva suora sovi $\\pm 0{,}01\\,\\text{m}$:n sisällä. Siis $s$ ei ole tarkasti verrannollinen suureeseen $t^2$ (syy: c-kohta).",
        "tag": "graph",
        "points": 1
       }
@@ -1174,7 +1174,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Ero on $0{,}54\\,\\text{m/s}^2$ eli noin $5{,}5\\,\\%$ ja yli kolme kertaa epävarmuus; arvo $9{,}81\\,\\text{m/s}^2$ on epävarmuusvälin $10{,}19\\ldots 10{,}48\\,\\text{m/s}^2$ ulkopuolella, joten ero ei selity satunnaisella lukemisvirheellä vaan viittaa systemaattiseen virheeseen."
+       "detail": "Ero on $0{,}54\\,\\text{m/s}^2$ eli noin $5{,}5\\,\\%$ ja yli kolme kertaa epävarmuus; arvo $9{,}81\\,\\text{m/s}^2$ on epävarmuusvälin $10{,}20\\ldots 10{,}50\\,\\text{m/s}^2$ ulkopuolella, joten ero ei selity satunnaisella lukemisvirheellä vaan viittaa systemaattiseen virheeseen."
       },
       {
        "text": "Ilmanvastus pienentäisi mitattua kiihtyvyyttä, ei suurentaisi sitä, joten se ei selitä liian suurta tulosta.",
