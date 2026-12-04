@@ -203,13 +203,17 @@ JS = """() => {
       if (!((window.__figimg || {})[im.getAttribute('href')] > 0)) out.push({at: W(s), what: 'svg-image', over: 0, text: 'the picture did not load: ' + im.getAttribute('href')});
       else if (b.left < r.left - 3 || b.right > r.right + 3 || b.width < r.width * 0.3) out.push({at: W(s), what: 'svg-image', over: Math.round(Math.max(r.left - b.left, b.right - r.right)), text: 'the picture is not in its figure: ' + im.getAttribute('href')});
     }
-    const T = [...s.querySelectorAll('text'), ...s.querySelectorAll('foreignObject')].map((t) => ({t: t.textContent.trim().slice(0, 40), b: (t.querySelector('.katex, div') || t).getBoundingClientRect()})).filter((x) => x.t);
+    const T = [...s.querySelectorAll('text'), ...s.querySelectorAll('foreignObject')].map((t) => ({t: t.textContent.trim().slice(0, 40), b: (t.querySelector('.katex, div') || t).getBoundingClientRect(), k: t.querySelector('.katex')?.getBoundingClientRect()})).filter((x) => x.t);
     // the 1 px allowance in the page's own scale (K), like the overlap below; an enlarged drawing is also placed on whole
     // pixels again, which moved a label 0.09 px past K (FY4-sovella, 0.92 px at 1280 px, 1.27 px at 1920 px), so the
     // enlarged page gets a quarter pixel for that. Under 1600 px the allowance is 1 px as before.
     const E = K > 1 ? K + 0.25 : 1;
-    for (const x of T) if (x.b.left < r.left - E || x.b.right > r.right + E || x.b.top < r.top - E || x.b.bottom > r.bottom + E)
-      out.push({at: W(s), what: 'svg-text', over: Math.round(Math.max(r.left - x.b.left, x.b.right - r.right, r.top - x.b.top, x.b.bottom - r.bottom)), text: `"${x.t}" leaves the figure`});
+    // a figure drawn on a picture file has no padding (site.css `article svg:has(> image)`, teacher 2026-12-04: no white edge round the
+    // picture): its label is measured by its own formula (.katex), not by the label's box, which can run past the figure's edge as empty
+    // slack (fy4-14: a left-aligned "v" in a 39 px box that ends 7 px past the picture) where the old 0.4 rem padding hid it
+    const IMG = !!s.querySelector(':scope > image');
+    for (const x of T) { const b = IMG && x.k ? x.k : x.b; if (b.left < r.left - E || b.right > r.right + E || b.top < r.top - E || b.bottom > r.bottom + E)
+      out.push({at: W(s), what: 'svg-text', over: Math.round(Math.max(r.left - b.left, b.right - r.right, r.top - b.top, b.bottom - r.bottom)), text: `"${x.t}" leaves the figure`}); }
     for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) { const a = T[i].b, b = T[j].b;
       const ox = Math.min(a.right, b.right) - Math.max(a.left, b.left), oy = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
       if (ox > K && oy > K) out.push({at: W(s), what: 'svg-text', over: Math.round(Math.min(ox, oy)), text: `"${T[i].t}" overlaps "${T[j].t}"`}); }
