@@ -2,13 +2,14 @@
 in every language, linked from the header of every page.
 
 A course is published in parts that a saddle-stitch finisher can fold and staple (scripts/booklet_parts.py). For each part
-booklets/<COURSE>-<lang>-osa<k>.pdf holds its A5 pages in reading order and booklets/<COURSE>-<lang>-osa<k>-nidonta.pdf the same
-pages imposed on A4 landscape for stapling; scripts/print_book.py writes them with --publish, and booklets/booklets.json records
-each part's chapters, pages, sheets, sizes and date. build.py copies the PDFs to site/vihkot/ and renders the page: the books of
-the page's language, for fi-easy the Finnish ones where it has none of its own.
+booklets/<COURSE>-<lang>-osa<k>.pdf holds its A5 pages in reading order (scripts/print_book.py writes them with --publish);
+booklets/booklets.json records each part's chapters, pages, sheets, size and date. build.py copies the A5 files to site/vihkot/,
+imposes each one on A4 landscape for stapling there as <COURSE>-<lang>-osa<k>-nidonta.pdf (teacher 2026-12-04, B 227: the stapling
+files are made in the build and are not stored in git) and renders the page: the books of the page's language, for fi-easy the
+Finnish ones where it has none of its own.
   python scripts/booklets.py        check that booklets.json and the PDFs agree
 """
-import json, sys, pathlib, html as _h
+import json, sys, pathlib, shutil, html as _h
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 
@@ -24,7 +25,7 @@ def esc(s): return _h.escape(str(s), quote=True)
 
 def load():
     """{"FY1-fi-osa1": {"course": "FY1", "lang": "fi", "part": 1, "parts": 2, "first": 1, "last": 4, "pages": 48, "sheets": 12,
-    "max_sheets": 15, "bytes": 1200000, "bytes_nidonta": 1100000, "date": "2026-12-04"}, ...}"""
+    "max_sheets": 15, "bytes": 1200000, "date": "2026-12-04"}, ...}"""
     return json.loads(INDEX.read_text()) if INDEX.is_file() else {}
 
 
@@ -50,18 +51,32 @@ def forget(course, lang):
     _save(idx)
 
 
-def record(course, lang, part, parts, first, last, a5, a4, pages, max_sheets, date):
-    """Called by print_book.py --publish: copies the part's two PDFs in and records it."""
+def record(course, lang, part, parts, first, last, a5, pages, max_sheets, date):
+    """Called by print_book.py --publish: copies the part's A5 file in and records it."""
     DIR.mkdir(exist_ok=True)
-    d5, d4 = DIR / name(course, lang, part), DIR / name(course, lang, part, True)
+    d5 = DIR / name(course, lang, part)
     d5.write_bytes(pathlib.Path(a5).read_bytes())
-    d4.write_bytes(pathlib.Path(a4).read_bytes())
     idx = load()
     idx[f"{course}-{lang}-osa{part}"] = {"course": course, "lang": lang, "part": part, "parts": parts, "first": first, "last": last,
                                          "pages": pages, "sheets": pages // 4, "max_sheets": max_sheets,
-                                         "bytes": d5.stat().st_size, "bytes_nidonta": d4.stat().st_size, "date": date}
+                                         "bytes": d5.stat().st_size, "date": date}
     _save(idx)
-    return d5, d4
+    return d5
+
+
+def build_site(dest, keys=None):
+    """Copies the A5 files to `dest` (site/vihkot/) and makes the stapling file of each part there (B 227: not stored in git);
+    `keys`: only these parts (the test)."""
+    from pypdf import PdfReader
+    import booklet_parts
+    dest.mkdir(parents=True, exist_ok=True)
+    for key, e in load().items():
+        if keys is not None and key not in keys:
+            continue
+        a5 = DIR / name(e["course"], e["lang"], e["part"])
+        shutil.copy2(a5, dest / a5.name)
+        with open(dest / name(e["course"], e["lang"], e["part"], True), "wb") as fh:
+            booklet_parts.impose_saddle(PdfReader(a5)).write(fh)
 
 
 def books(lang):
@@ -90,7 +105,7 @@ def body(T, lang, titles, icon):
                      f'<span class="mod-code">{esc(c)}</span> {esc(titles.get(c, c))}</h2><ul class="booklet-parts">')
             course = c
         label = T("booklets.part", course=c, k=e["part"], n=e["parts"], a=e["first"], b=e["last"])
-        meta = T("booklets.part_meta", pages=e["pages"], sheets=e["sheets"], size=size_text(e["bytes"] + e["bytes_nidonta"], lang))
+        meta = T("booklets.part_meta", pages=e["pages"], sheets=e["sheets"], size=size_text(e["bytes"], lang))
         name_a5, name_a4 = name(e["course"], e["lang"], e["part"]), name(e["course"], e["lang"], e["part"], True)
         rows += (f'<li class="booklet-part"><div class="booklet-part-text"><span class="booklet-part-name">{esc(label)}</span>'
                  f'<span class="booklet-meta">{esc(meta)}</span></div><span class="booklet-gets">'
@@ -112,15 +127,14 @@ def check():
     files = set()
     for key, e in idx.items():
         if key != f'{e["course"]}-{e["lang"]}-osa{e["part"]}': errs.append(f"{key}: key does not match course, lang and part")
-        for nid, field in ((False, "bytes"), (True, "bytes_nidonta")):
-            f = DIR / name(e["course"], e["lang"], e["part"], nid)
-            files.add(f.name)
-            if not f.is_file(): errs.append(f"{key}: {f.name} missing")
-            elif f.stat().st_size != e[field]: errs.append(f"{key}: {f.name} size {f.stat().st_size} but booklets.json says {e[field]}")
+        f = DIR / name(e["course"], e["lang"], e["part"])
+        files.add(f.name)
+        if not f.is_file(): errs.append(f"{key}: {f.name} missing")
+        elif f.stat().st_size != e["bytes"]: errs.append(f"{key}: {f.name} size {f.stat().st_size} but booklets.json says {e['bytes']}")
         if e["pages"] % 4 or e["sheets"] * 4 != e["pages"] or e["sheets"] > e["max_sheets"]:
             errs.append(f"{key}: {e['pages']} pages, {e['sheets']} sheets (limit {e['max_sheets']}) is not a stapleable booklet")
     for f in DIR.glob("*.pdf") if DIR.is_dir() else []:
-        if f.name not in files: errs.append(f"{f.name}: not in booklets.json")
+        if f.name not in files: errs.append(f"{f.name}: not in booklets.json (the stapling files are made in the build, never stored here)")
     return errs
 
 

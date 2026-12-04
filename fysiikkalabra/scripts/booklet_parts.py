@@ -86,3 +86,20 @@ def saddle_pairs(n):
         out.append((n - 1 - 2 * s, 2 * s))
         out.append((2 * s + 1, n - 2 - 2 * s))
     return out
+
+
+def impose_saddle(src):
+    """The pages of `src` (a pypdf PdfReader of a multiple of four equal pages, A5) imposed for saddle stitch on A4 landscape sheets,
+    double-sided, turned on the short edge, in the order of saddle_pairs(). Returns a pypdf PdfWriter. The build makes the stapling
+    files of the booklets with it from the A5 files in booklets/ (work queue 16b, B 227: they are not stored in git)."""
+    from pypdf import PageObject, PdfWriter, Transformation
+    pages = list(src.pages)
+    w, h = float(pages[0].mediabox.width), float(pages[0].mediabox.height)
+    out = PdfWriter()
+    for left, right in saddle_pairs(len(pages)):
+        s = PageObject.create_blank_page(width=2 * w, height=h)
+        s.merge_transformed_page(pages[left], Transformation())
+        s.merge_transformed_page(pages[right], Transformation().translate(w, 0))
+        out.add_page(s).compress_content_streams()
+    out.compress_identical_objects()
+    return out

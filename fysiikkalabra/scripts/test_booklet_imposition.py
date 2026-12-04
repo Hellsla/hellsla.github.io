@@ -68,28 +68,28 @@ try:
 except ValueError:
     pass
 
-# 3. a real PDF
+# 3. a real PDF (the build makes the stapling files with the same function)
 try:
     from pypdf import PdfReader, PdfWriter
     from reportlab.pdfgen import canvas
-    import print_book as pb
 except ImportError as e:               # a runner without the book libraries still tests the plan above
     print(f"test_booklet_imposition: PDF part skipped ({e.name} missing)")
 else:
     n = 12
     buf = io.BytesIO()
-    c = canvas.Canvas(buf, pagesize=pb.A5)
+    A5 = (148 * 72 / 25.4, 210 * 72 / 25.4)
+    c = canvas.Canvas(buf, pagesize=A5)
     for i in range(n):
         c.setFont("Helvetica", 40)
         c.drawString(100, 300, f"P{i:02d}")
         c.showPage()
     c.save()
-    sheets = pb.impose_saddle(PdfReader(io.BytesIO(buf.getvalue())))
+    sheets = bp.impose_saddle(PdfReader(io.BytesIO(buf.getvalue())))
     check(len(sheets.pages) == n // 2, "sheets in the PDF")
-    w = pb.A5[0]
+    w = A5[0]
     seen = []
     for k, pg in enumerate(sheets.pages):
-        check(abs(float(pg.mediabox.width) - 2 * w) < 1 and abs(float(pg.mediabox.height) - pb.A5[1]) < 1, "sheet is A4 landscape")
+        check(abs(float(pg.mediabox.width) - 2 * w) < 1 and abs(float(pg.mediabox.height) - A5[1]) < 1, "sheet is A4 landscape")
         found = []
         pg.extract_text(visitor_text=lambda text, cm, tm, fd, fs: found.append((cm[4] + tm[4], text.strip())) if text.strip().startswith("P") else None)
         left = [t for x, t in found if x < w]
@@ -98,6 +98,19 @@ else:
         (l, r) = bp.saddle_pairs(n)[k]
         check(left == [f"P{l:02d}"] and right == [f"P{r:02d}"], f"side {k}: {left} | {right}, expected P{l:02d} | P{r:02d}")
     check(sorted(seen) == [f"P{i:02d}" for i in range(n)], "every page exactly once in the PDF")
+
+    # the build: the A5 files are copied and every part gets its stapling file (B 227: not stored in git), half as many pages
+    import tempfile, booklets
+    with tempfile.TemporaryDirectory() as td:
+        dest = pathlib.Path(td) / "vihkot"
+        sample = sorted(booklets.load())[::9]               # a sample of the parts: the build itself does them all
+        booklets.build_site(dest, sample)
+        for e in (booklets.load()[k] for k in sample):
+            a5, a4 = dest / booklets.name(e["course"], e["lang"], e["part"]), dest / booklets.name(e["course"], e["lang"], e["part"], True)
+            check(a5.is_file() and a4.is_file(), f"{e['course']}-{e['lang']} part {e['part']}: the build lacks a file")
+            if a4.is_file():
+                check(len(PdfReader(a4).pages) == e["pages"] // 2, f"{a4.name}: {len(PdfReader(a4).pages)} sheet sides, expected {e['pages'] // 2}")
+    check(not list((bp.ROOT / "booklets").glob("*-nidonta.pdf")), "stapling files must not be stored in booklets/ (B 227)")
 
 # 4. the published index
 import json

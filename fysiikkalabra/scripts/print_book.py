@@ -262,19 +262,7 @@ def stamp(pg, number):
     return pg
 
 
-def impose_saddle(src):
-    """The pages of `src` (a multiple of four, A5) imposed for saddle stitch on A4 landscape sheets, double-sided, turned on the
-    short edge (booklet_parts.saddle_pairs): sheet s front = last-but-2s | 2s, back = 2s+1 | last-but-1-2s. Returns a PdfWriter."""
-    pages = list(src.pages)
-    w, h = float(pages[0].mediabox.width), float(pages[0].mediabox.height)
-    out = PdfWriter()
-    for left, right in bp.saddle_pairs(len(pages)):
-        s = PageObject.create_blank_page(width=2 * w, height=h)
-        s.merge_transformed_page(pages[left], Transformation())
-        s.merge_transformed_page(pages[right], Transformation().translate(w, 0))
-        out.add_page(s).compress_content_streams()
-    out.compress_identical_objects()
-    return out
+impose_saddle = bp.impose_saddle   # the build makes the stapling files of the published parts with the same function (booklets.py)
 
 
 def choose_parts(course, lang, sizes, max_sheets):
@@ -373,10 +361,10 @@ def main():
             sheets.write(fh)
         print(f"{course}-{a.lang} part {k}/{len(bounds)}: chapters {fa + 1}-{fb}, {sum(sizes[fa:fb])} chapter pages, "
               f"{n} A5 pages ({pad} blank), {n // 4} A4 sheets; {a5.name}, {a4.name}")
-        if a.publish:   # Vihkot (teacher 2026-11-07): the page lists booklets/, build.py copies it to site/vihkot/
-            booklets.record(course, a.lang, k, len(bounds), fa + 1, fb, a5, a4, n, a.max_sheets, datetime.date.today().isoformat())
+        if a.publish:   # Vihkot (teacher 2026-11-07): the page lists booklets/; build.py copies it to site/vihkot/ and imposes the stapling file there (B 227)
+            booklets.record(course, a.lang, k, len(bounds), fa + 1, fb, a5, n, a.max_sheets, datetime.date.today().isoformat())
     if a.publish:
-        print("published to booklets/; rebuild the site (python scripts/build.py)")
+        print("published the A5 files to booklets/; rebuild the site (python scripts/build.py), which makes the stapling files")
 
 
 if __name__ == "__main__":
