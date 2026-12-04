@@ -810,3 +810,14 @@ Opettaja lähetti chatissa kuvakaappauksen sivusta ruukkilab.fi/fy3-2.html (puhe
 
 Opettajan sanat sanatarkasti: "Nää valkoiset reunat on turhia kuvissa". Vastaus koordinaattorin ehdotukseen: "Ok".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 237, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 19.2x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa #1093:n (sivuston kuvien valkoiset reunat, head b9f55765bb) ennen–jälkeen-kuvat 360 px:llä (fy3-2: reppu, avauskuva, natiivi SVG), kertoi muutoksen (`article svg:has(> image)`: täyte 0, kermanvärinen tausta #f6f1e6, `overflow:hidden`; natiivit SVG:t ennallaan; `check_layout.py`:n tunnisteruudun raja 4 px) ja tekijän huomion FY14:n tummista avauskuvista, ja kysi: "A: hyväksyt kuvat" tai "B: haluat muutoksia".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 238 | #1093 (head b9f55765bb) | Sivuston kuvien valkoiset reunat, kuvat | Kuvat ja muutos hyväksytään sellaisenaan (täyte 0, tausta #f6f1e6, overflow hidden raster-kuvia sisältäville SVG-kuville). FY14:n tummat avauskuvat tarkistetaan CI:n koko ajolla; opettaja katsoo ne tarvittaessa erikseen. |
+
+Opettajan vastaus sanatarkasti: "A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 238, docs/hyvaksynnat.md`.
