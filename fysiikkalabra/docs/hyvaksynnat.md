@@ -709,3 +709,14 @@ Muut opettajan päätökset samasta keskustelusta (koordinaattorin chat 2026-12-
 | 217 | #1084 | Vihkojen jako osiin | Vihkot tehdään osina ("Part 1, Part 2"), jotta tulostin voi taittaa ja nitoa ne. Opettajan sanat: "Ok, then I need to do these booklets in a way like 'part 1, part 2'". Osan sisältö, tiedostot ja numerointi ehdotetaan erikseen (#1084 suunnitelma). |
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 215, docs/hyvaksynnat.md` (216–217 ohjaavat päätöksiä, eivät tekstikirjauksia).
+
+### B 2026-12-04 klo 13.3x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kertoi chatissa #1079:n (44.3 a, fy9-mittaaminen) tehtävän s8 viidennen katselmointikierroksen tuloksen ja kysyi: "Do you approve the 5th round and the wording above?" Teksti (vanha → uusi): a-kohdan rubriikin kriteeri 5 ja mallivastauksen vakiotermikappale: "Se on pieni … vakiotermi ei vaikuta kulmakertoimeen" → "Suoran vakiotermi on noin +0,01 m … eikä mikään origon kautta kulkeva suora sovi ±0,01 m:n sisällä. Siis s ei ole tarkasti verrannollinen suureeseen t² (syy: c-kohta)"; c-kohdan väli 10,19…10,48 → 10,20…10,50 (suhde 0,54 : 0,15 ≈ 3,6); b-kohdan "Hyväksytään myös": + "perusteltu toisen asteen sovitus s(t)-aineistoon (g ≈ 9,77 m/s²) hyväksytään"; sanamuoto "mittausvirheeksi". en ja fi-easy A1:n mukaan.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 218 | #1079 (head c183fe06) | fy9-mittaaminen s8 (a, b, c) ja katselmointikierrokset | Viides katselmointikierros ja yllä oleva s8:n teksti sellaisenaan. |
+
+Opettajan vastaus sanatarkasti: "Yes and yes".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 218, docs/hyvaksynnat.md`.
