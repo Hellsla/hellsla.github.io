@@ -1286,7 +1286,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$g \\approx 9.8\\,\\text{m/s}^2$: three significant figures is the precision of the slope, and the unit is $\\text{m/s}^2$, that is $\\tfrac{\\text{m}}{\\text{s}^2}$."
+              "detail": "$g \\approx 9.78\\,\\text{m/s}^2$: three significant figures is the precision of the slope, and the unit is $\\text{m/s}^2$, that is $\\tfrac{\\text{m}}{\\text{s}^2}$."
             }
           ]
         },
@@ -1298,7 +1298,7 @@
           "hints": [
             "What is the greatest measured length? Is $1.50\\,\\text{m}$ inside the measured range or outside it?",
             "Extend the line or substitute $L = 1.50\\,\\text{m}$ into the equation of the line and take the square root: $T = \\sqrt{T^2}$. Think about what the model assumes about the amplitude.",
-            "The model $T = 2\\pi\\sqrt{L/g}$ is derived for small angles. What happens to the period when the amplitude grows large?"
+            "The model $T = 2\\pi\\sqrt{L/g}$ is derived for small angles. What happens to the period when the amplitude grows large, and how does that change the slope and the $g$ calculated from it?"
           ],
           "criteria": [
             {
@@ -1314,7 +1314,7 @@
             {
               "key": "assumptions",
               "points": 1,
-              "detail": "The model holds for small amplitudes (below about $10^\\circ$) and a light string. At a large amplitude the period grows and the $(L,\\ T^2)$ graph is no longer a line."
+              "detail": "The model holds for small amplitudes (below about $10^\\circ$) and a light string. At a large amplitude the period grows, so the slope grows and $g$ comes out too small."
             }
           ]
         }
@@ -1324,8 +1324,8 @@
         "experiment": "fy1-3",
         "math": "fy1-4",
         "communication": "fy1-4",
-        "concept": "fy4-2",
-        "transfer": "fy4-2"
+        "concept": "fy5-9",
+        "transfer": "fy5-9"
       }
     },
     {

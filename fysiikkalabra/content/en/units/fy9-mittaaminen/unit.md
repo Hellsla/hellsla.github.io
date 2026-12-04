@@ -604,8 +604,9 @@ The bottom row is the calculated column: $s\ (\text{m}) = s\ (\text{cm}) \cdot 0
   <foreignObject x="98" y="16" width="68" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$s\ (\text{m})$</span></div></foreignObject>
   <polyline points="84,284 87,284 89.5,284 92.5,284 95,283.5 98,283.5 101,283.5 103.5,283 106.5,283 109,282.5 112,282 115,282 117.5,281.5 120.5,281 123,280.5 126,280 129,279.5 131.5,279 134.5,278.5 137,277.5 140,277 142.5,276.5 145.5,275.5 148.5,274.5 151,274 154,273 156.5,272 159.5,271 162.5,270 165,269 168,268 170.5,267 173.5,266 176.5,265 179,263.5 182,262.5 184.5,261.5 187.5,260 190.5,258.5 193,257.5 196,256 198.5,254.5 201.5,253 204.5,251.5 207,250 210,248.5 212.5,247 215.5,245 218.5,243.5 221,242 224,240 226.5,238.5 229.5,236.5 232,234.5 235,233 238,231 240.5,229 243.5,227 246,225 249,223 252,221 254.5,218.5 257.5,216.5 260,214.5 263,212 266,210 268.5,207.5 271.5,205 274,203 277,200.5 280,198 282.5,195.5 285.5,193 288,190.5 291,188 294,185.5 296.5,182.5 299.5,180 302,177.5 305,174.5 308,171.5 310.5,169 313.5,166 316,163 319,160 322,157 324.5,154 327.5,151 330,148 333,145 335.5,142 338.5,138.5 341.5,135.5 344,132.5 347,129 349.5,125.5 352.5,122.5 355.5,119 358,115.5 361,112 363.5,108.5 366.5,105 369.5,101.5 372,98 375,94 377.5,90.5 380.5,87 383.5,83 386,79.5 389,75.5 391.5,71.5 394.5,68 397.5,64 400,60 403,56 405.5,52 408.5,48 411.5,44 414,39.5 417,35.5 419.5,31.5" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
   <polyline points="185.5,284 419.5,70.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <line x1="185.5" y1="284" x2="389" y2="284" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <line x1="389" y1="284" x2="389" y2="98.5" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="287.5" cy="191" r="9" fill="none" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="185.5" y1="284" x2="389" y2="284" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="389" y1="284" x2="389" y2="98.5" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
   <circle cx="84" cy="284" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="135" cy="278" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="185.5" cy="261" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
@@ -613,16 +614,23 @@ The bottom row is the calculated column: $s\ (\text{m}) = s\ (\text{cm}) \cdot 0
   <circle cx="287.5" cy="191" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="338.5" cy="139" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="389" cy="75" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="227.5" y="252" width="120" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:27px;color:#e8590c">$\Delta t = 2.0\,\text{s}$</div></foreignObject>
-  <foreignObject x="401" y="175" width="134" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px;color:#e8590c">$\Delta s = 2.00\,\text{m}$</div></foreignObject>
-  <foreignObject x="99.5" y="38" width="176" height="65" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px">$v = \dfrac{\Delta s}{\Delta t} = 1.0\,\text{m/s}$</div></foreignObject>
+  <foreignObject x="227.5" y="252" width="120" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:27px;color:#2b8a3e">$\Delta t = 2.0\,\text{s}$</div></foreignObject>
+  <foreignObject x="401" y="175" width="134" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px;color:#2b8a3e">$\Delta s = 2.00\,\text{m}$</div></foreignObject>
+  <foreignObject x="109.5" y="61.5" width="176" height="65" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$v = \dfrac{\Delta s}{\Delta t} = 1.0\,\text{m/s}$</span></div></foreignObject>
 </svg>
 
-**Given:** the $(t, s)$ data above. **Asked:** the speed $v$ at $2.0\,\text{s}$ in $\text{m/s}$.
+**Given:** the $(t, s)$ data above.
+
+**Asked:** the speed $v$ at $2.0\,\text{s}$ in $\text{m/s}$.
+
 **Principle:** The points curve, so the speed is the slope of the tangent of the curve: $v = \tfrac{\Delta s}{\Delta t}$ on the tangent.
+
 **Reading the graph:** The tangent passes through the points $(1.0\,\text{s};\ 0.00\,\text{m})$ and $(3.0\,\text{s};\ 2.00\,\text{m})$.
+
 **Substitution:** $v = \dfrac{2.00\,\text{m} - 0.00\,\text{m}}{3.0\,\text{s} - 1.0\,\text{s}} = 1.0\,\dfrac{\text{m}}{\text{s}}$
+
 **Answer:** $v \approx 1.0\,\text{m/s}$, two significant figures, because the tangent is read from a graph.
+
 **Reasonableness:** The average speed between $1.5\,\text{s}$ and $2.5\,\text{s}$ is $\tfrac{1.56\,\text{m} - 0.56\,\text{m}}{1.0\,\text{s}} = 1.0\,\text{m/s}$, the same value.
 
 The speed grows evenly, so $v(t)$ is a line through the origin whose slope is the acceleration $0.50\,\text{m/s}^2$. The area gives the distance:
@@ -656,10 +664,11 @@ The speed grows evenly, so $v(t)$ is a line through the origin whose slope is th
   <foreignObject x="52" y="288" width="22" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:27px">$0$</div></foreignObject>
   <foreignObject x="472" y="268" width="68" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px">$t\ (\text{s})$</div></foreignObject>
   <foreignObject x="98" y="16" width="96" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$v\ (\text{m/s})$</span></div></foreignObject>
-  <polygon points="84,284 389,284 389,145" fill="#ffc078" fill-opacity="0.9"/>
+  <polygon points="84,284 389,284 389,145" fill="#b2f2bb" fill-opacity="0.9"/>
   <polyline points="84,284 419.5,131" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <foreignObject x="94" y="59" width="247" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px">$s = \tfrac{1}{2} \cdot 3.0\,\text{s} \cdot 1.5\,\text{m/s}$</div></foreignObject>
-  <foreignObject x="94" y="105.5" width="106" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px">$= 2.25\,\text{m}$</div></foreignObject>
+  <foreignObject x="109.5" y="54.5" width="247" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$s = \tfrac{1}{2} \cdot 3.0\,\text{s} \cdot 1.5\,\text{m/s}$</span></div></foreignObject>
+  <foreignObject x="109.5" y="101" width="106" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$= 2.25\,\text{m}$</span></div></foreignObject>
+  <foreignObject x="401" y="198.5" width="106" height="32" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:27px;color:#2b8a3e">$1.5\,\text{m/s}$</div></foreignObject>
 </svg>
 
 The area of the triangle is $s = \tfrac{1}{2} \cdot 3.0\,\text{s} \cdot 1.5\,\text{m/s} = 2.25\,\text{m}$, equal to the last position in the table. Differentiation and integration take you from one graph to the other and back.

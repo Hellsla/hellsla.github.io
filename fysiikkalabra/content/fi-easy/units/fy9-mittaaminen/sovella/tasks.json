@@ -1286,7 +1286,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$g \\approx 9{,}8\\,\\text{m/s}^2$: kolme merkitsevää numeroa on kulmakertoimen tarkkuus, ja yksikkö on $\\text{m/s}^2$ eli $\\tfrac{\\text{m}}{\\text{s}^2}$."
+              "detail": "$g \\approx 9{,}78\\,\\text{m/s}^2$: kolme merkitsevää numeroa on kulmakertoimen tarkkuus, ja yksikkö on $\\text{m/s}^2$ eli $\\tfrac{\\text{m}}{\\text{s}^2}$."
             }
           ]
         },
@@ -1298,7 +1298,7 @@
           "hints": [
             "Mikä on suurin mitattu pituus? Onko $1{,}50\\,\\text{m}$ mitatulla alueella vai sen ulkopuolella?",
             "Jatka suoraa tai sijoita $L = 1{,}50\\,\\text{m}$ suoran yhtälöön ja ota neliöjuuri: $T = \\sqrt{T^2}$. Mieti, mitä malli olettaa heilahduskulmasta.",
-            "Malli $T = 2\\pi\\sqrt{L/g}$ on johdettu pienille kulmille. Mitä tapahtuu jaksonajalle, kun heilahduskulma kasvaa suureksi?"
+            "Malli $T = 2\\pi\\sqrt{L/g}$ on johdettu pienille kulmille. Mitä tapahtuu jaksonajalle, kun heilahduskulma kasvaa suureksi, ja miten se muuttaa kulmakerrointa ja siitä laskettua $g$:tä?"
           ],
           "criteria": [
             {
@@ -1314,7 +1314,7 @@
             {
               "key": "assumptions",
               "points": 1,
-              "detail": "Malli pätee pienillä heilahduskulmilla (alle noin $10^\\circ$) ja kevyellä langalla. Suurella kulmalla jaksonaika kasvaa, eikä $(L,\\ T^2)$-kuvaaja ole enää suora."
+              "detail": "Malli pätee pienillä heilahduskulmilla (alle noin $10^\\circ$) ja kevyellä langalla. Suurella kulmalla jaksonaika kasvaa, joten kulmakerroin kasvaa ja $g$ saadaan liian pieneksi."
             }
           ]
         }
@@ -1324,8 +1324,8 @@
         "experiment": "fy1-3",
         "math": "fy1-4",
         "communication": "fy1-4",
-        "concept": "fy4-2",
-        "transfer": "fy4-2"
+        "concept": "fy5-9",
+        "transfer": "fy5-9"
       }
     },
     {

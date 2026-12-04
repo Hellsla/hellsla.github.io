@@ -940,7 +940,7 @@ The horizontal axis is $L\ (\text{m})$ and the vertical axis $T^2\ (\text{s}^2)$
 **Principle:** The measured range is $0.20\ldots 0.80\,\text{m}$. Outside it, extending the line is extrapolation, whose reliability depends on whether the assumptions of the model hold there.
 **Model answer:** From the equation of the line $T^2 = 4.04\,\text{s}^2/\text{m} \cdot 1.50\,\text{m} - 0.003\,\text{s}^2 \approx 6.06\,\text{s}^2$, so $T = \sqrt{6.06\,\text{s}^2} \approx 2.5\,\text{s}$.
 
-The estimate is an extrapolation: $1.50\,\text{m}$ is $\tfrac{1.50}{0.80} \approx 1.9$ times the greatest measured length, so the result is a prediction of the model. It is fairly reliable, because the extrapolation is less than double and the points lie well on a line. The model holds only for small amplitudes, below about $10^\circ$, with a light string and a small bob. At a large amplitude the period is longer than the model gives, so the $(L,\ T^2)$ graph is no longer a line.
+The estimate is an extrapolation: $1.50\,\text{m}$ is $\tfrac{1.50}{0.80} \approx 1.9$ times the greatest measured length, so the result is a prediction of the model. It is fairly reliable, because the extrapolation is less than double and the points lie well on a line. The model holds only for small amplitudes, below about $10^\circ$, with a light string and a small bob. At a large amplitude the period is longer than the model gives, so the slope grows and $g$ comes out too small.
 
 ### Yleisiä virheitä
 - In part a an $(L,\ T)$ graph is drawn and a line is fitted to it, or the length is not converted to metres.
@@ -971,7 +971,7 @@ The estimate is an extrapolation: $1.50\,\text{m}$ is $\tfrac{1.50}{0.80} \appro
 **Formula:** $s = v_0\,t_1 + \tfrac{1}{2}\,v_0\,t_2$, where $t_1 = 2.0\,\text{s}$ is the time of constant speed and $t_2 = 5.0\,\text{s}$ the braking time
 **Conversions:** The speed $v_0 = 54.0\,\text{km/h} = 15.0\,\text{m/s}$ (part a).
 **Substitution:** $s = 15.0\,\dfrac{\text{m}}{\text{s}} \cdot 2.0\,\text{s} + \dfrac{1}{2} \cdot 15.0\,\dfrac{\text{m}}{\text{s}} \cdot 5.0\,\text{s} = 30.0\,\text{m} + 37.5\,\text{m} = 67.5\,\text{m}$
-**Answer:** $s \approx 68\,\text{m}$ (more precisely $67.5\,\text{m}$), three significant figures like the speeds.
+**Answer:** $s \approx 67.5\,\text{m}$, three significant figures like the speeds.
 **Reasonableness:** The braking distance $\dfrac{v_0^2}{2|a|} = \dfrac{(15.0\,\text{m/s})^2}{2 \cdot 3.0\,\text{m/s}^2} = 37.5\,\text{m}$ agrees with the area of the triangle. The mean speed is $\tfrac{67.5\,\text{m}}{7\,\text{s}} = 9.6\,\text{m/s}$, below the initial speed $15\,\text{m/s}$, as it should be.
 
 ### c)
@@ -979,7 +979,7 @@ The estimate is an extrapolation: $1.50\,\text{m}$ is $\tfrac{1.50}{0.80} \appro
 **Principle:** A fit holds only over the interval in which its assumption is true. The model of the braking is a steady deceleration, and it describes the car only while it moves and brakes.
 **Model answer:** The rows $t = 0\ldots 2\,\text{s}$ are the reaction time: the speed is constant, $54.0\,\text{km/h}$, so the braking has not started yet. The rows $t = 7$ and $8\,\text{s}$ are the speed $0$ of a stopped car. The essential observation is that the speed changes steadily only over $2\ldots 7\,\text{s}$, so the line of the braking is fitted to the rows $t = 2\ldots 6\,\text{s}$. One line is not fitted to the whole data set.
 
-The line of the braking reaches zero at $t \approx 7.0\,\text{s}$. Extended to $8\,\text{s}$ it would give the speed $15.0\,\text{m/s} - 3.0\,\text{m/s}^2 \cdot 6\,\text{s} \approx -2.9\,\text{m/s}$, that is the car would reverse. This is an extrapolation of the model outside its range of validity: a brake stops the car but does not turn it back.
+The line of the braking reaches zero at $t \approx 7.0\,\text{s}$. Extended to $8\,\text{s}$ it would give the speed $15.0\,\text{m/s} - 2.99\,\text{m/s}^2 \cdot 6\,\text{s} \approx -2.9\,\text{m/s}$, that is the car would reverse. This is an extrapolation of the model outside its range of validity: a brake stops the car but does not turn it back.
 
 ### Yleisiä virheitä
 - In part a the speeds are not converted to $\text{m/s}$ before dividing, so the acceleration comes out in $\text{km/h}$ per second, or the sign of the acceleration is forgotten.

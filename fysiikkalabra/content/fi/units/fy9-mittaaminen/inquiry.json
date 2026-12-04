@@ -455,8 +455,12 @@
      "feedback": "Lukuarvo on oikein yksikössä $\\text{cm/s}$. Muunna matka metreiksi ennen jakamista: $750\\,\\text{cm} = 7{,}50\\,\\text{m}$."
     },
     {
-     "value": 124.3,
-     "feedback": "Jaoit yhden pisteen matkan sen ajalla. Se on keskinopeus origosta, ei nopeus hetkellä $4{,}0\\,\\text{s}$. Laske tangentin kulmakerroin $\\tfrac{\\Delta s}{\\Delta t}$ kahden pisteen erotuksista."
+      "value": 124.3,
+      "feedback": "Jaoit yhden pisteen korkeuden sen ajalla etkä muuntanut senttimetrejä metreiksi. Se ei ole myöskään nopeus hetkellä $4{,}0\\,\\text{s}$. Muunna matka metreiksi ja laske tangentin kulmakerroin $\\tfrac{\\Delta s}{\\Delta t}$ kahden pisteen erotuksista."
+    },
+    {
+      "value": 1.243,
+      "feedback": "Jaoit yhden pisteen korkeuden sen ajalla. Se on keskinopeus lähtöhetkestä vain, jos hissi lähtee korkeudelta $0\\,\\text{cm}$, eikä se ole nopeus hetkellä $4{,}0\\,\\text{s}$. Laske tangentin kulmakerroin $\\tfrac{\\Delta s}{\\Delta t}$ kahden pisteen erotuksista."
     }
    ],
    "solution": "**Annettu:** tangentin pisteet $(t_1;\\ s_1) = (2{,}0\\,\\text{s};\\ 120\\,\\text{cm})$ ja $(t_2;\\ s_2) = (7{,}0\\,\\text{s};\\ 870\\,\\text{cm})$\n\n**Kysytty:** nopeus $v$ hetkellä $t = 4{,}0\\,\\text{s}$ yksikössä $\\text{m/s}$\n\n**Periaate:** Nopeus on matkan muutosnopeus. Kun $s(t)$-kuvaaja on käyrä, nopeus hetkellä $t$ on käyrän tangentin kulmakerroin (graafinen derivointi), ja se luetaan tangentin kahdesta kaukana toisistaan olevasta pisteestä.\n\n**Kaava:** $v = \\dfrac{\\Delta s}{\\Delta t} = \\dfrac{s_2 - s_1}{t_2 - t_1}$\n\n**Muunnokset:** $s_1 = 120\\,\\text{cm} \\cdot 0{,}01\\,\\text{m/cm} = 1{,}20\\,\\text{m}$ ja $s_2 = 870 \\cdot 0{,}01\\,\\text{m} = 8{,}70\\,\\text{m}$\n\n**Sijoitus:** $v = \\dfrac{8{,}70\\,\\text{m} - 1{,}20\\,\\text{m}}{7{,}0\\,\\text{s} - 2{,}0\\,\\text{s}} = \\dfrac{7{,}50\\,\\text{m}}{5{,}0\\,\\text{s}} = 1{,}5\\,\\dfrac{\\text{m}}{\\text{s}}$\n\n**Vastaus:** $v \\approx 1{,}5\\,\\text{m/s}$, kaksi merkitsevää numeroa kuten ajoissa $2{,}0\\,\\text{s}$ ja $7{,}0\\,\\text{s}$.\n\n**Järkevyys:** $1{,}5\\,\\text{m/s}$ on tavallisen hissin nopeuden suuruusluokkaa. Tangentin kulmakerroin on positiivinen, koska hissi nousee."

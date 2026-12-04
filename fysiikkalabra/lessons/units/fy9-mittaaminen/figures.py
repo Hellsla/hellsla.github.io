@@ -394,12 +394,13 @@ def tangentti():
               xlabel=r"t\ (\text{s})", ylabel=r"s\ (\text{m})")
     ax.curve(lambda t: 0.25 * t * t, 0, 3.3, MUTED, 2, dash="7 6")
     ax.line([(1.0, 0.0), (3.3, 2.3)], INK, 3)
-    f.line(ax.X(1), ax.Y(0), ax.X(3), ax.Y(0), HEAT, 2.5)
-    f.line(ax.X(3), ax.Y(0), ax.X(3), ax.Y(2), HEAT, 2.5)
+    f.add(f'<circle cx="{n(ax.X(2.0))}" cy="{n(ax.Y(1.0))}" r="9" fill="none" stroke="{INK}" stroke-width="2.5"/>')
+    f.line(ax.X(1), ax.Y(0), ax.X(3), ax.Y(0), GOOD, 2.5)
+    f.line(ax.X(3), ax.Y(0), ax.X(3), ax.Y(2), GOOD, 2.5)
     for t, s in zip(EX_T, EX_S): ax.point(t, s, COLD)
-    f.tex(ax.X(2), ax.Y(0) - 16, r"\Delta t = " + fi(2.0, 1) + r"\,\text{s}", "middle", HEAT)
-    f.tex(ax.X(3) + 12, ax.Y(1.0), r"\Delta s = " + fi(2.0, 2) + r"\,\text{m}", "start", HEAT)
-    f.tex(ax.X(0.15), ax.Y(2.3), r"v = \dfrac{\Delta s}{\Delta t} = " + fi(1.0, 1) + r"\,\text{m/s}", "start", INK)
+    f.tex(ax.X(2), ax.Y(0) - 16, r"\Delta t = " + fi(2.0, 1) + r"\,\text{s}", "middle", GOOD)
+    f.tex(ax.X(3) + 12, ax.Y(1.0), r"\Delta s = " + fi(2.0, 2) + r"\,\text{m}", "start", GOOD)
+    f.tex(ax.X(0.25), ax.Y(2.05), r"v = \dfrac{\Delta s}{\Delta t} = " + fi(1.0, 1) + r"\,\text{m/s}", "start", INK, bg=True)
     return f.svg()
 
 
@@ -410,10 +411,11 @@ def pinta_ala():
             "on väritetty: sen pinta-ala, puolet kannasta 3,0 s ja korkeudesta 1,5 m/s, on 2,25 m eli vaunun kulkema matka.", size=27)
     ax = Axes(f, (84, 284), (440, 52), x=(0, 3.5), y=(0, 2.5), xticks=[1, 2, 3], yticks=[0.5, 1.0, 1.5, 2.0],
               xlabel=r"t\ (\text{s})", ylabel=r"v\ (\text{m/s})")
-    ax.area([(0, 0), (3, 0), (3, EX_A * 3)], HEAT_LIGHT, 0.9)
+    ax.area([(0, 0), (3, 0), (3, EX_A * 3)], GOOD_LIGHT, 0.9)
     ax.line([(0, 0), (3.3, EX_A * 3.3)], INK, 3)
-    f.tex(ax.X(0.1), ax.Y(2.25), r"s = \tfrac{1}{2} \cdot " + fi(3.0, 1) + r"\,\text{s} \cdot " + fi(1.5, 1) + r"\,\text{m/s}", "start", INK)
-    f.tex(ax.X(0.1), ax.Y(1.75), r"= " + fi(2.25, 2) + r"\,\text{m}", "start", INK)
+    f.tex(ax.X(0.25), ax.Y(2.3), r"s = \tfrac{1}{2} \cdot " + fi(3.0, 1) + r"\,\text{s} \cdot " + fi(1.5, 1) + r"\,\text{m/s}", "start", INK, bg=True)
+    f.tex(ax.X(0.25), ax.Y(1.8), r"= " + fi(2.25, 2) + r"\,\text{m}", "start", INK, bg=True)
+    f.tex(ax.X(3) + 12, ax.Y(0.75), fi(1.5, 1) + r"\,\text{m/s}", "start", GOOD)
     return f.svg()
 
 

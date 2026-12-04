@@ -940,7 +940,7 @@ Vaaka-akselille tulee $L\ (\text{m})$ ja pystyakselille $T^2\ (\text{s}^2)$, tas
 **Periaate:** Mitattu alue on $0{,}20\ldots 0{,}80\,\text{m}$. Sen ulkopuolella suoran jatkaminen on ekstrapolointia, jonka luotettavuus riippuu siitä, pätevätkö mallin oletukset siellä.
 **Mallivastaus:** Suoran yhtälön mukaan $T^2 = 4{,}04\,\text{s}^2/\text{m} \cdot 1{,}50\,\text{m} - 0{,}003\,\text{s}^2 \approx 6{,}06\,\text{s}^2$, joten $T = \sqrt{6{,}06\,\text{s}^2} \approx 2{,}5\,\text{s}$.
 
-Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1{,}9$-kertainen suurimpaan mitattuun pituuteen nähden, joten tulos on mallin ennuste. Se on kohtuullisen luotettava, koska ekstrapolointi on alle kaksinkertainen ja pisteet ovat hyvin suoralla. Malli pätee vain pienillä heilahduskulmilla, alle noin $10^\circ$, ja kun lanka on kevyt ja kuula pieni. Suurella heilahduskulmalla jaksonaika on pidempi kuin malli antaa, joten $(L,\ T^2)$-kuvaaja ei ole enää suora.
+Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1{,}9$-kertainen suurimpaan mitattuun pituuteen nähden, joten tulos on mallin ennuste. Se on kohtuullisen luotettava, koska ekstrapolointi on alle kaksinkertainen ja pisteet ovat hyvin suoralla. Malli pätee vain pienillä heilahduskulmilla, alle noin $10^\circ$, ja kun lanka on kevyt ja kuula pieni. Suurella heilahduskulmalla jaksonaika on pidempi kuin malli antaa, joten kulmakerroin kasvaa ja $g$ saadaan liian pieneksi.
 
 ### Yleisiä virheitä
 - a-kohdassa piirretään $(L,\ T)$-kuvaaja ja sovitetaan siihen suora, tai pituutta ei muuteta metreiksi.
@@ -971,7 +971,7 @@ Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1
 **Kaava:** $s = v_0\,t_1 + \tfrac{1}{2}\,v_0\,t_2$, missä $t_1 = 2{,}0\,\text{s}$ on vakionopeusaika ja $t_2 = 5{,}0\,\text{s}$ jarrutusaika
 **Muunnokset:** Nopeus $v_0 = 54{,}0\,\text{km/h} = 15{,}0\,\text{m/s}$ (a-kohta).
 **Sijoitus:** $s = 15{,}0\,\dfrac{\text{m}}{\text{s}} \cdot 2{,}0\,\text{s} + \dfrac{1}{2} \cdot 15{,}0\,\dfrac{\text{m}}{\text{s}} \cdot 5{,}0\,\text{s} = 30{,}0\,\text{m} + 37{,}5\,\text{m} = 67{,}5\,\text{m}$
-**Vastaus:** $s \approx 68\,\text{m}$ (tarkemmin $67{,}5\,\text{m}$), kolme merkitsevää numeroa kuten nopeuksissa.
+**Vastaus:** $s \approx 67{,}5\,\text{m}$, kolme merkitsevää numeroa kuten nopeuksissa.
 **Järkevyys:** Jarrutusmatka $\dfrac{v_0^2}{2|a|} = \dfrac{(15{,}0\,\text{m/s})^2}{2 \cdot 3{,}0\,\text{m/s}^2} = 37{,}5\,\text{m}$ vastaa kolmion alaa. Keskinopeus on $\tfrac{67{,}5\,\text{m}}{7\,\text{s}} = 9{,}6\,\text{m/s}$, alle alkunopeuden $15\,\text{m/s}$, kuten pitää.
 
 ### c)
@@ -979,7 +979,7 @@ Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1
 **Periaate:** Sovite pätee vain välillä, jolla sen oletus toteutuu. Jarrutuksen malli on tasainen hidastuvuus, ja se kuvaa autoa vain, kun auto liikkuu ja jarruttaa.
 **Mallivastaus:** Rivit $t = 0\ldots 2\,\text{s}$ ovat reaktioaikaa: nopeus on vakio, $54{,}0\,\text{km/h}$, joten jarrutus ei ole vielä alkanut. Rivit $t = 7$ ja $8\,\text{s}$ ovat pysähtyneen auton nopeus $0$. Olennainen havainto on, että nopeus muuttuu tasaisesti vain välillä $2\ldots 7\,\text{s}$, joten jarrutuksen suora sovitetaan riveihin $t = 2\ldots 6\,\text{s}$. Koko aineistoon ei soviteta yhtä suoraa.
 
-Jarrutuksen suora leikkaa nolla-akselin hetkellä $t \approx 7{,}0\,\text{s}$. Jatkettuna hetkeen $8\,\text{s}$ se antaisi nopeuden $15{,}0\,\text{m/s} - 3{,}0\,\text{m/s}^2 \cdot 6\,\text{s} \approx -2{,}9\,\text{m/s}$, eli auto peruuttaisi. Se on mallin ekstrapolointi pätevyysalueen ulkopuolelle: jarru pysäyttää auton, mutta ei käännä sitä takaisin.
+Jarrutuksen suora leikkaa nolla-akselin hetkellä $t \approx 7{,}0\,\text{s}$. Jatkettuna hetkeen $8\,\text{s}$ se antaisi nopeuden $15{,}0\,\text{m/s} - 2{,}99\,\text{m/s}^2 \cdot 6\,\text{s} \approx -2{,}9\,\text{m/s}$, eli auto peruuttaisi. Se on mallin ekstrapolointi pätevyysalueen ulkopuolelle: jarru pysäyttää auton, mutta ei käännä sitä takaisin.
 
 ### Yleisiä virheitä
 - a-kohdassa nopeuksia ei muunneta yksikköön $\text{m/s}$ ennen jakamista, jolloin kiihtyvyys tulee yksikössä $\text{km/h}$ sekunnissa, tai kiihtyvyyden merkki unohtuu.
