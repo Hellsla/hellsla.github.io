@@ -130,7 +130,7 @@ jobs:
         run: python scripts/test_check_site_removals.py
       - name: every worked example and exercise has a complete model solution (teacher 2026-10-27)
         run: python scripts/check_solutions.py --all
-      - name: the prerequisite map (work queue 48): its checks, and the whole present Pohjatiedot material as a graph (at most five, targets exist, no cycle, no forward reference inside a module)
+      - name: the prerequisite map (work queue 48), its checks and the whole present Pohjatiedot material as a graph (at most five, targets exist, no cycle, no forward reference inside a module)
         run: python scripts/test_needs.py && python scripts/needs.py check && python scripts/needs.py check --from-prior
       - name: known physics errors are not taught as fact again (docs/physics-guardrails.md, teacher 2026-10-28)
         run: python scripts/test_physics_phrases.py
