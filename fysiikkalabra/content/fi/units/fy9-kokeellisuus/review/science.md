@@ -1,37 +1,30 @@
-VERDICT: PASS
-CONTENT-HASH: efcef7f15fcf1daa
+VERDICT: FAIL
+CONTENT-HASH: 0063e769cb2de42a
 
-Full review, round 2: the unit texts, inquiry.json, teacher.md and the Sovella set (s1–s10, solutions, answers.py, figures.py).
+Full review, round 3. I read the unit texts, inquiry.json, teacher.md and the Sovella set (s1–s10, solutions, answers.py, figures.py). I paid most attention to the round-2 fixes. Note that the packet's diff shows only unit.md and inquiry.json. The changes to tasks.json, solutions.md, answers.py and figures.py were read from `git diff 010c5da1a HEAD`.
 
 ## Blocking
-None. All four round-1 findings are fixed:
-- s9 c no longer accepts 22 %, and Yleisiä virheitä now calls it a mistake.
-- s9 gives R = 2,3 Ω and R_s = 1,8 Ω to two significant figures. The Järkevyys sentence is correct.
-- s6 c gives μ₀ ≥ 0,43, with the upward rounding of a lower limit explained.
-- s10 c accepts the extreme-value method (2,4 % and 0,31 %).
+- **A (assessment), s9 a rubric.** The criterion "Volttimittari on kytketty muuttuvan vastuksen rinnalle, ei sarjaan" was removed, and its point was moved to the series-circuit criterion (now 2 p). The part asks the student to mark *molempien mittarien paikat*. Under the rubric as it stands, a diagram with the voltmeter in series, or across the battery, still scores 3/3. Only the voltmeter's symbol is checked. This conflicts with the set's own *Yleisiä virheitä* ("a-kohdassa volttimittari piirretään sarjaan …"). The voltmeter's place is also the physics that c and d rest on: the ammeter sits between the battery and the voltmeter. Fix: give the point back to a voltmeter-placement criterion, or add "ja volttimittari muuttuvan vastuksen rinnalla" to the 2-point criterion. Make the same fix in en and fi-easy.
 
 ## Polish
-- **s4 b:** the answer tolerance (9,84 ± 2 %, so 9,64–10,04) is narrower than *Hyväksytään myös* (g = 9,6–10,1 m/s²). The check would mark accepted answers wrong.
-- **s9 b:** the same mismatch. R = 2,3 ± 3 % gives 2,23–2,37 Ω, but 2,2–2,4 Ω is accepted.
-- **s9 d mallivastaus:** "Tulos $R_\text{s} = 2{,}3\,\Omega$" should say R. The b result is the apparent resistance, and c sets R_s = 1,8 Ω.
-- **s10 a:** "epävarmuus on noin ±0,06". Moving every angle by ±0,5° gives 1,37–1,54, which is about ±0,08.
-- **Significant-figure reasons:** two of them do not follow from the data. In s10 c, a one-digit Δα does not justify two figures. In the inquiry task `lampotilan-nousu`, a one-digit 0,2 K does not justify two figures in the time. The answers themselves are fine.
+- None new.
 
 ## Checked
-- I wrote one script that recomputes every number from the task data, independently of answers.py. All values match answers.py and the texts:
-  - s2: 160 s; the expected slope 0,125 K/s.
-  - s3: g = 9,695 m/s², range 8,923–10,67, Δg 0,872.
-  - s4: least-squares fit k 4,020, b 0,103. The two read points lie on the line, g 9,84, d 4,98 cm. Row g is 8,87 to 9,60; the ±0,1 slopes give 10,09 and 9,60.
-  - s5: ρ 2677 kg/m³, Δρ 78 kg/m³.
-  - s6: origin fit 0,1205; a 4,17 m/s²; μ₀ ≥ 0,4247; 10,25 %; true a 3,78 m/s², true μ₀ 0,385.
-  - s7: the fy4-6/mittaus data give ratios with mean 0,2152 ± 0,005; the fit intercept is 0,01 N; c gives 0,24, 0,21 and 14 %.
-  - s8: fitted to the fy7-3/coil-fit data; the read points lie on the line, n 1963 /m, I 4,86 A, zero-reading shares 3,1 % and 0,65 %.
-  - s9: the readings follow U = E − (r + R_A)I; 3,62 V.
-  - s10: the 2° zero offset correctly raises both readings. Results 1,451; 30,9°; 2,40 % and 0,318 %; 1,478; 2,6 % and 0,8 %.
-- Inquiry: the spring table with its 1,0 cm offset and 8,85 cm misreading; k 25,1 N/m without row 4. Also checked: 2,29 %, 24,67 N/m, −275,1 °C and the two mistake values, 14 m, 209,5 s, the glass n values wrong and right, and check-2 (0,238).
-- Unit text:
-  - The water example gives 4762, 4663 and 4839 J/(kg·K), mean 4755 ± 88, and 13 %. The heat loss is 15,84 kJ, so 12 % is lost.
-  - An open-cup model with h = 0,73 W/K reproduces 18,9 K and the per-minute rises 4,2…3,4. The improved method reproduces 21,4 K and 4205 J/(kg·K).
-  - The crate: 196, 40,0, 69,3 and 156 N. The oil fit: 0,909 g/cm³ and 52,2 g.
-- Every choice has exactly one correct option, and its distractor feedback is physically right. The rubric points add up in every part.
-- Data are labelled invented or simulated. The scope is FY1–FY8. The measurement guardrails are followed (half the range, todennäköisesti, outliers, lines through the origin), and so are the lepokitka/lähtökitka terms and the sisäenergia wording.
+I wrote one script that recomputes the numbers independently of answers.py:
+- **Worked example, minute rises:** an open-cup Newton model with room and start temperature 20 °C, fitted to 18,9 K in 300 s, gives h = 0,731 W/K. The rises are 4,19 / 3,97 / 3,77 / 3,58 / 3,40 K, which sum to 18,91 K. The rest matches:
+  - energy to the water 15,84 kJ, so 12 % is lost;
+  - improved method (h/3, start 10 K below room): ΔT 21,4 K and c ≈ 4205 J/(kg·K).
+- **Inquiry `lampotilan-nousu`:** ΔT_min = 10 K and t = 209,5 s ≈ 210 s. The new significant-figure reason (2,0 % has two figures) is sound.
+- **s4 b:** 9,84 ± 3 % gives 9,54–10,14 m/s², which covers the accepted 9,6–10,1.
+- **s9 b:** 2,3 ± 4,5 % gives 2,20–2,40 Ω, which covers the accepted 2,2–2,4.
+- **s9 d:** "Tulos R = 2,3 Ω" now names the apparent resistance correctly. Recomputed: R_s 1,8 Ω, error 27,8 %, U(0,50 A) 3,62 V, E 4,52 V.
+- **s10 a:** moving each of the four readings by ±0,5° the worst way gives n = 1,372–1,536, so ±0,082. The text's 1,37–1,54 and ±0,08 are correct, and n = 1,451.
+- **s10 c:** ε = 2,40 % and 0,318 %, ratio 7,55. The new reason (the angles are given to two figures, and the 0,5° estimate is coarse) is acceptable.
+- `practice.py check`: OK in all three languages, 140 points.
+- **Unchanged content:** my round-2 checks still hold for everything outside the diff:
+  - every choice has exactly one correct option;
+  - the scope stays within FY1–FY8;
+  - the measurement guardrails are followed;
+  - the sisäenergia, lepokitka and lähtökitka wording is correct;
+  - the crate force diagram is right (196 N, 40,0 N, 69,3 N, 156 N; no "liikevoima"; velocity is not drawn as a force).
+- The unit hash was 0063e769cb2de42a at both the start and the end of the review. `reviews.py hash` has no lesson folder for a unit, so I used `units.py hash`.
