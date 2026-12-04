@@ -87,55 +87,179 @@ def hero():
     return f.svg()
 
 
+# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
+# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
+# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
+# a quantity is always named by its label, never by its colour alone.
+import math
+from fbd import FORCE, VELOCITY, ACCEL
+PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
+PHF = round(PH * S) + 8
+
+
+def _pic(f, x, y, draw):
+    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
+    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
+    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
+
+
+def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
+    return f.tex(x, y, tex, anchor, col, size=11, w=w)
+
+
+def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
+    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
+    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
+    for s in (1, -1):
+        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
+
+
+def _floor(f, y, rough=False, x0=8, x1=136):
+    f.line(x0, y, x1, y, INK, 2.5, cap="round")
+    if rough:
+        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
+
+
+def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
+    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
+
+
+def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
+    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
+    f.line(x1, y, x2, y, col, 1.5)
+    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
+    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
+
+
+def _axes(f, x0, y0, x1, y1, xl, yl):
+    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
+    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
+    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
+
+
+def _layout(rows, top=98, gap=14):
+    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
+    hs = []
+    for r in rows:
+        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
+        hs.append(46 + body + 6 + PHF + 8)
+    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
+    return ys, hs, ys[-1] + hs[-1] + 8
+
+
+def _cards(f, rows, ys, hs, x0=30, x1=372):
+    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
+    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
+        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
+        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
+        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
+        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
+        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
+        body = max(1, len(choice)) * 22 + (30 if wide else 0)
+        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
+        px = x0 + 14 if wide else x1 - 10 - pw
+        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
+        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
+        _pic(f, x0 + 10, y + 46 + body + 6, pic)
+
+
+def _la_block(f, x, y, w, h, fill=SAND_LIGHT): f.rect(x, y, w, h, fill, "#a97a35", 2, 3)
+
+
+def _la_therm(f, x, y0=10, y1=52, level=0.6):
+    f.rect(x - 4, y0, 8, y1 - y0, WHITE, INK, 2, 4); f.circle(x, y1 + 4, 7, FORCE, INK, 2)
+    f.rect(x - 2, y1 - (y1 - y0) * level, 4, (y1 - y0) * level, FORCE, None, 0)
+
+
+def _la_lampeneminen(f):
+    _la_block(f, 44, 26, 40, 28); _t(f, 64, 40, r"m", INK, "middle", 8)
+    _arr(f, 6, 40, 40, 40, HEAT, "force"); _t(f, 22, 28, r"Q", HEAT, "middle", 8)
+    _la_therm(f, 112)
+    _t(f, 126, 32, r"\Delta T", INK, "start", 20)
+
+
+def _la_sulaminen(f):
+    f.rect(16, 24, 30, 30, "#d0ebff", INK, 2, 3); f.line(22, 32, 30, 28, WHITE, 2, cap="round")
+    _arr(f, 52, 40, 76, 40, HEAT, "force"); _t(f, 64, 28, r"Q", HEAT, "middle", 8)
+    f.path("M84,54 Q100,40 122,48 Q136,52 128,56 L88,58 Z", "#a5d8ff", INK, 2)
+    _t(f, 32, 62, r"m", INK, "middle", 8)
+
+
+def _la_kiehuminen(f):
+    f.path("M30,26 L30,58 L96,58 L96,26", "none", INK, 2.5)
+    f.rect(31, 36, 64, 21, "#cfe5f5", None, 0); f.line(30, 36, 96, 36, COLD, 2)
+    for x, y in ((48, 48), (62, 50), (78, 46)): f.circle(x, y, 2.5, WHITE, COLD, 1.5)
+    for x in (46, 64, 82): f.path(f"M{x},22 q-4,-5 0,-10 q4,-5 0,-10", "none", MUTED, 2)
+    _arr(f, 112, 64, 112, 38, HEAT, "force"); _t(f, 124, 52, r"Q", HEAT, "start", 8)
+
+
+def _la_tasapaino(f):
+    f.rect(26, 4, 92, 50, "none", INK, 3, 4); f.rect(32, 10, 80, 38, "none", MUTED, 1.5, 3)
+    f.rect(40, 18, 24, 24, "#ffc9c9", INK, 2, 3); f.rect(80, 18, 24, 24, "#d0ebff", INK, 2, 3)
+    _arr(f, 66, 30, 78, 30, HEAT, "force")
+    _t(f, 52, 66, r"Q_\text{l}", INK, "middle", 14); _t(f, 92, 66, r"Q_\text{v}", INK, "middle", 14)
+
+
+def _la_pituus(f):
+    f.rect(14, 18, 70, 10, "#adb5bd", INK, 2, 2); _t(f, 49, 8, r"l_0", INK)
+    f.rect(14, 42, 78, 10, "#adb5bd", INK, 2, 2)
+    f.line(84, 20, 84, 50, MUTED, 1.2, "3 3")
+    f.line(84, 58, 92, 58, INK, 1.5); _t(f, 88, 68, r"\Delta l", INK, "middle", 14)
+    _t(f, 50, 66, r"l", INK, "middle", 8)
+    _la_therm(f, 124, 10, 46, 0.7)
+
+
+def _la_tilavuus(f):
+    f.circle(48, 50, 14, "#cfe5f5", INK, 2.5); f.rect(42, 10, 12, 38, "#cfe5f5", INK, 2.5, 2)
+    f.rect(44, 28, 8, 22, COLD, None, 0)
+    f.line(56, 30, 70, 30, MUTED, 1.2, "3 3"); f.line(56, 14, 70, 14, INK, 1.5)
+    _t(f, 78, 34, r"V_0", INK, "start", 8); _t(f, 78, 14, r"V", INK, "start", 8)
+    _la_therm(f, 118, 10, 46, 0.7); _t(f, 130, 36, r"\Delta T", INK, "start", 20)
+
+
+def _la_johtuminen(f):
+    f.rect(52, 6, 36, 62, "#dee2e6", INK, 2.5, 1); _t(f, 70, 42, r"A", INK, "middle", 8)
+    _arr(f, 8, 37, 50, 37, HEAT, "force"); _t(f, 24, 24, r"P", HEAT, "middle", 8)
+    _arr(f, 90, 37, 132, 37, HEAT, "force")
+    _t(f, 16, 58, r"T_1", INK, "middle", 14); _t(f, 124, 58, r"T_2", INK, "middle", 14)
+
+
 def kartta():
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
     card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
-    pill in the site's dark green, the law or method; no list of formulas. Stacked for a phone: a spine down the left from
-    the start box. A row is (sign, choice, law, pill width, law on a line of its own)."""
+    pill in the site's dark green, the law or method (no list of formulas), and under them a situation picture of the sign
+    (work queue 44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own).
+    Stacked for a phone: a spine down the left from the start box."""
     rows = [
-        (r"\text{lämpötila muuttuu, olomuoto ei}", r"\to\ \text{lämpeneminen}", r"Q = cm\Delta T", 130, False),
-        (r"\text{jää sulaa tai vesi jäätyy}", r"\to\ \text{sulamislämpö}", r"Q = sm", 100, False),
-        (r"\text{vesi kiehuu tai höyry tiivistyy}", r"\to\ \text{höyrystymislämpö}", r"Q = rm", 100, False),
-        (r"\text{eristetty astia, sekoitus}", r"\to\ \text{lämpötasapaino}", r"Q_\text{luovutettu} = Q_\text{vastaanotettu}", 250, True),
-        (r"\text{kappaleen pituus muuttuu}", r"\to\ \text{lämpölaajeneminen}", r"l = l_0(1 + \alpha\Delta T)", 190, True),
-        (r"\text{nesteen tilavuus muuttuu}", r"\to\ \text{lämpölaajeneminen}", r"V = V_0(1 + \gamma\Delta T)", 190, True),
-        (r"\text{lämpö johtuu seinän läpi}", r"\to\ \text{U-arvo}", r"P = UA\Delta T", 140, False),
+        (r"\text{lämpötila muuttuu, olomuoto ei}", [r"\to\ \text{lämpeneminen}"], r"Q = cm\Delta T", 130, _la_lampeneminen, False),
+        (r"\text{jää sulaa tai vesi jäätyy}", [r"\to\ \text{sulamislämpö}"], r"Q = sm", 100, _la_sulaminen, False),
+        (r"\text{vesi kiehuu tai höyry tiivistyy}", [r"\to\ \text{höyrystymislämpö}"], r"Q = rm", 100, _la_kiehuminen, False),
+        (r"\text{eristetty astia, sekoitus}", [r"\to\ \text{lämpötasapaino}"], r"Q_\text{luovutettu} = Q_\text{vastaanotettu}", 250, _la_tasapaino, True),
+        (r"\text{kappaleen pituus muuttuu}", [r"\to\ \text{lämpölaajeneminen}"], r"l = l_0(1 + \alpha\Delta T)", 190, _la_pituus, True),
+        (r"\text{nesteen tilavuus muuttuu}", [r"\to\ \text{lämpölaajeneminen}"], r"V = V_0(1 + \gamma\Delta T)", 190, _la_tilavuus, True),
+        (r"\text{lämpö johtuu seinän läpi}", [r"\to\ \text{U-arvo}"], r"P = UA\Delta T", 140, _la_johtuminen, False),
     ]
-    hub_h, x0, x1, ch, gap, top = 72, 30, 372, 72, 14, 98
-    heights = [ch + (30 if r[4] else 0) for r in rows]
-    ys = [top + sum(heights[:k]) + gap * k for k in range(len(rows))]
-    height = ys[-1] + heights[-1] + 8
+    hub_h, x0, x1 = 72, 30, 372
+    ys, hs, height = _layout(rows)
     f = Fig("fy9la-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + heights[-1] / 2, RULE, 3)
+    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
     f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
     f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
     f.tex(190, 8 + 54, r"\text{mitä aineelle tapahtuu?}", "middle", INK, size=17, w=340)
-    for (sign, choice, law, pw, wide), y, ch_ in zip(rows, ys, heights):
-        f.line(14, y + ch_ / 2, x0, y + ch_ / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, ch_, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        yy = y + 55
-        if wide:                                               # the choice on a line of its own, the law below it
-            f.tex(x0 + 14, yy, choice, "start", MUTED, size=17, w=x1 - x0 - 28)
-            yy += 30
-        else:
-            f.tex(x0 + 14, yy, choice, "start", MUTED, size=17, w=x1 - x0 - 28 - pw - 8)
-        ph = 28 if "sqrt" in law else 24
-        f.rect(x1 - pw - 10, yy - ph / 2 + 1, pw, ph, ACCENT, ACCENT, 2, 8)
-        f.tex(x1 - 10 - pw / 2, yy + 1, law, "middle", WHITE, size=17, w=pw - 8)
+    _cards(f, rows, ys, hs)
     return f.svg()
 
 
-ARIA_KARTTA = ("Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy, mitä aineelle tapahtuu, ja katso, mikä tehtävän "
-               "tunnusmerkki sopii. Lämpötila muuttuu, olomuoto ei: lämpeneminen, lämpömäärä on ominaislämpökapasiteetti "
-               "kertaa massa kertaa lämpötilan muutos. Jää sulaa tai vesi jäätyy: sulamislämpö, lämpömäärä on "
-               "ominaissulamislämpö kertaa massa. Vesi kiehuu tai höyry tiivistyy: höyrystymislämpö, lämpömäärä on "
-               "ominaishöyrystymislämpö kertaa massa. Eristetty astia, sekoitus: lämpötasapaino, luovutettu lämpömäärä on "
-               "yhtä suuri kuin vastaanotettu. Kappaleen pituus muuttuu: lämpölaajeneminen, pituus on alkuperäinen pituus "
-               "kertaa yksi plus pituuden lämpötilakerroin kertaa lämpötilan muutos. Nesteen tilavuus muuttuu: "
-               "lämpölaajeneminen, tilavuus on alkuperäinen tilavuus kertaa yksi plus tilavuuden lämpötilakerroin kertaa "
-               "lämpötilan muutos. Lämpö johtuu seinän läpi: U-arvo, teho on U-arvo kertaa pinta-ala kertaa lämpötilaero.")
+ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy, mitä aineelle tapahtuu, ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. '
+               'Lämpötila muuttuu, olomuoto ei: lämpeneminen, lämpömäärä on ominaislämpökapasiteetti kertaa massa kertaa lämpötilan muutos. Kuvassa kappaleeseen, massa m, tuodaan lämpöä Q ja lämpömittarin lämpötila nousee määrän delta T. '
+               'Jää sulaa tai vesi jäätyy: sulamislämpö, lämpömäärä on ominaissulamislämpö kertaa massa. Kuvassa massan m jääpala sulaa vedeksi, kun siihen tuodaan lämpöä Q. '
+               'Vesi kiehuu tai höyry tiivistyy: höyrystymislämpö, lämpömäärä on ominaishöyrystymislämpö kertaa massa. Kuvassa kattilassa oleva vesi kiehuu, kuplia nousee ja höyryä muodostuu, kun siihen tuodaan lämpöä Q. '
+               'Eristetty astia, sekoitus: lämpötasapaino, luovutettu lämpömäärä on yhtä suuri kuin vastaanotettu. Kuvassa eristetyssä astiassa kuuma kappale luovuttaa lämpöä Q l kylmälle kappaleelle, joka vastaanottaa lämpöä Q v. '
+               'Kappaleen pituus muuttuu: lämpölaajeneminen, pituus on alkuperäinen pituus kertaa yksi plus pituuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa tanko on aluksi pituudeltaan l nolla ja lämmetessään pidempi, pituudeltaan l, pituuden muutos on delta l. '
+               'Nesteen tilavuus muuttuu: lämpölaajeneminen, tilavuus on alkuperäinen tilavuus kertaa yksi plus tilavuuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa nesteen pinta nousee tilavuudesta V nolla tilavuuteen V, kun lämpötila muuttuu määrän delta T. '
+               'Lämpö johtuu seinän läpi: U-arvo, teho on U-arvo kertaa pinta-ala kertaa lämpötilaero. Kuvassa lämpöä virtaa teholla P seinän läpi, seinän pinta-ala on A ja seinän puolten lämpötilat ovat T yksi ja T kaksi.')
 
 
 def kayra():
