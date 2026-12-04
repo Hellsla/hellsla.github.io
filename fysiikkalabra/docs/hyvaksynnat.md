@@ -666,3 +666,14 @@ Opettaja kysyi: "Pitäisikö pysähdy pohtimaan vastaus olla väärinpäin ettei
 
 Opettajan vastaus sanatarkasti: "a".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 210, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 06.0x (Suomen aikaa), koordinaattorin chat
+
+Opettaja kysyi, pitääkö esitys Ruukkilabran toiminnasta vielä paikkansa. Koordinaattori listasi esityksen `esitykset/kehitystyon-organisointi.html` vanhentuneet kohdat: (1) "Teacher's permission recorded in the queue" → hyväksynnät `docs/hyvaksynnat.md`:ssä (A pysyvä, B koottu, sanatarkka); (2) "113 chapters in 3 language versions · 8 courses" → lisäksi FY9:n 16 yksikköä ja FY10:n 27 tutkimusta; (3) kolme tekijää → enintään viisi (B 196); (4) yhdistäminen aina mainin tasalta → kurssin oma PR saa olla jäljessä (B 194); (5) puuttuu: generoidut tiedostot CI:lle (#1068, 3.12.). Kysymys: "päivitetäänkö organisointiesitys näiltä viideltä osin, suomeksi ja englanniksi?"
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 211 | (tuleva PR) | `esitykset/kehitystyon-organisointi.html` fi + en | Päivitys kohdissa 1–5 yllä; muu sisältö ennallaan; kuvat opettajalle ennen yhdistämistä (uudet tekstit hyväksytään kuvista). |
+
+Opettajan vastaus sanatarkasti: "Päivitä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 211, docs/hyvaksynnat.md`.
