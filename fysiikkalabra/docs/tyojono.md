@@ -304,10 +304,7 @@ Varattu: ci-qa-gate-universe
 2. `ci_scope.py`: poistettu `assets/pics/...`-kuva, jota head ei käytä, antoi "full"; nyt testataan base-renderin sivut, jotka sitä käyttivät (#904).
 
 ## 45. Painosmalli 2027: FY1–FY8:n jäädytys ja vuosikierros (opettaja 2026-12-04, B 229)
-Varattu: claude/painos-2027-ci-vartija (45b, sen jälkeen 45a samassa sessiossa)
 Jäädytys alkaa, kun FY8:n vihko on tulostettu ja hyväksytty. Jäädytetään fi:n ja en:n vihkon sisältö (teoria, esimerkit, kaavat, kuvat); fi-easy seuraa fi:tä. Ei koske tehtäviä, Sovellaa, kokeita, simulaatioita, FY9:ää, FY10:tä, FY14:ää, Ahjoa, LUMA-tutoria eikä sivuston tekniikkaa. Virhe (fysiikka, väärä vastaus, rikkinäinen sivu, fi/en-merkityksen ero) korjataan heti delta-katselmoinnilla ja kirjataan korjausluetteloon; parannus kirjataan `docs/painos/2027/ehdotukset.tsv`:ään eikä työjonoon. Vuosikierros kesä–heinäkuussa, kurssi kerrallaan FY1 → FY8, yksi PR ja yksi täysi katselmointikierros per kurssi; painos 2028 tulostetaan elokuussa.
-- 45a Korjausluettelo-sivu (`docs/painos/2027/korjaukset.tsv`, linkki Vihkot-sivulle; uudet tekstit opettajalle) ja PDF-versionumerointi 2027.1…. Jaettu, yksin.
-- 45b CI-vartija: jäädytettyyn yksikköön koskeva PR vaatii korjaus- tai ehdotusrivin. Jaettu, yksin.
 - 45c Ennen jäädytystä tarkistetaan: kohtien 15 ja 29 jäljellä olevat löydökset, fy6-15 luokat -kuva ja auditointien Minor-löydökset (päätös 2: vuosikierrokseen, paitsi piirrosvirheet).
 
 ## 46. Satunnaistetut rutiiniharjoitukset, pilotti FY1 (opettaja 2026-12-04, B 230–231; suunnitelma `docs/audits/2026-12-04-satunnaistetut-harjoitukset-suunnitelma.md`)
