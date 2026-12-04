@@ -3212,6 +3212,7 @@
   "koetila": {
     "eyebrow": "FY9 · Exam mode",
     "mini_lead": "Time {{minutes}} min, at most {{points}} points. Hints, feedback and model answers open when you end the exam.",
+    "abitti_link": "Abitti 2 guide",
     "nojs": "Exam mode needs JavaScript. Without it this page is not in exam mode, and the hints and model answers are not locked.",
     "panel_lead": "Exam mode: a time limit, and no hints or model answers until you end the exam.",
     "title_osa1": "Mini exam 30 min: Part I",
