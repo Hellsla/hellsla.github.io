@@ -149,13 +149,30 @@ a8, s0_8 = fit(t8sq, s8)                                      # s = (g/2) t^2 + 
 g8 = 2 * a8; dg8 = (a8hi - a8lo)            # = 2 * (a8hi - a8lo) / 2
 g8lo, g8hi = 2 * a8lo, 2 * a8hi
 diff8 = g8 - 9.81
+# the first frame is just after release, so the ball already has a small speed v0: s = (g/2) t^2 + v0 t + s0 (quadratic fit in t)
+def quad_fit(x, y):
+    n = len(x)
+    S = [sum(a ** k for a in x) for k in range(5)]
+    T = [sum(b * a ** k for a, b in zip(x, y)) for k in range(3)]
+    M = [[S[2], S[1], S[0], T[0]], [S[3], S[2], S[1], T[1]], [S[4], S[3], S[2], T[2]]]   # unknowns: c2, c1, c0
+    for i in range(3):
+        piv = M[i][i]; M[i] = [v / piv for v in M[i]]
+        for j in range(3):
+            if j != i:
+                f = M[j][i]; M[j] = [vj - f * vi for vj, vi in zip(M[j], M[i])]
+    return M[0][3], M[1][3], M[2][3]
+c2_8, v0_8, c0_8 = quad_fit(t8, s8)
+g8q = 2 * c2_8
 out.update({"fy9-mittaaminen-s8-b": round(g8, 3), "fy9-mittaaminen-s8-slope": round(a8, 4), "fy9-mittaaminen-s8-s0": round(s0_8, 4),
             "fy9-mittaaminen-s8-slope-lo": round(a8lo, 3), "fy9-mittaaminen-s8-slope-hi": round(a8hi, 3),
             "fy9-mittaaminen-s8-s0-lo": round(s0_8lo, 4), "fy9-mittaaminen-s8-s0-hi": round(s0_8hi, 4),
             "fy9-mittaaminen-s8-dg": round(dg8, 3), "fy9-mittaaminen-s8-g-lo": round(g8lo, 3), "fy9-mittaaminen-s8-g-hi": round(g8hi, 3),
             "fy9-mittaaminen-s8-t2-last": round(t8sq[-1], 4), "fy9-mittaaminen-s8-c-diff": round(diff8, 3),
             "fy9-mittaaminen-s8-c-rel": round(diff8 / 9.81 * 100, 2), "fy9-mittaaminen-s8-c-times": round(diff8 / dg8, 2),
-            "fy9-mittaaminen-s8-c-tscale": round((g8 / 9.81) ** 0.5, 4)})
+            "fy9-mittaaminen-s8-c-tscale": round((g8 / 9.81) ** 0.5, 4),
+            "fy9-mittaaminen-s8-c-quad-c2": round(c2_8, 3), "fy9-mittaaminen-s8-c-quad-v0": round(v0_8, 3),
+            "fy9-mittaaminen-s8-c-quad-s0": round(c0_8, 4), "fy9-mittaaminen-s8-c-quad-g": round(g8q, 2),
+            "fy9-mittaaminen-s8-c-quad-rel": round((9.81 - g8q) / 9.81 * 100, 1)})
 
 # s9: a pendulum, the time of 10 swings t10 for six lengths L (cm); the model T = 2 pi sqrt(L/g) is linearised as T^2 = (4 pi^2/g) L.
 L9 = [20.0, 30.0, 40.0, 50.0, 60.0, 80.0]                     # cm

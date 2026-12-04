@@ -1077,7 +1077,7 @@
     "fy4-2"
    ],
    "figure": "fy4-2/fall-points",
-   "text": "Teräskuula pudotetaan korkealta ja kuvataan videolle. Videosta mitataan kuulan putoamismatka $s$ yhdeksällä ajanhetkellä $t$ välillä $0\\ldots 0{,}40\\,\\text{s}$, $0{,}05\\,\\text{s}$:n välein; hetkellä $t = 0$ kuula irtoaa pidikkeestä. Matkan lukemisen epävarmuudeksi arvioidaan $0{,}01\\,\\text{m}$; ajat tunnetaan kuvataajuudesta tarkasti. Kuvaajassa on mittauspisteet.",
+   "text": "Teräskuula pudotetaan korkealta ja kuvataan videolle. Videosta mitataan kuulan putoamismatka $s$ yhdeksällä ajanhetkellä $t$ välillä $0\\ldots 0{,}40\\,\\text{s}$, $0{,}05\\,\\text{s}$:n välein; ensimmäinen kuva ($t = 0$) on otettu heti sen jälkeen, kun kuula irtosi pidikkeestä, joten kuulalla on jo pieni nopeus. Matkan lukemisen epävarmuudeksi arvioidaan $0{,}01\\,\\text{m}$; ajat tunnetaan kuvataajuudesta tarkasti. Kuvaajassa on mittauspisteet.",
    "parts": [
     {
      "id": "a",
@@ -1085,8 +1085,8 @@
      "points": 5,
      "text": "Esitä aineisto kuvaajana, josta putoamiskiihtyvyys voidaan määrittää, ja sovita pisteisiin suora. Perustele kuvaajan valinta.",
      "hints": [
-      "Kuula putoaa levosta. Mikä yhtälö kuvaa matkaa ajan funktiona, ja miten saat siitä suoran yhtälön?",
-      "Levosta tasaisesti kiihtyvälle liikkeelle $s = \\tfrac{1}{2}gt^2$. Mitä suuretta pitää merkitä vaaka-akselille, jotta $s$ on sen suora funktio, ja mikä on suoran kulmakerroin?",
+      "Kuula putoaa vapaasti, ja sen alkunopeus on pieni. Mikä yhtälö kuvaa matkaa ajan funktiona likimain, ja miten saat siitä suoran yhtälön?",
+      "Likimain levosta lähtevälle tasaisesti kiihtyvälle liikkeelle $s \\approx \\tfrac{1}{2}gt^2$. Mitä suuretta pitää merkitä vaaka-akselille, jotta $s$ on sen suora funktio, ja mikä on suoran kulmakerroin?",
       "Laske $t^2$ jokaiselle ajalle (yksikkö $\\text{s}^2$) ja merkitse pisteet erillisinä. Sovita yksi suora pisteiden lomaan ja katso, kuinka lähellä origoa se leikkaa pystyakselin verrattuna lukemisen epävarmuuteen $0{,}01\\,\\text{m}$."
      ],
      "criteria": [
@@ -1101,7 +1101,7 @@
        "detail": "$t^2$ on laskettu jokaiselle ajalle oikein: $0$, $0{,}0025$, $0{,}0100$, $0{,}0225$, $0{,}0400$, $0{,}0625$, $0{,}0900$, $0{,}1225$ ja $0{,}1600\\,\\text{s}^2$, ja pisteet on merkitty erillisinä."
       },
       {
-       "text": "Perustelee: kuula putoaa levosta tasaisesti kiihtyen, $s = \\tfrac{1}{2}gt^2$, joten $s$ on suoraan verrannollinen aikaan $t^2$ ja kuvaaja on suora, jonka kulmakerroin on $\\tfrac{1}{2}g$.",
+       "text": "Perustelee: kuula putoaa tasaisesti kiihtyen ja sen alkunopeus on pieni, joten $s \\approx \\tfrac{1}{2}gt^2$, jolloin $s$ on likimain suoraan verrannollinen aikaan $t^2$ ja kuvaaja on likimain suora, jonka kulmakerroin on $\\tfrac{1}{2}g$.",
        "tag": "concept",
        "points": 1
       },
@@ -1168,7 +1168,7 @@
      "hints": [
       "Kuinka suuri on ero prosentteina? Onko paikallinen arvo $9{,}81\\,\\text{m/s}^2$ oman epävarmuusvälisi sisällä?",
       "Vertaa eroa epävarmuuteen $\\Delta g$: pieni ero voi johtua lukemisvirheestä, mutta suuri ei. Mitä virhelähteitä videomittauksessa on, jotka muuttavat kaikkia pisteitä samaan suuntaan?",
-      "Kokeile, miten $g = 2\\,\\dfrac{\\Delta s}{\\Delta(t^2)}$ muuttuu, jos matkan mittakaava tai ajan väli on väärin tietyn prosentin. Mieti myös, mihin suuntaan ilmanvastus muuttaisi tulosta."
+      "Kokeile, miten $g = 2\\,\\dfrac{\\Delta s}{\\Delta(t^2)}$ muuttuu, jos matkan mittakaava tai ajan väli on väärin tietyn prosentin. Mieti myös, mihin suuntaan ilmanvastus muuttaisi tulosta ja onko kuula ensimmäisessä kuvassa täsmälleen levossa."
      ],
      "criteria": [
       {
@@ -1184,10 +1184,10 @@
       {
        "key": "error_sources",
        "points": 1,
-       "detail": "Mahdollinen systemaattinen virhe: mittakaavan virhe noin $5{,}5\\,\\%$ tai kuvaväli noin $2{,}7\\,\\%$ pidempi kuin oletettu ($0{,}0514\\,\\text{s}$ eikä $0{,}05\\,\\text{s}$)."
+       "detail": "Tunnistaa, että ensimmäisessä kuvassa kuulalla on jo alkunopeus ($v_0 \\approx 0{,}13\\,\\text{m/s}$), joten $s = \\tfrac{1}{2}gt^2 + v_0 t + s_0$ ei ole tarkasti suora $t^2$:n suhteen ja suoran kulmakerroin tulee liian suureksi; $s(t)$:n toisen asteen sovitus antaa $g \\approx 9{,}77\\,\\text{m/s}^2$, noin $0{,}4\\,\\%$ paikallisesta arvosta. Hyväksytään myös mittakaavan virhe ($5{,}5\\,\\%$) tai kuvavälin virhe ($2{,}7\\,\\%$) mahdollisena lisäsyynä."
       },
       {
-       "text": "Ehdottaa tarkistuksen: mittakaava tunnetulla pituudella kuulan putoamissuoran tasosta, kuvataajuuden tarkistus ja toistetut pudotukset.",
+       "text": "Ehdottaa tarkistuksen: alkunopeuden huomioiminen toisen asteen sovituksella tai mittauksen aloittaminen irtoamishetkestä, mittakaava tunnetulla pituudella, kuvataajuuden tarkistus ja toistetut pudotukset.",
        "tag": "experiment",
        "points": 1
       }

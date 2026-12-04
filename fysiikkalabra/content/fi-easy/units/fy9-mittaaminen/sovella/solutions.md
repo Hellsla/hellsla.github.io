@@ -677,7 +677,7 @@ $$. Tulo on siis melkein vakio.
 
 *Koko tilavuus on mukana.* Ilman $V_0$:aa tulo $pV$ näyttäisi kasvavan, kun tilavuus kasvaa. Silloin aineistosta voisi päätellä väärin, että Boylen laki ei päde. Myös ainemäärä laskettaisiin väärästä tilavuudesta.
 
-*Johtopäätös.* Kun $V_0 = 1{,}8\,\text{ml}$ lisätään lukemaan, $p(V + V_0)$ on koko mittausalueella noin $2600\,\text{kPa} \cdot \text{ml}$. Vaihtelu on alle puoli prosenttia. Aineisto sopii siis yhteen mallin kanssa. Tämä tukee sitä, että oletukset pitivät paikkansa.
+*Johtopäätös.* Kun $V_0 = 1{,}8\,\text{ml}$ lisätään lukemaan, $p(V + V_0)$ on koko mittausalueella noin $2600\,\text{kPa} \cdot \text{ml}$. Vaihtelu on noin puoli prosenttia. Aineisto sopii siis yhteen mallin kanssa. Tämä tukee sitä, että oletukset pitivät paikkansa.
 
 ### Hyväksytään myös
 - b-kohdassa $(\tfrac{1}{p}, V)$-kuvaaja yksikössä $\tfrac{1}{\text{kPa}}$. Silloin kulmakerroin on $2600\,\text{kPa} \cdot \text{ml} = 2{,}60\,\text{J}$.
@@ -787,7 +787,7 @@ $$. Väli on sama kuin $15{,}0 \pm 0{,}6\,\text{cm}$. Tulos on kuitenkin ekstrap
 
 ### a)
 **Kysytty:** kuvaaja, jonka kulmakertoimesta $g$ saadaan, ja siihen sovitettu suora
-**Kuvaaja:** Levosta lähtevän kuulan kiihtyvyys on vakio (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*), joten $s = \tfrac{1}{2}gt^2$. Siksi $s$ on suoraan verrannollinen suureeseen $t^2$. Vaaka-akselille valitaan $t^2\ (\text{s}^2)$ ja pystyakselille $s\ (\text{m})$, jolloin pisteet asettuvat suoralle, jonka kulmakerroin on $\tfrac{1}{2}g$ (luku *Graafinen esitys ja suoran sovittaminen*). Jokainen aika korotetaan toiseen potenssiin, ja pisteet $(t^2,\,s)$ merkitään kuvaajaan:
+**Kuvaaja:** Putoavan kuulan kiihtyvyys on vakio (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*). Kun alkunopeus on pieni, $s \approx \tfrac{1}{2}gt^2$, joten $s$ on likimain suoraan verrannollinen suureeseen $t^2$. Vaaka-akselille valitaan $t^2\ (\text{s}^2)$ ja pystyakselille $s\ (\text{m})$, jolloin pisteet asettuvat suoralle, jonka kulmakerroin on $\tfrac{1}{2}g$ (luku *Graafinen esitys ja suoran sovittaminen*). Jokainen aika korotetaan toiseen potenssiin, ja pisteet $(t^2,\,s)$ merkitään kuvaajaan:
 
 | $t\ (\text{s})$ | $0$ | $0{,}05$ | $0{,}10$ | $0{,}15$ | $0{,}20$ | $0{,}25$ | $0{,}30$ | $0{,}35$ | $0{,}40$ |
 |---|---|---|---|---|---|---|---|---|---|
@@ -841,7 +841,7 @@ $$. Väli on sama kuin $15{,}0 \pm 0{,}6\,\text{cm}$. Tulos on kuitenkin ekstrap
   <foreignObject x="121.5" y="92" width="226" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$\tfrac{1}{2}g = k \approx 5{,}18\,\text{m/s}^2$</div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet asettuvat hyvin suoralle, joten malli $s \propto t^2$ sopii aineistoon.
+**Mallivastaus:** Pisteet asettuvat hyvin suoralle, joten malli $s \propto t^2$ sopii aineistoon likimain. Pisteet ovat kuitenkin hieman koveria, mikä johtuu kuulan alkunopeudesta (c-kohta).
 
 Suora ei ole pakotettu origon kautta. Sen vakiotermi on noin $0{,}01\,\text{m}$. Se on suunnilleen yhtä suuri kuin matkan lukemisen epävarmuus $0{,}01\,\text{m}$. Vakiotermi on pieni. Suoraa ei ole pakotettu origon kautta, joten vakiotermi ei vaikuta kulmakertoimeen.
 
@@ -889,7 +889,9 @@ $$ Ero on $0{,}54 : 0{,}147 \approx 3{,}7$-kertainen epävarmuuteen verrattuna. 
 
 *Ilmanvastus.* Ilmanvastus vastustaa kuulan liikettä. Se pienentäisi mitattua kiihtyvyyttä. Mitattu arvo on kuitenkin liian suuri, joten ilmanvastus ei selitä eroa.
 
-*Mahdolliset syyt.* Mittakaavan virhe: jos videon mittakaava yliarvioi pituudet noin $5{,}5\,\%$, myös $g$ on liian suuri.
+*Alkunopeus.* Ensimmäinen kuva on otettu vasta irtoamisen jälkeen, joten kuulalla on jo pieni nopeus $v_0$ ja $s = \tfrac{1}{2}gt^2 + v_0 t + s_0$ (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*). Silloin $s$ ei ole tarkasti suora funktio suureesta $t^2$: termi $v_0 t = v_0\sqrt{t^2}$ tekee $(t^2,\,s)$-pisteistä hieman koveria, ja niihin sovitettu suora on liian jyrkkä. Sovitus $s(t)$-aineistoon toisen asteen polynomilla antaa $s \approx 4{,}88\,t^2 + 0{,}126\,t + 0{,}001$ eli $g = 2 \cdot 4{,}88\,\text{m/s}^2 = 9{,}77\,\text{m/s}^2$ ja $v_0 \approx 0{,}13\,\text{m/s}$. Tämä poikkeaa paikallisesta arvosta vain noin $0{,}4\,\%$. Ero $5{,}5\,\%$ on siis mallin eikä satunnaisen lukemisen virhe: origon kautta kulkeva malli $s = \tfrac{1}{2}gt^2$ ei kuvaa liikettä, jolla on alkunopeus, ja $(t^2,\,s)$-suoran kulmakerroin tulee liian suureksi. Suoran vakiotermi $0{,}01\,\text{m}$ kuuluu samaan ilmiöön.
+
+*Muut mahdolliset syyt.* Alkunopeus riittää selittämään koko eron, mutta muutkin systemaattiset virheet kasvattaisivat tulosta. Mittakaavan virhe: jos videon mittakaava yliarvioi pituudet noin $5{,}5\,\%$, myös $g$ on liian suuri.
 
 Aikaskaalan virhe: $g = 2s/t^2$. Jos todellinen kuvaväli on pidempi kuin oletettu $0{,}05\,\text{s}$, ajat on arvioitu liian pieniksi. Silloin laskettu $g$ on liian suuri. Jotta mitattu $10{,}35\,\text{m/s}^2$ olisi todellisuudessa $9{,}81\,\text{m/s}^2$, kuvavälin pitäisi olla $$
 \begin{aligned}
@@ -898,7 +900,7 @@ Aikaskaalan virhe: $g = 2s/t^2$. Jos todellinen kuvaväli on pidempi kuin oletet
 \end{aligned}
 $$ Se on noin $2{,}7\,\%$ pidempi kuin oletettu. Kuvataajuus olisi silloin pienempi kuin nimellinen.
 
-*Parannukset.* Mittakaava kalibroidaan tunnetulla pituudella kuulan putoamissuoran tasossa. Kuvataajuus tarkistetaan. Pudotus toistetaan useita kertoja.
+*Parannukset.* Alkunopeus otetaan huomioon sovittamalla $s(t)$ toisen asteen polynomilla tai aloittamalla mittaus täsmälleen irtoamishetkestä. Mittakaava kalibroidaan tunnetulla pituudella kuulan putoamissuoran tasossa. Kuvataajuus tarkistetaan. Pudotus toistetaan useita kertoja.
 
 ### Yleisiä virheitä
 - a-kohdassa piirretään $(t,s)$-kuvaaja ja sovitetaan siihen suora, vaikka pisteet muodostavat käyrän, tai pisteet yhdistetään murtoviivaksi.

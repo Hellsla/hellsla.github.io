@@ -1077,7 +1077,7 @@
         "fy4-2"
       ],
       "figure": "fy4-2/fall-points",
-      "text": "A steel ball is dropped from a height and filmed on video. From the video the distance $s$ the ball has fallen is measured at nine moments $t$ in the range $0\\ldots 0.40\\,\\text{s}$, at intervals of $0.05\\,\\text{s}$; at $t = 0$ the ball leaves the holder. The uncertainty of reading the distance is estimated to be $0.01\\,\\text{m}$; the times are known exactly from the frame rate. The graph shows the measured points.",
+      "text": "A steel ball is dropped from a height and filmed on video. From the video the distance $s$ the ball has fallen is measured at nine moments $t$ in the range $0\\ldots 0.40\\,\\text{s}$, at intervals of $0.05\\,\\text{s}$; the first frame ($t = 0$) is taken just after the ball has left the holder, so the ball already has a small speed. The uncertainty of reading the distance is estimated to be $0.01\\,\\text{m}$; the times are known exactly from the frame rate. The graph shows the measured points.",
       "parts": [
         {
           "id": "a",
@@ -1085,8 +1085,8 @@
           "points": 5,
           "text": "Present the data as a graph from which the acceleration of free fall can be determined, and fit a straight line to the points. Justify your choice of graph.",
           "hints": [
-            "The ball falls from rest. Which equation describes the distance as a function of time, and how do you turn it into the equation of a line?",
-            "For motion from rest with uniform acceleration $s = \\tfrac{1}{2}gt^2$. Which quantity must go on the horizontal axis for $s$ to be a straight-line function of it, and what is the slope?",
+            "The ball falls freely and its initial speed is small. Which equation describes the distance as a function of time, approximately, and how do you turn it into the equation of a line?",
+            "For uniformly accelerated motion starting almost from rest $s \\approx \\tfrac{1}{2}gt^2$. Which quantity must go on the horizontal axis for $s$ to be a straight-line function of it, and what is the slope?",
             "Calculate $t^2$ for each time (unit $\\text{s}^2$) and mark the points as separate points. Fit one line through the middle of the points and see how close to the origin it crosses the vertical axis compared with the reading uncertainty $0.01\\,\\text{m}$."
           ],
           "criteria": [
@@ -1101,7 +1101,7 @@
               "detail": "$t^2$ has been calculated correctly for each time: $0$, $0.0025$, $0.0100$, $0.0225$, $0.0400$, $0.0625$, $0.0900$, $0.1225$ and $0.1600\\,\\text{s}^2$, and the points are marked as separate points."
             },
             {
-              "text": "Justifies: the ball falls from rest with uniform acceleration, $s = \\tfrac{1}{2}gt^2$, so $s$ is directly proportional to $t^2$ and the graph is a straight line whose slope is $\\tfrac{1}{2}g$.",
+              "text": "Justifies: the ball falls with uniform acceleration and its initial speed is small, so $s \\approx \\tfrac{1}{2}gt^2$, so $s$ is approximately proportional to $t^2$ and the graph is approximately a straight line whose slope is $\\tfrac{1}{2}g$.",
               "tag": "concept",
               "points": 1
             },
@@ -1168,7 +1168,7 @@
           "hints": [
             "How large is the difference as a percentage? Is the local value $9.81\\,\\text{m/s}^2$ inside your own uncertainty interval?",
             "Compare the difference with the uncertainty $\\Delta g$: a small difference can come from reading errors, a large one cannot. Which sources of error in video measurement move all the points in the same direction?",
-            "Try how $g = 2\\,\\dfrac{\\Delta s}{\\Delta(t^2)}$ changes if the distance scale or the time interval is wrong by some percentage. Also think in which direction air resistance would change the result."
+            "Try how $g = 2\\,\\dfrac{\\Delta s}{\\Delta(t^2)}$ changes if the distance scale or the time interval is wrong by some percentage. Also think in which direction air resistance would change the result, and whether the ball is exactly at rest in the first frame."
           ],
           "criteria": [
             {
@@ -1184,10 +1184,10 @@
             {
               "key": "error_sources",
               "points": 1,
-              "detail": "A possible systematic error: an error of about $5.5\\,\\%$ in the length scale, or a frame interval about $2.7\\,\\%$ longer than assumed ($0.0514\\,\\text{s}$ instead of $0.05\\,\\text{s}$)."
+              "detail": "Recognises that the ball already has an initial speed in the first frame ($v_0 \\approx 0.13\\,\\text{m/s}$), so $s = \\tfrac{1}{2}gt^2 + v_0 t + s_0$ is not exactly a straight line against $t^2$ and the slope comes out too large; a quadratic fit of $s(t)$ gives $g \\approx 9.77\\,\\text{m/s}^2$, about $0.4\\,\\%$ from the local value. An error in the length scale ($5.5\\,\\%$) or the frame interval ($2.7\\,\\%$) is also accepted as a possible additional cause."
             },
             {
-              "text": "Proposes a check: calibrating the scale with a known length in the plane of the falling line, checking the frame rate, and repeated drops.",
+              "text": "Proposes a check: allowing for the initial speed with a quadratic fit or starting the measurement at the moment of release, calibrating the scale with a known length in the plane of the falling line, checking the frame rate, and repeated drops.",
               "tag": "experiment",
               "points": 1
             }

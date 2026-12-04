@@ -677,7 +677,7 @@ $$ on the last, that is, almost constant.
 
 *The whole volume is included.* Without $V_0$ the product $pV$ would seem to grow with the volume, and one could wrongly conclude from the data that Boyle's law does not hold. The amount of substance would also be calculated from the wrong volume.
 
-*Conclusion.* When $V_0 = 1.8\,\text{ml}$ is added to the reading, $p(V + V_0)$ is about $2600\,\text{kPa} \cdot \text{ml}$ over the whole measured range, with less than half a percent of variation. So the data agree with the model, which supports the view that the assumptions held.
+*Conclusion.* When $V_0 = 1.8\,\text{ml}$ is added to the reading, $p(V + V_0)$ is about $2600\,\text{kPa} \cdot \text{ml}$ over the whole measured range, with about half a percent of variation. So the data agree with the model, which supports the view that the assumptions held.
 
 ### Hyväksytään myös
 - In part b, a $(\tfrac{1}{p}, V)$ graph in the unit $\tfrac{1}{\text{kPa}}$, in which case the slope is $2600\,\text{kPa} \cdot \text{ml} = 2.60\,\text{J}$.
@@ -787,7 +787,7 @@ $$, the same range as $15.0 \pm 0.6\,\text{cm}$. The result is, however, an extr
 
 ### a)
 **Find:** a graph whose slope gives $g$, and the line fitted to it
-**Graph:** When a ball falls from rest the acceleration is constant (chapter *Acceleration and uniformly accelerated motion*), so $s = \tfrac{1}{2}gt^2$. Therefore $s$ is directly proportional to $t^2$. $t^2\ (\text{s}^2)$ is chosen for the horizontal axis and $s\ (\text{m})$ for the vertical axis, so that the points lie on a straight line whose slope is $\tfrac{1}{2}g$ (chapter *Graphing and fitting a straight line*). The time is squared for each point, and the points $(t^2,\,s)$ are marked in the graph:
+**Graph:** The acceleration of a falling ball is constant (chapter *Acceleration and uniformly accelerated motion*). When the initial speed is small, $s \approx \tfrac{1}{2}gt^2$, so $s$ is approximately proportional to $t^2$. $t^2\ (\text{s}^2)$ is chosen for the horizontal axis and $s\ (\text{m})$ for the vertical axis, so that the points lie on a straight line whose slope is $\tfrac{1}{2}g$ (chapter *Graphing and fitting a straight line*). The time is squared for each point, and the points $(t^2,\,s)$ are marked in the graph:
 
 | $t\ (\text{s})$ | $0$ | $0.05$ | $0.10$ | $0.15$ | $0.20$ | $0.25$ | $0.30$ | $0.35$ | $0.40$ |
 |---|---|---|---|---|---|---|---|---|---|
@@ -841,7 +841,7 @@ $$, the same range as $15.0 \pm 0.6\,\text{cm}$. The result is, however, an extr
   <foreignObject x="121.5" y="92" width="226" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px">$\tfrac{1}{2}g = k \approx 5.18\,\text{m/s}^2$</div></foreignObject>
 </svg>
 
-**Model answer:** The points lie well on a straight line, so the model $s \propto t^2$ fits the data.
+**Model answer:** The points lie well on a straight line, so the model $s \propto t^2$ fits the data approximately. The points are, however, slightly concave, which is due to the initial speed of the ball (part c).
 
 The line is not forced through the origin. Its constant term is about $0.01\,\text{m}$, roughly the size of the reading uncertainty of the distance, $0.01\,\text{m}$. It is small, and because the line is not forced through the origin, it does not affect the slope.
 
@@ -889,7 +889,9 @@ $$ that is $0.54 : 0.147 \approx 3.7$ times the uncertainty. The value $9.81\,\t
 
 *Air resistance.* Air resistance opposes the motion of the ball, so it would decrease the measured acceleration. The measured value is, however, too large, so air resistance does not explain the difference.
 
-*Possible causes.* An error in the scale: if the distances were measured from the video with a scale in which length is overestimated by about $5.5\,\%$, $g$ is overestimated too.
+*Initial speed.* The first frame is taken only after release, so the ball already has a small speed $v_0$ and $s = \tfrac{1}{2}gt^2 + v_0 t + s_0$ (chapter *Acceleration and uniformly accelerated motion*). Then $s$ is not exactly a linear function of $t^2$: the term $v_0 t = v_0\sqrt{t^2}$ makes the points $(t^2,\,s)$ slightly concave, and a line fitted to them is too steep. A quadratic fit of the $s(t)$ data gives $s \approx 4.88\,t^2 + 0.126\,t + 0.001$, that is $g = 2 \cdot 4.88\,\text{m/s}^2 = 9.77\,\text{m/s}^2$ and $v_0 \approx 0.13\,\text{m/s}$. This differs from the local value by only about $0.4\,\%$. The $5.5\,\%$ difference is therefore an error of the model, not of random reading: the model $s = \tfrac{1}{2}gt^2$ through the origin does not describe a motion with an initial speed, and the slope of the $(t^2,\,s)$ line comes out too large. The constant term $0.01\,\text{m}$ of the line belongs to the same effect.
+
+*Other possible causes.* The initial speed is enough to explain the whole difference, but other systematic errors would also increase the result. An error in the scale: if the distances were measured from the video with a scale in which length is overestimated by about $5.5\,\%$, $g$ is overestimated too.
 
 An error in the time scale: $g = 2s/t^2$, so if the real frame interval is longer than the assumed $0.05\,\text{s}$, the times are underestimated and the calculated $g$ is too large. For the measured $10.35\,\text{m/s}^2$ to really be $9.81\,\text{m/s}^2$, the frame interval would have to be $$
 \begin{aligned}
@@ -898,7 +900,7 @@ An error in the time scale: $g = 2s/t^2$, so if the real frame interval is longe
 \end{aligned}
 $$ that is, about $2.7\,\%$ longer than assumed. The frame rate would then be lower than the nominal one.
 
-*Improvements.* The scale is calibrated with a known length in the plane of the falling line, the frame rate is checked and the drop is repeated several times.
+*Improvements.* The initial speed is allowed for by fitting $s(t)$ with a quadratic polynomial or by starting the measurement exactly at the moment of release. The scale is calibrated with a known length in the plane of the falling line, the frame rate is checked and the drop is repeated several times.
 
 ### Yleisiä virheitä
 - In part a a $(t,s)$ graph is drawn and a line is fitted to it although the points form a curve, or the points are joined with a broken line.
