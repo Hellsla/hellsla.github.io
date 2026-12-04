@@ -57,6 +57,19 @@ figure.unit-photo{width:62mm!important;margin:.5em auto!important}.intro-media i
 details.solution,.solution,.pad,.pad-open,button,.stage-no,.skip-link,
 .activity:not(.act-theory):not(.act-hook),details.opt:has(.activity:not(.act-theory):not(.act-hook)),
 a[href*="kasitetakomo"],a[href*="takomo"],#credits,.unit-credits{display:none!important}
+/* Chromium's PDF output sets this font's word spaces too narrow at book size (\"Q = 0.Siis\", \"J:sisäenergia\"; teacher 2026-12-04):
+   a little extra space between words gives the normal look (measured 0.10em; 0.16em is already wide) */
+main{word-spacing:.1em!important}
+/* a "Pysähdy ja mieti" answer is printed upside down in its place (teacher 2026-12-04, B 210), so it is not read at once;
+   the label "Vastaus" stays upright. The other answers, solutions and hints are left out of the book altogether. */
+.st-flip{transform:rotate(180deg)!important;text-align:right!important}
+/* a formula card inside a coloured box (Pysähdy ja mieti, example, goals, misconception, notice, concept card) has no white
+   card, border or shadow of its own in print (teacher 2026-12-04: "no reason for the white background"); a table keeps its white */
+.stop-think .eq-chain,.example .eq-chain,.worked .eq-chain,.intro-aside .eq-chain,details.opt .eq-chain,.notice .eq-chain,.kc .eq-chain,
+.stop-think .katex-display,.example .katex-display,.intro-aside .katex-display,details.opt .katex-display,.notice .katex-display
+{background:transparent!important;border:0!important;box-shadow:none!important}
+/* a concept-card term is a bold word of the sentence that kortit.js wraps in a button: the word stays, the button look goes */
+main button.kc-term-btn,main .kc-term-btn{display:inline!important;border:0!important;background:none!important;padding:0!important;margin:0!important;font:inherit!important;color:inherit!important;text-decoration:none!important;box-shadow:none!important}
 /* the photo credits list at the end of a chapter is left out: every photo's caption names its author and licence */
 /* a table prints flat: no scroll-cue shadows at its edges (they printed as grey bands), nothing hidden by scrolling */
 table{background:#fff!important;overflow:visible!important}
@@ -104,6 +117,12 @@ def render_chapter(page, f, url, label):
     title = page.evaluate("() => { const h = document.querySelector('main h1'); if (!h) return document.title; "
                           "const c = h.cloneNode(true); c.querySelectorAll('.katex-mathml').forEach((m) => m.remove()); "
                           "return c.innerHTML.trim(); }")
+    # the whole content of a "Pysähdy ja mieti" answer (paragraphs, formulas, lists) is one block turned 180 degrees (teacher
+    # 2026-12-04, B 210); the summary "Vastaus" stays upright
+    page.evaluate("""() => { for (const d of document.querySelectorAll('.stop-think-a')) {
+      const w = document.createElement('div'); w.className = 'st-flip';
+      for (const c of [...d.childNodes]) if (!(c.nodeType === 1 && c.tagName === 'SUMMARY')) w.appendChild(c);
+      d.appendChild(w); } }""")
     page.add_style_tag(content=BOOK_CSS)
     box = (f'<div class="book-qr">{qr_svg(url)}<p>{html.escape(label)}:<br>'
            f'<span class="u">{html.escape(url.replace("https://", ""))}</span></p></div>')
@@ -128,6 +147,18 @@ def render_chapter(page, f, url, label):
         const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
         img.removeAttribute('srcset'); img.src = c.toDataURL('image/jpeg', 0.82);
         await img.decode().catch(() => {});
+      }
+      // a raster picture inside an inline SVG figure (<image href>) is the same: 1600 px lossless otherwise
+      for (const el of document.querySelectorAll('main svg image')) {
+        const src = el.getAttribute('href') || el.getAttributeNS('http://www.w3.org/1999/xlink', 'href') || '';
+        if (!src || /\\.svg($|[?#])/i.test(src) || src.startsWith('data:image/svg')) continue;
+        const im = new Image(); im.src = new URL(src, document.baseURI).href;
+        if (!await im.decode().then(() => true, () => false) || !im.naturalWidth) continue;
+        const scale = Math.min(1, 900 / im.naturalWidth);
+        const c = document.createElement('canvas');
+        c.width = Math.round(im.naturalWidth * scale); c.height = Math.round(im.naturalHeight * scale);
+        const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height);
+        el.removeAttribute('xlink:href'); el.setAttribute('href', c.toDataURL('image/jpeg', 0.82));
       } }""")
     page.evaluate("(b) => { const h = document.querySelector('main h1'); "
                   "const q = h.closest('.intro-head')?.querySelector('blockquote') || h; q.insertAdjacentHTML('afterend', b); }", box)
@@ -137,7 +168,7 @@ def render_chapter(page, f, url, label):
 FONTS = SITE / "vendor/fonts"
 BRAND = SITE / "brand"
 SITE_HOME = "https://ruukkilab.fi/"
-# the covers in the site's colours, kept light for a school printer (teacher 2026-11-07): cream paper with the
+# the covers in the site's colours, kept light for a school printer (teacher 2026-11-07): white paper (teacher 2026-12-04: no cream, the printer's unprinted edge must not show) with the
 # Ruukkilabra wordmark (its subtitle is part of the logo), the course in forest green over a thin green and copper
 # rule, the school's logo in black; the back cover has the site's address with a QR code. Covers have no margins.
 FRONT_CSS = """
@@ -145,7 +176,7 @@ FRONT_CSS = """
 @font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;src:url(%(jakarta)s) format("woff2")}
 @page{size:A5;margin:16mm 15mm}@page cover{margin:0}
 html,body{margin:0}body{font-family:"Plus Jakarta Sans",Arial,sans-serif;color:#14171e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.cover{page:cover;box-sizing:border-box;width:148mm;height:209.5mm;display:flex;flex-direction:column;background:#f7f3ec;
+.cover{page:cover;box-sizing:border-box;width:148mm;height:209.5mm;display:flex;flex-direction:column;background:#fff;
   padding:22mm 16mm 16mm;overflow:hidden}
 .logo{display:block;width:92mm;height:auto}
 .rule{height:1.6mm;margin:30mm 0 9mm;background:linear-gradient(to right,#1a4b2e 0 72%%,#d76a10 72%% 100%%);width:40mm}

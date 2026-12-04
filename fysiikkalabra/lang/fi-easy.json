@@ -3212,6 +3212,7 @@
   "koetila": {
     "eyebrow": "FY9 · Koetila",
     "mini_lead": "Aikaa on {{minutes}} min. Pisteitä on enintään {{points}} p. Vihjeet, palautteet ja mallivastaukset aukeavat, kun lopetat kokeen.",
+    "abitti_link": "Abitti 2 -ohje",
     "nojs": "Koetila tarvitsee JavaScriptin. Ilman sitä sivu ei ole koetilassa. Silloin vihjeet ja mallivastaukset eivät ole lukossa.",
     "panel_lead": "Koetila: koe on ajastettu. Vihjeitä ja mallivastauksia ei näe, ennen kuin lopetat kokeen.",
     "title_osa1": "Minikoe 30 min: Osa I",

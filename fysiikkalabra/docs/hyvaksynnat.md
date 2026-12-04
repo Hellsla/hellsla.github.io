@@ -677,3 +677,35 @@ Opettaja kysyi, pitääkö esitys Ruukkilabran toiminnasta vielä paikkansa. Koo
 
 Opettajan vastaus sanatarkasti: "Päivitä".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 211, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 09.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa #1079:n (44.3 a, fy9-mittaaminen) kuvakaappaukset (Taitopolku-osio kuvineen tangentti ja pinta-ala; inquiry Nopeus tangentista, Työ pinta-alasta, Kirjoita koevastaus; Sovella s9 Heilurin pituus ja jaksonaika, s10 Auton jarrutus; "Kahdeksan" → "Kymmenen", 75 → 90 min; suorat lainausmerkit korjataan) ja kysyi: "1. #1079: hyväksytkö uudet tekstit ja kuvat? 2. #1079: sallitko 4. kierroksen tehtävän s8 korjaukselle (kuvan alkunopeus)? 3. #1080: lisätäänkö minikoesivulle linkki 'Abitti 2 -ohje'?" (#1080: linkki "Abitti 2 -ohje" / en "Abitti 2 guide" minikoesivun otsikon lead-kappaleen alle, ennen sääntölistaa, → tvt-abitti2.html.)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 212 | #1079 (head 1a5a29fc) | fy9-mittaaminen: Taitopolku, 3 inquiry-tehtävää, s9, s10, kuvat tangentti ja pinta-ala, minuutit | Tekstit ja kuvat sellaisinaan (lainausmerkkikorjaus mukaan lukien). en ja fi-easy A1:n mukaan. |
+| 213 | #1079 | fy9-mittaaminen s8 ja katselmointikierrokset | Neljäs katselmointikierros s8:n korjaukselle (tehtäväteksti/selitys vastaamaan kuvan alkunopeutta; c-kohdan väli). |
+| 214 | #1080 | Minikoesivu (koetila) | Linkki "Abitti 2 -ohje" (fi, fi-easy) / "Abitti 2 guide" (en) ehdotettuun paikkaan. |
+
+Opettajan vastaus sanatarkasti: "ok kaikille".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 212–214, docs/hyvaksynnat.md`. s8:n uusi tekstimuoto näytetään opettajalle ennen yhdistämistä.
+
+### B 2026-12-04 klo 11.5x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa #1083:n (44.4 FY9-etusivu) ennen/jälkeen-kuvan ja tekstit: uusi rivi "Oma lukusuunnitelma" (fi, fi-easy) / "My study plan" (en) tekstilinkkinä Valmentaja-laatan alla (linkki FY9-valmentaja.html#coach-path; ei uusia kortteja tai painikkeita; sivu 390 px: +63 px) ja kysyi: "1. Do you approve the text 'Oma lukusuunnitelma' / 'My study plan'? 2. Should the box it links to also be renamed 'Oma lukusuunnitelma'? Today the box is called 'Kertauspolku' ('Revision path')."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 215 | #1083 (head 175a7de0) | FY9-etusivu ja Valmentaja-sivu | Rivi "Oma lukusuunnitelma" (fi, fi-easy) / "My study plan" (en) tekstilinkkinä Valmentaja-laatan alle; Valmentaja-sivun laatikon otsikko "Kertauspolku" (en "Revision path") → "Oma lukusuunnitelma" / "My study plan" (coach.path_h). |
+
+Opettajan vastaus sanatarkasti: "Yes yes".
+
+Muut opettajan päätökset samasta keskustelusta (koordinaattorin chat 2026-12-04; ei uutta tekstiä; ohjaavat #1082:ta ja #1084:ää):
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 216 | #1082 | Vihkojen kannet | Kansista pois kermanvärinen tausta (valkoinen kansi), koska tulostin jättää tulostumattoman reunan. Opettajan sanat: "Se jättää myös vaaleat reunat, haluan ne pois." |
+| 217 | #1084 | Vihkojen jako osiin | Vihkot tehdään osina ("Part 1, Part 2"), jotta tulostin voi taittaa ja nitoa ne. Opettajan sanat: "Ok, then I need to do these booklets in a way like 'part 1, part 2'". Osan sisältö, tiedostot ja numerointi ehdotetaan erikseen (#1084 suunnitelma). |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 215, docs/hyvaksynnat.md` (216–217 ohjaavat päätöksiä, eivät tekstikirjauksia).
