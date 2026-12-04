@@ -1,21 +1,20 @@
-VERDICT: PASS
-CONTENT-HASH: 3b228bb03c7f5970
+VERDICT: FAIL
+CONTENT-HASH: 74c4030f703fd4e8
 
-Round 2 delta review of the changed hints in `sovella/tasks.json` (git diff HEAD~1): s1 b hint 2, s2 c hint 3, s4 c hint 1, s6 c hint 2, s6 d hint 3, s7 b hint 3, s7 c hint 3, s8 c hint 3. Nothing else changed.
+Full review, round 1: the unit texts and the Sovella set.
 
 ## Blocking
-None.
+- **[A] s9 c, Hyväksytään myös** accepts "virheeksi 22 %". The task asks for the error relative to $R_\text{s}$ (27,8 %), the rubric asks for $R_\text{A}/R_\text{s}$, and Yleisiä virheitä calls 22 % a mistake. Delete the bullet.
+- **[A] s9 b/c significant figures.** The criterion and the solution say $R = 2{,}30\,\Omega$ has three figures "koska lukemat ovat kolminumeroisia". But $\Delta U = 0{,}92\,\text{V}$ and $\Delta I = 0{,}40\,\text{A}$ have two, so $R \approx 2{,}3\,\Omega$ and $R_\text{s} \approx 1{,}8\,\Omega$, as the answers already store. $E = 4{,}52\,\text{V}$ is right. In c Järkevyys, "yhtä pieni kuin mittarin" is false (1,8 vs 0,50 Ω).
+- **[A] s6 c:** $\mu_0 \ge 0{,}42$, but $a/g = 0{,}4247$. An "at least" limit rounds up (P7), so $\mu_0 \ge 0{,}43$.
+- **[B] s10 c:** the criterion requires $\Delta(\sin\alpha) \approx \cos\alpha\,\Delta\alpha$, a derivative the task does not give. Also accept the extreme-value method ($\sin 20{,}5^\circ - \sin 20^\circ$ gives 2,4 % and 0,31 %).
 
 ## Polish
-None.
+- inquiry `tehtavat` says "Kahdeksan" tasks, but there are ten. teacher.md says "kolme" home tasks, but six are listed.
+- `asetelma` aria-label says "eristetyssä kupissa", but the text and the drawing show an open cup.
+- `voimakuvio` aria-label says F_liike starts "keskipisteestä", but the arrow is drawn from the front face.
+- s10 a "kolmen merkitsevän numeron": n is about ±0,06.
 
 ## Checked
-- s1 b hint 2: the tilting limit is now named as the static-friction limit $\mu_0 N$ and the student is asked which forces balance along the board, so the hint no longer gives $\tan\alpha_0$ outright; agrees with the rubric and solution ($\mu_0 = \tan\alpha_0$, pulling $N = mg$).
-- s2 c hint 3: $2{,}0\,\text{kJ/(kg}\cdot\text{K)} = 2000\,\text{J/(kg}\cdot\text{K)}$ in LaTeX; $t = 160\,\text{s}$ still left to compute.
-- s4 c hint 1: wording only, same physics.
-- s6 c hint 2: $N = mg$ moved to hint 3 only; inequality $F_{\mu 0} \le \mu_0 N$ unchanged, no duplication.
-- s6 d hint 3: $1{,}05^2 = 1{,}1025$, $10{,}25\,\%$; the hint asks the slope's direction ($s = kv^2$, $k$ decreases, $a = 1/(2k)$ increases) and leaves linking the percentage to $a$ and its sign to the student. Answer $10\,\%$ consistent.
-- s7 b hint 3: slope of fitted line or per-point ratios, error as half the range of ratios: consistent with hint 2, rubric and $\mu = 0{,}215$.
-- s7 c hint 3: grammar fix only.
-- s8 c hint 3: round-1 polish adopted (offset subtracted, matching part d).
-- No hint states a final answer; decimal commas.
+- My own script recomputed every number from the task data. All match answers.py: s2–s10 (s4 fit k 4,020, b 0,103; s6 origin fit 0,1205; s7 residuals ≤ 0,09 N; s8 against the fy7-3 data; s10's +2° offset), the inquiry numerics, mistakes and spring table, the water example (4755 ± 88, 13 %, 12 % leak), the crate forces and the oil fit (0,909; 52,2 g).
+- Every choice has exactly one correct option, with right feedback. Force diagrams and the wrong= errors are right. Points add up. Data is labelled invented or simulated. Scope is FY1–FY8. The measurement guardrails and the sisäenergia wording are followed.
