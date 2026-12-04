@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 45521987d08eeb5b
+CONTENT-HASH: 3a46eadef1e940ca
 
 ## Blocking
 
 ## Polish
-- [Minor] sovella-390-13 (#31), Työ pinta-alasta, Annettu — the pairs "(x1; F1) = (4,0 cm; 3,0 N)" break after the semicolon so each pair is split over two lines — keep each pair on one line or break between the pairs.
-- [Minor] selita-390-6 (#15) — reading table: the unit column is narrow and the middle column hyphenates a lot ("ku-vaajasta") — widen the middle column.
-- [Minor] selita-390-7 (#16) — two data tables (cm and m) stack with the same t column; readable, a caption would help.
-- [Minor] tangentti figure (#16) — the label "Δt = 2,0 s" sits right on the axis next to the green segment; legible but tight.
+- [Minor] s8 task figure (fall-points) — the t=0 point sits on the axis line and the first points overlap the origin label area; legible, but a little tight at 390 px.
+- [Minor] s8 Yleisiä virheitä — straight quotes around "mittausvirheeksi"; use Finnish quotes ("..." as ”...”) as elsewhere in the unit.
+- [Minor] s8 Mallivastaus — the t² and s tables stack as long single columns at 390 px (about 700 px tall); readable, a short caption would help.
+- [Minor] selita-390-6/-7 (#15, #16) — reading table's middle column hyphenates a lot; two stacked tables lack a caption (carried from round 3).
 
 ## Checked
-- Contact sheet 3; captures opened at full size: sovella-390-12, -13, -14 (task Työ pinta-alasta in full: statement, hints 1-3, solution Annettu to Järkevyys), selita-390-6, -7, -8.
-- Round 2 findings fixed: no red "\cdotpm" source, "0,48 N · m = 0,48 J" renders correctly; Vihje 3 and the Sijoitus rows (Δx = 0,120 m − 0,040 m, W = ½(3,0 N + 9,0 N) · 0,080 m) are now on their own rows and fully inside the card at 390 px; no clipping. Grep finds no "·" left inside \text.
-- New figures: tangentti (curve, dashed extrapolation, tangent through (1,0) and (3,2), Δt and Δs brackets, points distinct from the line, units on axes) and pinta-ala (v-t line, green triangle, 1,5 m/s and 3 s marked, consistent scale and labels). Both read at 390 px; the figures agree with the worked numbers (1,0 m/s, 2,25 m).
-- Not opened at full size: 1280 captures, the s3/s6/s8 solution graphs, anatomia and linearisointi (seen only in contact sheets).
+- Contact sheets 1-4 (captures #1-#48) and the 1280 exercises capture #72; the s tasks are closed cards in the shipped captures, so I rendered the built page myself at 390 px with every box open (headless Chromium, ?ratkaisut=1) and opened the s8 card in full (text, task figure, hints 1-3, a-c model answer, rubric, Yleisiä virheitä, Hyväksytään myös).
+- New figures at 1.5x: s8-kuvaaja (t² against s, nine points, one line, two ringed reading points, k = g/2 label inside the plot, units on both axes) and s6-kuvaaja (V against 1/p, ten points, dashed extrapolation to the V axis, intercept ringed and labelled -V0 ≈ -1,8 ml, scale break shown by the axis start). Points distinct from the model line, extrapolation dashed, units present, labels LaTeX, no overlap; both agree with the stated values (5,18 m/s², 2,6 MPa·ml). s5-kuvaaja also looked at.
+- s8: no horizontal overflow (page scrollWidth 390); the data table stacks on a phone and stays inside the card; formulas, Sijoitus rows and the rubric rows inside the card; no red KaTeX source.
+- Not re-opened: 1280 captures other than exercises, s3 graphs, teacher notes.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

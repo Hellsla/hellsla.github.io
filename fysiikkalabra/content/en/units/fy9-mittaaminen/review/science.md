@@ -1,41 +1,27 @@
 VERDICT: PASS
-CONTENT-HASH: 059fa9d5cce35da7
+CONTENT-HASH: 3c83167fcb698441
 
-Full review, round 3 (work queue 44.3 a): en unit (unit.md, inquiry.json, teacher.md) together with the Sovella task set s1–s10. The changes since aa8a202468d79f74 were judged, and every number was recomputed again.
+Full review, round 4 (work queue 44.3 a): en unit (unit.md, inquiry.json, teacher.md) together with the Sovella task set s1–s10. The changes since 059fa9d5cce35da7 (commit 3491af6133: s8 initial speed, s6 d wording, quotation marks in unit.md) were judged, and the changed numbers were recomputed.
 
 ## Blocking
 None.
 
 ## Polish
-1. s2 c, reasonableness: a $2\,\%$ relative uncertainty of $783\,\text{kg/m}^3$ is about $\pm 16\,\text{kg/m}^3$. "About $\pm 20$" is a coarse rounding. It is harmless, but "about $\pm 15\,\text{kg/m}^3$" would match the stated $2\,\%$.
-2. s9 a: the solution table and the rubric now give $T = 0.90\,\text{s}$ and $T^2 = 0.81\,\text{s}^2$, which is correct. The round-2 polish item is fixed.
+1. s8 c, rubric `error_sources`: the detail lists the quadratic-fit numbers ($g \approx 9.77\,\text{m/s}^2$, $0.4\,\%$). It could say that recognising the initial speed and the direction of its effect is enough for the point, and that the fit itself is not required.
+2. s2 c (carried over from round 3): "about $\pm 20\,\text{kg/m}^3$" is a coarse rounding of $2\,\%$ of $783\,\text{kg/m}^3$ ($\approx 16$).
 
 ## Checked
-- I wrote my own numpy script (least squares and a brute-force search for the limiting lines through the error bars) and compared it with answers.py and the solutions. Everything agrees:
-  - s1: $7.29\,\text{m/s}$, $26.3\,\text{km/h}$, $\Delta v = 0.123$
-  - s2: $102\,\mu\text{m}$, $79.8\,\text{g/m}^2$, $783\,\text{kg/m}^3$
-  - s3: $0.918$/$118.65$ (read $0.919$/$118.6$), limits $0.9085$–$0.932$; with row 60 the slope is unchanged and $b$ is $119.7$
-  - s4: $1.0205$, $750\,\text{g}$
-  - s5: $0.477$/$0.358$, limits $0.464$–$0.4915$; keeping the point leaves the slope unchanged
-  - s6: $pV$ rises monotonically by $8.1\,\%$, $C = 2.603\,\text{J}$, $V_0 = 1.77\,\text{ml}$, $n = 1.06 \cdot 10^{-3}\,\text{mol}$, $p(V+V_0)$ varies by under $0.5\,\%$
-  - s7: $30.0\,\text{N/m}$, limits $28.83$/$31.27$, $x$ intercepts $-0.20$/$+0.27\,\text{cm}$, $15.0 \pm 0.6\,\text{cm}$
-  - s8: slope $5.175$, $s_0 = 0.010\,\text{m}$, maximum residual $0.008\,\text{m}$, limits $5.094$–$5.2415$, intercept range $+0.003$…$+0.012\,\text{m}$, no line through the origin fits; $5.5\,\%$, frame interval $0.0514\,\text{s}$
-  - s9: $k = 4.039$, $g = 9.78$, $T(1.50\,\text{m}) = 2.46\,\text{s}$
-  - s10: $-2.99\,\text{m/s}^2$, trapezium area $67.5\,\text{m}$, stop at $7.02\,\text{s}$, $-2.9\,\text{m/s}$ at $8\,\text{s}$
-- Physics and the direction of each error are correct:
-  - s1 d: start and stop delays
-  - s6 d: fast compression raises the product and a leak lowers it
-  - s8 c: air resistance cannot explain a $g$ that is too large; a longer real frame interval gives a $g$ that is too large
-  - s9 c: a large amplitude makes $g$ come out too small
-  - s10 c: extrapolating past the stop is invalid
-- Rubrics: every criterion asks only what the task gives and what the solution shows. `practice.py check` OK, 140 points.
-- Diff since round 2:
-  - "Interpolation is usually reliable" is a correct qualification.
-  - $1.0\,\text{m/s}$ is unchanged in value.
-  - Lift feedback: $870/7.0 = 124.3\,\text{cm/s}$ is indeed a tangent point's height over its time, and the new wording is correct.
-  - Spring hint and solution: $\Delta x = 0.080\,\text{m}$ and $W = 0.48\,\text{J}$ are correct.
-  - teacher.md "slope of a straight line" matches s10 a.
-- Inquiry numeric answers recomputed: $2.7\,\%$, $79\,\text{N/m}$, $1.24\,\text{m/s}^2$, $10.0\,\text{min}$, $1.5\,\text{m/s}$, $0.48\,\text{J}$, $28\,\text{kg/m}^3$.
-- Unit text: the formulas, the linearisations and their conditions (from rest, $t$ from the start; constant $n$ and $T$), the rounding rules and the worked example ($1.0\,\text{m/s}$, area $2.25\,\text{m}$) are correct.
-- Scope: earlier-course content only.
+- I wrote my own numpy script and compared it with answers.py and the solutions:
+  - s8, linear $(t^2, s)$ fit: slope $5.175$, intercept $0.0100\,\text{m}$, $g = 10.35\,\text{m/s}^2$, maximum residual $0.008\,\text{m}$.
+  - The residuals are negative at both ends and positive in the middle, so the points really are concave, as part a now says.
+  - s8, quadratic fit of $s(t)$: $4.884\,t^2 + 0.1257\,t + 0.0013$, so $g = 9.77\,\text{m/s}^2$, $v_0 = 0.126\,\text{m/s}$ and the difference is $0.43\,\%$. The quadratic residuals are at most $0.0024\,\text{m}$.
+  - Consistency: $v_0/g = 0.013\,\text{s}$ after release, which gives a drop of $0.8\,\text{mm}$. This agrees with $s_0 \approx 0.001\,\text{m}$ and the first reading $0.002\,\text{m}$.
+  - Physics: $v_0\sqrt{t^2}$ is concave in $t^2$, so the fitted line is too steep and its intercept is positive. The new explanation, "error of the model", is correct, and it accounts for the whole difference.
+  - The task text now states that the ball already has a speed in the first frame. Hints, criteria and the model answer of part a now say "approximately" consistently, and there is no leftover "from rest".
+  - s8 points still add up: a 5, b 5, c 4.
+- s6 d: $p(V+V_0)$ varies by $0.50\,\%$ with $V_0 = 1.8\,\text{ml}$ and by $0.52\,\%$ with the fitted $1.772\,\text{ml}$. "About half a percent" is correct, and the round-3 "less than half a percent" was not.
+- unit.md: the diff only changes quotation marks, with no change of content.
+- The rest of the set is unchanged from round 3, and its numbers (s1–s10, inquiry numeric answers) agree with answers.py as reported then.
+- `practice.py check` OK.
+- Scope: earlier-course content only. The quadratic fit is offered as an improvement or check, not as a requirement.
 - The content hash was the same at the start and at the end.
