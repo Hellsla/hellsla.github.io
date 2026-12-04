@@ -720,3 +720,14 @@ Koordinaattori kertoi chatissa #1079:n (44.3 a, fy9-mittaaminen) tehtävän s8 v
 
 Opettajan vastaus sanatarkasti: "Yes and yes".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 218, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 16.2x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kertoi chatissa, että #1079:n (44.3 a, fy9-mittaaminen) layout-korjaus (360 ja 390 px) jakoi leveät kaavaketjut käsin riveiksi ilman sanamuutoksia. Unitin hashit muuttuivat, joten katselmoinnit ajettiin uudelleen (kuudes kierros, kaikki PASS fi, en ja fi-easy; head 2f1662baac). Kolmen katselmointikierroksen raja on ehdoton, ja B 218 salli vain viidennen kierroksen. Tiedekatselmoija huomautti käsin jaetuista kaavoista (talon sääntö "älä jaa käsin"; mathlayout.py ei jaa reveal- ja mallivastaustekstejä). Koordinaattori ehdotti: hyväksy kuudes kierros ja käsin jaetut kaavaketjut (suositus A).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 219 | #1079 (head 2f1662baac) | fy9-mittaaminen: kuudes katselmointikierros ja käsin jaetut kaavaketjut | Kuudes katselmointikierros (yksi lisäkierros B 218:n jälkeen) ja kaavaketjujen käsin jako riveiksi kohdissa #tyo-pinta-ala "Järkevyys", #koevastaus ja s9 "Mallivastaus" (fi, en, fi-easy). Ei sanamuutoksia. |
+
+Opettajan vastaus sanatarkasti: "#1079 kyllä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 219, docs/hyvaksynnat.md`.
