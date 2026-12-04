@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ebe98a22a12cb8f4
-SCOPE: delta md-paragraphs,numbers,reflow,typography from f7903aada0819615 base 64d4935
+CONTENT-HASH: c0d54568b62232f7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta (work queue 8g): I read all 13 changed Kaava steps on disk as aligned blocks.
-- L1-03 and L2-01 derive $\lambda = \ln 2/T_{1/2}$ from $N = N_0 e^{-\lambda t}$ at $t = T_{1/2}$.
-- L1-08 and L3-01 take ln of the decay law to get $t = T_{1/2}\ln(A_0/A)/\ln 2$. L2-05, L3-02 and L3-04 do the same for net rates and for the two-time ratio.
-- L2-02 goes from $A = \lambda N$ to $N = A T_{1/2}/\ln 2$. L2-04 adds $m = N m_\text{ydin}$, which gives the mass law.
-- L2-06 gives $R_0/4$ at $2T_{1/2}$. L3-03 cancels $A_0$ in the share $p$. L3-05 uses $\lambda_\text{eff} = \lambda_\text{fys} + \lambda_\text{bio}$, which gives $1/T_\text{bio} = 1/T_\text{eff} - 1/T_\text{fys}$. L2-09 subtracts the background $B$ before taking the logarithm.
-- All of the algebra above is correct.
-- The other changes only split paragraphs. In L1-09 the sentence on graph D was moved to its own paragraph unchanged: $800\,\text{kBq}\cdot e^{-1} = 294\,\text{kBq}$, recomputed. The L2-06 b) explanation and the L2-08 c), d) texts are also split only.
-- One script checked the answers: all 22 stored answers agree with answers.py within tolerance.
-- The hash was the same at the start and at the end.
+- Delta: the one changed line (solutions.md:243, fy8-9-L2-05 Vastaus), judged in context with lines 235–245.
+- "noin $\pm 9\,\%$" now matches the stated reasoning: $\sqrt{72} = 8{,}49$, $8{,}49/64 = 13{,}3\,\%$, $\ln(283/64) = 1{,}487$, $13{,}3\,\% : 1{,}487 = 8{,}9\,\% \approx 9\,\%$ (recomputed). This resolves my previous Polish item.
+- If the scatter of $R_0$ is included as well ($\sqrt{291}/283/1{,}487 \approx 4\,\%$), the combined value is about $10\,\%$. The text bases its rough estimate on the dominant late point only, which is a fair simplification (C).
+- $T_{1/2} = 320\,\text{s}\cdot\ln 2/\ln(283/64) = 149{,}2\,\text{s}$ (recomputed), unchanged; the answer, tolerance, task data and answers.py are untouched by the diff.
+- Poisson scatter is still taken from the gross count $72$ and compared with the net count $64$, which is correct.
+- Hash (`--exercises --lang fi-easy`) `c0d54568b62232f7` at start and end.
