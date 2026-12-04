@@ -919,8 +919,8 @@ $$ that is, about $2.7\,\%$ longer than assumed. The frame rate would then be lo
 
 | $L\ (\text{m})$ | $0.200$ | $0.300$ | $0.400$ | $0.500$ | $0.600$ | $0.800$ |
 |---|---|---|---|---|---|---|
-| $T\ (\text{s})$ | $0.900$ | $1.10$ | $1.27$ | $1.42$ | $1.55$ | $1.80$ |
-| $T^2\ (\text{s}^2)$ | $0.810$ | $1.21$ | $1.61$ | $2.02$ | $2.40$ | $3.24$ |
+| $T\ (\text{s})$ | $0.90$ | $1.10$ | $1.27$ | $1.42$ | $1.55$ | $1.80$ |
+| $T^2\ (\text{s}^2)$ | $0.81$ | $1.21$ | $1.61$ | $2.02$ | $2.40$ | $3.24$ |
 
 The horizontal axis is $L\ (\text{m})$ and the vertical axis $T^2\ (\text{s}^2)$, with evenly spaced scales. The points $(L,\ T^2)$ are marked as separate points and one line is fitted between them. If $(L,\ T)$ were drawn, the points would form a curve from which a slope could not be read. The constant term of the line is about $-0.003\,\text{s}^2$, almost zero, as the model predicts. The line is still not forced through the origin.
 
@@ -962,7 +962,7 @@ The estimate is an extrapolation: $1.50\,\text{m}$ is $\tfrac{1.50}{0.80} \appro
 **Conversions:** $1\,\tfrac{\text{km}}{\text{h}} = \dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3.6}\,\tfrac{\text{m}}{\text{s}}$, so $v_1 = \dfrac{54.0}{3.6}\,\text{m/s} = 15.0\,\text{m/s}$ and $v_2 = \dfrac{11.0}{3.6}\,\text{m/s} = 3.06\,\text{m/s}$
 **Substitution:** $a = \dfrac{3.06\,\text{m/s} - 15.0\,\text{m/s}}{6\,\text{s} - 2\,\text{s}} = \dfrac{-11.9\,\text{m/s}}{4.0\,\text{s}} = -2.99\,\dfrac{\text{m}}{\text{s}^2}$
 **Answer:** $a \approx -2.99\,\text{m/s}^2$, three significant figures like the speeds. The minus sign tells that the acceleration is opposite to the velocity, that is the car slows down.
-**Reasonableness:** A deceleration of about $3\,\text{m/s}^2$ is clearly below $g$ and fits braking on a dry road. The rows $t = 3\,\text{s}$ and $t = 5\,\text{s}$ give $a = \dfrac{(21.5 - 43.0)/3.6\,\text{m/s}}{2\,\text{s}} = -2.99\,\text{m/s}^2$, the same value.
+**Reasonableness:** A deceleration of about $3\,\text{m/s}^2$ is moderate braking, clearly below $g$ (emergency braking is $7$–$9\,\text{m/s}^2$). The rows $t = 3\,\text{s}$ and $t = 5\,\text{s}$ give $a = \dfrac{(21.5 - 43.0)/3.6\,\text{m/s}}{2\,\text{s}} = -2.99\,\text{m/s}^2$, the same value.
 
 ### b)
 **Given:** the speeds of part a in $\text{m/s}$: $15.0$ at $0$–$2\,\text{s}$, then a steady decrease to zero at $7\,\text{s}$; $a = -3.0\,\text{m/s}^2$
@@ -971,7 +971,7 @@ The estimate is an extrapolation: $1.50\,\text{m}$ is $\tfrac{1.50}{0.80} \appro
 **Formula:** $s = v_0\,t_1 + \tfrac{1}{2}\,v_0\,t_2$, where $t_1 = 2.0\,\text{s}$ is the time of constant speed and $t_2 = 5.0\,\text{s}$ the braking time
 **Conversions:** The speed $v_0 = 54.0\,\text{km/h} = 15.0\,\text{m/s}$ (part a).
 **Substitution:** $s = 15.0\,\dfrac{\text{m}}{\text{s}} \cdot 2.0\,\text{s} + \dfrac{1}{2} \cdot 15.0\,\dfrac{\text{m}}{\text{s}} \cdot 5.0\,\text{s} = 30.0\,\text{m} + 37.5\,\text{m} = 67.5\,\text{m}$
-**Answer:** $s \approx 67.5\,\text{m}$, three significant figures like the speeds.
+**Answer:** $s \approx 67.5\,\text{m}$. Two significant figures ($68\,\text{m}$) are also justified, because the times $2.0\,\text{s}$ and $5.0\,\text{s}$ are given to two figures; both are accepted.
 **Reasonableness:** The braking distance $\dfrac{v_0^2}{2|a|} = \dfrac{(15.0\,\text{m/s})^2}{2 \cdot 3.0\,\text{m/s}^2} = 37.5\,\text{m}$ agrees with the area of the triangle. The mean speed is $\tfrac{67.5\,\text{m}}{7\,\text{s}} = 9.6\,\text{m/s}$, below the initial speed $15\,\text{m/s}$, as it should be.
 
 ### c)

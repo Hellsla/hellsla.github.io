@@ -568,7 +568,7 @@ Aineiston käsittelyn ketju on *taulukko → laskettu sarake → kuvaaja → ana
 
 Tangentti piirretään kosketuspisteeseen, ja sen kulmakerroin luetaan tangentin kahdesta kaukana toisistaan olevasta pisteestä, ei mittauspisteistä. Pinta-ala jaetaan suorakulmioihin ja kolmioihin. Koevastaukseen kirjoitetaan, mistä luettiin ja mitä se tarkoittaa: ”Tangentti kulkee pisteiden $(\ldots)$ ja $(\ldots)$ kautta, joten nopeus $v = \tfrac{\Delta s}{\Delta t} = \ldots$” tai ”Suoran alle jäävä kolmio: matka $s = \tfrac{1}{2} \cdot \ldots \cdot \ldots = \ldots$”.
 
-**Pätevyysalue.** Sovite pätee mitatulla alueella. Interpolointi eli arvo mitattujen pisteiden välissä on luotettavaa, ekstrapolointi alueen ulkopuolella vain mallin ennuste. Malli lakkaa pätemästä, kun sen oletus rikkoutuu: jousi ylittää kimmorajansa, heilurin heilahduskulma kasvaa suureksi tai auto pysähtyy, jolloin nopeus ei muutu enää negatiiviseksi. Ilmoita siksi väli, jolla tulos on mitattu.
+**Pätevyysalue.** Sovite pätee mitatulla alueella. Interpolointi eli arvo mitattujen pisteiden välissä on yleensä luotettavaa, ekstrapolointi alueen ulkopuolella vain mallin ennuste. Malli lakkaa pätemästä, kun sen oletus rikkoutuu: jousi ylittää kimmorajansa, heilurin heilahduskulma kasvaa suureksi tai auto pysähtyy, jolloin nopeus ei muutu enää negatiiviseksi. Ilmoita siksi väli, jolla tulos on mitattu.
 
 **Malliesimerkki.** Vaunu vierii rinnettä alas, ja loggeri lukee sen paikan $s$ puolen sekunnin välein (keksitty aineisto):
 

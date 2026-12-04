@@ -919,8 +919,8 @@ $$ eli noin $2{,}7\,\%$ pidempi kuin oletettu. Kuvataajuus olisi silloin nimelli
 
 | $L\ (\text{m})$ | $0{,}200$ | $0{,}300$ | $0{,}400$ | $0{,}500$ | $0{,}600$ | $0{,}800$ |
 |---|---|---|---|---|---|---|
-| $T\ (\text{s})$ | $0{,}900$ | $1{,}10$ | $1{,}27$ | $1{,}42$ | $1{,}55$ | $1{,}80$ |
-| $T^2\ (\text{s}^2)$ | $0{,}810$ | $1{,}21$ | $1{,}61$ | $2{,}02$ | $2{,}40$ | $3{,}24$ |
+| $T\ (\text{s})$ | $0{,}90$ | $1{,}10$ | $1{,}27$ | $1{,}42$ | $1{,}55$ | $1{,}80$ |
+| $T^2\ (\text{s}^2)$ | $0{,}81$ | $1{,}21$ | $1{,}61$ | $2{,}02$ | $2{,}40$ | $3{,}24$ |
 
 Vaaka-akselille tulee $L\ (\text{m})$ ja pystyakselille $T^2\ (\text{s}^2)$, tasaiset asteikot. Pisteet $(L,\ T^2)$ merkitään erillisinä ja niiden lomaan sovitetaan yksi suora. Jos $(L,\ T)$ piirrettäisiin, pisteet muodostaisivat käyrän, josta kulmakerrointa ei voisi lukea. Suoran vakiotermi on noin $-0{,}003\,\text{s}^2$, eli lähes nolla, kuten malli ennustaa. Suoraa ei silti pakoteta origon kautta.
 
@@ -962,7 +962,7 @@ Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1
 **Muunnokset:** $1\,\tfrac{\text{km}}{\text{h}} = \dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3{,}6}\,\tfrac{\text{m}}{\text{s}}$, joten $v_1 = \dfrac{54{,}0}{3{,}6}\,\text{m/s} = 15{,}0\,\text{m/s}$ ja $v_2 = \dfrac{11{,}0}{3{,}6}\,\text{m/s} = 3{,}06\,\text{m/s}$
 **Sijoitus:** $a = \dfrac{3{,}06\,\text{m/s} - 15{,}0\,\text{m/s}}{6\,\text{s} - 2\,\text{s}} = \dfrac{-11{,}9\,\text{m/s}}{4{,}0\,\text{s}} = -2{,}99\,\dfrac{\text{m}}{\text{s}^2}$
 **Vastaus:** $a \approx -2{,}99\,\text{m/s}^2$, kolme merkitsevää numeroa kuten nopeuksissa. Miinusmerkki kertoo, että kiihtyvyys on vastakkainen nopeudelle eli auto hidastuu.
-**Järkevyys:** Hidastuvuus noin $3\,\text{m/s}^2$ on selvästi alle $g$:n ja sopii jarrutukseen kuivalla tiellä. Riveillä $t = 3\,\text{s}$ ja $t = 5\,\text{s}$ saadaan $a = \dfrac{(21{,}5 - 43{,}0)/3{,}6\,\text{m/s}}{2\,\text{s}} = -2{,}99\,\text{m/s}^2$, sama arvo.
+**Järkevyys:** Hidastuvuus noin $3\,\text{m/s}^2$ on kohtalaista jarrutusta, selvästi alle $g$:n (hätäjarrutuksessa hidastuvuus on $7$–$9\,\text{m/s}^2$). Riveillä $t = 3\,\text{s}$ ja $t = 5\,\text{s}$ saadaan $a = \dfrac{(21{,}5 - 43{,}0)/3{,}6\,\text{m/s}}{2\,\text{s}} = -2{,}99\,\text{m/s}^2$, sama arvo.
 
 ### b)
 **Annettu:** a-kohdan nopeudet $\text{m/s}$: $15{,}0$ hetkillä $0$–$2\,\text{s}$, sitten tasainen laskeminen nollaan hetkellä $7\,\text{s}$; $a = -3{,}0\,\text{m/s}^2$
@@ -971,7 +971,7 @@ Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1
 **Kaava:** $s = v_0\,t_1 + \tfrac{1}{2}\,v_0\,t_2$, missä $t_1 = 2{,}0\,\text{s}$ on vakionopeusaika ja $t_2 = 5{,}0\,\text{s}$ jarrutusaika
 **Muunnokset:** Nopeus $v_0 = 54{,}0\,\text{km/h} = 15{,}0\,\text{m/s}$ (a-kohta).
 **Sijoitus:** $s = 15{,}0\,\dfrac{\text{m}}{\text{s}} \cdot 2{,}0\,\text{s} + \dfrac{1}{2} \cdot 15{,}0\,\dfrac{\text{m}}{\text{s}} \cdot 5{,}0\,\text{s} = 30{,}0\,\text{m} + 37{,}5\,\text{m} = 67{,}5\,\text{m}$
-**Vastaus:** $s \approx 67{,}5\,\text{m}$, kolme merkitsevää numeroa kuten nopeuksissa.
+**Vastaus:** $s \approx 67{,}5\,\text{m}$. Kaksi merkitsevää numeroa ($68\,\text{m}$) on myös perusteltu, koska aika $2{,}0\,\text{s}$ ja $5{,}0\,\text{s}$ on annettu kahdella numerolla; molemmat hyväksytään.
 **Järkevyys:** Jarrutusmatka $\dfrac{v_0^2}{2|a|} = \dfrac{(15{,}0\,\text{m/s})^2}{2 \cdot 3{,}0\,\text{m/s}^2} = 37{,}5\,\text{m}$ vastaa kolmion alaa. Keskinopeus on $\tfrac{67{,}5\,\text{m}}{7\,\text{s}} = 9{,}6\,\text{m/s}$, alle alkunopeuden $15\,\text{m/s}$, kuten pitää.
 
 ### c)

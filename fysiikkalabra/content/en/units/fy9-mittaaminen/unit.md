@@ -568,7 +568,7 @@ The chain for handling data is *table → calculated column → graph → analys
 
 Draw the tangent at the point of contact and read its slope from two points of the tangent far apart, not from measured points. Split the area into rectangles and triangles. In an exam answer write where you read from and what it means: "The tangent passes through the points $(\ldots)$ and $(\ldots)$, so the speed is $v = \tfrac{\Delta s}{\Delta t} = \ldots$" or "The triangle under the line: distance $s = \tfrac{1}{2} \cdot \ldots \cdot \ldots = \ldots$".
 
-**Range of validity.** A fit holds in the measured range. Interpolation, a value between measured points, is reliable; extrapolation outside the range is only a prediction of the model. A model stops holding when its assumption fails: a spring passes its elastic limit, a pendulum's amplitude grows large, or a car stops, after which its speed does not become negative. State the range in which the result was measured.
+**Range of validity.** A fit holds in the measured range. Interpolation, a value between measured points, is usually reliable; extrapolation outside the range is only a prediction of the model. A model stops holding when its assumption fails: a spring passes its elastic limit, a pendulum's amplitude grows large, or a car stops, after which its speed does not become negative. State the range in which the result was measured.
 
 **Worked example.** A cart rolls down a slope and a logger reads its position $s$ every half second (invented data):
 
@@ -627,7 +627,7 @@ The bottom row is the calculated column: $s\ (\text{m}) = s\ (\text{cm}) \cdot 0
 
 **Reading the graph:** The tangent passes through the points $(1.0\,\text{s};\ 0.00\,\text{m})$ and $(3.0\,\text{s};\ 2.00\,\text{m})$.
 
-**Substitution:** $v = \dfrac{2.00\,\text{m} - 0.00\,\text{m}}{3.0\,\text{s} - 1.0\,\text{s}} = 1.0\,\dfrac{\text{m}}{\text{s}}$
+**Substitution:** $v = \dfrac{2.00\,\text{m} - 0.00\,\text{m}}{3.0\,\text{s} - 1.0\,\text{s}} = 1.0\,\text{m/s}$
 
 **Answer:** $v \approx 1.0\,\text{m/s}$, two significant figures, because the tangent is read from a graph.
 

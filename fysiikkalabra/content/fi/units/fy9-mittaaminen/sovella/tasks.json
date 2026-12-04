@@ -1226,7 +1226,7 @@
      ],
      "criteria": [
       {
-       "text": "Laskee jaksonajan $T = \\tfrac{t_{10}}{10}$: $0{,}900$, $1{,}10$, $1{,}27$, $1{,}42$, $1{,}55$ ja $1{,}80\\,\\text{s}$, ja muuntaa pituudet metreiksi: $0{,}200$–$0{,}800\\,\\text{m}$.",
+       "text": "Laskee jaksonajan $T = \\tfrac{t_{10}}{10}$: $0{,}90$, $1{,}10$, $1{,}27$, $1{,}42$, $1{,}55$ ja $1{,}80\\,\\text{s}$, ja muuntaa pituudet metreiksi: $0{,}200$–$0{,}800\\,\\text{m}$.",
        "tag": "math",
        "points": 1
       },
@@ -1243,7 +1243,7 @@
       {
        "key": "graph_points",
        "points": 1,
-       "detail": "$T^2$ on laskettu oikein: $0{,}810$, $1{,}21$, $1{,}61$, $2{,}02$, $2{,}40$ ja $3{,}24\\,\\text{s}^2$, ja pisteet on merkitty erillisinä."
+       "detail": "$T^2$ on laskettu oikein: $0{,}81$, $1{,}21$, $1{,}61$, $2{,}02$, $2{,}40$ ja $3{,}24\\,\\text{s}^2$, ja pisteet on merkitty erillisinä."
       },
       {
        "key": "graph_fit",
@@ -1373,7 +1373,7 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Hidastuvuus noin $3\\,\\text{m/s}^2$ on selvästi alle $g$:n ja sopii kuivan tien jarrutukseen."
+       "detail": "Hidastuvuus noin $3\\,\\text{m/s}^2$ on kohtalaista jarrutusta, selvästi alle $g$:n (hätäjarrutuksessa $7$–$9\\,\\text{m/s}^2$)."
       }
      ]
     },

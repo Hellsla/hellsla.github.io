@@ -1226,7 +1226,7 @@
           ],
           "criteria": [
             {
-              "text": "Calculates the period $T = \\tfrac{t_{10}}{10}$: $0.900$, $1.10$, $1.27$, $1.42$, $1.55$ and $1.80\\,\\text{s}$, and converts the lengths to metres: $0.200$–$0.800\\,\\text{m}$.",
+              "text": "Calculates the period $T = \\tfrac{t_{10}}{10}$: $0.90$, $1.10$, $1.27$, $1.42$, $1.55$ and $1.80\\,\\text{s}$, and converts the lengths to metres: $0.200$–$0.800\\,\\text{m}$.",
               "tag": "math",
               "points": 1
             },
@@ -1243,7 +1243,7 @@
             {
               "key": "graph_points",
               "points": 1,
-              "detail": "$T^2$ is calculated correctly: $0.810$, $1.21$, $1.61$, $2.02$, $2.40$ and $3.24\\,\\text{s}^2$, and the points are marked as separate points."
+              "detail": "$T^2$ is calculated correctly: $0.81$, $1.21$, $1.61$, $2.02$, $2.40$ and $3.24\\,\\text{s}^2$, and the points are marked as separate points."
             },
             {
               "key": "graph_fit",
@@ -1373,7 +1373,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "A deceleration of about $3\\,\\text{m/s}^2$ is clearly below $g$ and fits braking on a dry road."
+              "detail": "A deceleration of about $3\\,\\text{m/s}^2$ is moderate braking, clearly below $g$ (emergency braking is $7$–$9\\,\\text{m/s}^2$)."
             }
           ]
         },
