@@ -1,0 +1,120 @@
+"""Tests of the YO task index (scripts/yo_index.py, work queue 47.1). Usage: python scripts/test_yo_index.py
+No network: the online check gets a fake fetcher whose pages are built from the data itself. Part 1 reads the real
+yo/ files; part 2 breaks one thing at a time in a copy and expects the check to name it; part 3 the online check;
+part 4 what the build may show (a draft and the made-up example never)."""
+import copy, json, pathlib, subprocess, sys
+HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import yo_index as Y
+failures = []
+
+
+def expect(name, cond, detail=""):
+    print(("ok   " if cond else "FAIL ") + name + ("" if cond else f"  -> {str(detail)[:500]}"))
+    if not cond: failures.append(name)
+
+
+KERRAT, ROWS = Y.load()
+LESSONS = Y.lesson_ids()
+
+# ---- part 1: the real data -----------------------------------------------------------------------------------------------
+err, warn = Y.validate(KERRAT, ROWS, LESSONS)
+expect("real data passes the check", not err, err[:5])
+expect("17 exams from autumn 2018 to autumn 2026", len(KERRAT) == 17 and KERRAT[0]["id"] == "2018-09-28" and KERRAT[-1]["id"] == "2026-09-22")
+expect("10 tasks (2-11) at every exam, 170 rows", len(ROWS) == 170 and all(sum(1 for r in ROWS if r["kerta"] == k["id"]) == 10 for k in KERRAT))
+expect("the 160 audit tasks are all imported (2019 spring - 2026 autumn)", sum(1 for r in ROWS if r["kerta"] >= "2019") == 160)
+expect("every imported row is a draft with no topic and no chapters", all(r["tarkistus"]["tila"] == "luonnos" and r["aihe"] is None and r["luvut"] == [] for r in ROWS))
+expect("the audit's 52 sampled tasks carry a proposed module, not a classification", sum(1 for r in ROWS if r.get("ehdotus")) == 52 and not any(r["luvut"] for r in ROWS))
+expect("the build shows nothing yet", Y.nakyvat(ROWS) == [])
+expect("no row keeps task text: only the keys of the schema", all(set(r) <= Y.schema_keys("rivi")[0] for r in ROWS))
+expect("cli check exits 0", subprocess.run([sys.executable, str(HERE / "yo_index.py"), "check"], capture_output=True, text=True).returncode == 0)
+expect("cli stats runs", "rivejä 170" in subprocess.run([sys.executable, str(HERE / "yo_index.py"), "stats"], capture_output=True, text=True).stdout)
+
+
+# ---- part 2: the check names what is broken ------------------------------------------------------------------------------
+def broken(label, want, mut):
+    k, r = copy.deepcopy(KERRAT), copy.deepcopy(ROWS)
+    mut(k, r)
+    e, _ = Y.validate(k, r, LESSONS)
+    expect(f"check names: {label}", any(want in x for x in e), e[:3])
+
+
+def row(r, i=20): return r[i]
+broken("a wrong HTML link pattern", "HTML-linkin malli", lambda k, r: k[10].update(linkki="https://example.org/x"))
+broken("a link whose date differs from the id", "ei vastaa id", lambda k, r: k[10].update(linkki=k[11]["linkki"]))
+broken("a wrong PDF link", "PDF-linkin malli", lambda k, r: k[1].update(linkki="https://info.ylioppilastutkinto.fi/x.pdf"))
+broken("a PDF link of the wrong season", "vuosi/kausi", lambda k, r: k[1].update(linkki=k[2]["linkki"]))
+broken("an anchor not in the allowed set", "ankkuri", lambda k, r: k[12].update(ankkuri="nr-{n}"))
+broken("exams out of order", "nousevassa", lambda k, r: k.reverse())
+broken("a row of an unknown exam", "ei ole kerrat.json", lambda k, r: row(r).update(kerta="1999-01-01"))
+broken("a task number outside the exam", "ei ole kerran", lambda k, r: row(r).update(tehtava=40))
+broken("a wrong row id", "id pitäisi olla", lambda k, r: row(r).update(id="x"))
+broken("a duplicate id", "kahdesti", lambda k, r: r.append(copy.deepcopy(r[0])))
+broken("a link that is not the exam's anchor", "linkki ei ole", lambda k, r: row(r).update(linkki="https://example.org/"))
+broken("points that differ from the structure", "pisteet 20 ≠", lambda k, r: row(r).update(pisteet=20) if row(r)["tehtava"] <= 8 else row(r).update(pisteet=15))
+broken("an unknown chapter", "ei ole curriculum.json", lambda k, r: row(r).update(luvut=["fy99-1"]))
+broken("a state outside the three", "tarkistus.tila", lambda k, r: row(r).update(tarkistus={"tila": "valmis"}))
+broken("an unknown field", "tuntematon kenttä", lambda k, r: row(r).update(vastaus="x"))
+broken("a task with no row", "puuttuu rivi", lambda k, r: r.remove(r[5]))
+broken("a topic that is a question", "kysymys", lambda k, r: row(r).update(aihe="Mikä on kiihtyvyys?"))
+broken("a topic with a number", "numero", lambda k, r: row(r).update(aihe="liike kolmella eri tavalla 12"))
+broken("a topic that is too long", "yli 12 sanaa", lambda k, r: row(r).update(aihe=" ".join(["sana"] * 13)))
+broken("an old curriculum row without its difference", "ero", lambda k, r: row(r).update(ops="lops2016-ero"))
+broken("a verified row without topic, chapter and second reader", "tarkistettu rivi", lambda k, r: row(r).update(tarkistus={"tila": "tarkistettu"}))
+broken("the made-up example", "kuvitteellinen", lambda k, r: r.append({"id": "KUVITTEELLINEN-esim", "kerta": "KUVITTEELLINEN"}))
+broken("a part without its siblings' points", "osien pisteet", lambda k, r: (r.__setitem__(slice(0, 1), [dict(copy.deepcopy(r[0]), id=r[0]["kerta"] + "-t2-a", osa="a", pisteet=5), dict(copy.deepcopy(r[0]), id=r[0]["kerta"] + "-t2-b", osa="b", pisteet=5)])))
+broken("a part next to a whole-task row", "osa=-", lambda k, r: r.append(dict(copy.deepcopy(r[0]), id=r[0]["kerta"] + "-t2-a", osa="a")))
+
+# ---- part 3: the online check against a fake site -------------------------------------------------------------------------
+def site():
+    pages = {}
+    for k in KERRAT:
+        rs = [r for r in ROWS if r["kerta"] == k["id"]]
+        if k["tyyppi"] == "html":
+            if k["ankkuri"] == "{n}":
+                body = "".join(f'<div id="{r["tehtava"]}"><h3 class="exam-question-title"><strong class="n">{r["tehtava"]}. </strong> <span lang="fi-FI">{r["nimi"]}</span> <span class="e-score e-nowrap">{r["pisteet"]} p.</span></h3></div>' for r in rs)
+            else:
+                body = "".join(f'<li data-list-number="{r["tehtava"]}." class="x"><span><a href="#question-nr-{r["tehtava"]}"><span> <span lang="fi-FI">{r["nimi"]}</span> </span></a></span><span class="s">{r["pisteet"]} p.</span></li><i id="question-nr-{r["tehtava"]}"></i>' for r in rs)
+            pages[k["linkki"]] = body.encode()
+        else:
+            pages[k["linkki"]] = "\n".join(f'{r["tehtava"]}. {r["nimi"]} ({r["pisteet"]} p.)' for r in rs).encode()
+    for k in KERRAT:
+        if k.get("vara"): pages[k["vara"]] = b"ok"
+    return pages
+
+
+def online(mut=None):
+    pages = site()
+    if mut: mut(pages)
+    return Y.check_online(KERRAT, ROWS, fetcher=lambda u: (200, pages[u]) if u in pages else (404, b""), pdftotext=lambda b: b.decode())[0]
+
+
+expect("online check passes against a faithful site", online() == [], online()[:3])
+first_html = next(k for k in KERRAT if k["tyyppi"] == "html" and k["ankkuri"] == "{n}")
+second_html = next(k for k in KERRAT if k["tyyppi"] == "html" and k["ankkuri"] != "{n}")
+first_pdf = next(k for k in KERRAT if k["tyyppi"] == "pdf")
+expect("online names a wrong task name", any("nimi" in x for x in online(lambda p: p.update({second_html["linkki"]: p[second_html["linkki"]].replace(b"Sulkapallo", b"Muu").replace(b"Pirttikoski", b"Muu")}))))
+expect("online names wrong points", any("pisteet" in x for x in online(lambda p: p.update({first_pdf["linkki"]: p[first_pdf["linkki"]].replace(b"(15 p.)", b"(14 p.)", 1)}))))
+expect("online names a missing anchor", any("ankkuri" in x for x in online(lambda p: p.update({second_html["linkki"]: p[second_html["linkki"]].replace(b'id="question-nr-4"', b"")}))))
+expect("online names a page that is gone", any("404" in x for x in online(lambda p: p.pop(first_html["linkki"]))))
+expect("online names a task the exam has but the data lacks", any("puuttuu" in x or "rakenne" in x for x in online(lambda p: p.update({first_pdf["linkki"]: p[first_pdf["linkki"]] + "\n12. Ylimääräinen (15 p.)".encode()}))))
+expect("online names a broken fallback link", any("vara" in x for x in online(lambda p: [p.pop(k["vara"], None) for k in KERRAT if k.get("vara")])))
+calls = []
+pages = site()
+Y.check_online(KERRAT, ROWS, fetcher=lambda u: (calls.append(u), (200, pages[u]))[1], pdftotext=lambda b: b.decode())
+expect("each exam page is fetched once", len([c for c in calls if c in {k["linkki"] for k in KERRAT}]) == 17, len(calls))
+
+# ---- part 4: what the build may show ---------------------------------------------------------------------------------------
+good = dict(copy.deepcopy(ROWS[0]), aihe="virtapiirin jännite ja virta", luvut=["fy6-3"], paaluku="fy6-3", tarkistus={"tila": "tarkistettu", "toinen": "s2", "pvm": "2026-12-04"})
+fict = dict(copy.deepcopy(good), id="KUVITTEELLINEN-esim", kerta="KUVITTEELLINEN")
+draft = dict(copy.deepcopy(good), id="d")
+draft["tarkistus"] = {"tila": "luonnos"}
+shown = Y.nakyvat([good, fict, draft, ROWS[1]])
+expect("only verified rows are shown, never a draft or the made-up example", shown == [good], shown)
+k, r = copy.deepcopy(KERRAT), copy.deepcopy(ROWS)
+r[0].update(good, id=ROWS[0]["id"])
+e, _ = Y.validate(k, r, LESSONS)
+expect("a fully verified row passes the check", not [x for x in e if ROWS[0]["id"] in x], e[:3])
+
+print("\n" + ("ALL PASS" if not failures else f"{len(failures)} FAILED: " + ", ".join(failures)))
+sys.exit(1 if failures else 0)
