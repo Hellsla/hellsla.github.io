@@ -1,37 +1,28 @@
 VERDICT: PASS
-CONTENT-HASH: e9b7168c14a6f2c9
+CONTENT-HASH: 63bbcdac556a018a
 
-Full review, round 5 (work queue 44.3 a): en unit (unit.md, unit.json, inquiry.json, teacher.md) together with the Sovella task set s1–s10. Since my round-4 PASS (3c83167fcb698441) only commit 4367347ae3 changed: s8 a (intercept criterion and model answer), s8 c (uncertainty range) and s8 Hyväksytään myös.
+Full review, round 6 (work queue 44.3 a): en unit (unit.md, unit.json, inquiry.json, teacher.md) together with the Sovella task set s1–s10. Since my round-5 PASS (e9b7168c14a6f2c9, commit c183fe06e) only commit 1c35310f2e changed the en unit. It touched three files: inquiry.json, sovella/tasks.json and sovella/solutions.md, 10 insertions and 6 deletions. All of it is math layout: inline chains were re-cut into `aligned` display rows.
 
 ## Blocking
 None.
 
 ## Polish
-1. s8 c: "$0.54 : 0.15 \approx 3.6$" uses the rounded $\Delta g$; with the unrounded $0.147$ it is $3.7$. Both are right for the stated numbers, and "more than three times" holds either way.
-2. s2 c (carried over): "about $\pm 20\,\text{kg/m}^3$" is a coarse rounding of $15\,\text{kg/m}^3$.
+1. s10 c (solutions.md) and the reasonableness step of the inquiry task on the work done by a spring force: the first aligned row is a bare expression (`&15.0\,\text{m/s}`, `&\tfrac{1}{2}\cdot 75\ldots`), with the quantity named only in the preceding prose ("the speed", "the change in the energy of the spring"). This is the same as before the change and is physically correct. The house rule "every chain shows what it computes" would prefer $v(8\,\text{s}) =$ and $\Delta E_\text{p} =$ as the row openers. This is presentation only.
+2. s8 c and s2 c (carried over from round 5): $3.6$ vs $3.7$, and about $\pm 20\,\text{kg/m}^3$.
 
-## Checked
-- The fi round-4 blocking item (B, s8 a) is fixed in en. The criterion now gives the point for an intercept of about $+0.01\,\text{m}$ and for noting that no line through the origin fits within $\pm 0.01\,\text{m}$, so $s$ is not exactly proportional to $t^2$ (cause: c). "Small" and "does not affect the slope" are gone from the criterion and the model answer. No other en text repeats them; the only "constant term is small" left is a wrong option in inquiry.json, as it should be.
-- My own numpy script (independent of answers.py), s8:
-  - Linear $(t^2, s)$ fit: slope $5.175$, intercept $0.0100\,\text{m}$, $g = 10.35\,\text{m/s}^2$, largest residual $0.0080\,\text{m}$.
-  - Extreme lines through every $\pm 0.01\,\text{m}$ bar: slopes $5.094$ and $5.2415$, so $g$ is between $10.19$ and $10.48$ and $\Delta g = 0.147$.
-  - Intercepts of the feasible lines: $+0.0033\ldots{+}0.012\,\text{m}$, and no line through the origin is feasible. This confirms the new criterion.
-  - Read points $(0.020;\ 0.113)$ and $(0.150;\ 0.786)$ lie on the fit. Slope $5.177$.
-  - Quadratic $s(t)$: $4.884\,t^2 + 0.1257\,t + 0.0013$, so $g = 9.77\,\text{m/s}^2$ (0.4 %).
-  - Time scale $\sqrt{10.35/9.81} = 1.027$.
-- The range $10.20\ldots 10.50$ now follows from the stated $(10.35 \pm 0.15)\,\text{m/s}^2$, the same in c's solution and its rubric. $9.81$ is outside both ranges.
-- Accepting a justified quadratic fit in b is physically correct: it is the better model for the stated initial speed.
-- s8 points: a 5, b 5, c 4.
-- Rest of the set recomputed with the same script, and all values agree with answers.py and the solutions:
-  - s1: 7.294 m/s, 26.26 km/h, $\Delta v$ 0.123.
-  - s2: 102 µm, 79.85 g/m², 783 kg/m³.
-  - s3: k 0.9183, b 118.65, row 60 is 9.65 g off the line, 1.38 kg.
-  - s5: 0.477 m/s, 0.358 m, origin fit 0.634.
-  - s6: $pV$ 2269 and 2454, C 2.603 J, $V_0$ 1.77 ml, $n = 1.06 \cdot 10^{-3}\,\text{mol}$, spread of $p(V+V_0)$ 0.50 %.
-  - s7: 29.98 N/m, 15.0 cm.
-  - s9: 9.775 m/s², 2.46 s.
-  - s10: −2.986 m/s², 67.5 m, −2.94 m/s.
-- Unit texts and inquiry: unchanged since round 4.
-- `practice.py check`: OK in all three languages, 140 points.
-- Scope: FY1 and FY3–FY5 only.
-- `units.py hash fy9-mittaaminen --lang en` gave e9b7168c14a6f2c9 at the start and at the end.
+## Checked (word diff c183fe06e..HEAD, every changed chain)
+- Inquiry, the work done by a spring force, Reasonableness: $\tfrac{1}{2}\cdot 75\,\tfrac{\text{N}}{\text{m}}\big((0.120\,\text{m})^2-(0.040\,\text{m})^2\big)$ became $\tfrac{1}{2}\cdot 75\,\text{N/m}\cdot(0.120\,\text{m})^2 - \tfrac{1}{2}\cdot 75\,\text{N/m}\cdot(0.040\,\text{m})^2 = 0.48\,\text{J}$.
+  - The factor is distributed correctly: $0.54 - 0.06 = 0.48\,\text{J}$.
+  - The sign is unchanged (the minus now opens row 2).
+  - The unit $\tfrac{\text{N}}{\text{m}}$ became $\text{N/m}$, the same unit.
+  - The remaining text ($k = 75\,\text{N/m}$, $0.54\,\text{J}$ over $0$–$12\,\text{cm}$) is unchanged.
+- Inquiry, writing an exam answer, model check: $s = \tfrac{1}{2}at^2 = \tfrac{1}{2}\cdot 2.0\,\text{m/s}^2\cdot(6.0\,\text{s})^2 = 36\,\text{m}$. Only the row breaks changed; this is still $36\,\text{m}$.
+- s9 c:
+  - Criterion (tasks.json): $T^2 \approx 4.04\,\text{s}^2/\text{m}\cdot 1.50\,\text{m} \approx 6.06\,\text{s}^2$, then "so $T \approx 2.5\,\text{s}$", which moved to its own paragraph. The numbers are unchanged.
+  - Model answer (solutions.md): $T^2 = 4.04\,\text{s}^2/\text{m}\cdot 1.50\,\text{m} - 0.003\,\text{s}^2 \approx 6.06\,\text{s}^2$, which recomputes to $6.057$. The minus sign and $0.003\,\text{s}^2$ are kept. $T = \sqrt{6.06\,\text{s}^2} \approx 2.5\,\text{s}$ is unchanged.
+- s10:
+  - Criterion `detail`: $s = 15.0\,\text{m/s}\cdot 2.0\,\text{s} + \tfrac{1}{2}\cdot 15.0\,\text{m/s}\cdot 5.0\,\text{s} = 30.0\,\text{m} + 37.5\,\text{m} = 67.5\,\text{m}$. The numbers, the plus sign and the units are unchanged.
+  - c, model answer: $15.0\,\text{m/s} - 2.99\,\text{m/s}^2\cdot 6\,\text{s} \approx -2.9\,\text{m/s}$, which recomputes to $-2.94$. The negative result and its sign are kept. The sentence goes on after the display with "that is the car would reverse", so the meaning is unchanged.
+- No other text, figure, answers.py or figures.py changed in en since c183fe06e (`git diff --stat`). The numeric checks of s1–s10 from round 5 stand.
+- `practice.py check`: OK in fi, en and fi-easy, 10 tasks, 140 points.
+- `units.py hash fy9-mittaaminen --lang en` gave 63bbcdac556a018a, the hash in the packet.

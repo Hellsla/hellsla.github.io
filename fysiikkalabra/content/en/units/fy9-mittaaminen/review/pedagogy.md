@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: e9b7168c14a6f2c9
+CONTENT-HASH: 63bbcdac556a018a
 
 ## Blocking
 None.
 
 ## Polish
-- s10 b still names the method ("area of the (t, v) graph") and s10 a names the rows; s7 a, s8 a, s9 a signal the method. "How far does the car travel ... Justify your method" would match the intro's "decide yourself". Carried from round 4, not Blocking (the parts still demand real choices).
+Carried from round 5, none Blocking:
+- s10 b still names the method ("area of the (t, v) graph") and s10 a names the rows; s7 a, s8 a, s9 a signal the method. "How far does the car travel ... Justify your method" would match the intro's "decide yourself".
 - The intro does not say the ten tasks are a pool to choose from; teacher.md already sequences them across the 90 minutes, so one short sentence would match.
 - unit.md "The big picture": "where needed to fitting a model" is ungrammatical; write "where needed, fitting a model and interpreting it".
 - Variety: s3, s6, s7, s8, s9 are all slope-from-linearised-graph; a different target in s9 would widen it.
-- The recognition chart is now very tall (viewBox 380 x 1868); the visual reviewer owns the phone check.
+- The recognition chart is very tall (viewBox 380 x 1868); the visual reviewer owns the phone check.
 
 ## Checked
-- Round 5, full mode, hash matches the packet. Change since round 4 is the s8 a/b text and solution only (git diff d5149df669..4367347ae3 in en).
-- s8 a: the constant term is now stated as about +0.01 m, with no line through the origin fitting within +-0.01 m, so s is not exactly proportional to t^2, and the cause points to part c (initial speed). This is a sound, student-learnable step; the old claim that a constant term the size of the reading uncertainty is "small" is gone.
-- s8 b: range 10.20...10.50 m/s^2 from 10.35 +- 0.15; 0.54 : 0.15 = 3.6 times the uncertainty; 5.5 % checks. Rubric detail and solution agree; the added accepted quadratic fit (g about 9.77 m/s^2) is a fair alternative route.
-- s1 to s10 otherwise unchanged from the round 4 PASS: authentic varied contexts, source material to interpret, parts rising in demand, criteria from the shared set, real common mistakes, solutions in the seven-step form, workload fits 90 minutes. practice.py check is OK.
-- Pedagogical frame respected; nothing adds mandatory tasks. docs/coverage not in the packet, so no gap judgement.
+- Round 6, full mode, hash matches the packet. Only change since the round 5 PASS (c183fe06e): git diff c183fe06e..HEAD in en touches inquiry.json, sovella/tasks.json and sovella/solutions.md, layout only.
+- s9 model answer and criterion detail: T^2 = 4.04 s^2/m * 1.50 m - 0.003 s^2 = 6.06 s^2, T = 2.5 s; same numbers, signs and units; the criterion detail keeps the "approx" form without the -0.003 term as before. Now an aligned block, then "so T ...".
+- s10 model answer: 15.0 m/s - 2.99 m/s^2 * 6 s = -2.9 m/s; unchanged. s10 criterion detail: s = 15.0*2.0 + 1/2*15.0*5.0 = 30.0 + 37.5 = 67.5 m; unchanged.
+- Työ pinta-alasta, Reasonableness: 1/2 * 75 N/m * (0.120 m)^2 - 1/2 * 75 N/m * (0.040 m)^2 = 37.5 * 0.0128 = 0.48 J; the factor is distributed over the bracket, value and unit unchanged and equal to the area result 0.48 J. Rest of the solution unchanged.
+- Kirjoita koevastaus model: s = 1/2 a t^2 = 1/2 * 2.0 m/s^2 * (6.0 s)^2 = 36 m; unchanged, now three aligned rows (the closing full stop after the display is gone, harmless).
+- No wording, criteria, task demands or numbers changed; the round 5 judgement of s1 to s10 (authentic contexts, rising demand, shared criteria, real common mistakes, seven-step solutions, 90-minute workload) stands. practice.py check is OK.
