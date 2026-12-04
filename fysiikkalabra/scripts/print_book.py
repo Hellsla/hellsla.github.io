@@ -57,6 +57,8 @@ figure.unit-photo{width:62mm!important;margin:.5em auto!important}.intro-media i
 details.solution,.solution,.pad,.pad-open,button,.stage-no,.skip-link,
 .activity:not(.act-theory):not(.act-hook),details.opt:has(.activity:not(.act-theory):not(.act-hook)),
 a[href*="kasitetakomo"],a[href*="takomo"],#credits,.unit-credits{display:none!important}
+/* a concept-card term is a bold word of the sentence that kortit.js wraps in a button: the word stays, the button look goes */
+main button.kc-term-btn,main .kc-term-btn{display:inline!important;border:0!important;background:none!important;padding:0!important;margin:0!important;font:inherit!important;color:inherit!important;text-decoration:none!important;box-shadow:none!important}
 /* the photo credits list at the end of a chapter is left out: every photo's caption names its author and licence */
 /* a table prints flat: no scroll-cue shadows at its edges (they printed as grey bands), nothing hidden by scrolling */
 table{background:#fff!important;overflow:visible!important}
