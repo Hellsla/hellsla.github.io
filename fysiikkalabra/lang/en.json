@@ -811,8 +811,8 @@
       "lampotila": "Temperature $T = {{t}}\\,\\text{K}$",
       "tilavuus": "Volume $V = {{v}}\\,\\text{dm}^3$",
       "hiukkasten_keskinopeus": "<br>Mean speed of the particles: $v = {{math}} \\cdot v_{300\\,\\text{K}}$",
-      "paine_suhteellinen_ja": "<br><strong>Pressure $p \\approx {{prel}}$</strong> (relative, $100$ = $300\\,\\text{K}$ and $1.0\\,\\text{dm}^3$), theory ${{ptheory}}$",
-      "paine_tasaantuu": "<br><strong>Pressure: measurement settling…</strong> (relative, $100$ = $300\\,\\text{K}$ and $1.0\\,\\text{dm}^3$), theory ${{ptheory}}$"
+      "paine_suhteellinen_ja": "<br><strong>Pressure $p \\approx {{prel}}$</strong> (relative, $100 = 300\\,\\text{K}$ and $1.0\\,\\text{dm}^3$), theory ${{ptheory}}$",
+      "paine_tasaantuu": "<br><strong>Pressure: measurement settling…</strong> (relative, $100 = 300\\,\\text{K}$ and $1.0\\,\\text{dm}^3$), theory ${{ptheory}}$"
     },
     "fy3-4": {
       "bensiini": "petrol",

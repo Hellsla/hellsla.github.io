@@ -59,7 +59,7 @@ Celsiuslämpötilan $\theta$ ja kelvinlämpötilan $T$ lukuarvot liittyvät tois
 ```
 Esimerkiksi $20\,{}^\circ\text{C}$ vastaa lämpötilaa $293{,}15\,\text{K}$. Lämpötilaero on puolestaan lukuarvoltaan yhtä suuri kelvineinä ja celsiusasteina: lämpötilan nousu $20\,{}^\circ\text{C}$:sta $30\,{}^\circ\text{C}$:seen on $10\,\text{K}$. Käytännössä riittää usein luku 273. Kelvineissä ei käytetä sanaa aste: sanotaan ”300 kelviniä”, ei ”300 kelvinastetta”.
 
-Absoluuttinen nollapiste on siis $0\,\text{K}$ = $-273{,}15\,{}^\circ\text{C}$. Kelvinlämpötila ei voi olla negatiivinen, mutta celsiuslämpötila voi.
+Absoluuttinen nollapiste on siis $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$. Kelvinlämpötila ei voi olla negatiivinen, mutta celsiuslämpötila voi.
 
 ```pysahdy
 Lämpötila on $250\,\text{K}$. Mikä se on celsiusasteina?
@@ -210,7 +210,7 @@ Moni ajattelee, että lämpötila kaksinkertaistuu, kun se nousee $10\,{}^\circ\
 - Kaasusysteemissä lämpötila, paine ja tilavuus riippuvat toisistaan: jos yhtä muutetaan, vähintään yksi muista muuttuu myös.
 - Kaasun mikromalli: lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta, ja paine syntyy hiukkasten törmäyksistä seinämään. Nesteessä ja kiinteässä aineessa energiaan kuuluu myös hiukkasten välisten vuorovaikutusten energia, joten lämpötila ei ole sama asia kuin aineen energia.
 - Kun tilavuus ja aineen määrä pysyvät samoina, harvan kaasun paine on suoraan verrannollinen kelvinlämpötilaan. Mittapisteiden suoran jatkaminen eli ekstrapolointi antaa arvion absoluuttisesta nollapisteestä.
-- Muunnos on $\tfrac{T}{\text{K}} = \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15$. Absoluuttinen nollapiste on $0\,\text{K}$ = $-273{,}15\,{}^\circ\text{C}$.
+- Muunnos on $\tfrac{T}{\text{K}} = \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15$. Absoluuttinen nollapiste on $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: sama polkupyörä lumisena pakkasaamuna. Lunta on maassa ja satulalla, ja tolpan lämpömittarin pylväs on matalalla." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-3-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>

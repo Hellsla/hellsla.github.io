@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8156f21ded820453
+CONTENT-HASH: 0528abaab5f1facc
 
 ## Blocking
 (none)
@@ -8,8 +8,7 @@ CONTENT-HASH: 8156f21ded820453
 (none)
 
 ## Checked
-- Delta (the ln sentence). Opened theory-1280-3 (1280 px) and a 3x crop of the aligned block: "Merkintä $\ln$ tarkoittaa luonnollista logaritmia", the calculator button $\ln$ and $2{,}718$ now render in KaTeX like the rest of the page; the earlier Major is fixed. The "Se" ambiguity is fixed ("Luonnollinen logaritmi kertoo, …").
-- The "Aika hajoamislaista" subsection and its aligned block: equals signs in one column, nothing clipped; layout around it intact.
+- Delta: one word in the Puoliintumisaika paragraph ("eikä mitään" -> "eikä nolla"). Opened theory-1280-1 (paragraph in context, with the figure above and the table below) and fig-row-1280: the sentence reads naturally and unambiguously ("neljäsosa eikä nolla"), KaTeX renders as before, layout intact, nothing clipped.
 - Figures unchanged and teacher-approved: not re-judged.
 
 ## Scores

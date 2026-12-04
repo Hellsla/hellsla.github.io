@@ -59,7 +59,7 @@ The numerical values of the Celsius temperature $\theta$ and the kelvin temperat
 ```
 For example, $20\,{}^\circ\text{C}$ corresponds to $293.15\,\text{K}$. A temperature difference, on the other hand, has the same numerical value in kelvins and in degrees Celsius: a rise from $20\,{}^\circ\text{C}$ to $30\,{}^\circ\text{C}$ is $10\,\text{K}$. In practice the number 273 is often enough. For kelvins you do not use the word degree: you say "300 kelvins", not "300 degrees kelvin".
 
-Absolute zero is therefore $0\,\text{K}$ = $-273.15\,{}^\circ\text{C}$. A temperature in kelvins cannot be negative, but a Celsius temperature can.
+Absolute zero is therefore $0\,\text{K} = -273.15\,{}^\circ\text{C}$. A temperature in kelvins cannot be negative, but a Celsius temperature can.
 
 ```pysahdy
 The temperature is $250\,\text{K}$. What is it in degrees Celsius?
@@ -210,7 +210,7 @@ Many people think that the temperature doubles when it rises from $10\,{}^\circ\
 - In a gas system, temperature, pressure and volume depend on each other: if you change one, at least one of the others changes too.
 - Micro model of a gas: temperature tells you the average kinetic energy of the particles, and pressure arises from the collisions of the particles with the wall. In a liquid and in a solid the energy also includes the energy of the interactions between the particles, so temperature is not the same thing as the energy of a substance.
 - When the volume and the amount of substance stay the same, the pressure of a dilute gas is directly proportional to the temperature in kelvins. Continuing the line through the data points, that is, extrapolation, gives an estimate of absolute zero.
-- The conversion is $\tfrac{T}{\text{K}} = \tfrac{\theta}{{}^\circ\text{C}} + 273.15$. Absolute zero is $0\,\text{K}$ = $-273.15\,{}^\circ\text{C}$.
+- The conversion is $\tfrac{T}{\text{K}} = \tfrac{\theta}{{}^\circ\text{C}} + 273.15$. Absolute zero is $0\,\text{K} = -273.15\,{}^\circ\text{C}$.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: the same bicycle on a snowy frosty morning. There is snow on the ground and on the saddle, and the column of the thermometer on the post is low." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-3-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>

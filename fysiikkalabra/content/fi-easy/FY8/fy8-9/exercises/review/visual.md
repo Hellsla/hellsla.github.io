@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ebe98a22a12cb8f4
-SCOPE: delta numbers from dbef09b8ef43b8da base d2a2c56
+CONTENT-HASH: c0d54568b62232f7
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Kaava rows: the block now stacks every step, incl. the repeated "E = hf, f = c/lambda" opener; acceptable, no change asked.
+- [Minor] 9-14 solution (Vastaus, `\pm 9\,\%`): the opened 9-14 card is not in the captures (locked in the Tehtävät capture), so the changed line was judged from source; the number is inline LaTeX with `\,\%` as before. For science: the changed value (8 → 9 %) is a number, not a notation matter.
 
 ## Checked
-- Delta (solutions.md, Kaava step re-set as aligned blocks). Source read; rendered the built fi-easy page at 390 px with every solution open and opened the three tallest Kaava blocks (own captures; the packet has no phone-width solution shots) plus lesson-level capture open-exercises-1280.
-- Result: one equation per row, equals signs aligned, fractions and subscripts legible, no clipping, scrollWidth 390, no KaTeX element beyond the viewport; the rest of the solution (Sijoitus, Vastaus, Järkevyys) unchanged.
-- Other captures not opened.
+- Delta: solutions.md, one number (9-14 Vastaus, ±8 % → ±9 %). Source read: LaTeX, spacing and decimal commas intact.
+- Opened open-exercises-L3-1280-3, L3-4, L3-5 and L2-8 at 1280 px to see that the surrounding solution layout survived: aligned Kaava, Sijoitus and Vastaus blocks, KaTeX and units render cleanly, tables legible, no clipping.
+- 9-14 opened solution capture not available.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0a39ca962c2979e8
+CONTENT-HASH: 461ae4d9acf52467
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Ennusta 3 -palaute 1280 px:ssä — "Teoria-osassa" katkeaa kapeassa sarakkeessa tavuviivan kohdalta; hyväksyttävä.
+- [Minor] none of substance; the merged equations read as one formula with the sign in maths font.
 
 ## Checked
-- Delta: fig-2-390 (pystyssä / kyljellään) ja fig-3-390 (vesipatsas) fi-easy-sivulla: tekstit luettavissa, ei leikkautumista, voima punaisena, paletti yhtenäinen. Hero ja fig-4 contact-sheeteistä.
-- inquiry.json: "Mittauksesi näyttävät" → "Mallin arvot näyttävät" (useita palautteita): selkeä, S2-lukijalle sujuva ja tarkempi (arvot tulevat mallista); LaTeX-suureet ehjät, lauseet lyhyitä.
-- Sivun asettelu säilyi (contact-sheetit, esimerkki).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- contact-2 (theory, example, exercises at 390 px), fig-row-1280, fig-4-390. Capture #17/#18 show g = 9,81 m/s² and Δp = p − p₀ inline; fig-4-390 ok.
+- Delta is only a merge of "$a$ = $b$" into "$a = b$"; words and numbers unchanged. Formulas stay on one line, spacing around "=" is correct and no overflow seen.

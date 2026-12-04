@@ -128,7 +128,7 @@
     {
       "id": "fy3-9-L2-01",
       "level": 2,
-      "text": "The cylinder of a firefighter's breathing apparatus has a volume of $6.8\\,\\textsf{l}$, and in a fully filled cylinder the air pressure is $300.0\\,\\text{bar}$ ($1\\,\\text{bar}$ = $100\\,\\text{kPa}$). How many cubic metres would this air take up if it were released to an atmospheric pressure of $101\\,\\text{kPa}$? The temperature stays the same. Assume that Boyle's law holds even at such a high pressure.",
+      "text": "The cylinder of a firefighter's breathing apparatus has a volume of $6.8\\,\\textsf{l}$, and in a fully filled cylinder the air pressure is $300.0\\,\\text{bar}$ ($1\\,\\text{bar} = 100\\,\\text{kPa}$). How many cubic metres would this air take up if it were released to an atmospheric pressure of $101\\,\\text{kPa}$? The temperature stays the same. Assume that Boyle's law holds even at such a high pressure.",
       "answer": 2.0,
       "unit": "m³",
       "tolerance": 0.02
