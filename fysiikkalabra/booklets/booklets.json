@@ -3,112 +3,112 @@
   "course": "FY1",
   "lang": "en",
   "pages": 92,
-  "bytes": 2671551,
+  "bytes": 2671536,
   "date": "2026-12-04"
  },
  "FY1-fi": {
   "course": "FY1",
   "lang": "fi",
   "pages": 92,
-  "bytes": 2618690,
+  "bytes": 2618673,
   "date": "2026-12-04"
  },
  "FY2-en": {
   "course": "FY2",
   "lang": "en",
   "pages": 84,
-  "bytes": 2877747,
+  "bytes": 2877732,
   "date": "2026-12-04"
  },
  "FY2-fi": {
   "course": "FY2",
   "lang": "fi",
   "pages": 84,
-  "bytes": 2850146,
+  "bytes": 2850128,
   "date": "2026-12-04"
  },
  "FY3-en": {
   "course": "FY3",
   "lang": "en",
   "pages": 176,
-  "bytes": 5871100,
+  "bytes": 5871085,
   "date": "2026-12-04"
  },
  "FY3-fi": {
   "course": "FY3",
   "lang": "fi",
   "pages": 176,
-  "bytes": 5837894,
+  "bytes": 5837877,
   "date": "2026-12-04"
  },
  "FY4-en": {
   "course": "FY4",
   "lang": "en",
   "pages": 180,
-  "bytes": 5334727,
+  "bytes": 5334712,
   "date": "2026-12-04"
  },
  "FY4-fi": {
   "course": "FY4",
   "lang": "fi",
   "pages": 176,
-  "bytes": 5264468,
+  "bytes": 5264451,
   "date": "2026-12-04"
  },
  "FY5-en": {
   "course": "FY5",
   "lang": "en",
   "pages": 196,
-  "bytes": 6281871,
+  "bytes": 6281856,
   "date": "2026-12-04"
  },
  "FY5-fi": {
   "course": "FY5",
   "lang": "fi",
   "pages": 192,
-  "bytes": 6216217,
+  "bytes": 6216200,
   "date": "2026-12-04"
  },
  "FY6-en": {
   "course": "FY6",
   "lang": "en",
   "pages": 196,
-  "bytes": 5665011,
+  "bytes": 5664996,
   "date": "2026-12-04"
  },
  "FY6-fi": {
   "course": "FY6",
   "lang": "fi",
   "pages": 188,
-  "bytes": 5612789,
+  "bytes": 5612772,
   "date": "2026-12-04"
  },
  "FY7-en": {
   "course": "FY7",
   "lang": "en",
   "pages": 208,
-  "bytes": 7394447,
+  "bytes": 7394432,
   "date": "2026-12-04"
  },
  "FY7-fi": {
   "course": "FY7",
   "lang": "fi",
   "pages": 200,
-  "bytes": 7355102,
+  "bytes": 7355084,
   "date": "2026-12-04"
  },
  "FY8-en": {
   "course": "FY8",
   "lang": "en",
   "pages": 224,
-  "bytes": 7270949,
+  "bytes": 7270934,
   "date": "2026-12-04"
  },
  "FY8-fi": {
   "course": "FY8",
   "lang": "fi",
   "pages": 216,
-  "bytes": 7234686,
+  "bytes": 7234669,
   "date": "2026-12-04"
  }
 }
