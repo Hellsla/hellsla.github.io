@@ -128,7 +128,7 @@
     {
       "id": "fy3-9-L2-01",
       "level": 2,
-      "text": "Palomiehen paineilmalaitteen pullon tilavuus on $6{,}8\\,\\textsf{l}$. Täyteen pumpatussa pullossa ilman paine on $300{,}0\\,\\text{bar}$ ($1\\,\\text{bar}$ = $100\\,\\text{kPa}$). Ilma lasketaan ulos $101\\,\\text{kPa}$:n ilmanpaineeseen. Kuinka monta kuutiometriä ilma silloin veisi tilaa? Lämpötila pysyy samana. Oleta, että Boylen laki pätee myös näin suurella paineella.",
+      "text": "Palomiehen paineilmalaitteen pullon tilavuus on $6{,}8\\,\\textsf{l}$. Täyteen pumpatussa pullossa ilman paine on $300{,}0\\,\\text{bar}$ ($1\\,\\text{bar} = 100\\,\\text{kPa}$). Ilma lasketaan ulos $101\\,\\text{kPa}$:n ilmanpaineeseen. Kuinka monta kuutiometriä ilma silloin veisi tilaa? Lämpötila pysyy samana. Oleta, että Boylen laki pätee myös näin suurella paineella.",
       "answer": 2.0,
       "unit": "m³",
       "tolerance": 0.02

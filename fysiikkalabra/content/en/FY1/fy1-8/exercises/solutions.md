@@ -174,7 +174,7 @@ In the original plan the mass and the angle change at the same time, so the diff
 Repeats and a more accurate clock reduce random error and the uncertainty of the measurement, but they do not remove this flaw in the design. An even heavier cart and a steeper ramp would make it worse.
 
 ## fy1-8-L2-07
-**Given:** the points of the table $(t;\,s)$ = $(0.0\,\text{s};\,0.00\,\text{m})$, $(2.0\,\text{s};\,0.62\,\text{m})$, $(4.0\,\text{s};\,1.18\,\text{m})$, $(6.0\,\text{s};\,1.83\,\text{m})$, $(8.0\,\text{s};\,2.39\,\text{m})$; the slope read by the student is $3.3$
+**Given:** the points of the table $(t;\,s) = (0.0\,\text{s};\,0.00\,\text{m})$, $(2.0\,\text{s};\,0.62\,\text{m})$, $(4.0\,\text{s};\,1.18\,\text{m})$, $(6.0\,\text{s};\,1.83\,\text{m})$, $(8.0\,\text{s};\,2.39\,\text{m})$; the slope read by the student is $3.3$
 **Find:** the speed $v$ of the car in $\text{m/s}$ and what the number $3.3$ describes
 **Principle:** In uniform motion $s = vt$, so when time is on the horizontal axis and distance on the vertical axis, the slope of the line is the speed.
 

@@ -55,7 +55,7 @@
       "choices": [
         {
           "text": "The pressure increases to about 12 times its value, because 327 is about 12 times 27.",
-          "feedback": "The theoretical value of the model increases from 100 to 200, so the pressure doubles. The zero of the Celsius scale is only the freezing point of water, and the particles are not at rest there. The ratio is calculated in kelvins: $27\\,{}^\\circ\\text{C}$ = $300\\,\\text{K}$ and $327\\,{}^\\circ\\text{C}$ = $600\\,\\text{K}$, and $600\\,\\text{K} / 300\\,\\text{K} = 2$."
+          "feedback": "The theoretical value of the model increases from 100 to 200, so the pressure doubles. The zero of the Celsius scale is only the freezing point of water, and the particles are not at rest there. The ratio is calculated in kelvins: $27\\,{}^\\circ\\text{C} = 300\\,\\text{K}$ and $327\\,{}^\\circ\\text{C} = 600\\,\\text{K}$, and $600\\,\\text{K} / 300\\,\\text{K} = 2$."
         },
         {
           "text": "The pressure doubles.",
@@ -329,12 +329,12 @@
       "choices": [
         {
           "text": "The particles have stopped, because the temperature is zero.",
-          "feedback": "$0\\,{}^\\circ\\text{C}$ is only the freezing point of water. In kelvins it is $273\\,\\text{K}$, so the particles are moving. The motion of the particles is at its smallest only at absolute zero, $0\\,\\text{K}$ = $-273.15\\,{}^\\circ\\text{C}$."
+          "feedback": "$0\\,{}^\\circ\\text{C}$ is only the freezing point of water. In kelvins it is $273\\,\\text{K}$, so the particles are moving. The motion of the particles is at its smallest only at absolute zero, $0\\,\\text{K} = -273.15\\,{}^\\circ\\text{C}$."
         },
         {
           "text": "The particles move, and their average kinetic energy is proportional to the temperature in kelvins, $273\\,\\text{K}$.",
           "correct": true,
-          "feedback": "Correct. $0\\,{}^\\circ\\text{C}$ = $273.15\\,\\text{K}$ is far from absolute zero, and the average kinetic energy of the particles is proportional to the temperature in kelvins."
+          "feedback": "Correct. $0\\,{}^\\circ\\text{C} = 273.15\\,\\text{K}$ is far from absolute zero, and the average kinetic energy of the particles is proportional to the temperature in kelvins."
         },
         {
           "text": "The particles have frozen stuck to each other, like water in ice.",

@@ -158,7 +158,7 @@
 **Mallivastaus:** Suunnitelma korjataan käyttämällä molemmille kärryille samaa rampin kulmaa ja muuttamalla vain kärryn massaa. Alkuperäisessä suunnitelmassa massa ja kulma vaihtuvat yhtä aikaa, joten ajan ero ei kerro, kumpi sen aiheutti. Toistot ja tarkempi kello pienentävät satunnaisvirhettä ja mittauksen epävarmuutta, mutta eivät poista tätä suunnitteluvirhettä. Entistä raskaampi kärry ja jyrkempi ramppi pahentaisivat sitä.
 
 ## fy1-8-L2-07
-**Annettu:** taulukon pisteet $(t;\,s)$ = $(0{,}0\,\text{s};\,0{,}00\,\text{m})$, $(2{,}0\,\text{s};\,0{,}62\,\text{m})$, $(4{,}0\,\text{s};\,1{,}18\,\text{m})$, $(6{,}0\,\text{s};\,1{,}83\,\text{m})$, $(8{,}0\,\text{s};\,2{,}39\,\text{m})$; oppilaan lukema kulmakerroin on $3{,}3$
+**Annettu:** taulukon pisteet $(t;\,s) = (0{,}0\,\text{s};\,0{,}00\,\text{m})$, $(2{,}0\,\text{s};\,0{,}62\,\text{m})$, $(4{,}0\,\text{s};\,1{,}18\,\text{m})$, $(6{,}0\,\text{s};\,1{,}83\,\text{m})$, $(8{,}0\,\text{s};\,2{,}39\,\text{m})$; oppilaan lukema kulmakerroin on $3{,}3$
 **Kysytty:** auton nopeus $v$ yksikössä $\text{m/s}$ ja se, mitä luku $3{,}3$ kuvaa
 **Periaate:** Tasaisessa liikkeessä $s = vt$, joten kun aika on vaaka-akselilla ja matka pystyakselilla, suoran kulmakerroin on nopeus. Oppilas vaihtoi akselit: kun matka on vaaka-akselilla, kulmakerroin on $(t_2 - t_1) : (s_2 - s_1) = 1 : v$ eli nopeuden käänteisluku. Lisäksi akselilta puuttuivat suureet ja yksiköt, joten lukemalle $3{,}3$ ei voi antaa merkitystä.
 **Kuvaajan lukeminen:** Pisteet ovat lähes suoralla, joka kulkee origon kautta. Sovitettu suora kulkee esimerkiksi pisteiden $(2{,}0\,\text{s};\,0{,}60\,\text{m})$ ja $(8{,}0\,\text{s};\,2{,}40\,\text{m})$ kautta. Kulmakerroin luetaan kahdesta suoran pisteestä, ei kahdesta vierekkäisestä mittauspisteestä.
