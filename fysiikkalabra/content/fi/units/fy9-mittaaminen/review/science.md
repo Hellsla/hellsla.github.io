@@ -1,23 +1,29 @@
-VERDICT: FAIL
-CONTENT-HASH: 91a369bd9f97a0dc
+VERDICT: PASS
+CONTENT-HASH: 61359bd1471ea67e
 
-Full review, round 1 (44.3 a, Taitopolku): the unit.md section *Taitopolku*, the three new inquiry tasks, the new Sovella tasks s9 and s10 with their solutions, rubrics and answers.py. s1–s8 have not changed since the PASS at 7a3b9bcc0537b512.
+Full review, round 2: unit.md, inquiry.json, teacher.md, Sovella tasks s1–s10 with rubrics, solutions.md and answers.py.
 
 ## Blocking
-1. **A, s9 c (solution, rubric `assumptions`, hint 3):** "Suurella kulmalla … $(L,\ T^2)$-kuvaaja ei ole enää suora" is wrong. The large-amplitude correction depends only on the amplitude, not on $L$. With the same large angle for every length, $T^2$ stays proportional to $L$. The slope grows instead (about 3,5 % at 30°), so $g = 4\pi^2/k$ comes out too small. The points scatter only if the angle differs from row to row. Suggested wording: "jaksonaika on pidempi kuin malli antaa, joten kulmakerroin kasvaa ja $g$ saadaan liian pieneksi".
-2. **A, s9 b rubric `units_precision`:** the detail says "$g \approx 9{,}8\,\text{m/s}^2$: kolme merkitsevää numeroa", but 9,8 has two significant figures. The solution's answer is $9{,}78$. Write $9{,}78$.
-3. **A, s10 c (solution and the rubric's graph criterion):** "$15{,}0\,\text{m/s} - 3{,}0\,\text{m/s}^2 \cdot 6\,\text{s} \approx -2{,}9\,\text{m/s}$". The expression as written equals $-3{,}0\,\text{m/s}$. The value $-2{,}92\,\text{m/s}$ comes from $a = -2{,}99\,\text{m/s}^2$, so substitute $2{,}99$, or keep $3{,}0$ and give $-3{,}0$.
-4. **A, s10 b solution:** "$s \approx 68\,\text{m}$ (tarkemmin $67{,}5\,\text{m}$), kolme merkitsevää numeroa" contradicts itself, because 68 has two figures. Give one answer with the matching reason. The rubric's "68 m tai 67,5 m" can stay.
+- none
 
 ## Polish
-- s9 `links` `concept`/`transfer` and `skills` point to fy4-2 (*Kiihtyvyys*). The pendulum model is in fy5-9 (*Jousivärähtelijä ja heiluri*).
-- The mistake value 124.3 in inquiry `tangentti-nopeus` is in cm/s, but the field asks for m/s. A student who makes that error would type 1,24. Add 1.243 as a value. "keskinopeus origosta" also assumes $s(0) = 0$, which a lift's height need not be.
+- inquiry `tangentti-nopeus`, mistakes 124.3 and 1.243: $(7{,}0\,\text{s};\ 870\,\text{cm})$ is a point on the tangent, not the lift's height, so "yhden pisteen korkeuden" and "keskinopeus lähtöhetkestä vain, jos hissi lähtee korkeudelta $0\,\text{cm}$" are misleading. Better: "Jaoit tangentin yhden pisteen $s$-arvon sen ajalla; se ei ole nopeus hetkellä $4{,}0\,\text{s}$."
+- s10 b: "$67{,}5\,\text{m}$, kolme merkitsevää numeroa kuten nopeuksissa", but the times $2{,}0$ and $5{,}0\,\text{s}$ have two figures. The rubric accepts both 68 and 67,5.
+- teacher.md calls *Auton jarrutus* a tangent task, but it reads the slope of a line.
 
 ## Checked
-I recomputed everything in one script (scratchpad `recompute.py`) and compared it with answers.py.
-- **s9:** $T^2$ column; fit $k = 4{,}039\,\text{s}^2/\text{m}$, $b = -0{,}0027\,\text{s}^2$; line values 0,805 and 3,228 s²; $g = 9{,}78\,\text{m/s}^2$; extrapolation $T(1{,}50\,\text{m}) = 2{,}46\,\text{s}$ (2,4–2,5 accepted); ratio 1,9.
-- **s10:** $a = -2{,}986$ (3…6 s: $-2{,}96$); the line reaches zero at 7,02 s; trapezoid area 67,5 m equals the triangle and rectangle; braking distance 37,5 m. The data fit the stated model with noise.
-- **Taitopolku example:** $s = 0{,}25t^2$; the tangent through (1,0; 0) and (3,0; 2,00) gives 1,0 m/s; the area is 2,25 m. The tangent and area figures are drawn from the same model and are to scale.
-- **Inquiry:** 1,5 m/s; 0,48 J, with the mistakes 48, 0,54 and 0,72 and the spring-energy check; 36 m and 2,0 m/s²; pysähdy 6,0 J.
-- **Rubric points** add up (s9 5+4+3, s10 4+5+3). Every criterion matches its part. Scope: FY1, FY4 and FY5 physics, allowed in FY9. The validity-range text and the analysis table are correct.
-- Hash 91a369bd9f97a0dc at the start and the end.
+- **Round 1 fixes are correct.** s9 c: a large amplitude makes the slope grow and $g$ too small (factor 1,035 at 30°, the same for every $L$). s9 b rubric: 9,78. s10 c: $15{,}0 - 2{,}99 \cdot 6 = -2{,}94$. s10 b has one answer. The s9 links point to fy5-9.
+- **Recomputation:** my own fits, and extreme lines found by enumerating lines through the error-bar ends.
+  - s1: 7,29 m/s, 26,3 km/h, Δv 0,123.
+  - s2: 102 ± 2 µm, 79,85 g/m², 783 kg/m³.
+  - s3: k 0,918, b 118,6 g. The 60 ml point is 9,7 g above the line (the others are within 0,7 g). My extremes are 0,904 and 0,934 (text: 0,908 and 0,932; the rubric accepts 0,01–0,02). Mass 1378 g.
+  - s4: 1,0205; 750 g.
+  - s5: 0,477 m/s, 0,358 m; extremes 0,464 and 0,492; origin fit 0,6341.
+  - s6: pV 2269 → 2454; C 2,603 J; V₀ 1,77 ml; n 1,06·10⁻³ mol; p(V+V₀) between 2595 and 2608.
+  - s7: 29,98 N/m; extremes 28,85 and 31,31; x-intercepts −0,20 and +0,27 cm; 15,0 ± 0,6 cm. The two fit directions give 29,9 and 30,0.
+  - s8: slope 5,175; extremes 5,094 and 5,242; g 10,35 ± 0,15; frame interval 0,0514 s.
+  - s9 and s10: as in round 1.
+  - All agree with answers.py. The s7 and s8 data match the fy5-8 and fy4-2 figures.
+- **Inquiry:** every correct option and distractor feedback. Numeric answers 2,7 %, 79 N/m, 1,24 m/s², 10,0 min, 1,5 m/s, 0,48 J, 28 kg/m³. The worked example's tangent and area agree.
+- The texts follow the measurement guardrails. Scope: FY1 and FY3–FY5.
+- Hash 61359bd1471ea67e (`units.py hash`) at the start and the end.
