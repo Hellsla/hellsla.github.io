@@ -748,3 +748,14 @@ Koordinaattori näytti chatissa #1084:n (vihkot osiin satulanidontaa varten, hea
 
 Opettajan vastaus sanatarkasti: "#1084 kyllä". Tulkinta: hyväksyy tekstit 220–226 ja kuvat. Vastaus ei sano erikseen, pidetäänkö nidonta-PDF:t gitissä; sitä ei ole hyväksytty tässä, ja koordinaattori kysyy sen erikseen.
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 220–226, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 15.5x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi, generoidaanko #1084:n nidontatiedostot (A4-nidontaarkki-PDF:t) vain buildissa (suositus; `booklets/` pysyy noin 90 MB:ssa) vai pidetäänkö ne gitissä (noin 178 MB).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 227 | #1084 | nidonta-PDF:ien sijainti | Nidontatiedostot generoidaan buildissa (CI), eikä niitä tallenneta gitiin. A5-lukutiedostot pysyvät kuten nyt. |
+
+Opettajan vastaus sanatarkasti: "Ehdotuksen mukaan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 227, docs/hyvaksynnat.md`.
