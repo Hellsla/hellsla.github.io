@@ -1,21 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 56dfbabe27d119b0
+CONTENT-HASH: 49adfb324299c93d
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md "Aika hajoamislaista" — the new derivation of t is shown but never practised in the lesson text: the only stop-and-think item beside it is about the decay constant — add a short stop-and-think item (for example "how long until a fifth remains?") after the derivation, so the ln step is tried before the exercises.
-- lesson.md "Aika hajoamislaista" — ln is used without recalling what it undoes (e.g. $\ln(a^b)=b\ln a$ is stated, not motivated) — one clause saying ln is the inverse of ^x$ would help students who met it only recently.
-- inquiry.json ennuste-1 — the "no nuclei left" and "unpredictable" options are weaker than the first; fine for the core path, but a distractor such as "about 800, since the half-life is only the first half" would test the linear-halving idea more sharply.
-- The lesson is long (random nature, law, activity, fitting, derivation of t): workload is near the upper edge of one lesson; retrieval, reflection, error-spotting and check 3 are correctly optional.
+- lesson.md "Puoliintumisaika" (line 26) — "jäljellä on neljäsosa eikä nolla" reads slightly stiff: a quantity of nuclei is "ei nolla" only in a mathematical sense. A smoother form: "jäljellä on neljäsosa, ei siis ei mitään" is clumsy, so the simplest is "jäljellä on neljäsosa eikä yhtään ydintä ole hävinnyt kokonaan" or keep the earlier "eikä mitään" (the previous wording was the more natural Finnish and said the same). Not blocking.
+- The earlier polish items (a short stop-and-think item after the derivation of t, one clause saying ln undoes the power, a sharper linear-halving distractor in ennuste-1) still stand as optional.
 
 ## Checked
-- Path from fy8-8: random single nucleus, large-set regularity, half-life, activity, law, constant, fit; goals (hajoamislaki, fit, activity, randomness) all met, none extra.
-- Predictions can be refuted: the seeded draws give 1600 -> 792 -> 399 -> 208 and 7-13 of 20 vs 0,489-0,509 of 1600; each wrong option cites the model values.
-- Experiments lock N0, T and t (or vary only t / sarja) with min 2-3; reveal gated on them; the simulation's numbers are called model values; the lab capture at 1280 px shows sim beside experiments, readable.
-- Fit task (GA Pro, background term B) has real mistake feedback (1/C, C itself, no +B, literature value); the solution follows the seven steps.
-- Worked example is staged (7 stages, jodi-131), symbolic before numeric, with a reasonableness bracket.
-- Misconception box covers "everything gone after two half-lives" and "due to decay"; exit ticket tests the core idea and the role of B.
-- Finnish and terms per glossary; units in LaTeX; new subsection reads as one idea per paragraph.
-- Hash unchanged at start and end.
+- The diff is one word ("mitään" to "nolla") in the Puoliintumisaika paragraph; it changes no number, symbol, figure or activity, so the previous PASS holds.
+- The sentence still states the key point (the second half-life removes half of what remains, a quarter is left), so the misconception that all is gone after two half-lives stays repaired.
+- The word "nolla" is grammatical and understandable at reading level; the glossary terms (puoliintumisaika, hajoamislaki) are unchanged.
+- Hash unchanged at start and end (49adfb324299c93d).

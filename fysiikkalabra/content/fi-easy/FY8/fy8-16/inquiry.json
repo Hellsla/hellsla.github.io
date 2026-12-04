@@ -85,7 +85,7 @@
       "justify": true,
       "reveal": {
         "after": "teoria-osa",
-        "pending": "Palaute avautuu, kun olet lukenut Teoriatiivistelmän kohdan Maailmankaikkeus laajenee."
+        "pending": "Palaute avautuu, kun olet lukenut Teorian kohdan Maailmankaikkeus laajenee."
       },
       "prompt": "Lähes kaikki galaksit loittonevat meistä, ja sitä nopeammin, mitä kauempana ne ovat. Mikä selitys sopii havaintoon?",
       "choices": [
