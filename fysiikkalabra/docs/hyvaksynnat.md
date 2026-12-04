@@ -677,3 +677,16 @@ Opettaja kysyi, pitääkö esitys Ruukkilabran toiminnasta vielä paikkansa. Koo
 
 Opettajan vastaus sanatarkasti: "Päivitä".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 211, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 09.4x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori näytti chatissa #1079:n (44.3 a, fy9-mittaaminen) kuvakaappaukset (Taitopolku-osio kuvineen tangentti ja pinta-ala; inquiry Nopeus tangentista, Työ pinta-alasta, Kirjoita koevastaus; Sovella s9 Heilurin pituus ja jaksonaika, s10 Auton jarrutus; "Kahdeksan" → "Kymmenen", 75 → 90 min; suorat lainausmerkit korjataan) ja kysyi: "1. #1079: hyväksytkö uudet tekstit ja kuvat? 2. #1079: sallitko 4. kierroksen tehtävän s8 korjaukselle (kuvan alkunopeus)? 3. #1080: lisätäänkö minikoesivulle linkki 'Abitti 2 -ohje'?" (#1080: linkki "Abitti 2 -ohje" / en "Abitti 2 guide" minikoesivun otsikon lead-kappaleen alle, ennen sääntölistaa, → tvt-abitti2.html.)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 212 | #1079 (head 1a5a29fc) | fy9-mittaaminen: Taitopolku, 3 inquiry-tehtävää, s9, s10, kuvat tangentti ja pinta-ala, minuutit | Tekstit ja kuvat sellaisinaan (lainausmerkkikorjaus mukaan lukien). en ja fi-easy A1:n mukaan. |
+| 213 | #1079 | fy9-mittaaminen s8 ja katselmointikierrokset | Neljäs katselmointikierros s8:n korjaukselle (tehtäväteksti/selitys vastaamaan kuvan alkunopeutta; c-kohdan väli). |
+| 214 | #1080 | Minikoesivu (koetila) | Linkki "Abitti 2 -ohje" (fi, fi-easy) / "Abitti 2 guide" (en) ehdotettuun paikkaan. |
+
+Opettajan vastaus sanatarkasti: "ok kaikille".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 212–214, docs/hyvaksynnat.md`. s8:n uusi tekstimuoto näytetään opettajalle ennen yhdistämistä.
