@@ -16,67 +16,190 @@ In which direction does the sum of the forces point in uniform circular motion, 
 Towards the centre of the path, because the acceleration points there and the net force has the same direction as the acceleration.
 ```
 
-<svg data-fig="kartta" viewBox="0 0 380 870" role="img" aria-label="Recognition chart: how do I tell which law to use? Draw the free-body diagram first and see which sign in the task fits. A rod stays in place: the sum of the moments is zero too. Circular path: the normal acceleration is v squared divided by r. Angular velocity given: the orbital speed is omega times r. Which force bends the path: the sum of the forces is mass times normal acceleration. A bend on a level road: static friction turns the car, and the friction force equals m v squared per r. Two bodies attract each other: the law of gravitation, F g equals gamma M m per r squared. Free-fall acceleration asked: weight is gravitation, m g equals gamma M m per r squared. A satellite orbits: gravity bends the path, gamma M m per r squared equals m v squared per r." style="max-width:100%;font-size:21px">
-  <line x1="14" y1="80" x2="14" y2="811" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+<svg data-fig="kartta" viewBox="0 0 380 1958" role="img" aria-label="Recognition chart: how do I know which law to use? Draw the force diagram first and see which sign of the task fits. Under each sign is a situation picture. A rod or lever stays in place: the sum of the moments is zero too. The picture shows a plank resting on a support point, the weights G one and G two acting on the bodies and the distances from the support r one and r two marked. Circular path: normal acceleration is v squared divided by r. The picture shows a body going round a circular path, the velocity v tangent to the path and the normal acceleration a n pointing to the centre. Angular velocity given: the speed along the path is omega times r. The picture shows a body going round at angular velocity omega at distance r from the centre, with the velocity v tangent to the path. Which force bends the path: the sum of the forces is mass times normal acceleration. The picture shows a body going round on a string, with the tension T bending the path towards the centre. A curve on a level road: static friction does the bending, and the friction force is m v squared per r. The picture shows a car in a curve seen from above, with the friction force F pointing towards the centre of the curve. Two bodies attract each other: the law of gravitation, F g is gamma M m per r squared. The picture shows two bodies, masses M and m, at a distance r from each other, pulling each other. Acceleration of free fall asked: weight is gravitation, m g is gamma M m per r squared. The picture shows a body on the surface of a planet with the weight G pointing to the centre of the planet. A satellite orbits: gravitation bends the path, gamma M m per r squared equals m v squared per r. The picture shows a satellite orbiting a planet M on a circular path, the velocity v tangent to the path and gravitation pointing to the planet." style="max-width:100%;font-size:21px">
+  <line x1="14" y1="80" x2="14" y2="1831" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
   <rect x="8" y="8" width="364" height="72" rx="12" fill="#f1dfb5" stroke="#d9b26a" stroke-width="2.5"/>
   <foreignObject x="25" y="21.5" width="330" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:21px">$\textbf{how do I tell the law?}$</div></foreignObject>
   <foreignObject x="20" y="52" width="340" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px">$\text{free-body diagram first, then the sign}$</div></foreignObject>
-  <line x1="14" y1="134" x2="30" y2="134" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="98" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <line x1="14" y1="202" x2="30" y2="202" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="98" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
   <foreignObject x="44" y="108.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{a rod stays in place}$</div></foreignObject>
   <line x1="40" y1="138" x2="362" y2="138" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="143" width="204" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{moments too}$</div></foreignObject>
+  <foreignObject x="44" y="144" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{moments too}$</div></foreignObject>
   <rect x="262" y="142" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="266" y="144" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma M = 0$</div></foreignObject>
-  <line x1="14" y1="220" x2="30" y2="220" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="184" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="194.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{circular path}$</div></foreignObject>
-  <line x1="40" y1="224" x2="362" y2="224" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="229" width="188" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{normal acceleration}$</div></foreignObject>
-  <rect x="246" y="228" width="116" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="250" y="230" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a_\text{n} = v^2/r$</div></foreignObject>
-  <line x1="14" y1="306" x2="30" y2="306" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="270" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="280.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{angular velocity given}$</div></foreignObject>
-  <line x1="40" y1="310" x2="362" y2="310" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="315" width="204" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{orbital speed}$</div></foreignObject>
-  <rect x="262" y="314" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="266" y="316" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \omega r$</div></foreignObject>
-  <line x1="14" y1="392" x2="30" y2="392" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="356" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="366.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{which force bends the path?}$</div></foreignObject>
-  <line x1="40" y1="396" x2="362" y2="396" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="401" width="180" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sum of forces}$</div></foreignObject>
-  <rect x="238" y="400" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="402" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma F = ma_\text{n}$</div></foreignObject>
-  <line x1="14" y1="478" x2="30" y2="478" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="442" width="342" height="72" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="452.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{a bend on a level road}$</div></foreignObject>
-  <line x1="40" y1="482" x2="362" y2="482" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="487" width="180" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{static friction}$</div></foreignObject>
-  <rect x="238" y="486" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="488" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F = mv^2/r$</div></foreignObject>
-  <line x1="14" y1="579" x2="30" y2="579" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="528" width="342" height="102" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="538.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{two bodies attract each other}$</div></foreignObject>
-  <line x1="40" y1="568" x2="362" y2="568" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="573" width="304" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{law of gravitation}$</div></foreignObject>
-  <rect x="192" y="601" width="170" height="26" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="196" y="604" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{g} = \gamma Mm/r^2$</div></foreignObject>
-  <line x1="14" y1="695" x2="30" y2="695" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="644" width="342" height="102" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="654.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{free-fall acceleration asked}$</div></foreignObject>
-  <line x1="40" y1="684" x2="362" y2="684" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="689" width="304" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{weight is gravitation}$</div></foreignObject>
-  <rect x="192" y="717" width="170" height="26" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="196" y="720" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$mg = \gamma Mm/r^2$</div></foreignObject>
-  <line x1="14" y1="811" x2="30" y2="811" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="760" width="342" height="102" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="770.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{a satellite orbits}$</div></foreignObject>
-  <line x1="40" y1="800" x2="362" y2="800" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="805" width="304" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{gravity bends the path}$</div></foreignObject>
-  <rect x="162" y="833" width="200" height="26" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="166" y="836" width="192" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\gamma Mm/r^2 = mv^2/r$</div></foreignObject>
+  <foreignObject x="266" y="145" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma M = 0$</div></foreignObject>
+  <rect x="40" y="172" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,176) scale(1.6)">
+  <rect x="10" y="30" width="124" height="6" rx="1" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
+  <path d="M62,36 L50,54 L74,54 Z" fill="#a97a35" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="62" cy="33" r="3.5" fill="#1f2933"/>
+  <rect x="27" y="18" width="22" height="12" rx="2" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <rect x="103" y="18" width="14" height="12" rx="2" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <line x1="38" y1="24" x2="38" y2="43" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M38,50 L34.5,42 L41.5,42 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="8" y="39.5" width="25" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:#c92a2a">$\overline{G}_1$</div></foreignObject>
+  <line x1="110" y1="24" x2="110" y2="30" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M110,37 L106.5,29 L113.5,29 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="107.5" y="38.5" width="25" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#c92a2a">$\overline{G}_2$</div></foreignObject>
+  <line x1="38" y1="57" x2="62" y2="57" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="38" y1="53" x2="38" y2="61" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="62" y1="53" x2="62" y2="61" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="40.5" y="59.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#6b7480">$r_1$</div></foreignObject>
+  <line x1="62" y1="57" x2="110" y2="57" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="62" y1="53" x2="62" y2="61" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="110" y1="53" x2="110" y2="61" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="76.5" y="59.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#6b7480">$r_2$</div></foreignObject>
+  </g>
+  <line x1="14" y1="424" x2="30" y2="424" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="320" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="330.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{circular path}$</div></foreignObject>
+  <line x1="40" y1="360" x2="362" y2="360" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="366" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{normal acceleration}$</div></foreignObject>
+  <rect x="246" y="364" width="116" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="250" y="367" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a_\text{n} = v^2/r$</div></foreignObject>
+  <rect x="40" y="394" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,398) scale(1.6)">
+  <circle cx="58" cy="37" r="26" fill="none" stroke="#c9c2b2" stroke-width="1.8"/>
+  <circle cx="58" cy="37" r="2" fill="#6b7480"/>
+  <circle cx="78" cy="20.5" r="6" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <line x1="78" y1="20.5" x2="96.5" y2="42.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="97" y1="43.5" x2="88.5" y2="40" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="97" y1="43.5" x2="95.5" y2="34" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="105" y="37.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="78" y1="20.5" x2="63.5" y2="32.5" stroke="#e8590c" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="62.5" y1="33" x2="66" y2="24.5" stroke="#e8590c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="62.5" y1="33" x2="71.5" y2="31.5" stroke="#e8590c" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="30" y="29" width="25" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:#e8590c">$\overline{a}_\text{n}$</div></foreignObject>
+  <line x1="58" y1="37" x2="78" y2="20.5" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 3"/>
+  <foreignObject x="45" y="44.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$r$</div></foreignObject>
+  </g>
+  <line x1="14" y1="646" x2="30" y2="646" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="542" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="552.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{angular velocity given}$</div></foreignObject>
+  <line x1="40" y1="582" x2="362" y2="582" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="588" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{orbital speed}$</div></foreignObject>
+  <rect x="262" y="586" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="266" y="589" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \omega r$</div></foreignObject>
+  <rect x="40" y="616" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,620) scale(1.6)">
+  <circle cx="54" cy="37" r="26" fill="none" stroke="#c9c2b2" stroke-width="1.8"/>
+  <line x1="54" y1="37" x2="76.5" y2="24" stroke="#1f2933" stroke-width="1.8" stroke-linecap="butt"/>
+  <circle cx="76.5" cy="24" r="5" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <circle cx="54" cy="37" r="2" fill="#1f2933"/>
+  <path d="M66,37 A12,12 0 0 0 64.5,31" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+  <foreignObject x="76" y="32.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$\omega$</div></foreignObject>
+  <foreignObject x="55" y="8.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$r$</div></foreignObject>
+  <line x1="76.5" y1="24" x2="90" y2="47.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="90.5" y1="48" x2="82.5" y2="43.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="90.5" y1="48" x2="90.5" y2="39" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="94.5" y="46.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  </g>
+  <line x1="14" y1="868" x2="30" y2="868" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="764" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="774.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{which force bends the path?}$</div></foreignObject>
+  <line x1="40" y1="804" x2="362" y2="804" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="810" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sum of forces}$</div></foreignObject>
+  <rect x="238" y="808" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="242" y="811" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma F = ma_\text{n}$</div></foreignObject>
+  <rect x="40" y="838" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,842) scale(1.6)">
+  <circle cx="58" cy="37" r="26" fill="none" stroke="#c9c2b2" stroke-width="1.8"/>
+  <line x1="58" y1="37" x2="32" y2="37" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 3"/>
+  <circle cx="58" cy="37" r="2" fill="#6b7480"/>
+  <line x1="32" y1="37" x2="58" y2="37" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt"/>
+  <circle cx="32" cy="37" r="6" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <line x1="38" y1="37" x2="47" y2="37" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M54,37 L46,40.5 L46,33.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="38.5" y="42.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#c92a2a">$\overline{T}$</div></foreignObject>
+  <line x1="32" y1="31" x2="32" y2="14" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="32" y1="13" x2="36.5" y2="21" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="32" y1="13" x2="27.5" y2="21" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="40" y="8.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="103" y="30.5" width="30" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#c92a2a">$\Sigma\overline{F}$</div></foreignObject>
+  </g>
+  <line x1="14" y1="1090" x2="30" y2="1090" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="986" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="996.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{a bend on a level road}$</div></foreignObject>
+  <line x1="40" y1="1026" x2="362" y2="1026" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1032" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{static friction}$</div></foreignObject>
+  <rect x="238" y="1030" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="242" y="1033" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F = mv^2/r$</div></foreignObject>
+  <rect x="40" y="1060" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1064) scale(1.6)">
+  <path d="M46.00000000000001,-1.0333209967908061 A52,52 0 0 1 71.21000315663483,34.97029476131962" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M39.0,11.091034656191333 A38,38 0 0 1 57.42269461446391,37.40136924865665" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="48" y="12" width="18" height="12" rx="3" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
+  <line x1="57" y1="18" x2="39" y2="27" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M33,30 L38.5,23.5 L41.5,30 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="15" y="17.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="63" y1="12" x2="86" y2="20" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="87" y1="20" x2="78" y2="22" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="87" y1="20" x2="80.5" y2="13.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="93" y="7.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  </g>
+  <line x1="14" y1="1327" x2="30" y2="1327" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="1208" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="1218.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{two bodies attract each other}$</div></foreignObject>
+  <line x1="40" y1="1248" x2="362" y2="1248" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1254" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{law of gravitation}$</div></foreignObject>
+  <rect x="44" y="1280" width="170" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="48" y="1283" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{g} = \gamma Mm/r^2$</div></foreignObject>
+  <rect x="40" y="1312" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1316) scale(1.6)">
+  <circle cx="30" cy="37" r="16" fill="#cfe5f5" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="110" cy="37" r="8" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <foreignObject x="26" y="30.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$M$</div></foreignObject>
+  <foreignObject x="103" y="47.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
+  <line x1="46" y1="37" x2="55" y2="37" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M62,37 L54,40.5 L54,33.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="102" y1="37" x2="93" y2="37" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M86,37 L94,33.5 L94,40.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="43" y="17.5" width="22" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#c92a2a">$\overline{F}_\text{g}$</div></foreignObject>
+  <line x1="30" y1="66" x2="110" y2="66" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="30" y1="62" x2="30" y2="70" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="110" y1="62" x2="110" y2="70" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="63" y="59.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$r$</div></foreignObject>
+  </g>
+  <line x1="14" y1="1579" x2="30" y2="1579" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="1460" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="1470.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{free-fall acceleration asked}$</div></foreignObject>
+  <line x1="40" y1="1500" x2="362" y2="1500" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1506" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{weight is gravitation}$</div></foreignObject>
+  <rect x="44" y="1532" width="170" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="48" y="1535" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$mg = \gamma Mm/r^2$</div></foreignObject>
+  <rect x="40" y="1564" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1568) scale(1.6)">
+  <circle cx="72" cy="52" r="20" fill="#cfe5f5" stroke="#1f2933" stroke-width="2"/>
+  <rect x="63" y="20" width="18" height="12" rx="2" fill="#d9b26a" stroke="#a97a35" stroke-width="2"/>
+  <line x1="72" y1="26" x2="72" y2="39" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M72,46 L68.5,38 L75.5,38 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="80" y="33.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <foreignObject x="68" y="1.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
+  <line x1="72" y1="52" x2="92" y2="52" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 3"/>
+  <foreignObject x="80" y="54.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$r$</div></foreignObject>
+  <foreignObject x="52" y="55.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$M$</div></foreignObject>
+  </g>
+  <line x1="14" y1="1831" x2="30" y2="1831" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
+  <rect x="30" y="1712" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <foreignObject x="44" y="1722.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{a satellite orbits}$</div></foreignObject>
+  <line x1="40" y1="1752" x2="362" y2="1752" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="44" y="1758" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{gravity bends the path}$</div></foreignObject>
+  <rect x="44" y="1784" width="200" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
+  <foreignObject x="48" y="1787" width="192" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\gamma Mm/r^2 = mv^2/r$</div></foreignObject>
+  <rect x="40" y="1816" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
+  <g transform="translate(86,1820) scale(1.6)">
+  <circle cx="72" cy="37" r="11" fill="#cfe5f5" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="72" cy="37" r="28" fill="none" stroke="#c9c2b2" stroke-width="1.8"/>
+  <rect x="96" y="32" width="10" height="10" rx="1" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
+  <line x1="96" y1="37" x2="91" y2="37" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M84,37 L92,33.5 L92,40.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="79" y="43.5" width="22" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#c92a2a">$\overline{F}_\text{g}$</div></foreignObject>
+  <line x1="101" y1="31" x2="101" y2="13" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="101" y1="12" x2="105.5" y2="20" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="101" y1="12" x2="96.5" y2="20" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="108" y="9.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="68" y="30.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$M$</div></foreignObject>
+  </g>
 </svg>
 
 The opening question is solved in the same way. Only the gravitational force of the Earth acts on the satellite, and it gives the satellite its centripetal acceleration. The further away the satellite orbits, the longer its period. The geostationary orbit lies above the equator at exactly the distance at which the period is the same as the Earth's rotation period, $23\,\text{h}\;56\,\text{min}$. From the period the radius of the orbit comes out as $r \approx 42\,200\,\text{km}$, about $35\,800\,\text{km}$ above the Earth's surface, and the orbital speed as $v = \tfrac{2\pi r}{T} \approx 3.07\,\text{km/s}$. The satellite and the dish go round the Earth's axis in the same time and in the same direction, so as seen from the dish the satellite stays still.

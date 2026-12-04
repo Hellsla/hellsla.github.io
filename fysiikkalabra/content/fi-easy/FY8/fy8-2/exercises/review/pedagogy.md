@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 666233ea8f5e3983
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,typography,wording from 3b8667a9b79b6a03 base 64d4935
+CONTENT-HASH: b437b4019725aca4
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- solutions.md fy8-2-L3-04 Kaava — `E_1 = E_3 - (E_3 - E_1)` is a trivial identity; give the pair-sum step (E_1 + (E_3-E_1) = E_3) instead.
+- solutions.md fy8-2-L3-02: the principle is explained, but "Annettu" is gone and the model answer uses \approx1240\,\text{eV nm}$ without introducing it or showing the symbolic step =hc/\lambda$ before substitution (house rules 2 and 7). Add a Given line ($\lambda$, $) and the symbolic step.
+- fy8-2-L1-01: now a pure J-to-eV conversion, so it is thin even for level 1. It is acceptable because L1-02 and L1-03 use /\lambda$. The reasonableness line "viiva on valoa, kuten usein" says little. Consider tying it to a named gas line.
 
 ## Checked
-- 8g diff: the Kaava step now lists the basic laws first (E = hf, c = f\lambda), then the derived formula, symbolic until Sijoitus; each Kaava block is an aligned list, one equation per row (the packet diff shows it flattened). A student can follow the derivation; numbers, answers and levels unchanged.
-- The added closing sentences in model answers and the split Vastaus/Sijoitus paragraphs close gaps in the explanations and read clearly.
-- Method: delta text in packet plus the aligned Kaava blocks read in solutions.md; no captures needed.
+- Delta only: L1-01 and L3-02 with their solutions and answers.
+- L1-01 is one step with values given, so level 1 fits. The answer is 2,81 eV ({,}50\cdot10^{-19}/1{,}602\cdot10^{-19}$), tolerance fine. It no longer duplicates the neon example.
+- L3-02 asks for reasoning, not only a number. It needs the calculation (0,083 eV) and the comparison with both ranges; the model answer requires the comparison.
+- The numbers hold: 1240/15000 = 0,0827 eV; visible is over three times the 0,5 eV maximum; the ratio 20 matches 15000/730.
+- It does not repeat the worked example. The misconception "all IR is absorbed" is repaired by the energy comparison.
+- The answer is stored as text with an empty unit, as a reasoning task needs. The principle is explained step by step.
+- Lesson files not opened (reviewed apart).

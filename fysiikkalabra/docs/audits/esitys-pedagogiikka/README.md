@@ -47,3 +47,11 @@ Dia → viitekehys: 2 arviointi ohjaa oppimista; 3 tutkiva oppiminen; 4 ennuste�
 
 ## Lisäys 4: opettajan hyväksyntä (B 2026-12-02 183, PR #1041)
 Opettaja hyväksyi esityksen muutoksin: merkinnät "opettajan lähde, tarkistettava" ja "täydet tiedot puuttuvat repossa" poistettu lähdeluettelosta ja alaviitteistä; yläpalkin "Luonnos…"-teksti poistettu. Muuta ei muutettu. Huom.: Virtanen, Postareff & Hailikari (2015) ja Toivola & Silfverberg (2015) ovat luettelossa ilman nimeä ja julkaisua, koska täydet tiedot eivät ole repossa (kirjattu tässä, ei esityksessä).
+
+## Lisäys 2026-12-03: simulaatiodia (opettajan pyyntö koordinaattorin chatissa: "tuohon ruukkilabra esitykseen voisi lisätä jonkun hyvän simulaation ja isihen liittyvät kysymykset")
+Uusi dia 5 "Vaiheet 2 ja 3 · Ensin ennuste, sitten simulaatio." heti dian "Ennuste ennen näyttöä" jälkeen; kaksi askelta (Askel-painikkeet, nuolet), vanhat diat 5–11 siirtyvät numeroihin 6–12 (`#5…#11`-linkit siirtyvät yhdellä).
+- Askel 1: tunniste *Ennusta* + FY3-luvun 1 `inquiry.json` `pred-2`:n kysymys sanatarkasti (LaTeX `$10\,\text{kg}$` kirjoitettu esityksessä tekstinä "10 kg"; esityksessä ei ole KaTeXia); kuva: simulaatio, Maa, 10 kg.
+- Askel 2: tunniste *Tutki* + `johtopaatos`-tehtävän kysymys sanatarkasti (*G*/*m* kursiivilla); kuva: sama simulaatio, Jupiter, 248 N.
+- Kuvat `pedagogiikka/simulaatio-maa.webp`, `simulaatio-jupiter.webp`: Playwright-kuvakaappaukset rakennetusta luvusta (tyhjä selain), ei upotusta, ei ulkoisia resursseja, ei seurantaa. Molemmat askeleet ovat samassa ruudukkosolussa päällekkäin (näkyvyys vaihtuu), joten teksti ja painikkeet eivät hypi (tarkistettu: painikkeiden paikka sama molemmissa askelissa 1280 ja 390 px).
+- Ennen/jälkeen: `simulaatio/ennen-*` (vanha dia 4) ja `simulaatio/jalkeen-*` (uusi dia 5, askeleet 1 ja 2), 1280 px, 390 px, koko näyttö 1280 ja 390.
+- Koko näytössä (#1040) tämän dian tekstikoko ja kuvan korkeus on omilla säännöillään (muiden diojen koko näyttö ei muutu); puhelimessa koko näytössä dia vieritettävissä.

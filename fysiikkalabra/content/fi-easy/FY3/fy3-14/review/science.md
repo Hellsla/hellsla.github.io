@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 049d3fb8a519726e
+CONTENT-HASH: fc78e21df361d7cb
 
 ## Blocking
 
 ## Polish
+- content/fi-easy/FY3/fy3-14/lesson.md: case 3 ($Q_\text{v} < Q_\text{j,läm}$) — it also contains case 4, where all the water freezes, so "osa vedestä jäätyy" is exact only together with item 4 below it. Optional: "Jos kaiken veden jäätyminen riittää, osa vedestä jäätyy."
 
 ## Checked
-- Delta only: worked example Järkevyys now says "kaksi kolmasosaa lämmöstä, jonka vesi luovuttaisi jäähtyessään 0 °C:seen" instead of "of the heat given out by the water". The old wording was an error: the water actually gives out 18,8 kJ (cooling 24,0 → 6,05 °C), not 25,1 kJ. The new reference quantity is stated exactly.
-- Recomputed: $c m_\text{v} \cdot 24{,}0\,\text{K} = 4190 \cdot 0{,}250 \cdot 24{,}0 = 25\,140\,\text{J} \approx 25{,}1\,\text{kJ}$; $s m_\text{j} = 334\,000 \cdot 0{,}050 = 16\,700\,\text{J}$; ratio 0,664 ≈ 2/3.
-- Rest of the paragraph unchanged and still right: final temperature 6,05 °C, balance 18,81 kJ = 18,81 kJ, about 19 °C (19,3 °C) without the latent heat.
-- The added condition does not contradict the energy balance two sentences later (18,8 kJ actually given out).
-- Content hash at the start and at the end: 049d3fb8a519726e.
+- Delta only (teacher-figure + wording): Miksi question "vain nollan asteen" → "enintään nollan asteen lämpöistä". Correct: ice at normal pressure is at $0\,{}^\circ\text{C}$ or colder, as the lesson's model ($Q_\text{j,läm}$) assumes.
+- Case 3 "osa vedestä voi jäätyä" → "jäätyy". Correct: when cooling the water to $0\,{}^\circ\text{C}$ cannot warm the ice to $0\,{}^\circ\text{C}$, balance requires freezing; "Jäätyessään vesi luovuttaa energiaa" agrees with the guardrail.
+- New wording matches inquiry.json (fi-easy :119) and sim-spec.md, and the Finnish version.
+- Cases 1, 2 and 4 unchanged; boundary case stays ≥.
+- No numbers or symbols changed; previous recomputations stand.
+- Content hash at the start and at the end: fc78e21df361d7cb.

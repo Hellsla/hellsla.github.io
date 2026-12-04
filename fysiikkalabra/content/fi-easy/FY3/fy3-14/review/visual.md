@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 049d3fb8a519726e
+CONTENT-HASH: fc78e21df361d7cb
 
 ## Blocking
 
 ## Polish
+- [Minor] none; the earlier raster margin notes stand as before.
 
 ## Checked
-- Delta: the Järkevyys stage (stage 7) text, numbers and the two aligned energy-balance blocks.
-- Opened fy3-14-example-390-3 (changed stage in full); layout around it survived. Formulas render as proper KaTeX, no clipping or overflow, equation rows aligned, units upright with thin spaces, the 0 °C with case ending reads correctly.
-- Figures unchanged and teacher-approved; not reopened.
+- Delta: Miksi: "enintään nollan asteen lämpöistä"; list item 3 "osa vedestä jäätyy. Jäätyessään vesi luovuttaa energiaa." (short clear sentences).
+- The first packet was stale (hash differed); I regenerated the captures and packet with the current hash fc78e21df361d7cb before judging.
+- Opened top-390 (Miksi box, hero) and theory-1280-2 (changed list item 3): KaTeX renders, no clipping or overflow, layout intact, text agrees with the hero (ice in the glass).
+- Figures are unchanged teacher-approved rasters; not reopened.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

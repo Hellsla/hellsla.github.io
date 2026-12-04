@@ -59,7 +59,7 @@
       "choices": [
         {
           "text": "Kokonaispaine kaksinkertaistuu, koska syvyys kaksinkertaistuu.",
-          "feedback": "Mittauksesi näyttävät, että kokonaispaine kasvaa noin $150\\,\\text{kPa}$:sta $199\\,\\text{kPa}$:iin. Se on vain noin 1,3-kertainen. Kaksinkertaistuu vain veden aiheuttama osa (noin $49\\,\\text{kPa}$ → $98\\,\\text{kPa}$). Pinnan ilmanpaine $101\\,\\text{kPa}$ on mukana kummassakin syvyydessä samana. Siksi kokonaispaine ei ole suoraan verrannollinen syvyyteen."
+          "feedback": "Mallin arvot näyttävät, että kokonaispaine kasvaa noin $150\\,\\text{kPa}$:sta $199\\,\\text{kPa}$:iin. Se on vain noin 1,3-kertainen. Kaksinkertaistuu vain veden aiheuttama osa (noin $49\\,\\text{kPa}$ → $98\\,\\text{kPa}$). Pinnan ilmanpaine $101\\,\\text{kPa}$ on mukana kummassakin syvyydessä samana. Siksi kokonaispaine ei ole suoraan verrannollinen syvyyteen."
         },
         {
           "text": "Kokonaispaine kasvaa, mutta vähemmän kuin kaksinkertaiseksi.",
@@ -68,7 +68,7 @@
         },
         {
           "text": "Paine pysyy samana, koska vesi on samaa koko syvyydeltä.",
-          "feedback": "Mittauksesi näyttävät noin $49\\,\\text{kPa}$:n kasvun viiden metrin matkalla. Vesi on samaa, mutta syvemmällä sen yläpuolella on enemmän vettä, ja tämän vesipatsaan paino painaa mittaria."
+          "feedback": "Mallin arvot näyttävät noin $49\\,\\text{kPa}$:n kasvun viiden metrin matkalla. Vesi on samaa, mutta syvemmällä sen yläpuolella on enemmän vettä, ja tämän vesipatsaan paino painaa mittaria."
         }
       ]
     },
