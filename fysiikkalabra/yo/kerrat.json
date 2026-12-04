@@ -1,0 +1,311 @@
+[
+ {
+  "id": "2018-09-28",
+  "kausi": "2018 syksy",
+  "tyyppi": "pdf",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "ankkuri": null,
+  "vara": "https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/hyvan-vastauksen-piirteet-kevat-2013-kevat-2019",
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "pdf-2026-12-04",
+  "luettu": "2026-12-04",
+  "huom": "Alustava (prel) PDF. Tehtävät 2–11 kuten myöhemmillä kerroilla (suunnitelman väite yhdeksästä tehtävästä 2–10 oli väärä: tehtävä 11 on olemassa)."
+ },
+ {
+  "id": "2019-03-15",
+  "kausi": "2019 kevät",
+  "tyyppi": "pdf",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "ankkuri": null,
+  "vara": "https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/hyvan-vastauksen-piirteet-kevat-2013-kevat-2019",
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-03",
+  "huom": "Alustava (prel) PDF; lopullista ei löytynyt (final/2019_k_fy.pdf 404)."
+ },
+ {
+  "id": "2019-09-26",
+  "kausi": "2019 syksy",
+  "tyyppi": "pdf",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "ankkuri": null,
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-03"
+ },
+ {
+  "id": "2020-03-26",
+  "kausi": "2020 kevät",
+  "tyyppi": "pdf",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "ankkuri": null,
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-03",
+  "huom": "Audit: koe pidettiin 19.3.2020; PDF:n otsikossa 26.3.2020, id on PDF:n päivä."
+ },
+ {
+  "id": "2020-09-29",
+  "kausi": "2020 syksy",
+  "tyyppi": "pdf",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "ankkuri": null,
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-03"
+ },
+ {
+  "id": "2021-03-26",
+  "kausi": "2021 kevät",
+  "tyyppi": "pdf",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2021_k_fy.pdf",
+  "ankkuri": null,
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-03"
+ },
+ {
+  "id": "2021-09-15",
+  "kausi": "2021 syksy",
+  "tyyppi": "html",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html",
+  "ankkuri": "{n}",
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-02"
+ },
+ {
+  "id": "2022-03-30",
+  "kausi": "2022 kevät",
+  "tyyppi": "html",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html",
+  "ankkuri": "{n}",
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-02"
+ },
+ {
+  "id": "2022-09-22",
+  "kausi": "2022 syksy",
+  "tyyppi": "html",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html",
+  "ankkuri": "{n}",
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-02"
+ },
+ {
+  "id": "2023-03-24",
+  "kausi": "2023 kevät",
+  "tyyppi": "html",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html",
+  "ankkuri": "{n}",
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-02"
+ },
+ {
+  "id": "2023-09-13",
+  "kausi": "2023 syksy",
+  "tyyppi": "html",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html",
+  "ankkuri": "question-nr-{n}",
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-02"
+ },
+ {
+  "id": "2024-03-27",
+  "kausi": "2024 kevät",
+  "tyyppi": "html",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html",
+  "ankkuri": "question-nr-{n}",
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-02"
+ },
+ {
+  "id": "2024-09-24",
+  "kausi": "2024 syksy",
+  "tyyppi": "html",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html",
+  "ankkuri": "question-nr-{n}",
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-02"
+ },
+ {
+  "id": "2025-03-21",
+  "kausi": "2025 kevät",
+  "tyyppi": "html",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html",
+  "ankkuri": "question-nr-{n}",
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-02"
+ },
+ {
+  "id": "2025-09-17",
+  "kausi": "2025 syksy",
+  "tyyppi": "html",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html",
+  "ankkuri": "question-nr-{n}",
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-02"
+ },
+ {
+  "id": "2026-03-25",
+  "kausi": "2026 kevät",
+  "tyyppi": "html",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html",
+  "ankkuri": "question-nr-{n}",
+  "vara": null,
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-02"
+ },
+ {
+  "id": "2026-09-22",
+  "kausi": "2026 syksy",
+  "tyyppi": "html",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html",
+  "ankkuri": "question-nr-{n}",
+  "vara": "https://www.ylioppilastutkinto.fi/fi/tutkinnon-suorittaminen/hyvan-vastauksen-piirteet/lopulliset-hyvan-vastauksen-piirteet-syksy-2026",
+  "tehtavat": [
+   2,
+   11
+  ],
+  "pisteet": {
+   "2-8": 15,
+   "9-11": 20
+  },
+  "lahde": "audit-2026-12-02",
+  "luettu": "2026-12-02"
+ }
+]
