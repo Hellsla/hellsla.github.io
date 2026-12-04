@@ -787,3 +787,15 @@ Koordinaattori esitti chatissa päätöslistan neljästä suunnitelmasta (A pain
 
 Opettajan vastaus sanatarkasti: "Mennään suositusten mukaan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 229–235, docs/hyvaksynnat.md`.
+
+### B 2026-12-04 klo 18.1x (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kysyi chatissa, haluaako opettaja vihkojen kansiin Ruukkilabran taustavärin (#f7f3ec); kannet ovat nyt valkoiset (B 216: "Se jättää myös vaaleat reunat, haluan ne pois."), ja koordinaattori kertoi, että ilman vastausta kannet jäävät valkoisiksi. Koordinaattori huomautti, että tulostin jättää tulostumattoman reunan, joka voi näkyä värillisen kannen ympärillä.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 236 | (uusi vihkojen PR) | Vihkojen kansien väri | Kansista tehdään värilliset: kannen tausta on Ruukkilabran taustaväri (#f7f3ec, `--bg`), ei valkoinen. Korvaa B 216:n valkoisen kannen. Kuvien tausta (88 kermataustaista piirrettyä kuvaa ja avaus-SVG:t) muutetaan valkoiseksi vain vihkoissa. Tulostettaessa reunan tulostumattomuus voi näkyä; opettaja päättää tulostuksen jälkeen, jos haluaa muuttaa. |
+
+Opettajan vastaus sanatarkasti: "Haluan värilliset kannet".
+Tulkinta: "värilliset" = Ruukkilabran taustaväri #f7f3ec (koordinaattorin ehdotus; opettaja kirjoitti aiemmin "kannet voisi olla ruukkilab taustavärillä"). Jos tarkoitus oli jokin muu väri, opettaja sanoo ennen toteutusta.
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 236, docs/hyvaksynnat.md`.
