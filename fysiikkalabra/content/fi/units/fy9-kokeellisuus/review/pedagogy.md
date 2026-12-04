@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: efcef7f15fcf1daa
+CONTENT-HASH: 0063e769cb2de42a
 
-Round 2, full review of the unit with the new Taitopolku (two theory parts), three new Sovella tasks, ten long tasks, 90 min plan.
+Round 3. Changes since round 2 (efcef7f15fcf1daa): minute-by-minute temperature rises in the worked example, and the significant-figure sentence in the solution of the minimum-heating-time task.
 
 Blocking
 None.
 
 Polish
-- Taitopolku: the worked example (veden ominaislämpökapasiteetti) is a bold-lead-in chain, which reads well and follows the seven-part chain. The minute-by-minute rises (4,2+4,0+3,8+3,6+3,4 = 19,0 K over 5 min) are shown as 5 min while the run is 300 s (consistent), but they sum to 19,0 K against the table's 18,9 to 19,3 K: say "noin" or adjust one value.
-- Task Vanhan pariston sisäinen resistanssi, part a (kytkentäkaavio): the task text already says where the ammeter and voltmeter go, so criterion 2 (voltmeter in parallel) tests copying, not the skill. Describe the measurement without the placement, or keep it as the guided step and say so in the hints.
-- The new learn line "piirtämään tehtävän vaatiman kuvion" is practised mainly by describing a diagram in words (Kirjoita parannuskappale) and in the long tasks; acceptable, but the claim is slightly larger than the unit's one worked drawing comparison.
-- 90 min is full: the 15 min Taitopolku slot with two theory parts and a staged example is tight; the teacher plan's "pause at Johtopäätös" is a good guard.
+- Round 2 polish on the 19,0 K sum is fixed: 4,19 + 3,97 + 3,77 + 3,58 + 3,40 = 18,91 K, matching the table's 18,9 K and still showing the slowing rise.
+- The sig-fig sentence in the minimum-time task is now right: the requirement 2,0 % is two figures, so 10 K and 210 s with two figures. It no longer mislabels 0,2 K as the source of the figures.
+- Open from round 2, still acceptable: the task whose part a already places the ammeter and voltmeter tests copying more than the skill; the 90 min plan is full, and the teacher plan's pause at Johtopäätös guards it.
 
 Checked
-- Learning path and prerequisites: ketju from question to improvement; table and graph skills deferred to fy9-mittaaminen, no repetition. Support fades: guided (Lämpötilan nousun valinta, hints, mistake feedback with real misconceptions: one reading vs two, energy vs time), unguided choice, written answer with observable criteria.
-- Numbers verified: 210 s, 4760 and 4750 ± 90, 12 % loss, 4200 after improvement; refraction table values and n about 1,5 match the model answer.
-- Virhe ja muutos: distractors are real misconceptions (random error, heating, ammeter resistance); feedback repairs the idea. Parannuskappale criteria are observable and match the prompt; the prompt does not name the error.
-- Voimakuvio comparison: two clear errors, named in text, diagram before equations, quantities to scale, velocity not a force, colour not alone. Piirrostaulukko is compact and linked by chapter name.
-- Finnish natural; chapter names not ids; no emojis.
+- The delta touches only data values and one explanatory sentence. The staged worked example, the learning path and the distractor feedback are unchanged from the round 2 PASS.
+- The Sovella packet check is OK. The tasks' rubric, solutions and common-mistakes sections were skimmed for structure only; nothing in them changed.
+- Hash re-read at the end: 0063e769cb2de42a, same as the start.
