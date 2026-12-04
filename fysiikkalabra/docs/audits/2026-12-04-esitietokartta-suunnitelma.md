@@ -29,9 +29,28 @@ Pelkkä suunnitelma, ei toteutusta. Tekijä: suunnittelusessio, haara `claude/es
    transitiivinen sulkeuma ja käänteinen indeksi lasketaan, ja `needs.json` julkaistaan selaimelle. Alkutestin kysymykset
    liitetään kohdetunnisteeseen polun omassa tiedostossa, joten karttaa ei tarvitse rakentaa uudelleen (kohta 8).
 
-**Päätettävät asiat** (otsikot; vaihtoehdot ja suositukset kohdassa 10): P1 otsikon nimi, P2 tallennuspaikka,
+**Päätettävät asiat (ratkaistu, ks. "Päätökset")** (otsikot; vaihtoehdot ja suositukset kohdassa 10): P1 otsikon nimi, P2 tallennuspaikka,
 P3 rivin muoto ja kohteen raekoko, P4 matematiikan ja arkitiedon merkintä, P5 käänteinen näkymä oppilaalle, P6 pilottikurssi,
 P7 jaetun tiedoston sääntö täyttö-PR:ille, P8 linkin kohde, P9 sanasto vai kortti, P10 hyväksyntätapa riveille.
+
+## Päätökset (opettaja 2026-12-04, B 234–235)
+
+Opettaja päätti "Mennään suositusten mukaan" (B 234–235, kirjaus PR #1092; koordinaattorin välittämä viesti). Kaikki päätettävät asiat on ratkaistu:
+
+| # | Päätös |
+|---|---|
+| P1 | A: säilytetään *Pohjatiedot* (ei uutta otsikkotekstiä; T1 ei tule) |
+| P2 | A: curriculum.json, luvun kenttä `prior`; käännökset `meta.json`:eissa |
+| P3 | A: kohde + yksi `use`-rivi; kohde pääsääntöisesti kortti |
+| P4 | A: matematiikka omana tyyppinä (`math:`), arki- ja yläkouluasiat pudotetaan listalta |
+| P5 | A: ei oppilasnäkymää käänteiselle; vain indeksi, raportti ja `needs.json` |
+| P6 | A: pilotti FY4 |
+| P7 | B: kurssikohtaiset täyttö-PR:t saavat kulkea rinnakkain (vain yhden kurssin `prior`-kenttä ja kyseisen kurssin `meta.json`-tiedostot; oma CI vihreä, ei ristiriitaa) |
+| P8 | A: linkki kortin luvun sivulle |
+| P9 | A: käsite = kortti (ei sanaston tunnisteita) |
+| P10 | A: vanhat rivit sanasta sanaan, uudet ja muutetut hyväksyntätaulukolla |
+
+Tekstit **T2** (matematiikkarivin merkki) ja **T4** (matematiikkarekisterin pilottiaiheet) on hyväksytty sellaisina kuin kohdassa 9 ne on kirjoitettu. T3, T5 ja T1 eivät tule käyttöön (P4 A, P8 A, P1 A). Jokainen uusi `use`-rivi hyväksytään edelleen kurssikohtaisella taulukolla (P10). Alla olevat kohdat 10–13 ovat päätösten perustelu; kohdan 10 suositukset ovat nyt päätöksiä.
 
 ## 2. Mitä repossa jo on (luettu tiedostoista, ei oletettu)
 
@@ -399,19 +418,18 @@ Jokaisen PR:n kuvaus liittää opettajalle lyhyen "ennen/jälkeen" -kuvan (360 p
 
 ## 13. Valmis työjonokohta (kopioitavaksi `docs/tyojono.md`:ään koordinaattorin toimesta; tämä suunnitelma ei muokkaa sitä)
 
-Ehdotettu paikka: kohdan 25 (yksilöllinen oppimispolku) eteen, koska polku käyttää karttaa. Numero (45) on väliaikainen; koordinaattori antaa
-oikean.
+Paikka: kohdan 25 (yksilöllinen oppimispolku) eteen, koska polku käyttää karttaa. Numero on 48 (koordinaattori 2026-12-04).
 
 ```
-## 45. Esitietokartta (opettaja 2026-12-04 tehtävänannossa; suunnitelma `docs/audits/2026-12-04-esitietokartta-suunnitelma.md`; kohdan 25 pohja)
+## 48. Esitietokartta (opettaja 2026-12-04 tehtävänannossa; suunnitelma `docs/audits/2026-12-04-esitietokartta-suunnitelma.md`; kohdan 25 pohja)
 Luvun alun *Pohjatiedot*-lista syntyy koneluettavasta kartasta: curriculum.json:n luvun kentässä `prior` enintään 5 esitietoa
 `{"to": "<luku | card:<kortti> | math:<aihe> | basic:<aihe>>", "use": "<yksi rivi: mihin tässä luvussa>"}`; käännökset luvun `meta.json`:eissa;
 `scripts/needs.py check` (CI): kohde olemassa, ≤5, ei kehää, saman moduulin esitieto ei osoita myöhempään lukuun (listan järjestys),
 moduulien välinen viite sallittu (ei oletusta FY1…FY8-järjestyksestä) mutta ei kehää; julkaistaan `needs.json` oppimispolulle.
 Ei seurantaa, ei kirjautumista. Uusi käyttöliittymäteksti vain opettajan luvalla (suunnitelman kohta 9: oletuksena ei uutta tekstiä).
-**Hyväksyntä: odottaa opettajan päätöksiä P1–P10 (suunnitelman kohta 10).** Suositukset: P1 A *Pohjatiedot*, P2 A curriculum.json,
-P3 A kortti+rivi, P4 A matematiikka omana tyyppinä, P5 A ei oppilasnäkymää, P6 A FY4, P7 B kurssikohtainen poikkeus, P8 A luvun sivu,
-P9 A kortti, P10 A vanhat sanasta sanaan.
+**Päätetty: opettaja 2026-12-04 (B 234–235, "Mennään suositusten mukaan"):** P1 A *Pohjatiedot*, P2 A curriculum.json, P3 A kortti+rivi,
+P4 A matematiikka omana tyyppinä, P5 A ei oppilasnäkymää, P6 A FY4, P7 B kurssikohtaiset täyttö-PR:t rinnakkain, P8 A luvun sivu, P9 A kortti,
+P10 A vanhat sanasta sanaan. Tekstit T2 ja T4 hyväksytty (suunnitelman kohta 9).
 PR 1 (jaettu, yksin): `needs.py`, `test_needs.py`, lukija, `reviews.py` (hash + `prior-moved`), `check_i18n.py`, CI, `ci_scope.py`; `--from-prior` tarkistaa koko
 nykyisen aineiston. PR 2 (jaettu, yksin): sivu (`inquiry.py`, `site.css`, suljettu `<details>` 360 px:llä), `check_layout.py`-tarkistus, `needs.json`.
 PR 3: pilotti FY4 (ehdotus `needs.py propose`, täyttö, käännökset, hyväksyntätaulukko; pysähdys opettajan hyväksyntään). PR 4–10: FY1, FY2, FY3, FY5, FY6, FY7, FY8.
