@@ -272,6 +272,11 @@ jobs:
       - name: which lessons this pull request touches, and which review each needs
         if: github.event_name == 'pull_request'
         run: python scripts/reviews.py impact "origin/${{ github.base_ref }}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: the frozen booklet content of FY1-FY8 needs a correction or proposal row once the edition guard is on (work queue 45b, B 229; docs/painos/2027/jaadytys.json)
+        run: python scripts/test_painos_vartija.py
+      - name: the pull request's frozen-content changes have their row (inactive until jaadytys.json says active)
+        if: github.event_name == 'pull_request'
+        run: python scripts/painos_vartija.py "origin/${{ github.base_ref }}" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: correct options are spread over the positions in every course (as the pages show them)
         run: python scripts/check_choices.py --all
       - name: the build is deterministic (two renders of the same commit are the same files; replaces the former "committed site/ is a fresh render", work queue 0g PR 2)
