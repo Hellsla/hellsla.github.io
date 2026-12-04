@@ -1,0 +1,8 @@
+# Equations that stay two formulas with a text sign between them because one formula is too wide for a 360 px phone (B 209, 2026-12-04):
+# `$a$ = $b$` is written as `$a = b$` everywhere else (scripts/test_notation.py). An inline formula never breaks, and these two,
+# 9-20 px too wide as one formula in Finnish (decimal comma), would scroll or be clipped (check_layout.py; docs/clipped-formulas/ rows may only be removed, never added).
+# path<TAB>text of the first formula. Rows are only ever removed (fix the line and delete its row); never added by hand.
+content/fi/units/fy9-sahkokentta/sovella/solutions.md	$250\,\text{V} : 0{,}050\,\text{m}$ = $5{,}0\,\text{kV/m}$
+content/fi/units/fy9-sahkokentta/sovella/solutions.md	$66\,\text{mW}$ + $38\,\text{mW}$ = $104\,\text{mW}$
+content/fi-easy/units/fy9-sahkokentta/sovella/solutions.md	$250\,\text{V} : 0{,}050\,\text{m}$ = $5{,}0\,\text{kV/m}$
+content/fi-easy/units/fy9-sahkokentta/sovella/solutions.md	$66\,\text{mW}$ + $38\,\text{mW}$ = $104\,\text{mW}$

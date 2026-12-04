@@ -30,8 +30,15 @@ SOURCES = [("content", "*.md"), ("content", "*.json"), ("lessons", "*.md"), ("le
            ("lessons", "*.js"), ("lessons", "*.tsv"), ("assets/sims", "*.js"), ("lang", "*.json")]
 
 
+def known_splits():
+    """docs/split-equations-known.tsv: (path, text) of the few equations that stay two formulas because one formula is too wide for a phone."""
+    f = ROOT / "docs" / "split-equations-known.tsv"
+    rows = [l.split("\t", 1) for l in f.read_text(encoding="utf8").splitlines() if l.strip() and not l.startswith("#")] if f.exists() else []
+    return [(a, b) for a, b in rows]
+
+
 def findings():
-    out = []
+    out, known = [], known_splits()
     for top, pat in SOURCES:
         for f in sorted((ROOT / top).rglob(pat)):
             if "review" in f.parts: continue
@@ -39,7 +46,8 @@ def findings():
                 for m in BAD.finditer(line):
                     out.append(f"{f.relative_to(ROOT)}:{i}: {line[max(0, m.start() - 20):m.end() + 20].strip()}")
                 if f.suffix in (".md", ".json") and "$" in line and "foreignObject" not in line:
-                    out += [f"{f.relative_to(ROOT)}:{i}: two formulas with a sign between, write one formula: {x}" for x in split_equations(line)]
+                    if not any(p == f.relative_to(ROOT).as_posix() and t in line for p, t in known):
+                        out += [f"{f.relative_to(ROOT)}:{i}: two formulas with a sign between, write one formula: {x}" for x in split_equations(line)]
     return out
 
 
