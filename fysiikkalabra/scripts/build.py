@@ -1113,7 +1113,8 @@ def coach_parts(code, c, lang, unit_pub, T):
     index = valmentaja.build(lang, unit_pub)
     if not index["units"]: return "", ""
     tile = cardgrid.grid(cardgrid.card(code, esc(T("coach.title")), valmentaja.PAGE, svg=end_img("coach"), cls=" me-tile"), ' id="valmentaja-laatta"')
-    return valmentaja.row_html(T, index), tile
+    plan = f'<p class="fy9-plan"><a href="{valmentaja.PAGE}#coach-path">{esc(T("coach.plan"))}</a></p>'   # 44.4 (B 184): one row under the coach tile, no new card
+    return valmentaja.row_html(T, index), tile + plan
 
 
 def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built):

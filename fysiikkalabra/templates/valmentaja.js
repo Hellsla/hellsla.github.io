@@ -602,6 +602,7 @@
   // the revision path (PR 7): three choices, then the days of this week as a list; changeable and removable, kept on this device only
   const pathBox = document.getElementById('coach-path');
   let showPath = () => {};
+  if (pathBox && location.hash === '#coach-path') { pathBox.open = true; pathBox.scrollIntoView(); }   // 44.4: the course page's row "Oma lukusuunnitelma" links here
   if (pathBox) {
     const body = pathBox.querySelector('.coach-path-body'), lang = document.documentElement.lang || 'fi';
     const radios = (name, legend, opts, cur) => {
