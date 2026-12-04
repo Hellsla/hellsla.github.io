@@ -21,14 +21,14 @@ LESSONS = Y.lesson_ids()
 err, warn = Y.validate(KERRAT, ROWS, LESSONS)
 expect("real data passes the check", not err, err[:5])
 expect("17 exams from autumn 2018 to autumn 2026", len(KERRAT) == 17 and KERRAT[0]["id"] == "2018-09-28" and KERRAT[-1]["id"] == "2026-09-22")
-expect("10 tasks (2-11) at every exam, 170 rows", len(ROWS) == 170 and all(sum(1 for r in ROWS if r["kerta"] == k["id"]) == 10 for k in KERRAT))
-expect("the 160 audit tasks are all imported (2019 spring - 2026 autumn)", sum(1 for r in ROWS if r["kerta"] >= "2019") == 160)
-expect("every imported row is a draft with no topic and no chapters", all(r["tarkistus"]["tila"] == "luonnos" and r["aihe"] is None and r["luvut"] == [] for r in ROWS))
-expect("the audit's 52 sampled tasks carry a proposed module, not a classification", sum(1 for r in ROWS if r.get("ehdotus")) == 52 and not any(r["luvut"] for r in ROWS))
-expect("the build shows nothing yet", Y.nakyvat(ROWS) == [])
+expect("every exam task (2-11) has a row", all(any(r["kerta"] == k["id"] and r["tehtava"] == n for r in ROWS) for k in KERRAT for n in range(k["tehtavat"][0], k["tehtavat"][1] + 1)))
+expect("rows exist for the audit tasks (2019 spring - 2026 autumn)", sum(1 for r in ROWS if r["kerta"] >= "2019") >= 160)
+expect("a draft row has no verified mark and a verified row has a topic and chapters", all((r["tarkistus"]["tila"] != "tarkistettu") or (r["aihe"] and r["luvut"]) for r in ROWS))
+expect("a proposed module is never a classification", not any(r.get("ehdotus") and r["luvut"] for r in ROWS))
+expect("the build shows only verified rows", all(r["tarkistus"]["tila"] == "tarkistettu" for r in Y.nakyvat(ROWS)))
 expect("no row keeps task text: only the keys of the schema", all(set(r) <= Y.schema_keys("rivi")[0] for r in ROWS))
 expect("cli check exits 0", subprocess.run([sys.executable, str(HERE / "yo_index.py"), "check"], capture_output=True, text=True).returncode == 0)
-expect("cli stats runs", "rivejä 170" in subprocess.run([sys.executable, str(HERE / "yo_index.py"), "stats"], capture_output=True, text=True).stdout)
+expect("cli stats runs", "rivejä %d" % len(ROWS) in subprocess.run([sys.executable, str(HERE / "yo_index.py"), "stats"], capture_output=True, text=True).stdout)
 
 
 # ---- part 2: the check names what is broken ------------------------------------------------------------------------------
@@ -39,7 +39,7 @@ def broken(label, want, mut):
     expect(f"check names: {label}", any(want in x for x in e), e[:3])
 
 
-def row(r, i=20): return r[i]
+def row(r): return next(x for x in r if x["osa"] == "-" and x["tarkistus"]["tila"] == "luonnos" and x["kerta"] >= "2019-03-16")
 broken("a wrong HTML link pattern", "HTML-linkin malli", lambda k, r: k[10].update(linkki="https://example.org/x"))
 broken("a link whose date differs from the id", "ei vastaa id", lambda k, r: k[10].update(linkki=k[11]["linkki"]))
 broken("a wrong PDF link", "PDF-linkin malli", lambda k, r: k[1].update(linkki="https://info.ylioppilastutkinto.fi/x.pdf"))
@@ -109,7 +109,7 @@ good = dict(copy.deepcopy(ROWS[0]), aihe="virtapiirin jännite ja virta", luvut=
 fict = dict(copy.deepcopy(good), id="KUVITTEELLINEN-esim", kerta="KUVITTEELLINEN")
 draft = dict(copy.deepcopy(good), id="d")
 draft["tarkistus"] = {"tila": "luonnos"}
-shown = Y.nakyvat([good, fict, draft, ROWS[1]])
+shown = Y.nakyvat([good, fict, draft, next(x for x in ROWS if x["tarkistus"]["tila"] == "luonnos")])
 expect("only verified rows are shown, never a draft or the made-up example", shown == [good], shown)
 k, r = copy.deepcopy(KERRAT), copy.deepcopy(ROWS)
 r[0].update(good, id=ROWS[0]["id"])
