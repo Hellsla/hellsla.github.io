@@ -15,7 +15,7 @@ esimerkit ovat joko YTL:n sivuilta luettuja tietoja (kerta, numero, nimi, pistee
 4. **Rivimäärä noin 700 osatehtävää (OLETUS, arvio kohdassa 8), mutta näytettäviä rivejä 3–6 per luku.** Ehdotan kaksitasoista työtä: ensin kaikkien kokeiden tehtävätason luokitus (halpa, audit-taulukko on jo olemassa), sitten osatehtävätaso vain valituille tehtäville kurssi kerrallaan. Pilotti: FY6.
 5. **Linkkivalvonta omana, ei-estävänä työnä.** Viikoittainen verkkotarkistus erillisessä työnkulussa, joka ei punaa `fysiikkalabra-ci`:tä (muuten linkkivika pysäyttäisi kaiken yhdistämisen, juuren `CLAUDE.md` sääntö 1). Rakennus ei koskaan tee verkkopyyntöjä. Päivitys kahdesti vuodessa, kun lopulliset hyvän vastauksen piirteet on julkaistu.
 
-**Päätettävät asiat (otsikot; vaihtoehdot ja suositukset kohdassa 11; kohdat 1, 2, 6 ja 8 opettaja on jo ratkaissut):** 1 Kysytäänkö YTL:ltä kirjallinen vahvistus (ei) · 2 Osa I:n monivalintakohdat (pilotissa ei, myöhemmin) · 3 Luvun YO-osion paikka sivulla · 4 Uudet tekstit (fi / en / fi-easy) · 5 Rivimäärä per luku ja valintaperuste · 6 Pilottikurssi (FY6) · 7 Hyvän vastauksen piirteet: vain linkki vai oma rivi · 8 Opettajan tehtäväkohtainen luokittelu (ei ole) · 9 Vanhan opetussuunnitelman tehtävät ja merkintä · 10 Linkkivalvonnan paikka ja hälytys · 11 Päivitysrytmi ja vastuu.
+**Päätettävät asiat (otsikot; vaihtoehdot kohdassa 11; kaikki ratkaistu, ks. kohta "Päätökset" 2026-12-04, B 232–233):** 1 Kysytäänkö YTL:ltä kirjallinen vahvistus (ei) · 2 Osa I:n monivalintakohdat (pilotissa ei, myöhemmin) · 3 Luvun YO-osion paikka sivulla · 4 Uudet tekstit (fi / en / fi-easy) · 5 Rivimäärä per luku ja valintaperuste · 6 Pilottikurssi (FY6) · 7 Hyvän vastauksen piirteet: vain linkki vai oma rivi · 8 Opettajan tehtäväkohtainen luokittelu (ei ole) · 9 Vanhan opetussuunnitelman tehtävät ja merkintä · 10 Linkkivalvonnan paikka ja hälytys · 11 Päivitysrytmi ja vastuu.
 
 ## 2. Mitä YTL:n ehdot sallivat ja mihin osoitteisiin voi linkittää
 
@@ -226,6 +226,26 @@ Valintaa ei tehdä pisteiden mukaan eikä "vaikeusasteen" (YTL ei anna sitä). V
 | 10 | Linkkivalvonta | a) oma viikkotyönkulku, ei estä yhdistämistä (suositus) · b) osa `fysiikkalabra-ci`:tä · c) vain käsin | **a** |
 | 11 | Päivitysrytmi ja vastuu | a) kaksi kertaa vuodessa lopullisten piirteiden jälkeen, koordinaattori ajastaa · b) vuosittain | **a** |
 
+## Päätökset (opettaja 2026-12-04, B 232–233)
+
+Opettaja 2026-12-04: "Mennään suositusten mukaan" (B 232–233, kirjattu PR #1092:ssa; koordinaattorin välittämä). **Kaikki 11 päätöstä on ratkaistu:**
+
+| # | Ratkaisu |
+|---|---|
+| 1 | Ei kysytä YTL:ltä; viite = koekerta, tehtävän numero, oma aiheriviin ja linkki (aiemmin ratkaistu) |
+| 2 | Pilotissa vain Osa II:n tehtävät; Osa I:n monivalinnat myöhemmin vaihtoehtona (aiemmin ratkaistu) |
+| 3 | a: lohko *Testaa ja arvioi* -vaiheen viimeisenä lohkona |
+| 4 | a: T1–T4 hyväksytty sellaisenaan (fi); en ja fi-easy A1:n mukaan; `aihe` vain suomeksi |
+| 5 | a: 0–6 riviä per luku, normaalisti 3–6, uusimmat ensin |
+| 6 | FY6 (aiemmin ratkaistu) |
+| 7 | a: hyvän vastauksen piirteistä vain linkki, ei omaa riviä |
+| 8 | Opettajalla ei ole valmista luokittelua; luokittelu tehdään itse ja oletukset merkitään (aiemmin ratkaistu) |
+| 9 | a: vanhan opetussuunnitelman tehtävä mukaan, jos sisältö kuuluu LOPS 2019:n moduuliin; `ero` merkitään |
+| 10 | a: linkkivalvonta omana viikkotyönkulkunaan, ei estä yhdistämistä |
+| 11 | a: päivitys kaksi kertaa vuodessa lopullisten piirteiden jälkeen; koordinaattori ajastaa |
+
+Taulukon "Suositus"-sarake kohdassa 11 on näin toteutunut päätös; toteutus alkaa vasta koordinaattorin luvalla työjonokohdasta 47.
+
 ## 12. Pilotti: FY6 (Sähkö)
 
 *Opettajan tehtävänanto sanatarkasti:* "Suunnittele Ruukkilabralle (lukion fysiikan avoin verkkomateriaali, LOPS 2019, FY1–FY8) YO-tehtävien hakemisto. Olen sen opettaja. Idea: jokaisen luvun lopussa on lyhyt lista saman aiheen vanhoista fysiikan ylioppilaskoetehtävistä ja linkki tehtävään sekä hyvän vastauksen piirteisiin. Opiskelija näkee heti, miten luvun asiaa on kysytty kokeessa." Reunaehdot: ei kopioida tehtäviä eikä pisteytysohjeita, vain viite ja linkki; jokainen viite tarkistetaan itse tehtävästä; vain digitaaliset kokeet syksystä 2018; yksi tehtävä voi kuulua useaan lukuun, osatehtävät erikseen; FY9 käyttää samaa tietolähdettä.
@@ -237,16 +257,16 @@ Valintaa ei tehdä pisteiden mukaan eikä "vaikeusasteen" (YTL ei anna sitä). V
 ## 13. Työjonokohta (valmis liitettäväksi `docs/tyojono.md`:hen; ÄLÄ liitä tässä PR:ssä)
 
 ```
-## 45. YO-tehtävien hakemisto (opettaja 2026-12-04 koordinaattorin chatissa)
-Opettajan toimeksianto ja suunnitelma: `docs/audits/2026-12-04-yo-hakemisto-suunnitelma.md` (kohta 12 sanatarkasti; päätettävät asiat kohta 11). Idea: jokaisen luvun lopussa lyhyt lista saman aiheen vanhoista fysiikan YO-tehtävistä (viite: koekerta, tehtävän numero, aihe omin sanoin; ei YTL:n nimeä eikä pisteitä; opettaja 2026-12-04, YTL:ltä ei kysytä) ja linkki YTL:n omalle sivulle. YTL:n tehtäviä ja pisteytysohjeita ei kopioida (`fysiikkalabra/CLAUDE.md` "Never"). Vain digitaaliset kokeet syksystä 2018. Ei seurantaa. Tietolähde on yksi: `yo/tehtavat.json` + `yo/kerrat.json`; FY9:n piirakka lukee sen. Uudet tekstit hyväksytään erikseen (suunnitelman kohta 6). Pysähdys opettajan hyväksyntään ennen jaettuja muutoksia ja ennen tekstien lisäämistä.
-- 45.0 Suunnitelma (vain docs, `docs/audits/2026-12-04-yo-hakemisto-suunnitelma.md`): odottaa opettajan päätöksiä 3, 4, 5, 7, 9, 10 ja 11 (1, 2, 6 ja 8 ratkaistu 2026-12-04). Muut kohdat odottavat päätöksiä 3 ja 4.
-- 45.1 Tietomuoto ja tarkistin (jaettu, yksin, yhdistetään ensin): `yo/kerrat.json`, `yo/tehtavat.json`, `scripts/yo_index.py` (`check`, `check --online`, `stats`), skeema ja testit (`scripts/test_yo_index.py`: URL-mallit, kentät, luvut olemassa, pisteet, ankkurit, kuvitteellinen esimerkki ei mene rakennukseen); audit-taulukon (160 tehtävää) tuonti tehtävätasolle `tila = luonnos`; syksyn 2018 PDF:n tehtävät mukaan (169 numeroitua tehtävää + Osa I). Ei sivumuutosta. Hyväksymiskriteeri: `yo_index.py check` PASS, jokainen kerran, numero, nimi ja pisteet verrattu koneellisesti YTL:n sivuun.
-- 45.2 Linkkivalvonta (jaettu, `.github/workflows/`; yksin): `yo-linkit.yml` (viikoittain + käsin), ei estä `fysiikkalabra-ci`:tä; tulos yhteenvetoon ja artefaktiksi; testi mallilla ilman verkkoa. Hyväksymiskriteeri: rikkinäinen linkki (testidata) tuottaa epäonnistuneen ajon ja selkeän raportin; `main` ei muutu punaiseksi.
-- 45.3 Pilotti FY6: kaikki 17 koetta, vain Osa II:n tehtävät (Osa I:n monivalinnat myöhemmin, vaihtoehtona), FY6:n osatehtävärivit, toinen lukija, kone, opettajan hyväksyntä (B-kirjaus koordinaattorin kautta); mittaa minuutit ja tokenit per rivi ja osatehtävien lukumäärä (korvaa suunnitelman arvion). Muuttaa vain `yo/tehtavat.json`:n FY6-rivejä (ja `yo/kerrat.json`:n puuttuvia kertoja). Kurssin kohta 45.1:n jälkeen.
-- 45.4 Luvun lopun lohko (jaettu: `templates/lesson.html`, `scripts/build.py`, `lang/*`; yksin): T1–T4 vasta opettajan hyväksynnän jälkeen (suunnitelman kohta 6), ulkoasu 360 px ja delta-katselmointi vain muuttuneille FY6-sivuille. Ei lohkoa luvulle, jolla ei ole tarkistettuja rivejä. Kohta 45.3:n jälkeen.
-- 45.5 Kurssi kerrallaan: FY4, FY8, FY5, FY3, FY7, FY1–FY2 (järjestys opettajan päätöksen mukaan; yksi kurssi yksi PR; sama kurssi peräkkäin). Kohta 45.3:n mittausten ja opettajan hyväksynnän jälkeen.
-- 45.6 FY9:n piirakan siirto lukemaan `yo/`-tiedostoa (`yo_index.py stats`; korvaa käsin kirjoitetun piirakan vasta, kun rivit on tarkistettu; FY9-sisältö ja kuva hyväksytään PR:ssä). Kohdan 44 mukainen FY9-PR-jono.
-- 45.7 Päivitys (toistuva, touko- ja marraskuu, lopullisten piirteiden jälkeen): uusi kerta riveiksi, toinen lukija, kone, opettajan otos; koordinaattori ajastaa muistutuksen.
+## 47. YO-tehtävien hakemisto (opettaja 2026-12-04 koordinaattorin chatissa)
+Opettajan toimeksianto ja suunnitelma: `docs/audits/2026-12-04-yo-hakemisto-suunnitelma.md` (kohta 12 sanatarkasti; päätettävät asiat kohta 11). Idea: jokaisen luvun lopussa lyhyt lista saman aiheen vanhoista fysiikan YO-tehtävistä (viite: koekerta, tehtävän numero, aihe omin sanoin; ei YTL:n nimeä eikä pisteitä; opettaja 2026-12-04, YTL:ltä ei kysytä) ja linkki YTL:n omalle sivulle. YTL:n tehtäviä ja pisteytysohjeita ei kopioida (`fysiikkalabra/CLAUDE.md` "Never"). Vain digitaaliset kokeet syksystä 2018. Ei seurantaa. Tietolähde on yksi: `yo/tehtavat.json` + `yo/kerrat.json`; FY9:n piirakka lukee sen. Tekstit T1–T4 hyväksytty (B 232–233; en ja fi-easy A1:n mukaan). Jaettujen muutosten PR:t yksin, yhdistetään ensin; opettaja hyväksyy kurssin luku–tehtävä-kartoituksen ja ulkoasun PR:ssä.
+- 47.0 Suunnitelma (vain docs, `docs/audits/2026-12-04-yo-hakemisto-suunnitelma.md`): TEHTY; kaikki 11 päätöstä ratkaistu (opettaja 2026-12-04, B 232–233 ja aiemmat; ks. suunnitelman kohta "Päätökset").
+- 47.1 Tietomuoto ja tarkistin (jaettu, yksin, yhdistetään ensin): `yo/kerrat.json`, `yo/tehtavat.json`, `scripts/yo_index.py` (`check`, `check --online`, `stats`), skeema ja testit (`scripts/test_yo_index.py`: URL-mallit, kentät, luvut olemassa, pisteet, ankkurit, kuvitteellinen esimerkki ei mene rakennukseen); audit-taulukon (160 tehtävää) tuonti tehtävätasolle `tila = luonnos`; syksyn 2018 PDF:n tehtävät mukaan (169 numeroitua tehtävää + Osa I). Ei sivumuutosta. Hyväksymiskriteeri: `yo_index.py check` PASS, jokainen kerran, numero, nimi ja pisteet verrattu koneellisesti YTL:n sivuun.
+- 47.2 Linkkivalvonta (jaettu, `.github/workflows/`; yksin): `yo-linkit.yml` (viikoittain + käsin), ei estä `fysiikkalabra-ci`:tä; tulos yhteenvetoon ja artefaktiksi; testi mallilla ilman verkkoa. Hyväksymiskriteeri: rikkinäinen linkki (testidata) tuottaa epäonnistuneen ajon ja selkeän raportin; `main` ei muutu punaiseksi.
+- 47.3 Pilotti FY6: kaikki 17 koetta, vain Osa II:n tehtävät (Osa I:n monivalinnat myöhemmin, vaihtoehtona), FY6:n osatehtävärivit, toinen lukija, kone, opettajan hyväksyntä (B-kirjaus koordinaattorin kautta); mittaa minuutit ja tokenit per rivi ja osatehtävien lukumäärä (korvaa suunnitelman arvion). Muuttaa vain `yo/tehtavat.json`:n FY6-rivejä (ja `yo/kerrat.json`:n puuttuvia kertoja). Kurssin kohta 47.1:n jälkeen.
+- 47.4 Luvun lopun lohko (jaettu: `templates/lesson.html`, `scripts/build.py`, `lang/*`; yksin): T1–T4 sellaisenaan (hyväksytty), ulkoasu 360 px ja delta-katselmointi vain muuttuneille FY6-sivuille. Ei lohkoa luvulle, jolla ei ole tarkistettuja rivejä. Kohta 47.3:n jälkeen.
+- 47.5 Kurssi kerrallaan: FY4, FY8, FY5, FY3, FY7, FY1–FY2 (järjestys opettajan päätöksen mukaan; yksi kurssi yksi PR; sama kurssi peräkkäin). Kohta 47.3:n mittausten ja opettajan hyväksynnän jälkeen.
+- 47.6 FY9:n piirakan siirto lukemaan `yo/`-tiedostoa (`yo_index.py stats`; korvaa käsin kirjoitetun piirakan vasta, kun rivit on tarkistettu; FY9-sisältö ja kuva hyväksytään PR:ssä). Kohdan 44 mukainen FY9-PR-jono.
+- 47.7 Päivitys (toistuva, touko- ja marraskuu, lopullisten piirteiden jälkeen): uusi kerta riveiksi, toinen lukija, kone, opettajan otos; koordinaattori ajastaa muistutuksen.
 ```
 
 ## 14. Riskit ja avoimet asiat
