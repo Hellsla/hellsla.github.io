@@ -832,3 +832,14 @@ Koordinaattori kertoi chatissa, että #1095:n (44.3 b, fy9-kokeellisuus) tekijä
 
 Opettajan vastaus sanatarkasti: "1A".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 239, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 06.xx (Suomen aikaa), koordinaattorin chat (päätös 2)
+
+Koordinaattori esitti päätöslistassa kohdan 2: #1100:n (vihkojen värilliset kannet ja valkoiset kuvataustat, head 7ba19332d3) kuvat (ennen–jälkeen FY1 osa 1 ja FY3 osa 1 sivut, kermakuvat reppu, Joule, paperipino ja avauskuva): kannen tausta #f7f3ec (B 236), piirrettyjen kuvien kermatausta valkoiseksi vain vihkoissa, kaikki 58 A5-osaa generoitu uudelleen yhdessä commitissa, osajako, sivumäärät ja asemointi ennallaan; tekijän huomio: noin 125 kuvaa tunnistuu kermapohjaiseksi, tunnistus on heuristinen eikä kaikkia kuvia ole silmäilty. "A: hyväksyt kuvat (suositus)".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 240 | #1100 | Vihkojen kansi ja kuvataustat, kuvat | Kuvat ja muutos hyväksytään sellaisenaan: kansi #f7f3ec, kermataustaiset piirretyt kuvat ja avaus-SVG:t valkoisiksi vain vihkon kopiossa, A5-osat regeneroitu. Sivusto ja alkuperäiset kuvatiedostot ennallaan. |
+
+Opettajan vastaus sanatarkasti: "2 A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 240, docs/hyvaksynnat.md`.
