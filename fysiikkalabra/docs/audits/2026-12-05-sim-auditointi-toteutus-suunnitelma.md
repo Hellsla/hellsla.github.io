@@ -62,17 +62,7 @@ saavat saman pelkällä `inquiry.json`-muutoksella. Hinta: jaettu PR ajetaan yks
 - Kolme lukua: **fy4-8** `predict` nykyiseen `exp-2`:een (`hide` ei tarvita, $h_2$ on tyhjä ajoon asti; +1 sim-testi).
   **fy6-4** uusi valinnainen koe "Laske ensin" (`optional: true`): rinnankytkentä, `key: "I2mA"`, `hide: true`; sim.js piilottaa
   $I_2$:n lukemista ja kuvasta. **fy5-12** uusi valinnainen koe: `key: "AP"`, `at: {"x": 3}`, `hide: true`, `abs: 0.2`.
-- Uudet käyttöliittymätekstit (hyväksyttäväksi; fi-easy sama kuin fi, ellei katselmointi muuta):
-
-| avain | fi | en |
-|---|---|---|
-| `predict_label` | Ennusteesi | Your prediction |
-| `predict_commit` | Lukitse ennuste | Lock prediction |
-| `predict_first` | Kirjoita ja lukitse ensin ennusteesi. | First write and lock your prediction. |
-| `predict_result` | Ennustit {{p}}. Simulaatio antaa {{s}}. Ero {{d}}. | You predicted {{p}}. The simulation gives {{s}}. Difference {{d}}. |
-| `predict_close` | Ennusteesi on lähellä mallin arvoa. | Your prediction is close to the model value. |
-| `predict_far` | Ennuste ja mallin arvo eroavat. Etsi syy ennen seuraavaa mittausta. | The prediction and the model value differ. Find the reason before the next measurement. |
-| `predict_hidden` | piilossa, kunnes lukitset ennusteen | hidden until you lock your prediction |
+- Uudet käyttöliittymätekstit hyväksyttäväksi: Taulukko A tiedostossa `2026-12-05-sim-auditointi-tekstit.md` (7 avainta × 3 kieltä).
 
 Testit: `test_inquiry.py` (ilman id:tä) saa tapaukset: kirjaus estetty ennen lukitusta, pilkku ja virheellinen syöte,
 vertailu rajan molemmin puolin, `abs` nollan lähellä, `hide` päälle ja pois, uudelleenlataus säilyttää ennusteen, 360 px.
@@ -92,7 +82,7 @@ ja kuvat vain suomeksi: 12 sivua × 2 kokoa, ennen ja jälkeen rinnakkain (48 ru
 
 Keinot luvuittain (vain `sim.js`:n kapea asettelu, `narrow`): pieni ylitys (fy6-6, 16 px) hoidetaan tiivistämällä;
 kahden päällekkäisen paneelin kuvissa puhelimella näkyy pääpaneeli ja toinen avataan vaihtopainikkeesta. Säätimiä ei
-piiloteta. Vaihtopainike tehdään kerran jaettuna apuna `sim-embed.js`:ään (tekstit kohdassa 6.3 hyväksyttäväksi).
+piiloteta. Vaihtopainike tehdään kerran jaettuna apuna `sim-embed.js`:ään (tekstit: taulukko C, `2026-12-05-sim-auditointi-tekstit.md`).
 Kunkin luvun työ pysähtyy opettajan kuvahyväksyntään (ennen/jälkeen), kuten kohdissa 10 ja 51.
 fy1-2: 360 px:llä 14 painiketta tiiviimpään ruudukkoon; painikkeita ei poisteta eikä piiloteta.
 
@@ -103,13 +93,7 @@ Ehdotus: kuvan alla jo oleva yhden rivin seliterivi (`lang/<kieli>.json` `sims.<
 poisto): rivi, joka toistaa Käyttöohjetta, korvataan rivillä, joka kertoo mallin rajan. fy8-12:ssa riviä ei nyt ole
 (lisätään sim.js:ään). Tekijä tarkistaa, että poistuva virke on Käyttöohjeessa; muuten se jää ja rajaus tulee lyhyempänä.
 
-| Luku | fi | en | fi-easy |
-|---|---|---|---|
-| fy2-8 | Lämpötilat ovat pyöristettyjä lähdearvoja, eivät simulaation laskemia. Keltainen on auringon säteilyä, punainen lämpösäteilyä. | Temperatures are rounded source values, not calculated here. Yellow: solar radiation, red: thermal radiation. | Simulaatio ei laske lämpötiloja. Ne ovat pyöristettyjä lähdearvoja. Keltainen on auringon säteilyä, punainen lämpösäteilyä. |
-| fy7-14 | Säteet on piirretty vinoon, jotta ne erottuvat. Malli laskee kohtisuoran tulon. Kalvon paksuus on suurennettu. | Rays are drawn slanted for clarity; the model calculates normal incidence. Film thickness is exaggerated. | Säteet on piirretty vinoon, jotta ne erottuvat. Malli laskee kohtisuoran tulon. Kalvon paksuus on suurennettu. |
-| fy7-16 | Vastaanotinkäämiä ei ole kytketty kuormaan: lukema on sen jännite, ei latausteho. | The receiver coil has no load: the reading is its voltage, not the charging power. | Vastaanotinkäämiä ei ole kytketty kuormaan. Lukema on käämin jännite. Se ei ole latausteho. |
-| fy8-12 | Gammasäteilyn energia on aina $662\,\text{keV}$ (cesium-137). Lukemat ovat mallin arvoja, eivät mittauksia. | Gamma energy is always $662\,\text{keV}$ (caesium-137). Readings are model values, not measurements. | Gammasäteilyn energia on aina $662\,\text{keV}$ (cesium-137). Lukemat ovat mallin arvoja. Ne eivät ole mittauksia. |
-| fy8-16 | $\tfrac{1}{H_0}$ on Hubblen aika, ei suoraan maailmankaikkeuden ikä. $v = cz$ pätee vain pienillä punasiirtymillä. | $\tfrac{1}{H_0}$ is the Hubble time, not exactly the universe's age. $v = cz$: small redshifts only. | $\tfrac{1}{H_0}$ on Hubblen aika. Se ei ole suoraan maailmankaikkeuden ikä. $v = cz$ pätee vain pienillä punasiirtymillä. |
+Tekstit: taulukko B tiedostossa `2026-12-05-sim-auditointi-tekstit.md` (5 lukua × 3 kieltä).
 
 Jo tehty, ei kosketa: *Mallin oletukset* -laatikoiden tekstit (kaikki viisi rajausta), fy7-14:n lyhyt johdanto
 ("kohtisuoraan"), fy8-16:n lukema $\tfrac{1}{H_0}$. Kohdan 53 omat osat (fy3-8 Tauko/Jatka, fy6-12 ja fy6-14 seliterivi pois) ennallaan.
@@ -135,18 +119,19 @@ PR 3–7 rinnakkain (eri kurssit, enintään viisi tekijää, B 196). Arvio: PR 
 yksi päivä rinnakkain, yhteensä noin kolme työpäivää ilman hyväksyntöjen odotusta. P2 (fy5-1, fy5-3, fy2-4, fy3-5,
 fy3-9, fy4-10, fy8-7, fy8-14): ei työtä ennen opiskelijatestiä.
 
-## 6. Päätettävät asiat (suositus ensin)
+## 6. Päätökset
 
-1. **P0:n muoto.** (a) Jaettu numeerinen `predict`: fy4-8:ssa nykyiseen kokeeseen `exp-2`, fy6-4:ssä ja fy5-12:ssa uusi
-   valinnainen koe, jossa lukema on piilossa. (b) Kaikki kolme valinnaisina. (c) Ei numeerista kenttää.
-   Samalla: hyväksytäänkö, että kolmen luvun katselmoinnit vanhenevat kolmella kielellä?
-2. **P0:n käyttöliittymätekstit** (kohdan 2 taulukko, 7 avainta). (a) Hyväksy sellaisinaan. (b) Muutokset.
-3. **Mobiilin tavoite ja keino.** (a) M1–M4, raja 45 % ennallaan; toissijainen paneeli puhelimella vaihtopainikkeen
-   taakse, tekstit "Kuva" / "Kuvaaja" (en "Picture" / "Graph"; luvun oma nimi, jos paneeli ei ole kuvaaja).
-   (b) Paneelit madalletaan, kaikki näkyvissä, 45 % ei aina täyty. (c) Vain mittaus ja kuvat, päätös niiden perusteella.
-4. **Mallirajaukset.** (a) Seliterivi vaihdetaan kohdan 4 teksteihin. (b) *Mallin oletukset* auki näissä viidessä.
-   (c) Ei muutosta. Jos (a): hyväksytäänkö 15 tekstiä sellaisinaan?
-5. **Laajuus ja mallit.** (a) P0 ja P1 nyt, P2 ei ennen opiskelijatestiä; PR 1 Fablella, muut Sonnetilla. (b) Vain P0.
-6. **Työjono.** (a) Koordinaattori kirjaa PR 1–8 kohdan 53 alakohdiksi (53.1–53.8). (b) Oma kohta.
+Opettaja vastasi koordinaattorin chatissa 5.12.2026 kysymyksiin "ok kaikki" (koordinaattorin välittämä; kirjaus B 278
+tulee koordinaattorilta `docs/hyvaksynnat.md`:hen, ja toteutus alkaa vasta, kun se on `main`issa):
 
-Koordinaattorille lähetetty 5.12.2026 kysymykset 1, 3, 4 ja 5; vastaukset päivitetään tähän ennen PR:n valmistumista.
+1. **P0:n muoto: a.** Jaettu numeerinen `predict`; fy4-8:ssa nykyiseen kokeeseen `exp-2`, fy6-4:ssä ja fy5-12:ssa uusi
+   valinnainen koe "Laske ensin", jossa lukema on piilossa. Yhdeksän lukuversion uudelleenkatselmointi hyväksytty.
+2. **Mobiili: a.** M1–M4, raja 45 % ennallaan; toissijainen paneeli puhelimella painikkeen taakse; työpöytä ennallaan,
+   säätimiä ei piiloteta.
+3. **Mallirajaukset: a.** Rajaus kuvan alla olevaan seliteriviin, enintään 15 sanaa.
+4. **Laajuus ja mallit: a.** P0 ja P1 nyt, P2 ei ennen opiskelijatestiä; PR 1 Fablella (B 271), muut Sonnetilla.
+5. **Työjono: a.** PR 1–8 kirjataan kohdan 53 alakohdiksi 53.1–53.8 (liitettävä lohko tekstitiedoston lopussa).
+
+**Vielä hyväksymättä** (ei lisätä sivustoon ennen B-kirjausta): tekstitaulukot A (P0, 7 avainta), B (mallirajaukset,
+15 riviä) ja C (paneelin painike) tiedostossa `2026-12-05-sim-auditointi-tekstit.md`. PR 1 tarvitsee taulukon A, PR 2
+taulukon C ja PR 5–7 taulukon B.
