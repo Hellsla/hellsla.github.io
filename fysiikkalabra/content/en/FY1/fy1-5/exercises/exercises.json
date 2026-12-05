@@ -276,7 +276,7 @@
         },
         {
           "text": "$10^{7}\\,\\text{s}$",
-          "feedback": "This would need a speed of only about $1.8\\,\\text{cm/s}$, since $180\\,000\\,\\text{m} : 10^{7}\\,\\text{s} = 0.018\\,\\text{m/s}$. That is the pace of a snail. Hours have probably been converted to seconds twice."
+          "feedback": "This would need a speed of only about $1.8\\,\\text{cm/s}$, since $v = 0.018\\,\\text{m/s}$. That is the pace of a snail. Hours have probably been converted to seconds twice."
         }
       ],
       "reason_prompt": "Which reasoning produces your answer?",

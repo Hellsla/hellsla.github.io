@@ -276,7 +276,7 @@
         },
         {
           "text": "$10^{7}\\,\\text{s}$",
-          "feedback": "Tämä vaatisi vauhdin vain noin $1{,}8\\,\\text{cm/s}$, koska $180\\,000\\,\\text{m} : 10^{7}\\,\\text{s} = 0{,}018\\,\\text{m/s}$. Se on etanan vauhti. Tunnit on luultavasti muutettu sekunneiksi kahdesti."
+          "feedback": "Tämä vaatisi vauhdin vain noin $1{,}8\\,\\text{cm/s}$, koska $v = 0{,}018\\,\\text{m/s}$. Se on etanan vauhti. Tunnit on luultavasti muutettu sekunneiksi kahdesti."
         }
       ],
       "reason_prompt": "Millä päättelyllä sait vastauksesi?",
