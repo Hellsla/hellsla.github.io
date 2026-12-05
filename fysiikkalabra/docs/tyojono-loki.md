@@ -894,3 +894,6 @@ Jaettu (`scripts/build.py`, `scripts/local_courses.py`, `templates/valmentaja.js
 
 ## Organisointiesityksen päivitys (PR #1078, 2026-12-04; B 211)
 Jaettu tiedosto `assets/shared/esitykset/kehitystyon-organisointi.html` (fi + en): hyväksynnät `hyvaksynnat.md`:hen (A/B), luvut (113 lukua · 16 FY9-yksikköä · 27 FY10-tutkimusta; kirjanpito 97 lukua, 77 tarvitsi yli yhden kierroksen), enintään viisi tekijää, jäljessä oleva kurssin oma PR (B 194), CI:n generoimat tiedostot (#1068). Kuvat `docs/audits/esitys-organisointi/`; opettaja hyväksyi kuvat 2026-12-04 ("Hyväksyn kuvat", tekijäsessiossa).
+
+## Etusivun kurssirivin hover puoliläpinäkyväksi (opettaja 2026-12-05, tekijäsessiossa)
+Jaettu (`templates/site.css`, `scripts/test_home.py`). Etusivun kurssirivin (`.mod-row`) hover- ja kohdistustausta on `--bg-tint` 50 %:n peittävyydellä, joten sivun vihreä taustamuoto näkyy sen läpi (opettaja: "en halua että se peittää koko taustaa"). Rivi on vain etusivulla (fi, en, fi-easy). Vaalealla pohjalla sävy on aiempaa heikompi; nuoli ja otsikon väri näyttävät hoverin edelleen. Kuvat `docs/audits/etusivu-hover/`.
