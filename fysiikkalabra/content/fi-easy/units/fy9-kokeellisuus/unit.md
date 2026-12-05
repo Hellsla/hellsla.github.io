@@ -651,15 +651,9 @@ Oikeassa kuviossa laatikko on yksin. Siihen vaikuttavat paino $\overline{G}$, tu
 
 Vaakasuunnassa $\Sigma F_x = T\cos 30^\circ - F_{\mu} = 0$ ja pystysuunnassa $\Sigma F_y = N + T\sin 30^\circ - G = 0$.
 
-Painon suuruus on $G = mg$:
+Painon suuruus on
 
-$$
-\begin{aligned}
-G &= mg \\
-&= 20\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\
-&= 196\,\text{N}
-\end{aligned}
-$$
+$G = mg = 20\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 196\,\text{N}$.
 
 Köyden voiman osat ovat $T\sin 30^\circ = 40{,}0\,\text{N}$ ja $T\cos 30^\circ = 69{,}3\,\text{N}$. Tukivoima on $N = G - T\sin 30^\circ = 156\,\text{N}$, joten se on painoa lyhyempi. Kitka on $F_{\mu} = T\cos 30^\circ = 69{,}3\,\text{N}$. Sen nuoli lähtee laatikon alakulmasta liikettä vastaan. Kuvan nuolet ovat mittakaavassa. Sininen nopeusnuoli on laatikon vieressä, koska nopeus ei ole voima.
 
