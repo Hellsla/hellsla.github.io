@@ -1085,3 +1085,14 @@ Koordinaattori esitti kolme asiakokonaisuutta.
 
 Opettajan vastaukset sanatarkasti: "ok kaikki"; "hyväksyn a b c"; "sallitaan"; "ok kaikki"; "Ei aksluysityökaluA"; "Suositusten mukaisesti".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 278–280, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 23.xx (Suomen aikaa), koordinaattorin chat (yön valtuutus)
+
+Opettaja pyysi koordinaattoria hoitamaan jonon yön yli. Opettajan sanat sanatarkasti: "Tee ppäätökswt itseisesti kun nukun". Koordinaattori vastasi rajaavansa valtuutuksen näin (opettaja ei ole muuttanut rajausta).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 281 | – | koordinaattorin yövaltuutus | Koordinaattori saa nukkumisen ajan yhdistää vihreitä PR:iä (jaetut yksi kerrallaan), käynnistää ja arkistoida tekijöitä (enintään seitsemän yhtä aikaa) ja vastata tekijöiden kysymyksiin suositusten mukaan niissä asioissa, jotka noudattavat opettajan jo antamia päätöksiä; kaikki päätökset kirjataan lokiin `docs/audits/2026-12-05-koordinaattorin-yopaatokset.md` aamulla läpikäytäväksi. EI kuulu valtuutukseen: sivun ulkoasua tai tekstejä muuttavan PR:n yhdistäminen, jos opettaja ei ole hyväksynyt sen kuvia tai tekstejä (B-rivi mainissa); uudet käyttöliittymätekstit; sisältöpäätökset (esim. suuruusluokkatehtävien sisältö); kolmen katselmointikierroksen ylitys; `main`iin työntäminen. |
+
+Opettajan sanat sanatarkasti: "Tee ppäätökswt itseisesti kun nukun".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 281, docs/hyvaksynnat.md`.

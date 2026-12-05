@@ -329,9 +329,9 @@ Varattu: claude/48-esitietokartta-pr2b (PR 2b, jaettu, yksin: `site.css`/`inquir
 - **Mittausdatan vienti: pieni painike, joka lataa tiedoston, joka aukeaa suoraan Graphical Analysis Pro -ohjelmassa** (opettaja 2026-12-05: tiedoston lataus kuuluu mukaan, päämäärä on että tiedosto aukeaa ohjelmassa); tiedostomuoto ja puhelimella tallennus tutkitaan vaiheessa 2.
 - **Päätetty (B 247–251, opettaja 2026-12-05 "Ok kaikki")**: (50) itsearviointi rastein: rasti per kohta, 17 jaettua avainta ja arviointiverbikohdat uusiksi, vaiheen 2 suunnitelma ensin; (51) suuruusluokkatehtävät tyypillä 5, taso 1–2, yksi per luku, pilotti FY1, vaiheen 2 suunnitelma ensin; (52) mittausdatan vienti Graphical Analysis Prolle, sisäänrakennettu hajonta (oppilas ei valitse; B 255), pilotti FY3/FY4:n tyypin C -simulaatio, vaiheen 2 suunnitelma ensin; (53) simulaatiot: fy3-8 napit Tauko/Jatka, fy6-12 ja fy6-14 seliterivi pois, tyyppi D kurssi kerrallaan; (54) päätöslistasivu; (55) itsearvion väittämät teoiksi (#943) odottaa opettajan lukemista.
 
-## 52. Piirrettyjen kuvien kehys pois (opettaja 2026-12-05 tekijäsessiossa: "miksi tuo kehys tuossa ympärillä? poista"; laajuus: kaikki piirretyt kuvat)
+## 59. Piirrettyjen kuvien kehys pois (TEHTY: #1119 yhdistetty 2026-12-05) (opettaja 2026-12-05 tekijäsessiossa: "miksi tuo kehys tuossa ympärillä? poista"; laajuus: kaikki piirretyt kuvat)
 Jaettu, yksin (`templates/site.css` rivit 175–177: `article svg` -kehys: reunaviiva, pyöristys, reunus). Kuvat ennen/jälkeen ja pysäytys opettajan kuvahyväksyntään (B-rivi mainiin ennen yhdistämistä).
-52.1 **Varattu: claude/kuvakehys-pois** (tekijä, 2026-12-05; luonnos-PR).
+59.1 TEHTY (#1119, B 268; jäännösvarjo fy3-3:ssa korjataan myöhemmin `/figure-fixes`-työllä).
 
 ## 50. Itsearviointi rastein (opettaja 2026-12-05, B 247; suunnitelma `docs/audits/2026-12-05-itsearviointi-rastein-suunnitelma.md`)
 Pisteytysohjeen kohdat rastitetaan: yksi valintaruutu per kohta (kaikki tai ei mitään), ohje avautuu vasta kun opiskelija on tehnyt ratkaisunsa
@@ -353,6 +353,34 @@ Jaettu, yksin (`templates/site.css`, `templates/lesson.js`, uusi selaintesti `sc
 52.1 Jaettu, yksin, 52.0:n jälkeen: vienti (`inquiry.js` osa 3c, `inquiry.py` `export`-avain, `.exp-export`, ei uusia tekstejä: U1 = olemassa oleva `exp_csv`, ikoni A (nuoli alas lokeroon), U4/U5 tiedostonimen tunnisteita; opettaja 2026-12-05, `test_export_noise.py`).
 52.2 FY3: fy3-4 `exp-3` mallivastauksineen, kolme kieltä, kaikki katselmoinnit.
 52.3 Arviointi pilotin jälkeen: puhelinreitti, lisäkokeet.
+
+## 53. Simulaatiot: nimet, seliterivit ja pedagoginen auditointi (B 250, B 278; suunnitelma `docs/audits/2026-12-05-sim-auditointi-toteutus-suunnitelma.md`, tekstit `docs/audits/2026-12-05-sim-auditointi-tekstit.md`)
+Jaetut yksin ja ensin; kurssi-PR:t rinnakkain eri kursseilla, yhdistetään yksi kerrallaan (`lang/`-avaimet `sims.<id>`). Tekstitaulukot A, B ja C hyväksytty (B 278). Mobiilin kuvat (ennen/jälkeen 360 × 740 ja 390 × 844) pysäyttävät opettajan kuvahyväksyntään.
+53.1 Jaettu, yksin, ensin (Fable, B 271): kokeen `predict`-kenttä ja sovittimen `hide` (`scripts/inquiry.py`, `templates/inquiry.js`, `templates/sim-embed.js`, `site.css`, `lang/`, `test_inquiry.py`, `docs/inquiry.md`); pilotti fy4-8 `exp-2` (fi, en, fi-easy; +1 sim-testi 800 kg ja 200 N).
+53.2 Jaettu, yksin, 53.1:n jälkeen (Sonnet): `scripts/sim_mobile.py` (mittarit M1–M4, 12 sivua, raportoiva CI:ssä), lähtötason kuvat `docs/audits/53-mobiili/`, paneelin vaihtopainike `sim-embed.js`:ään; pilotit fy6-6 (tiivistys) ja fy4-13 (vaihto).
+53.3 FY6 (Sonnet): fy6-4 valinnainen koe "Laske ensin" (`I2mA` piilossa); fy6-5, fy6-9, fy6-12, fy6-13, fy6-14 mobiili (tyyppi D); fy6-12:n ja fy6-14:n seliterivi pois (B 250 (14)).
+53.4 FY5 (Sonnet): fy5-12 valinnainen koe "Laske ensin" (`AP` piilossa); fy5-7 ja fy5-9 mobiili.
+53.5 FY7 (Sonnet): fy7-4 mobiili; fy7-14:n ja fy7-16:n seliterivi (taulukko B).
+53.6 FY8 (Sonnet): fy8-3 mobiili; fy8-12:n ja fy8-16:n seliterivi (taulukko B).
+53.7 Kolme pientä PR:ää (Sonnet): FY2 fy2-8:n seliterivi (taulukko B); FY1 fy1-2:n painikkeet 360 px:llä; FY3 fy3-8:n napit Tauko / Jatka (B 250 (13)).
+53.8 Jaettu, yksin, 53.3–53.7:n jälkeen: `sim_mobile.py` pakottavaksi CI:ssä näille 12 sivulle.
+Ei työtä ennen opiskelijatestiä (P2): fy5-1, fy5-3, fy2-4, fy3-5, fy3-9, fy4-10, fy8-7, fy8-14.
+
+## 58. Simulaatioiden kehityskierros FY1–FY8 (opettaja 2026-12-05, B 280 ja sen täsmennys "ei analyysityökalua"; suunnitelma `docs/audits/2026-12-05-sim-kehityskierros-suunnitelma.md`, inventaario `docs/audits/2026-12-05-sim-kehityskierros-inventaario.md`)
+Kohdan 53 (53.1–53.8) jälkeen. Selaimeen ei tehdä analyysityökalua (B 249 (12) pysyy; GA Pro ja vienti, kohta mittausdatan vienti). Jaettu 58.1 yksin (Fable, B 271); kurssi-PR:t Sonnetilla, yhden kurssin työt peräkkäin. Jokainen `sim.js`-muutos: täydet katselmoinnit kolmella kielellä ja kuva opettajan hyväksyttäväksi. Uudet käyttöliittymätekstit (inventaarion liite B, T10–T19) EIVÄT ole hyväksyttyjä: kunkin PR:n tekstit (fi, en, fi-easy) taulukkona opettajalle ennen sivustoon lisäämistä. Epävarmat P0-löydökset toistetaan selaimessa ennen korjausta. P2 ja P3 (inventaarion MEDIUM, LOW ja uudet simulaatiot): ei työtä ennen P1:n opiskelijakokeilua.
+- 58.0 P0-korjaukset kohdan 53 kurssi-PR:ien mukana (inventaarion taulukko 1): FY7 → 53.5 (BUG 1 välikorjaus, 5, 6); FY5 → 53.4 (3, 10); FY2, FY1, FY3 → 53.7 (2, 7, 9, 11); FY4 oma pieni PR (8); BUG 4 → 58.5.
+- 58.1 **Jaettu, yksin (Fable):** raahausapu `flSimDrag` `sim-embed.js`:ään (osoitin, kosketus, nuolinäppäimet, lukittu parametri ohitetaan, liuku pysyy totuutena), testi; pilotti fy7-1. Edellyttää 53.1, 53.2, 53.5.
+- 58.2 FY5: fy5-12 vapaa 2D-havaintopiste (`y`, raahaus) ja vaihe-ero. Edellyttää 58.1, 53.4.
+- 58.3 FY6: fy6-2 raahattavat mittapäät, napaisuus, "ei kytketty"; `kytkenta`-valinta säilyy. Edellyttää 58.1, 53.3.
+- 58.4 FY4: fy4-5 voimakuvion rakentaminen (pilotti, P1:n viimeisenä). Edellyttää 58.1 ja 58.2:n kokemukset.
+- 58.5 FY8: fy8-1 jarrutusjännite, virtamittari, U_s; irrotustyöt MAFY:sta (BUG 4); uusi koe (λ → f, U_s) taulukkoon ja vientiin. Edellyttää 53.6.
+- 58.6 FY3: fy3-3 nopeusjakauma ja histogrammi. Edellyttää 53.7 (FY3).
+- 58.7 FY3: fy3-8 laskettu epäsymmetrinen potentiaali (kvalitatiivinen). Edellyttää 58.6.
+- 58.8 FY7: fy7-13 intensiteettijakauma (hila / kaksi rakoa / yksi rako, raon leveys). Edellyttää 53.5.
+- 58.9 FY7: fy7-8 muuntajanäkymä siirtolinjan rinnalle. Edellyttää 58.8.
+- 58.10 FY7: fy7-5 "liikuta itse" -tila. Edellyttää 58.9, 58.1.
+- 58.11 Mittausdatan viennin jatko (B 280): `export` kokeisiin, joissa määritetään kulmakerroin: fy8-1:n uusi koe (58.5:n mukana), fy5-8, fy6-3, fy7-10 (`measure` + `sin1`, `sin2`), fy8-6 (`measure` + `Uk`); vain `inquiry.json`, kurssi kerrallaan. Edellyttää viennin jaetun PR 1:n ja pilotin fy3-4 hyväksynnän.
+- Ratkaistu (B 280): fy1-4:n simulaatio ennallaan; fy8-1:een ei omaa kuvaajaa (vain taulukko f, U_s).
 
 ## 60. FY9:n tunnistuskaaviot: kaksi saraketta ja yksi kehys (opettaja 2026-12-05, B 274 ja B 279; selvitys `docs/audits/2026-12-05-pystykaaviot-sarakkeet-selvitys.md`, esimerkki haarassa `claude/pystykaaviot-sarakkeet-esimerkki`)
 Koskee 14 kertausjakson `kartta`-kuvaa × fi, en, fi-easy (42 kuvaa). Päätökset: leveällä näytöllä (1024 px →) kaksi saraketta, sen alla yksi; yksi kehys (valkoinen kortti, 1 px `--line`), piirroslaatikko, erotinviiva, runkoviiva ja yläviiva pois; kysymyslaatikko `details.fold`-tyylillä; tulosteessa yksi sarake. Tekstit, kaavat, tilannekuvat ja `aria-label` eivät muutu.
