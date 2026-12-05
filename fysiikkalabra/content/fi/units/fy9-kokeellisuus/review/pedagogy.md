@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0063e769cb2de42a
+CONTENT-HASH: 7ab2622e60aa4fde
 
-Round 3. Changes since round 2 (efcef7f15fcf1daa): minute-by-minute temperature rises in the worked example, and the significant-figure sentence in the solution of the minimum-heating-time task.
+Round 4 (B 239). Delta since bc14b869a2: s9 rubric split, drawings list instead of table, reliability table, small wording polish.
 
 Blocking
 None.
 
 Polish
-- Round 2 polish on the 19,0 K sum is fixed: 4,19 + 3,97 + 3,77 + 3,58 + 3,40 = 18,91 K, matching the table's 18,9 K and still showing the slowing rise.
-- The sig-fig sentence in the minimum-time task is now right: the requirement 2,0 % is two figures, so 10 K and 210 s with two figures. It no longer mislabels 0,2 K as the source of the figures.
-- Open from round 2, still acceptable: the task whose part a already places the ammeter and voltmeter tests copying more than the skill; the 90 min plan is full, and the teacher plan's pause at Johtopäätös guards it.
+- s9 part a: the new rubric line is fair and observable. The 3 points are unchanged (1 closed circuit, 1 meter placement, 1 symbols). It matches the task text (ammeter between battery and variable resistor, voltmeter across the resistor), so the voltmeter-in-series error is penalised once and not twice. The student does not see the placement from the criterion before drawing, because the hint only repeats the task text.
+- s9 part d: the model answer now says the error is R_A I, "the same when the current is the same". That is accurate and repairs the point that repetition does not remove a systematic error. The inquiry feedback gained "Jos volttimittari mittaa myös ampeerimittarin yli", which fixes a statement that was too general.
+- Sovella task on the angle disc, part c: the added clause says the percentage is of the change in sin α and not of 0,5°. It removes an ambiguity without giving away the method. The wording is slightly long but clear.
+- The drawings list (bold name, three bullets) reads better on a phone than the four-column table. The reliability table is now two columns with the type in the first cell, so it fits 360 px. No content was lost.
 
 Checked
-- The delta touches only data values and one explanatory sentence. The staged worked example, the learning path and the distractor feedback are unchanged from the round 2 PASS.
-- The Sovella packet check is OK. The tasks' rubric, solutions and common-mistakes sections were skimmed for structure only; nothing in them changed.
-- Hash re-read at the end: 0063e769cb2de42a, same as the start.
+- Read the diff: unit.md, tasks.json, solutions.md and inquiry.json. The learning path, worked example stages and exit ticket are unchanged since the round 3 PASS.
+- Rubric points of s9 still sum to the part's 3. Solutions and rubric agree about the circuit.
+- Hash re-read: 7ab2622e60aa4fde (the Sovella hash command printed e3b0c44298fc1c14, the empty-input hash, because the unit's task set is part of the unit hash).
