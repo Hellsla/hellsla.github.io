@@ -866,3 +866,14 @@ Koordinaattori esitti päätöslistassa kohdan 3: #1098:n (painosmalli 45a) korj
 
 Opettajan vastaus sanatarkasti: "3 A".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 241, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 06.xx (Suomen aikaa), koordinaattorin chat (päätös 4)
+
+Koordinaattori esitti päätöslistassa kohdan 4: #1103:n (esitietokartta PR 2, head 11f0303410) kuvat: *Pohjatiedot*-lohko suljettuna rivinä (otsikko ja pelkkä lukumäärä, ei uutta tekstiä; puhelimella suljettu, leveällä ikkunalla avataan skriptillä), korkeus 360 px:llä fy4-5 111 → 58 px, fy1-6 190 → 58 px, fy6-3 242 → 58 px (linkkien kosketuskohde nostettu 2,75 rem:iin, joten suljettu rivi voi olla pari pikseliä korkeampi), hinta 1280 px:llä avattu lohko kasvaa noin 29 px. "A: hyväksyt kuvat (suositus)".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 242 | #1103 | Pohjatiedot-lohko suljettuna rivinä, kuvat | Kuvat ja muutos hyväksytään sellaisinaan (suljettu `<details class="prior">`-rivi, otsikko *Pohjatiedot* ja lukumäärä; avataan leveällä ikkunalla; ei uutta käyttöliittymätekstiä). |
+
+Opettajan vastaus sanatarkasti: "4 A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 242, docs/hyvaksynnat.md`.
