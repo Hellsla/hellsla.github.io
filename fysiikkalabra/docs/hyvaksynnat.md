@@ -843,3 +843,26 @@ Koordinaattori esitti päätöslistassa kohdan 2: #1100:n (vihkojen värilliset 
 
 Opettajan vastaus sanatarkasti: "2 A".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 240, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 06.xx (Suomen aikaa), koordinaattorin chat (päätös 3)
+
+Koordinaattori esitti päätöslistassa kohdan 3: #1098:n (painosmalli 45a) korjausluettelo-sivun tekstit (fi; en ja fi-easy PR #1098:n kuvauksessa). "A: hyväksyt tekstit (suositus)".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 241 | #1098 (jatko-PR, jossa tekstit viedään lang/-tiedostoihin) | Korjausluettelo-sivun tekstit | Avaimet `korjaukset.*` sellaisinaan, taulukko alla. |
+
+| avain | fi | en | fi-easy |
+|---|---|---|---|
+| korjaukset.title | Korjausluettelo | List of corrections | Korjausluettelo |
+| korjaukset.lead | Vihkojen painoksen 2027 korjaukset. Uusin PDF-versio on {{version}}. | Corrections to the 2027 edition of the booklets. The latest PDF version is {{version}}. | Tässä ovat vihkojen virheet, jotka on korjattu. Uusin PDF-versio on {{version}}. |
+| korjaukset.none | Korjauksia ei ole vielä. | There are no corrections yet. | Korjauksia ei ole vielä. |
+| korjaukset.link | Korjausluettelo (PDF-versio {{version}}) | List of corrections (PDF version {{version}}) | Korjausluettelo (PDF-versio {{version}}) |
+| korjaukset.col_lesson | Luku | Chapter | Luku |
+| korjaukset.col_wrong | Mikä oli väärin | What was wrong | Mikä oli väärin |
+| korjaukset.col_right | Mikä on oikein | What is correct | Mikä on oikein |
+| korjaukset.col_date | Päivä | Date | Päivä |
+| korjaukset.col_version | PDF-versio | PDF version | PDF-versio |
+
+Opettajan vastaus sanatarkasti: "3 A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 241, docs/hyvaksynnat.md`.
