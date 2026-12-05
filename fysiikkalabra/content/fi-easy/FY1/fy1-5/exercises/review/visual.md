@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6a399b982c551e10
+CONTENT-HASH: 8185d338086410e1
+SCOPE: delta added-exercise from 6a399b982c551e10 base a8afc1694213
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] solutions.md fy1-5-L2-09 Vastaus — the line is "$10^{5}\,\text{s}$; perustelu …": the page boxes the answer and the text after it starts on its own line with a stray semicolon (capture fy1-5-open-exercises-L2-1280-9) — write the justification as its own sentence without the leading "; ".
+- [Minor] solutions.md fy1-5-L2-09 Järkevyys — "ja untakin" is loose; "sopii pitkään kävelyyn ilman taukoja ja unta" is odd, say "ilman taukoja ja yöunia".
+- [Minor] Mallivastaus restates Periaate.
 
 ## Checked
-- Delta: the diff only sets the unit in the task texts of L1-08 (5-8) and L1-09 (5-9) as `$\text{m/s}$` and `$\text{km}$`. I regenerated the captures (the exercises captures were not on disk) and opened fy1-5-open-exercises-1280-5 (5-8: "yksikössä m/s" upright, spacing and line wrap intact, solution layout unchanged) and -6 (5-9: "yksikössä km" upright, no line break problem, the answer field's unit matches).
-- Also opened -2, -3 and -4 for the surrounding layout: the solution rows and the answers are unchanged and there is no overflow or clipping.
+- fy1-5-open-exercises-L2-1280-9 (opened solution to the end). Units and fractions set correctly, no clipping; the four reasons and options are short, wrap at 360 px by the same card layout. 390 px stage captures not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

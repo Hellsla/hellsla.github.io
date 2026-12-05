@@ -1,12 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 25cfa08f80d55b04
+CONTENT-HASH: 1b86b1459e16feed
+SCOPE: delta added-exercise from 25cfa08f80d55b04 base a8afc1694213
 
 ## Blocking
+- none
 
 ## Polish
+- exercises.json fy1-6-L1-10, $10^{1}$ feedback: "about $70\,\text{km/h}$" fine; add that $g\approx10$ gives the same power so a head estimate is enough.
+- The new task is close to a plain $v = gt$ substitution; the order-of-magnitude framing is the only difference. Acceptable at level 1.
+- Solution Reasonableness: "a drop of about two seconds (about $20\,\text{m}$)" is correct ($19.6\,\text{m}$); say "a bridge about $20\,\text{m}$ high" to make the link explicit.
 
 ## Checked
-- Delta: one distractor feedback (hammer first because heavier) now says air slows an object with large surface and small mass most; it still repairs the misconception and names the Moon having no air. In solutions.md the force-cancelling paragraph is removed, fixing my earlier Polish; the remaining model answer is complete and in FY1 scope.
-- The feather explanation now names the real cause (large surface, small mass) beside the same-size-ball rule, so the everyday feather case is no longer forced under "lighter lags behind at equal size"; consistent across the text, pysahdy answer, misconception box, summary, criteria and model answer.
-- Added "buoyancy ignored" (where changed) is a correct model simplification, said at the point of use.
-- No number, option, task, level or answer changed; nothing is disclosed before the student acts; earlier PASS stands.
+- Level 1: one formula, values given; mantissa 1.96 (R1) and extremes $19.1...20.5\,\text{m/s}$ (R2) hold.
+- All three wrong options name a real error and compute its consequence correctly: $v = t/g \approx 0.2\,\text{m/s}$, $g\approx1$ giving $2\,\text{m/s}$, and the cm/s unit slip $1962\,\text{cm/s}$.
+- Solution has all seven steps, symbols first, units checked.
+- Context (stone from a bridge) is familiar and authentic; air resistance stated.
+- Short options fit 360 px.
