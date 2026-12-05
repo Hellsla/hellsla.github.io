@@ -821,3 +821,14 @@ Koordinaattori näytti chatissa #1093:n (sivuston kuvien valkoiset reunat, head 
 
 Opettajan vastaus sanatarkasti: "A".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 238, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 06.xx (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kertoi chatissa, että #1095:n (44.3 b, fy9-kokeellisuus) tekijä pysähtyi kolmen katselmointikierroksen rajaan kahden estävän löydöksen kanssa (fi fysiikka: s9 a-kohdan rubriikista puuttuu jännitemittarin paikka -kriteeri, tekijän oman toisen kierroksen viimeistelyn seurauksena; en ulkoasu: piirrostaulukko lukukelvoton 390 px:llä, fi:ssä Minor), ja kysyi: "1. Neljäs katselmointikierros #1095:lle. A: sallit sen. Tekijä korjaa molemmat löydökset ja ajaa delta-katselmoinnit kaikilla kielillä (suositus). B: et salli." Tekijä korjaisi lisäksi pienet fysiikkakorjaukset (s9 d:n sanamuoto, virhe-ja-muutos-palautteen ehto, s10 c:n sanamuoto).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 239 | #1095 | fy9-kokeellisuus, neljäs katselmointikierros | Yksi lisäkierros (neljäs) vain näihin korjauksiin kaikilla kolmella kielellä: (1) s9 a-kohdan rubriikin jännitemittarin paikka -kriteerin palautus; (2) piirrostaulukon pysty-lohkot tai kaksi saraketta puhelimella (fi, en, fi-easy); (3) s9 d:n sanamuodon, virhe-ja-muutos-palautteen ehdon ja s10 c:n sanamuodon pienet fysiikkakorjaukset. Delta-katselmoinnit kaikilla kielillä. Ei muuta sisältöä. Viides kierros vaatii uuden luvan. |
+
+Opettajan vastaus sanatarkasti: "1A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 239, docs/hyvaksynnat.md`.
