@@ -338,3 +338,7 @@ kolme voimaa"), ei arvio. Päätökset ja tekstit hyväksyttävä B:llä ennen P
 50.4–50.10 FY2…FY8 samoin, kurssi kerrallaan, eri kurssit saavat kulkea rinnakkain; jokaisen kurssin Sovella- ja koe-katselmoinnit vanhenevat (hyväksytty).
 50.11 Siivous: `rasti`-lippu, vanha painikehaara ja `rubric_partial` pois.
 50.12 FY9-yksiköt (vain opettajan erillisellä sanalla).
+
+## 51. Sticky-edistymispalkin (`nav.toc`) korjaus (opettaja 2026-12-05 koordinaattorin chatissa: vaihtoehto 3; selvitys `docs/audits/2026-12-05-sticky-palkki-selvitys.md`, PR #1114)
+Jaettu, yksin (`templates/site.css`, `templates/lesson.js`, uusi selaintesti `scripts/test_stagebar.py`, CI). Palkki peittäväksi (opaque tausta, varjo), 3 px edistymisviiva pois sivunäkymän pillistä, `update()` pinin jälkeen, Tehtävät-vaihe paneelin mukaan sivunäkymässä, valmis-merkki vasta kun vaiheen loppu on ohittanut 35 %:n linjan. Ei ruksia pilleriin eikä uutta käyttöliittymäelementtiä. Kuvat ennen/jälkeen (1690×940, 1280, 768, 390) ja pysäytys opettajan kuvahyväksyntään (B-rivi mainiin ennen yhdistämistä). Yhdistetään vasta, kun #1112 (esitietokartta 2b/2c, `site.css`) on yhdistetty; sitten main tähän haaraan.
+51.1 **Varattu: claude/sticky-palkki-korjaus** (tekijä, 2026-12-05; luonnos-PR #1115). Tehty haarassa: CSS, `lesson.js`, `scripts/test_stagebar.py` (CI), kuvat `docs/audits/2026-12-05-sticky-palkki-korjaus/`; odottaa opettajan kuvahyväksyntää (B-rivi mainiin) ja #1112:n yhdistämistä (sitten main haaraan).
