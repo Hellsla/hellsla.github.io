@@ -119,5 +119,20 @@ r[0].update(good, id=ROWS[0]["id"])
 e, _ = Y.validate(k, r, LESSONS)
 expect("a fully verified row passes the check", not [x for x in e if ROWS[0]["id"] in x], e[:3])
 
+# ---- part 5: the weekly workflow's script (scripts/yo_linkit.sh, work queue 47.2): a failure fails the run with a report -----------
+import os, subprocess, tempfile
+def linkit(cmd):
+    with tempfile.TemporaryDirectory() as d:
+        summ = pathlib.Path(d) / "summary.md"
+        p = subprocess.run(["bash", str(pathlib.Path(__file__).resolve().parent / "yo_linkit.sh"), str(pathlib.Path(d) / "raportti")],
+                           env=dict(os.environ, YO_CHECK_CMD=cmd, GITHUB_STEP_SUMMARY=str(summ)), capture_output=True, text=True)
+        rep = (pathlib.Path(d) / "raportti" / "raportti.md").read_text()
+        return p.returncode, rep, summ.read_text()
+rc, rep, summ = linkit("echo 'FAIL kerta 2019-03-20: https://x palautti 404'; echo 'PASS'; exit 1")
+expect("a broken link fails the run", rc == 1, rc)
+expect("the report names the broken link and is in the step summary", "404" in rep and "VIRHE" in rep and rep.strip() == summ.strip(), rep)
+rc, rep, _ = linkit("echo 'WARN kerralta puuttuu vara-linkki'; echo 'PASS: 17 kertaa'; exit 0")
+expect("warnings alone do not fail the run", rc == 0 and "kunnossa" in rep and "varoituksia: 1" in rep, (rc, rep))
+
 print("\n" + ("ALL PASS" if not failures else f"{len(failures)} FAILED: " + ", ".join(failures)))
 sys.exit(1 if failures else 0)
