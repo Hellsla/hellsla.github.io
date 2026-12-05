@@ -162,7 +162,7 @@
     const links = [...toc.querySelectorAll('a[href^="#"]')];
     const pairs = links.map((a) => [a, document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)))]).filter((p) => p[1]);
     const targets = pairs.map((p) => p[1]);
-    let pinned = null, reading = null, current = null, onMark = null, panel = false, panelAt = 0;   // panel: the reader is in the exercises' side panel (part 9), not in the lesson on the left
+    let pinned = null, reading = null, current = null, onMark = null, panel = false, panelY = 0;   // panel: the reader is in the exercises' side panel (part 9), not in the lesson on the left
     // The bar on a phone (design audit 2026-11-10, step 2 of docs/audits/2026-11-10-vaiheiden-kayttoliittyma.md): under
     // 700 px only three of the seven chips fitted, with no sign that the bar scrolled. There the bar is now one button,
     // "3/7 Tutki", that opens the whole list with its ticks under the bar (site.css nav.toc.has-now); the thin line
@@ -229,10 +229,10 @@
     let ticking = false;     // the gaps between sections and old browsers: the last section whose top passed the line
     window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; if (!inView.size || document.documentElement.classList.contains('tasks-split')) update(); }); } }, { passive: true });
     // beside the panel the page's own scroll means the reader is back in the lesson; the panel's scroll or focus means Tehtävät
-    window.addEventListener('scroll', () => { if (panel && Date.now() - panelAt > 1500) { panel = false; update(); } }, { passive: true });   // not for the scrolls that opening the panel itself causes
+    window.addEventListener('scroll', () => { if (panel && Math.abs(window.scrollY - panelY) > 4) { panel = false; update(); } }, { passive: true });   // a scroll event that moves the page; opening the panel fires some that do not
     const exPanel = document.getElementById('exercises');
     if (exPanel) {
-      const inPanel = () => { if (document.documentElement.classList.contains('tasks-split') && !panel) { panel = true; panelAt = Date.now(); update(); } };
+      const inPanel = () => { if (document.documentElement.classList.contains('tasks-split') && !panel) { panel = true; panelY = window.scrollY; update(); } };
       exPanel.addEventListener('scroll', inPanel, { passive: true }); exPanel.addEventListener('focusin', inPanel);
     }
     const reView = () => { const a = links.find((x) => x.hasAttribute('aria-current')); if (a) keepInView(a); };
@@ -243,7 +243,7 @@
       const id = a.getAttribute('href').slice(1);
       pinned = id; mark(pinned);
       // the click on Tehtävät beside the panel scrolls only the panel: no page scroll follows, so the mark is re-read when the pin ends
-      setTimeout(() => { if (id === 'exercises' && document.documentElement.classList.contains('tasks-split')) { panel = true; panelAt = Date.now(); } }, 0);
+      setTimeout(() => { if (id === 'exercises' && document.documentElement.classList.contains('tasks-split')) { panel = true; panelY = window.scrollY; } }, 0);
       setTimeout(() => { pinned = null; update(); }, 900);
     }));
     document.addEventListener('fl:reading', (e) => { reading = (e.detail && e.detail.id) || null; if (reading) mark(reading); else update(); });
