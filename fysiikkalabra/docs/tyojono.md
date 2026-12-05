@@ -353,3 +353,6 @@ Jaettu, yksin (`templates/site.css`, `templates/lesson.js`, uusi selaintesti `sc
 52.1 Jaettu, yksin, 52.0:n jälkeen: vienti (`inquiry.js` osa 3c, `inquiry.py` `export`-avain, `.exp-export`, ei uusia tekstejä: U1 = olemassa oleva `exp_csv`, ikoni A (nuoli alas lokeroon), U4/U5 tiedostonimen tunnisteita; opettaja 2026-12-05, `test_export_noise.py`).
 52.2 FY3: fy3-4 `exp-3` mallivastauksineen, kolme kieltä, kaikki katselmoinnit.
 52.3 Arviointi pilotin jälkeen: puhelinreitti, lisäkokeet.
+
+## 53. Simulaatiot: nimet, seliterivit ja pedagoginen auditointi (B 250, B 278)
+53.1 **Varattu: claude/53-1-predict-hide** (tekijä, 2026-12-05; luonnos-PR #1132; jaettu, yksin): kokeen `predict`-kenttä ja sovittimen `hide`, pilotti fy4-8 `exp-2`.
