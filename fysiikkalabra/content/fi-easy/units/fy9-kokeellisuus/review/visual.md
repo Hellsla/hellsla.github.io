@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 67c4c38be19a1232
+CONTENT-HASH: 6db158cb3141889a
 
 ## Blocking
-none
+(none)
 
 ## Polish
-none
+(none)
 
 ## Checked
-Round 2 delta: the changed hints in sovella/tasks.json (fi-easy) read for language and typography (units, \text{J/(kg}\cdot\text{K)}, decimal comma/point, thin spaces, colons in ratios); build rebuilt without errors. Round 1 polish items confirmed applied; the 390/1280 px layout from round 1 is unchanged because only hint text changed and the formulas are shorter or equal in length.
+- Round 6 visual delta only: the two re-broken calculation chains, rendered at 360 px in headless Chrome with the page's own KaTeX.
+- Crate weight chain G = mg = 20 kg · 9,81 m/s² = 196 N (#kertaus-teoria): three aligned rows, `=` under `=`, no clipping (display 326/326 px), no page overflow (document scrollWidth 360).
+- s9 solution percentage chain (mj-narrow): four rows aligned at `=` and `≈`, no right shift, 276 px in a 278 px container, no scroll, no KaTeX errors.
+- s9 rubric criterion detail (mj-narrow): three rows aligned, 271 px in a 273 px container, no scroll.
+- The solution and rubric chains sit in collapsed panels, so I made them visible and ran KaTeX on those spans myself.
+- Captures opened: k0.png, u0.png, u1.png (scratchpad).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
