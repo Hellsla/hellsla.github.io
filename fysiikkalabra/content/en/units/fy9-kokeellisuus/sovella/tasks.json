@@ -1189,7 +1189,12 @@
             {
               "text": "The diagram has a closed circuit with the battery, the variable resistor and the ammeter in series.",
               "tag": "concept",
-              "points": 2
+              "points": 1
+            },
+            {
+              "text": "The voltmeter is connected in parallel with the variable resistor, not in series, and the ammeter is on the battery side of the voltmeter's connection point.",
+              "tag": "concept",
+              "points": 1
             },
             {
               "text": "The circuit symbols are right: in the battery the plus terminal is the long thin line, the meters are circles with A and V, and the variable resistor has an arrow.",
@@ -1416,7 +1421,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "The reading uncertainty of the angle disc is half a division, $\\Delta\\alpha = 0.5^\\circ$. Calculate what percentage this is of $\\sin\\alpha_1$ when the angle of incidence is $20^\\circ$ and when it is $70^\\circ$. At which angle is the measurement more accurate, and what does that tell about choosing the measuring range?",
+          "text": "The reading uncertainty of the angle disc is half a division, $\\Delta\\alpha = 0.5^\\circ$. Calculate by what percentage $\\sin\\alpha_1$ changes when the angle changes by $0.5^\\circ$ (the percentage is the change in the sine, not the $0.5^\\circ$ itself), when the angle of incidence is $20^\\circ$ and when it is $70^\\circ$. At which angle is the measurement more accurate, and what does that tell about choosing the measuring range?",
           "hints": [
             "How much does $\\sin\\alpha$ change when the angle changes a little? Convert the uncertainty from degrees to radians.",
             "$\\Delta(\\sin\\alpha) \\approx \\cos\\alpha \\cdot \\Delta\\alpha$ when $\\Delta\\alpha$ is in radians, and $\\varepsilon = \\dfrac{\\Delta(\\sin\\alpha)}{\\sin\\alpha}$.",

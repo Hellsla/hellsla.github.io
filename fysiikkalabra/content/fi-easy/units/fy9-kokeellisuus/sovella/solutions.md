@@ -642,7 +642,7 @@ $$
 ### d)
 **Kysytty:** riittääkö toistaminen, kytkennän muutos ja sen näkyminen aineistossa
 **Periaate:** Toistaminen vaimentaa satunnaisvirhettä, mutta systemaattinen virhe on joka mittauksessa samansuuntainen ja pysyy keskiarvossa. Systemaattinen virhe poistetaan muuttamalla menetelmää (luku *Mittaaminen ja mittauksen luotettavuus*).
-**Mallivastaus:** Toistaminen ei riitä. Ampeerimittarin $0{,}50\,\Omega$ pienentää volttimittarin näyttämää joka kerta saman verran, joten viiden mittauksen keskiarvossa virhe on yhä mukana. Se on systemaattinen virhe.
+**Mallivastaus:** Toistaminen ei riitä. Ampeerimittarin $0{,}50\,\Omega$ pienentää volttimittarin näyttämää joka kerta määrällä $R_\text{A} I$, joka on sama, kun virta on sama, joten viiden mittauksen keskiarvossa virhe on yhä mukana. Se on systemaattinen virhe.
 
 Volttimittari kytketään suoraan pariston napojen yli, jolloin se mittaa vain napajännitteen. Ampeerimittari jää sarjaan muuttuvan vastuksen kanssa ja mittaa edelleen koko virran.
 

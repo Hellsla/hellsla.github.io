@@ -640,7 +640,7 @@ $$
 ### d)
 **Find:** whether repeating is enough, the change in the connection and how it shows in the data
 **Principle:** Repeating damps a random error, but a systematic error is in the same direction in every measurement and stays in the mean. A systematic error is removed by changing the method (chapter *Measuring and the reliability of a measurement*).
-**Model answer:** Repeating is not enough. The $0.50\,\Omega$ of the ammeter reduces the voltmeter reading by the same amount every time, so the error is still in the mean of five measurements. It is a systematic error.
+**Model answer:** Repeating is not enough. The $0.50\,\Omega$ of the ammeter reduces the voltmeter reading by $R_\text{A} I$ every time, which is the same at the same current, so the error is still in the mean of five measurements. It is a systematic error.
 
 The voltmeter is connected directly across the terminals of the battery, so it measures only the terminal voltage. The ammeter stays in series with the variable resistor and still measures the whole current.
 

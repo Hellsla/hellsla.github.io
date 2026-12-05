@@ -546,11 +546,11 @@ Keskiarvo on $\bar{c} = 4750\,\text{J/(kg}\cdot\text{K)}$ ja virhearvio $\Delta 
 
 **Luotettavuuden arviointi.** Kolme virhelähdettä:
 
-| Virhelähde | Laji | Suunta ja suuruus |
-|---|---|---|
-| lämpöä siirtyy kupin seinästä ja pinnasta ympäristöön | systemaattinen | $\Delta T$ jää liian pieneksi, joten $c$ tulee liian suureksi. Veden saama energia on noin $15{,}8\,\text{kJ}$. Siis noin $2{,}2\,\text{kJ}$ eli $12\,\%$ vastuksen $18{,}0\,\text{kJ}$:sta jää tulematta |
-| lämpömittarin resoluutio | satunnainen | molempiin suuntiin; $\varepsilon \approx 1{,}1\,\%$, ja keskiarvo vaimentaa |
-| ajanotto käsin | satunnainen | $\tfrac{0{,}2\,\text{s}}{300\,\text{s}} \approx 0{,}07\,\%$, vähäinen |
+| Virhelähde ja laji | Suunta ja suuruus |
+|---|---|
+| lämpöä siirtyy kupin seinästä ja pinnasta ympäristöön (systemaattinen) | $\Delta T$ jää liian pieneksi, joten $c$ tulee liian suureksi. Veden saama energia on noin $15{,}8\,\text{kJ}$. Siis noin $2{,}2\,\text{kJ}$ eli $12\,\%$ vastuksen $18{,}0\,\text{kJ}$:sta jää tulematta |
+| lämpömittarin resoluutio (satunnainen) | molempiin suuntiin; $\varepsilon \approx 1{,}1\,\%$, ja keskiarvo vaimentaa |
+| ajanotto käsin (satunnainen) | $\tfrac{0{,}2\,\text{s}}{300\,\text{s}} \approx 0{,}07\,\%$, vähäinen |
 
 Lämpöhäviö on selvästi suurin. Sen näkee myös lämpötilan nousussa. Minuutin välein vesi lämpeni $4{,}19$, $3{,}97$, $3{,}77$, $3{,}58$ ja $3{,}40\,\text{K}$. Nousu hidastuu, kun vesi lämpenee huoneenlämmön yli.
 
@@ -558,16 +558,43 @@ Lämpöhäviö on selvästi suurin. Sen näkee myös lämpötilan nousussa. Minu
 
 ## Taitopolku: fysikaaliset piirrokset
 
-Piirros arvostellaan sen mukaan, mitä siinä pitää näkyä. Taulukko kertoo, mitä kustakin piirroksesta vaaditaan, mikä siitä yleensä puuttuu ja missä luvussa piirrosta harjoitellaan.
+Piirros arvostellaan sen mukaan, mitä siinä pitää näkyä. Luettelo kertoo, mitä kustakin piirroksesta vaaditaan, mikä siitä yleensä puuttuu ja missä luvussa piirrosta harjoitellaan.
 
-| Piirros | Mitä siinä pitää näkyä | Yleinen puute | Harjoittele luvussa |
-|---|---|---|---|
-| voimakuvio | vain kappale suorakulmiona; jokainen voima nuolena otekohdastaan, nimettynä ja oikeaan suuntaan; tasaisessa liikkeessä nuolet kumoavat toisensa | paino tai tukivoima puuttuu, kitka väärään suuntaan, ”liikevoima”, tukivoima aina yhtä pitkä kuin paino | [*Voimakuvio ja voimien yhteisvaikutus*](fy4-5.html), [*Kappaleen tasapaino: voimat ja momentit*](fy5-2.html) |
-| kytkentäkaavio | piirrosmerkit, suljettu piiri, ampeerimittari sarjassa ja volttimittari rinnan mitattavan osan kanssa | volttimittari sarjaan, piiri auki | [*Virtapiiri, sähkövirta ja jännite*](fy6-1.html) |
-| sähkö- ja magneettikenttä | kenttäviivat, joiden suunta on nuolella ja joiden tiheys kertoo voimakkuuden; viivat eivät leikkaa | suunta puuttuu, viivat leikkaavat | [*Homogeeninen sähkökenttä*](fy6-11.html), [*Virtajohtimen ja käämin magneettikenttä*](fy7-3.html) |
-| sädekuvio | säteet suorina nuolina, pinnan normaali katkoviivalla, kulmat normaalista | kulma mitattu pinnasta, normaali puuttuu | [*Valon heijastuminen ja taittuminen*](fy7-10.html) |
-| energiatasokaavio | pystyakselilla energia yksikköineen, tasot nimettyinä, siirtymä nuolena (absorptio ylös, emissio alas) | siirtymän suunta väärin, energia-akseli puuttuu | [*Vetyatomin energiatasot ja Bohrin malli*](fy8-3.html) |
-| tilannekuva ja periaatekuvaaja | tilannekuvassa kappaleet, suunnat ja valitut suureet; kuvaajassa akselit suureineen ja yksikköineen, muoto ja erikoispisteet ilman lukuja | akselin yksikkö puuttuu, muoto ei vastaa mallia | [*Kiihtyvyys ja tasaisesti kiihtyvä liike*](fy4-2.html) |
+**voimakuvio**
+
+- Näkyviin: vain kappale suorakulmiona; jokainen voima nuolena otekohdastaan, nimettynä ja oikeaan suuntaan; tasaisessa liikkeessä nuolet kumoavat toisensa
+- Yleinen puute: paino tai tukivoima puuttuu, kitka väärään suuntaan, ”liikevoima”, tukivoima aina yhtä pitkä kuin paino
+- Harjoittele luvussa: [*Voimakuvio ja voimien yhteisvaikutus*](fy4-5.html), [*Kappaleen tasapaino: voimat ja momentit*](fy5-2.html)
+
+**kytkentäkaavio**
+
+- Näkyviin: piirrosmerkit, suljettu piiri, ampeerimittari sarjassa ja volttimittari rinnan mitattavan osan kanssa
+- Yleinen puute: volttimittari sarjaan, piiri auki
+- Harjoittele luvussa: [*Virtapiiri, sähkövirta ja jännite*](fy6-1.html)
+
+**sähkö- ja magneettikenttä**
+
+- Näkyviin: kenttäviivat, joiden suunta on nuolella ja joiden tiheys kertoo voimakkuuden; viivat eivät leikkaa
+- Yleinen puute: suunta puuttuu, viivat leikkaavat
+- Harjoittele luvussa: [*Homogeeninen sähkökenttä*](fy6-11.html), [*Virtajohtimen ja käämin magneettikenttä*](fy7-3.html)
+
+**sädekuvio**
+
+- Näkyviin: säteet suorina nuolina, pinnan normaali katkoviivalla, kulmat normaalista
+- Yleinen puute: kulma mitattu pinnasta, normaali puuttuu
+- Harjoittele luvussa: [*Valon heijastuminen ja taittuminen*](fy7-10.html)
+
+**energiatasokaavio**
+
+- Näkyviin: pystyakselilla energia yksikköineen, tasot nimettyinä, siirtymä nuolena (absorptio ylös, emissio alas)
+- Yleinen puute: siirtymän suunta väärin, energia-akseli puuttuu
+- Harjoittele luvussa: [*Vetyatomin energiatasot ja Bohrin malli*](fy8-3.html)
+
+**tilannekuva ja periaatekuvaaja**
+
+- Näkyviin: tilannekuvassa kappaleet, suunnat ja valitut suureet; kuvaajassa akselit suureineen ja yksikköineen, muoto ja erikoispisteet ilman lukuja
+- Yleinen puute: akselin yksikkö puuttuu, muoto ei vastaa mallia
+- Harjoittele luvussa: [*Kiihtyvyys ja tasaisesti kiihtyvä liike*](fy4-2.html)
 
 Koevastauksen piirrokseen kuuluvat nämä: tarkasteltava kohde erotettuna ympäristöstä, jokainen suure nimettynä, nuolilla suunta ja pituus (nuolet mittakaavassa tai merkintä ”ei mittakaavassa”), akseleilla suure ja yksikkö sekä viittaus piirrokseen tekstissä (”kuvan voimat…”).
 

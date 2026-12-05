@@ -1189,7 +1189,12 @@
             {
               "text": "Kaaviossa on suljettu piiri, jossa ovat paristo, muuttuva vastus ja ampeerimittari sarjassa.",
               "tag": "concept",
-              "points": 2
+              "points": 1
+            },
+            {
+              "text": "Volttimittari on kytketty muuttuvan vastuksen rinnalle, ei sarjaan, ja ampeerimittari on pariston puolella volttimittarin liitoskohtaa.",
+              "tag": "concept",
+              "points": 1
             },
             {
               "text": "Piirrosmerkit ovat oikein: paristossa plusnapa on pitkä ohut viiva, mittarit ovat ympyröitä, joissa on A ja V, ja muuttuvassa vastuksessa on nuoli.",
@@ -1416,7 +1421,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "Kulmakiekon lukeman epävarmuus on puoli asteikkoväliä, $\\Delta\\alpha = 0{,}5^\\circ$. Laske, kuinka monta prosenttia tämä on suuruudesta $\\sin\\alpha_1$, kun tulokulma on $20^\\circ$ ja kun se on $70^\\circ$. Kummalla kulmalla mittaus on tarkempi, ja mitä se kertoo mittausalueen valinnasta?",
+          "text": "Kulmakiekon lukeman epävarmuus on puoli asteikkoväliä, $\\Delta\\alpha = 0{,}5^\\circ$. Laske, kuinka monta prosenttia $\\sin\\alpha_1$ muuttuu, kun kulma muuttuu $0{,}5^\\circ$ (prosentti koskee siis sinin muutosta, ei itse $0{,}5^\\circ$:ta), kun tulokulma on $20^\\circ$ ja kun se on $70^\\circ$. Kummalla kulmalla mittaus on tarkempi, ja mitä se kertoo mittausalueen valinnasta?",
           "hints": [
             "Kuinka paljon $\\sin\\alpha$ muuttuu, kun kulma muuttuu hieman? Muunna epävarmuus asteista radiaaneiksi.",
             "$\\Delta(\\sin\\alpha) \\approx \\cos\\alpha \\cdot \\Delta\\alpha$, kun $\\Delta\\alpha$ on radiaaneina, ja $\\varepsilon = \\dfrac{\\Delta(\\sin\\alpha)}{\\sin\\alpha}$.",

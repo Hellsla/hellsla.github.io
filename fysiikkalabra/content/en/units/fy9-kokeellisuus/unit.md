@@ -434,7 +434,7 @@ The chain of an investigation is *research question → experimental set-up and 
 
 **Conclusion.** Compare the result with the hypothesis within the uncertainty. If the reference value lies inside the interval $\bar{x} \pm \Delta x$, the measurement supports the hypothesis but does not prove it. If the value lies outside the interval, the scatter does not explain the difference, and the cause is probably a systematic error.
 
-**Assessing reliability.** Go through the sources of error one at a time: name the source, its kind (random or systematic), its direction (result too large or too small) and its size. Estimate the size by calculation, for example as a relative share. "Human error" is not a source of error.
+**Assessing reliability.** Go through the sources of error one at a time: name the source, its kind (random or systematic), its direction (result too large or too small) and its size. Estimate the size by calculation, for example as a relative share. “Human error” is not a source of error.
 
 **Improving the method.** Choose a change that targets a named source of error, and say how it would show in the data: in which direction the result or the graph would change.
 
@@ -537,11 +537,11 @@ The mean is $\bar{c} = 4750\,\text{J/(kg}\cdot\text{K)}$ and the error estimate 
 
 **Assessing reliability.** Three sources of error:
 
-| Source of error | Kind | Direction and size |
-|---|---|---|
-| heat is transferred from the wall and surface of the cup to the surroundings | systematic | $\Delta T$ stays too small, so $c$ comes out too large; the energy received by the water is about $15.8\,\text{kJ}$, so about $2.2\,\text{kJ}$ or $12\,\%$ of the heater's $18.0\,\text{kJ}$ is missing |
-| resolution of the thermometer | random | in both directions; $\varepsilon \approx 1.1\,\%$, and the mean damps it |
-| timing by hand | random | $\tfrac{0.2\,\text{s}}{300\,\text{s}} \approx 0.07\,\%$, negligible |
+| Source of error and kind | Direction and size |
+|---|---|
+| heat is transferred from the wall and surface of the cup to the surroundings (systematic) | $\Delta T$ stays too small, so $c$ comes out too large; the energy received by the water is about $15.8\,\text{kJ}$, so about $2.2\,\text{kJ}$ or $12\,\%$ of the heater's $18.0\,\text{kJ}$ is missing |
+| resolution of the thermometer (random) | in both directions; $\varepsilon \approx 1.1\,\%$, and the mean damps it |
+| timing by hand (random) | $\tfrac{0.2\,\text{s}}{300\,\text{s}} \approx 0.07\,\%$, negligible |
 
 The heat loss is clearly the largest. It also shows in the rise of temperature: minute by minute the water warmed by $4.19$, $3.97$, $3.77$, $3.58$ and $3.40\,\text{K}$, so the rise slows down as the water warms above room temperature.
 
@@ -549,18 +549,45 @@ The heat loss is clearly the largest. It also shows in the rise of temperature: 
 
 ## Skill path: physical drawings {Taitopolku: fysikaaliset piirrokset}
 
-A drawing is graded by what it must show. The table says what each drawing requires, what is usually missing from it and in which chapter you practise it.
+A drawing is graded by what it must show. The list says what each drawing requires, what is usually missing from it and in which chapter you practise it.
 
-| Drawing | What it must show | Common flaw | Practise in the chapter |
-|---|---|---|---|
-| free-body diagram | only the body as a rectangle; each force as an arrow from its point of application, named and in the right direction; in uniform motion the arrows cancel | weight or normal force missing, friction in the wrong direction, a "force of motion", normal force always as long as the weight | [*Free-body diagrams and the combined effect of forces*](fy4-5.html), [*Equilibrium of a body: forces and moments*](fy5-2.html) |
-| circuit diagram | circuit symbols, a closed circuit, the ammeter in series and the voltmeter in parallel with the part being measured | voltmeter in series, circuit open | [*Circuit, electric current and voltage*](fy6-1.html) |
-| electric and magnetic field | field lines with a direction arrow and a density that tells the strength; lines do not cross | direction missing, lines cross | [*Uniform electric field*](fy6-11.html), [*Magnetic field of a wire and a coil*](fy7-3.html) |
-| ray diagram | rays as straight arrows, the normal of the surface dashed, angles measured from the normal | angle measured from the surface, normal missing | [*Reflection and refraction of light*](fy7-10.html) |
-| energy-level diagram | energy on the vertical axis with its unit, levels named, a transition as an arrow (absorption up, emission down) | direction of the transition wrong, energy axis missing | [*Energy levels of the hydrogen atom and the Bohr model*](fy8-3.html) |
-| situation picture and sketch graph | in the situation picture the bodies, directions and chosen quantities; in the graph the axes with quantities and units, the shape and special points without numbers | unit of an axis missing, shape does not match the model | [*Acceleration and uniformly accelerated motion*](fy4-2.html) |
+**free-body diagram**
 
-The drawing in an exam answer needs: the object separated from its surroundings, every quantity named, arrows with direction and length (arrows to scale, or a note "not to scale"), a quantity and a unit on the axes, and a reference to the drawing in the text ("the forces in the figure…").
+- Must show: only the body as a rectangle; each force as an arrow from its point of application, named and in the right direction; in uniform motion the arrows cancel
+- Common flaw: weight or normal force missing, friction in the wrong direction, a “force of motion”, normal force always as long as the weight
+- Practise in the chapter: [*Free-body diagrams and the combined effect of forces*](fy4-5.html), [*Equilibrium of a body: forces and moments*](fy5-2.html)
+
+**circuit diagram**
+
+- Must show: circuit symbols, a closed circuit, the ammeter in series and the voltmeter in parallel with the part being measured
+- Common flaw: voltmeter in series, circuit open
+- Practise in the chapter: [*Circuit, electric current and voltage*](fy6-1.html)
+
+**electric and magnetic field**
+
+- Must show: field lines with a direction arrow and a density that tells the strength; lines do not cross
+- Common flaw: direction missing, lines cross
+- Practise in the chapter: [*Uniform electric field*](fy6-11.html), [*Magnetic field of a wire and a coil*](fy7-3.html)
+
+**ray diagram**
+
+- Must show: rays as straight arrows, the normal of the surface dashed, angles measured from the normal
+- Common flaw: angle measured from the surface, normal missing
+- Practise in the chapter: [*Reflection and refraction of light*](fy7-10.html)
+
+**energy-level diagram**
+
+- Must show: energy on the vertical axis with its unit, levels named, a transition as an arrow (absorption up, emission down)
+- Common flaw: direction of the transition wrong, energy axis missing
+- Practise in the chapter: [*Energy levels of the hydrogen atom and the Bohr model*](fy8-3.html)
+
+**situation picture and sketch graph**
+
+- Must show: in the situation picture the bodies, directions and chosen quantities; in the graph the axes with quantities and units, the shape and special points without numbers
+- Common flaw: unit of an axis missing, shape does not match the model
+- Practise in the chapter: [*Acceleration and uniformly accelerated motion*](fy4-2.html)
+
+The drawing in an exam answer needs: the object separated from its surroundings, every quantity named, arrows with direction and length (arrows to scale, or a note “not to scale”), a quantity and a unit on the axes, and a reference to the drawing in the text (“the forces in the figure…”).
 
 ### Worked example: a crate being pulled
 

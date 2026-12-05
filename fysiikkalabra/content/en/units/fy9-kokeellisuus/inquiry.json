@@ -480,7 +480,7 @@
         },
         {
           "text": "The internal resistance of the ammeter; the ammeter is replaced with a more accurate one, which makes the line steeper.",
-          "feedback": "The resistance of the ammeter would add a constant to the measured resistance, that is, change the slope, but the line would still pass through the origin. Changing the meter does not shift the line along the vertical axis."
+          "feedback": "If the voltmeter also measures across the ammeter, the resistance of the ammeter would add a constant to the measured resistance, that is, change the slope, but the line would still pass through the origin. Changing the meter does not shift the line along the vertical axis."
         }
       ]
     },

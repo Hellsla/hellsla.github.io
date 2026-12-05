@@ -480,7 +480,7 @@
     },
     {
      "text": "Ampeerimittarin sisäinen resistanssi; ampeerimittari vaihdetaan tarkempaan, jolloin suora kääntyy jyrkemmäksi.",
-     "feedback": "Ampeerimittarin resistanssi lisäisi mitattuun resistanssiin vakion eli muuttaisi kulmakerrointa, mutta suora kulkisi silti origon kautta. Mittarin vaihtaminen ei siirrä suoraa pystyakselilla."
+     "feedback": "Jos volttimittari mittaa myös ampeerimittarin yli, ampeerimittarin resistanssi lisäisi mitattuun resistanssiin vakion eli muuttaisi kulmakerrointa, mutta suora kulkisi silti origon kautta. Mittarin vaihtaminen ei siirrä suoraa pystyakselilla."
     }
    ]
   },
