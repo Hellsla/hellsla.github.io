@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi" data-fi-title="Esitykset" data-en-title="Presentations"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f7f3ec"><meta name="robots" content="noindex">
-<meta name="description" content="Ruukkilabraa käsittelevät esitykset.">
+<meta name="description" content="Ruukkilabraa käsittelevät esitykset ja opettajan pitämiä esityksiä, suomeksi ja englanniksi.">
 <title>Ruukkilabra | Esitykset</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
 <style>
@@ -9,7 +9,7 @@
 @font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;font-display:swap;src:url(../vendor/fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2")}
 :root{--bg:#f7f3ec;--surface:#fffdf8;--ink:#14171e;--ink2:#474c5b;--line:#d9d0bb;--accent:#1a4d2e;
 --serif:"Fraunces","Iowan Old Style",Georgia,serif;--sans:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif}
-@media (prefers-color-scheme: dark){:root{--bg:#101a14;--surface:#18271d;--ink:#e9efe6;--ink2:#a9b8ab;--line:#34503d;--accent:#86cfa0;color-scheme:dark}}
+@media (prefers-color-scheme: dark){:root{--bg:#15161a;--surface:#1e2025;--ink:#eeeae2;--ink2:#b4b5ba;--line:#3d4048;--accent:#8fcfa5;color-scheme:dark}}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--sans);-webkit-text-size-adjust:100%}
 main{max-width:46rem;margin-inline:auto;padding:1.5rem clamp(1rem,4vw,2rem) 3rem}
@@ -23,10 +23,17 @@ li a:hover{border-color:var(--accent)}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
 h2{font-size:1.125rem;font-weight:700;margin:0 0 .25rem;color:var(--accent)}
 li p{margin:0;color:var(--ink2);font-size:.9375rem}
+.lead{margin:0;color:var(--ink2)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+#lang{font:600 .875rem var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 1rem;cursor:pointer}
+#lang:hover{border-color:var(--accent)}#lang:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* two languages: the page language is <html lang>; ?lang=en in the address opens the English texts */
+l-t{display:contents}
+html[lang="fi"] l-t[lang="en"],html[lang="en"] l-t[lang="fi"]{display:none!important}
 </style>
 </head><body>
 <main>
-<a class="brand" href="../index.html" aria-label="Ruukkilabran etusivulle"><svg viewBox="95 105 1058 1058" aria-hidden="true">
+<div class="head"><a class="brand" href="../index.html" aria-label="Ruukkilabran etusivulle"><svg viewBox="95 105 1058 1058" aria-hidden="true">
   
   
   <defs>
@@ -51,14 +58,39 @@ li p{margin:0;color:var(--ink2);font-size:.9375rem}
   <path id="ahjo" d="M190 680 H1058 C1076 680 1087 693 1087 708 C1087 758 1040 813 985 852 C941 885 919 912 919 963 V1057 C919 1072 906 1082 892 1082 H777 C762 1082 751 1071 751 1057 V937 C751 863 691 803 619 803 C545 803 487 864 487 939 V1057 C487 1072 476 1082 461 1082 H349 C333 1082 325 1071 325 1057 V961 C325 915 307 885 262 852 C204 810 161 758 161 708 C161 693 173 680 190 680 Z" fill="#1A4B2E"/>
   
   <path id="kupariovi" d="M511 1082 V945 C511 879 558 830 620 830 C683 830 729 880 729 945 V1082 Z" fill="#B85F2A"/>
-</svg><b>Ruukkilabra</b></a>
-<h1>Esitykset</h1>
-<p>Ruukkilabraa ja sen tekemistä käsittelevät esitykset.</p>
+</svg><b>Ruukkilabra</b></a><button id="lang" type="button" lang="en" hidden>In English</button></div>
+<h1><l-t lang="fi">Esitykset</l-t><l-t lang="en">Presentations</l-t></h1>
+<p class="lead"><l-t lang="fi">Ruukkilabraa käsittelevät esitykset ja opettajan pitämiä esityksiä, kaikki suomeksi ja englanniksi.</l-t><l-t lang="en">Presentations about Ruukkilabra and talks given by the teacher, all in Finnish and in English.</l-t></p>
 <ul>
-<li><a href="kehitystyon-organisointi.html"><h2>Ruukkilabran kehitystyön organisointi</h2>
-<p>Zoomattava animaatio: opettaja, tekoälyagentit, työjono, tarkistukset ja julkaisu. Suomeksi ja englanniksi.</p></a></li>
-<li><a href="ruukkilabran-pedagogiikka.html"><h2>Ruukkilabran pedagoginen idea</h2>
-<p>Tutki, oivalla, sovella: luvun kulku, ennuste ennen näyttöä, yritä ensin, itsearviointi ja arviointikäyrän muodostuminen. Kuvakaappauksia sivustolta. Suomeksi.</p></a></li>
+<li><a href="kielitietoinen-fysiikan-opetus.html"><h2><l-t lang="fi">Kielitietoinen fysiikan opetus</l-t><l-t lang="en">Language-aware physics teaching</l-t></h2>
+<p><l-t lang="fi">Käytänteitä akateemisen kielitaidon vahvistamiseen lukion fysiikassa.</l-t><l-t lang="en">Practices for strengthening academic language skills in upper secondary physics.</l-t></p></a></li>
+<li><a href="kiviruukin-lukion-painotus.html"><h2><l-t lang="fi">Kiviruukin lukion painotus</l-t><l-t lang="en">The emphasis of Kiviruukki upper secondary school</l-t></h2>
+<p><l-t lang="fi">Tiede, teknologia ja yrittäjyys: kaksi polkua, Ahjo-makerspace ja kumppanit.</l-t><l-t lang="en">Science, technology and entrepreneurship: two paths, the Ahjo makerspace and partners.</l-t></p></a></li>
+<li><a href="flare.html"><h2><l-t lang="fi">FLARE</l-t><l-t lang="en">FLARE</l-t></h2>
+<p><l-t lang="fi">Käänteinen oppiminen, ohjattu itsearviointi ja tekoälyn paikka opetuksessa.</l-t><l-t lang="en">Flipped learning, guided self-assessment and the place of AI in teaching.</l-t></p></a></li>
+<li><a href="reflective-education-in-the-ai-era.html"><h2><l-t lang="fi">Reflektoiva opetus tekoälyn aikakaudella</l-t><l-t lang="en">Reflective education in the AI era</l-t></h2>
+<p><l-t lang="fi">Itsearviointiväittämien laatiminen tekoälyn avulla: tausta, käytänteet ja esimerkkikehote.</l-t><l-t lang="en">Writing self-assessment statements with AI: background, practices and an example prompt.</l-t></p></a></li>
+<li><a href="kehitystyon-organisointi.html"><h2><l-t lang="fi">Kehitystyön organisointi</l-t><l-t lang="en">How the development work is organised</l-t></h2>
+<p><l-t lang="fi">Zoomattava animaatio: opettaja, tekoälyagentit, työjono, tarkistukset ja julkaisu.</l-t><l-t lang="en">A zooming animation: the teacher, AI agents, the queue, checks and publishing.</l-t></p></a></li>
+<li><a href="ruukkilabran-pedagogiikka.html"><h2><l-t lang="fi">Ruukkilabran pedagoginen idea</l-t><l-t lang="en">The pedagogical idea of Ruukkilabra</l-t></h2>
+<p><l-t lang="fi">Tutki, oivalla, sovella: luvun kulku, ennuste ennen näyttöä ja itsearviointi.</l-t><l-t lang="en">Investigate, understand, apply: how a chapter runs, prediction before evidence, and self-assessment.</l-t></p></a></li>
 </ul>
 </main>
+<script>
+// The language of the list: Finnish unless the address says ?lang=en. The links to the presentations carry it on. Nothing is stored.
+(function () {
+  var root = document.documentElement, b = document.getElementById('lang');
+  var q = /[?&]lang=(fi|en)(&|$)/.exec(location.search), lang = q ? q[1] : 'fi';
+  function set(l, push) {
+    lang = l; root.lang = lang;
+    document.title = 'Ruukkilabra | ' + root.getAttribute('data-' + lang + '-title');
+    b.textContent = lang === 'fi' ? 'In English' : 'Suomeksi'; b.setAttribute('lang', lang === 'fi' ? 'en' : 'fi');
+    [].forEach.call(document.querySelectorAll('li a[href]'), function (a) { a.setAttribute('href', a.getAttribute('href').replace(/\?.*$/, '') + '?lang=' + lang); });
+    document.querySelector('.brand').setAttribute('aria-label', lang === 'fi' ? 'Ruukkilabran etusivulle' : 'To the Ruukkilabra front page');
+    if (push) { try { history.replaceState(null, '', '?lang=' + lang); } catch (e) {} }
+  }
+  b.hidden = false; b.onclick = function () { set(lang === 'fi' ? 'en' : 'fi', true); };
+  set(lang, false);
+})();
+</script>
 </body></html>
