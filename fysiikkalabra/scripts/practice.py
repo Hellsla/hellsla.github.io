@@ -239,6 +239,7 @@ def check(code, lang=i18n.SOURCE, seen=None):
         own = task.get("kind") == "own"
         parts = task.get("parts") or []
         if not parts: W("no parts")
+        if "rasti" in task and task["rasti"] is not True: W('rasti: only `true` (every criterion is a tick worth 1 point); leave it out otherwise')
         ids = [p.get("id") for p in parts]
         if ids != [chr(ord("a") + i) for i in range(len(parts))]: W(f"part ids must be a, b, c … in order, not {ids}")
         used = set()
@@ -269,6 +270,7 @@ def check(code, lang=i18n.SOURCE, seen=None):
                 n = c.get("points")
                 if not (isinstance(n, int) and 1 <= n <= MAX_CRITERION): P(f"criterion {i + 1}: points must be a whole number 1–{MAX_CRITERION}"); n = 0
                 pts += n
+                if task.get("rasti") is True and n != 1: P(f"criterion {i + 1}: a rasti task's criterion is worth 1 point (split a 2-point criterion into two acts)")
                 if "key" in c:
                     if c["key"] not in shared: P(f"criterion {i + 1}: unknown shared criterion {c['key']!r} (competencies.json)")
                     if "text" in c or "tag" in c: P(f"criterion {i + 1}: a shared criterion takes its text and competency from its key; add a `detail` instead")
@@ -392,14 +394,22 @@ def criterion_text(c, md):
 def rubric_html(task, md, parts=None, lead=None):
     """The shared rubric and self-assessment component: per part its criteria, each with point buttons 0..max (partial
     credit), the self-assessed total and, for a competency scored at most half, links to the chapters in the task's
-    links (templates/selfassess.js). Works for any task of any course; every text but the criteria is lang "practice"."""
+    links (templates/selfassess.js). Works for any task of any course; every text but the criteria is lang "practice".
+    A task with "rasti": true (work queue 50.1, B 247) has one checkbox per criterion instead: all or nothing, value = the
+    criterion's points; the same total, event and storage, so the exam total and the FY9 coach read it unchanged."""
     T = i18n.t; tid = task["id"]; inline = lambda s: re.sub(r"^<p>(.*)</p>$", r"\1", md(s).strip(), flags=re.S)
+    rasti = bool(task.get("rasti"))
     rows = ""
     for p in (parts or task["parts"]):
         crit = ""
         for i, c in enumerate(p["criteria"]):
             tag = c.get("tag") or framework()["criteria"][c["key"]]
             name = f"{tid}-{p['id']}-{i}"
+            if rasti:
+                crit += (f'<label class="crit crit-rasti" data-tag="{tag}" data-max="{c["points"]}"><input type="checkbox" name="{name}" value="{c["points"]}">'
+                         f'<span class="crit-body"><span class="crit-text">{criterion_text(c, inline)}</span>'
+                         f' <span class="pts">{T("practice.points", n=c["points"])}</span></span></label>')
+                continue
             opts = "".join(f'<label><input type="radio" name="{name}" value="{n}"><span>{n}</span></label>' for n in range(c["points"] + 1))
             crit += (f'<fieldset class="crit" data-tag="{tag}" data-max="{c["points"]}"><legend class="crit-text">{criterion_text(c, inline)}'
                      f' <span class="pts">{T("practice.points", n=c["points"])}</span></legend><div class="crit-points">{opts}</div></fieldset>')
@@ -408,7 +418,8 @@ def rubric_html(task, md, parts=None, lead=None):
     links = "".join(f'<li data-tag="{tag}" hidden>{T("competency." + tag)}: <a href="{lid}.html">{esc(chapter(lid))}</a></li>'
                     for tag, lid in task.get("links", {}).items())
     mx = total(task)
-    return (f'<div class="rubric" data-id="{tid}" data-max="{mx}"><p class="rubric-lead">{lead or T("practice.rubric_lead")}</p>{rows}'
+    lead = lead or T("practice.rasti_lead" if rasti else "practice.rubric_lead")
+    return (f'<div class="rubric" data-id="{tid}" data-max="{mx}"' + (' data-rasti="1"' if rasti else "") + f'><p class="rubric-lead">{lead}</p>{rows}'
             f'<p class="rubric-total" aria-live="polite">{T("js.rubric_start", max=mx)}</p>'
             f'<p class="rubric-note">{T("practice.rubric_note")}</p>'
             + (f'<div class="rubric-more" hidden><p>{T("practice.practise_more")}</p><ul>{links}</ul></div>' if links else "") + '</div>')
@@ -511,7 +522,7 @@ def _card(task, sols, md, solution_html, code=None):
     parts = "" if own else "<ol class=\"parts\">" + "".join(part_li(p) for p in task["parts"]) + "</ol>"
     if own:
         reveal = (f'<details class="reveal"><summary>{T("practice.own_reveal")}</summary><div class="reveal-body">'
-                  f'{rubric_html(task, md, lead=T("practice.own_rubric_lead"))}</div></details>')
+                  f'{rubric_html(task, md, lead=T("practice.rasti_own_lead" if task.get("rasti") else "practice.own_rubric_lead"))}</div></details>')
     else:
         s = sols.get(tid, {"parts": {}, "extra": {}}); kinds = {p["id"]: p for p in task["parts"]}
         def head(pid):
@@ -524,8 +535,10 @@ def _card(task, sols, md, solution_html, code=None):
         score = (f'<p class="mc-score" data-id="{tid}" data-max="{total(task)}" aria-live="polite"></p>' if is_choice(task)
                  else f'<h3>{T("practice.rubric")}</h3>{rubric_html(task, md)}')
         reveal = (f'<details class="reveal"><summary>{T("practice.reveal")}</summary>'
-                  f'<div class="reveal-body">{score if is_choice(task) else ""}<h3>{T("practice.solution")}</h3>{sol}{extra}{"" if is_choice(task) else score}</div></details>')
+                  f'<div class="reveal-body">{score if is_choice(task) or task.get("rasti") else ""}<h3>{T("practice.solution")}</h3>{sol}{extra}{"" if is_choice(task) or task.get("rasti") else score}</div></details>')   # a rasti task: the ticks before the model answer (B 253 (5))
     pts = T("practice.points", n=total(task)) if not own else T("practice.kind_own")
+    if not is_choice(task):     # the trust tick for a solution done on paper, beside the lock (B 247 (4), B 253 (7)); nothing is stored or sent
+        reveal = f'<label class="paper-done"><input type="checkbox" class="paper-tick"><span>{T("practice.paper_done")}</span></label>' + reveal
     return badge, f'<div class="situation">{md(task["text"])}{fig(task)}</div>', parts, reveal, pts
 
 
@@ -579,7 +592,7 @@ def render_exam(code, lang, md, solution_html):
         for tid in sec["tasks"]:
             n += 1; task = by[tid]
             badge, situation, parts, reveal, pts = _card(task, sols, md, solution_html)
-            cards += (f'<div class="activity task-card practice-task exam-task" id="{tid}"><h3>{n}. {esc(task["title"])} <span class="pts">{pts}</span></h3>'
+            cards += (f'<div class="activity task-card practice-task exam-task" id="{tid}"{"" if is_choice(task) else ' data-written="1"'}><h3>{n}. {esc(task["title"])} <span class="pts">{pts}</span></h3>'
                       f'{badge}{situation}{parts}{skills_html(task)}{reveal}</div>')
         sid = f"osa-{k}"
         body += (f'<section class="stage exam-section" id="{sid}" data-choose="{sec.get("choose") or len(sec["tasks"])}"><h2><span class="stage-no" aria-hidden="true">{k}</span>{esc(sec["title"])}</h2>'
