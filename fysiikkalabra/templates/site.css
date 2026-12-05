@@ -175,6 +175,7 @@ li{margin:.4rem 0}
 article svg{max-width:100%;height:auto;background:transparent}   /* the page's own colour behind a drawn figure; a label's white patch (figlib bg) takes it too: */
 article svg .fig-tex span[style*="background"]{background:var(--bg)!important}   /* no frame (border, rounding, padding) round a drawn figure (teacher 2026-12-05, work queue 52.1) */
 article svg:has(> image){padding:0;background:var(--bg);overflow:hidden}   /* a raster picture fills the card to its edge: no white gap between the cream picture and the frame (teacher 2026-12-04); native line drawings keep their white card */
+article svg:has(> image):not(.fig-hero)>image{transform-box:fill-box;transform-origin:center;transform:scale(1.02)}   /* a raster figure carries a drawn 3-4 px edge and rounded corners in the picture itself: the svg (overflow hidden) crops them (work queue 52.1) */
 article svg.fig-hero{display:block;width:100%;padding:0;margin:0 0 1.4rem;background:var(--bg)}   /* the chapter's opening illustration under the Miksi question (figlib Fig hero) */
 article .katex svg{max-width:none;height:inherit;background:none;border:0;border-radius:0;padding:0}   /* KaTeX draws \sqrt and stretchy arrows as svg: the figure frame above must not box them (2026-10-29, fy4-2) */
 
