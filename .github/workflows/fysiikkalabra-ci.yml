@@ -130,6 +130,8 @@ jobs:
         run: python scripts/test_check_site_removals.py
       - name: every worked example and exercise has a complete model solution (teacher 2026-10-27)
         run: python scripts/check_solutions.py --all
+      - name: the prerequisite map (work queue 48), its checks and the whole present Pohjatiedot material as a graph (at most five, targets exist, no cycle, no forward reference inside a module)
+        run: python scripts/test_needs.py && python scripts/needs.py check && python scripts/needs.py check --from-prior
       - name: known physics errors are not taught as fact again (docs/physics-guardrails.md, teacher 2026-10-28)
         run: python scripts/test_physics_phrases.py
       - name: the lint's monochrome-figure check skips a figure with a picture as its base, however long its alt text (work queue 32)
@@ -146,6 +148,8 @@ jobs:
         run: python scripts/practice.py check && python scripts/test_practice.py
       - name: the FY9 coach's task index (kertaus/FY9.json against the units, the index's fields and parity, minikoe budgets; work queue 11b PR 2)
         run: python scripts/valmentaja.py check && python scripts/koetila.py check && python scripts/test_valmentaja.py
+      - name: the YO task index (yo/*.json, schema, links, points, chapters, no network; work queue 47.1)
+        run: python scripts/yo_index.py check && python scripts/test_yo_index.py
       - name: experimental investigations (metadata, prerequisites, F/E levels, working-mode blocks, help links, figures; teacher 2026-10-30)
         run: python scripts/investigations.py check
       - name: TVT-ohjeet (fields, links to and from investigations, figures; teacher 2026-10-31)
@@ -270,6 +274,13 @@ jobs:
       - name: which lessons this pull request touches, and which review each needs
         if: github.event_name == 'pull_request'
         run: python scripts/reviews.py impact "origin/${{ github.base_ref }}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: the Korjausluettelo of the booklets (the list's checks, the PDF version numbers 2027.1..., the generated page; work queue 45a, B 229)
+        run: python scripts/test_korjaukset.py && python scripts/korjaukset.py
+      - name: the frozen booklet content of FY1-FY8 needs a correction or proposal row once the edition guard is on (work queue 45b, B 229; docs/painos/2027/jaadytys.json)
+        run: python scripts/test_painos_vartija.py
+      - name: the pull request's frozen-content changes have their row (inactive until jaadytys.json says active)
+        if: github.event_name == 'pull_request'
+        run: python scripts/painos_vartija.py "origin/${{ github.base_ref }}" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: correct options are spread over the positions in every course (as the pages show them)
         run: python scripts/check_choices.py --all
       - name: the build is deterministic (two renders of the same commit are the same files; replaces the former "committed site/ is a fresh render", work queue 0g PR 2)

@@ -295,6 +295,10 @@ for lang in i18n.languages():
     missing = [n for n in got_bk if not (SITE / booklets.PUBLISHED / n).is_file()]
     expect(f"{lang} {booklets.PAGE}: every listed PDF is on the site", not missing, missing)
     expect(f"{lang} {booklets.PAGE}: pages shown for every book", all(T("booklets.part_meta", pages=e["pages"], sheets=e["sheets"], size="X").split("X")[0] in _h.unescape(bp) for _, e, _ in want_bk))
+    # Korjausluettelo (work queue 45a, scripts/korjaukset.py): built with its link on Vihkot once its texts are in lang/, otherwise neither
+    import korjaukset
+    kj_on = korjaukset.enabled(T)
+    expect(f"{lang}: {korjaukset.PAGE} exists exactly when its texts do, and Vihkot links it then", (out / korjaukset.PAGE).is_file() == kj_on and (f'href="{korjaukset.PAGE}"' in bp) == kj_on)
     # Kaavahakemisto (work queue 17f PR 1, scripts/kaavahakemisto.py): kaavat.html lists only formulas with a name, each with links to
     # pages this language publishes; Käsitteet and Näin opiskelet link it; no header or menu entry (K9)
     kp = (out / "kaavat.html").read_text() if (out / "kaavat.html").is_file() else ""

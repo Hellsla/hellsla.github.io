@@ -2,6 +2,8 @@
 
 *Päivitys 2026-12-04 koordinaattorin välittämien opettajan vastausten jälkeen (viesti session_018S3zFwRMk5kLRdH1HcPCbj; B-kirjaus tekemättä): (1) ei valmista luokittelua, luokittelen itse ja merkitsen oletukset; (2) YTL:ltä ei kysytä, viite rajataan koekertaan, tehtävän numeroon, omaan aiheriviin ja linkkiin; (3) pilotissa vain Osa II:n tehtävät, monivalinnat myöhemmin (vaihtoehtona); (4) pilotti FY6. Seuraus: YTL:n antamaa tehtävännimeä ei näytetä sivulla, vain tallennetaan koneelliseen tarkistukseen.*
 
+*Korjaus 47.1:ssä (2026-12-04, koneellinen luku `yo_index.py check --online`): syksyn 2018 kokeessa on tehtävät 2–11 (tehtävä 11 "Kiinteistön jäähdytys", 20 p), ei 2–10 kuten kohdissa 2 ja 8 sanotaan; numeroituja tehtäviä on siis 170 (ei 169).*
+
 *Tekijä: suunnittelutekijä-istunto, 2026-12-04. Vain suunnitelma: ei toteutusta, ei muutoksia sivustoon, `tyojono.md`:hen eikä
 `hyvaksynnat.md`:hen. Opettajan tehtävänanto on kohdan 12 alussa. Jokainen YTL:ää koskeva väite on merkitty
 **TARKISTETTU** (lähde-URL ja hakupäivä) tai **OLETUS**. Tehtäviä tai pisteytysohjeita ei ole kopioitu: alla olevat

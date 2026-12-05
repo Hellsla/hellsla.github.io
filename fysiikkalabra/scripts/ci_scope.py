@@ -40,6 +40,7 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
                                                                steps; test_home.py checks them on every run)
   content/<lang>/lukuvinkit.json, site/<lang>/lukuvinkit.html  nothing (the reading list; test_home.py checks it)
   booklets/**, site/vihkot/**, site/<lang>/vihkot.html          nothing (Vihkot, the printable books; test_home.py checks it)
+  site/<lang>/korjaukset.html                                  nothing (the booklets' correction list, scripts/korjaukset.py, 45a; test_home.py checks it)
   content/<lang>/tietoa.md, site/<lang>/tietoa.html          nothing (Sivustosta, the about page; test_home.py checks it)
   content/<lang>/tietosuoja.md, site/<lang>/tietosuoja.html  nothing (Tietosuoja, the privacy page; test_home.py checks it)
   site/<lang>/nain-opiskelet.html                              nothing (the study guide; test_home.py checks it)
@@ -48,6 +49,7 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
   site/<lang>/yo-sekoitin.html                                 nothing (the task mixer, scripts/mixer.py; test_home.py checks it)
   site/<lang>/FY9-valmentaja.html                              nothing (the FY9 coach page, 11b PR 4; test_valmentaja_coach.py checks it in every run)
   site/<lang>/fy9-minikoe-*.html                               nothing of its own (the FY9 minikoe pages, 11b PR 6: cut out of the unit pages, which are in the plan; test_koetila.py and a layout step check them in every run)
+  yo/**, scripts/yo_index.py, test_yo_index.py                 nothing (the YO task index, work queue 47.1: data and checker, no page; test_yo_index.py runs every run)
   kertaus/**, site/<lang>/valmentaja/*.json, scripts/valmentaja.py, test_valmentaja.py   nothing (the FY9 task index, 11b PR 2: data, no page; test_valmentaja.py runs every run)
   kortit/**, site/kortit/**, site/<lang>/kasitteet.html        nothing of its own: the concept cards (concept_cards.py) are
                                                                rendered into the chapters, module and Sovella pages, and
@@ -68,10 +70,10 @@ import courses
 from courses import ROOT
 
 LANG = r"[a-z]{2,3}(?:-[a-z]+)?"
-REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
+REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija|test_korjaukset|yo_index|test_yo_index|needs|test_needs)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
 SMOKE = ("fy1-1", "fy2-1", "fy3-5", "fy3-10", "fy4-14", "fy5-8", "fy5-14", "fy6-2", "fy7-3", "fy8-15", "FY3-sovella", "lumatutor-tyopaja-ilmastodata")   # one or two pages of every course and kind, the ones that have failed before first; at most 12, so one job per check
 NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
-                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|FY\d+(?:-valmentaja)?|lukuvinkit|vihkot|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
+                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|FY\d+(?:-valmentaja)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
 
 
 def git(*a):
@@ -101,6 +103,22 @@ def set_deps():
         for r in courses.pic_refs_in([f.read_text() for f in d.glob("*") if f.suffix in (".md", ".json")]):
             if d.name not in out.setdefault(r, []): out[r].append(d.name)
     return out
+
+
+def prior_only_change(base):
+    """The lesson ids whose `prior` or `prior_none` differ between the base commit's curriculum.json and this one's when that is the
+    only difference (a module's `prior_ready` too), else None: any other change of curriculum.json is shared (work queue 48; the
+    prerequisite map is drawn on its own chapter's page only)."""
+    old = json.loads(subprocess.run(["git", "show", f"{base}:./curriculum.json"], cwd=ROOT, capture_output=True, text=True).stdout or "{}")
+    new = json.loads((ROOT / "curriculum.json").read_text())
+    MAP = ("prior", "prior_none")
+    def strip(c):
+        return {k: ({m: v for m, v in mod.items() if m not in MAP + ("prior_ready",) and m != "lessons"} | {"lessons": [{m: v for m, v in l.items() if m not in MAP} for l in mod.get("lessons", [])]}
+                    if isinstance(mod, dict) else mod) for k, mod in c.items()}
+    if strip(old) != strip(new): return None
+    slots = lambda c: {l["id"]: [l.get(m) for m in MAP] for mod in c.values() if isinstance(mod, dict) for l in mod.get("lessons", [])}
+    a, b = slots(old), slots(new)
+    return sorted(i for i in b if a.get(i) != b[i])
 
 
 def scope(base, built):
@@ -138,6 +156,9 @@ def scope(base, built):
                 users = base_users(built[0], n[len("assets/"):])   # a removed picture: the pages that showed it in the base render, like a changed ASETTELU row
             if not users: return "full", f"{n}: no lesson uses it (an investigation, a guide or a new asset)"
             for u in users: add(u, n)
+            continue
+        if n == "curriculum.json" and (pr := prior_only_change(base)) is not None:   # only the prerequisite map (work queue 48): the pages of the chapters whose `prior` changed
+            for lid in pr: add(page_of(courses.course_of(lid), lid), n)
             continue
         if re.fullmatch(rf"lang/{LANG}\.json", n):
             old = json.loads(subprocess.run(["git", "show", f"{base}:./{n}"], cwd=ROOT, capture_output=True, text=True).stdout or "{}")

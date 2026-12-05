@@ -1,0 +1,33 @@
+# YO-hakemiston linkkivalvonta (työjono 47.2; suunnitelma fysiikkalabra/docs/audits/2026-12-04-yo-hakemisto-suunnitelma.md osa 7).
+# Viikoittain (sunnuntaisin) ja käsin: `yo_index.py check --online` hakee jokaisen YTL:n koesivun ja vertaa riveihin.
+# Oma työnkulku, EI osa fysiikkalabra-ci:tä: punainen ajo on tässä työnkulussa eikä pysäytä mainin yhdistämistä
+# (juuren CLAUDE.md sääntö 1). Pull request ei käynnistä tätä. Raportti: ajon yhteenveto ja artefakti yo-linkit-raportti.
+# Virhe (rikkinäinen linkki, muuttunut nimi, pisteet tai ankkuri) -> ajo epäonnistuu; varoitus -> ajo onnistuu.
+name: yo-linkit
+on:
+  schedule:
+    - cron: "17 5 * * 0"
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: yo-linkit, cancel-in-progress: false }
+jobs:
+  linkit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: "pdftotext (PDF-kokeiden sisällysluettelo)"
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: "Tarkista linkit: raportti yhteenvetoon, virhe kaataa ajon"
+        working-directory: fysiikkalabra
+        run: scripts/yo_linkit.sh "$RUNNER_TEMP/yo-linkit-raportti"
+      - name: "Raportti artefaktiksi"
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: yo-linkit-raportti
+          path: ${{ runner.temp }}/yo-linkit-raportti
+          if-no-files-found: ignore
+          retention-days: 90
