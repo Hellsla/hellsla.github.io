@@ -892,3 +892,17 @@ Koordinaattori listasi chatissa viisi uutta ehdotusta arvioineen ja kysyi kolmea
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 243–246, docs/hyvaksynnat.md`.
 
 Tarkennus (opettaja 2026-12-05 klo 07.xx, sanatarkasti): "Mittausdatan vienti (4): pieni painike, joka avaa datan suoraan Graphical Analysis Prossa. ... Tarkoitin tässä sitö, ettm tiedosto aukeaa graphical Analysis. Aluksi toki pitää ladata". Tulkinta: tiedoston lataus on sallittu (korvaa B 245:n alkuperäisen rajauksen, ettei tiedostolatausta ole); päämäärä on, että ladattu tiedosto aukeaa Graphical Analysis Prossa.
+
+### B 2026-12-05 klo 07.xx (Suomen aikaa), koordinaattorin chat (päätökset 1–17)
+
+Koordinaattori esitti chatissa lyhyen vastauslistan (kohdat 1–17, kullakin suositus ensimmäisenä vaihtoehtona) ja kirjoitti: "Vastaa lyhyesti, esimerkiksi 'ok kaikki' (= kaikki suositukset)". Opettajan vastaus sanatarkasti: "Ok kaikki".
+
+| # | kohde | mitä hyväksytään (suositus) |
+|---|---|---|
+| 247 | Itsearviointi rastein (1–4) | (1) rasti per kohta, kaikki tai ei mitään; (2) uudelleenkirjoitetaan 17 jaettua avainta ja vapaan tekstin kohdat, joissa on arviointiverbi (noin 120–300 kohtaa); (3) jaettujen avainten kertakorjaus ja kaikkien kurssien katselmointien vanheneminen hyväksytään; (4) paperivastauksessa riittää luottamukseen perustuva ehto ("Olen tehnyt ratkaisun") ennen ohjeen avautumista. Pisteiden summa ja jako eivät muutu. |
+| 248 | Suuruusluokkatehtävät (5–8) | Nykyinen tyyppi 5; (5) tasot 1 ja 2; (6) yksi tehtävä per luku, pilotti FY1; (7) oletusten lähde MAFY ja perusteltu arkikokemus; (8) ensin arvio, sitten lasku (ennuste). |
+| 249 | Mittausdatan vienti (9–12) | (9) Graphical Analysis Pro on pääohjelma, puhelin toissijainen; (10) hajonta lisätään valinnaisena ja kerrotaan tiedoston nimessä ("simuloitu"); (11) kokeilu yhdellä tyypin C -simulaatiolla FY3:sta tai FY4:stä; (12) selaimessa toimivaa analyysityökalua ei vielä. |
+| 250 | Simulaatiot (13–15) | (13) fy3-8:n napit "Pysäytä värähtely / Jatka värähtelyä" → "Tauko / Jatka" (en "Pause / Resume", fi-easy samoin yksinkertaisesti); (14) fy6-12:n ja fy6-14:n toistuva seliterivi poistetaan kuten muilla kursseilla; (15) tyypin D korttikorkeus korjataan kurssi kerrallaan luvun seuraavan muutoksen yhteydessä (jo päätetty). |
+| 251 | Muut (16–17) | (16) itsearvion väittämät teoiksi (kohta 36, luonnos #943): opettaja lukee ja hyväksyy myöhemmin; (17) tehdään päätöslistasivu (jaetut korjaukset, sisältöpäätökset ja kuvitus). |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 247–251, docs/hyvaksynnat.md`.
