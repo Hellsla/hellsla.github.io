@@ -906,3 +906,14 @@ Koordinaattori esitti chatissa lyhyen vastauslistan (kohdat 1–17, kullakin suo
 | 251 | Muut (16–17) | (16) itsearvion väittämät teoiksi (kohta 36, luonnos #943): opettaja lukee ja hyväksyy myöhemmin; (17) tehdään päätöslistasivu (jaetut korjaukset, sisältöpäätökset ja kuvitus). |
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 247–251, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 08.xx (Suomen aikaa), koordinaattorin chat (#1095)
+
+Koordinaattori kertoi chatissa, että #1095:n (44.3 b, fy9-kokeellisuus) neljäs katselmointikierros on tehty (kaikki yhdeksän katselmointia PASS fi, en ja fi-easy), näytti kuvat (piirrosluettelo ja luotettavuustaulukko 390 px:llä) ja pyysi hyväksyntää uusille otsikoille, taulukon sarakeotsikoille ja kuville: otsikot "Taitopolku: tutkimuksesta luotettavaan johtopäätökseen", "Taitopolku: fysikaaliset piirrokset", "Malliesimerkki: veden ominaislämpökapasiteetti", "Malliesimerkki: laatikko vedettävänä"; sarakeotsikot (esim. "Piirros · Mitä siinä pitää näkyä · Yleinen puute · Harjoittele luvussa", "Virhelähde · Laji · Suunta ja suuruus"); uudet kuvat asetelma ja voimakuvio sekä kaksi ratkaisukuvaa. Lista tarkemmin PR #1095:n yksikön tiedostoissa (`content/fi/units/fy9-kokeellisuus/unit.md`, `review/developer.md`).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 252 | #1095 | fy9-kokeellisuus, uudet otsikot, taulukoiden otsikot ja kuvat | Uudet otsikot, taulukoiden sarakeotsikot ja kuvat (asetelma, voimakuvio ja kaksi ratkaisukuvaa) hyväksytään sellaisinaan fi:ssä, en:ssä ja fi-easy:ssä (en ja fi-easy A1:n mukaan). `approve-figures` ajetaan tämän perusteella; neljännen kierroksen jälkeen jääneet pienet viimeistelyt (Yleinen puute -sanamuoto, suorat lainausmerkit, ensimmäisen sarakkeen tavutus, pienet nimiöt) eivät estä. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn kaikki".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 252, docs/hyvaksynnat.md`.
