@@ -990,3 +990,18 @@ Koordinaattori kertoi, että #1095:n CI:n layout-tarkistus kaatuu fy9-kokeellisu
 
 Opettajan vastaus sanatarkasti: "A: kuudes visuaalinen delta, jaetaan ketjut riveihin (Suositus)".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 263, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 13.xx (Suomen aikaa), koordinaattorin chat (PR 2b ja 2c kuvat, #1112; sticky-palkin korjaus)
+
+Koordinaattori näytti PR:n #1112 ennen/jälkeen-kuvat: ensin PR 2b:n Pohjatiedot-rivi (suljettu oletuksena, oikea reuna samassa linjassa "Tällä tunnilla opit" -kortin kanssa; sivu fy5-6, 1280, 768 ja 360 px), sitten suljetut piilotuslaatikot (Pohjatiedot, Yleinen virhekäsitys, Tiivistelmä, Valinnainen, Taso 1–3; sama vaaleanvihreä täyte kuin Lisää ennusteita -laatikossa, ohut yhtenäinen reunaviiva, katkoviiva pois, avattuna valkoinen pohja) ja koekortin siivous (Koe 1: sama beige parametrilaatikolle ja taulukolle, kevyempi tyhjä taulukko, ilmoituslaatikossa 2 px vihreä viiva ja pienempi koko, Alkutila täytetty vihreä ja muut painikkeet ääriviivalla, pois käytöstä oleva Kirjaa ääriviiva ja harmaa teksti). Kuvat: `docs/audits/2026-12-05-esitietokartta-pr2b/`. Opettajan vastaukset sanatarkasti: PR 2b:n kuviin "hyväksyn"; Taso 1–3 -laatikoista "* 1. Pidetään vihreinä, kuten muutkin laatikot (suositus)."; piilotuslaatikoiden ja koekortin kuviin "hyväksyn kuvat".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 264 | #1112 | PR 2b, Pohjatiedot-rivi | Pohjatiedot suljettuna oletuksena kaikilla leveyksillä; rivin oikea reuna on 1280 px:stä ylöspäin sama kuin "Tällä tunnilla opit" -kortin (1064 px); 768 ja 360 px ennallaan; kuvat fy5-6 ja fy4-5. Ei uutta tekstiä. |
+| 265 | #1112 | Taso 1–3 -laatikot | Tehtävien Taso 1–3 -laatikot saavat saman vaaleanvihreän suljetun tyylin kuin muut suljetut piilotuslaatikot (valinta 1, suositus). |
+| 266 | #1112 | PR 2c, piilotuslaatikot ja koekortti | Suljettujen piilotuslaatikoiden uusi tyyli (täyte kuten Lisää ennusteita -laatikossa, ohut yhtenäinen reuna, ei katkoviivaa, avattuna valkoinen pohja, Valinnainen-kapseli säilyy) ja koekortin siivous (yksi beige, kevyt tyhjä taulukko, ilmoituslaatikon 2 px vihreä viiva ja pienempi koko, painikkeet kahteen tyyliin, pois käytöstä oleva Kirjaa ääriviiva ja harmaa teksti `#767676`). Ei uusia värejä eikä uutta tekstiä. Head 1d35c8b417b85ab281df049d6ae97f0500d1ef38; jos kuvat muuttuvat uudella commitilla, uudet kuvat näytetään ennen yhdistämistä. |
+
+Lisäksi opettajan valinta sticky-palkin korjauksesta (selvitys PR #1114): "tee 3 eli molemmat yhdessä korjaukset" eli CSS ja `lesson.js` yhdessä sekä uusi selaintesti (palkki peittäväksi ja varjo, edistymisviiva pois tai siirretty, päivitys klikkauksen jälkeen, Tehtävät-vaihe merkitään oikein sivunäkymässä, valmis-merkki vasta kun vaiheen loppu on luettu). Ei ruksia pilleriin eikä muuta uutta elementtiä; kuvahyväksyntä tulee ennen yhdistämistä.
+
+Opettajan vastaukset sanatarkasti: "hyväksyn"; "* 1. Pidetään vihreinä, kuten muutkin laatikot (suositus)."; "hyväksyn kuvat"; "tee 3 eli molemmat yhdessä korjaukset".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 264–266, docs/hyvaksynnat.md`.
