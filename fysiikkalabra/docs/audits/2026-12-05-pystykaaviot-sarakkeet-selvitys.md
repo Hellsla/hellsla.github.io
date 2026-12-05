@@ -130,3 +130,67 @@ kantavat; visuaalinen tarkistus ja opettajan kuvahyväksyntä tarvitaan.
 3. Yläviiva (suositus) vai numerointi runkoviivan tilalle?
 4. Saako kuva ylittää 38 rem:n lukupalstan (CLAUDE.md "One reading column")? Kaksi saraketta vaatii tämän poikkeuksen.
 5. Tulosteessa kahden sarakkeen asettelu?
+
+## 6. Lisäys: kehysten määrä (opettaja 2026-12-05, "näissä on ihan turhaan monia kehyksiä")
+
+### Kehykset nyt
+Tilannekuvan ympärillä on **neljä sisäkkäistä kerrosta**, kuten opettaja laski:
+
+| # | Kerros | Mistä tulee | Nyt |
+|---|---|---|---|
+| 1 | Koko kaavion ulkokehys | `site.css` `article svg` | valkoinen pohja, 1 px reuna, pyöristys 12 px, reunus |
+| 2 | Kortti | `figures.py` `_cards` | 2 px tumma reuna, pyöristys 10 |
+| 3 | Piirroslaatikon reuna | `figures.py` `_pic` | 1,5 px reuna, pyöristys 8 |
+| 4 | Piirroslaatikon oma tausta | `figures.py` `_pic` | täyte `#fbfaf6` |
+
+Lisäksi rinnalla: kysymyslaatikko (hiekkatäyte, 2,5 px reuna), erotinviiva kortin otsikon alla, runkoviiva haaroineen ja
+lain pilleri (täytetty). Yhdessä kortissa on siis viisi viivaa tai reunaa ennen kuin katse on itse piirroksessa.
+
+**Muut vastaavat:** kaikki 14 jakson `kartta`-kuvat (× 3 kieltä) käyttävät samoja kopioituja apufunktioita, joten
+rakenne ja kehysten määrä on kaikissa täsmälleen sama. Kävin läpi jokaisen suomenkielisen sisällön upotetun SVG:n
+(reunallinen suorakulmio toisen sisällä): muualla ei ole kortteja, joissa on kehystetty pienoiskuva, eikä muita
+päätöspuita tai jäsennyskaavioita. Kolme osumaa (fy6-1, fy7-2 ja fy10-kondensaattori, kaikki `hero`) ovat kuvituksen
+esineitä, eivät kehyksiä.
+
+### Suositus
+| Kerros | Ehdotus | Peruste |
+|---|---|---|
+| 1 Ulkokehys | pois, **PR #1119 tekee tämän** (kaikki piirretyt kuvat); tässä työssä siihen ei kosketa | ei päällekkäistä muutosta |
+| 2 Kortti | jää ainoaksi kehykseksi: valkoinen (`--surface`), 1 px `--line`, pyöristys 10 | kortti ryhmittää tunnusmerkin, lain ja kuvan; ilman sitä kaksi saraketta sekoittuu |
+| 3 ja 4 Piirroslaatikko | reuna ja tausta pois, piirros suoraan kortilla | kortti rajaa jo kuvan; piirrokset on tehty lähes valkoiselle pohjalle, joten ne eivät muutu |
+| Erotinviiva otsikon alla | pois, väli riittää | yksi viiva vähemmän |
+| Runkoviiva ja yläviiva | pois kokonaan | tämä korvaa kohdan 2 yläviivaehdotuksen: kun kortti on kevyt, yläviivaakaan ei tarvita |
+| Kysymyslaatikko | sama kuin *Lisää ennusteita* (`details.fold`): täyte `color-mix(--accent-soft 55 %, --bg)`, 1 px `--line` | sama tyyli kuin #1112:n suljetuilla laatikoilla |
+| Lain pilleri | ennallaan | se on kaavion tulos, ei kehys |
+
+Sisäkkäisiä kerroksia jää **yksi** (kortti) neljän sijasta. Värit kirjoitetaan SVG:hen muodossa
+`style="fill:var(--surface);stroke:var(--line)"`, jotta teemoitettu kurssi pitää sävynsä; `figlib.rect` tarvitsee tälle
+pienen lisän (jaettu tiedosto, kuuluu PR 1:een).
+
+**Suhde muihin avoimiin töihin:** #1119 (`claude/kuvakehys-pois`) muuttaa vain `article svg` -säännön; tämä työ muuttaa
+vain `kartta`-kuvien generaattorin ja lisää yhden säännön leveälle `stack`-kuvalle, joten rivit eivät osu päällekkäin.
+#1119 kannattaa yhdistää ensin: kortit on suunniteltu sivun `--bg`-pohjalle, ja valkoisella ulkokehyksellä valkoinen
+kortti ohuella reunalla erottuisi heikosti. #1112 (`details.opt`, `.theory-box`, `.prior`, `.level`) ei koske kuvia;
+siitä otetaan vain tyyli.
+
+### Esimerkki: sarakkeet ja kehysten vähennys yhdessä (fy9-lampo)
+Jälkeen-kuvissa ulkokehys on poistettu kuten #1119 tekee.
+
+| Leveys | Ennen | Jälkeen | Kuvat |
+|---|---|---|---|
+| 1280 px | 380 × 1683, 4 kerrosta | **716 × 1004**, kaksi saraketta, 1 kerros (−40 %) | [ennen](2026-12-05-pystykaaviot-sarakkeet/ennen-1280.png) · [jälkeen](2026-12-05-pystykaaviot-sarakkeet/jalkeen-kehykset-1280.png) |
+| 768 px | 380 × 1683 | 358 × 1676, yksi sarake | [ennen](2026-12-05-pystykaaviot-sarakkeet/ennen-768.png) · [jälkeen](2026-12-05-pystykaaviot-sarakkeet/jalkeen-kehykset-768.png) |
+| 390 px | 358 × 1583 | 358 × 1676, yksi sarake, täysi koko | [ennen](2026-12-05-pystykaaviot-sarakkeet/ennen-390.png) · [jälkeen](2026-12-05-pystykaaviot-sarakkeet/jalkeen-kehykset-390.png) |
+| 1280 px, vaihtoehto | 380 × 1683 | 1074 × 760, kolme saraketta | [vaihtoehto](2026-12-05-pystykaaviot-sarakkeet/vaihtoehto-3-saraketta-kehykset-1280.png) |
+
+![Jälkeen 1280 px: kaksi saraketta, yksi kehys](2026-12-05-pystykaaviot-sarakkeet/jalkeen-kehykset-1280.png)
+
+Kun ulkokehyksen reunus on poissa, 390 px:n puhelimessa kuva on täsmälleen suunnitellussa koossa (teksti 17–19 px;
+nyt pienin 15,4 px). Puhelimessa korkeus ei lyhene: se vaatisi pienemmät tilannekuvat, mikä on eri päätös.
+
+### PR-jako ja päätettävät, päivitys
+PR-jako (kohta 4) ei muutu: kehysten vähennys tehdään samassa jaetussa funktiossa, joten se tulee PR 1:n mukana eikä
+lisää PR:iä; PR 1 odottaa #1119:n yhdistämistä. Päätettävän 3 (yläviiva vai numerointi) tilalle:
+
+3. Kevyt kortti ilman yläviivaa ja ilman piirroslaatikkoa (suositus, kuvat yllä), vai jääkö jokin kehys?
+6. Kysymyslaatikko *Lisää ennusteita* -tyylillä (suositus) vai nykyisellä hiekkatäytteellä?
