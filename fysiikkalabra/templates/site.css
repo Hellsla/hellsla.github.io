@@ -784,7 +784,7 @@ h2.intro-h.deepen-h{margin-top:.9rem}.learn ul.deepen li::marker{color:var(--lin
 .prior-n{min-width:1.6rem;padding:0 .45rem;border-radius:999px;background:var(--bg-tint);font:700 var(--fs-small)/1.6rem var(--sans);text-align:center;color:var(--ink)}
 .prior>ul{list-style:none;margin:0;padding:0 .9rem .5rem}
 .prior li{margin:0;padding:.15rem 0 .55rem;border-top:1px solid var(--line)}
-.prior-link,.prior-name{display:inline-block;padding:.5rem 0 .1rem;font-weight:600}
+.prior-link,.prior-name{display:inline-block;box-sizing:border-box;min-height:2.75rem;padding:.5rem 0 .1rem;font-weight:600}
 .prior-tag{margin-left:.5rem;padding:.05rem .45rem;border:1px solid var(--line);border-radius:999px;font:600 var(--fs-small) var(--sans);color:var(--ink-2)}
 .prior-use{display:block;font-size:var(--fs-ui);line-height:1.45;color:var(--ink-2)}
 .prior-ref{display:block;font-size:var(--fs-small);color:var(--ink-2)}
