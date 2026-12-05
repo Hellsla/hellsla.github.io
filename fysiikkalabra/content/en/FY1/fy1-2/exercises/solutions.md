@@ -90,7 +90,7 @@ A squared time in the denominator gives the unit $\text{km/h}^2$, which is a uni
 **Find:** the number of clock cycles $N$
 **Principle:** The frequency tells how many cycles occur in a second. When the frequency is constant, the number of cycles is the product of the frequency and the time. The frequency and the time must be given in the same unit of time, so both are converted to SI units.
 **Formula:** $$\begin{aligned} N &= f\,t \end{aligned}$$
-**Conversions:** $f = 3.2\,\text{GHz} = 3.2\cdot10^{9}\,\text{Hz} = 3.2\cdot10^{9}\,\text{1/s}$ and $t = 5.0\,\text{ms} = 5.0\cdot10^{-3}\,\text{s}$.
+**Conversions:** $f = 3.2\,\text{GHz} = 3.2\cdot10^{9}\,\text{1/s}$ and $t = 5.0\,\text{ms} = 5.0\cdot10^{-3}\,\text{s}$.
 **Substitution:** $N = 3.2\cdot10^{9}\,\dfrac{1}{\text{s}}\cdot 5.0\cdot10^{-3}\,\text{s} = 16\cdot10^{6} = 1.6\cdot10^{7}$
 **Answer:** $16\,000\,000$, that is $1.6\cdot10^{7}$ cycles, two significant figures like the initial values $3.2\,\text{GHz}$ and $5.0\,\text{ms}$.
 **Reasonableness:** Three gigahertz is about three billion cycles per second. A millisecond is a thousandth of a second, so in one millisecond there are about three million cycles, and in five about $5\cdot 3 = 15$ million. The result $16$ million agrees with the estimate.
@@ -306,13 +306,13 @@ Such small differences do not show in everyday measurements, but in the most pre
 
 **Assumptions.** The frequency $f = 3.2\,\text{GHz}$ and $c = 2.998\cdot10^{8}\,\text{m/s}$ are given. Light travels at a constant speed (the task's assumption). For a faster or slower ordinary processor the frequency would lie between $2.5\ldots4.0\,\text{GHz}$.
 
-**Conversion.** $f = 3.2\,\text{GHz} = 3.2\cdot10^{9}\,\text{Hz} = 3.2\cdot10^{9}\,\text{1/s}$, because $1\,\text{GHz} = 10^{9}\,\text{Hz}$.
+**Conversion.** $f = 3.2\,\text{GHz} = 3.2\cdot10^{9}\,\text{1/s}$, because $1\,\text{GHz} = 10^{9}\,\text{Hz}$.
 
 **Formula in symbols.** $s = ct$ and $t = \tfrac{1}{f}$, so $s = \tfrac{c}{f}$.
 
 **Estimate in your head.** $c \approx 3\cdot10^{8}\,\text{m/s}$ and $f \approx 3\cdot10^{9}\,\text{1/s}$ give $s \approx 10^{-1}\,\text{m}$.
 
-**More exact calculation.** $t = \tfrac{1}{3.2\cdot10^{9}\,\text{1/s}} = 3.125\cdot10^{-10}\,\text{s}$ and $s = \tfrac{c}{f} = \tfrac{2.998\cdot10^{8}\,\text{m/s}}{3.2\cdot10^{9}\,\text{1/s}} = 0.0937\,\text{m} = 9.4\cdot10^{-2}\,\text{m}$. The factor 9.4 is over 3, so the order of magnitude is $10^{-1}\,\text{m}$.
+**More exact calculation.** $t = \tfrac{1}{f} = 3.125\cdot10^{-10}\,\text{s}$ and $s = \dfrac{2.998\cdot10^{8}\,\text{m/s}}{3.2\cdot10^{9}\,\text{1/s}}$, that is $s = 0.0937\,\text{m}$, so $9.4\cdot10^{-2}\,\text{m}$. The factor 9.4 is over 3, so the order of magnitude is $10^{-1}\,\text{m}$.
 
 **Answer:** $10^{-1}\,\text{m}$.
 

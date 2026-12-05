@@ -161,7 +161,7 @@
         },
         {
           "text": "$10^{6}\\,\\text{pcs}$",
-          "feedback": "Correct: the number that fits is $N = d_\\text{hair}/d_\\text{atom} \\approx 7\\cdot10^{-5}\\,\\text{m} : 10^{-10}\\,\\text{m} = 7\\cdot10^{5}$ atoms. The factor $7$ is above $3$, so the order of magnitude is $10^{6}$, about a million.",
+          "feedback": "Correct: the number that fits is $N = d_\\text{hair}/d_\\text{atom}$, which is $7\\cdot10^{-5}\\,\\text{m} : 10^{-10}\\,\\text{m}$, so $N = 7\\cdot10^{5}$ atoms. The factor $7$ is above $3$, so the order of magnitude is $10^{6}$, about a million.",
           "correct": true
         },
         {

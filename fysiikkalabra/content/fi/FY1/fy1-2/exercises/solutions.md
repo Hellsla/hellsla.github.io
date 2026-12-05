@@ -82,7 +82,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
 **Kysytty:** kellojaksojen lukumäärä $N$
 **Periaate:** Taajuus kertoo, montako jaksoa tapahtuu sekunnissa. Kun taajuus on vakio, jaksojen lukumäärä on taajuuden ja ajan tulo. Taajuus ja aika on ilmoitettava samassa aikayksikössä, joten kumpikin muunnetaan SI-yksiköihin.
 **Kaava:** $$\begin{aligned} N &= f\,t \end{aligned}$$
-**Muunnokset:** $f = 3{,}2\,\text{GHz} = 3{,}2\cdot10^{9}\,\text{Hz} = 3{,}2\cdot10^{9}\,\text{1/s}$ ja $t = 5{,}0\,\text{ms} = 5{,}0\cdot10^{-3}\,\text{s}$.
+**Muunnokset:** $f = 3{,}2\,\text{GHz} = 3{,}2\cdot10^{9}\,\text{1/s}$ ja $t = 5{,}0\,\text{ms} = 5{,}0\cdot10^{-3}\,\text{s}$.
 **Sijoitus:** $N = 3{,}2\cdot10^{9}\,\dfrac{1}{\text{s}}\cdot 5{,}0\cdot10^{-3}\,\text{s} = 16\cdot10^{6} = 1{,}6\cdot10^{7}$
 **Vastaus:** $16\,000\,000$ eli $1{,}6\cdot10^{7}$ jaksoa, kaksi merkitsevää numeroa kuten lähtöarvoissa $3{,}2\,\text{GHz}$ ja $5{,}0\,\text{ms}$.
 **Järkevyys:** Kolme gigahertsiä on noin kolme miljardia jaksoa sekunnissa. Millisekunti on sekunnin tuhannesosa, joten yhdessä millisekunnissa jaksoja on noin kolme miljoonaa ja viidessä noin $5\cdot 3 = 15$ miljoonaa. Tulos $16$ miljoonaa täsmää arvion kanssa.
@@ -286,13 +286,13 @@ $$\begin{aligned}
 
 **Oletukset.** Taajuus $f = 3{,}2\,\text{GHz}$ ja $c = 2{,}998\cdot10^{8}\,\text{m/s}$ on annettu. Valo etenee tasaisesti (tehtävän oletus). Jos prosessori olisi tavallinen nopeampi tai hitaampi, taajuus olisi väliltä $2{,}5\ldots4{,}0\,\text{GHz}$.
 
-**Muunnos.** $f = 3{,}2\,\text{GHz} = 3{,}2\cdot10^{9}\,\text{Hz} = 3{,}2\cdot10^{9}\,\text{1/s}$, koska $1\,\text{GHz} = 10^{9}\,\text{Hz}$.
+**Muunnos.** $f = 3{,}2\,\text{GHz} = 3{,}2\cdot10^{9}\,\text{1/s}$, koska $1\,\text{GHz} = 10^{9}\,\text{Hz}$.
 
 **Kaava symbolein.** $s = ct$ ja $t = \tfrac{1}{f}$, joten $s = \tfrac{c}{f}$.
 
 **Arvio päässä.** $c \approx 3\cdot10^{8}\,\text{m/s}$ ja $f \approx 3\cdot10^{9}\,\text{1/s}$ antavat $s \approx 10^{-1}\,\text{m}$.
 
-**Tarkempi lasku.** $t = \tfrac{1}{3{,}2\cdot10^{9}\,\text{1/s}} = 3{,}125\cdot10^{-10}\,\text{s}$ ja $s = \tfrac{c}{f} = \tfrac{2{,}998\cdot10^{8}\,\text{m/s}}{3{,}2\cdot10^{9}\,\text{1/s}} = 0{,}0937\,\text{m} = 9{,}4\cdot10^{-2}\,\text{m}$. Kerroin 9,4 on yli 3, joten suuruusluokka on $10^{-1}\,\text{m}$.
+**Tarkempi lasku.** $t = \tfrac{1}{f} = 3{,}125\cdot10^{-10}\,\text{s}$ ja $s = \dfrac{2{,}998\cdot10^{8}\,\text{m/s}}{3{,}2\cdot10^{9}\,\text{1/s}}$, eli $s = 0{,}0937\,\text{m}$, siis $9{,}4\cdot10^{-2}\,\text{m}$. Kerroin 9,4 on yli 3, joten suuruusluokka on $10^{-1}\,\text{m}$.
 
 **Vastaus:** $10^{-1}\,\text{m}$.
 

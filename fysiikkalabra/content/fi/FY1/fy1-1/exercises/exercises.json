@@ -161,7 +161,7 @@
         },
         {
           "text": "$10^{6}\\,\\text{kpl}$",
-          "feedback": "Oikein: jonoon mahtuu $N = d_\\text{hius}/d_\\text{atomi} \\approx 7\\cdot10^{-5}\\,\\text{m} : 10^{-10}\\,\\text{m} = 7\\cdot10^{5}$ atomia. Kerroin $7$ on yli $3$, joten suuruusluokka on $10^{6}$, noin miljoona.",
+          "feedback": "Oikein: jonoon mahtuu $N = d_\\text{hius}/d_\\text{atomi}$, eli $7\\cdot10^{-5}\\,\\text{m} : 10^{-10}\\,\\text{m}$, joten $N = 7\\cdot10^{5}$ atomia. Kerroin $7$ on yli $3$, joten suuruusluokka on $10^{6}$, noin miljoona.",
           "correct": true
         },
         {

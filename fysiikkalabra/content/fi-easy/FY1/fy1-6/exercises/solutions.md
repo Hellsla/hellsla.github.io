@@ -228,6 +228,6 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 **Muunnos.** Muunnosta ei tarvita. Luku $g$ on yksikössä $\text{m/s}^2$ ja aika $t$ yksikössä $\text{s}$. Siksi $v$ tulee yksikössä $\text{m/s}$.
 **Kaava symbolein.** $v = g\,t$.
 **Arvio päässä.** $g \approx 10\,\text{m/s}^2$ ja $t = 2\,\text{s}$ antavat $v \approx 20\,\text{m/s} = 2\cdot10^{1}\,\text{m/s}$.
-**Tarkempi lasku.** $v = 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s} = 19{,}62\,\text{m/s} = 1{,}96\cdot10^{1}\,\text{m/s}$. Luku 1,96 on pienempi kuin 3. Siksi suuruusluokka on $10^{1}\,\text{m/s}$.
+**Tarkempi lasku.** $v = 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s}$, eli $v = 19{,}62\,\text{m/s}$, siis $1{,}96\cdot10^{1}\,\text{m/s}$. Luku 1,96 on pienempi kuin 3. Siksi suuruusluokka on $10^{1}\,\text{m/s}$.
 **Vastaus:** $10^{1}\,\text{m/s}$.
 **Järkevyys:** Muilla oletuksilla ($t = 1{,}95\ldots2{,}05\,\text{s}$, $g = 9{,}81\ldots10\,\text{m/s}^2$) nopeus on $19{,}1\ldots20{,}5\,\text{m/s}$. Suuruusluokka on aina sama. Tulos on järkevä: $19{,}6\,\text{m/s}$ on noin $71\,\text{km/h}$. Noin kahden sekunnin pudotus (matka noin $20\,\text{m}$) on sillalta tavallinen.

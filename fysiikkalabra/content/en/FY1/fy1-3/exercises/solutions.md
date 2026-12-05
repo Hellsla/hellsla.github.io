@@ -338,10 +338,10 @@ The theory would change only if independent experiments repeated the result. OPE
 **Find:** the order of magnitude of the mass $m$ of the water in the tub.
 **Principle:** Water has a density, so the mass of the water is density times volume, $m = \rho V$. For an order of magnitude it is enough that the volume and the density are of the right power of ten.
 **Model answer:** The estimate uses $m = \rho V$.
-**Assumptions.** A full tub holds $V \approx 150\,\textsf{l}$ (everyday experience: a bucket is about $10\,\textsf{l}$ and a tub takes about $15$ bucketfuls; a reasonable range is $100\ldots250\,\textsf{l}$). The density of water is $\rho = 0.998206\,\text{g/cm}^3 = 998.2\,\text{kg/m}^3$ (MAFY, $20\,{}^\circ\text{C}$).
+**Assumptions.** A full tub holds $V \approx 150\,\textsf{l}$ (everyday experience: a bucket is about $10\,\textsf{l}$ and a tub takes about $15$ bucketfuls; a reasonable range is $100\ldots250\,\textsf{l}$). The density of water is $\rho = 998.2\,\text{kg/m}^3$ (MAFY, $20\,{}^\circ\text{C}$).
 **Conversion.** $1\,\textsf{l} = 10^{-3}\,\text{m}^3$, so $150\,\textsf{l} = 0.150\,\text{m}^3$.
 **Formula in symbols.** $m = \rho V$.
 **Estimate in your head.** $\rho \approx 1000\,\text{kg/m}^3$ and $V \approx 0.15\,\text{m}^3$ give $m \approx 150\,\text{kg}$, so about $10^{2}\,\text{kg}$.
-**Calculation.** $m = 998.2\,\text{kg/m}^3 \cdot 0.150\,\text{m}^3 = 149.7\,\text{kg} = 1.5 \cdot 10^{2}\,\text{kg}$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{2}\,\text{kg}$.
+**Calculation.** $\rho = 998.2\,\text{kg/m}^3$ and $V = 0.150\,\text{m}^3$, so $m = \rho V = 149.7\,\text{kg}$, that is $1.5\cdot10^{2}\,\text{kg}$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{2}\,\text{kg}$.
 **Answer:** $10^{2}\,\text{kg}$.
 **Reasonableness:** With other assumptions ($V = 100\ldots250\,\textsf{l}$) the mass is $100\ldots250\,\text{kg}$, always the same order of magnitude. The result is sensible: a litre of water weighs about a kilogram and a tub takes about a hundred litres or more, so the mass is hundreds of kilograms, the mass of several adults.

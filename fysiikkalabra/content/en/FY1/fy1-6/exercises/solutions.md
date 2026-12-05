@@ -250,6 +250,6 @@ The result is the same as the speed of the heavier ball given in the task, $19.6
 **Conversion.** None needed: $g$ is in $\text{m/s}^2$ and $t$ in $\text{s}$, so $v$ comes out in $\text{m/s}$.
 **Formula in symbols.** $v = g\,t$.
 **Estimate in your head.** $g \approx 10\,\text{m/s}^2$ and $t = 2\,\text{s}$ give $v \approx 20\,\text{m/s} = 2\cdot10^{1}\,\text{m/s}$.
-**More exact calculation.** $v = 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s} = 19.62\,\text{m/s} = 1.96\cdot10^{1}\,\text{m/s}$. The factor 1.96 is below 3, so the order of magnitude is $10^{1}\,\text{m/s}$.
+**More exact calculation.** $v = 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s}$, that is $v = 19.62\,\text{m/s}$, so $1.96\cdot10^{1}\,\text{m/s}$. The factor 1.96 is below 3, so the order of magnitude is $10^{1}\,\text{m/s}$.
 **Answer:** $10^{1}\,\text{m/s}$.
 **Reasonableness:** With other assumptions ($t = 1.95\ldots2.05\,\text{s}$, $g = 9.81\ldots10\,\text{m/s}^2$) the speed is $19.1\ldots20.5\,\text{m/s}$, always the same order of magnitude. The result is sensible: $19.6\,\text{m/s}$ is about $71\,\text{km/h}$, and a drop of about two seconds (about $20\,\text{m}$) is common from a bridge.

@@ -148,7 +148,7 @@
         },
         {
           "text": "$10^{1}\\,\\text{m/s}$",
-          "feedback": "Oikein: $v = g\\,t \\approx 10\\,\\text{m/s}^2 \\cdot 2\\,\\text{s} = 20\\,\\text{m/s}$. Tarkemmin nopeus on $19{,}6\\,\\text{m/s}$, eli noin $70\\,\\text{km/h}$.",
+          "feedback": "Oikein: $v = g\\,t \\approx 20\\,\\text{m/s}$. Tarkemmin nopeus on $19{,}6\\,\\text{m/s}$, eli noin $70\\,\\text{km/h}$.",
           "correct": true
         },
         {

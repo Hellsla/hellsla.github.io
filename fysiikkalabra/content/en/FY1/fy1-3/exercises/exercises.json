@@ -129,7 +129,7 @@
         },
         {
           "text": "$10^{2}\\,\\text{kg}$",
-          "feedback": "Correct: a full tub holds about $150\\,\\textsf{l} = 0.150\\,\\text{m}^3$, so $m = \\rho V \\approx 1000\\,\\text{kg/m}^3 \\cdot 0.15\\,\\text{m}^3 = 150\\,\\text{kg}$, which is hundreds of kilograms.",
+          "feedback": "Correct: a full tub holds about $150\\,\\textsf{l} = 0.150\\,\\text{m}^3$, so $m = \\rho V \\approx 150\\,\\text{kg}$, which is hundreds of kilograms.",
           "correct": true
         },
         {

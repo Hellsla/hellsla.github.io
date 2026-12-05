@@ -242,6 +242,6 @@ We also check the quantity on the vertical axis: in graph B it is the speed $v$.
 **Conversion.** $1\,\text{h} = 3600\,\text{s}$, so $36\,\text{h} = 36 \cdot 3600\,\text{s}$.
 **Formula in symbols.** $s = vt$, so $t = \dfrac{s}{v}$.
 **Estimate in the head.** $t \approx 180\,\text{km} : 5\,\text{km/h} = 36\,\text{h}$ and $36 \cdot 3600\,\text{s} \approx 1 \cdot 10^{5}\,\text{s}$, so about $10^{5}\,\text{s}$.
-**More exact calculation.** $t = \dfrac{180\,\text{km}}{5\,\text{km/h}} = 36\,\text{h} = 36 \cdot 3600\,\text{s} = 129\,600\,\text{s} = 1.3 \cdot 10^{5}\,\text{s}$. The factor 1.3 is below 3, so the order of magnitude is $10^{5}\,\text{s}$.
+**More exact calculation.** $t = \dfrac{180\,\text{km}}{5\,\text{km/h}} = 36\,\text{h}$, that is $36 \cdot 3600\,\text{s} = 129\,600\,\text{s}$, that is $1.3\cdot10^{5}\,\text{s}$. The factor 1.3 is below 3, so the order of magnitude is $10^{5}\,\text{s}$.
 **Answer:** $10^{5}\,\text{s}$; reasoning $t = s/v$ and hours to seconds with the factor $3600$.
 **Reasonableness:** With other assumptions ($v = 4\ldots6\,\text{km/h}$) the time is $108\,000\ldots162\,000\,\text{s}$, always the same order of magnitude $10^{5}\,\text{s}$. The result is sensible: $36\,\text{h}$ is a day and a half, which fits walking hundreds of kilometres without breaks or sleep.

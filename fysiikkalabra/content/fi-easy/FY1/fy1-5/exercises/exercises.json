@@ -267,11 +267,11 @@
         },
         {
           "text": "$10^{4}\\,\\text{s}$",
-          "feedback": "Tämä vaatisi vauhdin noin $50\\,\\text{km/h}$, sillä $180\\,\\text{km} : 50\\,\\text{km/h} = 3{,}6\\,\\text{h} \\approx 1{,}3 \\cdot 10^{4}\\,\\text{s}$. Se on auton vauhti, ei kävelyn."
+          "feedback": "Tämä vaatisi vauhdin noin $50\\,\\text{km/h}$, sillä $180\\,\\text{km} : 50\\,\\text{km/h} = 3{,}6\\,\\text{h}$, eli noin $1{,}3 \\cdot 10^{4}\\,\\text{s}$. Se on auton vauhti, ei kävelyn."
         },
         {
           "text": "$10^{5}\\,\\text{s}$",
-          "feedback": "Oikein: tavallinen kävelyvauhti on noin $5\\,\\text{km/h}$, joten $t = s/v = 180\\,\\text{km} : 5\\,\\text{km/h} = 36\\,\\text{h}$. Kun $1\\,\\text{h} = 3600\\,\\text{s}$, aika on noin $1{,}3 \\cdot 10^{5}\\,\\text{s}$.",
+          "feedback": "Oikein: tavallinen kävelyvauhti on noin $5\\,\\text{km/h}$, joten $t = s/v$, eli $180\\,\\text{km} : 5\\,\\text{km/h} = 36\\,\\text{h}$. Kun $1\\,\\text{h} = 3600\\,\\text{s}$, aika on noin $1{,}3 \\cdot 10^{5}\\,\\text{s}$.",
           "correct": true
         },
         {

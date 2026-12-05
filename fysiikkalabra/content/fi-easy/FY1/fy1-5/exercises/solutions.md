@@ -230,6 +230,6 @@ Kuvaajassa A suora nousee. Silloin paikka kasvaisi ja kävelijä menisi poispäi
 **Muunnos.** $1\,\text{h} = 3600\,\text{s}$, joten $36\,\text{h} = 36 \cdot 3600\,\text{s}$.
 **Kaava symbolein.** $s = vt$, josta $t = \dfrac{s}{v}$.
 **Arvio päässä.** $t \approx 180\,\text{km} : 5\,\text{km/h} = 36\,\text{h}$ ja $36 \cdot 3600\,\text{s} \approx 1 \cdot 10^{5}\,\text{s}$, siis noin $10^{5}\,\text{s}$.
-**Tarkempi lasku.** $t = \dfrac{180\,\text{km}}{5\,\text{km/h}} = 36\,\text{h} = 36 \cdot 3600\,\text{s} = 129\,600\,\text{s} = 1{,}3 \cdot 10^{5}\,\text{s}$. Kerroin 1,3 on alle 3, joten suuruusluokka on $10^{5}\,\text{s}$.
+**Tarkempi lasku.** $t = \dfrac{180\,\text{km}}{5\,\text{km/h}} = 36\,\text{h}$, eli $36 \cdot 3600\,\text{s} = 129\,600\,\text{s}$, eli $1{,}3\cdot10^{5}\,\text{s}$. Kerroin 1,3 on alle 3, joten suuruusluokka on $10^{5}\,\text{s}$.
 **Vastaus:** $10^{5}\,\text{s}$; perustelu $t = s/v$ ja tunnit sekunneiksi kertoimella $3600$.
 **Järkevyys:** Muilla oletuksilla ($v = 4\ldots6\,\text{km/h}$) aika on $108\,000\ldots162\,000\,\text{s}$. Suuruusluokka on aina sama, $10^{5}\,\text{s}$. Tulos on järkevä: $36\,\text{h}$ on puolitoista vuorokautta. Se sopii pitkään kävelyyn ilman taukoja ja untakin.

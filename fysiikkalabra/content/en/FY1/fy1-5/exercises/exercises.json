@@ -267,11 +267,11 @@
         },
         {
           "text": "$10^{4}\\,\\text{s}$",
-          "feedback": "This would need a speed of about $50\\,\\text{km/h}$, since $180\\,\\text{km} : 50\\,\\text{km/h} = 3.6\\,\\text{h} \\approx 1.3 \\cdot 10^{4}\\,\\text{s}$. That is the speed of a car, not of walking."
+          "feedback": "This would need a speed of about $50\\,\\text{km/h}$, since $180\\,\\text{km} : 50\\,\\text{km/h} = 3.6\\,\\text{h}$, about $1.3 \\cdot 10^{4}\\,\\text{s}$. That is the speed of a car, not of walking."
         },
         {
           "text": "$10^{5}\\,\\text{s}$",
-          "feedback": "Correct: everyday walking speed is about $5\\,\\text{km/h}$, so $t = s/v = 180\\,\\text{km} : 5\\,\\text{km/h} = 36\\,\\text{h}$. With $1\\,\\text{h} = 3600\\,\\text{s}$ the time is about $1.3 \\cdot 10^{5}\\,\\text{s}$.",
+          "feedback": "Correct: everyday walking speed is about $5\\,\\text{km/h}$, so $t = s/v$, that is $180\\,\\text{km} : 5\\,\\text{km/h} = 36\\,\\text{h}$. With $1\\,\\text{h} = 3600\\,\\text{s}$ the time is about $1.3 \\cdot 10^{5}\\,\\text{s}$.",
           "correct": true
         },
         {
