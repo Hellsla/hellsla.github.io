@@ -990,3 +990,56 @@ Koordinaattori kertoi, että #1095:n CI:n layout-tarkistus kaatuu fy9-kokeellisu
 
 Opettajan vastaus sanatarkasti: "A: kuudes visuaalinen delta, jaetaan ketjut riveihin (Suositus)".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 263, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 13.xx (Suomen aikaa), koordinaattorin chat (PR 2b ja 2c kuvat, #1112; sticky-palkin korjaus)
+
+Koordinaattori näytti PR:n #1112 ennen/jälkeen-kuvat: ensin PR 2b:n Pohjatiedot-rivi (suljettu oletuksena, oikea reuna samassa linjassa "Tällä tunnilla opit" -kortin kanssa; sivu fy5-6, 1280, 768 ja 360 px), sitten suljetut piilotuslaatikot (Pohjatiedot, Yleinen virhekäsitys, Tiivistelmä, Valinnainen, Taso 1–3; sama vaaleanvihreä täyte kuin Lisää ennusteita -laatikossa, ohut yhtenäinen reunaviiva, katkoviiva pois, avattuna valkoinen pohja) ja koekortin siivous (Koe 1: sama beige parametrilaatikolle ja taulukolle, kevyempi tyhjä taulukko, ilmoituslaatikossa 2 px vihreä viiva ja pienempi koko, Alkutila täytetty vihreä ja muut painikkeet ääriviivalla, pois käytöstä oleva Kirjaa ääriviiva ja harmaa teksti). Kuvat: `docs/audits/2026-12-05-esitietokartta-pr2b/`. Opettajan vastaukset sanatarkasti: PR 2b:n kuviin "hyväksyn"; Taso 1–3 -laatikoista "* 1. Pidetään vihreinä, kuten muutkin laatikot (suositus)."; piilotuslaatikoiden ja koekortin kuviin "hyväksyn kuvat".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 264 | #1112 | PR 2b, Pohjatiedot-rivi | Pohjatiedot suljettuna oletuksena kaikilla leveyksillä; rivin oikea reuna on 1280 px:stä ylöspäin sama kuin "Tällä tunnilla opit" -kortin (1064 px); 768 ja 360 px ennallaan; kuvat fy5-6 ja fy4-5. Ei uutta tekstiä. |
+| 265 | #1112 | Taso 1–3 -laatikot | Tehtävien Taso 1–3 -laatikot saavat saman vaaleanvihreän suljetun tyylin kuin muut suljetut piilotuslaatikot (valinta 1, suositus). |
+| 266 | #1112 | PR 2c, piilotuslaatikot ja koekortti | Suljettujen piilotuslaatikoiden uusi tyyli (täyte kuten Lisää ennusteita -laatikossa, ohut yhtenäinen reuna, ei katkoviivaa, avattuna valkoinen pohja, Valinnainen-kapseli säilyy) ja koekortin siivous (yksi beige, kevyt tyhjä taulukko, ilmoituslaatikon 2 px vihreä viiva ja pienempi koko, painikkeet kahteen tyyliin, pois käytöstä oleva Kirjaa ääriviiva ja harmaa teksti `#767676`). Ei uusia värejä eikä uutta tekstiä. Head 1d35c8b417b85ab281df049d6ae97f0500d1ef38; jos kuvat muuttuvat uudella commitilla, uudet kuvat näytetään ennen yhdistämistä. |
+
+Lisäksi opettajan valinta sticky-palkin korjauksesta (selvitys PR #1114): "tee 3 eli molemmat yhdessä korjaukset" eli CSS ja `lesson.js` yhdessä sekä uusi selaintesti (palkki peittäväksi ja varjo, edistymisviiva pois tai siirretty, päivitys klikkauksen jälkeen, Tehtävät-vaihe merkitään oikein sivunäkymässä, valmis-merkki vasta kun vaiheen loppu on luettu). Ei ruksia pilleriin eikä muuta uutta elementtiä; kuvahyväksyntä tulee ennen yhdistämistä.
+
+Opettajan vastaukset sanatarkasti: "hyväksyn"; "* 1. Pidetään vihreinä, kuten muutkin laatikot (suositus)."; "hyväksyn kuvat"; "tee 3 eli molemmat yhdessä korjaukset".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 264–266, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 13.xx (Suomen aikaa), koordinaattorin chat (sticky-palkki, kuvakehys, YO-hakemisto, kuvitus, Fable-tekijät)
+
+Koordinaattori näytti sticky-palkin korjauksen (#1115) kuvat ja kuvakehyksen poiston (#1119) kuvat. Opettajan vastaukset sanatarkasti: sticky-palkin kuviin "hyväksyn kuvat" (koordinaattorin chat) ja "hyväksyn" (tekijäsessio; tekijä kertoi opettajan vahvistaneen, että se koskee sekä #1115:tä että #1119:ää); kuvakehyksen laajennuksesta (animoidut kuvat ja rasterikuvat: kuvaan piirretty reuna piilotettu rajauksella, kuvan oma kermasävy sovitettu sivun taustaan värisuodattimella; jäännösvarjo fy3-3:ssa korjataan myöhemmin `/figure-fixes`-työllä) valittiin vaihtoehto "1" (hyväksyn kuvat ja suodattimen). Lisäksi opettajan toimeksiannot sanatarkasti: "haluan siis yo-hakemistot kaikkiin kursseihin ja koko hakemiston fy9"; pystykaavioista (lämpöopin kaavio "mistä tunnistan lain?") kysymykseen, tehdäänkö selvitys ja yksi esimerkki sarakkeina: "tee A kuvituksen osalta"; kaavion kehyksistä: "näissä on ihan turhaan monia kehyksiä"; ja tekijöistä: "lisää kaksi fable tekijää (fablen käyttörajaa niin paljon jäljellä) tai vaihda jotkin tekijät fableen."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 267 | #1115 | sticky-edistymispalkin korjaus | Kuvat (1690, 1280, 768, 390; sivunäkymä auki ja kiinni): palkki peittäväksi ja kevyt varjo, 3 px edistymisviiva pois sivunäkymän pillistä, Tehtävät-vaihe (6/7) merkitään oikein sivunäkymässä, päivitys klikkauksen jälkeen, valmis-merkki vasta kun vaiheen loppu on ohittanut 35 %:n linjan; uusi selaintesti. Ei ruksia pilleriin eikä uutta elementtiä. Kuvat `docs/audits/2026-12-05-sticky-palkki-korjaus/`, head 6d1ea18e (myöhemmät headit saman sisällön mukaan). |
+| 268 | #1119 | kuvakehys pois | Kaikkien piirrettyjen kuvien (SVG) reunaviiva, pyöristys ja reunus pois ja tausta läpinäkyvä (sivun `--bg`), etikettien taustat `--bg`; animoidut kuvat ja rasterikuvat (webp): kuvaan piirretty reuna piilotettu rajauksella (1,02-suurennus, `overflow: hidden`) ja kuvan oma kermasävy sovitettu sivun taustaan värisuodattimella (Safari ei ehkä tue, jolloin kuva säilyttää oman kermansa); valokuvat ja hero-banneri ennallaan; jäännösvarjo (esim. fy3-3) korjataan myöhemmin `/figure-fixes`-työllä. Kuvat `docs/audits/2026-12-05-kuvakehys/`, head f3b970bc; jos kuvat muuttuvat myöhemmin, uudet kuvat näytetään. |
+| 269 | työjono 47 | YO-hakemistot kaikkiin kursseihin ja FY9:n koko hakemisto | Työjonon kohta 47 laajenee: hakemisto FY1–FY8 (jokaisen luvun loppuun lyhyt lista saman aiheen vanhoista YO-tehtävistä: viite, aihe omin sanoin, linkki YTL:n sivulle; ei YTL:n tehtävien eikä pisteytysohjeiden kopiointia) ja FY9:ään koko hakemisto. Suunnitelma ja päätökset: B 272. |
+| 270 | – | kuvitus: pystykaaviot sarakkeisiin | Vaihtoehto A: selvitys kaikista pystysuuntaisista kaavioista (päätöspuut, jäsennyskaaviot) ja yksi esimerkki lämpöopin kaaviosta kahdessa sarakkeessa leveillä näytöillä ja yhdessä puhelimella. Selvitykseen lisätään sisäkkäisten kehysten vähentäminen ("näissä on ihan turhaan monia kehyksiä"). Toteutus vasta erillisestä hyväksynnästä; ei muutosta sivustoon tässä vaiheessa. |
+| 271 | – | Fable-tekijät | Opettajan lupa käyttää Fable-malleja tekijöinä (root CLAUDE.md "Opus or Fable orchestration only on the teacher's word"): kaksi uutta tekijää Fable-mallilla (`claude-fable-5-2`) ylittää viiden tekijän rajan (työntekijöitä tilapäisesti seitsemän; yhdistämiset edelleen yksi kerrallaan), ja jotkin muut tekijät voidaan vaihtaa Fableen. Mallin vaihto koskee uusia sessioita, ei käynnissä olevia. |
+
+Opettajan vastaukset sanatarkasti: "hyväksyn kuvat"; "hyväksyn"; "1"; "haluan siis yo-hakemistot kaikkiin kursseihin ja koko hakemiston fy9"; "tee A kuvituksen osalta"; "näissä on ihan turhaan monia kehyksiä"; "lisää kaksi fable tekijää (fablen käyttörajaa niin paljon jäljellä) tai vaihda jotkin tekijät fableen."
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 267–271, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 13.xx (Suomen aikaa), koordinaattorin chat (YO-hakemisto kaikkiin kursseihin, päätökset 1–7)
+
+Fable-suunnittelija esitti seitsemän päätöstä (suositus a joka kohdassa): (1) julkaisuun riittää kone + riippumaton toinen lukija + opettajalle vain erimielisyydet ja 10 %:n otos per kurssi; (2) FY9:n koko hakemistossa kaikki 170 tehtävää heti koneen tarkistamalla viitteellä, aihe/kurssi/luku kun tarkistettu; (3) Osa I:n monivalinnat viimeisenä vaiheena Osa II:n jälkeen; (4) kurssien järjestys kahdessa aallossa (FY5, FY4, FY8, FY7 + FY6:n toinen lukija; sitten FY3, FY2, FY1); (5) lukujen YO-lista kaikilla kolmella kielellä, aiherivi suomeksi; (6) FY9:n hakemisto omana sivunaan "YO-tehtävien hakemisto"; (7) piirakka vasta, kun kaikkien 170 Osa II -tehtävän pääkurssi on tarkistettu, uusi kuva ja lause tuodaan hyväksyttäväksi PR:ssä ja "Alustava luokittelu" -merkintä poistuu vasta opettajan sanalla. Opettajan vastaus sanatarkasti: "ok kaikki".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 272 | työjono 47 | YO-hakemisto, päätökset 1–7 | Kaikki seitsemän suositusta (a) edellä kuvatuin sisällöin. Uudet käyttöliittymätekstit (FY9:n hakemistosivu, lukujen listan otsikot) tuodaan taulukkona hyväksyttäviksi ennen sivustoon lisäämistä; mitään ei lisätä sivustoon ilman erillistä hyväksyntää. |
+
+Opettajan vastaus sanatarkasti: "ok kaikki".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 272, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 14.xx (Suomen aikaa), koordinaattorin chat (YO-hakemisto kysymys 8, kuvitus: pystykaaviot)
+
+Koordinaattori esitti kaksi päätöstä. (1) YO-hakemiston kysymys 8: kuudesta vanhimmasta kokeesta (syksy 2018 – kevät 2021, 60 tehtävää) YTL:llä on julkisena vain hyvän vastauksen piirteiden PDF; vaihtoehdot a (lukujen listoihin vain kokeet syksystä 2021 alkaen), b (kaikki 17 koetta lukujen listoihin, vanhoilla merkintä "vain hyvän vastauksen piirteet (PDF)") ja c (vanhimmat pois). (2) Kuvituksen pystykaaviot (FY9-kertausjaksojen tunnistuskaavio `kartta`, selvitys PR #1122): valinnat 1 (leveä näyttö: a kaksi saraketta), 2 (tabletti 768–1023 px: a yksi sarake), 3 (kehykset: a yksi kerros, valkoinen kortti ja 1 px reuna) ja 4 (kysymyslaatikko: a Lisää ennusteita -tyyli). Opettajan vastaukset sanatarkasti: "luku 2 ja 2b kaikki 17 koetta" ja "kuvitus 1a, 2a,3a ja 4a".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 273 | #1120 | YO-hakemisto, kysymys 8 | Vaihtoehto b: kaikki 17 koetta myös lukujen listoissa; kuudella vanhimmalla kokeella (syksy 2018 – kevät 2021) merkintä "vain hyvän vastauksen piirteet (PDF)" (uusi teksti, sanamuoto tuodaan hyväksyttäväksi PR:ssä ennen sivustoon lisäämistä). Opettajan antamat Yle Abitreenit -tulosteet (seitsemän PDF:ää) ovat vain koordinaattorin työtiedostoja eivätkä mene gitiin; niistä tehdyt rivit ovat omin sanoin kirjoitettuja eivätkä sisällä tehtävänantoja tai lukuarvoja. |
+| 274 | #1122 | pystykaaviot sarakkeisiin, päätökset 1–4 | (1) Leveällä näytöllä (≥ 1024 px) kaksi saraketta; (2) tabletilla (768–1023 px) yksi sarake; (3) kehyksistä jää yksi kerros: valkoinen kortti (`--surface`) ja 1 px `--line`; pois piirroslaatikon reuna ja tausta, erotinviiva, runkoviiva ja yläviiva; (4) kysymyslaatikko Lisää ennusteita -tyylillä. Tulosteen asettelu: yksi sarake. Toteutus kahtena PR:nä (PR 1 jaettu funktio, CSS, tarkistukset ja pilotti fy9-lampo; PR 2–3 loput jaksot) ja uudet kuvat hyväksytään ennen yhdistämistä; #1119 yhdistetään ennen PR 1:tä. |
+
+Opettajan vastaukset sanatarkasti: "luku 2 ja 2b kaikki 17 koetta"; "kuvitus 1a, 2a,3a ja 4a".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 273–274, docs/hyvaksynnat.md`.
