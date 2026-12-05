@@ -329,6 +329,10 @@ Varattu: claude/48-esitietokartta-pr2b (PR 2b, jaettu, yksin: `site.css`/`inquir
 - **Mittausdatan vienti: pieni painike, joka lataa tiedoston, joka aukeaa suoraan Graphical Analysis Pro -ohjelmassa** (opettaja 2026-12-05: tiedoston lataus kuuluu mukaan, päämäärä on että tiedosto aukeaa ohjelmassa); tiedostomuoto ja puhelimella tallennus tutkitaan vaiheessa 2.
 - **Päätetty (B 247–251, opettaja 2026-12-05 "Ok kaikki")**: (50) itsearviointi rastein: rasti per kohta, 17 jaettua avainta ja arviointiverbikohdat uusiksi, vaiheen 2 suunnitelma ensin; (51) suuruusluokkatehtävät tyypillä 5, taso 1–2, yksi per luku, pilotti FY1, vaiheen 2 suunnitelma ensin; (52) mittausdatan vienti Graphical Analysis Prolle, sisäänrakennettu hajonta (oppilas ei valitse; B 255), pilotti FY3/FY4:n tyypin C -simulaatio, vaiheen 2 suunnitelma ensin; (53) simulaatiot: fy3-8 napit Tauko/Jatka, fy6-12 ja fy6-14 seliterivi pois, tyyppi D kurssi kerrallaan; (54) päätöslistasivu; (55) itsearvion väittämät teoiksi (#943) odottaa opettajan lukemista.
 
+## 52. Piirrettyjen kuvien kehys pois (opettaja 2026-12-05 tekijäsessiossa: "miksi tuo kehys tuossa ympärillä? poista"; laajuus: kaikki piirretyt kuvat)
+Jaettu, yksin (`templates/site.css` rivit 175–177: `article svg` -kehys: reunaviiva, pyöristys, reunus). Kuvat ennen/jälkeen ja pysäytys opettajan kuvahyväksyntään (B-rivi mainiin ennen yhdistämistä).
+52.1 **Varattu: claude/kuvakehys-pois** (tekijä, 2026-12-05; luonnos-PR).
+
 ## 50. Itsearviointi rastein (opettaja 2026-12-05, B 247; suunnitelma `docs/audits/2026-12-05-itsearviointi-rastein-suunnitelma.md`)
 Pisteytysohjeen kohdat rastitetaan: yksi valintaruutu per kohta (kaikki tai ei mitään), ohje avautuu vasta kun opiskelija on tehnyt ratkaisunsa
 (editori tai paperi, luottamusehto *Olen tehnyt ratkaisun*, B 247 (4)); pisteiden summa ja jako eivät muutu. Kohta on havaittava teko ("piirsin voimakuvion, jossa on
@@ -343,6 +347,12 @@ kolme voimaa"), ei arvio. Päätökset ja tekstit hyväksyttävä B:llä ennen P
 ## 51. Sticky-edistymispalkin (`nav.toc`) korjaus (opettaja 2026-12-05 koordinaattorin chatissa: vaihtoehto 3; selvitys `docs/audits/2026-12-05-sticky-palkki-selvitys.md`, PR #1114)
 Jaettu, yksin (`templates/site.css`, `templates/lesson.js`, uusi selaintesti `scripts/test_stagebar.py`, CI). Palkki peittäväksi (opaque tausta, varjo), 3 px edistymisviiva pois sivunäkymän pillistä, `update()` pinin jälkeen, Tehtävät-vaihe paneelin mukaan sivunäkymässä, valmis-merkki vasta kun vaiheen loppu on ohittanut 35 %:n linjan. Ei ruksia pilleriin eikä uutta käyttöliittymäelementtiä. Kuvat ennen/jälkeen (1690×940, 1280, 768, 390) ja pysäytys opettajan kuvahyväksyntään (B-rivi mainiin ennen yhdistämistä). Yhdistetään vasta, kun #1112 (esitietokartta 2b/2c, `site.css`) on yhdistetty; sitten main tähän haaraan.
 51.1 **Varattu: claude/sticky-palkki-korjaus** (tekijä, 2026-12-05; luonnos-PR #1115). Tehty haarassa: CSS, `lesson.js`, `scripts/test_stagebar.py` (CI), kuvat `docs/audits/2026-12-05-sticky-palkki-korjaus/`; odottaa opettajan kuvahyväksyntää (B-rivi mainiin) ja #1112:n yhdistämistä (sitten main haaraan).
+
+## 52. Mittausdatan vienti Graphical Analysis Prolle, pilotti fy3-4 (opettaja 2026-12-05, B 245, B 249 kohdat 9–12, B 255; suunnitelma `docs/audits/2026-12-05-mittausdatan-vienti-suunnitelma.md`)
+52.0 **Varattu: claude/52-0-ga-muotokoe** Muotokoe (ei sivukoodia): esimerkki-CSV:t fy3-4:n Kuolleenmeren veden tiheys -kokeesta ja koeohje opettajalle `docs/audits/2026-12-05-mittausdata-muotokoe/`; opettaja kokeilee oikealla Graphical Analysis Prolla ja kertoo tuloksen. Poistetaan, kun tulos on kirjattu.
+52.1 Jaettu, yksin, 52.0:n jälkeen: vienti (`inquiry.js` osa 3c, `inquiry.py` `export`-avain, `.exp-export`, ei uusia tekstejä: U1 = olemassa oleva `exp_csv`, ikoni A (nuoli alas lokeroon), U4/U5 tiedostonimen tunnisteita; opettaja 2026-12-05, `test_export_noise.py`).
+52.2 FY3: fy3-4 `exp-3` mallivastauksineen, kolme kieltä, kaikki katselmoinnit.
+52.3 Arviointi pilotin jälkeen: puhelinreitti, lisäkokeet.
 
 ## 57. Suuruusluokkatehtävät, pilotti FY1 (opettaja 2026-12-05, B 248–259; suunnitelma `docs/audits/2026-12-05-suuruusluokkatehtavat-suunnitelma.md`)
 Nykyinen tyyppi 5 (`choices`, tasolla 2 `reasons`), ei uutta koodia, ei ydintehtäviä (B 254), ei näkyvää tunnistetta (B 259). R1/R2 vartioidaan `answers.py`:n `assert`eina. PR-jako suunnitelman osassa 8: ei jaettuja tiedostoja, kaikki PR:t ovat sisältöä.
