@@ -877,3 +877,91 @@ Koordinaattori esitti päätöslistassa kohdan 4: #1103:n (esitietokartta PR 2, 
 
 Opettajan vastaus sanatarkasti: "4 A".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 242, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 07.xx (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori listasi chatissa viisi uutta ehdotusta arvioineen ja kysyi kolmea ratkaisevaa asiaa (MAFY vai MAOL; tiedostolataus vai leikepöytä; koulun tekoälylinja). Opettajan vastaus sanatarkasti: "2? Haluan käyttää vain mafy, eikö nämä ole silloin jo tehty. 3 haluan nykyinen tyyppi 5. 4 ok mutta nappi pitää olla pieni ja sellainen että se aukeaa suoraan Graphical Analysis Pro. Jätä 5 muistiin, onko muita muistissa?"
+
+| # | kohde | mitä hyväksytään |
+|---|---|---|
+| 243 | Taulukkokirjatehtävät | Käytetään vain MAFY-taulukoita (ei MAOL:ia). Olemassa olevat 57 `lookup`-tehtävää ja `docs/mafy-arvot.tsv` kattavat idean pääosin; uutta hanketta ei aloiteta. |
+| 244 | Suuruusluokkatehtävät | Käytetään nykyistä tyyppiä 5 (`exercise-types.md`), ei uutta tarkistuskoodia. |
+| 245 | Mittausdatan vienti | Vientipainike on pieni. Se lataa tiedoston, ja tiedoston muoto on sellainen, että se aukeaa suoraan Graphical Analysis Pro -ohjelmassa (tiedoston lataus kuuluu mukaan; opettajan tarkennus 2026-12-05: "Tarkoitin tässä sitä, että tiedosto aukeaa Graphical Analysis. Aluksi toki pitää ladata"). Toteutettavuus ja tiedostomuoto tutkitaan ennen suunnitelmaa. |
+| 246 | Tekoälytutorin kehote | Jätetään muistiin (työjono 49), ei aloiteta. |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 243–246, docs/hyvaksynnat.md`.
+
+Tarkennus (opettaja 2026-12-05 klo 07.xx, sanatarkasti): "Mittausdatan vienti (4): pieni painike, joka avaa datan suoraan Graphical Analysis Prossa. ... Tarkoitin tässä sitö, ettm tiedosto aukeaa graphical Analysis. Aluksi toki pitää ladata". Tulkinta: tiedoston lataus on sallittu (korvaa B 245:n alkuperäisen rajauksen, ettei tiedostolatausta ole); päämäärä on, että ladattu tiedosto aukeaa Graphical Analysis Prossa.
+
+### B 2026-12-05 klo 07.xx (Suomen aikaa), koordinaattorin chat (päätökset 1–17)
+
+Koordinaattori esitti chatissa lyhyen vastauslistan (kohdat 1–17, kullakin suositus ensimmäisenä vaihtoehtona) ja kirjoitti: "Vastaa lyhyesti, esimerkiksi 'ok kaikki' (= kaikki suositukset)". Opettajan vastaus sanatarkasti: "Ok kaikki".
+
+| # | kohde | mitä hyväksytään (suositus) |
+|---|---|---|
+| 247 | Itsearviointi rastein (1–4) | (1) rasti per kohta, kaikki tai ei mitään; (2) uudelleenkirjoitetaan 17 jaettua avainta ja vapaan tekstin kohdat, joissa on arviointiverbi (noin 120–300 kohtaa); (3) jaettujen avainten kertakorjaus ja kaikkien kurssien katselmointien vanheneminen hyväksytään; (4) paperivastauksessa riittää luottamukseen perustuva ehto ("Olen tehnyt ratkaisun") ennen ohjeen avautumista. Pisteiden summa ja jako eivät muutu. |
+| 248 | Suuruusluokkatehtävät (5–8) | Nykyinen tyyppi 5; (5) tasot 1 ja 2; (6) yksi tehtävä per luku, pilotti FY1; (7) oletusten lähde MAFY ja perusteltu arkikokemus; (8) ensin arvio, sitten lasku (ennuste). |
+| 249 | Mittausdatan vienti (9–12) | (9) Graphical Analysis Pro on pääohjelma, puhelin toissijainen; (10) hajonta lisätään valinnaisena ja kerrotaan tiedoston nimessä ("simuloitu"); (11) kokeilu yhdellä tyypin C -simulaatiolla FY3:sta tai FY4:stä; (12) selaimessa toimivaa analyysityökalua ei vielä. |
+| 250 | Simulaatiot (13–15) | (13) fy3-8:n napit "Pysäytä värähtely / Jatka värähtelyä" → "Tauko / Jatka" (en "Pause / Resume", fi-easy samoin yksinkertaisesti); (14) fy6-12:n ja fy6-14:n toistuva seliterivi poistetaan kuten muilla kursseilla; (15) tyypin D korttikorkeus korjataan kurssi kerrallaan luvun seuraavan muutoksen yhteydessä (jo päätetty). |
+| 251 | Muut (16–17) | (16) itsearvion väittämät teoiksi (kohta 36, luonnos #943): opettaja lukee ja hyväksyy myöhemmin; (17) tehdään päätöslistasivu (jaetut korjaukset, sisältöpäätökset ja kuvitus). |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 247–251, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 08.xx (Suomen aikaa), koordinaattorin chat (#1095)
+
+Koordinaattori kertoi chatissa, että #1095:n (44.3 b, fy9-kokeellisuus) neljäs katselmointikierros on tehty (kaikki yhdeksän katselmointia PASS fi, en ja fi-easy), näytti kuvat (piirrosluettelo ja luotettavuustaulukko 390 px:llä) ja pyysi hyväksyntää uusille otsikoille, taulukon sarakeotsikoille ja kuville: otsikot "Taitopolku: tutkimuksesta luotettavaan johtopäätökseen", "Taitopolku: fysikaaliset piirrokset", "Malliesimerkki: veden ominaislämpökapasiteetti", "Malliesimerkki: laatikko vedettävänä"; sarakeotsikot (esim. "Piirros · Mitä siinä pitää näkyä · Yleinen puute · Harjoittele luvussa", "Virhelähde · Laji · Suunta ja suuruus"); uudet kuvat asetelma ja voimakuvio sekä kaksi ratkaisukuvaa. Lista tarkemmin PR #1095:n yksikön tiedostoissa (`content/fi/units/fy9-kokeellisuus/unit.md`, `review/developer.md`).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 252 | #1095 | fy9-kokeellisuus, uudet otsikot, taulukoiden otsikot ja kuvat | Uudet otsikot, taulukoiden sarakeotsikot ja kuvat (asetelma, voimakuvio ja kaksi ratkaisukuvaa) hyväksytään sellaisinaan fi:ssä, en:ssä ja fi-easy:ssä (en ja fi-easy A1:n mukaan). `approve-figures` ajetaan tämän perusteella; neljännen kierroksen jälkeen jääneet pienet viimeistelyt (Yleinen puute -sanamuoto, suorat lainausmerkit, ensimmäisen sarakkeen tavutus, pienet nimiöt) eivät estä. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn kaikki".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 252, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 08.xx (Suomen aikaa), koordinaattorin chat (suunnitelmien #1107 ja #1108 päätökset)
+
+Koordinaattori esitti kysymyslistan: A itsearviointi rastein (PR #1107, kohdat 1–11, suositus ensimmäisenä), B suuruusluokkatehtävät (PR #1108, kohdat 1–11), C mittausdatan vienti (PR #1109, P1–P10). Opettajan vastaus sanatarkasti: "A ok B ei lisätä ydintehtäväksi".
+
+| # | kohde | mitä hyväksytään |
+|---|---|---|
+| 253 | Itsearviointi rastein (#1107), päätökset 1–11 | Kaikki suositukset: (1) rastitekstin muoto ensimmäinen persoona menneessä ("Piirsin ..."); (2) ei uutta kenttää; (3) kahden pisteen kohdat jaetaan kahdeksi yhden pisteen rastiksi (summa ja jako eivät muutu); (4) kaksitilainen rasti, ei-rasti = nolla; (5) ohje ennen mallivastausta laatikossa; (6) kokeen kortit lukkoon; (7) luottamusrasti "Olen tehnyt ratkaisun" Sovella- ja koekorteille, lukon teksti uusi avain `js.locked_paper` (tai muutos suunnitelman mukaan); (8) FY9-yksiköt myöhemmin opettajan sanalla; (9) opettaja lukee FY1-pilotin ja avaimet; (10) rastitarkistuksen virhe vain lipulliselle (`rasti: true`); (11) `Hyväksytään myös` nimeää rastin. Suunnitelman uudet tekstit (kohdat 3.1 ja 3.2) EIVÄT sisälly tähän, vaan ne hyväksytään erikseen. |
+| 254 | Suuruusluokkatehtävät (#1108), päätös 1 | Tehtävää EI merkitä ydintehtäväksi (`core: true` ei lisätä; nykyiset ydinmerkinnät ennallaan). Muita B:n kohtia (2–11) ei ole vielä hyväksytty. |
+
+Opettajan vastaus sanatarkasti: "A ok B ei lisätä ydintehtäväksi".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 253–254, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 08.xx (Suomen aikaa), koordinaattorin chat (mittausdatan vienti, hajonta)
+
+Koordinaattori esitti mittausdatan viennin suunnitelman (#1109), jossa hajonta lisätään valintaruudulla (oletuksena pois; B 249 kohta 10 "valinnaisena"). Opettajan vastaus sanatarkasti: "Opiskelija ei saa tuota hajontaa valita, pitää olla sisään rakennettu".
+
+| # | kohde | mitä hyväksytään |
+|---|---|---|
+| 255 | Mittausdatan vienti, hajonta | Hajonta on sisäänrakennettu: oppilas ei valitse sitä, eikä käyttöliittymässä ole hajonnan valintaruutua. Vietyyn dataan lisätään aina deterministinen (siemenellä kiinnitetty) hajonta, ja data kerrotaan simuloiduksi rehellisesti (esim. tiedoston nimessä "simuloitu" ja tehtävän tekstissä). Korvaa B 249:n kohdan 10 ("valinnaisena") ja suunnitelman P3:n. |
+
+Opettajan vastaus sanatarkasti: "Opiskelija ei saa tuota hajontaa valita, pitää olla sisään rakennettu".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 255, docs/hyvaksynnat.md`.
+
+Tarkennus (opettaja 2026-12-05, sanatarkasti): "Mutta hajonta saa olla pieni". Tulkinta: B 255:n sisäänrakennettu hajonta on pieni (suuruus suunnitelman P4:n mukaan mitoitetaan niin, että sovitus ja virhearvio pysyvät mielekkäinä mutta data ei näytä sotkuiselta).
+
+### B 2026-12-05 klo 08.xx (Suomen aikaa), koordinaattorin chat (itsearvioinnin tekstit ja PR:ien #1100 ja #1105 yhdistäminen)
+
+Koordinaattori esitti itsearvioinnin suunnitelman (#1107) kohtien 3.1 ja 3.2 uudet käyttöliittymätekstit fi-, en- ja fi-easy-kielellä. Opettajan vastaus sanatarkasti: "Hyväksyn tekstit". Myöhemmin koordinaattori kertoi, että PR:t #1100 ja #1105 odottavat jaettujen tiedostojen vuoksi jonossa, ja ehdotti niiden yhdistämistä ilman uutta `main`in päivitystä. Opettajan vastaus sanatarkasti: "Hyväksyn 1105 ja 1100 yhdistäminen".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 256 | #1107 | itsearviointi rastein, tekstit 3.1 ja 3.2 | Suunnitelman kohtien 3.1 ja 3.2 käyttöliittymätekstit (fi, en, fi-easy) hyväksytään sellaisinaan. |
+| 257 | #1100, #1105 | yhdistäminen | PR:t #1100 (vihkojen kannet ja valkoiset kuvataustat) ja #1105 (korjausluettelon tekstit lang/-tiedostoihin) saa yhdistää, kun niiden oma CI on vihreä, myös jos haara on jäljessä `mainista`. Koordinaattori katsoo `mainin` ajon jokaisen yhdistämisen jälkeen; punainen `main` pysäyttää yhdistämisen (juurisääntö 1). |
+
+Opettajan vastaukset sanatarkasti: "Hyväksyn tekstit"; "Hyväksyn 1105 ja 1100 yhdistäminen".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 256–257, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 09.xx (Suomen aikaa), koordinaattorin chat (#1095, viides katselmointikierros)
+
+Koordinaattori kertoi, että #1095:n CI:n layout-tarkistus kaatui fy9-kokeellisuus-sivulla 360 px:llä (kaksi katkennutta kaavaketjua kolmella kielellä), tekijä korjasi ne yhdellä commitilla ja korjaus vaatii visuaalisen katselmoinnin uudelleen (ei siirretä eteenpäin), mikä olisi viides kierros. Opettajan vastaus sanatarkasti: "1 sallitaan viides kierros".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 258 | #1095 | fy9-kokeellisuus, viides katselmointikierros | Yksi viides katselmointikierros, vain visuaalinen delta: kahden uudelleenjaetun kaavaketjun (painoketju G = mg = 196 N ja a/c-prosenttiketju ratkaisussa) 360 px:n kuvat fi:ssä, en:ssä ja fi-easy:ssä. Tiede- ja pedagogiikkakatselmointien PASS pysyy voimassa. Kuudetta kierrosta ei ole sallittu. |
+
+Opettajan vastaus sanatarkasti: "1 sallitaan viides kierros".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 258, docs/hyvaksynnat.md`.
