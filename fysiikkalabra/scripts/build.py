@@ -1700,9 +1700,8 @@ def build_language(lang):
     # Ahjo 1 and Ahjo 2 are shown on the Ahjo page only, not in the front page's planned list (teacher 2026-11-08)
     plan_rows = "".join(planned_row(p) for p in ahjo.front_page_planned(local_courses.planned(lang), ahjo_data))
     home = (local_notes +
-        # beside the heading a small badge: the site is still being built (teacher 2026-11-05, "leima että työn alla")
-        f'<section class="home-intro" aria-labelledby="h-intro"><div class="intro-title"><h1 id="h-intro">{T("site.home_h1")}</h1>'
-        f'<p class="wip-badge" title="{esc(T("site.home_wip_title"))}">{T("site.home_wip")}</p></div>'
+        # the work-in-progress badge beside the heading (teacher 2026-11-05) was removed 2026-12-05 (teacher: "nyt alkaa olemaan jo niin valmista")
+        f'<section class="home-intro" aria-labelledby="h-intro"><div class="intro-title"><h1 id="h-intro">{T("site.home_h1")}</h1></div>'
         f'<p class="lead">{T("site.home_sub")}</p>'
         # from 700 px the school's logo stands here, over the right column, so that both lists start level (teacher
         # 2026-11-04); the list's own heading (the same logo) is then visually hidden, site.css .intro-school
