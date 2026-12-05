@@ -20,7 +20,16 @@ Tiedostot `ruukkilabra-fy3-4-koe3-simuloitu-hajonta.csv` (otsikko `Data Set 1: h
 
 Seuraus: otsikon muotoa `Data Set 1: …` ei käytetä. Erä 1:n tiedostot ovat kansiossa vertailua varten.
 
-## Erä 2: neljä otsikkovarianttia samasta datasta
+## Erä 2: tulos (opettaja 2026-12-05, Graphical Analysis Pro)
+
+Opettaja kokeili tiedoston **a** (otsikko `h (m),p (kPa)`) ja sanoi sanatarkasti: **"a toimii"**: nimi ja yksikkö jäsentyvät.
+Variantteja b, c ja d sekä metarivillistä tiedostoa (erä 1) ei kokeiltu tai tuloksia ei kerrottu; ne jäävät tuntemattomiksi.
+
+**Päätös viennin muodosta:** otsikko `<muuttuja> (<yksikkö>)`, esim. `h (m),p (kPa)`; ei `Data Set 1:` -etuliitettä; **ei metariviä**
+(metarivin toimivuus on tuntematon, joten sitä ei lisätä vientiin, ennen kuin opettaja kertoo sen toimivan, B 261); tiedostonimi `…-simuloitu-hajonta.csv` säilyy.
+Suunnitelman luku 4.1 ja PR 1:n kuvaus on päivitetty tämän mukaan. PR 1:n tekstit U1–U5 ovat taulukkona tiedostossa `tekstit-U1-U5.md` hyväksyttäväksi.
+
+## Erä 2: neljä otsikkovarianttia samasta datasta (kokeiltu: a)
 
 Sama data kuin erässä 1: fy3-4:n Kuolleenmeren veden tiheys -koe, $\rho = 1240\,\text{kg/m}^3$, syvyydet $4$–$20\,\text{m}$, paine kPa, sisäänrakennettu
 simuloitu hajonta (σ = 1,0 kPa, rajaus ±2σ, deterministinen). Odotettu sovitus: kulmakerroin $12{,}165\,\text{kPa/m}$,

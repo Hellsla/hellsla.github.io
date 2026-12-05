@@ -94,18 +94,18 @@ Sisältö käyttää GA Proa jo nyt (esim. fy8-9 ja fy8-6: valinnat **Käyrän s
 
 ## 4. Tiedoston tarkka muoto
 
-### 4.1 Suositeltu muoto V1 (kunnes PR 0 vahvistaa tai kumoaa)
+### 4.1 Muoto (vahvistettu muotokokeessa 2026-12-05: otsikko `h (m),p (kPa)`)
 
-**Muotokokeen tulos 2026-12-05 (PR 0, erä 1; `docs/audits/2026-12-05-mittausdata-muotokoe/`): V1 ei kelpaa sellaisenaan.** Opettajan kokeessa
-(selainversio, suomenkielinen käyttöliittymä) tiedosto aukesi, mutta sarakkeen Nimi-kenttä oli kirjaimellisesti `Data Set 1: p(kPa)` ja Yksiköt-kenttä tyhjä:
-`Data Set 1: Nimi(yksikkö)` ei jäsenny nimeksi ja yksiköksi (luvun 3 kohdan 2 oletus oli väärä tässä versiossa). Alla oleva V1-esimerkki ja säännön 3 `Data Set 1:` -etuliite ovat
-siksi **kumottuja**. Erä 2 testaa otsikot a `h (m),p (kPa)`, b `h,p` + yksikkörivi `m,kPa`, c `Syvyys h (m),Paine p (kPa)` ja d `h,p`; voittaja
-kirjataan tähän ja V2:n tilalle. `#`-metarivin toimivuutta ei ole kerrottu, joten sitä ei lisätä.
+**Muotokokeen tulos 2026-12-05 (PR 0; `docs/audits/2026-12-05-mittausdata-muotokoe/`).** Erä 1: otsikko `Data Set 1: p(kPa)` aukesi, mutta ei jäsentynyt:
+sarakkeen Nimi-kenttä oli kirjaimellisesti `Data Set 1: p(kPa)` ja Yksiköt-kenttä tyhjä (selainversio, suomenkielinen käyttöliittymä); luvun 3 kohdan 2 oletus oli väärä.
+Erä 2: opettaja kokeili Graphical Analysis Prolla tiedoston a, otsikko `h (m),p (kPa)`, ja sanoi: **"a toimii"** (nimi ja yksikkö jäsentyvät).
+Muita variantteja (b `h,p` + yksikkörivi, c `Syvyys h (m),Paine p (kPa)`, d `h,p`) ja `#`-metarivillistä tiedostoa ei kokeiltu tai tuloksia ei kerrottu. **Vientimuoto on siis
+a: otsikko `<muuttuja> (<yksikkö>)`, ei `Data Set 1:` -etuliitettä, ei metariviä.** Metarivin toimivuus on tuntematon: sitä ei lisätä vientiin, ennen kuin opettaja kertoo sen toimivan (B 261).
 Tiedostonimi: `ruukkilabra-fy3-4-koe3-simuloitu-hajonta.csv` (ASCII, ei välilyöntejä; ilman hajontaa `…-simuloitu.csv`).
 Sisältö (todellinen esimerkki, `rho=1240`, `h` = 4, 8, 12, 16, 20 m, hajonta päällä; luvut tuotettu luvun 6 algoritmilla):
 
 ```
-Data Set 1: h(m),Data Set 1: p(kPa)
+h (m),p (kPa)
 4,151.7
 8,196.8
 12,246.6
@@ -116,18 +116,18 @@ Data Set 1: h(m),Data Set 1: p(kPa)
 Säännöt:
 1. **Merkistö** UTF-8 ilman BOM:ia; **rivinvaihto** LF; viimeisen rivin jäljessä rivinvaihto.
 2. **Erotin** pilkku, **desimaalierotin** piste, ei tuhaterotinta, ei lainausmerkkejä (otsikoissa ei pilkkua).
-3. **Otsikko** yksi rivi; sarake `Data Set 1: <nimi>(<yksikkö>)`. Nimi ja yksikkö ovat kielineutraaleja tunnuksia (`h(m)`, `p(kPa)`), joten
+3. **Otsikko** yksi rivi; sarake `<nimi> (<yksikkö>)`: nimi, välilyönti, yksikkö sulkeissa (`h (m)`, `p (kPa)`), ei `Data Set 1:` -etuliitettä. Nimi ja yksikkö ovat kielineutraaleja tunnuksia, joten
    tiedosto on sama kaikilla kielillä. Ei LaTeXia, ei Unicode-ylä-indeksiä: `m/s2`, ei `m/s²`.
 4. **Sarakkeet**: ensimmäinen sarake muuttuja (kokeen `vary`), perässä vain ne mitatut suureet, jotka kokeen `export.columns` nimeää
    (`pOver` jätetään pois fy3-4:ssä: se on johdettu eikä kestä hajontaa johdonmukaisesti).
 5. **Luvut**: sarakkeen `decimals` mukaan (h: 0–1, p: 1), ei tieteellistä merkintää.
-6. **Ei metarivejä** tiedostossa. Rehellisyysmerkintä on nimessä ja sivun tilarivissä; jos PR 0 osoittaa, että GA ohittaa `#`-rivin, lisätään ensimmäiseksi riviksi
-   `# simuloitu data, ruukkilab.fi, mittausvirhe: kyllä` (päätös P1).
+6. **Ei metarivejä** tiedostossa. Rehellisyysmerkintä on nimessä ja sivun tilarivissä. `#`-rivin toimivuutta ei ole kokeiltu; vasta kun opettaja kertoo sen toimivan Graphical Analysis Prolla, lisätään ensimmäiseksi riviksi
+   `# simuloitu data, ruukkilab.fi, mittausvirhe: kyllä` (päätös P1, B 261).
 
-### 4.2 Vaihtoehtoiset muodot, jotka PR 0 testaa
-| Muoto | Muutos V1:een | Milloin |
+### 4.2 Vaihtoehtoiset muodot (varalle; PR 0 ratkaisi V2:n, V3 ja V4 eivät tarvitse koetta)
+| Muoto | Muutos entiseen V1:een (`Data Set 1:` -etuliite) | Milloin |
 |---|---|---|
-| V2 | otsikko `h (m),p (kPa)` ilman `Data Set 1:` | jos GA avaa tiedoston ilman etuliitettä |
+| V2 | otsikko `h (m),p (kPa)` ilman `Data Set 1:` | **valittu** (opettaja 2026-12-05: "a toimii") |
 | V3 | erotin `;`, desimaalierotin `,` | jos suomenkielisen laitteen GA odottaa aluekieltä |
 | V4 | V1 + TSV (`\t`) | jos CSV-avaus ei toimi mutta liittäminen leikepöydältä toimii |
 Muoto on **yksi vakio** (`EXPORT_FORMAT`) skriptissä ja JS:ssä, ja `test_export.py` kattaa jokaisen vaihtoehdon, joten vaihto ei muuta koodia.
@@ -270,12 +270,12 @@ Kaikki PR:t ovat luonnoksia, `Varattu: <haara>` merkitään ensimmäisessä comm
 
 | PR | Sisältö | Tyyppi | Katselmointi / hyväksyntä |
 |---|---|---|---|
-| **0** | **Muotokoe.** Koordinaattori tai opettaja luo GA Prossa (web, iOS, Android, työpöytä) V1–V4-tiedostot (luvun 4.2 taulukko; generoidaan käsin tai pienellä skriptillä), avaa ne ja kirjaa tuloksen `docs/audits/…-ga-pro-muotokoe.md`:hen (A3, ei hyväksyntää): mikä muoto aukeaa, miten desimaalit käyvät, miten puhelin avaa tiedoston. Vaihtoehto: sallitaan istunnon verkossa www.vernier.com, downloads.vernier.com, graphicalanalysis.app ja luku 3 tarkistetaan lähteistä. | ei koodia | – |
-| **1** | **Vienti, jaettu.** `templates/inquiry.js` osa 3c (`window.flExport`, lataus, hajonta), `scripts/inquiry.py` (`export`-validointi, painike), `.exp-export` `site.css`:ssä, `lang/fi, en, fi-easy` (U1–U5), `docs/inquiry.md`, `scripts/export_noise.py` (Python-peili) ja `test_export_noise.py`, `test_inquiry.py` laajennus (painike, tiedoston sisältö, nimi, 360 px). Ei sivua, jolla on `export`, joten ei sivumuutosta eikä katselmointeja. | jaettu, yksin, ensin | uudet tekstit U1–U5: opettajan lupa ennen yhdistämistä |
+| **0** | **Muotokoe (tehty 2026-12-05: otsikko `h (m),p (kPa)` toimii).** Koordinaattori tai opettaja luo GA Prossa (web, iOS, Android, työpöytä) V1–V4-tiedostot (luvun 4.2 taulukko; generoidaan käsin tai pienellä skriptillä), avaa ne ja kirjaa tuloksen `docs/audits/…-ga-pro-muotokoe.md`:hen (A3, ei hyväksyntää): mikä muoto aukeaa, miten desimaalit käyvät, miten puhelin avaa tiedoston. Vaihtoehto: sallitaan istunnon verkossa www.vernier.com, downloads.vernier.com, graphicalanalysis.app ja luku 3 tarkistetaan lähteistä. | ei koodia | – |
+| **1** | **Vienti, jaettu** (otsikon muoto `<muuttuja> (<yksikkö>)`, esim. `h (m),p (kPa)`; ei `Data Set 1:` -etuliitettä eikä metariviä; tiedostonimi `…-simuloitu-hajonta.csv` säilyy). `templates/inquiry.js` osa 3c (`window.flExport`, lataus, hajonta), `scripts/inquiry.py` (`export`-validointi, painike), `.exp-export` `site.css`:ssä, `lang/fi, en, fi-easy` (U1–U5), `docs/inquiry.md`, `scripts/export_noise.py` (Python-peili) ja `test_export_noise.py`, `test_inquiry.py` laajennus (painike, tiedoston sisältö, nimi, 360 px). Ei sivua, jolla on `export`, joten ei sivumuutosta eikä katselmointeja. | jaettu, yksin, ensin | uudet tekstit U1–U5: opettajan lupa ennen yhdistämistä |
 | **2** | **Tehtävä fy3-4:ään.** `exp-3`, `explain`, `answers.py`/`lesson-answers.py` (kultaiset luvut), kolme kieltä, katselmoinnit (science, pedagogy, visual; fi, en, fi-easy), opettajan hyväksyntä tehtävän teksteille. | FY3, yksi kerrallaan kurssin muiden PR:ien kanssa | kaikki 9 katselmointia |
 | **3** | **Arviointi pilotin jälkeen.** Puhelinreitti (Web Share, P6), toisen kokeen lisäys (fy4-4 `exp-1`), `export`-avaimen laajennus, dokumentaatio `docs/decisions/`. | jaettu/sisältö, opettajan päätöksellä | – |
 
-Tarkistukset: `test_inquiry.py` (painike aktivoituu, tiedosto latautuu, sisältö vastaa V1-vakiota, nimi `…-simuloitu-hajonta.csv`, hajonta aina mukana kun `noise` on määritelty ja tarkka vienti kun ei ole), `test_export_noise.py` (kultaiset
+Tarkistukset: `test_inquiry.py` (painike aktivoituu, tiedosto latautuu, sisältö vastaa otsikkovakiota `<muuttuja> (<yksikkö>)`, nimi `…-simuloitu-hajonta.csv`, hajonta aina mukana kun `noise` on määritelty ja tarkka vienti kun ei ole), `test_export_noise.py` (kultaiset
 arvot, kaikki 4 961 pistettä, JS = Python), `check_layout.py` 360/390/768 px (painikerivi), `ci_scope.py`: `templates/inquiry.js` ja `lang/` ovat jaettuja, joten PR 1 ajaa
 kaiken; PR 2:n sivu tulee `content/fi/FY3/fy3-4/` ja `lessons/FY3/fy3-4/` -poluista.
 
