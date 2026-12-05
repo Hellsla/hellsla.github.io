@@ -21,3 +21,16 @@ Huomioita:
 - U4 ja U5 ovat tiedostonimen tunnisteita, eivät sivutekstiä; U5 (sisäänrakennettu hajonta) on aina käytössä, kun kokeella on `noise`-sarake (B 255).
 - `exp_csv` ei nimeä Graphical Analysis Proa (B 260 P5 ei toteudu painikkeen nimessä).
 - Metariviä ei viedä, ennen kuin opettaja kertoo sen toimivan (B 261); siihen ei liity tekstiä.
+
+## Painikkeen ikoni (opettaja 2026-12-05: "ei tarvitse tekstiä vaan joku export sumboli")
+
+Painikkeessa on vain symboli; `aria-label` ja `title` = `exp_csv`. Ikoni on yksi inline-SVG samalla tyylillä kuin Nollaa- ja Kopioi taulukko -painikkeet (24 × 24, viiva 2, `currentColor`, pyöreä kärki, 40 × 40 px painike).
+Vaihtoehdot kuvina kansiossa `ikonit/` (`esikatselu-1280.png`, `esikatselu-360.png`, painike taulukon vieressä nollaa- ja kopioi-painikkeiden rinnalla; SVG-tiedostot `A…`, `B…`, `C…`):
+
+| | Ikoni | Huomio |
+|---|---|---|
+| A | nuoli alas lokeroon (viiva alla) | yksinkertaisin, tavallinen "lataa" |
+| B | nuoli alas avoimeen laatikkoon | tuttu "lataa/tallenna" muissa ohjelmissa |
+| C | nuoli ulos laatikosta | "vie"; muistuttaa ulkoista linkkiä |
+
+Suositus: A tai B (latausta tarkoittavat, ei sekoitu linkkiin). Opettaja valitsee.
