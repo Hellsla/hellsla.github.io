@@ -318,7 +318,7 @@
       "choices": [
         {
           "text": "$10^{-4}\\,\\text{m}$",
-          "feedback": "Tulos syntyy, kun matka lasketaan kilometreinä ($c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$ antaa $9{,}4\\cdot10^{-5}$) ja yksikkö unohtuu: luku $9{,}4\\cdot10^{-5}$ on kilometreinä. Metreinä matka on tuhatkertainen, $9{,}4\\cdot10^{-2}\\,\\text{m}$."
+          "feedback": "Virhe: nopeus lasketaan kilometreinä, $c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$, jolloin $s = \\tfrac{c}{f} = 9{,}4\\cdot10^{-5}\\,\\text{km}$, ja yksikkö jää muuttamatta metreiksi. Metreinä matka on tuhatkertainen, $9{,}4\\cdot10^{-2}\\,\\text{m}$."
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
@@ -338,7 +338,7 @@
       "reasons": [
         {
           "text": "Matka on valon nopeus kertaa taajuus, $s = cf$.",
-          "feedback": "Yksiköt paljastavat virheen: $\\text{m/s}\\cdot\\text{1/s} = \\text{m/s}^2$, ei pituus. Luku olisi $c f = 9{,}6\\cdot10^{17}$."
+          "feedback": "Yksiköt paljastavat virheen: $\\text{m/s}\\cdot\\text{1/s} = \\text{m/s}^2$, ei pituus."
         },
         {
           "text": "Jakson kesto on $\\tfrac{1}{f}$ ja matka $s = \\tfrac{c}{f}$, kun $\\text{GHz}$ on muunnettu hertseiksi.",
@@ -351,7 +351,7 @@
         },
         {
           "text": "Taajuus $3{,}2$ kertoo jaksojen määrän, joten matka on $s = c \\cdot 3{,}2$.",
-          "feedback": "Luku $3{,}2$ ei ole jaksojen määrä sekunnissa: $\\text{GHz}$ on $10^{9}\\,\\text{Hz}$. Tämä antaisi matkan $9{,}6\\cdot10^{8}\\,\\text{m}$, yli kolmanneksen etäisyydestä Kuuhun."
+          "feedback": "Luku $3{,}2$ ei ole jaksojen määrä sekunnissa: $\\text{GHz}$ on $10^{9}\\,\\text{Hz}$. Tulo $c\\cdot3{,}2 = 9{,}6\\cdot10^{8}\\,\\text{m/s}$ on lisäksi nopeus eikä matka. Jos sen lukisi metreinä, matka olisi noin $2{,}5$ kertaa Kuun etäisyys ($3{,}84\\cdot10^{8}\\,\\text{m}$), mahdoton yhdelle jaksolle."
         }
       ]
     }

@@ -129,7 +129,7 @@
     {
       "id": "fy1-6-L1-10",
       "level": 1,
-      "text": "Kivi pudotetaan levosta sillalta, ja se osuu veteen $2{,}0\\,\\text{s}$ myöhemmin. Ilmanvastus jätetään huomiotta. Arvioi ensin päässä, minkä suuruusluokan nopeudella kivi osuu veteen.",
+      "text": "Kukkaruukku putoaa levosta korkean talon parvekkeelta ja osuu pihalaattoihin $2{,}0\\,\\text{s}$ myöhemmin. Ilmanvastus jätetään huomiotta. Arvioi ensin päässä, minkä suuruusluokan nopeudella ruukku osuu laattoihin.",
       "kind": [
         "model",
         "reasoning"

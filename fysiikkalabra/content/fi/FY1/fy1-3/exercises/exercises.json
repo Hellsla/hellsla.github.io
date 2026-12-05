@@ -110,7 +110,7 @@
     {
       "id": "fy1-3-L1-10",
       "level": 1,
-      "text": "Kylpyamme on täynnä vettä, eikä kukaan ole siinä. Arvioi ensin päässä, minkä suuruusluokan massa ammeessa olevalla vedellä on.",
+      "text": "Kylpyamme on täynnä vettä, eikä kukaan ole siinä. Yksi litra vettä painaa noin $1\\,\\text{kg}$. Arvioi ensin päässä, minkä suuruusluokan massa ammeessa olevalla vedellä on.",
       "kind": [
         "model",
         "reasoning"
@@ -121,20 +121,20 @@
       "choices": [
         {
           "text": "$10^{0}\\,\\text{kg}$",
-          "feedback": "Tämä on yhden litran pullollinen vettä: $1\\,\\textsf{l} \\cdot 0{,}998\\,\\text{kg/l} \\approx 1\\,\\text{kg}$. Ammeen tilavuus olisi silloin vain $1\\,\\textsf{l}$, kun täyteen ammeeseen mahtuu yli satakertainen määrä."
+          "feedback": "Virhe: yhden litran pullon massa ($1\\,\\text{kg}$) otetaan koko ammeen massaksi. Amme vie noin $150\\,\\textsf{l}$, joten massa on $150\\,\\textsf{l}\\cdot1\\,\\text{kg/l} = 150\\,\\text{kg}$, ei $1\\,\\text{kg}$."
         },
         {
           "text": "$10^{1}\\,\\text{kg}$",
-          "feedback": "Tämä on noin yksi vesiämpäri ($10\\,\\textsf{l}$). Täysi amme vaatisi tilavuudeksi vain $10\\,\\textsf{l}$, mutta ammeeseen mahtuu noin $15$ ämpärillistä."
+          "feedback": "Virhe: yhden vesiämpärin ($10\\,\\textsf{l}$) massa $10\\,\\text{kg}$ otetaan koko ammeen massaksi. Amme vie noin $15$ ämpärillistä, joten massa on $15\\cdot10\\,\\text{kg} = 150\\,\\text{kg}$, ei $10\\,\\text{kg}$."
         },
         {
           "text": "$10^{2}\\,\\text{kg}$",
-          "feedback": "Oikein: täyteen ammeeseen mahtuu noin $150\\,\\textsf{l} = 0{,}150\\,\\text{m}^3$, joten $m = \\rho V \\approx 150\\,\\text{kg}$, siis satoja kiloja.",
+          "feedback": "Oikein: täyteen ammeeseen mahtuu noin $150\\,\\textsf{l}$, joten $m \\approx 150\\,\\textsf{l}\\cdot1\\,\\text{kg/l} = 150\\,\\text{kg}$, siis noin sata kiloa.",
           "correct": true
         },
         {
           "text": "$10^{4}\\,\\text{kg}$",
-          "feedback": "Tämä syntyy, jos litrat muuntaa väärin: $150\\,\\textsf{l}$ ei ole $15\\,\\text{m}^3$ vaan $0{,}150\\,\\text{m}^3$, koska $1\\,\\textsf{l} = 10^{-3}\\,\\text{m}^3$. Massa $10^{4}\\,\\text{kg}$ vaatisi noin $10\\,\\text{m}^3$ vettä, pienen uima-altaan verran."
+          "feedback": "Virhe: ammeen tilavuudeksi oletetaan $10\\,\\text{m}^3 = 10\\,000\\,\\textsf{l}$ (pieni uima-allas), jolloin $m = 10\\,000\\,\\textsf{l}\\cdot1\\,\\text{kg/l} = 10^{4}\\,\\text{kg}$. Amme on alle kuutiometrin: $150\\,\\textsf{l} = 0{,}150\\,\\text{m}^3$."
         }
       ]
     }

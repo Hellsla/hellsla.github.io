@@ -140,7 +140,7 @@
       "choices": [
         {
           "text": "$10^{1}\\,\\text{kg}$",
-          "feedback": "Tämä vaatisi, että ilman tiheys olisi vain noin $0{,}06\\,\\text{kg/m}^3$, eli parikymmentä kertaa pienempi kuin MAFYn arvo $1{,}29\\,\\text{kg/m}^3$. Ilma on ohutta, mutta sillä on massaa: $1\\,\\text{m}^3$ painaa jo yli kilon."
+          "feedback": "Virhe: ilmaa pidetään lähes painottomana ja tiheydeksi arvataan vaikkapa $0{,}1\\,\\text{kg/m}^3$, jolloin $m = 0{,}1\\,\\text{kg/m}^3 \\cdot 180\\,\\text{m}^3 = 18\\,\\text{kg}$. MAFYn mukaan ilman tiheys on $1{,}29\\,\\text{kg/m}^3$, joten $1\\,\\text{m}^3$ ilmaa on yli kilon massainen."
         },
         {
           "text": "$10^{2}\\,\\text{kg}$",
@@ -149,7 +149,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{kg}$",
-          "feedback": "Tämä vaatisi tiheyden noin $5{,}6\\,\\text{kg/m}^3$, nelinkertaisen MAFYn arvoon nähden. Tarkista, ettei tilavuus tai tiheys ole kymmenkertaistunut."
+          "feedback": "Virhe: huoneen korkeudeksi on otettu $30\\,\\text{m}$ eikä $3\\,\\text{m}$ (kymmenen kertaa liian suuri), jolloin $V = 1800\\,\\text{m}^3$ ja $m = 1{,}29\\,\\text{kg/m}^3 \\cdot 1800\\,\\text{m}^3 \\approx 2{,}3 \\cdot 10^{3}\\,\\text{kg}$. Luokan kokoinen huone ei ole kymmenen kerrosta korkea."
         },
         {
           "text": "$10^{5}\\,\\text{kg}$",

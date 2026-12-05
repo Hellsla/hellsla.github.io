@@ -307,7 +307,7 @@
     {
       "id": "fy1-2-L2-09",
       "level": 2,
-      "text": "Tietokoneen prosessorin kellotaajuus on $3{,}2\\,\\text{GHz}$. Se tarkoittaa, että prosessori tekee niin monta kellojaksoa sekunnissa. Signaali kulkee piirillä korkeintaan valon nopeudella $c = 2{,}998\\cdot10^{8}\\,\\text{m/s}$. Arvioi ensin päässä, minkä suuruusluokan matkan valo kulkee yhden kellojakson aikana. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "text": "Tietokoneen prosessorin kellotaajuus on $3{,}2\\,\\text{GHz}$. Se tarkoittaa, että prosessori tekee niin monta kellojaksoa sekunnissa. Yksi hertsi on yksi jakso sekunnissa: $1\\,\\text{Hz} = 1/\\text{s}$. Signaali kulkee piirillä korkeintaan valon nopeudella $c = 2{,}998\\cdot10^{8}\\,\\text{m/s}$. Arvioi ensin päässä, minkä suuruusluokan matkan valo kulkee yhden kellojakson aikana. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
       "kind": [
         "model",
         "reasoning"
@@ -318,7 +318,7 @@
       "choices": [
         {
           "text": "$10^{-4}\\,\\text{m}$",
-          "feedback": "Näin käy, jos lasket matkan kilometreinä ($c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$ antaa $9{,}4\\cdot10^{-5}$) ja unohdat yksikön. Luku $9{,}4\\cdot10^{-5}$ on kilometreinä. Metreinä matka on tuhat kertaa suurempi, $9{,}4\\cdot10^{-2}\\,\\text{m}$."
+          "feedback": "Virhe: lasket nopeuden kilometreinä, $c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$. Silloin $s = \\tfrac{c}{f} = 9{,}4\\cdot10^{-5}\\,\\text{km}$. Yksikköä ei muuteta metreiksi. Metreinä matka on tuhat kertaa suurempi, $9{,}4\\cdot10^{-2}\\,\\text{m}$."
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
@@ -338,7 +338,7 @@
       "reasons": [
         {
           "text": "Matka on valon nopeus kertaa taajuus, $s = cf$.",
-          "feedback": "Yksiköt näyttävät virheen: $\\text{m/s}\\cdot\\text{1/s} = \\text{m/s}^2$. Se ei ole pituus. Luku olisi $c f = 9{,}6\\cdot10^{17}$."
+          "feedback": "Yksiköt näyttävät virheen: $\\text{m/s}\\cdot\\text{1/s} = \\text{m/s}^2$. Se ei ole pituus."
         },
         {
           "text": "Yksi jakso kestää $\\tfrac{1}{f}$ ja matka on $s = \\tfrac{c}{f}$, kun $\\text{GHz}$ on muutettu hertseiksi.",
@@ -351,7 +351,7 @@
         },
         {
           "text": "Taajuus $3{,}2$ on jaksojen määrä, joten matka on $s = c \\cdot 3{,}2$.",
-          "feedback": "Luku $3{,}2$ ei ole jaksojen määrä sekunnissa, koska $\\text{GHz}$ on $10^{9}\\,\\text{Hz}$. Tulos olisi $9{,}6\\cdot10^{8}\\,\\text{m}$, yli kolmannes matkasta Kuuhun."
+          "feedback": "Luku $3{,}2$ ei ole jaksojen määrä sekunnissa, koska $\\text{GHz}$ on $10^{9}\\,\\text{Hz}$. Tulo $c\\cdot3{,}2 = 9{,}6\\cdot10^{8}\\,\\text{m/s}$ on nopeus eikä matka. Jos sen lukisi metreinä, matka olisi noin $2{,}5$ kertaa Kuun etäisyys ($3{,}84\\cdot10^{8}\\,\\text{m}$). Se on mahdoton yhdelle jaksolle."
         }
       ]
     }

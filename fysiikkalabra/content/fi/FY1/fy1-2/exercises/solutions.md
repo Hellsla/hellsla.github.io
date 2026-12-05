@@ -284,7 +284,7 @@ $$\begin{aligned}
 
 **Mallivastaus:** Matka arvioidaan kellojakson kestosta ja valon nopeudesta.
 
-**Oletukset.** Taajuus $f = 3{,}2\,\text{GHz}$ ja $c = 2{,}998\cdot10^{8}\,\text{m/s}$ on annettu. Valo etenee tasaisesti (tehtävän oletus). Jos prosessori olisi tavallinen nopeampi tai hitaampi, taajuus olisi väliltä $2{,}5\ldots4{,}0\,\text{GHz}$.
+**Oletukset.** Taajuus $f = 3{,}2\,\text{GHz}$ ja $c = 2{,}998\cdot10^{8}\,\text{m/s}$ on annettu. Valo etenee tasaisesti (tehtävän oletus). Tavallisen tietokoneen prosessorin taajuus on välillä $2{,}5\ldots4{,}0\,\text{GHz}$, joten laskenta kannattaa tehdä myös näillä ääriarvoilla.
 
 **Muunnos.** $f = 3{,}2\,\text{GHz} = 3{,}2\cdot10^{9}\,\text{1/s}$, koska $1\,\text{GHz} = 10^{9}\,\text{Hz}$.
 
@@ -296,4 +296,4 @@ $$\begin{aligned}
 
 **Vastaus:** $10^{-1}\,\text{m}$.
 
-**Järkevyys:** Eri oletuksilla ($f = 2{,}5\ldots4{,}0\,\text{GHz}$) matka on $0{,}075\ldots0{,}12\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: noin kymmenen senttimetriä on prosessorin piirin mittaluokkaa, ja jaksoja on miljardeja sekunnissa, joten yhden jakson aikana valo ehtii kulkea vain sen verran.
+**Järkevyys:** Eri oletuksilla ($f = 2{,}5\ldots4{,}0\,\text{GHz}$) matka on $0{,}075\ldots0{,}12\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: jaksoja on miljardeja sekunnissa, joten yhden jakson aikana valo ehtii kulkea vain noin kymmenen senttimetriä. Se on samaa kokoluokkaa kuin piirilevyn mitat, joten kellosignaalin nopeuden raja alkaa näkyä.

@@ -336,12 +336,12 @@ The theory would change only if independent experiments repeated the result. OPE
 
 ## fy1-3-L1-10
 **Find:** the order of magnitude of the mass $m$ of the water in the tub.
-**Principle:** Water has a density, so the mass of the water is density times volume, $m = \rho V$. For an order of magnitude it is enough that the volume and the density are of the right power of ten.
-**Model answer:** The estimate uses $m = \rho V$.
-**Assumptions.** A full tub holds $V \approx 150\,\textsf{l}$ (everyday experience: a bucket is about $10\,\textsf{l}$ and a tub takes about $15$ bucketfuls; a reasonable range is $100\ldots250\,\textsf{l}$). The density of water is $\rho = 998.2\,\text{kg/m}^3$ (MAFY, $20\,{}^\circ\text{C}$).
-**Conversion.** $1\,\textsf{l} = 10^{-3}\,\text{m}^3$, so $150\,\textsf{l} = 0.150\,\text{m}^3$.
-**Formula in symbols.** $m = \rho V$.
-**Estimate in your head.** $\rho \approx 1000\,\text{kg/m}^3$ and $V \approx 0.15\,\text{m}^3$ give $m \approx 150\,\text{kg}$, so about $10^{2}\,\text{kg}$.
-**Calculation.** $\rho = 998.2\,\text{kg/m}^3$ and $V = 0.150\,\text{m}^3$, so $m = \rho V = 149.7\,\text{kg}$, that is $1.5\cdot10^{2}\,\text{kg}$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{2}\,\text{kg}$.
+**Principle:** One litre of water has a mass of about $1\,\text{kg}$ (given in the task), so the mass of the water in kilograms is the number of litres times $1\,\text{kg/l}$. For an order of magnitude it is enough that the volume has the right power of ten.
+**Model answer:** The estimate uses $m = V\cdot1\,\text{kg/l}$.
+**Assumptions.** A full tub holds $V \approx 150\,\textsf{l}$ (everyday experience: a bucket is about $10\,\textsf{l}$ and a tub takes about $15$ bucketfuls; a reasonable range is $100\ldots250\,\textsf{l}$). Check: according to the MAFY table the density of water is $998.2\,\text{kg/m}^3$ ($20\,{}^\circ\text{C}$), so a litre has a mass of $0.998\,\text{kg}$.
+**Conversion.** The volume stays in litres, because the mass is given per litre: no conversion is needed.
+**Formula in symbols.** $m = V\cdot1\,\text{kg/l}$.
+**Estimate in your head.** $V \approx 150\,\textsf{l}$ gives $m \approx 150\,\text{kg}$, so about $10^{2}\,\text{kg}$.
+**Calculation.** $m = 150\,\textsf{l}\cdot1\,\text{kg/l} = 150\,\text{kg}$, that is $1.5\cdot10^{2}\,\text{kg}$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{2}\,\text{kg}$.
 **Answer:** $10^{2}\,\text{kg}$.
-**Reasonableness:** With other assumptions ($V = 100\ldots250\,\textsf{l}$) the mass is $100\ldots250\,\text{kg}$, always the same order of magnitude. The result is sensible: a litre of water weighs about a kilogram and a tub takes about a hundred litres or more, so the mass is hundreds of kilograms, the mass of several adults.
+**Reasonableness:** With other assumptions ($V = 100\ldots250\,\textsf{l}$) the mass is $100\ldots250\,\text{kg}$, always the same order of magnitude. The result is sensible: a litre of water weighs about a kilogram and a tub takes about a hundred litres or more, so the mass is about a hundred kilograms, the mass of a couple of adults.

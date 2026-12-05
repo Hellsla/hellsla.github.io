@@ -304,7 +304,7 @@ Such small differences do not show in everyday measurements, but in the most pre
 
 **Model answer:** The distance is estimated from the duration of one cycle and the speed of light.
 
-**Assumptions.** The frequency $f = 3.2\,\text{GHz}$ and $c = 2.998\cdot10^{8}\,\text{m/s}$ are given. Light travels at a constant speed (the task's assumption). For a faster or slower ordinary processor the frequency would lie between $2.5\ldots4.0\,\text{GHz}$.
+**Assumptions.** The frequency $f = 3.2\,\text{GHz}$ and $c = 2.998\cdot10^{8}\,\text{m/s}$ are given. Light travels at a constant speed (the task's assumption). The frequency of an ordinary computer processor lies between $2.5\ldots4.0\,\text{GHz}$, so the calculation is worth repeating with these extremes.
 
 **Conversion.** $f = 3.2\,\text{GHz} = 3.2\cdot10^{9}\,\text{1/s}$, because $1\,\text{GHz} = 10^{9}\,\text{Hz}$.
 
@@ -316,4 +316,4 @@ Such small differences do not show in everyday measurements, but in the most pre
 
 **Answer:** $10^{-1}\,\text{m}$.
 
-**Reasonableness:** With different assumptions ($f = 2.5\ldots4.0\,\text{GHz}$) the distance is $0.075\ldots0.12\,\text{m}$, always the same order of magnitude. The result makes sense: about ten centimetres is the scale of a processor circuit, and there are billions of cycles per second, so light only manages that far in one cycle.
+**Reasonableness:** With different assumptions ($f = 2.5\ldots4.0\,\text{GHz}$) the distance is $0.075\ldots0.12\,\text{m}$, always the same order of magnitude. The result makes sense: there are billions of cycles per second, so light only manages about ten centimetres in one cycle. That is comparable to the size of a circuit board, so the speed limit of the clock signal starts to matter.

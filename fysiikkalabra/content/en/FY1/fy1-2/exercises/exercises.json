@@ -318,7 +318,7 @@
       "choices": [
         {
           "text": "$10^{-4}\\,\\text{m}$",
-          "feedback": "This comes from calculating the distance in kilometres ($c = 2.998\\cdot10^{5}\\,\\text{km/s}$ gives $9.4\\cdot10^{-5}$) and forgetting the unit: the number $9.4\\cdot10^{-5}$ is in kilometres. In metres the distance is a thousand times larger, $9.4\\cdot10^{-2}\\,\\text{m}$."
+          "feedback": "The error: the speed is used in kilometres, $c = 2.998\\cdot10^{5}\\,\\text{km/s}$, so $s = \\tfrac{c}{f} = 9.4\\cdot10^{-5}\\,\\text{km}$, and the unit is not converted to metres. In metres the distance is a thousand times larger, $9.4\\cdot10^{-2}\\,\\text{m}$."
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
@@ -338,7 +338,7 @@
       "reasons": [
         {
           "text": "The distance is the speed of light times the frequency, $s = cf$.",
-          "feedback": "The units reveal the error: $\\text{m/s}\\cdot\\text{1/s} = \\text{m/s}^2$, not a length. The number would be $c f = 9.6\\cdot10^{17}$."
+          "feedback": "The units reveal the error: $\\text{m/s}\\cdot\\text{1/s} = \\text{m/s}^2$, not a length."
         },
         {
           "text": "A cycle lasts $\\tfrac{1}{f}$ and the distance is $s = \\tfrac{c}{f}$, with $\\text{GHz}$ converted to hertz.",
@@ -351,7 +351,7 @@
         },
         {
           "text": "The frequency $3.2$ is the number of cycles, so the distance is $s = c \\cdot 3.2$.",
-          "feedback": "The number $3.2$ is not the number of cycles per second: $\\text{GHz}$ is $10^{9}\\,\\text{Hz}$. This would give a distance of $9.6\\cdot10^{8}\\,\\text{m}$, over a third of the way to the Moon."
+          "feedback": "The number $3.2$ is not the number of cycles per second: $\\text{GHz}$ is $10^{9}\\,\\text{Hz}$. The product $c\\cdot3.2 = 9.6\\cdot10^{8}\\,\\text{m/s}$ is also a speed, not a distance. Read as metres, it would be about $2.5$ times the distance to the Moon ($3.84\\cdot10^{8}\\,\\text{m}$), impossible for one cycle."
         }
       ]
     }

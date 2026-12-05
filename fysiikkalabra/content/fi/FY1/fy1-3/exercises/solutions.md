@@ -297,12 +297,12 @@ Poikkeava tulos voi kuitenkin olla merkki uudesta fysiikasta, joten sitä ei hyl
 
 ## fy1-3-L1-10
 **Kysytty:** ammeessa olevan veden massan $m$ suuruusluokka.
-**Periaate:** Vedellä on tiheys, joten veden massa on tiheys kertaa tilavuus, $m = \rho V$. Suuruusluokan arvioon riittää, että tilavuus ja tiheys ovat oikeaa kymmenpotenssia.
-**Mallivastaus:** Arvio tehdään kaavalla $m = \rho V$.
-**Oletukset.** Täyteen ammeeseen mahtuu $V \approx 150\,\textsf{l}$ (arkikokemus: vesiämpäri on noin $10\,\textsf{l}$ ja amme vie noin $15$ ämpärillistä; järkevä väli $100\ldots250\,\textsf{l}$). Veden tiheys $\rho = 998{,}2\,\text{kg/m}^3$ (MAFY, $20\,{}^\circ\text{C}$).
-**Muunnos.** $1\,\textsf{l} = 10^{-3}\,\text{m}^3$, joten $150\,\textsf{l} = 0{,}150\,\text{m}^3$.
-**Kaava symbolein.** $m = \rho V$.
-**Arvio päässä.** $\rho \approx 1000\,\text{kg/m}^3$ ja $V \approx 0{,}15\,\text{m}^3$ antavat $m \approx 150\,\text{kg}$, siis noin $10^{2}\,\text{kg}$.
-**Tarkempi lasku.** $\rho = 998{,}2\,\text{kg/m}^3$ ja $V = 0{,}150\,\text{m}^3$, joten $m = \rho V = 149{,}7\,\text{kg}$, eli $1{,}5\cdot10^{2}\,\text{kg}$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{2}\,\text{kg}$.
+**Periaate:** Yksi litra vettä painaa noin $1\,\text{kg}$ (tehtävänanto), joten veden massa kilogrammoina on litrojen määrä kertaa $1\,\text{kg/l}$. Suuruusluokan arvioon riittää, että tilavuus on oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään kaavalla $m = V\cdot1\,\text{kg/l}$.
+**Oletukset.** Täyteen ammeeseen mahtuu $V \approx 150\,\textsf{l}$ (arkikokemus: vesiämpäri on noin $10\,\textsf{l}$ ja amme vie noin $15$ ämpärillistä; järkevä väli $100\ldots250\,\textsf{l}$). Tarkistus: MAFY-taulukon mukaan veden tiheys on $998{,}2\,\text{kg/m}^3$ ($20\,{}^\circ\text{C}$), joten litran massa on $0{,}998\,\text{kg}$.
+**Muunnos.** Tilavuus pysyy litroina, koska massa on annettu litraa kohti: muunnosta ei tarvita.
+**Kaava symbolein.** $m = V\cdot1\,\text{kg/l}$.
+**Arvio päässä.** $V \approx 150\,\textsf{l}$ antaa $m \approx 150\,\text{kg}$. Se on noin $10^{2}\,\text{kg}$.
+**Tarkempi lasku.** $m = 150\,\textsf{l}\cdot1\,\text{kg/l} = 150\,\text{kg}$, eli $1{,}5\cdot10^{2}\,\text{kg}$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{2}\,\text{kg}$.
 **Vastaus:** $10^{2}\,\text{kg}$.
-**Järkevyys:** Eri oletuksilla ($V = 100\ldots250\,\textsf{l}$) massa on $100\ldots250\,\text{kg}$ eli aina sama suuruusluokka. Tulos on järkevä: litra vettä painaa noin kilon, ja amme vie satakunta litraa, joten massa on satoja kiloja eli useamman aikuisen verran.
+**Järkevyys:** Eri oletuksilla ($V = 100\ldots250\,\textsf{l}$) massa on $100\ldots250\,\text{kg}$ eli aina sama suuruusluokka. Tulos on järkevä: litra vettä painaa noin kilon ja amme vie sata litraa tai enemmän, joten massa on noin sata kiloa, parin aikuisen massa.

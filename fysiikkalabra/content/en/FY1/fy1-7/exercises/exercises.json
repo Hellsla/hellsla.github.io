@@ -129,7 +129,7 @@
     {
       "id": "fy1-7-L1-10",
       "level": 1,
-      "text": "An ordinary school classroom has a floor area of about $60\\,\\text{m}^2$. First estimate in your head the order of magnitude of the mass of the air in the room.",
+      "text": "An ordinary school classroom has a floor area of about $60\\,\\text{m}^2$. Estimate in your head the order of magnitude of the mass of the air in the room.",
       "kind": [
         "model",
         "reasoning"
@@ -140,7 +140,7 @@
       "choices": [
         {
           "text": "$10^{1}\\,\\text{kg}$",
-          "feedback": "This would need the air density to be only about $0{,}06\\,\\text{kg/m}^3$, some twenty times smaller than the MAFY value $1{,}29\\,\\text{kg/m}^3$. Air is thin, but it has mass: $1\\,\\text{m}^3$ weighs more than a kilogram."
+          "feedback": "Error: air is treated as almost weightless and its density is guessed as, say, $0.1\\,\\text{kg/m}^3$, giving $m = 0.1\\,\\text{kg/m}^3 \\cdot 180\\,\\text{m}^3 = 18\\,\\text{kg}$. According to MAFY the density of air is $1.29\\,\\text{kg/m}^3$, so $1\\,\\text{m}^3$ of air has a mass of more than a kilogram."
         },
         {
           "text": "$10^{2}\\,\\text{kg}$",
@@ -149,11 +149,11 @@
         },
         {
           "text": "$10^{3}\\,\\text{kg}$",
-          "feedback": "This would need a density of about $5{,}6\\,\\text{kg/m}^3$, four times the MAFY value. Check that the volume or the density has not become ten times too large."
+          "feedback": "Error: the height of the room was taken as $30\\,\\text{m}$ instead of $3\\,\\text{m}$ (ten times too large), giving $V = 1800\\,\\text{m}^3$ and $m = 1.29\\,\\text{kg/m}^3 \\cdot 1800\\,\\text{m}^3 \\approx 2.3 \\cdot 10^{3}\\,\\text{kg}$. A classroom is not ten storeys high."
         },
         {
           "text": "$10^{5}\\,\\text{kg}$",
-          "feedback": "This is the mass if the room were filled with water (density $1000\\,\\text{kg/m}^3$ and volume $180\\,\\text{m}^3$ give mass $1{,}8\\cdot10^{5}\\,\\text{kg}$). The density of air is about a thousandth of that of water."
+          "feedback": "This is the mass if the room were filled with water (density $1000\\,\\text{kg/m}^3$ and volume $180\\,\\text{m}^3$ give mass $1.8\\cdot10^{5}\\,\\text{kg}$). The density of air is about a thousandth of that of water."
         }
       ]
     }

@@ -129,7 +129,7 @@
     {
       "id": "fy1-6-L1-10",
       "level": 1,
-      "text": "Kivi pudotetaan sillalta. Kivi on aluksi levossa. Se osuu veteen $2{,}0\\,\\text{s}$ myöhemmin. Ilmanvastusta ei oteta huomioon. Arvioi ensin päässä, mikä on kiven nopeuden suuruusluokka veteen osuessa. Suuruusluokka tarkoittaa lähintä kymmenen potenssia.",
+      "text": "Kukkaruukku putoaa korkean talon parvekkeelta. Ruukku on aluksi levossa. Se osuu pihalaattoihin $2{,}0\\,\\text{s}$ myöhemmin. Ilmanvastusta ei oteta huomioon. Arvioi ensin päässä, mikä on ruukun nopeuden suuruusluokka laattoihin osuessa. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
       "kind": [
         "model",
         "reasoning"

@@ -235,4 +235,4 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 **Arvio päässä.** $N \approx 10^{-4}\,\text{m} : 10^{-10}\,\text{m} = 10^{6}$ eli noin miljoona.
 **Tarkempi lasku.** $N = \dfrac{7\cdot10^{-5}\,\text{m}}{1\cdot10^{-10}\,\text{m}} = 7\cdot10^{5}$. Kerroin $7$ on yli $3$, joten suuruusluokka on $10^{6}$.
 **Vastaus:** $10^{6}$.
-**Järkevyys:** Muilla oletuksilla (hiuksen paksuus $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atomin halkaisija $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$) lukumäärä on $4{,}5\cdot10^{5}\ldots1{,}1\cdot10^{6}$. Suuruusluokka on aina sama. Tulos sopii: atomi on noin $10^{5}$ kertaa hiusta pienempi, eli kymmenpotenssien välillä on viisi askelta.
+**Järkevyys:** Muilla oletuksilla (hiuksen paksuus $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atomin halkaisija $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$) lukumäärä on $4{,}5\cdot10^{5}\ldots1{,}1\cdot10^{6}$. Suuruusluokka on aina sama. Tulos sopii: atomi on noin $7\cdot10^{5}$ kertaa hiusta pienempi. Pyöristettynä kymmenpotenssien välillä on kuusi askelta ($10^{-4}$:stä $10^{-10}$:een).
