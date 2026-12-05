@@ -2670,3 +2670,22 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 @media not print{.practice-task.task-closed>:not(h3){display:none}.practice-task.task-closed>h3{margin-bottom:0}}
 @media print{.task-toggle{display:none}}
 
+/* Closed boxes that hide content, one look (work queue 48 PR 2b, teacher 2026-12-05 "A"): the light green fill and thin solid line of "Lisää ennusteita"
+   (details.fold; the same expression, so a themed course keeps its own tint); open, the box is white like the prediction card. Valinnainen/Palaa ennusteisiisi/Kertaa luvun käsitteet (details.opt), Yleinen
+   virhekäsitys and Tiivistelmä (details.theory-box), Pohjatiedot (details.prior) and the exercise levels (details.level). No dashed line. */
+details.opt,details.theory-box,details.prior,details.level{border:1px solid var(--line);background:color-mix(in srgb,var(--accent-soft) 55%,var(--bg))}
+details.opt[open],details.theory-box[open],details.prior[open],details.level[open]{background:var(--surface);border-color:var(--line)}
+@media print{details.opt,details.theory-box,details.prior,details.level{background:transparent}}
+
+/* The experiment card (Tutki; work queue 48 PR 2c, teacher 2026-12-05 "tee nämä"): one neutral tone (--bg, the beige of the parameter box) for the
+   parameter box and the reading table's heading row; an empty table is lighter (no fill, the paler line); the notice of an unanswered prediction is a
+   thin green line at the left, no fill; two button styles: the filled green primary (Alkutila) and one outline style for the rest, a disabled one grey. */
+.experiment table.exp-table th{background:var(--bg)}
+.experiment table.exp-table:has(tbody:empty){background:transparent;border-color:var(--line-2)}
+.experiment table.exp-table:has(tbody:empty) th{background:transparent}
+.exp-pred{margin:.2rem 0 .7rem;padding:.1rem 0 .1rem .7rem;border-left:2px solid var(--accent);background:transparent;border-radius:0;font-size:var(--fs-ui);line-height:1.45}
+.exp-controls button:not(.exp-start){background:var(--surface);color:var(--accent-deep);border-color:var(--accent-deep)}
+.exp-controls button:not(.exp-start):hover:not(:disabled){background:var(--accent-soft);color:var(--accent-deep)}
+.exp-controls button.exp-start{background:var(--accent-deep);color:#fff}
+.exp-controls button.exp-start:hover:not(:disabled){background:var(--accent)}
+.exp-controls button:disabled{opacity:1;background:var(--surface);color:#767676;border-color:var(--line);cursor:not-allowed}
