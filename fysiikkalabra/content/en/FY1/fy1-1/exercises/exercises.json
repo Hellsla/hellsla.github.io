@@ -166,7 +166,7 @@
         },
         {
           "text": "$10^{8}\\,\\text{pcs}$",
-          "feedback": "The error: the atom's diameter was taken as $10^{-12}\\,\\text{m}$ ($1\\,\\text{pm}$), but $10^{-10}\\,\\text{m}$ is $100\\,\\text{pm}$. Then $7\\cdot10^{-5}\\,\\text{m}:10^{-12}\\,\\text{m}=7\\cdot10^{7}\\approx10^{8}$, but with the given diameter $10^{-10}\\,\\text{m}$ the result is $7\\cdot10^{5}$."
+          "feedback": "The error: the atom's diameter was taken as $10^{-12}\\,\\text{m}$ ($1\\,\\text{pm}$), but $10^{-10}\\,\\text{m}$ is $100\\,\\text{pm}$. Then $N = 7\\cdot10^{7} \\approx 10^{8}$, but with the given diameter $10^{-10}\\,\\text{m}$ the result is $7\\cdot10^{5}$."
         }
       ]
     }

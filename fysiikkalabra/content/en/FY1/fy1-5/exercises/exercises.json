@@ -296,7 +296,7 @@
         },
         {
           "text": "Walking speed is about $5\\,\\text{m/s}$, because it is about $5\\,\\text{km/h}$.",
-          "feedback": "A speed of $5\\,\\text{km/h}$ is about $1.4\\,\\text{m/s}$. A speed of $5\\,\\text{m/s}$ would be $18\\,\\text{km/h}$, ordinary cycling. This reasoning leads to the option $10^{4}\\,\\text{s}$: $180\\,000\\,\\text{m} : 5\\,\\text{m/s} = 3.6 \\cdot 10^{4}\\,\\text{s}$."
+          "feedback": "A speed of $5\\,\\text{km/h}$ is about $1.4\\,\\text{m/s}$. A speed of $5\\,\\text{m/s}$ would be $18\\,\\text{km/h}$, ordinary cycling. This reasoning leads to the option $10^{4}\\,\\text{s}$: $t = 3.6 \\cdot 10^{4}\\,\\text{s}$."
         }
       ]
     }

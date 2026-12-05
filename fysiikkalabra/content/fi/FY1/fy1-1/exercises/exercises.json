@@ -166,7 +166,7 @@
         },
         {
           "text": "$10^{8}\\,\\text{kpl}$",
-          "feedback": "Virhe: atomin halkaisijaksi otettiin $10^{-12}\\,\\text{m}$ ($1\\,\\text{pm}$), vaikka $10^{-10}\\,\\text{m}$ on $100\\,\\text{pm}$. Silloin $7\\cdot10^{-5}\\,\\text{m}:10^{-12}\\,\\text{m}=7\\cdot10^{7}\\approx10^{8}$, mutta annetulla halkaisijalla $10^{-10}\\,\\text{m}$ tulos on $7\\cdot10^{5}$."
+          "feedback": "Virhe: atomin halkaisijaksi otettiin $10^{-12}\\,\\text{m}$ ($1\\,\\text{pm}$), vaikka $10^{-10}\\,\\text{m}$ on $100\\,\\text{pm}$. Silloin $N = 7\\cdot10^{7} \\approx 10^{8}$, mutta annetulla halkaisijalla $10^{-10}\\,\\text{m}$ tulos on $7\\cdot10^{5}$."
         }
       ]
     }
