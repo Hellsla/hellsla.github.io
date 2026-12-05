@@ -407,7 +407,7 @@ Varmaan tunnistamiseen tarvitaan muita ominaisuuksia, kuten väri, läpinäkyvyy
 **Periaate:** Ilmallakin on tiheys. Siksi ilman massa on tiheys kerrottuna tilavuudella, $m = \rho V$. Suuruusluokkaa arvioidessa mittojen ei tarvitse olla tarkkoja. Riittää, että luvut ovat oikeaa kymmenpotenssia.
 **Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
 
-**Oletukset.** Lattia-ala $A = 60\,\text{m}^2$ (annettu). Huoneen korkeus on noin $h \approx 3\,\text{m}$. Oven korkeus on noin $2\,\text{m}$, ja katto on oven yläpuolella vielä puolitoista oven korkeutta. Järkevä väli on $2{,}5\ldots3{,}5\,\text{m}$. Ilman tiheys on $\rho = 1{,}29\,\text{kg/m}^3$ (MAFY, normaalipaine ja $0\,^\circ\text{C}$). Huoneessa on lämpimämpää. $15\,^\circ\text{C}$:ssa MAFY antaa $1{,}226\,\text{kg/m}^3$.
+**Oletukset.** Lattia-ala $A = 60\,\text{m}^2$ (annettu). Huoneen korkeus on noin $h \approx 3\,\text{m}$. Oven korkeus on noin $2\,\text{m}$, ja katto on oven yläpuolella vielä puolitoista oven korkeutta. Järkevä väli on $2{,}5\ldots3{,}5\,\text{m}$. Ilman tiheys on $\rho = 1{,}29\,\text{kg/m}^3$ (MAFY, normaalipaine ja $0\,{}^\circ\text{C}$). Huoneessa on lämpimämpää. $15\,{}^\circ\text{C}$:ssa MAFY antaa $1{,}226\,\text{kg/m}^3$.
 
 **Kaava symbolein.** $V = A\,h$ ja $m = \rho V = \rho A h$.
 
