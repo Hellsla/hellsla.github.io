@@ -26,6 +26,10 @@ The one hand-written annotation is `REUSE = {name: note}` in figures.py, only wh
 description before putting it into a task). A variant for a task, from the same data, is one more entry in
 FIGURES: `"scatter-points": lambda: scatter(fit=False)`, with its own label that does not give the answer away.
 
+Another layout of the same figure for another screen width (the two-column recognition chart, scripts/tunnistuskaavio.py)
+is an entry in FIGURES too, named in `LAYOUTS = {"kartta-2": "kartta"}`: the catalog lists the figure once, under its
+own name, with "layouts": ["kartta-2"].
+
 SVGs in a lesson's texts that no figures.py draws (hand-made before figures.py existed) are listed with
 "managed": false and an id `<owner>/~<file>-<n>`; they cannot be referenced until figures.py draws them.
 
@@ -326,7 +330,9 @@ def build():
                         "topics": meta.get("glossary", [])}
         mod = module(str(code)); reuse = getattr(mod, "REUSE", {}); src = (code / "figures.py").read_text()
         labels_by_aria = {}
+        layouts = getattr(mod, "LAYOUTS", {})             # {name: the figure it is another layout of} (scripts/tunnistuskaavio.py): one figure, listed once
         for name, fn in mod.FIGURES.items():
+            if name in layouts: continue
             made = []
             orig = figlib.Axes.__init__
             def spy(self, *a, **k): made.append(1); orig(self, *a, **k)
@@ -344,6 +350,7 @@ def build():
                      "source": f"{code.relative_to(ROOT).as_posix()}/figures.py#{name}",
                      "slice": hashlib.sha256(source_slice(src, name).encode()).hexdigest()[:12],
                      "used_in": sorted(uses.get(fid, []))}
+            if name in layouts.values(): entry["layouts"] = sorted(k for k, v in layouts.items() if v == name)
             if langs: entry["languages"] = _lang_status(oid, fid, langs)
             figures.append(entry)
         for rel, i, label, nm in hand.get(oid, []):
