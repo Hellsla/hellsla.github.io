@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 449b463af4f0734d
+CONTENT-HASH: 443e0741c3643cad
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, Yleinen virhekäsitys — "massa supistuu eli häviää yhtälöstä, koska se on yhtälön kummallakin puolella" is correct and clear; no change needed beyond optional shortening of the sentence.
+- [Minor] inquiry.json exp-2 prompt — "vastarinteellä" differs from Ennuste 2's "vastakkaisella rinteellä"; use one word (e.g. "vastakkaisella rinteellä") for the same slope.
 
 ## Checked
-batch delta review: opened fy4-8-fig-row-1280 and fy4-8-sim-390; the diff is wording only (plain-language glosses in lesson.md, inquiry.json, meta.json), figures unchanged and approved, no layout, maths or unit changes, Finnish natural and glosses correctly placed.
+- Delta (exp-2 prediction field, exp-2 listed in prediction gating): opened fy4-8-exp-exp-2-390-1 and -2 (prediction prompt, input with unit m, "Lukitse ennuste", sim, readout, table header), fy4-8-stage-ennusta-390-1 and -2 (layout intact). Figures unchanged, not reopened. Maths in the new prompt (\text{vast} = 200\,\text{N}$) renders correctly with unit; no clipping or overflow seen.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
