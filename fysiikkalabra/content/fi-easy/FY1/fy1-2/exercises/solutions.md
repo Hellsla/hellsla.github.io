@@ -82,7 +82,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
 **Kysytty:** kellojaksojen lukumäärä $N$
 **Periaate:** Taajuus kertoo, montako jaksoa tapahtuu sekunnissa. Kun taajuus on vakio, jaksojen lukumäärä on taajuuden ja ajan tulo. Taajuus ja aika on ilmoitettava samassa aikayksikössä. Siksi kumpikin muunnetaan SI-yksiköihin.
 **Kaava:** $$\begin{aligned} N &= f\,t \end{aligned}$$
-**Muunnokset:** $f = 3{,}2\,\text{GHz} = 3{,}2\cdot10^{9}\,\text{Hz} = 3{,}2\cdot10^{9}\,\text{1/s}$ ja $t = 5{,}0\,\text{ms} = 5{,}0\cdot10^{-3}\,\text{s}$.
+**Muunnokset:** $f = 3{,}2\,\text{GHz} = 3{,}2\cdot10^{9}\,\text{1/s}$ ja $t = 5{,}0\,\text{ms} = 5{,}0\cdot10^{-3}\,\text{s}$.
 **Sijoitus:** $N = 3{,}2\cdot10^{9}\,\dfrac{1}{\text{s}}\cdot 5{,}0\cdot10^{-3}\,\text{s} = 16\cdot10^{6} = 1{,}6\cdot10^{7}$
 **Vastaus:** $16\,000\,000$ eli $1{,}6\cdot10^{7}$ jaksoa, kaksi merkitsevää numeroa kuten lähtöarvoissa $3{,}2\,\text{GHz}$ ja $5{,}0\,\text{ms}$.
 **Järkevyys:** Kolme gigahertsiä on noin kolme miljardia jaksoa sekunnissa. Millisekunti on sekunnin tuhannesosa, joten yhdessä millisekunnissa jaksoja on noin kolme miljoonaa ja viidessä noin $5\cdot 3 = 15$ miljoonaa. Tulos $16$ miljoonaa täsmää arvion kanssa.
@@ -277,4 +277,23 @@ $$\begin{aligned}
 - saan muutokseksi $0{,}0001\,\%$
 - vertaan sitä havaittuun eroon $2{,}5\cdot10^{-6}\,\%$ ja totean muutoksen $40$-kertaiseksi.
 
+## fy1-2-L2-09
+**Kysytty:** matkan $s$ suuruusluokka, jonka valo kulkee yhden prosessorin kellojakson aikana.
 
+**Periaate:** Valo kulkee tasaisella nopeudella $c$, joten matka on $s = ct$. Yksi kellojakso kestää taajuuden käänteisluvun verran, $t = \tfrac{1}{f}$. Suuruusluokan arvioon riittää, että luvut ovat oikeaa kymmenpotenssia ja yksiköt ovat oikein.
+
+**Mallivastaus:** Matka arvioidaan kellojakson kestosta ja valon nopeudesta.
+
+**Oletukset.** Taajuus $f = 3{,}2\,\text{GHz}$ ja $c = 2{,}998\cdot10^{8}\,\text{m/s}$ on annettu. Valo kulkee tasaisesti (tehtävän oletus). Toinen tavallinen prosessori voisi olla nopeampi tai hitaampi, ja sen taajuus olisi väliltä $2{,}5\ldots4{,}0\,\text{GHz}$.
+
+**Muunnos.** $f = 3{,}2\,\text{GHz} = 3{,}2\cdot10^{9}\,\text{1/s}$, koska $1\,\text{GHz} = 10^{9}\,\text{Hz}$.
+
+**Kaava symbolein.** $s = ct$ ja $t = \tfrac{1}{f}$, joten $s = \tfrac{c}{f}$.
+
+**Arvio päässä.** $c \approx 3\cdot10^{8}\,\text{m/s}$ ja $f \approx 3\cdot10^{9}\,\text{1/s}$ antavat $s \approx 10^{-1}\,\text{m}$.
+
+**Tarkempi lasku.** $t = \tfrac{1}{f} = 3{,}125\cdot10^{-10}\,\text{s}$ ja $s = \dfrac{2{,}998\cdot10^{8}\,\text{m/s}}{3{,}2\cdot10^{9}\,\text{1/s}}$, eli $s = 0{,}0937\,\text{m}$, siis $9{,}4\cdot10^{-2}\,\text{m}$. Kerroin 9,4 on yli 3, joten suuruusluokka on $10^{-1}\,\text{m}$.
+
+**Vastaus:** $10^{-1}\,\text{m}$.
+
+**Järkevyys:** Eri oletuksilla ($f = 2{,}5\ldots4{,}0\,\text{GHz}$) matka on $0{,}075\ldots0{,}12\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: noin kymmenen senttimetriä on prosessorin piirin kokoluokkaa, ja jaksoja on miljardeja sekunnissa, joten yhden jakson aikana valo ehtii kulkea vain sen verran.

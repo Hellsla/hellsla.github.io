@@ -106,6 +106,37 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Veden tiheys eri lämpötiloissa*."
       ]
+    },
+    {
+      "id": "fy1-3-L1-10",
+      "level": 1,
+      "text": "Kylpyamme on täynnä vettä, eikä kukaan ole siinä. Arvioi ensin päässä, minkä suuruusluokan massa ammeessa olevalla vedellä on.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{2}\\,\\text{kg}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{0}\\,\\text{kg}$",
+          "feedback": "Tämä on yhden litran pullollinen vettä: $1\\,\\textsf{l} \\cdot 0{,}998\\,\\text{kg/l} \\approx 1\\,\\text{kg}$. Ammeen tilavuus olisi silloin vain $1\\,\\textsf{l}$, kun täyteen ammeeseen mahtuu yli satakertainen määrä."
+        },
+        {
+          "text": "$10^{1}\\,\\text{kg}$",
+          "feedback": "Tämä on noin yksi vesiämpäri ($10\\,\\textsf{l}$). Täysi amme vaatisi tilavuudeksi vain $10\\,\\textsf{l}$, mutta ammeeseen mahtuu noin $15$ ämpärillistä."
+        },
+        {
+          "text": "$10^{2}\\,\\text{kg}$",
+          "feedback": "Oikein: täyteen ammeeseen mahtuu noin $150\\,\\textsf{l} = 0{,}150\\,\\text{m}^3$, joten $m = \\rho V \\approx 150\\,\\text{kg}$, siis satoja kiloja.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{kg}$",
+          "feedback": "Tämä syntyy, jos litrat muuntaa väärin: $150\\,\\textsf{l}$ ei ole $15\\,\\text{m}^3$ vaan $0{,}150\\,\\text{m}^3$, koska $1\\,\\textsf{l} = 10^{-3}\\,\\text{m}^3$. Massa $10^{4}\\,\\text{kg}$ vaatisi noin $10\\,\\text{m}^3$ vettä, pienen uima-altaan verran."
+        }
+      ]
     }
   ],
   "level2": [

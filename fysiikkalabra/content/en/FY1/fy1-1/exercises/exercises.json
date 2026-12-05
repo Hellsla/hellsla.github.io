@@ -138,6 +138,37 @@
       "hints": [
         "The values are in the MAFY table *Aurinkokunta* (the Solar System)."
       ]
+    },
+    {
+      "id": "fy1-1-L1-11",
+      "level": 1,
+      "text": "The diameter of a hydrogen atom is about $1\\cdot10^{-10}\\,\\text{m}$ and the thickness of a hair about $7\\cdot10^{-5}\\,\\text{m}$. Hydrogen atoms are placed side by side in a row as long as the thickness of a hair. First estimate in your head the order of magnitude of the number of atoms that fit in the row.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{6}\\,\\text{pcs}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{2}\\,\\text{pcs}$",
+          "feedback": "This would need the atom's diameter to be about $7\\cdot10^{-7}\\,\\text{m}$, the size of a bacterium and about $7000$ times the real value. An atom is far smaller than a bacterium."
+        },
+        {
+          "text": "$10^{4}\\,\\text{pcs}$",
+          "feedback": "This would need an atom diameter of about $7\\cdot10^{-9}\\,\\text{m}$, about $70$ times larger than a hydrogen atom. Check that the difference of the powers of ten (five steps) was not misread."
+        },
+        {
+          "text": "$10^{6}\\,\\text{pcs}$",
+          "feedback": "Correct: the number that fits is $N = d_\\text{hair}/d_\\text{atom}$, which is $7\\cdot10^{-5}\\,\\text{m} : 10^{-10}\\,\\text{m}$, so $N = 7\\cdot10^{5}$ atoms. The factor $7$ is above $3$, so the order of magnitude is $10^{6}$, about a million.",
+          "correct": true
+        },
+        {
+          "text": "$10^{8}\\,\\text{pcs}$",
+          "feedback": "This would need an atom diameter of only about $7\\cdot10^{-13}\\,\\text{m}$, over a hundred times smaller than a hydrogen atom, almost the size of a nucleus. An atom's diameter is of the order of $10^{-10}\\,\\text{m}$."
+        }
+      ]
     }
   ],
   "level2": [

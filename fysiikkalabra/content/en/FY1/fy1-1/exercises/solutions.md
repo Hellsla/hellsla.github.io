@@ -241,3 +241,14 @@ The value $1.5\cdot10^{8}\,\text{m}$ is less than half the distance of the Moon,
 **Substitution:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109.08$
 **Answer:** $k \approx 109$, three significant figures as in the table values. The values are from the MAFY table (Aurinkokunta); an answer within about $\pm 4\,\%$ is accepted.
 **Reasonableness:** The orders of magnitude are $10^{5}\,\text{km}$ and $10^{3}\,\text{km}$, so the ratio is about $10^{2}$. The result $109$ agrees, and the Sun is known to be about a hundred times wider than the Earth.
+
+## fy1-1-L1-11
+**Asked:** the order of magnitude of the number $N$ of hydrogen atoms that fit side by side across the thickness of a hair.
+**Principle:** When atoms sit side by side in a row, the row's length is the number of atoms times the diameter of one. So the number is the length divided by the diameter, like a ratio of sizes.
+**Model answer:** The number of atoms is the length divided by the diameter.
+**Assumptions.** The diameter of a hydrogen atom is $d_\text{atom} = 1\cdot10^{-10}\,\text{m}$ and the thickness of a hair is $d_\text{hair} = 7\cdot10^{-5}\,\text{m}$ (given). The atoms touch each other; a real hair varies between $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$ (a thin to a thick hair) and the atom's diameter between $0.9\ldots1.1\cdot10^{-10}\,\text{m}$.
+**Formula in symbols.** $d_\text{hair} = N\,d_\text{atom}$, so $N = \dfrac{d_\text{hair}}{d_\text{atom}}$.
+**Estimate in your head.** $N \approx 10^{-4}\,\text{m} : 10^{-10}\,\text{m} = 10^{6}$, about a million.
+**More exact calculation.** $N = \dfrac{7\cdot10^{-5}\,\text{m}}{1\cdot10^{-10}\,\text{m}} = 7\cdot10^{5}$. The factor $7$ is above $3$, so the order of magnitude is $10^{6}$.
+**Answer:** $10^{6}$.
+**Reasonableness:** With different assumptions ($d_\text{hair} = 5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, $d_\text{atom} = 0.9\ldots1.1\cdot10^{-10}\,\text{m}$) the number is $4.5\cdot10^{5}\ldots1.1\cdot10^{6}$, always the same order of magnitude. The result fits: a hair is barely thin enough to see and an atom is about $10^{5}$ times smaller than a hair, five steps of powers of ten.

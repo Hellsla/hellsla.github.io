@@ -41,4 +41,9 @@ a["fy1-1-L3-04"] = round(rain / drop / 1e9, 2)       # drops: 5,0 m³ / 4,19·10
 v_voy = 15.341; AU_km = 1.496e8; yr = 3.156e7        # Voyager 2: 15,341 km/s, 1 AU = 1,496·10⁸ km (as in the task), 1 a = 3,156·10⁷ s
 a["fy1-1-L3-05"] = round(119.0 + v_voy * 7.25 * yr / AU_km, 1)   # model d = d0 + v t (d0 = 119,0 AU at the heliopause crossing, Burlaga et al. 2019): 15,341 km/s · 7,25 a = 3,510·10⁹ km = 23,46 AU -> 119,0 + 23,46 = 142,46 -> 142,5 AU
 a["fy1-1-L1-10"] = 695700 / 6378                       # MAFY table (Aurinkokunta): Sun mean radius 695 700 km, Earth equatorial radius 6 378 km: k = 109,08
+# fy1-1-L1-11 (suuruusluokkatehtävä): atoms across a hair, N = d_hius / d_atomi; reference value and defensible extremes (R1, R2)
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+ref = 7e-5 / 1e-10;  lo = 5e-5 / 1.1e-10;  hi = 1e-4 / 0.9e-10     # 7,0·10⁵; 4,5·10⁵…1,1·10⁶ (hair 5·10⁻⁵…10⁻⁴ m, atom 0,9…1,1·10⁻¹⁰ m)
+assert decade(lo) == decade(ref) == decade(hi) == 6 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps(a))

@@ -338,3 +338,9 @@ kolme voimaa"), ei arvio. Päätökset ja tekstit hyväksyttävä B:llä ennen P
 50.4–50.10 FY2…FY8 samoin, kurssi kerrallaan, eri kurssit saavat kulkea rinnakkain; jokaisen kurssin Sovella- ja koe-katselmoinnit vanhenevat (hyväksytty).
 50.11 Siivous: `rasti`-lippu, vanha painikehaara ja `rubric_partial` pois.
 50.12 FY9-yksiköt (vain opettajan erillisellä sanalla).
+
+## 51. Suuruusluokkatehtävät, pilotti FY1 (opettaja 2026-12-05, B 248–259; suunnitelma `docs/audits/2026-12-05-suuruusluokkatehtavat-suunnitelma.md`)
+Nykyinen tyyppi 5 (`choices`, tasolla 2 `reasons`), ei uutta koodia, ei ydintehtäviä (B 254), ei näkyvää tunnistetta (B 259). R1/R2 vartioidaan `answers.py`:n `assert`eina. PR-jako suunnitelman osassa 8: ei jaettuja tiedostoja, kaikki PR:t ovat sisältöä.
+51.1 **Varattu: claude/suuruusluokka-fy1-pilotti** FY1-pilotti: kuusi tehtävää (fy1-1, 2, 3, 5, 6, 7), `exercises.json`, `solutions.md`, `answers.py`, `docs/exercise-types.md` tyypin 5 viite; fi, en, fi-easy; `/exercises`-katselmoinnit; luonnos-PR. Pysähtyy opettajan hyväksyntään (FY1-pilotin sivut kolmella kielellä 360 px; B-rivi mainiin).
+51.2 FY2 (kuusi tehtävää), vasta kun 51.1 on yhdistetty ja opettaja on hyväksynyt pilotin sivut.
+51.3–51.7 FY3, FY4, FY5, FY6, FY7–FY8: yksi PR per kurssi, eri kurssit rinnakkain.

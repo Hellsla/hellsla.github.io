@@ -225,3 +225,14 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 **Sijoitus:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109{,}08$
 **Vastaus:** $k \approx 109$, kolme merkitsevää numeroa kuten taulukon arvoissa. Arvot ovat MAFY-taulukosta (Aurinkokunta). Vastaus hyväksytään, kun se on enintään noin $\pm 4\,\%$ oikeasta arvosta.
 **Järkevyys:** Suuruusluokat ovat $10^{5}\,\text{km}$ ja $10^{3}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ sopii siihen. Aurinko on noin sata kertaa Maata leveämpi.
+
+## fy1-1-L1-11
+**Kysytty:** kuinka monta vetyatomia mahtuu vierekkäin hiuksen paksuuden matkalle. Kysytään lukumäärän $N$ suuruusluokkaa.
+**Periaate:** Atomit ovat jonossa vierekkäin. Jonon pituus on atomien lukumäärä kertaa yhden atomin halkaisija. Siksi lukumäärä saadaan jakamalla pituus halkaisijalla. Tämä on sama jakolasku kuin kokojen suhteessa.
+**Mallivastaus:** Atomien määrä saadaan jakamalla pituus halkaisijalla.
+**Oletukset.** Vetyatomin halkaisija on $d_\text{atomi} = 1\cdot10^{-10}\,\text{m}$. Hiuksen paksuus on $d_\text{hius} = 7\cdot10^{-5}\,\text{m}$ (annettu). Atomit koskettavat toisiaan. Oikea hius voi olla ohuempi tai paksumpi: $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$. Atomin halkaisija voi olla $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$.
+**Kaava symbolein.** $d_\text{hius} = N\,d_\text{atomi}$, joten $N = \dfrac{d_\text{hius}}{d_\text{atomi}}$.
+**Arvio päässä.** $N \approx 10^{-4}\,\text{m} : 10^{-10}\,\text{m} = 10^{6}$ eli noin miljoona.
+**Tarkempi lasku.** $N = \dfrac{7\cdot10^{-5}\,\text{m}}{1\cdot10^{-10}\,\text{m}} = 7\cdot10^{5}$. Kerroin $7$ on yli $3$, joten suuruusluokka on $10^{6}$.
+**Vastaus:** $10^{6}$.
+**Järkevyys:** Muilla oletuksilla ($d_\text{hius} = 5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, $d_\text{atomi} = 0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$) lukumäärä on $4{,}5\cdot10^{5}\ldots1{,}1\cdot10^{6}$. Suuruusluokka on aina sama. Tulos sopii: atomi on noin $10^{5}$ kertaa hiusta pienempi, eli kymmenpotenssien välillä on viisi askelta.

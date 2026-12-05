@@ -303,6 +303,57 @@
       "answer": 0.0001,
       "unit": "%",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy1-2-L2-09",
+      "level": 2,
+      "text": "The clock frequency of a computer processor is $3.2\\,\\text{GHz}$, so the processor performs that many clock cycles per second. A signal travels in the processor's circuit at most at the speed of light $c = 2.998\\cdot10^{8}\\,\\text{m/s}$. First estimate in your head the order of magnitude of the distance light travels during one clock cycle.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-1}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-4}\\,\\text{m}$",
+          "feedback": "This comes from calculating the distance in kilometres ($c = 2.998\\cdot10^{5}\\,\\text{km/s}$ gives $9.4\\cdot10^{-5}$) and forgetting the unit: the number $9.4\\cdot10^{-5}$ is in kilometres. In metres the distance is a thousand times larger, $9.4\\cdot10^{-2}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "This comes from converting $1\\,\\text{GHz}$ wrongly to $10^{10}\\,\\text{Hz}$. Then $f = 3.2\\cdot10^{10}\\,\\text{Hz}$ and $s = \\tfrac{c}{f} = 9.4\\cdot10^{-3}\\,\\text{m}$. But giga is $10^{9}$."
+        },
+        {
+          "text": "$10^{-1}\\,\\text{m}$",
+          "feedback": "Correct: the duration of a cycle is $t = \\tfrac{1}{f} = 3.1\\cdot10^{-10}\\,\\text{s}$ and the distance $s = ct = \\tfrac{c}{f} = 9.4\\cdot10^{-2}\\,\\text{m}$, about ten centimetres.",
+          "correct": true
+        },
+        {
+          "text": "$10^{0}\\,\\text{m}$",
+          "feedback": "This comes from converting $1\\,\\text{GHz}$ wrongly to $10^{8}\\,\\text{Hz}$. Then $f = 3.2\\cdot10^{8}\\,\\text{Hz}$ and $s = \\tfrac{c}{f} = 0.94\\,\\text{m}$. But giga is $10^{9}$."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "The distance is the speed of light times the frequency, $s = cf$.",
+          "feedback": "The units reveal the error: $\\text{m/s}\\cdot\\text{1/s} = \\text{m/s}^2$, not a length. The number would be $c f = 9.6\\cdot10^{17}$."
+        },
+        {
+          "text": "A cycle lasts $\\tfrac{1}{f}$ and the distance is $s = \\tfrac{c}{f}$, with $\\text{GHz}$ converted to hertz.",
+          "feedback": "Correct: the cycle time is the reciprocal of the frequency and light moves at the constant speed $c$, so $s = ct = \\tfrac{c}{f}$.",
+          "correct": true
+        },
+        {
+          "text": "A cycle is so short that light does not travel even a millimetre.",
+          "feedback": "A cycle of $3.1\\cdot10^{-10}\\,\\text{s}$ is short, but light is fast: the distance is $9.4\\cdot10^{-2}\\,\\text{m} = 94\\,\\text{mm}$, far more than a millimetre."
+        },
+        {
+          "text": "The frequency $3.2$ is the number of cycles, so the distance is $s = c \\cdot 3.2$.",
+          "feedback": "The number $3.2$ is not the number of cycles per second: $\\text{GHz}$ is $10^{9}\\,\\text{Hz}$. This would give a distance of $9.6\\cdot10^{8}\\,\\text{m}$, over a third of the way to the Moon."
+        }
+      ]
     }
   ],
   "level3": [

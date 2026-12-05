@@ -217,3 +217,17 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 **Sijoitus:** $v = 1{,}622\,\tfrac{\text{m}}{\text{s}^2} \cdot 3{,}0\,\text{s} = 4{,}866\,\tfrac{\text{m}}{\text{s}}$
 **Vastaus:** $4{,}9\,\text{m/s}$. Aika $3{,}0\,\text{s}$ on annettu kahdella merkitsevällä numerolla, joten vastauskin on. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Maassa nopeus olisi $$\begin{aligned} &9{,}81\,\text{m/s}^2 \cdot 3{,}0\,\text{s} \\ &= 29{,}4\,\text{m/s} \end{aligned}$$. Kuun putoamiskiihtyvyys on noin kuudesosa Maan arvosta. Siksi myös nopeus on noin kuudesosa: $29{,}4\,\text{m/s} : 6 \approx 4{,}9\,\text{m/s}$.
+
+## fy1-6-L1-10
+**Kysytty:** kiven nopeuden $v$ suuruusluokka veteen osuessa.
+
+**Periaate:** Ilmanvastusta ei oteta huomioon. Kivi lähtee levosta. Siksi kivi putoaa vapaasti ja $v = g\,t$. Suuruusluokan arvioimiseen riittää, että luku on oikeaa kymmenen potenssia.
+
+**Mallivastaus:** Arvio perustuu vapaan pudotuksen kaavaan. Oletukset ja ääripäät ovat alla.
+**Oletukset.** Aika $t = 2{,}0\,\text{s}$ on annettu. Putoamiskiihtyvyys on $g = 9{,}81\,\text{m/s}^2$ (MAFY). Ajan mittaustulos voi olla välillä $1{,}95\ldots2{,}05\,\text{s}$. Luvun $g$ voi pyöristää arvoon $10\,\text{m/s}^2$.
+**Muunnos.** Muunnosta ei tarvita. Luku $g$ on yksikössä $\text{m/s}^2$ ja aika $t$ yksikössä $\text{s}$. Siksi $v$ tulee yksikössä $\text{m/s}$.
+**Kaava symbolein.** $v = g\,t$.
+**Arvio päässä.** $g \approx 10\,\text{m/s}^2$ ja $t = 2\,\text{s}$ antavat $v \approx 20\,\text{m/s} = 2\cdot10^{1}\,\text{m/s}$.
+**Tarkempi lasku.** $v = 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s}$, eli $v = 19{,}62\,\text{m/s}$, siis $1{,}96\cdot10^{1}\,\text{m/s}$. Luku 1,96 on pienempi kuin 3. Siksi suuruusluokka on $10^{1}\,\text{m/s}$.
+**Vastaus:** $10^{1}\,\text{m/s}$.
+**Järkevyys:** Muilla oletuksilla ($t = 1{,}95\ldots2{,}05\,\text{s}$, $g = 9{,}81\ldots10\,\text{m/s}^2$) nopeus on $19{,}1\ldots20{,}5\,\text{m/s}$. Suuruusluokka on aina sama. Tulos on järkevä: $19{,}6\,\text{m/s}$ on noin $71\,\text{km/h}$. Noin kahden sekunnin pudotus (matka noin $20\,\text{m}$) on sillalta tavallinen.

@@ -125,6 +125,37 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon kohdasta *Tiheyksiä*, kiinteiden aineiden tiheydet."
       ]
+    },
+    {
+      "id": "fy1-7-L1-10",
+      "level": 1,
+      "text": "Koulun tavallisen luokkahuoneen lattia-ala on noin $60\\,\\text{m}^2$. Arvioi ensin päässä, minkä suuruusluokan massa huoneen ilmalla on.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{2}\\,\\text{kg}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{1}\\,\\text{kg}$",
+          "feedback": "Tämä vaatisi, että ilman tiheys olisi vain noin $0{,}06\\,\\text{kg/m}^3$, eli parikymmentä kertaa pienempi kuin MAFYn arvo $1{,}29\\,\\text{kg/m}^3$. Ilma on ohutta, mutta sillä on massaa: $1\\,\\text{m}^3$ painaa jo yli kilon."
+        },
+        {
+          "text": "$10^{2}\\,\\text{kg}$",
+          "feedback": "Oikein: tilavuus on noin $60\\,\\text{m}^2 \\cdot 3\\,\\text{m} = 180\\,\\text{m}^3$ ja ilman tiheys noin $1\\,\\text{kg/m}^3$, joten massa on satoja kiloja.",
+          "correct": true
+        },
+        {
+          "text": "$10^{3}\\,\\text{kg}$",
+          "feedback": "Tämä vaatisi tiheyden noin $5{,}6\\,\\text{kg/m}^3$, nelinkertaisen MAFYn arvoon nähden. Tarkista, ettei tilavuus tai tiheys ole kymmenkertaistunut."
+        },
+        {
+          "text": "$10^{5}\\,\\text{kg}$",
+          "feedback": "Tämä on massa, jos huoneen täyttäisi vesi (tiheys $1000\\,\\text{kg/m}^3$ ja tilavuus $180\\,\\text{m}^3$ antavat massan $1{,}8\\cdot10^{5}\\,\\text{kg}$). Ilman tiheys on noin tuhannesosa veden tiheydestä."
+        }
+      ]
     }
   ],
   "level2": [
