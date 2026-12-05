@@ -775,7 +775,7 @@
   // task's Vastaus and Näytä ratkaisu open after one Tarkista with a number (part 1); a written task's answer, an
   // exercise drawn on paper and a Sovella itsenäisesti task's model answer and rubric (build.py and practice.py mark
   // them data-written) once the student has written something in the solution editor (part 6, event fl:written; the
-  // tick "Olen tehnyt ratkaisun" was removed, teacher 2026-11-06; an inquiry explanation's is in inquiry.js). A locked control stays in view,
+  // tick "Olen tehnyt ratkaisun" was removed 2026-11-06 and came back 2026-12-05 for a paper solution of a Sovella or exam task only (B 247 (4), .paper-done); an inquiry explanation's is in inquiry.js). A locked control stays in view,
   // dimmed, with a lock symbol beside it (the reason as hover and screen-reader text), so the student knows the solution is there. Nothing is kept: a reload locks
   // again. ?ratkaisut=1 (the teacher) opens every lock on the page.
   const OPEN_ALL = (() => { try { return new URLSearchParams(location.search).get('ratkaisut') === '1'; } catch (e) { return false; } })();
@@ -831,6 +831,9 @@
   document.querySelectorAll('[data-written]').forEach((task) => {
     const unlock = lockBoxes(boxesIn(task), 'locked_done');
     task.addEventListener('fl:written', () => { unlock(); attempt(task, 'done', 'done'); }, { once: true });
+    // a solution done on paper: the trust tick "Olen tehnyt ratkaisun" beside the lock (B 247 (4)); it only opens the box, nothing is stored or sent, no attempt is logged
+    const tick = task.querySelector(':scope > .paper-done input');
+    if (tick) tick.addEventListener('change', () => { if (tick.checked) unlock(); });
     // a task of choices: its Vastaa is the attempt too. A task with number fields (class long-check, work queue 26a, teacher 2026-11-30): the model answer
     // opens once every field has been checked once, right or wrong ("Yritä ensin": one attempt each), never from one field of several.
     const fields = [...task.querySelectorAll('form.long-check')], checked = new Set();
