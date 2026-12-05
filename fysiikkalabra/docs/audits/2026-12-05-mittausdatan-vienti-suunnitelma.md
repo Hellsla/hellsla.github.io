@@ -81,7 +81,7 @@ downloads.vernier.com, graphicalanalysis.app), tämä luku tarkistetaan lähteis
 | # | Kysymys | Tulos | Tila | Lähde (luettu 2026-12-05) |
 |---|---|---|---|---|
 | 1 | Aukeaako CSV? | Yhteenveto: GA avaa CSV:n (työpöytä: Uusi koe → Valitse tiedosto / Tiedosto → Avaa, tiedostotyypiksi CSV). Omat tiedostot .gambl/.ambl eivät tuo dataa suoraan; vienti CSV:nä. Tuki avautuu ilmaisessa ja Prossa. | OLETUS | https://www.vernier.com/til/17401 ; https://www.vernier.com/til/12770 ; https://www.vernier.com/til/4037 |
-| 2 | CSV:n rakenne | Yhteenveto: "Graphical Analysis odottaa jokaiselle sarakkeelle otsikon muodossa `Data Set 1: Nimi(yksikkö)`", esim. `Data Set 1: Time(s)`, `Data Set 1: Position(m)`; yksikkö nimen jäljessä sulkeissa ilman väliä; vältä turhaa välimerkkiä; tarkista vertaamalla GA:sta vietyyn CSV:hen. Otsikkorivin ylä-metarivejä, X/Y-rooleja, kokorajoja tai esimerkkitiedostoa ei löytynyt. Artikkeli on noin 3,5 v vanha: voi koskea vanhaa versiota. | OLETUS | https://www.vernier.com/til/17401 |
+| 2 | CSV:n rakenne | **KUMOTTU muotokokeessa 2026-12-05 (luku 4.1):** `Data Set 1:` -otsikko ei jäsenny nimeksi ja yksiköksi. Alkuperäinen yhteenveto: "Graphical Analysis odottaa jokaiselle sarakkeelle otsikon muodossa `Data Set 1: Nimi(yksikkö)`", esim. `Data Set 1: Time(s)`, `Data Set 1: Position(m)`; yksikkö nimen jäljessä sulkeissa ilman väliä; vältä turhaa välimerkkiä; tarkista vertaamalla GA:sta vietyyn CSV:hen. Otsikkorivin ylä-metarivejä, X/Y-rooleja, kokorajoja tai esimerkkitiedostoa ei löytynyt. Artikkeli on noin 3,5 v vanha: voi koskea vanhaa versiota. | OLETUS | https://www.vernier.com/til/17401 |
 | 3 | Desimaalierotin, erotinmerkki, merkistö, rivinvaihto | Ei löytynyt. Oletus: pilkkuerotin, desimaalipiste, UTF-8 ilman BOM:ia, LF. Seuraako sovellus laitteen aluetta, ei tiedossa. | OLETUS | – |
 | 4 | Avaus puhelimella | Yhteenveto: iOS/iPadOS-sovellus "ei tunnista CSV-tiedostoa tuotavaksi"; Vernier kutsui sitä virheeksi, jonka korjaus tulee myöhemmin; kierto: liitä arvot taulukosta leikepöydän kautta. Artikkeli noin 6 v vanha, nykytilaa ei löytynyt. Androidista, Chromebookista, jakamisvalikosta tai tiedostokäsittelijän rekisteröinnistä ei löytynyt mitään. | OLETUS | https://www.vernier.com/til/4477 |
 | 5 | Voiko sivu avata GA:n suoraan (URL-skeema, syvälinkki, URL-parametri, vedä ja pudota)? | Ei löytynyt mitään. **Ei lupailla**: oletetaan "lataa, sitten avaa itse". | OLETUS | – |
@@ -95,6 +95,12 @@ Sisältö käyttää GA Proa jo nyt (esim. fy8-9 ja fy8-6: valinnat **Käyrän s
 ## 4. Tiedoston tarkka muoto
 
 ### 4.1 Suositeltu muoto V1 (kunnes PR 0 vahvistaa tai kumoaa)
+
+**Muotokokeen tulos 2026-12-05 (PR 0, erä 1; `docs/audits/2026-12-05-mittausdata-muotokoe/`): V1 ei kelpaa sellaisenaan.** Opettajan kokeessa
+(selainversio, suomenkielinen käyttöliittymä) tiedosto aukesi, mutta sarakkeen Nimi-kenttä oli kirjaimellisesti `Data Set 1: p(kPa)` ja Yksiköt-kenttä tyhjä:
+`Data Set 1: Nimi(yksikkö)` ei jäsenny nimeksi ja yksiköksi (luvun 3 kohdan 2 oletus oli väärä tässä versiossa). Alla oleva V1-esimerkki ja säännön 3 `Data Set 1:` -etuliite ovat
+siksi **kumottuja**. Erä 2 testaa otsikot a `h (m),p (kPa)`, b `h,p` + yksikkörivi `m,kPa`, c `Syvyys h (m),Paine p (kPa)` ja d `h,p`; voittaja
+kirjataan tähän ja V2:n tilalle. `#`-metarivin toimivuutta ei ole kerrottu, joten sitä ei lisätä.
 Tiedostonimi: `ruukkilabra-fy3-4-koe3-simuloitu-hajonta.csv` (ASCII, ei välilyöntejä; ilman hajontaa `…-simuloitu.csv`).
 Sisältö (todellinen esimerkki, `rho=1240`, `h` = 4, 8, 12, 16, 20 m, hajonta päällä; luvut tuotettu luvun 6 algoritmilla):
 

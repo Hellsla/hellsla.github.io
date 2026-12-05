@@ -8,66 +8,82 @@ Tämä on pelkkä koe: sivustolla ei ole vielä mitään vientiä, eikä tähän
 Suunnitelman tiedot Vernierin tiedostomuodosta ovat oletuksia, joita ei ole voitu tarkistaa. Koe kertoo, millaisen CSV-tiedoston
 Graphical Analysis Pro (GA Pro) avaa, jotta sivun lataama tiedosto voidaan tehdä oikeanlaiseksi ennen kuin yhtään koodia kirjoitetaan.
 
-## Tiedostot (kansiossa)
+## Erä 1: tulos (opettaja 2026-12-05, selainversio, suomenkielinen käyttöliittymä)
 
-Molemmissa on sama data: fy3-4:n Kuolleenmeren veden tiheys -koe, $\rho = 1240\,\text{kg/m}^3$, syvyydet $4$–$20\,\text{m}$, paine
-kPa. Mukana on sisäänrakennettu simuloitu hajonta (σ = 1,0 kPa, rajaus ±2σ, deterministinen). Odotettu sovitus: kulmakerroin
-$12{,}165\,\text{kPa/m}$, vakiotermi $101{,}34\,\text{kPa}$, jäännöskeskihajonta $1{,}57\,\text{kPa}$.
+Tiedostot `ruukkilabra-fy3-4-koe3-simuloitu-hajonta.csv` (otsikko `Data Set 1: h(m),Data Set 1: p(kPa)`) ja metarivillinen
+`…-metarivi-…` olivat erä 1. Tulos kuvakaappauksesta (sarakkeen ominaisuudet):
 
-| Tiedosto | Sisältö |
-|---|---|
-| `ruukkilabra-fy3-4-koe3-simuloitu-hajonta.csv` | otsikkorivi `Data Set 1: h(m),Data Set 1: p(kPa)` ja 5 datariviä, **ei** metariviä |
-| `ruukkilabra-fy3-4-koe3-metarivi-simuloitu-hajonta.csv` | sama, mutta ensimmäisenä rivinä `# simuloitu data, ruukkilab.fi, mittausvirhe: kyllä` |
+- Tiedosto **aukeaa**.
+- Sarakkeen **Nimi**-kenttä on kirjaimellisesti `Data Set 1: p(kPa)` ja **Yksiköt**-kenttä on tyhjä: muoto `Data Set 1: Nimi(yksikkö)` ei jäsenny
+  nimeksi ja yksiköksi tässä versiossa. Opettaja: "nimi on turhan erikoinen".
+- Metarivin (`#`) tulosta ei ole kerrottu; sitä ei lisätä ennen kuin opettaja kertoo, että se toimii.
 
-Muoto: UTF-8 ilman BOM:ia, rivinvaihto LF, erotin pilkku, desimaalierotin piste.
+Seuraus: otsikon muotoa `Data Set 1: …` ei käytetä. Erä 1:n tiedostot ovat kansiossa vertailua varten.
 
-| h (m) | p (kPa) |
-|---|---|
-| 4 | 151,7 |
-| 8 | 196,8 |
-| 12 | 246,6 |
-| 16 | 296,2 |
-| 20 | 345,3 |
+## Erä 2: neljä otsikkovarianttia samasta datasta
 
-## Tee näin
+Sama data kuin erässä 1: fy3-4:n Kuolleenmeren veden tiheys -koe, $\rho = 1240\,\text{kg/m}^3$, syvyydet $4$–$20\,\text{m}$, paine kPa, sisäänrakennettu
+simuloitu hajonta (σ = 1,0 kPa, rajaus ±2σ, deterministinen). Odotettu sovitus: kulmakerroin $12{,}165\,\text{kPa/m}$,
+vakiotermi $101{,}34\,\text{kPa}$, jäännöskeskihajonta $1{,}57\,\text{kPa}$. Ei metariviä. UTF-8 ilman BOM:ia, LF, erotin pilkku,
+desimaalierotin piste.
 
-Aloita **ilman metariviä** olevasta tiedostosta, sitten metarivillinen. Jos käytettävissä on useita laitteita, kokeile ainakin
-työpöytä tai web (pääohjelma); puhelin on toissijainen.
+| Tiedosto | Ensimmäiset rivit | Idea |
+|---|---|---|
+| `…-koe3-a-simuloitu-hajonta.csv` | `h (m),p (kPa)` | nimi ja yksikkö samassa solussa, välilyönti ennen sulkua, ei `Data Set 1:` -etuliitettä |
+| `…-koe3-b-simuloitu-hajonta.csv` | `h,p` ja toisena rivinä `m,kPa`, sitten data | yksiköt omalla rivillään |
+| `…-koe3-c-simuloitu-hajonta.csv` | `Syvyys h (m),Paine p (kPa)` | pitkä nimi suureen sanalla |
+| `…-koe3-d-simuloitu-hajonta.csv` | `h,p` | ei yksiköitä (käyttäjä kirjoittaa ne itse) |
 
-1. Avaa Graphical Analysis Pro ja tuo tiedosto (esim. Tiedosto → Avaa tai Uusi koe → Valitse tiedosto; oikea reitti on osa kokeen tulosta).
-2. Katso:
-   - **Aukeaako?** Tuleeko virheilmoitus, tyhjä taulukko vai kaksi saraketta ja 5 riviä?
-   - **Sarakkeiden nimet ja yksiköt.** Näkyykö `h` yksikkönä `m` ja `p` yksikkönä `kPa`? Onko nimessä esim. `Data Set 1:` mukana?
-   - **Desimaalierotin.** Onko `151,7` luettu lukuna 151,7 (ei 1517 eikä tekstinä)? Vaikuttaako laitteen kieliasetus (suomi)?
-   - **`#`-rivi.** Ohittaako GA metarivin hiljaa, näyttääkö sen datana tai otsikkona vai estääkö se avaamisen?
-   - **X ja Y.** Onko `h` valittu valmiiksi x-akselille ja `p` y-akselille?
-3. Sovita suora: **Käyrän sovitus** → **Lineaarinen**. Kirjaa kulmakerroin ja vakiotermi. Odotus: noin $12{,}165$ ja noin $101{,}34$.
-4. Jos tiedosto ei aukea: kokeile avata se myös tavallisella taulukko-ohjelmalla ja kerro, näkyykö siellä oikein. Voit myös kokeilla
-   liittää arvot GA:han leikepöydän kautta (kopioi taulukko).
+Kaikissa on 5 datariviä: `4,151.7`, `8,196.8`, `12,246.6`, `16,296.2`, `20,345.3`.
 
-## Lomake tuloksille (kopioi vastaukseksi)
+### Tee näin (jokaiselle a–d, samalla laitteella ja ohjelmalla kuin erässä 1)
+
+1. Avaa tiedosto Graphical Analysis Prossa samaa reittiä kuin erässä 1.
+2. Avaa sarakkeen ominaisuudet ja katso **Nimi**- ja **Yksiköt**-kentät kummallekin sarakkeelle.
+3. Katso kuvaajan akselien nimet (näkyykö nimi ja yksikkö, esim. `p (kPa)`).
+4. Katso, onko rivejä 5 (ei 6 eikä 4). Varianttia b varten: onko `m,kPa` luettu yksiköiksi vai datariviksi (tai tekstiksi) ja tuliko sarakkeista lukuja.
+5. Katso desimaalit: onko `151.7` luettu lukuna 151,7.
+6. Sovita suora: **Käyrän sovitus** → **Lineaarinen**. Odotus: kulmakerroin noin $12{,}165$ ja vakiotermi noin $101{,}34$.
+
+### Lomake tuloksille (kopioi vastaukseksi)
 
 ```
-Laite ja ohjelma (esim. Windows, GA Pro 5.x / web / iPad): 
-Tiedosto 1 (ilman metariviä):
-  aukesi (kyllä / ei / virhe, mikä):
-  sarakkeiden nimet ja yksiköt (näkyvät sellaisenaan / muuten, miten):
-  desimaalit oikein (kyllä / ei, miten väärin):
-  X/Y oikein valittu (kyllä / ei):
-  sovitus: kulmakerroin = , vakiotermi = 
-Tiedosto 2 (metarivi):
+Laite ja ohjelma:
+Variantti a  (h (m),p (kPa)):
   aukesi (kyllä / ei / virhe):
-  metarivi (ohitettiin / näkyy datana / näkyy otsikkona / esti avauksen):
-  muut erot tiedostoon 1 verrattuna:
-Avaamisen reitti (valikot, jotka painoit):
-Oliko mitään yllättävää? (esim. tiedoston nimi muuttui, GA kysyi erotinmerkkiä):
+  Nimi-kenttä (h, p):       Yksiköt-kenttä (m, kPa):
+  akselien nimet kuvaajassa:
+  rivejä / luvut lukuina (kyllä / ei):
+  sovitus: kulmakerroin = , vakiotermi = 
+Variantti b  (h,p + rivi m,kPa):
+  aukesi:
+  Nimi-kenttä:              Yksiköt-kenttä:
+  luettiinko m,kPa yksiköiksi (kyllä / datariviksi / tekstiksi / muuten):
+  akselien nimet:
+  rivejä / luvut lukuina:
+  sovitus: kulmakerroin = , vakiotermi = 
+Variantti c  (Syvyys h (m),Paine p (kPa)):
+  aukesi:
+  Nimi-kenttä:              Yksiköt-kenttä:
+  akselien nimet:
+  rivejä / luvut lukuina:
+  sovitus: kulmakerroin = , vakiotermi = 
+Variantti d  (h,p):
+  aukesi:
+  Nimi-kenttä:              Yksiköt-kenttä:
+  akselien nimet:
+  rivejä / luvut lukuina:
+  sovitus: kulmakerroin = , vakiotermi = 
+Paras variantti (mikä antaa Nimi- ja Yksiköt-kentät oikein tai tarpeeksi hyvin):
+Metarivi `# …`: toimiiko? (ei kokeiltu ennen kuin opettaja pyytää):
+Muuta huomattavaa:
 ```
 
-## Mitä tuloksella tehdään
+### Mitä tuloksella tehdään
 
-- Ilman metariviä aukeaa ja `#`-rivin kanssa myös: tiedostoon lisätään metarivi (B 261, suunnitelman P1).
-- Ilman metariviä aukeaa, mutta `#`-rivi rikkoo: ei metariviä, rehellisyysmerkintä vain tiedoston nimessä ja tilarivillä.
-- Vain jokin toinen muoto aukeaa (otsikko ilman `Data Set 1:`, erotin `;` ja desimaalipilkku, TSV): kerro, niin tehdään niistä uusi koe
-  (suunnitelman luku 4.2, V2–V4).
-- Kumpikaan ei aukea mutta leikepöydältä liittäminen toimii: painike muutetaan kopiointiin tai tiedostomuoto vaihdetaan.
-- Tulos kirjataan tähän kansioon tiedostoon `tulos.md` (koordinaattori), ja suunnitelman luku 3 päivitetään siitä.
+- Jokin variantti antaa Nimi = `p` ja Yksiköt = `kPa` (tai kuvaajan akselin `p (kPa)`): siitä tulee viennin muoto (`EXPORT_FORMAT`).
+- Vain a tai c näyttää yksikön akselilla, vaikka Yksiköt-kenttä jää tyhjäksi: valitaan se, jossa nimi on opiskelijalle selvin.
+- Vain d toimii: tiedostossa ei ole yksiköitä, ja tehtävän teksti kertoo yksiköt (h metreinä, p kilopascaleina).
+- Kumpikaan ei jäsenny: kokeillaan erotin `;` ja desimaalipilkku tai TSV (suunnitelman luku 4.2, V3 ja V4) tai leikepöytäreitti.
+- Metarivi lisätään vain, jos opettaja kertoo sen toimivan (B 261).
+- Tulos kirjataan tähän kansioon tiedostoon `tulos.md` (koordinaattori).
