@@ -3322,6 +3322,17 @@
     "print_1": "Tulosta nidontatiedosto. Paperi on A4. Tulosta molemmille puolille ja käännä arkki lyhyen reunan ympäri. Valitse tulostimesta vain taitto ja nidonta, ei vihkotulostusta.",
     "print_2": "Jos et nido, tulosta A5-sivut vihkotulostuksena tai kaksi sivua arkille. Taita ja nido käsin. Tulosta väreillä, koska kuvissa on värejä."
   },
+  "korjaukset": {
+    "title": "Korjausluettelo",
+    "lead": "Tässä ovat vihkojen virheet, jotka on korjattu. Uusin PDF-versio on {{version}}.",
+    "none": "Korjauksia ei ole vielä.",
+    "link": "Korjausluettelo (PDF-versio {{version}})",
+    "col_lesson": "Luku",
+    "col_wrong": "Mikä oli väärin",
+    "col_right": "Mikä on oikein",
+    "col_date": "Päivä",
+    "col_version": "PDF-versio"
+  },
   "teacher": {
     "title": "Työkalut",
     "lead": "Opettajan työkalut: luokan näyttö ja palautusten arviointi omalla koneella.",
