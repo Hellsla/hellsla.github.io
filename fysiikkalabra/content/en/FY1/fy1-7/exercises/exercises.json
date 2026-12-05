@@ -125,6 +125,37 @@
       "hints": [
         "The value is found in the MAFY table under *Tiheyksiä* (densities), densities of solids."
       ]
+    },
+    {
+      "id": "fy1-7-L1-10",
+      "level": 1,
+      "text": "An ordinary school classroom has a floor area of about $60\\,\\text{m}^2$. First estimate in your head the order of magnitude of the mass of the air in the room.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{2}\\,\\text{kg}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{1}\\,\\text{kg}$",
+          "feedback": "This would need the air density to be only about $0{,}06\\,\\text{kg/m}^3$, some twenty times smaller than the MAFY value $1{,}29\\,\\text{kg/m}^3$. Air is thin, but it has mass: $1\\,\\text{m}^3$ weighs more than a kilogram."
+        },
+        {
+          "text": "$10^{2}\\,\\text{kg}$",
+          "feedback": "Correct: the volume is about $60\\,\\text{m}^2 \\cdot 3\\,\\text{m} = 180\\,\\text{m}^3$ and the density of air about $1\\,\\text{kg/m}^3$, so the mass is hundreds of kilograms.",
+          "correct": true
+        },
+        {
+          "text": "$10^{3}\\,\\text{kg}$",
+          "feedback": "This would need a density of about $5{,}6\\,\\text{kg/m}^3$, four times the MAFY value. Check that the volume or the density has not become ten times too large."
+        },
+        {
+          "text": "$10^{5}\\,\\text{kg}$",
+          "feedback": "This is the mass if the room were filled with water ($1000\\,\\text{kg/m}^3 \\cdot 180\\,\\text{m}^3 = 1{,}8\\cdot10^{5}\\,\\text{kg}$). The density of air is about a thousandth of that of water."
+        }
+      ]
     }
   ],
   "level2": [

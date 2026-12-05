@@ -233,3 +233,14 @@ We also check the quantity on the vertical axis: in graph B it is the speed $v$.
 **Substitution:** $s = 1482.3\,\tfrac{\text{m}}{\text{s}} \cdot 2.0\,\text{s} = 2964.6\,\text{m} = 2.9646\,\text{km}$
 **Answer:** $3.0\,\text{km}$ (more precisely $2.96\,\text{km}$), two significant figures as in the time $2.0\,\text{s}$. Depending on the table value, the answer is accepted within about $\pm 4\,\%$.
 **Reasonableness:** Sound travels about $1.5\,\text{km}$ per second in water, over four times faster than in air (about $343\,\text{m/s}$), so in two seconds the distance is about $3\,\text{km}$.
+
+## fy1-5-L2-09
+**Find:** the order of magnitude of the walking time $t$ in seconds.
+**Principle:** In uniform motion the distance is speed times time, $s = vt$, so the time is the distance divided by the speed. The walking is assumed steady with no breaks. For an order of magnitude the right power of ten is enough.
+**Model answer:** **Assumptions.** Distance $s = 180\,\text{km}$ (given). Everyday walking speed $v \approx 5\,\text{km/h}$ (everyday experience: about five kilometres per hour, reasonable range $4\ldots6\,\text{km/h}$).
+**Conversion.** $1\,\text{h} = 3600\,\text{s}$, so $36\,\text{h} = 36 \cdot 3600\,\text{s}$.
+**Formula in symbols.** $s = vt$, so $t = \dfrac{s}{v}$.
+**Estimate in the head.** $t \approx 180\,\text{km} : 5\,\text{km/h} = 36\,\text{h}$ and $36 \cdot 3600\,\text{s} \approx 1 \cdot 10^{5}\,\text{s}$, so about $10^{5}\,\text{s}$.
+**More exact calculation.** $t = \dfrac{180\,\text{km}}{5\,\text{km/h}} = 36\,\text{h} = 36 \cdot 3600\,\text{s} = 129\,600\,\text{s} = 1.3 \cdot 10^{5}\,\text{s}$. The factor 1.3 is below 3, so the order of magnitude is $10^{5}\,\text{s}$.
+**Answer:** $10^{5}\,\text{s}$; reasoning $t = s/v$ and hours to seconds with the factor $3600$.
+**Reasonableness:** With other assumptions ($v = 4\ldots6\,\text{km/h}$) the time is $108\,000\ldots162\,000\,\text{s}$, always the same order of magnitude $10^{5}\,\text{s}$. The result is sensible: $36\,\text{h}$ is a day and a half, which fits walking hundreds of kilometres without breaks or sleep.

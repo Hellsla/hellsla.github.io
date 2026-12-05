@@ -225,3 +225,14 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 **Sijoitus:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109{,}08$
 **Vastaus:** $k \approx 109$, kolme merkitsevää numeroa kuten taulukon arvoissa. Arvot ovat MAFY-taulukosta (Aurinkokunta); vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Suuruusluokat ovat $10^{5}\,\text{km}$ ja $10^{3}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ täsmää tähän, ja Aurinko on tunnetusti Maata satakunta kertaa leveämpi.
+
+## fy1-1-L1-11
+**Kysytty:** hiuksen paksuuden matkalle vierekkäin mahtuvien vetyatomien lukumäärän $N$ suuruusluokka.
+**Periaate:** Kun atomit ovat jonossa vierekkäin, jonon pituus on atomien lukumäärä kertaa yhden halkaisija. Lukumäärä saadaan siis jakamalla pituus halkaisijalla, kuten kokojen suhde.
+**Mallivastaus:**
+**Oletukset.** Vetyatomin halkaisija $d_\text{atomi} = 1\cdot10^{-10}\,\text{m}$ ja hiuksen paksuus $d_\text{hius} = 7\cdot10^{-5}\,\text{m}$ (annettu). Atomit ovat kosketuksissa toisiinsa; todellinen hius vaihtelee välillä $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$ (ohuesta paksuun hiukseen) ja atomin halkaisija välillä $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$.
+**Kaava symbolein.** $d_\text{hius} = N\,d_\text{atomi}$, joten $N = \dfrac{d_\text{hius}}{d_\text{atomi}}$.
+**Arvio päässä.** $N \approx 10^{-4}\,\text{m} : 10^{-10}\,\text{m} = 10^{6}$ eli noin miljoona.
+**Tarkempi lasku.** $N = \dfrac{7\cdot10^{-5}\,\text{m}}{1\cdot10^{-10}\,\text{m}} = 7\cdot10^{5}$. Kerroin $7$ on yli $3$, joten suuruusluokka on $10^{6}$.
+**Vastaus:** $10^{6}$.
+**Järkevyys:** Eri oletuksilla ($d_\text{hius} = 5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, $d_\text{atomi} = 0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$) lukumäärä on $4{,}5\cdot10^{5}\ldots1{,}1\cdot10^{6}$ eli aina sama suuruusluokka. Tulos sopii siihen, että hius on lähes silmin nähtävän ohut ja atomi on noin $10^{5}$ kertaa pienempi kuin hius: viisi kymmenpotenssin askelta.

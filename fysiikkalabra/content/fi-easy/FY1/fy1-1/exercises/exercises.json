@@ -138,6 +138,37 @@
       "hints": [
         "Arvot ovat MAFY-taulukon taulukossa *Aurinkokunta*."
       ]
+    },
+    {
+      "id": "fy1-1-L1-11",
+      "level": 1,
+      "text": "Vetyatomin halkaisija on noin $1\\cdot10^{-10}\\,\\text{m}$. Hiuksen paksuus on noin $7\\cdot10^{-5}\\,\\text{m}$. Vetyatomit laitetaan jonoon vierekkäin. Jono on yhtä pitkä kuin hiuksen paksuus. Arvioi ensin päässä, minkä suuruusluokan lukumäärä atomeja jonoon mahtuu. Suuruusluokka on lähin kymmenpotenssi.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{6}\\,\\text{kpl}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{2}\\,\\text{kpl}$",
+          "feedback": "Tämä vaatisi, että atomi olisi noin $7\\cdot10^{-7}\\,\\text{m}$ leveä. Se on bakteerin koko ja noin $7000$ kertaa liian suuri. Atomi on paljon pienempi kuin bakteeri."
+        },
+        {
+          "text": "$10^{4}\\,\\text{kpl}$",
+          "feedback": "Tämä vaatisi, että atomi olisi noin $7\\cdot10^{-9}\\,\\text{m}$ leveä. Se on noin $70$ kertaa suurempi kuin vetyatomi. Tarkista, että luit kymmenpotenssien eron (viisi askelta) oikein."
+        },
+        {
+          "text": "$10^{6}\\,\\text{kpl}$",
+          "feedback": "Oikein: atomien määrä on $N = d_\\text{hius}/d_\\text{atomi} \\approx 7\\cdot10^{-5}\\,\\text{m} : 10^{-10}\\,\\text{m} = 7\\cdot10^{5}$. Kerroin $7$ on yli $3$, joten suuruusluokka on $10^{6}$, noin miljoona.",
+          "correct": true
+        },
+        {
+          "text": "$10^{8}\\,\\text{kpl}$",
+          "feedback": "Tämä vaatisi, että atomi olisi vain noin $7\\cdot10^{-13}\\,\\text{m}$ leveä. Se on yli sata kertaa pienempi kuin vetyatomi, melkein ytimen kokoinen. Atomin leveys on suuruusluokkaa $10^{-10}\\,\\text{m}$."
+        }
+      ]
     }
   ],
   "level2": [

@@ -125,6 +125,37 @@
       "hints": [
         "The value is found in the MAFY table under *Aurinkokunta* (the Solar System)."
       ]
+    },
+    {
+      "id": "fy1-6-L1-10",
+      "level": 1,
+      "text": "A stone is dropped from rest from a bridge and hits the water $2.0\\,\\text{s}$ later. Air resistance is ignored. First estimate in your head the order of magnitude of the speed at which the stone hits the water.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{1}\\,\\text{m/s}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-1}\\,\\text{m/s}$",
+          "feedback": "This would need a speed of $v = t/g \\approx 0.2\\,\\text{m/s}$, slower than walking. The formula is $v = g\\,t$: $g$ is a factor, not a divisor, and the speed grows every second."
+        },
+        {
+          "text": "$10^{0}\\,\\text{m/s}$",
+          "feedback": "This would need a speed of $v \\approx t = 2.0\\,\\text{m/s}$, that is, $g$ would be only about $1\\,\\text{m/s}^2$. The free-fall acceleration is $9.81\\,\\text{m/s}^2$, so the speed grows by almost ten metres per second every second."
+        },
+        {
+          "text": "$10^{1}\\,\\text{m/s}$",
+          "feedback": "Correct: $v = g\\,t \\approx 10\\,\\text{m/s}^2 \\cdot 2\\,\\text{s} = 20\\,\\text{m/s}$, more exactly $19.6\\,\\text{m/s}$, about $70\\,\\text{km/h}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{3}\\,\\text{m/s}$",
+          "feedback": "This is $v = g\\,t$ in $\\text{cm/s}$: $1962\\,\\text{cm/s}$. The unit changed but the number stayed: $10^{3}\\,\\text{m/s}$ would be $3600\\,\\text{km/h}$, faster than sound."
+        }
+      ]
     }
   ],
   "level2": [

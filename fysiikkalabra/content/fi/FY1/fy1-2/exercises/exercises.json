@@ -303,6 +303,57 @@
       "answer": 0.0001,
       "unit": "%",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy1-2-L2-09",
+      "level": 2,
+      "text": "Tietokoneen prosessorin kellotaajuus on $3{,}2\\,\\text{GHz}$ eli prosessori suorittaa niin monta kellojaksoa sekunnissa. Signaali etenee prosessorin piirillä korkeintaan valon nopeudella $c = 2{,}998\\cdot10^{8}\\,\\text{m/s}$. Arvioi ensin päässä, minkä suuruusluokan matkan valo kulkee yhden kellojakson aikana.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-1}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-4}\\,\\text{m}$",
+          "feedback": "Tulos syntyy, kun matka lasketaan kilometreinä ($c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$ antaa $9{,}4\\cdot10^{-5}$) ja yksikkö unohtuu: luku $9{,}4\\cdot10^{-5}$ on kilometreinä. Metreinä matka on tuhatkertainen, $9{,}4\\cdot10^{-2}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, jos $1\\,\\text{GHz}$ muunnetaan väärin $10^{10}\\,\\text{Hz}$:ksi. Silloin $f = 3{,}2\\cdot10^{10}\\,\\text{Hz}$ ja $s = \\tfrac{c}{f} = 9{,}4\\cdot10^{-3}\\,\\text{m}$. Giga on kuitenkin $10^{9}$."
+        },
+        {
+          "text": "$10^{-1}\\,\\text{m}$",
+          "feedback": "Oikein: jakson kesto on $t = \\tfrac{1}{f} = \\tfrac{1}{3{,}2\\cdot10^{9}\\,\\text{Hz}} = 3{,}1\\cdot10^{-10}\\,\\text{s}$ ja matka $s = ct = \\tfrac{c}{f} = 9{,}4\\cdot10^{-2}\\,\\text{m}$, noin kymmenen senttimetriä.",
+          "correct": true
+        },
+        {
+          "text": "$10^{0}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, jos $1\\,\\text{GHz}$ muunnetaan väärin $10^{8}\\,\\text{Hz}$:ksi. Silloin $f = 3{,}2\\cdot10^{8}\\,\\text{Hz}$ ja $s = \\tfrac{c}{f} = 0{,}94\\,\\text{m}$. Giga on kuitenkin $10^{9}$."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Matka on valon nopeus kertaa taajuus, $s = cf$.",
+          "feedback": "Yksiköt paljastavat virheen: $\\text{m/s}\\cdot\\text{1/s} = \\text{m/s}^2$, ei pituus. Luku olisi $c f = 9{,}6\\cdot10^{17}$."
+        },
+        {
+          "text": "Jakson kesto on $\\tfrac{1}{f}$ ja matka $s = \\tfrac{c}{f}$, kun $\\text{GHz}$ on muunnettu hertseiksi.",
+          "feedback": "Oikein: kellojakso on taajuuden käänteisluku ja valo etenee tasaisella nopeudella $c$, joten $s = ct = \\tfrac{c}{f}$.",
+          "correct": true
+        },
+        {
+          "text": "Jakso on niin lyhyt, ettei valo ehdi kulkea edes millimetriä.",
+          "feedback": "Jakso $3{,}1\\cdot10^{-10}\\,\\text{s}$ on lyhyt, mutta valo on nopea: matka on $9{,}4\\cdot10^{-2}\\,\\text{m} = 94\\,\\text{mm}$, siis paljon yli millimetri."
+        },
+        {
+          "text": "Taajuus $3{,}2$ kertoo jaksojen määrän, joten matka on $s = c \\cdot 3{,}2$.",
+          "feedback": "Luku $3{,}2$ ei ole jaksojen määrä sekunnissa: $\\text{GHz}$ on $10^{9}\\,\\text{Hz}$. Tämä antaisi matkan $9{,}6\\cdot10^{8}\\,\\text{m}$, yli kolmanneksen etäisyydestä Kuuhun."
+        }
+      ]
     }
   ],
   "level3": [

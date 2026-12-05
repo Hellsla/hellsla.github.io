@@ -56,4 +56,10 @@ a["fy1-3-L1-09"] = round((mean([1.004, 1.012, 1.008, 1.014, 1.012]) - 0.998206) 
 # FY1-A3 (work queue 19; level 3 since the audit of 2026-12-01, was L2-09): CERN OPERA, s = 730 km, dt = 60 ns
 _t = 730e3 / 2.998e8                              # t = s/c = 2,435e-3 s
 a["fy1-3-L3-06"] = 60e-9 / _t * 100               # dt/t = 2,46e-5 = 0,00246 % -> 0,0025 %; c·dt = 18 m
+# fy1-3-L1-10 (suuruusluokkatehtävä, ei tulostettavaa): viitearvio ja puolustettavat ääripäät (R1, R2)
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+_rho = 998.2                                                       # MAFY: water 20 °C 0,998206 g/cm³ = 998,2 kg/m³
+_ref = _rho * 0.150; _lo = _rho * 0.100; _hi = _rho * 0.250        # V = 150 l (100...250 l), 1 l = 1e-3 m³: 149,7 kg (100...250 kg)
+assert decade(_lo) == decade(_ref) == decade(_hi) == 2 and not 2.5 <= mant(_ref) < 3.5
 print(json.dumps(a))

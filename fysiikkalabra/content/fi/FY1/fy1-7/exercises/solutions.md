@@ -389,3 +389,19 @@ Varmaan tunnistamiseen tarvitaan muita ominaisuuksia, kuten väri, läpinäkyvyy
 - laskin ennusteen mallilla ja vertasin sitä annettuun arvoon $25{,}00\,\text{kg}$
 - sanoin, ettei tiheys yksin aina tunnista ainetta, koska esimerkiksi lasilla ja alumiinilla on simulaatiossa sama tiheys tai kappale voi olla ontto tai seos
 
+## fy1-7-L1-10
+**Kysytty:** ilmamassan $m$ suuruusluokka luokkahuoneessa.
+**Periaate:** Ilmalla on tiheys, joten ilmamäärän massa on tiheys kertaa tilavuus, $m = \rho V$. Suuruusluokan arvioimiseen ei tarvita tarkkoja mittoja: riittää, että tilavuus ja tiheys ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Lattia-ala $A = 60\,\text{m}^2$ (annettu). Huoneen korkeus $h \approx 3\,\text{m}$ (arkikokemus: oven korkeus on noin $2\,\text{m}$ ja katto on oven yläpuolella lähes puolitoista oven korkeutta; järkevä väli $2{,}5\ldots3{,}5\,\text{m}$). Ilman tiheys $\rho = 1{,}29\,\text{kg/m}^3$ (MAFY, normaalipaine ja $0\,^\circ\text{C}$; huoneessa lämpimämpää, $15\,^\circ\text{C}$:ssa MAFY antaa $1{,}226\,\text{kg/m}^3$).
+
+**Kaava symbolein.** $V = A\,h$ ja $m = \rho V = \rho A h$.
+
+**Arvio päässä.** $\rho \approx 1\,\text{kg/m}^3$ ja $V \approx 200\,\text{m}^3$ antavat $m \approx 2\cdot10^{2}\,\text{kg}$, siis noin $10^{2}\,\text{kg}$.
+
+**Tarkempi lasku.** $V = 60\,\text{m}^2 \cdot 3\,\text{m} = 180\,\text{m}^3$ ja $m = 1{,}29\,\text{kg/m}^3 \cdot 180\,\text{m}^3 = 232\,\text{kg} = 2{,}3\cdot10^{2}\,\text{kg}$. Kerroin $2{,}3$ on alle $3$, joten suuruusluokka on $10^{2}\,\text{kg}$.
+
+**Vastaus:** $10^{2}\,\text{kg}$.
+
+**Järkevyys:** Eri oletuksilla ($h = 2{,}5\ldots3{,}5\,\text{m}$, $\rho = 1{,}2\ldots1{,}29\,\text{kg/m}^3$) tulos on $180\ldots270\,\text{kg}$ eli aina sama suuruusluokka. Luku on järkevä: pienen auton massa on noin $10^{3}\,\text{kg}$, ja luokan ilma painaa kymmenesosan siitä, koska ilma on tuhat kertaa vettä ohuempaa mutta huone on iso.

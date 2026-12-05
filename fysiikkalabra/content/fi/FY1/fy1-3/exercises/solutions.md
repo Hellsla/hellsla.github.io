@@ -294,3 +294,15 @@ Poikkeava tulos voi kuitenkin olla merkki uudesta fysiikasta, joten sitä ei hyl
 **Vastaus:** Suhteellinen poikkeama on $\dfrac{\Delta t}{t} \approx 0{,}0025\,\%$ eli $2{,}5\cdot10^{-5}$ (laskettu arvo $0{,}00246\,\%$), kaksi merkitsevää numeroa, koska poikkeama $60\,\text{ns}$ on annettu kahden numeron tarkkuudella.
 
 **Järkevyys:** Valo kulkee kilometrin noin $3{,}3\,\mu\text{s}$:ssa, joten $730\,\text{km}$:iin kuluu noin $730 \cdot 3{,}3\,\mu\text{s} \approx 2{,}4\,\text{ms}$. Poikkeama $60\,\text{ns}$ on noin $40\,000$ kertaa pienempi kuin kulkuaika, mikä vastaa suhdetta $2{,}5\cdot10^{-5}$. Siksi tulosta pidettiin uskottavana vasta, kun ajoituksen tarkkuus oli varmistettu.
+
+## fy1-3-L1-10
+**Kysytty:** ammeessa olevan veden massan $m$ suuruusluokka.
+**Periaate:** Vedellä on tiheys, joten veden massa on tiheys kertaa tilavuus, $m = \rho V$. Suuruusluokan arvioon riittää, että tilavuus ja tiheys ovat oikeaa kymmenpotenssia.
+**Mallivastaus:**
+**Oletukset.** Täyteen ammeeseen mahtuu $V \approx 150\,\text{l}$ (arkikokemus: vesiämpäri on noin $10\,\text{l}$ ja amme vie noin $15$ ämpärillistä; järkevä väli $100\ldots250\,\text{l}$). Veden tiheys $\rho = 0{,}998206\,\text{g/cm}^3 = 998{,}2\,\text{kg/m}^3$ (MAFY, $20\,{}^\circ\text{C}$).
+**Muunnos.** $1\,\text{l} = 10^{-3}\,\text{m}^3$, joten $150\,\text{l} = 0{,}150\,\text{m}^3$.
+**Kaava symbolein.** $m = \rho V$.
+**Arvio päässä.** $\rho \approx 1000\,\text{kg/m}^3$ ja $V \approx 0{,}15\,\text{m}^3$ antavat $m \approx 150\,\text{kg}$, siis noin $10^{2}\,\text{kg}$.
+**Tarkempi lasku.** $m = 998{,}2\,\text{kg/m}^3 \cdot 0{,}150\,\text{m}^3 = 149{,}7\,\text{kg} = 1{,}5 \cdot 10^{2}\,\text{kg}$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{2}\,\text{kg}$.
+**Vastaus:** $10^{2}\,\text{kg}$.
+**Järkevyys:** Eri oletuksilla ($V = 100\ldots250\,\text{l}$) massa on $100\ldots250\,\text{kg}$ eli aina sama suuruusluokka. Tulos on järkevä: litra vettä painaa noin kilon, ja amme vie satakunta litraa, joten massa on satoja kiloja eli useamman aikuisen verran.
