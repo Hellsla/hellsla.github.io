@@ -877,3 +877,16 @@ Koordinaattori esitti päätöslistassa kohdan 4: #1103:n (esitietokartta PR 2, 
 
 Opettajan vastaus sanatarkasti: "4 A".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 242, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 07.xx (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori listasi chatissa viisi uutta ehdotusta arvioineen ja kysyi kolmea ratkaisevaa asiaa (MAFY vai MAOL; tiedostolataus vai leikepöytä; koulun tekoälylinja). Opettajan vastaus sanatarkasti: "2? Haluan käyttää vain mafy, eikö nämä ole silloin jo tehty. 3 haluan nykyinen tyyppi 5. 4 ok mutta nappi pitää olla pieni ja sellainen että se aukeaa suoraan Graphical Analysis Pro. Jätä 5 muistiin, onko muita muistissa?"
+
+| # | kohde | mitä hyväksytään |
+|---|---|---|
+| 243 | Taulukkokirjatehtävät | Käytetään vain MAFY-taulukoita (ei MAOL:ia). Olemassa olevat 57 `lookup`-tehtävää ja `docs/mafy-arvot.tsv` kattavat idean pääosin; uutta hanketta ei aloiteta. |
+| 244 | Suuruusluokkatehtävät | Käytetään nykyistä tyyppiä 5 (`exercise-types.md`), ei uutta tarkistuskoodia. |
+| 245 | Mittausdatan vienti | Vientipainike on pieni ja avaa datan suoraan Graphical Analysis Pro -ohjelmassa. Toteutettavuus tutkitaan ennen suunnitelmaa; tiedostolataus ei kuulu tähän ilman erillistä päätöstä. |
+| 246 | Tekoälytutorin kehote | Jätetään muistiin (työjono 49), ei aloiteta. |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 243–246, docs/hyvaksynnat.md`.

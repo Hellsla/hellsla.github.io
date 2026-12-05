@@ -318,3 +318,9 @@ Kaikki päätökset ja tekstit T1–T4 hyväksytty. Alikohdat 47.0–47.7 suunni
 ## 48. Esitietokartta, pilotti FY4 (opettaja 2026-12-04, B 234–235; suunnitelma `docs/audits/2026-12-04-esitietokartta-suunnitelma.md`)
 P1–P10 ja tekstit T2, T4 hyväksytty. PR 1–2 jaettuja yksin, PR 3 pilotti FY4, PR 4–10 kurssit; kurssikohtaiset täyttö-PR:t saavat kulkea rinnakkain (P7 B). Kohta 25 alkaa, kun PR 3 on yhdistetty.
 Varattu: claude/48-esitietokartta-pr1 (PR 1, jaettu: needs.py, lukija, reviews.py, check_i18n.py, CI, ci_scope.py; luonnos-PR).
+
+## 49. Muistissa ja päätetyt ideat (opettaja 2026-12-05 koordinaattorin chatissa; ei aloitettuja töitä)
+- **Tekoälytutorin kehote luvun loppuun: MUISTISSA, odottaa** (opettaja: "Jätä 5 muistiin"). Ennen aloitusta selvitetään koulun ja kunnan tekoälylinjaukset (oppilaiden käyttö, ikärajat, tietosuoja, ylioppilaskoe) ja sitten yksi käsin kirjoitettu pilottikehote; vaiheen 1 arvio (työmäärä, riskit, halvin kokeilu) on koordinaattorin chatissa 2026-12-05.
+- **Taulukkokirjatehtävät: vain MAFY** (opettaja: "Haluan käyttää vain mafy"); 57 `lookup`-tehtävää ja `docs/mafy-arvot.tsv` (74 riviä) kattavat idean pääosin; ei uutta hanketta.
+- **Suuruusluokkatehtävät: nykyinen tyyppi 5** (`exercise-types.md`; opettaja 2026-12-05); ei uutta koodia, tehtävät `/exercises`-putkella.
+- **Mittausdatan vienti: pieni painike, joka avaa datan suoraan Graphical Analysis Pro -ohjelmassa** (opettaja 2026-12-05); sivustolla ei lataustiedostoa ilman erillistä päätöstä; toteutettavuus (voiko sivu avata ohjelman datalla) tutkitaan vaiheessa 2.
