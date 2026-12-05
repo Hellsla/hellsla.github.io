@@ -282,7 +282,9 @@ $$\begin{aligned}
 
 **Periaate:** Valo kulkee tasaisella nopeudella $c$, joten matka on $s = ct$. Yksi kellojakso kestää taajuuden käänteisluvun verran, $t = \tfrac{1}{f}$. Suuruusluokan arvioon riittää, että luvut ovat oikeaa kymmenpotenssia ja yksiköt ovat oikein.
 
-**Mallivastaus:** **Oletukset.** Taajuus $f = 3{,}2\,\text{GHz}$ ja $c = 2{,}998\cdot10^{8}\,\text{m/s}$ on annettu. Valo kulkee tasaisesti (tehtävän oletus). Toinen tavallinen prosessori voisi olla nopeampi tai hitaampi, ja sen taajuus olisi väliltä $2{,}5\ldots4{,}0\,\text{GHz}$.
+**Mallivastaus:** Matka arvioidaan kellojakson kestosta ja valon nopeudesta.
+
+**Oletukset.** Taajuus $f = 3{,}2\,\text{GHz}$ ja $c = 2{,}998\cdot10^{8}\,\text{m/s}$ on annettu. Valo kulkee tasaisesti (tehtävän oletus). Toinen tavallinen prosessori voisi olla nopeampi tai hitaampi, ja sen taajuus olisi väliltä $2{,}5\ldots4{,}0\,\text{GHz}$.
 
 **Muunnos.** $f = 3{,}2\,\text{GHz} = 3{,}2\cdot10^{9}\,\text{Hz} = 3{,}2\cdot10^{9}\,\text{1/s}$, koska $1\,\text{GHz} = 10^{9}\,\text{Hz}$.
 

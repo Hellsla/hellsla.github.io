@@ -302,7 +302,9 @@ Such small differences do not show in everyday measurements, but in the most pre
 
 **Principle:** Light travels at the constant speed $c$, so the distance is $s = ct$. The duration of one clock cycle is the reciprocal of the frequency, $t = \tfrac{1}{f}$. To estimate an order of magnitude it is enough that the numbers have the right power of ten and the units are right.
 
-**Model answer:** **Assumptions.** The frequency $f = 3.2\,\text{GHz}$ and $c = 2.998\cdot10^{8}\,\text{m/s}$ are given. Light travels at a constant speed (the task's assumption). For a faster or slower ordinary processor the frequency would lie between $2.5\ldots4.0\,\text{GHz}$.
+**Model answer:** The distance is estimated from the duration of one cycle and the speed of light.
+
+**Assumptions.** The frequency $f = 3.2\,\text{GHz}$ and $c = 2.998\cdot10^{8}\,\text{m/s}$ are given. Light travels at a constant speed (the task's assumption). For a faster or slower ordinary processor the frequency would lie between $2.5\ldots4.0\,\text{GHz}$.
 
 **Conversion.** $f = 3.2\,\text{GHz} = 3.2\cdot10^{9}\,\text{Hz} = 3.2\cdot10^{9}\,\text{1/s}$, because $1\,\text{GHz} = 10^{9}\,\text{Hz}$.
 
