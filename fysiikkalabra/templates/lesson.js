@@ -295,15 +295,17 @@
       toc.style.setProperty('--p', String(toc.querySelectorAll('a.is-done').length / Math.max(1, stages.length)));
       const sr = document.createElement('span'); sr.className = 'visually-hidden'; sr.textContent = ' (' + DONE + ')'; s.a.append(sr);
     };
-    // a stage with no required answer is done when its end has passed the 35 % line of the window (the line that marks the stage), or at the page's end, not as soon as its end enters the window
-    const inside = (r) => r.height > 0 && (r.bottom <= window.innerHeight * 0.35 ||
+    // a stage with no required answer is done when its end has been on screen (scrolled to, not jumped over) and has then passed the 35 % line of the window, or at the page's end; not as soon as its end enters the window
+    const reached = new Set();
+    const inside = (r) => r.height > 0 && r.bottom >= 0 && r.bottom <= window.innerHeight;
+    const passed = (r) => r.height > 0 && (r.bottom <= window.innerHeight * 0.35 ||
       (r.bottom <= window.innerHeight && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2));
     const check = (scrolled) => {
       let changed = false;
       stages.forEach((s) => {
         s.units.forEach((u) => { const k = unitKey(u); if (answered(u) && !saved.answered.includes(k)) { saved.answered.push(k); changed = true; } });
         const done = s.units.length ? s.units.every((u) => saved.answered.includes(unitKey(u)))
-          : scrolled === true && inside(s.t.getBoundingClientRect());
+          : scrolled === true && (() => { const r = s.t.getBoundingClientRect(); if (inside(r)) reached.add(s.t.id); return reached.has(s.t.id) && passed(r); })();
         if (done && !saved.done.includes(s.t.id)) { saved.done.push(s.t.id); changed = true; }
         if (saved.done.includes(s.t.id)) show(s);
       });
