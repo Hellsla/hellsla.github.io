@@ -328,6 +328,10 @@ Varattu: claude/48-esitietokartta-pr2 (PR 2, jaettu, yksin: sivu `inquiry.py`, `
 - **Mittausdatan vienti: pieni painike, joka lataa tiedoston, joka aukeaa suoraan Graphical Analysis Pro -ohjelmassa** (opettaja 2026-12-05: tiedoston lataus kuuluu mukaan, päämäärä on että tiedosto aukeaa ohjelmassa); tiedostomuoto ja puhelimella tallennus tutkitaan vaiheessa 2.
 - **Päätetty (B 247–251, opettaja 2026-12-05 "Ok kaikki")**: (50) itsearviointi rastein: rasti per kohta, 17 jaettua avainta ja arviointiverbikohdat uusiksi, vaiheen 2 suunnitelma ensin; (51) suuruusluokkatehtävät tyypillä 5, taso 1–2, yksi per luku, pilotti FY1, vaiheen 2 suunnitelma ensin; (52) mittausdatan vienti Graphical Analysis Prolle, sisäänrakennettu hajonta (oppilas ei valitse; B 255), pilotti FY3/FY4:n tyypin C -simulaatio, vaiheen 2 suunnitelma ensin; (53) simulaatiot: fy3-8 napit Tauko/Jatka, fy6-12 ja fy6-14 seliterivi pois, tyyppi D kurssi kerrallaan; (54) päätöslistasivu; (55) itsearvion väittämät teoiksi (#943) odottaa opettajan lukemista.
 
+## 52. Piirrettyjen kuvien kehys pois (opettaja 2026-12-05 tekijäsessiossa: "miksi tuo kehys tuossa ympärillä? poista"; laajuus: kaikki piirretyt kuvat)
+Jaettu, yksin (`templates/site.css` rivit 175–177: `article svg` -kehys: reunaviiva, pyöristys, reunus). Kuvat ennen/jälkeen ja pysäytys opettajan kuvahyväksyntään (B-rivi mainiin ennen yhdistämistä).
+52.1 **Varattu: claude/kuvakehys-pois** (tekijä, 2026-12-05; luonnos-PR).
+
 ## 50. Itsearviointi rastein (opettaja 2026-12-05, B 247; suunnitelma `docs/audits/2026-12-05-itsearviointi-rastein-suunnitelma.md`)
 Pisteytysohjeen kohdat rastitetaan: yksi valintaruutu per kohta (kaikki tai ei mitään), ohje avautuu vasta kun opiskelija on tehnyt ratkaisunsa
 (editori tai paperi, luottamusehto *Olen tehnyt ratkaisun*, B 247 (4)); pisteiden summa ja jako eivät muutu. Kohta on havaittava teko ("piirsin voimakuvion, jossa on
