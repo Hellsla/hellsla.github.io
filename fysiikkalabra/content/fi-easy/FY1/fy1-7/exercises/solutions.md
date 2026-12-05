@@ -413,7 +413,7 @@ Varmaan tunnistamiseen tarvitaan muita ominaisuuksia, kuten väri, läpinäkyvyy
 
 **Arvio päässä.** $\rho \approx 1\,\text{kg/m}^3$ ja $V \approx 200\,\text{m}^3$ antavat $m \approx 2\cdot10^{2}\,\text{kg}$. Suuruusluokka on siis noin $10^{2}\,\text{kg}$.
 
-**Tarkempi lasku.** $V = 60\,\text{m}^2 \cdot 3\,\text{m} = 180\,\text{m}^3$. Massa on $m = 1{,}29\,\text{kg/m}^3 \cdot 180\,\text{m}^3 = 232\,\text{kg} = 2{,}3\cdot10^{2}\,\text{kg}$. Kerroin $2{,}3$ on alle $3$, joten suuruusluokka on $10^{2}\,\text{kg}$.
+**Tarkempi lasku.** $V = 60\,\text{m}^2 \cdot 3\,\text{m} = 180\,\text{m}^3$. Massa on $m = 1{,}29\,\text{kg/m}^3 \cdot 180\,\text{m}^3 = 232\,\text{kg}$, siis $2{,}3\cdot10^{2}\,\text{kg}$. Kerroin $2{,}3$ on alle $3$, joten suuruusluokka on $10^{2}\,\text{kg}$.
 
 **Vastaus:** $10^{2}\,\text{kg}$.
 

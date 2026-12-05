@@ -153,7 +153,7 @@
         },
         {
           "text": "$10^{5}\\,\\text{kg}$",
-          "feedback": "Tämä on massa, jos huoneen täyttäisi vesi ($1000\\,\\text{kg/m}^3 \\cdot 180\\,\\text{m}^3 = 1{,}8\\cdot10^{5}\\,\\text{kg}$). Ilman tiheys on noin tuhannesosa veden tiheydestä."
+          "feedback": "Tämä on massa, jos huoneen täyttäisi vesi (tiheys $1000\\,\\text{kg/m}^3$ ja tilavuus $180\\,\\text{m}^3$ antavat massan $1{,}8\\cdot10^{5}\\,\\text{kg}$). Ilman tiheys on noin tuhannesosa veden tiheydestä."
         }
       ]
     }

@@ -153,7 +153,7 @@
         },
         {
           "text": "$10^{5}\\,\\text{kg}$",
-          "feedback": "This is the mass if the room were filled with water ($1000\\,\\text{kg/m}^3 \\cdot 180\\,\\text{m}^3 = 1{,}8\\cdot10^{5}\\,\\text{kg}$). The density of air is about a thousandth of that of water."
+          "feedback": "This is the mass if the room were filled with water (density $1000\\,\\text{kg/m}^3$ and volume $180\\,\\text{m}^3$ give mass $1{,}8\\cdot10^{5}\\,\\text{kg}$). The density of air is about a thousandth of that of water."
         }
       ]
     }
