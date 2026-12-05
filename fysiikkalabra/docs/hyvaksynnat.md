@@ -929,3 +929,14 @@ Koordinaattori esitti kysymyslistan: A itsearviointi rastein (PR #1107, kohdat 1
 
 Opettajan vastaus sanatarkasti: "A ok B ei lisätä ydintehtäväksi".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 253–254, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 08.xx (Suomen aikaa), koordinaattorin chat (mittausdatan vienti, hajonta)
+
+Koordinaattori esitti mittausdatan viennin suunnitelman (#1109), jossa hajonta lisätään valintaruudulla (oletuksena pois; B 249 kohta 10 "valinnaisena"). Opettajan vastaus sanatarkasti: "Opiskelija ei saa tuota hajontaa valita, pitää olla sisään rakennettu".
+
+| # | kohde | mitä hyväksytään |
+|---|---|---|
+| 255 | Mittausdatan vienti, hajonta | Hajonta on sisäänrakennettu: oppilas ei valitse sitä, eikä käyttöliittymässä ole hajonnan valintaruutua. Vietyyn dataan lisätään aina deterministinen (siemenellä kiinnitetty) hajonta, ja data kerrotaan simuloiduksi rehellisesti (esim. tiedoston nimessä "simuloitu" ja tehtävän tekstissä). Korvaa B 249:n kohdan 10 ("valinnaisena") ja suunnitelman P3:n. |
+
+Opettajan vastaus sanatarkasti: "Opiskelija ei saa tuota hajontaa valita, pitää olla sisään rakennettu".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 255, docs/hyvaksynnat.md`.
