@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 79c2e65a6cd6b546
+CONTENT-HASH: 5d821bf16c5ea413
+SCOPE: delta added-exercise from 79c2e65a6cd6b546 base 87104a4405f0
 
 ## Blocking
 
 ## Polish
-- lessons/FY1/fy1-3/answers.py:39 — The comment still ends "-> −1,7 %", but the solution now gives −2 % as the answer and −1.7 % as also accepted. The value it computes (−1.714) is right. — Change the comment's ending to "-> −2 % (−1,7 % hyväksytään)" so it matches solutions.md:117.
+- exercises.json:132 and solutions.md:347 — "150 kg, which is hundreds of kilograms" and "the mass of several adults": 150 kg is about one and a half hundred kilograms, or two adults. — Write "well over a hundred kilograms, about two adults".
+- solutions.md:347 — a tub filled to the brim usually holds 200–300 l. The stated range 100…250 l is low at the top. The answer does not change: 300 l × 0.998 kg/l gives 299 kg, still $10^{2}$. — Consider the range $100\ldots300\,\textsf{l}$.
 
 ## Checked
-- Recomputed in one script from the task text: Δt_sys = 0.12 s − 0.18 s = −0.06 s, t_true = 3.44 s + 0.06 s = 3.50 s, ε = −1.714 %. This matches answers.py and exercises.json:331 (`answer` −1.714).
-- New rounding reason (solutions.md:117): the limiting datum is the difference −0.06 s, which has one significant figure, so −2 % is justified. Two figures (−1.7 %) are also accepted. This resolves my previous Polish item.
-- Tolerance 0.3 is relative (templates/virhe.js: max(0.02, tol)·|target|). It accepts [−2.23, −1.20]: −2 and −1.7 pass, and so does −1.744 (the near-miss −0.06/3.44, an acceptable minor slip).
-- Tolerance 0.3 rejects the wrong models: the wrong sign (+1.714), powers of ten (−17.14, −0.171), the start delay alone (−0.18/3.50 = −5.14 %) and the delays added together (−0.30/3.50 = −8.57 %).
-- The sign explanation and the reasonableness check (3.50 s → 3.44 s; 0.06 : 3.5 ≈ 0.017) are unchanged and consistent with −2 %.
-- Hash 79c2e65a6cd6b546 (--exercises --lang en) is the same at the start and the end.
+- Recomputed: $m = \rho V = 998.2 \cdot 0.150 = 149.7\,\text{kg}$, mantissa 1.5, so $10^{2}\,\text{kg}$. This is the one correct option.
+- R1: the mantissa 1.5 is outside 2.5…3.5. R2: 100 l and 250 l give 99.8 kg and 250 kg, both $10^{2}$. answers.py asserts this and runs.
+- Wrong options: $10^{0}$ (1 l) and $10^{1}$ (one bucket, 10 l) are under-estimates of the volume. $10^{4}$ comes from the litre conversion error, 150 l read as 15 m³, which gives $1.5\cdot10^{4}$ kg. Each feedback names its error and is numerically right.
+- The ρ value (MAFY, 20 °C: 998.2 kg/m³) and the conversion $1\,\textsf{l} = 10^{-3}\,\text{m}^3$ are right.
+- The formula is stated before substituting. The order-of-magnitude rule is the glossary's.
+- The options fit 360 px.
+- Hash with --exercises --lang en at the start and the end: 5d821bf16c5ea413.
