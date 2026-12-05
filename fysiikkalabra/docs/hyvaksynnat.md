@@ -821,3 +821,59 @@ Koordinaattori näytti chatissa #1093:n (sivuston kuvien valkoiset reunat, head 
 
 Opettajan vastaus sanatarkasti: "A".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-04 238, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 06.xx (Suomen aikaa), koordinaattorin chat
+
+Koordinaattori kertoi chatissa, että #1095:n (44.3 b, fy9-kokeellisuus) tekijä pysähtyi kolmen katselmointikierroksen rajaan kahden estävän löydöksen kanssa (fi fysiikka: s9 a-kohdan rubriikista puuttuu jännitemittarin paikka -kriteeri, tekijän oman toisen kierroksen viimeistelyn seurauksena; en ulkoasu: piirrostaulukko lukukelvoton 390 px:llä, fi:ssä Minor), ja kysyi: "1. Neljäs katselmointikierros #1095:lle. A: sallit sen. Tekijä korjaa molemmat löydökset ja ajaa delta-katselmoinnit kaikilla kielillä (suositus). B: et salli." Tekijä korjaisi lisäksi pienet fysiikkakorjaukset (s9 d:n sanamuoto, virhe-ja-muutos-palautteen ehto, s10 c:n sanamuoto).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 239 | #1095 | fy9-kokeellisuus, neljäs katselmointikierros | Yksi lisäkierros (neljäs) vain näihin korjauksiin kaikilla kolmella kielellä: (1) s9 a-kohdan rubriikin jännitemittarin paikka -kriteerin palautus; (2) piirrostaulukon pysty-lohkot tai kaksi saraketta puhelimella (fi, en, fi-easy); (3) s9 d:n sanamuodon, virhe-ja-muutos-palautteen ehdon ja s10 c:n sanamuodon pienet fysiikkakorjaukset. Delta-katselmoinnit kaikilla kielillä. Ei muuta sisältöä. Viides kierros vaatii uuden luvan. |
+
+Opettajan vastaus sanatarkasti: "1A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 239, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 06.xx (Suomen aikaa), koordinaattorin chat (päätös 2)
+
+Koordinaattori esitti päätöslistassa kohdan 2: #1100:n (vihkojen värilliset kannet ja valkoiset kuvataustat, head 7ba19332d3) kuvat (ennen–jälkeen FY1 osa 1 ja FY3 osa 1 sivut, kermakuvat reppu, Joule, paperipino ja avauskuva): kannen tausta #f7f3ec (B 236), piirrettyjen kuvien kermatausta valkoiseksi vain vihkoissa, kaikki 58 A5-osaa generoitu uudelleen yhdessä commitissa, osajako, sivumäärät ja asemointi ennallaan; tekijän huomio: noin 125 kuvaa tunnistuu kermapohjaiseksi, tunnistus on heuristinen eikä kaikkia kuvia ole silmäilty. "A: hyväksyt kuvat (suositus)".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 240 | #1100 | Vihkojen kansi ja kuvataustat, kuvat | Kuvat ja muutos hyväksytään sellaisenaan: kansi #f7f3ec, kermataustaiset piirretyt kuvat ja avaus-SVG:t valkoisiksi vain vihkon kopiossa, A5-osat regeneroitu. Sivusto ja alkuperäiset kuvatiedostot ennallaan. |
+
+Opettajan vastaus sanatarkasti: "2 A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 240, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 06.xx (Suomen aikaa), koordinaattorin chat (päätös 3)
+
+Koordinaattori esitti päätöslistassa kohdan 3: #1098:n (painosmalli 45a) korjausluettelo-sivun tekstit (fi; en ja fi-easy PR #1098:n kuvauksessa). "A: hyväksyt tekstit (suositus)".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 241 | #1098 (jatko-PR, jossa tekstit viedään lang/-tiedostoihin) | Korjausluettelo-sivun tekstit | Avaimet `korjaukset.*` sellaisinaan, taulukko alla. |
+
+| avain | fi | en | fi-easy |
+|---|---|---|---|
+| korjaukset.title | Korjausluettelo | List of corrections | Korjausluettelo |
+| korjaukset.lead | Vihkojen painoksen 2027 korjaukset. Uusin PDF-versio on {{version}}. | Corrections to the 2027 edition of the booklets. The latest PDF version is {{version}}. | Tässä ovat vihkojen virheet, jotka on korjattu. Uusin PDF-versio on {{version}}. |
+| korjaukset.none | Korjauksia ei ole vielä. | There are no corrections yet. | Korjauksia ei ole vielä. |
+| korjaukset.link | Korjausluettelo (PDF-versio {{version}}) | List of corrections (PDF version {{version}}) | Korjausluettelo (PDF-versio {{version}}) |
+| korjaukset.col_lesson | Luku | Chapter | Luku |
+| korjaukset.col_wrong | Mikä oli väärin | What was wrong | Mikä oli väärin |
+| korjaukset.col_right | Mikä on oikein | What is correct | Mikä on oikein |
+| korjaukset.col_date | Päivä | Date | Päivä |
+| korjaukset.col_version | PDF-versio | PDF version | PDF-versio |
+
+Opettajan vastaus sanatarkasti: "3 A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 241, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 06.xx (Suomen aikaa), koordinaattorin chat (päätös 4)
+
+Koordinaattori esitti päätöslistassa kohdan 4: #1103:n (esitietokartta PR 2, head 11f0303410) kuvat: *Pohjatiedot*-lohko suljettuna rivinä (otsikko ja pelkkä lukumäärä, ei uutta tekstiä; puhelimella suljettu, leveällä ikkunalla avataan skriptillä), korkeus 360 px:llä fy4-5 111 → 58 px, fy1-6 190 → 58 px, fy6-3 242 → 58 px (linkkien kosketuskohde nostettu 2,75 rem:iin, joten suljettu rivi voi olla pari pikseliä korkeampi), hinta 1280 px:llä avattu lohko kasvaa noin 29 px. "A: hyväksyt kuvat (suositus)".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 242 | #1103 | Pohjatiedot-lohko suljettuna rivinä, kuvat | Kuvat ja muutos hyväksytään sellaisinaan (suljettu `<details class="prior">`-rivi, otsikko *Pohjatiedot* ja lukumäärä; avataan leveällä ikkunalla; ei uutta käyttöliittymätekstiä). |
+
+Opettajan vastaus sanatarkasti: "4 A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 242, docs/hyvaksynnat.md`.
