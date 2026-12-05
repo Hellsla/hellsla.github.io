@@ -1,15 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 602b061b2c235e7b
+VERDICT: FAIL
+CONTENT-HASH: dbb608bd40d14824
 
 ## Blocking
-- none
+- [Major] fy1-2-L2-09, reason 4 feedback (exercises.json) — "yli kolmanneksen etäisyydestä Kuuhun" for $9{,}6\cdot10^{8}\,\text{m}$: the Moon is $3{,}84\cdot10^{8}\,\text{m}$ away, so it is about 2,5 times the distance; the literal "over a third" misleads about the consequence — write "noin 2,5 kertaa Kuun etäisyyden".
 
 ## Polish
-- [Minor] exercises.json 2-17 (L2-07) — the student's claim is in straight quotes " " while other tasks use ”…” — use ”…” (carried from the previous report).
+- [Minor] solutions.md L2-09 Oletukset — "Jos prosessori olisi tavallinen nopeampi tai hitaampi" is clumsy; "Tavallisen prosessorin taajuus on väliltä $2{,}5\ldots4{,}0\,\text{GHz}$."
+- [Minor] fy1-2-L2-09 option 10^-4 feedback — the km explanation is convoluted for a student; say first that $9{,}4\cdot10^{-5}$ is in km.
 
 ## Checked
-- Delta (L1-02 Järkevyys, lesson shots folder): open-exercises-1280-1 (2-2 solution: $3{,}844\cdot10^{5}\,\text{km}$ and $4\cdot10^{5}\,\text{km}$ set correctly), -2, L2-1280-4 to -9 (2-15, 2-16, 2-18 BIPM with Mallivastaus a/b, Itsearviointi, Kaava, Muunnokset in the card), stage-exercises-390-1 (2-17 task text).
-- L2-07 (2-17) solution is not in any open-solution capture (the core card is captured closed); its source (Muunnokset, Sijoitus, Vastaus) reads well and the formulas are set as one inline chain each. Judged from source only.
+- Captures: fy1-2-open-exercises-L2-1280-10 (reasons, solution from Kysytty to Vastaus), -11 (Järkevyys). Maths, fractions, units and the changed Muunnokset row of L2-07 style render cleanly; all other numbers in the new feedback recomputed and right; options and reasons wrap inside the card. 360 px from the deterministic check.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
