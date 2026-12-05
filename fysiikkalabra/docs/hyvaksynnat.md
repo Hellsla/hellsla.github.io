@@ -917,3 +917,15 @@ Koordinaattori kertoi chatissa, että #1095:n (44.3 b, fy9-kokeellisuus) neljäs
 
 Opettajan vastaus sanatarkasti: "Hyväksyn kaikki".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 252, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 08.xx (Suomen aikaa), koordinaattorin chat (suunnitelmien #1107 ja #1108 päätökset)
+
+Koordinaattori esitti kysymyslistan: A itsearviointi rastein (PR #1107, kohdat 1–11, suositus ensimmäisenä), B suuruusluokkatehtävät (PR #1108, kohdat 1–11), C mittausdatan vienti (PR #1109, P1–P10). Opettajan vastaus sanatarkasti: "A ok B ei lisätä ydintehtäväksi".
+
+| # | kohde | mitä hyväksytään |
+|---|---|---|
+| 253 | Itsearviointi rastein (#1107), päätökset 1–11 | Kaikki suositukset: (1) rastitekstin muoto ensimmäinen persoona menneessä ("Piirsin ..."); (2) ei uutta kenttää; (3) kahden pisteen kohdat jaetaan kahdeksi yhden pisteen rastiksi (summa ja jako eivät muutu); (4) kaksitilainen rasti, ei-rasti = nolla; (5) ohje ennen mallivastausta laatikossa; (6) kokeen kortit lukkoon; (7) luottamusrasti "Olen tehnyt ratkaisun" Sovella- ja koekorteille, lukon teksti uusi avain `js.locked_paper` (tai muutos suunnitelman mukaan); (8) FY9-yksiköt myöhemmin opettajan sanalla; (9) opettaja lukee FY1-pilotin ja avaimet; (10) rastitarkistuksen virhe vain lipulliselle (`rasti: true`); (11) `Hyväksytään myös` nimeää rastin. Suunnitelman uudet tekstit (kohdat 3.1 ja 3.2) EIVÄT sisälly tähän, vaan ne hyväksytään erikseen. |
+| 254 | Suuruusluokkatehtävät (#1108), päätös 1 | Tehtävää EI merkitä ydintehtäväksi (`core: true` ei lisätä; nykyiset ydinmerkinnät ennallaan). Muita B:n kohtia (2–11) ei ole vielä hyväksytty. |
+
+Opettajan vastaus sanatarkasti: "A ok B ei lisätä ydintehtäväksi".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 253–254, docs/hyvaksynnat.md`.
