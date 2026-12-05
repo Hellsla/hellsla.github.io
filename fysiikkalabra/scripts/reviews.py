@@ -187,6 +187,7 @@ RULES = {                       # category: (science, pedagogy, visual)
     "split":          ("none",  "none", "none"),    # passed as one lesson before the split; this part's files moved, unchanged (answers.py: line for line)
     "figure-words-added": ("none", "none", "none"),   # a translation's figures.json only gained entries (a new figure variant for a task); every existing entry as it was (teacher 2026-11-12)
     "reflow":         ("none",  "none", "delta"),    # a calculation chain only re-broken into rows (same numbers, signs and units in the same order; line breaks or =-rows differ): the visual reviewer always looks again (teacher 2026-11-15)
+    "prior-moved":    ("none",  "none", "none"),    # a Pohjatiedot line (inquiry.json `prior`) moved word for word into curriculum.json `prior` (`use`) or, in a translation, into meta.json `prior`, nothing else changed (work queue 48, teacher 2026-12-04, B 234-235, P10 A); `changes` checks the words, `verify` re-derives it
     "added-exercise": ("delta", "delta", "delta"),   # whole exercises added or replaced, every other exercise of the set as it was passed (added_exercises; teacher 2026-11-12)
 }
 WHY = {"core-mark": "exercises or activities marked core or unmarked, nothing else", "paragraphs": "a task text cut into paragraphs, its words unchanged", "md-paragraphs": "a text cut into paragraphs or a list, its words in the same order unchanged", "photo": "a licensed illustration photograph added, moved or recaptioned", "typography": "formulas re-set (spacing, fraction style, decimal comma, an equation written as one formula) or a symbol set as maths, or blank lines, without a change of meaning", "tests": "simulation tests added or tightened", "comments": "comments only", "style": "figure or sim styling only",
@@ -214,6 +215,7 @@ WHY = {"core-mark": "exercises or activities marked core or unmarked, nothing el
        "figure-words-added": "the translation's figures.json only gained entries for a new figure (every existing entry unchanged)",
        "reflow": "a calculation chain re-broken into rows, its numbers, signs and units unchanged and in the same order",
        "added-exercise": "whole exercises added or replaced, every other exercise of the set unchanged",
+       "prior-moved": "a prior-knowledge line moved word for word from inquiry.json to the prerequisite map (curriculum.json prior, meta.json prior)",
        "fi-layout": "a presentation change (reflow, paragraphs, caption label) in a translation cut exactly as the Finnish text, whose visual PASS is current (work queue 0e)",
        "translation-of-passed": "a translation of the Finnish exercise set, its numbers, answers and formulas the same: the Finnish set's science PASS for its current hash carries over (teacher 2026-11-12)"}
 # Not a RULES category: "translation-of-passed" is never found by `changes`; `scope` grants it to the science reviewer of a
@@ -263,6 +265,65 @@ def review_dir(folder, part="lesson"):
     return (folder if part == "lesson" else courses.exercise_dir(folder)) / "review"
 
 
+_CUR = {}
+
+
+def prior_of(src, lid):
+    """The chapter's `prior` list of curriculum.json as JSON text, as `src` has it; None when the chapter has none (so a lesson
+    without a prerequisite map keeps the hash it had; work queue 48, plan 5 "Katselmointi ja hash")."""
+    key = getattr(src, "sha", None) or ("worktree", (ROOT / "curriculum.json").stat().st_mtime_ns)
+    if key not in _CUR:
+        text = src.read("curriculum.json")
+        try: cur = json.loads(text) if text else {}
+        except json.JSONDecodeError: cur = {}
+        _CUR[key] = {l.get("id"): l for m in cur.values() if isinstance(m, dict) for l in m.get("lessons", []) if isinstance(l, dict)}
+    slot = _CUR[key].get(lid)
+    return json.dumps(slot["prior"], ensure_ascii=False) if slot and "prior" in slot else None
+
+
+def _prior_lines(src, folder, lang_of_folder=True):
+    """The free-text Pohjatiedot lines of the lesson's inquiry.json as `src` has it (its own language, or Finnish)."""
+    rel = courses.lesson_rel(folder, "inquiry.json") if lang_of_folder else f"content/{courses.SOURCE_LANG}/{folder.parent.name}/{folder.name}/inquiry.json"
+    try: return json.loads(src.read(rel) or "{}").get("prior") or []
+    except (json.JSONDecodeError, AttributeError): return []
+
+
+def prior_moved_view(rel, ra, rb, folder, old, new):
+    """(old text, new text) with the prior-knowledge lines that moved word for word taken out of both sides, or None when nothing moved
+    (work queue 48, category "prior-moved"; teacher 2026-12-04, P10 A). Moved: an inquiry.json `prior` line that is no longer there and
+    is now a `use` of curriculum.json (Finnish) or a value of the language's meta.json `prior`; a pseudo entry (`prior:<id>.json`, the
+    chapter's rows in curriculum.json) row whose `use` is a line the old inquiry.json had; a meta.json `prior` value that is such a line."""
+    try:
+        if rel.startswith("prior:"):
+            lines = set(_prior_lines(old, folder, False))
+            oa, ob = json.loads(ra or "[]"), json.loads(rb or "[]")
+            moved = [r for r in ob if r not in oa and isinstance(r, dict) and r.get("use") in lines]
+            if not moved: return None
+            return json.dumps(oa, ensure_ascii=False), json.dumps([r for r in ob if r not in moved], ensure_ascii=False)
+        if rel.endswith("/inquiry.json"):
+            ia, ib = json.loads(ra), json.loads(rb)
+            gone = [x for x in ia.get("prior", []) if x not in ib.get("prior", [])]
+            if courses.lang_of(folder) == courses.SOURCE_LANG:
+                have = {r.get("use") for r in json.loads(new.source(f"prior:{folder.name}.json") or "[]") if isinstance(r, dict)}
+            else:
+                have = set((json.loads(new.read(courses.lesson_rel(folder, "meta.json")) or "{}").get("prior") or {}).values())
+            moved = [x for x in gone if x in have]
+            if not moved: return None
+            ia["prior"] = [x for x in ia["prior"] if x not in moved]
+            return json.dumps(ia, ensure_ascii=False), rb
+        if rel.endswith("/meta.json"):
+            ma, mb = json.loads(ra or "{}"), json.loads(rb or "{}")
+            lines = set(_prior_lines(old, folder))
+            pa, pb = ma.get("prior") or {}, mb.get("prior") or {}
+            moved = [k for k, v in pb.items() if k not in pa and v in lines]
+            if not moved: return None
+            mb["prior"] = {k: v for k, v in pb.items() if k not in moved}
+            if not mb["prior"] and "prior" not in ma: del mb["prior"]
+            return ra, json.dumps(mb, ensure_ascii=False)
+    except (json.JSONDecodeError, AttributeError, TypeError): return None
+    return None
+
+
 class Source:
     lang = i18n.SOURCE                               # the language whose lang/<lang>.json fills a simulation's texts
     def source(self, rel, binary=False):
@@ -270,6 +331,7 @@ class Source:
         place (i18n.resolve_js), so moving a text to the language file changes nothing here, while changing it there
         changes the lesson like any other content change; every other file as it is."""
         if rel.startswith("figure:"): return figcat.slice_of(rel[7:], self.read)   # the code that draws a referenced figure
+        if rel.startswith("prior:"): return prior_of(self, rel[6:-5])               # the chapter's prerequisite map (curriculum.json prior; work queue 48)
         data = self.read(rel, binary)
         if data is None or binary or not rel.endswith(".js"): return data
         lang = self.read(f"lang/{self.lang}.json")
@@ -325,7 +387,7 @@ def entries(folder, src, part="lesson"):
             tf = figcat.text_folder(figcat.split_id(fid)[0], src.lang) if src.lang != i18n.SOURCE else None
             if tf: out.append((f"figures.json:{fid}", (tf / "figures.json").relative_to(ROOT).as_posix(), False))
     if part == "exercises": return out + [(r, f"assets/{r}", r.lower().endswith(courses.BINARY)) for r in refs]
-    out += [(f"tests/sims/{lid}.json", f"tests/sims/{lid}.json", False)]
+    out += [(f"tests/sims/{lid}.json", f"tests/sims/{lid}.json", False), ("prior.json", f"prior:{lid}.json", False)]   # prior: the prerequisite map, absent for a chapter without one
     meta_text = src.read(at("meta.json"))
     try: meta = json.loads(meta_text) if meta_text else {}
     except json.JSONDecodeError: meta = {}
@@ -2009,6 +2071,11 @@ def changes(folder, base, part="lesson", split=False, new=None):
             if ra != rb and split_from(ra, rb): diff.append(f"--- {rel}: taken line for line from answers.py"); continue
         a, b = _view(ra, rel, binary), _view(rb, rel, binary)
         if a == b: continue
+        if not binary and (rel.startswith("prior:") or (rel.endswith(("/inquiry.json", "/meta.json")) and ra and rb)):   # a Pohjatiedot line moved word for word to the prerequisite map (work queue 48)
+            if (mv := prior_moved_view(rel, ra, rb, folder, old, new)) is not None:
+                cats.add("prior-moved"); diff.append(f"--- {rel}: prior-knowledge lines moved word for word to the prerequisite map")
+                ra, rb = mv; a, b = _view(ra, rel, binary), _view(rb, rel, binary)
+                if a == b: continue
         if not binary and text_approved(rel, ra, rb):          # the teacher read this exact change of the text (docs/teacher-text.tsv)
             cats.add("teacher-text"); diff.append(f"--- {rel}: text change approved by the teacher"); continue
         if rel.startswith("figure:") and approved(rel[7:]):     # an approved figure a task refers to

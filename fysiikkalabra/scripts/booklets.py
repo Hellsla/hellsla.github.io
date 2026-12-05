@@ -12,6 +12,7 @@ Finnish ones where it has none of its own.
 import json, sys, pathlib, shutil, html as _h
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
+import korjaukset
 
 PAGE = "vihkot.html"
 DIR = ROOT / "booklets"
@@ -59,7 +60,8 @@ def record(course, lang, part, parts, first, last, a5, pages, max_sheets, date):
     idx = load()
     idx[f"{course}-{lang}-osa{part}"] = {"course": course, "lang": lang, "part": part, "parts": parts, "first": first, "last": last,
                                          "pages": pages, "sheets": pages // 4, "max_sheets": max_sheets,
-                                         "bytes": d5.stat().st_size, "date": date}
+                                         "bytes": d5.stat().st_size, "date": date,
+                                         "version": korjaukset.current_version()}   # the edition's PDF version, 2027 or 2027.<n> (work queue 45a)
     _save(idx)
     return d5
 
@@ -118,7 +120,7 @@ def body(T, lang, titles, icon):
     lst = f'<ul class="booklets">{rows}</ul>' if rows else f'<p class="booklets-none">{esc(T("booklets.none"))}</p>'
     return (f'<h1>{esc(T("site.booklets"))}</h1><p class="lead">{esc(T("booklets.lead"))}</p>' + lst
             + f'<h2 class="booklets-h">{esc(T("booklets.print_h"))}</h2>'
-            + "".join(f'<p>{esc(p)}</p>' for p in (T("booklets.print_1"), T("booklets.print_2"))))
+            + "".join(f'<p>{esc(p)}</p>' for p in (T("booklets.print_1"), T("booklets.print_2"))) + korjaukset.link(T))
 
 
 def check():

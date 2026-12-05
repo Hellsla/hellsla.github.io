@@ -1,0 +1,245 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "YO-hakemisto (työjono 47.1): yo/kerrat.json ja yo/tehtavat.json",
+ "description": "Viite = koekerta + tehtävän numero + oma aihe + linkki. nimi ja pisteet ovat YTL:n tietoja pelkästään koneelliseen tarkistukseen (yo_index.py check --online), eivät koskaan sivulle. Mitään tehtävänantoa tai pisteytysohjetta ei tallenneta. Kuvitteellista riviä ei hyväksytä. id: <kerta>-t<tehtävä> kun osa on '-', muuten <kerta>-t<tehtävä>-<osa>.",
+ "definitions": {
+  "date": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d\\d-\\d\\d$"
+  },
+  "kerta": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "id",
+    "kausi",
+    "tyyppi",
+    "linkki",
+    "ankkuri",
+    "vara",
+    "tehtavat",
+    "pisteet",
+    "lahde",
+    "luettu"
+   ],
+   "properties": {
+    "id": {
+     "$ref": "#/definitions/date"
+    },
+    "kausi": {
+     "type": "string"
+    },
+    "tyyppi": {
+     "enum": [
+      "html",
+      "pdf"
+     ]
+    },
+    "linkki": {
+     "type": "string",
+     "pattern": "^https://(tiedostot\\.ylioppilastutkinto\\.fi/kokeet/\\d{4}-\\d\\d-\\d\\d_FY_fi/grading-instructions\\.html|info\\.ylioppilastutkinto\\.fi/hvp/(final|prel)/\\d{4}_[ks]_fy\\.pdf)$"
+    },
+    "ankkuri": {
+     "enum": [
+      "question-nr-{n}",
+      "{n}",
+      null
+     ]
+    },
+    "vara": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "tehtavat": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     },
+     "minItems": 2,
+     "maxItems": 2,
+     "description": "Osa II:n ja III:n tehtävät [ensimmäinen, viimeinen]; Osa I (tehtävä 1) ei kuulu pilottiin"
+    },
+    "pisteet": {
+     "type": "object",
+     "description": "{'2-8': 15, '9-11': 20}",
+     "additionalProperties": {
+      "type": "integer"
+     }
+    },
+    "lahde": {
+     "type": "string"
+    },
+    "luettu": {
+     "$ref": "#/definitions/date"
+    },
+    "huom": {
+     "type": "string"
+    }
+   }
+  },
+  "rivi": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "id",
+    "kerta",
+    "tehtava",
+    "nimi",
+    "osa",
+    "pisteet",
+    "aihe",
+    "luvut",
+    "linkki",
+    "luettu",
+    "tarkistus"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "kerta": {
+     "$ref": "#/definitions/date"
+    },
+    "tehtava": {
+     "type": "integer"
+    },
+    "nimi": {
+     "type": "string",
+     "maxLength": 100,
+     "description": "YTL:n tehtävännimi; vain koneelliseen vertailuun, ei sivulle"
+    },
+    "osa": {
+     "type": "string",
+     "description": "'-' tai osatehtävän tunniste (1.1, a, 2.3)"
+    },
+    "pisteet": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "description": "vain tarkistukseen, ei sivulle"
+    },
+    "aihe": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "oma yksi rivi, enintään 12 sanaa, ei numeroita, ei kysymystä"
+    },
+    "luvut": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "curriculum.json:n lukujen tunnukset"
+    },
+    "paaluku": {
+     "type": "string"
+    },
+    "muut": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "tyyppi": {
+     "enum": [
+      "monivalinta",
+      "laskenta",
+      "selitys",
+      "kuvaaja",
+      "aineisto",
+      "suunnittelu"
+     ]
+    },
+    "ops": {
+     "enum": [
+      "lops2019",
+      "lops2016-sama",
+      "lops2016-ero"
+     ]
+    },
+    "ero": {
+     "type": "string"
+    },
+    "linkki": {
+     "type": "string"
+    },
+    "vara": {
+     "type": "string"
+    },
+    "luettu": {
+     "$ref": "#/definitions/date"
+    },
+    "ehdotus": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "moduuli",
+      "sivuaa",
+      "lahde"
+     ],
+     "description": "auditin otosluokitus (52/160, oma, 23 % tulkinnanvaraisia); EI valmis luokitus eikä luvut",
+     "properties": {
+      "moduuli": {
+       "type": "string"
+      },
+      "sivuaa": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "lahde": {
+       "type": "string"
+      }
+     }
+    },
+    "tarkistus": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "tila"
+     ],
+     "properties": {
+      "tila": {
+       "enum": [
+        "luonnos",
+        "tarkistettu",
+        "hylatty"
+       ]
+      },
+      "toinen": {
+       "type": "string"
+      },
+      "pvm": {
+       "$ref": "#/definitions/date"
+      },
+      "kone": {
+       "$ref": "#/definitions/date",
+       "description": "päivä, jona kerta, numero, nimi, pisteet ja ankkuri täsmäsivät YTL:n sivuun (check --online)"
+      }
+     }
+    }
+   }
+  }
+ },
+ "type": "object",
+ "properties": {
+  "kerrat": {
+   "type": "array",
+   "items": {
+    "$ref": "#/definitions/kerta"
+   }
+  },
+  "tehtavat": {
+   "type": "array",
+   "items": {
+    "$ref": "#/definitions/rivi"
+   }
+  }
+ },
+ "x-note": "kerrat.json on lista kerta-olioita ja tehtavat.json lista rivi-olioita; juuri on tässä vain kuvauksen vuoksi"
+}
