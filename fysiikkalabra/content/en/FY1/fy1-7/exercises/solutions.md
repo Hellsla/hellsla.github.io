@@ -433,7 +433,7 @@ A reliable identification needs other properties, such as colour, transparency, 
 
 **Estimate in your head.** $\rho \approx 1\,\text{kg/m}^3$ and $V \approx 200\,\text{m}^3$ give $m \approx 2\cdot10^{2}\,\text{kg}$, so about $10^{2}\,\text{kg}$.
 
-**Closer calculation.** $V = 60\,\text{m}^2 \cdot 3\,\text{m} = 180\,\text{m}^3$ and $m = 1{,}29\,\text{kg/m}^3 \cdot 180\,\text{m}^3 = 232\,\text{kg}$, so $2{,}3\cdot10^{2}\,\text{kg}$. The factor $2{,}3$ is below $3$, so the order of magnitude is $10^{2}\,\text{kg}$.
+**Closer calculation.** $V = 60\,\text{m}^2 \cdot 3\,\text{m} = 180\,\text{m}^3$ and $m = 1{,}29\,\text{kg/m}^3 \cdot 180\,\text{m}^3$, that is $232\,\text{kg}$, so $2{,}3\cdot10^{2}\,\text{kg}$. The factor $2{,}3$ is below $3$, so the order of magnitude is $10^{2}\,\text{kg}$.
 
 **Answer:** $10^{2}\,\text{kg}$.
 
