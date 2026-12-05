@@ -1,18 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 337892086a87391f
+CONTENT-HASH: 418e69e7b187f44a
 
-Round 3 (full) review of the unit texts and the ten-task Sovella set (unit hash above; figure bodies not opened, descriptions and prose read).
+Round 4 (delta) review of the change since round 3 (bc14b869a2 to HEAD): unit.md, inquiry.json, tasks.json, solutions.md.
 
-The new Taitopolku (research chain, tool choice, conclusion, reliability, improvement, drawings) is a sound rise from the old unit. The staged worked example (water specific heat) is complete: question, instrument and resolution, variables, processing, substitution, conclusion, reliability table, improvement. I recomputed the numbers (4760, mean 4750, error 90, 12 % heat loss, 4200 after the improvement) and they agree. The fault is found by the student's own reasoning (the interval misses the table value), not announced first. Support fades in order: Lämpötilan nousun valinta (hints, mistake feedback 10/105/12570 each repair a real error), Mikä virhe ja mikä muutos? (no hints, four distractors each with its own misconception), Kirjoita parannuskappale (observable criteria, model answer). The tasks are authentic and unfamiliar, and each has several connected parts of rising demand. The plan of 90 minutes adds up, and the homework list in teacher.md is large but optional by task.
+The changes are sound.
+- Reliability table: the type of error (systematic, random) moved into the first column. The table now has two columns and reads better on a phone. The content and numbers are unchanged.
+- Drawings: the six-row, four-column table became a list with three lines per drawing (Näkyviin, Yleinen puute, Harjoittele luvussa). It fits a phone, and a student can see what each drawing needs. The chapter links are kept.
+- Inquiry feedback on the ammeter resistance now says "Jos volttimittari mittaa myös ampeerimittarin yli". This fixes a real hole. The feedback was only true under that condition, and now it says so.
+- s9 a rubric: the 2-point criterion is split into 1 + 1. The new criterion checks the voltmeter in parallel and the ammeter placed on the battery side of the voltmeter junction. This is observable and matches the task's trap. The total points are unchanged.
+- s9 d model answer: it gives the mechanism (R_A I is the same each time when the current is the same), which explains why repeating does not help.
+- s9 c in the second task: the question now says the percentage is the change of sin α, not of 0,5°. This removes an ambiguity.
 
 Blocking
 None.
 
 Polish
-- "valine": the correct answer is the first option; move it, so position does not help.
-- Task 9 text gives the model U = E − R·I; part b then only asks for the slope. Consider dropping the formula so the student must choose the model. The ammeter's stated resistance (0,50 Ω) is a good trap, but the result 2,3 Ω is not compared with it in the criteria; add a line to d if it is not already there.
-- The "kartta" figure grew to 380 x 1706; on a phone it is a very long scroll. Consider splitting it into two figures.
-- Several Sovella tasks (s4, s6, s7) are close in form (table, line, systematic error); fine for a review unit, but s5 is the only plain calculation task.
+- s9 c text: "kun kulma muuttuu 0,5° (...), kun tulokulma on 20° ja kun se on 70°" has two "kun" clauses in a row. Split it into two sentences.
+- In the s9 d model answer, "määrällä R_A I, joka on sama, kun virta on sama" is a little heavy for fi-easy. Try "saman verran, koska virta on sama".
 
 Checked
-Packet texts, unit.md worked example arithmetic, activities (valine, lampotilan-nousu, virhe-ja-muutos, parannus-kappale), task parts and criteria in tasks.json, teacher.md plan, Finnish (selkosuomi kept), levels, workload.
+Diff of unit.md, inquiry.json, tasks.json and solutions.md; the s9 rubric against the task; the Finnish of the changed passages; the layout of the drawings list and the reliability table.
