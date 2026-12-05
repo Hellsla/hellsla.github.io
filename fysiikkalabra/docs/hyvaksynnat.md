@@ -965,3 +965,28 @@ Koordinaattori kertoi, että #1095:n CI:n layout-tarkistus kaatui fy9-kokeellisu
 
 Opettajan vastaus sanatarkasti: "1 sallitaan viides kierros".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 258, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 12.xx (Suomen aikaa), koordinaattorin chat (suunnitelmien #1108 ja #1109 päätökset, #1095 teksti)
+
+Koordinaattori esitti kysymykset valintoina. Opettajan vastaukset sanatarkasti: suuruusluokkatehtävät (#1108) kohdat 2–11: "Hyväksyn kaikki suositukset (Suositus)"; mittausdatan vienti (#1109) P2 ja P4–P10: "Hyväksyn kaikki suositukset (Suositus)"; mittausdatan P1: "Kyllä, kokeilen; metarivi kyllä (Suositus)"; #1095 teksti: "Ei lisätä rivejä (Suositus)".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 259 | #1108 | suuruusluokkatehtävät, päätökset 2–11 | Kaikki suunnitelman suositukset: (2) taso 1 yksivaiheinen, taso 2 `reasons`; (3) vaihtoehdot pelkkiä kymmenpotensseja yksiköineen, viitearvion kerroin ei välillä 2,5…3,5; (4) tason valitsee kirjoittaja askelmäärän mukaan, noin puoliksi tasot 1 ja 2; (5) uusi MAFY-arvo vain luettuna ja fysiikkakatselmoijan vahvistamana; (6) arkikokemuksen oletus sallittu, kun perustelu ja vaihteluväli ovat mallivastauksessa ja R2 täyttyy; (7) R1 ja R2 `answers.py`:n `assert`eina; (8) ei näkyvää tunnistetta kortissa; (9) yksi PR per kurssi, FY1 pilottina; (10) opettaja hyväksyy FY1-sivut (kolme kieltä, 360 px) ennen muita kursseja; (11) nykyiset `model`- ja `reasoning`-arvot, ei uutta `kind`-arvoa. Kohta 1 on B 254:ssä. |
+| 260 | #1109 | mittausdatan vienti, P2 ja P4–P10 | P2 pilotti fy3-4 (Kuolleenmeren veden tiheys) valinnaisena `exp-3`:na; P4 σ = 1,0 kPa, rajaus ±2σ; P5 painikkeen teksti nimeää Graphical Analysis Pron, kunnes PR 0 on tehty (valinta koskee tekstin sisältöä; tekstien U1–U5 sanamuotojen hyväksyntä kysytään erikseen, eikä se sisälly tähän riviin); P6 puhelimella pelkkä lataus ja olemassa oleva Kopioi taulukko kiertotienä; P7 valinnainen `exp-3`, ei ydintehtävä; P8 virhearvio suurin poikkeama / √Σ(h−h̄)²; P9 tiedostonimen tunniste seuraa viennin sisältöä (`simuloitu-hajonta` tai `simuloitu`) ja sivun kieltä; P10 järjestys PR 0 → PR 1 → PR 2. |
+| 261 | #1109 | PR 0 -muotokoe | Opettaja kokeilee esimerkkitiedoston oikealla Graphical Analysis Prolla; tiedostoon lisätään `#`-metarivi, jos testi sallii. |
+| 262 | #1095 | teksti | `approve-text`-rivejä ei lisätä; B 252 jää ainoaksi hyväksynnäksi. |
+
+Opettajan vastaukset sanatarkasti: "Hyväksyn kaikki suositukset (Suositus)" (kahdesti); "Kyllä, kokeilen; metarivi kyllä (Suositus)"; "Ei lisätä rivejä (Suositus)".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 259–262, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 12.xx (Suomen aikaa), koordinaattorin chat (#1095, kuudes katselmointikierros)
+
+Koordinaattori kertoi, että #1095:n CI:n layout-tarkistus kaatuu fy9-kokeellisuus-sivulla 360 px:llä (CI:n fonteilla) kahteen lyhyeen kaavaketjuun kolmella kielellä: painoketju G = mg = 20 kg · 9,81 m/s² = 196 N (7 px liian leveä) ja ratkaisun s9 prosenttiketju 0,50 Ω / 1,8 Ω · 100 % = 27,8 % ≈ 28 % (18 px liian leveä). Korjaus muuttaa sivun ulkoasua ja vaatii visuaalisen katselmoinnin uudelleen. Valinnat olivat A (kuudes visuaalinen delta, ketjut riveihin), B (jaettu korjaus `mathlayout.py`:ssä) ja C (B ensin). Opettajan vastaus sanatarkasti: "A: kuudes visuaalinen delta, jaetaan ketjut riveihin (Suositus)".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 263 | #1095 | fy9-kokeellisuus, kuudes katselmointikierros | Yksi kuudes katselmointikierros, vain visuaalinen delta: kahden ketjun (painoketju ja s9-prosenttiketju) uusi rivijako, 360 px:n kuvat CI:n fonteilla (`scripts/ci_env.py run ...`) fi:ssä, en:ssä ja fi-easy:ssä. Ketjut jaetaan riveihin lähteessä; tiede- ja pedagogiikkakatselmointien PASS pysyy voimassa, jos kaavojen sisältö ei muutu. Seitsemättä kierrosta ei ole sallittu. |
+
+Opettajan vastaus sanatarkasti: "A: kuudes visuaalinen delta, jaetaan ketjut riveihin (Suositus)".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 263, docs/hyvaksynnat.md`.
