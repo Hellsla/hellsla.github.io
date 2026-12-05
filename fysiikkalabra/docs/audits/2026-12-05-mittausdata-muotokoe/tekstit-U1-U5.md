@@ -25,12 +25,13 @@ Huomioita:
 ## Painikkeen ikoni (opettaja 2026-12-05: "ei tarvitse tekstiä vaan joku export sumboli")
 
 Painikkeessa on vain symboli; `aria-label` ja `title` = `exp_csv`. Ikoni on yksi inline-SVG samalla tyylillä kuin Nollaa- ja Kopioi taulukko -painikkeet (24 × 24, viiva 2, `currentColor`, pyöreä kärki, 40 × 40 px painike).
-Vaihtoehdot kuvina kansiossa `ikonit/` (`esikatselu-1280.png`, `esikatselu-360.png`, painike taulukon vieressä nollaa- ja kopioi-painikkeiden rinnalla; SVG-tiedostot `A…`, `B…`, `C…`):
+Vaihtoehdot kuvina kansiossa `ikonit/`: oikea `fy3-4`-sivun Koe 1 (esikatselu, sama paikka kuin Koe 3:ssa on: painike Nollaa- ja Kopioi taulukko -painikkeiden vieressä, taulukon yläpuolella; taulukon rivit ovat esimerkkiarvoja),
+`<vaihtoehto>-normaali-1280.png`, `…-360.png` ja onnistumistila (ruksi) `<vaihtoehto>-onnistui-1280.png`, `…-360.png`; SVG-tiedostot `A…`, `B…`, `C…`. Painike on ääriviivatyyliä kuten Kopioi taulukko (`exp-copy exp-icon`).
 
 | | Ikoni | Huomio |
 |---|---|---|
 | A | nuoli alas lokeroon (viiva alla) | yksinkertaisin, tavallinen "lataa" |
-| B | nuoli alas avoimeen laatikkoon | tuttu "lataa/tallenna" muissa ohjelmissa |
-| C | nuoli ulos laatikosta | "vie"; muistuttaa ulkoista linkkiä |
+| B | nuoli ulos laatikosta | "vie"; muistuttaa ulkoista linkkiä |
+| C | taulukko ja nuoli alas | kertoo, että ladataan taulukko; hieman tiheämpi 20 px:ssä |
 
-Suositus: A tai B (latausta tarkoittavat, ei sekoitu linkkiin). Opettaja valitsee.
+Suositus: A tai C (latausta tarkoittavat, ei sekoitu linkkiin). Opettaja valitsee. Onnistumistila: kuvake vaihtuu hetkeksi ruksiksi (`M5 12.5l4.5 4.5L19 7`), sama kaikilla vaihtoehdoilla.
