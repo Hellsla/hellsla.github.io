@@ -27,7 +27,7 @@ NOT-REC-riveistä 16 on opettajan päätös (ei analyysityökalua selaimeen); ni
 | 7 fy7-13 | intensiteetti puuttuu | pitää: vain maksimien paikat, kirkkaus on havainnollistus | uusi tila (rakojen määrä ja leveys, I(x)) |
 | 8 fy4-5 | kuvio valmiina | pitää: piirtyy automaattisesti, mitään ei raahata | rakennustila ja tarkistus |
 | 9 fy7-8 | muuntajasimulaatio on | simulaatio on siirtolinjan häviömalli; muuntaja on kuvake | uusi malli samaan simulaatioon |
-| 10 fy1-4 | sovitus puutteellinen | käsin asetettava suora, laskettu paras suora, poikkeamat janoina; ei origosovitusta, jäännöskuvaajaa eikä omaa aineistoa | ei tehdä selaimeen (luku 2); pienet lisät simulaatioon luku 7, kohta 1 |
+| 10 fy1-4 | sovitus puutteellinen | käsin asetettava suora, laskettu paras suora, poikkeamat janoina; ei origosovitusta, jäännöskuvaajaa eikä omaa aineistoa | ei tehdä; simulaatio ennallaan (luku 7, kohta 1) |
 
 **Yleishavainto:** 14 ehdotusta ("a(F) ja a(1/m)", "jousivakio kulmakertoimesta", "R kuvaajasta", "sin-kuvaaja", "Malus-kuvaaja",
 "Planckin vakio", "logaritminen kuvaaja", "F(1/r²)", "ekstrapolointi", oma aineisto) ovat sama asia: kuvaaja ja suora kokeen
@@ -52,11 +52,10 @@ ensimmäisessä commitissa (b1d493ed), jos asiaan palataan.
   FY9:n yhteinen kuvaajatyökalu. Liitteen tekstit T1–T9 on poistettu.
 - Kuvaaja, linearisointi, sovitus, jäännökset ja epävarmuudet tehdään GA Prossa viedystä CSV:stä. Vienti näkyy vain kokeessa, jolla
   on `export` (`2026-12-05-mittausdatan-vienti-suunnitelma.md` 5.1), joten 14 GA-rivin ehdotukset toteutuvat sitä mukaa kuin vienti
-  laajenee pilotista (fy3-4) muihin kokeisiin. Se on mittausdatan viennin oma päätös, ei tämän suunnitelman työtä (luku 7, kohta 3).
+  laajenee pilotista (fy3-4) muihin kokeisiin (K11; luku 7, kohta 3).
 - Simulaatioiden nykyiset omat kuvaajat ja sovitukset (fy1-4 paras suora, fy4-4 a sovituksesta, fy6-8 E ja R_s, pistekuvaajat
   fy5-5, fy5-8, fy6-3) säilyvät; niitä ei laajenneta yhteiseksi työkaluksi.
-- **FY1.4:** simulaatio säilyy sellaisenaan. Jäännöskuvaaja ja origon kautta kulkeva paras suora voitaisiin lisätä simulaation
-  omina pieninä osina (S–M, vain fy1-4:n `sim.js`); oman aineiston tuontia ei tehdä. Odottaa opettajan päätöstä (luku 7, kohta 1).
+- **FY1.4:** simulaatio säilyy sellaisenaan; origosovitusta, jäännöskuvaajaa tai oman aineiston tuontia ei lisätä (luku 7, kohta 1).
 
 ## 3. Muut jaetut osat ja P1-ratkaisut
 
