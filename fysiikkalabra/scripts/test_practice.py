@@ -61,6 +61,8 @@ broken("a missing worked solution", lambda: SOL.write_text(ORIG[SOL].replace("##
 broken("an incomplete calculation", lambda: SOL.write_text(ORIG[SOL].replace("**Järkevyys:** Pallo kulkee", "Pallo kulkee", 1)), "no '**Järkevyys:**' step")
 broken("no common mistakes", lambda: SOL.write_text(ORIG[SOL].replace("### Yleisiä virheitä", "### Virheitä", 1)), "no `### Yleisiä virheitä`")
 broken("a shared criterion without its text", lambda: LANG.write_text(json.dumps({k: v for k, v in json.loads(ORIG[LANG]).items() if k != "criteria"}, ensure_ascii=False)), "has no criteria.graph_axes")
+broken("a rasti task's criterion is worth one point (work queue 50.1)", tasks_edit(lambda d: d["tasks"][2].update(rasti=True)), "worth 1 point")
+broken("rasti is only true", tasks_edit(lambda d: d["tasks"][0].update(rasti=False)), "rasti: only `true`")
 for p, t in ORIG.items(): p.write_text(t)
 
 # a trial English translation: the same tasks with translated texts pass; a changed point or formula fails
@@ -84,6 +86,12 @@ h = practice.rubric_html(task, md)
 expect("the rubric has one point group per criterion, 0..max each", h.count('class="crit"') == sum(len(p["criteria"]) for p in task["parts"]) and h.count('type="radio"') == sum(c["points"] + 1 for p in task["parts"] for c in p["criteria"]), h[:300])
 expect("the rubric says the points are self-assessed and not YTL's", "oma arviosi" in h and "ei YTL:n virallinen" in h.replace("eikä se ole YTL:n virallinen", "ei YTL:n virallinen"), h[-600:])
 expect("weak-competency links name chapters, never ids", ">Graafinen esitys ja suoran sovittaminen</a>" in h and ">fy1-4<" not in h, h[-600:])
+hr = practice.rubric_html(dict(task, rasti=True), md)
+expect("a rasti rubric has one checkbox per criterion, value = its points, and no radio buttons", 'data-rasti="1"' in hr and 'type="radio"' not in hr and hr.count('type="checkbox"') == sum(len(p["criteria"]) for p in task["parts"]) and 'class="crit"' not in hr and "Rastita ne kohdat" in hr, hr[:400])
+expect("the old rubric is unchanged by the rasti branch (no flag, no tick text)", "data-rasti" not in h and "Rastita" not in h)
+rcard = practice._card(dict(task, rasti=True), {}, md, md, "FY1")[3]
+expect("a written task has the paper tick before its lock, and a rasti task shows the ticks before the model answer", 'class="paper-done"' in rcard and "Olen tehnyt ratkaisun" in rcard and rcard.index('class="rubric"') < rcard.index("<h3>Mallivastaus</h3>"), rcard[:500])
+expect("without the flag the rubric still follows the model answer", practice._card(task, {}, md, md, "FY1")[3].index('class="rubric"') > practice._card(task, {}, md, md, "FY1")[3].index("<h3>Mallivastaus</h3>"))
 task = dict(task, skills=["fy1-4"])
 body, _ = practice.render("FY1", "fi", md, md, "x", embedded=True)
 expect("an embedded task set has no page header, only task cards", "practice-head" not in body and body.count('class="activity task-card practice-task"') == len(practice.load("FY1")["tasks"]), body[:300])
