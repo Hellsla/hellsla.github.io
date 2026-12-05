@@ -612,7 +612,7 @@ tr:last-child td{border-bottom:0}
    stage headings read as one sequence
    (Tehtävät included and numbered in page order, Itsearvio last; teacher 2026-11-06); the stage on screen is marked (lesson.js sets aria-current) and a stage whose
    answers are all given shows a tick (a.is-done). The Kuuntele button (readaloud.js, .toc-tools) sits at its right end. */
-nav.toc{position:sticky;top:0;z-index:5;display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none;margin:0 -16px 1rem;padding:.4rem 16px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc{position:sticky;top:0;z-index:5;display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none;margin:0 -16px 1rem;padding:.4rem 16px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 6px 12px -8px rgba(20,23,30,.14)}   /* opaque (2026-12-05): content scrolling under the bar was cut at its edge and showed through; the shadow marks the edge */
 nav.toc::-webkit-scrollbar{display:none}
 nav.toc .toc-head{display:none}
 nav.toc a{flex:none;display:inline-flex;align-items:center;gap:.45rem;min-height:40px;padding:0 .9rem 0 .55rem;border-radius:999px;font-size:var(--fs-small);font-weight:600;color:var(--ink-2);text-decoration:none;border:1px solid transparent}
@@ -2501,7 +2501,7 @@ main.home>.resume{margin:0 0 1rem}
 /* the same compact bar beside the tasks' side panel (teacher 2026-12-01): the reading column is then narrow, and the chips of
    the last stages went under Kuuntele; one button "3/7 Tutki" opens the whole list, as on a phone */
 @media (min-width:1100px){
-  html.tasks-split nav.toc.has-now{flex-wrap:wrap;overflow-x:visible;row-gap:0;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:left bottom;background-size:calc(var(--p,0) * 100%) 3px}
+  html.tasks-split nav.toc.has-now{flex-wrap:wrap;overflow-x:visible;row-gap:0}   /* no 3 px progress line here (2026-12-05): beside the panel it read as a stray underline of the pill */
   html.tasks-split nav.toc.has-now>.toc-now{order:0;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;min-width:0;flex:0 1 auto;padding:0 .9rem 0 .7rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:700 var(--fs-ui) var(--sans);cursor:pointer}
   html.tasks-split .toc-now-n{font-variant-numeric:tabular-nums;color:var(--accent-deep)}
   html.tasks-split .toc-now-l{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
