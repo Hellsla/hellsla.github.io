@@ -4,9 +4,9 @@
   "chapter": 1,
   "order": 3,
   "title": "Experimental work and its assessment",
-  "description": "A review of how to plan an experiment, how to calculate a result with its uncertainty from a graph, and how to recognise the errors and systematic errors of a report.",
+  "description": "A review of how to plan an experiment, how to calculate a result with its uncertainty from a graph, and how to recognise the errors and systematic errors of a report, how to write the choice of instrument, the conclusion and the assessment of reliability, and what a physical drawing must show.",
   "kind": "review",
-  "minutes": 75,
+  "minutes": 90,
   "subjects": [
     "physics"
   ],
