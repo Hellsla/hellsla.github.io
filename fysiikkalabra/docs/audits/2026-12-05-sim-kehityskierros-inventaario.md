@@ -12,7 +12,7 @@ Selaimessa ei ole ajettu mitään eikä opiskelijoilla testattu mitään: tämä
 näkymä · ++ uusi tila tai paneeli · +++ uusi vuorovaikutustapa.
 **Vaikutus:** mitä muuttuu nykyisissä kokeissa (`inquiry.json`), `simState`-avaimissa ja testeissä. "–" = ei mitään;
 "avain" = uusi `simState`-avain tai sovittimen parametri (nykyiset kokeet säilyvät); "kokeet" = nykyisiä kokeita on muutettava.
-**Hyödyntää:** A = jaettu raahausapu (suunnitelma 3.1) · B = analyysikomponentti (suunnitelma 2) · H = sovittimen `hide`
+**Hyödyntää:** A = jaettu raahausapu (suunnitelma 3.1) · GA = kuvaaja ja sovitus tehdään Graphical Analysis Prossa viedystä taulukosta (työjono 52; selaimeen ei tule analyysityökalua, opettaja 2026-12-05, B 280 täsmennys) · H = sovittimen `hide`
 (53.1, B 278) · P = kokeen `predict` (53.1) · – = vain oma `sim.js`.
 
 Yleishavainnot, jotka koskevat kaikkia 86 simulaatiota:
@@ -48,11 +48,11 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | Teema | Nykytila koodissa | Luokka | Suositus | Työ / riski |
 |---|---|---|---|---|
 | A suora manipulointi | 3 simulaatiota 86:sta; ei jaettua koodia; fy7-1 ohittaa lukituksen (BUG 1) | HIGH | yksi jaettu raahausapu `sim-embed.js`:ään (osoitin, kosketus, nuolinäppäimet, lukitus, liuku pysyy totuutena); käyttöön vain P1-luvuissa ja fy7-1:ssä, ei kaikkialle | M / k |
-| B analyysikomponentti | kokeen taulukko, TSV-kopio (`inquiry.js` osa 3), CSV-vienti tulossa (52, B 245–277); omat sovitukset fy1-4, fy4-4, fy6-8 | HIGH | suunnitelman luku 2 | L / k |
+| B analyysikomponentti | kokeen taulukko, TSV-kopio (`inquiry.js` osa 3), CSV-vienti tulossa (52, B 245–277); omat sovitukset fy1-4, fy4-4, fy6-8 | NOT-REC (opettajan päätös 2026-12-05, B 280 täsmennys: "ei analyysityökalua"; B 249 (12) pysyy) | ei toteuteta; analyysi GA Prossa viedystä CSV:stä (suunnitelman luku 2) | – |
 | C perus- ja tutkimustila | *Lisää tutkittavaa* ja `optional`-kokeet, kolme suljettua laatikkoa; opettaja 14.11: ei Lisäasetukset-painiketta eikä uutta yleiskomponenttia | NOT-REC yleisenä kytkimenä | tutkimustila = valinnaiset kokeet + analyysilaatikko; simulaation oma `select` vain siellä, missä malli oikeasti vaihtuu (fy7-5, fy7-13, fy7-8, fy4-5) | – |
 | D visuaalinen yhtenäisyys | tehty: lukemat kuvan alle, nimet (Nopeus, Käynnistä/Tauko/Alusta) FY1; jäljellä kurssi kerrallaan (työjono 10); värit ja vektorit: ei tarkistinta | MEDIUM | raportoiva `scripts/sim_style.py` (värit per suure, nuolien värit, akselien yksiköt, painikenimet) ennen käsityötä; korjaukset luvun seuraavan muutoksen yhteydessä (voimassa oleva päätös) | M / p |
 | E malli vs. havainnollistus | *Mallin oletukset* kertoo; taulukon otsikko "Simulaation lukemat"; aineiston lähderivi; näkyvä rajaus 5 luvulle (B 278) | ALREADY (pääosin) | ei uutta mekanismia; samaa seliterivitapaa P1-luvuissa, joissa kuva on vain havainnollistus (fy3-8, fy7-13: korvautuvat lasketulla mallilla) | – |
-| F tutkimuksellisuus | ennuste lukittuu ennen palautetta; `predict` ja `hide` päätetty (53.1); deterministinen malli; hajonta vain vientitiedostossa (B 255) | MEDIUM | "tuntematon suure" = `hide` + valinnan uusi vaihtoehto (malli: fy5-8:n jousi A/B/C, jonka k on jo piilossa); teoriakäyrän piilotus analyysikomponentissa oletuksena (sovitus näkyy vasta valittaessa); satunnaista kohinaa ei simulaatioihin | S per luku / p |
+| F tutkimuksellisuus | ennuste lukittuu ennen palautetta; `predict` ja `hide` päätetty (53.1); deterministinen malli; hajonta vain vientitiedostossa (B 255) | MEDIUM | "tuntematon suure" = `hide` + valinnan uusi vaihtoehto (malli: fy5-8:n jousi A/B/C, jonka k on jo piilossa); satunnaista kohinaa ei simulaatioihin | S per luku / p |
 
 ## 3. Lukukohtaiset ehdotukset
 
@@ -70,16 +70,16 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | fy1-3 | arvonta | kiinteä 40 luvun sarja (`:11–13`), n = ensimmäiset n | MEDIUM (siemennetty sarjan valinta 1–5 kuten fy8-9; ei aitoa satunnaisuutta) | S | p | + | avain | – |
 | fy1-3 | todellisen arvon piilotus | T näkyy aina (viiva `:117`, lukema `:70`) | MEDIUM | S | p | + | avain | H |
 | fy1-3 | mittausmäärän vaikutus keskiarvon epävarmuuteen; hajonta vs. keskiarvon epävarmuus | keskiarvo ja vaihteluvälin puolikas; ei keskihajontaa | MEDIUM (laajuus: keskiarvon keskivirhe ei ole FY1:n sisältöä; näytetään "keskiarvo eri sarjoissa") | M | p | + | avain | – |
-| fy1-4 | jäännöskuvaaja | poikkeamat janoina pääkuvassa (`:94–96`), ei erillistä kuvaajaa | HIGH | – | | | – | B |
-| fy1-4 | oman aineiston tuonti | kolme kiinteää aineistoa (`:11–21`) | HIGH | – | | | – | B |
-| fy1-4 | vapaa vs. origon kautta kulkeva sovitus | paras suora vain vapaa (`fit()` `:29–34`); b = 0 käsin | HIGH | – | | | – | B |
+| fy1-4 | jäännöskuvaaja | poikkeamat janoina pääkuvassa (`:94–96`), ei erillistä kuvaajaa | MEDIUM (ODOTTAA: vain simulaation omana pienenä lisänä, avoin kysymys 1) | S–M | p | + | avain | – |
+| fy1-4 | oman aineiston tuonti | kolme kiinteää aineistoa (`:11–21`) | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | – | GA |
+| fy1-4 | vapaa vs. origon kautta kulkeva sovitus | paras suora vain vapaa (`fit()` `:29–34`); b = 0 käsin | MEDIUM (ODOTTAA: simulaation oma valinta "paras suora origon kautta", avoin kysymys 1) | S | p | + | avain | – |
 | fy1-4 | kulmakerroin ja vakiotermi | liukujen nimiöt ja lukema (`:66–69`) | ALREADY | | | | | |
 | fy1-5 | negatiivinen nopeus, pysähtynyt kappale, negatiivinen lähtöpaikka | v 0,5…5, s₀ ≥ 0 (`:43`); rajaus kerrottu mallissa | MEDIUM | M | k | + | kokeet (akselit, testit) | – |
 | fy1-5 | paikka/siirtymä/matka eroteltuna | s ja Δs; Δs:n nimi "Matka alusta" | MEDIUM (yhdessä edellisen kanssa: ero näkyy vasta, kun v voi olla negatiivinen) | S | p | 0 | avain | – |
 | fy1-6 | pallon koon säätö; massan ja poikkipinta-alan vertailu | halkaisija kiinteä 0,20 m (`:11`) | MEDIUM | M | p | + | avain | – |
 | fy1-6 | voimakuvio | vain nopeusnuolet | LOW (voimat kuuluvat FY3–FY4:ään; fy4-14 näyttää ne) | M | p | + | – | – |
 | fy1-6 | tyhjiövertailu säilyy | `selEnv` | ALREADY | | | | | |
-| fy1-7 | tiheys: uusi simulaatio (vaaka, mittalasi, tuntematon aine, m–V) | ei simulaatiota | MEDIUM (P3: paras uusista; m–V-kuvaaja analyysikomponentilla) | L | k | ++ | uusi | B, H |
+| fy1-7 | tiheys: uusi simulaatio (vaaka, mittalasi, tuntematon aine, m–V) | ei simulaatiota | MEDIUM (P3: paras uusista; m–V-kuvaaja GA Prossa) | L | k | ++ | uusi | H |
 | fy1-8 | ei erillistä simulaatiota | ei simulaatiota | ALREADY | | | | | |
 
 ### FY2
@@ -104,7 +104,7 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | Luku | Ehdotus | Nykytila (todiste) | Luokka | Työ | Riski | UI | Vaikutus | Hyödyntää |
 |---|---|---|---|---|---|---|---|---|
 | fy3-1 | tuntematon taivaankappale | neljä kiinteää (`:18`) | MEDIUM | S | p | + | avain | H |
-| fy3-1 | painon kuvaaja G(m) | pylväät kappaleittain; koe kirjaa G ja m | MEDIUM | – | | | – | B |
+| fy3-1 | painon kuvaaja G(m) | pylväät kappaleittain; koe kirjaa G ja m | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | – | GA |
 | fy3-2 | voiman suunnan säätö | voima vaakasuora (`:73`) | MEDIUM | M | p | + | avain | – |
 | fy3-2 | muuttuva voima | F vakio | LOW | M | k | ++ | avain | – |
 | fy3-2 | työ pinta-alasta | varjostettu ala (`:79`) | ALREADY | | | | | |
@@ -121,11 +121,11 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | fy3-8 | epäsymmetrinen potentiaalienergiakuvaaja | **ei potentiaalia**: hilan väli asetetaan suoraan kaavasta 1 + E·αΔT (`:70`, `:94`), amplitudi ∝ √T erikseen (`:71`); malli sanoo "näyttää *että*, ei *miksi*" | HIGH (laajuuspäätös: suunnitelma, päätös 6) | L | k | ++ | avain; kokeet ennallaan | – |
 | fy3-8 | amplitudi ja keskietäisyys | molemmat piirretään, eivät kytkeydy | HIGH (sama työ) | | | | | |
 | fy3-9 | p(V) ja p(1/V) | valintaruutu (`:71–72`, `:88`) | ALREADY | | | | | |
-| fy3-9 | käyrien vertailu | tilan vaihto tyhjentää taulukon (`:39`) | LOW | S–M | p | + | avain | B |
+| fy3-9 | käyrien vertailu | tilan vaihto tyhjentää taulukon (`:39`) | LOW | S–M | p | + | avain | – |
 | fy3-10 | tuntemattoman kaasumäärän määritys | N näkyy liu'ussa ja lukemassa | MEDIUM | M | p | + | avain | H |
 | fy3-11 | pV-kierto, nettotyö, energiatase | polku, ala W, pylväät Q₁ ja W + Q₂ (`:217–279`) | ALREADY | | | | | |
 | fy3-12 | säteilytasapainomalli (uusi) | ei simulaatiota | LOW (P3; yksikerrosmalli olisi laskettu malli fy2-8:n tueksi) | L | k | ++ | uusi | – |
-| fy3-13 | sovitus ja ekstrapolointi nollapaineeseen | ei simulaatiota; aineisto luvussa | HIGH | – | | | `analyse`-aktiviteetti | B |
+| fy3-13 | sovitus ja ekstrapolointi nollapaineeseen | ei simulaatiota; aineisto luvussa | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | – | GA |
 | fy3-14 | lopputilakartta | neljä tapausta tekstinä ja pylväinä (`:59–72`) | LOW | M | p | ++ | avain | – |
 | fy3-15 | säädettävä Sankey | ei simulaatiota (fy2-4:ssä on) | LOW | M–L | p | ++ | uusi | – |
 | fy3-16 | kylmälaukku (uusi) | ei | NOT-REC (soveltava luku: aineistotehtävä) | L | p | ++ | uusi | – |
@@ -137,8 +137,8 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | fy4-2 | kiihtyvyyskuvaaja | (t,x) ja (t,v) | LOW (a vakio: vaakasuora viiva) | S | p | + | – | – |
 | fy4-2 | mittakaavan lukitus | akselit seuraavat arvoja (`:37`, `:88–91`) | MEDIUM | S | p | + | – | – |
 | fy4-3 | voima ja vastavoima eri kappaleisiin | vain laatikon voimat | MEDIUM | M | p | + | – | – |
-| fy4-4 | a(F), a(1/m) | sim: vain v(t); kokeet kirjaavat F, m, a | HIGH | – | | | – | B |
-| fy4-4 | määritys sovituksesta | a sovitetaan v(t):stä simulaatiossa (`fit()` `:35`) | ALREADY (a); massa kulmakertoimesta: B | – | | | | B |
+| fy4-4 | a(F), a(1/m) | sim: vain v(t); kokeet kirjaavat F, m, a | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | – | GA |
+| fy4-4 | määritys sovituksesta | a sovitetaan v(t):stä simulaatiossa (`fit()` `:35`) | ALREADY (a simulaatiossa); massa kulmakertoimesta: GA Prossa | – | | | | GA |
 | fy4-5 | opiskelija muodostaa voimakuvion itse | kuvio piirtyy automaattisesti (`diagram()` `:103`); ei raahausta; tehtävissä piirto paperille | HIGH | L | s | +++ | avain; uusi koe; testit | A |
 | fy4-6 | tuntematon materiaalipari | pinnat nimetty; `mu0`, `mu` `simState`ssa | MEDIUM | S | p | + | avain | H |
 | fy4-6 | lepokitkakerroin | rajakulma luettavissa kuvaajasta | MEDIUM (sama työ) | | | | | |
@@ -167,17 +167,17 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | fy5-2 | raahattavat tuet ja kuormat | liu'ut `x1`, `x2`, `xk` | MEDIUM | M | k | +++ | – | A |
 | fy5-2 | momenttipisteen valinta | aina tuen 1 suhteen | MEDIUM | M | p | + | avain (`sumM` säilyy oletuksena) | – |
 | fy5-3 | liikesuunnan ennuste ennen katkaisua | `ennuste-1` kuvavaihtoehdoin → `koe-1` | ALREADY | | | | | |
-| fy5-4 | kitkavoiman kuvaaja | palkki tarve vs. raja | LOW | M | p | ++ | – | B |
+| fy5-4 | kitkavoiman kuvaaja | palkki tarve vs. raja | LOW | M | p | ++ | – | – |
 | fy5-4 | pidon raja | palkki, `pito`, `Fmax` | ALREADY | | | | | |
 | fy5-5 | F(r) | kuvaaja (`:155`) | ALREADY | | | | | |
-| fy5-5 | F(1/r²) | vain luku `Fr2` | MEDIUM | – | | | – | B |
+| fy5-5 | F(1/r²) | vain luku `Fr2` | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | – | GA |
 | fy5-5 | mittakaavan lukitus | nuolet ja akseli skaalautuvat (`:62`, `:159`) | MEDIUM | S | p | + | – | – |
 | fy5-6 | ratojen vertailu | jälki nollautuu laukaisussa (`:21`) | MEDIUM | S–M | p | + | – | – |
 | fy5-6 | pakorata | lasketaan, mutta v ≤ 10 km/s ei riitä h = 400 km:ssä; v_pako ei näy | LOW | S | p | 0 | kokeet (alue) | – |
 | fy5-7 | vaihesiirto | ei vaihetta mallissa | LOW | M | p | + | avain | – |
-| fy5-7 | oman aineiston tuonti | kiinteä `DATA` (`:12`) | LOW (suoran sovitus ei sovi siniin; B:n myöhempi vaihe) | M–L | k | ++ | – | B |
+| fy5-7 | oman aineiston tuonti | kiinteä `DATA` (`:12`) | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | M–L | k | ++ | – | GA |
 | fy5-8 | raahattava poikkeama | liuku `x` (jokainen muutos kirjaa pisteen) | MEDIUM | S | p | +++ | – | A |
-| fy5-8 | jousivakio kulmakertoimesta | pisteet kuvaajassa, ei sovitusta; k piilossa | HIGH | – | | | – | B |
+| fy5-8 | jousivakio kulmakertoimesta | pisteet kuvaajassa, ei sovitusta; k piilossa | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | – | GA |
 | fy5-9 | tarkka heiluri | epälineaarinen Verlet (`:5–6`) | ALREADY | | | | | |
 | fy5-9 | vertailu pienen kulman likiarvoon | `T0` laskettu (`:34`), ei näy | MEDIUM | S | p | 0 | avain | – |
 | fy5-9 | vaimennus | ei | LOW | M | p | + | avain | – |
@@ -207,7 +207,7 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | fy6-2 | mittaussuure ja alue | valitsin V2/V20/mA200/A10, sisäresistanssit (`:15–21`) | ALREADY | | | | | |
 | fy6-2 | väärät kytkennät | jännitemittari sarjassa, virtamittari rinnan, sulake, OL mallinnettu (`:40–62`); **napaisuus ja väärä liitin puuttuvat** | ALREADY / HIGH (napaisuus raahauksen mukana) | | | | | |
 | fy6-3 | ominaiskäyrien vertailu | merkit vain nykyiselle komponentille (`:58`, `:183`) | MEDIUM | S–M | p | + | – | – |
-| fy6-3 | resistanssi kuvaajasta | kuvaaja on, ei sovitusta | HIGH | – | | | – | B |
+| fy6-3 | resistanssi kuvaajasta | kuvaaja on, ei sovitusta | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | – | GA |
 | fy6-4 | itse rakennettava kytkentä | kolme kiinteää topologiaa (`:30–31`) | NOT-REC (yleinen piirieditori ja -ratkaisija; ks. suunnitelma 4) | L | s | +++ | kokeet | – |
 | fy6-4 | haaran katkaisu | ei kytkintä | MEDIUM | S–M | p | + | avain | – |
 | fy6-5 | silmukan valinta | yksi kiinteä silmukka (`:201`) | MEDIUM | M | p | + | avain | – |
@@ -217,7 +217,7 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | fy6-6 | lämpöhäviö | ei (malli kertoo) | LOW | M | p | + | avain | – |
 | fy6-7 | kodin kulutus (uusi) | ei simulaatiota; `interpret`-aineistot | LOW | L | p | ++ | uusi | – |
 | fy6-8 | hyötyteho, häviöteho | `P`, `Pin`, `Pcell` `simState`ssa, eivät näy | MEDIUM | S | p | 0 | avain | – |
-| fy6-8 | hyötysuhde, maksimitehopiste | ei; R-liuku 0,5…10 Ω ei osu arvoon R = R_s | MEDIUM | S–M | p | + | avain; liu'un alue (testit) | B |
+| fy6-8 | hyötysuhde, maksimitehopiste | ei; R-liuku 0,5…10 Ω ei osu arvoon R = R_s | MEDIUM | S–M | p | + | avain; liu'un alue (testit) | – |
 | fy6-9 | CC–CV-vertailu (ei latausohje) | vakio U_lat + sarjavastus; CC–CV vain tekstissä | LOW | M–L | k | ++ | avain | – |
 | fy6-10 | raahattavat varaukset | liu'ut; pallot samalla suoralla | LOW (1D-geometria: liuku on yhtä hyvä) | M | p | +++ | – | A |
 | fy6-10 | kolmas testivaraus | kaksi varausta (`force()` `:20`) | LOW | L | k | ++ | avain | – |
@@ -226,7 +226,7 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | fy6-12 | alkunopeus, vapaa lähtöpaikka | lähtö levosta omalta levyltä (`:66`) | LOW | M | p | + | avain | – |
 | fy6-13 | levyjen siirtotyö, energiatase | W ja (Q,U)-kolmio; ei W_ulk | LOW | S–M | p | + | avain | – |
 | fy6-14 | kuormitussuora | ei | MEDIUM | M | p | + | – | – |
-| fy6-14 | aurinkokennon P(U), maksimitehopiste | U·I-suorakulmio; `Ppv`, `Upv` | MEDIUM | – | | | – | B |
+| fy6-14 | aurinkokennon P(U), maksimitehopiste | U·I-suorakulmio; `Ppv`, `Upv` | MEDIUM (simulaation oma P(U)-käyrä kuormitussuoran kanssa samassa työssä) | M | p | + | – | – |
 | fy6-15 | sähköturvallisuus (uusi) | ei simulaatiota | NOT-REC (turvallisuusaihe: virtuaalinen "kokeilu" voi vähätellä vaaraa; aineisto riittää) | L | s | ++ | uusi | – |
 | fy6-16 | sähköauton lataus (uusi) | ei | LOW | L | p | ++ | uusi | – |
 
@@ -247,8 +247,8 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | fy7-9 | useita lämpötiloja; pystyakselin lukitus | yksi käyrä, automaattinen skaala (`:114`) | MEDIUM | M | p | + | avain | – |
 | fy7-9 | säteilyteho | vain näkyvän osuus | LOW | S | p | 0 | avain | – |
 | fy7-10 | raahattava/käännettävä laser | kulma liu'ulla (`:39`) | MEDIUM | S–M | p | +++ | – | A |
-| fy7-10 | sin-kuvaaja | `sin1`, `sin2` `simState`ssa | HIGH | – | | | kokeen `measure`-lisäys | B |
-| fy7-10 | tuntematon taitekerroin | viisi nimettyä ainetta | MEDIUM | S | p | + | avain | H, B |
+| fy7-10 | sin-kuvaaja | `sin1`, `sin2` `simState`ssa | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | kokeen `measure`-lisäys | GA |
+| fy7-10 | tuntematon taitekerroin | viisi nimettyä ainetta | MEDIUM | S | p | + | avain | H |
 | fy7-11 | monokromaattinen valo, n(λ) | seitsemän väriä kerralla; n_p ja n_v lukemissa | LOW | M | p | + | avain | – |
 | fy7-12 | hyväksymiskartio | α_r näkyy, θ_max ei | LOW | M | p | + | avain | – |
 | fy7-12 | taivutettu kuitu | ei (malli kertoo) | NOT-REC | L | s | ++ | – | – |
@@ -256,14 +256,14 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | fy7-13 | raon leveys ja lukumäärä; yksittäisen raon verhokäyrä | ei; N on viivaa/mm | HIGH (sama työ) | | | | | |
 | fy7-14 | valinnainen tulokulma | kohtisuora | LOW | M | k | + | avain | – |
 | fy7-15 | pyöritettävät polarisaattorit | kolme kulmaliukua (`:31`) | LOW | M | p | +++ | – | A |
-| fy7-15 | Malus-kuvaaja | ei; kokeet kirjaavat kulman ja I:n | HIGH | – | | | – | B (cos² x -muunnos) |
+| fy7-15 | Malus-kuvaaja | ei; kokeet kirjaavat kulman ja I:n | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | – | GA |
 | fy7-16 | sivuttaissiirtymä, kallistus, kuormitettu vastaanotin | koaksiaalinen, avoin piiri | LOW | L | s | ++ | avain | – |
 
 ### FY8
 | Luku | Ehdotus | Nykytila (todiste) | Luokka | Työ | Riski | UI | Vaikutus | Hyödyntää |
 |---|---|---|---|---|---|---|---|---|
 | fy8-1 | pysäytysjännite ja virtamittari (FY14:n toteutus) | **ei jännitettä, ei virtamittaria**: λ, intensiteetti, metalli; energiapylväät (`:32–57`) | HIGH | L | k | ++ | avaimet `U`, `Us`, virta **uudella nimellä** (`I` on jo intensiteetti-%; FY14:ssä virta); uusi koe; kuvahyväksyntä | – |
-| fy8-1 | E_k,max(f), Planckin vakio kulmakertoimesta | staattinen kuva luvussa; FY14:n simulaatiossakaan ei kuvaajaa (taulukko + aineisto) | HIGH | – | | | uusi koe: `vary` λ, `measure` f, U_s | B |
+| fy8-1 | E_k,max(f), Planckin vakio kulmakertoimesta | staattinen kuva luvussa; simulaatiossa ei kuvaajaa (FY14:ssäkään ei: taulukko + aineisto) | HIGH (uusi koe: `vary` λ, `measure` f, U_s → taulukko ja vienti GA Prohon; simulaation oma pistekuvaaja (f, U_s) ilman sovitusta on vaihtoehto: avoin kysymys 2) | S | p | 0 | uusi koe | GA |
 | fy8-2 | useita alkuaineita | vain vety (`:1–9`) | MEDIUM | M–L | k | + | avain | – |
 | fy8-2 | tuntemattoman tunnistus | `interpret` "Tunnista kaasu spektristä" | ALREADY (aineistona) | | | | | |
 | fy8-3 | valittavat siirtymät | `ny`, `na` | ALREADY | | | | | |
@@ -271,25 +271,25 @@ nopeus kyllästyy, fy6-4:ssä lineaarinen: teema D), fy7-14 (vinot säteet: B 27
 | fy8-4 | raon leveys, rakoväli, aallonpituus | kiinteät vakiot (`:4–6`) | MEDIUM | M | k | + | avain | – |
 | fy8-5 | 3D-näkymä | projektio | NOT-REC | L | s | +++ | – | – |
 | fy8-5 | leikkauskuva; radiaalinen vs. tiheys | läpinäkymä ja radiaalinen histogrammi (`:5–9`) | LOW | M | p | + | – | – |
-| fy8-6 | kynnys–taajuus-kuvaaja, Planckin vakio | (U,I)-kuvaaja; `Uk` `simState`ssa; aineisto `interpret`inä | HIGH | – | | | kokeen `measure`-lisäys | B |
+| fy8-6 | kynnys–taajuus-kuvaaja, Planckin vakio | (U,I)-kuvaaja; `Uk` `simState`ssa; aineisto `interpret`inä | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | kokeen `measure`-lisäys | GA |
 | fy8-7 | energiatasokaavio, pumppaus, emissiot, inversio | `levelsPanel` (`:178`), `inv` | ALREADY | | | | | |
 | fy8-8 | seuraavan hajoamisen ennuste | ennusteet on; lukema kertoo aina "Hajoaa seuraavaksi" | MEDIUM | S | p | 0 | – | H |
 | fy8-9 | sarjojen vertailu | yksi sarja kerrallaan | LOW | S–M | p | + | – | – |
-| fy8-9 | logaritminen kuvaaja | ei | MEDIUM | – | | | – | B (ln y) |
+| fy8-9 | logaritminen kuvaaja | ei | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | – | GA |
 | fy8-10 | fissio ja fuusio sidosenergiakäyrällä | nuklidit piirrettävissä; ei reaktionuolia | MEDIUM | S–M | p | + | avain | – |
 | fy8-11 | fuusion havainnollistus (Coulomb, tunnelointi) | simulaatio vain fissioketju | LOW (tunnelointi: FY14) | L | k | ++ | avain | – |
 | fy8-12 | lähteen etäisyys | kiinteä 3 cm | LOW (fy8-13 kattaa etäisyyden) | M | p | + | avain | – |
 | fy8-12 | toistomittaukset, keskiarvo ja hajonta | jokainen *Mittaa* on uusi siemennetty laskenta; ei keskiarvoa | MEDIUM | S–M | p | + | avain | – |
 | fy8-13 | materiaalivertailu | vain lyijy | MEDIUM | S–M | p | + | avain | – |
-| fy8-13 | annosnopeus–etäisyys | koe kirjaa H ja r | MEDIUM | – | | | – | B (1/x²) |
+| fy8-13 | annosnopeus–etäisyys | koe kirjaa H ja r | NOT-REC (opettaja 2026-12-05, B 280 täsmennys: ei analyysityökalua selaimeen; vienti GA Prohon, työjono 52) | – | | | – | GA |
 | fy8-14 | kuvien vertailu, kohina, ilmaisimien määrä | N näyttää tilastollisen kohinan; 48 ilmaisinta | LOW (P2 jo rajattu opiskelijatestin taakse, B 278) | M | k | ++ | avain | – |
 | fy8-15 | hadronien rakennustyökalu (uusi) | ei simulaatiota | LOW | L | p | ++ | uusi | – |
-| fy8-16 | todellinen galaksiaineisto | keksityt galaksit (`:13–14`, malli kertoo) | MEDIUM (aineistona `analyse`-aktiviteetissa, ei simulaation datan vaihtona; lähde ja lisenssi tarkistettava) | M | k | 0 | uusi aktiviteetti | B |
+| fy8-16 | todellinen galaksiaineisto | keksityt galaksit (`:13–14`, malli kertoo) | MEDIUM (aineistona `interpret`-tehtävässä ja GA Prossa, ei simulaation datan vaihtona; lähde ja lisenssi tarkistettava) | M | k | 0 | uusi aktiviteetti | GA |
 
 ### Koulukohtaiset (toimeksiannon loppu; ei tämän kierroksen työtä)
 | Kurssi | Ehdotus | Luokka | Huomio |
 |---|---|---|---|
-| FY9 | valikoidut simulaatiot kertaukseen, YO-tyyppiset aineistotehtävät, yhteinen kuvaajatyökalu | MEDIUM | kuvaajatyökalu = analyysikomponentin `analyse`-aktiviteetti; työjonon 44 ja 47 jälkeen |
+| FY9 | valikoidut simulaatiot kertaukseen, YO-tyyppiset aineistotehtävät, yhteinen kuvaajatyökalu | MEDIUM | yhteistä kuvaajatyökalua ei tehdä (B 280 täsmennys); simulaatioiden upotus ja aineistotehtävät työjonon 44 ja 47 jälkeen |
 | FY10 | linkit simulaatioihin ennakkotehtävinä | LOW | pelkkiä linkkejä; ei korvaa laboratoriotöitä |
 | FY14 | valosähköinen muihin moduuleihin; tunnelointi, plasma, fuusio | LOW | valosähköinen: PR 8 kopioi mallin fy8-1:een; muu myöhemmin |
 
@@ -301,13 +301,14 @@ luokassa on kaksi merkintää tai "sama työ", on laskettu ensimmäisen merkinn�
 | Luokka | Rivejä |
 |---|---|
 | ALREADY | 39 |
-| HIGH | 27 |
-| MEDIUM | 67 |
-| LOW | 61 |
-| NOT-REC | 13 |
+| HIGH | 16 |
+| MEDIUM | 65 |
+| LOW | 60 |
+| NOT-REC | 27 (13 suunnittelijan arvio; 14 opettajan päätös 2026-12-05: ei analyysityökalua selaimeen) |
 | BUG (taulukko 1) | 11 (varmoja 3, todennäköisiä 3, epävarmoja 5) |
 
-HIGH-riveistä 11 toteutuu pelkällä analyysikomponentilla ilman `sim.js`-muutosta (merkintä B, työ "–").
+Merkintä GA (kuvaaja ja sovitus GA Prossa) on NOT-REC-riveistä niillä, jotka olisivat vaatineet selaimen analyysikomponentin; opiskelija tekee saman
+analyysin GA Prossa, kun kokeen taulukon vienti (työjono 52) on käytössä siinä kokeessa.
 
 ## Liite B. Uudet käyttöliittymätekstit hyväksyttäväksi (EI lisätty sivustoon; EI hyväksytty B 280:ssa)
 
@@ -316,15 +317,7 @@ kuvakepainikkeita, joiden teksti on vain esteettömyysnimi (kuten B 276), ellei 
 
 | # | Missä | Teksti (fi) | Laji |
 |---|---|---|---|
-| T1 | analyysi, painike taulukon rivillä | Kuvaaja | esteettömyysnimi (kuvake) |
-| T2 | analyysi, akselivalinnat | Vaaka-akseli · Pystyakseli | nimiö |
-| T3 | analyysi, muunnos | x · x² · 1/x · 1/x² · ln x (samat y:lle) | valinnan vaihtoehdot (symboleina, ei sanoja) |
-| T4 | analyysi, sovitus | Ei sovitusta · Suora · Suora origon kautta | valinnan vaihtoehdot |
-| T5 | analyysi, tulos | kulmakerroin k = … · vakiotermi b = … | lukemarivi (symbolit ja yksiköt; sanat "kulmakerroin", "vakiotermi" ovat jo fy1-4:ssä) |
-| T6 | analyysi, jäännökset | Jäännökset | valintaruudun nimiö |
-| T7 | analyysi, kuvan kopiointi | Kopioi kuvaaja | esteettömyysnimi (kuvake); onnistuminen: olemassa oleva "Kopioitu" |
-| T8 | `analyse`-aktiviteetti, oma aineisto | Oma aineisto · Liitä taulukko tähän (sarakkeet sarkaimella tai puolipisteellä erotettuina) | otsikko ja kentän ohje |
-| T9 | `analyse`, virhe | Riviä {{n}} ei voitu lukea. | tilarivi |
+| T1–T9 | analyysikomponentti ja `analyse`-aktiviteetti | poistettu: ei toteuteta (opettaja 2026-12-05, B 280 täsmennys) | – |
 | T10 | fy5-12 | Vaihe-ero Δφ | liu'un nimiö |
 | T11 | fy5-12, fy7-5, fy6-2, fy4-5 (raahaus) | Käyttöohjeen lisävirke: "Voit myös raahata pistettä P kuvassa tai siirtää sitä nuolinäppäimillä." (vastaava kullekin) | Käyttöohje-laatikko (suljettu) |
 | T12 | fy7-5 | Liike: ajo vakionopeudella · liikuta itse | valinta |
@@ -341,21 +334,18 @@ P0-korjaukset (inventaarion taulukko 1) eivät lisää tekstiä, paitsi BUG 8, j
 ## Liite C. Työjonolohko (liitettäväksi `docs/tyojono.md`:hen; numero 58 tai seuraava vapaa)
 
 ```markdown
-## 58. Simulaatioiden kehityskierros FY1–FY8 (opettaja 2026-12-05, B 280; suunnitelma `docs/audits/2026-12-05-sim-kehityskierros-suunnitelma.md`, inventaario `docs/audits/2026-12-05-sim-kehityskierros-inventaario.md`)
-Kohdan 53 (53.1–53.8) jälkeen. Jaetut (58.1–58.3, 58.13) yksin ja yksi kerrallaan, Fable (B 271); kurssi-PR:t Sonnetilla, yhden kurssin työt peräkkäin. Jokainen `sim.js`-muutos: täydet katselmoinnit kolmella kielellä ja kuva opettajan hyväksyttäväksi. Uudet käyttöliittymätekstit (inventaarion liite B, T1–T19) EIVÄT ole hyväksyttyjä: kunkin PR:n tekstit (fi, en, fi-easy) taulukkona opettajalle ennen sivustoon lisäämistä. Epävarmat P0-löydökset toistetaan selaimessa ennen korjausta. P2 ja P3 (inventaarion MEDIUM, LOW ja uudet simulaatiot): ei työtä ennen P1:n opiskelijakokeilua.
-- 58.0 P0-korjaukset kohdan 53 kurssi-PR:ien mukana (inventaarion taulukko 1): FY7 → 53.5 (BUG 1 välikorjaus, 5, 6); FY5 → 53.4 (3, 10); FY2, FY1, FY3 → 53.7 (2, 7, 9, 11); FY4 oma pieni PR (8); BUG 4 → 58.7.
+## 58. Simulaatioiden kehityskierros FY1–FY8 (opettaja 2026-12-05, B 280 ja sen täsmennys "ei analyysityökalua"; suunnitelma `docs/audits/2026-12-05-sim-kehityskierros-suunnitelma.md`, inventaario `docs/audits/2026-12-05-sim-kehityskierros-inventaario.md`)
+Kohdan 53 (53.1–53.8) jälkeen. Selaimeen ei tehdä analyysityökalua (B 249 (12) pysyy; GA Pro ja vienti, kohta mittausdatan vienti). Jaettu 58.1 yksin (Fable, B 271); kurssi-PR:t Sonnetilla, yhden kurssin työt peräkkäin. Jokainen `sim.js`-muutos: täydet katselmoinnit kolmella kielellä ja kuva opettajan hyväksyttäväksi. Uudet käyttöliittymätekstit (inventaarion liite B, T10–T19) EIVÄT ole hyväksyttyjä: kunkin PR:n tekstit (fi, en, fi-easy) taulukkona opettajalle ennen sivustoon lisäämistä. Epävarmat P0-löydökset toistetaan selaimessa ennen korjausta. P2 ja P3 (inventaarion MEDIUM, LOW ja uudet simulaatiot): ei työtä ennen P1:n opiskelijakokeilua.
+- 58.0 P0-korjaukset kohdan 53 kurssi-PR:ien mukana (inventaarion taulukko 1): FY7 → 53.5 (BUG 1 välikorjaus, 5, 6); FY5 → 53.4 (3, 10); FY2, FY1, FY3 → 53.7 (2, 7, 9, 11); FY4 oma pieni PR (8); BUG 4 → 58.5.
 - 58.1 **Jaettu, yksin (Fable):** raahausapu `flSimDrag` `sim-embed.js`:ään (osoitin, kosketus, nuolinäppäimet, lukittu parametri ohitetaan, liuku pysyy totuutena), testi; pilotti fy7-1. Edellyttää 53.1, 53.2, 53.5.
-- 58.2 **Jaettu, yksin (Fable):** analyysimoduuli `templates/analyysi.js` vaihe 1 (akselit, muunnokset, suora / suora origon kautta, k ja b, jäännökset), kuvakepainike kokeen taulukon riville, `test_analyysi.py`, CI-työ, `docs/inquiry.md`; näkyviin vain pilottisivuilla fy3-4 ja fy1-4. Edellyttää 53.1 ja mittausdatan viennin PR 1:n.
-- 58.3 **Jaettu, yksin (Fable):** `analyse`-aktiviteetti, oma aineisto (liitä-kenttä; ei tallennusta, ei palautustiedostoon), kuvaajan kopiointi kuvana; pilotti fy1-4 (kolme kieltä). Edellyttää 58.2.
-- 58.4 FY5: fy5-12 vapaa 2D-havaintopiste (`y`, raahaus) ja vaihe-ero. Edellyttää 58.1, 53.4.
-- 58.5 FY6: fy6-2 raahattavat mittapäät, napaisuus, "ei kytketty"; `kytkenta`-valinta säilyy. Edellyttää 58.1, 53.3.
-- 58.6 FY4: fy4-5 voimakuvion rakentaminen (pilotti, P1:n viimeisenä). Edellyttää 58.1 ja 58.4:n kokemukset.
-- 58.7 FY8: fy8-1 jarrutusjännite, virtamittari, U_s; irrotustyöt MAFY:sta (BUG 4); uusi koe. Edellyttää 53.6.
-- 58.8 FY3: fy3-3 nopeusjakauma ja histogrammi. Edellyttää 53.7 (FY3).
-- 58.9 FY3: fy3-8 laskettu epäsymmetrinen potentiaali (kvalitatiivinen). Edellyttää 58.8.
-- 58.10 FY7: fy7-13 intensiteettijakauma (hila / kaksi rakoa / yksi rako, raon leveys). Edellyttää 53.5.
-- 58.11 FY7: fy7-8 muuntajanäkymä siirtolinjan rinnalle. Edellyttää 58.10.
-- 58.12 FY7: fy7-5 "liikuta itse" -tila. Edellyttää 58.11, 58.1.
-- 58.13 **Jaettu, yksin:** analyysi näkyviin kaikissa kokeissa, kun opettaja on katsonut pilotit (58.2, 58.3).
-- 58.14 Kurssikohtaiset `measure`-lisäykset analyysia varten (fy7-10, fy8-6, fy6-14, fy5-5 …), vain `inquiry.json`, kurssi kerrallaan. Edellyttää 58.13.
+- 58.2 FY5: fy5-12 vapaa 2D-havaintopiste (`y`, raahaus) ja vaihe-ero. Edellyttää 58.1, 53.4.
+- 58.3 FY6: fy6-2 raahattavat mittapäät, napaisuus, "ei kytketty"; `kytkenta`-valinta säilyy. Edellyttää 58.1, 53.3.
+- 58.4 FY4: fy4-5 voimakuvion rakentaminen (pilotti, P1:n viimeisenä). Edellyttää 58.1 ja 58.2:n kokemukset.
+- 58.5 FY8: fy8-1 jarrutusjännite, virtamittari, U_s; irrotustyöt MAFY:sta (BUG 4); uusi koe (λ → f, U_s) taulukkoon ja vientiin. Edellyttää 53.6.
+- 58.6 FY3: fy3-3 nopeusjakauma ja histogrammi. Edellyttää 53.7 (FY3).
+- 58.7 FY3: fy3-8 laskettu epäsymmetrinen potentiaali (kvalitatiivinen). Edellyttää 58.6.
+- 58.8 FY7: fy7-13 intensiteettijakauma (hila / kaksi rakoa / yksi rako, raon leveys). Edellyttää 53.5.
+- 58.9 FY7: fy7-8 muuntajanäkymä siirtolinjan rinnalle. Edellyttää 58.8.
+- 58.10 FY7: fy7-5 "liikuta itse" -tila. Edellyttää 58.9, 58.1.
+- ODOTTAA opettajan päätöstä (suunnitelman luku 7): fy1-4:n pienet lisät simulaatioon; fy8-1:n oma pistekuvaaja; vientisarakkeiden lisäys kokeisiin (mittausdatan viennin laajennus).
 ```
