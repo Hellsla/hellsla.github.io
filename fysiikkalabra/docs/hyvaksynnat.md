@@ -886,7 +886,9 @@ Koordinaattori listasi chatissa viisi uutta ehdotusta arvioineen ja kysyi kolmea
 |---|---|---|
 | 243 | Taulukkokirjatehtävät | Käytetään vain MAFY-taulukoita (ei MAOL:ia). Olemassa olevat 57 `lookup`-tehtävää ja `docs/mafy-arvot.tsv` kattavat idean pääosin; uutta hanketta ei aloiteta. |
 | 244 | Suuruusluokkatehtävät | Käytetään nykyistä tyyppiä 5 (`exercise-types.md`), ei uutta tarkistuskoodia. |
-| 245 | Mittausdatan vienti | Vientipainike on pieni ja avaa datan suoraan Graphical Analysis Pro -ohjelmassa. Toteutettavuus tutkitaan ennen suunnitelmaa; tiedostolataus ei kuulu tähän ilman erillistä päätöstä. |
+| 245 | Mittausdatan vienti | Vientipainike on pieni. Se lataa tiedoston, ja tiedoston muoto on sellainen, että se aukeaa suoraan Graphical Analysis Pro -ohjelmassa (tiedoston lataus kuuluu mukaan; opettajan tarkennus 2026-12-05: "Tarkoitin tässä sitä, että tiedosto aukeaa Graphical Analysis. Aluksi toki pitää ladata"). Toteutettavuus ja tiedostomuoto tutkitaan ennen suunnitelmaa. |
 | 246 | Tekoälytutorin kehote | Jätetään muistiin (työjono 49), ei aloiteta. |
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 243–246, docs/hyvaksynnat.md`.
+
+Tarkennus (opettaja 2026-12-05 klo 07.xx, sanatarkasti): "Mittausdatan vienti (4): pieni painike, joka avaa datan suoraan Graphical Analysis Prossa. ... Tarkoitin tässä sitö, ettm tiedosto aukeaa graphical Analysis. Aluksi toki pitää ladata". Tulkinta: tiedoston lataus on sallittu (korvaa B 245:n alkuperäisen rajauksen, ettei tiedostolatausta ole); päämäärä on, että ladattu tiedosto aukeaa Graphical Analysis Prossa.
