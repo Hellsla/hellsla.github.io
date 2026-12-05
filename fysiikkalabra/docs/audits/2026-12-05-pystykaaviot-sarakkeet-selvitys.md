@@ -194,3 +194,31 @@ lisää PR:iä; PR 1 odottaa #1119:n yhdistämistä. Päätettävän 3 (yläviiv
 
 3. Kevyt kortti ilman yläviivaa ja ilman piirroslaatikkoa (suositus, kuvat yllä), vai jääkö jokin kehys?
 6. Kysymyslaatikko *Lisää ennusteita* -tyylillä (suositus) vai nykyisellä hiekkatäytteellä?
+
+## 7. Opettajan päätökset (2026-12-05)
+
+Koordinaattorin välittämä, opettajan sanat: **"kuvitus 1a, 2a,3a ja 4a"**. Koordinaattori kirjaa hyväksynnän
+tiedostoon `docs/hyvaksynnat.md` (B-rivi); tämä raportti ei ole hyväksyntä.
+
+| # | Päätös | Kuka |
+|---|---|---|
+| 1a | Leveällä näytöllä **kaksi saraketta** (1024 px:stä; ei kolmea) | opettaja |
+| 2a | Tabletilla 768–1023 px **yksi sarake** | opettaja |
+| 3a | **Yksi kerros**: valkoinen kortti (`--surface`), 1 px `--line`; pois piirroslaatikon reuna ja tausta, otsikon erotinviiva, runkoviiva ja yläviiva | opettaja |
+| 4a | Kysymyslaatikko ***Lisää ennusteita* -tyylillä** (`details.fold`) | opettaja |
+| – | Tuloste: **yksi sarake** | koordinaattori, ellei opettaja muuta |
+| – | #1119 (ulkokehys pois) yhdistetään **ennen** PR 1:tä | koordinaattori |
+
+Seuraus päätöksestä 1a: kahden sarakkeen kuva (716 px) ylittää 608 px:n lukupalstan 1024 px:stä ylöspäin. Se on
+poikkeus sääntöön "One reading column" (`CLAUDE.md`) ja kirjataan sinne PR 1:ssä; tabletilla ja puhelimessa poikkeusta
+ei tule (2a). Vastaa kuvia `jalkeen-kehykset-1280.png`, `-768.png` ja `-390.png`; kolmen sarakkeen vaihtoehto jää pois.
+
+### Työjonokohta valmiiksi liitettäväksi (koordinaattori lisää; numero N vapaa)
+
+```markdown
+## N. FY9:n tunnistuskaaviot: kaksi saraketta ja yksi kehys (opettaja 2026-12-05 koordinaattorin chatissa: "kuvitus 1a, 2a,3a ja 4a"; selvitys `docs/audits/2026-12-05-pystykaaviot-sarakkeet-selvitys.md`, esimerkki haarassa `claude/pystykaaviot-sarakkeet-esimerkki`)
+Koskee 14 kertausjakson `kartta`-kuvaa × fi, en, fi-easy (42 kuvaa). Päätökset: leveällä näytöllä (1024 px →) kaksi saraketta, sen alla yksi; yksi kehys (valkoinen kortti, 1 px `--line`), piirroslaatikko, erotinviiva, runkoviiva ja yläviiva pois; kysymyslaatikko `details.fold`-tyylillä; tulosteessa yksi sarake. Tekstit, kaavat, tilannekuvat ja `aria-label` eivät muutu. Edellytys: #1119 (52.1, ulkokehys pois) on yhdistetty.
+- **N.1 (jaettu, yksin, ensin; `/figure-fixes`)**: jaettu funktio `scripts/` (yksi- ja kaksisarakkeinen SVG samoista riveistä; korvaa kopioidut `_layout`, `_cards`, `_pic`), `figlib.rect` värit `style="fill:var(--…)"`; `site.css`: leveä `stack`-kuva saa ylittää lukupalstan 64 rem:stä, asettelun valinta, tuloste yksi sarake; `CLAUDE.md` "One reading column" -poikkeus; `check_layout.py` ohittaa piilotetun asettelun, `figsize.py`, `svgids.py`, `figcat.py` ja testit (`test_figsize`, `test_fig_row`, `test_svgids`, `test_check_layout`); pilotti fy9-lampo (3 kieltä), ennen/jälkeen 390, 768 ja 1280 px. Opettajan kuvahyväksyntä (`approve-figures`, `teacher-figure`).
+- **N.2**: fy9-mittaaminen, -kokeellisuus, -liike, -voimat, -energia, -sailymislait, -ympyraliike uuteen funktioon (3 kieltä), kopiot pois; ennen/jälkeen-kuvat, opettajan kuvahyväksyntä.
+- **N.3**: fy9-kaasut, -aallot, -sahkokentta, -tasavirta, -magnetismi-valo, -moderni samoin. N.2 ja N.3 peräkkäin (sama kurssi).
+```
