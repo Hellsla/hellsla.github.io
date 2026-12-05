@@ -2,7 +2,7 @@
 
 *Suunnittelija-istunto 2026-12-05. Vain suunnitelma: ei toteutusta, ei muutoksia sivustoon, `tyojono.md`:hen eikä `hyvaksynnat.md`:hen. Jatkaa suunnitelmaa `docs/audits/2026-12-04-yo-hakemisto-suunnitelma.md` (B 232–233), jonka päätökset 1–11 pysyvät voimassa. Opettajan toimeksianto (koordinaattorin chat 2026-12-05, sanatarkasti): "haluan siis yo-hakemistot kaikkiin kursseihin ja koko hakemiston fy9". YTL:n aineistoa ei ole kopioitu. Luvut, joiden perässä on **OLETUS**, ovat arvioita, eivät mittauksia.*
 
-**Tila: LUONNOS. Kysymykset 1–8 (kohta 10) on lähetetty opettajalle koordinaattorin kautta 2026-12-05; vastauksia ei ole vielä. Suunnitelma on kirjoitettu suositusten (a) mukaan ja päivitetään vastausten jälkeen.**
+**Tila: kysymykset 1–7 ratkaistu.** Opettaja 2026-12-05, koordinaattorin välittämänä sanatarkasti: "ok kaikki" = suositus a kohdissa 1–7 (kirjaus B 272 `hyvaksynnat.md`:hen tulee koordinaattorilta). **Kysymys 8 (kuusi PDF-koetta) on auki**: se lähetettiin erikseen eikä vastaus kata sitä. Tekstejä H1–H11 (kohta 6) ei ole hyväksytty; ne hyväksytään PR 5:ssä.
 
 ## 1. Lähtötila (luettu repositoriosta 2026-12-05)
 
@@ -19,7 +19,7 @@
 | `yo/kerrat.json` | 17 kertaa (ennallaan) | vain päivitys-PR (47.7) |
 | `yo/tehtavat/FY1.json` … `FY8.json` | rivit tehtävistä, joiden **pääkurssi** on tämä kurssi (myös niiden osat, jotka sivuavat toista kurssia) | vain sen kurssin työntekijä |
 | `yo/tehtavat/avoin.json` | tehtävätason rivit, joilla ei ole vielä tarkistettua pääkurssia | vain PR 2 |
-| `yo/tehtavat/osa1.json` | Osa I:n kohdat 1.1–1.10 (jos mukaan, kysymys 3) | vain Osa I -PR |
+| `yo/tehtavat/osa1.json` | Osa I:n kohdat 1.1–1.10 (päätös 3a, viimeisenä) | vain Osa I -PR |
 | `yo/toinen/FYn.json` | toisen lukijan oma luokitus (rivin id → pääluku, luvut) | vain toinen lukija |
 
 Rivi asuu tehtävänsä pääkurssin tiedostossa, ei päälukunsa kurssin. Näin kaksi kurssia ei koskaan muokkaa samaa tiedostoa, ja kurssien PR:t kulkevat rinnan (juuren `CLAUDE.md` sääntö 3: enintään viisi, eri kurssit). Toisen kurssin puolelle kuuluva osarivi kirjataan `luvut: []`, `kurssi: "FYn"`; sen luvun antaa yksi kokoava PR lopussa (PR 13). `yo_index.py` lukee kaikki tiedostot yhtenä listana; `id`:t eivät muutu. `yo/**` ei vanhenna yhtäkään katselmointia (ei kuulu luvun tiivisteeseen); `ci_scope.py` saa rivin: `yo/tehtavat/FYn.json` → sen kurssin lukusivut ja FY9:n hakemistosivu.
@@ -42,7 +42,7 @@ Tehtävät kurssille on laskettu nykyisen piirakan osuuksista 170 tehtävään; 
 | PR 2: pääkurssi 127 tehtävälle, kaksi lukijaa | | | | 0,4 M | 0,3 M |
 | Osa I (kysymys 3) | 17 | 170 | | 0,3 M | 0,3 M |
 
-Peruste: tehtävän ja piirteiden lukeminen tekstinä noin 6–8 k tokenia per tehtävä per lukija, plus istunnon kiinteä osa noin 60 k. **Yhteensä noin 4,5 M tokenia Sonnetilla** (ilman Osa I:tä noin 3,9 M). Jokainen kurssi-PR mittaa todelliset luvut `usage.tsv`-tapaan PR:n kuvaukseen; FY5:n mittaus korjaa loput arviot. Jos kysymys 8 = a, lukulistoihin tulee vain 110 uudemman kokeen tehtävät; vanhat 60 tarvitsevat FY9:ää varten silti pääkurssin ja aiheen, joten säästö on noin 15 %.
+Peruste: tehtävän ja piirteiden lukeminen tekstinä noin 6–8 k tokenia per tehtävä per lukija, plus istunnon kiinteä osa noin 60 k. **Yhteensä noin 4,5 M tokenia Sonnetilla** (ilman Osa I:tä noin 3,9 M). Jokainen kurssi-PR mittaa todelliset luvut `usage.tsv`-tapaan PR:n kuvaukseen; FY5:n mittaus korjaa loput arviot. Jos kysymyksen 8 vastaus on a, lukulistoihin tulee vain 110 uudemman kokeen tehtävät; vanhat 60 tarvitsevat FY9:ää varten silti pääkurssin ja aiheen, joten säästö on noin 15 %.
 
 Lukujen listoihin (0–6 riviä per luku, päätös 5) mahtuu enintään 113 × 6 = 678 riviä; odotettavissa 250–400 näkyvää riviä, ja osa luvuista jää ilman lohkoa.
 
@@ -61,7 +61,7 @@ Lukujen listoihin (0–6 riviä per luku, päätös 5) mahtuu enintään 113 × 
 4. **Vertailu:** `yo_index.py compare FYn`: sama pääluku ja aiherivi ilman huomautusta → `tarkistettu` (kenttiin toisen lukijan istunto ja päivä). Muut jäävät `luonnos`-tilaan ja listataan taulukkona (id, kaksi ehdotusta, linkki) opettajalle.
 5. **Opettaja** (koordinaattorin kautta, B-kirjaus): ratkaisee erimielisyydet ja katsoo 10 %:n satunnaisotoksen per kurssi (`compare --otos`, siemen PR:n numerosta). Jos otoksesta löytyy virhe, koko kurssi palaa lukijoille.
 
-**Julkaisuun riittää (suositus, kysymys 1a):** kone PASS + kaksi riippumatonta lukijaa samaa mieltä + opettajan ratkaisu erimielisyyksiin ja otos. Yksi lukija ei riitä: pilotti näytti, että yksi lukija jättää tehtäviä lukematta. Kustannus on taulukon sarake "2. lukija", noin 45 % kokonaisuudesta.
+**Julkaisuun riittää (päätös 1a):** kone PASS + kaksi riippumatonta lukijaa samaa mieltä + opettajan ratkaisu erimielisyyksiin ja otos. Yksi lukija ei riitä: pilotti näytti, että yksi lukija jättää tehtäviä lukematta. Kustannus on taulukon sarake "2. lukija", noin 45 % kokonaisuudesta.
 
 ## 6. FY9: koko hakemisto ja piirakka (ehdotus; mitään ei lisätä ennen opettajan hyväksyntää)
 
@@ -98,7 +98,7 @@ Kurssi-PR yhdistetään, kun: (1) `yo_index.py check` ja `test_yo_index.py` PASS
 
 ## 9. PR-jako ja aikataulu
 
-Aikataulu olettaa opettajan vastaukset samana päivänä ja CI:n noin 30 min per ajo; päivät ovat arvioita.
+Aikataulu olettaa, että opettaja vastaa hyväksyntäpyyntöihin samana päivänä ja että CI-ajo kestää noin 30 min; päivät ovat arvioita.
 
 | PR | Sisältö | Laji | Ennen | ETA |
 |---|---|---|---|---|
@@ -116,9 +116,9 @@ Aikataulu olettaa opettajan vastaukset samana päivänä ja CI:n noin 30 min per
 
 Koordinaattori lisää kohdat työjonoon (kohta 47); tämä PR ei muokkaa `tyojono.md`:tä.
 
-## 10. Päätettävät asiat (suositus ensin; kysytty 2026-12-05, vastaukset kirjataan tähän)
+## 10. Päätökset 1–7 (opettaja 2026-12-05 "ok kaikki", B 272) ja avoin kysymys 8
 
-| # | Asia | Suositus | Muut |
+| # | Asia | Päätös (1–7) / suositus (8) | Hylätyt / muut |
 |---|---|---|---|
 | 1 | Mikä riittää julkaisuun | a) kone + riippumaton toinen lukija + opettajalle erimielisyydet ja 10 %:n otos | b) opettaja lukee jokaisen rivin · c) yksi lukija ja otos |
 | 2 | Tarkistamaton tehtävä FY9:n hakemistossa | a) näkyy heti viitteenä (kerta, numero, linkki), aihe ja luku tarkistuksen jälkeen | b) vain tarkistetut rivit |
@@ -127,7 +127,7 @@ Koordinaattori lisää kohdat työjonoon (kohta 47); tämä PR ei muokkaa `tyojo
 | 5 | Lista en- ja fi-easy-sivuilla | a) kaikilla kielillä, aiherivi suomeksi | b) ei en-sivuilla · c) aiherivit myös englanniksi |
 | 6 | FY9:n hakemiston paikka | a) oma sivu ja laatta | b) `fy9-koe`-yksikön osa |
 | 7 | Piirakka | a) lasketaan hakemistosta, uusi kuva hyväksyttäväksi | b) jää ennalleen |
-| 8 | Kuusi PDF-koetta (2018 s – 2021 k) | a) vain FY9:n hakemistossa merkinnällä H11, lukulistoissa kokeet syksystä 2021 | b) myös lukulistoissa · c) pois kokonaan |
+| 8 | **AUKI.** Kuusi PDF-koetta (2018 s – 2021 k) | a) vain FY9:n hakemistossa merkinnällä H11, lukulistoissa kokeet syksystä 2021 | b) myös lukulistoissa · c) pois kokonaan |
 
 ## 11. Riskit
 
@@ -135,3 +135,5 @@ Koordinaattori lisää kohdat työjonoon (kohta 47); tämä PR ei muokkaa `tyojo
 - PDF-kokeiden aiherivi päätellään pisteytysohjeesta, jolloin lähiparafraasin riski on suurin: kopiotarkistus ja toinen lukija kohdistuvat niihin ensin.
 - Kevään 2019 PDF on alustava (`prel`); lopullista ei löytynyt.
 - Lukujen lohko ja FY9-sivu tuovat sivustolle ensimmäiset ulkoiset linkkilistat: jos YTL siirtää tiedostot, kaikki rivit rikkoutuvat kerralla; korjaus on yksi PR (`vara`-linkit).
+
+Kysymys 8 vaikuttaa vasta kurssi-PR:iin 6–12 (mitkä kokeet menevät lukulistoihin) ja tekstiin H11; PR:t 1–5 voivat alkaa ilman sitä.
