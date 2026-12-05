@@ -1,0 +1,9 @@
+{
+  "_note": "Registry of the upper-secondary mathematics topics a chapter may name as a prerequisite (`math:<id>` in curriculum.json `prior`; scripts/needs.py). Pilot topics, names approved by the teacher 2026-12-04 (B 234-235, T4); a topic is added only with the teacher's word.",
+  "aiheet": [
+    {"id": "vektorit", "fi": "Vektorit", "en": "Vectors", "fi-easy": "Vektorit"},
+    {"id": "trigonometria-suorakulmainen", "fi": "Suorakulmaisen kolmion sini ja kosini", "en": "Sine and cosine in a right triangle", "fi-easy": "Suorakulmaisen kolmion sini ja kosini"},
+    {"id": "toisen-asteen-yhtalo", "fi": "Toisen asteen yhtälön ratkaisukaava", "en": "The quadratic formula", "fi-easy": "Toisen asteen yhtälö"},
+    {"id": "potenssit", "fi": "Potenssit", "en": "Powers", "fi-easy": "Potenssit"}
+  ]
+}
