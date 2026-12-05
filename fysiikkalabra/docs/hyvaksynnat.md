@@ -1055,3 +1055,14 @@ Opettaja kokeili Graphical Analysis Prolla koetiedostojen otsikkovariantteja a�
 
 Opettajan vastaukset sanatarkasti: "a toimii"; "Pitää olla painike vain ei tekstinä"; "Pelkkä painike"; "Mielestäni ei tarvitse tekstiä vaan joku export sumboli".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 275–276, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 18.xx (Suomen aikaa), koordinaattorin chat (mittausdatan vientipainikkeen ikoni)
+
+Koordinaattori näytti vientipainikkeen ikonivaihtoehdot (PR #1118, kuvat `docs/audits/2026-12-05-mittausdata-muotokoe/ikonit/`): A nuoli alas lokeroon, B nuoli alas laatikkoon (ensimmäisessä erässä) ja C nuoli ulos laatikosta; toisessa erässä nimet muuttuivat (A nuoli alas lokeroon, B nuoli ulos laatikosta, C taulukko ja nuoli alas), A pysyi samana. Opettajan vastaukset sanatarkasti: ensin "B" (ensimmäisen erän B, nuoli alas laatikkoon), sitten "A kuitenkin", ja kun koordinaattori kysyi vielä uusien nimien jälkeen, pidetäänkö A vai valitaanko C: "A".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 277 | #1118 | vientipainikkeen ikoni | Ikoni A: nuoli alas lokeroon (latauksen symboli), 24 × 24, viiva 2, 40 × 40 px -painike samassa tyylissä kuin Nollaa- ja Kopioi-painikkeet; ei näkyvää tekstiä; esteettömyysnimenä olemassa oleva `exp_csv` ("Lataa CSV"); onnistumisen jälkeen ikoni vaihtuu hetkeksi ruksiksi (B 276). Aiempi valinta B korvautuu opettajan viimeisellä valinnalla A. |
+
+Opettajan vastaukset sanatarkasti: "B"; "A kuitenkin"; "A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 277, docs/hyvaksynnat.md`.
