@@ -1043,3 +1043,15 @@ Koordinaattori esitti kaksi päätöstä. (1) YO-hakemiston kysymys 8: kuudesta 
 
 Opettajan vastaukset sanatarkasti: "luku 2 ja 2b kaikki 17 koetta"; "kuvitus 1a, 2a,3a ja 4a".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 273–274, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 17.xx (Suomen aikaa), koordinaattorin chat (mittausdatan vienti: muotokoe ja painike)
+
+Opettaja kokeili Graphical Analysis Prolla koetiedostojen otsikkovariantteja a–d samasta datasta (a `h (m),p (kPa)`, b `h,p` ja yksikkörivi, c `Syvyys h (m),Paine p (kPa)`, d `h,p`). Opettajan vastaus sanatarkasti: "a toimii". Koordinaattori esitti vientipainikkeen tekstit U1–U5; opettajan vastaukset sanatarkasti: "Pitää olla painike vain ei tekstinä"; kysymykseen, käytetäänkö painikkeen esteettömyysnimenä uutta tekstiä vai olemassa olevaa `exp_csv`: "Pelkkä painike"; ja tarkennus: "Mielestäni ei tarvitse tekstiä vaan joku export sumboli".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 275 | #1118 | PR 0, CSV-otsikon muoto | Vientitiedoston otsikko on `<muuttuja> (<yksikkö>)`, esim. `h (m),p (kPa)`; ei `Data Set 1:` -etuliitettä; kokeessa variantti a toimi Graphical Analysis Prossa (nimi ja yksikkö jäsentyvät). Metariviä (`# …`) ei viedä ennen kuin opettaja kertoo sen toimivan (B 261); variantit b–d ja metarivillinen tiedosto jäivät kokeilematta. |
+| 276 | – | mittausdatan viennin painike (PR 1) | Vientipainike on pelkkä painike ilman näkyvää tekstiä: export-/lataussymboli (ikoni samaan tyyliin kuin muut ikonipainikkeet), ei tilariviä (U2) eikä virherivin tekstiä (U3). Esteettömyysnimenä (`aria-label` ja `title`) käytetään olemassa olevaa, jo hyväksyttyä avainta `exp_csv` ("Lataa CSV" / "Download CSV"); PR 1 ei lisää yhtään uutta käyttöliittymätekstiä. Palaute: ikoni vaihtuu hetkeksi ruksiksi onnistuessa; virheessä painike pysyy ennallaan ja varakeinona on olemassa oleva Kopioi taulukko. Tiedostonimen tunnisteet `simuloitu` ja `simuloitu-hajonta` (U4, U5) eivät ole sivuteksti. Ikonin valinta (2–3 vaihtoehtoa) tuodaan opettajalle kuvina. B 260:n painikkeen tekstikohta (P5, "nimeää Graphical Analysis Pron") korvautuu tällä: painikkeessa ei ole tekstiä. |
+
+Opettajan vastaukset sanatarkasti: "a toimii"; "Pitää olla painike vain ei tekstinä"; "Pelkkä painike"; "Mielestäni ei tarvitse tekstiä vaan joku export sumboli".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 275–276, docs/hyvaksynnat.md`.
