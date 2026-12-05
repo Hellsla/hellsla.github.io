@@ -940,3 +940,5 @@ Koordinaattori esitti mittausdatan viennin suunnitelman (#1109), jossa hajonta l
 
 Opettajan vastaus sanatarkasti: "Opiskelija ei saa tuota hajontaa valita, pitää olla sisään rakennettu".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 255, docs/hyvaksynnat.md`.
+
+Tarkennus (opettaja 2026-12-05, sanatarkasti): "Mutta hajonta saa olla pieni". Tulkinta: B 255:n sisäänrakennettu hajonta on pieni (suuruus suunnitelman P4:n mukaan mitoitetaan niin, että sovitus ja virhearvio pysyvät mielekkäinä mutta data ei näytä sotkuiselta).
