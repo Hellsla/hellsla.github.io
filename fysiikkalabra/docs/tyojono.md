@@ -338,3 +338,9 @@ kolme voimaa"), ei arvio. Päätökset ja tekstit hyväksyttävä B:llä ennen P
 50.4–50.10 FY2…FY8 samoin, kurssi kerrallaan, eri kurssit saavat kulkea rinnakkain; jokaisen kurssin Sovella- ja koe-katselmoinnit vanhenevat (hyväksytty).
 50.11 Siivous: `rasti`-lippu, vanha painikehaara ja `rubric_partial` pois.
 50.12 FY9-yksiköt (vain opettajan erillisellä sanalla).
+
+## 52. Mittausdatan vienti Graphical Analysis Prolle, pilotti fy3-4 (opettaja 2026-12-05, B 245, B 249 kohdat 9–12, B 255; suunnitelma `docs/audits/2026-12-05-mittausdatan-vienti-suunnitelma.md`)
+52.0 **Varattu: claude/52-0-ga-muotokoe** Muotokoe (ei sivukoodia): esimerkki-CSV:t fy3-4:n Kuolleenmeren veden tiheys -kokeesta ja koeohje opettajalle `docs/audits/2026-12-05-mittausdata-muotokoe/`; opettaja kokeilee oikealla Graphical Analysis Prolla ja kertoo tuloksen. Poistetaan, kun tulos on kirjattu.
+52.1 Jaettu, yksin, 52.0:n jälkeen: vienti (`inquiry.js` osa 3c, `inquiry.py` `export`-avain, `.exp-export`, tekstit U1–U5 opettajan luvalla, `test_export_noise.py`).
+52.2 FY3: fy3-4 `exp-3` mallivastauksineen, kolme kieltä, kaikki katselmoinnit.
+52.3 Arviointi pilotin jälkeen: puhelinreitti, lisäkokeet.
