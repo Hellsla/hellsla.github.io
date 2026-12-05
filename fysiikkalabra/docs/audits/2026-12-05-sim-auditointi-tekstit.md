@@ -1,10 +1,11 @@
-# Simulaatioauditoinnin toteutus: tekstit hyväksyttäväksi
+# Simulaatioauditoinnin toteutus: hyväksytyt tekstit
 
-2026-12-05. Liite suunnitelmaan `2026-12-05-sim-auditointi-toteutus-suunnitelma.md` (PR #1126). **Yhtään näistä ei ole
-lisätty sivustoon.** Jokainen taulukko tarvitsee opettajan hyväksynnän (B-rivi `docs/hyvaksynnat.md`:ssä) ennen kuin
-sitä käyttävä PR aloitetaan. Kielentarkistus ja katselmoinnit voivat vielä hioa sanamuotoa; muutos tuodaan silloin uudelleen.
+2026-12-05. Liite suunnitelmaan `2026-12-05-sim-auditointi-toteutus-suunnitelma.md` (PR #1126). **Taulukot A, B ja C: hyväksytty
+(opettaja 2026-12-05 "hyväksyn a b c", koordinaattorin välittämä; B 278)** sellaisinaan kolmella kielellä. Yhtään näistä
+ei ole vielä lisätty sivustoon; ne lisätään suunnitelman PR:issä, kun B 278 on `main`issa. Jos kielentarkistus tai
+katselmointi muuttaa sanamuotoa, muutos tuodaan uudelleen hyväksyttäväksi.
 
-## A. Numeerinen ennuste kokeessa (`lang/<kieli>.json` `inquiry.*`; PR 1)
+## A. Numeerinen ennuste kokeessa (`lang/<kieli>.json` `inquiry.*`; PR 1): hyväksytty (opettaja 2026-12-05, B 278)
 
 `{{p}}` on opiskelijan ennuste, `{{s}}` simulaation lukema ja `{{d}}` niiden ero, kukin yksikköineen (esim. "Ennustit
 $7{,}5\,\text{m}$. Simulaatio antaa $7{,}66\,\text{m}$. Ero $0{,}16\,\text{m}$."). `predict_hidden` näkyy piilotetun lukeman paikalla.
@@ -22,7 +23,7 @@ $7{,}5\,\text{m}$. Simulaatio antaa $7{,}66\,\text{m}$. Ero $0{,}16\,\text{m}$."
 Valinnaisen kokeen otsikko fy6-4:ssä ja fy5-12:ssa: **Laske ensin** (en **Calculate first**, fi-easy **Laske ensin**).
 Kokeiden kehotteet (`predict.prompt`) ovat luvun sisältöä ja kulkevat lukujen katselmoinneissa.
 
-## B. Mallirajaus seliterivillä (`sims.<id>.selite`, enintään 15 sanaa; PR 5–7)
+## B. Mallirajaus seliterivillä (`sims.<id>.selite`, enintään 15 sanaa; PR 5–7): hyväksytty (opettaja 2026-12-05, B 278)
 
 Nykyinen rivi korvataan. fy8-12:ssa riviä ei nyt ole. Tekijä tarkistaa, että poistuva virke on Käyttöohjeessa.
 
@@ -39,7 +40,7 @@ lämpösäteilyä."; fy7-14 "Kalvon paksuus on suurennettu. Laatikossa on heijas
 "Leikkauskuva sivulta mittakaavassa. Vihreät viivat ovat lähetinkäämin magneettikenttää."; fy8-16 "Valoaallon
 venyminen matkalla on liioiteltu. Kuvaajaan jää jokainen valitsemasi galaksi."
 
-## C. Paneelin vaihtopainike puhelimella (jaettu avain `sim.*`; PR 2)
+## C. Paneelin vaihtopainike puhelimella (jaettu avain `sim.*`; PR 2): hyväksytty (opettaja 2026-12-05, B 278)
 
 Painike näkyy vain kapealla näytöllä niissä simulaatioissa, joissa on kaksi paneelia. Sama painike vaihtaa takaisin.
 
@@ -54,9 +55,9 @@ Jos luvun toinen paneeli ei ole kuvaaja (esim. energiapalkit), luvun PR tuo oman
 
 ```
 ## 53. Simulaatiot: nimet, seliterivit ja pedagoginen auditointi (B 250, B 278; suunnitelma `docs/audits/2026-12-05-sim-auditointi-toteutus-suunnitelma.md`, tekstit `docs/audits/2026-12-05-sim-auditointi-tekstit.md`)
-Jaetut yksin ja ensin; kurssi-PR:t rinnakkain eri kursseilla, yhdistetään yksi kerrallaan (`lang/`-avaimet `sims.<id>`). Tekstitaulukot A, B ja C hyväksyttävä B:llä ennen niitä käyttävää PR:ää. Mobiilin kuvat (ennen/jälkeen 360 × 740 ja 390 × 844) pysäyttävät opettajan kuvahyväksyntään.
-53.1 Jaettu, yksin, ensin (Fable, B 271): kokeen `predict`-kenttä ja sovittimen `hide` (`scripts/inquiry.py`, `templates/inquiry.js`, `templates/sim-embed.js`, `site.css`, `lang/`, `test_inquiry.py`, `docs/inquiry.md`); pilotti fy4-8 `exp-2` (fi, en, fi-easy; +1 sim-testi 800 kg ja 200 N). Vaatii taulukon A.
-53.2 Jaettu, yksin, 53.1:n jälkeen (Sonnet): `scripts/sim_mobile.py` (mittarit M1–M4, 12 sivua, raportoiva CI:ssä), lähtötason kuvat `docs/audits/53-mobiili/`, paneelin vaihtopainike `sim-embed.js`:ään; pilotit fy6-6 (tiivistys) ja fy4-13 (vaihto). Vaatii taulukon C.
+Jaetut yksin ja ensin; kurssi-PR:t rinnakkain eri kursseilla, yhdistetään yksi kerrallaan (`lang/`-avaimet `sims.<id>`). Tekstitaulukot A, B ja C hyväksytty (B 278). Mobiilin kuvat (ennen/jälkeen 360 × 740 ja 390 × 844) pysäyttävät opettajan kuvahyväksyntään.
+53.1 Jaettu, yksin, ensin (Fable, B 271): kokeen `predict`-kenttä ja sovittimen `hide` (`scripts/inquiry.py`, `templates/inquiry.js`, `templates/sim-embed.js`, `site.css`, `lang/`, `test_inquiry.py`, `docs/inquiry.md`); pilotti fy4-8 `exp-2` (fi, en, fi-easy; +1 sim-testi 800 kg ja 200 N).
+53.2 Jaettu, yksin, 53.1:n jälkeen (Sonnet): `scripts/sim_mobile.py` (mittarit M1–M4, 12 sivua, raportoiva CI:ssä), lähtötason kuvat `docs/audits/53-mobiili/`, paneelin vaihtopainike `sim-embed.js`:ään; pilotit fy6-6 (tiivistys) ja fy4-13 (vaihto).
 53.3 FY6 (Sonnet): fy6-4 valinnainen koe "Laske ensin" (`I2mA` piilossa); fy6-5, fy6-9, fy6-12, fy6-13, fy6-14 mobiili (tyyppi D); fy6-12:n ja fy6-14:n seliterivi pois (B 250 (14)).
 53.4 FY5 (Sonnet): fy5-12 valinnainen koe "Laske ensin" (`AP` piilossa); fy5-7 ja fy5-9 mobiili.
 53.5 FY7 (Sonnet): fy7-4 mobiili; fy7-14:n ja fy7-16:n seliterivi (taulukko B).

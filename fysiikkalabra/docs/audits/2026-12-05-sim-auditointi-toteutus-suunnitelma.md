@@ -1,8 +1,8 @@
 # Simulaatioiden pedagoginen auditointi: toteutussuunnitelma
 
 2026-12-05. Lähtökohta: opettajan koordinaattorin chattiin liittämä ulkoinen "FY1–FY8-simulaatioiden pedagoginen
-auditointi" (staattinen koodikatselmointi) ja opettajan "ok". Tämä on suunnitelma: mitään ei ole toteutettu, eikä
-yhtään uutta tekstiä lisätä sivustoon ennen hyväksyntää (kohta 6). Liittyy työjonon kohtiin 10 ja 53 (B 250).
+auditointi" (staattinen koodikatselmointi) ja opettajan "ok". Tämä on suunnitelma: mitään ei ole toteutettu; päätökset
+ja tekstien hyväksyntä ovat kohdassa 6. Liittyy työjonon kohtiin 10 ja 53 (B 250).
 Tarkistus: `main` b78878e1, sivut ruukkilab.fi 5.12.2026, Chromium 360 × 740 ja 390 × 844. Opiskelijoilla ei ole testattu mitään.
 
 ## 1. Tarkistetut faktat ja poikkeamat auditoinnista
@@ -132,6 +132,7 @@ tulee koordinaattorilta `docs/hyvaksynnat.md`:hen, ja toteutus alkaa vasta, kun 
 4. **Laajuus ja mallit: a.** P0 ja P1 nyt, P2 ei ennen opiskelijatestiä; PR 1 Fablella (B 271), muut Sonnetilla.
 5. **Työjono: a.** PR 1–8 kirjataan kohdan 53 alakohdiksi 53.1–53.8 (liitettävä lohko tekstitiedoston lopussa).
 
-**Vielä hyväksymättä** (ei lisätä sivustoon ennen B-kirjausta): tekstitaulukot A (P0, 7 avainta), B (mallirajaukset,
-15 riviä) ja C (paneelin painike) tiedostossa `2026-12-05-sim-auditointi-tekstit.md`. PR 1 tarvitsee taulukon A, PR 2
-taulukon C ja PR 5–7 taulukon B.
+**Tekstit hyväksytty** (opettaja 2026-12-05 "hyväksyn a b c", koordinaattorin välittämä; B 278): taulukot A (P0, 7 avainta
+ja otsikko "Laske ensin"), B (mallirajaukset, 15 riviä) ja C (paneelin painike) tiedostossa
+`2026-12-05-sim-auditointi-tekstit.md` sellaisinaan (fi, en, fi-easy). PR 1 käyttää taulukkoa A, PR 2 taulukkoa C ja
+PR 5–7 taulukkoa B. Toteutus (PR 1) alkaa, kun B 278 on `main`issa ja tämä suunnitelma on yhdistetty.
