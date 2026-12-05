@@ -1,13 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 67c4c38be19a1232
+CONTENT-HASH: 418e69e7b187f44a
 
-Round 2 (final delta). The changed hints were judged: the polish items of round 1 are applied. The tilt hint no longer gives the equation and asks which forces balance. The task 6 d hint now asks the direction first, then the percentage. The task 7 b hint accepts the slope or the ratios. The clause "N = mg" in task 6 c is dropped. The ladder (question, idea, step) holds and no hint gives the answer. The unit and sign fixes are correct. The simple language is kept: short sentences, no new terms.
+Round 4 (delta) review of the change since round 3 (bc14b869a2 to HEAD): unit.md, inquiry.json, tasks.json, solutions.md.
+
+The changes are sound.
+- Reliability table: the type of error (systematic, random) moved into the first column. The table now has two columns and reads better on a phone. The content and numbers are unchanged.
+- Drawings: the six-row, four-column table became a list with three lines per drawing (Näkyviin, Yleinen puute, Harjoittele luvussa). It fits a phone, and a student can see what each drawing needs. The chapter links are kept.
+- Inquiry feedback on the ammeter resistance now says "Jos volttimittari mittaa myös ampeerimittarin yli". This fixes a real hole. The feedback was only true under that condition, and now it says so.
+- s9 a rubric: the 2-point criterion is split into 1 + 1. The new criterion checks the voltmeter in parallel and the ammeter placed on the battery side of the voltmeter junction. This is observable and matches the task's trap. The total points are unchanged.
+- s9 d model answer: it gives the mechanism (R_A I is the same each time when the current is the same), which explains why repeating does not help.
+- s9 c in the second task: the question now says the percentage is the change of sin α, not of 0,5°. This removes an ambiguity.
 
 Blocking
 None.
 
 Polish
-None.
+- s9 c text: "kun kulma muuttuu 0,5° (...), kun tulokulma on 20° ja kun se on 70°" has two "kun" clauses in a row. Split it into two sentences.
+- In the s9 d model answer, "määrällä R_A I, joka on sama, kun virta on sama" is a little heavy for fi-easy. Try "saman verran, koska virta on sama".
 
 Checked
-Changed hints in tasks.json against round 1 polish items; ladder; no giveaway; language.
+Diff of unit.md, inquiry.json, tasks.json and solutions.md; the s9 rubric against the task; the Finnish of the changed passages; the layout of the drawings list and the reliability table.

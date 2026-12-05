@@ -611,7 +611,7 @@ def prior_row_html(r, md):
 
 def prior_block(inquiry, md, lid=None):
     """*Pohjatiedot* (P1 A: the same title, no new text): one closed <details class="prior"> whose summary is the title and the number of rows
-    (T6: a number, no word), open on a wide window (templates/inquiry.js). The rows come from the chapter's `prior` field in curriculum.json
+    (T6: a number, no word), closed by default at every width (teacher 2026-12-05; site.css gives it the width of the opening's grid). The rows come from the chapter's `prior` field in curriculum.json
     when it has one (needs.py), else from the old free-text list of inquiry.json (both live side by side until work queue 48 PR 11)."""
     rows = None
     if lid:

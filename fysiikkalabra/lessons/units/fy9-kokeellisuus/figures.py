@@ -5,13 +5,19 @@ hero   the opening illustration: a school lab bench with a pendulum on a stand, 
        notebook with measured points and a fitted line (no text)
 kartta the overview of an experimental task: plan (question, variables, instruments) and analysis (graph, result
        with its uncertainty, error sources and conclusion) as one loop
+asetelma  the skill path's worked example (invented data): the specific heat of water measured with an electric heater in an
+       insulated cup; the quantities measured (m, U, I, t, T) and kept constant, and the heat lost to the surroundings
+       that makes the result too large
+voimakuvio  the skill path's second example: a crate pulled along a floor by a rope at constant velocity, a student's wrong
+       force diagram and the right one side by side (invented situation: m = 20 kg, F = 80 N at 30 degrees)
 virhe  the theory graph: mass against volume of cooking oil weighed in a beaker that was not tared. The fitted line
        has the slope rho and the intercept 52 g, the beaker's mass: a systematic error moves the line, not its slope.
        Data: m = 52,0 g + 0,910 g/cm^3 * V plus small invented scatter (example data)."""
 import math
-from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, COLD, COLD_LIGHT, HOT, HEAT, HEAT_LIGHT,
+from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, WATER, WATER_LIGHT, COLD, COLD_LIGHT, HOT, HEAT, HEAT_LIGHT,
                     SAND, SAND_LIGHT, SAND_DARK, GRAIN, ALUMINIUM, METAL_EDGE, IRON, COPPER, GOOD, GOOD_LIGHT, PAPER, n)
 import herolib as H
+from fbd import FBD, ground
 
 # the theory graph's data (example data, invented and rounded)
 V_OIL = [20, 40, 60, 80, 100]                    # cm^3
@@ -214,7 +220,7 @@ def _da_suora(f): _scatter(f)
 def _da_kulmakerroin(f):
     _scatter(f)
     f.line(30, 52, 118, 52, INK, 1.5, "4 3"); f.line(118, 52, 118, 14, INK, 1.5, "4 3")
-    _t(f, 74, 43, r"\Delta x", INK, "middle", 18); _t(f, 124, 34, r"\Delta y", INK, "start", 18)
+    _t(f, 100, 43, r"\Delta x", INK, "middle", 18); _t(f, 124, 34, r"\Delta y", INK, "start", 18)
 
 
 def _da_aariviivat(f):
@@ -313,4 +319,116 @@ def virhe():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "kartta": kartta, "virhe": virhe}
+# ---- the skill path (Taitopolku): invented data ------------------------------------------------------------------
+# Specific heat of water with a 60 W immersion heater (12,0 V, 5,00 A) in an open cup, 0,200 kg, 300 s, room 20,0 C.
+# Heat leaks to the surroundings, P_loss = h (T - T_room) with h = 0,73 W/K, so the water warms less than c = 4190 J/(kg K)
+# promises. All numbers of the unit text (stages of the example) are computed here.
+W_M, W_U, W_I, W_T, W_ROOM, W_C = 0.200, 12.0, 5.00, 300.0, 20.0, 4190.0
+W_P = W_U * W_I                                                  # 60,0 W
+W_Q = W_P * W_T                                                  # 18,0 kJ
+W_H = 0.73                                                       # W/K, the leak of the open cup
+W_DT = [18.9, 19.3, 18.6]                                        # K, three runs (the first is the modelled one)
+W_CS = [W_Q / (W_M * d) for d in W_DT]                           # J/(kg K): 4762, 4663, 4839
+W_CMEAN = sum(W_CS) / 3
+W_CDEL = (max(W_CS) - min(W_CS)) / 2
+
+
+def warm(h, T0, t):
+    """Water temperature (C) after t seconds in the cup that leaks h W/K: m c dT/dt = P - h (T - T_room)."""
+    Te = W_ROOM + W_P / h
+    return Te - (Te - T0) * math.exp(-h * t / (W_M * W_C))
+
+
+assert abs((warm(W_H, 20.0, W_T) - 20.0) - W_DT[0]) < 0.05
+W_MIN = [warm(W_H, 20.0, 60.0 * (i + 1)) - warm(W_H, 20.0, 60.0 * i) for i in range(5)]   # K per minute: 4,19 3,97 3,77 3,58 3,40
+W_MIN2 = [round(d, 2) for d in W_MIN]
+assert abs(sum(W_MIN2) - W_DT[0]) < 0.05, (W_MIN2, sum(W_MIN2))                                  # the minutes add up to the table's 18,9 K
+W_DT_ONE = warm(W_H / 3, 10.0, W_T) - 10.0                      # a lid and insulation (h/3), start 10 C below the room
+W_C_BETTER = W_Q / (W_M * W_DT_ONE)                              # 4205: 0,35 % above the table value
+
+
+def asetelma():
+    """The measurement set-up of the example: insulated cup with water, heater, thermometer, meters, stopwatch, the heat
+    leaking out, and a legend of what is measured and what is kept constant."""
+    f = Fig("fy9ko-asetelma", 440, "Koejärjestely, keksitty esimerkki: avoimessa kupissa on 0,200 kg vettä, jossa on sähkövastus ja lämpömittari. "
+            "Vastus on kytketty jännitelähteeseen, jonka jännite U ja virta I luetaan mittareista; teho on P = UI. Sekuntikello mittaa ajan t. "
+            "Oranssit nuolet kupin seinästä ja pinnasta näyttävät ympäristöön siirtyvän lämpömäärän, joka tekee tuloksesta systemaattisesti liian suuren. "
+            "Alareunan selitteessä mitattavat suureet U, I, t ja T on merkitty ympyrällä ja vakiona pidettävät m, P ja alkulämpötila neliöllä.", size=24)
+    # cup with water
+    f.path("M120,150 L136,330 Q138,342 150,342 L270,342 Q282,342 284,330 L300,150", fill=GLASS, stroke=INK, w=3)
+    f.path("M126,190 L137,328 Q139,336 150,336 L270,336 Q281,336 283,328 L294,190 Z", fill=WATER_LIGHT, stroke="none")
+    f.line(126, 190, 294, 190, WATER, 2.5)
+    # the immersion heater: a coil, wires up to the supply
+    pts = " ".join(f"{n(150 + 4 * k)},{n(300 + (14 if k % 2 else -14))}" for k in range(0, 17))
+    f.add(f'<polyline points="{pts}" fill="none" stroke="{HOT}" stroke-width="4" stroke-linejoin="round"/>')
+    f.line(150, 300, 150, 120, INK, 3); f.line(214, 300, 214, 120, INK, 3)
+    f.path("M150,120 L150,96 L384,96", stroke=INK, w=3); f.path("M214,120 L214,80 L384,80", stroke=INK, w=3)
+    f.line(120, 304, 146, 304, MUTED, 1.5, "5 4"); f.tex(14, 304, r"\text{vastus}", "start", HOT, w=90)
+    f.line(110, 236, 128, 236, MUTED, 1.5, "5 4"); f.tex(14, 236, r"m", "start", INK, w=40)
+    # thermometer
+    f.rect(246, 110, 14, 210, WHITE, INK, 2.5, 7); f.rect(250, 190, 6, 130, HOT, "none", 0); f.circle(253, 326, 12, HOT, INK, 2.5)
+    for k in range(7): f.line(260, 126 + 28 * k, 268, 126 + 28 * k, INK, 1.5)
+    f.tex(272, 108, r"T", "start", INK, w=30)
+    # supply with the two meters
+    f.rect(384, 60, 190, 150, SAND_LIGHT, INK, 3, 10)
+    for cx, sym in ((430, r"V"), (528, r"A")):
+        f.circle(cx, 108, 30, WHITE, INK, 2.5); f.tex(cx, 108, sym, "middle", INK, w=30)
+    f.tex(430, 156, r"U", "middle", INK, w=30); f.tex(528, 156, r"I", "middle", INK, w=30)
+    f.tex(479, 190, r"P = UI", "middle", INK, size=22, w=100)
+    # stopwatch and its time
+    H.stopwatch(f, 520, 270, 34, 0.0)
+    f.tex(520, 330, r"t", "middle", INK, w=30)
+    # the heat leaving the cup
+    f.arrow(302, 250, 344, 250, HEAT, 4, 16); f.arrow(290, 330, 332, 330, HEAT, 4, 16)
+    f.arrow(180, 186, 180, 150, HEAT, 4, 16)
+    f.tex(352, 250, r"Q_\text{häviö}", "start", HEAT, w=90)
+    # legend
+    f.line(20, 372, 580, 372, RULE_LIGHT, 1.5)
+    f.circle(32, 394, 8, COLD, WHITE, 1.5); f.tex(50, 394, r"\text{mitataan: } U,\ I,\ t,\ T", "start", INK, size=22, w=320)
+    f.rect(24, 414, 16, 16, GOOD, WHITE, 1.5); f.tex(50, 422, r"\text{vakiona: } m,\ P,\ T_\text{alku}", "start", INK, size=22, w=320)
+    return f.svg()
+
+
+# the second example: a crate of 20 kg pulled by a rope at 30 degrees above the floor with 80 N, at constant velocity
+C_M, C_F, C_ANG = 20.0, 80.0, 30.0
+C_G = C_M * 9.81                                                 # 196 N
+C_FX, C_FY = C_F * math.cos(math.radians(C_ANG)), C_F * math.sin(math.radians(C_ANG))   # 69,3 N and 40,0 N
+C_N = C_G - C_FY                                                 # 156 N: the rope lifts the crate a little
+C_MU = C_FX / C_N                                                # 0,444: the friction coefficient, with f = F cos(30)
+
+
+def voimakuvio():
+    """A crate pulled along a floor at constant velocity: the student's diagram (N drawn as long as G, and a "force of
+    motion" that does not exist) and the right diagram (G, N, T, f cancel: N = G - T sin 30, f = T cos 30)."""
+    f = Fig("fy9ko-voimakuvio", 312, "Kaksi voimakuviota samasta tilanteesta: 20 kg:n laatikkoa vedetään köydellä lattialla tasaisella nopeudella. "
+            "Vasemmalla opiskelijan virheellinen kuvio: laatikko on suorakulmio, jonka keskipisteestä lähtee paino G alas ja alapinnasta tukivoima N ylös yhtä pitkänä kuin paino, "
+            "vaikka köysi nostaa laatikkoa. Lisäksi laatikon etupinnasta lähtee eteenpäin nuoli, jota ei ole olemassa, koska liikkeen suuntaan ei vaikuta mitään omaa voimaa. "
+            "Oikealla oikea kuvio: paino 196 N alas, tukivoima 156 N ylös eli lyhyempi kuin paino, köyden jännitysvoima 80 N ylös oikealle 30 asteen kulmassa ja kitka 69 N vasemmalle laatikon vasemmasta alakulmasta. "
+            "Sininen nopeusnuoli osoittaa oikealle laatikon yläpuolella.", size=24)
+    S = 0.5
+    f.line(300, 12, 300, 300, RULE, 1.5, "6 6")
+    f.tex(150, 22, r"\text{opiskelijan piirros}", "middle", MUTED); f.tex(450, 22, r"\text{oikea voimakuvio}", "middle", MUTED)
+    for cx, wrong in ((130, True), (430, False)):
+        cy = 140
+        FBD(f, S).motion(r"\overline{v}", (1, 0), (cx + 30, cy + 72), 60, lab=(24, 0))
+        if wrong:
+            d = FBD(f, S, body=(cx, cy, 100, 56), wrong="N drawn as long as G, although the rope lifts the crate (N = G - F sin 30); an extra force of motion in the direction of v does not exist (no force carries the crate on)")
+            d.force("G", (0, -C_G), (cx, cy), "gravity", lab=(22, 0))
+            d.force("N", (0, C_G), (cx - 30, cy + 28), "normal", surface=0, lab=(-22, 0))
+            d.force("F_\\text{liike}", (C_FX * 0.8, 0), (cx + 50, cy + 14), "other", tex=r"\overline{F}_\text{liike}", lab=(34, 4))
+        else:
+            d = FBD(f, S, body=(cx, cy, 100, 56), m=C_M, a=(0, 0))
+            d.force("G", (0, -C_G), (cx, cy), "gravity", lab=(22, 0))
+            d.force("N", (0, C_N), (cx - 30, cy + 28), "normal", surface=0, lab=(-22, 0))
+            d.force("T", (C_FX, C_FY), (cx + 50, cy), "tension", rope=(C_FX, C_FY), lab=(22, -8))
+            d.force("F_mu", (-C_FX, 0), (cx - 50, cy + 28), "friction", surface=0, tex=r"\overline{F}_{\mu}", lab=(-8, -22))
+        if wrong:
+            d.force("T", (C_FX, C_FY), (cx + 50, cy - 10), "tension", rope=(C_FX, C_FY), lab=(22, -8))
+            d.force("F_mu", (-C_FX, 0), (cx - 50, cy + 28), "friction", surface=0, tex=r"\overline{F}_{\mu}", lab=(-8, -22))
+        d.draw()
+    f.tex(150, 286, r"N = G\ \text{on väärin}", "middle", HOT, size=22, w=270)
+    f.tex(450, 286, r"\Sigma\overline{F} = \overline{0}", "middle", GOOD, size=22, w=270)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "kartta": kartta, "virhe": virhe, "asetelma": asetelma, "voimakuvio": voimakuvio}

@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 886b665ccf8c816c
+CONTENT-HASH: c8a58a63173a07d5
 
-Round 2 delta review of the changed hints in `sovella/tasks.json` (git diff HEAD~1), compared with fi: s1 a hint 2 (wording), s1 b hint 2, s2 b hint 3 (wording), s2 c hint 3, s4 c hint 1, s6 c hint 2, s6 d hint 3, s7 b hint 3, s8 c hint 3.
+Round 4 delta review: bc14b869a2..HEAD, limited to the s9 a voltmeter criterion, the drawings list, the reliability table, the science polish of s9 d, `virhe-ja-muutos` and s10 c. The unit hash was the same at the start and at the end.
 
 ## Blocking
 None.
@@ -10,6 +10,10 @@ None.
 None.
 
 ## Checked
-- Each changed hint matches the fi hint: s1 b limit $\mu_0 N$ with the force-balance question (pulling also $\mu_0 N$, $N = mg$); s2 c unit $\text{J/(kg}\cdot\text{K)}$; s6 c $N = mg$ only in hint 3; s6 d slope direction first, then by how many percent $1.05^2$ is above $1$ ($10.25\,\%$, sign and link to $a$ left to the student); s7 b slope of a fitted line or per-point ratios, error half the range; s8 c offset subtracted (round-1 polish adopted). s1 a and s2 b changes are wording only.
-- Recomputed: $1.05^2 = 1.1025$; $2.0\,\text{kJ} = 2000\,\text{J}$. Agrees with rubric and solution.
-- No hint gives a final answer; LaTeX with decimal points.
+- **Round 3 blocking item (s9 a rubric) is fixed.** The 2-point criterion is now two 1-point criteria. One asks for the closed series loop (battery, variable resistor, ammeter). The other asks for the voltmeter in parallel with the variable resistor, not in series, and the ammeter on the battery side of the voltmeter's junction. This matches the model answer and the figure, where the voltmeter's leads join to the right of the ammeter. A diagram with the voltmeter in series now loses a point. Part a still totals 3 and s9 totals 4+4+4+3. fi has the same change.
+- **s9 d model answer:** "reduces the voltmeter reading by $R_\text{A}I$ every time, which is the same at the same current" is correct. The voltmeter reads $U = E - (r + R_\text{A})I$, so the error grows with $I$ but repeats exactly, which makes it systematic. This fixes the round 3 polish item. fi says the same.
+- **`virhe-ja-muutos` ammeter distractor:** the feedback now states its condition: "if the voltmeter also measures across the ammeter". Under that condition $U = (R + R_\text{A})I$, which changes the slope but keeps the line through the origin, so the distractor stays wrong for the stated reason. The single correct option is unchanged. fi is the same.
+- **s10 c prompt** now asks by what percentage $\sin\alpha_1$ changes when the angle changes by $0.5^\circ$. This matches the solution's $\varepsilon = \Delta\alpha/\tan\alpha$. My recomputation gives 2.40 % / 0.318 % (2.39 % / 0.314 % from the extreme values), matching the solution's 2.4 % / 0.32 %, a ratio of 7.5. The hints and rubric are unchanged and still fit.
+- **Reliability table (worked example):** I checked only the layout change, which merges kind into the first column. The kinds, directions and sizes are unchanged: 15.8 kJ, 2.2 kJ, 12 %, 1.1 % and 0.2 s / 300 s = 0.07 %. These were recomputed in round 3.
+- **Drawings list:** the table became a list. The content is word for word the same, apart from typographic quotation marks. The requirements (ammeter in series and voltmeter in parallel, angles from the normal, absorption up and emission down, no "force of motion") are correct physics and within FY1–FY8 scope.
+- No other physics content changed in en or fi within the diff.
