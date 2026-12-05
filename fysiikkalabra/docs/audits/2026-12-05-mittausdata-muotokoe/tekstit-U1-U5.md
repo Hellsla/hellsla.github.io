@@ -25,13 +25,7 @@ Huomioita:
 ## Painikkeen ikoni (opettaja 2026-12-05: "ei tarvitse tekstiä vaan joku export sumboli")
 
 Painikkeessa on vain symboli; `aria-label` ja `title` = `exp_csv`. Ikoni on yksi inline-SVG samalla tyylillä kuin Nollaa- ja Kopioi taulukko -painikkeet (24 × 24, viiva 2, `currentColor`, pyöreä kärki, 40 × 40 px painike).
-Vaihtoehdot kuvina kansiossa `ikonit/`: oikea `fy3-4`-sivun Koe 1 (esikatselu, sama paikka kuin Koe 3:ssa on: painike Nollaa- ja Kopioi taulukko -painikkeiden vieressä, taulukon yläpuolella; taulukon rivit ovat esimerkkiarvoja),
-`<vaihtoehto>-normaali-1280.png`, `…-360.png` ja onnistumistila (ruksi) `<vaihtoehto>-onnistui-1280.png`, `…-360.png`; SVG-tiedostot `A…`, `B…`, `C…`. Painike on ääriviivatyyliä kuten Kopioi taulukko (`exp-copy exp-icon`).
-
-| | Ikoni | Huomio |
-|---|---|---|
-| A | nuoli alas lokeroon (viiva alla) | yksinkertaisin, tavallinen "lataa" |
-| B | nuoli ulos laatikosta | "vie"; muistuttaa ulkoista linkkiä |
-| C | taulukko ja nuoli alas | kertoo, että ladataan taulukko; hieman tiheämpi 20 px:ssä |
-
-Suositus: A tai C (latausta tarkoittavat, ei sekoitu linkkiin). Opettaja valitsee. Onnistumistila: kuvake vaihtuu hetkeksi ruksiksi (`M5 12.5l4.5 4.5L19 7`), sama kaikilla vaihtoehdoilla.
+**Valittu: ikoni A, nuoli alas lokeroon** (opettaja 2026-12-05, "A kuitenkin"; aiempi valinta B korvattu). Muut vaihtoehdot (nuoli ulos laatikosta, taulukko ja nuoli) on poistettu kansiosta.
+Kansiossa `ikonit/`: `A-nuoli-alas-lokeroon.svg` ja esikatselukuvat oikeasta `fy3-4`-sivusta (Koe 1, painike Nollaa- ja Kopioi taulukko -painikkeiden vieressä, taulukon yläpuolella; taulukon rivit ovat esimerkkiarvoja):
+`A-normaali-1280.png`, `A-normaali-360.png` ja onnistumistila (ruksi) `A-onnistui-1280.png`, `A-onnistui-360.png`. Painike on ääriviivatyyliä kuten Kopioi taulukko (`exp-copy exp-icon`).
+Onnistumistila: kuvake vaihtuu hetkeksi ruksiksi (`M5 12.5l4.5 4.5L19 7`).
