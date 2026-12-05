@@ -309,7 +309,7 @@ luokassa on kaksi merkintää tai "sama työ", on laskettu ensimmäisen merkinn�
 
 HIGH-riveistä 11 toteutuu pelkällä analyysikomponentilla ilman `sim.js`-muutosta (merkintä B, työ "–").
 
-## Liite B. Uudet käyttöliittymätekstit hyväksyttäväksi (EI lisätty sivustoon)
+## Liite B. Uudet käyttöliittymätekstit hyväksyttäväksi (EI lisätty sivustoon; EI hyväksytty B 280:ssa)
 
 Ehdotuksia; lopullinen sanamuoto tuodaan kunkin PR:n taulukossa (fi, en, fi-easy) ennen sivustoon lisäämistä. Painikkeet ovat
 kuvakepainikkeita, joiden teksti on vain esteettömyysnimi (kuten B 276), ellei toisin lue.
@@ -337,3 +337,25 @@ kuvakepainikkeita, joiden teksti on vain esteettömyysnimi (kuten B 276), ellei 
 | T19 | fy6-2 | lukema "ei kytketty"; negatiivinen lukema, kun johdot ovat väärin päin (ei uutta sanaa) | mittarin näyttö |
 
 P0-korjaukset (inventaarion taulukko 1) eivät lisää tekstiä, paitsi BUG 8, jos opettaja valitsee selityksen *Mallin oletuksiin*.
+
+## Liite C. Työjonolohko (liitettäväksi `docs/tyojono.md`:hen; numero 58 tai seuraava vapaa)
+
+```markdown
+## 58. Simulaatioiden kehityskierros FY1–FY8 (opettaja 2026-12-05, B 280; suunnitelma `docs/audits/2026-12-05-sim-kehityskierros-suunnitelma.md`, inventaario `docs/audits/2026-12-05-sim-kehityskierros-inventaario.md`)
+Kohdan 53 (53.1–53.8) jälkeen. Jaetut (58.1–58.3, 58.13) yksin ja yksi kerrallaan, Fable (B 271); kurssi-PR:t Sonnetilla, yhden kurssin työt peräkkäin. Jokainen `sim.js`-muutos: täydet katselmoinnit kolmella kielellä ja kuva opettajan hyväksyttäväksi. Uudet käyttöliittymätekstit (inventaarion liite B, T1–T19) EIVÄT ole hyväksyttyjä: kunkin PR:n tekstit (fi, en, fi-easy) taulukkona opettajalle ennen sivustoon lisäämistä. Epävarmat P0-löydökset toistetaan selaimessa ennen korjausta. P2 ja P3 (inventaarion MEDIUM, LOW ja uudet simulaatiot): ei työtä ennen P1:n opiskelijakokeilua.
+- 58.0 P0-korjaukset kohdan 53 kurssi-PR:ien mukana (inventaarion taulukko 1): FY7 → 53.5 (BUG 1 välikorjaus, 5, 6); FY5 → 53.4 (3, 10); FY2, FY1, FY3 → 53.7 (2, 7, 9, 11); FY4 oma pieni PR (8); BUG 4 → 58.7.
+- 58.1 **Jaettu, yksin (Fable):** raahausapu `flSimDrag` `sim-embed.js`:ään (osoitin, kosketus, nuolinäppäimet, lukittu parametri ohitetaan, liuku pysyy totuutena), testi; pilotti fy7-1. Edellyttää 53.1, 53.2, 53.5.
+- 58.2 **Jaettu, yksin (Fable):** analyysimoduuli `templates/analyysi.js` vaihe 1 (akselit, muunnokset, suora / suora origon kautta, k ja b, jäännökset), kuvakepainike kokeen taulukon riville, `test_analyysi.py`, CI-työ, `docs/inquiry.md`; näkyviin vain pilottisivuilla fy3-4 ja fy1-4. Edellyttää 53.1 ja mittausdatan viennin PR 1:n.
+- 58.3 **Jaettu, yksin (Fable):** `analyse`-aktiviteetti, oma aineisto (liitä-kenttä; ei tallennusta, ei palautustiedostoon), kuvaajan kopiointi kuvana; pilotti fy1-4 (kolme kieltä). Edellyttää 58.2.
+- 58.4 FY5: fy5-12 vapaa 2D-havaintopiste (`y`, raahaus) ja vaihe-ero. Edellyttää 58.1, 53.4.
+- 58.5 FY6: fy6-2 raahattavat mittapäät, napaisuus, "ei kytketty"; `kytkenta`-valinta säilyy. Edellyttää 58.1, 53.3.
+- 58.6 FY4: fy4-5 voimakuvion rakentaminen (pilotti, P1:n viimeisenä). Edellyttää 58.1 ja 58.4:n kokemukset.
+- 58.7 FY8: fy8-1 jarrutusjännite, virtamittari, U_s; irrotustyöt MAFY:sta (BUG 4); uusi koe. Edellyttää 53.6.
+- 58.8 FY3: fy3-3 nopeusjakauma ja histogrammi. Edellyttää 53.7 (FY3).
+- 58.9 FY3: fy3-8 laskettu epäsymmetrinen potentiaali (kvalitatiivinen). Edellyttää 58.8.
+- 58.10 FY7: fy7-13 intensiteettijakauma (hila / kaksi rakoa / yksi rako, raon leveys). Edellyttää 53.5.
+- 58.11 FY7: fy7-8 muuntajanäkymä siirtolinjan rinnalle. Edellyttää 58.10.
+- 58.12 FY7: fy7-5 "liikuta itse" -tila. Edellyttää 58.11, 58.1.
+- 58.13 **Jaettu, yksin:** analyysi näkyviin kaikissa kokeissa, kun opettaja on katsonut pilotit (58.2, 58.3).
+- 58.14 Kurssikohtaiset `measure`-lisäykset analyysia varten (fy7-10, fy8-6, fy6-14, fy5-5 …), vain `inquiry.json`, kurssi kerrallaan. Edellyttää 58.13.
+```

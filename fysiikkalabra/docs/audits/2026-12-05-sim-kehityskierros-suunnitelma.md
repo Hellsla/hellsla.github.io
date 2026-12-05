@@ -1,6 +1,7 @@
 # Simulaatioiden kehityskierros FY1–FY8: suunnitelma
 
 2026-12-05. Pelkkä suunnitelma: mitään ei ole toteutettu, yhtään tekstiä ei ole lisätty sivustoon eikä työjonoa muutettu.
+Päätökset: opettaja 2026-12-05, B 280 (luku 6).
 Lähde: opettajan toimeksianto `2026-12-05-simulaatioiden-kehityskierros-toimeksianto.md`. Liite:
 `2026-12-05-sim-kehityskierros-inventaario.md` (jokainen ehdotus luokiteltuna, P0-virheet, uudet tekstit).
 Jatkaa, ei toista: `2026-11-14-simulaatioiden-kayttoliittyma.md` (työjono 10), `2026-12-05-sim-auditointi-toteutus-suunnitelma.md`
@@ -43,7 +44,7 @@ epävarmat (5–7, 10, 11) vaativat ajon tai tiedetarkastajan.
 **Nykytila.** Kokeen rivit ovat `templates/inquiry.js` osassa 3 muuttujassa `rows` (raakaluvut; `localStorage`
 `ruukkilabra:<sivu>:koe<n>`). Vienti: *Kopioi taulukko* (TSV) ja tulossa CSV-lataus GA Prolle (52, B 245–277), joka lukee samaa
 `rows`-taulukkoa. Omia sovituksia on kolmessa simulaatiossa (fy1-4, fy4-4, fy6-8). B 249 (12): "selaimessa toimivaa
-analyysityökalua ei vielä"; toimeksianto pyytää sitä nyt (päätös 1).
+analyysityökalua ei vielä"; toimeksianto pyytää sitä nyt (päätös 1: B 280 korvaa tämän).
 
 **Vaihtoehdot**
 
@@ -137,8 +138,7 @@ opiskelijoilla (sama linja kuin B 278 kohta 4); poikkeus K14, joka on lähes ilm
 **Yhteys työjonoon.** 53 (53.1–53.8): edeltää tätä; K0 liitetään sen PR:iin. 10 (käyttöliittymä): teema D jatkuu sen "kurssi
 kerrallaan" -päätöksellä, ei uutta hanketta. 52 (mittausdatan vienti): K2 lukee samaa `rows`-taulukkoa ja tulee sen PR 1:n
 jälkeen. 50 (itsearviointi rastein) ja 51 (sticky-palkki, suuruusluokkatehtävät): ei yhteisiä osia paitsi tiedostot `inquiry.js`
-ja `site.css`; jaetut PR:t eivät saa olla auki yhtä aikaa. Ehdotus: K0–K14 kirjataan kohdan 53 jatkoksi (53.9–53.23) tai omaksi
-kohdakseen; koordinaattori valitsee numeron.
+ja `site.css`; jaetut PR:t eivät saa olla auki yhtä aikaa. K0–K14 kirjataan omaksi kohdakseen 58 (58.0–58.14; liite C).
 
 ## 5. Riskit
 
@@ -150,7 +150,12 @@ kohdakseen; koordinaattori valitsee numeron.
 6. **Laajuus:** fy3-8:n potentiaali ja fy7-13:n verhokäyrä ylittävät LOPS:n kaavat. Torjunta: vain kvalitatiivisina, ei uusia kaavoja teoriaan; tiedetarkastaja ja opettaja (päätös 6).
 7. **Epävarmat P0-löydökset** (5–7, 10, 11) voivat osoittautua aiheettomiksi; tekijä toistaa ne selaimessa ennen korjausta ja kirjaa tuloksen PR:ään.
 
-## 6. Päätettävät asiat (suositus ensin)
+## 6. Päätökset (opettaja 2026-12-05, B 280)
+
+Opettaja vastasi koordinaattorin chatissa 5.12.2026 alla oleviin kohtiin 1–13 "ok kaikki" (koordinaattorin välittämä): jokaisessa
+kohdassa pätee **vaihtoehto a**. Kirjaus B 280 tulee koordinaattorilta `docs/hyvaksynnat.md`:hen, ja toteutus alkaa vasta, kun se
+on `main`issa (root `CLAUDE.md` sääntö 5). **Tekstit T1–T19 (liite B) eivät ole hyväksyttyjä:** kunkin PR:n lopulliset tekstit
+tuodaan hyväksyttäviksi PR kerrallaan ennen sivustoon lisäämistä. Työjonolohko on liitteen lopussa (liite C).
 
 1. **Analyysi selaimessa nyt?** a) Kyllä, vaiheittain: K2 näkyy ensin vain pilottisivuilla, GA Pro pysyy pääohjelmana (korvaa B 249 (12):n "ei vielä"). b) Odotetaan viennin (52) kokemuksia.
 2. **Komponentin muoto:** a) yksi moduuli, painike kokeen taulukolla + `analyse`-aktiviteetti. b) erillinen työkalusivu. c) simulaatiokohtaiset kuvaajat.
