@@ -132,6 +132,9 @@ jobs:
         run: python scripts/check_solutions.py --all
       - name: the prerequisite map (work queue 48), its checks and the whole present Pohjatiedot material as a graph (at most five, targets exist, no cycle, no forward reference inside a module)
         run: python scripts/test_needs.py && python scripts/needs.py check && python scripts/needs.py check --from-prior
+      - name: no target the prerequisite map relied on vanishes in a pull request (work queue 48, check 13; a chapter or card id the base named must still exist)
+        if: github.event_name == 'pull_request'
+        run: python scripts/needs.py removed "origin/${{ github.base_ref }}"
       - name: known physics errors are not taught as fact again (docs/physics-guardrails.md, teacher 2026-10-28)
         run: python scripts/test_physics_phrases.py
       - name: the lint's monochrome-figure check skips a figure with a picture as its base, however long its alt text (work queue 32)

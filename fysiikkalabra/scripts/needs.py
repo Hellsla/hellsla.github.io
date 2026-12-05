@@ -277,6 +277,106 @@ def run_check(from_prior=False):
     return errs, warns, info, f"field: {sum(len(v) for v in rows.values())} rows in {len(rows)} chapters, {len(info)} references between modules"
 
 
+# ------------------------------------------------------------------ the page and needs.json (PR 2)
+
+def _meta_lang(lid, lang):
+    """The parsed meta.json of a chapter in a translation, {} when there is none."""
+    try: return courses.meta_of(courses.translation(courses.find_lesson(lid), lang))
+    except (SystemExit, OSError, ValueError): return {}
+
+
+def lesson_name(lid, lang):
+    """The chapter's name as a student reads it: its title before ':' (the way a chapter is cited), in the page's language."""
+    t = (_meta_lang(lid, lang).get("title") if lang != courses.SOURCE_LANG else None) or (lesson_slots().get(lid) or {}).get("title", lid)
+    return t.split(":")[0].strip()
+
+
+def card_info(cid, lang):
+    """(concept name in the page's language, chapter id) of a card; fi-easy pages use the Finnish cards."""
+    chapter = cards().get(cid)
+    f = ROOT / "kortit" / ("en" if lang == "en" else "") / f"{cid.split('-')[0]}.json"
+    name = cid
+    if f.is_file():
+        for c in json.loads(f.read_text()).get("kortit", []):
+            if c["id"] == cid: name = c.get("kasite", cid); break
+    return name, chapter
+
+
+def page_row(row, lang, lid=None):
+    """{to, kind, name, href, use} of one `prior` row for a page in `lang`: the name from the target, the line in the page's language
+    (Finnish from curriculum.json, en and fi-easy from the chapter's meta.json `prior`). href is None for mathematics and an unknown chapter."""
+    to, k = row["to"], kind_of(row["to"])
+    use = row["use"]
+    if lang != courses.SOURCE_LANG and lid:
+        tr = (_meta_lang(lid, lang).get("prior") or {}).get(to)
+        if isinstance(tr, str) and tr.strip(): use = tr
+    if k == "lesson": name, href = lesson_name(to, lang), f"{to}.html"
+    elif k == "card":
+        name, ch = card_info(to[5:], lang)
+        href = f"{ch}.html" if ch else None
+    else:
+        t = math_topics().get(to[5:]) or {}
+        name, href = t.get(lang) or t.get(courses.SOURCE_LANG) or to[5:], None
+    return {"to": to, "kind": k, "name": name, "href": href, "use": use}
+
+
+def page_rows(lid, lang=courses.SOURCE_LANG):
+    """The rows a chapter's page shows from curriculum.json `prior`, or None when the chapter has no field (the page then shows the old free-text list)."""
+    rows = field_rows().get(lid)
+    return None if rows is None else [page_row(r, lang, lid) for r in rows]
+
+
+def needs_json(lang=courses.SOURCE_LANG):
+    """The published map (site/needs.json, site/<lang>/needs.json): {chapter id: [{to, kind, href, name, use}]}, direct rows only (the closure is
+    computed in the browser). Chapters without a field are absent. Carries no student data."""
+    return {lid: [{k: v for k, v in page_row(r, lang, lid).items()} for r in rs] for lid, rs in sorted(field_rows().items())}
+
+
+def fix_links(html, folder, lang_has=None):
+    """Check 12 on a built page: a row's link must lead to a built page. Returns (html, warnings, errors).
+    A link whose page is not in `folder` (its reviews are stale or the chapter is not built) is unwrapped and warned about; a row
+    that names a built chapter (data-page) but came without a link is an error. `lang_has` replaces the file test (a test)."""
+    has = lang_has or (lambda name: (pathlib.Path(folder) / name).is_file())
+    warns, errs = [], []
+    def unwrap(m):
+        href = m.group(2)
+        if has(href): return m.group(0)
+        warns.append(f"the prior-knowledge link to {href} leads to no built page; shown without a link")
+        return m.group(3)
+    html = re.sub(r'<a class="prior-link"( [^>]*?)?href="([^"#?]+\.html)"[^>]*>(.*?)</a>', unwrap, html, flags=re.S)
+    for m in re.finditer(r'<li class="prior-row"[^>]* data-page="([^"]+)"[^>]*>(.*?)</li>', html, re.S):
+        if has(m.group(1)) and 'class="prior-link"' not in m.group(2): errs.append(f"a prior-knowledge row names the built page {m.group(1)} but has no link")
+    return html, warns, errs
+
+
+def removed_targets(base_rows, head_ids):
+    """Check 13: the targets (chapter ids and card ids) the base's rows named that the head no longer has. head_ids: every chapter id and `card:<id>`."""
+    seen = {r["to"] for rs in base_rows.values() for r in rs if kind_of(r["to"]) in ("lesson", "card")}
+    return sorted(t for t in seen if t not in head_ids)
+
+
+def head_ids():
+    return set(lesson_slots()) | {"card:" + c for c in cards()}
+
+
+def base_rows(ref):
+    """{chapter id: [row]} of curriculum.json at a git ref (what the base of a pull request relied on)."""
+    import subprocess
+    out = subprocess.run(["git", "show", f"{ref}:fysiikkalabra/curriculum.json"], capture_output=True, text=True, cwd=ROOT)
+    if out.returncode: sys.exit(f"git show {ref}:fysiikkalabra/curriculum.json: {out.stderr.strip()}")
+    d = json.loads(out.stdout)
+    return {l["id"]: l["prior"] for m in d.values() if isinstance(m, dict) for l in m.get("lessons", []) if "prior" in l}
+
+
+def base_cards(ref):
+    import subprocess
+    ids = set()
+    for f in sorted((ROOT / "kortit").glob("fy*.json")):
+        out = subprocess.run(["git", "show", f"{ref}:fysiikkalabra/kortit/{f.name}"], capture_output=True, text=True, cwd=ROOT)
+        if not out.returncode: ids |= {c["id"] for c in json.loads(out.stdout).get("kortit", [])}
+    return ids
+
+
 # ------------------------------------------------------------------ command line
 
 def rows_for(argv):
@@ -301,6 +401,12 @@ def main(a):
         for m in warns: print("WARNING", m)
         print(summary); print(f"{len(errs)} errors, {len(warns)} warnings")
         return 1 if errs else 0
+    if cmd == "removed" and rest:    # check 13: python scripts/needs.py removed <base ref>
+        gone = removed_targets(base_rows(rest[0]), head_ids())
+        for t in gone: print(f"ERROR   {t}: a target the map at {rest[0]} named is gone; remove the rows that name it in an earlier pull request")
+        print(f"{len(gone)} errors"); return 1 if gone else 0
+    if cmd == "json":                # python scripts/needs.py json <lang>: print the published map
+        print(json.dumps(needs_json(rest[0] if rest else courses.SOURCE_LANG), ensure_ascii=False, indent=1)); return 0
     if cmd == "graph":
         print(json.dumps({k: sorted(v) for k, v in sorted(edges(rows_for(rest)).items())}, ensure_ascii=False, indent=1)); return 0
     if cmd == "cross":

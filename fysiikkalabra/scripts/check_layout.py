@@ -42,6 +42,9 @@ In each state it reports:
              with under 24 px of space above it, a heading at the level of its items or not larger than theirs, a group that is
              not a card of its own (no border), a heading under 40 px tall or hidden, or, in a window under 40rem, an open group
              (the headings come first) (work queue 35)
+  prior      Pohjatiedot (details.prior, work queue 48 PR 2; plan 6): more than one such block, a summary under 44 px tall, on a phone (under
+             700 px) a block that is open as the page loads or whose closed height is over 64 px (the old block was 111 px at 360 px; the aim is
+             about 56), on a wider window a block still closed, an open row wider than the window or a link under 40 px tall
   heading    a stage heading hidden under the sticky navigation after following its link (closed state only)
 A page with the exam mode (the minikoe pages, the practice exam) is checked in two more states, "exam" (started, two tasks chosen, the clock
 bar at the foot of the window) and "exam-ended-*" (ended: the result, then the three states above).
@@ -371,6 +374,23 @@ BIGBTN = """() => { const out = [];
   }
   return out; }"""
 
+# Pohjatiedot: one closed <details> with a 44 px summary on a phone (about 56 px in all), open on a wide window (see "prior" above)
+PRIOR = """() => { const out = [], ds = [...document.querySelectorAll('details.prior')], vw = document.documentElement.clientWidth;
+  if (ds.length > 1) out.push({what: 'prior', over: ds.length - 1, at: 'details.prior', text: 'more than one Pohjatiedot block'});
+  for (const d of ds) {
+    const s = d.querySelector(':scope > summary'), sh = s ? s.getBoundingClientRect().height : 0, phone = vw < 700, r = d.getBoundingClientRect();
+    if (sh < 44) out.push({what: 'prior', over: Math.round(44 - sh), at: 'details.prior > summary', text: `the summary is ${Math.round(sh)} px tall, under 44`});
+    if (phone && d.open) out.push({what: 'prior', over: 0, at: 'details.prior', text: 'open as the page loads on a phone'});
+    if (phone && !d.open && r.height > 64) out.push({what: 'prior', over: Math.round(r.height - 64), at: 'details.prior', text: `closed it is ${Math.round(r.height)} px tall, over 64`});
+    if (!phone && !d.open) out.push({what: 'prior', over: 0, at: 'details.prior', text: 'still closed on a wide window'});
+    if (d.open) for (const e of d.querySelectorAll('li, a.prior-link')) {
+      const b = e.getBoundingClientRect();
+      if (b.right > vw + 1 || e.scrollWidth > e.clientWidth + 1) out.push({what: 'prior', over: Math.round(b.right - vw), at: 'details.prior li', text: 'a row is wider than the window'});
+      if (e.matches('a.prior-link') && b.height < 40) out.push({what: 'prior', over: Math.round(40 - b.height), at: 'details.prior a', text: `a link is ${Math.round(b.height)} px tall, under 40`});
+    }
+  }
+  return out; }"""
+
 # the five self-assessment levels are one row at every width, each a 40 px target (see "sarow" above)
 SAROW = """() => { const out = [];
   for (const g of document.querySelectorAll('.sa-opts')) {
@@ -412,6 +432,7 @@ with sync_playwright() as pw:
         page.evaluate(FIGIMG)   # which picture files of figures drawn on one (scripts/figimage.py) load: the "svg-image" check
         page.wait_for_timeout(400)
         found = [dict(f, state="closed") for f in page.evaluate(HEADINGS)]
+        found += [dict(f, state="closed") for f in page.evaluate(PRIOR)]   # (as the page loads; the open rows are looked at by the "open" state's generic checks)
         found += [dict(f, state="closed") for f in page.evaluate(STUDY)]   # (closed = as the page loads: a phone's groups start closed)
         for state, js in OPEN.items():
             page.evaluate(js); page.wait_for_timeout(150 if state != "closed" else 0)

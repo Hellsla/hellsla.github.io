@@ -600,7 +600,30 @@ def translated_href(title):
     return None
 
 
-def intro_html(intro, inquiry, n_opt, md, shortcuts=""):
+def prior_row_html(r, md):
+    """One row of the map (needs.py page_row): the target's name as the link, under it the line of use (plan 6). A mathematics row has no link and
+    the sign *Matematiikka* (T2, never colour alone). data-page names the built page a row's link must lead to (needs.fix_links, check 12)."""
+    name = esc(r["name"])
+    if r["href"]: head, page = f'<a class="prior-link" href="{r["href"]}">{name}</a>', f' data-page="{r["href"]}"'
+    else: head, page = f'<span class="prior-name">{name}</span>' + (f'<span class="prior-tag">{T("inquiry.prior_math")}</span>' if r["kind"] == "math" else ""), ""
+    return f'<li class="prior-row"{page}>{head}<span class="prior-use">{inline(md, r["use"])}</span></li>'
+
+
+def prior_block(inquiry, md, lid=None):
+    """*Pohjatiedot* (P1 A: the same title, no new text): one closed <details class="prior"> whose summary is the title and the number of rows
+    (T6: a number, no word), open on a wide window (templates/inquiry.js). The rows come from the chapter's `prior` field in curriculum.json
+    when it has one (needs.py), else from the old free-text list of inquiry.json (both live side by side until work queue 48 PR 11)."""
+    rows = None
+    if lid:
+        import needs
+        rows = needs.page_rows(lid, getattr(T, "lang", None) or courses.SOURCE_LANG)
+    items = [prior_row_html(r, md) for r in rows] if rows is not None else [prior_html(x, md) for x in inquiry.get("prior") or []]
+    if not items: return ""
+    return (f'<details class="prior"><summary><h2 class="intro-h">{T("inquiry.prior")}</h2><span class="prior-n">{len(items)}</span></summary>'
+            f'<ul>{"".join(items)}</ul></details>')
+
+
+def intro_html(intro, inquiry, n_opt, md, shortcuts="", lid=None):
     """The opening (teacher 2026-10-27): the title and the Miksi question first, across the reading column; under them
     the chapter's illustration and "Tällä tunnilla opit" (2–3 goals) side by side, both starting at the same height and
     about as tall (.intro-row); then "Pohjatiedot" as a list (.intro-more; the core path note moved to Näin opiskelet, teacher 2026-11-13). One
@@ -612,8 +635,7 @@ def intro_html(intro, inquiry, n_opt, md, shortcuts=""):
     deepen = inquiry.get("deepen")
     goals += (f'<h2 class="intro-h deepen-h">{T("inquiry.deepen")}</h2><ul class="deepen">' + "".join(f"<li>{inline(md, x)}</li>" for x in deepen) + "</ul>") if deepen else ""
     aside = f'<div class="learn"><h2 class="intro-h">{T("inquiry.learn")}</h2>{goals}</div>'
-    prior = inquiry.get("prior") or []
-    more = f'<div class="prior"><h2 class="intro-h">{T("inquiry.prior")}</h2><ul>' + "".join(prior_html(x, md) for x in prior) + "</ul></div>" if prior else ""
+    more = prior_block(inquiry, md, lid)
     row = (f'<div class="intro-row' + ("" if media else " no-media") + '">' + (f'<div class="intro-media">{media}</div>' if media else "")
            + f'<aside class="intro-aside">{aside}</aside></div>')
     return f'<div class="intro"><div class="intro-head">{head}{shortcuts}</div>{row}' + (f'<div class="intro-more">{more}</div>' if more else "") + '</div>'
@@ -886,7 +908,7 @@ def render(folder, inquiry, parts, md):
         by_stage["selita"].append({"id": "theory-rest", "type": "theory", "stage": "selita", "sections": leftover})
     elif leftover:                                     # append to the last required theory activity in Teoriatiivistelmä,
         last = required[-1]; last["sections"] = list(last["sections"]) + leftover   # never into a closed optional box
-    body = [intro_html(parts["intro"], inquiry, sum(1 for a in acts if a.get("optional")), md, oikotiet.html(esc, oikotiet.items(T, folder, acts, by_stage))) + parts.get("concepts", "")]   # the FY9 shortcuts (33.3)
+    body = [intro_html(parts["intro"], inquiry, sum(1 for a in acts if a.get("optional")), md, oikotiet.html(esc, oikotiet.items(T, folder, acts, by_stage)), lid) + parts.get("concepts", "")]   # the FY9 shortcuts (33.3)
 
     shown = task_titles(lid, by_stage, md)
     diag = lahtotaso.plan(lid, by_stage["sovella"])   # the diagnostic's modules and names (33.2)
