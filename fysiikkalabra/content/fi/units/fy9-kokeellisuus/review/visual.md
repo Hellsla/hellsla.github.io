@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0063e769cb2de42a
+CONTENT-HASH: 7ab2622e60aa4fde
 
 ## Blocking
-none
+(none)
 
 ## Polish
-- [Minor] unit.md table "Piirros / Mitä siinä pitää näkyä" at 390 px (selita-390-7, -8) — four text columns give 5–8 character lines with many hyphenations — on a phone, use a vertical list or fewer columns.
-- [Minor] `kartta` figure at 390 px — card captions and small labels are about 11 px — enlarge the caption font slightly.
-- [Minor] `voimakuvio` at 390 px (selita-390-10) — panel captions and labels such as $\overline{F}_\text{liike}$ and $\overline{F}_{\mu}$ are about 10 px — enlarge the labels or stack the two panels on a phone.
-- [Minor] `asetelma` at 1280 px — the set-up sketch is small beside the text and its labels are tiny — give it a larger width.
+- [Minor] drawings list, voimakuvio, "Yleinen puute" — "tukivoima yhtä pitkä kuin paino aina" reads awkwardly — "tukivoima aina yhtä pitkä kuin paino".
+- [Minor] drawings list and Yleisiä virheitä — quotation marks are straight/same-sided (") — use Finnish ” on both sides consistently.
+- [Minor] reliability table at 390 px — first column is narrow (hyphenation "ym-päristöön", "(satun-nainen)") — optional wider first column.
 
 ## Checked
-- Contact sheets 1, 2, 3, 6 (opening, ennusta, tutki, selita, sovella at 390 and 1280 px, tasks, hints, open solutions and chains); no clipping or overflow seen.
-- Full size: selita-390-10 (voimakuvio, force arrows distinct, v blue, forces red), selita-390-4 (virhe graph: axes, units, dashed extrapolation, error point marked).
-- Not opened at full size: tutki, tarkista, teacher captures, and the four solution figures (s4, s6, s9, s10), which are not in the captures; they were judged clear in the earlier round and are unchanged in this hash's source layout as far as the contact sheets show.
+- contact-2, contact-3, contact-6; selita-390-7 (reliability table, start of drawings), selita-390-8 (drawings list), selita-390-9 (example and figure), selita-1280-6 and -7 (list, example figure with side placement).
+- Drawings list: each block (bold name, three bullets) reads clearly at 390 and 1280; no clipping or overflow. Reliability table is readable at both widths and the figure of the student's drawing vs the correct force diagram is legible (force red, velocity blue, labels LaTeX, overlines).
+- Not re-opened: other figures unchanged since round 3 (hero, kartta, virhe), judged only through the contact sheets.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
