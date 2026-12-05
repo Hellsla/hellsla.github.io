@@ -225,7 +225,7 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 
 **Mallivastaus:** Arvio perustuu vapaan pudotuksen kaavaan. Oletukset ja ääripäät ovat alla.
 **Oletukset.** Aika $t = 2{,}0\,\text{s}$ on annettu. Putoamiskiihtyvyys on $g = 9{,}81\,\text{m/s}^2$ (MAFY). Ajan mittaustulos voi olla välillä $1{,}95\ldots2{,}05\,\text{s}$. Luvun $g$ voi pyöristää arvoon $10\,\text{m/s}^2$.
-**Muunnos.** Muunnosta ei tarvita. Luku $g$ on yksikössä $\text{m/s}^2$ ja aika yksikössä $\text{s}$. Siksi $v$ tulee yksikössä $\text{m/s}$.
+**Muunnos.** Muunnosta ei tarvita. Luku $g$ on yksikössä $\text{m/s}^2$ ja aika $t$ yksikössä $\text{s}$. Siksi $v$ tulee yksikössä $\text{m/s}$.
 **Kaava symbolein.** $v = g\,t$.
 **Arvio päässä.** $g \approx 10\,\text{m/s}^2$ ja $t = 2\,\text{s}$ antavat $v \approx 20\,\text{m/s} = 2\cdot10^{1}\,\text{m/s}$.
 **Tarkempi lasku.** $v = 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s} = 19{,}62\,\text{m/s} = 1{,}96\cdot10^{1}\,\text{m/s}$. Luku 1,96 on pienempi kuin 3. Siksi suuruusluokka on $10^{1}\,\text{m/s}$.
