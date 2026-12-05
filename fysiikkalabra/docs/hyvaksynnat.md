@@ -1005,3 +1005,29 @@ Lisäksi opettajan valinta sticky-palkin korjauksesta (selvitys PR #1114): "tee 
 
 Opettajan vastaukset sanatarkasti: "hyväksyn"; "* 1. Pidetään vihreinä, kuten muutkin laatikot (suositus)."; "hyväksyn kuvat"; "tee 3 eli molemmat yhdessä korjaukset".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 264–266, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 13.xx (Suomen aikaa), koordinaattorin chat (sticky-palkki, kuvakehys, YO-hakemisto, kuvitus, Fable-tekijät)
+
+Koordinaattori näytti sticky-palkin korjauksen (#1115) kuvat ja kuvakehyksen poiston (#1119) kuvat. Opettajan vastaukset sanatarkasti: sticky-palkin kuviin "hyväksyn kuvat" (koordinaattorin chat) ja "hyväksyn" (tekijäsessio; tekijä kertoi opettajan vahvistaneen, että se koskee sekä #1115:tä että #1119:ää); kuvakehyksen laajennuksesta (animoidut kuvat ja rasterikuvat: kuvaan piirretty reuna piilotettu rajauksella, kuvan oma kermasävy sovitettu sivun taustaan värisuodattimella; jäännösvarjo fy3-3:ssa korjataan myöhemmin `/figure-fixes`-työllä) valittiin vaihtoehto "1" (hyväksyn kuvat ja suodattimen). Lisäksi opettajan toimeksiannot sanatarkasti: "haluan siis yo-hakemistot kaikkiin kursseihin ja koko hakemiston fy9"; pystykaavioista (lämpöopin kaavio "mistä tunnistan lain?") kysymykseen, tehdäänkö selvitys ja yksi esimerkki sarakkeina: "tee A kuvituksen osalta"; kaavion kehyksistä: "näissä on ihan turhaan monia kehyksiä"; ja tekijöistä: "lisää kaksi fable tekijää (fablen käyttörajaa niin paljon jäljellä) tai vaihda jotkin tekijät fableen."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 267 | #1115 | sticky-edistymispalkin korjaus | Kuvat (1690, 1280, 768, 390; sivunäkymä auki ja kiinni): palkki peittäväksi ja kevyt varjo, 3 px edistymisviiva pois sivunäkymän pillistä, Tehtävät-vaihe (6/7) merkitään oikein sivunäkymässä, päivitys klikkauksen jälkeen, valmis-merkki vasta kun vaiheen loppu on ohittanut 35 %:n linjan; uusi selaintesti. Ei ruksia pilleriin eikä uutta elementtiä. Kuvat `docs/audits/2026-12-05-sticky-palkki-korjaus/`, head 6d1ea18e (myöhemmät headit saman sisällön mukaan). |
+| 268 | #1119 | kuvakehys pois | Kaikkien piirrettyjen kuvien (SVG) reunaviiva, pyöristys ja reunus pois ja tausta läpinäkyvä (sivun `--bg`), etikettien taustat `--bg`; animoidut kuvat ja rasterikuvat (webp): kuvaan piirretty reuna piilotettu rajauksella (1,02-suurennus, `overflow: hidden`) ja kuvan oma kermasävy sovitettu sivun taustaan värisuodattimella (Safari ei ehkä tue, jolloin kuva säilyttää oman kermansa); valokuvat ja hero-banneri ennallaan; jäännösvarjo (esim. fy3-3) korjataan myöhemmin `/figure-fixes`-työllä. Kuvat `docs/audits/2026-12-05-kuvakehys/`, head f3b970bc; jos kuvat muuttuvat myöhemmin, uudet kuvat näytetään. |
+| 269 | työjono 47 | YO-hakemistot kaikkiin kursseihin ja FY9:n koko hakemisto | Työjonon kohta 47 laajenee: hakemisto FY1–FY8 (jokaisen luvun loppuun lyhyt lista saman aiheen vanhoista YO-tehtävistä: viite, aihe omin sanoin, linkki YTL:n sivulle; ei YTL:n tehtävien eikä pisteytysohjeiden kopiointia) ja FY9:ään koko hakemisto. Suunnitelma ja päätökset: B 272. |
+| 270 | – | kuvitus: pystykaaviot sarakkeisiin | Vaihtoehto A: selvitys kaikista pystysuuntaisista kaavioista (päätöspuut, jäsennyskaaviot) ja yksi esimerkki lämpöopin kaaviosta kahdessa sarakkeessa leveillä näytöillä ja yhdessä puhelimella. Selvitykseen lisätään sisäkkäisten kehysten vähentäminen ("näissä on ihan turhaan monia kehyksiä"). Toteutus vasta erillisestä hyväksynnästä; ei muutosta sivustoon tässä vaiheessa. |
+| 271 | – | Fable-tekijät | Opettajan lupa käyttää Fable-malleja tekijöinä (root CLAUDE.md "Opus or Fable orchestration only on the teacher's word"): kaksi uutta tekijää Fable-mallilla (`claude-fable-5-2`) ylittää viiden tekijän rajan (työntekijöitä tilapäisesti seitsemän; yhdistämiset edelleen yksi kerrallaan), ja jotkin muut tekijät voidaan vaihtaa Fableen. Mallin vaihto koskee uusia sessioita, ei käynnissä olevia. |
+
+Opettajan vastaukset sanatarkasti: "hyväksyn kuvat"; "hyväksyn"; "1"; "haluan siis yo-hakemistot kaikkiin kursseihin ja koko hakemiston fy9"; "tee A kuvituksen osalta"; "näissä on ihan turhaan monia kehyksiä"; "lisää kaksi fable tekijää (fablen käyttörajaa niin paljon jäljellä) tai vaihda jotkin tekijät fableen."
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 267–271, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 13.xx (Suomen aikaa), koordinaattorin chat (YO-hakemisto kaikkiin kursseihin, päätökset 1–7)
+
+Fable-suunnittelija esitti seitsemän päätöstä (suositus a joka kohdassa): (1) julkaisuun riittää kone + riippumaton toinen lukija + opettajalle vain erimielisyydet ja 10 %:n otos per kurssi; (2) FY9:n koko hakemistossa kaikki 170 tehtävää heti koneen tarkistamalla viitteellä, aihe/kurssi/luku kun tarkistettu; (3) Osa I:n monivalinnat viimeisenä vaiheena Osa II:n jälkeen; (4) kurssien järjestys kahdessa aallossa (FY5, FY4, FY8, FY7 + FY6:n toinen lukija; sitten FY3, FY2, FY1); (5) lukujen YO-lista kaikilla kolmella kielellä, aiherivi suomeksi; (6) FY9:n hakemisto omana sivunaan "YO-tehtävien hakemisto"; (7) piirakka vasta, kun kaikkien 170 Osa II -tehtävän pääkurssi on tarkistettu, uusi kuva ja lause tuodaan hyväksyttäväksi PR:ssä ja "Alustava luokittelu" -merkintä poistuu vasta opettajan sanalla. Opettajan vastaus sanatarkasti: "ok kaikki".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 272 | työjono 47 | YO-hakemisto, päätökset 1–7 | Kaikki seitsemän suositusta (a) edellä kuvatuin sisällöin. Uudet käyttöliittymätekstit (FY9:n hakemistosivu, lukujen listan otsikot) tuodaan taulukkona hyväksyttäviksi ennen sivustoon lisäämistä; mitään ei lisätä sivustoon ilman erillistä hyväksyntää. |
+
+Opettajan vastaus sanatarkasti: "ok kaikki".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 272, docs/hyvaksynnat.md`.
