@@ -11,8 +11,8 @@ Selaimessa ei ole ajettu mitään eikä opiskelijoilla testattu mitään; "epäv
 
 ## 1. Inventaarion tulos
 
-207 ehdotusriviä (liite, luku 4): **ALREADY 39 · HIGH 16 · MEDIUM 65 · LOW 60 · NOT-REC 27**, lisäksi **11 P0-virhettä**.
-NOT-REC-riveistä 14 on opettajan päätös (ei analyysityökalua selaimeen); niiden analyysi tehdään GA Prossa.
+207 ehdotusriviä (liite, luku 4): **ALREADY 39 · HIGH 16 · MEDIUM 63 · LOW 60 · NOT-REC 29**, lisäksi **11 P0-virhettä**.
+NOT-REC-riveistä 16 on opettajan päätös (ei analyysityökalua selaimeen); niiden analyysi tehdään GA Prossa.
 
 **Toimeksiannon oletus ja koodi eroavat näissä P1-kohdissa** (tarkistettu koodista, rivit liitteessä):
 
@@ -27,7 +27,7 @@ NOT-REC-riveistä 14 on opettajan päätös (ei analyysityökalua selaimeen); ni
 | 7 fy7-13 | intensiteetti puuttuu | pitää: vain maksimien paikat, kirkkaus on havainnollistus | uusi tila (rakojen määrä ja leveys, I(x)) |
 | 8 fy4-5 | kuvio valmiina | pitää: piirtyy automaattisesti, mitään ei raahata | rakennustila ja tarkistus |
 | 9 fy7-8 | muuntajasimulaatio on | simulaatio on siirtolinjan häviömalli; muuntaja on kuvake | uusi malli samaan simulaatioon |
-| 10 fy1-4 | sovitus puutteellinen | käsin asetettava suora, laskettu paras suora, poikkeamat janoina; ei origosovitusta, jäännöskuvaajaa eikä omaa aineistoa | ei tehdä selaimeen (luku 2); pienet lisät simulaatioon avoin kysymys 1 |
+| 10 fy1-4 | sovitus puutteellinen | käsin asetettava suora, laskettu paras suora, poikkeamat janoina; ei origosovitusta, jäännöskuvaajaa eikä omaa aineistoa | ei tehdä selaimeen (luku 2); pienet lisät simulaatioon luku 7, kohta 1 |
 
 **Yleishavainto:** 14 ehdotusta ("a(F) ja a(1/m)", "jousivakio kulmakertoimesta", "R kuvaajasta", "sin-kuvaaja", "Malus-kuvaaja",
 "Planckin vakio", "logaritminen kuvaaja", "F(1/r²)", "ekstrapolointi", oma aineisto) ovat sama asia: kuvaaja ja suora kokeen
@@ -52,11 +52,11 @@ ensimmäisessä commitissa (b1d493ed), jos asiaan palataan.
   FY9:n yhteinen kuvaajatyökalu. Liitteen tekstit T1–T9 on poistettu.
 - Kuvaaja, linearisointi, sovitus, jäännökset ja epävarmuudet tehdään GA Prossa viedystä CSV:stä. Vienti näkyy vain kokeessa, jolla
   on `export` (`2026-12-05-mittausdatan-vienti-suunnitelma.md` 5.1), joten 14 GA-rivin ehdotukset toteutuvat sitä mukaa kuin vienti
-  laajenee pilotista (fy3-4) muihin kokeisiin. Se on mittausdatan viennin oma päätös, ei tämän suunnitelman työtä (avoin kysymys 3).
+  laajenee pilotista (fy3-4) muihin kokeisiin. Se on mittausdatan viennin oma päätös, ei tämän suunnitelman työtä (luku 7, kohta 3).
 - Simulaatioiden nykyiset omat kuvaajat ja sovitukset (fy1-4 paras suora, fy4-4 a sovituksesta, fy6-8 E ja R_s, pistekuvaajat
   fy5-5, fy5-8, fy6-3) säilyvät; niitä ei laajenneta yhteiseksi työkaluksi.
 - **FY1.4:** simulaatio säilyy sellaisenaan. Jäännöskuvaaja ja origon kautta kulkeva paras suora voitaisiin lisätä simulaation
-  omina pieninä osina (S–M, vain fy1-4:n `sim.js`); oman aineiston tuontia ei tehdä. Odottaa opettajan päätöstä (avoin kysymys 1).
+  omina pieninä osina (S–M, vain fy1-4:n `sim.js`); oman aineiston tuontia ei tehdä. Odottaa opettajan päätöstä (luku 7, kohta 1).
 
 ## 3. Muut jaetut osat ja P1-ratkaisut
 
@@ -73,7 +73,7 @@ opettajan hyväksyttäväksi; nykyiset kokeet ja `simState`-avaimet säilyvät, 
 | fy5-12 | uusi parametri `y` (liuku 2–10 cm, oletus 8) + P:n raahaus (3.1); vaihe-ero Δφ (0…1 jaksoa, askel ⅛); solmuviivat seuraavat vaihe-eroa; kokeisiin `y` vakioksi | 1 pv | k |
 | fy7-5 | valinta *ajo / liikuta itse*; käsin liikutettaessa Φ lasketaan paikasta analyyttisesti ja e = −N·B·l·v, missä v on osoittimen nopeus 0,15 s:n alipäästösuodatuksella (ei erotusta vuosta: ei kohinaa); kuvaajat vierivät; käsitilan arvoja ei kirjata taulukkoon (ei toistettavia) | 1,5 pv | k |
 | fy6-2 | punainen ja musta mittapää raahataan piirin solmuihin (napsahtaa); tunnistettu kytkentä päivittää nykyisen `kytkenta`-valinnan, muu = "ei kytketty"; väärin päin = negatiivinen lukema; valinta säilyy rinnalla | 2 pv | s (pienet kohteet 360 px:llä) |
-| fy8-1 | jarrutusjännite U, virtamittari ja U_s FY14:n mallista (tasainen energiajakauma, kerrotaan mallissa); virralle uusi avain; irrotustyöt MAFY:sta (BUG 4); uusi koe λ → f, U_s taulukkoon; h kulmakertoimesta GA Prossa (vienti) tai käsin; ei E_k,max(f)-kuvaajaa simulaatioon (avoin kysymys 2) | 2 pv | k (kapea asettelu) |
+| fy8-1 | jarrutusjännite U, virtamittari ja U_s FY14:n mallista (tasainen energiajakauma, kerrotaan mallissa); virralle uusi avain; irrotustyöt MAFY:sta (BUG 4); uusi koe λ → f, U_s taulukkoon; h kulmakertoimesta GA Prossa (vienti) tai käsin; ei E_k,max(f)-kuvaajaa simulaatioon (luku 7, kohta 2) | 2 pv | k (kapea asettelu) |
 | fy3-3 | vauhdit 2D-Maxwell-jakaumasta (fy3-10:n tapa), histogrammi ja keskivauhdin merkki; paineen mittaus ennallaan; "2D vs. 3D" vain *Mallin oletuksiin* | 1 pv | k (testit, paineen heilunta) |
 | fy3-8 | hilan tilalle tai rinnalle kahden hiukkasen sidos: epäsymmetrinen E_p(r), energiataso lämpötilasta, kääntöpisteet ja ajallinen keskietäisyys lasketaan numeerisesti; kvalitatiivinen, ei kaavaa; (T, Δl)-kuvaaja ennallaan | 2 pv | k (laajuus: päätös 6) |
 | fy7-13 | valinta *hila / kaksi rakoa / yksi rako*, raon leveys b; I(x) = monirakointerferenssi × yhden raon verhokäyrä varjostimen viereen; hilatila ja kolme koetta ennallaan | 2 pv | k (mittakaava vaihtuu tilan mukana) |
@@ -99,23 +99,24 @@ Jaetut yksin ja ensin (root `CLAUDE.md` sääntö 3), kurssit rinnakkain, yhden 
 | K5 | FY8: fy8-1 | FY8 | Sonnet | 2 pv | 53.6 |
 | K6 | FY3: fy3-3, sitten K7 fy3-8 (kaksi PR:ää peräkkäin) | FY3 | Sonnet | 1 + 2 pv | 53.7 (FY3) |
 | K8 | FY7: fy7-13, sitten K9 fy7-8, sitten K10 fy7-5 (peräkkäin) | FY7 | Sonnet | 2 + 2 + 1,5 pv | 53.5; K10: K1 |
+| K11 | Viennin jatko: `export` kokeisiin fy8-1 (uusi koe), fy5-8, fy6-3, fy7-10, fy8-6 (luku 7, kohta 3) | vain `inquiry.json`, kurssi kerrallaan | Sonnet | ¼ pv / kurssi | viennin PR 1 ja pilotti fy3-4 hyväksytty |
 
 Kurssi-PR:t, jotka eivät tarvitse K1:tä (K5, K6, K7, K8, K9), voivat alkaa heti oman 53-kurssi-PR:nsä jälkeen K1:n rinnalla.
 **Arvio:** 53.1–53.8 + K0 noin 3 työpäivää (ennallaan); K1 1 työpäivä; kurssityöt rinnakkain, pisin ketju FY7 (5,5 pv). Yhteensä
 noin **6–7 työpäivää** 53:n jälkeen ilman hyväksyntöjen odotusta; tekijätyötä noin 17,5 päivää (aiemmin 22: analyysin 4 päivää ja
-pilotit jäävät pois). Mallit: K1 Fable (B 271), muut Sonnet, katselmoijat `lesson.md`:n reitityksen mukaan. P2 (MEDIUM, 65 riviä)
+pilotit jäävät pois). Mallit: K1 Fable (B 271), muut Sonnet, katselmoijat `lesson.md`:n reitityksen mukaan. P2 (MEDIUM, 63 riviä)
 ja P3: ei työtä ennen kuin P1 on ollut opiskelijoilla (sama linja kuin B 278 kohta 4).
 
 **Yhteys työjonoon.** 53 (53.1–53.8): edeltää tätä; K0 liitetään sen PR:iin. 10 (käyttöliittymä): teema D jatkuu sen "kurssi
-kerrallaan" -päätöksellä, ei uutta hanketta. Mittausdatan vienti (B 245–277): ainoa analyysireitti; tämä suunnitelma ei muuta sitä (avoin kysymys 3). 50 (itsearviointi rastein) ja 51 (sticky-palkki, suuruusluokkatehtävät): ei yhteisiä osia; K1 muuttaa vain `sim-embed.js`:ää, jota myös 53.1 ja 53.2 muuttavat, joten ne
-kulkevat peräkkäin. K0–K10 kirjataan omaksi kohdakseen 58 (58.0–58.10; liite C).
+kerrallaan" -päätöksellä, ei uutta hanketta. Mittausdatan vienti (B 245–277): ainoa analyysireitti; tämä suunnitelma ei muuta sitä (luku 7, kohta 3). 50 (itsearviointi rastein) ja 51 (sticky-palkki, suuruusluokkatehtävät): ei yhteisiä osia; K1 muuttaa vain `sim-embed.js`:ää, jota myös 53.1 ja 53.2 muuttavat, joten ne
+kulkevat peräkkäin. K0–K11 kirjataan omaksi kohdakseen 58 (58.0–58.11; liite C).
 
 ## 5. Riskit
 
 1. **Katselmointikuorma.** Yhdeksän P1-lukua × kolme kieltä × täydet katselmoinnit; kolmen kierroksen raja on ehdoton. Torjunta: yksi luku per PR, kuva opettajalle ennen katselmointeja.
 2. **Kosketusraahaus puhelimella** (fy6-2, fy4-5): pienet kohteet, vieritys ja raahaus kilpailevat. Torjunta: liuku tai valinta säilyy aina rinnalla; 53.2:n mittari M1–M3 ajetaan näille; fy6-2 ja fy4-5 tehdään vasta, kun K1 on todettu toimivaksi fy7-1:ssä ja fy5-12:ssa.
 3. **Kuvan korkeus kasvaa** (fy8-1:n piiri, fy7-13:n I(x), fy3-3:n histogrammi) ja rikkoo 45 %:n tarttumisrajan. Torjunta: toissijainen paneeli puhelimella 53.2:n vaihtopainikkeen taakse.
-4. **Ilman selainanalyysia linearisointi jää luvun ulkopuolelle** (GA Pro; puhelimella CSV:n avaus epävarma, vientisuunnitelma 3). Torjunta: viennin laajentaminen kokeisiin, joissa on kulmakerroin määritettävänä (avoin kysymys 3).
+4. **Ilman selainanalyysia linearisointi jää luvun ulkopuolelle** (GA Pro; puhelimella CSV:n avaus epävarma, vientisuunnitelma 3). Torjunta: viennin laajentaminen kokeisiin, joissa on kulmakerroin määritettävänä (luku 7, kohta 3).
 5. **Jaettujen PR:ien järjestys:** 53.1, 53.2 ja K1 muuttavat `sim-embed.js`:ää. Torjunta: yksi kerrallaan, tämä järjestys.
 6. **Laajuus:** fy3-8:n potentiaali ja fy7-13:n verhokäyrä ylittävät LOPS:n kaavat. Torjunta: vain kvalitatiivisina, ei uusia kaavoja teoriaan; tiedetarkastaja ja opettaja (päätös 6).
 7. **Epävarmat P0-löydökset** (5–7, 10, 11) voivat osoittautua aiheettomiksi; tekijä toistaa ne selaimessa ennen korjausta ja kirjaa tuloksen PR:ään.
@@ -140,8 +141,12 @@ eivät ole hyväksyttyjä:** kunkin PR:n lopulliset tekstit tuodaan hyväksyttä
 | 12 | Järjestys ja mallit | luvun 4 taulukko (riippuvuuksien mukaan); K1 Fable, muut Sonnet; analyysia koskeva osa raukeaa |
 | 13 | Uudet tekstit | tuodaan hyväksyttäviksi PR kerrallaan |
 
-## 7. Avoimet kysymykset opettajalle (suositus ensin; eivät estä K0–K10:tä)
+## 7. Jatkokysymykset: ratkaistu (opettaja 2026-12-05, B 280: "Suositusten mukaisesti", koordinaattorin välittämä)
 
-1. **fy1-4:** a) simulaatio ennallaan (ei mitään analyysiin viittaavaa lisää). b) simulaation omat pienet lisät: "paras suora origon kautta" ja jäännöskuvaaja (S–M, täydet katselmoinnit).
-2. **fy8-1, Planckin vakio:** a) uusi koe kirjaa f:n ja U_s:n taulukkoon; kulmakerroin GA Prossa tai käsin; simulaatioon ei kuvaajaa. b) simulaation oma pistekuvaaja (f, U_s) ilman sovitusta, kuten fy5-8:ssa ja fy6-3:ssa (kuva kasvaa, 45 %:n raja puhelimella).
-3. **Vienti GA Prohon P1-kokeissa:** a) kun viennin pilotti (fy3-4) on hyväksytty, `export` lisätään kokeisiin, joissa määritetään kulmakerroin (ensin fy8-1:n uusi koe, fy5-8, fy6-3, fy7-10, fy8-6), mittausdatan viennin omana jatkona. b) ei laajenneta vielä.
+1. **fy1-4:** simulaatio säilyy ennallaan; siihen ei lisätä origosovitusta eikä jäännöskuvaajaa.
+2. **fy8-1, Planckin vakio:** uusi koe kirjaa f:n ja U_s:n taulukkoon; kulmakerroin GA Prossa tai käsin; simulaatioon ei kuvaajaa.
+3. **Vienti GA Prohon:** kun viennin pilotti (fy3-4) on hyväksytty, `export` lisätään kokeisiin, joissa määritetään kulmakerroin:
+   fy8-1:n uusi koe, fy5-8, fy6-3, fy7-10, fy8-6. Tämä on mittausdatan viennin jatko (K11): vain `inquiry.json` (+ `measure`-lisäykset
+   fy7-10 `sin1`/`sin2` ja fy8-6 `Uk`), kurssi kerrallaan, Sonnet, noin ¼ pv / kurssi; `inquiry.json` vanhentaa luvun katselmoinnit,
+   joten FY8:n osa tehdään K5:n mukana ja muut kurssin seuraavan P1-PR:n mukana tai omana pienenä PR:nään. Edellyttää viennin jaetun
+   PR 1:n ja pilotin hyväksynnän. Arvio ei muutu olennaisesti: 6–7 työpäivää 53:n jälkeen, tekijätyötä noin 18,5 päivää.
