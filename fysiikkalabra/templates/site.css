@@ -767,11 +767,26 @@ article .palautus-btn .dl-ic{width:20px;height:20px;max-width:none;padding:0;bor
 .intro-aside{padding:1.1rem 1.25rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius);line-height:1.55}
 .intro-aside>:last-child,.learn>:last-child{margin-bottom:0}
 h2.intro-h{margin:0 0 .45rem;font:700 var(--fs-small)/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-deep)}
-.learn ul,.prior ul{margin:0;padding-left:1.2rem}.learn li,.prior li{margin:.35rem 0}
+.learn ul{margin:0;padding-left:1.2rem}.learn li{margin:.35rem 0}
 .learn li::marker{color:var(--accent)}
 h2.intro-h.deepen-h{margin-top:.9rem}.learn ul.deepen li::marker{color:var(--line)}
 .intro-more{max-width:var(--measure);margin:1.5rem 0 0;font-size:var(--fs-inner);line-height:1.55}
-.prior{margin:0 0 .9rem}
+/* Pohjatiedot (work queue 48 PR 2; inquiry.py prior_block): one <details>, closed on a phone (title and number of rows, 56 px), opened by
+   inquiry.js on a wide window; a row is the target's name as a link and under it the line of use, 15 px */
+.prior{margin:0 0 .9rem;border:1px solid var(--line);border-radius:var(--inner-radius,12px);background:var(--surface)}
+.prior>summary{display:flex;align-items:center;gap:.6rem;min-height:56px;padding:.4rem .9rem;cursor:pointer;list-style:none}
+.prior>summary::-webkit-details-marker{display:none}
+.prior>summary::before,.prior[open]>summary::before{content:none;display:none}
+.prior>summary::after{content:"";margin-left:auto;width:.45rem;height:.45rem;border-right:2px solid var(--ink-2);border-bottom:2px solid var(--ink-2);transform:translateY(-2px) rotate(45deg);flex:none}
+.prior[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.prior>summary h2.intro-h{margin:0}
+@media (min-width:44rem){.prior>summary{min-height:44px;padding-block:.15rem}}
+.prior-n{min-width:1.6rem;padding:0 .45rem;border-radius:999px;background:var(--bg-tint);font:700 var(--fs-small)/1.6rem var(--sans);text-align:center;color:var(--ink)}
+.prior>ul{list-style:none;margin:0;padding:0 .9rem .5rem}
+.prior li{margin:0;padding:.15rem 0 .55rem;border-top:1px solid var(--line)}
+.prior-link,.prior-name{display:inline-block;box-sizing:border-box;min-height:2.75rem;padding:.5rem 0 .1rem;font-weight:600}
+.prior-tag{margin-left:.5rem;padding:.05rem .45rem;border:1px solid var(--line);border-radius:999px;font:600 var(--fs-small) var(--sans);color:var(--ink-2)}
+.prior-use{display:block;font-size:var(--fs-ui);line-height:1.45;color:var(--ink-2)}
 .prior-ref{display:block;font-size:var(--fs-small);color:var(--ink-2)}
 /* Luvun tärkeät käsitteet (Selkeä suomi, inquiry.py key_concepts_html; teacher 2026-11-03): one quiet panel in the
    reading column between the opening and the first stage; each concept is its term, a short explanation and the
@@ -1002,7 +1017,7 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
   /* the opening: the illustration (its size set by what it shows, not by the column) beside the key facts, from the same height */
   .intro-row{display:grid;grid-template-columns:minmax(0,36rem) minmax(17rem,24rem);column-gap:var(--gap);align-items:start}
   .intro-row.no-media{grid-template-columns:minmax(0,var(--measure))}
-  .intro-more{max-width:none}.prior ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(18rem,1fr));column-gap:2.5rem}   /* short fixed items, read row by row */
+  .intro-more{max-width:none}.prior>ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(18rem,1fr));column-gap:2.5rem}   /* short fixed items, read row by row */
   /* Tutki: the experiments in the reading column, the simulation beside them in a column that stays in view (sticky)
      while the student works through the experiments that use it. It never scrolls inside itself (Lauri 2026-11-04: a box
      with its own scrollbar confuses): a panel taller than the window moves with the page until its far edge is in view

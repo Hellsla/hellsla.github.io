@@ -26,7 +26,7 @@ it), and the pictures the text refers to (pics/<course>/<file>, shared/pics/<fil
 output folder, so every reference is relative and works on GitHub Pages under any base path. FY3's simulations
 stay in their lesson folders and keep their <id>-sim.js URLs.
 """
-import hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
+import needs, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
 import koetila, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
@@ -1877,6 +1877,7 @@ for lang in LANGS: build_language(lang)
 for lang in LANGS:
     i18n.set_lang(lang); _up = "" if lang == i18n.SOURCE else "../"
     _icon = lambda f, sz, purpose="any": {"src": f"{_up}brand/{f}", "sizes": f"{sz}x{sz}", "type": "image/png", "purpose": purpose}
+    (OUTS[lang] / "needs.json").write_text(json.dumps(needs.needs_json(lang), ensure_ascii=False, separators=(",", ":")) + "\n")   # the prerequisite map for the learning path (work queue 48 PR 2); no student data
     (OUTS[lang] / "manifest.webmanifest").write_text(json.dumps({
         "name": f'{T("site.name")} – {T("site.subtitle")}', "short_name": T("site.name"), "lang": T("format.html_lang"),
         "start_url": "index.html", "scope": "./", "display": "standalone", "background_color": "#f7f3ec", "theme_color": "#f7f3ec",
@@ -1919,9 +1920,13 @@ for _page in SITE.rglob("*.html"):
     if 'class="ch-box"' in _new: _new = tablefit.cards(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # a card's very long word breaks at a syllable (2026-11-11)
     if 'class="kc-item"' in _new: _new = tablefit.kc_items(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # the card list without scripts (work queue 8d)
     if 'practice-task' in _new: _new = tablefit.practice_titles(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # a Sovella task title's very long word breaks at a syllable (work queue 44.7)
+    if 'class="prior-link"' in _new or 'class="prior-row"' in _new:   # check 12: a prior-knowledge link must lead to a built page
+        _new, _w, _e = needs.fix_links(_new, _page.parent)
+        for _m in _w: print(f"WARNING {_page.relative_to(SITE)}: {_m}")
+        if _e: sys.exit("\n".join(f"{_page.relative_to(SITE)}: {_m}" for _m in _e))
     if _new != _old: _page.write_text(_new)
 if SITE.name == "site.tmp":                      # check the render, then swap it in; the old site comes back if the swap fails
-    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "jatka.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + "manifest.webmanifest" for l in LANGS] + card_files + assets
+    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "jatka.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + f for l in LANGS for f in ("manifest.webmanifest", "needs.json")] + card_files + assets
     broken = [n for n in expected if not (SITE / n).is_file() or (SITE / n).stat().st_size == 0]
     if broken or not (SITE / "vendor").is_dir(): sys.exit(f"build check failed, site/ left unchanged: missing or empty {broken or ['vendor/']}")
     old = ROOT / "site.old"
