@@ -130,5 +130,27 @@ expect("prior-moved: a translation's line moved into meta.json prior", json.load
 va, vb = reviews.prior_moved_view("content/en/FY4/fy4-5/inquiry.json", tr_old.read("content/en/FY4/fy4-5/inquiry.json"), tr_new.read("content/en/FY4/fy4-5/inquiry.json"), en, tr_old, tr_new)
 expect("prior-moved: ... and out of the translation's inquiry.json", json.loads(va) == json.loads(vb), (va, vb))
 
+# ---- the page, needs.json, checks 12 and 13 (PR 2)
+needs.field_rows = lambda: {"fy4-5": [{"to": "card:fy4-newtonin-toinen-laki", "use": "Voimakuvio."}, {"to": "math:vektorit", "use": "Voimat ovat vektoreita."}, {"to": "fy4-4", "use": "Liike."}]}
+pr = needs.page_rows("fy4-5")
+expect("page rows: a card names its concept and links to its chapter (P8)", pr[0]["kind"] == "card" and pr[0]["name"] == "Newtonin toinen laki" and pr[0]["href"] == "fy4-4.html", pr[0])
+expect("page rows: a mathematics row has the registry name and no link", pr[1]["name"] == "Vektorit" and pr[1]["href"] is None, pr[1])
+expect("page rows: a chapter names its title before the colon", pr[2]["href"] == "fy4-4.html" and ":" not in pr[2]["name"], pr[2])
+expect("page rows: a chapter without the field gives None (the old list is shown)", needs.page_rows("fy4-6") is None)
+expect("page rows: the English card name", needs.page_row({"to": "card:fy4-paikka", "use": "x"}, "en")["name"] == "Position")
+expect("needs.json: the direct rows of the chapters that have a field", list(needs.needs_json()) == ["fy4-5"] and len(needs.needs_json()["fy4-5"]) == 3)
+expect("needs.json holds no student data: only the row fields", all(set(r) == {"to", "kind", "name", "href", "use"} for r in needs.needs_json()["fy4-5"]))
+importlib.reload(needs)
+li = '<li class="prior-row" data-page="fy4-4.html"><a class="prior-link" href="fy4-4.html">N</a><span class="prior-use">x</span></li>'
+h, w, e = needs.fix_links(li, ".", lambda n: n == "fy4-4.html")
+expect("check 12: a link to a built page stays", h == li and not w and not e)
+h, w, e = needs.fix_links(li, ".", lambda n: False)
+expect("check 12: a link to a page that is not built is taken out with a warning", 'prior-link' not in h and ">N<" in h and len(w) == 1 and not e, (h, w))
+nolink = '<li class="prior-row" data-page="fy4-4.html"><span class="prior-name">N</span></li>'
+expect("check 12: a built chapter shown without a link is an error", len(needs.fix_links(nolink, ".", lambda n: True)[2]) == 1)
+expect("check 13: a target the base named that is gone is an error", needs.removed_targets({"a": [{"to": "fy4-4", "use": "x"}, {"to": "card:zz", "use": "x"}, {"to": "math:v", "use": "x"}]}, {"fy4-4"}) == ["card:zz"])
+expect("check 13: nothing gone, nothing reported", needs.removed_targets({"a": [{"to": "fy4-4", "use": "x"}]}, {"fy4-4", "fy4-5"}) == [])
+expect("check 13: the real head holds every chapter and card", "fy4-4" in needs.head_ids() and "card:fy4-paikka" in needs.head_ids())
+
 print(f"\n{len(failures)} failures" if failures else "\nall passed")
 sys.exit(1 if failures else 0)
