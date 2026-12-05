@@ -311,7 +311,8 @@ Jäädytys alkaa, kun FY8:n vihko on tulostettu ja hyväksytty. Jäädytetään 
 Päätökset 1–14 ja tekstit T1–T7 hyväksytty. PR-jako ja sisältö: suunnitelman osa 12–13. Jaetut PR 1–3 yksin, sisältö PR 4–6 vasta niiden jälkeen.
 
 ## 47. YO-tehtävien hakemisto, pilotti FY6 (opettaja 2026-12-04, B 232–233; suunnitelma `docs/audits/2026-12-04-yo-hakemisto-suunnitelma.md`)
-47.1 TEHTY (luonnos-PR #1097): `yo/kerrat.json`, `yo/tehtavat.json` (170 tehtävätason riviä, 17 kertaa, kaikki `luonnos`), `yo/schema.json`, `scripts/yo_index.py`, `scripts/test_yo_index.py`; `check --online` PASS 2026-12-04. Jäljellä 47.2–47.7. Korjaus suunnitelmaan: syksyn 2018 kokeessa on tehtävät 2–11 (ei 2–10), joten numeroituja tehtäviä on 170 eikä 169.
+47.1 TEHTY (luonnos-PR #1097): `yo/kerrat.json`, `yo/tehtavat.json` (170 tehtävätason riviä, 17 kertaa, kaikki `luonnos`), `yo/schema.json`, `scripts/yo_index.py`, `scripts/test_yo_index.py`; `check --online` PASS 2026-12-04. 47.2 Varattu: claude/yo-linkit-47-2. Jäljellä 47.3–47.7. Korjaus suunnitelmaan: syksyn 2018 kokeessa on tehtävät 2–11 (ei 2–10), joten numeroituja tehtäviä on 170 eikä 169.
+47.3 Varattu: claude/yo-index-47-3-fy6 (FY6:n osatehtävärivit `yo/tehtavat.json`:iin, luonnos-PR).
 Kaikki päätökset ja tekstit T1–T4 hyväksytty. Alikohdat 47.0–47.7 suunnitelman kohdassa 13. Ei YTL:n tehtävien kopiointia.
 
 ## 48. Esitietokartta, pilotti FY4 (opettaja 2026-12-04, B 234–235; suunnitelma `docs/audits/2026-12-04-esitietokartta-suunnitelma.md`)
