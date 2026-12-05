@@ -1117,6 +1117,14 @@ fieldset.crit{padding:.5rem 0;border-top:1px solid var(--line-2)}.rubric-part-h+
 fieldset.crit legend{float:left;width:100%;padding:0;margin-bottom:.4rem}fieldset.crit legend+*{clear:both}
 fieldset.crit legend .pts{margin-left:.3rem}.crit-detail{display:block;color:var(--ink-2);margin-top:.15rem}
 .crit-points{display:flex;flex-wrap:wrap;gap:.4rem}.crit-points label{min-width:44px;justify-content:center;padding:0 .7rem}
+label.crit-rasti{display:flex;gap:.7rem;align-items:flex-start;min-height:44px;padding:.5rem 0;border-top:1px solid var(--line-2);cursor:pointer}
+.rubric-part>label.crit-rasti:first-of-type,.rubric-part-h+label.crit-rasti{border-top:0}
+label.crit-rasti input{flex:none;width:28px;height:28px;margin:.1rem 0 0;accent-color:var(--accent);cursor:pointer}
+label.crit-rasti:has(input:checked) .crit-text{color:var(--accent-deep)}
+label.crit-rasti .crit-body{min-width:0;overflow-wrap:anywhere}
+label.crit-rasti .pts{white-space:nowrap}
+.paper-done{display:flex;align-items:center;gap:.6rem;min-height:44px;margin:.6rem 0;font-size:var(--fs-inner);cursor:pointer}
+.paper-done input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--accent)}
 .rubric-total{margin:.6rem 0 .3rem;font:700 var(--fs-body) var(--sans);color:var(--accent-deep)}
 .rubric-note{margin:0 0 .6rem;font-size:var(--fs-small);color:var(--ink-2)}
 .rubric-more{padding:.6rem .9rem;background:var(--accent-soft);border-radius:8px}.rubric-more p{margin:0 0 .3rem;font-weight:600}.rubric-more ul{margin:0;padding-left:1.2rem}
