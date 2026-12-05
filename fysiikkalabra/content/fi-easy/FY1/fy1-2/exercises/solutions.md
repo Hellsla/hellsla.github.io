@@ -277,4 +277,21 @@ $$\begin{aligned}
 - saan muutokseksi $0{,}0001\,\%$
 - vertaan sitä havaittuun eroon $2{,}5\cdot10^{-6}\,\%$ ja totean muutoksen $40$-kertaiseksi.
 
+## fy1-2-L2-09
+**Kysytty:** matkan $s$ suuruusluokka, jonka valo kulkee yhden prosessorin kellojakson aikana.
 
+**Periaate:** Valo kulkee tasaisella nopeudella $c$, joten matka on $s = ct$. Yksi kellojakso kestää taajuuden käänteisluvun verran, $t = \tfrac{1}{f}$. Suuruusluokan arvioon riittää, että luvut ovat oikeaa kymmenpotenssia ja yksiköt ovat oikein.
+
+**Mallivastaus:** **Oletukset.** Taajuus $f = 3{,}2\,\text{GHz}$ ja $c = 2{,}998\cdot10^{8}\,\text{m/s}$ on annettu. Valo kulkee tasaisesti (tehtävän oletus). Toinen tavallinen prosessori voisi olla nopeampi tai hitaampi, ja sen taajuus olisi väliltä $2{,}5\ldots4{,}0\,\text{GHz}$.
+
+**Muunnos.** $f = 3{,}2\,\text{GHz} = 3{,}2\cdot10^{9}\,\text{Hz} = 3{,}2\cdot10^{9}\,\text{1/s}$, koska $1\,\text{GHz} = 10^{9}\,\text{Hz}$.
+
+**Kaava symbolein.** $s = ct$ ja $t = \tfrac{1}{f}$, joten $s = \tfrac{c}{f}$.
+
+**Arvio päässä.** $c \approx 3\cdot10^{8}\,\text{m/s}$ ja $f \approx 3\cdot10^{9}\,\text{1/s}$ antavat $s \approx 10^{-1}\,\text{m}$.
+
+**Tarkempi lasku.** $t = \tfrac{1}{3{,}2\cdot10^{9}\,\text{1/s}} = 3{,}125\cdot10^{-10}\,\text{s}$ ja $s = \tfrac{c}{f} = \tfrac{2{,}998\cdot10^{8}\,\text{m/s}}{3{,}2\cdot10^{9}\,\text{1/s}} = 0{,}0937\,\text{m} = 9{,}4\cdot10^{-2}\,\text{m}$. Kerroin 9,4 on yli 3, joten suuruusluokka on $10^{-1}\,\text{m}$.
+
+**Vastaus:** $10^{-1}\,\text{m}$.
+
+**Järkevyys:** Eri oletuksilla ($f = 2{,}5\ldots4{,}0\,\text{GHz}$) matka on $0{,}075\ldots0{,}12\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: noin kymmenen senttimetriä on prosessorin piirin kokoluokkaa, ja jaksoja on miljardeja sekunnissa, joten yhden jakson aikana valo ehtii kulkea vain sen verran.

@@ -299,11 +299,11 @@ Poikkeava tulos voi kuitenkin olla merkki uudesta fysiikasta, joten sitä ei hyl
 ## fy1-3-L1-10
 **Kysytty:** ammeessa olevan veden massa $m$ suuruusluokkana. Suuruusluokka tarkoittaa lähintä kymmenen potenssia, esimerkiksi $10^{2}\,\text{kg}$ on sata kiloa.
 **Periaate:** Vedellä on tiheys. Tiheys kertoo, kuinka paljon massaa on yhdessä tilavuusyksikössä. Siksi veden massa on tiheys kertaa tilavuus, $m = \rho V$. Suuruusluokkaan riittää karkea arvio.
-**Mallivastaus:**
-**Oletukset.** Täyteen ammeeseen mahtuu $V \approx 150\,\text{l}$. Vesiämpäri on noin $10\,\text{l}$, ja amme vie noin $15$ ämpärillistä. Järkevä väli on $100\ldots250\,\text{l}$. Veden tiheys on $\rho = 0{,}998206\,\text{g/cm}^3 = 998{,}2\,\text{kg/m}^3$ (MAFY, $20\,{}^\circ\text{C}$).
-**Muunnos.** $1\,\text{l} = 10^{-3}\,\text{m}^3$, joten $150\,\text{l} = 0{,}150\,\text{m}^3$.
+**Mallivastaus:** Arvio tehdään kaavalla $m = \rho V$.
+**Oletukset.** Täyteen ammeeseen mahtuu $V \approx 150\,\textsf{l}$. Vesiämpäri on noin $10\,\textsf{l}$, ja amme vie noin $15$ ämpärillistä. Järkevä väli on $100\ldots250\,\textsf{l}$. Veden tiheys on $\rho = 0{,}998206\,\text{g/cm}^3 = 998{,}2\,\text{kg/m}^3$ (MAFY, $20\,{}^\circ\text{C}$).
+**Muunnos.** $1\,\textsf{l} = 10^{-3}\,\text{m}^3$, joten $150\,\textsf{l} = 0{,}150\,\text{m}^3$.
 **Kaava symbolein.** $m = \rho V$.
 **Arvio päässä.** $\rho \approx 1000\,\text{kg/m}^3$ ja $V \approx 0{,}15\,\text{m}^3$ antavat $m \approx 150\,\text{kg}$. Se on noin $10^{2}\,\text{kg}$.
 **Tarkempi lasku.** $m = 998{,}2\,\text{kg/m}^3 \cdot 0{,}150\,\text{m}^3 = 149{,}7\,\text{kg} = 1{,}5 \cdot 10^{2}\,\text{kg}$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{2}\,\text{kg}$.
 **Vastaus:** $10^{2}\,\text{kg}$.
-**Järkevyys:** Jos tilavuus on $100\ldots250\,\text{l}$, massa on $100\ldots250\,\text{kg}$. Suuruusluokka pysyy samana. Tulos on järkevä: litra vettä painaa noin kilon, ja amme vie sata litraa tai enemmän. Massa on siis satoja kiloja, usean aikuisen verran.
+**Järkevyys:** Jos tilavuus on $V = 100\ldots250\,\textsf{l}$, massa on $100\ldots250\,\text{kg}$. Suuruusluokka pysyy samana. Tulos on järkevä: litra vettä painaa noin kilon, ja amme vie sata litraa tai enemmän. Massa on siis satoja kiloja, usean aikuisen verran.

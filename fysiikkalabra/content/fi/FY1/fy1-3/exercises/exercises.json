@@ -121,20 +121,20 @@
       "choices": [
         {
           "text": "$10^{0}\\,\\text{kg}$",
-          "feedback": "Tämä on yhden litran pullollinen vettä: $1\\,\\text{l} \\cdot 0{,}998\\,\\text{kg/l} \\approx 1\\,\\text{kg}$. Ammeen tilavuus olisi silloin vain $1\\,\\text{l}$, kun täyteen ammeeseen mahtuu yli satakertainen määrä."
+          "feedback": "Tämä on yhden litran pullollinen vettä: $1\\,\\textsf{l} \\cdot 0{,}998\\,\\text{kg/l} \\approx 1\\,\\text{kg}$. Ammeen tilavuus olisi silloin vain $1\\,\\textsf{l}$, kun täyteen ammeeseen mahtuu yli satakertainen määrä."
         },
         {
           "text": "$10^{1}\\,\\text{kg}$",
-          "feedback": "Tämä on noin yksi vesiämpäri ($10\\,\\text{l}$). Täysi amme vaatisi tilavuudeksi vain $10\\,\\text{l}$, mutta ammeeseen mahtuu noin $15$ ämpärillistä."
+          "feedback": "Tämä on noin yksi vesiämpäri ($10\\,\\textsf{l}$). Täysi amme vaatisi tilavuudeksi vain $10\\,\\textsf{l}$, mutta ammeeseen mahtuu noin $15$ ämpärillistä."
         },
         {
           "text": "$10^{2}\\,\\text{kg}$",
-          "feedback": "Oikein: täyteen ammeeseen mahtuu noin $150\\,\\text{l} = 0{,}150\\,\\text{m}^3$, joten $m = \\rho V \\approx 1000\\,\\text{kg/m}^3 \\cdot 0{,}15\\,\\text{m}^3 = 150\\,\\text{kg}$, siis satoja kiloja.",
+          "feedback": "Oikein: täyteen ammeeseen mahtuu noin $150\\,\\textsf{l} = 0{,}150\\,\\text{m}^3$, joten $m = \\rho V \\approx 1000\\,\\text{kg/m}^3 \\cdot 0{,}15\\,\\text{m}^3 = 150\\,\\text{kg}$, siis satoja kiloja.",
           "correct": true
         },
         {
           "text": "$10^{4}\\,\\text{kg}$",
-          "feedback": "Tämä syntyy, jos litrat muuntaa väärin: $150\\,\\text{l}$ ei ole $15\\,\\text{m}^3$ vaan $0{,}150\\,\\text{m}^3$, koska $1\\,\\text{l} = 10^{-3}\\,\\text{m}^3$. Massa $10^{4}\\,\\text{kg}$ vaatisi noin $10\\,\\text{m}^3$ vettä, pienen uima-altaan verran."
+          "feedback": "Tämä syntyy, jos litrat muuntaa väärin: $150\\,\\textsf{l}$ ei ole $15\\,\\text{m}^3$ vaan $0{,}150\\,\\text{m}^3$, koska $1\\,\\textsf{l} = 10^{-3}\\,\\text{m}^3$. Massa $10^{4}\\,\\text{kg}$ vaatisi noin $10\\,\\text{m}^3$ vettä, pienen uima-altaan verran."
         }
       ]
     }

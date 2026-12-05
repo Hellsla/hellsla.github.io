@@ -245,7 +245,7 @@ The value $1.5\cdot10^{8}\,\text{m}$ is less than half the distance of the Moon,
 ## fy1-1-L1-11
 **Asked:** the order of magnitude of the number $N$ of hydrogen atoms that fit side by side across the thickness of a hair.
 **Principle:** When atoms sit side by side in a row, the row's length is the number of atoms times the diameter of one. So the number is the length divided by the diameter, like a ratio of sizes.
-**Model answer:**
+**Model answer:** The number of atoms is the length divided by the diameter.
 **Assumptions.** The diameter of a hydrogen atom is $d_\text{atom} = 1\cdot10^{-10}\,\text{m}$ and the thickness of a hair is $d_\text{hair} = 7\cdot10^{-5}\,\text{m}$ (given). The atoms touch each other; a real hair varies between $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$ (a thin to a thick hair) and the atom's diameter between $0.9\ldots1.1\cdot10^{-10}\,\text{m}$.
 **Formula in symbols.** $d_\text{hair} = N\,d_\text{atom}$, so $N = \dfrac{d_\text{hair}}{d_\text{atom}}$.
 **Estimate in your head.** $N \approx 10^{-4}\,\text{m} : 10^{-10}\,\text{m} = 10^{6}$, about a million.

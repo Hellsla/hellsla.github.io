@@ -225,7 +225,8 @@ Kuvaajassa A suora nousee. Silloin paikka kasvaisi ja kävelijä menisi poispäi
 ## fy1-5-L2-09
 **Kysytty:** kävelyyn kuluvan ajan $t$ suuruusluokka sekunteina.
 **Periaate:** Tasaisessa liikkeessä matka on vauhti kertaa aika, $s = vt$. Siksi aika on matka jaettuna vauhdilla. Kävely on tasaista eikä taukoja ole. Suuruusluokan arvioon riittää oikea kymmenen potenssi.
-**Mallivastaus:** **Oletukset.** Matka $s = 180\,\text{km}$ (annettu). Tavallinen kävelyvauhti on $v \approx 5\,\text{km/h}$ (arkikokemus: noin viisi kilometriä tunnissa, järkevä väli $4\ldots6\,\text{km/h}$).
+**Mallivastaus:** Aika saadaan matkasta ja vauhdista. Lasku tehdään vaihe vaiheelta.
+**Oletukset.** Matka $s = 180\,\text{km}$ (annettu). Tavallinen kävelyvauhti on $v \approx 5\,\text{km/h}$ (arkikokemus: noin viisi kilometriä tunnissa, järkevä väli $4\ldots6\,\text{km/h}$).
 **Muunnos.** $1\,\text{h} = 3600\,\text{s}$, joten $36\,\text{h} = 36 \cdot 3600\,\text{s}$.
 **Kaava symbolein.** $s = vt$, josta $t = \dfrac{s}{v}$.
 **Arvio päässä.** $t \approx 180\,\text{km} : 5\,\text{km/h} = 36\,\text{h}$ ja $36 \cdot 3600\,\text{s} \approx 1 \cdot 10^{5}\,\text{s}$, siis noin $10^{5}\,\text{s}$.

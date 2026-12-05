@@ -297,4 +297,21 @@ Such small differences do not show in everyday measurements, but in the most pre
 - get a change of $0.0001\,\%$
 - compare it with the observed difference $2.5\cdot10^{-6}\,\%$ and state that the change is $40$ times larger.
 
+## fy1-2-L2-09
+**Asked:** the order of magnitude of the distance $s$ that light travels during one clock cycle of the processor.
 
+**Principle:** Light travels at the constant speed $c$, so the distance is $s = ct$. The duration of one clock cycle is the reciprocal of the frequency, $t = \tfrac{1}{f}$. To estimate an order of magnitude it is enough that the numbers have the right power of ten and the units are right.
+
+**Model answer:** **Assumptions.** The frequency $f = 3.2\,\text{GHz}$ and $c = 2.998\cdot10^{8}\,\text{m/s}$ are given. Light travels at a constant speed (the task's assumption). For a faster or slower ordinary processor the frequency would lie between $2.5\ldots4.0\,\text{GHz}$.
+
+**Conversion.** $f = 3.2\,\text{GHz} = 3.2\cdot10^{9}\,\text{Hz} = 3.2\cdot10^{9}\,\text{1/s}$, because $1\,\text{GHz} = 10^{9}\,\text{Hz}$.
+
+**Formula in symbols.** $s = ct$ and $t = \tfrac{1}{f}$, so $s = \tfrac{c}{f}$.
+
+**Estimate in your head.** $c \approx 3\cdot10^{8}\,\text{m/s}$ and $f \approx 3\cdot10^{9}\,\text{1/s}$ give $s \approx 10^{-1}\,\text{m}$.
+
+**More exact calculation.** $t = \tfrac{1}{3.2\cdot10^{9}\,\text{1/s}} = 3.125\cdot10^{-10}\,\text{s}$ and $s = \tfrac{c}{f} = \tfrac{2.998\cdot10^{8}\,\text{m/s}}{3.2\cdot10^{9}\,\text{1/s}} = 0.0937\,\text{m} = 9.4\cdot10^{-2}\,\text{m}$. The factor 9.4 is over 3, so the order of magnitude is $10^{-1}\,\text{m}$.
+
+**Answer:** $10^{-1}\,\text{m}$.
+
+**Reasonableness:** With different assumptions ($f = 2.5\ldots4.0\,\text{GHz}$) the distance is $0.075\ldots0.12\,\text{m}$, always the same order of magnitude. The result makes sense: about ten centimetres is the scale of a processor circuit, and there are billions of cycles per second, so light only manages that far in one cycle.

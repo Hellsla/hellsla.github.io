@@ -237,7 +237,8 @@ We also check the quantity on the vertical axis: in graph B it is the speed $v$.
 ## fy1-5-L2-09
 **Find:** the order of magnitude of the walking time $t$ in seconds.
 **Principle:** In uniform motion the distance is speed times time, $s = vt$, so the time is the distance divided by the speed. The walking is assumed steady with no breaks. For an order of magnitude the right power of ten is enough.
-**Model answer:** **Assumptions.** Distance $s = 180\,\text{km}$ (given). Everyday walking speed $v \approx 5\,\text{km/h}$ (everyday experience: about five kilometres per hour, reasonable range $4\ldots6\,\text{km/h}$).
+**Model answer:** The time follows from the distance and the speed; the steps are below.
+**Assumptions.** Distance $s = 180\,\text{km}$ (given). Everyday walking speed $v \approx 5\,\text{km/h}$ (everyday experience: about five kilometres per hour, reasonable range $4\ldots6\,\text{km/h}$).
 **Conversion.** $1\,\text{h} = 3600\,\text{s}$, so $36\,\text{h} = 36 \cdot 3600\,\text{s}$.
 **Formula in symbols.** $s = vt$, so $t = \dfrac{s}{v}$.
 **Estimate in the head.** $t \approx 180\,\text{km} : 5\,\text{km/h} = 36\,\text{h}$ and $36 \cdot 3600\,\text{s} \approx 1 \cdot 10^{5}\,\text{s}$, so about $10^{5}\,\text{s}$.

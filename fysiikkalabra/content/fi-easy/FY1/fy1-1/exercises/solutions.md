@@ -229,7 +229,7 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 ## fy1-1-L1-11
 **Kysytty:** kuinka monta vetyatomia mahtuu vierekkäin hiuksen paksuuden matkalle. Kysytään lukumäärän $N$ suuruusluokkaa.
 **Periaate:** Atomit ovat jonossa vierekkäin. Jonon pituus on atomien lukumäärä kertaa yhden atomin halkaisija. Siksi lukumäärä saadaan jakamalla pituus halkaisijalla. Tämä on sama jakolasku kuin kokojen suhteessa.
-**Mallivastaus:**
+**Mallivastaus:** Atomien määrä saadaan jakamalla pituus halkaisijalla.
 **Oletukset.** Vetyatomin halkaisija on $d_\text{atomi} = 1\cdot10^{-10}\,\text{m}$. Hiuksen paksuus on $d_\text{hius} = 7\cdot10^{-5}\,\text{m}$ (annettu). Atomit koskettavat toisiaan. Oikea hius voi olla ohuempi tai paksumpi: $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$. Atomin halkaisija voi olla $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$.
 **Kaava symbolein.** $d_\text{hius} = N\,d_\text{atomi}$, joten $N = \dfrac{d_\text{hius}}{d_\text{atomi}}$.
 **Arvio päässä.** $N \approx 10^{-4}\,\text{m} : 10^{-10}\,\text{m} = 10^{6}$ eli noin miljoona.

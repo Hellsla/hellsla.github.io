@@ -223,18 +223,11 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 
 **Periaate:** Ilmanvastus jätetään huomiotta ja kivi lähtee levosta, joten kivi on vapaassa pudotuksessa ja nopeus on $v = g\,t$. Suuruusluokan arvioimiseen riittää, että luku on oikeaa kymmenpotenssia.
 
-**Mallivastaus:**
-
+**Mallivastaus:** Arvio perustuu vapaan pudotuksen kaavaan, ja oletukset ja ääripäät on kirjattu alle.
 **Oletukset.** Aika $t = 2{,}0\,\text{s}$ on annettu. Putoamiskiihtyvyys $g = 9{,}81\,\text{m/s}^2$ (MAFY). Aika voi olla mitattu esimerkiksi välillä $1{,}95\ldots2{,}05\,\text{s}$, ja $g$:n voi pyöristää arvoon $10\,\text{m/s}^2$.
-
 **Muunnos.** Ei tarvita: $g$ on yksikössä $\text{m/s}^2$ ja $t$ yksikössä $\text{s}$, joten $v$ tulee yksikössä $\text{m/s}$.
-
 **Kaava symbolein.** $v = g\,t$.
-
 **Arvio päässä.** $g \approx 10\,\text{m/s}^2$ ja $t = 2\,\text{s}$ antavat $v \approx 20\,\text{m/s} = 2\cdot10^{1}\,\text{m/s}$.
-
 **Tarkempi lasku.** $v = 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s} = 19{,}62\,\text{m/s} = 1{,}96\cdot10^{1}\,\text{m/s}$. Kerroin 1,96 on alle 3, joten suuruusluokka on $10^{1}\,\text{m/s}$.
-
 **Vastaus:** $10^{1}\,\text{m/s}$.
-
 **Järkevyys:** Eri oletuksilla ($t = 1{,}95\ldots2{,}05\,\text{s}$, $g = 9{,}81\ldots10\,\text{m/s}^2$) nopeus on $19{,}1\ldots20{,}5\,\text{m/s}$ eli aina sama suuruusluokka. Luku on järkevä: $19{,}6\,\text{m/s}$ on noin $71\,\text{km/h}$, ja noin kahden sekunnin pudotus (matka noin $20\,\text{m}$) on sillalta tavallinen.

@@ -225,7 +225,8 @@ Kuvaajassa A suora nousee, eli paikka kasvaisi ja kävelijä menisi poispäin. K
 ## fy1-5-L2-09
 **Kysytty:** kävelyyn kuluvan ajan $t$ suuruusluokka sekunteina.
 **Periaate:** Tasaisessa liikkeessä matka on nopeus kertaa aika, $s = vt$, joten aika on matka jaettuna nopeudella. Kävely oletetaan tasaiseksi ja taukoja ei ole. Suuruusluokan arvioimiseen riittää oikea kymmenpotenssi.
-**Mallivastaus:** **Oletukset.** Matka $s = 180\,\text{km}$ (annettu). Arkikävelyn vauhti $v \approx 5\,\text{km/h}$ (arkikokemus: kävelet noin viisi kilometriä tunnissa, järkevä väli $4\ldots6\,\text{km/h}$).
+**Mallivastaus:** Aika saadaan matkasta ja vauhdista; lasku tehdään kohta kohdalta.
+**Oletukset.** Matka $s = 180\,\text{km}$ (annettu). Arkikävelyn vauhti $v \approx 5\,\text{km/h}$ (arkikokemus: kävelet noin viisi kilometriä tunnissa, järkevä väli $4\ldots6\,\text{km/h}$).
 **Muunnos.** $1\,\text{h} = 3600\,\text{s}$, joten $36\,\text{h} = 36 \cdot 3600\,\text{s}$.
 **Kaava symbolein.** $s = vt$, josta $t = \dfrac{s}{v}$.
 **Arvio päässä.** $t \approx 180\,\text{km} : 5\,\text{km/h} = 36\,\text{h}$ ja $36 \cdot 3600\,\text{s} \approx 1 \cdot 10^{5}\,\text{s}$, siis noin $10^{5}\,\text{s}$.

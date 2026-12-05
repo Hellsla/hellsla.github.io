@@ -121,20 +121,20 @@
       "choices": [
         {
           "text": "$10^{0}\\,\\text{kg}$",
-          "feedback": "Tämä on yhden litran pullo vettä: $1\\,\\text{l} \\cdot 0{,}998\\,\\text{kg/l} \\approx 1\\,\\text{kg}$. Silloin ammeessa olisi vain $1\\,\\text{l}$. Täyteen ammeeseen mahtuu yli satakertainen määrä."
+          "feedback": "Tämä on yhden litran pullo vettä: $1\\,\\textsf{l} \\cdot 0{,}998\\,\\text{kg/l} \\approx 1\\,\\text{kg}$. Silloin ammeessa olisi vain $1\\,\\textsf{l}$. Täyteen ammeeseen mahtuu yli satakertainen määrä."
         },
         {
           "text": "$10^{1}\\,\\text{kg}$",
-          "feedback": "Tämä on yksi vesiämpäri ($10\\,\\text{l}$). Silloin ammeessa olisi vain $10\\,\\text{l}$. Ammeeseen mahtuu noin $15$ ämpärillistä."
+          "feedback": "Tämä on yksi vesiämpäri ($10\\,\\textsf{l}$). Silloin ammeessa olisi vain $10\\,\\textsf{l}$. Ammeeseen mahtuu noin $15$ ämpärillistä."
         },
         {
           "text": "$10^{2}\\,\\text{kg}$",
-          "feedback": "Oikein: ammeeseen mahtuu noin $150\\,\\text{l} = 0{,}150\\,\\text{m}^3$. Massa on $m = \\rho V \\approx 1000\\,\\text{kg/m}^3 \\cdot 0{,}15\\,\\text{m}^3 = 150\\,\\text{kg}$. Se on satoja kiloja.",
+          "feedback": "Oikein: ammeeseen mahtuu noin $150\\,\\textsf{l} = 0{,}150\\,\\text{m}^3$. Massa on $m = \\rho V \\approx 1000\\,\\text{kg/m}^3 \\cdot 0{,}15\\,\\text{m}^3 = 150\\,\\text{kg}$. Se on satoja kiloja.",
           "correct": true
         },
         {
           "text": "$10^{4}\\,\\text{kg}$",
-          "feedback": "Tämä syntyy, jos litrat muuntaa väärin: $150\\,\\text{l}$ ei ole $15\\,\\text{m}^3$ vaan $0{,}150\\,\\text{m}^3$, koska $1\\,\\text{l} = 10^{-3}\\,\\text{m}^3$. Massa $10^{4}\\,\\text{kg}$ vaatisi noin $10\\,\\text{m}^3$ vettä. Se on pienen uima-altaan verran."
+          "feedback": "Tämä syntyy, jos litrat muuntaa väärin: $150\\,\\textsf{l}$ ei ole $15\\,\\text{m}^3$ vaan $0{,}150\\,\\text{m}^3$, koska $1\\,\\textsf{l} = 10^{-3}\\,\\text{m}^3$. Massa $10^{4}\\,\\text{kg}$ vaatisi noin $10\\,\\text{m}^3$ vettä. Se on pienen uima-altaan verran."
         }
       ]
     }
