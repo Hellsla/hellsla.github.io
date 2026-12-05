@@ -942,3 +942,15 @@ Opettajan vastaus sanatarkasti: "Opiskelija ei saa tuota hajontaa valita, pitä�
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 255, docs/hyvaksynnat.md`.
 
 Tarkennus (opettaja 2026-12-05, sanatarkasti): "Mutta hajonta saa olla pieni". Tulkinta: B 255:n sisäänrakennettu hajonta on pieni (suuruus suunnitelman P4:n mukaan mitoitetaan niin, että sovitus ja virhearvio pysyvät mielekkäinä mutta data ei näytä sotkuiselta).
+
+### B 2026-12-05 klo 08.xx (Suomen aikaa), koordinaattorin chat (itsearvioinnin tekstit ja PR:ien #1100 ja #1105 yhdistäminen)
+
+Koordinaattori esitti itsearvioinnin suunnitelman (#1107) kohtien 3.1 ja 3.2 uudet käyttöliittymätekstit fi-, en- ja fi-easy-kielellä. Opettajan vastaus sanatarkasti: "Hyväksyn tekstit". Myöhemmin koordinaattori kertoi, että PR:t #1100 ja #1105 odottavat jaettujen tiedostojen vuoksi jonossa, ja ehdotti niiden yhdistämistä ilman uutta `main`in päivitystä. Opettajan vastaus sanatarkasti: "Hyväksyn 1105 ja 1100 yhdistäminen".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 256 | #1107 | itsearviointi rastein, tekstit 3.1 ja 3.2 | Suunnitelman kohtien 3.1 ja 3.2 käyttöliittymätekstit (fi, en, fi-easy) hyväksytään sellaisinaan. |
+| 257 | #1100, #1105 | yhdistäminen | PR:t #1100 (vihkojen kannet ja valkoiset kuvataustat) ja #1105 (korjausluettelon tekstit lang/-tiedostoihin) saa yhdistää, kun niiden oma CI on vihreä, myös jos haara on jäljessä `mainista`. Koordinaattori katsoo `mainin` ajon jokaisen yhdistämisen jälkeen; punainen `main` pysäyttää yhdistämisen (juurisääntö 1). |
+
+Opettajan vastaukset sanatarkasti: "Hyväksyn tekstit"; "Hyväksyn 1105 ja 1100 yhdistäminen".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 256–257, docs/hyvaksynnat.md`.
