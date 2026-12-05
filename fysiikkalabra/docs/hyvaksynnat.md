@@ -1031,3 +1031,15 @@ Fable-suunnittelija esitti seitsemän päätöstä (suositus a joka kohdassa): (
 
 Opettajan vastaus sanatarkasti: "ok kaikki".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 272, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 14.xx (Suomen aikaa), koordinaattorin chat (YO-hakemisto kysymys 8, kuvitus: pystykaaviot)
+
+Koordinaattori esitti kaksi päätöstä. (1) YO-hakemiston kysymys 8: kuudesta vanhimmasta kokeesta (syksy 2018 – kevät 2021, 60 tehtävää) YTL:llä on julkisena vain hyvän vastauksen piirteiden PDF; vaihtoehdot a (lukujen listoihin vain kokeet syksystä 2021 alkaen), b (kaikki 17 koetta lukujen listoihin, vanhoilla merkintä "vain hyvän vastauksen piirteet (PDF)") ja c (vanhimmat pois). (2) Kuvituksen pystykaaviot (FY9-kertausjaksojen tunnistuskaavio `kartta`, selvitys PR #1122): valinnat 1 (leveä näyttö: a kaksi saraketta), 2 (tabletti 768–1023 px: a yksi sarake), 3 (kehykset: a yksi kerros, valkoinen kortti ja 1 px reuna) ja 4 (kysymyslaatikko: a Lisää ennusteita -tyyli). Opettajan vastaukset sanatarkasti: "luku 2 ja 2b kaikki 17 koetta" ja "kuvitus 1a, 2a,3a ja 4a".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 273 | #1120 | YO-hakemisto, kysymys 8 | Vaihtoehto b: kaikki 17 koetta myös lukujen listoissa; kuudella vanhimmalla kokeella (syksy 2018 – kevät 2021) merkintä "vain hyvän vastauksen piirteet (PDF)" (uusi teksti, sanamuoto tuodaan hyväksyttäväksi PR:ssä ennen sivustoon lisäämistä). Opettajan antamat Yle Abitreenit -tulosteet (seitsemän PDF:ää) ovat vain koordinaattorin työtiedostoja eivätkä mene gitiin; niistä tehdyt rivit ovat omin sanoin kirjoitettuja eivätkä sisällä tehtävänantoja tai lukuarvoja. |
+| 274 | #1122 | pystykaaviot sarakkeisiin, päätökset 1–4 | (1) Leveällä näytöllä (≥ 1024 px) kaksi saraketta; (2) tabletilla (768–1023 px) yksi sarake; (3) kehyksistä jää yksi kerros: valkoinen kortti (`--surface`) ja 1 px `--line`; pois piirroslaatikon reuna ja tausta, erotinviiva, runkoviiva ja yläviiva; (4) kysymyslaatikko Lisää ennusteita -tyylillä. Tulosteen asettelu: yksi sarake. Toteutus kahtena PR:nä (PR 1 jaettu funktio, CSS, tarkistukset ja pilotti fy9-lampo; PR 2–3 loput jaksot) ja uudet kuvat hyväksytään ennen yhdistämistä; #1119 yhdistetään ennen PR 1:tä. |
+
+Opettajan vastaukset sanatarkasti: "luku 2 ja 2b kaikki 17 koetta"; "kuvitus 1a, 2a,3a ja 4a".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 273–274, docs/hyvaksynnat.md`.
