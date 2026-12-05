@@ -954,3 +954,14 @@ Koordinaattori esitti itsearvioinnin suunnitelman (#1107) kohtien 3.1 ja 3.2 uud
 
 Opettajan vastaukset sanatarkasti: "Hyväksyn tekstit"; "Hyväksyn 1105 ja 1100 yhdistäminen".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 256–257, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 09.xx (Suomen aikaa), koordinaattorin chat (#1095, viides katselmointikierros)
+
+Koordinaattori kertoi, että #1095:n CI:n layout-tarkistus kaatui fy9-kokeellisuus-sivulla 360 px:llä (kaksi katkennutta kaavaketjua kolmella kielellä), tekijä korjasi ne yhdellä commitilla ja korjaus vaatii visuaalisen katselmoinnin uudelleen (ei siirretä eteenpäin), mikä olisi viides kierros. Opettajan vastaus sanatarkasti: "1 sallitaan viides kierros".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 258 | #1095 | fy9-kokeellisuus, viides katselmointikierros | Yksi viides katselmointikierros, vain visuaalinen delta: kahden uudelleenjaetun kaavaketjun (painoketju G = mg = 196 N ja a/c-prosenttiketju ratkaisussa) 360 px:n kuvat fi:ssä, en:ssä ja fi-easy:ssä. Tiede- ja pedagogiikkakatselmointien PASS pysyy voimassa. Kuudetta kierrosta ei ole sallittu. |
+
+Opettajan vastaus sanatarkasti: "1 sallitaan viides kierros".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 258, docs/hyvaksynnat.md`.
