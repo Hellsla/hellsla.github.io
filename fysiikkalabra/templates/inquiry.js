@@ -576,8 +576,3 @@
     });
   });
 })();
-
-/* Pohjatiedot (work queue 48 PR 2): a closed <details class="prior"> on a phone; open on a wide window. Nothing is stored. */
-(function () {
-  try { if (window.matchMedia('(min-width: 700px)').matches) document.querySelectorAll('details.prior').forEach((d) => { d.open = true; }); } catch (e) { /* closed: the rows are still one tap away */ }
-})();

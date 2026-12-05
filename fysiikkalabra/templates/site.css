@@ -771,8 +771,7 @@ h2.intro-h{margin:0 0 .45rem;font:700 var(--fs-small)/1.3 var(--sans);letter-spa
 .learn li::marker{color:var(--accent)}
 h2.intro-h.deepen-h{margin-top:.9rem}.learn ul.deepen li::marker{color:var(--line)}
 .intro-more{max-width:var(--measure);margin:1.5rem 0 0;font-size:var(--fs-inner);line-height:1.55}
-/* Pohjatiedot (work queue 48 PR 2; inquiry.py prior_block): one <details>, closed on a phone (title and number of rows, 56 px), opened by
-   inquiry.js on a wide window; a row is the target's name as a link and under it the line of use, 15 px */
+/* Pohjatiedot (work queue 48 PR 2; inquiry.py prior_block): one <details>, closed by default at every width (title and number of rows, 56 px); a row is the target's name as a link and under it the line of use, 15 px */
 .prior{margin:0 0 .9rem;border:1px solid var(--line);border-radius:var(--inner-radius,12px);background:var(--surface)}
 .prior>summary{display:flex;align-items:center;gap:.6rem;min-height:56px;padding:.4rem .9rem;cursor:pointer;list-style:none}
 .prior>summary::-webkit-details-marker{display:none}
@@ -1017,7 +1016,8 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
   /* the opening: the illustration (its size set by what it shows, not by the column) beside the key facts, from the same height */
   .intro-row{display:grid;grid-template-columns:minmax(0,36rem) minmax(17rem,24rem);column-gap:var(--gap);align-items:start}
   .intro-row.no-media{grid-template-columns:minmax(0,var(--measure))}
-  .intro-more{max-width:none}.prior>ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(18rem,1fr));column-gap:2.5rem}   /* short fixed items, read row by row */
+  .intro-more{max-width:calc(36rem + var(--gap) + 24rem)}.intro:has(.intro-row.no-media) .intro-more{max-width:var(--measure)}   /* the right edge of Pohjatiedot is the right edge of the Tällä tunnilla opit card (the .intro-row tracks) */
+  .prior>ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(18rem,1fr));column-gap:2.5rem}   /* short fixed items, read row by row */
   /* Tutki: the experiments in the reading column, the simulation beside them in a column that stays in view (sticky)
      while the student works through the experiments that use it. It never scrolls inside itself (Lauri 2026-11-04: a box
      with its own scrollbar confuses): a panel taller than the window moves with the page until its far edge is in view
@@ -2678,3 +2678,22 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 @media not print{.practice-task.task-closed>:not(h3){display:none}.practice-task.task-closed>h3{margin-bottom:0}}
 @media print{.task-toggle{display:none}}
 
+/* Closed boxes that hide content, one look (work queue 48 PR 2b, teacher 2026-12-05 "A"): the light green fill and thin solid line of "Lisää ennusteita"
+   (details.fold; the same expression, so a themed course keeps its own tint); open, the box is white like the prediction card. Valinnainen/Palaa ennusteisiisi/Kertaa luvun käsitteet (details.opt), Yleinen
+   virhekäsitys and Tiivistelmä (details.theory-box), Pohjatiedot (details.prior) and the exercise levels (details.level). No dashed line. */
+details.opt,details.theory-box,details.prior,details.level{border:1px solid var(--line);background:color-mix(in srgb,var(--accent-soft) 55%,var(--bg))}
+details.opt[open],details.theory-box[open],details.prior[open],details.level[open]{background:var(--surface);border-color:var(--line)}
+@media print{details.opt,details.theory-box,details.prior,details.level{background:transparent}}
+
+/* The experiment card (Tutki; work queue 48 PR 2c, teacher 2026-12-05 "tee nämä"): one neutral tone (--bg, the beige of the parameter box) for the
+   parameter box and the reading table's heading row; an empty table is lighter (no fill, the paler line); the notice of an unanswered prediction is a
+   thin green line at the left, no fill; two button styles: the filled green primary (Alkutila) and one outline style for the rest, a disabled one grey. */
+.experiment table.exp-table th{background:var(--bg)}
+.experiment table.exp-table:has(tbody:empty){background:transparent;border-color:var(--line-2)}
+.experiment table.exp-table:has(tbody:empty) th{background:transparent}
+.exp-pred{margin:.2rem 0 .7rem;padding:.1rem 0 .1rem .7rem;border-left:2px solid var(--accent);background:transparent;border-radius:0;font-size:var(--fs-ui);line-height:1.45}
+.exp-controls button:not(.exp-start){background:var(--surface);color:var(--accent-deep);border-color:var(--accent-deep)}
+.exp-controls button:not(.exp-start):hover:not(:disabled){background:var(--accent-soft);color:var(--accent-deep)}
+.exp-controls button.exp-start{background:var(--accent-deep);color:#fff}
+.exp-controls button.exp-start:hover:not(:disabled){background:var(--accent)}
+.exp-controls button:disabled{opacity:1;background:var(--surface);color:#767676;border-color:var(--line);cursor:not-allowed}
