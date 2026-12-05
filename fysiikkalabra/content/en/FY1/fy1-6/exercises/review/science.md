@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 25cfa08f80d55b04
+CONTENT-HASH: 1b86b1459e16feed
+SCOPE: delta added-exercise from 25cfa08f80d55b04 base a8afc1694213
 
 ## Blocking
 
 ## Polish
-- content/en/FY1/fy1-6/exercises/solutions.md:109 (fy1-6-L3-02): still open from earlier reports. The Formula block stops at t2 = v2/g. Add the row t2 = v2 t1/v1 so that the simplification reaches the end before substitution. The answer 30.0/(14.8/4.0) = 8.11 s is unchanged and correct.
+- solutions.md:255 — "a drop of about two seconds (about $20\,\text{m}$)": the height needs $s = \tfrac12 g t^2$ (or the area under the $(t,v)$ graph). FY1 keeps motion at $v = gt$. The number is right (19.6 m) but it is not derived. — Drop the height or say "(a high bridge)".
 
 ## Checked
-- Hash recomputed with --exercises --lang en at start and end: 25cfa08f80d55b04, unchanged.
-- exercises.json hammer/feather distractor feedback: "air slows an object with a large surface and a small mass the most" is correct and agrees with the lesson's revised wording (same claim in theory, misconception and summary). The distractor stays wrong, and its feedback says why.
-- solutions.md L2-08: the force-based reasoning ("pull and difficulty of setting in motion cancel"), which belongs to FY2/FY4, is removed. My previous polish item is resolved, and the solution and the option feedback now agree: g is the same for all objects without air resistance, as an experimental result.
-- L2-08 model answer: v = 9.81 m/s² · 2.0 s = 19.62 m/s → 19.6 m/s, still agrees with the given speed of the heavier ball.
-- The diff has no numbers, units, answers, tolerances or answers.py lines, so no recomputation was needed beyond the touched model answer.
+- Recomputed: $v = gt = 9.81 \cdot 2.0 = 19.62\,\text{m/s}$, mantissa 1.96, so $10^{1}\,\text{m/s}$. This is the one correct option. 70.6 km/h is right.
+- R1: the mantissa 1.96 is outside 2.5…3.5. R2: 19.1…20.5 m/s is $10^{1}$ at both ends. answers.py asserts this and runs.
+- Each wrong option has a nameable error, and its number is right: $t/g = 0.20$ → $10^{-1}$; $g$ dropped, $v = t = 2$ → $10^{0}$; the cm/s value 1962 read as m/s → $10^{3}$, which is 3600 km/h, faster than sound (343 m/s).
+- The model's conditions are in the task: from rest, air resistance ignored. $g = 9.81\,\text{m/s}^2$ (MAFY), in m/s².
+- The solution states $v = gt$ in symbols before substituting. No conversion is needed, as it says.
+- The options fit 360 px.
+- Hash with --exercises --lang en at the start and the end: 1b86b1459e16feed.

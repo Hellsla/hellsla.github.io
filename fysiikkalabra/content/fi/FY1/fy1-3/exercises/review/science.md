@@ -1,15 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: a36991c6e4d21630
+VERDICT: FAIL
+CONTENT-HASH: 521f6494450d00c3
 
 ## Blocking
+- content/fi/FY1/fy1-3/exercises/exercises.json:113 and solutions.md:300–301 (fy1-3-L1-10) — scope: the level-1 task needs density and $m = \rho V$ (the solution's Periaate, Kaava and Mallivastaus, and the $10^{0}$ feedback with $0{,}998\,\text{kg/l}$). This lesson does not teach it; it comes in the later chapter *Tiheys*. The task text does not give the relation either. — Give it in the task ("litra vettä on massaltaan noin $1\,\text{kg}$") and base the solution on $m \approx V\cdot1\,\text{kg/l}$. Otherwise move the task to the *Tiheys* chapter.
 
 ## Polish
-- content/fi/FY1/fy1-3/exercises/exercises.json:333 — The relative tolerance 0.3 accepts −1,20 % … −2,23 %. Accepting "−2 %" needs only |−2 − (−1,714)| / 1,714 = 0,167, so 0.17 was enough. No common mistake falls in the wider band: a sign error gives +1,7 % and dividing by a delay gives about 33 %. The reading as denominator gives −1,744 %, which is accepted either way. So 0.3 is harmless, only looser than needed. Fix if you like: set it to 0.17 or 0.2.
+- exercises.json (L1-10, options $10^{0}$ and $10^{1}$) — the feedbacks name a quantity (one bottle, one bucket) but no reasoning error. Plan rule: name the step that went wrong. The $10^{4}$ feedback (litres converted wrongly) is a good model.
+- solutions.md (L1-10, Oletukset) — the upper limit 250 l gives mantissa 2,50, right at the edge. A large full tub of 300 l still gives 2,995 → $10^{2}$, so R2 holds. You could widen the range to 300 l and say so.
 
 ## Checked
-- I recomputed from the task text. The start is 0,18 s late and the stop 0,12 s late, so Δt_sys = τ₂ − τ₁ = 0,12 s − 0,18 s = −0,06 s and t_oikea = 3,44 s + 0,06 s = 3,50 s. Then ε = −1,714 %. This matches answers.py:38–39 and the answer −1.714. The alternative denominator gives −1,744 %.
-- Tolerance (relative, virhe.js `rel·|target|`) with 0.3: −2, −1,7 and −1,744 are all accepted. The sign is kept: +1,7 is outside.
-- The new rounding reason in solutions.md (Vastaus) is right. The delays have two decimals, so their difference 0,06 s is known only to about ±0,005 s, which is one significant figure (about 8 %). That limits ε to one figure, −2 %. "Kaksi numeroa, −1,7 %, kelpaa myös" is consistent with the tolerance.
-- The Järkevyys check still holds: 0,06 / 3,5 ≈ 0,017, and the sign is negative because the start delay is larger.
-- Nothing else changed. The physics I passed earlier (L2-08, L3-03, L3-06) is untouched.
-- The hash was a36991c6e4d21630 at the start and at the end.
+- Recomputed: $m = 998{,}2\,\text{kg/m}^3 \cdot 0{,}150\,\text{m}^3 = 149{,}7\,\text{kg}$ → $10^{2}$. The extremes 100 l and 250 l give 99,8 kg and 249,6 kg, both $10^{2}$ (R2). The mantissa 1,5 satisfies R1. answers.py runs and its asserts hold.
+- The $10^{4}$ distractor: $150\,\textsf{l} \to 15\,\text{m}^3$ gives $1{,}5\cdot10^{4}$ kg, which is right. $10^{4}$ kg needs about $10\,\text{m}^3$, which is right.
+- Exactly one option is correct. Every unit and conversion is right ($1\,\textsf{l} = 10^{-3}\,\text{m}^3$). The MAFY value 998,2 kg/m³ at 20 °C is right.
+- Layout at 360 px passed in the deterministic checks.
+- The hash was 521f6494450d00c3 at the start and at the end.

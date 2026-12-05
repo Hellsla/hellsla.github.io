@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: bc97a94bff1baa00
+CONTENT-HASH: a8af2dcef791f7aa
+SCOPE: delta added-exercise from bc97a94bff1baa00 base a8afc1694213
 
 ## Blocking
 
 ## Polish
-- exercises.json fy1-6-L1-06, first choice's feedback — "Kevyt kappale putoaisi hitaammin vain ilmassa." still lacks the condition the second option's feedback now gives (suuri pinta, pieni massa / samankokoisista) — add "samankokoisista kappaleista" or similar (C, carried over from the previous round).
+- content/fi-easy/FY1/fy1-6/exercises/solutions.md:233 (fy1-6-L1-10) — "(matka noin $20\,\text{m}$)" uses $s = \tfrac12 g t^2$, which FY1 does not teach; the number is right ($19{,}6\,\text{m}$), but a student cannot check it here. Optional: drop the parenthesis or say "sillan korkeus muutamia kymmeniä metrejä".
+- solutions.md (Oletukset) — "Ajan mittaustulos voi olla välillä $1{,}95\ldots2{,}05\,\text{s}$" reads the given $2{,}0\,\text{s}$ as a measurement; fine, but say "jos aika on mitattu" for clarity.
 
 ## Checked
-- The diff (L1-06, second option's feedback): "ilma hidastaa eniten kappaletta, jolla on suuri pinta ja pieni massa" is correct physics. It names the real mechanism (the air's effect depends on the area compared with the mass). It matches the brief's Yleinen virhekäsitys and Tiivistelmä ("höyhenellä on suuri pinta ja pieni massa").
-- L1-06 still has exactly one correct option ("yhtä aikaa"). It matches `answer`. The changed distractor is still wrong, and its feedback says why.
-- No task text, number, answer, unit or tolerance changed. answers.py is untouched, so the values recomputed in the previous round still hold.
-- Content hash bc97a94bff1baa00 at the start and the end.
+- Recomputed in one script: $v = g t = 9{,}81\,\text{m/s}^2\cdot2{,}0\,\text{s} = 19{,}6\,\text{m/s}$, mantissa 1,96 → $10^{1}\,\text{m/s}$ (R1 holds).
+- R2: $t = 1{,}95\ldots2{,}05\,\text{s}$, $g = 9{,}81\ldots10\,\text{m/s}^2$ give $19{,}1\ldots20{,}5\,\text{m/s}$, all $10^{1}$.
+- Exactly one correct option, matching `answer`.
+- Distractors each name an error and compute it: $t/g = 0{,}20\,\text{m/s}$ ($10^{-1}$); $g$ ignored, $v \approx t$ ($10^{0}$); result in cm/s $1962$ read as m/s ($10^{3}$); $10^{3}\,\text{m/s} = 3600\,\text{km/h}$, faster than sound: right.
+- Conditions stated in the task: from rest, air resistance ignored, so $v = gt$ holds (the lesson's model).
+- $19{,}6\,\text{m/s} = 70{,}6\,\text{km/h}$ ("noin 70", "noin 71" both fair).
+- answers.py assertion matches; hash the same at start and end.
