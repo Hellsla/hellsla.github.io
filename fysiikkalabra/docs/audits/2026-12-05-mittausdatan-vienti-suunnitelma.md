@@ -20,7 +20,7 @@ Tämä tiedosto ei muuta työjonoa; valmis työjonokohta on luvussa 11.
 - **Hajonta on sisäänrakennettu** (opettaja, B 255: "Opiskelija ei saa tuota hajontaa valita, pitää olla sisään rakennettu"): ei valintaruutua,
   ei opiskelijan valintaa. Se on deterministinen: sama kokeen tila antaa aina saman hajonnan (hash-siemen), joten jokainen tuotettavissa oleva
   data voidaan tarkistaa kerran skriptillä (luku 6). Tiedoston nimessä lukee aina "simuloitu", ja hajonnan sisältävässä "simuloitu-hajonta".
-- **Uusia näkyviä tekstejä** U1–U5 (luku 5.3) ja yksi kokonainen tehtävä (luku 7) odottavat opettajan hyväksyntää; mikään ei ole
+- **Uusia tekstejä** U1, U4 ja U5 (luku 5.3; U1 vain `aria-label`/`title`, U4 ja U5 vain tiedostonimessä; U2 ja U3 poistettu) ja yksi kokonainen tehtävä (luku 7) odottavat opettajan hyväksyntää; mikään ei ole
   vielä missään tiedostossa.
 
 ## 1. Päätökset, joihin tämä nojaa (ei uudelleen auki)
@@ -43,7 +43,7 @@ Aiempi "Lataa CSV" pudotettiin 2026-11-04 (`templates/inquiry.js` r. 55; `lang/f
 - `inquiry.js` osa 3: kukin `.experiment` pitää rivit muuttujassa `rows` (`{vary, ...measure}` raakalukuina) ja tallentaa ne
   localStorageen (`ruukkilabra:<sivu>:koe<n>`). Taulukon solussa on `data-value` (desimaalipilkku) ja `data-plain` (otsikoille).
 - Nykyinen vienti: **Kopioi taulukko** (kuvakepainike `.exp-copy`, `scripts/inquiry.py` r. 544, `ICON_COPY` r. 505) → TSV leikepöydälle
-  desimaalipilkulla; tilarivi `.exp-export-status` (`role=status`); epäonnistuessa teksti kenttään `.exp-export-text`.
+  desimaalipilkulla; ei tilariviä eikä virhetekstiä (opettaja 2026-12-05); palaute on kuvakkeen hetkellinen vaihto ruksiksi.
 - Uusi vienti lukee `rows`-taulukon, ei DOMia: GA tarvitsee desimaalipisteen (OLETUS, luku 3) ja hajonta lisätään raakalukuihin.
 
 ### 2.2 Simulaatiotyypit ja valittu simulaatio
@@ -89,7 +89,7 @@ downloads.vernier.com, graphicalanalysis.app), tämä luku tarkistetaan lähteis
 
 Seuraus tehtävänannolle: "tiedosto aukeaa suoraan GA Prossa" on tällä tiedolla **lupaus, jota ei voi vielä antaa**. Varma osa on: sivu lataa
 tavallisen CSV:n; tiedoston avaaminen GA Prossa on opiskelijan oma toimi (Tiedosto → Avaa tai vastaava), ja puhelimella reitti voi vaatia
-kiertotien. Opiskelijalle ei sanota "aukeaa suoraan" ennen PR 0:n tulosta (tekstit U1, U2 on kirjoitettu tämän mukaan).
+kiertotien. Opiskelijalle ei sanota "aukeaa suoraan" ennen PR 0:n tulosta (teksti U1 on kirjoitettu tämän mukaan; U2 poistettu, opettaja 2026-12-05).
 Sisältö käyttää GA Proa jo nyt (esim. fy8-9 ja fy8-6: valinnat **Käyrän sovitus** ja **Lineaarinen**), joten ohjelma on opiskelijoille tuttu.
 
 ## 4. Tiedoston tarkka muoto
@@ -121,7 +121,7 @@ Säännöt:
 4. **Sarakkeet**: ensimmäinen sarake muuttuja (kokeen `vary`), perässä vain ne mitatut suureet, jotka kokeen `export.columns` nimeää
    (`pOver` jätetään pois fy3-4:ssä: se on johdettu eikä kestä hajontaa johdonmukaisesti).
 5. **Luvut**: sarakkeen `decimals` mukaan (h: 0–1, p: 1), ei tieteellistä merkintää.
-6. **Ei metarivejä** tiedostossa. Rehellisyysmerkintä on nimessä ja sivun tilarivissä. `#`-rivin toimivuutta ei ole kokeiltu; vasta kun opettaja kertoo sen toimivan Graphical Analysis Prolla, lisätään ensimmäiseksi riviksi
+6. **Ei metarivejä** tiedostossa. Rehellisyysmerkintä on tiedoston nimessä (sivulla ei ole tilariviä). `#`-rivin toimivuutta ei ole kokeiltu; vasta kun opettaja kertoo sen toimivan Graphical Analysis Prolla, lisätään ensimmäiseksi riviksi
    `# simuloitu data, ruukkilab.fi, mittausvirhe: kyllä` (päätös P1, B 261).
 
 ### 4.2 Vaihtoehtoiset muodot (varalle; PR 0 ratkaisi V2:n, V3 ja V4 eivät tarvitse koetta)
@@ -138,9 +138,11 @@ Muoto on **yksi vakio** (`EXPORT_FORMAT`) skriptissä ja JS:ssä, ja `test_expor
 - **Painike** `.exp-export` (kuvake: nuoli alas levyyn), sama koko ja tyyli kuin `.exp-copy`: 40 × 40 px, `aria-label` ja `title` U1, `disabled`
   kunnes taulukossa on vähintään yksi rivi (kuten `.exp-copy`). Näkyy **vain kokeessa, jolla on `export`** `inquiry.json`:ssa. Muut sivut eivät muutu.
 - **Ei valintaruutua eikä muuta säädintä**: hajonta lisätään aina, kun `export.columns`-sarakkeella on `noise` (B 255). Painikerivi pysyy yhden kuvakkeen pidempänä, joten 360 px:n riski pienenee.
-- **Tilarivi** `.exp-export-status` (olemassa oleva, `role=status`): U2 latauksen jälkeen, U3 epäonnistuessa.
-- **Lataus** `Blob` + `<a download>` + `URL.revokeObjectURL`; tiedostonimi U4 tai U5 (sen mukaan, onko viennissä hajontaa). Offline toimii (ei verkkoa). Epäonnistuessa teksti avataan
-  samaan tekstikenttään kuin kopioinnissa (`showText`, olemassa olevat `exp_copy_text`).
+- **Ei näkyvää tekstiä** (opettaja 2026-12-05: "Pitää olla painike vain ei tekstinä"): ei tilariviä latauksen jälkeen eikä virheriviä. Palaute ilman tekstiä: onnistuessa
+  painikkeen kuvake vaihtuu hetkeksi ruksiksi (kuten `.exp-copy`-painikkeella, jos sillä on sama käytäntö; muuten uusi pieni CSS-luokka, ei tekstiä); virheen
+  yhteydessä painike pysyy ennallaan. Varakeino on olemassa oleva **Kopioi taulukko** -polku (ei uutta tekstiä).
+- **Lataus** `Blob` + `<a download>` + `URL.revokeObjectURL`; tiedostonimi U4 tai U5 (sen mukaan, onko viennissä hajontaa). Offline toimii (ei verkkoa). Epäonnistuessa painike pysyy ennallaan eikä näytä tekstiä;
+  opiskelija käyttää Kopioi taulukko -painiketta (olemassa oleva polku).
 - Tulostuksessa painike piiloon (`.exp-controls` on jo piilotettu `@media print`:ssä).
 
 ### 5.2 Puhelin (360 px) ja tiedoston tallennus
@@ -161,18 +163,18 @@ Ei yhtään muuta uutta käyttöliittymätekstiä. Tekstit ovat lang-tiedostoiss
 | # | Missä | fi | en | fi-easy |
 |---|---|---|---|---|
 | U1 | painikkeen `aria-label` ja `title` (ei näkyvää tekstiä) | Lataa mittaustiedosto Graphical Analysis Prolle | Download data file for Graphical Analysis Pro | Lataa mittaukset tiedostona Graphical Analysis Prolle |
-| U2 | tilarivi latauksen jälkeen | Tiedosto ladattu: {{name}}. Avaa se Graphical Analysis Prossa. | File downloaded: {{name}}. Open it in Graphical Analysis Pro. | Tiedosto on ladattu: {{name}}. Avaa tiedosto Graphical Analysis Prossa. |
-| U3 | tilarivi epäonnistuessa | Lataus ei onnistunut. Valitse taulukko tekstikentästä ja kopioi se itse. | The download did not work. Select the table in the text box and copy it yourself. | Lataus ei onnistunut. Valitse taulukko tekstikentästä ja kopioi se itse. |
 | U4 | tiedostonimen tunniste, kun viennissä ei ole hajontaa (tarkat simuloidut arvot) | simuloitu | simulated | simuloitu |
 | U5 | tiedostonimen tunniste, kun viennissä on sisäänrakennettu hajonta | simuloitu-hajonta | simulated-scatter | simuloitu-hajonta |
 
 Poistettu B 255:n takia: entinen U4 (valintaruudun teksti "Lisää simuloitu mittausvirhe"); tunnisteet U5 ja U6 on numeroitu uudelleen U4:ksi ja U5:ksi.
+Poistettu opettajan vastauksella 2026-12-05 ("Pitää olla painike vain ei tekstinä"): U2 (tilarivi latauksen jälkeen) ja U3 (virhetilarivi). Numerot U2 ja U3 jäävät tyhjiksi, jotta U4 ja U5 pysyvät viitteinä.
 **Tiedostonimen valinta ja perustelu.** Tunniste ei ole opiskelijan valinta vaan seuraa kokeen `export`-määrittelyä: jos jollakin sarakkeella on `noise`, nimi on `…-simuloitu-hajonta.csv`, muuten `…-simuloitu.csv`.
 Perustelu: kaikki data on simuloitua, joten "simuloitu" on aina mukana; "hajonta" kertoo lisäksi, että luvut sisältävät laskennallista mittausvirhettä, jolloin tiedostoa ei voi
 sekoittaa tarkkaan simulaatiodataan, kun se on irrotettu sivusta. Vaihtoehto "aina vain `simuloitu`" olisi yksinkertaisempi mutta jättäisi virheen kertomisen pelkän tehtävätekstin varaan (P9).
 
-Huomioita: U1 nimeää ohjelman; jos PR 0 osoittaa, ettei GA Pro avaa tiedostoa luotettavasti, U1 muutetaan neutraaliksi (`Lataa mittaustiedosto (CSV)`) ja U2:n
-jälkimmäinen virke jää pois. U2 on ohjerivi: tarvitsee luvan "General UI line" -säännön mukaan. U4/U5 näkyvät tiedostonimessä, eivät sivulla.
+Huomioita: U1 on ainoa teksti, ja se on painikkeen `aria-label`/`title` (esteettömyys), ei näkyvää tekstiä; se kuuluu hyväksyntään kuten muidenkin ikonipainikkeiden. U1 nimeää ohjelman (B 260 P5);
+jos PR 0 osoittaa, ettei GA Pro avaa tiedostoa luotettavasti, U1 muutetaan neutraaliksi (`Lataa mittaustiedosto (CSV)`). **Olemassa oleva avain:** lang-avaimissa on `inquiry.exp_copy` ("Kopioi taulukko", käytössä `inquiry.py`:ssä)
+ja `exp_csv` ("Lataa CSV" / "Download CSV"); `exp_csv` ei nimeä ohjelmaa. Jos opettaja haluaa, ettei uutta tekstiä tule lainkaan, U1:ksi otetaan `exp_csv`; muuten U1 on uusi avain. U4/U5 näkyvät tiedostonimessä, eivät sivulla.
 Kieli: tiedostonimen tunniste seuraa sivun kieltä (`fl-strings` `js`-lohko), joten opiskelijan Resurssienhallinta näyttää kielensä mukaisen tunnisteen.
 Käännökset en ja fi-easy kulkevat A1:n kautta, kun suomi on hyväksytty.
 
@@ -201,7 +203,7 @@ Ei `Math.random`, ei kelloa, ei laitetta: tulos on sama puhelimella ja tietokone
 Skripti ajetaan CI:ssä `checks-N`-jobissa (ei uutta selainjobia; `ci_parallel.py` jakaa).
 
 ### 6.4 Rehellinen merkintä
-- Tiedoston nimessä `simuloitu` / `simuloitu-hajonta` (U4, U5) ja tilarivin U2 antaa tiedoston nimen. Hajonta on aina mukana, joten merkintä ei riipu opiskelijan valinnasta.
+- Tiedoston nimessä `simuloitu` / `simuloitu-hajonta` (U4, U5); tilariviä ei ole (U2 poistettu). Hajonta on aina mukana, joten merkintä ei riipu opiskelijan valinnasta.
 - Tehtävä (luku 7) sanoo, että aineisto on simulaation tuottama ja että mittausvirhe on tietokoneen laskema.
 - Tiedoston sisään ei laiteta metarivejä ennen PR 0:aa (luku 4.1 kohta 6).
 - Hajontaa ei piiloteta eikä sitä esitetä oikeana mittauksena; oikea koe on edelleen mahdollinen, kun koululla on välineet.
@@ -285,7 +287,7 @@ kaiken; PR 2:n sivu tulee `content/fi/FY3/fy3-4/` ja `lessons/FY3/fy3-4/` -polui
 |---|---|---|---|
 | R1 | GA Pro ei avaa tiedostoa tai tarvitsee tietyn otsikon (luku 3 on OLETUS) | koko ominaisuus ei toimi | PR 0 ennen koodia; muoto yhtenä vakiona (V1–V4); neutraali U1 |
 | R2 | iOS-sovellus ei tunnista CSV:tä (hakuyhteenvedon mukaan) | puhelimella ei avaudu | kierto: **Kopioi taulukko** (olemassa); Web Share PR 3:ssa; puhelin toissijainen (B 249) |
-| R3 | "Aukeaa suoraan" lupaa liikaa, kun URL-skeemaa ei ole | opiskelija odottaa, ettei tarvitse itse avata | U2 sanoo "Avaa se …"; ei lupauksia ennen PR 0:aa |
+| R3 | "Aukeaa suoraan" lupaa liikaa, kun URL-skeemaa ei ole | opiskelija odottaa, ettei tarvitse itse avata | Ei tilariviä (U2 poistettu); U1 ei lupaa, että tiedosto aukeaa |
 | R4 | Hajonta tulkitaan oikeaksi mittaukseksi | harhaanjohtavuus | nimi "simuloitu" tai "simuloitu-hajonta" (U4, U5), tehtävän teksti (luku 6.4); hajonta on aina mukana (B 255), joten merkintä ei voi unohtua |
 | R5 | Hajonta tekee tehtävästä epäoikeudenmukaisen (huono osajoukko) | väärät vastaukset | klippaus ±2σ, 20 000 osajoukon tarkistus, toleranssi 4 % |
 | R6 | Päällekkäisyys simulaatioiden yhtenäistämisen kanssa | konfliktit, vanhenevat katselmoinnit | vienti vain `inquiry.js`/`inquiry.py`/`.exp-controls`; ei `sim.js`:ää (luku 2.4); PR 1 yksin |
