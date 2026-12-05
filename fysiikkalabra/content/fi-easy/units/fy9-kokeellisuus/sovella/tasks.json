@@ -1288,7 +1288,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$R_\\text{s} = 2{,}3\\,\\Omega - 0{,}50\\,\\Omega = 1{,}8\\,\\Omega$ ja $\\dfrac{0{,}50\\,\\Omega}{1{,}8\\,\\Omega} \\cdot 100\\,\\% = 27{,}8\\,\\% \\approx 28\\,\\%$."
+              "detail": "$R_\\text{s} = 2{,}3\\,\\Omega - 0{,}50\\,\\Omega = 1{,}8\\,\\Omega$ ja $$\\begin{aligned}\n&\\dfrac{0{,}50\\,\\Omega}{1{,}8\\,\\Omega} \\cdot 100\\,\\% \\\\\n&= 27{,}8\\,\\% \\\\\n&\\approx 28\\,\\%\n\\end{aligned}$$."
             },
             {
               "key": "units_precision",

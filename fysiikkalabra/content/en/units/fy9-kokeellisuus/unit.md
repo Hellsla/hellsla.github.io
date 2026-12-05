@@ -644,7 +644,13 @@ In the horizontal direction $\Sigma F_x = T\cos 30^\circ - F_{\mu} = 0$ and in t
 
 The weight is
 
-$G = mg = 20\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 196\,\text{N}$.
+$$
+\begin{aligned}
+G &= mg \\
+&= 20\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\
+&= 196\,\text{N}
+\end{aligned}
+$$.
 
 The components of the rope force are $T\sin 30^\circ = 40.0\,\text{N}$ and $T\cos 30^\circ = 69.3\,\text{N}$. The normal force is $N = G - T\sin 30^\circ = 156\,\text{N}$, so it is shorter than the weight. The friction is $F_{\mu} = T\cos 30^\circ = 69.3\,\text{N}$, and its arrow starts at the lower corner of the crate and points opposite to the motion. The arrows in the figure are to scale, and the blue velocity arrow is beside the crate because velocity is not a force.
 
