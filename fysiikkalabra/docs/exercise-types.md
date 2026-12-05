@@ -11,7 +11,7 @@ after "Olen tehnyt ratkaisun", like any written task. The schema is in README "E
 | 2. Kuvaajan valinta | `choices` with `figure` per option | the typical graph confusions ($s$–$t$ vs. $v$–$t$, slope vs. value) |
 | 3. Voimakuvion valinta | `choices` with `figure` per option (fbdspec diagrams) | a missing or an extra force, a "force of motion", wrong direction or length |
 | 4. Virheen löytäminen | `choices`: the lines of a worked solution (one wrong) and "Laskussa ei ole virhettä" last | each line's own check |
-| 5. Suuruusluokka | `choices`: values a factor 10–100 apart | the reasoning that gives each wrong magnitude |
+| 5. Suuruusluokka | `choices`: powers of ten $10^{n}$ with unit, a factor 10–100 apart; level 2 also `reasons`; not a core task, no visible label (B 254, B 259; plan `docs/audits/2026-12-05-suuruusluokkatehtavat-suunnitelma.md`) | the reasoning that gives each wrong magnitude, with its consequence computed. Guards in the exercise's `answers.py` as `assert`s: R1 the reference estimate's mantissa is not in 2,5…3,5; R2 every defensible extreme of the assumptions rounds to the same power of ten |
 | 6. Ennuste muutoksesta | `choices`: kasvaa / pienenee / pysyy samana (with the factor) | the dependence read the wrong way |
 | 7. Yksikkö ja dimensio | `choices`: expressions or units | the unit each one really has |
 | 8. Väitteet tosi/epätosi | `statements` (3–6, at least one true and one false) | each statement's reason in its feedback |
