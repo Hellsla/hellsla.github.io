@@ -1,0 +1,322 @@
+"""The prerequisite map (work queue 48, plan docs/audits/2026-12-04-esitietokartta-suunnitelma.md): what a chapter needs.
+
+  python scripts/needs.py check [--from-prior]   every check below; exit 1 on an error (CI runs `check --from-prior` and `check`)
+  python scripts/needs.py graph [--from-prior]   the edges chapter -> chapter (JSON): direct, through a card, through `prerequisites`
+  python scripts/needs.py cross [--from-prior]   the references between modules (no FY1…FY8 order is assumed; only a cycle is an error)
+  python scripts/needs.py reverse <target> [--from-prior]   which chapters need a lesson id, `card:<id>` or `math:<id>`
+  python scripts/needs.py report [--from-prior]  counts, hub targets, unused registry topics
+
+The map is the optional field `prior` of a chapter's entry in curriculum.json (read by courses.curriculum(), beside
+`prerequisites`), at most five items in order of importance:
+
+  "prior": [ {"to": "<fy4-1 | card:<card id> | math:<topic>>", "use": "<one line: what this chapter uses it for>"} ]
+
+`to` is a chapter (kortit/ card ids are permanent; a card brings the chapter it belongs to), a concept card, or a topic of
+upper-secondary mathematics in esitiedot-matematiikka.json (no link, not on the site). Everyday and lower-secondary facts are no
+prerequisites (P4 A) and have no kind. A module may set `"prior_ready": true`: then every chapter of it has a `prior` list or
+`"prior_none": "<reason>"` (check 14). The translations are in the chapter's meta.json as `"prior": {"<to>": "<use in that language>"}`
+(check_i18n.py; `lang_problems` below). No student data, no tracking; the map is read by scripts and the learning path only.
+
+`--from-prior` reads the existing free-text *Pohjatiedot* (content/fi/<COURSE>/<id>/inquiry.json `prior`, a line that names its chapter
+as "(luku *Title*)" or "luvusta *Title*") as the same kind of rows and runs the same graph checks on the whole present material, before
+a single row has moved. A row without a chapter (mathematics, everyday knowledge) is counted as dropped, not an error.
+
+Checks (the plan's numbers): 1 structure, 2 at most five, 3 the target exists, 4 no self-reference, 5 no cycle (every module together,
+`prerequisites` included), 6 inside a module a target comes earlier in the module's lesson list (not by id number), 7 references between
+modules are allowed and listed, 8 inside a module a target's chapter is in the `prerequisites` closure (a `prerequisites` item no row
+supports is a warning), 9 a target already inside another target's closure is a warning, 10 no target twice, no card with its own chapter,
+11 translations (check_i18n.py), 14 coverage of a `prior_ready` module, 15 an unused registry topic is a warning."""
+import json, pathlib, re, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import courses
+from courses import ROOT
+
+MAX_PRIOR = 5
+MAX_USE = 90                      # characters of the Finnish line (plan 3.2); two lines at 360 px
+MATH_FILE = "esitiedot-matematiikka.json"
+LANGS = ("en", "fi-easy")         # the translations of a `use` line (Finnish is the source)
+LESSON = courses.LESSON_ID
+
+
+def modules():
+    """{code: module entry} of the modules that have lessons, in the order of curriculum.json."""
+    return {k: v for k, v in courses.curriculum().items() if not k.startswith("_") and isinstance(v, dict) and v.get("lessons")}
+
+
+def lesson_list():
+    """[(lesson id, module code, position in the module's lesson list)]: the order of the list, not of the id's number."""
+    return [(l["id"], code, i) for code, m in modules().items() for i, l in enumerate(m["lessons"])]
+
+
+def lesson_slots():
+    return {l["id"]: l for m in modules().values() for l in m["lessons"]}
+
+
+def cards():
+    """{card id: chapter id} of the Finnish concept cards (kortit/fy*.json; a card's id is permanent)."""
+    out = {}
+    for f in sorted((ROOT / "kortit").glob("fy*.json")):
+        for c in json.loads(f.read_text()).get("kortit", []): out[c["id"]] = c.get("luku")
+    return out
+
+
+def math_topics():
+    """{topic id: entry} of the registry of upper-secondary mathematics topics (esitiedot-matematiikka.json)."""
+    f = ROOT / MATH_FILE
+    return {a["id"]: a for a in json.loads(f.read_text()).get("aiheet", [])} if f.is_file() else {}
+
+
+def kind_of(to):
+    if not isinstance(to, str): return None
+    if to.startswith("card:"): return "card"
+    if to.startswith("math:"): return "math"
+    return "lesson" if LESSON.match(to) else None
+
+
+# ------------------------------------------------------------------ the rows
+
+def field_rows():
+    """{lesson id: [row]} from curriculum.json `prior`; a lesson without the field is absent."""
+    return {l["id"]: l["prior"] for l in lesson_slots().values() if "prior" in l}
+
+
+def _norm(t): return re.sub(r"\s+", " ", t.strip().lower())
+
+
+def title_index():
+    """{normalised title: lesson id}: the full title or its part before ':' (the rule of inquiry.chapter_href); the first lesson wins a repeated title."""
+    out = {}
+    for lid, l in lesson_slots().items():
+        full = _norm(l.get("title", ""))
+        for t in (full, _norm(full.split(":")[0])): out.setdefault(t, lid)
+    return out
+
+
+REF = re.compile(r"\(luku\s+\*?([^*()]+?)\*?\)|\*([^*]+)\*")
+
+
+def prior_lines(lid):
+    """The Finnish Pohjatiedot lines of a lesson (content/fi/<COURSE>/<id>/inquiry.json `prior`), [] when it has none."""
+    f = ROOT / "content" / courses.SOURCE_LANG / courses.course_of(lid) / lid / "inquiry.json"
+    return json.loads(f.read_text()).get("prior", []) if f.is_file() else []
+
+
+def from_prior_rows():
+    """({lesson id: [row]}, [(lesson id, line) with no chapter]) from the existing free-text *Pohjatiedot* of every curriculum lesson."""
+    idx, rows, dropped = title_index(), {}, []
+    for lid, slot in lesson_slots().items():
+        for line in prior_lines(lid):
+            hits = []
+            for m in REF.finditer(line):
+                t = idx.get(_norm(m.group(1) or m.group(2)))
+                if t and t not in hits: hits.append(t)
+            if not hits: dropped.append((lid, line))
+            have = {r["to"] for r in rows.get(lid, [])}   # two lines about one chapter are one target here
+            rows.setdefault(lid, []).extend({"to": t, "use": line} for t in hits if t not in have)
+    return rows, dropped
+
+
+# ------------------------------------------------------------------ the graph
+
+def closure(lid, slots=None):
+    """The chapters `prerequisites` reach from lid (not lid itself)."""
+    slots, seen, todo = slots or lesson_slots(), set(), list((slots.get(lid) or {}).get("prerequisites", []))
+    while todo:
+        x = todo.pop()
+        if x in seen or x not in slots: continue
+        seen.add(x); todo += slots[x].get("prerequisites", [])
+    return seen
+
+
+def target_lesson(to, card_map=None):
+    """The chapter a target belongs to: itself, a card's chapter, None for mathematics."""
+    k = kind_of(to)
+    return to if k == "lesson" else (card_map if card_map is not None else cards()).get(to[5:]) if k == "card" else None
+
+
+def edges(rows, with_prerequisites=True):
+    """{chapter: {chapter it needs}} from the rows (a card by its chapter), and from `prerequisites`."""
+    cm, out = cards(), {}
+    for lid, rs in rows.items():
+        for r in rs:
+            t = target_lesson(r.get("to"), cm)
+            if t: out.setdefault(lid, set()).add(t)
+    if with_prerequisites:
+        for lid, l in lesson_slots().items():
+            for p in l.get("prerequisites", []): out.setdefault(lid, set()).add(p)
+    return out
+
+
+def find_cycle(g):
+    """One cycle of {node: {nodes}} as a list [a, b, ..., a], or None (depth-first, colours)."""
+    colour, stack = {}, []
+    def visit(n):
+        colour[n] = 1; stack.append(n)
+        for m in sorted(g.get(n, ())):
+            if colour.get(m) == 1: return stack[stack.index(m):] + [m]
+            if m not in colour and (c := visit(m)): return c
+        stack.pop(); colour[n] = 2
+    for n in sorted(g):
+        if n not in colour and (c := visit(n)): return c
+    return None
+
+
+def cross_edges(rows):
+    """[(consumer, target chapter, consumer module, target module)] of the rows that cross a module."""
+    pos, cm, out = {l: c for l, c, _ in lesson_list()}, cards(), []
+    for lid, rs in sorted(rows.items()):
+        for r in rs:
+            t = target_lesson(r.get("to"), cm)
+            if t and t in pos and lid in pos and pos[t] != pos[lid]: out.append((lid, t, pos[lid], pos[t]))
+    return out
+
+
+# ------------------------------------------------------------------ the checks
+
+def check_rows(rows, strict=True):
+    """(errors, warnings, info) for {lesson id: [row]}. strict False (`--from-prior`): free text is no `use` line, and a lesson that
+    has no row of its own for a `prerequisites` item is not warned."""
+    errs, warns, info = [], [], []
+    slots, cm, topics = lesson_slots(), cards(), math_topics()
+    where = {l: (c, i) for l, c, i in lesson_list()}
+    for lid, rs in sorted(rows.items()):
+        w = lambda m: f"{lid}: {m}"
+        if lid not in slots: errs.append(w("not a lesson slot of curriculum.json")); continue
+        if not isinstance(rs, list): errs.append(w("`prior` is a list")); continue
+        if len(rs) > MAX_PRIOR: errs.append(w(f"{len(rs)} prerequisites, at most {MAX_PRIOR}"))                       # 2
+        seen, targets = set(), []
+        for r in rs:
+            if not isinstance(r, dict) or set(r) != {"to", "use"}: errs.append(w(f"a prerequisite is {{\"to\", \"use\"}} only: {r!r}")); continue   # 1
+            to, use = r["to"], r["use"]
+            if not isinstance(use, str) or not use.strip() or "\n" in use: errs.append(w(f"{to}: `use` is one non-empty line")); continue
+            if strict and len(use) > MAX_USE: errs.append(w(f"{to}: `use` is {len(use)} characters, at most {MAX_USE}"))
+            k = kind_of(to)
+            if k is None: errs.append(w(f"{to!r}: a chapter id, `card:<id>` or `math:<topic>` (everyday and lower-secondary facts are not prerequisites)")); continue
+            if to in seen: errs.append(w(f"{to}: twice in the list")); continue                                          # 10
+            seen.add(to)
+            t = target_lesson(to, cm)
+            if k == "lesson" and to not in slots: errs.append(w(f"{to}: no such chapter in curriculum.json")); continue   # 3
+            if k == "card" and to[5:] not in cm: errs.append(w(f"{to}: no such card in kortit/")); continue
+            if k == "math" and to[5:] not in topics: errs.append(w(f"{to}: no such topic in {MATH_FILE}")); continue
+            if t == lid: errs.append(w(f"{to}: the chapter itself or one of its own cards")); continue                  # 4
+            if t: targets.append((to, t))
+        for to, t in targets:
+            if kind_of(to) == "card" and any(o == t for o, _ in targets): errs.append(w(f"{to}: and its chapter {t} both in the list"))
+            if t not in where or lid not in where: continue
+            (cl, il), (ct, it) = where[lid], where[t]
+            if cl == ct:
+                if it >= il: errs.append(w(f"{to}: chapter {t} is not earlier than {lid} in {cl}'s lesson list"))      # 6
+                elif strict and t not in closure(lid, slots): errs.append(w(f"{to}: chapter {t} is not in the `prerequisites` closure of {lid}"))   # 8
+                elif not strict and t not in closure(lid, slots): warns.append(w(f"{to}: chapter {t} is not in the `prerequisites` closure"))
+        ts = [t for _, t in targets]
+        for _, a in targets:
+            if any(a != b and a in closure(b, slots) for b in ts): warns.append(w(f"{a}: already inside another target's `prerequisites` closure")); break   # 9
+        if strict and lid in where:
+            support = set().union(*(({t} | closure(t, slots)) for t in ts)) if ts else set()
+            miss = [p for p in slots[lid].get("prerequisites", []) if p not in support and rs]
+            if miss: warns.append(w(f"`prerequisites` {', '.join(miss)} supported by no row"))                         # 8
+    cyc = find_cycle(edges(rows))                                                                                      # 5
+    if cyc: errs.append("a cycle: " + " -> ".join(cyc))
+    for a, b, ma, mb in cross_edges(rows): info.append(f"{a} ({ma}) needs {b} ({mb})")                               # 7
+    return errs, warns, info
+
+
+def check_modules():
+    """Check 14: a module with `"prior_ready": true` has `prior` or `prior_none` on every chapter; `prior_none` is a reason."""
+    errs = []
+    for code, m in modules().items():
+        if not m.get("prior_ready"): continue
+        for l in m["lessons"]:
+            if "prior" in l and l["prior"]: continue
+            if not (isinstance(l.get("prior_none"), str) and l["prior_none"].strip()): errs.append(f"{l['id']}: {code} is prior_ready, so a `prior` list or `prior_none` with its reason")
+    return errs
+
+
+def lang_problems(lid, lang, tr_meta, rows=None):
+    """Check 11: the translation's meta.json `prior` has exactly the Finnish targets, each with a non-empty one-line text.
+    `tr_meta` is the parsed meta.json of the translation; `rows` the chapter's curriculum rows (default: curriculum.json)."""
+    rows = field_rows().get(lid) if rows is None else rows
+    if rows is None: return [f"meta.json prior: curriculum.json has no `prior` for {lid}"] if "prior" in tr_meta else []
+    want, have = [r["to"] for r in rows], tr_meta.get("prior")
+    if not isinstance(have, dict): return [f"meta.json prior: an object {{target: line}} for {', '.join(want) or 'no rows'}"] if want else []
+    errs = []
+    if set(have) != set(want): errs.append(f"meta.json prior: keys {sorted(set(have) ^ set(want))} differ from curriculum.json")
+    errs += [f"meta.json prior.{k}: one non-empty line" for k, v in have.items() if not isinstance(v, str) or not v.strip() or "\n" in v]
+    return errs
+
+
+def lang_check():
+    """Check 11 for every translated chapter that has `prior` in curriculum.json."""
+    errs, rows = [], field_rows()
+    for lang in LANGS:
+        for folder in courses.lessons(lang=lang):
+            lid = folder.name
+            if lid not in rows: continue
+            try: meta = courses.meta_of(folder)
+            except (OSError, json.JSONDecodeError) as e: errs.append(f"{lang}/{lid}: meta.json: {e}"); continue
+            errs += [f"{lang}/{lid}: {e}" for e in lang_problems(lid, lang, meta, rows[lid])]
+    return errs
+
+
+def unused_topics(rows):
+    used = {r["to"][5:] for rs in rows.values() for r in rs if isinstance(r, dict) and kind_of(r.get("to")) == "math"}
+    return sorted(set(math_topics()) - used)
+
+
+def run_check(from_prior=False):
+    """(errors, warnings, info lines, summary line)."""
+    if from_prior:
+        rows, dropped = from_prior_rows()
+        errs, warns, info = check_rows(rows, strict=False)
+        n = sum(len(v) for v in rows.values())
+        return errs, warns, info, f"from-prior: {n} rows in {len(rows)} chapters, {len(dropped)} lines without a chapter dropped, {len(info)} references between modules"
+    rows = field_rows()
+    errs, warns, info = check_rows(rows)
+    errs += check_modules() + lang_check()
+    if rows: warns += [f"registry topic {t} is used by no chapter" for t in unused_topics(rows)]                      # 15
+    return errs, warns, info, f"field: {sum(len(v) for v in rows.values())} rows in {len(rows)} chapters, {len(info)} references between modules"
+
+
+# ------------------------------------------------------------------ command line
+
+def rows_for(argv):
+    return from_prior_rows()[0] if "--from-prior" in argv else field_rows()
+
+
+def reverse(rows, target):
+    """[chapter] that need `target` (a chapter id, card:<id> or math:<topic>); a card also counts for its chapter's id."""
+    cm, out = cards(), []
+    for lid, rs in sorted(rows.items()):
+        for r in rs:
+            if r["to"] == target or (kind_of(target) == "lesson" and target_lesson(r["to"], cm) == target): out.append(lid); break
+    return out
+
+
+def main(a):
+    if not a: sys.exit(__doc__)
+    cmd, rest = a[0], a[1:]
+    if cmd == "check":
+        errs, warns, info, summary = run_check("--from-prior" in rest)
+        for m in errs: print("ERROR  ", m)
+        for m in warns: print("WARNING", m)
+        print(summary); print(f"{len(errs)} errors, {len(warns)} warnings")
+        return 1 if errs else 0
+    if cmd == "graph":
+        print(json.dumps({k: sorted(v) for k, v in sorted(edges(rows_for(rest)).items())}, ensure_ascii=False, indent=1)); return 0
+    if cmd == "cross":
+        for x, y, mx, my in cross_edges(rows_for(rest)): print(f"{x} ({mx}) needs {y} ({my})")
+        return 0
+    if cmd == "reverse" and rest:
+        print("\n".join(reverse(rows_for(rest), rest[0]))); return 0
+    if cmd == "report":
+        rows = rows_for(rest); cnt = {}
+        for rs in rows.values():
+            for r in rs: cnt[r["to"]] = cnt.get(r["to"], 0) + 1
+        print(f"{sum(len(v) for v in rows.values())} rows in {len(rows)} of {len(lesson_slots())} chapters")
+        print("most needed:", ", ".join(f"{t} ({n})" for t, n in sorted(cnt.items(), key=lambda x: (-x[1], x[0]))[:10]))
+        print("unused registry topics:", ", ".join(unused_topics(rows)) or "none"); return 0
+    sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
