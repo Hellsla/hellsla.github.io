@@ -162,7 +162,7 @@
     const links = [...toc.querySelectorAll('a[href^="#"]')];
     const pairs = links.map((a) => [a, document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)))]).filter((p) => p[1]);
     const targets = pairs.map((p) => p[1]);
-    let pinned = null, reading = null, current = null, onMark = null;
+    let pinned = null, reading = null, current = null, onMark = null, panel = false, panelAt = 0;   // panel: the reader is in the exercises' side panel (part 9), not in the lesson on the left
     // The bar on a phone (design audit 2026-11-10, step 2 of docs/audits/2026-11-10-vaiheiden-kayttoliittyma.md): under
     // 700 px only three of the seven chips fitted, with no sign that the bar scrolled. There the bar is now one button,
     // "3/7 Tutki", that opens the whole list with its ticks under the bar (site.css nav.toc.has-now); the thin line
@@ -210,6 +210,8 @@
       if (pinned) return mark(pinned);
       let last = null;
       const side = document.documentElement.classList.contains('tasks-split');   // the exercises in their side panel (part 9) are always on screen
+      if (!side) panel = false;
+      else if (panel && targets.some((t) => t.id === 'exercises')) return mark('exercises');   // the reader works in the panel: Tehtävät is the stage (stage bar fix 2026-12-05)
       const live = side ? targets.filter((t) => t.id !== 'exercises') : targets;
       if ([...inView].some((t) => live.includes(t))) live.forEach((t) => { if (inView.has(t)) last = t; });    // a sub-section (Exit ticket) wins over its stage
       else {
@@ -226,11 +228,24 @@
     }
     let ticking = false;     // the gaps between sections and old browsers: the last section whose top passed the line
     window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; if (!inView.size || document.documentElement.classList.contains('tasks-split')) update(); }); } }, { passive: true });
+    // beside the panel the page's own scroll means the reader is back in the lesson; the panel's scroll or focus means Tehtävät
+    window.addEventListener('scroll', () => { if (panel && Date.now() - panelAt > 1500) { panel = false; update(); } }, { passive: true });   // not for the scrolls that opening the panel itself causes
+    const exPanel = document.getElementById('exercises');
+    if (exPanel) {
+      const inPanel = () => { if (document.documentElement.classList.contains('tasks-split') && !panel) { panel = true; panelAt = Date.now(); update(); } };
+      exPanel.addEventListener('scroll', inPanel, { passive: true }); exPanel.addEventListener('focusin', inPanel);
+    }
     const reView = () => { const a = links.find((x) => x.hasAttribute('aria-current')); if (a) keepInView(a); };
     window.addEventListener('resize', reView);
     // the Kuuntele tools (readaloud.js) appear in the bar only once a voice is found, after the stage may be marked
     if ('MutationObserver' in window) new MutationObserver(reView).observe(toc, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] });
-    links.forEach((a) => a.addEventListener('click', () => { pinned = a.getAttribute('href').slice(1); mark(pinned); setTimeout(() => { pinned = null; }, 900); }));
+    links.forEach((a) => a.addEventListener('click', () => {
+      const id = a.getAttribute('href').slice(1);
+      pinned = id; mark(pinned);
+      // the click on Tehtävät beside the panel scrolls only the panel: no page scroll follows, so the mark is re-read when the pin ends
+      setTimeout(() => { if (id === 'exercises' && document.documentElement.classList.contains('tasks-split')) { panel = true; panelAt = Date.now(); } }, 0);
+      setTimeout(() => { pinned = null; update(); }, 900);
+    }));
     document.addEventListener('fl:reading', (e) => { reading = (e.detail && e.detail.id) || null; if (reading) mark(reading); else update(); });
     window.flStageOf = (el) => { let id = null; pairs.forEach(([, t]) => { if (t.contains(el)) id = t.id; }); return id; };
     update();
@@ -280,7 +295,9 @@
       toc.style.setProperty('--p', String(toc.querySelectorAll('a.is-done').length / Math.max(1, stages.length)));
       const sr = document.createElement('span'); sr.className = 'visually-hidden'; sr.textContent = ' (' + DONE + ')'; s.a.append(sr);
     };
-    const inside = (r) => r.height > 0 && r.bottom >= 0 && r.bottom <= window.innerHeight;   // its end is on screen
+    // a stage with no required answer is done when its end has passed the 35 % line of the window (the line that marks the stage), or at the page's end, not as soon as its end enters the window
+    const inside = (r) => r.height > 0 && (r.bottom <= window.innerHeight * 0.35 ||
+      (r.bottom <= window.innerHeight && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2));
     const check = (scrolled) => {
       let changed = false;
       stages.forEach((s) => {
