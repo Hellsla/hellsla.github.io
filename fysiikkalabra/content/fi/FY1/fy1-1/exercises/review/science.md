@@ -1,14 +1,17 @@
-VERDICT: PASS
-CONTENT-HASH: c060a083accc6da4
+VERDICT: FAIL
+CONTENT-HASH: d161bcd6b910c57d
 
 ## Blocking
-- none
+- content/fi/FY1/fy1-1/exercises/exercises.json:169 (fy1-1-L1-11, option $10^{8}$) — A: the feedback calls a diameter of $7\cdot10^{-13}\,\text{m}$ "melkein ytimen kokoisen". The lesson and the glossary give a nucleus as $10^{-15}\ldots10^{-14}\,\text{m}$, so $7\cdot10^{-13}\,\text{m}$ is still about 50 to 700 times a nucleus. That is a wrong size picture in the lesson that teaches sizes. — Drop "melkein ytimen kokoisen", or write "silti noin sata kertaa ytimen kokoinen".
 
 ## Polish
-- none
+- exercises.json (L1-11, options $10^{2}$ and $10^{8}$) — both feedbacks work out the atom size the option would need (right: $7\cdot10^{-7}$ m and $7\cdot10^{-13}$ m) but name no reasoning error. Only the $10^{4}$ feedback does ("viisi askelta luettu väärin"). Plan rule: name the faulty step, for example the exponents subtracted the wrong way round or added.
+- solutions.md (L1-11, Arvio päässä) — $7\cdot10^{-5}$ is rounded up to $10^{-4}$ without saying why. Add "kerroin 7 > 3".
 
 ## Checked
-- The only change is solutions.md:182 in L2-07. The old text said "half of the smallest scale division, here about 0,25 mm". With the ruler's 1 mm division that half would be 0,5 mm, so the sentence contradicted itself. The new text takes half of the 0,5 mm reading resolution and gets 0,25 mm. That matches the task text in exercises.json ("puolen millimetrin tarkkuudella"), the Annettu line (solutions.md:172) and the comment in answers.py.
-- Guardrail on reading a scale: the sentence keeps the guardrail's frame ("yksinkertaisessa tilanteessa", "esimerkiksi"). The next paragraph still says that other error sources make the total uncertainty larger. Half the 0,5 mm reading step is a fair level-C version of the "half the smallest division" rule.
-- I recomputed: 0,5 mm / 2 = 0,25 mm; 0,25 mm / 300 = 8,3·10⁻⁴ mm ≈ 0,001 mm per sheet (right). The least-squares line through the origin gives 0,1019 mm per sheet, so h(300) ≈ 30,56 mm ≈ 30,6 mm, and 30,6 mm / 300 = 0,102 mm. This agrees with answers.py and with the solution. The answer and the tolerance did not change.
-- The hash was c060a083accc6da4 at the start and at the end.
+- Recomputed: $N = 7\cdot10^{-5}/10^{-10} = 7{,}0\cdot10^{5}$, mantissa 7 → $10^{6}$. The extremes $4{,}5\cdot10^{5}$ and $1{,}1\cdot10^{6}$ both give $10^{6}$ (R2). The mantissa is outside 2,5…3,5 (R1). answers.py runs and its asserts hold.
+- The assumption ranges hold up: hair $5\cdot10^{-5}\ldots10^{-4}$ m, H atom $0{,}9\ldots1{,}1\cdot10^{-10}$ m.
+- Each wrong option's implied atom size is right: $7\cdot10^{-7}$ m (7000×), $7\cdot10^{-9}$ m (70×), $7\cdot10^{-13}$ m (143× smaller).
+- Exactly one option is correct. The model $d_\text{hius} = N d_\text{atomi}$ is solved in symbols first, and the ratio idea is the lesson's own.
+- Layout at 360 px passed in the deterministic checks.
+- The hash was d161bcd6b910c57d at the start and at the end.

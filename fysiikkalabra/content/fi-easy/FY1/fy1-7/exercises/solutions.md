@@ -402,3 +402,19 @@ Varmaan tunnistamiseen tarvitaan muita ominaisuuksia, kuten väri, läpinäkyvyy
 - laskin ennusteen mallilla ja vertasin sitä annettuun arvoon $25{,}00\,\text{kg}$
 - sanoin, ettei tiheys yksin aina tunnista ainetta, koska esimerkiksi lasilla ja alumiinilla on simulaatiossa sama tiheys tai kappale voi olla ontto tai seos
 
+## fy1-7-L1-10
+**Kysytty:** ilman massa $m$ luokkahuoneessa, suuruusluokkana.
+**Periaate:** Ilmallakin on tiheys. Siksi ilman massa on tiheys kerrottuna tilavuudella, $m = \rho V$. Suuruusluokkaa arvioidessa mittojen ei tarvitse olla tarkkoja. Riittää, että luvut ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Lattia-ala $A = 60\,\text{m}^2$ (annettu). Huoneen korkeus on noin $h \approx 3\,\text{m}$. Oven korkeus on noin $2\,\text{m}$, ja katto on noin puoli oven korkeutta oven yläpuolella. Siksi $h \approx 3\,\text{m}$. Järkevä väli on $2{,}5\ldots3{,}5\,\text{m}$. Ilman tiheys on $\rho = 1{,}29\,\text{kg/m}^3$ (MAFY, normaalipaine ja $0\,{}^\circ\text{C}$). Huoneessa on lämpimämpää. $15\,{}^\circ\text{C}$:ssa MAFY antaa $1{,}226\,\text{kg/m}^3$.
+
+**Kaava symbolein.** $V = A\,h$ ja $m = \rho V = \rho A h$.
+
+**Arvio päässä.** $\rho \approx 1\,\text{kg/m}^3$ ja $V \approx 200\,\text{m}^3$ antavat $m \approx 2\cdot10^{2}\,\text{kg}$. Suuruusluokka on siis noin $10^{2}\,\text{kg}$.
+
+**Tarkempi lasku.** $V = 60\,\text{m}^2 \cdot 3\,\text{m} = 180\,\text{m}^3$. Massa on $m = 1{,}29\,\text{kg/m}^3 \cdot 180\,\text{m}^3$, eli $232\,\text{kg}$ ja siis $2{,}3\cdot10^{2}\,\text{kg}$. Kerroin $2{,}3$ on alle $3$, joten suuruusluokka on $10^{2}\,\text{kg}$.
+
+**Vastaus:** $10^{2}\,\text{kg}$.
+
+**Järkevyys:** Kokeile muita järkeviä oletuksia ($h = 2{,}5\ldots3{,}5\,\text{m}$, $\rho = 1{,}2\ldots1{,}29\,\text{kg/m}^3$). Tulos on silloin $180\ldots270\,\text{kg}$, eli suuruusluokka on aina sama. Luku on järkevä: $232\,\text{kg}$ on noin neljännes pienen auton massasta ($10^{3}\,\text{kg}$). Ilma on tuhat kertaa vettä ohuempaa, mutta huone on iso.

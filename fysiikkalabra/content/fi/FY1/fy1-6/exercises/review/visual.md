@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8089cada4c6aa661
+CONTENT-HASH: c5690e27a9a498a3
+SCOPE: delta added-exercise from 8089cada4c6aa661 base a8afc1694213
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] fy1-6-L1-10, solution — "g:n voi pyöristää arvoon" reads clumsy; "$g$ voidaan pyöristää arvoon" is smoother.
 
 ## Checked
-- Delta: exercises.json, yhden valintatehtävän (6-06) väärän vaihtoehdon palaute.
-- Avattu fy1-6-open-exercises-1280-4 (taso 1, ratkaisut auki): asettelu ehjä. Palaute näkyy vain vastausta valittaessa, eikä sitä ole kuvissa; arvioitu lähteestä.
-- Lause on sujuva ("kappaletta, jolla on suuri pinta ja pieni massa, eniten"), ei lukuja tai kaavoja.
+- Captures: fy1-6-open-exercises-1280-8 (task 6-10 with feedback open, solution start), -9 (Oletukset to Järkevyys). Maths, units and options render cleanly; each wrong option names its error (t/g, g taken as 1, cm/s) and computes it correctly; ranges 19,1…20,5 m/s stay in 10^1.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

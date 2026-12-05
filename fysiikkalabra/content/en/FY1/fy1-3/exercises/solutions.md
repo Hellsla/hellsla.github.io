@@ -333,3 +333,15 @@ The theory would change only if independent experiments repeated the result. OPE
 **Answer:** The relative deviation is $\dfrac{\Delta t}{t} \approx 0.0025\,\%$, or $2.5\cdot10^{-5}$ (calculated value $0.00246\,\%$), two significant figures, because the deviation $60\,\text{ns}$ is given to two figures.
 
 **Reasonableness:** Light travels a kilometre in about $3.3\,\mu\text{s}$, so $730\,\text{km}$ takes about $730 \cdot 3.3\,\mu\text{s} \approx 2.4\,\text{ms}$. The deviation $60\,\text{ns}$ is about $40\,000$ times smaller than the travel time, which matches the ratio $2.5\cdot10^{-5}$. That is why the result was taken seriously only once the accuracy of the timing had been checked.
+
+## fy1-3-L1-10
+**Find:** the order of magnitude of the mass $m$ of the water in the tub.
+**Principle:** One litre of water has a mass of about $1\,\text{kg}$ (given in the task), so the mass of the water in kilograms is the number of litres times $1\,\text{kg/l}$. For an order of magnitude it is enough that the volume has the right power of ten.
+**Model answer:** The estimate uses $m = V\cdot1\,\text{kg/l}$.
+**Assumptions.** A full tub holds $V \approx 150\,\textsf{l}$ (everyday experience: a bucket is about $10\,\textsf{l}$ and a tub takes about $15$ bucketfuls; a reasonable range is $100\ldots250\,\textsf{l}$). Check: according to the MAFY table the density of water is $998.2\,\text{kg/m}^3$ ($20\,{}^\circ\text{C}$), so a litre has a mass of $0.998\,\text{kg}$.
+**Conversion.** The volume stays in litres, because the mass is given per litre: no conversion is needed.
+**Formula in symbols.** $m = V\cdot1\,\text{kg/l}$.
+**Estimate in your head.** $V \approx 150\,\textsf{l}$ gives $m \approx 150\,\text{kg}$, so about $10^{2}\,\text{kg}$.
+**Calculation.** $m = 150\,\textsf{l}\cdot1\,\text{kg/l} = 150\,\text{kg}$, that is $1.5\cdot10^{2}\,\text{kg}$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{2}\,\text{kg}$.
+**Answer:** $10^{2}\,\text{kg}$.
+**Reasonableness:** With other assumptions ($V = 100\ldots250\,\textsf{l}$) the mass is $100\ldots250\,\text{kg}$, always the same order of magnitude. The result is sensible: a litre of water weighs about a kilogram and a tub takes about a hundred litres or more, so the mass is about a hundred kilograms, the mass of a couple of adults.

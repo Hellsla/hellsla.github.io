@@ -125,6 +125,37 @@
       "hints": [
         "Arvo on MAFY-taulukossa kohdassa *Aurinkokunta*."
       ]
+    },
+    {
+      "id": "fy1-6-L1-10",
+      "level": 1,
+      "text": "Kukkaruukku putoaa korkean talon parvekkeelta. Ruukku on aluksi levossa. Se osuu pihalaattoihin $2{,}0\\,\\text{s}$ myöhemmin. Ilmanvastusta ei oteta huomioon. Arvioi ensin päässä, mikä on ruukun nopeuden suuruusluokka laattoihin osuessa. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{1}\\,\\text{m/s}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-1}\\,\\text{m/s}$",
+          "feedback": "Tämä tarkoittaisi nopeutta $v = t/g \\approx 0{,}2\\,\\text{m/s}$. Se on hitaampaa kuin kävely. Oikea kaava on $v = g\\,t$. Luku $g$ on kertoja, ei jakaja. Nopeus kasvaa joka sekunti."
+        },
+        {
+          "text": "$10^{0}\\,\\text{m/s}$",
+          "feedback": "Tämä tarkoittaisi nopeutta $v \\approx t = 2{,}0\\,\\text{m/s}$. Silloin $g$ olisi vain noin $1\\,\\text{m/s}^2$. Putoamiskiihtyvyys on kuitenkin $9{,}81\\,\\text{m/s}^2$. Nopeus kasvaa joka sekunti lähes kymmenellä metrillä sekunnissa."
+        },
+        {
+          "text": "$10^{1}\\,\\text{m/s}$",
+          "feedback": "Oikein: $v = g\\,t \\approx 20\\,\\text{m/s}$. Tarkemmin nopeus on $19{,}6\\,\\text{m/s}$, eli noin $70\\,\\text{km/h}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{3}\\,\\text{m/s}$",
+          "feedback": "Tämä on $v = g\\,t$ yksikössä $\\text{cm/s}$: $1962\\,\\text{cm/s}$. Yksikkö vaihtui, mutta luku jäi samaksi. Nopeus $10^{3}\\,\\text{m/s}$ olisi $3600\\,\\text{km/h}$. Se on nopeampi kuin ääni."
+        }
+      ]
     }
   ],
   "level2": [

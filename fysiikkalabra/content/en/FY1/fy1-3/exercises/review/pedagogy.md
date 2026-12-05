@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 79c2e65a6cd6b546
+CONTENT-HASH: 5d821bf16c5ea413
+SCOPE: delta added-exercise from 79c2e65a6cd6b546 base 87104a4405f0
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- exercises.json L2-08 over-precise-answer feedback (about line 321) — still the long detour "treated as exact in the comparison, but the result is given rounded". Fix: cut it to "The uncertainty 0.2 s allows the time to be given to a tenth of a second."
+- exercises.json fy1-3-L1-10: the lesson's goals are measurement, uncertainty and error; this is a density estimate in a measurement chapter. Acceptable as order-of-magnitude practice (fy1-1 skill), but it is the only task of the set not about measurement results; keep it at one.
+- Feedback for $10^{0}$ and $10^{1}$ computes the consequence (1 l bottle, one bucket) but names no faulty reasoning; add e.g. "the volume of a bucket or a bottle taken for the tub".
+- $10^{4}$ feedback: "10 m³, the size of a small swimming pool" overstates it (a paddling pool); say "a large garden pool".
+- Level 1 normally gives all values; here the volume is an estimate, which is the point of type 5, but the text could say "a tub takes about 15 buckets of 10 l" as a hint in the solution only (already there); fine.
 
 ## Checked
-- Delta: L3-01 tolerance 0.3 is relative, so it accepts -1.714 ± 0.514, which is -1.2 to -2.23. Both -2 % and -1.7 % pass, as the solution says. My earlier Polish item is closed.
-- Delta: the solution now gives -2 % as the main answer. Its reason is correct: the difference of the delays, -0.06 s, has one significant figure, so the relative share cannot be more precise. It also says that -1.7 % is accepted.
-- The substitution still shows -1.714 % (0.06/3.50). The step to the rounded answer is explained, so a student can follow it.
-- The sign explanation ("the reading is too short") and the reasonableness check (0.06:3.5 ≈ 0.017) are still correct.
-- The tolerance is wide enough to accept a wrong figure near the correct one, such as -1.3 %. The task tests the sign and size of the systematic error, so this is acceptable.
-- Nothing else changed. The levels, figures and other solutions are as in the earlier PASS.
-- The hash at the start and the end was 79c2e65a6cd6b546.
+- Assumptions defensible: 100...250 l gives 100...250 kg, all 10^2; reference mantissa 1.5 outside 2.5-3.5 (R1), extremes same power (R2).
+- Conversion 1 l = 10^-3 m³ is correct and the 10^4 distractor is a genuine nameable error (15 m³ instead of 0.15 m³).
+- Solution has all seven steps, density from MAFY, symbols before numbers.
+- Distractor arithmetic checked: 1 l, 10 l, 10 m³ consequences all correct.
+- Everyday context a 17-year-old knows; situation first, question last.
+- Four short options fit 360 px.

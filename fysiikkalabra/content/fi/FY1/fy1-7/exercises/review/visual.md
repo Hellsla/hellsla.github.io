@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ebd2b2eccc7c4e3b
+CONTENT-HASH: 75cdb9ca4bf05630
+SCOPE: delta added-exercise from ebd2b2eccc7c4e3b base a8afc1694213
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] L2-10 (7-19) — the line "Vastauskenttään tulee …" still comes before the data table (carried from the earlier report); move the table above the a)/b) parts if the layout allows.
+- [Minor] fy1-7-L1-10 Oletukset — "katto on oven yläpuolella lähes puolitoista oven korkeutta" says the ceiling is 1,5 door heights above the door; mean "katto on noin puolitoista oven korkeutta lattiasta".
+- [Minor] fy1-7-L1-10 Järkevyys — "ilma painaa kymmenesosan siitä, koska ilma on tuhat kertaa vettä ohuempaa mutta huone on iso": 232 kg is about a fifth of a car, and the "koska" is muddled; say "noin viidesosan".
+- [Minor] fy1-7-L1-10, option 10^3 feedback — "Tarkista, ettei … kymmenkertaistunut" names no reasoning error; name one.
 
 ## Checked
-- Delta: the single changed sentence in L2-09 Mallivastaus b) ("Saturnus on Neptunusta suurempi mutta Saturnuksen tiheys on alle puolet Neptunuksen tiheydestä"). Opened open-exercises-L2-1280-11 (changed text in context: Sijoitus blocks, Mallivastaus a/b), -12 (task text, Vastaus, Itsearviointi) and -13 (L2-10 table and solution).
-- The new sentence reads as correct Finnish and the paragraph layout survived. It is slightly more repetitive than before ("Saturnus … Saturnuksen … Neptunus … Neptunuksen"), but it is clear and not a finding.
-- No clipping; units and tables render cleanly.
+- Captures: fy1-7-open-exercises-1280-8 (options, solution from Kysytty to Järkevyys), -9 (empty tail). Layout clean; numbers consistent (180 m^3, 232 kg, 180…270 kg).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

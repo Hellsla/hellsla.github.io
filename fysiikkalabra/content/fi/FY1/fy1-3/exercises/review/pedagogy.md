@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a36991c6e4d21630
+CONTENT-HASH: 521f6494450d00c3
+SCOPE: delta added-exercise from a36991c6e4d21630 base 87104a4405f0
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- exercises.json L2-08, fourth option's feedback — still the long "laskimen antamat keskiarvot ... pidetään vertailussa täsmällisinä" clause (carried over). Use: "Ylitarkka väite: epävarmuus $0{,}2\,\text{s}$ sallii vain kymmenesosasekunnin tarkkuuden, joten tulos on $14{,}3\,\text{s}$."
-- L3-06 (carried over) — four parts a–d are about a lesson's worth of work; mark optional or keep b and c.
-- L3-01 tolerance 0,3 (relative) accepts about -1,2 … -2,2 %, so a slightly wrong -1,5 passes. It is acceptable for the stated aim (-2 and -1,7 both pass); 0,3 is the smallest value that accepts -2.
+- solutions.md fy1-3-L1-10, Järkevyys: "satoja kiloja eli useamman aikuisen verran" repeats the 10^2 in words. Write "noin kahden aikuisen massa".
+- Feedback for 10^0 and 10^1 ("yhden litran pullollinen", "yksi vesiämpäri") is good. 10^4 names the l to m³ conversion slip. Each wrong option has a nameable error.
 
 ## Checked
-- Delta: tolerance 0,3 relative gives half-width 0,51, so -2 (distance 0,29) and -1,7 are accepted; the earlier mismatch with the solution is closed.
-- Solution now gives -2 % as the main answer, justified by the one significant figure of the delay difference -0,06 s, and says -1,7 % is also fine. The reasoning is sound and matches the lesson's rounding rule (uncertainty to one figure).
-- The Sijoitus step still shows the unrounded -1,714 %, so the student sees where the rounding comes from.
-- Sign explanation and Järkevyys (delays cancel, error a third of the start delay) are unchanged and consistent with -2 %.
-- The task text asks for sign and percent only, so both rounded answers are fair.
-- No other exercise, level count or figure changed; earlier judgements stand.
+- Level 1: one formula m = ρV and one conversion, no repeat of the worked example or of the other level-1 tasks.
+- Assumption range 100…250 l gives 100…250 kg. Reference 150 kg has mantissa 1,5 (R1 holds) and the extremes stay at 10^2 (R2 holds).
+- Distractors: bottle (10^0), bucket (10^1), l to m³ slip (10^4). Their numbers check: 150 l = 0,150 m³, and 15 m³ would be about 10^4 kg.
+- Solution steps (principle, assumptions with the bucket reference, conversion, symbols, estimate, exact calculation, sensibility) can be followed. Water density is MAFY's.
+- The Finnish reads well. The situation comes first and the question last. Options are short and fit 360 px.

@@ -53,4 +53,11 @@ ds_au = V_VOY * n_days * DAY / AU                 # 15,341 km/s · 252 460 800 s
 print(f"# model check: d(2026-02-15) = {D0_VOY + v_au_day * 2659:.2f} AU from the Sun (JPL, Feb 2026: 143,05 AU from Earth)")
 print(f"# worked example: distance travelled {ds_au:.4f} AU, d = {D0_VOY + ds_au:.3f} AU, one-way signal {(D0_VOY + ds_au) * AU * 1000 / C / 3600:.2f} h")
 a["fy1-5-L1-09"] = 1482.3 * 2.0 / 1000      # MAFY: sound in water at 20 °C 1482,3 m/s; s = v t = 1482,3 m/s · 2,0 s = 2964,6 m = 2,9646 km
+# fy1-5-L2-09 (suuruusluokkatehtävä): Helsinki–Tampere on foot, 180 km at 5 km/h; guards R1 and R2 (assertions only, nothing printed)
+import math
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+ref_t = 180 / 5 * 3600                            # 36 h = 129 600 s = 1,3·10^5 s
+lo_t, hi_t = 180 / 6 * 3600, 180 / 4 * 3600       # v = 6…4 km/h: 108 000 s … 162 000 s
+assert decade(lo_t) == decade(ref_t) == decade(hi_t) == 5 and not 2.5 <= mant(ref_t) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

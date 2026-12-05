@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 79c2e65a6cd6b546
+CONTENT-HASH: 5d821bf16c5ea413
+SCOPE: delta added-exercise from 79c2e65a6cd6b546 base 87104a4405f0
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] fy1-3-L1-10 solution — the "Model answer" line only says the estimate uses $m=\rho V$ (repeats Principle); optional.
+- [Minor] fy1-3-L1-10 feedback of $10^{4}\,\text{kg}$ — the conversion slip is named and computed; fine, but "the size of a small swimming pool" for $10\,\text{m}^3$ is generous (for science).
 
 ## Checked
-Delta: 3-18 (L3-01) answer sentence in solutions.md (tolerance change in exercises.json has no visual effect).
-- fy1-3-open-exercises-L3-1280-1.png: 3-18 task, answer field with % unit, the displayed answer "-2 %", aligned Formula and Substitution blocks. Layout intact, nothing clipped.
-- fy1-3-open-exercises-L3-1280-2.png: the new Answer block ("-2 %", "has only one significant figure ... Two figures, -1.7 %, is also accepted") and Reasonableness. Quantities are in LaTeX and the minus signs are real minus signs. The text is fluent and the order is clear. 3-19 follows with its figure, unaffected.
-- No figures changed. Other exercises were not reopened.
+- delta: opened fy1-3-open-exercises-1280-9 (task text, options, correct feedback) and -10 (whole solution); captures current for this hash.
+- Litre set as \textsf{l} (project convention) reads clearly; units upright with thin space, answer box and reasonableness block intact; options short, fit 360 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

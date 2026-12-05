@@ -125,6 +125,37 @@
       "hints": [
         "The value is found in the MAFY table under *Tiheyksiä* (densities), densities of solids."
       ]
+    },
+    {
+      "id": "fy1-7-L1-10",
+      "level": 1,
+      "text": "An ordinary school classroom has a floor area of about $60\\,\\text{m}^2$. Estimate in your head the order of magnitude of the mass of the air in the room.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{2}\\,\\text{kg}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{1}\\,\\text{kg}$",
+          "feedback": "Error: air is treated as almost weightless and its density is guessed as, say, $0.1\\,\\text{kg/m}^3$, giving $m = 18\\,\\text{kg}$. According to MAFY the density of air is $1.29\\,\\text{kg/m}^3$, so $1\\,\\text{m}^3$ of air has a mass of more than a kilogram."
+        },
+        {
+          "text": "$10^{2}\\,\\text{kg}$",
+          "feedback": "Correct: the volume is about $60\\,\\text{m}^2 \\cdot 3\\,\\text{m} = 180\\,\\text{m}^3$ and the density of air about $1\\,\\text{kg/m}^3$, so the mass is hundreds of kilograms.",
+          "correct": true
+        },
+        {
+          "text": "$10^{3}\\,\\text{kg}$",
+          "feedback": "Error: the height of the room was taken as $30\\,\\text{m}$ instead of $3\\,\\text{m}$ (ten times too large), giving $V = 1800\\,\\text{m}^3$ and $m \\approx 2.3 \\cdot 10^{3}\\,\\text{kg}$. A classroom is not ten storeys high."
+        },
+        {
+          "text": "$10^{5}\\,\\text{kg}$",
+          "feedback": "This is the mass if the room were filled with water (density $1000\\,\\text{kg/m}^3$ and volume $180\\,\\text{m}^3$ give mass $1.8\\cdot10^{5}\\,\\text{kg}$). The density of air is about a thousandth of that of water."
+        }
+      ]
     }
   ],
   "level2": [

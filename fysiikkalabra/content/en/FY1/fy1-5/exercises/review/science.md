@@ -1,16 +1,21 @@
-VERDICT: PASS
-CONTENT-HASH: 8a589c3a2cf983a0
+VERDICT: FAIL
+CONTENT-HASH: 595db4bfe547bb2f
 
 ## Blocking
+- exercises.json:279 (fy1-5-L2-09, option $10^{7}\,\text{s}$) — A: "Hours have probably been converted to seconds twice" does not give this option. Converting twice gives $36\cdot3600\cdot3600 = 4.7\cdot10^{8}\,\text{s}$, which is order $10^{9}$, not $10^{7}$. The Finnish text, fi exercises.json:279 ("kahteen kertaan"), has the same error. — Name an error that does lead to $10^{7}$, for example "seconds multiplied by 60 once more: $129\,600\cdot60 = 7.8\cdot10^{6}\,\text{s}$". The back-computed speed 1.8 cm/s can stay.
 
 ## Polish
-- lessons/FY1/fy1-5/answers.py (L3-01 comment) — "7,90 years -> 7,9 years" contradicts the three-figure answer 7.90 a. — "-> 7,90 a".
-- solutions.md:100 (fy1-5-L3-01, Reasonableness) — it ends with "fits the result $7.9\,\text{a}$" after the Answer gives 7.90 a. — Use $7.90\,\text{a}$ or "about 8 years".
+- exercises.json:299 — "$18\,\text{km/h}$, a fast cyclist": 18 km/h is an ordinary cycling pace. — Write "a cyclist's pace".
+- solutions.md:247 — "walking hundreds of kilometres": the distance is 180 km. — Write "nearly two hundred kilometres".
+- exercises.json:279 — "the pace of a snail": a garden snail moves at about 1 mm/s, so 1.8 cm/s is faster than a snail. This is a fair figure of speech, not an error.
 
 ## Checked
-- The previous blocking item is fixed: the Answer is $7.90\,\text{a}$ with three significant figures, which the data 40.0 AU, 60.0 AU and 12.0 km/s support. `answer` 7.9 (in JSON the same number as 7.90), unit "a", tolerance 0.02.
-- My own formula gives $t = 20.0 \cdot 149\,597\,870.7\,\text{km} / 12.0\,\text{km/s} / 31\,557\,600\,\text{s} = 7.9008\,\text{a}$, and answers.py gives 7.900784. The intermediate values 2.9920·10⁹ km and 2.4933·10⁸ s are right.
-- The Formula step solves $t = (s-s_0)/v$ symbolically before any number is substituted. The Reasonableness step is a real check: about 2.5 AU/a, so about 8 a.
-- The task states the constant-speed assumption and calls the result a model value. The probe is fictional, so no invented measurement is given.
-- All 22 en answers agree with answers.py within tolerance. The L3-01 answer, unit and tolerance match fi.
-- The hash was the same at the start and at the end.
+- Recomputed: $t = s/v = 180/5 = 36\,\text{h} = 129\,600\,\text{s}$, mantissa 1.3, so $10^{5}\,\text{s}$. This is the one correct option.
+- R1: the mantissa 1.3 is outside 2.5…3.5. R2: at 4…6 km/h, $t = 1.08\ldots1.62\cdot10^{5}\,\text{s}$, all $10^{5}$. answers.py asserts this and runs. The range 4…6 km/h is defensible.
+- Option $10^{3}$: 648 km/h is right. 36 h converted only to minutes gives 2160, which is $10^{3}$. The error named is consistent.
+- Option $10^{4}$: 50 km/h gives 3.6 h = $1.3\cdot10^{4}\,\text{s}$. Right.
+- Reasons: $t = sv$ has unit km²/h; km ÷ km/h gives hours, not seconds; 5 km/h ≈ 1.4 m/s. All right, and exactly one reason is correct.
+- The solution derives $t = s/v$ from $s = vt$ before substituting. It is inside FY1 scope (uniform motion).
+- The diff's m/s and km wrapped in LaTeX (L1-08, L1-09) change no physics.
+- The options and reasons are short and fit 360 px.
+- The hash was the same at the start and the end.

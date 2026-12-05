@@ -221,3 +221,15 @@ Kuvaajassa A suora nousee. Silloin paikka kasvaisi ja kävelijä menisi poispäi
 **Sijoitus:** $s = 1482{,}3\,\tfrac{\text{m}}{\text{s}} \cdot 2{,}0\,\text{s} = 2964{,}6\,\text{m} = 2{,}9646\,\text{km}$
 **Vastaus:** $3{,}0\,\text{km}$ (tarkemmin $2{,}96\,\text{km}$). Aika $2{,}0\,\text{s}$ on annettu kahdella merkitsevällä numerolla, joten vastauskin on. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Ääni kulkee vedessä noin $1{,}5\,\text{km}$ sekunnissa. Ilmassa se kulkee noin $343\,\text{m/s}$, joten vedessä ääni on yli neljä kertaa nopeampi. Kahdessa sekunnissa matka on noin $3\,\text{km}$.
+
+## fy1-5-L2-09
+**Kysytty:** kävelyyn kuluvan ajan $t$ suuruusluokka sekunteina.
+**Periaate:** Tasaisessa liikkeessä matka on vauhti kertaa aika, $s = vt$. Siksi aika on matka jaettuna vauhdilla. Kävely on tasaista eikä taukoja ole. Suuruusluokan arvioon riittää oikea kymmenen potenssi.
+**Mallivastaus:** Aika saadaan matkasta ja vauhdista. Lasku tehdään vaihe vaiheelta.
+**Oletukset.** Matka $s = 180\,\text{km}$ (annettu). Tavallinen kävelyvauhti on $v \approx 5\,\text{km/h}$ (arkikokemus: noin viisi kilometriä tunnissa, järkevä väli $4\ldots6\,\text{km/h}$).
+**Muunnos.** $1\,\text{h} = 3600\,\text{s}$, joten $36\,\text{h} = 36 \cdot 3600\,\text{s}$.
+**Kaava symbolein.** $s = vt$, josta $t = \dfrac{s}{v}$.
+**Arvio päässä.** $t \approx 180\,\text{km} : 5\,\text{km/h} = 36\,\text{h}$ ja $36 \cdot 3600\,\text{s} \approx 1 \cdot 10^{5}\,\text{s}$, siis noin $10^{5}\,\text{s}$.
+**Tarkempi lasku.** $t = \dfrac{180\,\text{km}}{5\,\text{km/h}} = 36\,\text{h}$, eli $36 \cdot 3600\,\text{s} = 129\,600\,\text{s}$, eli $1{,}3\cdot10^{5}\,\text{s}$. Kerroin 1,3 on alle 3, joten suuruusluokka on $10^{5}\,\text{s}$.
+**Vastaus:** $10^{5}\,\text{s}$
+**Järkevyys:** Muilla oletuksilla ($v = 4\ldots6\,\text{km/h}$) aika on $108\,000\ldots162\,000\,\text{s}$. Suuruusluokka on aina sama, $10^{5}\,\text{s}$. Tulos on järkevä: $36\,\text{h}$ on puolitoista vuorokautta. Se sopii pitkään kävelyyn ilman taukoja ja untakin.

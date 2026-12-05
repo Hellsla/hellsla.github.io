@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 727ccaa1d6c516da
+CONTENT-HASH: 5cbc99f7f02aa13b
+SCOPE: delta added-exercise from 727ccaa1d6c516da base 87104a4405f0
 
 ## Blocking
 
 ## Polish
+- content/fi-easy/FY1/fy1-3/exercises/solutions.md:303 (fy1-3-L1-10) — the task uses $m = \rho V$, which the course teaches only in the chapter *Tiheys*; at level 1 "litra vettä on noin kilo" (yläkoulu) suffices, and the solution already says so in Järkevyys. Consider leading with that instead of the formula (C, no wrong picture).
+- solutions.md:303 — a full bathtub often holds $200\ldots300\,\textsf{l}$; the upper end $250\,\textsf{l}$ is defensible, and even $300\,\textsf{l}$ gives $299\,\text{kg}$ (still $10^{2}$), so the answer is robust; optional: widen the range to $100\ldots300\,\textsf{l}$.
 
 ## Checked
-- I recomputed L3-01 with my own model: reading = true − 0,18 s + 0,12 s. The error is −0,06 s, the true time is 3,50 s and the relative error is −1,714 %. This agrees with answers.py line 39 and with exercises.json.
-- L3-01 tolerance 0.3 (relative, templates/virhe.js): it accepts −2 % (|−2 + 1,714| = 0,29 ≤ 0,51), −1,7 % and −1,74 % (the error divided by the reading). It rejects the wrong sign (+2 %) and −5,2 % (only the start delay, divided by the reading). This settles my earlier blocking item: −2 % is now accepted.
-- L3-01 Vastaus line: "viiveiden erotuksessa −0,06 s on vain yksi merkitsevä numero" is correct. 0,18 s and 0,12 s are given to hundredths, so their difference has one significant figure. This datum limits the answer, so −2 % is justified and −1,7 % is acceptable. The sign explanation ("lukema on liian lyhyt") is correct.
-- L2-08 (exercises.json:313, solutions.md:224): the text now says "vähintään viisinkertainen". The ranges compared with the difference of the means are 0,4/0,06 ≈ 6,7 and 0,3/0,06 = 5,0, so the claim is true. This settles my other earlier blocking item.
-- L2-08 still says that the data does not show a difference, and not that the times are the same, as the guardrails require.
-- The hash was 727ccaa1d6c516da at the start and at the end.
+- Recomputed in one script: $m = 998{,}2\,\text{kg/m}^3\cdot0{,}150\,\text{m}^3 = 149{,}7\,\text{kg}$, mantissa 1,5 → $10^{2}\,\text{kg}$ (R1 holds).
+- R2: $100\ldots250\,\textsf{l}$ gives $100\ldots250\,\text{kg}$, all $10^{2}$.
+- Exactly one correct option, matching `answer`.
+- Distractors: $10^{0}$ = one litre, $10^{1}$ = one 10-litre bucket (15 buckets fill the tub: right), $10^{4}$ = litre-to-m³ slip ($150\,\textsf{l}$ read as $15\,\text{m}^3$ → $1{,}5\cdot10^{4}\,\text{kg}$: right); "$10\,\text{m}^3$ ≈ pieni uima-allas" fair.
+- MAFY water density at $20\,{}^\circ\text{C}$ $998{,}2\,\text{kg/m}^3$ right; $1\,\textsf{l} = 10^{-3}\,\text{m}^3$ right.
+- Solution complete: model, assumptions, conversion, symbolic formula, rough and exact calculation, rounding rule, range check; "usean aikuisen verran" fits $150\,\text{kg}$.
+- Hash the same at start and end.

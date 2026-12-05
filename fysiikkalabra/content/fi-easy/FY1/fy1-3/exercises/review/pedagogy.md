@@ -1,16 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 727ccaa1d6c516da
+CONTENT-HASH: 5cbc99f7f02aa13b
+SCOPE: delta added-exercise from 727ccaa1d6c516da base 87104a4405f0
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- exercises.json (L2-08, option 4 feedback) — "$14{,}30\,\text{s}$ ja $14{,}36\,\text{s}$ pidetään vertailussa täsmällisinä" is still muddled (carried over from the earlier round). Shorten it to: "Laskimen antamat $14{,}30\,\text{s}$ ja $14{,}36\,\text{s}$ ovat liian tarkkoja. Tulos ilmoitetaan pyöristettynä."
+- exercises.json fy1-3-L1-10 text — "lähin kymmenen potenssi" should use the glossary term: "lähin kymmenpotenssi".
+- Same exercise, wrong options 10^0 and 10^1: feedback computes the consequence (1 l, 10 l) but names only the object, not the reasoning slip (the student took a bottle or a bucket as the bathtub's volume). Fix: "Arvioit ammeen tilavuudeksi pullon verran" and similar.
+- The task gives no volume. The student has to bring in the tub's size from everyday knowledge, which is fine for estimation. The text could say "Amme on tavallinen kylpyamme." so that a pool-sized tub does not come to mind.
+- The chapter is about measurement uncertainty. The task shows range thinking (100…250 l gives the same power of ten) only in the solution's Järkevyys. That is enough, but the question could ask "Muuttuuko suuruusluokka, jos amme on 100 l tai 250 l?" in a later task.
 
 ## Checked
-- Delta judged in context: L3-01 tolerance 0,3 on -1,714 accepts -1,2…-2,2, so -2 and -1,7 are both accepted. The solution's claim "-2 % kelpaa" and "-1,7 % kelpaa myös" now matches the check. My earlier polish is resolved.
-- The new rationale is sound. The difference -0,06 s has one significant figure, so one figure in the percentage is justified. It also fits the lesson rule that the result is rounded to the precision of the uncertainty.
-- The solution keeps its structure (Annettu to Järkevyys). The sanity check (0,06 s : 3,5 s ≈ 0,017) agrees with -1,714 %.
-- The tolerance is not so wide that it accepts the typical wrong answers. The sign error (+1,7) and the 3,44 s base (-1,744) are not the target of this tolerance and are not a concern.
-- Finnish and case after number+unit are correct in the changed lines.
-- Counts, levels and everything else are unchanged from my earlier pass. The hash is the same at the start and at the end.
+- Level 1: one formula m = ρV with a volume to estimate; the density idea matches L1-09 and does not repeat the worked example.
+- Reference 150 l gives a mantissa of 1,5, outside 2,5…3,5 (R1). The extremes 100…250 l give 10^2 kg (R2).
+- Wrong-option arithmetic checks: 1 l ≈ 1 kg, 150 l is about 15 buckets, 150 l is not 15 m³ (10^4 kg would need 10 m³).
+- The assumptions are defensible: a full bathtub holds about 100…250 l; the density 998,2 kg/m³ matches MAFY at 20 °C.
+- The solution has the seven steps, with the symbolic form, the unit conversion l → m³, the estimate and a reasonableness check.
+- Set (24 exercises, 10 at level 1) keeps its kind mix; the new task is the only estimation task, so it adds variety.
+- Options are short and fit 360 px; no figure.

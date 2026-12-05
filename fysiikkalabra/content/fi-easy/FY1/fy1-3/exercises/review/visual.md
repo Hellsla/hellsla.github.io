@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 727ccaa1d6c516da
+CONTENT-HASH: 5cbc99f7f02aa13b
+SCOPE: delta added-exercise from 727ccaa1d6c516da base 87104a4405f0
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] exercise cards (shared component) — the expand icon at the top right can still touch the last word of a long first line (carried); give the task text a right margin for the icon in the shared card CSS.
+- [Minor] solutions.md fy1-3-L1-10 Mallivastaus — only restates Periaate ($m = \rho V$); drop it or add content.
 
 ## Checked
-- delta round 4: exercises.json (3-18 tolerance, not visible on the page) and solutions.md (3-18 Vastaus).
-- fy1-3-open-exercises-L3-1280-1.png and -2.png (fi-easy review/shots, current for this hash): 3-18 Vastaus box now "-2 %", the new Vastaus sentence ("yksi merkitsevä numero ... Kaksi numeroa, -1,7 %, kelpaa myös"), Järkevyys block, and the start of 3-19 for layout. Units upright with thin space, decimal comma, "-" as a proper minus, no clipping or overflow.
-- The shown Sijoitus chain keeps -1,714 % and the answer -2 % reads consistently with the justification.
+- fy1-3-open-exercises-1280-10 (opened solution of the new task, all blocks). Litre as upright sans $\textsf{l}$, units with thin space, no clipping; options are short. Wrong options each name one error (litres vs cubic metres, bucket, bottle). 390 px stage captures not opened.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

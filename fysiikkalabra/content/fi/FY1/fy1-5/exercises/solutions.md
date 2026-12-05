@@ -221,3 +221,15 @@ Kuvaajassa A suora nousee, eli paikka kasvaisi ja kävelijä menisi poispäin. K
 **Sijoitus:** $s = 1482{,}3\,\tfrac{\text{m}}{\text{s}} \cdot 2{,}0\,\text{s} = 2964{,}6\,\text{m} = 2{,}9646\,\text{km}$
 **Vastaus:** $3{,}0\,\text{km}$ (tarkemmin $2{,}96\,\text{km}$), kaksi merkitsevää numeroa kuten ajassa $2{,}0\,\text{s}$. Taulukon arvosta riippuen vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Ääni kulkee vedessä noin $1{,}5\,\text{km}$ sekunnissa eli ilmaa (noin $343\,\text{m/s}$) yli neljä kertaa nopeammin, joten kahdessa sekunnissa matka on noin $3\,\text{km}$.
+
+## fy1-5-L2-09
+**Kysytty:** kävelyyn kuluvan ajan $t$ suuruusluokka sekunteina.
+**Periaate:** Tasaisessa liikkeessä matka on nopeus kertaa aika, $s = vt$, joten aika on matka jaettuna nopeudella. Kävely oletetaan tasaiseksi ja taukoja ei ole. Suuruusluokan arvioimiseen riittää oikea kymmenpotenssi.
+**Mallivastaus:** Aika saadaan matkasta ja vauhdista; lasku tehdään kohta kohdalta.
+**Oletukset.** Matka $s = 180\,\text{km}$ (annettu). Arkikävelyn vauhti $v \approx 5\,\text{km/h}$ (arkikokemus: kävelet noin viisi kilometriä tunnissa, järkevä väli $4\ldots6\,\text{km/h}$).
+**Muunnos.** $1\,\text{h} = 3600\,\text{s}$, joten $36\,\text{h} = 36 \cdot 3600\,\text{s}$.
+**Kaava symbolein.** $s = vt$, josta $t = \dfrac{s}{v}$.
+**Arvio päässä.** $t \approx 180\,\text{km} : 5\,\text{km/h} = 36\,\text{h}$ ja $36 \cdot 3600\,\text{s} \approx 1 \cdot 10^{5}\,\text{s}$, siis noin $10^{5}\,\text{s}$.
+**Tarkempi lasku.** $t = \dfrac{180\,\text{km}}{5\,\text{km/h}} = 36\,\text{h}$, eli $36 \cdot 3600\,\text{s} = 129\,600\,\text{s}$, eli $1{,}3\cdot10^{5}\,\text{s}$. Kerroin 1,3 on alle 3, joten suuruusluokka on $10^{5}\,\text{s}$.
+**Vastaus:** $10^{5}\,\text{s}$
+**Järkevyys:** Eri oletuksilla ($v = 4\ldots6\,\text{km/h}$) aika on $108\,000\ldots162\,000\,\text{s}$ eli aina sama suuruusluokka $10^{5}\,\text{s}$. Luku on järkevä: $36\,\text{h}$ on runsaat puolitoista vuorokautta, mikä sopii satojen kilometrien kävelyyn ilman taukoja ja unta.
