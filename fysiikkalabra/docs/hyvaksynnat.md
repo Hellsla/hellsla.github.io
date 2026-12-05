@@ -979,3 +979,14 @@ Koordinaattori esitti kysymykset valintoina. Opettajan vastaukset sanatarkasti: 
 
 Opettajan vastaukset sanatarkasti: "Hyväksyn kaikki suositukset (Suositus)" (kahdesti); "Kyllä, kokeilen; metarivi kyllä (Suositus)"; "Ei lisätä rivejä (Suositus)".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 259–262, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 12.xx (Suomen aikaa), koordinaattorin chat (#1095, kuudes katselmointikierros)
+
+Koordinaattori kertoi, että #1095:n CI:n layout-tarkistus kaatuu fy9-kokeellisuus-sivulla 360 px:llä (CI:n fonteilla) kahteen lyhyeen kaavaketjuun kolmella kielellä: painoketju G = mg = 20 kg · 9,81 m/s² = 196 N (7 px liian leveä) ja ratkaisun s9 prosenttiketju 0,50 Ω / 1,8 Ω · 100 % = 27,8 % ≈ 28 % (18 px liian leveä). Korjaus muuttaa sivun ulkoasua ja vaatii visuaalisen katselmoinnin uudelleen. Valinnat olivat A (kuudes visuaalinen delta, ketjut riveihin), B (jaettu korjaus `mathlayout.py`:ssä) ja C (B ensin). Opettajan vastaus sanatarkasti: "A: kuudes visuaalinen delta, jaetaan ketjut riveihin (Suositus)".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 263 | #1095 | fy9-kokeellisuus, kuudes katselmointikierros | Yksi kuudes katselmointikierros, vain visuaalinen delta: kahden ketjun (painoketju ja s9-prosenttiketju) uusi rivijako, 360 px:n kuvat CI:n fonteilla (`scripts/ci_env.py run ...`) fi:ssä, en:ssä ja fi-easy:ssä. Ketjut jaetaan riveihin lähteessä; tiede- ja pedagogiikkakatselmointien PASS pysyy voimassa, jos kaavojen sisältö ei muutu. Seitsemättä kierrosta ei ole sallittu. |
+
+Opettajan vastaus sanatarkasti: "A: kuudes visuaalinen delta, jaetaan ketjut riveihin (Suositus)".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 263, docs/hyvaksynnat.md`.
