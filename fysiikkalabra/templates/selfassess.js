@@ -9,7 +9,7 @@
    3. The exam's total (.exam-total): per section the points of its best `data-choose` tasks (self-assessed rubric
       points, or the page's multiple-choice points once checked), so the total never exceeds the exam's maximum.
    Selections are kept in this browser only (localStorage, as inquiry.js keeps predictions); nothing is sent. The page
-   works without storage and without this script: the criteria and choices are plain radio buttons. */
+   works without storage and without this script: the criteria and choices are plain radio buttons (a rasti criterion a checkbox). */
 (() => {
   const L10N = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent); } catch (e) { return {}; } })();
   const msg = (k, v) => { const s = (L10N.js || {})[k]; return typeof s === 'string' ? s.replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m)) : k; };
@@ -21,31 +21,37 @@
     const input = g.querySelector(`input[value="${saved[i]}"]`); if (input) input.checked = true;
   });
 
-  // 1. rubric: points per criterion, the self-assessed total, links for a weak competency
+  // 1. rubric: points per criterion, the self-assessed total, links for a weak competency. A rasti rubric (data-rasti, work queue
+  // 50.1, B 247) has one checkbox per criterion: all or nothing, value = its points; an unticked item is 0 points, there is no "not assessed" state.
   document.querySelectorAll('.rubric').forEach((rubric) => {
-    const crits = [...rubric.querySelectorAll('fieldset.crit')], total = rubric.querySelector('.rubric-total'), more = rubric.querySelector('.rubric-more');
+    const rasti = rubric.dataset.rasti === '1';
+    const crits = [...rubric.querySelectorAll(rasti ? 'label.crit' : 'fieldset.crit')], total = rubric.querySelector('.rubric-total'), more = rubric.querySelector('.rubric-more');
     const max = Number(rubric.dataset.max);
     const update = (save) => {
-      let got = 0, left = 0; const state = {}, weak = new Set();
+      let got = 0, left = 0, ticked = 0; const state = {}, weak = new Set();
       crits.forEach((c, i) => {
         const sel = c.querySelector('input:checked');
-        if (!sel) { left += 1; return; }
-        const v = Number(sel.value); got += v; state[i] = v;
+        if (!sel && !rasti) { left += 1; return; }
+        const v = sel ? Number(sel.value) : 0; got += v; state[i] = v; if (sel) ticked += 1;
         if (2 * v <= Number(c.dataset.max)) weak.add(c.dataset.tag);
       });
+      if (rasti) left = ticked ? 0 : crits.length;   // before the first tick nothing is assessed: no 0 / 15 and no weak competency
       if (save) {
         store.set(rubric.dataset.id, state);
-        // the student's own points, for the FY9 coach's evidence log (valmentaja.js, work queue 11b PR 3): complete when every criterion has its points
-        rubric.dispatchEvent(new CustomEvent('fl:rubric', { bubbles: true, detail: { id: rubric.dataset.id, kind: 'rubric', got, max, crit: crits.map((c, i) => (i in state ? state[i] : null)), complete: left === 0 } }));
+        // the student's own points, for the FY9 coach's evidence log (valmentaja.js, work queue 11b PR 3): complete when every criterion has its points (rasti: at least one tick)
+        rubric.dispatchEvent(new CustomEvent('fl:rubric', { bubbles: true, detail: { id: rubric.dataset.id, kind: 'rubric', got, max, crit: crits.map((c, i) => (i in state ? state[i] : null)), complete: rasti ? ticked > 0 : left === 0 } }));
       }
       // nothing assessed yet: no points are shown (a 0 / 15 would look like a score); a 0 the student chose is an assessed item and counts as one (33.4)
       total.textContent = left === crits.length ? msg('rubric_start', { max }) : left ? msg('rubric_partial', { got, max, left }) : msg('rubric_total', { got, max });
       if (!more) return;
       let any = false;
-      more.querySelectorAll('li[data-tag]').forEach((li) => { li.hidden = !weak.has(li.dataset.tag); any = any || !li.hidden; });
+      more.querySelectorAll('li[data-tag]').forEach((li) => { li.hidden = !(weak.has(li.dataset.tag) && !(rasti && !ticked)); any = any || !li.hidden; });
       more.hidden = !any;
     };
-    restore(crits, store.get(rubric.dataset.id));
+    if (rasti) {   // a saved partial value (an old 1 of 2) is not a tick: the box stays empty
+      const saved = store.get(rubric.dataset.id);
+      crits.forEach((c, i) => { const box = c.querySelector('input'); if (saved[i] != null && Number(saved[i]) === Number(box.value)) box.checked = true; });
+    } else restore(crits, store.get(rubric.dataset.id));
     rubric.addEventListener('change', () => update(true));
     update(false);
   });
