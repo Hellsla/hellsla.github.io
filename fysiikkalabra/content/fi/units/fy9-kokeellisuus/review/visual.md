@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7ab2622e60aa4fde
+CONTENT-HASH: 38db3857c9242602
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] drawings list, voimakuvio, "Yleinen puute" — "tukivoima yhtä pitkä kuin paino aina" reads awkwardly — "tukivoima aina yhtä pitkä kuin paino".
-- [Minor] drawings list and Yleisiä virheitä — quotation marks are straight/same-sided (") — use Finnish ” on both sides consistently.
-- [Minor] reliability table at 390 px — first column is narrow (hyphenation "ym-päristöön", "(satun-nainen)") — optional wider first column.
+- [Minor] s9 a solution, percentage chain at 360 px — the first row (R_A/R_s · 100 %) stands alone and the "=" rows are indented far right; fits, no clipping, only slightly unbalanced. Optional: leave as is.
 
 ## Checked
-- contact-2, contact-3, contact-6; selita-390-7 (reliability table, start of drawings), selita-390-8 (drawings list), selita-390-9 (example and figure), selita-1280-6 and -7 (list, example figure with side placement).
-- Drawings list: each block (bold name, three bullets) reads clearly at 390 and 1280; no clipping or overflow. Reliability table is readable at both widths and the figure of the student's drawing vs the correct force diagram is legible (force red, velocity blue, labels LaTeX, overlines).
-- Not re-opened: other figures unchanged since round 3 (hero, kartta, virhe), judged only through the contact sheets.
+- Round 5 delta only, rendered myself at 360 px from preview/fy9-kokeellisuus.html (no existing 360 px captures): crate weight chain G = mg = 20 kg · 9,81 m/s² = 196 N (328 px wide, one line, fits, no overflow); s9 solution percentage chain (mj-narrow form: rows for R_A/R_s · 100 %, = 0,50 Ω/1,8 Ω · 100 %, = 27,8 %, ≈ 28 %; fits in 328 px, nothing clipped). Document scrollWidth 360, no horizontal overflow.
+- Commit e5c7bf1764 changes in the unit only these two chains (plus carry.tsv); nothing else in the page changed. Rest not re-reviewed (passed round 4).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
