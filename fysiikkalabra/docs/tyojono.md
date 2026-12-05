@@ -338,6 +338,3 @@ kolme voimaa"), ei arvio. Päätökset ja tekstit hyväksyttävä B:llä ennen P
 50.4–50.10 FY2…FY8 samoin, kurssi kerrallaan, eri kurssit saavat kulkea rinnakkain; jokaisen kurssin Sovella- ja koe-katselmoinnit vanhenevat (hyväksytty).
 50.11 Siivous: `rasti`-lippu, vanha painikehaara ja `rubric_partial` pois.
 50.12 FY9-yksiköt (vain opettajan erillisellä sanalla).
-
-## 56. Opettajan esitykset Esitykset-sivulle (opettaja 2026-12-05 tekijäsessiossa)
-**Varattu: claude/youthful-lamport-xqeo6b** Opettajan neljä slides.com-esitystä (Kielitietoinen fysiikan opetus, FLARE, Kiviruukin lukion painotus, Reflective Education in the AI Era) sivulle ruukkilab.fi/esitykset niin, että ne toimivat suoraan HTML-sivuina; samalla esitysten ja niiden ulkoasun parannus (opettaja: "paranna samalla esityksiä ja niiden visuaalisuutta"). Vain `assets/shared/esitykset/`; kuvat opettajalle ennen yhdistämistä.
