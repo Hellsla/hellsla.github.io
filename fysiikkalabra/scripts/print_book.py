@@ -22,6 +22,7 @@ from reportlab.pdfgen import canvas
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from _browser import launch  # noqa: E402
 import booklet_parts as bp  # noqa: E402
+import booklet_whiten as bw  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -47,6 +48,8 @@ TEXT = {
 BOOK_CSS = """
 @page{size:A5;margin:10mm 11mm 12mm 11mm}
 html,body{background:#fff!important}
+/* the pages of a booklet are white (teacher 2026-12-04): the site's cream behind a drawing (article svg, fig-hero) is white here */
+main svg,svg.fig-hero{background:#fff!important}
 main{font-size:9.3pt!important;line-height:1.34!important}main *{font-size:inherit}
 main h1{font-size:15pt!important;line-height:1.2!important}main h2{font-size:12pt!important;margin:.9em 0 .35em!important}main h3{font-size:10.5pt!important;margin:.8em 0 .3em!important}
 /* compact (teacher 2026-11-07, "50 A4 arkkia on aika paljon"): the same content in less paper; smaller type and margins,
@@ -116,6 +119,15 @@ def page_url(lang, name):
     return BASE_URL + ("" if lang == "fi" else lang + "/") + name
 
 
+def _whiten_url(url):
+    """Called from the page: a file:// picture with its cream paper white as a JPEG data URL, or None (not a cream drawing)."""
+    from urllib.parse import urlparse, unquote
+    u = urlparse(url)
+    if u.scheme != "file":
+        return None
+    return bw.whiten_file(pathlib.Path(unquote(u.path)))
+
+
 def render_chapter(page, f, url, label):
     page.goto(f.as_uri(), wait_until="networkidle")
     page.evaluate("() => window.dispatchEvent(new Event('beforeprint'))")
@@ -145,6 +157,8 @@ def render_chapter(page, f, url, label):
       for (const img of document.querySelectorAll('main img')) {
         if (/\\.svg($|[?#])/i.test(img.currentSrc || img.src)) continue;
         img.loading = 'eager';   // a lazy photo below the fold has not loaded yet
+        const white = await window.bookWhiten(img.currentSrc || img.src);   // a drawing on the site's cream paper: white paper in the book (booklet_whiten.py)
+        if (white) { img.removeAttribute('srcset'); img.src = white; await img.decode().catch(() => {}); continue; }
         if (!img.complete || !img.naturalWidth) await img.decode().catch(() => {});
         const scale = Math.min(1, 900 / img.naturalWidth);
         if (!img.naturalWidth) continue;
@@ -158,6 +172,8 @@ def render_chapter(page, f, url, label):
       for (const el of document.querySelectorAll('main svg image')) {
         const src = el.getAttribute('href') || el.getAttributeNS('http://www.w3.org/1999/xlink', 'href') || '';
         if (!src || /\\.svg($|[?#])/i.test(src) || src.startsWith('data:image/svg')) continue;
+        const white = await window.bookWhiten(new URL(src, document.baseURI).href);
+        if (white) { el.removeAttribute('xlink:href'); el.setAttribute('href', white); continue; }
         const im = new Image(); im.src = new URL(src, document.baseURI).href;
         if (!await im.decode().then(() => true, () => false) || !im.naturalWidth) continue;
         const scale = Math.min(1, 900 / im.naturalWidth);
@@ -166,6 +182,11 @@ def render_chapter(page, f, url, label):
         const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height);
         el.removeAttribute('xlink:href'); el.setAttribute('href', c.toDataURL('image/jpeg', 0.82));
       } }""")
+    # a figure's own cream paper (figlib PAPER, the rectangle that fills an opening illustration) is white too
+    page.evaluate("""() => { for (const svg of document.querySelectorAll('main svg')) {
+      const vb = (svg.getAttribute('viewBox') || '').split(/[\\s,]+/).map(Number);
+      for (const r of svg.querySelectorAll(':scope > rect, :scope > g > rect'))
+        if (/^#f6f1e6$/i.test(r.getAttribute('fill') || '') && vb.length === 4 && +r.getAttribute('width') >= 0.9 * vb[2]) r.setAttribute('fill', '#fff'); } }""")
     page.evaluate("(b) => { const h = document.querySelector('main h1'); "
                   "const q = h.closest('.intro-head')?.querySelector('blockquote') || h; q.insertAdjacentHTML('afterend', b); }", box)
     return title, page.pdf(format="A5", print_background=True, prefer_css_page_size=True)
@@ -174,7 +195,8 @@ def render_chapter(page, f, url, label):
 FONTS = SITE / "vendor/fonts"
 BRAND = SITE / "brand"
 SITE_HOME = "https://ruukkilab.fi/"
-# the covers in the site's colours, kept light for a school printer (teacher 2026-11-07): white paper (teacher 2026-12-04: no cream, the printer's unprinted edge must not show) with the
+# the covers in the site's colours (teacher 2026-11-07): the site's background colour #f7f3ec, `--bg` (teacher 2026-12-04, B 236 "Haluan värilliset kannet"; it replaces
+# B 216's white cover) with the
 # Ruukkilabra wordmark (its subtitle is part of the logo), the course in forest green over a thin green and copper
 # rule, the school's logo in black; the back cover has the site's address with a QR code. Covers have no margins.
 FRONT_CSS = """
@@ -182,7 +204,7 @@ FRONT_CSS = """
 @font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;src:url(%(jakarta)s) format("woff2")}
 @page{size:A5;margin:16mm 15mm}@page cover{margin:0}
 html,body{margin:0}body{font-family:"Plus Jakarta Sans",Arial,sans-serif;color:#14171e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.cover{page:cover;box-sizing:border-box;width:148mm;height:209.5mm;display:flex;flex-direction:column;background:#fff;
+.cover{page:cover;box-sizing:border-box;width:148mm;height:209.5mm;display:flex;flex-direction:column;background:#f7f3ec;
   padding:22mm 16mm 16mm;overflow:hidden}
 .logo{display:block;width:92mm;height:auto}
 .rule{height:1.6mm;margin:30mm 0 9mm;background:linear-gradient(to right,#1a4b2e 0 72%%,#d76a10 72%% 100%%);width:40mm}
@@ -301,6 +323,7 @@ def main():
     with sync_playwright() as pw:
         b = launch(pw, args=["--allow-file-access-from-files"])   # site images on a canvas (photos as JPEG, render_chapter)
         page = b.new_page()
+        page.expose_function("bookWhiten", _whiten_url)
         rendered = []
         for cid, f in chs:
             title, pdf = render_chapter(page, f, page_url(a.lang, f.name), label)
