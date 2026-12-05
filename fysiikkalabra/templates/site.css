@@ -232,7 +232,7 @@ main.home+footer.bottom{margin-top:1.4rem}   /* 1.75rem left the Finnish page 2 
 .mod-name .mod-code{margin-right:.35rem}
 .mod-q{font-size:var(--fs-small);line-height:1.4;color:var(--ink-2)}
 .mod-go{flex:none;width:1.25rem;font:700 1.125rem/1 var(--sans);color:var(--accent-deep);text-align:right;opacity:0}
-.mod-row:hover,.mod-row:focus-visible{background:var(--bg-tint)}
+.mod-row:hover,.mod-row:focus-visible{background:color-mix(in srgb,var(--bg-tint) 50%,transparent)}   /* half-transparent (teacher 2026-12-05): the page's background shape shows through the tint */
 .mod-row:hover .mod-go,.mod-row:focus-visible .mod-go{opacity:1}
 .mod-row:hover .mod-title{color:var(--accent-deep)}
 .mod-row:focus-visible{outline-offset:0}

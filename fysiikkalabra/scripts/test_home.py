@@ -426,7 +426,7 @@ with sync_playwright() as pw:
                     if pg.query_selector('.up-list .mod-row'):
                         pg.hover('.up-list .mod-row'); pg.wait_for_timeout(50)
                         dim = pg.evaluate("getComputedStyle(document.querySelector('.up-list .mod-row')).backgroundColor")
-                    expect(f"{lang}: hover tints a row and shows its arrow; a Tulossa row stays untinted", hov[0] != "rgba(0, 0, 0, 0)" and hov[1] == "1" and dim == "rgba(0, 0, 0, 0)", (hov, dim))
+                    expect(f"{lang}: hover tints a row half-transparently (teacher 2026-12-05) and shows its arrow; a Tulossa row stays untinted", re.search(r"[/,] 0\.5\)$", hov[0]) and hov[1] == "1" and dim == "rgba(0, 0, 0, 0)", (hov, dim))
                 if name == "index.html" and w >= 768 and pg.query_selector('.local-list'):   # teacher 2026-11-04: the school's list level with the national modules, its logo clear of the lead
                     lv = pg.evaluate("""(() => { const r = s => document.querySelector(s).getBoundingClientRect(), rg = document.createRange();
                         rg.selectNodeContents(document.querySelector('.home-intro .lead')); const t = rg.getBoundingClientRect(), l = r('.intro-school');
