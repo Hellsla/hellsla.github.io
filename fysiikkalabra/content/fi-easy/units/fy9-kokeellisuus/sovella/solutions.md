@@ -631,7 +631,8 @@ R_\text{s} &= 2{,}3\,\Omega - 0{,}50\,\Omega \\
 \end{aligned}
 $$ $$
 \begin{aligned}
-\dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\% &= \dfrac{0{,}50\,\Omega}{1{,}8\,\Omega} \cdot 100\,\% \\
+\dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\% \\
+&= \dfrac{0{,}50\,\Omega}{1{,}8\,\Omega} \cdot 100\,\% \\
 &= 27{,}8\,\% \\
 &\approx 28\,\%
 \end{aligned}
