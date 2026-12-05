@@ -348,4 +348,4 @@ Jaettu, yksin (`templates/site.css`, `templates/lesson.js`, uusi selaintesti `sc
 Nykyinen tyyppi 5 (`choices`, tasolla 2 `reasons`), ei uutta koodia, ei ydintehtäviä (B 254), ei näkyvää tunnistetta (B 259). R1/R2 vartioidaan `answers.py`:n `assert`eina. PR-jako suunnitelman osassa 8: ei jaettuja tiedostoja, kaikki PR:t ovat sisältöä.
 57.1 **Varattu: claude/suuruusluokka-fy1-pilotti** FY1-pilotti: kuusi tehtävää (fy1-1, 2, 3, 5, 6, 7), `exercises.json`, `solutions.md`, `answers.py`, `docs/exercise-types.md` tyypin 5 viite; fi, en, fi-easy; `/exercises`-katselmoinnit; luonnos-PR. Pysähtyy opettajan hyväksyntään (FY1-pilotin sivut kolmella kielellä 360 px; B-rivi mainiin).
 57.2 FY2 (kuusi tehtävää), vasta kun 57.1 on yhdistetty ja opettaja on hyväksynyt pilotin sivut.
-57.3–52.7 FY3, FY4, FY5, FY6, FY7–FY8: yksi PR per kurssi, eri kurssit rinnakkain.
+57.3–57.7 FY3, FY4, FY5, FY6, FY7–FY8: yksi PR per kurssi, eri kurssit rinnakkain.
