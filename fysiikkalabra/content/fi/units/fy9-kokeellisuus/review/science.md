@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 3b228bb03c7f5970
+CONTENT-HASH: 7ab2622e60aa4fde
 
-Round 2 delta review of the changed hints in `sovella/tasks.json` (git diff HEAD~1): s1 b hint 2, s2 c hint 3, s4 c hint 1, s6 c hint 2, s6 d hint 3, s7 b hint 3, s7 c hint 3, s8 c hint 3. Nothing else changed.
+Round 4 delta review of `git diff bc14b869a2..HEAD` in fi, en and fi-easy (unit.md, inquiry.json, sovella/tasks.json, sovella/solutions.md), checked against the task texts the packet quotes.
 
 ## Blocking
-None.
+- None. The round 3 item is fixed. In s9 a, the series criterion is back to 1 p. A new 1 p criterion asks for "volttimittari muuttuvan vastuksen rinnalla, ei sarjaan, ja ampeerimittari pariston puolella volttimittarin liitoskohtaa". It matches the task text, the a model answer and the c principle ($U = E - (R_\text{s}+R_\text{A})I$). A voltmeter drawn in series or across the battery can no longer score 3/3. Part a still totals 3 p, and en and fi-easy have the same change.
 
 ## Polish
-None.
+- None.
 
 ## Checked
-- s1 b hint 2: the tilting limit is now named as the static-friction limit $\mu_0 N$ and the student is asked which forces balance along the board, so the hint no longer gives $\tan\alpha_0$ outright; agrees with the rubric and solution ($\mu_0 = \tan\alpha_0$, pulling $N = mg$).
-- s2 c hint 3: $2{,}0\,\text{kJ/(kg}\cdot\text{K)} = 2000\,\text{J/(kg}\cdot\text{K)}$ in LaTeX; $t = 160\,\text{s}$ still left to compute.
-- s4 c hint 1: wording only, same physics.
-- s6 c hint 2: $N = mg$ moved to hint 3 only; inequality $F_{\mu 0} \le \mu_0 N$ unchanged, no duplication.
-- s6 d hint 3: $1{,}05^2 = 1{,}1025$, $10{,}25\,\%$; the hint asks the slope's direction ($s = kv^2$, $k$ decreases, $a = 1/(2k)$ increases) and leaves linking the percentage to $a$ and its sign to the student. Answer $10\,\%$ consistent.
-- s7 b hint 3: slope of fitted line or per-point ratios, error as half the range of ratios: consistent with hint 2, rubric and $\mu = 0{,}215$.
-- s7 c hint 3: grammar fix only.
-- s8 c hint 3: round-1 polish adopted (offset subtracted, matching part d).
-- No hint states a final answer; decimal commas.
+- **s9 d model answer:** the voltmeter reading is now said to drop by $R_\text{A} I$, "sama, kun virta on sama". That is correct: the reading is $E - (R_\text{s}+R_\text{A})I$, against the terminal voltage $E - R_\text{s}I$. Because the error depends on the current, it changes the slope and not the intercept, which matches the c and d numbers. Recomputed: $E = 4{,}52\,\text{V}$, $U(0{,}50\,\text{A}) = 3{,}62\,\text{V}$ with the voltmeter across the battery, error $27{,}8\,\% \approx 28\,\%$.
+- **Inquiry `virhe-ja-muutos`, ammeter distractor:** the feedback now states its condition (the voltmeter also measures across the ammeter). This is no longer a claim that is true only under an unstated condition (B). The distractor is still wrong for the right reason: the line still passes through the origin. The only correct option is still the voltmeter's zero offset. en and fi-easy are the same.
+- **s10 c wording:** the percentage is now clearly that of the change in $\sin\alpha_1$. Recomputed: $\cos\alpha\,\Delta\alpha/\sin\alpha$ gives $2{,}40\,\%$ at $20^\circ$ and $0{,}318\,\%$ at $70^\circ$. The finite difference gives $2{,}39\,\%$ and $0{,}314\,\%$, which agree to the precision asked. The hints and the answer are unchanged and consistent.
+- **Reliability table (worked example):** the columns are merged and the content is unchanged. The table still gives systematic heat loss (12 %, $2{,}2\,\text{kJ}$ of $18{,}0\,\text{kJ}$), thermometer resolution (random, about 1,1 %) and hand timing (random, about 0,07 %). The kinds and directions are unchanged and correct.
+- **Drawings list:** this is a table turned into a list. The physics is word for word the same in all three languages: voltmeter in parallel, ammeter in series, field lines that do not cross, angles from the normal, absorption up and emission down. "Liikevoima" stays only as a named flaw.
+- `practice.py check fy9-kokeellisuus`: exit 0.
+- Unit hash (`units.py hash`): 7ab2622e60aa4fde at both the start and the end. `practice.py hash` gives the empty-input hash for a unit id, so I used `units.py hash` as in round 3. My round 3 checks of everything outside this diff still hold.
