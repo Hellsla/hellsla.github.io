@@ -1096,3 +1096,16 @@ Opettaja pyysi koordinaattoria hoitamaan jonon yön yli. Opettajan sanat sanatar
 
 Opettajan sanat sanatarkasti: "Tee ppäätökswt itseisesti kun nukun".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 281, docs/hyvaksynnat.md`.
+
+### B 2026-12-06 klo 04.xx (Suomen aikaa), koordinaattorin chat (kuvahyväksynnät: kuvitus PR 1, 53.1, suuruusluokkapilotti)
+
+Koordinaattori näytti kolme kuvasarjaa: (1) kuvituksen PR 1 (#1131; pilotti fy9-lampo, kaksi saraketta ≥ 1024 px, yksi sarake alle; kuvat `docs/audits/2026-12-05-pystykaaviot-sarakkeet/pilotti/`), (2) työjono 53.1 (#1132; fy4-8:n numeerinen ennustekenttä, `exp-2`; kuvat `docs/audits/2026-12-05-53-1-predict-kuvat/`; tekijän neljä huomiota: kehote "Arvioi ennen ajoa", lukeman piilotus ei käytössä fy4-8:ssa, Alkutila-rivillä F = 200 N, fi-easy-kehotteen sanamuodot "vastarinteellä" ja "vastakkaisella rinteellä") ja (3) suuruusluokkatehtävien FY1-pilotti (#1129; kuusi tehtävää fy1-1, fy1-2, fy1-3, fy1-5, fy1-6 ja fy1-7; kuvat `docs/audits/2026-12-05-suuruusluokka-fy1-pilotti/`). Opettajan vastaus sanatarkasti: "Hyväksyn kaikki".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 282 | #1131 | kuvitus PR 1, pilotti fy9-lampo | Kuvat (fi, en, fi-easy; 1280, 1024, 768 ja 390 px) sellaisinaan: tunnistuskaavio kahdessa sarakkeessa ≥ 1024 px:n näytöillä (716 × 998 px), yksi sarake alle; yksi kehyskerros; poikkeus "yksi lukupalsta" -sääntöön `CLAUDE.md`:ssä (B 279). `approve-figures` ja carry saa ajaa fy9-lampo-luvulle. |
+| 283 | #1132 | 53.1: numeerinen ennustekenttä, pilotti fy4-8 `exp-2` | Kuvat (1280 ja 360 px) ja neljä huomiota sellaisinaan: kehote "Arvioi ennen ajoa", lukeman piilotus ei käytössä fy4-8:ssa, Alkutila-rivi F = 200 N ja fi-easy-sanamuodot kuten PR:ssä. Taulukon A tekstit sellaisinaan (B 278). |
+| 284 | #1129 | suuruusluokkatehtävät, FY1-pilotti | Kuusi tehtävää (fy1-1-L1-11, fy1-2-L2-09, fy1-3-L1-10, fy1-5-L2-09, fy1-6-L1-10, fy1-7-L1-10; tyyppi 5, ei ydintehtäviä, fi, en ja fi-easy) ja kuvat sisällöltään hyväksytty pilotiksi. Katselmointikierroksen 2 ajaminen (kulutus arviolta 1,5–2 M tokenia, ylittää `/exercises`-komennon rajan 250 000) EI sisälly tähän hyväksyntään; se tarvitsee erillisen opettajan päätöksen. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn kaikki".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 282–284, docs/hyvaksynnat.md`.
