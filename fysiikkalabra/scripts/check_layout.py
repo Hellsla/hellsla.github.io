@@ -44,7 +44,9 @@ In each state it reports:
              (the headings come first) (work queue 35)
   prior      Pohjatiedot (details.prior, work queue 48 PR 2; plan 6): more than one such block, a summary under 44 px tall, on a phone (under
              700 px) a block that is open as the page loads or whose closed height is over 64 px (the old block was 111 px at 360 px; the aim is
-             about 56), on a wider window a block still closed, an open row wider than the window or a link under 40 px tall
+             about 56) at any width, a block open as the page loads (closed by default everywhere, teacher 2026-12-05), where the illustration
+             and the Tällä tunnilla opit card stand side by side a block whose right edge is not the card's, an open row wider than the window
+             or a link under 40 px tall
   heading    a stage heading hidden under the sticky navigation after following its link (closed state only)
 A page with the exam mode (the minikoe pages, the practice exam) is checked in two more states, "exam" (started, two tasks chosen, the clock
 bar at the foot of the window) and "exam-ended-*" (ended: the result, then the three states above).
@@ -198,7 +200,7 @@ JS = """() => {
   }
   for (const s of document.querySelectorAll('main svg')) {
     const r = s.getBoundingClientRect();
-    if (!r.width || !V(s) || s.closest('.kx-wide, .eq-chain')) continue;   // a root sign inside a wide formula's own scrolling line (lesson.js kx-wide) scrolls with it; a picture in a closed <details> has a box but is not drawn (content-visibility), and the 'open' state measures it once it shows (2026-11-11: the root sign of a display formula in fy1-4's closed sim box, laid out at the closed box's width)
+    if (!r.width || !V(s) || s.closest('.kx-wide, .eq-chain')) continue;   // a figure drawn in two layouts (scripts/tunnistuskaavio.py: svg.fig-cols1, svg.fig-cols2) shows one of them: the hidden one is display:none, has no box and is skipped here, and the one that shows is measured at this width (test_tunnistuskaavio.py); a root sign inside a wide formula's own scrolling line (lesson.js kx-wide) scrolls with it; a picture in a closed <details> has a box but is not drawn (content-visibility), and the 'open' state measures it once it shows (2026-11-11: the root sign of a display formula in fy1-4's closed sim box, laid out at the closed box's width)
     const card = s.closest('.kc-card'), lim = card ? card.getBoundingClientRect().right : vw;   // a concept card's own box is the limit
     if (r.right > lim + 1) out.push({at: W(s), what: 'svg', over: Math.round(r.right - lim), text: s.getAttribute('aria-label') || ''});
     for (const im of s.querySelectorAll('image')) {      // a figure drawn on a picture file (scripts/figimage.py, work queue 24): the file loaded, and it fills the figure's place
@@ -226,6 +228,7 @@ JS = """() => {
     if (V(c) && c.scrollWidth > c.clientWidth + 3) out.push({at: W(c), what: 'column', over: c.scrollWidth - c.clientWidth, text: c.className});
   for (const t of document.querySelectorAll('main p, main li')) {
     if (!V(t) || t.closest('#sim-root, .katex-display, table')) continue;
+    if (t.querySelector(':scope > svg.fig-cols2')?.checkVisibility()) continue;   // the paragraph that holds the two-column recognition chart is the figure, not a line of text: 716 px, the one figure that may be wider than the reading column (CLAUDE.md "One reading column", B 279; scripts/tunnistuskaavio.py). The text over it is checked as any other.
     const w = t.getBoundingClientRect().width;
     if (w > 44 * rem + 1) { out.push({at: W(t), what: 'text', over: Math.round(w - 44 * rem), text: `line length: "${t.textContent.trim().slice(0, 50)}"`}); break; }
   }
@@ -374,15 +377,19 @@ BIGBTN = """() => { const out = [];
   }
   return out; }"""
 
-# Pohjatiedot: one closed <details> with a 44 px summary on a phone (about 56 px in all), open on a wide window (see "prior" above)
+# Pohjatiedot: one closed <details> with a 44 px summary on a phone (about 56 px in all), closed by default at every width, its right edge the card's (see "prior" above)
 PRIOR = """() => { const out = [], ds = [...document.querySelectorAll('details.prior')], vw = document.documentElement.clientWidth;
   if (ds.length > 1) out.push({what: 'prior', over: ds.length - 1, at: 'details.prior', text: 'more than one Pohjatiedot block'});
   for (const d of ds) {
     const s = d.querySelector(':scope > summary'), sh = s ? s.getBoundingClientRect().height : 0, phone = vw < 700, r = d.getBoundingClientRect();
     if (sh < 44) out.push({what: 'prior', over: Math.round(44 - sh), at: 'details.prior > summary', text: `the summary is ${Math.round(sh)} px tall, under 44`});
-    if (phone && d.open) out.push({what: 'prior', over: 0, at: 'details.prior', text: 'open as the page loads on a phone'});
-    if (phone && !d.open && r.height > 64) out.push({what: 'prior', over: Math.round(r.height - 64), at: 'details.prior', text: `closed it is ${Math.round(r.height)} px tall, over 64`});
-    if (!phone && !d.open) out.push({what: 'prior', over: 0, at: 'details.prior', text: 'still closed on a wide window'});
+    if (d.open) out.push({what: 'prior', over: 0, at: 'details.prior', text: 'open as the page loads'});
+    else if (r.height > 64) out.push({what: 'prior', over: Math.round(r.height - 64), at: 'details.prior', text: `closed it is ${Math.round(r.height)} px tall, over 64`});
+    const aside = document.querySelector('.intro-aside'), media = document.querySelector('.intro-media');
+    if (aside && aside.checkVisibility() && (!media || aside.getBoundingClientRect().left > media.getBoundingClientRect().right - 1) && !phone) {   // side by side: one right edge
+      const dr = Math.round(r.right - aside.getBoundingClientRect().right);
+      if (Math.abs(dr) > 2) out.push({what: 'prior', over: Math.abs(dr), at: 'details.prior', text: `its right edge is ${dr} px from the right edge of the Tällä tunnilla opit card`});
+    }
     if (d.open) for (const e of d.querySelectorAll('li, a.prior-link')) {
       const b = e.getBoundingClientRect();
       if (b.right > vw + 1 || e.scrollWidth > e.clientWidth + 1) out.push({what: 'prior', over: Math.round(b.right - vw), at: 'details.prior li', text: 'a row is wider than the window'});

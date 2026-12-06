@@ -57,6 +57,14 @@ def translate(text, tex=True):
     return text.replace("{,}", DECIMAL)
 
 
+def theme(fill=None, stroke=None):
+    """The `extra` of a shape (Fig.rect, Fig.path) whose fill or stroke is a colour of the page, so a themed course keeps
+    its own tint (teacher 2026-12-05, B 274): theme(fill="var(--surface,#fff)") gives style="fill:var(--surface,#fff)".
+    Always give the var() its fallback: without one a page that does not define the property draws the shape black. The
+    fill= and stroke= the shape is drawn with stay as attributes, for a reader that applies no CSS."""
+    return 'style="' + ";".join(f"{k}:{v}" for k, v in (("fill", fill), ("stroke", stroke)) if v) + '"'
+
+
 def n(v):
     """A coordinate on a half pixel at most, without trailing zeros."""
     v = round(v * 2) / 2
@@ -78,12 +86,12 @@ def visible_len(tex):
 
 
 class Fig:
-    def __init__(self, fid, height, label, width=600, size=24, hero=False, anim=False):
+    def __init__(self, fid, height, label, width=600, size=24, hero=False, anim=False, cls=""):
         """hero: the chapter's opening illustration, 1200 wide, full column width under the Miksi question (site.css .fig-hero).
         anim: an animated figure (work queue 8f, pilot fy3-8): the drawing is the still, and the groups that vibrate()
         opens move only by the CSS of site.css "Animated figures", which runs while lesson.js part 7b plays it."""
         self.fid, self.w, self.h, self.label, self.size, self.hero = fid, width, height, translate(label, tex=False), size, hero
-        self.anim = anim
+        self.anim, self.cls = anim, cls          # cls: a class of the <svg> (tunnistuskaavio.py: the layout, fig-cols1 or fig-cols2)
         self.defs, self.body = [], []
         self._open, self._kf = [], []          # the closers end() writes, and the @keyframes motion() generated
 
@@ -234,7 +242,7 @@ class Fig:
         return self.add(f'<foreignObject x="{n(x0)}" y="{n(y - h / 2)}" width="{n(w)}" height="{h}" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="{style}">{f'<span style="background:{WHITE};padding:0 5px;border-radius:3px">${tex}$</span>' if bg else f'${tex}$'}</div></foreignObject>')
 
     def svg(self, name=None):
-        cls = " ".join(c for c, on in (("fig-hero", self.hero), ("fig-anim", self.anim)) if on)
+        cls = " ".join(c for c, on in (("fig-hero", self.hero), ("fig-anim", self.anim), (self.cls, self.cls)) if on)
         attrs = (f' data-fig="{name}"' if name else "") + (f' class="{cls}"' if cls else "")
         defs = f"\n  <defs>{self.styles()}{''.join(self.defs)}</defs>" if (self.defs or self._kf) else ""
         body = "\n  ".join(self.body)

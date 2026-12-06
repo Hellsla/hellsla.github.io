@@ -232,6 +232,16 @@
           "label": "$\\Delta E_\\text{mech}$ (J)"
         }
       ],
+      "predict": {
+        "key": "h2",
+        "at": {
+          "F": 200
+        },
+        "unit": "m",
+        "tolerance": 0.05,
+        "abs": 0.1,
+        "prompt": "Estimate before the run: how high does the car rise on the opposite slope when $F_\\text{res} = 200\\,\\text{N}$?"
+      },
       "min": 2,
       "question": {
         "type": "choice",
@@ -341,7 +351,8 @@
       "predictions": [
         "pred-1",
         "pred-2",
-        "pred-3"
+        "pred-3",
+        "exp-2"
       ]
     },
     {

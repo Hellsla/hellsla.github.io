@@ -4,9 +4,9 @@
   "chapter": 1,
   "order": 3,
   "title": "Kokeellinen työ ja sen arviointi",
-  "description": "Kerrataan, miten koe suunnitellaan ja miten tulos ja sen epävarmuus lasketaan kuvaajasta. Lisäksi opitaan tunnistamaan raportin virheet ja systemaattiset virheet.",
+  "description": "Kerrataan, miten koe suunnitellaan ja miten tulos ja sen epävarmuus lasketaan kuvaajasta. Lisäksi opitaan tunnistamaan raportin virheet ja systemaattiset virheet. Lisäksi harjoitellaan välineen valintaa, johtopäätöstä, luotettavuuden arviointia ja piirroksia.",
   "kind": "review",
-  "minutes": 75,
+  "minutes": 90,
   "subjects": [
     "physics"
   ],

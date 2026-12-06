@@ -9,13 +9,10 @@ kayra       the heating curve of the Why question to scale: 1,00 kg of snow at -
             heated to 100 °C and the boiling begun; the melting and the heating of the water are marked as 334 kJ and 419 kJ
 """
 import figlib
-from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, SAND_LIGHT, SAND, SAND_DARK, GRAIN, HEAT_LIGHT, HEAT,
-                    HOT, COLD, COLD_LIGHT, ICE, ICE_EDGE, IRON, ALUMINIUM, METAL_EDGE, COPPER, n, fi)
+from figlib import (Fig, Axes, INK, MUTED, WHITE, GLASS, SAND_LIGHT, SAND, SAND_DARK, HEAT_LIGHT, HEAT, HOT, COLD, COLD_LIGHT, ICE, ICE_EDGE, IRON, ALUMINIUM, METAL_EDGE, COPPER, n, fi)
 import herolib as H
 
 figlib.set_language({}, ",")
-
-ACCENT = "#1a4d2e"                                        # the site's own dark green (site.css --accent, the buttons)
 
 # kayra: 1,00 kg of snow at -10 °C (the FY3 tables: c of ice 2100, s 334 kJ/kg, c of water 4190); kJ
 C_ICE, S_ICE, C_WATER = 2.100, 334.0, 4.190          # kJ/(kg K), kJ/kg, kJ/(kg K)
@@ -87,82 +84,12 @@ def hero():
     return f.svg()
 
 
-# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
-# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
-# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
-# a quantity is always named by its label, never by its colour alone.
-import math
-from fbd import FORCE, VELOCITY, ACCEL
-PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
-PHF = round(PH * S) + 8
-
-
-def _pic(f, x, y, draw):
-    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
-    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
-    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
-
-
-def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
-    return f.tex(x, y, tex, anchor, col, size=11, w=w)
-
-
-def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
-    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
-    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
-    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
-    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
-    for s in (1, -1):
-        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
-
-
-def _floor(f, y, rough=False, x0=8, x1=136):
-    f.line(x0, y, x1, y, INK, 2.5, cap="round")
-    if rough:
-        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
-
-
-def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
-    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
-
-
-def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
-    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
-    f.line(x1, y, x2, y, col, 1.5)
-    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
-    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
-
-
-def _axes(f, x0, y0, x1, y1, xl, yl):
-    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
-    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
-    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
-
-
-def _layout(rows, top=98, gap=14):
-    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
-    hs = []
-    for r in rows:
-        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
-        hs.append(46 + body + 6 + PHF + 8)
-    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
-    return ys, hs, ys[-1] + hs[-1] + 8
-
-
-def _cards(f, rows, ys, hs, x0=30, x1=372):
-    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
-    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
-        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
-        body = max(1, len(choice)) * 22 + (30 if wide else 0)
-        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
-        px = x0 + 14 if wide else x1 - 10 - pw
-        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
-        _pic(f, x0 + 10, y + 46 + body + 6, pic)
+# ---- the recognition chart (scripts/tunnistuskaavio.py: the card, the two layouts and the picture kit, the same in every
+# FY9 unit; work queue 44.7 and 60). A picture is drawn in 144 x 74 local units: symbols only (no words), vectors with an
+# overline, and a quantity is always named by its label, never by its colour alone.
+import tunnistuskaavio as K
+from tunnistuskaavio import t as _t, arr as _arr
+from fbd import FORCE
 
 
 def _la_block(f, x, y, w, h, fill=SAND_LIGHT): f.rect(x, y, w, h, fill, "#a97a35", 2, 3)
@@ -226,12 +153,13 @@ def _la_johtuminen(f):
     _t(f, 16, 58, r"T_1", INK, "middle", 14); _t(f, 124, 58, r"T_2", INK, "middle", 14)
 
 
-def kartta():
+def kartta(cols=1):
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
     card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
     pill in the site's dark green, the law or method (no list of formulas), and under them a situation picture of the sign
     (work queue 44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own).
-    Stacked for a phone: a spine down the left from the start box."""
+    Two layouts from the same rows (work queue 60, B 274 and B 279): one column for a phone, a tablet and print
+    (`kartta`), two columns from 1024 px (`kartta-2`); site.css shows one of them."""
     rows = [
         (r"\text{lämpötila muuttuu, olomuoto ei}", [r"\to\ \text{lämpeneminen}"], r"Q = cm\Delta T", 130, _la_lampeneminen, False),
         (r"\text{jää sulaa tai vesi jäätyy}", [r"\to\ \text{sulamislämpö}"], r"Q = sm", 100, _la_sulaminen, False),
@@ -241,15 +169,7 @@ def kartta():
         (r"\text{nesteen tilavuus muuttuu}", [r"\to\ \text{lämpölaajeneminen}"], r"V = V_0(1 + \gamma\Delta T)", 190, _la_tilavuus, True),
         (r"\text{lämpö johtuu seinän läpi}", [r"\to\ \text{U-arvo}"], r"P = UA\Delta T", 140, _la_johtuminen, False),
     ]
-    hub_h, x0, x1 = 72, 30, 372
-    ys, hs, height = _layout(rows)
-    f = Fig("fy9la-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
-    f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
-    f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
-    f.tex(190, 8 + 54, r"\text{mitä aineelle tapahtuu?}", "middle", INK, size=17, w=340)
-    _cards(f, rows, ys, hs)
-    return f.svg()
+    return K.kaavio("fy9la-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{mitä aineelle tapahtuu?}", rows, cols)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy, mitä aineelle tapahtuu, ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. '
@@ -293,6 +213,7 @@ def kayra():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "kartta": kartta, "kayra": kayra}
+FIGURES = {"hero": hero, "kartta": kartta, "kartta-2": lambda: kartta(2), "kayra": kayra}
+LAYOUTS = {"kartta-2": "kartta"}        # the two-column layout of `kartta` (scripts/tunnistuskaavio.py): one figure in the catalog
 REUSE = {"kartta": "reveals: the key laws of FY3 heat, phase changes, thermal expansion and heat transfer",
          "kayra": "reveals: the heats of melting and heating 1,00 kg of snow, the answer to the unit's Why question"}

@@ -2,7 +2,7 @@
 
 *Suunnittelija-istunto 2026-12-06. Vain suunnitelma: ei tehtäviä, ei opetussisältöä, ei muutoksia sivustoon. Opettajan toimeksianto 2026-12-06 (koordinaattorin välittämä): sivustoa verrattiin fysiikan yo-kokeisiin K2019–S2026; (a) YO-sekoittimen jakauma poikkeaa kokeen jakaumasta, (b) harjoituskokeesta puuttuu induktio ja magnetismi, (c) muutama toistuva aihe on ohut. YTL:n tehtäviä tai hyvän vastauksen piirteitä ei ole luettu, kopioitu eikä kirjattu tätä varten. Luvut, joiden perässä on **OLETUS**, ovat arvioita. Luettu `main` 13969304.*
 
-**Pysähdys:** mitään kohdista 63.1– ei aloiteta ennen opettajan vastauksia osan 6 kysymyksiin.
+**Tila: hyväksytty B 289** (opettaja 2026-12-06, "kaikki suosituksin"; `docs/hyvaksynnat.md`): kysymykset 1–13 suosituksen (a) mukaan. Uudet tekstit ja kuvat hyväksytään edelleen PR kerrallaan (osa 5).
 
 ## 1. Löydökset: rakenne
 
