@@ -1147,3 +1147,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 287, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "Kaikki suosituksin".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 288, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 289 | #1141 | YO-vastaavuus: suunnitelman kysymykset 1–13 | Opettaja 2026-12-06 (toimeksianto: yo-kokeiden vertailu K2019–S2026, vaiheet 1–3): suunnitelma `2026-12-06-yo-vastaavuus-suunnitelma.md` hyväksytty suosituksin (a) kaikissa kysymyksissä 1–13, joiden vaihtoehdot ja perustelut ovat suunnitelman osassa 6: (1) käännökset: FY9-tehtävät fi+en+fi-easy samassa PR:ssä, FY3-teoria ensin fi ja käännökset perään, TVT vain fi; (2) FY7/FY8:n uudet yo-tyyliset tehtävät FY9-yksiköihin fy9-magnetismi-valo ja fy9-moderni; (3) noste omaksi luvuksi fy3-4:n jälkeen (lukupaikka ja rajauslisäys opettajalta); (4) kylläinen höyry: laadullinen teoria fy3-7:ään, tilanyhtälölasku fy3-10:een ja yo-tehtäviin; (5) rajaus ja jäädytys: suunnitelman suositus; (6) fy9-aallot säilyy osan (a) tunnuksena, (b) saa uuden; (7) siirtyvien tehtävien valmentajanäyttö nollautuu, minikoesarjat päivitetään samoilla tehtävillä; (8) kurssi 17 oppituntia (teksti opettajan hyväksyttäväksi ennen yhdistämistä); (9) sekoittimen jakauma päämoduulin mukaan; (10) induktiotehtävä osan II kahdeksanneksi, valitaan yhä neljä; (11) kohta 3.4 YO-hakemiston (47) lohkolla ja teksteillä T1–T4; (12) kulmanopeus ja pyörivä kappale vain FY9-yksikköön fy9-ympyraliike uusina tehtävinä; (13) järjestys 63.2 harjoituskoe → 63.3 FY7 → 63.4 FY8 → 63.5 jako, FY3 rinnalla. |
+
+Opettajan vastaus sanatarkasti: "kaikki suosituksin".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 289, docs/hyvaksynnat.md`.
