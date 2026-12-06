@@ -1203,3 +1203,24 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 295, docs/hyvaksynnat.md`.
 
 Opettajan vastaukset sanatarkasti: "tykkään tuosta A eniten"; "the cards could be transparent so that the "blob" in the background is visible"; "suosituksen mukaan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 296, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 297 | #1139 | Tarjousapuri (työjono 62): yhdistäminen | Opettaja kirjoitti tekijäistunnossa ("Ruukkilab tarjoukset apuri") 2026-12-06 "saat yhdistää" (tekijän ilmoitus; ei luettu suoraan) ja vahvisti koordinaattorin istunnossa 2026-12-06 kysymykseen "saako Tarjousapurin (#1139) yhdistää": "yllä, saa yhdistää Tarjousapurin (#1139)". Hyväksytty: PR #1139 yhdistetään kun CI on vihreä (jaettu muutos: `scripts/deploy_site.py`, uusi `.github/workflows/tarjoukset.yml`; yksin, ennen restyle 1b:tä). Sivu `ruukkilab.fi/tarjoukset/` syntyy kun `tarjoukset`-työnkulku ajetaan (käsin tai ajastettuna); ensimmäinen julkaisu tehdään silloin ensi kertaa. Tuotelinkit ja hakusanat ovat sisältöä ja tulevat erikseen. |
+
+Opettajan vastaus sanatarkasti (koordinaattorin istunnossa): "yllä, saa yhdistää Tarjousapurin (#1139)".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 297, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 298 | #1149 | Restyle 1b: etusivun edistyminen; vanhojen luonnosten sulkeminen | Opettaja 2026-12-06 huomautti etusivusta (kuvakaappaus): "whats the point of both of these? green "jatka" I mean should it always show the fy1 first chapter? I think not", sai selityksen (iso laatta oli 1a:n staattinen paikkavaraus; 1b tekee siitä dynaamisen "Olet tässä" -laatan ja poistaa erillisen Jatka-rivin) ja vastasi: "ok sitten jatka kuten oli puhetta". Nähtyään 1b:n kuvat (ei aloitettu, kesken, kaikki valmiit; fi 1280 ja 360, en ja fi-easy 360; `docs/audits/2026-12-06-restyle-1b/`) ja kolme kysymystä (vaihepalkki ison laatan tekstissä; kun FY1–FY8 on tehty laatta tarjoaa FY9:n ensimmäisen yksikön; home_chapters-avain yksikkö/monikko) hän vastasi: "kaikki suosituksin" (pidetään vaihepalkki; FY9 seuraavaksi). Hyväksytty: 1b sellaisenaan (iso laatta Aloita / Olet tässä: + Jatka + Tyhjennä; erillinen Jatka-rivi pois; kurssilaatassa palkki ja "n/n lukua" ensimmäisen tehdyn luvun jälkeen; ruksi ja "Tehty"; avaimet site.home_here, home_start, home_chapters, home_done kolmella kielellä). Yhdistäminen yksin kun CI on vihreä. Lisäksi opettaja antoi luvan sulkea vanhat luonnokset: "saat poistaa vanhat luonnokset" (#1142, #1123, #1117 suljettu 2026-12-06). |
+
+Opettajan vastaukset sanatarkasti: "ok sitten jatka kuten oli puhetta"; "kaikki suosituksin"; "saat poistaa vanhat luonnokset".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 298, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 299 | #1148 | Kuvavaihtoehdot FY1-pilotti (61.1): kuvat | Opettaja 2026-12-06 katsoi FY1-pilotin kuvavaihtoehdot (kuusi tehtävää, 22 kuvaa: fy1-4 ennuste 1, fy1-5 ennuste 1, fy1-6 tarkistus 1, fy1-7 ennuste 2, pankki fy1-4-L1-06 ja fy1-6-L1-06; 1280 ja 360 px; `docs/audits/2026-12-06-kuvavaihtoehdot-fy1-kuvat/`) ja vastasi: "hyväksyn kaikki kuvat". Hyväksytty: kaikki 22 kuvaa sellaisinaan (teacher-figure, B 288:n päätösten mukaisesti: pilotti FY1, luvun monivalinnat ja pankki, puhelimella nykyinen asettelu). Hyväksyntä ei korvaa kolmea katselmointia; niiden ja CI:n jälkeen PR yhdistetään kun opettaja on nähnyt lopullisen tilan. |
+
+Opettajan vastaus sanatarkasti: "hyväksyn kaikki kuvat".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 299, docs/hyvaksynnat.md`.
