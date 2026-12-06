@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3e9176d500581fb6
+CONTENT-HASH: ed0805111d2738ec
 
 ## Blocking
 
 ## Polish
-- lesson.md:241 (pysahdy) — "kuormituksen $x$" leaves the physical quantity on the horizontal axis vague. The physics is right, and the diff did not touch this. Optional: name a concrete quantity.
-- My earlier koe-3 feedback polish item still applies to text this diff did not touch.
+- lesson.md:241 (pysahdy): "kuormituksen $x$" still leaves the quantity on the horizontal axis vague. This is carried over from my last report; the diff did not touch it.
 
 ## Checked
-- inquiry.json explain model answer: "poikkeamat kumosivat suunnilleen toisensa" now holds for both koe-1 and koe-2. In koe-1, with $b$ locked at 0 and $k = 0{,}49$, the deviations sum to $+0{,}11\,\text{m}$. In koe-2, at the smallest $d$, the mean deviation is about zero. This resolves my earlier polish item.
-- inquiry.json explain prompt: the new question ("Sopiko suora kokeen 3 aineistoon, ja mistä sen näit?") is already answered in the unchanged model answer:
-  - the smallest $d$ is about $5{,}8\,{}^\circ\text{C}$ (I recomputed $5{,}80$ at $k = -1{,}90$ earlier);
-  - the residuals are above the line at the ends and below it in the middle, so the dependence is curved;
-  - the `after` list includes koe-3.
-- No other number, symbol or unit changed. The koe-1 and koe-2 values ($0{,}12$, $0{,}76$, $0{,}44\,\text{m}$; $61\,\text{g}$, $1\,\text{g}$ at $b \approx 61\,\text{g}$) are the ones I verified before.
+- The diff adds only `layout: figures` and one figure per option of Ennuste 1. Option texts, feedback and the correct flag are unchanged.
+- Each figure id is attached to the matching option: opt-poly to the broken line, opt-fit (the correct option) to the line through the origin, opt-first to the line through the origin and (1 s; 0,6 m).
+- All three figures use the prompt's data, `CART` = (1…6 s; 0,6, 0,8, 1,6, 2,1, 2,4, 2,9 m), on the same axes. I checked this in figures.py and in the shots fig-2…4.
+- opt-poly: the segment slopes are 0,2, 0,8, 0,5, 0,3 and 0,5 m/s, the same as the feedback. The line starts at the first point and does not pass through the origin, which matches the option text.
+- opt-fit: the line from (0,0) to (7 s; 3,5 m) has k = 0,50 m/s. Three points lie above it and three below, and it passes through none of them, as the caption and feedback say. The RMS deviation I recomputed is 0,12 m.
+- opt-first: the line from (0,0) to (5,83 s; 3,5 m) has k = 0,600 m/s and passes through (1 s; 0,6 m). Every other point lies below it, as the caption says. The RMS deviation is 0,44 m, about four times 0,12 m, as the feedback says.
+- The figures add no verdict, so the prediction is not given away.
 - The content hash was the same at the start and the end.
