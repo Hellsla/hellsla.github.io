@@ -1140,3 +1140,10 @@ Koordinaattori esitti selvityksen Ruukkilabran uudesta ulkoasusta (Bento 3: etus
 
 Opettajan vastaukset sanatarkasti: "A"; "1 haluaisin että kaikki kurssit näkyvät"; "1 C, 13 ja 14 suosituksin"; "2 ok 3 ok  4 ok  6 ei 7 ei 8 ei 9 ok 10 ei  11 ok"; "c, päätetään myöhemmin"; "15 joo"; "Eikö dronelab ole jo"; "Ok kaikki".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 287, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 288 | #1138 | Kuvavaihtoehdot kaikkialle mihin sopii: suunnitelman kysymykset 1–8 | Opettaja 2026-12-06 (kuvakaappaus Ennusta-vaiheesta, kuvavaihtoehdot a–d): "Haluan näitä kuvia kaikkialle mihin sopii". Suunnitelma `2026-12-06-kuvavaihtoehdot-suunnitelma.md` hyväksytty suosituksin: (1) pilotti FY1; (2) luvun monivalinnat ja tehtäväpankki; (3) puhelimella nykyinen asettelu, päätös pilotin kuvista; (4) FY9-yksiköt viimeisenä erillisellä sanalla; (5) esimerkkikokeet eivät nyt, muistiin kohtaan 49; (6) luvun Ennusta- ja Testaa ja arvioi -monivalinnat eivät kuulu vihkoon, kuvat saa lisätä jäädytyksestä riippumatta; (7) perustelulliset ja samaa kuvaa vastaavat vaihtoehdot jäävät tekstiksi; (8) vanhat 22 tehtävää ennallaan. Toteutus kurssi kerrallaan (61.1 FY1, 61.2 arvio, 61.3 FY4, 61.4 FY7, 61.5 FY5, 61.6 FY6, 61.7 FY3/FY8/FY2, 61.8 FY9), jokaisen kurssin kuvat opettajan hyväksyttäväksi ennen yhdistämistä. |
+
+Opettajan vastaus sanatarkasti: "Kaikki suosituksin".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 288, docs/hyvaksynnat.md`.
