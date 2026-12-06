@@ -454,24 +454,29 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Käsite",
       "prompt": "Kappale putoaa levosta tyhjiössä. Millainen on sen $(t, v)$-kuvaaja?",
       "choices": [
         {
           "text": "Origosta alkava nouseva suora, jonka kulmakerroin on $g$.",
+          "figure": "fy1-6/opt-rising",
           "feedback": "Oikein. Nopeus kasvaa joka sekunti saman verran ja on nolla hetkellä $t = 0$. Suoran kulmakerroin $\\dfrac{\\Delta v}{\\Delta t}$ on putoamiskiihtyvyys.",
           "correct": true
         },
         {
           "text": "Vaakasuora suora, koska putoamiskiihtyvyys on vakio.",
+          "figure": "fy1-6/opt-flat",
           "feedback": "Vakio on kiihtyvyys eli nopeuden kasvu sekunnissa, ei nopeus. Vaakasuora suora tarkoittaisi, että nopeus ei muutu, mutta putoavan kappaleen nopeus kasvaa."
         },
         {
           "text": "Origosta alkava käyrä, joka jyrkkenee ajan kuluessa.",
+          "figure": "fy1-6/opt-curve",
           "feedback": "Käyrä jyrkkenisi, jos nopeuden kasvu sekunnissa kasvaisi. Se on kuitenkin vakio, joten kuvaaja on suora."
         },
         {
           "text": "Laskeva suora, koska kappale putoaa alaspäin.",
+          "figure": "fy1-6/opt-falling",
           "feedback": "Kuvaaja ei ole kappaleen rata. Nopeuden suuruus kasvaa, joten $(t, v)$-kuvaaja nousee."
         }
       ]

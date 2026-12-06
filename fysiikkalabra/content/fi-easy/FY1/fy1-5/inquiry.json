@@ -45,20 +45,24 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: kuvaajan muoto",
       "prompt": "Kärry lähtee nollakohdasta ja liikkuu tasaisesti nopeudella $2{,}0\\,\\text{m/s}$. Aika $t$ on vaaka-akselilla ja paikka $s$ pystyakselilla. Simulaatio piirtää kärryn paikat mallin laskemina hetkillä $0$, $2{,}0\\,\\text{s}$, $4{,}0\\,\\text{s}$ ja $6{,}0\\,\\text{s}$. Missä pisteet ovat?",
       "choices": [
         {
           "text": "Suoralla, joka leikkaa $s$-akselin kohdassa $s > 0$. Kärry on jo liikkeessä, kun aika alkaa.",
+          "figure": "fy1-5/opt-offset",
           "feedback": "Mallin arvot kumoavat eli osoittavat vääräksi tämän. Hetkellä $0$ kärry on nollakohdassa, joten $s = 0$ ja suora alkaa origosta. Se, että kärry liikkuu, näkyy suoran jyrkkyytenä eli nopeutena $2{,}0\\,\\text{m/s}$. Se ei näy alkupaikkana."
         },
         {
           "text": "Täsmälleen suoralla, joka kulkee origon kautta.",
+          "figure": "fy1-5/opt-origin",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä. Paikka on $2{,}0\\,\\text{m/s} \\cdot t$, esimerkiksi $4{,}0\\,\\text{m}$ hetkellä $2{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{m}$ hetkellä $4{,}0\\,\\text{s}$. Aika kaksinkertaistuu ja paikka kaksinkertaistuu. Siksi pisteet ovat suoralla, joka lähtee origosta. Oikean mittauksen pisteet poikkeaisivat suorasta hieman."
         },
         {
           "text": "Lähellä suoraa mutta ei täsmälleen sillä. Mittaus ei ole koskaan täydellinen.",
+          "figure": "fy1-5/opt-scatter",
           "feedback": "Mallin arvot kumoavat tämän. Malli laskee paikat täsmälleen, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat täsmälleen suoralla. Hajontaa on vasta oikeassa mittausaineistossa. Siitä on esimerkki Tutki-osassa."
         }
       ],

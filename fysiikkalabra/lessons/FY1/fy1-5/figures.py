@@ -258,8 +258,36 @@ def two_friends():
     return f.svg()
 
 
+
+# Kuvavaihtoehdot (work queue 61.1), Ennuste 1: a cart at 2,0 m/s from the zero point; the simulation's four model values at
+# t = 0, 2,0, 4,0 and 6,0 s. The same axes in every option; only the points and the line differ.
+def _opt_st(fid, label, pts, line):
+    f = Fig(fid, 380, label)
+    ax = Axes(f, (96, 320), (470, 70), x=(0, 7), y=(0, 18), xticks=[1, 2, 3, 4, 5, 6], yticks=[4, 8, 12, 16],
+              xlabel=r"t\ (\text{s})", ylabel=r"s\ (\text{m})", xfmt=lambda v: str(int(v)) if v % 2 == 0 else "")
+    ax.line(line, INK, 3)
+    for t, s in pts: ax.point(t, s, COLD)
+    return f.svg()
+
+
+def opt_offset():
+    return _opt_st("fy15-opt-offset", "Vaihtoehto: neljä pistettä hetkillä 0, 2, 4 ja 6 s ovat täsmälleen suoralla, joka leikkaa pystyakselin kohdassa "
+                   "s = 4 m eli origon yläpuolella.", [(0, 4), (2, 8), (4, 12), (6, 16)], [(0, 4), (7, 18)])
+
+
+def opt_origin():
+    return _opt_st("fy15-opt-origin", "Vaihtoehto: neljä pistettä hetkillä 0, 2, 4 ja 6 s ovat täsmälleen suoralla, joka kulkee origon kautta.",
+                   [(0, 0), (2, 4), (4, 8), (6, 12)], [(0, 0), (7, 14)])
+
+
+def opt_scatter():
+    return _opt_st("fy15-opt-scatter", "Vaihtoehto: neljä pistettä hetkillä 0, 2, 4 ja 6 s ovat lähellä origon kautta kulkevaa suoraa mutta eivät "
+                   "täsmälleen sillä; osa on suoran yläpuolella ja osa alapuolella.", [(0, 0.5), (2, 3.4), (4, 8.6), (6, 11.5)], [(0, 0), (7, 14)])
+
+
 FIGURES = {"hero": hero, "lightning": lightning, "two-friends": two_friends, "motion": motion, "graph": graph, "line-read": line_read,
-           "pick-back": pick_back, "pick-away": pick_away, "pick-distance": pick_distance, "pick-vt": pick_vt}
+           "pick-back": pick_back, "pick-away": pick_away, "pick-distance": pick_distance, "pick-vt": pick_vt,
+           "opt-offset": opt_offset, "opt-origin": opt_origin, "opt-scatter": opt_scatter}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "lightning": "safe: the situation only, lightning seen across a lake; no numbers",
@@ -271,4 +299,7 @@ REUSE = {
     "pick-away": "safe: a wrong option of task fy1-5-L2-08 (stands at 6 m, then away from the start)",
     "pick-distance": "safe: a wrong option of task fy1-5-L2-08 (the distance walked, Δs, instead of the position)",
     "pick-vt": "safe: a wrong option of task fy1-5-L2-08 (a (t, v) graph: 0, then 1,0 m/s)",
+    "opt-offset": "safe: one option of Ennuste 1 (the points on a line that starts above the origin), no verdict",
+    "opt-origin": "safe: one option of Ennuste 1 (the points exactly on a line through the origin), no verdict",
+    "opt-scatter": "safe: one option of Ennuste 1 (the points near a line through the origin, not on it), no verdict",
 }

@@ -77,25 +77,30 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: kaksi ainetta samassa koordinaatistossa",
       "justify": true,
       "prompt": "Alumiini- ja rautapalojen massat ja tilavuudet mitataan. Tulokset piirretään samaan koordinaatistoon. Vaaka-akselilla on tilavuus ja pystyakselilla massa. Millaiset suorat saadaan?",
       "choices": [
         {
           "text": "Kaksi samaa suoraa, koska kumpikin aine on metallia.",
+          "figure": "fy1-7/opt-same",
           "feedback": "Ratkaisevaa on ainelaji, ei se, onko aine metallia. Alumiinin tiheys on $2{,}70\\,\\text{g/cm}^3$ ja raudan $7{,}87\\,\\text{g/cm}^3$. Samalla tilavuudella raudan massa on lähes kolminkertainen, ja sen suora on jyrkempi."
         },
         {
           "text": "Kaksi origon kautta kulkevaa suoraa, ja rautasuora on jyrkempi.",
+          "figure": "fy1-7/opt-steeper",
           "correct": true,
           "feedback": "Oikein. Kun tilavuus on nolla, massa on nolla. Siksi suorat lähtevät origosta. Kulmakerroin on tiheys. Raudan tiheys $7{,}87\\,\\text{g/cm}^3$ on suurempi kuin alumiinin $2{,}70\\,\\text{g/cm}^3$. Samalla tilavuudella rautapalan massa on siis suurempi ja sen suora jyrkempi."
         },
         {
           "text": "Kaksi suoraa, jotka eivät kulje origon kautta, koska jokaisella kappaleella on aina jokin vähimmäismassa.",
+          "figure": "fy1-7/opt-offset",
           "feedback": "Kappale, jonka tilavuus on nolla, ei sisällä ainetta. Sen massa on nolla, ja suora kulkee origon kautta. Vain jos mukana on astia tai pakkaus, mittauspisteet siirtyvät ylöspäin. Sitä käsitellään myöhemmin."
         },
         {
           "text": "Rautasuora on loivempi, koska rauta on tiheää ja siihen mahtuu vähemmän tilavuutta.",
+          "figure": "fy1-7/opt-shallower",
           "feedback": "Pystyakselilla on massa. Tiheässä aineessa on tilavuutta kohti paljon massaa. Massa kasvaa siis tilavuuden mukana nopeasti, ja suora on jyrkkä, ei loiva."
         }
       ]

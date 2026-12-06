@@ -243,8 +243,84 @@ def two_planets():
     return f.svg()
 
 
+
+# Kuvavaihtoehdot (work queue 61.1), Testaa ja arvioi check-1: four (t, v) graphs on the same axes (no slope, no values written).
+def _opt_vt(fid, label, pts, curve=None):
+    f = Fig(fid, 360, label)
+    ax = Axes(f, (92, 304), (500, 70), x=(0, 4.4), y=(0, 44), xticks=[1, 2, 3, 4], yticks=[10, 20, 30, 40],
+              xlabel=r"t\ (\text{s})", ylabel=r"v\ (\text{m/s})")
+    if curve: ax.curve(curve, 0, 4.25, COLD)
+    else: ax.line(pts, COLD)
+    return f.svg()
+
+
+def opt_rising():
+    return _opt_vt("fy16-opt-rising", "Vaihtoehto: (t, v)-kuvaaja on suora, joka alkaa origosta ja nousee tasaisesti oikealle.", [(0, 0), (4.25, 4.25 * G)])
+
+
+def opt_flat():
+    return _opt_vt("fy16-opt-flat", "Vaihtoehto: (t, v)-kuvaaja on vaakasuora suora kohdassa v = 20 m/s.", [(0, 20), (4.25, 20)])
+
+
+def opt_curve():
+    return _opt_vt("fy16-opt-curve", "Vaihtoehto: (t, v)-kuvaaja on käyrä, joka alkaa origosta ja jyrkkenee oikealle mentäessä.", None,
+                   curve=lambda t: 2.4 * t * t)
+
+
+def opt_falling():
+    return _opt_vt("fy16-opt-falling", "Vaihtoehto: (t, v)-kuvaaja on suora, joka alkaa pystyakselin kohdasta v = 40 m/s ja laskee oikealle.",
+                   [(0, 40), (4.25, 4)])
+
+
+
+# Kuvavaihtoehdot (work queue 61.1), task fy1-6-L1-06: a hammer and a feather dropped together on the Moon. One moment in each
+# option: the same ground, the same dashed start level; only where the two objects are differs.
+GROUND, START = 320, 100          # y of the ground and of the objects' lower edge at the start level
+
+
+def _hammer(f, cx, bottom):
+    f.rect(cx - 52, bottom - 22, 100, 11, GOLD, dark(GOLD, 0.4), W_OBJ, 2)                  # handle
+    f.rect(cx - 66, bottom - 38, 26, 38, STEEL, dark(STEEL, 0.4), W_OBJ, 3)                 # head
+
+
+def _feather(f, cx, bottom):
+    f.path(f"M{cx - 56},{bottom - 6} Q{cx},{bottom - 30} {cx + 56},{bottom - 6} Q{cx},{bottom + 3} {cx - 56},{bottom - 6} Z",
+           SUIT, dark(SUIT, 0.45), W_OBJ)                                                    # the vane
+    f.line(cx - 66, bottom - 2, cx + 56, bottom - 8, dark(SUIT, 0.55), 2.5, cap="round")     # the quill
+
+
+def _drop_option(fid, label, hammer_bottom, feather_bottom):
+    f = Fig(fid, 360, label)
+    f.hatch_ground(30, 570, GROUND)
+    f.line(40, START, 560, START, MUTED, W_GUIDE, GUIDE_DASH)
+    _hammer(f, 190, hammer_bottom)
+    _feather(f, 410, feather_bottom)
+    return f.svg()
+
+
+def opt_feather_first():
+    return _drop_option("fy16-opt-feather-first", "Vaihtoehto: Kuun pinnalla höyhen on jo maassa, mutta vasara on vielä ilmassa; katkoviiva "
+                        "näyttää korkeuden, jolta molemmat päästettiin.", 200, GROUND)
+
+
+def opt_hammer_first():
+    return _drop_option("fy16-opt-hammer-first", "Vaihtoehto: Kuun pinnalla vasara on jo maassa, mutta höyhen on vielä ilmassa; katkoviiva "
+                        "näyttää korkeuden, jolta molemmat päästettiin.", GROUND, 200)
+
+
+def opt_together():
+    return _drop_option("fy16-opt-together", "Vaihtoehto: Kuun pinnalla vasara ja höyhen ovat molemmat maassa yhtä aikaa; katkoviiva näyttää "
+                        "korkeuden, jolta molemmat päästettiin.", GROUND, GROUND)
+
+
+def opt_stay():
+    return _drop_option("fy16-opt-stay", "Vaihtoehto: Kuun pinnalla vasara ja höyhen pysyvät katkoviivan korkeudella eivätkä putoa.", START, START)
+
+
 FIGURES = {"hero": hero, "free-fall": free_fall, "vt-graph": vt_graph, "same-fall": same_fall, "two-planets": two_planets,
-           "apple": apple, "light-gates": light_gates}
+           "apple": apple, "light-gates": light_gates,
+           "opt-rising": opt_rising, "opt-flat": opt_flat, "opt-curve": opt_curve, "opt-falling": opt_falling,
+           "opt-feather-first": opt_feather_first, "opt-hammer-first": opt_hammer_first, "opt-together": opt_together, "opt-stay": opt_stay}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "free-fall": "reveals: the fall distances and speeds at 0–3 s",
@@ -253,4 +329,12 @@ REUSE = {
     "apple": "safe: the situation only, an apple falling from its branch towards the grass; no numbers",
     "light-gates": "safe: the set-up of two light gates and the 5,0 cm body, no readings",
     "two-planets": "safe: two (t,v) lines from the origin, grid crossings to read, no slopes written (vt-graph is the lesson figure)",
+    "opt-rising": "safe: one option of check-1 (a straight line rising from the origin), no verdict",
+    "opt-flat": "safe: one option of check-1 (a horizontal line), no verdict",
+    "opt-curve": "safe: one option of check-1 (a curve steepening from the origin), no verdict",
+    "opt-falling": "safe: one option of check-1 (a falling straight line), no verdict",
+    "opt-feather-first": "safe: one option of task fy1-6-L1-06 (the feather on the ground, the hammer still in the air), no verdict",
+    "opt-hammer-first": "safe: one option of task fy1-6-L1-06 (the hammer on the ground, the feather still in the air), no verdict",
+    "opt-together": "safe: one option of task fy1-6-L1-06 (both on the ground), no verdict",
+    "opt-stay": "safe: one option of task fy1-6-L1-06 (both still at the start level), no verdict",
 }

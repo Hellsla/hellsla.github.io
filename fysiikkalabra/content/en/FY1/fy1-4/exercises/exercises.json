@@ -55,19 +55,23 @@
       "choices": [
         {
           "text": "The line passes through the middle of the set of points, with points left on both sides of it.",
+          "figure": "fy1-4/pick-centre",
           "feedback": "Correct: the data points have random scatter, so the line is drawn close to all the points, with roughly as many points above it as below it. The line does not have to pass through any single point.",
           "correct": true
         },
         {
           "text": "The line is drawn through as many points as possible and the remaining points are ignored.",
+          "figure": "fy1-4/pick-most",
           "feedback": "A point may be ignored only if there is a justified reason, for example a gross error that has been identified. Deviating from the line is not enough, and every measurement tells you something about where the line is."
         },
         {
           "text": "The line is drawn through the first and the last point, because they mark the limits of the measured range.",
+          "figure": "fy1-4/pick-ends",
           "feedback": "A single point has as much measurement uncertainty as any other. If the line is tied to two end points, their error is carried over to the whole line, although the other points tell you about the position of the line just as much."
         },
         {
           "text": "The points are joined into a broken line, because every measurement is equally important.",
+          "figure": "fy1-4/pick-polyline",
           "feedback": "A broken line follows the measurement errors from one point to the next and is not a model. A fitted line describes the dependence between the quantities and smooths out the random scatter, so the points are not joined."
         }
       ]

@@ -2,7 +2,7 @@
 from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, WATER, WATER_LIGHT, GLASS, SAND, SAND_LIGHT, GRAIN,
                     ALUMINIUM, METAL_EDGE, IRON, HEAT, n)
 import math
-from figlib import PAPER
+from figlib import PAPER, COLD
 import herolib as H
 from figlib import COLD_LIGHT, GOOD_LIGHT, HEAT_LIGHT
 from herolib import grad, steel
@@ -224,8 +224,47 @@ def sinker():
     return f.svg()
 
 
+
+# Kuvavaihtoehdot (work queue 61.1), Ennuste 2: aluminium (solid line) and iron (dashed line), m against V. Same axes in every option.
+def _opt_mv(fid, label, al, fe, both=None):
+    f = Fig(fid, 380, label)
+    ax = Axes(f, (96, 320), (470, 70), x=(0, 40), y=(0, 360), xticks=[10, 20, 30, 40], yticks=[100, 200, 300],
+              xlabel=r"V\ (\text{cm}^3)", ylabel=r"m\ (\text{g})")
+    X, Y = ax.X, ax.Y
+    if both:
+        ax.line(both, COLD, 3)
+        f.tex(X(both[1][0]) + 10, Y(both[1][1]), r"\text{Al ja Fe}", "start", COLD, w=120)
+    else:
+        ax.line(al, COLD, 3)
+        ax.line(fe, INK, 3, dash="10 7")
+        f.tex(X(al[1][0]) + 10, Y(al[1][1]), r"\text{Al}", "start", COLD, w=70)
+        f.tex(X(fe[1][0]) + 10, Y(fe[1][1]), r"\text{Fe}", "start", INK, w=70)
+    return f.svg()
+
+
+def opt_same():
+    return _opt_mv("fy17-opt-same", "Vaihtoehto: alumiinin ja raudan massa tilavuuden funktiona esitetään samalla suoralla, joka kulkee origon kautta; "
+                   "suorat yhtyvät.", None, None, both=[(0, 0), (30, 160)])
+
+
+def opt_steeper():
+    return _opt_mv("fy17-opt-steeper", "Vaihtoehto: kaksi origon kautta kulkevaa suoraa; alumiinin suora on loiva ja raudan suora jyrkempi.",
+                   [(0, 0), (30, 81)], [(0, 0), (40, 315)])
+
+
+def opt_offset():
+    return _opt_mv("fy17-opt-offset", "Vaihtoehto: kaksi suoraa, jotka eivät kulje origon kautta vaan leikkaavat pystyakselin origon yläpuolella; "
+                   "raudan suora on jyrkempi.", [(0, 40), (30, 121)], [(0, 60), (38, 359)])
+
+
+def opt_shallower():
+    return _opt_mv("fy17-opt-shallower", "Vaihtoehto: kaksi origon kautta kulkevaa suoraa; raudan suora on loiva ja alumiinin suora jyrkempi.",
+                   [(0, 0), (40, 315)], [(0, 0), (30, 81)])
+
+
 FIGURES = {"hero": hero, "cubes": cubes, "graph": m_v_graph, "displacement": displacement, "cylinders-read": cylinders_read,
-           "gold-bar": gold_bar, "sinker": sinker}
+           "gold-bar": gold_bar, "sinker": sinker,
+           "opt-same": opt_same, "opt-steeper": opt_steeper, "opt-offset": opt_offset, "opt-shallower": opt_shallower}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "cubes": "reveals: the masses 5,0 g, 27 g and 79 g of 10 cm³ cubes",
@@ -234,4 +273,8 @@ REUSE = {
     "gold-bar": "safe: the bar's edges 10,0 cm, 5,0 cm and 2,0 cm (given in the task), no mass",
     "sinker": "safe: the situation only, a lead sinker on a fishing line under water; no numbers",
     "cylinders-read": "safe: two measuring cylinders before and after, levels to be read from a fine scale (displacement is the lesson figure)",
+    "opt-same": "safe: one option of Ennuste 2 (one common line through the origin), no verdict",
+    "opt-steeper": "safe: one option of Ennuste 2 (two lines through the origin, iron steeper), no verdict",
+    "opt-offset": "safe: one option of Ennuste 2 (two lines that do not pass through the origin), no verdict",
+    "opt-shallower": "safe: one option of Ennuste 2 (two lines through the origin, iron shallower), no verdict",
 }

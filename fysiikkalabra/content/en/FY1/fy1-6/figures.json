@@ -9,5 +9,13 @@
  "Kaavakuva: telineessä on kaksi valoporttia pystysuunnassa toistensa alapuolella. Kummassakin portissa valo kulkee lähettimestä vastaanottimeen. Ylhäällä pidikkeessä on 5,0 cm pitkä kappale, joka pudotetaan levosta porttien läpi. Portit on kytketty kelloon, joka mittaa valon katkeamisajan kummassakin portissa.": "Diagram: a stand holds two light gates, one below the other. In each gate light travels from a transmitter to a receiver. At the top a clamp holds a 5.0 cm long body, which is dropped from rest through the gates. The gates are connected to a timer that measures how long the light is cut off in each gate.",
  "portti 1": "gate 1",
  "portti 2": "gate 2",
- "kello": "timer"
+ "kello": "timer",
+ "Vaihtoehto: (t, v)-kuvaaja on suora, joka alkaa origosta ja nousee tasaisesti oikealle.": "Option: the (t, v) graph is a straight line that starts at the origin and rises steadily to the right.",
+ "Vaihtoehto: (t, v)-kuvaaja on vaakasuora suora kohdassa v = 20 m/s.": "Option: the (t, v) graph is a horizontal straight line at v = 20 m/s.",
+ "Vaihtoehto: (t, v)-kuvaaja on käyrä, joka alkaa origosta ja jyrkkenee oikealle mentäessä.": "Option: the (t, v) graph is a curve that starts at the origin and becomes steeper to the right.",
+ "Vaihtoehto: (t, v)-kuvaaja on suora, joka alkaa pystyakselin kohdasta v = 40 m/s ja laskee oikealle.": "Option: the (t, v) graph is a straight line that starts on the vertical axis at v = 40 m/s and falls to the right.",
+ "Vaihtoehto: Kuun pinnalla höyhen on jo maassa, mutta vasara on vielä ilmassa; katkoviiva näyttää korkeuden, jolta molemmat päästettiin.": "Option: on the Moon the feather is already on the ground but the hammer is still in the air; the dashed line shows the height from which both were released.",
+ "Vaihtoehto: Kuun pinnalla vasara on jo maassa, mutta höyhen on vielä ilmassa; katkoviiva näyttää korkeuden, jolta molemmat päästettiin.": "Option: on the Moon the hammer is already on the ground but the feather is still in the air; the dashed line shows the height from which both were released.",
+ "Vaihtoehto: Kuun pinnalla vasara ja höyhen ovat molemmat maassa yhtä aikaa; katkoviiva näyttää korkeuden, jolta molemmat päästettiin.": "Option: on the Moon the hammer and the feather are both on the ground at the same moment; the dashed line shows the height from which both were released.",
+ "Vaihtoehto: Kuun pinnalla vasara ja höyhen pysyvät katkoviivan korkeudella eivätkä putoa.": "Option: on the Moon the hammer and the feather stay at the height of the dashed line and do not fall."
 }

@@ -77,25 +77,30 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: two substances in the same coordinate system",
       "justify": true,
       "prompt": "The masses and volumes of pieces of aluminium and iron are measured, and the results are plotted in the same coordinate system with volume on the horizontal axis and mass on the vertical axis. What kind of lines do you get?",
       "choices": [
         {
           "text": "Two identical lines, because both substances are metals.",
+          "figure": "fy1-7/opt-same",
           "feedback": "What matters is the kind of substance, not whether it is a metal. The density of aluminium is $2.70\\,\\text{g/cm}^3$ and that of iron is $7.87\\,\\text{g/cm}^3$, so for the same volume the mass of iron is almost three times as large and its line is steeper."
         },
         {
           "text": "Two lines through the origin, and the iron line is steeper.",
+          "figure": "fy1-7/opt-steeper",
           "correct": true,
           "feedback": "Correct. At zero volume the mass is zero, so the lines start from the origin. The slope is the density, and the density of iron, $7.87\\,\\text{g/cm}^3$, is greater than that of aluminium, $2.70\\,\\text{g/cm}^3$, so for the same volume the iron piece has a greater mass and its line is steeper."
         },
         {
           "text": "Two lines that do not pass through the origin, because every object always has some minimum mass.",
+          "figure": "fy1-7/opt-offset",
           "feedback": "An object with zero volume contains no matter, so its mass is zero and the line passes through the origin. Only if a container or packaging is included do the measurement points shift upwards; this is covered later."
         },
         {
           "text": "The iron line is less steep, because iron is dense and less volume fits into it.",
+          "figure": "fy1-7/opt-shallower",
           "feedback": "The vertical axis shows mass. A dense substance has a lot of mass per unit of volume, so its mass grows quickly with volume and the line is steep, not shallow."
         }
       ]
