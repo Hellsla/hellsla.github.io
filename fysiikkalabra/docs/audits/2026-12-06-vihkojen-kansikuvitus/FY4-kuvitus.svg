@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180"><g transform="translate(4 4)">
+  <!-- ramp (inclined plane, about 28 degrees) with a cart -->
+  <path d="M10 166H128V100Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <g transform="translate(76 133) rotate(-28.4)">
+    <rect x="-20" y="-20" width="40" height="13" rx="3" fill="#d76a10" stroke="#1a4b2e" stroke-width="2.2"/>
+    <circle cx="-11" cy="-3.5" r="4.2" fill="#f7f3ec" stroke="#1a4b2e" stroke-width="2"/><circle cx="11" cy="-3.5" r="4.2" fill="#f7f3ec" stroke="#1a4b2e" stroke-width="2"/></g>
+  <path d="M10 166H212" fill="none" stroke="#1a4b2e" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- spring balance with a hanging mass -->
+  <circle cx="172" cy="16" r="6" fill="none" stroke="#1a4b2e" stroke-width="2.2"/>
+  <rect x="162" y="22" width="20" height="78" rx="5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2"/>
+  <g stroke="#1a4b2e" stroke-width="1.6" stroke-linecap="round"><path d="M162 36h7M162 48h5M162 60h7M162 72h5M162 84h7"/></g>
+  <path d="M172 100v10" stroke="#1a4b2e" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="160" y="110" width="24" height="24" rx="3" fill="#d76a10" stroke="#1a4b2e" stroke-width="2.2"/>
+  <!-- ball -->
+  <circle cx="198" cy="153" r="11" fill="#d76a10" stroke="#1a4b2e" stroke-width="2.2"/>
+</g></svg>
