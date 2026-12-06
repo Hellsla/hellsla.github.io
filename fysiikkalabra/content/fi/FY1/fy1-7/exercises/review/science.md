@@ -1,23 +1,21 @@
-VERDICT: FAIL
-CONTENT-HASH: 275d3ee5e35974d6
+VERDICT: PASS
+CONTENT-HASH: 6477441396225715
 
 ## Blocking
-- content/fi/FY1/fy1-7/exercises/exercises.json:132 (fy1-7-L1-10) — A (scope and assessment): the task cannot be answered without the density of air. The task does not give it. The lesson's density table has no gas (pine to gold), and nothing else in the lesson supplies it. A level-1 student without that value can only guess between $10^{1}$ and $10^{2}$, so the task tests prior knowledge the course does not teach. — Give the value in the task ("Ilman tiheys huoneenlämmössä on noin $1{,}2\,\text{kg/m}^3$"), or make it a MAFY lookup with a hint, as L1-09 is. Then rewrite the $10^{1}$ feedback so it names a calculation error, for example the density misread as $0{,}12$, or the height taken as $0{,}3\,\text{m}$.
 
 ## Polish
-- exercises.json:143 (L1-10, $10^{1}$ feedback) — "MAFYn mukaan ilman tiheys on $1{,}29\,\text{kg/m}^3$" is the value at $0\,{}^\circ\text{C}$, and the condition is not stated. The solution does state it. Add "$0\,{}^\circ\text{C}$:ssa", or use about $1{,}2\,\text{kg/m}^3$ at room temperature.
-- solutions.md:392 (L1-10, Oletukset) — The height range 2,5…3,5 m is defensible. A 4 m classroom in an old school would give $310\,\text{kg}$, which is $10^{3}$. A note that the result is near the edge would make R2 honest.
-- solutions.md (L3-05, Vastaus) — "massa $520\,\text{g}$ … tarkkoja arvoja" is not supported for a measured casting. The three significant figures still hold, because $520 - 270 = 250$.
+- exercises.json:143 (fy1-7-L1-10, option $10^{1}\,\text{kg}$): the task now gives $\rho = 1{,}29\,\text{kg/m}^3$, so guessing $0{,}1\,\text{kg/m}^3$ means ignoring the given value. The feedback should say exactly that ("tehtävässä annettu tiheys on jätetty käyttämättä"), not "MAFYn mukaan". The arithmetic ($0{,}1 \cdot 180 = 18\,\text{kg}$) is right.
+- solutions.md:407 (L1-10): "ilma on tuhat kertaa vettä ohuempaa". The factor is about 780. "Ohuempaa" could read as "harvempaa" ("noin tuhat kertaa harvempaa").
 
 ## Checked
-- Recomputed all 22 numeric answers in one script with my own formulas. Every one agrees with answers.py:
-  - L2-05: fit through the origin, 2,705.
-  - L2-06: slope 920,5 kg/m³, intercept 85,0 g.
-  - L2-09: Earth 5493 kg/m³ (−0,4 %); Saturn 619 kg/m³ (−9,9 %).
-  - L2-10: 2700 kg/m³; prediction 25,0 kg.
-  - L3-04: 11,3 g/cm³ against 9,42 g/cm³, −16,7 %.
-  - L3-05: 39,9 cm³.
-- L1-10 numbers: $1{,}29\cdot180 = 232\,\text{kg}$ gives $10^{2}$, and R1 holds (mantissa 2,3). The extremes 180 kg and 271 kg both give $10^{2}$ (R2). The $10^{3}$ distractor (30 m height, 2322 kg) and the $10^{5}$ distractor (a room of water, $1{,}8\cdot10^{5}$ kg) are right and each names its error.
-- L2-09 physics: the oblateness explanation is right. Earth's equatorial sphere overestimates the volume by about 0,3 %, consistent with the 0,4 % gap.
-- L3-01 b) is right: only the copper body must be hollow. L3-02 b) is right: the plain mean is too large, and bubbles lower the density.
-- 360 px layout passed in the deterministic checks.
+- Round-2 finding fixed: the L1-10 task text gives $\rho = 1{,}29\,\text{kg/m}^3$, and the solution uses the same value. It notes MAFY's $0\,{}^\circ\text{C}$ value and the $15\,{}^\circ\text{C}$ value $1{,}226$.
+- L1-10 recomputed: $m = \rho A h = 1{,}29 \cdot 60 \cdot 3 = 232\,\text{kg}$, so $10^{2}$. R1 holds (mantissa 2,3).
+- R2 holds: the extremes $1{,}2 \cdot 60 \cdot 2{,}5 = 180$ and $1{,}29 \cdot 60 \cdot 3{,}5 = 271\,\text{kg}$ give mantissas 1,8 and 2,7. The answers.py assert passes. The ranges $h = 2{,}5\ldots3{,}5\,\text{m}$ and $\rho = 1{,}2\ldots1{,}29$ are defensible.
+- L1-10 distractors are all right: $h = 30\,\text{m}$ gives $2{,}3\cdot10^{3}$; water gives $1{,}8\cdot10^{5}$. Exactly one option is correct, and its feedback ("satoja kiloja") is right.
+- L1-10 solution: symbols first ($m = \rho A h$), the head estimate and then the exact calculation, and a real reasonableness check.
+- Recomputed every answer in one script, matching answers.py: L1-01…L1-09, L2-01…L2-10 and L3-01…L3-05 (e.g. 11,3; 94,5; 400; 1800; 920; 1,93; 1,975; 8900; 788; 3,32; 4,42; 71,1; 11,3/9,42/−16,7 %; 39,9).
+- L2-09 recomputed: Earth $5493\,\text{kg/m}^3$ (−0,4 % from NASA), Saturn $619$ (−9,9 %). The oblateness explanation is right.
+- L2-10 recomputed: the slope is $2{,}700\,\text{kg/l}$, and the prediction $2{,}70 \cdot 9{,}26 = 25{,}0\,\text{kg}$.
+- L2-05 and L2-06 fits: slopes 2,706 and 0,9205, intercept 85 g. L2-03 figure description: 40 → 50 ml.
+- The multiple-choice feedback of L1-06 and L1-07 is right, the L2-08 order B, D, A, C is right, and the scope stays inside FY1 (ρ = m/V, linear model).
+- The content hash is the same at the start and the end.
