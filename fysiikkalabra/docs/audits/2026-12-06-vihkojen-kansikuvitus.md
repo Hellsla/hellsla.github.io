@@ -67,8 +67,9 @@ What follows from them:
 - 2: one drawn SVG style for the whole series; the Canva-generated FY1, FY2, FY4 and FY5 illustrations are redrawn.
 - 4: a different illustration on each part's cover. The published books have 29 parts per language (FY1 2, FY2 2, FY3–FY7
   4 each, FY8 5; `booklets/booklets.json`), so 29 drawings are needed; four exist. Each should show something from that
-  part's own chapters. Whether the English part uses the same drawing was not asked; the drawings have no text, so the
-  same file fits both languages.
+  part's own chapters. The drawings have no text, so the same file fits both languages. Told in the
+  chat that this session assumed the English cover of each part uses the same drawing as the Finnish one, the teacher
+  answered, word for word: "yes".
 - 5: the four drawings that exist (FY3, FY6, FY7 and FY8, part 1) are approved by the teacher as drawn in commit 49fc39ed.
   The answer covers only these four: the 25 drawings still to be made have not been seen by the teacher.
 
