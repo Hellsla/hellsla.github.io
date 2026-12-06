@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180"><g transform="translate(2 2)">
+  <!-- wind turbine: tower, hub, three blades -->
+  <path d="M54 172L51 82h6L60 172Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <g fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M50 72Q52 40 54 8Q58 40 58 72Z"/><path d="M50 72Q52 40 54 8Q58 40 58 72Z" transform="rotate(120 54 76)"/><path d="M50 72Q52 40 54 8Q58 40 58 72Z" transform="rotate(240 54 76)"/></g>
+  <circle cx="54" cy="76" r="6" fill="#d76a10" stroke="#1a4b2e" stroke-width="2.2"/>
+  <!-- light bulb -->
+  <g fill="none" stroke="#d76a10" stroke-width="2.2" stroke-linecap="round"><path d="M156 8v-4M134 16l-3-3M178 16l3-3M126 40h-5M186 40h5"/></g>
+  <path d="M148 64c-1-6-13-10-13-22a22 22 0 0 1 44 0c0 12-12 16-13 22Z" fill="#f7f3ec" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M150 62l-3-14 5 5 5-6 5 6 5-5-3 14" fill="none" stroke="#d76a10" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="147" y="64" width="20" height="12" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- solar panel on a stand -->
+  <path d="M112 150L204 138L214 116L124 126Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <g stroke="#1a4b2e" stroke-width="1.6" stroke-linecap="round"><path d="M143 124L136 146M165 122L160 143M187 119L184 141M118 138L209 127"/></g>
+  <path d="M164 142V168M146 170H182" fill="none" stroke="#1a4b2e" stroke-width="2.4" stroke-linecap="round"/>
+</g></svg>
