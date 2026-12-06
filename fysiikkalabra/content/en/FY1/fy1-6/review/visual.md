@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: bf57d6262e228d0e
+CONTENT-HASH: 5ac6752f1770926b
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] model answer — "In air air resistance" reads awkwardly (older text) — "In air, air resistance".
+- [Minor] Concept task at 1280 px — after a wrong choice the feedback opens under the chosen card in the left column of the 2-by-2 option grid, so the neighbouring card stretches with an empty area; a feedback row spanning both columns would read more evenly (shared component).
+- [Minor] option figures at 390 px — axis and tick labels render about 10 px (figures 274 px wide); legible but small.
 
 ## Checked
-- Delta: lesson.md air-resistance wording (Key idea, Stop and think, Common misconception, Summary) and inquiry.json (model: buoyancy, criterion, model answer).
-- Opened fy1-6-theory-1280-1 (paragraph and Stop and think beside figure 4): layout intact, figures in place, no clipping.
-- Opened fy1-6-open-exercises-1280-4 (solutions open): layout intact. Figures unchanged.
-- Quantities in LaTeX; terminology consistent (air resistance, acceleration of free fall).
+- Delta: the four new option figures (opt-rising, opt-flat, opt-curve, opt-falling) and `"layout": "figures"` in the Concept task of Test and assess.
+- Opened fy1-6-stage-tarkista-390-1.png (options stacked with graphs, same axes $v$ (m/s) and $t$ (s) in all, nothing clipped, no overflow).
+- Opened fy1-6-open-tarkista-1280-1.png (reflection task with solution open, self-assessment row, option grid with feedback open: layout intact).
+- Opened fy1-6-fig-16-390.png (descending line; axes, units and ticks clear).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

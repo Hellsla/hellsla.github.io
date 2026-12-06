@@ -45,6 +45,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: which line describes the trolley",
       "prompt": "The position $s$ of a trolley was measured from the start of the track as a function of time $t$ at six moments, $t = 1\\,\\text{s},\\ 2\\,\\text{s},\\ \\dots,\\ 6\\,\\text{s}$. The positions were $0.6$, $0.8$, $1.6$, $2.1$, $2.4$ and $2.9\\,\\text{m}$. The trolley was pushed off from the position $s = 0$ at $t = 0$, and after that it moved steadily. Which line describes the motion of the trolley best?",
       "justify": true,
@@ -55,15 +56,18 @@
       "choices": [
         {
           "text": "A broken line that joins the successive data points and so passes through every data point.",
+          "figure": "fy1-4/opt-poly",
           "feedback": "The example data refute this. The segments of the broken line would rise with slopes $0.2$, $0.8$, $0.5$, $0.3$ and $0.5\\,\\text{m/s}$, as if the trolley kept changing its speed. The line also follows the random errors. In the experiment, a line with a slope of about $0.5\\,\\text{m/s}$ passes close to all the points."
         },
         {
           "text": "A line through the origin that passes close to all the points and has points on both sides of it.",
+          "figure": "fy1-4/opt-fit",
           "correct": true,
           "feedback": "The example data support this: the mean deviation $d$ is smallest when the slope is about $0.5\\,\\text{m/s}$ ($d \\approx 0.12\\,\\text{m}$), and there are points on both sides of the line. The line does not pass through any single point, but it describes the steady motion of the trolley."
         },
         {
           "text": "A line through the origin and the first data point $(1\\,\\text{s};\\ 0.6\\,\\text{m})$.",
+          "figure": "fy1-4/opt-first",
           "feedback": "The example data refute this. The slope of the line would be $0.60\\,\\text{m/s}$, and the mean deviation would grow to $0.44\\,\\text{m}$, about four times as large as for the best line ($0.12\\,\\text{m}$). A single point contains its own error, and it should not decide the line alone."
         }
       ]

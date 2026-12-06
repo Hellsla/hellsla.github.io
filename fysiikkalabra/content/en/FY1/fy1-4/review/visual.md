@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e4054865144dd889
+CONTENT-HASH: 87a966eb725edd2e
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json (explanation task, prompt) — the prompt now has four sentences; the new question about experiment 3 is well placed last and the model answer and the fifth criterion answer it. No fix needed.
+- [Minor] Prediction 1 at 1280 px — the three option cards sit in a 2+1 grid, leaving an empty cell beside the third card; fine for options of one task, but a single column or three across would look tidier.
+- [Minor] option figures at 390 px — axis labels ($s$ (m), $t$ (s), ticks) render at about 10 px because the figures are 274 px wide; legible but small. Larger option figures would help if the shared component allows.
 
 ## Checked
-- Delta: inquiry.json only (the explanation task's prompt gains "Does a straight line fit the data of experiment 3, and how could you tell?"). The text carries no new number or unit; the model answer was already in the page.
-- Opened fy1-4-open-tarkista-1280-4.png (the optional Explanation task row and the self-assessment below it): the closed task box and the layout around it are intact, nothing clipped, no overflow.
-- The prompt text sits in the shared task component; figures and lesson.md are unchanged.
+- Delta: the three new option figures (opt-poly, opt-fit, opt-first) in the Prediction 1 choice, with `"layout": "figures"`.
+- Opened fy1-4-stage-ennusta-390-1.png (options with figures stacked, text and graphs clear, nothing clipped, no overflow).
+- Opened fy1-4-open-ennusta-1280-1.png (the options in the grid, "More predictions" box below intact).
+- Opened fy1-4-fig-4-390.png (axes with units, ticks, points as markers distinct from the fitted line, honest scale).
+- The figure descriptions are in the approved-figure data; the option texts and feedback carry units as LaTeX.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

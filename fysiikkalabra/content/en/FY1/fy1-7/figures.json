@@ -12,5 +12,9 @@
  "ennen": "before",
  "jälkeen": "after",
  "Kuvitus: kultaharkko pöydällä, harkon mitat 10,0 cm, 5,0 cm ja 2,0 cm on merkitty mittaviivoin.": "Illustration: a gold bar on a table; its dimensions 10.0 cm, 5.0 cm and 2.0 cm are marked with dimension lines.",
- "Kuvitus: onkisiima järvessä. Pinnalla kelluu koho, jonka punainen yläosa on veden yläpuolella ja valkoinen alaosa veden alla, ja siiman alapäässä veden alla on harmaa pisaranmuotoinen lyijypaino ja koukku.": "Illustration: a fishing line in a lake. A float floats on the surface with its red top above the water and its white bottom under it, and at the lower end of the line under the water there is a grey drop-shaped lead sinker and a hook."
+ "Kuvitus: onkisiima järvessä. Pinnalla kelluu koho, jonka punainen yläosa on veden yläpuolella ja valkoinen alaosa veden alla, ja siiman alapäässä veden alla on harmaa pisaranmuotoinen lyijypaino ja koukku.": "Illustration: a fishing line in a lake. A float floats on the surface with its red top above the water and its white bottom under it, and at the lower end of the line under the water there is a grey drop-shaped lead sinker and a hook.",
+ "Vaihtoehto: alumiinin ja raudan massa tilavuuden funktiona esitetään samalla suoralla, joka kulkee origon kautta; suorat yhtyvät.": "Option: the mass of aluminium and of iron as a function of volume is shown by one straight line through the origin; the lines coincide.",
+ "Vaihtoehto: kaksi origon kautta kulkevaa suoraa; alumiinin suora on loiva ja raudan suora jyrkempi.": "Option: two straight lines through the origin; the aluminium line is gentle and the iron line is steeper.",
+ "Vaihtoehto: kaksi suoraa, jotka eivät kulje origon kautta vaan leikkaavat pystyakselin origon yläpuolella; raudan suora on jyrkempi.": "Option: two straight lines that do not pass through the origin but cross the vertical axis above it; the iron line is steeper.",
+ "Vaihtoehto: kaksi origon kautta kulkevaa suoraa; raudan suora on loiva ja alumiinin suora jyrkempi.": "Option: two straight lines through the origin; the iron line is gentle and the aluminium line is steeper."
 }

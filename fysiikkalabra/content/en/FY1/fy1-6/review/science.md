@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bf57d6262e228d0e
+CONTENT-HASH: 5ac6752f1770926b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only (wording, no numbers): lesson.md:55, the pysahdy answer, the common misconception, the summary bullet, inquiry.json check-3 criterion 2 and model answer, and the sim `model` box.
-- My earlier polish item is resolved: the rule "the lighter of two objects of the same size at the same speed is slowed more" now keeps its condition, and the feather case is explained separately by its large surface and small mass. Both claims are correct at FY1 level (C).
-- Summary bullet now states the same-size, same-speed condition; consistent with the theory, misconception, check-3 criterion and model answer (guardrail 6).
-- Sim `model` box: "buoyancy is ignored" matches sim.js, where dv/dt = g − (K/m)v² has no buoyancy term; wind and spin are still ignored. The added limit is true and does not mislead.
-- No new numbers, formulas or options, so no recomputation was needed. Earlier checks still hold for the unchanged files.
-- Content hash bf57d6262e228d0e at start and end.
+- Delta only: inquiry.json check-1 (Concept) gained `layout: figures` and one figure per option (opt-rising, opt-flat, opt-curve, opt-falling); option texts, feedback and correct flag are unchanged.
+- opt-rising (correct): the line from (0, 0) to (4.25 s, 41.7 m/s) has slope G = 9.81 m/s², so it is v = gt from rest, as the option says.
+- opt-flat: a horizontal line at 20 m/s; it shows constant speed, the misconception that its feedback corrects.
+- opt-curve: v = 2.4t² m/s starts at the origin and gets steeper, so it shows an increasing acceleration, as the option and its feedback describe. It stays within the axes (43.4 m/s at 4.25 s).
+- opt-falling: a straight line from 40 m/s down to 4 m/s; it shows the "graph as the path" misconception named in the feedback.
+- All four use the same axes (t 0–4.4 s, v 0–44 m/s) and the same colour. Only the shape differs, so the figures reveal no verdict. Exactly one option is correct.
+- Hash 5ac6752f1770926b (--lang en) at start and end.

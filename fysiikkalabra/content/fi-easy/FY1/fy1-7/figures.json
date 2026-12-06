@@ -12,5 +12,9 @@
  "ennen": "ennen",
  "jälkeen": "jälkeen",
  "Kuvitus: kultaharkko pöydällä, harkon mitat 10,0 cm, 5,0 cm ja 2,0 cm on merkitty mittaviivoin.": "Kuvitus: kultaharkko on pöydällä. Harkon mitat ovat 10,0 cm, 5,0 cm ja 2,0 cm. Mitat on merkitty viivoilla.",
- "Kuvitus: onkisiima järvessä. Pinnalla kelluu koho, jonka punainen yläosa on veden yläpuolella ja valkoinen alaosa veden alla, ja siiman alapäässä veden alla on harmaa pisaranmuotoinen lyijypaino ja koukku.": "Kuvitus: onkisiima on järvessä. Pinnalla kelluu koho. Sen punainen yläosa on veden yläpuolella ja valkoinen alaosa veden alla. Siiman päässä veden alla on harmaa lyijypaino ja koukku."
+ "Kuvitus: onkisiima järvessä. Pinnalla kelluu koho, jonka punainen yläosa on veden yläpuolella ja valkoinen alaosa veden alla, ja siiman alapäässä veden alla on harmaa pisaranmuotoinen lyijypaino ja koukku.": "Kuvitus: onkisiima on järvessä. Pinnalla kelluu koho. Sen punainen yläosa on veden yläpuolella ja valkoinen alaosa veden alla. Siiman päässä veden alla on harmaa lyijypaino ja koukku.",
+ "Vaihtoehto: alumiinin ja raudan massa tilavuuden funktiona esitetään samalla suoralla, joka kulkee origon kautta; suorat yhtyvät.": "Vaihtoehto: alumiinin ja raudan massa tilavuuden funktiona on sama suora, joka kulkee origon kautta. Suorat ovat päällekkäin.",
+ "Vaihtoehto: kaksi origon kautta kulkevaa suoraa; alumiinin suora on loiva ja raudan suora jyrkempi.": "Vaihtoehto: kaksi suoraa, jotka kulkevat origon kautta. Alumiinin suora on loiva ja raudan suora jyrkempi.",
+ "Vaihtoehto: kaksi suoraa, jotka eivät kulje origon kautta vaan leikkaavat pystyakselin origon yläpuolella; raudan suora on jyrkempi.": "Vaihtoehto: kaksi suoraa, jotka eivät kulje origon kautta. Ne leikkaavat pystyakselin origon yläpuolella. Raudan suora on jyrkempi.",
+ "Vaihtoehto: kaksi origon kautta kulkevaa suoraa; raudan suora on loiva ja alumiinin suora jyrkempi.": "Vaihtoehto: kaksi suoraa, jotka kulkevat origon kautta. Raudan suora on loiva ja alumiinin suora jyrkempi."
 }
