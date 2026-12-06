@@ -396,3 +396,7 @@ Koskee 14 kertausjakson `kartta`-kuvaa × fi, en, fi-easy (42 kuvaa). Päätöks
 
 ## 61. Kuvavaihtoehdot monivalintoihin (opettaja 2026-12-06 koordinaattorin chatissa: "Haluan näitä kuvia kaikkialle mihin sopii"; suunnitelma `docs/audits/2026-12-06-kuvavaihtoehdot-suunnitelma.md`)
 61.0 **Varattu: claude/kuvavaihtoehdot-suunnitelma** Suunnitelma (vain md, luonnos-PR): missä `layout: "figures"` on nyt, mihin se sopii, kuvien tuotanto, katselmointiportti, PR-jako ja kysymykset opettajalle. Toteutuskohdat 61.1– kirjataan opettajan vastausten jälkeen.
+
+## 63. YO-vastaavuus: sivusto vastaamaan yo-kokeiden K2019–S2026 painotuksia (opettaja 2026-12-06 koordinaattorin chatissa; suunnitelma `docs/audits/2026-12-06-yo-vastaavuus-suunnitelma.md`)
+Numero 63, koska 62 on varattu avoimessa PR:ssä #1139 (Tarjousapuri). Kaikki tehtävät omia; YTL:n tehtäviä tai hyvän vastauksen piirteitä ei kopioida eikä kirjata.
+63.0 **Varattu: claude/yo-vastaavuus-suunnitelma** Suunnitelma (vain md, luonnos-PR): löydökset rakenteesta, sovitus jonoon, vaiheen 1 PR-jako, vaiheiden 2–3 karkea jako, kysymykset opettajalle. Toteutuskohdat 63.1– kirjataan opettajan vastausten jälkeen; mitään sisältöä ei kirjoiteta ennen sitä.
