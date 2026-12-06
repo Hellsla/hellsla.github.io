@@ -2,13 +2,13 @@
 Usage: python scripts/test_home.py [site]
 
 For every language, from the pages that are actually in site/ (so nothing here hardcodes a publication count):
-  - the compact front page (teacher 2026-11-03, "tiivistä etusivu"): the heading and one line under it, then the
-    module list in two columns; on the left the modules with a published lesson in that language (except those the
-    teacher keeps under Tulossa, curriculum.json "_front_page"), on the right Tulossa (dimmed) and the school's own
-    courses under the school's name; no counts, credits, required/optional, "Avaa moduuli →", Käsitetakomo or study
-    guide there
-  - every row is one link, to its module page, with icon, code, title and the Miksi question (whole in its title),
-    the arrow hidden from screen readers; the module page's lesson links all resolve (two clicks to a lesson)
+  - the bento front page (restyle 1a, teacher 2026-12-06, B 287; before it the compact rows of 2026-11-03): the
+    heading and one line under it, the large tile's place (the first published chapter, static, no button), then one
+    tile per course: every national module, and under the school's logo every school course this language has, Ahjo's
+    courses last; no Tulossa list, no planned greyed rows, no work-in-progress badge; no counts, credits,
+    required/optional, "Avaa moduuli →", Käsitetakomo or study guide there
+  - every tile is one link, to its course page, with its icon (inline, without the icon file's cream square), code or
+    name, title and the whole Miksi question; the module page's lesson links all resolve (two clicks to a lesson)
   - the <title>, og:title and description stay as they were; the header links Näin opiskelet and Sivustosta (the study guide, now at
     its own page nain-opiskelet.html since 2026-11-04, renewed 2026-11-08: three parts and the problem-solving map) and the footer Sivustosta (the teacher's text,
     content/<lang>/tietoa.md); no page links to the teacher's portfolio (teacher 2026-11-04)
@@ -17,7 +17,7 @@ For every language, from the pages that are actually in site/ (so nothing here h
   - the course page's investigation bank (teacher 2026-10-31): every investigation with its topic, F/E levels and
     modes, the filter form hidden without scripts, and in a browser a search that hides all and "Näytä kaikki" that
     brings all back; the TVT-ohjeet it lists are published pages
-  - Lukiokohtaiset opintojaksot (teacher 2026-10-30, local-courses.json): in the right column after Tulossa, one row
+  - Lukiokohtaiset opintojaksot (teacher 2026-10-30, local-courses.json): under the school's logo, one tile
     and one link per course this language has, no local course among the national rows; its page names itself
     school-specific and says what is still planned,
     and links only chapters published in that language; a language without the course has the note
@@ -28,19 +28,19 @@ For every language, from the pages that are actually in site/ (so nothing here h
     marked only in Teoriatiivistelmä; in a browser the card turns by keyboard, the marks go to localStorage
     ruukkilabra:kortit (three "Osasin" in a row leave the deck), the popover closes with Esc, the deck shows on the
     module and Sovella pages, and kasitteet.html reads its parameters (old ?kurssi= too)
-Then in a browser, at 360, 390, 768, 1440 and 1920 px: no horizontal scroll, the header on one row, module titles
-not cut, header and catalogue targets at least 44 px, and at 390 x 844 the module list starts in the first screen;
-from 700 px two columns with rows at most 64 px and the question on one line, below it the whole question; the arrow
-shows on hover only; at 1440 x 900 and 1920 x 1080 the whole front page fits without scrolling.
+Then in a browser, at 360, 390, 768, 1440 and 1920 px: no horizontal scroll, the header on one row, titles and
+questions not cut, header and tile targets at least 44 px, and at 390 x 844 the first module tile starts in the first
+screen; one column of tiles under 560 px, two from 560 px, four from 1000 px, the tiles of a row equally tall; the
+page may scroll (B 287 K1), but at 1440 x 900 the large tile and every module's tile are in the first screen; hover
+and keyboard focus mark a tile.
 Exit status 1 on any failure."""
 import json, re, sys, pathlib, html as _h
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
-import ahjo, i18n, investigations, local_courses, units
+import ahjo, i18n, investigations, jaksot, local_courses, units
 
 SITE = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "site")
 curriculum = {k: v for k, v in json.loads((ROOT / "curriculum.json").read_text()).items() if not k.startswith("_")}
-COMING = json.loads((ROOT / "curriculum.json").read_text()).get("_front_page", {}).get("coming", [])
 fails = 0
 
 
@@ -60,30 +60,28 @@ for lang in i18n.languages():
     home = (out / "index.html").read_text()
     published = {p.stem for p in out.glob("*.html")}
     live = [c for c, m in curriculum.items() if any(l["id"] in published for l in m["lessons"])]
-    ROW = r'<li><a class="mod-row( coming)?" href="(\w+)\.html">(.*?)</a></li>'
-    left = re.search(r'<div class="mod-cols"><ul class="mod-list">(.*?)</ul><div class="mod-side">', home, re.S)
-    rows = re.findall(ROW, left.group(1), re.S) if left else []
-    codes = [c for _, c, _ in rows]
-    want_left = [c for c in live if c not in COMING]
-    expect(f"{lang}: the left column lists the modules with published lessons, in order", codes == want_left and not any(d for d, _, _ in rows), f"{codes} != {want_left}")
-    upcoming = re.search(r'<ul class="mod-list up-list">(.*?)</ul>', home, re.S)
-    up_rows = re.findall(ROW, upcoming.group(1), re.S) if upcoming else []
-    up = [c for _, c, _ in up_rows]
-    expect(f"{lang}: the other modules are dimmed under Tulossa, linked to their pages", up == [c for c in curriculum if c not in want_left] and all(d for d, _, _ in up_rows), up)
-    if not [c for c in curriculum if c not in want_left]:  # every module published (teacher 2026-11-04: FY6–FY8 out of Tulossa)
-        expect(f"{lang}: no Tulossa heading when every module is published; the school's courses head the right column",
-               not upcoming and T("site.upcoming") not in home[home.find('class="mod-cols"'):] and re.search(r'<div class="mod-side">(<h3 class="mod-group mod-school"><img [^>]+></h3><ul class="mod-list local-list">|</div>)', home) is not None)
-    else: expect(f"{lang}: Tulossa and the school's courses in the right column, under small headings",
-           bool(upcoming) and re.search(r'<div class="mod-side"><h3 class="mod-group">' + re.escape(T("site.upcoming")) + '</h3><ul class="mod-list up-list">', home) is not None)
-    mods = {c: (r, curriculum[c]["title"]) for _, c, r in rows + up_rows}
-    for li in re.findall(r"<li><a .*?</li>", home[home.find('class="mod-cols"'):], re.S):
-        expect(f"{lang}: one link per row ({li[:40]})", len(re.findall(r"<a ", li)) == 1)
+    TILE = r'<li><a class="tile" href="([^"]+)">(.*?)</a></li>'
+    grid = re.search(r'<ul class="tiles">(.*?)</ul>', home, re.S)
+    mtiles = re.findall(TILE, grid.group(1), re.S) if grid else []
+    codes = [h[:-5] for h, _ in mtiles]
+    expect(f"{lang}: every module has its tile, in the curriculum's order (B 287: every course shows)", codes == list(curriculum), codes)
+    main_home = home[home.find("<main"):home.find("</main>")]
+    for gone in ('up-list', 'plan-list', 'wip-badge', 'mod-row', 'class="tile coming', 'mod-soon'):
+        expect(f"{lang}: no Tulossa list, planned grey row or work-in-progress badge on the front page ({gone})", gone not in main_home)
+    # the large tile's place (restyle 1a): the first published chapter of the first module that has one, static, one link, no button
+    first = next(((c, i, l) for c, m in curriculum.items() for i, l in enumerate(m["lessons"], 1) if l["id"] in published), None)
+    big = re.search(r'<a class="tile tile-start" href="([\w-]+)\.html"><span class="mod-code">([^<]+)</span><span class="tile-start-title">([^<]+)</span></a><ul class="tiles">', home)
+    expect(f"{lang}: the large tile before the modules' tiles names the first published chapter and links it",
+           (not first and not big) or (bool(big) and big.group(1) == first[2]["id"] and big.group(2) == f'{first[0]} · {_h.escape(T("site.chapter_n", n=first[1]))}'
+                                        and big.group(3) in (out / f'{first[2]["id"]}.html').read_text()), big and big.groups())
+    mods = {c: (r, curriculum[c]["title"]) for c, (_, r) in zip(codes, mtiles)}
+    for li in re.findall(r"<li><a .*?</li>", home[home.find('class="catalogue"'):], re.S):
+        expect(f"{lang}: one link per tile ({li[:40]})", len(re.findall(r"<a ", li)) == 1)
     for code, (r, _) in mods.items():
         q = T("site.module_question." + code)
-        expect(f"{lang} {code}: the row has its icon, code, title and Miksi question (whole in title), the arrow hidden",
-               f'<span class="mod-code">{code}</span>' in r and f'<span class="mod-q" title="{_h.escape(q)}">{_h.escape(q)}</span>' in r
-               and '<span class="mod-go" aria-hidden="true">' in r and r.startswith("<img"), r[:300])
-    for code in codes:
+        expect(f"{lang} {code}: the tile has its icon, code, title and the whole Miksi question",
+               f'<span class="mod-code">{code}</span>' in r and f'<span class="mod-q">{_h.escape(q)}</span>' in r and r.startswith('<svg class="mod-icon" aria-hidden="true"'), r[:300])
+    for code in live:
         slots = curriculum[code]["lessons"]; done = sum(l["id"] in published for l in slots)
         mod = (out / f"{code}.html").read_text()
         hrefs = [h for h in re.findall(r'<li class="live[^"]*">.*?<a href="([^"]+)"', mod) if "kasitteet.html" not in h]   # the card links: below
@@ -117,8 +115,8 @@ for lang in i18n.languages():
            and f'<meta name="description" content="{_h.escape(T("site.home_description"))}">' in home)
     expect(f"{lang}: no sample lesson and no call to action on the front page",
            not re.search(r'class="(featured[^"]*|actions|button|quiet-link)"', home), re.findall(r'class="(featured[^"]*|actions|button|quiet-link)"', home)[:3])
-    intro = re.search(r'<section class="home-intro"[^>]*><div class="intro-title"><h1 id="h-intro">(.*?)</h1><p class="wip-badge" title="[^"]+">(?:[^<]+)</p></div><p class="lead">(.*?)</p>(?:<img class="intro-school" [^>]+>)?</section>', home)
-    expect(f"{lang}: the heading with its work-in-progress badge and one line under it, then the module list",
+    intro = re.search(r'<section class="home-intro"[^>]*><h1 id="h-intro">(.*?)</h1><p class="lead">(.*?)</p></section>', home)
+    expect(f"{lang}: the heading and one line under it, then the tiles",
            bool(intro) and intro.group(1) == T("site.home_h1") and intro.group(2) == T("site.home_sub") and home.find('class="catalogue"') > intro.end())
     hdr = re.search(r'<header class="top">.*?</header>', home, re.S).group(0); ftr = re.search(r'<footer class="bottom">.*?</footer>', home, re.S).group(0)
     expect(f"{lang}: the header links Näin opiskelet and Lukuvinkit in that order, no Moduulit on the front page (teacher 2026-11-04)",
@@ -169,23 +167,28 @@ for lang in i18n.languages():
            and not [p.name for p in out.glob("*.html") if '<header class="top">' in p.read_text() and 'class="nav-study"' not in p.read_text()])
     expect(f"{lang}: Kirjavinkit (lukuvinkit.html) holds only the books, no study guide (teacher 2026-11-04)", "study-steps" not in rp and "stuck-map" not in rp)
     local = local_courses.load(lang); everywhere = local_courses.load()
-    sec = re.search(r'<ul class="mod-list local-list">(.*?)</ul>', home, re.S)
+    sec = re.search(r'<ul class="tiles local-tiles">(.*?)</ul>', home, re.S)
+    ltiles = re.findall(TILE, sec.group(1), re.S) if sec else []
+    acourses = [ahjo.course_page(c["code"]) for c in ahjo.load(lang)["courses"]] if ahjo.load(lang) else []
+    jrows = [r["href"] for r in (jaksot.front_row(j, lang) for j in jaksot.ids()) if r]
     if local:
         school = next(iter(local.values()))["school"]
-        expect(f"{lang}: the school's courses under its logo (alt = its name), after Tulossa",
-               bool(sec) and re.search(r'<h3 class="mod-group mod-school"><img src="(?:\.\./)?brand/kiviruukin-lukio-rivi-musta\.svg" alt="' + re.escape(_h.escape(school)) + r'"[^>]*></h3><ul class="mod-list local-list">', home) is not None and home.find('class="mod-list up-list"') < sec.start(), sec and sec.start())
-        lrows = [r for d, c, r in re.findall(ROW, sec.group(1), re.S)] if sec else []
-        lcodes = [c for d, c, r in re.findall(ROW, sec.group(1), re.S)] if sec else []
-        expect(f"{lang}: one row per local course, in registry order", lcodes == list(local), lcodes)
+        expect(f"{lang}: the school's courses under its logo (alt = its name), after the modules' tiles",
+               bool(sec) and re.search(r'<h3 class="mod-school"><img src="(?:\.\./)?brand/kiviruukin-lukio-rivi-musta\.svg" alt="' + re.escape(_h.escape(school)) + r'"[^>]*></h3><ul class="tiles local-tiles">', home) is not None and grid.end() < sec.start(), sec and sec.start())
+        lrows = [r for _, r in ltiles][:len(local)]
+        lcodes = [h[:-5] for h, _ in ltiles][:len(local)]
+        expect(f"{lang}: one tile per local course, in registry order, then the units of jaksot/ and Ahjo's courses (B 287: every course shows)",
+               [h for h, _ in ltiles] == [f"{c}.html" for c in local] + jrows + acourses, [h for h, _ in ltiles])
+        expect(f"{lang}: every tile's page exists", all((out / h).is_file() for h, _ in ltiles), [h for h, _ in ltiles if not (out / h).is_file()])
         for code, r in zip(local, lrows):
-            expect(f"{lang} {code}: the row has its front_line or subtitle as the question", f'title="{_h.escape(local[code].get("front_line") or local[code]["subtitle"])}"' in r, r[:300])
+            expect(f"{lang} {code}: the row has its front_line or subtitle as the question", f'<span class="mod-q">{_h.escape(local[code].get("front_line") or local[code]["subtitle"])}</span>' in r, r[:300])
             pg = (out / f"{code}.html").read_text() if (out / f"{code}.html").is_file() else ""
             expect(f"{lang} {code}: the page exists, says it is school-specific and what is planned",
                    bool(pg) and ('class="notice local-kind"' in pg) == local[code].get("kind_note", True) and (('class="notice local-status"' not in pg) if local[code]["status"] == "ready" else ('class="notice local-status"' in pg and T("site.local_status_" + local[code]["status"]) in pg)))
             prep = re.search(r'<ul class="local-prepare">(.*?)</ul>', pg, re.S)
             hrefs = link_hrefs(prep.group(1)) if prep else []
             expect(f"{lang} {code}: chapters to prepare with link only published pages ({len(hrefs)})", all((out / h).is_file() for h in hrefs), hrefs)
-            expect(f"{lang} {code}: not a national module row", code not in codes)
+            expect(f"{lang} {code}: not a national module tile", code not in codes)
             inv = re.search(r'<ol class="lessons ch-cards local-inv bank-list" id="bank-list">(.*?)</ol>', pg, re.S)   # the bank's cards by topic
             ihrefs = link_hrefs(inv.group(1)) if inv else []
             expect(f"{lang} {code}: listed investigations are published pages that name this course ({len(ihrefs)})",
@@ -218,32 +221,27 @@ for lang in i18n.languages():
     else: expect(f"{lang}: no local-course section without a course in this language", not sec)
     for code in everywhere:
         if code not in local: expect(f"{lang}: front page note for {code}, which this language lacks", f'id="unavailable-{code}"' in home)
-    # module icons (teacher 2026-10-31, scripts/module_icons.py): every row of the catalogue, the school-specific courses
-    # and Tulossa starts with its own module's icon, decorative (alt="", the name is text beside it); the module's own
-    # page shows it beside the title; the file resolves from this language's folder; never on a chapter page
+    # module icons (teacher 2026-10-31, scripts/module_icons.py): every tile starts with its own course's icon, inline
+    # without the icon file's cream square (restyle 1a: the tile is the square) and decorative (aria-hidden, no <title>:
+    # the name is text beside it); the module's own page shows the icon file beside the title; never on a chapter page
+    import module_icons
     def icon_of(chunk):
         m = re.search(r'<img class="(?:mod-icon|up-icon|mod-head-icon)" src="([^"]+)" alt="" width="\d+" height="\d+" aria-hidden="true">', chunk)
         return m.group(1) if m else None
-    all_rows = [(c, r) for _, c, r in re.findall(ROW, home, re.S)]
-    for code, r in all_rows:
-        src = icon_of(r)
-        expect(f"{lang} {code}: the row starts with its own decorative icon", src is not None and r.lstrip().startswith("<img")
-               and src.endswith(f"module-icons/{code.lower()}.svg") and (out / src).resolve().is_file(), (src, r[:160]))
-        page_html = (out / f"{code}.html").read_text()
+    all_rows = mtiles + ltiles
+    for href, r in all_rows:
+        code = next((c for c in module_icons.ICONS if module_icons.inline(c) and r.startswith(module_icons.inline(c))), None)
+        expect(f"{lang} {href}: the tile starts with one decorative inline icon, without the cream square or a title",
+               code is not None and r.count('class="mod-icon"') == 1 and 'rx="12" fill="#fffdf8"' not in r and "<title" not in r and "<img" not in r, r[:160])
+        if href[:-5] not in curriculum and href[:-5] not in local: continue    # Ahjo's courses and the units of jaksot/ have their own themes' pages
+        expect(f"{lang} {href}: the icon is the course's own", code == href[:-5], code)
+        page_html = (out / href).read_text()
         psrc = icon_of(page_html[page_html.find("<main"):])
-        plain = (local_courses.load(lang).get(code) or {}).get("theme") == "kiviruukki"   # the picture inline without its tile (teacher 2026-11-08)
-        expect(f"{lang} {code}: the module page shows the same icon beside its title", (psrc == src or plain and '<svg class="mod-head-icon mod-head-plain"' in page_html and 'rx="12"' not in page_html[page_html.find('class="mod-head-icon'):page_html.find("<h1")])
+        plain = (local.get(href[:-5]) or {}).get("theme") == "kiviruukki"   # the picture inline without its tile (teacher 2026-11-08)
+        expect(f"{lang} {href}: the module page shows the same icon beside its title", ((psrc or "").endswith(f"module-icons/{href[:-5].lower()}.svg") and (out / psrc).resolve().is_file()
+               or plain and '<svg class="mod-head-icon mod-head-plain"' in page_html and 'rx="12"' not in page_html[page_html.find('class="mod-head-icon'):page_html.find("<h1")])
                and page_html.find("mod-head-icon") < page_html.find("<h1"), psrc)
-    # the school's planned courses (teacher 2026-11-04): after the school's own courses, greyed out, icon + name + one
-    # sentence, never a link (no content yet)
-    plans = ahjo.front_page_planned(local_courses.planned(lang), ahjo.load(lang))   # Ahjo 1 and 2 only on the Ahjo page (2026-11-08)
-    pl = re.search(r'<ul class="mod-list plan-list" aria-label="[^"]+">(.*?)</ul>', home, re.S)
-    prow = re.findall(r'<li><div class="mod-row coming planned">(<img [^>]+>)<span class="mod-text">.*?<span class="mod-title">(.*?)</span>.*?</div></li>', pl.group(1), re.S) if pl else []
-    expect(f"{lang}: the planned courses greyed out after the school's courses, one unlinked row each with its icon",
-           (not plans and not pl) or (bool(pl) and [t for _, t in prow] == [_h.escape(p["title"]) for p in plans] and "<a " not in pl.group(1)
-                                      and home.find('class="mod-list local-list"') < pl.start()
-                                      and all(icon_of(i) and (out / icon_of(i)).resolve().is_file() for i, _ in prow)), [t for _, t in prow])
-    expect(f"{lang}: icons are counted once each (one per row, no stray icons)", len(re.findall(r'class="(?:mod-icon|up-icon)"', home)) == len(all_rows) + len(prow) + home.count('class="mod-row ahjo-row'), len(all_rows))
+    expect(f"{lang}: icons are counted once each (one per tile, no stray icons)", len(re.findall(r'class="(?:mod-icon|up-icon)"', main_home)) == len(all_rows), len(all_rows))
     expect(f"{lang}: no icon has alternative text (the name is already said)", not re.search(r'<img class="(?:mod-icon|up-icon|mod-head-icon)"[^>]*alt="[^"]', home))
     lesson_pages = [f for f in out.glob("fy*-*.html")]
     expect(f"{lang}: no module icon on a chapter page ({len(lesson_pages)})", not any("module-icons/" in f.read_text() for f in lesson_pages))
@@ -356,21 +354,19 @@ JS = """() => { const R = (e) => e.getBoundingClientRect(), out = [];
   if (document.scrollingElement.scrollWidth > innerWidth) out.push('horizontal scroll ' + document.scrollingElement.scrollWidth);
   const h = document.querySelector('header.top'), kids = [...h.children].map(R);
   if (Math.max(...kids.map((r) => r.top)) - Math.min(...kids.map((r) => r.top)) > 20) out.push('header wraps');
-  for (const e of document.querySelectorAll('.mod-name')) if (e.scrollWidth > e.clientWidth + 1) out.push('cut: ' + e.textContent);
-  for (const e of document.querySelectorAll('header.top a, header.top summary, .mod-list a, details.more-tips > summary'))
+  for (const e of document.querySelectorAll('.mod-name, .mod-q, .tile-start-title')) if (e.scrollWidth > e.clientWidth + 1 || R(e).right > R(e.closest('a')).right + .5) out.push('cut: ' + e.textContent);
+  for (const e of document.querySelectorAll('header.top a, header.top summary, .tile, details.more-tips > summary'))
     if (e.checkVisibility() && R(e).height < 43.5) out.push(`target ${Math.round(R(e).height)} px: ${e.textContent.trim().slice(0, 30)}`);
-  const cols = document.querySelector('.mod-cols');
-  if (cols) {                      // the compact front page (teacher 2026-11-03)
-    const two = innerWidth >= 700, n = getComputedStyle(cols).gridTemplateColumns.split(' ').length;
-    if (n !== (two ? 2 : 1)) out.push(`${n} columns at ${innerWidth} px`);
-    for (const e of document.querySelectorAll('.mod-row')) {
-      const ht = R(e).height, q = e.querySelector('.mod-q'), go = e.querySelector('.mod-go');   // a planned course's row has no arrow (no link)
-      if (two && ht > 64.5) out.push(`row ${Math.round(ht)} px: ${e.getAttribute('href')}`);
-      if (two && R(q).height > parseFloat(getComputedStyle(q).lineHeight) * 1.5) out.push('question on two lines: ' + e.getAttribute('href'));
-      if (!two && q.scrollWidth > q.clientWidth + 1) out.push('question cut: ' + e.getAttribute('href'));
-      if (go && getComputedStyle(go).opacity !== '0') out.push('arrow shown at rest: ' + e.getAttribute('href'));
+  for (const g of document.querySelectorAll('.tiles')) {                      // the bento front page (restyle 1a)
+    const want = innerWidth >= 1000 ? 4 : innerWidth >= 560 ? 2 : 1, n = getComputedStyle(g).gridTemplateColumns.split(' ').length;
+    if (n !== want) out.push(`${n} columns at ${innerWidth} px`);
+    const tiles = [...g.querySelectorAll('.tile')];
+    for (let i = 0; i < tiles.length; i += n) {                               // the tiles of a row are equally tall, none overlaps the next row
+      const hs = tiles.slice(i, i + n).map((t) => Math.round(R(t).height));
+      if (Math.max(...hs) - Math.min(...hs) > 1) out.push('uneven row: ' + hs.join(' '));
+      if (tiles[i + n] && R(tiles[i + n]).top < R(tiles[i]).bottom) out.push('rows overlap at ' + tiles[i].getAttribute('href'));
     }
-    for (const e of document.querySelectorAll('.mod-group')) if (R(e).height > (e.classList.contains('mod-school') ? 64 : 30)) out.push(`group heading ${Math.round(R(e).height)} px`);
+    for (const t of tiles) for (const k of t.children) if (R(k).bottom > R(t).bottom + .5 || R(k).right > R(t).right + .5) out.push('content outside its tile: ' + t.getAttribute('href'));
   }
   return out; }"""
 try:
@@ -416,25 +412,19 @@ with sync_playwright() as pw:
                     missing = [h for h in links if not (base / h.split("#")[0]).is_file()]
                     expect(f"{lang}/yo-sekoitin at {w} px: {total} tasks, a random pick shows {min(3, total)}, 'show all' brings all back, every link reaches a page",
                            total > 0 and pick == min(3, total) and back == total and not missing, (total, pick, back, missing[:3]))
-                if name == "index.html" and (w, hgt) in ((1440, 900), (1920, 1080)):
-                    sh = pg.evaluate("document.scrollingElement.scrollHeight")
-                    expect(f"{lang}: at {w} x {hgt} the whole front page fits without scrolling ({sh} px)", sh <= hgt)
-                if name == "index.html" and w == 1440:   # hover: the row is tinted and its arrow shows; a Tulossa row is not tinted
-                    pg.hover('.mod-list:not(.up-list) .mod-row'); pg.wait_for_timeout(50)
-                    hov = pg.evaluate("(() => { const a = document.querySelector('.mod-list:not(.up-list) .mod-row'); return [getComputedStyle(a).backgroundColor, getComputedStyle(a.querySelector('.mod-go')).opacity]; })()")
-                    dim = "rgba(0, 0, 0, 0)"   # no Tulossa row when every module is published
-                    if pg.query_selector('.up-list .mod-row'):
-                        pg.hover('.up-list .mod-row'); pg.wait_for_timeout(50)
-                        dim = pg.evaluate("getComputedStyle(document.querySelector('.up-list .mod-row')).backgroundColor")
-                    expect(f"{lang}: hover tints a row and shows its arrow; a Tulossa row stays untinted", hov[0] != "rgba(0, 0, 0, 0)" and hov[1] == "1" and dim == "rgba(0, 0, 0, 0)", (hov, dim))
-                if name == "index.html" and w >= 768 and pg.query_selector('.local-list'):   # teacher 2026-11-04: the school's list level with the national modules, its logo clear of the lead
-                    lv = pg.evaluate("""(() => { const r = s => document.querySelector(s).getBoundingClientRect(), rg = document.createRange();
-                        rg.selectNodeContents(document.querySelector('.home-intro .lead')); const t = rg.getBoundingClientRect(), l = r('.intro-school');
-                        return [Math.round(r('.mod-cols>.mod-list').top), Math.round(r('.local-list').top), l.width > 0 && (l.left >= t.right || l.top >= t.bottom)]; })()""")
-                    expect(f"{lang}: at {w} px the school's list starts level with the modules and its logo is clear of the lead", lv[0] == lv[1] and lv[2], lv)
+                if name == "index.html" and (w, hgt) == (1440, 900):   # B 287 K1: the page may scroll; the first screen shows the large tile and every module
+                    fs = pg.evaluate("[document.querySelector('.tile-start').getBoundingClientRect().top, Math.max(...[...document.querySelectorAll('.tiles:not(.local-tiles) .tile')].map(e => e.getBoundingClientRect().bottom))]")
+                    expect(f"{lang}: at {w} x {hgt} the large tile and every module's tile are in the first screen ({round(fs[1])} px)", fs[0] > 0 and fs[1] <= hgt, fs)
+                if name == "index.html" and w == 1440:   # hover and keyboard focus mark a tile: its border changes, focus has an outline
+                    rest = pg.evaluate("getComputedStyle(document.querySelector('.tiles .tile')).borderTopColor")
+                    pg.hover('.tiles .tile'); pg.wait_for_timeout(250)
+                    hov = pg.evaluate("getComputedStyle(document.querySelector('.tiles .tile')).borderTopColor")
+                    pg.mouse.move(0, 0); pg.focus('.tiles .tile'); pg.keyboard.press("Shift+Tab"); pg.keyboard.press("Tab"); pg.wait_for_timeout(50)
+                    foc = pg.evaluate("(() => { const a = document.activeElement, c = getComputedStyle(a); return [a.matches('.tiles .tile'), c.outlineStyle, parseFloat(c.outlineWidth)]; })()")
+                    expect(f"{lang}: hover changes a tile's border and keyboard focus draws an outline on it", hov != rest and foc[0] and foc[1] != "none" and foc[2] >= 2, (rest, hov, foc))
                 if name == "index.html" and w == 390:
-                    top = pg.evaluate("document.querySelector('.mod-row').getBoundingClientRect().top")
-                    expect(f"{lang}: at 390 x 844 the first module row starts in the first screen ({round(top)} px)", top < 844 - 60)
+                    top = pg.evaluate("document.querySelector('.tiles .tile').getBoundingClientRect().top")
+                    expect(f"{lang}: at 390 x 844 the first module tile starts in the first screen ({round(top)} px)", top < 844 - 60)
                 pg.close()
     # the concept cards in a browser (kortit.js), over http so that Käsitetakomo can read site/kortit/*.json
     import functools, http.server, threading
