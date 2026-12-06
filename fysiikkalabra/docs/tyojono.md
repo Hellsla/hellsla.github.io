@@ -394,6 +394,9 @@ Koskee 14 kertausjakson `kartta`-kuvaa × fi, en, fi-easy (42 kuvaa). Päätöks
 - **60.2**: fy9-mittaaminen, -kokeellisuus, -liike, -voimat, -energia, -sailymislait, -ympyraliike uuteen funktioon (3 kieltä), kopiot pois; ennen/jälkeen-kuvat, opettajan kuvahyväksyntä. Vasta pilotin hyväksynnän jälkeen.
 - **60.3**: fy9-kaasut, -aallot, -sahkokentta, -tasavirta, -magnetismi-valo, -moderni samoin. 60.2 ja 60.3 peräkkäin (sama kurssi).
 
+## 67. FY9:n tunnistuskaaviot tiiviiksi: kaikki kaavat ja pienet kuvat yhdelle ruudulle (opettaja 2026-12-06: "fy09 etusivu on jotenkin sekava, samoin nuo kuvat ovat jotenkin heikkoja ja tuo on turhan iso. pitäisi mahtua ruudulle kaikki nuo oleelliset kaavat ja pienet kuvat")
+67.0 **Varattu: claude/tunnistuskaavio-tiivis-suunnitelma** Suunnitelma (vain md ja mockup-kuvat, luonnos-PR): `docs/audits/2026-12-06-fy9-tunnistuskaavio-tiivis.md`: nykytila, kaksi mockup-vaihtoehtoa (1280 ja 360 px), PR-jako, suhde kohtaan 60 (60.2–60.3), kysymykset opettajalle. Toteutuskohdat 67.1– kirjataan opettajan vastausten jälkeen.
+
 ## 61. Kuvavaihtoehdot monivalintoihin (opettaja 2026-12-06 koordinaattorin chatissa: "Haluan näitä kuvia kaikkialle mihin sopii"; suunnitelma `docs/audits/2026-12-06-kuvavaihtoehdot-suunnitelma.md`)
 61.0 **Varattu: claude/kuvavaihtoehdot-suunnitelma** Suunnitelma (vain md, luonnos-PR): missä `layout: "figures"` on nyt, mihin se sopii, kuvien tuotanto, katselmointiportti, PR-jako ja kysymykset opettajalle. Toteutuskohdat 61.1– kirjataan opettajan vastausten jälkeen.
 
