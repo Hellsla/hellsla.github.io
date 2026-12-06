@@ -4,8 +4,10 @@ Työjono 67.0. Opettajan palaute 2026-12-06 (kuvakaappaus kaaviosta "mistä tunn
 pinta-alalle → paine p = F/A", "syvyys nesteessä → nesteen paine p = ρgh"): "fy09 etusivu on jotenkin sekava, samoin nuo
 kuvat ovat jotenkin heikkoja ja tuo on turhan iso. pitäisi mahtua ruudulle kaikki nuo oleelliset kaavat ja pienet
 kuvat". Tämä PR ei muuta sivustoa: vain tämä raportti, mockup (`mockup.html`) ja kuvat kansiossa
-`2026-12-06-fy9-tunnistuskaavio-tiivis/`. Tämä raportti ei ole hyväksyntä; mikään alla ei toteudu ennen opettajan
-vastauksia (kohta 6).
+`2026-12-06-fy9-tunnistuskaavio-tiivis/`. **Tila: hyväksytty, B 300 (kohta 3) ja B 301 (kohta 2)** tiedostossa `docs/hyvaksynnat.md` (koordinaattorin PR
+#1154; tätä kirjoitettaessa rivit eivät vielä ole `main`-haarassa, ja hyväksyntä on voimassa vasta siellä). Päätökset
+ovat kohdassa 7. Tämä raportti ei itse ole hyväksyntä, eikä toteutusta (67.1) aloiteta ennen koordinaattorin
+ilmoitusta.
 
 ## 1. Nykytila
 
@@ -153,3 +155,25 @@ katselmointisääntö `_approved_layouts` (B 286). Tiivis kaavio on sama rakenne
 8. **Pilottijakso:** fy9-kaasut (kuvakaappauksen jakso, mockup valmiina) vai fy9-lampo (edellinen pilotti)? *Suositus:
    fy9-kaasut, ja sen rinnalle yksi kuvaajapainotteinen jakso (fy9-liike), jotta kuvakkeiden rajat näkyvät heti.*
 9. **Tuloste ja vihkot:** yksi sarake riveinä (B, noin 700 px korkea, mahtuu yhdelle sivulle). *Suositus: kyllä.*
+
+## 7. Opettajan päätökset (2026-12-06)
+
+Koordinaattorin välittämä; sanatarkat vastaukset ovat B-riveillä: "mockup B kaavoille" (B 300) ja "loput suosituksin"
+(B 301).
+
+| # | Päätös |
+|---|---|
+| 1 | Molemmat: kurssisivu `FY9.html` selvitetään omana työnään (työjono 68, ei aloitettu); jaksosivun kaavio on tämä työ |
+| 2 | **Mockup B**: rivit, ei kehyksiä |
+| 3 | 3 saraketta 1024 px:stä, 2 tabletilla (768 px →), 1 puhelimessa; kuva saa olla noin 1 060 px leveä |
+| 4 | Kehys kokonaan pois: hiusviiva rivien välissä, kysymys otsikkorivinä ilman laatikkoa |
+| 5 | Neljän värin paletti vain näissä kuvakkeissa; muualla nuolten värisääntö (`scripts/fbd.py`) ennallaan |
+| 6 | Valintarivi ("→ paine") säilyy |
+| 7 | Pilotti ensin (67.1), sitten kaikki 14 jaksoa; 60.2–60.3 korvataan kohdilla 67.2–67.3 |
+| 8 | Pilottijaksot fy9-kaasut ja fy9-liike |
+| 9 | Tulosteessa ja vihkoissa yksi sarake riveinä |
+
+Seuraukset: B 279:n ja B 282:n kaksisarakkeinen malli korvautuu tunnistuskaavion osalta (fy9-lampo siirtyy
+riviasetteluun 67.3:ssa); `CLAUDE.md`:n "One reading column" -poikkeuksen leveys päivitetään 67.1:ssä. Koska pilotteja
+on kaksi, 67.2 ja 67.3 ovat kuusi jaksoa kumpikin (kohdan 3 taulukon "6–7" sijasta). Työjonon kohdat 60, 67 ja 68 on
+päivitetty tässä PR:ssä.
