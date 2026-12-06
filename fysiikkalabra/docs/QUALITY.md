@@ -28,7 +28,7 @@ teacher's approval of a figure, of a plan, or of a material content change: the 
 | Investigation, TVT guide, course unit | `/quality-audit` | 2–4 (or the visual baseline until the first material change) | `investigations.py`, `guides.py`, `units.py` |
 | Teacher figures | `/figure-fixes` | none after the teacher's approval; layout checked | `figcat.py`, layout |
 | Ahjo, Kilparobotiikka, LUMA-tutor (`jaksot/`) | — | none | their own page tests |
-| Scripts, templates, CI | developer | none (no content hash) | unit tests; the SMOKE sample of pages; `test_stagebar.py` (sticky stage bar: opaque, marked stage, panel, done timing) |
+| Scripts, templates, CI | developer | none (no content hash) | unit tests; the SMOKE sample of pages; `test_stagebar.py` (sticky stage bar: opaque, marked stage, panel, done timing); `test_tunnistuskaavio.py` (FY9 recognition chart: two layouts from the same rows, which one shows at each width and in print) |
 
 ## Known gaps (2026-11-13; 1 and 2 narrowed 2026-11-16, work queue 5)
 1. **Browser checks are scoped.** A pull request tests the pages it can change, `main` the pages its push can change

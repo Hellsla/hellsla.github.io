@@ -1004,6 +1004,18 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
 .fig.fbd{margin:.6rem 0 1rem}.fig.fbd svg{max-width:min(100%,24rem)}   /* a drawn force diagram in a solution step (scripts/fbdspec.py) */
 .fig-row{max-width:var(--measure);margin:0 0 .5rem}
 .fig-row.stack .fig svg{max-width:min(100%,32rem)}
+/* the recognition chart of an FY9 review unit (scripts/tunnistuskaavio.py; teacher 2026-12-05, B 274 and B 279) is drawn in two
+   layouts from the same rows and one of them shows: one column (svg.fig-cols1) on a phone, a tablet and in print, two columns
+   (svg.fig-cols2, 716 px) on a screen from 64 rem. There the figure may be wider than the reading column (the one exception to
+   "One reading column", CLAUDE.md): it starts at the column's left edge and the text over it stays in the column. The hidden
+   layout is display:none, so it is read aloud once; each layout has its own zoom button (lesson.js), hidden with it. */
+@media print,not all and (min-width:64rem){svg.fig-cols2,svg.fig-cols2+.zoom-btn{display:none!important}}
+@media screen and (min-width:64rem){
+  svg.fig-cols1,svg.fig-cols1+.zoom-btn{display:none!important}
+  .fig-row:has(svg.fig-cols2){max-width:none}.fig-row:has(svg.fig-cols2)>.fig-text{max-width:var(--measure)}
+  .fig-row .fig svg.fig-cols2{max-width:100%;margin-inline:0}
+  .fig-row .fig>p:has(>svg.fig-cols2){width:fit-content;max-width:100%}   /* the zoom button at the figure's own corner */
+}
 .tbl-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));column-gap:1rem;align-items:start;max-width:var(--measure)}   /* two small tables side by side when there is room (work queue 8e) */
 .tbl-pair>table{width:100%;margin:1rem 0}
 .fig-row .fig-text>.tbl-pair{margin:0}.fig-row .fig-text>.tbl-pair>table{margin:0}
