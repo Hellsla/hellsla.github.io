@@ -1066,3 +1066,33 @@ Koordinaattori näytti vientipainikkeen ikonivaihtoehdot (PR #1118, kuvat `docs/
 
 Opettajan vastaukset sanatarkasti: "B"; "A kuitenkin"; "A".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 277, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 19.xx (Suomen aikaa), koordinaattorin chat (simulaatioauditoinnin toteutus, kuvitus ja simulaatioiden kehityskierros FY1–FY8)
+
+Koordinaattori esitti kolme asiakokonaisuutta.
+
+**Simulaatioauditoinnin toteutussuunnitelma** (PR #1126): neljä päätöstä (1 numeerinen ennustekenttä kokeen yhteyteen: fy4-8 olemassa olevaan kokeeseen `exp-2`, fy6-4 ja fy5-12 uusi valinnainen koe "Laske ensin"; 2 mobiilimittaus ja toissijainen paneeli painikkeen taakse puhelimella, raja 45 %; 3 mallirajaukset kuvan alla olevaan seliteriviin; 4 laajuus P0 + P1 nyt, P2 ei ennen opiskelijatestiä, jaettu PR Fablella ja kurssi-PR:t Sonnetilla) sekä työjonon kohta 53.1–53.8. Opettajan vastaus sanatarkasti: "ok kaikki". Tekstitaulukot A (ennustekentän tekstit ja kokeen otsikko "Laske ensin"), B (mallirajausten 15 seliteriviä, fi/en/fi-easy) ja C (paneelin painike "Näytä kuvaaja" / "Näytä kuva"): "hyväksyn a b c".
+
+**Kuvitus: pystykaaviot sarakkeisiin** (FY9-kertausjaksojen tunnistuskaavio `kartta`, selvitys #1122): kysymykseen, saako kaavion kuva ylittää lukupalstan leveyden (716 px vs. 608 px) kahden sarakkeen asettelussa 1024 px:stä ylöspäin: "sallitaan".
+
+**Simulaatioiden kehityskierros FY1–FY8** (opettajan toimeksianto `docs/audits/2026-12-05-simulaatioiden-kehityskierros-toimeksianto.md`, inventaario ja suunnitelma #1127): päätökset 1–13 suositusten mukaan. Opettajan vastaus sanatarkasti: "ok kaikki". Päätös 1 (analyysi selaimessa) täsmennettiin vastauksella: "Ei aksluysityökaluA" eli selaimeen ei tehdä analyysityökalua. Avoimiin kysymyksiin 1–3 (fy1-4, fy8-1, vienti GA Prohon): "Suositusten mukaisesti".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 278 | #1126 | simulaatioauditoinnin päätökset ja tekstit | Päätökset 1–4 suosituksineen (a) edellä kuvatuin sisällöin: numeerinen ennustekenttä (fy4-8 `exp-2`; fy6-4 ja fy5-12 valinnainen koe "Laske ensin", lukema piilossa arvaukseen asti; 9 lukuversion uudelleenkatselmointi hyväksytty), mallirajaukset seliteriveinä, mobiilin toissijaisen paneelin vaihtopainike (työpöytä ennallaan, säätimiä ei piiloteta), laajuus P0 + P1, työjono 53.1–53.8. Tekstit: taulukko A (7 ennustekentän tekstiä, kokeen otsikko "Laske ensin"), taulukko B (viiden luvun 15 seliteriviä: fy2-8, fy7-14, fy7-16, fy8-12, fy8-16) ja taulukko C ("Näytä kuvaaja", "Näytä kuva"; en "Show graph", "Show picture") sellaisinaan fi:ssä, en:ssä ja fi-easy:ssä, `docs/audits/2026-12-05-sim-auditointi-tekstit.md`. |
+| 279 | #1122 | kuvitus: pystykaaviot kahteen sarakkeeseen | Pystysuuntaiset tunnistuskaaviot (FY9:n 14 jaksoa × 3 kieltä) kahteen sarakkeeseen ≥ 1024 px:n näytöillä (kuva noin 716 px, 39 % matalampi), yksi sarake alle 1024 px; kuva saa ylittää lukupalstan 608 px; poikkeus "yksi lukupalsta" -sääntöön kirjataan `CLAUDE.md`:hen toteutus-PR:ssä. Kehyksistä jää yksi kerros (valkoinen kortti, 1 px reuna; B 274 kohta 3), kysymyslaatikko Lisää ennusteita -tyylillä (B 274 kohta 4). Tulosteessa yksi sarake. Uudet kuvat hyväksytään ennen yhdistämistä. |
+| 280 | #1127 | simulaatioiden kehityskierros FY1–FY8 | Suunnitelman luvun 6 päätökset 1–13 suosituksin (a): suora manipulointi (raahausapu `sim-embed.js`, pilotti fy7-1), fy5-12, fy6-2, fy8-1, fy3-3, fy3-8 (laskettu epäsymmetrinen potentiaali kvalitatiivisena, ylittää LOPS:n kaavat), fy7-13, fy7-8, fy7-5 ja fy4-5:n voimakuvion rakentaminen pilottina P1:n viimeisenä; P0-korjaukset kurssi-PR:ien mukana; P2 ja P3 vasta P1:n opiskelijakokeilun jälkeen. **Selaimeen EI tehdä analyysityökalua** (B 249 kohta 12 pysyy voimassa; GA Pro on ainoa analyysityökalu; yhteinen analyysimoduuli, analyysiaktiviteetti, oman aineiston tuonti ja kuvan kopiointi pois). Avoimet 1–3: (1a) fy1-4 simulaatio ennallaan, (2a) fy8-1:een vain taulukko (f, Uₛ) ilman kuvaajaa, (3a) vienti GA Prohon pilotin (fy3-4) jälkeen kokeisiin, joissa määritetään kulmakerroin (fy8-1:n uusi koe, fy5-8, fy6-3, fy7-10, fy8-6), viennin omana jatkona. Uudet käyttöliittymätekstit T10–T19 EIVÄT ole hyväksyttyjä; ne tuodaan PR kerrallaan. |
+
+Opettajan vastaukset sanatarkasti: "ok kaikki"; "hyväksyn a b c"; "sallitaan"; "ok kaikki"; "Ei aksluysityökaluA"; "Suositusten mukaisesti".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 278–280, docs/hyvaksynnat.md`.
+
+### B 2026-12-05 klo 23.xx (Suomen aikaa), koordinaattorin chat (yön valtuutus)
+
+Opettaja pyysi koordinaattoria hoitamaan jonon yön yli. Opettajan sanat sanatarkasti: "Tee ppäätökswt itseisesti kun nukun". Koordinaattori vastasi rajaavansa valtuutuksen näin (opettaja ei ole muuttanut rajausta).
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 281 | – | koordinaattorin yövaltuutus | Koordinaattori saa nukkumisen ajan yhdistää vihreitä PR:iä (jaetut yksi kerrallaan), käynnistää ja arkistoida tekijöitä (enintään seitsemän yhtä aikaa) ja vastata tekijöiden kysymyksiin suositusten mukaan niissä asioissa, jotka noudattavat opettajan jo antamia päätöksiä; kaikki päätökset kirjataan lokiin `docs/audits/2026-12-05-koordinaattorin-yopaatokset.md` aamulla läpikäytäväksi. EI kuulu valtuutukseen: sivun ulkoasua tai tekstejä muuttavan PR:n yhdistäminen, jos opettaja ei ole hyväksynyt sen kuvia tai tekstejä (B-rivi mainissa); uudet käyttöliittymätekstit; sisältöpäätökset (esim. suuruusluokkatehtävien sisältö); kolmen katselmointikierroksen ylitys; `main`iin työntäminen. |
+
+Opettajan sanat sanatarkasti: "Tee ppäätökswt itseisesti kun nukun".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-05 281, docs/hyvaksynnat.md`.
