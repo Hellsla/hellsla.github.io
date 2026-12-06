@@ -1175,3 +1175,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 291, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "kaikki kyllä".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 292, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 293 | #1146 | Vihkojen kansikuvitus: päätökset 1–5 | Opettaja vastasi kansikuvituksen viiteen kysymykseen omassa istunnossaan ("1 yes, 2 yes, 3 yes, 4 one per part, 5 yes") ja vahvisti vastaukset koordinaattorin istunnossa 2026-12-06 sanoin "vahvistan kansikuvituksen": (1) oikeisiin vihkoihin tulee kansikuvitus; (2) yksi piirretty SVG-tyyli kaikille, FY1, FY2, FY4 ja FY5 piirretään uudelleen SVG:nä; (3) sisältölohko nostetaan 55 px (noin 14,6 mm) ylemmäs jokaisessa kannessa (`FRONT_CSS`); (4) jokaiselle osalle oma kuva (29 osaa); (5) fysiikka hyväksytty niille neljälle kuvalle, jotka olivat piirrettyinä (FY3, FY6, FY7, FY8 osa 1, commit 49fc39ed); lisäksi sama kuva fi- ja en-kanteen (opettajan "yes" omassa istunnossa, vahvistettu samalla). Jokainen uusi kuva ja FY1/FY2/FY4/FY5-uudelleenpiirrot (#1146) näytetään opettajalle ennen yhdistämistä. Canva-lupaa (`.claude/settings.json`) tämä kirjaus EI kata. |
+
+Opettajan vastaus sanatarkasti (koordinaattorin istunnossa): "vahvistan kansikuvituksen".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 293, docs/hyvaksynnat.md`.
