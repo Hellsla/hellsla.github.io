@@ -30,6 +30,13 @@
     "resume_clear": "Tyhjennä",
     "resume_clear_label": "Poista eteneminen tästä selaimesta",
     "resume_clear_confirm": "Poistetaanko eteneminen? Lukujen vaihemerkinnät ja Jatka-rivi poistetaan tästä selaimesta. Vastauksesi, ratkaisusi ja itsearviosi jäävät.",
+    "home_here": "Olet tässä:",
+    "home_start": "Aloita",
+    "home_chapters": {
+      "one": "%n/%of lukua",
+      "other": "%n/%of lukua"
+    },
+    "home_done": "Tehty",
     "modules": "Moduulit",
     "reading_tips": "Kirjavinkit",
     "media_nav": "Kuuntele ja katso",

@@ -8,11 +8,17 @@
 - A lesson's self-assessment row shows a short name on every level before any choice; a choice shows its sentence.
 - Reloading keeps the chosen level, the row and the marks, and closes the menu. A visit alone marks no tile and
   records no stage; a record written before the change (no stage count) is read as started and never rewritten.
-- The front page and a module page show no Jatka row and no tile state for a reader who has started nothing; after a
-  chapter has been opened the front page and its module page show the row with a link to it, and a finished and a
-  started chapter are marked on their tiles.
+- A module page shows no Jatka row and no tile state for a reader who has started nothing; after a chapter has been
+  opened its module page shows the row with a link to it, and a finished and a started chapter are marked on their tiles.
+- The front page (restyle 1b, teacher 2026-12-06, B 287): the large tile is the first chapter and Aloita for a reader
+  who has started nothing, without scripts' storage too; after a chapter has been opened it says "Olet tässä:", names
+  that chapter and its stage, and its one link is Jatka; a finished last chapter gives way to the next unfinished one;
+  a course tile shows "n/n lukua" and a bar only once a chapter is finished (never 0/n), a tick and "Tehty" when every
+  published chapter is, and loses the tick when one is not (a newly published chapter); a record without a stage count
+  is not a finished chapter; Tyhjennä works as on the module page; the front page writes nothing to storage; the tile
+  is as tall started as not, with no sideways scroll at 360 px.
 """
-import json, pathlib, sys
+import json, pathlib, sys, html as _h, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -108,10 +114,22 @@ with sync_playwright() as pw:
     # 3. Jatka
     ctx = b.new_context(viewport={"width": 1440, "height": 900})
     pg = ctx.new_page()
-    for name in ("index.html", f"{COURSE}.html"):
-        pg.goto((SITE / name).as_uri()); pg.wait_for_timeout(150)
-        quiet = pg.evaluate("document.getElementById('jatka') && document.getElementById('jatka').hidden && !document.querySelector('.ch-state')")
-        expect(f"{name}: no Jatka row and no tile state before a chapter is started", quiet is True, quiet)
+    pg.goto((SITE / f"{COURSE}.html").as_uri()); pg.wait_for_timeout(150)
+    quiet = pg.evaluate("document.getElementById('jatka') && document.getElementById('jatka').hidden && !document.querySelector('.ch-state')")
+    expect(f"{COURSE}.html: no Jatka row and no tile state before a chapter is started", quiet is True, quiet)
+    # the front page's large tile and the course tiles' progress (restyle 1b)
+    HOME = (SITE / "index.html").read_text()
+    TX = json.loads(_h.unescape(re.search(r'id="jatka" data-t="([^"]*)"', HOME).group(1)))
+    BIG = """(() => { const b = document.getElementById('jatka'), a = b.querySelectorAll('a'), r = b.getBoundingClientRect();
+      return { links: a.length, href: a[0] && a[0].getAttribute('href'), go: a[0] && a[0].textContent, text: b.querySelector('.tile-start-text').textContent, clear: !!b.querySelector('button.resume-clear'),
+        h: Math.round(r.height), over: document.documentElement.scrollWidth > innerWidth, state: b.dataset.state || '',
+        prog: Object.fromEntries([...document.querySelectorAll('a.tile .tile-prog')].map((p) => [p.closest('a').getAttribute('href'), [p.textContent, p.classList.contains('is-done'), !!p.querySelector('.tile-bar')]])) }; })()"""
+    STATIC_HREF = re.search(r'<a class="button" href="([^"]+)"', HOME).group(1)
+    pg.goto((SITE / "index.html").as_uri()); pg.wait_for_timeout(150)
+    big0 = pg.evaluate(BIG)
+    expect("index.html: nothing started: the large tile is the first chapter with the one link Aloita, no Tyhjennä, no progress on any tile",
+           big0["links"] == 1 and big0["href"] == STATIC_HREF and big0["go"] == TX["start"] and not big0["clear"] and big0["prog"] == {} and TX["here"] not in big0["text"], big0)
+    expect("index.html: the front page writes nothing to storage", pg.evaluate("localStorage.length") == 0)
     pg.goto((SITE / f"{OPEN}.html").as_uri()); pg.wait_for_timeout(600)
     last = pg.evaluate("JSON.parse(localStorage.getItem('ruukkilabra:viimeisin') || 'null')")
     expect("opening a chapter records it as the last one, with its stage", bool(last) and last.get("file") == f"{OPEN}.html" and last.get("n") == 1 and last.get("of", 0) >= 3 and COURSE in last.get("num", ""), last)
@@ -131,8 +149,62 @@ with sync_playwright() as pw:
     pg.evaluate("""([a, b, of]) => { localStorage.setItem('ruukkilabra:' + a, JSON.stringify({ done: Array.from({ length: of }, (x, i) => 's' + i), answered: [], of }));
       localStorage.setItem('ruukkilabra:' + b, JSON.stringify({ done: ['s0', 's1'], answered: [], of })); }""", [FIRST, THIRD, of])
     pg.goto((SITE / "index.html").as_uri()); pg.wait_for_timeout(150)
-    row = pg.evaluate("(() => { const b = document.getElementById('jatka'); return [b.hidden, (b.querySelector('a') || {}).getAttribute?.('href'), b.textContent]; })()")
-    expect("the front page: Jatka leads to the chapter opened last", row[0] is False and row[1] == f"{OPEN}.html" and COURSE in row[2], row)
+    NPUB = len(ids); mod_href = f"{COURSE}.html"
+    before = pg.evaluate("JSON.stringify(Object.entries(localStorage).sort())")
+    big = pg.evaluate(BIG)
+    expect("the front page: the large tile says Olet tässä, names the chapter opened last and its stage, and its one link is Jatka; Tyhjennä is there",
+           big["links"] == 1 and big["href"] == f"{OPEN}.html" and big["go"] == TX["resume"] and big["clear"] and big["text"].startswith(TX["here"]) and COURSE in big["text"]
+           and TX["stage"].replace("%n", str(last["n"])).replace("%of", str(last["of"])) in big["text"], big)
+    expect("the front page: the course with one finished chapter shows '1/N lukua' and a bar, no other tile shows anything (never 0/n)",
+           big["prog"] == {mod_href: [(TX["chapters_one"] if NPUB == 1 else TX["chapters"]).replace("%n", "1").replace("%of", str(NPUB)), False, True]}, big["prog"])
+    expect("the front page: the large tile is as tall started as not (no jump)", abs(big["h"] - big0["h"]) <= 1, (big0["h"], big["h"]))
+    expect("the front page reads only: storage is unchanged by it", pg.evaluate("JSON.stringify(Object.entries(localStorage).sort())") == before)
+    tab = pg.evaluate("""(() => { const b = document.querySelector('#jatka a.button'), c = getComputedStyle(b); const lum = (s) => { const v = s.match(/[\\d.]+/g).slice(0, 3).map((x) => { x /= 255; return x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
+      const a = lum(c.color), g = lum(c.backgroundColor); return [(Math.max(a, g) + .05) / (Math.min(a, g) + .05), b.getBoundingClientRect().height, document.querySelector('#jatka .resume-clear').getBoundingClientRect().height]; })()""")
+    expect(f"the front page: Jatka is white on the copper text shade at {tab[0]:.1f}:1 (AA), both buttons 44 px", tab[0] >= 4.5 and tab[1] >= 44 and tab[2] >= 44, tab)
+    # the last chapter finished: the tile offers the next unfinished chapter of the page's order
+    pg.evaluate("([k, of]) => localStorage.setItem('ruukkilabra:' + k, JSON.stringify({ done: Array.from({ length: of }, (x, i) => 's' + i), answered: [], of }))", [OPEN, of]); pg.reload(); pg.wait_for_timeout(150)
+    nxt = pg.evaluate(BIG); after = ids[ids.index(OPEN) + 1] if ids.index(OPEN) + 1 < len(ids) else None
+    expect("the front page: when the chapter opened last is finished, Jatka leads to the next unfinished chapter", after is None or (nxt["href"] == f"{after}.html" and nxt["go"] == TX["resume"] and COURSE in nxt["text"]), nxt)
+    expect("the front page: two finished chapters count as 2/N", nxt["prog"].get(mod_href, [""])[0].startswith("2/"), nxt["prog"])
+    # every published chapter finished: a tick and Tehty, no bar; one unfinished again (a new chapter published): the tick goes
+    pg.evaluate("([fs, of]) => fs.forEach((k) => localStorage.setItem('ruukkilabra:' + k, JSON.stringify({ done: Array.from({ length: of }, (x, i) => 's' + i), answered: [], of })))", [ids, of]); pg.reload(); pg.wait_for_timeout(150)
+    full = pg.evaluate(BIG)
+    tick = pg.evaluate("getComputedStyle(document.querySelector('a.tile .tile-prog.is-done .tile-prog-text'), '::before').content")
+    expect("the front page: a course with every published chapter finished shows a tick and the word Tehty, no bar and no count", full["prog"].get(mod_href) == [TX["done"], True, False] and "\u2713" in tick, (full["prog"], tick))
+    expect("the front page: with the module finished the large tile still has exactly one link, to an unfinished chapter elsewhere", full["links"] == 1 and full["href"] not in [f"{i}.html" for i in ids], full["href"])
+    pg.evaluate("(k) => localStorage.setItem('ruukkilabra:' + k, JSON.stringify({ done: ['herata'], answered: [] }))", ids[-1]); pg.reload(); pg.wait_for_timeout(150)
+    part = pg.evaluate(BIG)
+    expect("the front page: one chapter not finished (a record without a stage count is not finished; a newly published chapter): the tick is gone, the count is N-1/N",
+           part["prog"].get(mod_href, ["", True])[1] is False and part["prog"][mod_href][0].startswith(f"{NPUB - 1}/{NPUB}"), part["prog"])
+    pg.set_viewport_size({"width": 360, "height": 780}); pg.wait_for_timeout(100)
+    narrow = pg.evaluate("(() => { const b = document.getElementById('jatka'), R = (e) => e.getBoundingClientRect(), t = R(b); return [document.documentElement.scrollWidth <= innerWidth, [...b.querySelectorAll('a.button, button, .tile-start-title, .tile-stage')].every((e) => R(e).left >= t.left && R(e).right <= t.right + .5 && R(e).bottom <= t.bottom + .5), [...document.querySelectorAll('a.tile .tile-prog')].every((p) => R(p).right <= R(p.closest('a')).right && R(p).bottom <= R(p.closest('a')).bottom && p.scrollWidth <= p.clientWidth + 1)]; })()")
+    expect("the front page at 360 px with progress: no sideways scroll, the large tile's parts and every tile's progress row inside their tiles", narrow == [True, True, True], narrow)
+    pg.set_viewport_size({"width": 1440, "height": 900})
+    # Tyhjennä on the front page: cancelled keeps, confirmed clears and the static tile is back
+    pg.once("dialog", lambda d: d.dismiss()); pg.click("#jatka button.resume-clear"); pg.wait_for_timeout(200)
+    expect("the front page: Tyhjennä cancelled clears nothing", pg.evaluate("(f) => localStorage.getItem('ruukkilabra:' + f) !== null && localStorage.getItem('ruukkilabra:viimeisin') !== null", FIRST))
+    keep = pg.evaluate("JSON.stringify(Object.entries(localStorage))")
+    pg.once("dialog", lambda d: d.accept()); pg.click("#jatka button.resume-clear"); pg.wait_for_timeout(600)
+    cleared = pg.evaluate(BIG)
+    expect("the front page: Tyhjennä confirmed: no records, the static tile with Aloita is back and no tile shows progress",
+           pg.evaluate("localStorage.length") == 0 and cleared["go"] == TX["start"] and cleared["href"] == STATIC_HREF and not cleared["clear"] and cleared["prog"] == {}, cleared)
+    pg.evaluate("(kv) => JSON.parse(kv).forEach(([k, v]) => localStorage.setItem(k, v))", keep)
+    pg.evaluate("([a, b, c, of, last]) => { [a, b, c].forEach((k) => localStorage.removeItem('ruukkilabra:' + k)); localStorage.setItem('ruukkilabra:viimeisin', JSON.stringify(last)); }", [OPEN, SECOND, ids[-1], of, last])
+    pg.evaluate("""([all, a, b, of]) => { all.forEach((k) => localStorage.removeItem('ruukkilabra:' + k)); localStorage.setItem('ruukkilabra:' + a, JSON.stringify({ done: Array.from({ length: of }, (x, i) => 's' + i), answered: [], of }));
+      localStorage.setItem('ruukkilabra:' + b, JSON.stringify({ done: ['s0', 's1'], answered: [], of })); }""", [ids, FIRST, THIRD, of])
+    # storage blocked: the page is the static one
+    blocked = b.new_context(viewport={"width": 1440, "height": 900}); bp = blocked.new_page()
+    bp.add_init_script("Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } });")
+    errs = []; bp.on("pageerror", lambda e: errs.append(str(e)))
+    bp.goto((SITE / "index.html").as_uri()); bp.wait_for_timeout(200)
+    st = bp.evaluate("[document.querySelector('#jatka a').textContent, document.querySelectorAll('.tile-prog').length]")
+    expect("the front page with storage blocked: the static tile, no progress, no script error", st == [TX["start"], 0] and not errs, (st, errs))
+    blocked.close()
+    if (SITE / "en" / "index.html").exists():   # another language's front page reads only its own records
+        pg.goto((SITE / "en" / "index.html").as_uri()); pg.wait_for_timeout(150)
+        en = pg.evaluate(BIG); etx = json.loads(_h.unescape(re.search(r'id="jatka" data-t="([^"]*)"', (SITE / "en" / "index.html").read_text()).group(1)))
+        expect("en/index.html: Finnish records show nothing on the English front page (Start, no progress)", en["go"] == etx["start"] and en["prog"] == {} and not en["clear"], en)
     pg.goto((SITE / f"{COURSE}.html").as_uri()); pg.wait_for_timeout(150)
     mod = pg.evaluate("""(() => { const b = document.getElementById('jatka'); const st = (f) => { const a = document.querySelector('ol.ch-cards a[href="' + f + '"]'); const s = a && a.closest('.ch-box').querySelector('.ch-state'); return s ? s.textContent : null; };
       return { hidden: b.hidden, href: (b.querySelector('a') || {}).getAttribute?.('href'), states: %s.map(st), over: document.documentElement.scrollWidth > innerWidth }; })()""" % json.dumps([f"{x}.html" for x in (FIRST, SECOND, THIRD)]))
@@ -170,11 +242,11 @@ with sync_playwright() as pw:
         rec = pg.evaluate("JSON.parse(localStorage.getItem('ruukkilabra:viimeisin') || 'null')")
         expect("a chapter with a formula in its title records the title with the formula once, as $TeX$", bool(rec) and rec["title"].count("cm") == 1 and "$" in rec["title"] and "\\Delta" in rec["title"], rec)
         pg.goto((SITE / "index.html").as_uri()); pg.wait_for_timeout(200)
-        row = pg.evaluate("(document.querySelector('#jatka strong') || {}).textContent")
-        expect("the front page row shows the formula once, plain, without TeX", bool(row) and row.count("cm") == 1 and "\\" not in row and "$" not in row and "Aineen lämpeneminen" in row, row)
+        row = pg.evaluate("(document.querySelector('#jatka .tile-start-title') || {}).textContent")
+        expect("the front page's large tile shows the formula once, plain, without TeX", bool(row) and row.count("cm") == 1 and "\\" not in row and "$" not in row and "Aineen lämpeneminen" in row, row)
         old = {**rec, "title": "Aineen lämpeneminen ja jäähtyminen: Q=cmΔTQ = cm\\Delta TQ=cmΔT"}
         pg.evaluate("(r) => localStorage.setItem('ruukkilabra:viimeisin', JSON.stringify(r))", old); pg.reload(); pg.wait_for_timeout(200)
-        row = pg.evaluate("(document.querySelector('#jatka strong') || {}).textContent")
+        row = pg.evaluate("(document.querySelector('#jatka .tile-start-title') || {}).textContent")
         expect("an old record with the formula three times is shown with it once", bool(row) and row.count("cm") == 1 and "\\" not in row and "Aineen lämpeneminen ja jäähtyminen: Q = cmΔT" in row, row)
         expect("the old record is not rewritten", pg.evaluate("JSON.parse(localStorage.getItem('ruukkilabra:viimeisin')).title") == old["title"])
         pg.goto((SITE / "FY3.html").as_uri()); pg.wait_for_timeout(500)

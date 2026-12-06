@@ -188,7 +188,10 @@ article .katex svg{max-width:none;height:inherit;background:none;border:0;border
    A tile's background is 60 % opaque, so the page's green shape shows through it (teacher 2026-12-06; the question
    text keeps 7.8:1 over the shape, the large tile 7.3:1). One column on a phone, two from 560 px, four from 1000 px; the
    page may scroll (K1). Green is the brand and the interaction colour; copper (--copper, its text shade --copper-ink
-   5:1 on the cream) is the accent, no new token (decision 4). The progress and the large tile's button are step 1b. */
+   5:1 on the cream) is the accent, no new token (decision 4). Progress (restyle 1b; templates/jatka.js draws it from
+   this browser's records, the static page has none): the large tile is not a link but holds one, its button (Aloita or
+   Jatka, white on --copper-ink, 5.9:1), stretched over the tile; a course tile with a finished chapter gets a copper
+   bar and "n/n lukua" on its last row, a finished course a tick and "Tehty" (colour never alone). */
 :root{--copper:#b85f2a;--copper-ink:#a3521f}
 :root{--text-muted:#5f6370}
 main.home{max-width:none;margin-inline:0;font-size:var(--fs-body);line-height:var(--lh)}
@@ -215,18 +218,38 @@ main.home+footer.bottom{margin-top:1.75rem}
 .tile:hover,.tile:focus-visible{border-color:var(--accent);box-shadow:0 6px 18px rgba(20,23,30,.08)}
 .tile:hover .mod-title,.tile:hover .tile-start-title{color:var(--accent-deep)}
 .tile:focus-visible{outline-offset:2px}
-/* the large tile's place: the first chapter, static; step 1b turns it into Aloita / Olet tässä without changing its height */
-.tile-start{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:.2rem;min-height:6.5rem;margin:0 0 .75rem;padding:1.1rem 1.25rem;background:color-mix(in srgb,var(--accent-soft) 60%,transparent);border-color:color-mix(in srgb,var(--accent) 22%,var(--line))}
+/* the large tile: the first chapter and Aloita (static), or "Olet tässä:", the chapter, its stage, Jatka and Tyhjennä
+   (jatka.js). The text on the left, the button at the right (under the text on a phone); the height holds both states. */
+.tile-start{position:relative;display:flex;flex-wrap:wrap;align-items:center;align-content:center;gap:.7rem 1rem;min-height:8.75rem;margin:0 0 .75rem;padding:1.1rem 1.25rem;background:color-mix(in srgb,var(--accent-soft) 60%,transparent);border-color:color-mix(in srgb,var(--accent) 22%,var(--line))}
+.tile-start:hover,.tile-start:focus-within{border-color:var(--accent);box-shadow:0 6px 18px rgba(20,23,30,.08)}
+.tile-start-text{flex:1 1 100%;min-width:0;margin:0;display:flex;flex-direction:column;gap:.2rem}
 .tile-start-title{font:600 clamp(1.25rem,1.1rem + .7vw,1.625rem)/1.2 var(--serif);letter-spacing:-.01em;color:var(--ink)}
+.tile-here{color:var(--ink-2);letter-spacing:.02em}
+.tile-stage{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .6rem;margin-top:.25rem;font-size:var(--fs-ui);line-height:1.4;color:var(--ink-2)}
+.tile-stage .tile-bar{flex:0 1 9rem}
+.tile-start .button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:6.5rem;padding:0 1.4rem;border-radius:999px;background:var(--copper-ink);color:#fff;font:700 var(--fs-ui) var(--sans);text-decoration:none;white-space:nowrap}
+.tile-start .button::after{content:"";position:absolute;inset:0;border-radius:15px}   /* the whole tile opens the chapter */
+.tile-start .button:hover{background:var(--copper)}
+.tile-start .button:focus-visible{outline-offset:3px}
+.tile-start .resume-clear{position:relative;z-index:1;margin-left:auto}   /* over the stretched link */
+/* a course tile's progress, its last row: the bar and "3/8 lukua", or a tick and "Tehty" */
+.tile-bar{display:block;height:6px;border-radius:999px;background:linear-gradient(var(--copper),var(--copper)) 0 0/calc(var(--p,0)*100%) 100% no-repeat,color-mix(in srgb,var(--ink) 14%,transparent)}
+.tile-prog{grid-row:4;grid-column:1/-1;align-self:end;display:flex;align-items:center;gap:.6rem;margin-top:.45rem;font:700 var(--fs-small)/1.4 var(--sans);color:var(--ink-2);white-space:nowrap}
+.tile-prog .tile-bar{flex:1 1 auto;min-width:2rem}
+.tile-prog.is-done{color:var(--accent-deep)}
+.tile-prog.is-done .tile-prog-text::before{content:"\2713\00a0"}
+.tile{grid-template-rows:auto auto auto 1fr}
 /* the school's logo heads the school's own courses (teacher 2026-11-04: the name and the emblem on one row in black; K5: no other heading) */
 .mod-school{margin:1.75rem 0 .9rem}
 .mod-school img{display:block;height:32px;width:auto;max-width:100%}
 @media (min-width:560px){
   .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
   .tile{padding:1.1rem 1.15rem 1.2rem}
-  .tile-start{padding:1.25rem 1.5rem}}
+  .tile-start{padding:1.25rem 1.5rem;flex-wrap:nowrap;min-height:8rem}
+  .tile-start-text{flex:1 1 auto}
+  .tile-start .resume-clear{margin-left:0}}
 @media (min-width:1000px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}.tile-start{margin-bottom:1rem}}
-@media print{.tile{border-color:#999;box-shadow:none;background:none;break-inside:avoid}}
+@media print{.tile{border-color:#999;box-shadow:none;background:none;break-inside:avoid}.tile-start .button,.tile-start .resume-clear,.tile-prog,.tile-stage{display:none!important}}
 @media (prefers-reduced-motion:reduce){.tile{transition:none}}
 /* Näin opit fysiikkaa, nain-opiskelet.html (teacher 2026-11-08, renewed 2026-11-17, build.py study_guide): a wider column than the
    reading pages, text kept to the reading measure. Three parts under full-width rules like a lesson's stages. 1 the path:
