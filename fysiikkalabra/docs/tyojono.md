@@ -273,7 +273,7 @@ Toimintatapa (kartoitus ja suunnitelma ensin, pysähdys hyväksyntään, sitten 
 - **Opettajan päätökset 44.0:n kysymyksiin** (2026-12-02 klo 20.0x koordinaattorin chatissa, sanatarkasti `docs/hyvaksynnat.md` B 184): (1) vastaustekniikka lisätään `fy9-koe`-yksikköön, ei uutta yksikköä (P0-1 jää pois); (2) etusivu suosituksen mukaan (ei uusia kortteja, "Oma lukusuunnitelma" yhtenä rivinä Valmentajan alle, 40.3:n jälkeen); (3) verkko sallittu (`ylioppilastutkinto.fi`, `tiedostot.ylioppilastutkinto.fi` lisätty ympäristöön), (a) mekaaninen tarkistus kaikille ja (b) 40 tehtävän otos; piirakka vasta sen jälkeen "alustava"-huomautuksella; (4) taitotunnisteet sivutiedostoon, piilossa oletuksena, koetilassa pois; (5) sensoritehtävät ensin nykyisillä tyypeillä, 16 kpl; (6) tekstit B 184; (7) tulostettava kalenteri valmentajan tulostusnäkymänä; (8) ensin virheanalyysi, toinen harjoituskoe myöhemmin; (9) fi + fi-easy + en samassa PR:ssä; (10) nyt vain P0, P1–P2 sen jälkeen; (11) auditoinnin korjaukset ensin samoihin tiedostoihin.
 - 44.1 P0-2 + P0-3 `fy9-koe`: kokeen rakenne ja tehtävätyypit (§4) ja vastaustekniikka (§8) samaan yksikköön.
 - 44.2 §5:n tarkistus (vain docs): (a) kaikki 16 koetta, (b) 40 tehtävän otos. TEHTY osin (PR #1051): 11/16 koetta ja otos; kevät 2019 – kevät 2021 tarkistamatta. Opettaja 2026-12-03 (B 185): info.ylioppilastutkinto.fi sallittu, vaihtoehto a: piirakka vasta kun loput 5 koetta tarkistettu (jatko-PR, vain docs). Jatko PR #1056: 16/16 koetta rakenteeltaan varmistettu, 52 tehtävän otos, tulkinnanvaraisia 23 %. Opettaja 2026-12-03 (B 190): piirakka julkaistaan epävarmuusmerkinnän kanssa; paikka, kuva ja tekstit hyväksytään sen PR:ssä.
-- 44.3 **Varattu: claude/44-3-taidot-a-mittaaminen** P0-4 taidot (a `fy9-mittaaminen`, b `fy9-kokeellisuus` + piirrokset), 44.4 **Varattu: claude/44-4-fy9-etusivu** P0-5 etusivu (jaettu, yksin, 40.3:n jälkeen; B 184: ei uusia kortteja, "Oma lukusuunnitelma" yhtenä rivinä Valmentajan alle; uudet tekstit ja ennen/jälkeen-kuvat koordinaattorille ennen toteutusta).
+- 44.3 P0-4 taidot: a `fy9-mittaaminen` TEHTY (PR #1079); b **Varattu: claude/44-3-taidot-b-kokeellisuus** (`fy9-kokeellisuus` + piirrokset), 44.4 **Varattu: claude/44-4-fy9-etusivu** P0-5 etusivu (jaettu, yksin, 40.3:n jälkeen; B 184: ei uusia kortteja, "Oma lukusuunnitelma" yhtenä rivinä Valmentajan alle; uudet tekstit ja ennen/jälkeen-kuvat koordinaattorille ennen toteutusta).
 - 44.7 Tilannekuvat "mistä tunnistan lain?" -kaavioihin (opettaja 2026-12-03, B 195): jokaisen laatikon viereen yksinkertainen tilannekuva kaikissa FY9-yksiköissä; kuvat opettajalle ennen yhdistämistä.
 - 44.5– P0 suunnitelman mukaan (rakenne, vastaustekniikka, taidot, YO-kokeen rakenne ja tehtävätyypit), sitten P1 ja P2. FY9:n sisältö-PR:t peräkkäin, jaetut yksin.
 
@@ -320,6 +320,7 @@ Kaikki päätökset ja tekstit T1–T4 hyväksytty. Alikohdat 47.0–47.7 suunni
 P1–P10 ja tekstit T2, T4 hyväksytty. PR 1–2 jaettuja yksin, PR 3 pilotti FY4, PR 4–10 kurssit; kurssikohtaiset täyttö-PR:t saavat kulkea rinnakkain (P7 B). Kohta 25 alkaa, kun PR 3 on yhdistetty.
 Varattu: claude/48-esitietokartta-pr1 (PR 1, jaettu: needs.py, lukija, reviews.py, check_i18n.py, CI, ci_scope.py; luonnos-PR).
 Varattu: claude/48-esitietokartta-pr2 (PR 2, jaettu, yksin: sivu `inquiry.py`, `site.css`, suljettu `<details>`-rivi, `check_layout.py`-tarkistus, `needs.json`, tarkistukset 12 ja 13; luonnos-PR; `propose` ja `migrate` PR 3:een). Tehty haarassa: sivu (suljettu `<details class="prior">`, 58 px 360 px:llä), `check_layout.py` `prior`, `needs.json` (`build.py`), tarkistus 12 (`needs.fix_links`) ja 13 (`needs.py removed`, CI-askel); odottaa opettajan hyväksyntää kuville `docs/audits/2026-12-05-esitietokartta-pr2/`.
+Varattu: claude/48-esitietokartta-pr2b (PR 2b, jaettu, yksin: `site.css`/`inquiry.js`; Pohjatiedot oletuksena kiinni kaikilla leveyksillä ja rivin leveys = hero-ruudukon leveys 1280 px:stä ylöspäin; opettaja 2026-12-05 koordinaattorin chatissa; ei uutta tekstiä; luonnos-PR, pysähdys kuvahyväksyntään, B-rivi mainiin ennen yhdistämistä). Tehty haarassa; kuvat `docs/audits/2026-12-05-esitietokartta-pr2b/`, odottaa opettajan kuvahyväksyntää. Laajennus A (suljetut piilotuslaatikot yhden ilmeen) ja PR 2c (Tutki-koekortti, fy6-4) samassa PR:ssä (opettaja 2026-12-05 koordinaattorin chatissa); kuvat `docs/audits/2026-12-05-esitietokartta-pr2b/{laatikot,koe}/`.
 
 ## 49. Muistissa ja päätetyt ideat (opettaja 2026-12-05 koordinaattorin chatissa; ei aloitettuja töitä)
 - **Tekoälytutorin kehote luvun loppuun: MUISTISSA, odottaa** (opettaja: "Jätä 5 muistiin"). Ennen aloitusta selvitetään koulun ja kunnan tekoälylinjaukset (oppilaiden käyttö, ikärajat, tietosuoja, ylioppilaskoe) ja sitten yksi käsin kirjoitettu pilottikehote; vaiheen 1 arvio (työmäärä, riskit, halvin kokeilu) on koordinaattorin chatissa 2026-12-05.
@@ -327,6 +328,10 @@ Varattu: claude/48-esitietokartta-pr2 (PR 2, jaettu, yksin: sivu `inquiry.py`, `
 - **Suuruusluokkatehtävät: nykyinen tyyppi 5** (`exercise-types.md`; opettaja 2026-12-05); ei uutta koodia, tehtävät `/exercises`-putkella.
 - **Mittausdatan vienti: pieni painike, joka lataa tiedoston, joka aukeaa suoraan Graphical Analysis Pro -ohjelmassa** (opettaja 2026-12-05: tiedoston lataus kuuluu mukaan, päämäärä on että tiedosto aukeaa ohjelmassa); tiedostomuoto ja puhelimella tallennus tutkitaan vaiheessa 2.
 - **Päätetty (B 247–251, opettaja 2026-12-05 "Ok kaikki")**: (50) itsearviointi rastein: rasti per kohta, 17 jaettua avainta ja arviointiverbikohdat uusiksi, vaiheen 2 suunnitelma ensin; (51) suuruusluokkatehtävät tyypillä 5, taso 1–2, yksi per luku, pilotti FY1, vaiheen 2 suunnitelma ensin; (52) mittausdatan vienti Graphical Analysis Prolle, sisäänrakennettu hajonta (oppilas ei valitse; B 255), pilotti FY3/FY4:n tyypin C -simulaatio, vaiheen 2 suunnitelma ensin; (53) simulaatiot: fy3-8 napit Tauko/Jatka, fy6-12 ja fy6-14 seliterivi pois, tyyppi D kurssi kerrallaan; (54) päätöslistasivu; (55) itsearvion väittämät teoiksi (#943) odottaa opettajan lukemista.
+
+## 59. Piirrettyjen kuvien kehys pois (TEHTY: #1119 yhdistetty 2026-12-05) (opettaja 2026-12-05 tekijäsessiossa: "miksi tuo kehys tuossa ympärillä? poista"; laajuus: kaikki piirretyt kuvat)
+Jaettu, yksin (`templates/site.css` rivit 175–177: `article svg` -kehys: reunaviiva, pyöristys, reunus). Kuvat ennen/jälkeen ja pysäytys opettajan kuvahyväksyntään (B-rivi mainiin ennen yhdistämistä).
+59.1 TEHTY (#1119, B 268; jäännösvarjo fy3-3:ssa korjataan myöhemmin `/figure-fixes`-työllä).
 
 ## 50. Itsearviointi rastein (opettaja 2026-12-05, B 247; suunnitelma `docs/audits/2026-12-05-itsearviointi-rastein-suunnitelma.md`)
 Pisteytysohjeen kohdat rastitetaan: yksi valintaruutu per kohta (kaikki tai ei mitään), ohje avautuu vasta kun opiskelija on tehnyt ratkaisunsa
@@ -338,3 +343,41 @@ kolme voimaa"), ei arvio. Päätökset ja tekstit hyväksyttävä B:llä ennen P
 50.4–50.10 FY2…FY8 samoin, kurssi kerrallaan, eri kurssit saavat kulkea rinnakkain; jokaisen kurssin Sovella- ja koe-katselmoinnit vanhenevat (hyväksytty).
 50.11 Siivous: `rasti`-lippu, vanha painikehaara ja `rubric_partial` pois.
 50.12 FY9-yksiköt (vain opettajan erillisellä sanalla).
+
+## 51. Sticky-edistymispalkin (`nav.toc`) korjaus (opettaja 2026-12-05 koordinaattorin chatissa: vaihtoehto 3; selvitys `docs/audits/2026-12-05-sticky-palkki-selvitys.md`, PR #1114)
+Jaettu, yksin (`templates/site.css`, `templates/lesson.js`, uusi selaintesti `scripts/test_stagebar.py`, CI). Palkki peittäväksi (opaque tausta, varjo), 3 px edistymisviiva pois sivunäkymän pillistä, `update()` pinin jälkeen, Tehtävät-vaihe paneelin mukaan sivunäkymässä, valmis-merkki vasta kun vaiheen loppu on ohittanut 35 %:n linjan. Ei ruksia pilleriin eikä uutta käyttöliittymäelementtiä. Kuvat ennen/jälkeen (1690×940, 1280, 768, 390) ja pysäytys opettajan kuvahyväksyntään (B-rivi mainiin ennen yhdistämistä). Yhdistetään vasta, kun #1112 (esitietokartta 2b/2c, `site.css`) on yhdistetty; sitten main tähän haaraan.
+51.1 **Varattu: claude/sticky-palkki-korjaus** (tekijä, 2026-12-05; luonnos-PR #1115). Tehty haarassa: CSS, `lesson.js`, `scripts/test_stagebar.py` (CI), kuvat `docs/audits/2026-12-05-sticky-palkki-korjaus/`; odottaa opettajan kuvahyväksyntää (B-rivi mainiin) ja #1112:n yhdistämistä (sitten main haaraan).
+
+## 52. Mittausdatan vienti Graphical Analysis Prolle, pilotti fy3-4 (opettaja 2026-12-05, B 245, B 249 kohdat 9–12, B 255; suunnitelma `docs/audits/2026-12-05-mittausdatan-vienti-suunnitelma.md`)
+52.0 **Varattu: claude/52-0-ga-muotokoe** Muotokoe (ei sivukoodia): esimerkki-CSV:t fy3-4:n Kuolleenmeren veden tiheys -kokeesta ja koeohje opettajalle `docs/audits/2026-12-05-mittausdata-muotokoe/`; opettaja kokeilee oikealla Graphical Analysis Prolla ja kertoo tuloksen. Poistetaan, kun tulos on kirjattu.
+52.1 Jaettu, yksin, 52.0:n jälkeen: vienti (`inquiry.js` osa 3c, `inquiry.py` `export`-avain, `.exp-export`, ei uusia tekstejä: U1 = olemassa oleva `exp_csv`, ikoni A (nuoli alas lokeroon), U4/U5 tiedostonimen tunnisteita; opettaja 2026-12-05, `test_export_noise.py`).
+52.2 FY3: fy3-4 `exp-3` mallivastauksineen, kolme kieltä, kaikki katselmoinnit.
+52.3 Arviointi pilotin jälkeen: puhelinreitti, lisäkokeet.
+
+## 53. Simulaatiot: nimet, seliterivit ja pedagoginen auditointi (B 250, B 278; suunnitelma `docs/audits/2026-12-05-sim-auditointi-toteutus-suunnitelma.md`, tekstit `docs/audits/2026-12-05-sim-auditointi-tekstit.md`)
+Jaetut yksin ja ensin; kurssi-PR:t rinnakkain eri kursseilla, yhdistetään yksi kerrallaan (`lang/`-avaimet `sims.<id>`). Tekstitaulukot A, B ja C hyväksytty (B 278). Mobiilin kuvat (ennen/jälkeen 360 × 740 ja 390 × 844) pysäyttävät opettajan kuvahyväksyntään.
+53.1 **Varattu: claude/53-1-predict-hide** (tekijä, 2026-12-05; luonnos-PR #1132). Jaettu, yksin, ensin (Fable, B 271): kokeen `predict`-kenttä ja sovittimen `hide` (`scripts/inquiry.py`, `templates/inquiry.js`, `templates/sim-embed.js`, `site.css`, `lang/`, `test_inquiry.py`, `docs/inquiry.md`); pilotti fy4-8 `exp-2` (fi, en, fi-easy; +1 sim-testi 800 kg ja 200 N).
+53.2 Jaettu, yksin, 53.1:n jälkeen (Sonnet): `scripts/sim_mobile.py` (mittarit M1–M4, 12 sivua, raportoiva CI:ssä), lähtötason kuvat `docs/audits/53-mobiili/`, paneelin vaihtopainike `sim-embed.js`:ään; pilotit fy6-6 (tiivistys) ja fy4-13 (vaihto).
+53.3 FY6 (Sonnet): fy6-4 valinnainen koe "Laske ensin" (`I2mA` piilossa); fy6-5, fy6-9, fy6-12, fy6-13, fy6-14 mobiili (tyyppi D); fy6-12:n ja fy6-14:n seliterivi pois (B 250 (14)).
+53.4 FY5 (Sonnet): fy5-12 valinnainen koe "Laske ensin" (`AP` piilossa); fy5-7 ja fy5-9 mobiili.
+53.5 FY7 (Sonnet): fy7-4 mobiili; fy7-14:n ja fy7-16:n seliterivi (taulukko B).
+53.6 FY8 (Sonnet): fy8-3 mobiili; fy8-12:n ja fy8-16:n seliterivi (taulukko B).
+53.7 Kolme pientä PR:ää (Sonnet): FY2 fy2-8:n seliterivi (taulukko B); FY1 fy1-2:n painikkeet 360 px:llä; FY3 fy3-8:n napit Tauko / Jatka (B 250 (13)).
+53.8 Jaettu, yksin, 53.3–53.7:n jälkeen: `sim_mobile.py` pakottavaksi CI:ssä näille 12 sivulle.
+Ei työtä ennen opiskelijatestiä (P2): fy5-1, fy5-3, fy2-4, fy3-5, fy3-9, fy4-10, fy8-7, fy8-14.
+
+## 58. Simulaatioiden kehityskierros FY1–FY8 (opettaja 2026-12-05, B 280 ja sen täsmennys "ei analyysityökalua"; suunnitelma `docs/audits/2026-12-05-sim-kehityskierros-suunnitelma.md`, inventaario `docs/audits/2026-12-05-sim-kehityskierros-inventaario.md`)
+Kohdan 53 (53.1–53.8) jälkeen. Selaimeen ei tehdä analyysityökalua (B 249 (12) pysyy; GA Pro ja vienti, kohta mittausdatan vienti). Jaettu 58.1 yksin (Fable, B 271); kurssi-PR:t Sonnetilla, yhden kurssin työt peräkkäin. Jokainen `sim.js`-muutos: täydet katselmoinnit kolmella kielellä ja kuva opettajan hyväksyttäväksi. Uudet käyttöliittymätekstit (inventaarion liite B, T10–T19) EIVÄT ole hyväksyttyjä: kunkin PR:n tekstit (fi, en, fi-easy) taulukkona opettajalle ennen sivustoon lisäämistä. Epävarmat P0-löydökset toistetaan selaimessa ennen korjausta. P2 ja P3 (inventaarion MEDIUM, LOW ja uudet simulaatiot): ei työtä ennen P1:n opiskelijakokeilua.
+- 58.0 P0-korjaukset kohdan 53 kurssi-PR:ien mukana (inventaarion taulukko 1): FY7 → 53.5 (BUG 1 välikorjaus, 5, 6); FY5 → 53.4 (3, 10); FY2, FY1, FY3 → 53.7 (2, 7, 9, 11); FY4 oma pieni PR (8); BUG 4 → 58.5.
+- 58.1 **Jaettu, yksin (Fable):** raahausapu `flSimDrag` `sim-embed.js`:ään (osoitin, kosketus, nuolinäppäimet, lukittu parametri ohitetaan, liuku pysyy totuutena), testi; pilotti fy7-1. Edellyttää 53.1, 53.2, 53.5.
+- 58.2 FY5: fy5-12 vapaa 2D-havaintopiste (`y`, raahaus) ja vaihe-ero. Edellyttää 58.1, 53.4.
+- 58.3 FY6: fy6-2 raahattavat mittapäät, napaisuus, "ei kytketty"; `kytkenta`-valinta säilyy. Edellyttää 58.1, 53.3.
+- 58.4 FY4: fy4-5 voimakuvion rakentaminen (pilotti, P1:n viimeisenä). Edellyttää 58.1 ja 58.2:n kokemukset.
+- 58.5 FY8: fy8-1 jarrutusjännite, virtamittari, U_s; irrotustyöt MAFY:sta (BUG 4); uusi koe (λ → f, U_s) taulukkoon ja vientiin. Edellyttää 53.6.
+- 58.6 FY3: fy3-3 nopeusjakauma ja histogrammi. Edellyttää 53.7 (FY3).
+- 58.7 FY3: fy3-8 laskettu epäsymmetrinen potentiaali (kvalitatiivinen). Edellyttää 58.6.
+- 58.8 FY7: fy7-13 intensiteettijakauma (hila / kaksi rakoa / yksi rako, raon leveys). Edellyttää 53.5.
+- 58.9 FY7: fy7-8 muuntajanäkymä siirtolinjan rinnalle. Edellyttää 58.8.
+- 58.10 FY7: fy7-5 "liikuta itse" -tila. Edellyttää 58.9, 58.1.
+- 58.11 Mittausdatan viennin jatko (B 280): `export` kokeisiin, joissa määritetään kulmakerroin: fy8-1:n uusi koe (58.5:n mukana), fy5-8, fy6-3, fy7-10 (`measure` + `sin1`, `sin2`), fy8-6 (`measure` + `Uk`); vain `inquiry.json`, kurssi kerrallaan. Edellyttää viennin jaetun PR 1:n ja pilotin fy3-4 hyväksynnän.
+- Ratkaistu (B 280): fy1-4:n simulaatio ennallaan; fy8-1:een ei omaa kuvaajaa (vain taulukko f, U_s).

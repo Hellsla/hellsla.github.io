@@ -298,7 +298,7 @@ Jos muuttuisi kaksi muuttujaa yhtä aikaa, tuloksen muutoksen syytä ei voisi p�
   <circle cx="118" cy="16" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
   <line x1="30" y1="52" x2="118" y2="52" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 3"/>
   <line x1="118" y1="52" x2="118" y2="14" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 3"/>
-  <foreignObject x="65" y="36.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\Delta x$</div></foreignObject>
+  <foreignObject x="91" y="36.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\Delta x$</div></foreignObject>
   <foreignObject x="124" y="27.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$\Delta y$</div></foreignObject>
   </g>
   <line x1="14" y1="1594" x2="30" y2="1594" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
@@ -425,6 +425,234 @@ Jos mallin mukaan suoran pitäisi kulkea origon kautta mutta $b$ poikkeaa selvä
   <foreignObject x="417.5" y="147" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\Delta m$</div></foreignObject>
   <foreignObject x="182" y="74" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k = \tfrac{\Delta m}{\Delta V} = \rho$</span></div></foreignObject>
 </svg>
+
+## Taitopolku: tutkimuksesta luotettavaan johtopäätökseen
+
+Tutkimuksen ketju on *tutkimuskysymys → koejärjestely ja mittausvälineen valinta → mitattavat ja vakioitavat suureet → tulosten käsittely → johtopäätös → luotettavuuden arviointi → menetelmän kehittäminen*. Taulukon ja kuvaajan taidot kerrataan yksikössä [*Mittaaminen, epävarmuus ja kuvaajat*](fy9-mittaaminen.html). Tässä harjoitellaan ketjun muita osia. Tehtävissä tuki vähenee: ensin ohjattu tehtävä, sitten tehtävä, jossa tunnistat itse tarvittavan taidon, ja lopuksi tehtävä toisesta moduulista.
+
+**Mittausvälineen valinta.** Valitse väline ja mittausalue niin, että suhteellinen epävarmuus $\varepsilon = \tfrac{\Delta x}{\bar{x}}$ jää pieneksi. Pieni suure mitataan tarkalla välineellä tai niin, että mitattava suure on suuri: lämpötilan muutos on kymmeniä kelvinejä eikä muutama. Erotuksen $T_2 - T_1$ epävarmuus on kahden lukeman epävarmuuden luokkaa.
+
+**Johtopäätös.** Vertaa tulosta hypoteesiin epävarmuuden rajoissa. Jos vertailuarvo jää välin $\bar{x} \pm \Delta x$ sisään, mittaus tukee hypoteesia, mutta ei todista sitä. Jos arvo jää välin ulkopuolelle, hajonta ei selitä eroa, ja syynä on todennäköisesti systemaattinen virhe.
+
+**Luotettavuuden arviointi.** Käy virhelähteet läpi yksi kerrallaan: nimeä lähde, sen laji (satunnainen vai systemaattinen), suunta (tulos liian suuri vai liian pieni) ja suuruus. Suuruus arvioidaan laskemalla, esimerkiksi suhteellisena osuutena. ”Inhimillinen virhe” ei ole virhelähde.
+
+**Menetelmän kehittäminen.** Valitse muutos, joka kohdistuu nimettyyn virhelähteeseen, ja kerro, miten se näkyisi aineistossa: mihin suuntaan tulos tai kuvaaja muuttuisi.
+
+### Malliesimerkki: veden ominaislämpökapasiteetti
+
+Opiskelija mittaa veden ominaislämpökapasiteetin $c$ sähkövastuksella (keksitty aineisto). Avoimessa kupissa on $0{,}200\,\text{kg}$ vettä, vastuksen jännite on $12{,}0\,\text{V}$ ja virta $5{,}00\,\text{A}$, ja vettä lämmitetään $300\,\text{s}$. Hypoteesi: tulos on veden taulukkoarvo $4190\,\text{J/(kg}\cdot\text{K)}$ epävarmuuden rajoissa.
+
+<svg data-fig="asetelma" viewBox="0 0 600 440" role="img" aria-label="Koejärjestely, keksitty esimerkki: avoimessa kupissa on 0,200 kg vettä, jossa on sähkövastus ja lämpömittari. Vastus on kytketty jännitelähteeseen, jonka jännite U ja virta I luetaan mittareista; teho on P = UI. Sekuntikello mittaa ajan t. Oranssit nuolet kupin seinästä ja pinnasta näyttävät ympäristöön siirtyvän lämpömäärän, joka tekee tuloksesta systemaattisesti liian suuren. Alareunan selitteessä mitattavat suureet U, I, t ja T on merkitty ympyrällä ja vakiona pidettävät m, P ja alkulämpötila neliöllä." style="max-width:100%;font-size:24px">
+  <path d="M120,150 L136,330 Q138,342 150,342 L270,342 Q282,342 284,330 L300,150" fill="#eef5f9" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M126,190 L137,328 Q139,336 150,336 L270,336 Q281,336 283,328 L294,190 Z" fill="#a9d1f0" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="126" y1="190" x2="294" y2="190" stroke="#2f74b5" stroke-width="2.5" stroke-linecap="butt"/>
+  <polyline points="150,286 154,314 158,286 162,314 166,286 170,314 174,286 178,314 182,286 186,314 190,286 194,314 198,286 202,314 206,286 210,314 214,286" fill="none" stroke="#c92a2a" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="150" y1="300" x2="150" y2="120" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="214" y1="300" x2="214" y2="120" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M150,120 L150,96 L384,96" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M214,120 L214,80 L384,80" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="120" y1="304" x2="146" y2="304" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <foreignObject x="14" y="289.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{vastus}$</div></foreignObject>
+  <line x1="110" y1="236" x2="128" y2="236" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <foreignObject x="14" y="221.5" width="40" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$m$</div></foreignObject>
+  <rect x="246" y="110" width="14" height="210" rx="7" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="250" y="190" width="6" height="130" fill="#c92a2a" stroke="none" stroke-width="0"/>
+  <circle cx="253" cy="326" r="12" fill="#c92a2a" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="260" y1="126" x2="268" y2="126" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="154" x2="268" y2="154" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="182" x2="268" y2="182" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="210" x2="268" y2="210" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="238" x2="268" y2="238" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="266" x2="268" y2="266" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="260" y1="294" x2="268" y2="294" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="272" y="93.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T$</div></foreignObject>
+  <rect x="384" y="60" width="190" height="150" rx="10" fill="#f1dfb5" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="430" cy="108" r="30" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="415" y="93.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$V$</div></foreignObject>
+  <circle cx="528" cy="108" r="30" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="513" y="93.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$A$</div></foreignObject>
+  <foreignObject x="415" y="141.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$U$</div></foreignObject>
+  <foreignObject x="513" y="141.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I$</div></foreignObject>
+  <foreignObject x="429" y="177" width="100" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px">$P = UI$</div></foreignObject>
+  <rect x="514.5" y="225" width="11" height="8" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="517.5" y="232.5" width="5" height="5" fill="#6c757d"/>
+  <circle cx="520" cy="270" r="34" fill="#c4ccd4" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="520" cy="270" r="27.88" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <line x1="520" y1="247" x2="520" y2="243.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="531.5" y1="250" x2="533.5" y2="247" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="540" y1="258.5" x2="543" y2="256.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="543" y1="270" x2="546.5" y2="270" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="540" y1="281.5" x2="543" y2="283.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="531.5" y1="290" x2="533.5" y2="293" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="520" y1="293" x2="520" y2="296.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="508.5" y1="290" x2="506.5" y2="293" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="500" y1="281.5" x2="497" y2="283.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="497" y1="270" x2="493.5" y2="270" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="500" y1="258.5" x2="497" y2="256.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="508.5" y1="250" x2="506.5" y2="247" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="520" y1="270" x2="520" y2="247.5" stroke="#c92a2a" stroke-width="2.38" stroke-linecap="round"/>
+  <circle cx="520" cy="270" r="2.72" fill="#1f2933"/>
+  <foreignObject x="505" y="315.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$t$</div></foreignObject>
+  <line x1="302" y1="250" x2="329" y2="250" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M344,250 L328,257 L328,243 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="290" y1="330" x2="317" y2="330" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M332,330 L316,337 L316,323 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="180" y1="186" x2="180" y2="165" stroke="#e8590c" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M180,150 L187,166 L173,166 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="352" y="235.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$Q_\text{häviö}$</div></foreignObject>
+  <line x1="20" y1="372" x2="580" y2="372" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <circle cx="32" cy="394" r="8" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <foreignObject x="50" y="381" width="320" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{mitataan: } U,\ I,\ t,\ T$</div></foreignObject>
+  <rect x="24" y="414" width="16" height="16" fill="#2b8a3e" stroke="#ffffff" stroke-width="1.5"/>
+  <foreignObject x="50" y="409" width="320" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{vakiona: } m,\ P,\ T_\text{alku}$</div></foreignObject>
+</svg>
+
+**Tutkimuskysymys.** Onko veden ominaislämpökapasiteetti mittauksen mukaan sama kuin taulukkoarvo $4190\,\text{J/(kg}\cdot\text{K)}$?
+
+**Koejärjestely ja mittausvälineen valinta.** Vastus muuttaa sähköenergian veden sisäenergiaksi. Digitaalisen lämpömittarin resoluutio on $0{,}1\,\text{K}$, joten lämpötilaeron $\Delta T = T_2 - T_1$ epävarmuus on enintään $0{,}2\,\text{K}$. Kun $\Delta T \approx 19\,\text{K}$, suhteellinen epävarmuus on $\varepsilon = \tfrac{0{,}2\,\text{K}}{18{,}9\,\text{K}} \approx 1{,}1\,\%$. Alkoholilämpömittarilla, jonka resoluutio on $1\,\text{K}$, se olisi $\tfrac{2\,\text{K}}{18{,}9\,\text{K}} \approx 11\,\%$. Pienellä nousulla $5\,\text{K}$ digitaalinenkin antaisi $\tfrac{0{,}2\,\text{K}}{5\,\text{K}} = 4{,}0\,\%$. Siksi valitaan digitaalinen mittari ja noin $19\,\text{K}$:n nousu.
+
+**Mitattavat ja vakioitavat suureet.** Mitataan jännite $U$, virta $I$, aika $t$ ja lämpötilat $T_1$ ja $T_2$; veden massa punnitaan kerran. Vakiona pidetään teho, massa, alkulämpötila $T_1 = 20{,}0\,{}^\circ\text{C}$ ja sekoitus. Mittaus toistetaan kolme kertaa.
+
+**Tulosten käsittely.** Teho on $P = UI = 12{,}0\,\text{V} \cdot 5{,}00\,\text{A} = 60{,}0\,\text{W}$. Jos kaikki sähköenergia $E = Pt$ muuttuu veden sisäenergiaksi, pätee $Pt = cm\Delta T$, josta $c = \dfrac{Pt}{m\Delta T}$. Sijoitetaan arvot yksiköineen.
+
+**Sijoitus.** Vastuksen energia on $E = Pt = 60{,}0\,\text{W} \cdot 300\,\text{s} = 18{,}0\,\text{kJ}$. Siis $$
+\begin{aligned}
+c &= \dfrac{E}{m\Delta T} \\
+&= \dfrac{18{,}0\,\text{kJ}}{0{,}200\,\text{kg} \cdot 18{,}9\,\text{K}} \\
+&= 4760\,\text{J/(kg}\cdot\text{K)}
+\end{aligned}
+$$
+
+Kolmen mittauksen tulokset ovat taulukossa.
+
+| Mittaus | $T_2\ (^\circ\text{C})$ | $\Delta T\ (\text{K})$ | $c\ (\text{J/(kg}\cdot\text{K)})$ |
+|---|---|---|---|
+| 1 | $38{,}9$ | $18{,}9$ | $4760$ |
+| 2 | $39{,}3$ | $19{,}3$ | $4660$ |
+| 3 | $38{,}6$ | $18{,}6$ | $4840$ |
+
+Keskiarvo on $\bar{c} = 4750\,\text{J/(kg}\cdot\text{K)}$ ja virhearvio $\Delta c = \tfrac{4840 - 4660}{2} = 90\,\text{J/(kg}\cdot\text{K)}$. Tulos on $c = (4750 \pm 90)\,\text{J/(kg}\cdot\text{K)}$ ja $\varepsilon = \tfrac{90}{4750} \approx 1{,}9\,\%$.
+
+**Johtopäätös.** Väli $4660\ldots 4840\,\text{J/(kg}\cdot\text{K)}$ ei sisällä taulukkoarvoa $4190\,\text{J/(kg}\cdot\text{K)}$, vaikka hajonta on pieni. Mittaus ei tue hypoteesia: tulos on noin $13\,\%$ liian suuri. Pieni hajonta ja suuri ero viittaavat systemaattiseen virheeseen.
+
+**Luotettavuuden arviointi.** Kolme virhelähdettä:
+
+| Virhelähde ja laji | Suunta ja suuruus |
+|---|---|
+| lämpöä siirtyy kupin seinästä ja pinnasta ympäristöön (systemaattinen) | $\Delta T$ jää liian pieneksi, joten $c$ tulee liian suureksi; veden saama energia on noin $15{,}8\,\text{kJ}$, joten noin $2{,}2\,\text{kJ}$ eli $12\,\%$ vastuksen $18{,}0\,\text{kJ}$:sta jää tulematta |
+| lämpömittarin resoluutio (satunnainen) | molempiin suuntiin; $\varepsilon \approx 1{,}1\,\%$, ja keskiarvo vaimentaa |
+| ajanotto käsin (satunnainen) | $\tfrac{0{,}2\,\text{s}}{300\,\text{s}} \approx 0{,}07\,\%$, vähäinen |
+
+Lämpöhäviö on selvästi suurin. Sen näkee myös lämpötilan nousussa: minuutin välein vesi lämpeni $4{,}19$, $3{,}97$, $3{,}77$, $3{,}58$ ja $3{,}40\,\text{K}$, joten nousu hidastuu veden lämmetessä huoneenlämmön yli.
+
+**Menetelmän kehittäminen.** Kohdistetaan muutos lämpöhäviöön: laitetaan kuppiin kansi ja eristekerros ja aloitetaan lämpötilasta noin $10\,\text{K}$ huoneenlämpöä alempaa, jolloin vesi lämpenee huoneenlämmön molemmin puolin ja häviö pienenee. Aineistossa $\Delta T$ kasvaisi, kuvaajan kulmakerroin pysyisi lähes vakiona ja tulos lähestyisi taulukkoarvoa: keksityn mallin mukaan $\Delta T \approx 21{,}4\,\text{K}$, jolloin $c = \tfrac{18{,}0\,\text{kJ}}{0{,}200\,\text{kg} \cdot 21{,}4\,\text{K}} \approx 4200\,\text{J/(kg}\cdot\text{K)}$.
+
+## Taitopolku: fysikaaliset piirrokset
+
+Piirros arvostellaan sen mukaan, mitä siinä pitää näkyä. Luettelo kertoo, mitä kustakin piirroksesta vaaditaan, mikä siitä yleensä puuttuu ja missä luvussa piirrosta harjoitellaan.
+
+**voimakuvio**
+
+- Näkyviin: vain kappale suorakulmiona; jokainen voima nuolena otekohdastaan, nimettynä ja oikeaan suuntaan; tasaisessa liikkeessä nuolet kumoavat toisensa
+- Yleinen puute: paino tai tukivoima puuttuu, kitka väärään suuntaan, ”liikevoima”, tukivoima yhtä pitkä kuin paino aina
+- Harjoittele luvussa: [*Voimakuvio ja voimien yhteisvaikutus*](fy4-5.html), [*Kappaleen tasapaino: voimat ja momentit*](fy5-2.html)
+
+**kytkentäkaavio**
+
+- Näkyviin: piirrosmerkit, suljettu piiri, ampeerimittari sarjassa ja volttimittari rinnan mitattavan osan kanssa
+- Yleinen puute: volttimittari sarjaan, piiri auki
+- Harjoittele luvussa: [*Virtapiiri, sähkövirta ja jännite*](fy6-1.html)
+
+**sähkö- ja magneettikenttä**
+
+- Näkyviin: kenttäviivat, joiden suunta on nuolella ja joiden tiheys kertoo voimakkuuden; viivat eivät leikkaa
+- Yleinen puute: suunta puuttuu, viivat leikkaavat
+- Harjoittele luvussa: [*Homogeeninen sähkökenttä*](fy6-11.html), [*Virtajohtimen ja käämin magneettikenttä*](fy7-3.html)
+
+**sädekuvio**
+
+- Näkyviin: säteet suorina nuolina, pinnan normaali katkoviivalla, kulmat normaalista
+- Yleinen puute: kulma mitattu pinnasta, normaali puuttuu
+- Harjoittele luvussa: [*Valon heijastuminen ja taittuminen*](fy7-10.html)
+
+**energiatasokaavio**
+
+- Näkyviin: pystyakselilla energia yksikköineen, tasot nimettyinä, siirtymä nuolena (absorptio ylös, emissio alas)
+- Yleinen puute: siirtymän suunta väärin, energia-akseli puuttuu
+- Harjoittele luvussa: [*Vetyatomin energiatasot ja Bohrin malli*](fy8-3.html)
+
+**tilannekuva ja periaatekuvaaja**
+
+- Näkyviin: tilannekuvassa kappaleet, suunnat ja valitut suureet; kuvaajassa akselit suureineen ja yksikköineen, muoto ja erikoispisteet ilman lukuja
+- Yleinen puute: akselin yksikkö puuttuu, muoto ei vastaa mallia
+- Harjoittele luvussa: [*Kiihtyvyys ja tasaisesti kiihtyvä liike*](fy4-2.html)
+
+Koevastauksen piirrokseen kuuluvat: tarkasteltava kohde erotettuna ympäristöstä, jokainen suure nimettynä, nuolilla suunta ja pituus (nuolet mittakaavassa tai merkintä ”ei mittakaavassa”), akseleilla suure ja yksikkö sekä viittaus piirrokseen tekstissä (”kuvan voimat…”).
+
+### Malliesimerkki: laatikko vedettävänä
+
+Laatikon massa on $20\,\text{kg}$. Sitä vedetään lattialla köydellä, jonka voima on $80\,\text{N}$ ja suunta $30^\circ$ vaakatason yläpuolella, ja laatikko liikkuu tasaisella nopeudella (keksitty tilanne). Vasemmalla on opiskelijan piirros ja oikealla oikea voimakuvio.
+
+<svg data-fig="voimakuvio" viewBox="0 0 600 312" role="img" aria-label="Kaksi voimakuviota samasta tilanteesta: 20 kg:n laatikkoa vedetään köydellä lattialla tasaisella nopeudella. Vasemmalla opiskelijan virheellinen kuvio: laatikko on suorakulmio, jonka keskipisteestä lähtee paino G alas ja alapinnasta tukivoima N ylös yhtä pitkänä kuin paino, vaikka köysi nostaa laatikkoa. Lisäksi laatikon etupinnasta lähtee eteenpäin nuoli, jota ei ole olemassa, koska liikkeen suuntaan ei vaikuta mitään omaa voimaa. Oikealla oikea kuvio: paino 196 N alas, tukivoima 156 N ylös eli lyhyempi kuin paino, köyden jännitysvoima 80 N ylös oikealle 30 asteen kulmassa ja kitka 69 N vasemmalle laatikon vasemmasta alakulmasta. Sininen nopeusnuoli osoittaa oikealle laatikon yläpuolella." style="max-width:100%;font-size:24px">
+  <line x1="300" y1="12" x2="300" y2="300" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="33.5" y="7.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{opiskelijan piirros}$</div></foreignObject>
+  <foreignObject x="352.5" y="7.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{oikea voimakuvio}$</div></foreignObject>
+  <line x1="160" y1="212" x2="218" y2="212" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M207,218.5 L220,212 L207,205.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="227.5" y="197.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <rect x="80" y="112" width="100" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="130" y1="140" x2="130" y2="221" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M130,238 L122,220 L138,220 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="135.5" y="223.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="100" y1="168" x2="100" y2="87" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M100,70 L108,88 L92,88 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="61.5" y="55.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <line x1="180" y1="154" x2="190.5" y2="154" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M207.5,154 L189.5,162 L189.5,146 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="194" y="143.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{liike}$</div></foreignObject>
+  <line x1="180" y1="130" x2="200" y2="118.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M214.5,110 L203,126 L195,112 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="220" y="87.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}$</div></foreignObject>
+  <line x1="80" y1="168" x2="62.5" y2="168" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M45.5,168 L63.5,160 L63.5,176 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="15" y="131.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
+  <line x1="460" y1="212" x2="518" y2="212" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M507,218.5 L520,212 L507,205.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="527.5" y="197.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <rect x="380" y="112" width="100" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="430" y1="140" x2="430" y2="221" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M430,238 L422,220 L438,220 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="435.5" y="223.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="400" y1="168" x2="400" y2="107" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M400,90 L408,108 L392,108 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="361.5" y="75.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <line x1="480" y1="140" x2="500" y2="128.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M514.5,120 L503,136 L495,122 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="520" y="97.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}$</div></foreignObject>
+  <line x1="380" y1="168" x2="362.5" y2="168" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M345.5,168 L363.5,160 L363.5,176 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="315" y="131.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
+  <foreignObject x="15" y="273" width="270" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$N = G\ \text{on väärin}$</div></foreignObject>
+  <foreignObject x="315" y="273" width="270" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#2b8a3e">$\Sigma\overline{F} = \overline{0}$</div></foreignObject>
+</svg>
+
+Opiskelijan piirroksessa on kaksi virhettä. Tukivoima on piirretty yhtä pitkäksi kuin paino, vaikka köysi nostaa laatikkoa. Lisäksi laatikon etupuolelta lähtee nuoli $\overline{F}_\text{liike}$, jota ei ole olemassa: mikään kappale ei työnnä laatikkoa liikkeen suuntaan. Köyden jännitysvoima on piirretty oikein.
+
+Oikeassa kuviossa laatikko on yksin, ja siihen vaikuttavat paino $\overline{G}$, tukivoima $\overline{N}$, köyden jännitysvoima $\overline{T}$ ja liukukitka $\overline{F}_{\mu}$. Valitaan $x$-akseli oikealle ja $y$-akseli ylös. Nopeus on tasainen, joten voimien summa on nolla kummassakin suunnassa.
+
+Vaakasuunnassa $\Sigma F_x = T\cos 30^\circ - F_{\mu} = 0$ ja pystysuunnassa $\Sigma F_y = N + T\sin 30^\circ - G = 0$.
+
+Painon suuruus on
+
+$$
+\begin{aligned}
+G &= mg \\
+&= 20\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\
+&= 196\,\text{N}
+\end{aligned}
+$$.
+
+Köyden voiman osat ovat $T\sin 30^\circ = 40{,}0\,\text{N}$ ja $T\cos 30^\circ = 69{,}3\,\text{N}$. Tukivoima on $N = G - T\sin 30^\circ = 156\,\text{N}$, joten se on painoa lyhyempi. Kitka on $F_{\mu} = T\cos 30^\circ = 69{,}3\,\text{N}$, ja sen nuoli lähtee laatikon alakulmasta liikkeelle vastakkaiseen suuntaan. Kuvan nuolet ovat mittakaavassa, ja sininen nopeusnuoli on laatikon vieressä, koska nopeus ei ole voima.
 
 ## Yleisiä virheitä
 - Suunnitelmassa lukee ”mitataan ja lasketaan”, mutta siitä puuttuu, mitä pidetään vakiona, millä mitataan ja miten tulos saadaan kuvaajasta.
