@@ -1217,3 +1217,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 297, docs/hyvaksynnat.md`.
 
 Opettajan vastaukset sanatarkasti: "ok sitten jatka kuten oli puhetta"; "kaikki suosituksin"; "saat poistaa vanhat luonnokset".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 298, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 299 | #1148 | Kuvavaihtoehdot FY1-pilotti (61.1): kuvat | Opettaja 2026-12-06 katsoi FY1-pilotin kuvavaihtoehdot (kuusi tehtävää, 22 kuvaa: fy1-4 ennuste 1, fy1-5 ennuste 1, fy1-6 tarkistus 1, fy1-7 ennuste 2, pankki fy1-4-L1-06 ja fy1-6-L1-06; 1280 ja 360 px; `docs/audits/2026-12-06-kuvavaihtoehdot-fy1-kuvat/`) ja vastasi: "hyväksyn kaikki kuvat". Hyväksytty: kaikki 22 kuvaa sellaisinaan (teacher-figure, B 288:n päätösten mukaisesti: pilotti FY1, luvun monivalinnat ja pankki, puhelimella nykyinen asettelu). Hyväksyntä ei korvaa kolmea katselmointia; niiden ja CI:n jälkeen PR yhdistetään kun opettaja on nähnyt lopullisen tilan. |
+
+Opettajan vastaus sanatarkasti: "hyväksyn kaikki kuvat".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 299, docs/hyvaksynnat.md`.
