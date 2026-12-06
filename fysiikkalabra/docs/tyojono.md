@@ -400,3 +400,9 @@ Koskee 14 kertausjakson `kartta`-kuvaa × fi, en, fi-easy (42 kuvaa). Päätöks
 ## 63. YO-vastaavuus: sivusto vastaamaan yo-kokeiden K2019–S2026 painotuksia (opettaja 2026-12-06 koordinaattorin chatissa; suunnitelma `docs/audits/2026-12-06-yo-vastaavuus-suunnitelma.md`)
 Numero 63, koska 62 on varattu avoimessa PR:ssä #1139 (Tarjousapuri). Kaikki tehtävät omia; YTL:n tehtäviä tai hyvän vastauksen piirteitä ei kopioida eikä kirjata.
 63.0 **Varattu: claude/yo-vastaavuus-suunnitelma** Suunnitelma (vain md, luonnos-PR): löydökset rakenteesta, sovitus jonoon, vaiheen 1 PR-jako, vaiheiden 2–3 karkea jako, kysymykset opettajalle. Toteutuskohdat 63.1– kirjataan opettajan vastausten jälkeen; mitään sisältöä ei kirjoiteta ennen sitä.
+
+## 65. Bento 3 -uudistus (opettaja 2026-12-06, B 287; suunnitelma `docs/audits/2026-12-06-restyle-vaihe0.md`)
+Jaetut muutokset, yksi PR kerrallaan ja yksin, järjestys 1a → 1b → 2 → 3a → 3b → 4d (3c kohdan 53 jälkeen); jokaisen kuvat opettajan hyväksyttäväksi ennen yhdistämistä.
+- **65.1a Varattu: claude/restyle-1a-bento-etusivu** (tekijä, 2026-12-06): etusivu staattisena bento-ruudukkona, kaikki kurssit laattoina (fi 16, en ja fi-easy 15), ison laatan paikka staattisena "FY1 · Luku 1" ilman painiketta ja edistymistä, Tulossa ja WIP pois; `test_home.py` ja kumoutuvat säännöt suunnitelman kohdan 2 mukaan. Ei uusia tekstejä.
+- 65.1b Edistyminen (iso laatta Aloita / Olet tässä + Jatka, laatan palkki, "n/n lukua", ruksi; avaimet `site.home_here`, `home_start`, `home_chapters`, `home_done`). Edellyttää 1a.
+- 65.2 Moduulisivut laattatyyliin; luvun avauskuva tiedostona. 65.3a oppituntisivun numerot ja ruoste. 65.3b vaihepalkin ilme. 65.4d laskuesimerkin vaiheiden nimet.
