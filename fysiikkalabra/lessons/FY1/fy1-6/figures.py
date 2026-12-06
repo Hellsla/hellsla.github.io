@@ -275,37 +275,37 @@ def opt_falling():
 
 # Kuvavaihtoehdot (work queue 61.1), task fy1-6-L1-06: a hammer and a feather dropped together on the Moon. One moment in each
 # option: the same ground, the same dashed start level; only where the two objects are differs.
-GROUND, START = 320, 100          # y of the ground and of the objects' lower edge at the start level
+GROUND, START, MID = 330, 90, 215     # y of the ground, of the objects' lower edge at the start level, and of one still in the air
 
 
 def _hammer(f, cx, bottom):
-    f.rect(cx - 52, bottom - 22, 100, 11, GOLD, dark(GOLD, 0.4), W_OBJ, 2)                  # handle
-    f.rect(cx - 66, bottom - 38, 26, 38, STEEL, dark(STEEL, 0.4), W_OBJ, 3)                 # head
+    f.rect(cx - 95, bottom - 40, 180, 20, GOLD, dark(GOLD, 0.4), W_OBJ, 4)                  # handle
+    f.rect(cx - 120, bottom - 70, 50, 70, STEEL, dark(STEEL, 0.4), W_OBJ, 5)                # head
 
 
 def _feather(f, cx, bottom):
-    f.path(f"M{cx - 56},{bottom - 6} Q{cx},{bottom - 30} {cx + 56},{bottom - 6} Q{cx},{bottom + 3} {cx - 56},{bottom - 6} Z",
+    f.path(f"M{cx - 100},{bottom - 12} Q{cx},{bottom - 62} {cx + 100},{bottom - 12} Q{cx},{bottom + 6} {cx - 100},{bottom - 12} Z",
            SUIT, dark(SUIT, 0.45), W_OBJ)                                                    # the vane
-    f.line(cx - 66, bottom - 2, cx + 56, bottom - 8, dark(SUIT, 0.55), 2.5, cap="round")     # the quill
+    f.line(cx - 118, bottom - 4, cx + 100, bottom - 16, dark(SUIT, 0.55), 3.5, cap="round")  # the quill
 
 
 def _drop_option(fid, label, hammer_bottom, feather_bottom):
     f = Fig(fid, 360, label)
-    f.hatch_ground(30, 570, GROUND)
-    f.line(40, START, 560, START, MUTED, W_GUIDE, GUIDE_DASH)
-    _hammer(f, 190, hammer_bottom)
-    _feather(f, 410, feather_bottom)
+    f.hatch_ground(20, 580, GROUND)
+    f.line(30, START, 570, START, MUTED, W_GUIDE, GUIDE_DASH)
+    _hammer(f, 175, hammer_bottom)
+    _feather(f, 445, feather_bottom)
     return f.svg()
 
 
 def opt_feather_first():
     return _drop_option("fy16-opt-feather-first", "Vaihtoehto: Kuun pinnalla höyhen on jo maassa, mutta vasara on vielä ilmassa; katkoviiva "
-                        "näyttää korkeuden, jolta molemmat päästettiin.", 200, GROUND)
+                        "näyttää korkeuden, jolta molemmat päästettiin.", MID, GROUND)
 
 
 def opt_hammer_first():
     return _drop_option("fy16-opt-hammer-first", "Vaihtoehto: Kuun pinnalla vasara on jo maassa, mutta höyhen on vielä ilmassa; katkoviiva "
-                        "näyttää korkeuden, jolta molemmat päästettiin.", GROUND, 200)
+                        "näyttää korkeuden, jolta molemmat päästettiin.", GROUND, MID)
 
 
 def opt_together():
