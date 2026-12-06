@@ -1182,3 +1182,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 292, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti (koordinaattorin istunnossa): "vahvistan kansikuvituksen".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 293, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 294 | #1147 | Esitykset-sivun ikonit ja kalvoesityksen koko näytön tila | Opettaja 2026-12-06 pyysi koordinaattorin istunnossa: "näihin voisi vasemmalle jonkun ikonin laittaa mistä tunnistaa esityksen" (esitykset-sivun kortit) ja "jos valitset 'laajenna' niin saisi näkyä vain esitys", ja päätti: "joo alapalkki pois, näkyviin vain kalvo kun iso näkymä". Nähtyään kuvat (ikonit 1280 ja 360 px; kalvo normaalina ja laajennettuna 1280 px ja 360 px vaaka) hän hyväksyi: "hyväksyn ikonit ja koko näytön tilan". Hyväksytty: kuusi inline-SVG-ikonia (puhekuplat, koulurakennus, liekki, peili ja kipinä, rattaat, hehkulamppu) ja koko näytön tila, jossa alapalkki ja otsikkorivi ovat pois (`kalvot.css`). Yhdistäminen kun CI on vihreä. |
+
+Opettajan vastaus sanatarkasti: "hyväksyn ikonit ja koko näytön tilan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 294, docs/hyvaksynnat.md`.
