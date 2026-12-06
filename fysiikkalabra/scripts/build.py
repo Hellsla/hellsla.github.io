@@ -620,49 +620,25 @@ def texts(html):
     return html
 
 
-# Modules the front page still lists dimmed under Tulossa although some of their chapters are published (teacher
-# 2026-11-03, "tiivistä etusivu": FY6–FY8 stay there until the teacher moves them; curriculum.json "_front_page").
-HOME_COMING = tuple(curriculum.get("_front_page", {}).get("coming", []))
+def home_tile(href, icon, tag, title, question):
+    """A front page tile (restyle 1a, teacher 2026-12-06, B 287): one link over the whole tile with the course's icon
+    (inline, without the icon file's cream square) before its code or name (the tag), under them its title and its whole Miksi
+    question (site.css lays them out; teacher 2026-12-06, option A).
+    A course without a course code gives its name as the tag (local-courses.json "front_title", teacher 2026-11-12)."""
+    return (f'<li><a class="tile" href="{href}">{module_icons.inline(icon, 32)}'
+            f'<span class="mod-name">{f"""<span class="mod-code">{esc(tag)}</span> """ if tag else ""}<span class="mod-title">{esc(title)}</span></span>'
+            f'<span class="mod-q">{esc(question)}</span></a></li>')
 
 
-def home_row(code, title, question, coming=False, tag=None):
-    """A front page row: one link over the whole row with the module's icon, code, title and Miksi question; the arrow
-    appears on hover and focus only. The question is cut to one line in two columns, so it is whole in title too. A
-    course without a course code may give its name as the tag in the code's place, with a short title after it, like
-    Ahjo's rows (local-courses.json "front_title", teacher 2026-11-12)."""
-    q = esc(question)
-    if tag: return (f'<li><a class="mod-row{" coming" if coming else ""}" href="{code}.html">{module_icons.img(code, 40)}'
-                    f'<span class="mod-text"><span class="mod-name"><span class="mod-code">{esc(tag)}</span> <span class="mod-title">{esc(title)}</span></span>'
-                    f'<span class="mod-q" title="{q}">{q}</span></span><span class="mod-go" aria-hidden="true">→</span></a></li>')
-    return (f'<li><a class="mod-row{" coming" if coming else ""}" href="{code}.html">{module_icons.img(code, 40)}'
-            f'<span class="mod-text"><span class="mod-name">{('<span class="mod-code">' + code + '</span> ') if local_courses.label(code) else ""}<span class="mod-title">{esc(title)}</span></span>'
-            f'<span class="mod-q" title="{q}">{q}</span></span><span class="mod-go" aria-hidden="true">→</span></a></li>')
-
-
-def planned_row(p):
-    """A planned course of the school (teacher 2026-11-04): icon, name and one sentence, greyed out and not a link, as
-    the course has no content yet."""
-    q = esc(p["text"])
-    return (f'<li><div class="mod-row coming planned">{module_icons.img(p["icon"], 40)}'
-            # "tulossa" in words (UI audit 2026-11-10, finding 14): grey alone read as a broken link
-            f'<span class="mod-text"><span class="mod-name"><span class="mod-title">{esc(p["title"])}</span> <span class="mod-soon">{esc(T("site.upcoming").lower())}</span></span>'
-            f'<span class="mod-q" title="{q}">{q}</span></span></div></li>')
-
-
-def ahjo_row(d, planned):
-    """The front page's Ahjo rows: Ahjo 1 and Ahjo 2, each to its own course page, which opens with Ahjo's shared pages
-    (teacher 2026-11-08: "tässä pitäisi olla Ahjo 1 ja Ahjo 2"; the shared pages first on the course pages)."""
-    return "".join(ahjo_course_row(c, planned) for c in d["courses"])
-
-
-def ahjo_course_row(c, planned):
-    """Ahjo 1 and Ahjo 2 under Ahjo's row (teacher 2026-11-08 "tässä pitäisi olla Ahjo 1 ja Ahjo 2"): each links its own
-    course page; the name from the course registry, the subtitle from ahjo.json, the icon from module-icons/."""
-    p = next((p for p in planned if p.get("icon") == c["code"]), {"title": c["code"], "text": ""})
-    q = esc(p["text"])
-    return (f'<li><a class="mod-row ahjo-row ahjo-course-row" href="{ahjo.course_page(c["code"])}"><img class="mod-icon" src="module-icons/{c["code"].lower()}.svg" alt="" width="40" height="40" aria-hidden="true">'
-            f'<span class="mod-text"><span class="mod-name"><span class="mod-code">{esc(p["title"])}</span> <span class="mod-title">{esc(c["subtitle"])}</span></span>'
-            f'<span class="mod-q" title="{q}">{q}</span></span><span class="mod-go" aria-hidden="true">→</span></a></li>')
+def ahjo_tiles(d, planned):
+    """The front page's Ahjo tiles: Ahjo 1, Ahjo 2 and Dronelabra, each to its own course page (teacher 2026-11-08: "tässä
+    pitäisi olla Ahjo 1 ja Ahjo 2"); the name and sentence from the course registry (local-courses.json "_planned"), the
+    subtitle from ahjo.json, the icon from module-icons/."""
+    out = ""
+    for c in d["courses"]:
+        p = next((p for p in planned if p.get("icon") == c["code"]), {"title": c["code"], "text": ""})
+        out += home_tile(ahjo.course_page(c["code"]), c["code"], p["title"], c["subtitle"], p["text"])
+    return out
 
 
 def resume_box():
@@ -1481,27 +1457,29 @@ def build_language(lang):
     built_ids = {m["id"] for ms in built.values() for m in ms}
     legacy_ids = {m["id"] for ms in built.values() for m in ms if m["state"] == "legacy"}
 
-    # The front page's module list (teacher 2026-11-03, "tiivistä etusivu"): one row per module, the whole row one link
-    # to its page, with the icon, code, title and Miksi question only (no counts, credits or calls to action). The
-    # modules with published lessons on the left, except those the teacher still shows under Tulossa (HOME_COMING),
-    # which go dimmed to the right column with the modules that have none yet.
-    # Availability is what this language's build published (built_ids, practice_built), never a hardcoded count and
-    # never a student's progress: the module page says it.
+    # The front page's module tiles (restyle 1a, teacher 2026-12-06, B 287; before it the compact rows of 2026-11-03):
+    # one tile per module, the whole tile one link to its page, with the icon, code, title and Miksi question only (no
+    # counts or credits). Every module has its tile, with or without published lessons in this language.
+    # Availability is what this language's build published (built_ids, practice_built), never a hardcoded count: the
+    # module page says it.
     def availability(done, n):
         """Concrete labels for a module: (main, extra), e.g. ("8 oppituntia", "") or ("2 oppituntia saatavilla", "14 tulossa")."""
         if not done: return T.count("site.lessons_planned", n), ""
         if done == n: return T.count("site.lessons_all", done), ""
         return T.count("site.lessons_available", done), T.count("site.lessons_coming", n - done)
 
-    catalogue = ""; upcoming = ""
+    catalogue = ""; start_tile = ""
     for code, mod in modules:
         slots = mod.get("lessons", [])
         done = sum(1 for l in slots if l["id"] in built_ids)
         kind = T("site.course_type_required") if mod.get("type") == "pakollinen" else T("site.course_type_optional")
         main_label, extra_label = availability(done, len(slots))
         credits = f'{T("site.credits", n=mod.get("op", ""))} · {kind}'
-        if done and code not in HOME_COMING: catalogue += home_row(code, mod["title"], T("site.module_question." + code))
-        else: upcoming += home_row(code, mod["title"], T("site.module_question." + code), coming=True)
+        catalogue += home_tile(f"{code}.html", code, code, mod["title"], T("site.module_question." + code))
+        if not start_tile:        # the large tile's place (restyle 1a): the first published chapter of the first module, static
+            first = next(((i, l) for i, l in enumerate(slots, 1) if l["id"] in built_ids), None)
+            if first: start_tile = (f'<a class="tile tile-start" href="{first[1]["id"]}.html"><span class="mod-code">{code} · {esc(T("site.chapter_n", n=first[0]))}</span>'
+                                    f'<span class="tile-start-title">{esc(first[1]["title"])}</span></a>')
 
         items = chapter_cards(code, mod, slots, built_ids, legacy_ids, cards)
         # a language link from a page this language lacks lands here (link_languages): the note at its #unavailable-<id> says so
@@ -1597,8 +1575,8 @@ def build_language(lang):
         for u, ls in unit_pub.items():                   # (id, the language linked, href): this language's version, else the source's
             ul = lang if lang in ls else units.lang_of(u) if units.lang_of(u) in ls else None
             if ul and units.load(u, ul)["course"] == code: cu.append((u, ul, os.path.relpath(OUTS[ul] / f"{u}.html", out).replace(os.sep, "/")))
-        local_rows += (home_row(code, c["front_title"], c.get("front_line") or c["subtitle"], tag=c["title"]) if c.get("front_title")
-                       else home_row(code, c["title"], c.get("front_line") or c["subtitle"]))
+        local_rows += (home_tile(f"{code}.html", code, c["title"], c["front_title"], c.get("front_line") or c["subtitle"]) if c.get("front_title")
+                       else home_tile(f"{code}.html", code, local_courses.label(code), c["title"], c.get("front_line") or c["subtitle"]))
         kr = kilparobo.load(lang) if code == kilparobo.CODE else None   # Kilparobotiikka's team pages (teacher 2026-11-09, scripts/kilparobo.py)
         lt = lumatutor.load(lang) if code == lumatutor.CODE else None   # LUMA-tutor's pages (teacher 2026-11-09, scripts/lumatutor.py)
         if lt:
@@ -1650,10 +1628,7 @@ def build_language(lang):
             crumb = f'<a href="index.html">{T("site.name")}</a> › ' + ("" if name == first["file"] else f'<a href="{first["file"]}">{esc(jd["title"])}</a> › ')
             (out / name).write_text(mark(page(title, sub, crumb + esc(title), name, lead, main_class=cls)))
             jk_built.append(name)
-        q = esc(row["text"])
-        local_rows += (f'<li><a class="mod-row" href="{row["href"]}">{module_icons.img(row["icon"], 40)}'
-                       f'<span class="mod-text"><span class="mod-name"><span class="mod-title">{esc(row["title"])}</span></span>'
-                       f'<span class="mod-q" title="{q}">{q}</span></span><span class="mod-go" aria-hidden="true">→</span></a></li>')
+        local_rows += home_tile(row["href"], row["icon"], "", row["title"], row["text"])
     mixer_built = []                             # the YO-sekoitin (scripts/mixer.py): every language, when a local course asks for it
     mcode = next((code for code, c in local_courses.load().items() if c.get("mixer")), None)
     if mcode:
@@ -1691,35 +1666,23 @@ def build_language(lang):
                           f'{T("site.local_unavailable_note", title=esc(code + " " + c["title"]))}</p>'
                           for code, c in local_courses.load().items() if code not in local)
 
-    # The front page (teacher 2026-10-29, trimmed 2026-10-31, compacted 2026-11-03 "tiivistä etusivu": the whole page in
-    # one desktop screen). The heading and one line under it, then the module list in two columns from 700 px: the
-    # modules on the left; on the right Tulossa (dimmed) and the school's own courses under the school's name. The
-    # study guide is a page of its own, nain-opiskelet.html (study_guide), linked from the header as "Näin opiskelet".
+    # The front page (restyle 1a, teacher 2026-12-06, B 287: a bento grid where every course shows; it replaces the
+    # compact one-screen page of 2026-11-03, the Tulossa list, the planned courses' grey rows and the work-in-progress
+    # badge). The heading and one line under it; the large tile's place (static: the first chapter; its button and the
+    # progress come in step 1b); the modules' tiles; then, under the school's logo, the school's own courses' tiles.
+    # The study guide is a page of its own, nain-opiskelet.html (study_guide), linked from the header.
     school = next(iter(local.values()))["school"] if local else ""
     ahjo_data = ahjo.load(lang)
-    # Ahjo 1 and Ahjo 2 are shown on the Ahjo page only, not in the front page's planned list (teacher 2026-11-08)
-    plan_rows = "".join(planned_row(p) for p in ahjo.front_page_planned(local_courses.planned(lang), ahjo_data))
+    if ahjo_data: local_rows += ahjo_tiles(ahjo_data, local_courses.planned(lang))   # Ahjo 1, Ahjo 2 and Dronelabra close the school's tiles
     home = (local_notes +
-        # beside the heading a small badge: the site is still being built (teacher 2026-11-05, "leima että työn alla")
-        f'<section class="home-intro" aria-labelledby="h-intro"><div class="intro-title"><h1 id="h-intro">{T("site.home_h1")}</h1>'
-        f'<p class="wip-badge" title="{esc(T("site.home_wip_title"))}">{T("site.home_wip")}</p></div>'
-        f'<p class="lead">{T("site.home_sub")}</p>'
-        # from 700 px the school's logo stands here, over the right column, so that both lists start level (teacher
-        # 2026-11-04); the list's own heading (the same logo) is then visually hidden, site.css .intro-school
-        + (f'<img class="intro-school" src="brand/kiviruukin-lukio-rivi-musta.svg" alt="" width="293" height="32">' if local_rows else "")
-        + '</section>' + resume_box() + '<script src="jatka.js"></script>'
+        f'<section class="home-intro" aria-labelledby="h-intro"><h1 id="h-intro">{T("site.home_h1")}</h1>'
+        f'<p class="lead">{T("site.home_sub")}</p></section>' + resume_box() + '<script src="jatka.js"></script>'
         f'<section class="catalogue" id="moduulit" aria-labelledby="h-modules"><h2 id="h-modules" class="visually-hidden">{T("site.modules")}</h2>'
-        f'<div class="mod-cols"><ul class="mod-list">{catalogue}</ul><div class="mod-side">'
-        + (f'<h3 class="mod-group">{T("site.upcoming")}</h3><ul class="mod-list up-list">{upcoming}</ul>' if upcoming else "")
-        # the school's own courses under the school's logo (teacher 2026-11-04: its emblem and name, the list level with the
-        # national modules: from 700 px the logo sits above the column, out of the flow, site.css .mod-school)
-        + (f'<h3 class="mod-group mod-school"><img src="brand/kiviruukin-lukio-rivi-musta.svg" alt="{esc(school)}" width="293" height="32"></h3>'
-           f'<ul class="mod-list local-list">{local_rows}</ul>' if local_rows else "")
-        # after a gap, the school's planned courses, greyed out and unlinked (teacher 2026-11-04: no content yet)
-        # Ahjo Makerspace (teacher 2026-11-08): the school's makerspace, one row with its original logo before the planned courses
-        + (f'<ul class="mod-list ahjo-list">{ahjo_row(ahjo_data, local_courses.planned(lang))}</ul>' if ahjo_data else "")
-        + (f'<ul class="mod-list plan-list" aria-label="{esc(T("site.planned_courses"))}">{plan_rows}</ul>' if plan_rows else "")
-        + '</div></div></section>')
+        f'{start_tile}<ul class="tiles">{catalogue}</ul>'
+        # the school's own courses under the school's logo (teacher 2026-11-04: its emblem and name; B 287 K5: the logo is the heading, no new text)
+        + (f'<h3 class="mod-school"><img src="brand/kiviruukin-lukio-rivi-musta.svg" alt="{esc(school)}" width="293" height="32"></h3>'
+           f'<ul class="tiles local-tiles">{local_rows}</ul>' if local_rows else "")
+        + '</section>')
     (out / "index.html").write_text(front_chrome(page(T("site.home_title"), home, "", "index.html", T("site.home_description"), main_class="home",
                                          full_title=f'{T("site.name")} — {T("site.subtitle")}')))
     # Kaavahakemisto (work queue 17f PR 1, scripts/kaavahakemisto.py): the MAFY-named formulas of docs/*/kaavanimet.tsv, linked to

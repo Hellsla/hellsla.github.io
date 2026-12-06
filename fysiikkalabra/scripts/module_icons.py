@@ -54,6 +54,15 @@ def img(code, size=44, cls="mod-icon"):
     return f'<img class="{cls}" src="{s}" alt="" width="{size}" height="{size}" aria-hidden="true">' if s else ""
 
 
+def inline(code, size=32, cls="mod-icon"):
+    """The icon inline without the file's cream square and its <title> (restyle 1a, B 287: a front page tile is the
+    square itself), decorative like img(); "" for a code without an icon."""
+    if not src(code): return ""
+    svg = re.sub(r'<rect x="0\.5" y="0\.5" width="47" height="47" rx="12"[^>]*/>', "", file(code).read_text(), count=1)
+    svg = re.sub(r"<title>.*?</title>", "", svg, count=1).strip()
+    return re.sub(r'<svg ([^>]*?)width="48" height="48"', rf'<svg class="{cls}" aria-hidden="true" focusable="false" \1width="{size}" height="{size}"', svg, count=1)
+
+
 def check():
     """Every registered icon exists, is one 48 x 48 SVG with no scripts, external references, text or emoji."""
     errs = []

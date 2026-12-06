@@ -9,7 +9,7 @@ sideways scroll at 360, 768 and 1280 px and a keyboard path through the section'
 import os, re, sys, pathlib, subprocess, time
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
-import ahjo, i18n
+import ahjo, i18n, module_icons
 
 SITE = ROOT / "site"
 fails = []
@@ -217,13 +217,10 @@ for lang in i18n.languages():
                    f'href="{ahjo.course_page(c["code"])}#kortti-{i}"' in pg and (i == 1 or f'href="{ahjo.lesson_page(c["code"], i - 1)}" rel="prev"' in pg)
                    and (i == 16 or f'href="{ahjo.lesson_page(c["code"], i + 1)}" rel="next"' in pg))
     home = (out / "index.html").read_text()
-    plan = re.search(r'<ul class="mod-list plan-list"[^>]*>(.*?)</ul>', home, re.S)
-    expect(f"{lang}: Ahjo 1 and Ahjo 2 are not in the front page's planned list (teacher 2026-11-08)",
-           not plan or not any(f'{c["code"].lower()}.svg' in plan.group(1) for c in d["courses"]))
-    rows = re.search(r'<ul class="mod-list ahjo-list">(.*?)</ul>', home, re.S)
-    expect(f"{lang}: the front page lists Ahjo 1 and Ahjo 2, each linking its course page with its icon (teacher 2026-11-08)",
-           rows is not None and [h for h in re.findall(r'href="([^"]+)"', rows.group(1))] == [ahjo.course_page(c["code"]) for c in d["courses"]]
-           and all(f'module-icons/{c["code"].lower()}.svg' in rows.group(1) for c in d["courses"]))
+    rows = re.search(r'<ul class="tiles local-tiles">(.*?)</ul>', home, re.S)
+    expect(f"{lang}: the front page's school tiles end with Ahjo's courses, each linking its course page with its own icon (teacher 2026-11-08; restyle 1a, B 287)",
+           rows is not None and [h for h in re.findall(r'href="([^"]+)"', rows.group(1))][-len(d["courses"]):] == [ahjo.course_page(c["code"]) for c in d["courses"]]
+           and all(module_icons.inline(c["code"]) in rows.group(1) for c in d["courses"]))
 # contradictions in the data (teacher 2026-11-09): deterministic, so they cannot come back
 import ahjo_starters
 expect("the starter files are what scripts/ahjo_starters.py writes", all((ahjo.STARTERS / n).is_file() and (ahjo.STARTERS / n).read_text() == t for n, t in ahjo_starters.files().items()))
