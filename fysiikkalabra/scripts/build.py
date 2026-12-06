@@ -622,9 +622,10 @@ def texts(html):
 
 def home_tile(href, icon, tag, title, question):
     """A front page tile (restyle 1a, teacher 2026-12-06, B 287): one link over the whole tile with the course's icon
-    (inline, without the icon file's cream square), its code or name as the tag, its title and its whole Miksi question.
+    (inline, without the icon file's cream square) before its code or name (the tag), under them its title and its whole Miksi
+    question (site.css lays them out; teacher 2026-12-06, option A).
     A course without a course code gives its name as the tag (local-courses.json "front_title", teacher 2026-11-12)."""
-    return (f'<li><a class="tile" href="{href}">{module_icons.inline(icon, 44)}'
+    return (f'<li><a class="tile" href="{href}">{module_icons.inline(icon, 32)}'
             f'<span class="mod-name">{f"""<span class="mod-code">{esc(tag)}</span> """ if tag else ""}<span class="mod-title">{esc(title)}</span></span>'
             f'<span class="mod-q">{esc(question)}</span></a></li>')
 

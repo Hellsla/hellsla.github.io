@@ -7,8 +7,8 @@ For every language, from the pages that are actually in site/ (so nothing here h
     tile per course: every national module, and under the school's logo every school course this language has, Ahjo's
     courses last; no Tulossa list, no planned greyed rows, no work-in-progress badge; no counts, credits,
     required/optional, "Avaa moduuli →", Käsitetakomo or study guide there
-  - every tile is one link, to its course page, with its icon (inline, without the icon file's cream square), code or
-    name, title and the whole Miksi question; the module page's lesson links all resolve (two clicks to a lesson)
+  - every tile is one link, to its course page, with its icon (inline, without the icon file's cream square) before
+    its code or name on the first row, under them the title and the whole Miksi question; the module page's lesson links all resolve (two clicks to a lesson)
   - the <title>, og:title and description stay as they were; the header links Näin opiskelet and Sivustosta (the study guide, now at
     its own page nain-opiskelet.html since 2026-11-04, renewed 2026-11-08: three parts and the problem-solving map) and the footer Sivustosta (the teacher's text,
     content/<lang>/tietoa.md); no page links to the teacher's portfolio (teacher 2026-11-04)
@@ -30,7 +30,8 @@ For every language, from the pages that are actually in site/ (so nothing here h
     module and Sovella pages, and kasitteet.html reads its parameters (old ?kurssi= too)
 Then in a browser, at 360, 390, 768, 1440 and 1920 px: no horizontal scroll, the header on one row, titles and
 questions not cut, header and tile targets at least 44 px, and at 390 x 844 the first module tile starts in the first
-screen; one column of tiles under 560 px, two from 560 px, four from 1000 px, the tiles of a row equally tall; the
+screen; one column of tiles under 560 px, two from 560 px, four from 1000 px, the tiles of a row equally tall, in each tile the icon before the code on one
+row and the title and the question under them from the tile's left edge; the
 page may scroll (B 287 K1), but at 1440 x 900 the large tile and every module's tile are in the first screen; hover
 and keyboard focus mark a tile.
 Exit status 1 on any failure."""
@@ -354,7 +355,7 @@ JS = """() => { const R = (e) => e.getBoundingClientRect(), out = [];
   if (document.scrollingElement.scrollWidth > innerWidth) out.push('horizontal scroll ' + document.scrollingElement.scrollWidth);
   const h = document.querySelector('header.top'), kids = [...h.children].map(R);
   if (Math.max(...kids.map((r) => r.top)) - Math.min(...kids.map((r) => r.top)) > 20) out.push('header wraps');
-  for (const e of document.querySelectorAll('.mod-name, .mod-q, .tile-start-title')) if (e.scrollWidth > e.clientWidth + 1 || R(e).right > R(e.closest('a')).right + .5) out.push('cut: ' + e.textContent);
+  for (const e of document.querySelectorAll('.tile .mod-code, .tile .mod-title, .tile .mod-q, .tile-start-title')) if (e.scrollWidth > e.clientWidth + 1 || R(e).right > R(e.closest('a')).right + .5) out.push('cut: ' + e.textContent);
   for (const e of document.querySelectorAll('header.top a, header.top summary, .tile, details.more-tips > summary'))
     if (e.checkVisibility() && R(e).height < 43.5) out.push(`target ${Math.round(R(e).height)} px: ${e.textContent.trim().slice(0, 30)}`);
   for (const g of document.querySelectorAll('.tiles')) {                      // the bento front page (restyle 1a)
@@ -366,7 +367,13 @@ JS = """() => { const R = (e) => e.getBoundingClientRect(), out = [];
       if (Math.max(...hs) - Math.min(...hs) > 1) out.push('uneven row: ' + hs.join(' '));
       if (tiles[i + n] && R(tiles[i + n]).top < R(tiles[i]).bottom) out.push('rows overlap at ' + tiles[i].getAttribute('href'));
     }
-    for (const t of tiles) for (const k of t.children) if (R(k).bottom > R(t).bottom + .5 || R(k).right > R(t).right + .5) out.push('content outside its tile: ' + t.getAttribute('href'));
+    for (const t of tiles) {
+      for (const k of t.querySelectorAll('.mod-icon, .mod-code, .mod-title, .mod-q')) if (R(k).bottom > R(t).bottom + .5 || R(k).right > R(t).right + .5) out.push('content outside its tile: ' + t.getAttribute('href'));
+      const i = R(t.querySelector('.mod-icon')), c = t.querySelector('.mod-code'), h = R(t.querySelector('.mod-title')), q = R(t.querySelector('.mod-q'));   // option A (teacher 2026-12-06)
+      if (c && !(R(c).left >= i.right && R(c).top < i.bottom && R(c).bottom > i.top)) out.push('code not beside its icon: ' + t.getAttribute('href'));
+      if (!(h.top >= i.bottom - .5 && q.top >= h.bottom - .5 && Math.abs(h.left - i.left) < 1 && Math.abs(q.left - i.left) < 1)) out.push('title and question not under the icon row: ' + t.getAttribute('href'));
+      if (Math.round(i.width) !== 32) out.push('icon ' + Math.round(i.width) + ' px: ' + t.getAttribute('href'));
+    }
   }
   return out; }"""
 try:

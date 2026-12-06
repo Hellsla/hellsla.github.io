@@ -54,7 +54,7 @@ def img(code, size=44, cls="mod-icon"):
     return f'<img class="{cls}" src="{s}" alt="" width="{size}" height="{size}" aria-hidden="true">' if s else ""
 
 
-def inline(code, size=44, cls="mod-icon"):
+def inline(code, size=32, cls="mod-icon"):
     """The icon inline without the file's cream square and its <title> (restyle 1a, B 287: a front page tile is the
     square itself), decorative like img(); "" for a code without an icon."""
     if not src(code): return ""

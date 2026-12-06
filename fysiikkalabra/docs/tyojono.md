@@ -403,6 +403,6 @@ Numero 63, koska 62 on varattu avoimessa PR:ssä #1139 (Tarjousapuri). Kaikki te
 
 ## 65. Bento 3 -uudistus (opettaja 2026-12-06, B 287; suunnitelma `docs/audits/2026-12-06-restyle-vaihe0.md`)
 Jaetut muutokset, yksi PR kerrallaan ja yksin, järjestys 1a → 1b → 2 → 3a → 3b → 4d (3c kohdan 53 jälkeen); jokaisen kuvat opettajan hyväksyttäväksi ennen yhdistämistä.
-- **65.1a Varattu: claude/restyle-1a-bento-etusivu** (tekijä, 2026-12-06): etusivu staattisena bento-ruudukkona, kaikki kurssit laattoina (fi 16, en ja fi-easy 15), ison laatan paikka staattisena "FY1 · Luku 1" ilman painiketta ja edistymistä, Tulossa ja WIP pois; `test_home.py` ja kumoutuvat säännöt suunnitelman kohdan 2 mukaan. Ei uusia tekstejä.
+Tehty: 65.1a (bento-etusivu, #1145; loki §65.1a).
 - 65.1b Edistyminen (iso laatta Aloita / Olet tässä + Jatka, laatan palkki, "n/n lukua", ruksi; avaimet `site.home_here`, `home_start`, `home_chapters`, `home_done`). Edellyttää 1a.
 - 65.2 Moduulisivut laattatyyliin; luvun avauskuva tiedostona. 65.3a oppituntisivun numerot ja ruoste. 65.3b vaihepalkin ilme. 65.4d laskuesimerkin vaiheiden nimet.
