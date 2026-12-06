@@ -1,16 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 6477441396225715
+VERDICT: PASS
+CONTENT-HASH: 3f6f9ae0220a597b
 
 ## Blocking
-- [Major] exercises.json fy1-7-L1-10, option 10^1 feedback — the task now gives the air density (1,29 kg/m^3), but the feedback still names the error "tiheydeksi arvataan vaikkapa 0,1 kg/m^3" and "MAFYn mukaan ilman tiheys on 1,29"; a student cannot guess a given value, so the feedback contradicts the task and names no reasoning error that is possible — misleading — name a possible error (e.g. "tilavuudeksi on otettu vain noin 18 m^3, esim. korkeus 0,3 m" or a unit slip m^2 as m^3) and compute its consequence; drop the MAFY reference ("MAFY:n" if kept).
-- [Major] exercises.json fy1-7-L1-10, text — the given density comes after the question ("Arvioi ... Ilman tiheys on ..."); house rule: situation first, the question last as its own sentence — move "Ilman tiheys on 1,29 kg/m^3." before "Arvioi ensin päässä, ...".
 
 ## Polish
-- [Minor] solutions.md fy1-7-L1-10 Oletukset — the density is now given: write "(annettu)" instead of the MAFY sourcing, keep the 15 °C remark if wanted.
-- [Minor] option 10^3 feedback — "kymmenen kerrosta korkea" is hyperbole for 30 m; fine, optional.
+- [Minor] exercises.json fy1-7-L1-10, option 10^3 feedback — "kymmenen kerrosta korkea" is hyperbole for 30 m; optional.
+- [Minor] solutions.md fy1-7-L1-10 Oletukset — "normaalipaine ja 0 °C" is a long parenthesis after "(annettu; ...)"; optional split into two sentences.
 
 ## Checked
-- fy1-7-open-exercises-1280-8: options, feedback, solution, Järkevyys read; layout fine, no clipping; 360 px from the deterministic layout check.
+- fy1-7-open-exercises-1280-8 (lesson shots folder): L1-10 options with feedback, answer, full solution and Järkevyys read; layout fine, no clipping. 360 px from the deterministic layout check (packet).
+- exercises.json L1-10 read in full: situation (area, density) now precedes the question; the 10^1 feedback names a possible slip (h = 0,3 m, V = 18 m^3, m ≈ 2,3·10^1 kg) and computes its consequence; the MAFY reference is gone; solution says "annettu". Round 3 fixes verified. Options and feedback are short, LaTeX units upright with thin space; options fit narrow widths.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
