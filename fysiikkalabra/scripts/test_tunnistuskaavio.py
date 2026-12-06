@@ -98,6 +98,25 @@ for uid in converted:
 # the catalog: a figure with another layout is one figure
 check("figcat.py skips a layout and names it on its figure", 'if name in layouts: continue' in (HERE / "figcat.py").read_text() and 'entry["layouts"]' in (HERE / "figcat.py").read_text())
 
+# the review gate (reviews.py item_view): an approved layout of an approved figure is that figure, any other layout is a new figure
+import reviews
+real = reviews.approved
+CODE = 'FIGURES = {"kartta": 1, "kartta-2": 2, "muu": 3}\nLAYOUTS = {"kartta-2": "kartta"}\n'
+try:
+    reviews.approved = lambda fid: fid in ("x/kartta", "x/kartta-2")
+    check("reviews: a layout is left out when it and its figure are approved", reviews._approved_layouts(CODE, "x") == {"kartta-2"})
+    reviews.approved = lambda fid: fid == "x/kartta"
+    check("reviews: a layout that is not approved is judged as a figure", reviews._approved_layouts(CODE, "x") == set())
+    reviews.approved = lambda fid: fid == "x/kartta-2"
+    check("reviews: a layout of a figure that is not approved is judged as a figure", reviews._approved_layouts(CODE, "x") == set())
+    reviews.approved = lambda fid: True
+    check("reviews: a figures.py without LAYOUTS has none", reviews._approved_layouts('FIGURES = {"kartta": 1}\n', "x") == set() and reviews._approved_layouts(None, "x") == set())
+finally:
+    reviews.approved = real
+for uid in converted:
+    for lang in units.holders(uid):
+        check(f"{uid} {lang}: the reviews hold (teacher-approved figures, B 282)", units.status(uid, lang)["state"] == "reviewed", units.status(uid, lang))
+
 # ---- the built page ----
 built = next((p for p in (ROOT / "site" / "fy9-lampo.html", ROOT / "preview" / "fy9-lampo.html") if p.is_file()), None)
 if not built:

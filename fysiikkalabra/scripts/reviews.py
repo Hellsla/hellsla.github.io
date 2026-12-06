@@ -128,7 +128,7 @@ hashes are current and the Finnish science PASS holds, and `verify` re-derives t
 the Finnish set changes, its hash no longer matches the row: the translation's science is stale (the page keeps the
 version last reviewed, published_exercises) until a new carry or a review. Pedagogy and visual review each language.
 """
-import collections, datetime, difflib, functools, hashlib, html, json, os, pathlib, re, subprocess, sys, tempfile
+import ast, collections, datetime, difflib, functools, hashlib, html, json, os, pathlib, re, subprocess, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import courses, figcat, figimage, figlib, i18n, inquiry, kaavat
 
@@ -1453,6 +1453,23 @@ def _item(kind, iid):
     raise SystemExit(f"carry-item: kind must be one of {', '.join(ITEM_KINDS)}")
 
 
+def _approved_layouts(code, oid):
+    """The figures of a figures.py that are another layout of a figure (`LAYOUTS = {"kartta-2": "kartta"}`, the two-column
+    recognition chart of scripts/tunnistuskaavio.py; work queue 60, teacher 2026-12-05, B 279 and B 282) when the teacher
+    approved both drawings: the same rows drawn for another screen width, shown in the figure's own place in the text. Such a
+    layout is no new figure for the reviewers: its place in the text and its name in FIGURES are left out of what they judge,
+    as the approved figure's own drawing is. A layout that is not approved, or whose figure is not, is judged as any figure."""
+    if not code or "LAYOUTS" not in code: return frozenset()
+    try: tree = ast.parse(code)
+    except SyntaxError: return frozenset()
+    for node in tree.body:
+        if isinstance(node, ast.Assign) and any(isinstance(t, ast.Name) and t.id == "LAYOUTS" for t in node.targets):
+            try: lay = ast.literal_eval(node.value)
+            except ValueError: return frozenset()
+            return frozenset(k for k, v in lay.items() if isinstance(k, str) and isinstance(v, str) and approved(f"{oid}/{k}") and approved(f"{oid}/{v}")) if isinstance(lay, dict) else frozenset()
+    return frozenset()
+
+
 def _figure_free(folder, code_folder, texts, code_names, oid, src, names=frozenset(), tx=None, code_tx=None, drawn=False, reflow=False, paragraphs=False):
     """The texts with the approved figures of owner `oid` taken out, the other code as it is, each not-approved figure as
     drawn; a .md text as kaavat.review_view sees it, so formula names in `names` (approved by the teacher) carry too.
@@ -1466,14 +1483,16 @@ def _figure_free(folder, code_folder, texts, code_names, oid, src, names=frozens
     after = lambda n, t: tx(n, t, True) if tx and n.endswith(".md") else t   # a replacement also on the canonical formulas (an aligned block of the passed version)
     chains = lambda n, t: chain_view(_merge_equations(t), n) if reflow and n.endswith((".md", ".json")) else t   # `reflow`: calculation chains in one form, and an equation written as two formulas as one (category "reflow"; B 209)
     paras = lambda n, t: para_view(t, n) if paragraphs and n.endswith((".md", ".json")) else t   # `paragraphs`: paragraph breaks and list markers left out (category "md-paragraphs")
-    out = [(n, chains(n, paras(n, after(n, md(n, normalized(fit(_strip_approved_svgs(read(n), oid)), n)))))) for n in texts]   # markers first (format_view)
+    lay = _approved_layouts(src.read(rel(code_folder / "figures.py")) if "figures.py" in code_names else None, oid)
+    unlay = lambda t: re.sub(r'\n?<svg data-fig="(?:' + "|".join(map(re.escape, sorted(lay))) + r')" data-approved=""></svg>', "", t) if lay and t else t   # another layout of an approved figure, itself approved, is that figure (work queue 60)
+    out = [(n, chains(n, paras(n, after(n, md(n, normalized(fit(unlay(_strip_approved_svgs(read(n), oid))), n)))))) for n in texts]   # markers first (format_view)
     for n in code_names:
         code = src.read(rel(code_folder / n))
         if code_tx and code: code = code_tx(code)
         if n != "figures.py" or not code: out.append((n, code or "")); continue
         mod = type(sys)("figures_at_commit"); mod.__file__ = str(code_folder / n)   # a figures.py may read files beside it
         exec(compile(code, n, "exec"), mod.__dict__); figs = mod.FIGURES
-        out.append((n, sorted(figs)))
+        out.append((n, sorted(f for f in figs if f not in lay)))
         for name in sorted(figs):
             if approved(f"{oid}/{name}"): continue
             _own_language(code); out.append((f"figure {name}", hashlib.sha256(figs[name]().encode()).hexdigest()))
