@@ -381,3 +381,6 @@ Kohdan 53 (53.1–53.8) jälkeen. Selaimeen ei tehdä analyysityökalua (B 249 (
 - 58.10 FY7: fy7-5 "liikuta itse" -tila. Edellyttää 58.9, 58.1.
 - 58.11 Mittausdatan viennin jatko (B 280): `export` kokeisiin, joissa määritetään kulmakerroin: fy8-1:n uusi koe (58.5:n mukana), fy5-8, fy6-3, fy7-10 (`measure` + `sin1`, `sin2`), fy8-6 (`measure` + `Uk`); vain `inquiry.json`, kurssi kerrallaan. Edellyttää viennin jaetun PR 1:n ja pilotin fy3-4 hyväksynnän.
 - Ratkaistu (B 280): fy1-4:n simulaatio ennallaan; fy8-1:een ei omaa kuvaajaa (vain taulukko f, U_s).
+
+## 61. Kuvavaihtoehdot monivalintoihin (opettaja 2026-12-06 koordinaattorin chatissa: "Haluan näitä kuvia kaikkialle mihin sopii"; suunnitelma `docs/audits/2026-12-06-kuvavaihtoehdot-suunnitelma.md`)
+61.0 **Varattu: claude/kuvavaihtoehdot-suunnitelma** Suunnitelma (vain md, luonnos-PR): missä `layout: "figures"` on nyt, mihin se sopii, kuvien tuotanto, katselmointiportti, PR-jako ja kysymykset opettajalle. Toteutuskohdat 61.1– kirjataan opettajan vastausten jälkeen.
