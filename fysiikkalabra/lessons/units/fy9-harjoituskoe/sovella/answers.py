@@ -1,4 +1,4 @@
-"""fy9-harjoituskoe (the mock exam): every number of the worked solutions of the ten long tasks (Osa II s1–s7,
+"""fy9-harjoituskoe (the mock exam): every number of the worked solutions of the ten long tasks (Osa II s1–s7 and s11,
 Osa III s8–s10), recomputed from the task data, and with -v also the numbers of the Osa I items of inquiry.json.
 Prints {"<task>-<part>": value}; `python scripts/practice.py check units/fy9-harjoituskoe` compares them with tasks.json."""
 import json, math
@@ -98,6 +98,21 @@ lost = 1 - h2 / h1                        # b
 v_after = math.sqrt(2 * g * h2)           # c
 out.update({"fy9-harjoituskoe-s7-b": 100 * lost, "fy9-harjoituskoe-s7-c": v_after})
 extra["s7"] = dict(v_before=math.sqrt(2 * g * h1), frame_30=v_after / 30, frame_dist_top=0.5 * g * (1 / 30) ** 2)
+
+# s11: a search coil in the alternating field of a lab coil, and an aluminium ring in the same field (FY7 induction, FY6 power)
+N_h, d_h, f_h, e0_h = 400, 0.020, 50.0, 0.75     # turns, m, Hz, V (peak value read from the oscilloscope)
+A_h = math.pi * (d_h / 2) ** 2                   # m^2
+w_h = 2 * math.pi * f_h
+B0_h = e0_h / (N_h * A_h * w_h)                  # T, a: e0 = N A w B0
+rho_al, Aw_ring = 2.650e-8, 1.0e-6               # Ohm m (MAFY, 20 °C), m^2 of the ring wire
+R_ring = rho_al * math.pi * d_h / Aw_ring        # Ohm, the ring's circumference is pi d
+e0_ring = A_h * w_h * 0.019                      # V, one turn, with the rounded B0 of a)
+P_ring = (e0_ring / math.sqrt(2)) ** 2 / R_ring  # W, c: mean power = U_eff^2 / R
+out.update({"fy9-harjoituskoe-s11-a": B0_h * 1e3, "fy9-harjoituskoe-s11-c": P_ring * 1e3})
+extra["s11"] = dict(A=A_h, w=w_h, B0_T=B0_h, e0_ring_mV=e0_ring * 1e3, e0_over_N_mV=e0_h / N_h * 1e3, R_ring_mOhm=R_ring * 1e3,
+                    I0_ring=e0_ring / R_ring, I_eff=e0_ring / R_ring / math.sqrt(2), P_ring_mW=P_ring * 1e3,
+                    P_with_R17_mW=(e0_ring / math.sqrt(2)) ** 2 / 1.7e-3 * 1e3, T_ms=1000 / f_h, quarter_ms=250 / f_h,
+                    B_at_5ms_mT=1e3 * 0.019 * math.sin(w_h * 5e-3), e_at_0=-e0_h)
 
 # ---------------------------------------------------------------- Osa III
 # s8: stacked coffee filters falling at terminal speed (FY4 air resistance, FY1 graphs)

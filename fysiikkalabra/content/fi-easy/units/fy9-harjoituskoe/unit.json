@@ -4,7 +4,7 @@
   "chapter": 7,
   "order": 1,
   "title": "Harjoituskoe",
-  "description": "Kuuden tunnin harjoituskoe koko lukion fysiikasta. Kokeessa on kolme osaa: pakollinen Osa I, jossa on lyhyitä kohtia, Osa II, josta valitset neljä tehtävää seitsemästä, ja Osa III, josta valitset kaksi aineistotehtävää kolmesta. Mukana ovat mallivastaukset ja pisteytysohjeet, joilla arvioit itse oman vastauksesi.",
+  "description": "Kuuden tunnin harjoituskoe koko lukion fysiikasta. Kokeessa on kolme osaa: pakollinen Osa I, jossa on lyhyitä kohtia, Osa II, josta valitset neljä tehtävää kahdeksasta, ja Osa III, josta valitset kaksi aineistotehtävää kolmesta. Mukana ovat mallivastaukset ja pisteytysohjeet, joilla arvioit itse oman vastauksesi.",
   "kind": "review",
   "minutes": 360,
   "subjects": [
