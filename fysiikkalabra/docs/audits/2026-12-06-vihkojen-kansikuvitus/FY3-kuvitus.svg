@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180"><g transform="translate(18 0)">
+  <!-- steam -->
+  <g fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round">
+    <path d="M118 40c-6-6 6-11 0-18"/><path d="M135 42c-6-7 6-13 0-21"/><path d="M152 40c-6-6 6-11 0-18"/></g>
+  <!-- thermometer -->
+  <path d="M33 27a7 7 0 0 1 14 0V119.5a15 15 0 1 1-14 0Z" fill="#f7f3ec" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="37" y="62" width="6" height="68" rx="3" fill="#d76a10"/><circle cx="40" cy="132.8" r="9.5" fill="#d76a10"/>
+  <g stroke="#1a4b2e" stroke-width="1.6" stroke-linecap="round"><path d="M52 36h7M52 50h5M52 64h7M52 78h5M52 92h7M52 106h5"/></g>
+  <!-- beaker with water -->
+  <path d="M102 72H168V112a6 6 0 0 1-6 6H108a6 6 0 0 1-6-6Z" fill="#dfe6d5"/>
+  <path d="M102 50V112a6 6 0 0 0 6 6H162a6 6 0 0 0 6-6V50" fill="none" stroke="#1a4b2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M97 50H173" fill="none" stroke="#1a4b2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M102 72H168" fill="none" stroke="#1a4b2e" stroke-width="1.6"/>
+  <g stroke="#1a4b2e" stroke-width="1.6" stroke-linecap="round"><path d="M154 62h8M157 84h5M154 96h8M157 108h5"/></g>
+  <!-- stand, burner, flame -->
+  <path d="M90 124H180M97 124L91 166M173 124L179 166" fill="none" stroke="#1a4b2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135 127C143 136 143 141 142 143a7 7 0 0 1-14 0C127 141 127 136 135 127Z" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="130.5" y="150" width="9" height="10" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2"/>
+  <rect x="119" y="160" width="32" height="7" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2"/>
+</g></svg>

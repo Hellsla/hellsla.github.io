@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180"><g transform="translate(4 4)">
+  <!-- axes with arrowheads -->
+  <path d="M22 118V14M16 20l6-8 6 8M22 118H130M124 112l8 6-8 6" fill="none" stroke="#1a4b2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- measured points scattered about a fitted line -->
+  <g fill="#1a4b2e"><circle cx="36" cy="98" r="2.6"/><circle cx="48" cy="86" r="2.6"/><circle cx="58" cy="82" r="2.6"/><circle cx="72" cy="64" r="2.6"/><circle cx="84" cy="62" r="2.6"/><circle cx="96" cy="46" r="2.6"/><circle cx="108" cy="40" r="2.6"/></g>
+  <path d="M28 104L118 28" fill="none" stroke="#d76a10" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- stopwatch -->
+  <path d="M158 80v-8M149 72h18M180 84l5-5" fill="none" stroke="#1a4b2e" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="158" cy="108" r="28" fill="#f7f3ec" stroke="#1a4b2e" stroke-width="2.2"/>
+  <g stroke="#1a4b2e" stroke-width="1.8" stroke-linecap="round"><path d="M158 86v5M158 125v5M136 108h5M175 108h5"/></g>
+  <path d="M158 108l9-13" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/><circle cx="158" cy="108" r="3" fill="#1a4b2e"/>
+  <!-- ruler -->
+  <g transform="rotate(-9 20 150)">
+    <rect x="20" y="146" width="118" height="22" rx="2.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2"/>
+    <g stroke="#1a4b2e" stroke-width="1.6" stroke-linecap="round"><path d="M34 146v8M48 146v5M62 146v8M76 146v5M90 146v8M104 146v5M118 146v8"/></g></g>
+  <!-- ball -->
+  <circle cx="196" cy="152" r="13" fill="#d76a10" stroke="#1a4b2e" stroke-width="2.2"/>
+</g></svg>
