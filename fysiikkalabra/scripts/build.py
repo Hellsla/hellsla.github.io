@@ -620,12 +620,16 @@ def texts(html):
     return html
 
 
-def home_tile(href, icon, tag, title, question):
+def home_tile(href, icon, tag, title, question, chapters=()):
     """A front page tile (restyle 1a, teacher 2026-12-06, B 287): one link over the whole tile with the course's icon
     (inline, without the icon file's cream square) before its code or name (the tag), under them its title and its whole Miksi
     question (site.css lays them out; teacher 2026-12-06, option A).
-    A course without a course code gives its name as the tag (local-courses.json "front_title", teacher 2026-11-12)."""
-    return (f'<li><a class="tile" href="{href}">{module_icons.inline(icon, 32)}'
+    A course without a course code gives its name as the tag (local-courses.json "front_title", teacher 2026-11-12).
+    `chapters` (restyle 1b): the course's published chapters in order as (file, number or None, title), carried in the
+    tile's data-chapters so that templates/jatka.js can count the finished ones from this browser's own records without
+    a request; the static page shows no count and no progress."""
+    data = f' data-chapters="{esc(json.dumps([list(c) for c in chapters], ensure_ascii=False, separators=(",", ":")))}"' if chapters else ""
+    return (f'<li><a class="tile" href="{href}"{data}>{module_icons.inline(icon, 32)}'
             f'<span class="mod-name">{f"""<span class="mod-code">{esc(tag)}</span> """ if tag else ""}<span class="mod-title">{esc(title)}</span></span>'
             f'<span class="mod-q">{esc(question)}</span></a></li>')
 
@@ -641,11 +645,28 @@ def ahjo_tiles(d, planned):
     return out
 
 
+def resume_texts():
+    return {"resume": T("site.resume"), "go": T("site.resume_go"), "stages": T("site.state_stages"), "started": T("site.state_started"), "stage": T("site.resume_stage"), "clear": T("site.resume_clear"), "clear_label": T("site.resume_clear_label"), "clear_confirm": T("site.resume_clear_confirm")}
+
+
 def resume_box():
     """Jatka (design audit 2026-11-10, P0-3): an empty row that templates/jatka.js fills from this browser's own record
-    of started chapters; it stays hidden for a reader who has not started one, and without the script."""
-    t = {"resume": T("site.resume"), "go": T("site.resume_go"), "stages": T("site.state_stages"), "started": T("site.state_started"), "stage": T("site.resume_stage"), "clear": T("site.resume_clear"), "clear_label": T("site.resume_clear_label"), "clear_confirm": T("site.resume_clear_confirm")}
-    return f'<div class="resume" id="jatka" data-t="{esc(json.dumps(t, ensure_ascii=False))}" hidden></div>'
+    of started chapters; it stays hidden for a reader who has not started one, and without the script. On a module
+    page; the front page's large tile does the same there (start_tile, restyle 1b)."""
+    return f'<div class="resume" id="jatka" data-t="{esc(json.dumps(resume_texts(), ensure_ascii=False))}" hidden></div>'
+
+
+def start_tile(href, num, title):
+    """The front page's large tile (restyle 1b, teacher 2026-12-06, B 287 decisions 1 and 2): in the static page the
+    first published chapter and the one button Aloita, so the page is whole without scripts; templates/jatka.js turns
+    it into "Olet tässä:" with the chapter to go on with, its stage, Jatka and Tyhjennä for a reader who has started.
+    The tile is not a link: its one link is the button, stretched over the tile by site.css."""
+    ch = T("site.home_chapters")
+    t = dict(resume_texts(), here=T("site.home_here"), start=T("site.home_start"), done=T("site.home_done"),
+             chapters=ch["other"], chapters_one=ch["one"], chapter_n=T("site.chapter_n", n="%n"))
+    return (f'<div class="tile tile-start" id="jatka" data-t="{esc(json.dumps(t, ensure_ascii=False))}">'
+            f'<p class="tile-start-text"><span class="mod-code">{esc(num)}</span><span class="tile-start-title" id="jatka-title">{esc(title)}</span></p>'
+            f'<a class="button" href="{href}" aria-describedby="jatka-title">{esc(T("site.home_start"))}</a></div>')
 
 
 ABOUT = "tietoa.html"
@@ -1468,18 +1489,18 @@ def build_language(lang):
         if done == n: return T.count("site.lessons_all", done), ""
         return T.count("site.lessons_available", done), T.count("site.lessons_coming", n - done)
 
-    catalogue = ""; start_tile = ""
+    catalogue = ""; big_tile = ""
     for code, mod in modules:
         slots = mod.get("lessons", [])
         done = sum(1 for l in slots if l["id"] in built_ids)
         kind = T("site.course_type_required") if mod.get("type") == "pakollinen" else T("site.course_type_optional")
         main_label, extra_label = availability(done, len(slots))
         credits = f'{T("site.credits", n=mod.get("op", ""))} · {kind}'
-        catalogue += home_tile(f"{code}.html", code, code, mod["title"], T("site.module_question." + code))
-        if not start_tile:        # the large tile's place (restyle 1a): the first published chapter of the first module, static
+        catalogue += home_tile(f"{code}.html", code, code, mod["title"], T("site.module_question." + code),
+                               [(f'{l["id"]}.html', i, l["title"]) for i, l in enumerate(slots, 1) if l["id"] in built_ids])
+        if not big_tile:          # the large tile (restyle 1b): in the static page the first published chapter of the first module
             first = next(((i, l) for i, l in enumerate(slots, 1) if l["id"] in built_ids), None)
-            if first: start_tile = (f'<a class="tile tile-start" href="{first[1]["id"]}.html"><span class="mod-code">{code} · {esc(T("site.chapter_n", n=first[0]))}</span>'
-                                    f'<span class="tile-start-title">{esc(first[1]["title"])}</span></a>')
+            if first: big_tile = start_tile(f'{first[1]["id"]}.html', f'{code} · {T("site.chapter_n", n=first[0])}', first[1]["title"])
 
         items = chapter_cards(code, mod, slots, built_ids, legacy_ids, cards)
         # a language link from a page this language lacks lands here (link_languages): the note at its #unavailable-<id> says so
@@ -1575,8 +1596,12 @@ def build_language(lang):
         for u, ls in unit_pub.items():                   # (id, the language linked, href): this language's version, else the source's
             ul = lang if lang in ls else units.lang_of(u) if units.lang_of(u) in ls else None
             if ul and units.load(u, ul)["course"] == code: cu.append((u, ul, os.path.relpath(OUTS[ul] / f"{u}.html", out).replace(os.sep, "/")))
+        # the course's staged units as its chapters (B 287 K4: progress only for a course with staged chapters and a record)
+        uch = [(os.path.basename(h), None, units.load(u, ul)["title"]) for u, ul, h in cu if ul == lang and "/" not in h] if c.get("chapters") else []
+        order = [u["id"] if isinstance(u, dict) else u for ch in c.get("chapters", []) for u in ch["units"]]
+        uch.sort(key=lambda x: order.index(x[0][:-5]) if x[0][:-5] in order else len(order))
         local_rows += (home_tile(f"{code}.html", code, c["title"], c["front_title"], c.get("front_line") or c["subtitle"]) if c.get("front_title")
-                       else home_tile(f"{code}.html", code, local_courses.label(code), c["title"], c.get("front_line") or c["subtitle"]))
+                       else home_tile(f"{code}.html", code, local_courses.label(code), c["title"], c.get("front_line") or c["subtitle"], uch))
         kr = kilparobo.load(lang) if code == kilparobo.CODE else None   # Kilparobotiikka's team pages (teacher 2026-11-09, scripts/kilparobo.py)
         lt = lumatutor.load(lang) if code == lumatutor.CODE else None   # LUMA-tutor's pages (teacher 2026-11-09, scripts/lumatutor.py)
         if lt:
@@ -1668,21 +1693,21 @@ def build_language(lang):
 
     # The front page (restyle 1a, teacher 2026-12-06, B 287: a bento grid where every course shows; it replaces the
     # compact one-screen page of 2026-11-03, the Tulossa list, the planned courses' grey rows and the work-in-progress
-    # badge). The heading and one line under it; the large tile's place (static: the first chapter; its button and the
-    # progress come in step 1b); the modules' tiles; then, under the school's logo, the school's own courses' tiles.
+    # badge). The heading and one line under it; the large tile (start_tile: the first chapter and Aloita, or where the
+    # reader is and Jatka; restyle 1b); the modules' tiles, each with its chapters for the progress jatka.js draws; then, under the school's logo, the school's own courses' tiles.
     # The study guide is a page of its own, nain-opiskelet.html (study_guide), linked from the header.
     school = next(iter(local.values()))["school"] if local else ""
     ahjo_data = ahjo.load(lang)
     if ahjo_data: local_rows += ahjo_tiles(ahjo_data, local_courses.planned(lang))   # Ahjo 1, Ahjo 2 and Dronelabra close the school's tiles
     home = (local_notes +
         f'<section class="home-intro" aria-labelledby="h-intro"><h1 id="h-intro">{T("site.home_h1")}</h1>'
-        f'<p class="lead">{T("site.home_sub")}</p></section>' + resume_box() + '<script src="jatka.js"></script>'
+        f'<p class="lead">{T("site.home_sub")}</p></section>'
         f'<section class="catalogue" id="moduulit" aria-labelledby="h-modules"><h2 id="h-modules" class="visually-hidden">{T("site.modules")}</h2>'
-        f'{start_tile}<ul class="tiles">{catalogue}</ul>'
+        f'{big_tile}<ul class="tiles">{catalogue}</ul>'
         # the school's own courses under the school's logo (teacher 2026-11-04: its emblem and name; B 287 K5: the logo is the heading, no new text)
         + (f'<h3 class="mod-school"><img src="brand/kiviruukin-lukio-rivi-musta.svg" alt="{esc(school)}" width="293" height="32"></h3>'
            f'<ul class="tiles local-tiles">{local_rows}</ul>' if local_rows else "")
-        + '</section>')
+        + '</section><script src="jatka.js"></script>')
     (out / "index.html").write_text(front_chrome(page(T("site.home_title"), home, "", "index.html", T("site.home_description"), main_class="home",
                                          full_title=f'{T("site.name")} — {T("site.subtitle")}')))
     # Kaavahakemisto (work queue 17f PR 1, scripts/kaavahakemisto.py): the MAFY-named formulas of docs/*/kaavanimet.tsv, linked to
