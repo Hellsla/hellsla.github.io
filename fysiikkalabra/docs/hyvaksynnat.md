@@ -1189,3 +1189,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 293, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "hyväksyn ikonit ja koko näytön tilan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 294, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 295 | #1145, #1146 | Restyle 1a: bento-etusivu; vihkojen kansikuvat FY1–FY8 | Opettaja 2026-12-06 katsoi koordinaattorin istunnossa kuvat (etusivu ennen ja jälkeen 1280 px, jälkeen 360 px; kansikuvat FY1–FY8, FY1, FY2, FY4 ja FY5 piirretty uudelleen SVG:nä FY3:n, FY6:n, FY7:n ja FY8:n paletilla) ja vastasi: "hyväksyn etusivun ja kannet". Hyväksytty: (1) etusivun ulkoasu vaiheelle 1a (`docs/audits/2026-12-06-restyle-1a/`; suomenkielinen 1280 ja 360 px; muut kielet ja leveydet samalla rakenteella, B 287:n päätösten mukaan); (2) kahdeksan kansikuvaa FY1–FY8 osa 1 (`docs/audits/2026-12-06-vihkojen-kansikuvitus/fy1-fy8-kuvitukset.png`), mikä täydentää B 293:ää. Yhdistäminen kun CI on vihreä ja katselmoinnit PASS; kansikuvitus on docs-PR, `print_book.py`-muutos ja 25 uutta kuvaa tulevat erikseen (B 293). |
+
+Opettajan vastaus sanatarkasti: "hyväksyn etusivun ja kannet".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 295, docs/hyvaksynnat.md`.
