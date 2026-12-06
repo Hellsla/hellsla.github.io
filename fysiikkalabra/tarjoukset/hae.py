@@ -13,18 +13,21 @@ Mitä haetaan, on tiedostossa toivelista.json (README.md kertoo muodon). Hinnat 
 kaapimilla. Kohteliaisuus: robots.txt:ää noudatetaan, saman kaupan hakujen välissä odotetaan, hakujen määrä on rajattu
 ja jokainen sivu haetaan enintään kerran ajossa. Sivu, jota ei saa hakea tai josta hintaa ei löydy, näkyy sivulla syineen.
 """
-import argparse, datetime, html, json, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
+import argparse, datetime, email.utils, html, json, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
+import xml.etree.ElementTree as ET
 
 HERE = pathlib.Path(__file__).resolve().parent
 UA = "tarjousapuri/1.0 (oma hintaseuranta; kerran paivassa)"
 AGENT = "tarjousapuri"
 TIMEOUT, MAX_BYTES, MAX_REQUESTS, DELAY, MAX_DELAY = 20, 3_000_000, 80, 3.0, 30.0
 KEEP_DAYS, REF_DAYS, STALE_DAYS = 120, 30, 30
+TIP_DAYS, TIPS_PER_FEED = 14, 40
+FEED_LINK = re.compile(r"<link\s[^>]*type\s*=\s*[\"']application/(?:rss|atom)\+xml[\"'][^>]*>", re.I)
 LD = re.compile(r"<script[^>]*type\s*=\s*[\"']application/ld\+json[\"'][^>]*>(.*?)</script>", re.S | re.I)
 META = re.compile(r"<meta\s[^>]*>", re.I)
 ATTR = re.compile(r"([a-zA-Z:-]+)\s*=\s*(?:\"([^\"]*)\"|'([^']*)')")
 LINK = re.compile(r"<a\s[^>]*href\s*=\s*[\"']([^\"'#]+)[\"'][^>]*>(.*?)</a>", re.S | re.I)
-HINTS = re.compile(r"ale\b|/ale|tarjou|kampanj|outlet|poisto|lego|lautapel|palapel|sisustu|rakennussarj", re.I)
+HINTS = re.compile(r"ale\b|/ale|tarjou|rss|deal|kampanj|outlet|poisto|lego|lautapel|palapel|sisustu|rakennussarj", re.I)
 
 
 class Net:
@@ -270,6 +273,45 @@ class Rates:
         return q
 
 
+def _local(tag):
+    return tag.rsplit("}", 1)[-1].lower()
+
+
+def feed(text, base):
+    """RSS- tai Atom-syötteen viestit: lista {otsikko, url, pvm} (pvm ISO-päivä tai None). Muu kuin syöte antaa None."""
+    try:
+        root = ET.fromstring(text.lstrip("\ufeff \n\r\t").encode("utf-8"))
+    except ET.ParseError:
+        return None
+    if _local(root.tag) not in ("rss", "feed", "rdf"):
+        return None
+    out = []
+    for it in root.iter():
+        if _local(it.tag) not in ("item", "entry"):
+            continue
+        f = {}
+        for c in it:
+            k = _local(c.tag)
+            if k == "link":
+                if c.get("rel") in (None, "alternate"):
+                    f.setdefault("link", (c.get("href") or c.text or "").strip())
+            elif k in ("title", "pubdate", "date", "updated", "published"):
+                f.setdefault(k, (c.text or "").strip())
+        url = urllib.parse.urljoin(base, f.get("link") or "")
+        title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", f.get("title") or ""))).strip()
+        if not title or not f.get("link") or not url.startswith("https://"):
+            continue
+        raw, day = f.get("pubdate") or f.get("published") or f.get("updated") or f.get("date"), None
+        if raw:
+            try:
+                day = email.utils.parsedate_to_datetime(raw).date().isoformat()
+            except (TypeError, ValueError):
+                m = re.match(r"\d{4}-\d{2}-\d{2}", raw)
+                day = m.group(0) if m else None
+        out.append({"otsikko": title[:200], "url": url, "pvm": day})
+    return out
+
+
 # ---------- ajo ----------
 
 def run(cfg, prev, net, today):
@@ -337,9 +379,28 @@ def run(cfg, prev, net, today):
             best.setdefault(f["url"], f)
         finds += list(best.values())[:top]
 
+    mine = [w.lower() for w in [*(cfg.get("haut") or []), *(w.get("nimi") or "" for w in cfg.get("tuotteet") or [])] if w]
+    since, tips = (today - datetime.timedelta(days=TIP_DAYS)).isoformat(), []
+    for src in cfg.get("syotteet") or []:
+        url, name = src.get("url") or "", src.get("nimi") or shop(src.get("url") or "")
+        text, err = net.get(url)
+        items = None if err else feed(text, url)
+        if items is None:
+            sources.append({"aihepiiri": "Vinkit", "kauppa": name, "url": url, "tuotteita": 0, "syy": err or "osoite ei ole RSS- tai Atom-syöte"})
+            continue
+        words = mine + [w.lower() for w in src.get("sanat") or []]
+        fresh = [i for i in items if not i["pvm"] or i["pvm"] >= since][:TIPS_PER_FEED]
+        sources.append({"aihepiiri": "Vinkit", "kauppa": name, "url": url, "tuotteita": len(fresh), "syy": None})
+        for i in fresh:
+            # osuma: jokin oma hakusana kokonaan, tai sen kaikki sanat, on otsikossa
+            low = i["otsikko"].lower()
+            hit = next((w for w in words if all(part in low for part in w.split())), None)
+            tips.append({**i, "lahde": name, "osuma": hit})
+    tips.sort(key=lambda t: (t["osuma"] is None, t["pvm"] is None, [-ord(ch) for ch in t["pvm"] or ""]))
+
     stale = (today - datetime.timedelta(days=STALE_DAYS)).isoformat()
     hist = {u: rows for u, rows in hist.items() if rows and rows[-1][0] >= stale}
-    return {"paiva": iso, "alennus_vahintaan": limit, "haut": [str(h)[:80] for h in cfg.get("haut") or []], "tuotteet": wishes, "loydot": finds, "lahteet": sources,
+    return {"paiva": iso, "alennus_vahintaan": limit, "haut": [str(h)[:80] for h in cfg.get("haut") or []], "tuotteet": wishes, "loydot": finds, "vinkit": tips, "lahteet": sources,
             "hakuja": net.count, "historia": hist}
 
 
@@ -351,7 +412,7 @@ def render(data, now):
 
 
 def summary(data):
-    rows = [f"Tarjousapuri {data['paiva']}: {data['hakuja']} hakua, {len(data['tuotteet'])} toivelistan tuotetta, {len(data['loydot'])} löytöä.", ""]
+    rows = [f"Tarjousapuri {data['paiva']}: {data['hakuja']} hakua, {len(data['tuotteet'])} toivelistan tuotetta, {len(data['loydot'])} löytöä, {len(data['vinkit'])} vinkkiä (omia osumia {sum(1 for t in data['vinkit'] if t['osuma'])}).", ""]
     for w in data["tuotteet"]:
         o = w["tarjoukset"][0] if w["tarjoukset"] else None
         rows.append(f"- {w['nimi']}: " + (f"{o['hinta']:.2f} € ({o['kauppa']})" if o else "ei hintaa")
@@ -368,6 +429,15 @@ def probe(urls, net):
         if err:
             print(f"- ei haettu: {err}")
             continue
+        items = feed(text, url)
+        if items is not None:
+            print(f"- syöte: {len(items)} viestiä")
+            for i in items[:5]:
+                print(f"  - {i['pvm']} | {i['otsikko'][:90]} | {i['url'][:100]}")
+            continue
+        for tag in FEED_LINK.findall(text)[:8]:
+            a = {k.lower(): v1 or v2 for k, v1, v2 in ATTR.findall(tag)}
+            print(f"- syöte tarjolla: {urllib.parse.urljoin(url, html.unescape(a.get('href', '')))} | {a.get('title', '')[:60]}")
         types = {}
         for raw in LD.findall(text):
             try:

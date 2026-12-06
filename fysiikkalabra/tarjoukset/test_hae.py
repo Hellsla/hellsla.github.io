@@ -71,11 +71,21 @@ def test_politeness():
     assert "hakukatto" in n.get("https://kauppa.example/uusi")[1]
 
 
+RSS = """<?xml version="1.0"?><rss version="2.0"><channel><title>Foorumi</title>
+<item><title>Makita akkuporakone DHP486 nyt 129 € &amp; ilmainen toimitus</title><link>https://foorumi.example/t/1</link><pubDate>Sat, 05 Dec 2026 10:00:00 +0200</pubDate></item>
+<item><title>Kahvinkeitin -40 %</title><link>https://foorumi.example/t/2</link><pubDate>Fri, 04 Dec 2026 10:00:00 +0200</pubDate></item>
+<item><title>Vanha vinkki</title><link>https://foorumi.example/t/3</link><pubDate>Sun, 01 Nov 2026 10:00:00 +0200</pubDate></item>
+<item><title>Ei linkkiä</title></item></channel></rss>"""
+ATOM = """<feed xmlns="http://www.w3.org/2005/Atom"><entry><title type="html">Lego &lt;b&gt;Technic&lt;/b&gt; alessa</title>
+<link rel="alternate" href="/d/9"/><updated>2026-12-06T08:00:00Z</updated></entry></feed>"""
 CFG = {"alennus_vahintaan": 15, "haut": ["Makita DHP486"],
+       "syotteet": [{"nimi": "Foorumi", "url": "https://foorumi.example/rss"}, {"url": "https://diilit.example/atom", "sanat": ["lego"]},
+                    {"nimi": "Rikki", "url": "https://kauppa.example/ale"}],
        "tuotteet": [{"nimi": "Auto", "tavoitehinta": 80, "linkit": ["https://kauppa.example/p/1", "https://toinen.example/p/2", "https://kauppa.example/puuttuu"]}],
        "aihepiirit": [{"nimi": "Pelit", "lahteet": ["https://kauppa.example/ale"]},
                       {"nimi": "Sisustus", "sanat": ["maljakko"], "lahteet": ["https://sisustus.example/collections/ale"]}]}
 PAGES = {"https://kauppa.example/p/1": PRODUCT, "https://toinen.example/p/2": META, "https://kauppa.example/ale": LISTING, hae.ECB: ECB_XML,
+         "https://foorumi.example/rss": RSS, "https://diilit.example/atom": ATOM,
          "https://sisustus.example/collections/ale": SHOPIFY, "https://sisustus.example/collections/ale/products.json?limit=250": SHOPIFY_JSON}
 
 
@@ -94,6 +104,12 @@ def test_run():
     assert set(finds) == {"Lautapeli A", "Maljakko", "Kruunut E"}, finds   # B alle rajan, C loppu, D:n valuutalle ei kurssia
     assert finds["Kruunut E"]["hinta"] == 10.0 and finds["Kruunut E"]["vertailuhinta"] == 20.0 and finds["Kruunut E"]["alennus"] == 50
     assert data["haut"] == ["Makita DHP486"]
+    tips = data["vinkit"]
+    assert [t["url"] for t in tips] == ["https://diilit.example/d/9", "https://foorumi.example/t/1", "https://foorumi.example/t/2"], tips
+    assert tips[0]["otsikko"] == "Lego Technic alessa" and tips[0]["osuma"] == "lego" and tips[0]["lahde"] == "diilit.example"
+    assert tips[1]["osuma"] == "makita dhp486" and tips[1]["pvm"] == "2026-12-05" and tips[2]["osuma"] is None
+    assert [s["syy"] for s in data["lahteet"] if s["aihepiiri"] == "Vinkit"] == [None, None, "osoite ei ole RSS- tai Atom-syöte"]
+    assert hae.feed("<html><body>ei syöte</body></html>", "https://x.example/") is None
     assert finds["Lautapeli A"]["alennus"] == 25 and finds["Lautapeli A"]["peruste"] == "oma seuranta"
     assert finds["Maljakko"]["alennus"] == 50 and finds["Maljakko"]["peruste"] == "kaupan ilmoittama"
     assert finds["Maljakko"]["url"] == "https://sisustus.example/products/maljakko"
@@ -113,7 +129,7 @@ def test_run():
 
 def test_config():
     cfg = json.loads((hae.HERE / "toivelista.json").read_text(encoding="utf-8"))
-    urls = cfg["kaupat"] + [u for w in cfg["tuotteet"] for u in w["linkit"]] + [u for c in cfg["aihepiirit"] for u in c["lahteet"]]
+    urls = cfg["kaupat"] + [s["url"] for s in cfg.get("syotteet", [])] + [u for w in cfg["tuotteet"] for u in w["linkit"]] + [u for c in cfg["aihepiirit"] for u in c["lahteet"]]
     assert all(u.startswith("https://") for u in urls), urls
     assert all(w.get("nimi") and w.get("linkit") for w in cfg["tuotteet"]) and all(c.get("nimi") for c in cfg["aihepiirit"])
     hae.run(cfg, {}, net({}), datetime.date(2026, 12, 6))
