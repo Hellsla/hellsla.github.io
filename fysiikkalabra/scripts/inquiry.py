@@ -132,6 +132,23 @@ def _check_numeric(a, path, errs):
             errs.append(f"{path}.mistakes[{i}]: {{\"value\": number, \"feedback\": text}}")
 
 
+def _check_predict(a, path, errs):
+    """An experiment's numeric prediction (work queue 53.1): the student writes the value of one measured key before
+    the first measurement; the page compares it with the reading. No score, nothing sent."""
+    pr, num = a["predict"], lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
+    if not isinstance(pr, dict): errs.append(f"{path}.predict: {{\"key\": a measured key, \"prompt\": text, optional \"at\", \"unit\", \"tolerance\", \"abs\", \"hide\"}}"); return
+    keys = [m["key"] if isinstance(m, dict) else m for m in a["measure"]] if isinstance(a.get("measure"), list) else []
+    if pr.get("key") not in keys: errs.append(f"{path}.predict.key: one of the measured keys ({', '.join(map(str, keys))})")
+    if not isinstance(pr.get("prompt"), str) or not pr["prompt"].strip(): errs.append(f"{path}.predict.prompt: what the student predicts, as a question")
+    if not isinstance(pr.get("unit", ""), str): errs.append(f"{path}.predict.unit: a string")
+    if not num(pr.get("tolerance", 0.05)) or pr.get("tolerance", 0.05) <= 0: errs.append(f"{path}.predict.tolerance: a positive number (relative)")
+    if not num(pr.get("abs", 0)) or pr.get("abs", 0) < 0: errs.append(f"{path}.predict.abs: a non-negative number (the absolute margin, for a value near zero)")
+    if "hide" in pr and not isinstance(pr["hide"], bool): errs.append(f"{path}.predict.hide: true or false")
+    if "at" in pr and (not isinstance(pr["at"], dict) or list(pr["at"]) != [a.get("vary")]): errs.append(f"{path}.predict.at: {{the varied parameter: the value the prediction is made for}}")
+    unknown = sorted(set(pr) - {"key", "prompt", "unit", "tolerance", "abs", "hide", "at"})
+    if unknown: errs.append(f"{path}.predict: unknown field {', '.join(unknown)}")
+
+
 CONFIDENCE = re.compile(r"^\s*(?:Osaan|Ymmärrän|Tiedän|Olen varma|Pystyn|Tunnen|Hallitsen|I can|I understand|I know)\b", re.I)
 
 
@@ -235,6 +252,7 @@ def validate(folder, inquiry, lesson_md):
             if "min" in a and (not isinstance(a["min"], int) or a["min"] < 1): errs.append(f"{path}.min: measurements before the linked predictions are revealed")
             for key in ("units", "names"):
                 if key in a and (not isinstance(a[key], dict) or not all(isinstance(v, str) for v in a[key].values())): errs.append(f"{path}.{key}: {{param: text}}")
+            if "predict" in a: _check_predict(a, path, errs)
         elif t == "sim":
             for k, _ in SIM_INFO:
                 if k in a and (not isinstance(a[k], str) or not a[k].strip()): errs.append(f"{path}.{k}: markdown text")
@@ -526,12 +544,23 @@ def experiment_html(a, md, lid):
             unit = (("" if u == "°" else "\\,") + unit_tex(u)) if u else ""
             return f'<span class="nobr">{tn(k)} = ${esc(num)}{unit}$</span>'
         return f'<span class="nobr">{tn(k)} = {esc(fi(v))}' + (f" {esc(u)}" if u else "") + "</span>"
-    init = ", ".join(fmt(k, v) for k, v in a["initial"].items())
+    init = ", ".join(fmt(k, v) for k, v in {**a["initial"], **((a.get("predict") or {}).get("at") or {})}.items())   # a prediction's setting is the state the button sets
     locked = ", ".join(tn(k) for k in a["locked"]) or T("inquiry.nothing_locked")
     labels = [m["label"] if isinstance(m, dict) else m for m in a["measure"]]
     vary_plain = plain_label(names.get(a["vary"], a["vary"]) + (f" ({units[a['vary']]})" if units.get(a["vary"]) else ""))
     cols = "".join(f'<th data-plain="{esc(plain_label(l))}">{tex_name(l)}</th>' for l in labels)   # data-plain: the heading in the exported table
     measure = json.dumps([m["key"] if isinstance(m, dict) else m for m in a["measure"]])
+    pr, predict, result = a.get("predict"), "", ""
+    if pr:   # the numeric prediction (work queue 53.1; inquiry.js part 3d): asked before the first measurement, compared under the table
+        pid, pu = f'{a["id"]}-pq', pr.get("unit", "")
+        predict = (f'<form class="exp-predict" data-key="{esc(pr["key"])}" data-unit="{esc(pu)}" data-tol="{pr.get("tolerance", 0.05)}" data-abs="{pr.get("abs", 0)}"'
+                   + (f' data-at=\'{esc(json.dumps(pr["at"]))}\'' if pr.get("at") else "") + (' data-hide="1"' if pr.get("hide") else "") + ' novalidate>'
+                   f'<div class="exp-predict-q" id="{esc(pid)}">{md(pr["prompt"])}</div>'
+                   f'<div class="exp-predict-row"><label for="{esc(pid)}-in">{T("inquiry.predict_label")}</label>'
+                   f'<input type="text" id="{esc(pid)}-in" inputmode="decimal" autocomplete="off" enterkeyhint="done" aria-describedby="{esc(pid)}" placeholder="?">'
+                   + (f'<span class="unit">{esc(pu)}</span>' if pu else "") + f'<button type="submit">{T("inquiry.predict_commit")}</button></div>'
+                   f'<output aria-live="polite"></output></form>')
+        result = '<p class="exp-predict-result" role="status" aria-live="polite" hidden></p>'
     q = f'<div class="exp-question" data-min="{a.get("min", 2)}">{question_html(a["question"], md, lid, a["id"])}</div>' if a.get("question") else ""
     return (f'<div class="experiment" data-initial=\'{esc(json.dumps(a["initial"]))}\' data-locked=\'{esc(json.dumps(a["locked"]))}\' '
             f'data-vary="{esc(a["vary"])}" data-vary-name="{nm(a["vary"])}" data-locked-names=\'{esc(json.dumps([_h.unescape(tex_name(names.get(k, k))) for k in a["locked"]], ensure_ascii=False))}\' data-measure=\'{esc(measure)}\' data-min="{a.get("min", 2)}"' + (f' data-words=\'{esc(json.dumps(words, ensure_ascii=False))}\'' if words else "") + '>'
@@ -539,12 +568,12 @@ def experiment_html(a, md, lid):
             f'<dl class="exp-setup"><div><dt>{T("inquiry.setup").rstrip(":")}</dt><dd>{init}</dd></div>'
             f'<div><dt>{T("inquiry.locked").rstrip(":")}</dt><dd>{locked}</dd></div>'
             f'<div><dt>{T("inquiry.varied").rstrip(":")}</dt><dd>{tn(a["vary"])}</dd></div></dl>'
-            f'<div class="exp-controls"><button type="button" class="exp-start" aria-label="{esc(T("inquiry.exp_start"))}" title="{esc(T("inquiry.exp_start"))}">{T("inquiry.exp_start_short")}</button><button type="button" class="exp-record" aria-label="{esc(T("inquiry.exp_record"))}" title="{esc(T("inquiry.exp_record"))}">{T("inquiry.exp_record_short")}</button>'
+            f'{predict}<div class="exp-controls"><button type="button" class="exp-start" aria-label="{esc(T("inquiry.exp_start"))}" title="{esc(T("inquiry.exp_start"))}">{T("inquiry.exp_start_short")}</button><button type="button" class="exp-record" aria-label="{esc(T("inquiry.exp_record"))}" title="{esc(T("inquiry.exp_record"))}">{T("inquiry.exp_record_short")}</button>'
             f'<span class="exp-icons"><button type="button" class="exp-reset exp-icon" aria-label="{esc(T("inquiry.exp_reset"))}" title="{esc(T("inquiry.exp_reset"))}">{ICON_RESET}</button>'
             f'<button type="button" class="exp-copy exp-icon" aria-label="{esc(T("inquiry.exp_copy"))}" title="{esc(T("inquiry.exp_copy"))}" disabled>{ICON_COPY}</button></span>'
             f'<span class="exp-export-status" role="status" aria-live="polite"></span></div>'   # the table's export (teacher 2026-11-03, templates/inquiry.js part 3)
             f'<table class="exp-table"><caption>{T("inquiry.exp_table")}</caption><thead><tr><th data-plain="{esc(vary_plain)}">{tn(a["vary"])}</th>{cols}</tr></thead><tbody></tbody></table>'
-            f'<p class="exp-status" role="status" aria-live="polite"></p>{q}</div>')
+            f'{result}<p class="exp-status" role="status" aria-live="polite"></p>{q}</div>')
 
 
 def sim_parts(a, md):

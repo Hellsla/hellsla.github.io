@@ -310,6 +310,36 @@
       try { if (text) localStorage.setItem(skey, text); else localStorage.removeItem(skey); kept = text; } catch (e) { kept = undefined; /* private mode, blocked storage */ }
     };
     let rows = [], armed = false;
+    // 3d. the numeric prediction (work queue 53.1, form.exp-predict): one number for one measured key, written and locked
+    // before the first measurement. "Kirjaa mittaus" waits for it; the measurement made at the predicted setting (data-at,
+    // else the first one) is compared with it under the table. Locked once, kept in localStorage like a committed choice;
+    // Nollaa clears the table and the comparison, never the prediction. Nothing is scored or sent.
+    const pform = ex.querySelector('form.exp-predict'), presult = ex.querySelector('.exp-predict-result');
+    const P = pform ? { key: pform.dataset.key, unit: pform.dataset.unit || '', tol: Number(pform.dataset.tol), abs: Number(pform.dataset.abs) || 0,
+      at: pform.dataset.at ? JSON.parse(pform.dataset.at) : null, hide: pform.dataset.hide === '1',
+      input: pform.querySelector('input'), out: pform.querySelector('output'), btn: pform.querySelector('button'), value: null, text: '' } : null;
+    const dec = (L10N.format || {}).decimal || ',';
+    const decimals = (t) => { const m = /[.,](\d+)$/.exec(t); return m ? m[1].length : 0; };
+    const numTex = (t, u) => '$' + t.replace('−', '-').replace(/[.,]/, '{' + dec + '}') + (u ? '\\,' + (u === '%' ? '\\%' : '\\text{' + u + '}') : '') + '$';
+    const predicted = () => !P || P.value !== null;
+    const compare = () => {        // a pure function of the locked prediction and the table
+      if (!P || !presult) return;
+      const row = P.value === null ? null : rows.find((r) => typeof r[P.key] === 'number' && Number.isFinite(r[P.key]) && (!P.at || String(r.vary) === String(P.at[vary])));
+      if (!row) { presult.hidden = true; presult.textContent = ''; delete presult.dataset.state; return; }
+      const shown = fi(row[P.key]), sNum = Number(shown.replace(dec, '.').replace('−', '-')), dp = Math.max(decimals(P.text), decimals(shown));
+      const close = Math.abs(P.value - row[P.key]) <= Math.max(P.tol * Math.abs(row[P.key]), P.abs);
+      presult.textContent = msg('predict_result', { p: numTex(P.text, P.unit), s: numTex(shown, P.unit), d: numTex(Math.abs(P.value - sNum).toFixed(dp).replace('.', dec), P.unit) }) + ' ' + msg(close ? 'predict_close' : 'predict_far');
+      presult.dataset.state = close ? 'close' : 'far'; presult.hidden = false; typeset(presult);
+    };
+    const lockPrediction = (value, text, silent) => {
+      P.value = value; P.text = text; P.input.value = text; P.input.readOnly = true; P.input.removeAttribute('aria-invalid'); P.btn.hidden = true; P.out.textContent = '';
+      pform.dataset.committed = '1';
+      if (!silent) { store.set(id + '-predict', { value, text }); bus.dispatchEvent(new CustomEvent('fl:answered', { detail: { id } })); }
+    };
+    if (P) {
+      const kept = store.get(id + '-predict');
+      if (kept && typeof kept.value === 'number' && Number.isFinite(kept.value) && typeof kept.text === 'string') lockPrediction(kept.value, kept.text, true);
+    }
     let words = {}; try { words = JSON.parse(ex.dataset.words || '{}'); } catch (e) { words = {}; }
     const say = (t) => { status.textContent = t; if (t.includes('$')) typeset(status); };
     [start, rec].forEach((b) => { b.disabled = true; });
@@ -338,9 +368,23 @@
         rows.forEach((r) => all.appendChild(rowEl(r)));
         tbody.appendChild(all);
         typeset(tbody);
-        changed();
+        changed(); compare();
       };
-      const append = (r) => { const tr = rowEl(r); tbody.appendChild(tr); typeset(tr); changed(); };
+      const append = (r) => { const tr = rowEl(r); tbody.appendChild(tr); typeset(tr); changed(); compare(); };
+      if (P) {
+        const veil = (on) => { if (P.hide && A && typeof A.hide === 'function') A.hide([P.key], on, msg('predict_hidden')); };
+        veil(!predicted());
+        pform.addEventListener('submit', (e) => {
+          e.preventDefault();
+          if (predicted()) return;
+          const v = window.flParse ? window.flParse(P.input.value) : Number(P.input.value.trim().replace(',', '.'));   // the same reading as the answer check
+          if (!Number.isFinite(v)) { P.out.textContent = msg('check_number'); P.out.dataset.state = 'hint'; P.input.setAttribute('aria-invalid', 'true'); P.input.focus(); return; }
+          const typed = P.input.value.trim().replace(/^-/, '−');   // shown as written (7,5 stays 7,5) when it is a plain decimal number
+          lockPrediction(v, /^−?\d+(?:[.,]\d+)?$/.test(typed) ? typed.replace(/[.,]/, dec) : fi(v), false);
+          veil(false); rec.disabled = !armed; compare();
+          if (armed) say(msg('exp_started', { locked: lockedNames.length ? msg('exp_started_locked', { names: lockedNames.join(', ') }) : '', vary: varyName }));
+        });
+      }
       if (saved && saved.length) { rows = saved; kept = savedText; render(); announce(); }   // the measurements of an earlier visit, already stored as they are
       if (copyBtn) copyBtn.addEventListener('click', () => {
         const text = asTsv(tableRows(ex.querySelector('table.exp-table')));
@@ -358,17 +402,20 @@
       if (missing.length) { say(msg('exp_unsupported', { params: missing.join(', ') })); return; }
       start.disabled = false;
       start.addEventListener('click', () => {
-        A.set(initial); locked.forEach((k) => A.lock(k, true)); A.lock(vary, false);
-        armed = true; rec.disabled = false;
-        say(msg('exp_started', { locked: lockedNames.length ? msg('exp_started_locked', { names: lockedNames.join(', ') }) : '', vary: varyName }));
+        A.set(initial); if (P && P.at) A.set(P.at); locked.forEach((k) => A.lock(k, true)); A.lock(vary, false);
+        armed = true; rec.disabled = !predicted();
+        if (!predicted()) say(msg('predict_first'));
+        else say(msg('exp_started', { locked: lockedNames.length ? msg('exp_started_locked', { names: lockedNames.join(', ') }) : '', vary: varyName }));
         bringSim(ex, id);
         if (besideLab()) ex.closest('.activity').scrollIntoView({ behavior: 'smooth', block: 'start' });   // the sim is level with it
         else rec.scrollIntoView({ behavior: 'smooth', block: 'end' });
       });
       rec.addEventListener('click', () => {
         if (!armed) { say(msg('exp_start_first')); return; }
+        if (!predicted()) { say(msg('predict_first')); return; }
         const S = A.get() || {};
         if (!(vary in S) || measure.some((k) => !(k in S))) { say(msg('exp_no_value')); return; }
+        if (P && !(typeof S[P.key] === 'number' && Number.isFinite(S[P.key]))) { say(msg('exp_no_value')); return; }   // the predicted reading does not exist yet (the run has not ended)
         const row = { vary: S[vary] };
         measure.forEach((k) => { row[k] = S[k]; });
         if (rows.length && rows[rows.length - 1].vary === row.vary) { say(msg('exp_same_value', { vary: varyName })); return; }
@@ -502,18 +549,24 @@
       list.innerHTML = '';
       ids.forEach((pid) => {
         const act = document.getElementById(pid), fs = act && act.querySelector('fieldset.choice');
-        const legend = fs ? asHtml(fs.querySelector('legend')) : pid;
-        const saved = store.get(pid);
+        const pf = act && act.querySelector('form.exp-predict');        // an experiment's numeric prediction (3d), listed by the experiment's id
+        const legend = pf ? (pf.querySelector('.exp-predict-q p') || pf.querySelector('.exp-predict-q')).innerHTML : fs ? asHtml(fs.querySelector('legend')) : pid;
+        const saved = pf ? (pf.dataset.committed ? {} : null) : store.get(pid);
         const li = document.createElement('li');
         const q = document.createElement('p'); q.className = 'rq'; q.innerHTML = legend; li.appendChild(q);
         const a = document.createElement('p');
-        if (saved && fs) {
+        if (pf && saved) {
+          const res = act.querySelector('.exp-predict-result'), u = pf.querySelector('.unit');
+          if (res && !res.hidden) a.innerHTML = res.innerHTML;
+          else { a.innerHTML = msg('reflect_you_predicted', { text: pf.querySelector('input').value + (u ? ' ' + u.textContent : '') }) + msg('reflect_measure_first'); }
+        } else if (saved && fs) {
           const ok = fs.querySelectorAll('input[type=radio]')[saved.choice]?.dataset.correct === '1';
           const revealed = fs.dataset.state !== undefined;
           a.innerHTML = msg('reflect_you_predicted', { text: saved.html || saved.text }) + (saved.why ? ` <em>(${saved.why})</em>` : '') +
             (revealed ? ` — ${ok ? msg('reflect_supported') : msg('reflect_not_supported')}` : msg('reflect_measure_first'));
         } else { a.innerHTML = msg('reflect_not_answered', { href: '#' + pid }); }
         li.appendChild(a); list.appendChild(li);
+        if (pf) typeset(li);   // its box may still be closed and its formulas untypeset
       });
     };
     fill(); bus.addEventListener('fl:answered', fill); bus.addEventListener('fl:measured', fill);

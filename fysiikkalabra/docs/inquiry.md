@@ -53,7 +53,7 @@ reveals stay closed) until it is opened. Text fields are markdown with `$…$` L
 | `hook` | `text`, optional `question` | the phenomenon, in the lesson's voice, and the question it raises |
 | `text` | `text` | a paragraph wherever one is needed |
 | `choice` | `prompt`, `choices: [{text, correct?, feedback}]`, optional `justify`, `reveal`, `layout`, `solution` | radio buttons; feedback for the chosen option after *Vastaa*. With `reveal: {"after": "<experiment id>", "min": n}` the choice is a **prediction**: it locks on commit and its feedback stays hidden until that experiment has recorded `min` measurements. A prediction the simulation cannot test (which explanation is right, when the sim draws only the model's result) uses `reveal: {"after": "<theory id>"}` instead: its feedback appears once that theory section has been on screen. `reveal.pending` (plain text, no markdown) replaces the waiting message, e.g. where the evidence is ("Feedback opens with the box “After the visit”."). `justify: true` adds an optional written reason. `layout: "models"` presents the options as competing explanations. |
-| `experiment` | `intro`, `initial: {param: value}`, `locked: [param]`, `vary: param`, `measure: [key or {key, label}]`, optional `units: {param: unit}`, `names: {param: label shown instead of the key}`, `values: {param: {value: words}}` (a select's option named in the *Alkutila* line, e.g. `{"kitka": {"1": "pieni kitka"}}`), `min`, `question` | a guided investigation on the page's simulation: *Aseta alkutila* sets `initial` and locks `locked`, the student changes `vary`, *Kirjaa mittaus* records `vary` and every `measure` key of `simState` into a table, *Nollaa* resets. A linked prediction is revealed at `min` rows (default 2); the optional `question` (a `choice`, `numeric` or `explain`) appears at the same point. |
+| `experiment` | `intro`, `initial: {param: value}`, `locked: [param]`, `vary: param`, `measure: [key or {key, label}]`, optional `predict` (below), `units: {param: unit}`, `names: {param: label shown instead of the key}`, `values: {param: {value: words}}` (a select's option named in the *Alkutila* line, e.g. `{"kitka": {"1": "pieni kitka"}}`), `min`, `question` | a guided investigation on the page's simulation: *Aseta alkutila* sets `initial` and locks `locked`, the student changes `vary`, *Kirjaa mittaus* records `vary` and every `measure` key of `simState` into a table, *Nollaa* resets. A linked prediction is revealed at `min` rows (default 2); the optional `question` (a `choice`, `numeric` or `explain`) appears at the same point. |
 | `interpret` | `text`, optional `question` | a supplied representation (markdown table, inline SVG, measurements) and a question on it |
 | `numeric` | `prompt`, `answer`, `unit`, `tolerance` (relative, default 0.02), optional `mistakes: [{value, feedback}]`, `hints`; `solution` (required: the complete steps of NOTES.md §3 "Complete solutions", shown behind *Näytä ratkaisu*) | the same browser-side check as the exercises (decimal comma or point, empty and non-numeric input asked again, two tries before pointing at the solution) plus feedback for listed common mistakes |
 | `explain` | `prompt`, `model`, `criteria: [text]`, optional `pair` | a written explanation; a button shows the model answer and the self-assessment checklist |
@@ -62,6 +62,26 @@ reveals stay closed) until it is opened. Text fields are markdown with `$…$` L
 | `sim` | optional `text` (a lead of at most 30 words), `howto`, `model`, `calc` | the free-exploration simulation (at most one; needed before any `experiment`) with closed boxes Käyttöohje, Mallin oletukset and Laskennan selitys under its readout; a longer `text` without them goes behind one box "Käyttöohje ja mallin oletukset" |
 | `exercises` | optional `text` | the three exercise levels (at most one) |
 | `exit` | (`text` ignored) | the exit ticket (at most one): rendered first in Testaa ja arvioi with the shared lead `inquiry.exit_lead`, no nav link of its own (teacher 2026-11-04) |
+
+A numeric prediction in an experiment (work queue 53.1, teacher 2026-12-05, B 278): `"predict": {"key": "h2", "at": {"F": 200},
+"unit": "m", "tolerance": 0.05, "abs": 0.1, "hide": false, "prompt": "…"}`.
+- `key` is one of the `measure` keys; `prompt` (Markdown, lesson content) asks for its value. `at` names the value of the
+  varied parameter the prediction is made for: *Aseta alkutila* sets it after `initial`, and the *Alkutila* line shows it.
+- The student writes one number (decimal comma or point, the same reading as `numeric`) and presses *Lukitse ennuste*. The
+  field locks for good, like a committed choice; it is kept in `localStorage` (`fl:<page>:<experiment id>-predict`).
+  *Kirjaa mittaus* stays disabled until the prediction is locked, and a measurement whose predicted key has no value yet
+  (a sim that measures only after a run) is not recorded.
+- Under the table the first measurement made at the `at` setting (without `at`: the first measurement) is compared with
+  the prediction: "Ennustit … Simulaatio antaa … Ero …", then whether they are close:
+  `|prediction − reading| ≤ max(tolerance · |reading|, abs)` (`tolerance` default 0.05, `abs` default 0, for a reading near
+  zero). The prediction is shown as written, the reading as in the table, the difference between those two shown numbers.
+  No points, nothing sent; *Nollaa* clears the table and the comparison, never the prediction.
+- A `reflect` may list the experiment's id in `predictions`: the prediction and its comparison show there too.
+- `hide: true` keeps the reading out of sight until the prediction is locked: the page calls
+  `simAdapter.hide([key], true, <lang js.predict_hidden>)` when the adapter is ready and `hide([key], false)` at the lock.
+  The sim must give `hide` to `defineSimAdapter()` (below); `test_inquiry.py <id>` fails a `hide: true` on a sim without it.
+  Without `hide`, a reading the sim shows at once is in view before the prediction: use it only where the reading does
+  not exist before a run, and note that the student can still run the sim before locking.
 
 Force diagrams (teacher 2026-10-29, docs/force-diagrams.md):
 - `"fbd": "identify" | "select" | "error" | "draw" | "equations"` on any task names the force-diagram skill it practises; `coverage.py` compares the tags with the lesson's plan in curriculum.json.
@@ -121,10 +141,10 @@ if (window.defineSimAdapter) window.defineSimAdapter({
 });
 ```
 
-`window.simAdapter` then has `params`, `capabilities` (`set`, `lock`, `reset`, `pause`), `get()` (one frame is
+`window.simAdapter` then has `params`, `capabilities` (`set`, `lock`, `reset`, `pause`, `hide`), `get()` (one frame is
 drawn, then `window.simState` is returned, so values are fresh even while the sketch is paused off-screen),
 `set({name: value})` (writes the control and fires `input` and `change`), `lock(name, on)` (disables the control
-and marks its label "(vakio)"), `reset()`, `pause()`, `resume()`. The physics stays in the sim and
+and marks its label "(vakio)"), `reset()`, `pause()`, `resume()`. A sim that passes `hide: (keys, on, label) => { … }` gets `hide(keys, on, label)` and `hidden` (`{key: label}`): while a key is hidden the sim draws "?" for that reading in its readout and canvas (it may show `label` in the readout); `window.simState` keeps the value. The physics stays in the sim and
 `window.simState` is untouched, so `tests/sims/<id>.json` keeps passing. An `experiment` whose parameters the
 adapter does not declare shows its setup and a note instead of the buttons; a sim without an adapter still
 offers free exploration.
@@ -152,5 +172,5 @@ a sim that measures after a run gets its main button pressed), forms, console er
 an id, `scripts/test_inquiry.py` covers validation messages, classic-layout compatibility, every activity type's
 rendering, prediction-before-feedback sequencing, initial conditions, locked controls, recording, reset,
 numeric handling (comma, invalid, mistake feedback, retries), progressive hints, model answer, reflection,
-reload persistence, keyboard commit and the 360 px layout. These prove the mechanics, not the learning: whether
+reload persistence, keyboard commit and the 360 px layout. Part 3 covers `predict`: validation, recording blocked before the lock, comma and invalid input, the comparison on both sides of the margin, `abs` near zero, `hide` on and off, reload, 360 px. These prove the mechanics, not the learning: whether
 a sequence teaches is answered in the classroom (see the evaluation plan in the migration pull request).
