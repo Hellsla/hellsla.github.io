@@ -1109,3 +1109,12 @@ Koordinaattori näytti kolme kuvasarjaa: (1) kuvituksen PR 1 (#1131; pilotti fy9
 
 Opettajan vastaus sanatarkasti: "Hyväksyn kaikki".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 282–284, docs/hyvaksynnat.md`.
+
+Lisäys 2026-12-06: koordinaattori kysyi erikseen suuruusluokkapilotin (#1129) katselmointikierroksesta 2 (kuusi lukua, kolme kieltä, 9 katselmoijaa; arvio 1,5–2 M tokenia; ylittää `/exercises`-komennon rajan 250 000) vaihtoehdoilla a (ajetaan kuudelle luvulle), b (pienempi pilotti) ja c (odotetaan). Opettajan vastaus sanatarkasti: "A".
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 285 | #1129 | katselmointikierros 2 | Vaihtoehto a: katselmointikierros 2 ajetaan kaikille kuudelle luvulle (fy1-1, fy1-2, fy1-3, fy1-5, fy1-6, fy1-7; fi, en ja fi-easy; tiede, pedagogiikka ja ulkoasu) ja `/exercises`-komennon 250 000 tokenin raja ylitetään tähän ajoon (arvio 1,5–2 M tokenia). Kolmen katselmointikierroksen raja pysyy (kierros 1 käytetty, kierros 2 tämä, kierros 3 viimeinen). |
+
+Opettajan vastaus sanatarkasti: "A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 285, docs/hyvaksynnat.md`.
