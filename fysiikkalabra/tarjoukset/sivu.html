@@ -18,6 +18,9 @@ h2 { font-size:1.3rem; margin:2.25rem 0 .75rem; }
 .bar { display:flex; flex-wrap:wrap; gap:.5rem; margin:1rem 0; }
 .bar input, .bar select { font:inherit; padding:.55rem .7rem; min-height:44px; border:1px solid var(--line); border-radius:.5rem; background:var(--card); color:var(--ink); }
 .bar input { flex:1 1 14rem; }
+button, .chips a { font:inherit; min-height:44px; padding:.5rem .9rem; border-radius:.5rem; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; }
+.bar button, .chips a { border-color:var(--accent); color:var(--accent); font-weight:600; }
+.chips { display:flex; flex-wrap:wrap; gap:.5rem; margin:0 0 .75rem; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1rem; margin:0 0 .75rem; }
 .card.hit { border-color:var(--good); }
 .top { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.25rem 1rem; align-items:baseline; }
@@ -50,6 +53,13 @@ td a { overflow-wrap:break-word; }
   <input id="q" type="search" placeholder="Hae nimellä tai kaupalla" aria-label="Hae nimellä tai kaupalla">
   <select id="cat" aria-label="Aihepiiri"><option value="">Kaikki aihepiirit</option></select>
 </div>
+<h2>Hae koko EU:sta</h2>
+<form class="bar" id="eu">
+  <input id="euq" type="search" placeholder="Esim. Makita DHP486" aria-label="Tuote, jota haetaan EU:n hintavertailuista">
+  <button type="submit">Näytä haut</button>
+</form>
+<div id="saved" class="chips"></div>
+<div id="eulinks" class="chips"></div>
 <h2>Toivelista</h2>
 <div id="wishes"></div>
 <h2>Löydöt aihepiireistä</h2>
@@ -95,6 +105,7 @@ function wish(w) {
     for (const o of w.tarjoukset) {
       const r = el("tr"), c = el("td"); c.append(link(o.url, o.kauppa));
       const p = el("td", "n"); if (o.alkuperainen) { p.append(el("s", null, eur(o.alkuperainen)), " "); } p.append(eur(o.hinta));
+      if (o.valuutta_alkup) c.append(" (" + o.valuutta_alkup + " → €)");
       r.append(c, el("td", null, STOCK[o.saatavuus] || ""), el("td", "n alin", eur(o.alin)), p); t.append(r);
     }
     card.append(t);
@@ -126,6 +137,15 @@ function draw() {
   $("finds").replaceChildren(...(fs.length ? fs.map(find) : [el("p", "empty", D.loydot.length ? "Ei osumia." : "Ei vähintään " + D.alennus_vahintaan + " %:n alennuksia tällä haulla.")]));
 }
 
+// Haku avaa hintavertailun oman hakusivun uuteen välilehteen: tämä sivu ei itse hae niistä mitään.
+const EU = [["Geizhals (EU)", "https://geizhals.eu/?fs="], ["idealo.de", "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q="],
+  ["Hintaopas (FI)", "https://hintaopas.fi/search?search="], ["Amazon.de", "https://www.amazon.de/s?k="], ["Google Shopping", "https://www.google.com/search?tbm=shop&q="]];
+function euSearch(q) {
+  q = q.trim(); $("euq").value = q;
+  $("eulinks").replaceChildren(...(q ? EU.map(([name, base]) => link(base + encodeURIComponent(q), name + ": " + q)) : []));
+}
+$("eu").addEventListener("submit", e => { e.preventDefault(); euSearch($("euq").value); });
+$("saved").replaceChildren(...(D.haut || []).map(h => { const b = el("button", null, h); b.type = "button"; b.addEventListener("click", () => euSearch(h)); return b; }));
 $("stamp").textContent = "Päivitetty " + new Date(D.paivitetty).toLocaleString("fi-FI", { dateStyle: "medium", timeStyle: "short" }) + " · " + D.hakuja + " hakua";
 for (const c of [...new Set(D.lahteet.map(s => s.aihepiiri).concat(D.loydot.map(f => f.aihepiiri)))]) $("cat").append(new Option(c, c));
 {

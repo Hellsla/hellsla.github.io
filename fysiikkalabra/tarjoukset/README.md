@@ -33,6 +33,11 @@ eikä sivukartassa, ja siinä on `noindex`. Osoitteen tietävä voi silti avata 
   `alennus_vahintaan` prosenttia. Vertailuhinta on kaupan ilmoittama alkuperäinen hinta tai, jos sitä ei ole, oman
   seurannan korkein hinta 30 päivältä (silloin löytöjä alkaa tulla vasta, kun hinta on ehtinyt muuttua). `sanat` rajaa
   sivun tuotteet niihin, joiden nimessä on jokin sanoista.
+- Tuotesivu voi olla minkä tahansa EU-maan kaupasta. Muun valuutan hinta (SEK, DKK, PLN …) muunnetaan euroiksi EKP:n
+  päivän viitekurssilla; toimituskulut, pistoke ja takuuehdot eivät näy hinnassa.
+- `haut`: tallennetut hakusanat (esim. `"Makita DHP486"`) sivun kohtaan *Hae koko EU:sta*. Haku avaa hintavertailujen
+  (Geizhals, idealo, Hintaopas, Amazon.de, Google Shopping) oman hakusivun uuteen välilehteen. Apuri ei itse hae
+  hintavertailuista: niiden käyttöehdot eivät salli sitä ilman sopimusta.
 - `kaupat`: etusivut, joita pull requestin koehaku tutkii (`hae.py tutki`): mitä dataa sivulla on ja mitkä linkit
   näyttävät tarjous- tai kategoriasivuilta.
 

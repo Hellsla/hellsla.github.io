@@ -17,7 +17,10 @@ LISTING = """<script type="application/ld+json">{"@type":"ItemList","itemListEle
  {"@type":"ListItem","item":{"@type":"Product","name":"Palapeli B","url":"/p/b","offers":{"@type":"AggregateOffer","lowPrice":"12.00","priceCurrency":"EUR"}}},
  {"@type":"ListItem","item":{"@type":"Product","name":"Loppu C","url":"/p/c","offers":{"price":5,"priceCurrency":"EUR","availability":"http://schema.org/OutOfStock",
    "priceSpecification":{"priceType":"ListPrice","price":10}}}},
- {"@type":"ListItem","item":{"@type":"Product","name":"Dollarit D","url":"/p/d","offers":{"price":1,"priceCurrency":"USD"}}}]}</script>"""
+ {"@type":"ListItem","item":{"@type":"Product","name":"Dollarit D","url":"/p/d","offers":{"price":1,"priceCurrency":"XXX"}}},
+ {"@type":"ListItem","item":{"@type":"Product","name":"Kruunut E","url":"/p/e","offers":{"price":110,"priceCurrency":"SEK",
+   "priceSpecification":{"priceType":"ListPrice","price":220}}}}]}</script>"""
+ECB_XML = "<Cube><Cube time='2026-12-04'><Cube currency='USD' rate='1.1'/><Cube currency='SEK' rate='11.0'/></Cube></Cube>"
 SHOPIFY = '<link href="https://cdn.shopify.com/x.css">'
 SHOPIFY_JSON = json.dumps({"products": [{"title": "Maljakko", "handle": "maljakko",
                                          "variants": [{"price": "20.00", "compare_at_price": "40.00", "available": True}]}]})
@@ -68,11 +71,11 @@ def test_politeness():
     assert "hakukatto" in n.get("https://kauppa.example/uusi")[1]
 
 
-CFG = {"alennus_vahintaan": 15,
+CFG = {"alennus_vahintaan": 15, "haut": ["Makita DHP486"],
        "tuotteet": [{"nimi": "Auto", "tavoitehinta": 80, "linkit": ["https://kauppa.example/p/1", "https://toinen.example/p/2", "https://kauppa.example/puuttuu"]}],
        "aihepiirit": [{"nimi": "Pelit", "lahteet": ["https://kauppa.example/ale"]},
                       {"nimi": "Sisustus", "sanat": ["maljakko"], "lahteet": ["https://sisustus.example/collections/ale"]}]}
-PAGES = {"https://kauppa.example/p/1": PRODUCT, "https://toinen.example/p/2": META, "https://kauppa.example/ale": LISTING,
+PAGES = {"https://kauppa.example/p/1": PRODUCT, "https://toinen.example/p/2": META, "https://kauppa.example/ale": LISTING, hae.ECB: ECB_XML,
          "https://sisustus.example/collections/ale": SHOPIFY, "https://sisustus.example/collections/ale/products.json?limit=250": SHOPIFY_JSON}
 
 
@@ -88,11 +91,13 @@ def test_run():
     assert w["tavoitteessa"] and w["tarjoukset"][1]["edellinen"] == 85 and w["tarjoukset"][1]["alin"] == 79.9
     assert [e["syy"] for e in w["virheet"]] == ["kauppa vastasi 404"]
     finds = {f["nimi"]: f for f in data["loydot"]}
-    assert set(finds) == {"Lautapeli A", "Maljakko"}, finds          # B alle rajan, C loppu, D väärä valuutta
+    assert set(finds) == {"Lautapeli A", "Maljakko", "Kruunut E"}, finds   # B alle rajan, C loppu, D:n valuutalle ei kurssia
+    assert finds["Kruunut E"]["hinta"] == 10.0 and finds["Kruunut E"]["vertailuhinta"] == 20.0 and finds["Kruunut E"]["alennus"] == 50
+    assert data["haut"] == ["Makita DHP486"]
     assert finds["Lautapeli A"]["alennus"] == 25 and finds["Lautapeli A"]["peruste"] == "oma seuranta"
     assert finds["Maljakko"]["alennus"] == 50 and finds["Maljakko"]["peruste"] == "kaupan ilmoittama"
     assert finds["Maljakko"]["url"] == "https://sisustus.example/products/maljakko"
-    assert data["lahteet"][0]["tuotteita"] == 3 and data["lahteet"][0]["syy"] is None
+    assert data["lahteet"][0]["tuotteita"] == 4 and data["lahteet"][0]["syy"] is None
     h = data["historia"]
     assert h["https://kauppa.example/p/a"][-1] == ["2026-12-06", 30] and "https://kauppa.example/poistunut" not in h
     assert ["2026-01-01", 1] not in h["https://kauppa.example/p/1"]

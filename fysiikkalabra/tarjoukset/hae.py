@@ -243,13 +243,37 @@ def shop(url):
     return h[4:] if h.startswith("www.") else h
 
 
-def eur(p):
-    return p.get("valuutta") in (None, "", "EUR")
+ECB = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+RATE = re.compile(r"currency=['\"]([A-Z]{3})['\"]\s+rate=['\"]([\d.]+)['\"]")
+
+
+class Rates:
+    """Muun EU-maan kaupan hinta euroiksi EKP:n päivän viitekurssilla; kurssit haetaan vasta, kun niitä tarvitaan."""
+
+    def __init__(self, net):
+        self.net, self.table = net, None
+
+    def eur(self, p):
+        """Tuote euroissa (kenttä `valuutta_alkup` kertoo muunnoksen) tai None, jos valuutalle ei ole kurssia."""
+        cur = (p.get("valuutta") or "EUR").upper()
+        if cur == "EUR":
+            return p
+        if self.table is None:
+            text, err = self.net.get(ECB)
+            self.table = {} if err else {c: float(r) for c, r in RATE.findall(text) if float(r) > 0}
+        rate = self.table.get(cur)
+        if not rate:
+            return None
+        q = dict(p, hinta=round(p["hinta"] / rate, 2), valuutta="EUR", valuutta_alkup=cur)
+        if p.get("alkuperainen"):
+            q["alkuperainen"] = round(p["alkuperainen"] / rate, 2)
+        return q
 
 
 # ---------- ajo ----------
 
 def run(cfg, prev, net, today):
+    fx = Rates(net)
     hist = {u: [[d, p] for d, p in rows if (today - datetime.date.fromisoformat(d)).days <= KEEP_DAYS]
             for u, rows in (prev.get("historia") or {}).items()}
     iso = today.isoformat()
@@ -270,15 +294,16 @@ def run(cfg, prev, net, today):
         for url in w.get("linkit") or []:
             text, err = net.get(url)
             p = None if err else product_page(text, url)
-            if p and not eur(p):
-                p, err = None, f"hinta on valuutassa {p['valuutta']}"
+            if p and not fx.eur(p):
+                p, err = None, f"valuutalle {p['valuutta']} ei saatu kurssia"
+            p = p and fx.eur(p)
             if not p:
                 errors.append({"kauppa": shop(url), "url": url, "syy": err or "sivulta ei löytynyt hintaa"})
                 continue
             past = earlier(url)
             note(url, p["hinta"])
             offers.append({"kauppa": shop(url), "url": url, "nimi": p["nimi"], "hinta": p["hinta"], "alkuperainen": p["alkuperainen"],
-                           "saatavuus": p["saatavuus"], "alin": min(past + [p["hinta"]]), "edellinen": past[-1] if past else None,
+                           "saatavuus": p["saatavuus"], "valuutta_alkup": p.get("valuutta_alkup"), "alin": min(past + [p["hinta"]]), "edellinen": past[-1] if past else None,
                            "historia": hist[url][-60:]})
         offers.sort(key=lambda o: (o["saatavuus"] in ("OutOfStock", "SoldOut", "Discontinued"), o["hinta"]))
         target = _num(w.get("tavoitehinta"))
@@ -294,7 +319,7 @@ def run(cfg, prev, net, today):
         for url in cat.get("lahteet") or []:
             text, err = net.get(url)
             items = [] if err else (products(text, url) or shopify(text, url, net))
-            items = [p for p in items if eur(p) and p["url"] != url]
+            items = [q for q in (fx.eur(p) for p in items if p["url"] != url) if q]
             if words:
                 items = [p for p in items if any(w in p["nimi"].lower() for w in words)]
             sources.append({"aihepiiri": cat.get("nimi"), "kauppa": shop(url), "url": url, "tuotteita": len(items),
@@ -314,7 +339,7 @@ def run(cfg, prev, net, today):
 
     stale = (today - datetime.timedelta(days=STALE_DAYS)).isoformat()
     hist = {u: rows for u, rows in hist.items() if rows and rows[-1][0] >= stale}
-    return {"paiva": iso, "alennus_vahintaan": limit, "tuotteet": wishes, "loydot": finds, "lahteet": sources,
+    return {"paiva": iso, "alennus_vahintaan": limit, "haut": [str(h)[:80] for h in cfg.get("haut") or []], "tuotteet": wishes, "loydot": finds, "lahteet": sources,
             "hakuja": net.count, "historia": hist}
 
 
