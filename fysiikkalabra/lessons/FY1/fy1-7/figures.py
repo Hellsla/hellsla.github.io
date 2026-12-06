@@ -233,7 +233,7 @@ def _opt_mv(fid, label, al, fe, both=None):
     X, Y = ax.X, ax.Y
     if both:
         ax.line(both, COLD, 3)
-        f.tex(X(both[1][0]) + 10, Y(both[1][1]), r"\text{Al ja Fe}", "start", COLD, w=120)
+        f.tex(X(both[1][0]) + 10, Y(both[1][1]), r"\text{Al, Fe}", "start", COLD, w=120)
     else:
         ax.line(al, COLD, 3)
         ax.line(fe, INK, 3, dash="10 7")
