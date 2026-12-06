@@ -3,9 +3,11 @@ Usage: python scripts/test_home.py [site]
 
 For every language, from the pages that are actually in site/ (so nothing here hardcodes a publication count):
   - the bento front page (restyle 1a, teacher 2026-12-06, B 287; before it the compact rows of 2026-11-03): the
-    heading and one line under it, the large tile's place (the first published chapter, static, no button), then one
+    heading and one line under it, the large tile (restyle 1b: in the static page the first published chapter and the
+    one button Aloita, which is the tile's only link; templates/jatka.js turns it into "Olet tässä:" and Jatka), then one
     tile per course: every national module, and under the school's logo every school course this language has, Ahjo's
-    courses last; no Tulossa list, no planned greyed rows, no work-in-progress badge; no counts, credits,
+    courses last; every course tile carries its published chapters (data-chapters) for the progress the browser draws
+    (test_jatka.py); the static page holds no progress and no counts; no Tulossa list, no planned greyed rows, no work-in-progress badge; no credits,
     required/optional, "Avaa moduuli →", Käsitetakomo or study guide there
   - every tile is one link, to its course page, with its icon (inline, without the icon file's cream square) before
     its code or name on the first row, under them the title and the whole Miksi question; the module page's lesson links all resolve (two clicks to a lesson)
@@ -62,7 +64,7 @@ for lang in i18n.languages():
     home = (out / "index.html").read_text()
     published = {p.stem for p in out.glob("*.html")}
     live = [c for c, m in curriculum.items() if any(l["id"] in published for l in m["lessons"])]
-    TILE = r'<li><a class="tile" href="([^"]+)">(.*?)</a></li>'
+    TILE = r'<li><a class="tile" href="([^"]+)"(?: data-chapters="[^"]*")?>(.*?)</a></li>'
     grid = re.search(r'<ul class="tiles">(.*?)</ul>', home, re.S)
     mtiles = re.findall(TILE, grid.group(1), re.S) if grid else []
     codes = [h[:-5] for h, _ in mtiles]
@@ -70,12 +72,27 @@ for lang in i18n.languages():
     main_home = home[home.find("<main"):home.find("</main>")]
     for gone in ('up-list', 'plan-list', 'wip-badge', 'mod-row', 'class="tile coming', 'mod-soon'):
         expect(f"{lang}: no Tulossa list, planned grey row or work-in-progress badge on the front page ({gone})", gone not in main_home)
-    # the large tile's place (restyle 1a): the first published chapter of the first module that has one, static, one link, no button
+    # the large tile (restyle 1b): in the static page the first published chapter of the first module that has one; the
+    # tile is not a link, its one link is the button Aloita (jatka.js makes it Jatka)
     first = next(((c, i, l) for c, m in curriculum.items() for i, l in enumerate(m["lessons"], 1) if l["id"] in published), None)
-    big = re.search(r'<a class="tile tile-start" href="([\w-]+)\.html"><span class="mod-code">([^<]+)</span><span class="tile-start-title">([^<]+)</span></a><ul class="tiles">', home)
+    big = re.search(r'<div class="tile tile-start" id="jatka" data-t="([^"]*)"><p class="tile-start-text"><span class="mod-code">([^<]+)</span><span class="tile-start-title" id="jatka-title">([^<]+)</span></p>'
+                    r'<a class="button" href="([\w-]+)\.html" aria-describedby="jatka-title">([^<]+)</a></div><ul class="tiles">', home)
     expect(f"{lang}: the large tile before the modules' tiles names the first published chapter and links it",
-           (not first and not big) or (bool(big) and big.group(1) == first[2]["id"] and big.group(2) == f'{first[0]} · {_h.escape(T("site.chapter_n", n=first[1]))}'
+           (not first and not big) or (bool(big) and big.group(4) == first[2]["id"] and big.group(5) == _h.escape(T("site.home_start")) and big.group(2) == f'{first[0]} · {_h.escape(T("site.chapter_n", n=first[1]))}'
                                         and big.group(3) in (out / f'{first[2]["id"]}.html').read_text()), big and big.groups())
+    bt = json.loads(_h.unescape(big.group(1))) if big else {}
+    expect(f"{lang}: the large tile carries the texts jatka.js shows, the four approved ones among them (B 287)",
+           [bt.get(k) for k in ("here", "start", "done", "chapters", "chapters_one", "resume", "clear")] == [T("site.home_here"), T("site.home_start"), T("site.home_done"), T("site.home_chapters")["other"], T("site.home_chapters")["one"], T("site.resume"), T("site.resume_clear")], bt)
+    expect(f"{lang}: no Jatka row on the front page (the large tile took its place) and jatka.js after the tiles", 'class="resume"' not in home and len(re.findall(r'<script src="(?:\.\./)?jatka\.js', home)) == 1 and home.find('jatka.js') > home.rfind('<ul class="tiles'))
+    for code in curriculum:              # each module's tile lists its published chapters in order: file, number, title
+        m = re.search(r'<a class="tile" href="' + code + r'\.html"(?: data-chapters="([^"]*)")?>', home)
+        got = json.loads(_h.unescape(m.group(1))) if m and m.group(1) else []
+        want = [[f'{l["id"]}.html', i] for i, l in enumerate(curriculum[code]["lessons"], 1) if l["id"] in published]
+        expect(f"{lang} {code}: the tile carries its {len(want)} published chapters for the progress, each with its number and a title",
+               [c[:2] for c in got] == want and all(isinstance(c[2], str) and c[2].strip() for c in got), got[:2])
+    for h in re.findall(r'<a class="tile" href="[^"]+" data-chapters="([^"]*)"', home):
+        files = [c[0] for c in json.loads(_h.unescape(h))]
+        expect(f"{lang}: a tile's chapters are pages of this language ({files[0]}…)", all((out / f).is_file() for f in files), [f for f in files if not (out / f).is_file()][:3])
     mods = {c: (r, curriculum[c]["title"]) for c, (_, r) in zip(codes, mtiles)}
     for li in re.findall(r"<li><a .*?</li>", home[home.find('class="catalogue"'):], re.S):
         expect(f"{lang}: one link per tile ({li[:40]})", len(re.findall(r"<a ", li)) == 1)
@@ -111,12 +128,16 @@ for lang in i18n.languages():
                 'kasitetakomo.html', T("site.course_type_required"), T("site.course_type_optional"), "→</span></li>"):
         expect(f"{lang}: front page has no {bad!r}", bad not in main_html)
     expect(f"{lang}: no lesson counts on the front page", not re.search(r"\d+ (oppitunti|lesson|tutkimus|investigation)", main_html))
+    # restyle 1b: only the browser writes "n/n lukua"; the static page has no count, bar or tick
+    shown = re.sub(r"<[^>]+>", " ", main_html)
+    expect(f"{lang}: the static front page holds no progress: no 'n/n', no bar, no 'Tehty', no 'Olet tässä'",
+           not re.search(r"\d+\s*/\s*\d+", shown) and "tile-prog" not in main_html and "tile-bar" not in main_html and T("site.home_here") not in shown and not re.search(r"\b" + re.escape(T("site.home_done")) + r"\b", shown))
     title = re.search(r"<title>(.*?)</title>", home).group(1)
     expect(f"{lang}: the front page title is unchanged and names the site once", _h.unescape(title) == f'{T("site.name")} — {T("site.subtitle")}', title)
     expect(f"{lang}: og:title and description unchanged", f'<meta property="og:title" content="{_h.escape(T("site.home_title"))}">' in home
            and f'<meta name="description" content="{_h.escape(T("site.home_description"))}">' in home)
-    expect(f"{lang}: no sample lesson and no call to action on the front page",
-           not re.search(r'class="(featured[^"]*|actions|button|quiet-link)"', home), re.findall(r'class="(featured[^"]*|actions|button|quiet-link)"', home)[:3])
+    expect(f"{lang}: no sample lesson on the front page and exactly one button, the large tile's (Aloita / Jatka; B 287 decision 2)",
+           re.findall(r'class="(featured[^"]*|actions|button|quiet-link)"', home) == ["button"] and len(re.findall(r"<button\b", main_html)) == 0, re.findall(r'class="(featured[^"]*|actions|button|quiet-link)"', home)[:3])
     intro = re.search(r'<section class="home-intro"[^>]*><h1 id="h-intro">(.*?)</h1><p class="lead">(.*?)</p></section>', home)
     expect(f"{lang}: the heading and one line under it, then the tiles",
            bool(intro) and intro.group(1) == T("site.home_h1") and intro.group(2) == T("site.home_sub") and home.find('class="catalogue"') > intro.end())
@@ -356,7 +377,10 @@ JS = """() => { const R = (e) => e.getBoundingClientRect(), out = [];
   if (document.scrollingElement.scrollWidth > innerWidth) out.push('horizontal scroll ' + document.scrollingElement.scrollWidth);
   const h = document.querySelector('header.top'), kids = [...h.children].map(R);
   if (Math.max(...kids.map((r) => r.top)) - Math.min(...kids.map((r) => r.top)) > 20) out.push('header wraps');
-  for (const e of document.querySelectorAll('.tile .mod-code, .tile .mod-title, .tile .mod-q, .tile-start-title')) if (e.scrollWidth > e.clientWidth + 1 || R(e).right > R(e.closest('a')).right + .5) out.push('cut: ' + e.textContent);
+  for (const e of document.querySelectorAll('.tile .mod-code, .tile .mod-title, .tile .mod-q, .tile-start-title')) if (e.scrollWidth > e.clientWidth + 1 || R(e).right > R(e.closest('.tile')).right + .5) out.push('cut: ' + e.textContent);
+  for (const e of document.querySelectorAll('.tile-start .button')) { const t = R(e.closest('.tile'));   // the large tile's one button: 44 px, inside the tile, and the whole tile is its target
+    if (R(e).height < 43.5 || R(e).right > t.right || R(e).bottom > t.bottom) out.push('the button of the large tile: ' + Math.round(R(e).height) + ' px or outside');
+    const hit = document.elementFromPoint(t.left + 12, t.top + 12); if (R(e).top >= 0 && t.top >= 0 && t.top + 12 < innerHeight && hit !== e) out.push('the large tile is not the target of its button'); }
   for (const e of document.querySelectorAll('header.top a, header.top summary, .tile, details.more-tips > summary'))
     if (e.checkVisibility() && R(e).height < 43.5) out.push(`target ${Math.round(R(e).height)} px: ${e.textContent.trim().slice(0, 30)}`);
   for (const g of document.querySelectorAll('.tiles')) {                      // the bento front page (restyle 1a)

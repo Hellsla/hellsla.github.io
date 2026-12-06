@@ -4,7 +4,13 @@
      { done: [stage ids], of: number of stages }). Over the tiles one row, "Jatka: Luku 4 · <title>, vaihe 4/7 Teoria",
      for the chapter opened last if it is one of the page's and not finished, else the first unfinished chapter after
      a started one. Nothing shows before the reader has started a chapter.
-   - The front page: the same row for the chapter opened last in this language (ruukkilabra:viimeisin, lesson.js).
+   - The front page (restyle 1b, teacher 2026-12-06, B 287): no row; the large tile (div.tile-start#jatka, static:
+     the first chapter and Aloita) becomes "Olet tässä:" with the chapter to go on with, its stage, Jatka and Tyhjennä:
+     the chapter opened last in this language (ruukkilabra:viimeisin, lesson.js) while it is unfinished, else the next
+     unfinished chapter after it in the tiles' order, else the first unfinished one; when all are done, the last one.
+     Each course tile carries its published chapters (data-chapters: [file, number, title]); once at least one is
+     finished (done = of, K6) the tile shows a bar and "n/n lukua" (never 0/n, K4), and when all are, a tick and
+     "Tehty" (K2) — until a new chapter is published. Nothing is written by the front page.
    - The row (teacher 2026-11-13): the Jatka button first, then the chapter and its stage, and Tyhjennä at the other end,
      which clears the progress of this language after a confirmation.
    Read from this browser only; nothing is sent, and the page is the same without storage or this script. */
@@ -83,10 +89,54 @@
 
   const tiles = [...document.querySelectorAll('ol.ch-cards li.live:not(.me-tile) .ch-box > a[href]')   /* the module's end tiles (exam, challenge tasks) are not chapters */].map((a) => ({ a, file: a.getAttribute('href'), box: a.closest('.ch-box') }))
     .filter((t) => /^[\w.-]+\.html$/.test(t.file));
-  if (!tiles.length) {                       // the front page
-    if (last && last.title) show(last.file, last.num || '', mend(last.title), stageText(last));
+  if (box.classList.contains('tile-start')) {   // the front page: the large tile and the course tiles' progress
+    const all = [];                          // every chapter of every tile, in the page's order
+    let any = !!last;
+    document.querySelectorAll('a.tile[data-chapters]').forEach((a) => {
+      let list = []; try { list = JSON.parse(a.dataset.chapters) || []; } catch (e) { /* no progress for this tile */ }
+      list = list.filter((c) => Array.isArray(c) && /^[\w.-]+\.html$/.test(c[0]));
+      if (!list.length) return;
+      const code = ((a.querySelector('.mod-code') || {}).textContent || '').trim();
+      let n = 0;
+      list.forEach((c) => { const s = state(c[0]); if (s.finished) n++; if (s.started) any = true;
+        all.push({ file: c[0], s, num: code + (c[1] ? ' · ' + fmt(T.chapter_n, { n: c[1] }) : ''), title: String(c[2] || '') }); });
+      if (!n) return;                        // K4: nothing before the first finished chapter
+      const p = el('span', 'tile-prog' + (n >= list.length ? ' is-done' : ''));
+      if (n >= list.length) p.append(el('span', 'tile-prog-text', T.done || 'Tehty'));
+      else {
+        const bar = el('span', 'tile-bar'); bar.setAttribute('aria-hidden', 'true'); bar.style.setProperty('--p', String(n / list.length));
+        p.append(bar, el('span', 'tile-prog-text', fmt(list.length === 1 ? T.chapters_one : T.chapters, { n, of: list.length })));
+      }
+      a.append(p); a.dataset.state = n >= list.length ? 'done' : 'doing';
+    });
+    if (!any) return;                        // nothing started: the static tile, Aloita
+    const mine = last && all.findIndex((c) => c.file === last.file);
+    let pick = null;
+    if (last && last.title && !(mine >= 0 && all[mine].s.finished)) pick = { file: last.file, num: last.num || '', title: mend(last.title), stage: stageText(last), s: mine >= 0 ? all[mine].s : null };
+    else {
+      const from = last && mine >= 0 ? mine : all.reduce((k, c, i) => (c.s.started ? i : k), -1);
+      const open = (c) => !c.s.finished;
+      const c = (last && mine >= 0 ? null : all.slice(0, from + 1).find((x) => x.s.started && open(x))) || all.slice(from + 1).find(open) || all.find(open) || all[from] || (last && last.title ? { file: last.file, num: last.num || '', title: mend(last.title), s: { done: 0, of: 0 } } : null);
+      if (c) pick = { file: c.file, num: c.num, title: c.title, s: c.s, stage: c.s.of ? fmt(T.stage, { n: Math.min(c.s.done + 1, c.s.of), of: c.s.of }) : '' };
+    }
+    if (!pick) return;
+    const text = el('p', 'tile-start-text');
+    const head = el('span', 'mod-code'); head.append(el('span', 'tile-here', T.here || 'Olet tässä:'), ' ' + pick.num);
+    const title = el('span', 'tile-start-title', pick.title); title.id = 'jatka-title'; setTitle(title);
+    text.append(head, title);
+    if (pick.stage) {
+      const st = el('span', 'tile-stage');
+      if (pick.s && pick.s.of) { const bar = el('span', 'tile-bar'); bar.setAttribute('aria-hidden', 'true'); bar.style.setProperty('--p', String(Math.min(pick.s.done, pick.s.of) / pick.s.of)); st.append(bar); }
+      st.append(el('span', 'tile-stage-text', pick.stage)); text.append(st);
+    }
+    const go = el('a', 'button', T.resume || 'Jatka'); go.href = pick.file; go.setAttribute('aria-describedby', 'jatka-title');
+    const del = el('button', 'resume-clear', T.clear || 'Tyhjennä'); del.type = 'button';
+    if (T.clear_label) del.title = T.clear_label;
+    del.addEventListener('click', clear);
+    box.replaceChildren(text, go, del); box.dataset.state = 'doing';
     return;
   }
+  if (!tiles.length) return;
   let pick = null, any = false;
   tiles.forEach((t, i) => {
     const s = state(t.file); t.s = s;
