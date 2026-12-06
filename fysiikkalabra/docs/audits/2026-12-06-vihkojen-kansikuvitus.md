@@ -46,9 +46,9 @@ public).
 - On Ahjo: "take these brandi materials into consideration, ahjo materials should follow these", then "save".
 
 The teacher has seen every preview named in 1 in the chat. None of the above was said as an approval of a figure for the
-booklets; what goes into `print_book.py` still needs the teacher's decision (3).
+booklets; the approvals are the answers in 3.
 
-## 3. Open decisions for the teacher
+## 3. Decisions for the teacher (answered 2026-12-06, see below)
 
 1. Are cover illustrations wanted in the real booklets (58 parts, `print_book.py`), or do the covers stay as they are?
 2. If yes, one style for the series: redraw FY1, FY2, FY4 and FY5 as SVG like FY3, FY6, FY7 and FY8 (recommended: exact
@@ -58,19 +58,35 @@ booklets; what goes into `print_book.py` still needs the teacher's decision (3).
 5. The physics of each drawing (FY7: the compass needle's copper end points at the magnet's green pole; FY8: Bohr model,
    Balmer lines at 410, 434, 486 and 656 nm in scale): the teacher approves figures as for any other figure.
 
-## 4. If the teacher says yes: what a worker would do
+**The teacher's answers, 2026-12-06, in the same session, word for word:** "1 yes, 2 yes, 3 yes, 4 one per part, 5 yes"
+(to the five questions above, asked in this order in the chat).
+
+What follows from them:
+
+- 1 and 3: the real booklet covers get an illustration, and the lifted layout goes into `FRONT_CSS` for every cover.
+- 2: one drawn SVG style for the whole series; the Canva-generated FY1, FY2, FY4 and FY5 illustrations are redrawn.
+- 4: a different illustration on each part's cover. The published books have 29 parts per language (FY1 2, FY2 2, FY3–FY7
+  4 each, FY8 5; `booklets/booklets.json`), so 29 drawings are needed; four exist. Each should show something from that
+  part's own chapters. Whether the English part uses the same drawing was not asked; the drawings have no text, so the
+  same file fits both languages.
+- 5: the four drawings that exist (FY3, FY6, FY7 and FY8, part 1) are approved by the teacher as drawn in commit 49fc39ed.
+  The answer covers only these four: the 25 drawings still to be made have not been seen by the teacher.
+
+## 4. What a worker would do
 
 A shared change (`scripts/print_book.py`, and the SVG files under `assets/shared/`): alone, merged first (root `CLAUDE.md`
-rule 3). Place `<course>` illustration on the front cover from an SVG file, apply the layout of decision 3, rebuild the
-parts (`booklets/booklets.json` is shared), show the teacher one cover per course before the merge. The drawn SVGs use only
+rule 3). Place each part's illustration on its front cover from an SVG file, apply the layout of decision 3, rebuild the
+parts (`booklets/booklets.json` is shared), show the teacher every new drawing before the merge. The drawn SVGs use only
 `#1a4b2e`, `#d76a10`, `#dfe6d5`, `#7d9a86` and the cover colour `#f7f3ec`; viewBox `0 0 220 180`.
 
 Ready-to-paste queue item (Finnish), for the coordinator to add or drop:
 
 > **16c. Vihkojen kansikuvitus (opettaja 2026-12-06 omassa istunnossaan; selvitys
-> `docs/audits/2026-12-06-vihkojen-kansikuvitus.md`).** Odottaa opettajan päätöksiä 1–5 (selvityksen kohta 3). Jaettu muutos
-> (`scripts/print_book.py`, `assets/shared/`): yksin, yhdistetään ensin. Kurssikohtainen SVG-kuvitus etukanteen, sisältölohko
-> 55 px ylemmäs, osat rakennetaan uudelleen; yksi kansi per kurssi opettajalle ennen yhdistämistä.
+> `docs/audits/2026-12-06-vihkojen-kansikuvitus.md`, opettajan vastaukset kohdassa 3).** Jaettu muutos
+> (`scripts/print_book.py`, `assets/shared/`): yksin, yhdistetään ensin. Jokaisen osan etukanteen oma SVG-kuvitus (29 osaa,
+> sama kuva fi- ja en-kannessa), kaikki samaa piirrostyyliä (FY1, FY2, FY4 ja FY5 piirretään uudelleen SVG:nä), sisältölohko
+> 55 px ylemmäs, osat rakennetaan uudelleen. Valmiina ja hyväksyttynä FY3-, FY6-, FY7- ja FY8-osan 1 kuvat; muut 25 kuvaa
+> opettajalle ennen yhdistämistä.
 
 ## 5. Also on this branch, a separate matter
 
