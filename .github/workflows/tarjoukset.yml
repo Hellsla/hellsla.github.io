@@ -35,10 +35,10 @@ jobs:
         run: |
           mkdir -p out/tarjoukset
           python fysiikkalabra/tarjoukset/hae.py aja --ulos out/tarjoukset --edellinen out/tarjoukset/data.json | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: "Koehaku: mitä kauppojen etusivuilta löytyy (vain pull request)"
+      - name: "Koehaku: mitä toivelista.json:n kaupat-listan sivuilta löytyy (vain pull request)"
         if: github.event_name == 'pull_request'
         run: |
-          python - <<'PY' | xargs python fysiikkalabra/tarjoukset/hae.py tutki | tee -a "$GITHUB_STEP_SUMMARY"
+          python - <<'PY' | xargs -r python fysiikkalabra/tarjoukset/hae.py tutki | tee -a "$GITHUB_STEP_SUMMARY"
           import json
           print("\n".join(json.load(open("fysiikkalabra/tarjoukset/toivelista.json"))["kaupat"]))
           PY

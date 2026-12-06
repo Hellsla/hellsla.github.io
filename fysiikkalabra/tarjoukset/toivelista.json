@@ -1,30 +1,132 @@
 {
   "alennus_vahintaan": 15,
   "loytoja_enintaan": 30,
-  "kaupat": [
-    "https://www.verkkokauppa.com/fi/tarjoukset",
-    "https://www.verkkokauppa.com/fi/poistoerat",
-    "https://www.fantasiapelit.com/index.php?main=tarjous",
-    "https://www.fantasiapelit.com/index.php?main=ai&mista=*&on_luokka=lautapeli/seurapeli",
-    "https://www.br-lelut.fi/maerker/populaere-maerker/lego/c/lego/",
-    "https://www.br-lelut.fi/maerker/populaere-maerker/lego/lego-city/pl/lego-city/",
-    "https://www.lekmer.fi/fi-fi/offers/selected-favorites-offer",
-    "https://www.jollyroom.fi/outlet",
-    "https://www.jollyroom.fi/teemat/jopa60",
-    "https://www.jollyroom.fi/tuotemerkit/lego",
-    "https://www.jollyroom.fi/lelut/rakennuslelut-legot",
-    "https://www.jollyroom.fi/lelut/pelit-palapelit",
-    "https://www.jollyroom.fi/lastenhuone/lastenhuoneen-sisustus",
-    "https://www.jollyroom.fi/lelut/rakennuslelut-legot/rakennussarjat/lego-iconic-40743-jouluinen-poytakoriste",
-    "https://bbs.io-tech.fi/",
-    "https://www.mydealz.de/rss/hot",
-    "https://www.preisjaeger.at/rss/hot",
-    "https://www.dealabs.com/rss/hot",
-    "https://www.pepper.pl/rss/hot",
-    "https://nl.pepper.com/rss/hot"
+  "haut": [
+    "Makita"
   ],
-  "haut": [],
-  "syotteet": [],
+  "syotteet": [
+    {
+      "nimi": "TechBBS: Hyvät tarjoukset",
+      "url": "https://bbs.io-tech.fi/forums/hyvat-tarjoukset.100/index.rss",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "TechBBS: Tekniikkatarjoukset",
+      "url": "https://bbs.io-tech.fi/forums/tekniikkatarjoukset.101/index.rss",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "TechBBS: Muut tarjoukset",
+      "url": "https://bbs.io-tech.fi/forums/muut-tarjoukset.104/index.rss",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "mydealz (DE)",
+      "url": "https://www.mydealz.de/rss/hot",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "Preisjäger (AT)",
+      "url": "https://www.preisjaeger.at/rss/hot",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "Dealabs (FR)",
+      "url": "https://www.dealabs.com/rss/hot",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "Pepper (PL)",
+      "url": "https://www.pepper.pl/rss/hot",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "Pepper (NL)",
+      "url": "https://nl.pepper.com/rss/hot",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    }
+  ],
+  "kaupat": [],
   "tuotteet": [],
   "aihepiirit": [
     {
