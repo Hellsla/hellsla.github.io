@@ -1168,3 +1168,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 290, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "Hyväksyn kuvat, yhdistä kun CI vihreä".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 291, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 292 | #1144 | YO 63.2: FY9-harjoituskokeen induktiotehtävä "Hakukäämi ja alumiinirengas" | Opettaja 2026-12-06 näki tehtävän (osa II, 15 p: a) B₀ hakukäämin jännitteestä, b) kuvaaja B(t) ja jännite, c) renkaan teho, d) Lenz ja energian lähde), mallivastauksen kuvaajan `fy9-harjoituskoe-s11-graph` (1280 ja 360 px) ja rakenneteksti-muutokset ("12 tehtävää", "4 tehtävää kahdeksasta", fi, en, fi-easy) ja vastasi kolmeen kysymykseen (tehtävän sisältö, kuvaaja, rakenneteksti): "kaikki kyllä". Hyväksytty: tehtävä, kuva (teacher-figure) ja rakenneteksti sellaisinaan. Yhdistäminen kun CI on vihreä ja katselmoinnit PASS. |
+
+Opettajan vastaus sanatarkasti: "kaikki kyllä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 292, docs/hyvaksynnat.md`.
