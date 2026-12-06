@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180"><g transform="translate(6 6)">
+  <!-- horseshoe magnet -->
+  <path d="M22 44V110a36 36 0 0 0 72 0V44H74V110a16 16 0 0 1-32 0V44Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="22" y="44" width="20" height="22" fill="#d76a10" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="74" y="44" width="20" height="22" fill="#1a4b2e" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- coil on a core -->
+  <path d="M124 60C120 74 114 76 108 80M198 32C204 22 208 22 212 16" fill="none" stroke="#d76a10" stroke-width="2.6" stroke-linecap="round"/>
+  <rect x="116" y="34" width="90" height="24" rx="5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2"/>
+  <g stroke="#d76a10" stroke-width="3.4" stroke-linecap="round">
+    <path d="M124 61l6-30M134 61l6-30M144 61l6-30M154 61l6-30M164 61l6-30M174 61l6-30M184 61l6-30M194 61l6-30"/></g>
+  <!-- compass -->
+  <circle cx="162" cy="126" r="34" fill="#f7f3ec" stroke="#1a4b2e" stroke-width="2.2"/>
+  <circle cx="162" cy="126" r="27" fill="none" stroke="#7d9a86" stroke-width="1.4"/>
+  <g stroke="#1a4b2e" stroke-width="1.6" stroke-linecap="round"><path d="M162 96v5M162 151v5M132 126h5M187 126h5"/></g>
+  <g transform="rotate(-52 162 126)">
+    <path d="M162 104l6 22h-12Z" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M162 148l6-22h-12Z" fill="#1a4b2e" stroke="#1a4b2e" stroke-width="1.4" stroke-linejoin="round"/>
+  </g>
+  <circle cx="162" cy="126" r="2.6" fill="#f7f3ec" stroke="#1a4b2e" stroke-width="1.4"/>
+</g></svg>
