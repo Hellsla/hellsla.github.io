@@ -6,7 +6,7 @@ CONTENT-HASH: 4f0c198c0f70befe
 ## Polish
 - content/fi/FY1/fy1-6/exercises/exercises.json:156 (fy1-6-L1-10, option $10^{3}\,\text{m/s}$) — The feedback's own numbers are right: $1962\,\text{cm/s}$, and $10^{3}\,\text{m/s} = 3600\,\text{km/h}$ is above the speed of sound. But "computed in cm/s" is not a likely student error. Something like $v = g\,t^2\cdot\ldots$, or a mix-up of km/h, would be closer to how students go wrong.
 - solutions.md:221 (L1-10, Oletukset) — "$g = 9{,}81\ldots10\,\text{m/s}^2$" is a rounding, not a range of physical values. Since $t$ is given, R2 holds trivially. It would be clearer to give only the time range.
-- solutions.md (L2-07, Sijoitus) — $v_2$ is rounded to $4{,}50\,\text{m/s}$ before the subtraction, which gives $9{,}80$, while answers.py gives $9{,}82$. This is within tolerance and the stated answer $9{,}8$ is unaffected. Carry 4,505 through the calculation.
+- solutions.md (L2-07) — $v_2$ is rounded to $4{,}50$ before subtracting (9,80 against 9,82 in answers.py); within tolerance.
 
 ## Checked
 - Recomputed all 23 answers in one script with my own formulas, and every one agrees with answers.py:
@@ -23,6 +23,5 @@ CONTENT-HASH: 4f0c198c0f70befe
 - The model's conditions are stated everywhere: from rest, no air resistance or a vacuum, and $\Delta v = g\Delta t$ for a body not starting from rest (L2-03, L2-07, L3-05).
 - Multiple choice (L1-06, L1-07, L2-08 options and reasons): exactly one option is correct each time, and every distractor's feedback names the physics correctly.
 - Figures: in two-planets, A passes (5 s; 20 m/s) and B passes (5 s; 40 m/s), as the solution reads. light-gates shows the 5,0 cm body. The mid-occlusion time equals the mean speed under constant acceleration, which is right.
-- L3-04: paper data are physically plausible (terminal speed about 1,5 m/s); the 5 % criterion and 0,10 s are consistent.
-- Significant figures are justified by the limiting datum in every solution, and the subtraction rule in L3-03 is right.
+- L3-04: the paper data are plausible, and the 5 % criterion is consistent with 0,10 s.
 - 360 px layout passed in the deterministic checks.
