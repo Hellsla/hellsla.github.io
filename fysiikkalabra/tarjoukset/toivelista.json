@@ -2,19 +2,37 @@
   "alennus_vahintaan": 15,
   "loytoja_enintaan": 30,
   "kaupat": [
-    "https://www.verkkokauppa.com/",
-    "https://www.lautapelit.fi/",
-    "https://www.fantasiapelit.com/",
-    "https://www.puolenkuunpelit.com/",
-    "https://www.br-lelut.fi/",
-    "https://www.lekmer.fi/",
-    "https://www.jollyroom.fi/",
-    "https://www.lego.com/fi-fi"
+    "https://www.verkkokauppa.com/fi/tarjoukset",
+    "https://www.verkkokauppa.com/fi/poistoerat",
+    "https://www.fantasiapelit.com/index.php?main=tarjous",
+    "https://www.fantasiapelit.com/index.php?main=ai&mista=*&on_luokka=lautapeli/seurapeli",
+    "https://www.br-lelut.fi/maerker/populaere-maerker/lego/c/lego/",
+    "https://www.br-lelut.fi/maerker/populaere-maerker/lego/lego-city/pl/lego-city/",
+    "https://www.lekmer.fi/fi-fi/offers/selected-favorites-offer",
+    "https://www.jollyroom.fi/outlet",
+    "https://www.jollyroom.fi/teemat/jopa60",
+    "https://www.jollyroom.fi/tuotemerkit/lego",
+    "https://www.jollyroom.fi/lelut/rakennuslelut-legot",
+    "https://www.jollyroom.fi/lelut/pelit-palapelit",
+    "https://www.jollyroom.fi/lastenhuone/lastenhuoneen-sisustus",
+    "https://www.jollyroom.fi/lelut/rakennuslelut-legot/rakennussarjat/lego-iconic-40743-jouluinen-poytakoriste"
   ],
   "tuotteet": [],
   "aihepiirit": [
-    { "nimi": "Lego ja rakennussarjat", "sanat": [], "lahteet": [] },
-    { "nimi": "Lautapelit ja pulmat", "sanat": [], "lahteet": [] },
-    { "nimi": "Sisustus", "sanat": [], "lahteet": [] }
+    {
+      "nimi": "Lego ja rakennussarjat",
+      "sanat": [],
+      "lahteet": []
+    },
+    {
+      "nimi": "Lautapelit ja pulmat",
+      "sanat": [],
+      "lahteet": []
+    },
+    {
+      "nimi": "Sisustus",
+      "sanat": [],
+      "lahteet": []
+    }
   ]
 }
