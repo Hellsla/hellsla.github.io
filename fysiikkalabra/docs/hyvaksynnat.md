@@ -1238,3 +1238,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 300, docs/hyvaksynnat.md`.
 
 Opettajan vastaukset sanatarkasti: "a kyllä, b katsotaan c ok 2.  loput suosituksin".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 301, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 302 | #1152 | Etusivu: 48 px ikonit, vihreä painike ja vihreät edistymispalkit | Opettaja 2026-12-06 näki kuvat (ennen/jälkeen; luku kesken, ei aloitettu, kaikki FY1 valmiit; 1280 ja 360 px; `docs/audits/2026-12-06-etusivun-ikonikoko/`) ja kolme kysymystä (edistymispalkit kuparinvärisiä; kaikki valmiit -tilan painike näyttää Jatka; kuvien hyväksyntä) ja vastasi: "1 vihreäksi, "Jätetään näin" ja 3 kyllä". Hyväksytty: (1) edistymispalkit (`.tile-bar`: ison laatan vaihepalkki ja kurssilaatan palkki) vihreiksi; (2) kaikki valmiit -tila jätetään nykyiselleen; (3) etusivun kuvat sellaisenaan (ikoni 48 px, painike vihreä, B 300). Yhdistäminen yksin kun CI on vihreä (jaettu: `templates/site.css`, `scripts/test_home.py`). |
+
+Opettajan vastaus sanatarkasti: "1 vihreäksi, "Jätetään näin" ja 3 kyllä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 302, docs/hyvaksynnat.md`.
