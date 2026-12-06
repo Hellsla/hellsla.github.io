@@ -387,6 +387,7 @@ Varattu: claude/63-kuvien-taustat (tekijä, 2026-12-06).
 Tavoite: kiinteä valkoinen tai sivusta poikkeava kuvan tausta → sivun oma taustaväri (`--bg`) tai läpinäkyvä tausta; ei muita ulkoasumuutoksia, ei fysiikan, etikettien tai sisällön muutoksia.
 - 64.0 Selvitys `docs/audits/2026-12-06-kuvien-taustat.md` (inline-SVG:t figures.py:n kautta, `assets/pics/**`, kurssi- ja lukukohtainen määrä; FY5 tärkein).
 - 64.1 FY5 pilotti. 63.2… muut kurssit omina PR:einään, yksi kerrallaan; jaettu muutos (figlib, site.css) yksin ja ensin.
+- 64.2 **Varattu: claude/hero-tausta** Avauskuvan (hero) tausta = sivun tausta `--bg` kaikilla luvuilla (opettaja 2026-12-06 "hero kuvan taustaväri väärä", "useammassa kuvassa sama ongelma"). Jaettu `site.css`-sääntö, ei lähdemuutoksia; löydökset `docs/audits/2026-12-06-hero-tausta/löydökset.md`; kuvat opettajalle ennen yhdistämistä. Jaettu, yksin.
 
 ## 60. FY9:n tunnistuskaaviot: kaksi saraketta ja yksi kehys (opettaja 2026-12-05, B 274 ja B 279; selvitys `docs/audits/2026-12-05-pystykaaviot-sarakkeet-selvitys.md`, esimerkki haarassa `claude/pystykaaviot-sarakkeet-esimerkki`)
 Koskee 14 kertausjakson `kartta`-kuvaa × fi, en, fi-easy (42 kuvaa). Päätökset: leveällä näytöllä (1024 px →) kaksi saraketta, sen alla yksi; yksi kehys (valkoinen kortti, 1 px `--line`), piirroslaatikko, erotinviiva, runkoviiva ja yläviiva pois; kysymyslaatikko `details.fold`-tyylillä; tulosteessa yksi sarake. Tekstit, kaavat, tilannekuvat ja `aria-label` eivät muutu.
