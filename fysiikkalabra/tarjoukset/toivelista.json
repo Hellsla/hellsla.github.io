@@ -1,0 +1,148 @@
+{
+  "alennus_vahintaan": 15,
+  "loytoja_enintaan": 30,
+  "haut": [
+    "Makita"
+  ],
+  "syotteet": [
+    {
+      "nimi": "TechBBS: Hyvät tarjoukset",
+      "url": "https://bbs.io-tech.fi/forums/hyvat-tarjoukset.100/index.rss",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "TechBBS: Tekniikkatarjoukset",
+      "url": "https://bbs.io-tech.fi/forums/tekniikkatarjoukset.101/index.rss",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "TechBBS: Muut tarjoukset",
+      "url": "https://bbs.io-tech.fi/forums/muut-tarjoukset.104/index.rss",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "mydealz (DE)",
+      "url": "https://www.mydealz.de/rss/hot",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "Preisjäger (AT)",
+      "url": "https://www.preisjaeger.at/rss/hot",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "Dealabs (FR)",
+      "url": "https://www.dealabs.com/rss/hot",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "Pepper (PL)",
+      "url": "https://www.pepper.pl/rss/hot",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    },
+    {
+      "nimi": "Pepper (NL)",
+      "url": "https://nl.pepper.com/rss/hot",
+      "sanat": [
+        "lego",
+        "lautapel",
+        "palapel",
+        "sisustu",
+        "brettspiel",
+        "puzzle",
+        "jeu de société",
+        "bordspel",
+        "gra planszowa"
+      ]
+    }
+  ],
+  "kaupat": [],
+  "tuotteet": [],
+  "aihepiirit": [
+    {
+      "nimi": "Lego ja rakennussarjat",
+      "sanat": [],
+      "lahteet": []
+    },
+    {
+      "nimi": "Lautapelit ja pulmat",
+      "sanat": [],
+      "lahteet": []
+    },
+    {
+      "nimi": "Sisustus",
+      "sanat": [],
+      "lahteet": []
+    }
+  ]
+}
