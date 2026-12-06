@@ -1224,3 +1224,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 298, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "hyväksyn kaikki kuvat".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 299, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 300 | #1152, #1153 | Etusivun ikonikoko ja painikkeen väri; FY9:n tunnistuskaavion asettelu | Opettaja 2026-12-06 kysyi etusivusta: "onko nuo etusivun ikonit vähä pieniä?", näki vaihtoehdot 32 (nykyinen), 40 ja 48 px ja vastasi (englanniksi, yhdellä viestillä): "dont like the rust color "aloita", should be the green one, 48 px, mockup B kaavoille". Hyväksytty: (1) etusivun kurssi-ikoni 48 px (koodi 1,125 rem, väli .85 rem); (2) etusivun ison laatan painike ("Aloita"/"Jatka") vihreä eikä ruosteenvärinen — tämä kumoaa B 287:n päätöksen "ruoste = --copper, painikkeen täyttö --copper-ink" tämän painikkeen osalta; (3) FY9:n tunnistuskaavion (#1153, `docs/audits/2026-12-06-fy9-tunnistuskaavio-tiivis.md`) asettelu: mockup B (rivit, ei kehyksiä). Muut kysymykset 1, 3–9 (kurssisivu vai jaksosivu, tiheys, kehys, kuvakkeiden värit, valintarivi, laajuus ja pilotti, tuloste) odottavat opettajan vastausta; ne EIVÄT sisälly tähän kirjaukseen. Yhdistäminen: #1152 yksin kun CI on vihreä ja opettaja on nähnyt kuvat. |
+
+Opettajan vastaus sanatarkasti: "dont like the rust color "aloita", should be the green one, 48 px, mockup B kaavoille".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 300, docs/hyvaksynnat.md`.
