@@ -13,3 +13,18 @@ iso laatta ja FY1–FY8 (K1). Uusia tekstejä ei ole.
 Poikkeama suunnitelman tiedostolistasta: ikonitiedostoja (`assets/shared/module-icons/`) ei muutettu. Etusivun laatta
 näyttää ikonin sivun sisäisenä SVG:nä ilman kermaneliötä (`module_icons.inline`), joten moduuli- ja Ahjo-sivujen
 ikonit pysyvät ennallaan vaiheeseen 2 asti.
+
+## Laatan ikonin paikka: kaksi vaihtoehtoa (opettajan palaute 2026-12-06 kuvaan `after-fi-1280.png`)
+
+"Saisiko ikonit kurssin koodin eteen? Tai sitten koodin ja tekstin eteen vasemmalle?" Kuvat ovat etusivun kurssiosasta
+(fi, 1280 ja 360 px, tarkkuus 2×), tehty CSS-kokeiluna rakennetusta sivusta; toteutus tehdään valinnan jälkeen.
+
+- **A** `vaihtoehto-a-fi-1280.png`, `vaihtoehto-a-fi-360.png`: ikoni (32 px) samalla rivillä koodin edessä, otsikko ja
+  kysymys sen alla koko laatan leveydellä.
+- **B** `vaihtoehto-b-fi-1280.png`, `vaihtoehto-b-fi-360.png`: ikoni (40 px) vasemmassa sarakkeessa, koodi, otsikko ja
+  kysymys sen vieressä.
+
+Molemmissa: sama HTML, ei uusia tekstejä, ei vaakavieritystä 360 px:llä, mikään teksti ei leikkaudu, laatat vähintään
+96 px korkeita. A:ssa teksti saa laatan koko leveyden (rivit pysyvät lyhyempinä korkeussuunnassa: 1280 px:llä
+kurssiosa on noin 30 px matalampi kuin B:ssä); B:ssä teksti kapenee ikonin verran ja kysymykset rivittyvät useammin
+kolmelle riville.
