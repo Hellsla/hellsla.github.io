@@ -1231,3 +1231,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 299, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "dont like the rust color "aloita", should be the green one, 48 px, mockup B kaavoille".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 300, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 301 | #1151, #1153 | Avauskuvien tausta; FY9:n tunnistuskaavion loput kysymykset | (1) Avauskuvien tausta (#1151, `docs/audits/2026-12-06-hero-tausta/`): opettaja katsoi kuvat (fy1-1 ja fy8-1 ennen/jälkeen, fy5-4, fy9-kokeellisuus) ja vastasi: "a kyllä, b katsotaan c ok". Hyväksytty: (a) korjaus (piirretyt avauskuvat ja kymmenen rasteriavauskuvaa saavat sivun taustavärin); (b) 45 muuta rasteriavauskuvaa katsotaan myöhemmin, ensin tarkastellaan kuvia; (c) fy3-7:n ja fy3-9:n täyttö-rectit (lähdemuutos) jäävät tekemättä toistaiseksi. (2) FY9:n tunnistuskaavio (#1153, `docs/audits/2026-12-06-fy9-tunnistuskaavio-tiivis.md`): opettaja vastasi kysymyksen 2 jo B 300:ssa (mockup B) ja nyt: "2.  loput suosituksin", eli suunnitelman suositukset: (1) kurssisivu FY9.html ja jaksosivun kaavio molemmat, kurssisivu omana selvityksenään ja työjonokohtanaan; (3) leveällä näytöllä 3 saraketta 1024 px:stä, tabletilla 2; (4) kehys kokonaan pois (B: vain hiusviiva rivien välissä); (5) kuvakkeiden värit: neljän värin paletti vain näissä kuvakkeissa; (6) valintarivi ("→ paine") säilyy; (7) laajuus: pilotti ensin (67.1), sitten kaikki 14 jaksoa, 60.2–60.3 korvataan; (8) pilottijaksot fy9-kaasut ja kuvaajapainotteinen fy9-liike; (9) tulosteessa ja vihkoissa yksi sarake riveinä. Tämä korvaa B 279:n ja B 282:n kaksisarakkeisen mallin tunnistuskaavion osalta. |
+
+Opettajan vastaukset sanatarkasti: "a kyllä, b katsotaan c ok 2.  loput suosituksin".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 301, docs/hyvaksynnat.md`.
