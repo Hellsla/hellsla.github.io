@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 602b061b2c235e7b
+CONTENT-HASH: e0780dd22ec79110
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json 2-17 (L2-07) — the student's claim is in straight quotes " " while other tasks use ”…” — use ”…” (carried from the previous report).
+- [Minor] fy1-2-L2-09 correct reason — "kun GHz on muunnettu hertseiksi" hints at the conversion; acceptable, optional neutral wording.
 
 ## Checked
-- Delta (L1-02 Järkevyys, lesson shots folder): open-exercises-1280-1 (2-2 solution: $3{,}844\cdot10^{5}\,\text{km}$ and $4\cdot10^{5}\,\text{km}$ set correctly), -2, L2-1280-4 to -9 (2-15, 2-16, 2-18 BIPM with Mallivastaus a/b, Itsearviointi, Kaava, Muunnokset in the card), stage-exercises-390-1 (2-17 task text).
-- L2-07 (2-17) solution is not in any open-solution capture (the core card is captured closed); its source (Muunnokset, Sijoitus, Vastaus) reads well and the formulas are set as one inline chain each. Judged from source only.
+- fy1-2-open-exercises-L2-1280-10 (reasons, feedback, solution open): formulas \tfrac, units 1/s and rows read well.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 8a589c3a2cf983a0
+CONTENT-HASH: 6ae4cd34f5979f28
 
 ## Blocking
 
 ## Polish
-- lessons/FY1/fy1-5/answers.py (L3-01 comment) — "7,90 years -> 7,9 years" contradicts the three-figure answer 7.90 a. — "-> 7,90 a".
-- solutions.md:100 (fy1-5-L3-01, Reasonableness) — it ends with "fits the result $7.9\,\text{a}$" after the Answer gives 7.90 a. — Use $7.90\,\text{a}$ or "about 8 years".
 
 ## Checked
-- The previous blocking item is fixed: the Answer is $7.90\,\text{a}$ with three significant figures, which the data 40.0 AU, 60.0 AU and 12.0 km/s support. `answer` 7.9 (in JSON the same number as 7.90), unit "a", tolerance 0.02.
-- My own formula gives $t = 20.0 \cdot 149\,597\,870.7\,\text{km} / 12.0\,\text{km/s} / 31\,557\,600\,\text{s} = 7.9008\,\text{a}$, and answers.py gives 7.900784. The intermediate values 2.9920·10⁹ km and 2.4933·10⁸ s are right.
-- The Formula step solves $t = (s-s_0)/v$ symbolically before any number is substituted. The Reasonableness step is a real check: about 2.5 AU/a, so about 8 a.
-- The task states the constant-speed assumption and calls the result a model value. The probe is fictional, so no invented measurement is given.
-- All 22 en answers agree with answers.py within tolerance. The L3-01 answer, unit and tolerance match fi.
-- The hash was the same at the start and at the end.
+- Round 2 blocking 1 fixed: the $10^{7}$ option now says about $0.08\,\text{km/h}$; $36\cdot3600\cdot60\,\text{s} = 7.8\cdot10^{6}\,\text{s} = 2160\,\text{h}$ and $180/2160 = 0.083\,\text{km/h}$. Right.
+- Round 2 blocking 2 fixed: reason 4 now says $5\,\text{m/s} = 18\,\text{km/h}$ gives about $10\,\text{h}$ ($3.6\cdot10^{4}\,\text{s}$), under a third of $36\,\text{h}$ ($0.28$), and that it rounds to the same power of ten by chance (mantissa 3.6 ≥ 3 → $10^{5}$). Matches the course's rounding rule.
+- Round 2 polish fixed: the solution's reasonableness check now says "a $180\,\text{km}$ walk".
+- Recomputed in one script: $t = s/v = 36\,\text{h} = 1.30\cdot10^{5}\,\text{s}$ → $10^{5}$, the one correct option. R1 holds (1.3). R2: $v = 4\ldots6\,\text{km/h}$ gives $1.08\ldots1.62\cdot10^{5}\,\text{s}$, all $10^{5}$; the range is defensible for steady walking.
+- Option $10^{3}$: $36\cdot60 = 2160\,\text{s}$ → $10^{3}$ (hours converted with 60); $180\,\text{km}/1000\,\text{s} = 648\,\text{km/h}$ ("about 650"). Right.
+- Option $10^{4}$: $50\,\text{km/h}$ → $3.6\,\text{h} = 1.3\cdot10^{4}\,\text{s}$ → $10^{4}$. Right. Each wrong option names one reasoning error and computes its consequence.
+- Reasons: exactly one correct ($t = s/v$, then h → s); $t = sv$ (unit km²/h) and "km : km/h gives seconds" feedback right.
+- answers.py: R1/R2 assertions match the solution's numbers; the script runs.
+- Options are short powers of ten and the reasons one-sentence texts: they fit 360 px.
+- Hash with --exercises --lang en at the start and the end: 6ae4cd34f5979f28.

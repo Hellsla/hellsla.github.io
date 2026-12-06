@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6a399b982c551e10
+CONTENT-HASH: f65f193ec6270d68
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] solutions.md fy1-5-L2-09 Periaate — "Suuruusluokan arvioon riittää oikea kymmenen potenssi" is clumsy — "Suuruusluokan arvioon riittää, että kymmenpotenssi on oikea."
+- [Minor] solutions.md fy1-5-L2-09 Mallivastaus — only says the calculation is done step by step; give the estimate 36 h.
 
 ## Checked
-- Delta: the diff only sets the unit in the task texts of L1-08 (5-8) and L1-09 (5-9) as `$\text{m/s}$` and `$\text{km}$`. I regenerated the captures (the exercises captures were not on disk) and opened fy1-5-open-exercises-1280-5 (5-8: "yksikössä m/s" upright, spacing and line wrap intact, solution layout unchanged) and -6 (5-9: "yksikössä km" upright, no line break problem, the answer field's unit matches).
-- Also opened -2, -3 and -4 for the surrounding layout: the solution rows and the answers are unchanged and there is no overflow or clipping.
+- fy1-5-open-exercises-L2-1280-8 and -9 (task 5-18, opened): the changed feedback for the 5 m/s reason (about 10 h, under a third of the walking time; the reasoning is wrong even if it rounds to the same power of ten) and the Järkevyys line ("noin 180 km:n kävelyyn") render correctly. Units are LaTeX with a thin space, nothing is clipped, and options and reasons wrap cleanly and are short enough for 360 px. The 0,08 km/h change in the 10^7 s feedback is plain text in the diff and was not opened as a capture.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

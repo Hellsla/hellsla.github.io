@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c060a083accc6da4
+CONTENT-HASH: 1a0b5a057d0d1bcc
+SCOPE: delta added-exercise from c060a083accc6da4 base a8afc1694213
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- content/fi/FY1/fy1-1/exercises/solutions.md (fy1-1-L1-11, Arvio päässä) — $7\cdot10^{-5}$ is still rounded to $10^{-4}$ in the head estimate with no reason given. The reason ("kerroin 7 > 3") appears only in the next step. — Add the reason here as well.
 
 ## Checked
-- The only change is solutions.md:182 in L2-07. The old text said "half of the smallest scale division, here about 0,25 mm". With the ruler's 1 mm division that half would be 0,5 mm, so the sentence contradicted itself. The new text takes half of the 0,5 mm reading resolution and gets 0,25 mm. That matches the task text in exercises.json ("puolen millimetrin tarkkuudella"), the Annettu line (solutions.md:172) and the comment in answers.py.
-- Guardrail on reading a scale: the sentence keeps the guardrail's frame ("yksinkertaisessa tilanteessa", "esimerkiksi"). The next paragraph still says that other error sources make the total uncertainty larger. Half the 0,5 mm reading step is a fair level-C version of the "half the smallest division" rule.
-- I recomputed: 0,5 mm / 2 = 0,25 mm; 0,25 mm / 300 = 8,3·10⁻⁴ mm ≈ 0,001 mm per sheet (right). The least-squares line through the origin gives 0,1019 mm per sheet, so h(300) ≈ 30,56 mm ≈ 30,6 mm, and 30,6 mm / 300 = 0,102 mm. This agrees with answers.py and with the solution. The answer and the tolerance did not change.
-- The hash was c060a083accc6da4 at the start and at the end.
+- Round-1 blocking finding is fixed: the "melkein ytimen kokoisen" claim is gone. The $10^{8}$ feedback now names the error (atom taken as $10^{-12}\,\text{m} = 1\,\text{pm}$ instead of $100\,\text{pm}$), and its result is right: $7\cdot10^{-5}/10^{-12} = 7\cdot10^{7} \approx 10^{8}$.
+- Recomputed: $N = 7\cdot10^{-5}/10^{-10} = 7\cdot10^{5}$. The mantissa 7 gives $10^{6}$ (R1: 7 lies outside 2,5…3,5). The extremes $4{,}5\cdot10^{5}$ and $1{,}1\cdot10^{6}$ both give $10^{6}$ (R2). answers.py runs and its assert holds.
+- $10^{4}$ feedback: an atom of $7\cdot10^{-9}\,\text{m}$ is 70 times the given one, and the counted step difference is wrong (4 counted instead of 6). Both statements are right.
+- $10^{5}$ feedback: the mantissa was read as the order of magnitude. The factors are right ($10^{6}/7\cdot10^{5} = 1{,}4$ and $7\cdot10^{5}/10^{5} = 7$), and the feedback follows the glossary's limit of 3.
+- Each wrong option comes from an error that can be named. Exactly one option is correct.
+- The assumption ranges hold up (hair $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, H atom $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$).
+- The solution states the model $d_\text{hius} = N d_\text{atomi}$ and solves it in symbols first. The reasonableness check is a real one.
+- The 360 px layout passed in the deterministic checks.

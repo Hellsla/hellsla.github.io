@@ -138,6 +138,37 @@
       "hints": [
         "The values are in the MAFY table *Aurinkokunta* (the Solar System)."
       ]
+    },
+    {
+      "id": "fy1-1-L1-11",
+      "level": 1,
+      "text": "The diameter of a hydrogen atom is about $1\\cdot10^{-10}\\,\\text{m}$ and the thickness of a hair about $7\\cdot10^{-5}\\,\\text{m}$. Hydrogen atoms are placed side by side in a row as long as the thickness of a hair. First estimate in your head the order of magnitude of the number of atoms that fit in the row.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{6}\\,\\text{pcs}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{4}\\,\\text{pcs}$",
+          "feedback": "This would need an atom diameter of about $7\\cdot10^{-9}\\,\\text{m}$, about $70$ times larger than a hydrogen atom. The error: the difference of the powers of ten was counted as four steps, but from $10^{-4}$ to $10^{-10}$ is six steps ($10^{-4}:10^{-10}=10^{6}$)."
+        },
+        {
+          "text": "$10^{5}\\,\\text{pcs}$",
+          "feedback": "The error: the result $7\\cdot10^{5}$ was read directly as the order of magnitude $10^{5}$. The factor $7$ is above $3$, so the result is closer to $10^{6}$ (factor $1.4$) than to $10^{5}$ (factor $7$), and the order of magnitude is $10^{6}$."
+        },
+        {
+          "text": "$10^{6}\\,\\text{pcs}$",
+          "feedback": "Correct: the number that fits is $N = d_\\text{hair}/d_\\text{atom}$, which is $7\\cdot10^{-5}\\,\\text{m} : 10^{-10}\\,\\text{m}$, so $N = 7\\cdot10^{5}$ atoms. The factor $7$ is above $3$, so the order of magnitude is $10^{6}$, about a million.",
+          "correct": true
+        },
+        {
+          "text": "$10^{8}\\,\\text{pcs}$",
+          "feedback": "The error: the atom's diameter was taken as $10^{-12}\\,\\text{m}$ ($1\\,\\text{pm}$), but $10^{-10}\\,\\text{m}$ is $100\\,\\text{pm}$. Then $N = 7\\cdot10^{7} \\approx 10^{8}$, but with the given diameter $10^{-10}\\,\\text{m}$ the result is $7\\cdot10^{5}$."
+        }
+      ]
     }
   ],
   "level2": [

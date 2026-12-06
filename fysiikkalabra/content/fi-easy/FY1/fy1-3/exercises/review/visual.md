@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 727ccaa1d6c516da
+CONTENT-HASH: deb663a66b8d6c5b
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] exercise cards (shared component) — the expand icon at the top right can still touch the last word of a long first line (carried); give the task text a right margin for the icon in the shared card CSS.
+- [Minor] exercises.json fy1-3-L1-10 — litre as \textsf{l} renders like the digit 1 ("150 l" reads as "1501") — write $\text{L}$ or the word litraa if the project convention allows.
+- [Minor] solutions.md fy1-3-L1-10 Mallivastaus — repeats the formula of Kaava; fine but could carry the estimate.
 
 ## Checked
-- delta round 4: exercises.json (3-18 tolerance, not visible on the page) and solutions.md (3-18 Vastaus).
-- fy1-3-open-exercises-L3-1280-1.png and -2.png (fi-easy review/shots, current for this hash): 3-18 Vastaus box now "-2 %", the new Vastaus sentence ("yksi merkitsevä numero ... Kaksi numeroa, -1,7 %, kelpaa myös"), Järkevyys block, and the start of 3-19 for layout. Units upright with thin space, decimal comma, "-" as a proper minus, no clipping or overflow.
-- The shown Sijoitus chain keeps -1,714 % and the answer -2 % reads consistently with the justification.
+- fy1-3-open-exercises-1280-9 and -10 (task 3-10 with feedback, full solution). Numbers and units LaTeX, no clipping, short options. Captures made by me; the rest of the set unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

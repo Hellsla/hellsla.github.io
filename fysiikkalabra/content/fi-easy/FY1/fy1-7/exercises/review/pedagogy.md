@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2b99c3fdd1c532c5
+CONTENT-HASH: f2076c060623a752
 
 ## Blocking
 (none)
 
 ## Polish
-(none new; the three Polish items of the previous report stand as they were)
+- exercises.json:143 (fy1-7-L1-10, correct option) — "Ilman tiheys on noin $1\,\text{kg/m}^3$" while the task gives $1{,}29$; write "$1{,}29\,\text{kg/m}^3 \approx 1\,\text{kg/m}^3$" or compute 180 · 1,29 ≈ 230 kg.
 
 ## Checked
-- Delta: solutions.md, L2-09 solution, one sentence reworded: "Saturnuksen tiheys alle puolet Neptunuksen tiheydestä". It is correct (Saturn about 687, Neptune about 1638 kg/m³, ratio about 0,42), and "noin puolet" was less accurate.
-- The new wording keeps the counterexample clear. Its sentences are short, and the case endings (Neptunuksen tiheydestä) are right.
-- The change touches no numbers, task text, figures or levels, so nothing else in the set is affected.
+- Round 3 fix verified: the density sentence now precedes the instructions, and the question ("Arvioi ensin päässä ... suuruusluokka.") is last.
+- 10^1 feedback now names a real, nameable slip (height 0,3 m instead of 3 m); the arithmetic is right (V = 18 m³, m = 23 kg = 2,3·10^1 kg).
+- 10^3 (height 30 m) and 10^5 (water density) each stay a nameable error with its consequence computed; the correct option's mantissa is 2,3 (R1) and the range 180...270 kg stays 10^2 (R2).
+- solutions.md:409 now says the density is "annettu", consistent with the task. The assumption range h 2,5...3,5 m is defensible and justified through the door height.
+- Task is level 1 and not trivial: the student still has to estimate the height and choose the order of magnitude. Options are short and fit 360 px.
+- Hash unchanged at the start and the end of the review.

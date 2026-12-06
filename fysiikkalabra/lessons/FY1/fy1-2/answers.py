@@ -2,7 +2,12 @@
 Unit conversions with prefixes, powers of ten, AU and light-time; t = s/c is the given formula of the lesson (uniform motion of light).
 Constants as the lesson gives them: 1 AU = 1,496e8 km, c = 2,998e5 km/s, 1 a = 3,156e7 s, Moon diameter 3474 km.
 Prints {exercise id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
-import json
+import json, math
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 
 AU, C, YEAR, MOON = 1.496e8, 2.998e5, 3.156e7, 3474     # km per AU, km/s, s per year, km
 a = {}
@@ -54,4 +59,7 @@ tark2 = 0.387 * AU / C / 60                             # Mercury 0,387 AU: 5,79
 a["fy1-2-L1-10"] = round(384400e3 / 2.998e8, 2)            # MAFY table (Aurinkokunta): Moon mean distance 384 400 km = 3,844·10⁸ m; t = s / c = 1,282 s, given to three significant figures: 1,28 s
 # FY1-A4 (work queue 19): BIPM kilogram, 1 mg of 1 kg
 a["fy1-2-L2-08"] = 1e-6 / 1 * 100                 # dm/m = 1e-6 = 1e-4 % (BIPM drift 25 µg: 2,5e-6 %)
+# fy1-2-L2-09 (order-of-magnitude task, no printed key): s = c / f for one clock cycle; reference and defensible extremes (R1, R2)
+ref = 2.998e8 / 3.2e9;  lo = 2.998e8 / 4.0e9;  hi = 2.998e8 / 2.5e9   # 0,0937 m; 0,075...0,120 m (f = 2,5...4,0 GHz as "typical processor")
+assert decade(lo) == decade(ref) == decade(hi) == -1 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

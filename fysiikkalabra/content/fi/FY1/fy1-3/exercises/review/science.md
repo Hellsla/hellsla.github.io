@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a36991c6e4d21630
+CONTENT-HASH: dccbd87dc1a4a46f
+SCOPE: delta added-exercise from a36991c6e4d21630 base a8afc1694213
 
 ## Blocking
 
 ## Polish
-- content/fi/FY1/fy1-3/exercises/exercises.json:333 — The relative tolerance 0.3 accepts −1,20 % … −2,23 %. Accepting "−2 %" needs only |−2 − (−1,714)| / 1,714 = 0,167, so 0.17 was enough. No common mistake falls in the wider band: a sign error gives +1,7 % and dividing by a delay gives about 33 %. The reading as denominator gives −1,744 %, which is accepted either way. So 0.3 is harmless, only looser than needed. Fix if you like: set it to 0.17 or 0.2.
+- content/fi/FY1/fy1-3/exercises/solutions.md (fy1-3-L1-10, Oletukset) — The "Tarkistus" sentence with the MAFY density $998{,}2\,\text{kg/m}^3$ brings density back into the solution, although the task now gives $1\,\text{kg}$ per litre. answers.py also still computes with $\rho$ instead of $1\,\text{kg/l}$. Both are harmless, since they give the same order of magnitude. Dropping the sentence would keep the solution inside this chapter.
+- exercises.json:209 (L1-10) — "Yksi litra vettä painaa noin $1\,\text{kg}$" uses everyday wording for mass. "on massaltaan noin $1\,\text{kg}$" would match the question, which asks for "massa".
 
 ## Checked
-- I recomputed from the task text. The start is 0,18 s late and the stop 0,12 s late, so Δt_sys = τ₂ − τ₁ = 0,12 s − 0,18 s = −0,06 s and t_oikea = 3,44 s + 0,06 s = 3,50 s. Then ε = −1,714 %. This matches answers.py:38–39 and the answer −1.714. The alternative denominator gives −1,744 %.
-- Tolerance (relative, virhe.js `rel·|target|`) with 0.3: −2, −1,7 and −1,744 are all accepted. The sign is kept: +1,7 is outside.
-- The new rounding reason in solutions.md (Vastaus) is right. The delays have two decimals, so their difference 0,06 s is known only to about ±0,005 s, which is one significant figure (about 8 %). That limits ε to one figure, −2 %. "Kaksi numeroa, −1,7 %, kelpaa myös" is consistent with the tolerance.
-- The Järkevyys check still holds: 0,06 / 3,5 ≈ 0,017, and the sign is negative because the start delay is larger.
-- Nothing else changed. The physics I passed earlier (L2-08, L3-03, L3-06) is untouched.
-- The hash was a36991c6e4d21630 at the start and at the end.
+- Round-1 blocking finding is fixed. The task gives the relation "1 litra ≈ 1 kg", and the solution works from $m = V\cdot1\,\text{kg/l}$ with no density. The task is now inside this chapter's scope.
+- The $10^{0}$ and $10^{1}$ feedbacks now name the error: one litre, or one bucket, taken as the whole tub. Each computes the consequence (150 kg).
+- Recomputed: $V = 150\,\textsf{l}$ gives $m = 150\,\text{kg} = 1{,}5\cdot10^{2}\,\text{kg}$, so $10^{2}$; R1 holds (mantissa 1,5). The extremes 100 l and 250 l give 100 kg and 250 kg, both $10^{2}$, and 300 l would also give $10^{2}$ (R2). answers.py runs and its assert holds.
+- The $10^{4}$ distractor: $10\,\text{m}^3 = 10\,000\,\textsf{l}$ gives $10^{4}\,\text{kg}$, and $150\,\textsf{l} = 0{,}150\,\text{m}^3$. Both are right. The assumed range of 100…250 l for a full tub is defensible.
+- Exactly one option is correct. Units and conversions are right.
+- The 360 px layout passed in the deterministic checks.

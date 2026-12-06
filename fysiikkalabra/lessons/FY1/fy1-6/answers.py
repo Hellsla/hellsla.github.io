@@ -39,4 +39,10 @@ a["fy1-6-L3-04"] = (g * 0.40 - 1.49) / (g * 0.40) * 100   # filter paper at 0,40
 g5 = (24.5 - 4.9) / (2.65 - 0.65)                    # slope of the readings: 9,8 m/s² (the ratios v/t = 7,5; 8,9; 9,2 are too small because the clock started early)
 a["fy1-6-L3-05"] = 0.65 - 4.9 / g5                   # clock offset t0 = t − v/g = 0,65 s − 0,50 s = 0,15 s
 a["fy1-6-L1-09"] = 1.622 * 3.0                  # MAFY: Moon surface g = 1,622 m/s²; v = g t = 1,622 m/s² · 3,0 s = 4,866 m/s
+# fy1-6-L1-10 (suuruusluokkatehtävä): viitearvio ja puolustettavat ääripäät (R1, R2)
+import math
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+ref = 9.81 * 2.0;  lo = 9.81 * 1.95;  hi = 10 * 2.05   # v = g t: 19,62 m/s; range 19,1...20,5 m/s
+assert decade(lo) == decade(ref) == decade(hi) == 1 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

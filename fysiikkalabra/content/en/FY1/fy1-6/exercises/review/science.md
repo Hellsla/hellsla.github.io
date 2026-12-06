@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 25cfa08f80d55b04
+CONTENT-HASH: c192882451053381
 
 ## Blocking
 
 ## Polish
-- content/en/FY1/fy1-6/exercises/solutions.md:109 (fy1-6-L3-02): still open from earlier reports. The Formula block stops at t2 = v2/g. Add the row t2 = v2 t1/v1 so that the simplification reaches the end before substitution. The answer 30.0/(14.8/4.0) = 8.11 s is unchanged and correct.
+- exercises.json:211 (fy1-6-L1-10, option $10^{-1}$) — "This would need a speed of $v = t/g$" mixes a consequence with a formula. $t/g$ has unit s³/m, not m/s. — "The error: $t$ divided by $g$, $2.0 : 9.81 \approx 0.2$; besides, the unit would not be m/s."
 
 ## Checked
-- Hash recomputed with --exercises --lang en at start and end: 25cfa08f80d55b04, unchanged.
-- exercises.json hammer/feather distractor feedback: "air slows an object with a large surface and a small mass the most" is correct and agrees with the lesson's revised wording (same claim in theory, misconception and summary). The distractor stays wrong, and its feedback says why.
-- solutions.md L2-08: the force-based reasoning ("pull and difficulty of setting in motion cancel"), which belongs to FY2/FY4, is removed. My previous polish item is resolved, and the solution and the option feedback now agree: g is the same for all objects without air resistance, as an experimental result.
-- L2-08 model answer: v = 9.81 m/s² · 2.0 s = 19.62 m/s → 19.6 m/s, still agrees with the given speed of the heavier ball.
-- The diff has no numbers, units, answers, tolerances or answers.py lines, so no recomputation was needed beyond the touched model answer.
+- Recomputed all 19 numeric answers in one script against answers.py and exercises.json. All agree: L2-05 9.74 (fit), L2-06 0.201 s, L2-07 9.82, L3-04 62.0 %, L3-05 0.15 s and the rest. The tolerances fit.
+- L1-10: $v = gt = 19.62\,\text{m/s}$, mantissa 1.96, so $10^{1}$. This is the one correct option. R1 holds. R2: 19.1…20.5 m/s is $10^{1}$ at both ends. answers.py asserts this and runs.
+- L1-10 distractors: $t/g = 0.20$ gives $10^{-1}$; $g$ dropped gives 2.0, so $10^{0}$; 1962 cm/s read as m/s gives $10^{3}$ = 3600 km/h > 343 m/s. Each names its error and its number is right.
+- The round 1 polish is fixed: the solution no longer gives a fall height ($s = \tfrac12 gt^2$ is outside FY1).
+- The model's conditions are stated in the tasks: from rest, air resistance ignored, or a vacuum or the Moon.
+- L3-04: the filter paper deviates 5 % at 0.10 s, and the levelling off is described without forces, which is a fair simplification for FY1.
+- L2-07: the mid-blocking speed equals the mean speed under uniform acceleration. The clock offset cancels in Δt. The check (0.204 s, 0.459 s) is right.
+- $g = 9.81\,\text{m/s}^2$, Moon 1.62 (1.622 MAFY), Mars 3.71.
+- The options fit 360 px.
+- Hash with --exercises --lang en at the start and the end: c192882451053381.

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d972efe1d484b07f
+CONTENT-HASH: a8642f37b24ee20c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy1-1-L2-07 — "puoleksi lukematarkkuudesta $0{,}5\,\text{mm}$" — "lukematarkkuus" is an uncommon compound — "puoleksi lukutarkkuudesta $0{,}5\,\text{mm}$" reads more naturally.
+- [Minor] solutions.md fy1-1-L1-11 Mallivastaus — repeats the last sentence of Periaate — drop it or give the mental estimate there.
+- [Minor] exercises.json fy1-1-L1-11 option $10^{8}$ — for science: check wording of the atom-size comparison in the feedback.
 
 ## Checked
-- delta: fy1-1-L2-07 solution (only changed text), captures fy1-1-open-exercises-L2-1280-6 and -7 (in the lesson's review/shots): task text, table, opened solution, Kaava/Sijoitus/Vastaus blocks and the changed paragraph. Number and unit LaTeX with thin space, no clipping, layout intact. The wording matches the task's "puolen millimetrin tarkkuudella". No figures in the delta.
+- fy1-1-open-exercises-1280-9 and -10 (task 1-11: choices, feedback open, full solution). Numbers and units in LaTeX with thin space, fraction rows and chain readable, no clipping; options are short ($10^{n}\,\text{kpl}$) and fit 360 px. Captures made by me (the packet's were not on disk); not every other capture of the full set opened, the rest of the set is unchanged since round 1.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
