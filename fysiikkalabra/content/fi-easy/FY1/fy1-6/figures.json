@@ -9,5 +9,13 @@
  "Kaavakuva: telineessä on kaksi valoporttia pystysuunnassa toistensa alapuolella. Kummassakin portissa valo kulkee lähettimestä vastaanottimeen. Ylhäällä pidikkeessä on 5,0 cm pitkä kappale, joka pudotetaan levosta porttien läpi. Portit on kytketty kelloon, joka mittaa valon katkeamisajan kummassakin portissa.": "Kaavakuva: telineessä on kaksi valoporttia. Toinen portti on toisen alapuolella. Portissa valo kulkee puolelta toiselle. Ylhäällä on 5,0 cm pitkä kappale. Se pudotetaan levosta porttien läpi. Portit on kytketty kelloon. Kello mittaa, kuinka kauan valo on katki kummassakin portissa.",
  "portti 1": "portti 1",
  "portti 2": "portti 2",
- "kello": "kello"
+ "kello": "kello",
+ "Vaihtoehto: (t, v)-kuvaaja on suora, joka alkaa origosta ja nousee tasaisesti oikealle.": "Vaihtoehto: (t, v)-kuvaaja on suora. Se alkaa origosta ja nousee tasaisesti oikealle.",
+ "Vaihtoehto: (t, v)-kuvaaja on vaakasuora suora kohdassa v = 20 m/s.": "Vaihtoehto: (t, v)-kuvaaja on vaakasuora suora kohdassa v = 20 m/s.",
+ "Vaihtoehto: (t, v)-kuvaaja on käyrä, joka alkaa origosta ja jyrkkenee oikealle mentäessä.": "Vaihtoehto: (t, v)-kuvaaja on käyrä. Se alkaa origosta ja jyrkkenee oikealle mentäessä.",
+ "Vaihtoehto: (t, v)-kuvaaja on suora, joka alkaa pystyakselin kohdasta v = 40 m/s ja laskee oikealle.": "Vaihtoehto: (t, v)-kuvaaja on suora. Se alkaa pystyakselin kohdasta v = 40 m/s ja laskee oikealle.",
+ "Vaihtoehto: Kuun pinnalla höyhen on jo maassa, mutta vasara on vielä ilmassa; katkoviiva näyttää korkeuden, jolta molemmat päästettiin.": "Vaihtoehto: Kuussa höyhen on jo maassa, mutta vasara on vielä ilmassa. Katkoviiva näyttää korkeuden, jolta molemmat päästettiin.",
+ "Vaihtoehto: Kuun pinnalla vasara on jo maassa, mutta höyhen on vielä ilmassa; katkoviiva näyttää korkeuden, jolta molemmat päästettiin.": "Vaihtoehto: Kuussa vasara on jo maassa, mutta höyhen on vielä ilmassa. Katkoviiva näyttää korkeuden, jolta molemmat päästettiin.",
+ "Vaihtoehto: Kuun pinnalla vasara ja höyhen ovat molemmat maassa yhtä aikaa; katkoviiva näyttää korkeuden, jolta molemmat päästettiin.": "Vaihtoehto: Kuussa vasara ja höyhen ovat molemmat maassa yhtä aikaa. Katkoviiva näyttää korkeuden, jolta molemmat päästettiin.",
+ "Vaihtoehto: Kuun pinnalla vasara ja höyhen pysyvät katkoviivan korkeudella eivätkä putoa.": "Vaihtoehto: Kuussa vasara ja höyhen pysyvät katkoviivan korkeudella eivätkä putoa."
 }

@@ -185,7 +185,67 @@ def spring_masses():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "candle": candle, "spring-masses": spring_masses, "scatter": scatter, "slope": slope, "kettle": kettle, "scatter-points": scatter_points}
+
+# Kuvavaihtoehdot (work queue 61.1): options of Ennuste 1 ("mikä viiva kuvaa kärryä") and of task fy1-4-L1-06 (how a line
+# is fitted to scattered points). Same axes and the same points in every option of a task; only the line differs.
+def _line_option(fid, label, pts, lines, xr=(0, 7), yr=(0, 3.5), yticks=(1, 2, 3)):
+    f = Fig(fid, 350, label)
+    ax = Axes(f, (96, 300), (470, 60), x=xr, y=yr, xticks=[1, 2, 3, 4, 5, 6], yticks=list(yticks),
+              xlabel=r"t\ (\text{s})", ylabel=r"s\ (\text{m})")
+    for ln in lines: ax.line(ln, INK, 3)
+    for t, s in pts: ax.point(t, s, COLD)
+    return f.svg()
+
+
+def opt_poly():
+    return _line_option("fy14-opt-poly", "Vaihtoehto: kuusi mittauspistettä (t = 1…6 s) ja murtoviiva, joka yhdistää peräkkäiset pisteet ja kulkee "
+                        "jokaisen pisteen kautta.", CART, [CART])
+
+
+def opt_fit():
+    return _line_option("fy14-opt-fit", "Vaihtoehto: kuusi mittauspistettä (t = 1…6 s) ja origon kautta kulkeva suora, jonka molemmin puolin on "
+                        "pisteitä. Suora ei kulje yhdenkään pisteen kautta.", CART, [[(0, 0), (7, 3.5)]])
+
+
+def opt_first():
+    return _line_option("fy14-opt-first", "Vaihtoehto: kuusi mittauspistettä (t = 1…6 s) ja suora, joka kulkee origon ja ensimmäisen mittauspisteen "
+                        "kautta; muut pisteet jäävät suoran alapuolelle.", CART, [[(0, 0), (5.83, 3.5)]])
+
+
+# fy1-4-L1-06: six scattered points (the first three on one line), four ways to draw a line
+FITPTS = [(1, 0.6), (2, 1.0), (3, 1.4), (4, 2.2), (5, 2.5), (6, 3.4)]
+
+
+def _lsq(pts):
+    m = len(pts); sx = sum(a for a, _ in pts); sy = sum(b for _, b in pts)
+    k = (m * sum(a * b for a, b in pts) - sx * sy) / (m * sum(a * a for a, _ in pts) - sx * sx)
+    return k, (sy - k * sx) / m
+
+
+def pick_centre():
+    k, b = _lsq(FITPTS)
+    return _line_option("fy14-pick-centre", "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja suora, joka kulkee pisteiden joukon keskeltä; "
+                        "pisteitä on suoran molemmin puolin.", FITPTS, [[(0.5, k * 0.5 + b), (6.5, k * 6.5 + b)]], yr=(0, 4), yticks=(1, 2, 3, 4))
+
+
+def pick_most():
+    return _line_option("fy14-pick-most", "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja suora, joka kulkee kolmen ensimmäisen pisteen kautta; "
+                        "kolme muuta pistettä jää suoran yläpuolelle.", FITPTS, [[(0.5, 0.4), (6.5, 2.8)]], yr=(0, 4), yticks=(1, 2, 3, 4))
+
+
+def pick_ends():
+    return _line_option("fy14-pick-ends", "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja suora, joka kulkee ensimmäisen ja viimeisen pisteen "
+                        "kautta.", FITPTS, [[(0.5, 0.6 + 0.56 * (0.5 - 1)), (6.5, 0.6 + 0.56 * 5.5)]], yr=(0, 4), yticks=(1, 2, 3, 4))
+
+
+def pick_polyline():
+    return _line_option("fy14-pick-polyline", "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja murtoviiva, joka yhdistää peräkkäiset pisteet.",
+                        FITPTS, [FITPTS], yr=(0, 4), yticks=(1, 2, 3, 4))
+
+
+FIGURES = {"hero": hero, "candle": candle, "spring-masses": spring_masses, "scatter": scatter, "slope": slope, "kettle": kettle, "scatter-points": scatter_points,
+           "opt-poly": opt_poly, "opt-fit": opt_fit, "opt-first": opt_first,
+           "pick-centre": pick_centre, "pick-most": pick_most, "pick-ends": pick_ends, "pick-polyline": pick_polyline}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "candle": "safe: the situation only, a burning candle; no numbers",
@@ -194,4 +254,11 @@ REUSE = {
     "scatter-points": "safe: the six points only, axes to 9 s for an extrapolation",
     "slope": "reveals: the slope 0,5 and the intercept 1",
     "kettle": "reveals: the fitted line, the two points read off and 40 °C at 2,5 min",
+    "opt-poly": "safe: one option of Ennuste 1 (a broken line through every point), no verdict",
+    "opt-fit": "safe: one option of Ennuste 1 (a line through the origin among the points), no verdict",
+    "opt-first": "safe: one option of Ennuste 1 (the line through the origin and the first point), no verdict",
+    "pick-centre": "safe: one option of task fy1-4-L1-06 (a line through the middle of the points), no verdict",
+    "pick-most": "safe: one option of task fy1-4-L1-06 (a line through three points), no verdict",
+    "pick-ends": "safe: one option of task fy1-4-L1-06 (a line through the first and last point), no verdict",
+    "pick-polyline": "safe: one option of task fy1-4-L1-06 (a broken line through all points), no verdict",
 }

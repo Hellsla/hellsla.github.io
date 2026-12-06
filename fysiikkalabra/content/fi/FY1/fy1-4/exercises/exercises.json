@@ -55,19 +55,23 @@
       "choices": [
         {
           "text": "Suora kulkee pisteiden joukon keskeltä ja pisteitä jää sen molemmille puolille.",
+          "figure": "fy1-4/pick-centre",
           "feedback": "Oikein: mittauspisteissä on satunnaista hajontaa, joten suora piirretään niin, että se on lähellä kaikkia pisteitä ja suunnilleen yhtä monta pistettä jää sen ylä- ja alapuolelle. Suoran ei tarvitse kulkea yhdenkään pisteen kautta.",
           "correct": true
         },
         {
           "text": "Suora piirretään mahdollisimman monen pisteen kautta ja loput pisteet jätetään huomiotta.",
+          "figure": "fy1-4/pick-most",
           "feedback": "Pisteen voi jättää huomiotta vain, jos siihen on perusteltu syy, esimerkiksi todettu karkea virhe. Pelkkä poikkeaminen suorasta ei riitä, ja jokainen mittaus kertoo jotakin suoran paikasta."
         },
         {
           "text": "Suora piirretään ensimmäisen ja viimeisen pisteen kautta, koska ne rajaavat mittausalueen.",
+          "figure": "fy1-4/pick-ends",
           "feedback": "Yksittäisessä pisteessä on yhtä lailla mittausepävarmuutta kuin muissakin. Jos suora sidotaan kahteen päätepisteeseen, niiden virhe siirtyy koko suoraan, vaikka muut pisteet kertovat suoran paikasta yhtä paljon."
         },
         {
           "text": "Pisteet yhdistetään murtoviivaksi, koska jokainen mittaus on yhtä tärkeä.",
+          "figure": "fy1-4/pick-polyline",
           "feedback": "Murtoviiva seuraa mittausvirheitä pisteestä toiseen eikä ole malli. Sovitettu suora kuvaa suureiden välistä riippuvuutta ja tasoittaa satunnaisen hajonnan, joten pisteitä ei yhdistetä."
         }
       ]

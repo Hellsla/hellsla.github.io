@@ -454,24 +454,29 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Concept",
       "prompt": "An object falls from rest in a vacuum. What does its $(t, v)$ graph look like?",
       "choices": [
         {
           "text": "A rising straight line starting from the origin, with slope $g$.",
+          "figure": "fy1-6/opt-rising",
           "feedback": "Correct. The speed increases by the same amount every second and is zero at the moment $t = 0$. The slope $\\dfrac{\\Delta v}{\\Delta t}$ of the line is the acceleration of free fall.",
           "correct": true
         },
         {
           "text": "A horizontal line, because the acceleration of free fall is constant.",
+          "figure": "fy1-6/opt-flat",
           "feedback": "What is constant is the acceleration, that is, the increase in speed per second, not the speed. A horizontal line would mean that the speed does not change, but the speed of a falling object increases."
         },
         {
           "text": "A curve starting from the origin that gets steeper with time.",
+          "figure": "fy1-6/opt-curve",
           "feedback": "The curve would get steeper if the increase in speed per second grew. It is constant, however, so the graph is a straight line."
         },
         {
           "text": "A descending straight line, because the object falls downwards.",
+          "figure": "fy1-6/opt-falling",
           "feedback": "The graph is not the path of the object. The magnitude of the speed increases, so the $(t, v)$ graph rises."
         }
       ]

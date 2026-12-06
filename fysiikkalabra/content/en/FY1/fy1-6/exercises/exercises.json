@@ -56,19 +56,23 @@
       "choices": [
         {
           "text": "The feather hits the ground first, because it is lighter.",
+          "figure": "fy1-6/opt-feather-first",
           "feedback": "Mass does not affect the acceleration of free fall. A light object would fall more slowly only in air, and the Moon has no air to slow it down."
         },
         {
           "text": "The hammer hits the ground first, because it is heavier.",
+          "figure": "fy1-6/opt-hammer-first",
           "feedback": "A heavier object does not fall faster. Everyday experience seems to show otherwise only because air slows an object with a large surface and a small mass the most, and the Moon has no air."
         },
         {
           "text": "The hammer and the feather hit the ground at the same time.",
+          "figure": "fy1-6/opt-together",
           "feedback": "Correct: when there is no air resistance, all objects have the same acceleration of free fall regardless of mass. The speed of both is $v = g\\,t$, so they fall equally fast.",
           "correct": true
         },
         {
           "text": "Neither falls, because the Moon has no air.",
+          "figure": "fy1-6/opt-stay",
           "feedback": "On the surface of the Moon the acceleration of free fall is $1.62\\,\\text{m/s}^2$ regardless of air, so the objects fall. The lack of air only removes air resistance."
         }
       ]
