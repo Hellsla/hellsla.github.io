@@ -1161,3 +1161,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 289, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "Suositusten mukaan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 290, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 291 | #1129 | Suuruusluokkapilotti FY1 (57.1): sivut ja kuvat | Opettaja 2026-12-06 tarkasteli FY1-pilotin sivujen kuvat (fy1-1, 2, 3, 5, 6, 7; fi, en, fi-easy; 1280 ja 360 px; fy1-7 kierroksen 4 korjausten jälkeen, B 290) ja hyväksyi ne: "Hyväksyn kuvat, yhdistä kun CI vihreä". Yhdistäminen kun PR:n CI on vihreä ja kaikki katselmoinnit PASS. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn kuvat, yhdistä kun CI vihreä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 291, docs/hyvaksynnat.md`.
