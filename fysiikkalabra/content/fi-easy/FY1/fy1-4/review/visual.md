@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 21cde8b6d09c395a
+CONTENT-HASH: 618d3e13ea6ac2b3
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] Ennusta 1 at 1280 px (open-ennusta-1280-1) — the three figure options sit in a two-column grid, so the third card has an empty slot beside it, and the figures start at different heights (the first card's text is shorter). A single column, or three equal columns, would look tidier. Shared component, so fix it there, not in this lesson.
+- [Minor] Ennusta 1 at 390 px (fig-2..4-390, 274 px wide) — the tick numbers and the "s (m)" and "t (s)" axis labels are about 8 px. They can be read but are small. The figures are teacher-approved, so this is only a note.
 
 ## Checked
-- Delta (inquiry.json only): opened fy1-4-stage-tutki-390-3. The extended Johtopäätös prompt ("Sopiiko suora kokeen 3 pisteisiin? Mistä sen huomasit?") wraps cleanly at 390 px, with no clipping, and the textarea and buttons sit below it as before.
-- The prompt is a plain, clear Finnish question. The model-answer text is not visible without a commitment; I judged it from the diff.
-- Figures and the rest of the page are unchanged.
+- Delta (the figure options were added to Ennuste 1): opened fy1-4-stage-ennusta-390-1, fy1-4-open-ennusta-1280-1, fy1-4-open-ennusta-1280-2 and fy1-4-fig-3-390.
+- At 390 px each option is a whole clickable row with its figure under the text. The cards are not clipped and there is no overflow. The text and Vastaa button below are intact.
+- The three figures agree with their option texts. The line through the origin and the first point lies above the other points. The polyline passes through every point. The best-fit line has points on both sides.
+- Axes, units and point markers follow the graph convention. The data points are distinct from the lines.
+- The rest of the page is unchanged, and the Ennuste 2 card layout survived.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
