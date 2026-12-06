@@ -89,3 +89,15 @@ other sessions. Not opened; the teacher has not asked for one.
 - Four unused copies named "A5 Finnish physics booklet cover" are left in the teacher's Canva; the connector cannot delete.
 - Only Finnish part 1 covers exist. No English cover, no other part.
 - The drawn covers were checked at 1120 × 1588 px: no text overlaps an illustration, every title fits on one line.
+
+## 7. FY1, FY2, FY4 and FY5 drawn (2026-12-06, worker)
+
+Teacher's request: "tee fy1,fy2,fy4,fy5 s.e. värit täsmäävät fy3, fy6, fy7, fy8". FY1 (graph with fitted line, stopwatch,
+ruler, ball), FY2 (wind turbine, solar panel, light bulb), FY4 (cart on a ramp, spring balance with a hanging mass, ball)
+and FY5 (pendulum, sine wave, tuning fork) are now SVG with the same four colours, stroke widths, 220 × 180 viewBox and
+placement as FY3, FY6, FY7 and FY8; subjects follow the Canva versions. No text, people or labels in the pictures. All
+eight covers now build from `ILLU` in `covers.js` (`node covers.js <folder>` also writes `fy1-fy8-kuvitukset.png`, copied
+here). The Canva preview is kept for comparison only. Physics for the teacher to check: the cart sits on an incline of
+about 28°; the pendulum is drawn displaced with the vertical equilibrium line dashed; the fitted line passes through the
+middle of scattered points. Not done: `print_book.py`, `.claude/settings.json` and the queue (item 16c is not in
+`tyojono.md`, so nothing was marked `Varattu`).
