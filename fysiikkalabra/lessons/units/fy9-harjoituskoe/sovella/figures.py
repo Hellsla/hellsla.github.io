@@ -138,7 +138,7 @@ def search_coil_graph():
     minimum to the zeros of the voltage, and of B's zeros to the voltage's peaks."""
     import math
     B0, e0, T = 19.0, 0.75, 20.0
-    f = Fig("fy9-harjoituskoe-s11-graph", 560, "Kaksi kuvaajaa samalla aika-akselilla nollasta neljäänkymmeneen millisekuntiin. Ylempi: "
+    f = Fig("fy9-harjoituskoe-s11-graph", 520, "Kaksi kuvaajaa samalla aika-akselilla nollasta neljäänkymmeneen millisekuntiin. Ylempi: "
             "magneettivuon tiheys B milliteslina on siniaalto, jonka huippuarvo on 19 mT ja jakso 20 ms. Alempi: hakukäämin jännite e "
             "voltteina on kosinimuotoinen aalto, jonka huippuarvo on 0,75 V ja joka on miinus 0,75 V hetkellä nolla. Jännite on nolla, kun B on "
             "suurimmillaan tai pienimmillään (5, 15, 25 ja 35 ms), ja sen itseisarvo on suurimmillaan, kun B on nolla (0, 10, 20, 30 ja 40 ms). "
@@ -146,10 +146,10 @@ def search_coil_graph():
     xt = [0, 5, 10, 15, 20, 25, 30, 35, 40]
     top = Axes(f, (90, 190), (490, 40), x=(0, 40), y=(-24, 24), xticks=xt, yticks=[-19, 0, 19], xlabel=r"t\ (\text{ms})",
                ylabel=r"B\ (\text{mT})", x_at=0, xfmt=lambda v: "" if v % 10 else str(int(v)),
-               yfmt=lambda v: ("{-}19" if v < 0 else "19") if v else "", origin_label=False)
+               yfmt=lambda v: ("{-}19" if v < 0 else "19") if v else "", origin_label=False, ticks_below=True)
     bot = Axes(f, (90, 480), (490, 330), x=(0, 40), y=(-0.95, 0.95), xticks=xt, yticks=[-0.75, 0, 0.75], xlabel=r"t\ (\text{ms})",
                ylabel=r"e\ (\text{V})", x_at=0, xfmt=lambda v: "" if v % 10 else str(int(v)),
-               yfmt=lambda v: ("{-}0{,}75" if v < 0 else "0{,}75") if v else "", origin_label=False)
+               yfmt=lambda v: ("{-}0{,}75" if v < 0 else "0{,}75") if v else "", origin_label=False, ticks_below=True)
     top.curve(lambda t: B0 * math.sin(2 * math.pi * t / T), 0, 40, COLD, 3, steps=160)
     bot.curve(lambda t: -e0 * math.cos(2 * math.pi * t / T), 0, 40, HEAT, 3, steps=160)
     for t in (5, 10, 15, 25, 30, 35):

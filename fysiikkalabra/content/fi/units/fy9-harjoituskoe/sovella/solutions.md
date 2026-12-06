@@ -421,7 +421,7 @@ $$
 **Kysytty:** vuon tiheyden $B(t)$ ja hakukäämin jännitteen $e(t)$ kuvaajat samalla aika-akselilla sekä kuvaajien välinen ero
 **Kuvaaja:** Jakso on $T = \dfrac{1}{f} = \dfrac{1}{50\,\text{Hz}} = 20\,\text{ms}$, joten $40\,\text{ms}$ sisältää kaksi jaksoa. Ylempi kuvaaja on siniaalto $B = 19\,\text{mT} \cdot \sin(2\pi f t)$. Alempaan kuvaajaan jännite lasketaan induktiolailla $e = -N \dfrac{\Delta \Phi}{\Delta t}$, joka tarkoittaa tässä $e = -N A\,\dfrac{\Delta B}{\Delta t}$. Jännite on siis $B(t)$-kuvaajan kulmakertoimen vastaluku kerrottuna vakiolla $NA$ eli $e = -0{,}75\,\text{V} \cdot \cos(2\pi f t)$. Pystyakselit ovat erilaiset, mutta aika-akseli on yhteinen. Katkoviivat näyttävät, että jännite on nolla kuvaajan $B$ huipuilla ja että sen itseisarvo on suurimmillaan, kun $B$ kulkee nollan kautta.
 
-<svg data-fig="fy9-harjoituskoe-s11-graph" viewBox="0 0 600 560" role="img" aria-label="Kaksi kuvaajaa samalla aika-akselilla nollasta neljäänkymmeneen millisekuntiin. Ylempi: magneettivuon tiheys B milliteslina on siniaalto, jonka huippuarvo on 19 mT ja jakso 20 ms. Alempi: hakukäämin jännite e voltteina on kosinimuotoinen aalto, jonka huippuarvo on 0,75 V ja joka on miinus 0,75 V hetkellä nolla. Jännite on nolla, kun B on suurimmillaan tai pienimmillään (5, 15, 25 ja 35 ms), ja sen itseisarvo on suurimmillaan, kun B on nolla (0, 10, 20, 30 ja 40 ms). Katkoviivat yhdistävät kuvaajat." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9-harjoituskoe-s11-graph" viewBox="0 0 600 520" role="img" aria-label="Kaksi kuvaajaa samalla aika-akselilla nollasta neljäänkymmeneen millisekuntiin. Ylempi: magneettivuon tiheys B milliteslina on siniaalto, jonka huippuarvo on 19 mT ja jakso 20 ms. Alempi: hakukäämin jännite e voltteina on kosinimuotoinen aalto, jonka huippuarvo on 0,75 V ja joka on miinus 0,75 V hetkellä nolla. Jännite on nolla, kun B on suurimmillaan tai pienimmillään (5, 15, 25 ja 35 ms), ja sen itseisarvo on suurimmillaan, kun B on nolla (0, 10, 20, 30 ja 40 ms). Katkoviivat yhdistävät kuvaajat." style="max-width:100%;font-size:24px">
   <line x1="140" y1="190" x2="140" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="190" y1="190" x2="190" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="240" y1="190" x2="240" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -439,16 +439,16 @@ $$
   <path d="M90,14 L96,27 L84,27 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="140" y1="115" x2="140" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="190" y1="115" x2="190" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="173.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <foreignObject x="173.5" y="199.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
   <line x1="240" y1="115" x2="240" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="290" y1="115" x2="290" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="273.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20$</div></foreignObject>
+  <foreignObject x="273.5" y="199.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20$</div></foreignObject>
   <line x1="340" y1="115" x2="340" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="390" y1="115" x2="390" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="373.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$30$</div></foreignObject>
+  <foreignObject x="373.5" y="199.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$30$</div></foreignObject>
   <line x1="440" y1="115" x2="440" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="490" y1="115" x2="490" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="473.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$40$</div></foreignObject>
+  <foreignObject x="473.5" y="199.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$40$</div></foreignObject>
   <line x1="83" y1="174.5" x2="90" y2="174.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="33" y="160" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">${-}19$</div></foreignObject>
   <line x1="83" y1="115" x2="90" y2="115" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
@@ -473,16 +473,16 @@ $$
   <path d="M90,304 L96,317 L84,317 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="140" y1="405" x2="140" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="190" y1="405" x2="190" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="173.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <foreignObject x="173.5" y="489.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
   <line x1="240" y1="405" x2="240" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="290" y1="405" x2="290" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="273.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20$</div></foreignObject>
+  <foreignObject x="273.5" y="489.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20$</div></foreignObject>
   <line x1="340" y1="405" x2="340" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="390" y1="405" x2="390" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="373.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$30$</div></foreignObject>
+  <foreignObject x="373.5" y="489.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$30$</div></foreignObject>
   <line x1="440" y1="405" x2="440" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="490" y1="405" x2="490" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="473.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$40$</div></foreignObject>
+  <foreignObject x="473.5" y="489.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$40$</div></foreignObject>
   <line x1="83" y1="464" x2="90" y2="464" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="8" y="449.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">${-}0{,}75$</div></foreignObject>
   <line x1="83" y1="405" x2="90" y2="405" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
