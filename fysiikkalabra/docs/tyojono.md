@@ -381,3 +381,6 @@ Kohdan 53 (53.1–53.8) jälkeen. Selaimeen ei tehdä analyysityökalua (B 249 (
 - 58.10 FY7: fy7-5 "liikuta itse" -tila. Edellyttää 58.9, 58.1.
 - 58.11 Mittausdatan viennin jatko (B 280): `export` kokeisiin, joissa määritetään kulmakerroin: fy8-1:n uusi koe (58.5:n mukana), fy5-8, fy6-3, fy7-10 (`measure` + `sin1`, `sin2`), fy8-6 (`measure` + `Uk`); vain `inquiry.json`, kurssi kerrallaan. Edellyttää viennin jaetun PR 1:n ja pilotin fy3-4 hyväksynnän.
 - Ratkaistu (B 280): fy1-4:n simulaatio ennallaan; fy8-1:een ei omaa kuvaajaa (vain taulukko f, U_s).
+
+## 62. Tarjousapuri osoitteeseen ruukkilab.fi/tarjoukset/ (opettaja 2026-12-06 tekijäsessiossa: "Ohjelmoi minulle ruukkilab.fi/tarjoukset sivulle apuri joka etsii parhaat tarjoukset")
+Varattu: ccr-f2190d98-q5a73e. Opettajan oma sivu, ei oppimateriaalia: ei valikoissa, ei sivukartassa, `noindex`. Opettajan valinnat samassa sessiossa: ajastettu haku (GitHub Actions kerran päivässä), toivelista ja aihepiirit (Lego ja rakennussarjat, lautapelit ja pulmat, sisustus), kaupat Verkkokauppa.com, pelikaupat ja lelukaupat, sivu vain opettajalle. **Jaettu muutos** (`scripts/deploy_site.py`, uusi työnkulku `.github/workflows/tarjoukset.yml`): yksin ja ensin. Lähteet `fysiikkalabra/tarjoukset/`; sivu ei kulje `build.py`:n eikä `site/`:n kautta, vaan työnkulku vie sen ja haetut hinnat suoraan julkaisurepoon.
