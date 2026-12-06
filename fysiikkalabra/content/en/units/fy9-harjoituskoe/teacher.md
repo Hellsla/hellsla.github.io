@@ -1,6 +1,6 @@
 ## Organising the exam
 
-The practice exam is full length: $6\,\text{h}$, $11$ problems, of which the student answers seven (Part I compulsory, $20$ p; four of the seven problems of Part II, $15$ p each; two of the three of Part III, $20$ p each; $120$ p in total). The structure was confirmed by the teacher on 4 November 2026. Before the course, check on the website of the Matriculation Examination Board whether the structure, the marking or the allowed programs have changed.
+The practice exam is full length: $6\,\text{h}$, $12$ problems, of which the student answers seven (Part I compulsory, $20$ p; four of the eight problems of Part II, $15$ p each; two of the three of Part III, $20$ p each; $120$ p in total). The structure was confirmed by the teacher on 4 November 2026. Before the course, check on the website of the Matriculation Examination Board whether the structure, the marking or the allowed programs have changed.
 
 ### On one six-hour day (recommended)
 - Book a hall or classroom for the whole day, for example from 9 to 15, and computers with calculator, spreadsheet, graphing and formula editor programs. If the school uses a practice environment for the exam, the problems can be copied there; otherwise the students answer in a word processor and attach the graphs as screenshots.

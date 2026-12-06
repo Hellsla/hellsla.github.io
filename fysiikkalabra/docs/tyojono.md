@@ -390,7 +390,7 @@ Tavoite: kiinteä valkoinen tai sivusta poikkeava kuvan tausta → sivun oma tau
 
 ## 60. FY9:n tunnistuskaaviot: kaksi saraketta ja yksi kehys (opettaja 2026-12-05, B 274 ja B 279; selvitys `docs/audits/2026-12-05-pystykaaviot-sarakkeet-selvitys.md`, esimerkki haarassa `claude/pystykaaviot-sarakkeet-esimerkki`)
 Koskee 14 kertausjakson `kartta`-kuvaa × fi, en, fi-easy (42 kuvaa). Päätökset: leveällä näytöllä (1024 px →) kaksi saraketta, sen alla yksi; yksi kehys (valkoinen kortti, 1 px `--line`), piirroslaatikko, erotinviiva, runkoviiva ja yläviiva pois; kysymyslaatikko `details.fold`-tyylillä; tulosteessa yksi sarake. Tekstit, kaavat, tilannekuvat ja `aria-label` eivät muutu.
-- **60.1 Varattu: claude/tunnistuskaavio-sarakkeet-pilotti** (jaettu, yksin, ensin): jaettu SVG-funktio (yksi- ja kaksisarakkeinen asettelu samoista riveistä), `site.css` (asettelun valinta, leveä kuva saa ylittää lukupalstan 64 rem:stä, tuloste yksi sarake), `CLAUDE.md` "One reading column" -poikkeus (B 279), `check_layout.py` ohittaa piilotetun asettelun, `figsize.py`, `svgids.py`, `figcat.py` ja testit; pilotti fy9-lampo (3 kieltä), ennen/jälkeen 1280, 1024, 768 ja 390 px. Opettajan kuvahyväksyntä (B-rivi) ennen yhdistämistä.
+- **60.1 TEHTY (#1131 yhdistetty 2026-12-06, B 282, B 286)** (jaettu, yksin, ensin): jaettu SVG-funktio (yksi- ja kaksisarakkeinen asettelu samoista riveistä), `site.css` (asettelun valinta, leveä kuva saa ylittää lukupalstan 64 rem:stä, tuloste yksi sarake), `CLAUDE.md` "One reading column" -poikkeus (B 279), `check_layout.py` ohittaa piilotetun asettelun, `figsize.py`, `svgids.py`, `figcat.py` ja testit; pilotti fy9-lampo (3 kieltä), ennen/jälkeen 1280, 1024, 768 ja 390 px. Opettajan kuvahyväksyntä (B-rivi) ennen yhdistämistä.
 - **60.2**: fy9-mittaaminen, -kokeellisuus, -liike, -voimat, -energia, -sailymislait, -ympyraliike uuteen funktioon (3 kieltä), kopiot pois; ennen/jälkeen-kuvat, opettajan kuvahyväksyntä. Vasta pilotin hyväksynnän jälkeen.
 - **60.3**: fy9-kaasut, -aallot, -sahkokentta, -tasavirta, -magnetismi-valo, -moderni samoin. 60.2 ja 60.3 peräkkäin (sama kurssi).
 
@@ -400,3 +400,19 @@ Koskee 14 kertausjakson `kartta`-kuvaa × fi, en, fi-easy (42 kuvaa). Päätöks
 ## 63. YO-vastaavuus: sivusto vastaamaan yo-kokeiden K2019–S2026 painotuksia (opettaja 2026-12-06 koordinaattorin chatissa; suunnitelma `docs/audits/2026-12-06-yo-vastaavuus-suunnitelma.md`)
 Numero 63, koska 62 on varattu avoimessa PR:ssä #1139 (Tarjousapuri). Kaikki tehtävät omia; YTL:n tehtäviä tai hyvän vastauksen piirteitä ei kopioida eikä kirjata.
 63.0 **Varattu: claude/yo-vastaavuus-suunnitelma** Suunnitelma (vain md, luonnos-PR): löydökset rakenteesta, sovitus jonoon, vaiheen 1 PR-jako, vaiheiden 2–3 karkea jako, kysymykset opettajalle. Toteutuskohdat 63.1– kirjataan opettajan vastausten jälkeen; mitään sisältöä ei kirjoiteta ennen sitä.
+63.2 **Varattu: claude/63-2-harjoituskoe-induktio** `fy9-harjoituskoe`: Osan II kahdeksas tehtävä (induktiolaki, Lenzin laki, selitys tai kuvaaja; 15 p), fi + en + fi-easy; `koetila` ei muutu (B 289, kysymykset 1 ja 10).
+
+## 65. Vihkojen kansikuvitus (16c; opettaja 2026-12-06, B 293; selvitys `docs/audits/2026-12-06-vihkojen-kansikuvitus.md`, luonnos-PR #1146 FY1–FY8 osan 1 kuvista)
+Jaettu muutos (`scripts/print_book.py`, `assets/shared/`): yksin, yhdistetään ensin. Jokaisen osan etukanteen oma SVG-kuvitus (29 osaa, sama kuva fi- ja en-kannessa), kaikki samaa piirrostyyliä (paletti `#1a4b2e`, `#d76a10`, `#dfe6d5`, `#7d9a86`, kansi `#f7f3ec`, viewBox `0 0 220 180`), sisältölohko 55 px ylemmäs, osat rakennetaan uudelleen. Hyväksyttyinä FY3-, FY6-, FY7- ja FY8-osan 1 kuvat; FY1, FY2, FY4 ja FY5 piirretty uudelleen (#1146, odottaa opettajan palautetta); muut 25 kuvaa opettajalle ennen yhdistämistä. Canva-lupa (`.claude/settings.json`) vain opettajan erillisellä sanalla.
+
+## 66. Bento 3 -uudistus (opettaja 2026-12-06, B 287; suunnitelma `docs/audits/2026-12-06-restyle-vaihe0.md`)
+Jaetut muutokset, yksi PR kerrallaan ja yksin, järjestys 1a → 1b → 2 → 3a → 3b → 4d (3c kohdan 53 jälkeen); jokaisen kuvat opettajan hyväksyttäväksi ennen yhdistämistä.
+Tehty: 66.1a (bento-etusivu, #1145; loki §66.1a; laattojen asettelu A ja läpinäkyvyys 0,60, B 296).
+- 66.1b Edistyminen (iso laatta Aloita / Olet tässä + Jatka, laatan palkki, "n/n lukua", ruksi; avaimet `site.home_here`, `home_start`, `home_chapters`, `home_done`). Edellyttää 1a.
+- 66.2 Moduulisivut laattatyyliin; luvun avauskuva tiedostona. 66.3a oppituntisivun numerot ja ruoste. 66.3b vaihepalkin ilme. 66.4d laskuesimerkin vaiheiden nimet.
+
+## 57. Suuruusluokkatehtävät, pilotti FY1 (opettaja 2026-12-05, B 248–259; suunnitelma `docs/audits/2026-12-05-suuruusluokkatehtavat-suunnitelma.md`)
+Nykyinen tyyppi 5 (`choices`, tasolla 2 `reasons`), ei uutta koodia, ei ydintehtäviä (B 254), ei näkyvää tunnistetta (B 259). R1/R2 vartioidaan `answers.py`:n `assert`eina. PR-jako suunnitelman osassa 8: ei jaettuja tiedostoja, kaikki PR:t ovat sisältöä.
+57.1 **Varattu: claude/suuruusluokka-fy1-pilotti-2** FY1-pilotti: kuusi tehtävää (fy1-1, 2, 3, 5, 6, 7), `exercises.json`, `solutions.md`, `answers.py`, `docs/exercise-types.md` tyypin 5 viite; fi, en, fi-easy; `/exercises`-katselmoinnit; luonnos-PR. Pysähtyy opettajan hyväksyntään (FY1-pilotin sivut kolmella kielellä 360 px; B-rivi mainiin).
+57.2 FY2 (kuusi tehtävää), vasta kun 57.1 on yhdistetty ja opettaja on hyväksynyt pilotin sivut.
+57.3–57.7 FY3, FY4, FY5, FY6, FY7–FY8: yksi PR per kurssi, eri kurssit rinnakkain.

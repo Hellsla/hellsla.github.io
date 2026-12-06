@@ -1161,3 +1161,45 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 289, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "Suositusten mukaan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 290, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 291 | #1129 | Suuruusluokkapilotti FY1 (57.1): sivut ja kuvat | Opettaja 2026-12-06 tarkasteli FY1-pilotin sivujen kuvat (fy1-1, 2, 3, 5, 6, 7; fi, en, fi-easy; 1280 ja 360 px; fy1-7 kierroksen 4 korjausten jälkeen, B 290) ja hyväksyi ne: "Hyväksyn kuvat, yhdistä kun CI vihreä". Yhdistäminen kun PR:n CI on vihreä ja kaikki katselmoinnit PASS. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn kuvat, yhdistä kun CI vihreä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 291, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 292 | #1144 | YO 63.2: FY9-harjoituskokeen induktiotehtävä "Hakukäämi ja alumiinirengas" | Opettaja 2026-12-06 näki tehtävän (osa II, 15 p: a) B₀ hakukäämin jännitteestä, b) kuvaaja B(t) ja jännite, c) renkaan teho, d) Lenz ja energian lähde), mallivastauksen kuvaajan `fy9-harjoituskoe-s11-graph` (1280 ja 360 px) ja rakenneteksti-muutokset ("12 tehtävää", "4 tehtävää kahdeksasta", fi, en, fi-easy) ja vastasi kolmeen kysymykseen (tehtävän sisältö, kuvaaja, rakenneteksti): "kaikki kyllä". Hyväksytty: tehtävä, kuva (teacher-figure) ja rakenneteksti sellaisinaan. Yhdistäminen kun CI on vihreä ja katselmoinnit PASS. |
+
+Opettajan vastaus sanatarkasti: "kaikki kyllä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 292, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 293 | #1146 | Vihkojen kansikuvitus: päätökset 1–5 | Opettaja vastasi kansikuvituksen viiteen kysymykseen omassa istunnossaan ("1 yes, 2 yes, 3 yes, 4 one per part, 5 yes") ja vahvisti vastaukset koordinaattorin istunnossa 2026-12-06 sanoin "vahvistan kansikuvituksen": (1) oikeisiin vihkoihin tulee kansikuvitus; (2) yksi piirretty SVG-tyyli kaikille, FY1, FY2, FY4 ja FY5 piirretään uudelleen SVG:nä; (3) sisältölohko nostetaan 55 px (noin 14,6 mm) ylemmäs jokaisessa kannessa (`FRONT_CSS`); (4) jokaiselle osalle oma kuva (29 osaa); (5) fysiikka hyväksytty niille neljälle kuvalle, jotka olivat piirrettyinä (FY3, FY6, FY7, FY8 osa 1, commit 49fc39ed); lisäksi sama kuva fi- ja en-kanteen (opettajan "yes" omassa istunnossa, vahvistettu samalla). Jokainen uusi kuva ja FY1/FY2/FY4/FY5-uudelleenpiirrot (#1146) näytetään opettajalle ennen yhdistämistä. Canva-lupaa (`.claude/settings.json`) tämä kirjaus EI kata. |
+
+Opettajan vastaus sanatarkasti (koordinaattorin istunnossa): "vahvistan kansikuvituksen".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 293, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 294 | #1147 | Esitykset-sivun ikonit ja kalvoesityksen koko näytön tila | Opettaja 2026-12-06 pyysi koordinaattorin istunnossa: "näihin voisi vasemmalle jonkun ikonin laittaa mistä tunnistaa esityksen" (esitykset-sivun kortit) ja "jos valitset 'laajenna' niin saisi näkyä vain esitys", ja päätti: "joo alapalkki pois, näkyviin vain kalvo kun iso näkymä". Nähtyään kuvat (ikonit 1280 ja 360 px; kalvo normaalina ja laajennettuna 1280 px ja 360 px vaaka) hän hyväksyi: "hyväksyn ikonit ja koko näytön tilan". Hyväksytty: kuusi inline-SVG-ikonia (puhekuplat, koulurakennus, liekki, peili ja kipinä, rattaat, hehkulamppu) ja koko näytön tila, jossa alapalkki ja otsikkorivi ovat pois (`kalvot.css`). Yhdistäminen kun CI on vihreä. |
+
+Opettajan vastaus sanatarkasti: "hyväksyn ikonit ja koko näytön tilan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 294, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 295 | #1145, #1146 | Restyle 1a: bento-etusivu; vihkojen kansikuvat FY1–FY8 | Opettaja 2026-12-06 katsoi koordinaattorin istunnossa kuvat (etusivu ennen ja jälkeen 1280 px, jälkeen 360 px; kansikuvat FY1–FY8, FY1, FY2, FY4 ja FY5 piirretty uudelleen SVG:nä FY3:n, FY6:n, FY7:n ja FY8:n paletilla) ja vastasi: "hyväksyn etusivun ja kannet". Hyväksytty: (1) etusivun ulkoasu vaiheelle 1a (`docs/audits/2026-12-06-restyle-1a/`; suomenkielinen 1280 ja 360 px; muut kielet ja leveydet samalla rakenteella, B 287:n päätösten mukaan); (2) kahdeksan kansikuvaa FY1–FY8 osa 1 (`docs/audits/2026-12-06-vihkojen-kansikuvitus/fy1-fy8-kuvitukset.png`), mikä täydentää B 293:ää. Yhdistäminen kun CI on vihreä ja katselmoinnit PASS; kansikuvitus on docs-PR, `print_book.py`-muutos ja 25 uutta kuvaa tulevat erikseen (B 293). |
+
+Opettajan vastaus sanatarkasti: "hyväksyn etusivun ja kannet".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 295, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 296 | #1145 | Restyle 1a: laattojen asettelu A ja läpinäkyvyys 0,60 | Opettaja 2026-12-06 pyysi koordinaattorin istunnossa kurssilaatoille ikonin: "Saisiko ikonit kurssin koodin eteen? Tai sitten koodin ja tekstin eteen vasemmalle?"; näki vaihtoehdot A (ikoni 32 px koodin edessä samalla rivillä, otsikko ja kysymys alla) ja B (ikoni vasemmassa sarakkeessa) ja vastasi: "tykkään tuosta A eniten". Hän pyysi lisäksi (englanniksi): "the cards could be transparent so that the 'blob' in the background is visible"; näki tasot 0,60 ja 0,75 ja vastasi: "suosituksen mukaan" (suositus 0,60). Hyväksytty: A-asettelu ja laattojen (myös ison laatan) taustan läpinäkyvyys 0,60, reunaviiva säilyy, kontrasti AA (kysymysteksti heikoimmassa kohdassa 7,8:1). #1123 ja #1142 koskevat rivejä, jotka #1145 korvaa. Yhdistäminen yksin kun CI on vihreä (jaettu muutos). |
+
+Opettajan vastaukset sanatarkasti: "tykkään tuosta A eniten"; "the cards could be transparent so that the "blob" in the background is visible"; "suosituksen mukaan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 296, docs/hyvaksynnat.md`.

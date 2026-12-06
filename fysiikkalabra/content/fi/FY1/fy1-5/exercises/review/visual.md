@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6add220260fdab98
+CONTENT-HASH: 0c10337e9c99bdd1
+SCOPE: delta added-exercise from 6add220260fdab98 base a8afc1694213
 
 ## Blocking
-(none)
+- none (round-2 Major fixed: the 5 m/s reason now says the answer is right by chance and the reasoning wrong: 18 km/h, about 10 h)
 
 ## Polish
-(none)
+- [Minor] fy1-5-L2-09 reasons — the correct reason is listed second and the longest; consider varying the position (answers.py may already shuffle).
+- [Minor] fy1-5-L2-09 option 10^4 feedback — "Tämä vaatisi vauhdin noin 50 km/h" is loose (10^4 s spans about 18 to 200 km/h at the 3-rule); say "esimerkiksi".
 
 ## Checked
-- Delta (exercises.json, L1-08 and L1-09: "m/s" and "km" set as $\text{m/s}$, $\text{km}$ in the task text): fy1-5-open-exercises-1280-5 and -6 opened. 5-8 and 5-9 show the unit upright in maths type, spacing and line breaks intact, the neighbouring text and the answer field unchanged. Captures 1280-2, -3 and -4 opened for the surrounding layout; nothing clipped.
+- fy1-5-open-exercises-L2-1280-8 and -9: task, options, reasons, feedback, solution and Järkevyys read; layout fine, no clipping; 360 px from the deterministic layout check.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

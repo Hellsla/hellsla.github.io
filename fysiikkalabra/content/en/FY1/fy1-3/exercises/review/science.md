@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 79c2e65a6cd6b546
+CONTENT-HASH: 0316364d9101fcb8
 
 ## Blocking
 
 ## Polish
-- lessons/FY1/fy1-3/answers.py:39 — The comment still ends "-> −1,7 %", but the solution now gives −2 % as the answer and −1.7 % as also accepted. The value it computes (−1.714) is right. — Change the comment's ending to "-> −2 % (−1,7 % hyväksytään)" so it matches solutions.md:117.
+- exercises.json:207 (fy1-3-L1-10, option $10^{4}$) — "the tub's volume is assumed to be 10 m³ (a small swimming pool)" is a guess, not a nameable reasoning error. — Use a conversion slip, for example "150 l read as 150 dm³ = 15 m³" (gives $1.5\cdot10^{4}$ kg).
+- solutions.md:877 — the range ends at 250 l. A brim-full large tub can hold up to about 300 l, and 300 kg has mantissa 3.0, so the R2 guard would fail. The 250 l cap is defensible for an ordinary tub. — Consider saying "an ordinary tub" in the task.
 
 ## Checked
-- Recomputed in one script from the task text: Δt_sys = 0.12 s − 0.18 s = −0.06 s, t_true = 3.44 s + 0.06 s = 3.50 s, ε = −1.714 %. This matches answers.py and exercises.json:331 (`answer` −1.714).
-- New rounding reason (solutions.md:117): the limiting datum is the difference −0.06 s, which has one significant figure, so −2 % is justified. Two figures (−1.7 %) are also accepted. This resolves my previous Polish item.
-- Tolerance 0.3 is relative (templates/virhe.js: max(0.02, tol)·|target|). It accepts [−2.23, −1.20]: −2 and −1.7 pass, and so does −1.744 (the near-miss −0.06/3.44, an acceptable minor slip).
-- Tolerance 0.3 rejects the wrong models: the wrong sign (+1.714), powers of ten (−17.14, −0.171), the start delay alone (−0.18/3.50 = −5.14 %) and the delays added together (−0.30/3.50 = −8.57 %).
-- The sign explanation and the reasonableness check (3.50 s → 3.44 s; 0.06 : 3.5 ≈ 0.017) are unchanged and consistent with −2 %.
-- Hash 79c2e65a6cd6b546 (--exercises --lang en) is the same at the start and the end.
+- Recomputed all 21 numeric answers in one script against answers.py and exercises.json. All agree, for example L2-01 4.83 %, L2-05 1.820 s, L3-01 −1.714 %, L3-04 2.41 s (2.48 s with the outlier) and L3-06 0.002464 %. The tolerances fit.
+- L1-10: $m = 150\,\textsf{l}\cdot1\,\text{kg/l} = 1.5\cdot10^{2}\,\text{kg}$, so $10^{2}$. This is the one correct option. R1 holds (1.5). R2 holds: 100…250 kg are all $10^{2}$. The answers.py assertion with ρ = 998.2 kg/m³ runs.
+- L1-10 options $10^{0}$ (one 1 l bottle) and $10^{1}$ (one 10 l bucket) name errors, and their numbers are right.
+- The round 1 polish ("two adults") is fixed: "a couple of adults".
+- L3-01: the start and stop delays are given the right signs: reading = true − τ₁ + τ₂.
+- L2-08: the difference of the means is 0.06 s, and each range (0.4 s and 0.3 s) is at least five times it. The no-difference-shown wording follows the guardrail.
+- L3-04 and L3-05 follow the guardrails on outliers and overlapping intervals.
+- The solutions are symbolic first. The reading-uncertainty wording follows the guardrails.
+- The options fit 360 px.
+- Hash with --exercises --lang en at the start and the end: 0316364d9101fcb8.

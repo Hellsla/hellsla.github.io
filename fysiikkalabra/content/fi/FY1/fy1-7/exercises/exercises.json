@@ -125,6 +125,37 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon kohdasta *Tiheyksiä*, kiinteiden aineiden tiheydet."
       ]
+    },
+    {
+      "id": "fy1-7-L1-10",
+      "level": 1,
+      "text": "Koulun tavallisen luokkahuoneen lattia-ala on noin $60\\,\\text{m}^2$. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$. Arvioi ensin päässä, minkä suuruusluokan massa huoneen ilmalla on.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{2}\\,\\text{kg}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{1}\\,\\text{kg}$",
+          "feedback": "Virhe: huoneen korkeudeksi on otettu $0{,}3\\,\\text{m}$ eikä $3\\,\\text{m}$ (kymmenen kertaa liian pieni), jolloin $V = 18\\,\\text{m}^3$ ja $m \\approx 2{,}3 \\cdot 10^{1}\\,\\text{kg}$. Luokkahuone ei ole jalkalistan korkuinen."
+        },
+        {
+          "text": "$10^{2}\\,\\text{kg}$",
+          "feedback": "Oikein: tilavuus on noin $60\\,\\text{m}^2 \\cdot 3\\,\\text{m} = 180\\,\\text{m}^3$ ja ilman tiheys noin $1\\,\\text{kg/m}^3$, joten massa on satoja kiloja.",
+          "correct": true
+        },
+        {
+          "text": "$10^{3}\\,\\text{kg}$",
+          "feedback": "Virhe: huoneen korkeudeksi on otettu $30\\,\\text{m}$ eikä $3\\,\\text{m}$ (kymmenen kertaa liian suuri), jolloin $V = 1800\\,\\text{m}^3$ ja $m \\approx 2{,}3 \\cdot 10^{3}\\,\\text{kg}$. Luokan kokoinen huone ei ole kymmenen kerrosta korkea."
+        },
+        {
+          "text": "$10^{5}\\,\\text{kg}$",
+          "feedback": "Tämä on massa, jos huoneen täyttäisi vesi (tiheys $1000\\,\\text{kg/m}^3$ ja tilavuus $180\\,\\text{m}^3$ antavat massan $1{,}8\\cdot10^{5}\\,\\text{kg}$). Ilman tiheys on noin tuhannesosa veden tiheydestä."
+        }
+      ]
     }
   ],
   "level2": [

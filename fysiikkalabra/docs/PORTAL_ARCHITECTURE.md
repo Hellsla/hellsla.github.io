@@ -34,7 +34,7 @@ No login; the review deck lives only in the student's browser (localStorage `ruu
   `content/<lang>/local-courses.json`, and a course appears only in languages that have it (the others get a note
   at their front page's `#unavailable-<CODE>`, where the language menu points).
 - `build.py` renders each course to `site/<CODE>.html` (same `page.html` template and module-page parts) and a row
-  in the front page section *Lukiokohtaiset opintojaksot*, after the national modules and Tulossa, before the sample
+  in the front page section *Lukiokohtaiset opintojaksot*, after the national modules (as tiles under the school's logo since restyle 1a, 2026-12-06, B 287), before the sample
   lesson. No code names FY10; a second course is a second entry in the registry.
 - `status: "planning"` = the teacher's working version: the page says so and shows no credits, assessment or
   official goals. Add a status (and its `site.local_status_<status>` texts) only when a course needs it.

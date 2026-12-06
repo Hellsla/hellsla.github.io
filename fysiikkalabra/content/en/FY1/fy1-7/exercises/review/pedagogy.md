@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5fbfc2593b1770f4
+CONTENT-HASH: 1f0fb02a51a67f4f
 
 ## Blocking
-(none)
 
 ## Polish
-1. exercises.json fy1-7-L2-10 b) — the stem says glass sits at the same place as aluminium on the density scale, then asks whether the material can be identified, so it nearly answers itself. Fix: give the scale's materials as data and let the student notice the coincidence (carried over from the previous report).
-2. exercises.json fy1-7-L2-09 — the table is given, so the graph-drawing part is gone. Consider a short "describe the dependence" part (carried over).
-3. exercises.json fy1-7-L3-01 b) — open with "Now suppose that..." so the change of situation is clear (carried over).
+- solutions.md fy1-7-L1-10 (line 430): still no Conversion line; add "No conversion is needed."
+- solutions.md line 439: "The factor 2.3 is below 3" reads as an arbitrary threshold; say "below about 3 (the square root of ten is 3.16)".
 
 ## Checked
-- Delta: the only change is in solutions.md, L2-09 b). "Saturn's density is less than half of Neptune's" is correct (about 687 against 1638 kg/m³, a ratio of 0.42) and more exact than "about half".
-- The new sentence reads clearly and keeps the structure of the counterexample argument (Saturn against Neptune, Mercury against Mars).
-- No numbers, symbols or task text changed, so the level, the figures and the phone captures are unaffected.
-- The rest of the set is as passed in the previous report.
+- Round 3 fix verified: the density sentence now comes before the question, which is its own last sentence.
+- 10^1 option feedback names a real slip (height 0.3 m instead of 3 m): V = 18 m^3, m = 23 kg, which is 10^1 kg. It fits the option.
+- Solution now says the density is given. It still gives MAFY only as context for the temperature.
+- The student estimates only the room height, which the solution anchors with the door height. The range 2.5...3.5 m stays at 10^2 kg (R1, R2 hold).
+- The other wrong options still compute (30 m gives 2.3e3 kg; water gives 1.8e5 kg).
+- Options are short and fit 360 px.

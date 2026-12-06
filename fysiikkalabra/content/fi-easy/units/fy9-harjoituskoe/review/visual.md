@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 565e8027ad3e4499
+CONTENT-HASH: a22167b01512b184
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy9-harjoituskoe-s2-fbd — the earlier Sovella review noted the labels render small at 390 px; unchanged by this diff, fix when the figure is next edited.
+- [Minor] unit.md line 314 (fi-easy) — "Ehkä vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo." reads as a guess, not a condition — "Jos vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo, oikeassa kokeessa lasketaan ne vastaukset, joiden pistesumma on pienin."
+- [Minor] fy9-harjoituskoe-s11-graph (fi-easy, exercises-1280-47) — the dashed guide lines run through the tick labels 10 and 30 (same as the Finnish original) — optional: give the tick labels a white background.
 
 ## Checked
-- Hash 565e8027ad3e4499 at start and at end (unchanged).
-- Diff (excluding review/): only sovella/solutions.md, paragraph breaks inside Mallivastaus fields; words, maths and figures unchanged. Same paragraph cuts as the Finnish source (same diff: 42 insertions, 14 deletions in sovella/solutions.md).
-- Read the earlier Sovella visual report (PASS) as evidence.
-- Opened review/shots/contact-5.png (fi-easy): model-solution cards, Yleisia virheita lists, rubric rows, inquiry solution; split paragraphs read well, no clipping, overflow or red KaTeX source.
-- Did not open individual 390 px or 1280 px captures one by one this round; judgement of the changed paragraphs rests on the diff and that contact sheet.
+- Scope only: task s11 and its graph, and the counts in unit.md (12 tehtävää, seitsemään vastaat, Osa II 4/8).
+- exercises-1280-47 and -49 (fi-easy): s11 a) and b) in selkeä suomi; the graph at readable size: B (mT), e (V), −19, 19, −0,75, 0,75 and t (ms) as LaTeX with the decimal comma, the minus sign correct, colours and dashed lines consistent with the Finnish original; the Kuvaaja paragraph is in short sentences.
+- The aria-label (fi-easy) is plain Finnish, uses the decimal comma, and describes both graphs and the dashed lines.
+- The 390 px captures were not matched to s11 one by one; the layout is the same as the Finnish original, and the rows around the graph do not overflow in -49.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

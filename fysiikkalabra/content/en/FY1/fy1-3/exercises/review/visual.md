@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 79c2e65a6cd6b546
+CONTENT-HASH: 0316364d9101fcb8
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] fy1-3-L1-10 "Model answer" repeats the formula already under Formula in symbols; optional.
+- [Minor] fy1-3-L1-10 the litre symbol is set sans-serif $\textsf{l}$, looks like "I" next to "10": consider \ell only if the site convention allows (project-wide, so only a note).
 
 ## Checked
-Delta: 3-18 (L3-01) answer sentence in solutions.md (tolerance change in exercises.json has no visual effect).
-- fy1-3-open-exercises-L3-1280-1.png: 3-18 task, answer field with % unit, the displayed answer "-2 %", aligned Formula and Substitution blocks. Layout intact, nothing clipped.
-- fy1-3-open-exercises-L3-1280-2.png: the new Answer block ("-2 %", "has only one significant figure ... Two figures, -1.7 %, is also accepted") and Reasonableness. Quantities are in LaTeX and the minus signs are real minus signs. The text is fluent and the order is clear. 3-19 follows with its figure, unaffected.
-- No figures changed. Other exercises were not reopened.
+- Captures (content/en/FY1/fy1-3/review/shots): fy1-3-open-exercises-1280-10 (whole solution, last level-1 task). Hash matches.
+- Options are short ($10^{n}\,\text{kg}$), fit 360 px; level 1, no reasons list. KaTeX clean, units upright with thin space, no clipping. Each wrong option feedback names its error and computes the result (150 kg vs 1, 10, 10^4 kg).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

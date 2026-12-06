@@ -422,3 +422,19 @@ A reliable identification needs other properties, such as colour, transparency, 
 - calculated the prediction with the model and compared it with the given value $25.00\,\text{kg}$
 - said that density alone does not always identify a substance, because for example glass and aluminium have the same density in the simulation or an object can be hollow or a mixture
 
+## fy1-7-L1-10
+**Asked:** the order of magnitude of the mass $m$ of the air in a classroom.
+**Principle:** Air has a density, so the mass of an amount of air is density times volume, $m = \rho V$. An order-of-magnitude estimate needs no exact dimensions: it is enough that the volume and the density are of the right power of ten.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Floor area $A = 60\,\text{m}^2$ (given). Room height $h \approx 3\,\text{m}$ (everyday experience: a door is about $2\,\text{m}$ high and the ceiling is about half a door height above the door, so $h \approx 3\,\text{m}$; a reasonable range is $2.5\ldots3.5\,\text{m}$). Density of air $\rho = 1.29\,\text{kg/m}^3$ (given; normal pressure and $0\,{}^\circ\text{C}$; a room is warmer, and at $15\,{}^\circ\text{C}$ MAFY gives $1.226\,\text{kg/m}^3$).
+
+**Formula in symbols.** $V = A\,h$ and $m = \rho V = \rho A h$.
+
+**Estimate in your head.** $\rho \approx 1\,\text{kg/m}^3$ and $V \approx 200\,\text{m}^3$ give $m \approx 2\cdot10^{2}\,\text{kg}$, so about $10^{2}\,\text{kg}$.
+
+**Closer calculation.** $V = 60\,\text{m}^2 \cdot 3\,\text{m} = 180\,\text{m}^3$ and $m = 1.29\,\text{kg/m}^3 \cdot 180\,\text{m}^3$, that is $232\,\text{kg}$, so $2.3\cdot10^{2}\,\text{kg}$. The factor $2.3$ is below $3$, so the order of magnitude is $10^{2}\,\text{kg}$.
+
+**Answer:** $10^{2}\,\text{kg}$.
+
+**Reasonableness:** With other assumptions ($h = 2.5\ldots3.5\,\text{m}$, $\rho = 1.2\ldots1.29\,\text{kg/m}^3$) the result is $180\ldots270\,\text{kg}$, always the same order of magnitude. The value is sensible: $232\,\text{kg}$ is about a quarter of the mass of a small car ($10^{3}\,\text{kg}$), which fits: air is a thousand times thinner than water, but the room is large.

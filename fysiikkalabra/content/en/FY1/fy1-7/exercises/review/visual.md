@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5fbfc2593b1770f4
+CONTENT-HASH: 1f0fb02a51a67f4f
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] 7-19 — the line giving the answer unit still comes before the data table (carried over from the previous round); optionally move the table above part a).
+- [Minor] fy1-7-L1-10 options are listed 10^1, 10^2, 10^5, 10^3; ascending order would read better.
+- [Minor] fy1-7-L1-10 solution "Model answer" is a bare, content-free sentence; optional to give the head estimate there.
 
 ## Checked
-- Delta: the only change is one sentence in the 7-18 model answer b) of solutions.md ("Saturn's density is less than half of Neptune's"). Opened review/shots/fy1-7-open-exercises-L2-1280-12.png: the sentence reads fluently, has no clipping, and the layout around it (answer, reasonableness, self-assessment, start of 7-19) is intact.
+- review/shots fy1-7-open-exercises-1280-7 (task opening: the density sentence now precedes the question), -8 (options, 10^1 feedback, solution with "(given; ...)"), -9 (reasonableness). Hash matches at start and end.
+- The 10^1 feedback names a real slip (h = 0.3 m instead of 3 m) and computes its consequence (V = 18 m^3, m ~ 2.3 * 10^1 kg); the wording is clear and uses LaTeX units with thin spaces. Options are short and fit 360 px; no clipping or overflow; KaTeX clean.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

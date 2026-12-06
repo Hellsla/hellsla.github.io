@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1b97c23add0385c7
+CONTENT-HASH: fc82c9cd6b6b03e6
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- solutions.md fy1-1-L1-11 — no Conversion line (rule 7, step 4); add "No conversion is needed: both lengths are in metres."
+- Task text says "First estimate in your head" but the order of magnitude is asked as a choice; fine, but "pcs" after a power of ten is slightly odd.
 
 ## Checked
-- Delta: solutions.md L2-07, the uncertainty sentence now says "half of the reading precision 0.5 mm, here about 0.25 mm". This matches the task text ("reading the result to half a millimetre") and the Given line, so the number is justified and not left unexplained.
-- The earlier wording "smallest reading interval" clashed with the 1 mm scale division mentioned just above it. The new wording removes that ambiguity.
-- The following steps (0.25 mm : 300 ≈ 0.001 mm per sheet, other sources of error, two significant figures) still follow from it.
-- No exercise, figure or task text changed; levels, context and Finnish are unaffected.
+- New exercise judged in full; the rest of the set was fixed in round 1 and not re-read line by line.
+- Level 1 fits: one ratio of two given sizes, a power-of-ten choice; no repeat of the worked example.
+- Rules: 7·10^5 and the range 4.5·10^5…1.1·10^6 both round to 10^6 (R2); reference mantissa 7 (R1).
+- Each wrong option names an error with its consequence, all verified (7·10^-9 m; 7·10^5 read as 10^5, factors 1.4 vs 7; 10^-12 m gives 7·10^7).
+- Solution has principle, symbols first, estimate, exact calculation, reasonableness.
+- Options are short at 360 px.

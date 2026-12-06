@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2c8b213cb17b21fc
+CONTENT-HASH: cef270eb1f050028
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md Kysytty (L3-01, L3-02) — the claims are in straight quotes — use ”…” (carried from the previous report).
+- [Minor] solutions.md fy1-2-L2-09 Mallivastaus — states only that the distance is estimated, repeats Periaate — give the mental estimate or drop.
+- [Minor] solutions.md fy1-2-L2-09 Muunnos — $3{,}2\cdot10^{9}\,1/s$ reads awkwardly; write $\text{Hz}$ or $\text{s}^{-1}$ consistently.
 
 ## Checked
-- Delta (lesson shots folder): open-exercises-L2-1280-8 (2-18 BIPM: Planck-constant paragraph in Mallivastaus a) before Itsearviointi a), Kaava, Muunnokset, Sijoitus rows aligned, no clipping). L1-02 Järkevyys read in source ($3{,}844\cdot10^{5}\,\text{km}$, $4\cdot10^{5}\,\text{km}$).
-- L2-07 solution not in an open capture; judged from source only.
+- fy1-2-open-exercises-L2-1280-10 and -11 (task 2-09: reasons, feedback, whole solution). Units in LaTeX, fractions and chain readable, no clipping; options and reasons are short enough for 360 px. Captures made by me; rest of the set not reopened (unchanged since round 1).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

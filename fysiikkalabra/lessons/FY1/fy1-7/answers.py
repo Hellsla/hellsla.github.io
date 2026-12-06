@@ -2,6 +2,10 @@
 rho = m/V, m = rho V, V = m/rho; densities from the lesson's table. Prints {id: value} as JSON on the last line."""
 import json, math
 
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 rho = {"vesi": 1000, "etanoli": 790, "oljy": 920, "alumiini": 2700, "rauta": 7870, "kupari": 8960, "kulta": 19300}   # kg/m3, lesson table
 a = {}
 # Level 1: one formula, values given
@@ -53,4 +57,7 @@ a["fy1-7-L2-09"] = 6 * 5.97e24 / (math.pi * 12756e3 ** 3)   # rho = 6m/(pi d^3) 
 # FY1-A5: PhET Density, Intro, aluminium, example readings 2026-11-16 (m kg, V l); slope of the fit through the origin
 _m = [4.00, 8.00, 12.00, 16.00, 20.00]; _V = [1.48, 2.96, 4.44, 5.93, 7.41]
 a["fy1-7-L2-10"] = sum(x * y for x, y in zip(_m, _V)) / sum(v * v for v in _V) * 1000   # k = 2,700 kg/l = 2700 kg/m3; prediction 2,70 · 9,26 = 25,0 kg
+# fy1-7-L1-10 (order-of-magnitude task, no printed key): reference and defensible extremes (R1, R2)
+ref = 1.29 * 60 * 3.0;  lo = 1.2 * 60 * 2.5;  hi = 1.29 * 60 * 3.5   # 232 kg; 180...271 kg
+assert decade(lo) == decade(ref) == decade(hi) == 2 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: a1917c605c177798
+CONTENT-HASH: 0c10337e9c99bdd1
 
 ## Blocking
 
 ## Polish
-- lessons/FY1/fy1-5/answers.py (L3-01 comment) — "7,90 years -> 7,9 years" contradicts the solution's three-figure answer 7,90 a. — Write "-> 7,90 a".
-- solutions.md:100 (fy1-5-L3-01, Järkevyys) — it closes with "sopii tulokseen $7{,}9\,\text{a}$" after the answer has been given as 7,90 a. — Use $7{,}90\,\text{a}$, or say "noin 8 a".
+- exercises.json (fy1-5-L2-09, option $10^{4}\,\text{s}$): the feedback names "auton vauhti otettu kävelyvauhdiksi". That error can be named, but students are unlikely to make it. A unit slip such as $5\,\text{km/h}$ read as $50$ would be likelier. Optional.
 
 ## Checked
-- The previous blocking item is fixed: the Vastaus is now $7{,}90\,\text{a}$ with three significant figures, which the data 40,0 AU, 60,0 AU and 12,0 km/s support. `answer` 7.9 (the same number as 7,90 in JSON), tolerance 0.02.
-- One script recomputed L3-01 with my own formula: $t = (s-s_0)\cdot\text{AU}/v/\text{a} = 20{,}0 \cdot 149\,597\,870{,}7\,\text{km} / 12{,}0\,\text{km/s} / 31\,557\,600\,\text{s} = 7{,}9008\,\text{a}$. answers.py gives 7.900784.
-- The intermediate values 2,9920·10⁹ km and 2,4933·10⁸ s are right. The Kaava step solves $t = (s-s_0)/v$ before any number.
-- Järkevyys is a real check: 2,5 AU per year gives about 8 a.
-- The task states the constant-speed assumption and calls the result a model value. The probe is fictional, so no invented measurement is given.
-- Every answer in exercises.json in fi, en and fi-easy (22 each) agrees with answers.py within its tolerance. L3-01 has the same answer, unit and tolerance in all three languages.
-- The hash was the same at the start and at the end.
+- Both round-2 blocking findings are fixed. exercises.json:279: the $10^{7}$ feedback now gives $0{,}08\,\text{km/h}$. Recomputed: $180\,\text{km} : (7{,}776\cdot10^{6}\,\text{s} = 2160\,\text{h}) = 0{,}083\,\text{km/h}$.
+- exercises.json:299: the $5\,\text{m/s}$ reason no longer says it "johtaisi" to $10^{4}$. $18\,\text{km/h}$ gives $10\,\text{h} = 3{,}6\cdot10^{4}\,\text{s}$, which is 0,28 of 36 h, so "alle kolmasosa" is right. The clause "vaikka tulos sattuisi pyöristymään samaan kymmenpotenssiin" is right: mantissa 3,6 ≥ 3 gives $10^{5}$.
+- Recomputed reference: $t = s/v = 36\,\text{h} = 1{,}296\cdot10^{5}\,\text{s}$, so $10^{5}$. R1 holds (mantissa 1,3).
+- R2 holds: the extremes $6$ and $4\,\text{km/h}$ give $1{,}08\cdot10^{5}$ and $1{,}62\cdot10^{5}\,\text{s}$. The assert in answers.py runs and passes.
+- Every wrong option names a reasoning error and computes its result. $10^{3}$: ×60 instead of ×3600 gives $2160\,\text{s}$, and $10^{3}\,\text{s}$ would need $648\,\text{km/h}$. $10^{4}$: $50\,\text{km/h}$ gives $1{,}3\cdot10^{4}\,\text{s}$. $10^{7}$: ×3600×60 gives $7{,}8\cdot10^{6}\,\text{s}$.
+- Reasons: exactly one is correct. The unit argument ($\text{km}^2/\text{h}$) and the "÷ gives hours" feedback are right.
+- solutions.md L2-09: complete, solved symbolically before substituting. The walking-speed range $4\ldots6\,\text{km/h}$ is defensible, and the reasonableness check is a real check.
+- L1-08 and L1-09: in the diff, only the units became LaTeX.
+- The content hash is the same at the start and the end.

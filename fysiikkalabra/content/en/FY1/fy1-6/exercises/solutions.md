@@ -239,3 +239,17 @@ The result is the same as the speed of the heavier ball given in the task, $19.6
 **Substitution:** $v = 1.622\,\tfrac{\text{m}}{\text{s}^2} \cdot 3.0\,\text{s} = 4.866\,\tfrac{\text{m}}{\text{s}}$
 **Answer:** $4.9\,\text{m/s}$, two significant figures as in the time $3.0\,\text{s}$. The answer is accepted within about $\pm 4\,\%$.
 **Reasonableness:** On Earth the speed would be $$\begin{aligned} &9.81\,\text{m/s}^2 \cdot 3.0\,\text{s} \\ &= 29.4\,\text{m/s} \end{aligned}$$. The Moon's free-fall acceleration is about one sixth of Earth's, so the speed is about one sixth too: $29.4\,\text{m/s} : 6 \approx 4.9\,\text{m/s}$.
+
+## fy1-6-L1-10
+**Asked:** the order of magnitude of the speed $v$ at which the pot hits the paving stones.
+
+**Principle:** Air resistance is ignored and the pot starts from rest, so it is in free fall and $v = g\,t$. To estimate an order of magnitude it is enough that the number has the right power of ten.
+
+**Model answer:** The estimate rests on the free-fall formula, and the assumptions and extremes are listed below.
+**Assumptions.** The time $t = 2.0\,\text{s}$ is given. The free-fall acceleration is $g = 9.81\,\text{m/s}^2$ (MAFY). The time may have been measured anywhere in $1.95\ldots2.05\,\text{s}$, and $g$ may be rounded to $10\,\text{m/s}^2$.
+**Conversion.** None needed: $g$ is in $\text{m/s}^2$ and $t$ in $\text{s}$, so $v$ comes out in $\text{m/s}$.
+**Formula in symbols.** $v = g\,t$.
+**Estimate in your head.** $g \approx 10\,\text{m/s}^2$ and $t = 2\,\text{s}$ give $v \approx 20\,\text{m/s} = 2\cdot10^{1}\,\text{m/s}$.
+**More exact calculation.** $v = 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s}$, that is $v = 19.62\,\text{m/s}$, so $1.96\cdot10^{1}\,\text{m/s}$. The factor 1.96 is below 3, so the order of magnitude is $10^{1}\,\text{m/s}$.
+**Answer:** $10^{1}\,\text{m/s}$.
+**Reasonableness:** With other assumptions ($t = 1.95\ldots2.05\,\text{s}$, $g = 9.81\ldots10\,\text{m/s}^2$) the speed is $19.1\ldots20.5\,\text{m/s}$, always the same order of magnitude. The result is sensible: $19.6\,\text{m/s}$ is about $71\,\text{km/h}$, and a drop of about two seconds is ordinary from a high balcony.

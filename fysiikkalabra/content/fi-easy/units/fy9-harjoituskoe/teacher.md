@@ -1,6 +1,6 @@
 ## Kokeen järjestäminen
 
-Harjoituskoe on täysimittainen: $6\,\text{h}$, $11$ tehtävää, joista opiskelija vastaa seitsemään (Osa I pakollinen, $20$ p; Osasta II neljä seitsemästä, kukin $15$ p; Osasta III kaksi kolmesta, kukin $20$ p; yhteensä $120$ p). Rakenne on opettajan vahvistama 4.11.2026. Tarkista ennen kurssia ylioppilastutkintolautakunnan sivuilta, ovatko rakenne, pisteytys ja sallitut ohjelmat muuttuneet.
+Harjoituskoe on täysimittainen: $6\,\text{h}$, $12$ tehtävää, joista opiskelija vastaa seitsemään (Osa I pakollinen, $20$ p; Osasta II neljä kahdeksasta, kukin $15$ p; Osasta III kaksi kolmesta, kukin $20$ p; yhteensä $120$ p). Rakenne on opettajan vahvistama 4.11.2026. Tarkista ennen kurssia ylioppilastutkintolautakunnan sivuilta, ovatko rakenne, pisteytys ja sallitut ohjelmat muuttuneet.
 
 ### Yhtenä kuuden tunnin päivänä (suositus)
 - Varaa sali tai luokka koko päiväksi, esimerkiksi klo 9–15, ja koneet, joissa on laskin-, taulukkolaskenta-, kuvaaja- ja kaavaeditoriohjelmat. Jos koulussa on käytössä kokeen harjoitusympäristö, tehtävät voi kopioida sinne; muuten opiskelijat vastaavat tekstinkäsittelyyn ja liittävät kuvaajat kuvakaappauksina.

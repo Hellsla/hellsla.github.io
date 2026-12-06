@@ -303,12 +303,12 @@
 ## Exam instructions {Ohjeet}
 
 ### Structure
-The practice exam is built like the physics matriculation exam. You have six hours. The exam has $11$ problems in three parts, and you answer seven:
+The practice exam is built like the physics matriculation exam. You have six hours. The exam has $12$ problems in three parts, and you answer seven:
 
 | Part | What you answer | Points |
 |---|---|---|
 | Part I | compulsory, $10$ short items | $20$ p |
-| Part II | $4$ problems out of seven | $4 \cdot 15$ p |
+| Part II | $4$ problems out of eight | $4 \cdot 15$ p |
 | Part III | $2$ data-based problems out of three | $2 \cdot 20$ p |
 
 The maximum score of the exam is $120$ p. If you answer more problems in Part II or III than the instructions say, the real exam counts the answers with the lowest scores. Do the same when you assess the practice exam: count only as many answers as the instructions allow, the ones with the lowest scores. The page does not add up the points for you.

@@ -181,77 +181,53 @@ article svg:has(> image):not(.fig-hero)>image{filter:url("data:image/svg+xml,%3C
 article svg.fig-hero{display:block;width:100%;padding:0;margin:0 0 1.4rem;background:var(--bg)}   /* the chapter's opening illustration under the Miksi question (figlib Fig hero) */
 article .katex svg{max-width:none;height:inherit;background:none;border:0;border-radius:0;padding:0}   /* KaTeX draws \sqrt and stretchy arrows as svg: the figure frame above must not box them (2026-10-29, fy4-2) */
 
-/* front page (teacher 2026-10-29, "editorial textbook"; trimmed 2026-10-31): a short opening without calls to action,
-   then the module catalogue as lightly divided rows (one link each, stretched over its row), the school-specific
-   courses as rows of the same anatomy, the upcoming modules in a compact list, and one study guide: the six stages
-   in a compact numbered row with more tips behind a disclosure. Neutral rules, no cards and no bars:
-   the numbers are what is published, never a student's progress. Green is the brand and the interaction colour,
-   copper only a thin accent (its text shade --copper-ink keeps 5:1 on the cream). */
+/* front page (restyle 1a "Bento 3", teacher 2026-12-06, B 287; it replaces the compact rows of 2026-11-03): a short
+   opening, the large tile's place, then every course as a tile in a grid: the modules first, the school's own courses
+   under the school's logo. A tile is one link: on its first row the icon (no square of its own: the tile is the square) before the
+   code, under them the title and the whole Miksi question over the tile's width (teacher 2026-12-06, option A).
+   A tile's background is 60 % opaque, so the page's green shape shows through it (teacher 2026-12-06; the question
+   text keeps 7.8:1 over the shape, the large tile 7.3:1). One column on a phone, two from 560 px, four from 1000 px; the
+   page may scroll (K1). Green is the brand and the interaction colour; copper (--copper, its text shade --copper-ink
+   5:1 on the cream) is the accent, no new token (decision 4). The progress and the large tile's button are step 1b. */
 :root{--copper:#b85f2a;--copper-ink:#a3521f}
-main.home{max-width:68rem;margin-inline:0;font-size:var(--fs-body);line-height:var(--lh)}
+:root{--text-muted:#5f6370}
+main.home{max-width:none;margin-inline:0;font-size:var(--fs-body);line-height:var(--lh)}
 main.home section{margin:0}
 main.home,main.reading:not(.lesson){hyphens:auto;overflow-wrap:break-word}   /* long Finnish compounds wrap with enlarged text instead of running off a phone */
 main.home h2{font:600 clamp(1.5rem,1.3rem + .6vw,1.75rem)/1.2 var(--serif);letter-spacing:-.01em;margin:0 0 .4rem}
 .section-lead{font-size:var(--fs-ui);color:var(--ink-2);max-width:40rem;margin:0 0 1rem}
-/* compacted 2026-11-03 ("tiivistä etusivu"): the heading, one line under it and the module list in two columns from
-   700 px fit one desktop screen with the footer. A row is one link: icon, code, title and the Miksi question in the
-   secondary colour (cut to one line in two columns, whole in its title); hover and focus tint the row and show the
-   arrow. On the right, Tulossa is dimmed (--text-muted, a faded icon, no hover tint) and the school's own courses
-   follow under the school's name; the group headings are small and low, so they never match a row's height. */
-:root{--text-muted:#5f6370}
-main.home{max-width:none}
-main.home+footer.bottom{margin-top:1.4rem}   /* 1.75rem left the Finnish page 2 px over 1440 x 900 (2026-11-04) */
+main.home+footer.bottom{margin-top:1.75rem}
 .home-intro{padding:clamp(.6rem,2vw,1.6rem) 0 clamp(1rem,2.2vw,1.6rem)}
-.intro-title{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .8rem;margin:0 0 .45rem}
-.home-intro h1{font:500 clamp(2rem,1.55rem + 1.9vw,3rem)/1.08 var(--serif);letter-spacing:-.025em;margin:0;color:var(--ink)}
-/* the work-in-progress badge beside the heading (teacher 2026-11-05): a quiet copper outline pill, text 5:1 on the cream */
-.wip-badge{margin:0;padding:.2rem .65rem;border:1.5px solid var(--copper);border-radius:999px;font:700 .75rem/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--copper-ink);white-space:nowrap;cursor:help}
+.home-intro h1{font:500 clamp(2rem,1.55rem + 1.9vw,3rem)/1.08 var(--serif);letter-spacing:-.025em;margin:0 0 .45rem;color:var(--ink)}
 .home-intro .lead{font:400 clamp(1.0625rem,1rem + .25vw,1.1875rem)/1.45 var(--sans);color:var(--ink-2);max-width:none;margin:0;hyphens:manual}
-@media (min-width:64rem){.home-intro .lead{white-space:nowrap}}
-.mod-cols{display:grid;grid-template-columns:minmax(0,1fr);gap:1.4rem 2.5rem;align-items:start}
-@media (min-width:700px){.mod-cols{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.25rem,3vw,2.5rem)}}
-.mod-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.mod-list>li{margin:0;border-bottom:1px solid var(--line)}
-.mod-group{font:700 .75rem/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);margin:0 0 .35rem}
-.mod-group~.mod-group{margin-top:1rem}
-/* the school's logo (teacher 2026-11-04: the name and the emblem on one row in black, its courses level with the national modules). Under 700 px it
-   heads the school's list; from 700 px it stands in the intro over the right column and the list's heading is visually
-   hidden: under the heading and lead in two columns, beside the lead (in the right column) from 1200 px, the heading on one row across both columns (teacher 2026-11-04: the English slogan must not wrap) */
-.mod-school img{display:block;height:32px;width:auto;max-width:100%}
-.intro-school{display:none;height:32px;width:auto;max-width:100%}
-@media (min-width:700px){
-  .home-intro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.25rem,3vw,2.5rem)}
-  .home-intro>.intro-title,.home-intro>.lead{grid-column:1/-1}
-  .intro-school{display:block;grid-column:2;margin:.9rem 0 0}
-  .mod-side>.mod-school:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;margin:0}}
-@media (min-width:1200px){
-  .home-intro>.intro-title{grid-column:1/-1}.home-intro h1{white-space:nowrap}
-  .home-intro>.lead{grid-column:1;white-space:normal;text-wrap:balance}   /* wraps in its column rather than running under the school logo */
-  .intro-school{grid-column:2;grid-row:2;align-self:end;margin:0}}
-.mod-row{display:flex;align-items:center;gap:.8rem;min-height:56px;padding:.45rem .6rem;color:var(--ink);text-decoration:none;border-radius:8px}
-.mod-icon{display:block;width:40px;height:40px;flex:none}
-.mod-text{display:flex;flex-direction:column;flex:1;min-width:0}
+.tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem}
+.tiles>li{margin:0;display:flex;min-width:0}
+.tile{flex:1;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:start;align-items:center;gap:.3rem .6rem;min-height:44px;padding:.9rem 1rem;background:rgb(255 255 255/60%);border:1px solid var(--line);border-radius:16px;color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.tile .mod-icon{grid-row:1;grid-column:1;display:block;width:32px;height:32px}
+.tile .mod-name{display:contents}   /* the code beside the icon, the title on its own row: both are the grid's own items */
+.tile .mod-name .mod-code{grid-row:1;grid-column:2;margin:0}
+.tile .mod-title{grid-row:2;grid-column:1/-1}
+.tile .mod-q{grid-row:3;grid-column:1/-1}
 .mod-name{font:600 1.0625rem/1.3 var(--sans);color:var(--ink)}
 .mod-code{font:700 var(--fs-small)/1.5 var(--sans);letter-spacing:.06em;color:var(--accent-deep)}
 .mod-name .mod-code{margin-right:.35rem}
 .mod-q{font-size:var(--fs-small);line-height:1.4;color:var(--ink-2)}
-.mod-go{flex:none;width:1.25rem;font:700 1.125rem/1 var(--sans);color:var(--accent-deep);text-align:right;opacity:0}
-.mod-row:hover,.mod-row:focus-visible{background:var(--bg-tint)}
-.mod-row:hover .mod-go,.mod-row:focus-visible .mod-go{opacity:1}
-.mod-row:hover .mod-title{color:var(--accent-deep)}
-.mod-row:focus-visible{outline-offset:0}
-.mod-row.coming .mod-code,.mod-row.coming .mod-title,.mod-row.coming .mod-q{color:var(--text-muted)}
-.mod-row.coming .mod-name{font-weight:500}
-.mod-soon{display:inline-block;margin-left:.35rem;padding:0 .45rem;border:1px solid var(--line);border-radius:999px;font:600 .75rem/1.5 var(--sans);letter-spacing:.02em;color:var(--ink-2);vertical-align:.08em}   /* a planned course says it is coming; the row keeps its height */
-.mod-row.coming .mod-icon{filter:grayscale(1);opacity:.55}
-.plan-list{margin-top:1.4rem}.mod-row.planned{cursor:default}
-.mod-row.coming:hover{background:none}.mod-row.coming:hover .mod-go{opacity:0}.mod-row.coming:hover .mod-title{color:var(--text-muted)}
-@media (min-width:700px){   /* two columns: at most 64 px a row; a long title may take two lines in the narrow range, never cut */
-  .mod-row{min-height:60px;padding-block:.2rem}
-  .mod-q{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .plan-list{margin-top:60px}   /* the gap one row high, so the planned courses' rows stay level with the modules' (teacher 2026-11-04) */
-}
-@media (min-width:700px) and (max-width:71.99rem){.mod-name{font-size:.9375rem;line-height:1.25}.mod-q{font-size:.8125rem;line-height:1.3}.mod-row{gap:.6rem;padding-inline:.4rem}}
+.tile:hover,.tile:focus-visible{border-color:var(--accent);box-shadow:0 6px 18px rgba(20,23,30,.08)}
+.tile:hover .mod-title,.tile:hover .tile-start-title{color:var(--accent-deep)}
+.tile:focus-visible{outline-offset:2px}
+/* the large tile's place: the first chapter, static; step 1b turns it into Aloita / Olet tässä without changing its height */
+.tile-start{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:.2rem;min-height:6.5rem;margin:0 0 .75rem;padding:1.1rem 1.25rem;background:color-mix(in srgb,var(--accent-soft) 60%,transparent);border-color:color-mix(in srgb,var(--accent) 22%,var(--line))}
+.tile-start-title{font:600 clamp(1.25rem,1.1rem + .7vw,1.625rem)/1.2 var(--serif);letter-spacing:-.01em;color:var(--ink)}
+/* the school's logo heads the school's own courses (teacher 2026-11-04: the name and the emblem on one row in black; K5: no other heading) */
+.mod-school{margin:1.75rem 0 .9rem}
+.mod-school img{display:block;height:32px;width:auto;max-width:100%}
+@media (min-width:560px){
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tile{padding:1.1rem 1.15rem 1.2rem}
+  .tile-start{padding:1.25rem 1.5rem}}
+@media (min-width:1000px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}.tile-start{margin-bottom:1rem}}
+@media print{.tile{border-color:#999;box-shadow:none;background:none;break-inside:avoid}}
+@media (prefers-reduced-motion:reduce){.tile{transition:none}}
 /* Näin opit fysiikkaa, nain-opiskelet.html (teacher 2026-11-08, renewed 2026-11-17, build.py study_guide): a wider column than the
    reading pages, text kept to the reading measure. Three parts under full-width rules like a lesson's stages. 1 the path:
    the six steps as one diagram, a grid of outlined steps (line icon, the chapter's stage number, name, one sentence) joined
@@ -1798,10 +1774,7 @@ main.ahjo-page{max-width:68rem;font-family:var(--ahjo-text)}
 .ahjo-guide pre{margin:1rem 0 1.25rem;padding:.9rem 1rem;border-radius:10px;background:#0f1a3d;color:#f4f1ea;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.875rem}
 .ahjo-guide pre code{padding:0;background:none;color:inherit;font-size:inherit}
 .ahjo-guide .ahjo-fig svg{max-width:min(100%,38rem)}
-/* the front page's row: the logo as is, a little larger than a module icon so its mark reads */
-.ahjo-list{border-top:0}   /* continues the school's own list, so the planned rows stay level with the modules' */
 @media print{.ahjo-nav{display:none}}
-@media (min-width:700px){.ahjo-list+.plan-list{margin-top:0}}   /* the Ahjo row takes the one-row gap, so the front page still fits 1440 x 900 */
 .ahjo-topics li{margin:0}
 /* a course's goals and its 16-lesson outline: two closed boxes in its card (teacher 2026-11-08) */
 .ahjo-plan-note{margin:.8rem 0 .2rem;font-size:var(--fs-small);color:var(--ink-2);font-style:italic}

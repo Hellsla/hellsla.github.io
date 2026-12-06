@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180"><g transform="translate(2 4)">
+  <!-- hydrogen atom, Bohr model -->
+  <g fill="none" stroke="#7d9a86" stroke-width="1.9"><circle cx="74" cy="92" r="20"/><circle cx="74" cy="92" r="40"/><circle cx="74" cy="92" r="62"/></g>
+  <circle cx="74" cy="92" r="7" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.8"/>
+  <circle cx="104.6" cy="66.3" r="5" fill="#1a4b2e"/>
+  <!-- emitted photon -->
+  <g transform="translate(131 56) rotate(-28)" fill="none" stroke="#d76a10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 0q4-9 8 0t8 0t8 0t8 0t8 0t8 0h9"/><path d="M50-6l8 6-8 6"/></g>
+  <!-- line spectrum of hydrogen (Balmer lines, violet on the left) -->
+  <rect x="136" y="118" width="72" height="34" rx="3" fill="#1a4b2e"/>
+  <g stroke-width="2.6" stroke-linecap="butt">
+    <path d="M143 121v28M148.5 121v28M160.5 121v28" stroke="#dfe6d5"/><path d="M199.5 121v28" stroke="#d76a10"/></g>
+</g></svg>
