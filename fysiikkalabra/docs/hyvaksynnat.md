@@ -1118,3 +1118,14 @@ Lisäys 2026-12-06: koordinaattori kysyi erikseen suuruusluokkapilotin (#1129) k
 
 Opettajan vastaus sanatarkasti: "A".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 285, docs/hyvaksynnat.md`.
+
+### B 2026-12-06 klo 07.xx (Suomen aikaa), koordinaattorin chat (katselmointiportin kapea sääntö, #1131)
+
+Kuvituksen PR 1:n (#1131, pilotti fy9-lampo) tekijä lisäsi `reviews.py`:hen kapean säännön (`_approved_layouts`): hyväksytyn kuvan toinen asettelu, joka on nimetty `figures.py`:n `LAYOUTS`-sanakirjassa ja on itsekin opettajan hyväksymä (B 282), on sama kuva eikä uusi kuva `carry-item`-tarkistuksessa; hyväksymätön asettelu arvioidaan kuten mikä tahansa kuva. Vaihtoehdot: a) kapea sääntö hyväksytään (säästää katselmointeja: ilman sitä jokainen kaavion toinen asettelu vaatisi uuden täyden katselmoinnin, 9 nyt ja noin 117 jaksoille 60.2–60.3); b) sääntö poistetaan ja ajetaan täydet katselmoinnit. Opettajan vastaus sanatarkasti (liitti vaihtoehdon tekstin): "• a (suositus): Hyväksytään kapea sääntö. Se säästää katselmointeja: ilman sitä jokainen kaavion toinen asettelu vaatii uuden täyden katselmoinnin (9 nyt ja noin 117 jaksoille 60.2–60.3)."
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 286 | #1131 | katselmointiportin kapea sääntö | Vaihtoehto a: `reviews.py`:n sääntö `_approved_layouts` (ja sen kirjaus `CLAUDE.md`:hen kohtaan teacher-figure) hyväksytään sellaisenaan: opettajan hyväksymän kuvan toinen asettelu, joka on nimetty `LAYOUTS`-sanakirjassa ja jonka opettaja on itsekin hyväksynyt, on sama kuva eikä uusi; hyväksymätön asettelu arvioidaan kuten mikä tahansa kuva. Käytetään kuvituksen jaksoille 60.2–60.3 vain kun asettelu on opettajan hyväksymä (B 282 ja myöhemmät B-rivit). |
+
+Opettajan vastaus sanatarkasti: "• a (suositus): Hyväksytään kapea sääntö. Se säästää katselmointeja: ilman sitä jokainen kaavion toinen asettelu vaatii uuden täyden katselmoinnin (9 nyt ja noin 117 jaksoille 60.2–60.3)."
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 286, docs/hyvaksynnat.md`.
