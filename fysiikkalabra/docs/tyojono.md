@@ -408,6 +408,7 @@ Jaettu muutos (`scripts/print_book.py`, `assets/shared/`): yksin, yhdistetään 
 ## 66. Bento 3 -uudistus (opettaja 2026-12-06, B 287; suunnitelma `docs/audits/2026-12-06-restyle-vaihe0.md`)
 Jaetut muutokset, yksi PR kerrallaan ja yksin, järjestys 1a → 1b → 2 → 3a → 3b → 4d (3c kohdan 53 jälkeen); jokaisen kuvat opettajan hyväksyttäväksi ennen yhdistämistä.
 Tehty: 66.1a (bento-etusivu, #1145; loki §66.1a; laattojen asettelu A ja läpinäkyvyys 0,60, B 296). 66.1b (etusivun edistyminen, #1149; loki §66.1b).
+- 66.1c Etusivun kurssilaatan ikoni 32 px liian pieni? (opettaja 2026-12-06): **Varattu: claude/66-1c-etusivun-ikonikoko**. Kaksi kuvavaihtoehtoa (40 px, 48 px) ja nykytila 32 px vertailuksi, `docs/audits/2026-12-06-etusivun-ikonikoko/`; lopullinen valinta toteutetaan vasta, kun opettaja on valinnut (koordinaattorin kautta). Jaettu (`templates/site.css`, `test_home.py`), yksin.
 - 66.2 Moduulisivut laattatyyliin; luvun avauskuva tiedostona. 66.3a oppituntisivun numerot ja ruoste. 66.3b vaihepalkin ilme. 66.4d laskuesimerkin vaiheiden nimet.
 
 ## 57. Suuruusluokkatehtävät, pilotti FY1 (opettaja 2026-12-05, B 248–259; suunnitelma `docs/audits/2026-12-05-suuruusluokkatehtavat-suunnitelma.md`)
