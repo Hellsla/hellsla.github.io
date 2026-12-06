@@ -1224,3 +1224,31 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 298, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "hyväksyn kaikki kuvat".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 299, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 300 | #1152, #1153 | Etusivun ikonikoko ja painikkeen väri; FY9:n tunnistuskaavion asettelu | Opettaja 2026-12-06 kysyi etusivusta: "onko nuo etusivun ikonit vähä pieniä?", näki vaihtoehdot 32 (nykyinen), 40 ja 48 px ja vastasi (englanniksi, yhdellä viestillä): "dont like the rust color "aloita", should be the green one, 48 px, mockup B kaavoille". Hyväksytty: (1) etusivun kurssi-ikoni 48 px (koodi 1,125 rem, väli .85 rem); (2) etusivun ison laatan painike ("Aloita"/"Jatka") vihreä eikä ruosteenvärinen — tämä kumoaa B 287:n päätöksen "ruoste = --copper, painikkeen täyttö --copper-ink" tämän painikkeen osalta; (3) FY9:n tunnistuskaavion (#1153, `docs/audits/2026-12-06-fy9-tunnistuskaavio-tiivis.md`) asettelu: mockup B (rivit, ei kehyksiä). Muut kysymykset 1, 3–9 (kurssisivu vai jaksosivu, tiheys, kehys, kuvakkeiden värit, valintarivi, laajuus ja pilotti, tuloste) odottavat opettajan vastausta; ne EIVÄT sisälly tähän kirjaukseen. Yhdistäminen: #1152 yksin kun CI on vihreä ja opettaja on nähnyt kuvat. |
+
+Opettajan vastaus sanatarkasti: "dont like the rust color "aloita", should be the green one, 48 px, mockup B kaavoille".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 300, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 301 | #1151, #1153 | Avauskuvien tausta; FY9:n tunnistuskaavion loput kysymykset | (1) Avauskuvien tausta (#1151, `docs/audits/2026-12-06-hero-tausta/`): opettaja katsoi kuvat (fy1-1 ja fy8-1 ennen/jälkeen, fy5-4, fy9-kokeellisuus) ja vastasi: "a kyllä, b katsotaan c ok". Hyväksytty: (a) korjaus (piirretyt avauskuvat ja kymmenen rasteriavauskuvaa saavat sivun taustavärin); (b) 45 muuta rasteriavauskuvaa katsotaan myöhemmin, ensin tarkastellaan kuvia; (c) fy3-7:n ja fy3-9:n täyttö-rectit (lähdemuutos) jäävät tekemättä toistaiseksi. (2) FY9:n tunnistuskaavio (#1153, `docs/audits/2026-12-06-fy9-tunnistuskaavio-tiivis.md`): opettaja vastasi kysymyksen 2 jo B 300:ssa (mockup B) ja nyt: "2.  loput suosituksin", eli suunnitelman suositukset: (1) kurssisivu FY9.html ja jaksosivun kaavio molemmat, kurssisivu omana selvityksenään ja työjonokohtanaan; (3) leveällä näytöllä 3 saraketta 1024 px:stä, tabletilla 2; (4) kehys kokonaan pois (B: vain hiusviiva rivien välissä); (5) kuvakkeiden värit: neljän värin paletti vain näissä kuvakkeissa; (6) valintarivi ("→ paine") säilyy; (7) laajuus: pilotti ensin (67.1), sitten kaikki 14 jaksoa, 60.2–60.3 korvataan; (8) pilottijaksot fy9-kaasut ja kuvaajapainotteinen fy9-liike; (9) tulosteessa ja vihkoissa yksi sarake riveinä. Tämä korvaa B 279:n ja B 282:n kaksisarakkeisen mallin tunnistuskaavion osalta. |
+
+Opettajan vastaukset sanatarkasti: "a kyllä, b katsotaan c ok 2.  loput suosituksin".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 301, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 302 | #1152 | Etusivu: 48 px ikonit, vihreä painike ja vihreät edistymispalkit | Opettaja 2026-12-06 näki kuvat (ennen/jälkeen; luku kesken, ei aloitettu, kaikki FY1 valmiit; 1280 ja 360 px; `docs/audits/2026-12-06-etusivun-ikonikoko/`) ja kolme kysymystä (edistymispalkit kuparinvärisiä; kaikki valmiit -tilan painike näyttää Jatka; kuvien hyväksyntä) ja vastasi: "1 vihreäksi, "Jätetään näin" ja 3 kyllä". Hyväksytty: (1) edistymispalkit (`.tile-bar`: ison laatan vaihepalkki ja kurssilaatan palkki) vihreiksi; (2) kaikki valmiit -tila jätetään nykyiselleen; (3) etusivun kuvat sellaisenaan (ikoni 48 px, painike vihreä, B 300). Yhdistäminen yksin kun CI on vihreä (jaettu: `templates/site.css`, `scripts/test_home.py`). |
+
+Opettajan vastaus sanatarkasti: "1 vihreäksi, "Jätetään näin" ja 3 kyllä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 302, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 303 | #1148 | FY1 kuvavaihtoehdot: fy1-7 ennuste 2 nimiö | Katselmointi (visual en, fy1-7) löysi, että hyväksytyssä kuvassa fy1-7/opt-same ("yksi yhteinen suora", fy1-7 ennuste 2, ensimmäinen vaihtoehto) on suomenkielinen nimiö "Al ja Fe", joka näkyy englanninkielisellä sivulla. Opettaja 2026-12-06 vastasi koordinaattorin istunnossa kysymykseen "saako nimiön 'Al ja Fe' vaihtaa muotoon 'Al, Fe'": "Kyllä". Hyväksytty: nimiö "Al ja Fe" → "Al, Fe" (pelkkä LaTeX-tekstin vaihto, muu kuva ennallaan; kielineutraali). Täydentää B 299:ää. |
+
+Opettajan vastaus sanatarkasti: "Kyllä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 303, docs/hyvaksynnat.md`.

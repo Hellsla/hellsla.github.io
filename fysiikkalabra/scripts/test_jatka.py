@@ -161,7 +161,7 @@ with sync_playwright() as pw:
     expect("the front page reads only: storage is unchanged by it", pg.evaluate("JSON.stringify(Object.entries(localStorage).sort())") == before)
     tab = pg.evaluate("""(() => { const b = document.querySelector('#jatka a.button'), c = getComputedStyle(b); const lum = (s) => { const v = s.match(/[\\d.]+/g).slice(0, 3).map((x) => { x /= 255; return x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
       const a = lum(c.color), g = lum(c.backgroundColor); return [(Math.max(a, g) + .05) / (Math.min(a, g) + .05), b.getBoundingClientRect().height, document.querySelector('#jatka .resume-clear').getBoundingClientRect().height]; })()""")
-    expect(f"the front page: Jatka is white on the copper text shade at {tab[0]:.1f}:1 (AA), both buttons 44 px", tab[0] >= 4.5 and tab[1] >= 44 and tab[2] >= 44, tab)
+    expect(f"the front page: Jatka is white on the green at {tab[0]:.1f}:1 (AA), both buttons 44 px", tab[0] >= 4.5 and tab[1] >= 44 and tab[2] >= 44, tab)
     # the last chapter finished: the tile offers the next unfinished chapter of the page's order
     pg.evaluate("([k, of]) => localStorage.setItem('ruukkilabra:' + k, JSON.stringify({ done: Array.from({ length: of }, (x, i) => 's' + i), answered: [], of }))", [OPEN, of]); pg.reload(); pg.wait_for_timeout(150)
     nxt = pg.evaluate(BIG); after = ids[ids.index(OPEN) + 1] if ids.index(OPEN) + 1 < len(ids) else None
