@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 1b86b1459e16feed
-SCOPE: delta added-exercise from 25cfa08f80d55b04 base a8afc1694213
+CONTENT-HASH: c192882451053381
 
 ## Blocking
 
 ## Polish
-- solutions.md:255 — "a drop of about two seconds (about $20\,\text{m}$)": the height needs $s = \tfrac12 g t^2$ (or the area under the $(t,v)$ graph). FY1 keeps motion at $v = gt$. The number is right (19.6 m) but it is not derived. — Drop the height or say "(a high bridge)".
+- exercises.json:211 (fy1-6-L1-10, option $10^{-1}$) — "This would need a speed of $v = t/g$" mixes a consequence with a formula. $t/g$ has unit s³/m, not m/s. — "The error: $t$ divided by $g$, $2.0 : 9.81 \approx 0.2$; besides, the unit would not be m/s."
 
 ## Checked
-- Recomputed: $v = gt = 9.81 \cdot 2.0 = 19.62\,\text{m/s}$, mantissa 1.96, so $10^{1}\,\text{m/s}$. This is the one correct option. 70.6 km/h is right.
-- R1: the mantissa 1.96 is outside 2.5…3.5. R2: 19.1…20.5 m/s is $10^{1}$ at both ends. answers.py asserts this and runs.
-- Each wrong option has a nameable error, and its number is right: $t/g = 0.20$ → $10^{-1}$; $g$ dropped, $v = t = 2$ → $10^{0}$; the cm/s value 1962 read as m/s → $10^{3}$, which is 3600 km/h, faster than sound (343 m/s).
-- The model's conditions are in the task: from rest, air resistance ignored. $g = 9.81\,\text{m/s}^2$ (MAFY), in m/s².
-- The solution states $v = gt$ in symbols before substituting. No conversion is needed, as it says.
+- Recomputed all 19 numeric answers in one script against answers.py and exercises.json. All agree: L2-05 9.74 (fit), L2-06 0.201 s, L2-07 9.82, L3-04 62.0 %, L3-05 0.15 s and the rest. The tolerances fit.
+- L1-10: $v = gt = 19.62\,\text{m/s}$, mantissa 1.96, so $10^{1}$. This is the one correct option. R1 holds. R2: 19.1…20.5 m/s is $10^{1}$ at both ends. answers.py asserts this and runs.
+- L1-10 distractors: $t/g = 0.20$ gives $10^{-1}$; $g$ dropped gives 2.0, so $10^{0}$; 1962 cm/s read as m/s gives $10^{3}$ = 3600 km/h > 343 m/s. Each names its error and its number is right.
+- The round 1 polish is fixed: the solution no longer gives a fall height ($s = \tfrac12 gt^2$ is outside FY1).
+- The model's conditions are stated in the tasks: from rest, air resistance ignored, or a vacuum or the Moon.
+- L3-04: the filter paper deviates 5 % at 0.10 s, and the levelling off is described without forces, which is a fair simplification for FY1.
+- L2-07: the mid-blocking speed equals the mean speed under uniform acceleration. The clock offset cancels in Δt. The check (0.204 s, 0.459 s) is right.
+- $g = 9.81\,\text{m/s}^2$, Moon 1.62 (1.622 MAFY), Mars 3.71.
 - The options fit 360 px.
-- Hash with --exercises --lang en at the start and the end: 1b86b1459e16feed.
+- Hash with --exercises --lang en at the start and the end: c192882451053381.

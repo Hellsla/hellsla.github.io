@@ -1,21 +1,19 @@
 VERDICT: FAIL
-CONTENT-HASH: 595db4bfe547bb2f
+CONTENT-HASH: eb884e16c2ccb082
 
 ## Blocking
-- exercises.json:279 (fy1-5-L2-09, option $10^{7}\,\text{s}$) — A: "Hours have probably been converted to seconds twice" does not give this option. Converting twice gives $36\cdot3600\cdot3600 = 4.7\cdot10^{8}\,\text{s}$, which is order $10^{9}$, not $10^{7}$. The Finnish text, fi exercises.json:279 ("kahteen kertaan"), has the same error. — Name an error that does lead to $10^{7}$, for example "seconds multiplied by 60 once more: $129\,600\cdot60 = 7.8\cdot10^{6}\,\text{s}$". The back-computed speed 1.8 cm/s can stay.
+- exercises.json:279 (fy1-5-L2-09, option $10^{7}\,\text{s}$) — A: "a speed of only about $0.03\,\text{km/h}$" is wrong. $36\cdot3600\cdot60\,\text{s} = 7.8\cdot10^{6}\,\text{s} = 2160\,\text{h}$, and 180 km / 2160 h = $0.083\,\text{km/h}$ (with exactly $10^{7}$ s it is 0.065 km/h). fi and fi-easy :279 have the same "0{,}03". — Write "about $0.08\,\text{km/h}$ (about 2 cm/s)".
+- exercises.json:299 (reason 4 feedback) — A: "This reasoning leads to the option $10^{4}\,\text{s}$: $t = 3.6\cdot10^{4}\,\text{s}$." The mantissa 3.6 is above 3, so by the course's rule (glossary *suuruusluokka*, used in this task's own solution) $3.6\cdot10^{4}$ rounds to $10^{5}$, the correct option. The feedback contradicts the rule. fi and fi-easy :299 have the same text. — For example: "This gives $t = 3.6\cdot10^{4}\,\text{s} = 10\,\text{h}$, under a third of the real time. It happens to round to $10^{5}$, but the reasoning is wrong."
 
 ## Polish
-- exercises.json:299 — "$18\,\text{km/h}$, a fast cyclist": 18 km/h is an ordinary cycling pace. — Write "a cyclist's pace".
-- solutions.md:247 — "walking hundreds of kilometres": the distance is 180 km. — Write "nearly two hundred kilometres".
-- exercises.json:279 — "the pace of a snail": a garden snail moves at about 1 mm/s, so 1.8 cm/s is faster than a snail. This is a fair figure of speech, not an error.
+- solutions.md:248 — "walking hundreds of kilometres": the distance is 180 km. This was round 1 polish and is still open. — "nearly two hundred kilometres".
 
 ## Checked
-- Recomputed: $t = s/v = 180/5 = 36\,\text{h} = 129\,600\,\text{s}$, mantissa 1.3, so $10^{5}\,\text{s}$. This is the one correct option.
-- R1: the mantissa 1.3 is outside 2.5…3.5. R2: at 4…6 km/h, $t = 1.08\ldots1.62\cdot10^{5}\,\text{s}$, all $10^{5}$. answers.py asserts this and runs. The range 4…6 km/h is defensible.
-- Option $10^{3}$: 648 km/h is right. 36 h converted only to minutes gives 2160, which is $10^{3}$. The error named is consistent.
-- Option $10^{4}$: 50 km/h gives 3.6 h = $1.3\cdot10^{4}\,\text{s}$. Right.
-- Reasons: $t = sv$ has unit km²/h; km ÷ km/h gives hours, not seconds; 5 km/h ≈ 1.4 m/s. All right, and exactly one reason is correct.
-- The solution derives $t = s/v$ from $s = vt$ before substituting. It is inside FY1 scope (uniform motion).
-- The diff's m/s and km wrapped in LaTeX (L1-08, L1-09) change no physics.
-- The options and reasons are short and fit 360 px.
-- The hash was the same at the start and the end.
+- The round 1 blocking item is fixed. The $10^{7}$ option now names "3600 and then 60 again": $36\cdot3600\cdot60 = 7.8\cdot10^{6}$, so $10^{7}$. Right.
+- The round 1 polish is fixed: 18 km/h is now "ordinary cycling", and "snail" is gone.
+- Recomputed: $t = 180/5\,\text{h} = 36\,\text{h} = 1.30\cdot10^{5}\,\text{s}$, so $10^{5}$. This is the one correct option. R1 holds (1.3). R2: at 4…6 km/h, 1.08…1.62·10⁵ s are all $10^{5}$. answers.py runs.
+- Option $10^{3}$: 1000 s ≈ 17 min, 648 km/h, and 36·60 = 2160 gives $10^{3}$. Right.
+- Option $10^{4}$: 50 km/h gives 3.6 h = 1.3·10⁴ s. Right.
+- Reasons 1–3: km²/h and hours, not seconds, are right. Exactly one reason is correct.
+- The m/s and km LaTeX wrapping (L1-08, L1-09) changes no physics.
+- Hash with --exercises --lang en at the start and the end: eb884e16c2ccb082.

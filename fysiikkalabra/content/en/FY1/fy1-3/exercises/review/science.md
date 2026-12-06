@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 5d821bf16c5ea413
-SCOPE: delta added-exercise from 79c2e65a6cd6b546 base 87104a4405f0
+CONTENT-HASH: 0316364d9101fcb8
 
 ## Blocking
 
 ## Polish
-- exercises.json:132 and solutions.md:347 — "150 kg, which is hundreds of kilograms" and "the mass of several adults": 150 kg is about one and a half hundred kilograms, or two adults. — Write "well over a hundred kilograms, about two adults".
-- solutions.md:347 — a tub filled to the brim usually holds 200–300 l. The stated range 100…250 l is low at the top. The answer does not change: 300 l × 0.998 kg/l gives 299 kg, still $10^{2}$. — Consider the range $100\ldots300\,\textsf{l}$.
+- exercises.json:207 (fy1-3-L1-10, option $10^{4}$) — "the tub's volume is assumed to be 10 m³ (a small swimming pool)" is a guess, not a nameable reasoning error. — Use a conversion slip, for example "150 l read as 150 dm³ = 15 m³" (gives $1.5\cdot10^{4}$ kg).
+- solutions.md:877 — the range ends at 250 l. A brim-full large tub can hold up to about 300 l, and 300 kg has mantissa 3.0, so the R2 guard would fail. The 250 l cap is defensible for an ordinary tub. — Consider saying "an ordinary tub" in the task.
 
 ## Checked
-- Recomputed: $m = \rho V = 998.2 \cdot 0.150 = 149.7\,\text{kg}$, mantissa 1.5, so $10^{2}\,\text{kg}$. This is the one correct option.
-- R1: the mantissa 1.5 is outside 2.5…3.5. R2: 100 l and 250 l give 99.8 kg and 250 kg, both $10^{2}$. answers.py asserts this and runs.
-- Wrong options: $10^{0}$ (1 l) and $10^{1}$ (one bucket, 10 l) are under-estimates of the volume. $10^{4}$ comes from the litre conversion error, 150 l read as 15 m³, which gives $1.5\cdot10^{4}$ kg. Each feedback names its error and is numerically right.
-- The ρ value (MAFY, 20 °C: 998.2 kg/m³) and the conversion $1\,\textsf{l} = 10^{-3}\,\text{m}^3$ are right.
-- The formula is stated before substituting. The order-of-magnitude rule is the glossary's.
+- Recomputed all 21 numeric answers in one script against answers.py and exercises.json. All agree, for example L2-01 4.83 %, L2-05 1.820 s, L3-01 −1.714 %, L3-04 2.41 s (2.48 s with the outlier) and L3-06 0.002464 %. The tolerances fit.
+- L1-10: $m = 150\,\textsf{l}\cdot1\,\text{kg/l} = 1.5\cdot10^{2}\,\text{kg}$, so $10^{2}$. This is the one correct option. R1 holds (1.5). R2 holds: 100…250 kg are all $10^{2}$. The answers.py assertion with ρ = 998.2 kg/m³ runs.
+- L1-10 options $10^{0}$ (one 1 l bottle) and $10^{1}$ (one 10 l bucket) name errors, and their numbers are right.
+- The round 1 polish ("two adults") is fixed: "a couple of adults".
+- L3-01: the start and stop delays are given the right signs: reading = true − τ₁ + τ₂.
+- L2-08: the difference of the means is 0.06 s, and each range (0.4 s and 0.3 s) is at least five times it. The no-difference-shown wording follows the guardrail.
+- L3-04 and L3-05 follow the guardrails on outliers and overlapping intervals.
+- The solutions are symbolic first. The reading-uncertainty wording follows the guardrails.
 - The options fit 360 px.
-- Hash with --exercises --lang en at the start and the end: 5d821bf16c5ea413.
+- Hash with --exercises --lang en at the start and the end: 0316364d9101fcb8.
