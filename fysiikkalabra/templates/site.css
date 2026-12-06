@@ -185,7 +185,8 @@ article .katex svg{max-width:none;height:inherit;background:none;border:0;border
    opening, the large tile's place, then every course as a tile in a grid: the modules first, the school's own courses
    under the school's logo. A tile is one link: on its first row the icon (no square of its own: the tile is the square) before the
    code, under them the title and the whole Miksi question over the tile's width (teacher 2026-12-06, option A).
-   One column on a phone, two from 560 px, four from 1000 px; the
+   A tile's background is 60 % opaque, so the page's green shape shows through it (teacher 2026-12-06; the question
+   text keeps 7.8:1 over the shape, the large tile 7.3:1). One column on a phone, two from 560 px, four from 1000 px; the
    page may scroll (K1). Green is the brand and the interaction colour; copper (--copper, its text shade --copper-ink
    5:1 on the cream) is the accent, no new token (decision 4). The progress and the large tile's button are step 1b. */
 :root{--copper:#b85f2a;--copper-ink:#a3521f}
@@ -201,7 +202,7 @@ main.home+footer.bottom{margin-top:1.75rem}
 .home-intro .lead{font:400 clamp(1.0625rem,1rem + .25vw,1.1875rem)/1.45 var(--sans);color:var(--ink-2);max-width:none;margin:0;hyphens:manual}
 .tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem}
 .tiles>li{margin:0;display:flex;min-width:0}
-.tile{flex:1;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:start;align-items:center;gap:.3rem .6rem;min-height:44px;padding:.9rem 1rem;background:var(--surface);border:1px solid var(--line);border-radius:16px;color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.tile{flex:1;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:start;align-items:center;gap:.3rem .6rem;min-height:44px;padding:.9rem 1rem;background:rgb(255 255 255/60%);border:1px solid var(--line);border-radius:16px;color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s}
 .tile .mod-icon{grid-row:1;grid-column:1;display:block;width:32px;height:32px}
 .tile .mod-name{display:contents}   /* the code beside the icon, the title on its own row: both are the grid's own items */
 .tile .mod-name .mod-code{grid-row:1;grid-column:2;margin:0}
@@ -215,7 +216,7 @@ main.home+footer.bottom{margin-top:1.75rem}
 .tile:hover .mod-title,.tile:hover .tile-start-title{color:var(--accent-deep)}
 .tile:focus-visible{outline-offset:2px}
 /* the large tile's place: the first chapter, static; step 1b turns it into Aloita / Olet tässä without changing its height */
-.tile-start{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:.2rem;min-height:6.5rem;margin:0 0 .75rem;padding:1.1rem 1.25rem;background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 22%,var(--line))}
+.tile-start{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:.2rem;min-height:6.5rem;margin:0 0 .75rem;padding:1.1rem 1.25rem;background:color-mix(in srgb,var(--accent-soft) 60%,transparent);border-color:color-mix(in srgb,var(--accent) 22%,var(--line))}
 .tile-start-title{font:600 clamp(1.25rem,1.1rem + .7vw,1.625rem)/1.2 var(--serif);letter-spacing:-.01em;color:var(--ink)}
 /* the school's logo heads the school's own courses (teacher 2026-11-04: the name and the emblem on one row in black; K5: no other heading) */
 .mod-school{margin:1.75rem 0 .9rem}

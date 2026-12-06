@@ -32,6 +32,7 @@ Then in a browser, at 360, 390, 768, 1440 and 1920 px: no horizontal scroll, the
 questions not cut, header and tile targets at least 44 px, and at 390 x 844 the first module tile starts in the first
 screen; one column of tiles under 560 px, two from 560 px, four from 1000 px, the tiles of a row equally tall, in each tile the icon before the code on one
 row and the title and the question under them from the tile's left edge; the
+tiles' backgrounds are 60 % opaque; the
 page may scroll (B 287 K1), but at 1440 x 900 the large tile and every module's tile are in the first screen; hover
 and keyboard focus mark a tile.
 Exit status 1 on any failure."""
@@ -429,6 +430,9 @@ with sync_playwright() as pw:
                     pg.mouse.move(0, 0); pg.focus('.tiles .tile'); pg.keyboard.press("Shift+Tab"); pg.keyboard.press("Tab"); pg.wait_for_timeout(50)
                     foc = pg.evaluate("(() => { const a = document.activeElement, c = getComputedStyle(a); return [a.matches('.tiles .tile'), c.outlineStyle, parseFloat(c.outlineWidth)]; })()")
                     expect(f"{lang}: hover changes a tile's border and keyboard focus draws an outline on it", hov != rest and foc[0] and foc[1] != "none" and foc[2] >= 2, (rest, hov, foc))
+                if name == "index.html" and w == 1440:   # the tiles are 60 % opaque, so the page's green shape shows through (teacher 2026-12-06)
+                    al = pg.evaluate("[...document.querySelectorAll('.tile')].map(e => { const m = getComputedStyle(e).backgroundColor.match(/[\\d.]+/g); return m.length > 3 ? +m[m.length - 1] : 1; })")
+                    expect(f"{lang}: every tile's background is 60 % opaque", bool(al) and all(abs(a - 0.6) < 0.01 for a in al), sorted(set(al)))
                 if name == "index.html" and w == 390:
                     top = pg.evaluate("document.querySelector('.tiles .tile').getBoundingClientRect().top")
                     expect(f"{lang}: at 390 x 844 the first module tile starts in the first screen ({round(top)} px)", top < 844 - 60)
