@@ -129,7 +129,7 @@
     {
       "id": "fy1-7-L1-10",
       "level": 1,
-      "text": "An ordinary school classroom has a floor area of about $60\\,\\text{m}^2$. Estimate in your head the order of magnitude of the mass of the air in the room. The density of air is $1.29\\,\\text{kg/m}^3$.",
+      "text": "An ordinary school classroom has a floor area of about $60\\,\\text{m}^2$. The density of air is $1.29\\,\\text{kg/m}^3$. Estimate in your head the order of magnitude of the mass of the air in the room.",
       "kind": [
         "model",
         "reasoning"
@@ -140,7 +140,7 @@
       "choices": [
         {
           "text": "$10^{1}\\,\\text{kg}$",
-          "feedback": "Error: air is treated as almost weightless and its density is guessed as, say, $0.1\\,\\text{kg/m}^3$, giving $m = 18\\,\\text{kg}$. According to MAFY the density of air is $1.29\\,\\text{kg/m}^3$, so $1\\,\\text{m}^3$ of air has a mass of more than a kilogram."
+          "feedback": "Error: the height of the room was taken as $0.3\\,\\text{m}$ instead of $3\\,\\text{m}$ (ten times too small), giving $V = 18\\,\\text{m}^3$ and $m \\approx 2.3 \\cdot 10^{1}\\,\\text{kg}$. A classroom is not as high as a skirting board."
         },
         {
           "text": "$10^{2}\\,\\text{kg}$",

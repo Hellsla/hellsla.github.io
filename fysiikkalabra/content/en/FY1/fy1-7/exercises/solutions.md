@@ -427,7 +427,7 @@ A reliable identification needs other properties, such as colour, transparency, 
 **Principle:** Air has a density, so the mass of an amount of air is density times volume, $m = \rho V$. An order-of-magnitude estimate needs no exact dimensions: it is enough that the volume and the density are of the right power of ten.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
-**Assumptions.** Floor area $A = 60\,\text{m}^2$ (given). Room height $h \approx 3\,\text{m}$ (everyday experience: a door is about $2\,\text{m}$ high and the ceiling is about half a door height above the door, so $h \approx 3\,\text{m}$; a reasonable range is $2.5\ldots3.5\,\text{m}$). Density of air $\rho = 1.29\,\text{kg/m}^3$ (MAFY, normal pressure and $0\,{}^\circ\text{C}$; a room is warmer, and at $15\,{}^\circ\text{C}$ MAFY gives $1.226\,\text{kg/m}^3$).
+**Assumptions.** Floor area $A = 60\,\text{m}^2$ (given). Room height $h \approx 3\,\text{m}$ (everyday experience: a door is about $2\,\text{m}$ high and the ceiling is about half a door height above the door, so $h \approx 3\,\text{m}$; a reasonable range is $2.5\ldots3.5\,\text{m}$). Density of air $\rho = 1.29\,\text{kg/m}^3$ (given; normal pressure and $0\,{}^\circ\text{C}$; a room is warmer, and at $15\,{}^\circ\text{C}$ MAFY gives $1.226\,\text{kg/m}^3$).
 
 **Formula in symbols.** $V = A\,h$ and $m = \rho V = \rho A h$.
 

@@ -129,7 +129,7 @@
     {
       "id": "fy1-7-L1-10",
       "level": 1,
-      "text": "Koulun tavallisen luokkahuoneen lattia-ala on noin $60\\,\\text{m}^2$. Arvioi ensin päässä, minkä suuruusluokan massa huoneen ilmalla on. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$.",
+      "text": "Koulun tavallisen luokkahuoneen lattia-ala on noin $60\\,\\text{m}^2$. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$. Arvioi ensin päässä, minkä suuruusluokan massa huoneen ilmalla on.",
       "kind": [
         "model",
         "reasoning"
@@ -140,7 +140,7 @@
       "choices": [
         {
           "text": "$10^{1}\\,\\text{kg}$",
-          "feedback": "Virhe: ilmaa pidetään lähes painottomana ja tiheydeksi arvataan vaikkapa $0{,}1\\,\\text{kg/m}^3$, jolloin $m = 18\\,\\text{kg}$. MAFYn mukaan ilman tiheys on $1{,}29\\,\\text{kg/m}^3$, joten $1\\,\\text{m}^3$ ilmaa on yli kilon massainen."
+          "feedback": "Virhe: huoneen korkeudeksi on otettu $0{,}3\\,\\text{m}$ eikä $3\\,\\text{m}$ (kymmenen kertaa liian pieni), jolloin $V = 18\\,\\text{m}^3$ ja $m \\approx 2{,}3 \\cdot 10^{1}\\,\\text{kg}$. Luokkahuone ei ole jalkalistan korkuinen."
         },
         {
           "text": "$10^{2}\\,\\text{kg}$",
