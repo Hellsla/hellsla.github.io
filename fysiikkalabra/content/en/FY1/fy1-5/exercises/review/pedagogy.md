@@ -1,17 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: eb884e16c2ccb082
+VERDICT: PASS
+CONTENT-HASH: 6ae4cd34f5979f28
+SCOPE: delta added-exercise from 13dfd642d53caeba base a8afc1694213
 
 ## Blocking
-- exercises.json fy1-5-L2-09, choice $10^{7}\,\text{s}$ feedback — the error now computes ($36\cdot3600\cdot60\approx7.8\cdot10^{6}\,\text{s}$), but "a speed of only about $0.03\,\text{km/h}$" is wrong: $180\,\text{km}/(7.8\cdot10^{6}\,\text{s})\approx0.083\,\text{km/h}$ (and $10^{7}\,\text{s}$ gives $0.065\,\text{km/h}$) — write "about $0.08\,\text{km/h}$".
-- Same item, reason "Walking speed is about $5\,\text{m/s}$" feedback — it says the reasoning leads to option $10^{4}\,\text{s}$ with $3.6\cdot10^{4}\,\text{s}$, but by the solution's own rule (factor above 3 rounds up) that is $10^{5}\,\text{s}$, the correct option; the consequence contradicts the option map — fix: say it gives $3.6\cdot10^{4}\,\text{s}$, only $10\,\text{h}$, and that the speed is $18\,\text{km/h}$, a cyclist, not a walker.
 
 ## Polish
-- Round 1 polish fixed: the snail remark, the 36 h vs 36 min wording of the $10^{3}$ option, the Reasonableness sentence.
-- The $10^{4}\,\text{s}$ feedback ("$3.6\,\text{h}$, about $1.3\cdot10^{4}\,\text{s}$") is fine.
+- None.
 
 ## Checked
-- Level 2 fits: t = s/v, hour to second conversion, an assumed speed; no repeat of the worked example.
-- Rules: 4…6 km/h gives 1.1…1.6·10^5 s (R2); reference mantissa 1.3 (R1).
-- Options $10^{3}$ (60 for 3600) and $10^{4}$ (50 km/h) compute correctly.
-- Reasons product and unit omission name real errors with correct consequences.
-- Solution has all seven steps; options and reasons fit 360 px.
+- Round 2 fixes verified: the 10^7 s option now says about 0.08 km/h (180 km / 2160 h = 0.083); correct.
+- The 5 m/s reason now gives about 10 h (3.6e4 s), under a third of 36 h; it names the cyclist speed 18 km/h and admits the result rounds to the same power of ten, which matches the solution's rule (R2 reasoning guard).
+- 10^3 option: 36*60 = 2160 s, 650 km/h correct; 10^4 option: 50 km/h gives 3.6 h = 1.3e4 s, correct.
+- Level 2 fits (t = s/v, unit conversion, assumed speed); no repeat of the worked example; adds a type-5 estimation to a set of calculation tasks.
+- Assumption range 4...6 km/h gives 1.1...1.6e5 s; reference mantissa 1.3 (R1, R2 hold).
+- Reasons (t = sv, hours read as seconds) name real errors with computed consequences.
+- Solution has all steps, principle explained, conversion shown.
+- Options and reasons are short and fit 360 px.

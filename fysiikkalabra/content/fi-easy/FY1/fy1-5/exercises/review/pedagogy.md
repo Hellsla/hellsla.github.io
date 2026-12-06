@@ -1,15 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 7ae2c6e27a01a6ef
+VERDICT: PASS
+CONTENT-HASH: f65f193ec6270d68
+SCOPE: delta added-exercise from 6a399b982c551e10 base a8afc1694213
 
 ## Blocking
-- exercises.json fy1-5-L2-09, option 10^7 s feedback — round 1 fix is only half right: $36\cdot3600\cdot60\approx7{,}8\cdot10^{6}\,\text{s}$ does give 10^7, but "vauhdin vain noin 0,03 km/h" is wrong: $180\,\text{km}/(2160\,\text{h})=0{,}083\,\text{km/h}$. Fix: "noin 0,08 km/h".
-- Same exercise, reason 4 ("5 m/s") feedback — says the reasoning "johtaisi vaihtoehtoon 10^4" with $t=3{,}6\cdot10^{4}\,\text{s}$. Mantissa 3,6 is over 3, so it rounds to 10^5, the correct option; the stated link is false. Fix: "Silloin $t=180\,000\,\text{m}/5\,\text{m/s}=3{,}6\cdot10^{4}\,\text{s}$, ja vauhti 5 m/s on 18 km/h, pyöräilyvauhti, ei kävelyä"; drop the option claim.
+(none)
 
 ## Polish
-- Option 10^3 feedback now names the minute conversion; add $36\cdot60=2160\,\text{s}$ explicitly (it says "36·60 ≈ 2·10^3", fine, but the unit of 2160 is minutes, not seconds: "tunnit minuiteiksi").
-- Reason 4 can be answered correctly with option 10^5 (a wrong reason with the right answer): intended, but the feedback should say so.
+- exercises.json fy1-5-L2-09, option 10^3 feedback — "36 · 60 ≈ 2 · 10^3" is hours converted to minutes (2160 min), not seconds; say "tunnit on muunnettu minuuteiksi (36 · 60 = 2160) ja luku on luettu sekunneiksi".
+- Reason 4 ("5 m/s") can go with the correct option 10^5; the feedback already says the reasoning is wrong, but one clause such as "vaikka vastaus 10^5 voi sattua oikeaksi" would make the point explicit.
+- Solution "Mallivastaus: Aika saadaan matkasta ja vauhdista. Lasku tehdään vaihe vaiheelta." is filler; could be dropped.
 
 ## Checked
-- Round 1: "etanan vauhti" removed; 10^4 (50 km/h gives 1,3·10^4 s) and 10^3 (about 650 km/h) verified.
-- R1: reference mantissa 1,3; R2: 4…6 km/h gives 1,1…1,6·10^5 s.
-- Level 2, kinds mixed, solution has seven steps; options short for 360 px.
+- Round 2 fixes verified: 10^7 option now "0,08 km/h" (180 km / 2160 h = 0,083); reason 4 no longer claims a link to 10^4 and computes 3,6·10^4 s = 10 h, 5 m/s = 18 km/h.
+- Each wrong option has a nameable error: 10^3 (unit conversion by 60), 10^4 (car speed 50 km/h gives 1,3·10^4 s), 10^7 (double conversion 7,8·10^6 s); feedback computes the consequence.
+- R1: reference mantissa 1,3 (not 2,5...3,5). R2: 4...6 km/h gives 1,08...1,62·10^5 s, always 10^5.
+- Reasons: t = sv (unit km²/h), missing 3600, speed unit confusion; each a real misconception with repairing feedback.
+- Level 2 fits (assumption, two-step conversion, order of magnitude); no repeat of the Voyager example or other exercises; kind mix in set good.
+- Solution has the seven stages, symbolic first, check with the 4...6 km/h range.
+- Options are short for 360 px; reasons are one to two lines.
