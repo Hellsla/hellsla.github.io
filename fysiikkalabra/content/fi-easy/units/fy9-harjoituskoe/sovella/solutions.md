@@ -399,6 +399,153 @@ Kaiken kaikkiaan pomppukorkeus saadaan noin $1\,\text{cm}$:n tarkkuudella. Suuri
 - a-kohdassa lämpötilan asettaminen lämpökaapissa tai kylmässä ulkoilmassa, kun lämpötila mitataan pallosta.
 - d-kohdassa parannuksena valoportti tai nopeampi kuvanopeus.
 
+## fy9-harjoituskoe-s11
+
+### a)
+**Annettu:** kierrokset $N = 400$, halkaisija $d = 2{,}0\,\text{cm}$, taajuus $f = 50\,\text{Hz}$, jännitteen huippuarvo $e_0 = 0{,}75\,\text{V}$
+**Kysytty:** magneettivuon tiheyden huippuarvo $B_0$
+**Periaate:** Magneettivuon tiheys vaihtelee, joten hakukäämin läpi kulkeva vuo muuttuu. Induktiolain mukaan jännite on suoraan verrannollinen vuon muutosnopeuteen. Kun $B = B_0 \sin(2\pi f t)$, vuon muutosnopeus on suurimmillaan $B_0 A \cdot 2\pi f$. Jokainen kierros lisää jännitteeseen yhtä paljon.
+**Kaava:** $e_0 = N B_0 A \cdot 2\pi f$, joten $B_0 = \dfrac{e_0}{N A \cdot 2\pi f}$, missä $A = \pi\left(\dfrac{d}{2}\right)^2$
+**Muunnokset:** $d = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$, joten $A = \pi \cdot (0{,}010\,\text{m})^2 = 3{,}14 \cdot 10^{-4}\,\text{m}^2$ ja $2\pi f = 2\pi \cdot 50\,\text{s}^{-1} = 314\,\text{s}^{-1}$.
+**Sijoitus:** $$
+\begin{aligned}
+B_0 &= \dfrac{0{,}75\,\text{V}}{400 \cdot 3{,}14 \cdot 10^{-4}\,\text{m}^2 \cdot 314\,\text{s}^{-1}} \\
+&= 0{,}0190\,\dfrac{\text{V} \cdot \text{s}}{\text{m}^2} \\
+&= 0{,}0190\,\text{T}
+\end{aligned}
+$$
+**Vastaus:** $B_0 \approx 19\,\text{mT}$, kaksi merkitsevää numeroa kuten jännitteessä ja halkaisijassa.
+**Järkevyys:** Tulos on noin $400$ kertaa Maan magneettikentän suuruus ($\approx 50\,\mu\text{T}$). Se sopii voimakkaalle laboratoriokäämille. Yksiköt täsmäävät: $1\,\text{V} \cdot \text{s}/\text{m}^2 = 1\,\text{T}$.
+
+### b)
+**Kysytty:** vuon tiheyden $B(t)$ ja hakukäämin jännitteen $e(t)$ kuvaajat samalla aika-akselilla sekä kuvaajien välinen ero
+**Kuvaaja:** Jakso on $T = \dfrac{1}{f} = \dfrac{1}{50\,\text{Hz}} = 20\,\text{ms}$, joten $40\,\text{ms}$ sisältää kaksi jaksoa. Ylempi kuvaaja on siniaalto $B = 19\,\text{mT} \cdot \sin(2\pi f t)$. Alemman kuvaajan jännite lasketaan induktiolailla $e = -N \dfrac{\Delta \Phi}{\Delta t}$. Tässä se on $e = -N A\,\dfrac{\Delta B}{\Delta t}$. Jännite on siis $B(t)$-kuvaajan kulmakertoimen vastaluku kerrottuna vakiolla $NA$. Silloin $e = -0{,}75\,\text{V} \cdot \cos(2\pi f t)$. Pystyakselit ovat erilaiset, mutta aika-akseli on yhteinen. Katkoviivat näyttävät, että jännite on nolla $B$:n huipuilla. Ne näyttävät myös, että jännitteen itseisarvo on suurimmillaan, kun $B$ kulkee nollan kautta.
+
+<svg data-fig="fy9-harjoituskoe-s11-graph" viewBox="0 0 600 560" role="img" aria-label="Kaksi kuvaajaa samalla aika-akselilla nollasta neljäänkymmeneen millisekuntiin. Ylempi kuvaaja: magneettivuon tiheys B milliteslina on siniaalto. Sen huippuarvo on 19 mT ja jakso 20 ms. Alempi kuvaaja: hakukäämin jännite e voltteina on kosinin muotoinen aalto. Sen huippuarvo on 0,75 V, ja hetkellä nolla jännite on miinus 0,75 V. Jännite on nolla, kun B on suurimmillaan tai pienimmillään (5, 15, 25 ja 35 ms). Jännitteen itseisarvo on suurimmillaan, kun B on nolla (0, 10, 20, 30 ja 40 ms). Katkoviivat yhdistävät kuvaajat." style="max-width:100%;font-size:24px">
+  <line x1="140" y1="190" x2="140" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="190" y1="190" x2="190" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="240" y1="190" x2="240" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="290" y1="190" x2="290" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="340" y1="190" x2="340" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="390" y1="190" x2="390" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="440" y1="190" x2="440" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="490" y1="190" x2="490" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="174.5" x2="490" y2="174.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="55.5" x2="490" y2="55.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="190" x2="90" y2="115" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="89" y1="115" x2="504" y2="115" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M516,115 L503,121 L503,109 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="116" x2="90" y2="26" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M90,14 L96,27 L84,27 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="140" y1="115" x2="140" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="190" y1="115" x2="190" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="173.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="240" y1="115" x2="240" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="290" y1="115" x2="290" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="273.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20$</div></foreignObject>
+  <line x1="340" y1="115" x2="340" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="390" y1="115" x2="390" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="373.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$30$</div></foreignObject>
+  <line x1="440" y1="115" x2="440" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="490" y1="115" x2="490" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="473.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$40$</div></foreignObject>
+  <line x1="83" y1="174.5" x2="90" y2="174.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="33" y="160" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">${-}19$</div></foreignObject>
+  <line x1="83" y1="115" x2="90" y2="115" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="83" y1="55.5" x2="90" y2="55.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="45" y="41" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$19$</div></foreignObject>
+  <foreignObject x="522" y="100.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{ms})$</div></foreignObject>
+  <foreignObject x="104" y="5.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$B\ (\text{mT})$</span></div></foreignObject>
+  <line x1="140" y1="480" x2="140" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="190" y1="480" x2="190" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="240" y1="480" x2="240" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="290" y1="480" x2="290" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="340" y1="480" x2="340" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="390" y1="480" x2="390" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="440" y1="480" x2="440" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="490" y1="480" x2="490" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="464" x2="490" y2="464" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="346" x2="490" y2="346" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="480" x2="90" y2="405" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="89" y1="405" x2="504" y2="405" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M516,405 L503,411 L503,399 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="406" x2="90" y2="316" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M90,304 L96,317 L84,317 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="140" y1="405" x2="140" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="190" y1="405" x2="190" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="173.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="240" y1="405" x2="240" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="290" y1="405" x2="290" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="273.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20$</div></foreignObject>
+  <line x1="340" y1="405" x2="340" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="390" y1="405" x2="390" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="373.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$30$</div></foreignObject>
+  <line x1="440" y1="405" x2="440" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="490" y1="405" x2="490" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="473.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$40$</div></foreignObject>
+  <line x1="83" y1="464" x2="90" y2="464" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="8" y="449.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">${-}0{,}75$</div></foreignObject>
+  <line x1="83" y1="405" x2="90" y2="405" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="83" y1="346" x2="90" y2="346" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="20" y="331.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}75$</div></foreignObject>
+  <foreignObject x="522" y="390.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{ms})$</div></foreignObject>
+  <foreignObject x="80" y="273.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$e\ (\text{V})$</div></foreignObject>
+  <polyline points="90,115 92.5,110.5 95,105.5 97.5,101 100,96.5 102.5,92.5 105,88 107.5,84 110,80 112.5,76.5 115,73 117.5,70 120,67 122.5,64.5 125,62 127.5,60 130,58.5 132.5,57.5 135,56.5 137.5,56 140,55.5 142.5,56 145,56.5 147.5,57.5 150,58.5 152.5,60 155,62 157.5,64.5 160,67 162.5,70 165,73 167.5,76.5 170,80 172.5,84 175,88 177.5,92.5 180,96.5 182.5,101 185,105.5 187.5,110.5 190,115 192.5,119.5 195,124.5 197.5,129 200,133.5 202.5,137.5 205,142 207.5,146 210,150 212.5,153.5 215,157 217.5,160 220,163 222.5,165.5 225,168 227.5,170 230,171.5 232.5,172.5 235,173.5 237.5,174 240,174.5 242.5,174 245,173.5 247.5,172.5 250,171.5 252.5,170 255,168 257.5,165.5 260,163 262.5,160 265,157 267.5,153.5 270,150 272.5,146 275,142 277.5,137.5 280,133.5 282.5,129 285,124.5 287.5,119.5 290,115 292.5,110.5 295,105.5 297.5,101 300,96.5 302.5,92.5 305,88 307.5,84 310,80 312.5,76.5 315,73 317.5,70 320,67 322.5,64.5 325,62 327.5,60 330,58.5 332.5,57.5 335,56.5 337.5,56 340,55.5 342.5,56 345,56.5 347.5,57.5 350,58.5 352.5,60 355,62 357.5,64.5 360,67 362.5,70 365,73 367.5,76.5 370,80 372.5,84 375,88 377.5,92.5 380,96.5 382.5,101 385,105.5 387.5,110.5 390,115 392.5,119.5 395,124.5 397.5,129 400,133.5 402.5,137.5 405,142 407.5,146 410,150 412.5,153.5 415,157 417.5,160 420,163 422.5,165.5 425,168 427.5,170 430,171.5 432.5,172.5 435,173.5 437.5,174 440,174.5 442.5,174 445,173.5 447.5,172.5 450,171.5 452.5,170 455,168 457.5,165.5 460,163 462.5,160 465,157 467.5,153.5 470,150 472.5,146 475,142 477.5,137.5 480,133.5 482.5,129 485,124.5 487.5,119.5 490,115" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="90,464 92.5,464 95,463.5 97.5,462.5 100,461.5 102.5,459.5 105,458 107.5,455.5 110,453 112.5,450 115,447 117.5,443.5 120,440 122.5,436 125,432 127.5,427.5 130,423.5 132.5,419 135,414.5 137.5,409.5 140,405 142.5,400.5 145,395.5 147.5,391 150,386.5 152.5,382.5 155,378 157.5,374 160,370 162.5,366.5 165,363 167.5,360 170,357 172.5,354.5 175,352 177.5,350.5 180,348.5 182.5,347.5 185,346.5 187.5,346 190,346 192.5,346 195,346.5 197.5,347.5 200,348.5 202.5,350.5 205,352 207.5,354.5 210,357 212.5,360 215,363 217.5,366.5 220,370 222.5,374 225,378 227.5,382.5 230,386.5 232.5,391 235,395.5 237.5,400.5 240,405 242.5,409.5 245,414.5 247.5,419 250,423.5 252.5,427.5 255,432 257.5,436 260,440 262.5,443.5 265,447 267.5,450 270,453 272.5,455.5 275,458 277.5,459.5 280,461.5 282.5,462.5 285,463.5 287.5,464 290,464 292.5,464 295,463.5 297.5,462.5 300,461.5 302.5,459.5 305,458 307.5,455.5 310,453 312.5,450 315,447 317.5,443.5 320,440 322.5,436 325,432 327.5,427.5 330,423.5 332.5,419 335,414.5 337.5,409.5 340,405 342.5,400.5 345,395.5 347.5,391 350,386.5 352.5,382.5 355,378 357.5,374 360,370 362.5,366.5 365,363 367.5,360 370,357 372.5,354.5 375,352 377.5,350.5 380,348.5 382.5,347.5 385,346.5 387.5,346 390,346 392.5,346 395,346.5 397.5,347.5 400,348.5 402.5,350.5 405,352 407.5,354.5 410,357 412.5,360 415,363 417.5,366.5 420,370 422.5,374 425,378 427.5,382.5 430,386.5 432.5,391 435,395.5 437.5,400.5 440,405 442.5,409.5 445,414.5 447.5,419 450,423.5 452.5,427.5 455,432 457.5,436 460,440 462.5,443.5 465,447 467.5,450 470,453 472.5,455.5 475,458 477.5,459.5 480,461.5 482.5,462.5 485,463.5 487.5,464 490,464" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="140" y1="55.5" x2="140" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="190" y1="115" x2="190" y2="346" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="240" y1="174.5" x2="240" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="340" y1="55.5" x2="340" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="390" y1="115" x2="390" y2="346" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="440" y1="174.5" x2="440" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+</svg>
+
+**Mallivastaus:** Vuon tiheys ja jännite ovat saman jakson siniaaltoja. Jännitteen vaihe on kuitenkin neljänneksen jaksoa eli $5\,\text{ms}$ erilainen. Syy on induktiolaissa. Jännite ei riipu vuon tiheyden arvosta vaan sen muutosnopeudesta eli $B(t)$-kuvaajan kulmakertoimesta. Kuvaajan huipulla ($5\,\text{ms}$, $15\,\text{ms}$, …) tangentti on vaakasuora. Silloin muutosnopeus ja jännite ovat nolla. Nollakohdassa ($0$, $10\,\text{ms}$, …) kuvaaja on jyrkimmillään. Silloin jännite on suurimmillaan, $\pm 0{,}75\,\text{V}$. Kun $B$ kasvaa, jännite on negatiivinen. Kun $B$ pienenee, jännite on positiivinen. Merkin saa valita toisinkin, kunhan vaihe-ero on neljännesjakso.
+
+### c)
+**Annettu:** $f = 50\,\text{Hz}$, $d = 2{,}0\,\text{cm}$, langan poikkipinta-ala $A_\text{l} = 1{,}0\,\text{mm}^2$, $\rho = 2{,}65 \cdot 10^{-8}\,\Omega \cdot \text{m}$, $B_0 = 19\,\text{mT}$ (a-kohta)
+**Kysytty:** renkaassa sisäenergiaksi muuttuva keskimääräinen teho $P$
+**Periaate:** Rengas on yksi kierros samassa kentässä kuin hakukäämi. Sen jännite on siis induktiojännite, kun $N = 1$. Jännite ajaa renkaassa virran, ja sähköenergia muuttuu renkaan sisäenergiaksi. Vaihtovirran keskimääräinen teho lasketaan tehollisella jännitteellä, koska huippuarvo on voimassa vain hetken jokaisella jaksolla.
+**Kaava:** $e_0' = B_0 A \cdot 2\pi f$, $e_\text{eff} = \dfrac{e_0'}{\sqrt{2}}$, $R = \rho \dfrac{\pi d}{A_\text{l}}$ ja $P = \dfrac{e_\text{eff}^2}{R}$, joten $P = \dfrac{(B_0 A \cdot 2\pi f)^2}{2R}$
+**Muunnokset:** $A_\text{l} = 1{,}0\,\text{mm}^2 = 1{,}0 \cdot 10^{-6}\,\text{m}^2$. Renkaan pituus on ympyrän kehä $\pi d = \pi \cdot 0{,}020\,\text{m} = 0{,}0628\,\text{m}$. Lopuksi $1\,\text{W} = 10^3\,\text{mW}$.
+**Sijoitus:** $$
+\begin{aligned}
+R &= 2{,}65 \cdot 10^{-8}\,\Omega \cdot \text{m} \cdot \dfrac{0{,}0628\,\text{m}}{1{,}0 \cdot 10^{-6}\,\text{m}^2} \\
+&= 1{,}67 \cdot 10^{-3}\,\Omega
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+e_0' &= 0{,}019\,\text{T} \cdot 3{,}14 \cdot 10^{-4}\,\text{m}^2 \cdot 314\,\text{s}^{-1} \\
+&= 1{,}88 \cdot 10^{-3}\,\text{V}
+\end{aligned}
+$$ sekä $$
+\begin{aligned}
+P &= \dfrac{\left(\dfrac{1{,}88 \cdot 10^{-3}\,\text{V}}{\sqrt{2}}\right)^2}{1{,}67 \cdot 10^{-3}\,\Omega} \\
+&= 1{,}06 \cdot 10^{-3}\,\text{W}
+\end{aligned}
+$$
+**Vastaus:** $P \approx 1{,}1\,\text{mW}$, kaksi merkitsevää numeroa kuten a-kohdan tuloksessa ja halkaisijassa.
+**Järkevyys:** Renkaan jännite on hakukäämin jännite jaettuna kierrosluvulla: $\dfrac{0{,}75\,\text{V}}{400} = 1{,}9\,\text{mV}$. Rengas on yksi kierros, ja kaikki muu on samaa. Jännite on pieni, mutta myös resistanssi on pieni. Siksi renkaassa kulkee virta $I_\text{eff} = \dfrac{e_\text{eff}}{R} \approx 0{,}8\,\text{A}$. Teho on vain noin milliwatti, joten rengas lämpenee hitaasti.
+
+### d)
+**Kysytty:** induktiovirran suunta, vuon muutoksen vastustuksen luonne ja energian lähde
+**Periaate:** Lenzin laki: induktiovirran oma magneettikenttä vastustaa vuon muutosta, joka synnyttää virran. Virran suunta saadaan kentän suunnasta oikean käden säännöllä.
+**Mallivastaus:** Ulkoinen kenttä osoittaa ylöspäin ja vahvistuu. Silloin renkaan läpi kulkeva vuo kasvaa ylöspäin. Lenzin lain mukaan renkaan virta vastustaa kasvua, joten sen oma kenttä osoittaa renkaan sisällä alaspäin. Oikean käden säännön mukaan alaspäin osoittavan kentän synnyttää virta, joka kiertää ylhäältä katsottuna myötäpäivään. Kun kenttä pienenee, virran suunta kääntyy.
+
+Rengas ei kumoa vuon muutosta kokonaan. Virta syntyy vain siksi, että kokonaisvuo muuttuu. Jos renkaan oma kenttä pitäisi kokonaisvuon vakiona, virran syy katoaisi. Oma kenttä on pieni ulkoiseen kenttään verrattuna, joten kokonaisvuo muuttuu edelleen. Renkaan sisäenergia on peräisin kentän lähteestä. Vaihtovirtakäämi ottaa virtalähteestä hieman enemmän energiaa kuin ilman rengasta. Jos induktiovirran kenttä vahvistaisi vuon muutosta, virta kasvaisi itsestään ja energiaa syntyisi tyhjästä. Se rikkoisi energian säilymisen.
+
+### Yleisiä virheitä
+- a-kohdassa halkaisija $2{,}0\,\text{cm}$ sijoitetaan säteenä, jolloin pinta-ala on nelinkertainen ja $B_0$ neljäsosa oikeasta.
+- a-kohdassa unohdetaan kierrosluku $N$ tai kulmataajuuden kerroin $2\pi$ ($f$ sijoitetaan sellaisenaan).
+- b-kohdassa jännitteen kuvaaja piirretään samaan vaiheeseen vuon tiheyden kanssa, vaikka jännite riippuu vuon muutosnopeudesta, ei vuosta.
+- c-kohdassa teho lasketaan huippujännitteellä, $P = \tfrac{e_0'^2}{R}$, jolloin tulos on kaksinkertainen.
+- d-kohdassa sanotaan, että induktiovirran kenttä ”vastustaa ulkoista kenttää” sen sijaan, että se vastustaa kentän muutosta. Kentän pienentyessä virran kenttä on saman suuntainen kuin ulkoinen kenttä.
+
+### Hyväksytään myös
+- a-kohdassa tulos $0{,}019\,\text{T}$ tai $1{,}9 \cdot 10^{-2}\,\text{T}$.
+- c-kohdassa teho $P = I_\text{eff}^2 R$ tai $P = e_\text{eff} I_\text{eff}$, kun virta lasketaan ensin: $I_\text{eff} \approx 0{,}80\,\text{A}$ ja $P \approx 1{,}1\,\text{mW}$. Jos resistanssi pyöristetään arvoon $1{,}7\,\text{m}\Omega$, teho on noin $1{,}0\,\text{mW}$.
+- d-kohdassa suunnan kuvaus ilman sanaa ”myötäpäivään”, esimerkiksi ”virran kenttä osoittaa alas, ja virta kiertää oikean käden säännön mukaan sen ympäri”, kun kiertosuunta on oikea.
+
 ## fy9-harjoituskoe-s8
 
 ### a)

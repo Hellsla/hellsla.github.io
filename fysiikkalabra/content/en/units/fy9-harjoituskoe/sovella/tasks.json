@@ -961,6 +961,145 @@
       }
     },
     {
+      "id": "fy9-harjoituskoe-s11",
+      "title": "Part II: A search coil and an aluminium ring",
+      "source": "example",
+      "source_note": "The coils, the ring and the numbers have been chosen to be realistic, but they are not a measurement.",
+      "text": "In a physics lab, an alternating-current coil produces a vertical magnetic field inside it. The flux density of the field is $B = B_0 \\sin(2\\pi f t)$ and its frequency is $f = 50\\,\\text{Hz}$. In the region under consideration the field is approximately uniform. The field is measured with a search coil that has $400$ turns and a diameter of $2.0\\,\\text{cm}$. The plane of the search coil is horizontal. An oscilloscope shows that the peak value of the voltage of the search coil is $0.75\\,\\text{V}$.\n\nIn place of the search coil, a horizontal aluminium ring is placed at the same spot. The diameter of the ring is $2.0\\,\\text{cm}$ and the cross-sectional area of its wire is $1.0\\,\\text{mm}^2$. The resistivity of aluminium is $2.65 \\cdot 10^{-8}\\,\\Omega \\cdot \\text{m}$. The ring is one closed turn, and the magnetic field of its own current is ignored.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "What is the peak value $B_0$ of the magnetic flux density?",
+          "answer": {
+            "value": 19.0,
+            "unit": "mT",
+            "tolerance": 0.02
+          },
+          "criteria": [
+            {
+              "text": "The area of the search coil is calculated from the diameter, $A = \\pi\\left(\\tfrac{d}{2}\\right)^2 \\approx 3.1 \\cdot 10^{-4}\\,\\text{m}^2$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "The peak value $e_0 = N B_0 A \\cdot 2\\pi f$, from which $B_0 = \\dfrac{e_0}{N A \\cdot 2\\pi f}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$B_0 \\approx 19\\,\\text{mT}$, two significant figures like the voltage and the diameter."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "graph",
+          "points": 4,
+          "text": "Draw, on the same time axis for a period of two cycles, about $40\\,\\text{ms}$, the graph of the magnetic flux density $B$ and the graph of the voltage of the search coil. Mark the peak values on both. Explain the difference between the graphs.",
+          "criteria": [
+            {
+              "key": "graph_axes",
+              "points": 1,
+              "detail": "Time $t\\ (\\text{ms})$ on the horizontal axis, $0$–$40\\,\\text{ms}$, with the same scale for both graphs; $B\\ (\\text{mT})$ and the voltage $e\\ (\\text{V})$ on the vertical axes."
+            },
+            {
+              "text": "The flux density is a sine wave with a period of $20\\,\\text{ms}$ and a peak value of $19\\,\\text{mT}$.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "The voltage is a wave of the same period with a peak value of $0.75\\,\\text{V}$, shifted by a quarter of a period ($5\\,\\text{ms}$): the voltage is zero when $B$ is at its maximum or minimum, and at its greatest when $B = 0$. The sign of the voltage may depend on the chosen positive direction.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Justifies the difference: the voltage depends on the rate of change of the flux density, that is on the slope of the graph of $B(t)$, which is zero at the peaks and greatest at the zeros.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "How much power is converted into internal energy in the ring on average?",
+          "answer": {
+            "value": 1.06,
+            "unit": "mW",
+            "tolerance": 0.06
+          },
+          "criteria": [
+            {
+              "text": "The ring is one turn in the same field, so its peak voltage is $e_0' = A \\cdot 2\\pi f B_0 \\approx 1.9\\,\\text{mV}$, and the power is calculated with the rms value $e_0'/\\sqrt{2}$.",
+              "tag": "transfer",
+              "points": 1
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$R = \\rho \\dfrac{\\pi d}{A_\\text{w}}$ and $P = \\dfrac{e_\\text{eff}^2}{R}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$R = 1.67\\,\\text{m}\\Omega$, $e_\\text{eff} = 1.33\\,\\text{mV}$ and $P = \\dfrac{(1.33\\,\\text{mV})^2}{1.67\\,\\text{m}\\Omega}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$P \\approx 1.1\\,\\text{mW}$; the milli and micro units are converted, two significant figures."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 4,
+          "text": "At a moment when the magnetic flux density points upwards and is increasing, the ring is viewed from above. In which direction does the current of the ring circulate, and why? Why does the current not stop the flux from changing altogether, and where does the internal energy of the ring come from?",
+          "criteria": [
+            {
+              "text": "Lenz's law: the magnetic field of the induced current opposes the change of the flux. The flux upwards is increasing, so the ring's own field points downwards inside the ring.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "By the right-hand rule the current circulates clockwise as seen from above.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "The current exists only because the flux changes, and the ring's own field opposes the change but does not cancel it, so the total flux and the current keep changing.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "The internal energy comes from the source of the field (the power supply of the alternating-current coil); if the induced current strengthened the change, energy would be created from nothing.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "skills": [
+        "fy7-5",
+        "fy7-6",
+        "fy7-7",
+        "fy6-6"
+      ],
+      "links": {
+        "transfer": "fy7-7",
+        "math": "fy7-7",
+        "graph": "fy7-5",
+        "concept": "fy7-6",
+        "communication": "fy7-6"
+      }
+    },
+    {
       "id": "fy9-harjoituskoe-s8",
       "title": "Part III: Falling coffee filters",
       "source": "example",

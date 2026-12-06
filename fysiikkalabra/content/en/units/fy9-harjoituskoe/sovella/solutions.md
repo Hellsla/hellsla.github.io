@@ -399,6 +399,153 @@ Overall the bounce height is obtained to a precision of about $1\,\text{cm}$. Th
 - In part a setting the temperature in a warming cabinet or in cold outdoor air, when the temperature is measured from the ball.
 - In part d a light gate or a higher frame rate as an improvement.
 
+## fy9-harjoituskoe-s11
+
+### a)
+**Given:** number of turns $N = 400$, diameter $d = 2.0\,\text{cm}$, frequency $f = 50\,\text{Hz}$, peak value of the voltage $e_0 = 0.75\,\text{V}$
+**Find:** the peak value $B_0$ of the magnetic flux density
+**Principle:** The alternating flux density changes the flux through the search coil, and by the law of induction the voltage is directly proportional to the rate of change of the flux. When $B = B_0 \sin(2\pi f t)$, the greatest rate of change of the flux is $B_0 A \cdot 2\pi f$, and every turn adds the same amount to the voltage.
+**Formula:** $e_0 = N B_0 A \cdot 2\pi f$, so $B_0 = \dfrac{e_0}{N A \cdot 2\pi f}$, where $A = \pi\left(\dfrac{d}{2}\right)^2$
+**Conversions:** $d = 2.0\,\text{cm} = 0.020\,\text{m}$, so $A = \pi \cdot (0.010\,\text{m})^2 = 3.14 \cdot 10^{-4}\,\text{m}^2$ and $2\pi f = 2\pi \cdot 50\,\text{s}^{-1} = 314\,\text{s}^{-1}$.
+**Substitution:** $$
+\begin{aligned}
+B_0 &= \dfrac{0.75\,\text{V}}{400 \cdot 3.14 \cdot 10^{-4}\,\text{m}^2 \cdot 314\,\text{s}^{-1}} \\
+&= 0.0190\,\dfrac{\text{V} \cdot \text{s}}{\text{m}^2} \\
+&= 0.0190\,\text{T}
+\end{aligned}
+$$
+**Answer:** $B_0 \approx 19\,\text{mT}$, two significant figures like the voltage and the diameter.
+**Reasonableness:** The result is about $400$ times the magnetic field of the Earth ($\approx 50\,\mu\text{T}$), which suits a strong laboratory coil. The units agree: $1\,\text{V} \cdot \text{s}/\text{m}^2 = 1\,\text{T}$.
+
+### b)
+**Find:** the graphs of the flux density $B(t)$ and the voltage $e(t)$ of the search coil on the same time axis, and the difference between the graphs
+**Graph:** The period is $T = \dfrac{1}{f} = \dfrac{1}{50\,\text{Hz}} = 20\,\text{ms}$, so $40\,\text{ms}$ contains two periods. The upper graph is the sine wave $B = 19\,\text{mT} \cdot \sin(2\pi f t)$. For the lower graph the voltage is calculated with the law of induction $e = -N \dfrac{\Delta \Phi}{\Delta t}$, which here means $e = -N A\,\dfrac{\Delta B}{\Delta t}$. The voltage is therefore the negative of the slope of the graph of $B(t)$ multiplied by the constant $NA$, that is $e = -0.75\,\text{V} \cdot \cos(2\pi f t)$. The vertical axes are different, but the time axis is shared. The dashed lines show that the voltage is zero at the peaks of the graph of $B$ and that its magnitude is greatest where $B$ passes through zero.
+
+<svg data-fig="fy9-harjoituskoe-s11-graph" viewBox="0 0 600 560" role="img" aria-label="Two graphs on the same time axis from zero to forty milliseconds. Upper: the magnetic flux density B in millitesla is a sine wave with a peak value of 19 mT and a period of 20 ms. Lower: the voltage e of the search coil in volts is a cosine-shaped wave with a peak value of 0.75 V that equals minus 0.75 V at time zero. The voltage is zero when B is at its maximum or minimum (5, 15, 25 and 35 ms), and its magnitude is greatest when B is zero (0, 10, 20, 30 and 40 ms). Dashed lines join the graphs." style="max-width:100%;font-size:24px">
+  <line x1="140" y1="190" x2="140" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="190" y1="190" x2="190" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="240" y1="190" x2="240" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="290" y1="190" x2="290" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="340" y1="190" x2="340" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="390" y1="190" x2="390" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="440" y1="190" x2="440" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="490" y1="190" x2="490" y2="40" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="174.5" x2="490" y2="174.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="55.5" x2="490" y2="55.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="190" x2="90" y2="115" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="89" y1="115" x2="504" y2="115" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M516,115 L503,121 L503,109 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="116" x2="90" y2="26" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M90,14 L96,27 L84,27 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="140" y1="115" x2="140" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="190" y1="115" x2="190" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="173.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="240" y1="115" x2="240" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="290" y1="115" x2="290" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="273.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20$</div></foreignObject>
+  <line x1="340" y1="115" x2="340" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="390" y1="115" x2="390" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="373.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$30$</div></foreignObject>
+  <line x1="440" y1="115" x2="440" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="490" y1="115" x2="490" y2="122" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="473.5" y="78.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$40$</div></foreignObject>
+  <line x1="83" y1="174.5" x2="90" y2="174.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="33" y="160" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">${-}19$</div></foreignObject>
+  <line x1="83" y1="115" x2="90" y2="115" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="83" y1="55.5" x2="90" y2="55.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="45" y="41" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$19$</div></foreignObject>
+  <foreignObject x="522" y="100.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{ms})$</div></foreignObject>
+  <foreignObject x="104" y="5.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$B\ (\text{mT})$</span></div></foreignObject>
+  <line x1="140" y1="480" x2="140" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="190" y1="480" x2="190" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="240" y1="480" x2="240" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="290" y1="480" x2="290" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="340" y1="480" x2="340" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="390" y1="480" x2="390" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="440" y1="480" x2="440" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="490" y1="480" x2="490" y2="330" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="464" x2="490" y2="464" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="346" x2="490" y2="346" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="90" y1="480" x2="90" y2="405" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="89" y1="405" x2="504" y2="405" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M516,405 L503,411 L503,399 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="406" x2="90" y2="316" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M90,304 L96,317 L84,317 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="140" y1="405" x2="140" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="190" y1="405" x2="190" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="173.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="240" y1="405" x2="240" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="290" y1="405" x2="290" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="273.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20$</div></foreignObject>
+  <line x1="340" y1="405" x2="340" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="390" y1="405" x2="390" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="373.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$30$</div></foreignObject>
+  <line x1="440" y1="405" x2="440" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="490" y1="405" x2="490" y2="412" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="473.5" y="368.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$40$</div></foreignObject>
+  <line x1="83" y1="464" x2="90" y2="464" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="8" y="449.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">${-}0.75$</div></foreignObject>
+  <line x1="83" y1="405" x2="90" y2="405" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="83" y1="346" x2="90" y2="346" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="20" y="331.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0.75$</div></foreignObject>
+  <foreignObject x="522" y="390.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{ms})$</div></foreignObject>
+  <foreignObject x="80" y="273.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$e\ (\text{V})$</div></foreignObject>
+  <polyline points="90,115 92.5,110.5 95,105.5 97.5,101 100,96.5 102.5,92.5 105,88 107.5,84 110,80 112.5,76.5 115,73 117.5,70 120,67 122.5,64.5 125,62 127.5,60 130,58.5 132.5,57.5 135,56.5 137.5,56 140,55.5 142.5,56 145,56.5 147.5,57.5 150,58.5 152.5,60 155,62 157.5,64.5 160,67 162.5,70 165,73 167.5,76.5 170,80 172.5,84 175,88 177.5,92.5 180,96.5 182.5,101 185,105.5 187.5,110.5 190,115 192.5,119.5 195,124.5 197.5,129 200,133.5 202.5,137.5 205,142 207.5,146 210,150 212.5,153.5 215,157 217.5,160 220,163 222.5,165.5 225,168 227.5,170 230,171.5 232.5,172.5 235,173.5 237.5,174 240,174.5 242.5,174 245,173.5 247.5,172.5 250,171.5 252.5,170 255,168 257.5,165.5 260,163 262.5,160 265,157 267.5,153.5 270,150 272.5,146 275,142 277.5,137.5 280,133.5 282.5,129 285,124.5 287.5,119.5 290,115 292.5,110.5 295,105.5 297.5,101 300,96.5 302.5,92.5 305,88 307.5,84 310,80 312.5,76.5 315,73 317.5,70 320,67 322.5,64.5 325,62 327.5,60 330,58.5 332.5,57.5 335,56.5 337.5,56 340,55.5 342.5,56 345,56.5 347.5,57.5 350,58.5 352.5,60 355,62 357.5,64.5 360,67 362.5,70 365,73 367.5,76.5 370,80 372.5,84 375,88 377.5,92.5 380,96.5 382.5,101 385,105.5 387.5,110.5 390,115 392.5,119.5 395,124.5 397.5,129 400,133.5 402.5,137.5 405,142 407.5,146 410,150 412.5,153.5 415,157 417.5,160 420,163 422.5,165.5 425,168 427.5,170 430,171.5 432.5,172.5 435,173.5 437.5,174 440,174.5 442.5,174 445,173.5 447.5,172.5 450,171.5 452.5,170 455,168 457.5,165.5 460,163 462.5,160 465,157 467.5,153.5 470,150 472.5,146 475,142 477.5,137.5 480,133.5 482.5,129 485,124.5 487.5,119.5 490,115" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="90,464 92.5,464 95,463.5 97.5,462.5 100,461.5 102.5,459.5 105,458 107.5,455.5 110,453 112.5,450 115,447 117.5,443.5 120,440 122.5,436 125,432 127.5,427.5 130,423.5 132.5,419 135,414.5 137.5,409.5 140,405 142.5,400.5 145,395.5 147.5,391 150,386.5 152.5,382.5 155,378 157.5,374 160,370 162.5,366.5 165,363 167.5,360 170,357 172.5,354.5 175,352 177.5,350.5 180,348.5 182.5,347.5 185,346.5 187.5,346 190,346 192.5,346 195,346.5 197.5,347.5 200,348.5 202.5,350.5 205,352 207.5,354.5 210,357 212.5,360 215,363 217.5,366.5 220,370 222.5,374 225,378 227.5,382.5 230,386.5 232.5,391 235,395.5 237.5,400.5 240,405 242.5,409.5 245,414.5 247.5,419 250,423.5 252.5,427.5 255,432 257.5,436 260,440 262.5,443.5 265,447 267.5,450 270,453 272.5,455.5 275,458 277.5,459.5 280,461.5 282.5,462.5 285,463.5 287.5,464 290,464 292.5,464 295,463.5 297.5,462.5 300,461.5 302.5,459.5 305,458 307.5,455.5 310,453 312.5,450 315,447 317.5,443.5 320,440 322.5,436 325,432 327.5,427.5 330,423.5 332.5,419 335,414.5 337.5,409.5 340,405 342.5,400.5 345,395.5 347.5,391 350,386.5 352.5,382.5 355,378 357.5,374 360,370 362.5,366.5 365,363 367.5,360 370,357 372.5,354.5 375,352 377.5,350.5 380,348.5 382.5,347.5 385,346.5 387.5,346 390,346 392.5,346 395,346.5 397.5,347.5 400,348.5 402.5,350.5 405,352 407.5,354.5 410,357 412.5,360 415,363 417.5,366.5 420,370 422.5,374 425,378 427.5,382.5 430,386.5 432.5,391 435,395.5 437.5,400.5 440,405 442.5,409.5 445,414.5 447.5,419 450,423.5 452.5,427.5 455,432 457.5,436 460,440 462.5,443.5 465,447 467.5,450 470,453 472.5,455.5 475,458 477.5,459.5 480,461.5 482.5,462.5 485,463.5 487.5,464 490,464" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="140" y1="55.5" x2="140" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="190" y1="115" x2="190" y2="346" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="240" y1="174.5" x2="240" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="340" y1="55.5" x2="340" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="390" y1="115" x2="390" y2="346" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="440" y1="174.5" x2="440" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+</svg>
+
+**Model answer:** The flux density and the voltage are sine waves of the same period, but the phase of the voltage differs by a quarter of a period, that is $5\,\text{ms}$. The reason is in the law of induction: the voltage does not depend on the value of the flux density but on its rate of change, that is on the slope of the graph of $B(t)$. At a peak of the graph ($5\,\text{ms}$, $15\,\text{ms}$, …) the tangent is horizontal, so the rate of change and the voltage are zero. At a zero ($0$, $10\,\text{ms}$, …) the graph is at its steepest, so the voltage is at its greatest, $\pm 0.75\,\text{V}$. When $B$ increases the voltage is negative, and when $B$ decreases it is positive. The sign may be chosen differently as long as the phase difference is a quarter of a period.
+
+### c)
+**Given:** $f = 50\,\text{Hz}$, $d = 2.0\,\text{cm}$, cross-sectional area of the wire $A_\text{l} = 1.0\,\text{mm}^2$, $\rho = 2.65 \cdot 10^{-8}\,\Omega \cdot \text{m}$, $B_0 = 19\,\text{mT}$ (part a)
+**Find:** the average power $P$ converted into internal energy in the ring
+**Principle:** The ring is one turn in the same field as the search coil, so its voltage is the induced voltage for $N = 1$. It drives a current through the resistance of the ring, and electrical energy becomes internal energy of the ring. The average power of an alternating current is calculated with the rms voltage, because the peak value occurs only for an instant in each period.
+**Formula:** $e_0' = B_0 A \cdot 2\pi f$, $e_\text{eff} = \dfrac{e_0'}{\sqrt{2}}$, $R = \rho \dfrac{\pi d}{A_\text{l}}$ and $P = \dfrac{e_\text{eff}^2}{R}$, so $P = \dfrac{(B_0 A \cdot 2\pi f)^2}{2R}$
+**Conversions:** $A_\text{l} = 1.0\,\text{mm}^2 = 1.0 \cdot 10^{-6}\,\text{m}^2$. The length of the ring is the circumference of the circle, $\pi d = \pi \cdot 0.020\,\text{m} = 0.0628\,\text{m}$. Finally $1\,\text{W} = 10^3\,\text{mW}$.
+**Substitution:** $$
+\begin{aligned}
+R &= 2.65 \cdot 10^{-8}\,\Omega \cdot \text{m} \cdot \dfrac{0.0628\,\text{m}}{1.0 \cdot 10^{-6}\,\text{m}^2} \\
+&= 1.67 \cdot 10^{-3}\,\Omega
+\end{aligned}
+$$ and $$
+\begin{aligned}
+e_0' &= 0.019\,\text{T} \cdot 3.14 \cdot 10^{-4}\,\text{m}^2 \cdot 314\,\text{s}^{-1} \\
+&= 1.88 \cdot 10^{-3}\,\text{V}
+\end{aligned}
+$$ and $$
+\begin{aligned}
+P &= \dfrac{\left(\dfrac{1.88 \cdot 10^{-3}\,\text{V}}{\sqrt{2}}\right)^2}{1.67 \cdot 10^{-3}\,\Omega} \\
+&= 1.06 \cdot 10^{-3}\,\text{W}
+\end{aligned}
+$$
+**Answer:** $P \approx 1.1\,\text{mW}$, two significant figures like the result of part a and the diameter.
+**Reasonableness:** The voltage of the ring is the same as that of the search coil divided by the number of turns: $\dfrac{0.75\,\text{V}}{400} = 1.9\,\text{mV}$, because the ring is one turn and everything else is the same. In spite of the small voltage, the small resistance lets a current of $I_\text{eff} = \dfrac{e_\text{eff}}{R} \approx 0.8\,\text{A}$ flow, and the power is only about a milliwatt, so the ring warms up slowly.
+
+### d)
+**Find:** the direction of the induced current, the nature of the opposition to the change of the flux, and the source of the energy
+**Principle:** Lenz's law: the magnetic field of the induced current opposes the change of the flux that produces the current. The direction of the current follows from the direction of its field by the right-hand rule.
+**Model answer:** When the external field points upwards and gets stronger, the flux through the ring increases upwards. By Lenz's law the current of the ring opposes the increase, so its own field points downwards inside the ring. By the right-hand rule a field pointing downwards is produced by a current that circulates clockwise as seen from above. When the field decreases, the direction of the current reverses.
+
+The ring does not cancel the change of the flux altogether. The current exists only because the total flux changes: if the ring's own field kept the total flux constant, the cause of the current would disappear. The own field is small compared with the external field, and the total flux keeps changing. The internal energy of the ring comes from the source of the field: the alternating-current coil takes a little more energy from its power supply than it would without the ring. If the field of the induced current strengthened the change of the flux, the current would grow by itself and energy would be created from nothing, which would break the conservation of energy.
+
+### Yleisiä virheitä
+- In part a the diameter $2.0\,\text{cm}$ is substituted as the radius, which makes the area four times too large and $B_0$ a quarter of the correct value.
+- In part a the number of turns $N$ or the factor $2\pi$ of the angular frequency is forgotten ($f$ is substituted as it is).
+- In part b the graph of the voltage is drawn in the same phase as the flux density, although the voltage depends on the rate of change of the flux, not on the flux.
+- In part c the power is calculated with the peak voltage, $P = \tfrac{e_0'^2}{R}$, which gives a result twice as large.
+- In part d it is said that the field of the induced current “opposes the external field” instead of opposing the change of the field. When the field decreases, the field of the current is in the same direction as the external field.
+
+### Hyväksytään myös
+- In part a the result $0.019\,\text{T}$ or $1.9 \cdot 10^{-2}\,\text{T}$.
+- In part c the power $P = I_\text{eff}^2 R$ or $P = e_\text{eff} I_\text{eff}$, when the current is calculated first: $I_\text{eff} \approx 0.80\,\text{A}$ and $P \approx 1.1\,\text{mW}$. If the resistance is rounded to $1.7\,\text{m}\Omega$, the power is about $1.0\,\text{mW}$.
+- In part d a description of the direction without the word “clockwise”, for example “the field of the current points down, and the current circulates around it by the right-hand rule”, when the sense of rotation is correct.
+
 ## fy9-harjoituskoe-s8
 
 ### a)

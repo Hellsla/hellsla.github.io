@@ -303,12 +303,12 @@
 ## Kokeen ohjeet {Ohjeet}
 
 ### Rakenne
-Harjoituskoe noudattaa fysiikan ylioppilaskokeen yleistä rakennetta. Aikaa on kuusi tuntia. Kokeessa on $11$ tehtävää kolmessa osassa, ja vastaat seitsemään:
+Harjoituskoe noudattaa fysiikan ylioppilaskokeen yleistä rakennetta. Aikaa on kuusi tuntia. Kokeessa on $12$ tehtävää kolmessa osassa, ja vastaat seitsemään:
 
 | Osa | Mihin vastaat | Pisteet |
 |---|---|---|
 | Osa I | pakollinen, $10$ lyhyttä kohtaa | $20$ p |
-| Osa II | $4$ tehtävää seitsemästä | $4 \cdot 15$ p |
+| Osa II | $4$ tehtävää kahdeksasta | $4 \cdot 15$ p |
 | Osa III | $2$ aineistotehtävää kolmesta | $2 \cdot 20$ p |
 
 Kokeen enimmäispistemäärä on $120$ p. Jos vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo, oikeassa kokeessa arvioitavaksi lasketaan ne vastaukset, joiden pistesumma on pienin. Harjoitusta arvioidessasi toimi samoin: laske mukaan vain niin monta vastausta kuin ohje sallii, ne joiden pistesumma on pienin. Sivu ei laske pisteitä puolestasi.

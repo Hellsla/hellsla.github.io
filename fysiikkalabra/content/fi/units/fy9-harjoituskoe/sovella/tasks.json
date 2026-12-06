@@ -961,6 +961,145 @@
    }
   },
   {
+   "id": "fy9-harjoituskoe-s11",
+   "title": "Osa II: Hakukäämi ja alumiinirengas",
+   "source": "example",
+   "source_note": "Käämit, rengas ja luvut on valittu todenmukaisiksi, mutta ne eivät ole mittaus.",
+   "text": "Fysiikan työssä vaihtovirtakäämi synnyttää sisälleen pystysuoran magneettikentän, jonka magneettivuon tiheys on $B = B_0 \\sin(2\\pi f t)$ ja jonka taajuus on $f = 50\\,\\text{Hz}$. Kenttä on tarkasteltavalla alueella likimain tasainen. Kenttää mitataan hakukäämillä, jossa on $400$ kierrosta ja jonka halkaisija on $2{,}0\\,\\text{cm}$. Hakukäämin taso on vaakasuora. Oskilloskooppi näyttää hakukäämin jännitteen huippuarvoksi $0{,}75\\,\\text{V}$.\n\nHakukäämin tilalle asetetaan samaan kohtaan vaakasuora alumiinirengas. Renkaan halkaisija on $2{,}0\\,\\text{cm}$ ja sen langan poikkipinta-ala on $1{,}0\\,\\text{mm}^2$. Alumiinin resistiivisyys on $2{,}65 \\cdot 10^{-8}\\,\\Omega \\cdot \\text{m}$. Rengas on yksi suljettu kierros, ja sen oman virran magneettikenttä jätetään huomiotta.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 3,
+     "text": "Kuinka suuri on magneettivuon tiheyden huippuarvo $B_0$?",
+     "answer": {
+      "value": 19.0,
+      "unit": "mT",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "text": "Hakukäämin pinta-ala lasketaan halkaisijasta, $A = \\pi\\left(\\tfrac{d}{2}\\right)^2 \\approx 3{,}1 \\cdot 10^{-4}\\,\\text{m}^2$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "Huippuarvo $e_0 = N B_0 A \\cdot 2\\pi f$, josta $B_0 = \\dfrac{e_0}{N A \\cdot 2\\pi f}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$B_0 \\approx 19\\,\\text{mT}$, kaksi merkitsevää numeroa kuten jännitteessä ja halkaisijassa."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "graph",
+     "points": 4,
+     "text": "Piirrä samalle aika-akselille kaksi jaksoa kestävältä ajalta, noin $40\\,\\text{ms}$, magneettivuon tiheyden $B$ kuvaaja ja hakukäämin jännitteen kuvaaja. Merkitse molempiin huippuarvot. Selitä kuvaajien välinen ero.",
+     "criteria": [
+      {
+       "key": "graph_axes",
+       "points": 1,
+       "detail": "Vaaka-akselilla aika $t\\ (\\text{ms})$, $0$–$40\\,\\text{ms}$, samalla asteikolla molemmille kuvaajille; pystyakseleilla $B\\ (\\text{mT})$ ja jännite $e\\ (\\text{V})$."
+      },
+      {
+       "text": "Vuon tiheys on siniaalto, jonka jakso on $20\\,\\text{ms}$ ja huippuarvo $19\\,\\text{mT}$.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Jännite on saman jakson aalto, jonka huippuarvo on $0{,}75\\,\\text{V}$ ja jonka vaihe on neljänneksen jaksoa ($5\\,\\text{ms}$) siirtynyt: jännite on nolla, kun $B$ on suurimmillaan tai pienimmillään, ja suurimmillaan, kun $B = 0$. Jännitteen merkki saa riippua valitusta positiivisesta suunnasta.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Perustelee eron: jännite riippuu vuon tiheyden muutosnopeudesta eli $B(t)$-kuvaajan kulmakertoimesta, joka on nolla huipuilla ja suurin nollakohdissa.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "Kuinka suuri teho muuttuu rengossa keskimäärin sisäenergiaksi?",
+     "answer": {
+      "value": 1.06,
+      "unit": "mW",
+      "tolerance": 0.06
+     },
+     "criteria": [
+      {
+       "text": "Rengas on yksi kierros samassa kentässä, joten sen jännitteen huippuarvo on $e_0' = A \\cdot 2\\pi f B_0 \\approx 1{,}9\\,\\text{mV}$ ja teholle käytetään tehollista arvoa $e_0'/\\sqrt{2}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$R = \\rho \\dfrac{\\pi d}{A_\\text{l}}$ ja $P = \\dfrac{e_\\text{eff}^2}{R}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$R = 1{,}67\\,\\text{m}\\Omega$, $e_\\text{eff} = 1{,}33\\,\\text{mV}$ ja $P = \\dfrac{(1{,}33\\,\\text{mV})^2}{1{,}67\\,\\text{m}\\Omega}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$P \\approx 1{,}1\\,\\text{mW}$; milli- ja mikroyksiköt muunnetaan, kaksi merkitsevää numeroa."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 4,
+     "text": "Hetkellä, jolloin magneettivuon tiheys osoittaa ylöspäin ja kasvaa, rengasta katsotaan ylhäältä. Mihin suuntaan rengon virta kiertää ja miksi? Miksi virta ei estä vuota muuttumasta kokonaan, ja mistä renkaan sisäenergia on peräisin?",
+     "criteria": [
+      {
+       "text": "Lenzin laki: induktiovirran oma kenttä vastustaa vuon muutosta. Vuo ylöspäin kasvaa, joten renkaan oma kenttä osoittaa renkaan sisällä alaspäin.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Oikean käden säännöllä virta kiertää ylhäältä katsottuna myötäpäivään.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Virta syntyy vain, koska vuo muuttuu, ja renkaan oma kenttä vastustaa muutosta mutta ei kumoa sitä, joten kokonaisvuo ja virta jatkavat muuttumista.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "Sisäenergia on peräisin kentän lähteestä (vaihtovirtakäämin virtalähteestä); jos induktiovirta vahvistaisi muutosta, energiaa syntyisi tyhjästä.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy7-5",
+    "fy7-6",
+    "fy7-7",
+    "fy6-6"
+   ],
+   "links": {
+    "transfer": "fy7-7",
+    "math": "fy7-7",
+    "graph": "fy7-5",
+    "concept": "fy7-6",
+    "communication": "fy7-6"
+   }
+  },
+  {
    "id": "fy9-harjoituskoe-s8",
    "title": "Osa III: Putoavat kahvinsuodattimet",
    "source": "example",
