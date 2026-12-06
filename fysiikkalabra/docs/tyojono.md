@@ -338,3 +338,7 @@ kolme voimaa"), ei arvio. Päätökset ja tekstit hyväksyttävä B:llä ennen P
 50.4–50.10 FY2…FY8 samoin, kurssi kerrallaan, eri kurssit saavat kulkea rinnakkain; jokaisen kurssin Sovella- ja koe-katselmoinnit vanhenevat (hyväksytty).
 50.11 Siivous: `rasti`-lippu, vanha painikehaara ja `rubric_partial` pois.
 50.12 FY9-yksiköt (vain opettajan erillisellä sanalla).
+
+## 63. YO-vastaavuus: sivusto vastaamaan yo-kokeiden K2019–S2026 painotuksia (opettaja 2026-12-06 koordinaattorin chatissa; suunnitelma `docs/audits/2026-12-06-yo-vastaavuus-suunnitelma.md`)
+Numero 63, koska 62 on varattu avoimessa PR:ssä #1139 (Tarjousapuri). Kaikki tehtävät omia; YTL:n tehtäviä tai hyvän vastauksen piirteitä ei kopioida eikä kirjata.
+63.0 **Varattu: claude/yo-vastaavuus-suunnitelma** Suunnitelma (vain md, luonnos-PR): löydökset rakenteesta, sovitus jonoon, vaiheen 1 PR-jako, vaiheiden 2–3 karkea jako, kysymykset opettajalle. Toteutuskohdat 63.1– kirjataan opettajan vastausten jälkeen; mitään sisältöä ei kirjoiteta ennen sitä.
