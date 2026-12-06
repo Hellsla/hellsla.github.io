@@ -80,12 +80,12 @@ ATOM = """<feed xmlns="http://www.w3.org/2005/Atom"><entry><title type="html">Le
 <link rel="alternate" href="/d/9"/><updated>2026-12-06T08:00:00Z</updated></entry></feed>"""
 CFG = {"alennus_vahintaan": 15, "haut": ["Makita DHP486"],
        "syotteet": [{"nimi": "Foorumi", "url": "https://foorumi.example/rss"}, {"url": "https://diilit.example/atom", "sanat": ["lego"]},
-                    {"nimi": "Rikki", "url": "https://kauppa.example/ale"}],
+                    {"nimi": "Rikki", "url": "https://kauppa.example/ale"}, {"nimi": "Sama uudestaan", "url": "https://foorumi.example/rss2"}],
        "tuotteet": [{"nimi": "Auto", "tavoitehinta": 80, "linkit": ["https://kauppa.example/p/1", "https://toinen.example/p/2", "https://kauppa.example/puuttuu"]}],
        "aihepiirit": [{"nimi": "Pelit", "lahteet": ["https://kauppa.example/ale"]},
                       {"nimi": "Sisustus", "sanat": ["maljakko"], "lahteet": ["https://sisustus.example/collections/ale"]}]}
 PAGES = {"https://kauppa.example/p/1": PRODUCT, "https://toinen.example/p/2": META, "https://kauppa.example/ale": LISTING, hae.ECB: ECB_XML,
-         "https://foorumi.example/rss": RSS, "https://diilit.example/atom": ATOM,
+         "https://foorumi.example/rss": RSS, "https://foorumi.example/rss2": RSS, "https://diilit.example/atom": ATOM,
          "https://sisustus.example/collections/ale": SHOPIFY, "https://sisustus.example/collections/ale/products.json?limit=250": SHOPIFY_JSON}
 
 
@@ -108,7 +108,7 @@ def test_run():
     assert [t["url"] for t in tips] == ["https://diilit.example/d/9", "https://foorumi.example/t/1", "https://foorumi.example/t/2"], tips
     assert tips[0]["otsikko"] == "Lego Technic alessa" and tips[0]["osuma"] == "lego" and tips[0]["lahde"] == "diilit.example"
     assert tips[1]["osuma"] == "makita dhp486" and tips[1]["pvm"] == "2026-12-05" and tips[2]["osuma"] is None
-    assert [s["syy"] for s in data["lahteet"] if s["aihepiiri"] == "Vinkit"] == [None, None, "osoite ei ole RSS- tai Atom-syöte"]
+    assert [s["syy"] for s in data["lahteet"] if s["aihepiiri"] == "Vinkit"] == [None, None, "osoite ei ole RSS- tai Atom-syöte", None]
     assert hae.feed("<html><body>ei syöte</body></html>", "https://x.example/") is None
     assert finds["Lautapeli A"]["alennus"] == 25 and finds["Lautapeli A"]["peruste"] == "oma seuranta"
     assert finds["Maljakko"]["alennus"] == 50 and finds["Maljakko"]["peruste"] == "kaupan ilmoittama"

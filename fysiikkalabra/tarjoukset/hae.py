@@ -389,7 +389,8 @@ def run(cfg, prev, net, today):
             sources.append({"aihepiiri": "Vinkit", "kauppa": name, "url": url, "tuotteita": 0, "syy": err or "osoite ei ole RSS- tai Atom-syöte"})
             continue
         words = mine + [w.lower() for w in src.get("sanat") or []]
-        fresh = [i for i in items if not i["pvm"] or i["pvm"] >= since][:TIPS_PER_FEED]
+        known = {t["url"] for t in tips}                     # sama viesti kahdessa syötteessä (alue ja sen ala-alue) vain kerran
+        fresh = [i for i in items if (not i["pvm"] or i["pvm"] >= since) and i["url"] not in known][:TIPS_PER_FEED]
         sources.append({"aihepiiri": "Vinkit", "kauppa": name, "url": url, "tuotteita": len(fresh), "syy": None})
         for i in fresh:
             # osuma: jokin oma hakusana kokonaan, tai sen kaikki sanat, on otsikossa
