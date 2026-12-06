@@ -11,6 +11,8 @@ https://ruukkilab.fi/ and every relative link works as it does under site/.
 OUT is a checkout of the publishing repository: everything in it except .git is replaced. --models is a checkout of
 the read-aloud model repository; its folders supertonic3-v1/ and ort/ are published under models/ (same origin as
 the pages, so no CORS). Without --models the models/ folder already in OUT is kept as it is.
+The folder tarjoukset/ in OUT is always kept as it is and stays out of the sitemap: the teacher's own deals page, which
+.github/workflows/tarjoukset.yml writes there directly (work queue 62, teacher 2026-12-06); the privacy gate reads it too.
 --audio is a checkout of the recorded-voice repository (Hellsla/ruukkilabra-audio, teacher 2026-11-15): its fi/<page>/<hash>.mp3
 files are published under audio/fi/, beside the manifests that site/ carries (audio/fi/<page>.json). Without --audio no recording
 is published and the pages read with the other voices (the manifests name files that are not there, which readaloud.js survives).
@@ -30,6 +32,7 @@ BASE = f"https://{DOMAIN}/"
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 MODEL_DIRS = ("supertonic3-v1", "ort")
+KEPT = ("models", "tarjoukset")          # folders of OUT that this script neither clears nor lists as pages
 FORBIDDEN = re.compile(r"hellsla\.github\.io|github\.com/hellsla", re.I)
 TEXT = {".html", ".js", ".mjs", ".css", ".json", ".svg", ".txt", ".md", ".xml", ".webmanifest"}
 REF = re.compile(r"""\s(?:href|src|poster)\s*=\s*["']([^"']+)["']""")
@@ -38,7 +41,7 @@ CSS_URL = re.compile(r"""url\(\s*["']?([^"')]+?)["']?\s*\)""")
 
 def clear(out):
     for p in out.iterdir():
-        if p.name == ".git" or p.name == "models":
+        if p.name == ".git" or p.name in KEPT:
             continue
         shutil.rmtree(p) if p.is_dir() and not p.is_symlink() else p.unlink()
 
@@ -64,7 +67,7 @@ def copy_audio(src, out):
 
 
 def pages(out):
-    return sorted(p for p in out.rglob("*.html") if ".git" not in p.parts and "models" not in p.relative_to(out).parts)
+    return sorted(p for p in out.rglob("*.html") if ".git" not in p.parts and p.relative_to(out).parts[0] not in KEPT)
 
 
 # AI training and scraping crawlers are refused; search engines and people keep full access (teacher 2026-11-10)
