@@ -110,172 +110,94 @@ def hero():
 ACCENT = "#1a4d2e"                                        # the site's own dark green (site.css --accent, the buttons)
 
 
-# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
-# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
-# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
-# a quantity is always named by its label, never by its colour alone.
-import math
-from fbd import FORCE, VELOCITY, ACCEL
-PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
-PHF = round(PH * S) + 8
+# ---- the icons of the recognition chart (work queue 67.1; teacher 2026-12-06, B 300 and B 301): scripts/tunnistuskaavio.py ----
+# An icon is drawn straight into 64 x 64 units with the kit of tunnistuskaavio.py: four colours (G outlines and letters,
+# O the acting quantity or the graph's line, L the matter or the area, Q the secondary), symbols only, and every coloured
+# mark has its symbol beside it.
+import tunnistuskaavio as K
+from tunnistuskaavio import G, O, L, Q, it, iarr, iline, iaxes
 
 
-def _pic(f, x, y, draw):
-    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
-    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
-    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
-
-
-def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
-    return f.tex(x, y, tex, anchor, col, size=11, w=w)
-
-
-def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
-    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
-    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
-    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
-    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
-    for s in (1, -1):
-        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
-
-
-def _floor(f, y, rough=False, x0=8, x1=136):
-    f.line(x0, y, x1, y, INK, 2.5, cap="round")
-    if rough:
-        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
-
-
-def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
-    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
-
-
-def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
-    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
-    f.line(x1, y, x2, y, col, 1.5)
-    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
-    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
-
-
-def _axes(f, x0, y0, x1, y1, xl, yl):
-    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
-    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
-    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
-
-
-def _layout(rows, top=98, gap=14):
-    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
-    hs = []
-    for r in rows:
-        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
-        hs.append(46 + body + 6 + PHF + 8)
-    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
-    return ys, hs, ys[-1] + hs[-1] + 8
-
-
-def _cards(f, rows, ys, hs, x0=30, x1=372):
-    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
-    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
-        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
-        body = max(1, len(choice)) * 22 + (30 if wide else 0)
-        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
-        px = x0 + 14 if wide else x1 - 10 - pw
-        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
-        _pic(f, x0 + 10, y + 46 + body + 6, pic)
-
-
-def _car(f, cx, yb=52, ghost=False):
+def _car(f, cx, yb, ghost=False):
     """A small car on the track line yb (its wheels touch it); a ghost is the earlier place, dashed."""
-    kw = dict(fill="none", stroke=MUTED, sw=1.5, extra='stroke-dasharray="3 3"') if ghost else dict(fill=COLD_LIGHT, stroke=INK, sw=2)
-    f.rect(cx - 13, yb - 17, 26, 11, rx=3, **kw)
-    for x in (cx - 7, cx + 7):
-        f.circle(x, yb - 3, 3.5, "none" if ghost else INK, MUTED if ghost else None, 1.5)
+    if ghost: f.rect(cx - 9, yb - 12, 18, 8, "none", Q, 1.2, 2.5, 'stroke-dasharray="2.5 2"')
+    else: f.rect(cx - 9, yb - 12, 18, 8, L, G, 1.5, 2.5)
+    for x in (cx - 5, cx + 5):
+        f.circle(x, yb - 2.4, 2.4, "none" if ghost else G, Q if ghost else None, 1.2)
+
+
+def _track(f, yb, marks=()):
+    iarr(f, 2, yb, 62, yb, G, 1.5, 4.5)
+    for x, lab in marks:
+        iline(f, f"M{x},{yb - 2.5} v5", G, 1.2); it(f, x, yb + 10, lab)
 
 
 def _li_tasainen(f):
-    _arr(f, 6, 52, 138, 52, INK, "motion")
-    _car(f, 34, ghost=True); _car(f, 100)
-    for x, lab in ((34, r"x_0"), (100, r"x")):
-        f.line(x, 50, x, 55, INK, 1.5); _t(f, x, 63, lab)
-    _arr(f, 88, 22, 120, 22, VELOCITY, "motion"); _t(f, 126, 22, r"\overline{v}", VELOCITY, "start")
+    _track(f, 46, ((13, r"x_0"), (43, r"x")))
+    _car(f, 13, 46, True); _car(f, 43, 46)
+    iarr(f, 36, 24, 54, 24); it(f, 45, 14, r"\overline{v}")
 
 
-def _li_kiihtyva(f, ticks=False):
-    _arr(f, 6, 52, 138, 52, INK, "motion")
-    _car(f, 28, ghost=True); _car(f, 88)
-    _arr(f, 28, 30, 48, 30, VELOCITY, "motion"); _t(f, 53, 30, r"\overline{v}_0", VELOCITY, "start")
-    _arr(f, 88, 30, 120, 30, VELOCITY, "motion"); _t(f, 124, 30, r"\overline{v}", VELOCITY, "start")
-    _arr(f, 88, 12, 112, 12, ACCEL, "motion"); _t(f, 117, 12, r"\overline{a}", ACCEL, "start")
-    if ticks:
-        for x, lab in ((28, r"x_0"), (88, r"x")):
-            f.line(x, 50, x, 55, INK, 1.5); _t(f, x, 63, lab)
+def _li_kiihtyva(f):
+    _track(f, 56)
+    _car(f, 12, 56, True); _car(f, 40, 56)
+    iarr(f, 4, 36, 16, 36, Q); it(f, 10, 27, r"\overline{v}_0")
+    iarr(f, 32, 36, 56, 36, G); it(f, 46, 27, r"\overline{v}")
+    iarr(f, 22, 10, 42, 10); it(f, 50, 9, r"\overline{a}")
 
 
-def _li_matka(f): _li_kiihtyva(f, True)
-
-
-def _graph(f, xl, yl):
-    _axes(f, 20, 60, 134, 6, xl, yl)
+def _li_matka(f):
+    _track(f, 46, ((12, r"x_0"), (44, r"x")))
+    _car(f, 12, 46, True); _car(f, 44, 46)
+    iarr(f, 4, 27, 16, 27, Q); it(f, 10, 18, r"\overline{v}_0")
+    iarr(f, 30, 12, 50, 12); it(f, 57, 11, r"\overline{a}")
 
 
 def _li_keskinopeus(f):
-    _graph(f, r"t", r"v")
-    f.path("M20,60 L20,42 L112,16 L112,60 Z", HEAT_LIGHT, None, 0, 'fill-opacity="0.45"')
-    f.line(20, 42, 112, 16, COLD, 2.5)
-    f.line(20, 29, 112, 29, INK, 1.5, "4 3")
-    _t(f, 14, 42, r"v_0", INK, "end"); _t(f, 118, 14, r"v", INK, "start")
-    _t(f, 66, 43, r"\tfrac{v_0+v}{2}", INK, "middle", 40)
+    f.path("M15,52 V38 L51,16 V52 Z", L)
+    iaxes(f, r"t", None, x0=15)
+    iline(f, "M15,27 H51", G, 1.2, "3 2.5")
+    iline(f, "M15,38 L51,16", O, 2)
+    it(f, 7, 38, r"v_0"); it(f, 57, 13, r"v")
+    it(f, 33, 40, r"\tfrac{v_0+v}{2}", "middle", 12, 30)
 
 
-def _li_xt(f):
-    _graph(f, r"t", r"x")
-    f.line(20, 56, 118, 14, COLD, 2.5)
-    f.line(46, 45, 96, 45, INK, 1.5, "4 3"); f.line(96, 45, 96, 24, INK, 1.5, "4 3")
-    _t(f, 71, 54, r"\Delta t"); _t(f, 102, 35, r"\Delta x", INK, "start")
+def _slope(f, yl, d):
+    iaxes(f, r"t", yl)
+    iline(f, "M24,37 H46 V20.5", G, 1.2, "3 2.5")
+    iline(f, "M9,48 L55,14", O, 2)
+    it(f, 35, 44, r"\Delta t", "middle", 11, 18); it(f, 55, 30, d, "middle", 11, 18)
 
 
-def _li_vt(f):
-    _graph(f, r"t", r"v")
-    f.line(20, 50, 118, 14, COLD, 2.5)
-    f.line(46, 40.5, 96, 40.5, INK, 1.5, "4 3"); f.line(96, 40.5, 96, 22, INK, 1.5, "4 3")
-    _t(f, 71, 49, r"\Delta t"); _t(f, 102, 31, r"\Delta v", INK, "start")
+def _li_xt(f): _slope(f, r"x", r"\Delta x")
+
+
+def _li_vt(f): _slope(f, r"v", r"\Delta v")
 
 
 def _li_ala(f):
-    _graph(f, r"t", r"v")
-    f.path("M30,60 L30,44 L110,16 L110,60 Z", HEAT_LIGHT, None, 0, 'fill-opacity="0.55"')
-    f.line(30, 44, 110, 16, COLD, 2.5)
-    _t(f, 70, 46, r"\Delta x")
+    f.path("M16,52 V40 L50,16 V52 Z", L)
+    iaxes(f, r"t", r"v")
+    iline(f, "M16,40 L50,16", O, 2)
+    it(f, 35, 42, r"\Delta x", "middle", 11, 18)
 
 
-def kartta():
+def kartta(cols=1):
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
-    card per sign in the task's own words: the sign on top, the choice it leads to and, as the result in a pill in the
-    site's dark green, the law or method (no list of formulas), and under them a situation picture of the sign (work
-    queue 44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own).
-    Stacked for a phone: a spine down the left from the start box."""
+    row per sign in the task's own words: its icon, the sign, the choice it leads to and, as the result in a pill, the
+    law or method (no list of formulas). A row is (sign, choice, law, pill width, icon). The compact layout (work queue
+    67.1, B 300 and B 301): rows without frames in three layouts from the same rows, one column for a phone and print
+    (`kartta`), two for a tablet (`kartta-2`) and three from 1024 px (`kartta-3`); site.css shows one of them."""
     rows = [
-        (r"\text{vakionopeus}", [r"\to\ \text{paikka ajan mukaan}"], r"x = x_0 + vt", 120, _li_tasainen, False),
-        (r"\text{kiihtyvyys on vakio}", [r"\to\ \text{nopeus ajan mukaan}"], r"v = v_0 + at", 120, _li_kiihtyva, False),
-        (r"\text{kiihtyvyys on vakio, matka?}", [r"\to\ \text{paikka ajan mukaan}"], r"x = x_0 + v_0 t + \tfrac12 at^2", 220, _li_matka, True),
-        (r"\text{vakiokiihtyvyys, a ei tiedossa}", [r"\to\ \text{keskinopeus}"], r"\Delta x = \tfrac{v_0 + v}{2}\,t", 150, _li_keskinopeus, False),
-        (r"\text{nopeus paikkakuvaajasta}", [r"\to\ \text{kulmakerroin}"], r"v = \Delta x/\Delta t", 130, _li_xt, False),
-        (r"\text{kiihtyvyys nopeuskuvaajasta}", [r"\to\ \text{kulmakerroin}"], r"a = \Delta v/\Delta t", 130, _li_vt, False),
-        (r"\text{matka nopeuskuvaajasta}", [r"\to\ \text{kuvaajan alla}"], r"\text{pinta-ala}", 120, _li_ala, False),
+        (r"\text{vakionopeus}", r"\to\ \text{paikka ajan mukaan}", r"x = x_0 + vt", 116, _li_tasainen),
+        (r"\text{kiihtyvyys on vakio}", r"\to\ \text{nopeus ajan mukaan}", r"v = v_0 + at", 116, _li_kiihtyva),
+        (r"\text{kiihtyvyys on vakio, matka?}", r"\to\ \text{paikka ajan mukaan}", r"x = x_0 + v_0 t + \tfrac12 at^2", 196, _li_matka),
+        (r"\text{vakiokiihtyvyys, a ei tiedossa}", r"\to\ \text{keskinopeus}", r"\Delta x = \tfrac{v_0 + v}{2}\,t", 132, _li_keskinopeus),
+        (r"\text{nopeus paikkakuvaajasta}", r"\to\ \text{kulmakerroin}", r"v = \Delta x/\Delta t", 124, _li_xt),
+        (r"\text{kiihtyvyys nopeuskuvaajasta}", r"\to\ \text{kulmakerroin}", r"a = \Delta v/\Delta t", 124, _li_vt),
+        (r"\text{matka nopeuskuvaajasta}", r"\to\ \text{kuvaajan alla}", r"\text{pinta-ala}", 84, _li_ala),
     ]
-    hub_h, x0, x1 = 72, 30, 372
-    ys, hs, height = _layout(rows)
-    f = Fig("fy9li-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
-    f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
-    f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
-    f.tex(190, 8 + 54, r"\text{kuvaaja vai kaava? katso, mitä tiedät}", "middle", INK, size=17, w=340)
-    _cards(f, rows, ys, hs)
-    return f.svg()
+    return K.rivit("fy9li-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{kuvaaja vai kaava? katso, mitä tiedät}", rows, cols)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso, mitä tehtävässä tiedetään tai mikä kuvaaja on annettu. Jokaisen tunnusmerkin alla on tilannekuva. '
@@ -391,7 +313,8 @@ if __name__ == "__main__":
     paste_ratikka()
 
 
-FIGURES = {"hero": hero, "kartta": kartta, "kuvaajat": kuvaajat, "puolisuunnikas": puolisuunnikas}
+FIGURES = {"hero": hero, "kartta": kartta, "kartta-2": lambda: kartta(2), "kartta-3": lambda: kartta(3), "kuvaajat": kuvaajat, "puolisuunnikas": puolisuunnikas}
+LAYOUTS = {"kartta-2": "kartta", "kartta-3": "kartta"}        # the two- and three-column layouts of `kartta` (scripts/tunnistuskaavio.py): one figure in the catalog
 REUSE = {"kartta": "reveals: slope and area links between the (t,x), (t,v) and (t,a) graphs",
          "kuvaajat": "reveals: the tangent as velocity and the area under (t,v) as displacement (schematic)",
          "puolisuunnikas": "safe: the trapezium under a (t,v) line from v_0 to v in the time t, no numbers"}
