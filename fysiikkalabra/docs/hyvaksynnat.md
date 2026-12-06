@@ -1210,3 +1210,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 296, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti (koordinaattorin istunnossa): "yllä, saa yhdistää Tarjousapurin (#1139)".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 297, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 298 | #1149 | Restyle 1b: etusivun edistyminen; vanhojen luonnosten sulkeminen | Opettaja 2026-12-06 huomautti etusivusta (kuvakaappaus): "whats the point of both of these? green "jatka" I mean should it always show the fy1 first chapter? I think not", sai selityksen (iso laatta oli 1a:n staattinen paikkavaraus; 1b tekee siitä dynaamisen "Olet tässä" -laatan ja poistaa erillisen Jatka-rivin) ja vastasi: "ok sitten jatka kuten oli puhetta". Nähtyään 1b:n kuvat (ei aloitettu, kesken, kaikki valmiit; fi 1280 ja 360, en ja fi-easy 360; `docs/audits/2026-12-06-restyle-1b/`) ja kolme kysymystä (vaihepalkki ison laatan tekstissä; kun FY1–FY8 on tehty laatta tarjoaa FY9:n ensimmäisen yksikön; home_chapters-avain yksikkö/monikko) hän vastasi: "kaikki suosituksin" (pidetään vaihepalkki; FY9 seuraavaksi). Hyväksytty: 1b sellaisenaan (iso laatta Aloita / Olet tässä: + Jatka + Tyhjennä; erillinen Jatka-rivi pois; kurssilaatassa palkki ja "n/n lukua" ensimmäisen tehdyn luvun jälkeen; ruksi ja "Tehty"; avaimet site.home_here, home_start, home_chapters, home_done kolmella kielellä). Yhdistäminen yksin kun CI on vihreä. Lisäksi opettaja antoi luvan sulkea vanhat luonnokset: "saat poistaa vanhat luonnokset" (#1142, #1123, #1117 suljettu 2026-12-06). |
+
+Opettajan vastaukset sanatarkasti: "ok sitten jatka kuten oli puhetta"; "kaikki suosituksin"; "saat poistaa vanhat luonnokset".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 298, docs/hyvaksynnat.md`.
