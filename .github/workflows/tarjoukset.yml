@@ -1,0 +1,67 @@
+# Tarjousapuri https://ruukkilab.fi/tarjoukset/ (työjono 62, opettaja 2026-12-06): opettajan oma sivu, ei oppimateriaalia.
+# Kerran päivässä ja käsin: fysiikkalabra/tarjoukset/hae.py hakee toivelista.json:n tuotteiden hinnat ja aihepiirien
+# alennukset kauppojen sivuilta (robots.txt:ää noudattaen, haut rajattu) ja vie sivun ja data.json:n suoraan
+# julkaisurepon Hellsla/ruukkilabra kansioon tarjoukset/. Sivu ei kulje build.py:n eikä site/:n kautta;
+# scripts/deploy_site.py jättää kansion paikalleen, kun muu sivusto julkaistaan, eikä vie sitä sivukarttaan.
+# Hintahistoria on julkaisurepon tarjoukset/data.json:ssa: tämä repo ei muutu ajossa.
+# Oma työnkulku, EI osa fysiikkalabra-ci:tä: punainen ajo ei pysäytä mainin yhdistämistä (juuren CLAUDE.md sääntö 1).
+# Pull request, joka muuttaa apuria tai toivelistaa, ajaa testit ja koehaun julkaisematta mitään: tulos on ajon
+# yhteenvedossa ja artefaktissa tarjoukset-esikatselu. Julkaisu tarvitsee salaisuuden RUUKKILABRA_DEPLOY_KEY.
+name: tarjoukset
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths: ["fysiikkalabra/tarjoukset/**", ".github/workflows/tarjoukset.yml"]
+permissions: { contents: read, actions: read }
+concurrency: { group: "tarjoukset-${{ github.event_name == 'pull_request' && github.ref || 'julkaisu' }}", cancel-in-progress: false }
+defaults: { run: { shell: bash } }   # pipefail: tee ei peitä epäonnistunutta hakua
+jobs:
+  hae:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: "Testit ilman verkkoa"
+        run: python fysiikkalabra/tarjoukset/test_hae.py
+      - name: "Julkaisurepo (edellinen data.json on hintahistoria)"
+        if: github.event_name != 'pull_request'
+        uses: actions/checkout@v4
+        with: { repository: Hellsla/ruukkilabra, ssh-key: "${{ secrets.RUUKKILABRA_DEPLOY_KEY }}", path: out, persist-credentials: true }
+      - name: "Hae hinnat"
+        run: |
+          mkdir -p out/tarjoukset
+          python fysiikkalabra/tarjoukset/hae.py aja --ulos out/tarjoukset --edellinen out/tarjoukset/data.json | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: "Koehaku: mitä kauppojen etusivuilta löytyy (vain pull request)"
+        if: github.event_name == 'pull_request'
+        run: |
+          python - <<'PY' | xargs python fysiikkalabra/tarjoukset/hae.py tutki | tee -a "$GITHUB_STEP_SUMMARY"
+          import json
+          print("\n".join(json.load(open("fysiikkalabra/tarjoukset/toivelista.json"))["kaupat"]))
+          PY
+      - name: "Esikatselu artefaktiksi (vain pull request)"
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with: { name: tarjoukset-esikatselu, path: out/tarjoukset, retention-days: 14 }
+      - name: "Vie julkaisurepoon"
+        if: github.event_name != 'pull_request'
+        working-directory: out
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          # sivuston julkaisu (ruukkilabra-deploy) kirjoittaa samaan repoon: odota, ettei sellainen ole kesken
+          for i in $(seq 1 20); do
+            n=$(gh api "repos/${{ github.repository }}/actions/workflows/ruukkilabra-deploy.yml/runs?status=in_progress&per_page=1" --jq .total_count || echo 0)
+            [ "$n" = 0 ] && break; echo "ruukkilabra-deploy on kesken, odotetaan"; sleep 30
+          done
+          git config user.name "Ruukkilabra"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tarjoukset
+          if git diff --cached --quiet; then echo "ei muutoksia" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          git commit -q -m "Tarjoukset $(TZ=Europe/Helsinki date '+%Y-%m-%d %H.%M')"
+          for i in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull -q --rebase origin main
+          done
+          echo "::error::vienti julkaisurepoon ei onnistunut"; exit 1

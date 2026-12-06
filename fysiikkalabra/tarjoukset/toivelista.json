@@ -1,0 +1,20 @@
+{
+  "alennus_vahintaan": 15,
+  "loytoja_enintaan": 30,
+  "kaupat": [
+    "https://www.verkkokauppa.com/",
+    "https://www.lautapelit.fi/",
+    "https://www.fantasiapelit.com/",
+    "https://www.puolenkuunpelit.com/",
+    "https://www.br-lelut.fi/",
+    "https://www.lekmer.fi/",
+    "https://www.jollyroom.fi/",
+    "https://www.lego.com/fi-fi"
+  ],
+  "tuotteet": [],
+  "aihepiirit": [
+    { "nimi": "Lego ja rakennussarjat", "sanat": [], "lahteet": [] },
+    { "nimi": "Lautapelit ja pulmat", "sanat": [], "lahteet": [] },
+    { "nimi": "Sisustus", "sanat": [], "lahteet": [] }
+  ]
+}
