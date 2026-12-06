@@ -382,6 +382,12 @@ Kohdan 53 (53.1–53.8) jälkeen. Selaimeen ei tehdä analyysityökalua (B 249 (
 - 58.11 Mittausdatan viennin jatko (B 280): `export` kokeisiin, joissa määritetään kulmakerroin: fy8-1:n uusi koe (58.5:n mukana), fy5-8, fy6-3, fy7-10 (`measure` + `sin1`, `sin2`), fy8-6 (`measure` + `Uk`); vain `inquiry.json`, kurssi kerrallaan. Edellyttää viennin jaetun PR 1:n ja pilotin fy3-4 hyväksynnän.
 - Ratkaistu (B 280): fy1-4:n simulaatio ennallaan; fy8-1:een ei omaa kuvaajaa (vain taulukko f, U_s).
 
+## 64. Kuvien taustat (opettaja 2026-12-06: "fy5 on vielä paljon valkoisella taustalla olevia kuvia" → "tee omana työnä", ennen Bento 3 -uudistuksen väripalettia)
+Varattu: claude/63-kuvien-taustat (tekijä, 2026-12-06).
+Tavoite: kiinteä valkoinen tai sivusta poikkeava kuvan tausta → sivun oma taustaväri (`--bg`) tai läpinäkyvä tausta; ei muita ulkoasumuutoksia, ei fysiikan, etikettien tai sisällön muutoksia.
+- 64.0 Selvitys `docs/audits/2026-12-06-kuvien-taustat.md` (inline-SVG:t figures.py:n kautta, `assets/pics/**`, kurssi- ja lukukohtainen määrä; FY5 tärkein).
+- 64.1 FY5 pilotti. 63.2… muut kurssit omina PR:einään, yksi kerrallaan; jaettu muutos (figlib, site.css) yksin ja ensin.
+
 ## 60. FY9:n tunnistuskaaviot: kaksi saraketta ja yksi kehys (opettaja 2026-12-05, B 274 ja B 279; selvitys `docs/audits/2026-12-05-pystykaaviot-sarakkeet-selvitys.md`, esimerkki haarassa `claude/pystykaaviot-sarakkeet-esimerkki`)
 Koskee 14 kertausjakson `kartta`-kuvaa × fi, en, fi-easy (42 kuvaa). Päätökset: leveällä näytöllä (1024 px →) kaksi saraketta, sen alla yksi; yksi kehys (valkoinen kortti, 1 px `--line`), piirroslaatikko, erotinviiva, runkoviiva ja yläviiva pois; kysymyslaatikko `details.fold`-tyylillä; tulosteessa yksi sarake. Tekstit, kaavat, tilannekuvat ja `aria-label` eivät muutu.
 - **60.1 Varattu: claude/tunnistuskaavio-sarakkeet-pilotti** (jaettu, yksin, ensin): jaettu SVG-funktio (yksi- ja kaksisarakkeinen asettelu samoista riveistä), `site.css` (asettelun valinta, leveä kuva saa ylittää lukupalstan 64 rem:stä, tuloste yksi sarake), `CLAUDE.md` "One reading column" -poikkeus (B 279), `check_layout.py` ohittaa piilotetun asettelun, `figsize.py`, `svgids.py`, `figcat.py` ja testit; pilotti fy9-lampo (3 kieltä), ennen/jälkeen 1280, 1024, 768 ja 390 px. Opettajan kuvahyväksyntä (B-rivi) ennen yhdistämistä.
