@@ -1154,3 +1154,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 288, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "kaikki suosituksin".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 289, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 290 | #1129, #1140 | suuruusluokkapilotti: fy1-7:n kierros 4; kuvien taustat | (1) Opettaja 2026-12-06, kysymys "fy1-7:n jatko": a) sallitaan kierros 4 vain fy1-7:lle poikkeuksena (kaksi tekstikorjausta: 10^1-vaihtoehdon palaute ja kysymys viimeiseksi, Oletukset-rivin "MAFY" → "(annettu)"; delta-katselmoinnit); kolmen kierroksen raja pysyy muuten ehdottomana. (2) Kuvien taustat (#1140, työjono 64): yksi CSS-sääntö `templates/site.css`, jossa rasterikuvan valkoinen tausta saa sivun värin (`mix-blend-mode`), saa yhdistää kaikille kursseille (jaettu muutos, yksin ja ensin) sen jälkeen kun CI on vihreä. |
+
+Opettajan vastaus sanatarkasti: "Suositusten mukaan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 290, docs/hyvaksynnat.md`.
