@@ -129,7 +129,7 @@
     {
       "id": "fy1-7-L1-10",
       "level": 1,
-      "text": "An ordinary school classroom has a floor area of about $60\\,\\text{m}^2$. Estimate in your head the order of magnitude of the mass of the air in the room.",
+      "text": "An ordinary school classroom has a floor area of about $60\\,\\text{m}^2$. Estimate in your head the order of magnitude of the mass of the air in the room. The density of air is $1.29\\,\\text{kg/m}^3$.",
       "kind": [
         "model",
         "reasoning"

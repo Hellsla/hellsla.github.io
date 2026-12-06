@@ -1,15 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 6f7a659eeb7948be
+VERDICT: PASS
+CONTENT-HASH: c942f4afea97f124
+SCOPE: delta added-exercise from 2b99c3fdd1c532c5 base a8afc1694213
 
 ## Blocking
-- [Major] solutions.md fy1-7-L1-10 Oletukset — "Oven korkeus on noin $2\,\text{m}$, ja katto on oven yläpuolella vielä puolitoista oven korkeutta" gives a ceiling at 2 m + 3 m = 5 m, not the assumed $h \approx 3\,\text{m}$ (range $2{,}5\ldots3{,}5\,\text{m}$) — the one justification of the room height contradicts the number it supports, and a reader checking it loses the assumption — write "katto on oven yläreunan yläpuolella vielä noin puoli oven korkeutta, joten $h \approx 3\,\text{m}$".
+- none
 
 ## Polish
-- [Minor] Järkevyys — "Kokeile muita järkeviä oletuksia" is an imperative; the other new tasks say "Muilla/Eri oletuksilla"; same voice is better. Also "ilma painaa kymmenesosan siitä": $232\,\text{kg}$ is about a quarter of $10^{3}\,\text{kg}$ — for science: "noin neljäsosan", or say "suuruusluokkaa pienempi".
-- [Minor] Mallivastaus restates Periaate.
+- [Minor] solutions.md fy1-7-L1-10 — for science: with h = 4 m the mass is about 3,1·10^2 kg, which rounds up to 10^3; check that the stated range 2,5…3,5 m is the defensible one (R2).
+- [Minor] solutions.md fy1-7-L1-10 Mallivastaus — only says the estimate is made first; give it content.
 
 ## Checked
-- fy1-7-open-exercises-1280-9 (Järkevyys block and card end); the rest of the solution and the task read from the packet source (Oletukset not captured at readable size). Typography and units fine, no clipping; options short for 360 px. 390 px stage captures not opened.
+- fy1-7-open-exercises-1280-8 and -9 (task 7-10: wrong-option feedback, full solution, reasonableness block). Units LaTeX, no clipping; short options fit 360 px. Delta: only the added exercise.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 3 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

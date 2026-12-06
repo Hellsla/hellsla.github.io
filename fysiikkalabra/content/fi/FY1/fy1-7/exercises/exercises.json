@@ -129,7 +129,7 @@
     {
       "id": "fy1-7-L1-10",
       "level": 1,
-      "text": "Koulun tavallisen luokkahuoneen lattia-ala on noin $60\\,\\text{m}^2$. Arvioi ensin päässä, minkä suuruusluokan massa huoneen ilmalla on.",
+      "text": "Koulun tavallisen luokkahuoneen lattia-ala on noin $60\\,\\text{m}^2$. Arvioi ensin päässä, minkä suuruusluokan massa huoneen ilmalla on. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$.",
       "kind": [
         "model",
         "reasoning"

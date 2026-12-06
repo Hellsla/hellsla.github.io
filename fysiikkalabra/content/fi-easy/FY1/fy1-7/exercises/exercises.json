@@ -129,7 +129,7 @@
     {
       "id": "fy1-7-L1-10",
       "level": 1,
-      "text": "Tavallisen koulun luokkahuoneen lattia on noin $60\\,\\text{m}^2$. Arvioi ensin päässä, kuinka suuri on huoneen ilman massa. Valitse sopiva suuruusluokka. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Tavallisen koulun luokkahuoneen lattia on noin $60\\,\\text{m}^2$. Arvioi ensin päässä, kuinka suuri on huoneen ilman massa. Valitse sopiva suuruusluokka. Suuruusluokka on lähin kymmenpotenssi. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$.",
       "kind": [
         "model",
         "reasoning"

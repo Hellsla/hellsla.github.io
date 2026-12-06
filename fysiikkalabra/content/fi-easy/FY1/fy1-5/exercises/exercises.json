@@ -276,7 +276,7 @@
         },
         {
           "text": "$10^{7}\\,\\text{s}$",
-          "feedback": "Virhe: tunnit on muunnettu sekunneiksi kertoimella $3600$ ja sitten vielä kertoimella $60$: $36 \\cdot 3600 \\cdot 60 \\approx 7{,}8 \\cdot 10^{6}\\,\\text{s}$. Tämä vaatisi vauhdin vain noin $0{,}03\\,\\text{km/h}$, paljon hitaampaa kuin kävely."
+          "feedback": "Virhe: tunnit on muunnettu sekunneiksi kertoimella $3600$ ja sitten vielä kertoimella $60$: $36 \\cdot 3600 \\cdot 60 \\approx 7{,}8 \\cdot 10^{6}\\,\\text{s}$. Tämä vaatisi vauhdin vain noin $0{,}08\\,\\text{km/h}$, paljon hitaampaa kuin kävely."
         }
       ],
       "reason_prompt": "Millä päättelyllä sait vastauksesi?",
@@ -296,7 +296,7 @@
         },
         {
           "text": "Kävelyvauhti on noin $5\\,\\text{m/s}$, koska se on noin $5\\,\\text{km/h}$.",
-          "feedback": "Vauhti $5\\,\\text{km/h}$ on noin $1{,}4\\,\\text{m/s}$. Vauhti $5\\,\\text{m/s}$ on $18\\,\\text{km/h}$, tavallisen pyöräilyn vauhti. Tämä päättely johtaisi vaihtoehtoon $10^{4}\\,\\text{s}$: $t = 3{,}6 \\cdot 10^{4}\\,\\text{s}$."
+          "feedback": "Vauhti $5\\,\\text{km/h}$ on noin $1{,}4\\,\\text{m/s}$. Vauhti $5\\,\\text{m/s}$ on $18\\,\\text{km/h}$, tavallisen pyöräilyn vauhti. Tällä vauhdilla aika olisi vain noin $10\\,\\text{h}$, alle kolmasosa kävelyn ajasta. Päättely on väärä, vaikka tulos sattuisi pyöristymään samaan kymmenpotenssiin."
         }
       ]
     }

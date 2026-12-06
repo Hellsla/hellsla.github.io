@@ -276,7 +276,7 @@
         },
         {
           "text": "$10^{7}\\,\\text{s}$",
-          "feedback": "Error: hours were converted to seconds with $3600$ and then again with $60$, as if minutes and seconds were mixed up: $36 \\cdot 3600 \\cdot 60 \\approx 7.8 \\cdot 10^{6}\\,\\text{s}$. This would need a speed of only about $0.03\\,\\text{km/h}$, far slower than walking."
+          "feedback": "Error: hours were converted to seconds with $3600$ and then again with $60$, as if minutes and seconds were mixed up: $36 \\cdot 3600 \\cdot 60 \\approx 7.8 \\cdot 10^{6}\\,\\text{s}$. This would need a speed of only about $0.08\\,\\text{km/h}$, far slower than walking."
         }
       ],
       "reason_prompt": "Which reasoning produces your answer?",
@@ -296,7 +296,7 @@
         },
         {
           "text": "Walking speed is about $5\\,\\text{m/s}$, because it is about $5\\,\\text{km/h}$.",
-          "feedback": "A speed of $5\\,\\text{km/h}$ is about $1.4\\,\\text{m/s}$. A speed of $5\\,\\text{m/s}$ would be $18\\,\\text{km/h}$, ordinary cycling. This reasoning leads to the option $10^{4}\\,\\text{s}$: $t = 3.6 \\cdot 10^{4}\\,\\text{s}$."
+          "feedback": "A speed of $5\\,\\text{km/h}$ is about $1.4\\,\\text{m/s}$. A speed of $5\\,\\text{m/s}$ would be $18\\,\\text{km/h}$, ordinary cycling. At this speed the time would be only about $10\\,\\text{h}$, under a third of the walking time, so the reasoning is wrong even though the result happens to round to the same power of ten."
         }
       ]
     }
