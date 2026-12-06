@@ -1,6 +1,6 @@
 # Restyle 1a: bento-etusivu, kuvat
 
-Työjono 65.1a (B 287, `docs/audits/2026-12-06-restyle-vaihe0.md`). Kuvat on otettu rakennetusta `site/`sta koko sivun
+Työjono 66.1a (B 287, `docs/audits/2026-12-06-restyle-vaihe0.md`). Kuvat on otettu rakennetusta `site/`sta koko sivun
 korkeudelta, vaalea teema.
 
 - Ennen (`main` 1e504d7f): `before-fi-360.png`, `before-fi-768.png`, `before-fi-1280.png`.
