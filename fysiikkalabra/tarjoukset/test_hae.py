@@ -76,7 +76,7 @@ RSS = """<?xml version="1.0"?><rss version="2.0"><channel><title>Foorumi</title>
 <item><title>Kahvinkeitin -40 %</title><link>https://foorumi.example/t/2</link><pubDate>Fri, 04 Dec 2026 10:00:00 +0200</pubDate></item>
 <item><title>Vanha vinkki</title><link>https://foorumi.example/t/3</link><pubDate>Sun, 01 Nov 2026 10:00:00 +0200</pubDate></item>
 <item><title>Ei linkkiä</title></item></channel></rss>"""
-ATOM = """<feed xmlns="http://www.w3.org/2005/Atom"><entry><title type="html">Lego &lt;b&gt;Technic&lt;/b&gt; alessa</title>
+ATOM = """<feed xmlns="http://www.w3.org/2005/Atom"><entry><title type="html">190° - Lego &lt;b&gt;Technic&lt;/b&gt; alessa</title>
 <link rel="alternate" href="/d/9"/><updated>2026-12-06T08:00:00Z</updated></entry></feed>"""
 CFG = {"alennus_vahintaan": 15, "haut": ["Makita DHP486"],
        "syotteet": [{"nimi": "Foorumi", "url": "https://foorumi.example/rss"}, {"url": "https://diilit.example/atom", "sanat": ["lego"]},

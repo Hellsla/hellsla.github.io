@@ -52,22 +52,17 @@ td a { overflow-wrap:break-word; }
 <h1>Tarjousapuri</h1>
 <p class="meta" id="stamp"></p>
 <div class="bar">
-  <input id="q" type="search" placeholder="Hae nimellä tai kaupalla" aria-label="Hae nimellä tai kaupalla">
-  <select id="cat" aria-label="Aihepiiri"><option value="">Kaikki aihepiirit</option></select>
+  <input id="q" type="search" placeholder="Hae, esim. Makita DHP486" aria-label="Hae tältä sivulta ja EU:n hintavertailuista">
+  <select id="cat" aria-label="Aihepiiri" hidden><option value="">Kaikki aihepiirit</option></select>
 </div>
-<h2>Hae koko EU:sta</h2>
-<form class="bar" id="eu">
-  <input id="euq" type="search" placeholder="Esim. Makita DHP486" aria-label="Tuote, jota haetaan EU:n hintavertailuista">
-  <button type="submit">Näytä haut</button>
-</form>
 <div id="saved" class="chips"></div>
 <div id="eulinks" class="chips"></div>
-<h2>Toivelista</h2>
-<div id="wishes"></div>
-<h2>Löydöt aihepiireistä</h2>
-<div id="finds" class="grid"></div>
+<section id="s-wishes" hidden><h2>Toivelista</h2>
+<div id="wishes"></div></section>
+<section id="s-finds" hidden><h2>Löydöt aihepiireistä</h2>
+<div id="finds" class="grid"></div></section>
 <h2>Vinkit foorumeilta</h2>
-<label class="check"><input type="checkbox" id="mine"> Vain omat hakusanani</label>
+<label class="check"><input type="checkbox" id="all"> Näytä kaikki vinkit</label>
 <div id="tips" class="card"></div>
 <details><summary>Mistä haettiin</summary><div id="sources"></div></details>
 </main>
@@ -132,38 +127,39 @@ function find(f) {
   return card;
 }
 
+// Haun linkit avaavat hintavertailun oman hakusivun uuteen välilehteen: tämä sivu ei itse hae niistä mitään.
+const EU = [["Geizhals (EU)", "https://geizhals.eu/?fs="], ["idealo.de", "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q="],
+  ["Hintaopas (FI)", "https://hintaopas.fi/search?search="], ["Amazon.de", "https://www.amazon.de/s?k="], ["Google Shopping", "https://www.google.com/search?tbm=shop&q="]];
+const TIPS = D.vinkit || [];
+
 function draw() {
-  const q = $("q").value.trim().toLowerCase(), cat = $("cat").value;
+  const raw = $("q").value.trim(), q = raw.toLowerCase(), cat = $("cat").value;
   const hit = (...xs) => !q || xs.join(" ").toLowerCase().includes(q);
+  $("eulinks").replaceChildren(...(raw ? EU.map(([name, base]) => link(base + encodeURIComponent(raw), name + ": " + raw)) : []));
   const ws = D.tuotteet.filter(w => !cat && hit(w.nimi, ...w.tarjoukset.map(o => o.kauppa)))
     .sort((a, b) => (b.tavoitteessa - a.tavoitteessa) || a.nimi.localeCompare(b.nimi, "fi"));
   const fs = D.loydot.filter(f => (!cat || f.aihepiiri === cat) && hit(f.nimi, f.kauppa)).sort((a, b) => b.alennus - a.alennus);
-  $("wishes").replaceChildren(...(ws.length ? ws.map(wish) : [el("p", "empty", D.tuotteet.length ? "Ei osumia." : "Toivelista on tyhjä. Lisää tuotteita tiedostoon toivelista.json.")]));
-  const ts = (D.vinkit || []).filter(t => !cat && (!$("mine").checked || t.osuma) && hit(t.otsikko, t.lahde));
+  $("wishes").replaceChildren(...(ws.length ? ws.map(wish) : [el("p", "empty", "Ei osumia.")]));
+  $("finds").replaceChildren(...(fs.length ? fs.map(find) : [el("p", "empty", "Ei osumia.")]));
+  // ilman hakua näkyvät vain omien hakusanojen osumat; haku tai valinta "Näytä kaikki" käy läpi kaikki vinkit
+  const ts = TIPS.filter(t => !cat && (q ? hit(t.otsikko, t.lahde) : $("all").checked || t.osuma));
   $("tips").replaceChildren(...(ts.length ? ts.map(t => {
     const p = el("p"); if (t.osuma) p.append(el("span", "badge", t.osuma), " ");
     p.append(link(t.url, t.otsikko), el("span", "sub", " · " + t.lahde + (t.pvm ? " · " + new Date(t.pvm).toLocaleDateString("fi-FI") : ""))); return p;
-  }) : [el("p", "sub", (D.vinkit || []).length ? "Ei osumia." : "Ei vinkkejä: syötteitä ei ole asetettu tai niissä ei ole uusia viestejä.")]));
-  $("finds").replaceChildren(...(fs.length ? fs.map(find) : [el("p", "empty", D.loydot.length ? "Ei osumia." : "Ei vähintään " + D.alennus_vahintaan + " %:n alennuksia tällä haulla.")]));
+  }) : [el("p", "sub", !TIPS.length ? "Ei vinkkejä: syötteitä ei ole asetettu tai niissä ei ole uusia viestejä."
+      : q ? "Ei osumia " + TIPS.length + " vinkissä." : "Ei osumia omilla hakusanoilla " + TIPS.length + " vinkissä.")]));
 }
 
-// Haku avaa hintavertailun oman hakusivun uuteen välilehteen: tämä sivu ei itse hae niistä mitään.
-const EU = [["Geizhals (EU)", "https://geizhals.eu/?fs="], ["idealo.de", "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q="],
-  ["Hintaopas (FI)", "https://hintaopas.fi/search?search="], ["Amazon.de", "https://www.amazon.de/s?k="], ["Google Shopping", "https://www.google.com/search?tbm=shop&q="]];
-function euSearch(q) {
-  q = q.trim(); $("euq").value = q;
-  $("eulinks").replaceChildren(...(q ? EU.map(([name, base]) => link(base + encodeURIComponent(q), name + ": " + q)) : []));
-}
-$("eu").addEventListener("submit", e => { e.preventDefault(); euSearch($("euq").value); });
-$("saved").replaceChildren(...(D.haut || []).map(h => { const b = el("button", null, h); b.type = "button"; b.addEventListener("click", () => euSearch(h)); return b; }));
+$("saved").replaceChildren(...(D.haut || []).map(h => { const b = el("button", null, h); b.type = "button"; b.addEventListener("click", () => { $("q").value = h; draw(); }); return b; }));
+$("s-wishes").hidden = !D.tuotteet.length; $("s-finds").hidden = !D.loydot.length; $("cat").hidden = !D.loydot.length;
 $("stamp").textContent = "Päivitetty " + new Date(D.paivitetty).toLocaleString("fi-FI", { dateStyle: "medium", timeStyle: "short" }) + " · " + D.hakuja + " hakua";
-for (const c of [...new Set(D.lahteet.map(s => s.aihepiiri).concat(D.loydot.map(f => f.aihepiiri)))]) $("cat").append(new Option(c, c));
+for (const c of [...new Set(D.loydot.map(f => f.aihepiiri))]) $("cat").append(new Option(c, c));
 {
   const t = el("table"), h = el("tr"); h.append(el("th", null, "Aihepiiri"), el("th", null, "Sivu"), el("th", "n", "Tuotteita")); t.append(h);
   for (const s of D.lahteet) { const r = el("tr"), c = el("td"); c.append(link(s.url, s.kauppa)); if (s.syy) c.append(": " + s.syy); r.append(el("td", null, s.aihepiiri), c, el("td", "n", String(s.tuotteita))); t.append(r); }
   $("sources").append(D.lahteet.length ? t : el("p", "empty", "Aihepiireille ei ole vielä annettu sivuja."));
 }
-$("mine").addEventListener("change", draw); $("q").addEventListener("input", draw); $("cat").addEventListener("change", draw); draw();
+$("all").addEventListener("change", draw); $("q").addEventListener("input", draw); $("cat").addEventListener("change", draw); draw();
 </script>
 </body>
 </html>

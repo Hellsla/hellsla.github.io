@@ -35,12 +35,12 @@ eikä sivukartassa, ja siinä on `noindex`. Osoitteen tietävä voi silti avata 
   sivun tuotteet niihin, joiden nimessä on jokin sanoista.
 - Tuotesivu voi olla minkä tahansa EU-maan kaupasta. Muun valuutan hinta (SEK, DKK, PLN …) muunnetaan euroiksi EKP:n
   päivän viitekurssilla; toimituskulut, pistoke ja takuuehdot eivät näy hinnassa.
-- `haut`: tallennetut hakusanat (esim. `"Makita DHP486"`) sivun kohtaan *Hae koko EU:sta*. Haku avaa hintavertailujen
+- `haut`: tallennetut hakusanat (esim. `"Makita DHP486"`) painikkeina sivun hakukentän alla. Hakukenttä suodattaa sivun sisällön ja näyttää linkit, jotka avaavat hintavertailujen
   (Geizhals, idealo, Hintaopas, Amazon.de, Google Shopping) oman hakusivun uuteen välilehteen. Apuri ei itse hae
   hintavertailuista: niiden käyttöehdot eivät salli sitä ilman sopimusta.
 - `syotteet`: tarjousfoorumien ja -sivujen RSS- tai Atom-syötteet (`{"nimi": "…", "url": "https://…", "sanat": []}`).
-  Sivun kohta *Vinkit foorumeilta* näyttää 14 päivän viestit; viesti, jonka otsikossa on jokin `haut`-hakusana,
-  toivelistan tuotteen nimi tai syötteen oma `sanat`-sana, nousee kärkeen merkittynä. Vain syötteitä luetaan, ei
+  Sivun kohta *Vinkit foorumeilta* näyttää 14 päivän viesteistä ne, joiden otsikossa on jokin `haut`-hakusana,
+  toivelistan tuotteen nimi tai syötteen oma `sanat`-sana; loput saa esiin valinnalla *Näytä kaikki vinkit* tai haulla. Vain syötteitä luetaan, ei
   foorumin sivuja: syöte on tehty koneen luettavaksi.
 - `kaupat`: etusivut, joita pull requestin koehaku tutkii (`hae.py tutki`): mitä dataa sivulla on ja mitkä linkit
   näyttävät tarjous- tai kategoriasivuilta.

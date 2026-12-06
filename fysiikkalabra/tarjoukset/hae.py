@@ -299,6 +299,7 @@ def feed(text, base):
                 f.setdefault(k, (c.text or "").strip())
         url = urllib.parse.urljoin(base, f.get("link") or "")
         title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", f.get("title") or ""))).strip()
+        title = re.sub(r"^-?\d+°\s*-\s*", "", title)       # Pepper-sivustojen lämpölukema otsikon alusta pois
         if not title or not f.get("link") or not url.startswith("https://"):
             continue
         raw, day = f.get("pubdate") or f.get("published") or f.get("updated") or f.get("date"), None
