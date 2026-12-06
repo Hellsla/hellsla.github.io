@@ -1196,3 +1196,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 294, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "hyväksyn etusivun ja kannet".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 295, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 296 | #1145 | Restyle 1a: laattojen asettelu A ja läpinäkyvyys 0,60 | Opettaja 2026-12-06 pyysi koordinaattorin istunnossa kurssilaatoille ikonin: "Saisiko ikonit kurssin koodin eteen? Tai sitten koodin ja tekstin eteen vasemmalle?"; näki vaihtoehdot A (ikoni 32 px koodin edessä samalla rivillä, otsikko ja kysymys alla) ja B (ikoni vasemmassa sarakkeessa) ja vastasi: "tykkään tuosta A eniten". Hän pyysi lisäksi (englanniksi): "the cards could be transparent so that the 'blob' in the background is visible"; näki tasot 0,60 ja 0,75 ja vastasi: "suosituksen mukaan" (suositus 0,60). Hyväksytty: A-asettelu ja laattojen (myös ison laatan) taustan läpinäkyvyys 0,60, reunaviiva säilyy, kontrasti AA (kysymysteksti heikoimmassa kohdassa 7,8:1). #1123 ja #1142 koskevat rivejä, jotka #1145 korvaa. Yhdistäminen yksin kun CI on vihreä (jaettu muutos). |
+
+Opettajan vastaukset sanatarkasti: "tykkään tuosta A eniten"; "the cards could be transparent so that the "blob" in the background is visible"; "suosituksen mukaan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 296, docs/hyvaksynnat.md`.
