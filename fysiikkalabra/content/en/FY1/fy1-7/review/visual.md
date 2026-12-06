@@ -1,13 +1,17 @@
-VERDICT: PASS
-CONTENT-HASH: 97109f101b0acb2a
+VERDICT: FAIL
+CONTENT-HASH: 58db77c49dc788d0
 
 ## Blocking
+- [Major] figure fy1-7/opt-same (prediction 2, first option, fig-2) — the line label reads "Al ja Fe", a Finnish word ("ja" = and) inside the English page — a language error in a new figure, visible in every English capture of the option — make the label language-neutral, e.g. "Al, Fe" (or "Al = Fe"), in the figure source (teacher-approved drawing: needs the teacher's re-approval after the label change).
 
 ## Polish
-- [Minor] Key idea at 1280 px — the paragraph beside the cubes figure leaves a gap under it before the next paragraph; harmless, shared layout.
+- [Minor] Prediction 2 option thumbnails — tick numbers and axis labels are small (about 7 px at 1280 px in two columns); acceptable as option sketches.
+- [Minor] "Justification (optional)" and the option figures are fine; no other findings in the changed text (English feedback strings with $2.70\,\text{g/cm}^3$ are LaTeX with units).
 
 ## Checked
-- fig-2-390 (cubes figure, unchanged, consistent with the new "0\,\text{cm}^3$" wording), intro-1280, example-390-1 (step 5: aligned rows, final line $\approx 15.1\,\text{kg}$ renders cleanly), theory-1280-1 (changed Key idea sentence: "0\,\text{cm}^3$" in LaTeX with thin space, KaTeX renders well, layout survived). Result stage read in source: states two significant figures, 5\,\text{kg}$, consistent with 5.1\,\text{kg}$ shown as an intermediate value (for science: the substitution row keeps three figures before rounding, fine).
+- stage-ennusta-390-2: three option figures inside clickable rows, no clipping or overflow; the offset, steeper and shallower graphs match their option texts.
+- open-ennusta-1280-2: two-column option grid, feedback opens in the card, no layout break.
+- Shared captures fig-2…5 listed in the packet were judged through these option views.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 3 · typography 5 · Finnish 4 · accessibility 4

@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d13a0ac6a64ff1c7
+CONTENT-HASH: 5e4db0f7a7bebc33
 
 ## Blocking
 
 ## Polish
+- [Minor] Ennuste 2 option thumbnails — tick numbers and axis labels are small (about 7 px at 1280 px in two columns); acceptable as option sketches.
 
 ## Checked
-- fig-2-390 (cubes figure, V = 10 cm3 label, matches the new Ydinajatus sentence), intro-1280, example-390-1 and -2 (substitution row now 15,1 kg; stage 6 states 15 kg with two significant figures, consistent). Changed text "Mantykuutio, jonka tilavuus on 10 cm3" read in source: unit in LaTeX. Layout intact.
+- stage-ennusta-390-2: three option figures inside clickable rows, no clipping or overflow; graphs match their option texts (shallower, steeper, offset).
+- open-ennusta-1280-2: two-column option grid, feedback opens inside the card, layout intact.
+- Changed feedback texts read in the diff: short sentences, units in LaTeX ($2{,}70\,\text{g/cm}^3$), clear for S2 readers.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
