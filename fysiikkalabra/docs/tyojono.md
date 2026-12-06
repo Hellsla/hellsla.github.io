@@ -356,7 +356,7 @@ Jaettu, yksin (`templates/site.css`, `templates/lesson.js`, uusi selaintesti `sc
 
 ## 53. Simulaatiot: nimet, seliterivit ja pedagoginen auditointi (B 250, B 278; suunnitelma `docs/audits/2026-12-05-sim-auditointi-toteutus-suunnitelma.md`, tekstit `docs/audits/2026-12-05-sim-auditointi-tekstit.md`)
 Jaetut yksin ja ensin; kurssi-PR:t rinnakkain eri kursseilla, yhdistetään yksi kerrallaan (`lang/`-avaimet `sims.<id>`). Tekstitaulukot A, B ja C hyväksytty (B 278). Mobiilin kuvat (ennen/jälkeen 360 × 740 ja 390 × 844) pysäyttävät opettajan kuvahyväksyntään.
-53.1 **Varattu: claude/53-1-predict-hide** (tekijä, 2026-12-05; luonnos-PR #1132). Jaettu, yksin, ensin (Fable, B 271): kokeen `predict`-kenttä ja sovittimen `hide` (`scripts/inquiry.py`, `templates/inquiry.js`, `templates/sim-embed.js`, `site.css`, `lang/`, `test_inquiry.py`, `docs/inquiry.md`); pilotti fy4-8 `exp-2` (fi, en, fi-easy; +1 sim-testi 800 kg ja 200 N).
+53.1 **TEHTY (#1132 yhdistetty 2026-12-06, B 283):** Jaettu, yksin, ensin (Fable, B 271): kokeen `predict`-kenttä ja sovittimen `hide` (`scripts/inquiry.py`, `templates/inquiry.js`, `templates/sim-embed.js`, `site.css`, `lang/`, `test_inquiry.py`, `docs/inquiry.md`); pilotti fy4-8 `exp-2` (fi, en, fi-easy; +1 sim-testi 800 kg ja 200 N).
 53.2 Jaettu, yksin, 53.1:n jälkeen (Sonnet): `scripts/sim_mobile.py` (mittarit M1–M4, 12 sivua, raportoiva CI:ssä), lähtötason kuvat `docs/audits/53-mobiili/`, paneelin vaihtopainike `sim-embed.js`:ään; pilotit fy6-6 (tiivistys) ja fy4-13 (vaihto).
 53.3 FY6 (Sonnet): fy6-4 valinnainen koe "Laske ensin" (`I2mA` piilossa); fy6-5, fy6-9, fy6-12, fy6-13, fy6-14 mobiili (tyyppi D); fy6-12:n ja fy6-14:n seliterivi pois (B 250 (14)).
 53.4 FY5 (Sonnet): fy5-12 valinnainen koe "Laske ensin" (`AP` piilossa); fy5-7 ja fy5-9 mobiili.
@@ -381,3 +381,22 @@ Kohdan 53 (53.1–53.8) jälkeen. Selaimeen ei tehdä analyysityökalua (B 249 (
 - 58.10 FY7: fy7-5 "liikuta itse" -tila. Edellyttää 58.9, 58.1.
 - 58.11 Mittausdatan viennin jatko (B 280): `export` kokeisiin, joissa määritetään kulmakerroin: fy8-1:n uusi koe (58.5:n mukana), fy5-8, fy6-3, fy7-10 (`measure` + `sin1`, `sin2`), fy8-6 (`measure` + `Uk`); vain `inquiry.json`, kurssi kerrallaan. Edellyttää viennin jaetun PR 1:n ja pilotin fy3-4 hyväksynnän.
 - Ratkaistu (B 280): fy1-4:n simulaatio ennallaan; fy8-1:een ei omaa kuvaajaa (vain taulukko f, U_s).
+
+## 64. Kuvien taustat (opettaja 2026-12-06: "fy5 on vielä paljon valkoisella taustalla olevia kuvia" → "tee omana työnä", ennen Bento 3 -uudistuksen väripalettia)
+Varattu: claude/63-kuvien-taustat (tekijä, 2026-12-06).
+Tavoite: kiinteä valkoinen tai sivusta poikkeava kuvan tausta → sivun oma taustaväri (`--bg`) tai läpinäkyvä tausta; ei muita ulkoasumuutoksia, ei fysiikan, etikettien tai sisällön muutoksia.
+- 64.0 Selvitys `docs/audits/2026-12-06-kuvien-taustat.md` (inline-SVG:t figures.py:n kautta, `assets/pics/**`, kurssi- ja lukukohtainen määrä; FY5 tärkein).
+- 64.1 FY5 pilotti. 63.2… muut kurssit omina PR:einään, yksi kerrallaan; jaettu muutos (figlib, site.css) yksin ja ensin.
+
+## 60. FY9:n tunnistuskaaviot: kaksi saraketta ja yksi kehys (opettaja 2026-12-05, B 274 ja B 279; selvitys `docs/audits/2026-12-05-pystykaaviot-sarakkeet-selvitys.md`, esimerkki haarassa `claude/pystykaaviot-sarakkeet-esimerkki`)
+Koskee 14 kertausjakson `kartta`-kuvaa × fi, en, fi-easy (42 kuvaa). Päätökset: leveällä näytöllä (1024 px →) kaksi saraketta, sen alla yksi; yksi kehys (valkoinen kortti, 1 px `--line`), piirroslaatikko, erotinviiva, runkoviiva ja yläviiva pois; kysymyslaatikko `details.fold`-tyylillä; tulosteessa yksi sarake. Tekstit, kaavat, tilannekuvat ja `aria-label` eivät muutu.
+- **60.1 Varattu: claude/tunnistuskaavio-sarakkeet-pilotti** (jaettu, yksin, ensin): jaettu SVG-funktio (yksi- ja kaksisarakkeinen asettelu samoista riveistä), `site.css` (asettelun valinta, leveä kuva saa ylittää lukupalstan 64 rem:stä, tuloste yksi sarake), `CLAUDE.md` "One reading column" -poikkeus (B 279), `check_layout.py` ohittaa piilotetun asettelun, `figsize.py`, `svgids.py`, `figcat.py` ja testit; pilotti fy9-lampo (3 kieltä), ennen/jälkeen 1280, 1024, 768 ja 390 px. Opettajan kuvahyväksyntä (B-rivi) ennen yhdistämistä.
+- **60.2**: fy9-mittaaminen, -kokeellisuus, -liike, -voimat, -energia, -sailymislait, -ympyraliike uuteen funktioon (3 kieltä), kopiot pois; ennen/jälkeen-kuvat, opettajan kuvahyväksyntä. Vasta pilotin hyväksynnän jälkeen.
+- **60.3**: fy9-kaasut, -aallot, -sahkokentta, -tasavirta, -magnetismi-valo, -moderni samoin. 60.2 ja 60.3 peräkkäin (sama kurssi).
+
+## 61. Kuvavaihtoehdot monivalintoihin (opettaja 2026-12-06 koordinaattorin chatissa: "Haluan näitä kuvia kaikkialle mihin sopii"; suunnitelma `docs/audits/2026-12-06-kuvavaihtoehdot-suunnitelma.md`)
+61.0 **Varattu: claude/kuvavaihtoehdot-suunnitelma** Suunnitelma (vain md, luonnos-PR): missä `layout: "figures"` on nyt, mihin se sopii, kuvien tuotanto, katselmointiportti, PR-jako ja kysymykset opettajalle. Toteutuskohdat 61.1– kirjataan opettajan vastausten jälkeen.
+
+## 63. YO-vastaavuus: sivusto vastaamaan yo-kokeiden K2019–S2026 painotuksia (opettaja 2026-12-06 koordinaattorin chatissa; suunnitelma `docs/audits/2026-12-06-yo-vastaavuus-suunnitelma.md`)
+Numero 63, koska 62 on varattu avoimessa PR:ssä #1139 (Tarjousapuri). Kaikki tehtävät omia; YTL:n tehtäviä tai hyvän vastauksen piirteitä ei kopioida eikä kirjata.
+63.0 **Varattu: claude/yo-vastaavuus-suunnitelma** Suunnitelma (vain md, luonnos-PR): löydökset rakenteesta, sovitus jonoon, vaiheen 1 PR-jako, vaiheiden 2–3 karkea jako, kysymykset opettajalle. Toteutuskohdat 63.1– kirjataan opettajan vastausten jälkeen; mitään sisältöä ei kirjoiteta ennen sitä.
