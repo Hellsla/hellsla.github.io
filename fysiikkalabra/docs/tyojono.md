@@ -404,3 +404,4 @@ Numero 63, koska 62 on varattu avoimessa PR:ssä #1139 (Tarjousapuri). Kaikki te
 ## 66. Esitykset-sivun korttien ikonit (opettaja 2026-12-06, kuvakaappaus: "näihin voisi vasemmalle jonkun ikonin laittaa mistä tunnistaa esityksen")
 Numero 66, koska 65 on varattu avoimissa PR:issä #1145 ja #1146. Pieni työ, vain `assets/shared/esitykset/index.html`; ei uusia tekstejä.
 66.1 **Varattu: claude/esitykset-ikonit** Jokaiseen kuuteen korttiin vasemmalle oma inline-SVG-ikoni (aria-hidden, 44 px, sivuston palettia); ennen/jälkeen-kuvat `docs/audits/2026-12-06-esitykset-ikonit/` opettajalle; koordinaattori ei yhdistä ennen opettajan hyväksyntää.
+66.2 Laajennettu kalvonäkymä (opettaja 2026-12-06): koko näytön tilassa alapalkki ja sivun muut osat pois, vain kalvo; Esc ja nuolinäppäimet ennallaan; kuvat samassa kansiossa (`kalvot-*.png`).
