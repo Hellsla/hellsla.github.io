@@ -1203,3 +1203,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 295, docs/hyvaksynnat.md`.
 
 Opettajan vastaukset sanatarkasti: "tykkään tuosta A eniten"; "the cards could be transparent so that the "blob" in the background is visible"; "suosituksen mukaan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 296, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 297 | #1139 | Tarjousapuri (työjono 62): yhdistäminen | Opettaja kirjoitti tekijäistunnossa ("Ruukkilab tarjoukset apuri") 2026-12-06 "saat yhdistää" (tekijän ilmoitus; ei luettu suoraan) ja vahvisti koordinaattorin istunnossa 2026-12-06 kysymykseen "saako Tarjousapurin (#1139) yhdistää": "yllä, saa yhdistää Tarjousapurin (#1139)". Hyväksytty: PR #1139 yhdistetään kun CI on vihreä (jaettu muutos: `scripts/deploy_site.py`, uusi `.github/workflows/tarjoukset.yml`; yksin, ennen restyle 1b:tä). Sivu `ruukkilab.fi/tarjoukset/` syntyy kun `tarjoukset`-työnkulku ajetaan (käsin tai ajastettuna); ensimmäinen julkaisu tehdään silloin ensi kertaa. Tuotelinkit ja hakusanat ovat sisältöä ja tulevat erikseen. |
+
+Opettajan vastaus sanatarkasti (koordinaattorin istunnossa): "yllä, saa yhdistää Tarjousapurin (#1139)".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 297, docs/hyvaksynnat.md`.
