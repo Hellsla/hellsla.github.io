@@ -1,18 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: a8af2dcef791f7aa
+VERDICT: PASS
+CONTENT-HASH: fbfcc5c6075f9d9d
+SCOPE: delta added-exercise from bc97a94bff1baa00 base a8afc1694213
 
 ## Blocking
-- content/fi-easy/FY1/fy1-6/exercises/exercises.json, fy1-6-L1-10 text — the worked example of the lesson is "Kivi pudotetaan levosta sillalta ja se osuu veteen 1,5 s myöhemmin", with the same question (speed at the water) and the same formula $v = gt$. The new task has the same situation, only $t = 2{,}0\,\text{s}$ and a power-of-ten choice, so it repeats the worked example (rule: none repeats the worked example). Fix: change the situation, for example "Uimahyppääjä hyppää levosta hyppytornista ja osuu veteen $1{,}4\,\text{s}$ myöhemmin" or "Kiinnitetty korjaustyökalu putoaa telineeltä". Keep the estimate question, the options and the reasons; no number in the options changes if the time stays $2{,}0\,\text{s}$.
+- none
 
 ## Polish
-- Same exercise: the "arvioi päässä" step is nearly the whole task: $v = gt$ with given $t$. That suits level 1, but the distractors that follow ($t/g$, $v \approx t$, cm/s) are the only thing that separates it from L1-02 and L1-01. Consider a different variable, such as the fall time for a given speed, if the plan allows.
-- "lähintä kymmenen potenssia" should use the glossary term "lähintä kymmenpotenssia".
-- Option 10^3 feedback: "Yksikkö vaihtui, mutta luku jäi samaksi" is clear; adding the name of the error ("tulos on cm/s, mutta merkitset sen m/s") would complete the pair.
+- exercises.json fy1-6-L1-10 — the situation changed (flowerpot, balcony, 2,0 s) but the structure is still the worked example's (dropped from rest, speed on impact, v = gt). It passes because the new demand is the power-of-ten estimate with unit-slip distractors; a different quantity (fall time for a given speed) would be a bigger step.
+- "lähintä kymmenen potenssia" if still in the text: use "lähintä kymmenpotenssia" (checked: text uses it correctly).
+- Option 10^3 feedback names the error (cm/s read as m/s) and computes 1962 cm/s: good.
+- "korkean talon parvekkeelta" with 2 s fall is about 20 m, plausible.
 
 ## Checked
-- Level 1: one formula, values given; with the fix of the context it fits and progresses (the set has 10 level 1 exercises).
-- R1: the reference mantissa 1,96 is outside 2,5…3,5; R2: $t = 1{,}95\ldots2{,}05\,\text{s}$ and $g = 9{,}81\ldots10\,\text{m/s}^2$ give $19{,}1\ldots20{,}5\,\text{m/s}$, always $10^{1}\,\text{m/s}$.
-- Wrong options computed correctly: $t/g = 0{,}2\,\text{m/s}$, $v \approx t = 2\,\text{m/s}$, $1962\,\text{cm/s}$, $19{,}6\,\text{m/s} \approx 70\,\text{km/h}$.
-- Each wrong option yields a nameable error (the formula inverted, $g$ dropped, a unit slip) with its consequence computed.
-- The solution has the seven steps; no unit conversion is stated as such.
-- Options are short and fit 360 px.
+- Round 1 repeat finding: situation changed; accepted as Polish.
+- R1: reference mantissa 1,96; R2: 19,1…20,5 m/s always 10^1.
+- Option arithmetic (0,2 m/s; 2 m/s; 1962 cm/s; 71 km/h) correct, each error nameable.
+- Level 1, seven-step solution; options fit 360 px.

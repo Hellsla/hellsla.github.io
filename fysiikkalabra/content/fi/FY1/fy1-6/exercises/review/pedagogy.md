@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c5690e27a9a498a3
-SCOPE: delta added-exercise from 8089cada4c6aa661 base a8afc1694213
+CONTENT-HASH: 4f0c198c0f70befe
 
 ## Blocking
-- none
 
 ## Polish
-- solutions.md fy1-6-L1-10, Järkevyys: "sillalta tavallinen" is clipped. Write "tavallisen sillan korkeudelta".
-- Option 10^-1: "nopeus kasvaa joka sekunti" is a vague repair. Add "sekunnissa noin 10 m/s".
+- fy1-6-L1-10: `kind` lists "reasoning" although level 1 has no reasons; "model" suffices.
+- 10^-1 option feedback uses v = t/g (0,2 m/s); a student rarely makes this error, but it names the inverted formula and the "slower than walking" check, so it teaches. Keep.
+- Solutions "Mallivastaus" line is generic; harmless.
 
 ## Checked
-- Level 1: v = gt with data given. It repeats no other task, since the set's earlier v = gt tasks ask for a number and this asks only for the order of magnitude.
-- The reference result is 19,6 m/s (mantissa 1,96, R1 holds). The extremes 19,1…20,5 m/s stay at 10^1 (R2 holds). Assumptions are defensible and g is MAFY's.
-- Distractors: v = t/g (10^-1), v ≈ t (10^0), cm/s mix-up (10^3, 1962 cm/s). Each error is nameable and the numbers are right.
-- The solution is staged correctly (principle, no conversion, symbols, estimate, exact calculation, sensibility with km/h and the drop distance of about 20 m).
-- The options are short and fit 360 px.
+- New L1-10 (level 1, v = gt with an estimate): fits the chapter, everyday situation (flowerpot from a balcony), question last; not a repeat of L1-01/02.
+- Wrong options: 10^-1 (v = t/g, 0,2 m/s), 10^0 (v ≈ t, g taken as 1 m/s²), 10^3 (1962 cm/s read as m/s, 3600 km/h, above the speed of sound). Each names the error and computes it; arithmetic verified.
+- R1: reference 1,96·10^1 m/s, mantissa outside 2,5…3,5. R2: t 1,95…2,05 s and g 9,81…10 gives 19,1…20,5 m/s, always 10^1. Assumptions defensible.
+- Solution has all seven parts; 19,6 m/s = 71 km/h is a sensible check.
+- Whole set: 10/8/5 exercises meet the minimums, kinds mixed (concept, graph, data, model); judged from the list, care spent on the new task.
+- Options short enough for 360 px (layout checks green).

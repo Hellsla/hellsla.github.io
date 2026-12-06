@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 320485a87dd1b6f6
+CONTENT-HASH: cef270eb1f050028
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json fy1-2-L2-09 text — same context as fy1-2-L2-01 (a $3{,}2\,\text{GHz}$ processor), and L2-01 gives "$1\,\text{GHz} = 10^{9}\,\text{Hz}$ ja $1\,\text{Hz} = 1/\text{s}$" while L2-09 does not, although it asks the student to convert GHz to Hz. Fix: change the context (for example a $2{,}4\,\text{GHz}$ wifi radio, whose wave crosses a distance in one cycle) or add "Käytä arvoa $1\,\text{Hz} = 1/\text{s}$."
-- fy1-2-L2-09, reason option 4 feedback — "yli kolmannes matkasta Kuuhun" understates it: $9{,}6\cdot10^{8}\,\text{m}$ is about $2{,}5$ times the Moon's distance ($3{,}84\cdot10^{8}\,\text{m}$). Fix: "yli kaksi kertaa matka Kuuhun".
-- fy1-2-L2-09, option 10^-4 feedback — it says "unohdat yksikön" but the actual error is a km/m mix-up in the result; clearer: "jätät tuloksen kilometreiksi, vaikka luulet sen olevan metreinä".
-- Frequency, Hz and the period T = 1/f are not in the lesson brief. The task defines frequency as cycles per second, so the student can derive them, but the solution could say in one sentence "yksi jakso kestää $1/f$, koska $f$ jaksoa kestää yhden sekunnin".
+- exercises.json fy1-2-L2-09 text — same processor context (3,2 GHz) as L2-01; consider a different one (e.g. a 2,4 GHz wifi radio). The task now gives $1\,\text{Hz}=1/\text{s}$ but not $1\,\text{GHz}=10^{9}\,\text{Hz}$; acceptable if the lesson teaches the prefix, otherwise add it.
+- Reason 4 feedback "noin 2,5 kertaa Kuun etäisyys" is correct now; the reason is a nameable slip (frequency number used as cycle count).
+- Option 10^-4 feedback: "Yksikköä ei muuteta metreiksi" would read better as "Tulos jää kilometreiksi, mutta se luetaan metreinä."
 
 ## Checked
-- Level 2: unit conversion (giga), a rearrangement and an estimate of a power of ten; the worked example (atom : proton ratio) is not repeated.
-- Choices: each wrong option arises from a nameable error (km/m slip, wrong giga as $10^{10}$ or $10^{8}$), and the numbers check ($9{,}4\cdot10^{-5}$, $9{,}4\cdot10^{-3}$, $0{,}94\,\text{m}$).
-- Reasons: $s = cf$ is refuted by its units, $9{,}6\cdot10^{17}$ is right, and $94\,\text{mm}$ is right.
-- Assumption range $2{,}5\ldots4{,}0\,\text{GHz}$ gives $0{,}075\ldots0{,}12\,\text{m}$, always $10^{-1}\,\text{m}$ (R2); mantissa $9{,}4$ is outside $2{,}5\ldots3{,}5$ (R1).
-- The solution has the seven steps, with the symbolic form $s = c/f$ before numbers.
-- Set (10 + 9 + 5 exercises): level counts are met, the kinds are mixed (unit check, error analysis, data, source material); apart from the L2-01 overlap above, no repeats.
-- I skimmed the earlier exercises' task texts, not their solutions; the review is mainly of the new exercise.
-- Phone fit: short options, one-line reasons; I did not open the captures.
+- Round 1 fixes verified: the options 10^-2 and 10^0 name the wrong giga (10^10, 10^8) and compute s = 9,4·10^-3 m and 0,94 m; 10^-4 names the km/m mix (9,4·10^-5 km).
+- R1: reference mantissa 9,4 outside 2,5…3,5; R2: 2,5…4,0 GHz gives 0,075…0,12 m, always 10^-1 m.
+- Reasons: s = cf refuted by units (m/s²); 94 mm correct; 9,6·10^8 m about 2,5 times the Moon distance.
+- Level 2: conversion, period 1/f, estimate; solution has the seven steps and symbolic s = c/f first.
+- Options and reasons short; fit 360 px.
+- Set (10 + 9 + 5) meets counts; skimmed, care on the new task.

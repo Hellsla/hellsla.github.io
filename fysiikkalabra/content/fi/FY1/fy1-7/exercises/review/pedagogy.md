@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 75cdb9ca4bf05630
-SCOPE: delta added-exercise from ebd2b2eccc7c4e3b base a8afc1694213
+CONTENT-HASH: 275d3ee5e35974d6
 
 ## Blocking
-- none
 
 ## Polish
-- Major-leaning: exercises.json fy1-7-L1-10, option 10^3 ("Tarkista, ettei tilavuus tai tiheys ole kymmenkertaistunut") and partly 10^1 name no reasoning error, only the density they would need. Give 10^3 a cause, e.g. "ilman tiheydeksi on otettu veden tuhannesosa ei, vaan sadasosa" or a room height of 30 m instead of 3 m.
-- solutions.md Järkevyys: "luokan ilma painaa kymmenesosan siitä" does not match 232 kg compared with 10^3 kg (about a quarter). Write "alle neljänneksen".
-- solutions.md Oletukset: "katto on oven yläpuolella lähes puolitoista oven korkeutta" is confusing. Write "huone on noin puolitoista kertaa oven korkuinen".
-- The upper extreme gives 270 kg (mantissa 2,7). It is close to the limit but still below 3, so the order of magnitude holds.
+- fy1-7-L1-10: `kind` lists "reasoning" although level 1 has no reasons; "model" suffices.
+- The task gives only the floor area; the height 3 m is an assumption the student must make. The solution shows how (door about 2 m), which suits an estimate, but the 10^1 option's feedback could also say that 0,1 kg/m³ is a guess.
+- Correct-option feedback says "ilman tiheys noin 1 kg/m³" while the solution uses 1,29 kg/m³; consistent with the estimate, no change needed.
 
 ## Checked
-- Level 1: ρV with a given area and an assumed height. It repeats no other level-1 task.
-- R1 holds (reference 2,3). R2 holds: 180…270 kg stays at 10^2. The densities 1,29 and 1,226 are MAFY's.
-- The 10^5 option is a good, nameable error (water instead of air, 1,8·10^5 kg). The 10^1 feedback ("ilmalla on massaa") repairs a real misconception, and its number is right.
-- The numbers in the option feedback check out (10 kg : 180 m³ = 0,056; 1000 kg : 180 m³ = 5,6 kg/m³).
-- The Finnish reads well, and the options fit 360 px.
+- New L1-10 (level 1, m = ρAh estimate): fits the density chapter, recognisable situation (classroom), question last; distinct from L1-01…09.
+- Wrong options: 10^1 (air taken as nearly weightless, 0,1 kg/m³, 18 kg), 10^3 (height 30 m, 2,3·10^3 kg), 10^5 (room filled with water, 1,8·10^5 kg). Each names the reasoning and computes it; arithmetic verified.
+- R1: reference 232 kg = 2,3·10^2, outside 2,5…3,5. R2: h 2,5…3,5 m and ρ 1,2…1,29 gives 180…270 kg, all 10^2 (the top end 2,7 stays under 3). Assumptions defensible.
+- Solution has all seven parts, symbols before numbers; MAFY value cited for 0 °C and 15 °C.
+- Whole set: 10/10/5 exercises meet the minimums, kinds mixed (concept, data, graph, error, experiment, source material); judged from the list, care spent on the new task.
+- Options short enough for 360 px (layout checks green).
