@@ -1245,3 +1245,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 301, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "1 vihreäksi, "Jätetään näin" ja 3 kyllä".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 302, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 303 | #1148 | FY1 kuvavaihtoehdot: fy1-7 ennuste 2 nimiö | Katselmointi (visual en, fy1-7) löysi, että hyväksytyssä kuvassa fy1-7/opt-same ("yksi yhteinen suora", fy1-7 ennuste 2, ensimmäinen vaihtoehto) on suomenkielinen nimiö "Al ja Fe", joka näkyy englanninkielisellä sivulla. Opettaja 2026-12-06 vastasi koordinaattorin istunnossa kysymykseen "saako nimiön 'Al ja Fe' vaihtaa muotoon 'Al, Fe'": "Kyllä". Hyväksytty: nimiö "Al ja Fe" → "Al, Fe" (pelkkä LaTeX-tekstin vaihto, muu kuva ennallaan; kielineutraali). Täydentää B 299:ää. |
+
+Opettajan vastaus sanatarkasti: "Kyllä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 303, docs/hyvaksynnat.md`.
