@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 6477441396225715
+CONTENT-HASH: 3f6f9ae0220a597b
 
 ## Blocking
 
 ## Polish
-- exercises.json:143 (fy1-7-L1-10, option $10^{1}\,\text{kg}$): the task now gives $\rho = 1{,}29\,\text{kg/m}^3$, so guessing $0{,}1\,\text{kg/m}^3$ means ignoring the given value. The feedback should say exactly that ("tehtävässä annettu tiheys on jätetty käyttämättä"), not "MAFYn mukaan". The arithmetic ($0{,}1 \cdot 180 = 18\,\text{kg}$) is right.
-- solutions.md:407 (L1-10): "ilma on tuhat kertaa vettä ohuempaa". The factor is about 780. "Ohuempaa" could read as "harvempaa" ("noin tuhat kertaa harvempaa").
+- solutions.md:410 (L1-10, Järkevyys): "ilma on tuhat kertaa vettä ohuempaa". The ratio is about 780 (1000/1,29), so "noin tuhat kertaa" is safer. "Ohuempaa" could read as "harvempaa". This was already noted last round and is not blocking.
+- exercises.json:157 (L1-10, option $10^{5}$): "noin tuhannesosa veden tiheydestä" is right as an order of magnitude (1/775). Adding "noin" here is already enough; no change needed unless the solution's wording above changes.
 
 ## Checked
-- Round-2 finding fixed: the L1-10 task text gives $\rho = 1{,}29\,\text{kg/m}^3$, and the solution uses the same value. It notes MAFY's $0\,{}^\circ\text{C}$ value and the $15\,{}^\circ\text{C}$ value $1{,}226$.
-- L1-10 recomputed: $m = \rho A h = 1{,}29 \cdot 60 \cdot 3 = 232\,\text{kg}$, so $10^{2}$. R1 holds (mantissa 2,3).
-- R2 holds: the extremes $1{,}2 \cdot 60 \cdot 2{,}5 = 180$ and $1{,}29 \cdot 60 \cdot 3{,}5 = 271\,\text{kg}$ give mantissas 1,8 and 2,7. The answers.py assert passes. The ranges $h = 2{,}5\ldots3{,}5\,\text{m}$ and $\rho = 1{,}2\ldots1{,}29$ are defensible.
-- L1-10 distractors are all right: $h = 30\,\text{m}$ gives $2{,}3\cdot10^{3}$; water gives $1{,}8\cdot10^{5}$. Exactly one option is correct, and its feedback ("satoja kiloja") is right.
-- L1-10 solution: symbols first ($m = \rho A h$), the head estimate and then the exact calculation, and a real reasonableness check.
-- Recomputed every answer in one script, matching answers.py: L1-01…L1-09, L2-01…L2-10 and L3-01…L3-05 (e.g. 11,3; 94,5; 400; 1800; 920; 1,93; 1,975; 8900; 788; 3,32; 4,42; 71,1; 11,3/9,42/−16,7 %; 39,9).
-- L2-09 recomputed: Earth $5493\,\text{kg/m}^3$ (−0,4 % from NASA), Saturn $619$ (−9,9 %). The oblateness explanation is right.
-- L2-10 recomputed: the slope is $2{,}700\,\text{kg/l}$, and the prediction $2{,}70 \cdot 9{,}26 = 25{,}0\,\text{kg}$.
-- L2-05 and L2-06 fits: slopes 2,706 and 0,9205, intercept 85 g. L2-03 figure description: 40 → 50 ml.
-- The multiple-choice feedback of L1-06 and L1-07 is right, the L2-08 order B, D, A, C is right, and the scope stays inside FY1 (ρ = m/V, linear model).
+- Round-3 fix 1: the task text now gives the density ($1{,}29\,\text{kg/m}^3$) before the question, which is the last sentence.
+- Round-3 fix 2: the $10^{1}$ feedback names a real slip, height 0,3 m instead of 3 m. Recomputed: $V = 60 \cdot 0{,}3 = 18\,\text{m}^3$ and $m = 1{,}29 \cdot 18 = 23{,}2\,\text{kg}$, so $2{,}3\cdot10^{1}$. It is the mirror of the $10^{3}$ distractor (30 m gives $2322\,\text{kg}$). Both are factor-ten slips with their consequence computed.
+- Round-3 fix 3: the solution's Oletukset now says the density is "annettu" and keeps the condition (normal pressure, $0\,{}^\circ\text{C}$) and MAFY's $15\,{}^\circ\text{C}$ value of $1{,}226$.
+- Recomputed: the reference is $1{,}29 \cdot 60 \cdot 3 = 232\,\text{kg}$, so $10^{2}$. R1 holds (mantissa 2,3 is outside 2,5…3,5).
+- R2 holds: the extremes are $1{,}2 \cdot 60 \cdot 2{,}5 = 180\,\text{kg}$ and $1{,}29 \cdot 60 \cdot 3{,}5 = 271\,\text{kg}$, both $10^{2}$. The answers.py asserts run and pass.
+- The ranges are defensible: $h = 2{,}5\ldots3{,}5\,\text{m}$, and $\rho$ is $1{,}2\ldots1{,}29$ (warmer room versus the given $0\,{}^\circ\text{C}$ value).
+- Exactly one option is correct, and every distractor's feedback names a nameable error and computes it ($10^{1}$ height /10, $10^{3}$ height ×10, $10^{5}$ water instead of air: $1{,}8\cdot10^{5}\,\text{kg}$).
+- The solution states the symbols first ($m = \rho A h$), gives a head estimate and then the exact value, and ends with a real reasonableness check (a quarter of a small car's mass).
+- The scope stays inside FY1 ($m = \rho V$, powers of ten). Notation matches the lesson.
 - The content hash is the same at the start and the end.
