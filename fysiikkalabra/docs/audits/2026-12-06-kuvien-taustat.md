@@ -49,3 +49,6 @@ article svg:has(> image):not(.fig-hero)>image{mix-blend-mode:darken}
 
 - Valokuvat (`unit-photo`, `shared/pics`) jätetty ennalleen.
 - Kuvat, joissa on valkoinen *sisäpaneeli* (esim. taulu tai paperi kuvassa), pysyvät valkoisina: se on kuvan sisältöä.
+
+## Ennen / jälkeen (FY5, 6 kuvaa fy5-2, fy5-3, fy5-5; vasen = ennen, oikea = jälkeen)
+`docs/audits/kuvien-taustat/fy5-ennen-jalkeen-360.png` ja `…-1280.png`. Kuvat ovat paikallisesta esikatselusta (`build.py`), säännön vaikutus mitattu injektoimalla sama CSS-sääntö. Viivat, nuolet, värit ja etiketit ennallaan; vain valkoinen tausta on sivun kerma. Täydellinen `screenshot.py`-ajo ja CI-tulos puuttuvat vielä.
