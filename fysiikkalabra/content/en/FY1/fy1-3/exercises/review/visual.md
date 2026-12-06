@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5d821bf16c5ea413
-SCOPE: delta added-exercise from 79c2e65a6cd6b546 base 87104a4405f0
+CONTENT-HASH: 0316364d9101fcb8
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-3-L1-10 solution — the "Model answer" line only says the estimate uses $m=\rho V$ (repeats Principle); optional.
-- [Minor] fy1-3-L1-10 feedback of $10^{4}\,\text{kg}$ — the conversion slip is named and computed; fine, but "the size of a small swimming pool" for $10\,\text{m}^3$ is generous (for science).
+- [Minor] fy1-3-L1-10 "Model answer" repeats the formula already under Formula in symbols; optional.
+- [Minor] fy1-3-L1-10 the litre symbol is set sans-serif $\textsf{l}$, looks like "I" next to "10": consider \ell only if the site convention allows (project-wide, so only a note).
 
 ## Checked
-- delta: opened fy1-3-open-exercises-1280-9 (task text, options, correct feedback) and -10 (whole solution); captures current for this hash.
-- Litre set as \textsf{l} (project convention) reads clearly; units upright with thin space, answer box and reasonableness block intact; options short, fit 360 px.
+- Captures (content/en/FY1/fy1-3/review/shots): fy1-3-open-exercises-1280-10 (whole solution, last level-1 task). Hash matches.
+- Options are short ($10^{n}\,\text{kg}$), fit 360 px; level 1, no reasons list. KaTeX clean, units upright with thin space, no clipping. Each wrong option feedback names its error and computes the result (150 kg vs 1, 10, 10^4 kg).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

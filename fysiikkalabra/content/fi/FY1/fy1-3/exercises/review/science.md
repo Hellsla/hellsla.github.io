@@ -1,16 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 521f6494450d00c3
+VERDICT: PASS
+CONTENT-HASH: dccbd87dc1a4a46f
+SCOPE: delta added-exercise from a36991c6e4d21630 base a8afc1694213
 
 ## Blocking
-- content/fi/FY1/fy1-3/exercises/exercises.json:113 and solutions.md:300–301 (fy1-3-L1-10) — scope: the level-1 task needs density and $m = \rho V$ (the solution's Periaate, Kaava and Mallivastaus, and the $10^{0}$ feedback with $0{,}998\,\text{kg/l}$). This lesson does not teach it; it comes in the later chapter *Tiheys*. The task text does not give the relation either. — Give it in the task ("litra vettä on massaltaan noin $1\,\text{kg}$") and base the solution on $m \approx V\cdot1\,\text{kg/l}$. Otherwise move the task to the *Tiheys* chapter.
 
 ## Polish
-- exercises.json (L1-10, options $10^{0}$ and $10^{1}$) — the feedbacks name a quantity (one bottle, one bucket) but no reasoning error. Plan rule: name the step that went wrong. The $10^{4}$ feedback (litres converted wrongly) is a good model.
-- solutions.md (L1-10, Oletukset) — the upper limit 250 l gives mantissa 2,50, right at the edge. A large full tub of 300 l still gives 2,995 → $10^{2}$, so R2 holds. You could widen the range to 300 l and say so.
+- content/fi/FY1/fy1-3/exercises/solutions.md (fy1-3-L1-10, Oletukset) — The "Tarkistus" sentence with the MAFY density $998{,}2\,\text{kg/m}^3$ brings density back into the solution, although the task now gives $1\,\text{kg}$ per litre. answers.py also still computes with $\rho$ instead of $1\,\text{kg/l}$. Both are harmless, since they give the same order of magnitude. Dropping the sentence would keep the solution inside this chapter.
+- exercises.json:209 (L1-10) — "Yksi litra vettä painaa noin $1\,\text{kg}$" uses everyday wording for mass. "on massaltaan noin $1\,\text{kg}$" would match the question, which asks for "massa".
 
 ## Checked
-- Recomputed: $m = 998{,}2\,\text{kg/m}^3 \cdot 0{,}150\,\text{m}^3 = 149{,}7\,\text{kg}$ → $10^{2}$. The extremes 100 l and 250 l give 99,8 kg and 249,6 kg, both $10^{2}$ (R2). The mantissa 1,5 satisfies R1. answers.py runs and its asserts hold.
-- The $10^{4}$ distractor: $150\,\textsf{l} \to 15\,\text{m}^3$ gives $1{,}5\cdot10^{4}$ kg, which is right. $10^{4}$ kg needs about $10\,\text{m}^3$, which is right.
-- Exactly one option is correct. Every unit and conversion is right ($1\,\textsf{l} = 10^{-3}\,\text{m}^3$). The MAFY value 998,2 kg/m³ at 20 °C is right.
-- Layout at 360 px passed in the deterministic checks.
-- The hash was 521f6494450d00c3 at the start and at the end.
+- Round-1 blocking finding is fixed. The task gives the relation "1 litra ≈ 1 kg", and the solution works from $m = V\cdot1\,\text{kg/l}$ with no density. The task is now inside this chapter's scope.
+- The $10^{0}$ and $10^{1}$ feedbacks now name the error: one litre, or one bucket, taken as the whole tub. Each computes the consequence (150 kg).
+- Recomputed: $V = 150\,\textsf{l}$ gives $m = 150\,\text{kg} = 1{,}5\cdot10^{2}\,\text{kg}$, so $10^{2}$; R1 holds (mantissa 1,5). The extremes 100 l and 250 l give 100 kg and 250 kg, both $10^{2}$, and 300 l would also give $10^{2}$ (R2). answers.py runs and its assert holds.
+- The $10^{4}$ distractor: $10\,\text{m}^3 = 10\,000\,\textsf{l}$ gives $10^{4}\,\text{kg}$, and $150\,\textsf{l} = 0{,}150\,\text{m}^3$. Both are right. The assumed range of 100…250 l for a full tub is defensible.
+- Exactly one option is correct. Units and conversions are right.
+- The 360 px layout passed in the deterministic checks.

@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1b86b1459e16feed
-SCOPE: delta added-exercise from 25cfa08f80d55b04 base a8afc1694213
+CONTENT-HASH: c192882451053381
 
 ## Blocking
-- none
 
 ## Polish
-- exercises.json fy1-6-L1-10, $10^{1}$ feedback: "about $70\,\text{km/h}$" fine; add that $g\approx10$ gives the same power so a head estimate is enough.
-- The new task is close to a plain $v = gt$ substitution; the order-of-magnitude framing is the only difference. Acceptable at level 1.
-- Solution Reasonableness: "a drop of about two seconds (about $20\,\text{m}$)" is correct ($19.6\,\text{m}$); say "a bridge about $20\,\text{m}$ high" to make the link explicit.
+- exercises.json fy1-6-L1-10 text: a 2 s fall is about 20 m (six storeys), so "tall building" overstates it; say "a high balcony".
+- The 10^3 option feedback is the weakest: "unit changed but number stayed" is a sound error, but name it as "1962 cm/s read as m/s".
+- Solution Reasonableness: "a high balcony" fits better than "ordinary from a high balcony".
 
 ## Checked
-- Level 1: one formula, values given; mantissa 1.96 (R1) and extremes $19.1...20.5\,\text{m/s}$ (R2) hold.
-- All three wrong options name a real error and compute its consequence correctly: $v = t/g \approx 0.2\,\text{m/s}$, $g\approx1$ giving $2\,\text{m/s}$, and the cm/s unit slip $1962\,\text{cm/s}$.
-- Solution has all seven steps, symbols first, units checked.
-- Context (stone from a bridge) is familiar and authentic; air resistance stated.
-- Short options fit 360 px.
+- New exercise judged in full; the rest of the set was fixed in round 1 and not re-read line by line.
+- Level 1 fits: v = gt with given t, plus a power-of-ten estimate; no repeat of the worked example.
+- Rules: 19.6 m/s, extremes 19.1…20.5 m/s give 10^1 (R2); mantissa 1.96 (R1).
+- Wrong options: v = t/g (0.2 m/s), v = t (2 m/s, g about 1), cm/s as m/s (1962); each computed correctly.
+- Solution has all seven steps.
+- Options fit 360 px.

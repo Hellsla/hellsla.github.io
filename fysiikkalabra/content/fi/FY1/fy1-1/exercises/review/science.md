@@ -1,17 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: d161bcd6b910c57d
+VERDICT: PASS
+CONTENT-HASH: 1a0b5a057d0d1bcc
+SCOPE: delta added-exercise from c060a083accc6da4 base a8afc1694213
 
 ## Blocking
-- content/fi/FY1/fy1-1/exercises/exercises.json:169 (fy1-1-L1-11, option $10^{8}$) — A: the feedback calls a diameter of $7\cdot10^{-13}\,\text{m}$ "melkein ytimen kokoisen". The lesson and the glossary give a nucleus as $10^{-15}\ldots10^{-14}\,\text{m}$, so $7\cdot10^{-13}\,\text{m}$ is still about 50 to 700 times a nucleus. That is a wrong size picture in the lesson that teaches sizes. — Drop "melkein ytimen kokoisen", or write "silti noin sata kertaa ytimen kokoinen".
 
 ## Polish
-- exercises.json (L1-11, options $10^{2}$ and $10^{8}$) — both feedbacks work out the atom size the option would need (right: $7\cdot10^{-7}$ m and $7\cdot10^{-13}$ m) but name no reasoning error. Only the $10^{4}$ feedback does ("viisi askelta luettu väärin"). Plan rule: name the faulty step, for example the exponents subtracted the wrong way round or added.
-- solutions.md (L1-11, Arvio päässä) — $7\cdot10^{-5}$ is rounded up to $10^{-4}$ without saying why. Add "kerroin 7 > 3".
+- content/fi/FY1/fy1-1/exercises/solutions.md (fy1-1-L1-11, Arvio päässä) — $7\cdot10^{-5}$ is still rounded to $10^{-4}$ in the head estimate with no reason given. The reason ("kerroin 7 > 3") appears only in the next step. — Add the reason here as well.
 
 ## Checked
-- Recomputed: $N = 7\cdot10^{-5}/10^{-10} = 7{,}0\cdot10^{5}$, mantissa 7 → $10^{6}$. The extremes $4{,}5\cdot10^{5}$ and $1{,}1\cdot10^{6}$ both give $10^{6}$ (R2). The mantissa is outside 2,5…3,5 (R1). answers.py runs and its asserts hold.
-- The assumption ranges hold up: hair $5\cdot10^{-5}\ldots10^{-4}$ m, H atom $0{,}9\ldots1{,}1\cdot10^{-10}$ m.
-- Each wrong option's implied atom size is right: $7\cdot10^{-7}$ m (7000×), $7\cdot10^{-9}$ m (70×), $7\cdot10^{-13}$ m (143× smaller).
-- Exactly one option is correct. The model $d_\text{hius} = N d_\text{atomi}$ is solved in symbols first, and the ratio idea is the lesson's own.
-- Layout at 360 px passed in the deterministic checks.
-- The hash was d161bcd6b910c57d at the start and at the end.
+- Round-1 blocking finding is fixed: the "melkein ytimen kokoisen" claim is gone. The $10^{8}$ feedback now names the error (atom taken as $10^{-12}\,\text{m} = 1\,\text{pm}$ instead of $100\,\text{pm}$), and its result is right: $7\cdot10^{-5}/10^{-12} = 7\cdot10^{7} \approx 10^{8}$.
+- Recomputed: $N = 7\cdot10^{-5}/10^{-10} = 7\cdot10^{5}$. The mantissa 7 gives $10^{6}$ (R1: 7 lies outside 2,5…3,5). The extremes $4{,}5\cdot10^{5}$ and $1{,}1\cdot10^{6}$ both give $10^{6}$ (R2). answers.py runs and its assert holds.
+- $10^{4}$ feedback: an atom of $7\cdot10^{-9}\,\text{m}$ is 70 times the given one, and the counted step difference is wrong (4 counted instead of 6). Both statements are right.
+- $10^{5}$ feedback: the mantissa was read as the order of magnitude. The factors are right ($10^{6}/7\cdot10^{5} = 1{,}4$ and $7\cdot10^{5}/10^{5} = 7$), and the feedback follows the glossary's limit of 3.
+- Each wrong option comes from an error that can be named. Exactly one option is correct.
+- The assumption ranges hold up (hair $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, H atom $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$).
+- The solution states the model $d_\text{hius} = N d_\text{atomi}$ and solves it in symbols first. The reasonableness check is a real one.
+- The 360 px layout passed in the deterministic checks.

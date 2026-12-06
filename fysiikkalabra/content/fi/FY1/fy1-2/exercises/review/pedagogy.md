@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: dbb608bd40d14824
+CONTENT-HASH: e0780dd22ec79110
 
 ## Blocking
-- none
 
 ## Polish
-- solutions.md fy1-2-L2-09, Oletukset: "Jos prosessori olisi tavallinen nopeampi tai hitaampi" is not Finnish. Write "Tavallisen prosessorin taajuus on väliltä $2{,}5\ldots4{,}0\,\text{GHz}$."
-- solutions.md fy1-2-L2-09, Järkevyys: "kymmenen senttimetriä on prosessorin piirin mittaluokkaa" is loose, since a chip is about 2 cm. Write "emolevyn mittaluokkaa".
-- The reasons were read only as far as the first two. Check that the other reasons also name a real error.
+- fy1-2-L2-09 shares its context (3,2 GHz processor) with L2-01; the tasks differ (cycles in 5 ms vs. distance per cycle), but a different device would avoid the feeling of repetition.
+- fy1-2-L2-09 text: "eli prosessori suorittaa niin monta kellojaksoa sekunnissa" is a little clumsy; "eli prosessori suorittaa $3{,}2\cdot10^{9}$ kellojaksoa sekunnissa" would be clearer, but then the GHz conversion trap disappears; keep as is if the trap is wanted.
+- kind "reasoning" is right here (reasons exist).
 
 ## Checked
-- Scope: the packet is in full mode, but the added exercise L2-09 is the only change to the set. I judged only L2-09 and did not re-read the other 22 exercises (stated in the task).
-- Level 2 fits: a frequency to period step, s = c/f and a GHz conversion. It repeats no earlier exercise or worked example.
-- R1 and R2 hold. 9,4·10^-2 m has mantissa 9,4, so the answer rounds up to 10^-1. Frequencies 2,5…4,0 GHz give 0,075…0,12 m, always 10^-1.
-- Distractors each name a nameable error: the km unit slip (10^-4), GHz taken as 10^10 Hz (10^-2) and as 10^8 Hz (10^0). Their results (9,4·10^-5, 9,4·10^-3, 0,94) are right.
-- The reason "s = cf" is refuted by its unit. The correct reason is stated.
+- New L2-09 (level 2, one conversion, t = 1/f, s = ct, estimate): fits the unit and prefix chapter; not the worked example.
+- Wrong options each name a nameable error and compute it: 10^-4 (km/s left unconverted, 9,4·10^-5 km = 9,4·10^-2 m), 10^-2 (GHz taken as 10^10 Hz, 9,4·10^-3 m), 10^0 (GHz as 10^8 Hz, 0,94 m). Arithmetic verified.
+- Reasons: s = cf (unit m/s²), "not even a millimetre" (94 mm), "3,2 is the count" (9,6·10^8, 2,5 times the Moon's distance) are real misconceptions, answered with numbers.
+- R1: reference 9,4·10^-2 m, mantissa outside 2,5…3,5. R2: 2,5…4,0 GHz gives 0,075…0,12 m, all 10^-1 m. Assumptions defensible.
+- Solution has all seven parts, symbols before numbers, mental estimate then the exact calculation.
+- Whole set: 10/9/5 exercises meet the minimums, kinds mixed (concept, data, error, experiment, model); I judged the set from its list and spent my care on the new task.
+- Options and reasons are short enough for 360 px (layout checks green).

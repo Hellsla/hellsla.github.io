@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 595db4bfe547bb2f
-SCOPE: delta added-exercise from 13dfd642d53caeba base a8afc1694213
+CONTENT-HASH: eb884e16c2ccb082
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-5-L2-09 solution "Answer" — the line "$10^{5}\,\text{s}$; reasoning $t=s/v$ …" renders the answer box and then an orphan "; reasoning …" line starting with a semicolon. Write "**Answer:** $10^{5}\,\text{s}$." and put the reasoning in a sentence of its own.
-- [Minor] fy1-5-L2-09 option $10^{3}\,\text{s}$ feedback — "The result $36\,\text{h}$ of the division has probably been converted …" is clumsy: "The result $36\,\text{h}$ of the division was probably converted to seconds wrongly."
-- [Minor] fy1-5-L2-09 "Estimate in the head" vs "in your head" in the other new tasks; unify.
+- [Minor] fy1-5-L2-09 "Model answer" is a bare sentence ("the steps are below"); optional.
+- [Minor] fy1-5-L2-09 reasonableness: "fits walking hundreds of kilometres without breaks or sleep" is slightly odd; for science: "36 h is a day and a half of non-stop walking, so the speed and result are plausible".
 
 ## Checked
-- delta: opened fy1-5-open-exercises-L2-1280-9 (feedback state, complete solution); captures current for this hash. Options and the four reasons are single short rows (same component seen in fy1-2), so they fit 360 px.
-- KaTeX clean: $t=s/v$ fraction, upright units, thin spaces, range $4\ldots6\,\text{km/h}$.
+- Captures (content/en/FY1/fy1-5/review/shots): fy1-5-open-exercises-L2-1280-8 (task, options, feedback, reasons) and -9 (rest of reasons, solution). Hash matches.
+- Options and reasons are text of 1-3 lines at 664 px, so fit 360 px; KaTeX clean, upright units with thin space, fraction rows, no clipping. Each wrong option and reason names a distinct reasoning error and computes its consequence (36·60, 50 km/h, 5 m/s, ·3600·60).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

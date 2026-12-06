@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a4c1f653421868ab
-SCOPE: delta added-exercise from 5fbfc2593b1770f4 base a8afc1694213
+CONTENT-HASH: 9e9f92e3a4032622
 
 ## Blocking
-- none
 
 ## Polish
-- exercises.json and solutions.md fy1-7-L1-10 (3 places each): English text uses the decimal comma (`1{,}29`, `0{,}06`, `2{,}5\ldots3{,}5`); the English version uses a decimal point like the rest of the set. Fix: replace `{,}` with `.`. Do this before publication.
-- Reference value $232\,\text{kg}$ (mantissa 2.3) and the stated extreme $270\,\text{kg}$ (2.7) are near the "about 3" boundary, and a $4\,\text{m}$ ceiling would give $3.1\cdot10^{2}$. The range $2.5...3.5\,\text{m}$ is defensible, but say "a classroom ceiling is not over $3.5\,\text{m}$".
-- $10^{1}$ and $10^{3}$ feedback compute the needed density correctly but name the error only vaguely ("check the volume or density"); name it, e.g. "area times height forgotten, using $60$ instead of $180\,\text{m}^3$".
-- Reasonableness: "air is a thousand times thinner than water" should read "about a thousand times less dense".
+- solutions.md fy1-7-L1-10 — no Conversion line (rule 7, step 4); add "No conversion is needed."
+- The room height is not given, which makes the task nearer level 2; the door-height anchor in the solution helps, but a hint in the task would be fairer.
+- 10^1 option guesses a density of 0.1 kg/m^3, which a student rarely does; "air weighs nothing, so a few kilograms" is the likelier misconception.
 
 ## Checked
-- Level 1: $V = Ah$, $m = \rho V$ with MAFY density; a context every student knows.
-- The $10^{5}$ distractor (water density) is a clear, nameable error with correct arithmetic ($1.8\cdot10^{5}\,\text{kg}$); $0.06$ and $5.6\,\text{kg/m}^3$ checks pass.
-- Solution has all seven steps, symbols first; the room temperature remark is accurate.
+- New exercise judged in full; the rest of the set was fixed in round 1 and not re-read line by line.
+- Rules: 232 kg, extremes 180…270 kg give 10^2 (R2); reference mantissa 2.3, outside 2.5…3.5 (R1).
+- Wrong options: 0.1 kg/m^3 gives 18 kg; 30 m height gives 2.3·10^3 kg; water density gives 1.8·10^5 kg; all compute.
+- Solution has principle, symbols first, estimate, closer calculation, reasonableness.
 - Options fit 360 px.

@@ -1,18 +1,17 @@
 VERDICT: FAIL
-CONTENT-HASH: 595db4bfe547bb2f
+CONTENT-HASH: eb884e16c2ccb082
 
 ## Blocking
-- exercises.json fy1-5-L2-09, choice $10^{7}\,\text{s}$ feedback — "Hours have probably been converted to seconds twice" is false: $36\,\text{h}\cdot3600\cdot3600 \approx 4.7\cdot10^{8}\,\text{s}$, not $10^{7}$. The feedback names a reasoning error whose consequence does not match the option (plan rule: name the error and compute its consequence). Fix: name an error that gives $10^{7}$, e.g. "$1.3\cdot10^{5}\,\text{s}$ multiplied by $60$ again (a minute factor added)" or use "$10^{9}$" with the double conversion; rewrite the speed remark too.
+- exercises.json fy1-5-L2-09, choice $10^{7}\,\text{s}$ feedback — the error now computes ($36\cdot3600\cdot60\approx7.8\cdot10^{6}\,\text{s}$), but "a speed of only about $0.03\,\text{km/h}$" is wrong: $180\,\text{km}/(7.8\cdot10^{6}\,\text{s})\approx0.083\,\text{km/h}$ (and $10^{7}\,\text{s}$ gives $0.065\,\text{km/h}$) — write "about $0.08\,\text{km/h}$".
+- Same item, reason "Walking speed is about $5\,\text{m/s}$" feedback — it says the reasoning leads to option $10^{4}\,\text{s}$ with $3.6\cdot10^{4}\,\text{s}$, but by the solution's own rule (factor above 3 rounds up) that is $10^{5}\,\text{s}$, the correct option; the consequence contradicts the option map — fix: say it gives $3.6\cdot10^{4}\,\text{s}$, only $10\,\text{h}$, and that the speed is $18\,\text{km/h}$, a cyclist, not a walker.
 
 ## Polish
-- Same choice: $1.8\,\text{cm/s}$ is not "the pace of a snail" (about $1\,\text{mm/s}$); say "a very slow crawl".
-- $10^{3}\,\text{s}$ feedback: "converted to minutes or seconds wrongly" is vague; name e.g. "36 h treated as 36 min then times 60".
-- Solution Reasonableness: "fits walking hundreds of kilometres without breaks or sleep" is odd for 180 km; say "36 h, a day and a half of non-stop walking, shows why nobody does it".
-- $10^{4}\,\text{s}$ feedback uses $50\,\text{km/h}$ giving $1.3\cdot10^{4}$; fine, but $10^{4}$ exactly is $65\,\text{km/h}$; either is a car, no change needed.
+- Round 1 polish fixed: the snail remark, the 36 h vs 36 min wording of the $10^{3}$ option, the Reasonableness sentence.
+- The $10^{4}\,\text{s}$ feedback ("$3.6\,\text{h}$, about $1.3\cdot10^{4}\,\text{s}$") is fine.
 
 ## Checked
-- Level 2 fits: $t = s/v$, unit conversion hours to seconds, an assumed speed; no repeat of the worked example.
-- Assumptions: $4...6\,\text{km/h}$ gives $1.1...1.6\cdot10^{5}\,\text{s}$, same power (R2); reference mantissa 1.3 (R1).
-- Reasons: all four wrong ones name a real error (product, unit omission, km/h to m/s misread); their consequences checked ($5\,\text{km/h}\approx1.4\,\text{m/s}$, $5\,\text{m/s}=18\,\text{km/h}$ correct).
-- Solution has all seven steps, symbols first.
-- Four options plus four reasons are short enough for 360 px.
+- Level 2 fits: t = s/v, hour to second conversion, an assumed speed; no repeat of the worked example.
+- Rules: 4…6 km/h gives 1.1…1.6·10^5 s (R2); reference mantissa 1.3 (R1).
+- Options $10^{3}$ (60 for 3600) and $10^{4}$ (50 km/h) compute correctly.
+- Reasons product and unit omission name real errors with correct consequences.
+- Solution has all seven steps; options and reasons fit 360 px.

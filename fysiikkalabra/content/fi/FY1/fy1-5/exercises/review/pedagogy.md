@@ -1,17 +1,19 @@
 VERDICT: FAIL
-CONTENT-HASH: c53608571cdc6603
+CONTENT-HASH: d408b9a3e6bd7ef0
 
 ## Blocking
-- exercises.json fy1-5-L2-09, option 10^7 feedback: "Todennäköisesti tunnit on muunnettu sekunneiksi kahteen kertaan" is wrong. Converting twice gives 36·3600·3600 = 4,7·10^8 s, which is 10^8, not 10^7. The feedback also states a snail speed (1,8 cm/s) that no nameable error leads to. Fix: choose an error that really gives 10^7 (e.g. dividing by a walking speed of about 0,02 m/s), or change the option to 10^8 and name the double conversion.
-- exercises.json fy1-5-L2-09, option 10^3 feedback: "luettu jakolaskun tulos 36 h minuuteiksi tai sekunneiksi muuntamatta oikein" does not give a reasoning error that leads to 10^3 s. 36 h = 2160 min, so the same number is not 10^3 s. 10^4 feedback only says "auton vauhti", not an error. Each wrong option must name the reasoning and compute its result. Fix: for 10^4, "5 m/s olisi 10^4 s: 180 000 m : 5 m/s = 3,6·10^4 s (km/h luettu m/s:ksi)"; for 10^3, a conversion that gives it (e.g. 36 h taken as 36 min and multiplied by 60 s, 2,2·10^3 s).
+- exercises.json fy1-5-L2-09, option 10^7 feedback: "Tämä vaatisi vauhdin vain noin $0{,}03\,\text{km/h}$" is wrong. 180 km : 7,8·10^6 s = 0,023 m/s = about 0,08 km/h. Fix: "noin $0{,}08\,\text{km/h}$ eli $0{,}02\,\text{m/s}$" (the conclusion "much slower than walking" stays).
 
 ## Polish
-- reasons[3] ("5 m/s, koska 5 km/h") leads to 3,6·10^4 s, which is the 10^4 option. Say so in its feedback, because that links the reason to the option.
-- solutions.md Järkevyys: "runsaat puolitoista vuorokautta" is exactly right, but add "kävelyä tauotta ei jaksaisi, joten malli on vain arvio".
+- Option 10^3 feedback: "tulos 36 h on muunnettu sekunneiksi kertoimella 60" is imprecise (36·60 is minutes). Write "36 h kerrottiin vain luvulla 60, jolloin minuutit (2160) luettiin sekunneiksi".
+- solutions.md Järkevyys: add that walking 36 h without rest is not realistic, so the result is an estimate of the model.
+- Reason 4 feedback ("5 m/s") says it leads to 10^4 and gives 3,6·10^4 s; fine, but say that the mantissa 3,6 rounds up.
+- kind "reasoning" is right here (reasons exist); no change.
 
 ## Checked
-- Level 2 fits: t = s/v plus hour-to-second conversion and a walking-speed assumption. It repeats no worked example and no other Voyager-type task.
-- Assumption 4…6 km/h gives 108 000…162 000 s. Reference 1,3·10^5 has mantissa 1,3, so R1 and R2 hold.
-- The correct option, the 10^4 numbers (3,6 h = 1,3·10^4 s) and the 10^3 speed (about 650 km/h) are arithmetically right.
-- Reasons 2 and 3 name real errors (t = sv with its unit, km/(km/h) directly into seconds). The solution has all seven parts.
-- Option lengths are short and should fit 360 px.
+- Round 1 findings fixed: 10^7 now names a real error (36·3600·60 = 7,8·10^6), 10^3 a conversion error, 10^4 the car speed 50 km/h (180 km : 50 km/h = 3,6 h = 1,3·10^4 s), all arithmetic verified except the 0,03 km/h above.
+- Reference 36 h = 1,3·10^5 s, mantissa 1,3 (R1 holds); 4…6 km/h gives 1,08…1,62·10^5 s, all 10^5 (R2 holds); the assumption 5 km/h is defensible.
+- Level 2 fits: s = vt solved for t, a unit conversion, an assumption to choose; not the worked example, and unlike L2-02, L3-03 and the Voyager tasks.
+- Reasons: t = sv (unit km²/h), direct sekunnit, and km/h read as m/s are real, nameable errors with consequences; the correct reason is stated in symbols.
+- Solution has all seven parts, formula in symbols before numbers, with a range check.
+- Situation first, question last; Finnish reads well; options are short and fit 360 px.

@@ -1,15 +1,14 @@
 VERDICT: FAIL
-CONTENT-HASH: c53608571cdc6603
+CONTENT-HASH: d408b9a3e6bd7ef0
 
 ## Blocking
-- [Major] fy1-5-L2-09, option 10^7 feedback (exercises.json) — "tunnit on muunnettu sekunneiksi kahteen kertaan" gives $36\cdot3600\cdot3600 \approx 4{,}7\cdot10^{8}\,\text{s}$, not $10^{7}\,\text{s}$; the named error does not produce the option, which the plan forbids — name an error that really gives $10^{7}\,\text{s}$, or drop the cause and give only the computed speed. For science: please check.
-- [Major] fy1-5-L2-09, option 10^3 feedback — "luettu jakolaskun tulos 36 h minuuteiksi tai sekunneiksi muuntamatta oikein" is unclear and computes no consequence — e.g. "tunnit on muunnettu sekunneiksi kertoimella $60$ eikä $3600$: $36\cdot60\,\text{s} \approx 2\cdot10^{3}\,\text{s}$".
+- [Major] fy1-5-L2-09 reason 4 ("Kävelyvauhti on noin 5 m/s") feedback — says the reasoning leads to option 10^4 s with t = 3,6·10^4 s, but by the task's own rule (mantissa over 3 rounds up) 3,6·10^4 s is 10^5 s, the correct option; so the wrong reasoning gives the right answer and the feedback contradicts the solution's rule — misleading for the student — fix the feedback (it yields 10^5 s by luck; say the answer is right by chance and the reasoning wrong: 5 m/s = 18 km/h) or change the wrong reason so its consequence is not the correct option.
 
 ## Polish
-- [Minor] fy1-5-L2-09 solution Vastaus — the boxed answer is followed by a line starting "; perustelu $t = s/v$ …": a stray semicolon. Write the reason as its own sentence "Perustelu: …".
+- [Minor] fy1-5-L2-09 option 10^7 feedback — 'noin 0,03 km/h' should be about 0,06 km/h (180 km over 10^7 s); for science.
 
 ## Checked
-- Captures: fy1-5-open-exercises-L2-1280-8 (task 5-18 with option and reason feedback open), -9 (whole solution). Reasons and options wrap in the card; maths clean; other feedback numbers recomputed and right; range 108 000…162 000 s stays in 10^5.
+- fy1-5-open-exercises-L2-1280-8, -9 (task 5-18 options, reasons and feedback open, full solution): layout good.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 3 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
