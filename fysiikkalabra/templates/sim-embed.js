@@ -441,7 +441,11 @@ window.simText = (el) => {
    (p5 slider.value()) or on events sees the change at once; lock() disables the control and marks its label.
    reset(): the sim's own function that returns every control to its default and stops any motion.
    step(): draws one frame (p.redraw()), so that get() after set() returns fresh values even while the sketch is
-   paused off-screen. get(): defaults to window.simState. pause()/resume(): optional, the sketch's own noLoop()/loop(). */
+   paused off-screen. get(): defaults to window.simState. pause()/resume(): optional, the sketch's own noLoop()/loop().
+   hide(keys, on, label): optional (work queue 53.1). A sim that can keep a reading out of sight until the student has
+   locked a prediction of it (an experiment's "predict" with "hide": true) shows "?" for those simState keys in its
+   readout and canvas while on, and may show `label` (lang js.predict_hidden) in the reading's place. window.simState is
+   never changed, so tests/sims/*.json hold. adapter.hidden is {key: label} for a sim that reads it each frame. */
 window.defineSimAdapter = (spec) => {
   const params = spec.params || {};
   const wake = () => { if (window.flSimWake) window.flSimWake(); };   // a static sim drawn on demand (sim-embed.js above) settles after the call
@@ -449,7 +453,13 @@ window.defineSimAdapter = (spec) => {
   const el = (k) => { const p = params[k]; return p && (typeof p.input === 'string' ? document.querySelector(p.input) : p.input); };
   const adapter = {
     params,
-    capabilities: { set: Object.keys(params), lock: true, reset: typeof spec.reset === 'function', pause: typeof spec.pause === 'function' },
+    capabilities: { set: Object.keys(params), lock: true, reset: typeof spec.reset === 'function', pause: typeof spec.pause === 'function', hide: typeof spec.hide === 'function' },
+    hidden: {},
+    hide(keys, on, label) {
+      if (typeof spec.hide !== 'function') return false;
+      keys.forEach((k) => { if (on) adapter.hidden[k] = label || '?'; else delete adapter.hidden[k]; });
+      spec.hide(keys, !!on, label || '?'); if (spec.step) spec.step(); wake(); return true;
+    },
     get() { if (spec.step) spec.step(); return (spec.get || (() => window.simState))(); },
     set(values) { Object.entries(values).forEach(([k, v]) => { const e = el(k); if (!e) return; if (e.tagName === 'SELECT') e.value = String(v); else e.value = v; fire(e); }); if (spec.step) spec.step(); wake(); },
     lock(k, on) { const e = el(k); if (!e) return; e.disabled = !!on; e.setAttribute('aria-disabled', on ? 'true' : 'false'); e.closest('label')?.classList.toggle('locked', !!on); },
