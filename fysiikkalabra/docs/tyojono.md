@@ -382,8 +382,8 @@ Kohdan 53 (53.1–53.8) jälkeen. Selaimeen ei tehdä analyysityökalua (B 249 (
 - 58.11 Mittausdatan viennin jatko (B 280): `export` kokeisiin, joissa määritetään kulmakerroin: fy8-1:n uusi koe (58.5:n mukana), fy5-8, fy6-3, fy7-10 (`measure` + `sin1`, `sin2`), fy8-6 (`measure` + `Uk`); vain `inquiry.json`, kurssi kerrallaan. Edellyttää viennin jaetun PR 1:n ja pilotin fy3-4 hyväksynnän.
 - Ratkaistu (B 280): fy1-4:n simulaatio ennallaan; fy8-1:een ei omaa kuvaajaa (vain taulukko f, U_s).
 
-## 63. Kuvien taustat (opettaja 2026-12-06: "fy5 on vielä paljon valkoisella taustalla olevia kuvia" → "tee omana työnä", ennen Bento 3 -uudistuksen väripalettia)
+## 64. Kuvien taustat (opettaja 2026-12-06: "fy5 on vielä paljon valkoisella taustalla olevia kuvia" → "tee omana työnä", ennen Bento 3 -uudistuksen väripalettia)
 Varattu: claude/63-kuvien-taustat (tekijä, 2026-12-06).
 Tavoite: kiinteä valkoinen tai sivusta poikkeava kuvan tausta → sivun oma taustaväri (`--bg`) tai läpinäkyvä tausta; ei muita ulkoasumuutoksia, ei fysiikan, etikettien tai sisällön muutoksia.
-- 63.0 Selvitys `docs/audits/2026-12-06-kuvien-taustat.md` (inline-SVG:t figures.py:n kautta, `assets/pics/**`, kurssi- ja lukukohtainen määrä; FY5 tärkein).
-- 63.1 FY5 pilotti. 63.2… muut kurssit omina PR:einään, yksi kerrallaan; jaettu muutos (figlib, site.css) yksin ja ensin.
+- 64.0 Selvitys `docs/audits/2026-12-06-kuvien-taustat.md` (inline-SVG:t figures.py:n kautta, `assets/pics/**`, kurssi- ja lukukohtainen määrä; FY5 tärkein).
+- 64.1 FY5 pilotti. 63.2… muut kurssit omina PR:einään, yksi kerrallaan; jaettu muutos (figlib, site.css) yksin ja ensin.

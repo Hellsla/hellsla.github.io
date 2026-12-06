@@ -1,4 +1,4 @@
-# Kuvien taustat (työjono 63, 2026-12-06)
+# Kuvien taustat (työjono 64, 2026-12-06)
 
 Opettaja: "fy5 on vielä paljon valkoisella taustalla olevia kuvia" → "tee omana työnä". Tavoite: kiinteä valkoinen tai sivusta poikkeava kuvan tausta saa sivun taustavärin (`--bg` #f7f3ec) tai läpinäkyvän; ei muita ulkoasumuutoksia.
 
