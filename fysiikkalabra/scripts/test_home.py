@@ -394,10 +394,10 @@ JS = """() => { const R = (e) => e.getBoundingClientRect(), out = [];
     }
     for (const t of tiles) {
       for (const k of t.querySelectorAll('.mod-icon, .mod-code, .mod-title, .mod-q')) if (R(k).bottom > R(t).bottom + .5 || R(k).right > R(t).right + .5) out.push('content outside its tile: ' + t.getAttribute('href'));
-      const i = R(t.querySelector('.mod-icon')), c = t.querySelector('.mod-code'), h = R(t.querySelector('.mod-title')), q = R(t.querySelector('.mod-q'));   // option A (teacher 2026-12-06)
+      const i = R(t.querySelector('.mod-icon')), c = t.querySelector('.mod-code'), h = R(t.querySelector('.mod-title')), q = R(t.querySelector('.mod-q'));   // option B, 48 px (teacher 2026-12-06)
       if (c && !(R(c).left >= i.right && R(c).top < i.bottom && R(c).bottom > i.top)) out.push('code not beside its icon: ' + t.getAttribute('href'));
       if (!(h.top >= i.bottom - .5 && q.top >= h.bottom - .5 && Math.abs(h.left - i.left) < 1 && Math.abs(q.left - i.left) < 1)) out.push('title and question not under the icon row: ' + t.getAttribute('href'));
-      if (Math.round(i.width) !== 32) out.push('icon ' + Math.round(i.width) + ' px: ' + t.getAttribute('href'));
+      if (Math.round(i.width) !== 48) out.push('icon ' + Math.round(i.width) + ' px: ' + t.getAttribute('href'));
     }
   }
   return out; }"""

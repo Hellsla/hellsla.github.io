@@ -192,7 +192,7 @@ article .katex svg{max-width:none;height:inherit;background:none;border:0;border
    page may scroll (K1). Green is the brand and the interaction colour; copper (--copper, its text shade --copper-ink
    5:1 on the cream) is the accent, no new token (decision 4). Progress (restyle 1b; templates/jatka.js draws it from
    this browser's records, the static page has none): the large tile is not a link but holds one, its button (Aloita or
-   Jatka, white on --copper-ink, 5.9:1), stretched over the tile; a course tile with a finished chapter gets a copper
+   Jatka, white on --accent green, teacher 2026-12-06), stretched over the tile; a course tile with a finished chapter gets a green
    bar and "n/n lukua" on its last row, a finished course a tick and "Tehty" (colour never alone). */
 :root{--copper:#b85f2a;--copper-ink:#a3521f}
 :root{--text-muted:#5f6370}
@@ -207,10 +207,10 @@ main.home+footer.bottom{margin-top:1.75rem}
 .home-intro .lead{font:400 clamp(1.0625rem,1rem + .25vw,1.1875rem)/1.45 var(--sans);color:var(--ink-2);max-width:none;margin:0;hyphens:manual}
 .tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem}
 .tiles>li{margin:0;display:flex;min-width:0}
-.tile{flex:1;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:start;align-items:center;gap:.3rem .6rem;min-height:44px;padding:.9rem 1rem;background:rgb(255 255 255/60%);border:1px solid var(--line);border-radius:16px;color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s}
-.tile .mod-icon{grid-row:1;grid-column:1;display:block;width:32px;height:32px}
+.tile{flex:1;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:start;align-items:center;gap:.3rem .85rem;min-height:44px;padding:.9rem 1rem;background:rgb(255 255 255/60%);border:1px solid var(--line);border-radius:16px;color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.tile .mod-icon{grid-row:1;grid-column:1;display:block;width:48px;height:48px}   /* 48 px: teacher 2026-12-06 (B 296 follow-up, option B of 32/40/48) */
 .tile .mod-name{display:contents}   /* the code beside the icon, the title on its own row: both are the grid's own items */
-.tile .mod-name .mod-code{grid-row:1;grid-column:2;margin:0}
+.tile .mod-name .mod-code{grid-row:1;grid-column:2;margin:0;font-size:1.125rem}
 .tile .mod-title{grid-row:2;grid-column:1/-1}
 .tile .mod-q{grid-row:3;grid-column:1/-1}
 .mod-name{font:600 1.0625rem/1.3 var(--sans);color:var(--ink)}
@@ -229,13 +229,13 @@ main.home+footer.bottom{margin-top:1.75rem}
 .tile-here{color:var(--ink-2);letter-spacing:.02em}
 .tile-stage{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .6rem;margin-top:.25rem;font-size:var(--fs-ui);line-height:1.4;color:var(--ink-2)}
 .tile-stage .tile-bar{flex:0 1 9rem}
-.tile-start .button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:6.5rem;padding:0 1.4rem;border-radius:999px;background:var(--copper-ink);color:#fff;font:700 var(--fs-ui) var(--sans);text-decoration:none;white-space:nowrap}
+.tile-start .button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:6.5rem;padding:0 1.4rem;border-radius:999px;background:var(--accent);color:#fff;font:700 var(--fs-ui) var(--sans);text-decoration:none;white-space:nowrap}   /* green, not copper (teacher 2026-12-06) */
 .tile-start .button::after{content:"";position:absolute;inset:0;border-radius:15px}   /* the whole tile opens the chapter */
-.tile-start .button:hover{background:var(--copper)}
+.tile-start .button:hover{background:var(--accent-deep)}
 .tile-start .button:focus-visible{outline-offset:3px}
 .tile-start .resume-clear{position:relative;z-index:1;margin-left:auto}   /* over the stretched link */
 /* a course tile's progress, its last row: the bar and "3/8 lukua", or a tick and "Tehty" */
-.tile-bar{display:block;height:6px;border-radius:999px;background:linear-gradient(var(--copper),var(--copper)) 0 0/calc(var(--p,0)*100%) 100% no-repeat,color-mix(in srgb,var(--ink) 14%,transparent)}
+.tile-bar{display:block;height:6px;border-radius:999px;background:linear-gradient(var(--accent),var(--accent)) 0 0/calc(var(--p,0)*100%) 100% no-repeat,color-mix(in srgb,var(--ink) 14%,transparent)}
 .tile-prog{grid-row:4;grid-column:1/-1;align-self:end;display:flex;align-items:center;gap:.6rem;margin-top:.45rem;font:700 var(--fs-small)/1.4 var(--sans);color:var(--ink-2);white-space:nowrap}
 .tile-prog .tile-bar{flex:1 1 auto;min-width:2rem}
 .tile-prog.is-done{color:var(--accent-deep)}
