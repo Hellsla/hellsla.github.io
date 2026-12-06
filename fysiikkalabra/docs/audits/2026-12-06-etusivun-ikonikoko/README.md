@@ -22,3 +22,8 @@ column-gap, `.tile .mod-icon`, `.tile .mod-name .mod-code`, `.tile-start .button
 leveys 48). Ennallaan: edistymispalkit (`.tile-bar`, ison laatan vaihepalkki, kuparinen täyttö; eivät ole painikkeita),
 Tyhjennä-painike. Kuvat `ennen-…` ja `jalkeen-…`: ei aloitettu, kesken (FY1 luku 1 valmis, luku 2 kesken), kaikki
 valmiit; fi 1280 ja 360 px.
+
+## Palkit vihreiksi (opettaja 2026-12-06, B 302)
+`.tile-bar` (ison laatan vaihepalkki ja kurssilaatan palkki) täyttö `--accent` (sama vihreä kuin painike) kuparin
+sijaan; valmis-tila ja ruksi ennallaan; kaikki valmiit -tila ennallaan. `jalkeen-…`-kuvat päivitetty (fi 1280 ja
+360; en ja fi-easy 360). Kuvien "Olet tässä:" -rivin "x" on kuvausta varten asetetun tekaistun tallennuksen otsikko.

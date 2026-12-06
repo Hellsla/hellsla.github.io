@@ -190,7 +190,7 @@ article .katex svg{max-width:none;height:inherit;background:none;border:0;border
    page may scroll (K1). Green is the brand and the interaction colour; copper (--copper, its text shade --copper-ink
    5:1 on the cream) is the accent, no new token (decision 4). Progress (restyle 1b; templates/jatka.js draws it from
    this browser's records, the static page has none): the large tile is not a link but holds one, its button (Aloita or
-   Jatka, white on --copper-ink, 5.9:1), stretched over the tile; a course tile with a finished chapter gets a copper
+   Jatka, white on --accent green, teacher 2026-12-06), stretched over the tile; a course tile with a finished chapter gets a green
    bar and "n/n lukua" on its last row, a finished course a tick and "Tehty" (colour never alone). */
 :root{--copper:#b85f2a;--copper-ink:#a3521f}
 :root{--text-muted:#5f6370}
@@ -233,7 +233,7 @@ main.home+footer.bottom{margin-top:1.75rem}
 .tile-start .button:focus-visible{outline-offset:3px}
 .tile-start .resume-clear{position:relative;z-index:1;margin-left:auto}   /* over the stretched link */
 /* a course tile's progress, its last row: the bar and "3/8 lukua", or a tick and "Tehty" */
-.tile-bar{display:block;height:6px;border-radius:999px;background:linear-gradient(var(--copper),var(--copper)) 0 0/calc(var(--p,0)*100%) 100% no-repeat,color-mix(in srgb,var(--ink) 14%,transparent)}
+.tile-bar{display:block;height:6px;border-radius:999px;background:linear-gradient(var(--accent),var(--accent)) 0 0/calc(var(--p,0)*100%) 100% no-repeat,color-mix(in srgb,var(--ink) 14%,transparent)}
 .tile-prog{grid-row:4;grid-column:1/-1;align-self:end;display:flex;align-items:center;gap:.6rem;margin-top:.45rem;font:700 var(--fs-small)/1.4 var(--sans);color:var(--ink-2);white-space:nowrap}
 .tile-prog .tile-bar{flex:1 1 auto;min-width:2rem}
 .tile-prog.is-done{color:var(--accent-deep)}
