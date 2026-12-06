@@ -14,3 +14,11 @@ kosketuskohteena, ei uusia tekstejä, ikonitiedostot ennallaan. Toteutus (templa
 opettajan valinnan jälkeen.
 
 Tiedostot: `fi-1280-32px-nykytila.png`, `fi-1280-40px.png`, `fi-1280-48px.png`, samoin `fi-360-…`.
+
+## Valinta ja toteutus (opettaja 2026-12-06, koordinaattorin kautta)
+Valittu B (48 px, koodi 1,125 rem, väli .85 rem). Lisäksi: ison laatan painike (Aloita / Jatka) vihreäksi
+(`--accent`, hover `--accent-deep`; valkoinen teksti) ruosteen sijaan. Muuttui: `templates/site.css` (`.tile`
+column-gap, `.tile .mod-icon`, `.tile .mod-name .mod-code`, `.tile-start .button`), `scripts/test_home.py` (ikonin
+leveys 48). Ennallaan: edistymispalkit (`.tile-bar`, ison laatan vaihepalkki, kuparinen täyttö; eivät ole painikkeita),
+Tyhjennä-painike. Kuvat `ennen-…` ja `jalkeen-…`: ei aloitettu, kesken (FY1 luku 1 valmis, luku 2 kesken), kaikki
+valmiit; fi 1280 ja 360 px.
