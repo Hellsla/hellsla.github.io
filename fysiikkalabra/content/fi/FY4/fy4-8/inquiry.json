@@ -232,6 +232,16 @@
      "label": "$\\Delta E_\\text{mek}$ (J)"
     }
    ],
+   "predict": {
+    "key": "h2",
+    "at": {
+     "F": 200
+    },
+    "unit": "m",
+    "tolerance": 0.05,
+    "abs": 0.1,
+    "prompt": "Arvioi ennen ajoa: kuinka korkealle vaunu nousee vastarinteellä, kun $F_\\text{vast} = 200\\,\\text{N}$?"
+   },
    "min": 2,
    "question": {
     "type": "choice",
@@ -341,7 +351,8 @@
    "predictions": [
     "pred-1",
     "pred-2",
-    "pred-3"
+    "pred-3",
+    "exp-2"
    ]
   },
   {

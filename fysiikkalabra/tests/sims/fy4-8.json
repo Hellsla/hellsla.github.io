@@ -110,9 +110,16 @@
   {
     "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],200); I(L[0],'400'); I(L[1],'suora'); I(L[2],'3'); document.querySelector('#sim-root button').click();",
     "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.h2 : null), 4500))",
-    "expected": 8.370,
+    "expected": 8.37,
     "tol": 0.01,
     "note": "straight track, 200 N: h2 = (m g h1 − F(h1/sin 45° + 6 m)) / (m g + F/sin 45°) = 8,37 m"
+  },
+  {
+    "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],200); I(L[0],'800'); I(L[1],'kaari'); I(L[2],'3'); document.querySelector('#sim-root button').click();",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.h2 : null), 4500))",
+    "expected": 8.793,
+    "tol": 0.01,
+    "note": "resistance 200 N, 800 kg, curved track from 10 m: with resistance the mass matters, the car rises to 8,79 m (400 kg: 7,66 m)"
   },
   {
     "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const L=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[1],100);",

@@ -407,7 +407,8 @@ def generic(lid):
             if missing: continue
             loc.locator(".exp-start").click(); pg.wait_for_timeout(200); pg.evaluate(FASTEST)
             st = pg.evaluate("window.simAdapter.get()")
-            bad = [k for k, v in ex["initial"].items() if k not in st or abs(float(st[k]) - float(v)) > 1e-6 * max(1, abs(float(v)))] if all(isinstance(v, (int, float)) for v in ex["initial"].values()) else [k for k, v in ex["initial"].items() if k in st and str(st[k]) != str(v)]
+            want = {**ex["initial"], **((ex.get("predict") or {}).get("at") or {})}   # a prediction's setting is part of the state the button sets
+            bad = [k for k, v in want.items() if k not in st or abs(float(st[k]) - float(v)) > 1e-6 * max(1, abs(float(v)))] if all(isinstance(v, (int, float)) for v in want.values()) else [k for k, v in want.items() if k in st and str(st[k]) != str(v)]
             check(f"{ex['id']}: initial state set", not bad, f"{bad} state={ {k: st.get(k) for k in ex['initial']} }")
             locked = pg.evaluate(f"(ks) => ks.map((k) => ({CONTROL})(k).disabled)", ex["locked"])
             check(f"{ex['id']}: controlled parameters locked", all(locked), str(locked))
@@ -423,7 +424,14 @@ def generic(lid):
                     if pg.evaluate(RUN) is None: pg.wait_for_timeout(2000)
                 return False
             check(f"{ex['id']}: simState gives {', '.join(keys)}", settle())
+            pr = ex.get("predict")
+            if pr:                                        # the numeric prediction (work queue 53.1): recording waits until it is locked
+                if pr.get("hide"): check(f"{ex['id']}: predict.hide needs a sim whose adapter can hide a reading", pg.evaluate("window.simAdapter.capabilities.hide === true"), "the sim's defineSimAdapter() has no hide(keys, on, label)")
+                check(f"{ex['id']}: recording waits for the locked prediction", loc.locator(".exp-record").is_disabled() and loc.locator(".exp-predict-result").is_hidden())
+                loc.locator(".exp-predict input").fill("1"); loc.locator(".exp-predict button").click(); pg.wait_for_timeout(100)
+                check(f"{ex['id']}: the prediction locks and opens recording", loc.locator(".exp-predict input").get_attribute("readonly") is not None and not loc.locator(".exp-record").is_disabled())
             loc.locator(".exp-record").click(); pg.wait_for_timeout(100)
+            if pr: check(f"{ex['id']}: the first measurement is compared with the prediction", loc.locator(".exp-predict-result").is_visible() and loc.locator(".exp-predict-result .katex").count() == 3, loc.locator(".exp-predict-result").inner_text())
             loc.locator(".exp-table tbody tr").first.evaluate("(tr) => { tr.__flFirst = true; }")   # the row node must survive the next measurement
             # move the varied control to another value: a range to its max (or min when already there), a select to the next option
             pg.evaluate(f"""(k) => {{ const e = ({CONTROL})(k);
@@ -743,6 +751,112 @@ with sync_playwright() as pw:
     check("experiment works at 360 px, the simulation brought beside its buttons", pg.locator("#exp-2 .exp-table tbody tr").count() == 1 and pg.locator("#exp-2 #sim").count() == 1 and pg.locator(".sim-moved").is_visible())
     pg.close()
     b.close()
+
+# ---------------------------------------------------------------- part 3: an experiment's numeric prediction (work queue 53.1)
+# validation
+_pr = {"key": "W", "at": {"s": 20}, "unit": "J", "tolerance": 0.05, "abs": 0.1, "hide": True, "prompt": "Laske ensin: kuinka suuri on työ $W$, kun $s = 20\\,\\text{m}$?"}
+check("predict: a complete field validates", errs_of(lambda d: act(d, "exp-1").__setitem__("predict", dict(_pr))) == [], str(errs_of(lambda d: act(d, "exp-1").__setitem__("predict", dict(_pr)))))
+for _name, _bad, _want in (("key must be a measured key", {"key": "P"}, "predict.key"), ("prompt is required", {"prompt": " "}, "predict.prompt"),
+                           ("tolerance is positive", {"tolerance": 0}, "predict.tolerance"), ("abs is not negative", {"abs": -1}, "predict.abs"),
+                           ("hide is a boolean", {"hide": "yes"}, "predict.hide"), ("at names the varied parameter only", {"at": {"F": 10}}, "predict.at"),
+                           ("unknown fields are named", {"answer": 1200}, "unknown field answer")):
+    e = errs_of(lambda d: act(d, "exp-1").__setitem__("predict", {**_pr, **_bad})); check(f"predict: {_name}", any(_want in x and x.startswith("fy3-2 inquiry.json") for x in e), str(e))
+_h = inquiry.experiment_html({**act(good, "exp-1"), "predict": dict(_pr)}, md_id, "fy3-2")
+check("predict: the field renders before the buttons with its label, unit and commit, the comparison after the table",
+      _h.index('<form class="exp-predict"') < _h.index('class="exp-controls"') < _h.index("</table>") < _h.index('class="exp-predict-result"')
+      and 'data-key="W"' in _h and 'data-hide="1"' in _h and "Ennusteesi</label>" in _h and ">Lukitse ennuste</button>" in _h and '<span class="unit">J</span>' in _h)
+check("predict: the Alkutila line shows the setting the prediction is made for", "= $20\\,\\text{m}$" in _h.split('class="exp-setup"')[1].split("</dl>")[0] and "= $10\\,\\text{m}$" not in _h.split('class="exp-setup"')[1].split("</dl>")[0])
+check("predict: an experiment without the field renders as before", "exp-predict" not in inquiry.experiment_html(act(good, "exp-1"), md_id, "fy3-2"))
+
+# the page: a copy of fy3-2 whose exp-1 asks for W at s = 20 m (hidden until locked) and whose exp-2 asks for P near zero
+with tempfile.TemporaryDirectory() as tmp:
+    troot = pathlib.Path(tmp)
+    for n in ("templates", "lang", "curriculum.json", "competencies.json", "glossary.json"):
+        src = ROOT / n
+        if src.is_dir(): shutil.copytree(src, troot / n)
+        elif src.exists(): shutil.copy(src, troot / n)
+    shutil.copytree(folder, troot / "content/fi/FY3/fy3-2", ignore=shutil.ignore_patterns("review", "packet-*"))
+    shutil.copytree(ROOT / "lessons/FY3/fy3-2", troot / "lessons/FY3/fy3-2", ignore=shutil.ignore_patterns("__pycache__"))
+    shutil.copytree(ROOT / "assets/pics/fy3", troot / "assets/pics/fy3")
+    d = copy.deepcopy(good)
+    act(d, "exp-1")["predict"] = dict(_pr)
+    act(d, "exp-2")["predict"] = {"key": "P", "unit": "W", "tolerance": 0.05, "abs": 0.2, "prompt": "Arvioi teho $P$."}
+    (troot / "content/fi/FY3/fy3-2/inquiry.json").write_text(json.dumps(d, ensure_ascii=False))
+    r = subprocess.run([PY, ROOT / "scripts/build.py", "fy3-2"], capture_output=True, text=True, cwd=ROOT, env={**os.environ, "FYSIIKKALABRA_ROOT": tmp})
+    check("predict: the page builds", r.returncode == 0, (r.stdout + r.stderr)[-300:])
+    purl = (troot / "preview/fy3-2.html").as_uri()
+    # the sim of fy3-2 has no hide of its own: give its adapter one that records the calls, as a sim's would redraw
+    HIDE = """Object.defineProperty(window, 'defineSimAdapter', { configurable: true, set(f) { Object.defineProperty(window, 'defineSimAdapter', { configurable: true, writable: true,
+        value: (spec) => f(window.__withHide ? { ...spec, hide: (keys, on, label) => { (window.__hideCalls = window.__hideCalls || []).push([keys, on, label]); } } : spec) }); } });"""
+    with sync_playwright() as pw:
+        b = launch(pw)
+        pg = b.new_page(viewport={"width": 1280, "height": 900})
+        errors = []; pg.on("pageerror", lambda e: errors.append(str(e)))   # the temporary root has no pictures: only script errors count
+        pg.add_init_script("window.__withHide = true;" + HIDE)
+        pg.goto(purl); pg.evaluate("try { localStorage.clear() } catch (e) {}"); pg.goto(purl)
+        pg.wait_for_function("window.simState && window.simAdapter", timeout=4000); pg.wait_for_timeout(300)
+        pg.evaluate("document.querySelectorAll('details').forEach((d) => { if (d.querySelector('.experiment')) d.open = true; })")
+        ex1 = pg.locator("#exp-1"); inp = ex1.locator(".exp-predict input"); res = ex1.locator(".exp-predict-result"); rec = ex1.locator(".exp-record")
+        check("predict: the adapter has the hide capability and the reading is hidden at once, with the page's words",
+              pg.evaluate("window.simAdapter.capabilities.hide === true && JSON.stringify(window.__hideCalls) === JSON.stringify([[['W'], true, 'piilossa, kunnes lukitset ennusteen']]) && window.simAdapter.hidden.W === 'piilossa, kunnes lukitset ennusteen'"), str(pg.evaluate("window.__hideCalls")))
+        check("predict: hiding leaves simState alone", pg.evaluate("typeof window.simState.W === 'number'"))
+        ex1.locator(".exp-start").click(); pg.wait_for_timeout(150)
+        check("predict: Aseta alkutila sets the predicted setting and asks for the prediction; recording waits", pg.evaluate("window.simState.s") == 20 and rec.is_disabled() and "lukitse ensin ennusteesi" in ex1.locator(".exp-status").inner_text(), ex1.locator(".exp-status").inner_text())
+        for bad in ("", "abc", "2/3"):
+            inp.fill(bad); ex1.locator(".exp-predict button").click()
+            check(f"predict: {bad!r} is not a prediction", "Kirjoita luku" in ex1.locator(".exp-predict output").inner_text() and inp.get_attribute("aria-invalid") == "true" and rec.is_disabled() and inp.get_attribute("readonly") is None)
+        inp.fill("1150,5"); inp.press("Enter"); pg.wait_for_timeout(100)
+        check("predict: a decimal comma is read, the field locks from the keyboard, recording opens", inp.get_attribute("readonly") is not None and ex1.locator(".exp-predict button").is_hidden() and not rec.is_disabled() and inp.input_value() == "1150,5" and inp.get_attribute("aria-invalid") is None)
+        check("predict: locking shows the reading again", pg.evaluate("JSON.stringify(window.__hideCalls[window.__hideCalls.length - 1]) === JSON.stringify([['W'], false, 'piilossa, kunnes lukitset ennusteen']) && !('W' in window.simAdapter.hidden)"), str(pg.evaluate("window.__hideCalls")))
+        check("predict: no comparison before a measurement", res.is_hidden())
+        setS = "(v) => { const r = document.querySelectorAll('#sim-root input[type=range]')[1]; r.value = v; r.dispatchEvent(new Event('input', {bubbles: true})); }"
+        pg.evaluate(setS, 10); pg.wait_for_timeout(120); rec.click(); pg.wait_for_timeout(80)
+        check("predict: a measurement at another setting is not compared", ex1.locator(".exp-table tbody tr").count() == 1 and res.is_hidden())
+        pg.evaluate(setS, 20); pg.wait_for_timeout(120); rec.click(); pg.wait_for_timeout(120)
+        txt = " ".join(pg.evaluate("window.simText('#exp-1 .exp-predict-result')").split())
+        check("predict: the measurement at the predicted setting is compared: prediction as written, reading, difference, inside 5 %",
+              txt == "Ennustit $1150{,}5\\,\\text{J}$. Simulaatio antaa $1200\\,\\text{J}$. Ero $49{,}5\\,\\text{J}$. Ennusteesi on lähellä mallin arvoa." and res.get_attribute("data-state") == "close", txt)
+        check("predict: the comparison is typeset", res.locator(".katex").count() == 3)
+        check("predict: no page errors", not errors, str(errors[:2]))
+        pg.reload(); pg.wait_for_function("window.simAdapter", timeout=4000); pg.wait_for_timeout(400)
+        pg.evaluate("document.querySelectorAll('details').forEach((d) => { if (d.querySelector('.experiment')) d.open = true; })")
+        check("predict: a reload keeps the locked prediction, the table and the comparison, and hides nothing",
+              inp.input_value() == "1150,5" and inp.get_attribute("readonly") is not None and ex1.locator(".exp-table tbody tr").count() == 2 and res.is_visible()
+              and pg.evaluate("JSON.stringify(window.__hideCalls) === JSON.stringify([[['W'], false, 'piilossa, kunnes lukitset ennusteen']])"), str(pg.evaluate("window.__hideCalls")))
+        ex1.locator(".exp-reset").click(); pg.wait_for_timeout(150)
+        check("predict: Nollaa clears the table and the comparison, never the prediction", ex1.locator(".exp-table tbody tr").count() == 0 and res.is_hidden() and inp.input_value() == "1150,5" and rec.is_disabled())
+        # outside the margin: 5 % of 1200 J is 60 J
+        pg.evaluate("try { localStorage.clear() } catch (e) {}"); pg.reload(); pg.wait_for_function("window.simAdapter", timeout=4000); pg.wait_for_timeout(400)
+        pg.evaluate("document.querySelectorAll('details').forEach((d) => { if (d.querySelector('.experiment')) d.open = true; })")
+        inp.fill("1139.9"); ex1.locator(".exp-predict button").click()
+        check("predict: the prediction may be locked before Aseta alkutila; recording still waits for the initial state", inp.get_attribute("readonly") is not None and rec.is_disabled())
+        ex1.locator(".exp-start").click(); pg.wait_for_timeout(150); rec.click(); pg.wait_for_timeout(120)
+        txt = " ".join(pg.evaluate("window.simText('#exp-1 .exp-predict-result')").split())
+        check("predict: just outside 5 % the prediction and the model value differ (decimal point read, shown with a comma)",
+              txt == "Ennustit $1139{,}9\\,\\text{J}$. Simulaatio antaa $1200\\,\\text{J}$. Ero $60{,}1\\,\\text{J}$. Ennuste ja mallin arvo eroavat. Etsi syy ennen seuraavaa mittausta." and res.get_attribute("data-state") == "far", txt)
+        # a value near zero: the absolute margin decides (exp-2: P at t = 5 s, F = 0 gives 0 W; abs 0,2 W)
+        ex2 = pg.locator("#exp-2"); in2 = ex2.locator(".exp-predict input"); res2 = ex2.locator(".exp-predict-result")
+        check("predict: without hide the adapter is not asked to hide", pg.evaluate("(window.__hideCalls || []).every((c) => c[0][0] === 'W')"))
+        in2.fill("0,15"); ex2.locator(".exp-predict button").click(); ex2.locator(".exp-start").click(); pg.wait_for_timeout(150)
+        pg.evaluate("(() => { const r = document.querySelectorAll('#sim-root input[type=range]')[0]; r.disabled = false; r.value = r.min; r.dispatchEvent(new Event('input', {bubbles: true})); })()"); pg.wait_for_timeout(150)
+        P0 = pg.evaluate("window.simAdapter.get().P")
+        ex2.locator(".exp-record").click(); pg.wait_for_timeout(120)
+        near = abs(0.15 - P0) <= max(0.05 * abs(P0), 0.2)
+        check("predict: near zero the absolute margin decides, and the first measurement is compared when no setting is named", res2.is_visible() and res2.get_attribute("data-state") == ("close" if near else "far") and (P0 != 0 or near), f"P = {P0}, {res2.inner_text()}")
+        pg.close()
+        # a sim without the capability: nothing breaks, the field works
+        pg = b.new_page(viewport={"width": 360, "height": 740}); errors = []; pg.on("pageerror", lambda e: errors.append(str(e)))
+        pg.goto(purl); pg.evaluate("try { localStorage.clear() } catch (e) {}"); pg.goto(purl); pg.wait_for_function("window.simAdapter", timeout=4000); pg.wait_for_timeout(400)
+        pg.evaluate("document.querySelectorAll('details').forEach((d) => { if (d.querySelector('.experiment')) d.open = true; })")
+        check("predict: a sim without hide reports no capability and hide() returns false", pg.evaluate("window.simAdapter.capabilities.hide === false && window.simAdapter.hide(['W'], true, 'x') === false"))
+        ex1 = pg.locator("#exp-1"); ex1.locator(".exp-start").click(); pg.wait_for_timeout(300)
+        ex1.locator(".exp-predict input").fill("1200"); ex1.locator(".exp-predict button").click(); ex1.locator(".exp-record").click(); pg.wait_for_timeout(150)
+        over = pg.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
+        box = pg.evaluate("[...document.querySelectorAll('#exp-1 .exp-predict, #exp-1 .exp-predict-row > *, #exp-1 .exp-predict-result')].filter((e) => e.offsetParent && (e.getBoundingClientRect().right > 361 || e.getBoundingClientRect().left < 0)).length")
+        tap = pg.evaluate("[...document.querySelectorAll('#exp-2 .exp-predict input, #exp-2 .exp-predict button')].map((e) => e.getBoundingClientRect().height)")
+        check("predict: 360 px: no overflow, the field and the comparison fit, controls are 40 px tall", over <= 0 and box == 0 and all(h >= 40 for h in tap) and ex1.locator(".exp-predict-result").is_visible(), f"{over} {box} {tap}")
+        check("predict: 360 px: no page errors", not errors, str(errors[:2]))
+        pg.close(); b.close()
 
 print(f"\n{passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)
