@@ -64,6 +64,11 @@
           "text": "Lähellä suoraa mutta ei täsmälleen sillä. Mittaus ei ole koskaan täydellinen.",
           "figure": "fy1-5/opt-scatter",
           "feedback": "Mallin arvot kumoavat tämän. Malli laskee paikat täsmälleen, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat täsmälleen suoralla. Hajontaa on vasta oikeassa mittausaineistossa. Siitä on esimerkki Tutki-osassa."
+        },
+        {
+          "text": "Käyrällä, joka lähtee origosta ja nousee sitä jyrkemmin, mitä pidemmälle aika kuluu. Kärry kiihtyy.",
+          "figure": "fy1-5/opt-curve",
+          "feedback": "Mallin arvot kumoavat tämän. Kärry liikkuu tasaisesti, joten se kulkee yhtä pitkän matkan joka sekunnissa. Aika kaksinkertaistuu ja paikka kaksinkertaistuu, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat suoralla eivätkä käyrällä. Käyrä kuvaisi kiihtyvää liikettä."
         }
       ],
       "justify": true,

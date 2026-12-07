@@ -212,6 +212,11 @@ def opt_first():
                         "kautta; muut pisteet jäävät suoran alapuolelle.", CART, [[(0, 0), (5.83, 3.5)]])
 
 
+def opt_second():
+    return _line_option("fy14-opt-second", "Vaihtoehto: kuusi mittauspistettä (t = 1…6 s) ja suora, joka kulkee origon ja toisen mittauspisteen kautta; "
+                        "muut pisteet jäävät suoran yläpuolelle.", CART, [[(0, 0), (7, 2.8)]])
+
+
 # fy1-4-L1-06: six scattered points (the first three on one line), four ways to draw a line
 FITPTS = [(1, 0.6), (2, 1.0), (3, 1.4), (4, 2.2), (5, 2.5), (6, 3.4)]
 
@@ -244,7 +249,7 @@ def pick_polyline():
 
 
 FIGURES = {"hero": hero, "candle": candle, "spring-masses": spring_masses, "scatter": scatter, "slope": slope, "kettle": kettle, "scatter-points": scatter_points,
-           "opt-poly": opt_poly, "opt-fit": opt_fit, "opt-first": opt_first,
+           "opt-poly": opt_poly, "opt-fit": opt_fit, "opt-first": opt_first, "opt-second": opt_second,
            "pick-centre": pick_centre, "pick-most": pick_most, "pick-ends": pick_ends, "pick-polyline": pick_polyline}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
@@ -257,6 +262,7 @@ REUSE = {
     "opt-poly": "safe: one option of Ennuste 1 (a broken line through every point), no verdict",
     "opt-fit": "safe: one option of Ennuste 1 (a line through the origin among the points), no verdict",
     "opt-first": "safe: one option of Ennuste 1 (the line through the origin and the first point), no verdict",
+    "opt-second": "safe: one option of Ennuste 1 (the line through the origin and the second point), no verdict",
     "pick-centre": "safe: one option of task fy1-4-L1-06 (a line through the middle of the points), no verdict",
     "pick-most": "safe: one option of task fy1-4-L1-06 (a line through three points), no verdict",
     "pick-ends": "safe: one option of task fy1-4-L1-06 (a line through the first and last point), no verdict",

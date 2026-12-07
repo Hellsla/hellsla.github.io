@@ -64,6 +64,11 @@
           "text": "Close to a line but not exactly on it, because a measurement is never perfect.",
           "figure": "fy1-5/opt-scatter",
           "feedback": "The model values refute this: the model calculates the positions exactly, for example $4.0\\,\\text{m}$ and $8.0\\,\\text{m}$, so the points lie exactly on the line. Scatter appears only in real measured data, an example of which is in the Investigate part."
+        },
+        {
+          "text": "On a curve that starts from the origin and gets steeper as time goes on, because the cart is speeding up.",
+          "figure": "fy1-5/opt-curve",
+          "feedback": "The model values refute this: the cart moves steadily, so it covers the same distance every second. The time doubles and the position doubles, for example $4.0\\,\\text{m}$ and $8.0\\,\\text{m}$, so the points lie on a line, not on a curve. A curve would describe accelerating motion."
         }
       ],
       "justify": true,

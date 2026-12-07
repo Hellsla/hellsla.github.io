@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2208bd6a015df8b7
+CONTENT-HASH: 832da0c99239477e
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennuste 1, 1280 px: the three figure options sit in a two-column grid, so the third option stands alone with an empty cell beside it; a single column or a three-column row would be tidier (shared component).
-- [Minor] Ennuste 1, 390 px: option figures are 274 px wide, so tick numbers come to about 8-9 px. They are still readable and the drawings are teacher-approved.
-- [Minor] inquiry.json Ennuste 1 — the first "0" in "hetkillä 0, 2,0 s…" has no unit; write $0\,\text{s}$ (carried, optional).
+- [Minor] Ennuste 1, 1280 px: four figure options in a two-column grid; options 3 and 4 have unequal text heights so the figures start at different heights across the row (shared component).
+- [Minor] Option figures are 274 px wide at 390 px, so tick numbers are about 8-9 px; axes remain readable (carried).
 
 ## Checked
-- Delta: the "layout": "figures" option and the three new option figures (opt-offset, opt-origin, opt-scatter).
-- Opened fy1-5-stage-ennusta-390-1 (390 px): each figure sits under its option text in the clickable row. The selected state, textarea and Vastaa button are intact. No clipping or overflow; the Lisää ennusteita box follows correctly.
-- Opened fy1-5-open-ennusta-1280-1: the grid layout and the surrounding page survived; Ennuste 2 below is unchanged.
-- The drawings are not judged (teacher-approved). Each matches its option text: scatter near the line, line meeting s at 4 m, and the line through the origin. All have s (m) and t (s) axes, and the points are distinct from the lines.
-- Option text and feedback wording is Finnish with units in LaTeX; no plain quantities.
+- Delta: the new option opt-curve and its place in Ennuste 1.
+- Opened fy1-5-stage-ennusta-390-1 and -2 (390 px): the new option's figure sits under its text inside the clickable row, nothing clipped, no horizontal overflow, Perustelu/Vastaa (Justification/Answer) intact, Ennuste 2 unchanged.
+- Opened fy1-5-open-ennusta-1280-1 (1280 px): the grid layout and surrounding page survived.
+- The figure drawing is teacher-approved and not judged; it matches its option text; axes carry quantity and unit, points distinct from the line/curve.
+- Option text and feedback: units and numbers in LaTeX, decimal comma/point right for the language.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

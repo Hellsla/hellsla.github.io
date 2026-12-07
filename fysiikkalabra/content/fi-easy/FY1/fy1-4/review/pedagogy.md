@@ -1,24 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 618d3e13ea6ac2b3
+CONTENT-HASH: aa560a893cb8af54
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json ennuste-1 — the correct option's wording ("lähellä kaikkia pisteitä ja molemmin puolin on pisteitä") repeats the lesson's own fit criteria, so it can be picked by phrase-matching; give the three options parallel wording (all lines "through the origin" with different slopes/pivots, or describe the line only by its slope) — fix: neutral wording.
-- inquiry.json koe-1/koe-2 — "Näytä laskettu paras suora" is open from the start, so a student can read the answer off the dashed line before testing; ask in the intro to keep it off until the d values are recorded (koe-3 already says when to switch it on).
-- inquiry.json koe-1 — the sim only draws straight lines, so option 1 (broken line) of ennuste-1 is refuted by the data argument, not by the experiment; one sentence in the johtopäätös model answer naming this would make the evidence honest.
-- inquiry.json koe-3 question — "pienin saavutettu poikkeama 5,8 °C" is with b locked at 80 °C; say that this holds for the best line (checkbox) so the "pattern" conclusion does not depend on the locked b.
-- Workload: 2 predictions, 3 experiments, reflection, example, error item, graph reading, 4 checks and 20 exercises is at the upper end of one lesson; koe-3 could move to "Lisää tutkittavaa".
+- inquiry.json ennuste-1 — the correct option is the only one described by a property; wrong ones name a construction, and the prompt says the motion was uniform from the origin. Fix: describe wrong lines by the motion they imply.
+- inquiry.json koe-1/koe-2 — the 'Näytä laskettu paras suora' checkbox can reveal the answer before the student's own readings; add a line to the intro: keep it off until three rows.
 
 ## Checked
-- Learning path: prerequisite (random error) retrieved first; opening question (which line, what slope means) answered in conclusion and reflection; goals fully covered (graph, fit, slope, intercept, when linear fails).
-- Predictions 1 and 2 are committable before the evidence; numbers (rms 0,12 m / 0,44 m; slopes 0,2…0,8) verified against the data.
-- Misconception feedback names evidence and repairs (polyline, through-first-point, b = 0, ratio-only slope).
-- Worked example: seven stages, one step each; kettle data and 1 °C remark check out; table beside figure.
-- Etsi virhe and interpret/siirto tasks: mistake feedback real (b ignored, Δt/Δs); solutions complete and staged.
-- Graph task description gives data for non-sighted readers without stating the slope; grid/axes legible in capture.
-- Exit ticket tests intercept meaning and proportionality, not the opening answer.
-- Phone captures at 390 px (ennusta, sim) legible; 1280 px lab shows sim beside experiments, sim text behind boxes.
-- Finnish reads clearly; units in LaTeX.
-- Hash matched at start and end.
+- Path: hook (two pupils, two lines) -> random-error retrieval -> two predictions -> sim -> three experiments -> theory -> reflect -> worked example -> error-spotting -> graph reading -> transfer -> checks -> exit ticket; matches the slot's goals (graph, linear model, slope, fitting) and no more.
+- Both predictions can be refuted by their experiments: d is minimal at k about 0,5 m/s and b about 61 g; wrong options each get a number-based refutation and the right one names the evidence.
+- Variable control: koe-1 varies k only (b locked), koe-2 b only (k locked), koe-3 k only with the curved data set; reveal after 3 rows.
+- koe-3 makes misfit visible as a pattern in residuals, the key idea beyond 'small d'; its question's distractors are real misconceptions (small d means good fit, no line passes all points).
+- Sim at 390 px: graph, residual segments, sliders and d readout clear; usage, assumptions, calculation behind closed boxes.
+- Worked example (kettle) has seven stages, one step each, figure beside data; reads from the fitted line, not data points.
+- Transfer and checks: common-mistake values (s/t through origin, swapped k and b) have repairing feedback; explain criteria observable and match the prompt.
+- Exit ticket tests the core idea (equation from two points, meaning of b and proportionality).
+- Phone and wide layout: relied on passing layout checks and the 390 px captures I opened; no prose over about 120 words.
+- fi-easy: short sentences, difficult words (interpolointi, ekstrapolointi, kaareutua, systemaattisesti) explained at first use; 4 key_concepts with explanations; same activities and correct options as the Finnish version.

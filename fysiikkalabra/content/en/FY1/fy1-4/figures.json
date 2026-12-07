@@ -15,5 +15,6 @@
  "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja suora, joka kulkee pisteiden joukon keskeltä; pisteitä on suoran molemmin puolin.": "Option: six scattered measurement points and a straight line through the middle of the group of points; there are points on both sides of the line.",
  "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja suora, joka kulkee kolmen ensimmäisen pisteen kautta; kolme muuta pistettä jää suoran yläpuolelle.": "Option: six scattered measurement points and a straight line through the first three points; the other three points lie above the line.",
  "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja suora, joka kulkee ensimmäisen ja viimeisen pisteen kautta.": "Option: six scattered measurement points and a straight line through the first and the last point.",
- "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja murtoviiva, joka yhdistää peräkkäiset pisteet.": "Option: six scattered measurement points and a broken line that joins consecutive points."
+ "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja murtoviiva, joka yhdistää peräkkäiset pisteet.": "Option: six scattered measurement points and a broken line that joins consecutive points.",
+ "Vaihtoehto: kuusi mittauspistettä (t = 1…6 s) ja suora, joka kulkee origon ja toisen mittauspisteen kautta; muut pisteet jäävät suoran yläpuolelle.": "Option: six measurement points (t = 1…6 s) and a line through the origin and the second measurement point; the other points lie above the line."
 }
