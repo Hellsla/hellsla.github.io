@@ -1326,3 +1326,11 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 312–314, docs/hyvaksynna
 | 315 | — (työjono 65.4) | Nidontatiedostojen (nidonta-PDF:t) poisto | Koordinaattori kertoi, että painikkeen poiston (B 313, vaihtoehto A) jälkeen nidonta-PDF:t ja vihkot-sivun `print_1`-teksti ("Tulosta nidontatiedosto…") jäävät käyttämättömiksi, ja ehdotti niiden poistoa samassa PR:ssä. Opettajan vastaus sanatarkasti: "voi poistaa nuo nidontatiedostot". Tulkinta: vaihtoehto B (B 313:n kysymys 11), eli painikkeen lisäksi nidonta-PDF:t, niiden rakennusvaihe (imposition) ja niihin viittaava `print_1`-teksti poistetaan; A5-lukuvihkojen PDF:t (booklets/) ja `print_book.py`:n muu rakennus jäävät. Korvaa B 313:n rajauksen "PDF:t ja build jäävät". |
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 315, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 19.5x (Suomen aikaa), koordinaattorin chat (FY9:n kurssisivun selvitys)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 318 | — (työjono 68.0) | FY9:n kurssisivun (`FY9.html`) selkeyden selvitys | Koordinaattori kysyi: "FY9:n kurssisivun selvitys (kohta 68.0): aloitanko sen nyt?" Kyllä: Sonnet-työntekijä tekee pelkän selvityksen (md ja kuvat, luonnos-PR: sekavuuden syyt, 1–2 mockupia, kysymykset opettajalle; sivuun ei muutoksia); ei vielä: odotetaan #1159:ää ja kohtia 67.2–67.3. Opettajan vastaus sanatarkasti: "kyllä". Tulkinta: aloitetaan nyt, vain selvitys; toteutuskohdat kirjataan opettajan vastausten jälkeen. |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 318, docs/hyvaksynnat.md`.
