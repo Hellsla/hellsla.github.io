@@ -1,24 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: e1f2d294da4b0c0e
+CONTENT-HASH: 4954bb5e643877f8
+
+Scope: delta visual-editorial review of the added Sovella tasks s10–s16 (Finnish version) only. unit.md and s1–s9 are unchanged against origin/main (git diff confirmed) and were not re-judged. No SCOPE line: the earlier passed version is not in git history. Built the unit (preview/), opened each task with hints and solutions open (?ratkaisut=1) at 360 and 1280 px.
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] figure `ympyra` (Magneettikenttä ja voimat), selita-390-3 and 1280-3 — the radius label $r$ sits right beside a green cross at the end of the dashed radius, so the two nearly touch — move the label a little outwards or leave out the nearest cross.
-- [Minor] figure `rajakulma`, selita-390-7 — at 390 px the labels ($\alpha_1 > \alpha_\text{r}$, $n_1$, $n_2$) are small, at the lower limit of legibility — larger label type or a taller viewBox would help.
-- [Minor] figure `s3-lin` (long task 5.3-3, opened separately) — the fitted line's extrapolation to the $b$ intercept is hard to tell apart from the measured part — draw the part beyond the data dashed, as NOTES §3 says.
-- [Minor] Sovella solutions — the substitution chain gives "$0{,}391\,\text{V}$" and "$0{,}01869\,\text{W}$" with more figures than the answer line has (two) — end the chain with the rounded value or mark it as an intermediate value.
-- [Minor] 1280 px, Sovella and Teoria stages — the right half of the screen is empty beside the single reading column (the house rule allows this) — nothing to do; noted only.
+- [Minor] s11 b and s13 a, Sijoitus blocks at 360 px: the long sum chains (s13 a: "… + 1,50 · 1,37 + 2,00 · 2,84 …", s11 b: the square-root line) are wider than the card and scroll sideways inside their white box, so the right end is cut off until the student scrolls. Nothing is lost and the page has no horizontal overflow; same mechanism as s1–s9. A visible scroll cue or one more line break at a "+" would help.
+- [Minor] Task cards s10–s16 are long when everything is open (about 14 000 px at 360 px); fine because they are collapsed rows by default.
 
 ## Checked
-- Opened: intro-390, intro-1280 (hero illustration, goals, prior knowledge: clear, subject centred, no clipping).
-- Opened: selita-390-1…7 (`kartta` identification diagram, `siirto` bar figure, formula tables, `ympyra`, `rajakulma`, derivations in `johda` boxes) and selita-1280-3.
-- Opened: sovella-390-2 and -3, sovella-1280-1…8 (task figures, generator-voltage graph, hints, opened solutions), exercises-390, tutki-1280-2.
-- Opened: contact-2, -3 and -4 for triage (teacher page, exit ticket, Tarkista stage, self-assessment rows).
-- Rendered the `s3-B` and `s3-lin` graphs myself from `preview/` because they sit inside collapsed long tasks (screenshots at 300 px width). Axes, units, ticks and markers are all right.
-- Checked the physical geometry of `ympyra` and of the "kaartuva rata" task figure (force direction, counter-clockwise motion, electron answer): consistent.
-- Not opened separately: the teacher.md pages beyond contact-4 (not a student page), and some of the repeated mid-sections of sovella-390.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- All of s10–s16 at 360 px and 1280 px, every hint and solution open: no page-level horizontal overflow (scrollWidth equals viewport), no overlap, 1280 px has no clipped formulas.
+- s11 task text with the data table (h, U_max): fits the phone width, units in the header cells, decimal comma. s13 tables fit too.
+- s11 b and s13 a solution blocks (Kaava, Muunnokset, Sijoitus, Vastaus): order principle, equation, substitution, result, interpretation is kept; scrolling boxes as described above.
+- KaTeX typography (thin-space SI units, \cdot, fractions, subscripts) consistent with s1–s9; task figures in s10, s11 and s14 render within the card.
+- Not checked: Finnish wording beyond skimming; the science of the figures and numbers (science reviewer).

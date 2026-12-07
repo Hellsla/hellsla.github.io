@@ -1,23 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 38b97e38697e232f
+CONTENT-HASH: 2765bbbc58a9c5b7
+
+Scope: delta visual-editorial review of the added Sovella tasks s10–s16 (English version) only. unit.md and s1–s9 are unchanged against origin/main (git diff confirmed) and were not re-judged. No SCOPE line: the earlier passed version is not in git history. Built the unit (preview/), opened each task with hints and solutions open (?ratkaisut=1) at 360 and 1280 px.
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] kartta figure and grating formula — the chart and the formula table use $n$ as the order of the maximum, while the text says exercises and exam answers use $k$; a student meets three notations ($n$ order, $n$ refractive index, $k$). Use $k$ in the chart or state the convention beside it.
-- [Minor] Formula table, Light — the $I = I_0\cos^2\theta$ row has an empty name cell; give it a name (Malus's law) if the MAFY tables have one.
-- [Minor] Predict figure "Which particle" at 390 px — the label $\overline{B}$ into the page touches the chamber frame at the bottom right; shift it outside or inside the frame. The task text "magnetic field of a vacuum chamber, which points into the paper" attaches "which" to the chamber: write "a vacuum chamber where the magnetic field points into the paper".
-- [Minor] rajakulma figure at 390 px — the angle labels ($\alpha_\text{r}$, $\alpha_2 = 90^\circ$) are about 7 px high and the rays crowd near the boundary; legible at 1280 px. Enlarge the labels or the figure's viewBox height.
-- [Minor] s3-B graph — "levels off" sits on the grid lines; a white backing like the one on the second graph would help.
+- [Minor] s11 b and s13 a, Sijoitus blocks at 360 px: the long sum chains (s13 a: "… + 1,50 · 1,37 + 2,00 · 2,84 …", s11 b: the square-root line) are wider than the card and scroll sideways inside their white box, so the right end is cut off until the student scrolls. Nothing is lost and the page has no horizontal overflow; same mechanism as s1–s9. A visible scroll cue or one more line break at a "+" would help.
+- [Minor] Task cards s10–s16 are long when everything is open (about 14 000 px at 360 px); fine because they are collapsed rows by default.
 
 ## Checked
-- contact-1, contact-2, contact-3, contact-4 (triage of all 73 captures; tarkista, teacher and exercises at 390 px seen there)
-- intro-1280 (hero illustration, goals, prior knowledge); top-390 in contact-1
-- selita-1280-1, -2, -3, -5, -6 and selita-390-2, -3, -4, -7: kartta, siirto, ympyra (directions checked: anticlockwise, force red, velocity blue), rajakulma, formula tables, derivations
-- sovella-1280-3, sovella-390-2 (worked task, hints, solution, "Which particle" figure); exercises-1280
-- s3-B and s3-lin graphs: not in the capture set (inside closed tasks), so I rendered them from the built page at 390 px with ?ratkaisut=1: axes, units, points distinct from fit, labelled
-- Not opened one by one: tutki, tarkista 1280 parts and teacher 1280 (seen in contact sheets only)
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 (English text read, natural) · accessibility 4
+- All of s10–s16 at 360 px and 1280 px, every hint and solution open: no page-level horizontal overflow (scrollWidth equals viewport), no overlap, 1280 px has no clipped formulas.
+- s11 task text with the data table (h, U_max): fits the phone width, units in the header cells, decimal comma. s13 tables fit too.
+- s11 b and s13 a solution blocks (Kaava, Muunnokset, Sijoitus, Vastaus): order principle, equation, substitution, result, interpretation is kept; scrolling boxes as described above.
+- KaTeX typography (thin-space SI units, \cdot, fractions, subscripts) consistent with s1–s9; task figures in s10, s11 and s14 render within the card.
+- Not checked: Finnish wording beyond skimming; the science of the figures and numbers (science reviewer).

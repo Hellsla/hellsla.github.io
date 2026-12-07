@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 931bf3afcaeb43b5
+CONTENT-HASH: 7bddc94e2f58dc55
+
+Scope: delta visual-editorial review of the added Sovella tasks s10–s16 (easy Finnish version) only. unit.md and s1–s9 are unchanged against origin/main (git diff confirmed) and were not re-judged. No SCOPE line: the earlier passed version is not in git history. Built the unit (preview/), opened each task with hints and solutions open (?ratkaisut=1) at 360 and 1280 px.
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] figure `siirto` (390 px capture) — the current value `I ≈ 174 A` / `2,0 A` is drawn in the momentum violet (`#7048e8`), a colour reserved for momentum in FY4 — draw the current in ink or muted grey.
-- [Minor] Sovella task "Magneetti neljässä putkessa", Järkevyys block (1280) — the Alumiiniputki chain `0,0120 kg·9,81 m/s²·1,00 m / 3,4 s` is set as one tiny fraction and starts with a bare numeric expression, so it is hard to read — start the row with `P =` and break the fraction (`\tfrac` inside `\tfrac` is too small).
-- [Minor] figure `rajakulma` (390 px) — the critical ray, the pale pink partial ray and the arcs crowd the interface point, and the `α_r` label sits close to a ray — move the label a little left and drop the pale ray if it adds nothing.
-- [Minor] Teacher notes (#70–#72, 390 px) — quantities in the time plan such as "noin 6 min" and "15 pistettä" look like plain text, not maths — set number plus unit in LaTeX when the notes are next edited (untouched text, so Minor).
-- [Minor] `Ydinajatus`, Finnish — "Kohdistaa tarkoittaa, että voima vaikuttaa niihin" explains a common verb while the harder "magneettivuo" is only explained afterwards — consider explaining magneettivuo at its first use instead.
+- [Minor] s11 b and s13 a, Sijoitus blocks at 360 px: the long sum chains (s13 a: "… + 1,50 · 1,37 + 2,00 · 2,84 …", s11 b: the square-root line) are wider than the card and scroll sideways inside their white box, so the right end is cut off until the student scrolls. Nothing is lost and the page has no horizontal overflow; same mechanism as s1–s9. A visible scroll cue or one more line break at a "+" would help.
+- [Minor] Task cards s10–s16 are long when everything is open (about 14 000 px at 360 px); fine because they are collapsed rows by default.
 
 ## Checked
-- Opened: intro-390, intro-1280, selita-390 parts 1–5, 7, 8 (kartta, siirto, ympyra, rajakulma, derivations, kaavat boxes), selita-1280-6, tutki-1280-1/2/3, sovella-1280-1/3/6/9, exercises-1280, contact-3, 5 and 6 (tarkista, teacher notes, layouts).
-- No separate `fig-N-390` captures exist, so I judged the figures in the stage captures. `ympyra` checked by the cross-product rule: force, velocity and field directions are consistent, and force red and velocity blue match the project convention.
-- Graphs `s3-B` and `s3-lin` are in the exercise solutions, which the captures do not show. I rendered them separately at 390 px but without KaTeX typesetting, so only the geometry (points distinct from the dashed fit, axes, no clipping) was seen. Label widths were read from the source and fit inside the viewBox.
-- Not opened: sim captures (the unit has no simulation), the hint and feedback open states of the ennusta captures.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- All of s10–s16 at 360 px and 1280 px, every hint and solution open: no page-level horizontal overflow (scrollWidth equals viewport), no overlap, 1280 px has no clipped formulas.
+- s11 task text with the data table (h, U_max): fits the phone width, units in the header cells, decimal comma. s13 tables fit too.
+- s11 b and s13 a solution blocks (Kaava, Muunnokset, Sijoitus, Vastaus): order principle, equation, substitution, result, interpretation is kept; scrolling boxes as described above.
+- KaTeX typography (thin-space SI units, \cdot, fractions, subscripts) consistent with s1–s9; task figures in s10, s11 and s14 render within the card.
+- Not checked: Finnish wording beyond skimming; the science of the figures and numbers (science reviewer).
