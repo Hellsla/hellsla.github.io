@@ -827,9 +827,12 @@ $$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** Nopeudet ovat $0{,}99$, $1{,}40$, $1{,}72$, $1{,}98$, $2{,}43$ ja $2{,}80$ (yksikkönä $\text{m/s}$). Summat: $$
 \begin{aligned}
-\sum v_i U_i &= 0{,}99 \cdot 0{,}42 + 1{,}40 \cdot 0{,}58 \\
-&\quad + 1{,}72 \cdot 0{,}72 + 1{,}98 \cdot 0{,}82 \\
-&\quad + 2{,}43 \cdot 0{,}98 + 2{,}80 \cdot 1{,}08 \\
+\sum v_i U_i &= 0{,}99 \cdot 0{,}42 \\
+&\; + 1{,}40 \cdot 0{,}58 \\
+&\; + 1{,}72 \cdot 0{,}72 \\
+&\; + 1{,}98 \cdot 0{,}82 \\
+&\; + 2{,}43 \cdot 0{,}98 \\
+&\; + 2{,}80 \cdot 1{,}08 \\
 &= 9{,}5\,\text{V}\,\text{m/s}
 \end{aligned}
 $$ ja $$
@@ -883,7 +886,7 @@ Malli $U_\text{max} = k\,v$ on pienillä nopeuksilla hyvä, ja hajonta on pient�
 **Sijoitus:** $$
 \begin{aligned}
 U_\text{max} &= 0{,}403\,\text{V}\,\text{s/m} \\
-&\quad \cdot \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}00\,\text{m}} \\
+&\; \cdot \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}00\,\text{m}} \\
 &= 0{,}403\,\text{V}\,\text{s/m} \cdot 4{,}43\,\text{m/s} \\
 &= 1{,}8\,\text{V}
 \end{aligned}
@@ -939,7 +942,8 @@ m &= 20\,\text{u} \\
 $$.
 **Sijoitus:** $$
 \begin{aligned}
-r &= \dfrac{3{,}32 \cdot 10^{-26}\,\text{kg} \cdot 1{,}5 \cdot 10^{5}\,\text{m/s}}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 0{,}50\,\text{T}} \\
+r &= \dfrac{m v}{e B_2} \\
+&= \dfrac{4{,}98 \cdot 10^{-21}\,\text{kg}\,\text{m/s}}{8{,}01 \cdot 10^{-20}\,\text{C}\,\text{T}} \\
 &= 0{,}062\,\text{m} \\
 &= 62\,\text{mm}
 \end{aligned}
@@ -960,7 +964,8 @@ $$, $v$, $B_2$ ja $e$ kuten edellä
 **Muunnokset:** $2\,\text{u} = 2 \cdot 1{,}6605 \cdot 10^{-27}\,\text{kg} = 3{,}32 \cdot 10^{-27}\,\text{kg}$.
 **Sijoitus:** $$
 \begin{aligned}
-\Delta x &= \dfrac{2 \cdot 3{,}32 \cdot 10^{-27} \cdot 1{,}5 \cdot 10^{5}}{1{,}602 \cdot 10^{-19} \cdot 0{,}50}\,\text{m} \\
+\Delta x &= \dfrac{2\,\Delta m\,v}{e B_2} \\
+&= \dfrac{9{,}96 \cdot 10^{-22}\,\text{kg}\,\text{m/s}}{8{,}01 \cdot 10^{-20}\,\text{C}\,\text{T}} \\
 &= 0{,}012\,\text{m} \\
 &= 12\,\text{mm}
 \end{aligned}
@@ -995,8 +1000,10 @@ Valitsimessa sähköinen voima $qE$ ja magneettinen voima $qvB_1$ ovat vastakkai
 **Sijoitus:** $$
 \begin{aligned}
 \sum I_i\,\Delta m_i &= 0{,}50 \cdot 0{,}45 \\
-&\; + 1{,}00 \cdot 0{,}92 + 1{,}50 \cdot 1{,}37 \\
-&\; + 2{,}00 \cdot 1{,}84 + 2{,}50 \cdot 2{,}30 \\
+&\; + 1{,}00 \cdot 0{,}92 \\
+&\; + 1{,}50 \cdot 1{,}37 \\
+&\; + 2{,}00 \cdot 1{,}84 \\
+&\; + 2{,}50 \cdot 2{,}30 \\
 &\; + 3{,}00 \cdot 2{,}72 \\
 &= 20{,}8\,\text{A}\,\text{g}
 \end{aligned}
@@ -1023,7 +1030,8 @@ $$
 **Muunnokset:** $k = 0{,}914\,\text{g/A} = 0{,}914 \cdot 10^{-3}\,\text{kg/A}$ ja $l = 5{,}0\,\text{cm} = 0{,}050\,\text{m}$.
 **Sijoitus:** $$
 \begin{aligned}
-B &= \dfrac{0{,}914 \cdot 10^{-3}\,\text{kg/A} \cdot 9{,}81\,\text{m/s}^2}{0{,}050\,\text{m}} \\
+B &= \dfrac{k\,g}{l} \\
+&= \dfrac{8{,}97 \cdot 10^{-3}\,\text{kg}\,\text{m/(A}\,\text{s}^2\text{)}}{0{,}050\,\text{m}} \\
 &= 0{,}179\,\text{T}
 \end{aligned}
 $$
@@ -1045,12 +1053,18 @@ Kenttä osoittaa oikealle ja voima alaspäin. Oikean käden säännön mukaan t�
 **Muunnokset:** $l = 4{,}6\,\text{cm} = 0{,}046\,\text{m}$, $k = 0{,}914 \cdot 10^{-3}\,\text{kg/A}$.
 **Sijoitus:** $$
 \begin{aligned}
-B &= \dfrac{0{,}914 \cdot 10^{-3}\,\text{kg/A} \cdot 9{,}81\,\text{m/s}^2}{0{,}046\,\text{m}} \\
+B &= \dfrac{k\,g}{l} \\
+&= \dfrac{8{,}97 \cdot 10^{-3}\,\text{kg}\,\text{m/(A}\,\text{s}^2\text{)}}{0{,}046\,\text{m}} \\
 &= 0{,}195\,\text{T}
 \end{aligned}
 $$
 **Vastaus:** Magneettivuon tiheys on $B \approx 0{,}19\,\text{T}$ (tarkemmin $0{,}195\,\text{T}$). Tulos on noin $9\,\%$ suurempi kuin b-kohdassa, koska voimaan vaikuttaa vain kentässä oleva pituus.
-**Järkevyys:** Pituus pienenee $\dfrac{4{,}6}{5{,}0} = 0{,}92$-kertaiseksi, joten $B$ kasvaa kertoimella $\dfrac{1}{0{,}92} \approx 1{,}09$: $0{,}179\,\text{T} \cdot 1{,}09 \approx 0{,}195\,\text{T}$.
+**Järkevyys:** Pituus pienenee $\dfrac{4{,}6}{5{,}0} = 0{,}92$-kertaiseksi, joten $B$ kasvaa kertoimella $\dfrac{1}{0{,}92} \approx 1{,}09$: $$
+\begin{aligned}
+&0{,}179\,\text{T} \cdot 1{,}09 \\
+&\approx 0{,}195\,\text{T}
+\end{aligned}
+$$.
 
 ### Yleisiä virheitä
 - a-kohdassa kulmakerroin lasketaan kahdesta mittauspisteestä. Tai sovitetaan suora, jolla on vapaa vakiotermi, vaikka $I = 0$ antaa muutokseksi nollan.
@@ -1142,10 +1156,20 @@ $$
 - a-kohdassa huipusta huippuun -arvoa pidetään huippuarvona. Silloin tehollinen arvo on $\sqrt{2}$ kertaa liian suuri ($24{,}0\,\text{V}$).
 - b-kohdassa keskiteho lasketaan huippuarvolla tai suurin teho tehollisella arvolla. Keskiteho kuuluu laskea tehollisen arvon neliöllä.
 - c-kohdassa sanotaan, että keskiarvo on nolla, ja päätellään tästä, ettei vastus lämpene. Teho riippuu kuitenkin jännitteen neliöstä.
-- d-kohdassa laskin on asteissa, vaikka kulma on annettu radiaaneina, tai päinvastoin. Silloin saadaan $u = 325\,\text{V} \sin(0{,}63) = 3{,}6\,\text{V}$ tai muu väärä arvo.
+- d-kohdassa laskin on asteissa, vaikka kulma on annettu radiaaneina, tai päinvastoin. Silloin saadaan $$
+\begin{aligned}
+u &= 325\,\text{V} \sin(0{,}63) \\
+&= 3{,}6\,\text{V}
+\end{aligned}
+$$ tai muu väärä arvo.
 
 ### Hyväksytään myös
-- d-kohdassa kulma asteina: $360^\circ \cdot 50\,\text{Hz} \cdot 0{,}0020\,\text{s} = 36^\circ$.
+- d-kohdassa kulma asteina: $$
+\begin{aligned}
+&360^\circ \cdot 50\,\text{Hz} \cdot 0{,}0020\,\text{s} \\
+&= 36^\circ
+\end{aligned}
+$$.
 
 ## fy9-magnetismi-valo-s15
 

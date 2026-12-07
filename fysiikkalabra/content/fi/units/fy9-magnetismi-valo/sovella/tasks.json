@@ -1559,7 +1559,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$$\n\\begin{aligned}\nP_\\text{mek} &= 0{,}032\\,\\text{N} \\cdot 1{,}6\\,\\text{m/s} \\\\\n&= 0{,}051\\,\\text{W}\n\\end{aligned}\n$$ ja $P_\\text{sähkö} = \\dfrac{(0{,}16\\,\\text{V})^2}{0{,}50\\,\\Omega} = 0{,}051\\,\\text{W}$."
+       "detail": "$$\n\\begin{aligned}\nP_\\text{mek} &= 0{,}032\\,\\text{N} \\cdot 1{,}6\\,\\text{m/s} \\\\\n&= 0{,}051\\,\\text{W}\n\\end{aligned}\n$$ ja $$\n\\begin{aligned}\nP_\\text{sähkö} &= \\dfrac{(0{,}16\\,\\text{V})^2}{0{,}50\\,\\Omega} \\\\\n&= 0{,}051\\,\\text{W}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
@@ -1806,7 +1806,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$$\n\\begin{aligned}\nU_\\text{max} &= 0{,}40\\,\\text{V}\\,\\text{s/m} \\\\\n&\\quad \\cdot \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}00\\,\\text{m}} \\\\\n&= 1{,}8\\,\\text{V}\n\\end{aligned}\n$$."
+       "detail": "$$\n\\begin{aligned}\nU_\\text{max} &= 0{,}40\\,\\text{V}\\,\\text{s/m} \\\\\n&\\; \\cdot \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}00\\,\\text{m}} \\\\\n&= 1{,}8\\,\\text{V}\n\\end{aligned}\n$$."
       },
       {
        "key": "reasonableness",
@@ -1910,7 +1910,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$$\n\\begin{aligned}\nr &= \\dfrac{3{,}32 \\cdot 10^{-26}\\,\\text{kg} \\cdot 1{,}5 \\cdot 10^{5}\\,\\text{m/s}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}50\\,\\text{T}} \\\\\n&= 0{,}062\\,\\text{m}\n\\end{aligned}\n$$."
+       "detail": "$$\n\\begin{aligned}\nr &= \\dfrac{m v}{e B_2} \\\\\n&= \\dfrac{4{,}98 \\cdot 10^{-21}\\,\\text{kg}\\,\\text{m/s}}{8{,}01 \\cdot 10^{-20}\\,\\text{C}\\,\\text{T}} \\\\\n&= 0{,}062\\,\\text{m}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
@@ -1942,7 +1942,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$\\Delta m = 2\\,\\text{u} = 3{,}32 \\cdot 10^{-27}\\,\\text{kg}$ ja $$\n\\begin{aligned}\n\\Delta x &= \\dfrac{2 \\cdot 3{,}32 \\cdot 10^{-27} \\cdot 1{,}5 \\cdot 10^{5}}{1{,}602 \\cdot 10^{-19} \\cdot 0{,}50}\\,\\text{m} \\\\\n&= 0{,}012\\,\\text{m}\n\\end{aligned}\n$$."
+       "detail": "$\\Delta m = 2\\,\\text{u} = 3{,}32 \\cdot 10^{-27}\\,\\text{kg}$ ja $$\n\\begin{aligned}\n\\Delta x &= \\dfrac{2\\,\\Delta m\\,v}{e B_2} \\\\\n&= \\dfrac{9{,}96 \\cdot 10^{-22}\\,\\text{kg}\\,\\text{m/s}}{8{,}01 \\cdot 10^{-20}\\,\\text{C}\\,\\text{T}} \\\\\n&= 0{,}012\\,\\text{m}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
@@ -2072,7 +2072,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$$\n\\begin{aligned}\nB &= \\dfrac{0{,}914 \\cdot 10^{-3}\\,\\text{kg/A} \\cdot 9{,}81\\,\\text{m/s}^2}{0{,}050\\,\\text{m}} \\\\\n&= 0{,}18\\,\\text{T}\n\\end{aligned}\n$$."
+       "detail": "$$\n\\begin{aligned}\nB &= \\dfrac{k\\,g}{l} \\\\\n&= \\dfrac{8{,}97 \\cdot 10^{-3}\\,\\text{kg}\\,\\text{m/(A}\\,\\text{s}^2\\text{)}}{0{,}050\\,\\text{m}} \\\\\n&= 0{,}18\\,\\text{T}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
@@ -2131,7 +2131,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$$\n\\begin{aligned}\nB &= \\dfrac{0{,}914 \\cdot 10^{-3}\\,\\text{kg/A} \\cdot 9{,}81\\,\\text{m/s}^2}{0{,}046\\,\\text{m}} \\\\\n&= 0{,}19\\,\\text{T}\n\\end{aligned}\n$$."
+       "detail": "$$\n\\begin{aligned}\nB &= \\dfrac{k\\,g}{l} \\\\\n&= \\dfrac{8{,}97 \\cdot 10^{-3}\\,\\text{kg}\\,\\text{m/(A}\\,\\text{s}^2\\text{)}}{0{,}046\\,\\text{m}} \\\\\n&= 0{,}19\\,\\text{T}\n\\end{aligned}\n$$."
       },
       {
        "key": "conclusion",
@@ -2415,7 +2415,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$P_\\text{anto} = 5{,}0\\,\\text{V} \\cdot 2{,}0\\,\\text{A} = 10\\,\\text{W}$ ja $P_\\text{otto} = 230\\,\\text{V} \\cdot 0{,}052\\,\\text{A} = 12\\,\\text{W}$."
+       "detail": "$P_\\text{anto} = 5{,}0\\,\\text{V} \\cdot 2{,}0\\,\\text{A} = 10\\,\\text{W}$ ja $$\n\\begin{aligned}\nP_\\text{otto} &= 230\\,\\text{V} \\cdot 0{,}052\\,\\text{A} \\\\\n&= 12\\,\\text{W}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
@@ -2498,7 +2498,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$P = \\tfrac12 \\cdot 325\\,\\text{V} \\cdot 0{,}074\\,\\text{A} = 12\\,\\text{W}$."
+       "detail": "$$\n\\begin{aligned}\nP &= \\tfrac12 \\cdot 325\\,\\text{V} \\cdot 0{,}074\\,\\text{A} \\\\\n&= 12\\,\\text{W}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",

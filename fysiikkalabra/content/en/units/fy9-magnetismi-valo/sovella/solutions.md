@@ -827,9 +827,12 @@ $$
 **Conversions:** None needed.
 **Substitution:** The speeds are $0.99$, $1.40$, $1.72$, $1.98$, $2.43$ and $2.80$ (in $\text{m/s}$). The sums: $$
 \begin{aligned}
-\sum v_i U_i &= 0.99 \cdot 0.42 + 1.40 \cdot 0.58 \\
-&\quad + 1.72 \cdot 0.72 + 1.98 \cdot 0.82 \\
-&\quad + 2.43 \cdot 0.98 + 2.80 \cdot 1.08 \\
+\sum v_i U_i &= 0.99 \cdot 0.42 \\
+&\; + 1.40 \cdot 0.58 \\
+&\; + 1.72 \cdot 0.72 \\
+&\; + 1.98 \cdot 0.82 \\
+&\; + 2.43 \cdot 0.98 \\
+&\; + 2.80 \cdot 1.08 \\
 &= 9.5\,\text{V}\,\text{m/s}
 \end{aligned}
 $$ and $$
@@ -883,7 +886,7 @@ The model $U_\text{max} = k\,v$ is good at low speeds and the scatter is small, 
 **Substitution:** $$
 \begin{aligned}
 U_\text{max} &= 0.403\,\text{V}\,\text{s/m} \\
-&\quad \cdot \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 1.00\,\text{m}} \\
+&\; \cdot \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 1.00\,\text{m}} \\
 &= 0.403\,\text{V}\,\text{s/m} \cdot 4.43\,\text{m/s} \\
 &= 1.8\,\text{V}
 \end{aligned}
@@ -939,7 +942,8 @@ m &= 20\,\text{u} \\
 $$.
 **Substitution:** $$
 \begin{aligned}
-r &= \dfrac{3.32 \cdot 10^{-26}\,\text{kg} \cdot 1.5 \cdot 10^{5}\,\text{m/s}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 0.50\,\text{T}} \\
+r &= \dfrac{m v}{e B_2} \\
+&= \dfrac{4.98 \cdot 10^{-21}\,\text{kg}\,\text{m/s}}{8.01 \cdot 10^{-20}\,\text{C}\,\text{T}} \\
 &= 0.062\,\text{m} \\
 &= 62\,\text{mm}
 \end{aligned}
@@ -960,7 +964,8 @@ $$, $v$, $B_2$ and $e$ as above
 **Conversions:** $2\,\text{u} = 2 \cdot 1.6605 \cdot 10^{-27}\,\text{kg} = 3.32 \cdot 10^{-27}\,\text{kg}$.
 **Substitution:** $$
 \begin{aligned}
-\Delta x &= \dfrac{2 \cdot 3.32 \cdot 10^{-27} \cdot 1.5 \cdot 10^{5}}{1.602 \cdot 10^{-19} \cdot 0.50}\,\text{m} \\
+\Delta x &= \dfrac{2\,\Delta m\,v}{e B_2} \\
+&= \dfrac{9.96 \cdot 10^{-22}\,\text{kg}\,\text{m/s}}{8.01 \cdot 10^{-20}\,\text{C}\,\text{T}} \\
 &= 0.012\,\text{m} \\
 &= 12\,\text{mm}
 \end{aligned}
@@ -995,8 +1000,10 @@ In the selector the electric force $qE$ and the magnetic force $qvB_1$ are oppos
 **Substitution:** $$
 \begin{aligned}
 \sum I_i\,\Delta m_i &= 0.50 \cdot 0.45 \\
-&\; + 1.00 \cdot 0.92 + 1.50 \cdot 1.37 \\
-&\; + 2.00 \cdot 1.84 + 2.50 \cdot 2.30 \\
+&\; + 1.00 \cdot 0.92 \\
+&\; + 1.50 \cdot 1.37 \\
+&\; + 2.00 \cdot 1.84 \\
+&\; + 2.50 \cdot 2.30 \\
 &\; + 3.00 \cdot 2.72 \\
 &= 20.8\,\text{A}\,\text{g}
 \end{aligned}
@@ -1023,7 +1030,8 @@ $$
 **Conversions:** $k = 0.914\,\text{g/A} = 0.914 \cdot 10^{-3}\,\text{kg/A}$ and $l = 5.0\,\text{cm} = 0.050\,\text{m}$.
 **Substitution:** $$
 \begin{aligned}
-B &= \dfrac{0.914 \cdot 10^{-3}\,\text{kg/A} \cdot 9.81\,\text{m/s}^2}{0.050\,\text{m}} \\
+B &= \dfrac{k\,g}{l} \\
+&= \dfrac{8.97 \cdot 10^{-3}\,\text{kg}\,\text{m/(A}\,\text{s}^2\text{)}}{0.050\,\text{m}} \\
 &= 0.179\,\text{T}
 \end{aligned}
 $$
@@ -1045,12 +1053,18 @@ The field points to the right and the force downwards. By the right-hand rule th
 **Conversions:** $l = 4.6\,\text{cm} = 0.046\,\text{m}$, $k = 0.914 \cdot 10^{-3}\,\text{kg/A}$.
 **Substitution:** $$
 \begin{aligned}
-B &= \dfrac{0.914 \cdot 10^{-3}\,\text{kg/A} \cdot 9.81\,\text{m/s}^2}{0.046\,\text{m}} \\
+B &= \dfrac{k\,g}{l} \\
+&= \dfrac{8.97 \cdot 10^{-3}\,\text{kg}\,\text{m/(A}\,\text{s}^2\text{)}}{0.046\,\text{m}} \\
 &= 0.195\,\text{T}
 \end{aligned}
 $$
 **Answer:** The magnetic flux density is $B \approx 0.19\,\text{T}$ (more precisely $0.195\,\text{T}$). The result is about $9\,\%$ greater than in part b, because only the length that is in the field contributes to the force.
-**Reasonableness:** The length becomes $\dfrac{4.6}{5.0} = 0.92$ times as large, so $B$ grows by the factor $\dfrac{1}{0.92} \approx 1.09$: $0.179\,\text{T} \cdot 1.09 \approx 0.195\,\text{T}$.
+**Reasonableness:** The length becomes $\dfrac{4.6}{5.0} = 0.92$ times as large, so $B$ grows by the factor $\dfrac{1}{0.92} \approx 1.09$: $$
+\begin{aligned}
+&0.179\,\text{T} \cdot 1.09 \\
+&\approx 0.195\,\text{T}
+\end{aligned}
+$$.
 
 ### Yleisiä virheitä
 - In part a the slope is calculated from two measurement points, or a line with a free constant term is fitted, although $I = 0$ gives a change of zero.
@@ -1142,10 +1156,20 @@ $$
 - In part a the peak-to-peak value is taken as the peak value, so the effective value is a factor of $\sqrt{2}$ too large ($24.0\,\text{V}$).
 - In part b the average power is calculated with the peak value, or the largest power with the effective value; the average power belongs to the square of the effective value.
 - In part c the mean is said to be zero, but it is concluded from this that the resistor is not heated; the power depends on the square of the voltage.
-- In part d the calculator is in degrees when the angle is given in radians, or the other way round; this gives $u = 325\,\text{V} \sin(0.63) = 3.6\,\text{V}$ or another wrong value.
+- In part d the calculator is in degrees when the angle is given in radians, or the other way round; this gives $$
+\begin{aligned}
+u &= 325\,\text{V} \sin(0.63) \\
+&= 3.6\,\text{V}
+\end{aligned}
+$$ or another wrong value.
 
 ### Hyväksytään myös
-- In part d the angle in degrees: $360^\circ \cdot 50\,\text{Hz} \cdot 0.0020\,\text{s} = 36^\circ$.
+- In part d the angle in degrees: $$
+\begin{aligned}
+&360^\circ \cdot 50\,\text{Hz} \cdot 0.0020\,\text{s} \\
+&= 36^\circ
+\end{aligned}
+$$.
 
 ## fy9-magnetismi-valo-s15
 
