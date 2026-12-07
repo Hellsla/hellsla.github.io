@@ -1,5 +1,5 @@
 {
-  "intro": "Nine matriculation-exam-style problems bring together the magnetism, induction and light of the lesson. The seventh problem is an applied source-based problem whose source material is behind the link in the problem. Solve them as in the exam: name the phenomenon and the model and justify why the model fits the situation, solve for the unknown before substituting numbers, and assess whether the result is reasonable. Open the model answer and the marking scheme only when your solution is ready.",
+  "intro": "Sixteen matriculation-exam-style problems bring together the magnetism, induction and light of the lesson. The seventh problem is an applied source-based problem whose source material is behind the link in the problem. Solve them as in the exam: name the phenomenon and the model and justify why the model fits the situation, solve for the unknown before substituting numbers, and assess whether the result is reasonable. Open the model answer and the marking scheme only when your solution is ready.",
   "tasks": [
     {
       "id": "fy9-magnetismi-valo-s1",
@@ -1435,6 +1435,1246 @@
         "math": "fy7-5",
         "concept": "fy7-6",
         "communication": "fy7-6"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s10",
+      "title": "Rod sliding on rails",
+      "source": "example",
+      "source_note": "The device and the numbers are invented examples.",
+      "skills": [
+        "fy7-4",
+        "fy7-5",
+        "fy7-6"
+      ],
+      "text": "Horizontal conducting rails are $0.40\\,\\text{m}$ apart. The left ends of the rails are connected to a resistor whose resistance is $0.50\\,\\Omega$. A metal rod has been placed across the rails, perpendicular to them; it slides without friction and makes good contact with the rails. The device has a uniform vertical magnetic field with magnetic flux density $0.25\\,\\text{T}$ pointing upwards. The rod is pulled along the rails away from the resistor at a constant speed of $1.6\\,\\text{m/s}$. The resistance of the rails and the rod and the effect of the circuit's own magnetic field are neglected.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "What is the voltage induced in the rod?",
+          "hints": [
+            "What quantity changes when the rod moves? What property of the circuit changes then?",
+            "When the rod moves perpendicular to the field, the magnitude of the induced voltage is $e = B\\,l\\,v$."
+          ],
+          "answer": {
+            "value": 0.16,
+            "unit": "V",
+            "tolerance": 0.02
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$e = B\\,l\\,v$, because the rod moves perpendicular to the field and the flux through the circuit changes."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\n\\begin{aligned}\ne &= 0.25\\,\\text{T} \\cdot 0.40\\,\\text{m} \\cdot 1.6\\,\\text{m/s} \\\\\n&= 0.16\\,\\text{V}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$e = 0.16\\,\\text{V}$, two significant figures like the given values."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "What force must be used to pull the rod so that its speed stays constant?",
+          "hints": [
+            "What current flows in the rod? What force does the magnetic field exert on a rod carrying a current?",
+            "The magnitude of the current is $I = \\dfrac{e}{R}$ and the magnetic force on the conductor is $F = I\\,l\\,B$. At constant speed the pulling force is equal to the magnetic force."
+          ],
+          "answer": [
+            {
+              "name": "I",
+              "value": 0.32,
+              "unit": "A",
+              "tolerance": 0.02
+            },
+            {
+              "name": "F",
+              "value": 32,
+              "unit": "mN",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$I = \\dfrac{e}{R}$ and $F = I\\,l\\,B$; at constant speed the pulling force is equal to the magnetic force."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$I = \\dfrac{0.16\\,\\text{V}}{0.50\\,\\Omega} = 0.32\\,\\text{A}$ and $$\n\\begin{aligned}\nF &= 0.32\\,\\text{A} \\cdot 0.40\\,\\text{m} \\cdot 0.25\\,\\text{T} \\\\\n&= 0.032\\,\\text{N}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$F = 0.032\\,\\text{N}$, two significant figures."
+            },
+            {
+              "text": "Justifies that the magnetic force opposes the motion of the rod, so for a constant speed the rod has to be pulled with an equally large force in the opposite direction.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "Calculate the power of the pulling force and the electric power that becomes internal energy in the resistor. What does comparing the results tell you?",
+          "hints": [
+            "How is mechanical power calculated from force and speed? How is electric power calculated from voltage and resistance?",
+            "The mechanical power is $P_\\text{mek} = F\\,v$ and the electric power is $P_\\text{sähkö} = \\dfrac{e^2}{R}$."
+          ],
+          "answer": [
+            {
+              "name": "Pmek",
+              "value": 51,
+              "unit": "mW",
+              "tolerance": 0.03
+            },
+            {
+              "name": "Psahko",
+              "value": 51,
+              "unit": "mW",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$P_\\text{mek} = F\\,v$ and $P_\\text{sähkö} = \\dfrac{e^2}{R}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\n\\begin{aligned}\nP_\\text{mek} &= 0.032\\,\\text{N} \\cdot 1.6\\,\\text{m/s} \\\\\n&= 0.051\\,\\text{W}\n\\end{aligned}\n$$ and $$\n\\begin{aligned}\nP_\\text{sähkö} &= \\dfrac{(0.16\\,\\text{V})^2}{0.50\\,\\Omega} \\\\\n&= 0.051\\,\\text{W}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The powers are $0.051\\,\\text{W}$, two significant figures."
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "The powers are equal: the work done by the puller becomes internal energy in the resistor, that is, energy is conserved."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 4,
+          "text": "In which direction does the induced current circulate as seen from above? Justify using Lenz's law. Also explain why the magnetic force on the rod must oppose the motion of the rod.",
+          "hints": [
+            "Does the flux through the circuit increase or decrease when the rod moves away from the resistor?",
+            "By Lenz's law the magnetic field of the induced current opposes the change of the flux. In which direction must the field point, and how is the direction of the current obtained from it with the right-hand rule?"
+          ],
+          "criteria": [
+            {
+              "text": "The area bounded by the rod, the rails and the resistor increases, so the upward flux increases.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Lenz's law: the field of the induced current opposes the increase, so it must point downwards inside the circuit.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "By the right-hand rule the current circulates clockwise as seen from above.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "If the magnetic force helped the motion, the rod would accelerate by itself and energy would be created from nothing; the force opposes the motion, so the work of the puller is the energy that becomes internal energy.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy7-6",
+        "math": "fy7-5",
+        "transfer": "fy7-4",
+        "communication": "fy7-6"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s11",
+      "title": "A magnet falling through a coil",
+      "source": "example",
+      "source_note": "The measurement data is invented but realistic: the values have been calculated from a model, and measurement scatter and a small systematic deviation at high speeds have been added to them.",
+      "skills": [
+        "fy7-5",
+        "fy7-6",
+        "fy4-8",
+        "fy1-4"
+      ],
+      "text": "A group of students studied how the speed of a magnet affects the voltage induced in a coil. A small cylindrical magnet was dropped vertically through a coil from different heights. The coil has $500$ turns, and its voltage was measured with a computer data logger. The drop height $h$ was measured from the lower end of the magnet to the upper edge of the coil, and the maximum absolute value of the voltage $U_\\text{max}$ was read from the measurement result. Air resistance is assumed to be negligible.\n\n| $h\\ (\\text{m})$ | $U_\\text{max}\\ (\\text{V})$ |\n|---|---|\n| $0.050$ | $0.42$ |\n| $0.100$ | $0.58$ |\n| $0.150$ | $0.72$ |\n| $0.200$ | $0.82$ |\n| $0.300$ | $0.98$ |\n| $0.400$ | $1.08$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 4,
+          "text": "Calculate the speed of the magnet at the upper edge of the coil from the smallest and the largest drop height. What do you assume?",
+          "hints": [
+            "What energy does the magnet have before the drop and what energy at the coil? What assumption makes the calculation simple?",
+            "Mechanical energy is conserved: $mgh = \\tfrac{1}{2}mv^2$, so $v = \\sqrt{2gh}$."
+          ],
+          "answer": [
+            {
+              "name": "v1",
+              "value": 0.99,
+              "unit": "m/s",
+              "tolerance": 0.02
+            },
+            {
+              "name": "v6",
+              "value": 2.8,
+              "unit": "m/s",
+              "tolerance": 0.02
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "Conservation of mechanical energy $m g h = \\tfrac12 m v^2$, from which $v = \\sqrt{2gh}$; the mass cancels."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\n\\begin{aligned}\nv &= \\sqrt{2 \\cdot 9.81\\,\\text{m/s}^2 \\cdot 0.050\\,\\text{m}} \\\\\n&= 0.99\\,\\text{m/s}\n\\end{aligned}\n$$ and $$\n\\begin{aligned}\nv &= \\sqrt{2 \\cdot 9.81\\,\\text{m/s}^2 \\cdot 0.400\\,\\text{m}} \\\\\n&= 2.8\\,\\text{m/s}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "assumptions",
+              "points": 1,
+              "detail": "Air resistance is neglected, so the drop is free fall; the assumption is given in the problem."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The speeds are $0.99\\,\\text{m/s}$ and $2.8\\,\\text{m/s}$, two significant figures like the height $0.050\\,\\text{m}$."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 5,
+          "text": "By the law of induction the voltage is proportional to the speed of the magnet: $U_\\text{max} = k\\,v$. Calculate the speeds for all six measurements and determine the constant $k$ with a straight line through the origin. Justify why the line must pass through the origin.",
+          "hints": [
+            "What is the voltage when the magnet is not moving? What does that tell you about how the line runs?",
+            "In fitting a line through the origin, $k = \\dfrac{\\sum v_i U_i}{\\sum v_i^2}$. You can also calculate the ratios $\\dfrac{U_i}{v_i}$ and look at their mean."
+          ],
+          "answer": {
+            "value": 0.403,
+            "unit": "V s/m",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "text": "Justifies the line through the origin: when $v = 0$, the flux does not change and the voltage is zero.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Calculates the speeds $v = \\sqrt{2gh}$ for all six measurements.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$k = \\dfrac{\\sum v_i U_i}{\\sum v_i^2}$ (fitting a line through the origin); the mean of the ratios $\\dfrac{U_i}{v_i}$ is also accepted."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$\\sum v_i U_i = 9.5\\,\\text{V}\\,\\text{m/s}$ and $\\sum v_i^2 = 23.5\\,\\text{m}^2/\\text{s}^2$, so $k \\approx 0.40\\,\\text{V}\\,\\text{s/m}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$k \\approx 0.40\\,\\text{V}\\,\\text{s/m}$, two significant figures like the voltages."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "The voltage is $U = N\\,\\dfrac{\\Delta\\Phi}{\\Delta t}$. How large is the change of the flux $\\Delta\\Phi$ through one turn when the magnet moves $1.0\\,\\text{cm}$ in the coil and the voltage is at its maximum?",
+          "hints": [
+            "How is the change of the flux per unit time related to the displacement and the speed of the magnet?",
+            "When the displacement $\\Delta x$ is small, $\\dfrac{\\Delta\\Phi}{\\Delta t} = \\dfrac{\\Delta\\Phi}{\\Delta x}\\,v$. Then $U_\\text{max} = N\\,\\dfrac{\\Delta\\Phi}{\\Delta x}\\,v$, and in part b $k = N\\,\\dfrac{\\Delta\\Phi}{\\Delta x}$."
+          ],
+          "answer": {
+            "value": 8.06,
+            "unit": "µWb",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$U_\\text{max} = N\\,\\dfrac{\\Delta\\Phi}{\\Delta x}\\,v$, so $k = N\\,\\dfrac{\\Delta\\Phi}{\\Delta x}$ and $\\Delta\\Phi = \\dfrac{k\\,\\Delta x}{N}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\n\\begin{aligned}\n\\Delta\\Phi &= \\dfrac{0.403\\,\\text{V}\\,\\text{s/m} \\cdot 0.010\\,\\text{m}}{500} \\\\\n&= 8.1 \\cdot 10^{-6}\\,\\text{Wb}\n\\end{aligned}\n$$."
+            },
+            {
+              "text": "Justifies that the change of the flux per displacement is approximately constant over a distance of $1.0\\,\\text{cm}$, because the distance is short.",
+              "tag": "transfer",
+              "points": 1
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$\\Delta\\Phi \\approx 8.1\\,\\mu\\text{Wb}$; $\\text{V}\\,\\text{s} = \\text{Wb}$, two significant figures."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 4,
+          "text": "According to the data, the ratio $\\dfrac{U_\\text{max}}{v}$ decreases slightly as the speed increases. Name a possible cause and tell how the measurement could be improved. Is the model $U_\\text{max} = k\\,v$ still valid?",
+          "hints": [
+            "Calculate the ratios $\\dfrac{U_i}{v_i}$ and see whether they increase or decrease. Is the deviation random or directional?",
+            "Think about what could reduce the measured peak value at high speeds: the sampling interval of the data logger, air resistance or eddy currents."
+          ],
+          "criteria": [
+            {
+              "text": "States that the ratio decreases systematically at high speeds and the deviation is not random scatter.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Names a plausible source of error, for example too sparse sampling (the peak is missed), air resistance or eddy currents in the coil former, and explains its effect on the measured voltage.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Suggests an improvement, for example denser sampling, repeated measurements from the same height or more heights.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Concludes that the model is good at low speeds (ratio $0.41$–$0.42\\,\\text{V}\\,\\text{s/m}$) and approximate at high speeds; $k$ describes low speeds best, so the fit should not be extrapolated far outside the data.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "kind": "calc",
+          "points": 3,
+          "text": "Use the fit to estimate the voltage at a drop height of $1.00\\,\\text{m}$. Is the estimate reliable?",
+          "hints": [
+            "Calculate the speed at the new height in the same way as in part a.",
+            "Use $U_\\text{max} = k\\,v$ and the value of $k$ from part b."
+          ],
+          "answer": {
+            "value": 1.79,
+            "unit": "V",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$U_\\text{max} = k\\,v = k\\sqrt{2gh}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\n\\begin{aligned}\nU_\\text{max} &= 0.40\\,\\text{V}\\,\\text{s/m} \\\\\n&\\; \\cdot \\sqrt{2 \\cdot 9.81\\,\\text{m/s}^2 \\cdot 1.00\\,\\text{m}} \\\\\n&= 1.8\\,\\text{V}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The estimate is an extrapolation outside the data, and a high speed reduced the measured ratio; the real voltage is probably smaller than the estimate."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "graph": "fy1-4",
+        "math": "fy7-5",
+        "transfer": "fy7-5",
+        "experiment": "fy1-4",
+        "communication": "fy7-6"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s12",
+      "title": "Velocity selector and neon ions",
+      "source": "example",
+      "source_note": "The device and the numbers are invented examples; the isotopes of neon are real.",
+      "skills": [
+        "fy7-2",
+        "fy6-11",
+        "fy5-4"
+      ],
+      "text": "Isotopes of neon are separated with a device in which $\\text{Ne}^+$ ions first pass through a velocity selector and then travel along a semicircular path in a magnetic field. The velocity selector has two parallel plates with a separation of $2.0\\,\\text{cm}$ and a voltage of $900\\,\\text{V}$. Between the plates there is also a magnetic field with magnetic flux density $0.30\\,\\text{T}$, perpendicular to both the electric field and the velocity of the ions. Only ions on which the electric and the magnetic force act with equal magnitudes and opposite directions pass through the selector. The ions then enter a second, uniform magnetic field with magnetic flux density $0.50\\,\\text{T}$, perpendicular to the velocity of the ions. The ions travel along a semicircle and hit a detector. The mass of an ion is approximately the mass number times the atomic mass unit $1\\,\\text{u} = 1.6605 \\cdot 10^{-27}\\,\\text{kg}$. The elementary charge is $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. The charge of an ion is $+e$.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 4,
+          "text": "What is the electric field strength in the velocity selector, and at what speed do the ions pass through the selector?",
+          "hints": [
+            "How are the voltage and the separation of the plates related to the electric field strength? What condition is needed for the ion to travel straight?",
+            "In a uniform field $E = \\dfrac{U}{d}$. For an ion travelling straight, the electric force $qE$ and the magnetic force $qvB$ are equal in magnitude and opposite in direction."
+          ],
+          "answer": [
+            {
+              "name": "E",
+              "value": 45,
+              "unit": "kV/m",
+              "tolerance": 0.02
+            },
+            {
+              "name": "v",
+              "value": 150,
+              "unit": "km/s",
+              "tolerance": 0.02
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$E = \\dfrac{U}{d}$ and the balance of forces $q E = q v B_1$, from which $v = \\dfrac{E}{B_1}$; the charge cancels."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$E = \\dfrac{900\\,\\text{V}}{0.020\\,\\text{m}} = 45\\,\\text{kV/m}$ and $$\n\\begin{aligned}\nv &= \\dfrac{45 \\cdot 10^{3}\\,\\text{V/m}}{0.30\\,\\text{T}} \\\\\n&= 1.5 \\cdot 10^{5}\\,\\text{m/s}\n\\end{aligned}\n$$."
+            },
+            {
+              "text": "Converts $2.0\\,\\text{cm}$ to metres before substituting and notes that the speed that passes the selector does not depend on the mass or the charge of the ion.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$E = 45\\,\\text{kV/m}$ and $v = 1.5 \\cdot 10^{5}\\,\\text{m/s}$, two significant figures."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "What is the radius of the path of a $^{20}\\text{Ne}^+$ ion in the second magnetic field?",
+          "hints": [
+            "What force keeps the ion on a circular path? What quantity does it correspond to in Newton's second law?",
+            "The magnetic force causes the normal acceleration: $q v B_2 = \\dfrac{m v^2}{r}$, from which $r = \\dfrac{m v}{q B_2}$."
+          ],
+          "answer": {
+            "value": 62.2,
+            "unit": "mm",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "The magnetic force is a centripetal force: $e v B_2 = \\dfrac{m v^2}{r}$, from which $r = \\dfrac{m v}{e B_2}$."
+            },
+            {
+              "text": "Calculates the mass from the mass number: $$\n\\begin{aligned}\nm &= 20\\,\\text{u} \\\\\n&= 20 \\cdot 1.6605 \\cdot 10^{-27}\\,\\text{kg} \\\\\n&= 3.32 \\cdot 10^{-26}\\,\\text{kg}\n\\end{aligned}\n$$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\n\\begin{aligned}\nr &= \\dfrac{m v}{e B_2} \\\\\n&= \\dfrac{4.98 \\cdot 10^{-21}\\,\\text{kg}\\,\\text{m/s}}{8.01 \\cdot 10^{-20}\\,\\text{C}\\,\\text{T}} \\\\\n&= 0.062\\,\\text{m}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$r \\approx 62\\,\\text{mm}$, two significant figures."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "The ion source also contains $^{22}\\text{Ne}^+$ ions. How far apart do the $^{20}\\text{Ne}^+$ and $^{22}\\text{Ne}^+$ ions hit the detector?",
+          "hints": [
+            "Where do the ions hit the detector relative to the entry point? What distance corresponds to the diameter of the semicircle?",
+            "The diameter is $2r$ and $r$ is directly proportional to the mass. The distance is $2(r_{22} - r_{20}) = \\dfrac{2\\,\\Delta m\\,v}{e B_2}$."
+          ],
+          "answer": {
+            "value": 12.4,
+            "unit": "mm",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "The distance of the impact point from the entry point is $2r$, and $r = \\dfrac{m v}{e B_2}$; the difference is $\\Delta x = \\dfrac{2\\,\\Delta m\\,v}{e B_2}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$\\Delta m = 2\\,\\text{u} = 3.32 \\cdot 10^{-27}\\,\\text{kg}$ and $$\n\\begin{aligned}\n\\Delta x &= \\dfrac{2\\,\\Delta m\\,v}{e B_2} \\\\\n&= \\dfrac{9.96 \\cdot 10^{-22}\\,\\text{kg}\\,\\text{m/s}}{8.01 \\cdot 10^{-20}\\,\\text{C}\\,\\text{T}} \\\\\n&= 0.012\\,\\text{m}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$\\Delta x \\approx 12\\,\\text{mm}$, two significant figures."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "States that the heavier ion travels along a path with a larger radius, and that the mass of $^{22}\\text{Ne}^+$ is $10\\,\\%$ greater, so the diameter $2r_{20} = 124\\,\\text{mm}$ increases by about $12\\,\\text{mm}$."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 3,
+          "text": "Why are the ions first led through the velocity selector? What would happen to the impact points on the detector without the selector?",
+          "hints": [
+            "What else does the radius of the path depend on besides the mass?",
+            "If all the ions have different speeds, what determines the impact point?"
+          ],
+          "criteria": [
+            {
+              "text": "Explains that the radius of the path depends on the speed and the mass ($r = \\dfrac{m v}{e B_2}$); the selector ensures that all ions have the same speed, so the radius depends only on the mass.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Concludes that without the selector ions of the same mass starting with different speeds would hit different points and a continuous distribution would form on the detector, in which the peaks of different isotopes overlap.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Justifies that in the selector the electric and the magnetic force are opposite in direction and the sum of the forces on an ion travelling straight is zero; a faster or slower ion deviates from its path and does not get through the opening.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy7-2",
+        "math": "fy7-2",
+        "communication": "fy7-2"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s13",
+      "title": "Current balance",
+      "source": "example",
+      "source_note": "The measurement data is invented but realistic: the values have been calculated from a model and measurement scatter has been added to them.",
+      "skills": [
+        "fy7-4",
+        "fy7-1",
+        "fy1-3"
+      ],
+      "text": "Students measured magnetic flux density with a current balance. A horseshoe magnet stands on the balance, and between its poles there is a uniform magnetic field. A horizontal conductor is fixed to a stand so that it passes between the poles perpendicular to the field and does not touch the magnet. The length of the conductor was measured with a ruler as $5.0\\,\\text{cm}$. When a current $I$ is connected to the conductor, the reading of the balance decreases. The balance was zeroed without current, and the table gives the decrease of the reading $\\Delta m$ at different currents.\n\n| $I\\ (\\text{A})$ | $\\Delta m\\ (\\text{g})$ |\n|---|---|\n| $0.50$ | $0.45$ |\n| $1.00$ | $0.92$ |\n| $1.50$ | $1.37$ |\n| $2.00$ | $1.84$ |\n| $2.50$ | $2.30$ |\n| $3.00$ | $2.72$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 5,
+          "text": "Use a fit to determine the ratio $\\dfrac{\\Delta m}{I}$, that is, the slope of the line $\\Delta m = k\\,I$ through the origin (the coefficient $k$). Justify why the line must pass through the origin.",
+          "hints": [
+            "What is the change of the reading when there is no current? What does that tell you about the position of the line?",
+            "The slope of a line through the origin is $k = \\dfrac{\\sum I_i\\,\\Delta m_i}{\\sum I_i^2}$. You can also look at the ratios $\\dfrac{\\Delta m_i}{I_i}$."
+          ],
+          "answer": {
+            "value": 0.914,
+            "unit": "g/A",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "text": "Justifies the line through the origin: when $I = 0$, no force acts on the conductor and the reading does not change; the balance was zeroed without current.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$k = \\dfrac{\\sum I_i\\,\\Delta m_i}{\\sum I_i^2}$ (fitting a line through the origin); the mean of the ratios $\\dfrac{\\Delta m_i}{I_i}$ is also accepted."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$\\sum I_i\\,\\Delta m_i = 20.8\\,\\text{A}\\,\\text{g}$ and $\\sum I_i^2 = 22.75\\,\\text{A}^2$, so $k \\approx 0.91\\,\\text{g/A}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$k \\approx 0.91\\,\\text{g/A}$, two significant figures like the readings."
+            },
+            {
+              "key": "uncertainty",
+              "points": 1,
+              "detail": "States that the points are close to the line and no systematic deviation is visible, so the scatter is small."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Determine the magnetic flux density of the magnetic field between the poles.",
+          "hints": [
+            "What force acts on the conductor, and how is the change in the reading of the balance related to it as a reaction force?",
+            "By Newton's third law the reaction force on the magnet is equal in magnitude to the force on the conductor: $F = I\\,l\\,B = \\Delta m\\,g$, so $B = \\dfrac{k\\,g}{l}$."
+          ],
+          "answer": {
+            "value": 0.179,
+            "unit": "T",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$F = I\\,l\\,B = \\Delta m\\,g$, from which $B = \\dfrac{\\Delta m\\,g}{I\\,l} = \\dfrac{k\\,g}{l}$."
+            },
+            {
+              "text": "Converts grams to kilograms and centimetres to metres: $k = 0.914 \\cdot 10^{-3}\\,\\text{kg/A}$ and $l = 0.050\\,\\text{m}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\n\\begin{aligned}\nB &= \\dfrac{k\\,g}{l} \\\\\n&= \\dfrac{8.97 \\cdot 10^{-3}\\,\\text{kg}\\,\\text{m/(A}\\,\\text{s}^2\\text{)}}{0.050\\,\\text{m}} \\\\\n&= 0.18\\,\\text{T}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$B \\approx 0.18\\,\\text{T}$, two significant figures."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 3,
+          "text": "The north pole of the magnet is on the left and the south pole on the right as seen by the viewer, so the field points from left to right. In which direction does the current flow in the conductor: away from the viewer or towards the viewer? Justify.",
+          "hints": [
+            "In which direction must the force on the conductor point when the reading of the balance decreases? Remember Newton's third law.",
+            "Use the right-hand rule for the direction of the force: thumb in the direction of the current, index finger in the direction of the field, middle finger points in the direction of the force."
+          ],
+          "criteria": [
+            {
+              "text": "Reasons using Newton's third law: the reading decreases when an upward force acts on the magnet, so the force on the conductor points downwards.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Applies the right-hand rule: a field pointing to the right and a force pointing downwards require the current to flow away from the viewer.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Justifies the result by checking: if the current were towards the viewer, the force would point upwards and the reading would increase.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 3,
+          "text": "The magnetic field is uniform only over a length of $4.6\\,\\text{cm}$ of the conductor. Calculate the magnetic flux density using this and estimate how much the result changes compared with part b.",
+          "hints": [
+            "What length of the conductor belongs in the calculation of the force?",
+            "Only the part of the conductor that is in the field experiences the magnetic force, so $l = 0.046\\,\\text{m}$."
+          ],
+          "answer": {
+            "value": 0.195,
+            "unit": "T",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$B = \\dfrac{k\\,g}{l}$, where $l = 0.046\\,\\text{m}$, because the force acts only on the part that is in the field."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\n\\begin{aligned}\nB &= \\dfrac{k\\,g}{l} \\\\\n&= \\dfrac{8.97 \\cdot 10^{-3}\\,\\text{kg}\\,\\text{m/(A}\\,\\text{s}^2\\text{)}}{0.046\\,\\text{m}} \\\\\n&= 0.19\\,\\text{T}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "The result increases by about $9\\,\\%$ ($0.18\\,\\text{T}$ → $0.19\\,\\text{T}$), so the uncertainty of the length of the conductor is a significant source of error."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "graph": "fy1-3",
+        "math": "fy7-4",
+        "concept": "fy7-4",
+        "communication": "fy7-4",
+        "experiment": "fy1-4"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s14",
+      "title": "Oscilloscope and alternating voltage",
+      "source": "example",
+      "source_note": "The device and the numbers are invented examples. The mains voltage $230\\,\\text{V}$ is the effective voltage of the Finnish grid.",
+      "skills": [
+        "fy7-7",
+        "fy1-3",
+        "fy6-6"
+      ],
+      "text": "A function generator is connected to a $12\\,\\Omega$ resistor. The generator gives a sinusoidal alternating voltage. From the oscilloscope screen it is read that the peak-to-peak value of the voltage (the difference between the largest and the smallest value) is $34.0\\,\\text{V}$ and one period lasts $8.00\\,\\text{ms}$.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 4,
+          "text": "Determine the frequency, the peak value and the effective value of the voltage.",
+          "hints": [
+            "How many periods occur in a second? What part of the peak-to-peak value is the peak value?",
+            "The frequency is $f = \\dfrac{1}{T}$ and for a sinusoidal voltage the effective value is $U = \\dfrac{u_0}{\\sqrt{2}}$."
+          ],
+          "answer": [
+            {
+              "name": "f",
+              "value": 125,
+              "unit": "Hz",
+              "tolerance": 0.02
+            },
+            {
+              "name": "u0",
+              "value": 17.0,
+              "unit": "V",
+              "tolerance": 0.02
+            },
+            {
+              "name": "U",
+              "value": 12.0,
+              "unit": "V",
+              "tolerance": 0.02
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$f = \\dfrac{1}{T}$, $u_0 = \\dfrac{u_\\text{pp}}{2}$ and $U = \\dfrac{u_0}{\\sqrt{2}}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$f = \\dfrac{1}{8.00 \\cdot 10^{-3}\\,\\text{s}} = 125\\,\\text{Hz}$, $u_0 = \\dfrac{34.0\\,\\text{V}}{2} = 17.0\\,\\text{V}$ and $U = \\dfrac{17.0\\,\\text{V}}{\\sqrt{2}} = 12.0\\,\\text{V}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Converts $8.00\\,\\text{ms}$ to seconds; the results are $125\\,\\text{Hz}$, $17.0\\,\\text{V}$ and $12.0\\,\\text{V}$."
+            },
+            {
+              "text": "States that the peak value is half of the peak-to-peak value, because a sine wave is symmetric about zero.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Calculate the average power and the largest instantaneous power of the resistor.",
+          "hints": [
+            "Which value of the voltage describes the same heating by an alternating voltage as a direct voltage? When is the voltage at its largest?",
+            "The average power is $P = \\dfrac{U^2}{R}$ with the effective value, and the largest power is $P_\\text{max} = \\dfrac{u_0^2}{R}$."
+          ],
+          "answer": [
+            {
+              "name": "P",
+              "value": 12.0,
+              "unit": "W",
+              "tolerance": 0.03
+            },
+            {
+              "name": "Pmax",
+              "value": 24.1,
+              "unit": "W",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "The average power is $P = \\dfrac{U^2}{R}$ and the largest instantaneous power is $P_\\text{max} = \\dfrac{u_0^2}{R}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$P = \\dfrac{(12.0\\,\\text{V})^2}{12\\,\\Omega} = 12\\,\\text{W}$ and $P_\\text{max} = \\dfrac{(17.0\\,\\text{V})^2}{12\\,\\Omega} = 24\\,\\text{W}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The results are $12\\,\\text{W}$ and $24\\,\\text{W}$, two significant figures like the resistance."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "States that the largest power is twice the average power, because power is proportional to the square of the voltage and $\\sin^2$ varies between zero and one (mean $\\tfrac12$)."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 3,
+          "text": "Why is the effective value of an alternating voltage not calculated as the mean of the voltage over a period? What does the effective value mean?",
+          "hints": [
+            "What is the mean of a sine wave over one period?",
+            "What happens in the resistor with a direct voltage $U$ compared with the alternating voltage?"
+          ],
+          "criteria": [
+            {
+              "text": "States that the mean of a sinusoidal voltage over one period is zero, because the positive and the negative halves cancel each other; the mean does not tell about the heating power.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "The power depends on the square of the voltage, and a square is always positive; the effective value is the square root of the mean of the square of the voltage.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Defines the effective value: it is the magnitude of the direct voltage that would give the same resistor the same average power.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 4,
+          "text": "The effective value of the mains voltage is $230\\,\\text{V}$ and the frequency is $50\\,\\text{Hz}$. Calculate the peak value of the voltage and the instantaneous value of the voltage $2.0\\,\\text{ms}$ after the zero crossing, when the voltage is rising.",
+          "hints": [
+            "What is the ratio of the peak value to the effective value for a sinusoidal voltage? How is the instantaneous value calculated as a function of time?",
+            "$u = u_0 \\sin(2\\pi f t)$. Note that the angle is in radians, so the angle unit of the calculator must be set correctly."
+          ],
+          "answer": [
+            {
+              "name": "u0",
+              "value": 325,
+              "unit": "V",
+              "tolerance": 0.01
+            },
+            {
+              "name": "u",
+              "value": 191,
+              "unit": "V",
+              "tolerance": 0.02
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$u_0 = \\sqrt{2}\\,U$ and $u(t) = u_0\\sin(2\\pi f t)$."
+            },
+            {
+              "text": "Calculates the angle in radians: $$\n\\begin{aligned}\n2\\pi f t &= 2\\pi \\cdot 50\\,\\text{Hz} \\cdot 0.0020\\,\\text{s} \\\\\n&= 0.63\\,\\text{rad}\n\\end{aligned}\n$$ ($36^\\circ$) and uses the correct angle unit.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$u_0 = \\sqrt{2} \\cdot 230\\,\\text{V} = 325\\,\\text{V}$ and $$\n\\begin{aligned}\nu &= 325\\,\\text{V} \\cdot \\sin(0.63\\,\\text{rad}) \\\\\n&= 191\\,\\text{V}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The results are $325\\,\\text{V}$ and $191\\,\\text{V}$, three significant figures like the effective value $230\\,\\text{V}$; $2.0\\,\\text{ms}$ is converted to seconds."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy7-7",
+        "math": "fy7-7",
+        "communication": "fy7-7"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s15",
+      "title": "Transformer of a phone charger",
+      "source": "example",
+      "source_note": "The device and the numbers are invented examples that correspond to an ordinary charger. The charger is simplified: modern chargers are switch-mode power supplies.",
+      "skills": [
+        "fy7-8",
+        "fy7-7",
+        "fy7-5"
+      ],
+      "text": "A phone charger contains a transformer whose primary coil has $4600$ turns. The charger is connected to a mains socket whose effective voltage is $230\\,\\text{V}$. The effective value of the voltage of the secondary winding of the transformer is $5.0\\,\\text{V}$ and the effective value of the current is $2.0\\,\\text{A}$; rectification and smoothing are ignored. A meter shows that the charger draws from the socket a current whose effective value is $0.052\\,\\text{A}$. The voltage and the current are in phase. The voltage of the secondary coil of the transformer is assumed to be sinusoidal.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "How many turns does the secondary coil have when the transformer is assumed to be ideal with respect to the voltages?",
+          "hints": [
+            "Which quantity in a transformer follows the ratio of the turns?",
+            "The voltages of a transformer are like the numbers of turns: $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$."
+          ],
+          "answer": {
+            "value": 100,
+            "unit": "kierrosta",
+            "tolerance": 0.02
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$, from which $N_2 = N_1\\,\\dfrac{U_2}{U_1}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$N_2 = 4600 \\cdot \\dfrac{5.0\\,\\text{V}}{230\\,\\text{V}} = 100$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$N_2 \\approx 1.0 \\cdot 10^{2}$ turns (a number without a unit); the unit of the voltages cancels."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Calculate the output power and the efficiency of the transformer.",
+          "hints": [
+            "What is the expression for power with alternating current when the voltage and the current are in phase? What is the input power?",
+            "The power is the product of the effective values $P = U I$, and the efficiency is $\\eta = \\dfrac{P_\\text{anto}}{P_\\text{otto}}$."
+          ],
+          "answer": [
+            {
+              "name": "P",
+              "value": 10,
+              "unit": "W",
+              "tolerance": 0.02
+            },
+            {
+              "name": "eta",
+              "value": 83.6,
+              "unit": "%",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$P = U I$ (in phase) and $\\eta = \\dfrac{P_\\text{anto}}{P_\\text{otto}}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$P_\\text{anto} = 5.0\\,\\text{V} \\cdot 2.0\\,\\text{A} = 10\\,\\text{W}$ and $$\n\\begin{aligned}\nP_\\text{otto} &= 230\\,\\text{V} \\cdot 0.052\\,\\text{A} \\\\\n&= 12\\,\\text{W}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$\\eta \\approx 84\\,\\%$, two significant figures like the current $0.052\\,\\text{A}$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "States that the efficiency is below $100\\,\\%$ and that the losses ($2.0\\,\\text{W}$) become internal energy, which is transferred to the surroundings as heat."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 4,
+          "text": "Why does a transformer work only with alternating current? What would happen if the primary coil were connected to a $230\\,\\text{V}$ direct voltage? Why is the core of the transformer made of thin insulated sheets?",
+          "hints": [
+            "What changes in the core of the transformer when an alternating current flows in the primary coil? What about with a direct current?",
+            "Remember that a voltage is induced in the secondary coil only when the flux changes. What limits the current of the primary coil when the flux does not change?"
+          ],
+          "criteria": [
+            {
+              "text": "Explains that the alternating current of the primary coil creates a changing magnetic flux in the core, which induces a voltage in the secondary coil; with a direct current the flux is constant and no voltage is induced.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Concludes that with a direct voltage no back voltage arises in the primary coil, so the current is limited only by the small resistance of the coil wire.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Concludes that the current would grow large and the coil would overheat or the fuse would blow; with alternating current the induced voltage of the coil limits the current.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Mentions that the core is made of thin insulated sheets so that the eddy currents in the core and the losses are smaller.",
+              "tag": "transfer",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 4,
+          "text": "Calculate the peak values of the voltage and the current of the primary coil. Show that the average power calculated with the peak values is the same as the input power in part b.",
+          "hints": [
+            "What is the relationship between the peak value and the effective value in a sinusoidal alternating current?",
+            "In phase $p(t) = u_0 i_0 \\sin^2(\\omega t)$, and the mean of $\\sin^2$ is $\\tfrac12$, so the average power is $\\tfrac12 u_0 i_0$."
+          ],
+          "answer": [
+            {
+              "name": "u0",
+              "value": 325,
+              "unit": "V",
+              "tolerance": 0.01
+            },
+            {
+              "name": "i0",
+              "value": 73.5,
+              "unit": "mA",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$u_0 = \\sqrt{2}\\,U_1$, $i_0 = \\sqrt{2}\\,I_1$ and the average power is $P = \\tfrac12 u_0 i_0$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$u_0 = \\sqrt{2} \\cdot 230\\,\\text{V} = 325\\,\\text{V}$ and $i_0 = \\sqrt{2} \\cdot 0.052\\,\\text{A} = 0.074\\,\\text{A}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$$\n\\begin{aligned}\nP &= \\tfrac12 \\cdot 325\\,\\text{V} \\cdot 0.074\\,\\text{A} \\\\\n&= 12\\,\\text{W}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The peak values are $325\\,\\text{V}$ and $0.074\\,\\text{A}$ (two significant figures for the current), and $12\\,\\text{W}$, the same as in part b."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy7-8",
+        "math": "fy7-8",
+        "communication": "fy7-8",
+        "transfer": "fy7-6"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s16",
+      "title": "A magnet falling in a copper tube",
+      "source": "example",
+      "source_note": "The measurements are invented but realistic; the phenomenon is real.",
+      "skills": [
+        "fy7-6",
+        "fy7-5",
+        "fy4-2"
+      ],
+      "text": "Students dropped a small cylindrical magnet with a mass of $12\\,\\text{g}$ in a vertical tube $1.00\\,\\text{m}$ long. In a plastic tube the falling time of the magnet was $0.45\\,\\text{s}$. In a copper tube with the same inner diameter the falling time was $6.8\\,\\text{s}$. The magnet did not touch the wall of the tube. The resistivity of copper is low, and the copper can be thought of as consisting of nested conducting rings.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "Calculate the falling time in free fall over a distance of $1.00\\,\\text{m}$ and compare it with the result for the plastic tube. What does the comparison tell you?",
+          "hints": [
+            "What kind of motion is it when there are no forces other than gravity?",
+            "In free fall $s = \\tfrac{1}{2}gt^2$, from which $t = \\sqrt{\\dfrac{2s}{g}}$."
+          ],
+          "answer": {
+            "value": 0.452,
+            "unit": "s",
+            "tolerance": 0.02
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$s = \\tfrac12 g t^2$, from which $t = \\sqrt{\\dfrac{2s}{g}}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$t = \\sqrt{\\dfrac{2 \\cdot 1.00\\,\\text{m}}{9.81\\,\\text{m/s}^2}} = 0.45\\,\\text{s}$."
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "In the plastic tube the time is the same as in free fall, so plastic has no effect on the magnet; the slowing effect of copper is due to copper being a conducting material."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Assume that the magnet falls in the copper tube almost the whole way at a constant speed. Calculate the speed and the power at which the potential energy of the magnet becomes internal energy in the tube.",
+          "hints": [
+            "What forces act on the magnet when the speed is constant? At what power does gravity do work?",
+            "At constant speed the magnetic drag force is equal to the weight $mg$. The power of gravity is $P = F v = m g v$."
+          ],
+          "answer": [
+            {
+              "name": "v",
+              "value": 0.147,
+              "unit": "m/s",
+              "tolerance": 0.03
+            },
+            {
+              "name": "P",
+              "value": 17.3,
+              "unit": "mW",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$v = \\dfrac{s}{t}$ and $P = m g v$, because the drag force is equal to the weight."
+            },
+            {
+              "text": "Converts the mass: $m = 12\\,\\text{g} = 0.012\\,\\text{kg}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$v = \\dfrac{1.00\\,\\text{m}}{6.8\\,\\text{s}} = 0.15\\,\\text{m/s}$ and $$\n\\begin{aligned}\nP &= 0.012\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\\\\n&\\;\\cdot 0.147\\,\\text{m/s} \\\\\n&= 17\\,\\text{mW}\n\\end{aligned}\n$$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$v \\approx 0.15\\,\\text{m/s}$ and $P \\approx 17\\,\\text{mW}$, two significant figures."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 4,
+          "text": "Use Lenz's law to explain why the magnet falls slowly in the copper tube. What does the potential energy of the magnet become?",
+          "hints": [
+            "What changes in the wall of the tube at the magnet when the magnet moves?",
+            "An induced current arises in the copper, and its field opposes the change of the flux. What does the current do to the copper?"
+          ],
+          "criteria": [
+            {
+              "text": "As the magnet moves, the flux through the copper of the tube changes, so a voltage is induced in the copper and eddy currents flow along the rings.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Lenz's law: the field of the eddy currents opposes the change of the flux, so a force opposing the motion acts on the magnet and slows the fall.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Concludes that the drag force increases with the speed, so the magnet finally reaches a constant speed at which the drag force is equal to the weight.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Because of the resistance of the copper to the eddy currents, the potential energy becomes internal energy, which is transferred to the surroundings as heat; energy is conserved.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 4,
+          "text": "A longitudinal slit is sawn in the tube and the experiment is repeated. Predict the falling time and justify. Does the slowing change if the magnet is turned the other way round? Describe also how the prediction can be tested.",
+          "hints": [
+            "What kind of paths do the eddy currents have in the slit tube compared with an intact tube?",
+            "Lenz's law does not depend on which pole goes first. What changes when the magnet is turned?"
+          ],
+          "criteria": [
+            {
+              "text": "Predicts that the falling time is clearly shorter than in the intact tube and close to free fall, because the slit cuts the rings of the eddy currents.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Justifies that without a closed path the current cannot circulate around the ring, so the eddy currents are weak and the drag force is small.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Concludes that turning the magnet does not change the slowing: the change of the flux and the opposition to it are the same, only the direction of circulation of the current changes.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "States that the prediction can be tested by measuring the falling time and comparing it with the intact tube; the real falling time is still slightly over $0.45\\,\\text{s}$ in the slit tube.",
+              "tag": "experiment",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy7-6",
+        "math": "fy7-6",
+        "communication": "fy7-6",
+        "experiment": "fy1-4"
       }
     }
   ]
