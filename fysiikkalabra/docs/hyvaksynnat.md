@@ -1289,3 +1289,13 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 307, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "suosituksen mukaan".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 308, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 14.xx (Suomen aikaa), koordinaattorin chat (vihkojen tekstikoot #1163, FY4:n kuvavaihtoehdot #1162)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 309 | #1163 | Vihkojen tekstikoot yhdeksi järjestelmäksi (65.3) ja 58 PDF:n uudelleenrakennus (65.2) | Opettaja 2026-12-07 näki ennen/jälkeen-kuvat (FY1 s. 4, FY5 s. 3, FY8 s. 3; `docs/audits/2026-12-07-vihkojen-tekstikoot/`): koot 12,4/13/14/16/17/18 px → 15/12/10,5/9,3/8,2 pt, Pohjatiedot-rivit eivät katkea, lihavoitu serif-kysymys 9,3 pt:n kokoisena (serif ja viiva erottavat). Kysymys 7: A hyväksyn sellaisenaan, B muutoksia, C en hyväksy. |
+| 310 | #1162 | FY4:n kuvavaihtoehdot (61.2): 12 tehtävää, noin 41 kuvaa | Opettaja 2026-12-07 näki 12 tehtävän kuvat 1280 px:llä (fy4-1 pred-1; fy4-2 L1-06; fy4-3 pred-2, check-1; fy4-5 kertaus, pred-1; fy4-6 kertaus; fy4-10 pred-2, pred-3; fy4-12 pred-3; fy4-14 pred-1, check-1; lista `docs/audits/2026-12-06-kuvavaihtoehdot-fy4.md`). Neljä epäselvää tehtävää (fy4-1 pred-3, fy4-13 L1-08, fy4-4 check-1, fy4-14 pred-3) jäävät tekemättä. Kysymys 8: A hyväksyn kaikki 12 tehtävää. |
+
+Opettajan vastaus sanatarkasti: "A ja A" (kysymys 7: A; kysymys 8: A; tulkinta: kaksi kysymystä, järjestyksessä 7 ja 8).
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 309–310, docs/hyvaksynnat.md`.
