@@ -93,6 +93,23 @@ main h2,main h3,main h4,.theory-h,.example-label,.step-label{break-after:avoid}
 .book-qr{display:flex;gap:4mm;align-items:center;margin:0 0 3mm;padding:2.5mm 3mm;border:1px solid #bbb;border-radius:2mm;break-inside:avoid}
 .book-qr svg{width:21mm;height:21mm;flex:none}.book-qr p{margin:0;font-size:8.5pt!important;line-height:1.35}
 .book-qr .u{font-family:monospace;word-break:break-all}
+/* ONE SIZE SYSTEM (teacher 2026-12-07, B 308; work queue 65.3). Before: a page had 12.4, 13, 14, 16, 17 and 18 px next to each
+   other (Pohjatiedot 17 px, the opening hook 17 px, the question 18 px, the goals list 12.4 px). Now five sizes, all in pt:
+   title 15 / section 12 / subsection 10.5 / text 9.3 (body, lists, boxes, goals, Pohjatiedot, hook, question, example, table)
+   / small 8.2 (captions, tags, the use line of a Pohjatiedot row, the QR note). A box has the text size, the question differs by
+   its serif face and its rule, not by size. */
+main :is(p,li,td,th,summary,.hook,.lead,.question,.prior,.prior li,.prior-link,.prior-name,.prior-use,.learn,.learn li,.example-task,
+  .stop-think,.stop-think p,.worked .step,.worked .step p,blockquote,details.opt,.notice,.kc,.intro-aside,.intro-aside p){font-size:9.3pt!important;line-height:1.34!important}
+main :is(.prior-use,.prior-ref,.prior-tag,.prior-n,figcaption,.fig-cap,.caption,.book-qr p){font-size:8.2pt!important;line-height:1.3!important}
+main .prior-n{line-height:1.6!important}
+main h2.intro-h,.intro-aside h2{font-size:9.3pt!important;line-height:1.3!important}   /* the small caps label of a box: text size, bold, spaced */
+main h3,main h4,main .worked .step-label,main .example-label{font-size:10.5pt!important}
+main .question,main .hook{font-weight:500}
+/* a Pohjatiedot list never breaks in the middle of a row, and a row is never left alone on the next page */
+.prior li,.prior-link,.learn li{break-inside:avoid;orphans:2;widows:2}
+.prior>summary{break-after:avoid}
+.prior>ul{margin:0!important;padding-bottom:1mm!important}
+details.prior{break-inside:avoid}
 """
 
 
