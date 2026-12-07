@@ -1252,3 +1252,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 302, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "Kyllä".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 303, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 304 | #1156 | Yöajon (koko sivusto) layout-virheiden korjaus | Ajastettu koko sivuston fysiikkalabra-ci (2026-12-07 01:04 UTC) epäonnistui layout-tarkistuksissa (svg-image 12 sivulla, svg-text 5 sivulla). Syy: regressio, 4.12. (raster-svg `padding:0` + `overflow:hidden`) ja 5.12. (`clip-path` koko svg:lle). Korjaus (`templates/site.css`, `scripts/check_layout.py`): leikkaus siirretty svg:ltä `<image>`-elementille, svg `overflow:visible`, tarkistus sallii raster-etiketin 0,4 rem ylityksen; lukujen lähteitä ei muutettu. Opettaja 2026-12-07 näki ennen/jälkeen-kuvat (`docs/audits/2026-12-07-yoajo-layout-kuvat/`; ainoa näkyvä ero fy3-15:n leikkautunut "= 100 MW" -etiketti, joka on nyt ehjä; fy1-1 hero ja fy4-5 pikselitarkasti samat) ja vastasi kysymykseen "hyväksytkö korjauksen": "Kyllä". Yhdistäminen yksin kun CI on vihreä (jaettu muutos). |
+
+Opettajan vastaus sanatarkasti: "Kyllä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 304, docs/hyvaksynnat.md`.
