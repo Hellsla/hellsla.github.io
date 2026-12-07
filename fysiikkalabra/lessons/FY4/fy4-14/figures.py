@@ -118,8 +118,8 @@ def _phase(f, ox, title, Fv_k, a_k, vlen, m=80.0):
     if vlen: vline(f, ox + 150, 70, 70 + vlen)
     else: f.tex(ox + 100, 148, r"v = 0", "middle", MUTED)
     cx, cy, w, h = ox + 92, 262, 64, 38
-    d = FBD(f, 0.12, body=(cx, cy, w, h), m=m, a=(0, -a_k * g))
-    d.force("G", (0, -G), (cx, cy), "gravity", lab=(22, -2))
+    d = FBD(f, 0.085, body=(cx, cy, w, h), m=m, a=(0, -a_k * g))
+    d.force("G", (0, -G), (cx, cy), "gravity", lab=(-24, -2) if mode == "extra" else (22, -2))
     if Fv_k: d.force("F_v", (0, Fv_k * G), (cx - 16, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-30, 0), push=True)
     d.draw()
     if a_k: d.motion(r"\overline{a}", (0, -1), (ox + 168, 246), 22 + 40 * a_k)
@@ -170,7 +170,7 @@ def _rise(f, ox, title, rising):
     vline(f, ox + 170, 120 if rising else 70, 70 if rising else 120)
     cx, cy, w, h = ox + 120, 252, 64, 40
     d = FBD(f, 16.0, body=(cx, cy, w, h), m=m, a=(0, ay))
-    d.force("G", (0, -G), (cx, cy), "gravity", lab=(22, -2))
+    d.force("G", (0, -G), (cx, cy), "gravity", lab=(-24, -2) if mode == "extra" else (22, -2))
     if rising: d.force("F_v", (0, -Fv), (cx - 18, cy - h / 2), "drag", v_rel=(0, 1), tex=r"\overline{F}_\text{v}", lab=(-30, 0), push=True)
     else: d.force("F_v", (0, Fv), (cx - 18, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-30, 0), push=True)
     d.draw()
@@ -203,7 +203,7 @@ def _chute(f, ox, title, Fv_k, vlen, stage):
     vline(f, ox + 150, 70, 70 + vlen)
     cx, cy, w, h = ox + 86, 372, 60, 38
     d = FBD(f, 0.06, body=(cx, cy, w, h), m=m, a=(0, ay))
-    d.force("G", (0, -G), (cx, cy), "gravity", lab=(22, -2))
+    d.force("G", (0, -G), (cx, cy), "gravity", lab=(-24, -2) if mode == "extra" else (22, -2))
     if stage == 0: d.force("F_v", (0, Fv_k * G), (cx - 16, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-30, 0), push=True)
     else: d.force("F_v", (0, Fv_k * G), (cx - 16, cy - h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-30, 12))
     d.draw()
@@ -363,11 +363,11 @@ def _steady(name, desc, mode):
     f = Fig(f"fy414-check-{name}", 300, desc, width=300, size=30)
     cx, cy, w, h = 130, 150, 64, 38
     kw = {"a": (0, 0)} if mode == "equal" else {}
-    d = FBD(f, 0.12, body=(cx, cy, w, h), m=m, wrong=None if mode == "equal" else "a deliberate distractor of a choice", **kw)
-    d.force("G", (0, -G), (cx, cy), "gravity", lab=(22, -2))
+    d = FBD(f, 0.085, body=(cx, cy, w, h), m=m, wrong=None if mode == "equal" else "a deliberate distractor of a choice", **kw)
+    d.force("G", (0, -G), (cx, cy), "gravity", lab=(-24, -2) if mode == "extra" else (22, -2))
     fv = {"equal": 1.0, "weight": 0, "more": 1.5, "extra": 1.0}[mode]
     if fv: d.force("F_v", (0, fv * G), (cx - 16, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-30, 0), push=True)
-    if mode == "extra": d.force("F", (0, -0.6 * G), (cx + 16, cy + h / 2), "other", lab=(22, 6))
+    if mode == "extra": d.force("F", (0, -0.6 * G), (cx + 22, cy + h / 2), "other", lab=(24, 6))
     d.draw()
     d.motion(r"\overline{v}", (0, -1), (240, 100), 80)
     return f.svg()
