@@ -1308,3 +1308,13 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 309–310, docs/hyvaksynna
 
 Opettajan vastaus sanatarkasti: "A".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 311, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 16.xx–17.xx (Suomen aikaa), koordinaattorin chat (#1159 katselmointi, vihkojen painike, aina 4 vaihtoehtoa)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 312 | #1159 | YO 63.3: FY7:n yo-tehtävät (fy9-magnetismi-valo s10–s16), katselmointien hoito | Koordinaattori kertoi (kysymys 3), että yksikön vanhoja katselmointeja ei voi siirtää (`carry-item unit` kieltäytyy: hyväksytyn version hash ei ole git-historiassa; `approve-text` ei tunnista yksiköitä). Vaihtoehto A: tekijä ajaa rajatun uudelleenkatselmoinnin vain s10–s16-tehtävien diffille (tiede, pedagogiikka, visuaalinen; fi, en, fi-easy; Sonnet; ei täyttä katselmointia). Opettajan vastaus sanatarkasti: "3 A". |
+| 313 | — (työjono 65.4) | "Lataa nidontaarkit (PDF)" -painikkeen poisto | Opettajan pyyntö (välitetty #1159:n tekijän kautta, ei hyväksyntä): painike pois, "ei käyttöä". Koordinaattori kysyi (kysymys 11): A poistetaan vain painike (lang `download_a4` fi, fi-easy, en; vihkot-sivun linkki), nidonta-PDF:t ja niiden rakennus jäävät; B painike ja PDF:t ja build-vaihe pois; C ei poisteta. Opettajan vastaus sanatarkasti: "A poistetaa vaa painike". Tulkinta: vaihtoehto A. |
+| 314 | — (työjono 61.1b, 61.2–) | Kuvavaihtoehtoiset monivalinnat: aina 4 vaihtoehtoa | Opettajan pyyntö (välitetty #1159:n tekijän kautta, ei hyväksyntä): kuvavaihtoehtoisiin monivalintoihin (`layout: "figures"`, kohta 61; esim. FY1 fy1-5) aina 4 vaihtoehtoa, lisää yksi uskottava väärä vaihtoehto (teksti ja kuva) jokaiseen, koskee FY1-pilottia (61.1b) ja kaikkia 61.2– kurssi-PR:iä; uudet kuvat vaativat opettajan hyväksynnän. Koordinaattori kysyi (kysymys 10): A kyllä, B ei, C vain osaan. Opettajan vastaus sanatarkasti: "kysymys 10: joo". Tulkinta: A. |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 312–314, docs/hyvaksynnat.md`.
