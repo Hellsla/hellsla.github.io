@@ -140,3 +140,11 @@ painiketta (343–554 px): luvut tulevat näkyviin vasta kun ne on kierretty.
 nousee 1 044 → noin 575 px (1280) ja 1 416 → 740 px (360)), kortit ennallaan, ja toteutus osana 66.2:ta. Vastausten
 jälkeen koordinaattori kirjaa toteutuskohdat 68.1– (jaettu: `build.py`, `site.css`, `test_home.py`); ennen sitä
 mitään ei toteuteta.
+
+## 6. Päätökset 2026-12-07: K1–K6 A (B 319)
+
+Opettaja vastasi koordinaattorin chatissa sanatarkasti "A" kysymysten K1–K6 esitykseen ("kaikki A tai poikkeukset");
+koordinaattori välitti vastauksen ja kirjaa B 319:n mainiin `docs/hyvaksynnat.md`:hen omalla md-PR:llään (tämä
+kirjaus on koordinaattorin ilmoitus, ei itse hyväksyntä). Päätökset: K1 A, K2 A, K3 A, K4 A, K5 A, K6 A. Toteutus
+tehdään jaettuna PR:nä kohdan 66.2 kanssa; mockup A:n kuvat hyväksytään opettajalla ennen yhdistämistä kuten
+66.2:ssa.
