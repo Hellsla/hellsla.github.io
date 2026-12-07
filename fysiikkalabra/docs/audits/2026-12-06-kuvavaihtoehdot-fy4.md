@@ -9,6 +9,8 @@ Jokaiselta kysyttiin suunnitelman kolme ehtoa: (1) vaihtoehdot eroavat piirrett�
 saa eri kuvan, (3) kuva ei kerro oikeaa vastausta eikä korvaa ajattelua. Vaihtoehdon teksti, järjestys, `reveal`,
 `justify` ja palautteet eivät muutu.
 
+**Sääntö: kuvavaihtoehtoisessa monivalinnassa on aina 4 vaihtoehtoa** (opettaja 2026-12-07, kysymys 10). Kolmen vaihtoehdon tehtäviin (fy4-3 `pred-2` ja `check-1`, fy4-5 `kertaus` ja `pred-1`, fy4-6 `kertaus`, fy4-10 `pred-2` ja `pred-3`) lisättiin yksi uskottava väärä vaihtoehto omine kuvineen ja palautteineen (viimeiseksi; muu ennallaan). **Tukivoima N** piirretään kosketuspisteestä pinnalta pinnasta poispäin (opettaja 2026-12-07, fy4-6 `kertaus`).
+
 ## Valitut: 12 tehtävää (luvun `inquiry.json`; rivi 2 on tehtäväpankin tehtävä)
 
 | # | Tehtävä | Vaihtoehdot ja kuvat | Miksi sopii |
