@@ -415,6 +415,7 @@ Numero 63, koska 62 on varattu avoimessa PR:ssä #1139 (Tarjousapuri). Kaikki te
 
 ## 65. Vihkojen kansikuvitus (16c; opettaja 2026-12-06, B 293; selvitys `docs/audits/2026-12-06-vihkojen-kansikuvitus.md`, luonnos-PR #1146 FY1–FY8 osan 1 kuvista)
 Jaettu muutos (`scripts/print_book.py`, `assets/shared/`): yksin, yhdistetään ensin. Jokaisen osan etukanteen oma SVG-kuvitus (29 osaa, sama kuva fi- ja en-kannessa), kaikki samaa piirrostyyliä (paletti `#1a4b2e`, `#d76a10`, `#dfe6d5`, `#7d9a86`, kansi `#f7f3ec`, viewBox `0 0 220 180`), sisältölohko 55 px ylemmäs, osat rakennetaan uudelleen. Hyväksyttyinä FY3-, FY6-, FY7- ja FY8-osan 1 kuvat; FY1, FY2, FY4 ja FY5 piirretty uudelleen (#1146, odottaa opettajan palautetta); muut 25 kuvaa opettajalle ennen yhdistämistä. Canva-lupa (`.claude/settings.json`) vain opettajan erillisellä sanalla.
+- 65.2 Vihkojen PDF-osien uudelleenrakennus (58 PDF, `print_book.py --publish`, kuvitettu kansi; 65.1 #1158 jälkeen, erillinen PR, `booklets/` jaettu): ei Varattu.
 
 65.3 Vihkojen tekstikoot yhdeksi järjestelmäksi (opettaja 2026-12-07, B 308): vihkon sivulla vähintään neljä fonttikokoa; laatikon luettelo ("Tällä tunnilla opit") pienempi kuin Pohjatiedot-luettelo ja leipäteksti, serif-kysymys vielä isompi. Yhtenäistä otsikko / leipäteksti / laatikko / kysymys; Pohjatiedot-lista ei katkea kesken. Jaettu (`scripts/print_book.py`), Sonnet-tekijä, kuvat opettajalle ennen yhdistämistä; tehdään samaan aikaan 65.2:n kanssa (58 PDF:n rakennus vain kerran). Ei aloitettu.
 

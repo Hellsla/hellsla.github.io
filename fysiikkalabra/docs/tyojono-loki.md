@@ -911,3 +911,6 @@ Restyle "Bento 3", vaihe 1b (`docs/audits/2026-12-06-restyle-vaihe0.md`). Etusiv
 
 ## §68.1 Yöajon layout-virheet 2026-12-07 (PR #1156)
 Ajastettu ajo 47726569135 (01:04 UTC) epäonnistui layout-jobeissa: 11 sivun rasterikuvan laatikko (`svg-image`) ja viiden sivun kuvan etiketti (`svg-text`). Syy: `site.css`:n sääntö `article svg:has(> image){padding:0;overflow:hidden}` (b9f55765, 2026-12-04) poisti 0,4 rem:n täytteen, joka oli peittänyt lähteiden kuvan pienen ylityksen (x/leveys 3–10 yksikköä yli 600) ja reunan lähellä olevat etiketit; `clip-path` koko svg:llä (55f5c2e9, 2026-12-05) leikkasi lisäksi etiketin (fy3-15 "= 100 MW"). Ei #1140/#1151. Korjaus: leikkaus kuvan omalle elementille (`>image{clip-path}`), svg `overflow:visible`; `check_layout.py` mittaa kuvan leikatun osan ja sallii etiketin 0,4 rem ylityksen. Löydökset: `docs/audits/2026-12-07-yoajo-layout-virheet.md`.
+
+## 65.1 Vihkojen kansikuvitus, vaihe 1 (2026-12-07)
+`print_book.py`: osan etukanteen `assets/shared/vihkokuvitus/<kurssi>-osa<k>.svg` vain jos tiedosto on (ei koskaan toisen osan kuvaa); sisältölohko 55 px (rule-marginaali 30 → 15,45 mm). Kansilla 8 hyväksyttyä osan 1 kuvaa. 21 uutta kuvaa vain `docs/audits/2026-12-07-kansikuvitus-uudet/` (odottavat B-kirjausta).
