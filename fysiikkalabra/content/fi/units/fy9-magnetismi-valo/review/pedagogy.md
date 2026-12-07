@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9c1066242f8d9ba9
+CONTENT-HASH: 7c3b21f3ad5ed15b
 
-Delta review of tasks s10–s16 (previously PASSed at 02ea8484 and b57f894d). This round covers only the second small layout change: in s16 part b the Sijoitus power block is split over two rows, and in s14 "Yleisiä virheitä" d the inline formula no longer has \cdot before sin. The rest is unchanged and not re-reviewed.
+Delta review of tasks s10-s16 (previously PASSed at 02ea8484, b57f894d and fadf5024). This round covers only the formula re-breaks for layout margins and the added intermediate rows in solutions.md and tasks.json rubric details since fadf5024 (fi text). The rest of the unit is unchanged and was not re-judged. Prose meaning is untouched.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- The unit-bearing intermediate rows (kg m/s over C T; kg m/(A s^2)) are correct but dense for some 16-year-olds; the symbolic row above them carries the reasoning, so this is acceptable.
 
 ## Checked
-- s16 b: the split keeps the product readable; the continuation row starts with an aligned multiplication sign, values and units unchanged, the answer 17 mW still follows.
-- s14 d: "325 V sin(0.63)" reads naturally for a 16–19-year-old, the meaning is unchanged, and the common mistake (calculator in degrees or radians) is still clear.
-- Same change in all three languages; no wording or numeric difference.
+- Added rows (symbolic form, then numerator/denominator products, then result) help: they show where the numbers come from. Values verified: m v = 4.98e-21, e B2 = 8.01e-20, 2 dm v = 9.96e-22, k g = 8.97e-3; results 62 mm, 12 mm, 0.179 T, 0.195 T match.
+- Model solutions remain complete and in the 7-step form; the diagram or sketch order is unchanged.
+- Rubric rows stay readable: display blocks inside criteria are split cleanly around "ja"/"and", with the full stop after the block.
+- Long sums (v_i U_i, I_i dm_i) now one term per row, easier to check.
+- Common-mistake and accepted-alternative lines with display blocks read correctly.

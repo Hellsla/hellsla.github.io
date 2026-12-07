@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 3e2ea15e93e00570
+CONTENT-HASH: b10ed4a4fc3944f3
 
-Scope: delta review of tasks s10-s16 (previously PASSed at 02ea8484 and again for the first layout re-break at b57f894d). This round covers only the second small layout change: s16 b power block split over two rows, and the s14 "common mistakes" d inline formula without the dot before sin. The rest is unchanged.
+Delta review of s10-s16 (previously PASSed at 02ea8484, b57f894d and fadf5024). This round covers only the margin re-breaks and added intermediate rows since fadf5024; the rest is unchanged and not re-judged.
 
 ## Blocking
 
@@ -13,8 +13,10 @@ None.
 
 ## Checked
 
-- Diff b57f894d..HEAD touches only solutions.md; no number, unit or meaning changed.
-- s16 b: 0.012 kg * 9.81 m/s^2 * 0.147 m/s split with "&\;\cdot" on the second row; the product is unchanged.
-- s14: u = 325 V sin(0.63) = 3.6 V; multiplication by juxtaposition before a function is standard and acceptable.
-- Formulas identical across fi, en and fi-easy apart from decimal comma/point.
-- practice.py check units/fy9-magnetismi-valo: OK (16 tasks, 247 points) in all three languages.
+- s12: m v = 3,32e-26 * 1,5e5 = 4,98e-21 kg m/s; e B2 = 1,602e-19 * 0,50 = 8,01e-20 C T; r = 0,0622 m = 0,062 m; 2 dm v = 9,96e-22; dx = 0,0124 m = 0,012 m. Units: kg m/s over C T (T = kg/(C s)) gives m.
+- s13: k g = 0,914e-3 * 9,81 = 8,97e-3 kg m/(A s^2); /0,050 = 0,179 T; /0,046 = 0,195 T; factor 1/0,92 = 1,09 consistent. Units correct in every row.
+- s11 and s13 sums: one term per row, terms identical to before (9,495 and 12,405 recomputed).
+- s10 P blocks (0,051 W; 12 W; 17 mW), s14, s15 blocks: values and units unchanged, only line breaks.
+- 36 deg = 360 * 50 * 0,0020 correct; 3,6 V is the degree-mode error value, meaning unchanged.
+- Formulas identical across fi/en/fi-easy apart from decimal comma/point.
+- `python3 scripts/practice.py check units/fy9-magnetismi-valo` OK for all three (16 tasks, 247 points).
