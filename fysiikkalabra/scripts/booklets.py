@@ -99,7 +99,7 @@ def size_text(n, lang):
 
 def body(T, lang, titles, icon):
     """The page's <main> content. titles = {course: title in this language}; icon(course) -> the module's icon <img>.
-    One row for each course with a line for each of its parts: the part, its chapters, pages, sheets and size, and the two files."""
+    One row for each course with a line for each of its parts: the part, its chapters, pages, sheets and size, and the A5 file (the stapling file's download button was removed, B 313)."""
     rows, course = "", None
     for c, e, own in books(lang):
         if c != course:
@@ -108,12 +108,10 @@ def body(T, lang, titles, icon):
             course = c
         label = T("booklets.part", course=c, k=e["part"], n=e["parts"], a=e["first"], b=e["last"])
         meta = T("booklets.part_meta", pages=e["pages"], sheets=e["sheets"], size=size_text(e["bytes"], lang))
-        name_a5, name_a4 = name(e["course"], e["lang"], e["part"]), name(e["course"], e["lang"], e["part"], True)
+        name_a5 = name(e["course"], e["lang"], e["part"])
         rows += (f'<li class="booklet-part"><div class="booklet-part-text"><span class="booklet-part-name">{esc(label)}</span>'
                  f'<span class="booklet-meta">{esc(meta)}</span></div><span class="booklet-gets">'
                  f'<a class="booklet-get" href="{PUBLISHED}/{name_a5}" download type="application/pdf">{esc(T("booklets.download_a5"))}'
-                 f'<span class="visually-hidden"> {esc(label)}</span></a>'
-                 f'<a class="booklet-get" href="{PUBLISHED}/{name_a4}" download type="application/pdf">{esc(T("booklets.download_a4"))}'
                  f'<span class="visually-hidden"> {esc(label)}</span></a></span></li>')
     if course:
         rows += '</ul></li>'
