@@ -118,7 +118,7 @@ def _phase(f, ox, title, Fv_k, a_k, vlen, m=80.0):
     if vlen: vline(f, ox + 150, 70, 70 + vlen)
     else: f.tex(ox + 100, 148, r"v = 0", "middle", MUTED)
     cx, cy, w, h = ox + 92, 262, 64, 38
-    d = FBD(f, 0.12, body=(cx, cy, w, h), m=m, a=(0, -a_k * g))
+    d = FBD(f, 0.085, body=(cx, cy, w, h), m=m, a=(0, -a_k * g))
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(22, -2))
     if Fv_k: d.force("F_v", (0, Fv_k * G), (cx - 16, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-30, 0), push=True)
     d.draw()
@@ -342,9 +342,48 @@ def hyppy_vt_points():
         ax.point(t, v, COLD)
     return f.svg()
 
+# Kuvavaihtoehdot (work queue 61.3): options of Ennuste 1 (four (t, v) graphs, same axes without numbers) and of Tarkista 1
+# (four force diagrams of a skydiver at a steady speed, same base). Only the asked difference varies.
+def _pred_option(name, desc, f_of_x):
+    f = Fig(f"fy414-pred-{name}", 300, desc, width=300, size=30)
+    ax = Axes(f, (60, 250), (250, 40), x=(0, 1), y=(0, 1), xticks=[], yticks=[], xlabel=r"t", ylabel=r"v", grid=False, origin_label=False)
+    ax.curve(f_of_x, 0, 1, INK)
+    return f.svg()
+
+
+def pred_levels(): return _pred_option("levels", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Käyrä alkaa origosta, nousee aluksi jyrkästi ja loivenee vähitellen vaakasuoraksi.", lambda x: 0.8 * math.tanh(4 * x))
+def pred_line(): return _pred_option("line", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Suora alkaa origosta ja nousee tasaisesti kuvaajan oikeaan yläreunaan.", lambda x: 0.95 * x)
+def pred_peak(): return _pred_option("peak", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Käyrä alkaa origosta, nousee huippuun vaaka-akselin keskivaiheilla (noin kahden viidenneksen kohdalla) ja laskee sitten lähes nollaan.", lambda x: 0.8 * math.sin(math.pi * x ** 0.75 * 0.97) if x < 1 else 0)
+def pred_flat(): return _pred_option("flat", "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla nopeus v, ilman lukuarvoja. Vaakasuora viiva alkaa pystyakselilta keskikorkeudelta ja jatkuu samalla korkeudella oikealle.", lambda x: 0.6)
+
+
+def _steady(name, desc, mode):
+    """An option of Tarkista 1: a skydiver falling belly down at a steady speed, the diagram only (body, velocity, forces)."""
+    m = 80.0; G = m * g
+    f = Fig(f"fy414-check-{name}", 300, desc, width=300, size=30)
+    cx, cy, w, h = 130, 150, 64, 38
+    kw = {"a": (0, 0)} if mode == "equal" else {}
+    d = FBD(f, 0.085, body=(cx, cy, w, h), m=m, wrong=None if mode == "equal" else "a deliberate distractor of a choice", **kw)
+    d.force("G", (0, -G), (cx, cy), "gravity", lab=(22, -2))
+    fv = {"equal": 1.0, "weight": 0, "more": 1.5, "extra": 1.0}[mode]
+    if fv: d.force("F_v", (0, fv * G), (cx - 16, cy + h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-30, 0), push=True)
+    if mode == "extra": d.force("F", (0, -0.6 * G), (cx + 26, cy + h / 2), "other", lab=(40, 34))
+    d.draw()
+    d.motion(r"\overline{v}", (0, -1), (240, 100), 80)
+    return f.svg()
+
+
+SKY = "Vaihtoehto: hyppääjän voimakuvio, hyppääjä suorakulmiona, ja sen vieressä sininen nopeusnuoli alas. Paino G alkaa keskipisteestä ja osoittaa alas"
+def check_equal(): return _steady("equal", SKY + ", ja ilmanvastus F_v alkaa alapinnasta ja osoittaa ylös; nuolet ovat yhtä pitkät.", "equal")
+def check_weight(): return _steady("weight", SKY + ". Muita nuolia ei ole.", "weight")
+def check_more(): return _steady("more", SKY + ", ja ilmanvastus F_v alkaa alapinnasta ja osoittaa ylös; se on painoa pidempi.", "more")
+def check_extra(): return _steady("extra", SKY + ", ilmanvastus F_v alapinnasta ylös yhtä pitkänä kuin paino, ja lisäksi voima F alapinnasta alas, noin kuusikymmentä prosenttia painon pituudesta.", "extra")
+
 
 FIGURES = {"hero": hero, "pudotus": pudotus, "vt": vt, "ylos": ylos, "varjo": varjo, "esimerkki": esimerkki,
            "valitse-a": valitse_a, "valitse-b": valitse_b, "valitse-c": valitse_c, "valitse-d": valitse_d,
+           "pred-levels": pred_levels, "pred-line": pred_line, "pred-peak": pred_peak, "pred-flat": pred_flat,
+           "check-equal": check_equal, "check-weight": check_weight, "check-more": check_more, "check-extra": check_extra,
            "malli-alas": malli_alas, "ex-tangentti": ex_tangentti, "hyppy-vt-points": hyppy_vt_points}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
@@ -359,5 +398,13 @@ REUSE = {
     "valitse-d": "safe: a wrong option (air resistance missing) for diagram selection",
     "malli-alas": "reveals: the model diagram of a ball thrown down faster than its terminal speed (shown after the attempt)",
     "hyppy-vt-points": "safe: (t, v) points of a skydiver falling before the canopy opens, no curve drawn; no mass, acceleration or force given",
+    "pred-levels": "safe: one option of Ennuste 1 (a (t, v) curve rising steeply and levelling off, no numbers), no verdict",
+    "pred-line": "safe: one option of Ennuste 1 (a straight rising (t, v) line, no numbers), no verdict",
+    "pred-peak": "safe: one option of Ennuste 1 (a (t, v) curve with a peak and a fall, no numbers), no verdict",
+    "pred-flat": "safe: one option of Ennuste 1 (a constant (t, v) line from the start, no numbers), no verdict",
+    "check-equal": "safe: one option of Tarkista 1 (weight and air resistance of equal length), no verdict",
+    "check-weight": "safe: one option of Tarkista 1 (the weight only), no verdict",
+    "check-more": "safe: one option of Tarkista 1 (air resistance longer than the weight), no verdict",
+    "check-extra": "safe: one option of Tarkista 1 (weight, equal air resistance and an extra downward force), no verdict",
     "ex-tangentti": "safe: a (t, v) curve with a tangent on a grid; the slope is not given",
 }

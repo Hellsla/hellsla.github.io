@@ -1,17 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 6b203ae8e7ceaad3
+CONTENT-HASH: 03cb0250337387b8
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:44 — "ulkopuolinen voima (voima tulee systeemin ulkopuolelta) $\overline{F}_{BA}$" puts the explanation between the term and its symbol, so the symbol seems to belong to the bracket. Fix: "B:n työntö $\overline{F}_{BA}$ on ulkopuolinen voima, eli se tulee systeemin ulkopuolelta, ja se vaikuttaa A:han."
-- lesson.md:44 — the paragraph still holds three ideas (A as system, A+B as system, why the pair does not cancel). Split it after "Se piirretään A:n voimakuvioon." "systeemi" is still not bold on first use.
-- The earlier note stands: no task practises the choice of system, so the subsection stays a preview.
+- lesson.md "Kaksi tapaa valita systeemi" — system, internal and external forces go beyond the slot ("täydellisiä voimakuvioita ei vielä tehdä") and are the densest paragraph (about 130 words) — move it to a closed box or split the paragraph.
+- lesson.md tug-of-war photo — placed in the first-law section, but it illustrates a pull pair (third law) and its caption names no force — move it to "Voima ja vastavoima" and name the pair in the caption, or drop it.
+- inquiry.json check-3 — a full two-force draw task with an optional third-law continuation is more than the plan ("identify") asks; keep it but mark the continuation as extra so the criteria do not feel mandatory.
+- inquiry.json exp-1 question — the 9,0 m step needs F·s constant, which the lesson never names; fine as inquiry, but hint 1 could say "kokeile jakaa tai kertoa" for S2 readers.
+- inquiry.json pred-2 — reveal is after theory, while the data task (Kahden kärryn törmäys) already answers it; reveal after "tormays" instead.
 
 ## Checked
-- The diff in lesson.md adds two plain-language glosses ("voima tulee systeemin ulkopuolelta", "ne vaikuttavat systeemin sisällä"). They answer my earlier fi-easy note, add no new idea and give no answer a task needs.
-- "Siksi kun systeemi on A ja B yhdessä" now ties the conclusion to the chosen system. The confusing "Vasta nyt" sentence is gone.
-- The solution in inquiry.json: the added sentence says that $\overline{F}_{\text{PA}}$ acts on the hook (the car) and so is not in the trailer's diagram. This names the third-law partner force without naming the answer, and the diagram comes before the formula.
-- The new wording is shorter than before in its context. Finnish and glossary terms are consistent.
-- The figure systeemit is unchanged and teacher-approved. The earlier PASS stands for everything else.
+- Opening question (curling stone) is answered by the sim trend and the first-law text only after commitment; hook, optional retrieval, two predictions, one experiment, one data task: one-hour load.
+- Pred-1 is refutable: four surfaces measured, the student sees sliding distance double as friction halves; frictionless case is called a thought experiment and model values are named as such.
+- Pred-2 option figures are needed and give no verdict; the sensor graph (fy4-3/anturit) is needed to answer and legible at 390 px; "Esimerkkiaineisto" is marked.
+- Wrong-option feedback repairs the misconception (voima kuluu loppuun, massa = suurempi voima, paino–tukivoima pari) rather than restating the answer.
+- Sim at 390 px: picture, graph, force diagram, readout; boxes behind Käyttöohje, Mallin oletukset, Laskennan selitys.
+- Worked example (kone) in seven stages, diagram before equation; check-2 distractors are real misconceptions.
+- Explain criteria (Johtopäätös, Piirrä itse) are observable; a draw task exists.
+- Finnish and terms (jatkavuuden laki, voima ja vastavoima, inertia) fine; exercises not judged.

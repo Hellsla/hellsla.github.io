@@ -363,8 +363,98 @@ def malli_lamppu():
     return f.svg()
 
 
+# ---------------------------------------------------------------- the options of two multiple-choice tasks (shown by id from inquiry.json)
+# pred-2: the forces of the colliding carts, drawn as two force diagrams of the interaction only (lengths vary); check-1: the
+# forces on a crate carried at constant velocity by a conveyor belt (the horizontal force varies). Same base in every option.
+def _cart_option(fid, label, la, lb):
+    """Cart A (light) and cart B (heavy) during the collision, each alone: the force of the other cart on it, drawn at the
+    contact face. la, lb: the drawn lengths of the force on A and on B."""
+    f = Fig(fid, 250, label)
+    wrong = None if la == lb else "the two forces of an interaction pair differ in length"
+    f.tex(40, 28, r"\text{kärry A}", "start", MUTED); f.tex(40, 138, r"\text{kärry B}", "start", MUTED)
+    f.line(16, 112, 584, 112, RULE, 1.5, "6 6")
+    a = FBD(f, 1.0, body=(250, 70, 100, 44), a_dir=(-1, 0), wrong=wrong)
+    if la: a.force("F_BA", (-la, 0), (300, 70), "applied", push=True, tex=r"\overline{F}_{\text{B A}}", lab=(0, -26))
+    a.draw()
+    b = FBD(f, 1.0, body=(370, 190, 140, 56), a_dir=(1, 0), wrong=wrong)
+    b.force("F_AB", (lb, 0), (300, 190), "applied", push=True, tex=r"\overline{F}_{\text{A B}}", lab=(0, -26))
+    b.draw()
+    return f.svg()
+
+
+def opt_cart_b_larger():
+    return _cart_option("fy43-oc-b", "Vaihtoehto: kärryjen törmäys, kumpikin kärry omana voimakuvionaan. Kevyeen kärryyn A kohdistuva B:n voima "
+                        "F B A osoittaa vasemmalle ja on pidempi nuoli; raskaaseen kärryyn B kohdistuva A:n voima F A B osoittaa oikealle "
+                        "ja on lyhyempi nuoli.", 110, 55)
+
+
+def opt_cart_a_larger():
+    return _cart_option("fy43-oc-a", "Vaihtoehto: kärryjen törmäys, kumpikin kärry omana voimakuvionaan. Kevyeen kärryyn A kohdistuva B:n voima "
+                        "F B A osoittaa vasemmalle ja on lyhyempi nuoli; raskaaseen kärryyn B kohdistuva A:n voima F A B osoittaa oikealle "
+                        "ja on pidempi nuoli.", 55, 110)
+
+
+def opt_cart_equal():
+    return _cart_option("fy43-oc-eq", "Vaihtoehto: kärryjen törmäys, kumpikin kärry omana voimakuvionaan. Kevyeen kärryyn A kohdistuva B:n voima "
+                        "F B A osoittaa vasemmalle ja raskaaseen kärryyn B kohdistuva A:n voima F A B oikealle; nuolet ovat "
+                        "yhtä pitkät.", 80, 80)
+
+
+def opt_cart_a_only():
+    return _cart_option("fy43-oc-0", "Vaihtoehto: kärryjen törmäys, kumpikin kärry omana voimakuvionaan. Kevyeen kärryyn A ei ole piirretty "
+                        "voimaa; raskaaseen kärryyn B kohdistuva A:n voima F A B osoittaa oikealle.", 0, 80)
+
+
+def _crate_option(fid, label, kind):
+    """A crate on a horizontal belt, its force diagram: weight and the belt's normal force, and a horizontal friction force
+    of the belt on the crate that is absent, forward or backward."""
+    f = Fig(fid, 250, label)
+    cx, cy, w, h = 300, 120, 130, 70
+    f.rect(120, cy + h / 2, 360, 14, METAL_EDGE, INK, 2)
+    for x in (130, 470): f.circle(x, cy + h / 2 + 7, 13, ALUMINIUM, INK, 2)
+    wrong = {"none": None, "fwd": "a forward friction force on a crate that does not slide relative to the belt",
+             "back": "a backward friction force on a crate that does not slide relative to the belt",
+             "both": "friction forces on a crate that does not slide relative to the belt"}[kind]
+    d = FBD(f, 1.0, body=(cx, cy, w, h), a_dir=(0, 0), wrong=wrong)
+    d.force("G", (0, -90), (cx, cy), "gravity", lab=(22, -6))
+    d.force("N", (0, 90), (cx + 30, cy + h / 2), "normal", surface=0, lab=(24, 6))
+    if kind == "fwd":
+        d.force("F_mu", (60, 0), (cx + w / 2, cy + h / 2), "friction", surface=0, lab=(18, 16))
+    if kind == "back":
+        d.force("F_mu", (-60, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, lab=(-18, 16))
+    if kind == "both":
+        d.force("F_mu1", (60, 0), (cx + w / 2, cy + h / 2), "friction", surface=0, lab=(18, 16), tex=r"\overline{F}_{\mu 1}")
+        d.force("F_mu2", (-60, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, lab=(-18, 16), tex=r"\overline{F}_{\mu 2}")
+    d.draw()
+    return f.svg()
+
+
+def opt_crate_none():
+    return _crate_option("fy43-ok-0", "Vaihtoehto: laatikon voimakuvio hihnalla. Paino G osoittaa keskipisteestä alas ja hihnan tukivoima N "
+                         "alapinnasta ylös, yhtä pitkinä. Vaakasuoria voimia ei ole piirretty.", "none")
+
+
+def opt_crate_fwd():
+    return _crate_option("fy43-ok-f", "Vaihtoehto: laatikon voimakuvio hihnalla. Paino G osoittaa keskipisteestä alas ja hihnan tukivoima N "
+                         "alapinnasta ylös, yhtä pitkinä. Lisäksi hihnan kitkavoima F µ lähtee alapinnan etukulmasta eteenpäin eli oikealle.", "fwd")
+
+
+def opt_crate_both():
+    return _crate_option("fy43-ok-2", "Vaihtoehto: laatikon voimakuvio hihnalla. Paino G osoittaa keskipisteestä alas ja hihnan tukivoima N "
+                         "alapinnasta ylös, yhtä pitkinä. Lisäksi kaksi yhtä pitkää kitkavoimaa F µ1 ja F µ2 lähtee alapinnan päistä: etukulmasta "
+                         "oikealle ja takakulmasta vasemmalle.", "both")
+
+
+def opt_crate_back():
+    return _crate_option("fy43-ok-b", "Vaihtoehto: laatikon voimakuvio hihnalla. Paino G osoittaa keskipisteestä alas ja hihnan tukivoima N "
+                         "alapinnasta ylös, yhtä pitkinä. Lisäksi hihnan kitkavoima F µ lähtee alapinnan takakulmasta taaksepäin eli vasemmalle.", "back")
+
+
 FIGURES = {"hero": hero, "curling": curling, "luistelijat": luistelijat, "systeemit": systeemit, "auto": auto, "kone": kone,
-           "anturit": anturit, "malli-lamppu": malli_lamppu}
+           "anturit": anturit, "malli-lamppu": malli_lamppu,
+           "opt-cart-b-larger": opt_cart_b_larger, "opt-cart-a-larger": opt_cart_a_larger, "opt-cart-equal": opt_cart_equal,
+           "opt-crate-none": opt_crate_none, "opt-crate-fwd": opt_crate_fwd, "opt-crate-back": opt_crate_back,
+           "opt-cart-a-only": opt_cart_a_only, "opt-crate-both": opt_crate_both}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative: the chapter's opening illustration (a curling stone gliding after release)",
@@ -374,4 +464,12 @@ REUSE = {
     "kone": "reveals: the force diagram of an airliner in level flight (thrusts equal drag; the worked example)",
     "anturit": "safe: example force-sensor readings of two colliding carts (the student reads the equal and opposite forces)",
     "malli-lamppu": "reveals: the model diagram of a lamp hanging at rest (shown after the drawing attempt)",
+    "opt-cart-b-larger": "safe: one option of a prediction (the force on cart A drawn longer), no verdict",
+    "opt-cart-a-larger": "safe: one option of a prediction (the force on cart B drawn longer), no verdict",
+    "opt-cart-equal": "safe: one option of a prediction (the two forces drawn equally long), no verdict",
+    "opt-crate-none": "safe: one option of a check (crate on a belt: weight and normal force only), no verdict",
+    "opt-crate-fwd": "safe: one option of a check (crate on a belt: weight, normal force and friction forward), no verdict",
+    "opt-cart-a-only": "safe: one option of a prediction (no force drawn on cart A, a force on cart B), no verdict",
+    "opt-crate-both": "safe: one option of a check (crate on a belt: weight, normal force and equal friction forces forward and backward), no verdict",
+    "opt-crate-back": "safe: one option of a check (crate on a belt: weight, normal force and friction backward), no verdict",
 }

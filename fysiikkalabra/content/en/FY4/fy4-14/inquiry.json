@@ -57,21 +57,26 @@
         {
           "text": "The speed first grows quickly, then more and more slowly, and finally settles at a constant value.",
           "correct": true,
-          "feedback": "Correct. In the graph the speed first grows by almost $9.81\\,\\text{m/s}$ per second, but the curve flattens and levels off. In the values of the model, the speed of a $60\\,\\text{kg}$ skydiver settles at about $47.6\\,\\text{m/s}$. Air resistance grows with the speed until it is equal to the weight."
+          "feedback": "Correct. In the graph the speed first grows by almost $9.81\\,\\text{m/s}$ per second, but the curve flattens and levels off. In the values of the model, the speed of a $60\\,\\text{kg}$ skydiver settles at about $47.6\\,\\text{m/s}$. Air resistance grows with the speed until it is equal to the weight.",
+          "figure": "fy4-14/pred-levels"
         },
         {
           "text": "The speed grows steadily by $9.81\\,\\text{m/s}$ every second throughout the fall.",
-          "feedback": "That would happen without air: in $40\\,\\text{s}$ the speed would be almost $400\\,\\text{m/s}$. In the graph, however, the speed levels off, in the values of the model for a $60\\,\\text{kg}$ skydiver at about $47.6\\,\\text{m/s}$, because air resistance grows as the speed grows and decreases the net force."
+          "feedback": "That would happen without air: in $40\\,\\text{s}$ the speed would be almost $400\\,\\text{m/s}$. In the graph, however, the speed levels off, in the values of the model for a $60\\,\\text{kg}$ skydiver at about $47.6\\,\\text{m/s}$, because air resistance grows as the speed grows and decreases the net force.",
+          "figure": "fy4-14/pred-line"
         },
         {
           "text": "The speed grows to its greatest value and then starts to decrease.",
-          "feedback": "When air resistance has grown to the size of the weight, the net force is zero and the speed no longer changes. When the density of the air is the same (an assumption of the model), nothing makes air resistance grow greater than the weight, so the speed does not start to decrease. In the graph the curve levels off horizontally and does not turn down."
+          "feedback": "When air resistance has grown to the size of the weight, the net force is zero and the speed no longer changes. When the density of the air is the same (an assumption of the model), nothing makes air resistance grow greater than the weight, so the speed does not start to decrease. In the graph the curve levels off horizontally and does not turn down.",
+          "figure": "fy4-14/pred-peak"
         },
         {
           "text": "The speed is constant from the very start of the jump, because air resistance cancels the weight.",
-          "feedback": "The skydiver starts from rest relative to the air (the speed of the plane is ignored), so at the start of the jump there is no air resistance yet. Then the only force is the weight, and the skydiver accelerates. In the graph the speed grows steeply at first and levels off only after about ten seconds."
+          "feedback": "The skydiver starts from rest relative to the air (the speed of the plane is ignored), so at the start of the jump there is no air resistance yet. Then the only force is the weight, and the skydiver accelerates. In the graph the speed grows steeply at first and levels off only after about ten seconds.",
+          "figure": "fy4-14/pred-flat"
         }
-      ]
+      ],
+      "layout": "figures"
     },
     {
       "id": "pred-2",
@@ -459,21 +464,26 @@
         {
           "text": "The weight and the air resistance act on the skydiver, and they are equal, so the net force is zero.",
           "correct": true,
-          "feedback": "Correct. The Earth and the air act on the skydiver. At terminal velocity they cancel each other, so the acceleration is zero and the speed stays constant."
+          "feedback": "Correct. The Earth and the air act on the skydiver. At terminal velocity they cancel each other, so the acceleration is zero and the speed stays constant.",
+          "figure": "fy4-14/check-equal"
         },
         {
           "text": "Only the weight acts on the skydiver, because the skydiver falls at a steady speed.",
-          "feedback": "If only the weight acted on the skydiver, the net force would not be zero and the skydiver would accelerate downward. A steady speed requires that air resistance cancels the weight."
+          "feedback": "If only the weight acted on the skydiver, the net force would not be zero and the skydiver would accelerate downward. A steady speed requires that air resistance cancels the weight.",
+          "figure": "fy4-14/check-weight"
         },
         {
           "text": "Air resistance is greater than the weight, because it has stopped the growth of the speed.",
-          "feedback": "If air resistance were greater than the weight, the net force would point up and the skydiver would slow down. The growth of the speed stops when the forces are equal."
+          "feedback": "If air resistance were greater than the weight, the net force would point up and the skydiver would slow down. The growth of the speed stops when the forces are equal.",
+          "figure": "fy4-14/check-more"
         },
         {
           "text": "The weight, the air resistance and a force in the direction of motion that keeps the skydiver going act on the skydiver.",
-          "feedback": "Motion does not need a force to keep it going, and there is nothing that could cause such a force: only the Earth and the air act on the skydiver. In uniform motion the net force is zero."
+          "feedback": "Motion does not need a force to keep it going, and there is nothing that could cause such a force: only the Earth and the air act on the skydiver. In uniform motion the net force is zero.",
+          "figure": "fy4-14/check-extra"
         }
-      ]
+      ],
+      "layout": "figures"
     },
     {
       "id": "check-2",

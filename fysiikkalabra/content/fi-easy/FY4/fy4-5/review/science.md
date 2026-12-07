@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c55816dd23499c2c
+CONTENT-HASH: 9941e20a32cd430c
 
 ## Blocking
 
 ## Polish
-- Rinne card: the force holding the box at rest is lepokitka; naming it ("Rinteen suuntainen lepokitka") would match the friction terminology.
+
 
 ## Checked
-batch delta review: pysahdy cards: no forward force on a uniformly sliding puck, velocity is not a force, only interactions with other bodies (correct); on the slope N is perpendicular, friction up the slope holds the box (correct); split stage.
+batch delta review: Kertaa: new distractor 'no friction because ice is slippery' wrong, feedback (sled slows, so a small friction force opposes motion) right; Ennuste 1: new distractor N about G/2 recomputed: G = 196 N, F_y = 50 N, N = 146 N, half = 98 N, all match; figure ids defined; exactly one correct option in each.

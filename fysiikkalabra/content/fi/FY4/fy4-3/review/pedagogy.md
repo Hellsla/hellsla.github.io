@@ -1,17 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: d82a59efdfa84acb
+CONTENT-HASH: 277075caaf4d716e
 
 ## Blocking
 
 ## Polish
-- lesson.md:44 — "Siksi kun systeeminä ovat A ja B yhdessä, vuorovaikutusparin voimia ei piirretä..." is clumsy ("Siksi kun"). Fix: "Kun systeeminä ovat A ja B yhdessä, vuorovaikutusparin voimia ei piirretä systeemin voimakuvioon, jossa on vain ulkopuoliset voimat."
-- lesson.md:44 — "eivätkä ne kumoa mitään kummankaan luistelijan kohdalla" is vague. Fix: "eivätkä ne kumoa toisiaan kummankaan luistelijan voimakuviossa, koska kumpikin vaikuttaa vain toiseen luistelijaan."
-- The earlier Polish items (system definition, practice item, figure caption) are still open; they were not Blocking then and are not now.
+- lesson.md "Kaksi tapaa rajata systeemi" — system/internal-force talk and a 130-word paragraph go past the slot ("yksinkertaisissa kahden kappaleen tilanteissa", "ei vielä täydellisiä voimakuvioita"); the curling, auto and kone figures are already full diagrams. Trim to one short paragraph or move to the chapter on the diagram.
+- lesson.md tug-of-war photo sits in the Newton 1 paragraph but shows a third-law/static-friction situation; place it by "Voima ja vastavoima" with a caption naming the pair, or drop it.
+- inquiry.json pred-2 fourth option — "voima on vain kärryn A voima kärryyn B" is clumsy Finnish; write "B ei vaikuta A:han lainkaan; vain A vaikuttaa B:hen".
+- inquiry.json exp-1 — the frictionless run is the model's own assumption (F = 0, so v is constant by construction); the real evidence is the halving law. Say in the intro that the frictionless case is the extrapolation of the three real surfaces, so the student argues from the trend.
+- Workload — hook with two questions, retrieval, two predictions, experiment, sensor graph, example, Etsi virhe, siirto, three checks: mark siirto optional if the hour is tight.
 
 ## Checked
-- The edit removes the unclear "Vasta nyt voimat kuuluvat samaan systeemiin". The reason for leaving the pair out (internal forces) now comes before the zero sum.
-- The new sentence says the forces still act on different bodies and do not cancel in either skater's diagram. This keeps the Newton III misconception repair intact.
-- The zero vector sum is now explicitly "koko systeemin kannalta", so the student does not read it as the pair cancelling.
-- Trailer solution (inquiry.json): the added sentence names F_PA, says it acts on the hook and so on the car, and so keeps it out of the trailer's diagram. The reason is now stated, which is better than the old "se vaikuttaa autoon".
-- The solution's diagram comes before the equation. The values (680, 420, 260 N) are unchanged and sum correctly.
-- The figure "systeemit" is unchanged and still matches the text. The rest of the lesson is as passed. The hash was d82a59efdfa84acb at the start and the end.
+- Prerequisite (constant v, linear (t,x) graph) retrieved through the curling stone; the opening question is answered in the conclusion and reflect.
+- Pred-1 is refutable by four surfaces (min 4); wrong options repair "force is used up" and "stops at once".
+- Pred-2 figures (opt-cart-*) differ only in force arrows; sensor-graph interpretation task refutes the heavy-pushes-harder idea with data.
+- Sim at 1280 px: situation picture, v-t graph, force diagram, readout; controls clear; model values named.
+- Worked example has seven steps, Newton 3 and 1 both used, diagram before equation.
+- Etsi virhe (horse and cart) and check-2 (book) separate third-law pairs from equal-and-opposite on one body; distractors misconception-based.
+- Check-3 draw task: observable criteria, model figure, optional reaction-force extension.
+- fbd plan (identify) met; draw task present; no figure gives the answer away.
+- Exit ticket tests Newton 1 and 3 with a concrete case.

@@ -1,15 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: c55816dd23499c2c
+CONTENT-HASH: 9941e20a32cd430c
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- Pysähdy ja mieti (rinne): (Selkeä suomi) The paragraph just before the box already states the answer (normal force perpendicular to the slope, friction holds the box), so the box restates what was read seconds ago and trains recognition, not reasoning. Move the box before that sentence or have the paragraph only describe the four situations. Also the question asks two things at once; split or keep the order "what holds it?" first.
-- Pysähdy ja mieti (kiekko): the paragraph directly above ends "velocity is not a force"; the answer is disclosed before the student acts. Better placed after the figure paragraph's cause, with a harder variant (puck slowing down: which force is in the direction opposite to motion?), which also tests the friction direction.
-- Only two pause boxes, both on one misconception family (what is not a force / support direction). Components (a component is not a new force) and the 8 steps have none; a third box after the component formulas ("Piirrätkö sekä T että T_x, T_y laskuun?") would help the common error listed in Yleinen virhekäsitys.
-- pred-1 first option feedback is garbled ("kaksi voimaa ja narun voiman pystykomponentti"); say three vertical contributions: weight, normal force, vertical component.
-- Exam paragraph (YO points) is a long text block with no task; consider shortening.
+- inquiry.json exp-1 — `min` is 2 but pred-2 (revealed after exp-1) cites the 60° value, and the intro asks for 0°, 30° and 60° — set `min` 3 so the student has the data the prediction feedback refers to.
+- inquiry.json pred-1 / pred-2 / exp-1 — the sim only evaluates N = G − F sin α and a = F cos α, so the experiment confirms the formula more than the physics; the force-diagram arrows do carry the idea, so keep, but let the optional exp-2 (push) carry the contrast and drop one prediction from the core path.
+- lesson.md "Voimakuvion piirtäminen" and the paragraph "Ylioppilaskokeiden arviointiohjeissa …" — the eight-step list is dense for S2 readers (step 3 has five sub-bullets), and the grading paragraph is study advice a chapter page need not carry — shorten step 3, move the grading note to a closed box or remove it.
+- inquiry.json exp-1 solution, "Vastaus" — "Erotuksessa ratkaisee desimaalien määrä, ei merkitsevien numeroiden määrä" is opaque — say "Lukemat on annettu kokonaisina newtoneina, joten vastaus $50\,\text{N}$ on kokonaisluku."
+- inquiry.json check-2 — "Kauppaa varten tehty kyltti" is clumsy — "Kaupan kyltti roikkuu …".
 
 ## Checked
-Learning path against FY4 goals, prerequisites (fy4-4), Pysähdy boxes (placement, question quality, answer behind open), inquiry (predictions refutable by exp-1 table at 0/30/60 deg, locked parameters, feedback repairing misconceptions, explain criteria observable), worked example staged in seven steps, draw-alone task check-3 with model figure, exit ticket, Finnish, 360 px by deterministic checks. Captures not opened; judged from the packet.
+- Path: prior Newton 2 is retrieved through the sliding sled (optional); hook question is answered only by the experiment, reflect and theory; slot goals (voimakuvio, komponentit, liikeyhtälö) covered, examples A, B/I, C, E, H present.
+- fbd plan: identify (kertaus, pred-1, check-1, exit), select (hissi), error (virhe), draw (check-3, `draw: true`), equations (exp-1, siirto, check-2, exit); the draw task has observable criteria.
+- Distractor diagrams each carry one error (N = G, velocity as force, N < G) and feedback names it; option-figure descriptions list arrows without verdict.
+- Solutions draw the diagram (voimakuvio block) before equations; seven-step form held; figure for the Etsi virhe task is needed to answer.
+- Pred-1 and pred-2 are refutable with locked F, m, tilanne and only α varied; wrong-option feedback repairs the misconception (N = G, F fixed so a fixed).
+- Sim text is behind the three boxes; model values named; velocity/component colours explained.
+- Worked example (pulkka) staged in seven steps; check-2 distractors are real mistakes (cos for sin, half the weight).
+- Finnish and terms (tukivoima, jännitysvoima, kokonaisvoima) correct; exercises not judged.

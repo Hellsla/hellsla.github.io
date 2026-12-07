@@ -72,6 +72,7 @@
       "id": "pred-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: which pushes harder?",
       "justify": true,
       "reveal": {
@@ -81,16 +82,24 @@
       "choices": [
         {
           "text": "The heavy cart B exerts a larger force on the light cart A, because its mass is larger.",
+          "figure": "fy4-3/opt-cart-b-larger",
           "feedback": "Mass does not make the forces different in size: the carts exert equally large forces on each other. The light cart changes its motion more, but that is because of its smaller mass, not a larger force. In the example data the sensors show equal readings at every moment, at most about $4\\,\\text{N}$."
         },
         {
           "text": "The light cart A exerts a larger force on the heavy cart B, because it is moving and does the colliding.",
+          "figure": "fy4-3/opt-cart-a-larger",
           "feedback": "A moving object is not the stronger party in a collision. The carts press on each other in the same contact, so the forces are equally large and opposite in direction. In the example data the sensor readings are mirror images of each other at every moment."
         },
         {
           "text": "The forces are equally large and opposite in direction throughout the collision.",
+          "figure": "fy4-3/opt-cart-equal",
           "correct": true,
           "feedback": "Correct. The forces belong to the same interaction, so by Newton's third law they are equally large and opposite in direction at every moment. In the example data both sensors show at most about $4\\,\\text{N}$ in opposite directions."
+        },
+        {
+          "text": "The heavy cart B exerts no force on the light cart A, but only stays in the way and stops it; the only force is that of cart A on cart B.",
+          "figure": "fy4-3/opt-cart-a-only",
+          "feedback": "A force never appears on one side only: when cart A pushes cart B, cart B also pushes cart A. A contact always has two forces, one on each cart. Cart A slows down precisely because B pushes against it. In the example data sensor A shows at most about $4\\,\\text{N}$."
         }
       ]
     },
@@ -310,22 +319,31 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Concept",
       "fbd": "identify",
       "prompt": "A box moves on a horizontal conveyor belt at constant velocity with the belt. Which forces act on the box? Air resistance is ignored.",
       "choices": [
         {
           "text": "Only the weight and the normal force of the belt.",
+          "figure": "fy4-3/opt-crate-none",
           "correct": true,
           "feedback": "Correct. The velocity of the box does not change, so the net force is zero. No horizontal force is needed, because the box does not tend to slide relative to the belt."
         },
         {
           "text": "The weight, the normal force of the belt and a forward friction force from the belt that keeps the box moving.",
+          "figure": "fy4-3/opt-crate-fwd",
           "feedback": "Motion does not need a forward force. If the belt pulled the box forwards and nothing pulled backwards, the net force would not be zero and the velocity of the box would change."
         },
         {
           "text": "The weight, the normal force of the belt and a backward friction force, because the box is moving.",
+          "figure": "fy4-3/opt-crate-back",
           "feedback": "Friction opposes sliding between surfaces. The box moves with the belt and does not slide relative to it, so there is no friction. If there were only a force pointing backwards, the box would slow down."
+        },
+        {
+          "text": "The weight, the normal force of the belt and equal friction forces forwards and backwards that cancel each other.",
+          "figure": "fy4-3/opt-crate-both",
+          "feedback": "There are no friction forces, so there is nothing to cancel. Friction appears only if surfaces slide or tend to slide relative to each other. The box moves with the belt, and there is no sliding or tendency to slide between them. The net force is zero already without any horizontal forces."
         }
       ]
     },

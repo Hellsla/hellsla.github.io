@@ -1,24 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 869cdded1a3067e5
+CONTENT-HASH: ae5aea8eb978eb1e
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md "Systeemi ja sen kokonaisliikemäärä" — "Esimerkki ovat vaunujen puskurien voimat toisiinsa törmäyksessä." — "Esimerkkejä ovat vaunujen puskurien voimat törmäyksessä."
-- inquiry.json `simulaatio.text` — the visible lead is about 31 words (limit 30); move the sentence "Pylväät näkyvät ennen törmäystä ja joka hetki." to `howto`.
-- inquiry.json `pred-3`/`exp-3` are optional but `reflect` and the theory's räjähdys section rely on them; if a student skips them the räjähdys law is met only in theory and the example/siirto task. Consider one line in `johtopaatos` or `reflect` that works without exp-3.
-- lesson.md Newton's cradle caption — "Liikkuva kuula näkyy kuvassa epäselvänä" does not teach the point; say which balls move before and after, tied to the nopeuksien vaihto.
-- exp-1 compares only three m2 values with v1 fixed; fine for the claim, but the explain `johtopaatos` could ask for one row quoted as evidence (criterion 1 already asks "omista mittausriveistä").
+- inquiry.json check-1 (savipallo ja Maa) — the "pallo ja Maa muodostavat systeemin" idea appears only in the closed box Yleinen virhekäsitys, not in Ydinajatus — add one sentence to "Miksi kokonaisliikemäärä säilyy" or move the check to the optional set.
+- lesson.md "Vastaus alun kysymykseen" — the step "korotetaan ensimmäinen ehto toiseen potenssiin ja vähennetään siitä toinen ehto" skips the algebra line (v1'+v2')^2 − (v1'^2+v2'^2) = v^2 − v^2 — show it as one display row so an S2 student can follow.
+- lesson.md Newton's cradle photo — the caption does not say what to see — "Samanmassaiset kuulat vaihtavat nopeuksia: ensimmäinen pysähtyy, viimeinen lähtee."
+- inquiry.json exp-2 — the elastic results for unequal masses (−0,12 m/s, 0,48 m/s) are never explained afterwards; one sentence in "Kimmoisa törmäys" ("kevyempi kimpoaa takaisin tai jatkaa hitaammin, massat ratkaisevat; yhtälö ratkaistaan tässä vain samanmassaisille") would close the loop.
+- inquiry.json lahtolippu — no intro text, unlike other lessons; harmless, but add the standard line for consistency.
 
 ## Checked
-- Path: prior (liikemäärä, impulssi, Ek) -> Newton 3 -> conservation -> collision kinds -> räjähdys; hook question answered in "Vastaus alun kysymykseen" (algebra is within reach: squares and subtraction); no 2D collisions, slot goals only.
-- Predictions 1-2 are refutable by exp-1/exp-2 (reveal min 2); wrong options carry misconception-specific feedback; correct options cite model values; I recomputed the sim numbers (0,30 m/s; 0,042 J, 0,029-0,048 J; 0,20/0,80/-0,12/0,48 m/s; 0,63/1,26 m/s) and they agree.
-- Variable control: only m2 varies, the rest is locked; the model simplifications (no friction, rigid track) are stated in `model`.
-- Reasoning: the explain tasks have observable criteria matching their questions; check-1 distractors are real misconceptions (lost momentum, "lämmöksi", external force on a subsystem); Etsi virhe targets the sign error with a diagnosable answer.
-- Worked example has seven stages, one step each, with a sensible-result check (15 % energy loss recomputed); the siirto task has three progressive hints and mistake feedback; solutions are complete.
-- Figures (captures hero, 2, 3, tyypit): recognisable, uncluttered, colour paired with labels; descriptions give the same data without the answer. The hero matches its aria-label.
-- Simulation at 390 px: controls and readouts legible, text behind Käyttöohje, Mallin oletukset, Laskennan selitys, speed control present.
-- Exit ticket tests the core idea (condition for conservation, räjähdys) in two questions.
-- Workload fits one lesson (core path: 2 predictions, 2 experiments, 1 explain, 2 checks; extras optional).
-- Hash was 869cdded1a3067e5 at start and end (the default-language hash differs; I used --lang fi-easy as the packet says). Exercises not judged (separate review).
+- Prior (impulssi, liike-energia) retrieved through the cue stroke (optional); the opening question is answered in "Vastaus alun kysymykseen" and check-3 only after the student acted; 2-D collisions stay out as the slot says.
+- Predictions 1 and 2 are refutable: exp-1/exp-2 lock tyyppi, m1, v1, v2 and vary only m2; the sim computes forces from compression and steps Newton's laws, so conservation emerges (not an input).
+- Wrong-option feedback repairs real misconceptions (energy conserved in sticking collisions, momentum doubled, bounce-back reverses the sum) and quotes model values after commitment.
+- Sim capture: momentum and energy bars, explanations behind the three boxes, signs of velocities explained; model values named.
+- Worked example (tavaravaunut) in seven stages, units cancel visibly; the Etsi virhe item tests the sign error with a plausibility check.
+- Explain criteria in Johtopäätös and check-3 are observable and match the questions; exit ticket tests the condition for conservation and the explosion case.
+- Workload fits an hour: pred-3/exp-3, reflect and Etsi virhe optional.
+- Finnish and terms (kimmoisa, kimmoton, täysin kimmoton, räjähdys) match the glossary; exercises not judged.

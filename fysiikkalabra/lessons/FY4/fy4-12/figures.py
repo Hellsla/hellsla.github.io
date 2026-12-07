@@ -303,12 +303,50 @@ def pick_kaari():
                    "ja nolla hetkellä 10 s. Mopon nopeus on vaakasuora suora 12 m/s. Kuvaajat leikkaavat noin hetkellä 6,3 s.",
                    pts, (2.4, 22.5))
 
+# Option figures of inquiry task pred-3 (the cyclist's lead d = x_B - x_A over time): same axes in all four, t 0–8 s and d 0–28 m,
+# the lead starts at 16 m. Only the shape of the lead curve varies; the model (x_A = t², x_B = 16 + 6t) is not drawn.
+LEAD_DESC = "Kuvaaja: pyöräilijän etumatka d ajan t funktiona, kun t on 0–8 s. Ruudukon väli on 2 s ja 4 m. Etumatka on 16 m hetkellä 0. "
+
+
+def _lead(fid, label, fn):
+    f = Fig(fid, 340, LEAD_DESC + label)
+    ax = Axes(f, (92, 296), (470, 52), x=(0, 8), y=(0, 28), xticks=[2, 4, 6, 8], yticks=[4, 8, 12, 16, 20, 24, 28],
+              xlabel=r"t\ (\text{s})", ylabel=r"d\ (\text{m})")
+    ax.curve(fn, 0, 8, INK, 3.5)
+    ax.point(0, 16, INK, 7)
+    return f.svg()
+
+
+def opt_lead_down():
+    return _lead("fy412-opt-lead-down", "Etumatka pienenee koko ajan: 16 m hetkellä 0, 12 m hetkellä 4 s ja 0 m hetkellä 8 s. "
+                 "Käyrä laskee yhä jyrkemmin.", lambda t: 16 * (1 - (t / 8) ** 2))
+
+
+def opt_lead_peak():
+    return _lead("fy412-opt-lead-peak", "Etumatka kasvaa ensin ja pienenee sitten: 16 m hetkellä 0, suurin arvo 25 m hetkellä 3 s ja 0 m hetkellä 8 s.",
+                 lambda t: 16 + 6 * t - t * t)
+
+
+def opt_lead_start():
+    return _lead("fy412-opt-lead-start", "Etumatka on suurimmillaan hetkellä 0 ja pienenee sitten: 16 m hetkellä 0, 4 m hetkellä 4 s ja 0 m hetkellä 8 s. "
+                 "Käyrä laskee aluksi jyrkästi ja loivenee.", lambda t: 16 * (1 - t / 8) ** 2)
+
+
+def opt_lead_const():
+    return _lead("fy412-opt-lead-const", "Etumatka pysyy vakiona: vaakasuora viiva kohdassa 16 m koko ajan 0–8 s.", lambda t: 16)
+
+
 FIGURES = {"hero": hero, "tilanne": tilanne, "kohtaus": kohtaus, "kaava": kaava, "vt": vt, "esimerkki": esimerkki, "kaksi-karrya": kaksi_karrya, "ei-kohtaa": ei_kohtaa,
-           "pick-oikea": pick_oikea, "pick-kohtaus": pick_kohtaus, "pick-alku": pick_alku, "pick-kaari": pick_kaari}
+           "pick-oikea": pick_oikea, "pick-kohtaus": pick_kohtaus, "pick-alku": pick_alku, "pick-kaari": pick_kaari,
+           "opt-lead-down": opt_lead_down, "opt-lead-peak": opt_lead_peak, "opt-lead-start": opt_lead_start, "opt-lead-const": opt_lead_const}
 REUSE = {"hero": "decorative", "tilanne": "safe", "kohtaus": "reveals: the meeting time and place of the uniform head-on example",
          "kaava": "reveals: the passing time of the d = 0 example", "vt": "reveals: the passing time of the d = 0 example",
          "esimerkki": "reveals: the worked example's answer", "kaksi-karrya": "safe: two crossing lines without the crossing marked", "ei-kohtaa": "safe: two diverging lines, no crossing for t >= 0",
          "pick-oikea": "reveals: the right option of task fy4-12-L2-08 (car braking from 20 m/s at 2,0 m/s², moped at 12 m/s)",
          "pick-kohtaus": "safe: a wrong option of task fy4-12-L2-08 (the (t, v) lines cross at the catching-up time)",
          "pick-alku": "safe: a wrong option of task fy4-12-L2-08 (side by side read as the same speed)",
-         "pick-kaari": "safe: a wrong option of task fy4-12-L2-08 (uniform deceleration drawn as a curve)"}
+         "pick-kaari": "safe: a wrong option of task fy4-12-L2-08 (uniform deceleration drawn as a curve)",
+         "opt-lead-down": "safe: one option of prediction pred-3 (the lead decreases all the time), no verdict",
+         "opt-lead-peak": "safe: one option of prediction pred-3 (the lead first grows, then shrinks), no verdict",
+         "opt-lead-start": "safe: one option of prediction pred-3 (the lead is greatest at the start), no verdict",
+         "opt-lead-const": "safe: one option of prediction pred-3 (the lead stays constant), no verdict"}

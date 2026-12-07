@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 50c88f9738a96a71
+CONTENT-HASH: 3dda89517560160e
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 50c88f9738a96a71
 
 
 ## Checked
-batch delta review: Pysähdy ja mieti -ruudut (suljettu ja vastaus auki) 360 px ja 1280 px renderöitynä esikatselusta; teksti, KaTeX ja asettelu kunnossa, ei ylivuotoa.
+- batch delta review: Ennuste 1 option figures (open-ennusta-1280-1), fig-18, hero pics; figures legible, option cards inside the column, LaTeX labels and colours consistent, no clipping.

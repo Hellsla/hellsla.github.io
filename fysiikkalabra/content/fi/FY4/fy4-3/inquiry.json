@@ -72,6 +72,7 @@
       "id": "pred-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: kumpi työntää lujemmin?",
       "justify": true,
       "reveal": {
@@ -81,16 +82,24 @@
       "choices": [
         {
           "text": "Raskas kärry B vaikuttaa kevyeen kärryyn A suuremmalla voimalla, koska sen massa on suurempi.",
+          "figure": "fy4-3/opt-cart-b-larger",
           "feedback": "Massa ei tee voimista erisuuria: kärryt vaikuttavat toisiinsa yhtä suurin voimin. Kevyt kärry muuttaa liikettään enemmän, mutta se johtuu sen pienemmästä massasta, ei suuremmasta voimasta. Esimerkkiaineistossa anturit näyttävät joka hetki yhtä suurta lukemaa, enimmillään noin $4\\,\\text{N}$."
         },
         {
           "text": "Kevyt kärry A vaikuttaa raskaaseen kärryyn B suuremmalla voimalla, koska se liikkuu ja törmää.",
+          "figure": "fy4-3/opt-cart-a-larger",
           "feedback": "Liikkuva kappale ei ole törmäyksessä vahvempi osapuoli. Kärryt painavat toisiaan samassa kosketuksessa, joten voimat ovat yhtä suuret ja vastakkaissuuntaiset. Esimerkkiaineistossa anturien lukemat ovat joka hetki toistensa peilikuvat."
         },
         {
           "text": "Voimat ovat koko törmäyksen ajan yhtä suuret ja vastakkaissuuntaiset.",
+          "figure": "fy4-3/opt-cart-equal",
           "correct": true,
           "feedback": "Oikein. Voimat kuuluvat samaan vuorovaikutukseen, joten Newtonin kolmannen lain mukaan ne ovat joka hetki yhtä suuret ja vastakkaissuuntaiset. Esimerkkiaineistossa molemmat anturit näyttävät enimmillään noin $4\\,\\text{N}$ vastakkaisiin suuntiin."
+        },
+        {
+          "text": "Raskas kärry B ei vaikuta kevyeen kärryyn A voimalla, vaan vain pysähtyy ja pysäyttää sen; voima on vain kärryn A voima kärryyn B.",
+          "figure": "fy4-3/opt-cart-a-only",
+          "feedback": "Voimaa ei synny yhdensuuntaisesti: kun kärry A työntää kärryä B, myös B työntää kärryä A. Kosketuksessa on aina kaksi voimaa, yksi kummankin kärryn kohdalla. Kärry A hidastuu juuri siksi, että B työntää sitä vastaan. Esimerkkiaineistossa anturi A näyttää enimmillään noin $4\\,\\text{N}$."
         }
       ]
     },
@@ -310,22 +319,31 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Käsite",
       "fbd": "identify",
       "prompt": "Laatikko kulkee vaakasuoralla kuljetinhihnalla tasaisella nopeudella hihnan mukana. Mitkä voimat laatikkoon vaikuttavat? Ilmanvastus jätetään huomiotta.",
       "choices": [
         {
           "text": "Vain paino ja hihnan tukivoima.",
+          "figure": "fy4-3/opt-crate-none",
           "correct": true,
           "feedback": "Oikein. Laatikon nopeus ei muutu, joten kokonaisvoima on nolla. Vaakasuoraa voimaa ei tarvita, koska laatikko ei pyri liukumaan hihnan suhteen."
         },
         {
           "text": "Paino, hihnan tukivoima ja hihnan kitkavoima eteenpäin, joka pitää laatikon liikkeessä.",
+          "figure": "fy4-3/opt-crate-fwd",
           "feedback": "Liike ei tarvitse eteenpäin vievää voimaa. Jos hihna vetäisi laatikkoa eteenpäin eikä mikään vetäisi taaksepäin, kokonaisvoima ei olisi nolla ja laatikon nopeus muuttuisi."
         },
         {
           "text": "Paino, hihnan tukivoima ja kitkavoima taaksepäin, koska laatikko liikkuu.",
+          "figure": "fy4-3/opt-crate-back",
           "feedback": "Kitka vastustaa liukumista pintojen välillä. Laatikko liikkuu hihnan mukana eikä liu'u sen suhteen, joten kitkaa ei ole. Jos olisi vain taaksepäin osoittava voima, laatikko hidastuisi."
+        },
+        {
+          "text": "Paino, hihnan tukivoima sekä yhtä suuret kitkavoimat eteen- ja taaksepäin, jotka kumoavat toisensa.",
+          "figure": "fy4-3/opt-crate-both",
+          "feedback": "Kitkavoimia ei ole, joten ei ole mitään kumottavaakaan. Kitka ilmestyy vain, jos pinnat liukuvat toistensa suhteen tai pyrkivät siihen. Laatikko kulkee hihnan mukana, eikä sen ja hihnan välillä ole liukumista tai pyrkimystä siihen. Kokonaisvoima on nolla jo ilman vaakasuoria voimia."
         }
       ]
     },

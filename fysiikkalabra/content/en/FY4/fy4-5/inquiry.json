@@ -22,6 +22,7 @@
       "id": "kertaus",
       "stage": "herata",
       "type": "choice",
+      "layout": "figures",
       "title": "Review: a sliding sledge",
       "optional": true,
       "fbd": "identify",
@@ -29,16 +30,24 @@
       "choices": [
         {
           "text": "Its weight, the normal force of the ice and a small friction force from the ice.",
+          "figure": "fy4-5/opt-glide-plain",
           "correct": true,
           "feedback": "Correct. Only the bodies that touch the sledge or pull on it act on it: the Earth and the ice. The child no longer pulls the rope, so the rope's force ended when the child let go. In the chapter *Interaction and force: Newton's first and third laws* you learned that motion continues without a force pulling it forwards."
         },
         {
           "text": "Its weight, the normal force of the ice, friction and a forward force of the rope.",
+          "figure": "fy4-5/opt-glide-rope",
           "feedback": "The rope's force acted only while the child pulled the rope. No body acts forwards on the sliding sledge. The sledge moves because it has a velocity, not because something pulls it."
         },
         {
           "text": "Only its weight and a forward force, because the ice does not act on a sliding sledge.",
+          "figure": "fy4-5/opt-glide-drive",
           "feedback": "The sledge does not sink through the ice, so the ice supports it: on level ice the normal force equals the weight. There is no forward force, because no body pulls or pushes the sledge while it slides."
+        },
+        {
+          "text": "Its weight and the normal force of the ice, but no friction, because ice is slippery.",
+          "figure": "fy4-5/opt-glide-nofric",
+          "feedback": "Ice is slippery, but the friction is still not zero: the sledge slows down as it slides, and the slowing down must come from some force. The surface of the ice resists the motion with a small friction force that points against the motion."
         }
       ]
     },
@@ -46,6 +55,7 @@
       "id": "pred-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: the normal force in an oblique pull",
       "justify": true,
       "reveal": {
@@ -57,16 +67,24 @@
       "choices": [
         {
           "text": "$N$ is equal to $G$, because the sled does not move vertically.",
+          "figure": "fy4-5/opt-normal-equal",
           "feedback": "The sum of the vertical forces is zero, but two forces and the vertical component of the rope force act in the vertical direction: the weight down, the normal force up and the vertical component up. In the model values at an angle of $30^\\circ$ the weight is $196\\,\\text{N}$ and the normal force only $146\\,\\text{N}$."
         },
         {
           "text": "$N$ is smaller than $G$.",
+          "figure": "fy4-5/opt-normal-less",
           "correct": true,
           "feedback": "Correct. The vertical component of the rope force supports part of the weight, so the ice needs to support less. In the model values at an angle of $30^\\circ$ the normal force is $146\\,\\text{N}$ and the weight $196\\,\\text{N}$: the difference of $50\\,\\text{N}$ is exactly the vertical component of the rope force."
         },
         {
           "text": "$N$ is larger than $G$, because the pull presses the sled against the ice.",
+          "figure": "fy4-5/opt-normal-more",
           "feedback": "A rope pulling obliquely upward lifts the sled and does not press it against the ice. In the model values the normal force decreases as the angle grows: $196\\,\\text{N}$ in a horizontal pull and $146\\,\\text{N}$ at an angle of $30^\\circ$. The pressing happens in an oblique *push*, where the force points downward."
+        },
+        {
+          "text": "$N$ is about half of $G$, because the rope carries half of the weight.",
+          "figure": "fy4-5/opt-normal-half",
+          "feedback": "The rope force carries only part of the weight, and its share is the vertical component, not half of the weight. In the model values at an angle of $30^\\circ$ the vertical component is $50\\,\\text{N}$, so the normal force is $146\\,\\text{N}$ and not $98\\,\\text{N}$."
         }
       ]
     },
