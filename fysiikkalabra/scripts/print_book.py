@@ -5,10 +5,8 @@ leads to its page on the web (simulation, tasks and model solutions).
     python scripts/print_book.py FY1 [--lang fi|en|fi-easy] [--out print] [--max-sheets 15] [--publish]
 
 The school's finisher folds and staples at most 15 A4 sheets (60 pages), so a course is cut into parts (scripts/booklet_parts.py:
-whole chapters, module boundaries preferred, the pages of every part a multiple of four). Writes two PDFs for each part k:
+whole chapters, module boundaries preferred, the pages of every part a multiple of four). Writes a PDF for each part k:
   <out>/<C>-<lang>-osa<k>.pdf          the part's A5 pages in reading order (for the screen, or the driver's booklet function)
-  <out>/<C>-<lang>-osa<k>-nidonta.pdf  the same pages imposed on A4 landscape, double-sided, turned on the short edge; in the
-                                        driver choose only fold and staple (saddle stitch), not the booklet function
 A part is: front cover, inside cover (the course contents, with the parts), the chapters (page numbers run through the course,
 chapter 1 is page 1), blank filler pages, back cover.
 Reads the built site/ pages (not committed), so build the site first. Needs playwright, segno, pypdf and reportlab."""
@@ -314,9 +312,6 @@ def stamp(pg, number):
     return pg
 
 
-impose_saddle = bp.impose_saddle   # the build makes the stapling files of the published parts with the same function (booklets.py)
-
-
 def choose_parts(course, lang, sizes, max_sheets):
     """The parts of the course as (first chapter, end chapter) pairs. The same parts in every language: when another language of
     the course is published with the same limit and its parts still fit these page counts, they are kept."""
@@ -408,16 +403,12 @@ def main():
         a5 = out / f"{course}-{a.lang}-osa{k}.pdf"
         with open(a5, "wb") as fh:
             book.write(fh)
-        sheets = impose_saddle(PdfReader(a5))
-        a4 = out / f"{course}-{a.lang}-osa{k}-nidonta.pdf"
-        with open(a4, "wb") as fh:
-            sheets.write(fh)
         print(f"{course}-{a.lang} part {k}/{len(bounds)}: chapters {fa + 1}-{fb}, {sum(sizes[fa:fb])} chapter pages, "
-              f"{n} A5 pages ({pad} blank), {n // 4} A4 sheets; {a5.name}, {a4.name}")
-        if a.publish:   # Vihkot (teacher 2026-11-07): the page lists booklets/; build.py copies it to site/vihkot/ and imposes the stapling file there (B 227)
+              f"{n} A5 pages ({pad} blank), {n // 4} A4 sheets; {a5.name}")
+        if a.publish:   # Vihkot (teacher 2026-11-07): the page lists booklets/; build.py copies it to site/vihkot/
             booklets.record(course, a.lang, k, len(bounds), fa + 1, fb, a5, n, a.max_sheets, datetime.date.today().isoformat())
     if a.publish:
-        print("published the A5 files to booklets/; rebuild the site (python scripts/build.py), which makes the stapling files")
+        print("published the A5 files to booklets/; rebuild the site (python scripts/build.py)")
 
 
 if __name__ == "__main__":

@@ -119,10 +119,8 @@ left out by print CSS only; the content is not edited. The school's finisher (To
 module boundaries preferred, the pages of a part a multiple of four; the limit is `MAX_SHEETS`, teacher 2026-12-04).
 A part is front cover, inside cover (the course contents with its parts), the chapters (page numbers run through the course),
 blank filler pages and back cover. For each part it writes (git-ignored `print/`):
-`<C>-<lang>-osa<k>.pdf`, the A5 pages in reading order (screen, or the driver's booklet function), and
-`<C>-<lang>-osa<k>-nidonta.pdf`, the same pages imposed on A4 landscape for saddle stitch: print it double-sided, flipped on
-the short edge, and choose only fold and staple in the driver. `scripts/test_booklet_imposition.py` checks the parts and the
-imposition (CI). Needs `pip install playwright segno pypdf reportlab`.
+`<C>-<lang>-osa<k>.pdf`, the A5 pages in reading order (screen, or the driver's booklet function).
+`scripts/test_booklet_parts.py` checks the parts (CI). Needs `pip install playwright segno pypdf reportlab`.
 
 With `--publish` the parts also go to `booklets/` (recorded in `booklets/booklets.json`) and onto the site's **Vihkot** page
 (`vihkot.html`, scripts/booklets.py), linked from every header; rebuild the site after it. Run en before fi: a language keeps
