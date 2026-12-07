@@ -415,7 +415,7 @@ Numero 63, koska 62 on varattu avoimessa PR:ssä #1139 (Tarjousapuri). Kaikki te
 
 ## 65. Vihkojen kansikuvitus (16c; opettaja 2026-12-06, B 293; selvitys `docs/audits/2026-12-06-vihkojen-kansikuvitus.md`, luonnos-PR #1146 FY1–FY8 osan 1 kuvista)
 Jaettu muutos (`scripts/print_book.py`, `assets/shared/`): yksin, yhdistetään ensin. Jokaisen osan etukanteen oma SVG-kuvitus (29 osaa, sama kuva fi- ja en-kannessa), kaikki samaa piirrostyyliä (paletti `#1a4b2e`, `#d76a10`, `#dfe6d5`, `#7d9a86`, kansi `#f7f3ec`, viewBox `0 0 220 180`), sisältölohko 55 px ylemmäs, osat rakennetaan uudelleen. Hyväksyttyinä FY3-, FY6-, FY7- ja FY8-osan 1 kuvat; FY1, FY2, FY4 ja FY5 piirretty uudelleen (#1146, odottaa opettajan palautetta); muut 25 kuvaa opettajalle ennen yhdistämistä. Canva-lupa (`.claude/settings.json`) vain opettajan erillisellä sanalla.
-- 65.1 **Varattu: claude/65-vihkojen-kansikuvitus** Vaihe 1: osa 1 -kuvat (FY1–FY8) `assets/shared/vihkokuvitus/`, `print_book.py` (kuva etukanteen, lohko 55 px ylemmäs), 21 uutta kuvaa vain `docs/audits/2026-12-07-kansikuvitus-uudet/` (ei tuotantoon ennen opettajan B-hyväksyntää), esikatselut.
+- 65.2 Vihkojen PDF-osien uudelleenrakennus (58 PDF, `print_book.py --publish`, kuvitettu kansi; 65.1 #1158 jälkeen, erillinen PR, `booklets/` jaettu): ei Varattu.
 
 ## 66. Bento 3 -uudistus (opettaja 2026-12-06, B 287; suunnitelma `docs/audits/2026-12-06-restyle-vaihe0.md`)
 Jaetut muutokset, yksi PR kerrallaan ja yksin, järjestys 1a → 1b → 2 → 3a → 3b → 4d (3c kohdan 53 jälkeen); jokaisen kuvat opettajan hyväksyttäväksi ennen yhdistämistä.
