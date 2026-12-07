@@ -1668,7 +1668,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Nopeudet $0{,}99\\,\\text{m/s}$ ja $2{,}8\\,\\text{m/s}$, kaksi merkitsevää numeroa kuten korkeuksissa."
+       "detail": "Nopeudet $0{,}99\\,\\text{m/s}$ ja $2{,}8\\,\\text{m/s}$, kaksi merkitsevää numeroa kuten korkeudessa $0{,}050\\,\\text{m}$."
       }
      ]
     },
@@ -1737,7 +1737,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$\\Delta\\Phi = \\dfrac{0{,}40\\,\\text{V}\\,\\text{s/m} \\cdot 0{,}010\\,\\text{m}}{500} = 8{,}0 \\cdot 10^{-6}\\,\\text{Wb}$."
+       "detail": "$\\Delta\\Phi = \\dfrac{0{,}403\\,\\text{V}\\,\\text{s/m} \\cdot 0{,}010\\,\\text{m}}{500} = 8{,}1 \\cdot 10^{-6}\\,\\text{Wb}$."
       },
       {
        "text": "Perustelee, että vuon muutos siirtymää kohti on likimain vakio $1{,}0\\,\\text{cm}$:n matkalla, koska matka on lyhyt.",
@@ -1747,7 +1747,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$\\Delta\\Phi \\approx 8{,}0\\,\\mu\\text{Wb}$; $\\text{V}\\,\\text{s} = \\text{Wb}$, kaksi merkitsevää numeroa."
+       "detail": "$\\Delta\\Phi \\approx 8{,}1\\,\\mu\\text{Wb}$; $\\text{V}\\,\\text{s} = \\text{Wb}$, kaksi merkitsevää numeroa."
       }
      ]
     },
@@ -1767,7 +1767,7 @@
        "points": 1
       },
       {
-       "text": "Nimeää uskottavan virhelähteen, esimerkiksi liian harva näytteenotto (huippu jää mittaamatta), ilmanvastus tai putken pyörrevirrat, ja selittää sen vaikutuksen mitattuun jännitteeseen.",
+       "text": "Nimeää uskottavan virhelähteen, esimerkiksi liian harva näytteenotto (huippu jää mittaamatta), ilmanvastus tai käämin kehyksen pyörrevirrat, ja selittää sen vaikutuksen mitattuun jännitteeseen.",
        "tag": "experiment",
        "points": 1
       },
@@ -1931,7 +1931,7 @@
      "answer": {
       "value": 12.4,
       "unit": "mm",
-      "tolerance": 0.03
+      "tolerance": 0.04
      },
      "criteria": [
       {
@@ -2085,10 +2085,10 @@
      "id": "c",
      "kind": "word",
      "points": 3,
-     "text": "Magneetin pohjoisnapa on katsojaan nähden vasemmalla ja eteläpuoli oikealla, joten kenttä osoittaa vasemmalta oikealle. Kummin päin virta kulkee johtimessa: katsojasta poispäin vai katsojaa kohti? Perustele.",
+     "text": "Magneetin pohjoisnapa on katsojaan nähden vasemmalla ja etelänapa oikealla, joten kenttä osoittaa vasemmalta oikealle. Kummin päin virta kulkee johtimessa: katsojasta poispäin vai katsojaa kohti? Perustele.",
      "hints": [
       "Mihin suuntaan johtimeen kohdistuvan voiman täytyy osoittaa, kun vaa'an lukema pienenee? Muista Newtonin III laki.",
-      "Käytä voiman suunnan oikean käden sääntöä: peukalo virran suuntaan, etusormi kentän suuntaan."
+      "Käytä voiman suunnan oikean käden sääntöä: peukalo virran suuntaan, etusormi kentän suuntaan, keskisormi osoittaa voiman suunnan."
      ],
      "criteria": [
       {
@@ -2159,7 +2159,7 @@
     "fy1-3",
     "fy6-6"
    ],
-   "text": "Funktiogeneraattori on kytketty $12\\,\\Omega$:n vastukseen. Generaattori antaa sinimuotoista vaihtojännitettä. Oskilloskoopin kuvasta luetaan, että jännitteen huipusta huippuun -arvo (suurimman ja pienimmän arvon erotus) on $34{,}0\\,\\text{V}$ ja yksi jakso kestää $8{,}0\\,\\text{ms}$.",
+   "text": "Funktiogeneraattori on kytketty $12\\,\\Omega$:n vastukseen. Generaattori antaa sinimuotoista vaihtojännitettä. Oskilloskoopin näytöltä luetaan, että jännitteen huipusta huippuun -arvo (suurimman ja pienimmän arvon erotus) on $34{,}0\\,\\text{V}$ ja yksi jakso kestää $8{,}00\\,\\text{ms}$.",
    "parts": [
     {
      "id": "a",
@@ -2199,12 +2199,12 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$f = \\dfrac{1}{8{,}0 \\cdot 10^{-3}\\,\\text{s}} = 125\\,\\text{Hz}$, $u_0 = \\dfrac{34{,}0\\,\\text{V}}{2} = 17{,}0\\,\\text{V}$ ja $U = \\dfrac{17{,}0\\,\\text{V}}{\\sqrt{2}} = 12{,}0\\,\\text{V}$."
+       "detail": "$f = \\dfrac{1}{8{,}00 \\cdot 10^{-3}\\,\\text{s}} = 125\\,\\text{Hz}$, $u_0 = \\dfrac{34{,}0\\,\\text{V}}{2} = 17{,}0\\,\\text{V}$ ja $U = \\dfrac{17{,}0\\,\\text{V}}{\\sqrt{2}} = 12{,}0\\,\\text{V}$."
       },
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Muuntaa $8{,}0\\,\\text{ms}$ sekunneiksi; tulokset $125\\,\\text{Hz}$, $17{,}0\\,\\text{V}$ ja $12{,}0\\,\\text{V}$."
+       "detail": "Muuntaa $8{,}00\\,\\text{ms}$ sekunneiksi; tulokset $125\\,\\text{Hz}$, $17{,}0\\,\\text{V}$ ja $12{,}0\\,\\text{V}$."
       },
       {
        "text": "Toteaa, että huippuarvo on puolet huipusta huippuun -arvosta, koska siniaalto on symmetrinen nollan suhteen.",
@@ -2290,7 +2290,7 @@
      "id": "d",
      "kind": "calc",
      "points": 4,
-     "text": "Pistorasian jännitteen tehollinen arvo on $230\\,\\text{V}$ ja taajuus $50\\,\\text{Hz}$. Laske jännitteen huippuarvo ja hetkellinen jännite $2{,}0\\,\\text{ms}$ sen jälkeen, kun jännite on nousussa nollan kohdalla.",
+     "text": "Pistorasian jännitteen tehollinen arvo on $230\\,\\text{V}$ ja taajuus $50\\,\\text{Hz}$. Laske jännitteen huippuarvo ja jännitteen hetkellinen arvo $2{,}0\\,\\text{ms}$ nollakohdan jälkeen, kun jännite on nousussa.",
      "hints": [
       "Mikä on huippuarvon ja tehollisen arvon suhde sinimuotoisessa jännitteessä? Miten hetkellinen arvo ajan funktiona lasketaan?",
       "$u = u_0 \\sin(2\\pi f t)$. Huomaa, että kulma on radiaaneina, joten laskimen kulmayksikkö on asetettava oikein."
@@ -2328,7 +2328,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Tulokset $325\\,\\text{V}$ ja $191\\,\\text{V}$, kolme merkitsevää numeroa kuten tehollisessa arvossa; $2{,}0\\,\\text{ms}$ muunnetaan sekunneiksi."
+       "detail": "Tulokset $325\\,\\text{V}$ ja $191\\,\\text{V}$, kolme merkitsevää numeroa kuten tehollisessa arvossa $230\\,\\text{V}$; $2{,}0\\,\\text{ms}$ muunnetaan sekunneiksi."
       }
      ]
     }
@@ -2343,13 +2343,13 @@
    "id": "fy9-magnetismi-valo-s15",
    "title": "Puhelimen laturin muuntaja",
    "source": "example",
-   "source_note": "Laite ja luvut ovat keksittyjä esimerkkejä, jotka vastaavat tavallista laturia.",
+   "source_note": "Laite ja luvut ovat keksittyjä esimerkkejä, jotka vastaavat tavallista laturia. Laturi on yksinkertaistettu: nykyaikaiset laturit ovat hakkuriteholähteitä.",
    "skills": [
     "fy7-8",
     "fy7-7",
     "fy7-5"
    ],
-   "text": "Puhelimen laturissa on muuntaja, jonka ensiökäämissä on $4600$ kierrosta. Laturi kytketään pistorasiaan, jonka jännitteen tehollinen arvo on $230\\,\\text{V}$. Laturin antojännitteen tehollinen arvo on $5{,}0\\,\\text{V}$ ja antovirran $2{,}0\\,\\text{A}$ (tehollinen arvo). Mittari osoittaa, että laturi ottaa pistorasiasta virran, jonka tehollinen arvo on $0{,}052\\,\\text{A}$. Jännite ja virta ovat samassa vaiheessa. Muuntajan toisiokäämin jännite oletetaan sinimuotoiseksi.",
+   "text": "Puhelimen laturissa on muuntaja, jonka ensiökäämissä on $4600$ kierrosta. Laturi kytketään pistorasiaan, jonka jännitteen tehollinen arvo on $230\\,\\text{V}$. Muuntajan toisiokäämin jännitteen tehollinen arvo on $5{,}0\\,\\text{V}$ ja virran tehollinen arvo $2{,}0\\,\\text{A}$; tasasuuntausta ja tasoitusta ei oteta huomioon. Mittari osoittaa, että laturi ottaa pistorasiasta virran, jonka tehollinen arvo on $0{,}052\\,\\text{A}$. Jännite ja virta ovat samassa vaiheessa. Muuntajan toisiokäämin jännite oletetaan sinimuotoiseksi.",
    "parts": [
     {
      "id": "a",
@@ -2387,7 +2387,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Laske laturin antoteho ja hyötysuhde.",
+     "text": "Laske muuntajan antoteho ja hyötysuhde.",
      "hints": [
       "Mikä on tehon lauseke vaihtovirralla, kun jännite ja virta ovat samassa vaiheessa? Mikä on ottoteho?",
       "Teho on tehollisten arvojen tulo $P = U I$, ja hyötysuhde on $\\eta = \\dfrac{P_\\text{anto}}{P_\\text{otto}}$."
@@ -2433,7 +2433,7 @@
      "id": "c",
      "kind": "word",
      "points": 4,
-     "text": "Miksi muuntaja toimii vain vaihtovirralla? Mitä tapahtuisi, jos ensiökäämi kytkettäisiin $230\\,\\text{V}$:n tasajännitteeseen?",
+     "text": "Miksi muuntaja toimii vain vaihtovirralla? Mitä tapahtuisi, jos ensiökäämi kytkettäisiin $230\\,\\text{V}$:n tasajännitteeseen? Miksi muuntajan ydin tehdään ohuista eristetyistä levyistä?",
      "hints": [
       "Mikä muuttuu muuntajan ytimessä, kun ensiökäämissä kulkee vaihtovirta? Entä tasavirralla?",
       "Muista, että toisiokäämiin indusoituu jännite vain vuon muuttuessa. Mikä rajoittaa ensiökäämin virtaa, kun vuo ei muutu?"
@@ -2445,7 +2445,7 @@
        "points": 1
       },
       {
-       "text": "Päättelee, että ensiökäämissä ei tasajännitteellä synny vastasähkömotorista voimaa, joten virtaa rajoittaa vain käämilangan pieni resistanssi.",
+       "text": "Päättelee, että ensiökäämissä ei tasajännitteellä synny vastajännitettä, joten virtaa rajoittaa vain käämilangan pieni resistanssi.",
        "tag": "concept",
        "points": 1
       },
@@ -2573,7 +2573,7 @@
        "name": "v",
        "value": 0.147,
        "unit": "m/s",
-       "tolerance": 0.02
+       "tolerance": 0.03
       },
       {
        "name": "P",
@@ -2641,10 +2641,10 @@
      "id": "d",
      "kind": "word",
      "points": 4,
-     "text": "Putkeen sahataan pitkittäinen rako, ja koe toistetaan. Ennusta putoamisaika ja perustele. Muuttuuko hidastus, jos magneetti käännetään toisin päin?",
+     "text": "Putkeen sahataan pitkittäinen rako, ja koe toistetaan. Ennusta putoamisaika ja perustele. Muuttuuko hidastus, jos magneetti käännetään toisin päin? Kuvaile lisäksi, miten ennusteen voi testata.",
      "hints": [
       "Millaisia reittejä pyörrevirroilla on rakoputkessa verrattuna ehjään putkeen?",
-      "Lenzin laki ei riipu siitä, kumpi napa on edellä. Mikä kuvassa vaihtuu, kun magneetti käännetään?"
+      "Lenzin laki ei riipu siitä, kumpi napa on edellä. Mikä vaihtuu, kun magneetti käännetään?"
      ],
      "criteria": [
       {

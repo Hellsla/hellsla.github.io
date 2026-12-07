@@ -810,7 +810,7 @@ v_6 &= \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 0{,}400\,\text{m}} \\
 &= 2{,}8\,\text{m/s}
 \end{aligned}
 $$
-**Vastaus:** Nopeus on pienimmällä korkeudella $0{,}99\,\text{m/s}$ ja suurimmalla $2{,}8\,\text{m/s}$, kaksi merkitsevää numeroa kuten korkeuksissa. Oletus: ilmanvastus on mitätön.
+**Vastaus:** Nopeus on pienimmällä korkeudella $0{,}99\,\text{m/s}$ ja suurimmalla $2{,}8\,\text{m/s}$, kaksi merkitsevää numeroa kuten korkeudessa $0{,}050\,\text{m}$. Oletus: ilmanvastus on mitätön.
 **Järkevyys:** Korkeus kahdeksankertaistuu, joten nopeus kasvaa kertoimella $\sqrt{8} \approx 2{,}8$: $0{,}99 \cdot 2{,}8 \approx 2{,}8\,\text{m/s}$. Yksikkö: $\sqrt{\text{m/s}^2 \cdot \text{m}} = \text{m/s}$.
 
 ### b)
@@ -821,13 +821,15 @@ $$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** Nopeudet ovat $0{,}99$, $1{,}40$, $1{,}72$, $1{,}98$, $2{,}43$ ja $2{,}80$ (yksikkönä $\text{m/s}$). Summat: $$
 \begin{aligned}
-\sum v_i U_i &= 0{,}99 \cdot 0{,}42 + 1{,}40 \cdot 0{,}58 + 1{,}72 \cdot 0{,}72 \\
-&\quad + 1{,}98 \cdot 0{,}82 + 2{,}43 \cdot 0{,}98 + 2{,}80 \cdot 1{,}08 \\
+\sum v_i U_i &= 0{,}99 \cdot 0{,}42 + 1{,}40 \cdot 0{,}58 \\
+&\quad + 1{,}72 \cdot 0{,}72 + 1{,}98 \cdot 0{,}82 \\
+&\quad + 2{,}43 \cdot 0{,}98 + 2{,}80 \cdot 1{,}08 \\
 &= 9{,}5\,\text{V}\,\text{m/s}
 \end{aligned}
 $$ ja $$
 \begin{aligned}
-\sum v_i^2 &= 2g\,\sum h_i = 2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}20\,\text{m} \\
+\sum v_i^2 &= 2g\,\sum h_i \\
+&= 2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}20\,\text{m} \\
 &= 23{,}5\,\text{m}^2/\text{s}^2
 \end{aligned}
 $$ joten $$
@@ -974,13 +976,15 @@ Valitsimessa sähköinen voima $qE$ ja magneettinen voima $qvB_1$ ovat vastakkai
 **Muunnokset:** Ei tarvita: lasketaan aluksi yksiköillä $\text{A}$ ja $\text{g}$.
 **Sijoitus:** $$
 \begin{aligned}
-\sum I_i\,\Delta m_i &= 0{,}50 \cdot 0{,}45 + 1{,}00 \cdot 0{,}92 + 1{,}50 \cdot 1{,}37 \\
-&\quad + 2{,}00 \cdot 1{,}84 + 2{,}50 \cdot 2{,}30 + 3{,}00 \cdot 2{,}72 \\
+\sum I_i\,\Delta m_i &= 0{,}50 \cdot 0{,}45 + 1{,}00 \cdot 0{,}92 \\
+&\quad + 1{,}50 \cdot 1{,}37 + 2{,}00 \cdot 1{,}84 \\
+&\quad + 2{,}50 \cdot 2{,}30 + 3{,}00 \cdot 2{,}72 \\
 &= 20{,}8\,\text{A}\,\text{g}
 \end{aligned}
 $$ ja $$
 \begin{aligned}
-\sum I_i^2 &= 0{,}25 + 1{,}00 + 2{,}25 + 4{,}00 + 6{,}25 + 9{,}00 \\
+\sum I_i^2 &= 0{,}25 + 1{,}00 + 2{,}25 \\
+&\quad + 4{,}00 + 6{,}25 + 9{,}00 \\
 &= 22{,}75\,\text{A}^2
 \end{aligned}
 $$ joten $$
@@ -1037,19 +1041,19 @@ $$
 
 ### Hyväksytään myös
 - a-kohdassa kulmakerroin suhteiden $\dfrac{\Delta m_i}{I_i}$ keskiarvona: $0{,}91\,\text{g/A}$.
-- d-kohdassa tulos $0{,}20\,\text{T}$, kun $k = 0{,}91\,\text{g/A}$ pyöristetään ensin.
+- d-kohdassa tulos $0{,}19\,\text{T}$, kun $k = 0{,}91\,\text{g/A}$ pyöristetään ensin ($0{,}194\,\text{T}$).
 
 ## fy9-magnetismi-valo-s14
 
 ### a)
-**Annettu:** huipusta huippuun -arvo $u_\text{pp} = 34{,}0\,\text{V}$, jakso $T = 8{,}0\,\text{ms}$
+**Annettu:** huipusta huippuun -arvo $u_\text{pp} = 34{,}0\,\text{V}$, jakso $T = 8{,}00\,\text{ms}$
 **Kysytty:** taajuus $f$, huippuarvo $u_0$ ja tehollinen arvo $U$
 **Periaate:** Taajuus on jaksonajan käänteisluku. Siniaalto on symmetrinen nollan suhteen, joten huippuarvo on puolet huipusta huippuun -arvosta. Sinimuotoisen jännitteen tehollinen arvo on huippuarvo jaettuna luvulla $\sqrt{2}$ (luku *Generaattori ja vaihtovirta*).
 **Kaava:** $f = \dfrac{1}{T}$, $u_0 = \dfrac{u_\text{pp}}{2}$ ja $U = \dfrac{u_0}{\sqrt{2}}$
-**Muunnokset:** $T = 8{,}0\,\text{ms} = 8{,}0 \cdot 10^{-3}\,\text{s}$.
+**Muunnokset:** $T = 8{,}00\,\text{ms} = 8{,}00 \cdot 10^{-3}\,\text{s}$.
 **Sijoitus:** $$
 \begin{aligned}
-f &= \dfrac{1}{8{,}0 \cdot 10^{-3}\,\text{s}} \\
+f &= \dfrac{1}{8{,}00 \cdot 10^{-3}\,\text{s}} \\
 &= 125\,\text{Hz}
 \end{aligned}
 $$ sekä $$
@@ -1062,7 +1066,7 @@ U &= \dfrac{17{,}0\,\text{V}}{\sqrt{2}} \\
 &= 12{,}0\,\text{V}
 \end{aligned}
 $$
-**Vastaus:** Taajuus on $125\,\text{Hz}$, huippuarvo $17{,}0\,\text{V}$ ja tehollinen arvo $12{,}0\,\text{V}$. Jännitteissä on kolme merkitsevää numeroa, kuten luetussa arvossa, ja taajuudessa kaksi, kuten jaksonajassa.
+**Vastaus:** Taajuus on $125\,\text{Hz}$, huippuarvo $17{,}0\,\text{V}$ ja tehollinen arvo $12{,}0\,\text{V}$. Kaikissa tuloksissa on kolme merkitsevää numeroa, kuten luetuissa arvoissa $34{,}0\,\text{V}$ ja $8{,}00\,\text{ms}$.
 **Järkevyys:** Taajuus on äänialueella ja suurempi kuin verkon $50\,\text{Hz}$, koska jakso on lyhyempi kuin $20\,\text{ms}$. Tehollinen arvo on huippuarvoa pienempi, kuten pitääkin ($12{,}0 < 17{,}0$).
 
 ### b)
@@ -1112,7 +1116,7 @@ u &= 325\,\text{V} \cdot \sin(0{,}63\,\text{rad}) \\
 &= 191\,\text{V}
 \end{aligned}
 $$
-**Vastaus:** Huippuarvo on $325\,\text{V}$ ja hetkellinen jännite $191\,\text{V}$, kolme merkitsevää numeroa kuten tehollisessa arvossa.
+**Vastaus:** Huippuarvo on $325\,\text{V}$ ja hetkellinen jännite $191\,\text{V}$, kolme merkitsevää numeroa kuten tehollisessa arvossa $230\,\text{V}$.
 **Järkevyys:** Aika $2{,}0\,\text{ms}$ on kymmenesosa jaksosta ($20\,\text{ms}$), joten kulma on $36^\circ$ ja jännite on huippuarvon osassa $\sin 36^\circ = 0{,}59$. Jännite on huippuarvoa pienempi ($191\,\text{V} < 325\,\text{V}$) ja vielä nousussa, koska kulma $36^\circ$ on pienempi kuin $90^\circ$.
 
 ### Yleisiä virheitä
@@ -1143,7 +1147,7 @@ $$
 
 ### b)
 **Annettu:** $U_2 = 5{,}0\,\text{V}$, $I_2 = 2{,}0\,\text{A}$, $U_1 = 230\,\text{V}$, $I_1 = 0{,}052\,\text{A}$; jännite ja virta ovat samassa vaiheessa
-**Kysytty:** antoteho $P_\text{anto}$ ja hyötysuhde $\eta$
+**Kysytty:** muuntajan antoteho $P_\text{anto}$ ja hyötysuhde $\eta$
 **Periaate:** Kun jännite ja virta ovat samassa vaiheessa, vaihtovirran keskiteho on tehollisten arvojen tulo (luku *Generaattori ja vaihtovirta*). Hyötysuhde on antotehon ja ottotehon osamäärä.
 **Kaava:** $P = U I$ ja $\eta = \dfrac{P_\text{anto}}{P_\text{otto}}$
 **Muunnokset:** Ei tarvita.

@@ -810,7 +810,7 @@ v_6 &= \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 0.400\,\text{m}} \\
 &= 2.8\,\text{m/s}
 \end{aligned}
 $$
-**Answer:** The speed is $0.99\,\text{m/s}$ from the smallest height and $2.8\,\text{m/s}$ from the largest, two significant figures like the heights. Assumption: air resistance is negligible.
+**Answer:** The speed is $0.99\,\text{m/s}$ from the smallest height and $2.8\,\text{m/s}$ from the largest, two significant figures like the height $0.050\,\text{m}$. Assumption: air resistance is negligible.
 **Reasonableness:** The height becomes eight times larger, so the speed grows by the factor $\sqrt{8} \approx 2.8$: $0.99 \cdot 2.8 \approx 2.8\,\text{m/s}$. Unit: $\sqrt{\text{m/s}^2 \cdot \text{m}} = \text{m/s}$.
 
 ### b)
@@ -821,13 +821,15 @@ $$
 **Conversions:** None needed.
 **Substitution:** The speeds are $0.99$, $1.40$, $1.72$, $1.98$, $2.43$ and $2.80$ (in $\text{m/s}$). The sums: $$
 \begin{aligned}
-\sum v_i U_i &= 0.99 \cdot 0.42 + 1.40 \cdot 0.58 + 1.72 \cdot 0.72 \\
-&\quad + 1.98 \cdot 0.82 + 2.43 \cdot 0.98 + 2.80 \cdot 1.08 \\
+\sum v_i U_i &= 0.99 \cdot 0.42 + 1.40 \cdot 0.58 \\
+&\quad + 1.72 \cdot 0.72 + 1.98 \cdot 0.82 \\
+&\quad + 2.43 \cdot 0.98 + 2.80 \cdot 1.08 \\
 &= 9.5\,\text{V}\,\text{m/s}
 \end{aligned}
 $$ and $$
 \begin{aligned}
-\sum v_i^2 &= 2g\,\sum h_i = 2 \cdot 9.81\,\text{m/s}^2 \cdot 1.20\,\text{m} \\
+\sum v_i^2 &= 2g\,\sum h_i \\
+&= 2 \cdot 9.81\,\text{m/s}^2 \cdot 1.20\,\text{m} \\
 &= 23.5\,\text{m}^2/\text{s}^2
 \end{aligned}
 $$ so $$
@@ -974,13 +976,15 @@ In the selector the electric force $qE$ and the magnetic force $qvB_1$ are oppos
 **Conversions:** None needed: at first the calculation uses the units $\text{A}$ and $\text{g}$.
 **Substitution:** $$
 \begin{aligned}
-\sum I_i\,\Delta m_i &= 0.50 \cdot 0.45 + 1.00 \cdot 0.92 + 1.50 \cdot 1.37 \\
-&\quad + 2.00 \cdot 1.84 + 2.50 \cdot 2.30 + 3.00 \cdot 2.72 \\
+\sum I_i\,\Delta m_i &= 0.50 \cdot 0.45 + 1.00 \cdot 0.92 \\
+&\quad + 1.50 \cdot 1.37 + 2.00 \cdot 1.84 \\
+&\quad + 2.50 \cdot 2.30 + 3.00 \cdot 2.72 \\
 &= 20.8\,\text{A}\,\text{g}
 \end{aligned}
 $$ and $$
 \begin{aligned}
-\sum I_i^2 &= 0.25 + 1.00 + 2.25 + 4.00 + 6.25 + 9.00 \\
+\sum I_i^2 &= 0.25 + 1.00 + 2.25 \\
+&\quad + 4.00 + 6.25 + 9.00 \\
 &= 22.75\,\text{A}^2
 \end{aligned}
 $$ so $$
@@ -1037,19 +1041,19 @@ $$
 
 ### Hyväksytään myös
 - In part a the slope as the mean of the ratios $\dfrac{\Delta m_i}{I_i}$: $0.91\,\text{g/A}$.
-- In part d the result $0.20\,\text{T}$ when $k = 0.91\,\text{g/A}$ is rounded first.
+- In part d the result $0.19\,\text{T}$ when $k = 0.91\,\text{g/A}$ is rounded first ($0.194\,\text{T}$).
 
 ## fy9-magnetismi-valo-s14
 
 ### a)
-**Given:** peak-to-peak value $u_\text{pp} = 34.0\,\text{V}$, period $T = 8.0\,\text{ms}$
+**Given:** peak-to-peak value $u_\text{pp} = 34.0\,\text{V}$, period $T = 8.00\,\text{ms}$
 **Find:** the frequency $f$, the peak value $u_0$ and the effective value $U$
 **Principle:** The frequency is the reciprocal of the period. A sine wave is symmetric about zero, so the peak value is half of the peak-to-peak value. The effective value of a sinusoidal voltage is the peak value divided by $\sqrt{2}$ (chapter *The generator and alternating current*).
 **Formula:** $f = \dfrac{1}{T}$, $u_0 = \dfrac{u_\text{pp}}{2}$ and $U = \dfrac{u_0}{\sqrt{2}}$
-**Conversions:** $T = 8.0\,\text{ms} = 8.0 \cdot 10^{-3}\,\text{s}$.
+**Conversions:** $T = 8.00\,\text{ms} = 8.00 \cdot 10^{-3}\,\text{s}$.
 **Substitution:** $$
 \begin{aligned}
-f &= \dfrac{1}{8.0 \cdot 10^{-3}\,\text{s}} \\
+f &= \dfrac{1}{8.00 \cdot 10^{-3}\,\text{s}} \\
 &= 125\,\text{Hz}
 \end{aligned}
 $$ and $$
@@ -1062,7 +1066,7 @@ U &= \dfrac{17.0\,\text{V}}{\sqrt{2}} \\
 &= 12.0\,\text{V}
 \end{aligned}
 $$
-**Answer:** The frequency is $125\,\text{Hz}$, the peak value $17.0\,\text{V}$ and the effective value $12.0\,\text{V}$. The voltages have three significant figures, like the value that was read, and the frequency two, like the period.
+**Answer:** The frequency is $125\,\text{Hz}$, the peak value $17.0\,\text{V}$ and the effective value $12.0\,\text{V}$. All the results have three significant figures, like the values that were read, $34.0\,\text{V}$ and $8.00\,\text{ms}$.
 **Reasonableness:** The frequency is in the audible range and greater than the $50\,\text{Hz}$ of the mains, because the period is shorter than $20\,\text{ms}$. The effective value is smaller than the peak value, as it should be ($12.0 < 17.0$).
 
 ### b)
@@ -1112,7 +1116,7 @@ u &= 325\,\text{V} \cdot \sin(0.63\,\text{rad}) \\
 &= 191\,\text{V}
 \end{aligned}
 $$
-**Answer:** The peak value is $325\,\text{V}$ and the instantaneous voltage $191\,\text{V}$, three significant figures like the effective value.
+**Answer:** The peak value is $325\,\text{V}$ and the instantaneous voltage $191\,\text{V}$, three significant figures like the effective value $230\,\text{V}$.
 **Reasonableness:** The time $2.0\,\text{ms}$ is a tenth of the period ($20\,\text{ms}$), so the angle is $36^\circ$ and the voltage is the fraction $\sin 36^\circ = 0.59$ of the peak value. The voltage is smaller than the peak value ($191\,\text{V} < 325\,\text{V}$) and still rising, because the angle $36^\circ$ is smaller than $90^\circ$.
 
 ### Yleisiä virheitä
@@ -1143,7 +1147,7 @@ $$
 
 ### b)
 **Given:** $U_2 = 5.0\,\text{V}$, $I_2 = 2.0\,\text{A}$, $U_1 = 230\,\text{V}$, $I_1 = 0.052\,\text{A}$; the voltage and the current are in phase
-**Find:** the output power $P_\text{anto}$ and the efficiency $\eta$
+**Find:** the output power $P_\text{anto}$ of the transformer and the efficiency $\eta$
 **Principle:** When the voltage and the current are in phase, the average power of an alternating current is the product of the effective values (chapter *The generator and alternating current*). The efficiency is the quotient of the output power and the input power.
 **Formula:** $P = U I$ and $\eta = \dfrac{P_\text{anto}}{P_\text{otto}}$
 **Conversions:** None needed.

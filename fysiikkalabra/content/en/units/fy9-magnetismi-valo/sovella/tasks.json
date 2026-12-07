@@ -1668,7 +1668,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "The speeds are $0.99\\,\\text{m/s}$ and $2.8\\,\\text{m/s}$, two significant figures like the heights."
+              "detail": "The speeds are $0.99\\,\\text{m/s}$ and $2.8\\,\\text{m/s}$, two significant figures like the height $0.050\\,\\text{m}$."
             }
           ]
         },
@@ -1737,7 +1737,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$\\Delta\\Phi = \\dfrac{0.40\\,\\text{V}\\,\\text{s/m} \\cdot 0.010\\,\\text{m}}{500} = 8.0 \\cdot 10^{-6}\\,\\text{Wb}$."
+              "detail": "$\\Delta\\Phi = \\dfrac{0.403\\,\\text{V}\\,\\text{s/m} \\cdot 0.010\\,\\text{m}}{500} = 8.1 \\cdot 10^{-6}\\,\\text{Wb}$."
             },
             {
               "text": "Justifies that the change of the flux per displacement is approximately constant over a distance of $1.0\\,\\text{cm}$, because the distance is short.",
@@ -1747,7 +1747,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$\\Delta\\Phi \\approx 8.0\\,\\mu\\text{Wb}$; $\\text{V}\\,\\text{s} = \\text{Wb}$, two significant figures."
+              "detail": "$\\Delta\\Phi \\approx 8.1\\,\\mu\\text{Wb}$; $\\text{V}\\,\\text{s} = \\text{Wb}$, two significant figures."
             }
           ]
         },
@@ -1767,7 +1767,7 @@
               "points": 1
             },
             {
-              "text": "Names a plausible source of error, for example too sparse sampling (the peak is missed), air resistance or eddy currents in the tube, and explains its effect on the measured voltage.",
+              "text": "Names a plausible source of error, for example too sparse sampling (the peak is missed), air resistance or eddy currents in the coil former, and explains its effect on the measured voltage.",
               "tag": "experiment",
               "points": 1
             },
@@ -1931,7 +1931,7 @@
           "answer": {
             "value": 12.4,
             "unit": "mm",
-            "tolerance": 0.03
+            "tolerance": 0.04
           },
           "criteria": [
             {
@@ -2088,7 +2088,7 @@
           "text": "The north pole of the magnet is on the left and the south pole on the right as seen by the viewer, so the field points from left to right. In which direction does the current flow in the conductor: away from the viewer or towards the viewer? Justify.",
           "hints": [
             "In which direction must the force on the conductor point when the reading of the balance decreases? Remember Newton's third law.",
-            "Use the right-hand rule for the direction of the force: thumb in the direction of the current, index finger in the direction of the field."
+            "Use the right-hand rule for the direction of the force: thumb in the direction of the current, index finger in the direction of the field, middle finger points in the direction of the force."
           ],
           "criteria": [
             {
@@ -2159,7 +2159,7 @@
         "fy1-3",
         "fy6-6"
       ],
-      "text": "A function generator is connected to a $12\\,\\Omega$ resistor. The generator gives a sinusoidal alternating voltage. From the oscilloscope image it is read that the peak-to-peak value of the voltage (the difference between the largest and the smallest value) is $34.0\\,\\text{V}$ and one period lasts $8.0\\,\\text{ms}$.",
+      "text": "A function generator is connected to a $12\\,\\Omega$ resistor. The generator gives a sinusoidal alternating voltage. From the oscilloscope screen it is read that the peak-to-peak value of the voltage (the difference between the largest and the smallest value) is $34.0\\,\\text{V}$ and one period lasts $8.00\\,\\text{ms}$.",
       "parts": [
         {
           "id": "a",
@@ -2199,12 +2199,12 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$f = \\dfrac{1}{8.0 \\cdot 10^{-3}\\,\\text{s}} = 125\\,\\text{Hz}$, $u_0 = \\dfrac{34.0\\,\\text{V}}{2} = 17.0\\,\\text{V}$ and $U = \\dfrac{17.0\\,\\text{V}}{\\sqrt{2}} = 12.0\\,\\text{V}$."
+              "detail": "$f = \\dfrac{1}{8.00 \\cdot 10^{-3}\\,\\text{s}} = 125\\,\\text{Hz}$, $u_0 = \\dfrac{34.0\\,\\text{V}}{2} = 17.0\\,\\text{V}$ and $U = \\dfrac{17.0\\,\\text{V}}{\\sqrt{2}} = 12.0\\,\\text{V}$."
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Converts $8.0\\,\\text{ms}$ to seconds; the results are $125\\,\\text{Hz}$, $17.0\\,\\text{V}$ and $12.0\\,\\text{V}$."
+              "detail": "Converts $8.00\\,\\text{ms}$ to seconds; the results are $125\\,\\text{Hz}$, $17.0\\,\\text{V}$ and $12.0\\,\\text{V}$."
             },
             {
               "text": "States that the peak value is half of the peak-to-peak value, because a sine wave is symmetric about zero.",
@@ -2290,7 +2290,7 @@
           "id": "d",
           "kind": "calc",
           "points": 4,
-          "text": "The effective value of the mains voltage is $230\\,\\text{V}$ and the frequency is $50\\,\\text{Hz}$. Calculate the peak value of the voltage and the instantaneous voltage $2.0\\,\\text{ms}$ after the voltage is rising through zero.",
+          "text": "The effective value of the mains voltage is $230\\,\\text{V}$ and the frequency is $50\\,\\text{Hz}$. Calculate the peak value of the voltage and the instantaneous value of the voltage $2.0\\,\\text{ms}$ after the zero crossing, when the voltage is rising.",
           "hints": [
             "What is the ratio of the peak value to the effective value for a sinusoidal voltage? How is the instantaneous value calculated as a function of time?",
             "$u = u_0 \\sin(2\\pi f t)$. Note that the angle is in radians, so the angle unit of the calculator must be set correctly."
@@ -2328,7 +2328,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "The results are $325\\,\\text{V}$ and $191\\,\\text{V}$, three significant figures like the effective value; $2.0\\,\\text{ms}$ is converted to seconds."
+              "detail": "The results are $325\\,\\text{V}$ and $191\\,\\text{V}$, three significant figures like the effective value $230\\,\\text{V}$; $2.0\\,\\text{ms}$ is converted to seconds."
             }
           ]
         }
@@ -2343,13 +2343,13 @@
       "id": "fy9-magnetismi-valo-s15",
       "title": "Transformer of a phone charger",
       "source": "example",
-      "source_note": "The device and the numbers are invented examples that correspond to an ordinary charger.",
+      "source_note": "The device and the numbers are invented examples that correspond to an ordinary charger. The charger is simplified: modern chargers are switch-mode power supplies.",
       "skills": [
         "fy7-8",
         "fy7-7",
         "fy7-5"
       ],
-      "text": "A phone charger contains a transformer whose primary coil has $4600$ turns. The charger is connected to a mains socket whose effective voltage is $230\\,\\text{V}$. The effective output voltage of the charger is $5.0\\,\\text{V}$ and the output current is $2.0\\,\\text{A}$ (effective value). A meter shows that the charger draws from the socket a current whose effective value is $0.052\\,\\text{A}$. The voltage and the current are in phase. The voltage of the secondary coil of the transformer is assumed to be sinusoidal.",
+      "text": "A phone charger contains a transformer whose primary coil has $4600$ turns. The charger is connected to a mains socket whose effective voltage is $230\\,\\text{V}$. The effective value of the voltage of the secondary winding of the transformer is $5.0\\,\\text{V}$ and the effective value of the current is $2.0\\,\\text{A}$; rectification and smoothing are ignored. A meter shows that the charger draws from the socket a current whose effective value is $0.052\\,\\text{A}$. The voltage and the current are in phase. The voltage of the secondary coil of the transformer is assumed to be sinusoidal.",
       "parts": [
         {
           "id": "a",
@@ -2387,7 +2387,7 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "Calculate the output power and the efficiency of the charger.",
+          "text": "Calculate the output power and the efficiency of the transformer.",
           "hints": [
             "What is the expression for power with alternating current when the voltage and the current are in phase? What is the input power?",
             "The power is the product of the effective values $P = U I$, and the efficiency is $\\eta = \\dfrac{P_\\text{anto}}{P_\\text{otto}}$."
@@ -2433,7 +2433,7 @@
           "id": "c",
           "kind": "word",
           "points": 4,
-          "text": "Why does a transformer work only with alternating current? What would happen if the primary coil were connected to a $230\\,\\text{V}$ direct voltage?",
+          "text": "Why does a transformer work only with alternating current? What would happen if the primary coil were connected to a $230\\,\\text{V}$ direct voltage? Why is the core of the transformer made of thin insulated sheets?",
           "hints": [
             "What changes in the core of the transformer when an alternating current flows in the primary coil? What about with a direct current?",
             "Remember that a voltage is induced in the secondary coil only when the flux changes. What limits the current of the primary coil when the flux does not change?"
@@ -2445,7 +2445,7 @@
               "points": 1
             },
             {
-              "text": "Concludes that with a direct voltage no back emf arises in the primary coil, so the current is limited only by the small resistance of the coil wire.",
+              "text": "Concludes that with a direct voltage no back voltage arises in the primary coil, so the current is limited only by the small resistance of the coil wire.",
               "tag": "concept",
               "points": 1
             },
@@ -2573,7 +2573,7 @@
               "name": "v",
               "value": 0.147,
               "unit": "m/s",
-              "tolerance": 0.02
+              "tolerance": 0.03
             },
             {
               "name": "P",
@@ -2641,10 +2641,10 @@
           "id": "d",
           "kind": "word",
           "points": 4,
-          "text": "A longitudinal slit is sawn in the tube and the experiment is repeated. Predict the falling time and justify. Does the slowing change if the magnet is turned the other way round?",
+          "text": "A longitudinal slit is sawn in the tube and the experiment is repeated. Predict the falling time and justify. Does the slowing change if the magnet is turned the other way round? Describe also how the prediction can be tested.",
           "hints": [
             "What kind of paths do the eddy currents have in the slit tube compared with an intact tube?",
-            "Lenz's law does not depend on which pole goes first. What changes in the picture when the magnet is turned?"
+            "Lenz's law does not depend on which pole goes first. What changes when the magnet is turned?"
           ],
           "criteria": [
             {
