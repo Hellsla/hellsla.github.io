@@ -1,15 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: bc8ecd97bc6b84d3
+CONTENT-HASH: 28b76f1ed52644b6
 
 ## Blocking
 
 ## Polish
-- lesson.md:121, "oli silloin v = 15,341 km/s": carried over from my previous report. The JPL value is a present-day value, so give it its date or drop "silloin".
-- lesson.md:55, "nopeus on sama kuin keskivauhti": carried over. This holds only for $v > 0$. The chapter keeps to the positive direction.
+- lesson.md:121, "oli silloin v = 15,341 km/s" (carried over, outside this diff): the JPL value is a present-day value. Give it its date or drop "silloin".
+- lesson.md:55, "nopeus on sama kuin keskivauhti" (carried over): this holds only for $v > 0$. The chapter keeps to the positive direction.
+- inquiry.json ennuste-1, new opt-curve option: its second sentence "Kärry kiihtyy." contradicts the prompt's "liikkuu tasaisesti". A student can rule the option out from the wording alone, without reading the graph shape. This is pedagogy's call; the physics is right.
 
 ## Checked
-- Delta only: `"layout": "figures"` and three option figures for Ennuste 1. The hash was bc8ecd97bc6b84d3 (`--lang fi-easy`) at the start and at the end.
-- opt-origin: the points are (0; 0), (2; 4), (4; 8) and (6; 12) m, and the line goes from (0; 0) to (7; 14). That is $s = 2{,}0\,\text{m/s}\cdot t$, which matches the prompt and the correct option's feedback ($4{,}0\,\text{m}$ at $2{,}0\,\text{s}$, $8{,}0\,\text{m}$ at $4{,}0\,\text{s}$).
-- opt-offset: the points are 4, 8, 12 and 16 m, all on $s = 4\,\text{m} + 2{,}0\,\text{m/s}\cdot t$, with the same slope as the correct option. This shows exactly the misconception the option text states (an intercept $s > 0$) and nothing else. Its feedback ("motion shows as the slope, not the starting position") is correct against this figure.
-- opt-scatter: the residuals are +0,5, −0,6, +0,6 and −0,5 m about the line through the origin with slope 2. That is "near but not exactly on" it, with points on both sides, as the caption says. The feedback is correct: model values have no scatter.
-- All three use the same axes (0–7 s, 0–18 m) and the same slope. Only the property the options differ in changes, so no figure gives away the verdict. Exactly one option is correct.
+- Delta only: one option was added to Ennuste 1 (its text, figure fy1-5/opt-curve and feedback), and the teacher approved the figure.
+  - The existing options, their feedback and the correct flag are unchanged.
+  - Exactly one option is still correct: the line exactly through the origin.
+- The new option is really wrong. With $v = 2{,}0\,\text{m/s}$ from the zero point, the model gives $0$, $4{,}0$, $8{,}0$ and $12\,\text{m}$. These lie on a straight line.
+- The feedback is right on four points:
+  - the cart covers the same distance every second;
+  - doubling the time doubles the position, which holds because $s_0 = 0$;
+  - the values $4{,}0\,\text{m}$ and $8{,}0\,\text{m}$ match the model;
+  - "Käyrä kuvaisi kiihtyvää liikettä" is correct qualitatively and stays within FY1 scope.
+- opt-curve (figures.py:288, shot fig-5):
+  - The points (0; 0), (2; 1,6), (4; 6,4) and (6; 14,4) m lie exactly on the drawn curve $s = 0{,}4\,\text{m/s}^2 \cdot t^2$. The curve steepens, as the caption says.
+  - It uses the same axes as the other options (0–7 s, 0–18 m) and gives no verdict.
+- The hash was 28b76f1ed52644b6 (`--lang fi-easy`) at the start and at the end.

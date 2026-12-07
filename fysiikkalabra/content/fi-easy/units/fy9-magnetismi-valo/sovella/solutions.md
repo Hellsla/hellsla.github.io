@@ -715,3 +715,611 @@ Vuo on nolla hetkellä $t = \dfrac{5{,}0\,\text{mWb}}{20\,\text{mWb/s}} = 0{,}25
 
 ### Hyväksytään myös
 - b-kohdassa teho muodossa $P = e I$ virran $I = \dfrac{e}{R}$ kautta: $I_1 = 0{,}30\,\text{A}$ ja $I_3 = 0{,}225\,\text{A}$ antavat saman tuloksen $0{,}37\,\text{J}$.
+
+## fy9-magnetismi-valo-s10
+
+### a)
+**Annettu:** kiskojen väli (tangon pituus kentässä) $l = 0{,}40\,\text{m}$, magneettivuon tiheys $B = 0{,}25\,\text{T}$, nopeus $v = 1{,}6\,\text{m/s}$
+**Kysytty:** tankoon indusoituva jännite $e$
+**Periaate:** Kun tanko liikkuu, tangon, kiskojen ja vastuksen rajaama pinta-ala kasvaa. Silloin piirin läpi kulkeva vuo muuttuu, ja piiriin indusoituu jännite (luku *Sähkömagneettinen induktio*). Kenttä on kohtisuorassa piirin tasoa vastaan. Tanko liikkuu kohtisuoraan kenttää vastaan. Siksi vuon muutosnopeus on $B\,l\,v$.
+**Kaava:** $\Delta\Phi = B\,l\,\Delta x$, josta $e = \dfrac{\Delta\Phi}{\Delta t} = B\,l\,\dfrac{\Delta x}{\Delta t} = B\,l\,v$
+**Muunnokset:** Ei tarvita. Kaikki suureet ovat SI-yksiköissä.
+**Sijoitus:** $$
+\begin{aligned}
+e &= 0{,}25\,\text{T} \cdot 0{,}40\,\text{m} \cdot 1{,}6\,\text{m/s} \\
+&= 0{,}16\,\text{V}
+\end{aligned}
+$$
+**Vastaus:** Tankoon indusoituu jännite $e = 0{,}16\,\text{V}$. Tuloksessa on kaksi merkitsevää numeroa, kuten lähtötiedoissa.
+**Järkevyys:** Yksikkö: $\text{T}\,\text{m}\,\text{m/s} = \dfrac{\text{V}\,\text{s}}{\text{m}^2}\,\text{m}\,\dfrac{\text{m}}{\text{s}} = \text{V}$. Jännite on pieni, koska nopeus ja kenttä ovat pieniä.
+
+### b)
+**Annettu:** a-kohdan jännite $e = 0{,}16\,\text{V}$, resistanssi $R = 0{,}50\,\Omega$, $l = 0{,}40\,\text{m}$, $B = 0{,}25\,\text{T}$, nopeus on vakio
+**Kysytty:** tangon läpi kulkeva virta $I$ ja tankoa vetävä voima $F$
+**Periaate:** Virtapiirin ainoa resistanssi on vastus. Siksi virta saadaan Ohmin laista. Magneettikenttä kohdistaa virtaa kuljettavaan tankoon voiman (luku *Voima virtajohtimeen: sähkömoottori ja kaiutin*). Nopeus on vakio, joten tankoon kohdistuvien voimien summa on nolla. Vetävä voima on siis yhtä suuri kuin magneettinen voima ja vastakkaissuuntainen.
+**Kaava:** $I = \dfrac{e}{R}$ ja $F = I\,l\,B$
+**Muunnokset:** Ei tarvita.
+**Sijoitus:** $$
+\begin{aligned}
+I &= \dfrac{0{,}16\,\text{V}}{0{,}50\,\Omega} \\
+&= 0{,}32\,\text{A}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+F &= 0{,}32\,\text{A} \cdot 0{,}40\,\text{m} \cdot 0{,}25\,\text{T} \\
+&= 0{,}032\,\text{N}
+\end{aligned}
+$$
+**Vastaus:** Virta on $I = 0{,}32\,\text{A}$ ja vetävä voima on $F = 0{,}032\,\text{N} = 32\,\text{mN}$. Tuloksissa on kaksi merkitsevää numeroa.
+**Järkevyys:** Voima on pieni, noin kolmen gramman painon verran, koska kenttä ja virta ovat pieniä. Yksikkö: $\text{A}\,\text{m}\,\text{T} = \text{N}$.
+
+### c)
+**Annettu:** $F = 0{,}032\,\text{N}$, $v = 1{,}6\,\text{m/s}$, $e = 0{,}16\,\text{V}$, $R = 0{,}50\,\Omega$
+**Kysytty:** vetävän voiman teho $P_\text{mek}$, vastuksen sähköteho $P_\text{sähkö}$ ja niiden vertailu
+**Periaate:** Voiman teho on voima kertaa nopeus. Vastuksessa sähköenergia muuttuu sisäenergiaksi. Sen teho on $\dfrac{e^2}{R}$ (luku *Sähköteho ja vastuksen lämpeneminen*). Jos energia säilyy, tehojen on oltava yhtä suuret.
+**Kaava:** $P_\text{mek} = F\,v$ ja $P_\text{sähkö} = \dfrac{e^2}{R}$
+**Muunnokset:** Ei tarvita.
+**Sijoitus:** $$
+\begin{aligned}
+P_\text{mek} &= 0{,}032\,\text{N} \cdot 1{,}6\,\text{m/s} \\
+&= 0{,}051\,\text{W}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+P_\text{sähkö} &= \dfrac{(0{,}16\,\text{V})^2}{0{,}50\,\Omega} \\
+&= 0{,}051\,\text{W}
+\end{aligned}
+$$
+**Vastaus:** Molemmat tehot ovat $0{,}051\,\text{W}$ (kaksi merkitsevää numeroa). Vetäjän tekemä työ muuttuu kokonaan vastuksessa sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Energia siis säilyy.
+**Järkevyys:** Tehot ovat yhtä suuret, kuten energian säilymisen perusteella pitääkin olla. Jos vetävä voima olisi pienempi kuin magneettinen voima, tanko hidastuisi.
+
+### d)
+**Kysytty:** induktiovirran suunta ylhäältä katsottuna ja magneettisen voiman suunta suhteessa liikkeeseen
+**Periaate:** Lenzin laki: induktiovirran oma magneettikenttä vastustaa vuon muutosta (luku *Lenzin laki ja pyörrevirrat*). Virran suunta saadaan oikean käden säännöllä.
+**Mallivastaus:** Kun tanko liikkuu pois vastuksesta, tangon, kiskojen ja vastuksen rajaama pinta-ala kasvaa. Silloin ylöspäin osoittava vuo kasvaa.
+
+Lenzin lain mukaan induktiovirran oma kenttä vastustaa kasvua. Siksi sen on osoitettava piirin sisällä alaspäin. Oikean käden säännön mukaan virta kiertää tällaisen kentän ympäri ylhäältä katsottuna myötäpäivään.
+
+Tangossa kulkeva virta on magneettikentässä, ja siihen kohdistuu magneettinen voima. Sen täytyy vastustaa liikettä. Jos voima työntäisi tankoa liikkeen suuntaan, tanko kiihtyisi. Silloin vuo muuttuisi yhä nopeammin ja virta kasvaisi. Energiaa syntyisi tyhjästä. Koska voima vastustaa liikettä, tankoa vetävän henkilön työ on se energia, joka muuttuu vastuksessa sisäenergiaksi (c-kohta).
+
+### Yleisiä virheitä
+- a-kohdassa kerrotaan nopeus ja kenttä, mutta tangon pituus $l$ unohtuu. Silloin yksikkö ei ole voltti.
+- b-kohdassa magneettiseksi voimaksi lasketaan $F = e\,B\,l$. Tai virran paikalla käytetään jännitettä. Virta saadaan jakamalla jännite resistanssilla.
+- c-kohdassa verrataan voimaa ja tehoa keskenään. Tai johtopäätös jää tekemättä. Tehojen yhtäsuuruus johtuu energian säilymisestä.
+- d-kohdassa virran suunnaksi sanotaan vastapäivään, koska vuon muutos sekoitetaan vuon suuntaan. Vuo osoittaa ylös ja kasvaa, joten induktiovirran kenttä osoittaa alas.
+
+### Hyväksytään myös
+- c-kohdassa sähköteho muodossa $$
+\begin{aligned}
+P &= e\,I \\
+&= 0{,}16\,\text{V} \cdot 0{,}32\,\text{A} \\
+&= 0{,}051\,\text{W}
+\end{aligned}
+$$ tai muodossa $P = R\,I^2$.
+
+## fy9-magnetismi-valo-s11
+
+### a)
+**Annettu:** pudotuskorkeudet $h = 0{,}050\,\text{m}$ ja $h = 0{,}400\,\text{m}$, putoamiskiihtyvyys $g = 9{,}81\,\text{m/s}^2$
+**Kysytty:** magneetin nopeus $v$ käämin yläreunan kohdalla pienimmältä ja suurimmalta korkeudelta
+**Periaate:** Ilmanvastus jätetään huomiotta, joten mekaaninen energia säilyy. Magneetin potentiaalienergian vähennys muuttuu liike-energiaksi (luku *Liike-energia, potentiaalienergia ja mekaaninen energia*). Oletus: ilmanvastus on mitätön, joten pudotus on vapaata putoamista.
+**Kaava:** $m g h = \tfrac12 m v^2$, josta $v = \sqrt{2gh}$
+**Muunnokset:** Ei tarvita. Korkeudet ovat metreinä.
+**Sijoitus:** $$
+\begin{aligned}
+v_1 &= \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 0{,}050\,\text{m}} \\
+&= 0{,}99\,\text{m/s}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+v_6 &= \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 0{,}400\,\text{m}} \\
+&= 2{,}8\,\text{m/s}
+\end{aligned}
+$$
+**Vastaus:** Nopeus on pienimmällä korkeudella $0{,}99\,\text{m/s}$ ja suurimmalla $2{,}8\,\text{m/s}$. Tuloksissa on kaksi merkitsevää numeroa, kuten korkeudessa $0{,}050\,\text{m}$. Oletus: ilmanvastus on mitätön.
+**Järkevyys:** Korkeus kahdeksankertaistuu, joten nopeus kasvaa kertoimella $\sqrt{8} \approx 2{,}8$: $0{,}99 \cdot 2{,}8 \approx 2{,}8\,\text{m/s}$. Yksikkö: $\sqrt{\text{m/s}^2 \cdot \text{m}} = \text{m/s}$.
+
+### b)
+**Annettu:** kuusi paria $(h_i,\ U_i)$ taulukossa, $g = 9{,}81\,\text{m/s}^2$
+**Kysytty:** vakio $k$ mallissa $U_\text{max} = k\,v$
+**Periaate:** Induktiojännite syntyy, kun vuo muuttuu. Kun magneetti ei liiku ($v = 0$), vuo ei muutu eikä jännitettä ole. Siksi suoran täytyy kulkea origon kautta. Laske nopeudet energian säilymisestä. Sovita sitten origon kautta kulkeva suora pienimmän neliösumman menetelmällä. Vakio on suoran kulmakerroin (luku *Sähkömagneettinen induktio*).
+**Kaava:** $v_i = \sqrt{2 g h_i}$ ja $k = \dfrac{\sum v_i U_i}{\sum v_i^2}$
+**Muunnokset:** Ei tarvita.
+**Sijoitus:** Nopeudet ovat $0{,}99$, $1{,}40$, $1{,}72$, $1{,}98$, $2{,}43$ ja $2{,}80$ (yksikkönä $\text{m/s}$). Summat: $$
+\begin{aligned}
+\sum v_i U_i &= 0{,}99 \cdot 0{,}42 \\
+&\; + 1{,}40 \cdot 0{,}58 \\
+&\; + 1{,}72 \cdot 0{,}72 \\
+&\; + 1{,}98 \cdot 0{,}82 \\
+&\; + 2{,}43 \cdot 0{,}98 \\
+&\; + 2{,}80 \cdot 1{,}08 \\
+&= 9{,}5\,\text{V}\,\text{m/s}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+\sum v_i^2 &= 2g\,\sum h_i \\
+&= 2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}20\,\text{m} \\
+&= 23{,}5\,\text{m}^2/\text{s}^2
+\end{aligned}
+$$ joten $$
+\begin{aligned}
+k &= \dfrac{9{,}5\,\text{V}\,\text{m/s}}{23{,}5\,\text{m}^2/\text{s}^2} \\
+&\approx 0{,}40\,\text{V}\,\text{s/m}
+\end{aligned}
+$$
+**Vastaus:** Vakio on $k \approx 0{,}40\,\text{V}\,\text{s/m}$. Tuloksessa on kaksi merkitsevää numeroa, kuten jännitteissä.
+**Järkevyys:** Yksittäiset suhteet $\dfrac{U_i}{v_i}$ ovat $0{,}39$–$0{,}42\,\text{V}\,\text{s/m}$, joten $k$ on niiden välissä. Yksikkö: $\text{V}/(\text{m/s}) = \text{V}\,\text{s/m}$.
+
+### c)
+**Annettu:** $N = 500$, $k \approx 0{,}403\,\text{V}\,\text{s/m}$, siirtymä $\Delta x = 1{,}0\,\text{cm}$
+**Kysytty:** yhden kierroksen läpi kulkevan vuon muutos $\Delta\Phi$ siirtymällä $\Delta x$
+**Periaate:** Käämissä on $N$ kierrosta, joten $U = N\,\dfrac{\Delta\Phi}{\Delta t}$. Pienellä siirtymällä vuon muutos ajassa on $\dfrac{\Delta\Phi}{\Delta t} = \dfrac{\Delta\Phi}{\Delta x}\,v$. Siksi $U_\text{max} = N\,\dfrac{\Delta\Phi}{\Delta x}\,v$. Kun tätä verrataan malliin $U_\text{max} = k\,v$, saadaan $k = N\,\dfrac{\Delta\Phi}{\Delta x}$. Oletus: vuon muutos siirtymää kohti on likimain vakio tällä lyhyellä matkalla.
+**Kaava:** $\Delta\Phi = \dfrac{k\,\Delta x}{N}$
+**Muunnokset:** $\Delta x = 1{,}0\,\text{cm} = 0{,}010\,\text{m}$.
+**Sijoitus:** $$
+\begin{aligned}
+\Delta\Phi &= \dfrac{0{,}403\,\text{V}\,\text{s/m} \cdot 0{,}010\,\text{m}}{500} \\
+&= 8{,}1 \cdot 10^{-6}\,\text{V}\,\text{s} \\
+&= 8{,}1 \cdot 10^{-6}\,\text{Wb}
+\end{aligned}
+$$
+**Vastaus:** Vuon muutos on $\Delta\Phi \approx 8{,}1\,\mu\text{Wb}$. Tuloksessa on kaksi merkitsevää numeroa.
+**Järkevyys:** Pieni lieriömagneetti antaa yhden kierroksen läpi vuon, jonka suuruusluokka on mikroweberejä. Suuruusluokka kertoo luvun koon suunnilleen. Magneetin kentän ($\sim 0{,}1\,\text{T}$) ja kierroksen pinta-alan ($\sim 10^{-4}\,\text{m}^2$) tulo on $\sim 10\,\mu\text{Wb}$. Yksikkö: $\text{V}\,\text{s} = \text{Wb}$.
+
+### d)
+**Kysytty:** suhteen $U_\text{max}/v$ pieneneminen, sen syy, mittauksen parannus ja mallin kelpoisuus
+**Periaate:** Mittauksen virheet ovat joko satunnaisia tai systemaattisia. Satunnainen virhe on hajontaa oikean arvon ympärillä. Systemaattinen virhe on poikkeama aina samaan suuntaan. Mallin kelpoisuus arvioidaan sen mukaan, millä alueella malli sopii aineistoon.
+**Mallivastaus:** Suhteet $\dfrac{U_i}{v_i}$ ovat $0{,}42$, $0{,}41$, $0{,}42$, $0{,}41$, $0{,}40$ ja $0{,}39\,\text{V}\,\text{s/m}$. Ne eivät vaihtele satunnaisesti vaan pienenevät suurilla nopeuksilla. Kyse on siis systemaattisesta poikkeamasta.
+
+Mahdollinen syy on mittausyksikön liian harva näytteenotto. Kun magneetti kulkee käämin läpi nopeasti, jännitehuippu on kapea. Yksi näyte voi osua huipun viereen, ja silloin mitattu huippuarvo jää liian pieneksi. Muita mahdollisia syitä ovat ilmanvastus ja pyörrevirrat käämin kehyksessä. Ilmanvastuksen takia todellinen nopeus on pienempi kuin $\sqrt{2gh}$.
+
+Mittausta voisi parantaa. Näytteitä voisi ottaa tiheämmin. Jokaisen pudotuksen voisi toistaa useita kertoja. Lisäksi voisi käyttää useampia korkeuksia.
+
+Malli $U_\text{max} = k\,v$ on pienillä nopeuksilla hyvä, ja hajonta on pientä. Suurilla nopeuksilla malli on vain likimääräinen. Vakiota $k$ ei kannata käyttää kaukana mitatun alueen ulkopuolella.
+
+### e)
+**Annettu:** $h = 1{,}00\,\text{m}$, $k \approx 0{,}403\,\text{V}\,\text{s/m}$, $g = 9{,}81\,\text{m/s}^2$
+**Kysytty:** jännite $U_\text{max}$ korkeudelta $1{,}00\,\text{m}$ ja arvion luotettavuus
+**Periaate:** Käytetään sovitettua mallia $U_\text{max} = k\,v$ ja nopeutta $v = \sqrt{2gh}$. Korkeus on yli kaksinkertainen verrattuna suurimpaan mitattuun korkeuteen $0{,}400\,\text{m}$. Siksi arvio on ekstrapolaatio eli arvio mitatun alueen ulkopuolelle.
+**Kaava:** $U_\text{max} = k\sqrt{2gh}$
+**Muunnokset:** Ei tarvita.
+**Sijoitus:** $$
+\begin{aligned}
+U_\text{max} &= 0{,}403\,\text{V}\,\text{s/m} \\
+&\; \cdot \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}00\,\text{m}} \\
+&= 0{,}403\,\text{V}\,\text{s/m} \cdot 4{,}43\,\text{m/s} \\
+&= 1{,}8\,\text{V}
+\end{aligned}
+$$
+**Vastaus:** Jännitteeksi arvioidaan $1{,}8\,\text{V}$. Tuloksessa on kaksi merkitsevää numeroa. Arvio ei ole luotettava. Korkeus on kaukana mitatusta alueesta, ja suuri nopeus pienensi mitattua suhdetta. Siksi todellinen jännite on todennäköisesti arviota pienempi.
+**Järkevyys:** Arvo jatkaa aineiston kasvavaa suuntaa ($1{,}08\,\text{V}$ korkeudella $0{,}400\,\text{m}$), ja sen suuruusluokka on järkevä.
+
+### Yleisiä virheitä
+- a-kohdassa käytetään kaavaa $v = gt$ tai $v = \sqrt{gh}$. Oikea kaava seuraa energian säilymisestä, ja massa supistuu.
+- b-kohdassa sovitetaan suora, jolla on vapaa vakiotermi. Tai kulmakerroin lasketaan vain kahdesta pisteestä. Kun $v = 0$, jännite on nolla, joten suoran tulee kulkea origon kautta.
+- c-kohdassa vuon muutokseksi lasketaan $\Delta\Phi = k\,\Delta x$ ilman kierroslukua $N$. Silloin tulos on $500$-kertainen.
+- d-kohdassa poikkeama selitetään pelkällä "mittausvirheellä" tai "epätarkkuudella". Ei todeta, että poikkeama on systemaattinen, eikä nimetä syytä.
+- e-kohdassa tulosta pidetään yhtä luotettavana kuin aineiston sisällä olevaa arvoa.
+
+### Hyväksytään myös
+- b-kohdassa kulmakerroin suhteiden $\dfrac{U_i}{v_i}$ keskiarvona $0{,}41\,\text{V}\,\text{s/m}$. Pienimmän neliösumman suora origon kautta antaa $0{,}40\,\text{V}\,\text{s/m}$.
+- d-kohdassa jokin muu uskottava virhelähde (esimerkiksi magneetin kallistuminen käämissä), kun sen vaikutus mitattuun huippuarvoon perustellaan.
+
+## fy9-magnetismi-valo-s12
+
+### a)
+**Annettu:** levyjen jännite $U = 900\,\text{V}$, väli $d = 2{,}0\,\text{cm}$, magneettivuon tiheys $B_1 = 0{,}30\,\text{T}$
+**Kysytty:** sähkökentän voimakkuus $E$ ja valitsimen läpäisevä nopeus $v$
+**Periaate:** Levyjen välinen kenttä on tasainen, joten $E = U/d$ (luku *Homogeeninen sähkökenttä*). Ioniin vaikuttavat sähköinen voima $qE$ ja magneettinen voima $qvB_1$. Ne osoittavat vastakkaisiin suuntiin (luku *Varatun hiukkasen liike sähkö- ja magneettikentässä*). Ioni kulkee suoraan, kun voimat ovat yhtä suuret.
+**Kaava:** $E = \dfrac{U}{d}$ ja $q E = q v B_1$, josta $v = \dfrac{E}{B_1}$
+**Muunnokset:** $d = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$.
+**Sijoitus:** $$
+\begin{aligned}
+E &= \dfrac{900\,\text{V}}{0{,}020\,\text{m}} \\
+&= 4{,}5 \cdot 10^{4}\,\text{V/m} \\
+&= 45\,\text{kV/m}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+v &= \dfrac{4{,}5 \cdot 10^{4}\,\text{V/m}}{0{,}30\,\text{T}} \\
+&= 1{,}5 \cdot 10^{5}\,\text{m/s}
+\end{aligned}
+$$
+**Vastaus:** Sähkökentän voimakkuus on $45\,\text{kV/m}$ ja valitsimen läpäisevä nopeus on $1{,}5 \cdot 10^{5}\,\text{m/s}$ ($150\,\text{km/s}$). Tuloksissa on kaksi merkitsevää numeroa, kuten lähtötiedoissa. Nopeus ei riipu ionin massasta eikä varauksesta.
+**Järkevyys:** Nopeus on noin $0{,}05\,\%$ valonnopeudesta, joten tavallinen eli klassinen laskenta kelpaa. Yksikkö: $\dfrac{\text{V/m}}{\text{T}} = \dfrac{\text{V}}{\text{m}} \cdot \dfrac{\text{m}^2}{\text{V}\,\text{s}} = \dfrac{\text{m}}{\text{s}}$.
+
+### b)
+**Annettu:** $v = 1{,}5 \cdot 10^{5}\,\text{m/s}$, $B_2 = 0{,}50\,\text{T}$, $m = 20\,\text{u}$, $q = e$
+**Kysytty:** radan säde $r$
+**Periaate:** Ioni kulkee magneettikentässä ympyrärataa. Magneettinen voima on kohtisuorassa nopeutta vastaan, ja se toimii keskeisvoimana eli voimana, joka osoittaa ympyrän keskipisteeseen (luku *Varatun hiukkasen liike sähkö- ja magneettikentässä*). Newtonin II laki antaa $e v B_2 = \dfrac{m v^2}{r}$.
+**Kaava:** $r = \dfrac{m v}{e B_2}$
+**Muunnokset:** $$
+\begin{aligned}
+m &= 20\,\text{u} \\
+&= 20 \cdot 1{,}6605 \cdot 10^{-27}\,\text{kg} \\
+&= 3{,}32 \cdot 10^{-26}\,\text{kg}
+\end{aligned}
+$$.
+**Sijoitus:** $$
+\begin{aligned}
+r &= \dfrac{m v}{e B_2} \\
+&= \dfrac{4{,}98 \cdot 10^{-21}\,\text{kg}\,\text{m/s}}{8{,}01 \cdot 10^{-20}\,\text{C}\,\text{T}} \\
+&= 0{,}062\,\text{m} \\
+&= 62\,\text{mm}
+\end{aligned}
+$$
+**Vastaus:** Radan säde on $r \approx 62\,\text{mm}$. Tuloksessa on kaksi merkitsevää numeroa.
+**Järkevyys:** Säde on laboratoriolaitteen kokoluokkaa (kuusi senttimetriä). Yksikkö: $\dfrac{\text{kg} \cdot \text{m/s}}{\text{C}\,\text{T}} = \dfrac{\text{N}\,\text{s}}{\text{A}\,\text{s}\,\text{T}} = \text{m}$.
+
+### c)
+**Annettu:** $r_{20} = 62{,}2\,\text{mm}$, $$
+\begin{aligned}
+m_{22} - m_{20} &= 2\,\text{u} \\
+&= 3{,}32 \cdot 10^{-27}\,\text{kg}
+\end{aligned}
+$$, $v$, $B_2$ ja $e$ kuten edellä
+**Kysytty:** isotooppien osumakohtien etäisyys $\Delta x$
+**Periaate:** Ioni osuu ilmaisimeen puoliympyrän jälkeen. Osumakohdan etäisyys tulokohdasta on siis läpimitta $2r$. Säde on suoraan verrannollinen massaan, kun nopeus, varaus ja kenttä ovat samat. Verrannollisuus tarkoittaa, että kun massa kasvaa tietyn osuuden, säde kasvaa saman osuuden.
+**Kaava:** $\Delta x = 2 r_{22} - 2 r_{20} = \dfrac{2\,\Delta m\,v}{e B_2}$
+**Muunnokset:** $2\,\text{u} = 2 \cdot 1{,}6605 \cdot 10^{-27}\,\text{kg} = 3{,}32 \cdot 10^{-27}\,\text{kg}$.
+**Sijoitus:** $$
+\begin{aligned}
+\Delta x &= \dfrac{2\,\Delta m\,v}{e B_2} \\
+&= \dfrac{9{,}96 \cdot 10^{-22}\,\text{kg}\,\text{m/s}}{8{,}01 \cdot 10^{-20}\,\text{C}\,\text{T}} \\
+&= 0{,}012\,\text{m} \\
+&= 12\,\text{mm}
+\end{aligned}
+$$
+**Vastaus:** Osumakohdat ovat $\Delta x \approx 12\,\text{mm}$:n päässä toisistaan. Tuloksessa on kaksi merkitsevää numeroa.
+**Järkevyys:** $^{22}\text{Ne}^+$:n massa on $10\,\%$ suurempi kuin $^{20}\text{Ne}^+$:n. Siksi läpimitta $124\,\text{mm}$ kasvaa $10\,\%$ eli noin $12\,\text{mm}$.
+
+### d)
+**Kysytty:** nopeudenvalitsimen tarkoitus ja sen puuttumisen vaikutus
+**Periaate:** Radan säde on $r = \dfrac{m v}{e B_2}$, joten se riippuu sekä massasta että nopeudesta (luku *Varatun hiukkasen liike sähkö- ja magneettikentässä*). Nopeudenvalitsimessa sähköinen ja magneettinen voima ovat vastakkaissuuntaiset.
+**Mallivastaus:** Radan säde riippuu massan lisäksi nopeudesta. Jos ionit lähtisivät eri nopeuksilla, samankin isotoopin ionit osuisivat eri kohtiin. Ilmaisimeen syntyisi leveä jakauma, jossa $^{20}\text{Ne}^+$:n ja $^{22}\text{Ne}^+$:n piikit menisivät päällekkäin.
+
+Valitsimessa sähköinen voima $qE$ ja magneettinen voima $qvB_1$ ovat vastakkaissuuntaiset. Vain nopeudella $v = E/B_1$ voimien summa on nolla, ja ioni jatkaa suoraan aukkoon. Nopeampi ioni taipuu magneettisen voiman suuntaan ja hitaampi sähköisen voiman suuntaan. Kumpikaan ei pääse aukosta. Kaikilla läpi päässeillä ioneilla on siis sama nopeus, ja säde riippuu vain massasta.
+
+### Yleisiä virheitä
+- a-kohdassa etäisyys jää muuntamatta senttimetreistä metreiksi. Silloin sähkökenttä on tuhat kertaa liian pieni.
+- b-kohdassa massana käytetään kilogrammoina lukua $20$. Tai atomimassayksikköä ei muunneta kilogrammoiksi.
+- c-kohdassa lasketaan erotus $r_{22} - r_{20}$ eikä läpimittojen erotusta. Osumakohdat ovat läpimitan päässä tulokohdasta.
+- d-kohdassa sanotaan, että valitsin "hidastaa" ioneja. Valitsin ei muuta läpi pääsevien ionien nopeutta. Se päästää läpi vain yhden nopeuden.
+
+### Hyväksytään myös
+- c-kohdassa laskenta erikseen: $r_{22} = 68{,}4\,\text{mm}$ ja $2(r_{22} - r_{20}) = 12{,}4\,\text{mm}$. Tulos on sama.
+
+## fy9-magnetismi-valo-s13
+
+### a)
+**Annettu:** kuusi paria $(I_i,\ \Delta m_i)$ taulukossa
+**Kysytty:** suoran $\Delta m = k\,I$ kulmakerroin $k$
+**Periaate:** Johtimeen kohdistuva voima on suoraan verrannollinen virtaan (luku *Voima virtajohtimeen: sähkömoottori ja kaiutin*). Siksi myös lukeman pieneneminen on verrannollinen virtaan. Kun $I = 0$, voimaa ei ole ja vaaka on nollattu. Suoran täytyy siis kulkea origon kautta. Sovita origon kautta kulkeva suora pienimmän neliösumman menetelmällä.
+**Kaava:** $k = \dfrac{\sum I_i\,\Delta m_i}{\sum I_i^2}$
+**Muunnokset:** Ei tarvita. Lasketaan aluksi yksiköillä $\text{A}$ ja $\text{g}$.
+**Sijoitus:** $$
+\begin{aligned}
+\sum I_i\,\Delta m_i &= 0{,}50 \cdot 0{,}45 \\
+&\; + 1{,}00 \cdot 0{,}92 \\
+&\; + 1{,}50 \cdot 1{,}37 \\
+&\; + 2{,}00 \cdot 1{,}84 \\
+&\; + 2{,}50 \cdot 2{,}30 \\
+&\; + 3{,}00 \cdot 2{,}72 \\
+&= 20{,}8\,\text{A}\,\text{g}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+\sum I_i^2 &= 0{,}25 + 1{,}00 + 2{,}25 \\
+&\quad + 4{,}00 + 6{,}25 + 9{,}00 \\
+&= 22{,}75\,\text{A}^2
+\end{aligned}
+$$ joten $$
+\begin{aligned}
+k &= \dfrac{20{,}8\,\text{A}\,\text{g}}{22{,}75\,\text{A}^2} \\
+&\approx 0{,}91\,\text{g/A}
+\end{aligned}
+$$
+**Vastaus:** Kulmakerroin on $k \approx 0{,}91\,\text{g/A}$. Tuloksessa on kaksi merkitsevää numeroa, kuten lukemissa. Pisteet ovat lähellä suoraa, eikä systemaattista poikkeamaa näy. Hajonta on siis pientä.
+**Järkevyys:** Yksittäiset suhteet $\dfrac{\Delta m_i}{I_i}$ ovat $0{,}90$–$0{,}92\,\text{g/A}$, joten $k$ on niiden välissä. Yksikkö: massa jaettuna virralla on $\text{g/A}$.
+
+### b)
+**Annettu:** $k \approx 0{,}914\,\text{g/A}$, johtimen pituus $l = 5{,}0\,\text{cm}$, $g = 9{,}81\,\text{m/s}^2$
+**Kysytty:** magneettivuon tiheys $B$
+**Periaate:** Magneetti kohdistaa virtaa kuljettavaan johtimeen voiman $F = I\,l\,B$. Kenttä on kohtisuorassa johtimeen nähden. Newtonin III lain mukaan johdin kohdistaa magneettiin yhtä suuren vastakkaissuuntaisen voiman. Vaaka näyttää tämän voiman lukeman muutoksena: $F = \Delta m\,g$.
+**Kaava:** $I\,l\,B = \Delta m\,g$, josta $B = \dfrac{\Delta m}{I}\cdot\dfrac{g}{l} = \dfrac{k\,g}{l}$
+**Muunnokset:** $k = 0{,}914\,\text{g/A} = 0{,}914 \cdot 10^{-3}\,\text{kg/A}$ ja $l = 5{,}0\,\text{cm} = 0{,}050\,\text{m}$.
+**Sijoitus:** $$
+\begin{aligned}
+B &= \dfrac{k\,g}{l} \\
+&= \dfrac{8{,}97 \cdot 10^{-3}\,\text{kg}\,\text{m/(A}\,\text{s}^2\text{)}}{0{,}050\,\text{m}} \\
+&= 0{,}179\,\text{T}
+\end{aligned}
+$$
+**Vastaus:** Magneettivuon tiheys on $B \approx 0{,}18\,\text{T}$. Tuloksessa on kaksi merkitsevää numeroa.
+**Järkevyys:** Tulos on pienen kestomagneetin napojen välisen kentän suuruusluokkaa ($0{,}1$–$0{,}5\,\text{T}$). Yksikkö: $\dfrac{\text{kg}}{\text{A}} \cdot \dfrac{\text{m/s}^2}{\text{m}} = \dfrac{\text{N}}{\text{A}\,\text{m}} = \text{T}$.
+
+### c)
+**Kysytty:** virran suunta johtimessa
+**Periaate:** Voiman suunta saadaan oikean käden säännöllä (luku *Voima virtajohtimeen: sähkömoottori ja kaiutin*). Peukalo osoittaa virran suuntaan, etusormi kentän suuntaan ja keskisormi voiman suuntaan. Newtonin III laki yhdistää vaa'an lukeman ja johtimeen kohdistuvan voiman.
+**Mallivastaus:** Vaa'an lukema pienenee. Siksi magneettiin kohdistuu virran takia ylöspäin osoittava voima. Newtonin III lain mukaan johtimeen kohdistuu yhtä suuri alaspäin osoittava voima.
+
+Kenttä osoittaa oikealle ja voima alaspäin. Oikean käden säännön mukaan tämä vaatii virran suunnaksi katsojasta poispäin. Tarkistus: jos virta olisi katsojaa kohti, voima osoittaisi ylöspäin. Silloin magneettiin kohdistuisi alaspäin osoittava vastavoima ja lukema kasvaisi.
+
+### d)
+**Annettu:** $k \approx 0{,}914\,\text{g/A}$, kentän ulottuvuus johtimessa $l = 4{,}6\,\text{cm}$
+**Kysytty:** magneettivuon tiheys uudelleen ja muutos b-kohtaan verrattuna
+**Periaate:** Magneettinen voima kohdistuu vain siihen johtimen osaan, joka on kentässä. Laskennassa käytetään siis kentässä olevaa pituutta.
+**Kaava:** $B = \dfrac{k\,g}{l}$
+**Muunnokset:** $l = 4{,}6\,\text{cm} = 0{,}046\,\text{m}$, $k = 0{,}914 \cdot 10^{-3}\,\text{kg/A}$.
+**Sijoitus:** $$
+\begin{aligned}
+B &= \dfrac{k\,g}{l} \\
+&= \dfrac{8{,}97 \cdot 10^{-3}\,\text{kg}\,\text{m/(A}\,\text{s}^2\text{)}}{0{,}046\,\text{m}} \\
+&= 0{,}195\,\text{T}
+\end{aligned}
+$$
+**Vastaus:** Magneettivuon tiheys on $B \approx 0{,}19\,\text{T}$ (tarkemmin $0{,}195\,\text{T}$). Tulos on noin $9\,\%$ suurempi kuin b-kohdassa, koska voimaan vaikuttaa vain kentässä oleva pituus.
+**Järkevyys:** Pituus pienenee $\dfrac{4{,}6}{5{,}0} = 0{,}92$-kertaiseksi, joten $B$ kasvaa kertoimella $\dfrac{1}{0{,}92} \approx 1{,}09$: $$
+\begin{aligned}
+&0{,}179\,\text{T} \cdot 1{,}09 \\
+&\approx 0{,}195\,\text{T}
+\end{aligned}
+$$.
+
+### Yleisiä virheitä
+- a-kohdassa kulmakerroin lasketaan kahdesta mittauspisteestä. Tai sovitetaan suora, jolla on vapaa vakiotermi, vaikka $I = 0$ antaa muutokseksi nollan.
+- b-kohdassa grammat jäävät muuntamatta kilogrammoiksi tai senttimetrit metreiksi. Silloin $B$ on tuhat tai sata kertaa väärin.
+- c-kohdassa unohdetaan Newtonin III laki, ja suunta päätellään suoraan vaa'an lukeman pienenemisestä. Vaa'an lukema kertoo magneettiin kohdistuvan voiman. Johtimeen kohdistuva voima on sen vastakkaissuuntainen vastavoima.
+- d-kohdassa pituutta ei muuteta, vaikka voima kohdistuu vain kentässä olevaan osaan.
+
+### Hyväksytään myös
+- a-kohdassa kulmakerroin suhteiden $\dfrac{\Delta m_i}{I_i}$ keskiarvona: $0{,}91\,\text{g/A}$.
+- d-kohdassa tulos $0{,}19\,\text{T}$, kun $k = 0{,}91\,\text{g/A}$ pyöristetään ensin ($0{,}194\,\text{T}$).
+
+## fy9-magnetismi-valo-s14
+
+### a)
+**Annettu:** huipusta huippuun -arvo $u_\text{pp} = 34{,}0\,\text{V}$, jakso $T = 8{,}00\,\text{ms}$
+**Kysytty:** taajuus $f$, huippuarvo $u_0$ ja tehollinen arvo $U$
+**Periaate:** Taajuus on jaksonajan käänteisluku. Siniaalto on symmetrinen nollan suhteen, joten huippuarvo on puolet huipusta huippuun -arvosta. Sinimuotoisen jännitteen tehollinen arvo on huippuarvo jaettuna luvulla $\sqrt{2}$ (luku *Generaattori ja vaihtovirta*).
+**Kaava:** $f = \dfrac{1}{T}$, $u_0 = \dfrac{u_\text{pp}}{2}$ ja $U = \dfrac{u_0}{\sqrt{2}}$
+**Muunnokset:** $T = 8{,}00\,\text{ms} = 8{,}00 \cdot 10^{-3}\,\text{s}$.
+**Sijoitus:** $$
+\begin{aligned}
+f &= \dfrac{1}{8{,}00 \cdot 10^{-3}\,\text{s}} \\
+&= 125\,\text{Hz}
+\end{aligned}
+$$ sekä $$
+\begin{aligned}
+u_0 &= \dfrac{34{,}0\,\text{V}}{2} = 17{,}0\,\text{V}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+U &= \dfrac{17{,}0\,\text{V}}{\sqrt{2}} \\
+&= 12{,}0\,\text{V}
+\end{aligned}
+$$
+**Vastaus:** Taajuus on $125\,\text{Hz}$, huippuarvo $17{,}0\,\text{V}$ ja tehollinen arvo $12{,}0\,\text{V}$. Kaikissa tuloksissa on kolme merkitsevää numeroa, kuten luetuissa arvoissa $34{,}0\,\text{V}$ ja $8{,}00\,\text{ms}$.
+**Järkevyys:** Taajuus on suurempi kuin verkon $50\,\text{Hz}$, koska jakso on lyhyempi kuin $20\,\text{ms}$. Taajuus on äänialueella. Tehollinen arvo on huippuarvoa pienempi, kuten pitääkin ($12{,}0 < 17{,}0$).
+
+### b)
+**Annettu:** $R = 12\,\Omega$, $U = 12{,}0\,\text{V}$, $u_0 = 17{,}0\,\text{V}$
+**Kysytty:** keskiteho $P$ ja suurin hetkellinen teho $P_\text{max}$
+**Periaate:** Vastuksessa teho on $\dfrac{u^2}{R}$. Keskiteho lasketaan tehollisella arvolla, koska se vastaa samaa lämmitystä kuin tasajännite $U$. Hetkellinen teho on suurimmillaan, kun jännite on huippuarvossaan.
+**Kaava:** $P = \dfrac{U^2}{R}$ ja $P_\text{max} = \dfrac{u_0^2}{R}$
+**Muunnokset:** Ei tarvita.
+**Sijoitus:** $$
+\begin{aligned}
+P &= \dfrac{(12{,}0\,\text{V})^2}{12\,\Omega} \\
+&= 12\,\text{W}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+P_\text{max} &= \dfrac{(17{,}0\,\text{V})^2}{12\,\Omega} \\
+&= 24\,\text{W}
+\end{aligned}
+$$
+**Vastaus:** Keskiteho on $12\,\text{W}$ ja suurin hetkellinen teho on $24\,\text{W}$. Tuloksissa on kaksi merkitsevää numeroa, kuten resistanssissa.
+**Järkevyys:** Suurin teho on kaksinkertainen keskitehoon verrattuna: $P_\text{max} = \dfrac{(\sqrt{2}\,U)^2}{R} = 2P$. Teho on jännitteen neliö. Funktio $\sin^2$ vaihtelee nollan ja yhden välillä, joten sen keskiarvo on $\tfrac12$.
+
+### c)
+**Kysytty:** miksi tehollista arvoa ei lasketa keskiarvona, ja mitä se tarkoittaa
+**Periaate:** Vastuksen teho riippuu jännitteen neliöstä (luku *Sähköteho ja vastuksen lämpeneminen*). Vaihtojännite on välillä positiivinen ja välillä negatiivinen (luku *Generaattori ja vaihtovirta*).
+**Mallivastaus:** Sinimuotoisen jännitteen keskiarvo yhden jakson yli on nolla, koska positiivinen ja negatiivinen puoli kumoavat toisensa. Keskiarvo ei siis kerro mitään vastuksen lämpenemisestä. Vastus lämpenee silti koko ajan.
+
+Teho riippuu jännitteen neliöstä, ja neliö on aina positiivinen riippumatta jännitteen suunnasta. Tehollinen arvo saadaan ottamalla jännitteen neliön keskiarvo ja siitä neliöjuuri. Siksi sinimuotoiselle jännitteelle $U = \dfrac{u_0}{\sqrt{2}}$.
+
+Tehollinen arvo on sen tasajännitteen suuruus, joka antaisi samalle vastukselle saman keskitehon kuin vaihtojännite.
+
+### d)
+**Annettu:** tehollinen jännite $U = 230\,\text{V}$, taajuus $f = 50\,\text{Hz}$, aika $t = 2{,}0\,\text{ms}$ nollakohdasta (jännite nousussa)
+**Kysytty:** huippuarvo $u_0$ ja hetkellinen jännite $u$ hetkellä $t$
+**Periaate:** Sinimuotoisen jännitteen huippuarvo on $\sqrt{2}$-kertainen tehollisen arvon verrattuna. Jännite on nousussa nollan kohdalla ajanhetkellä $t = 0$. Silloin hetkellinen arvo on $u = u_0 \sin(2\pi f t)$ (luku *Generaattori ja vaihtovirta*).
+**Kaava:** $u_0 = \sqrt{2}\,U$ ja $u = u_0 \sin(2\pi f t)$
+**Muunnokset:** $t = 2{,}0\,\text{ms} = 2{,}0 \cdot 10^{-3}\,\text{s}$. Kulma on $2\pi f t = 2\pi \cdot 50\,\text{Hz} \cdot 2{,}0 \cdot 10^{-3}\,\text{s} = 0{,}63\,\text{rad}$ eli $36^\circ$. Laskin asetetaan radiaaneille tai kulma muunnetaan asteiksi.
+**Sijoitus:** $$
+\begin{aligned}
+u_0 &= \sqrt{2} \cdot 230\,\text{V} \\
+&= 325\,\text{V}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+u &= 325\,\text{V} \cdot \sin(0{,}63\,\text{rad}) \\
+&= 325\,\text{V} \cdot 0{,}59 \\
+&= 191\,\text{V}
+\end{aligned}
+$$
+**Vastaus:** Huippuarvo on $325\,\text{V}$ ja hetkellinen jännite on $191\,\text{V}$. Tuloksissa on kolme merkitsevää numeroa, kuten tehollisessa arvossa $230\,\text{V}$.
+**Järkevyys:** Aika $2{,}0\,\text{ms}$ on kymmenesosa jaksosta ($20\,\text{ms}$). Siksi kulma on $36^\circ$ ja jännite on huippuarvon osassa $\sin 36^\circ = 0{,}59$. Jännite on huippuarvoa pienempi ($191\,\text{V} < 325\,\text{V}$). Se on vielä nousussa, koska kulma $36^\circ$ on pienempi kuin $90^\circ$.
+
+### Yleisiä virheitä
+- a-kohdassa huipusta huippuun -arvoa pidetään huippuarvona. Silloin tehollinen arvo on $\sqrt{2}$ kertaa liian suuri ($24{,}0\,\text{V}$).
+- b-kohdassa keskiteho lasketaan huippuarvolla tai suurin teho tehollisella arvolla. Keskiteho kuuluu laskea tehollisen arvon neliöllä.
+- c-kohdassa sanotaan, että keskiarvo on nolla, ja päätellään tästä, ettei vastus lämpene. Teho riippuu kuitenkin jännitteen neliöstä.
+- d-kohdassa laskin on asteissa, vaikka kulma on annettu radiaaneina, tai päinvastoin. Silloin saadaan $$
+\begin{aligned}
+u &= 325\,\text{V} \sin(0{,}63) \\
+&= 3{,}6\,\text{V}
+\end{aligned}
+$$ tai muu väärä arvo.
+
+### Hyväksytään myös
+- d-kohdassa kulma asteina: $$
+\begin{aligned}
+&360^\circ \cdot 50\,\text{Hz} \cdot 0{,}0020\,\text{s} \\
+&= 36^\circ
+\end{aligned}
+$$.
+
+## fy9-magnetismi-valo-s15
+
+### a)
+**Annettu:** ensiökäämin kierrosluku $N_1 = 4600$, ensiöjännite $U_1 = 230\,\text{V}$, toisiojännite $U_2 = 5{,}0\,\text{V}$
+**Kysytty:** toisiokäämin kierrosluku $N_2$
+**Periaate:** Muuntajan molempien käämien läpi kulkee sama muuttuva vuo. Siksi jännitteet ovat suoraan verrannollisia kierroslukuihin (luku *Muuntaja ja sähköenergian siirto*).
+**Kaava:** $\dfrac{U_2}{U_1} = \dfrac{N_2}{N_1}$, josta $N_2 = N_1\,\dfrac{U_2}{U_1}$
+**Muunnokset:** Ei tarvita. Jännitteet ovat samassa yksikössä, ja yksikkö supistuu.
+**Sijoitus:** $$
+\begin{aligned}
+N_2 &= 4600 \cdot \dfrac{5{,}0\,\text{V}}{230\,\text{V}} \\
+&= 100
+\end{aligned}
+$$
+**Vastaus:** Toisiokäämissä on noin $100$ kierrosta. Kierrosluku on kokonaisluku. Tulos on laskettu jännitteestä, jossa on kaksi merkitsevää numeroa.
+**Järkevyys:** Jännite pienenee $46$-kertaiseksi ($230/5{,}0 = 46$), joten kierroksia on $46$ kertaa vähemmän: $4600/46 = 100$.
+
+### b)
+**Annettu:** $U_2 = 5{,}0\,\text{V}$, $I_2 = 2{,}0\,\text{A}$, $U_1 = 230\,\text{V}$, $I_1 = 0{,}052\,\text{A}$; jännite ja virta ovat samassa vaiheessa
+**Kysytty:** muuntajan antoteho $P_\text{anto}$ ja hyötysuhde $\eta$
+**Periaate:** Kun jännite ja virta ovat samassa vaiheessa, vaihtovirran keskiteho on tehollisten arvojen tulo (luku *Generaattori ja vaihtovirta*). Hyötysuhde on antotehon ja ottotehon osamäärä.
+**Kaava:** $P = U I$ ja $\eta = \dfrac{P_\text{anto}}{P_\text{otto}}$
+**Muunnokset:** Ei tarvita.
+**Sijoitus:** $$
+\begin{aligned}
+P_\text{anto} &= 5{,}0\,\text{V} \cdot 2{,}0\,\text{A} \\
+&= 10\,\text{W}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+P_\text{otto} &= 230\,\text{V} \cdot 0{,}052\,\text{A} \\
+&= 11{,}96\,\text{W}
+\end{aligned}
+$$ joten $$
+\begin{aligned}
+\eta &= \dfrac{10\,\text{W}}{11{,}96\,\text{W}} \\
+&= 0{,}84
+\end{aligned}
+$$
+**Vastaus:** Antoteho on $10\,\text{W}$ ja hyötysuhde on $\eta \approx 84\,\%$. Tuloksissa on kaksi merkitsevää numeroa, kuten virrassa $0{,}052\,\text{A}$.
+**Järkevyys:** Hyötysuhde on alle $100\,\%$, kuten pitääkin. Noin $2{,}0\,\text{W}$ ottotehosta muuttuu laturin sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Laturi on käytössä hieman lämmin, joten tulos sopii.
+
+### c)
+**Kysytty:** miksi muuntaja toimii vain vaihtovirralla ja mitä tasajännitteellä tapahtuisi
+**Periaate:** Induktiojännite syntyy vain, kun vuo muuttuu (luku *Sähkömagneettinen induktio*). Muuntajan toiminta perustuu siihen, että ensiökäämin virran muutos synnyttää muuttuvan vuon (luku *Muuntaja ja sähköenergian siirto*).
+**Mallivastaus:** Kun ensiökäämissä kulkee vaihtovirta, ytimessä oleva magneettivuo muuttuu jatkuvasti. Muuttuva vuo indusoi toisiokäämiin jännitteen. Tasavirralla vuo on vakio, joten toisiokäämiin ei indusoidu jännitettä.
+
+Vaihtovirralla ensiökäämiin indusoituu myös oma vastajännite, joka rajoittaa virtaa. Tasajännitteellä vuo ei muutu eikä vastajännitettä ole. Virtaa rajoittaa silloin vain käämilangan pieni resistanssi. Virta kasvaisi suureksi, käämi kuumenisi ja sulake palaisi tai laite vaurioituisi.
+
+Ydin tehdään ohuista, toisistaan eristetyistä rautalevyistä. Silloin ytimeen syntyvät pyörrevirrat ja niistä aiheutuvat häviöt pienenevät (luku *Lenzin laki ja pyörrevirrat*).
+
+### d)
+**Annettu:** $U_1 = 230\,\text{V}$, $I_1 = 0{,}052\,\text{A}$ (tehollisia arvoja), jännite ja virta samassa vaiheessa
+**Kysytty:** huippuarvot $u_0$ ja $i_0$; keskitehon tarkistus
+**Periaate:** Sinimuotoisen suureen huippuarvo on $\sqrt{2}$-kertainen tehollisen arvon verrattuna. Samassa vaiheessa hetkellinen teho on $p = u_0 i_0 \sin^2(\omega t)$. Funktion $\sin^2$ keskiarvo on $\tfrac12$, joten keskiteho on $\tfrac12 u_0 i_0$.
+**Kaava:** $u_0 = \sqrt{2}\,U_1$, $i_0 = \sqrt{2}\,I_1$ ja $P = \tfrac12 u_0 i_0$
+**Muunnokset:** Ei tarvita.
+**Sijoitus:** $$
+\begin{aligned}
+u_0 &= \sqrt{2} \cdot 230\,\text{V} \\
+&= 325\,\text{V}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+i_0 &= \sqrt{2} \cdot 0{,}052\,\text{A} \\
+&= 0{,}074\,\text{A}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+P &= \tfrac12 \cdot 325\,\text{V} \cdot 0{,}074\,\text{A} \\
+&= 12\,\text{W}
+\end{aligned}
+$$
+**Vastaus:** Ensiöjännitteen huippuarvo on $325\,\text{V}$ ja virran huippuarvo on $0{,}074\,\text{A}$ ($74\,\text{mA}$). Huippuarvoista laskettu keskiteho on $12\,\text{W}$. Se on sama kuin ottoteho b-kohdassa. Tulos on laskettu virrasta, jossa on kaksi merkitsevää numeroa.
+**Järkevyys:** $\tfrac12 u_0 i_0 = \tfrac12 \sqrt{2}\,U\,\sqrt{2}\,I = U I$, joten sama tulos on pakko saada. Yksikkö: $\text{V}\,\text{A} = \text{W}$.
+
+### Yleisiä virheitä
+- a-kohdassa kierrosluku lasketaan käänteisesti $N_2 = N_1 \cdot \dfrac{U_1}{U_2}$. Silloin tulos on $211\,600$.
+- b-kohdassa hyötysuhteeksi lasketaan $\dfrac{I_1}{I_2}$ tai jännitteiden suhde. Hyötysuhde on kuitenkin tehojen suhde.
+- c-kohdassa sanotaan vain, että muuntaja "tarvitsee vaihtovirtaa". Pitää kertoa, että tarvitaan vuon muutos ja sen aiheuttama induktio.
+- d-kohdassa keskitehoksi lasketaan huippuarvojen tulo $u_0 i_0 = 24\,\text{W}$ ilman tekijää $\tfrac12$.
+
+### Hyväksytään myös
+- d-kohdassa huippuarvot kolmella merkitsevällä numerolla, jos tulos perustellaan ($i_0 = 0{,}0735\,\text{A}$).
+- c-kohdassa muuntajan toiminnan selitys pelkästään Faradayn lain kautta, kun vuon muutos mainitaan.
+
+## fy9-magnetismi-valo-s16
+
+### a)
+**Annettu:** matka $s = 1{,}00\,\text{m}$, $g = 9{,}81\,\text{m/s}^2$, muoviputken mitattu aika $0{,}45\,\text{s}$
+**Kysytty:** vapaan pudotuksen aika $t$ ja vertailu muoviputkeen
+**Periaate:** Jos magneettiin vaikuttaa vain painovoima, se putoaa vapaasti. Liike on tasaisesti kiihtyvää liikettä, ja lähtönopeus on nolla (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*).
+**Kaava:** $s = \tfrac12 g t^2$, josta $t = \sqrt{\dfrac{2s}{g}}$
+**Muunnokset:** Ei tarvita.
+**Sijoitus:** $$
+\begin{aligned}
+t &= \sqrt{\dfrac{2 \cdot 1{,}00\,\text{m}}{9{,}81\,\text{m/s}^2}} \\
+&= 0{,}45\,\text{s}
+\end{aligned}
+$$
+**Vastaus:** Vapaan pudotuksen aika on $0{,}45\,\text{s}$. Tuloksessa on kaksi merkitsevää numeroa, kuten mitatussa ajassa. Aika on sama kuin muoviputken mitattu aika, joten muoviputki ei vaikuta magneetin liikkeeseen. Kuparisessa putkessa aika $6{,}8\,\text{s}$ on yli viisitoistakertainen. Hidastus johtuu siis kuparista, joka johtaa sähköä.
+**Järkevyys:** Yksikkö: $\sqrt{\text{m}/(\text{m/s}^2)} = \text{s}$. Metrin pudotus kestää alle sekunnin, kuten arkikokemuskin sanoo.
+
+### b)
+**Annettu:** $m = 12\,\text{g}$, $s = 1{,}00\,\text{m}$, $t = 6{,}8\,\text{s}$, nopeus lähes vakio
+**Kysytty:** nopeus $v$ ja potentiaalienergian muuttumisteho $P$
+**Periaate:** Vakionopeudella magneettiin kohdistuvien voimien summa on nolla (Newtonin I laki). Magneettinen vastusvoima on siis yhtä suuri kuin paino $m g$. Painovoiman teho on voima kertaa nopeus. Samalla teholla potentiaalienergia muuttuu putkessa sisäenergiaksi.
+**Kaava:** $v = \dfrac{s}{t}$ ja $P = m g v$
+**Muunnokset:** $m = 12\,\text{g} = 0{,}012\,\text{kg}$ ja $v$ pyöristetään vasta lopuksi.
+**Sijoitus:** $$
+\begin{aligned}
+v &= \dfrac{1{,}00\,\text{m}}{6{,}8\,\text{s}} \\
+&= 0{,}147\,\text{m/s}
+\end{aligned}
+$$ ja $$
+\begin{aligned}
+P &= 0{,}012\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\
+&\;\cdot 0{,}147\,\text{m/s} \\
+&= 0{,}0173\,\text{W} \\
+&= 17\,\text{mW}
+\end{aligned}
+$$
+**Vastaus:** Nopeus on $v \approx 0{,}15\,\text{m/s}$ ja teho on $P \approx 17\,\text{mW}$. Tuloksissa on kaksi merkitsevää numeroa, kuten massassa ja ajassa.
+**Järkevyys:** Nopeus on noin $3\,\%$ vapaan pudotuksen loppunopeudesta ($4{,}4\,\text{m/s}$). Tämä vastaa aikojen suhdetta $0{,}45/6{,}8$. Teho on pieni, koska magneetti on kevyt ja liike on hidasta. Yksikkö: $\text{kg} \cdot \text{m/s}^2 \cdot \text{m/s} = \text{W}$.
+
+### c)
+**Kysytty:** miksi magneetti putoaa hitaasti kuparisessa putkessa ja mihin sen potentiaalienergia muuttuu
+**Periaate:** Muuttuva magneettivuo indusoi johtavaan aineeseen jännitteen ja pyörrevirtoja (luku *Lenzin laki ja pyörrevirrat*). Pyörrevirta on virta, joka kiertää renkaana johtavassa kappaleessa. Lenzin lain mukaan induktiovirta vastustaa vuon muutosta.
+**Mallivastaus:** Kun magneetti putoaa, putken kuparirenkaiden läpi kulkeva magneettivuo muuttuu. Magneetin alapuolella vuo kasvaa ja yläpuolella se pienenee. Vuon muutos indusoi kupariin jännitteen. Kupari on hyvä johde, joten renkaissa kulkee pyörrevirtoja.
+
+Lenzin lain mukaan pyörrevirtojen oma magneettikenttä vastustaa vuon muutosta. Magneetin alapuolella kenttä työntää magneettia ylöspäin, ja yläpuolella se vetää magneettia ylöspäin. Voima vastustaa putoamista ja hidastaa magneettia. Mitä nopeammin magneetti liikkuu, sitä nopeammin vuo muuttuu. Silloin virta on suurempi ja vastusvoima on suurempi. Siksi magneetti saavuttaa vakionopeuden, jolla vastusvoima on yhtä suuri kuin paino.
+
+Potentiaalienergia ei katoa. Pyörrevirrat kulkevat kuparin resistanssin läpi, ja sähköenergia muuttuu sisäenergiaksi. Kupariputki lämpenee, ja sisäenergia siirtyy lämpönä ympäristöön.
+
+### d)
+**Kysytty:** putoamisaika rakoputkessa ja magneetin kääntämisen vaikutus
+**Periaate:** Pyörrevirta tarvitsee suljetun reitin (luku *Lenzin laki ja pyörrevirrat*). Lenzin laki vastustaa vuon muutosta riippumatta kentän suunnasta.
+**Mallivastaus:** Pitkittäinen rako katkaisee kuparirenkaat, joten virta ei voi kiertää putken ympäri. Pyörrevirrat heikkenevät ja kulkevat vain pieninä silmukoina raon vierellä. Vastusvoima on pieni, ja magneetti putoaa lähes vapaasti. Putoamisaika on lähellä aikaa $0{,}45\,\text{s}$, vähän sitä pidempi.
+
+Jos magneetti käännetään toisin päin, vuo muuttuu samalla nopeudella. Vain kentän suunta on toinen. Induktiovirran kiertosuunta vaihtuu. Lenzin lain mukaan virran kenttä vastustaa silti vuon muutosta, joten vastusvoima ja putoamisaika pysyvät samoina.
+
+Ennusteen voi testata mittaamalla putoamisajan rakoputkessa ja vertaamalla sitä ehjän putken aikaan.
+
+### Yleisiä virheitä
+- a-kohdassa putoamisaika lasketaan kaavalla $t = \sqrt{s/g}$ tai $t = s/g$.
+- b-kohdassa massa jää muuntamatta kilogrammoiksi. Silloin teho on tuhat kertaa liian suuri. Tai teho lasketaan potentiaalienergian muutoksena $mgh$ ilman ajalla jakamista.
+- c-kohdassa sanotaan, että magneetti "vetäytyy kupariin" tai että kupari on magneettinen. Kupari ei ole magneettinen. Jännite indusoituu, kun vuo muuttuu.
+- c-kohdassa energian sanotaan "katoavan" tai muuttuvan "lämmöksi". Oikein: energia muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.
+- d-kohdassa väitetään, että magneetin kääntäminen toisin päin kiihdyttäisi putoamista. Lenzin laki vastustaa muutosta kummassakin tapauksessa.
+
+### Hyväksytään myös
+- b-kohdassa teho energian kautta: $P = \dfrac{m g s}{t}$ antaa saman tuloksen $0{,}017\,\text{W}$.

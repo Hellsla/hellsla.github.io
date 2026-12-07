@@ -1,6 +1,6 @@
 """The pure part of the booklets (work queue 16b, teacher 2026-12-04): how a course is split into parts that a saddle-stitch
-finisher can fold and staple, and how the pages of a part are imposed on A4 sheets. No browser, no PDF library at import,
-so scripts/test_booklet_imposition.py can run it anywhere.
+finisher can fold and staple, and its A4 sheet count. No browser, no PDF library at import,
+so scripts/test_booklet_parts.py can run it anywhere.
 
 A part is: front cover, inside cover (the course contents), the chapters, blank filler pages, back cover. Its page count is
 a multiple of four and at most 4 x MAX_SHEETS (the finisher's limit: "up to 60 pages" = 15 A4 sheets, teacher 2026-12-04).
@@ -72,34 +72,3 @@ def plan_parts(sizes, module_start=(), max_sheets=MAX_SHEETS):
             bounds = b[1]
             return [(bounds[i], bounds[i + 1]) for i in range(len(bounds) - 1)]
         k += 1
-
-
-def saddle_pairs(n):
-    """Imposition of a booklet of `n` pages (a multiple of four, pages 0..n-1 in reading order) on A4 landscape sheets printed
-    double-sided, turned on the short edge. Returns one (left, right) pair of page indices per sheet side, in print order:
-    sheet s front = (n-1-2s, 2s), back = (2s+1, n-2-2s). Folded in the middle, the pages 2s and 2s+1 are the two sides of one leaf,
-    so are n-2-2s and n-1-2s."""
-    if n % 4:
-        raise ValueError("a saddle-stitch booklet has a multiple of four pages")
-    out = []
-    for s in range(n // 4):
-        out.append((n - 1 - 2 * s, 2 * s))
-        out.append((2 * s + 1, n - 2 - 2 * s))
-    return out
-
-
-def impose_saddle(src):
-    """The pages of `src` (a pypdf PdfReader of a multiple of four equal pages, A5) imposed for saddle stitch on A4 landscape sheets,
-    double-sided, turned on the short edge, in the order of saddle_pairs(). Returns a pypdf PdfWriter. The build makes the stapling
-    files of the booklets with it from the A5 files in booklets/ (work queue 16b, B 227: they are not stored in git)."""
-    from pypdf import PageObject, PdfWriter, Transformation
-    pages = list(src.pages)
-    w, h = float(pages[0].mediabox.width), float(pages[0].mediabox.height)
-    out = PdfWriter()
-    for left, right in saddle_pairs(len(pages)):
-        s = PageObject.create_blank_page(width=2 * w, height=h)
-        s.merge_transformed_page(pages[left], Transformation())
-        s.merge_transformed_page(pages[right], Transformation().translate(w, 0))
-        out.add_page(s).compress_content_streams()
-    out.compress_identical_objects()
-    return out

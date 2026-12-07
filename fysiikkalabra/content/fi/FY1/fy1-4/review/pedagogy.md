@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: ed0805111d2738ec
+CONTENT-HASH: 9881b643abb4db50
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json ennuste-1, option "Murtoviiva" — the sim measures deviation from a straight line, so it cannot test a polyline (d = 0 by construction). The feedback refutes it by slopes, i.e. reasoning; word it "aineisto kumoaa", not as an experiment result.
-- lesson.md pysahdy 2 — "Jännite U … kuormituksen x arvoilla" is abstract and unexplained; use a concrete context (jousen venymä) with units.
-- inquiry.json tarkistus-2 — "Retkeläinen oli siis jo kulkenut matkaa, kun kello käynnistettiin" gives away b ≠ 0; drop the sentence.
-- Workload is heavy (2 predictions, 3 experiments, explain, example, virhe, interpret, siirto, 3 checks); it fits an hour only because reflect, siirto and tarkistus-3 stay optional.
-- inquiry.json tarkistus-1, third option ("kulmakerroin on nolla") is a weak distractor; use the k/b swap.
+- inquiry.json ennuste-1 — the correct option is the only one that describes a line by its property (near all points, points on both sides) while the others name a construction, and the prompt already says the motion was uniform from the origin; the choice is partly guessable from wording. Fix: describe each wrong line by what it claims about the motion (e.g. 'vauhti vaihtelee') too, or drop 'liikkui tasaisesti'.
+- inquiry.json koe-1 — the sim's 'Näytä laskettu paras suora' checkbox is available in koe-1 and koe-2, where it hands over the answer the prediction is being tested against; only koe-3 asks for it. Fix: tell the student in koe-1/2 intro to leave it off until the table has three rows.
 
 ## Checked
-- Path: random error, fit, slope, intercept, misfit (Koe 3); matches the slot goals and FY1 scope.
-- Predictions 1 and 2 are arguable before the evidence; I recomputed d for k = 0,3 / 0,5 / 0,6 (0,76 / 0,12 / 0,44 m) and the feedback matches.
-- Koe 1 to 3 lock the other parameter; Koe 3 shows a residual pattern, so d alone does not settle the fit.
-- Sim at 390 and 1280 px: text behind the closed boxes, readout clear, sliders usable.
-- Prediction option figures legible and needed; interpret-task figure description gives data, not the slope.
-- Worked example: seven stages, one step each, not repeated in an exercise.
-- Mistake feedback names the real error (origin assumption, near points, k/b swap); solutions are staged.
-- Exit ticket tests slope, intercept and proportionality. Finnish and glossary terms fine.
-- Exercises not judged (separate packet).
+- Path: hook (two pupils, two lines) -> random-error retrieval -> two predictions -> sim -> three experiments -> theory -> reflect -> worked example -> error-spotting -> graph reading -> transfer -> checks -> exit ticket; matches the slot's goals (graph, linear model, slope, fitting) and no more.
+- Both predictions can be refuted by their experiments: d is minimal at k about 0,5 m/s and b about 61 g; wrong options each get a number-based refutation and the right one names the evidence.
+- Variable control: koe-1 varies k only (b locked), koe-2 b only (k locked), koe-3 k only with the curved data set; reveal after 3 rows.
+- koe-3 makes misfit visible as a pattern in residuals, the key idea beyond 'small d'; its question's distractors are real misconceptions (small d means good fit, no line passes all points).
+- Sim at 390 px: graph, residual segments, sliders and d readout clear; usage, assumptions, calculation behind closed boxes.
+- Worked example (kettle) has seven stages, one step each, figure beside data; reads from the fitted line, not data points.
+- Transfer and checks: common-mistake values (s/t through origin, swapped k and b) have repairing feedback; explain criteria observable and match the prompt.
+- Exit ticket tests the core idea (equation from two points, meaning of b and proportionality).
+- Phone and wide layout: relied on passing layout checks and the 390 px captures I opened; no prose over about 120 words.

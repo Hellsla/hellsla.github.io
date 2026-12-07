@@ -3330,11 +3330,9 @@
     "part": "Osa {{k}}/{{n}} · luvut {{a}}–{{b}}",
     "part_meta": "{{pages}} sivua · {{sheets}} arkkia · {{size}}",
     "download_a5": "Lataa A5-sivut (PDF)",
-    "download_a4": "Lataa nidontaarkit (PDF)",
     "none": "Vihkoja ei ole vielä.",
     "print_h": "Näin tulostat",
-    "print_1": "Tulosta nidontatiedosto: paperi A4 (lokero 1, pitkä reuna edellä), kaksipuolinen, kääntö lyhyen reunan ympäri. Valitse ajurista vain taitto ja nidonta, älä vihkotoimintoa.",
-    "print_2": "Ilman nidontaa: tulosta A5-sivut vihkotulostuksena tai kaksi sivua arkille, taita ja nido käsin. Kuvat ovat värillisiä: nopeus, kiihtyvyys ja voima erottuvat väreistä."
+    "print_2": "Tulosta A5-sivut vihkotulostuksena tai kaksi sivua arkille, taita ja nido käsin. Kuvat ovat värillisiä: nopeus, kiihtyvyys ja voima erottuvat väreistä."
   },
   "korjaukset": {
     "title": "Korjausluettelo",

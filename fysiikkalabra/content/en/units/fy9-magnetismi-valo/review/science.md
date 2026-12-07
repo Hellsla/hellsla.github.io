@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 38b97e38697e232f
+CONTENT-HASH: b10ed4a4fc3944f3
+
+Delta review of s10-s16 (previously PASSed at 02ea8484, b57f894d and fadf5024). This round covers only the margin re-breaks and added intermediate rows since fadf5024; the rest is unchanged and not re-judged.
 
 ## Blocking
 
@@ -7,21 +9,14 @@ None.
 
 ## Polish
 
-1. s7 a, hint 2 and solution "Principle"/"Formula": the circumference is named $\ell$, then used as $s = Nl$, $v = \tfrac{Nl}{t}$. Write $N\ell$ throughout, as the diff did elsewhere.
-2. s8 c (criteria and solution): the critical angle is $\alpha_\text{c}$; unit.md, s2 and the inquiry use the MAFY symbol $\alpha_\text{r}$. Use $\alpha_\text{r}$.
-3. teacher.md, Investigate: "why the slit removes the braking". The data ($0.62\,\text{s}$ against free fall $0.46\,\text{s}$) and the inquiry feedback say the braking stays small, not zero. Write "almost removes".
-4. inquiry `aurinkolasit`: the prompt says the forest is dimmed "only a little", the correct feedback says about half of its light passes. Say "dims the forest much less than the glare" or similar, so the two agree.
-5. Common mistakes "Small angle in a grating" and inquiry lt-6/prior use $\theta$ for the grating angle, the formula block $\alpha$. The added note fixes the order symbol only; one sentence could say $\theta$ is used in the tasks.
+None.
 
 ## Checked
 
-- One script (scratchpad `chk.py`) recomputed every number from the task text with my own formulas next to answers.py: s1–s9 answers and intermediate values, every inquiry number, numeric answer and mistake value, the exit ticket and teacher.md (hook bar 0.378 is to scale). All agree.
-- Independent checks beyond answers.py: least-squares fit of s3 (k = 2.421 µT·m, b = 10.5 µT, µ0 = 1.268·10⁻⁶) against the read line; finite-wire field at 50 cm (4.3 µT < 4.8 µT, so the "too large" claim holds); rainbow angles for n = 1.331/1.343 (42.4°, 40.6°); s5 uncertainty range 529.6–534.8 nm; LHC rounding interval 2.99762–2.99799·10⁸ m/s contains c; s8 line from the fy7-10/fit source data (intercept −0.004, points 0.443/0.890).
-- Figures fy7-7/trace (12 V, 40 ms), fy7-2/track-sign, fy7-5/flux-task-2 and fy7-10/fit match the options and solutions.
-- Physics: Lenz directions, eddy-current braking, DC transformer, fibre bending, thin-film inversions, grating vs dispersion, cyclotron, s7 relativity remark. Each choice has exactly one correct option.
-- Rubric points: each part's criteria sum to its points; 7 × 15 + 20 + 12 = 137 as in teacher.md. Sig-fig reasons hold.
-- Diff since 2cbf331: ℓ notation, the order-symbol note, new prediction `putki-ennuste` (correct option right, before the data), revised hints and assumption in `aineisto`: correct.
-
-## Scores
-
-Definitions 5 · Models and conditions 5 · Causality 5 · Quantitative 5 · Simplifications 5 · Consistency 4 · Assessment 5
+- s12: m v = 3,32e-26 * 1,5e5 = 4,98e-21 kg m/s; e B2 = 1,602e-19 * 0,50 = 8,01e-20 C T; r = 0,0622 m = 0,062 m; 2 dm v = 9,96e-22; dx = 0,0124 m = 0,012 m. Units: kg m/s over C T (T = kg/(C s)) gives m.
+- s13: k g = 0,914e-3 * 9,81 = 8,97e-3 kg m/(A s^2); /0,050 = 0,179 T; /0,046 = 0,195 T; factor 1/0,92 = 1,09 consistent. Units correct in every row.
+- s11 and s13 sums: one term per row, terms identical to before (9,495 and 12,405 recomputed).
+- s10 P blocks (0,051 W; 12 W; 17 mW), s14, s15 blocks: values and units unchanged, only line breaks.
+- 36 deg = 360 * 50 * 0,0020 correct; 3,6 V is the degree-mode error value, meaning unchanged.
+- Formulas identical across fi/en/fi-easy apart from decimal comma/point.
+- `python3 scripts/practice.py check units/fy9-magnetismi-valo` OK for all three (16 tasks, 247 points).

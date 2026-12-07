@@ -285,9 +285,15 @@ def opt_scatter():
                    "täsmälleen sillä; osa on suoran yläpuolella ja osa alapuolella.", [(0, 0.5), (2, 3.4), (4, 8.6), (6, 11.5)], [(0, 0), (7, 14)])
 
 
+def opt_curve():
+    return _opt_st("fy15-opt-curve", "Vaihtoehto: neljä pistettä hetkillä 0, 2, 4 ja 6 s ovat täsmälleen käyrällä, joka lähtee origosta ja nousee "
+                   "sitä jyrkemmin, mitä pidemmälle aika kuluu.", [(t, 0.4 * t * t) for t in (0, 2, 4, 6)],
+                   [(x / 10, 0.4 * (x / 10) ** 2) for x in range(0, 71)])
+
+
 FIGURES = {"hero": hero, "lightning": lightning, "two-friends": two_friends, "motion": motion, "graph": graph, "line-read": line_read,
            "pick-back": pick_back, "pick-away": pick_away, "pick-distance": pick_distance, "pick-vt": pick_vt,
-           "opt-offset": opt_offset, "opt-origin": opt_origin, "opt-scatter": opt_scatter}
+           "opt-offset": opt_offset, "opt-origin": opt_origin, "opt-scatter": opt_scatter, "opt-curve": opt_curve}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "lightning": "safe: the situation only, lightning seen across a lake; no numbers",
@@ -302,4 +308,5 @@ REUSE = {
     "opt-offset": "safe: one option of Ennuste 1 (the points on a line that starts above the origin), no verdict",
     "opt-origin": "safe: one option of Ennuste 1 (the points exactly on a line through the origin), no verdict",
     "opt-scatter": "safe: one option of Ennuste 1 (the points near a line through the origin, not on it), no verdict",
+    "opt-curve": "safe: one option of Ennuste 1 (the points on a curve through the origin that steepens), no verdict",
 }

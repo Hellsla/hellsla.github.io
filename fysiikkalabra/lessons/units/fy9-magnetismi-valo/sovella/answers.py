@@ -182,6 +182,69 @@ out["inq-tutki-P-cu"] = round(1000 * m_t * g * h_t / times["kupari"], 2)        
 out["inq-tutki-P-al"] = round(1000 * m_t * g * h_t / times["alumiini"], 2)
 out["inq-tutki-mgh"] = round(1000 * m_t * g * h_t, 1)                               # mJ
 out["inq-tutki-Ek-cu"] = round(1000 * 0.5 * m_t * (h_t / times["kupari"]) ** 2, 3)  # mJ
+
+# s10: a rod sliding on rails (example data): motional emf, the force that keeps the speed, the powers
+l10, B10, v10, R10 = 0.40, 0.25, 1.6, 0.50
+e10 = B10 * l10 * v10
+I10 = e10 / R10
+F10 = I10 * l10 * B10
+out.update({f"{S}-s10-a": round(e10, 3), f"{S}-s10-b-I": round(I10, 3), f"{S}-s10-b-F": round(F10 * 1e3, 2),
+            f"{S}-s10-c-Pmek": round(F10 * v10 * 1e3, 2), f"{S}-s10-c-Psahko": round(e10 ** 2 / R10 * 1e3, 2)})
+
+# s11: a magnet falls through a coil from the height h; U_max = k v, k from the least squares line through the origin
+h11 = [0.050, 0.100, 0.150, 0.200, 0.300, 0.400]
+U11 = [0.42, 0.58, 0.72, 0.82, 0.98, 1.08]
+v11 = [math.sqrt(2 * g * h) for h in h11]
+k11 = sum(v * u for v, u in zip(v11, U11)) / sum(v * v for v in v11)
+N11 = 500
+out.update({f"{S}-s11-a-v1": round(v11[0], 3), f"{S}-s11-a-v6": round(v11[-1], 3), f"{S}-s11-b": round(k11, 4),
+            f"{S}-s11-b-sumvU": round(sum(v * u for v, u in zip(v11, U11)), 3), f"{S}-s11-b-sumv2": round(sum(v * v for v in v11), 3),
+            f"{S}-s11-b-ratios": [round(u / v, 3) for u, v in zip(U11, v11)],
+            f"{S}-s11-c": round(k11 * 0.010 / N11 * 1e6, 3), f"{S}-s11-e": round(k11 * math.sqrt(2 * g * 1.00), 3)})
+
+# s12: velocity selector and a mass spectrometer (example data), Ne-20 and Ne-22
+u_kg = 1.6605e-27
+d12, U12, B12a, B12b = 0.020, 900.0, 0.30, 0.50
+E12 = U12 / d12
+v12 = E12 / B12a
+r20 = 20 * u_kg * v12 / (e * B12b)
+r22 = 22 * u_kg * v12 / (e * B12b)
+out.update({f"{S}-s12-a-E": round(E12 / 1e3, 3), f"{S}-s12-a-v": round(v12 / 1e3, 3), f"{S}-s12-b": round(r20 * 1e3, 2),
+            f"{S}-s12-b-m": 20 * u_kg, f"{S}-s12-c": round(2 * (r22 - r20) * 1e3, 2), f"{S}-s12-c-r22": round(r22 * 1e3, 2),
+            f"{S}-s12-c-diameter20": round(2 * r20 * 1e3, 1)})
+
+# s13: a current balance (example data), the fall in the reading dm = k I, B = k g / l
+I13 = [0.50, 1.00, 1.50, 2.00, 2.50, 3.00]
+dm13 = [0.45, 0.92, 1.37, 1.84, 2.30, 2.72]                 # g
+k13 = sum(i * m for i, m in zip(I13, dm13)) / sum(i * i for i in I13)
+out.update({f"{S}-s13-a": round(k13, 4), f"{S}-s13-a-sumIdm": round(sum(i * m for i, m in zip(I13, dm13)), 3),
+            f"{S}-s13-a-sumI2": round(sum(i * i for i in I13), 3),
+            f"{S}-s13-b": round(k13 * 1e-3 * g / 0.050, 4), f"{S}-s13-d": round(k13 * 1e-3 * g / 0.046, 4)})
+
+# s14: an oscilloscope reading and the mains voltage (example data)
+upp14, T14, R14 = 34.0, 8.0e-3, 12.0
+u0_14 = upp14 / 2
+U14 = u0_14 / math.sqrt(2)
+out.update({f"{S}-s14-a-f": round(1 / T14, 1), f"{S}-s14-a-u0": u0_14, f"{S}-s14-a-U": round(U14, 3),
+            f"{S}-s14-b-P": round(U14 ** 2 / R14, 3), f"{S}-s14-b-Pmax": round(u0_14 ** 2 / R14, 3)})
+u0_main = math.sqrt(2) * 230
+out.update({f"{S}-s14-d-u0": round(u0_main, 1), f"{S}-s14-d-u": round(u0_main * math.sin(2 * pi * 50 * 2.0e-3), 1),
+            f"{S}-s14-d-angle": round(2 * pi * 50 * 2.0e-3, 3)})
+
+# s15: a phone charger (example data)
+N1_15, U1_15, U2_15, I2_15, I1_15 = 4600, 230.0, 5.0, 2.0, 0.052
+P2_15, P1_15 = U2_15 * I2_15, U1_15 * I1_15
+out.update({f"{S}-s15-a": round(N1_15 * U2_15 / U1_15, 2), f"{S}-s15-b-P": P2_15, f"{S}-s15-b-P1": round(P1_15, 3),
+            f"{S}-s15-b-eta": round(100 * P2_15 / P1_15, 2), f"{S}-s15-d-u0": round(math.sqrt(2) * U1_15, 1),
+            f"{S}-s15-d-i0": round(math.sqrt(2) * I1_15 * 1e3, 2), f"{S}-s15-d-P": round(0.5 * math.sqrt(2) * U1_15 * math.sqrt(2) * I1_15, 3)})
+
+# s16: a magnet falls through a copper tube (example data)
+t16, s16, m16 = 6.8, 1.00, 0.012
+v16 = s16 / t16
+out.update({f"{S}-s16-a": round(math.sqrt(2 * s16 / g), 3), f"{S}-s16-b-v": round(v16, 4),
+            f"{S}-s16-b-P": round(m16 * g * v16 * 1e3, 2), f"{S}-s16-b-vfree": round(math.sqrt(2 * g * s16), 2)})
+
+
 # Sovella numerics
 out["inq-siipi"] = round(230 * 50e-6 * 34, 4)
 out["inq-siipi-52"] = round(230 * 52e-6 * 34, 4)
