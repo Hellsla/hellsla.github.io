@@ -93,6 +93,23 @@ main h2,main h3,main h4,.theory-h,.example-label,.step-label{break-after:avoid}
 .book-qr{display:flex;gap:4mm;align-items:center;margin:0 0 3mm;padding:2.5mm 3mm;border:1px solid #bbb;border-radius:2mm;break-inside:avoid}
 .book-qr svg{width:21mm;height:21mm;flex:none}.book-qr p{margin:0;font-size:8.5pt!important;line-height:1.35}
 .book-qr .u{font-family:monospace;word-break:break-all}
+/* ONE SIZE SYSTEM (teacher 2026-12-07, B 308; work queue 65.3). Before: a page had 12.4, 13, 14, 16, 17 and 18 px next to each
+   other (Pohjatiedot 17 px, the opening hook 17 px, the question 18 px, the goals list 12.4 px). Now five sizes, all in pt:
+   title 15 / section 12 / subsection 10.5 / text 9.3 (body, lists, boxes, goals, Pohjatiedot, hook, question, example, table)
+   / small 8.2 (captions, tags, the use line of a Pohjatiedot row, the QR note). A box has the text size, the question differs by
+   its serif face and its rule, not by size. */
+main :is(p,li,td,th,summary,.hook,.lead,.question,.prior,.prior li,.prior-link,.prior-name,.prior-use,.learn,.learn li,.example-task,
+  .stop-think,.stop-think p,.worked .step,.worked .step p,blockquote,details.opt,.notice,.kc,.intro-aside,.intro-aside p){font-size:9.3pt!important;line-height:1.34!important}
+main :is(.prior-use,.prior-ref,.prior-tag,.prior-n,figcaption,.fig-cap,.caption,.book-qr p){font-size:8.2pt!important;line-height:1.3!important}
+main .prior-n{line-height:1.6!important}
+main h2.intro-h,.intro-aside h2{font-size:9.3pt!important;line-height:1.3!important}   /* the small caps label of a box: text size, bold, spaced */
+main h3,main h4,main .worked .step-label,main .example-label{font-size:10.5pt!important}
+main .question,main .hook{font-weight:500}
+/* a Pohjatiedot list never breaks in the middle of a row, and a row is never left alone on the next page */
+.prior li,.prior-link,.learn li{break-inside:avoid;orphans:2;widows:2}
+.prior>summary{break-after:avoid}
+.prior>ul{margin:0!important;padding-bottom:1mm!important}
+details.prior{break-inside:avoid}
 """
 
 
@@ -194,6 +211,10 @@ def render_chapter(page, f, url, label):
 
 FONTS = SITE / "vendor/fonts"
 BRAND = SITE / "brand"
+# the cover illustration of each part (teacher 2026-12-06, B 293 and B 295; work queue 65): one drawn SVG per part, the same on the Finnish and the English
+# cover, viewBox 0 0 220 180, no text. Only the illustrations the teacher has approved are in this folder; a part without one gets no illustration
+# (never another part's picture). The new ones wait in docs/audits/ until the teacher approves them (B-row), then move here.
+ILLU_DIR = ROOT / "assets/shared/vihkokuvitus"
 SITE_HOME = "https://ruukkilab.fi/"
 # the covers in the site's colours (teacher 2026-11-07): the site's background colour #f7f3ec, `--bg` (teacher 2026-12-04, B 236 "Haluan värilliset kannet"; it replaces
 # B 216's white cover) with the
@@ -207,9 +228,10 @@ html,body{margin:0}body{font-family:"Plus Jakarta Sans",Arial,sans-serif;color:#
 .cover{page:cover;box-sizing:border-box;width:148mm;height:209.5mm;display:flex;flex-direction:column;background:#f7f3ec;
   padding:22mm 16mm 16mm;overflow:hidden}
 .logo{display:block;width:92mm;height:auto}
-.rule{height:1.6mm;margin:30mm 0 9mm;background:linear-gradient(to right,#1a4b2e 0 72%%,#d76a10 72%% 100%%);width:40mm}
+.rule{height:1.6mm;margin:15.45mm 0 9mm;background:linear-gradient(to right,#1a4b2e 0 72%%,#d76a10 72%% 100%%);width:40mm}
 .code{font:700 40pt/1 "Fraunces",Georgia,serif;color:#1a4b2e}
 h1{font:600 20pt/1.22 "Fraunces",Georgia,serif;margin:4mm 0 0;max-width:112mm;color:#14532d}
+.illu{display:block;width:58.2mm;height:47.6mm;margin:-1mm 0 0 auto}
 .foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:6mm}
 .school{width:54mm;height:auto}
 .back{break-before:page;justify-content:space-between;align-items:center;text-align:center}
@@ -241,7 +263,13 @@ def _part_label(t, key, k, n, a, b):
     return t["toc_part_one" if a == b else key].format(k=k, n=n, a=a, b=b)
 
 
-def front_html(course, lang, course_title, titles, starts, bounds, part):
+def cover_illustration(course, part, illu_dir=None):
+    """The SVG file of the part's cover illustration, or None when the part has no approved one."""
+    f = pathlib.Path(illu_dir or ILLU_DIR) / f"{course}-osa{part}.svg"
+    return f if f.exists() else None
+
+
+def front_html(course, lang, course_title, titles, starts, bounds, part, illu_dir=None):
     """The front cover and the inside cover of part `part` (1-based). titles: the chapters' titles as HTML; starts: the page number
     of each chapter (chapter 1 is page 1); bounds: the parts as (first chapter, end chapter) pairs."""
     t = TEXT[lang]
@@ -254,9 +282,11 @@ def front_html(course, lang, course_title, titles, starts, bounds, part):
         rows += f'<li class="part">{html.escape(_part_label(t, "toc_part", k, n, pa + 1, pb))}</li>'
         rows += "".join(f'<li class="{"here" if k == part else ""}"><span class="n">{i + 1}</span><span class="t">{titles[i]}</span>'
                         f'<span class="p">{starts[i]}</span></li>' for i in range(pa, pb))
+    ill = cover_illustration(course, part, illu_dir)
+    ill_html = f'<img class="illu" src="{ill.as_uri()}" alt="">' if ill else ""
     return _doc(lang, f'<div class="cover"><img class="logo" src="{logo.as_uri()}" alt="Ruukkilabra">'
                       f'<div class="rule"></div><div class="code">{course}<span>{html.escape(t["cover_part"].format(course="", k=part, n=n))}</span></div>'
-                      f'<h1>{html.escape(course_title)}</h1><ul class="chs">{chs}</ul>'
+                      f'<h1>{html.escape(course_title)}</h1><ul class="chs">{chs}</ul>{ill_html}'
                       f'<div class="foot"><img class="school" src="{(BRAND / "kiviruukin-lukio-rivi-musta.svg").as_uri()}" '
                       f'alt="Kiviruukin lukio"></div></div>'
                       f'<h2>{t["toc"]}</h2><ol>{rows}</ol>')

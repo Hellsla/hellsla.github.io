@@ -1273,3 +1273,29 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 305, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "Hyväksyn".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 306, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 307 | #1158 | Vihkojen kansikuvitus: 21 uutta kuvitusta (FY1 ja FY2 osa 2, FY3–FY7 osat 2–4, FY8 osat 2–5) | Opettaja 2026-12-07 näki kaikki 29 kantta yhdessä kuvassa (`docs/audits/2026-12-07-kansikuvitus-uudet/kaikki-kannet.png`; hyväksytyt osan 1 -kuvat ja 21 uutta luonnosta) ja verkossa olevat nykyiset kannet (ilman kuvitusta; FY1, FY3 ja FY7 osa 1), ja vastasi: "hyväksyn kannet". Tulkinta (koordinaattori): hyväksyntä koskee kaikkia 29 kantta, myös 21 uutta kuvitusta (täydentää B 293:ää ja B 295:tä); kysymykseen PDF-osien rakennuksesta ei vastattu, joten toimitaan suosituksen mukaan: rakennus erikseen, #1158:n yhdistämisen jälkeen. Hyväksytty: 21 uuden kuvituksen siirto `assets/shared/vihkokuvitus/`-kansioon (#1158) ja vihkojen PDF-osien uudelleenrakennus erillisessä PR:ssä. |
+
+Opettajan vastaus sanatarkasti: "hyväksyn kannet".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 307, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 13.xx (Suomen aikaa), koordinaattorin chat (vihkojen tekstikoot)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 308 | — (työjono 65.3) | Vihkojen tekstikokojen yhtenäistäminen | Opettaja 2026-12-07 näytti vihkon sivun (FY-vihkon s. 4, "Tällä tunnilla opit", "Pohjatiedot", "Pohdinta"), jossa on vähintään neljä eri fonttikokoa, ja kysyi, onko se outoa. Koordinaattori ehdotti (kysymys 4): lisätään jonoon pieni korjaus (vihkon tekstikoot yhdeksi järjestelmäksi: otsikko, leipäteksti, laatikko, kysymys; Pohjatiedot-lista ei katkea kesken), tekijä Sonnet, jaettu muutos (`print_book.py`), ja se yhdistetään 65.2:een (suositus) eikä tehdä erikseen. Tulkinta: opettajan "suosituksen mukaan" hyväksyy ehdotuksen ja yhdistämisen 65.2:een; koordinaattorin kysymys 3 (#1159:n katselmointi) jäi erikseen vastaamatta. |
+
+Opettajan vastaus sanatarkasti: "suosituksen mukaan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 308, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 14.xx (Suomen aikaa), koordinaattorin chat (vihkojen tekstikoot #1163, FY4:n kuvavaihtoehdot #1162)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 309 | #1163 | Vihkojen tekstikoot yhdeksi järjestelmäksi (65.3) ja 58 PDF:n uudelleenrakennus (65.2) | Opettaja 2026-12-07 näki ennen/jälkeen-kuvat (FY1 s. 4, FY5 s. 3, FY8 s. 3; `docs/audits/2026-12-07-vihkojen-tekstikoot/`): koot 12,4/13/14/16/17/18 px → 15/12/10,5/9,3/8,2 pt, Pohjatiedot-rivit eivät katkea, lihavoitu serif-kysymys 9,3 pt:n kokoisena (serif ja viiva erottavat). Kysymys 7: A hyväksyn sellaisenaan, B muutoksia, C en hyväksy. |
+| 310 | #1162 | FY4:n kuvavaihtoehdot (61.2): 12 tehtävää, noin 41 kuvaa | Opettaja 2026-12-07 näki 12 tehtävän kuvat 1280 px:llä (fy4-1 pred-1; fy4-2 L1-06; fy4-3 pred-2, check-1; fy4-5 kertaus, pred-1; fy4-6 kertaus; fy4-10 pred-2, pred-3; fy4-12 pred-3; fy4-14 pred-1, check-1; lista `docs/audits/2026-12-06-kuvavaihtoehdot-fy4.md`). Neljä epäselvää tehtävää (fy4-1 pred-3, fy4-13 L1-08, fy4-4 check-1, fy4-14 pred-3) jäävät tekemättä. Kysymys 8: A hyväksyn kaikki 12 tehtävää. |
+
+Opettajan vastaus sanatarkasti: "A ja A" (kysymys 7: A; kysymys 8: A; tulkinta: kaksi kysymystä, järjestyksessä 7 ja 8).
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 309–310, docs/hyvaksynnat.md`.
