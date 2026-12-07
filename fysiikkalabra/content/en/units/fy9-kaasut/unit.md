@@ -12,211 +12,494 @@ The problems of this lesson revolve around one quantity: **pressure is the force
 
 The gas problems of the exam need two checks before the numbers. **The temperature in kelvins**, because the gas laws are proportionalities that start from absolute zero. **The total pressure**, because a pressure gauge usually shows only the gauge pressure, and the particles of the gas produce the whole pressure.
 
-<svg data-fig="kartta" viewBox="0 0 380 2180" role="img" aria-label="Recognition chart: how do I know which law to use? Start from the situation and see which sign of the task fits. Under each sign is a situation picture. A force spread over an area: pressure is force divided by area. The picture shows a plate of area A pressed down by a force F. Depth in a liquid: the pressure of the liquid is density times the acceleration of free fall times depth. The picture shows a tank of liquid of density rho and a depth h from the surface. Depth and air pressure: the total pressure is the pressure at the surface, usually air pressure, plus the pressure of the liquid. The picture shows air pressure p zero pressing the surface of the liquid and the depth h. The amount of substance is known: use the equation of state, pressure times volume is the amount times the gas constant times temperature. The picture shows a vessel of gas and its quantities p, V, T and n. The state changes, the amount does not: write two states, the product of pressure and volume divided by temperature is the same at the start and at the end. The picture shows a gas going from state one to state two, each with p, V and T. Temperature in degrees Celsius: convert to kelvins by adding 273.15. The picture shows a thermometer whose reading theta is in degrees Celsius and from which the temperature T in kelvins follows. Constant pressure, volume changes: the magnitude of the work is the pressure times the change in volume. The picture shows the piston of a gas moving and the volume changing by delta V at constant pressure p. Internal energy changes: the first law of thermodynamics, the change in internal energy is heat plus work. The picture shows heat Q added to a gas and a piston doing work W on it. A machine takes in heat and does work: the efficiency of a heat engine is the work divided by the heat taken in. The picture shows a machine taking in heat Q one, doing work W and giving out heat Q two." style="max-width:100%;font-size:21px">
-  <line x1="14" y1="80" x2="14" y2="2068" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="8" y="8" width="364" height="72" rx="12" fill="#f1dfb5" stroke="#d9b26a" stroke-width="2.5"/>
-  <foreignObject x="25" y="21.5" width="330" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:21px">$\textbf{how do I tell the law?}$</div></foreignObject>
-  <foreignObject x="20" y="52" width="340" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px">$\text{situation first, then the sign}$</div></foreignObject>
-  <line x1="14" y1="202" x2="30" y2="202" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="98" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="108.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{force spread over an area}$</div></foreignObject>
-  <line x1="40" y1="138" x2="362" y2="138" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="144" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{pressure}$</div></foreignObject>
-  <rect x="238" y="142" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="145" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = F/A$</div></foreignObject>
-  <rect x="40" y="172" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,176) scale(1.6)">
-  <rect x="46" y="40" width="52" height="14" rx="1" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
-  <line x1="72" y1="8" x2="72" y2="31" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M72,38 L68.5,30 L75.5,30 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="82" y="11.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#c92a2a">$\overline{F}$</div></foreignObject>
-  <foreignObject x="65" y="56.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$A$</div></foreignObject>
+<svg data-fig="kartta" viewBox="0 0 344 768" role="img" aria-label="Recognition chart: how do I know which law to use? Start from the situation and see which sign of the task fits. Under each sign is a situation picture. A force spread over an area: pressure is force divided by area. The picture shows a plate of area A pressed down by a force F. Depth in a liquid: the pressure of the liquid is density times the acceleration of free fall times depth. The picture shows a tank of liquid of density rho and a depth h from the surface. Depth and air pressure: the total pressure is the pressure at the surface, usually air pressure, plus the pressure of the liquid. The picture shows air pressure p zero pressing the surface of the liquid and the depth h. The amount of substance is known: use the equation of state, pressure times volume is the amount times the gas constant times temperature. The picture shows a vessel of gas and its quantities p, V, T and n. The state changes, the amount does not: write two states, the product of pressure and volume divided by temperature is the same at the start and at the end. The picture shows a gas going from state one to state two, each with p, V and T. Temperature in degrees Celsius: convert to kelvins by adding 273.15. The picture shows a thermometer whose reading theta is in degrees Celsius and from which the temperature T in kelvins follows. Constant pressure, volume changes: the magnitude of the work is the pressure times the change in volume. The picture shows the piston of a gas moving and the volume changing by delta V at constant pressure p. Internal energy changes: the first law of thermodynamics, the change in internal energy is heat plus work. The picture shows heat Q added to a gas and a piston doing work W on it. A machine takes in heat and does work: the efficiency of a heat engine is the work divided by the heat taken in. The picture shows a machine taking in heat Q one, doing work W and giving out heat Q two." class="fig-rows1" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="336" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
+  <foreignObject x="4" y="27" width="336" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{situation first, then the sign}$</div></foreignObject>
+  <path d="M4,51.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,56)">
+  <path d="M8,52 H56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="40" width="28" height="12" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M32,8 L32,37" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,32.2 L32,37 L29.4,32.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="30" y="12" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <foreignObject x="46.5" y="38" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$A$</div></foreignObject>
   </g>
-  <line x1="14" y1="424" x2="30" y2="424" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="320" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="330.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{depth in a liquid}$</div></foreignObject>
-  <line x1="40" y1="360" x2="362" y2="360" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="366" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{liquid pressure}$</div></foreignObject>
-  <rect x="238" y="364" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="367" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = \rho g h$</div></foreignObject>
-  <rect x="40" y="394" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,398) scale(1.6)">
-  <path d="M30,14 L30,60 L114,60 L114,14" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="31" y="26" width="82" height="33" fill="#cfe5f5"/>
-  <line x1="30" y1="26" x2="114" y2="26" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="122" y1="26" x2="122" y2="52" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="118" y1="26" x2="126" y2="26" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="118" y1="52" x2="126" y2="52" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="129" y="32.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$h$</div></foreignObject>
-  <circle cx="72" cy="52" r="3" fill="#1f2933"/>
-  <foreignObject x="47" y="35.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\rho$</div></foreignObject>
+  <foreignObject x="78" y="64" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{force spread over an area}$</div></foreignObject>
+  <foreignObject x="78" y="89" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{pressure}$</div></foreignObject>
+  <rect x="191" y="87" width="96" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="195" y="90" width="88" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = F/A$</div></foreignObject>
+  <path d="M4,123.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,134)">
+  <rect x="13" y="28" width="38.5" height="25" fill="#dfe6d5"/>
+  <path d="M13,28 H51" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12,22 V54 H52 V22" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24,28 V46 M21,28 h6 M21,46 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="46" r="2.2" fill="#1a4b2e"/>
+  <foreignObject x="24.5" y="30" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$h$</div></foreignObject>
+  <foreignObject x="37.5" y="30" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\rho$</div></foreignObject>
   </g>
-  <line x1="14" y1="661" x2="30" y2="661" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="542" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="552.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{depth and air pressure}$</div></foreignObject>
-  <line x1="40" y1="582" x2="362" y2="582" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="588" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{total pressure}$</div></foreignObject>
-  <rect x="44" y="614" width="170" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="48" y="617" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = p_0 + \rho g h$</div></foreignObject>
-  <rect x="40" y="646" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,650) scale(1.6)">
-  <path d="M30,14 L30,60 L114,60 L114,14" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="31" y="26" width="82" height="33" fill="#cfe5f5"/>
-  <line x1="30" y1="26" x2="114" y2="26" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="122" y1="26" x2="122" y2="52" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="118" y1="26" x2="126" y2="26" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="118" y1="52" x2="126" y2="52" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="129" y="32.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$h$</div></foreignObject>
-  <circle cx="72" cy="52" r="3" fill="#1f2933"/>
-  <foreignObject x="47" y="35.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\rho$</div></foreignObject>
-  <line x1="46" y1="2" x2="46" y2="21" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="46" y1="22" x2="41.5" y2="14" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <line x1="46" y1="22" x2="50.5" y2="14" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <line x1="72" y1="2" x2="72" y2="21" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="72" y1="22" x2="67.5" y2="14" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <line x1="72" y1="22" x2="76.5" y2="14" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <line x1="98" y1="2" x2="98" y2="21" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="98" y1="22" x2="93.5" y2="14" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <line x1="98" y1="22" x2="102.5" y2="14" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <foreignObject x="7" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$p_0$</div></foreignObject>
+  <foreignObject x="78" y="128" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{depth in a liquid}$</div></foreignObject>
+  <foreignObject x="78" y="153" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{liquid pressure}$</div></foreignObject>
+  <rect x="78" y="178" width="96" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="181" width="88" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = \rho g h$</div></foreignObject>
+  <path d="M4,207.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,218)">
+  <rect x="13" y="28" width="38.5" height="25" fill="#dfe6d5"/>
+  <path d="M13,28 H51" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12,22 V54 H52 V22" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24,28 V46 M21,28 h6 M21,46 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="46" r="2.2" fill="#1a4b2e"/>
+  <foreignObject x="24.5" y="30" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$h$</div></foreignObject>
+  <path d="M38,5 L38,25" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M40.6,20.2 L38,25 L35.4,20.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="37" y="5" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$p_0$</div></foreignObject>
   </g>
-  <line x1="14" y1="898" x2="30" y2="898" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="794" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="804.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{amount (mol) known}$</div></foreignObject>
-  <line x1="40" y1="834" x2="362" y2="834" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="840" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{equation of state}$</div></foreignObject>
-  <rect x="238" y="838" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="841" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$pV = nRT$</div></foreignObject>
-  <rect x="40" y="868" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,872) scale(1.6)">
-  <rect x="22" y="12" width="66" height="50" rx="2" fill="none" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="63" cy="41" r="2.8" fill="#1971c2"/>
-  <circle cx="50" cy="30" r="2.8" fill="#1971c2"/>
-  <circle cx="37" cy="53" r="2.8" fill="#1971c2"/>
-  <circle cx="74" cy="42" r="2.8" fill="#1971c2"/>
-  <circle cx="61" cy="31" r="2.8" fill="#1971c2"/>
-  <circle cx="48" cy="20" r="2.8" fill="#1971c2"/>
-  <circle cx="35" cy="43" r="2.8" fill="#1971c2"/>
-  <circle cx="72" cy="32" r="2.8" fill="#1971c2"/>
-  <circle cx="59" cy="21" r="2.8" fill="#1971c2"/>
-  <foreignObject x="112" y="9.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$p$</div></foreignObject>
-  <foreignObject x="112" y="23.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$V$</div></foreignObject>
-  <foreignObject x="112" y="37.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$T$</div></foreignObject>
-  <foreignObject x="112" y="51.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$n$</div></foreignObject>
+  <foreignObject x="78" y="212" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{depth and air pressure}$</div></foreignObject>
+  <foreignObject x="78" y="237" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{total pressure}$</div></foreignObject>
+  <rect x="78" y="262" width="140" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="265" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = p_0 + \rho g h$</div></foreignObject>
+  <path d="M4,291.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,302)">
+  <rect x="12" y="14" width="40" height="38" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="20" cy="24" r="1.8" fill="#7d9a86"/>
+  <circle cx="30" cy="20" r="1.8" fill="#7d9a86"/>
+  <circle cx="42" cy="26" r="1.8" fill="#7d9a86"/>
+  <circle cx="24" cy="38" r="1.8" fill="#7d9a86"/>
+  <circle cx="37" cy="36" r="1.8" fill="#7d9a86"/>
+  <circle cx="46" cy="43" r="1.8" fill="#7d9a86"/>
+  <circle cx="20" cy="46" r="1.8" fill="#7d9a86"/>
+  <circle cx="32" cy="46" r="1.8" fill="#7d9a86"/>
+  <foreignObject x="23.5" y="23" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n$</div></foreignObject>
+  <foreignObject x="-0.5" y="2" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$p$</div></foreignObject>
+  <foreignObject x="51.5" y="2" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$V$</div></foreignObject>
+  <foreignObject x="51.5" y="50" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T$</div></foreignObject>
   </g>
-  <line x1="14" y1="1135" x2="30" y2="1135" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1016" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1026.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{state changes, amount does not}$</div></foreignObject>
-  <line x1="40" y1="1056" x2="362" y2="1056" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="1062" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{two states}$</div></foreignObject>
-  <rect x="44" y="1088" width="180" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="48" y="1091" width="172" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p_1V_1/T_1 = p_2V_2/T_2$</div></foreignObject>
-  <rect x="40" y="1120" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,1124) scale(1.6)">
-  <rect x="8" y="22" width="44" height="38" rx="2" fill="none" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="21" cy="51" r="2.8" fill="#1971c2"/>
-  <circle cx="30" cy="30" r="2.8" fill="#1971c2"/>
-  <circle cx="39" cy="31" r="2.8" fill="#1971c2"/>
-  <circle cx="20" cy="32" r="2.8" fill="#1971c2"/>
-  <circle cx="29" cy="33" r="2.8" fill="#1971c2"/>
-  <foreignObject x="10" y="3.5" width="40" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$p_1V_1T_1$</div></foreignObject>
-  <line x1="58" y1="41" x2="81" y2="41" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="82" y1="41" x2="74" y2="45.5" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <line x1="82" y1="41" x2="74" y2="36.5" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <rect x="92" y="28" width="44" height="32" rx="2" fill="none" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="127" cy="39" r="2.8" fill="#1971c2"/>
-  <circle cx="108" cy="46" r="2.8" fill="#1971c2"/>
-  <circle cx="117" cy="37" r="2.8" fill="#1971c2"/>
-  <circle cx="126" cy="44" r="2.8" fill="#1971c2"/>
-  <circle cx="107" cy="51" r="2.8" fill="#1971c2"/>
-  <foreignObject x="94" y="9.5" width="40" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$p_2V_2T_2$</div></foreignObject>
+  <foreignObject x="78" y="296" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{amount (mol) known}$</div></foreignObject>
+  <foreignObject x="78" y="321" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{equation of state}$</div></foreignObject>
+  <rect x="78" y="346" width="110" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="349" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$pV = nRT$</div></foreignObject>
+  <path d="M4,375.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,386)">
+  <rect x="4" y="22" width="18" height="22" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="40" y="16" width="20" height="30" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="9" cy="28" r="1.8" fill="#7d9a86"/>
+  <circle cx="16" cy="33" r="1.8" fill="#7d9a86"/>
+  <circle cx="10" cy="39" r="1.8" fill="#7d9a86"/>
+  <circle cx="46" cy="22" r="1.8" fill="#7d9a86"/>
+  <circle cx="54" cy="28" r="1.8" fill="#7d9a86"/>
+  <circle cx="46" cy="34" r="1.8" fill="#7d9a86"/>
+  <circle cx="54" cy="40" r="1.8" fill="#7d9a86"/>
+  <path d="M26,33 L36,33" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M31.2,30.4 L36,33 L31.2,35.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="1" y="2.5" width="40" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:10.5px;color:#1a4b2e">$p_1V_1T_1$</div></foreignObject>
+  <foreignObject x="23" y="49.5" width="40" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:10.5px;color:#1a4b2e">$p_2V_2T_2$</div></foreignObject>
   </g>
-  <line x1="14" y1="1387" x2="30" y2="1387" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1268" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1278.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{temperature in degrees Celsius}$</div></foreignObject>
-  <line x1="40" y1="1308" x2="362" y2="1308" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="1314" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{convert to kelvins}$</div></foreignObject>
-  <rect x="44" y="1340" width="190" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="48" y="1343" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = \theta + 273.15\,\text{K}$</div></foreignObject>
-  <rect x="40" y="1372" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,1376) scale(1.6)">
-  <rect x="52" y="8" width="12" height="46" rx="6" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <circle cx="58" cy="58" r="8" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
-  <rect x="55" y="26" width="6" height="30" fill="#c92a2a"/>
-  <line x1="66" y1="14" x2="74" y2="14" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="66" y1="24" x2="74" y2="24" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="66" y1="34" x2="74" y2="34" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="66" y1="44" x2="74" y2="44" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="36" y="15.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:11px">$\theta$</div></foreignObject>
-  <foreignObject x="80" y="31.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$T$</div></foreignObject>
-  <line x1="96" y1="37" x2="119" y2="37" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="120" y1="37" x2="112" y2="41.5" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <line x1="120" y1="37" x2="112" y2="32.5" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="78" y="380" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state changes, amount does not}$</div></foreignObject>
+  <foreignObject x="78" y="405" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{two states}$</div></foreignObject>
+  <rect x="78" y="430" width="176" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="433" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p_1V_1/T_1 = p_2V_2/T_2$</div></foreignObject>
+  <path d="M4,459.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,470)">
+  <path d="M20,10 a4,4 0 0 1 8,0 V40 a8,8 0 1 1 -8,0 Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M24,24 V46" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="24" cy="47" r="5" fill="#d76a10"/>
+  <path d="M30,16 h4 M30,24 h4 M30,32 h4" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="33.5" y="16" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\theta$</div></foreignObject>
+  <path d="M38,42 L50,42" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M45.2,39.4 L50,42 L45.2,44.6" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="50.5" y="35" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T$</div></foreignObject>
   </g>
-  <line x1="14" y1="1624" x2="30" y2="1624" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1520" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1530.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{constant pressure, volume changes}$</div></foreignObject>
-  <line x1="40" y1="1560" x2="362" y2="1560" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="1566" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{work done}$</div></foreignObject>
-  <rect x="232" y="1564" width="130" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="236" y="1567" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$W = p\Delta V$</div></foreignObject>
-  <rect x="40" y="1594" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,1598) scale(1.6)">
-  <path d="M18,14 L18,60 L100,60 L100,14" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="18" y="22" width="82" height="5" rx="1" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
-  <rect x="19" y="27" width="80" height="32" fill="#e7f0f9"/>
-  <rect x="70" y="22" width="30" height="5" rx="1" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-dasharray="3 2"/>
-  <line x1="58" y1="4" x2="58" y2="19" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="58" y1="20" x2="53.5" y2="12" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <line x1="58" y1="20" x2="62.5" y2="12" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <foreignObject x="66" y="1.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$p$</div></foreignObject>
-  <line x1="108" y1="22" x2="108" y2="30" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="116" y="19.5" width="22" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$\Delta V$</div></foreignObject>
+  <foreignObject x="78" y="464" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{temperature in degrees Celsius}$</div></foreignObject>
+  <foreignObject x="78" y="489" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{convert to kelvins}$</div></foreignObject>
+  <rect x="78" y="514" width="170" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="517" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = \theta + 273.15\,\text{K}$</div></foreignObject>
+  <path d="M4,543.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,551)">
+  <rect x="16" y="30" width="32" height="26" fill="#dfe6d5"/>
+  <path d="M16,10 V56 H48 V10" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="16" y="25" width="32" height="5" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M16,18 H48" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <circle cx="22" cy="38" r="1.8" fill="#7d9a86"/>
+  <circle cx="34" cy="36" r="1.8" fill="#7d9a86"/>
+  <circle cx="42" cy="44" r="1.8" fill="#7d9a86"/>
+  <circle cx="26" cy="48" r="1.8" fill="#7d9a86"/>
+  <circle cx="38" cy="50" r="1.8" fill="#7d9a86"/>
+  <path d="M32,2 L32,22" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,17.2 L32,22 L29.4,17.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="33.5" y="1" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$p$</div></foreignObject>
+  <path d="M53,18 V25 M50,18 h6 M50,25 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="48" y="29.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta V$</div></foreignObject>
   </g>
-  <line x1="14" y1="1846" x2="30" y2="1846" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1742" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1752.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{internal energy changes}$</div></foreignObject>
-  <line x1="40" y1="1782" x2="362" y2="1782" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="1788" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{1st law}$</div></foreignObject>
-  <rect x="232" y="1786" width="130" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="236" y="1789" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta U = Q + W$</div></foreignObject>
-  <rect x="40" y="1816" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,1820) scale(1.6)">
-  <rect x="24" y="24" width="66" height="36" rx="2" fill="none" stroke="#1f2933" stroke-width="2.5"/>
-  <circle cx="65" cy="33" r="2.8" fill="#1971c2"/>
-  <circle cx="52" cy="36" r="2.8" fill="#1971c2"/>
-  <circle cx="39" cy="39" r="2.8" fill="#1971c2"/>
-  <circle cx="76" cy="42" r="2.8" fill="#1971c2"/>
-  <circle cx="63" cy="45" r="2.8" fill="#1971c2"/>
-  <circle cx="50" cy="48" r="2.8" fill="#1971c2"/>
-  <circle cx="37" cy="51" r="2.8" fill="#1971c2"/>
-  <circle cx="74" cy="34" r="2.8" fill="#1971c2"/>
-  <circle cx="61" cy="37" r="2.8" fill="#1971c2"/>
-  <rect x="24" y="18" width="66" height="6" rx="1" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
-  <line x1="56" y1="2" x2="56" y2="9" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M56,16 L52.5,8 L59.5,8 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="66" y="1.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$W$</div></foreignObject>
-  <line x1="128" y1="48" x2="101" y2="48" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M94,48 L102,44.5 L102,51.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="114" y="29.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$Q$</div></foreignObject>
+  <foreignObject x="78" y="548" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant pressure,}$</div></foreignObject>
+  <foreignObject x="78" y="570" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{volume changes}$</div></foreignObject>
+  <foreignObject x="78" y="595" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{work done}$</div></foreignObject>
+  <rect x="191" y="593" width="108" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="195" y="596" width="100" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$W = p\Delta V$</div></foreignObject>
+  <path d="M4,621.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,626)">
+  <rect x="16" y="28" width="32" height="28" fill="#dfe6d5"/>
+  <path d="M16,10 V56 H48 V10" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="16" y="23" width="32" height="5" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="22" cy="36" r="1.8" fill="#7d9a86"/>
+  <circle cx="34" cy="34" r="1.8" fill="#7d9a86"/>
+  <circle cx="42" cy="42" r="1.8" fill="#7d9a86"/>
+  <circle cx="26" cy="47" r="1.8" fill="#7d9a86"/>
+  <circle cx="38" cy="50" r="1.8" fill="#7d9a86"/>
+  <path d="M32,3 L32,20" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,15.2 L32,20 L29.4,15.2" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="35.5" y="2" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$W$</div></foreignObject>
+  <path d="M63,44 L51,44" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M55.8,46.6 L51,44 L55.8,41.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="50.5" y="28" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
   </g>
-  <line x1="14" y1="2068" x2="30" y2="2068" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1964" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1974.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{machine takes heat, does work}$</div></foreignObject>
-  <line x1="40" y1="2004" x2="362" y2="2004" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="2010" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{efficiency}$</div></foreignObject>
-  <rect x="238" y="2008" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="2011" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = W/Q_1$</div></foreignObject>
-  <rect x="40" y="2038" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,2042) scale(1.6)">
-  <rect x="46" y="24" width="44" height="28" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
-  <path d="M62,4 L62,12 L59,12 L68,22 L77,12 L74,12 L74,4 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="94" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$Q_1$</div></foreignObject>
-  <path d="M90,44 L118,44 L118,47 L128,38 L118,29 L118,32 L90,32 Z" fill="#2f9e44" stroke-linejoin="round"/>
-  <foreignObject x="114" y="19.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$W$</div></foreignObject>
-  <path d="M63,54 L63,64 L61,64 L68,72 L75,64 L73,64 L73,54 Z" fill="#d0d5da" stroke-linejoin="round"/>
-  <foreignObject x="94" y="57.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$Q_2$</div></foreignObject>
+  <foreignObject x="78" y="634" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{internal energy changes}$</div></foreignObject>
+  <foreignObject x="78" y="659" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{1st law}$</div></foreignObject>
+  <rect x="172" y="657" width="128" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="176" y="660" width="120" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta U = Q + W$</div></foreignObject>
+  <path d="M4,693.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,698)">
+  <rect x="18" y="22" width="24" height="20" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M30,3 L30,19" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32.6,14.2 L30,19 L27.4,14.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="30" y="2" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_1$</div></foreignObject>
+  <path d="M44,32 L60,32" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M55.2,29.4 L60,32 L55.2,34.6" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="15" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$W$</div></foreignObject>
+  <path d="M30,45 L30,60" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32.6,55.2 L30,60 L27.4,55.2" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="30" y="48" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_2$</div></foreignObject>
   </g>
+  <foreignObject x="78" y="706" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{machine takes heat, does work}$</div></foreignObject>
+  <foreignObject x="78" y="731" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{efficiency}$</div></foreignObject>
+  <rect x="210" y="729" width="106" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="214" y="732" width="98" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = W/Q_1$</div></foreignObject>
+  <path d="M4,765.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+</svg>
+<svg data-fig="kartta-2" viewBox="0 0 702 434" role="img" aria-label="Recognition chart: how do I know which law to use? Start from the situation and see which sign of the task fits. Under each sign is a situation picture. A force spread over an area: pressure is force divided by area. The picture shows a plate of area A pressed down by a force F. Depth in a liquid: the pressure of the liquid is density times the acceleration of free fall times depth. The picture shows a tank of liquid of density rho and a depth h from the surface. Depth and air pressure: the total pressure is the pressure at the surface, usually air pressure, plus the pressure of the liquid. The picture shows air pressure p zero pressing the surface of the liquid and the depth h. The amount of substance is known: use the equation of state, pressure times volume is the amount times the gas constant times temperature. The picture shows a vessel of gas and its quantities p, V, T and n. The state changes, the amount does not: write two states, the product of pressure and volume divided by temperature is the same at the start and at the end. The picture shows a gas going from state one to state two, each with p, V and T. Temperature in degrees Celsius: convert to kelvins by adding 273.15. The picture shows a thermometer whose reading theta is in degrees Celsius and from which the temperature T in kelvins follows. Constant pressure, volume changes: the magnitude of the work is the pressure times the change in volume. The picture shows the piston of a gas moving and the volume changing by delta V at constant pressure p. Internal energy changes: the first law of thermodynamics, the change in internal energy is heat plus work. The picture shows heat Q added to a gas and a piston doing work W on it. A machine takes in heat and does work: the efficiency of a heat engine is the work divided by the heat taken in. The picture shows a machine taking in heat Q one, doing work W and giving out heat Q two." class="fig-rows2" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="202" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
+  <foreignObject x="212" y="4" width="486" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{situation first, then the sign}$</div></foreignObject>
+  <path d="M4,29.5 h694" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,40)">
+  <path d="M8,52 H56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="40" width="28" height="12" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M32,8 L32,37" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,32.2 L32,37 L29.4,32.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="30" y="12" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <foreignObject x="46.5" y="38" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$A$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{force spread over an area}$</div></foreignObject>
+  <foreignObject x="78" y="73" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{pressure}$</div></foreignObject>
+  <rect x="191" y="71" width="96" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="195" y="74" width="88" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = F/A$</div></foreignObject>
+  <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,40)">
+  <rect x="13" y="28" width="38.5" height="25" fill="#dfe6d5"/>
+  <path d="M13,28 H51" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12,22 V54 H52 V22" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24,28 V46 M21,28 h6 M21,46 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="46" r="2.2" fill="#1a4b2e"/>
+  <foreignObject x="24.5" y="30" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$h$</div></foreignObject>
+  <foreignObject x="37.5" y="30" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\rho$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{depth in a liquid}$</div></foreignObject>
+  <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{liquid pressure}$</div></foreignObject>
+  <rect x="436" y="84" width="96" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="87" width="88" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = \rho g h$</div></foreignObject>
+  <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,124)">
+  <rect x="13" y="28" width="38.5" height="25" fill="#dfe6d5"/>
+  <path d="M13,28 H51" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12,22 V54 H52 V22" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24,28 V46 M21,28 h6 M21,46 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="46" r="2.2" fill="#1a4b2e"/>
+  <foreignObject x="24.5" y="30" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$h$</div></foreignObject>
+  <path d="M38,5 L38,25" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M40.6,20.2 L38,25 L35.4,20.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="37" y="5" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$p_0$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{depth and air pressure}$</div></foreignObject>
+  <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{total pressure}$</div></foreignObject>
+  <rect x="78" y="168" width="140" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="171" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = p_0 + \rho g h$</div></foreignObject>
+  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,124)">
+  <rect x="12" y="14" width="40" height="38" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="20" cy="24" r="1.8" fill="#7d9a86"/>
+  <circle cx="30" cy="20" r="1.8" fill="#7d9a86"/>
+  <circle cx="42" cy="26" r="1.8" fill="#7d9a86"/>
+  <circle cx="24" cy="38" r="1.8" fill="#7d9a86"/>
+  <circle cx="37" cy="36" r="1.8" fill="#7d9a86"/>
+  <circle cx="46" cy="43" r="1.8" fill="#7d9a86"/>
+  <circle cx="20" cy="46" r="1.8" fill="#7d9a86"/>
+  <circle cx="32" cy="46" r="1.8" fill="#7d9a86"/>
+  <foreignObject x="23.5" y="23" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n$</div></foreignObject>
+  <foreignObject x="-0.5" y="2" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$p$</div></foreignObject>
+  <foreignObject x="51.5" y="2" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$V$</div></foreignObject>
+  <foreignObject x="51.5" y="50" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{amount (mol) known}$</div></foreignObject>
+  <foreignObject x="436" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{equation of state}$</div></foreignObject>
+  <rect x="436" y="168" width="110" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="171" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$pV = nRT$</div></foreignObject>
+  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,208)">
+  <rect x="4" y="22" width="18" height="22" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="40" y="16" width="20" height="30" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="9" cy="28" r="1.8" fill="#7d9a86"/>
+  <circle cx="16" cy="33" r="1.8" fill="#7d9a86"/>
+  <circle cx="10" cy="39" r="1.8" fill="#7d9a86"/>
+  <circle cx="46" cy="22" r="1.8" fill="#7d9a86"/>
+  <circle cx="54" cy="28" r="1.8" fill="#7d9a86"/>
+  <circle cx="46" cy="34" r="1.8" fill="#7d9a86"/>
+  <circle cx="54" cy="40" r="1.8" fill="#7d9a86"/>
+  <path d="M26,33 L36,33" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M31.2,30.4 L36,33 L31.2,35.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="1" y="2.5" width="40" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:10.5px;color:#1a4b2e">$p_1V_1T_1$</div></foreignObject>
+  <foreignObject x="23" y="49.5" width="40" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:10.5px;color:#1a4b2e">$p_2V_2T_2$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state changes, amount does not}$</div></foreignObject>
+  <foreignObject x="78" y="227" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{two states}$</div></foreignObject>
+  <rect x="78" y="252" width="176" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="255" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p_1V_1/T_1 = p_2V_2/T_2$</div></foreignObject>
+  <path d="M4,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,208)">
+  <path d="M20,10 a4,4 0 0 1 8,0 V40 a8,8 0 1 1 -8,0 Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M24,24 V46" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="24" cy="47" r="5" fill="#d76a10"/>
+  <path d="M30,16 h4 M30,24 h4 M30,32 h4" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="33.5" y="16" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\theta$</div></foreignObject>
+  <path d="M38,42 L50,42" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M45.2,39.4 L50,42 L45.2,44.6" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="50.5" y="35" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{temperature in degrees Celsius}$</div></foreignObject>
+  <foreignObject x="436" y="227" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{convert to kelvins}$</div></foreignObject>
+  <rect x="436" y="252" width="170" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="255" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = \theta + 273.15\,\text{K}$</div></foreignObject>
+  <path d="M362,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,289)">
+  <rect x="16" y="30" width="32" height="26" fill="#dfe6d5"/>
+  <path d="M16,10 V56 H48 V10" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="16" y="25" width="32" height="5" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M16,18 H48" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <circle cx="22" cy="38" r="1.8" fill="#7d9a86"/>
+  <circle cx="34" cy="36" r="1.8" fill="#7d9a86"/>
+  <circle cx="42" cy="44" r="1.8" fill="#7d9a86"/>
+  <circle cx="26" cy="48" r="1.8" fill="#7d9a86"/>
+  <circle cx="38" cy="50" r="1.8" fill="#7d9a86"/>
+  <path d="M32,2 L32,22" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,17.2 L32,22 L29.4,17.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="33.5" y="1" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$p$</div></foreignObject>
+  <path d="M53,18 V25 M50,18 h6 M50,25 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="48" y="29.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta V$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="286" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant pressure,}$</div></foreignObject>
+  <foreignObject x="78" y="308" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{volume changes}$</div></foreignObject>
+  <foreignObject x="78" y="333" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{work done}$</div></foreignObject>
+  <rect x="191" y="331" width="108" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="195" y="334" width="100" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$W = p\Delta V$</div></foreignObject>
+  <path d="M4,359.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,289)">
+  <rect x="16" y="28" width="32" height="28" fill="#dfe6d5"/>
+  <path d="M16,10 V56 H48 V10" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="16" y="23" width="32" height="5" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="22" cy="36" r="1.8" fill="#7d9a86"/>
+  <circle cx="34" cy="34" r="1.8" fill="#7d9a86"/>
+  <circle cx="42" cy="42" r="1.8" fill="#7d9a86"/>
+  <circle cx="26" cy="47" r="1.8" fill="#7d9a86"/>
+  <circle cx="38" cy="50" r="1.8" fill="#7d9a86"/>
+  <path d="M32,3 L32,20" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,15.2 L32,20 L29.4,15.2" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="35.5" y="2" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$W$</div></foreignObject>
+  <path d="M63,44 L51,44" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M55.8,46.6 L51,44 L55.8,41.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="50.5" y="28" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="297" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{internal energy changes}$</div></foreignObject>
+  <foreignObject x="436" y="322" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{1st law}$</div></foreignObject>
+  <rect x="530" y="320" width="128" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="534" y="323" width="120" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta U = Q + W$</div></foreignObject>
+  <path d="M362,359.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,364)">
+  <rect x="18" y="22" width="24" height="20" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M30,3 L30,19" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32.6,14.2 L30,19 L27.4,14.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="30" y="2" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_1$</div></foreignObject>
+  <path d="M44,32 L60,32" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M55.2,29.4 L60,32 L55.2,34.6" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="15" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$W$</div></foreignObject>
+  <path d="M30,45 L30,60" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32.6,55.2 L30,60 L27.4,55.2" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="30" y="48" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_2$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="372" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{machine takes heat, does work}$</div></foreignObject>
+  <foreignObject x="78" y="397" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{efficiency}$</div></foreignObject>
+  <rect x="210" y="395" width="106" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="214" y="398" width="98" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = W/Q_1$</div></foreignObject>
+  <path d="M4,431.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+</svg>
+<svg data-fig="kartta-3" viewBox="0 0 1060 278" role="img" aria-label="Recognition chart: how do I know which law to use? Start from the situation and see which sign of the task fits. Under each sign is a situation picture. A force spread over an area: pressure is force divided by area. The picture shows a plate of area A pressed down by a force F. Depth in a liquid: the pressure of the liquid is density times the acceleration of free fall times depth. The picture shows a tank of liquid of density rho and a depth h from the surface. Depth and air pressure: the total pressure is the pressure at the surface, usually air pressure, plus the pressure of the liquid. The picture shows air pressure p zero pressing the surface of the liquid and the depth h. The amount of substance is known: use the equation of state, pressure times volume is the amount times the gas constant times temperature. The picture shows a vessel of gas and its quantities p, V, T and n. The state changes, the amount does not: write two states, the product of pressure and volume divided by temperature is the same at the start and at the end. The picture shows a gas going from state one to state two, each with p, V and T. Temperature in degrees Celsius: convert to kelvins by adding 273.15. The picture shows a thermometer whose reading theta is in degrees Celsius and from which the temperature T in kelvins follows. Constant pressure, volume changes: the magnitude of the work is the pressure times the change in volume. The picture shows the piston of a gas moving and the volume changing by delta V at constant pressure p. Internal energy changes: the first law of thermodynamics, the change in internal energy is heat plus work. The picture shows heat Q added to a gas and a piston doing work W on it. A machine takes in heat and does work: the efficiency of a heat engine is the work divided by the heat taken in. The picture shows a machine taking in heat Q one, doing work W and giving out heat Q two." class="fig-rows3" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="202" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
+  <foreignObject x="212" y="4" width="844" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{situation first, then the sign}$</div></foreignObject>
+  <path d="M4,29.5 h1052" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,40)">
+  <path d="M8,52 H56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="40" width="28" height="12" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M32,8 L32,37" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,32.2 L32,37 L29.4,32.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="30" y="12" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <foreignObject x="46.5" y="38" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$A$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{force spread over an area}$</div></foreignObject>
+  <foreignObject x="78" y="73" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{pressure}$</div></foreignObject>
+  <rect x="191" y="71" width="96" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="195" y="74" width="88" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = F/A$</div></foreignObject>
+  <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,40)">
+  <rect x="13" y="28" width="38.5" height="25" fill="#dfe6d5"/>
+  <path d="M13,28 H51" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12,22 V54 H52 V22" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24,28 V46 M21,28 h6 M21,46 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="46" r="2.2" fill="#1a4b2e"/>
+  <foreignObject x="24.5" y="30" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$h$</div></foreignObject>
+  <foreignObject x="37.5" y="30" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\rho$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{depth in a liquid}$</div></foreignObject>
+  <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{liquid pressure}$</div></foreignObject>
+  <rect x="436" y="84" width="96" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="87" width="88" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = \rho g h$</div></foreignObject>
+  <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,40)">
+  <rect x="13" y="28" width="38.5" height="25" fill="#dfe6d5"/>
+  <path d="M13,28 H51" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12,22 V54 H52 V22" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24,28 V46 M21,28 h6 M21,46 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="46" r="2.2" fill="#1a4b2e"/>
+  <foreignObject x="24.5" y="30" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$h$</div></foreignObject>
+  <path d="M38,5 L38,25" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M40.6,20.2 L38,25 L35.4,20.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="37" y="5" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$p_0$</div></foreignObject>
+  </g>
+  <foreignObject x="794" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{depth and air pressure}$</div></foreignObject>
+  <foreignObject x="794" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{total pressure}$</div></foreignObject>
+  <rect x="794" y="84" width="140" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="798" y="87" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p = p_0 + \rho g h$</div></foreignObject>
+  <path d="M720,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,124)">
+  <rect x="12" y="14" width="40" height="38" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="20" cy="24" r="1.8" fill="#7d9a86"/>
+  <circle cx="30" cy="20" r="1.8" fill="#7d9a86"/>
+  <circle cx="42" cy="26" r="1.8" fill="#7d9a86"/>
+  <circle cx="24" cy="38" r="1.8" fill="#7d9a86"/>
+  <circle cx="37" cy="36" r="1.8" fill="#7d9a86"/>
+  <circle cx="46" cy="43" r="1.8" fill="#7d9a86"/>
+  <circle cx="20" cy="46" r="1.8" fill="#7d9a86"/>
+  <circle cx="32" cy="46" r="1.8" fill="#7d9a86"/>
+  <foreignObject x="23.5" y="23" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n$</div></foreignObject>
+  <foreignObject x="-0.5" y="2" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$p$</div></foreignObject>
+  <foreignObject x="51.5" y="2" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$V$</div></foreignObject>
+  <foreignObject x="51.5" y="50" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{amount (mol) known}$</div></foreignObject>
+  <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{equation of state}$</div></foreignObject>
+  <rect x="78" y="168" width="110" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="171" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$pV = nRT$</div></foreignObject>
+  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,124)">
+  <rect x="4" y="22" width="18" height="22" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="40" y="16" width="20" height="30" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="9" cy="28" r="1.8" fill="#7d9a86"/>
+  <circle cx="16" cy="33" r="1.8" fill="#7d9a86"/>
+  <circle cx="10" cy="39" r="1.8" fill="#7d9a86"/>
+  <circle cx="46" cy="22" r="1.8" fill="#7d9a86"/>
+  <circle cx="54" cy="28" r="1.8" fill="#7d9a86"/>
+  <circle cx="46" cy="34" r="1.8" fill="#7d9a86"/>
+  <circle cx="54" cy="40" r="1.8" fill="#7d9a86"/>
+  <path d="M26,33 L36,33" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M31.2,30.4 L36,33 L31.2,35.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="1" y="2.5" width="40" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:10.5px;color:#1a4b2e">$p_1V_1T_1$</div></foreignObject>
+  <foreignObject x="23" y="49.5" width="40" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:10.5px;color:#1a4b2e">$p_2V_2T_2$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state changes, amount does not}$</div></foreignObject>
+  <foreignObject x="436" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{two states}$</div></foreignObject>
+  <rect x="436" y="168" width="176" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="171" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$p_1V_1/T_1 = p_2V_2/T_2$</div></foreignObject>
+  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,124)">
+  <path d="M20,10 a4,4 0 0 1 8,0 V40 a8,8 0 1 1 -8,0 Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M24,24 V46" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="24" cy="47" r="5" fill="#d76a10"/>
+  <path d="M30,16 h4 M30,24 h4 M30,32 h4" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="33.5" y="16" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\theta$</div></foreignObject>
+  <path d="M38,42 L50,42" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M45.2,39.4 L50,42 L45.2,44.6" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="50.5" y="35" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T$</div></foreignObject>
+  </g>
+  <foreignObject x="794" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{temperature in degrees Celsius}$</div></foreignObject>
+  <foreignObject x="794" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{convert to kelvins}$</div></foreignObject>
+  <rect x="794" y="168" width="170" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="798" y="171" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = \theta + 273.15\,\text{K}$</div></foreignObject>
+  <path d="M720,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,205)">
+  <rect x="16" y="30" width="32" height="26" fill="#dfe6d5"/>
+  <path d="M16,10 V56 H48 V10" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="16" y="25" width="32" height="5" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M16,18 H48" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <circle cx="22" cy="38" r="1.8" fill="#7d9a86"/>
+  <circle cx="34" cy="36" r="1.8" fill="#7d9a86"/>
+  <circle cx="42" cy="44" r="1.8" fill="#7d9a86"/>
+  <circle cx="26" cy="48" r="1.8" fill="#7d9a86"/>
+  <circle cx="38" cy="50" r="1.8" fill="#7d9a86"/>
+  <path d="M32,2 L32,22" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,17.2 L32,22 L29.4,17.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="33.5" y="1" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$p$</div></foreignObject>
+  <path d="M53,18 V25 M50,18 h6 M50,25 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="48" y="29.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta V$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{constant pressure,}$</div></foreignObject>
+  <foreignObject x="78" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{volume changes}$</div></foreignObject>
+  <foreignObject x="78" y="249" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{work done}$</div></foreignObject>
+  <rect x="191" y="247" width="108" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="195" y="250" width="100" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$W = p\Delta V$</div></foreignObject>
+  <path d="M4,275.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,205)">
+  <rect x="16" y="28" width="32" height="28" fill="#dfe6d5"/>
+  <path d="M16,10 V56 H48 V10" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="16" y="23" width="32" height="5" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="22" cy="36" r="1.8" fill="#7d9a86"/>
+  <circle cx="34" cy="34" r="1.8" fill="#7d9a86"/>
+  <circle cx="42" cy="42" r="1.8" fill="#7d9a86"/>
+  <circle cx="26" cy="47" r="1.8" fill="#7d9a86"/>
+  <circle cx="38" cy="50" r="1.8" fill="#7d9a86"/>
+  <path d="M32,3 L32,20" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,15.2 L32,20 L29.4,15.2" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="35.5" y="2" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$W$</div></foreignObject>
+  <path d="M63,44 L51,44" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M55.8,46.6 L51,44 L55.8,41.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="50.5" y="28" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="213" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{internal energy changes}$</div></foreignObject>
+  <foreignObject x="436" y="238" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{1st law}$</div></foreignObject>
+  <rect x="530" y="236" width="128" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="534" y="239" width="120" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta U = Q + W$</div></foreignObject>
+  <path d="M362,275.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,205)">
+  <rect x="18" y="22" width="24" height="20" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M30,3 L30,19" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32.6,14.2 L30,19 L27.4,14.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="30" y="2" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_1$</div></foreignObject>
+  <path d="M44,32 L60,32" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M55.2,29.4 L60,32 L55.2,34.6" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="15" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$W$</div></foreignObject>
+  <path d="M30,45 L30,60" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32.6,55.2 L30,60 L27.4,55.2" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="30" y="48" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_2$</div></foreignObject>
+  </g>
+  <foreignObject x="794" y="213" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{machine takes heat, does work}$</div></foreignObject>
+  <foreignObject x="794" y="238" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{efficiency}$</div></foreignObject>
+  <rect x="926" y="236" width="106" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="930" y="239" width="98" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = W/Q_1$</div></foreignObject>
+  <path d="M720,275.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 
 The opening question is answered with these two checks. In the warm garage ($+20\,{}^\circ\text{C}$) the gauge showed a gauge pressure of $230\,\text{kPa}$, so the total pressure was $101\,\text{kPa} + 230\,\text{kPa} = 331\,\text{kPa}$. When the volume of the tyre stays almost the same, the total pressure is proportional to the kelvin temperature: after a night of frost ($-20\,{}^\circ\text{C}$) it is $$

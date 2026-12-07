@@ -1019,6 +1019,25 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
   .fig-row .fig svg.fig-cols2{max-width:100%;margin-inline:0}
   .fig-row .fig>p:has(>svg.fig-cols2){width:fit-content;max-width:100%}   /* the zoom button at the figure's own corner */
 }
+/* the compact recognition chart (scripts/tunnistuskaavio.py rivit(); work queue 67, teacher 2026-12-06, B 300 and B 301): rows
+   without frames on the page's own ground, in three layouts from the same rows, one of which shows: one column (svg.fig-rows1,
+   344 px) on a phone and in print, two (svg.fig-rows2, 702 px) on a screen from 48 rem and three (svg.fig-rows3, 1060 px) from
+   64 rem. From 48 rem the figure may be wider than the reading column (the exception to "One reading column", CLAUDE.md), and
+   the text over it stays in the column: three columns start at the column's left edge; on a tablet, where the page is one
+   centred column, two columns stand centred on it at their own size (or the window's width less the page's margins). The
+   hidden layouts are display:none, so the chart is read aloud once; each layout has its own zoom button, hidden with it. */
+@media print,not all and (min-width:48rem){svg.fig-rows2,svg.fig-rows2+.zoom-btn,svg.fig-rows3,svg.fig-rows3+.zoom-btn{display:none!important}}
+@media screen and (min-width:48rem){
+  svg.fig-rows1,svg.fig-rows1+.zoom-btn{display:none!important}
+  .fig-row:has(svg.fig-rows2){max-width:none}.fig-row:has(svg.fig-rows2)>.fig-text{max-width:var(--measure)}
+  main p:has(>svg.fig-rows2){width:fit-content;max-width:100%!important}   /* the zoom button at the figure's own corner */
+  main p>svg:is(.fig-rows2,.fig-rows3){max-width:100%;margin-inline:0}
+}
+@media screen and (min-width:48rem) and (max-width:63.999rem){
+  svg.fig-rows3,svg.fig-rows3+.zoom-btn{display:none!important}
+  main p:has(>svg.fig-rows2){--w:min(44.8rem,100vw - 2rem);width:var(--w);max-width:none!important;margin-left:calc((100% - var(--w))/2)}
+}
+@media screen and (min-width:64rem){svg.fig-rows2,svg.fig-rows2+.zoom-btn{display:none!important}}
 .tbl-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));column-gap:1rem;align-items:start;max-width:var(--measure)}   /* two small tables side by side when there is room (work queue 8e) */
 .tbl-pair>table{width:100%;margin:1rem 0}
 .fig-row .fig-text>.tbl-pair{margin:0}.fig-row .fig-text>.tbl-pair>table{margin:0}
