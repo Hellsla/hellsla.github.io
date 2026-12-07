@@ -56,19 +56,23 @@
       "choices": [
         {
           "text": "Höyhen osuu maahan ensin, koska se on kevyempi.",
+          "figure": "fy1-6/opt-feather-first",
           "feedback": "Massa ei vaikuta putoamiskiihtyvyyteen. Kevyt kappale putoaisi hitaammin vain ilmassa, ja Kuussa ei ole ilmaa, joka hidastaisi sitä."
         },
         {
           "text": "Vasara osuu maahan ensin, koska se on raskaampi.",
+          "figure": "fy1-6/opt-hammer-first",
           "feedback": "Raskaampi kappale ei putoa nopeammin. Arkikokemus näyttää toista vain siksi, että ilma hidastaa kappaletta, jolla on suuri pinta ja pieni massa, eniten, ja Kuussa ilmaa ei ole."
         },
         {
           "text": "Vasara ja höyhen osuvat maahan yhtä aikaa.",
+          "figure": "fy1-6/opt-together",
           "feedback": "Oikein: kun ilmanvastusta ei ole, kaikilla kappaleilla on sama putoamiskiihtyvyys massasta riippumatta. Molempien nopeus on $v = g\\,t$, joten ne putoavat yhtä nopeasti.",
           "correct": true
         },
         {
           "text": "Kumpikaan ei putoa, koska Kuussa ei ole ilmaa.",
+          "figure": "fy1-6/opt-stay",
           "feedback": "Kuun pinnalla on putoamiskiihtyvyys $1{,}62\\,\\text{m/s}^2$ ilmasta riippumatta, joten kappaleet putoavat. Ilman puute vain poistaa ilmanvastuksen."
         }
       ]

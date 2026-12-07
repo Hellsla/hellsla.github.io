@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 27af25f373d5c0df
+CONTENT-HASH: 2208bd6a015df8b7
 
 ## Blocking
 
 ## Polish
-- lesson.md:121 (from earlier rounds, still open) — "oli ylityksen aikaan $15{,}341\,\text{km/s}$" gives the JPL mission-status speed, which is a present-day value, not one measured at the 2018 crossing. — Remove "ylityksen aikaan" or give the JPL value its date.
+- lesson.md:121 (carried over from my last report, not touched by this diff) — "oli ylityksen aikaan $15{,}341\,\text{km/s}$" gives the present-day JPL speed. — Remove "ylityksen aikaan" or date the value.
 
 ## Checked
-- Diff (lesson.md:176): "$0{,}45\,\text{AU}$" became "noin $0{,}5\,\text{AU}$". I recomputed it in one script with the lesson's own data ($s_0 = 119{,}0\,\text{AU}$ on 5 Nov 2018, $v = 15{,}341\,\text{km/s}$, 1 AU = 149 597 870,7 km). The model gives 142,559 AU on 15 Feb 2026 (2659 d). JPL's 143,05 AU minus that is 0,491 AU, so "noin 0,5 AU" is right and no longer suggests false precision. This closes my earlier Polish item.
-- The conclusion still holds: 0,5 AU is less than the Earth–Sun offset of up to about 1 AU, and 0,34 % is "alle prosentti".
-- The rest of the passage agrees with the change: lesson.md:172 (142,6 AU and 143,05 AU) and the inquiry.json explain model answer ("noin 1 AU:n tarkkuudella", "alle prosentti").
-- The fi-easy lesson.md:176 has the same "noin $0{,}5\,\text{AU}$", so the language versions agree.
-- The worked-example value for 5 Nov 2026 is unchanged (144,889 AU, which rounds to 144,9 AU).
-- The hash was 27af25f373d5c0df at the start and at the end.
+- The diff only adds `layout: figures` and one figure per option of Ennuste 1. The option texts, the feedback and the correct flag are unchanged.
+- Each figure id sits on the matching option:
+  - opt-offset on "leikkaa s-akselin kohdassa s > 0";
+  - opt-origin on the correct "täsmälleen origon kautta";
+  - opt-scatter on "lähellä suoraa mutta ei täsmälleen".
+- opt-origin (figures.py:278, shot fig-4): the points are (0; 0), (2; 4), (4; 8) and (6; 12) m, exactly on s = 2,0 m/s · t. This matches the prompt's 2,0 m/s and the feedback's 4,0 m at 2,0 s and 8,0 m at 4,0 s.
+- opt-offset (fig-3): the points are (0; 4) to (6; 16) on a line of slope 2,0 m/s with s₀ = 4 m, as the caption says. Only the intercept differs from the correct option, so the distractor isolates the misconception the feedback repairs.
+- opt-scatter (fig-2): the points are 0,5, 3,4, 8,6 and 11,5 m around the line s = 2t. Two lie above it and two below, as the caption says. The line itself is the correct line, so the figure shows the misconception (noise in model values) and nothing else.
+- All three figures use the same axes: t from 0 to 7 s, s from 0 to 18 m, with labelled units.
+- No figure carries a verdict, so the prediction is not given away.
+- The hash was 2208bd6a015df8b7 at the start and at the end.

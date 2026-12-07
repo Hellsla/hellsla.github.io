@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d13a0ac6a64ff1c7
+CONTENT-HASH: 5e4db0f7a7bebc33
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: two lines of lesson.md changed (Ydinajatus sentence, worked example's last calculation row).
-- Ydinajatus: "Mäntykuutio, jonka tilavuus on $10\,\text{cm}^3$" says the same as the passed "kymmenen kuutiosenttimetrin mäntykuutio"; same-size cubes of pine, aluminium and iron in increasing mass order agree with the densities in the table (pine < 2700 < 7870 kg/m³).
-- Worked example recomputed: $m = \rho a^2 L = 7870 \cdot 0{,}040^2 \cdot 1{,}20 = 15{,}11\,\text{kg}$; the intermediate $1{,}92\cdot10^{-3}\,\text{m}^3$ is right.
-- The new row $\approx 15{,}1\,\text{kg}$ is a correct rounding. It keeps one guard digit before the stated answer "noin $15\,\text{kg}$" with two significant figures, limited by $a = 4{,}0\,\text{cm}$. The Tulos stage's reasoning is unchanged and right.
-- No other text in the lesson quotes 15,11, so the change leaves no inconsistency.
-- Hash checked at start and end (fi-easy): unchanged.
+- Delta only: Ennuste 2 gained `layout: figures` and one figure per option (opt-same, opt-steeper, opt-offset, opt-shallower); option texts, the correct flag and feedback are unchanged; figures.json carries the alt texts.
+- opt-steeper (correct): both lines through the origin; recomputed slopes Al 81/30 = 2,70 g/cm³, Fe 315/40 = 7,875 g/cm³ against ρ = 2,70 and 7,87 g/cm³ (m = ρV: 81,0 g ja 314,8 g); iron steeper, as the option and feedback say.
+- opt-shallower: the same lines with labels swapped (Fe 2,70, Al 7,875 g/cm³): exactly the option's error and nothing else; feedback still applies.
+- opt-offset: intercepts 40 g and 60 g with the true slopes 2,70 and 7,87 g/cm³, so its only error is the nonzero intercept the option names; feedback (zero volume, zero mass; a container shifts the points) fits.
+- opt-same: one common line "Al ja Fe" through the origin (slope 5,3 g/cm³, neither metal) depicts the wrong option; "lähes kolminkertainen" (7,87/2,70 = 2,9) holds.
+- Alt texts match their drawings and options; exactly one option remains correct.
+- Figures agree with the lesson's m = ρV graph. Hash unchanged at start and end.

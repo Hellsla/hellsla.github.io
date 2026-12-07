@@ -45,6 +45,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: mikä viiva kuvaa kärryä",
       "prompt": "Kärryn paikka $s$ mitattiin radan alusta lukien ajan $t$ funktiona kuutena hetkenä $t = 1\\,\\text{s},\\ 2\\,\\text{s},\\ \\dots,\\ 6\\,\\text{s}$. Paikat olivat $0{,}6$; $0{,}8$; $1{,}6$; $2{,}1$; $2{,}4$ ja $2{,}9\\,\\text{m}$. Kärry tönäistiin liikkeelle paikasta $s = 0$ hetkellä $t = 0$. Sen jälkeen se liikkui tasaisesti. Mikä viiva kuvaa kärryn liikettä parhaiten?",
       "justify": true,
@@ -55,15 +56,18 @@
       "choices": [
         {
           "text": "Murtoviiva, joka yhdistää peräkkäiset mittauspisteet ja kulkee siten jokaisen mittauspisteen kautta.",
+          "figure": "fy1-4/opt-poly",
           "feedback": "Esimerkkiaineisto kumoaa tämän. Murtoviivan osat nousisivat kulmakertoimilla $0{,}2$, $0{,}8$, $0{,}5$, $0{,}3$ ja $0{,}5\\,\\text{m/s}$. Se näyttäisi siltä, että kärry vaihtaa vauhtiaan jatkuvasti. Viiva seuraa myös satunnaisvirheitä. Kokeessa suora, jonka kulmakerroin on noin $0{,}5\\,\\text{m/s}$, kulkee lähellä kaikkia pisteitä."
         },
         {
           "text": "Origon kautta kulkeva suora, joka kulkee lähellä kaikkia pisteitä ja jonka molemmin puolin on pisteitä.",
+          "figure": "fy1-4/opt-fit",
           "correct": true,
           "feedback": "Esimerkkiaineisto tukee tätä. Keskimääräinen poikkeama $d$ on pienin, kun kulmakerroin on noin $0{,}5\\,\\text{m/s}$ ($d \\approx 0{,}12\\,\\text{m}$). Pisteitä on suoran molemmin puolin. Suora ei kulje yhdenkään pisteen kautta, mutta se kuvaa kärryn tasaista liikettä."
         },
         {
           "text": "Origon ja ensimmäisen mittauspisteen $(1\\,\\text{s};\\ 0{,}6\\,\\text{m})$ kautta kulkeva suora.",
+          "figure": "fy1-4/opt-first",
           "feedback": "Esimerkkiaineisto kumoaa tämän. Suoran kulmakerroin olisi $0{,}60\\,\\text{m/s}$. Keskimääräinen poikkeama kasvaisi arvoon $0{,}44\\,\\text{m}$. Se on noin nelinkertainen parhaaseen suoraan verrattuna ($0{,}12\\,\\text{m}$). Yksi piste sisältää oman virheensä. Sen ei pidä ratkaista suoraa yksin."
         }
       ]

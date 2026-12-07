@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 97109f101b0acb2a
+CONTENT-HASH: 93fa946dab0ef2ed
 
 ## Blocking
 
 ## Polish
-- [Minor] Key idea at 1280 px — the paragraph beside the cubes figure leaves a gap under it before the next paragraph; harmless, shared layout.
+- [Minor] Prediction 2 option thumbnails — tick numbers and axis labels are small in two columns at 1280 px; acceptable as option sketches.
 
 ## Checked
-- fig-2-390 (cubes figure, unchanged, consistent with the new "0\,\text{cm}^3$" wording), intro-1280, example-390-1 (step 5: aligned rows, final line $\approx 15.1\,\text{kg}$ renders cleanly), theory-1280-1 (changed Key idea sentence: "0\,\text{cm}^3$" in LaTeX with thin space, KaTeX renders well, layout survived). Result stage read in source: states two significant figures, 5\,\text{kg}$, consistent with 5.1\,\text{kg}$ shown as an intermediate value (for science: the substitution row keeps three figures before rounding, fine).
+- fig-2 (opt-same) at 390: label now "Al, Fe", language-neutral; the round 1 finding is fixed.
+- stage-ennusta-390-2: all four option figures sit inside clickable rows; no clipping or overflow; they match their option texts.
+- open-ennusta-1280-2: two-column option grid, feedback opens in the card, layout intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
