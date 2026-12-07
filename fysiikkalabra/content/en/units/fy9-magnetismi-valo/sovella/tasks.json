@@ -2596,7 +2596,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$v = \\dfrac{1.00\\,\\text{m}}{6.8\\,\\text{s}} = 0.15\\,\\text{m/s}$ and $$\n\\begin{aligned}\nP &= 0.012\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot 0.147\\,\\text{m/s} \\\\\n&= 17\\,\\text{mW}\n\\end{aligned}\n$$."
+              "detail": "$v = \\dfrac{1.00\\,\\text{m}}{6.8\\,\\text{s}} = 0.15\\,\\text{m/s}$ and $$\n\\begin{aligned}\nP &= 0.012\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\\\\n&\\;\\cdot 0.147\\,\\text{m/s} \\\\\n&= 17\\,\\text{mW}\n\\end{aligned}\n$$."
             },
             {
               "key": "units_precision",
