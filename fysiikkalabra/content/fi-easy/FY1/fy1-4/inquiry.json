@@ -60,12 +60,6 @@
           "feedback": "Esimerkkiaineisto kumoaa tämän. Murtoviivan osat nousisivat kulmakertoimilla $0{,}2$, $0{,}8$, $0{,}5$, $0{,}3$ ja $0{,}5\\,\\text{m/s}$. Se näyttäisi siltä, että kärry vaihtaa vauhtiaan jatkuvasti. Viiva seuraa myös satunnaisvirheitä. Kokeessa suora, jonka kulmakerroin on noin $0{,}5\\,\\text{m/s}$, kulkee lähellä kaikkia pisteitä."
         },
         {
-          "text": "Origon kautta kulkeva suora, joka kulkee lähellä kaikkia pisteitä ja jonka molemmin puolin on pisteitä.",
-          "figure": "fy1-4/opt-fit",
-          "correct": true,
-          "feedback": "Esimerkkiaineisto tukee tätä. Keskimääräinen poikkeama $d$ on pienin, kun kulmakerroin on noin $0{,}5\\,\\text{m/s}$ ($d \\approx 0{,}12\\,\\text{m}$). Pisteitä on suoran molemmin puolin. Suora ei kulje yhdenkään pisteen kautta, mutta se kuvaa kärryn tasaista liikettä."
-        },
-        {
           "text": "Origon ja ensimmäisen mittauspisteen $(1\\,\\text{s};\\ 0{,}6\\,\\text{m})$ kautta kulkeva suora.",
           "figure": "fy1-4/opt-first",
           "feedback": "Esimerkkiaineisto kumoaa tämän. Suoran kulmakerroin olisi $0{,}60\\,\\text{m/s}$. Keskimääräinen poikkeama kasvaisi arvoon $0{,}44\\,\\text{m}$. Se on noin nelinkertainen parhaaseen suoraan verrattuna ($0{,}12\\,\\text{m}$). Yksi piste sisältää oman virheensä. Sen ei pidä ratkaista suoraa yksin."
@@ -74,6 +68,12 @@
           "text": "Origon ja toisen mittauspisteen $(2\\,\\text{s};\\ 0{,}8\\,\\text{m})$ kautta kulkeva suora.",
           "figure": "fy1-4/opt-second",
           "feedback": "Esimerkkiaineisto kumoaa tämän. Suoran kulmakerroin olisi $0{,}40\\,\\text{m/s}$. Keskimääräinen poikkeama kasvaisi arvoon $0{,}38\\,\\text{m}$. Se on noin kolminkertainen parhaaseen suoraan verrattuna ($0{,}12\\,\\text{m}$). Yksi piste sisältää oman virheensä. Sen ei pitäisi ratkaista suoraa yksin."
+        },
+        {
+          "text": "Origon kautta kulkeva suora, joka kulkee lähellä kaikkia pisteitä ja jonka molemmin puolin on pisteitä.",
+          "figure": "fy1-4/opt-fit",
+          "correct": true,
+          "feedback": "Esimerkkiaineisto tukee tätä. Keskimääräinen poikkeama $d$ on pienin, kun kulmakerroin on noin $0{,}5\\,\\text{m/s}$ ($d \\approx 0{,}12\\,\\text{m}$). Pisteitä on suoran molemmin puolin. Suora ei kulje yhdenkään pisteen kautta, mutta se kuvaa kärryn tasaista liikettä."
         }
       ]
     },
