@@ -1299,3 +1299,12 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 308, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "A ja A" (kysymys 7: A; kysymys 8: A; tulkinta: kaksi kysymystä, järjestyksessä 7 ja 8).
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 309–310, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 15.xx (Suomen aikaa), koordinaattorin chat (FY4 fy4-6 kertaus, tukivoiman nuoli)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 311 | #1162 | FY4:n kuvavaihtoehdot: fy4-6 `kertaus` (kolme kuvaa), pinnan tukivoiman nuoli korjattu | Opettaja 2026-12-07 pyysi: "pinnan tukivoima pitäisi piirtää joko alkamaan pinnasta tai päättymään pintaan". Tekijä korjasi fy4-6 `kertaus`:n kolme kuvaa (N-nuoli alkaa kosketuspisteestä lankun pinnalta ja osoittaa pinnasta poispäin; kuvatekstit fi, en, fi-easy päivitetty; ennen/jälkeen `docs/audits/2026-12-06-kuvavaihtoehdot-fy4-kuvat/`). Muut 11 tehtävää pysyvät B 310:n mukaisina (N oli jo piirretty alapinnasta pois tai sitä ei ole). Kysymys 9: A hyväksyn; B muutoksia. |
+
+Opettajan vastaus sanatarkasti: "A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 311, docs/hyvaksynnat.md`.
