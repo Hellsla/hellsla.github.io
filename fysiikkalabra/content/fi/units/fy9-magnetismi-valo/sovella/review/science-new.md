@@ -1,26 +1,34 @@
-VERDICT: FAIL
-CONTENT-HASH: 1e5744571b01ea64
+VERDICT: PASS
+CONTENT-HASH: 73713bb341f34292
+
+Round 2 (re-review of the fixes in commit b26f15d4, fi, en and fi-easy).
 
 ## Blocking
-1. **A, s12 c and s16 b: the model answer's own rounding fails its check.** $\Delta x = 12\,\text{mm}$ is $3{,}2\,\%$ from $12{,}4$ (tolerance $0{,}03$); $v = 0{,}15\,\text{m/s}$ is $2{,}04\,\%$ from $0{,}147$ (tolerance $0{,}02$). A student who rounds to two significant figures, as the solution does, is marked wrong. Widen the tolerances (0,04 and 0,03).
-2. **A, s14 a: significant figures contradict the tolerance.** The solution says the frequency has two significant figures, as $8{,}0\,\text{ms}$ does, but it writes $125\,\text{Hz}$. The correct two-figure answer, $1{,}3\cdot10^2\,\text{Hz}$, is $4\,\%$ off and fails the $2\,\%$ tolerance. Either give $T = 8{,}00\,\text{ms}$ or widen the tolerance to at least 0,04 and state $1{,}3\cdot10^2\,\text{Hz}$.
-3. **B, s15: a phone charger is described with an AC output.** The task gives the "antojännitteen tehollinen arvo $5{,}0\,\text{V}$", and the source_note says this matches an ordinary charger. A phone charger gives DC, and modern ones are switch-mode with no 50 Hz transformer of 4600 turns. Part a equates the output voltage with the secondary voltage, so it holds only for an AC device. Use a device whose output really is AC (for example a 12 V halogen-lamp or model-railway transformer), or say that $5{,}0\,\text{V}$ is the secondary voltage before rectification and drop the claim that this is a typical charger. Change en and fi-easy the same way.
-4. **A, s15 c criterion 4 (laminated core):** the task does not ask about the core or eddy-current losses, but the rubric awards a point for it. Move it to the model answer as an extra, or add the question.
-5. **A, s16 d criterion 4 (testing the prediction):** the task does not ask how to test the prediction, but the rubric awards a point for it. Remove it, or award the point for a justified time estimate between $0{,}45\,\text{s}$ and $6{,}8\,\text{s}$.
+None. All five round-1 items are fixed:
+1. s12 c tolerance is now 0,04 ($12\,\text{mm}$ is $3{,}2\,\%$ off), and s16 b $v$ is now 0,03 ($0{,}15\,\text{m/s}$ is $2{,}0\,\%$ off). The rounded model answers now pass.
+2. s14: $T = 8{,}00\,\text{ms}$ in the task, solution and rubric. $f = 125\,\text{Hz}$ with three significant figures is now consistent. No $8{,}0\,\text{ms}$ is left in any language.
+3. s15: $5{,}0\,\text{V}$ and $2{,}0\,\text{A}$ are now the effective values of the transformer secondary, and rectification and smoothing are explicitly ignored. Part b asks for the transformer's output power. The source_note says modern chargers are switch-mode. $N_2 = 100$, $P_\text{otto} = 11{,}96\,\text{W}$ and $\eta = 84\,\%$ still hold.
+4. s15 c now asks about the laminated core, which matches criterion 4 and the solution.
+5. s16 d now asks how to test the prediction. The solution gives that test, and criterion 4 matches it.
 
 ## Polish
-- s12 a: the conversion criterion also requires the unasked remark that $v$ does not depend on mass or charge. s13 a: the `uncertainty` criterion asks for something the part does not ask.
-- s11 c: tasks.json gives $8{,}0\,\mu\text{Wb}$ but solutions.md gives $8{,}1\,\mu\text{Wb}$. s11 d rubric: "putken pyörrevirrat", but there is no tube; the solution correctly says "käämin kehyksessä".
-- s11 a: $h = 0{,}400\,\text{m}$ has three significant figures, so $2{,}80\,\text{m/s}$. s14 d: $t = 2{,}0\,\text{ms}$ has two significant figures, so the three-figure reason given for $191\,\text{V}$ is weak.
-- s13 c: "eteläpuoli" → "etelänapa".
-- s15 c: the rubric says "vastasähkömotorinen voima", the solution "vastajännite". Use one term, the glossary's.
+- s12 a (the `math` criterion still requires the unasked remark that $v$ does not depend on mass or charge) and s13 a (the `uncertainty` criterion) are unchanged. Neither is blocking.
+- s14 d: $191\,\text{V}$ is now justified by $230\,\text{V}$, but $t = 2{,}0\,\text{ms}$ has two significant figures. The reason is still weak. The tolerance accepts $1{,}9\cdot10^2\,\text{V}$ either way.
+- s15 b Järkevyys: "laturin sisäenergiaksi" is fine under the stated simplification. "muuntajan" would match the new wording better.
 
 ## Checked
-I recomputed every answer and intermediate value of s10–s16 in one script (`/tmp/claude-0/s/587224599191/scratchpad/re.py`). Every tasks.json value agrees with my values and with answers.py within its tolerance. That includes the sums (9,49 and 23,54; 20,79 and 22,75), the ratios, $r_{22} = 68{,}4\,\text{mm}$, $\sin 36^\circ$, $P_\text{otto} = 11{,}96\,\text{W}$ and the wrong-mode value $3{,}6\,\text{V}$.
+I recomputed every changed value:
+- s11 c: $0{,}403\cdot0{,}010/500 = 8{,}06\,\mu\text{Wb} \to 8{,}1\,\mu\text{Wb}$. The rubric and solution now agree.
+- s13 d alternative: $0{,}91\cdot10^{-3}\cdot9{,}81/0{,}046 = 0{,}194\,\text{T} \to 0{,}19\,\text{T}$. The old $0{,}20$ was wrong and is now corrected. It lies within the 0,04 tolerance of $0{,}195$.
+- s14: $f = 125\,\text{Hz}$, $U = 12{,}0\,\text{V}$, $u(2{,}0\,\text{ms}) = 191\,\text{V}$.
+- s15: $\eta = 0{,}836$.
 
-Directions are correct:
-- s10: the induced current is clockwise seen from above.
-- s13: with the field to the right and the force down, the current flows away from the viewer, and the Newton III reasoning is right.
-- s16: the forces push and pull the magnet upward.
+Other checks:
+- The s11 and s13 sum blocks were only re-wrapped. The terms and totals are unchanged (9,5 and 23,5; 20,8 and 22,75).
+- s11 a: justifying the two significant figures by $0{,}050\,\text{m}$ is correct.
+- The s11 d rubric now says "käämin kehyksen pyörrevirrat".
+- s13 c now says "etelänapa", and its hint now names the middle finger as the force direction, which is correct.
+- s15 c now uses "vastajännite".
+- en and fi-easy carry the same changes: tolerances, $8{,}00\,\text{ms}$, the s15 text and the extended questions.
 
-The points add up. The physics stays within FY7 plus earlier courses. The data tables are plausible, and the systematic trend in s11 is real (0,424 → 0,386). The slit-tube answer agrees with the unit's own data ($0{,}62\,\text{s}$). The tasks are original, with no YTL imitation. Spot check: the en and fi-easy s10, s13, s15 and s16 keep the same physics and directions and carry the same issues. Unit hash unchanged from start to end.
+`python3 scripts/practice.py check units/fy9-magnetismi-valo` returns OK for fi, en and fi-easy (16 tasks, 247 points each). The unit hash was unchanged from start to end.
