@@ -6,11 +6,12 @@
   "parts": 2,
   "first": 1,
   "last": 4,
-  "pages": 52,
-  "sheets": 13,
+  "pages": 48,
+  "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1545463,
-  "date": "2026-12-04"
+  "bytes": 2253811,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY1-en-osa2": {
   "course": "FY1",
@@ -22,8 +23,9 @@
   "pages": 44,
   "sheets": 11,
   "max_sheets": 15,
-  "bytes": 1346028,
-  "date": "2026-12-04"
+  "bytes": 2248853,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY1-fi-osa1": {
   "course": "FY1",
@@ -32,11 +34,12 @@
   "parts": 2,
   "first": 1,
   "last": 4,
-  "pages": 52,
-  "sheets": 13,
+  "pages": 48,
+  "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1522578,
-  "date": "2026-12-04"
+  "bytes": 2226000,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY1-fi-osa2": {
   "course": "FY1",
@@ -48,8 +51,9 @@
   "pages": 44,
   "sheets": 11,
   "max_sheets": 15,
-  "bytes": 1300404,
-  "date": "2026-12-04"
+  "bytes": 2194725,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY2-en-osa1": {
   "course": "FY2",
@@ -61,8 +65,9 @@
   "pages": 40,
   "sheets": 10,
   "max_sheets": 15,
-  "bytes": 1328731,
-  "date": "2026-12-04"
+  "bytes": 2136686,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY2-en-osa2": {
   "course": "FY2",
@@ -71,11 +76,12 @@
   "parts": 2,
   "first": 5,
   "last": 8,
-  "pages": 48,
-  "sheets": 12,
+  "pages": 44,
+  "sheets": 11,
   "max_sheets": 15,
-  "bytes": 1767674,
-  "date": "2026-12-04"
+  "bytes": 2517231,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY2-fi-osa1": {
   "course": "FY2",
@@ -87,8 +93,9 @@
   "pages": 40,
   "sheets": 10,
   "max_sheets": 15,
-  "bytes": 1311106,
-  "date": "2026-12-04"
+  "bytes": 2073512,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY2-fi-osa2": {
   "course": "FY2",
@@ -97,11 +104,12 @@
   "parts": 2,
   "first": 5,
   "last": 8,
-  "pages": 48,
-  "sheets": 12,
+  "pages": 44,
+  "sheets": 11,
   "max_sheets": 15,
-  "bytes": 1747353,
-  "date": "2026-12-04"
+  "bytes": 2491452,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY3-en-osa1": {
   "course": "FY3",
@@ -113,8 +121,9 @@
   "pages": 44,
   "sheets": 11,
   "max_sheets": 15,
-  "bytes": 1646432,
-  "date": "2026-12-04"
+  "bytes": 3025205,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY3-en-osa2": {
   "course": "FY3",
@@ -126,8 +135,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1912969,
-  "date": "2026-12-04"
+  "bytes": 3674993,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY3-en-osa3": {
   "course": "FY3",
@@ -139,8 +149,9 @@
   "pages": 48,
   "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1846424,
-  "date": "2026-12-04"
+  "bytes": 3659755,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY3-en-osa4": {
   "course": "FY3",
@@ -152,8 +163,9 @@
   "pages": 36,
   "sheets": 9,
   "max_sheets": 15,
-  "bytes": 1272263,
-  "date": "2026-12-04"
+  "bytes": 2566734,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY3-fi-osa1": {
   "course": "FY3",
@@ -165,8 +177,9 @@
   "pages": 44,
   "sheets": 11,
   "max_sheets": 15,
-  "bytes": 1641106,
-  "date": "2026-12-04"
+  "bytes": 3023278,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY3-fi-osa2": {
   "course": "FY3",
@@ -178,8 +191,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1889703,
-  "date": "2026-12-04"
+  "bytes": 3650264,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY3-fi-osa3": {
   "course": "FY3",
@@ -191,8 +205,9 @@
   "pages": 48,
   "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1830983,
-  "date": "2026-12-04"
+  "bytes": 3634675,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY3-fi-osa4": {
   "course": "FY3",
@@ -204,8 +219,9 @@
   "pages": 36,
   "sheets": 9,
   "max_sheets": 15,
-  "bytes": 1257016,
-  "date": "2026-12-04"
+  "bytes": 2543434,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY4-en-osa1": {
   "course": "FY4",
@@ -217,8 +233,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1898655,
-  "date": "2026-12-04"
+  "bytes": 2625345,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY4-en-osa2": {
   "course": "FY4",
@@ -230,8 +247,9 @@
   "pages": 48,
   "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1616166,
-  "date": "2026-12-04"
+  "bytes": 2830536,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY4-en-osa3": {
   "course": "FY4",
@@ -243,8 +261,9 @@
   "pages": 36,
   "sheets": 9,
   "max_sheets": 15,
-  "bytes": 1090198,
-  "date": "2026-12-04"
+  "bytes": 1705315,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY4-en-osa4": {
   "course": "FY4",
@@ -253,11 +272,12 @@
   "parts": 4,
   "first": 13,
   "last": 16,
-  "pages": 52,
-  "sheets": 13,
+  "pages": 48,
+  "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1354161,
-  "date": "2026-12-04"
+  "bytes": 2090445,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY4-fi-osa1": {
   "course": "FY4",
@@ -266,11 +286,12 @@
   "parts": 4,
   "first": 1,
   "last": 5,
-  "pages": 56,
-  "sheets": 14,
+  "pages": 52,
+  "sheets": 13,
   "max_sheets": 15,
-  "bytes": 1866871,
-  "date": "2026-12-04"
+  "bytes": 2587880,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY4-fi-osa2": {
   "course": "FY4",
@@ -279,11 +300,12 @@
   "parts": 4,
   "first": 6,
   "last": 9,
-  "pages": 48,
-  "sheets": 12,
+  "pages": 44,
+  "sheets": 11,
   "max_sheets": 15,
-  "bytes": 1585387,
-  "date": "2026-12-04"
+  "bytes": 2789294,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY4-fi-osa3": {
   "course": "FY4",
@@ -295,8 +317,9 @@
   "pages": 36,
   "sheets": 9,
   "max_sheets": 15,
-  "bytes": 1057406,
-  "date": "2026-12-04"
+  "bytes": 1669888,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY4-fi-osa4": {
   "course": "FY4",
@@ -308,8 +331,9 @@
   "pages": 48,
   "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1323229,
-  "date": "2026-12-04"
+  "bytes": 2054879,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY5-en-osa1": {
   "course": "FY5",
@@ -321,8 +345,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1840281,
-  "date": "2026-12-04"
+  "bytes": 3533287,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY5-en-osa2": {
   "course": "FY5",
@@ -331,11 +356,12 @@
   "parts": 4,
   "first": 6,
   "last": 9,
-  "pages": 52,
-  "sheets": 13,
+  "pages": 48,
+  "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1697080,
-  "date": "2026-12-04"
+  "bytes": 2254374,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY5-en-osa3": {
   "course": "FY5",
@@ -347,8 +373,9 @@
   "pages": 48,
   "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1800399,
-  "date": "2026-12-04"
+  "bytes": 4623016,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY5-en-osa4": {
   "course": "FY5",
@@ -360,8 +387,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1584391,
-  "date": "2026-12-04"
+  "bytes": 2290159,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY5-fi-osa1": {
   "course": "FY5",
@@ -373,8 +401,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1808001,
-  "date": "2026-12-04"
+  "bytes": 3498290,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY5-fi-osa2": {
   "course": "FY5",
@@ -386,8 +415,9 @@
   "pages": 48,
   "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1662638,
-  "date": "2026-12-04"
+  "bytes": 2218115,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY5-fi-osa3": {
   "course": "FY5",
@@ -396,11 +426,12 @@
   "parts": 4,
   "first": 10,
   "last": 13,
-  "pages": 48,
-  "sheets": 12,
+  "pages": 44,
+  "sheets": 11,
   "max_sheets": 15,
-  "bytes": 1766483,
-  "date": "2026-12-04"
+  "bytes": 4581324,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY5-fi-osa4": {
   "course": "FY5",
@@ -409,11 +440,12 @@
   "parts": 4,
   "first": 14,
   "last": 17,
-  "pages": 56,
-  "sheets": 14,
+  "pages": 52,
+  "sheets": 13,
   "max_sheets": 15,
-  "bytes": 1549118,
-  "date": "2026-12-04"
+  "bytes": 2256299,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY6-en-osa1": {
   "course": "FY6",
@@ -425,8 +457,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1723721,
-  "date": "2026-12-04"
+  "bytes": 3235757,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY6-en-osa2": {
   "course": "FY6",
@@ -438,8 +471,9 @@
   "pages": 48,
   "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1341159,
-  "date": "2026-12-04"
+  "bytes": 1848476,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY6-en-osa3": {
   "course": "FY6",
@@ -451,8 +485,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1827357,
-  "date": "2026-12-04"
+  "bytes": 3413727,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY6-en-osa4": {
   "course": "FY6",
@@ -464,8 +499,9 @@
   "pages": 44,
   "sheets": 11,
   "max_sheets": 15,
-  "bytes": 1388306,
-  "date": "2026-12-04"
+  "bytes": 2396861,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY6-fi-osa1": {
   "course": "FY6",
@@ -477,8 +513,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1706445,
-  "date": "2026-12-04"
+  "bytes": 3215390,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY6-fi-osa2": {
   "course": "FY6",
@@ -487,11 +524,12 @@
   "parts": 4,
   "first": 6,
   "last": 9,
-  "pages": 48,
-  "sheets": 12,
+  "pages": 44,
+  "sheets": 11,
   "max_sheets": 15,
-  "bytes": 1324380,
-  "date": "2026-12-04"
+  "bytes": 1830448,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY6-fi-osa3": {
   "course": "FY6",
@@ -500,11 +538,12 @@
   "parts": 4,
   "first": 10,
   "last": 13,
-  "pages": 56,
-  "sheets": 14,
+  "pages": 52,
+  "sheets": 13,
   "max_sheets": 15,
-  "bytes": 1808532,
-  "date": "2026-12-04"
+  "bytes": 3396687,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY6-fi-osa4": {
   "course": "FY6",
@@ -516,8 +555,9 @@
   "pages": 40,
   "sheets": 10,
   "max_sheets": 15,
-  "bytes": 1357992,
-  "date": "2026-12-04"
+  "bytes": 2363549,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY7-en-osa1": {
   "course": "FY7",
@@ -526,11 +566,12 @@
   "parts": 4,
   "first": 1,
   "last": 4,
-  "pages": 56,
-  "sheets": 14,
+  "pages": 52,
+  "sheets": 13,
   "max_sheets": 15,
-  "bytes": 2018266,
-  "date": "2026-12-04"
+  "bytes": 4629511,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY7-en-osa2": {
   "course": "FY7",
@@ -542,8 +583,9 @@
   "pages": 52,
   "sheets": 13,
   "max_sheets": 15,
-  "bytes": 2064826,
-  "date": "2026-12-04"
+  "bytes": 4164133,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY7-en-osa3": {
   "course": "FY7",
@@ -552,11 +594,12 @@
   "parts": 4,
   "first": 9,
   "last": 12,
-  "pages": 56,
-  "sheets": 14,
+  "pages": 52,
+  "sheets": 13,
   "max_sheets": 15,
-  "bytes": 2032046,
-  "date": "2026-12-04"
+  "bytes": 4286158,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY7-en-osa4": {
   "course": "FY7",
@@ -568,8 +611,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1923034,
-  "date": "2026-12-04"
+  "bytes": 4493593,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY7-fi-osa1": {
   "course": "FY7",
@@ -581,8 +625,9 @@
   "pages": 52,
   "sheets": 13,
   "max_sheets": 15,
-  "bytes": 2003191,
-  "date": "2026-12-04"
+  "bytes": 4613920,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY7-fi-osa2": {
   "course": "FY7",
@@ -591,11 +636,12 @@
   "parts": 4,
   "first": 5,
   "last": 8,
-  "pages": 52,
-  "sheets": 13,
+  "pages": 48,
+  "sheets": 12,
   "max_sheets": 15,
-  "bytes": 2052374,
-  "date": "2026-12-04"
+  "bytes": 4148458,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY7-fi-osa3": {
   "course": "FY7",
@@ -607,8 +653,9 @@
   "pages": 52,
   "sheets": 13,
   "max_sheets": 15,
-  "bytes": 2021512,
-  "date": "2026-12-04"
+  "bytes": 4260951,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY7-fi-osa4": {
   "course": "FY7",
@@ -620,8 +667,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1896715,
-  "date": "2026-12-04"
+  "bytes": 4461380,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY8-en-osa1": {
   "course": "FY8",
@@ -633,8 +681,9 @@
   "pages": 52,
   "sheets": 13,
   "max_sheets": 15,
-  "bytes": 1776662,
-  "date": "2026-12-04"
+  "bytes": 2496759,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY8-en-osa2": {
   "course": "FY8",
@@ -646,8 +695,9 @@
   "pages": 44,
   "sheets": 11,
   "max_sheets": 15,
-  "bytes": 1407598,
-  "date": "2026-12-04"
+  "bytes": 2007110,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY8-en-osa3": {
   "course": "FY8",
@@ -659,8 +709,9 @@
   "pages": 56,
   "sheets": 14,
   "max_sheets": 15,
-  "bytes": 1966172,
-  "date": "2026-12-04"
+  "bytes": 3487120,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY8-en-osa4": {
   "course": "FY8",
@@ -669,11 +720,12 @@
   "parts": 5,
   "first": 12,
   "last": 14,
-  "pages": 52,
-  "sheets": 13,
+  "pages": 48,
+  "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1661025,
-  "date": "2026-12-04"
+  "bytes": 3083894,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY8-en-osa5": {
   "course": "FY8",
@@ -685,8 +737,9 @@
   "pages": 36,
   "sheets": 9,
   "max_sheets": 15,
-  "bytes": 1303096,
-  "date": "2026-12-04"
+  "bytes": 1941746,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY8-fi-osa1": {
   "course": "FY8",
@@ -695,11 +748,12 @@
   "parts": 5,
   "first": 1,
   "last": 4,
-  "pages": 52,
-  "sheets": 13,
+  "pages": 48,
+  "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1755129,
-  "date": "2026-12-04"
+  "bytes": 2467913,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY8-fi-osa2": {
   "course": "FY8",
@@ -711,8 +765,9 @@
   "pages": 40,
   "sheets": 10,
   "max_sheets": 15,
-  "bytes": 1391281,
-  "date": "2026-12-04"
+  "bytes": 1983029,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY8-fi-osa3": {
   "course": "FY8",
@@ -721,11 +776,12 @@
   "parts": 5,
   "first": 8,
   "last": 11,
-  "pages": 56,
-  "sheets": 14,
+  "pages": 52,
+  "sheets": 13,
   "max_sheets": 15,
-  "bytes": 1954753,
-  "date": "2026-12-04"
+  "bytes": 3480111,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY8-fi-osa4": {
   "course": "FY8",
@@ -734,11 +790,12 @@
   "parts": 5,
   "first": 12,
   "last": 14,
-  "pages": 52,
-  "sheets": 13,
+  "pages": 48,
+  "sheets": 12,
   "max_sheets": 15,
-  "bytes": 1659910,
-  "date": "2026-12-04"
+  "bytes": 3079815,
+  "date": "2026-12-07",
+  "version": "2027"
  },
  "FY8-fi-osa5": {
   "course": "FY8",
@@ -747,10 +804,11 @@
   "parts": 5,
   "first": 15,
   "last": 16,
-  "pages": 36,
-  "sheets": 9,
+  "pages": 32,
+  "sheets": 8,
   "max_sheets": 15,
-  "bytes": 1289985,
-  "date": "2026-12-04"
+  "bytes": 1928349,
+  "date": "2026-12-07",
+  "version": "2027"
  }
 }
