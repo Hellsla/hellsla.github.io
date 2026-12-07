@@ -1280,3 +1280,12 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 306, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "hyväksyn kannet".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 307, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 13.xx (Suomen aikaa), koordinaattorin chat (vihkojen tekstikoot)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 308 | — (työjono 65.3) | Vihkojen tekstikokojen yhtenäistäminen | Opettaja 2026-12-07 näytti vihkon sivun (FY-vihkon s. 4, "Tällä tunnilla opit", "Pohjatiedot", "Pohdinta"), jossa on vähintään neljä eri fonttikokoa, ja kysyi, onko se outoa. Koordinaattori ehdotti (kysymys 4): lisätään jonoon pieni korjaus (vihkon tekstikoot yhdeksi järjestelmäksi: otsikko, leipäteksti, laatikko, kysymys; Pohjatiedot-lista ei katkea kesken), tekijä Sonnet, jaettu muutos (`print_book.py`), ja se yhdistetään 65.2:een (suositus) eikä tehdä erikseen. Tulkinta: opettajan "suosituksen mukaan" hyväksyy ehdotuksen ja yhdistämisen 65.2:een; koordinaattorin kysymys 3 (#1159:n katselmointi) jäi erikseen vastaamatta. |
+
+Opettajan vastaus sanatarkasti: "suosituksen mukaan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 308, docs/hyvaksynnat.md`.
