@@ -1,5 +1,5 @@
 {
-  "intro": "Yhdeksän ylioppilaskokeen tyylistä tehtävää kokoaa tunnin asiat: magnetismin, induktion ja valon. Seitsemäs tehtävä on soveltava aineistotehtävä. Sen aineisto on tehtävän linkin takana. Ratkaise tehtävät kuten kokeessa. Nimeä ilmiö ja malli. Perustele, miksi malli sopii tilanteeseen. Ratkaise kysytty suure ennen kuin sijoitat luvut. Arvioi lopuksi, onko tulos järkevä. Avaa mallivastaus ja pisteytys vasta, kun ratkaisusi on valmis.",
+  "intro": "Kuusitoista ylioppilaskokeen tyylistä tehtävää kokoaa tunnin asiat: magnetismin, induktion ja valon. Seitsemäs tehtävä on soveltava aineistotehtävä. Sen aineisto on tehtävän linkin takana. Ratkaise tehtävät kuten kokeessa. Nimeä ilmiö ja malli. Perustele, miksi malli sopii tilanteeseen. Ratkaise kysytty suure ennen kuin sijoitat luvut. Arvioi lopuksi, onko tulos järkevä. Avaa mallivastaus ja pisteytys vasta, kun ratkaisusi on valmis.",
   "tasks": [
     {
       "id": "fy9-magnetismi-valo-s1",
@@ -1435,6 +1435,1246 @@
         "math": "fy7-5",
         "concept": "fy7-6",
         "communication": "fy7-6"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s10",
+      "title": "Tanko liukuu kiskoilla",
+      "source": "example",
+      "source_note": "Laite ja luvut ovat keksittyjä esimerkkejä.",
+      "skills": [
+        "fy7-4",
+        "fy7-5",
+        "fy7-6"
+      ],
+      "text": "Kaksi vaakasuoraa johdinkiskoa on $0{,}40\\,\\text{m}$:n päässä toisistaan. Kiskojen vasen pää on yhdistetty vastukseen. Vastuksen resistanssi on $0{,}50\\,\\Omega$. Kiskojen päällä on metallitanko kohtisuoraan kiskoja vastaan. Tanko liukuu kitkatta ja koskettaa kiskoja hyvin. Laitteessa on tasainen, pystysuora magneettikenttä, joka osoittaa ylöspäin. Kentän magneettivuon tiheys on $0{,}25\\,\\text{T}$. Tankoa vedetään kiskoja pitkin pois vastuksesta tasaisella nopeudella $1{,}6\\,\\text{m/s}$. Kiskojen ja tangon resistanssia ei oteta huomioon. Virtapiirin oman magneettikentän vaikutusta ei myöskään oteta huomioon.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "Kuinka suuri jännite tankoon indusoituu?",
+          "hints": [
+            "Mikä suure muuttuu, kun tanko liikkuu? Mikä virtapiirin ominaisuus muuttuu silloin?",
+            "Tanko liikkuu kohtisuoraan kenttää vastaan. Silloin indusoituvan jännitteen suuruus on $e = B\\,l\\,v$."
+          ],
+          "answer": {
+            "value": 0.16,
+            "unit": "V",
+            "tolerance": 0.02
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$e = B\\,l\\,v$, koska tanko liikkuu kohtisuoraan kenttää vastaan ja piirin vuo muuttuu."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$e = 0{,}25\\,\\text{T} \\cdot 0{,}40\\,\\text{m} \\cdot 1{,}6\\,\\text{m/s} = 0{,}16\\,\\text{V}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$e = 0{,}16\\,\\text{V}$. Tuloksessa on kaksi merkitsevää numeroa, kuten lähtötiedoissa."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Kuinka suurella voimalla tankoa täytyy vetää, jotta nopeus pysyy vakiona?",
+          "hints": [
+            "Mikä virta tangossa kulkee? Minkä voiman magneettikenttä kohdistaa virtaa kuljettavaan tankoon?",
+            "Virran suuruus on $I = \\dfrac{e}{R}$. Magneettinen voima johtimeen on $F = I\\,l\\,B$. Kun nopeus on vakio, vetävä voima on yhtä suuri kuin magneettinen voima."
+          ],
+          "answer": [
+            {
+              "name": "I",
+              "value": 0.32,
+              "unit": "A",
+              "tolerance": 0.02
+            },
+            {
+              "name": "F",
+              "value": 32,
+              "unit": "mN",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$I = \\dfrac{e}{R}$ ja $F = I\\,l\\,B$. Kun nopeus on vakio, vetävä voima on yhtä suuri kuin magneettinen voima."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$I = \\dfrac{0{,}16\\,\\text{V}}{0{,}50\\,\\Omega} = 0{,}32\\,\\text{A}$ ja $F = 0{,}32\\,\\text{A} \\cdot 0{,}40\\,\\text{m} \\cdot 0{,}25\\,\\text{T} = 0{,}032\\,\\text{N}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$F = 0{,}032\\,\\text{N}$. Tuloksessa on kaksi merkitsevää numeroa."
+            },
+            {
+              "text": "Perustelee, että magneettinen voima vastustaa tangon liikettä. Siksi tankoa on vedettävä yhtä suurella vastakkaissuuntaisella voimalla, jotta nopeus pysyy vakiona.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "Laske vetävän voiman teho. Laske myös teho, jolla sähköenergia muuttuu vastuksessa sisäenergiaksi. Mitä tehojen vertailu kertoo?",
+          "hints": [
+            "Miten mekaaninen teho lasketaan voimasta ja nopeudesta? Miten sähköteho lasketaan jännitteestä ja resistanssista?",
+            "Mekaaninen teho on $P_\\text{mek} = F\\,v$. Sähköteho on $P_\\text{sähkö} = \\dfrac{e^2}{R}$."
+          ],
+          "answer": [
+            {
+              "name": "Pmek",
+              "value": 51,
+              "unit": "mW",
+              "tolerance": 0.03
+            },
+            {
+              "name": "Psahko",
+              "value": 51,
+              "unit": "mW",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$P_\\text{mek} = F\\,v$ ja $P_\\text{sähkö} = \\dfrac{e^2}{R}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$P_\\text{mek} = 0{,}032\\,\\text{N} \\cdot 1{,}6\\,\\text{m/s} = 0{,}051\\,\\text{W}$ ja $P_\\text{sähkö} = \\dfrac{(0{,}16\\,\\text{V})^2}{0{,}50\\,\\Omega} = 0{,}051\\,\\text{W}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Tehot ovat $0{,}051\\,\\text{W}$. Tuloksissa on kaksi merkitsevää numeroa."
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "Tehot ovat yhtä suuret. Vetäjän tekemä työ muuttuu vastuksessa sisäenergiaksi, joten energia säilyy."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 4,
+          "text": "Mihin suuntaan induktiovirta kiertää ylhäältä katsottuna? Perustele vastaus Lenzin lailla. Selitä myös, miksi tankoon kohdistuvan magneettisen voiman täytyy vastustaa tangon liikettä.",
+          "hints": [
+            "Kasvaako vai pieneneekö virtapiirin läpi kulkeva vuo, kun tanko liikkuu pois vastuksesta?",
+            "Lenzin lain mukaan induktiovirran oma magneettikenttä vastustaa vuon muutosta. Mihin suuntaan kentän pitää osoittaa? Miten virran suunta saadaan siitä oikean käden säännöllä?"
+          ],
+          "criteria": [
+            {
+              "text": "Tangon, kiskojen ja vastuksen rajaama pinta-ala kasvaa. Siksi ylöspäin osoittava vuo kasvaa.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Lenzin laki: induktiovirran oma kenttä vastustaa kasvua. Siksi sen on osoitettava piirin sisällä alaspäin.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Oikean käden säännön mukaan virta kiertää ylhäältä katsottuna myötäpäivään.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Jos magneettinen voima auttaisi liikettä, tanko kiihtyisi itsestään ja energiaa syntyisi tyhjästä. Voima vastustaa liikettä, joten vetäjän työ on se energia, joka muuttuu sisäenergiaksi.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy7-6",
+        "math": "fy7-5",
+        "transfer": "fy7-4",
+        "communication": "fy7-6"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s11",
+      "title": "Magneetin putoaminen käämin läpi",
+      "source": "example",
+      "source_note": "Mittausaineisto on keksitty, mutta se on todenmukainen. Arvot on laskettu mallista. Niihin on lisätty mittauksen hajontaa ja pieni systemaattinen poikkeama suurilla nopeuksilla.",
+      "skills": [
+        "fy7-5",
+        "fy7-6",
+        "fy4-8",
+        "fy1-4"
+      ],
+      "text": "Opiskelijaryhmä tutki, miten magneetin nopeus vaikuttaa käämiin indusoituvaan jännitteeseen. Ryhmä pudotti pienen lieriömagneetin pystysuoraan käämin läpi eri korkeuksilta. Käämissä on $500$ kierrosta. Käämin jännitettä mitattiin tietokoneen mittausyksiköllä. Pudotuskorkeus $h$ mitattiin magneetin alapäästä käämin yläreunaan. Jännitteen suurin itseisarvo $U_\\text{max}$ luettiin mittaustuloksesta. Ilmanvastus oletetaan mitättömäksi.\n\n| $h\\ (\\text{m})$ | $U_\\text{max}\\ (\\text{V})$ |\n|---|---|\n| $0{,}050$ | $0{,}42$ |\n| $0{,}100$ | $0{,}58$ |\n| $0{,}150$ | $0{,}72$ |\n| $0{,}200$ | $0{,}82$ |\n| $0{,}300$ | $0{,}98$ |\n| $0{,}400$ | $1{,}08$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 4,
+          "text": "Laske magneetin nopeus käämin yläreunan kohdalla pienimmältä ja suurimmalta pudotuskorkeudelta. Mitä oletat?",
+          "hints": [
+            "Mikä energia magneetilla on ennen pudotusta ja mikä käämin kohdalla? Mikä oletus tekee laskusta yksinkertaisen?",
+            "Mekaaninen energia säilyy: $mgh = \\tfrac{1}{2}mv^2$, joten $v = \\sqrt{2gh}$."
+          ],
+          "answer": [
+            {
+              "name": "v1",
+              "value": 0.99,
+              "unit": "m/s",
+              "tolerance": 0.02
+            },
+            {
+              "name": "v6",
+              "value": 2.8,
+              "unit": "m/s",
+              "tolerance": 0.02
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "Mekaanisen energian säilyminen: $m g h = \\tfrac12 m v^2$, josta $v = \\sqrt{2gh}$. Massa supistuu."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$v = \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 0{,}050\\,\\text{m}} = 0{,}99\\,\\text{m/s}$ ja $v = \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 0{,}400\\,\\text{m}} = 2{,}8\\,\\text{m/s}$."
+            },
+            {
+              "key": "assumptions",
+              "points": 1,
+              "detail": "Ilmanvastus jätetään huomiotta, joten pudotus on vapaata putoamista. Tehtävä antaa tämän oletuksen."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Nopeudet ovat $0{,}99\\,\\text{m/s}$ ja $2{,}8\\,\\text{m/s}$. Tuloksissa on kaksi merkitsevää numeroa, kuten korkeuksissa."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 5,
+          "text": "Induktiolain mukaan jännite on verrannollinen magneetin nopeuteen: $U_\\text{max} = k\\,v$. Laske kaikkien kuuden mittauksen nopeudet. Määritä vakio $k$ origon kautta kulkevalla suoralla. Perustele, miksi suoran tulee kulkea origon kautta.",
+          "hints": [
+            "Mikä jännite on, kun magneetti ei liiku? Mitä se kertoo siitä, miten suora kulkee?",
+            "Origon kautta kulkevan suoran sovituksessa $k = \\dfrac{\\sum v_i U_i}{\\sum v_i^2}$. Voit myös laskea suhteet $\\dfrac{U_i}{v_i}$ ja tarkastella niiden keskiarvoa."
+          ],
+          "answer": {
+            "value": 0.403,
+            "unit": "V s/m",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "text": "Perustelee origon kautta kulkevan suoran: kun $v = 0$, vuo ei muutu ja jännite on nolla.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Laskee kaikkien kuuden mittauksen nopeudet kaavalla $v = \\sqrt{2gh}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$k = \\dfrac{\\sum v_i U_i}{\\sum v_i^2}$ (origon kautta kulkevan suoran sovitus). Myös suhteiden $\\dfrac{U_i}{v_i}$ keskiarvo kelpaa."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$\\sum v_i U_i = 9{,}5\\,\\text{V}\\,\\text{m/s}$ ja $\\sum v_i^2 = 23{,}5\\,\\text{m}^2/\\text{s}^2$, joten $k \\approx 0{,}40\\,\\text{V}\\,\\text{s/m}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$k \\approx 0{,}40\\,\\text{V}\\,\\text{s/m}$. Tuloksessa on kaksi merkitsevää numeroa, kuten jännitteissä."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "Jännite on $U = N\\,\\dfrac{\\Delta\\Phi}{\\Delta t}$. Kuinka suuri on yhden kierroksen läpi kulkevan vuon muutos $\\Delta\\Phi$, kun magneetti liikkuu käämissä $1{,}0\\,\\text{cm}$ ja jännite on suurimmillaan?",
+          "hints": [
+            "Miten vuon muutos aikayksikössä liittyy magneetin siirtymään ja nopeuteen?",
+            "Kun siirtymä $\\Delta x$ on pieni, $\\dfrac{\\Delta\\Phi}{\\Delta t} = \\dfrac{\\Delta\\Phi}{\\Delta x}\\,v$. Silloin $U_\\text{max} = N\\,\\dfrac{\\Delta\\Phi}{\\Delta x}\\,v$. Kohdan b vakiolle pätee $k = N\\,\\dfrac{\\Delta\\Phi}{\\Delta x}$."
+          ],
+          "answer": {
+            "value": 8.06,
+            "unit": "µWb",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$U_\\text{max} = N\\,\\dfrac{\\Delta\\Phi}{\\Delta x}\\,v$, joten $k = N\\,\\dfrac{\\Delta\\Phi}{\\Delta x}$ ja $\\Delta\\Phi = \\dfrac{k\\,\\Delta x}{N}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$\\Delta\\Phi = \\dfrac{0{,}40\\,\\text{V}\\,\\text{s/m} \\cdot 0{,}010\\,\\text{m}}{500} = 8{,}0 \\cdot 10^{-6}\\,\\text{Wb}$."
+            },
+            {
+              "text": "Perustelee, että vuon muutos siirtymää kohti on likimain vakio $1{,}0\\,\\text{cm}$:n matkalla, koska matka on lyhyt.",
+              "tag": "transfer",
+              "points": 1
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$\\Delta\\Phi \\approx 8{,}0\\,\\mu\\text{Wb}$, koska $\\text{V}\\,\\text{s} = \\text{Wb}$. Tuloksessa on kaksi merkitsevää numeroa."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 4,
+          "text": "Aineiston mukaan suhde $\\dfrac{U_\\text{max}}{v}$ pienenee hieman, kun nopeus kasvaa. Nimeä mahdollinen syy. Kerro, miten mittausta voisi parantaa. Onko malli $U_\\text{max} = k\\,v$ silti kelvollinen?",
+          "hints": [
+            "Laske suhteet $\\dfrac{U_i}{v_i}$ ja katso, kasvavatko vai pienenevätkö ne. Onko poikkeama satunnaista vai aina samansuuntaista?",
+            "Mieti, mikä voi pienentää mitattua huippuarvoa suurilla nopeuksilla: mittausyksikön näytteenottoväli, ilmanvastus vai pyörrevirrat."
+          ],
+          "criteria": [
+            {
+              "text": "Toteaa, että suhde pienenee systemaattisesti suurilla nopeuksilla. Poikkeama ei ole satunnaista hajontaa.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Nimeää uskottavan virhelähteen ja selittää sen vaikutuksen mitattuun jännitteeseen. Virhelähde voi olla esimerkiksi liian harva näytteenotto (huippu jää mittaamatta), ilmanvastus tai putken pyörrevirrat.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Ehdottaa parannusta, esimerkiksi tiheämpää näytteenottoa, toistomittauksia samalta korkeudelta tai useampia korkeuksia.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Päättelee, että malli on pienillä nopeuksilla hyvä (suhde $0{,}41$–$0{,}42\\,\\text{V}\\,\\text{s/m}$) ja suurilla nopeuksilla likimääräinen. Vakio $k$ kuvaa parhaiten pieniä nopeuksia. Siksi sovitusta ei tule jatkaa kauas aineiston ulkopuolelle.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "kind": "calc",
+          "points": 3,
+          "text": "Arvioi sovituksen avulla jännite pudotuskorkeudella $1{,}00\\,\\text{m}$. Onko arvio luotettava?",
+          "hints": [
+            "Laske nopeus uudella korkeudella samalla tavalla kuin kohdassa a.",
+            "Käytä mallia $U_\\text{max} = k\\,v$ ja kohdan b arvoa $k$."
+          ],
+          "answer": {
+            "value": 1.79,
+            "unit": "V",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$U_\\text{max} = k\\,v = k\\sqrt{2gh}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$U_\\text{max} = 0{,}40\\,\\text{V}\\,\\text{s/m} \\cdot \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}00\\,\\text{m}} = 1{,}8\\,\\text{V}$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Arvio on ekstrapolaatio eli arvio aineiston ulkopuolelle. Suuri nopeus pienensi mitattua suhdetta. Todellinen jännite on siis todennäköisesti arviota pienempi."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "graph": "fy1-4",
+        "math": "fy7-5",
+        "transfer": "fy7-5",
+        "experiment": "fy1-4",
+        "communication": "fy7-6"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s12",
+      "title": "Nopeudenvalitsin ja neonionit",
+      "source": "example",
+      "source_note": "Laite ja luvut ovat keksittyjä esimerkkejä. Neonin isotoopit ovat todelliset.",
+      "skills": [
+        "fy7-2",
+        "fy6-11",
+        "fy5-4"
+      ],
+      "text": "Laitteella erotetaan neonin isotooppeja. Isotoopit ovat saman alkuaineen atomeja, joiden massa on eri. Laitteessa $\\text{Ne}^+$-ionit kulkevat ensin nopeudenvalitsimen läpi. Sen jälkeen ne kulkevat puoliympyrän muotoista rataa magneettikentässä. Nopeudenvalitsimessa on kaksi yhdensuuntaista levyä. Levyjen väli on $2{,}0\\,\\text{cm}$ ja jännite on $900\\,\\text{V}$. Levyjen välissä on myös magneettikenttä, jonka magneettivuon tiheys on $0{,}30\\,\\text{T}$. Kentän suunta on kohtisuorassa sekä sähkökenttää että ionien nopeutta vastaan. Valitsimen läpi pääsevät vain ionit, joihin sähköinen ja magneettinen voima vaikuttavat yhtä suurina ja vastakkaissuuntaisina. Sen jälkeen ionit tulevat toiseen, tasaiseen magneettikenttään. Sen magneettivuon tiheys on $0{,}50\\,\\text{T}$, ja kenttä on kohtisuorassa ionien nopeutta vastaan. Ionit kulkevat puoliympyrän ja osuvat ilmaisimeen. Ionin massa on likimain massaluku kertaa atomimassayksikkö $1\\,\\text{u} = 1{,}6605 \\cdot 10^{-27}\\,\\text{kg}$. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Ionin varaus on $+e$.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 4,
+          "text": "Kuinka suuri on nopeudenvalitsimen sähkökentän voimakkuus? Millä nopeudella ionit pääsevät valitsimen läpi?",
+          "hints": [
+            "Miten levyjen jännite ja väli liittyvät sähkökentän voimakkuuteen? Mikä ehto tarvitaan, jotta ioni kulkee suoraan?",
+            "Tasaisessa kentässä $E = \\dfrac{U}{d}$. Kun ioni kulkee suoraan, sähköinen voima $qE$ ja magneettinen voima $qvB$ ovat yhtä suuret ja vastakkaissuuntaiset."
+          ],
+          "answer": [
+            {
+              "name": "E",
+              "value": 45,
+              "unit": "kV/m",
+              "tolerance": 0.02
+            },
+            {
+              "name": "v",
+              "value": 150,
+              "unit": "km/s",
+              "tolerance": 0.02
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$E = \\dfrac{U}{d}$ ja voimien tasapaino $q E = q v B_1$, josta $v = \\dfrac{E}{B_1}$. Varaus supistuu."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$E = \\dfrac{900\\,\\text{V}}{0{,}020\\,\\text{m}} = 45\\,\\text{kV/m}$ ja $v = \\dfrac{45 \\cdot 10^{3}\\,\\text{V/m}}{0{,}30\\,\\text{T}} = 1{,}5 \\cdot 10^{5}\\,\\text{m/s}$."
+            },
+            {
+              "text": "Muuntaa $2{,}0\\,\\text{cm}$ metreiksi ennen sijoitusta. Huomaa, että valitsimen läpäisevä nopeus ei riipu ionin massasta eikä varauksesta.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$E = 45\\,\\text{kV/m}$ ja $v = 1{,}5 \\cdot 10^{5}\\,\\text{m/s}$. Tuloksissa on kaksi merkitsevää numeroa."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Kuinka suuri on $^{20}\\text{Ne}^+$-ionin radan säde toisessa magneettikentässä?",
+          "hints": [
+            "Mikä voima pitää ionin ympyräradalla? Mitä Newtonin II lain suuretta se vastaa?",
+            "Magneettinen voima aiheuttaa normaalikiihtyvyyden: $q v B_2 = \\dfrac{m v^2}{r}$, josta $r = \\dfrac{m v}{q B_2}$."
+          ],
+          "answer": {
+            "value": 62.2,
+            "unit": "mm",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "Magneettinen voima on keskeisvoima: $e v B_2 = \\dfrac{m v^2}{r}$, josta $r = \\dfrac{m v}{e B_2}$."
+            },
+            {
+              "text": "Laskee massan massaluvusta: $m = 20\\,\\text{u} = 20 \\cdot 1{,}6605 \\cdot 10^{-27}\\,\\text{kg} = 3{,}32 \\cdot 10^{-26}\\,\\text{kg}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$r = \\dfrac{3{,}32 \\cdot 10^{-26}\\,\\text{kg} \\cdot 1{,}5 \\cdot 10^{5}\\,\\text{m/s}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}50\\,\\text{T}} = 0{,}062\\,\\text{m}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$r \\approx 62\\,\\text{mm}$. Tuloksessa on kaksi merkitsevää numeroa."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "Ionilähteessä on myös $^{22}\\text{Ne}^+$-ioneja. Kuinka kaukana toisistaan ilmaisimeen osuvat $^{20}\\text{Ne}^+$- ja $^{22}\\text{Ne}^+$-ionit?",
+          "hints": [
+            "Missä kohdassa ionit osuvat ilmaisimeen suhteessa tulokohtaan? Mikä etäisyys vastaa puoliympyrän läpimittaa?",
+            "Läpimitta on $2r$, ja säde $r$ on suoraan verrannollinen massaan. Etäisyys on $2(r_{22} - r_{20}) = \\dfrac{2\\,\\Delta m\\,v}{e B_2}$."
+          ],
+          "answer": {
+            "value": 12.4,
+            "unit": "mm",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "Osumakohdan etäisyys tulokohdasta on $2r$, ja $r = \\dfrac{m v}{e B_2}$. Etäisyyksien erotus on $\\Delta x = \\dfrac{2\\,\\Delta m\\,v}{e B_2}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$\\Delta m = 2\\,\\text{u} = 3{,}32 \\cdot 10^{-27}\\,\\text{kg}$ ja $\\Delta x = \\dfrac{2 \\cdot 3{,}32 \\cdot 10^{-27}\\,\\text{kg} \\cdot 1{,}5 \\cdot 10^{5}\\,\\text{m/s}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}50\\,\\text{T}} = 0{,}012\\,\\text{m}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$\\Delta x \\approx 12\\,\\text{mm}$. Tuloksessa on kaksi merkitsevää numeroa."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Toteaa, että raskaampi ioni kulkee suuremman säteen radan. Lisäksi $^{22}\\text{Ne}^+$:n massa on $10\\,\\%$ suurempi, joten läpimitta $2r_{20} = 124\\,\\text{mm}$ kasvaa noin $12\\,\\text{mm}$."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 3,
+          "text": "Miksi ionit johdetaan ensin nopeudenvalitsimen läpi? Mitä tapahtuisi ilmaisimen osumakohdille ilman valitsinta?",
+          "hints": [
+            "Mistä radan säde riippuu massan lisäksi?",
+            "Jos kaikilla ioneilla on eri nopeus, mikä määrää osumakohdan?"
+          ],
+          "criteria": [
+            {
+              "text": "Selittää, että radan säde riippuu nopeudesta ja massasta ($r = \\dfrac{m v}{e B_2}$). Valitsin takaa, että kaikilla ioneilla on sama nopeus. Silloin säde riippuu vain massasta.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Päättelee, että ilman valitsinta eri nopeuksilla lähtevät saman massan ionit osuisivat eri kohtiin. Ilmaisimeen syntyisi jatkuva jakauma, jossa eri isotooppien piikit menevät päällekkäin.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Perustelee, että valitsimessa sähköinen ja magneettinen voima ovat vastakkaissuuntaiset. Suoraan kulkevan ionin voimien summa on nolla. Nopeampi tai hitaampi ioni poikkeaa radaltaan eikä pääse aukosta.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy7-2",
+        "math": "fy7-2",
+        "communication": "fy7-2"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s13",
+      "title": "Virtavaaka",
+      "source": "example",
+      "source_note": "Mittausaineisto on keksitty, mutta se on todenmukainen. Arvot on laskettu mallista, ja niihin on lisätty mittauksen hajontaa.",
+      "skills": [
+        "fy7-4",
+        "fy7-1",
+        "fy1-3"
+      ],
+      "text": "Opiskelijat mittasivat magneettivuon tiheyttä virtavaa'alla. Hevosenkenkämagneetti on vaa'an päällä. Magneetin napojen välissä on tasainen magneettikenttä. Vaakasuora johdin on kiinnitetty telineeseen. Johdin kulkee napojen välissä kohtisuoraan kenttää vastaan, eikä se kosketa magneettia. Johtimen pituus on mitattu viivaimella, ja se on $5{,}0\\,\\text{cm}$. Kun johtimeen kytketään virta $I$, vaa'an lukema pienenee. Vaaka on nollattu ilman virtaa. Taulukossa on lukeman pieneneminen $\\Delta m$ eri virroilla.\n\n| $I\\ (\\text{A})$ | $\\Delta m\\ (\\text{g})$ |\n|---|---|\n| $0{,}50$ | $0{,}45$ |\n| $1{,}00$ | $0{,}92$ |\n| $1{,}50$ | $1{,}37$ |\n| $2{,}00$ | $1{,}84$ |\n| $2{,}50$ | $2{,}30$ |\n| $3{,}00$ | $2{,}72$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 5,
+          "text": "Määritä suhde $\\dfrac{\\Delta m}{I}$. Se on suoran $\\Delta m = k\\,I$ kulmakerroin $k$. Määritä kulmakerroin sovittamalla origon kautta kulkeva suora. Perustele, miksi suoran tulee kulkea origon kautta.",
+          "hints": [
+            "Mikä on lukeman muutos, kun virtaa ei ole? Mitä se kertoo suoran paikasta?",
+            "Origon kautta kulkevan suoran kulmakerroin on $k = \\dfrac{\\sum I_i\\,\\Delta m_i}{\\sum I_i^2}$. Voit myös tarkastella suhteita $\\dfrac{\\Delta m_i}{I_i}$."
+          ],
+          "answer": {
+            "value": 0.914,
+            "unit": "g/A",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "text": "Perustelee origon kautta kulkevan suoran: kun $I = 0$, johtimeen ei kohdistu voimaa eikä lukema muutu. Vaaka on nollattu ilman virtaa.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$k = \\dfrac{\\sum I_i\\,\\Delta m_i}{\\sum I_i^2}$ (origon kautta kulkevan suoran sovitus). Myös suhteiden $\\dfrac{\\Delta m_i}{I_i}$ keskiarvo kelpaa."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$\\sum I_i\\,\\Delta m_i = 20{,}8\\,\\text{A}\\,\\text{g}$ ja $\\sum I_i^2 = 22{,}75\\,\\text{A}^2$, joten $k \\approx 0{,}91\\,\\text{g/A}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$k \\approx 0{,}91\\,\\text{g/A}$. Tuloksessa on kaksi merkitsevää numeroa, kuten lukemissa."
+            },
+            {
+              "key": "uncertainty",
+              "points": 1,
+              "detail": "Toteaa, että pisteet ovat lähellä suoraa eikä systemaattista poikkeamaa näy. Hajonta on siis pientä."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Määritä napojen välisen magneettikentän magneettivuon tiheys.",
+          "hints": [
+            "Mikä voima kohdistuu johtimeen? Miten vaa'an lukeman muutos liittyy siihen?",
+            "Newtonin III lain mukaan magneettiin kohdistuva vastavoima on yhtä suuri kuin johtimeen kohdistuva voima: $F = I\\,l\\,B = \\Delta m\\,g$. Siksi $B = \\dfrac{k\\,g}{l}$."
+          ],
+          "answer": {
+            "value": 0.179,
+            "unit": "T",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$F = I\\,l\\,B = \\Delta m\\,g$, josta $B = \\dfrac{\\Delta m\\,g}{I\\,l} = \\dfrac{k\\,g}{l}$."
+            },
+            {
+              "text": "Muuntaa gramman kilogrammaksi ja senttimetrin metriksi: $k = 0{,}914 \\cdot 10^{-3}\\,\\text{kg/A}$ ja $l = 0{,}050\\,\\text{m}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$B = \\dfrac{0{,}914 \\cdot 10^{-3}\\,\\text{kg/A} \\cdot 9{,}81\\,\\text{m/s}^2}{0{,}050\\,\\text{m}} = 0{,}18\\,\\text{T}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$B \\approx 0{,}18\\,\\text{T}$. Tuloksessa on kaksi merkitsevää numeroa."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 3,
+          "text": "Magneetin pohjoisnapa on katsojasta katsottuna vasemmalla ja eteläpuoli oikealla. Kenttä osoittaa siis vasemmalta oikealle. Mihin suuntaan virta kulkee johtimessa: katsojasta poispäin vai katsojaa kohti? Perustele vastaus.",
+          "hints": [
+            "Mihin suuntaan johtimeen kohdistuvan voiman täytyy osoittaa, kun vaa'an lukema pienenee? Muista Newtonin III laki.",
+            "Käytä voiman suunnan oikean käden sääntöä: peukalo virran suuntaan, etusormi kentän suuntaan."
+          ],
+          "criteria": [
+            {
+              "text": "Päättelee Newtonin III lain avulla: lukema pienenee, kun magneettiin kohdistuu ylöspäin osoittava voima. Silloin johtimeen kohdistuva voima osoittaa alaspäin.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Soveltaa oikean käden sääntöä: kentän suunta oikealle ja voiman suunta alaspäin vaativat virran suunnaksi katsojasta poispäin.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Perustelee tuloksen tarkistamalla: jos virta olisi katsojaa kohti, voima osoittaisi ylöspäin ja lukema kasvaisi.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 3,
+          "text": "Magneettikenttä on tasainen vain $4{,}6\\,\\text{cm}$:n matkalla johtimessa. Laske magneettivuon tiheys tämän pituuden avulla. Arvioi, kuinka paljon tulos muuttuu kohtaan b verrattuna.",
+          "hints": [
+            "Mikä johtimen pituus kuuluu voiman laskentaan?",
+            "Vain kentässä oleva osa johtimesta kokee magneettisen voiman, joten $l = 0{,}046\\,\\text{m}$."
+          ],
+          "answer": {
+            "value": 0.195,
+            "unit": "T",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$B = \\dfrac{k\\,g}{l}$, jossa $l = 0{,}046\\,\\text{m}$. Voima kohdistuu vain kentässä olevaan osaan."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$B = \\dfrac{0{,}914 \\cdot 10^{-3}\\,\\text{kg/A} \\cdot 9{,}81\\,\\text{m/s}^2}{0{,}046\\,\\text{m}} = 0{,}19\\,\\text{T}$."
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "Tulos kasvaa noin $9\\,\\%$ ($0{,}18\\,\\text{T}$ → $0{,}19\\,\\text{T}$). Johtimen pituuden epävarmuus on siis merkittävä virhelähde."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "graph": "fy1-3",
+        "math": "fy7-4",
+        "concept": "fy7-4",
+        "communication": "fy7-4",
+        "experiment": "fy1-4"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s14",
+      "title": "Oskilloskooppi ja vaihtojännite",
+      "source": "example",
+      "source_note": "Laite ja luvut ovat keksittyjä esimerkkejä. Pistorasian jännite $230\\,\\text{V}$ on Suomen sähköverkon tehollinen jännite.",
+      "skills": [
+        "fy7-7",
+        "fy1-3",
+        "fy6-6"
+      ],
+      "text": "Funktiogeneraattori on kytketty $12\\,\\Omega$:n vastukseen. Generaattori antaa sinimuotoista vaihtojännitettä. Oskilloskoopin kuvasta luetaan kaksi asiaa. Jännitteen huipusta huippuun -arvo on $34{,}0\\,\\text{V}$. Se tarkoittaa suurimman ja pienimmän arvon erotusta. Yksi jakso kestää $8{,}0\\,\\text{ms}$.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 4,
+          "text": "Määritä jännitteen taajuus, huippuarvo ja tehollinen arvo.",
+          "hints": [
+            "Kuinka monta jaksoa sekunnissa tapahtuu? Mikä osa huipusta huippuun -arvosta on huippuarvo?",
+            "Taajuus on $f = \\dfrac{1}{T}$. Sinimuotoisella jännitteellä tehollinen arvo on $U = \\dfrac{u_0}{\\sqrt{2}}$."
+          ],
+          "answer": [
+            {
+              "name": "f",
+              "value": 125,
+              "unit": "Hz",
+              "tolerance": 0.02
+            },
+            {
+              "name": "u0",
+              "value": 17.0,
+              "unit": "V",
+              "tolerance": 0.02
+            },
+            {
+              "name": "U",
+              "value": 12.0,
+              "unit": "V",
+              "tolerance": 0.02
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$f = \\dfrac{1}{T}$, $u_0 = \\dfrac{u_\\text{pp}}{2}$ ja $U = \\dfrac{u_0}{\\sqrt{2}}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$f = \\dfrac{1}{8{,}0 \\cdot 10^{-3}\\,\\text{s}} = 125\\,\\text{Hz}$, $u_0 = \\dfrac{34{,}0\\,\\text{V}}{2} = 17{,}0\\,\\text{V}$ ja $U = \\dfrac{17{,}0\\,\\text{V}}{\\sqrt{2}} = 12{,}0\\,\\text{V}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Muuntaa $8{,}0\\,\\text{ms}$ sekunneiksi. Tulokset ovat $125\\,\\text{Hz}$, $17{,}0\\,\\text{V}$ ja $12{,}0\\,\\text{V}$."
+            },
+            {
+              "text": "Toteaa, että huippuarvo on puolet huipusta huippuun -arvosta, koska siniaalto on symmetrinen nollan suhteen.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Laske vastuksen keskimääräinen teho ja suurin hetkellinen teho.",
+          "hints": [
+            "Mikä jännitteen arvo antaa vaihtojännitteen kanssa saman lämmityksen kuin tasajännite? Milloin jännite on suurimmillaan?",
+            "Keskiteho on $P = \\dfrac{U^2}{R}$, kun käytät tehollista arvoa. Suurin teho on $P_\\text{max} = \\dfrac{u_0^2}{R}$."
+          ],
+          "answer": [
+            {
+              "name": "P",
+              "value": 12.0,
+              "unit": "W",
+              "tolerance": 0.03
+            },
+            {
+              "name": "Pmax",
+              "value": 24.1,
+              "unit": "W",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "Keskiteho on $P = \\dfrac{U^2}{R}$ ja suurin hetkellinen teho on $P_\\text{max} = \\dfrac{u_0^2}{R}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$P = \\dfrac{(12{,}0\\,\\text{V})^2}{12\\,\\Omega} = 12\\,\\text{W}$ ja $P_\\text{max} = \\dfrac{(17{,}0\\,\\text{V})^2}{12\\,\\Omega} = 24\\,\\text{W}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Tulokset ovat $12\\,\\text{W}$ ja $24\\,\\text{W}$. Niissä on kaksi merkitsevää numeroa, kuten resistanssissa."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Toteaa, että suurin teho on kaksinkertainen keskitehoon verrattuna. Teho on verrannollinen jännitteen neliöön, ja $\\sin^2$ vaihtelee nollan ja yhden välillä (keskiarvo $\\tfrac12$)."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 3,
+          "text": "Miksi vaihtojännitteen tehollista arvoa ei lasketa jännitteen keskiarvona jakson yli? Mitä tehollinen arvo tarkoittaa?",
+          "hints": [
+            "Mikä on siniaallon keskiarvo yhden jakson yli?",
+            "Mitä tasajännitteelle $U$ tapahtuu vastuksessa verrattuna vaihtojännitteeseen?"
+          ],
+          "criteria": [
+            {
+              "text": "Toteaa, että sinimuotoisen jännitteen keskiarvo yhden jakson yli on nolla, koska positiivinen ja negatiivinen puoli kumoavat toisensa. Keskiarvo ei kerro lämmitystehosta.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Teho riippuu jännitteen neliöstä, ja neliö on aina positiivinen. Tehollinen arvo on jännitteen neliön keskiarvon neliöjuuri.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Määrittelee tehollisen arvon: se on sen tasajännitteen suuruus, joka antaisi samalle vastukselle saman keskitehon.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 4,
+          "text": "Pistorasian jännitteen tehollinen arvo on $230\\,\\text{V}$ ja taajuus on $50\\,\\text{Hz}$. Laske jännitteen huippuarvo. Laske myös hetkellinen jännite $2{,}0\\,\\text{ms}$ sen jälkeen, kun jännite on nousussa nollan kohdalla.",
+          "hints": [
+            "Mikä on huippuarvon ja tehollisen arvon suhde sinimuotoisessa jännitteessä? Miten hetkellinen arvo lasketaan ajan funktiona?",
+            "$u = u_0 \\sin(2\\pi f t)$. Kulma on radiaaneina, joten laskimen kulmayksikkö on asetettava oikein."
+          ],
+          "answer": [
+            {
+              "name": "u0",
+              "value": 325,
+              "unit": "V",
+              "tolerance": 0.01
+            },
+            {
+              "name": "u",
+              "value": 191,
+              "unit": "V",
+              "tolerance": 0.02
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$u_0 = \\sqrt{2}\\,U$ ja $u(t) = u_0\\sin(2\\pi f t)$."
+            },
+            {
+              "text": "Laskee kulman radiaaneina: $2\\pi f t = 2\\pi \\cdot 50\\,\\text{Hz} \\cdot 0{,}0020\\,\\text{s} = 0{,}63\\,\\text{rad}$ ($36^\\circ$). Käyttää oikeaa kulmayksikköä.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$u_0 = \\sqrt{2} \\cdot 230\\,\\text{V} = 325\\,\\text{V}$ ja $u = 325\\,\\text{V} \\cdot \\sin(0{,}63\\,\\text{rad}) = 191\\,\\text{V}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Tulokset ovat $325\\,\\text{V}$ ja $191\\,\\text{V}$. Niissä on kolme merkitsevää numeroa, kuten tehollisessa arvossa. Aika $2{,}0\\,\\text{ms}$ muunnetaan sekunneiksi."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy7-7",
+        "math": "fy7-7",
+        "communication": "fy7-7"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s15",
+      "title": "Puhelimen laturin muuntaja",
+      "source": "example",
+      "source_note": "Laite ja luvut ovat keksittyjä esimerkkejä. Ne vastaavat tavallista puhelimen laturia.",
+      "skills": [
+        "fy7-8",
+        "fy7-7",
+        "fy7-5"
+      ],
+      "text": "Puhelimen laturissa on muuntaja. Muuntajan ensiökäämissä on $4600$ kierrosta. Laturi kytketään pistorasiaan, jonka jännitteen tehollinen arvo on $230\\,\\text{V}$. Laturin antojännitteen tehollinen arvo on $5{,}0\\,\\text{V}$ ja antovirran $2{,}0\\,\\text{A}$ (tehollinen arvo). Mittari osoittaa, että laturi ottaa pistorasiasta virran, jonka tehollinen arvo on $0{,}052\\,\\text{A}$. Jännite ja virta ovat samassa vaiheessa. Oletetaan, että muuntajan toisiokäämin jännite on sinimuotoinen.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "Kuinka monta kierrosta toisiokäämissä on? Oleta, että muuntaja on ihanteellinen jännitteiden suhteen.",
+          "hints": [
+            "Mikä suure muuntajassa on kierrosten suhteen mukainen?",
+            "Muuntajan jännitteiden suhde on sama kuin kierroslukujen suhde: $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$."
+          ],
+          "answer": {
+            "value": 100,
+            "unit": "kierrosta",
+            "tolerance": 0.02
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$, josta $N_2 = N_1\\,\\dfrac{U_2}{U_1}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$N_2 = 4600 \\cdot \\dfrac{5{,}0\\,\\text{V}}{230\\,\\text{V}} = 100$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$N_2 \\approx 1{,}0 \\cdot 10^{2}$ kierrosta (luku ilman yksikköä). Jännitteiden yksikkö supistuu."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Laske laturin antoteho ja hyötysuhde.",
+          "hints": [
+            "Mikä on tehon lauseke vaihtovirralla, kun jännite ja virta ovat samassa vaiheessa? Mikä on ottoteho?",
+            "Teho on tehollisten arvojen tulo $P = U I$. Hyötysuhde on $\\eta = \\dfrac{P_\\text{anto}}{P_\\text{otto}}$."
+          ],
+          "answer": [
+            {
+              "name": "P",
+              "value": 10,
+              "unit": "W",
+              "tolerance": 0.02
+            },
+            {
+              "name": "eta",
+              "value": 83.6,
+              "unit": "%",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$P = U I$ (samassa vaiheessa) ja $\\eta = \\dfrac{P_\\text{anto}}{P_\\text{otto}}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$P_\\text{anto} = 5{,}0\\,\\text{V} \\cdot 2{,}0\\,\\text{A} = 10\\,\\text{W}$ ja $P_\\text{otto} = 230\\,\\text{V} \\cdot 0{,}052\\,\\text{A} = 12\\,\\text{W}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$\\eta \\approx 84\\,\\%$. Tuloksessa on kaksi merkitsevää numeroa, kuten virrassa $0{,}052\\,\\text{A}$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Toteaa, että hyötysuhde on alle $100\\,\\%$. Häviöt ($2{,}0\\,\\text{W}$) muuttuvat sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 4,
+          "text": "Miksi muuntaja toimii vain vaihtovirralla? Mitä tapahtuisi, jos ensiökäämi kytkettäisiin $230\\,\\text{V}$:n tasajännitteeseen?",
+          "hints": [
+            "Mikä muuttuu muuntajan ytimessä, kun ensiökäämissä kulkee vaihtovirta? Entä kun siinä kulkee tasavirta?",
+            "Muista, että toisiokäämiin indusoituu jännite vain, kun vuo muuttuu. Mikä rajoittaa ensiökäämin virtaa, kun vuo ei muutu?"
+          ],
+          "criteria": [
+            {
+              "text": "Selittää, että ensiökäämin vaihtovirta synnyttää ytimeen muuttuvan magneettivuon. Se indusoi toisiokäämiin jännitteen. Tasavirralla vuo on vakio, eikä jännitettä synny.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Päättelee, että tasajännitteellä ensiökäämiin ei synny vastasähkömotorista voimaa eli vastajännitettä. Virtaa rajoittaa silloin vain käämilangan pieni resistanssi.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Päättelee, että virta kasvaisi suureksi ja käämi ylikuumenisi tai sulake palaisi. Vaihtovirralla käämin induktiojännite rajoittaa virtaa.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Mainitsee, että ydin tehdään ohuista eristetyistä levyistä. Silloin pyörrevirrat ytimessä ja häviöt pienenevät.",
+              "tag": "transfer",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 4,
+          "text": "Laske ensiökäämin jännitteen ja virran huippuarvot. Osoita, että huippuarvoista laskettu keskiteho on sama kuin kohdan b ottoteho.",
+          "hints": [
+            "Miten huippuarvo ja tehollinen arvo liittyvät toisiinsa sinimuotoisessa vaihtovirrassa?",
+            "Kun jännite ja virta ovat samassa vaiheessa, $p(t) = u_0 i_0 \\sin^2(\\omega t)$. Funktion $\\sin^2$ keskiarvo on $\\tfrac12$, joten keskiteho on $\\tfrac12 u_0 i_0$."
+          ],
+          "answer": [
+            {
+              "name": "u0",
+              "value": 325,
+              "unit": "V",
+              "tolerance": 0.01
+            },
+            {
+              "name": "i0",
+              "value": 73.5,
+              "unit": "mA",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$u_0 = \\sqrt{2}\\,U_1$, $i_0 = \\sqrt{2}\\,I_1$ ja keskiteho $P = \\tfrac12 u_0 i_0$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$u_0 = \\sqrt{2} \\cdot 230\\,\\text{V} = 325\\,\\text{V}$ ja $i_0 = \\sqrt{2} \\cdot 0{,}052\\,\\text{A} = 0{,}074\\,\\text{A}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$P = \\tfrac12 \\cdot 325\\,\\text{V} \\cdot 0{,}074\\,\\text{A} = 12\\,\\text{W}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Huippuarvot ovat $325\\,\\text{V}$ ja $0{,}074\\,\\text{A}$ (virralla kaksi merkitsevää numeroa). Keskiteho on $12\\,\\text{W}$, sama kuin kohdassa b."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy7-8",
+        "math": "fy7-8",
+        "communication": "fy7-8",
+        "transfer": "fy7-6"
+      }
+    },
+    {
+      "id": "fy9-magnetismi-valo-s16",
+      "title": "Magneetti putoaa kuparisessa putkessa",
+      "source": "example",
+      "source_note": "Mittaukset ovat keksittyjä, mutta ne ovat todenmukaisia. Ilmiö on todellinen.",
+      "skills": [
+        "fy7-6",
+        "fy7-5",
+        "fy4-2"
+      ],
+      "text": "Opiskelijat pudottivat pienen lieriömagneetin pystysuorassa putkessa. Magneetin massa on $12\\,\\text{g}$ ja putken pituus on $1{,}00\\,\\text{m}$. Muoviputkessa magneetin putoamisaika oli $0{,}45\\,\\text{s}$. Kuparisessa putkessa putoamisaika oli $6{,}8\\,\\text{s}$. Kuparisen putken sisähalkaisija oli sama kuin muoviputken. Magneetti ei koskettanut putken seinämää. Kuparin resistiivisyys on pieni. Kuparin voi ajatella koostuvan sisäkkäisistä johdinrenkaista.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "Laske putoamisaika vapaassa pudotuksessa $1{,}00\\,\\text{m}$:n matkalla. Vertaa sitä muoviputken tulokseen. Mitä vertailu kertoo?",
+          "hints": [
+            "Mikä liike on kyseessä, kun muita voimia kuin painovoimaa ei ole?",
+            "Vapaassa pudotuksessa $s = \\tfrac{1}{2}gt^2$, josta $t = \\sqrt{\\dfrac{2s}{g}}$."
+          ],
+          "answer": {
+            "value": 0.452,
+            "unit": "s",
+            "tolerance": 0.02
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$s = \\tfrac12 g t^2$, josta $t = \\sqrt{\\dfrac{2s}{g}}$."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$t = \\sqrt{\\dfrac{2 \\cdot 1{,}00\\,\\text{m}}{9{,}81\\,\\text{m/s}^2}} = 0{,}45\\,\\text{s}$."
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "Muoviputkessa aika on sama kuin vapaassa pudotuksessa, joten muovi ei vaikuta magneettiin. Kuparin hidastava vaikutus johtuu siitä, että kupari johtaa sähköä."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Oletetaan, että magneetti putoaa kuparisessa putkessa lähes koko matkan vakionopeudella. Laske nopeus. Laske myös teho, jolla magneetin potentiaalienergia muuttuu putkessa sisäenergiaksi.",
+          "hints": [
+            "Mitkä voimat kohdistuvat magneettiin, kun nopeus on vakio? Millä teholla painovoima tekee työtä?",
+            "Kun nopeus on vakio, magneettinen vastusvoima on yhtä suuri kuin paino $mg$. Painovoiman teho on $P = F v = m g v$."
+          ],
+          "answer": [
+            {
+              "name": "v",
+              "value": 0.147,
+              "unit": "m/s",
+              "tolerance": 0.02
+            },
+            {
+              "name": "P",
+              "value": 17.3,
+              "unit": "mW",
+              "tolerance": 0.03
+            }
+          ],
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$v = \\dfrac{s}{t}$ ja $P = m g v$, koska vastusvoima on yhtä suuri kuin paino."
+            },
+            {
+              "text": "Muuntaa massan: $m = 12\\,\\text{g} = 0{,}012\\,\\text{kg}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$v = \\dfrac{1{,}00\\,\\text{m}}{6{,}8\\,\\text{s}} = 0{,}15\\,\\text{m/s}$ ja $P = 0{,}012\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 0{,}147\\,\\text{m/s} = 17\\,\\text{mW}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$v \\approx 0{,}15\\,\\text{m/s}$ ja $P \\approx 17\\,\\text{mW}$. Tuloksissa on kaksi merkitsevää numeroa."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 4,
+          "text": "Selitä Lenzin lain avulla, miksi magneetti putoaa kuparisessa putkessa hitaasti. Mihin magneetin potentiaalienergia muuttuu?",
+          "hints": [
+            "Mikä muuttuu putken seinämässä magneetin kohdalla, kun magneetti liikkuu?",
+            "Induktiovirta syntyy kuparissa, ja sen kenttä vastustaa vuon muutosta. Mitä virta tekee kuparille?"
+          ],
+          "criteria": [
+            {
+              "text": "Magneetin liikkuessa putken kuparin läpi kulkeva vuo muuttuu. Siksi kupariin indusoituu jännite ja renkaita pitkin kulkevia pyörrevirtoja.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Lenzin laki: pyörrevirtojen oma kenttä vastustaa vuon muutosta. Siksi magneettiin kohdistuu liikettä vastustava voima, joka hidastaa putoamista.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Päättelee, että vastusvoima kasvaa nopeuden mukana. Siksi magneetti saavuttaa lopulta vakionopeuden, jolla vastusvoima on yhtä suuri kuin paino.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Potentiaalienergia muuttuu kuparissa pyörrevirtojen resistanssin vuoksi sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Energia säilyy.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 4,
+          "text": "Putkeen sahataan pitkittäinen rako, ja koe toistetaan. Ennusta putoamisaika ja perustele ennuste. Muuttuuko hidastus, jos magneetti käännetään toisin päin?",
+          "hints": [
+            "Millaisia reittejä pyörrevirroilla on rakoputkessa verrattuna ehjään putkeen?",
+            "Lenzin laki ei riipu siitä, kumpi napa on edellä. Mikä vaihtuu, kun magneetti käännetään?"
+          ],
+          "criteria": [
+            {
+              "text": "Ennustaa, että putoamisaika on selvästi lyhyempi kuin ehjässä putkessa ja lähellä vapaata pudotusta. Rako katkaisee pyörrevirtojen renkaat.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Perustelee, että ilman suljettua reittiä virta ei voi kiertää renkaan ympäri. Siksi pyörrevirrat ovat heikkoja ja vastusvoima on pieni.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Päättelee, että magneetin kääntäminen ei muuta hidastusta. Vuon muutos ja sen vastustaminen ovat samat, vain virran kiertosuunta vaihtuu.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Toteaa, että ennusteen voi testata mittaamalla putoamisajan ja vertaamalla sitä ehjän putken aikaan. Rakoputkessa todellinen putoamisaika on silti hieman yli $0{,}45\\,\\text{s}$.",
+              "tag": "experiment",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy7-6",
+        "math": "fy7-6",
+        "communication": "fy7-6",
+        "experiment": "fy1-4"
       }
     }
   ]

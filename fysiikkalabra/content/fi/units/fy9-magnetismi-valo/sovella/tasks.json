@@ -1705,7 +1705,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$\\sum v_i U_i = 6{,}6\\,\\text{V}\\,\\text{m/s}$ (noin) ja $\\sum v_i^2 = 16{,}4\\,\\text{m}^2/\\text{s}^2$, joten $k \\approx 0{,}40\\,\\text{V}\\,\\text{s/m}$."
+       "detail": "$\\sum v_i U_i = 9{,}5\\,\\text{V}\\,\\text{m/s}$ ja $\\sum v_i^2 = 23{,}5\\,\\text{m}^2/\\text{s}^2$, joten $k \\approx 0{,}40\\,\\text{V}\\,\\text{s/m}$."
       },
       {
        "key": "units_precision",
