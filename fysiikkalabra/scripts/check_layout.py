@@ -204,7 +204,9 @@ JS = """() => {
     const card = s.closest('.kc-card'), lim = card ? card.getBoundingClientRect().right : vw;   // a concept card's own box is the limit
     if (r.right > lim + 1) out.push({at: W(s), what: 'svg', over: Math.round(r.right - lim), text: s.getAttribute('aria-label') || ''});
     for (const im of s.querySelectorAll('image')) {      // a figure drawn on a picture file (scripts/figimage.py, work queue 24): the file loaded, and it fills the figure's place
-      const b = im.getBoundingClientRect();
+      let b = im.getBoundingClientRect();
+      const ci = /^inset\(([\d.]+)%(?: ([\d.]+)%)?/.exec(getComputedStyle(im).clipPath);   // the picture is cut on its own element (site.css, 2026-12-07; an svg-wide clip-path cut figure labels): its drawn part is the box inside that inset, and a picture placed a few units past the figure's edge (the baked-in 3-4 px border, figimage) only loses the part that is cut
+      if (ci) { const dy = b.height * ci[1] / 100, dx = b.width * (ci[2] === undefined ? ci[1] : ci[2]) / 100; b = {left: b.left + dx, right: b.right - dx, width: b.width - 2 * dx}; }
       if (!((window.__figimg || {})[im.getAttribute('href')] > 0)) out.push({at: W(s), what: 'svg-image', over: 0, text: 'the picture did not load: ' + im.getAttribute('href')});
       else if (b.left < r.left - 3 || b.right > r.right + 3 || b.width < r.width * 0.3) out.push({at: W(s), what: 'svg-image', over: Math.round(Math.max(r.left - b.left, b.right - r.right)), text: 'the picture is not in its figure: ' + im.getAttribute('href')});
     }
@@ -217,7 +219,10 @@ JS = """() => {
     // picture): its label is measured by its own formula (.katex), not by the label's box, which can run past the figure's edge as empty
     // slack (fy4-14: a left-aligned "v" in a 39 px box that ends 7 px past the picture) where the old 0.4 rem padding hid it
     const IMG = !!s.querySelector(':scope > image');
-    for (const x of T) { const b = IMG && x.k ? x.k : x.b; if (b.left < r.left - E || b.right > r.right + E || b.top < r.top - E || b.bottom > r.bottom + E)
+    // a picture figure no longer clips (site.css, 2026-12-07: the picture is cut on its own element, a label is drawn whole) and has no frame, so a label
+    // that runs up to the old 0.4 rem padding past its edge (fy5-2 "r", fy3-15 "= 100 MW", fy9-tasavirta "4,5 A": the layout run 47726569135) stands whole on the page's own colour
+    const EL = IMG && getComputedStyle(s).overflow === 'visible' ? Math.max(E, 0.4 * parseFloat(getComputedStyle(document.documentElement).fontSize)) : E;
+    for (const x of T) { const b = IMG && x.k ? x.k : x.b; if (b.left < r.left - EL || b.right > r.right + EL || b.top < r.top - EL || b.bottom > r.bottom + EL)
       out.push({at: W(s), what: 'svg-text', over: Math.round(Math.max(r.left - b.left, b.right - r.right, r.top - b.top, b.bottom - r.bottom)), text: `"${x.t}" leaves the figure`}); }
     for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) { const a = T[i].b, b = T[j].b;
       const ox = Math.min(a.right, b.right) - Math.max(a.left, b.left), oy = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
