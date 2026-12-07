@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5d638f968c8c82bb
+CONTENT-HASH: 9c1066242f8d9ba9
 
-Scope: delta review of s10-s16 (Finnish version), previously PASSed at 02ea8484. This round covers only the layout re-break: long inline formulas in solutions and rubric details became aligned display blocks, and the .text criteria in s12 and s14 now hold a display block after the label. The tasks, levels, rubric points and rest of the unit are unchanged and were not re-judged.
+Delta review of tasks s10–s16 (previously PASSed at 02ea8484 and b57f894d). This round covers only the second small layout change: in s16 part b the Sijoitus power block is split over two rows, and in s14 "Yleisiä virheitä" d the inline formula no longer has \cdot before sin. The rest is unchanged and not re-reviewed.
 
 ## Blocking
 None.
 
 ## Polish
-- Where a display block is followed by a comma or full stop (s12 "Annettu" line, s12 and s14 rubric criteria), the punctuation drops to its own line start; harmless, but a reader may find it a little odd.
+None.
 
 ## Checked
-- Rubric rows with a display block after the label stay readable: label, then the calculation, with points and tag unchanged; no criterion became ambiguous.
-- Solution steps: each aligned block keeps every step and number of the earlier inline form; equals signs align, nothing lost or altered (the s14 delta-x line moved the unit to the end, still consistent).
-- The "ja" joins of two display blocks (s11 speed values) read clearly.
-- Same change in all three languages; no change of values or content.
+- s16 b: the split keeps the product readable; the continuation row starts with an aligned multiplication sign, values and units unchanged, the answer 17 mW still follows.
+- s14 d: "325 V sin(0.63)" reads naturally for a 16–19-year-old, the meaning is unchanged, and the common mistake (calculator in degrees or radians) is still clear.
+- Same change in all three languages; no wording or numeric difference.
