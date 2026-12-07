@@ -9,7 +9,7 @@ Jokaiselta kysyttiin suunnitelman kolme ehtoa: (1) vaihtoehdot eroavat piirrett�
 saa eri kuvan, (3) kuva ei kerro oikeaa vastausta eikä korvaa ajattelua. Vaihtoehdon teksti, järjestys, `reveal`,
 `justify` ja palautteet eivät muutu.
 
-## Valitut: 12 tehtävää (luku `inquiry.json`)
+## Valitut: 12 tehtävää (luvun `inquiry.json`; rivi 2 on tehtäväpankin tehtävä)
 
 | # | Tehtävä | Vaihtoehdot ja kuvat | Miksi sopii |
 |---|---|---|---|
@@ -17,8 +17,8 @@ saa eri kuvan, (3) kuva ei kerro oikeaa vastausta eikä korvaa ajattelua. Vaihto
 | 2 | fy4-2 `L1-06` (jarruttavan auton kiihtyvyyden suunta) | länteen · itään · ei mihinkään · ylöspäin | auto ja yksi nuoli; vain nuolen suunta vaihtuu (tehtäväpankki) |
 | 3 | fy4-3 `pred-2` (kärrien törmäysvoimat) | B:n voima suurempi · A:n voima suurempi · yhtä suuret | kaksi kärryä ja vastakkaiset nuolet, pituus vaihtelee |
 | 4 | fy4-3 `check-1` (laatikko tasaisella hihnalla) | paino ja tukivoima · + kitka eteenpäin · + kitka taaksepäin | kolme voimakuviota, sama pohja |
-| 5 | fy4-5 `pred-1` (pulkka liukuu yksin) | paino, tuki, pieni kitka · + narun voima · paino ja eteenpäin vievä voima | kolme voimakuviota |
-| 6 | fy4-5 `pred-2` (tukivoima vinossa vedossa) | $N=G$ · $N<G$ · $N>G$ | sama kuvio, vain tukivoiman nuolen pituus vaihtuu |
+| 5 | fy4-5 `kertaus` (pulkka liukuu yksin) | paino, tuki, pieni kitka · + narun voima · paino ja eteenpäin vievä voima | kolme voimakuviota |
+| 6 | fy4-5 `pred-1` (tukivoima vinossa vedossa) | $N=G$ · $N<G$ · $N>G$ | sama kuvio, vain tukivoiman nuolen pituus vaihtuu |
 | 7 | fy4-6 `kertaus` (tukivoiman suunta kaltevalla) | kohtisuoraan pintaa vasten · pystysuoraan ylös · rinteen suuntaisesti ylös | laatikko rinteellä ja yksi nuoli |
 | 8 | fy4-10 `pred-2` (vaunujen törmäys jousipuskurilla) | 1 pysähtyy, 2 jatkaa · molemmat samaan suuntaan · 1 kimpoaa takaisin, 2 jää | tilanne törmäyksen jälkeen, nopeusnuolet |
 | 9 | fy4-10 `pred-3` (jousi laukeaa vaunujen välissä) | 2 kaksi kertaa niin nopea · yhtä nopeat · 1 nopeampi | vaunut ja nopeusnuolet, pituus vaihtuu |
