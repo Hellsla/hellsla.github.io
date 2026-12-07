@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 9e28e0df9919af33
+CONTENT-HASH: 5a7d0dbfa30f7fb3
 
 ## Blocking
 
-
 ## Polish
-- The first new block repeats the question the next paragraph answers word for word (pedagogical, not physics).
 
 ## Checked
-batch delta review: four new blocks: no drag at zero speed relative to air, correct; terminal speed: drag equals weight, net force and acceleration zero, correct; flat sheet vs crumpled ball of the same weight: larger drag at a given speed, so drag reaches the weight at a lower speed, smaller terminal speed, correct. Knowns/question split changes no number.
+batch delta review: only option figures and the figure layout added to the skydiver prediction and the terminal-speed check; feedback text unchanged (47,6 m/s, 9,81 m/s per second), one correct option each, figures match their options.

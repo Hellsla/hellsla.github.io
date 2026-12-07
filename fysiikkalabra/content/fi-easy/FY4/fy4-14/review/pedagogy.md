@@ -1,18 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: b744226b9f29e1da
+CONTENT-HASH: 404c467eb1d0e884
 
 ## Blocking
+(none)
 
 ## Polish
-1. lesson.md "Ilma vastustaa liikettä" box 1 — the question asks why there is no drag at the start, but the paragraph just above says drag is zero for an object at rest relative to the air, and the next section repeats it: the student only copies a sentence. Ask for a prediction instead (e.g. "Mitä ilmanvastukselle tapahtuu, kun hyppääjän nopeus kasvaa?") or move the box after "Pudotuksen kolme vaihetta".
-2. Box 2 (after the three-phase figure) — answer restates the paragraph. Better: "Mikä voima pitäisi poistaa, jotta nopeus alkaisi taas kasvaa?" or ask to read the figure (compare arrow lengths in the three phases).
-3. No box in "Kun laskuvarjo aukeaa" or "Putoava ja nouseva kappale", where the hardest ideas are (net force up while moving down; a>g when rising). Move one box here: "Varjo aukeaa, hyppääjä liikkuu alas. Mihin suuntaan kokonaisvoima osoittaa, ja miten nopeus muuttuu?" Box 3 (paper sheet vs ball) is the good one: it transfers the idea to a new case.
-4. The boxes stand in Teoria, after the investigation, so they work as retrieval, not as guidance before the evidence; acceptable, but then prefer questions that need reasoning from the figure.
-5. Reading level: "Tee aina näin: valitse ensin kappale..." is good; keep. Box questions are short and clear for S2.
+- inquiry.json exp-2 question — the stem already states "suurin ilmanvastus on noin viisi kertaa paino", so the student reads the key finding instead of finding it — ask "Vertaa taulukossa suurinta ilmanvastusta painoon $G$. Mitä huomaat?" and keep the "viisi kertaa" in the model answer.
+- lesson.md "Kun laskuvarjo aukeaa" — "Kuviossa se on kolminkertainen, esimerkissä lähes kolminkertainen ja simulaation mallissa noin viisinkertainen" is clutter for an S2 reader — say once that the factor depends on canopy and moment, and leave the numbers to each figure and the sim.
+- lesson.md NASA parachute photo — the caption describes the picture, not the physics — "Suuri pinta-ala hidastaa laskuvarjoa: samalla nopeudella ilmanvastus on suurempi."
+- inquiry.json exp-1 — the table holds only end values, so pred-1 (nopeus kasvaa yhä hitaammin) is tested by the graph only; add to the intro "Katso myös kuvaajan muoto" or one question item on the graph, so the first prediction is closed by evidence the student writes down.
+- Worked example stage "Kaava ratkaistuna" also draws the force diagram — fine for the rule (diagram before equation), but name it "Voimakuvio ja kaava" so the stage matches its content.
+
 ## Checked
-- Three boxes: wording clear for 16-19, answers short and correct, no answer shown before opening; placement after the paragraph and figure they concern.
-- Learning path, opening question answered in "Rajanopeus riippuu massasta ja muodosta"; slot goals met, no more.
-- Predictions refutable by exp-1/exp-2; feedback repairs each misconception; model values named.
-- Staged example (7 stages), diagram before equation; tasks have fbd tags incl. select and draw.
-- Exit ticket tests the core idea; workload one lesson (retrieval, exp-3 and siirto optional).
-- Phone captures 390 px: first theory screen with box legible.
+- Path: Newton 2 and the friction analogy are retrieved (kertaus about the direction of the net force, optional); the hook questions (why speed stops growing, what happens at opening) are answered after the experiments, in Johtopäätös and the text.
+- Predictions 1–3 are refutable; exp-1 varies only the mass, exp-2 only the parachute; the model is declared (F_v = kv², not required), model values are named as such.
+- Wrong-option feedback repairs real misconceptions: "ilmanvastus heti vakio", "nopeus kääntyy ylös varjon auetessa" (the video explanation), "raskaampi putoaa nopeammin".
+- Pred-1 option figures (four graph shapes) are needed to choose and legible at 390 px; descriptions give shapes without the verdict.
+- fbd plan identify, select, draw met (kertaus, valitse, check-1, check-3 with `draw: true`); distractor diagrams each have one error and named feedback; solutions put the voimakuvio before equations.
+- Worked example (varjon avautuminen) shows a negative a and its interpretation; check-2 and siirto vary the context (laskuvarjo, lumilauta with friction).
+- Explain criteria observable; exit ticket tests the core ideas (rajanopeus, nousevan pallon a > g, how to lower the terminal speed).
+- Finnish and terms (väliaineen vastus, ilmanvastus, rajanopeus, vierimisvastus) per glossary; exercises not judged.

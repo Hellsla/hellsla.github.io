@@ -1,27 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c6e3189dc252a922
+CONTENT-HASH: 236e68f51f13ec2c
 
 ## Blocking
-
 (none)
 
 ## Polish
-
-- lesson.md:164 — the "Why must the car reach twice the velocity?" paragraph is about 190 words and holds three ideas (area under the (t,v) graph, the lead's maximum, the 36 m versus 9 m contrast) — split into two or three paragraphs with a short `###` subheading; line 148 is also close to 130 words.
-- lesson.md:172 — the Helsinki trams photo sits between the quadratic discussion and the worked example and explains nothing about meetings (two trams standing side by side) — move it to the opening or drop it, or caption it with the physics it shows.
-- inquiry.json pred-1, third option — the feedback "A meets it already at the start" does not match the option's reasoning — rewrite it to say that the slower body's starting place is not where the meeting happens, then use the 20 m and 40 m numbers.
-- inquiry.json exp-2 intro — it suggests t = 3.0 s without a reason, which hands over the moment of the greatest lead that prediction 3 asks about — suggest "at least three moments between 0 and 12 s" and let the gap column show the maximum.
-- Simulation readout at 390 px — it shows decimal commas ("0,0 s", "4,0 m/s") in the English page while the text uses decimal points — check the English interface strings. Also, the worked example, experiment 2 and the transfer task `siirto` reuse the same numbers or the same x0 = 0 case; a transfer with a lead (quadratic) would test more.
+- lesson.md Worked example — it uses the hook's exact data (16 m, 6.0 m/s, 2.0 m/s²), and exp-2 already shows the table with 8.0 s, 64 m and 16 m/s, so the example only confirms a known result. Change the example's numbers (the hook and sim keep theirs) so the algebra gives a new answer.
+- lesson.md "Why must the car reach twice the velocity?" and the paragraph on position functions — both run over about 120 words, the first mixes a (t,v) area argument with the lead; split into one idea per paragraph (lead grows while cyclist faster; area equality).
+- lesson.md Helsinki trams photo — no link to the text (two trams side by side), decorative only; use it for a question (two trams on parallel tracks: when are positions equal?) or drop it.
+- Slot goal "found by calculation and from graphs": graph reading is only in check-1, the intersection in the sim and the `ei-kohtaa` figure; no task gives a printed (t,x) graph and asks time and place of the meeting. Add one to the exercises or make exp-1's numeric read from the graph.
+- inquiry.json exp-1 and exp-2 hints — hint 3 of each gives the row or the answer (64 m, zero at 10 s); acceptable behind the attempt, but the first two hints already name the column, so the third can be a step shorter.
 
 ## Checked
-
-- The learning path follows the slot: the same coordinate system, position functions, the meeting condition, then (t,x) and (t,v) readings. The opening question is answered by the experiments and the example.
-- Predictions can be argued from FY4.1 and FY4.2 and are refuted or confirmed by the tables. The wrong options' feedback repairs the confusion between equal positions and equal velocities.
-- Experiments 1 and 2 lock the case, vary t and need at least 2 or 3 records. A numeric answer comes from the student's own table. The model-values wording is correct. Experiment 3 and the extra checks are optional, so the workload fits one lesson.
-- The error-spotting item, the transfer task with three hints and the mistake values (12, 96 and 8) are real student errors. The check-2 distractors (15, 30, 10) are real, and their feedback explains the error rather than restating the answer.
-- The conclusion criteria are observable and match the question. The model answer uses model values.
-- The ei-kohtaa figure is needed to answer, legible at 390 px, and its description does not give the answer away. The negative-root idea is repeated in the exit ticket.
-- The worked example has seven stages, one step per stage, symbols before numbers, a reasonableness check and the negative root discussed. Its (t,x) figure follows it.
-- The exit ticket tests the core ideas (same coordinate system, no intersection, which root).
-- Phone captures: the simulation, controls and readout are understandable at 390 px, and the figures are legible.
-- The exercises are not judged here (they are reviewed apart). The hash was the same at the start and the end.
+- Path from fy4-1 and fy4-2 to the meeting condition; the hook (when and where, who is faster) is answered by exp-2 and the reflect.
+- Predictions refutable in the sim: pred-1 (meeting not midway), pred-2 (equal velocities, a classic misconception), pred-3 (lead peaks when velocities are equal; option graphs d(t) differ in one feature). Wrong feedback names the misconception and cites model values after commitment.
+- exp-1/exp-2 lock the case and vary t, min 2/3; numerics need the table; `ei-kohtaa` (negative root) is a good interpretation item.
+- Virhe ("set velocities equal") and check-1 target the lesson's central misconception; siirto (motorcycle and truck, velocity 2v) is a fresh variation.
+- Worked example staged with the root choice explained; figures legible (#10-#12, colour with labels).
+- Exit ticket covers the coordinate system, no intersection and the negative root. Workload one lesson (exp-3 and check-3 optional). Exercises and 1280 px captures not opened.

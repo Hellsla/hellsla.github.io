@@ -1,0 +1,10 @@
+date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
+2026-12-07T20:24Z	fy4-5	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5		batch/7	1	172503	6	938	158496	13063	13169	19	58	30		0.0738	transcript	799eea4f0bad
+2026-12-07T20:24Z	fy4-5	FY4	science-reviewer	review	claude-opus-5-5		batch/7	1	48919	3	697	39860	8359	8573	8	49	9		0.0637	transcript	f745eea16772
+2026-12-07T20:24Z	fy4-5	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5		batch/7	1	69060	3	676	55823	12558	12644	10	40	22		0.0493	transcript	250b00ccae08
+2026-12-07T20:24Z	fy4-5	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5		batch/7	1	77608	4	732	65932	10940	11047	12	42	26		0.0479	transcript	33dd649e89ca
+2026-12-07T20:24Z	fy4-5	FY4	science-reviewer	review	claude-opus-5-5		batch/7	1	45119	3	695	36684	7737	7900	8	50	8		0.0599	transcript	4839c2ecdae8
+2026-12-07T20:24Z	fy4-5	FY4	science-reviewer	review	claude-opus-5-5		batch/7	1	35237	2	534	26043	8658	8798	6	38	6		0.0592	transcript	abeb4e14ecc3
+2026-12-07T20:24Z	fy4-5	FY4	developer	develop	claude-sonnet-5-5		drafting	1	1667373	62	15931	1391860	259520	76122	30	1975	29		1.0866	transcript	f6b8ba283528
+2026-12-07T20:24Z	fy4-5	FY4	developer	develop	claude-sonnet-5-5		drafting	1	390202	28	6950	317928	65296	38985	14	720	15		0.2964	transcript	7f07e0fa8584
+2026-12-07T20:24Z	fy4-5	FY4	orchestrator	orchestrate	claude-sonnet-5-5		session/7	1	7949118	77	9094	7748620	191327	54078	213	34414	158		2.4061	transcript	1582fd95a128

@@ -1,24 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 338baa44a2d54eaa
+CONTENT-HASH: 67982572bd2d3c93
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json check-3 (Selitä) — the model answer repeats the lesson's section "Vastaus alun kysymykseen" almost word for word, so the check is recall, not a new situation. Fix: ask about a new pair, e.g. a /bin/bash{,}20\,\text{kg}$ ball hitting a /bin/bash{,}60\,\text{kg}$ ball at rest.
-- inquiry.json siirto prompt — "nopeudella $2{,}4\,\text{m/s}$ laituriin (maahan) nähden" is clumsy. Fix: "nopeudella $2{,}4\,\text{m/s}$ maahan nähden".
-- inquiry.json hook — "Jos punainen pallo olisi raskas keilapallo, lyöntipallo kimpoaisi takaisin" gives away the mass dependence that exp-2 is meant to reveal. Fix: put it in the question as "entä jos...?" or drop it.
-- lesson.md "Täysin kimmoton törmäys" — the sticky-cart example (0,40 kg, 0,60 m/s) is the same as pred-1 and exp-1 and gives the result before the experiment is done. Fix: it is behind the prediction gate, so move it to the worked example or change its numbers.
-- fig "tyypit" (390 px) — in the explosion row, the label \text{kok}=0$ sits tight against the carts and is pale. Fix: raise it and darken it.
+- inquiry.json pred-2/exp-2 — the prompt defines the collision as elastic ("liike-energia on yhtä suuri kuin ennen"), so "E_k säilyy" in exp-2 is given, not found; the real finding is the mass-dependent velocities. Say in the exp-2 intro that the spring is the model's elastic buffer and ask the question about v₁′ and v₂′ for the three masses first.
+- lesson.md "Vastaus alun kysymykseen" — the squared-sum step (2 v₁′v₂′ = 0) goes by in one sentence; add "(v₁′+v₂′)² = v²" on its own line so a student can follow the subtraction, or mark the paragraph as a derivation to read after the table.
+- lesson.md Kimmoisa törmäys — only the equal-mass case ("vaihtavat nopeuksia") is stated, yet exp-2 shows unequal masses; add one sentence that the unequal-mass result follows from the two conservation equations and that the experiment gives its values.
+- Workload — three predictions, three experiments, impulse retrieval, Etsi virhe, siirto, three checks, plus theory with five subheadings; pred-3/exp-3 are optional, also mark `siirto` optional.
+- lesson.md Yleinen virhekäsitys third mistake (savipallo, Earth) duplicates check-1; keep it in one place.
 
 ## Checked
-- Learning path follows from fy4-9 impulse and Newton III: system, internal and external forces, the conservation condition, collision types, explosion.
-- The opening question is answered by the elastic derivation v_1'v_2'=0$ in the lesson, and check-3 asks it again.
-- Predictions can be refuted: the sim's model values, with buffer forces computed from compression, give the figures the feedback quotes (0,30 m/s; 0,80/0,20/-0,12 m/s; 0,63 and 1,26 m/s). I recomputed them.
-- Variable control: only m2 varies in exp-1 to exp-3, and the others are locked. The experiment questions' distractors are misconception-based (no sign, energy conserved, braking removes momentum).
-- Core path is one hour: exp-3, reflect, Etsi virhe and pred-3 are optional.
-- The worked example has seven stages with sensible numbers (38,3 to 32,5 kJ, 15 %). Its same-direction case differs from the check-2 and virhe tasks (opposite directions).
-- The siirto hints go from system to explosion to formula, and the mistake values (2,4; 0,706; 5,76) are real errors.
-- Figures: the hero, vuorovaikutus and tyypit are legible at 390 px with meaningful colour. The simulation at 390 px has Käyttöohje, Mallin oletukset and Laskennan selitys behind closed boxes and a short visible text.
-- Finnish and glossary terms (kimmoisa, kimmoton, räjähdys, sisäenergia) are correct. The exit ticket tests the condition and a new explosion case.
-- The exercise set was not judged (reviewed separately).
+- Prerequisites (p = mv, Δp = FΔt, E_k) retrieved by the impulse item; the opening billiard question is answered in the theory and re-asked in check-3.
+- Pred-1 and pred-2 are refutable by the table (p_kok, E_k columns); option feedback repairs "same velocity", "energy shared" and "bounce back".
+- Sim at 1280 px: track, p bars, energy bars with legend, readout Ennen/Jälkeen; colour has labels; model values named; collision force emerges from a spring model.
+- Exp-1 question compares columns with the before values given, so the student acts on data.
+- Theory derives conservation from Newton 3 and states the external-force condition (car friction, impulse negligible).
+- Worked example in seven stages, symbolic first, kinetic energy check reproduces 15 %.
+- Etsi virhe targets the sign error (negative velocity); check-2 and siirto repair it with mistake feedback.
+- Check-3 criteria are observable and match the prompt; 2D collisions left out as the slot says.
+- Exit ticket present; Finnish terms (kimmoisa, kimmoton, systeemi) consistent.

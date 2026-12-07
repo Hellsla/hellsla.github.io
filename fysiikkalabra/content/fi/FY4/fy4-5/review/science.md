@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 50c88f9738a96a71
+CONTENT-HASH: 3dda89517560160e
 
 ## Blocking
 
-
 ## Polish
-- None.
 
 ## Checked
-batch delta review: two new blocks: sliding puck has no forward force (velocity is not a force, no body pushes it), correct and consistent with the paragraph above; box at rest on a slope: normal force perpendicular to the slope, static friction up along the slope holds it, correct. Knowns/question split changes no number.
+batch delta review: review choice new option 'no friction on ice' wrong, feedback right (small friction against the motion; air resistance excluded by the prompt); Ennuste 1 new option 'N about G/2' recomputed: G = 196 N, T sin 30° = 100 N x 0,5 = 50 N, N = 146 N, G/2 = 98 N; figure ratios match; one correct option each.

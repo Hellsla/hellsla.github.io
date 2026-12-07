@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 9e28e0df9919af33
+CONTENT-HASH: 5a7d0dbfa30f7fb3
 
 ## Blocking
 
 ## Polish
-- [Minor] Pysähdy-kysymys "Hyppääjä lähtee ilman suhteen levosta, vaikka…" — hankala sanajärjestys — esim. "Hyppääjä on hypyn alussa levossa ilmaan nähden, vaikka hänen ympärillään on ilmaa."
+
 
 ## Checked
-batch delta review: Pysähdy ja mieti -ruudut (suljettu ja vastaus auki) 360 px ja 1280 px renderöitynä esikatselusta; teksti, KaTeX ja asettelu kunnossa, ei ylivuotoa.
+- batch delta review: Ennuste 1 graph options and check figures (open-ennusta, open-tarkista, fig-8, fig-37); figures legible, option cards inside the column, LaTeX labels and colours consistent, no clipping.

@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: b744226b9f29e1da
+CONTENT-HASH: 404c467eb1d0e884
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-batch delta review: cards: no drag at zero speed relative to air (plane's speed ignored, stated in the next paragraph); at terminal speed drag = weight, net force and acceleration zero; flat sheet reaches drag = weight at lower speed, smaller terminal speed (correct); split stage.
+batch delta review: Ennuste and check 1: only figure ids and layout added (JSON trailing commas moved); option texts, correct options and feedback unchanged (terminal speed 47,6 m/s, near 400 m/s at 40 s without air); figure ids defined; exactly one correct option in each.
