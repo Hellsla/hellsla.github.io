@@ -1252,3 +1252,24 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 302, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "Kyllä".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 303, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 304 | #1156 | Yöajon (koko sivusto) layout-virheiden korjaus | Ajastettu koko sivuston fysiikkalabra-ci (2026-12-07 01:04 UTC) epäonnistui layout-tarkistuksissa (svg-image 12 sivulla, svg-text 5 sivulla). Syy: regressio, 4.12. (raster-svg `padding:0` + `overflow:hidden`) ja 5.12. (`clip-path` koko svg:lle). Korjaus (`templates/site.css`, `scripts/check_layout.py`): leikkaus siirretty svg:ltä `<image>`-elementille, svg `overflow:visible`, tarkistus sallii raster-etiketin 0,4 rem ylityksen; lukujen lähteitä ei muutettu. Opettaja 2026-12-07 näki ennen/jälkeen-kuvat (`docs/audits/2026-12-07-yoajo-layout-kuvat/`; ainoa näkyvä ero fy3-15:n leikkautunut "= 100 MW" -etiketti, joka on nyt ehjä; fy1-1 hero ja fy4-5 pikselitarkasti samat) ja vastasi kysymykseen "hyväksytkö korjauksen": "Kyllä". Yhdistäminen yksin kun CI on vihreä (jaettu muutos). |
+
+Opettajan vastaus sanatarkasti: "Kyllä".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 304, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 305 | #1155 | FY9:n tunnistuskaavio, pilotti (67.1): fy9-kaasut ja fy9-liike | Opettaja 2026-12-07 näki pilottijaksojen kaavion kuvat (fy9-kaasut ja fy9-liike, ennen/jälkeen, 1280 ja 360 px; `docs/audits/2026-12-06-fy9-kaavio-67-1/`) ja viisi poikkeamaa mockupista (LaTeX-etikettien antiikva, kuvakkeiden tunnukset tummanvihreitä, 1024 px:llä kolme saraketta 6 % pienempi, tabletilla kaksi saraketta keskitettynä, englanniksi pitkä tunnusmerkki kahdelle riville) ja vastasi: "Hyväksyn kuvat". Tulkinta (koordinaattori): vastaus koskee avoinna olevaa FY9-pilotin kuvakysymystä (asettelu ja poikkeamat 1–5, suositus kyllä); muita avoimia kuvakysymyksiä ei tuolloin ollut (yöajon layout-kuvat oli jo hyväksytty, B 304). Hyväksytty: pilottijaksojen uudet kaaviokuvat (teacher-figure, fi, en, fi-easy) ja poikkeamat 1–5. Yhdistäminen kun CI on vihreä (jaettu muutos, yksin). |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn kuvat".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 305, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 306 | #1159 | YO 63.3: FY7:n yo-tyyliset tehtävät (fy9-magnetismi-valo s10–s16) ja katselmointibudjetin ylitys | Opettaja 2026-12-07 sai listan seitsemästä uudesta tehtävästä (s10 Tanko liukuu kiskoilla 15 p; s11 Magneetin putoaminen käämin läpi 20 p aineisto; s12 Nopeudenvalitsin ja neonionit 15 p; s13 Virtavaaka 15 p aineisto; s14 Oskilloskooppi ja vaihtojännite 15 p; s15 Puhelimen laturin muuntaja 15 p; s16 Magneetti putoaa kuparisessa putkessa 15 p; fi, en, fi-easy; ei kuvia) ja kaksi kysymystä (1: tehtävien sisältö; 2: katselmointien tokenbudjetin ylitys, arviolta 700–800 k vs. 450 k/luku) ja vastasi: "Hyväksyn". Tulkinta (koordinaattori): vastaus kattaa molemmat kysymykset. Hyväksytty: tehtävien sisältö (teacher-text, `docs/teacher-text.tsv`, vain jos tarvitaan katselmointien siirtoon) ja budjetin ylitys (kierroksia käytetty kaksi, raja kolme ei ylity). Yhdistäminen kun CI on vihreä; yksikön vanhojen osien (s1–s9) katselmoinnit ratkaistaan scopen mukaan. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 306, docs/hyvaksynnat.md`.
