@@ -1259,3 +1259,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-06 303, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "Kyllä".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 304, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 305 | #1155 | FY9:n tunnistuskaavio, pilotti (67.1): fy9-kaasut ja fy9-liike | Opettaja 2026-12-07 näki pilottijaksojen kaavion kuvat (fy9-kaasut ja fy9-liike, ennen/jälkeen, 1280 ja 360 px; `docs/audits/2026-12-06-fy9-kaavio-67-1/`) ja viisi poikkeamaa mockupista (LaTeX-etikettien antiikva, kuvakkeiden tunnukset tummanvihreitä, 1024 px:llä kolme saraketta 6 % pienempi, tabletilla kaksi saraketta keskitettynä, englanniksi pitkä tunnusmerkki kahdelle riville) ja vastasi: "Hyväksyn kuvat". Tulkinta (koordinaattori): vastaus koskee avoinna olevaa FY9-pilotin kuvakysymystä (asettelu ja poikkeamat 1–5, suositus kyllä); muita avoimia kuvakysymyksiä ei tuolloin ollut (yöajon layout-kuvat oli jo hyväksytty, B 304). Hyväksytty: pilottijaksojen uudet kaaviokuvat (teacher-figure, fi, en, fi-easy) ja poikkeamat 1–5. Yhdistäminen kun CI on vihreä (jaettu muutos, yksin). |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn kuvat".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 305, docs/hyvaksynnat.md`.
