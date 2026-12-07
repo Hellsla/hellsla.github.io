@@ -1266,3 +1266,10 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 304, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "Hyväksyn kuvat".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 305, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 306 | #1159 | YO 63.3: FY7:n yo-tyyliset tehtävät (fy9-magnetismi-valo s10–s16) ja katselmointibudjetin ylitys | Opettaja 2026-12-07 sai listan seitsemästä uudesta tehtävästä (s10 Tanko liukuu kiskoilla 15 p; s11 Magneetin putoaminen käämin läpi 20 p aineisto; s12 Nopeudenvalitsin ja neonionit 15 p; s13 Virtavaaka 15 p aineisto; s14 Oskilloskooppi ja vaihtojännite 15 p; s15 Puhelimen laturin muuntaja 15 p; s16 Magneetti putoaa kuparisessa putkessa 15 p; fi, en, fi-easy; ei kuvia) ja kaksi kysymystä (1: tehtävien sisältö; 2: katselmointien tokenbudjetin ylitys, arviolta 700–800 k vs. 450 k/luku) ja vastasi: "Hyväksyn". Tulkinta (koordinaattori): vastaus kattaa molemmat kysymykset. Hyväksytty: tehtävien sisältö (teacher-text, `docs/teacher-text.tsv`, vain jos tarvitaan katselmointien siirtoon) ja budjetin ylitys (kierroksia käytetty kaksi, raja kolme ei ylity). Yhdistäminen kun CI on vihreä; yksikön vanhojen osien (s1–s9) katselmoinnit ratkaistaan scopen mukaan. |
+
+Opettajan vastaus sanatarkasti: "Hyväksyn".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 306, docs/hyvaksynnat.md`.

@@ -26,8 +26,9 @@ a themed course keeps its tint.
 The picture kit (t, arr, floor, box, dim, axes) is the one every unit's figures.py copied (work queue 44.7): symbols
 only, vectors by their label, force red and solid, velocity blue and acceleration orange with an open head
 (scripts/fbd.py)."""
-import math
-from figlib import Fig, INK, MUTED, WHITE, SAND_LIGHT, theme, n
+import math, re
+import figlib
+from figlib import Fig, INK, MUTED, WHITE, SAND_LIGHT, theme, n, translate, visible_len
 from fbd import FORCE
 
 ACCENT = "#1a4d2e"                    # the law's pill: the site's dark green (site.css --accent)
@@ -109,4 +110,139 @@ def kaavio(fid, aria, title, question, rows, cols=1):
     f.tex(W / 2, M + 54, question, "middle", INK, size=17, w=340)
     for g, y, h in zip(groups, ys, hs):
         for c, r in enumerate(g): _card(f, r, M + c * (CW + GAP), y, h)
+    return f.svg()
+
+
+# ---- the compact chart: rows without frames (work queue 67; teacher 2026-12-06, B 300 and B 301 in docs/hyvaksynnat.md) ----
+# The plan is docs/audits/2026-12-06-fy9-tunnistuskaavio-tiivis.md (mockup B). A unit moves from kaavio() to rivit() when its
+# pictures are redrawn as icons (67.1 the pilots fy9-kaasut and fy9-liike, 67.2 and 67.3 the rest); kaavio() above stays
+# for the units that have not moved.
+#
+#     def kartta(cols=1): return K.rivit("fy9ka-kartta", ARIA, r"\textbf{mistä tunnistan lain?}", r"\text{...}", rows(), cols)
+#     FIGURES = {"kartta": kartta, "kartta-2": lambda: kartta(2), "kartta-3": lambda: kartta(3)}
+#     LAYOUTS = {"kartta-2": "kartta", "kartta-3": "kartta"}
+#
+# A row is (sign, choice, law, pill width, icon): the icon on the left, drawn straight into 64 x 64 units (no scaling),
+# beside it the sign and under it the choice and the law's pill; a pill that does not fit beside the choice goes on a
+# line of its own. No frame anywhere: a hairline in the page's line colour between the rows, the question a heading row
+# without a box, and the chart stands on the page's own ground. Three layouts from the same rows, a column the same
+# 336 units in each, so no text is smaller in three columns: one column (344 units; a phone and print), two (702; a
+# tablet from 48 rem) and three (1060; from 64 rem, wider than the reading column); site.css "Recognition chart" shows
+# one of them (svg.fig-rows1, -rows2, -rows3).
+#
+# The icon kit: four colours, in these icons only (B 301, 5; elsewhere the arrow colours of scripts/fbd.py hold): G
+# outlines, axes and letters, O the quantity that acts or that the law is about (a force, heat, the graph's line), L the
+# matter (a liquid, a gas, a body, the area under a graph) and Q the secondary (particles, a piston, an earlier state,
+# heat given off). Colour never alone: every coloured mark has its symbol beside it, and the symbols are all G.
+G, O, L, Q = "#1a4b2e", "#d76a10", "#dfe6d5", "#7d9a86"
+HAIR = theme(stroke="var(--line,#e3dccb)")
+RM, RCW, RGAP, IC, IGAP = 4, 336, 22, 64, 10      # the margin, a column's width, the gap between columns, the icon and the gap to its text
+RTW = RCW - IC - IGAP                             # the width of a row's text
+RPAD, SIGN_H, LINE_H, PILL_H = 4, 22, 26, 24      # the space over and under a row's content, the sign's line, the choice's line, the pill
+
+
+def it(f, x, y, tex, anchor="middle", size=12, w=None):
+    """A symbol in an icon, always in the outline colour."""
+    return f.tex(x, y, tex, anchor, G, size=size, w=w or round(visible_len(tex) * size * 0.7 + 5))
+
+
+def iarr(f, x1, y1, x2, y2, col=O, w=2, head=5.5):
+    """An arrow of an icon: a round-capped shaft and an open head of two strokes at the tip (x2, y2)."""
+    a = math.atan2(y2 - y1, x2 - x1)
+    f.add(f'<path d="M{n(x1)},{n(y1)} L{n(x2)},{n(y2)}" fill="none" stroke="{col}" stroke-width="{w:g}" stroke-linecap="round"/>')
+    p = [(x2 - head * math.cos(a + d), y2 - head * math.sin(a + d)) for d in (0.5, -0.5)]
+    f.add(f'<path d="M{p[0][0]:.1f},{p[0][1]:.1f} L{n(x2)},{n(y2)} L{p[1][0]:.1f},{p[1][1]:.1f}" fill="none" stroke="{col}" stroke-width="{w:g}" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+def iline(f, d, col=G, w=1.5, dash=None):
+    """An outline path of an icon (round caps and joins)."""
+    f.add(f'<path d="{d}" fill="none" stroke="{col}" stroke-width="{w:g}" stroke-linecap="round" stroke-linejoin="round"' + (f' stroke-dasharray="{dash}"' if dash else "") + "/>")
+
+
+def idots(f, pts, r=1.8):
+    for x, y in pts: f.circle(x, y, r, Q, None)
+
+
+def idim(f, x, y1, y2):
+    """A vertical dimension line with end ticks."""
+    iline(f, f"M{n(x)},{n(y1)} V{n(y2)} M{n(x - 3)},{n(y1)} h6 M{n(x - 3)},{n(y2)} h6", G, 1.2)
+
+
+def iaxes(f, xl, yl, x0=9, y0=52, x1=61, y1=5):
+    """The two axes of a graph icon from the origin (x0, y0), each named at its tip (yl may be None: the axis is named by its tick labels)."""
+    iarr(f, x0, y0, x1, y0, G, 1.5, 4.5); iarr(f, x0, y0, x0, y1, G, 1.5, 4.5)
+    it(f, x1 - 8, y0 + 8, xl)
+    if yl: it(f, x0 + 8, y1 + 2, yl)
+
+
+def _inline(row):
+    """Does the pill fit beside the choice? An estimate of the choice's width in the language being drawn; the built page is measured by test_tunnistuskaavio.py."""
+    return choice_width(row) + 8 + row[3] <= RTW
+
+
+def choice_width(row):
+    return math.ceil(visible_len(translate(row[1])) * 17 * 0.56 + 16)
+
+
+def sign_lines(row):
+    """The sign in the language being drawn, on one line, or on two when it is longer than the row's text (a translation
+    is often longer: "acceleration from the velocity graph"): cut at the space nearest its middle."""
+    tex = translate(row[0]); m = re.fullmatch(r"\\text\{([^{}]*)\}", tex)
+    if not m or len(m.group(1)) * 18 * 0.45 + 6 <= RTW or " " not in m.group(1): return [tex]
+    s = m.group(1); k = min((i for i, c in enumerate(s) if c == " "), key=lambda i: abs(i - len(s) / 2))
+    return [rf"\text{{{s[:k]}}}", rf"\text{{{s[k + 1:]}}}"]
+
+
+def _text_height(row):
+    return SIGN_H * len(sign_lines(row)) + LINE_H + (0 if _inline(row) else PILL_H + 4)
+
+
+def row_height(row):
+    return max(IC, _text_height(row)) + 2 * RPAD
+
+
+def _row(f, row, x0, y, h):
+    sign, choice, law, pw, icon = row
+    f.add(f'<g transform="translate({n(x0)},{n(y + (h - IC) / 2)})">'); icon(f); f.add("</g>")
+    inline, lines = _inline(row), sign_lines(row)
+    tx, ty = x0 + IC + IGAP, y + (h - _text_height(row)) / 2
+    held = figlib.TEXTS, figlib.DECIMAL                  # the lines are in the page's language already
+    figlib.TEXTS, figlib.DECIMAL = {}, "{,}"
+    try:
+        for k, line in enumerate(lines): f.tex(tx, ty + SIGN_H * (k + 0.5), line, "start", INK, size=18, w=RTW)
+    finally: figlib.TEXTS, figlib.DECIMAL = held
+    ty += SIGN_H * len(lines)
+    cy = ty + LINE_H / 2
+    cw = choice_width(row)
+    f.tex(tx, cy, choice, "start", MUTED, size=17, w=cw if inline else RTW)
+    px, py = (tx + cw + 8, cy) if inline else (tx, ty + LINE_H + 2 + PILL_H / 2)
+    f.rect(px, py - PILL_H / 2, pw, PILL_H, G, None, 0, 7)
+    f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
+
+
+def row_width(cols): return 2 * RM + cols * RCW + (cols - 1) * RGAP
+
+
+def rivit(fid, aria, title, question, rows, cols=1):
+    """The compact chart as one <svg class="fig-rows{cols}">: the question as a heading row (one line from two columns
+    on, two lines in one column), a hairline under it, then the rows in `cols` columns in reading order (1 2 3 / 4 5 6)
+    with a hairline under each; the rows of a line are as tall as the tallest of them."""
+    assert cols in (1, 2, 3), "one column, two for a tablet or three for a wide screen (B 301, 3)"
+    W = row_width(cols)
+    head = 52 if cols == 1 else 30
+    groups = [rows[k:k + cols] for k in range(0, len(rows), cols)]
+    hs = [max(row_height(r) for r in g) for g in groups]
+    ys = [head + sum(hs[:k]) for k in range(len(groups))]
+    f = Fig(fid if cols == 1 else f"{fid}-{cols}", ys[-1] + hs[-1] + 2, aria, width=W, size=19, cls=f"fig-rows{cols}")
+    if cols == 1:
+        f.tex(RM, 13, title, "start", INK, w=RCW); f.tex(RM, 37, question, "start", MUTED, size=17, w=RCW)
+    else:
+        tw = math.ceil(visible_len(translate(title)) * 19 * 0.56 + 10)
+        f.tex(RM, 13, title, "start", INK, w=tw); f.tex(RM + tw + 6, 14, question, "start", MUTED, size=17, w=W - 2 * RM - tw - 6)
+    hair = lambda x, y, w: f.add(f'<path d="M{n(x)},{n(y)} h{n(w)}" fill="none" stroke="#e3dccb" stroke-width="1" {HAIR}/>')
+    hair(RM, head - 0.5, W - 2 * RM)
+    for g, y, h in zip(groups, ys, hs):
+        for c, r in enumerate(g):
+            x = RM + c * (RCW + RGAP)
+            _row(f, r, x, y, h); hair(x, y + h - 0.5, RCW)
     return f.svg()
