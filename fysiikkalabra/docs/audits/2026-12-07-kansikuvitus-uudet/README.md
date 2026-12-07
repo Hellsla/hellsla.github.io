@@ -1,8 +1,8 @@
 # Vihkojen kansikuvitus, vaihe 1 (työjono 65.1, B 293, B 295)
 
-**Tila: 21 uutta kuvaa odottaa opettajan hyväksyntää. Ne eivät ole tuotannossa.**
+**Tila: teacher approved the covers (B 307 pending on main); the 29 SVGs are now in `assets/shared/vihkokuvitus/`. Merge only after B 307 is on main.**
 
-- `FY<n>-osa<k>.svg` (21 kpl): FY1 osa 2, FY2 osa 2, FY3 osat 2–4, FY4 osat 2–4, FY5 osat 2–4, FY6 osat 2–4, FY7 osat 2–4, FY8 osat 2–5.
+- (SVG-tiedostot ovat nyt `assets/shared/vihkokuvitus/`) 21 uutta: FY1 osa 2, FY2 osa 2, FY3 osat 2–4, FY4 osat 2–4, FY5 osat 2–4, FY6 osat 2–4, FY7 osat 2–4, FY8 osat 2–5.
   Sama piirrostyyli ja paletti kuin hyväksytyissä (`#1a4b2e`, `#d76a10`, `#dfe6d5`, `#7d9a86`, `#f7f3ec`, viewBox `0 0 220 180`, ei tekstiä).
   Jokainen kuvaa oman osansa lukuja (katso `booklets/booklets.json` ja `curriculum.json`).
 - `uudet-<kurssi>-osa<k>.png`: jokainen uusi kuva isona.
