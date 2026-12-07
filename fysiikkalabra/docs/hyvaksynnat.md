@@ -1335,3 +1335,12 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 315, docs/hyvaksynnat.md`.
 | 317 | #1162 (head 2f0936d479 tai uudempi) | 61.2 FY4: kuvavaihtoehdot, seitsemän uutta kuvaa neljännellä vaihtoehdolla | Koordinaattori esitti (kysymys 13, uudelleen muotoiltuna): FY4:n seitsemän uutta kuvaa (kuvakaappaukset `docs/audits/2026-12-06-kuvavaihtoehdot-fy4-kuvat/`; fy4-6:n kolme kuvaa jo hyväksytty kysymyksessä 9); neljä tehtävää jäi tekemättä (fy4-1 `pred-3`, fy4-13 L1-08, fy4-4 `check-1`, fy4-14 `pred-3`); fy4-1 `pred-1`:n piirto (B:n pidempi suora) arvioitavana. Vaihtoehdot: A hyväksyn kaikki seitsemän, neljä tekemättä jäänyttä jää pois toistaiseksi; B hyväksyn osan; C en hyväksy. Opettajan vastaus sanatarkasti: "Q13 A". Tulkinta: A, kaikki seitsemän kuvaa hyväksytty (myös fy4-1 `pred-1`), neljää tekemättä jäänyttä ei tehdä nyt. |
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 316–317, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 19.5x–20.0x (Suomen aikaa), koordinaattorin chat (FY9:n kurssisivu)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 318 | — (työjono 68.0) | FY9:n kurssisivun (`FY9.html`) selkeyden selvitys | Koordinaattori kysyi: "FY9:n kurssisivun selvitys (kohta 68.0): aloitanko sen nyt?" Kyllä: Sonnet-työntekijä tekee pelkän selvityksen (md ja kuvat, luonnos-PR: sekavuuden syyt, 1–2 mockupia, kysymykset opettajalle; sivuun ei muutoksia); ei vielä: odotetaan #1159:ää ja kohtia 67.2–67.3. Opettajan vastaus sanatarkasti: "kyllä". Tulkinta: aloitetaan nyt, vain selvitys. |
+| 319 | #1172 (työjono 68; toteutus 66.2:n yhteydessä) | FY9:n kurssisivun selvityksen päätökset K1–K6 | Koordinaattori esitti selvityksen (`docs/audits/2026-12-07-fy9-kurssisivu-selvitys.md`) kysymykset K1–K6 vaihtoehtoineen A/B/C, suositus A kaikkiin, ja pyysi vastauksen "kaikki A tai poikkeukset": K1 pääpainike ja pikavalinnat ensin, sitten luvut (Valmentaja ja suunnitelma yhdellä rivillä); K2 Oma eteneminen ja Oma itsearvio lukujen alle; K3 kolme pikavalintaa, puhelimella kaksi riviä kohti; K4 lukujen kortit ennallaan; K5 sivun loppu ennallaan lukujen alla; K6 yksi jaettu PR yhdessä 66.2:n kanssa. Opettajan vastaus sanatarkasti: "A". Tulkinta: A kaikkiin kysymyksiin K1–K6 (mockup A, uusi järjestys). Toteutus 66.2:n yhteydessä; kuvat/mockup A tulevat opettajan hyväksyttäviksi ennen yhdistämistä. |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 318–319, docs/hyvaksynnat.md`.
