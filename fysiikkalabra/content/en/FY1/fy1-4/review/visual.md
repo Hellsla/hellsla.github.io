@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 87a966eb725edd2e
+CONTENT-HASH: 806bbdc7bdccc12e
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] Prediction 1 at 1280 px — the three option cards sit in a 2+1 grid, leaving an empty cell beside the third card; fine for options of one task, but a single column or three across would look tidier.
-- [Minor] option figures at 390 px — axis labels ($s$ (m), $t$ (s), ticks) render at about 10 px because the figures are 274 px wide; legible but small. Larger option figures would help if the shared component allows.
+- [Minor] Ennuste 1, 1280 px: four figure options in a two-column grid; options 3 and 4 have unequal text heights so the figures start at different heights across the row (shared component).
+- [Minor] Option figures are 274 px wide at 390 px, so tick numbers are about 8-9 px; axes remain readable (carried).
 
 ## Checked
-- Delta: the three new option figures (opt-poly, opt-fit, opt-first) in the Prediction 1 choice, with `"layout": "figures"`.
-- Opened fy1-4-stage-ennusta-390-1.png (options with figures stacked, text and graphs clear, nothing clipped, no overflow).
-- Opened fy1-4-open-ennusta-1280-1.png (the options in the grid, "More predictions" box below intact).
-- Opened fy1-4-fig-4-390.png (axes with units, ticks, points as markers distinct from the fitted line, honest scale).
-- The figure descriptions are in the approved-figure data; the option texts and feedback carry units as LaTeX.
+- Delta: the new option and its reordering in Ennuste 1 (opt-second).
+- Opened shots/fy1-4-stage-ennusta-390-1/-2 or (fy1-4-open-ennusta-1280-1 at 1280 px): the new figure sits under its option text inside the clickable row, nothing clipped, no horizontal overflow, Vastaa and Perustelu intact, Ennuste 2 unchanged.
+- The figure drawing is teacher-approved and not judged; it matches its option text; axes with quantity and unit, points distinct from the line/curve.
+- Option text and feedback: units and numbers in LaTeX, decimal comma/point correct for the language.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4
