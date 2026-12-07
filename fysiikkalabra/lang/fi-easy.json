@@ -3332,8 +3332,7 @@
     "download_a5": "Lataa A5-sivut (PDF)",
     "none": "Vihkoja ei ole vielä.",
     "print_h": "Näin tulostat",
-    "print_1": "Tulosta nidontatiedosto. Paperi on A4. Tulosta molemmille puolille ja käännä arkki lyhyen reunan ympäri. Valitse tulostimesta vain taitto ja nidonta, ei vihkotulostusta.",
-    "print_2": "Jos et nido, tulosta A5-sivut vihkotulostuksena tai kaksi sivua arkille. Taita ja nido käsin. Tulosta väreillä, koska kuvissa on värejä."
+    "print_2": "Tulosta A5-sivut vihkotulostuksena tai kaksi sivua arkille. Taita ja nido käsin. Tulosta väreillä, koska kuvissa on värejä."
   },
   "korjaukset": {
     "title": "Korjausluettelo",

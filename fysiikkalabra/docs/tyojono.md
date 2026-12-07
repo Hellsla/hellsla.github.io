@@ -419,7 +419,7 @@ Jaettu muutos (`scripts/print_book.py`, `assets/shared/`): yksin, yhdistetään 
 
 65.3 Vihkojen tekstikoot yhdeksi järjestelmäksi (opettaja 2026-12-07, B 308): vihkon sivulla vähintään neljä fonttikokoa; laatikon luettelo ("Tällä tunnilla opit") pienempi kuin Pohjatiedot-luettelo ja leipäteksti, serif-kysymys vielä isompi. Yhtenäistä otsikko / leipäteksti / laatikko / kysymys; Pohjatiedot-lista ei katkea kesken. Jaettu (`scripts/print_book.py`), Sonnet-tekijä, kuvat opettajalle ennen yhdistämistä; tehdään samaan aikaan 65.2:n kanssa (58 PDF:n rakennus vain kerran). Varattu: claude/65-2-vihkojen-rakennus.
 
-65.4 "Lataa nidontaarkit (PDF)" -painikkeen poisto (opettaja 2026-12-07, B 313: vain painike): `lang/fi.json` `download_a4` (ja fi-easy, en), vihkot-sivun linkki; nidonta-PDF:t ja niiden rakennus jäävät. Jaettu muutos (lang/, templates/ tarvittaessa), yksin, Sonnet-tekijä. Varattu: claude/poista-nidonta-painike-1796661186
+65.4 Nidontatiedostojen ja "Lataa nidontaarkit (PDF)" -painikkeen poisto (opettaja 2026-12-07, B 315 korvaa B 313:n "PDF:t jäävät"): painike, vihkot-sivun `print_1`-teksti, nidonta-PDF:t (`-nidonta.pdf`) ja niiden rakennus (`booklet_parts.impose_saddle`, `booklets.build_site`, `print_book.py`:n nidontatuloste, testi `test_booklet_parts.py`). A5-vihkojen PDF:t (`booklets/`) ja print_book.py:n muu rakennus jäävät. Jaettu muutos, yksin, Sonnet-tekijä. Varattu: claude/poista-nidonta-painike-1796661186
 
 ## 66. Bento 3 -uudistus (opettaja 2026-12-06, B 287; suunnitelma `docs/audits/2026-12-06-restyle-vaihe0.md`)
 Jaetut muutokset, yksi PR kerrallaan ja yksin, järjestys 1a → 1b → 2 → 3a → 3b → 4d (3c kohdan 53 jälkeen); jokaisen kuvat opettajan hyväksyttäväksi ennen yhdistämistä.

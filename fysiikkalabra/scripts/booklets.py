@@ -3,9 +3,8 @@ in every language, linked from the header of every page.
 
 A course is published in parts that a saddle-stitch finisher can fold and staple (scripts/booklet_parts.py). For each part
 booklets/<COURSE>-<lang>-osa<k>.pdf holds its A5 pages in reading order (scripts/print_book.py writes them with --publish);
-booklets/booklets.json records each part's chapters, pages, sheets, size and date. build.py copies the A5 files to site/vihkot/,
-imposes each one on A4 landscape for stapling there as <COURSE>-<lang>-osa<k>-nidonta.pdf (teacher 2026-12-04, B 227: the stapling
-files are made in the build and are not stored in git) and renders the page: the books of the page's language, for fi-easy the
+booklets/booklets.json records each part's chapters, pages, sheets, size and date. build.py copies the A5 files to site/vihkot/
+(no stapling files: teacher 2026-12-07, B 315) and renders the page: the books of the page's language, for fi-easy the
 Finnish ones where it has none of its own.
   python scripts/booklets.py        check that booklets.json and the PDFs agree
 """
@@ -35,8 +34,8 @@ def _save(idx):
                                                                           kv[1]["lang"], kv[1].get("part", 0)))), ensure_ascii=False, indent=1) + "\n")
 
 
-def name(course, lang, part, nidonta=False):
-    return f"{course}-{lang}-osa{part}" + ("-nidonta" if nidonta else "") + ".pdf"
+def name(course, lang, part):
+    return f"{course}-{lang}-osa{part}.pdf"
 
 
 def forget(course, lang):
@@ -67,18 +66,13 @@ def record(course, lang, part, parts, first, last, a5, pages, max_sheets, date):
 
 
 def build_site(dest, keys=None):
-    """Copies the A5 files to `dest` (site/vihkot/) and makes the stapling file of each part there (B 227: not stored in git);
-    `keys`: only these parts (the test)."""
-    from pypdf import PdfReader
-    import booklet_parts
+    """Copies the A5 files to `dest` (site/vihkot/); `keys`: only these parts (the test)."""
     dest.mkdir(parents=True, exist_ok=True)
     for key, e in load().items():
         if keys is not None and key not in keys:
             continue
         a5 = DIR / name(e["course"], e["lang"], e["part"])
         shutil.copy2(a5, dest / a5.name)
-        with open(dest / name(e["course"], e["lang"], e["part"], True), "wb") as fh:
-            booklet_parts.impose_saddle(PdfReader(a5)).write(fh)
 
 
 def books(lang):
@@ -118,7 +112,7 @@ def body(T, lang, titles, icon):
     lst = f'<ul class="booklets">{rows}</ul>' if rows else f'<p class="booklets-none">{esc(T("booklets.none"))}</p>'
     return (f'<h1>{esc(T("site.booklets"))}</h1><p class="lead">{esc(T("booklets.lead"))}</p>' + lst
             + f'<h2 class="booklets-h">{esc(T("booklets.print_h"))}</h2>'
-            + "".join(f'<p>{esc(p)}</p>' for p in (T("booklets.print_1"), T("booklets.print_2"))) + korjaukset.link(T))
+            + "".join(f'<p>{esc(p)}</p>' for p in (T("booklets.print_2"),)) + korjaukset.link(T))
 
 
 def check():

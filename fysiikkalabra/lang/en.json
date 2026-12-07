@@ -3332,8 +3332,7 @@
     "download_a5": "Download A5 pages (PDF)",
     "none": "No booklets yet.",
     "print_h": "How to print",
-    "print_1": "Print the stapling file on A4 paper, double-sided, flipped on the short edge. In the driver choose only fold and staple, not booklet.",
-    "print_2": "Without stapling: print the A5 pages as a booklet, or two pages to a sheet, then fold and staple by hand. The figures are in colour: velocity, acceleration and force are told apart by colour."
+    "print_2": "Print the A5 pages as a booklet, or two pages to a sheet, then fold and staple by hand. The figures are in colour: velocity, acceleration and force are told apart by colour."
   },
   "korjaukset": {
     "title": "List of corrections",
