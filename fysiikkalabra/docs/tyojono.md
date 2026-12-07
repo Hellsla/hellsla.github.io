@@ -406,8 +406,7 @@ Ei aloitettu. Lähtötieto (67.0:n raportin kohta 1): sivulla on ennen lukujen l
 
 ## 61. Kuvavaihtoehdot monivalintoihin (opettaja 2026-12-06 koordinaattorin chatissa: "Haluan näitä kuvia kaikkialle mihin sopii"; suunnitelma `docs/audits/2026-12-06-kuvavaihtoehdot-suunnitelma.md`)
 61.0 **Varattu: claude/kuvavaihtoehdot-suunnitelma** Suunnitelma (vain md, luonnos-PR): missä `layout: "figures"` on nyt, mihin se sopii, kuvien tuotanto, katselmointiportti, PR-jako ja kysymykset opettajalle. Toteutuskohdat 61.1– kirjataan opettajan vastausten jälkeen.
-61.1b **Varattu: claude/61-1b-fy1-nelja-vaihtoehtoa** FY1:n täydennys: kuvavaihtoehtoisiin monivalintoihin aina 4 vaihtoehtoa (opettaja 2026-12-07 "joo"); fy1-4 ja fy1-5 `ennuste-1` saavat neljännen vaihtoehdon (`opt-second`, `opt-curve`), kolme kieltä. Kuvat odottavat opettajan hyväksyntää.
-Tehty: 61.1 FY1-pilotti (#1148; 6 tehtävää, 22 kuvaa; kuvat opettaja 2026-12-06, B 299 ja nimiömuutos B 303; lista `docs/audits/2026-12-06-kuvavaihtoehdot-fy1.md`). Seuraavat 61.2– kirjataan koordinaattorin kautta pilotin arvion jälkeen.
+Tehty: 61.1 FY1-pilotti (#1148; 6 tehtävää, 22 kuvaa; kuvat opettaja 2026-12-06, B 299 ja nimiömuutos B 303; lista `docs/audits/2026-12-06-kuvavaihtoehdot-fy1.md`). 61.1b FY1:n täydennys (neljäs vaihtoehto fy1-4 ja fy1-5 `ennuste-1`:een, kuvat B 316 "Q12 A"; #1167). Seuraavat 61.2– kirjataan koordinaattorin kautta pilotin arvion jälkeen.
 
 ## 63. YO-vastaavuus: sivusto vastaamaan yo-kokeiden K2019–S2026 painotuksia (opettaja 2026-12-06 koordinaattorin chatissa; suunnitelma `docs/audits/2026-12-06-yo-vastaavuus-suunnitelma.md`)
 Numero 63, koska 62 on varattu avoimessa PR:ssä #1139 (Tarjousapuri). Kaikki tehtävät omia; YTL:n tehtäviä tai hyvän vastauksen piirteitä ei kopioida eikä kirjata.
