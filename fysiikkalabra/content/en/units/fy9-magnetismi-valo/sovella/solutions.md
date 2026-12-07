@@ -1142,7 +1142,7 @@ $$
 - In part a the peak-to-peak value is taken as the peak value, so the effective value is a factor of $\sqrt{2}$ too large ($24.0\,\text{V}$).
 - In part b the average power is calculated with the peak value, or the largest power with the effective value; the average power belongs to the square of the effective value.
 - In part c the mean is said to be zero, but it is concluded from this that the resistor is not heated; the power depends on the square of the voltage.
-- In part d the calculator is in degrees when the angle is given in radians, or the other way round; this gives $u = 325\,\text{V} \cdot \sin(0.63) = 3.6\,\text{V}$ or another wrong value.
+- In part d the calculator is in degrees when the angle is given in radians, or the other way round; this gives $u = 325\,\text{V} \sin(0.63) = 3.6\,\text{V}$ or another wrong value.
 
 ### Hyväksytään myös
 - In part d the angle in degrees: $360^\circ \cdot 50\,\text{Hz} \cdot 0.0020\,\text{s} = 36^\circ$.
@@ -1263,7 +1263,8 @@ v &= \dfrac{1.00\,\text{m}}{6.8\,\text{s}} \\
 \end{aligned}
 $$ and $$
 \begin{aligned}
-P &= 0.012\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 0.147\,\text{m/s} \\
+P &= 0.012\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\
+&\;\cdot 0.147\,\text{m/s} \\
 &= 0.0173\,\text{W} \\
 &= 17\,\text{mW}
 \end{aligned}

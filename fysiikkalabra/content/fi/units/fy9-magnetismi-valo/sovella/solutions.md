@@ -1142,7 +1142,7 @@ $$
 - a-kohdassa huipusta huippuun -arvoa pidetään huippuarvona, jolloin tehollinen arvo on $\sqrt{2}$ kertaa liian suuri ($24{,}0\,\text{V}$).
 - b-kohdassa keskitehoa lasketaan huippuarvolla tai suurimmalle teholle tehollisella arvolla; keskiteho kuuluu tehollisen arvon neliöön.
 - c-kohdassa keskiarvon sanotaan olevan nolla, mutta tästä päätellään, ettei vastus lämpene; teho riippuu jännitteen neliöstä.
-- d-kohdassa laskin on asteissa, kun kulma on annettu radiaaneina, tai päinvastoin; saadaan $u = 325\,\text{V} \cdot \sin(0{,}63) = 3{,}6\,\text{V}$ tai muu väärä arvo.
+- d-kohdassa laskin on asteissa, kun kulma on annettu radiaaneina, tai päinvastoin; saadaan $u = 325\,\text{V} \sin(0{,}63) = 3{,}6\,\text{V}$ tai muu väärä arvo.
 
 ### Hyväksytään myös
 - d-kohdassa kulma asteina: $360^\circ \cdot 50\,\text{Hz} \cdot 0{,}0020\,\text{s} = 36^\circ$.
@@ -1263,7 +1263,8 @@ v &= \dfrac{1{,}00\,\text{m}}{6{,}8\,\text{s}} \\
 \end{aligned}
 $$ ja $$
 \begin{aligned}
-P &= 0{,}012\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \cdot 0{,}147\,\text{m/s} \\
+P &= 0{,}012\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\
+&\;\cdot 0{,}147\,\text{m/s} \\
 &= 0{,}0173\,\text{W} \\
 &= 17\,\text{mW}
 \end{aligned}
