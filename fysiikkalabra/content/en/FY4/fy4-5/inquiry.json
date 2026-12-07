@@ -43,6 +43,11 @@
           "text": "Only its weight and a forward force, because the ice does not act on a sliding sledge.",
           "figure": "fy4-5/opt-glide-drive",
           "feedback": "The sledge does not sink through the ice, so the ice supports it: on level ice the normal force equals the weight. There is no forward force, because no body pulls or pushes the sledge while it slides."
+        },
+        {
+          "text": "Its weight and the normal force of the ice, but no friction, because ice is slippery.",
+          "figure": "fy4-5/opt-glide-nofric",
+          "feedback": "Ice is slippery, but the friction is still not zero: the sledge slows down as it slides, and the slowing down must come from some force. The surface of the ice resists the motion with a small friction force that points against the motion."
         }
       ]
     },
@@ -75,6 +80,11 @@
           "text": "$N$ is larger than $G$, because the pull presses the sled against the ice.",
           "figure": "fy4-5/opt-normal-more",
           "feedback": "A rope pulling obliquely upward lifts the sled and does not press it against the ice. In the model values the normal force decreases as the angle grows: $196\\,\\text{N}$ in a horizontal pull and $146\\,\\text{N}$ at an angle of $30^\\circ$. The pressing happens in an oblique *push*, where the force points downward."
+        },
+        {
+          "text": "$N$ is about half of $G$, because the rope carries half of the weight.",
+          "figure": "fy4-5/opt-normal-half",
+          "feedback": "The rope force carries only part of the weight, and its share is the vertical component, not half of the weight. In the model values at an angle of $30^\\circ$ the vertical component is $50\\,\\text{N}$, so the normal force is $146\\,\\text{N}$ and not $98\\,\\text{N}$."
         }
       ]
     },

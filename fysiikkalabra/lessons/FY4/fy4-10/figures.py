@@ -298,6 +298,11 @@ def opt_back():
                           "levossa. Vaunujen välissä on jousipuskuri.", -0.60, 0)
 
 
+def opt_apart():
+    return _opt_collision("fy410-opt-apart", "Vaihtoehto: törmäyksen jälkeen vaunu 1 liikkuu vasemmalle ja vaunu 2 oikealle, ja nopeusnuolet ovat yhtä pitkät. "
+                          "Vaunujen välissä on jousipuskuri.", -0.30, 0.30)
+
+
 def _opt_release(fid, label, v1, v2):
     f = Fig(fid, 200, label)
     return _after(f, 240, 360, 110, 70, v1, v2, 100)
@@ -318,10 +323,16 @@ def opt_fast1():
                         "nopeusnuoli on kaksi kertaa niin pitkä kuin vaunun 2.", -1.20, 0.60)
 
 
+def opt_only2():
+    return _opt_release("fy410-opt-only2", "Vaihtoehto: jousi on laukennut. Leveämpi vaunu 1 on levossa ja kapeampi vaunu 2 liikkuu oikealle; "
+                        "vain vaunun 2 vieressä on nopeusnuoli.", 0, 1.20)
+
+
 FIGURES = {"hero": hero, "vuorovaikutus": vuorovaikutus, "tarra": tarra, "tyypit": tyypit,
            "ex-vt-kaarryt": ex_vt_kaarryt, "ex-xt-tarra": ex_xt_tarra,
            "opt-stop": opt_stop, "opt-together": opt_together, "opt-back": opt_back,
-           "opt-fast2": opt_fast2, "opt-equal": opt_equal, "opt-fast1": opt_fast1}
+           "opt-fast2": opt_fast2, "opt-equal": opt_equal, "opt-fast1": opt_fast1,
+           "opt-apart": opt_apart, "opt-only2": opt_only2}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "ex-vt-kaarryt": "safe: (t, v) graph of two gliders through a collision, velocities readable at grid crossings, nothing shaded",
@@ -335,4 +346,6 @@ REUSE = {
     "opt-fast2": "safe: one option of Ennuste 3 (the lighter glider's arrow twice as long), no verdict",
     "opt-equal": "safe: one option of Ennuste 3 (equal velocity arrows), no verdict",
     "opt-fast1": "safe: one option of Ennuste 3 (the heavier glider's arrow twice as long), no verdict",
+    "opt-apart": "safe: one option of Ennuste 2 (glider 1 moving left, glider 2 moving right, equal arrows), no verdict",
+    "opt-only2": "safe: one option of Ennuste 3 (glider 1 at rest, glider 2 moving right), no verdict",
 }

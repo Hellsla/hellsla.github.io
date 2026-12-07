@@ -42,6 +42,11 @@
           "text": "Along the plank, up the slope, against the sliding.",
           "figure": "fy4-6/opt-n-along",
           "feedback": "A force parallel to the surface is friction, not the normal force. The normal force is perpendicular to the surface and pushes the box away from it."
+        },
+        {
+          "text": "Perpendicular to the plank, toward the surface, into the plank.",
+          "figure": "fy4-6/opt-n-into",
+          "feedback": "The normal force is perpendicular to the surface, but it does not point toward the surface. The plank does not pull the box into itself but pushes it away from the surface. A force pointing into the plank would be the force of the box on the plank."
         }
       ]
     },

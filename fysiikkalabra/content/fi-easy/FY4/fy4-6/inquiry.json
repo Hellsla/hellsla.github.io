@@ -42,6 +42,11 @@
           "text": "Lankun suuntaisesti ylös rinnettä, liukumista vastaan.",
           "figure": "fy4-6/opt-n-along",
           "feedback": "Pinnan suuntainen voima on kitka, ei tukivoima. Tukivoima on kohtisuorassa pintaa vastaan. Se työntää laatikkoa poispäin pinnasta."
+        },
+        {
+          "text": "Kohtisuoraan lankun pintaa kohti, pinnan sisään.",
+          "figure": "fy4-6/opt-n-into",
+          "feedback": "Tukivoima on kohtisuorassa pintaa vastaan, mutta se ei osoita pintaa kohti. Alusta ei vedä laatikkoa itseensä. Alusta työntää laatikkoa pois pinnasta. Pinnan sisään osoittava voima olisi laatikon voima lankkuun."
         }
       ]
     },

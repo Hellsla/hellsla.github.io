@@ -96,6 +96,11 @@
           "text": "Cart 1 bounces back at $0.60\\,\\text{m/s}$, and cart 2 stays in place.",
           "figure": "fy4-10/opt-back",
           "feedback": "Then the momentum would change direction: before $+0.240\\,\\text{kg}\\cdot\\text{m/s}$, after $-0.240\\,\\text{kg}\\cdot\\text{m/s}$, even though the external forces cancel each other. In addition, cart 2 gets its motion from the push of the spring. In the model's values cart 1 stops and cart 2 moves on at $0.60\\,\\text{m/s}$."
+        },
+        {
+          "text": "The carts are pushed apart by the spring: cart 1 moves to the left and cart 2 to the right, each at $0.30\\,\\text{m/s}$.",
+          "figure": "fy4-10/opt-apart",
+          "feedback": "Then the total momentum after the collision would be zero, although before the collision it was $0.240\\,\\text{kg}\\cdot\\text{m/s}$ and the external forces cancel each other. The spring buffer shares momentum between the carts but does not change its sum. In the model's values cart 1 stops and cart 2 moves on at $0.60\\,\\text{m/s}$."
         }
       ]
     },
@@ -128,6 +133,11 @@
           "text": "The heavier cart 1 moves faster, because it has more momentum.",
           "figure": "fy4-10/opt-fast1",
           "feedback": "The total momentum of a system at rest is zero, so the momenta of the carts are equally large and opposite afterwards too. The heavier cart gets a smaller velocity from the same momentum: in the model's values $0.63\\,\\text{m/s}$, while the lighter one gets $1.26\\,\\text{m/s}$."
+        },
+        {
+          "text": "Only the lighter cart 2 starts moving, and the heavier cart 1 stays in place.",
+          "figure": "fy4-10/opt-only2",
+          "feedback": "The spring pushes cart 1 too, with a push equal in size and opposite in direction to the push on cart 2. So cart 1 gains momentum and moves to the left. If only cart 2 moved, the total momentum would not stay zero. In the model's values the velocities are $0.63\\,\\text{m/s}$ and $1.26\\,\\text{m/s}$."
         }
       ]
     },

@@ -461,11 +461,13 @@ def _glide(fid, label, kind):
     cx, cy, w, h = 150, 110, 120, 44
     G = 196.0
     ground(f, 20, 280, cy + h / 2)
-    wrong = {"glide": None, "rope": "a rope force acts although the sled glides alone", "drive": "a forward force and no normal force or friction"}[kind]
+    wrong = {"glide": None, "rope": "a rope force acts although the sled glides alone", "drive": "a forward force and no normal force or friction",
+             "nofric": "friction missing although the sled slows down"}[kind]
     d = FBD(f, OP_S, body=(cx, cy, w, h), a_dir=(-1, 0) if kind == "glide" else None, wrong=wrong)
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(18, -4))
     if kind != "drive":
         d.force("N", (0, G), (cx + 30, cy + h / 2), "normal", surface=0, lab=(20, -12))
+    if kind not in ("drive", "nofric"):
         d.force("F_mu", (-40, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, lab=(-6, -16))
     if kind == "rope":
         d.force("T", (60, 0), (cx + w / 2, cy), "tension", rope=(1, 0), lab=(0, -16))
@@ -488,6 +490,11 @@ def opt_glide_rope():
 def opt_glide_drive():
     return _glide("fy45-opt-glide-drive", "Paino G keskipisteestä alas ja etukyljestä eteenpäin voima F. Tukivoimaa ja kitkavoimaa ei ole piirretty.",
                   "drive")
+
+
+def opt_glide_nofric():
+    return _glide("fy45-opt-glide-nofric", "Paino G keskipisteestä alas ja tukivoima N alapinnasta ylös, yhtä pitkä kuin paino. Muita voimia ei ole piirretty.",
+                  "nofric")
 
 
 def _angled(fid, label, N_over_G):
@@ -519,12 +526,17 @@ def opt_normal_more():
                    "nuoli N on pidempi kuin G.", 246 / 196)
 
 
+def opt_normal_half():
+    return _angled("fy45-opt-normal-half", "Paino G alas, narun voima T etuyläkulmasta vinosti ylös eteenpäin ja tukivoima N alapinnasta ylös; "
+                   "nuoli N on noin puolet nuolen G pituudesta.", 98 / 196)
+
+
 FIGURES = {"hero": hero, "tilanne": tilanne, "suunnat": suunnat, "komponentit": komponentit, "esimerkki": esimerkki,
            "virhe": virhe_liukuva, "hissi-a": hissi_a, "hissi-b": hissi_b, "hissi-c": hissi_c, "hissi-d": hissi_d,
            "malli-tyonto": malli_tyonto, "malli-pulkka": malli_pulkka, "malli-hissi": malli_hissi_jarru, "ruutu": ruutu, "ruutu-vinot": ruutu_vinot,
            "pick-tasainen": pick_tasainen, "pick-pitka": pick_pitka, "pick-lisa": pick_lisa, "pick-nopeus": pick_nopeus,
-           "opt-glide-plain": opt_glide_plain, "opt-glide-rope": opt_glide_rope, "opt-glide-drive": opt_glide_drive,
-           "opt-normal-equal": opt_normal_equal, "opt-normal-less": opt_normal_less, "opt-normal-more": opt_normal_more}
+           "opt-glide-plain": opt_glide_plain, "opt-glide-rope": opt_glide_rope, "opt-glide-drive": opt_glide_drive, "opt-glide-nofric": opt_glide_nofric,
+           "opt-normal-equal": opt_normal_equal, "opt-normal-less": opt_normal_less, "opt-normal-more": opt_normal_more, "opt-normal-half": opt_normal_half}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "tilanne": "reveals: the forces on a box pulled at an angle with friction (a theory figure)",
@@ -548,6 +560,8 @@ REUSE = {
     "opt-glide-plain": "safe: one option of the review question (a sled gliding alone), no verdict",
     "opt-glide-rope": "safe: one option of the review question (a sled gliding alone), no verdict",
     "opt-glide-drive": "safe: one option of the review question (a sled gliding alone), no verdict",
+    "opt-glide-nofric": "safe: one option of the review question (a sled gliding alone), no verdict",
+    "opt-normal-half": "safe: one option of prediction 1 (the normal force of a sled pulled at an angle), no verdict",
     "opt-normal-equal": "safe: one option of prediction 1 (the normal force of a sled pulled at an angle), no verdict",
     "opt-normal-less": "safe: one option of prediction 1 (the normal force of a sled pulled at an angle), no verdict",
     "opt-normal-more": "safe: one option of prediction 1 (the normal force of a sled pulled at an angle), no verdict",

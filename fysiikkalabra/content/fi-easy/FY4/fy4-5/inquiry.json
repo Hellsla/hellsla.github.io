@@ -43,6 +43,11 @@
           "text": "Vain paino ja eteenpäin vievä voima, koska jää ei vaikuta liukuvaan pulkkaan.",
           "figure": "fy4-5/opt-glide-drive",
           "feedback": "Pulkka ei vajoa jään läpi. Siksi jää tukee sitä. Vaakasuoralla jäällä tukivoima on yhtä suuri kuin paino. Eteenpäin vievää voimaa ei ole, koska mikään kappale ei vedä eikä työnnä pulkkaa liukumisen aikana."
+        },
+        {
+          "text": "Paino ja jään tukivoima, mutta ei kitkaa, koska jää on liukas.",
+          "figure": "fy4-5/opt-glide-nofric",
+          "feedback": "Jää on liukas, mutta kitka ei ole nolla. Pulkka hidastuu liukuessaan. Hidastumisen täytyy johtua jostakin voimasta. Jään pinta vastustaa liikettä pienellä kitkavoimalla. Se osoittaa liikettä vastaan."
         }
       ]
     },
@@ -75,6 +80,11 @@
           "text": "$N$ on suurempi kuin $G$, koska veto painaa pulkkaa jäätä vasten.",
           "figure": "fy4-5/opt-normal-more",
           "feedback": "Naru vetää vinosti ylöspäin. Se nostaa pulkkaa eikä paina sitä jäätä vasten. Mallin arvoissa tukivoima pienenee, kun kulma kasvaa: $196\\,\\text{N}$ vaakasuoralla vedolla ja $146\\,\\text{N}$ kulmalla $30^\\circ$. Painaminen tapahtuu vinossa *työnnössä*, jossa voima osoittaa alaspäin."
+        },
+        {
+          "text": "$N$ on noin puolet $G$:stä, koska naru kantaa puolet painosta.",
+          "figure": "fy4-5/opt-normal-half",
+          "feedback": "Narun voima kantaa vain osan painosta. Osa on narun voiman pystykomponentti. Se ei ole puolet painosta. Mallin arvoissa kulmalla $30^\\circ$ pystykomponentti on $50\\,\\text{N}$. Siksi tukivoima on $146\\,\\text{N}$. Se ei ole $98\\,\\text{N}$."
         }
       ]
     },

@@ -368,10 +368,15 @@ def opt_n_along():
                   "suuntaisesti rinnettä ylös.", (_T[0], -_T[1]))
 
 
+def opt_n_into():
+    return _opt_n("fy46-opt-n-into", "Vaihtoehto: laatikko on paikallaan lankulla, ja laatikon alapinnan keskikohdasta lankun pinnalta lähtee yksi nuoli N kohtisuoraan "
+                  "lankun pintaa kohti, pinnan sisään.", (_T[1], _T[0]))
+
+
 FIGURES = {"hero": hero, "kitka": kitka, "kuorma": kuorma, "kalteva-ydin": lambda: kalteva(40.0, "kalteva-ydin"), "kalteva": kalteva, "esimerkki": esimerkki,
            "virhe": virhe, "valitse-a": valitse_a, "valitse-b": valitse_b, "valitse-c": valitse_c, "valitse-d": valitse_d,
            "malli-veto": malli_veto, "mittaus": mittaus,
-           "opt-n-perp": opt_n_perp, "opt-n-up": opt_n_up, "opt-n-along": opt_n_along}
+           "opt-n-perp": opt_n_perp, "opt-n-up": opt_n_up, "opt-n-along": opt_n_along, "opt-n-into": opt_n_into}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative",
@@ -389,5 +394,6 @@ REUSE = {
     "opt-n-perp": "safe: one option of the incline task (an arrow N from the contact point on the plank), no verdict",
     "opt-n-up": "safe: one option of the incline task (an arrow N from the contact point on the plank), no verdict",
     "opt-n-along": "safe: one option of the incline task (an arrow N from the contact point on the plank), no verdict",
+    "opt-n-into": "safe: one option of the incline task (an arrow N from the contact point on the plank), no verdict",
     "mittaus": "safe: measured friction against normal force, points only, no fitted line",
 }

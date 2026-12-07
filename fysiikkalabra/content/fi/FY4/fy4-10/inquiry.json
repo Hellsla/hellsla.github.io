@@ -96,6 +96,11 @@
      "text": "Vaunu 1 kimpoaa takaisin nopeudella $0{,}60\\,\\text{m/s}$, ja vaunu 2 jää paikalleen.",
      "figure": "fy4-10/opt-back",
      "feedback": "Silloin liikemäärä vaihtaisi suuntaa: ennen $+0{,}240\\,\\text{kg}\\cdot\\text{m/s}$, jälkeen $-0{,}240\\,\\text{kg}\\cdot\\text{m/s}$, vaikka ulkoiset voimat kumoavat toisensa. Lisäksi vaunu 2 saa jousen työnnöstä liikettä. Mallin arvoissa vaunu 1 pysähtyy ja vaunu 2 jatkaa nopeudella $0{,}60\\,\\text{m/s}$."
+    },
+    {
+     "text": "Vaunut työntyvät jousesta erilleen: vaunu 1 liikkuu vasemmalle ja vaunu 2 oikealle, kumpikin nopeudella $0{,}30\\,\\text{m/s}$.",
+     "figure": "fy4-10/opt-apart",
+     "feedback": "Silloin kokonaisliikemäärä olisi törmäyksen jälkeen nolla, vaikka se oli ennen törmäystä $0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja ulkoiset voimat kumoavat toisensa. Jousipuskuri jakaa liikemäärää vaunujen kesken, mutta ei muuta sen summaa. Mallin arvoissa vaunu 1 pysähtyy ja vaunu 2 jatkaa nopeudella $0{,}60\\,\\text{m/s}$."
     }
    ]
   },
@@ -128,6 +133,11 @@
      "text": "Raskaampi vaunu 1 liikkuu nopeammin, koska sillä on enemmän liikemäärää.",
      "figure": "fy4-10/opt-fast1",
      "feedback": "Levossa olevan systeemin kokonaisliikemäärä on nolla, joten vaunujen liikemäärät ovat jälkeenkin yhtä suuret ja vastakkaissuuntaiset. Raskaampi vaunu saa samasta liikemäärästä pienemmän nopeuden: mallin arvoissa $0{,}63\\,\\text{m/s}$, kun kevyempi saa $1{,}26\\,\\text{m/s}$."
+    },
+    {
+     "text": "Vain kevyempi vaunu 2 lähtee liikkeelle, ja raskaampi vaunu 1 jää paikalleen.",
+     "figure": "fy4-10/opt-only2",
+     "feedback": "Jousi työntää myös vaunua 1, ja sen työntö on yhtä suuri ja vastakkaissuuntainen kuin vaunun 2 työntö. Siksi vaunu 1 saa liikemäärän ja liikkuu vasemmalle. Jos vain vaunu 2 liikkuisi, kokonaisliikemäärä ei pysyisi nollana. Mallin arvoissa nopeudet ovat $0{,}63\\,\\text{m/s}$ ja $1{,}26\\,\\text{m/s}$."
     }
    ]
   },
