@@ -1326,3 +1326,12 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 312–314, docs/hyvaksynna
 | 315 | — (työjono 65.4) | Nidontatiedostojen (nidonta-PDF:t) poisto | Koordinaattori kertoi, että painikkeen poiston (B 313, vaihtoehto A) jälkeen nidonta-PDF:t ja vihkot-sivun `print_1`-teksti ("Tulosta nidontatiedosto…") jäävät käyttämättömiksi, ja ehdotti niiden poistoa samassa PR:ssä. Opettajan vastaus sanatarkasti: "voi poistaa nuo nidontatiedostot". Tulkinta: vaihtoehto B (B 313:n kysymys 11), eli painikkeen lisäksi nidonta-PDF:t, niiden rakennusvaihe (imposition) ja niihin viittaava `print_1`-teksti poistetaan; A5-lukuvihkojen PDF:t (booklets/) ja `print_book.py`:n muu rakennus jäävät. Korvaa B 313:n rajauksen "PDF:t ja build jäävät". |
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 315, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 19.4x (Suomen aikaa), koordinaattorin chat (kuvavaihtoehdot FY1 ja FY4)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 316 | #1167 (head 197a28d4a2 tai uudempi) | 61.1b FY1: neljä kuvavaihtoehtoa, kaksi uutta kuvaa | Koordinaattori esitti (kysymys 12, uudelleen muotoiltuna kysymyksessä opettajan pyynnöstä): FY1:n kuvavaihtoehtotehtävät saavat aina neljä vaihtoehtoa (B 314); fy1-4 ja fy1-5 (ennuste-1) saivat yhden uuden kuvan kolmella kielellä (fi, en, fi-easy). Vaihtoehdot: A hyväksyn molemmat kuvat sellaisenaan; B hyväksyn toisen, toinen korjataan; C en hyväksy kumpaakaan. Opettajan vastaus sanatarkasti: "Q12 A". Tulkinta: A, molemmat uudet kuvat hyväksytty. |
+| 317 | #1162 (head 2f0936d479 tai uudempi) | 61.2 FY4: kuvavaihtoehdot, seitsemän uutta kuvaa neljännellä vaihtoehdolla | Koordinaattori esitti (kysymys 13, uudelleen muotoiltuna): FY4:n seitsemän uutta kuvaa (kuvakaappaukset `docs/audits/2026-12-06-kuvavaihtoehdot-fy4-kuvat/`; fy4-6:n kolme kuvaa jo hyväksytty kysymyksessä 9); neljä tehtävää jäi tekemättä (fy4-1 `pred-3`, fy4-13 L1-08, fy4-4 `check-1`, fy4-14 `pred-3`); fy4-1 `pred-1`:n piirto (B:n pidempi suora) arvioitavana. Vaihtoehdot: A hyväksyn kaikki seitsemän, neljä tekemättä jäänyttä jää pois toistaiseksi; B hyväksyn osan; C en hyväksy. Opettajan vastaus sanatarkasti: "Q13 A". Tulkinta: A, kaikki seitsemän kuvaa hyväksytty (myös fy4-1 `pred-1`), neljää tekemättä jäänyttä ei tehdä nyt. |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 316–317, docs/hyvaksynnat.md`.
