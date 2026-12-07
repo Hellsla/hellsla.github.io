@@ -1318,3 +1318,11 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 311, docs/hyvaksynnat.md`.
 | 314 | — (työjono 61.1b, 61.2–) | Kuvavaihtoehtoiset monivalinnat: aina 4 vaihtoehtoa | Opettajan pyyntö (välitetty #1159:n tekijän kautta, ei hyväksyntä): kuvavaihtoehtoisiin monivalintoihin (`layout: "figures"`, kohta 61; esim. FY1 fy1-5) aina 4 vaihtoehtoa, lisää yksi uskottava väärä vaihtoehto (teksti ja kuva) jokaiseen, koskee FY1-pilottia (61.1b) ja kaikkia 61.2– kurssi-PR:iä; uudet kuvat vaativat opettajan hyväksynnän. Koordinaattori kysyi (kysymys 10): A kyllä, B ei, C vain osaan. Opettajan vastaus sanatarkasti: "kysymys 10: joo". Tulkinta: A. |
 
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 312–314, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 18.3x (Suomen aikaa), koordinaattorin chat (nidontatiedostot)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 315 | — (työjono 65.4) | Nidontatiedostojen (nidonta-PDF:t) poisto | Koordinaattori kertoi, että painikkeen poiston (B 313, vaihtoehto A) jälkeen nidonta-PDF:t ja vihkot-sivun `print_1`-teksti ("Tulosta nidontatiedosto…") jäävät käyttämättömiksi, ja ehdotti niiden poistoa samassa PR:ssä. Opettajan vastaus sanatarkasti: "voi poistaa nuo nidontatiedostot". Tulkinta: vaihtoehto B (B 313:n kysymys 11), eli painikkeen lisäksi nidonta-PDF:t, niiden rakennusvaihe (imposition) ja niihin viittaava `print_1`-teksti poistetaan; A5-lukuvihkojen PDF:t (booklets/) ja `print_book.py`:n muu rakennus jäävät. Korvaa B 313:n rajauksen "PDF:t ja build jäävät". |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 315, docs/hyvaksynnat.md`.
