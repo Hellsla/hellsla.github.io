@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180">
+  <path d="M60 20L100 90H20Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M4 70L42 55" fill="none" stroke="#1a4b2e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M42 55L82 64" fill="none" stroke="#1a4b2e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M82 64L124 84" fill="none" stroke="#d76a10" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M82 64L124 98" fill="none" stroke="#7d9a86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M82 64L122 112" fill="none" stroke="#1a4b2e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M142 94V12M142 94H210M136 20l6-8 6 8M202 88l8 6-8 6" fill="none" stroke="#1a4b2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M148 90C156 84 160 24 176 24C192 24 196 66 208 80" fill="none" stroke="#d76a10" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M148 90C158 88 168 54 184 52C196 52 204 72 208 78" fill="none" stroke="#1a4b2e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <path d="M16 150C70 150 80 120 130 132C176 144 176 168 204 146" fill="none" stroke="#1a4b2e" stroke-width="22" stroke-linecap="round"/>
+  <path d="M16 150C70 150 80 120 130 132C176 144 176 168 204 146" fill="none" stroke="#dfe6d5" stroke-width="18" stroke-linecap="round"/>
+  <path d="M16 155L29.2 144.3L42.6 152.4L50.6 140L63.2 146.2L68.4 133.5L80.4 139.6L85.9 127.3L97.1 135L106.1 124.2L116.7 134.7L131.1 127.1L139.8 140.2L153 134.8L156.5 147.7L168 142.7L168.7 154.7L178.2 148.4L179.9 159.4L185.5 149.9L192.7 158.5L194.4 146.6" fill="none" stroke="#d76a10" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

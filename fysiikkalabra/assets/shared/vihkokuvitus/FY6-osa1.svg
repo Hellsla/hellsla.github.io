@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180"><g transform="translate(4 4)">
+  <!-- light rays -->
+  <g stroke="#d76a10" stroke-width="2.2" stroke-linecap="round"><path d="M70 12v-8M43 24l-6-6M97 24l6-6M33 50h-8M107 50h8"/></g>
+  <!-- wires -->
+  <path d="M30 135H14V92H50" fill="none" stroke="#1a4b2e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116 135H128V92H90" fill="none" stroke="#d76a10" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- bulb in a holder -->
+  <path d="M61 72c-1-6-13-11-13-24a22 22 0 0 1 44 0c0 13-12 18-13 24Z" fill="#f7f3ec" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M63 70l-3-16 5 5 5-6 5 6 5-5-3 16" fill="none" stroke="#d76a10" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="60" y="72" width="20" height="12" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M60 78h20" stroke="#1a4b2e" stroke-width="1.6"/>
+  <rect x="48" y="84" width="44" height="14" rx="3" fill="#1a4b2e"/>
+  <circle cx="54" cy="91" r="2.2" fill="#f7f3ec"/><circle cx="86" cy="91" r="2.2" fill="#f7f3ec"/>
+  <!-- battery -->
+  <rect x="30" y="120" width="80" height="30" rx="4" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2"/>
+  <path d="M88 120h18a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H88Z" fill="#d76a10" stroke="#1a4b2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="110" y="129" width="6" height="12" rx="1.5" fill="#1a4b2e"/>
+  <!-- multimeter -->
+  <path d="M164 140C164 160 147 154 143 170" fill="none" stroke="#1a4b2e" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M186 140C186 162 203 154 205 170" fill="none" stroke="#d76a10" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="150" y="34" width="50" height="112" rx="8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="2.2"/>
+  <rect x="158" y="44" width="34" height="22" rx="2" fill="#f7f3ec" stroke="#1a4b2e" stroke-width="1.8"/>
+  <path d="M164 59h9M177 59h9" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="175" cy="96" r="15" fill="#f7f3ec" stroke="#1a4b2e" stroke-width="2"/>
+  <path d="M175 96l7-9" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/><circle cx="175" cy="96" r="2.5" fill="#1a4b2e"/>
+  <g stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"><path d="M175 76v3M195 96h-3M155 96h3M161 82l2 2M189 82l-2 2"/></g>
+  <circle cx="164" cy="132" r="4" fill="#1a4b2e"/><circle cx="186" cy="132" r="4" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.4"/>
+</g></svg>

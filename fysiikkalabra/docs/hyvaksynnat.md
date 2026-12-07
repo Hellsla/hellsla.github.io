@@ -1273,3 +1273,65 @@ Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 305, docs/hyvaksynnat.md`.
 
 Opettajan vastaus sanatarkasti: "Hyväksyn".
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 306, docs/hyvaksynnat.md`.
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 307 | #1158 | Vihkojen kansikuvitus: 21 uutta kuvitusta (FY1 ja FY2 osa 2, FY3–FY7 osat 2–4, FY8 osat 2–5) | Opettaja 2026-12-07 näki kaikki 29 kantta yhdessä kuvassa (`docs/audits/2026-12-07-kansikuvitus-uudet/kaikki-kannet.png`; hyväksytyt osan 1 -kuvat ja 21 uutta luonnosta) ja verkossa olevat nykyiset kannet (ilman kuvitusta; FY1, FY3 ja FY7 osa 1), ja vastasi: "hyväksyn kannet". Tulkinta (koordinaattori): hyväksyntä koskee kaikkia 29 kantta, myös 21 uutta kuvitusta (täydentää B 293:ää ja B 295:tä); kysymykseen PDF-osien rakennuksesta ei vastattu, joten toimitaan suosituksen mukaan: rakennus erikseen, #1158:n yhdistämisen jälkeen. Hyväksytty: 21 uuden kuvituksen siirto `assets/shared/vihkokuvitus/`-kansioon (#1158) ja vihkojen PDF-osien uudelleenrakennus erillisessä PR:ssä. |
+
+Opettajan vastaus sanatarkasti: "hyväksyn kannet".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 307, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 13.xx (Suomen aikaa), koordinaattorin chat (vihkojen tekstikoot)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 308 | — (työjono 65.3) | Vihkojen tekstikokojen yhtenäistäminen | Opettaja 2026-12-07 näytti vihkon sivun (FY-vihkon s. 4, "Tällä tunnilla opit", "Pohjatiedot", "Pohdinta"), jossa on vähintään neljä eri fonttikokoa, ja kysyi, onko se outoa. Koordinaattori ehdotti (kysymys 4): lisätään jonoon pieni korjaus (vihkon tekstikoot yhdeksi järjestelmäksi: otsikko, leipäteksti, laatikko, kysymys; Pohjatiedot-lista ei katkea kesken), tekijä Sonnet, jaettu muutos (`print_book.py`), ja se yhdistetään 65.2:een (suositus) eikä tehdä erikseen. Tulkinta: opettajan "suosituksen mukaan" hyväksyy ehdotuksen ja yhdistämisen 65.2:een; koordinaattorin kysymys 3 (#1159:n katselmointi) jäi erikseen vastaamatta. |
+
+Opettajan vastaus sanatarkasti: "suosituksen mukaan".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 308, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 14.xx (Suomen aikaa), koordinaattorin chat (vihkojen tekstikoot #1163, FY4:n kuvavaihtoehdot #1162)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 309 | #1163 | Vihkojen tekstikoot yhdeksi järjestelmäksi (65.3) ja 58 PDF:n uudelleenrakennus (65.2) | Opettaja 2026-12-07 näki ennen/jälkeen-kuvat (FY1 s. 4, FY5 s. 3, FY8 s. 3; `docs/audits/2026-12-07-vihkojen-tekstikoot/`): koot 12,4/13/14/16/17/18 px → 15/12/10,5/9,3/8,2 pt, Pohjatiedot-rivit eivät katkea, lihavoitu serif-kysymys 9,3 pt:n kokoisena (serif ja viiva erottavat). Kysymys 7: A hyväksyn sellaisenaan, B muutoksia, C en hyväksy. |
+| 310 | #1162 | FY4:n kuvavaihtoehdot (61.2): 12 tehtävää, noin 41 kuvaa | Opettaja 2026-12-07 näki 12 tehtävän kuvat 1280 px:llä (fy4-1 pred-1; fy4-2 L1-06; fy4-3 pred-2, check-1; fy4-5 kertaus, pred-1; fy4-6 kertaus; fy4-10 pred-2, pred-3; fy4-12 pred-3; fy4-14 pred-1, check-1; lista `docs/audits/2026-12-06-kuvavaihtoehdot-fy4.md`). Neljä epäselvää tehtävää (fy4-1 pred-3, fy4-13 L1-08, fy4-4 check-1, fy4-14 pred-3) jäävät tekemättä. Kysymys 8: A hyväksyn kaikki 12 tehtävää. |
+
+Opettajan vastaus sanatarkasti: "A ja A" (kysymys 7: A; kysymys 8: A; tulkinta: kaksi kysymystä, järjestyksessä 7 ja 8).
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 309–310, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 15.xx (Suomen aikaa), koordinaattorin chat (FY4 fy4-6 kertaus, tukivoiman nuoli)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 311 | #1162 | FY4:n kuvavaihtoehdot: fy4-6 `kertaus` (kolme kuvaa), pinnan tukivoiman nuoli korjattu | Opettaja 2026-12-07 pyysi: "pinnan tukivoima pitäisi piirtää joko alkamaan pinnasta tai päättymään pintaan". Tekijä korjasi fy4-6 `kertaus`:n kolme kuvaa (N-nuoli alkaa kosketuspisteestä lankun pinnalta ja osoittaa pinnasta poispäin; kuvatekstit fi, en, fi-easy päivitetty; ennen/jälkeen `docs/audits/2026-12-06-kuvavaihtoehdot-fy4-kuvat/`). Muut 11 tehtävää pysyvät B 310:n mukaisina (N oli jo piirretty alapinnasta pois tai sitä ei ole). Kysymys 9: A hyväksyn; B muutoksia. |
+
+Opettajan vastaus sanatarkasti: "A".
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 311, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 16.xx–17.xx (Suomen aikaa), koordinaattorin chat (#1159 katselmointi, vihkojen painike, aina 4 vaihtoehtoa)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 312 | #1159 | YO 63.3: FY7:n yo-tehtävät (fy9-magnetismi-valo s10–s16), katselmointien hoito | Koordinaattori kertoi (kysymys 3), että yksikön vanhoja katselmointeja ei voi siirtää (`carry-item unit` kieltäytyy: hyväksytyn version hash ei ole git-historiassa; `approve-text` ei tunnista yksiköitä). Vaihtoehto A: tekijä ajaa rajatun uudelleenkatselmoinnin vain s10–s16-tehtävien diffille (tiede, pedagogiikka, visuaalinen; fi, en, fi-easy; Sonnet; ei täyttä katselmointia). Opettajan vastaus sanatarkasti: "3 A". |
+| 313 | — (työjono 65.4) | "Lataa nidontaarkit (PDF)" -painikkeen poisto | Opettajan pyyntö (välitetty #1159:n tekijän kautta, ei hyväksyntä): painike pois, "ei käyttöä". Koordinaattori kysyi (kysymys 11): A poistetaan vain painike (lang `download_a4` fi, fi-easy, en; vihkot-sivun linkki), nidonta-PDF:t ja niiden rakennus jäävät; B painike ja PDF:t ja build-vaihe pois; C ei poisteta. Opettajan vastaus sanatarkasti: "A poistetaa vaa painike". Tulkinta: vaihtoehto A. |
+| 314 | — (työjono 61.1b, 61.2–) | Kuvavaihtoehtoiset monivalinnat: aina 4 vaihtoehtoa | Opettajan pyyntö (välitetty #1159:n tekijän kautta, ei hyväksyntä): kuvavaihtoehtoisiin monivalintoihin (`layout: "figures"`, kohta 61; esim. FY1 fy1-5) aina 4 vaihtoehtoa, lisää yksi uskottava väärä vaihtoehto (teksti ja kuva) jokaiseen, koskee FY1-pilottia (61.1b) ja kaikkia 61.2– kurssi-PR:iä; uudet kuvat vaativat opettajan hyväksynnän. Koordinaattori kysyi (kysymys 10): A kyllä, B ei, C vain osaan. Opettajan vastaus sanatarkasti: "kysymys 10: joo". Tulkinta: A. |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 312–314, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 18.3x (Suomen aikaa), koordinaattorin chat (nidontatiedostot)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 315 | — (työjono 65.4) | Nidontatiedostojen (nidonta-PDF:t) poisto | Koordinaattori kertoi, että painikkeen poiston (B 313, vaihtoehto A) jälkeen nidonta-PDF:t ja vihkot-sivun `print_1`-teksti ("Tulosta nidontatiedosto…") jäävät käyttämättömiksi, ja ehdotti niiden poistoa samassa PR:ssä. Opettajan vastaus sanatarkasti: "voi poistaa nuo nidontatiedostot". Tulkinta: vaihtoehto B (B 313:n kysymys 11), eli painikkeen lisäksi nidonta-PDF:t, niiden rakennusvaihe (imposition) ja niihin viittaava `print_1`-teksti poistetaan; A5-lukuvihkojen PDF:t (booklets/) ja `print_book.py`:n muu rakennus jäävät. Korvaa B 313:n rajauksen "PDF:t ja build jäävät". |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 315, docs/hyvaksynnat.md`.
+
+### B 2026-12-07 klo 19.4x (Suomen aikaa), koordinaattorin chat (kuvavaihtoehdot FY1 ja FY4)
+
+| # | PR | kohde | mitä hyväksytään |
+|---|---|---|---|
+| 316 | #1167 (head 197a28d4a2 tai uudempi) | 61.1b FY1: neljä kuvavaihtoehtoa, kaksi uutta kuvaa | Koordinaattori esitti (kysymys 12, uudelleen muotoiltuna kysymyksessä opettajan pyynnöstä): FY1:n kuvavaihtoehtotehtävät saavat aina neljä vaihtoehtoa (B 314); fy1-4 ja fy1-5 (ennuste-1) saivat yhden uuden kuvan kolmella kielellä (fi, en, fi-easy). Vaihtoehdot: A hyväksyn molemmat kuvat sellaisenaan; B hyväksyn toisen, toinen korjataan; C en hyväksy kumpaakaan. Opettajan vastaus sanatarkasti: "Q12 A". Tulkinta: A, molemmat uudet kuvat hyväksytty. |
+| 317 | #1162 (head 2f0936d479 tai uudempi) | 61.2 FY4: kuvavaihtoehdot, seitsemän uutta kuvaa neljännellä vaihtoehdolla | Koordinaattori esitti (kysymys 13, uudelleen muotoiltuna): FY4:n seitsemän uutta kuvaa (kuvakaappaukset `docs/audits/2026-12-06-kuvavaihtoehdot-fy4-kuvat/`; fy4-6:n kolme kuvaa jo hyväksytty kysymyksessä 9); neljä tehtävää jäi tekemättä (fy4-1 `pred-3`, fy4-13 L1-08, fy4-4 `check-1`, fy4-14 `pred-3`); fy4-1 `pred-1`:n piirto (B:n pidempi suora) arvioitavana. Vaihtoehdot: A hyväksyn kaikki seitsemän, neljä tekemättä jäänyttä jää pois toistaiseksi; B hyväksyn osan; C en hyväksy. Opettajan vastaus sanatarkasti: "Q13 A". Tulkinta: A, kaikki seitsemän kuvaa hyväksytty (myös fy4-1 `pred-1`), neljää tekemättä jäänyttä ei tehdä nyt. |
+
+Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-07 316–317, docs/hyvaksynnat.md`.

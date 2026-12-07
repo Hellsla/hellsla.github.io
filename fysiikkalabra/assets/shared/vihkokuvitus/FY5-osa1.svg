@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180"><g transform="translate(4 4)">
+  <!-- pendulum on a stand -->
+  <path d="M18 168V16H76M6 168H44" fill="none" stroke="#1a4b2e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M76 16V112" fill="none" stroke="#7d9a86" stroke-width="1.6" stroke-dasharray="3 5" stroke-linecap="round"/>
+  <path d="M76 16L50 104" fill="none" stroke="#1a4b2e" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="76" cy="16" r="3" fill="#1a4b2e"/>
+  <circle cx="47" cy="113" r="12" fill="#d76a10" stroke="#1a4b2e" stroke-width="2.2"/>
+  <!-- sine wave on an axis -->
+  <path d="M96 100H168" fill="none" stroke="#7d9a86" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M96 100q8-30 16 0t16 0t16 0t16 0" fill="none" stroke="#1a4b2e" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- tuning fork with sound arcs -->
+  <path d="M188 46V104a9 9 0 0 0 18 0V46M197 113V166" fill="none" stroke="#1a4b2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="#d76a10" stroke-width="2.2" stroke-linecap="round"><path d="M180 52q-5 10 0 20M174 48q-8 14 0 28"/><path d="M214 52q5 10 0 20M220 48q8 14 0 28"/></g>
+</g></svg>
