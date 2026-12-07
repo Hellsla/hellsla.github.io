@@ -789,7 +789,13 @@ The current in the rod is in the field, and a magnetic force acts on it. The for
 - In part d the direction of the current is said to be anticlockwise because the change of the flux is confused with the direction of the flux: the flux points up and increases, so the field of the induced current points down.
 
 ### Hyväksytään myös
-- In part c the electric power in the form $P = e\,I = 0.16\,\text{V} \cdot 0.32\,\text{A} = 0.051\,\text{W}$ or in the form $P = R\,I^2$.
+- In part c the electric power in the form $$
+\begin{aligned}
+P &= e\,I \\
+&= 0.16\,\text{V} \cdot 0.32\,\text{A} \\
+&= 0.051\,\text{W}
+\end{aligned}
+$$ or in the form $P = R\,I^2$.
 
 ## fy9-magnetismi-valo-s11
 
@@ -876,7 +882,8 @@ The model $U_\text{max} = k\,v$ is good at low speeds and the scatter is small, 
 **Conversions:** None needed.
 **Substitution:** $$
 \begin{aligned}
-U_\text{max} &= 0.403\,\text{V}\,\text{s/m} \cdot \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 1.00\,\text{m}} \\
+U_\text{max} &= 0.403\,\text{V}\,\text{s/m} \\
+&\quad \cdot \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 1.00\,\text{m}} \\
 &= 0.403\,\text{V}\,\text{s/m} \cdot 4.43\,\text{m/s} \\
 &= 1.8\,\text{V}
 \end{aligned}
@@ -923,7 +930,13 @@ $$
 **Find:** the radius $r$ of the path
 **Principle:** The ion moves along a circular path in the magnetic field because the magnetic force is perpendicular to the velocity and acts as a centripetal force (chapter *Charged particle in electric and magnetic fields*). Newton's second law gives $e v B_2 = \dfrac{m v^2}{r}$.
 **Formula:** $r = \dfrac{m v}{e B_2}$
-**Conversions:** $m = 20\,\text{u} = 20 \cdot 1.6605 \cdot 10^{-27}\,\text{kg} = 3.32 \cdot 10^{-26}\,\text{kg}$.
+**Conversions:** $$
+\begin{aligned}
+m &= 20\,\text{u} \\
+&= 20 \cdot 1.6605 \cdot 10^{-27}\,\text{kg} \\
+&= 3.32 \cdot 10^{-26}\,\text{kg}
+\end{aligned}
+$$.
 **Substitution:** $$
 \begin{aligned}
 r &= \dfrac{3.32 \cdot 10^{-26}\,\text{kg} \cdot 1.5 \cdot 10^{5}\,\text{m/s}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 0.50\,\text{T}} \\
@@ -935,14 +948,19 @@ $$
 **Reasonableness:** The radius is of the size of a laboratory device (six centimetres). Unit: $\dfrac{\text{kg} \cdot \text{m/s}}{\text{C}\,\text{T}} = \dfrac{\text{N}\,\text{s}}{\text{A}\,\text{s}\,\text{T}} = \text{m}$.
 
 ### c)
-**Given:** $r_{20} = 62.2\,\text{mm}$, $m_{22} - m_{20} = 2\,\text{u} = 3.32 \cdot 10^{-27}\,\text{kg}$, $v$, $B_2$ and $e$ as above
+**Given:** $r_{20} = 62.2\,\text{mm}$, $$
+\begin{aligned}
+m_{22} - m_{20} &= 2\,\text{u} \\
+&= 3.32 \cdot 10^{-27}\,\text{kg}
+\end{aligned}
+$$, $v$, $B_2$ and $e$ as above
 **Find:** the distance $\Delta x$ between the impact points of the isotopes
 **Principle:** The ion hits the detector after a semicircle, so the distance of the impact point from the entry point is the diameter $2r$. The radius is directly proportional to the mass when the speed, the charge and the field are the same.
 **Formula:** $\Delta x = 2 r_{22} - 2 r_{20} = \dfrac{2\,\Delta m\,v}{e B_2}$
 **Conversions:** $2\,\text{u} = 2 \cdot 1.6605 \cdot 10^{-27}\,\text{kg} = 3.32 \cdot 10^{-27}\,\text{kg}$.
 **Substitution:** $$
 \begin{aligned}
-\Delta x &= \dfrac{2 \cdot 3.32 \cdot 10^{-27}\,\text{kg} \cdot 1.5 \cdot 10^{5}\,\text{m/s}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 0.50\,\text{T}} \\
+\Delta x &= \dfrac{2 \cdot 3.32 \cdot 10^{-27} \cdot 1.5 \cdot 10^{5}}{1.602 \cdot 10^{-19} \cdot 0.50}\,\text{m} \\
 &= 0.012\,\text{m} \\
 &= 12\,\text{mm}
 \end{aligned}
@@ -976,9 +994,10 @@ In the selector the electric force $qE$ and the magnetic force $qvB_1$ are oppos
 **Conversions:** None needed: at first the calculation uses the units $\text{A}$ and $\text{g}$.
 **Substitution:** $$
 \begin{aligned}
-\sum I_i\,\Delta m_i &= 0.50 \cdot 0.45 + 1.00 \cdot 0.92 \\
-&\quad + 1.50 \cdot 1.37 + 2.00 \cdot 1.84 \\
-&\quad + 2.50 \cdot 2.30 + 3.00 \cdot 2.72 \\
+\sum I_i\,\Delta m_i &= 0.50 \cdot 0.45 \\
+&\; + 1.00 \cdot 0.92 + 1.50 \cdot 1.37 \\
+&\; + 2.00 \cdot 1.84 + 2.50 \cdot 2.30 \\
+&\; + 3.00 \cdot 2.72 \\
 &= 20.8\,\text{A}\,\text{g}
 \end{aligned}
 $$ and $$

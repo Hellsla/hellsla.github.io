@@ -789,7 +789,13 @@ Tangossa kulkeva virta joutuu kenttään, ja siihen kohdistuu magneettinen voima
 - d-kohdassa virran suunnaksi sanotaan vastapäivään, koska vuon muutos sekoitetaan vuon suuntaan: vuo osoittaa ylös ja kasvaa, joten induktiovirran kenttä osoittaa alas.
 
 ### Hyväksytään myös
-- c-kohdassa sähköteho muodossa $P = e\,I = 0{,}16\,\text{V} \cdot 0{,}32\,\text{A} = 0{,}051\,\text{W}$ tai muodossa $P = R\,I^2$.
+- c-kohdassa sähköteho muodossa $$
+\begin{aligned}
+P &= e\,I \\
+&= 0{,}16\,\text{V} \cdot 0{,}32\,\text{A} \\
+&= 0{,}051\,\text{W}
+\end{aligned}
+$$ tai muodossa $P = R\,I^2$.
 
 ## fy9-magnetismi-valo-s11
 
@@ -876,7 +882,8 @@ Malli $U_\text{max} = k\,v$ on pienillä nopeuksilla hyvä, ja hajonta on pient�
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $$
 \begin{aligned}
-U_\text{max} &= 0{,}403\,\text{V}\,\text{s/m} \cdot \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}00\,\text{m}} \\
+U_\text{max} &= 0{,}403\,\text{V}\,\text{s/m} \\
+&\quad \cdot \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}00\,\text{m}} \\
 &= 0{,}403\,\text{V}\,\text{s/m} \cdot 4{,}43\,\text{m/s} \\
 &= 1{,}8\,\text{V}
 \end{aligned}
@@ -923,7 +930,13 @@ $$
 **Kysytty:** radan säde $r$
 **Periaate:** Ioni kulkee magneettikentässä ympyrärataa, koska magneettinen voima on kohtisuorassa nopeutta vastaan ja toimii keskeisvoimana (luku *Varatun hiukkasen liike sähkö- ja magneettikentässä*). Newtonin II laki antaa $e v B_2 = \dfrac{m v^2}{r}$.
 **Kaava:** $r = \dfrac{m v}{e B_2}$
-**Muunnokset:** $m = 20\,\text{u} = 20 \cdot 1{,}6605 \cdot 10^{-27}\,\text{kg} = 3{,}32 \cdot 10^{-26}\,\text{kg}$.
+**Muunnokset:** $$
+\begin{aligned}
+m &= 20\,\text{u} \\
+&= 20 \cdot 1{,}6605 \cdot 10^{-27}\,\text{kg} \\
+&= 3{,}32 \cdot 10^{-26}\,\text{kg}
+\end{aligned}
+$$.
 **Sijoitus:** $$
 \begin{aligned}
 r &= \dfrac{3{,}32 \cdot 10^{-26}\,\text{kg} \cdot 1{,}5 \cdot 10^{5}\,\text{m/s}}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 0{,}50\,\text{T}} \\
@@ -935,14 +948,19 @@ $$
 **Järkevyys:** Säde on laboratoriolaitteen kokoluokkaa (kuusi senttimetriä). Yksikkö: $\dfrac{\text{kg} \cdot \text{m/s}}{\text{C}\,\text{T}} = \dfrac{\text{N}\,\text{s}}{\text{A}\,\text{s}\,\text{T}} = \text{m}$.
 
 ### c)
-**Annettu:** $r_{20} = 62{,}2\,\text{mm}$, $m_{22} - m_{20} = 2\,\text{u} = 3{,}32 \cdot 10^{-27}\,\text{kg}$, $v$, $B_2$ ja $e$ kuten edellä
+**Annettu:** $r_{20} = 62{,}2\,\text{mm}$, $$
+\begin{aligned}
+m_{22} - m_{20} &= 2\,\text{u} \\
+&= 3{,}32 \cdot 10^{-27}\,\text{kg}
+\end{aligned}
+$$, $v$, $B_2$ ja $e$ kuten edellä
 **Kysytty:** isotooppien osumakohtien etäisyys $\Delta x$
 **Periaate:** Ioni osuu ilmaisimeen puoliympyrän jälkeen, joten osumakohdan etäisyys tulokohdasta on läpimitta $2r$. Säde on suoraan verrannollinen massaan, kun nopeus, varaus ja kenttä ovat samat.
 **Kaava:** $\Delta x = 2 r_{22} - 2 r_{20} = \dfrac{2\,\Delta m\,v}{e B_2}$
 **Muunnokset:** $2\,\text{u} = 2 \cdot 1{,}6605 \cdot 10^{-27}\,\text{kg} = 3{,}32 \cdot 10^{-27}\,\text{kg}$.
 **Sijoitus:** $$
 \begin{aligned}
-\Delta x &= \dfrac{2 \cdot 3{,}32 \cdot 10^{-27}\,\text{kg} \cdot 1{,}5 \cdot 10^{5}\,\text{m/s}}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 0{,}50\,\text{T}} \\
+\Delta x &= \dfrac{2 \cdot 3{,}32 \cdot 10^{-27} \cdot 1{,}5 \cdot 10^{5}}{1{,}602 \cdot 10^{-19} \cdot 0{,}50}\,\text{m} \\
 &= 0{,}012\,\text{m} \\
 &= 12\,\text{mm}
 \end{aligned}
@@ -976,9 +994,10 @@ Valitsimessa sähköinen voima $qE$ ja magneettinen voima $qvB_1$ ovat vastakkai
 **Muunnokset:** Ei tarvita: lasketaan aluksi yksiköillä $\text{A}$ ja $\text{g}$.
 **Sijoitus:** $$
 \begin{aligned}
-\sum I_i\,\Delta m_i &= 0{,}50 \cdot 0{,}45 + 1{,}00 \cdot 0{,}92 \\
-&\quad + 1{,}50 \cdot 1{,}37 + 2{,}00 \cdot 1{,}84 \\
-&\quad + 2{,}50 \cdot 2{,}30 + 3{,}00 \cdot 2{,}72 \\
+\sum I_i\,\Delta m_i &= 0{,}50 \cdot 0{,}45 \\
+&\; + 1{,}00 \cdot 0{,}92 + 1{,}50 \cdot 1{,}37 \\
+&\; + 2{,}00 \cdot 1{,}84 + 2{,}50 \cdot 2{,}30 \\
+&\; + 3{,}00 \cdot 2{,}72 \\
 &= 20{,}8\,\text{A}\,\text{g}
 \end{aligned}
 $$ ja $$

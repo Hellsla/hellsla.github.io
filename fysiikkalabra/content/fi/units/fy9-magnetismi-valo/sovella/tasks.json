@@ -1472,7 +1472,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$e = 0{,}25\\,\\text{T} \\cdot 0{,}40\\,\\text{m} \\cdot 1{,}6\\,\\text{m/s} = 0{,}16\\,\\text{V}$."
+       "detail": "$$\n\\begin{aligned}\ne &= 0{,}25\\,\\text{T} \\cdot 0{,}40\\,\\text{m} \\cdot 1{,}6\\,\\text{m/s} \\\\\n&= 0{,}16\\,\\text{V}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
@@ -1513,7 +1513,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$I = \\dfrac{0{,}16\\,\\text{V}}{0{,}50\\,\\Omega} = 0{,}32\\,\\text{A}$ ja $F = 0{,}32\\,\\text{A} \\cdot 0{,}40\\,\\text{m} \\cdot 0{,}25\\,\\text{T} = 0{,}032\\,\\text{N}$."
+       "detail": "$I = \\dfrac{0{,}16\\,\\text{V}}{0{,}50\\,\\Omega} = 0{,}32\\,\\text{A}$ ja $$\n\\begin{aligned}\nF &= 0{,}32\\,\\text{A} \\cdot 0{,}40\\,\\text{m} \\cdot 0{,}25\\,\\text{T} \\\\\n&= 0{,}032\\,\\text{N}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
@@ -1559,7 +1559,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$P_\\text{mek} = 0{,}032\\,\\text{N} \\cdot 1{,}6\\,\\text{m/s} = 0{,}051\\,\\text{W}$ ja $P_\\text{sähkö} = \\dfrac{(0{,}16\\,\\text{V})^2}{0{,}50\\,\\Omega} = 0{,}051\\,\\text{W}$."
+       "detail": "$$\n\\begin{aligned}\nP_\\text{mek} &= 0{,}032\\,\\text{N} \\cdot 1{,}6\\,\\text{m/s} \\\\\n&= 0{,}051\\,\\text{W}\n\\end{aligned}\n$$ ja $P_\\text{sähkö} = \\dfrac{(0{,}16\\,\\text{V})^2}{0{,}50\\,\\Omega} = 0{,}051\\,\\text{W}$."
       },
       {
        "key": "units_precision",
@@ -1658,7 +1658,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$v = \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 0{,}050\\,\\text{m}} = 0{,}99\\,\\text{m/s}$ ja $v = \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 0{,}400\\,\\text{m}} = 2{,}8\\,\\text{m/s}$."
+       "detail": "$$\n\\begin{aligned}\nv &= \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 0{,}050\\,\\text{m}} \\\\\n&= 0{,}99\\,\\text{m/s}\n\\end{aligned}\n$$ ja $$\n\\begin{aligned}\nv &= \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 0{,}400\\,\\text{m}} \\\\\n&= 2{,}8\\,\\text{m/s}\n\\end{aligned}\n$$."
       },
       {
        "key": "assumptions",
@@ -1737,7 +1737,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$\\Delta\\Phi = \\dfrac{0{,}403\\,\\text{V}\\,\\text{s/m} \\cdot 0{,}010\\,\\text{m}}{500} = 8{,}1 \\cdot 10^{-6}\\,\\text{Wb}$."
+       "detail": "$$\n\\begin{aligned}\n\\Delta\\Phi &= \\dfrac{0{,}403\\,\\text{V}\\,\\text{s/m} \\cdot 0{,}010\\,\\text{m}}{500} \\\\\n&= 8{,}1 \\cdot 10^{-6}\\,\\text{Wb}\n\\end{aligned}\n$$."
       },
       {
        "text": "Perustelee, että vuon muutos siirtymää kohti on likimain vakio $1{,}0\\,\\text{cm}$:n matkalla, koska matka on lyhyt.",
@@ -1806,7 +1806,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$U_\\text{max} = 0{,}40\\,\\text{V}\\,\\text{s/m} \\cdot \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}00\\,\\text{m}} = 1{,}8\\,\\text{V}$."
+       "detail": "$$\n\\begin{aligned}\nU_\\text{max} &= 0{,}40\\,\\text{V}\\,\\text{s/m} \\\\\n&\\quad \\cdot \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}00\\,\\text{m}} \\\\\n&= 1{,}8\\,\\text{V}\n\\end{aligned}\n$$."
       },
       {
        "key": "reasonableness",
@@ -1868,7 +1868,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$E = \\dfrac{900\\,\\text{V}}{0{,}020\\,\\text{m}} = 45\\,\\text{kV/m}$ ja $v = \\dfrac{45 \\cdot 10^{3}\\,\\text{V/m}}{0{,}30\\,\\text{T}} = 1{,}5 \\cdot 10^{5}\\,\\text{m/s}$."
+       "detail": "$E = \\dfrac{900\\,\\text{V}}{0{,}020\\,\\text{m}} = 45\\,\\text{kV/m}$ ja $$\n\\begin{aligned}\nv &= \\dfrac{45 \\cdot 10^{3}\\,\\text{V/m}}{0{,}30\\,\\text{T}} \\\\\n&= 1{,}5 \\cdot 10^{5}\\,\\text{m/s}\n\\end{aligned}\n$$."
       },
       {
        "text": "Muuntaa $2{,}0\\,\\text{cm}$ metreiksi ennen sijoitusta ja huomaa, että valitsimen läpäisevä nopeus ei riipu ionin massasta eikä varauksesta.",
@@ -1903,14 +1903,14 @@
        "detail": "Magneettinen voima on keskeisvoima: $e v B_2 = \\dfrac{m v^2}{r}$, josta $r = \\dfrac{m v}{e B_2}$."
       },
       {
-       "text": "Laskee massan massaluvusta: $m = 20\\,\\text{u} = 20 \\cdot 1{,}6605 \\cdot 10^{-27}\\,\\text{kg} = 3{,}32 \\cdot 10^{-26}\\,\\text{kg}$.",
+       "text": "Laskee massan massaluvusta: $$\n\\begin{aligned}\nm &= 20\\,\\text{u} \\\\\n&= 20 \\cdot 1{,}6605 \\cdot 10^{-27}\\,\\text{kg} \\\\\n&= 3{,}32 \\cdot 10^{-26}\\,\\text{kg}\n\\end{aligned}\n$$.",
        "tag": "math",
        "points": 1
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$r = \\dfrac{3{,}32 \\cdot 10^{-26}\\,\\text{kg} \\cdot 1{,}5 \\cdot 10^{5}\\,\\text{m/s}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}50\\,\\text{T}} = 0{,}062\\,\\text{m}$."
+       "detail": "$$\n\\begin{aligned}\nr &= \\dfrac{3{,}32 \\cdot 10^{-26}\\,\\text{kg} \\cdot 1{,}5 \\cdot 10^{5}\\,\\text{m/s}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}50\\,\\text{T}} \\\\\n&= 0{,}062\\,\\text{m}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
@@ -1942,7 +1942,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$\\Delta m = 2\\,\\text{u} = 3{,}32 \\cdot 10^{-27}\\,\\text{kg}$ ja $\\Delta x = \\dfrac{2 \\cdot 3{,}32 \\cdot 10^{-27}\\,\\text{kg} \\cdot 1{,}5 \\cdot 10^{5}\\,\\text{m/s}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}50\\,\\text{T}} = 0{,}012\\,\\text{m}$."
+       "detail": "$\\Delta m = 2\\,\\text{u} = 3{,}32 \\cdot 10^{-27}\\,\\text{kg}$ ja $$\n\\begin{aligned}\n\\Delta x &= \\dfrac{2 \\cdot 3{,}32 \\cdot 10^{-27} \\cdot 1{,}5 \\cdot 10^{5}}{1{,}602 \\cdot 10^{-19} \\cdot 0{,}50}\\,\\text{m} \\\\\n&= 0{,}012\\,\\text{m}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
@@ -2072,7 +2072,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$B = \\dfrac{0{,}914 \\cdot 10^{-3}\\,\\text{kg/A} \\cdot 9{,}81\\,\\text{m/s}^2}{0{,}050\\,\\text{m}} = 0{,}18\\,\\text{T}$."
+       "detail": "$$\n\\begin{aligned}\nB &= \\dfrac{0{,}914 \\cdot 10^{-3}\\,\\text{kg/A} \\cdot 9{,}81\\,\\text{m/s}^2}{0{,}050\\,\\text{m}} \\\\\n&= 0{,}18\\,\\text{T}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
@@ -2131,7 +2131,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$B = \\dfrac{0{,}914 \\cdot 10^{-3}\\,\\text{kg/A} \\cdot 9{,}81\\,\\text{m/s}^2}{0{,}046\\,\\text{m}} = 0{,}19\\,\\text{T}$."
+       "detail": "$$\n\\begin{aligned}\nB &= \\dfrac{0{,}914 \\cdot 10^{-3}\\,\\text{kg/A} \\cdot 9{,}81\\,\\text{m/s}^2}{0{,}046\\,\\text{m}} \\\\\n&= 0{,}19\\,\\text{T}\n\\end{aligned}\n$$."
       },
       {
        "key": "conclusion",
@@ -2316,14 +2316,14 @@
        "detail": "$u_0 = \\sqrt{2}\\,U$ ja $u(t) = u_0\\sin(2\\pi f t)$."
       },
       {
-       "text": "Laskee kulman radiaaneina: $2\\pi f t = 2\\pi \\cdot 50\\,\\text{Hz} \\cdot 0{,}0020\\,\\text{s} = 0{,}63\\,\\text{rad}$ ($36^\\circ$) ja käyttää oikeaa kulmayksikköä.",
+       "text": "Laskee kulman radiaaneina: $$\n\\begin{aligned}\n2\\pi f t &= 2\\pi \\cdot 50\\,\\text{Hz} \\cdot 0{,}0020\\,\\text{s} \\\\\n&= 0{,}63\\,\\text{rad}\n\\end{aligned}\n$$ ($36^\\circ$) ja käyttää oikeaa kulmayksikköä.",
        "tag": "math",
        "points": 1
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$u_0 = \\sqrt{2} \\cdot 230\\,\\text{V} = 325\\,\\text{V}$ ja $u = 325\\,\\text{V} \\cdot \\sin(0{,}63\\,\\text{rad}) = 191\\,\\text{V}$."
+       "detail": "$u_0 = \\sqrt{2} \\cdot 230\\,\\text{V} = 325\\,\\text{V}$ ja $$\n\\begin{aligned}\nu &= 325\\,\\text{V} \\cdot \\sin(0{,}63\\,\\text{rad}) \\\\\n&= 191\\,\\text{V}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
@@ -2596,7 +2596,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$v = \\dfrac{1{,}00\\,\\text{m}}{6{,}8\\,\\text{s}} = 0{,}15\\,\\text{m/s}$ ja $P = 0{,}012\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 0{,}147\\,\\text{m/s} = 17\\,\\text{mW}$."
+       "detail": "$v = \\dfrac{1{,}00\\,\\text{m}}{6{,}8\\,\\text{s}} = 0{,}15\\,\\text{m/s}$ ja $$\n\\begin{aligned}\nP &= 0{,}012\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 0{,}147\\,\\text{m/s} \\\\\n&= 17\\,\\text{mW}\n\\end{aligned}\n$$."
       },
       {
        "key": "units_precision",
