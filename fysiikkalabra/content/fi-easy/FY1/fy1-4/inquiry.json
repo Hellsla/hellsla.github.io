@@ -69,6 +69,11 @@
           "text": "Origon ja ensimmäisen mittauspisteen $(1\\,\\text{s};\\ 0{,}6\\,\\text{m})$ kautta kulkeva suora.",
           "figure": "fy1-4/opt-first",
           "feedback": "Esimerkkiaineisto kumoaa tämän. Suoran kulmakerroin olisi $0{,}60\\,\\text{m/s}$. Keskimääräinen poikkeama kasvaisi arvoon $0{,}44\\,\\text{m}$. Se on noin nelinkertainen parhaaseen suoraan verrattuna ($0{,}12\\,\\text{m}$). Yksi piste sisältää oman virheensä. Sen ei pidä ratkaista suoraa yksin."
+        },
+        {
+          "text": "Origon ja toisen mittauspisteen $(2\\,\\text{s};\\ 0{,}8\\,\\text{m})$ kautta kulkeva suora.",
+          "figure": "fy1-4/opt-second",
+          "feedback": "Esimerkkiaineisto kumoaa tämän. Suoran kulmakerroin olisi $0{,}40\\,\\text{m/s}$. Keskimääräinen poikkeama kasvaisi arvoon $0{,}38\\,\\text{m}$. Se on noin kolminkertainen parhaaseen suoraan verrattuna ($0{,}12\\,\\text{m}$). Yksi piste sisältää oman virheensä. Sen ei pitäisi ratkaista suoraa yksin."
         }
       ]
     },

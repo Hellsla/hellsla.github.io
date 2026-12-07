@@ -69,6 +69,11 @@
           "text": "Origon ja ensimmäisen mittauspisteen $(1\\,\\text{s};\\ 0{,}6\\,\\text{m})$ kautta kulkeva suora.",
           "figure": "fy1-4/opt-first",
           "feedback": "Esimerkkiaineisto kumoaa tämän. Suoran kulmakerroin olisi $0{,}60\\,\\text{m/s}$, ja keskimääräinen poikkeama kasvaisi arvoon $0{,}44\\,\\text{m}$, noin nelinkertaiseksi parhaaseen suoraan verrattuna ($0{,}12\\,\\text{m}$). Yksi piste sisältää oman virheensä, eikä sen pitäisi ratkaista suoraa yksin."
+        },
+        {
+          "text": "Origon ja toisen mittauspisteen $(2\\,\\text{s};\\ 0{,}8\\,\\text{m})$ kautta kulkeva suora.",
+          "figure": "fy1-4/opt-second",
+          "feedback": "Esimerkkiaineisto kumoaa tämän. Suoran kulmakerroin olisi $0{,}40\\,\\text{m/s}$, ja keskimääräinen poikkeama kasvaisi arvoon $0{,}38\\,\\text{m}$, noin kolminkertaiseksi parhaaseen suoraan verrattuna ($0{,}12\\,\\text{m}$). Yksi piste sisältää oman virheensä, eikä sen pitäisi ratkaista suoraa yksin."
         }
       ]
     },
@@ -250,7 +255,7 @@
         "Selitin, että poikkeama kasvaa, kun suora siirtyy pois pisteiden joukon keskeltä.",
         "Tulkitsin kulmakertoimen (nopeus) ja vakiotermin (tyhjän lasin massa) fysikaalisesti.",
         "Totesin, että suora ei kulje jokaisen pisteen kautta mutta sovitus on silti hyvä, koska pisteitä on suunnilleen yhtä monta suoran ylä- ja alapuolella pienimmällä $d$:n arvolla.",
-    "Kokeen 3 osalta totesin, että suora ei sovi, kun poikkeamat ovat systemaattisia (päissä ylä-, keskellä alapuolella tai päinvastoin), vaikka $d$ olisi pienin."
+        "Kokeen 3 osalta totesin, että suora ei sovi, kun poikkeamat ovat systemaattisia (päissä ylä-, keskellä alapuolella tai päinvastoin), vaikka $d$ olisi pienin."
       ]
     },
     {
