@@ -1,23 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 931bf3afcaeb43b5
+CONTENT-HASH: 7bddc94e2f58dc55
 
-Full review, round 1 (unit texts, inquiry, teacher.md, Sovella set, answers.py, figures.py).
+Delta review of the added tasks s10-s16 only (tasks.json, solutions.md, answers.py). The rest of the unit (unit.md, inquiry, tasks s1-s9) is unchanged: the diff against origin/main shows only the tasks.json intro (nine to sixteen tasks), the added s10-s16 blocks and the review notes. No SCOPE line: the earlier passed version is not in git history. This fi-easy version carries the same physics as fi: every number in the task texts, answers and solutions of s10-s16 matches fi (token-by-token comparison), point splits and tolerances are identical, and the direction statements (clockwise from above; current away from the viewer) match.
 
 ## Blocking
 None.
 
 ## Polish
-1. s7 a (tasks.json hint 2 and rubric, solutions.md Periaate and Kaava): the circumference is named $\ell$ in Annettu and the hint, but the formula is written $s = Nl$, $v = \tfrac{Nl}{t}$. Write $N\ell$, as elsewhere (fi too).
-2. unit.md, derivation of the line loss: "Tehonkulutus johtimessa on $P = UI$" reads as if the line uses up $P$; "Siirrettävä teho" would match the next sentence (fi too).
+1. s16 b Järkevyys: "noin 3 % vapaan pudotuksen loppunopeudesta, mikä vastaa aikojen suhdetta 0,45/6,8" is loose. 0,147/4,43 = 3,3 %, but 0,45/6,8 = 6,6 %: the free-fall final speed is twice the mean speed. The numbers are right, only the "vastaa" link is wrong.
+2. s14 d: t = 2,0 ms has two significant figures, so 191 V (three) is justified only by 230 V. The tolerance accepts 1,9*10^2 V.
+3. s12 a/s13 a: a rubric criterion asks for a remark the task does not ask for (v is independent of mass and charge; the origin-line reason). Not blocking.
 
 ## Checked
-- One script recomputed every number from the task data: s1–s9 answers and quoted intermediates, hook and figure "siirto" (174 A, 15 kW, 38 %, 2,0 W), Tutki (18,69 / 34,62 mW, 117,7 mJ, 0,45 s), virhe-siirto, siipi, Sirius, ikkuna, öljy, lt-5, the transformer check and their mistake values, teacher.md (13 A). All agree.
-- s3: my least-squares fit of B against 1/r gives k = 2,421 µT·m, b = 10,5 µT and µ₀ = 1,268·10⁻⁶. The two points read from the line, tolerance 4 % and the accepted range 1,22–1,32 are consistent. The finite-wire factor at 0,50 m is 0,89, so "liian suuri arvo" is right.
-- s4: primary rainbow angles 42,4° (red) and 40,6° (violet); CD 24,0° and 14,5°. Soap film: one phase flip, so the thin film is dark. s5: uncertainty range 529,6–534,8 nm; θ₃ = 73°, x₃ = 2,7 m. s8: the fit of fy7-10/fit gives slope 1,49 and passes through (0,30; 0,44) and (0,60; 0,89). fy7-7/trace, fy7-2/track-sign and fy7-5/flux-task-2 match the texts.
-- Lenz and signs: lt-3, s9 c (e = +2,4 V, then −1,8 V; zero flux at 0,25 s does not reverse the current) and the jumping ring. The new putki-ennuste has exactly one correct option, and its feedback is right. The terminal-velocity assumption is now stated.
-- Every part's criteria sum to its points (15 each, s3 20, s9 12; 137 total). Answers, tolerances, mistakes, points, units and correct options are identical to fi in tasks.json and inquiry.json.
-- Scope is FY7 plus earlier courses (dB from FY5). Relativity is only noted as a limit (s7 b, e). The CERN figures in s7 are cited with a date.
-- Hash checked at start and end.
-
-## Scores
-Physics accuracy 5/5 · Quantitative 5/5 · Assessment correctness 5/5 · Internal consistency 4/5 · Scope 5/5
+One script recomputed every s10-s16 value from the task data:
+- s10: e = 0,16 V, I = 0,32 A, F = 32 mN, P = Fv = e^2/R = 51 mW. Clockwise from above is right (flux up and growing, induced field down); the force opposes the motion.
+- s11: v = 0,99 and 2,8 m/s; the six speeds; sum vU = 9,49 and sum v^2 = 23,54, so k = 0,403 V s/m; 8,06 microWb (8,1); ratios 0,42 to 0,39 fall systematically; 1,79 V at 1 m (an extrapolation, flagged as unreliable).
+- s12: E = 45 kV/m, v = 150 km/s (0,05 % of c), r20 = 62,2 mm, diameter difference 12,4 mm. The selector argument holds.
+- s13: k = 0,914 g/A (sums 20,79 and 22,75), B = 0,179 T and 0,195 T (+9 %). Direction: B to the right, the force on the wire is downward (the reading falls, Newton III), so the current is away from the viewer; I checked with F = I l x B.
+- s14: 125 Hz, 17,0 V, 12,0 V, 12,0 W, 24,1 W, 325 V, 191 V (36 degrees).
+- s15: N2 = 100, P = 10 W, P_in = 11,96 W, eta = 83,6 %, 325 V, 73,5 mA, and P = (1/2)u0 i0 = 11,96 W. The ideal-turns-ratio assumption is stated.
+- s16: free fall 0,452 s (the plastic tube's 0,45 s agrees), v = 0,147 m/s, P = 17,3 mW, 6,8/0,45 = 15. The Lenz argument is right (the flux grows below the magnet and falls above it), as are the slit tube and the reversed magnet.
+- Tolerances accept the rounded model answers. Criteria sum to each part's points. Hyväksytään myös is present. The scope is FY7 and earlier tools. No data presented as measured is invented: the sources are marked "example".
+- `python3 scripts/practice.py check units/fy9-magnetismi-valo` returns OK for fi, en and fi-easy (16 tasks, 247 points). The hash was the same at the start and the end.

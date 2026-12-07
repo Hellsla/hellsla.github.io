@@ -1,33 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: e1f2d294da4b0c0e
+CONTENT-HASH: 4954bb5e643877f8
 
-Full review, round 1: unit.md, inquiry.json, teacher.md, exit-ticket.json, sovella/tasks.json, solutions.md, answers.py, figures.py. One independent script recomputed every number. The task figures (fy7-7/trace, fy7-2/track-sign, fy7-10/fit, fy7-5/flux-task-2) were checked against their catalogue data.
+Delta review of the added tasks s10-s16 only (tasks.json, solutions.md, answers.py). The rest of the unit (unit.md, inquiry, tasks s1-s9) is unchanged: the diff against origin/main shows only the tasks.json intro (nine to sixteen tasks), the added s10-s16 blocks and the review notes. No SCOPE line: the earlier passed version is not in git history.
 
 ## Blocking
 None.
 
 ## Polish
-1. inquiry `siipi`: the mistake value $0{,}1095\,\text{V}$ uses $14\,\mu\text{T}$. A student who works out $\sqrt{52^2-50^2} = 14{,}3\,\mu\text{T}$ gets $0{,}112\,\text{V}$, which is 2 % away and may not get this feedback. Use 0.1117, or keep both values.
-2. s7 a: hint 2 writes kehän pituus $\ell$ but $s = Nl$. The solution's Annettu has $\ell$, but its Periaate and Kaava have $Nl$. Use $\ell$ everywhere, as this round did elsewhere.
-3. Tutki model answer: "Kuparin resistiivisyys on pienempi … joten jarrutus voimakkaampi" holds only if the walls are equally thick (only the diameters are said to be the same). Add "yhtä paksut seinämät" to the data or the sentence.
-4. unit.md Virheet "Pieni kulma hilassa" uses $\theta$, but the formula block's hilayhtälö uses $\alpha$. The prior list, lt-6 and s5 use $\theta$ and $k$. The new note covers $n$/$k$; the angle symbol could match too.
-5. s3 c Vastaus: "kolme merkitsevää numeroa kuten … kuvaajalta luetut arvot". The read value $23\,\mu\text{T}$ has two. The rubric's accepted range $1{,}22$–$1{,}32$ is right; only the stated reason is loose.
+1. s16 b Järkevyys: "noin 3 % vapaan pudotuksen loppunopeudesta, mikä vastaa aikojen suhdetta 0,45/6,8" is loose. 0,147/4,43 = 3,3 %, but 0,45/6,8 = 6,6 %: the free-fall final speed is twice the mean speed. The numbers are right, only the "vastaa" link is wrong.
+2. s14 d: t = 2,0 ms has two significant figures, so 191 V (three) is justified only by 230 V. The tolerance accepts 1,9*10^2 V.
+3. s12 a/s13 a: a rubric criterion asks for a remark the task does not ask for (v is independent of mass and charge; the origin-line reason). Not blocking.
 
 ## Checked
-- Delta since 601ff325: the $\ell$ notation and $u_0$ symbols are consistent. The $n$-kertaluku note is correct. putki-ennuste has exactly one correct option, and every distractor's feedback is right (eddy currents, Lenz, a slit breaks the current loop). Tutki: the constant-speed assumption is now stated as an assumption. It is physical: $\tau = v/g \approx 16\,\text{ms}$, so the magnet reaches steady speed almost at once.
-- Recomputed and matching: hook ($174\,\text{A}$, $15{,}1\,\text{kW}$, $37{,}8\,\%$; $2{,}0\,\text{A}$, $2{,}0\,\text{W}$); lt-5 ($41{,}1^\circ$, $1{,}164$); Tutki ($18{,}69$, $34{,}62\,\text{mW}$, $0{,}45\,\text{s}$, $0{,}15\,\text{mJ}$); power line ($455\,\text{A}$, $826\,\text{kW}$, $1{,}65\,\%$, $3{,}0\,\text{GW}$); $8{,}5\,\text{V}$; siipi $0{,}391\,\text{V}$; Sirius $9925\,\text{K}$; ikkuna $3{,}42\,\text{m}$; öljy $580\,\text{nm}$ (one phase reversal, correct); transformer $0{,}24\,\text{A}$; exit ticket $2{,}42$; teacher $12{,}5 \approx 13\,\text{A}$.
-- s1–s9: every answer and intermediate value matches, including:
-  - rainbow $42{,}4^\circ$ / $40{,}6^\circ$ (my own minimum-deviation computation);
-  - CD angles $24^\circ$ / $14{,}5^\circ$;
-  - s3 least squares $k = 2{,}421\,\mu\text{T}\cdot\text{m}$, $b = 10{,}5\,\mu\text{T}$; the read points lie on the drawn line to within $0{,}5\,\mu\text{T}$;
-  - s3 d: the finite-wire correction (factor 0,89) points the way the text says;
-  - s5 ranges $529{,}6$–$534{,}8\,\text{nm}$, $x_3 = 2{,}66\,\text{m}$;
-  - s6 relativistic $v$ only 0,5 % below the classical value;
-  - s7 rounding interval contains $c$;
-  - fy7-10/fit slope 1,49 through $(0{,}30;\,0{,}44)$ and $(0{,}60;\,0{,}89)$.
-- Directions: the right-hand rule in `rata`, lt-3 (S pole facing the magnet), the hopping ring, and the s9 Lenz signs with no reversal at $\Phi = 0$.
-- Scope: all FY7 with FY1/FY4–FY6 tools. The LHC part avoids relativistic formulas and says why the classical formula fails.
-- Assessment: one correct option each; criteria add up to each part's points; total 137 matches teacher.md. Hyväksytään myös covers the alternative methods.
-
-## Scores
-Physics accuracy 5/5 · Quantitative 5/5 · Internal consistency 4/5 · Assessment 5/5
+One script recomputed every s10-s16 value from the task data:
+- s10: e = 0,16 V, I = 0,32 A, F = 32 mN, P = Fv = e^2/R = 51 mW. Clockwise from above is right (flux up and growing, induced field down); the force opposes the motion.
+- s11: v = 0,99 and 2,8 m/s; the six speeds; sum vU = 9,49 and sum v^2 = 23,54, so k = 0,403 V s/m; 8,06 microWb (8,1); ratios 0,42 to 0,39 fall systematically; 1,79 V at 1 m (an extrapolation, flagged as unreliable).
+- s12: E = 45 kV/m, v = 150 km/s (0,05 % of c), r20 = 62,2 mm, diameter difference 12,4 mm. The selector argument holds.
+- s13: k = 0,914 g/A (sums 20,79 and 22,75), B = 0,179 T and 0,195 T (+9 %). Direction: B to the right, the force on the wire is downward (the reading falls, Newton III), so the current is away from the viewer; I checked with F = I l x B.
+- s14: 125 Hz, 17,0 V, 12,0 V, 12,0 W, 24,1 W, 325 V, 191 V (36 degrees).
+- s15: N2 = 100, P = 10 W, P_in = 11,96 W, eta = 83,6 %, 325 V, 73,5 mA, and P = (1/2)u0 i0 = 11,96 W. The ideal-turns-ratio assumption is stated.
+- s16: free fall 0,452 s (the plastic tube's 0,45 s agrees), v = 0,147 m/s, P = 17,3 mW, 6,8/0,45 = 15. The Lenz argument is right (the flux grows below the magnet and falls above it), as are the slit tube and the reversed magnet.
+- Tolerances accept the rounded model answers. Criteria sum to each part's points. Hyväksytään myös is present. The scope is FY7 and earlier tools. No data presented as measured is invented: the sources are marked "example".
+- `python3 scripts/practice.py check units/fy9-magnetismi-valo` returns OK for fi, en and fi-easy (16 tasks, 247 points). The hash was the same at the start and the end.
