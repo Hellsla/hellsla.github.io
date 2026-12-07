@@ -333,7 +333,7 @@ def mittaus():
 
 
 # Kuvavaihtoehdot (work queue 61.2), inquiry `kertaus`: the same box at rest on the same 30 degree plank; the options differ only in the
-# direction of one arrow from the box's centre, drawn the same length. No other forces, no angle marks, nothing says which is right.
+# direction of one arrow from the contact point on the plank, drawn the same length. No other forces, no angle marks, nothing says which is right.
 def _opt_n(fid, label, vec):
     f = Fig(fid, 340, label)
     deg = 30.0
@@ -341,6 +341,8 @@ def _opt_n(fid, label, vec):
     plank(f, x0, y0, 440, deg)
     c = box_on_slope(f, x0, y0, 220, 100, 64, deg)
     L = 120
+    pv = (-_dir(deg)[1], -_dir(deg)[0])                                 # out of the plank, figure coordinates (y down)
+    c = (c[0] - 32 * pv[0], c[1] - 32 * pv[1])                          # the arrow starts at the contact point on the plank (the middle of the box's bottom face)
     ex, ey = c[0] + L * vec[0], c[1] + L * vec[1]
     f.arrow(c[0], c[1], ex, ey, FORCE, 4, 16)
     f.circle(c[0], c[1], 5, INK)
@@ -352,17 +354,17 @@ _T = _dir(30.0)
 
 
 def opt_n_perp():
-    return _opt_n("fy46-opt-n-perp", "Vaihtoehto: laatikko on paikallaan lankulla, ja laatikon keskipisteestä lähtee yksi nuoli N kohtisuoraan "
+    return _opt_n("fy46-opt-n-perp", "Vaihtoehto: laatikko on paikallaan lankulla, ja laatikon alapinnan keskikohdasta lankun pinnalta lähtee yksi nuoli N kohtisuoraan "
                   "lankun pintaa vastaan pinnasta poispäin.", (-_T[1], -_T[0]))
 
 
 def opt_n_up():
-    return _opt_n("fy46-opt-n-up", "Vaihtoehto: laatikko on paikallaan lankulla, ja laatikon keskipisteestä lähtee yksi nuoli N pystysuoraan ylös.",
+    return _opt_n("fy46-opt-n-up", "Vaihtoehto: laatikko on paikallaan lankulla, ja laatikon alapinnan keskikohdasta lankun pinnalta lähtee yksi nuoli N pystysuoraan ylös.",
                   (0.0, -1.0))
 
 
 def opt_n_along():
-    return _opt_n("fy46-opt-n-along", "Vaihtoehto: laatikko on paikallaan lankulla, ja laatikon keskipisteestä lähtee yksi nuoli N lankun "
+    return _opt_n("fy46-opt-n-along", "Vaihtoehto: laatikko on paikallaan lankulla, ja laatikon alapinnan keskikohdasta lankun pinnalta lähtee yksi nuoli N lankun "
                   "suuntaisesti rinnettä ylös.", (_T[0], -_T[1]))
 
 
@@ -384,8 +386,8 @@ REUSE = {
     "valitse-c": "safe: a wrong option (friction missing) for diagram selection",
     "valitse-d": "safe: a wrong option (weight perpendicular to the slope) for diagram selection",
     "malli-veto": "reveals: the model diagram of a box pulled up a slope at constant velocity (shown after the attempt)",
-    "opt-n-perp": "safe: one option of the incline task (an arrow N from the box centre), no verdict",
-    "opt-n-up": "safe: one option of the incline task (an arrow N from the box centre), no verdict",
-    "opt-n-along": "safe: one option of the incline task (an arrow N from the box centre), no verdict",
+    "opt-n-perp": "safe: one option of the incline task (an arrow N from the contact point on the plank), no verdict",
+    "opt-n-up": "safe: one option of the incline task (an arrow N from the contact point on the plank), no verdict",
+    "opt-n-along": "safe: one option of the incline task (an arrow N from the contact point on the plank), no verdict",
     "mittaus": "safe: measured friction against normal force, points only, no fitted line",
 }
