@@ -72,6 +72,7 @@
       "id": "pred-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: elastic collision",
       "justify": true,
       "reveal": {
@@ -82,15 +83,18 @@
       "choices": [
         {
           "text": "Cart 1 stops, and cart 2 moves on at $0.60\\,\\text{m/s}$.",
+          "figure": "fy4-10/opt-stop",
           "correct": true,
           "feedback": "Correct. In the model's values cart 1 stops and cart 2 moves on at $0.60\\,\\text{m/s}$. Carts of equal mass exchange velocities: only then are both the momentum, $0.240\\,\\text{kg}\\cdot\\text{m/s}$, and the kinetic energy, $0.072\\,\\text{J}$, conserved."
         },
         {
           "text": "Both carts move on forwards at $0.30\\,\\text{m/s}$.",
+          "figure": "fy4-10/opt-together",
           "feedback": "The momentum would be conserved, but the kinetic energy would be halved, as in a perfectly inelastic collision. The spring bumper gives back the energy it received when compressed. In the model's values cart 1 stops and cart 2 moves on at $0.60\\,\\text{m/s}$."
         },
         {
           "text": "Cart 1 bounces back at $0.60\\,\\text{m/s}$, and cart 2 stays in place.",
+          "figure": "fy4-10/opt-back",
           "feedback": "Then the momentum would change direction: before $+0.240\\,\\text{kg}\\cdot\\text{m/s}$, after $-0.240\\,\\text{kg}\\cdot\\text{m/s}$, even though the external forces cancel each other. In addition, cart 2 gets its motion from the push of the spring. In the model's values cart 1 stops and cart 2 moves on at $0.60\\,\\text{m/s}$."
         }
       ]
@@ -99,6 +103,7 @@
       "id": "pred-3",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 3: explosion",
       "optional": true,
       "justify": true,
@@ -110,15 +115,18 @@
       "choices": [
         {
           "text": "The lighter cart 2 moves twice as fast as cart 1.",
+          "figure": "fy4-10/opt-fast2",
           "correct": true,
           "feedback": "Correct. In the model's values cart 1 moves at $0.63\\,\\text{m/s}$ to the left and cart 2 at $1.26\\,\\text{m/s}$ to the right. The momenta $\\mp 0.253\\,\\text{kg}\\cdot\\text{m/s}$ are equally large and opposite, so the total momentum stays zero."
         },
         {
           "text": "The carts move equally fast, because the spring pushes both with an equally large force.",
+          "figure": "fy4-10/opt-equal",
           "feedback": "The spring pushes both with an equally large force for the same time, so the carts get equally large impulses and equally large momenta. The same momentum gives the lighter cart a greater velocity. In the model's values the velocities are $0.63\\,\\text{m/s}$ and $1.26\\,\\text{m/s}$."
         },
         {
           "text": "The heavier cart 1 moves faster, because it has more momentum.",
+          "figure": "fy4-10/opt-fast1",
           "feedback": "The total momentum of a system at rest is zero, so the momenta of the carts are equally large and opposite afterwards too. The heavier cart gets a smaller velocity from the same momentum: in the model's values $0.63\\,\\text{m/s}$, while the lighter one gets $1.26\\,\\text{m/s}$."
         }
       ]

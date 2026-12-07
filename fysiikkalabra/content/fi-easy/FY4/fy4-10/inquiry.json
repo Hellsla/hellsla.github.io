@@ -72,6 +72,7 @@
       "id": "pred-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: kimmoisa törmäys",
       "justify": true,
       "reveal": {
@@ -82,15 +83,18 @@
       "choices": [
         {
           "text": "Vaunu 1 pysähtyy, ja vaunu 2 jatkaa nopeudella $0{,}60\\,\\text{m/s}$.",
+          "figure": "fy4-10/opt-stop",
           "correct": true,
           "feedback": "Oikein. Mallin arvoissa vaunu 1 pysähtyy ja vaunu 2 jatkaa nopeudella $0{,}60\\,\\text{m/s}$. Samanmassaiset vaunut vaihtavat nopeuksia. Vain silloin sekä liikemäärä $0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ että liike-energia $0{,}072\\,\\text{J}$ säilyvät."
         },
         {
           "text": "Molemmat vaunut jatkavat eteenpäin nopeudella $0{,}30\\,\\text{m/s}$.",
+          "figure": "fy4-10/opt-together",
           "feedback": "Liikemäärä säilyisi, mutta liike-energia puolittuisi, kuten täysin kimmottomassa törmäyksessä. Jousipuskuri kuitenkin palauttaa energian, jonka se sai puristuessaan. Mallin arvoissa vaunu 1 pysähtyy ja vaunu 2 jatkaa nopeudella $0{,}60\\,\\text{m/s}$."
         },
         {
           "text": "Vaunu 1 kimpoaa takaisin nopeudella $0{,}60\\,\\text{m/s}$, ja vaunu 2 jää paikalleen.",
+          "figure": "fy4-10/opt-back",
           "feedback": "Silloin liikemäärä vaihtaisi suuntaa: ennen $+0{,}240\\,\\text{kg}\\cdot\\text{m/s}$, jälkeen $-0{,}240\\,\\text{kg}\\cdot\\text{m/s}$. Ulkoiset voimat kuitenkin kumoavat toisensa. Lisäksi vaunu 2 saa jousen työnnöstä liikettä. Mallin arvoissa vaunu 1 pysähtyy ja vaunu 2 jatkaa nopeudella $0{,}60\\,\\text{m/s}$."
         }
       ]
@@ -99,6 +103,7 @@
       "id": "pred-3",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 3: räjähdys",
       "optional": true,
       "justify": true,
@@ -110,15 +115,18 @@
       "choices": [
         {
           "text": "Kevyempi vaunu 2 liikkuu kaksi kertaa niin nopeasti kuin vaunu 1.",
+          "figure": "fy4-10/opt-fast2",
           "correct": true,
           "feedback": "Oikein. Mallin arvoissa vaunu 1 liikkuu $0{,}63\\,\\text{m/s}$ vasemmalle ja vaunu 2 $1{,}26\\,\\text{m/s}$ oikealle. Liikemäärät $\\mp 0{,}253\\,\\text{kg}\\cdot\\text{m/s}$ ovat yhtä suuret ja vastakkaissuuntaiset. Siksi kokonaisliikemäärä pysyy nollana."
         },
         {
           "text": "Vaunut liikkuvat yhtä nopeasti. Jousi työntää molempia yhtä suurella voimalla.",
+          "figure": "fy4-10/opt-equal",
           "feedback": "Jousi työntää molempia yhtä suurella voimalla yhtä kauan. Vaunut saavat siis yhtä suuret impulssit ja yhtä suuret liikemäärät. Yhtä suuri liikemäärä antaa kevyemmälle vaunulle suuremman nopeuden. Mallin arvoissa nopeudet ovat $0{,}63\\,\\text{m/s}$ ja $1{,}26\\,\\text{m/s}$."
         },
         {
           "text": "Raskaampi vaunu 1 liikkuu nopeammin, koska sillä on enemmän liikemäärää.",
+          "figure": "fy4-10/opt-fast1",
           "feedback": "Levossa olevan systeemin kokonaisliikemäärä on nolla. Vaunujen liikemäärät ovat siis jälkeenkin yhtä suuret ja vastakkaissuuntaiset. Raskaampi vaunu saa samasta liikemäärästä pienemmän nopeuden. Mallin arvoissa se on $0{,}63\\,\\text{m/s}$, kun kevyempi saa $1{,}26\\,\\text{m/s}$."
         }
       ]

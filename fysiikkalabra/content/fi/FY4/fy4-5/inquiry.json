@@ -22,6 +22,7 @@
       "id": "kertaus",
       "stage": "herata",
       "type": "choice",
+      "layout": "figures",
       "title": "Kertaa: liukuva pulkka",
       "optional": true,
       "fbd": "identify",
@@ -29,15 +30,18 @@
       "choices": [
         {
           "text": "Paino, jään tukivoima ja jään pieni kitkavoima.",
+          "figure": "fy4-5/opt-glide-plain",
           "correct": true,
           "feedback": "Oikein. Pulkkaan vaikuttavat vain kappaleet, jotka koskettavat sitä tai vetävät sitä: Maa ja jää. Lapsi ei enää vedä narusta, joten narun voima loppui, kun hän päästi irti. Luvussa *Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki* opit, että liike jatkuu ilman eteenpäin vetävää voimaa."
         },
         {
           "text": "Paino, jään tukivoima, kitkavoima ja eteenpäin vievä narun voima.",
+          "figure": "fy4-5/opt-glide-rope",
           "feedback": "Narun voima vaikutti vain sen ajan, kun lapsi veti narusta. Liukuvaan pulkkaan ei vaikuta mikään kappale eteenpäin. Pulkka liikkuu, koska sillä on nopeus, ei siksi, että jokin vetäisi sitä."
         },
         {
           "text": "Vain paino ja eteenpäin vievä voima, koska jää ei vaikuta liukuvaan pulkkaan.",
+          "figure": "fy4-5/opt-glide-drive",
           "feedback": "Pulkka ei vajoa jään läpi, joten jää tukee sitä: vaakasuoralla jäällä tukivoima on yhtä suuri kuin paino. Eteenpäin vievää voimaa ei ole, koska mikään kappale ei vedä eikä työnnä pulkkaa liu'un aikana."
         }
       ]
@@ -46,6 +50,7 @@
       "id": "pred-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: tukivoima vinossa vedossa",
       "justify": true,
       "reveal": {
@@ -57,15 +62,18 @@
       "choices": [
         {
           "text": "$N$ on yhtä suuri kuin $G$, koska pulkka ei liiku pystysuunnassa.",
+          "figure": "fy4-5/opt-normal-equal",
           "feedback": "Pystysuuntaisten voimien summa on nolla, mutta pystysuunnassa vaikuttavat kaksi voimaa ja narun voiman pystykomponentti: paino alas, tukivoima ylös ja pystykomponentti ylös. Mallin arvoissa kulmalla $30^\\circ$ paino on $196\\,\\text{N}$ ja tukivoima vain $146\\,\\text{N}$."
         },
         {
           "text": "$N$ on pienempi kuin $G$.",
+          "figure": "fy4-5/opt-normal-less",
           "correct": true,
           "feedback": "Oikein. Narun voiman pystykomponentti kannattelee osan painosta, joten jään tarvitsee tukea vähemmän. Mallin arvoissa kulmalla $30^\\circ$ tukivoima on $146\\,\\text{N}$ ja paino $196\\,\\text{N}$: erotus $50\\,\\text{N}$ on juuri narun voiman pystykomponentti."
         },
         {
           "text": "$N$ on suurempi kuin $G$, koska veto painaa pulkkaa jäätä vasten.",
+          "figure": "fy4-5/opt-normal-more",
           "feedback": "Ylöspäin vinosti vetävä naru nostaa pulkkaa eikä paina sitä jäätä vasten. Mallin arvoissa tukivoima pienenee, kun kulma kasvaa: $196\\,\\text{N}$ vaakasuoralla vedolla ja $146\\,\\text{N}$ kulmalla $30^\\circ$. Painaminen tapahtuu vinossa *työnnössä*, jossa voima osoittaa alaspäin."
         }
       ]

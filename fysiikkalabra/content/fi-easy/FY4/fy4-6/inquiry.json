@@ -22,21 +22,25 @@
       "id": "kertaus",
       "stage": "herata",
       "type": "choice",
+      "layout": "figures",
       "title": "Kertaa: tukivoima rinteellä",
       "optional": true,
       "prompt": "Laatikko on paikallaan kaltevalla lankulla. Mihin suuntaan lankun tukivoima $\\overline{N}$ osoittaa laatikkoon? (Tukivoima on voima, jolla alusta työntää laatikkoa.)",
       "choices": [
         {
           "text": "Kohtisuoraan lankun pintaa vastaan, pinnasta poispäin.",
+          "figure": "fy4-6/opt-n-perp",
           "correct": true,
           "feedback": "Oikein. Tukivoima on aina kohtisuorassa kosketuspintaa vastaan, kuten opit luvussa *Voimakuvio ja voimien yhteisvaikutus*. Rinteellä pinta on vinossa. Siksi tukivoima on kallellaan eikä pystysuora."
         },
         {
           "text": "Suoraan ylöspäin, painoa vastakkaiseen suuntaan.",
+          "figure": "fy4-6/opt-n-up",
           "feedback": "Tukivoima on kohtisuorassa kosketuspintaa vastaan. Vain vaakasuoralla alustalla se osoittaa suoraan ylös. Rinteellä pinta on vinossa, joten tukivoimakin on vinossa."
         },
         {
           "text": "Lankun suuntaisesti ylös rinnettä, liukumista vastaan.",
+          "figure": "fy4-6/opt-n-along",
           "feedback": "Pinnan suuntainen voima on kitka, ei tukivoima. Tukivoima on kohtisuorassa pintaa vastaan. Se työntää laatikkoa poispäin pinnasta."
         }
       ]

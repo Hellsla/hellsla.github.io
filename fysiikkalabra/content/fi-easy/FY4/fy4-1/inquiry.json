@@ -48,6 +48,7 @@
       "id": "pred-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: kaksi eri nopeutta",
       "justify": true,
       "reveal": {
@@ -58,19 +59,23 @@
       "choices": [
         {
           "text": "Molemmat suorat lähtevät origosta, ja B:n suora nousee loivemmin kuin A:n suora.",
+          "figure": "fy4-1/opt-b-gentler",
           "feedback": "Loivempi suora tarkoittaisi, että paikka muuttuu hitaammin. Mallin arvoissa B on hetkellä $10\\,\\text{s}$ paikassa $40\\,\\text{m}$ ja A paikassa $20\\,\\text{m}$. B:n paikka kasvaa siis nopeammin. Sen suora on jyrkempi."
         },
         {
           "text": "Molemmat suorat lähtevät origosta, ja B:n suora nousee jyrkemmin kuin A:n suora.",
+          "figure": "fy4-1/opt-b-steeper",
           "feedback": "Mallin arvot tukevat tätä. Molemmat kärryt ovat hetkellä 0 paikassa $0$. Hetkellä $10\\,\\text{s}$ kärry A on paikassa $20\\,\\text{m}$ ja kärry B paikassa $40\\,\\text{m}$. Nopeus on kuvaajan kulmakerroin. Nopeampi kärry saa siis jyrkemmän suoran.",
           "correct": true
         },
         {
           "text": "Molemmat suorat lähtevät origosta ja ovat yhtä jyrkät, koska kärryt lähtevät yhtä aikaa.",
+          "figure": "fy4-1/opt-same",
           "feedback": "Yhteinen lähtöpiste ei tee suorista yhtä jyrkkiä. Jyrkkyys on kulmakerroin eli nopeus. Mallin arvoissa B etenee $4{,}0\\,\\text{m}$ sekunnissa ja A $2{,}0\\,\\text{m}$ sekunnissa. Suorat erkanevat siis toisistaan."
         },
         {
           "text": "Molemmat suorat lähtevät origosta ja ovat yhtä jyrkät, mutta B:n suora ulottuu ylemmäs.",
+          "figure": "fy4-1/opt-b-longer",
           "feedback": "Jos suorat olisivat yhtä jyrkät, ne olisivat joka hetki samalla korkeudella. Suora ulottuu ylemmäs juuri siksi, että se on jyrkempi. B:n paikka kasvaa nopeammin kuin A:n."
         }
       ]

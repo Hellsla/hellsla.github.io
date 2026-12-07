@@ -22,21 +22,25 @@
       "id": "kertaus",
       "stage": "herata",
       "type": "choice",
+      "layout": "figures",
       "title": "Recall: the normal force on a slope",
       "optional": true,
       "prompt": "A box is at rest on an inclined plank. In which direction does the normal force $\\overline{N}$ of the plank act on the box?",
       "choices": [
         {
           "text": "Perpendicular to the surface of the plank, away from the surface.",
+          "figure": "fy4-6/opt-n-perp",
           "correct": true,
           "feedback": "Correct. The normal force is always perpendicular to the surface of contact, as you learned in the chapter *Free-body diagrams and the combined effect of forces*. On a slope it is therefore tilted and not vertical."
         },
         {
           "text": "Straight up, opposite to the weight.",
+          "figure": "fy4-6/opt-n-up",
           "feedback": "The normal force is perpendicular to the surface of contact. Only on a horizontal surface does it point straight up. On a slope the surface is slanted, so the normal force is slanted too."
         },
         {
           "text": "Along the plank, up the slope, against the sliding.",
+          "figure": "fy4-6/opt-n-along",
           "feedback": "A force parallel to the surface is friction, not the normal force. The normal force is perpendicular to the surface and pushes the box away from it."
         }
       ]

@@ -107,6 +107,7 @@
       "id": "pred-3",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 3: the lead of the cyclist",
       "justify": true,
       "reveal": {
@@ -117,19 +118,23 @@
       "choices": [
         {
           "text": "The lead decreases all the time, because the car accelerates and the cyclist does not accelerate at all.",
+          "figure": "fy4-12/opt-lead-down",
           "feedback": "The car accelerates, but it starts from rest and is at first slower than the cyclist. Then the cyclist increases the lead: with the values of the model the lead is $25\\,\\text{m}$ at $3.0\\,\\text{s}$, and only after that does it decrease."
         },
         {
           "text": "The lead grows first and decreases only afterwards; it is greatest when the velocities are equal.",
+          "figure": "fy4-12/opt-lead-peak",
           "feedback": "The values of the model support this: at $3.0\\,\\text{s}$ the velocities of the bodies are both $6.0\\,\\text{m/s}$ and the lead is greatest, $25\\,\\text{m}$. After that the car is faster and reduces the lead.",
           "correct": true
         },
         {
           "text": "The lead is greatest right at the start, because the car starts from rest and is then farthest from the cyclist.",
+          "figure": "fy4-12/opt-lead-start",
           "feedback": "At the start the lead is $16\\,\\text{m}$, but the car is slower and the lead still grows. With the values of the model it is greatest only at $3.0\\,\\text{s}$, when the velocities are equal."
         },
         {
           "text": "The lead stays $16\\,\\text{m}$ all the time, because the velocity of the cyclist is constant and she does not slow down.",
+          "figure": "fy4-12/opt-lead-const",
           "feedback": "The lead depends on the motions of both. Even though the velocity of the cyclist is constant, the velocity of the car changes, and so the distance between them changes all the time."
         }
       ]

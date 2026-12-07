@@ -107,6 +107,7 @@
       "id": "pred-3",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 3: pyöräilijän etumatka",
       "justify": true,
       "reveal": {
@@ -117,19 +118,23 @@
       "choices": [
         {
           "text": "Etumatka pienenee koko ajan, koska auto kiihtyy eikä pyöräilijä kiihdytä lainkaan.",
+          "figure": "fy4-12/opt-lead-down",
           "feedback": "Auto kiihtyy, mutta se lähtee levosta ja on aluksi pyöräilijää hitaampi. Silloin pyöräilijä kasvattaa etumatkaa. Mallin arvoissa etumatka on $25\\,\\text{m}$ hetkellä $3{,}0\\,\\text{s}$, ja vasta sen jälkeen se pienenee."
         },
         {
           "text": "Etumatka kasvaa ensin ja pienenee vasta sitten; suurimmillaan se on, kun nopeudet ovat yhtä suuret.",
+          "figure": "fy4-12/opt-lead-peak",
           "feedback": "Mallin arvot tukevat tätä. Hetkellä $3{,}0\\,\\text{s}$ kappaleiden nopeudet ovat molemmat $6{,}0\\,\\text{m/s}$ ja etumatka on suurimmillaan, $25\\,\\text{m}$. Sen jälkeen auto on nopeampi ja pienentää etumatkaa.",
           "correct": true
         },
         {
           "text": "Etumatka on suurimmillaan heti alussa, koska auto lähtee levosta ja on silloin kauimpana pyöräilijästä.",
+          "figure": "fy4-12/opt-lead-start",
           "feedback": "Alussa etumatka on $16\\,\\text{m}$, mutta auto on hitaampi, joten etumatka vielä kasvaa. Mallin arvoissa se on suurimmillaan vasta hetkellä $3{,}0\\,\\text{s}$, kun nopeudet ovat yhtä suuret."
         },
         {
           "text": "Etumatka pysyy koko ajan $16\\,\\text{m}$, koska pyöräilijän nopeus on vakio eikä hän hidasta.",
+          "figure": "fy4-12/opt-lead-const",
           "feedback": "Etumatkaan vaikuttavat molempien kappaleiden liikkeet. Pyöräilijän nopeus on vakio, mutta auton nopeus muuttuu. Siksi niiden välimatka muuttuu koko ajan."
         }
       ]

@@ -259,8 +259,69 @@ def ex_xt_tarra():
     return f.svg()
 
 
+# Kuvavaihtoehdot (work queue 61.2), Ennuste 2 and 3: the situation after the event; the same track, gliders, positions and
+# velocity scale in every option (150 px per m/s in Ennuste 2, 100 px in Ennuste 3); only the velocity arrows differ.
+def _after(f, x1, x2, w1, w2, v1, v2, scale):
+    """Two gliders after an event at the air track; v1, v2 in model units (positive right); an arrow per moving glider,
+    a label \\overline{v}_i = \\overline{0} for a glider at rest."""
+    y = 150
+    track(f, 30, 570, y)
+    glider(f, x1, y, w1, 48, SAND_LIGHT, "1"); glider(f, x2, y, w2, 48, ALUMINIUM, "2")
+    spring(f, x1 + w1 / 2, x2 - w2 / 2, y - 24, turns=3, amp=6)
+    for x, v, k in ((x1, v1, 1), (x2, v2, 2)):
+        if v == 0:
+            f.tex(x, y - 74, rf"\overline{{v}}_{k} = \overline{{0}}", "middle", BLUE)
+            continue
+        L = v * scale
+        f.arrow(x, y - 70, x + L, y - 70, BLUE, 4, 14)
+        f.tex(x + L + (8 if v > 0 else -8), y - 70, rf"\overline{{v}}_{k}", "start" if v > 0 else "end", BLUE)
+    return f.svg()
+
+
+def _opt_collision(fid, label, v1, v2):
+    f = Fig(fid, 200, label)
+    return _after(f, 220, 380, 100, 100, v1, v2, 150)
+
+
+def opt_stop():
+    return _opt_collision("fy410-opt-stop", "Vaihtoehto: törmäyksen jälkeen vaunu 1 on pysähtynyt, ja vaunu 2 liikkuu oikealle samalla nopeudella kuin vaunu 1 "
+                          "ennen törmäystä. Vaunujen välissä on jousipuskuri.", 0, 0.60)
+
+
+def opt_together():
+    return _opt_collision("fy410-opt-together", "Vaihtoehto: törmäyksen jälkeen molemmat vaunut liikkuvat oikealle, yhtä nopeasti ja puolta hitaammin kuin "
+                          "vaunu 1 ennen törmäystä. Vaunujen välissä on jousipuskuri.", 0.30, 0.30)
+
+
+def opt_back():
+    return _opt_collision("fy410-opt-back", "Vaihtoehto: törmäyksen jälkeen vaunu 1 liikkuu vasemmalle samalla vauhdilla kuin ennen törmäystä, ja vaunu 2 on "
+                          "levossa. Vaunujen välissä on jousipuskuri.", -0.60, 0)
+
+
+def _opt_release(fid, label, v1, v2):
+    f = Fig(fid, 200, label)
+    return _after(f, 240, 360, 110, 70, v1, v2, 100)
+
+
+def opt_fast2():
+    return _opt_release("fy410-opt-fast2", "Vaihtoehto: jousi on laukennut. Leveämpi vaunu 1 liikkuu vasemmalle ja kapeampi vaunu 2 oikealle; vaunun 2 "
+                        "nopeusnuoli on kaksi kertaa niin pitkä kuin vaunun 1.", -0.60, 1.20)
+
+
+def opt_equal():
+    return _opt_release("fy410-opt-equal", "Vaihtoehto: jousi on laukennut. Leveämpi vaunu 1 liikkuu vasemmalle ja kapeampi vaunu 2 oikealle; "
+                        "nopeusnuolet ovat yhtä pitkät.", -0.90, 0.90)
+
+
+def opt_fast1():
+    return _opt_release("fy410-opt-fast1", "Vaihtoehto: jousi on laukennut. Leveämpi vaunu 1 liikkuu vasemmalle ja kapeampi vaunu 2 oikealle; vaunun 1 "
+                        "nopeusnuoli on kaksi kertaa niin pitkä kuin vaunun 2.", -1.20, 0.60)
+
+
 FIGURES = {"hero": hero, "vuorovaikutus": vuorovaikutus, "tarra": tarra, "tyypit": tyypit,
-           "ex-vt-kaarryt": ex_vt_kaarryt, "ex-xt-tarra": ex_xt_tarra}
+           "ex-vt-kaarryt": ex_vt_kaarryt, "ex-xt-tarra": ex_xt_tarra,
+           "opt-stop": opt_stop, "opt-together": opt_together, "opt-back": opt_back,
+           "opt-fast2": opt_fast2, "opt-equal": opt_equal, "opt-fast1": opt_fast1}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "ex-vt-kaarryt": "safe: (t, v) graph of two gliders through a collision, velocities readable at grid crossings, nothing shaded",
@@ -268,4 +329,10 @@ REUSE = {
     "vuorovaikutus": "reveals: equal and opposite impulses in a collision, Δp1 = −Δp2",
     "tarra": "reveals: a perfectly inelastic collision of equal masses halves the velocity and keeps the momentum",
     "tyypit": "reveals: what happens to the momenta and to E_k in elastic, perfectly inelastic collisions and an explosion",
+    "opt-stop": "safe: one option of Ennuste 2 (glider 1 at rest, glider 2 moving right), no verdict",
+    "opt-together": "safe: one option of Ennuste 2 (both gliders moving right at half the speed), no verdict",
+    "opt-back": "safe: one option of Ennuste 2 (glider 1 moving left, glider 2 at rest), no verdict",
+    "opt-fast2": "safe: one option of Ennuste 3 (the lighter glider's arrow twice as long), no verdict",
+    "opt-equal": "safe: one option of Ennuste 3 (equal velocity arrows), no verdict",
+    "opt-fast1": "safe: one option of Ennuste 3 (the heavier glider's arrow twice as long), no verdict",
 }

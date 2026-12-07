@@ -57,21 +57,26 @@
         {
           "text": "Nopeus kasvaa aluksi nopeasti, sitten yhä hitaammin, ja asettuu lopulta vakioksi.",
           "correct": true,
-          "feedback": "Oikein. Kuvaajassa nopeus kasvaa ensin lähes $9{,}81\\,\\text{m/s}$ sekunnissa, mutta käyrä loivenee ja tasaantuu. Mallin arvoissa $60\\,\\text{kg}$:n hyppääjän nopeus asettuu noin $47{,}6\\,\\text{m/s}$:iin. Ilmanvastus kasvaa nopeuden mukana, kunnes se on yhtä suuri kuin paino."
+          "feedback": "Oikein. Kuvaajassa nopeus kasvaa ensin lähes $9{,}81\\,\\text{m/s}$ sekunnissa, mutta käyrä loivenee ja tasaantuu. Mallin arvoissa $60\\,\\text{kg}$:n hyppääjän nopeus asettuu noin $47{,}6\\,\\text{m/s}$:iin. Ilmanvastus kasvaa nopeuden mukana, kunnes se on yhtä suuri kuin paino.",
+          "figure": "fy4-14/pred-levels"
         },
         {
           "text": "Nopeus kasvaa tasaisesti $9{,}81\\,\\text{m/s}$ joka sekunti koko pudotuksen ajan.",
-          "feedback": "Näin kävisi ilman ilmaa: $40\\,\\text{s}$:ssa nopeus olisi lähes $400\\,\\text{m/s}$. Kuvaajassa nopeus kuitenkin tasaantuu, mallin arvoissa $60\\,\\text{kg}$:n hyppääjällä noin $47{,}6\\,\\text{m/s}$:iin, koska ilmanvastus kasvaa nopeuden kasvaessa ja pienentää kokonaisvoimaa."
+          "feedback": "Näin kävisi ilman ilmaa: $40\\,\\text{s}$:ssa nopeus olisi lähes $400\\,\\text{m/s}$. Kuvaajassa nopeus kuitenkin tasaantuu, mallin arvoissa $60\\,\\text{kg}$:n hyppääjällä noin $47{,}6\\,\\text{m/s}$:iin, koska ilmanvastus kasvaa nopeuden kasvaessa ja pienentää kokonaisvoimaa.",
+          "figure": "fy4-14/pred-line"
         },
         {
           "text": "Nopeus kasvaa suurimpaan arvoonsa ja alkaa sitten pienentyä.",
-          "feedback": "Kun ilmanvastus on kasvanut painon suuruiseksi, kokonaisvoima on nolla eikä nopeus enää muutu. Kun ilman tiheys on sama (mallin oletus), mikään ei kasvata ilmanvastusta painoa suuremmaksi, joten nopeus ei ala pienentyä. Kuvaajassa käyrä tasaantuu vaakasuoraksi eikä käänny alas."
+          "feedback": "Kun ilmanvastus on kasvanut painon suuruiseksi, kokonaisvoima on nolla eikä nopeus enää muutu. Kun ilman tiheys on sama (mallin oletus), mikään ei kasvata ilmanvastusta painoa suuremmaksi, joten nopeus ei ala pienentyä. Kuvaajassa käyrä tasaantuu vaakasuoraksi eikä käänny alas.",
+          "figure": "fy4-14/pred-peak"
         },
         {
           "text": "Nopeus on vakio heti hypyn alusta, koska ilmanvastus kumoaa painon.",
-          "feedback": "Hyppääjä lähtee ilman suhteen levosta (koneen vauhti jätetään huomiotta), joten hypyn alussa ilmanvastusta ei vielä ole. Silloin ainoa voima on paino, ja hyppääjä kiihtyy. Kuvaajassa nopeus kasvaa alussa jyrkästi ja tasaantuu vasta noin kymmenen sekunnin kuluttua."
+          "feedback": "Hyppääjä lähtee ilman suhteen levosta (koneen vauhti jätetään huomiotta), joten hypyn alussa ilmanvastusta ei vielä ole. Silloin ainoa voima on paino, ja hyppääjä kiihtyy. Kuvaajassa nopeus kasvaa alussa jyrkästi ja tasaantuu vasta noin kymmenen sekunnin kuluttua.",
+          "figure": "fy4-14/pred-flat"
         }
-      ]
+      ],
+      "layout": "figures"
     },
     {
       "id": "pred-2",
@@ -459,21 +464,26 @@
         {
           "text": "Häneen vaikuttavat paino ja ilmanvastus, jotka ovat yhtä suuret, joten kokonaisvoima on nolla.",
           "correct": true,
-          "feedback": "Oikein. Hyppääjään vaikuttavat Maa ja ilma. Rajanopeudella ne kumoavat toisensa, joten kiihtyvyys on nolla ja nopeus pysyy vakiona."
+          "feedback": "Oikein. Hyppääjään vaikuttavat Maa ja ilma. Rajanopeudella ne kumoavat toisensa, joten kiihtyvyys on nolla ja nopeus pysyy vakiona.",
+          "figure": "fy4-14/check-equal"
         },
         {
           "text": "Häneen vaikuttaa vain paino, koska hän putoaa tasaisella nopeudella.",
-          "feedback": "Jos häneen vaikuttaisi vain paino, kokonaisvoima ei olisi nolla ja hän kiihtyisi alaspäin. Tasainen nopeus vaatii, että ilmanvastus kumoaa painon."
+          "feedback": "Jos häneen vaikuttaisi vain paino, kokonaisvoima ei olisi nolla ja hän kiihtyisi alaspäin. Tasainen nopeus vaatii, että ilmanvastus kumoaa painon.",
+          "figure": "fy4-14/check-weight"
         },
         {
           "text": "Ilmanvastus on painoa suurempi, koska se on pysäyttänyt nopeuden kasvun.",
-          "feedback": "Jos ilmanvastus olisi painoa suurempi, kokonaisvoima osoittaisi ylös ja hyppääjä hidastuisi. Nopeuden kasvu pysähtyy, kun voimat ovat yhtä suuret."
+          "feedback": "Jos ilmanvastus olisi painoa suurempi, kokonaisvoima osoittaisi ylös ja hyppääjä hidastuisi. Nopeuden kasvu pysähtyy, kun voimat ovat yhtä suuret.",
+          "figure": "fy4-14/check-more"
         },
         {
           "text": "Häneen vaikuttavat paino, ilmanvastus ja liikkeen suuntainen voima, joka pitää hänet vauhdissa.",
-          "feedback": "Liike ei tarvitse ylläpitävää voimaa, eikä sellaiselle ole aiheuttajaa: hyppääjään vaikuttavat vain Maa ja ilma. Tasaisessa liikkeessä kokonaisvoima on nolla."
+          "feedback": "Liike ei tarvitse ylläpitävää voimaa, eikä sellaiselle ole aiheuttajaa: hyppääjään vaikuttavat vain Maa ja ilma. Tasaisessa liikkeessä kokonaisvoima on nolla.",
+          "figure": "fy4-14/check-extra"
         }
-      ]
+      ],
+      "layout": "figures"
     },
     {
       "id": "check-2",

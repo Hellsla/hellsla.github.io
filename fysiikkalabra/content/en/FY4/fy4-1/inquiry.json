@@ -48,6 +48,7 @@
       "id": "pred-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: two different velocities",
       "justify": true,
       "reveal": {
@@ -58,19 +59,23 @@
       "choices": [
         {
           "text": "Both lines start from the origin, and the line of B rises less steeply than the line of A.",
+          "figure": "fy4-1/opt-b-gentler",
           "feedback": "A less steep line would mean that the position changes more slowly. In the values of the model B is at the position $40\\,\\text{m}$ at $10\\,\\text{s}$ and A at $20\\,\\text{m}$, so the position of B grows faster and its line is steeper."
         },
         {
           "text": "Both lines start from the origin, and the line of B rises more steeply than the line of A.",
+          "figure": "fy4-1/opt-b-steeper",
           "feedback": "The values of the model support this: both carts are at the position $0$ at the moment 0, but at $10\\,\\text{s}$ cart A is at the position $20\\,\\text{m}$ and cart B at $40\\,\\text{m}$. The velocity is the slope of the graph, so the faster cart gets the steeper line.",
           "correct": true
         },
         {
           "text": "Both lines start from the origin and are equally steep, because the carts start at the same time.",
+          "figure": "fy4-1/opt-same",
           "feedback": "A common starting point does not make the lines equally steep. The steepness is the slope, that is the velocity: in the values of the model B advances $4.0\\,\\text{m}$ per second and A $2.0\\,\\text{m}$ per second, so the lines move apart."
         },
         {
           "text": "Both lines start from the origin and are equally steep, but the line of B reaches higher.",
+          "figure": "fy4-1/opt-b-longer",
           "feedback": "If the lines were equally steep, they would be at the same height at every moment. The line reaches higher precisely because it is steeper: the position of B grows faster than that of A."
         }
       ]

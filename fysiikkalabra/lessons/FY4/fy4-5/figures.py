@@ -449,10 +449,82 @@ def pick_nopeus():
                      wrong="the velocity v drawn as a force")
 
 
+# Options of the lesson's predictions (layout "figures"): the sled's force diagram, the sled a rectangle, to one scale.
+# kertaus: the sled glides alone on level ice; options differ only in the set of forces. pred-1: pulled at 30° above the horizontal
+# by a rope; options differ only in the length of N (G = 196 N, T = 100 N, so T sin 30° = 50 N).
+OP_S = 0.55
+OP_DESC = "Voimakuvio mittakaavassa: pulkka suorakulmiona vaakasuoralla jäällä. "
+
+
+def _glide(fid, label, kind):
+    f = Fig(fid, 240, OP_DESC + label, width=300)
+    cx, cy, w, h = 150, 110, 120, 44
+    G = 196.0
+    ground(f, 20, 280, cy + h / 2)
+    wrong = {"glide": None, "rope": "a rope force acts although the sled glides alone", "drive": "a forward force and no normal force or friction"}[kind]
+    d = FBD(f, OP_S, body=(cx, cy, w, h), a_dir=(-1, 0) if kind == "glide" else None, wrong=wrong)
+    d.force("G", (0, -G), (cx, cy), "gravity", lab=(18, -4))
+    if kind != "drive":
+        d.force("N", (0, G), (cx + 30, cy + h / 2), "normal", surface=0, lab=(20, -12))
+        d.force("F_mu", (-40, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, lab=(-6, -16))
+    if kind == "rope":
+        d.force("T", (60, 0), (cx + w / 2, cy), "tension", rope=(1, 0), lab=(0, -16))
+    if kind == "drive":
+        d.force("F", (60, 0), (cx + w / 2, cy), "other", lab=(0, -16))
+    d.draw()
+    return f.svg()
+
+
+def opt_glide_plain():
+    return _glide("fy45-opt-glide-plain", "Paino G keskipisteestä alas, tukivoima N alapinnasta ylös ja yhtä pitkä, ja alapinnan takakulmasta "
+                  "lyhyt kitkavoima taaksepäin.", "glide")
+
+
+def opt_glide_rope():
+    return _glide("fy45-opt-glide-rope", "Paino G alas, tukivoima N ylös ja kitkavoima taaksepäin, ja lisäksi etukyljestä narun voima T "
+                  "eteenpäin.", "rope")
+
+
+def opt_glide_drive():
+    return _glide("fy45-opt-glide-drive", "Paino G keskipisteestä alas ja etukyljestä eteenpäin voima F. Tukivoimaa ja kitkavoimaa ei ole piirretty.",
+                  "drive")
+
+
+def _angled(fid, label, N_over_G):
+    f = Fig(fid, 320, OP_DESC + label, width=300)
+    cx, cy, w, h = 140, 190, 120, 44
+    G, T, al = 196.0, 100.0, math.radians(30)
+    ground(f, 20, 280, cy + h / 2)
+    wrong = None if abs(N_over_G - 146 / 196) < 1e-9 else "N does not equal G - T sin(alpha), so the vertical forces do not balance"
+    d = FBD(f, OP_S, body=(cx, cy, w, h), a_dir=(1, 0) if wrong is None else None, wrong=wrong)
+    d.force("G", (0, -G), (cx, cy), "gravity", lab=(18, -4))
+    d.force("N", (0, G * N_over_G), (cx + 24, cy + h / 2), "normal", surface=0, lab=(20, -12))
+    d.force("T", (T * math.cos(al), T * math.sin(al)), (cx + w / 2, cy - h / 2), "tension", rope=(math.cos(al), math.sin(al)))
+    d.draw()
+    return f.svg()
+
+
+def opt_normal_equal():
+    return _angled("fy45-opt-normal-equal", "Paino G alas, narun voima T etuyläkulmasta vinosti ylös eteenpäin ja tukivoima N alapinnasta ylös; "
+                   "nuolet N ja G ovat yhtä pitkät.", 1.0)
+
+
+def opt_normal_less():
+    return _angled("fy45-opt-normal-less", "Paino G alas, narun voima T etuyläkulmasta vinosti ylös eteenpäin ja tukivoima N alapinnasta ylös; "
+                   "nuoli N on lyhyempi kuin G.", 146 / 196)
+
+
+def opt_normal_more():
+    return _angled("fy45-opt-normal-more", "Paino G alas, narun voima T etuyläkulmasta vinosti ylös eteenpäin ja tukivoima N alapinnasta ylös; "
+                   "nuoli N on pidempi kuin G.", 246 / 196)
+
+
 FIGURES = {"hero": hero, "tilanne": tilanne, "suunnat": suunnat, "komponentit": komponentit, "esimerkki": esimerkki,
            "virhe": virhe_liukuva, "hissi-a": hissi_a, "hissi-b": hissi_b, "hissi-c": hissi_c, "hissi-d": hissi_d,
            "malli-tyonto": malli_tyonto, "malli-pulkka": malli_pulkka, "malli-hissi": malli_hissi_jarru, "ruutu": ruutu, "ruutu-vinot": ruutu_vinot,
-           "pick-tasainen": pick_tasainen, "pick-pitka": pick_pitka, "pick-lisa": pick_lisa, "pick-nopeus": pick_nopeus}
+           "pick-tasainen": pick_tasainen, "pick-pitka": pick_pitka, "pick-lisa": pick_lisa, "pick-nopeus": pick_nopeus,
+           "opt-glide-plain": opt_glide_plain, "opt-glide-rope": opt_glide_rope, "opt-glide-drive": opt_glide_drive,
+           "opt-normal-equal": opt_normal_equal, "opt-normal-less": opt_normal_less, "opt-normal-more": opt_normal_more}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "tilanne": "reveals: the forces on a box pulled at an angle with friction (a theory figure)",
@@ -473,4 +545,10 @@ REUSE = {
     "pick-pitka": "safe: a wrong option of task fy4-5-L1-09 (the push drawn twice the friction)",
     "pick-lisa": "safe: a wrong option of task fy4-5-L1-09 (an extra F_k, the box's push on the pusher)",
     "pick-nopeus": "safe: a wrong option of task fy4-5-L1-09 (the velocity, a blue arrow, drawn into the force diagram as if it were a force)",
+    "opt-glide-plain": "safe: one option of the review question (a sled gliding alone), no verdict",
+    "opt-glide-rope": "safe: one option of the review question (a sled gliding alone), no verdict",
+    "opt-glide-drive": "safe: one option of the review question (a sled gliding alone), no verdict",
+    "opt-normal-equal": "safe: one option of prediction 1 (the normal force of a sled pulled at an angle), no verdict",
+    "opt-normal-less": "safe: one option of prediction 1 (the normal force of a sled pulled at an angle), no verdict",
+    "opt-normal-more": "safe: one option of prediction 1 (the normal force of a sled pulled at an angle), no verdict",
 }

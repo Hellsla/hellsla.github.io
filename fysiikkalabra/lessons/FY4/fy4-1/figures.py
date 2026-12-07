@@ -225,9 +225,47 @@ def ex_kaksi_kappaletta():
     return f.svg()
 
 
+# Kuvavaihtoehdot (work queue 61.2): the four (t,x) graph pairs of Ennuste 1. Same axes in every option; only the pair of lines differs.
+def _pair_option(fid, label, a, b, a_end, b_end, tag):
+    """Two lines from the origin, A solid and B dashed: a = slope of A (m/s), b = slope of B, a_end and b_end = last moment (s)."""
+    f = Fig(fid, 340, "(t,x)-kuvaaja mittakaavassa: vaaka-akselilla aika 0–10 sekuntia, pystyakselilla paikka 0–50 metriä kymmenen metrin välein. "
+            "Kärryn A suora on yhtenäinen viiva ja kärryn B suora katkoviiva. " + label)
+    ax = Axes(f, (96, 300), (470, 40), x=(0, 10), y=(0, 50), xticks=[2, 4, 6, 8, 10], yticks=[10, 20, 30, 40, 50],
+              xlabel=r"t\ (\text{s})", ylabel=r"x\ (\text{m})")
+    ax.line([(0, 0), (a_end, a * a_end)], COLD, 4)
+    ax.line([(0, 0), (b_end, b * b_end)], HEAT, 3, "9 7")
+    if tag == "both":
+        f.tex(ax.X(a_end) + 12, ax.Y(a * a_end), r"\text{A, B}", "start")
+    else:
+        f.tex(ax.X(a_end) + 12, ax.Y(a * a_end), r"\text{A}", "start")
+        f.tex(ax.X(b_end) + 12, ax.Y(b * b_end), r"\text{B}", "start")
+    return f.svg()
+
+
+def opt_b_gentler():
+    return _pair_option("fy41-opt-b-gentler", "Molemmat suorat lähtevät origosta ja ulottuvat hetkeen 10 s. A:n suora nousee 40 metriin ja B:n suora 20 metriin.",
+                        4, 2, 10, 10, "two")
+
+
+def opt_b_steeper():
+    return _pair_option("fy41-opt-b-steeper", "Molemmat suorat lähtevät origosta ja ulottuvat hetkeen 10 s. A:n suora nousee 20 metriin ja B:n suora 40 metriin.",
+                        2, 4, 10, 10, "two")
+
+
+def opt_same():
+    return _pair_option("fy41-opt-same", "Molemmat suorat lähtevät origosta ja ulottuvat hetkeen 10 s. Suorat osuvat päällekkäin ja nousevat 30 metriin.",
+                        3, 3, 10, 10, "both")
+
+
+def opt_b_longer():
+    return _pair_option("fy41-opt-b-longer", "Molemmat suorat lähtevät origosta ja ovat yhtä jyrkät. A:n suora ulottuu hetkeen 6 s (18 metriin) ja B:n suora hetkeen 10 s (30 metriin).",
+                        3, 3, 6, 10, "two")
+
+
 FIGURES = {"hero": hero, "displacement": displacement, "round-trip": round_trip, "graph-slope": graph_slope, "jogger-graph": jogger_graph, "pick-falling": pick_falling,
            "pick-rising": pick_rising, "pick-flat": pick_flat, "pick-origin": pick_origin,
-           "ex-kolme-osaa": ex_kolme_osaa, "ex-kaksi-kappaletta": ex_kaksi_kappaletta}
+           "ex-kolme-osaa": ex_kolme_osaa, "ex-kaksi-kappaletta": ex_kaksi_kappaletta,
+           "opt-b-gentler": opt_b_gentler, "opt-b-steeper": opt_b_steeper, "opt-same": opt_same, "opt-b-longer": opt_b_longer}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "pick-falling": "reveals: the right option of task fy4-1-L1-09 (x0 = 6 m, v = -1,0 m/s for 4 s)",
@@ -236,4 +274,8 @@ REUSE = {
     "pick-origin": "safe: a wrong option of task fy4-1-L1-09 (the start position forgotten)",
     "ex-kolme-osaa": "safe: a cart's three-part (t,x) graph, no path or mean speed marked (task fy4-1-L2-08)",
     "ex-kaksi-kappaletta": "safe: two straight (t,x) lines, no crossing or distance marked (task fy4-1-L2-09)",
+    "opt-b-gentler": "safe: one option of Ennuste 1 (two lines from the origin, B's gentler), no verdict",
+    "opt-b-steeper": "safe: one option of Ennuste 1 (two lines from the origin, B's steeper), no verdict",
+    "opt-same": "safe: one option of Ennuste 1 (two coinciding lines from the origin), no verdict",
+    "opt-b-longer": "safe: one option of Ennuste 1 (two equally steep lines, B's drawn longer), no verdict",
 }

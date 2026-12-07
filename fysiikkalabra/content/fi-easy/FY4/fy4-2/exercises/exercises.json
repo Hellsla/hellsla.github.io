@@ -56,19 +56,23 @@
       "choices": [
         {
           "text": "Länteen, koska nopeus pienenee ja kiihtyvyys osoittaa nopeuden muutoksen suuntaan.",
+          "figure": "fy4-2/pick-west",
           "feedback": "Oikein. Jarrutuksessa nopeuden muutos $\\Delta v$ on vastakkainen kuin nopeus. Kiihtyvyys osoittaa muutoksen suuntaan. Kun itään suuntautuva nopeus pienenee, kiihtyvyys osoittaa länteen.",
           "correct": true
         },
         {
           "text": "Itään, koska auto liikkuu itään ja kiihtyvyys osoittaa aina liikkeen suuntaan.",
+          "figure": "fy4-2/pick-east",
           "feedback": "Kiihtyvyys ei osoita liikkeen suuntaan vaan nopeuden muutoksen suuntaan. Jos kiihtyvyys osoittaisi itään, auton nopeus itään kasvaisi. Auto ei hidastuisi."
         },
         {
           "text": "Ei mihinkään, koska auto hidastuu eikä nopeus kasva, joten kiihtyvyys on nolla.",
+          "figure": "fy4-2/pick-zero",
           "feedback": "Kiihtyvyys on nolla vain silloin, kun nopeus ei muutu. Nopeuden pieneneminen on yhtä lailla muutosta kuin nopeuden kasvaminen. Siksi kiihtyvyys ei ole nolla."
         },
         {
           "text": "Ylöspäin, koska pysähtyvään autoon vaikuttaa painon vastavoima, joka osoittaa ylöspäin.",
+          "figure": "fy4-2/pick-up",
           "feedback": "Jarrutus on vaakasuora liike, ja nopeus muuttuu vaakasuunnassa. Kiihtyvyys osoittaa nopeuden muutoksen suuntaan. Pystysuunta ei siis tule kysymykseen."
         }
       ]

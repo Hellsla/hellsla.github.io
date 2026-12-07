@@ -56,19 +56,23 @@
       "choices": [
         {
           "text": "West, because the speed decreases and the acceleration points in the direction of the change in velocity.",
+          "figure": "fy4-2/pick-west",
           "feedback": "Correct: during braking the change in velocity $\\Delta v$ is opposite to the velocity, and the acceleration points in the direction of the change. When the velocity directed east decreases, the acceleration therefore points west.",
           "correct": true
         },
         {
           "text": "East, because the car moves east and the acceleration always points in the direction of motion.",
+          "figure": "fy4-2/pick-east",
           "feedback": "Acceleration points in the direction of the change in velocity, not the direction of motion. If the acceleration pointed east, the car's speed towards the east would increase and the car would not slow down."
         },
         {
           "text": "Nowhere, because the car slows down and the speed does not increase, so the acceleration is zero.",
+          "figure": "fy4-2/pick-zero",
           "feedback": "The acceleration is zero only when the velocity does not change. A decrease in speed is just as much a change in velocity as an increase, so the acceleration is not zero."
         },
         {
           "text": "Upwards, because the car being stopped is acted on by the reaction to its weight, which points upwards.",
+          "figure": "fy4-2/pick-up",
           "feedback": "Braking is horizontal motion, and the velocity changes in the horizontal direction. The acceleration points in the direction of the change in velocity, so the vertical direction is out of the question."
         }
       ]

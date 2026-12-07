@@ -294,9 +294,56 @@ def check_tv():
     ax.point(0, 2.0, V_COL); ax.point(8.0, 6.0, V_COL)
     return f.svg()
 
+# Kuvavaihtoehdot (work queue 61.2): the four options of task fy4-2-L1-06 (direction of the braking car's acceleration).
+# Same car, road, velocity arrow (east) and compass in every option; only the acceleration arrow differs.
+def _car_pick(fid, label, adir):
+    f = Fig(fid, 240, label)
+    yr = 150
+    f.rect(24, yr, 552, 10, SAND_LIGHT, None)
+    f.line(24, yr, 576, yr, INK, 2.5)
+    f.rect(240, yr - 34, 120, 24, ALUMINIUM, INK, 2.5, 6)
+    f.rect(262, yr - 52, 70, 18, COLD_LIGHT, INK, 2, 4)
+    for wx in (266, 334):
+        f.circle(wx, yr - 8, 11, IRON, INK, 2.5); f.circle(wx, yr - 8, 4, ALUMINIUM)
+    f.arrow(300, yr + 34, 410, yr + 34, V_COL, 4, 14)                 # velocity: east, the same in every option
+    f.tex(355, yr + 58, r"\overline{v}", "middle", V_COL)
+    ox, oy = 300, yr - 62                                              # the acceleration arrow starts here
+    if adir == "west":
+        f.arrow(ox, oy, ox - 110, oy, A_COL, 4, 14); f.tex(ox - 55, oy - 18, r"\overline{a}", "middle", A_COL)
+    elif adir == "east":
+        f.arrow(ox, oy, ox + 110, oy, A_COL, 4, 14); f.tex(ox + 55, oy - 18, r"\overline{a}", "middle", A_COL)
+    elif adir == "up":
+        f.arrow(ox, oy, ox, oy - 70, A_COL, 4, 14); f.tex(ox + 18, oy - 62, r"\overline{a}", "start", A_COL)
+    else:
+        f.circle(ox, oy, 5, A_COL, INK, 1.5); f.tex(ox + 16, oy - 8, r"\overline{a} = \\overline{0}", "start", A_COL)
+    f.line(300, 212, 300, 228, MUTED, 1.5)                              # compass along the road
+    f.arrow(296, 220, 176, 220, MUTED, 2.5, 11); f.arrow(304, 220, 424, 220, MUTED, 2.5, 11)
+    f.tex(166, 220, r"\text{länsi}", "end", MUTED); f.tex(434, 220, r"\text{itä}", "start", MUTED)
+    return f.svg()
+
+
+_CP = "Vaihtoehto: auto ja tie, auton nopeusnuoli osoittaa itään (oikealle). Auton yläpuolella {what}. Tien alla on ilmansuunnat länsi (vasemmalla) ja itä (oikealla)."
+
+
+def pick_west():
+    return _car_pick("fy42-pick-west", _CP.format(what="oranssi kiihtyvyysnuoli osoittaa länteen (vasemmalle)"), "west")
+
+
+def pick_east():
+    return _car_pick("fy42-pick-east", _CP.format(what="oranssi kiihtyvyysnuoli osoittaa itään (oikealle)"), "east")
+
+
+def pick_zero():
+    return _car_pick("fy42-pick-zero", _CP.format(what="ei ole kiihtyvyysnuolta vaan piste ja merkintä a = 0"), "zero")
+
+
+def pick_up():
+    return _car_pick("fy42-pick-up", _CP.format(what="oranssi kiihtyvyysnuoli osoittaa ylöspäin"), "up")
+
 
 FIGURES = {"hero": hero, "strobe": strobe, "tv-graph": tv_graph, "tangent": tangent, "area": area,
-           "fall-points": fall_points, "ex-tv": ex_tv, "ex-tangent": ex_tangent, "check-tv": check_tv}
+           "fall-points": fall_points, "ex-tv": ex_tv, "ex-tangent": ex_tangent, "check-tv": check_tv,
+           "pick-west": pick_west, "pick-east": pick_east, "pick-zero": pick_zero, "pick-up": pick_up}
 
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
@@ -308,4 +355,8 @@ REUSE = {
     "ex-tv": "safe: a (t,v) line on a grid; the slope is not marked",
     "ex-tangent": "safe: a (t,x) curve and its tangent on a grid; the slope is not marked",
     "check-tv": "safe: a (t,v) line on a grid; the area is not marked",
+    "pick-west": "safe: one option of task fy4-2-L1-06 (acceleration arrow to the west), no verdict",
+    "pick-east": "safe: one option of task fy4-2-L1-06 (acceleration arrow to the east), no verdict",
+    "pick-zero": "safe: one option of task fy4-2-L1-06 (no acceleration arrow, a = 0), no verdict",
+    "pick-up": "safe: one option of task fy4-2-L1-06 (acceleration arrow upwards), no verdict",
 }
