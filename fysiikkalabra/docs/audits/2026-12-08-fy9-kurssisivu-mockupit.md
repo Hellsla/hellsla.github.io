@@ -53,3 +53,33 @@ pieninä kuvakkeina aiheen otsikon vieressä (toteutuksessa). D, jos opettaja ar
 66.2:n laattatyylin; E vain jos haku halutaan muutenkin. Luvut mitattu y-koordinaatteina kuvista; C:n ja D:n 360 px
 -arvot ovat likimääräisiä. Mockupit eivät ole toteutus: pikavalintojen toiminta, tallennettu tila ("Jatka kertausta")
 ja kapeat asettelut tehdään jaetussa PR:ssä 66.2:n kanssa (K6 A).
+
+## C2: C kuvakkeilla (opettajan pyyntö "Piirrä C kuvakkeilla")
+Sama rakenne kuin C. Kuvakkeet ovat sivuston **olemassa olevaa kuvakesarjaa**: Näin opiskelet -sivun viivakuvakkeet
+(`build.py` `STUDY_ICONS`, 24 × 24, viiva 1,7, väri tekstin mukaan, `aria-hidden`), ei yhtään uutta piirrettyä; jokaisen
+vieressä on sen oma teksti (ei tekstittömiä painikkeita, joten aria-labelia ei tarvita). Moduulirivien kuvakkeet ovat
+`module-icons/`-kuvakkeet.
+
+| Kohta | Kuvake |
+|---|---|
+| Tee lähtötasotesti (hero) | `tarkista` (ympyrä + valintamerkki) |
+| Kertaa aihetta | `theory` (kirja) |
+| Valitse yo-tyylinen tehtävä | `draw` (kynä) |
+| Tee minikoe | `recall` (näyttö + kysymysmerkki) |
+| Valmentaja | `graph` (kuvaaja) |
+| Oma lukusuunnitelma | `spaced` (kalenteri) |
+| Käsitetakomo | `mix` (sekoitus) |
+| C2b: aiheet 1–6 | moduulikuvake aiheen opintojakson mukaan: 1 FY1, 2 FY3, 3 FY4, 4 FY5, 5 FY6, 6 FY8 (`fy9-index`in `course`) |
+| C2b: 7 Harjoituskoe | `sovella` |
+
+- **C2a: kuvakkeet vain hero-painikkeessa, pikavalinnoissa ja linkkirivillä.** 1280: 2 587 px · 360: 3 552 px.
+  [1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c2a-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c2a-360.png) ·
+  `mockup-c2a-1280-ensimmainen-ruutu.png`, `mockup-c2a-360-ensimmainen-ruutu.png`.
+  + Kuvakkeet auttavat erottamaan painikkeet nopeasti, sivu ei kasva (+43 px puhelimella). − Aiheet ovat edelleen vain tekstiä.
+- **C2b: lisäksi aiherivien alussa.** 1280: 2 592 px · 360: 3 662 px.
+  [1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c2b-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c2b-360.png) ·
+  `mockup-c2b-1280-ensimmainen-ruutu.png`, `mockup-c2b-360-ensimmainen-ruutu.png`.
+  + Kuvake palauttaa kuvat suljettujen aiheiden riveille. − Moduulikuvakkeet ovat kurssien (FY1–FY8) kuvakkeita eivätkä
+  aiheiden: aihe 2 *Energia ja lämpö* saa FY3:n lämpömittarin, mutta *Liike ja vuorovaikutus* FY4:n kuvakkeen, ja
+  vastaavuus on sovittu `fy9-index`in perusteella, joten sen oikeellisuus pitää tarkistaa opettajalla; aihe 1 *Koe* ei
+  ole mikään moduuli (FY1:n kuvake). Siksi **suositus: C2a**, tai C2b vasta kun aiheiden kuvakkeet on hyväksytty.
