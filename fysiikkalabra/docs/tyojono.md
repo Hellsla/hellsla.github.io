@@ -441,5 +441,15 @@ Nykyinen tyyppi 5 (`choices`, tasolla 2 `reasons`), ei uutta koodia, ei ydinteht
 57.2 FY2 (kuusi tehtävää), vasta kun 57.1 on yhdistetty ja opettaja on hyväksynyt pilotin sivut.
 57.3–57.7 FY3, FY4, FY5, FY6, FY7–FY8: yksi PR per kurssi, eri kurssit rinnakkain.
 
+## 69. FY9:n tehtäväpankin laajennus (opettaja 2026-12-08, B 322 koordinaattorin md-PR:ssä #1178: "haluaisin jatkossa enemmän tehtäviä, n. 1000 tehtävää tähän opintojaksolle. Haluaisin myös että tehtäviä olisi myös helpompia. Ehkä kaikki tehtävät eivät tällöin näkyisii listana. miten tämä kannattaisi toteuttaa? heatmap tyyliin?"; vastaus "haluan nuo kaikki 1 - 5")
+Viisi toteutusta, jotka kaikki halutaan: (1) lämpökartta aihe × osaaminen, (2) vaikeusportaat aiheittain, (3) yksi tehtävä kerrallaan -tila, (4) haettava ja suodatettava kirjasto, (5) rutiinikoneet (kohta 46).
+69.0 **TEHTY** (tämä PR #1179; suunnitelma `docs/audits/2026-12-08-fy9-tehtavapankki-suunnitelma.md`, mockupit `docs/audits/2026-12-08-fy9-tehtavapankki-mockupit/`). Päätökset: opettaja 2026-12-08 "Kaikki OK muta lämpökartassa 16 riviä" (kysymykset 1–7 ja 9 suositus A, 8: 16 riviä; kirjaus B 323 koordinaattorin md-PR:ssä). Uudet tekstit hyväksytty; vähintään 25 % uusista tehtävistä sisältää kuvan (opettaja 2026-12-08). Ei YTL-tehtävien kopiointia.
+- 69.1 Tietomalli (jaettu, yksin; `scripts/`): `tier` ja `src` indeksiin, `kertaus/FY9.json` `items`-yliajot, `valmentaja.py check` ja `report` tasoittain ja kuvamittari (25 %), oma pankkikansio ja `reviews.py`-sormenjälki. Vasta kohdan 46 jaettujen PR 1–3 jälkeen.
+- 69.2 Lämpökartta, 16 riviä × 6 osaamista (jaettu, yksin; `templates/`, `lang/`): `valmentaja.js`-näkymä, pakettilista, testit, 360 px; kuvat opettajalle. Vasta 69.1:n jälkeen.
+- 69.3 Vaikeusportaat ja yksi tehtävä kerrallaan (jaettu, yksin): nousu lokista (5 oikeaa ensimmäisellä yrityksellä, ei lukitusta). Vasta 69.2:n jälkeen.
+- 69.4 Haettava kirjasto (jaettu, yksin; `mixer.py`, `invfilter.js`): lista vasta haun jälkeen, 10 kerrallaan, kevyt indeksin lataus. Vasta 69.1:n jälkeen.
+- 69.5a–g FY9:n käsin tehdyt tason 1–2 tehtävät, kaksi yksikköä per PR (≈ 390 yhteensä, vähintään 25 % kuvallisia, uudet kuvat opettajalle yhtenä pakettina per erä); 69.5a heti 69.1:n jälkeen, peräkkäin (sama kurssi).
+- 69.6a–e FY9:n rutiinipohjat (14 aihetta, ≈ 60 pohjaa, staattinen kuva per variantti, vähintään 25 % kuvallisia); vasta kohdan 46 pilotin (46.4–46.7) mittauksen jälkeen.
+
 ## 70. Tiekartan tilatietojen yhtenäistäminen ja strateginen kehitysnäkymä (opettaja 2026-12-08 koordinaattorin chatissa)
 70.0 **TEHTY** (PR #1181; opettaja hyväksyi suunnitelman, B 325) Selvitys ja suunnitelma, vain md ja mockup-kuvat (`docs/audits/2026-12-08-tiekartan-tilatiedot-suunnitelma.md`, `docs/audits/2026-12-08-tiekartan-strateginen-nakyma/`); ei koodia, skriptejä eikä workflow-muutoksia. Toteutus vasta opettajan päätösten jälkeen, jaettuna muutoksena yksin.
