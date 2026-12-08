@@ -269,7 +269,7 @@ activity. Every line says "potential". The Florida mobility is a separate progra
 ## 8. Student data and the repository's "Never" rule
 
 The repository forbids tracking, logins and forms that collect student data. Three course elements normally collect data;
-each has options and a recommendation **[Q1]**.
+each has options; the recommendation below was accepted (Q1).
 
 | Element | Option A: stays on the device | Option B: school's own external service, only linked | Option C: paper |
 |---|---|---|---|
@@ -277,7 +277,7 @@ each has options and a recommendation **[Q1]**.
 | Mission Log | Entries in the browser (as `padstore`) with a download and a print view | Student keeps it in the school's document tool | Notebook |
 | Editorial workspace | Not possible alone (several people write) | Shared documents on the school's tool; the site holds templates and guidelines | Not practical |
 
-**Recommendation:** survey B (the repository already links a school-run form for the `palautus` trial; the funder's aggregated
+**Decision (recommendation accepted, teacher 2026-12-08):** survey B (the repository already links a school-run form for the `palautus` trial; the funder's aggregated
 before/after comparison needs one data set run by the teacher, and the site stays free of data); Mission Log A (local, with a
 download file the student chooses to hand in; clearing it is under the student's control, like the Tietosuoja page); editorial
 workspace B. No account, no analytics, no cookie, no student personal data in any request. If the teacher prefers A for the survey,
@@ -307,7 +307,7 @@ presented as approved before then (Q10 answered; the staff member is still to be
 
 In lessons: 16 × 75 min = 20 h. Out of lessons: four reading blocks of about 60 min = about 4 h, a 10-minute survey each end
 (inside lessons 1 and 16) and nothing else compulsory. Total about 24 h of required work. How this fits the provisional two
-credits is for the teacher (**[Q2]**); if more hours are wanted, add open project time in Ahjo, not new assignments.
+credits is accepted as given (Q2); if more hours are wanted, add open project time in Ahjo, not new assignments.
 Per-lesson minute budgets are in Section 3. Where the brief's list is too long for 75 minutes the blueprint cuts:
 
 | Brief request | Cut or change |
@@ -359,7 +359,7 @@ Mission Projects · Book Club · Transatlantic Voices · Mission Log · Assessme
 | Mission Projects | Overview, 12 project pages with the twelve fields | 2 (overview), 3 |
 | Book Club | Overview, three books, four milestones, roles | 2 (overview), 3 |
 | Transatlantic Voices | Editorial guidelines, templates, permissions checklist, student-level examples, status of publication | 3 |
-| Mission Log | Local log with download and print | 2 or 3 **[Q1]** |
+| Mission Log | Local log with download and print | 2 (PR 2.6) |
 | Assessment | Criteria and self-assessment checklists | 3 |
 
 **Reuse from Ruukkilabra and Ahjo** (existing, checked in the repository): the unit/block system and card blocks (`jaksot.py`),
@@ -383,20 +383,20 @@ Pluris Academy's calendar, equipment and policies; how the blog is moderated and
 the school's rules on student photographs and publication; the school's AI-use rule; the course code and official credit
 description (the brief's "HEL+PUH" is not interpreted); the editions of the three books; who the school's responsible safety staff are.
 
-## 14. Questions for the teacher (recommendation first)
+## 14. Decisions and questions (teacher 2026-12-08; recommendation first)
 
-1. **Student data.** Survey: school-run form linked from the site (B); Mission Log: stored in the browser with a download file (A); editorial work: the school's shared documents (B). Agree? (Alternative: everything A, with manual aggregation.)
-2. **Identity.** Recommended: confirm the course code (proposed `TSC`), the exact title line, theme `kiviruukki` and the credit hours the two credits imply.
-3. **Equipment.** Which of these will exist in Ahjo by August 2027: temperature sensors or loggers, Arduino/micro:bit/Raspberry Pi, 3D printers, robot kits? Recommended: design for micro:bit or Arduino plus ordinary thermometers, with no-hardware fallbacks as in Section 9.
-4. **Time windows (answered in part).** Live meetings are a real part of the course (teacher 2026-12-08). Open: do the two assumed windows in Section 7 (Finland 15:00–16:00 or 16:00–17:00) fit Pluris's day and your timetable, and do you want the extra live segments in lessons 15, 6 and 9? Recommended: window 1 for lessons 4, 8, 12, 15 and 16, each with an asynchronous backup.
-5. **Transatlantic Voices and permissions.** The application says it is a blog: who posts and moderates, and what permission forms exist for minors? Recommended: the course produces a draft and a checklist, and publication follows the schools' arrangement.
-6. **Books.** Free choice per student or assignment per group, and how will copies be provided (Classroom Edition of *The Martian*, Verne from a public-domain source)? Recommended: free choice within groups of up to five, borrowed copies, core reading sections only.
-7. **Scope cuts.** Approve 12 core Mission Projects (three per mission), no drone in Mission C, and a possible CanSat (?) as a one-page continuation plan (teacher: not certain; the competition's rules and schedule are unknown)? Recommended: yes.
-8. **Assessment.** Is the course graded or pass/fail, and who sets criteria weights? Recommended: criteria and self-assessment only, as in Section 11, until you decide.
-9. **AI use.** May students use an AI chatbot for the course? Recommended: only the school's approved tool, only as an object to evaluate (Mission D), no personal data, and a short responsible-use page.
-10. **Safety (answered: OK).** Lesson 2's test with warm, not boiling, water and sensors under ordinary classroom rules is approved; Ahjo-specific topics stay "in preparation". Open: the name of the school's responsible staff member ("to be named").
-11. **Application differences (answered: OK).** Approve (a)–(d) in Section 1: the lesson-16 pitch stays the course's pitch, the survey follows Question 1, nothing teacher-facing is built? Also the application's career-path presentation: recommended as a short optional magazine feature (student interview or one-page profile, not a lesson task), with no open event or alumni day. Recommended: yes to both.
-12. **Simulations and cuts.** Approve six core simulations instead of ten and one shared article plus one story per student? Recommended: yes (Section 10).
+1. **Student data.** Survey: school-run form linked from the site (B); Mission Log: stored in the browser with a download file (A); editorial work: the school's shared documents (B). Agree? (Alternative: everything A, with manual aggregation.) **Answered: recommendation accepted (teacher 2026-12-08).**
+2. **Identity.** Recommended: course code `TSC`, theme `kiviruukki`, 2 credits (provisional); the exact title line is still to be fixed in Stage 2. **Answered: recommendation accepted (teacher 2026-12-08).**
+3. **Equipment.** Which of these will exist in Ahjo by August 2027: temperature sensors or loggers, Arduino/micro:bit/Raspberry Pi, 3D printers, robot kits? Recommended: design for micro:bit or Arduino plus ordinary thermometers, with no-hardware fallbacks as in Section 9. **Answered: recommendation accepted (teacher 2026-12-08).**
+4. **Time windows (answered).** Live meetings are a real part of the course (teacher 2026-12-08). Open: do the two assumed windows in Section 7 (Finland 15:00–16:00 or 16:00–17:00) fit Pluris's day and your timetable, and do you want the extra live segments in lessons 15, 6 and 9? Recommended: window 1 for lessons 4, 8, 12, 15 and 16, each with an asynchronous backup. **Open part answered: recommendation accepted (teacher 2026-12-08): window 1 for lessons 4, 8, 12, 15 and 16, each with an asynchronous backup; lessons 6 and 9 stay optional check-ins.**
+5. **Transatlantic Voices and permissions.** The application says it is a blog: who posts and moderates, and what permission forms exist for minors? Recommended: the course produces a draft and a checklist, and publication follows the schools' arrangement. **Answered: recommendation accepted (teacher 2026-12-08).**
+6. **Books.** Free choice per student or assignment per group, and how will copies be provided (Classroom Edition of *The Martian*, Verne from a public-domain source)? Recommended: free choice within groups of up to five, borrowed copies, core reading sections only. **Answered: recommendation accepted (teacher 2026-12-08).**
+7. **Scope cuts.** Approve 12 core Mission Projects (three per mission), no drone in Mission C, and a possible CanSat (?) as a one-page continuation plan (teacher: not certain; the competition's rules and schedule are unknown)? Recommended: yes. **Answered: recommendation accepted (teacher 2026-12-08).**
+8. **Assessment.** Is the course graded or pass/fail, and who sets criteria weights? Recommended: criteria and self-assessment only, as in Section 11, until you decide. **Answered: recommendation accepted (teacher 2026-12-08).**
+9. **AI use.** May students use an AI chatbot for the course? Recommended: only the school's approved tool, only as an object to evaluate (Mission D), no personal data, and a short responsible-use page. **Answered: recommendation accepted (teacher 2026-12-08).**
+10. **Safety (answered: OK).** Lesson 2's test with warm, not boiling, water and sensors under ordinary classroom rules is approved; Ahjo-specific topics stay "in preparation". Open: the name of the school's responsible staff member ("to be named"). Open part: the staff member stays "to be named".
+11. **Application differences (answered: OK).** Approve (a)–(d) in Section 1: the lesson-16 pitch stays the course's pitch, the survey follows Question 1, nothing teacher-facing is built? Also the application's career-path presentation: recommended as a short optional magazine feature (student interview or one-page profile, not a lesson task), with no open event or alumni day. Recommended: yes to both. **Open part (career-path feature) accepted: recommendation (teacher 2026-12-08).**
+12. **Simulations and cuts.** Approve six core simulations instead of ten and one shared article plus one story per student? Recommended: yes (Section 10). **Answered: recommendation accepted (teacher 2026-12-08).**
 
 ## 15. Implementation risks
 
@@ -424,6 +424,6 @@ Shared changes run alone and first. Estimate basis: the repository's measured or
 | 2.3 | Mission Projects overview and Book Club overview pages | no | 150–250 k |
 | 2.4 | Lesson 2 text, figures and the Earth–Moon–Mars comparison | no | 250–400 k |
 | 2.5 | Lesson 2 experiment page, thermal insulation simulation, habitat challenge, reviews | no | 250–400 k |
-| 2.6 | Mission Log component, if the teacher chooses Option A in Section 8 | maybe shared | 150–250 k |
+| 2.6 | Mission Log component (browser storage plus download file, Section 8 Option A, accepted) | maybe shared | 150–250 k |
 
 Total Stage 2: about 1.0–1.7 M tokens (OLETUS). Stage 3 follows only after the teacher approves the blueprint and the pilot lesson.
