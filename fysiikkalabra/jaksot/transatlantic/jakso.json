@@ -568,7 +568,7 @@
           "id": "worlds",
           "svg": "three-worlds.svg",
           "alt": "Three circles drawn to scale: Earth is the largest, Mars about half as wide as Earth and the Moon about a quarter. Under each, its surface gravity: 9.81 metres per second squared on Earth, 1.62 on the Moon and 3.71 on Mars.",
-          "caption": "Figure 1. The three places you compare today, drawn to the same scale. Sources: NASA planetary fact sheets."
+          "caption": "Figure 1. The three places you compare today, drawn to the same scale. The radii are $6371\\,\\text{km}$ (Earth), $1737\\,\\text{km}$ (Moon) and $3390\\,\\text{km}$ (Mars). Source: NASA planetary fact sheets."
         },
         {
           "type": "teksti",
@@ -809,7 +809,7 @@
           "id": "fig-weight",
           "svg": "weight-70kg.svg",
           "alt": "Bar chart of the weight of a person with a mass of 70 kilograms: 687 newtons on Earth, 260 newtons on Mars and 113 newtons on the Moon.",
-          "caption": "Figure 2. The weight of a person with a mass of 70 kg on the three worlds, to scale."
+          "caption": "Figure 2. The weight of a person with a mass of $70\\,\\text{kg}$ on the three worlds. Bar length is proportional to the weight."
         },
         {
           "type": "kortit",
@@ -858,7 +858,7 @@
           "id": "fig-pressure",
           "svg": "habitat-pressure.svg",
           "alt": "A dome-shaped habitat on the surface of the Moon. Arrows point outward from the air inside the dome, which has a pressure of about 101 kilopascals. Outside, the pressure is about zero. The net force on one square metre of the wall is about 100 000 newtons.",
-          "caption": "Figure 3. A model of a habitat dome on the Moon. The arrows show the push of the air on the wall (the drawing is schematic)."
+          "caption": "Figure 3. A model of a habitat dome on the Moon (schematic). The arrows show the push of the air on the wall. On each square metre of wall the force is about $1.0\\times10^{5}\\,\\text{N}$."
         },
         {
           "type": "teksti",
@@ -881,7 +881,7 @@
             "Heat is energy that moves from a hotter place to a colder one. There are three ways. In conduction, energy passes between particles that touch. In convection, a moving gas or liquid carries the energy. In thermal radiation, light and infrared carry it, and this works through a vacuum.",
             "On the Moon there is no air, so there is no convection outside, and the surface heats and cools by radiation. Inside a habitat, heat leaves through the wall mostly by conduction. Insulation is a material that conducts heat badly. For a wall with a steady temperature difference, the heat power is:",
             "$$P = \\frac{kA\\Delta T}{d}$$",
-            "Here $P$ is the heat power through the wall (in $\\text{W}$), $k$ is the thermal conductivity of the material (in $\\text{W/(m\\cdot K)}$), $A$ is the area of the wall, $\\Delta T$ is the temperature difference between inside and outside and $d$ is the thickness of the wall. To lose less heat, choose a material with a small $k$ or make the wall thicker. In the experiment you test this idea with real materials."
+            "Here $P$ is the heat power through the wall (in $\\text{W}$), $k$ is the thermal conductivity of the material (in $\\text{W}/(\\text{m}\\cdot\\text{K})$), $A$ is the area of the wall, $\\Delta T$ is the temperature difference between inside and outside and $d$ is the thickness of the wall. To lose less heat, choose a material with a small $k$ or make the wall thicker. In the experiment you test this idea with real materials."
           ]
         },
         {
@@ -889,7 +889,7 @@
           "id": "fig-heat",
           "svg": "heat-transfer.svg",
           "alt": "Three small pictures. Conduction: a hot block, a wall and a cold block in a row, with an arrow of heat through them. Convection: a box with air that rises above a hot floor and sinks again in a loop. Thermal radiation: a hot body sends wavy rays across empty space to a cold body.",
-          "caption": "Figure 4. The three ways heat moves (schematic). On the Moon only conduction and thermal radiation are possible outdoors."
+          "caption": "Figure 4. The three ways heat moves (schematic). Conduction needs touching matter, convection needs a moving gas or liquid, and radiation works through a vacuum, so on the Moon only conduction and radiation are possible."
         },
         {
           "type": "taulukko",
