@@ -72,11 +72,11 @@ vieressä on sen oma teksti (ei tekstittömiä painikkeita, joten aria-labelia e
 | C2b: aiheet 1–6 | moduulikuvake aiheen opintojakson mukaan: 1 FY1, 2 FY3, 3 FY4, 4 FY5, 5 FY6, 6 FY8 (`fy9-index`in `course`) |
 | C2b: 7 Harjoituskoe | `sovella` |
 
-- **C2a: kuvakkeet vain hero-painikkeessa, pikavalinnoissa ja linkkirivillä.** 1280: 2 587 px · 360: 3 552 px.
+- **C2a: kuvakkeet vain hero-painikkeessa, pikavalinnoissa ja linkkirivillä.** 1280: 2 638 px · 360: 3 631 px.
   [1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c2a-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c2a-360.png) ·
   `mockup-c2a-1280-ensimmainen-ruutu.png`, `mockup-c2a-360-ensimmainen-ruutu.png`.
-  + Kuvakkeet auttavat erottamaan painikkeet nopeasti, sivu ei kasva (+43 px puhelimella). − Aiheet ovat edelleen vain tekstiä.
-- **C2b: lisäksi aiherivien alussa.** 1280: 2 592 px · 360: 3 662 px.
+  + Kuvakkeet auttavat erottamaan painikkeet nopeasti, sivu ei kasva (+122 px puhelimella C:hen verrattuna). − Aiheet ovat edelleen vain tekstiä.
+- **C2b: lisäksi aiherivien alussa.** 1280: 2 644 px · 360: 3 713 px.
   [1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c2b-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c2b-360.png) ·
   `mockup-c2b-1280-ensimmainen-ruutu.png`, `mockup-c2b-360-ensimmainen-ruutu.png`.
   + Kuvake palauttaa kuvat suljettujen aiheiden riveille. − Moduulikuvakkeet ovat kurssien (FY1–FY8) kuvakkeita eivätkä
