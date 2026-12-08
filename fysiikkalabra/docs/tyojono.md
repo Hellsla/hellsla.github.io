@@ -434,3 +434,7 @@ Nykyinen tyyppi 5 (`choices`, tasolla 2 `reasons`), ei uutta koodia, ei ydinteht
 57.1 **Varattu: claude/suuruusluokka-fy1-pilotti-2** FY1-pilotti: kuusi tehtävää (fy1-1, 2, 3, 5, 6, 7), `exercises.json`, `solutions.md`, `answers.py`, `docs/exercise-types.md` tyypin 5 viite; fi, en, fi-easy; `/exercises`-katselmoinnit; luonnos-PR. Pysähtyy opettajan hyväksyntään (FY1-pilotin sivut kolmella kielellä 360 px; B-rivi mainiin).
 57.2 FY2 (kuusi tehtävää), vasta kun 57.1 on yhdistetty ja opettaja on hyväksynyt pilotin sivut.
 57.3–57.7 FY3, FY4, FY5, FY6, FY7–FY8: yksi PR per kurssi, eri kurssit rinnakkain.
+
+## 69. FY9:n tehtäväpankin laajennus (opettaja 2026-12-08, B 322 koordinaattorin md-PR:ssä #1178: "haluaisin jatkossa enemmän tehtäviä, n. 1000 tehtävää tähän opintojaksolle. Haluaisin myös että tehtäviä olisi myös helpompia. Ehkä kaikki tehtävät eivät tällöin näkyisii listana. miten tämä kannattaisi toteuttaa? heatmap tyyliin?"; vastaus "haluan nuo kaikki 1 - 5")
+Viisi toteutusta, jotka kaikki halutaan: (1) lämpökartta aihe × osaaminen, (2) vaikeusportaat aiheittain, (3) yksi tehtävä kerrallaan -tila, (4) haettava ja suodatettava kirjasto, (5) rutiinikoneet (kohta 46).
+69.0 **Varattu: claude/69-0-fy9-tehtavapankki-suunnitelma** Suunnitelma (vain md ja mockup-kuvat, luonnos-PR): `docs/audits/2026-12-08-fy9-tehtavapankki-suunnitelma.md`, mockupit `docs/audits/2026-12-08-fy9-tehtavapankki-mockupit/`. Toteutuskohdat 69.1– kirjataan opettajan vastausten jälkeen; mitään sisältöä tai sivumuutosta ei tehdä ennen sitä.
