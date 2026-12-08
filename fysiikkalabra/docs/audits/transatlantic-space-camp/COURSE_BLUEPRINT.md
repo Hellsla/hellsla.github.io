@@ -1,5 +1,7 @@
 # ENA/FY Transatlantic Space Camp – From Space to Solutions: Course Blueprint (Stage 1)
 
+**Status: approved for Stage 2 (teacher 2026-12-08, recorded B 329).** Stage 2 starts only when the coordinator gives the word.
+
 Work queue 71.0. Docs only; no page, simulation, lesson file or `local-courses.json` change is made. Source: the teacher's brief
 (`../2026-12-08-transatlantic-space-camp-toimeksianto.md`, quoted as "the brief", § numbers). The funding application (sent 18.11.2026) is not in the
 repository and must not be copied into it (it holds personal and financial data): Section 1 gives the teacher-supplied summary in the blueprint's own
@@ -299,9 +301,9 @@ planned in Ahjo's list* unless marked "not on the list".
 | Computers | Laptops or phones with a browser | everything | School computers |
 | Not used | Laser cutter, CNC, drones, VR, soldering by default | | |
 
-Safety (teacher 2026-12-08: approved): lesson 2's insulation test uses sensors and warm, not boiling, water under ordinary classroom rules. Ahjo's safety topics stay "in preparation" until the school's responsible staff (to be named) approve them, so the course's
+Safety (teacher 2026-12-08: approved): lesson 2's insulation test uses sensors and warm, not boiling, water under ordinary classroom rules. Ahjo's safety topics stay "in preparation" until school's responsible staff (course teachers): Lauri Hellsten and Anna Puhakka approve them, so the course's
 Toolkit safety pages are drafted as "in preparation" and say so; a working practice (such as soldering or hot water) is not
-presented as approved before then (Q10 answered; the staff member is still to be named).
+presented as approved before then (Q10 closed, teacher 2026-12-08).
 
 ## 10. Estimated student workload
 
@@ -381,7 +383,7 @@ knowledge*, *model*, *technological possibility*, *speculation* or *fiction*; no
 
 Pluris Academy's calendar, equipment and policies; how the blog is moderated and who posts; confirmed equipment;
 the school's rules on student photographs and publication; the school's AI-use rule; the course code and official credit
-description (the brief's "HEL+PUH" is not interpreted); the editions of the three books; who the school's responsible safety staff are.
+description (the brief's "HEL+PUH" is not interpreted); the editions of the three books; (the responsible staff are named in Q10).
 
 ## 14. Decisions and questions (teacher 2026-12-08; recommendation first)
 
@@ -394,7 +396,7 @@ description (the brief's "HEL+PUH" is not interpreted); the editions of the thre
 7. **Scope cuts.** Approve 12 core Mission Projects (three per mission), no drone in Mission C, and a possible CanSat (?) as a one-page continuation plan (teacher: not certain; the competition's rules and schedule are unknown)? Recommended: yes. **Answered: recommendation accepted (teacher 2026-12-08).**
 8. **Assessment.** Is the course graded or pass/fail, and who sets criteria weights? Recommended: criteria and self-assessment only, as in Section 11, until you decide. **Answered: recommendation accepted (teacher 2026-12-08).**
 9. **AI use.** May students use an AI chatbot for the course? Recommended: only the school's approved tool, only as an object to evaluate (Mission D), no personal data, and a short responsible-use page. **Answered: recommendation accepted (teacher 2026-12-08).**
-10. **Safety (answered: OK).** Lesson 2's test with warm, not boiling, water and sensors under ordinary classroom rules is approved; Ahjo-specific topics stay "in preparation". Open: the name of the school's responsible staff member ("to be named"). Open part: the staff member stays "to be named".
+10. **Safety (answered: OK).** Lesson 2's test with warm, not boiling, water and sensors under ordinary classroom rules is approved; Ahjo-specific topics stay "in preparation". Closed (teacher 2026-12-08): school's responsible staff (course teachers): Lauri Hellsten and Anna Puhakka. Names only; the safety and contact page names them where a responsible person is needed.
 11. **Application differences (answered: OK).** Approve (a)–(d) in Section 1: the lesson-16 pitch stays the course's pitch, the survey follows Question 1, nothing teacher-facing is built? Also the application's career-path presentation: recommended as a short optional magazine feature (student interview or one-page profile, not a lesson task), with no open event or alumni day. Recommended: yes to both. **Open part (career-path feature) accepted: recommendation (teacher 2026-12-08).**
 12. **Simulations and cuts.** Approve six core simulations instead of ten and one shared article plus one story per student? Recommended: yes (Section 10). **Answered: recommendation accepted (teacher 2026-12-08).**
 
@@ -419,11 +421,13 @@ Shared changes run alone and first. Estimate basis: the repository's measured or
 
 | PR | Content | Shared? | Cost (OLETUS) |
 |---|---|---|---|
-| 2.1 | English-only unit check; `jaksot/<id>/` skeleton, `local-courses.json` entry and front-page listing | yes, alone, first | 100–150 k |
+| 2.1 | English-only unit check; `jaksot/<id>/` skeleton, `local-courses.json` entry and front-page listing | yes, alone, first; waits in the queue of shared changes (63.1 first) | 100–150 k |
 | 2.2 | Mission Control, course navigation and Flight Plan overview (16 lessons, essential questions) | no | 150–250 k |
 | 2.3 | Mission Projects overview and Book Club overview pages | no | 150–250 k |
 | 2.4 | Lesson 2 text, figures and the Earth–Moon–Mars comparison | no | 250–400 k |
 | 2.5 | Lesson 2 experiment page, thermal insulation simulation, habitat challenge, reviews | no | 250–400 k |
 | 2.6 | Mission Log component (browser storage plus download file, Section 8 Option A, accepted) | maybe shared | 150–250 k |
+
+PRs 2.2–2.6 depend on 2.1 and wait for it to merge.
 
 Total Stage 2: about 1.0–1.7 M tokens (OLETUS). Stage 3 follows only after the teacher approves the blueprint and the pilot lesson.
