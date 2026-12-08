@@ -24,8 +24,8 @@ Status words used throughout: **stated** (in the brief), **potential** (named in
 | Student outputs | One mission project, one book, one shared magazine | stated (§ 6) |
 
 Resolved by the application: Transatlantic Voices is a blog; the course runs in Period 1 of 2027–28; six students are chosen for the Orlando visit on
-open criteria announced in advance, a process outside the course and this site; at least one Finnish team builds a CanSat and enters a competition during
-the project (the course can only start it, Mission B); a wider group of students from both schools takes part in the remote projects and the magazine.
+open criteria announced in advance, a process outside the course and this site; the application hopes that at least one Finnish team builds a CanSat and enters a competition, but the teacher says this cannot be recorded as certain
+(CanSat is "(?)" everywhere in this blueprint, and no other project depends on it); a wider group of students from both schools takes part in the remote projects and the magazine.
 
 **Differences between the application and the brief (the brief wins; each is a question):**
 (a) the application places the pitch in Orlando, the brief a pitch in lesson 16 and a course complete without the trip: the course keeps the lesson-16 pitch and the Orlando pitch is a continuation;
@@ -62,8 +62,8 @@ deliverables are those of brief § 7 and are not repeated; this table adds what 
 |---|---|---|---|---|---|
 | 1 | Welcome to the Space Camp (I) | Explores the illustrated timeline (self-paced, chosen era); discusses "a challenge science and technology could help solve" in pairs; reads the four missions on one overview page; writes the personal introduction; completes the initial survey (Section 8, **[Q1]**) | MP preview, BC and MAG previews (two minutes each) | 25/35/15 | Timeline is explored, not lectured; missions shown as cards, not detailed; the book choice is a short blurb page, decided by lesson 3 |
 | 2 | Living Beyond Earth (I) | Compares Earth, Moon and Mars in the interactive; runs the thermal insulation test (3 materials, temperature readings, graph); sketches a habitat concept with a one-line justification | MP A seed; MAG data | 20/40/15 | Life support is one illustrated page; radiation is one concept card. Warm water only, **[Q10]** |
-| 3 | Satellites: Eyes in the Sky (I) | Uses the orbit simulation to find how height changes period and speed; looks at open satellite images of one change on Earth (to verify sources); reads a short original article and writes a 3-sentence summary; drafts "My Satellite Mission" | MP B seed; BC: book chosen | 25/35/15 | Components and navigation satellites are reference cards in Space Academy; the CanSat idea is one page |
-| 4 | Meet Your Transatlantic Team (I) | Live or asynchronous introductions; compares Ahjo and Garage (from short profiles); joins an international team; the editorial team is formed and roles are listed; Book Club I discussion | BC I; MAG team | 15/45/15 | Book Club I limited to 15 min; the team brainstorm uses one template. Asynchronous route, Section 7 |
+| 3 | Satellites: Eyes in the Sky (I) | Uses the orbit simulation to find how height changes period and speed; looks at open satellite images of one change on Earth (to verify sources); reads a short original article and writes a 3-sentence summary; drafts "My Satellite Mission" | MP B seed; BC: book chosen | 25/35/15 | Components and navigation satellites are reference cards in Space Academy; the CanSat (?) idea is one page |
+| 4 | Meet Your Transatlantic Team (I) | Live introductions (backup: recorded); compares Ahjo and Garage (from short profiles); joins an international team; the editorial team is formed and roles are listed; Book Club I discussion | BC I; MAG team | 15/45/15 | Book Club I limited to 15 min; the team brainstorm uses one template. Asynchronous route, Section 7 |
 | 5 | Engineering Toolkit (I) | Picks **one** of three starter builds (Section 9): temperature logger, light-activated switch, or no-hardware data-logging sheet; follows illustrated tutorial; troubleshoots with the checklist | MP | 15/50/10 | Eight technologies become reference tutorials in the Toolkit; the lesson builds one thing. Advanced extension optional |
 | 6 | Mission Design (II) | Chooses a Mission Project; completes the Mission Proposal template (8 fields of the brief); compares one well-scoped and one over-ambitious example | MP | 20/45/10 | Examples are two, not a gallery; the proposal is one page |
 | 7 | Engineering Lab I: Build (II) | Builds a minimum viable prototype or simulation; documents with photo, sketch, code and notes; Book Club II | MP; BC II | 10/55/10 | Book Club II kept to 10 min of the 10 input; Mission Log entry 1 |
@@ -127,10 +127,11 @@ Parked: water recycling model (needs verified chemistry and a safe design; not d
 | Entrepreneurship | A low-cost sensor kit for schools | Who uses the data (farmers, cities) | Cost per kilogram of a small satellite part |
 | Magazine | Science and Research | Technology and Innovation | Technology and Innovation |
 
-**CanSat continuation pathway** (brief § 8): the course delivers B1 (a payload that records data indoors), never a launch. The
-pathway beyond the 16 lessons is a plan on one page: payload → integrated can-sized body → ground receiving → competition
-rules (to be read from the organiser by the teacher, **[Q7]**) → readiness review. No drop, launch, rocket or drone is part of any lesson.
-Parked: a CanSat design brief for the Finnish team during the mobility period.
+**Possible CanSat (?) continuation pathway** (brief § 8; teacher 2026-12-08: not certain): nothing in the course depends on a CanSat, a
+competition or its dates, and no lesson, page or assessment promises one. The course delivers B1 (a payload that records data indoors), never a
+launch. If a team and a competition do materialise, the one-page pathway beyond the 16 lessons is: payload → integrated can-sized body → ground
+receiving → the competition's rules and schedule (unknown, **[Q7]**) → readiness review. No drop, launch, rocket or drone is part of any lesson.
+Parked: a CanSat design brief for a possible Finnish team (?).
 
 ### Mission C – Disaster Response with Ground Robots and Simulations
 
@@ -246,11 +247,15 @@ shared editorial workspace cannot live on this site (Section 8).
 | Shared editorial work | Joint session | Document comments and a checklist | 13–15 |
 | Pitches | Live at the Summit | Recorded pitches with timed feedback | 16 |
 
-**Time difference.** Florida is normally seven hours behind Finland, six hours for about a week when the two countries' clock
-changes do not match (to verify for 2027). A Finnish afternoon lesson is therefore a Florida morning; whether any lesson
-slot overlaps with Pluris's school day is unknown **[Q4]**. **Design rule:** every collaboration step has an asynchronous route and
-no lesson depends on a live call; at most four live sessions are *recommended* (lessons 4, 8, 12, 16), the course works if all four
-fail. Equipment and timetables are assumed to differ; comparable methods use ordinary items (water, cups, a thermometer, a
+**Time difference** (teacher 2026-12-08: live meetings are a real part of the course, not an optional extra). Period 1 is August to
+October; in that time Florida (US Eastern summer time, UTC−4) is seven hours behind Finland (Finnish summer time, UTC+3). The clocks change on
+different dates in autumn (assumed: Europe on 31 Oct 2027, USA on 7 Nov 2027, to verify), so the gap is six hours for a week from 31 Oct, after Period 1.
+**Live sessions (assumed windows, to agree with both schools' timetables [Q4]):**
+window 1: Finland 15:00–16:00 = Florida 08:00–09:00; window 2: Finland 16:00–17:00 = Florida 09:00–10:00. Whether Pluris's school day allows these is
+unknown. A live segment is 30–40 minutes inside the lesson (the rest of the lesson is local work), so the lesson slot must end in a window.
+**Live segments:** minimum lessons 4 (introductions and team forming), 8 (project updates and questions), 12 (feedback on improved designs) and 16 (Summit
+pitches and feedback); proposed additions: lesson 15 (editorial session) and short optional check-ins in lessons 6 and 9. **Every live segment has an
+asynchronous backup** (recorded video or document with a comment round) used if a call fails or the windows do not fit. Equipment and timetables are assumed to differ; comparable methods use ordinary items (water, cups, a thermometer, a
 smartphone) so both schools can run them. **Intercultural guidance**: a short page on asking, checking meaning, avoiding
 idioms, time-zone etiquette and respecting different school practices, built on situations, never on national stereotypes.
 
@@ -294,9 +299,9 @@ planned in Ahjo's list* unless marked "not on the list".
 | Computers | Laptops or phones with a browser | everything | School computers |
 | Not used | Laser cutter, CNC, drones, VR, soldering by default | | |
 
-Safety: Ahjo's safety topics stay "in preparation" until the school's responsible staff approve them, so the course's
+Safety (teacher 2026-12-08: approved): lesson 2's insulation test uses sensors and warm, not boiling, water under ordinary classroom rules. Ahjo's safety topics stay "in preparation" until the school's responsible staff (to be named) approve them, so the course's
 Toolkit safety pages are drafted as "in preparation" and say so; a working practice (such as soldering or hot water) is not
-presented as approved before then **[Q10]**.
+presented as approved before then (Q10 answered; the staff member is still to be named).
 
 ## 10. Estimated student workload
 
@@ -307,7 +312,7 @@ Per-lesson minute budgets are in Section 3. Where the brief's list is too long f
 
 | Brief request | Cut or change |
 |---|---|
-| 10 simulations | Six core: Earth–Moon–Mars comparison, orbital motion, thermal insulation, spacecraft energy budget, data visualiser (covers satellite and CanSat data), cost calculator. Solar on Mars, robotic navigation and the Mission Control dashboard become Toolkit tutorials or project parts |
+| 10 simulations | Six core: Earth–Moon–Mars comparison, orbital motion, thermal insulation, spacecraft energy budget, data visualiser (covers satellite and possible CanSat (?) data), cost calculator. Solar on Mars, robotic navigation and the Mission Control dashboard become Toolkit tutorials or project parts |
 | Eight engineering technologies in lesson 5 | One chosen build; others are reference tutorials |
 | Four deliverable articles plus a story per student | One shared article (labelled sections), one short story per student or pair, one peer review per student |
 | Mission Log for all lessons | Three-prompt entries after lessons 7, 8, 12 and the final reflection; other entries optional |
@@ -383,14 +388,14 @@ description (the brief's "HEL+PUH" is not interpreted); the editions of the thre
 1. **Student data.** Survey: school-run form linked from the site (B); Mission Log: stored in the browser with a download file (A); editorial work: the school's shared documents (B). Agree? (Alternative: everything A, with manual aggregation.)
 2. **Identity.** Recommended: confirm the course code (proposed `TSC`), the exact title line, theme `kiviruukki` and the credit hours the two credits imply.
 3. **Equipment.** Which of these will exist in Ahjo by August 2027: temperature sensors or loggers, Arduino/micro:bit/Raspberry Pi, 3D printers, robot kits? Recommended: design for micro:bit or Arduino plus ordinary thermometers, with no-hardware fallbacks as in Section 9.
-4. **Time windows.** Does a lesson slot overlap with Pluris's school day, and are live calls possible? Recommended: assume none and keep every step asynchronous with four optional live sessions (lessons 4, 8, 12, 16).
+4. **Time windows (answered in part).** Live meetings are a real part of the course (teacher 2026-12-08). Open: do the two assumed windows in Section 7 (Finland 15:00–16:00 or 16:00–17:00) fit Pluris's day and your timetable, and do you want the extra live segments in lessons 15, 6 and 9? Recommended: window 1 for lessons 4, 8, 12, 15 and 16, each with an asynchronous backup.
 5. **Transatlantic Voices and permissions.** The application says it is a blog: who posts and moderates, and what permission forms exist for minors? Recommended: the course produces a draft and a checklist, and publication follows the schools' arrangement.
 6. **Books.** Free choice per student or assignment per group, and how will copies be provided (Classroom Edition of *The Martian*, Verne from a public-domain source)? Recommended: free choice within groups of up to five, borrowed copies, core reading sections only.
-7. **Scope cuts.** Approve 12 core Mission Projects (three per mission), no drone in Mission C, and the CanSat as a one-page continuation plan with the competition's rules read by the teacher? Recommended: yes.
+7. **Scope cuts.** Approve 12 core Mission Projects (three per mission), no drone in Mission C, and a possible CanSat (?) as a one-page continuation plan (teacher: not certain; the competition's rules and schedule are unknown)? Recommended: yes.
 8. **Assessment.** Is the course graded or pass/fail, and who sets criteria weights? Recommended: criteria and self-assessment only, as in Section 11, until you decide.
 9. **AI use.** May students use an AI chatbot for the course? Recommended: only the school's approved tool, only as an object to evaluate (Mission D), no personal data, and a short responsible-use page.
-10. **Safety.** Who are the school's responsible staff, and may Lesson 2's warm-water insulation test use sensors and warm (not boiling) water before the Ahjo safety topics are approved? Recommended: yes under normal classroom rules, with Ahjo-specific topics left "in preparation".
-11. **Application differences.** Approve (a)–(d) in Section 1: the lesson-16 pitch stays the course's pitch, the survey follows Question 1, nothing teacher-facing is built? Also the application's career-path presentation: recommended as a short optional magazine feature (student interview or one-page profile, not a lesson task), with no open event or alumni day. Recommended: yes to both.
+10. **Safety (answered: OK).** Lesson 2's test with warm, not boiling, water and sensors under ordinary classroom rules is approved; Ahjo-specific topics stay "in preparation". Open: the name of the school's responsible staff member ("to be named").
+11. **Application differences (answered: OK).** Approve (a)–(d) in Section 1: the lesson-16 pitch stays the course's pitch, the survey follows Question 1, nothing teacher-facing is built? Also the application's career-path presentation: recommended as a short optional magazine feature (student interview or one-page profile, not a lesson task), with no open event or alumni day. Recommended: yes to both.
 12. **Simulations and cuts.** Approve six core simulations instead of ten and one shared article plus one story per student? Recommended: yes (Section 10).
 
 ## 15. Implementation risks
@@ -404,7 +409,7 @@ description (the brief's "HEL+PUH" is not interpreted); the editions of the thre
 | Copyright of books | Page text illegal | Quote only short passages; link public-domain Verne; no scans |
 | Unverified facts (NASA, institution pages) | Wrong content | Sources checked in Stage 2/3; reviewers apply the editorial standard |
 | Workload in lessons 1, 10, 15 | Students skip deliverables | Minute budgets; optional extensions can be skipped |
-| Partner schedule and holidays | Idle teams | Asynchronous design; four optional live sessions |
+| Partner schedule, holidays, live windows that do not fit | Idle teams, missed live segments | Live segments planned with real windows; asynchronous backup for each |
 | Mission Projects too ambitious | Unfinished prototypes | Minimum viable prototype in lesson 7; beginner versions |
 
 ## 16. Stage 2 proposal (all costs are OLETUS, not measured)
