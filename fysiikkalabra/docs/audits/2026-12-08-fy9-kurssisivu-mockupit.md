@@ -272,3 +272,15 @@ Osion korkeus (px, osio kuvassa; C7:ssä oleva osio mitattu samalla tavalla):
 **Suositus: a** (ruudukko ja sarakenumerot säilyvät, −77 px, nimi on tooltipissa), tai a + c jos opettaja haluaa
 osion pienimmäksi; b vain jos aiheiden nimien täytyy näkyä. Toteutus on jaettu muutos (`templates/omaarvio.js`, `site.css`,
 `test_omaarvio.py` tai vastaava), ei sisältöä.
+
+### C8: aiheen kuvake kaikissa vaihtoehdoissa (opettaja: "Voiko laittaa sen luvun ikonin?")
+Tulkinta: aiheen kuvake sarakeryhmän ylle nimen ja portaiden tilalle; nimi vain tooltip ja `aria-label`.
+- **a ja c (auki):** kuvake 26 px keskitettynä aiheen palkin päällä (jo edellä); nimi `title`issa.
+- **b:** nimellinen versio ylempänä; uusi **b2**: vain kuvake (28 px) rivin alussa, nimi `title`issa. 1280: 346 px, 360: 338 px
+  (b: 298 / 392). [1280](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-c8b2-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-c8b2-360.png) ·
+  koko sivu `mockup-c8b2-{1280,360}.png`. Ilman nimeä rivit tunnistetaan vain kuvakkeesta, joten b2 on vaihtoehdoista
+  heikoin luettavuudeltaan.
+- **Onko yksittäisillä luvuilla (1–15) omat kuvakkeet?** Ei. Jokaisella luvulla on vain luvun avauskuva (`data-fig="hero"`,
+  16 kpl, 1200 × 600 -näkymä luvun kortissa), ei kuvaketta; 66.2 tekee niistä tiedostoja, mutta ne ovat laajoja kuvia eivätkä
+  luettavia 42 px:n sarakkeen yllä. **Suositus: pysy aihekuvakkeissa** (7 kuvaketta, joista 3 uutta hyväksyttävää, C4).
+  Luvun omat kuvakkeet vaatisivat 15 uutta piirrosta ja ne olisivat 42 px:n sarakkeessa liian pieniä.
