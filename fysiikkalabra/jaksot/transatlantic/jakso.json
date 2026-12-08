@@ -355,6 +355,43 @@
           ]
         },
         {
+          "type": "kortit",
+          "id": "possible",
+          "title": "Possible projects (?)",
+          "lead": "Two ideas on top of the twelve core projects. They are possibilities, not part of the course. Nothing in the course or its assessment depends on them, and nothing here promises a place, a team or a date.",
+          "cards": [
+            {
+              "title": "Astro Pi (?)",
+              "text": "A programme run by ESA Education with the Raspberry Pi Foundation, in which young people write Python programs that run on Raspberry Pi computers on the International Space Station. Its two missions are called Mission Zero and Mission Space Lab. In this course it connects to Mission B: reading sensors and handling data."
+            },
+            {
+              "title": "CanSat (?)",
+              "text": "A project in which a team builds a satellite the size of a drink can. It stays a question mark: the course does not build a CanSat. It connects to Mission B: B1 is a payload that records data indoors, and a team could carry that idea further after the 16 lessons."
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "title": "Before you plan on either",
+          "text": [
+            "Who may take part, how teams apply, the deadlines and the rules are set by the organisers and can change every year. Read the programme's own page before you plan anything. Dates and rules are not promised here."
+          ]
+        },
+        {
+          "type": "linkit",
+          "title": "Programme pages",
+          "links": [
+            {
+              "title": "Astro Pi: the European Astro Pi Challenge",
+              "href": "https://astro-pi.org/"
+            },
+            {
+              "title": "CanSat: ESA Education",
+              "href": "https://www.esa.int/Education/CanSat"
+            }
+          ]
+        },
+        {
           "type": "lista",
           "id": "every",
           "title": "What every project page will include",
