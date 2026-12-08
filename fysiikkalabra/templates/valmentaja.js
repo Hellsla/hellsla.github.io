@@ -771,7 +771,7 @@
   const d = V && V.read ? V.read() : null;
   if (d && Array.isArray(d.log)) for (const r of d.log) if (r[2] === 'a' && r[4] === 1 && typeof r[1] === 'string' && r[1].startsWith('fy9-koe#testi-')) result.set(r[1].slice(8), r[3]);
   const link = (card) => { const b = box(card); if (b && b.dataset.review) return { href: b.dataset.review, text: b.dataset.reviewT || b.dataset.review }; return find(card); };
-  const find = (card) => { const a = [...card.querySelectorAll('a[href]')].find((x) => /^[\w-]+\.html(#.*)?$/.test(x.getAttribute('href'))); return a ? { href: a.getAttribute('href'), text: a.textContent.trim() } : null; };
+  const find = (card) => { const a = [...card.querySelectorAll('a[href]')].find((x) => /^[\w-]+(?:\.html)?(#.*)?$/.test(x.getAttribute('href'))); return a ? { href: a.getAttribute('href'), text: a.textContent.trim() } : null; };
   const state = (card) => result.get(card.id) || null;
   const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const unanswered = (m) => [...m.querySelectorAll(SEL)].find((c) => !state(c));

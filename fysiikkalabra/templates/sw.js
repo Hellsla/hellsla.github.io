@@ -19,7 +19,7 @@ function ours(url) {
   return url.origin === SCOPE.origin && url.pathname.startsWith(SCOPE.pathname) && !SKIP.test(relPath(url)) && relPath(url) !== "sw.js";
 }
 function isPage(req, url) {
-  return req.mode === "navigate" || /\.html$/.test(url.pathname) || url.pathname.endsWith("/");
+  return req.mode === "navigate" || /\.html$/.test(url.pathname) || url.pathname.endsWith("/") || !/\.[A-Za-z0-9]+$/.test(url.pathname);   // 72.1: /FY9 is the page FY9.html
 }
 function pageKey(url) { const u = new URL(url); u.search = ""; u.hash = ""; return u.href; }
 
@@ -51,7 +51,8 @@ async function page(req, event) {
   const url = new URL(req.url), key = pageKey(url);
   const cache = await caches.open(PAGES);
   const net = fetch(req).then(async res => { await keep(PAGES, key, res); return res; });
-  const cached = await cache.match(key) || (url.pathname.endsWith("/") ? await cache.match(key + "index.html") : undefined);
+  const cached = await cache.match(key) || (url.pathname.endsWith("/") ? await cache.match(key + "index.html")
+    : /\.[A-Za-z0-9]+$/.test(url.pathname) ? await cache.match(key.replace(/\.html$/, "")) : await cache.match(key + ".html"));   // 72.1: /FY9 and /FY9.html are one page
   if (!cached) return net;                                   // never visited: the network decides, offline it is the browser's own error page
   const timer = new Promise(r => setTimeout(() => r(cached), NET_WAIT));
   event.waitUntil(net.catch(() => {}));                      // a slow answer still refreshes the copy

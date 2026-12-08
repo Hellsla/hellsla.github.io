@@ -268,7 +268,7 @@
     if (stages.length) {
       saved.of = stages.length;
       const pre = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)[^/]*$/) || [])[1] || '';
-      const file = location.pathname.split('/').pop() || '';
+      const file = location.pathname.split('/').pop().replace(/^([\w-]+)$/, '$1.html');   // an address without .html (72.1) is the same page
       const h1 = document.querySelector('main h1'), num = document.querySelector('.crumbs .ch-menu > summary .t');
       const mod = ((toc.querySelector('.toc-head span') || {}).textContent || '').trim();
       // the title as text with its formulas as $TeX$ (KaTeX's text also holds its MathML and annotation: the formula three times)
@@ -646,7 +646,7 @@
           clearTimeout(timer);
           if (!dirty) return writing || Promise.resolve();
           dirty = false; const html = answer.answerHtml || '';
-          const w = (writing || Promise.resolve()).catch(() => {}).then(() => window.flPadStore.put(task.id, html, location.pathname.split('/').pop()))
+          const w = (writing || Promise.resolve()).catch(() => {}).then(() => window.flPadStore.put(task.id, html, location.pathname.split('/').pop().replace(/^([\w-]+)$/, '$1.html')))
             .then(() => { last = html; if (!dirty) say(saveState, msg('pad_saved'), 'ok'); },
               (e) => { dirty = true; say(saveState, saveError(e), 'no'); })
             .finally(() => { if (writing === w) writing = null; });

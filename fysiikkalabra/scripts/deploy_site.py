@@ -27,6 +27,8 @@ sitemap.xml (robots.txt refuses AI crawlers), LICENSE (all rights reserved). The
 """
 import argparse, json, os, pathlib, re, shutil, sys, urllib.parse
 
+import cleanurls
+
 DOMAIN = "ruukkilab.fi"
 BASE = f"https://{DOMAIN}/"
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -91,6 +93,10 @@ def write_extras(out):
         rel = p.relative_to(out).as_posix()
         if rel.split("/")[-1] == "index.html":
             rel = rel[: -len("index.html")]
+        elif (p.with_suffix("")).is_dir():
+            pass                                # tyokalut.html beside tyokalut/ keeps its .html (cleanurls.py)
+        else:
+            rel = rel[: -len(".html")]          # the published address is /FY9 (work queue 72.1, B 332)
         urls.append(f"  <url><loc>{BASE}{urllib.parse.quote(rel)}</loc></url>")
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -131,7 +137,7 @@ def check_links(out):
             target = pathlib.Path(os.path.normpath(target))
             if target != root and root not in target.parents:
                 missing.append(f"{f.relative_to(out)} -> {r} (outside the site)")
-            elif not target.exists():
+            elif not target.exists() and not cleanurls.resolves(root, f, path):
                 if f.suffix == ".css" and target.suffix in (".woff", ".ttf") and target.with_suffix(".woff2").exists():
                     fallback += 1
                 else:
@@ -189,6 +195,7 @@ def main():
     if a.models:
         copy_models(a.models, out)
     recordings = copy_audio(a.audio, out) if a.audio else 0
+    cleanurls.clean_site(out)               # extensionless addresses in the published copy only (72.1; site/ keeps .html for file:// use)
     n = write_extras(out)
     privacy, canon = check_privacy(out), check_canonical(out)
     missing, fallback = check_links(out)
