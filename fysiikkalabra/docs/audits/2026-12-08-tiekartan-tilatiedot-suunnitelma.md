@@ -247,7 +247,13 @@ kerättyä oppilastietoa, pedagogisen vaikuttavuuden arviointi opettajan omin mi
 "Never": ei seurantaa, ei kirjautumisia, ei lomakkeita, jotka keräävät oppilastietoa. Palaute- ja vaikuttavuusmenetelmän
 on siis oltava opettajan paperilla tai kokouksessa tekemä, ei sivustolla.
 
-## 8. Kysymykset opettajalle (suositus ensin)
+## 8. Päätökset (opettaja 2026-12-08)
+Opettaja hyväksyi suunnitelman: kysymykset 1–8 suositusten mukaan, kokonaisuustason prioriteetit ehdotuksena P1–P3 (ei P0).
+Kirjaus: `docs/hyvaksynnat.md` **B 325** (`main`issa). Toteutus 70.1–70.3 on työjonossa kohdan 4 mukaan (kolme jaettua PR:ää,
+yksi kerrallaan); 70.4 (changelog-sivu) on siirretty myöhemmäksi, **B 326** (opettaja: "noh laita muistiin, ei ole nyt
+ajankohtaista"). Alla olevat kysymykset ja suositukset ovat päätöshetken (8.12.2026 klo 08.15) tekstiä.
+
+## 8a. Kysymykset opettajalle (suositus ensin)
 
 1. **Hyväksytäänkö suunta: yksi generoitu tiekartta kolmesta lähteestä (GitHub, `hyvaksynnat.md`, `tyojono.md`)?**
    Suositus: kyllä; toteutus kolmena PR:nä (kohta 4), ensin `check` ilman muuta muutosta.

@@ -440,4 +440,4 @@ Nykyinen tyyppi 5 (`choices`, tasolla 2 `reasons`), ei uutta koodia, ei ydinteht
 57.3–57.7 FY3, FY4, FY5, FY6, FY7–FY8: yksi PR per kurssi, eri kurssit rinnakkain.
 
 ## 70. Tiekartan tilatietojen yhtenäistäminen ja strateginen kehitysnäkymä (opettaja 2026-12-08 koordinaattorin chatissa)
-70.0 **Varattu: claude/70-0-tiekartan-tilatiedot** Selvitys ja suunnitelma, vain md ja mockup-kuvat (`docs/audits/2026-12-08-tiekartan-tilatiedot-suunnitelma.md`, `docs/audits/2026-12-08-tiekartan-strateginen-nakyma/`); ei koodia, skriptejä eikä workflow-muutoksia. Toteutus vasta opettajan päätösten jälkeen, jaettuna muutoksena yksin.
+70.0 **TEHTY** (PR #1181; opettaja hyväksyi suunnitelman, B 325) Selvitys ja suunnitelma, vain md ja mockup-kuvat (`docs/audits/2026-12-08-tiekartan-tilatiedot-suunnitelma.md`, `docs/audits/2026-12-08-tiekartan-strateginen-nakyma/`); ei koodia, skriptejä eikä workflow-muutoksia. Toteutus vasta opettajan päätösten jälkeen, jaettuna muutoksena yksin.
