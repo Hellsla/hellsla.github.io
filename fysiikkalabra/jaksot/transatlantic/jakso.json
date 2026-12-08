@@ -576,7 +576,20 @@
           "title": "Essential question",
           "text": [
             "What would humans need to survive on the Moon or Mars?",
-            "Today you compare three places, find out what a human body needs, and learn how heat moves, so that you can design a habitat that keeps people alive. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $40\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The experiment and the habitat challenge follow on this page when they are finished."
+            "Today you compare three places, find out what a human body needs, and learn how heat moves, so that you can design a habitat that keeps people alive. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $40\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The experiment and the habitat challenge come next, in the second part of this lesson page."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "activities",
+          "title": "Today's activities",
+          "lead": "Input · $20\\,\\text{min}$. Your task for this part: answer one question in three sentences.",
+          "ordered": true,
+          "items": [
+            "Explore the comparison table below and press the buttons to compare worlds ($8\\,\\text{min}$).",
+            "Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
+            "Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
+            "Choose one question from \"Choose a question\" at the end. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
           ]
         },
         {
@@ -592,30 +605,16 @@
           ]
         },
         {
-          "type": "kortit",
+          "type": "lista",
           "id": "concepts",
           "title": "Key concepts",
-          "cards": [
-            {
-              "title": "Gravity",
-              "text": "The pull of a world on everything near it. It sets your weight, not your mass."
-            },
-            {
-              "title": "Air pressure",
-              "text": "The force of air on each square metre. A habitat has to hold air in."
-            },
-            {
-              "title": "Radiation",
-              "text": "Fast particles and light that can harm cells. Air, water and soil can shield you."
-            },
-            {
-              "title": "Life support",
-              "text": "The systems that supply air, water, food and a safe temperature."
-            },
-            {
-              "title": "Heat transfer",
-              "text": "Energy moving from hot to cold by conduction, convection or radiation."
-            }
+          "lead": "Five ideas carry the lesson.",
+          "items": [
+            "Gravity sets your weight, not your mass.",
+            "Air pressure is a force on each square metre; a habitat has to hold its air in.",
+            "Radiation can harm cells; air, water and soil shield you.",
+            "Life support supplies air, water, food and a safe temperature.",
+            "Heat moves from hot to cold by conduction, convection or radiation."
           ]
         },
         {
@@ -635,19 +634,9 @@
               "Mars has a thin atmosphere of carbon dioxide."
             ],
             [
-              "gravity",
-              "the force that pulls bodies towards a planet or moon",
-              "Gravity on the Moon is weaker than on Earth."
-            ],
-            [
               "weight",
               "the force of gravity on a body, in newtons",
               "Your weight changes on the Moon, but your mass does not."
-            ],
-            [
-              "pressure",
-              "force on each unit of area",
-              "The air inside a habitat pushes on the walls."
             ],
             [
               "vacuum",
@@ -655,19 +644,19 @@
               "There is almost a vacuum on the Moon's surface."
             ],
             [
-              "radiation",
-              "energy or fast particles that travel through space",
-              "Radiation is stronger where there is no thick atmosphere."
-            ],
-            [
               "dose",
-              "a measure of how much radiation the body takes in",
+              "how much radiation the body takes in; measured in sieverts (Sv)",
               "The astronauts' dose is checked every day."
             ],
             [
               "shielding",
               "material that blocks radiation",
               "Soil on the roof can work as shielding."
+            ],
+            [
+              "regolith",
+              "loose dust and broken rock on the surface of the Moon or Mars",
+              "Regolith could cover a habitat as shielding."
             ],
             [
               "insulation",
@@ -680,35 +669,17 @@
               "Heat leaves the cup by conduction through its wall."
             ],
             [
-              "life support",
-              "the systems that keep people alive",
-              "Life support cleans the air and recycles water."
-            ],
-            [
-              "habitat",
-              "a place built for people to live in",
-              "A habitat is a sealed home with its own air."
+              "convection",
+              "heat carried by a moving gas or liquid",
+              "Warm air rises by convection."
             ]
-          ]
-        },
-        {
-          "type": "lista",
-          "id": "activities",
-          "title": "Today's activities",
-          "lead": "Input · $20\\,\\text{min}$",
-          "ordered": true,
-          "items": [
-            "Explore the comparison table below and press the buttons to compare any worlds ($8\\,\\text{min}$).",
-            "Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
-            "Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
-            "Use the sentence frames to write three sentences in your notebook: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
           ]
         },
         {
           "type": "vertailu",
           "id": "compare",
           "title": "Earth, Moon and Mars compared",
-          "lead": "The bars show each value as a share of the largest one in its row. The buttons show or hide a world.",
+          "lead": "Which difference would be hardest for a habitat to handle? Look for it. The bars show each value as a share of the largest one in its row; the buttons show or hide a world.",
           "head": [
             "Earth",
             "Moon",
@@ -740,7 +711,7 @@
                   "rel": 1
                 },
                 {
-                  "t": "$3\\times10^{-10}\\,\\text{Pa}$ (night)",
+                  "t": "$3\\cdot10^{-10}\\,\\text{Pa}$ (night)",
                   "rel": 0
                 },
                 {
@@ -774,10 +745,10 @@
               ]
             },
             {
-              "label": "Radiation dose on the surface",
+              "label": "Radiation dose",
               "cells": [
                 {
-                  "t": "about $0.016\\,\\text{mSv/day}$",
+                  "t": "about $0.016\\,\\text{mSv/day}$ (all sources)",
                   "rel": 0.012
                 },
                 {
@@ -791,7 +762,7 @@
               ]
             }
           ],
-          "note": "Values from NASA's planetary fact sheets, rounded. Earth's air pressure and the Moon's night pressure are from the same sheets. Dose rates come from different instruments and years and are indicative only: Earth is the average for a person in Finland, including radon and medical examinations; the Moon is a measurement by the Chang'e-4 lander; Mars is a measurement by the Curiosity rover. Sources are listed at the end of the page."
+          "note": "Values from NASA's planetary fact sheets, rounded. Earth's air pressure and the Moon's night pressure are from the same sheets. Gravity of Mars: the course value. Dose rates come from different instruments, in different years of the Sun's activity cycle, and are indicative only: Earth is the average for a person in Finland from all sources, mostly radon from the ground and medical examinations, so it is not a measure of radiation from space; the Moon is a measurement by the Chang'e-4 lander; Mars is a measurement by the Curiosity rover. Sources are listed at the end of the page."
         },
         {
           "type": "teksti",
@@ -815,11 +786,11 @@
           "type": "kortit",
           "id": "needs",
           "title": "What a human needs",
-          "lead": "Every item on this list is something a habitat or a suit has to supply. The values are NASA's planning figures for the International Space Station.",
+          "lead": "Most items on this list are something a habitat or a suit has to supply. The air and water values are NASA planning figures for the International Space Station.",
           "cards": [
             {
               "title": "Air",
-              "text": "A person uses about $0.84\\,\\text{kg}$ of oxygen a day and breathes out about $1.0\\,\\text{kg}$ of carbon dioxide, which must be removed. The air must also have enough pressure."
+              "text": "A person uses about $0.8\\,\\text{kg}$ of oxygen a day and breathes out carbon dioxide, which must be removed. The air must also have enough pressure."
             },
             {
               "title": "Water",
@@ -849,8 +820,8 @@
           "title": "Why a habitat has to be strong",
           "text": [
             "Think of one square metre of the wall of a habitat on the Moon. Inside, the air pushes outward with the pressure of about $101\\,\\text{kPa}$. Outside, there is almost a vacuum, so almost nothing pushes back. Pressure is force per area, $p = F/A$, so the net force on the wall is:",
-            "$$\\begin{aligned}F &= pA\\\\ &= 101\\,\\text{kPa}\\cdot 1\\,\\text{m}^2\\\\ &\\approx 1.0\\times10^{5}\\,\\text{N}\\end{aligned}$$",
-            "This is the weight of about $10\\,\\text{t}$ on Earth, on every square metre. The wall must not break, leak or crack, and engineers do not lower the pressure much, because people need enough oxygen to breathe."
+            "$$\\begin{aligned}F &= pA\\\\ &= 101\\,000\\,\\text{Pa}\\cdot 1\\,\\text{m}^2\\\\ &\\approx 1.0\\cdot10^{5}\\,\\text{N}\\end{aligned}$$",
+            "This is the weight of about $10\\,\\text{t}$ on Earth, on every square metre. The wall must not break, leak or crack, and engineers can lower the pressure only partly: people need enough oxygen, and air rich in oxygen burns easily, so a habitat still keeps tens of kilopascals inside."
           ]
         },
         {
@@ -858,43 +829,32 @@
           "id": "fig-pressure",
           "file": "habitat-pressure.svg",
           "alt": "A dome-shaped habitat on the surface of the Moon. Arrows point outward from the air inside the dome, which has a pressure of about 101 kilopascals. Outside, the pressure is about zero. The net force on one square metre of the wall is about 100 000 newtons.",
-          "caption": "Figure 3. A model of a habitat dome on the Moon (schematic). The arrows show the push of the air on the wall. On each square metre of wall the force is about $1.0\\times10^{5}\\,\\text{N}$."
+          "caption": "Figure 3. A model of a habitat dome on the Moon (schematic). The arrows show the push of the air on the wall. On each square metre of wall the force is about $1.0\\cdot10^{5}\\,\\text{N}$."
         },
         {
           "type": "teksti",
           "id": "radiation",
           "title": "Radiation: the shield you cannot see",
           "text": [
-            "Space is full of fast particles from the Sun and from far away in the galaxy. On Earth, two things protect us: the air above us and Earth's magnetic field. The Moon has no air to speak of, and Mars has a very thin atmosphere. Radiation dose is measured in sieverts, and the table shows millisieverts per day: the Moon's surface gets about $1.4\\,\\text{mSv/day}$, Mars about $0.64\\,\\text{mSv/day}$ and Earth only about $0.016\\,\\text{mSv/day}$.",
-            "You can estimate how much air is above you. Air pressure comes from the weight of the air above, so the mass of air over an area $A$ is $m = pA/g$. For $A = 1\\,\\text{m}^2$:",
-            "$$\\begin{aligned}m_\\text{Earth} &= \\frac{pA}{g}\\\\ &= \\frac{101\\,\\text{kPa}\\cdot 1\\,\\text{m}^2}{9.81\\,\\text{m/s}^2}\\\\ &\\approx 1.0\\times10^{4}\\,\\text{kg}\\end{aligned}$$",
-            "$$\\begin{aligned}m_\\text{Mars} &= \\frac{pA}{g}\\\\ &= \\frac{636\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{3.71\\,\\text{m/s}^2}\\\\ &\\approx 1.7\\times10^{2}\\,\\text{kg}\\end{aligned}$$",
-            "So there are about $10\\,\\text{t}$ of air above each square metre on Earth, and only about $170\\,\\text{kg}$ on Mars. This is a simple model that treats gravity as the same at every height, but it shows why Mars's sky shields so little.",
-            "Engineers have proposed covering a habitat with a layer of lunar or Martian soil, called regolith, as shielding. This is a technological possibility that has been studied and tested on paper and in models, but not yet built on the Moon."
+            "Space is full of fast particles from the Sun and from far away in the galaxy. On Earth, two things protect us from them: the air above us and Earth's magnetic field. The Moon has no air to speak of, and Mars has a very thin atmosphere. Radiation dose is measured in sieverts, and the table shows millisieverts per day: the Moon's surface gets about $1.4\\,\\text{mSv/day}$ and Mars about $0.64\\,\\text{mSv/day}$. The figure for Earth in the table is a person's dose from all sources, mostly radon from the ground and medical examinations. The dose from space at the ground is only a small part of it.",
+            "Engineers have proposed covering a habitat with a layer of regolith as shielding. This is a technological possibility that has been studied in plans and models, but it has not yet been built on the Moon."
           ]
         },
         {
           "type": "teksti",
-          "id": "heat",
-          "title": "How heat moves, and what insulation does",
+          "id": "further",
+          "title": "Go further (optional): how much air is above you?",
           "text": [
-            "Heat is energy that moves from a hotter place to a colder one. There are three ways. In conduction, energy passes between particles that touch. In convection, a moving gas or liquid carries the energy. In thermal radiation, light and infrared carry it, and this works through a vacuum.",
-            "On the Moon there is no air, so there is no convection outside, and the surface heats and cools by radiation. Inside a habitat, heat leaves through the wall mostly by conduction. Insulation is a material that conducts heat badly. For a wall with a steady temperature difference, the heat power is:",
-            "$$P = \\frac{kA\\Delta T}{d}$$",
-            "Here $P$ is the heat power through the wall (in $\\text{W}$), $k$ is the thermal conductivity of the material (in $\\text{W}/(\\text{m}\\cdot\\text{K})$), $A$ is the area of the wall, $\\Delta T$ is the temperature difference between inside and outside and $d$ is the thickness of the wall. To lose less heat, choose a material with a small $k$ or make the wall thicker. In the experiment you test this idea with real materials."
+            "Air pressure comes from the weight of the air above, so the mass of air over an area $A$ is $m = pA/g$. For $A = 1\\,\\text{m}^2$:",
+            "$$\\begin{aligned}m_\\text{Earth} &= \\frac{pA}{g}\\\\ &= \\frac{101\\,000\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{9.81\\,\\text{m/s}^2}\\\\ &\\approx 1.0\\cdot10^{4}\\,\\text{kg}\\end{aligned}$$",
+            "$$\\begin{aligned}m_\\text{Mars} &= \\frac{pA}{g}\\\\ &= \\frac{636\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{3.71\\,\\text{m/s}^2}\\\\ &\\approx 1.7\\cdot10^{2}\\,\\text{kg}\\end{aligned}$$",
+            "So there are about $10\\,\\text{t}$ of air above each square metre on Earth, and only about $170\\,\\text{kg}$ on Mars. This is a simple model that treats gravity as the same at every height, but it shows why Mars's sky shields so little."
           ]
-        },
-        {
-          "type": "kuva",
-          "id": "fig-heat",
-          "file": "heat-transfer.svg",
-          "alt": "Three small pictures. Conduction: a hot block, a wall and a cold block in a row, with an arrow of heat through them. Convection: a box with air that rises above a hot floor and sinks again in a loop. Thermal radiation: a hot body sends wavy rays across empty space to a cold body.",
-          "caption": "Figure 4. The three ways heat moves (schematic). Conduction needs touching matter, convection needs a moving gas or liquid, and radiation works through a vacuum, so on the Moon only conduction and radiation are possible."
         },
         {
           "type": "taulukko",
           "id": "certainty",
-          "title": "How sure are we?",
+          "title": "Go further (optional): how sure are we?",
           "lead": "A scientist always asks what kind of statement they are reading. Here are five statements from this lesson, labelled by kind.",
           "caption": "Five statements and the kind of knowledge each one is",
           "head": [
@@ -925,6 +885,24 @@
           ]
         },
         {
+          "type": "teksti",
+          "id": "heat",
+          "title": "How heat moves, and what insulation does",
+          "text": [
+            "Heat is energy that moves from a hotter place to a colder one. There are three ways. In conduction, energy passes between particles that touch. In convection, a moving gas or liquid carries the energy. In thermal radiation, light and infrared carry it, and this works through a vacuum.",
+            "On the Moon there is no air, so there is no convection outside, and the surface exchanges heat with space only by radiation. Through a solid wall, heat moves by conduction. Insulation is a material that conducts heat badly. For a wall with a steady temperature difference, the heat power is:",
+            "$$P = \\frac{kA\\Delta T}{d}$$",
+            "Here $P$ is the heat power through the wall (in $\\text{W}$), $k$ is the thermal conductivity of the material (in $\\text{W}/(\\text{m}\\cdot\\text{K})$), $A$ is the area of the wall, $\\Delta T$ is the temperature difference between inside and outside and $d$ is the thickness of the wall. To lose less heat, choose a material with a small $k$ or make the wall thicker. In the experiment you test this idea with real materials."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-heat",
+          "file": "heat-transfer.svg",
+          "alt": "Three small pictures. Conduction: a hot block, a wall and a cold block in a row, with an arrow of heat through them. Convection: a box with air that rises above a hot floor and sinks again in a loop. Thermal radiation: a hot body sends wavy rays across empty space to a cold body.",
+          "caption": "Figure 4. The three ways heat moves (schematic). Conduction needs touching matter, convection needs a moving gas or liquid, and radiation works through a vacuum, so outside on the Moon only conduction and radiation are possible."
+        },
+        {
           "type": "taulukko",
           "id": "language",
           "title": "English for comparing, describing and justifying",
@@ -938,7 +916,7 @@
           "rows": [
             [
               "Compare",
-              "[A] is [higher / lower / stronger / weaker] than [B]. [A] is only [fraction] of [B].",
+              "[A] is [higher / lower / stronger / weaker] than [B]. [A] is only [fraction / percentage] of [B].",
               "The gravity of Mars is lower than the gravity of Earth. It is only about $38\\,\\%$ of it."
             ],
             [
@@ -949,15 +927,15 @@
             [
               "Justify a decision",
               "We chose [choice] because [reason]. This means [result].",
-              "We chose a round roof because it spreads the pressure. This means the wall can be thinner."
+              "We chose a round roof because a curved wall carries the pressure evenly, without bending. This means the wall can be thinner."
             ]
           ]
         },
         {
           "type": "lista",
           "id": "discuss",
-          "title": "Talk about it",
-          "lead": "Choose one question and answer it in your notebook in two or three sentences.",
+          "title": "Choose a question",
+          "lead": "Pick one question. Your three sentences answer it: one compares, one describes and one justifies.",
           "items": [
             "Which difference between Earth and the Moon is the hardest for a habitat to handle, and why?",
             "Mars has a little air and the Moon has almost none. How does that change what a habitat on Mars needs?",
@@ -969,7 +947,7 @@
           "id": "project",
           "title": "How this lesson feeds your project",
           "text": [
-            "This is the seed of Mission A. If you choose project A1, Habitat Insulation, you will test how material and thickness change how fast a warm container cools. The graph you make in the experiment can become the first figure of your magazine article."
+            "This is the seed of Mission A. If you choose project A1, Habitat Insulation, you will test how material and thickness change how fast a warm container cools. The graph you make in the experiment can become the first figure of your magazine article. If you read The Martian in the Book Club, the values in the table help you judge how plausible a Mars survival story is."
           ]
         },
         {
@@ -977,14 +955,14 @@
           "id": "next",
           "title": "Next steps",
           "text": [
-            "Next on this page: the insulation experiment, in which you compare three materials with a temperature sensor and make a graph, and the engineering challenge, in which you design a concept for a lunar base or a Mars habitat. Until it opens, finish your three sentences and keep them in your notebook."
+            "Next comes the second part of this lesson: the insulation experiment, in which you compare three materials with a temperature sensor and make a graph, and the engineering challenge, in which you design a concept for a lunar base or a Mars habitat. Keep your three sentences in your notebook for it."
           ]
         },
         {
           "type": "linkit",
           "id": "sources",
           "title": "Sources",
-          "lead": "Facts and values in this part come from these pages (checked in December 2026).",
+          "lead": "Facts and values in this part come from these pages (checked in December 2026). The Moon dose is from the Chang'e-4 lander (Zhang and others, Science Advances, 2020).",
           "links": [
             {
               "title": "NASA Moon fact sheet",
@@ -1011,8 +989,12 @@
               "url": "https://www.terveyskyla.fi/en/examinationhub/before-the-examination/information-about-radiation/information-on-radiation-doses-from-examinations"
             },
             {
-              "title": "NASA: Environmental Control and Life Support System fact sheet",
+              "title": "NASA: Environmental Control and Life Support System fact sheet (oxygen)",
               "url": "https://www.nasa.gov/wp-content/uploads/2020/10/g-281237_eclss_0.pdf"
+            },
+            {
+              "title": "NASA: ECLSS technical brief OCHMO-TB-002 (drinking water)",
+              "url": "https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-002-eclss.pdf"
             },
             {
               "title": "Flight Plan: all 16 lessons",
