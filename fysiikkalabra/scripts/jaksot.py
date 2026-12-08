@@ -78,6 +78,22 @@ def load(jid, lang=i18n.SOURCE):
     return json.loads(data_file(jid, lang).read_text()) if source(jid).is_file() else None
 
 
+def pic_file(jid, name, lang=i18n.SOURCE):
+    """A picture of the unit's kuvat/ folder in `lang`, or the unit's own where the language has none; None if there is neither."""
+    for f in ([DIR / jid / lang / PICS / name] if lang != i18n.SOURCE else []) + [DIR / jid / PICS / name]:
+        if f.is_file(): return f
+    return None
+
+
+def svg_problem(text):
+    """Why an SVG may not be put into a page as it is, or ''."""
+    if not re.match(r"\s*(<\?xml[^>]*\?>\s*)?(<!--.*?-->\s*)*<svg\b", text, re.S): return "it is not an SVG"
+    low = text.lower()
+    if "<script" in low or re.search(r"\son[a-z]+\s*=", low) or "javascript:" in low or "<iframe" in low: return "it has a script"
+    if re.search(r"(?:href|src)\s*=\s*[\"'](?!#)", low) or "url(http" in low or "@import" in low: return "it points outside itself"
+    return ""
+
+
 def item_dir(jid, lang=i18n.SOURCE):
     return DIR / jid / ITEMS if lang == i18n.SOURCE else DIR / jid / lang / ITEMS
 
@@ -142,8 +158,8 @@ def validate(icons=()):
             if h.get("status") == "planned" and isinstance(front, dict) and (set(t.get("front", {})) != set(front) or t["front"].get("icon") != front.get("icon")):
                 errs.append(f"{name}: front has the same keys and icon as {where}")
         for p in (DIR / jid).iterdir():
-            if p.is_dir() and p.name != ITEMS and p.name not in i18n.languages():
-                errs.append(f"jaksot/{jid}/{p.name}/: a unit's folders are {ITEMS}/ and a language's code")
+            if p.is_dir() and p.name not in (ITEMS, PICS) and p.name not in i18n.languages():
+                errs.append(f"jaksot/{jid}/{p.name}/: a unit's folders are {ITEMS}/, {PICS}/ and a language's code")
         errs += validate_pages(jid)
     return errs
 
@@ -173,13 +189,21 @@ def validate(icons=()):
 #   rinnakkain    "blocks": [two blocks side by side]
 #   kappale       "text", "class"
 #   taidot        "skills": [{"title", "signs", "evidence"}], "how", "note", "after"
+#   kuva          "svg": a file of the unit's kuvat/ folder (inline SVG, no script, no outside address), "alt" (the whole
+#                 text alternative), "caption"; optional "id". Labels in the picture are LaTeX in foreignObject (NOTES.md §3)
+#   taulukko      "head": [column heads], "rows": [[cells]] (the first cell of a row is its head), optional "caption" (read
+#                 aloud only), "note"
+#   vertailu      "head": [what is compared, one name per column], "rows": [{"label", "cells": [text | {"t", "rel"}]}] with
+#                 "rel" 0..1 drawing a bar (the value relative to the largest of the row); a table without script, with ahjo.js
+#                 one button per column (pressed = shown) to compare any of them; optional "note"
 #   varoitukset   "draft", "stop"
 #   roolit        "roles": [{"who": "mentor" | "teacher", "items"}], "note"
 #   turva-aiheet  "topics": [{"id", "icon", "title", "do", "teacher"}]
 #   loppulinkit   "text", "link": {"title", "href"} (shown where that page is built), "links": [{"title", "url"}]
 BLOCKS = ("teksti", "lista", "kortit", "linkit", "pikavalikko", "nyt", "kokemukset", "sarakkeet", "johdanto", "polku", "ohjelinkit",
-          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit")
-SECTIONS = ("teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit")   # blocks with id and title
+          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu")
+SECTIONS = ("teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu")
+PICS = "kuvat"   # blocks with id and title
 ITEM_STATUSES = ("valmis", "idea", "luonnos")
 FILE_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\.html")
 esc = lambda s: _h.escape(str(s), quote=True)
@@ -362,6 +386,28 @@ def _block(jid, d, b, lang, ctx=None):
             f'<li class="kr-card"><h3>{esc(k["title"])}</h3><p class="kr-signs-h">{esc(u["signs"])}</p>{_ul(k["signs"])}'
             f'<p class="kr-evidence"><strong>{esc(u["evidence"])}:</strong> {esc(k["evidence"])}</p></li>' for k in b["skills"]) + '</ul>'
         return _sec(b["id"], b["title"], skills + f'<p>{esc(b["how"])}</p><p class="kr-note">{esc(b["note"])}</p><p>{esc(b["after"])}</p>', b.get("lead", ""))
+    if t == "kuva":
+        f = pic_file(jid, b["svg"], lang)
+        svg = re.sub(r"^\s*(<\?xml[^>]*\?>\s*)?(<!--.*?-->\s*)*", "", f.read_text(), flags=re.S).strip()
+        fid = f' id="{esc(b["id"])}"' if b.get("id") else ""
+        return (f'<figure class="kr-fig"{fid}>'
+                f'<div class="kr-fig-pic" role="img" aria-label="{esc(b["alt"])}">{svg}</div><figcaption>{esc(b["caption"])}</figcaption></figure>')
+    if t == "taulukko":
+        rows = "".join("<tr>" + f'<th scope="row">{esc(r[0])}</th>' + "".join(f"<td>{esc(c)}</td>" for c in r[1:]) + "</tr>" for r in b["rows"])
+        inner = (f'<table class="kr-table"><caption class="visually-hidden">{esc(b.get("caption") or b["title"])}</caption><thead><tr>'
+                 + "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"]) + f'</tr></thead><tbody>{rows}</tbody></table>'
+                 + (f'<p class="kr-note">{esc(b["note"])}</p>' if b.get("note") else ""))
+        return _sec(b["id"], b["title"], inner, b.get("lead", ""))
+    if t == "vertailu":
+        def cell(c):
+            c = c if isinstance(c, dict) else {"t": c}
+            bar = f'<span class="kr-cmp-bar" aria-hidden="true" style="--rel:{float(c["rel"]):.4g}"></span>' if "rel" in c else ""
+            return f'<td>{esc(c["t"])}{bar}</td>'
+        rows = "".join(f'<tr><th scope="row">{esc(r["label"])}</th>' + "".join(cell(c) for c in r["cells"]) + "</tr>" for r in b["rows"])
+        inner = (f'<table class="kr-table kr-cmp" data-cmp="{esc(b["title"])}"><caption class="visually-hidden">{esc(b["title"])}</caption><thead><tr><td></td>'
+                 + "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"]) + f'</tr></thead><tbody>{rows}</tbody></table>'
+                 + (f'<p class="kr-note">{esc(b["note"])}</p>' if b.get("note") else ""))
+        return _sec(b["id"], b["title"], inner, b.get("lead", ""))
     if t == "varoitukset":
         return (f'<p class="notice" role="note"><span class="ahjo-badge planned">{esc(u["draft_badge"])}</span> {esc(b["draft"])}</p>'
                 f'<p class="kr-stop" role="note">{icon("power")}<strong>{esc(b["stop"])}</strong></p>')
@@ -433,7 +479,7 @@ def front_row(jid, lang=i18n.SOURCE):
 NEEDS = {   # what each block type must have (a list unless said otherwise), beyond id and title for a section
     "teksti": ("text",), "lista": ("items",), "linkit": ("links",), "pikavalikko": ("items",), "kokemukset": ("past", "upcoming_links"),
     "sarakkeet": ("cols",), "polku": ("stages",), "ohjelinkit": ("guides",), "kausi": ("phases",), "paivakirja": ("questions", "template"),
-    "rinnakkain": ("blocks",), "taidot": ("skills",), "roolit": ("roles",), "turva-aiheet": ("topics",), "loppulinkit": ("links",),
+    "rinnakkain": ("blocks",), "taidot": ("skills",), "roolit": ("roles",), "turva-aiheet": ("topics",), "loppulinkit": ("links",), "taulukko": ("head", "rows"), "vertailu": ("head", "rows"),
 }
 
 
@@ -472,6 +518,22 @@ def validate_pages(jid, taken=()):
                 if b.get("from") == ITEMS:
                     if not list(item_dir(jid).glob("*.json")): errs.append(f"{bw}: from {ITEMS}, but jaksot/{jid}/{ITEMS}/ has no .json file")
                 elif not (isinstance(b.get("cards"), list) and b["cards"] and all(c.get("title") and c.get("text") for c in b["cards"])): errs.append(f'{bw}: cards with title and text, or "from": "{ITEMS}"')
+            if b["type"] == "kuva":
+                if not (b.get("alt") and b.get("caption")): errs.append(f"{bw}: a picture has alt (its text alternative) and a caption")
+                for lg in [i18n.SOURCE] + i18n.languages():
+                    f = pic_file(jid, b.get("svg") or "", lg)
+                    if not f: errs.append(f"{bw}: no file jaksot/{jid}/{PICS}/{b.get('svg')}"); break
+                    if svg_problem(f.read_text()): errs.append(f"{bw}: {_rel(f)}: {svg_problem(f.read_text())}")
+            if b["type"] == "taulukko" and not all(isinstance(r, list) and len(r) == len(b.get("head", [])) for r in b.get("rows", [])):
+                errs.append(f"{bw}: every row has as many cells as the head has columns")
+            if b["type"] == "vertailu":
+                n = len(b.get("head", []))
+                if not all(isinstance(r, dict) and r.get("label") and isinstance(r.get("cells"), list) and len(r["cells"]) == n for r in b.get("rows", [])):
+                    errs.append(f"{bw}: every row has a label and one cell for each name in head")
+                for r in b.get("rows", []):
+                    for c in r.get("cells", []) if isinstance(r, dict) else []:
+                        if isinstance(c, dict) and not (isinstance(c.get("t"), str) and (c.get("rel") is None or isinstance(c["rel"], (int, float)) and 0 <= c["rel"] <= 1)):
+                            errs.append(f"{bw}: a cell is text or {{t, rel 0..1}}")
             for l in b.get("links", []) if b["type"] == "linkit" else []:
                 if not l.get("title") or bool(l.get("href")) == bool(l.get("url")) or (l.get("url") and not l["url"].startswith("https://")):
                     errs.append(f"{bw}: a link has a title and either href (a page of the site) or an https url")

@@ -1645,7 +1645,7 @@ def build_language(lang):
             crumb = f'<a href="index.html">{T("site.name")}</a> › <a href="{code}.html">{esc(c["title"])}</a> › '
             mark = ahjo.kiviruukki_mark if jd["jakso"]["theme"] == "kiviruukki" else (lambda h: h)
             for p in jd["pages"][1:]:
-                (out / p["file"]).write_text(mark(page(p["title"], jaksot.page_body(ju, jd, p["file"], lang), crumb + esc(p["title"]), p["file"], p["lead"],
+                (out / p["file"]).write_text(mark(page(p["title"], jaksot.page_body(ju, jd, p["file"], lang) + '<script src="ahjo.js"></script>', crumb + esc(p["title"]), p["file"], p["lead"],
                                                        main_class="reading module-page local-course kr-theme kr-team")))
                 kr_built.append(p["file"])
         if lt:                                           # its parts, toolkit and workshop cards, under the course page in the breadcrumb
