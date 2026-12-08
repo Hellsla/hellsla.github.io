@@ -1,0 +1,52 @@
+<!doctype html><html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Strateginen kehitysnäkymä (mockup)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,650&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#f6f7f3;--surface:#fff;--fg:#1d2a22;--muted:#5b6b60;--line:#d9e0d8;--green:#2f6b4a;--terra:#b65a34;
+--s-plan:#5b6b60;--s-wait:#9a6b00;--s-ok:#2f6b4a;--s-queue:#2f5f8a;--s-work:#b65a34;--s-done:#2f6b4a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 "Plus Jakarta Sans",system-ui,sans-serif;padding:24px 16px 40px}
+.wrap{max-width:1180px;margin:0 auto}h1{font:650 30px/1.15 Fraunces,Georgia,serif;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 14px;max-width:80ch}
+.legend{font-size:12px;color:var(--muted);margin:0 0 12px}
+.row{display:grid;grid-template-columns:2.2em minmax(0,1.5fr) 150px 84px minmax(0,2fr) 64px 92px;gap:4px 12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 12px;margin-bottom:6px}
+.head{background:none;border:0;padding:0 12px;font:700 11px/1 "Plus Jakarta Sans";letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.id{font:650 13px Fraunces,serif;color:var(--muted)}
+.name{font-weight:700;min-width:0}.name small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.st{font:700 11px/1 "Plus Jakarta Sans";letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.n{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}.n i{font-style:normal;color:var(--muted);font-weight:400}
+.nx{color:var(--fg);font-size:13px;min-width:0}.mu{color:var(--muted)}
+.p{font-weight:700}.p small{font-weight:400;color:var(--muted)}
+.t{font-size:12px}
+details.more{grid-column:2/-1;font-size:12px;color:var(--muted)}details summary{cursor:pointer;color:var(--green)}
+details dl{display:grid;grid-template-columns:max-content 1fr;gap:2px 12px;margin:6px 0 2px}details dt{font-weight:600;color:var(--fg)}details dd{margin:0}
+.note{font-size:12px;color:var(--muted);margin-top:12px}
+@media(max-width:700px){.head{display:none}.row{grid-template-columns:2em 1fr auto;padding:9px 12px}
+.row .name{grid-column:2}.row .st{grid-column:3;text-align:right}.row .n,.row .nx,.row .p,.row .t{grid-column:2/-1}
+.row .n::before{content:"Vaiheet ";color:var(--muted);font-weight:400}.row .nx::before{content:"Seuraavaksi: ";color:var(--muted)}
+.row .t::before{content:"Opettaja: ";color:var(--muted)}details.more{grid-column:1/-1}}
+</style></head><body><div class="wrap">
+<h1>Strateginen kehitysnäkymä</h1>
+<p class="sub">Mockup. Täydentää työjonoa ja PR-lokia: missä kukin kehityskokonaisuus on, ja tarvitaanko opettajaa. Tiedot: <code>tyojono.md</code>, <code>hyvaksynnat.md</code> (main) ja GitHub 8.12.2026 klo 08.15. Kenttä, jota ei tiedetä: "ei tiedossa". Prioriteetit ovat ehdotuksia, ei hyväksyttyjä. Ei prosentteja.</p>
+<p class="legend">Väri vain tilassa. Tila johdetaan vaiheista: suunnitelma- ja hyväksyntä-PR:n yhdistäminen ei tee kokonaisuudesta valmista.</p>
+<div class="row head"><span>#</span><span>Kokonaisuus</span><span>Tila</span><span>Vaiheet</span><span>Seuraava toimenpide</span><span>Prio</span><span>Opettaja</span></div>
+<div id="rows"></div>
+<p class="note">Tavoitepäivä, arvioitu valmistumisaika ja todellinen määräaika: kaikissa "ei tiedossa" (ei kirjattu lähteisiin). Vaiheet = yhdistetyt / määritellyt alikohdat.</p>
+</div>
+<script>
+const C={pl:'--s-plan',wa:'--s-wait',qu:'--s-queue',wk:'--s-work'};
+const R=[
+['K01','Ruukkilabra 2027 -painos ja vihkot','§45, §16, §65','Toteutuksessa','wk','7 / ei tiedossa','Yhdistetty: 45a (#1098, #1105), 45b (#1096), 65.1–65.4. Seuraavaksi 45c (jäädytystä edeltävä tarkistus); jäädytys alkaa, kun FY8:n vihko on hyväksytty.','P1','kyllä (vihkon hyväksyntä)',{Tavoite:'painos 2028 tulostetaan elokuussa (B 229)',Riippuvuus:'FY8:n vihko tulostettu ja hyväksytty',Kriteeri:'ei tiedossa'}],
+['K02','FY9 ja yo-valmistautuminen','§33, §44, §47, §63, §67, §68','Toteutuksessa','wk','ei tiedossa','Seuraavaksi 63.1 (FY4 Noste, jaettu, yksin; B 321); 66.2 #1175 odottaa; sitten 68.1 ja 67.2–67.3. 44.5– avoin.','P1','kyllä (kaaviot, uudet tekstit)',{Tavoite:'ei tiedossa',Riippuvuus:'68.1 vasta 66.2:n jälkeen',Kriteeri:'ei tiedossa'}],
+['K03','FY9:n tehtäväpankki (noin 1 000 tehtävää)','§69','Odottaa päätöstä','wa','0 / 17','69.0 suunnitelma #1179 on avoin luonnos; päätöksen kirjaus B 323 on avoimessa #1180 (ei vielä mainissa). Sitten 69.1 tietomalli, vasta kohdan 46 PR 1–3:n jälkeen.','P1','kyllä (B 323 yhdistettävä)',{Tavoite:'noin 1 000 tehtävää, myös helpompia (B 322)',Riippuvuus:'kohta 46 PR 1–3',Kriteeri:'vähintään 25 % uusista tehtävistä kuvallisia'}],
+['K04','Itsearviointi','§50, §36','Toteutuksessa','wk','1 / 12','50.2: 17 jaettua avainta uusiksi, kolme kieltä (jaettu, yksin). 50.1 #1110 yhdistetty.','P1','ei nyt (tekstit B 247)',{Tavoite:'rasti per kohta',Riippuvuus:'50.2 ennen kurssi-PR:iä',Kriteeri:'ei tiedossa'}],
+['K05','Esitietokartta','§48','Toteutuksessa','wk','2 / 10','PR 3–10 (pilotti FY4, sitten FY1–FY8). PR 1 #1099 ja PR 2 #1103 yhdistetty; 2b ja 2c #1112 lisäksi.','P1','ei nyt',{Tavoite:'ei tiedossa',Riippuvuus:'pilotti FY4 ennen muita kursseja',Kriteeri:'ei tiedossa'}],
+['K06','Yksilöllinen oppimispolku','§25','Jonossa','qu','ei tiedossa','Alkaa, kun esitietokartan pilotti on mainissa. Suunta hyväksytty 28.11.; suunnitelma ja uudet tekstit hyväksytään ennen toteutusta.','P3','kyllä (tekstit, suunnitelma)',{Tavoite:'3–5 kysymyksen lähtötesti ja suositeltu polku, vain selaimessa',Riippuvuus:'K05 pilotti',Kriteeri:'ei tiedossa'}],
+['K07','Satunnaistetut rutiini- ja suuruusluokkatehtävät','§46, §57','Jonossa','qu','1 / 13','46: PR 1–3 (jaettu, yksin) ei aloitettu, 0 / 6. 57: FY1-pilotti 57.1 #1129 yhdistetty, 1 / 7; 57.2 FY2 odottaa pilotin sivujen hyväksyntää.','P2','kyllä (pilotin sivut)',{Tavoite:'ei tiedossa',Riippuvuus:'57.2 vasta pilotin hyväksynnän jälkeen',Kriteeri:'ei tiedossa'}],
+['K08','Simulaatioiden kehityskierros','§10, §53, §58','Jonossa','qu','1 / 20','53.2 sim_mobile.py (jaettu, yksin) ja 58.1 raahausapu (jaettu, yksin). 53: 1 / 8 (53.1 #1132); 58: 0 / 12, ei TEHTY-merkintää.','P2','ei nyt (B 250, B 278, B 280)',{Tavoite:'ei analyysityökalua selaimeen (B 280)',Riippuvuus:'58.2–58.10 edellyttävät 58.1:tä ja 53:n kurssi-PR:iä',Kriteeri:'ei tiedossa'}],
+['K09','Mittausdatan vienti','§52','Jonossa','qu','1 / 4','52.1 vientipainike (jaettu, yksin; ikoni A, ei uutta tekstiä). 52.0 muotokoe #1118 yhdistetty.','P2','ei nyt (B 245, 255, 275–276)',{Tavoite:'tiedosto aukeaa Graphical Analysis Prolla',Riippuvuus:'52.2 fy3-4 vasta 52.1:n jälkeen',Kriteeri:'ei tiedossa'}],
+['K10','Käyttöliittymän vakiinnuttaminen (Bento 3)','§66, §51, §11','Toteutuksessa','wk','3 / 7','66.2 Moduulisivut #1175 (avoin luonnos); sitten 66.3a, 66.3b, 66.4d. 66.1a–c yhdistetty.','P2','kyllä (kuvat)',{Tavoite:'ei tiedossa',Riippuvuus:'66.2 ennen 68.1:tä',Kriteeri:'ei tiedossa'}],
+['K11','Kuvituksen kehittäminen','§24, §27, §59, §61, §64','Toteutuksessa','wk','ei tiedossa','61: kuvavaihtoehdot jatkuvat kurssi kerrallaan (61.0, 61.1, 61.1b, 61.2 yhdistetty). 64: kuvien taustat 64.0–64.2 yhdistetty.','P2','kyllä (uudet kuvat)',{Tavoite:'ei tiedossa',Riippuvuus:'ei tiedossa',Kriteeri:'ei tiedossa'}],
+['K12','Ahjo ja uudet opintojaksot','§14','Jonossa','qu','ei tiedossa','Ahjo ja LUMA-tutor yhteiseen jaksopohjaan (jaettu, yksin); vihkojen (K01) jälkeen. Uusista opintojaksoista ei ole työjonon kohtaa.','P3','ei tiedossa',{Tavoite:'sivut tavulleen samoina kuin Kilparobotiikassa',Riippuvuus:'K01',Kriteeri:'ei tiedossa'}],
+['K13','Laadunvarmistus: opiskelijapilotit, palaute, vaikuttavuus','ei työjonossa','Suunnitteilla','pl','0 / ei tiedossa','Ehdotus, EI hyväksytty: ensin opettajan päätös siitä, tehdäänkö pilotteja. Rajaus: sivustolla ei kerätä oppilastietoa (fysiikkalabra/CLAUDE.md "Never").','P3','kyllä (kaikki)',{Tavoite:'ei tiedossa',Riippuvuus:'ei tiedossa',Kriteeri:'ei tiedossa'}]];
+document.getElementById('rows').innerHTML=R.map(r=>{const [i,nm,src,st,k,ph,nx,p,t,d]=r;const [x,y]=ph.split(' / ');
+return `<div class="row"><span class="id">${i}</span><span class="name">${nm}<small>${src}</small></span><span class="st" style="color:var(${C[k]})">${st}</span><span class="n">${y===undefined?ph:x+' <i>/ '+y+'</i>'}</span><span class="nx">${nx}</span><span class="p">${p}<small> ehd.</small></span><span class="t">${t}</span><details class="more"><summary>Lisätiedot</summary><dl>${Object.entries(d).map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}<dt>Tavoitepäivä / arvio / määräaika</dt><dd>ei tiedossa / ei tiedossa / ei tiedossa</dd></dl></details></div>`}).join('');
+</script></body></html>
