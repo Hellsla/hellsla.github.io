@@ -233,3 +233,42 @@ koska ehdotuksessa kuvaus sai poistua; (b) en jättänyt *Opintojaksolla opit* -
 - + Sivu lyhenee 0,9–1,4 ruutua; ei yhtään uutta tekstiä; YO-sekoittimeen pääsee yhdellä painalluksella.
 - − Opintojakson tavoitteet ja *Valmistaudu jo nyt* -linkit piilossa, kunnes osio avataan (K5 A:n peruste oli näkyvyys); auki
   sivu on lähes yhtä pitkä kuin C6 (4 186 px puhelimella), joten säästö riippuu siitä, että osio on oletuksena kiinni.
+
+## C8: C7 + järkevämpi *Oma itsearvio* (opettaja: "tämä pitää saada järkevämmäksi. portaat vievät kauheasti tilaa.")
+**Mikä osio on (`templates/omaarvio.js`):** itsearvioinnin lukuruudukko, "osaamisen sormenjälki". Sarakkeet ovat kurssin 15
+lukua, rivit luvun itsearviointiväitteet (1–3), ja jokainen ruutu on yhden väitteen oma arvio (tasot a–d ja x, selaimen
+avaimessa `ruukkilabra:itsearvio:<luku>`, ei lähetetä mihinkään); ruudun `title` kertoo luvun, väitteen ja tason. Ruudukon
+yllä on aiheiden nimet viivoin sarakkeiden päällä; kun nimi ei mahdu omiin sarakkeisiinsa (aiheet, joissa on 1–2 lukua),
+koodi vaihtaa nimet **portaikoksi**, yksi rivi per aihe, ja juuri se vie tilan (6 riviä nimiä). Mockupit muuttavat vain
+asettelua: toiminta, tallennus, `aria-label`, solujen `title` ja värit ovat ennallaan. Uusia tekstejä ei ole (c:n
+yhteenveto käyttää nykyistä merkkijonoa "n/m väitettä arvioitu", joka on nyt vain `visually-hidden`; "·" on uusi merkki).
+
+Osion korkeus (px, osio kuvassa; C7:ssä oleva osio mitattu samalla tavalla):
+
+| | Nyt (portaat) | **a** väripalkit + kuvakkeet | **b** ryhmitelty pikkukartta | **c** suljettu yhteenveto |
+|---|---|---|---|---|
+| 1280 px | 324 | **247** (−77) | 298 (−26) | **53** suljettuna / 212 auki |
+| 360 px | 278 | **201** (−77) | 392 (+114) | **80** suljettuna / 198 auki |
+
+- **a: aiheen palkki ja kuvake sarakkeiden päällä, ei portaita.** Yksi rivi: jokaisen aiheen kohdalla sen lukujen
+  levyinen palkki (vuorotellen tumma ja vaalea vihreä, jotta vierekkäiset erottuvat) ja sen yllä aiheen kuvake 26 px
+  (C4:n valinta: koe, FY3, FY4, FY5, Sähkö ja magnetismi, FY8). Nimi on kuvakkeen `title` ja ruudukon `aria-label`issa;
+  nimiä ei näytetä. + Ruudukko ennallaan, sarakkeet luettavissa (1–15), −77 px. − Aihe tunnistetaan kuvakkeesta, ei sanasta
+  (nimi vain hiirellä).
+  [1280](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-c8a-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-c8a-360.png)
+- **b: ryhmitelty pikkukartta.** Rivi per aihe: kuvake ja nimi vasemmalla, oikealla aiheen väitteet matalina 14 px:n
+  ruutuina lukuryhmiin (3 ruutua per luku). + Nimet näkyvät; ei portaita; aiheen painotus (montako lukua) näkyy ryhmien määränä.
+  − Lukunumerot häviävät (vain `title`), puhelimella nimi on rivinsä päällä ja osio kasvaa (392 px).
+  [1280](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-c8b-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-c8b-360.png)
+- **c: suljettu oletuksena, yksi rivi.** "Oma itsearvio · 0/45 väitettä arvioitu"; auki ruudukko a:n asettelulla.
+  + Pienin: 53 / 80 px, kun mitään ei ole arvioitu; − ruudukko on napautuksen takana (se on jo *Näytä edistyminen* -osion
+  sisällä, joten kaksi avausta peräkkäin); yhteenvetorivi vaatii merkkijonon näkyväksi (nyt `visually-hidden`).
+  [suljettu 1280](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-c8c-1280.png) · [auki 1280](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-c8c-auki-1280.png) ·
+  [suljettu 360](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-c8c-360.png) · [auki 360](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-c8c-auki-360.png)
+- Nyt, vertailuksi: [1280](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-nyt-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/itsearvio-nyt-360.png).
+  Koko sivu (C7 + vaihtoehto): `mockup-c8a-{1280,360}.png`, `mockup-c8b-…`, `mockup-c8c-…` (sivun korkeus kuvissa ei ole
+  vertailukelpoinen, koska kuvaus on otettu venytetyllä näkymällä; vertaa osion korkeuksia).
+
+**Suositus: a** (ruudukko ja sarakenumerot säilyvät, −77 px, nimi on tooltipissa), tai a + c jos opettaja haluaa
+osion pienimmäksi; b vain jos aiheiden nimien täytyy näkyä. Toteutus on jaettu muutos (`templates/omaarvio.js`, `site.css`,
+`test_omaarvio.py` tai vastaava), ei sisältöä.
