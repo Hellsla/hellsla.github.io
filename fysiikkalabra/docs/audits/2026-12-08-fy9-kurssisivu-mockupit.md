@@ -83,3 +83,34 @@ vieressä on sen oma teksti (ei tekstittömiä painikkeita, joten aria-labelia e
   aiheiden: aihe 2 *Energia ja lämpö* saa FY3:n lämpömittarin, mutta *Liike ja vuorovaikutus* FY4:n kuvakkeen, ja
   vastaavuus on sovittu `fy9-index`in perusteella, joten sen oikeellisuus pitää tarkistaa opettajalla; aihe 1 *Koe* ei
   ole mikään moduuli (FY1:n kuvake). Siksi **suositus: C2a**, tai C2b vasta kun aiheiden kuvakkeet on hyväksytty.
+
+## C3: aiheille omat kuvakkeet, isommat hero- ja pikavalintakuvakkeet (opettaja: "Kuvakkeet puuttuu")
+Kuvakkeet piirretty sivuston `module-icons/`-kuvakkeiden kielellä: 48 × 48, pyöristetty vaalea pohja (`#fffdf8`, reuna
+`#e3dccb`), ääriviivat `#1a4b2e` (viiva 2,75), korostus ruoste `#b85f2a`; ei tekstiä kuvakkeessa, väri ei kanna tietoa
+yksin (jokaisen vieressä aiheen nimi), `<title>` kussakin. Tiedostot: `2026-12-08-fy9-kurssisivu-mockupit/aiheikonit/*.svg`.
+**Opettajan hyväksyttäväksi (aihe → kuvake):**
+
+| Aihe (sivulla) | Kuvake | Tiedosto |
+|---|---|---|
+| 1 · Koe ja kokeellisuus | koepaperi ja nouseva kuvaaja | `koe.svg` |
+| 2 · Energia ja lämpö | liekki | `energia-lampo.svg` |
+| 3 · Liike ja vuorovaikutus | kappale ja voimanuoli | `liike.svg` |
+| 4 · Värähtely ja aallot | siniaalto | `aallot.svg` |
+| 5 · Sähkö ja magnetismi | hevosenkenkämagneetti ja salama | `sahko-magnetismi.svg` |
+| 6 · Moderni fysiikka | atomi | `moderni.svg` |
+| 7 · Harjoituskoe | sekuntikello | `harjoituskoe.svg` |
+
+Sivun kuusi aihetta ja yksi koe-aihe ovat aiheryhmiä (16 oppituntia); jos opettaja haluaa kuvakkeen jokaiselle 16
+oppitunnille (esim. lämpö, kaasut, voimat, ympyräliike, sähkökenttä, tasavirta, magnetismi ja valo erikseen), ne
+piirretään samalla tyylillä hyväksynnän jälkeen.
+
+- **1280 px:** seitsemän aihelaattaa neljässä sarakkeessa, kuvake **96 px**, aiheen nimi, oppituntien määrä ja
+  aiheen oppitunnit listana laatassa (ei kokoontaitettua: kaikki näkyy). Sivu **2 818 px**.
+- **360 px:** aiherivit kokoontaitettuina, kuvake **48 px** rivin alussa, ensimmäinen aihe auki. Sivu **3 834 px**.
+- **Hero ja pikavalinnat:** kuvakkeet 34 px (hero-painike) ja 30 px (pikavalinnat), teksti 18 px, linkkirivin kuvakkeet
+  28 px (C2:ssa 20–22 px).
+[1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c3-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c3-360.png) ·
+`mockup-c3-1280-ensimmainen-ruutu.png`, `mockup-c3-360-ensimmainen-ruutu.png`.
+- + Aiheet tunnistaa kuvasta; kaikki oppitunnit näkyvät leveällä ilman avaamista; sama kuvakekieli kuin etusivun laatoissa.
+- − Seitsemän uutta SVG:tä (kuvahyväksyntä, `figsize`/`svgids`-tarkistukset toteutuksessa); puhelimella hero vie noin
+  yhden ruudun, koska isommat painikkeet vievät tilaa.
