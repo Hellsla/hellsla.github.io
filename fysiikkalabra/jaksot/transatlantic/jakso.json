@@ -760,9 +760,9 @@
             {
               "label": "Temperature",
               "cells": [
-                "average $15\\,^\\circ\\text{C}$",
-                "equator: $-178\\,^\\circ\\text{C}$ to $117\\,^\\circ\\text{C}$",
-                "average $-59\\,^\\circ\\text{C}$"
+                "average $15\\,{}^\\circ\\text{C}$",
+                "equator: $-178\\,{}^\\circ\\text{C}$ to $117\\,{}^\\circ\\text{C}$",
+                "average $-59\\,{}^\\circ\\text{C}$"
               ]
             },
             {
