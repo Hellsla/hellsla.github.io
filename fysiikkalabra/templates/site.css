@@ -2040,6 +2040,17 @@ main.kr-team{max-width:68rem}
 .kr-cmp-btns{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .5rem}
 .kr-cmp-btn{min-height:2.5rem;padding:.35rem .9rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:inherit;font:600 var(--fs-ui) var(--sans);cursor:pointer}
 .kr-cmp-btn[aria-pressed="true"]{background:var(--accent-soft,var(--bg-tint));border-color:currentColor}
+.kr-table [hidden]{display:none!important}
+@media (max-width:40rem){   /* a phone: every row a block, each cell with its column's name before it; no sideways scrolling */
+  .kr-table{display:block;width:100%;border:0;background:none}
+  .kr-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .kr-table tbody,.kr-table tr{display:block}
+  .kr-table tr{padding:.5rem 0;border-bottom:1px solid var(--line)}
+  .kr-table tbody th{display:block;border:0;padding:.2rem .5rem;background:none;font:700 var(--fs-body) var(--sans);color:inherit}
+  .kr-table td{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:.7rem;border:0;padding:.2rem .5rem}
+  .kr-table td::before{content:attr(data-label);font:600 var(--fs-small) var(--sans);color:var(--ink-2)}
+  .kr-cmp-bar{grid-column:2}
+}
 .kr-two{display:grid;grid-template-columns:1fr;gap:0 1.5rem}
 @media (min-width:52rem){.kr-two{grid-template-columns:1fr 1fr}}
 .kr-two .ahjo-sec{margin-bottom:1.75rem}
