@@ -120,7 +120,11 @@ try:
     (src.parent / "kuvat").mkdir(); (src.parent / "kuvat" / "a.svg").write_text('<svg viewBox="0 0 10 10"><title>x</title><circle cx="5" cy="5" r="4"/></svg>')
     (src.parent / "kuvat" / "bad.svg").write_text('<svg><script>alert(1)</script></svg>')
     (src.parent / "kuvat" / "out.svg").write_text('<svg><image href="https://example.org/x.png"/></svg>')
-    nb = [{"type": "kuva", "id": "k", "svg": "a.svg", "alt": "A circle.", "caption": "Figure 1. A circle."},
+    import base64
+    (src.parent / "kuvat" / "p.png").write_bytes(base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg=="))
+    nb = [{"type": "kuva", "id": "r", "file": "p.png", "width": 1, "height": 1, "alt": "A dot.", "caption": "Figure 0. A dot.", "wide": True,
+           "credit": {"text": "Author, CC BY 4.0", "url": "https://example.org/dot"}},
+          {"type": "kuva", "id": "k", "file": "a.svg", "alt": "A circle.", "caption": "Figure 1. A circle."},
           {"type": "taulukko", "id": "t", "title": "Table", "head": ["Body", "g"], "rows": [["Earth", "$9{,}81\\,\\text{m/s}^2$"], ["Moon", "$1{,}62\\,\\text{m/s}^2$"]]},
           {"type": "vertailu", "id": "v", "title": "Compare", "head": ["Earth", "Moon"], "rows": [{"label": "Gravity", "cells": [{"t": "$9{,}81$", "rel": 1}, {"t": "$1{,}62$", "rel": 0.165}]}]}]
     d2 = json.loads(src.read_text()); d2["pages"][0]["blocks"] += nb; src.write_text(json.dumps(d2, ensure_ascii=False))
@@ -129,10 +133,17 @@ try:
     expect("fixture: a picture is inline SVG with its alternative and caption", '<figure class="kr-fig" id="k"><div class="kr-fig-pic" role="img" aria-label="A circle."><svg viewBox' in b2 and "<figcaption>Figure 1. A circle.</figcaption>" in b2)
     expect("fixture: a table has a head, row heads and LaTeX left as written for KaTeX", '<th scope="col">g</th>' in b2 and '<th scope="row">Moon</th><td data-label="g"><span class="kr-cell">$1{,}62\\,\\text{m/s}^2$</span></td>' in b2)
     expect("fixture: a comparison is a table (no script needed) with a bar per value", 'class="kr-table kr-cmp"' in b2 and "--rel:0.165" in b2 and '<th scope="col">Moon</th>' in b2)
+    expect("fixture: a raster picture is a local file with its size, a wide class and a credit link",
+           '<figure class="kr-fig kr-fig-wide" id="r"><div class="kr-fig-pic"><img src="pics/jaksot/koejakso/p.png" alt="A dot." width="1" height="1" loading="lazy" decoding="async"></div>' in b2
+           and '<p class="kr-credit"><a href="https://example.org/dot" rel="external noopener" target="_blank">Author, CC BY 4.0' in b2
+           and [f.name for f in jaksot.raster_files(J)] == ["p.png"])
     for name, change, part in (
-        ("a picture with a script", lambda d: d["pages"][0]["blocks"][-3].update(svg="bad.svg"), "it has a script"),
-        ("a picture that points outside", lambda d: d["pages"][0]["blocks"][-3].update(svg="out.svg"), "points outside"),
-        ("a picture that is not there", lambda d: d["pages"][0]["blocks"][-3].update(svg="no.svg"), "no file"),
+        ("a raster picture without a size", lambda d: [d["pages"][0]["blocks"][-4].pop("width")], "width and height"),
+        ("a picture of an unknown type", lambda d: d["pages"][0]["blocks"][-4].update(file="p.gif"), "an .svg, .jpg"),
+        ("a credit with an http link", lambda d: d["pages"][0]["blocks"][-4]["credit"].update(url="http://example.org"), "credit is"),
+        ("a picture with a script", lambda d: d["pages"][0]["blocks"][-3].update(file="bad.svg"), "it has a script"),
+        ("a picture that points outside", lambda d: d["pages"][0]["blocks"][-3].update(file="out.svg"), "points outside"),
+        ("a picture that is not there", lambda d: d["pages"][0]["blocks"][-3].update(file="no.svg"), "no file"),
         ("a picture without alt", lambda d: d["pages"][0]["blocks"][-3].pop("alt"), "alt"),
         ("a table row of the wrong length", lambda d: d["pages"][0]["blocks"][-2]["rows"].append(["x"]), "as many cells"),
         ("a comparison with a bar over 1", lambda d: d["pages"][0]["blocks"][-1]["rows"][0]["cells"][0].update(rel=2), "rel 0..1"),

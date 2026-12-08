@@ -72,7 +72,7 @@ sivut on rakennettu; mikä tahansa jakso voi käyttää niitä. Malli jokaisesta
 | `roolit` | mentorin ja opettajan vastuut erikseen |
 | `turva-aiheet` | turvallisuusaiheet ikoneineen |
 | `loppulinkit` | loppulause ja viralliset linkit |
-| `kuva` | rivinsisäinen SVG jakson kansiosta `kuvat/` (ei skriptiä, ei ulkoisia osoitteita), `alt` ja `caption`; merkinnät kuvassa LaTeXina |
+| `kuva` | kuva jakson kansiosta `kuvat/`: SVG (sivuun sellaisenaan, ei skriptiä eikä ulkoisia osoitteita; merkinnät LaTeXina) tai jpg, png, webp (paikallinen tiedosto, `width` ja `height` pikseleinä, enintään 1,5 MB, ei linkitystä muualta); pakolliset `alt` ja `caption`, valinnaiset `credit` `{text, url?}` (lähde, tekijä, lisenssi pienellä kuvatekstin alla) ja `wide` (koko sivun leveys, sivun avauskuvalle) |
 | `taulukko` | taulukko: `head`, `rows` (rivin ensimmäinen solu on sen otsikko) |
 | `vertailu` | vertailutaulukko: `head` (vertailtavat), `rows` `{label, cells}`, solu voi olla `{t, rel}` (palkki 0…1); `ahjo.js` lisää jokaiselle sarakkeelle painikkeen (ilman skriptiä kaikki sarakkeet näkyvät) |
 

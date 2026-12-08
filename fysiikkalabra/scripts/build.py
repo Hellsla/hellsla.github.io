@@ -979,6 +979,10 @@ def copy_pics(who, texts):
     for ref in courses.pic_refs_in(texts):
         if not courses.pic_source(ref).is_file(): sys.exit(f"{who}: picture {ref} not found (expected assets/{ref})")
         (SITE / ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(courses.pic_source(ref), SITE / ref); assets.append(ref)
+for _jid in jaksot.ids():   # the unit's own pictures (kuva blocks, scripts/jaksot.py): local files shared by every language
+    for _f in jaksot.raster_files(_jid):
+        _ref = f"{jaksot.PIC_DIR}/{_jid}/{_f.name}"
+        (SITE / _ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(_f, SITE / _ref); assets.append(_ref)
 UNIT_PAGES = {}  # {(language, unit id): the unit page's html before rebase()}, for the minikoe pages (scripts/koetila.py)
 expected = []  # pages every language must have written
 removed = []   # lessons on the live site that this build leaves out
