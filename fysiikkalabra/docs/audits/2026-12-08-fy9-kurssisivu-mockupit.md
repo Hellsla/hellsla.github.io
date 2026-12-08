@@ -146,8 +146,9 @@ koe, Sähkö ja magnetismi, harjoituskoe, katso C4).
    yo-tyylinen tehtävä* + *Tee minikoe* + *Käsitetakomo* yhdellä rivillä; linkit *Valmentaja* ja *Oma lukusuunnitelma*
    omalla rivillään saman laatikon sisällä. Puhelimella rivitys sallittu. Kuvakkeet 20–22 px, painikkeiden tekstit 16–17 px.
 2. **"Valmentaja" vain kerran:** poistettu yläotsikko "FY9 · Valmentaja"; jäljelle jää linkki *Valmentaja* linkkirivillä
-   (siitä pääsee Valmentaja-sivulle, `FY9-valmentaja.html`; mitään polkua ei poistu). Nykyisellä sivulla sanaa on
-   kolme kertaa (laatan otsikko, linkki ja pääpainikkeen vieressä oleva rivi), mockupissa yksi.
+   (siitä pääsee Valmentaja-sivulle, `FY9-valmentaja.html`; mitään polkua ei poistu). C4:ssä sana oli kaksi kertaa
+   (yläotsikko ja linkki); C5:ssä yksi. (Nykyisellä sivulla sana on laatassa; kurssisivun piilotettu "Tänään"-rivi
+   käyttää samaa linkkiä vasta kun laitteella on näyttöä.)
 3. **Aihekuvakkeet pieniksi:** 1280 px 36 px, 360 px 32 px (C4: 96 / 48 px); laatassa kuvake otsikon vieressä
    (ei sen yläpuolella), oppituntilista 14 px.
 
