@@ -156,8 +156,17 @@ def head_icon(code, c):
     return svg.replace("<svg ", '<svg class="mod-head-icon mod-head-plain" aria-hidden="true" focusable="false" ', 1)
 
 
+PROGRESS_MARK = "<!--fy9-progress-->"   # where build.py puts a course's progress block (after its chapters)
+
+
 def head(code, c, T, start=""):
-    """The course page's title block: icon, name, line, notes and description (also Kilparobotiikka's start page)."""
+    """The course page's title block as one string (the FY9 box in its old place, right after the way in)."""
+    top, about = head_split(code, c, T, start)
+    return top + about
+
+
+def head_split(code, c, T, start=""):
+    """(title block, closed description box): with `start` (FY9) the box comes apart so that page_body can put it under the chapters."""
     status = c["status"]
     import module_icons
     top = f'<div class="mod-head">{head_icon(code, c)}<div><span class="eyebrow">{label(code) + " · " if label(code) else ""}{T("site.local_course_kind")}</span><h1>{esc(c["title"])}</h1></div></div>' \
@@ -167,9 +176,9 @@ def head(code, c, T, start=""):
            + (f'<p class="local-authors">{T("units.authors")}: {esc(", ".join(c["authors"][:-1]) + " " + T("units.and") + " " + c["authors"][-1] if len(c["authors"]) > 1 else c["authors"][0])}</p>' if c.get("authors") else "")
            + (f'<p class="notice local-language" role="note">{T("units.language_note_" + c["language"])}</p>' if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else "")
            + f'<p class="local-desc">{esc(c["description"])}</p>')
-    if start:   # FY9 (33.1): the way in comes first; description, scope and status sit in one closed box
-        rest = f'<details class="fy9-about" id="fy9-about"><summary>{T("coach.about")}</summary>{rest}</details>'
-    return top + start + rest
+    if start:   # FY9 (33.1): the way in comes first; description, scope and status sit in one closed box, under the chapters and the progress (68.1, K1 A)
+        return top + start, f'<details class="fy9-about" id="fy9-about"><summary>{T("coach.about")}</summary>{rest}</details>'
+    return top + rest, ""
 
 
 def photos_html(c, T, heading=True):
@@ -204,7 +213,8 @@ def quotes_html(c, T, heading=True):
 def page_body(code, c, T, chapters, published, investigations=(), guides_html="", course_units=(), coach=("", "")):
     """The course landing page. chapters: lesson id -> (module code, title) in this language; published: the page
     names this language built. Planned parts say so, and a chapter not published here is named without a link."""
-    out = head(code, c, T, coach[0] + coach[1] if c.get("coach") else "") + ("" if c.get("coach") else coach[0]) + photos_html(c, T) + quotes_html(c, T)   # coach: the FY9 coach's row under the heading and its tile (scripts/valmentaja.py)
+    top, about = head_split(code, c, T, coach[0] + coach[1] if c.get("coach") else "")
+    out = top + ("" if c.get("coach") else coach[0]) + photos_html(c, T) + quotes_html(c, T)   # coach: the FY9 coach's row under the heading and its tile (scripts/valmentaja.py)
     if c.get("chapters"):                # the course's chapters and their units (scripts/units.py) as cards (scripts/cardgrid.py,
         import cardgrid, units           # teacher 2026-11-04): a section per chapter with its question, a card per unit with
         hrefs = {u: (ul, href) for u, ul, href in course_units}   # its opening illustration and question; a unit still coming is dashed
@@ -231,9 +241,11 @@ def page_body(code, c, T, chapters, published, investigations=(), guides_html=""
                 else:
                     items += cardgrid.card(num, title, None, tags=star + f'<span class="tag">{T("site.lesson_coming")}</span>', lab=lab)
         out += cardgrid.grid(items, ' id="unit-cards"')
+        if about: out += PROGRESS_MARK + about; about = ""      # FY9 (68.1, B 319 K1 A and K2 A): chapters, then progress and self-assessment, then "Tietoa opintojaksosta"
         if T.lang in c.get("translations", []):      # where a language link from a unit this language lacks lands (build.py link_languages)
             out += "".join(f'<p class="unavailable" id="unavailable-{u["id"]}" role="note" tabindex="-1">{T("site.unavailable_note", title=esc(u["title"]))}</p>'
                            for ch in c["chapters"] for u in ch["units"] if hrefs.get(u["id"], (T.lang,))[0] != T.lang)
+    out += about                         # a coach course without chapters keeps its box here
     if c.get("mixer"):                   # the YO-sekoitin: every exam-style task of the site (scripts/mixer.py)
         out += (f'<h2 id="sekoitin">{T("mixer.course_heading")}</h2><p class="section-lead">{T("mixer.course_lead")}</p>'
                 f'<ul class="lessons practice-link"><li class="live"><a href="yo-sekoitin.html">{T("mixer.title")}</a></li></ul>')

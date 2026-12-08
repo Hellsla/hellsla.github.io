@@ -1614,7 +1614,8 @@ def build_language(lang):
             body = local_courses.page_body(code, c, T, chapters, {f"{i}.html" for i in built_ids}, [(i, d) for i, d in inv_built.items() if code in d["courses"]],
                                            guides.course_section(T, published, lang) if code == "FY10" else "", cu, coach_parts(code, c, lang, unit_pub, T))
         prog = local_progress(code, c, lang)                 # Näytä edistyminen before the course's first section (FY9)
-        if prog and "<h2" in body: body = body.replace("<h2", prog + "<h2", 1)
+        if local_courses.PROGRESS_MARK in body: body = body.replace(local_courses.PROGRESS_MARK, prog, 1)   # FY9: under the chapters (68.1)
+        elif prog and "<h2" in body: body = body.replace("<h2", prog + "<h2", 1)
         for ph in c.get("photos", []):                  # the course's photos (local_courses.py), shared by every language like a lesson's
             (SITE / ph["src"]).parent.mkdir(parents=True, exist_ok=True); shutil.copy(ROOT / "assets" / ph["src"], SITE / ph["src"]); assets.append(ph["src"])
         name = f"{local_courses.label(code)} {c['title']}".strip()
@@ -1905,6 +1906,7 @@ for _page in SITE.rglob("*.html"):
     if _page.parent == SITE and (SITE / "audio" / "fi" / f"{_page.stem}.json").is_file():   # recorded read-aloud (readaloud.js "audio"): only a page that has recordings asks for them
         _new = _new.replace('<script id="fl-strings" type="application/json">{"js"', f'<script id="fl-strings" type="application/json">{{"audio": "{_page.stem}", "js"', 1)
     if "<table" in _new: _new = tablefit.fit(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # no table scrolls sideways (2026-11-08)
+    if 'data-fig="hero"' in _new and 'class="ch-img"' in _new: _new = cardgrid.externalize(_new, SITE, _page.parent)   # a card's opening illustration as a file (work queue 66.2)
     if 'class="ch-box"' in _new: _new = tablefit.cards(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # a card's very long word breaks at a syllable (2026-11-11)
     if 'class="kc-item"' in _new: _new = tablefit.kc_items(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # the card list without scripts (work queue 8d)
     if 'practice-task' in _new: _new = tablefit.practice_titles(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # a Sovella task title's very long word breaks at a syllable (work queue 44.7)

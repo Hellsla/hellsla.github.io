@@ -353,17 +353,17 @@ ol.lessons.ch-cards>li:first-child>h3.ch-theme{margin-top:.6rem}
 ol.lessons.ch-cards{display:grid;grid-template-columns:1fr;gap:0;border-top:0;margin:0 0 1rem}
 ol.lessons li.ch-card{display:block;margin:0;padding:0;border:0}
 ol.lessons li.ch-card>.ch-box{position:relative;display:grid;grid-template-columns:7.5rem minmax(0,1fr);grid-template-areas:"img num" "img title" "why why" "tags tags";
-  align-items:start;gap:.15rem .9rem;margin:0 0 .75rem;padding:.75rem;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:0 1px 2px rgba(20,23,30,.04)}
+  align-items:start;gap:.15rem .9rem;margin:0 0 .75rem;padding:.75rem;border:1px solid var(--line);border-radius:16px;background:rgb(255 255 255/60%);transition:border-color .15s,box-shadow .15s}   /* the surface of the front page's tiles (work queue 66.2, B 287) */
 ol.lessons li.ch-card.soon>.ch-box{background:transparent;border-style:dashed;grid-template-columns:minmax(0,1fr);grid-template-areas:"num" "title" "tags"}
 ol.lessons li.ch-card .l-num{grid-area:num;text-align:left;flex:none;font:600 var(--fs-small)/1.4 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--copper-ink)}
 ol.lessons li.ch-card .ch-box>a,ol.lessons li.ch-card .ch-box>.ch-title{grid-area:title;display:block;min-height:0;padding:0;font:700 1.0625rem/1.35 var(--sans);hyphens:auto;overflow-wrap:break-word}
 ol.lessons li.ch-card.live .ch-box>a{color:var(--accent-deep);text-decoration:none}
-ol.lessons li.ch-card.live .ch-box>a::after{content:"";position:absolute;inset:0;border-radius:12px;margin:0}   /* the whole card is the link's target */
+ol.lessons li.ch-card.live .ch-box>a::after{content:"";position:absolute;inset:0;border-radius:16px;margin:0}   /* the whole card is the link's target */
 ol.lessons li.ch-card.live .ch-box>a:focus-visible{outline:none}ol.lessons li.ch-card.live .ch-box:has(>a:focus-visible){outline:3px solid var(--accent);outline-offset:2px}
 ol.lessons li.ch-card.live .ch-box:hover{border-color:var(--accent);box-shadow:0 6px 18px rgba(20,23,30,.08)}
 ol.lessons li.ch-card.live .ch-box:hover>a{text-decoration:underline}
 .ch-card .ch-img{grid-area:img;aspect-ratio:2/1;overflow:hidden;border-radius:8px;background:var(--bg-tint);align-self:start}
-.ch-card .ch-img svg{display:block;width:100%;height:100%}
+.ch-card .ch-img svg,.ch-card .ch-img img{display:block;width:100%;height:100%;object-fit:cover}
 .ch-card p.ch-why{grid-area:why;margin:.45rem 0 0;font-size:var(--fs-small);line-height:1.5;color:var(--ink-2)}
 .ch-card p.ch-tags{grid-area:tags;margin:.5rem 0 0;display:flex;flex-wrap:wrap;gap:.35rem}
 .ch-card p.ch-tags .tag{margin:0}
@@ -2446,6 +2446,9 @@ main.home>.resume{margin:0 0 1rem}
 .fy9-plan a{display:inline-flex;align-items:center;min-height:44px;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep)}
 .fy9-about{margin:0 0 1.2rem}
 .fy9-about>summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep)}
+@media (max-width:37.5rem){.fy9-routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}   /* 68.1 (K3 A): two buttons on a row on a phone, not four rows of one */
+  .fy9-routes a{justify-content:center;text-align:center;padding:.4rem .6rem;line-height:1.25}
+  .fy9-routes a:last-child{grid-column:1/-1}}
 @media print{.fy9-start{display:none}}
 .coach-recs{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.7rem}
 .coach-rec{display:grid;grid-template-columns:1fr auto;gap:.15rem .8rem;padding:.8rem 1rem;background:var(--surface);border:1px solid var(--line);border-radius:12px}
