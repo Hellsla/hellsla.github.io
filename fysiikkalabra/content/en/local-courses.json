@@ -199,5 +199,17 @@
     "front_line": "Act as a science tutor: plan science events and take part in them.",
     "school": "Kiviruukki upper secondary school",
     "description": "Inspire others to explore science! As a LUMA tutor you visit science events, design your own science workshops and guide others to investigate phenomena in the natural sciences, mathematics and technology."
+  },
+  "TSC": {
+    "title": "Transatlantic Space Camp",
+    "front_title": "From Space to Solutions",
+    "subtitle": "From Space to Solutions.",
+    "front_line": "Space science, experiments and prototypes with students from the United States.",
+    "school": "Kiviruukki upper secondary school",
+    "status": "planning",
+    "language": "en",
+    "theme": "kiviruukki",
+    "kind_note": false,
+    "description": "Transatlantic Space Camp – From Space to Solutions is an international study unit that combines space science, technology, entrepreneurship and English. You will collaborate with students from the United States, carry out experiments in the Makerspace Ahjo, design, build and test your own prototypes, pitch your solutions in English and publish an English-language science and science-fiction magazine set in 2040."
   }
 }

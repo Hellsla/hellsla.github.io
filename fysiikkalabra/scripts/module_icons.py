@@ -36,6 +36,7 @@ ICONS = {
     "AHJO1": "3D-tulostin Ahjon alasimella (scripts/ahjo.py course_icon_svg)",
     "AHJO2": "idean hehkulamppu Ahjon alasimella (scripts/ahjo.py course_icon_svg)",
     "KILPAROBO": "robottikäsi Ahjon alasimella (the anvil's paths as in the Ahjo course icons, teacher 2026-11-12)",
+    "TSC": "Transatlantic Space Camp: temporary copy of the Dronelabra icon until the teacher approves one (queue 71.1)",
     "DRONELABRA": "drone Ahjon alasimen yllä (the anvil's paths as in the Ahjo course icons)",
 }
 
