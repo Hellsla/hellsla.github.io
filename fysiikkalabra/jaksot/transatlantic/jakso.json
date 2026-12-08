@@ -227,6 +227,334 @@
           ]
         }
       ]
+    },
+    {
+      "file": "transatlantic-mission-projects.html",
+      "nav": "Mission Projects",
+      "title": "Mission Projects",
+      "lead": "Four missions, twelve project ideas. You choose one project and carry it from a question to a result you can present.",
+      "blocks": [
+        {
+          "type": "pikavalikko",
+          "title": "Where do I find?",
+          "items": [
+            {
+              "q": "How do I choose a project?",
+              "href": "#choose"
+            },
+            {
+              "q": "Mission A: Moon and Mars Startups",
+              "href": "#mission-a"
+            },
+            {
+              "q": "Mission B: Satellite Challenge",
+              "href": "#mission-b"
+            },
+            {
+              "q": "Mission C: Disaster Response",
+              "href": "#mission-c"
+            },
+            {
+              "q": "Mission D: AI-Assisted Mission Control",
+              "href": "#mission-d"
+            },
+            {
+              "q": "What does every project include?",
+              "href": "#every"
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "choose",
+          "title": "How you choose",
+          "text": [
+            "You work on one project, not all four. You choose it in lesson 6, after you have seen the four missions, met your partner team and tried the engineering toolkit.",
+            "Every project has an easy way in. If you have little equipment, you can start with the beginner version: fewer settings, one table of results and a clear question. If you want more, each project also has an advanced extension.",
+            "The project pages open here as they are finished. Until then, this page gives you the research question of each project."
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "mission-a",
+          "title": "Mission A · Moon and Mars Startups",
+          "lead": "Develop solutions for future human settlements on the Moon or Mars.",
+          "cards": [
+            {
+              "title": "A1 · Habitat Insulation",
+              "text": "How do material and thickness change how fast a warm container cools?"
+            },
+            {
+              "title": "A2 · Greenhouse Monitor",
+              "text": "How do temperature and light inside a closed box change over a day, and can a simple controller keep them in range?"
+            },
+            {
+              "title": "A3 · Solar Power Planner",
+              "text": "How does panel angle change power, and how would a settlement need to size its panels on Mars?"
+            }
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "mission-b",
+          "title": "Mission B · Satellite Challenge",
+          "lead": "Develop systems for collecting, analysing or communicating scientific data.",
+          "cards": [
+            {
+              "title": "B1 · Atmosphere Sensor Stack",
+              "text": "How do temperature and pressure change with height in a building or on a hill, and what does a payload need to record it?"
+            },
+            {
+              "title": "B2 · Satellite Data Visualiser",
+              "text": "What does open satellite data show about one environmental change, and how reliable is a graph of it?"
+            },
+            {
+              "title": "B3 · Satellite Frame",
+              "text": "Which frame design is strongest for its mass within a size limit?"
+            }
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "mission-c",
+          "title": "Mission C · Disaster Response with Ground Robots and Simulations",
+          "lead": "Explore how robots can support disaster response, using only safe tools: ground robots, simulations and small-scale models.",
+          "cards": [
+            {
+              "title": "C1 · Obstacle-Avoiding Rover",
+              "text": "How reliably can a slow rover detect and avoid obstacles in a model disaster area?"
+            },
+            {
+              "title": "C2 · Disaster Map Simulation",
+              "text": "How should a searching vehicle move to map an area quickly?"
+            },
+            {
+              "title": "C3 · Delivery Cart",
+              "text": "Can a line-following cart deliver a small load reliably on a model route?"
+            }
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "mission-d",
+          "title": "Mission D · AI-Assisted Mission Control",
+          "lead": "Explore automation and artificial intelligence in monitoring technical systems. Automation follows fixed rules a person wrote. An AI-assisted method learns or searches from data. In every project you check what the system decides and claims.",
+          "cards": [
+            {
+              "title": "D1 · Anomaly Detector",
+              "text": "When does a simple rule or a learned threshold detect a sensor problem, and when does it raise false alarms?"
+            },
+            {
+              "title": "D2 · Mission Control Dashboard",
+              "text": "What does an operator need on one screen to make a safe decision fast?"
+            },
+            {
+              "title": "D3 · Rules or AI?",
+              "text": "Does a rule-based or an AI-assisted method allocate scarce resources better in a scenario?"
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "every",
+          "title": "What every project page will include",
+          "lead": "Each project has the same twelve parts, so you can compare projects before you choose.",
+          "items": [
+            "Research question",
+            "Scientific background",
+            "Materials",
+            "Illustrated construction guidance",
+            "Equations and concepts",
+            "Suggested experiments",
+            "Data collection instructions",
+            "Testing criteria",
+            "Beginner version",
+            "Optional advanced extension",
+            "Entrepreneurship connection",
+            "Science magazine connection"
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "safe",
+          "title": "Safety and limits",
+          "text": [
+            "Your projects use ordinary classroom and Makerspace tools. No drones are built, programmed or flown in this course, and no rocket or launch is part of any lesson. Drone-style problems such as mapping and delivery are studied in simulation.",
+            "Which materials and equipment are available depends on your school. Nothing on this page promises a particular device. Your teacher tells you what you can use.",
+            "Mission B is about sensors and data. If a CanSat team and a competition become possible later (?), they continue after the 16 lessons. Nothing in the course or its assessment depends on one."
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Book Club",
+              "href": "transatlantic-book-club.html"
+            },
+            {
+              "title": "Mission Control",
+              "href": "TSC.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-book-club.html",
+      "nav": "Book Club",
+      "title": "Space Literature Book Club",
+      "lead": "You read one English-language book about space and compare it with what other readers found in theirs.",
+      "blocks": [
+        {
+          "type": "pikavalikko",
+          "title": "Where do I find?",
+          "items": [
+            {
+              "q": "Which books can I choose?",
+              "href": "#books"
+            },
+            {
+              "q": "When do we meet the book?",
+              "href": "#milestones"
+            },
+            {
+              "q": "What role will I have?",
+              "href": "#roles"
+            },
+            {
+              "q": "How do we compare books?",
+              "href": "#compare"
+            },
+            {
+              "q": "How much do I have to read?",
+              "href": "#load"
+            }
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "books",
+          "title": "Choose one book",
+          "lead": "All three books are about people who meet a problem in space and solve it with science, engineering and teamwork.",
+          "cards": [
+            {
+              "title": "A · From the Earth to the Moon",
+              "text": "Jules Verne, 1865. Early science fiction about a launch to the Moon. You ask whether its launch method could work for people."
+            },
+            {
+              "title": "B · Apollo 13",
+              "text": "Jim Lovell and Jeffrey Kluger, first published as Lost Moon in 1994. The true story of a mission that went wrong and the people who brought it home."
+            },
+            {
+              "title": "C · The Martian",
+              "text": "Andy Weir, 2011. A fictional astronaut survives on Mars by applying science. You judge how plausible each solution is."
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "legal",
+          "title": "About the books",
+          "text": [
+            "Verne's book is in the public domain. Your teacher gives you a link to an English edition that may be read freely. Apollo 13 and The Martian are copyrighted. Your school or you borrow or buy them. This site does not contain their text, only your own questions and notes about them.",
+            "Which edition you use decides the exact chapters and pages of each reading section. Until the editions are fixed, the sections below are described by what happens in the story."
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "milestones",
+          "title": "Four reading milestones",
+          "lead": "Each milestone ties the book to a lesson. Every milestone has vocabulary, comprehension questions, open discussion questions, one science or engineering connection, one critical-thinking activity and a short personal reflection.",
+          "cards": [
+            {
+              "title": "I · Visions of Space Exploration (lesson 4)",
+              "text": "Read the opening of your book. A: the idea of the great gun and the launch plan. B: the Apollo programme and the start of the mission. C: the first days stranded."
+            },
+            {
+              "title": "II · Engineering Under Constraints (lesson 7)",
+              "text": "A: the vehicle and the launch preparations. B: the flight up to the accident. C: the early survival problems and their solutions."
+            },
+            {
+              "title": "III · Science, Technology and Human Decisions (lesson 10)",
+              "text": "A: the launch and what follows. B: the crisis and its solutions. C: the later crises and decisions."
+            },
+            {
+              "title": "IV · From Literature to Future Innovation (lesson 13)",
+              "text": "A: Verne's predictions compared with later technology. B: lessons learned for future missions. C: the book's technology compared with real proposals."
+            }
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "roles",
+          "title": "Reading roles",
+          "lead": "Reading groups have up to five students. Roles rotate at each milestone, so over the four milestones you have four of the five roles and never the same one twice in a row.",
+          "cards": [
+            {
+              "title": "Discussion Leader",
+              "text": "Starts the conversation and makes sure everyone is heard."
+            },
+            {
+              "title": "Science Detective",
+              "text": "Finds the science or engineering idea in the section and checks it."
+            },
+            {
+              "title": "Vocabulary Explorer",
+              "text": "Picks the key words and explains them to the group."
+            },
+            {
+              "title": "Critical Thinker",
+              "text": "Asks what is plausible, what is missing and who decides."
+            },
+            {
+              "title": "Future Innovator",
+              "text": "Links the section to your own project and to the 2040 story."
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "compare",
+          "title": "Comparing books across groups",
+          "text": [
+            "At milestones III and IV, each reading group sends one speaker to a mixed group with readers of the other two books. The mixed group compares how each book treats the same questions: what fails, and who decides?",
+            "The three books also make a timeline: 1865 imagine, 1970 solve, 2011 innovate, and 2040 create, where you write your own science-based vision of the future."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "load",
+          "title": "How much reading is expected",
+          "text": [
+            "Each milestone has one core reading section. Plan about 60 minutes of reading at home and 15 minutes of discussion in the lesson. Reading the whole book is optional."
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Mission Projects",
+              "href": "transatlantic-mission-projects.html"
+            },
+            {
+              "title": "Mission Control",
+              "href": "TSC.html"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
