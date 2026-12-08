@@ -423,7 +423,8 @@
     "initialized": "2026-10-25",
     "lesson_folder_sims": true,
     "scope_notes": [
-      "FY3 treats force only as a measure of interaction (G = mg) and work as W = Fs, with graphical integration in (s,F) and Joule's experiment; Newton's laws, vectors, the liikeyhtälö, E_k, E_p, the work-energy theorem and cos α are FY4."
+      "FY3 treats force only as a measure of interaction (G = mg) and work as W = Fs, with graphical integration in (s,F) and Joule's experiment; Newton's laws, vectors, the liikeyhtälö, E_k, E_p, the work-energy theorem and cos α are FY4.",
+      "Scope additions 2026-12-08 (teacher, B 321, \"3A joo\"; because of the national exam, work queue 63): saturated vapour (saturated vapour pressure, its curve, phase diagram, relative humidity, dew point with table values) is treated qualitatively in fy3-7 and the condensing-water calculation in fy3-10; the cycle process (kiertoprosessi, pV graph, signs of work and heat) is treated in fy3-11. Buoyancy is not FY3: it is the new FY4 chapter Noste (fy4-17)."
     ],
     "themes": [
       {"title": "Voima, työ ja lämpötila", "first": "fy3-1"},
@@ -570,7 +571,8 @@
         "goals": [
           "LOPS FY3: olomuodon muutokset",
           "Temaattinen tarkastelu: ominaishöyrystymislämpö voidaan määrittää kuumentamalla vettä uppokuumentimella avoimessa kalorimetrissä vaa'an päällä",
-          "Täsmennys: mikromalli olomuodoille ja niiden muutoksille"
+          "Täsmennys: mikromalli olomuodoille ja niiden muutoksille",
+          "Täsmennys (opettaja 2026-12-08, B 321, yo-kokeen takia): kylläinen höyry laadullisesti: kylläisen höyryn paine lämpötilan funktiona (taulukkoarvot), höyrynpainekäyrä ja faasikaavio, suhteellinen kosteus ja kastepiste"
         ],
         "prerequisites": [
           "fy3-6"
@@ -646,7 +648,8 @@
         "goals": [
           "LOPS FY3: ideaalikaasun tilanyhtälö",
           "Taidot: ideaalikaasun tilanyhtälöstä suureen ratkaiseminen",
-          "Täsmennys: kaasulait käsitellään myös erillisinä; simulaatiot kaasun paineen tutkimiseen rakenneosasten tasolla"
+          "Täsmennys: kaasulait käsitellään myös erillisinä; simulaatiot kaasun paineen tutkimiseen rakenneosasten tasolla",
+          "Täsmennys (opettaja 2026-12-08, B 321): tilanyhtälöä käyttävä lasku tiivistyvästä vedestä (ilman kosteus ja kylläisen höyryn paine fy3-7:n mukaan)"
         ],
         "prerequisites": [
           "fy3-9"
@@ -665,7 +668,7 @@
         "title": "Kaasun tekemä työ ja lämpövoimakone",
         "goals": [
           "LOPS FY3: osaa soveltaa termodynamiikan käsitteitä ja malleja energiantuotannon ratkaisujen tarkastelussa",
-          "Temaattinen tarkastelu: lämpövoimakoneiden toimintaa tarkastelemalla voidaan mallintaa energiantuotannon ratkaisuja ja soveltaa termodynamiikan käsitteitä; kiertoprosessit eivät kuulu keskeisiin sisältöihin"
+          "Temaattinen tarkastelu: lämpövoimakoneiden toimintaa tarkastelemalla voidaan mallintaa energiantuotannon ratkaisuja ja soveltaa termodynamiikan käsitteitä; kiertoprosessit eivät kuulu LOPSin keskeisiin sisältöihin; rajaus muutettu 2026-12-08 (opettaja, B 321, yo-kokeen takia): kiertoprosessi ja sen pV-kuvaaja käsitellään, työn ja lämmön etumerkit"
         ],
         "prerequisites": [
           "fy3-5",
@@ -738,7 +741,7 @@
   "FY4": {
     "title": "Voima ja liike",
     "op": 2,
-    "planned_lessons": 16,
+    "planned_lessons": 17,
     "type": "valtakunnallinen valinnainen",
     "exercise_total": 20,
     "tavoitteet": [
@@ -777,7 +780,8 @@
       "Distinguish scalar and vector quantities where it matters (displacement, velocity, force), magnitudes plain and vectors with an overline in LaTeX (\\overline{F}, teacher 2026-10-29).",
       "Introduce acceleration from observations and graphs before the formula; develop Newton's laws one at a time, each from physical situations and, where possible, measured or simulated data, before equations.",
       "Keep independent reasoning: complete model solutions, explain tasks with guided self-assessment, and a Sovella itsenäisesti task count that follows the module's goals.",
-      "Force diagrams are a core competency (teacher 2026-10-29, docs/force-diagrams.md): taught in full in Voimakuvio ja voimien yhteisvaikutus with the student guide \"Voimakuvion piirtäminen\", prepared in the chapters on Newton's laws and used again in every later chapter where forces act; each lesson's \"fbd\" lists the skills its tasks practise (identify, select, error, draw, equations; coverage.py checks), and every force chapter has a task where the student draws the diagram alone."
+      "Force diagrams are a core competency (teacher 2026-10-29, docs/force-diagrams.md): taught in full in Voimakuvio ja voimien yhteisvaikutus with the student guide \"Voimakuvion piirtäminen\", prepared in the chapters on Newton's laws and used again in every later chapter where forces act; each lesson's \"fbd\" lists the skills its tasks practise (identify, select, error, draw, equations; coverage.py checks), and every force chapter has a task where the student draws the diagram alone.",
+      "Noste (teacher 2026-12-08, B 321, \"2 A 3A joo\" and \"Pitäisikö noste olla FY4?\"; work queue 63.1): FY4 has a new 17th chapter Noste (fy4-17) after Paino, kitka ja kalteva taso: Archimedes' principle in liquids and in air, floating, partly submerged bodies. The fy3-4 glossary term noste refers to this chapter; fy3-4's content is not changed."
     ],
     "themes": [
       {"title": "Liikkeen kuvaaminen", "first": "fy4-1"},
@@ -963,6 +967,29 @@
         "fbd": [
           "select",
           "error",
+          "draw",
+          "equations"
+        ]
+      },
+      {
+        "id": "fy4-17",
+        "title": "Noste",
+        "goals": [
+          "LOPS FY4: paino ja kitka",
+          "Täsmennys: muitakin voimia kuten noste voidaan käsitellä; noste (Arkhimedeen laki nesteessä ja ilmassa), kelluminen ja osittain upoksissa oleva kappale (opettaja 2026-12-08, B 321, yo-kokeen takia)",
+          "Voimakuvio: noste pystysuoraan ylös, paino alas; kelluvan kappaleen nosteen ja painon yhtäsuuruus; upoksissa oleva kappale."
+        ],
+        "prerequisites": [
+          "fy4-6"
+        ],
+        "sim": true,
+        "glossary": [
+          "noste",
+          "Arkhimedeen laki",
+          "kelluminen"
+        ],
+        "fbd": [
+          "identify",
           "draw",
           "equations"
         ]
@@ -2336,7 +2363,7 @@
         "title": "Valo ja elektroni aaltoina ja hiukkasina",
         "goals": [
           "LOPS FY8: fotoni sähkömagneettisen säteilykentän kvanttina",
-          "Täsmennys: fotonia käsitellään eri mallien kautta (kentän tila, kentän kvantti, kvanttihiukkanen, vuorovaikutuksen välittäjä); Comptonin ilmiö; kaksoisrakokoe yksittäisillä fotoneilla ja elektroneilla. De Broglien aallonpituutta ei käsitellä (opettajan päätös 2026-11-03)"
+          "Täsmennys: fotonia käsitellään eri mallien kautta (kentän tila, kentän kvantti, kvanttihiukkanen, vuorovaikutuksen välittäjä); Comptonin ilmiö; kaksoisrakokoe yksittäisillä fotoneilla ja elektroneilla. De Broglien aallonpituus käsitellään (opettaja 2026-12-08, B 321, yo-kokeen takia; kumoaa päätöksen 2026-11-03, jonka mukaan sitä ei käsitellä)"
         ],
         "prerequisites": [
           "fy8-3"
