@@ -1,8 +1,24 @@
 # FY9:n tehtäväpankin laajennus: suunnitelma (työjono 69.0)
 
-Tila: **suunnitelma, odottaa opettajan vastauksia osaan (f).** Tämä PR on vain md ja mockup-kuvat: ei sisältöä, ei sivumuutoksia, ei `scripts/`-, `templates/`- eikä `lang/`-muutoksia. Laatija: työntekijäistunto, 2026-12-08.
+Tila: **opettaja on vastannut kysymyksiin (osa Päätökset alla; kirjaus B 323 tulossa koordinaattorin md-PR:ssä).** Tämä PR on vain md ja mockup-kuvat: ei sisältöä, ei sivumuutoksia, ei `scripts/`-, `templates/`- eikä `lang/`-muutoksia. Laatija: työntekijäistunto, 2026-12-08.
 Lähtö: opettajan toive (B 322, koordinaattorin md-PR #1178), sanatarkasti: "haluaisin jatkossa enemmän tehtäviä, n. 1000 tehtävää tähän opintojaksolle. Haluaisin myös että tehtäviä olisi myös helpompia. Ehkä kaikki tehtävät eivät tällöin näkyisii listana. miten tämä kannattaisi toteuttaa? heatmap tyyliin?" ja vastaus "haluan nuo kaikki 1 - 5".
 Luettu: juuren ja `fysiikkalabra/CLAUDE.md`, `docs/FY9_ADAPTIVE_PLAN.md`, `scripts/valmentaja.py` (`report`, `build`), `scripts/mixer.py`, `kertaus/FY9.json`, työjonon kohdat 46, 66, 67, 68, satunnaistettujen harjoitusten suunnitelma (`docs/audits/2026-12-04-satunnaistetut-harjoitukset-suunnitelma.md`).
+
+## Päätökset (opettaja 2026-12-08, koordinaattorin välittämänä)
+
+Opettaja, sanatarkasti: "Kaikki OK muta lämpökartassa 16 riviä". Koordinaattorin tulkinta: kysymykset 1–7 ja 9 suositus A sellaisenaan; kysymys 8: **16 riviä** (ei 14). Kysymyksen 6 uudet tekstit (Harjoittele, Avaa paketti, Rutiini ja YO-tyyli, Seuraava tehtävä) hyväksytty esitetyssä muodossa, ja ohjelauseen ("Väärä vastaus ei laske tasoa …") poisto sallittu. Kirjaus **B 323** tulee koordinaattorin md-PR:ssä `docs/hyvaksynnat.md`:ään; tämä osa viittaa siihen eikä ole itse hyväksyntä (sääntö 5). Lämpökartan mockup näyttää 16 riviä (1280 ja 360 px).
+
+| # | Ratkaisu |
+|---|---|
+| 1 | A: käsin tehdyt ja pohjien variantit (≈ 1 020) |
+| 2 | A: taso 1 = yksi kaava tai tosiasia, alle 2 min, sivu tarkistaa |
+| 3 | A: vain oma tila selaimessa |
+| 4 | A: rutiinitulokset tason 1 näytöksi, enintään Kehittyy (kohdan 46 päätös 6 avataan) |
+| 5 | A: viisi oikeaa ensimmäisellä yrityksellä, ei lukitusta |
+| 6 | tekstit hyväksytty; ohjelauseen poisto sallittu |
+| 7 | A: kohdan 46 jaetut PR:t ja FY1-pilotti ensin, 69.5a heti 69.1:n jälkeen |
+| 8 | 16 riviä |
+| 9 | A: staattinen kuva per variantti; 25 %:n vaatimus kaikille uusille tehtäville |
 
 ## 0. Tiivistelmä
 
