@@ -127,7 +127,7 @@ try:
     b2 = jaksot.pages(J)[0][3]
     expect("fixture: new blocks are valid", jaksot.validate() == [], jaksot.validate())
     expect("fixture: a picture is inline SVG with its alternative and caption", '<figure class="kr-fig" id="k"><div class="kr-fig-pic" role="img" aria-label="A circle."><svg viewBox' in b2 and "<figcaption>Figure 1. A circle.</figcaption>" in b2)
-    expect("fixture: a table has a head, row heads and LaTeX left as written for KaTeX", '<th scope="col">g</th>' in b2 and '<th scope="row">Moon</th><td data-label="g"><span class="kr-cell">$1{,}62\\,\\text{m/s}^2$</td>' in b2)
+    expect("fixture: a table has a head, row heads and LaTeX left as written for KaTeX", '<th scope="col">g</th>' in b2 and '<th scope="row">Moon</th><td data-label="g"><span class="kr-cell">$1{,}62\\,\\text{m/s}^2$</span></td>' in b2)
     expect("fixture: a comparison is a table (no script needed) with a bar per value", 'class="kr-table kr-cmp"' in b2 and "--rel:0.165" in b2 and '<th scope="col">Moon</th>' in b2)
     for name, change, part in (
         ("a picture with a script", lambda d: d["pages"][0]["blocks"][-3].update(svg="bad.svg"), "it has a script"),
