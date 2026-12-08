@@ -97,7 +97,7 @@ try:
         ("an unknown theme", lambda d: d["jakso"].update(theme="sininen"), "jakso.theme", None),
         ("an extra header field", lambda d: d["jakso"].update(owner="x"), "nothing else", None),
         ("a first page not named after the unit", lambda d: d["pages"][0].update(file="etusivu.html"), "file is koejakso.html", None),
-        ("an unknown block type", lambda d: d["pages"][0]["blocks"][0].update(type="taulukko"), "type is one of", None),
+        ("an unknown block type", lambda d: d["pages"][0]["blocks"][0].update(type="kuvio"), "type is one of", None),
         ("two blocks with one id", lambda d: d["pages"][0]["blocks"][1].update(id="mika"), "its own on the page", None),
         ("an http link", lambda d: d["pages"][0]["blocks"][3]["links"][1].update(url="http://example.org/"), "https url", None),
         ("a text block without text", lambda d: d["pages"][0]["blocks"][0].update(text=[]), "text is a list", None),
@@ -112,8 +112,35 @@ try:
     bad = jaksot.item_dir(J) / "huono.json"; bad.write_text(json.dumps({"id": "toinen", "title": "T", "text": "x", "status": "kesken"}))
     e = jaksot.validate(); bad.unlink()
     expect("fixture: an item whose id is not its file's name, or with an unknown status, is reported", any("id is the file's name" in x for x in e) and any("status is one of" in x for x in e), e)
-    (src.parent / "kuvat").mkdir(); e = jaksot.validate(); (src.parent / "kuvat").rmdir()
+    (src.parent / "muut").mkdir(); e = jaksot.validate(); (src.parent / "muut").rmdir()
     expect("fixture: a folder that is neither kohteet/ nor a language is reported", any("a unit's folders are" in x for x in e), e)
+
+    # 71.1 PR 2.4a: the figure, table and comparison blocks
+    shutil.rmtree(src.parent / "en")   # the translation is checked above; these blocks are the Finnish file's only
+    (src.parent / "kuvat").mkdir(); (src.parent / "kuvat" / "a.svg").write_text('<svg viewBox="0 0 10 10"><title>x</title><circle cx="5" cy="5" r="4"/></svg>')
+    (src.parent / "kuvat" / "bad.svg").write_text('<svg><script>alert(1)</script></svg>')
+    (src.parent / "kuvat" / "out.svg").write_text('<svg><image href="https://example.org/x.png"/></svg>')
+    nb = [{"type": "kuva", "id": "k", "svg": "a.svg", "alt": "A circle.", "caption": "Figure 1. A circle."},
+          {"type": "taulukko", "id": "t", "title": "Table", "head": ["Body", "g"], "rows": [["Earth", "$9{,}81\\,\\text{m/s}^2$"], ["Moon", "$1{,}62\\,\\text{m/s}^2$"]]},
+          {"type": "vertailu", "id": "v", "title": "Compare", "head": ["Earth", "Moon"], "rows": [{"label": "Gravity", "cells": [{"t": "$9{,}81$", "rel": 1}, {"t": "$1{,}62$", "rel": 0.165}]}]}]
+    d2 = json.loads(src.read_text()); d2["pages"][0]["blocks"] += nb; src.write_text(json.dumps(d2, ensure_ascii=False))
+    b2 = jaksot.pages(J)[0][3]
+    expect("fixture: new blocks are valid", jaksot.validate() == [], jaksot.validate())
+    expect("fixture: a picture is inline SVG with its alternative and caption", '<figure class="kr-fig" id="k"><div class="kr-fig-pic" role="img" aria-label="A circle."><svg viewBox' in b2 and "<figcaption>Figure 1. A circle.</figcaption>" in b2)
+    expect("fixture: a table has a head, row heads and LaTeX left as written for KaTeX", '<th scope="col">g</th>' in b2 and '<th scope="row">Moon</th><td>$1{,}62\\,\\text{m/s}^2$</td>' in b2)
+    expect("fixture: a comparison is a table (no script needed) with a bar per value", 'class="kr-table kr-cmp"' in b2 and "--rel:0.165" in b2 and '<th scope="col">Moon</th>' in b2)
+    for name, change, part in (
+        ("a picture with a script", lambda d: d["pages"][0]["blocks"][-3].update(svg="bad.svg"), "it has a script"),
+        ("a picture that points outside", lambda d: d["pages"][0]["blocks"][-3].update(svg="out.svg"), "points outside"),
+        ("a picture that is not there", lambda d: d["pages"][0]["blocks"][-3].update(svg="no.svg"), "no file"),
+        ("a picture without alt", lambda d: d["pages"][0]["blocks"][-3].pop("alt"), "alt"),
+        ("a table row of the wrong length", lambda d: d["pages"][0]["blocks"][-2]["rows"].append(["x"]), "as many cells"),
+        ("a comparison with a bar over 1", lambda d: d["pages"][0]["blocks"][-1]["rows"][0]["cells"][0].update(rel=2), "rel 0..1"),
+        ("a comparison with a missing cell", lambda d: d["pages"][0]["blocks"][-1]["rows"][0]["cells"].pop(), "one cell for each"),
+    ):
+        keep = src.read_text(); dd = json.loads(keep); change(dd); src.write_text(json.dumps(dd, ensure_ascii=False))
+        e = jaksot.validate(); src.write_text(keep)
+        expect(f"fixture: {name} is reported", any(part in x for x in e), e)
     expect("fixture: a page name the site already has is reported", any("already in use" in x for x in jaksot.validate_pages(J, taken={"koejakso.html"})))
 finally:
     jaksot.DIR = real; shutil.rmtree(T, ignore_errors=True)
