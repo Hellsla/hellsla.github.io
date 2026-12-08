@@ -199,3 +199,37 @@ jättää pois tai lyhentää; taulukon tiedot ovat staattisia, ei laskentaa eik
 - − Donitsi on kurssisivun ainoa lukuihin perustuva kuva ja se vaatii oman uuden komponentin (jaettu: `build.py`, `site.css`,
   testi) sekä lähdetekstin päätöksen; FY1 ja FY2 jäävät pieniksi kaariksi (2,5 % ja 5,6 %), joten niiden värit
   erottuvat vain selitteestä.
+
+## C7: C6 + tiivistetty sivun loppu (opettajan palaute: "layout on muuten hyvä mutta voiko tätä tiivistää?")
+Opettaja katsoi sivun loppuosaa (360 px): *Tietoa opintojaksosta*, YO-sekoitin, *Opintojaksolla opit*, *Valmistaudu jo nyt*.
+**Päätöksen K5 ("sivun loppu ennallaan", B 319) kumoutuu opettajan uudella pyynnöllä** tämän mockupin osalta; kirjataan
+`tyojono.md`:hen kun opettaja valitsee C7:n. Pohja C6 (erikokoiset laatat, donitsi, painikerivi, yksi *Valmentaja*).
+
+Tiivistys (ei yhtään uutta tekstiä; kaikki tavoitteet säilyvät):
+1. **YO-sekoitin:** oma osio (otsikko, kuvausrivi, linkki) pois; linkki *YO-sekoitin* (nykyinen teksti) on kuudes painike
+   painikerivillä, kuvake `sovella`. (Kuvausrivi "Kertaustuntien ja moduulien kaikki … yhdellä sivulla" jää pois.)
+2. **Tietoa opintojaksosta, Opintojaksolla opit ja Valmistaudu jo nyt yhdessä suljetussa osiossa**, jonka otsikko on
+   nykyinen *Tietoa opintojaksosta*. Auki: nykyinen esittelyteksti, *Opintojaksolla opit* tiiviinä luettelona (kaksi
+   saraketta 768 px:stä ylöspäin, 15 px, pienet välit), *Valmistaudu jo nyt* kahtena chippinä vierekkäin (kuvausrivi on
+   chipin `title`-tekstinä; puhelimella kuvausta ei näy).
+3. Oma eteneminen ja Oma itsearvio ennallaan (suljettavissa jo nykyisellä *Näytä edistyminen* -rivillä).
+
+| | C6 | C7 | Ero |
+|---|---|---|---|
+| Sivu 1280 px | 2 425 | **1 722** (1 722 + auki 2 342) | −703 px (0,88 ruutua à 800) |
+| Sivu 360 px | 4 024 | **2 986** (auki 4 186) | −1 038 px (1,40 ruutua à 740) |
+| Loppu "Näytä edistyminen" -rivistä sivun loppuun, 1280 | 1 387 | **630** | −757 px |
+| Loppu, 360 | 2 020 | **928** | −1 092 px |
+
+Kuvat: [1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c7-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c7-360.png) ·
+sivun loppu erikseen suljettuna: [1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c7-1280-loppu.png) ·
+[360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c7-360-loppu.png) ·
+auki: [1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c7-1280-loppu-auki.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c7-360-loppu-auki.png) ·
+vertailuksi C6:n loppu: `mockup-c6-1280-loppu.png`, `mockup-c6-360-loppu.png`; ensimmäiset ruudut `mockup-c7-…-ensimmainen-ruutu.png`.
+
+**Mitä jätin pois:** (a) *Valmistaudu jo nyt* -linkkien kuvausrivit näkyvät vain `title`-tekstinä (puhelimessa ei lainkaan),
+koska ehdotuksessa kuvaus sai poistua; (b) en jättänyt *Opintojaksolla opit* -osiota näkyviin kaksisarakkeisena
+(vaihtoehto: sivu +120 px leveällä, +210 px puhelimella). Kompromissi: tavoitteet ovat yhden napautuksen takana.
+- + Sivu lyhenee 0,9–1,4 ruutua; ei yhtään uutta tekstiä; YO-sekoittimeen pääsee yhdellä painalluksella.
+- − Opintojakson tavoitteet ja *Valmistaudu jo nyt* -linkit piilossa, kunnes osio avataan (K5 A:n peruste oli näkyvyys); auki
+  sivu on lähes yhtä pitkä kuin C6 (4 186 px puhelimella), joten säästö riippuu siitä, että osio on oletuksena kiinni.
