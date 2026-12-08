@@ -85,6 +85,12 @@ def pic_file(jid, name, lang=i18n.SOURCE):
     return None
 
 
+def raster_files(jid):
+    """The raster pictures of the unit's kuvat/ folder (one set for every language)."""
+    d = DIR / jid / PICS
+    return sorted(f for f in d.iterdir() if f.is_file() and f.suffix.lower() in RASTER) if d.is_dir() else []
+
+
 def svg_problem(text):
     """Why an SVG may not be put into a page as it is, or ''."""
     if not re.match(r"\s*(<\?xml[^>]*\?>\s*)?(<!--.*?-->\s*)*<svg\b", text, re.S): return "it is not an SVG"
@@ -189,8 +195,12 @@ def validate(icons=()):
 #   rinnakkain    "blocks": [two blocks side by side]
 #   kappale       "text", "class"
 #   taidot        "skills": [{"title", "signs", "evidence"}], "how", "note", "after"
-#   kuva          "svg": a file of the unit's kuvat/ folder (inline SVG, no script, no outside address), "alt" (the whole
-#                 text alternative), "caption"; optional "id". Labels in the picture are LaTeX in foreignObject (NOTES.md §3)
+#   kuva          "file": a file of the unit's kuvat/ folder: an SVG (put into the page, no script, no outside address; a
+#                 language may have its own file in <lang>/kuvat/) or a jpg, png or webp (a local file, with "width" and
+#                 "height" in pixels, at most 1,5 MB, never hotlinked); "alt" (the whole text alternative), "caption";
+#                 optional "id", "credit": {"text", "url"?} (source, author, licence: small, under the caption; the text is the
+#                 link's when there is an https url) and "wide": true (the picture over the whole width of the page, for
+#                 a picture that opens a page). Labels in an SVG are LaTeX in foreignObject (NOTES.md §3)
 #   taulukko      "head": [column heads], "rows": [[cells]] (the first cell of a row is its head), optional "caption" (read
 #                 aloud only), "note"
 #   vertailu      "head": [what is compared, one name per column], "rows": [{"label", "cells": [text | {"t", "rel"}]}] with
@@ -203,7 +213,10 @@ def validate(icons=()):
 BLOCKS = ("teksti", "lista", "kortit", "linkit", "pikavalikko", "nyt", "kokemukset", "sarakkeet", "johdanto", "polku", "ohjelinkit",
           "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu")
 SECTIONS = ("teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu")
-PICS = "kuvat"   # blocks with id and title
+PICS = "kuvat"
+RASTER = (".jpg", ".jpeg", ".png", ".webp")
+PIC_DIR = "pics/jaksot"        # where build.py puts a unit's raster pictures: pics/jaksot/<unit id>/<file>
+MAX_RASTER = 1_500_000         # bytes   # blocks with id and title
 ITEM_STATUSES = ("valmis", "idea", "luonnos")
 FILE_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\.html")
 esc = lambda s: _h.escape(str(s), quote=True)
@@ -387,11 +400,21 @@ def _block(jid, d, b, lang, ctx=None):
             f'<p class="kr-evidence"><strong>{esc(u["evidence"])}:</strong> {esc(k["evidence"])}</p></li>' for k in b["skills"]) + '</ul>'
         return _sec(b["id"], b["title"], skills + f'<p>{esc(b["how"])}</p><p class="kr-note">{esc(b["note"])}</p><p>{esc(b["after"])}</p>', b.get("lead", ""))
     if t == "kuva":
-        f = pic_file(jid, b["svg"], lang)
-        svg = re.sub(r"^\s*(<\?xml[^>]*\?>\s*)?(<!--.*?-->\s*)*", "", f.read_text(), flags=re.S).strip()
+        name = b["file"]; f = pic_file(jid, name, lang)
+        if f.suffix.lower() == ".svg":
+            svg = re.sub(r"^\s*(<\?xml[^>]*\?>\s*)?(<!--.*?-->\s*)*", "", f.read_text(), flags=re.S).strip()
+            pic = f'<div class="kr-fig-pic" role="img" aria-label="{esc(b["alt"])}">{svg}</div>'
+        else:
+            pic = (f'<div class="kr-fig-pic"><img src="{PIC_DIR}/{esc(jid)}/{esc(name)}" alt="{esc(b["alt"])}" width="{int(b["width"])}" '
+                   f'height="{int(b["height"])}" loading="lazy" decoding="async"></div>')
+        c = b.get("credit")
+        credit = ""
+        if c:
+            link = (f'<a href="{esc(c["url"])}" rel="external noopener" target="_blank">{esc(c["text"])}'
+                    f'<span class="visually-hidden"> ({esc(u.get("external", "avautuu uuteen välilehteen"))})</span></a>') if c.get("url") else esc(c["text"])
+            credit = f'<p class="kr-credit">{link}</p>'
         fid = f' id="{esc(b["id"])}"' if b.get("id") else ""
-        return (f'<figure class="kr-fig"{fid}>'
-                f'<div class="kr-fig-pic" role="img" aria-label="{esc(b["alt"])}">{svg}</div><figcaption>{esc(b["caption"])}</figcaption></figure>')
+        return f'<figure class="kr-fig{" kr-fig-wide" if b.get("wide") else ""}"{fid}>{pic}<figcaption>{esc(b["caption"])}</figcaption>{credit}</figure>'
     if t == "taulukko":
         rows = "".join("<tr>" + f'<th scope="row">{esc(r[0])}</th>' + "".join(f'<td data-label="{esc(h)}"><span class="kr-cell">{esc(c)}</span></td>' for h, c in zip(b["head"][1:], r[1:])) + "</tr>" for r in b["rows"])
         inner = (f'<table class="kr-table"><caption class="visually-hidden">{esc(b.get("caption") or b["title"])}</caption><thead><tr>'
@@ -519,11 +542,24 @@ def validate_pages(jid, taken=()):
                     if not list(item_dir(jid).glob("*.json")): errs.append(f"{bw}: from {ITEMS}, but jaksot/{jid}/{ITEMS}/ has no .json file")
                 elif not (isinstance(b.get("cards"), list) and b["cards"] and all(c.get("title") and c.get("text") for c in b["cards"])): errs.append(f'{bw}: cards with title and text, or "from": "{ITEMS}"')
             if b["type"] == "kuva":
+                nm = b.get("file") or ""; ext = pathlib.Path(nm).suffix.lower()
                 if not (b.get("alt") and b.get("caption")): errs.append(f"{bw}: a picture has alt (its text alternative) and a caption")
-                for lg in [i18n.SOURCE] + i18n.languages():
-                    f = pic_file(jid, b.get("svg") or "", lg)
-                    if not f: errs.append(f"{bw}: no file jaksot/{jid}/{PICS}/{b.get('svg')}"); break
-                    if svg_problem(f.read_text()): errs.append(f"{bw}: {_rel(f)}: {svg_problem(f.read_text())}")
+                if ext != ".svg" and ext not in RASTER: errs.append(f"{bw}: file is an .svg, .jpg, .png or .webp of jaksot/{jid}/{PICS}/")
+                elif ext == ".svg":
+                    for lg in [i18n.SOURCE] + i18n.languages():
+                        f = pic_file(jid, nm, lg)
+                        if not f: errs.append(f"{bw}: no file jaksot/{jid}/{PICS}/{nm}"); break
+                        if svg_problem(f.read_text()): errs.append(f"{bw}: {_rel(f)}: {svg_problem(f.read_text())}")
+                else:
+                    f = DIR / jid / PICS / nm
+                    if not f.is_file(): errs.append(f"{bw}: no file jaksot/{jid}/{PICS}/{nm}")
+                    elif f.stat().st_size > MAX_RASTER: errs.append(f"{bw}: {nm} is over {MAX_RASTER // 1000} kB")
+                    if not all(isinstance(b.get(k), int) and b[k] > 0 for k in ("width", "height")): errs.append(f"{bw}: a raster picture has width and height in pixels")
+                c = b.get("credit")
+                if c is not None and not (isinstance(c, dict) and isinstance(c.get("text"), str) and c["text"] and set(c) <= {"text", "url"}
+                                          and (c.get("url") is None or str(c["url"]).startswith("https://"))):
+                    errs.append(f'{bw}: credit is {{"text", "url"?}} with an https url')
+                if "wide" in b and not isinstance(b["wide"], bool): errs.append(f"{bw}: wide is true or false")
             if b["type"] == "taulukko" and not all(isinstance(r, list) and len(r) == len(b.get("head", [])) for r in b.get("rows", [])):
                 errs.append(f"{bw}: every row has as many cells as the head has columns")
             if b["type"] == "vertailu":
