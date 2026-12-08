@@ -227,7 +227,7 @@ for lang in i18n.languages():
                        and sum(int(n) for _, n, _ in trows) == len(ihrefs), [(t, n) for t, n, _ in trows])
                 expect(f"{lang} {code}: every investigation is a card with its opening illustration and its question (teacher 2026-11-04)",
                        len(cards) == len(ihrefs) and all('class="ch-img"><svg aria-hidden="true"' in c and 'class="ch-why"' in c for c in cards))
-            if local[code].get("chapters"):  # units as cards under the course's chapters (teacher 2026-11-04, scripts/cardgrid.py)
+            if local[code].get("chapters") and not local[code].get("coach"):  # units as cards under the course's chapters (teacher 2026-11-04, scripts/cardgrid.py)
                 uc = re.search(r'<ol class="lessons ch-cards" id="unit-cards">(.*?)</ol>', pg, re.S)
                 live = re.findall(r'<li class="live ch-card">(.*?)</li>', uc.group(1), re.S) if uc else []
                 expect(f"{lang} {code}: one section per chapter, its heading without the question (teacher 2026-11-08)", uc and uc.group(1).count('class="ch-theme"') == len(local[code]["chapters"]) and 'class="ch-theme-q"' not in uc.group(1))
@@ -239,6 +239,17 @@ for lang in i18n.languages():
                 expect(f"{lang} {code}: every published unit is a card with one link, its opening illustration and its question ({len(live)})",
                        all(len(re.findall(r"<a ", c)) == 1 and 'class="ch-img"><svg aria-hidden="true"' in c and 'class="ch-why"' in c for c in live)
                        and all((out / h).resolve().is_file() for c in live for h in link_hrefs(c)))
+            if local[code].get("chapters") and local[code].get("coach"):  # units under the course's chapters (teacher 2026-11-04; FY9: topic tiles, 68.1)
+                uc = re.search(r'<div class="fy9-topics" id="unit-cards">(.*?)</div></section>|<div class="fy9-topics" id="unit-cards">(.*)', pg, re.S)
+                tiles = re.findall(r'<details class="fy9-topic".*?</details>', pg, re.S)
+                expect(f"{lang} {code}: one tile per chapter, in order, with the count of its units (teacher 2026-11-10; 68.1)",
+                       bool(uc) and len(tiles) == len(local[code]["chapters"])
+                       and all(f"<h3" in t and re.search(rf">{i} · ", t) and len(re.findall(r'<li class="(?:live|soon)">', t)) == len(ch["units"]) for i, (t, ch) in enumerate(zip(tiles, local[code]["chapters"]), 1)), len(tiles))
+                live = re.findall(r'<li class="live">(.*?)</li>', "".join(tiles), re.S)
+                expect(f"{lang} {code}: every published unit is one link to an existing page ({len(live)})",
+                       all(len(re.findall(r"<a ", c)) == 1 for c in live) and all((out / h).resolve().is_file() for c in live for h in link_hrefs(c)))
+                expect(f"{lang} {code}: the yo exam ring has the whole percentages that add up to 100, a label and an arc per module",
+                       sum(int(x) for x in re.findall(r"<b>FY\d</b> (\d+)&nbsp;%", pg)) == 100 and len(re.findall(r"<path d=", pg.split('class="fy9-donut"')[1].split("</svg>")[0])) == 8 and 'role="img" aria-label="' in pg)
             ghrefs = re.findall(r'href="(tvt-[\w-]+\.html)"', pg)
             expect(f"{lang} {code}: listed TVT-ohjeet are published pages ({len(ghrefs)})", all((out / h).is_file() for h in ghrefs), ghrefs)
     else: expect(f"{lang}: no local-course section without a course in this language", not sec)

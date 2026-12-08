@@ -156,6 +156,16 @@ def head_icon(code, c):
     return svg.replace("<svg ", '<svg class="mod-head-icon mod-head-plain" aria-hidden="true" focusable="false" ', 1)
 
 
+def head_rest(c, T):
+    """The course page's notes and description (the closing box of a page with the FY9 start block, about_html)."""
+    status = c["status"]
+    return ((f'<p class="notice local-kind" role="note">{T("site.local_distinct", school=esc(c["school"]))}</p>' if c.get("kind_note", True) else "")
+            + (f'<p class="notice local-status" role="note"><strong>{T("site.local_status_" + status)}.</strong> {T("site.local_status_note_" + status)}</p>' if status != "ready" else "")
+            + (f'<p class="local-authors">{T("units.authors")}: {esc(", ".join(c["authors"][:-1]) + " " + T("units.and") + " " + c["authors"][-1] if len(c["authors"]) > 1 else c["authors"][0])}</p>' if c.get("authors") else "")
+            + (f'<p class="notice local-language" role="note">{T("units.language_note_" + c["language"])}</p>' if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else "")
+            + f'<p class="local-desc">{esc(c["description"])}</p>')
+
+
 def head(code, c, T, start=""):
     """The course page's title block: icon, name, line, notes and description (also Kilparobotiikka's start page)."""
     status = c["status"]
@@ -167,9 +177,9 @@ def head(code, c, T, start=""):
            + (f'<p class="local-authors">{T("units.authors")}: {esc(", ".join(c["authors"][:-1]) + " " + T("units.and") + " " + c["authors"][-1] if len(c["authors"]) > 1 else c["authors"][0])}</p>' if c.get("authors") else "")
            + (f'<p class="notice local-language" role="note">{T("units.language_note_" + c["language"])}</p>' if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else "")
            + f'<p class="local-desc">{esc(c["description"])}</p>')
-    if start:   # FY9 (33.1): the way in comes first; description, scope and status sit in one closed box
-        rest = f'<details class="fy9-about" id="fy9-about"><summary>{T("coach.about")}</summary>{rest}</details>'
-    return top + start + rest
+    if start:   # FY9 (33.1; 68.1): the way in comes first; description, scope and status go to the closing box (about_html)
+        return top + start
+    return top + rest
 
 
 def photos_html(c, T, heading=True):
@@ -201,10 +211,95 @@ def quotes_html(c, T, heading=True):
     return out
 
 
+# ---- FY9's course page (work queue 68.1, mockup C9 in docs/audits/2026-12-08-fy9-kurssisivu-mockupit.md) -----------------
+
+TOPIC_ICONS = ("theme:koe", "FY3", "FY4", "FY5", "FY6", "FY8", "theme:harjoituskoe")   # the seven topics in order: the front page's course icons (FY3-FY6, FY8) and the two new ones (assets/shared/theme-icons/)
+TOPIC_SPAN = {2: 2, 5: 2, 6: 2}   # tiles 3, 6 and 7 are two columns wide (0-based): with the chart (2) the rows of four columns are 2+1+1, 2+1+1 and 2+2, no gap
+DONUT = (("FY1", 4, "#7d9a86"), ("FY2", 9, "#d9b26a"), ("FY3", 24, "#b85f2a"), ("FY4", 25, "#1a4b2e"),
+         ("FY5", 27, "#2f74b5"), ("FY6", 22, "#a9d1f0"), ("FY7", 24, "#a97a35"), ("FY8", 25, "#dfe6d5"))   # tasks of the yo physics exams K2019-S2026 by main module (docs/audits/2026-12-02-yo-fysiikka-luokittelu-tarkistus.md section 6)
+
+
+def whole_percents(counts):
+    """Whole percentages that add up to 100: the largest remainder, a tie to the larger count (68.1: FY1 2, FY2 5, FY3 15, FY4 16, FY5 17, FY6 14, FY7 15, FY8 16)."""
+    tot = sum(counts); low = [n * 100 // tot for n in counts]
+    rest = sorted(range(len(counts)), key=lambda i: (-(counts[i] * 100 % tot), -counts[i], i))[:100 - sum(low)]
+    return [v + (i in rest) for i, v in enumerate(low)]
+
+
+def inline_icon(spec, size, cls="fy9-topic-ico"):
+    """A topic's icon inline without the file's cream square and title, decorative (module_icons.inline for a course, a theme icon for a topic of its own)."""
+    import module_icons
+    if not spec.startswith("theme:"): return module_icons.inline(spec, size, cls)
+    f = ROOT / "assets" / "shared" / "theme-icons" / f"{spec[6:]}.svg"
+    svg = re.sub(r'<rect x="0\.5" y="0\.5" width="47" height="47" rx="12"[^>]*/>', "", f.read_text(), count=1)
+    svg = re.sub(r"<title>.*?</title>", "", svg, count=1).strip()
+    return re.sub(r'<svg ([^>]*?)width="48" height="48"', rf'<svg class="{cls}" aria-hidden="true" focusable="false" \1width="{size}" height="{size}"', svg, count=1)
+
+
+def donut_html(T):
+    """The yo exam's division by module as a ring (SVG, no script): the arcs by the exact shares, the legend with whole percentages and the module's name,
+    so colour is never the only information."""
+    import math
+    tot = sum(n for _, n, _ in DONUT); pct = whole_percents([n for _, n, _ in DONUT])
+    R, r, a0, arcs = 50, 32, -math.pi / 2, ""
+    for code, n, col in DONUT:
+        a1 = a0 + 2 * math.pi * n / tot; big = 1 if a1 - a0 > math.pi else 0
+        pt = lambda rad, a: f"{60 + rad * math.cos(a):.2f} {60 + rad * math.sin(a):.2f}"
+        arcs += f'<path d="M{pt(R, a0)}A{R} {R} 0 {big} 1 {pt(R, a1)}L{pt(r, a1)}A{r} {r} 0 {big} 0 {pt(r, a0)}Z" fill="{col}" stroke="#fffdf8" stroke-width="1.2"/>'
+        a0 = a1
+    legend = "".join(f'<li><span class="fy9-sw" style="background:{col}"></span><b>{code}</b> {p}&nbsp;%</li>' for (code, _, col), p in zip(DONUT, pct))
+    alt = T("coach.donut_alt", n=tot) + ": " + ", ".join(f"{c} {p} %" for (c, _, _), p in zip(DONUT, pct))
+    return (f'<section class="fy9-donut" aria-labelledby="fy9-donut-h"><h3 id="fy9-donut-h">{T("coach.donut_title")}</h3><div class="fy9-donut-row">'
+            f'<svg viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="{esc(alt)}" focusable="false">{arcs}'
+            f'<text x="60" y="59" text-anchor="middle" class="fy9-d-n">{tot}</text><text x="60" y="73" text-anchor="middle" class="fy9-d-t">{T("coach.donut_n")}</text></svg>'
+            f'<ul class="fy9-legend">{legend}</ul></div><p class="fy9-src">{T("coach.donut_src")}</p></section>')
+
+
+def topics_html(c, T, hrefs, lang_attr):
+    """The topics as tiles of different sizes (no gaps), each with its icon beside its name and its lessons as a list; on a phone every tile but the first is closed."""
+    import units
+    out = ""
+    for i, ch in enumerate(c["chapters"]):
+        lessons = ""
+        for j, u in enumerate(ch["units"], 1):
+            num = T("site.chapter_n", n=f"{i + 1}.{j}"); title = f'<span{lang_attr}>{esc(u["title"])}</span>' if lang_attr else esc(u["title"])
+            star = f' <span class="tag">★ {T("units.optional_mark")}</span>' if u.get("optional") else ""
+            if u["id"] in hrefs: lessons += f'<li class="live"><span class="l-num">{num}</span> <a href="{hrefs[u["id"]][1]}">{title}</a>{star}</li>'
+            else: lessons += f'<li class="soon"><span class="l-num">{num}</span> <span class="ch-title">{title}</span>{star} <span class="tag">{T("site.lesson_coming")}</span></li>'
+        ico = inline_icon(TOPIC_ICONS[i], 36) if i < len(TOPIC_ICONS) else ""
+        out += (f'<details class="fy9-topic" open data-span="{TOPIC_SPAN.get(i, 1)}"><summary>{ico}<span class="fy9-tt"><h3{lang_attr}>{i + 1} · {esc(ch["title"])}</h3>'
+                f'<span class="ch-range">{T.count("units.row_units", len(ch["units"]))}</span></span></summary><ul class="fy9-lessons">{lessons}</ul></details>')
+    return f'<div class="fy9-topics" id="unit-cards">{donut_html(T)}{out}</div>'
+
+
+def about_html(c, T, chapters, published):
+    """The page's closing box (68.1: Tietoa opintojaksosta, Opintojaksolla opit and Valmistaudu jo nyt in one closed part): the description and notes, the goals in two columns, the chapters to prepare as chips."""
+    body = head_rest(c, T)
+    if c.get("goals"):
+        body += f'<h3 id="tavoitteet">{T("site.local_goals")}</h3><ul class="local-goals">' + "".join(f"<li>{esc(g)}</li>" for g in c["goals"]) + "</ul>"
+    if c.get("prepare"):
+        items = ""
+        for p in c["prepare"]:
+            mod, title = chapters[p["id"]]
+            name = (f'<a href="{p["id"]}.html" title="{esc(p["why"])}">{esc(title)}</a>' if f'{p["id"]}.html' in published
+                    else f'<span title="{esc(p["why"])}">{esc(title)}</span> <span class="tag">{T("site.lesson_coming")}</span>')
+            items += f'<li><span class="mod-code">{mod}</span> {name}</li>'
+        body += f'<h3 id="valmistaudu">{T("site.local_prepare")}</h3><ul class="local-prepare">{items}</ul>'
+    return f'<details class="fy9-about" id="fy9-about"><summary>{T("coach.about")}</summary>{body}</details>'
+
+
 def page_body(code, c, T, chapters, published, investigations=(), guides_html="", course_units=(), coach=("", "")):
     """The course landing page. chapters: lesson id -> (module code, title) in this language; published: the page
     names this language built. Planned parts say so, and a chapter not published here is named without a link."""
     out = head(code, c, T, coach[0] + coach[1] if c.get("coach") else "") + ("" if c.get("coach") else coach[0]) + photos_html(c, T) + quotes_html(c, T)   # coach: the FY9 coach's row under the heading and its tile (scripts/valmentaja.py)
+    if c.get("coach") and c.get("chapters"):   # FY9 (68.1, mockup C9): tiles of different sizes, the progress view after them, one closing box
+        lang_attr = f' lang="{c["language"]}"' if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else ""
+        hrefs = {u: (ul, href) for u, ul, href in course_units}
+        out += f'<h2 id="chapters">{T("units.chapters")}</h2>' + topics_html(c, T, hrefs, lang_attr) + "<!--fy9-progress-->"
+        if T.lang in c.get("translations", []):
+            out += "".join(f'<p class="unavailable" id="unavailable-{u["id"]}" role="note" tabindex="-1">{T("site.unavailable_note", title=esc(u["title"]))}</p>'
+                           for ch in c["chapters"] for u in ch["units"] if hrefs.get(u["id"], (T.lang,))[0] != T.lang)
+        return out + about_html(c, T, chapters, published)
     if c.get("chapters"):                # the course's chapters and their units (scripts/units.py) as cards (scripts/cardgrid.py,
         import cardgrid, units           # teacher 2026-11-04): a section per chapter with its question, a card per unit with
         hrefs = {u: (ul, href) for u, ul, href in course_units}   # its opening illustration and question; a unit still coming is dashed

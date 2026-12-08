@@ -42,14 +42,21 @@ with sync_playwright() as pw:
             expect(f"{tag}: first visit: the main button is the diagnostic, in the first screen", main.inner_text().strip() == T["start"] and main.get_attribute("href").endswith("fy9-koe.html#testi-ohje")
                    and main.bounding_box()["y"] + main.bounding_box()["height"] <= h, (main.inner_text(), main.bounding_box()))
             routes = p.locator(".fy9-routes a")
-            expect(f"{tag}: three other routes with the approved names", routes.all_inner_texts() == [T["route_topic"], T["route_yo"], T["route_mini"]] and
+            TC = json.loads((ROOT / "lang" / f"{lang}.json").read_text())
+            expect(f"{tag}: five other buttons with the approved names (68.1: six buttons in all)", routes.all_inner_texts() == [T["route_topic"], T["route_yo"], T["route_mini"], TC["cards"]["app_title"], TC["mixer"]["title"]] and
                    [x.get_attribute("href") for x in routes.all()][:2] == ["#chapters", "yo-sekoitin.html"], routes.all_inner_texts())
+            links = p.locator(".fy9-links a")
+            expect(f"{tag}: the coach and the plan are links on a row of their own, the word coach once", links.all_inner_texts() == [T["title"], T["plan"]]
+                   and [x.get_attribute("href") for x in links.all()] == ["FY9-valmentaja.html", "FY9-valmentaja.html#coach-path"] and p.locator("#fy9-start").inner_text().count(T["title"]) == 1)
+            if w == 1280:
+                ys = [round(x.bounding_box()["y"]) for x in [main] + routes.all()]
+                expect(f"{tag}: the six buttons stand on two rows of three", len(set(ys)) == 2 and ys[:3] == [ys[0]] * 3 and ys[3:] == [ys[3]] * 3, ys)
             expect(f"{tag}: the course description is behind a closed '{T['about']}' and after the button", p.locator("details.fy9-about > summary").inner_text().strip() == T["about"]
                    and not p.evaluate("document.querySelector('.fy9-about').open") and not p.locator(".local-desc").is_visible()
                    and p.evaluate("document.getElementById('fy9-main').compareDocumentPosition(document.querySelector('.fy9-about')) & Node.DOCUMENT_POSITION_FOLLOWING") > 0)
             expect(f"{tag}: the line under the button is hidden on a first visit and nothing failed", not p.locator("#fy9-coach-row").is_visible() and not errs, errs)
             expect(f"{tag}: no horizontal overflow, buttons at least 44 px", p.evaluate("document.scrollingElement.scrollWidth - innerWidth") <= 1
-                   and all(x["height"] >= 44 for x in [e.bounding_box() for e in [main] + routes.all()]))
+                   and all(x["height"] >= 44 for x in [e.bounding_box() for e in [main] + routes.all() + links.all()]))
             p.locator("details.fy9-about > summary").click()
             expect(f"{tag}: the box opens and shows the description", p.locator(".local-desc").is_visible())
             if w == 1280:   # keyboard

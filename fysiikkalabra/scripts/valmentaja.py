@@ -269,16 +269,39 @@ def mistakes_script(lang, index):
     return ('<script type="application/json" id="fy9-mistakes">' + json.dumps(mistakes_data(lang, index), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>")
 
 
+BTN_ICONS = {   # the start block's 20 px icons (68.1, mockup C9): decorative, drawn on a 24 grid with the text colour
+    "start": '<circle cx="12" cy="12" r="9"/><path d="m8 12.5 3 3 5-6"/>',
+    "topic": '<path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5v13"/>',
+    "yo": '<path d="m4 20 1-4L16 5l3 3L8 19zM14 7l3 3"/>',
+    "mini": '<rect x="4" y="4" width="16" height="12" rx="1.5"/><path d="M12 16v4M8 20h8M8 9h8M8 12h5"/>',
+    "takomo": '<path d="M4 7h4c4 0 5 10 9 10h3M4 17h4c1.5 0 2.5-2 3.5-4M13 8c1-1 2-1 4-1h3M17 4l3 3-3 3M17 14l3 3-3 3"/>',
+    "mixer": '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="m8 9 1.5 1.5L12 8M8 15l1.5 1.5L12 14M14 9.5h3M14 15.5h3"/>',
+    "coach": '<path d="M4 4v16h16M8 15l3-4 3 2 5-6"/>',
+    "plan": '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/>',
+}
+
+
+def btn_icon(name):
+    return f'<svg class="fy9-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{BTN_ICONS[name]}</svg>'
+
+
 def row_html(T, index):
-    """The start block under the course page's heading (33.1): the main button (the diagnostic until this browser holds evidence, then the
-    coach's next task or an exam in progress; the script fills the line under it), and the three other ways to practise."""
+    """The start block under the course page's heading (33.1; 68.1, mockup C9): the main button (the diagnostic until this browser holds evidence, then the
+    coach's next task or an exam in progress; the script fills the line under it) and the five other ways to practise as one group of
+    six buttons (3 + 3 on a wide screen), then the links to the coach and the study plan on a row of their own (the word Valmentaja once)."""
+    import concept_cards
     return (f'<section class="fy9-start" id="fy9-start">'
-            f'<a class="fy9-main" id="fy9-main" href="fy9-koe.html#testi-ohje">{T("coach.start")}</a>'
-            f'<p class="fy9-next" id="fy9-coach-row" data-href="{PAGE}" data-t="{ui_json(T)}" hidden></p>'
+            f'<div class="fy9-buttons">'
+            f'<a class="fy9-main" id="fy9-main" href="fy9-koe.html#testi-ohje">{btn_icon("start")}{T("coach.start")}</a>'
             f'<nav class="fy9-routes" aria-label="{T("coach.title")}">'
-            f'<a href="#chapters">{T("coach.route_topic")}</a>'
-            f'<a href="yo-sekoitin.html">{T("coach.route_yo")}</a>'
-            f'<a href="{PAGE}#coach-mini">{T("coach.route_mini")}</a></nav></section>'
+            f'<a href="#chapters">{btn_icon("topic")}{T("coach.route_topic")}</a>'
+            f'<a href="yo-sekoitin.html">{btn_icon("yo")}{T("coach.route_yo")}</a>'
+            f'<a href="{PAGE}#coach-mini">{btn_icon("mini")}{T("coach.route_mini")}</a>'
+            f'<a href="{concept_cards.APP}">{btn_icon("takomo")}{T("cards.app_title")}</a>'
+            f'<a href="yo-sekoitin.html" class="fy9-mixer">{btn_icon("mixer")}{T("mixer.title")}</a></nav></div>'
+            f'<p class="fy9-next" id="fy9-coach-row" data-href="{PAGE}" data-t="{ui_json(T)}" hidden></p>'
+            f'<p class="fy9-links"><a href="{PAGE}">{btn_icon("coach")}{T("coach.title")}</a>'
+            f'<a href="{PAGE}#coach-path">{btn_icon("plan")}{T("coach.plan")}</a></p></section>'
             + index_script(index) + '<script src="valmentaja.js"></script>')
 
 
