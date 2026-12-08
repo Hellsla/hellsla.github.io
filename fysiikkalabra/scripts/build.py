@@ -1608,17 +1608,12 @@ def build_language(lang):
                        else home_tile(f"{code}.html", code, local_courses.label(code), c["title"], c.get("front_line") or c["subtitle"], uch))
         kr = kilparobo.load(lang) if code == kilparobo.CODE else None   # Kilparobotiikka's team pages (teacher 2026-11-09, scripts/kilparobo.py)
         lt = lumatutor.load(lang) if code == lumatutor.CODE else None   # LUMA-tutor's pages (teacher 2026-11-09, scripts/lumatutor.py)
-        ju = None if kr or lt else jaksot.course_unit(code)             # any other unit of jaksot/ that is this course's pages (71.1 PR 2.2, TSC)
-        jd = jaksot.load(ju, lang) if ju else None
-        if jd: jd["_course_title"] = c["title"]
         if lt:
             lt["_course_title"] = c["title"]; lt_ws = lumatutor.workshops(lang)
             body = lumatutor.hub_body(lt, local_courses.head(code, c, T), lt_ws)
         elif kr:
             kr["_course_title"] = c["title"]
             body = kilparobo.hub_body(kr, local_courses.head(code, c, T), local_courses.photos_html(c, T, heading=False), local_courses.quotes_html(c, T, heading=False))
-        elif jd:
-            body = jaksot.page_body(ju, jd, f"{code}.html", lang, {"head": local_courses.head(code, c, T)})
         else:
             body = local_courses.page_body(code, c, T, chapters, {f"{i}.html" for i in built_ids}, [(i, d) for i, d in inv_built.items() if code in d["courses"]],
                                            guides.course_section(T, published, lang) if code == "FY10" else "", cu, coach_parts(code, c, lang, unit_pub, T))
@@ -1629,7 +1624,7 @@ def build_language(lang):
             (SITE / ph["src"]).parent.mkdir(parents=True, exist_ok=True); shutil.copy(ROOT / "assets" / ph["src"], SITE / ph["src"]); assets.append(ph["src"])
         name = f"{local_courses.label(code)} {c['title']}".strip()
         html = page(name, body + '<script src="invfilter.js"></script>', f'<a href="index.html">{T("site.name")}</a> › {local_courses.label(code) or esc(c["title"])}',
-                    f"{code}.html", c["description"], main_class="reading module-page local-course" + (" kr-theme" if c.get("theme") == "kiviruukki" else "") + (" kr-team" if kr or lt or jd else "") + (" lt-course" if lt else ""))
+                    f"{code}.html", c["description"], main_class="reading module-page local-course" + (" kr-theme" if c.get("theme") == "kiviruukki" else "") + (" kr-team" if kr or lt else "") + (" lt-course" if lt else ""))
         (out / f"{code}.html").write_text(ahjo.kiviruukki_mark(html) if c.get("theme") == "kiviruukki" else html)
         if kr:                                           # its four other pages, under the course page in the breadcrumb
             ref = lambda rid: (chapters[rid][1], f"{rid}.html") if rid in chapters and rid in built_ids else None
@@ -1641,13 +1636,6 @@ def build_language(lang):
                 (out / name).write_text(ahjo.kiviruukki_mark(page(title, sub + '<script src="ahjo.js"></script>', crumb + esc(title), name, lead,
                                                                   main_class="reading module-page local-course kr-theme kr-team")))
                 kr_built.append(name)
-        if jd:                                           # the unit's other pages, under the course page in the breadcrumb
-            crumb = f'<a href="index.html">{T("site.name")}</a> › <a href="{code}.html">{esc(c["title"])}</a> › '
-            mark = ahjo.kiviruukki_mark if jd["jakso"]["theme"] == "kiviruukki" else (lambda h: h)
-            for p in jd["pages"][1:]:
-                (out / p["file"]).write_text(mark(page(p["title"], jaksot.page_body(ju, jd, p["file"], lang), crumb + esc(p["title"]), p["file"], p["lead"],
-                                                       main_class="reading module-page local-course kr-theme kr-team")))
-                kr_built.append(p["file"])
         if lt:                                           # its parts, toolkit and workshop cards, under the course page in the breadcrumb
             ref = lambda rid: (chapters[rid][1], f"{rid}.html") if rid in chapters and rid in built_ids else None
             crumb = f'<a href="index.html">{T("site.name")}</a> › <a href="{code}.html">{esc(c["title"])}</a> › '

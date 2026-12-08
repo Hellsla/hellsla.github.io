@@ -119,11 +119,4 @@ finally:
     jaksot.DIR = real; shutil.rmtree(T, ignore_errors=True)
 expect("the fixture is not a unit of the site", "koejakso" not in jaksot.ids())
 
-# 71.1 PR 2.2: a unit whose header names a course (not Kilparobotiikka's) is that course's pages; TSC is English-only
-expect("Transatlantic Space Camp: the unit is the pages of course TSC (Mission Control, Flight Plan) and course_unit finds it",
-       jaksot.course_unit("TSC") == "transatlantic" and jaksot.course_unit("NONE") is None
-       and [p["file"] for p in jaksot.load("transatlantic")["pages"]] == ["TSC.html", "transatlantic-flight-plan.html"]
-       and jaksot.front_row("transatlantic") is None)
-
 print("\nall jaksot tests passed" if not fails else f"\n{fails} FAILED"); sys.exit(1 if fails else 0)
-

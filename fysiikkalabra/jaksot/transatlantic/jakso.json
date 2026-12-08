@@ -1,9 +1,14 @@
 {
   "jakso": {
     "id": "transatlantic",
-    "status": "live",
+    "status": "planned",
     "theme": "kiviruukki",
     "course": "TSC"
+  },
+  "front": {
+    "icon": "TSC",
+    "title": "Transatlantic Space Camp",
+    "text": "Space science, experiments and prototypes with students from the United States."
   },
   "ui": {
     "nav_label": "Transatlantic Space Camp pages",
