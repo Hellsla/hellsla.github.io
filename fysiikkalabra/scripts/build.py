@@ -65,6 +65,8 @@ if (ROOT / "assets/shared/prosessi").is_dir():                # the process page
     shutil.copytree(ROOT / "assets/shared/prosessi", SITE / "prosessi", dirs_exist_ok=True)
 if (ROOT / "assets/shared/esitykset").is_dir():               # the presentations, ruukkilab.fi/esitykset (teacher 2026-11-27, work queue 31); standalone like prosessi, no link from other pages
     shutil.copytree(ROOT / "assets/shared/esitykset", SITE / "esitykset", dirs_exist_ok=True)
+if (ROOT / "assets/shared/theme-icons").is_dir():             # the chapter icons over the self-assessment map's columns (templates/omaarvio.js)
+    shutil.copytree(ROOT / "assets/shared/theme-icons", SITE / "theme-icons", dirs_exist_ok=True)
 if (ROOT / "assets/shared/brand").is_dir():                   # the Ruukkilabra logos and favicon (scripts/brand_logos.py); test copies may leave them out
     shutil.copytree(ROOT / "assets/shared/brand", SITE / "brand", dirs_exist_ok=True)
 if (ROOT / "assets/units").is_dir():                          # the local courses' unit components (scripts/units.py)
@@ -230,12 +232,15 @@ def kaikki_block():
             '<script src="padstore.js"></script><script src="kaikki.js"></script>')
 
 
+FY9_THEME_ICONS = ("koe", "energia-lampo", "liike", "aallot", "sahko-magnetismi", "moderni", "harjoituskoe")   # the course's seven chapters in order (assets/shared/theme-icons/)
+
+
 def local_progress(code, c, lang):
     """Näytä edistyminen on a local course's page (FY9, teacher 2026-11-07): its units' review tasks (sovella/tasks.json)
     and statements, the course's chapters as the themes. No work file: FY9 keeps its chapter files (palautus.js)."""
     if not c.get("chapters") or code != "FY9": return ""
     chs, themes, n = [], [], 0
-    for ch in c["chapters"]:
+    for ci, ch in enumerate(c["chapters"]):
         for k, u in enumerate(ch.get("units", [])):
             n += 1
             f = next((courses.ROOT / "content" / l / "units" / u["id"] / "sovella" / "tasks.json" for l in dict.fromkeys([lang, "fi"])
@@ -243,7 +248,7 @@ def local_progress(code, c, lang):
             tasks = [t["id"] for t in json.loads(f.read_text()).get("tasks", [])] if f else []
             goals = inquiry.self_statements(u["id"], lang)
             if not tasks and not goals: continue
-            if k == 0 or not themes or themes[-1]["t"] != ch["title"]: themes.append({"t": ch["title"], "first": u["id"]})
+            if k == 0 or not themes or themes[-1]["t"] != ch["title"]: themes.append({"t": ch["title"], "first": u["id"], **({"icon": ("" if lang == i18n.SOURCE else "../") + f"theme-icons/{FY9_THEME_ICONS[ci]}.svg"} if ci < len(FY9_THEME_ICONS) else {})})
             chs.append({"id": u["id"], "n": n, "tasks": tasks, **({"goals": [inquiry.plain(x) for x in goals]} if goals else {})})
     if not chs: return ""
     block = '<script id="fl-course" type="application/json">' + json.dumps({"course": code, "chapters": chs, "assigned": [], "goal": GOAL_PER_OP * c.get("op", 2)}, separators=(",", ":")) + "</script>"
@@ -1905,7 +1910,6 @@ for _page in SITE.rglob("*.html"):
     if _page.parent == SITE and (SITE / "audio" / "fi" / f"{_page.stem}.json").is_file():   # recorded read-aloud (readaloud.js "audio"): only a page that has recordings asks for them
         _new = _new.replace('<script id="fl-strings" type="application/json">{"js"', f'<script id="fl-strings" type="application/json">{{"audio": "{_page.stem}", "js"', 1)
     if "<table" in _new: _new = tablefit.fit(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # no table scrolls sideways (2026-11-08)
-    if 'data-fig="hero"' in _new and 'class="ch-img"' in _new: _new = cardgrid.externalize(_new, SITE, _page.parent)   # a card's opening illustration as a file (work queue 66.2)
     if 'class="ch-box"' in _new: _new = tablefit.cards(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # a card's very long word breaks at a syllable (2026-11-11)
     if 'class="kc-item"' in _new: _new = tablefit.kc_items(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # the card list without scripts (work queue 8d)
     if 'practice-task' in _new: _new = tablefit.practice_titles(_new, re.search(r'<html[^>]*\blang="fi\b', _new[:400]) is not None)   # a Sovella task title's very long word breaks at a syllable (work queue 44.7)

@@ -10,7 +10,7 @@ site.css styles them all alike:
   <ol class="lessons ch-cards"><li class="live ch-card"><h3 class="ch-theme">Section</h3><div class="ch-box">…</div></li>
     <li class="soon ch-card"><div class="ch-box">…</div></li></ol>
 """
-import hashlib, os, re
+import re
 
 HERO = re.compile(r'<svg\b[^>]*data-fig="hero".*?</svg>', re.S)
 
@@ -66,33 +66,3 @@ def card(num, title, href=None, why="", svg="", tags="", cls="", attrs="", lab="
 def grid(items, attrs=""):
     """The cards in one continuous grid: a section's label sits above its first card, so a short section leaves no hole."""
     return f'<ol class="lessons ch-cards"{attrs}>{items}</ol>' if items else ""
-
-
-HERO_CARD = re.compile(r'<div class="ch-img">(<svg aria-hidden="true"[^>]*\bdata-fig="hero".*?</svg>)</div>', re.S)
-HERO_DIR = "pics/hero"
-
-
-def externalize(html, root, page_dir):
-    """The opening illustration of a chapter as a file of its own (work queue 66.2, B 287 decision 15): a card's inline
-    <svg data-fig="hero"> becomes <img src="pics/hero/<hash>.svg" alt="">, the file written once under `root` (the site) and
-    shared by every language and page that shows the same picture. The lesson page keeps its own inline figure (K7).
-    A picture that needs the page's CSS or fonts (foreignObject, <style>, var()) stays inline. The browser's resource list
-    gives the offline cache every file a page loaded, so the cards need no list of their own."""
-    up = os.path.relpath(root, page_dir).replace(os.sep, "/")
-    up = "" if up == "." else up + "/"
-
-    def one(m):
-        svg = m.group(1)
-        pic = re.fullmatch(r'<svg\b[^>]*>\s*<image href="([^"]+)"[^>]*/>\s*</svg>', svg, re.S)
-        if pic:                                # a photograph in a frame: the picture itself (an SVG shown as an image cannot load it)
-            h = pic.group(1)
-            return f'<div class="ch-img"><img src="{h if h.startswith(("../", "/")) else up + h}" alt="" width="1200" height="600"></div>'
-        if re.search(r"foreignObject|<style|var\(|<image|<script", svg): return m.group(0)
-        if "xmlns=" not in svg.split(">", 1)[0]: svg = svg.replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg"', 1)
-        svg = svg.replace(' aria-hidden="true" focusable="false"', "", 1)
-        name = hashlib.sha256(svg.encode()).hexdigest()[:12] + ".svg"
-        f = root / HERO_DIR / name
-        if not f.is_file():
-            f.parent.mkdir(parents=True, exist_ok=True); f.write_text(svg)
-        return f'<div class="ch-img"><img src="{up}{HERO_DIR}/{name}" alt="" width="600" height="300"></div>'
-    return HERO_CARD.sub(one, html)

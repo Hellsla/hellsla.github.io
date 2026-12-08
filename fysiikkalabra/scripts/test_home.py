@@ -108,7 +108,7 @@ for lang in i18n.languages():
                len([h for h in hrefs if not h.endswith(("-sovella.html", "-koe.html"))]) == done and all((out / h).is_file() for h in hrefs), hrefs)
         cards = re.findall(r'<li class="live ch-card">(.*?)</li>', mod, re.S)   # chapter cards (teacher 2026-11-03, "Ruukkikortit")
         expect(f"{lang} {code}: every published chapter is a card with one link, its opening illustration and its Miksi question",
-               len(cards) == done and all(len(re.findall(r"<a ", c)) == 1 and re.search(r'class="ch-img"><(?:svg aria-hidden="true"|img src="[^"]+" alt="")', c) and 'class="ch-why"' in c for c in cards),
+               len(cards) == done and all(len(re.findall(r"<a ", c)) == 1 and 'class="ch-img"><svg aria-hidden="true"' in c and 'class="ch-why"' in c for c in cards),
                [re.findall(r'href="([^"]+)"', c)[:1] for c in cards if 'class="ch-why"' not in c or "ch-img" not in c][:3])
         themes = [t["first"] for t in curriculum[code].get("themes", [])]
         expect(f"{lang} {code}: the chapters are under the module's {len(themes)} themes", mod.count('class="ch-theme"') == len(themes))
@@ -226,7 +226,7 @@ for lang in i18n.languages():
                        bool(trows) and all(int(n) == len(re.findall(r'data-topic="' + t + '"', body)) > 0 and len(re.findall(r'class="live ch-card bank-item"', body)) == int(n) for t, n, body in trows)
                        and sum(int(n) for _, n, _ in trows) == len(ihrefs), [(t, n) for t, n, _ in trows])
                 expect(f"{lang} {code}: every investigation is a card with its opening illustration and its question (teacher 2026-11-04)",
-                       len(cards) == len(ihrefs) and all(re.search(r'class="ch-img"><(?:svg aria-hidden="true"|img src="[^"]+" alt="")', c) and 'class="ch-why"' in c for c in cards))
+                       len(cards) == len(ihrefs) and all('class="ch-img"><svg aria-hidden="true"' in c and 'class="ch-why"' in c for c in cards))
             if local[code].get("chapters"):  # units as cards under the course's chapters (teacher 2026-11-04, scripts/cardgrid.py)
                 uc = re.search(r'<ol class="lessons ch-cards" id="unit-cards">(.*?)</ol>', pg, re.S)
                 live = re.findall(r'<li class="live ch-card">(.*?)</li>', uc.group(1), re.S) if uc else []
@@ -237,7 +237,7 @@ for lang in i18n.languages():
                        and [int(n) for _, n, _ in crows] == [len(ch["units"]) for ch in local[code]["chapters"]]
                        and all(len(re.findall(r'<li class="(?:live|soon) ch-card">', body)) == int(n) for _, n, body in crows), [(k, n) for k, n, _ in crows])
                 expect(f"{lang} {code}: every published unit is a card with one link, its opening illustration and its question ({len(live)})",
-                       all(len(re.findall(r"<a ", c)) == 1 and re.search(r'class="ch-img"><(?:svg aria-hidden="true"|img src="[^"]+" alt="")', c) and 'class="ch-why"' in c for c in live)
+                       all(len(re.findall(r"<a ", c)) == 1 and 'class="ch-img"><svg aria-hidden="true"' in c and 'class="ch-why"' in c for c in live)
                        and all((out / h).resolve().is_file() for c in live for h in link_hrefs(c)))
             ghrefs = re.findall(r'href="(tvt-[\w-]+\.html)"', pg)
             expect(f"{lang} {code}: listed TVT-ohjeet are published pages ({len(ghrefs)})", all((out / h).is_file() for h in ghrefs), ghrefs)
