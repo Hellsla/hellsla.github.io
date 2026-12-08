@@ -2031,6 +2031,30 @@ main.kr-team{max-width:68rem}
 .kr-principle{margin:1.5rem 0 2rem}
 .kr-principle blockquote{margin:0;padding:1rem 1.25rem;border-left:5px solid var(--kr-pink);border-radius:0 14px 14px 0;background:var(--kr-pink-soft);font:900 clamp(1.125rem,1rem + .5vw,1.375rem)/1.4 var(--ahjo-head);color:var(--kr-navy)}
 .kr-principle blockquote p{margin:0}
+/* 71.1 PR 2.4a: the figure, table and comparison blocks of jaksot.py */
+.kr-fig{margin:1.25rem 0;max-width:46rem}
+.kr-fig-pic svg{display:block;width:100%;height:auto}
+.kr-fig-pic img{display:block;width:100%;height:auto;border-radius:6px}
+.kr-fig-wide{max-width:none}
+.kr-fig .kr-credit{margin:.2rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
+.kr-fig figcaption{margin-top:.5rem;font:var(--fs-small) var(--sans);color:var(--ink-2)}
+.kr-cmp td,.kr-cmp th{vertical-align:top}
+.kr-cmp-bar{display:block;height:.5rem;margin-top:.35rem;border-radius:3px;background:var(--accent,currentColor);width:calc(var(--rel)*100%);min-width:2px}
+.kr-cmp-btns{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .5rem}
+.kr-cmp-btn{min-height:2.5rem;padding:.35rem .9rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:inherit;font:600 var(--fs-ui) var(--sans);cursor:pointer}
+.kr-cmp-btn[aria-pressed="true"]{background:var(--accent-soft,var(--bg-tint));border-color:currentColor}
+.kr-cmp-btn[aria-pressed="false"]{background:transparent;border-style:dashed;color:var(--ink-2)}
+.kr-table [hidden]{display:none!important}
+@media (max-width:40rem){   /* a phone: every row a block, each cell with its column's name before it; no sideways scrolling */
+  .kr-table{display:block;width:100%;border:0;background:none}
+  .kr-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .kr-table tbody,.kr-table tr{display:block}
+  .kr-table tr{padding:.5rem 0;border-bottom:1px solid var(--line)}
+  .kr-table tbody th{display:block;border:0;padding:.2rem .5rem;background:none;font:700 var(--fs-body) var(--sans);color:inherit}
+  .kr-table td{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:.7rem;border:0;padding:.2rem .5rem}
+  .kr-table td::before{content:attr(data-label);font:600 var(--fs-small) var(--sans);color:var(--ink-2)}
+  .kr-cmp-bar{grid-column:2}
+}
 .kr-two{display:grid;grid-template-columns:1fr;gap:0 1.5rem}
 @media (min-width:52rem){.kr-two{grid-template-columns:1fr 1fr}}
 .kr-two .ahjo-sec{margin-bottom:1.75rem}
