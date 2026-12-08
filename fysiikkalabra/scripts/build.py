@@ -1113,8 +1113,7 @@ def coach_parts(code, c, lang, unit_pub, T):
     if not c.get("coach"): return "", ""
     index = valmentaja.build(lang, unit_pub)
     if not index["units"]: return "", ""
-    tile = cardgrid.grid(cardgrid.card(code, esc(T("coach.title")), valmentaja.PAGE, svg=end_img("coach"), cls=" me-tile"), ' id="valmentaja-laatta"')
-    plan = f'<p class="fy9-plan"><a href="{valmentaja.PAGE}#coach-path">{esc(T("coach.plan"))}</a></p>'   # 44.4 (B 184): one row under the coach tile, no new card
+    tile = plan = ""   # 68.1 (mockup C9): the coach and the plan are links in the start block, no tile
     return valmentaja.row_html(T, index), tile + plan
 
 
@@ -1619,7 +1618,8 @@ def build_language(lang):
             body = local_courses.page_body(code, c, T, chapters, {f"{i}.html" for i in built_ids}, [(i, d) for i, d in inv_built.items() if code in d["courses"]],
                                            guides.course_section(T, published, lang) if code == "FY10" else "", cu, coach_parts(code, c, lang, unit_pub, T))
         prog = local_progress(code, c, lang)                 # Näytä edistyminen before the course's first section (FY9)
-        if prog and "<h2" in body: body = body.replace("<h2", prog + "<h2", 1)
+        if "<!--fy9-progress-->" in body: body = body.replace("<!--fy9-progress-->", prog)   # FY9 (68.1): after the topics
+        elif prog and "<h2" in body: body = body.replace("<h2", prog + "<h2", 1)
         for ph in c.get("photos", []):                  # the course's photos (local_courses.py), shared by every language like a lesson's
             (SITE / ph["src"]).parent.mkdir(parents=True, exist_ok=True); shutil.copy(ROOT / "assets" / ph["src"], SITE / ph["src"]); assets.append(ph["src"])
         name = f"{local_courses.label(code)} {c['title']}".strip()
