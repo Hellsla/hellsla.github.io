@@ -137,3 +137,25 @@ hero ja pikavalinnat isoilla kuvakkeilla). Sivu **1280: 2 818 px · 360: 3 834 p
 `mockup-c4-1280-ensimmainen-ruutu.png`, `mockup-c4-360-ensimmainen-ruutu.png`.
 - + Neljä aihetta saa saman kuvakkeen kuin etusivun kurssilaatta, joten kuvat ovat tuttuja ja uusia piirroksia on vain kolme.
 - − Aihe 3 (*Liike ja vuorovaikutus*) sisältää myös ympyräliikkeen (FY5), mutta saa FY4:n kuvakkeen; aihe 5 ei saa kurssikuvaketta.
+
+## C5: tiiviimpi C4 (opettajan palaute: painikkeet yhdelle riville, "Valmentaja" kerran, kuvakkeet pienemmiksi)
+Opettaja C4:stä: "laita useampi kuvake samalle riville, turhan monessa kohtaa lukee valmentaja. Laita s.e. ikonit ovat
+pienemmät, nyt ne vievät turhan paljon tilaa." Kuvakevalinnat ennallaan (kurssikuvakkeet FY3, FY4, FY5, FY8; uudet:
+koe, Sähkö ja magnetismi, harjoituskoe, katso C4).
+1. **Painikkeet yhdelle riville (1280 px):** *Tee lähtötasotesti* (täytetty, ensin) + *Kertaa aihetta* + *Valitse
+   yo-tyylinen tehtävä* + *Tee minikoe* + *Käsitetakomo* yhdellä rivillä; linkit *Valmentaja* ja *Oma lukusuunnitelma*
+   omalla rivillään saman laatikon sisällä. Puhelimella rivitys sallittu. Kuvakkeet 20–22 px, painikkeiden tekstit 16–17 px.
+2. **"Valmentaja" vain kerran:** poistettu yläotsikko "FY9 · Valmentaja"; jäljelle jää linkki *Valmentaja* linkkirivillä
+   (siitä pääsee Valmentaja-sivulle, `FY9-valmentaja.html`; mitään polkua ei poistu). Nykyisellä sivulla sanaa on
+   kolme kertaa (laatan otsikko, linkki ja pääpainikkeen vieressä oleva rivi), mockupissa yksi.
+3. **Aihekuvakkeet pieniksi:** 1280 px 36 px, 360 px 32 px (C4: 96 / 48 px); laatassa kuvake otsikon vieressä
+   (ei sen yläpuolella), oppituntilista 14 px.
+
+Sivu **1280: 2 356 px · 360: 3 664 px** (C4: 2 818 / 3 834). 1280 px:n ensimmäisellä ruudulla näkyy koko ensimmäinen
+laattarivi (4 aihetta ja niiden oppitunnit) ja toisen rivin otsikot (aiheet 5–7); toisen rivin oppituntilistat jäävät
+ruudun alareunan alle (tavoite "vähintään kaksi riviä" täyttyy otsikkotasolla, ei listoineen).
+[1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c5-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c5-360.png) ·
+`mockup-c5-1280-ensimmainen-ruutu.png`, `mockup-c5-360-ensimmainen-ruutu.png`.
+- + Sivu lyhin tähän asti ja kaikki painikkeet yhdellä silmäyksellä; kuvakkeet tukevat tekstiä eivätkä hallitse.
+- − 36 px:n kurssikuvakkeet ovat pieniä (hienot yksityiskohdat, kuten jousi ja käyrä FY5:ssä, eivät erotu); jos
+  opettaja haluaa suuremmat, 48 px on kompromissi (sivu noin 2 450 px).
