@@ -119,4 +119,9 @@ finally:
     jaksot.DIR = real; shutil.rmtree(T, ignore_errors=True)
 expect("the fixture is not a unit of the site", "koejakso" not in jaksot.ids())
 
+# 71.1 PR 2.2a: a unit whose header names a course (not Kilparobotiikka's own module) is found by course_unit
+expect("course_unit finds the unit whose header names the course, and none for a course without one",
+       jaksot.course_unit("KILPAROBO") == "kilparobo" and jaksot.course_unit("NONE") is None)
+
 print("\nall jaksot tests passed" if not fails else f"\n{fails} FAILED"); sys.exit(1 if fails else 0)
+
