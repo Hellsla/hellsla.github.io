@@ -1,9 +1,10 @@
 # ENA/FY Transatlantic Space Camp – From Space to Solutions: Course Blueprint (Stage 1)
 
 Work queue 71.0. Docs only; no page, simulation, lesson file or `local-courses.json` change is made. Source: the teacher's brief
-(`../2026-12-08-transatlantic-space-camp-toimeksianto.md`, quoted as "the brief", § numbers). The funding application is not in the
-repository: everything taken from it is marked **[A]** (assumption, to be confirmed against the application) and the missing
-facts are in Section 13. **[Q n]** points to a question in Section 14. The blueprint is written for the coordinator and the
+(`../2026-12-08-transatlantic-space-camp-toimeksianto.md`, quoted as "the brief", § numbers). The funding application (sent 18.11.2026) is not in the
+repository and must not be copied into it (it holds personal and financial data): Section 1 gives the teacher-supplied summary in the blueprint's own
+words, without quotations, names, contacts or sums. Where the brief and the application differ, the brief wins and the difference is a question
+(Section 14). Remaining gaps are in Section 13. **[Q n]** points to a question in Section 14. The blueprint is written for the coordinator and the
 teacher; the course it describes is student-facing only (brief § 1): no teacher guide, dashboard or resources section.
 
 Status words used throughout: **stated** (in the brief), **potential** (named in the brief as a possibility, not arranged),
@@ -16,15 +17,23 @@ Status words used throughout: **stated** (in the brief), **potential** (named in
 | Programme | Part of the Transatlantic Classroom Program; partners Kiviruukki Upper Secondary School (Espoo) and Pluris Academy (Orlando) | stated (brief § 3) |
 | Timeline | Course runs Autumn 2027, Period 1; Orlando visit December 2027 (six students, two teachers) and a possible reciprocal visit spring 2028 are outside the 16 lessons | stated; the course is complete without the visit |
 | Mobility | Mobility selection is separate from course assessment; no lesson, page or assessment mentions selection | stated (§ 13) |
-| Objectives | The seven survey themes (STEM attitudes, further study and career interest, confidence in applying physics, problem solving, entrepreneurial skills, English communication, international collaboration) are used as the course's outcome areas (Section 2) | stated as survey themes; the application's own objective wording is **[A]** |
+| Application summary (own words) | A permanent, yearly-repeating study unit that supports the school's science, technology and entrepreneurship profile and its English-language line; Ahjo (experimental physics, building) paired with the partner's student-led "Garage" innovation approach; international student teams choose a problem and build a locally testable prototype or simulation; a shared English science and science-fiction magazine (own-measurement articles, critical evaluation of technology, stories set in 2040), published on the Transatlantic Voices blog and shared with both schools; future skills (STEM studies, careers, entrepreneurship in both countries) through remote meetings, expert input and a career-path presentation | application (sent 18.11.2026); Finnish expert input (satellite laboratory, VTT, Fotoni, Heureka, Marvin editors, Fulbright lecturers) and all visits remain potential |
+| Objectives | The seven survey themes (STEM attitudes, further study and career interest, confidence in applying physics, problem solving, entrepreneurial skills, English communication, international collaboration) are used as the course's outcome areas (Section 2) | stated as survey themes in the brief; the application's survey matches them in substance |
 | Assessment | Four dimensions: scientific reasoning, functionality, user benefit, communication | stated (§ 13) |
 | Mission themes | Missions A–D as the four project pathways | stated (§ 8) |
 | Student outputs | One mission project, one book, one shared magazine | stated (§ 6) |
 
-Assumptions to confirm: **[A1]** the application's objective list matches the seven themes above; **[A2]** the CanSat
-competition mentioned in the brief is a Finnish-team activity of the mobility period, not of the course; **[A3]** "Transatlantic Voices" is a
-publication channel owned or agreed by the schools **[Q5]**; **[A4]** the course is taught in Period 1 as two 75-minute lessons per week
-(not stated; only the sequence matters for the design).
+Resolved by the application: Transatlantic Voices is a blog; the course runs in Period 1 of 2027–28; six students are chosen for the Orlando visit on
+open criteria announced in advance, a process outside the course and this site; at least one Finnish team builds a CanSat and enters a competition during
+the project (the course can only start it, Mission B); a wider group of students from both schools takes part in the remote projects and the magazine.
+
+**Differences between the application and the brief (the brief wins; each is a question):**
+(a) the application places the pitch in Orlando, the brief a pitch in lesson 16 and a course complete without the trip: the course keeps the lesson-16 pitch and the Orlando pitch is a continuation;
+(b) the application describes one before-and-after survey for students of both schools, which needs shared data collection that the site must not do **[Q1]**;
+(c) the application mentions a career-path presentation, an open remote event, an alumni day and a teachers' material package: only the first can be student-facing, and the brief forbids teacher materials, so none of the others is built **[Q11]**;
+(d) the application describes the remote projects as open to a wider group than the course's students: the course does not depend on that.
+
+Assumption still open: **[A4]** two 75-minute lessons per week (only the order of the lessons matters for the design).
 
 ## 2. Course learning objectives
 
@@ -365,23 +374,24 @@ knowledge*, *model*, *technological possibility*, *speculation* or *fiction*; no
 
 ## 13. What is missing from the repository (to supply, not invented)
 
-The funding application; Pluris Academy's calendar, equipment and policies; what Transatlantic Voices is; confirmed equipment;
+Pluris Academy's calendar, equipment and policies; how the blog is moderated and who posts; confirmed equipment;
 the school's rules on student photographs and publication; the school's AI-use rule; the course code and official credit
 description (the brief's "HEL+PUH" is not interpreted); the editions of the three books; who the school's responsible safety staff are.
 
 ## 14. Questions for the teacher (recommendation first)
 
 1. **Student data.** Survey: school-run form linked from the site (B); Mission Log: stored in the browser with a download file (A); editorial work: the school's shared documents (B). Agree? (Alternative: everything A, with manual aggregation.)
-2. **Application and identity.** May the coordinator have the application's objective and project-activity sections (or a short summary)? Recommended: also confirm the course code (proposed `TSC`), the exact title line, theme `kiviruukki` and the credit hours the two credits imply.
+2. **Identity.** Recommended: confirm the course code (proposed `TSC`), the exact title line, theme `kiviruukki` and the credit hours the two credits imply.
 3. **Equipment.** Which of these will exist in Ahjo by August 2027: temperature sensors or loggers, Arduino/micro:bit/Raspberry Pi, 3D printers, robot kits? Recommended: design for micro:bit or Arduino plus ordinary thermometers, with no-hardware fallbacks as in Section 9.
 4. **Time windows.** Does a lesson slot overlap with Pluris's school day, and are live calls possible? Recommended: assume none and keep every step asynchronous with four optional live sessions (lessons 4, 8, 12, 16).
-5. **Transatlantic Voices and permissions.** What is it, who publishes, and what permission forms exist for minors? Recommended: the course produces a draft and a checklist, and publication follows the schools' arrangement.
+5. **Transatlantic Voices and permissions.** The application says it is a blog: who posts and moderates, and what permission forms exist for minors? Recommended: the course produces a draft and a checklist, and publication follows the schools' arrangement.
 6. **Books.** Free choice per student or assignment per group, and how will copies be provided (Classroom Edition of *The Martian*, Verne from a public-domain source)? Recommended: free choice within groups of up to five, borrowed copies, core reading sections only.
 7. **Scope cuts.** Approve 12 core Mission Projects (three per mission), no drone in Mission C, and the CanSat as a one-page continuation plan with the competition's rules read by the teacher? Recommended: yes.
 8. **Assessment.** Is the course graded or pass/fail, and who sets criteria weights? Recommended: criteria and self-assessment only, as in Section 11, until you decide.
 9. **AI use.** May students use an AI chatbot for the course? Recommended: only the school's approved tool, only as an object to evaluate (Mission D), no personal data, and a short responsible-use page.
 10. **Safety.** Who are the school's responsible staff, and may Lesson 2's warm-water insulation test use sensors and warm (not boiling) water before the Ahjo safety topics are approved? Recommended: yes under normal classroom rules, with Ahjo-specific topics left "in preparation".
-11. **Simulations and cuts.** Approve six core simulations instead of ten and one shared article plus one story per student? Recommended: yes (Section 10).
+11. **Application differences.** Approve (a)–(d) in Section 1: the lesson-16 pitch stays the course's pitch, the survey follows Question 1, nothing teacher-facing is built? Also the application's career-path presentation: recommended as a short optional magazine feature (student interview or one-page profile, not a lesson task), with no open event or alumni day. Recommended: yes to both.
+12. **Simulations and cuts.** Approve six core simulations instead of ten and one shared article plus one story per student? Recommended: yes (Section 10).
 
 ## 15. Implementation risks
 
