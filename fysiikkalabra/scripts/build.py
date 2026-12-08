@@ -1109,7 +1109,7 @@ def coach_parts(code, c, lang, unit_pub, T):
     index = valmentaja.build(lang, unit_pub)
     if not index["units"]: return "", ""
     tile = cardgrid.grid(cardgrid.card(code, esc(T("coach.title")), valmentaja.PAGE, svg=end_img("coach"), cls=" me-tile"), ' id="valmentaja-laatta"')
-    plan = f'<p class="fy9-plan"><a href="{valmentaja.PAGE}#coach-path">{esc(T("coach.plan"))}</a></p>'   # 44.4 (B 184): one row under the coach tile, no new card
+    plan = f'<p class="fy9-plan"><a href="{valmentaja.PAGE}#coach-path">{esc(T("coach.plan"))}</a><a href="{concept_cards.APP}">{esc(T("cards.home_link"))}</a></p>'   # 44.4 (B 184): one row under the coach tile, no new card
     return valmentaja.row_html(T, index), tile + plan
 
 

@@ -50,6 +50,9 @@ with sync_playwright() as pw:
             order = p.evaluate("""() => ['fy9-start', 'valmentaja-laatta', 'chapters', 'unit-cards', 'fy9-about'].map(id => { const e = document.getElementById(id); return e ? e.getBoundingClientRect().top + scrollY : -1; })""")
             expect(f"{tag}: order (work queue 68.1, K1 A): way in, coach, chapters, then the description box; the chapters start before 800 px at 1280",
                    all(x >= 0 for x in order) and order == sorted(order) and (w < 1000 or order[2] < 800), order)
+            kt = p.locator(".fy9-plan a[href='kasitteet.html']")
+            expect(f"{tag}: a link to Käsitetakomo beside the plan, 44 px high, no overflow", kt.count() == 1 and kt.bounding_box()["height"] >= 44 and p.evaluate("document.scrollingElement.scrollWidth - innerWidth") <= 1
+                   and (SITE / pre / "kasitteet.html").is_file(), kt.count())
             rt = [x.bounding_box() for x in routes.all()]
             expect(f"{tag}: the three routes take {'two rows' if w < 600 else 'one row'} (K3 A)", len({round(r['y']) for r in rt}) == (2 if w < 600 else 1), [r["y"] for r in rt])
             expect(f"{tag}: the chapter cards' pictures are files, not inline svg (66.2)", p.locator("#unit-cards .ch-img img[src*='pics/']").count() > 0 and p.locator("#unit-cards .ch-img svg").count() == 0
