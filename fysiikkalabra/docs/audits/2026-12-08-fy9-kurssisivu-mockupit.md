@@ -160,3 +160,42 @@ ruudun alareunan alle (tavoite "vähintään kaksi riviä" täyttyy otsikkotasol
 - + Sivu lyhin tähän asti ja kaikki painikkeet yhdellä silmäyksellä; kuvakkeet tukevat tekstiä eivätkä hallitse.
 - − 36 px:n kurssikuvakkeet ovat pieniä (hienot yksityiskohdat, kuten jousi ja käyrä FY5:ssä, eivät erotu); jos
   opettaja haluaa suuremmat, 48 px on kompromissi (sivu noin 2 450 px).
+
+## C6: erikokoiset laatat ja yo-kokeen aihejakauman donitsi (opettajan palaute C5:stä)
+Opettaja: "kortit voivat olla erikokoisia. etusivulla voisi näkyä se ympyrädiagrammi aiheiden jaosta yo-kokeessa. sellainen
+jonka silmäyksellä hahmottaa." ("etusivulla" = FY9:n kurssisivu.) Pohja C5; painikerivi, yksi *Valmentaja* ja pienet
+kuvakkeet (36 / 32 px; kuvakevalinnat C4:n) ennallaan.
+
+**Laatat (1280 px, 4 saraketta):** leveys oppituntien määrän mukaan, ei aukkoja rivien päissä: rivi 1 donitsi (2 saraketta) +
+aihe 1 + aihe 2; rivi 2 aihe 3 (4 oppituntia, 2 saraketta) + aihe 4 + aihe 5; rivi 3 aiheet 6 ja 7 (1 oppitunti, kumpikin
+2 saraketta, matala). Puhelimella (360 px): donitsi hero-laatikon alla, sitten kokoontaitetut aiherivit kuten C5:ssä.
+Sivu **1280: 2 425 px · 360: 4 024 px**.
+[1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c6-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c6-360.png) ·
+`mockup-c6-1280-ensimmainen-ruutu.png`, `mockup-c6-360-ensimmainen-ruutu.png`.
+
+**Donitsi (SVG):** kahdeksan kaarta FY1–FY8 myötäpäivään kello 12:sta, keskellä "160 tehtävää"; selite ruutuina
+(väri + moduulin tunnus + osuus), joten väri ei ole ainoa tieto. Värit sivuston kuvapaletista (`#7d9a86`, `#d9b26a`, `#b85f2a`,
+`#1a4b2e`, `#2f74b5`, `#a9d1f0`, `#a97a35`, `#dfe6d5`; ohuet ääriviivat vaaleille). `role="img"` ja `aria-label`.
+
+**Data (ei keksittyjä lukuja):** opettajan antama yo-kokeen jakauma, jonka
+`docs/audits/2026-12-02-yo-fysiikka-luokittelu-tarkistus.md` §6 kirjaa sarakkeeseen "Opettaja (160)": yo-fysiikan kokeiden
+K2019–S2026 yhteensä 160 tehtävää, **kukin tehtävä yhdelle päämoduulille** (luokittelu päämoduulin mukaan).
+
+| FY1 | FY2 | FY3 | FY4 | FY5 | FY6 | FY7 | FY8 | Yht. |
+|---|---|---|---|---|---|---|---|---|
+| 4 (2,5 %) | 9 (5,6 %) | 24 (15,0 %) | 25 (15,6 %) | 27 (16,9 %) | 22 (13,8 %) | 24 (15,0 %) | 25 (15,6 %) | 160 |
+
+Ei käytetty: sivuston omien tehtävien jakaumaa (`2026-12-06-yo-vastaavuus-suunnitelma.md` "Jakauma nyt": FY1 25 %, FY4 20 %
+jne.; se on eri asia, laskettu moduulimerkinnöistä ja jonka FY1-osuus on vääristynyt) eikä 52 tehtävän otosta. Yo-tehtäviä
+ei kopioitu eikä kirjattu: vain luvut. **Mitä puuttuu:** repossa on vain jakauma (kuten §6:n rajaus sanoo: tehtäväkohtaista
+luokittelua ei ole), joten (a) lähteen tarkkaa mittausajankohtaa ja sitä, onko jakauma päämoduulin vai kaikkien
+moduulien mukaan, ei voi tarkistaa muualta kuin §6:sta ("yhdestä pääkurssista per tehtävä", suunnitelman kohta 1.3), ja
+(b) opettajan vahvistus, että donitsi saa kertoa 160 tehtävästä ja kokeista K2019–S2026 julkisella sivulla.
+
+**Uudet tekstit (vain mockupissa, merkitty "UUSI TEKSTI", vaativat opettajan luvan):** otsikko "Yo-kokeen tehtävät aiheittain",
+keskitekstit "160 / tehtävää", lähderivi ("Lähde: yo-fysiikan kokeet K2019–S2026 …"), `aria-label`. Toteutuksessa lähderivin voi
+jättää pois tai lyhentää; taulukon tiedot ovat staattisia, ei laskentaa eikä pyyntöjä.
+- + Aiheiden painotus ja oppituntien määrä näkyvät yhdellä silmäyksellä; laatat eivät jätä tyhjiä paikkoja.
+- − Donitsi on kurssisivun ainoa lukuihin perustuva kuva ja se vaatii oman uuden komponentin (jaettu: `build.py`, `site.css`,
+  testi) sekä lähdetekstin päätöksen; FY1 ja FY2 jäävät pieniksi kaariksi (2,5 % ja 5,6 %), joten niiden värit
+  erottuvat vain selitteestä.
