@@ -2040,6 +2040,7 @@ main.kr-team{max-width:68rem}
 .kr-cmp-btns{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .5rem}
 .kr-cmp-btn{min-height:2.5rem;padding:.35rem .9rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:inherit;font:600 var(--fs-ui) var(--sans);cursor:pointer}
 .kr-cmp-btn[aria-pressed="true"]{background:var(--accent-soft,var(--bg-tint));border-color:currentColor}
+.kr-cmp-btn[aria-pressed="false"]{background:transparent;border-style:dashed;color:var(--ink-2)}
 .kr-table [hidden]{display:none!important}
 @media (max-width:40rem){   /* a phone: every row a block, each cell with its column's name before it; no sideways scrolling */
   .kr-table{display:block;width:100%;border:0;background:none}
