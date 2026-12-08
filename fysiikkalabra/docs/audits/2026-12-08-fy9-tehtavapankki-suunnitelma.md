@@ -11,7 +11,7 @@ Luettu: juuren ja `fysiikkalabra/CLAUDE.md`, `docs/FY9_ADAPTIVE_PLAN.md`, `scrip
 3. **"1 000" kannattaa laskea tehtäviksi, joita katselmointiportti on päästänyt läpi: käsin kirjoitetut tehtävät ja rutiinipohjien *variantit*, ei ilmentymiä.** Suositus: 449 nykyistä + noin 390 uutta käsin kirjoitettua (kaikki tasoja 1–2) + noin 60 pohjaa (noin 180 varianttia, yli 50 000 ilmentymää) ≈ 1 020. Token-arvio on OLETUS, ja se tarkentuu kohdan 46 pilotissa (osa c).
 4. **Järjestys:** kohdan 46 jaetut PR 1–3 ja FY1-pilotti ensin; sitten yksi jaettu PR kerrallaan (tietomalli, lämpökartta, portaat ja yksi kerrallaan, kirjasto); FY9:n sisältöerät yksikkö kerrallaan vasta niiden jälkeen (osa d).
 5. **Yksityisyys ei muutu:** kaikki tila vain tässä selaimessa, ei pyyntöjä, ei seurantaa; uusia avaimia ei tarvita lämpökartalle ja portaille (osa e).
-6. **Kahdeksan kysymystä opettajalle**, suositus ensin (osa f). Mockupit: `docs/audits/2026-12-08-fy9-tehtavapankki-mockupit/` (osa g). Uusi teksti on mockupeissa merkitty "UUSI TEKSTI".
+6. **Yhdeksän kysymystä opettajalle**, suositus ensin (osa f ja h). Mockupit: `docs/audits/2026-12-08-fy9-tehtavapankki-mockupit/` (osa g). Uusi teksti on mockupeissa merkitty "UUSI TEKSTI".
 
 ## (a) Lähtötilanne mitattuna
 
@@ -143,7 +143,7 @@ Yhdistämisjärjestys: 46.1–46.3 → 69.1 → 69.2 → 69.3 → 69.4, jokainen
 
 ## (f) Kysymykset opettajalle (suositus ensin)
 
-1. **Mitä "1 000" laskee?** A (suositus): katselmoidut käsin kirjoitetut tehtävät ja rutiinipohjien variantit (≈ 1 020, noin 6 M tokenia OLETUS). B: vain käsin kirjoitetut (551 uutta, noin 3,3 M, hitaampi, ei tuo rutiinikoneita). C: ilmentymät (yli 50 000, ei suositella).
+1. **Mitä "1 000" laskee?** A (suositus): katselmoidut käsin kirjoitetut tehtävät ja rutiinipohjien variantit (≈ 1 020, noin 6,6 M tokenia OLETUS kuvavaatimus mukaan lukien, ks. osa h). B: vain käsin kirjoitetut (551 uutta, noin 3,3 M, hitaampi, ei tuo rutiinikoneita). C: ilmentymät (yli 50 000, ei suositella).
 2. **Mitä "helpompi" tarkoittaa?** A (suositus): taso 1 = yksi kaava tai yksi tosiasia, arvot annettu, alle 2 min, sivu tarkistaa; B: lisäksi linkit FY1–FY8:n tason 1 harjoituksiin (1 020 kpl) FY9:n paketteihin (nopea, mutta ne ovat lukusivujen sisällä; oma jaettu PR); C: pelkät rutiinikoneet, ei käsin tehtyjä tason 1 tehtäviä.
 3. **Näytetäänkö vain oma tila?** A (suositus): vain oma tila tässä selaimessa; opettajalle ei luokkanäkymää. B: lisäksi tulostettava tai vietävä yhteenveto, jonka oppilas voi itse antaa opettajalle (uusi päätös, ei seurantaa).
 4. **Lasketaanko rutiinikoneen tulokset lämpökarttaan?** A (suositus): lasketaan tason 1 näytöksi, enintään tilaan Kehittyy (toisto ei anna Vahvaa). B: ei lasketa (kohdan 46 päätös 6 sellaisenaan). C: lasketaan täysin.
@@ -172,6 +172,24 @@ Kansio `docs/audits/2026-12-08-fy9-tehtavapankki-mockupit/`; sivuston oma tyyli 
 - **3. Yksi kerrallaan.** Yksi kortti kerrallaan (lukupalstan leveys 38 rem), edistymispalkki, arvioitu aika, syy yhdellä rivillä (nykyisestä syylistasta), Ohita ja Tarkista. Ei pisteitä eikä prosentteja.
 
 Mockupeissa ei ole oikeaa dataa eikä se kerro käyttäjän tilasta mitään; ne ovat vain suunnittelun apu eikä niitä ole linkitetty sivustoon.
+
+## (h) Kuvavaatimus: uusista tehtävistä vähintään 25 % kuvallisia
+
+Opettajan lisäys (koordinaattorin välittämänä 2026-12-08, sanatarkasti): "ja haluan että jos teet uusia tehtäviä niin 25 % kuva". Koskee vain uusia tehtäviä (käsin kirjoitetut ja rutiinipohjat), ei olemassa olevia. Kuva = kuva, kuvaaja, piirros tai kuviovalinta. Tämä lisäys on koordinaattorin viesti, ei vielä kirjattu hyväksyntä (sääntö 5); kirjataan `docs/hyvaksynnat.md`:ään koordinaattorin kautta.
+
+**Lähtötaso (mitattu, karkea).** 143 pitkästä tehtävästä 27:llä on `figure`-viite (19 %); lyhyissä tehtävissä (yksiköiden `inquiry.json`) `figure`-viitteitä on yhteensä 19 kappaletta noin 306 tehtävää kohti, eli alle 7 % (laskettu viitteiden merkkijonoista, ei tehtävä kerrallaan). Vaatimus on siis selvästi nykytasoa korkeampi erityisesti tasolla 1.
+
+**(a) Miten 25 % mitataan.** Per tehtävä: tehtävällä on joko `figure`-viite id:llä (`"figure": "<luku>/<kuva>"`, CLAUDE.md "Figures") tai kuvallinen vaihtoehtolayout (`layout: "figures"`). Mittari on deterministinen ja kuuluu 69.1:een: `valmentaja.py report` laajennetaan riveille *kuvallisia uusista / uusia* kolmella leikkauksella: (1) koko uusi joukko, (2) tasoittain (1–2), (3) yksikkö × osaaminen -soluittain. Portti: koko uusi joukko ≥ 25 % ja jokainen sisältöerä (69.5, 69.6) ≥ 25 % omasta uusien joukostaan; soluittainen ja tasoittainen luku raportoidaan mutta ei estä (kuvaton solu on sallittu, jos erä kokonaisuutena täyttää rajan; kokeellisuudessa ja kuvaajissa kuvan osuus on luonnostaan korkeampi, ja se tasapainottaa käsitteitä). `check` epäonnistuu, jos erän osuus on alle 25 %. Rutiinipohjalle kuvallisuus kirjataan pohjan JSON:iin (`kuva`-kenttä) ja lasketaan varianteittain.
+
+**(b) Kustannus ja hyväksyntä.** Olemassa olevan kuvan käyttö: `python scripts/figcat.py find …` ennen piirtämistä, viite id:llä, ei opettajan hyväksyntää (kuva on jo hyväksytty). Uusi kuva: piirretään `figures.py`:ssä, kuvan taso on piirroskatselmointi ja **opettajan hyväksyntä ennen yhdistämistä** (`teacher-figure`), kuvat ennen/jälkeen 1280 ja 360 px. Tämä on tahdistava kohta: eräkoko sovitetaan niin, että opettajalle tulee yksi kuvapaketti per erä (esim. 5–15 uutta kuvaa), ei yksittäisiä. Tavoite: vähintään puolet tarvittavista kuvista olemassa olevia (katalogista), jotta hyväksyntöjä tulee vähän; todellinen osuus mitataan ensimmäisessä erässä.
+
+**(c) Rutiinipohjat: parametrisoitu vai staattinen kuva.** Suositus: *staattinen kuva per variantti* ensin, parametrisoitu vain, kun kuva on lukuarvoista riippuva (kuvaajan suora, vektoreiden pituudet). Perustelu: kohdan 46 takuu on, että vastaus ja kaikki ilmentymät ovat Pythonissa ennalta tarkistettuja; parametrisoitu kuva tekisi kuvasta toisen laskennan, joka pitäisi tarkistaa jokaiselle ilmentymälle (merkitsevät numerot, mittakaava, selvästi eroavat virhearvot). Parametrisoitu kuva on mahdollinen, kun `figures.py` piirtää sen samoista ilmentymäarvoista generaattorin vaiheessa (kuva valmiina ilmentymätaulukossa; selain vain näyttää), mutta se kasvattaa taulukkoa ja katselmointia, ja siksi se vaatii oman päätöksen (kysymys 9). Kuviovalinta (monivalinta, jonka vaihtoehdot ovat kuvia, kohta 61) ja kuvaajanluku sopivat staattisiksi: ilmentymä vaihtaa lukuja tekstissä, kuva pysyy.
+
+**(d) Vaikutus kokonaiskustannukseen (kaikki OLETUS).** Käsin tehty tehtävä, jossa on olemassa oleva kuva: +0,5 k tokenia (haku ja viite). Uusi kuva: noin 8–12 k per kuva (piirto, pieni katselmointi, kuvat opettajalle; OLETUS, mittaamaton). Oletus: 25 % ~390 uudesta käsin tehdystä on noin 100 tehtävää; puolet olemassa olevalla kuvalla (+25 k), puolet uusilla, jolloin noin 30–50 uutta kuvaa (jos kuva voi palvella useaa tehtävää, vähemmän) ≈ +0,4 M tokenia. Pohjat: 25 % ~180 variantista on noin 45; oletetaan 10–15 uutta staattista kuvaa ≈ +0,15 M. **Yhteensä noin +0,6 M, eli kokonaisarvio ≈ 6,6 M tokenia (OLETUS).** Suurempi kuin tokenit on opettajan hyväksyntäaika: 40–65 uutta kuvaa hyväksyttävänä noin 7 erässä (69.5a–g).
+
+**Vaikutus PR-jakoon.** 69.1 saa kuvamittarin (`report`, `check`); jokainen 69.5- ja 69.6-erä sisältää omat kuvansa ja kuvapaketin opettajalle ennen yhdistämistä (B-rivi kuten FY1:n kuvavaihtoehdoissa, kohta 61); jaettuja kuvatiedostoja (`figcat`-katalogi) ei muuteta.
+
+**Uusi kysymys opettajalle (9).** A (suositus): rutiinipohjissa staattinen kuva per variantti, parametrisoitu vain erikseen hyväksyttynä tapauksena. B: parametrisoitu aina kun kuva riippuu luvuista. C: kuvia vain käsin tehdyissä tehtävissä (pohjille ei 25 %:n vaatimusta; poikkeaa opettajan sanasta, siksi ei suositella).
 
 ## Rajaukset
 
