@@ -372,6 +372,7 @@
         },
         {
           "type": "teksti",
+          "id": "possible-note",
           "title": "Before you plan on either",
           "text": [
             "Who may take part, how teams apply, the deadlines and the rules are set by the organisers and can change every year. Read the programme's own page before you plan anything. Dates and rules are not promised here."
@@ -379,15 +380,16 @@
         },
         {
           "type": "linkit",
+          "id": "possible-links",
           "title": "Programme pages",
           "links": [
             {
               "title": "Astro Pi: the European Astro Pi Challenge",
-              "href": "https://astro-pi.org/"
+              "url": "https://astro-pi.org/"
             },
             {
               "title": "CanSat: ESA Education",
-              "href": "https://www.esa.int/Education/CanSat"
+              "url": "https://www.esa.int/Education/CanSat"
             }
           ]
         },
