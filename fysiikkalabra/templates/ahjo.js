@@ -49,4 +49,19 @@
       navigator.clipboard.writeText(src.textContent).then(function () { if (say) say.textContent = b.getAttribute("data-copied"); });
     });
   });
+  document.querySelectorAll("table.kr-cmp").forEach(function (t) {   // a comparison: one button per column, pressed = shown (all shown without script)
+    var heads = t.querySelectorAll("thead th"), box = document.createElement("div");
+    box.className = "kr-cmp-btns"; box.setAttribute("role", "group"); box.setAttribute("aria-label", t.getAttribute("data-cmp"));
+    heads.forEach(function (h, i) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "kr-cmp-btn"; b.textContent = h.textContent; b.setAttribute("aria-pressed", "true");
+      b.addEventListener("click", function () {
+        var on = b.getAttribute("aria-pressed") !== "true";
+        if (!on && box.querySelectorAll('[aria-pressed="true"]').length < 2) return;   // keep at least one column
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        t.querySelectorAll("tr").forEach(function (r) { var c = r.children[i + 1]; if (c) c.hidden = !on; });
+      });
+      box.appendChild(b);
+    });
+    t.parentNode.insertBefore(box, t);
+  });
 })();
