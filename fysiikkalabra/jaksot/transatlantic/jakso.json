@@ -1,0 +1,12 @@
+{
+  "jakso": {
+    "id": "transatlantic",
+    "status": "planned",
+    "theme": "kiviruukki"
+  },
+  "front": {
+    "icon": "TSC",
+    "title": "Transatlantic Space Camp",
+    "text": "Space science, experiments and prototypes with students from the United States."
+  }
+}

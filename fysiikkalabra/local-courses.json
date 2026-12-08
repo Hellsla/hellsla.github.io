@@ -511,5 +511,17 @@
     "description": "Innosta muita tieteen pariin! LUMA-tutorina tutustut tiedetapahtumiin, suunnittelet omia tiedetyöpajoja ja ohjaat muita tutkimaan luonnontieteiden, matematiikan ja teknologian ilmiöitä.",
     "theme": "kiviruukki",
     "kind_note": false
+  },
+  "TSC": {
+    "title": "Transatlantic Space Camp",
+    "front_title": "From Space to Solutions",
+    "subtitle": "From Space to Solutions.",
+    "front_line": "Space science, experiments and prototypes with students from the United States.",
+    "school": "Kiviruukki upper secondary school",
+    "status": "planning",
+    "language": "en",
+    "theme": "kiviruukki",
+    "kind_note": false,
+    "description": "Transatlantic Space Camp – From Space to Solutions is an international study unit that combines space science, technology, entrepreneurship and English. You will collaborate with students from the United States, carry out experiments in the Makerspace Ahjo, design, build and test your own prototypes, pitch your solutions in English and publish an English-language science and science-fiction magazine set in 2040."
   }
 }
