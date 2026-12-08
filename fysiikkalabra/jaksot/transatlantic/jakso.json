@@ -586,10 +586,10 @@
           "lead": "Input · $20\\,\\text{min}$. Your task for this part: answer one question in three sentences.",
           "ordered": true,
           "items": [
-            "Explore the comparison table below and press the buttons to compare worlds ($8\\,\\text{min}$).",
-            "Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
-            "Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
-            "Choose one question from \"Choose a question\" at the end. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
+            "Explore the comparison table below and press the buttons to compare worlds ($8\\,\\text{min}$).",
+            "Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
+            "Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
+            "Choose one question from “Choose a question” at the end. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
           ]
         },
         {
@@ -762,7 +762,7 @@
               ]
             }
           ],
-          "note": "Values from NASA's planetary fact sheets, rounded. Earth's air pressure and the Moon's night pressure are from the same sheets. Gravity of Mars: the course value. Dose rates come from different instruments, in different years of the Sun's activity cycle, and are indicative only: Earth is the average for a person in Finland from all sources, mostly radon from the ground and medical examinations, so it is not a measure of radiation from space; the Moon is a measurement by the Chang'e-4 lander; Mars is a measurement by the Curiosity rover. Sources are listed at the end of the page."
+          "note": "Values from NASA's planetary fact sheets, rounded (gravity of Mars: the course value). The dose rates are indicative only: they come from different instruments in different years, and the Earth figure is a person's dose in Finland from all sources, mostly radon and medical examinations, so it does not measure radiation from space. Sources are listed at the end of the page."
         },
         {
           "type": "teksti",
@@ -821,7 +821,7 @@
           "text": [
             "Think of one square metre of the wall of a habitat on the Moon. Inside, the air pushes outward with the pressure of about $101\\,\\text{kPa}$. Outside, there is almost a vacuum, so almost nothing pushes back. Pressure is force per area, $p = F/A$, so the net force on the wall is:",
             "$$\\begin{aligned}F &= pA\\\\ &= 101\\,000\\,\\text{Pa}\\cdot 1\\,\\text{m}^2\\\\ &\\approx 1.0\\cdot10^{5}\\,\\text{N}\\end{aligned}$$",
-            "This is the weight of about $10\\,\\text{t}$ on Earth, on every square metre. The wall must not break, leak or crack, and engineers can lower the pressure only partly: people need enough oxygen, and air rich in oxygen burns easily, so a habitat still keeps tens of kilopascals inside."
+            "This is the weight of about $10\\,\\text{t}$ on Earth, on every square metre. The wall must not break, leak or crack, and engineers can lower the pressure only partly: people need enough oxygen, and in air rich in oxygen things catch fire easily, so a habitat still keeps tens of kilopascals inside."
           ]
         },
         {
@@ -989,11 +989,11 @@
               "url": "https://www.terveyskyla.fi/en/examinationhub/before-the-examination/information-about-radiation/information-on-radiation-doses-from-examinations"
             },
             {
-              "title": "NASA: Environmental Control and Life Support System fact sheet (oxygen)",
+              "title": "NASA: Environmental Control and Life Support System fact sheet (water)",
               "url": "https://www.nasa.gov/wp-content/uploads/2020/10/g-281237_eclss_0.pdf"
             },
             {
-              "title": "NASA: ECLSS technical brief OCHMO-TB-002 (drinking water)",
+              "title": "NASA: ECLSS technical brief OCHMO-TB-002 (oxygen and drinking water)",
               "url": "https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-002-eclss.pdf"
             },
             {
