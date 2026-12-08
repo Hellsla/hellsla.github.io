@@ -1,3 +1,13 @@
+/* FY9's course page (work queue 68.1): the topic tiles are open on a wide screen; on a phone every one but the first is closed, and a wide window opens them all again. */
+(function () {
+  const tiles = [...document.querySelectorAll('.fy9-topic')];
+  if (!tiles.length) return;
+  const mq = window.matchMedia('(max-width: 43.99rem)');
+  const set = () => tiles.forEach((d, i) => { d.open = !mq.matches || i === 0; });
+  set();
+  if (mq.addEventListener) mq.addEventListener('change', set);
+  tiles.forEach((d) => d.querySelector('summary').addEventListener('click', (e) => { if (!mq.matches) e.preventDefault(); }));
+})();
 /* The investigation bank of a course page (scripts/investigations.py bank, teacher 2026-10-31): a search field and
    its selects narrow the list in place (also the YO-sekoitin, scripts/mixer.py, which adds a random pick), without reloading. Without scripts the form stays hidden and every
    investigation shows; "Näytä kaikki" (the form's reset) shows them all again. The count is announced politely. */

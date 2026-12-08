@@ -2433,21 +2433,58 @@ main.home>.resume{margin:0 0 1rem}
 @media print{.resume,.ch-state{display:none!important}}
 /* FY9 coach (work queue 11b PR 4, templates/valmentaja.js): the page FY9-valmentaja.html and the row on the course page. One column; a state is a
    word and a mark, never colour alone. */
-.fy9-start{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem;margin:1.1rem 0 1.4rem}
-.fy9-main{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 1.6rem;border-radius:999px;background:var(--accent-deep);color:#fff;font:700 1.15rem/1.2 var(--sans);text-decoration:none}
-.fy9-main:hover{background:var(--accent)}
 .fy9-next{margin:0;display:flex;flex-wrap:wrap;gap:.1rem .7rem;align-items:baseline;font-size:var(--fs-ui);line-height:1.4}
 .fy9-next[hidden]{display:none}
 .fy9-next-task{font-weight:700}
 .fy9-next-where{color:var(--ink-2)}
 .fy9-next-day{display:inline-flex;align-items:center;min-height:44px}
-.fy9-routes{display:flex;flex-wrap:wrap;gap:.5rem .6rem}
-.fy9-routes a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--accent-deep);border-radius:999px;color:var(--accent-deep);font:600 var(--fs-ui) var(--sans);text-decoration:none;background:var(--surface)}
+/* FY9's course page (work queue 68.1, mockup C9): the start block (six buttons, 3 + 3 on a wide screen; the coach and the plan as links on a row of their own),
+   the yo exam's ring and the seven topics as tiles of different sizes with no gaps (four columns from 70rem, two from 44rem, one on a phone where all
+   but the first are closed: templates/invfilter.js), and one closed box at the end. */
+.fy9-start{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem;margin:1.1rem 0 1.6rem;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent-deep);border-radius:12px}
+.fy9-buttons{display:flex;flex-wrap:wrap;gap:.6rem}
+.fy9-routes{display:contents}
+.fy9-main,.fy9-routes a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 1.1rem;border:1.5px solid var(--accent-deep);border-radius:999px;color:var(--accent-deep);font:600 1rem/1.2 var(--sans);text-decoration:none;background:var(--surface)}
+.fy9-main{min-height:48px;padding:0 1.3rem;background:var(--accent-deep);color:#fff;font-weight:700}
+.fy9-main:hover{background:var(--accent)}
 .fy9-routes a:hover{background:var(--accent-soft)}
-.fy9-plan{margin:.2rem 0 1.2rem}
-.fy9-plan a{display:inline-flex;align-items:center;min-height:44px;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep)}
-.fy9-about{margin:0 0 1.2rem}
-.fy9-about>summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep)}
+.fy9-ico{flex:none}
+.fy9-links{margin:0;display:flex;flex-wrap:wrap;gap:.2rem 1.4rem}
+.fy9-links a{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;font:600 1rem/1.2 var(--sans);color:var(--accent-deep);text-decoration:underline;text-underline-offset:.2em}
+@media (min-width:56rem){.fy9-buttons{display:grid;grid-template-columns:repeat(3,max-content)}}
+.fy9-topics{display:grid;grid-template-columns:1fr;gap:.75rem;margin:.6rem 0 1.4rem}
+.fy9-donut,.fy9-topic{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;min-width:0}
+.fy9-donut h3{margin:0 0 .5rem;font:700 1.0625rem/1.3 var(--sans);color:var(--ink)}
+.fy9-donut-row{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.2rem}
+.fy9-donut-row svg{flex:none;width:7.5rem;height:7.5rem}
+.fy9-d-n{font:700 22px var(--sans);fill:var(--ink)}.fy9-d-t{font:500 9px var(--sans);fill:var(--ink-2)}
+.fy9-legend{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,max-content);gap:.15rem 1.4rem;font:500 var(--fs-ui)/1.4 var(--sans)}
+.fy9-legend li{display:flex;align-items:center;gap:.4rem;white-space:nowrap}
+.fy9-sw{width:.8rem;height:.8rem;border-radius:2px;border:1px solid rgba(0,0,0,.25);flex:none}
+.fy9-src{margin:.6rem 0 0;font:400 var(--fs-small)/1.4 var(--sans);color:var(--ink-2)}
+.fy9-topic>summary{display:flex;align-items:center;gap:.7rem;min-height:44px;cursor:pointer;list-style:none}
+.fy9-topic>summary::-webkit-details-marker{display:none}
+.fy9-topic>summary::before{content:"▸";color:var(--accent-deep);flex:none;transition:transform .15s}
+.fy9-topic[open]>summary::before{transform:rotate(90deg)}
+.fy9-topic-ico{flex:none;width:32px;height:32px}
+.fy9-tt{display:flex;flex-direction:column;min-width:0}
+.fy9-tt h3{margin:0;font:700 1.0625rem/1.3 var(--sans);color:var(--ink)}
+.fy9-tt .ch-range{font:500 var(--fs-small)/1.3 var(--sans);color:var(--ink-2)}
+.fy9-lessons{list-style:none;margin:.4rem 0 0;padding:0}
+.fy9-lessons li{margin:0;padding:.3rem 0;border-top:1px solid var(--line-2);font-size:var(--fs-ui);line-height:1.45}
+.fy9-lessons li:first-child{border-top:0}
+.fy9-lessons .l-num{font:600 .75rem/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--accent-deep);margin-right:.35rem}
+.fy9-lessons a{font-weight:600;color:var(--accent-deep);text-decoration:none;display:inline-block;min-height:24px}
+.fy9-lessons a:hover{text-decoration:underline}
+@media (min-width:44rem){.fy9-topics{grid-template-columns:repeat(2,1fr)}.fy9-donut{grid-column:1/-1}.fy9-topic[data-span="2"]:nth-of-type(3){grid-column:1/-1}.fy9-topic>summary{cursor:default}.fy9-topic>summary::before{display:none}}
+@media (min-width:70rem){.fy9-topics{grid-template-columns:repeat(4,1fr)}.fy9-donut,.fy9-topic[data-span="2"]{grid-column:span 2!important}}
+main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem 1rem;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.fy9-about>summary{display:flex;align-items:center;min-height:48px;cursor:pointer;font:700 1.0625rem/1.3 var(--sans);color:var(--ink)}
+.fy9-about h3{margin:1rem 0 .4rem;font:700 1rem/1.3 var(--sans)}
+.fy9-about .local-goals{max-width:none;columns:1;font-size:.9375rem;line-height:1.45;margin:.2rem 0 .8rem}
+@media (min-width:48rem){.fy9-about .local-goals{columns:2;column-gap:2rem}}
+.fy9-about ul.local-prepare{max-width:none;display:flex;flex-wrap:wrap;gap:.5rem;border-top:0;margin:.3rem 0 1rem}
+.fy9-about ul.local-prepare li{border:1px solid var(--line);border-radius:999px;padding:0 .9rem}
 @media print{.fy9-start{display:none}}
 .coach-recs{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.7rem}
 .coach-rec{display:grid;grid-template-columns:1fr auto;gap:.15rem .8rem;padding:.8rem 1rem;background:var(--surface);border:1px solid var(--line);border-radius:12px}
