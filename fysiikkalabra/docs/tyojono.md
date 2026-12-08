@@ -448,3 +448,6 @@ Viisi toteutusta, jotka kaikki halutaan: (1) lämpökartta aihe × osaaminen, (2
 - 69.4 Haettava kirjasto (jaettu, yksin; `mixer.py`, `invfilter.js`): lista vasta haun jälkeen, 10 kerrallaan, kevyt indeksin lataus. Vasta 69.1:n jälkeen.
 - 69.5a–g FY9:n käsin tehdyt tason 1–2 tehtävät, kaksi yksikköä per PR (≈ 390 yhteensä, vähintään 25 % kuvallisia, uudet kuvat opettajalle yhtenä pakettina per erä); 69.5a heti 69.1:n jälkeen, peräkkäin (sama kurssi).
 - 69.6a–e FY9:n rutiinipohjat (14 aihetta, ≈ 60 pohjaa, staattinen kuva per variantti, vähintään 25 % kuvallisia); vasta kohdan 46 pilotin (46.4–46.7) mittauksen jälkeen.
+
+## 70. Tiekartan tilatietojen yhtenäistäminen ja strateginen kehitysnäkymä (opettaja 2026-12-08 koordinaattorin chatissa)
+70.0 **TEHTY** (PR #1181; opettaja hyväksyi suunnitelman, B 325) Selvitys ja suunnitelma, vain md ja mockup-kuvat (`docs/audits/2026-12-08-tiekartan-tilatiedot-suunnitelma.md`, `docs/audits/2026-12-08-tiekartan-strateginen-nakyma/`); ei koodia, skriptejä eikä workflow-muutoksia. Toteutus vasta opettajan päätösten jälkeen, jaettuna muutoksena yksin.
