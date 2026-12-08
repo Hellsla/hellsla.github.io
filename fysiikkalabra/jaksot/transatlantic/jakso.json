@@ -800,7 +800,7 @@
           "text": [
             "Your mass is the amount of matter in you, and it is the same everywhere. Your weight is the force of gravity on you. It depends on the world you stand on: $W = mg$, where $W$ is the weight in newtons, $m$ is the mass in kilograms and $g$ is the gravitational acceleration of that world.",
             "For a person with $m = 70\\,\\text{kg}$, the weight on Mars is:",
-            "$$W_\\text{Mars} = m g_\\text{Mars} = 70\\,\\text{kg}\\cdot 3.71\\,\\text{m/s}^2 = 260\\,\\text{N}$$",
+            "$$\\begin{aligned}W_\\text{Mars} &= m g_\\text{Mars}\\\\ &= 70\\,\\text{kg}\\cdot 3.71\\,\\text{m/s}^2\\\\ &= 260\\,\\text{N}\\end{aligned}$$",
             "On Earth the same person weighs $687\\,\\text{N}$ and on the Moon $113\\,\\text{N}$. A jump would carry you much higher on the Moon, but your muscles and bones would also carry much less load. That is one reason scientists study how long stays in weak gravity affect the human body: for the Moon and Mars, this is not yet known."
           ]
         },
@@ -849,7 +849,7 @@
           "title": "Why a habitat has to be strong",
           "text": [
             "Think of one square metre of the wall of a habitat on the Moon. Inside, the air pushes outward with the pressure of about $101\\,\\text{kPa}$. Outside, there is almost a vacuum, so almost nothing pushes back. Pressure is force per area, $p = F/A$, so the net force on the wall is:",
-            "$$F = pA = 101\\,\\text{kPa}\\cdot 1\\,\\text{m}^2 \\approx 1.0\\times10^{5}\\,\\text{N}$$",
+            "$$\\begin{aligned}F &= pA\\\\ &= 101\\,\\text{kPa}\\cdot 1\\,\\text{m}^2\\\\ &\\approx 1.0\\times10^{5}\\,\\text{N}\\end{aligned}$$",
             "This is the weight of about $10\\,\\text{t}$ on Earth, on every square metre. The wall must not break, leak or crack, and engineers do not lower the pressure much, because people need enough oxygen to breathe."
           ]
         },
@@ -866,7 +866,10 @@
           "title": "Radiation: the shield you cannot see",
           "text": [
             "Space is full of fast particles from the Sun and from far away in the galaxy. On Earth, two things protect us: the air above us and Earth's magnetic field. The Moon has no air to speak of, and Mars has a very thin atmosphere. Radiation dose is measured in sieverts, and the table shows millisieverts per day: the Moon's surface gets about $1.4\\,\\text{mSv/day}$, Mars about $0.64\\,\\text{mSv/day}$ and Earth only about $0.016\\,\\text{mSv/day}$.",
-            "You can estimate how much air is above you. Air pressure comes from the weight of the air above, so the mass of air over a square metre is $m = pA/g$. On Earth it is $101\\,\\text{kPa}\\cdot 1\\,\\text{m}^2 / 9.81\\,\\text{m/s}^2 \\approx 1.0\\times10^{4}\\,\\text{kg}$, about $10\\,\\text{t}$. On Mars it is $636\\,\\text{Pa}\\cdot 1\\,\\text{m}^2 / 3.71\\,\\text{m/s}^2 \\approx 1.7\\times10^{2}\\,\\text{kg}$, about $170\\,\\text{kg}$. This is a simple model that treats gravity as the same at every height, but it shows why Mars's sky shields so little.",
+            "You can estimate how much air is above you. Air pressure comes from the weight of the air above, so the mass of air over an area $A$ is $m = pA/g$. For $A = 1\\,\\text{m}^2$:",
+            "$$\\begin{aligned}m_\\text{Earth} &= \\frac{pA}{g}\\\\ &= \\frac{101\\,\\text{kPa}\\cdot 1\\,\\text{m}^2}{9.81\\,\\text{m/s}^2}\\\\ &\\approx 1.0\\times10^{4}\\,\\text{kg}\\end{aligned}$$",
+            "$$\\begin{aligned}m_\\text{Mars} &= \\frac{pA}{g}\\\\ &= \\frac{636\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{3.71\\,\\text{m/s}^2}\\\\ &\\approx 1.7\\times10^{2}\\,\\text{kg}\\end{aligned}$$",
+            "So there are about $10\\,\\text{t}$ of air above each square metre on Earth, and only about $170\\,\\text{kg}$ on Mars. This is a simple model that treats gravity as the same at every height, but it shows why Mars's sky shields so little.",
             "Engineers have proposed covering a habitat with a layer of lunar or Martian soil, called regolith, as shielding. This is a technological possibility that has been studied and tested on paper and in models, but not yet built on the Moon."
           ]
         },
