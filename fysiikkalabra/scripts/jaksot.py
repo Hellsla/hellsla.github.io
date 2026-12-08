@@ -416,6 +416,12 @@ def pages(jid, lang=i18n.SOURCE, ctx=None):
     return [(p["file"], p.get("title", ""), p.get("lead", ""), page_body(jid, d, p["file"], lang, ctx)) for p in d["pages"]]
 
 
+def course_unit(code):
+    """The id of the unit whose header names `code` as the course whose page is its first page, or None (71.1 PR 2.2:
+    a course of the registry drawn from a unit's blocks, as Kilparobotiikka is, without a page module of its own)."""
+    return next((j for j in ids() if (header(j) or {}).get("course") == code), None)
+
+
 def front_row(jid, lang=i18n.SOURCE):
     """{icon, title, text, href} of a live generic unit's row on the front page, or None (a unit that is a course of
     the registry has its row from there)."""
