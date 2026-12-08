@@ -284,3 +284,34 @@ Tulkinta: aiheen kuvake sarakeryhmän ylle nimen ja portaiden tilalle; nimi vain
   16 kpl, 1200 × 600 -näkymä luvun kortissa), ei kuvaketta; 66.2 tekee niistä tiedostoja, mutta ne ovat laajoja kuvia eivätkä
   luettavia 42 px:n sarakkeen yllä. **Suositus: pysy aihekuvakkeissa** (7 kuvaketta, joista 3 uutta hyväksyttävää, C4).
   Luvun omat kuvakkeet vaatisivat 15 uutta piirrosta ja ne olisivat 42 px:n sarakkeessa liian pieniä.
+
+## C9: C7 + opettajan vastaukset (valmis ehdotus)
+Opettajan vastaukset (koordinaattorin välittämänä): "1 jaa kahdelle riville ja pyöristä tehtäväprosentit kokonaisiin
+prosentteihin, 2 OK, 3 Piirrä uusi, outo- eikö etusivulta löydy sähkömagnetismin kurssin kuvaketta? FY6 OK".
+C9 = C7 + seuraavat:
+1. **Painikkeet kahdelle riville tasaisesti (3 + 3) leveällä näytöllä:** *Tee lähtötasotesti* (hero), *Kertaa aihetta*, *Valitse
+   yo-tyylinen tehtävä* / *Tee minikoe*, *Käsitetakomo*, *YO-sekoitin*. Puhelimella rivitys kuten ennen (yksi rivi, joka rivittyy).
+2. **Donitsin prosentit kokonaislukuina, summa 100 (suurimman jäännöksen menetelmä, osuus = tehtävät / 160):**
+
+| | FY1 | FY2 | FY3 | FY4 | FY5 | FY6 | FY7 | FY8 | Yht. |
+|---|---|---|---|---|---|---|---|---|---|
+| Tehtäviä | 4 | 9 | 24 | 25 | 27 | 22 | 24 | 25 | 160 |
+| Tarkka osuus | 2,5 | 5,625 | 15,0 | 15,625 | 16,875 | 13,75 | 15,0 | 15,625 | 100 |
+| Alaraja | 2 | 5 | 15 | 15 | 16 | 13 | 15 | 15 | 96 |
+| Jäännös | 0,5 | 0,625 | 0 | 0,625 | 0,875 | 0,75 | 0 | 0,625 | |
+| **Esitetty %** | **2** | **5** | **15** | **16** | **17** | **14** | **15** | **16** | **100** |
+
+   Neljä puuttuvaa prosenttiyksikköä: FY5 (0,875) ja FY6 (0,75) saavat yhden; **tasatilanne**: jäännös 0,625 on kolmella (FY2,
+   FY4, FY8), mutta paikkoja on kaksi. Ratkaisu: suurempi tehtävämäärä voittaa; FY4 ja FY8 (25 tehtävää kumpikin, keskenään
+   samat) saavat yhden, FY2 (9 tehtävää) ei. FY1:n 2,5 % esitetään 2 %:na (jäännös 0,5 ei yllä), joten tavanomainen
+   pyöristys antaisi 3 % ja summa olisi 101. **Tämä sääntö ja FY1 = 2 % on opettajan hyväksyttävä** (vaihtoehto: näytä
+   desimaali tai pyöristä FY1 3 %:iin ja FY8:n 15 %:iin).
+3. **Itsearvio C8a:n mukaan** (aiheen palkki ja kuvake sarakkeiden päällä, ei portaita).
+4. **Sähkö ja magnetismi -kuvake = FY6:n olemassa oleva kurssikuvake** (`module-icons/fy6.svg`, virtapiiri). C3:n uusi
+   `sahko-magnetismi.svg` poistettu kansiosta `aiheikonit/` (C3:n ja C4:n kuvaukset viittaavat siihen vain historiana).
+   **Uusina kuvakkeina hyväksyttäväksi jäävät kaksi:** `koe.svg` (aihe 1) ja `harjoituskoe.svg` (aihe 7); muut viisi
+   ovat olemassa olevia: FY3, FY4, FY5, FY6, FY8.
+
+Sivun korkeus (alareunaan, 1280: 1 605 px · 360: 2 846 px; mitattu alatunnisteen alareunaan). Kuvat:
+[1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c9-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c9-360.png) ·
+`mockup-c9-1280-ensimmainen-ruutu.png`, `mockup-c9-360-ensimmainen-ruutu.png`.
