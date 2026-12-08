@@ -6,6 +6,7 @@ Jokainen jakso on yksi kansio. Rakenne on kaikissa sama, joten yhden jakson päi
 jaksot/<id>/
   jakso.json        jakso suomeksi
   kohteet/          yksi tiedosto per kohde (ohje, työpaja, projekti)
+  kuvat/            jakson SVG-kuvat (`kuva`-lohko); käännös voi tarjota oman `<kieli>/kuvat/`-tiedoston samalla nimellä
   en/, fi-easy/     käännös: jakso.json ja kohteet/ samoilla nimillä; puuttuva tiedosto näytetään suomeksi
 ```
 
@@ -71,6 +72,11 @@ sivut on rakennettu; mikä tahansa jakso voi käyttää niitä. Malli jokaisesta
 | `roolit` | mentorin ja opettajan vastuut erikseen |
 | `turva-aiheet` | turvallisuusaiheet ikoneineen |
 | `loppulinkit` | loppulause ja viralliset linkit |
+| `kuva` | kuva jakson kansiosta `kuvat/`: SVG (sivuun sellaisenaan, ei skriptiä eikä ulkoisia osoitteita; merkinnät LaTeXina) tai jpg, png, webp (paikallinen tiedosto, `width` ja `height` pikseleinä, enintään 1,5 MB, ei linkitystä muualta); pakolliset `alt` ja `caption`, valinnaiset `credit` `{text, url?}` (lähde, tekijä, lisenssi pienellä kuvatekstin alla) ja `wide` (koko sivun leveys, sivun avauskuvalle) |
+| `taulukko` | taulukko: `head`, `rows` (rivin ensimmäinen solu on sen otsikko) |
+| `vertailu` | vertailutaulukko: `head` (vertailtavat), `rows` `{label, cells}`, solu voi olla `{t, rel}` (palkki 0…1); `ahjo.js` lisää jokaiselle sarakkeelle painikkeen (ilman skriptiä kaikki sarakkeet näkyvät) |
+
+Lukuja ja yksiköitä kirjoitetaan LaTeXina `$…$` (KaTeX ladataan sivulle, kun teksti sisältää `$…$`).
 
 Kenttien nimet ovat tiedoston `scripts/jaksot.py` kommentissa lohkokirjaston alussa. Ikonien nimet: `scripts/jaksot.py`
 `ICONS`.
