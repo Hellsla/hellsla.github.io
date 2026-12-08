@@ -10,6 +10,10 @@ Uusi koordinaattori aloittaa tästä. Lue ensin `/CLAUDE.md` (roolit ja säänn�
 - Aiemmat päätösloki: `docs/audits/2026-12-05-koordinaattorin-yopaatokset.md` (yövaltuutus B 281; ei enää voimassa, opettaja on hereillä).
 
 ## Opettaja ja viestintä
+- **Ajat vain Suomen aikana** (UTC+2), ei UTC:tä viesteissä eikä ajastuksissa (opettaja 2026-12-08).
+- **Kysymykset lyhyesti**: numeroituna, suositus ensin, kuvat mukana suoraan keskusteluun (`SendUserFile`), ei pelkkiä polkuja (opettaja 2026-12-08: "anna kuvat tässä", "LYHYESTI").
+- **Tiekartta** (artifact 6BvcLbM5iSZQgvxKgLnYFY) päivitetään jokaisen PR-erän jälkeen ja kun opettaja pyytää.
+- **Työntekijän session luonti**: liitä repo `source_url`:lla (`https://github.com/hellsla/hellsla.github.io`), muuten työntekijä ei saa reposia.
 - Suomeksi. Numeroidut kysymykset vaihtoehtoineen ja suosituksineen. Opettaja vastaa lyhyesti ("kyllä", "suosituksin", "A").
 - Opettaja haluaa KUVAT hyväksyttäväksi (`SendUserFile`, kuvat scratchpadiin haaran tiedostoista: `git show origin/<haara>:<polku> > tiedosto`) ja tilannepäivityksen sekä tiekartan päivityksen ~25–30 min välein (kiinteä ajastus: `send_later` 25 min; `ScheduleWakeup` heräsi usein myöhässä, älä luota siihen).
 - Hyväksyntä kirjataan B-riviin sanatarkasti (`hyvaksynnat.md`, md-PR omalta haaralta `ccr-f7abda7e-h4pig6`), ja vasta sen jälkeen työ yhdistetään. Tulkinnat merkitään B-riviin näkyviin. Työntekijöiden istunnoissa luokittelija estää hyväksyntärivien kirjoittamisen (teacher-figures.tsv, approve-text); silloin opettaja valitsee, että KOORDINAATTORI kirjaa sen (tehty #1155:lle; toimi: `git worktree add --detach <scratch>/wt origin/<haara>`, aja `python3 scripts/reviews.py approve-figures <id…>` ja `carry-item unit <id> [--lang en|fi-easy]`, commit ja push `HEAD:<haara>`).

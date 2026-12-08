@@ -25,16 +25,19 @@
   const themes = (() => { try { return JSON.parse(box.dataset.themes || '[]'); } catch (e) { return []; } })();
   const spans = [];
   chs.forEach((c) => { const th = themes.find((t) => t.first === c.id); if (th || !spans.length) spans.push({ t: th ? th.t : '', n: 0 }); spans[spans.length - 1].n++; });
-  // The themes' names over their columns on one row; when a name does not fit its columns (a one- or two-chapter theme),
-  // each theme gets a row of its own, a staircase, its name running on from its first column (or back from its last).
-  const themeRows = (stair) => {
-    const t = document.createElement('div'); t.className = 'sm-themes' + (stair ? ' sm-stair' : ''); t.setAttribute('aria-hidden', 'true');
+  // The themes over their chapters' columns on one row: a bar as wide as the theme's columns (dark and light green in turn, so
+  // neighbours tell apart) and, where the theme has one, its icon; the name is the title only (teacher 2026-12-08: the names
+  // ran in a staircase that took six rows).
+  const themeRows = () => {
+    const t = document.createElement('div'); t.className = 'sm-themes'; t.setAttribute('aria-hidden', 'true');
     t.style.setProperty('--cols', chs.length);
+    if (!themes.some((x) => x.icon)) t.classList.add('sm-bars');   // a module without theme icons: the bars alone
     let start = 0;
     spans.forEach((sp, k) => {
-      const lab = document.createElement('span'), txt = document.createElement('span');
-      lab.className = 'sm-theme' + (stair && start + sp.n / 2 > chs.length / 2 ? ' sm-end' : ''); lab.title = sp.t; txt.textContent = sp.t; lab.append(txt);
-      lab.style.gridColumn = (start + 2) + ' / span ' + sp.n; lab.style.gridRow = String(stair ? k + 1 : 1);
+      const lab = document.createElement('span'); lab.className = 'sm-theme' + (k % 2 ? ' sm-alt' : ''); lab.title = sp.t;
+      const th = themes.find((x) => x.t === sp.t);
+      if (th && th.icon) { const im = document.createElement('img'); im.src = th.icon; im.alt = ''; im.width = 26; im.height = 26; lab.append(im); }
+      lab.style.gridColumn = (start + 2) + ' / span ' + sp.n; lab.style.gridRow = '1';
       t.append(lab); start += sp.n;
     });
     return t;
@@ -67,11 +70,7 @@
     box.querySelector('.sm-count').textContent = S('selfmap_count', { n, total });
     const map = box.querySelector('.sm-map');
     map.replaceChildren(grid);
-    if (themes.length) {
-      map.prepend(themeRows(false));
-      const tight = [...map.querySelectorAll('.sm-theme')].some((l) => l.scrollWidth > l.clientWidth + 1 || l.firstChild.offsetHeight > l.clientHeight - 4);
-      if (tight) map.firstChild.replaceWith(themeRows(true));
-    }
+    if (themes.length) map.prepend(themeRows());
     // no legend under the map (teacher 2026-11-08: it took too much room); each cell's title names its level
     box.hidden = false;
     showWrap(box.closest('details'));
