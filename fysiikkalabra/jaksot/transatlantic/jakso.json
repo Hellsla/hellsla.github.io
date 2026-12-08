@@ -1,12 +1,232 @@
 {
   "jakso": {
     "id": "transatlantic",
-    "status": "planned",
-    "theme": "kiviruukki"
+    "status": "live",
+    "theme": "kiviruukki",
+    "course": "TSC"
   },
-  "front": {
-    "icon": "TSC",
-    "title": "Transatlantic Space Camp",
-    "text": "Space science, experiments and prototypes with students from the United States."
-  }
+  "ui": {
+    "nav_label": "Transatlantic Space Camp pages",
+    "external": "opens in a new tab"
+  },
+  "pages": [
+    {
+      "file": "TSC.html",
+      "nav": "Mission Control",
+      "blocks": [
+        {
+          "type": "pikavalikko",
+          "title": "Where do I find?",
+          "items": [
+            {
+              "q": "What is this course about?",
+              "href": "#about"
+            },
+            {
+              "q": "What will I create?",
+              "href": "#create"
+            },
+            {
+              "q": "How are the 16 lessons organised?",
+              "href": "#phases"
+            },
+            {
+              "q": "How do we work with students in the United States?",
+              "href": "#together"
+            },
+            {
+              "q": "What do I do next?",
+              "href": "#next"
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "about",
+          "title": "What this course is about",
+          "text": [
+            "Transatlantic Space Camp – From Space to Solutions is an international study unit that combines space science, technology, entrepreneurship and English. You work with students from the United States and explore space research, satellite technology, robotics, programming and artificial intelligence.",
+            "In the Makerspace Ahjo you apply physics and mathematics, carry out experiments, take measurements, and design, build and test your own prototype or simulation. You also look at real-world uses, weigh the costs and benefits of your idea and pitch it in English.",
+            "At the end you publish an English-language science and science-fiction magazine together with your American partners, with stories set in 2040."
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "create",
+          "title": "What you will create",
+          "lead": "The three outputs belong together. They are one learning process, not three separate courses.",
+          "cards": [
+            {
+              "title": "A Mission Project",
+              "text": "In a team you investigate a problem, develop a solution, build a prototype or simulation, collect data, evaluate the results and present what you found."
+            },
+            {
+              "title": "A book from the Space Literature Book Club",
+              "text": "You read one English-language book about space exploration, science, engineering or science fiction. It gives you ideas for investigations, discussions and writing."
+            },
+            {
+              "title": "A magazine",
+              "text": "With a Finnish-American editorial team you make one shared English-language magazine: student research, experiment results, a critical look at technology, and stories set in 2040."
+            }
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "phases",
+          "title": "How the 16 lessons are organised",
+          "lead": "Four phases, from the first question to the final summit.",
+          "cards": [
+            {
+              "title": "Phase I · Discover & Explore",
+              "text": "Lessons 1–5. Space science, life beyond Earth, satellites, your partner team and the engineering toolkit.",
+              "href": "transatlantic-flight-plan.html#phase-1"
+            },
+            {
+              "title": "Phase II · Design & Build",
+              "text": "Lessons 6–9. Choose a Mission Project, build and test it, and make sense of your data.",
+              "href": "transatlantic-flight-plan.html#phase-2"
+            },
+            {
+              "title": "Phase III · Innovate & Improve",
+              "text": "Lessons 10–12. Learn from Apollo 13, ask who needs your solution and improve it.",
+              "href": "transatlantic-flight-plan.html#phase-3"
+            },
+            {
+              "title": "Phase IV · Communicate & Publish",
+              "text": "Lessons 13–16. Write, edit and present at the Transatlantic Space Summit.",
+              "href": "transatlantic-flight-plan.html#phase-4"
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "together",
+          "title": "How you work with students in the United States",
+          "lead": "Your partner school is Pluris Academy in Orlando, Florida. The collaboration runs through the whole course, not only the first lesson.",
+          "items": [
+            "You introduce yourselves and form international teams in lesson 4.",
+            "Both schools use comparable methods in their own experiments and exchange their measurement data.",
+            "You give each other feedback on prototypes and edit the magazine together.",
+            "Live sessions with the partner school belong to lessons 4, 8, 12, 15 and 16. Each has an asynchronous backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work.",
+            "The two schools do not have identical equipment or timetables, so shared experiments use ordinary items."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "next",
+          "title": "What to do next",
+          "ordered": true,
+          "items": [
+            "Open the Flight Plan and read the essential question of each lesson. It is the question that lesson helps you answer.",
+            "Start with lesson 1, Welcome to the Space Camp. You explore the history of space exploration, meet the four Mission Projects and write a short introduction of yourself for your American partners.",
+            "Think about which kind of problem you would like to work on. You choose your Mission Project in lesson 6."
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-flight-plan.html",
+      "nav": "Flight Plan",
+      "title": "Flight Plan",
+      "lead": "All 16 lessons in order, each starting from one essential question. The lesson pages open here as they are finished.",
+      "blocks": [
+        {
+          "type": "kortit",
+          "id": "phase-1",
+          "title": "Phase I – Discover & Explore · Lessons 1–5",
+          "lead": "Space science, life beyond Earth, satellites, your partner team and the engineering toolkit.",
+          "cards": [
+            {
+              "title": "Lesson 1 · Welcome to the Space Camp",
+              "text": "Essential question: How can space science change life on Earth?"
+            },
+            {
+              "title": "Lesson 2 · Living Beyond Earth",
+              "text": "Essential question: What would humans need to survive on the Moon or Mars?"
+            },
+            {
+              "title": "Lesson 3 · Satellites: Eyes in the Sky",
+              "text": "Essential question: How can satellites help us understand our planet?"
+            },
+            {
+              "title": "Lesson 4 · Meet Your Transatlantic Team",
+              "text": "Essential question: What can we achieve together that we could not achieve alone?"
+            },
+            {
+              "title": "Lesson 5 · Engineering Toolkit",
+              "text": "Essential question: How do engineers turn ideas into working systems?"
+            }
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "phase-2",
+          "title": "Phase II – Design & Build · Lessons 6–9",
+          "lead": "Choose a Mission Project, build a prototype or simulation, test it and make sense of your data.",
+          "cards": [
+            {
+              "title": "Lesson 6 · Mission Design: From Problem to Solution",
+              "text": "Essential question: How do we turn a real-world problem into a research project?"
+            },
+            {
+              "title": "Lesson 7 · Engineering Lab I: Build",
+              "text": "Essential question: How can we turn our design into reality?"
+            },
+            {
+              "title": "Lesson 8 · Engineering Lab II: Test",
+              "text": "Essential question: Does our solution actually work?"
+            },
+            {
+              "title": "Lesson 9 · Data Lab",
+              "text": "Essential question: What does our evidence actually tell us?"
+            }
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "phase-3",
+          "title": "Phase III – Innovate & Improve · Lessons 10–12",
+          "lead": "Learn from Apollo 13, ask who needs your solution and improve it with evidence and feedback.",
+          "cards": [
+            {
+              "title": "Lesson 10 · Apollo 13: Failure, Innovation and Problem-Solving",
+              "text": "Essential question: What happens when technology fails?"
+            },
+            {
+              "title": "Lesson 11 · Space Entrepreneurship",
+              "text": "Essential question: Who needs our solution, and why?"
+            },
+            {
+              "title": "Lesson 12 · Engineering Lab III: Improve",
+              "text": "Essential question: How can we improve our solution using evidence and feedback?"
+            }
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "phase-4",
+          "title": "Phase IV – Communicate & Publish · Lessons 13–16",
+          "lead": "Write a science article and a story set in 2040, edit the magazine and present at the Transatlantic Space Summit.",
+          "cards": [
+            {
+              "title": "Lesson 13 · Writing Science",
+              "text": "Essential question: How do we communicate scientific results clearly and honestly?"
+            },
+            {
+              "title": "Lesson 14 · Science Fiction 2040",
+              "text": "Essential question: What could the world look like in 2040?"
+            },
+            {
+              "title": "Lesson 15 · The Editorial Room",
+              "text": "Essential question: How do we create a publication worth reading?"
+            },
+            {
+              "title": "Lesson 16 · Transatlantic Space Summit",
+              "text": "Essential question: How can our ideas shape the future?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
