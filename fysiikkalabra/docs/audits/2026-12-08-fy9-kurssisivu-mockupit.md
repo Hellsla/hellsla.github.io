@@ -114,3 +114,26 @@ piirretään samalla tyylillä hyväksynnän jälkeen.
 - + Aiheet tunnistaa kuvasta; kaikki oppitunnit näkyvät leveällä ilman avaamista; sama kuvakekieli kuin etusivun laatoissa.
 - − Seitsemän uutta SVG:tä (kuvahyväksyntä, `figsize`/`svgids`-tarkistukset toteutuksessa); puhelimella hero vie noin
   yhden ruudun, koska isommat painikkeet vievät tilaa.
+
+## C4: aihekuvakkeet vaihtoehto A (opettajan valinta): olemassa olevat kurssikuvakkeet, uusi vain ilman kurssia
+Opettaja valitsi vaihtoehdon A: etusivun kurssikuvakkeet (`module-icons/fy1…fy8.svg`) aiheille, jotka vastaavat selvästi
+yhtä kurssia; uusi kuvake vain aiheille ilman kurssia. Vastaavuus aiheen sisällöstä ja `fy9-index`in `course`-kentästä
+(kurssien nimet `curriculum.json`ista):
+
+| Aihe (sivulla) | Yksiköiden kurssi (`course`) | Kuvake | Uusi? |
+|---|---|---|---|
+| 1 · Koe ja kokeellisuus | koe: ei kurssia; mittaaminen ja kokeellisuus: FY1 | `koe.svg` (koepaperi ja kuvaaja, C3:sta) | **uusi, hyväksyttävä** |
+| 2 · Energia ja lämpö | energia FY2; lämpö ja kaasut FY3 | **FY3** *Energia ja lämpö* (lämpömittari) | ei |
+| 3 · Liike ja vuorovaikutus | liike, voimat, säilymislait FY4; ympyräliike FY5 | **FY4** *Voima ja liike* (kappale ja voima) | ei |
+| 4 · Värähtely ja aallot | aallot FY5 | **FY5** *Jaksollinen liike ja aallot* (jousivärähtelijä) | ei |
+| 5 · Sähkö ja magnetismi | tasavirta ja sähkökenttä FY6; magnetismi ja valo FY7 | `sahko-magnetismi.svg` (magneetti ja salama, C3:sta) | **uusi, hyväksyttävä**: aihe kattaa kaksi kurssia (FY6 *Sähkö*, FY7 *Sähkömagnetismi ja valo*), joten yhtä ei voi valita; vaihtoehto: FY6:n virtapiiri |
+| 6 · Moderni fysiikka | moderni FY8 | **FY8** *Aine, säteily ja kvantittuminen* (atomiydin) | ei |
+| 7 · Harjoituskoe | ei kurssia | `harjoituskoe.svg` (sekuntikello, C3:sta) | **uusi, hyväksyttävä** |
+
+Uusia kuvakkeita on siis kolme (koe, sähkö ja magnetismi, harjoituskoe); neljä on olemassa olevia. Asettelu on C3:n
+(1280: neljä aihelaattaa riviä kohti, kuvake 96 px, oppitunnit listana; 360: kokoontaitetut rivit, kuvake 48 px;
+hero ja pikavalinnat isoilla kuvakkeilla). Sivu **1280: 2 818 px · 360: 3 834 px**.
+[1280](2026-12-08-fy9-kurssisivu-mockupit/mockup-c4-1280.png) · [360](2026-12-08-fy9-kurssisivu-mockupit/mockup-c4-360.png) ·
+`mockup-c4-1280-ensimmainen-ruutu.png`, `mockup-c4-360-ensimmainen-ruutu.png`.
+- + Neljä aihetta saa saman kuvakkeen kuin etusivun kurssilaatta, joten kuvat ovat tuttuja ja uusia piirroksia on vain kolme.
+- − Aihe 3 (*Liike ja vuorovaikutus*) sisältää myös ympyräliikkeen (FY5), mutta saa FY4:n kuvakkeen; aihe 5 ei saa kurssikuvaketta.
