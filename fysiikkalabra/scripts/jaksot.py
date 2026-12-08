@@ -393,7 +393,7 @@ def _block(jid, d, b, lang, ctx=None):
         return (f'<figure class="kr-fig"{fid}>'
                 f'<div class="kr-fig-pic" role="img" aria-label="{esc(b["alt"])}">{svg}</div><figcaption>{esc(b["caption"])}</figcaption></figure>')
     if t == "taulukko":
-        rows = "".join("<tr>" + f'<th scope="row">{esc(r[0])}</th>' + "".join(f'<td data-label="{esc(h)}">{esc(c)}</td>' for h, c in zip(b["head"][1:], r[1:])) + "</tr>" for r in b["rows"])
+        rows = "".join("<tr>" + f'<th scope="row">{esc(r[0])}</th>' + "".join(f'<td data-label="{esc(h)}"><span class="kr-cell">{esc(c)}</span></td>' for h, c in zip(b["head"][1:], r[1:])) + "</tr>" for r in b["rows"])
         inner = (f'<table class="kr-table"><caption class="visually-hidden">{esc(b.get("caption") or b["title"])}</caption><thead><tr>'
                  + "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"]) + f'</tr></thead><tbody>{rows}</tbody></table>'
                  + (f'<p class="kr-note">{esc(b["note"])}</p>' if b.get("note") else ""))
@@ -402,7 +402,7 @@ def _block(jid, d, b, lang, ctx=None):
         def cell(c, h):
             c = c if isinstance(c, dict) else {"t": c}
             bar = f'<span class="kr-cmp-bar" aria-hidden="true" style="--rel:{float(c["rel"]):.4g}"></span>' if "rel" in c else ""
-            return f'<td data-label="{esc(h)}">{esc(c["t"])}{bar}</td>'
+            return f'<td data-label="{esc(h)}"><span class="kr-cell">{esc(c["t"])}</span>{bar}</td>'
         rows = "".join(f'<tr><th scope="row">{esc(r["label"])}</th>' + "".join(cell(c, h) for h, c in zip(b["head"], r["cells"])) + "</tr>" for r in b["rows"])
         inner = (f'<table class="kr-table kr-cmp" data-cmp="{esc(b["title"])}"><caption class="visually-hidden">{esc(b["title"])}</caption><thead><tr><td></td>'
                  + "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"]) + f'</tr></thead><tbody>{rows}</tbody></table>'
