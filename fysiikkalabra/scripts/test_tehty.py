@@ -109,7 +109,9 @@ with sync_playwright() as p:
     q.reload(); q.evaluate(WRAP)
     goals = sum(len(c.get("goals", [])) for c in json.loads(q.evaluate("document.getElementById('fl-course').textContent"))["chapters"])
     cells = q.evaluate("[...document.querySelectorAll('#oma-itsearvio .sm-grid .sm-cell:not(.sm-gap)')].map((c) => c.dataset.level || '')")
-    themes = q.evaluate("[...document.querySelectorAll('#oma-itsearvio .sm-theme')].map((t) => t.textContent)")
+    themes = q.evaluate("[...document.querySelectorAll('#oma-itsearvio .sm-theme')].map((t) => t.title)")
+    one_row = q.evaluate("(() => { const r = document.querySelector('#oma-itsearvio .sm-themes'); return r.getBoundingClientRect().height <= 40 && [...r.children].every((t) => t.textContent === '' && t.style.gridRow === '1'); })()")
+    expect("FY3: the themes are a bar over their columns on one row (no names shown, no staircase; teacher 2026-12-08)", one_row)
     expect("FY3: Oma itsearvio counts the verbal statements only (2/N) and colours their cells; the themes above the columns",
            goals >= 40 and q.inner_text(".sm-count") == f"2/{goals} väitettä arvioitu" and len(cells) == goals and sorted(c for c in cells if c) == ["a", "d"]
            and themes[0] == "Voima, työ ja lämpötila" and len(themes) == 4, (q.inner_text(".sm-count"), goals, themes))

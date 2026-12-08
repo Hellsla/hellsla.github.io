@@ -1226,8 +1226,10 @@ li.is-done .ex-done{color:var(--accent-deep)}
 .my-selfmap>h2{margin:0 0 .35rem}.sm-count{margin:0 0 .7rem;font:700 var(--fs-body) var(--sans);font-variant-numeric:tabular-nums}
 .sm-grid{display:grid;grid-template-columns:1.1rem repeat(var(--cols),minmax(0,2.6rem));gap:3px;align-items:center}
 .sm-themes{display:grid;grid-template-columns:1.1rem repeat(var(--cols),minmax(0,2.6rem));column-gap:3px;margin:0 0 3px}
-.sm-theme{display:flex;align-items:flex-end;min-width:0;height:calc(2.3em + 5px);padding:0 2px 3px;border-bottom:2px solid var(--accent);font:700 10px/1.15 var(--sans);letter-spacing:.03em;text-transform:uppercase;color:var(--accent-deep);overflow:hidden}
-.sm-stair .sm-theme{height:auto;overflow:visible;padding-top:2px}.sm-stair .sm-theme>span{white-space:nowrap}.sm-stair .sm-theme.sm-end{justify-content:flex-end}
+.sm-theme{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;min-width:0;height:34px;border-radius:2px}   /* a theme: its icon over a bar as wide as its chapters' columns (teacher 2026-12-08; no names, no staircase) */
+.sm-theme::after{content:"";align-self:stretch;height:5px;border-radius:3px;background:var(--accent)}.sm-theme.sm-alt::after{background:color-mix(in srgb,var(--accent) 38%,#fff)}
+.sm-theme img{display:block;width:26px;height:26px}
+.sm-bars .sm-theme{height:auto;margin-bottom:2px}
 .sm-col,.sm-row{white-space:nowrap;font:600 11px/1 var(--sans);color:var(--ink-2);text-align:center;font-variant-numeric:tabular-nums}
 .sm-cell{display:block;aspect-ratio:1;min-height:12px;border-radius:3px;background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
 .sm-cell.sm-gap{box-shadow:none}
