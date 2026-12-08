@@ -5742,5 +5742,93 @@
       "absorboitunut annos"
     ],
     "locked": false
+  },
+  {
+    "term": "kylläisen höyryn paine",
+    "definition": "Paine, jossa höyry on tasapainossa nesteensä kanssa: yhtä monta hiukkasta höyrystyy kuin tiivistyy. Se kasvaa nopeasti lämpötilan noustessa, ja arvot luetaan taulukosta.",
+    "lessons": [
+      "fy3-7",
+      "fy3-10"
+    ],
+    "see_also": [
+      "höyrystymislämpö",
+      "faasikaavio",
+      "suhteellinen kosteus"
+    ],
+    "locked": false
+  },
+  {
+    "term": "suhteellinen kosteus",
+    "definition": "Ilmassa olevan vesihöyryn osapaineen suhde samanlämpöisen kylläisen vesihöyryn paineeseen, yleensä prosentteina.",
+    "lessons": [
+      "fy3-7",
+      "fy3-10"
+    ],
+    "see_also": [
+      "kylläisen höyryn paine",
+      "kastepiste"
+    ],
+    "locked": false
+  },
+  {
+    "term": "kastepiste",
+    "definition": "Lämpötila, johon ilma on jäähdytettävä, jotta sen vesihöyry tulee kylläiseksi ja alkaa tiivistyä vedeksi.",
+    "lessons": [
+      "fy3-7",
+      "fy3-10"
+    ],
+    "see_also": [
+      "kylläisen höyryn paine",
+      "suhteellinen kosteus"
+    ],
+    "locked": false
+  },
+  {
+    "term": "noste",
+    "definition": "Nesteen tai kaasun kappaleeseen kohdistama ylöspäin suuntautuva voima. Arkhimedeen lain mukaan noste on yhtä suuri kuin kappaleen syrjäyttämän nesteen tai kaasun paino.",
+    "lessons": [
+      "fy4-17"
+    ],
+    "see_also": [
+      "Arkhimedeen laki",
+      "kelluminen"
+    ],
+    "locked": false
+  },
+  {
+    "term": "Arkhimedeen laki",
+    "definition": "Nesteeseen tai kaasuun upotettuun kappaleeseen kohdistuu noste, jonka suuruus on kappaleen syrjäyttämän nesteen tai kaasun paino.",
+    "lessons": [
+      "fy4-17"
+    ],
+    "see_also": [
+      "noste",
+      "kelluminen"
+    ],
+    "locked": false
+  },
+  {
+    "term": "kelluminen",
+    "definition": "Kappale kelluu, kun siihen kohdistuva noste on yhtä suuri kuin kappaleen paino; osittain upoksissa olevalla kappaleella noste vastaa syrjäytetyn nesteen painoa.",
+    "lessons": [
+      "fy4-17"
+    ],
+    "see_also": [
+      "noste",
+      "Arkhimedeen laki"
+    ],
+    "locked": false
+  },
+  {
+    "term": "heikennyslaki",
+    "definition": "Säteilyn intensiteetti heikkenee aineessa eksponentiaalisesti kuljetun matkan funktiona: $I = I_0 e^{-\\mu x}$, missä $\\mu$ on heikennyskerroin.",
+    "lessons": [
+      "fy8-12"
+    ],
+    "see_also": [
+      "puoliintumispaksuus",
+      "läpäisykyky"
+    ],
+    "locked": false
   }
 ]
