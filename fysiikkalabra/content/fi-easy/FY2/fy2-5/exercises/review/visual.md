@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b8b4d9fcc99f9088
+CONTENT-HASH: 85adf0872ace1df6
+SCOPE: delta added-exercise from b8b4d9fcc99f9088 base 16be6589b711
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] fy2-5-L1-10 choice 10^3 feedback — "tuhansia megajoulejaa" is a wrong form — write "tuhansia megajoulea" (or "tuhat megajoulea").
+- [Minor] fy2-5-L1-10 solution — litre "l" in \textsf reads close to "1" or "|" ("50 l"); keep as MAFY writes it, but consider $\text{l}$ spelled "litraa" in the prose once.
 
 ## Checked
-- Delta (L3-04 d solution: fy2-5-open-exercises-L3-1280-6 opened; the pellet mass, 3313,5 kg, and the difference row 4023,5 kg - 3313,5 kg = 710,0 kg now agree; rows align at =, units upright, answer and reasonableness blocks intact); the exercise set has no shots folder of its own, so the lesson's current captures of the same page were used.
+- Delta fy2-5-L1-10: fy2-5-open-exercises-1280-9.png (solution lower half, answer box); task and feedback read from packet source. Stacked units \tfrac{kg}{l} legible, no clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

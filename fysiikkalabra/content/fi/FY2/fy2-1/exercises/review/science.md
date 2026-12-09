@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 60c7a58f80cc818c
+CONTENT-HASH: 73351f2627de61b4
+SCOPE: delta added-exercise from 60c7a58f80cc818c base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- content/fi/FY2/fy2-1/exercises/solutions.md:200 (L3-01 Periaate) — "Systeemi on eristetty" does not name the system, and the task does not state the condition. — Name it as L3-02 and L2-08 do, e.g. "Pulkka, lapsi, mäki ja ilma muodostavat eristetyn systeemin" (C, not wrong).
+- solutions.md fy2-1-L1-11 Oletukset — "kyynärpään mittainen" (elbow-long) probably means "kyynärän mittainen" (forearm-long, about 30–40 cm); language only.
+- content/fi/FY2/fy2-1/exercises/review/science.md (earlier item, outside this delta) — the L3-01 Periaate system naming is unchanged.
 
 ## Checked
-- Hash 60c7a58f80cc818c at the start and at the end.
-- Round-1 Blocking fixed: solutions.md:226 L3-02 Periaate now says "muuttuu $0{,}80$-kertaiseksi (pienenee viidesosalla)". This agrees with the Kaava $E_n = 0{,}80\,E_{n-1}$, the Sijoitus and the task. No "kasvaa tekijällä" is left in the fi, en or fi-easy solutions.
-- Round-1 Polish: the L3-01 Vastaus is now $9{,}0 \cdot 10^{2}\,\text{J}$ (two significant figures shown). In the L3-04 c) last paragraph, "yli $70\,\text{PJ}$ … yli $190\,\text{PJ}$" now agrees with part c).
-- L3-01, my own model: $E_\text{k,B} = 2400 - 1200 - (2400-1800)/2 = 900\,\text{J}$. This matches answers.py and json (900, J, 0,02).
-- L3-02: $5{,}00 \cdot 0{,}8^n$ falls below $2{,}00\,\text{J}$ first at $n = 5$ ($1{,}638\,\text{J}$), so $E_\text{lämpö} = 3{,}36\,\text{J}$. This matches answers.py (3,3616) and json.
-- L3-04: 470/1200 = 39,17 % (json 39,2); 218 GJ per inhabitant; replace > 70 PJ, so hydro and wind produce > 190 PJ. The task text now states the constant total as an assumption. The Periaate and answer c) use conservation only for "the energy must come from another source".
-- One script checked all 17 answers.py values against json within tolerance: no mismatch.
-- Scope: conservation with friction and bounce losses only. No work, force or $Q = cm\Delta T$.
+- Hash 73351f2627de61b4 at the start and at the end.
+- Delta only: fy2-1-L1-11 added; the other exercises were not re-reviewed.
+- One script, my own model E = H·m with 4 logs: 1,0 kg → 6,48·10^7 J → 10^8 J; extremes 0,8…1,5 kg → 5,2·10^7…9,7·10^7 J, still 10^8 (mantissa > 3 rounds up, as the solution states).
+- Distractors recomputed: kJ/kg → 6,5·10^4 J → 10^5; one 1 kg log → 1,6·10^7 J → 10^7; 10 kg logs → 6,5·10^8 J → 10^9. Exactly one option is correct, and each feedback names the error that gives that decade.
+- Järkevyys: 64,8 MJ / 43,4 MJ/kg = 1,49 kg petrol. Right.
+- The physics: chemical energy released in burning, E = Hm, H with its source and marked as given. In FY2 scope, and the same model as the already-passed L1-10. A log of about 1 kg is realistic.
+- answers.py L1-11 block matches (decade 8, reference 64,8 MJ).
