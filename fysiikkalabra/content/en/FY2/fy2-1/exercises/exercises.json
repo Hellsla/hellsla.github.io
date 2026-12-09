@@ -182,7 +182,7 @@
         },
         {
           "text": "$10^{7}\\,\\text{J}$",
-          "feedback": "Mistake: the number of logs has been forgotten and only the energy of one $1\\,\\text{kg}$ log has been calculated, $16.2\\,\\text{MJ/kg} \\cdot 1\\,\\text{kg} = 1.6 \\cdot 10^{7}\\,\\text{J}$. Four logs were burned, so the mass is about $4\\,\\text{kg}$."
+          "feedback": "Mistake: the number of logs has been forgotten and only the energy of one $1\\,\\text{kg}$ log has been calculated, $E = 1.6 \\cdot 10^{7}\\,\\text{J}$. Four logs were burned, so the mass is about $4\\,\\text{kg}$."
         },
         {
           "text": "$10^{8}\\,\\text{J}$",

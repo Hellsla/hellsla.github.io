@@ -182,7 +182,7 @@
         },
         {
           "text": "$10^{7}\\,\\text{J}$",
-          "feedback": "Virhe: halkojen lukumäärä on unohtunut ja laskettu vain yhden $1\\,\\text{kg}$:n halon energia $16{,}2\\,\\text{MJ/kg} \\cdot 1\\,\\text{kg} = 1{,}6 \\cdot 10^{7}\\,\\text{J}$. Poltettiin neljä halkoa, joten massa on noin $4\\,\\text{kg}$."
+          "feedback": "Virhe: halkojen lukumäärä on unohtunut ja laskettu vain yhden $1\\,\\text{kg}$:n halon energia $E = 1{,}6 \\cdot 10^{7}\\,\\text{J}$. Poltettiin neljä halkoa, joten massa on noin $4\\,\\text{kg}$."
         },
         {
           "text": "$10^{8}\\,\\text{J}$",
