@@ -464,3 +464,9 @@ Viisi toteutusta, jotka kaikki halutaan: (1) lämpökartta aihe × osaaminen, (2
 
 ## 70. Tiekartan tilatietojen yhtenäistäminen ja strateginen kehitysnäkymä (opettaja 2026-12-08 koordinaattorin chatissa)
 70.0 **TEHTY** (PR #1181; opettaja hyväksyi suunnitelman, B 325) Selvitys ja suunnitelma, vain md ja mockup-kuvat (`docs/audits/2026-12-08-tiekartan-tilatiedot-suunnitelma.md`, `docs/audits/2026-12-08-tiekartan-strateginen-nakyma/`); ei koodia, skriptejä eikä workflow-muutoksia. Toteutus vasta opettajan päätösten jälkeen, jaettuna muutoksena yksin.
+
+## 72. Virtapiirilabra: vapaa tasavirtapiirien rakentelusimulaatio (opettaja 2026-12-09 tekijäsessiossa)
+Varattu: claude/nice-lovelace-qe7nqt
+Opettaja: "voisitko rakentaa ruukkilabraan sopivan phet - tasavirtapiirit lab tyylisen simulaation? virtamittarit, jännitemittarit, vastukset, paristot, lamput kaikki pitäisi toimia oikein. Napista kun painaa niin kytkentäkaavio pitäisi näkyä myös." ja "älä vielä mieti mihin se sijoitetaan, mutta tee se simulaatio. Pariston sisäistä resistanssia pitää voida muuttaa. Lampun resistanssi = voisi olla ideaali / todellinen kytkin. Mittarien resistanssi s.e. Jännitemittarilla iso resistanssi ja virtamittarilla pieni resistanssi (mahd. oikosulkukytkentä)".
+- 72.1 (tämä PR): simulaatio omassa kansiossaan `assets/sims/fy6/virtapiirilabra/` (laskentamalli `model.js`, testit `tests/models/virtapiirilabra.test.js`, käyttöliittymä, erillinen kokeilusivu). Ei tule sivustolle: mikään luku ei käytä kansiota, eikä `build.py` julkaise sitä.
+- 72.2 Sijoitus sivustoon: opettaja päättää paikan (oma sivu muuttaa simulaatiogallerian päätöstä K9, 2026-11-15: simulaatioilla ei ole omia sivuja). Jaettu muutos (`build.py`, `lang/`), yksin; tekstit `lang/fi.json`:iin, käännökset, selaintesti CI:hin, katselmoinnit.
