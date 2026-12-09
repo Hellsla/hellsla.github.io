@@ -154,7 +154,7 @@
    "choices": [
     {
      "text": "$10^{2}\\,\\text{m/s}$",
-     "feedback": "Error: the speed was calculated as the radius divided by the time, forgetting $2\\pi$: $v \\approx 6.4\\cdot10^{6}\\,\\text{m} / 86\\,400\\,\\text{s} \\approx 74\\,\\text{m/s}$. The distance in one turn is the circumference $2\\pi r$, not the radius."
+     "feedback": "Error: the speed was calculated as the radius divided by the time, forgetting $2\\pi$: $v \\approx 74\\,\\text{m/s}$. The distance in one turn is the circumference $2\\pi r$, not the radius."
     },
     {
      "text": "$10^{3}\\,\\text{m/s}$",
@@ -163,11 +163,11 @@
     },
     {
      "text": "$10^{4}\\,\\text{m/s}$",
-     "feedback": "Error: the period was taken as $1\\,\\text{h}$ instead of $24\\,\\text{h}$, giving $v = 2\\pi \\cdot 6378\\,\\text{km}/3600\\,\\text{s} \\approx 11\\,100\\,\\text{m/s}$. The Earth does not turn once in an hour."
+     "feedback": "Error: the period was taken as $1\\,\\text{h}$ instead of $24\\,\\text{h}$, giving $v \\approx 11\\,100\\,\\text{m/s}$. The Earth does not turn once in an hour."
     },
     {
      "text": "$10^{6}\\,\\text{m/s}$",
-     "feedback": "Error: the circumference $4.0\\cdot10^{7}\\,\\text{m}$ was divided by $24$ instead of by the time converted to seconds, $86\\,400\\,\\text{s}$, giving $v \\approx 1.7\\cdot10^{6}\\,\\text{m/s}$. Hours must be converted to seconds."
+     "feedback": "Error: the circumference $4.0\\cdot10^{7}\\,\\text{m}$ was divided by $24$ instead of by the time converted to seconds, $86\\,400\\,\\text{s}$, giving $v \\approx 1{D}7\\cdot10^{{6}}\\,\\text{{m/s}}$. Hours must be converted to seconds."
     }
    ]
   }

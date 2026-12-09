@@ -154,7 +154,7 @@
    "choices": [
     {
      "text": "$10^{2}\\,\\text{m/s}$",
-     "feedback": "Virhe: ratanopeudeksi on laskettu säde jaettuna ajalla, jolloin $2\\pi$ unohtuu: $v \\approx 6{,}4\\cdot10^{6}\\,\\text{m} / 86\\,400\\,\\text{s} \\approx 74\\,\\text{m/s}$. Matka yhdellä kierroksella on kehä $2\\pi r$, ei säde."
+     "feedback": "Virhe: ratanopeudeksi on laskettu säde jaettuna ajalla, jolloin $2\\pi$ unohtuu: $v \\approx 74\\,\\text{m/s}$. Matka yhdellä kierroksella on kehä $2\\pi r$, ei säde."
     },
     {
      "text": "$10^{3}\\,\\text{m/s}$",
@@ -163,11 +163,11 @@
     },
     {
      "text": "$10^{4}\\,\\text{m/s}$",
-     "feedback": "Virhe: kierrosajaksi on otettu $1\\,\\text{h}$ eikä $24\\,\\text{h}$, jolloin $v = 2\\pi \\cdot 6378\\,\\text{km}/3600\\,\\text{s} \\approx 11\\,100\\,\\text{m/s}$. Maa ei pyörähdä tunnissa."
+     "feedback": "Virhe: kierrosajaksi on otettu $1\\,\\text{h}$ eikä $24\\,\\text{h}$, jolloin $v \\approx 11\\,100\\,\\text{m/s}$. Maa ei pyörähdä tunnissa."
     },
     {
      "text": "$10^{6}\\,\\text{m/s}$",
-     "feedback": "Virhe: kehä $4{,}0\\cdot10^{7}\\,\\text{m}$ on jaettu luvulla $24$ eikä sekunneiksi muunnetulla ajalla $86\\,400\\,\\text{s}$, jolloin $v \\approx 1{,}7\\cdot10^{6}\\,\\text{m/s}$. Tunnit pitää muuntaa sekunneiksi."
+     "feedback": "Virhe: kehä $4{,}0\\cdot10^{7}\\,\\text{m}$ on jaettu luvulla $24$ eikä sekunneiksi muunnetulla ajalla $86\\,400\\,\\text{s}$, jolloin $v \\approx 1{D}7\\cdot10^{{6}}\\,\\text{{m/s}}$. Tunnit pitää muuntaa sekunneiksi."
     }
    ]
   }

@@ -350,13 +350,13 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0.3333\,\tfrac{1}{\text{s}} \\ &\quad \cd
 **Principle:** As the Earth turns, the person moves along a circle whose radius is the Earth's radius $r$, and one turn takes a day $T$. The speed is the circumference divided by the period, $v = \dfrac{2\pi r}{T}$.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
-**Assumptions.** $r = 6378\,\text{km} = 6.378\cdot10^{6}\,\text{m}$ (MAFY, equatorial radius). $T = 24\,\text{h} = 24 \cdot 3600\,\text{s} = 86\,400\,\text{s}$ (given; the sidereal day $86\,164\,\text{s}$ would give $465\,\text{m/s}$).
+**Assumptions.** $r = 6378\,\text{km} = 6.378\cdot10^{6}\,\text{m}$ (MAFY, equatorial radius). $T = 24\,\text{h}$, so $T = 86\,400\,\text{s}$ (given; the sidereal day $86\,164\,\text{s}$ would give $465\,\text{m/s}$).
 
 **Formula in symbols.** $v = \dfrac{2\pi r}{T}$.
 
 **Estimate in your head.** $2\pi r \approx 6 \cdot 6.4\cdot10^{6}\,\text{m} \approx 4\cdot10^{7}\,\text{m}$ and $T \approx 9\cdot10^{4}\,\text{s}$, so $v \approx 4.4\cdot10^{2}\,\text{m/s}$, that is about $10^{3}\,\text{m/s}$.
 
-**Closer calculation.** $v = \dfrac{2\pi \cdot 6.378\cdot10^{6}\,\text{m}}{86\,400\,\text{s}} = 464\,\text{m/s} = 4.6\cdot10^{2}\,\text{m/s}$. The factor $4.6$ is above $3$, so the order of magnitude is $10^{3}\,\text{m/s}$.
+**Closer calculation.** $$\begin{aligned}v &= \dfrac{2\pi r}{T} \\ &= \dfrac{2\pi \cdot 6.378\cdot10^{6}\,\text{m}}{86\,400\,\text{s}} \\ &= 464\,\text{m/s}\end{aligned}$$ So $v = 4.6\cdot10^{2}\,\text{m/s}$. The factor $4.6$ is above $3$, so the order of magnitude is $10^{3}\,\text{m/s}$.
 
 **Answer:** $10^{3}\,\text{m/s}$.
 

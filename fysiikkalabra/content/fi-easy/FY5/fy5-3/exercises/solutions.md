@@ -318,13 +318,13 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0{,}3333\,\tfrac{1}{\text{s}} \\ &\quad \
 **Periaate:** Maan pyöriessä ihminen kulkee ympyrärataa, jonka säde on Maan säde $r$, ja kierros kestää vuorokauden $T$. Ratanopeus on siis kehä jaettuna kierrosajalla, $v = \dfrac{2\pi r}{T}$.
 **Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
 
-**Oletukset.** $r = 6378\,\text{km} = 6{,}378\cdot10^{6}\,\text{m}$ (MAFY, päiväntasaajan säde). $T = 24\,\text{h} = 24 \cdot 3600\,\text{s} = 86\,400\,\text{s}$ (annettu; tähtivuorokausi $86\,164\,\text{s}$ antaisi $465\,\text{m/s}$).
+**Oletukset.** $r = 6378\,\text{km} = 6{,}378\cdot10^{6}\,\text{m}$ (MAFY, päiväntasaajan säde). $T = 24\,\text{h}$, joten $T = 86\,400\,\text{s}$ (annettu; tähtivuorokausi $86\,164\,\text{s}$ antaisi $465\,\text{m/s}$).
 
 **Kaava symbolein.** $v = \dfrac{2\pi r}{T}$.
 
 **Arvio päässä.** $2\pi r \approx 6 \cdot 6{,}4\cdot10^{6}\,\text{m} \approx 4\cdot10^{7}\,\text{m}$ ja $T \approx 9\cdot10^{4}\,\text{s}$, joten $v \approx 4{,}4\cdot10^{2}\,\text{m/s}$, siis noin $10^{3}\,\text{m/s}$.
 
-**Tarkempi lasku.** $v = \dfrac{2\pi \cdot 6{,}378\cdot10^{6}\,\text{m}}{86\,400\,\text{s}} = 464\,\text{m/s} = 4{,}6\cdot10^{2}\,\text{m/s}$. Kerroin $4{,}6$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{m/s}$.
+**Tarkempi lasku.** $$\begin{aligned}v &= \dfrac{2\pi r}{T} \\ &= \dfrac{2\pi \cdot 6{,}378\cdot10^{6}\,\text{m}}{86\,400\,\text{s}} \\ &= 464\,\text{m/s}\end{aligned}$$ Siis $v = 4{,}6\cdot10^{2}\,\text{m/s}$. Kerroin $4{,}6$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{m/s}$.
 
 **Vastaus:** $10^{3}\,\text{m/s}$.
 
