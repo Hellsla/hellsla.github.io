@@ -328,3 +328,22 @@ P &= 4\pi \cdot (4.0\,\text{m})^2 \\
 &= 5.05\,\text{mW}
 \end{aligned}
 $$, which differs by less than $1\,\%$ from the first (reading accuracy). The power is small, as for a small loudspeaker: the electric power is many times greater because only a small part of it becomes sound.
+
+## fy5-15-L2-10
+**Asked:** the order of magnitude of the intensity $I$ at the listener, in $\text{W/m}^2$.
+**Principle:** The sound power of a point-like source spreads evenly over a sphere whose radius is the distance from the source. Intensity is power per area, so $I = \dfrac{P}{4\pi r^2}$. An order-of-magnitude estimate only needs the power and the area to be of the right power of ten.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Sound power $P = 1.0\,\text{mW} = 1.0\cdot10^{-3}\,\text{W}$ (given). Distance $r \approx 10\,\text{m}$ (given; reasonable range $8\ldots12\,\text{m}$). The sound is neither reflected nor absorbed (given).
+
+**Conversion.** Not needed: the power is in watts and the distance in metres.
+
+**Formula in symbols.** $I = \dfrac{P}{A}$ and for a sphere $A = 4\pi r^2$, so $I = \dfrac{P}{4\pi r^2}$.
+
+**Estimate in your head.** $A = 4\pi r^2 \approx 12.6 \cdot 100\,\text{m}^2 \approx 10^{3}\,\text{m}^2$, and $I \approx 10^{-3}\,\text{W} / 10^{3}\,\text{m}^2 = 10^{-6}\,\text{W/m}^2$.
+
+**Closer calculation.** $I = \dfrac{1.0\cdot10^{-3}\,\text{W}}{4\pi \cdot (10\,\text{m})^2} = 7.96\cdot10^{-7}\,\text{W/m}^2$. The factor $7.96$ is greater than $3$, so the value is closer to $10^{-6}$ than to $10^{-7}$ and the order of magnitude is $10^{-6}\,\text{W/m}^2$.
+
+**Answer:** $10^{-6}\,\text{W/m}^2$; reasoning: the power spreads over a sphere, $I = P/(4\pi r^2)$, and the distance is substituted in metres.
+
+**Reasonableness:** At a distance of $8\ldots12\,\text{m}$ the intensity is $5.5\cdot10^{-7}\ldots1.2\cdot10^{-6}\,\text{W/m}^2$, always the same order of magnitude $10^{-6}\,\text{W/m}^2$. The intensity level would be $10\,\text{dB} \cdot \lg\dfrac{7.96\cdot10^{-7}}{1.0\cdot10^{-12}} \approx 59\,\text{dB}$, about that of ordinary speech, which fits a speaker of about a milliwatt.

@@ -309,3 +309,22 @@ P &= 4\pi \cdot (4{,}0\,\text{m})^2 \\
 &= 5{,}05\,\text{mW}
 \end{aligned}
 $$, mikä poikkeaa alle $1\,\%$ ensimmäisestä (lukemistarkkuus). Teho on pieni, kuten pienellä kaiuttimella: sähköteho on moninkertainen, koska vain pieni osa siitä muuttuu ääneksi.
+
+## fy5-15-L2-10
+**Kysytty:** intensiteetin $I$ suuruusluokka kuuntelijan kohdalla, yksikkö $\text{W/m}^2$.
+**Periaate:** Pistemäisen lähteen ääniteho leviää tasaisesti pallopinnalle, jonka säde on etäisyys lähteestä. Intensiteetti on teho pinta-alaa kohti, joten $I = \dfrac{P}{4\pi r^2}$. Suuruusluokan arvioimiseen riittää, että teho ja ala ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Ääniteho $P = 1{,}0\,\text{mW} = 1{,}0\cdot10^{-3}\,\text{W}$ (annettu). Etäisyys $r \approx 10\,\text{m}$ (annettu; järkevä väli $8\ldots12\,\text{m}$). Ääni ei heijastu eikä vaimene (annettu).
+
+**Muunnos.** Ei tarvita: teho on watteina ja etäisyys metreinä.
+
+**Kaava symbolein.** $I = \dfrac{P}{A}$ ja pallopinnalle $A = 4\pi r^2$, joten $I = \dfrac{P}{4\pi r^2}$.
+
+**Arvio päässä.** $A = 4\pi r^2 \approx 12{,}6 \cdot 100\,\text{m}^2 \approx 10^{3}\,\text{m}^2$, ja $I \approx 10^{-3}\,\text{W} / 10^{3}\,\text{m}^2 = 10^{-6}\,\text{W/m}^2$.
+
+**Tarkempi lasku.** $I = \dfrac{1{,}0\cdot10^{-3}\,\text{W}}{4\pi \cdot (10\,\text{m})^2} = 7{,}96\cdot10^{-7}\,\text{W/m}^2$. Kerroin $7{,}96$ on yli $3$, joten luku on lähempänä potenssia $10^{-6}$ kuin potenssia $10^{-7}$ ja suuruusluokka on $10^{-6}\,\text{W/m}^2$.
+
+**Vastaus:** $10^{-6}\,\text{W/m}^2$; perustelu: teho leviää pallopinnalle, $I = P/(4\pi r^2)$, ja etäisyys sijoitetaan metreinä.
+
+**Järkevyys:** Etäisyydellä $8\ldots12\,\text{m}$ intensiteetti on $5{,}5\cdot10^{-7}\ldots1{,}2\cdot10^{-6}\,\text{W/m}^2$ eli aina sama suuruusluokka $10^{-6}\,\text{W/m}^2$. Intensiteettitaso olisi $10\,\text{dB} \cdot \lg\dfrac{7{,}96\cdot10^{-7}}{1{,}0\cdot10^{-12}} \approx 59\,\text{dB}$, joka vastaa tavallista puhetta, ja se sopii noin milliwatin kaiuttimelle.

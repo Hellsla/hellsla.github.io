@@ -346,3 +346,20 @@ In addition, the law in this form assumes that the mass of the planet is negligi
 **Reasonableness:** Mars is about $1.5$ times as far from the Sun as the Earth, and its orbital period $687.1\,\text{d} : 365.2\,\text{d} \approx 1.9$ years is the known length of the Martian year.
 
 The slope fits the model too. In SI units $k = 0.0398 \cdot \dfrac{(8.64 \cdot 10^{7}\,\text{s})^2}{(10^{11}\,\text{m})^3} = 2.97 \cdot 10^{-19}\,\text{s}^2/\text{m}^3$. The mass of the Sun comes out as $M = \dfrac{4\pi^2}{\gamma k} = 1.99 \cdot 10^{30}\,\text{kg}$. It is the table value of the mass of the Sun.
+
+## fy5-6-L1-12
+**Asked:** the order of magnitude of the gravitational force $F$ that the Earth exerts on the Moon.
+**Principle:** The Earth's gravitational force acts on the Moon, with magnitude $F = \gamma\dfrac{Mm}{r^2}$. For an order of magnitude it is enough that each factor has the right power of ten and the distance is in metres.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** All values are given: $M = 5.97 \cdot 10^{24}\,\text{kg}$, $m = 7.346 \cdot 10^{22}\,\text{kg}$ (MAFY, Solar System), $r = 384\,400\,\text{km} = 3.844 \cdot 10^{8}\,\text{m}$. The orbit is taken as a circle, so the distance stays the same.
+
+**Formula in symbols.** $F = \gamma\dfrac{Mm}{r^2}$.
+
+**Estimate in your head.** Round $\gamma \approx 7 \cdot 10^{-11}$, $M \approx 6 \cdot 10^{24}$, $m \approx 7 \cdot 10^{22}$ and $r \approx 4 \cdot 10^{8}$. The factors are $7 \cdot 6 \cdot 7 : 16 \approx 18$ and the powers of ten $10^{-11+24+22-16} = 10^{19}$, so $F \approx 1.8 \cdot 10^{20}\,\text{N}$, about $10^{20}\,\text{N}$.
+
+**Closer calculation.** $F = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \cdot \dfrac{5.97 \cdot 10^{24}\,\text{kg} \cdot 7.346 \cdot 10^{22}\,\text{kg}}{(3.844 \cdot 10^{8}\,\text{m})^2} = 1.98 \cdot 10^{20}\,\text{N}$. The factor $1.98$ is below $3$, so the order of magnitude is $10^{20}\,\text{N}$.
+
+**Answer:** $10^{20}\,\text{N}$.
+
+**Reasonableness:** With rounded values ($M = 5.9\ldots6.0 \cdot 10^{24}\,\text{kg}$, $m = 7.3\ldots7.4 \cdot 10^{22}\,\text{kg}$, $r = 3.8\ldots3.9 \cdot 10^{8}\,\text{m}$) the result is $1.89\ldots2.05 \cdot 10^{20}\,\text{N}$, always the same order of magnitude. Check from the circular motion: $F = m\dfrac{v^2}{r} = 7.346 \cdot 10^{22}\,\text{kg} \cdot \dfrac{(1020\,\text{m/s})^2}{3.844 \cdot 10^{8}\,\text{m}} = 1.99 \cdot 10^{20}\,\text{N}$, the same.

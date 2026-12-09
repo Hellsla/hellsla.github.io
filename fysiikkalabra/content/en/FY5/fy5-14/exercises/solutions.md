@@ -312,3 +312,22 @@ In a reliable study the same piece is played at the same loudness in both tuning
 
 There are enough participants for a difference to stand out statistically from random variation, and the result is peer reviewed and repeated by independent groups.
 **Limits of the model and the data:** The speed of sound depends on the temperature of the air, so the wavelengths change slightly with temperature, the frequencies do not. The source is a news article that describes the claims and interviews a musician. It is not a study, so on its own it proves the claims neither right nor wrong.
+
+## fy5-14-L1-11
+**Asked:** the order of magnitude of the wavelength $\lambda$ of the sound.
+**Principle:** A wave travels one wavelength in one period, so the speed, frequency and wavelength of a wave are related by $v = f\lambda$. An order-of-magnitude estimate needs only that the frequency and the speed are of the right power of ten.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Frequency $f = 2.0\,\text{kHz} = 2000\,\text{Hz}$ and speed of sound in air $v = 343.4\,\text{m/s}$ (both given; MAFY, $20\,{}^\circ\text{C}$). In colder air the speed is lower, for example $331\,\text{m/s}$ at $0\,{}^\circ\text{C}$.
+
+**Formula in symbols.** $v = f\lambda$, so $\lambda = \dfrac{v}{f}$.
+
+**Conversion.** $2.0\,\text{kHz} = 2.0\cdot10^{3}\,\text{Hz}$.
+
+**Estimate in your head.** $v \approx 3\cdot10^{2}\,\text{m/s}$ and $f \approx 2\cdot10^{3}\,\text{Hz}$ give $\lambda \approx 10^{-1}\,\text{m}$.
+
+**Closer calculation.** $\lambda = \dfrac{343.4\,\text{m/s}}{2.0\cdot10^{3}\,\text{Hz}} = 0.1717\,\text{m} = 1.7\cdot10^{-1}\,\text{m}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{-1}\,\text{m}$.
+
+**Answer:** $10^{-1}\,\text{m}$.
+
+**Reasonableness:** At speeds $331\ldots343.4\,\text{m/s}$ the wavelength is $0.166\ldots0.172\,\text{m}$, always the same order of magnitude. The value is sensible: a sound with a wavelength of about $17\,\text{cm}$ is a high but audible beep, and the highest audible sound ($20\,\text{kHz}$) has a wavelength a tenth of this.

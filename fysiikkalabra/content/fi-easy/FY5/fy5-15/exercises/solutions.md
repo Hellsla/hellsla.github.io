@@ -308,3 +308,22 @@ P &= 4\pi \cdot (4{,}0\,\text{m})^2 \\
 &= 5{,}05\,\text{mW}
 \end{aligned}
 $$, mikä poikkeaa alle $1\,\%$ ensimmäisestä. Ero johtuu lukemistarkkuudesta. Teho on pieni, kuten pienellä kaiuttimella. Sähköteho on moninkertainen, koska vain pieni osa siitä muuttuu ääneksi.
+
+## fy5-15-L2-10
+**Kysytty:** intensiteetin $I$ suuruusluokka kuuntelijan kohdalla, yksikkö $\text{W/m}^2$.
+**Periaate:** Pistemäisen lähteen ääniteho leviää tasaisesti pallon pinnalle. Pallon säde on etäisyys lähteestä. Intensiteetti on teho pinta-alaa kohti, joten $I = \dfrac{P}{4\pi r^2}$. Suuruusluokkaa arvioidessa riittää, että teho ja ala ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Ääniteho on $P = 1{,}0\,\text{mW} = 1{,}0\cdot10^{-3}\,\text{W}$ (annettu). Etäisyys on $r \approx 10\,\text{m}$ (annettu). Järkevä väli on $8\ldots12\,\text{m}$. Ääni ei heijastu eikä vaimene (annettu).
+
+**Muunnos.** Ei tarvita: teho on watteina ja etäisyys metreinä.
+
+**Kaava symbolein.** $I = \dfrac{P}{A}$. Pallon pinnalle $A = 4\pi r^2$, joten $I = \dfrac{P}{4\pi r^2}$.
+
+**Arvio päässä.** $A = 4\pi r^2 \approx 12{,}6 \cdot 100\,\text{m}^2 \approx 10^{3}\,\text{m}^2$. Siksi $I \approx 10^{-3}\,\text{W} / 10^{3}\,\text{m}^2 = 10^{-6}\,\text{W/m}^2$.
+
+**Tarkempi lasku.** $I = \dfrac{1{,}0\cdot10^{-3}\,\text{W}}{4\pi \cdot (10\,\text{m})^2} = 7{,}96\cdot10^{-7}\,\text{W/m}^2$. Kerroin $7{,}96$ on yli $3$. Luku on siis lähempänä potenssia $10^{-6}$ kuin potenssia $10^{-7}$. Suuruusluokka on $10^{-6}\,\text{W/m}^2$.
+
+**Vastaus:** $10^{-6}\,\text{W/m}^2$. Perustelu: teho leviää pallon pinnalle, $I = P/(4\pi r^2)$. Etäisyys sijoitetaan metreinä.
+
+**Järkevyys:** Etäisyydellä $8\ldots12\,\text{m}$ intensiteetti on $5{,}5\cdot10^{-7}\ldots1{,}2\cdot10^{-6}\,\text{W/m}^2$. Suuruusluokka on aina sama, $10^{-6}\,\text{W/m}^2$. Intensiteettitaso olisi $10\,\text{dB} \cdot \lg\dfrac{7{,}96\cdot10^{-7}}{1{,}0\cdot10^{-12}} \approx 59\,\text{dB}$. Se vastaa tavallista puhetta ja sopii noin milliwatin kaiuttimelle.

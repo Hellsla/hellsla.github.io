@@ -316,6 +316,57 @@
       "answer": 5.0,
       "unit": "mW",
       "tolerance": 0.04
+    },
+    {
+      "id": "fy5-15-L2-10",
+      "level": 2,
+      "text": "A point-like speaker radiates sound evenly in all directions, and the sound is neither reflected nor absorbed. The speaker's sound power is $1.0\\,\\text{mW}$, and a listener is about $10\\,\\text{m}$ away from it. First estimate in your head the order of magnitude of the intensity at the listener.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-6}\\,\\text{W/m}^2$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-10}\\,\\text{W/m}^2$",
+          "feedback": "This comes from substituting the distance in centimetres ($r = 1000$) while giving the result in $\\text{W/m}^2$: $I \\approx 8\\cdot10^{-11}\\,\\text{W/m}^2$. The area of an intensity is in square metres, so the distance is substituted in metres."
+        },
+        {
+          "text": "$10^{-6}\\,\\text{W/m}^2$",
+          "feedback": "Correct: the area of the sphere is $4\\pi r^2 = 4\\pi \\cdot (10\\,\\text{m})^2 \\approx 10^{3}\\,\\text{m}^2$, so $I \\approx 10^{-3}\\,\\text{W} / 10^{3}\\,\\text{m}^2 = 10^{-6}\\,\\text{W/m}^2$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{-5}\\,\\text{W/m}^2$",
+          "feedback": "This comes from taking the area of the sphere as $r^2 = 100\\,\\text{m}^2$ without the factor $4\\pi$: $10^{-3}\\,\\text{W} / 100\\,\\text{m}^2 = 10^{-5}\\,\\text{W/m}^2$. The area of a sphere is $4\\pi \\approx 12.6$ times larger, about $1260\\,\\text{m}^2$."
+        },
+        {
+          "text": "$10^{-3}\\,\\text{W/m}^2$",
+          "feedback": "This would be the power, not the intensity: $I = P/A$ would give this only if all the power passed through $1\\,\\text{m}^2$. The power spreads over a sphere of about $1260\\,\\text{m}^2$, so the intensity is a thousandth of the power."
+        }
+      ],
+      "reason_prompt": "Which reasoning gives your answer?",
+      "reasons": [
+        {
+          "text": "All the power passes the listener's position, so the intensity equals the sound power.",
+          "feedback": "The power does not pass through a single point but spreads in all directions, so it is divided over a large sphere. Intensity is power per area, $I = P/A$, not the power itself."
+        },
+        {
+          "text": "The power spreads over a sphere, so $I = P/(4\\pi r^2)$, and the distance is substituted in metres.",
+          "feedback": "Correct: the formula $I = P/(4\\pi r^2)$ with the distance in metres gives the order of magnitude $10^{-6}\\,\\text{W/m}^2$.",
+          "correct": true
+        },
+        {
+          "text": "The surface area of a sphere is $r^2$, so the intensity is $P/r^2$.",
+          "feedback": "The surface area of a sphere is $4\\pi r^2$, not $r^2$. The factor $4\\pi \\approx 12.6$ changes the result by more than a factor of ten, so the order of magnitude changes."
+        },
+        {
+          "text": "The distance should be substituted in centimetres, because it is a more precise unit.",
+          "feedback": "A unit is not more or less precise; it has to match the unit $\\text{W/m}^2$. A distance substituted in centimetres would make the area $10^{4}$ times too large."
+        }
+      ]
     }
   ],
   "level3": [

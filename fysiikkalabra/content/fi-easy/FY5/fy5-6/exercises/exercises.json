@@ -138,6 +138,37 @@
       "hints": [
         "Arvo on MAFY-taulukossa kohdassa *Aurinkokunta*."
       ]
+    },
+    {
+      "id": "fy5-6-L1-12",
+      "level": 1,
+      "text": "Kuu kiertää Maata lähes ympyräradalla. Radan säde Maan keskipisteestä on $384\\,400\\,\\text{km}$. Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$, Kuun massa $7{,}346 \\cdot 10^{22}\\,\\text{kg}$ ja $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Arvioi ensin päässä, mikä on voiman suuruusluokka. Suuruusluokka tarkoittaa lähintä kymmenen potenssia. Kuinka suurella gravitaatiovoimalla Maa vetää Kuuta?",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{20}\\,\\text{N}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{18}\\,\\text{N}$",
+          "feedback": "Tulos syntyy, jos radan säde muunnetaan metreiksi väärin ja saadaan $3{,}844 \\cdot 10^{9}\\,\\text{m}$ eikä $3{,}844 \\cdot 10^{8}\\,\\text{m}$. Etäisyys olisi kymmenkertainen. Silloin voima olisi sadasosa, koska $F \\propto \\tfrac{1}{r^2}$. Tulos olisi $1{,}98 \\cdot 10^{18}\\,\\text{N}$."
+        },
+        {
+          "text": "$10^{20}\\,\\text{N}$",
+          "feedback": "Oikein: $F = \\gamma\\dfrac{Mm}{r^2} \\approx 7 \\cdot 10^{-11} \\cdot 6 \\cdot 10^{24} \\cdot 7 \\cdot 10^{22} : (4 \\cdot 10^{8})^2 \\approx 2 \\cdot 10^{20}\\,\\text{N}$. Voima on siis hyvin suuri.",
+          "correct": true
+        },
+        {
+          "text": "$10^{22}\\,\\text{N}$",
+          "feedback": "Tulos syntyy, jos kilometrit muunnetaan metreiksi kertoimella $100$ eikä $1000$. Silloin $r = 3{,}844 \\cdot 10^{7}\\,\\text{m}$. Etäisyys olisi kymmenesosa. Voima olisi satakertainen, koska $F \\propto \\tfrac{1}{r^2}$. Tulos olisi $1{,}98 \\cdot 10^{22}\\,\\text{N}$."
+        },
+        {
+          "text": "$10^{24}\\,\\text{N}$",
+          "feedback": "Tämä on Kuun paino Maan pinnalla: $7{,}346 \\cdot 10^{22}\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 = 7{,}2 \\cdot 10^{23}\\,\\text{N}$. Kuun etäisyydellä gravitaatiokiihtyvyys on kuitenkin vain noin $2{,}7 \\cdot 10^{-3}\\,\\text{m/s}^2$, ei $9{,}81\\,\\text{m/s}^2$."
+        }
+      ]
     }
   ],
   "level2": [

@@ -414,3 +414,20 @@ F_0 &= 850\,\text{kg}\cdot 24.8\,\text{m/s}^2 \\
 \end{aligned}$$
 
 and $21.1\,\text{kN} : 4 = 5.27\,\text{kN}$.
+
+## fy5-5-L2-10
+**Find:** the order of magnitude of the free-fall acceleration $g$ on the surface of the Moon and the reasoning that gives it.
+**Principle:** A spherically symmetric Moon pulls a body on its surface as if its whole mass were at its centre. The gravitational force is $F = \gamma\tfrac{Mm}{R^2}$ and the acceleration of the body is $g = \tfrac{F}{m}$, so the mass $m$ of the body cancels.
+**Model answer:** The estimate is made in the head first and then checked with a more exact calculation.
+
+**Assumptions.** The mass of the Moon is $M = 7.346\cdot10^{22}\,\text{kg}$ and its radius $R = 1737\,\text{km}$ (MAFY, Solar System), $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$. The radius is converted to metres: $R = 1737\,\text{km} = 1.737\cdot10^{6}\,\text{m}$.
+
+**Formula in symbols.** $F = \gamma\tfrac{Mm}{R^2}$ and $F = mg$, so $g = \gamma\tfrac{M}{R^2}$.
+
+**Estimate in the head.** $\gamma \approx 7\cdot10^{-11}$, $M \approx 7\cdot10^{22}\,\text{kg}$ and $R^2 \approx 3\cdot10^{12}\,\text{m}^2$ give $g \approx \tfrac{5\cdot10^{12}}{3\cdot10^{12}}\,\text{m/s}^2 \approx 1.6\,\text{m/s}^2$, so about $10^{0}\,\text{m/s}^2$.
+
+**More exact calculation.** $g = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \cdot \tfrac{7.346\cdot10^{22}\,\text{kg}}{(1.737\cdot10^{6}\,\text{m})^2} = 1.62\,\text{m/s}^2$. The factor $1.6$ is below $3$, so the order of magnitude is $10^{0}\,\text{m/s}^2$.
+
+**Answer:** $10^{0}\,\text{m/s}^2$.
+
+**Reasonableness:** With rounded values ($M = 7.0\ldots7.4\cdot10^{22}\,\text{kg}$, $R = 1.7\ldots1.8\cdot10^{6}\,\text{m}$) the result is $1.4\ldots1.7\,\text{m/s}^2$, always the same order of magnitude. The result is reasonable: the MAFY value $1.622\,\text{m/s}^2$ is about a sixth of the value on the Earth, $9.81\,\text{m/s}^2$, and the Moon has a hundredth of the mass of the Earth but a quarter of its radius.

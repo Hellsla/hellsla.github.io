@@ -156,6 +156,37 @@
       "answer": 1400,
       "unit": "Hz",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy5-14-L1-11",
+      "level": 1,
+      "text": "Pilli soittaa äänen, jonka taajuus on $2{,}0\\,\\text{kHz}$. Ääni etenee ilmassa nopeudella $343{,}4\\,\\text{m/s}$. Arvioi ensin päässä, minkä suuruusluokan aallonpituus äänellä on.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-1}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-3}\\,\\text{m}$",
+          "feedback": "Virhe: aallonpituudeksi on otettu jaksonaika $T = 1/f = 5{,}0\\cdot10^{-4}\\,\\text{s}$. Jaksonaika kertoo ajan sekunteina, ei pituutta metreinä. Aallonpituus on matka, jonka aalto etenee yhdessä jaksossa, $\\lambda = vT$."
+        },
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "Virhe: kilo on luettu kymmenentuhatta kertaa, $2{,}0\\,\\text{kHz} = 2{,}0\\cdot10^{4}\\,\\text{Hz}$. Silloin $\\lambda = 343{,}4/(2{,}0\\cdot10^{4}) \\approx 1{,}7\\cdot10^{-2}\\,\\text{m}$. Kilo tarkoittaa tuhatta: $1\\,\\text{kHz} = 10^{3}\\,\\text{Hz}$."
+        },
+        {
+          "text": "$10^{-1}\\,\\text{m}$",
+          "feedback": "Oikein: $\\lambda = v/f \\approx 340\\,\\text{m/s} / 2000\\,\\text{Hz} \\approx 0{,}17\\,\\text{m}$. Se on muutama kymmenen senttimetriä.",
+          "correct": true
+        },
+        {
+          "text": "$10^{2}\\,\\text{m}$",
+          "feedback": "Virhe: taajuudeksi on otettu $2{,}0\\,\\text{Hz}$, eli kilo on unohtunut. Silloin $\\lambda = 343{,}4/2{,}0 \\approx 1{,}7\\cdot10^{2}\\,\\text{m}$. Se on tuhat kertaa liian pitkä, eikä sellainen aalto mahtuisi huoneeseen."
+        }
+      ]
     }
   ],
   "level2": [

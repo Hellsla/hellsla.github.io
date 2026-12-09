@@ -287,3 +287,15 @@ $v = f\lambda = 1{,}5\,\text{Hz} \cdot 1{,}2\,\text{m}$, eli $v = 1{,}8\,\text{m
 **Sijoitus:** $T = \dfrac{1{,}5\,\text{m}}{3{,}0\,\text{m/s}} = 0{,}50\,\text{s}$
 **Vastaus:** $0{,}50\,\text{s}$, kaksi merkitsevää numeroa kuten nopeudessa $3{,}0\,\text{m/s}$ ja kuvasta luetussa aallonpituudessa $1{,}5\,\text{m}$.
 **Järkevyys:** Taajuus on $f = \tfrac{1}{0{,}50\,\text{s}} = 2{,}0\,\text{Hz}$, ja $f\lambda = 2{,}0\,\text{Hz} \cdot 1{,}5\,\text{m} = 3{,}0\,\text{m/s}$, mikä on annettu nopeus. Puolen sekunnin jaksonaika sopii käsin heiluttamalla tehtävälle aallolle.
+
+## fy5-10-L2-09
+**Annettu:** matalimman kuultavan äänen taajuus $f = 20\,\text{Hz}$, äänen nopeus ilmassa $v = 343{,}4\,\text{m/s}$ (MAFY, $20\,^\circ\text{C}$)
+**Kysytty:** aallonpituuden $\lambda$ suuruusluokka
+**Periaate:** Ääni on aaltoliikettä, ja sen nopeus, taajuus ja aallonpituus liittyvät toisiinsa aaltoliikkeen perusyhtälöllä $v = f\lambda$. Ilmassa nopeus on lähes vakio, joten aallonpituuden suuruusluokan saa jakolaskulla.
+**Mallivastaus:**
+**Kaava symbolein.** $v = f\lambda$, joten $\lambda = \dfrac{v}{f}$.
+**Muunnokset.** Ei tarvita: taajuus on yksikössä $\text{Hz} = 1/\text{s}$ ja nopeus yksikössä $\text{m/s}$.
+**Arvio päässä.** $v \approx 300\,\text{m/s}$ ja $f = 20\,\text{Hz}$ antavat $\lambda \approx 15\,\text{m}$, siis noin $10^{1}\,\text{m}$.
+**Tarkempi lasku.** $\lambda = \dfrac{343{,}4\,\text{m/s}}{20\,\text{Hz}} = 17{,}17\,\text{m} = 1{,}7 \cdot 10^{1}\,\text{m}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{1}\,\text{m}$.
+**Vastaus:** $10^{1}\,\text{m}$.
+**Järkevyys:** Jos matalin taajuus on $16\,\text{Hz}$…$20\,\text{Hz}$ ja nopeus $331{,}5\,\text{m/s}$…$343{,}4\,\text{m/s}$, tulos on $17\,\text{m}$…$21\,\text{m}$, aina sama suuruusluokka. Tulos on järkevä: syvä basso tarvitsee kymmenmetrisen aallon, ja siksi sitä ei saa pienestä kaiuttimesta eikä se kulkeudu ovenraosta kuten korkea ääni.
