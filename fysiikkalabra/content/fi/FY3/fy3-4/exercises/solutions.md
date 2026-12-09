@@ -248,7 +248,7 @@ Luku $9{,}81 \cdot 10^{6}$ on lähempänä arvoa $10^{7}$ kuin arvoa $10^{6}$, j
 
 **Oletukset.** Normaali-ilmanpaine $p = 101\,325\,\text{Pa} = 1{,}01\cdot10^{5}\,\text{Pa}$ (MAFY, Luonnonvakiot). Kämmenen pinta-ala on arviolta $A = 100\,\text{cm}^2$, ääriarvot $70\ldots130\,\text{cm}^2$. Ilmanpaine vaihtelee sään mukaan välillä $95\ldots105\,\text{kPa}$.
 
-**Muunnos.** $A = 100\,\text{cm}^2 = 100\cdot10^{-4}\,\text{m}^2 = 0{,}010\,\text{m}^2$.
+**Muunnos.** $A = 100\,\text{cm}^2 = 100\cdot10^{-4}\,\text{m}^2$, siis $A = 0{,}010\,\text{m}^2$.
 
 **Kaava symbolein.** $p = \tfrac{F}{A}$, joten $F = pA$.
 

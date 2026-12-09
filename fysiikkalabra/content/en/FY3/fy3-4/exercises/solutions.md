@@ -270,7 +270,7 @@ The answer $10^{6}\,\text{Pa}$ corresponds to the depth $100\,\text{m}$ and the 
 
 **Assumptions.** Normal atmospheric pressure $p = 101\,325\,\text{Pa} = 1.01\cdot10^{5}\,\text{Pa}$ (MAFY, Natural constants). The area of the palm is estimated as $A = 100\,\text{cm}^2$, extremes $70\ldots130\,\text{cm}^2$. Air pressure varies with the weather between $95\ldots105\,\text{kPa}$.
 
-**Conversion.** $A = 100\,\text{cm}^2 = 100\cdot10^{-4}\,\text{m}^2 = 0.010\,\text{m}^2$.
+**Conversion.** $A = 100\,\text{cm}^2 = 100\cdot10^{-4}\,\text{m}^2$, so $A = 0.010\,\text{m}^2$.
 
 **Formula in symbols.** $p = \tfrac{F}{A}$, so $F = pA$.
 
