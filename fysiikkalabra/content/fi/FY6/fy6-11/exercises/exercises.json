@@ -122,6 +122,37 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Eristeiden läpilyöntikestävyyksiä*."
       ]
+    },
+    {
+      "id": "fy6-11-L1-10",
+      "level": 1,
+      "text": "Kun riisut villapaidan pimeässä, kipinä hyppää ilman läpi noin $5\\,\\text{mm}$:n matkan. Ilma pettää ja kipinä syntyy MAFY-taulukon mukaan, kun kenttä on noin $3{,}0\\,\\text{kV/mm}$. Arvioi ensin päässä, minkä suuruusluokan jännite kipinään tarvitaan.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{4}\\,\\text{V}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{2}\\,\\text{V}$",
+          "feedback": "Tämä on lähellä kodin pistorasian jännitettä ($230\\,\\text{V}$), joka ei hyppää ilman läpi. Jännite $100\\,\\text{V}$ viiden millimetrin raossa tekisi kentän $100\\,\\text{V} : 5\\,\\text{mm} = 0{,}020\\,\\text{kV/mm}$, sata viisikymmentä kertaa heikomman kuin $3{,}0\\,\\text{kV/mm}$."
+        },
+        {
+          "text": "$10^{3}\\,\\text{V}$",
+          "feedback": "Tämä vaatisi, että ilma pettäisi jo kentällä $1\\,\\text{kV} : 5\\,\\text{mm} = 0{,}2\\,\\text{kV/mm}$, viisitoista kertaa heikommalla kuin läpilyöntikestävyys $3{,}0\\,\\text{kV/mm}$."
+        },
+        {
+          "text": "$10^{4}\\,\\text{V}$",
+          "feedback": "Oikein: ilma pettää kentällä noin $E = 3{,}0\\,\\text{kV/mm}$, joten $U = Ed = 3{,}0\\,\\text{kV/mm} \\cdot 5\\,\\text{mm} = 15\\,\\text{kV}$, noin kymmeniä tuhansia voltteja.",
+          "correct": true
+        },
+        {
+          "text": "$10^{7}\\,\\text{V}$",
+          "feedback": "Tässä millimetrit ovat muuttuneet metreiksi: $3{,}0\\,\\text{MV/m} \\cdot 5\\,\\text{m} = 1{,}5 \\cdot 10^{7}\\,\\text{V}$ olisi salaman kokoluokkaa. Matka on $5\\,\\text{mm} = 5 \\cdot 10^{-3}\\,\\text{m}$."
+        }
+      ]
     }
   ],
   "level2": [

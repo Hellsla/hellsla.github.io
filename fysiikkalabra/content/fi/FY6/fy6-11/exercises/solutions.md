@@ -59,6 +59,23 @@
 **Vastaus:** $7{,}5\,\text{kV}$, kaksi merkitsevää numeroa kuten lähtötiedoissa. Läpilyöntikestävyys $3{,}0\,\text{kV/mm}$ on MAFY-taulukosta (Eristeiden läpilyöntikestävyyksiä).
 **Järkevyys:** Ilmassa kipinä syntyy noin kolmella kilovoltilla millimetriä kohti, joten $2{,}5\,\text{mm}$:n raossa tarvitaan noin $2{,}5 \cdot 3\,\text{kV} \approx 7{,}5\,\text{kV}$. Tulos sopii tähän.
 
+## fy6-11-L1-10
+**Kysytty:** kipinään tarvittavan jännitteen $U$ suuruusluokka.
+**Periaate:** Kipinä syntyy, kun ilman kenttä saavuttaa läpilyöntikestävyyden, ja raossa kenttä on likimain homogeeninen, joten $E = U : d$. Suuruusluokan arvioimiseen riittää, että kenttä ja matka ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Matka $d \approx 5\,\text{mm}$ (annettu; järkevä väli $4\ldots6\,\text{mm}$). Ilman läpilyöntikestävyys $E = 3{,}0\,\text{kV/mm}$ (MAFY, annettu tehtävässä).
+
+**Kaava symbolein.** $E = \dfrac{U}{d}$, joten $U = Ed$.
+
+**Arvio päässä.** $E \approx 3\,\text{kV/mm}$ ja $d \approx 5\,\text{mm}$ antavat $U \approx 15\,\text{kV}$, siis noin $10^{4}\,\text{V}$.
+
+**Tarkempi lasku.** $U = 3{,}0\,\text{kV/mm} \cdot 5\,\text{mm} = 15\,\text{kV} = 1{,}5 \cdot 10^{4}\,\text{V}$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{4}\,\text{V}$.
+
+**Vastaus:** $10^{4}\,\text{V}$.
+
+**Järkevyys:** Matkalla $4\ldots6\,\text{mm}$ jännite on $12\ldots18\,\text{kV}$, aina sama suuruusluokka. Taulukkoarvo koskee homogeenista kenttää. Terävien kohtien, kuten sormen tai langan, lähellä kenttä on paljon voimakkaampi, joten kipinä syntyy pienemmällä jännitteellä, ja luku on yläraja-arvio. Kymmeniä kilovoltteja on silti uskottava suuruus: kipinä tuntuu napsahdukselta, mutta energia on pieni.
+
 ## fy6-11-L2-01
 **Annettu:** levyjen välinen jännite $U = 4{,}5\,\text{kV}$, levyjen etäisyys $d = 9{,}0\,\text{mm}$, pallon varaus $q = 4{,}0\,\text{nC}$
 **Kysytty:** palloon kohdistuva sähköinen voima $F$ millinewtoneina

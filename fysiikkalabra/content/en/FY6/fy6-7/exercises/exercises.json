@@ -356,6 +356,57 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy6-7-L2-10",
+      "level": 2,
+      "text": "The power of a sauna heater is about $8.0\\,\\text{kW}$, and the heater is on for about two hours. Estimate in your head the order of magnitude of the energy the heater uses in that time, in joules.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{8}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{4}\\,\\text{J}$",
+          "feedback": "This comes from putting the time in as seconds: $8000\\,\\text{W} \\cdot 2\\,\\text{s} = 1.6\\cdot10^{4}\\,\\text{J}$. Two hours is $7200\\,\\text{s}$, which makes the result almost three orders of magnitude larger."
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "This comes from converting two hours wrongly to minutes, $2\\,\\text{h} = 120$, and using the number as seconds: $8000\\,\\text{W} \\cdot 120\\,\\text{s} = 9.6\\cdot10^{5}\\,\\text{J}$. An hour has $3600$ seconds, not $60$."
+        },
+        {
+          "text": "$10^{8}\\,\\text{J}$",
+          "feedback": "Correct: $E = Pt = 8.0\\,\\text{kW} \\cdot 2.0\\,\\text{h} = 16\\,\\text{kWh}$ and $16 \\cdot 3.6\\cdot10^{6}\\,\\text{J} = 5.8\\cdot10^{7}\\,\\text{J}$. The factor 5.8 is above $3$, so the order of magnitude is $10^{8}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{11}\\,\\text{J}$",
+          "feedback": "This comes from taking the prefix kilo twice: $8.0\\,\\text{kW}$ is written as $8.0\\cdot10^{6}\\,\\text{W}$, which gives $8.0\\cdot10^{6}\\,\\text{W} \\cdot 7200\\,\\text{s} = 5.8\\cdot10^{10}\\,\\text{J}$. Kilo means the factor $10^{3}$ only once."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "Multiply the power and the time, $8.0 \\cdot 2.0 = 16$, and read the result directly as joules.",
+          "feedback": "The product $8.0\\,\\text{kW} \\cdot 2.0\\,\\text{h}$ is $16\\,\\text{kWh}$, not $16\\,\\text{J}$. It is converted to joules with $1\\,\\text{kWh} = 3.6\\cdot10^{6}\\,\\text{J}$: $16\\,\\text{kWh} = 5.8\\cdot10^{7}\\,\\text{J}$."
+        },
+        {
+          "text": "The energy is $E = Pt$, and kilowatt-hours are converted to joules with $1\\,\\text{kWh} = 3.6\\cdot10^{6}\\,\\text{J}$.",
+          "feedback": "Correct: $E = 16\\,\\text{kWh} = 16 \\cdot 3.6\\cdot10^{6}\\,\\text{J} = 5.8\\cdot10^{7}\\,\\text{J}$, so the order of magnitude is $10^{8}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "Power is energy, so $8.0\\,\\text{kW}$ is $8.0\\cdot10^{3}\\,\\text{J}$.",
+          "feedback": "Power is not energy but energy per unit of time: $8.0\\,\\text{kW} = 8.0\\cdot10^{3}\\,\\text{J/s}$. In two hours, that is $7200\\,\\text{s}$, it delivers $5.8\\cdot10^{7}\\,\\text{J}$."
+        },
+        {
+          "text": "The time must be in seconds, so the heater is on for $2\\,\\text{s}$.",
+          "feedback": "The second is the right unit of time for joules, but two hours is $7200\\,\\text{s}$, not $2\\,\\text{s}$. In two seconds the energy would be only $8000\\,\\text{W} \\cdot 2\\,\\text{s} = 1.6\\cdot10^{4}\\,\\text{J}$."
+        }
+      ]
     }
   ],
   "level3": [

@@ -295,3 +295,20 @@ c) Noin $690\,\text{€}$ ja $880\,\text{€}$, ero noin $190\,\text{€}$; kaks
 
 d) Kompressori käy jaksoissa, joten sen ottoteho käynnin aikana on keskitehoa suurempi. Tämä on esimerkkiratkaisu 15. marraskuuta 2026 poimituilla arvoilla; omalla parillasi luvut ovat toiset.
 **Järkevyys:** Tarkistus: $$\begin{aligned} &0{,}0393\,\text{kW} \cdot 8760\,\text{h} \\ &\approx 344\,\text{kWh} \end{aligned}$$, mikä on mallin A vuosikulutus. Muutaman kymmenen watin keskiteho sopii jääkaapille, jonka kompressori käy vain osan ajasta. Kustannus on noin $$\begin{aligned} &350\,\text{kWh} \cdot 0{,}20\,\text{€/kWh} \\ &= 70\,\text{€} \end{aligned}$$ vuodessa eli noin $700\,\text{€}$ kymmenessä vuodessa, samaa luokkaa kuin lasketut arvot. Todellinen kustannus poikkeaa tästä, koska kulutus kotona riippuu huoneen lämpötilasta ja oven avauksista eikä sähkön hinta pysy kymmentä vuotta samana.
+
+## fy6-7-L2-10
+**Kysytty:** sähkökiukaan jouleina käyttämän energian $E$ suuruusluokka.
+**Periaate:** Teho on energiaa aikayksikössä, joten kiukaan käyttämä energia on teho kertaa aika, $E = Pt$. Kun teho on kilowatteina ja aika tunteina, energia tulee kilowattitunteina, ja joulet saadaan muunnoskertoimesta $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$ (MAFY).
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Teho $P = 8{,}0\,\text{kW}$ (annettu). Aika $t \approx 2{,}0\,\text{h}$ (tehtävässä "noin kaksi tuntia"; järkevä väli $1{,}5\ldots2{,}5\,\text{h}$). Kiuas ottaa koko ajan nimellistehonsa. Muunnos $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$ (MAFY, yksikkömuunnoksia).
+
+**Kaava symbolein.** $E = Pt$.
+
+**Arvio päässä.** $E \approx 8\,\text{kW} \cdot 2\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} \approx 6\cdot10^{7}\,\text{J}$, siis noin $10^{8}\,\text{J}$.
+
+**Tarkempi lasku.** $E = 8{,}0\,\text{kW} \cdot 2{,}0\,\text{h} = 16\,\text{kWh}$ ja $16\,\text{kWh} \cdot 3{,}6\cdot10^{6}\,\tfrac{\text{J}}{\text{kWh}} = 5{,}76\cdot10^{7}\,\text{J} \approx 5{,}8\cdot10^{7}\,\text{J}$. Kerroin 5,8 on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
+
+**Vastaus:** $10^{8}\,\text{J}$; perustelu $E = Pt$ ja $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$.
+
+**Järkevyys:** Ajalla $1{,}5\ldots2{,}5\,\text{h}$ energia on $4{,}3\cdot10^{7}\ldots7{,}2\cdot10^{7}\,\text{J}$, aina sama suuruusluokka $10^{8}\,\text{J}$. Vertailu: tonnin painoisen auton liike-energia nopeudella $100\,\text{km/h} = 27{,}8\,\text{m/s}$ on $\tfrac{1}{2} \cdot 1000\,\text{kg} \cdot (27{,}8\,\text{m/s})^2 \approx 3{,}9\cdot10^{5}\,\text{J}$, joten sauna kuluttaa saman verran kuin noin $150$ tällaisen auton liike-energia. Tämä sopii: kuuma sauna vaatii paljon enemmän energiaa kuin yksi liikkuva auto.

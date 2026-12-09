@@ -59,6 +59,23 @@
 **Vastaus:** $7{,}5\,\text{kV}$. Vastauksessa on kaksi merkitsevää numeroa, kuten lähtötiedoissa. Läpilyöntikestävyys $3{,}0\,\text{kV/mm}$ on MAFY-taulukosta (Eristeiden läpilyöntikestävyyksiä).
 **Järkevyys:** Ilmassa kipinä syntyy noin kolmella kilovoltilla jokaista millimetriä kohti. Raossa, joka on $2{,}5\,\text{mm}$, jännite on noin $2{,}5 \cdot 3\,\text{kV} \approx 7{,}5\,\text{kV}$. Tulos sopii tähän.
 
+## fy6-11-L1-10
+**Kysytty:** kipinään tarvittavan jännitteen $U$ suuruusluokka.
+**Periaate:** Kipinä syntyy, kun kenttä ilmassa kasvaa läpilyöntikestävyyden suuruiseksi. Raossa kenttä on melkein homogeeninen, joten $E = U : d$. Suuruusluokkaa arvioidessa riittää, että kenttä ja matka ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Matka on $d \approx 5\,\text{mm}$ (annettu). Järkevä väli on $4\ldots6\,\text{mm}$. Ilman läpilyöntikestävyys on $E = 3{,}0\,\text{kV/mm}$ (MAFY, annettu tehtävässä).
+
+**Kaava symbolein.** $E = \dfrac{U}{d}$, joten $U = Ed$.
+
+**Arvio päässä.** $E \approx 3\,\text{kV/mm}$ ja $d \approx 5\,\text{mm}$ antavat $U \approx 15\,\text{kV}$. Suuruusluokka on siis noin $10^{4}\,\text{V}$.
+
+**Tarkempi lasku.** $U = 3{,}0\,\text{kV/mm} \cdot 5\,\text{mm} = 15\,\text{kV} = 1{,}5 \cdot 10^{4}\,\text{V}$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{4}\,\text{V}$.
+
+**Vastaus:** $10^{4}\,\text{V}$.
+
+**Järkevyys:** Kun matka on $4\ldots6\,\text{mm}$, jännite on $12\ldots18\,\text{kV}$. Suuruusluokka pysyy samana. Taulukkoarvo koskee homogeenista kenttää. Terävän kohdan, esimerkiksi sormen tai langan, lähellä kenttä on paljon voimakkaampi. Silloin kipinä syntyy pienemmällä jännitteellä, joten luku on yläraja-arvio. Kymmeniä kilovoltteja on silti uskottava: kipinä tuntuu napsahdukselta, mutta sen energia on pieni.
+
 ## fy6-11-L2-01
 **Annettu:** levyjen välinen jännite $U = 4{,}5\,\text{kV}$, levyjen etäisyys $d = 9{,}0\,\text{mm}$, pallon varaus $q = 4{,}0\,\text{nC}$
 **Kysytty:** palloon kohdistuva sähköinen voima $F$ millinewtoneina

@@ -273,3 +273,20 @@ Kondensaattori sopii käyttöön, jossa tarvitaan lyhyen aikaa suuri teho tai no
 Esimerkkejä ovat puhelin, sähköpyörä ja sähköauto.
 **Vastaus:** $72\,\text{mJ}$ eli $0{,}072\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa kuten jännitteessä $12\,\text{V}$. Kapasitanssi $1000\,\mu\text{F}$ on nolliin päättyvä kokonaisluku, ja se tulkitaan tarkaksi. Kun jännite kasvaa kaksinkertaiseksi, energia kasvaa nelinkertaiseksi, noin $0{,}29\,\text{J}$:een.
 **Järkevyys:** Varaus on $Q = CU = 1000 \cdot 10^{-6}\,\text{F} \cdot 12\,\text{V} = 0{,}012\,\text{C}$, ja $\tfrac{1}{2} QU = \tfrac{1}{2} \cdot 0{,}012\,\text{C} \cdot 12\,\text{V} = 0{,}072\,\text{J}$. Tulos on sama. Yksikkö on oikea: $1\,\text{F} \cdot 1\,\text{V}^2 = 1\,\tfrac{\text{C}}{\text{V}} \cdot 1\,\text{V}^2 = 1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$. Energia on pieni akun energiaan verrattuna. Kohdan d) vertailu näyttää sen.
+
+## fy6-13-L1-11
+**Kysytty:** salamavalon kondensaattoriin varastoituneen energian $W$ suuruusluokka.
+**Periaate:** Ladatun kondensaattorin energia on $W = \tfrac{1}{2} C U^2$. Energia riippuu jännitteen neliöstä. Suuruusluokkaa arvioidessa riittää, että kapasitanssi ja jännite ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Kapasitanssi on $C \approx 100\,\mu\text{F} = 10^{-4}\,\text{F}$ ja jännite $U \approx 300\,\text{V}$ (annettu "noin"). Järkevä väli on $C = 90\ldots110\,\mu\text{F}$ ja $U = 270\ldots330\,\text{V}$.
+
+**Kaava symbolein.** $W = \tfrac{1}{2} C U^2$.
+
+**Arvio päässä.** $U^2 \approx 9 \cdot 10^{4}\,\text{V}^2$ ja $C = 10^{-4}\,\text{F}$ antavat $C U^2 \approx 9\,\text{J}$. Puolet siitä on noin $4{,}5\,\text{J}$. Suuruusluokka on siis noin $10^{1}\,\text{J}$.
+
+**Tarkempi lasku.** $W = \tfrac{1}{2} \cdot 10^{-4}\,\text{F} \cdot (300\,\text{V})^2 = 4{,}5\,\text{J}$. Kerroin $4{,}5$ on yli $3$. Siksi suuruusluokka on $10^{1}\,\text{J}$.
+
+**Vastaus:** $10^{1}\,\text{J}$.
+
+**Järkevyys:** Ääriarvoilla $C = 90\ldots110\,\mu\text{F}$ ja $U = 270\ldots330\,\text{V}$ energia on $3{,}3\ldots6{,}0\,\text{J}$. Suuruusluokka on aina sama. Luku on järkevä: omenan ($100\,\text{g}$) nosto metrin korkeuteen vaatii noin $1\,\text{J}$. Salamavalo vapauttaa hetkessä saman verran energiaa kuin muutaman omenan nosto metrin ylös.

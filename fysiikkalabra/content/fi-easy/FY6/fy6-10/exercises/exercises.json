@@ -318,6 +318,57 @@
       "answer": 80.0,
       "unit": "nC",
       "tolerance": 0.06
+    },
+    {
+      "id": "fy6-10-L2-11",
+      "level": 2,
+      "text": "Vetyatomissa elektroni on noin $0{,}53 \\cdot 10^{-10}\\,\\text{m}$ (annettuna $5{,}3 \\cdot 10^{-11}\\,\\text{m}$) etäisyydellä protonista. Arvioi ensin päässä. Minkä suuruusluokan sähköinen voima niiden välillä on?",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-7}\\,\\text{N}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-11}\\,\\text{N}$",
+          "feedback": "Tämä syntyy, jos etäisyys luetaan $5{,}3 \\cdot 10^{-9}\\,\\text{m}$:ksi (nanometrit pikometrien sijaan): silloin $F = k e^2 : r^2 = 8{,}2 \\cdot 10^{-12}\\,\\text{N}$. Etäisyys on $5{,}3 \\cdot 10^{-11}\\,\\text{m}$, sata kertaa pienempi, ja voima on $10^{4}$ kertaa suurempi."
+        },
+        {
+          "text": "$10^{-9}\\,\\text{N}$",
+          "feedback": "Tämä syntyy, jos etäisyyden eksponentti lipsahtaa yhdellä, $r = 5{,}3 \\cdot 10^{-10}\\,\\text{m}$: silloin $F = 8{,}2 \\cdot 10^{-10}\\,\\text{N}$. Etäisyys on kymmenesosa tästä, joten voima on $10^{2}$ kertaa suurempi."
+        },
+        {
+          "text": "$10^{-7}\\,\\text{N}$",
+          "feedback": "Oikein: $F = k\\,\\dfrac{e \\cdot e}{r^2} = 8{,}988 \\cdot 10^{9} \\cdot (1{,}602 \\cdot 10^{-19})^2 : (5{,}3 \\cdot 10^{-11})^2\\,\\text{N} \\approx 8{,}2 \\cdot 10^{-8}\\,\\text{N}$, joka on suuruusluokkaa $10^{-7}\\,\\text{N}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{-3}\\,\\text{N}$",
+          "feedback": "Tämä syntyy, jos etäisyys luetaan $5{,}3 \\cdot 10^{-11}\\,\\text{cm} = 5{,}3 \\cdot 10^{-13}\\,\\text{m}$: silloin $F = 8{,}2 \\cdot 10^{-4}\\,\\text{N}$, joka on suuruusluokkaa $10^{-3}\\,\\text{N}$. Etäisyyden yksikkö on metri, ei senttimetri."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Voima on $F = k e^2 : r$, koska etäisyyttä ei korotettu toiseen potenssiin.",
+          "feedback": "Coulombin laissa etäisyys on toisessa potenssissa, $F = k e^2 : r^2$. Ilman neliötä voima olisi $4{,}4 \\cdot 10^{-18}\\,\\text{N}$, aivan liian pieni eikä edes yksikään vaihtoehdoista."
+        },
+        {
+          "text": "Voima on $F = k e \\cdot e : r^2$: kumpikin varaus on $e$ ja etäisyys metreinä neliöitynä.",
+          "feedback": "Oikein: tästä tulee $F \\approx 8{,}2 \\cdot 10^{-8}\\,\\text{N}$, suuruusluokkaa $10^{-7}\\,\\text{N}$.",
+          "correct": true
+        },
+        {
+          "text": "Voima on painovoimaa, $G m_1 m_2 : r^2$, joka vetää elektronin protoniin.",
+          "feedback": "Hiukkasten välinen painovoima olisi vain $3{,}6 \\cdot 10^{-47}\\,\\text{N}$, noin $10^{39}$ kertaa heikompi kuin sähköinen voima. Painovoima ei pidä atomia koossa."
+        },
+        {
+          "text": "Varaukset otetaan $1\\,\\text{C}$:ksi kumpikin, joten $F = k : r^2$.",
+          "feedback": "Protonin ja elektronin varaus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, ei $1\\,\\text{C}$. Kummallakin $1\\,\\text{C}$:n varauksella voima olisi $3{,}2 \\cdot 10^{30}\\,\\text{N}$."
+        }
+      ]
     }
   ],
   "level3": [

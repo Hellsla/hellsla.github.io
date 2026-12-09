@@ -59,6 +59,23 @@
 **Answer:** $7.5\,\text{kV}$, two significant figures as in the data. The dielectric strength $3.0\,\text{kV/mm}$ is from the MAFY table (Eristeiden läpilyöntikestävyyksiä).
 **Reasonableness:** In air a spark forms at about three kilovolts per millimetre, so a $2.5\,\text{mm}$ gap needs about $2.5 \cdot 3\,\text{kV} \approx 7.5\,\text{kV}$. The result fits this.
 
+## fy6-11-L1-10
+**Asked:** the order of magnitude of the voltage $U$ needed for the spark.
+**Principle:** A spark forms when the field in the air reaches the dielectric strength, and in the gap the field is roughly uniform, so $E = U : d$. For an order of magnitude it is enough that the field and the distance have the right power of ten.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Distance $d \approx 5\,\text{mm}$ (given; a reasonable range is $4\ldots6\,\text{mm}$). Dielectric strength of air $E = 3.0\,\text{kV/mm}$ (MAFY, given in the task).
+
+**Formula in symbols.** $E = \dfrac{U}{d}$, so $U = Ed$.
+
+**Estimate in your head.** $E \approx 3\,\text{kV/mm}$ and $d \approx 5\,\text{mm}$ give $U \approx 15\,\text{kV}$, so about $10^{4}\,\text{V}$.
+
+**Closer calculation.** $U = 3.0\,\text{kV/mm} \cdot 5\,\text{mm} = 15\,\text{kV} = 1.5 \cdot 10^{4}\,\text{V}$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{4}\,\text{V}$.
+
+**Answer:** $10^{4}\,\text{V}$.
+
+**Reasonableness:** For a distance of $4\ldots6\,\text{mm}$ the voltage is $12\ldots18\,\text{kV}$, always the same order of magnitude. The tabulated value is for a uniform field. Near sharp points, such as a finger or a wire, the field is much stronger, so a spark forms at a lower voltage and the figure is an upper estimate. Tens of kilovolts is still believable: the spark feels like a snap, but its energy is small.
+
 ## fy6-11-L2-01
 **Given:** voltage between the plates $U = 4.5\,\text{kV}$, plate distance $d = 9.0\,\text{mm}$, charge of the ball $q = 4.0\,\text{nC}$
 **Find:** the electric force $F$ on the ball in millinewtons

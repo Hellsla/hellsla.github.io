@@ -248,3 +248,15 @@ Tämän kuvaajan kulmakerroin on $\dfrac{\Delta I}{\Delta U}$. Se on resistanssi
 Ohmin laki edellyttää, että johtimen lämpötila pysyy samana. Tämä ehto ei toteudu hehkulampussa. Ideaalisen vastuksen mallissa resistanssi on vakio, joten malli ei kuvaa lamppua. Jokaisessa pisteessä lampun resistanssi on silti suhde $U : I$.
 **Vastaus:** $40{,}0\,\Omega$ on taulukon vastuksen resistanssi. Tuloksessa on kolme merkitsevää numeroa kuten luetuissa arvoissa $15{,}0\,\text{V}$ ja $0{,}375\,\text{A}$. Vastus noudattaa Ohmin lakia. Tehot ovat $0{,}90\,\text{W}$ jännitteellä $6{,}0\,\text{V}$ ja $3{,}60\,\text{W}$ jännitteellä $12{,}0\,\text{V}$.
 **Järkevyys:** Suhde $U : I$ on sama myös muissa pisteissä: $3{,}0\,\text{V} : 0{,}075\,\text{A} = 40\,\Omega$ ja $9{,}0\,\text{V} : 0{,}225\,\text{A} = 40\,\Omega$. Jännite kaksinkertaistuu arvosta $6{,}0\,\text{V}$ arvoon $12{,}0\,\text{V}$. Silloin myös virta kaksinkertaistuu, joten teho nelinkertaistuu: $3{,}60\,\text{W} : 0{,}90\,\text{W} = 4{,}0$. Yksiköt menevät oikein: $\text{V} : \text{A} = \Omega$.
+
+## fy6-3-L2-09
+**Kysytty:** kuparisen jatkojohdon johtimen resistanssin $R$ suuruusluokka.
+**Periaate:** Johtimen resistanssi on $R = \rho l : A$. Tässä $\rho$ on aineen resistiivisyys, $l$ on pituus ja $A$ on poikkipinta-ala. Kaava sopii, koska aine, pituus ja paksuus tunnetaan. Pitkä johdin vastustaa enemmän ja paksu johdin vähemmän.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Kuparin resistiivisyys on $\rho = 1{,}678\cdot10^{-8}\,\Omega\text{m}$ (MAFY). Pituus $l = 100\,\text{m}$ ja ala $A = 1{,}5\,\text{mm}^2$ on annettu. Pituus voi olla $90\ldots110\,\text{m}$. Muunnos: $1\,\text{mm} = 10^{-3}\,\text{m}$, joten $1\,\text{mm}^2 = 10^{-6}\,\text{m}^2$ ja $1{,}5\,\text{mm}^2 = 1{,}5\cdot10^{-6}\,\text{m}^2$.
+**Kaava symbolein.** $R = \rho l : A$.
+**Arvio päässä.** $R \approx 10^{-8}\,\Omega\text{m} \cdot 10^{2}\,\text{m} : (10^{-6}\,\text{m}^2) = 10^{0}\,\Omega$.
+**Tarkempi lasku.** $R = 1{,}678\cdot10^{-8}\,\Omega\text{m} \cdot 100\,\text{m} : (1{,}5\cdot10^{-6}\,\text{m}^2) = 1{,}12\,\Omega$. Kerroin $1{,}12$ on alle $3$, joten suuruusluokka on $10^{0}\,\Omega$.
+**Vastaus:** $10^{0}\,\Omega$; perustelu $R = \rho l : A$ ja ala neliömetreinä.
+**Järkevyys:** Pituudella $90\ldots110\,\text{m}$ tulos on $1{,}0\ldots1{,}2\,\Omega$. Suuruusluokka on aina sama. Jos johtimessa kulkee $10\,\text{A}$, sen yli jää jännite $U = RI = 1{,}12\,\Omega \cdot 10\,\text{A} \approx 11\,\text{V}$. Se on noin $5\,\%$ jännitteestä $230\,\text{V}$. Arvo on järkevä: kupari johtaa hyvin, mutta sadan metrin matkalla häviö huomataan.

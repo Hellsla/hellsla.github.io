@@ -233,3 +233,14 @@ $E = UQ = 3{,}0\,\text{V} \cdot 18\,\text{C} = 54\,\text{J}$
 **Sijoitus:** $Q = 0{,}50\,\text{A}\cdot 40\,\text{s} + \tfrac{1}{2}\cdot 0{,}50\,\text{A}\cdot 60\,\text{s} = 20\,\text{C} + 15\,\text{C} = 35\,\text{C}$, ja $E = 4{,}0\,\text{V}\cdot 35\,\text{C} = 140\,\text{J}$
 **Vastaus:** $140\,\text{J} \approx 1{,}4 \cdot 10^{2}\,\text{J}$, kaksi merkitsevää numeroa kuten luetuissa virroissa ja jännitteessä.
 **Järkevyys:** Jos virta olisi koko $100\,\text{s}$ suurin arvo $0{,}50\,\text{A}$, varaus olisi $50\,\text{C}$ ja energia $200\,\text{J}$. Virta on suurimmasta arvostaan vain osan aikaa, joten tulos $140\,\text{J}$ on pienempi, kuten pitääkin.
+
+## fy6-1-L1-10
+**Kysytty:** johdon poikkileikkauksen läpi $1{,}0\,\text{s}$:ssa kulkevien elektronien lukumäärän $N$ suuruusluokka.
+**Periaate:** Virta on poikkileikkauksen läpi aikayksikössä kulkeva varaus, joten varaus on $Q = It$. Varaus on elektronien lukumäärä kertaa alkeisvaraus, $Q = Ne$, joten lukumäärä saadaan jakamalla varaus alkeisvarauksella.
+**Mallivastaus:** Elektronien lukumäärä saadaan jakamalla kulkenut varaus alkeisvarauksella.
+**Oletukset.** Virta on $I = 10\,\text{mA} = 0{,}010\,\text{A}$ ja aika $t = 1{,}0\,\text{s}$ (annettu). Alkeisvaraus on $e = 1{,}602\cdot10^{-19}\,\text{C}$ (MAFY). Pienen LED-lampun virta voi olla $9{,}5\ldots10{,}5\,\text{mA}$.
+**Kaava symbolein.** $Q = It$ ja $Q = Ne$, joten $N = \dfrac{It}{e}$.
+**Arvio päässä.** $Q \approx 10^{-2}\,\text{A}\cdot1\,\text{s} = 10^{-2}\,\text{C}$ ja $e \approx 1{,}6\cdot10^{-19}\,\text{C}$ antavat $N \approx 10^{-2} : 10^{-19} \approx 10^{17}$.
+**Tarkempi lasku.** $N = \dfrac{0{,}010\,\text{A}\cdot1{,}0\,\text{s}}{1{,}602\cdot10^{-19}\,\text{C}} = 6{,}2\cdot10^{16}$. Kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{17}$.
+**Vastaus:** $10^{17}$.
+**Järkevyys:** Virralla $9{,}5\ldots10{,}5\,\text{mA}$ lukumäärä on $5{,}9\cdot10^{16}\ldots6{,}6\cdot10^{16}$ eli aina sama suuruusluokka. Luku on valtava: siksi virtaa ei mitata elektroneina vaan ampeereina, jossa yksi $\text{A}$ on jo noin $6{,}2\cdot10^{18}$ elektronia sekunnissa.

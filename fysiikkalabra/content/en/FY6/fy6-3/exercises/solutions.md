@@ -324,3 +324,15 @@ In the model of an ideal resistor the resistance is constant, so the model does 
 When the voltage doubles from $6.0\,\text{V}$ to $12.0\,\text{V}$, the current doubles too, so the power becomes four times as large: $3.60\,\text{W} : 0.90\,\text{W} = 4.0$.
 
 The units work out: $\text{V} : \text{A} = \Omega$.
+
+## fy6-3-L2-09
+**Asked:** the order of magnitude of the resistance $R$ of the conductor of a copper extension cable.
+**Principle:** The resistance of a uniform conductor is $R = \rho l : A$, where $\rho$ is the resistivity of the material, $l$ the length and $A$ the cross-section. The formula fits because the material, length and thickness are known. The resistance is directly proportional to the length and inversely proportional to the area.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Resistivity of copper $\rho = 1.678\cdot10^{-8}\,\Omega\text{m}$ (MAFY). The length $l = 100\,\text{m}$ and the area $A = 1.5\,\text{mm}^2$ are given; a reasonable range for the length is $90\ldots110\,\text{m}$. Conversion: $1\,\text{mm} = 10^{-3}\,\text{m}$, so $1\,\text{mm}^2 = 10^{-6}\,\text{m}^2$ and $1.5\,\text{mm}^2 = 1.5\cdot10^{-6}\,\text{m}^2$.
+**Formula in symbols.** $R = \rho l : A$.
+**Estimate in your head.** $R \approx 10^{-8}\,\Omega\text{m} \cdot 10^{2}\,\text{m} : (10^{-6}\,\text{m}^2) = 10^{0}\,\Omega$.
+**Closer calculation.** $R = 1.678\cdot10^{-8}\,\Omega\text{m} \cdot 100\,\text{m} : (1.5\cdot10^{-6}\,\text{m}^2) = 1.12\,\Omega$. The factor $1.12$ is below $3$, so the order of magnitude is $10^{0}\,\Omega$.
+**Answer:** $10^{0}\,\Omega$; reasoning $R = \rho l : A$ with the area in square metres.
+**Reasonableness:** With a length of $90\ldots110\,\text{m}$ the result is $1.0\ldots1.2\,\Omega$, always the same order of magnitude. If the conductor carries $10\,\text{A}$, the voltage drop across it is $U = RI = 1.12\,\Omega \cdot 10\,\text{A} \approx 11\,\text{V}$, about $5\,\%$ of $230\,\text{V}$. The value is sensible: thick copper conducts well, but over a hundred metres the loss is noticeable.

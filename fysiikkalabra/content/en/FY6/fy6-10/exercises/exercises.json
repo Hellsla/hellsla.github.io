@@ -318,6 +318,57 @@
       "answer": 80.0,
       "unit": "nC",
       "tolerance": 0.06
+    },
+    {
+      "id": "fy6-10-L2-11",
+      "level": 2,
+      "text": "In a hydrogen atom the electron is about $0.53 \\cdot 10^{-10}\\,\\text{m}$ (given as $5.3 \\cdot 10^{-11}\\,\\text{m}$) from the proton. Estimate in your head: what order of magnitude is the electric force between them?",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-7}\\,\\text{N}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-11}\\,\\text{N}$",
+          "feedback": "This follows if the distance is read as $5.3 \\cdot 10^{-9}\\,\\text{m}$ (nanometres instead of picometres): then $F = k e^2 : r^2 = 8.2 \\cdot 10^{-12}\\,\\text{N}$. The distance is $5.3 \\cdot 10^{-11}\\,\\text{m}$, one hundredth of that, and the force grows by $10^{4}$ times."
+        },
+        {
+          "text": "$10^{-9}\\,\\text{N}$",
+          "feedback": "This follows if the exponent of the distance is slipped by one, $r = 5.3 \\cdot 10^{-10}\\,\\text{m}$: then $F = 8.2 \\cdot 10^{-10}\\,\\text{N}$. The distance is ten times smaller, so the force is $10^{2}$ times larger."
+        },
+        {
+          "text": "$10^{-7}\\,\\text{N}$",
+          "feedback": "Correct: $F = k\\,\\dfrac{e \\cdot e}{r^2} = 8.988 \\cdot 10^{9} \\cdot (1.602 \\cdot 10^{-19})^2 : (5.3 \\cdot 10^{-11})^2\\,\\text{N} \\approx 8.2 \\cdot 10^{-8}\\,\\text{N}$, which is of the order $10^{-7}\\,\\text{N}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{-3}\\,\\text{N}$",
+          "feedback": "This follows if the distance is read as $5.3 \\cdot 10^{-11}\\,\\text{cm} = 5.3 \\cdot 10^{-13}\\,\\text{m}$: then $F = 8.2 \\cdot 10^{-4}\\,\\text{N}$, which is of the order $10^{-3}\\,\\text{N}$. The unit of the distance is metres, not centimetres."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "The force is $F = k e^2 : r$, because the distance is not squared.",
+          "feedback": "The distance is squared in Coulomb's law, $F = k e^2 : r^2$. Without the square the force would be $4.4 \\cdot 10^{-18}\\,\\text{N}$, a much too small value and not even one of the choices."
+        },
+        {
+          "text": "The force is $F = k e \\cdot e : r^2$: both charges are $e$ and the distance is in metres, squared.",
+          "feedback": "Correct: this gives $F \\approx 8.2 \\cdot 10^{-8}\\,\\text{N}$, of the order $10^{-7}\\,\\text{N}$.",
+          "correct": true
+        },
+        {
+          "text": "The force is gravity, $G m_1 m_2 : r^2$, which pulls the electron to the proton.",
+          "feedback": "Gravity between the particles would be only $3.6 \\cdot 10^{-47}\\,\\text{N}$, about $10^{39}$ times weaker than the electric force. Gravity does not hold the atom together."
+        },
+        {
+          "text": "The charges are taken as $1\\,\\text{C}$ each, so $F = k : r^2$.",
+          "feedback": "The charge of the proton and the electron is $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$, not $1\\,\\text{C}$. With $1\\,\\text{C}$ each the force would be $3.2 \\cdot 10^{30}\\,\\text{N}$."
+        }
+      ]
     }
   ],
   "level3": [

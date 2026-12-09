@@ -373,6 +373,57 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy6-3-L2-09",
+      "level": 2,
+      "text": "The conductor of a copper extension cable has a cross-section of about $1.5\\,\\text{mm}^2$ and a length of about $100\\,\\text{m}$ (one wire, one way). First estimate in your head the order of magnitude of the resistance of this conductor.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{0}\\,\\Omega$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-3}\\,\\Omega$",
+          "feedback": "This results if $1\\,\\text{mm}^2$ is converted to $10^{-3}\\,\\text{m}^2$. Then $A = 1.5\\cdot10^{-3}\\,\\text{m}^2$ and $R \\approx 1.1\\cdot10^{-3}\\,\\Omega$. A square millimetre, however, is $(10^{-3}\\,\\text{m})^2 = 10^{-6}\\,\\text{m}^2$: the factor of the length unit must be squared."
+        },
+        {
+          "text": "$10^{0}\\,\\Omega$",
+          "feedback": "Correct: $R = \\rho l : A \\approx 1.7\\cdot10^{-8}\\,\\Omega\\text{m} \\cdot 100\\,\\text{m} : (1.5\\cdot10^{-6}\\,\\text{m}^2) \\approx 1\\,\\Omega$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{2}\\,\\Omega$",
+          "feedback": "This would need an area of $1.5\\cdot10^{-8}\\,\\text{m}^2$, that is $1\\,\\text{mm}^2 = 10^{-8}\\,\\text{m}^2$, giving $R \\approx 112\\,\\Omega$. The error arises if a millimetre is converted to metres with the factor $10^{-4}$ instead of $10^{-3}$ before squaring."
+        },
+        {
+          "text": "$10^{4}\\,\\Omega$",
+          "feedback": "This would need an area of $1.5\\cdot10^{-10}\\,\\text{m}^2$, giving $R \\approx 1.1\\cdot10^{4}\\,\\Omega$. Then $1\\,\\text{mm}^2$ would be $10^{-10}\\,\\text{m}^2$ and the wire would be only about $10\\,\\mu\\text{m}$ thick, thinner than a hair. The conductor of an ordinary extension cable is much thicker."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "The resistance of a metal is always equal to its resistivity $\\rho$, so $R \\approx 10^{-8}\\,\\Omega$.",
+          "feedback": "Resistivity $\\rho$ is a property of the material, and its unit is $\\Omega\\text{m}$. The resistance of a conductor is $R = \\rho l : A$, so it also depends on the length and the cross-section."
+        },
+        {
+          "text": "The resistance is $R = \\rho l : A$, and the area $1.5\\,\\text{mm}^2 = 1.5\\cdot10^{-6}\\,\\text{m}^2$ is converted to square metres before the calculation.",
+          "feedback": "Correct: the formula $R = \\rho l : A$ with the area in square metres gives the order of magnitude $10^{0}\\,\\Omega$.",
+          "correct": true
+        },
+        {
+          "text": "The resistance does not depend on the length of the conductor, only on the material and the thickness.",
+          "feedback": "A longer conductor is like many short ones in a row, so the resistance is directly proportional to the length: $R = \\rho l : A$. A hundred metres resists a hundred times as much as one metre."
+        },
+        {
+          "text": "The resistance is calculated with $R = \\rho l : A$, taking $1\\,\\text{mm}^2$ to be $10^{-3}\\,\\text{m}^2$.",
+          "feedback": "The formula is right but the conversion is not: $1\\,\\text{mm}^2 = (10^{-3}\\,\\text{m})^2 = 10^{-6}\\,\\text{m}^2$. With the wrong conversion the result would be $10^{-3}\\,\\Omega$."
+        }
+      ]
     }
   ],
   "level3": [
