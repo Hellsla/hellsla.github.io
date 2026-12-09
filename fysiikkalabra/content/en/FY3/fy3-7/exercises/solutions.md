@@ -412,7 +412,7 @@ Steam that hits the skin condenses on the surface of the skin and gives this lar
 
 **Answer:** $10^{6}\,\text{J}$.
 
-**Reasonableness:** For a bag mass of $1.5\ldots3.0\,\text{kg}$ the quantity of heat is $5.0 \cdot 10^{5}\,\text{J}$ … $1.0 \cdot 10^{6}\,\text{J}$, always the same order of magnitude $10^{6}\,\text{J}$. The same energy would warm $2.0\,\text{kg}$ of water by about $80\,\text{K}$, since $\Delta T = \dfrac{Q}{cm}$ and $cm = 4.19\,\text{kJ/(kg}\cdot\text{K)} \cdot 2.0\,\text{kg}$, so $cm = 8.4\,\text{kJ/K}$. So melting the ice takes as much energy as warming the same amount of water by about $80\,\text{K}$.
+**Reasonableness:** For a bag mass of $1.5\ldots3.0\,\text{kg}$ the quantity of heat is $5.0 \cdot 10^{5}\,\text{J}$ … $1.0 \cdot 10^{6}\,\text{J}$, always the same order of magnitude $10^{6}\,\text{J}$. The same energy would warm $2.0\,\text{kg}$ of water by about $80\,\text{K}$, since $\Delta T = \dfrac{Q}{cm}$ and $c = 4.19\,\text{kJ/(kg}\cdot\text{K)}$ and $m = 2.0\,\text{kg}$, so $c m = 8.4\,\text{kJ/K}$. So melting the ice takes as much energy as warming the same amount of water by about $80\,\text{K}$.
 
 ## fy3-7-L2-09
 **Given:** mass of the ice $m = 0.60\,\text{kg}$; the initial temperature of the ice $-16\,{}^\circ\text{C}$; the $(Q,T)$ graph
