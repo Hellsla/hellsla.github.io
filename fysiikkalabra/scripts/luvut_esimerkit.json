@@ -1,0 +1,19 @@
+{
+  "_about": "Luvut-sivun esimerkit (työjono 73.1): yksi nimetty tehtävä per tyyppi, vain julkaistuista tehtäväjoukoista (suomi ja englanti); ei satunnaisvalintaa, joten rakennus ei muuta sivua itsestään. test_luvut.py tarkistaa, että jokainen tunniste on julkaistu kummassakin kielessä ja että se kantaa väitetyn lajin tai tyypin; puuttuva tunniste kaataa testin.",
+  "exercises": {
+    "data": "fy1-2-L2-05",
+    "graph": "fy4-11-L2-09",
+    "experiment": "fy5-7-L2-05",
+    "error": "fy2-3-L2-06",
+    "concept": "fy7-8-L1-08",
+    "reasoning": "fy2-4-L1-07",
+    "model": "fy1-1-L1-07"
+  },
+  "fy9": {
+    "choice": "fy9-voimat#lt-2",
+    "numeric": "fy9-voimat#lentopallo",
+    "interpret": "fy9-liike#aineisto",
+    "explain": "fy9-voimat#tarkistus-3",
+    "long": "fy9-voimat-s1"
+  }
+}
