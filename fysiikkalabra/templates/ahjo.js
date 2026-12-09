@@ -7,7 +7,7 @@
      shows and the filter stays hidden. */
 (function () {
   var page = location.pathname.split("/").pop() || "";
-  var course = page.match(/^ahjo-(\d)\.html$/);
+  var course = page.match(/^ahjo-(\d)(?:\.html)?$/);
   var h = location.hash.slice(1);
   if (course && h) {
     var m = h.match(/^tunti-(\d{1,2})$/);

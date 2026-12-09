@@ -31,7 +31,7 @@
 (() => {
   const L10N = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent); } catch (e) { return {}; } })();
   const msg = (k, v) => { const s = (L10N.js || {})[k]; return typeof s === 'string' ? s.replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m)) : k; };   // lang/<lang>.json "js"
-  const key = (id) => 'fl:' + location.pathname.split('/').pop() + ':' + id;
+  const key = (id) => 'fl:' + (location.pathname.split('/').pop().replace(/^([\w-]+)$/, '$1.html')) + ':' + id;
   const store = { get(id) { try { return JSON.parse(localStorage.getItem(key(id))); } catch (e) { return null; } },
                   set(id, v) { try { localStorage.setItem(key(id), JSON.stringify(v)); } catch (e) { /* private mode, blocked storage */ } } };
   const fi = (x) => {
