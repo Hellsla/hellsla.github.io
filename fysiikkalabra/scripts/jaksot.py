@@ -202,7 +202,8 @@ def validate(icons=()):
 #                 an https url. Under the caption: one short line "Image: <short>", with "short" given or taken from
 #                 "Image credit: X." / "Photo credit: X." / "Credit: X." in the text, and the whole text in a closed details
 #                 "Source and licence" (unit ui "credit_label", "credit_more"); a credit with no short is shown whole) and "wide": true (the picture over the whole width of the page, for
-#                 a picture that opens a page). Labels in an SVG are LaTeX in foreignObject (NOTES.md §3)
+#                 a picture that opens a page), "size": "small" (at most 22,5 rem = 360 px wide on a wide screen) | "medium" (at most 32 rem) |
+#                 "default" (as without it; 71.7a, B 348); full width on a phone; not with "wide". Labels in an SVG are LaTeX in foreignObject (NOTES.md §3)
 #   taulukko      "head": [column heads], "rows": [[cells]] (the first cell of a row is its head), optional "caption" (read
 #                 aloud only), "note"
 #   vertailu      "head": [what is compared, one name per column], "rows": [{"label", "cells": [text | {"t", "rel"}]}] with
@@ -227,6 +228,7 @@ SIM_LEAD_WORDS = 30   # a simulation card's visible lead (inquiry.LEAD_WORDS)
 SIM_NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 SIMS = ROOT / "assets" / "sims"   # a unit's simulations: assets/sims/<unit id>/<name>/
 PICS = "kuvat"
+PIC_SIZES = ("small", "medium", "default")   # kuva "size" (71.7a): small ~22 rem, medium ~32 rem, default = as before
 RASTER = (".jpg", ".jpeg", ".png", ".webp")
 PIC_DIR = "pics/jaksot"        # where build.py puts a unit's raster pictures: pics/jaksot/<unit id>/<file>
 MAX_RASTER = 1_500_000         # bytes   # blocks with id and title
@@ -496,7 +498,7 @@ def _block(jid, d, b, lang, ctx=None):
             else:
                 credit = f'<p class="kr-credit">{link}</p>'
         fid = f' id="{esc(b["id"])}"' if b.get("id") else ""
-        return f'<figure class="kr-fig{" kr-fig-wide" if b.get("wide") else ""}"{fid}>{pic}<figcaption>{esc(b["caption"])}</figcaption>{credit}</figure>'
+        return f'<figure class="kr-fig{" kr-fig-wide" if b.get("wide") else ""}{" kr-fig-" + b["size"] if b.get("size") in ("small", "medium") else ""}"{fid}>{pic}<figcaption>{esc(b["caption"])}</figcaption>{credit}</figure>'
     if t == "taulukko":
         return _sec(b["id"], b["title"], _table_html(b, b.get("caption") or b["title"]), b.get("lead", ""))
     if t == "simulaatio": return _sim_card(jid, b, lang)
@@ -714,6 +716,8 @@ def validate_pages(jid, taken=()):
                                           and (c.get("url") is None or str(c["url"]).startswith("https://"))):
                     errs.append(f'{bw}: credit is {{"text", "url"?, "short"?}} with an https url and a short name of at most 60 characters')
                 if "wide" in b and not isinstance(b["wide"], bool): errs.append(f"{bw}: wide is true or false")
+                if "size" in b and b["size"] not in PIC_SIZES: errs.append(f'{bw}: size is one of {", ".join(PIC_SIZES)} (71.7a)')
+                if b.get("size") and b.get("wide"): errs.append(f"{bw}: a picture is either wide or has a size")
             if b["type"] == "taulukko" and not all(isinstance(r, list) and len(r) == len(b.get("head", [])) for r in b.get("rows", [])):
                 errs.append(f"{bw}: every row has as many cells as the head has columns")
             if b["type"] == "vertailu":
