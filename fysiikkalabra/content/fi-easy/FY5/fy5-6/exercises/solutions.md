@@ -320,8 +320,12 @@ Lisäksi laki tässä muodossa olettaa kaksi asiaa: planeetan massa on mitätön
 
 **Arvio päässä.** Pyöristetään $\gamma \approx 7 \cdot 10^{-11}$, $M \approx 6 \cdot 10^{24}$, $m \approx 7 \cdot 10^{22}$ ja $r \approx 4 \cdot 10^{8}$. Kertoimet ovat $7 \cdot 6 \cdot 7 : 16 \approx 18$ ja kymmenpotenssit $10^{-11+24+22-16} = 10^{19}$, joten $F \approx 1{,}8 \cdot 10^{20}\,\text{N}$, noin $10^{20}\,\text{N}$.
 
-**Tarkempi lasku.** $F = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \cdot \dfrac{5{,}97 \cdot 10^{24}\,\text{kg} \cdot 7{,}346 \cdot 10^{22}\,\text{kg}}{(3{,}844 \cdot 10^{8}\,\text{m})^2} = 1{,}98 \cdot 10^{20}\,\text{N}$. Kerroin $1{,}98$ on alle $3$, joten suuruusluokka on $10^{20}\,\text{N}$.
+**Tarkempi lasku.** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11} \cdot 5{,}97 \cdot 10^{24} \\ &= 3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$ $$\begin{aligned} g &= \dfrac{\gamma M}{r^2} \\ &= \dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{(3{,}844 \cdot 10^{8}\,\text{m})^2} \\ &= 2{,}696 \cdot 10^{-3}\,\text{m/s}^2 \end{aligned}$$ Tässä $g$ on Maan gravitaatiokentän voimakkuus Kuun etäisyydellä.
+
+$$\begin{aligned} F &= mg \\ &= 7{,}346 \cdot 10^{22}\,\text{kg} \cdot 2{,}696 \cdot 10^{-3}\,\text{m/s}^2 \\ &= 1{,}98 \cdot 10^{20}\,\text{N} \end{aligned}$$
+
+Kerroin $1{,}98$ on alle $3$, joten suuruusluokka on $10^{20}\,\text{N}$.
 
 **Vastaus:** $10^{20}\,\text{N}$.
 
-**Järkevyys:** Pyöristetyillä arvoilla ($M = 5{,}9\ldots6{,}0 \cdot 10^{24}\,\text{kg}$, $m = 7{,}3\ldots7{,}4 \cdot 10^{22}\,\text{kg}$, $r = 3{,}8\ldots3{,}9 \cdot 10^{8}\,\text{m}$) tulos on $1{,}89\ldots2{,}05 \cdot 10^{20}\,\text{N}$, aina sama suuruusluokka. Tarkistus kiertoliikkeestä: $F = m\dfrac{v^2}{r} = 7{,}346 \cdot 10^{22}\,\text{kg} \cdot \dfrac{(1020\,\text{m/s})^2}{3{,}844 \cdot 10^{8}\,\text{m}} = 1{,}99 \cdot 10^{20}\,\text{N}$, sama.
+**Järkevyys:** Pyöristetyillä arvoilla ($M = 5{,}9\ldots6{,}0 \cdot 10^{24}\,\text{kg}$, $m = 7{,}3\ldots7{,}4 \cdot 10^{22}\,\text{kg}$, $r = 3{,}8\ldots3{,}9 \cdot 10^{8}\,\text{m}$) tulos on $1{,}89\ldots2{,}05 \cdot 10^{20}\,\text{N}$, aina sama suuruusluokka. Tarkistus kiertoliikkeestä: $F = m\dfrac{v^2}{r} = 7{,}346 \cdot 10^{22}\,\text{kg} \cdot \dfrac{(1020\,\text{m/s})^2}{3{,}844 \cdot 10^{8}\,\text{m}}$ antaa $1{,}99 \cdot 10^{20}\,\text{N}$, sama.

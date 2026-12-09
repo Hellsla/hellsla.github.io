@@ -358,8 +358,12 @@ The slope fits the model too. In SI units $k = 0.0398 \cdot \dfrac{(8.64 \cdot 1
 
 **Estimate in your head.** Round $\gamma \approx 7 \cdot 10^{-11}$, $M \approx 6 \cdot 10^{24}$, $m \approx 7 \cdot 10^{22}$ and $r \approx 4 \cdot 10^{8}$. The factors are $7 \cdot 6 \cdot 7 : 16 \approx 18$ and the powers of ten $10^{-11+24+22-16} = 10^{19}$, so $F \approx 1.8 \cdot 10^{20}\,\text{N}$, about $10^{20}\,\text{N}$.
 
-**Closer calculation.** $F = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \cdot \dfrac{5.97 \cdot 10^{24}\,\text{kg} \cdot 7.346 \cdot 10^{22}\,\text{kg}}{(3.844 \cdot 10^{8}\,\text{m})^2} = 1.98 \cdot 10^{20}\,\text{N}$. The factor $1.98$ is below $3$, so the order of magnitude is $10^{20}\,\text{N}$.
+**Closer calculation.** $$\begin{aligned} \gamma M &= 6.674 \cdot 10^{-11} \cdot 5.97 \cdot 10^{24} \\ &= 3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$ $$\begin{aligned} g &= \dfrac{\gamma M}{r^2} \\ &= \dfrac{3.984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{(3.844 \cdot 10^{8}\,\text{m})^2} \\ &= 2.696 \cdot 10^{-3}\,\text{m/s}^2 \end{aligned}$$ Here $g$ is the gravitational field strength of the Earth at the Moon's distance.
+
+$$\begin{aligned} F &= mg \\ &= 7.346 \cdot 10^{22}\,\text{kg} \cdot 2.696 \cdot 10^{-3}\,\text{m/s}^2 \\ &= 1.98 \cdot 10^{20}\,\text{N} \end{aligned}$$
+
+The factor $1.98$ is below $3$, so the order of magnitude is $10^{20}\,\text{N}$.
 
 **Answer:** $10^{20}\,\text{N}$.
 
-**Reasonableness:** With rounded values ($M = 5.9\ldots6.0 \cdot 10^{24}\,\text{kg}$, $m = 7.3\ldots7.4 \cdot 10^{22}\,\text{kg}$, $r = 3.8\ldots3.9 \cdot 10^{8}\,\text{m}$) the result is $1.89\ldots2.05 \cdot 10^{20}\,\text{N}$, always the same order of magnitude. Check from the circular motion: $F = m\dfrac{v^2}{r} = 7.346 \cdot 10^{22}\,\text{kg} \cdot \dfrac{(1020\,\text{m/s})^2}{3.844 \cdot 10^{8}\,\text{m}} = 1.99 \cdot 10^{20}\,\text{N}$, the same.
+**Reasonableness:** With rounded values ($M = 5.9\ldots6.0 \cdot 10^{24}\,\text{kg}$, $m = 7.3\ldots7.4 \cdot 10^{22}\,\text{kg}$, $r = 3.8\ldots3.9 \cdot 10^{8}\,\text{m}$) the result is $1.89\ldots2.05 \cdot 10^{20}\,\text{N}$, always the same order of magnitude. Check from the circular motion: $F = m\dfrac{v^2}{r} = 7.346 \cdot 10^{22}\,\text{kg} \cdot \dfrac{(1020\,\text{m/s})^2}{3.844 \cdot 10^{8}\,\text{m}}$ gives $1.99 \cdot 10^{20}\,\text{N}$, the same.

@@ -157,7 +157,7 @@
         },
         {
           "text": "$10^{20}\\,\\text{N}$",
-          "feedback": "Oikein: $F = \\gamma\\dfrac{Mm}{r^2} \\approx 7 \\cdot 10^{-11} \\cdot 6 \\cdot 10^{24} \\cdot 7 \\cdot 10^{22} : (4 \\cdot 10^{8})^2 \\approx 2 \\cdot 10^{20}\\,\\text{N}$. Voima on siis hyvin suuri.",
+          "feedback": "Oikein: pyöristetyillä arvoilla $F = \\gamma\\dfrac{Mm}{r^2}$ on noin $2 \\cdot 10^{20}\\,\\text{N}$. Voima on siis hyvin suuri.",
           "correct": true
         },
         {
@@ -166,7 +166,7 @@
         },
         {
           "text": "$10^{24}\\,\\text{N}$",
-          "feedback": "Tämä on Kuun paino Maan pinnalla: $7{,}346 \\cdot 10^{22}\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 = 7{,}2 \\cdot 10^{23}\\,\\text{N}$. Kuun etäisyydellä gravitaatiokiihtyvyys on kuitenkin vain noin $2{,}7 \\cdot 10^{-3}\\,\\text{m/s}^2$, ei $9{,}81\\,\\text{m/s}^2$."
+          "feedback": "Tämä on Kuun paino Maan pinnalla: massa $7{,}346 \\cdot 10^{22}\\,\\text{kg}$ kertaa $9{,}81\\,\\text{m/s}^2$ on $7{,}2 \\cdot 10^{23}\\,\\text{N}$. Kuun etäisyydellä gravitaatiokiihtyvyys on kuitenkin vain noin $2{,}7 \\cdot 10^{-3}\\,\\text{m/s}^2$, ei $9{,}81\\,\\text{m/s}^2$."
         }
       ]
     }

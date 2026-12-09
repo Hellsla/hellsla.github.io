@@ -157,7 +157,7 @@
         },
         {
           "text": "$10^{20}\\,\\text{N}$",
-          "feedback": "Correct: $F = \\gamma\\dfrac{Mm}{r^2} \\approx 7 \\cdot 10^{-11} \\cdot 6 \\cdot 10^{24} \\cdot 7 \\cdot 10^{22} : (4 \\cdot 10^{8})^2 \\approx 2 \\cdot 10^{20}\\,\\text{N}$, that is a hundred quintillion newtons.",
+          "feedback": "Correct: with rounded values $F = \\gamma\\dfrac{Mm}{r^2}$ is about $2 \\cdot 10^{20}\\,\\text{N}$, that is a hundred quintillion newtons.",
           "correct": true
         },
         {
@@ -166,7 +166,7 @@
         },
         {
           "text": "$10^{24}\\,\\text{N}$",
-          "feedback": "This is the Moon's \"weight\" with the gravitational acceleration of the Earth's surface: $7.346 \\cdot 10^{22}\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 = 7.2 \\cdot 10^{23}\\,\\text{N}$. At the Moon's distance the Earth's gravitational acceleration is only about $2.7 \\cdot 10^{-3}\\,\\text{m/s}^2$, not $9.81\\,\\text{m/s}^2$."
+          "feedback": "This is the Moon's \"weight\" with the gravitational acceleration of the Earth's surface: the mass $7.346 \\cdot 10^{22}\\,\\text{kg}$ times $9.81\\,\\text{m/s}^2$ is $7.2 \\cdot 10^{23}\\,\\text{N}$. At the Moon's distance the Earth's gravitational acceleration is only about $2.7 \\cdot 10^{-3}\\,\\text{m/s}^2$, not $9.81\\,\\text{m/s}^2$."
         }
       ]
     }
