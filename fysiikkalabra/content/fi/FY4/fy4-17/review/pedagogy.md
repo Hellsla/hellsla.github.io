@@ -1,21 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: efc89c48409ea541
+CONTENT-HASH: e0518edd92ad5453
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json simulaatio.model — "Ilman nostetta kuutioon ei oteta huomioon." luetaan "ilman nostetta". Kirjoita: "Ilman aiheuttamaa nostetta kuutioon ei oteta huomioon."
-- inquiry.json check-2 — laskutehtävä on rakenteeltaan sama kuin Esimerkki (kelluva puukuutio, $V_\text{syrj} = m/\rho$) ja vihje 3 antaa kaavan valmiina. Harkitse vihjeen 3 lyhentämistä tai tehtävän muuttamista (esim. kappale, jonka tiheys annetaan).
-- lesson.md Yleinen virhekäsitys — neljä virhettä yhdessä kappaleessa (yli 120 sanaa vaarassa); jaa listaksi, jos laatikko avataan puhelimella.
-- inquiry.json pred-3 / exp-3 — molemmat valinnaisia, mutta "noste ei riipu syvyydestä" on tiivistelmässä ydinasia; harkitse sen jättämistä ydinpolkuun, jos aika riittää.
+- inquiry.json pred-2, option "Koko kuutio ... imee vettä" — the distractor's feedback repairs it with force balance but never says that wood's absorption does not change the displaced-volume argument; one clause would help. Low priority.
+- inquiry.json johtopaatos criteria 3 — "omalla mittauksella perusteltuna (männyllä, jäällä)" assumes the student recorded ice; exp-2 intro asks for pine, ice, aluminium, so fine, but min is 3: say "ainakin kahdella aineella".
+- lesson.md "Uppoaa, kelluu tai nousee" — the paragraph with the stop-and-think (`pysahdy`) comes after the figure only; consider a short pause on the floating case too (the figure already shows it). Taste.
+- exit-ticket.json 3 — "noin 10 %" is a good transfer, but the sea-water density is introduced only in the formula section; fine, but name it as a table value in the question.
 
 ## Checked
-- Polku: aiempi paine-luku (kertaus), kolme ennustetta ennen koetta, kokeet jättävät ennusteen kumottavaksi (aine, kelluminen, syvyys), johtopäätös `after` exp-1 ja exp-2; Pohdinnan kysymys saa vastauksen vasta sitoutumisen jälkeen.
-- Tavoitteet: noste, Arkhimedeen laki, kelluminen, osittain upoksissa, ilma, voimakuvio; ei ylimääräistä. Työmäärä noin tunti, ydinpolku 2 ennustetta + 2 koetta.
-- Virhekäsitykset: jokaisella väärällä vaihtoehdolla oma korjaava palaute (paino ≠ noste, 55 % vs 45 %, "aina puoliksi", syvyys/paine).
-- Muuttujien hallinta: kokeissa yksi muuttuja, muut lukittu; sim sanoo mallin yksinkertaistukset (vastus, ei mukana liikkuvaa vettä).
-- Esimerkki porrastettu; voimakuvio ennen yhtälöä; ratkaisut täydelliset, voimakuvio ennen yhtälöä.
-- Voimakuva-suunnitelma: identify (check-1, neljä vaihtoehtoa, yksi virhe kussakin, palaute nimeää virheen), equations (siirto, check-2), draw (check-3, malli, kriteerit); kuvaukset eivät paljasta virhettä.
-- Puhelin 390 px: simulaatio, lukemat ja laatikot luettavissa; Käyttöohje/Mallin oletukset/Laskennan selitys suljettuina.
-- Teoriakuvat ja Miksi-kuvitus kuvauksineen; teoria vasta kokeiden jälkeen, ei paljasta ennusteita.
-- Suomi: termit sanastosta (noste, Arkhimedeen laki, kelluminen); poistumislippu testaa ydinideaa (laiva, ilmapallo, jäävuori).
+- Path: prior fy4-6, paine and tiheys retrieved (optional, via the same phenomenon); the hook's Miksi (ship vs steel ball) is answered in "Miksi teräslaiva kelluu?" and the exit ticket; nothing beyond the slot's goals (liquids, air, floating, partly submerged).
+- Predictions are committed before evidence, each with a misconception-based distractor whose feedback repairs it (weight/aine, "50 % always", "pressure grows so buoyancy grows").
+- exp-1 and exp-2 can refute their predictions (the table shows equal buoyancy for pine/steel; floating fractions differ by material); variables locked, one varied; exp-3 and exp-4 are optional, so the workload stays at one lesson.
+- Sim at 390 px: picture, controls and key values only, explanations behind Käyttöohje / Mallin oletukset / Laskennan selitys; model values and simplifications (no added mass, linear drag) named.
+- Figures legible at 390 px; ydin figure compares three cases with a=0 and arrows to scale, colour paired with symbols; theory figure comes after the evidence stage and does not pre-empt the predictions.
+- Worked example: seven stages, force diagram before the equation, symbolic first, unit conversion, sensible-result check; does not repeat the transfer task.
+- Force-diagram plan: identify (check-1 with four figure options, each with one error named in the feedback), draw (check-3, `draw: true`, criteria observable), equations (check-2, siirto); solutions place the diagram before the equation.
+- Explain criteria are observable and match the prompt; model answer uses model values.
+- Finnish and notation (overline vectors, LaTeX units) read correctly; hash unchanged at the end.

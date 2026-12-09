@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: efc89c48409ea541
+CONTENT-HASH: e0518edd92ad5453
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json simulaatio `model` — "Ilman nostetta kuutioon ei oteta huomioon." reads as "without buoyancy" (ilman = air or without) — write "Ilman aiheuttamaa nostetta kuutioon ei oteta huomioon."
-- [Minor] fig-3 (kaava, 390 and 1280) — the label $\overline{F}_\text{noste}$ and the caption $F_\text{noste} = G$ sit tight together under the arrows, and the labels $V$ and $V_\text{syrj}$ are small; at 1280 the figure is taller than its paragraph and leaves a gap before "Upoksissa oleva kappale" — move the caption down a little or enlarge the figure.
-- [Minor] fig-2 (ydin, "uppoaa") — $\overline{F}_\text{noste}$ almost touches the $\overline{G}$ arrow at 390 — move the label left.
-- [Minor] esimerkki figure (voimakuvio) — the cube and arrows fill about a sixth of a 600×300 area, so the labels read small on a phone — crop the viewBox or enlarge the drawing.
-- [Minor] simulation readout — "$F_\text{p} = \ldots\,\text{N}$" when no rod is used shows a placeholder — show "–" or leave the term out.
+- [Minor] lesson.md "Upoksissa oleva kappale" — "liikeyhtälö on heti vapautushetkellä, kun nesteen vastus on vielä nolla, $F_\text{noste} - G = ma$ positiivisen suunnan ollessa ylös" is a heavy sentence with the formula tucked after a clause — split: "Heti vapautushetkellä nesteen vastus on vielä nolla, ja liikeyhtälö on $F_\text{noste} - G = ma$ positiivisen suunnan ollessa ylös."
+- [Minor] fig-2 (ydin, right panel) — the aria-label now says "heti vapautuksen jälkeen" but the panel shows a blue upward velocity arrow and the label "nousee", which suggests motion already under way — say in the description that the velocity arrow shows the direction of the coming motion, or drop it.
+- [Minor] fig-2 (390) — the carried-over polish items (F_noste label close to the G arrow in the left panel) remain.
 
 ## Checked
-- Opened: fig-1 (hero), fig-2, fig-3, fig-24 (task option figure), top-1280.
-- Opened: example-390-1 and -2 (steps 1–7, example figures), sim-390, sim-1280, lab-1280, stage-tutki-390-1, exp-1-390-1.
-- Opened: theory-1280-1 and -2, open-tarkista-1280-2 (diagram options, hints).
-- Read lesson.md and inquiry.json; not opened one by one: the other stage captures at 390 and the other exp/exit captures (the layout check is clean).
+- Delta (figure, wording). Opened: fig-2-390 (changed cube position in the "uppoaa" panel: layout intact, cube sits in the water, nothing clipped), theory-1280-2 (changed paragraphs "Upoksissa oleva kappale" and "Miksi teräslaiva kelluu?", fig-3 beside the text), open-exit-1280 (changed exit-ticket answer), open-ennusta-1280 (the prediction page where the changed feedback lives; the changed option feedback itself is only visible after answering, read from the diff).
+- Not opened: other captures; layout checks are clean and the diff does not touch them.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
