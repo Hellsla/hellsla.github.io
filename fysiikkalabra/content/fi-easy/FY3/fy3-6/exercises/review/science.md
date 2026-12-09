@@ -2,10 +2,10 @@ VERDICT: PASS
 CONTENT-HASH: 1bcc3abff76007dc
 SCOPE: delta added-exercise from d5eedf037682347f base 59cea5741c08
 
+## Blocking
+
 ## Polish
 - exercises.json:125 (fy3-6-L1-10, correct option's feedback) — with $c \approx 4\,\text{kJ/(kg·K)}$ the product is $1{,}7\cdot10^{7}\,\text{J}$, not $1{,}8\cdot10^{7}$ (that comes from $4{,}182$) — write "Kun $c = 4{,}182\ldots$" or "$\approx 1{,}7\cdot10^{7}$". Same order of magnitude, so not blocking.
-
-## Blocking
 
 ## Checked
 - Added fy3-6-L1-10 only (delta). The solution uses $Q = cm\Delta T$ and states its condition ("ei vaihda olomuotoa"). $\Delta T$ is taken in K from the Celsius difference, as the lesson says.
