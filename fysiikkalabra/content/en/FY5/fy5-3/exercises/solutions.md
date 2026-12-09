@@ -354,7 +354,7 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0.3333\,\tfrac{1}{\text{s}} \\ &\quad \cd
 
 **Formula in symbols.** $v = \dfrac{2\pi r}{T}$.
 
-**Estimate in your head.** $2\pi r \approx 6 \cdot 6.4\cdot10^{6}\,\text{m} \approx 4\cdot10^{7}\,\text{m}$ and $T \approx 9\cdot10^{4}\,\text{s}$, so $v \approx 4.4\cdot10^{2}\,\text{m/s}$, that is about $10^{3}\,\text{m/s}$.
+**Estimate in your head.** $$\begin{aligned}2\pi r &\approx 6 \cdot 6.4\cdot10^{6}\,\text{m} \\ &\approx 4\cdot10^{7}\,\text{m} \\ T &\approx 9\cdot10^{4}\,\text{s} \\ v &\approx 4.4\cdot10^{2}\,\text{m/s}\end{aligned}$$ The order of magnitude is therefore about $10^{3}\,\text{m/s}$.
 
 **Closer calculation.** $$\begin{aligned}v &= \dfrac{2\pi r}{T} \\ &= \dfrac{2\pi \cdot 6.378\cdot10^{6}\,\text{m}}{86\,400\,\text{s}} \\ &= 464\,\text{m/s}\end{aligned}$$ So $v = 4.6\cdot10^{2}\,\text{m/s}$. The factor $4.6$ is above $3$, so the order of magnitude is $10^{3}\,\text{m/s}$.
 
