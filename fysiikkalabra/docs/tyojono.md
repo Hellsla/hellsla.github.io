@@ -458,3 +458,6 @@ Viisi toteutusta, jotka kaikki halutaan: (1) lämpökartta aihe × osaaminen, (2
 
 ## 70. Tiekartan tilatietojen yhtenäistäminen ja strateginen kehitysnäkymä (opettaja 2026-12-08 koordinaattorin chatissa)
 70.0 **TEHTY** (PR #1181; opettaja hyväksyi suunnitelman, B 325) Selvitys ja suunnitelma, vain md ja mockup-kuvat (`docs/audits/2026-12-08-tiekartan-tilatiedot-suunnitelma.md`, `docs/audits/2026-12-08-tiekartan-strateginen-nakyma/`); ei koodia, skriptejä eikä workflow-muutoksia. Toteutus vasta opettajan päätösten jälkeen, jaettuna muutoksena yksin.
+
+## 73. Lukusivu (opettaja 2026-12-09, B 334)
+73.1 **Varattu: claude/73-1-luvut-sivu** Sivu `luvut` (/luvut), jonka luvut (luvut, tehtävät tasoittain, tehtävien lajit, Sovella, FY9) lasketaan rakennuksessa lähteistä, vain suomeksi; `scripts/luvut.py`, `scripts/test_luvut.py`. Jaettu muutos, kulkee yksin ja yhdistetään ensin.
