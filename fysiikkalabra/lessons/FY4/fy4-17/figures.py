@@ -90,7 +90,7 @@ def _col(f, ox, title, kind, sub, Gn, Fn, a_dir, vlen, alen, rel):
     """One column of the Ydinajatus figure: the tank and the body above the divider, the body's force diagram below it."""
     f.tex(ox + 96, 22, title, "middle", MUTED, size=24)
     tank(f, ox + 10, 44, 130, 124, 90, f"fy417-t{ox}")
-    by = {"sink": 96, "float": 56, "rise": 114}[sub]                  # the body's top edge
+    by = {"sink": 96, "float": 58, "rise": 114}[sub]                  # the body's top edge
     block(f, ox + 50, by, 50, 50, kind, f"fy417-bl{ox}")
     if sub == "sink": vline(f, ox + 148, 90, 90 + vlen, lab_dx=8)
     if sub == "rise": vline(f, ox + 148, 150, 150 - vlen, col=COLD, lab_dx=8)
@@ -115,7 +115,7 @@ def ydin():
             "jossa kappale on suorakulmio. Vasemmalla alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä "
             "alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain "
             "veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden "
-            "alla pohjan lähellä: noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös.", size=30)
+            "alla pohjan lähellä: heti vapautuksen jälkeen noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös.", size=30)
     f.line(14, 190, 586, 190, RULE, 1.5, "6 6")
     f.line(200, 36, 200, 440, RULE_LIGHT, 1.5, "4 6"); f.line(400, 36, 400, 440, RULE_LIGHT, 1.5, "4 6")
     _col(f, 0, r"\text{uppoaa}", "alu", "sink", 100, 37, (0, -1), 50, 40, r"F_\text{noste} < G")   # aluminium: F_noste/G = 1000/2700

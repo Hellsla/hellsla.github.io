@@ -1,7 +1,7 @@
 [
   {
     "q": "Miksi teräksestä tehty laiva kelluu, vaikka teräs on tiheämpää kuin vesi?",
-    "a": "Laivan runko on ontto ja täynnä ilmaa, joten laiva syrjäyttää niin suuren vesitilavuuden, että syrjäytetyn veden paino on yhtä suuri kuin laivan paino. Silloin noste on yhtä suuri kuin paino. Laivan keskitiheys eli massa jaettuna syrjäytetyllä tilavuudella on pienempi kuin veden tiheys, vaikka teräksen oma tiheys on suurempi."
+    "a": "Laivan runko on ontto ja täynnä ilmaa, joten laiva syrjäyttää niin suuren vesitilavuuden, että syrjäytetyn veden paino on yhtä suuri kuin laivan paino. Silloin noste on yhtä suuri kuin paino. Laivan keskitiheys eli massa jaettuna rungon koko tilavuudella ilmatilat mukaan lukien on pienempi kuin veden tiheys, vaikka teräksen oma tiheys on suurempi."
   },
   {
     "q": "Ilmapallo leijuu huoneessa paikallaan, eikä se nouse eikä laskeudu. Mitä voit sanoa pallon painosta ja nosteesta, ja mikä nosteen aiheuttaa?",

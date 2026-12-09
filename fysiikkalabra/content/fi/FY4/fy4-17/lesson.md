@@ -63,7 +63,7 @@ Kun kappale on nesteessä tai kaasussa, ympäröivä aine painaa sitä joka puol
 ### Uppoaa, kelluu tai nousee
 Nesteessä olevaan kappaleeseen vaikuttavat painon ja nosteen lisäksi tarvittaessa lanka tai pohja. Kappaleen liike riippuu siitä, kumpi voimista on suurempi. Jos noste on painoa pienempi, kappale uppoaa. Jos noste on painoa suurempi, kokonaan veden alla oleva kappale nousee kohti pintaa. Pinnalle noustuaan kappale työntyy osittain veden yläpuolelle, jolloin syrjäytetty tilavuus ja noste pienenevät. Kun noste on yhtä suuri kuin paino, kappale **kelluu** levossa osittain upoksissa.
 
-<svg data-fig="ydin" viewBox="0 0 600 450" role="img" aria-label="Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, jossa kappale on suorakulmio. Vasemmalla alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden alla pohjan lähellä: noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös." style="max-width:100%;font-size:30px">
+<svg data-fig="ydin" viewBox="0 0 600 450" role="img" aria-label="Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, jossa kappale on suorakulmio. Vasemmalla alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden alla pohjan lähellä: heti vapautuksen jälkeen noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös." style="max-width:100%;font-size:30px">
   <defs><linearGradient id="fy417-t0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t200" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t400" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
   <line x1="14" y1="190" x2="586" y2="190" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <line x1="200" y1="36" x2="200" y2="440" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 6"/>
@@ -94,10 +94,10 @@ Nesteessä olevaan kappaleeseen vaikuttavat painon ja nosteen lisäksi tarvittae
   <rect x="211" y="78" width="127.5" height="89" fill="url(#fy417-t200)" stroke="none" stroke-width="0"/>
   <line x1="211" y1="78" x2="339" y2="78" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
   <path d="M210,44 V168 H340 V44" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="250" y="56" width="50" height="50" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
-  <path d="M254,68.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M254,81 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M254,93.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="250" y="58" width="50" height="50" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M254,70.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M254,83 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M254,95.5 q12.5,-4 25,0 t17,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
   <rect x="264" y="242" width="64" height="40" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="296" y1="262" x2="296" y2="293" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M296,310 L288,292 L304,292 Z" fill="#c92a2a" stroke-linejoin="round"/>
@@ -190,13 +190,13 @@ Veden alla on siis se osuus kappaleen tilavuudesta, jonka kappaleen ja nesteen t
 </svg>
 
 ### Upoksissa oleva kappale
-Kun kappale on kokonaan nesteen sisällä, $V_\text{syrj} = V$ ja noste on $\rho_\text{neste} V g$. Nosteen suuruus ei riipu syvyydestä, koska syrjäytetty tilavuus ei muutu. Jos kappale on levossa langan varassa, vaikuttavat ylöspäin lanka ja noste ja alas paino: $T + F_\text{noste} = G$. Jousivaaka näyttää siis painoa pienempää lukemaa. Jos kappale vapautetaan, liikeyhtälö on $F_\text{noste} - G = ma$ positiivisen suunnan ollessa ylös: tiheämpi kuin neste uppoaa ja kevyempi nousee.
+Kun kappale on kokonaan nesteen sisällä, $V_\text{syrj} = V$ ja noste on $\rho_\text{neste} V g$. Nosteen suuruus ei riipu syvyydestä, koska syrjäytetty tilavuus ei muutu. Jos kappale on levossa langan varassa, vaikuttavat ylöspäin lanka ja noste ja alas paino: $T + F_\text{noste} = G$. Jousivaaka näyttää siis painoa pienempää lukemaa. Jos kappale vapautetaan, liikeyhtälö on heti vapautushetkellä, kun nesteen vastus on vielä nolla, $F_\text{noste} - G = ma$ positiivisen suunnan ollessa ylös: tiheämpi kuin neste uppoaa ja kevyempi nousee.
 
 ### Noste ilmassa
 Ilma on kaasu, joten sekin tuottaa nosteen $\rho_\text{ilma} V g$ jokaiseen kappaleeseen. Ihmisen $0{,}070\,\text{m}^3$:n tilavuuteen kohdistuva noste on vain noin $0{,}9\,\text{N}$, kun hänen painonsa on noin $690\,\text{N}$, joten sitä ei huomaa. Heliumpallossa noste on suurempi kuin pallon ja heliumin paino yhteensä, ja pallo nousee. Jos pallo painuu kattoa vasten, katto työntää sitä alaspäin tukivoimalla $\overline{N}$, ja tasapainossa $F_\text{noste} = G + N$.
 
 ### Miksi teräslaiva kelluu?
-Teräs on tiheämpää kuin vesi, mutta laivan runko on ontto ja täynnä ilmaa. Laiva syrjäyttää niin suuren vesitilavuuden, että sen paino on yhtä suuri kuin laivan oma paino lasteineen. Laivan keskitiheys, eli massa jaettuna koko syrjäyttämällä tilavuudella, on pienempi kuin veden tiheys. Teräspallo on umpinainen, ja sen tiheys on suurempi kuin veden, joten se uppoaa.
+Teräs on tiheämpää kuin vesi, mutta laivan runko on ontto ja täynnä ilmaa. Laiva syrjäyttää niin suuren vesitilavuuden, että sen paino on yhtä suuri kuin laivan oma paino lasteineen. Laivan keskitiheys, eli massa jaettuna rungon koko tilavuudella ilmatilat mukaan lukien, on pienempi kuin veden tiheys. Teräspallo on umpinainen, ja sen tiheys on suurempi kuin veden, joten se uppoaa.
 
 ## Esimerkki
 Puinen kuutio, jonka sivu on $10{,}0\,\text{cm}$ ja massa $0{,}640\,\text{kg}$, kelluu levossa vedessä. Kuinka suuri osa kuution tilavuudesta on veden alla ja kuinka syvällä kuution alapinta on veden pinnan alapuolella?

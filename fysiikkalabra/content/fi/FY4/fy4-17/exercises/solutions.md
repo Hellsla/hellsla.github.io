@@ -156,7 +156,7 @@ a 0
 ```
 **Kaava:** $F_\text{noste} - G = 0$, $\rho V_\text{syrj} g = mg$ ja $V_\text{syrj} = \dfrac{m}{\rho}$
 **Muunnokset:** $m = 5{,}00 \cdot 10^3\,\text{t} = 5{,}00 \cdot 10^3 \cdot 1000\,\text{kg} = 5{,}00 \cdot 10^6\,\text{kg}$.
-**Sijoitus:** $V_\text{syrj} = \dfrac{5{,}00 \cdot 10^6\,\text{kg}}{1020\,\text{kg/m}^3} = 4901{,}96\,\text{m}^3$
+**Sijoitus:** $V_\text{syrj} = \dfrac{5{,}00 \cdot 10^6\,\text{kg}}{1020\,\text{kg/m}^3} \approx 4901{,}96\,\text{m}^3$
 **Vastaus:** $4{,}90 \cdot 10^3\,\text{m}^3$, kolme merkitsevää numeroa kuten massassa ja tiheydessä.
 **Järkevyys:** Jos tiheys olisi $1000\,\text{kg/m}^3$, tilavuus olisi $5000\,\text{m}^3$. Suolaisessa vedessä tiheys on suurempi, joten laiva syrjäyttää hieman vähemmän, noin $4900\,\text{m}^3$, ja tulos sopii tähän.
 
