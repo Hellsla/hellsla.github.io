@@ -1,15 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: d15744de5aeef26b
+VERDICT: PASS
+CONTENT-HASH: 8535a27ffa2649eb
+SCOPE: delta added-exercise from 297ca9a235b33434 base 7c23a78e2fbb
 
 ## Blocking
-- exercises.json, solutions.md fy6-10-L2-11 — reason 3's feedback and the Järkevyys part give the gravity force 3,6e-47 N and the ratio about 10^39, which is the answer of fy6-10-L3-02 (ratio 2,3e39) before the student reaches it — drop the numbers: say only that gravity between the particles is negligible and leave the calculation to L3-02.
+None. The previous blocker is fixed: reason 3 and Reasonableness only say gravity is negligible; no figures from L3-02.
 
 ## Polish
-- Question text: '0.53e-10 m (given as 5.3e-11 m)' states the distance twice and reads like a slip — write 'about 5.3e-11 m'.
-- Reason 1 feedback says its result is 'not even one of the choices', which tells the student the reason is wrong by elimination: drop the clause.
+- Reason 1 feedback still says "it matches none of the choices": drop the clause.
 
 ## Checked
-- Numbers verified: F = 8,2e-8 N; wrong choices 8,2e-12, 8,2e-10, 8,2e-4 and reasons 4,4e-18, 3,2e30 all recompute correctly.
-- Each wrong choice has a nameable unit or exponent slip with its consequence computed.
-- English matches fi in numbers and feedback; terms correct.
-- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.
+- F = 8.2e-8 N recomputed; wrong choices (r exponent -9, -10, cm) name a real slip with the consequence; roundings to 10^-11, 10^-9, 10^-3 correct.
+- Reasons (no square 4.4e-18 N, gravity, 1 C each 3.2e30 N) are genuine; each feedback repairs.
+- Matches the fi set in numbers; English clear, question last.
+- Solution staged and followed step by step; acceleration check 9e22 m/s² holds.

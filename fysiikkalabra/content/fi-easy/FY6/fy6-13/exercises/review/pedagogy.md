@@ -1,14 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 40f8ebed009fed39
+VERDICT: PASS
+CONTENT-HASH: 522bf8118fb7e756
+SCOPE: delta added-exercise from c367bdde3ea32b84 base 59cea5741c08
 
 ## Blocking
-- exercises.json fy6-13-L1-11 — the added sentence 'Suuruusluokka on lähin kymmenpotenssi' contradicts the answer: for 4,5 J the nearest power of ten is 1 J, yet the key is 10^1 — replace with the lesson's rule: 'Jos kerroin on alle 3, pyöristä alas, muuten ylös.'
+None. The previous blocker is fixed: the task now states the lesson's rule (factor below 3 rounds down, otherwise up), which matches the key.
 
 ## Polish
-None.
+- The rule's example "4,5 antaa 10^1" is the very factor the student gets (4,5 J): it confirms the answer once computed. Use another example (for instance 2,0 gives 10^0, 7 gives 10^1).
+- Tehtävän lause "Valitse sopiva suuruusluokka" is redundant before the rule; drop it.
 
 ## Checked
-- Wrong choices: U not squared (0,015 J), uF as 1e-5 (0,45 J), uF read as mF (4,5e3 J); each recomputed correctly; car lift of 0,46 m checks.
-- W = 1/2 C U^2 is in the lesson; 4,5 J, apple comparison (about 1 J) is sound.
-- fi-easy: same numbers as fi, short sentences.
-- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.
+- W = ½CU² = 4,5 J; wrong choices 0,015 J (no square), 0,45 J (10^-5 F), 4,5e3 J (µ as m) recomputed, each real error with consequence; rounding to 10^-2, 10^0, 10^4 follows the stated rule.
+- Car-lift comparison (4,5 kJ lifts a tonne car about 0,46 m) and apple comparison (about 1 J) correct; range 3,3-6,0 J stays at 10^1.
+- Level 1 fits (one formula, a prefix); not a repeat of L1-02/03.
+- Solution staged with symbolic formula first; Finnish clear.

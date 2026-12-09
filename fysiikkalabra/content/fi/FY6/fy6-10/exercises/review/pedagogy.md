@@ -1,15 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: c7f4bb8438a9a884
+VERDICT: PASS
+CONTENT-HASH: 06f9a2c2f9c5f7dc
+SCOPE: delta added-exercise from 7165b6789e1e247e base 7c23a78e2fbb
 
 ## Blocking
-- exercises.json, solutions.md fy6-10-L2-11 — reason 3's feedback and the Järkevyys part give the gravity force 3,6e-47 N and the ratio about 10^39, which is the answer of fy6-10-L3-02 (ratio 2,3e39) before the student reaches it — drop the numbers: say only that gravity between the particles is negligible and leave the calculation to L3-02.
+None. The previous blocker is fixed: reason 3 and Järkevyys now say only that gravity is negligible, with no 3,6e-47 N or 10^39; L3-02 keeps its answer.
 
 ## Polish
-- Question text: '0,53e-10 m (annettuna 5,3e-11 m)' gives the same distance twice and reads as a slip — write 'noin 5,3e-11 m'.
-- Reason 1 feedback says its result is 'not even one of the choices', which tells the student the reason is wrong by elimination: drop the clause.
+- Reason 1 feedback still ends "eikä se vastaa mitään vaihtoehtoa" (tells by elimination): drop it.
 
 ## Checked
-- Numbers verified: F = 8,2e-8 N; wrong choices 8,2e-12, 8,2e-10, 8,2e-4 and reasons 4,4e-18, 3,2e30 all recompute correctly.
-- Each wrong choice has a nameable unit or exponent slip with its consequence computed.
-- Finnish: case after number+unit correct, glossary terms used, question last.
-- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.
+- F = 8,2e-8 N recomputed; wrong choices 8,2e-12 (r exponent -9), 8,2e-10 (-10), 8,2e-4 (cm) each name a real slip and the consequence; they round correctly to 10^-11, 10^-9, 10^-3.
+- Reasons: no square (4,4e-18 N), gravity, 1 C each (3,2e30 N) are genuine misconceptions, each repaired.
+- Question says "noin 5,3e-11 m" once (earlier polish done); question last; level 2 estimate, not a repeat of the other L2 tasks.
+- Solution staged: assumptions, symbolic formula, head estimate, exact value, factor 8,2 > 3 so 10^-7, a = 9e22 m/s² sanity check.

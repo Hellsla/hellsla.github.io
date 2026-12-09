@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6ae542d2c7c72407
-SCOPE: delta added-exercise from 7fda86c22f2d15e3 base 7c23a78e2fbb
+CONTENT-HASH: 8217bed182aa7d58
 
 ## Blocking
 None.
 
 ## Polish
-- 10^4 feedback: 'almost three orders of magnitude larger' is wrong, the ratio is 3600 (3.6 orders) — write 'more than three'.
-- Solution ends 'This fits...' with an empty sentence; use a household comparison. Thermostat cycling lowers real use; state it in assumptions.
+None.
 
 ## Checked
-- Wrong choices: time in s, '120' as minutes then s, kilo twice; feedback numbers (1,6e4; 9,6e5; 5,8e10) correct.
-- 16 kWh = 5,76e7 J; range 1,5-2,5 h gives 4,3-7,2e7, same order; kWh to J factor is in the glossary.
-- Reasons are genuine (power is energy, kWh read as J) and each feedback repairs.
-- English matches fi in numbers and feedback; terms correct.
-- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.
+- "at full power" makes the assumption explicit in task and solution.
+- "more than three orders of magnitude" is correct (ratio 3600); "120 min" fixes the unit slip.
+- Comparison now "about 150 times as much energy as such a car has in motion": 5.76e7 / 3.9e5 = 148, correct.
+- Wrong choices each name a real error with consequence computed; matches the fi set.

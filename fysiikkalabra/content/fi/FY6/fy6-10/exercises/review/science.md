@@ -1,17 +1,28 @@
-VERDICT: FAIL
-CONTENT-HASH: c7f4bb8438a9a884
+VERDICT: PASS
+CONTENT-HASH: 06f9a2c2f9c5f7dc
+SCOPE: delta added-exercise from 7165b6789e1e247e base 7c23a78e2fbb
 
 ## Blocking
-- exercises.json:336 — **A**. The feedback of choice $10^{-11}\,\text{N}$ explains $r = 5{,}3\cdot10^{-9}\,\text{m}$ as "(nanometrit pikometrien sijaan)". Nanometres instead of picometres is a factor of 1000 ($53\,\text{pm} \to 53\,\text{nm} = 5{,}3\cdot10^{-8}\,\text{m}$, giving $F = 8{,}2\cdot10^{-14}\,\text{N}$, decade −13). It is not the factor 100 that the feedback itself states. Nanometres and picometres also appear nowhere in the task. — Fix: delete the parenthesis, or name the slip that gives the factor 100: "(eksponentti $-9$ eikä $-11$)".
 
 ## Polish
-- exercises.json (L2-11 task text) — "noin $0{,}53\cdot10^{-10}\,\text{m}$ (annettuna $5{,}3\cdot10^{-11}\,\text{m}$)" gives the same number twice. One form is enough. This is style.
+- solutions.md:282 — the head-estimate row "$2{,}6\cdot10^{-38} : 2{,}5\cdot10^{-21}$" can be read either way (a : b · c). The value $9{,}4\cdot10^{-8}$ is right. Brackets or a \frac would remove the ambiguity. This is optional.
 
 ## Checked
-- Delta only: fy6-10-L2-11 (choices, reasons, solution, answers.py lines).
-- Law: Coulomb $F = k\,\lvert q_1q_2\rvert : r^2$, the brief's form, with $q = \pm e$. MAFY $k = 8{,}988\cdot10^{9}$ and $e = 1{,}602\cdot10^{-19}\,\text{C}$. The point-charge, classical-orbit picture is a fair simplification (C).
-- I recomputed it: $F = 8{,}21\cdot10^{-8}\,\text{N}$, decade −7. R1: the mantissa 8,2. R2: $r = 0{,}50\ldots0{,}60\cdot10^{-10}\,\text{m}$ gives $9{,}2$ and $6{,}4\cdot10^{-8}\,\text{N}$, both $10^{-7}$.
-- Wrong choices: $r = 5{,}3\cdot10^{-10}$ gives $8{,}2\cdot10^{-10}$ (−9; factor $10^{2}$ right). $5{,}3\cdot10^{-13}\,\text{m}$ (the value read as cm) gives $8{,}2\cdot10^{-4}$ (−3). $5{,}3\cdot10^{-9}$ gives $8{,}2\cdot10^{-12}$ (−11; the "$10^{4}$" is right, the nm/pm label is not).
-- Reasons: no square gives $4{,}4\cdot10^{-18}\,\text{N}$. Gravity $Gm_\text{e}m_\text{p}:r^2 = 3{,}6\cdot10^{-47}\,\text{N}$, ratio $2{,}3\cdot10^{39}$ ("noin $10^{39}$"). 1 C each gives $3{,}2\cdot10^{30}\,\text{N}$. All are right, and exactly one reason is correct.
-- Reasonableness check: $a = F : m_\text{e} = 9{,}0\cdot10^{22}\,\text{m/s}^2$, which is right.
+- Delta only: fy6-10-L2-11 (task, choices, reasons, solution, answers.py lines).
+- Previous A fixed: the $10^{-11}$ feedback now names an exponent slip ($-9$ instead of $-11$), with no pm/nm label.
+  - $r$ 100 times too large gives $F$ $10^{4}$ times too small: $8{,}21\cdot10^{-12}\,\text{N}$, decade −11.
+  - The ratio $10^{4}$ is checked.
+- The previous polish is done: the task gives $r$ in one form only.
+- Law: Coulomb $F = k\,\lvert q_1q_2\rvert : r^2$, the brief's form. MAFY $k = 8{,}988\cdot10^{9}$, $e = 1{,}602\cdot10^{-19}\,\text{C}$. The point-charge picture is a fair simplification (C).
+- Recomputed: $F = 8{,}21\cdot10^{-8}\,\text{N}$, which is $10^{-7}$. R1: the mantissa 8,2. R2: $r = 0{,}50\ldots0{,}60\cdot10^{-10}\,\text{m}$ gives $9{,}23$ and $6{,}41\cdot10^{-8}\,\text{N}$, both $10^{-7}$. answers.py's asserts pass.
+- Other wrong choices:
+  - $5{,}3\cdot10^{-10}\,\text{m}$ gives $8{,}2\cdot10^{-10}$ (−9), and the factor $10^{2}$ is right.
+  - The value read as cm, $5{,}3\cdot10^{-13}\,\text{m}$, gives $8{,}2\cdot10^{-4}$ (−3).
+- Reasons:
+  - Without the square: $4{,}35\cdot10^{-18}\,\text{N}$.
+  - With 1 C each: $3{,}2\cdot10^{30}\,\text{N}$.
+  - Gravity is negligible.
+  - Exactly one reason is correct.
+- The gravity numbers are removed from the feedback and the solution, and what remains is right.
+- Järkevyys: $a = F : m_\text{e} = 9{,}0\cdot10^{22}\,\text{m/s}^2$, which is right.
 - Hash read at the start and at the end: the same.
