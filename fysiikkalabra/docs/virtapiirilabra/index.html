@@ -26,7 +26,7 @@ details .katex{font-size:1.05em}
 <body>
 <main>
 <h1>Virtapiirilabra</h1>
-<p class="lead">Rakenna tasavirtapiiri paristoista, vastuksista, lampuista ja kytkimistä ja mittaa sitä virta- ja jännitemittarilla.</p>
+<p class="lead">Rakenna tasavirtapiiri paristoista, vastuksista, lampuista ja kytkimistä, mittaa sitä virta- ja jännitemittarilla ja kirjaa mittaukset taulukkoon.</p>
 <div id="virtapiirilabra"></div>
 <details><summary>Käyttöohje</summary>
 <ul>
@@ -34,13 +34,18 @@ details .katex{font-size:1.05em}
 <li>Piirrä johdin vetämällä pisteestä pisteeseen. Kun palaat samaa reittiä takaisin, juuri piirtämäsi johdin poistuu.</li>
 <li>Napauta komponenttia, niin voit muuttaa sen arvoja. Napauta kytkintä, niin se sulkeutuu tai avautuu.</li>
 <li>Siirrä komponenttia vetämällä. Poista valittu komponentti tai johdin <em>Poista</em>-painikkeella.</li>
-<li>Mittarin punainen liitin on plusliitin. Virtamittari näyttää positiivista lukemaa, kun virta kulkee mittariin plusliittimestä, ja jännitemittari, kun plusliitin on korkeammassa potentiaalissa.</li>
+<li>Virtamittari kytketään sarjaan: pudota se johtimen päälle. Jännitemittari kytketään rinnan: pudota se komponentin päälle tai vedä sen mittapäät pisteisiin, joiden välisen jännitteen haluat mitata.</li>
+<li>Mittarin punainen liitin ja punainen mittapää ovat plus. Virtamittari näyttää positiivista lukemaa, kun virta kulkee mittariin plusliittimestä, ja jännitemittari, kun punainen mittapää on korkeammassa potentiaalissa.</li>
+<li>Kun neljä johdinta kohtaa samassa pisteessä, ne ovat yhteydessä toisiinsa. Napauta pistettä, niin johtimet risteävät yhdistymättä. Toinen napautus yhdistää ne taas.</li>
+<li><em>Valmiit kytkennät</em> -valikosta saat työpöydälle valmiin piirin.</li>
+<li><em>Tallenna mittaus</em> kirjaa mittarien lukemat taulukkoon. Kun taulukossa on kahden mittarin lukemat, niistä piirtyy kuvaaja, ja pisteisiin sovitetun suoran yhtälö näkyy kuvaajan alla.</li>
+<li>Pariston ja vastuksen voi muuttaa tuntemattomaksi. Silloin sen arvot arvotaan ja piilotetaan, ja ne määritetään mittaamalla. <em>Näytä arvot</em> paljastaa ne.</li>
 <li><em>Kytkentäkaavio</em> näyttää saman kytkennän piirrosmerkein.</li>
-<li>Näppäimistöllä: nuolet siirtävät valittua komponenttia, R kääntää sen pystyyn tai vaakaan, F vaihtaa napaisuuden ja Delete poistaa.</li>
+<li>Näppäimistöllä: nuolet siirtävät valittua komponenttia, R kääntää sen pystyyn tai vaakaan, F vaihtaa napaisuuden ja Delete poistaa. Jännitemittarissa P valitsee vuorotellen mittarin ja sen mittapäät, ja nuolet siirtävät valittua.</li>
 </ul></details>
 <details><summary>Mallin oletukset</summary>
 <ul>
-<li>Johtimilla ja suljetulla kytkimellä ei ole resistanssia.</li>
+<li>Johtimilla ja suljetulla kytkimellä ei ole resistanssia. Säätövastuksen resistanssi on nollasta suurimpaan arvoonsa.</li>
 <li>Pariston napajännite on $U = E - R_\text{s} I$. Kun $R_\text{s} = 0\,\Omega$, paristo on ideaalinen ja sen napajännite on aina $E$.</li>
 <li>Ideaalisen lampun resistanssi on vakio. Todellisen lampun hehkulanka lämpenee, ja sen resistanssi kasvaa jännitteen mukana: $R(U) = R_\text{k} + (R - R_\text{k}) \left(\dfrac{U}{U_\text{n}}\right)^{0{,}6}$, missä kylmän langan resistanssi on $R_\text{k} = \dfrac{R}{12}$. Lamppu palaa täydellä kirkkaudella nimellisjännitteellään.</li>
 <li>Mittareilla on oma resistanssinsa: virtamittarilla pieni $R_\text{A}$ ja jännitemittarilla suuri $R_\text{V}$. Siksi virtamittari komponentin rinnalla oikosulkee sen, ja jännitemittari sarjassa lähes pysäyttää virran.</li>
