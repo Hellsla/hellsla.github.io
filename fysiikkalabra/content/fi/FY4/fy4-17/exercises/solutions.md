@@ -126,7 +126,7 @@ a 0
 **Muunnokset:** Tiheyksien suhde on yksikötön, joten tilavuus voidaan laskea suoraan kuutiodesimetreinä; muunnoksia ei tarvita.
 **Sijoitus:** $V_\text{syrj} = \dfrac{600\,\text{kg/m}^3}{1000\,\text{kg/m}^3} \cdot 3{,}00\,\text{dm}^3 = 1{,}80\,\text{dm}^3$
 **Vastaus:** $1{,}80\,\text{dm}^3$, kolme merkitsevää numeroa kuten tilavuudessa $3{,}00\,\text{dm}^3$.
-**Järkevyys:** Palikan tiheys on $0{,}60$-kertainen veteen verrattuna, joten $60\,\%$ palikasta on veden alla: $0{,}60 \cdot 3{,}00\,\text{dm}^3 = 1{,}80\,\text{dm}^3$. Palikan massa $1{,}80\,\text{kg}$ on yhtä suuri kuin syrjäytetyn veden massa, joten noste vastaa painoa.
+**Järkevyys:** Palikan tiheys on $0{,}60$-kertainen veteen verrattuna, joten $60\,\%$ palikasta on veden alla, eli $1{,}80\,\text{dm}^3$. Palikan massa $1{,}80\,\text{kg}$ on yhtä suuri kuin syrjäytetyn veden massa, joten noste vastaa painoa.
 
 ## fy4-17-L2-02
 **Annettu:** jään tiheys $\rho_\text{kappale} = 917\,\text{kg/m}^3$, taulukosta veden tiheys $\rho_\text{neste} = 1000\,\text{kg/m}^3$
@@ -209,9 +209,9 @@ G 126,5
 F_noste 126,5 ylös työntö @ala
 a 0
 ```
-**Kaava:** $F_\text{noste} - G = 0$, missä $G = (m_0 + m_\text{He} + m)g$ ja $m_\text{He} = \rho_\text{He} V$. Noste on $\rho_\text{ilma} V g$, joten $m = (\rho_\text{ilma} - \rho_\text{He})V - m_0$
+**Kaava:** $F_\text{noste} - G = 0$, missä $G = (m_0 + m_\text{He} + m)g$ ja $m_\text{He} = \rho_\text{He} V$. Noste on $\rho_\text{ilma} V g$, joten $m = m_1 - m_0$, missä $m_1 = (\rho_\text{ilma} - \rho_\text{He})V$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Putoamiskiihtyvyys $g$ supistuu pois.
-**Sijoitus:** $(\rho_\text{ilma} - \rho_\text{He})V = 1{,}111\,\text{kg/m}^3 \cdot 10{,}0\,\text{m}^3 = 11{,}11\,\text{kg}$ ja $m = 11{,}11\,\text{kg} - 2{,}00\,\text{kg} = 9{,}11\,\text{kg}$
+**Sijoitus:** $m_1 = 1{,}111\,\text{kg/m}^3 \cdot 10{,}0\,\text{m}^3 = 11{,}11\,\text{kg}$ ja $m = 11{,}11\,\text{kg} - 2{,}00\,\text{kg} = 9{,}11\,\text{kg}$
 **Vastaus:** $9{,}11\,\text{kg}$, kolme merkitsevää numeroa kuten tilavuudessa $10{,}0\,\text{m}^3$ ja kuoren massassa.
 **Järkevyys:** Kymmenen kuutiometriä ilmaa painaa noin $13\,\text{kg}$, ja helium painaa siitä vain noin $1{,}8\,\text{kg}$. Pallo voi siis nostaa noin $11\,\text{kg}$, josta kuori vie $2\,\text{kg}$. Kuorman massa $9{,}11\,\text{kg}$ on tällainen.
 
@@ -243,7 +243,7 @@ a 0
 ```
 **Kaava:** $\Delta V = \dfrac{m}{\rho_\text{vesi}} - \dfrac{m}{\rho_\text{kivi}}$
 **Muunnokset:** Tilavuudet lasketaan kuutiometreinä ja muutetaan lopuksi kuutiodesimetreiksi: $1\,\text{m}^3 = 1000\,\text{dm}^3$.
-**Sijoitus:** $\Delta V = \dfrac{2{,}00\,\text{kg}}{1000\,\text{kg/m}^3} - \dfrac{2{,}00\,\text{kg}}{2{,}50 \cdot 10^3\,\text{kg/m}^3} = 2{,}00 \cdot 10^{-3}\,\text{m}^3 - 0{,}800 \cdot 10^{-3}\,\text{m}^3 = 1{,}20\,\text{dm}^3$
+**Sijoitus:** $\dfrac{m}{\rho_\text{vesi}} = \dfrac{2{,}00\,\text{kg}}{1000\,\text{kg/m}^3} = 0{,}00200\,\text{m}^3$ ja $\dfrac{m}{\rho_\text{kivi}} = 0{,}000800\,\text{m}^3$, joten $\Delta V = 0{,}00120\,\text{m}^3 = 1{,}20\,\text{dm}^3$
 **Vastaus:** $1{,}20\,\text{dm}^3$, kolme merkitsevää numeroa kuten massassa ja tiheydessä. Syrjäytetty tilavuus pienenee, joten lammen vedenpinta laskee.
 **Järkevyys:** Veneessä kivi syrjäyttää $2{,}00\,\text{dm}^3$, koska veden on kannateltava sen koko paino. Pohjalla kivi syrjäyttää vain $\dfrac{2{,}00\,\text{dm}^3}{2{,}50} = 0{,}800\,\text{dm}^3$, koska se on vettä tiheämpi. Erotus on $1{,}20\,\text{dm}^3$.
 

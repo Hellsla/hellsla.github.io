@@ -290,16 +290,16 @@
         "prompt": "Vertaa kellumaan asettuneiden kuutioiden nostetta ja painoa sekä veden alla olevaa osuutta tiheyteen. Mitä huomaat?",
         "choices": [
           {
-            "text": "Kelluvalla kuutiolla noste on yhtä suuri kuin paino, ja veden alla oleva osuus on sama kuin tiheyksien suhde.",
+            "text": "Kelluvalla kuutiolla noste on painon suuruinen, ja veden alla on tiheyksien suhteen verran tilavuutta.",
             "correct": true,
             "feedback": "Oikein. Männyllä noste ja paino ovat molemmat $4{,}41\\,\\text{N}$ ja osuus on $45{,}0\\,\\%$, kun $\\dfrac{450}{1000} = 0{,}45$. Jäällä osuus on $91{,}7\\,\\%$. Alumiini ei kellu: sen noste $9{,}81\\,\\text{N}$ jää painon $26{,}5\\,\\text{N}$ alle, ja se on kokonaan veden alla pohjalla."
           },
           {
-            "text": "Noste on aina $9{,}81\\,\\text{N}$, joten kelluva kuutio on kokonaan veden alla.",
+            "text": "Noste on aina $9{,}81\\,\\text{N}$, joten myös kelluva kuutio on kokonaan veden alla ja paino vaihtelee.",
             "feedback": "Noste $9{,}81\\,\\text{N}$ on kuutiolla, joka on kokonaan veden alla. Kelluva kuutio syrjäyttää vain osan tilavuudestaan, jolloin noste pienenee painon suuruiseksi: männyllä $4{,}41\\,\\text{N}$."
           },
           {
-            "text": "Raskaampi kuutio nousee korkeammalle veden pinnan yläpuolelle.",
+            "text": "Mitä raskaampi kuutio on, sitä korkeammalle se nousee veden pinnan yläpuolelle, koska paino on suurempi.",
             "feedback": "Kuutiot, joiden tiheys on suurempi, ovat syvemmällä veden alla: mänty $45{,}0\\,\\%$, jää $91{,}7\\,\\%$. Mitä lähempänä kappaleen tiheys on veden tiheyttä, sitä suurempi osa on veden alla."
           }
         ]
@@ -369,13 +369,17 @@
         "prompt": "Katso taulukkoa. Milloin noste kasvaa syvyyden mukana ja milloin ei?",
         "choices": [
           {
-            "text": "Se kasvaa, kun kuutio työntyy veden alle, ja pysyy samana, kun kuutio on kokonaan veden alla.",
+            "text": "Se kasvaa kuution työntyessä veden alle ja pysyy samana, kun kuutio on kokonaan veden alla.",
             "correct": true,
             "feedback": "Oikein. Syvyydellä $0\\,\\text{cm}$ kuutio ei syrjäytä vettä ja noste on nolla. Syvyydellä $5\\,\\text{cm}$ puolet kuutiosta on veden alla ja noste on $4{,}91\\,\\text{N}$. Syvyydestä $10\\,\\text{cm}$ alkaen kuutio on kokonaan veden alla ja noste on $9{,}81\\,\\text{N}$ kaikilla syvyyksillä."
           },
           {
-            "text": "Se kasvaa koko ajan syvyyden mukana.",
+            "text": "Se kasvaa koko ajan syvyyden mukana, koska paine kasvaa syvyyden mukana.",
             "feedback": "Taulukossa noste on syvyyksillä $10\\,\\text{cm}$ ja $20\\,\\text{cm}$ sama, $9{,}81\\,\\text{N}$. Kun kuutio on kokonaan veden alla, syrjäytetty tilavuus ei kasva, joten noste ei kasva."
+          },
+          {
+            "text": "Se pienenee syvyyden kasvaessa, koska kuutiota on silloin vaikeampi pitää paikallaan.",
+            "feedback": "Taulukossa noste ei pienene: syvyyksillä $10\\,\\text{cm}$ ja $20\\,\\text{cm}$ se on $9{,}81\\,\\text{N}$. Tangon voima on paino miinus noste, ja kumpikaan ei muutu, kun kuutio on kokonaan veden alla."
           }
         ]
       }
@@ -452,16 +456,16 @@
         "prompt": "Teräskuutio kelluu elohopeassa. Miksi?",
         "choices": [
           {
-            "text": "Elohopean tiheys on suurempi kuin teräksen, joten kuutio syrjäyttää osan tilavuudestaan ja noste on yhtä suuri kuin paino.",
+            "text": "Elohopean tiheys on suurempi kuin teräksen, joten noste on painon suuruinen jo osittain upoksissa.",
             "correct": true,
             "feedback": "Oikein. Elohopean tiheys $13530\\,\\text{kg/m}^3$ on suurempi kuin teräksen $7800\\,\\text{kg/m}^3$. Kuutio kelluu, ja veden alla on $\\dfrac{7800}{13530} = 0{,}576$ eli $57{,}6\\,\\%$ kuutiosta. Vedessä ja merivedessä teräs uppoaa."
           },
           {
-            "text": "Elohopea on nestemäinen metalli, joten se ei aiheuta nostetta teräkseen.",
+            "text": "Elohopea on metalli eikä vesi, joten Arkhimedeen laki ei päde siihen eikä se aiheuta nostetta.",
             "feedback": "Noste kohdistuu kaikkeen nesteeseen upotettuun kappaleeseen: se on syrjäytetyn nesteen paino. Elohopeassa nostetta on paljon, koska elohopea on tiheää: koko kuution upottaessa noste olisi $133\\,\\text{N}$, painoa $76{,}5\\,\\text{N}$ suurempi."
           },
           {
-            "text": "Elohopeassa kappaleisiin ei kohdistu putoamiskiihtyvyyttä.",
+            "text": "Elohopeassa teräksen paino on pienempi, koska putoamiskiihtyvyys on siinä pienempi.",
             "feedback": "Putoamiskiihtyvyys on sama $9{,}81\\,\\text{m/s}^2$ kaikissa nesteissä, ja paino pysyy $76{,}5\\,\\text{N}$:na. Elohopeassa noste on suurempi, koska sen tiheys on suurempi."
           }
         ]

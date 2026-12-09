@@ -5,9 +5,9 @@ ok   build
 ok   sims
 ok   inquiry (172 passed, 0 failed)
 ok   answer positions
-FAIL layout 360 px
-FAIL layout 390 px
-FAIL layout 768 px
+ok   layout 360 px
+ok   layout 390 px
+ok   layout 768 px
 ok   layout 1280 px
 browser for the layout: mcr.microsoft.com/playwright/python:v1.65.0-noble
 fy4-17: draft (science=missing, pedagogy=missing, visual=missing); exercises: draft (science=missing, pedagogy=missing, visual=missing)
