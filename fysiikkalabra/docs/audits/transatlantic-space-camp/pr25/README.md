@@ -16,7 +16,7 @@ After round 2 only wording polish (wrap-up heading, "change the wrapping", "no h
 Deterministic: `check_layout.py transatlantic-lesson-2` OK at 360, 390, 640, 768, 1024, 1280, 1440, 1920 px (en, fi-easy, default); `test_jaksot.py` passes. Screenshots at 360 and 1280 px: `lesson-2-*.png`, `s-*-*.png`.
 
 ## Chang'e-4 radiation value (1.4 mSv/day)
-Not confirmed, so "indicative only" stays. The original paper (Zhang and others, Science Advances 2020, doi 10.1126/sciadv.aaz1950) could not be read: this environment blocks www.science.org and also the open copies at PMC / Europe PMC (pmc.ncbi.nlm.nih.gov, europepmc.org) and DLR. Host needed: one of www.science.org, pmc.ncbi.nlm.nih.gov or europepmc.org (all open access). The queue reminder stays.
+Not confirmed, so "indicative only" stays. The original paper (Zhang and others, Science Advances 2020, doi 10.1126/sciadv.aaz1950) could not be read. After the coordinator allowed pmc.ncbi.nlm.nih.gov and europepmc.org (2026-12-09): PMC answered a plain request with a reCAPTCHA challenge page and the Europe PMC REST endpoint with HTTP 403 (a bot refusal, not a network block); www.science.org and DLR are still blocked. Getting past a site's refusal of automated clients is not done here. What is missing: the paper's full text by a route that serves automated clients, for example the NCBI E-utilities or PMC OA service (eutils.ncbi.nlm.nih.gov, www.ncbi.nlm.nih.gov/pmc/utils/oa) or a copy the teacher downloads into the repository. The queue reminder stays.
 
 ## Left on purpose
 - The readings table has no cell borders at 1280 px and stacks at 360 px (shared `taulukko` component; a shared PR).
