@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 9a369f6c43527ddb
+VERDICT: PASS
+CONTENT-HASH: 7170611c28d3b0b4
+SCOPE: delta added-exercise from 78c192e9688da8a6 base 59cea5741c08
 
 ## Blocking
-- [Major] solutions.md fy3-7-L1-10 Järkevyys (open-exercises-1280-10) — the check writes $cm = 4{,}19\,\text{kJ/K}\cdot2{,}0 = 8{,}4\,\text{kJ/K}$: c is given as kJ/K and m has no unit — a wrong unit in new text, the units do not multiply to the result — a student cannot follow it — write $cm = 4{,}19\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}}\cdot2{,}0\,\text{kg} = 8{,}4\,\tfrac{\text{kJ}}{\text{K}}$ and $\Delta T = \dfrac{Q}{cm}$ with Q and the numbers substituted.
+None.
 
 ## Polish
-- [Minor] solutions.md fy3-7-L1-10 — last sentence "Tämä sopii siihen, että…" is vague; say "Jään sulattaminen vaatii siis yhtä paljon energiaa kuin saman vesimäärän lämmittäminen noin 80 K."
+- [Minor] solutions.md fy3-7-L1-10 Järkevyys — the fraction in "ΔT = Q/(cm)" sits mid-sentence and enlarges the line; acceptable, optional: put the formula after a colon.
 
 ## Checked
-- Delta: fy3-7-L1-10 (open-exercises-1280-10): chain, Assumptions, Järkevyys block rendered with the unit defect.
+- Delta: fy3-7-L1-10 (fy3-7-open-exercises-1280-10): Oletukset, Kaava, Arvio, Tarkempi lasku, Vastaus, Järkevyys. The earlier unit defect is fixed: c = 4,19 kJ/(kg·K), m = 2,0 kg, cm = 8,4 kJ/K; the vague last sentence is now explicit. Layout fine.
 
 ## Scores
-illustrations 4 · typography 3 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

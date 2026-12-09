@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e5a69599d9e4ae43
-SCOPE: delta added-exercise from 4dcd16ae4771e4ad base 59cea5741c08
+CONTENT-HASH: 37ae6d8a6964846e
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] solutions.md fy3-10-L2-10 Arvio päässä — "n ≈ 4·10^3 mol, joten n ≈ 4·10^3 mol" repeats itself; drop the second half.
-- [Minor] exercises.json fy3-10-L2-10 — option feedback 10^3 mol writes "56 m^3" for the floor area 56 m^2 in the fraction; and the reason feedback "n = 41 mol" is p/(RT), which is 41 mol/m^3. For science: check the unit.
+- [Minor] solutions.md fy3-10-L2-10 Arvio päässä — "n ≈ 4·10^3 mol, joten n ≈ 4·10^3 mol" repeats itself; drop the second half (carried from the earlier report).
 
 ## Checked
-- Delta: fy3-10-L2-10 (open-exercises-L2-1280-12, -13): reasons, solution, display fraction, Järkevyys block. Layout fine.
+- Delta: fy3-10-L2-10 reasons and feedback (fy3-10-open-exercises-L2-1280-12): the changed feedback line now has no number, so the unit doubt is gone; layout and the solution block unchanged and fine.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
