@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f349fa81cb155b7b
+CONTENT-HASH: 6c2259013e921e84
+SCOPE: delta added-exercise from f349fa81cb155b7b base 7c23a78e2fbb
 ## Blocking
 (none)
 ## Polish
-(none)
+- fy3-7-L1-10: the solution and distractor feedback write "s : m"; use s/m or a fraction.
+- fy3-7-L1-10 uses s = 333 kJ/kg while L2-08 uses 334 kJ/kg; keep one table value across the set.
 ## Checked
-- Delta: only the Formula step of model solutions changed, plus paragraph splits in Principle/Model answer; no number, unit, answer or task text changed.
-- Formula rows now start from the basic equation and derive the asked quantity symbolically, one equation per row, as the house rule asks; the packet diff shows them flattened onto one line, the files hold aligned blocks.
-- Where the asked quantity is already alone, the row says so (no empty rearrangement step).
-- Each Formula row leads to the symbolic form that the Substitution step uses; nothing skipped.
-- Judged from the diff and solutions.md on disk; captures not opened.
+- Task: a lookup (MAFY) with a hint naming the table; the situation first, the question last.
+- Distractors are real errors (J vs kJ, division, vaporisation heat); numbers check (666 J, 1.7e5, 4.5e6 J which rounds to 1e7 by the stated rule).
+- Solution notes the ice is already at 0 °C, so no warming step; sanity check 80 K for 2 kg of water is correct.
+- Fits the slot (latent heat of fusion) and is not a repeat of L1-01 (cool bag) in kind.
+- Delta: only the added exercise judged; the rest is as passed. Captures not opened (judged from the packet's JSON and solution).

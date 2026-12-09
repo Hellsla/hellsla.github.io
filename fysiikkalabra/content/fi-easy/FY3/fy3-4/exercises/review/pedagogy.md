@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d78f2368cbfbb8e4
+CONTENT-HASH: 94a3473fbdb31621
+SCOPE: delta added-exercise from d78f2368cbfbb8e4 base 59cea5741c08
 ## Blocking
 (none)
 ## Polish
-(none)
+- exercises.json fy3-4-L2-09 — one multiplication with a cm²→m² conversion and the formula given in the text is closer to level 1 than 2; acceptable as the set's estimation task, but could move to level 1 or drop the formula from the text.
 ## Checked
-- Delta: only the Kaava step of the model solutions changed. The packet diff shows the new Kaava lines run together; the files on disk hold them as aligned display blocks (one equation per row, equals signs aligned), so the diff is a flattening artifact and not a defect.
-- Every Kaava block starts from the basic equation or law and ends in the asked quantity solved in symbols before any substitution (CLAUDE.md read-through rule); the brackets and $ delimiters balance.
-- Steps after Kaava (Muunnokset, Sijoitus, Vastaus, Järkevyys) are unchanged and still follow from the new Kaava rows; the principle is still explained in Periaate.
-- Judged from the diff and the solutions file on disk; captures not opened. Hash unchanged at start and end.
+- L2-09: situation first, question last; everyday context (palm); needs only p0 = 101 kPa from the lesson summary.
+- Four distractors each name one real error (unit conversion, area 1 m², F = p/A, wrong rounding); reasons likewise.
+- Solution: principle, assumptions with ranges, conversion, symbolic formula, mental estimate, exact calculation, sanity check; numbers verified (1013 N; 665...1370 N).
+- Set fit: no repeat of the worked example; adds the estimation kind the set lacked.
+- Finnish and units correct.
+- Judged from the packet (added exercise, its solution, the set list); captures not opened. Hash unchanged at start and end.
