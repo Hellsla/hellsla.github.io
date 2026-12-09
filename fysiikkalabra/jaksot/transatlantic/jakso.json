@@ -357,6 +357,13 @@
           ]
         },
         {
+          "type": "kuva",
+          "id": "fig-habitat",
+          "file": "habitat.svg",
+          "alt": "Cross-section of a dome-shaped habitat on the Moon or Mars. The dome is a strong pressure shell, and arrows inside show the air pushing outward on it. A thick layer of regolith covers the shell as a radiation shield. Inside are the crew area and tanks and crates for water, oxygen and food. An airlock module on the left is the way in and out, and solar panels stand on the ground to the right.",
+          "caption": "A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Habitat Insulation, is about that heat."
+        },
+        {
           "type": "kortit",
           "id": "mission-b",
           "title": "Mission B · Satellite Challenge",

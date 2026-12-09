@@ -206,13 +206,24 @@ def validate(icons=()):
 #   vertailu      "head": [what is compared, one name per column], "rows": [{"label", "cells": [text | {"t", "rel"}]}] with
 #                 "rel" 0..1 drawing a bar (the value relative to the largest of the row); a table without script, with ahjo.js
 #                 one button per column (pressed = shown) to compare any of them; optional "note"
+#   simulaatio    "sim": the name of a folder of assets/sims/<unit id>/ (sim.js, optional model.js and sim.css; published at
+#                 sims/<unit id>/<name>/), "lead" (at most 30 words, under the boxes), "howto", "model", "calc": lists of
+#                 paragraphs for the three closed boxes Käyttöohje, Mallin oletukset and Laskennan selitys (their titles are the
+#                 lesson pages', lang inquiry.sim_*). The same card as a lesson page's (canvas, the sim's own speed choice, the
+#                 sim's strings in lang "sims.<name>"); one on a page, and not inside rinnakkain or avattava
+#   avattava      "summary" (the button's text), "blocks": [teksti | lista | taulukko | kappale]: a closed native <details>, no
+#                 script; a display formula is a kappale of "$$…$$"; a table has "caption" (read aloud only); optional "id"
 #   varoitukset   "draft", "stop"
 #   roolit        "roles": [{"who": "mentor" | "teacher", "items"}], "note"
 #   turva-aiheet  "topics": [{"id", "icon", "title", "do", "teacher"}]
 #   loppulinkit   "text", "link": {"title", "href"} (shown where that page is built), "links": [{"title", "url"}]
 BLOCKS = ("teksti", "lista", "kortit", "linkit", "pikavalikko", "nyt", "kokemukset", "sarakkeet", "johdanto", "polku", "ohjelinkit",
-          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu")
-SECTIONS = ("teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu")
+          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu", "simulaatio", "avattava")
+SECTIONS = ("teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu", "simulaatio")
+OPEN_BLOCKS = ("teksti", "lista", "taulukko", "kappale")   # what an avattava may hold
+SIM_LEAD_WORDS = 30   # a simulation card's visible lead (inquiry.LEAD_WORDS)
+SIM_NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+SIMS = ROOT / "assets" / "sims"   # a unit's simulations: assets/sims/<unit id>/<name>/
 PICS = "kuvat"
 RASTER = (".jpg", ".jpeg", ".png", ".webp")
 PIC_DIR = "pics/jaksot"        # where build.py puts a unit's raster pictures: pics/jaksot/<unit id>/<file>
@@ -284,6 +295,70 @@ def _ext(u, l):
     said = ", ".join(esc(x) for x in (u.get("external", "avautuu uuteen välilehteen"), u.get("in_english")) if x)
     return (f'<a href="{esc(l["url"])}" rel="external noopener" target="_blank">{esc(l["title"])}{icon("ext", "ahjo-icon kr-ext")}'
             f'<span class="visually-hidden"> ({said})</span></a>')
+
+
+def _table_html(b, caption):
+    """A table of a taulukko block: a head, the first cell of a row its head, the caption read aloud only; used by the
+    block itself and by an avattava."""
+    rows = "".join("<tr>" + f'<th scope="row">{esc(r[0])}</th>' + "".join(f'<td data-label="{esc(h)}"><span class="kr-cell">{esc(c)}</span></td>' for h, c in zip(b["head"][1:], r[1:])) + "</tr>" for r in b["rows"])
+    return (f'<table class="kr-table"><caption class="visually-hidden">{esc(caption)}</caption><thead><tr>'
+            + "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"]) + f'</tr></thead><tbody>{rows}</tbody></table>'
+            + (f'<p class="kr-note">{esc(b["note"])}</p>' if b.get("note") else ""))
+
+
+def _open_inner(b):
+    """One block inside an avattava, without a heading or a section of its own (the existing renderers' parts)."""
+    t = b["type"]
+    if t == "teksti": return "".join(f"<p>{esc(x)}</p>" for x in b["text"])
+    if t == "kappale": return f'<p{f" class={chr(34)}{b["class"]}{chr(34)}" if b.get("class") else ""}>{esc(b["text"])}</p>'
+    if t == "lista":
+        if b.get("ordered"): return '<ol class="kr-steps">' + "".join(f"<li>{esc(x)}</li>" for x in b["items"]) + "</ol>"
+        return _ul(b["items"], b.get("list_class", ""))
+    if t == "taulukko": return _table_html(b, b["caption"])
+    raise ValueError(f"jaksot: an avattava holds {OPEN_BLOCKS}, not {t!r}")
+
+
+def sim_folder(jid, name):
+    """The folder of a unit's simulation: assets/sims/<unit id>/<name>/."""
+    return SIMS / jid / name
+
+
+def sim_pub(jid, name):
+    """Where build.py publishes it, relative to the site: sims/<unit id>/<name>."""
+    return f"sims/{jid}/{name}"
+
+
+def sim_blocks(d):
+    """The simulaatio blocks of a unit, as (page, block): the simulation of each page."""
+    return [(p, b) for p in d.get("pages", []) for b in p.get("blocks", []) if b.get("type") == "simulaatio"] if generic(d) else []
+
+
+def sim_uses():
+    """{simulation name: [page file stems]} per unit {unit id: ...}: the simulations the live units' pages use, for the build (it
+    publishes each folder) and for scripts/ci_scope.py (a changed folder tests those pages)."""
+    out = {}
+    for jid in ids():
+        d = load(jid)
+        if not generic(d) or d["jakso"].get("status") != "live": continue
+        for p, b in sim_blocks(d): out.setdefault(jid, {}).setdefault(b["sim"], []).append(p["file"][:-5])
+    return out
+
+
+def _sim_card(jid, b, lang):
+    """The card of a simulaatio block: the lesson page's markup (build.py, inquiry.py sim_parts): a section #sim with the
+    canvas root, the page's strings, p5 and sim-embed.js, the sim's own files, the three closed boxes and the lead. The sim's
+    strings come from lang "sims.<name>" (Finnish where the language has none)."""
+    T = i18n.T(lang); name = b["sim"]; src, pub = sim_folder(jid, name), sim_pub(jid, name)
+    strings = {"js": T("js"), "format": {"decimal": T("format.decimal")}, "sim": i18n.sim_strings(name, lang) or i18n.sim_strings(name)}
+    css = f'<link rel="stylesheet" href="{pub}/sim.css">' if (src / "sim.css").is_file() else ""
+    model = f'<script src="{pub}/model.js"></script>' if (src / "model.js").is_file() else ""
+    boxes = "".join(f'<details class="sim-box"><summary>{esc(T("inquiry.sim_" + k))}</summary><div>' + "".join(f"<p>{esc(x)}</p>" for x in b[k]) + "</div></details>"
+                    for k in ("howto", "model", "calc"))
+    return (f'<div class="kr-sim sim-card2" id="{esc(b["id"])}"><section id="sim" aria-labelledby="h-{esc(b["id"])}"><h2 id="h-{esc(b["id"])}">{esc(b["title"])}</h2>{css}'
+            f'<div id="sim-root" data-base="{pub}/"></div>'
+            '<script id="fl-strings" type="application/json">' + json.dumps(strings, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+            f'<script src="vendor/p5.min.js"></script><script src="sim-embed.js"></script>{model}<script src="{pub}/sim.js"></script>'
+            f'<div class="sim-info">{boxes}</div><div class="sim-lead"><p>{esc(b["lead"])}</p></div></section></div>')
 
 
 def _block(jid, d, b, lang, ctx=None):
@@ -416,11 +491,12 @@ def _block(jid, d, b, lang, ctx=None):
         fid = f' id="{esc(b["id"])}"' if b.get("id") else ""
         return f'<figure class="kr-fig{" kr-fig-wide" if b.get("wide") else ""}"{fid}>{pic}<figcaption>{esc(b["caption"])}</figcaption>{credit}</figure>'
     if t == "taulukko":
-        rows = "".join("<tr>" + f'<th scope="row">{esc(r[0])}</th>' + "".join(f'<td data-label="{esc(h)}"><span class="kr-cell">{esc(c)}</span></td>' for h, c in zip(b["head"][1:], r[1:])) + "</tr>" for r in b["rows"])
-        inner = (f'<table class="kr-table"><caption class="visually-hidden">{esc(b.get("caption") or b["title"])}</caption><thead><tr>'
-                 + "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"]) + f'</tr></thead><tbody>{rows}</tbody></table>'
-                 + (f'<p class="kr-note">{esc(b["note"])}</p>' if b.get("note") else ""))
-        return _sec(b["id"], b["title"], inner, b.get("lead", ""))
+        return _sec(b["id"], b["title"], _table_html(b, b.get("caption") or b["title"]), b.get("lead", ""))
+    if t == "simulaatio": return _sim_card(jid, b, lang)
+    if t == "avattava":
+        oid = f' id="{esc(b["id"])}"' if b.get("id") else ""
+        return (f'<details class="kr-open"{oid}><summary>{esc(b["summary"])}</summary>'
+                f'<div class="kr-open-body">' + "".join(_open_inner(x) for x in b["blocks"]) + '</div></details>')
     if t == "vertailu":
         def cell(c, h):
             c = c if isinstance(c, dict) else {"t": c}
@@ -503,7 +579,45 @@ NEEDS = {   # what each block type must have (a list unless said otherwise), bey
     "teksti": ("text",), "lista": ("items",), "linkit": ("links",), "pikavalikko": ("items",), "kokemukset": ("past", "upcoming_links"),
     "sarakkeet": ("cols",), "polku": ("stages",), "ohjelinkit": ("guides",), "kausi": ("phases",), "paivakirja": ("questions", "template"),
     "rinnakkain": ("blocks",), "taidot": ("skills",), "roolit": ("roles",), "turva-aiheet": ("topics",), "loppulinkit": ("links",), "taulukko": ("head", "rows"), "vertailu": ("head", "rows"),
+    "simulaatio": ("howto", "model", "calc"), "avattava": ("blocks",),
 }
+
+
+def _sim_problems(jid, b, bw, on_page, inside):
+    """Errors in a simulaatio block: the folder and its sim.js, the strings, the lead, the three boxes, one card on a page."""
+    errs = []
+    name = b.get("sim") or ""
+    if not SIM_NAME.fullmatch(name): errs.append(f"{bw}: sim is the name of a folder of assets/sims/{jid}/ (lower case, digits, hyphens)")
+    elif not (sim_folder(jid, name) / "sim.js").is_file(): errs.append(f"{bw}: no simulation assets/sims/{jid}/{name}/sim.js")
+    else:
+        if "__(" in (sim_folder(jid, name) / "sim.js").read_text() and name not in i18n.strings(i18n.SOURCE).get("sims", {}):
+            errs.append(f'{bw}: the simulation\'s texts are lang/fi.json "sims" -> "{name}", which has no such block')
+    if b.get("id") == "sim": errs.append(f'{bw}: id "sim" is the card\'s own')
+    if not (isinstance(b.get("lead"), str) and b["lead"].strip()): errs.append(f"{bw}: a lead of at most {SIM_LEAD_WORDS} words")
+    elif len(b["lead"].split()) > SIM_LEAD_WORDS: errs.append(f"{bw}: the lead is over {SIM_LEAD_WORDS} words; the longer text goes in howto, model or calc")
+    for k in ("howto", "model", "calc"):
+        if isinstance(b.get(k), list) and not all(isinstance(x, str) and x.strip() for x in b[k]): errs.append(f"{bw}: {k} is a list of paragraphs")
+    if len(on_page) > 1: errs.append(f"{bw}: one simulation on a page")
+    if inside: errs.append(f"{bw}: a simulation is not inside rinnakkain")
+    return errs
+
+
+def _open_problems(b, bw):
+    """Errors in an avattava block: the button text and the blocks it holds (no nested avattava or simulaatio)."""
+    errs = []
+    if not (isinstance(b.get("summary"), str) and b["summary"].strip()): errs.append(f"{bw}: summary is the button's text")
+    for k, x in enumerate(b.get("blocks", []) if isinstance(b.get("blocks"), list) else []):
+        xw = f"{bw} blocks[{k}]"
+        if not isinstance(x, dict) or x.get("type") not in OPEN_BLOCKS: errs.append(f"{xw}: type is one of {OPEN_BLOCKS}"); continue
+        t = x["type"]
+        if t == "teksti" and not (isinstance(x.get("text"), list) and x["text"] and all(isinstance(y, str) for y in x["text"])): errs.append(f"{xw}: text is a list of paragraphs")
+        if t == "kappale" and not (isinstance(x.get("text"), str) and x["text"]): errs.append(f"{xw}: text is a paragraph")
+        if t == "lista" and not (isinstance(x.get("items"), list) and x["items"] and all(isinstance(y, str) for y in x["items"])): errs.append(f"{xw}: items is a list of lines")
+        if t == "taulukko":
+            if not (isinstance(x.get("head"), list) and x["head"] and isinstance(x.get("rows"), list) and x["rows"] and all(isinstance(r, list) and len(r) == len(x["head"]) for r in x["rows"])):
+                errs.append(f"{xw}: a table has a head and rows with as many cells as the head has columns")
+            if not x.get("caption"): errs.append(f"{xw}: a table has a caption (read aloud only)")
+    return errs
 
 
 def validate_pages(jid, taken=()):
@@ -527,6 +641,7 @@ def validate_pages(jid, taken=()):
             if not p.get(key): errs.append(f"{pw}: no {key}")
         if not p.get("blocks"): errs.append(f"{pw}: no blocks")
         here = [x for b in p.get("blocks", []) for x in [b] + (b.get("blocks", []) if b.get("type") == "rinnakkain" else [])]
+        nested = [x for b in p.get("blocks", []) if b.get("type") == "rinnakkain" for x in b.get("blocks", [])]
         page_ids = [b.get("id") for b in here if b.get("id")] + [s.get("id") for b in here for s in b.get("stages", []) + b.get("topics", []) if isinstance(s, dict)]
         ids += page_ids
         for b in here:
@@ -570,6 +685,8 @@ def validate_pages(jid, taken=()):
                     for c in r.get("cells", []) if isinstance(r, dict) else []:
                         if isinstance(c, dict) and not (isinstance(c.get("t"), str) and (c.get("rel") is None or isinstance(c["rel"], (int, float)) and 0 <= c["rel"] <= 1)):
                             errs.append(f"{bw}: a cell is text or {{t, rel 0..1}}")
+            if b["type"] == "simulaatio": errs += _sim_problems(jid, b, bw, [x for x in here if x.get("type") == "simulaatio"], b in nested)
+            if b["type"] == "avattava": errs += _open_problems(b, bw)
             for l in b.get("links", []) if b["type"] == "linkit" else []:
                 if not l.get("title") or bool(l.get("href")) == bool(l.get("url")) or (l.get("url") and not l["url"].startswith("https://")):
                     errs.append(f"{bw}: a link has a title and either href (a page of the site) or an https url")
@@ -591,7 +708,7 @@ def validate_pages(jid, taken=()):
         errs += [f"{name}: differs from {where} at {p}" for p in shape_diff(d, t)]
         if generic(t) and len(t["pages"]) == len(d["pages"]):
             def same(x):   # what a translation keeps: files, types, ids, links, icons, chapter references
-                KEEP = ("file", "type", "id", "from", "ordered", "href", "url", "icon", "refs", "who", "phase", "variant", "class", "list_class", "photos")
+                KEEP = ("file", "type", "id", "sim", "from", "ordered", "href", "url", "icon", "refs", "who", "phase", "variant", "class", "list_class", "photos")
                 def keep(v):
                     if isinstance(v, dict): return {k: (w if k in KEEP else keep(w)) for k, w in v.items() if k in KEEP or isinstance(w, (dict, list))}
                     return [keep(w) for w in v if isinstance(w, (dict, list))]
