@@ -381,7 +381,7 @@
       "reasons": [
         {
           "text": "The amount of substance depends only on pressure and temperature as $n = \\tfrac{p}{RT}$, so the size of the room does not matter.",
-          "feedback": "The volume is part of the equation of state: without it $n = 41\\,\\text{mol}$ would hold for any room, even a closet."
+          "feedback": "The volume is part of the equation of state: without it the result would be the same for any room, even a closet."
         },
         {
           "text": "The volume is length times width times height, and $n = \\tfrac{pV}{RT}$ with the temperature in kelvins.",

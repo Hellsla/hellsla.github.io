@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 0153dce31f9e43a0
+CONTENT-HASH: 0e99e49869798e65
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md (helium-bottle task, Kaava last row) — the balloon count is now written $N = \Delta n / n_\text{p}$, but the lesson uses $N$ for the number of particles ($N = nN_\text{A}$, $p \propto NT/V$). Use another symbol (e.g. $N_\text{p}$ or "pallojen lukumäärä $= \Delta n/n_\text{p}$").
-- exercises/solutions.md (oxygen-bottle and argon tasks) — Kaava now ends with $p = mRT/(MV)$, while Sijoitus still computes $n$ first and then $nRT/V$. Correct physics; the house rule asks to substitute into the last symbolic form, so either stop the Kaava at $p = nRT/V$ or substitute into $mRT/(MV)$.
+- exercises.json:384 (fy3-10-L2-10, first reason's feedback) — "$n = 41\,\text{mol}$" is dimensionally wrong: $p/(RT) = 41\,\text{mol/m}^3$ is an amount per volume, not an amount — write "saataisiin $41\,\text{mol/m}^3$, joka ei ole ainemäärä". The point of the feedback (the volume belongs in the equation) is right.
+- exercises.json (fy3-10-L2-10, text) — the question asks to estimate $n$, but the word "suuruusluokka" appears only in the definition that follows — ask "Arvioi päässä ilman ainemäärän $n$ suuruusluokka …".
 
 ## Checked
-- Every changed Kaava starts from $pV = nRT$ (or $n = m/M$, $M = m/n$) and solves symbolically: $n = pV/(RT)$, $p = nRT/V$, $V = nRT/p$, $T = pV/(nR)$, $M = mRT/(pV)$, $N = pVN_\text{A}/(RT)$; all algebra and the absolute pressure/kelvin conditions right.
-- Diesel task: $p_1V_1 = nRT_1$, $p_2V_2 = nRT_2$ → $T_2 = T_1\,p_2V_2/(p_1V_1)$; closed valves give constant $n$; 828 K, 555 °C recomputed.
-- Two-gas graph task: $n_\text{A} - n_\text{B} = (p_\text{A}-p_\text{B})V/(RT)$ and $n_\text{A}/n_\text{B} = p_\text{A}/p_\text{B}$ at the same $T$ and $V$: 0,0241 mol and 1,67 recomputed.
-- Window gap: $\Delta m = n(M_\text{Ar} - M_\text{ilma})$, $pAd = nRT$ → $d = \Delta m\,RT/(pA(M_\text{Ar}-M_\text{ilma}))$; same $n$ at same $p, V, T$ is the right reason.
-- Leak tank: $\Delta p\,V = \Delta n\,RT$ at constant $V, T$; gauge offset cancels; 0,719 kg recomputed.
-- Combined law derived from $pV/T = nR$; 2,31 l recomputed. Tyre leak: $1 - p_2T_1/(p_1T_2) = 5{,}47\,\%$ recomputed.
-- Slope task: $V = (nR/p)\,T$, $k = nR/p$, $n = kp/R$; units cm³/K → 10⁻⁶ m³/K; 4,95 mmol recomputed.
-- Weather balloon and helium bottle: the added first row $pV = nRT$ and rows unchanged otherwise; interpolation formula right.
-- Numbers, Muunnokset and Sijoitus unchanged against the previous PASS; spot recomputation of 1,3·10²² molecules, 10,9 mol, 157,7 kPa, 8,96 l, 324 K, 179,6 bar, 27,9 g/mol agrees.
-- Hash the same at start and end.
+- Diff: the two `bar` edits (oxygen-bottle task and fy3-10-L3-03) only move "= 100 kPa" into one LaTeX span. No number or physics changed.
+- New fy3-10-L2-10: $n = pV/(RT)$ from $pV = nRT$ is solved symbolically, with $T$ in kelvins and $p$ in pascals. Air as an ideal gas is stated in the Periaate. The task is within FY3.
+- Recomputed: $10^{5}\cdot168/(8{,}31\cdot293{,}15) = 6{,}90\cdot10^{3}\,\text{mol}$, so the order of magnitude is $10^{4}\,\text{mol}$. The extremes $105\,\text{m}^3$ at 298 K and $240\,\text{m}^3$ at 288 K give $4{,}24\cdot10^{3}$ and $1{,}00\cdot10^{4}\,\text{mol}$, the same decade.
+- Distractors recomputed, each really wrong and its feedback right:
+  - floor area: $2{,}3\cdot10^{3}$
+  - $T = 20$: $1{,}01\cdot10^{5}$
+  - $R = 0{,}0831$ with SI units: $6{,}9\cdot10^{5}$
+  - $293/20 = 14{,}6$
+  - Exactly one option and one reason are correct.
+- The head estimate $10^{7}/(2{,}4\cdot10^{3}) \approx 4\cdot10^{3}$ is right.
+- The mass check agrees: $6{,}9\cdot10^{3}\,\text{mol}\cdot29\,\text{g/mol} = 200\,\text{kg}$ and $1{,}2\,\text{kg/m}^3\cdot168\,\text{m}^3 = 202\,\text{kg}$.
+- answers.py: the new lines use the file's own `R` and `K()`, and the asserts match my own decade function.
+- The hash was the same at the start and the end.

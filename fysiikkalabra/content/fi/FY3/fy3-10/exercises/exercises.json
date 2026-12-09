@@ -381,7 +381,7 @@
       "reasons": [
         {
           "text": "Ainemäärä riippuu vain paineesta ja lämpötilasta, $n = \\tfrac{p}{RT}$, joten huoneen koolla ei ole väliä.",
-          "feedback": "Tilavuus kuuluu tilanyhtälöön: ilman sitä saataisiin $n = 41\\,\\text{mol}$ mille tahansa huoneelle, vaikka komerolle."
+          "feedback": "Tilavuus kuuluu tilanyhtälöön: ilman sitä tulos olisi sama mille tahansa huoneelle, vaikka komerolle."
         },
         {
           "text": "Tilavuus on pituus kertaa leveys kertaa korkeus, ja $n = \\tfrac{pV}{RT}$, lämpötila kelvineinä.",

@@ -401,7 +401,7 @@ $$m_\text{v} = \dfrac{0{,}300 \cdot 45{,}0}{35{,}0}\,\text{kg} = 0{,}386\,\text{
 
 **Vastaus:** $10^{6}\,\text{J}$.
 
-**Järkevyys:** Jos pussin massa on $1{,}5\ldots3{,}0\,\text{kg}$, lämpömäärä on $5{,}0 \cdot 10^{5}\,\text{J}$ … $1{,}0 \cdot 10^{6}\,\text{J}$, eli aina sama suuruusluokka $10^{6}\,\text{J}$. Sama energia lämmittäisi $2{,}0\,\text{kg}$ vettä noin $80\,\text{K}$, sillä $\Delta T = \dfrac{Q}{cm}$ ja $c m = 4{,}19\,\text{kJ/K} \cdot 2{,}0 = 8{,}4\,\text{kJ/K}$. Tämä sopii siihen, että jään sulattaminen vaatii paljon energiaa.
+**Järkevyys:** Jos pussin massa on $1{,}5\ldots3{,}0\,\text{kg}$, lämpömäärä on $5{,}0 \cdot 10^{5}\,\text{J}$ … $1{,}0 \cdot 10^{6}\,\text{J}$, eli aina sama suuruusluokka $10^{6}\,\text{J}$. Sama energia lämmittäisi $2{,}0\,\text{kg}$ vettä noin $80\,\text{K}$, sillä $\Delta T = \dfrac{Q}{cm}$ ja $c m = 4{,}19\,\text{kJ/(kg}\cdot\text{K)} \cdot 2{,}0\,\text{kg}$, eli $c m = 8{,}4\,\text{kJ/K}$. Jään sulattaminen vaatii siis yhtä paljon energiaa kuin saman vesimäärän lämmittäminen noin $80\,\text{K}$.
 
 ## fy3-7-L2-09
 **Annettu:** jään massa $m = 0{,}60\,\text{kg}$; jään alkulämpötila $-16\,{}^\circ\text{C}$; $(Q,T)$-kuvaaja
