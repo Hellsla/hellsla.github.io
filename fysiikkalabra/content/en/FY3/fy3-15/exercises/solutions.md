@@ -376,7 +376,7 @@ $$
 
 $P_\text{o} = \dfrac{P_\text{s}}{\eta}$
 
-$P_\text{o} = \dfrac{200\,\text{MW}}{0.400} = 500\,\text{MW}$
+$$\begin{aligned} P_\text{o} &= \dfrac{200\,\text{MW}}{0.400} \\ &= 500\,\text{MW} \end{aligned}$$
 
 A day has $24 \cdot 3600\,\text{s} = 86\,400\,\text{s}$, so the energy is $E = P_\text{o}t$ and the mass of coal $m = E/H$:
 

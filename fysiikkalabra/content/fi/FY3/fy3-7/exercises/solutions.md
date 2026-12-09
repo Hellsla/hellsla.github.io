@@ -395,13 +395,13 @@ $$m_\text{v} = \dfrac{0{,}300 \cdot 45{,}0}{35{,}0}\,\text{kg} = 0{,}386\,\text{
 
 **Kaava symbolein.** $Q = sm$.
 
-**Arvio päässä.** $s \approx 300\,\text{kJ/kg}$ ja $m = 2\,\text{kg}$ antavat $Q \approx 600\,\text{kJ} = 6 \cdot 10^{5}\,\text{J}$, siis noin $10^{6}\,\text{J}$.
+**Arvio päässä.** $s \approx 300\,\text{kJ/kg}$ ja $m = 2\,\text{kg}$ antavat $Q \approx 600\,\text{kJ}$, eli $6 \cdot 10^{5}\,\text{J}$, siis noin $10^{6}\,\text{J}$.
 
-**Tarkempi lasku.** $Q = 333\,\text{kJ/kg} \cdot 2{,}0\,\text{kg} = 666\,\text{kJ} = 6{,}7 \cdot 10^{5}\,\text{J}$. Kerroin $6{,}7$ on yli $3$, joten suuruusluokka on $10^{6}\,\text{J}$.
+**Tarkempi lasku.** $Q = 333\,\text{kJ/kg} \cdot 2{,}0\,\text{kg}$. Tulos on $666\,\text{kJ}$ eli $6{,}7 \cdot 10^{5}\,\text{J}$. Kerroin $6{,}7$ on yli $3$, joten suuruusluokka on $10^{6}\,\text{J}$.
 
 **Vastaus:** $10^{6}\,\text{J}$.
 
-**Järkevyys:** Jos pussin massa on $1{,}5\ldots3{,}0\,\text{kg}$, lämpömäärä on $5{,}0 \cdot 10^{5}\ldots1{,}0 \cdot 10^{6}\,\text{J}$, eli aina sama suuruusluokka $10^{6}\,\text{J}$. Sama energia lämmittäisi $2{,}0\,\text{kg}$ vettä $666\,\text{kJ} : (4{,}19\,\text{kJ/K} \cdot 2{,}0) \approx 80\,\text{K}$, mikä sopii siihen, että jään sulattaminen vaatii paljon energiaa.
+**Järkevyys:** Jos pussin massa on $1{,}5\ldots3{,}0\,\text{kg}$, lämpömäärä on $5{,}0 \cdot 10^{5}\,\text{J}$ … $1{,}0 \cdot 10^{6}\,\text{J}$, eli aina sama suuruusluokka $10^{6}\,\text{J}$. Sama energia lämmittäisi $2{,}0\,\text{kg}$ vettä noin $80\,\text{K}$, sillä $\Delta T = \dfrac{Q}{cm}$ ja $c m = 4{,}19\,\text{kJ/K} \cdot 2{,}0 = 8{,}4\,\text{kJ/K}$. Tämä sopii siihen, että jään sulattaminen vaatii paljon energiaa.
 
 ## fy3-7-L2-09
 **Annettu:** jään massa $m = 0{,}60\,\text{kg}$; jään alkulämpötila $-16\,{}^\circ\text{C}$; $(Q,T)$-kuvaaja

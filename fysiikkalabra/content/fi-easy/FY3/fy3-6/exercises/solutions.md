@@ -327,9 +327,13 @@ Jäähtyminen hidastuu, koska luovutettu teho on verrannollinen lämpötilaeroon
 
 **Kaava symbolein.** $Q = cm\Delta T$, missä $\Delta T = T_\text{loppu} - T_\text{alku}$.
 
-**Arvio päässä.** $\Delta T \approx 28\,\text{K}$, $m = 150\,\text{kg}$ ja $c \approx 4\,\text{kJ/(kg}\cdot\text{K)}$ antavat $Q \approx 4 \cdot 150 \cdot 28\,\text{kJ} \approx 17\,000\,\text{kJ} \approx 2 \cdot 10^{7}\,\text{J}$, siis noin $10^{7}\,\text{J}$.
+**Arvio päässä.** $\Delta T \approx 28\,\text{K}$, $m = 150\,\text{kg}$ ja $c \approx 4\,\text{kJ/(kg}\cdot\text{K)}$ antavat $Q \approx 4 \cdot 150 \cdot 28\,\text{kJ}$. Se on noin $2 \cdot 10^{7}\,\text{J}$, siis noin $10^{7}\,\text{J}$.
 
-**Tarkempi lasku.** $\Delta T = 38\,{}^\circ\text{C} - 10\,{}^\circ\text{C} = 28\,\text{K}$ ja $Q = 4{,}182\,\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 150\,\text{kg} \cdot 28\,\text{K} = 17\,564\,\text{kJ}$, eli $1{,}8 \cdot 10^{7}\,\text{J}$. Kerroin $1{,}8$ on alle $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
+**Tarkempi lasku.** $\Delta T = 38\,{}^\circ\text{C} - 10\,{}^\circ\text{C} = 28\,\text{K}$ ja lämpömäärä on
+
+$$\begin{aligned} Q &= cm\Delta T \\ &= 4{,}182\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 150\,\text{kg} \\ &\cdot 28\,\text{K} \\ &= 17\,564\,\text{kJ} \end{aligned}$$
+
+Se on $1{,}8 \cdot 10^{7}\,\text{J}$. Kerroin $1{,}8$ on alle $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
 
 **Vastaus:** $10^{7}\,\text{J}$.
 

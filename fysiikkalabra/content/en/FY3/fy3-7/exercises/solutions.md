@@ -406,13 +406,13 @@ Steam that hits the skin condenses on the surface of the skin and gives this lar
 
 **Formula in symbols.** $Q = sm$.
 
-**Estimate in the head.** $s \approx 300\,\text{kJ/kg}$ and $m = 2\,\text{kg}$ give $Q \approx 600\,\text{kJ} = 6 \cdot 10^{5}\,\text{J}$, so about $10^{6}\,\text{J}$.
+**Estimate in the head.** $s \approx 300\,\text{kJ/kg}$ and $m = 2\,\text{kg}$ give $Q \approx 600\,\text{kJ}$, that is $6 \cdot 10^{5}\,\text{J}$, so about $10^{6}\,\text{J}$.
 
-**More accurate calculation.** $Q = 333\,\text{kJ/kg} \cdot 2.0\,\text{kg} = 666\,\text{kJ} = 6.7 \cdot 10^{5}\,\text{J}$. The factor $6.7$ is over $3$, so the order of magnitude is $10^{6}\,\text{J}$.
+**More accurate calculation.** $Q = 333\,\text{kJ/kg} \cdot 2.0\,\text{kg}$. The result is $666\,\text{kJ}$, that is $6.7 \cdot 10^{5}\,\text{J}$. The factor $6.7$ is over $3$, so the order of magnitude is $10^{6}\,\text{J}$.
 
 **Answer:** $10^{6}\,\text{J}$.
 
-**Reasonableness:** For a bag mass of $1.5\ldots3.0\,\text{kg}$ the quantity of heat is $5.0 \cdot 10^{5}\ldots1.0 \cdot 10^{6}\,\text{J}$, always the same order of magnitude $10^{6}\,\text{J}$. The same energy would warm $2.0\,\text{kg}$ of water by $666\,\text{kJ} : (4.19\,\text{kJ/K} \cdot 2.0) \approx 80\,\text{K}$, which fits the fact that melting ice takes a lot of energy.
+**Reasonableness:** For a bag mass of $1.5\ldots3.0\,\text{kg}$ the quantity of heat is $5.0 \cdot 10^{5}\,\text{J}$ … $1.0 \cdot 10^{6}\,\text{J}$, always the same order of magnitude $10^{6}\,\text{J}$. The same energy would warm $2.0\,\text{kg}$ of water by about $80\,\text{K}$, since $\Delta T = \dfrac{Q}{cm}$ and $cm = 4.19\,\text{kJ/K} \cdot 2.0 = 8.4\,\text{kJ/K}$. This fits the fact that melting ice takes a lot of energy.
 
 ## fy3-7-L2-09
 **Given:** mass of the ice $m = 0.60\,\text{kg}$; the initial temperature of the ice $-16\,{}^\circ\text{C}$; the $(Q,T)$ graph

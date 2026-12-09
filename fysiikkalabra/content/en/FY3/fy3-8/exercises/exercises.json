@@ -335,11 +335,11 @@
       "choices": [
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "This comes from leaving $\\Delta T$ out: $\\Delta l = \\alpha l_0 = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\cdot 1000\\,\\text{m} = 0.012\\,\\text{m}$. The change is also proportional to the change in temperature."
+          "feedback": "This comes from leaving $\\Delta T$ out: $\\alpha l_0 = 0.012\\,\\text{m}$. The change is also proportional to the change in temperature."
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",
-          "feedback": "Error: the temperature difference is read as $4\\,\\text{K}$. Then $\\Delta l = 12 \\cdot 10^{-6} \\cdot 1000 \\cdot 4 = 0.048\\,\\text{m}$. The difference is $40\\,\\text{K}$, so the result is ten times as large."
+          "feedback": "Error: the temperature difference is read as $4\\,\\text{K}$. Then $\\Delta l = 0.048\\,\\text{m}$. The difference is $40\\,\\text{K}$, so the result is ten times as large."
         },
         {
           "text": "$10^{0}\\,\\text{m}$",
@@ -348,7 +348,7 @@
         },
         {
           "text": "$10^{1}\\,\\text{m}$",
-          "feedback": "Error: $\\alpha$ is read with the power $10^{-5}$. Then $\\Delta l = 12 \\cdot 10^{-5} \\cdot 1000 \\cdot 40 = 4.8\\,\\text{m}$. The table's power is $10^{-6}$, so the result is a tenth of this."
+          "feedback": "Error: $\\alpha$ is read with the power $10^{-5}$. Then $\\Delta l = 4.8\\,\\text{m}$. The table's power is $10^{-6}$, so the result is a tenth of this."
         }
       ],
       "reason_prompt": "Which reasoning produces your answer?",

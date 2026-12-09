@@ -392,7 +392,7 @@ In part a) the uncertainty of the latest measurement, $\pm 4.0\,\text{mm}$, corr
 
 **Estimate in your head.** $\alpha \approx 10^{-5}\,\tfrac{1}{\text{K}}$, $l_0 = 10^{3}\,\text{m}$ and $\Delta T \approx 10^{1}\,\text{K}$ give $\Delta l \approx 10^{-5+3+1}\,\text{m} = 10^{-1}\,\text{m}$. Here the rounding causes a tenfold error, so the more exact calculation is needed.
 
-**More exact calculation.** $\Delta l = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} = 0.48\,\text{m}$, that is $4.8 \cdot 10^{-1}\,\text{m}$. The factor $4.8$ is over $3$, so the order of magnitude is $10^{0}\,\text{m}$.
+**More exact calculation.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0.48\,\text{m} \end{aligned}$$, that is $4.8 \cdot 10^{-1}\,\text{m}$. The factor $4.8$ is over $3$, so the order of magnitude is $10^{0}\,\text{m}$.
 
 **Answer:** $10^{0}\,\text{m}$.
 

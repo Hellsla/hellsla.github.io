@@ -291,7 +291,7 @@
         {
           "text": "$10^{3}\\,\\text{t}$",
           "correct": true,
-          "feedback": "Correct: the fuel power is $P_\\text{o} = P_\\text{s}/\\eta = 200\\,\\text{MW}/0.400 = 500\\,\\text{MW}$. In a day the energy used is $500\\,\\text{MW} \\cdot 86\\,400\\,\\text{s} \\approx 4.3 \\cdot 10^{13}\\,\\text{J}$ and the coal is $m = E/H \\approx 1.7 \\cdot 10^{6}\\,\\text{kg} \\approx 1700\\,\\text{t}$. The number is closer to $10^{3}\\,\\text{t}$ than to $10^{4}\\,\\text{t}$, both linearly and on a power-of-ten scale."
+          "feedback": "Correct: the fuel power is $P_\\text{o} = \\tfrac{P_\\text{s}}{\\eta} = 500\\,\\text{MW}$, when $P_\\text{s} = 200\\,\\text{MW}$ and $\\eta = 0.400$. In a day the energy used is $E = P_\\text{o}t \\approx 4.3 \\cdot 10^{13}\\,\\text{J}$, when $t = 86\\,400\\,\\text{s}$. The coal is $m = \\tfrac{E}{H}$, about $1.7 \\cdot 10^{6}\\,\\text{kg} \\approx 1700\\,\\text{t}$. The number is closer to $10^{3}\\,\\text{t}$ than to $10^{4}\\,\\text{t}$, both linearly and on a power-of-ten scale."
         },
         {
           "text": "$10^{4}\\,\\text{t}$",
@@ -311,7 +311,7 @@
         },
         {
           "text": "The mass of coal is $m = \\tfrac{P_\\text{s}t}{H}$, because efficiency only affects how much electricity is obtained.",
-          "feedback": "The waste heat is also energy of the coal. Leaving the efficiency out gives only $\\tfrac{200\\,\\text{MW} \\cdot 86\\,400\\,\\text{s}}{25\\,\\tfrac{\\text{MJ}}{\\text{kg}}} \\approx 690\\,\\text{t}$, too little. The order of magnitude would happen to be the same, but the reasoning is wrong."
+          "feedback": "The waste heat is also energy of the coal. Leaving the efficiency out gives only $\\tfrac{P_\\text{s}t}{H} \\approx 690\\,\\text{t}$, too little. The order of magnitude would happen to be the same, but the reasoning is wrong."
         },
         {
           "text": "The mass of coal is $m = \\tfrac{\\eta P_\\text{s}t}{H}$, because efficiency tells what fraction of the coal burns.",

@@ -336,9 +336,13 @@ The cooling slows down because the power given out is directly proportional to t
 
 **Formula in symbols.** $Q = cm\Delta T$, where $\Delta T = T_\text{final} - T_\text{initial}$.
 
-**Estimate in your head.** $\Delta T \approx 28\,\text{K}$, $m = 150\,\text{kg}$ and $c \approx 4\,\text{kJ/(kg}\cdot\text{K)}$ give $Q \approx 4 \cdot 150 \cdot 28\,\text{kJ} \approx 17\,000\,\text{kJ} \approx 2 \cdot 10^{7}\,\text{J}$, so about $10^{7}\,\text{J}$.
+**Estimate in your head.** $\Delta T \approx 28\,\text{K}$, $m = 150\,\text{kg}$ and $c \approx 4\,\text{kJ/(kg}\cdot\text{K)}$ give $Q \approx 4 \cdot 150 \cdot 28\,\text{kJ}$. That is about $2 \cdot 10^{7}\,\text{J}$, so about $10^{7}\,\text{J}$.
 
-**Closer calculation.** $\Delta T = 38\,{}^\circ\text{C} - 10\,{}^\circ\text{C} = 28\,\text{K}$ and $Q = 4.182\,\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 150\,\text{kg} \cdot 28\,\text{K} = 17\,564\,\text{kJ}$, that is $1.8 \cdot 10^{7}\,\text{J}$. The factor $1.8$ is below $3$, so the order of magnitude is $10^{7}\,\text{J}$.
+**Closer calculation.** $\Delta T = 38\,{}^\circ\text{C} - 10\,{}^\circ\text{C} = 28\,\text{K}$ and the heat is
+
+$$\begin{aligned} Q &= cm\Delta T \\ &= 4.182\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 150\,\text{kg} \\ &\cdot 28\,\text{K} \\ &= 17\,564\,\text{kJ} \end{aligned}$$
+
+That is $1.8 \cdot 10^{7}\,\text{J}$. The factor $1.8$ is below $3$, so the order of magnitude is $10^{7}\,\text{J}$.
 
 **Answer:** $10^{7}\,\text{J}$.
 

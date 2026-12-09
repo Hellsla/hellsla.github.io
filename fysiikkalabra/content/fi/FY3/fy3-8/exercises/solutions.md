@@ -388,7 +388,7 @@ Kohdassa a) viimeisimmän mittauksen epävarmuus $\pm 4{,}0\,\text{mm}$ vastaa n
 
 **Arvio päässä.** $\alpha \approx 10^{-5}\,\tfrac{1}{\text{K}}$, $l_0 = 10^{3}\,\text{m}$ ja $\Delta T \approx 10^{1}\,\text{K}$ antavat $\Delta l \approx 10^{-5+3+1}\,\text{m} = 10^{-1}\,\text{m}$. Pyöristys tuottaa tässä kymmenkertaisen virheen, joten tarkempi lasku tarvitaan.
 
-**Tarkempi lasku.** $\Delta l = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} = 0{,}48\,\text{m}$, siis $4{,}8 \cdot 10^{-1}\,\text{m}$. Kerroin $4{,}8$ on yli $3$, joten suuruusluokka on $10^{0}\,\text{m}$.
+**Tarkempi lasku.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0{,}48\,\text{m} \end{aligned}$$, siis $4{,}8 \cdot 10^{-1}\,\text{m}$. Kerroin $4{,}8$ on yli $3$, joten suuruusluokka on $10^{0}\,\text{m}$.
 
 **Vastaus:** $10^{0}\,\text{m}$.
 

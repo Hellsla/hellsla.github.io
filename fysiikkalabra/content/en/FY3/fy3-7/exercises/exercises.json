@@ -146,7 +146,7 @@
         },
         {
           "text": "$10^{6}\\,\\text{J}$",
-          "feedback": "Correct: $s \\approx 333\\,\\text{kJ/kg}$ and $m = 2.0\\,\\text{kg}$ give $Q = sm \\approx 6.7 \\cdot 10^{5}\\,\\text{J}$. The factor $6.7$ is over $3$, so the order of magnitude is $10^{6}\\,\\text{J}$.",
+          "feedback": "Correct: $s \\approx 333\\,\\text{kJ/kg}$ and $m = 2.0\\,\\text{kg}$ give $Q \\approx 6.7 \\cdot 10^{5}\\,\\text{J}$. The factor $6.7$ is over $3$, so the order of magnitude is $10^{6}\\,\\text{J}$.",
           "correct": true
         },
         {

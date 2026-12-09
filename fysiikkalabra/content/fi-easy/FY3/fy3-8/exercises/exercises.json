@@ -335,11 +335,11 @@
       "choices": [
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, jos $\\Delta T$ jää pois: $\\Delta l = \\alpha l_0 = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\cdot 1000\\,\\text{m} = 0{,}012\\,\\text{m}$. Muutos on verrannollinen myös lämpötilan muutokseen."
+          "feedback": "Tämä syntyy, jos $\\Delta T$ jää pois: $\\alpha l_0 = 0{,}012\\,\\text{m}$. Muutos on verrannollinen myös lämpötilan muutokseen."
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",
-          "feedback": "Virhe: lämpötilaero luetaan $4\\,\\text{K}$:ksi. Silloin $\\Delta l = 12 \\cdot 10^{-6} \\cdot 1000 \\cdot 4 = 0{,}048\\,\\text{m}$. Ero on kuitenkin $40\\,\\text{K}$, joten tulos on kymmenkertainen."
+          "feedback": "Virhe: lämpötilaero luetaan $4\\,\\text{K}$:ksi. Silloin $\\Delta l = 0{,}048\\,\\text{m}$. Ero on kuitenkin $40\\,\\text{K}$, joten tulos on kymmenkertainen."
         },
         {
           "text": "$10^{0}\\,\\text{m}$",
@@ -348,7 +348,7 @@
         },
         {
           "text": "$10^{1}\\,\\text{m}$",
-          "feedback": "Virhe: $\\alpha$ luetaan potenssilla $10^{-5}$. Silloin $\\Delta l = 12 \\cdot 10^{-5} \\cdot 1000 \\cdot 40 = 4{,}8\\,\\text{m}$. Taulukon potenssi on $10^{-6}$, joten tulos on kymmenesosa tästä."
+          "feedback": "Virhe: $\\alpha$ luetaan potenssilla $10^{-5}$. Silloin $\\Delta l = 4{,}8\\,\\text{m}$. Taulukon potenssi on $10^{-6}$, joten tulos on kymmenesosa tästä."
         }
       ],
       "reason_prompt": "Mikä päättely tuottaa vastauksesi?",

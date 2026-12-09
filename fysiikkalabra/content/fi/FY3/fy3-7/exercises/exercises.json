@@ -146,7 +146,7 @@
         },
         {
           "text": "$10^{6}\\,\\text{J}$",
-          "feedback": "Oikein: $s \\approx 333\\,\\text{kJ/kg}$ ja $m = 2{,}0\\,\\text{kg}$ antavat $Q = sm \\approx 6{,}7 \\cdot 10^{5}\\,\\text{J}$. Kerroin $6{,}7$ on yli $3$, joten suuruusluokka on $10^{6}\\,\\text{J}$.",
+          "feedback": "Oikein: $s \\approx 333\\,\\text{kJ/kg}$ ja $m = 2{,}0\\,\\text{kg}$ antavat $Q \\approx 6{,}7 \\cdot 10^{5}\\,\\text{J}$. Kerroin $6{,}7$ on yli $3$, joten suuruusluokka on $10^{6}\\,\\text{J}$.",
           "correct": true
         },
         {

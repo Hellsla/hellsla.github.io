@@ -122,7 +122,7 @@
         },
         {
           "text": "$10^{7}\\,\\text{J}$",
-          "feedback": "Correct: $m = 150\\,\\text{kg}$ and $\\Delta T = 38\\,{}^\\circ\\text{C} - 10\\,{}^\\circ\\text{C} = 28\\,\\text{K}$, so $Q = cm\\Delta T \\approx 4\\,\\text{kJ/(kg}\\cdot\\text{K)} \\cdot 150\\,\\text{kg} \\cdot 28\\,\\text{K} \\approx 1.8 \\cdot 10^{7}\\,\\text{J}$, about ten million joules.",
+          "feedback": "Correct: $m = 150\\,\\text{kg}$ and $\\Delta T = 38\\,{}^\\circ\\text{C} - 10\\,{}^\\circ\\text{C} = 28\\,\\text{K}$. With $c \\approx 4\\,\\text{kJ/(kg}\\cdot\\text{K)}$ this gives $Q \\approx 1.8 \\cdot 10^{7}\\,\\text{J}$, about ten million joules.",
           "correct": true
         },
         {

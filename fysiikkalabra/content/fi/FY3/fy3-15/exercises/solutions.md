@@ -334,7 +334,7 @@ $$
 
 $P_\text{o} = \dfrac{P_\text{s}}{\eta}$
 
-$P_\text{o} = \dfrac{200\,\text{MW}}{0{,}400} = 500\,\text{MW}$
+$$\begin{aligned} P_\text{o} &= \dfrac{200\,\text{MW}}{0{,}400} \\ &= 500\,\text{MW} \end{aligned}$$
 
 Vuorokaudessa on $24 \cdot 3600\,\text{s} = 86\,400\,\text{s}$, joten energia on $E = P_\text{o}t$ ja hiilen massa $m = E/H$:
 
