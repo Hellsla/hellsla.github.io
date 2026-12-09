@@ -6,7 +6,7 @@ SCOPE: delta added-exercise from 60c7a58f80cc818c base 16be6589b711
 
 ## Polish
 - solutions.md fy2-1-L1-11 Oletukset — "kyynärpään mittainen" (elbow-long) probably means "kyynärän mittainen" (forearm-long, about 30–40 cm); language only.
-- content/fi/FY2/fy2-1/exercises/review/science.md (earlier item, outside this delta) — the L3-01 Periaate system naming is unchanged.
+- solutions.md fy2-1-L3-01 Periaate (earlier item, outside this delta) — the isolated system is still not named.
 
 ## Checked
 - Hash 73351f2627de61b4 at the start and at the end.
