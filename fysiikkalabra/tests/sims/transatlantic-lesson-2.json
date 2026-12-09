@@ -31,9 +31,9 @@
   "tol": 0.02
  },
  {
-  "setup": "window.simAdapter.set({material:'foam', d:20, surroundings:'room'})",
+  "setup": "window.simAdapter.set({material:'foam', d:14, surroundings:'room'})",
   "expr": "simState.tau / (0.200 * 4190 * 0.010 / (0.033 * 0.020))",
-  "expected": 2,
+  "expected": 1.4,
   "tol": 1e-06
  },
  {

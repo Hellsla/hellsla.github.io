@@ -571,7 +571,7 @@
         "materiaali": "Material",
         "m_air": "Trapped air",
         "m_wool": "Wool felt",
-        "m_foam": "Expanded polystyrene",
+        "m_foam": "Foam",
         "m_sand": "Dry sand",
         "paksuus": "Layer thickness $d = {{d}}\\,\\text{mm}$",
         "ymparisto": "Surroundings",
@@ -582,7 +582,7 @@
         "hidas": "slow",
         "normaali": "normal",
         "nopea": "fast",
-        "lukemat": "<strong>$T = {{T}}$, $t = {{t}}$</strong><br>$P = {{P}}\\,\\text{W}$, $Q = {{Q}}\\,\\text{kJ}$, $\\tau = {{tau}}$",
+        "lukemat": "<strong>$T = {{T}}$</strong>, $t = {{t}}$<br>$P = {{P}}\\,\\text{W}$, $Q = {{Q}}\\,\\text{kJ}$, $\\tau = {{tau}}$",
         "jaatyy": "The model stops at $0\\,{}^\\circ\\text{C}$."
       },
     "fy2-2": {

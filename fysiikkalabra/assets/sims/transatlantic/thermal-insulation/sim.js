@@ -53,7 +53,7 @@ new p5((p) => {
     const lm = p.createElement('label').parent(controls); p.createSpan(__('materiaali')).parent(lm); selMat = p.createSelect().parent(lm);
     for (const m of Object.keys(M.MATERIALS)) selMat.option(__('m_' + m), m);
     selMat.selected('foam');
-    const ld = p.createElement('label').parent(controls); lD = p.createSpan('').parent(ld); slD = p.createSlider(1, 25, 10, 1).parent(ld);
+    const ld = p.createElement('label').parent(controls); lD = p.createSpan('').parent(ld); slD = p.createSlider(1, 15, 10, 1).parent(ld);
     const le = p.createElement('label').parent(controls); p.createSpan(__('ymparisto')).parent(le); selEnv = p.createSelect().parent(le);
     for (const e of Object.keys(M.SURROUNDINGS)) selEnv.option(__('e_' + e), e);
     selEnv.selected('room');
@@ -111,7 +111,7 @@ new p5((p) => {
     p.noStroke(); p.fill(...lerp(tint, [250, 250, 250], 0.82)); p.rect(4, wrapTop - 8, w - 8, bot + th - wrapTop + 16, 10);
     lab(`$T_\\text{out} = ${tx(s.Tout, 0)}\\,{}^\\circ\\text{C}$`, 8, 4 + fh, 'l', fh, INK);
     lab(`$\\text{${__('m_' + s.mat)}}$`, cx, 4 + fh * 2.3, 'c', fh, INK);
-    lab(`$k = ${s.k >= 1 ? tx(s.k, 0) : tx(s.k, 3)}\\,\\text{W}/(\\text{m}\\cdot\\text{K})$`, cx, 4 + fh * 3.6, 'c', fh, MUTED);
+    lab(`$k = ${s.k >= 1 ? tx(s.k, 0) : s.k >= 0.1 ? tx(s.k, 2) : tx(s.k, 3)}\\,\\text{W}/(\\text{m}\\cdot\\text{K})$`, cx, 4 + fh * 3.6, 'c', fh, MUTED);
     lab(`$d = ${tx(s.dmm, 0)}\\,\\text{mm}$`, cx, 4 + fh * 4.9, 'c', fh, MUTED);
     // the layer: four hatched strips round the cup
     const fillc = FILL[s.mat];
