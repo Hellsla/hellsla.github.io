@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 58ff29a1ecb104bc
-SCOPE: delta md-paragraphs,numbers,typography,wording from 2eb18a63c0e1ad44 base 5b3ca4f
+CONTENT-HASH: b1da79545a8547c3
+SCOPE: delta added-exercise from 58ff29a1ecb104bc base 7c23a78e2fbb
 
 ## Blocking
 
 ## Polish
-- exercises.json (fy6-3-L2-08): "samalla kytkennällä tehty esimerkkimittaus" still reads as if the table had been measured; "laadittu" would be exact. This was in the earlier report.
-- solutions.md:153, :163, :173, :201 — these Kaava steps are still written as prose with "ja". They already start from $R = U/I$, so this is only a matter of consistency with the new aligned form.
+- solutions.md:290 — the drop is right for one conductor: $1{,}12\,\Omega \cdot 10\,\text{A} \approx 11\,\text{V}$. Comparing it with $230\,\text{V}$ ("noin 5 %") suggests a whole extension cord, but current flows out and back, so a real cord loses about $22\,\text{V}$ (about 10 %). Either say "yhdessä johtimessa; koko johdossa kaksinkertaisesti" or drop the percentage.
+- exercises.json (L2-09, choice $10^{2}\,\Omega$) — the error "$10^{-4}$ instead of $10^{-3}$ before squaring" is numerically consistent ($(10^{-4})^2 = 10^{-8}$), but it is an unlikely slip. This is optional.
+- exercises.json L2-08 "esimerkkimittaus" and the prose Kaava steps (carried over; untouched by this change).
 
 ## Checked
-- Hash read at start and end: 58ff29a1ecb104bc, unchanged.
-- Every changed Kaava step starts from $R = U/I$ or $R = \rho l/A$ and solves in symbols. Each row is right: $U = RI$, $I = U/R$, $A = \rho l/R$, $r = d/2$ with $A = \pi r^2$, $\rho = (R/l)A$, and $I_2 = U/R_2$ with $R_2 = 2R_1$.
-- L3-01 (stretched wire): $l_2 = 2l_1$ and $A_2 = A_1/2$ (the volume is the same) give $R_2 = 4R_1 = 3{,}2\,\Omega$. This is correct.
-- L2-08: $R = U/I$, $I = U/R$ and the slope $\Delta I/\Delta U = 1/R$ give $R = 40{,}0\,\Omega$. This is consistent with the stated axes: $U$ is on the horizontal axis, and the chapter's characteristic curve has its axes the other way round.
-- The paragraph splits in L1-07, L2-05, L2-07, L1-10 and L2-08 change no claim or number. The diode, lamp and resistor reasoning still matches the brief (resistance is $U : I$ at each point, not the slope).
-- I recomputed all 10 answers touched by the diff in one script, and they agree with answers.py: $3{,}3\,\text{V}$, $10\,\text{A}$, $0{,}375\,\text{A}$, $1{,}7\,\text{mm}^2$, $7{,}96\,\Omega$, $3{,}2\,\Omega$, $3{,}0\,\text{A}$, $0{,}30\,\text{A}$, $40{,}0\,\Omega$ and $38{,}1\,\%$.
+- Delta only: fy6-3-L2-09 (choices, reasons, solution, answers.py lines).
+- Law: $R = \rho l : A$, the brief's form. MAFY copper $1{,}678\cdot10^{-8}\,\Omega\text{m}$; the feedback's $1{,}7\cdot10^{-8}$ is the lesson's table value, so there is no conflict.
+- I recomputed it: $R = 1{,}12\,\Omega$, decade 0. R1: the mantissa 1,12. R2: $l = 90\ldots110\,\text{m}$ gives $1{,}01\ldots1{,}23\,\Omega$. Other standard areas (1,0 and 2,5 mm²) and 50 m also stay at $10^{0}$, so the result is robust.
+- Wrong choices: $A = 1{,}5\cdot10^{-3}$, $10^{-8}$ and $10^{-10}\,\text{m}^2$ give $1{,}1\cdot10^{-3}$, $112$ and $1{,}1\cdot10^{4}\,\Omega$ (decades −3, 2, 4). The wire diameter at $1{,}5\cdot10^{-10}\,\text{m}^2$ is $14\,\mu\text{m}$, which fits "noin $10\,\mu\text{m}$, hiusta ohuempi".
+- Reasons: exactly one is correct. The wrong ones are really wrong, and their feedback is right (the $10^{-3}$ conversion gives $10^{-3}\,\Omega$).
+- The solution is symbolic first, has the mm² conversion stated, and gives a rounding reason.
+- Hash read at the start and at the end: the same.

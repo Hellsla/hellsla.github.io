@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 58ff29a1ecb104bc
-SCOPE: delta md-paragraphs,reflow,typography from 2eb18a63c0e1ad44 base 5b3ca4f
+CONTENT-HASH: b1da79545a8547c3
+SCOPE: delta added-exercise from 58ff29a1ecb104bc base 7c23a78e2fbb
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- solutions.md L2-08 Kaava — "Kohta b): $$…$$ Kohta c): $P = UI$" puts a display block in the middle of a line; give c) its own line so the page does not break oddly.
-- Earlier polish on L2-08 still open (hint on the axes: I vertical, unlike the lesson's curve).
+- The 'reasons' set repeats the conversion error as both choice and reason 4; fine, but another reason (wrong rho unit) would add variety.
 
 ## Checked
-- Kaava steps now list the basic equations (R = U/I, R = ρl/A, r = d/2, A = πr²) before the rearranged form, on aligned rows; the doubled-wire proof ends symbolically in R_2 = 4R_1 before any number.
-- Long Periaate and Mallivastaus texts (lamp, diode, wire-temperature experiment errors, graph options A to D) split into one idea per paragraph; nothing removed.
-- Graph-option explanations name each error (I : U slope, constant voltage, non-ohmic curve), which repairs the misconception.
-- L2-08 Annettu split keeps the note that the table is an example measurement and that own readings differ.
-- No number or unit changed.
+- Wrong choices: mm2 as 1e-3 m2, 1e-4 squared, 1e-10; each feedback recomputes R (1,1e-3; 112; 1,1e4) correctly.
+- Reasons target resistivity-as-resistance, no length dependence, the unit slip; feedback repairs each.
+- R = rho l : A is in the glossary; rho (MAFY 1,678e-8) given in the solution; range 1,0-1,2 ohm stable; not a repeat of L1-04/L1-10 (exact calculation).
+- Finnish: case after number+unit correct, glossary terms used, question last.
+- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.

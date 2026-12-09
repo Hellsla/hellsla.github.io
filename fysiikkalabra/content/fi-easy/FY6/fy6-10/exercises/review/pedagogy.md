@@ -1,16 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 5c47178de9581cdf
-SCOPE: delta numbers from 005ee7bc5d2c433f base 3076572
+VERDICT: FAIL
+CONTENT-HASH: d011281066015782
 
 ## Blocking
-(none)
+- exercises.json, solutions.md fy6-10-L2-11 — reason 3's feedback and the Järkevyys part give the gravity force 3,6e-47 N and the ratio about 10^39, which is the answer of fy6-10-L3-02 (ratio 2,3e39) before the student reaches it — drop the numbers: say only that gravity between the particles is negligible and leave the calculation to L3-02.
 
 ## Polish
-(none)
+- Question text: '0,53e-10 m (annettuna 5,3e-11 m)' gives the same distance twice and reads as a slip — write 'noin 5,3e-11 m'.
+- Reason 1 feedback says its result is 'not even one of the choices', which tells the student the reason is wrong by elimination: drop the clause.
 
 ## Checked
-- The Kaava/Formula step of the model solutions now starts from the basic principle equation (F = qE, W = qU, energy conservation, Newton's laws, Coulomb) and derives the result row by row; each row follows from the previous one.
-- The derivations match the Principle step above them; no step is skipped and no new symbol appears without explanation.
-- Re-broken aligned rows keep numbers, signs and units unchanged; no task, data, level or answer changed.
-- Split solution and model-answer paragraphs read more easily, text unchanged in substance.
-- Rows are short, so they stay readable at 360 px.
+- Numbers verified: F = 8,2e-8 N; wrong choices 8,2e-12, 8,2e-10, 8,2e-4 and reasons 4,4e-18, 3,2e30 all recompute correctly.
+- Each wrong choice has a nameable unit or exponent slip with its consequence computed.
+- fi-easy: same numbers as fi, sentences shorter, one idea per sentence; clearer than fi.
+- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.

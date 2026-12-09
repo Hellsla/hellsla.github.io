@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7fda86c22f2d15e3
-SCOPE: delta wording from bb4c59d60a1ec530 base bad608b
+CONTENT-HASH: 6ae542d2c7c72407
+SCOPE: delta added-exercise from 7fda86c22f2d15e3 base 7c23a78e2fbb
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- 10^4 feedback: 'almost three orders of magnitude larger' is wrong, the ratio is 3600 (3.6 orders) — write 'more than three'.
+- Solution ends 'This fits...' with an empty sentence; use a household comparison. Thermostat cycling lowers real use; state it in assumptions.
 
 ## Checked
-- L3-04 (hourly prices, moving the heater load) Kaava block: it now runs E = Pt, then K_kallis = a_kallis E and K_halpa = a_halpa E, then S = K_kallis − K_halpa, then the factored form S = E(a_kallis − a_halpa). The saving is defined as a difference of two costs before the shortcut appears, which is the missing step for students who would otherwise take the factored form on trust.
-- The change touches no numbers, answers, units, levels or figures. The Periaate (energy stays the same, the price changes) matches the new lines.
-- Symbols are consistent with the rest of the solution (K, a, S, E_varaaja) and the substitution line that follows.
-- The same fix is in this language version as in the Finnish one.
+- Wrong choices: time in s, '120' as minutes then s, kilo twice; feedback numbers (1,6e4; 9,6e5; 5,8e10) correct.
+- 16 kWh = 5,76e7 J; range 1,5-2,5 h gives 4,3-7,2e7, same order; kWh to J factor is in the glossary.
+- Reasons are genuine (power is energy, kWh read as J) and each feedback repairs.
+- English matches fi in numbers and feedback; terms correct.
+- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.

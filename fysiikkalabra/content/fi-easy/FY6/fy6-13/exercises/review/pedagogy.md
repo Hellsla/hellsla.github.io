@@ -1,15 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: c367bdde3ea32b84
-SCOPE: delta md-paragraphs,numbers,typography from 48f32a459da5ae07 base 5b3ca4f
+VERDICT: FAIL
+CONTENT-HASH: 40f8ebed009fed39
 
 ## Blocking
-(none)
+- exercises.json fy6-13-L1-11 — the added sentence 'Suuruusluokka on lähin kymmenpotenssi' contradicts the answer: for 4,5 J the nearest power of ten is 1 J, yet the key is 10^1 — replace with the lesson's rule: 'Jos kerroin on alle 3, pyöristä alas, muuten ylös.'
 
 ## Polish
-- (none new; earlier polish notes stand)
+None.
 
 ## Checked
-- The Kaava/Formula step now starts from the basic principle equations (C=Q/U, W=1/2 QU, Q=CU, U=U_R+U_D, U_R=RI, P=UI) and derives the working form line by line; a student can follow each step.
-- Every changed block ends in the same expression the Sijoitus step uses; no jump or missing step.
-- Principle, Reading the graph and Model answer additions explain the reasoning and are observable, answering what each part asks.
-- Set size, levels, order and variety unchanged.
+- Wrong choices: U not squared (0,015 J), uF as 1e-5 (0,45 J), uF read as mF (4,5e3 J); each recomputed correctly; car lift of 0,46 m checks.
+- W = 1/2 C U^2 is in the lesson; 4,5 J, apple comparison (about 1 J) is sound.
+- fi-easy: same numbers as fi, short sentences.
+- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.
