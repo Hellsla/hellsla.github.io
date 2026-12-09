@@ -1,5 +1,6 @@
 // Virtapiirilabra: the physics of the free DC circuit builder, free of any drawing so that a test can run it in Node
-// (tests/models/virtapiirilabra.test.js, scripts/test_models.py). A circuit is a list of two-terminal elements between
+// (tests/models/virtapiirilabra.test.js, scripts/test_models.py). It lives in docs/virtapiirilabra/ until the lab gets its
+// place on the site (work queue 72.2); then it moves to the simulation folders with the rest of the lab. A circuit is a list of two-terminal elements between
 // named nodes; solve() returns the steady state: every element's current and voltage and every node's potential.
 //
 // Elements (a and b are node names; U = V_a - V_b, I = the current through the element from a to b):

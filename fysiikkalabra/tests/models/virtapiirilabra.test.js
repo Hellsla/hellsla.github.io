@@ -1,7 +1,7 @@
-// Physics tests of the Virtapiirilabra circuit model (assets/sims/fy6/virtapiirilabra/model.js), run by scripts/test_models.py
+// Physics tests of the Virtapiirilabra circuit model (docs/virtapiirilabra/model.js), run by scripts/test_models.py
 // with node. Hand-solved circuits for every component and setting the lab offers (ideal and real batteries, lamps and
 // meters, switches, short circuits), and Kirchhoff's laws and the energy balance on random circuits.
-const M = require('../../assets/sims/fy6/virtapiirilabra/model.js');
+const M = require('../../docs/virtapiirilabra/model.js');
 const { check, near, done } = require('./_assert.js');
 const rel = (name, got, want, tol = 1e-9) => check(`${name}: got ${got}, expected ${want}`, Math.abs(got - want) <= tol * Math.max(Math.abs(want), 1e-12));
 let uid = 0;
