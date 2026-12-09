@@ -87,7 +87,7 @@
   };
   const stageText = (v) => (v && v.n && v.of ? fmt(T.stage, { n: v.n, of: v.of }) + (v.label ? ' ' + v.label : '') : '');
 
-  const tiles = [...document.querySelectorAll('ol.ch-cards li.live:not(.me-tile) .ch-box > a[href]')   /* the module's end tiles (exam, challenge tasks) are not chapters */].map((a) => ({ a, file: a.getAttribute('href'), box: a.closest('.ch-box') }))
+  const tiles = [...document.querySelectorAll('ol.ch-cards li.live:not(.me-tile) .ch-box > a[href]')   /* the module's end tiles (exam, challenge tasks) are not chapters */].map((a) => ({ a, file: a.getAttribute('href').replace(/^([\w-]+)$/, '$1.html'), box: a.closest('.ch-box') }))
     .filter((t) => /^[\w.-]+\.html$/.test(t.file));
   if (box.classList.contains('tile-start')) {   // the front page: the large tile and the course tiles' progress
     const all = [];                          // every chapter of every tile, in the page's order
