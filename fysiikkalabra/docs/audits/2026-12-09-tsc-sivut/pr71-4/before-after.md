@@ -1,31 +1,38 @@
 # Before / after of every changed text (71.4)
 
-Generated from `jakso.json` before and after the change. Pages not listed are unchanged (Lesson 2, Book Club). Mission Control (`TSC.html`) was reordered: the order of the new page is listed first.
+Generated from `jakso.json` before and after. Lesson 2 and Book Club are unchanged. Old `hero` (the route drawing) is now `route`; the new `hero` is the cropped ISS photo.
 
 
 ## Mission Control (`TSC.html`)
 
-New order: hero → periaate-1 → pikavalikko → about → create → rover-photo → partners → orlando → route → phases → moon-photo → future → next
+New order: hero → periaate → pikavalikko → about → create → rover-photo → partners → orlando → route → phases → moon-photo → future → next
 
-Old order: hero (the route drawing, now `route`) → pikavalikko → about → rover-photo → create → moon-photo → phases → iss-photo → together → next
+Old order: hero → pikavalikko → about → rover-photo → create → moon-photo → phases → iss-photo → together → next
 
 ### hero
 
 **Before:**
 
-[photo/figure `mission-control.svg`] Mission Control: from Earth past the Moon towards Mars. This is the route your mission team plans, tests and reports on.
+[`mission-control.svg`] Mission Control: from Earth past the Moon towards Mars. This is the route your mission team plans, tests and reports on.
 
 **After:**
 
-[photo/figure `iss-sts134-wide.webp`] The International Space Station: crews from several countries work together in orbit. This course works the same way, across the Atlantic.
+[`iss-sts134-wide.webp`] The International Space Station: crews from several countries work together in orbit. This course works the same way, across the Atlantic.
 
-### periaate-1 — NEW
-
-**After:**
+### periaate — NEW
 
 Build and test a space-technology prototype in our makerspace Ahjo, together with students from Orlando, Florida, then pitch it and publish a magazine about it in English.
 
-### pikavalikko — NEW
+### pikavalikko
+
+**Before:**
+
+**Where do I find?**
+- What is this course about?
+- What will I create?
+- How are the 16 lessons organised?
+- How do we work with students in the United States?
+- What do I do next?
 
 **After:**
 
@@ -74,8 +81,6 @@ Four things, one process: the project gives you something to write and pitch abo
 
 ### partners — NEW
 
-**After:**
-
 **Your partners in Orlando**
 Pluris Academy is a private school in Orlando, Florida. Kennedy Space Center is about an hour away.
 - At Pluris the idea is called the Garage: the class is a workshop where students invent, build, test and present, and the teacher guides by asking questions.
@@ -86,21 +91,15 @@ Pluris Academy is a private school in Orlando, Florida. Kennedy Space Center is 
 
 ### orlando — NEW
 
-**After:**
-
 **A trip to Orlando (planned)**
 We plan a trip to Orlando in December 2027: six students and two teachers, about 10 days. The six students are chosen on open criteria that are announced in advance. A return visit in spring 2028 is also possible.
-Everything marked planned on this page goes ahead only if funding is granted. The 16 lessons are complete without it.
+The trip and the return visit go ahead only if funding is granted. The 16 lessons are complete without them.
 
 ### route — NEW
 
-**After:**
-
-[photo/figure `mission-control.svg`] Mission Control: from Earth past the Moon towards Mars. This is the route your team plans, tests and reports on.
+[`mission-control.svg`] Mission Control: from Earth past the Moon towards Mars. This is the route your team plans, tests and reports on.
 
 ### future — NEW
-
-**After:**
 
 **Where this can take you**
 The course runs in the first period of 2027–28 and connects to the school's diploma paths. We also plan:
@@ -125,26 +124,11 @@ Read the questions first, then try a real lesson.
 - *Lesson 2 · Living Beyond Earth* — Compare Earth, the Moon and Mars, then test how insulation keeps a habitat warm.
 - *Mission Projects* — Look at the twelve project questions and think about which one you would pick in lesson 6.
 
-### pikavalikko — REMOVED
-
-**Before:**
-
-**Where do I find?**
-- What is this course about?
-- What will I create?
-- How are the 16 lessons organised?
-- How do we work with students in the United States?
-- What do I do next?
-
 ### iss-photo — REMOVED
 
-**Before:**
-
-[photo/figure `iss-sts134.webp`] The International Space Station, a laboratory where crews from several countries work together in orbit. Teams on Earth keep it running.
+[`iss-sts134.webp`] The International Space Station, a laboratory where crews from several countries work together in orbit. Teams on Earth keep it running.
 
 ### together — REMOVED
-
-**Before:**
 
 **How you work with students in the United States**
 Your partner school is Pluris Academy in Orlando, Florida. The collaboration runs through the whole course, not only the first lesson.
@@ -188,7 +172,17 @@ Develop solutions for future human settlements on the Moon or Mars.
 Design a home or a vehicle for the Moon or Mars, build a model, test it and pitch it as a company.
 - *A1 · Keep the habitat warm* — How do material and thickness change how fast a warm container cools? Test it, then pitch the best insulation.
 - *A2 · A greenhouse that looks after itself* — How do temperature and light inside a closed box change over a day, and can a simple controller keep them in range?
-- *A3 · Power for a Mars settlement* — How does panel angle change power, and how would a settlement need to size its panels on Mars?
+- *A3 · Power for a Mars settlement* — How does panel angle change power, and how many panels would a settlement need on Mars? You answer the second part with a model and published data.
+
+### fig-habitat
+
+**Before:**
+
+[`habitat.svg`] A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Habitat Insulation, is about that heat.
+
+**After:**
+
+[`habitat.svg`] A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Keep the habitat warm, is about that heat.
 
 ### mission-b
 
@@ -204,8 +198,8 @@ Develop systems for collecting, analysing or communicating scientific data.
 
 **Mission B · Satellite Challenge**
 Collect, analyse or send scientific data, the way a satellite does.
-- *B1 · Send a sensor up the hill* — How do temperature and pressure change with height in a building or on a hill, and what does a payload need to record it?
-- *B2 · Finland and Florida from space* — Compare open satellite data of snow and forests in Finland with hurricanes and the coast in Florida. What does the data show, and how reliable is a graph of it? Pluris suggested this project.
+- *B1 · Send a sensor up the hill* — How does air pressure change with height in a building or on a hill, and how small a change can your sensor detect? What does a payload need to record it?
+- *B2 · Finland and Florida from space* — Compare open satellite data of snow and forests in Finland with hurricanes and the coast in Florida. Pick one measurable quantity for each place, such as snow-cover days in Finland or sea-surface temperature in Florida, and ask how reliable your graph is. Pluris Academy, our partner school in Orlando, suggested this project.
 - *B3 · The strongest satellite frame* — Which frame design is strongest for its mass within a size limit?
 
 ### mission-c
@@ -223,7 +217,7 @@ Explore how robots can support disaster response, using only safe tools: ground 
 **Mission C · Disaster Response with Ground Robots and Simulations**
 Find out how robots could help after a disaster, using ground robots, simulations and small models.
 - *C1 · A rover that dodges obstacles* — How reliably can a slow rover detect and avoid obstacles in a model disaster area?
-- *C2 · Map a disaster area* — How should a searching vehicle move to map an area quickly? You test it in a simulation.
+- *C2 · Map a disaster area* — Which search route maps an area in the fewest steps? Compare routes in a simulation.
 - *C3 · Deliver the load* — Can a line-following cart deliver a small load reliably on a model route?
 
 ### mission-d
@@ -241,8 +235,8 @@ Explore automation and artificial intelligence in monitoring technical systems. 
 **Mission D · AI-Assisted Mission Control**
 Let automation and artificial intelligence watch a technical system, and check what they decide and claim. Automation follows fixed rules a person wrote. An AI-assisted method learns or searches from data.
 - *D1 · Catch the faulty sensor* — When does a simple rule or a learned threshold detect a sensor problem, and when does it raise false alarms?
-- *D2 · The screen mission control needs* — What does an operator need on one screen to make a safe decision fast?
-- *D3 · Rules or AI?* — Does a rule-based or an AI-assisted method allocate scarce resources better in a scenario?
+- *D2 · The screen mission control needs* — What does an operator need on one screen to make the right decision within a time limit? Test it and count errors and seconds.
+- *D3 · Rules or AI?* — Does a rule-based or an AI-assisted method allocate scarce resources with less waste in a scenario? Choose a measure, such as the amount left unused.
 
 ### possible
 
@@ -258,7 +252,7 @@ Two ideas on top of the twelve core projects. They are possibilities, not part o
 **Beyond the course**
 Two places to take your project further.
 - *Astro Pi* — A programme run by ESA Education with the Raspberry Pi Foundation, in which young people write Python programs that run on Raspberry Pi computers on the International Space Station. Its two missions are Mission Zero and Mission Space Lab. It connects to Mission B: reading sensors and handling data.
-- *CanSat* — A CanSat is a satellite the size of a drink can. Project B1 prepares the idea: a payload that records data. After the course your team can continue to the CanSat competition (planned).
+- *CanSat* — A CanSat is a model satellite the size of a drink can. Project B1 prepares the idea: a payload that records data. After the course your team can continue to the CanSat competition (planned).
 
 ### safe
 
@@ -272,11 +266,9 @@ Mission B is about sensors and data. If a CanSat team and a competition become p
 **After:**
 
 **What you work with**
-You work with ground robots, simulations and small models, using ordinary classroom and makerspace tools; drone-style problems such as mapping and delivery are studied in simulation. Your teacher tells you which devices you can use. Astro Pi and CanSat go beyond the 16 lessons: the organisers set who may take part and when, so read the programme's own page before you plan, which is linked below.
+You work with ground robots, simulations and small models, using ordinary classroom and makerspace tools. Drone-style mapping problems are studied in simulation. Astro Pi and CanSat go beyond the 16 lessons; their organisers set who may take part and when, so check the programme pages below.
 
 ### possible-note — REMOVED
-
-**Before:**
 
 **Before you plan on either**
 Who may take part, how teams apply, the deadlines and the rules are set by the organisers and can change every year. Read the programme's own page before you plan anything. Dates and rules are not promised here.

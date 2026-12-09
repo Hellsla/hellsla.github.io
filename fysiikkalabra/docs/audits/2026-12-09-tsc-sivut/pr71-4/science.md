@@ -23,3 +23,18 @@ Scope: physics and factual claims in page-0 (Mission Control), page-1 (Flight Pl
 - Astro Pi: ESA Education with Raspberry Pi Foundation, Python on Raspberry Pi computers on the ISS, Mission Zero and Mission Space Lab.
 - Kennedy Space Center is about 1 h from Orlando.
 - Earth–Moon–Mars route drawing: schematic, a level-appropriate simplification.
+
+## Re-review 2026-12-09 (delta: Mission Projects texts in jaksot/transatlantic/jakso.json)
+Read the changed strings in jakso.json itself.
+- Item 1, B1: resolved. "How does air pressure change with height … and how small a change can your sensor detect?" Pressure falls about 12 Pa/m, which a classroom sensor can measure. The sensor-resolution part makes the student find the limit with data. Temperature is gone.
+- Item 2, B2: resolved. "Pick one measurable quantity for each place, such as snow-cover days or a vegetation index". Polish: both examples suit Finland best; a vegetation index works for the Florida coast too, and a Florida example (e.g. sea-surface temperature) would help.
+- Item 3, A3: resolved. It now says the second part is answered "with a model and published data".
+- Item 5, C2/D2/D3: resolved. Steps in a simulation, errors and seconds, and "the amount left unused" are measurable.
+- Item 6, CanSat: resolved ("a model satellite").
+- Item 7: resolved. "Drone-style mapping problems are studied in simulation" matches C2 (simulation) and C3 (physical cart).
+- Item 8: resolved on the Mission Projects page. Info, outside this review: Lesson 2 (unchanged, not under review) still says "project A1, Habitat Insulation".
+- Item 4, B3 ("strongest for its mass"): unchanged. Still polish; define the load case on the project page.
+- Item 9, Perseverance "61 pictures": already-merged text, listed by the coordinator as unverified. Not blocking.
+No new physics error in the changed text.
+
+FINAL VERDICT: PASS
