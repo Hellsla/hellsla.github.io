@@ -163,6 +163,37 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Polttoaineiden LHV-lämpöarvoja*."
       ]
+    },
+    {
+      "id": "fy2-1-L1-11",
+      "level": 1,
+      "text": "Tavallinen henkilöauto ajaa moottoritiellä nopeudella $100\\,\\text{km/h}$ (annettu). Auton liike-energia on $E_\\text{k} = \\tfrac{1}{2}mv^2$, missä $m$ on auton massa ja $v$ sen nopeus yksikössä $\\text{m/s}$.\n\nArvioi ensin päässä, minkä suuruusluokan liike-energia on tavallisella henkilöautolla. Auton massa on arvioitava itse.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{6}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{3}\\,\\text{J}$",
+          "feedback": "Virhe: auton massaksi on sijoitettu $1{,}5$ (tonnia) kilogrammojen sijaan, jolloin $E_\\text{k} = \\tfrac{1}{2} \\cdot 1{,}5\\,\\text{kg} \\cdot (27{,}8\\,\\text{m/s})^2 \\approx 5{,}8 \\cdot 10^{2}\\,\\text{J}$. Auto painaa noin $1500\\,\\text{kg}$, ei $1{,}5\\,\\text{kg}$."
+        },
+        {
+          "text": "$10^{4}\\,\\text{J}$",
+          "feedback": "Virhe: nopeus on jäänyt neliöimättä, jolloin $E_\\text{k} = \\tfrac{1}{2} \\cdot 1500\\,\\text{kg} \\cdot 27{,}8\\,\\text{m/s} \\approx 2{,}1 \\cdot 10^{4}\\,\\text{J}$. Liike-energia kasvaa nopeuden neliössä, joten nopeus on neliöitävä."
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "Oikein: nopeus on $100\\,\\text{km/h} = 100 : 3{,}6\\,\\text{m/s} \\approx 28\\,\\text{m/s}$ ja henkilöauton massa noin $1500\\,\\text{kg}$, joten $E_\\text{k} \\approx \\tfrac{1}{2} \\cdot 1500\\,\\text{kg} \\cdot (28\\,\\text{m/s})^2 \\approx 6 \\cdot 10^{5}\\,\\text{J}$, eli noin miljoona joulea.",
+          "correct": true
+        },
+        {
+          "text": "$10^{7}\\,\\text{J}$",
+          "feedback": "Virhe: nopeus $100$ on sijoitettu kaavaan yksikössä $\\text{km/h}$ eikä yksikössä $\\text{m/s}$, jolloin $E_\\text{k} = \\tfrac{1}{2} \\cdot 1500\\,\\text{kg} \\cdot 100^2 = 7{,}5 \\cdot 10^{6}\\,\\text{J}$. Nopeus on muutettava ensin yksikköön $\\text{m/s}$ (jaetaan luvulla $3{,}6$)."
+        }
+      ]
     }
   ],
   "level2": [

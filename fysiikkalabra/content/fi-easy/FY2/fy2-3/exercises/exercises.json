@@ -305,6 +305,57 @@
           "feedback": "Aika puolittuu vain yhden kerran. Teho on kääntäen verrannollinen aikaan, ei ajan neliöön. Ajan puolittuminen kaksinkertaistaa tehon. Se ei nelinkertaista tehoa."
         }
       ]
+    },
+    {
+      "id": "fy2-3-L2-09",
+      "level": 2,
+      "text": "Aikuinen saa ruoasta energiaa noin $10\\,\\text{MJ}$ vuorokaudessa. Keho käyttää sen tasaisesti koko vuorokauden. Teho kertoo, kuinka paljon energiaa muuntuu sekunnissa: $P = \\Delta E/\\Delta t$. Arvioi ensin päässä, minkä suuruusluokan keskimääräinen teho kehossa on. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{2}\\,\\text{W}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-1}\\,\\text{W}$",
+          "feedback": "Tämä syntyy, jos mega luetaan kiloksi: $10\\,\\text{MJ}$ olisi silloin $10^{4}\\,\\text{J}$ ja $P = \\tfrac{10^{4}\\,\\text{J}}{86\\,400\\,\\text{s}} = 0{,}12\\,\\text{W}$. Mega on kuitenkin $10^{6}$, joten energia on $1{,}0\\cdot10^{7}\\,\\text{J}$."
+        },
+        {
+          "text": "$10^{1}\\,\\text{W}$",
+          "feedback": "Virhe: vuorokauden oletetaan olevan noin $10^{6}\\,\\text{s}$. Silloin $P = \\tfrac{10^{7}\\,\\text{J}}{10^{6}\\,\\text{s}} = 10\\,\\text{W}$. Vuorokausi on kuitenkin $24\\cdot3600\\,\\text{s} = 86\\,400\\,\\text{s} \\approx 10^{5}\\,\\text{s}$, kymmenesosa oletetusta, joten teho on kymmenkertainen."
+        },
+        {
+          "text": "$10^{2}\\,\\text{W}$",
+          "feedback": "Oikein: $P = \\tfrac{\\Delta E}{\\Delta t} = \\tfrac{1{,}0\\cdot10^{7}\\,\\text{J}}{86\\,400\\,\\text{s}} = 1{,}2\\cdot10^{2}\\,\\text{W}$, noin yhden kirkkaan lampun teho.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{W}$",
+          "feedback": "Virhe: aika muunnetaan minuuteiksi, $\\Delta t = 1440\\,\\text{min}$, mutta ei sekunneiksi. Silloin $\\tfrac{10^{7}}{1440} = 6{,}9\\cdot10^{3}$, ja luku luetaan watteina. Watti on joule sekunnissa, joten aika on laskettava sekunteina."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Teho on energiaa, joten teho on $10\\,\\text{MJ} = 10^{7}\\,\\text{W}$.",
+          "feedback": "Energian yksikkö on joule ja tehon watti, joten ne eivät voi olla yhtä suuret. Teho $10^{7}\\,\\text{W}$ eli $10\\,\\text{MW}$ olisi sata tuhatta $100\\,\\text{W}$:n lamppua yhtä aikaa."
+        },
+        {
+          "text": "Teho on energia jaettuna ajalla, $P = \\Delta E/\\Delta t$, ja vuorokausi on muunnettu sekunneiksi: $86\\,400\\,\\text{s}$.",
+          "feedback": "Oikein: watti on joule sekunnissa, joten aika on sekunteina, ja keho muuntaa energiaa koko vuorokauden.",
+          "correct": true
+        },
+        {
+          "text": "Energia muuntuu vain syödessä, esimerkiksi $30\\,\\text{min}$:ssa, joten $\\Delta t = 1800\\,\\text{s}$.",
+          "feedback": "Keho muuntaa energiaa koko vuorokauden eikä vain syödessä. Ajalla $1800\\,\\text{s}$ tehoksi tulisi $\\tfrac{10^{7}\\,\\text{J}}{1800\\,\\text{s}} = 5{,}6\\cdot10^{3}\\,\\text{W}$, mikä on ihmiselle aivan liikaa."
+        },
+        {
+          "text": "Teho on energian ja ajan tulo, $P = \\Delta E \\cdot \\Delta t$.",
+          "feedback": "Yksikkö paljastaa virheen: $\\text{J}\\cdot\\text{s}$ ei ole watti. Tulo olisi $10^{7}\\,\\text{J}\\cdot 86\\,400\\,\\text{s} = 8{,}6\\cdot10^{11}\\,\\text{J s}$, joka ei ole teho."
+        }
+      ]
     }
   ],
   "level3": [

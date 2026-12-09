@@ -106,6 +106,37 @@
       "hints": [
         "Arvo löytyy MAFY-taulukosta, taulukon nimi on *Polttoaineiden LHV-lämpöarvoja*."
       ]
+    },
+    {
+      "id": "fy2-5-L1-10",
+      "level": 1,
+      "text": "Henkilöauton bensiinitankkiin mahtuu noin $50\\,\\textsf{l}$. Bensiinin tiheys on noin $0{,}75\\,\\text{kg/l}$. Lämpöarvo on $H = 43{,}4\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (MAFY). Palamisessa vapautuva energia on $E = Hm$. Arvioi ensin päässä, kuinka suuri energia vapautuu, kun täysi tankillinen bensiiniä palaa. Valitse suuruusluokka. Suuruusluokka on lähin kymmenpotenssi.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{MJ}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{2}\\,\\text{MJ}$",
+          "feedback": "Virhe: tankin tilavuudeksi on otettu noin $5\\,\\textsf{l}$ eikä $50\\,\\textsf{l}$. Se on kymmenen kertaa liian pieni, moottorisahan kanisterin koko. Silloin $m = 3{,}75\\,\\text{kg}$ ja $E \\approx 1{,}6 \\cdot 10^{2}\\,\\text{MJ}$. Henkilöauton tankki on paljon suurempi."
+        },
+        {
+          "text": "$10^{3}\\,\\text{MJ}$",
+          "feedback": "Oikein: bensiinin massa on noin $50\\,\\textsf{l} \\cdot 0{,}75\\,\\text{kg/l} \\approx 38\\,\\text{kg}$. Lämpöarvo on noin $40\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Energiaa vapautuu siis noin $1600\\,\\text{MJ}$, eli tuhansia megajoulejaa.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{MJ}$",
+          "feedback": "Virhe: tankin tilavuudeksi on otettu noin $500\\,\\textsf{l}$ eikä $50\\,\\textsf{l}$. Se on kymmenen kertaa liian suuri, öljytynnyrin luokkaa. Silloin $m = 375\\,\\text{kg}$ ja $E \\approx 1{,}6 \\cdot 10^{4}\\,\\text{MJ}$. Henkilöauton tankki ei ole tynnyri."
+        },
+        {
+          "text": "$10^{6}\\,\\text{MJ}$",
+          "feedback": "Virhe: massa on sijoitettu grammoina ($37\\,500\\,\\text{g}$), vaikka lämpöarvo on megajoulea kilogrammaa kohti. Silloin $E = 43{,}4\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 37\\,500 \\approx 1{,}6 \\cdot 10^{6}\\,\\text{MJ}$. Massa pitää sijoittaa kilogrammoina."
+        }
+      ]
     }
   ],
   "level2": [

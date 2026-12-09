@@ -1,7 +1,7 @@
 """Every answer in exercises.json for fy2-8, computed from the task data (python -I answers.py).
 Emission m = e · E with e from the lesson's table (IPCC AR5 WG3 Annex III medians, g CO2-eq/kWh); petrol and diesel
 combustion factors in g/MJ (IPCC 2006 default values). Prints {exercise id: number} as JSON on the last line."""
-import json
+import json, math
 
 e_kivihiili, e_kaasu, e_biomassa, e_katto, e_vesi, e_ydin, e_tuuli = 820, 490, 230, 41, 24, 12, 12   # g/kWh, lesson table
 a = {}
@@ -41,4 +41,18 @@ a["fy2-8-L2-09"] = (820 - 490) * 20000 / 1e6              # read off fy2-8/emiss
 a["fy2-8-L2-10"] = 5.0 * 588.6 / 1e3                      # OWID/Ember 2025, Poland 588,6 g/kWh: m = e · E = 588,6 · 5,0 kWh = 2943 g -> 2,9 kg (Finland 287 g, Sweden 176 g; max : min = 588,6 : 35,26 = 16,7)
 a["fy2-8-L2-11"] = 10 * 15.0                              # Fingrid 16.11.2026 klo 10.00, consumed-electricity estimate 15,0 g/kWh: m = 15,0 · 10 kWh = 150 g (1.00: 98 g, 8.00: 137 g)
 a["fy2-8-L3-06"] = (57.47 - 246.82) / 246.82 * 100        # OWID/Ember, Finland lifecycle e 2000 -> 2025: (57,47 − 246,82) : 246,82 = −76,7 % -> −77 % (Poland −38 %, Denmark −82 %)
+# fy2-8-L2-12 (order-of-magnitude task, no printed key): annual natural gas mass of a detached house, m = E_heat / (eta H); R1, R2
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+H_gas, kWh = 47, 3.6                                      # MJ/kg (MAFY, Polttoaineiden LHV-lämpöarvoja), MJ per kWh
+ref = 20000 * kWh / 0.90 / H_gas                          # 20 000 kWh heat, eta = 90 % (given): 80 000 MJ / 47 MJ/kg = 1702 kg
+lo = 15000 * kWh / 0.95 / H_gas; hi = 25000 * kWh / 0.85 / H_gas   # 1209...2253 kg (typical demand 15 000...25 000 kWh, eta 85...95 %)
+assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5
+w_month = ref / 12                                        # option 10^2: one month instead of the year: 141,8 kg
+w_36 = 20000 * 36 / 0.90 / H_gas; w_3600 = 20000 * 3600 / 0.90 / H_gas   # options 10^4 (1 kWh = 36 MJ): 17 021 kg; 10^6 (3600 MJ): 1,70e6 kg
+assert (decade(w_month), decade(w_36), decade(w_3600)) == (2, 4, 6)
+r_eta = 0.90 * 20000 * kWh / H_gas                        # reason eta·E/H: 1378,7 kg, heat 0,90·1378,7·47 = 58 320 MJ = 16 200 kWh < 20 000 kWh
+r_prod = 20000 * kWh / 0.90 * H_gas                       # reason m = H·E: 80 000 MJ · 47 MJ/kg = 3,76e6 MJ^2/kg (not a mass)
+r_light = 50 * H_gas * 0.90 / kWh                         # reason "tens of kg": 50 kg · 47 MJ/kg = 2350 MJ -> 588 kWh of heat, 2,9 % of 20 000 kWh
+print(json.dumps({"fy2-8-L2-12": ref, "month": w_month, "w36": w_36, "w3600": w_3600, "r_eta": r_eta, "r_prod": r_prod, "r_light": r_light, "lo": lo, "hi": hi}), file=__import__("sys").stderr)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

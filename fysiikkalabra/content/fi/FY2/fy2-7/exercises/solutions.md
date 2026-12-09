@@ -362,3 +362,24 @@ a) $\Delta P = 11\,603\,\text{MW} - 11\,341\,\text{MW} = 262\,\text{MW}$, ja net
 
 Lisäksi: a) Kulutus on $262\,\text{MW}$ eli noin $2{,}3\,\%$ tuotantoa suurempi. Nettotuonti $210\,\text{MW}$ on lähes yhtä suuri kuin tämä erotus; jäljelle jäävä $52\,\text{MW}$ on reaaliaikaisten mittausten pieniä eroja. c) Tuulivoiman osuus on noin $49\,\%$ ja ydinvoiman noin $23\,\%$ tuotannosta. Nämä ovat yhden hetken osuuksia, eivät vuoden keskiarvoja.
 **Järkevyys:** Tulos on $11\,603\,\text{MWh}$, ja $1\,\text{GWh} = 1000\,\text{MWh}$, joten yksikkömuunnos on oikein. Osuuksien $0{,}491$ ja $0{,}229$ summa on alle $1$, kuten pitää, koska muita tuotantomuotoja on lisäksi. Malli olettaa, että teho pysyy tunnin ajan samana, mutta kulutus muuttuu koko ajan, joten tulos on arvio.
+
+## fy2-7-L2-11
+**Kysytty:** kotitalouden vuotuisen sähköenergian $E$ suuruusluokka jouleina.
+
+**Periaate:** Energia on teho kertaa aika, $E = Pt$, kun teho on vakio tai kun käytetään keskitehoa. Keskiteho kuvaa kulutusta koko vuoden ajalta. Kilowattitunti muunnetaan jouleiksi, koska suuruusluokka kysytään jouleina. Suuruusluokan arviointiin riittää, että luvut ovat oikeaa kymmenpotenssia ja yksiköt oikein.
+
+**Mallivastaus:** Energia arvioidaan keskitehosta ja vuoden pituudesta.
+
+**Oletukset.** Keskiteho $P = 0{,}5\,\text{kW}$ on annettu. Vuoden pituus $t = 365\cdot 24\,\text{h} = 8760\,\text{h}$. Asuntojen keskiteho vaihtelee, joten laskenta kannattaa tehdä myös ääriarvoilla $P = 0{,}25\ldots0{,}9\,\text{kW}$ (pieni yhden hengen asunto ... suuri perhe, ei sähkölämmitystä).
+
+**Muunnos.** $1\,\text{kWh} = 1000\,\text{W}\cdot 3600\,\text{s} = 3{,}6\cdot10^{6}\,\text{J}$ (annettu tehtävässä).
+
+**Kaava symbolein.** $E = Pt$.
+
+**Arvio päässä.** $P \approx 0{,}5\,\text{kW}$ ja $t \approx 9000\,\text{h}$ antavat $E \approx 4500\,\text{kWh}$, ja $4500\cdot 3{,}6\cdot10^{6}\,\text{J} \approx 1{,}6\cdot10^{10}\,\text{J}$.
+
+**Tarkempi lasku.** $E = 0{,}5\,\text{kW}\cdot 8760\,\text{h} = 4380\,\text{kWh}$ ja $E = 4380\cdot 3{,}6\cdot10^{6}\,\text{J} = 1{,}58\cdot10^{10}\,\text{J}$. Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{10}\,\text{J}$.
+
+**Vastaus:** $10^{10}\,\text{J}$.
+
+**Järkevyys:** Ääriarvoilla $0{,}25\ldots0{,}9\,\text{kW}$ energia on $7{,}9\cdot10^{9}\ldots2{,}8\cdot10^{10}\,\text{J}$ eli aina sama suuruusluokka $10^{10}\,\text{J}$. Tulos $4380\,\text{kWh}$ on joitakin tuhansia kilowattitunteja, mikä sopii tavalliseen asuntoon. Joulut ovat pieniä: $1\,\text{kWh}$ on jo $3{,}6\,\text{MJ}$, joten vuodessa tarvitaan kymmeniä gigajoulejaa.

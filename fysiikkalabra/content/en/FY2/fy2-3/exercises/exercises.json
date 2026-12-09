@@ -305,6 +305,57 @@
           "feedback": "The time is halved only once, and the power is inversely proportional to the time, not to its square. Halving the time doubles the power, it does not quadruple it."
         }
       ]
+    },
+    {
+      "id": "fy2-3-L2-09",
+      "level": 2,
+      "text": "An adult gets about $10\\,\\text{MJ}$ of energy from food in a day, and the body converts it at a steady rate over the whole day. Power is the converted energy divided by the time, $P = \\Delta E/\\Delta t$. First estimate in your head the order of magnitude of the body's average power. The order of magnitude means the nearest power of ten.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{2}\\,\\text{W}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-1}\\,\\text{W}$",
+          "feedback": "This comes from reading mega as kilo: $10\\,\\text{MJ}$ would then be $10^{4}\\,\\text{J}$ and $P = \\tfrac{10^{4}\\,\\text{J}}{86\\,400\\,\\text{s}} = 0.12\\,\\text{W}$. But mega is $10^{6}$, so the energy is $1.0\\cdot10^{7}\\,\\text{J}$."
+        },
+        {
+          "text": "$10^{1}\\,\\text{W}$",
+          "feedback": "The error: a day is taken to be about $10^{6}\\,\\text{s}$. Then $P = \\tfrac{10^{7}\\,\\text{J}}{10^{6}\\,\\text{s}} = 10\\,\\text{W}$. But a day is $24\\cdot3600\\,\\text{s} = 86\\,400\\,\\text{s} \\approx 10^{5}\\,\\text{s}$, a tenth of the assumed value, so the power is ten times larger."
+        },
+        {
+          "text": "$10^{2}\\,\\text{W}$",
+          "feedback": "Correct: $P = \\tfrac{\\Delta E}{\\Delta t} = \\tfrac{1.0\\cdot10^{7}\\,\\text{J}}{86\\,400\\,\\text{s}} = 1.2\\cdot10^{2}\\,\\text{W}$, about the power of one bright lamp.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{W}$",
+          "feedback": "The error: the time is converted to minutes, $\\Delta t = 1440\\,\\text{min}$, but not to seconds. Then $\\tfrac{10^{7}}{1440} = 6.9\\cdot10^{3}$, read as watts. A watt is a joule per second, so the time must be in seconds."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "Power is energy, so the power is $10\\,\\text{MJ} = 10^{7}\\,\\text{W}$.",
+          "feedback": "The unit of energy is the joule and of power the watt, so they cannot be equal. A power of $10^{7}\\,\\text{W}$, that is $10\\,\\text{MW}$, would be a hundred thousand $100\\,\\text{W}$ lamps at once."
+        },
+        {
+          "text": "Power is energy divided by time, $P = \\Delta E/\\Delta t$, with the day converted to seconds: $86\\,400\\,\\text{s}$.",
+          "feedback": "Correct: a watt is a joule per second, so the time is in seconds, and the body converts energy all day long.",
+          "correct": true
+        },
+        {
+          "text": "The energy is converted only while eating, say in $30\\,\\text{min}$, so $\\Delta t = 1800\\,\\text{s}$.",
+          "feedback": "The body converts energy all day, not only while eating. With $1800\\,\\text{s}$ the power would be $\\tfrac{10^{7}\\,\\text{J}}{1800\\,\\text{s}} = 5.6\\cdot10^{3}\\,\\text{W}$, far too much for a human."
+        },
+        {
+          "text": "Power is the product of energy and time, $P = \\Delta E \\cdot \\Delta t$.",
+          "feedback": "The unit gives the error away: $\\text{J}\\cdot\\text{s}$ is not a watt. The product would be $10^{7}\\,\\text{J}\\cdot 86\\,400\\,\\text{s} = 8.6\\cdot10^{11}\\,\\text{J s}$, which is not a power."
+        }
+      ]
     }
   ],
   "level3": [

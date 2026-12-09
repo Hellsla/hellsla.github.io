@@ -96,6 +96,23 @@ Väitteet 2 ja 4 ovat epätosia: energia ei kulu loppuun, ja lämpöenergia on o
 **Vastaus:** $E \approx 87\,\text{MJ}$, kaksi merkitsevää numeroa kuten massassa $2{,}0\,\text{kg}$. Lämpöarvo $H = 43{,}4\,\text{MJ/kg}$ on MAFY-taulukosta (polttoaineiden lämpöarvot, bensiini); eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Karkea arvio: $40\,\text{MJ/kg} \cdot 2\,\text{kg} = 80\,\text{MJ}$, joten tulos on oikean kokoluokan. Koska $1\,\text{kWh} = 3{,}6\,\text{MJ}$, $87\,\text{MJ}$ on noin $24\,\text{kWh}$, ja bensiinin energiatiheys on suuri verrattuna esimerkiksi kuivaan puuhun, jonka lämpöarvo on MAFY-taulukon mukaan $16{,}2\,\text{MJ/kg}$.
 
+## fy2-1-L1-11
+**Kysytty:** auton liike-energian $E_\text{k}$ suuruusluokka yksikössä $\text{J}$.
+**Periaate:** Liike-energia on $E_\text{k} = \tfrac{1}{2}mv^2$, ja se kasvaa nopeuden neliössä. Suuruusluokan arvioimiseen ei tarvita tarkkaa massaa: riittää, että massa ja nopeus ovat oikeaa kymmenpotenssia ja nopeus on yksikössä $\text{m/s}$.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Nopeus $v = 100\,\text{km/h}$ (annettu). Henkilöauton massa on noin $m \approx 1500\,\text{kg}$ (arkikokemus: pienen auton massa on noin $1000\,\text{kg}$ ja suuren noin $2000\,\text{kg}$; järkevä väli $1000\ldots2000\,\text{kg}$).
+
+**Muunnos.** $100\,\text{km/h} = 100 : 3{,}6\,\text{m/s} \approx 27{,}8\,\text{m/s}$.
+
+**Arvio päässä.** $v \approx 30\,\text{m/s}$ ja $v^2 \approx 900\,\text{m}^2/\text{s}^2$, joten $E_\text{k} \approx \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot 900\,\text{m}^2/\text{s}^2 \approx 7 \cdot 10^{5}\,\text{J}$, siis noin $10^{6}\,\text{J}$.
+
+**Tarkempi lasku.** $E_\text{k} = \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot (27{,}8\,\text{m/s})^2 \approx 5{,}8 \cdot 10^{5}\,\text{J}$. Kerroin $5{,}8$ on yli $3$, joten suuruusluokka on $10^{6}\,\text{J}$.
+
+**Vastaus:** $10^{6}\,\text{J}$.
+
+**Järkevyys:** Eri massoilla ($1000\ldots2000\,\text{kg}$) tulos on $3{,}9 \cdot 10^{5}\ldots7{,}7 \cdot 10^{5}\,\text{J}$, eli aina sama suuruusluokka $10^{6}\,\text{J}$. Tulos on järkevä: noin $0{,}6\,\text{MJ}$ on vähemmän kuin kahden litran bensiinipullon energia (noin $70\,\text{MJ}$), ja pysähtyessään auto muuttaa tämän energian jarruissa ja renkaissa lämpöenergiaksi.
+
 ## fy2-1-L2-01
 **Annettu:** akusta vapautuva kemiallinen energia $E_\text{kem} = 3{,}00\,\text{kJ}$, potkulaudan ja kuljettajan liike-energia $E_\text{k} = 2150\,\text{J}$
 **Kysytty:** lämpöenergiaksi muuttuva energia $E_\text{lämpö}$ yksikössä $\text{J}$

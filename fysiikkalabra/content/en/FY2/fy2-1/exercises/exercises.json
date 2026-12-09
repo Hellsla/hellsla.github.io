@@ -163,6 +163,37 @@
       "hints": [
         "The value is in the MAFY table *Polttoaineiden LHV-lämpöarvoja* (lower heating values of fuels)."
       ]
+    },
+    {
+      "id": "fy2-1-L1-11",
+      "level": 1,
+      "text": "An ordinary passenger car drives on a motorway at $100\\,\\text{km/h}$ (given). The kinetic energy of the car is $E_\\text{k} = \\tfrac{1}{2}mv^2$, where $m$ is the mass of the car and $v$ its speed in $\\text{m/s}$.\n\nEstimate first in your head the order of magnitude of the kinetic energy of an ordinary passenger car. You have to estimate the mass of the car yourself.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{6}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{3}\\,\\text{J}$",
+          "feedback": "Mistake: the mass of the car has been taken as $1.5$ (tonnes) instead of kilograms, which gives $E_\\text{k} = \\tfrac{1}{2} \\cdot 1.5\\,\\text{kg} \\cdot (27.8\\,\\text{m/s})^2 \\approx 5.8 \\cdot 10^{2}\\,\\text{J}$. A car has a mass of about $1500\\,\\text{kg}$, not $1.5\\,\\text{kg}$."
+        },
+        {
+          "text": "$10^{4}\\,\\text{J}$",
+          "feedback": "Mistake: the speed has not been squared, which gives $E_\\text{k} = \\tfrac{1}{2} \\cdot 1500\\,\\text{kg} \\cdot 27.8\\,\\text{m/s} \\approx 2.1 \\cdot 10^{4}\\,\\text{J}$. Kinetic energy grows with the square of the speed, so the speed must be squared."
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "Correct: the speed is $100\\,\\text{km/h} = 100 : 3.6\\,\\text{m/s} \\approx 28\\,\\text{m/s}$ and the mass of a passenger car is about $1500\\,\\text{kg}$, so $E_\\text{k} \\approx \\tfrac{1}{2} \\cdot 1500\\,\\text{kg} \\cdot (28\\,\\text{m/s})^2 \\approx 6 \\cdot 10^{5}\\,\\text{J}$, about a million joules.",
+          "correct": true
+        },
+        {
+          "text": "$10^{7}\\,\\text{J}$",
+          "feedback": "Mistake: the speed $100$ has been put into the formula in $\\text{km/h}$ instead of $\\text{m/s}$, which gives $E_\\text{k} = \\tfrac{1}{2} \\cdot 1500\\,\\text{kg} \\cdot 100^2 = 7.5 \\cdot 10^{6}\\,\\text{J}$. The speed must first be converted to $\\text{m/s}$ (divide by $3.6$)."
+        }
+      ]
     }
   ],
   "level2": [

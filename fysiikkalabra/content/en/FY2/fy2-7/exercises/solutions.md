@@ -388,3 +388,24 @@ a) $\Delta P = 11\,603\,\text{MW} - 11\,341\,\text{MW} = 262\,\text{MW}$, and th
 
 In addition: a) The consumption is $262\,\text{MW}$, about $2.3\,\%$ more than the production. The net import of $210\,\text{MW}$ is almost as large as this difference; the remaining $52\,\text{MW}$ comes from small differences between real-time measurements. c) Wind power is about $49\,\%$ and nuclear power about $23\,\%$ of the production. These are shares of one moment, not annual averages.
 **Reasonableness:** The result is $11\,603\,\text{MWh}$, and $1\,\text{GWh} = 1000\,\text{MWh}$, so the conversion is right. The shares $0.491$ and $0.229$ add up to less than $1$, as they should, because there are other sources too. The model assumes that the power stays the same for an hour, but consumption changes all the time, so the result is an estimate.
+
+## fy2-7-L2-11
+**Kysytty:** the order of magnitude of the yearly electrical energy $E$ of a household, in joules.
+
+**Periaate:** Energy is power times time, $E = Pt$, when the power is constant or when the mean power is used. The mean power describes the use over the whole year. A kilowatt-hour is converted to joules because the order of magnitude is asked in joules. For an order of magnitude it is enough that the numbers have the right power of ten and the units are right.
+
+**Mallivastaus:** The energy is estimated from the mean power and the length of a year.
+
+**Oletukset.** The mean power $P = 0.5\,\text{kW}$ is given. The length of a year is $t = 365\cdot 24\,\text{h} = 8760\,\text{h}$. The mean power of flats varies, so the calculation should also be done with the extremes $P = 0.25\ldots0.9\,\text{kW}$ (a small flat for one person ... a big family, no electric heating).
+
+**Muunnos.** $1\,\text{kWh} = 1000\,\text{W}\cdot 3600\,\text{s} = 3.6\cdot10^{6}\,\text{J}$ (given in the task).
+
+**Kaava symbolein.** $E = Pt$.
+
+**Arvio päässä.** $P \approx 0.5\,\text{kW}$ and $t \approx 9000\,\text{h}$ give $E \approx 4500\,\text{kWh}$, and $4500\cdot 3.6\cdot10^{6}\,\text{J} \approx 1.6\cdot10^{10}\,\text{J}$.
+
+**Tarkempi lasku.** $E = 0.5\,\text{kW}\cdot 8760\,\text{h} = 4380\,\text{kWh}$ and $E = 4380\cdot 3.6\cdot10^{6}\,\text{J} = 1.58\cdot10^{10}\,\text{J}$. The factor $1.6$ is below $3$, so the order of magnitude is $10^{10}\,\text{J}$.
+
+**Vastaus:** $10^{10}\,\text{J}$.
+
+**Järkevyys:** With the extremes $0.25\ldots0.9\,\text{kW}$ the energy is $7.9\cdot10^{9}\ldots2.8\cdot10^{10}\,\text{J}$, always the same order of magnitude $10^{10}\,\text{J}$. The result $4380\,\text{kWh}$ is a few thousand kilowatt-hours, which suits an ordinary flat. Joules are small: $1\,\text{kWh}$ is already $3.6\,\text{MJ}$, so a year takes tens of gigajoules.

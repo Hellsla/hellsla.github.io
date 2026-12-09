@@ -287,3 +287,18 @@ Estimate: petrol has more than $40\,\text{MJ}$ per kilogram but only a small amo
 **Substitution:** $m_\text{w} = \dfrac{H_\text{p}m_\text{p}}{H_\text{w}} = \dfrac{43\,\tfrac{\text{MJ}}{\text{kg}} \cdot 12\,\text{kg}}{15\,\tfrac{\text{MJ}}{\text{kg}}} = 34.4\,\text{kg}$ (intermediate value $E = 516\,\text{MJ}$)
 **Answer:** $m_\text{w} \approx 34\,\text{kg}$, two significant figures like the mass $12\,\text{kg}$.
 **Reasonableness:** The heat of combustion of petrol is about three times that of firewood ($43 : 15 \approx 2.9$), so about three times the mass of wood is needed: $3 \cdot 12\,\text{kg} \approx 36\,\text{kg}$. The result fits.
+
+## fy2-5-L1-10
+**Asked:** the order of magnitude of the energy $E$ released when a full tank of petrol burns.
+**Principle:** The energy released in burning is the heating value times the mass of fuel burned, $E = Hm$. The volume of the tank is known, so the mass comes from the density, $m = \rho V$. An order-of-magnitude estimate only needs the numbers to be of the right power of ten.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Tank volume $V = 50\,\textsf{l}$ (given; a reasonable range for a passenger car is $40\ldots60\,\textsf{l}$). Density of petrol $\rho = 0.75\,\text{kg/l}$ (given; a reasonable range is $0.72\ldots0.78\,\text{kg/l}$). Heating value $H = 43.4\,\tfrac{\text{MJ}}{\text{kg}}$ (given; MAFY, Polttoaineiden LHV-lämpöarvoja).
+
+**Formula in symbols.** $m = \rho V$ and $E = Hm = H\rho V$.
+
+**Estimate in your head.** $m \approx 50\,\textsf{l} \cdot 0.75\,\tfrac{\text{kg}}{\textsf{l}} \approx 40\,\text{kg}$ and $H \approx 40\,\tfrac{\text{MJ}}{\text{kg}}$ give $E \approx 40 \cdot 40\,\text{MJ} = 1600\,\text{MJ}$, so about $10^{3}\,\text{MJ}$.
+
+**Closer calculation.** $m = 0.75\,\tfrac{\text{kg}}{\textsf{l}} \cdot 50\,\textsf{l} = 37.5\,\text{kg}$ and $E = 43.4\,\tfrac{\text{MJ}}{\text{kg}} \cdot 37.5\,\text{kg} = 1627.5\,\text{MJ}$, that is $1.6 \cdot 10^{3}\,\text{MJ}$. The factor $1.6$ is below $3$, so the order of magnitude is $10^{3}\,\text{MJ}$. Even at the extremes ($40\,\textsf{l}$ and $0.72\,\tfrac{\text{kg}}{\textsf{l}}$: $1250\,\text{MJ}$; $60\,\textsf{l}$ and $0.78\,\tfrac{\text{kg}}{\textsf{l}}$: $2031\,\text{MJ}$) the order of magnitude stays the same.
+
+**Answer:** $10^{3}\,\text{MJ}$.

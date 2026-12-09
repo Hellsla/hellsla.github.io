@@ -264,3 +264,20 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 **Sijoitus:** $E = 1\,\text{kJ} \cdot 10 \cdot 10 = 100\,\text{kJ}$
 **Vastaus:** Teeveden kiehauttaminen vaatii noin $100\,\text{kJ}$. Tulos on suuruusluokka, koska kuvan energiat ovat suuruusluokkia.
 **Järkevyys:** Kupillinen teetä on noin $0{,}25\,\text{kg}$ vettä. Sen lämmittäminen huoneenlämmöstä kiehumispisteeseen vaatii noin $90\,\text{kJ}$, joten $100\,\text{kJ}$ on oikea suuruusluokka.
+
+## fy2-2-L1-12
+**Kysytty:** vuorokauden ruoan energian $E$ suuruusluokka jouleina.
+**Periaate:** Kaloreissa ilmoitettu energia muutetaan jouleiksi kertomalla kalorien lukumäärä yhden kalorin energialla, $E = N \cdot 1\,\text{cal}$. Suuruusluokan arvioimiseen ei tarvita tarkkaa kulutusta: riittää, että kertoimet ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Vuorokauden energia $2000\,\text{kcal}$ (annettu; järkevä väli $1800\ldots2500\,\text{kcal}$). $1\,\text{cal} = 4{,}1868\,\text{J}$ ja $1\,\text{kcal} = 1000\,\text{cal}$ (annettu).
+
+**Kaava symbolein.** $E = N \cdot 1\,\text{cal}$, missä $N = 1000 \cdot N_\text{kcal}$.
+
+**Arvio päässä.** $N \approx 2\cdot10^{6}$ ja $1\,\text{cal} \approx 4\,\text{J}$ antavat $E \approx 8\cdot10^{6}\,\text{J}$. Kerroin $8$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
+
+**Tarkempi lasku.** $N = 1000 \cdot 2000 = 2\,000\,000$ ja $E = 2\,000\,000 \cdot 4{,}1868\,\text{J} = 8{,}37\cdot10^{6}\,\text{J}$, eli $8{,}4\cdot10^{6}\,\text{J}$. Kerroin $8{,}4$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
+
+**Vastaus:** $10^{7}\,\text{J}$.
+
+**Järkevyys:** Eri oletuksilla ($1800\ldots2500\,\text{kcal}$) tulos on $7{,}5\cdot10^{6}\ldots1{,}05\cdot10^{7}\,\text{J}$ eli aina sama suuruusluokka. Luku on järkevä: se on noin $8\,\text{MJ}$, ja luvun *Energian muuntuminen ja yksikkö joule* mukaan päivän ruoka on noin $10\,\text{MJ}$.

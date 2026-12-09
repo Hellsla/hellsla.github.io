@@ -270,3 +270,20 @@ $$, so $E_\text{food} = 10.35\,\text{MJ}$. The use is $E_\text{use} = 10.2\,\tex
 **Substitution:** $E = 1\,\text{kJ} \cdot 10 \cdot 10 = 100\,\text{kJ}$
 **Answer:** Boiling the tea water takes about $100\,\text{kJ}$. The result is an order of magnitude, because the energies in the figure are orders of magnitude.
 **Reasonableness:** A cup of tea is about $0.25\,\text{kg}$ of water. Heating it from room temperature to boiling takes about $90\,\text{kJ}$, so $100\,\text{kJ}$ is the right order of magnitude.
+
+## fy2-2-L1-12
+**Asked:** the order of magnitude of the energy $E$ of a day's food in joules.
+**Principle:** Energy given in calories is converted to joules by multiplying the number of calories by the energy of one calorie, $E = N \cdot 1\,\text{cal}$. An order-of-magnitude estimate needs no exact intake: it is enough that the factors are of the right power of ten.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Energy per day $2000\,\text{kcal}$ (given; a reasonable range is $1800\ldots2500\,\text{kcal}$). $1\,\text{cal} = 4.1868\,\text{J}$ and $1\,\text{kcal} = 1000\,\text{cal}$ (given).
+
+**Formula in symbols.** $E = N \cdot 1\,\text{cal}$, where $N = 1000 \cdot N_\text{kcal}$.
+
+**Estimate in your head.** $N \approx 2\cdot10^{6}$ and $1\,\text{cal} \approx 4\,\text{J}$ give $E \approx 8\cdot10^{6}\,\text{J}$. The factor $8$ is above $3$, so the order of magnitude is $10^{7}\,\text{J}$.
+
+**Closer calculation.** $N = 1000 \cdot 2000 = 2\,000\,000$ and $E = 2\,000\,000 \cdot 4.1868\,\text{J} = 8.37\cdot10^{6}\,\text{J}$, that is $8.4\cdot10^{6}\,\text{J}$. The factor $8.4$ is above $3$, so the order of magnitude is $10^{7}\,\text{J}$.
+
+**Answer:** $10^{7}\,\text{J}$.
+
+**Reasonableness:** With other reasonable assumptions ($1800\ldots2500\,\text{kcal}$) the result is $7.5\cdot10^{6}\ldots1.05\cdot10^{7}\,\text{J}$, always the same order of magnitude. The number is sensible: it is about $8\,\text{MJ}$, and according to the chapter *Energy transformations and the unit joule* a day's food is about $10\,\text{MJ}$.

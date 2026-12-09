@@ -106,6 +106,37 @@
       "hints": [
         "The value is in the MAFY table *Polttoaineiden LHV-lämpöarvoja*."
       ]
+    },
+    {
+      "id": "fy2-5-L1-10",
+      "level": 1,
+      "text": "The petrol tank of a passenger car holds about $50\\,\\textsf{l}$. The density of petrol is about $0.75\\,\\text{kg/l}$ and its heating value is $H = 43.4\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (MAFY). The energy released in burning is $E = Hm$. Estimate in your head the order of magnitude of the energy released when a full tank of petrol burns. The order of magnitude is the nearest power of ten.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{MJ}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{2}\\,\\text{MJ}$",
+          "feedback": "Error: the volume of the tank was taken as about $5\\,\\textsf{l}$ instead of $50\\,\\textsf{l}$ (ten times too small, the size of a chainsaw fuel can), giving $m = 3.75\\,\\text{kg}$ and $E \\approx 1.6 \\cdot 10^{2}\\,\\text{MJ}$. A car's tank is clearly larger."
+        },
+        {
+          "text": "$10^{3}\\,\\text{MJ}$",
+          "feedback": "Correct: the mass of the petrol is about $50\\,\\textsf{l} \\cdot 0.75\\,\\text{kg/l} \\approx 38\\,\\text{kg}$ and the heating value about $40\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, so about $1600\\,\\text{MJ}$ is released, that is thousands of megajoules.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{MJ}$",
+          "feedback": "Error: the volume of the tank was taken as about $500\\,\\textsf{l}$ instead of $50\\,\\textsf{l}$ (ten times too large, an oil drum or more), giving $m = 375\\,\\text{kg}$ and $E \\approx 1.6 \\cdot 10^{4}\\,\\text{MJ}$. A car's tank is not a barrel."
+        },
+        {
+          "text": "$10^{6}\\,\\text{MJ}$",
+          "feedback": "Error: the mass was substituted in grams ($37\\,500\\,\\text{g}$) although the heating value is in megajoules per kilogram, giving $E = 43.4\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 37\\,500 \\approx 1.6 \\cdot 10^{6}\\,\\text{MJ}$. The mass must be substituted in kilograms."
+        }
+      ]
     }
   ],
   "level2": [
