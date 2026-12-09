@@ -297,7 +297,7 @@
     {
       "id": "fy4-17-L3-05",
       "level": 3,
-      "text": "Puupallon tiheys on $600\\,\\text{kg/m}^3$. Pallo pidetään syvällä veden alla ja vapautetaan levosta. Piirrä pallon voimakuvio heti vapautuksen jälkeen. Mikä on pallon kiihtyvyys heti vapautuksen jälkeen? Nesteen vastus jätetään huomiotta. Vastaa yksikössä $\\text{m/s}^2$.",
+      "text": "Puupallon tiheys on $600\\,\\text{kg/m}^3$. Pallo pidetään syvällä veden alla ja vapautetaan levosta. Piirrä pallon voimakuvio heti vapautuksen jälkeen. Mikä on pallon kiihtyvyys heti vapautuksen jälkeen? Nesteen vastus ja ympäröivän veden liike jätetään huomiotta. Vastaa yksikössä $\\text{m/s}^2$.",
       "kind": [
         "model",
         "reasoning"

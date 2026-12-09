@@ -7,12 +7,12 @@ g = 9.81
 a = {}
 # The simulation's model (assets/sims/fy4/fy4-17/sim.js): a cube of volume V (0,50, 1,0 or 2,0 dm³) in a wide tank, the water level
 # constant, F_noste = ρ_neste · A · h_upoksissa · g (h_upoksissa = the submerged height), m a = G − F_noste − c v, c = 2 ζ √(m ρ_neste A g), ζ = 0,7.
-# Settled values (the equilibrium the run converges to):
+# Settled values (a settled floating cube is put exactly at its equilibrium depth):
 mat = {"mänty": 450, "koivu": 650, "jää": 917, "alumiini": 2700, "teräs": 7800}
 neste = {"vesi": 1000, "merivesi": 1020, "elohopea": 13530}
 V = 1.00e-3                                           # 1,0 dm³
 for k, r in mat.items():
-    a[f"G-{k}"] = r * V * g                           # G = ρ_k V g: 4,41 / 6,38 / 8,99 / 26,5 / 76,5 N
+    a[f"G-{k}"] = r * V * g                           # G = ρ_k V g: 4,41 / 6,38 / 9,00 / 26,5 / 76,5 N
     a[f"frac-{k}-vesi"] = min(1.0, r / 1000) * 100    # floating share of the volume below the surface, %: 45 / 65 / 91,7 / 100 / 100
 a["Fn-full-vesi"] = 1000 * V * g                      # fully submerged 1,0 dm³ in water: 9,81 N, whatever the material
 a["Fn-full-merivesi"] = 1020 * V * g                  # in sea water: 10,0 N

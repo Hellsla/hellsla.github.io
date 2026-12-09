@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Satamassa seisoo rahtilaiva, jonka massa lasteineen on yli sata tuhatta tonnia. Se kelluu liikahtamatta, vaikka se on tehty teräksestä. Laiturilla joku pudottaa veteen pienen teräskuulan, jonka massa on vain muutama gramma, ja kuula vajoaa heti pohjaan. Pohjoisella merellä uiva jäävuori taas näyttää vain pienen valkoisen huippunsa, ja suurin osa siitä on veden alla.",
+      "text": "Satamassa seisoo rahtilaiva, jonka massa lasteineen on kymmeniä tuhansia tonneja. Se kelluu liikahtamatta, vaikka se on tehty teräksestä. Laiturilla joku pudottaa veteen pienen teräskuulan, jonka massa on vain muutama gramma, ja kuula vajoaa heti pohjaan. Pohjoisella merellä uiva jäävuori taas näyttää vain pienen valkoisen huippunsa, ja suurin osa siitä on veden alla.",
       "question": "Mikä ratkaisee, uppoaako kappale vai kelluuko se, ja mikä voima pitää kelluvan kappaleen pinnalla?"
     },
     {
@@ -134,7 +134,7 @@
       "type": "sim",
       "text": "Simulaatiossa kuutio vapautetaan nesteeseen tai pidetään tangolla. Vasemmalla näkyy astia, oikealla kuution voimakuvio, jossa painon ja nosteen nuolet ovat samassa mittakaavassa.",
       "howto": "Valitse kuution aine, neste ja tilavuus. Valinnalla *vapautetaan* paina *Käynnistä*: kuutio vapautetaan levosta syvyydeltä, jonka liukusäädin antaa ($0\\,\\text{cm}$ on kuution alapinta veden pinnalla), ja se liikkuu, kunnes se on asettunut. Lukemat näkyvät kokonaan vasta asettumisen jälkeen. Valinnalla *pidetään tangolla* tanko pitää kuution paikallaan liukusäätimen antamalla syvyydellä, ja lukemat näkyvät heti. *Alusta* palauttaa kuution lähtöön. *Nopeus* muuttaa vain esityksen nopeutta, ei lukemia. Jos voimanuoli ei mahdu kuvioon, sen suuruus näkyy lukemissa.",
-      "model": "Arvot ovat simulaation laskemia mallin arvoja. Kuutioon vaikuttavat paino $\\overline{G}$ ja noste $\\overline{F}_\\text{noste}$, ja lisäksi tarvittaessa pohjan tukivoima $\\overline{N}$, tangon voima $\\overline{F}_\\text{p}$ ja liikkuessa nesteen vastus $\\overline{F}_\\text{v}$. Astia on niin leveä, ettei nesteen pinta nouse eikä laske. Noste lasketaan syrjäytetyn nesteen painona kuution veden alla olevan osan mukaan, ei kuution tiheydestä. Nesteen vastus on mallissa verrannollinen nopeuteen ja valittu niin, että liike vaimenee nopeasti; se ei vaikuta lopputilaan. Ilman nostetta kuutioon ei oteta huomioon. Tiheydet ovat mänty $450\\,\\text{kg/m}^3$ ja koivu $650\\,\\text{kg/m}^3$ (MAFY-taulukon välien keskiarvoja), jää $917\\,\\text{kg/m}^3$, alumiini $2700\\,\\text{kg/m}^3$, teräs $7800\\,\\text{kg/m}^3$; vesi $1000\\,\\text{kg/m}^3$, merivesi $1020\\,\\text{kg/m}^3$ ja elohopea $13530\\,\\text{kg/m}^3$.",
+      "model": "Arvot ovat simulaation laskemia mallin arvoja. Kuutioon vaikuttavat paino $\\overline{G}$ ja noste $\\overline{F}_\\text{noste}$, ja lisäksi tarvittaessa pohjan tukivoima $\\overline{N}$, tangon voima $\\overline{F}_\\text{p}$ ja liikkuessa nesteen vastus $\\overline{F}_\\text{v}$. Astia on niin leveä, ettei nesteen pinta nouse eikä laske. Noste lasketaan syrjäytetyn nesteen painona kuution veden alla olevan osan mukaan, ei kuution tiheydestä. Nesteen vastus on mallissa verrannollinen nopeuteen ja valittu niin, että liike vaimenee nopeasti; se ei vaikuta lopputilaan. Asettumisen aikainen liike on vain havainnollistus, koska mallissa kuution mukana liikkuvaa vettä ei oteta huomioon. Kun liike on vaimennut, kelluva kuutio asetetaan tarkasti tasapainosyvyyteen. Ilman nostetta kuutioon ei oteta huomioon. Tiheydet ovat mänty $450\\,\\text{kg/m}^3$ ja koivu $650\\,\\text{kg/m}^3$ (MAFY-taulukon välien keskiarvoja), jää $917\\,\\text{kg/m}^3$, alumiini $2700\\,\\text{kg/m}^3$, teräs $7800\\,\\text{kg/m}^3$; vesi $1000\\,\\text{kg/m}^3$, merivesi $1020\\,\\text{kg/m}^3$ ja elohopea $13530\\,\\text{kg/m}^3$.",
       "calc": "Positiivinen suunta on ylös. Noste on $F_\\text{noste} = \\rho_\\text{neste} V_\\text{syrj} g$, missä $V_\\text{syrj}$ on kuution veden alla olevan osan tilavuus, ja paino on $G = \\rho_\\text{kappale} V g$ ($g = 9{,}81\\,\\text{m/s}^2$). Tangolla pidetyn kuution tangon voima on $F_\\text{p} = G - F_\\text{noste}$; positiivinen arvo osoittaa ylös. Vapaan kuution liike lasketaan liikeyhtälöstä $F_\\text{noste} + F_\\text{v} - G = ma$ yhden millisekunnin askelin. Pohjalla levossa $N = G - F_\\text{noste}$. Osuus veden alla on $\\dfrac{V_\\text{syrj}}{V}$."
     },
     {
@@ -142,7 +142,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: noste ja aine",
-      "intro": "Testaa ennuste 1. Alkutila valitsee veden, kuution tilavuuden $1{,}0\\,\\text{dm}^3$ ja tangon, joka pitää kuution kokonaan veden alla. Muuta vain ainetta. Kirjaa mittaus ainakin männyllä ($450\\,\\text{kg/m}^3$) ja teräksellä ($7800\\,\\text{kg/m}^3$). Vertaa taulukossa painoa, nostetta ja tangon voimaa.",
+      "intro": "Testaa ennuste 1. Alkutila valitsee veden, kuution tilavuuden $1{,}0\\,\\text{dm}^3$ ja tangon, joka pitää kuution kokonaan veden alla. Muuta vain ainetta. Kirjaa mittaus ainakin männyllä ($450\\,\\text{kg/m}^3$) ja teräksellä ($7800\\,\\text{kg/m}^3$). Vertaa taulukossa painoa, nostetta ja tangon voimaa $F_\\text{p}$, jonka positiivinen arvo osoittaa ylös.",
       "initial": {
         "aine": "450",
         "neste": "1000",
@@ -195,7 +195,7 @@
         },
         {
           "key": "Fp",
-          "label": "$F_\\text{p}$ (N), ylös +"
+          "label": "$F_\\text{p}$ (N)"
         }
       ],
       "min": 2,
@@ -284,7 +284,7 @@
           "label": "$\\dfrac{V_\\text{syrj}}{V}$ (%)"
         }
       ],
-      "min": 2,
+      "min": 3,
       "question": {
         "type": "choice",
         "prompt": "Vertaa kellumaan asettuneiden kuutioiden nostetta ja painoa sekä veden alla olevaa osuutta tiheyteen. Mitä huomaat?",
@@ -458,7 +458,7 @@
           {
             "text": "Elohopean tiheys on suurempi kuin teräksen, joten noste on painon suuruinen jo osittain upoksissa.",
             "correct": true,
-            "feedback": "Oikein. Elohopean tiheys $13530\\,\\text{kg/m}^3$ on suurempi kuin teräksen $7800\\,\\text{kg/m}^3$. Kuutio kelluu, ja veden alla on $\\dfrac{7800}{13530} = 0{,}576$ eli $57{,}6\\,\\%$ kuutiosta. Vedessä ja merivedessä teräs uppoaa."
+            "feedback": "Oikein. Elohopean tiheys $13530\\,\\text{kg/m}^3$ on suurempi kuin teräksen $7800\\,\\text{kg/m}^3$. Kuutio kelluu, ja elohopean pinnan alla on $\\dfrac{7800}{13530} = 0{,}576$ eli $57{,}6\\,\\%$ kuutiosta. Vedessä ja merivedessä teräs uppoaa."
           },
           {
             "text": "Elohopea on metalli eikä vesi, joten Arkhimedeen laki ei päde siihen eikä se aiheuta nostetta.",
@@ -487,7 +487,7 @@
         "Vastaus kertoo, että veden alla oleva osuus on kuution ja veden tiheyksien suhde, omalla mittauksella perusteltuna (männyllä $45{,}0\\,\\%$, jäällä $91{,}7\\,\\%$).",
         "Vastaus selittää, miksi alumiinikuutio ei kellu: sen paino on suurempi kuin noste silloinkin, kun kuutio on kokonaan veden alla."
       ],
-      "model": "Kokeessa 1 mäntykuution ja teräskuution noste oli molemmilla $9{,}81\\,\\text{N}$, vaikka paino oli $4{,}41\\,\\text{N}$ ja $76{,}5\\,\\text{N}$. Noste on syrjäytetyn veden paino, ja molemmat kuutiot syrjäyttivät saman $1{,}0\\,\\text{dm}^3$:n vesitilavuuden. Kokeessa 2 mänty ja jää asettuivat kellumaan, ja niillä noste oli yhtä suuri kuin paino, $4{,}41\\,\\text{N}$ ja $8{,}99\\,\\text{N}$, jolloin kokonaisvoima oli nolla. Veden alla oli männystä $45{,}0\\,\\%$ ja jäästä $91{,}7\\,\\%$, mikä on sama kuin tiheyksien suhde $\\dfrac{450}{1000}$ ja $\\dfrac{917}{1000}$. Alumiinikuutio ei kellunut: täysin veden alla sen noste $9{,}81\\,\\text{N}$ oli pienempi kuin paino $26{,}5\\,\\text{N}$, joten se uppoasi pohjaan, jossa lisäksi pohjan tukivoima kantoi erotuksen. Kelluminen vaatii siis, että kappaleen tiheys on pienempi kuin nesteen."
+      "model": "Kokeessa 1 mäntykuution ja teräskuution noste oli molemmilla $9{,}81\\,\\text{N}$, vaikka paino oli $4{,}41\\,\\text{N}$ ja $76{,}5\\,\\text{N}$. Noste on syrjäytetyn veden paino, ja molemmat kuutiot syrjäyttivät saman $1{,}0\\,\\text{dm}^3$:n vesitilavuuden. Kokeessa 2 mänty ja jää asettuivat kellumaan, ja niillä noste oli yhtä suuri kuin paino, $4{,}41\\,\\text{N}$ ja $9{,}00\\,\\text{N}$, jolloin kokonaisvoima oli nolla. Veden alla oli männystä $45{,}0\\,\\%$ ja jäästä $91{,}7\\,\\%$, mikä on sama kuin tiheyksien suhde $\\dfrac{450}{1000}$ ja $\\dfrac{917}{1000}$. Alumiinikuutio ei kellunut: täysin veden alla sen noste $9{,}81\\,\\text{N}$ oli pienempi kuin paino $26{,}5\\,\\text{N}$, joten se upposi pohjaan, jossa lisäksi pohjan tukivoima kantoi erotuksen. Kelluminen vaatii siis, että kappaleen tiheys on pienempi kuin nesteen."
     },
     {
       "id": "theory",

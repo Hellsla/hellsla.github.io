@@ -6,7 +6,8 @@
 // c = 2 ζ √(m ρ_neste A g), ζ = 0,7, is a model of the liquid's resistance (drawn as F_v while the cube moves); steps of 1 ms of
 // simulated time; a cube that reaches the bottom is supported there by the normal force N = G − F_noste. A held cube (a rod
 // holds it at the chosen depth) is at rest and the holding force is F_p = G − F_noste (up when positive). g = 9,81 m/s².
-// A run ends when the cube has settled (|v| < 0,5 mm/s and |G − F_noste| < 0,2 % of G, or at rest on the bottom) or after 8 s.
+// A run ends when the cube has settled (|v| < 0,5 mm/s and |G − F_noste| < 0,2 % of G, or at rest on the bottom) or after 8 s;
+// a floating cube is then put exactly at its equilibrium depth ρ_kappale L / ρ_neste, so that F_noste = G in the settled values.
 // Left: the situation picture (tilannekuva) with the tank; right: the force diagram (voimakuvio), the cube as a plain
 // rectangle, all forces to one scale (G from the centre, F_noste and N pushing from below, F_p from the rod, F_v beside).
 // On a phone the panels stack at the full 600 width. Every canvas text goes through lab(). p5.js 1.9 instance mode.
@@ -16,7 +17,7 @@ new p5((p) => {
   const WOOD = [217, 178, 106], GRAINC = [169, 122, 53], ICEC = [165, 216, 255], ALU = [196, 204, 212], STEEL = [108, 117, 125];
   const HN = { tank: 420, dia: 300 };                                   // panel heights when stacked on a phone (canvas 600 wide)
   let laid = false, narrow = false, W = 406, TK = null, D = null;
-  let btn, selAine, selNeste, selV, selTila, selSyv, selSpeed, readout, labels = [], OY = 0, U = 1;
+  let btn, lSyv, selAine, selNeste, selV, selTila, selSyv, selSpeed, readout, labels = [], OY = 0, U = 1;
   let t = 0, y = 0, v = 0, running = false, done = false, settled = false, FvDrag = 0, Nfl = 0, aDown = 0;
 
   const params = () => ({ aine: Number(selAine.value()), neste: Number(selNeste.value()), V: Number(selV.value()), tila: selTila.value(), syvyys: Number(selSyv.value()) });
@@ -35,6 +36,11 @@ new p5((p) => {
     Nfl = (y >= H - 1e-9 && G - b.Fn > 0) ? G - b.Fn : 0;
     aDown = P.tila === 'pito' || Nfl > 0 ? 0 : (G - b.Fn - FvDrag) / m;
   }
+  const settle = (P) => {                                                // end of a run: a floating cube exactly at equilibrium
+    const { L } = geom(P);
+    if (Nfl === 0 && P.aine < P.neste) y = P.aine * L / P.neste;
+    settled = true; done = true; running = false; v = 0; update(P);
+  };
   const advance = (P, dt) => {
     if (P.tila === 'pito') return;
     const { m, A } = geom(P), G = m * g;
@@ -46,9 +52,9 @@ new p5((p) => {
       t += h; left -= h;
       update(P);
       const b = buoy(P, y);
-      if (t > 0.3 && (Nfl > 0 || (Math.abs(v) < 5e-4 && Math.abs(G - b.Fn) < 0.002 * G))) { settled = true; done = true; running = false; v = 0; update(P); }
+      if (t > 0.3 && (Nfl > 0 || (Math.abs(v) < 5e-4 && Math.abs(G - b.Fn) < 0.002 * G))) settle(P);
     }
-    if (t >= TEND - 1e-9 && !done) { settled = true; done = true; running = false; v = 0; update(P); }
+    if (t >= TEND - 1e-9 && !done) settle(P);
   };
 
   p.setup = () => {
@@ -68,7 +74,7 @@ new p5((p) => {
     selV.selected('1');
     const lt = p.createElement('label').parent(controls); p.createSpan(__('kappale')).parent(lt); selTila = p.createSelect().parent(lt);
     selTila.option(__('vapaa'), 'vapaa'); selTila.option(__('pito'), 'pito');
-    const ld = p.createElement('label').parent(controls); p.createSpan(__('syvyys')).parent(ld); selSyv = p.createSlider(0, 30, 0, 1).parent(ld);
+    const ld = p.createElement('label').parent(controls); lSyv = p.createSpan('').parent(ld); selSyv = p.createSlider(0, 30, 0, 1).parent(ld);
     const ls = p.createElement('label').parent(controls); p.createSpan(__('nopeus')).parent(ls); selSpeed = p.createSelect().parent(ls);
     selSpeed.option(__('hidas'), '0.25'); selSpeed.option(__('normaali'), '0.5'); selSpeed.option(__('nopea'), '2'); selSpeed.selected('0.5');
     for (const e of [selAine.elt, selNeste.elt, selV.elt, selTila.elt, selSyv.elt]) { e.addEventListener('input', restart); e.addEventListener('change', restart); }
@@ -93,9 +99,10 @@ new p5((p) => {
     const Fp = held ? G - b.Fn : null;                                      // positive: the rod pulls up
     const sumUp = b.Fn + Nfl + FvDrag - G + (held ? Fp : 0);                // net force, positive up (a held cube: 0)
     const frac = b.Vs / (P.V * 1e-3) * 100;
+    const tx = (x, d) => x.toFixed(d).replace(/^-(0(\.0+)?)$/, '$1').replace('.', DEC);
+    const sh = __('syvyys', { h: tx(P.syvyys, 0) }); if (lSyv.elt.dataset.s !== sh) { lSyv.elt.dataset.s = sh; lSyv.html(sh); }
     const bt = running ? __('tauko') : (t > 0 && !done ? __('jatka') : __('kaynnista')); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     const state = held ? 'tl_pito' : Nfl > 0 ? 'tl_pohjalla' : !settled && t > 0 ? (v > 0 ? 'tl_uppoaa' : 'tl_nousee') : settled && t > 0 ? (frac < 99.9 ? 'tl_kelluu' : 'tl_pohjalla') : 'tl_lepaa';
-    const tx = (x, d) => x.toFixed(d).replace(/^-(0(\.0+)?)$/, '$1').replace('.', DEC);
     readout.html(__('lukemat', { rk: tx(P.aine, 0), rn: tx(P.neste, 0), V: tx(P.V, 2), G: tx(G, 2), Fn: tx(b.Fn, 2), Vs: tx(b.Vs * 1000, 3), fr: tx(frac, 1),
                                  sF: tx(sumUp, 2), N: tx(Nfl, 2), Fp: held ? tx(Fp, 2) : '\\ldots', st: __(state) }));
     window.simState = { aine: P.aine, neste: P.neste, V: P.V, tila: P.tila, syvyys: P.syvyys, t, y: y * 100, v, a: -aDown, G, Fn: b.Fn, Vs: b.Vs * 1000, frac,

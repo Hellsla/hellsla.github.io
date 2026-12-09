@@ -1344,7 +1344,7 @@
       "kappale": "Kappale",
       "vapaa": "vapautetaan",
       "pito": "pidetään tangolla",
-      "syvyys": "Syvyys (cm)",
+      "syvyys": "Syvyys ${{h}}\\,\\text{cm}$",
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",

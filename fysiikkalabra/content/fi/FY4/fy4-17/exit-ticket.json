@@ -4,7 +4,7 @@
     "a": "Laivan runko on ontto ja täynnä ilmaa, joten laiva syrjäyttää niin suuren vesitilavuuden, että syrjäytetyn veden paino on yhtä suuri kuin laivan paino. Silloin noste on yhtä suuri kuin paino. Laivan keskitiheys eli massa jaettuna syrjäytetyllä tilavuudella on pienempi kuin veden tiheys, vaikka teräksen oma tiheys on suurempi."
   },
   {
-    "q": "Ilmapallo leijuu huoneessa paikallaan, eikä se nouse eikä laskeudu. Mitä voit sanoa pallon painosta ja nosteesta, ja mikä noston aiheuttaa?",
+    "q": "Ilmapallo leijuu huoneessa paikallaan, eikä se nouse eikä laskeudu. Mitä voit sanoa pallon painosta ja nosteesta, ja mikä nosteen aiheuttaa?",
     "fbd": "identify",
     "a": "Pallo on levossa, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin pallon paino. Nosteen aiheuttaa pallon ympärillä oleva ilma: noste on pallon syrjäyttämän ilman paino, $\\rho_\\text{ilma} V g$. Voimakuviossa paino osoittaa alas ja noste ylös."
   },

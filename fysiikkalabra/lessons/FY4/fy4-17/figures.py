@@ -31,6 +31,9 @@ def block(f, x, y, w, h, kind="wood", gid="b"):
         f.rect(x, y, w, h, SAND, INK, 2.5)
         for k in range(1, 4):
             f.path(f"M{n(x + 4)},{n(y + k * h / 4)} q{n(w / 4)},-4 {n(w / 2)},0 t{n(w / 2 - 8)},0", "none", GRAIN, 1.5)
+    elif kind == "alu":
+        f.rect(x, y, w, h, ALUMINIUM, INK, 2.5, 2)
+        f.line(x + 5, y + 6, x + w - 5, y + 6, WHITE, 2)
     elif kind == "ice":
         f.rect(x, y, w, h, ICE, INK, 2.5, 4)
         f.path(f"M{n(x + 6)},{n(y + 8)} l{n(w * 0.3)},{n(h * 0.25)}", "none", WHITE, 2.5)
@@ -100,7 +103,7 @@ def _col(f, ox, title, kind, sub, Gn, Fn, a_dir, vlen, alen, rel):
         up = a_dir[1] > 0
         d.motion(r"\overline{a}", (0, 1 if up else -1), (ox + 160, 266 if up else 236), alen)
     else:
-        f.tex(ox + 160, 250, r"a = 0", "middle", MUTED)
+        f.tex(ox + 160, 214, r"a = 0", "middle", MUTED)
     f.tex(ox + 96, 424, rel, "middle")
 
 
@@ -109,13 +112,13 @@ def ydin():
     (the body sinks), equal to it (it floats at rest, partly submerged) or larger (it rises) (example situation of the plan:
     buoyancy up, weight down, floating = equal)."""
     f = Fig("fy417-ydin", 450, "Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, "
-            "jossa kappale on suorakulmio. Vasemmalla teräskappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä "
-            "alas ja noste F_noste alapinnasta ylös, painoa lyhyempi, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain "
+            "jossa kappale on suorakulmio. Vasemmalla alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä "
+            "alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain "
             "veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden "
-            "alla pohjan lähellä: noste ylös on painoa pidempi, ja oranssi kiihtyvyysnuoli osoittaa ylös.", size=30)
+            "alla pohjan lähellä: noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös.", size=30)
     f.line(14, 190, 586, 190, RULE, 1.5, "6 6")
     f.line(200, 36, 200, 440, RULE_LIGHT, 1.5, "4 6"); f.line(400, 36, 400, 440, RULE_LIGHT, 1.5, "4 6")
-    _col(f, 0, r"\text{uppoaa}", "steel", "sink", 100, 50, (0, -1), 50, 40, r"F_\text{noste} < G")
+    _col(f, 0, r"\text{uppoaa}", "alu", "sink", 100, 37, (0, -1), 50, 40, r"F_\text{noste} < G")   # aluminium: F_noste/G = 1000/2700
     _col(f, 200, r"\text{kelluu}", "wood", "float", 60, 60, (0, 0), 0, 0, r"F_\text{noste} = G")
     _col(f, 400, r"\text{nousee}", "wood", "rise", 60, 100, (0, 1), 12, 36, r"F_\text{noste} > G")
     return f.svg()
@@ -146,24 +149,32 @@ def kaava():
 
 
 def esimerkki():
-    """The worked example's force diagram: a cube of side 10,0 cm and mass 0,640 kg floats in water, 64 % submerged; F_noste = G = 6,28 N."""
-    f = Fig("fy417-esimerkki", 380, "Vasemmalla tilannekuva: vesiastiassa kelluu kuutio, jonka sivu on 10,0 senttimetriä, ja kuution veden alla "
-            "oleva osa on 64 prosenttia sen korkeudesta. Mitta h näyttää kuution alapinnan syvyyden veden pinnasta. Oikealla kuution voimakuvio, kuutio "
-            "suorakulmiona: paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, yhtä pitkinä. Oikealla pieni nuoli y ylös: positiivinen "
-            "suunta on ylös.")
-    tank(f, 20, 50, 190, 250, 150, "fy417-ex-w")
-    block(f, 75, 121, 80, 80, "wood")                                    # 64 % of 80 = 51,2 below the surface at y = 150
-    f.line(172, 150, 172, 201, MUTED, 1.5); f.line(166, 150, 178, 150, MUTED, 1.5); f.line(166, 201, 178, 201, MUTED, 1.5)
-    f.tex(186, 176, r"h", "start", INK)
-    f.tex(115, 345, r"\text{tilannekuva}", "middle", MUTED); f.tex(400, 345, r"\text{voimakuvio}", "middle", MUTED)
-    f.line(232, 20, 232, 340, RULE_LIGHT, 1.5, "4 5")
-    cx, cy, w, h = 370, 190, 90, 44
+    """The worked example's force diagram (stage Voimakuvio): a cube of mass 0,640 kg floats in water at rest; F_noste = G = 6,28 N.
+    The situation picture with the submerged share is a figure of its own (esimerkki-tulos), shown only at the stage Tulos."""
+    f = Fig("fy417-esimerkki", 300, "Esimerkin kelluvan kuution voimakuvio, kuutio suorakulmiona: paino G keskipisteestä alas ja noste "
+            "F_noste alapinnasta ylös, yhtä pitkinä. Oikealla pieni nuoli y ylös: positiivinen suunta on ylös.")
+    cx, cy, w, h = 290, 110, 90, 44
     G = 0.640 * g
     d = FBD(f, 12.0, body=(cx, cy, w, h), m=0.640, a=(0, 0))
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(26, -4))
     d.force("F_noste", (0, G), (cx - 26, cy + h / 2), "buoyancy", tex=FN, lab=(-34, 26), push=True)
     d.draw()
-    f.arrow(540, 270, 540, 204, MUTED, 2, 10); f.tex(540, 186, r"y", "middle", MUTED)
+    f.arrow(470, 190, 470, 124, MUTED, 2, 10); f.tex(470, 106, r"y", "middle", MUTED)
+    return f.svg()
+
+
+def esimerkki_tulos():
+    """The worked example's result (stage Tulos): the cube of side 10,0 cm floats with 64,0 % of its height under the surface,
+    drawn to scale (80 px of 125 px), h = 6,40 cm marked."""
+    f = Fig("fy417-esimerkki-tulos", 320, "Tilannekuva mittakaavassa: vesiastiassa kelluu puinen kuutio, jonka sivu on 10,0 senttimetriä. "
+            "Kuution korkeudesta 64,0 prosenttia on veden pinnan alla, ja mitta h näyttää kuution alapinnan syvyyden veden pinnasta. "
+            "Oikealla tulokset: h = 6,40 cm ja veden alla olevan osan osuus tilavuudesta 0,640.", size=24)
+    tank(f, 40, 30, 260, 270, 170, "fy417-ext-w")                        # the water surface at y = 130
+    block(f, 108, 85, 125, 125, "wood")                                   # 64 % of 125 = 80 px below the surface
+    f.line(262, 130, 262, 210, MUTED, 1.5); f.line(255, 130, 269, 130, MUTED, 1.5); f.line(255, 210, 269, 210, MUTED, 1.5)
+    f.tex(274, 170, r"h", "start", INK)
+    f.tex(460, 130, r"h = 6{,}40\,\text{cm}", "middle")
+    f.tex(460, 215, r"\dfrac{V_\text{syrj}}{V} = 0{,}640", "middle")
     return f.svg()
 
 
@@ -231,7 +242,7 @@ def ex_nosto_points():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "ydin": ydin, "kaava": kaava, "esimerkki": esimerkki,
+FIGURES = {"hero": hero, "ydin": ydin, "kaava": kaava, "esimerkki": esimerkki, "esimerkki-tulos": esimerkki_tulos,
            "check-a": check_a, "check-b": check_b, "check-c": check_c, "check-d": check_d,
            "malli-lanka": malli_lanka, "ex-nosto-points": ex_nosto_points}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
@@ -239,6 +250,7 @@ REUSE = {
     "ydin": "reveals: the force diagrams of a body sinking, floating and rising with F_noste smaller than, equal to and larger than G",
     "kaava": "reveals: a floating block of density 600 kg/m³ is 60 % under the surface, with F_noste = G",
     "esimerkki": "reveals: the force diagram of the worked example (a floating cube, F_noste = G = 6,28 N)",
+    "esimerkki-tulos": "reveals: the worked example's result, a cube of side 10,0 cm 64,0 % under the surface, h = 6,40 cm",
     "check-a": "reveals: the right diagram for a wooden block floating at rest (an option figure)",
     "check-b": "safe: a wrong option (the buoyancy is missing) for diagram selection",
     "check-c": "safe: a wrong option (the buoyancy longer than the weight at rest) for diagram selection",

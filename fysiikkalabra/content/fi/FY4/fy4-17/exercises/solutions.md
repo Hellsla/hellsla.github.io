@@ -276,7 +276,7 @@ a 0
 ## fy4-17-L3-05
 **Annettu:** $\rho_\text{pallo} = 600\,\text{kg/m}^3$, taulukosta $\rho_\text{vesi} = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kiihtyvyys $a$ yksikössä $\text{m/s}^2$
-**Periaate:** Valitaan kappaleeksi pallo. Heti vapautuksen jälkeen siihen vaikuttavat vain Maa (paino) ja vesi (noste), koska nesteen vastus jätetään huomiotta ja nopeus on nolla. Pallo on kokonaan veden alla, joten noste on $\rho_\text{vesi} V g$. Newtonin toinen laki antaa kiihtyvyyden.
+**Periaate:** Valitaan kappaleeksi pallo. Heti vapautuksen jälkeen siihen vaikuttavat vain Maa (paino) ja vesi (noste), koska nesteen vastus ja ympäröivän veden liike jätetään huomiotta ja nopeus on nolla. Pallo on kokonaan veden alla, joten noste on $\rho_\text{vesi} V g$. Newtonin toinen laki antaa kiihtyvyyden.
 **Voimakuvio:** Pallo suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, painoa pidempänä. Voimat on piirretty tilavuudelle $1{,}00\,\text{dm}^3$.
 ```voimakuvio
 G 5,886

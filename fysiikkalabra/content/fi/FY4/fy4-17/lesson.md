@@ -63,8 +63,8 @@ Kun kappale on nesteessä tai kaasussa, ympäröivä aine painaa sitä joka puol
 ### Uppoaa, kelluu tai nousee
 Nesteessä olevaan kappaleeseen vaikuttavat painon ja nosteen lisäksi tarvittaessa lanka tai pohja. Kappaleen liike riippuu siitä, kumpi voimista on suurempi. Jos noste on painoa pienempi, kappale uppoaa. Jos noste on painoa suurempi, kokonaan veden alla oleva kappale nousee kohti pintaa. Pinnalle noustuaan kappale työntyy osittain veden yläpuolelle, jolloin syrjäytetty tilavuus ja noste pienenevät. Kun noste on yhtä suuri kuin paino, kappale **kelluu** levossa osittain upoksissa.
 
-<svg data-fig="ydin" viewBox="0 0 600 450" role="img" aria-label="Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, jossa kappale on suorakulmio. Vasemmalla teräskappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, painoa lyhyempi, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden alla pohjan lähellä: noste ylös on painoa pidempi, ja oranssi kiihtyvyysnuoli osoittaa ylös." style="max-width:100%;font-size:30px">
-  <defs><linearGradient id="fy417-t0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-bl0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4ccd4"/><stop offset="1" stop-color="#6c757d"/></linearGradient><linearGradient id="fy417-t200" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t400" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+<svg data-fig="ydin" viewBox="0 0 600 450" role="img" aria-label="Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, jossa kappale on suorakulmio. Vasemmalla alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden alla pohjan lähellä: noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös." style="max-width:100%;font-size:30px">
+  <defs><linearGradient id="fy417-t0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t200" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient><linearGradient id="fy417-t400" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
   <line x1="14" y1="190" x2="586" y2="190" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <line x1="200" y1="36" x2="200" y2="440" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 6"/>
   <line x1="400" y1="36" x2="400" y2="440" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 6"/>
@@ -73,7 +73,7 @@ Nesteessä olevaan kappaleeseen vaikuttavat painon ja nosteen lisäksi tarvittae
   <rect x="11" y="78" width="127.5" height="89" fill="url(#fy417-t0)" stroke="none" stroke-width="0"/>
   <line x1="11" y1="78" x2="139" y2="78" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
   <path d="M10,44 V168 H140 V44" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="50" y="96" width="50" height="50" rx="2" fill="url(#fy417-bl0)" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="50" y="96" width="50" height="50" rx="2" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="55" y1="102" x2="95" y2="102" stroke="#ffffff" stroke-width="2" stroke-linecap="butt"/>
   <line x1="148" y1="90" x2="148" y2="138" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M141.5,127 L148,140 L154.5,127" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
@@ -82,9 +82,9 @@ Nesteessä olevaan kappaleeseen vaikuttavat painon ja nosteen lisäksi tarvittae
   <line x1="96" y1="262" x2="96" y2="325" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M96,342 L88,324 L104,324 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="122.5" y="324.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
-  <line x1="72" y1="322" x2="72" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="72" y1="311.5" x2="72" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M72,282 L80,300 L64,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="10.5" y="328.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <foreignObject x="10.5" y="318" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
   <line x1="160" y1="236" x2="160" y2="274" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M153.5,263 L160,276 L166.5,263" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="140.5" y="276" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#e8590c">$\overline{a}$</div></foreignObject>
@@ -105,7 +105,7 @@ Nesteessä olevaan kappaleeseen vaikuttavat painon ja nosteen lisäksi tarvittae
   <line x1="272" y1="330" x2="272" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M272,282 L280,300 L264,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="210.5" y="336.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
-  <foreignObject x="332.5" y="232" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#6b7480">$a = 0$</div></foreignObject>
+  <foreignObject x="332.5" y="196" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#6b7480">$a = 0$</div></foreignObject>
   <foreignObject x="229.5" y="406" width="133" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{noste} = G$</div></foreignObject>
   <foreignObject x="454.5" y="7.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{nousee}$</div></foreignObject>
   <rect x="410" y="44" width="130" height="124" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
@@ -215,33 +215,17 @@ Kysytään osuutta $\tfrac{V_\text{syrj}}{V}$ ja syvyyttä $h$.
 
 **Voimakuvio.** Voimakuviossa kuutio on suorakulmio. Paino $\overline{G}$ lähtee keskipisteestä alas ja noste $\overline{F}_\text{noste}$ alapinnasta ylös, ja kuutio on levossa, joten nuolet ovat yhtä pitkät. Positiivinen suunta on ylös.
 
-<svg data-fig="esimerkki" viewBox="0 0 600 380" role="img" aria-label="Vasemmalla tilannekuva: vesiastiassa kelluu kuutio, jonka sivu on 10,0 senttimetriä, ja kuution veden alla oleva osa on 64 prosenttia sen korkeudesta. Mitta h näyttää kuution alapinnan syvyyden veden pinnasta. Oikealla kuution voimakuvio, kuutio suorakulmiona: paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, yhtä pitkinä. Oikealla pieni nuoli y ylös: positiivinen suunta on ylös." style="max-width:100%;font-size:24px">
-  <defs><linearGradient id="fy417-ex-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
-  <rect x="20" y="50" width="190" height="250" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
-  <rect x="21" y="150" width="187.5" height="149" fill="url(#fy417-ex-w)" stroke="none" stroke-width="0"/>
-  <line x1="21" y1="150" x2="209" y2="150" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M20,50 V300 H210 V50" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="75" y="121" width="80" height="80" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
-  <path d="M79,141 q20,-4 40,0 t32,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M79,161 q20,-4 40,0 t32,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M79,181 q20,-4 40,0 t32,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
-  <line x1="172" y1="150" x2="172" y2="201" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="166" y1="150" x2="178" y2="150" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="166" y1="201" x2="178" y2="201" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="186" y="161.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h$</div></foreignObject>
-  <foreignObject x="42.5" y="330.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{tilannekuva}$</div></foreignObject>
-  <foreignObject x="333.5" y="330.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{voimakuvio}$</div></foreignObject>
-  <line x1="232" y1="20" x2="232" y2="340" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 5"/>
-  <rect x="325" y="168" width="90" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
-  <line x1="370" y1="190" x2="370" y2="248.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M370,265.5 L362,247.5 L378,247.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="379.5" y="247" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
-  <line x1="344" y1="287.5" x2="344" y2="229" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M344,212 L352,230 L336,230 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="262.5" y="299" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
-  <line x1="540" y1="270" x2="540" y2="213" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M540,204 L544.5,214 L535.5,214 Z" fill="#6b7480" stroke-linejoin="round"/>
-  <foreignObject x="530" y="171.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$y$</div></foreignObject>
+<svg data-fig="esimerkki" viewBox="0 0 600 300" role="img" aria-label="Esimerkin kelluvan kuution voimakuvio, kuutio suorakulmiona: paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, yhtä pitkinä. Oikealla pieni nuoli y ylös: positiivinen suunta on ylös." style="max-width:100%;font-size:24px">
+  <rect x="245" y="88" width="90" height="44" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="290" y1="110" x2="290" y2="168.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M290,185.5 L282,167.5 L298,167.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="299.5" y="167" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="264" y1="207.5" x2="264" y2="149" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M264,132 L272,150 L256,150 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="182.5" y="219" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <line x1="470" y1="190" x2="470" y2="133" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M470,124 L474.5,134 L465.5,134 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <foreignObject x="460" y="91.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$y$</div></foreignObject>
 </svg>
 
 <!-- vaihe -->
@@ -282,16 +266,34 @@ h &= \frac{V_\text{syrj}}{L^2} \\
 
 **Tulos.** Veden alla on $64{,}0\,\%$ kuution tilavuudesta, ja alapinta on syvyydessä $h = 6{,}40\,\text{cm}$. Tulokset ovat kolmen merkitsevän numeron tarkkuudella kuten massa $0{,}640\,\text{kg}$ ja sivu $10{,}0\,\text{cm}$.
 
+<svg data-fig="esimerkki-tulos" viewBox="0 0 600 320" role="img" aria-label="Tilannekuva mittakaavassa: vesiastiassa kelluu puinen kuutio, jonka sivu on 10,0 senttimetriä. Kuution korkeudesta 64,0 prosenttia on veden pinnan alla, ja mitta h näyttää kuution alapinnan syvyyden veden pinnasta. Oikealla tulokset: h = 6,40 cm ja veden alla olevan osan osuus tilavuudesta 0,640." style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy417-ext-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/><stop offset="1" stop-color="#2f74b5"/></linearGradient></defs>
+  <rect x="40" y="30" width="260" height="270" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="41" y="130" width="257.5" height="169" fill="url(#fy417-ext-w)" stroke="none" stroke-width="0"/>
+  <line x1="41" y1="130" x2="299" y2="130" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M40,30 V300 H300 V30" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="108" y="85" width="125" height="125" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M112,116 q31,-4 62.5,0 t54.5,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M112,147.5 q31,-4 62.5,0 t54.5,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M112,179 q31,-4 62.5,0 t54.5,0" fill="none" stroke="#a97a35" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="262" y1="130" x2="262" y2="210" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="255" y1="130" x2="269" y2="130" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="255" y1="210" x2="269" y2="210" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="274" y="155.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h$</div></foreignObject>
+  <foreignObject x="400" y="115.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$h = 6{,}40\,\text{cm}$</div></foreignObject>
+  <foreignObject x="387.5" y="186" width="145" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\dfrac{V_\text{syrj}}{V} = 0{,}640$</div></foreignObject>
+</svg>
+
 <!-- vaihe -->
 
-**Järkevyys.** Kuution tiheys on $\tfrac{0{,}640\,\text{kg}}{1{,}00 \cdot 10^{-3}\,\text{m}^3} = 640\,\text{kg/m}^3$, joka on pienempi kuin veden tiheys, joten kuution pitääkin kellua. Tiheyksien suhde $\tfrac{640}{1000} = 0{,}640$ on sama kuin osuus. Koska kuutio on tasapaksu, osuus tilavuudesta on sama kuin osuus korkeudesta: $0{,}640 \cdot 10{,}0\,\text{cm} = 6{,}40\,\text{cm}$.
+**Järkevyys.** Kuution tiheys on $\rho_\text{kappale} = 0{,}640\,\text{kg} : (1{,}00 \cdot 10^{-3}\,\text{m}^3) = 640\,\text{kg/m}^3$, joka on pienempi kuin veden tiheys, joten kuution pitääkin kellua. Tiheyksien suhde $640 : 1000 = 0{,}640$ on sama kuin osuus. Koska kuutio on tasapaksu, osuus tilavuudesta on sama kuin osuus korkeudesta: $0{,}640 \cdot 10{,}0\,\text{cm} = 6{,}40\,\text{cm}$.
 
 ## Yleinen virhekäsitys
 Usein ajatellaan, että kevyt kappale kelluu ja raskas uppoaa. Ratkaisevaa on kuitenkin tiheys: suuri laiva on valtavan painava mutta kelluu, ja pieni teräspallo uppoaa. Toinen virhe on ajatella, että syvemmällä noste on suurempi. Kun kappale on kokonaan nesteessä, noste ei muutu syvyyden mukana, koska syrjäytetty tilavuus pysyy samana. Kolmas virhe on väittää, että uppoavaan kappaleeseen ei kohdistu nostetta. Jousivaa'an lukema vedessä on pienempi kuin ilmassa, vaikka kappale uppoaisi. Neljäs virhe on kirjoittaa aina $F_\text{noste} = G$: noste on yhtä suuri kuin paino vain, kun kappale on levossa nesteessä tai kelluu.
 
 ## Tiivistelmä
 - Noste $\overline{F}_\text{noste}$ on nesteen tai kaasun kappaleeseen kohdistama voima. Se osoittaa levossa olevassa nesteessä pystysuoraan ylös, ja se johtuu siitä, että paine kasvaa syvyyden mukana.
-- Arkhimedeen laki: noste on yhtä suuri kuin syrjäytetyn nesteen tai kaasun paino, $F_\text{noste} = \rho_\text{neste} V_\text{syrj} g$. Se ei riipu kappaleen aineesta eikä syvyydestä.
+- Arkhimedeen laki: noste on yhtä suuri kuin syrjäytetyn nesteen tai kaasun paino, $F_\text{noste} = \rho_\text{neste} V_\text{syrj} g$. Se ei riipu kappaleen aineesta eikä syvyydestä, kun kappale on kokonaan nesteessä.
 - Kappale uppoaa, jos noste on painoa pienempi, ja nousee, jos noste on painoa suurempi. Kelluva kappale on levossa osittain upoksissa, ja silloin $F_\text{noste} = G$.
 - Kelluvalla kappaleella $\tfrac{V_\text{syrj}}{V} = \tfrac{\rho_\text{kappale}}{\rho_\text{neste}}$. Kappale kelluu vain, jos sen tiheys on pienempi kuin nesteen tiheys; laivan keskitiheys on pieni, koska runko on ontto.
 - Voimakuviossa paino on alas ja noste ylös. Noste lasketaan nesteen tiheydestä, ei kappaleen, ja ilmassakin se on olemassa.
