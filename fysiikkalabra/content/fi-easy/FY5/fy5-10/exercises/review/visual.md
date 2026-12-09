@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bb45c42f25faf991
+CONTENT-HASH: a76694c31d683065
+SCOPE: delta added-exercise from bb45c42f25faf991 base 16be6589b711
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta round 1: the diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, symbols, formulas or figures changed.
-- Opened (content/fi-easy/FY5/fy5-10/review/shots/): fy5-10-open-exercises-L3-1280-5 (task 10-22, now opening with "12,0 m pitkää narua …"), -6 (its solution).
-- A sentence that starts with a LaTeX quantity reads fine and the table, answer field and solution layout are intact. The rope task (second changed text) was read in the diff only: "Pitkä köysi koostuu …".
-- Hash re-run at the end: unchanged.
+- Delta: fy5-10-L2-09 (task, choices, feedback from the packet JSON, model solution in the open-solution capture at 1280 px, last captures of its level). Other exercises not re-reviewed. Solution renders aligned, units upright, answer boxed, Järkevyys block legible; no clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

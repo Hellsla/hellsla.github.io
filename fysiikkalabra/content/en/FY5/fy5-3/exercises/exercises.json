@@ -167,7 +167,7 @@
     },
     {
      "text": "$10^{6}\\,\\text{m/s}$",
-     "feedback": "Error: the circumference $4.0\\cdot10^{7}\\,\\text{m}$ was divided by $24$ instead of by the time converted to seconds, $86\\,400\\,\\text{s}$, giving $v \\approx 1{D}7\\cdot10^{{6}}\\,\\text{{m/s}}$. Hours must be converted to seconds."
+     "feedback": "Error: the circumference $4.0\\cdot10^{7}\\,\\text{m}$ was divided by $24$ instead of by the time converted to seconds, $86\\,400\\,\\text{s}$, giving $v \\approx 1.7\\cdot10^{6}\\,\\text{m/s}$. Hours must be converted to seconds."
     }
    ]
   }

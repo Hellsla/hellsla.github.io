@@ -1,15 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: a87d1199dc24605e
+VERDICT: FAIL
+CONTENT-HASH: c1fe3d3f7bf2174d
 
 ## Blocking
-(none)
+- [Major] fy5-3-L1-12, exercises.json choice "$10^{6}\,\text{m/s}$" feedback — the formula is corrupted: `$v \approx 1{D}7\cdot10^{{6}}\,\text{{m/s}}$` (stray `{D}` and doubled braces from a format-string slip) — KaTeX renders "1D7" in the student-visible feedback of a wrong choice, so the correction shows broken notation (the capture shows only the correct-choice feedback, the source line 170 shows the defect) — write `$v \approx 1{,}7\cdot10^{6}\,\text{m/s}$`.
 
 ## Polish
-(none)
+- (none)
 
 ## Checked
-- Captures (content/fi/FY5/fy5-3/review/shots, current for this hash): open-exercises-1280-2 (3-3, unchanged single-line Kaava beside the edited ones), L3-1280-3 (3-22 Kaava start), L3-1280-4 (3-22 Kaava end, Muunnokset, Sijoitus).
-- Multi-row Kaava blocks (5 rows in 3-22) align at `=`, KaTeX clean, subscripts and fractions legible, no clipping or overflow; Sijoitus and answers unchanged. Picture karuselli (teacher-approved, carried) not opened.
+- Captures fy5-3-open-exercises-1280-11 and -12 (3-12 task, correct-choice feedback, full solution, Vastaus, Järkevyys): KaTeX clean, chains aligned at `=`, no clipping. The defect above was found in exercises.json, since wrong-choice feedback is not open in the captures.
+- Other exercises not re-reviewed (delta).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 3 · Finnish 4 · accessibility 4

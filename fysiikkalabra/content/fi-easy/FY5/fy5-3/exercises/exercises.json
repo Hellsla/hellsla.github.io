@@ -167,7 +167,7 @@
     },
     {
      "text": "$10^{6}\\,\\text{m/s}$",
-     "feedback": "Virhe: kehä $4{,}0\\cdot10^{7}\\,\\text{m}$ on jaettu luvulla $24$ eikä sekunneiksi muunnetulla ajalla $86\\,400\\,\\text{s}$. Silloin $v \\approx 1{D}7\\cdot10^{{6}}\\,\\text{{m/s}}$. Tunnit pitää muuntaa sekunneiksi."
+     "feedback": "Virhe: kehä $4{,}0\\cdot10^{7}\\,\\text{m}$ on jaettu luvulla $24$ eikä sekunneiksi muunnetulla ajalla $86\\,400\\,\\text{s}$. Silloin $v \\approx 1{,}7\\cdot10^{6}\\,\\text{m/s}$. Tunnit pitää muuntaa sekunneiksi."
     }
    ]
   }

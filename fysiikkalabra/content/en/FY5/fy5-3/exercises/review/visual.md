@@ -1,16 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: fd9908d0a3796bfd
-none
+VERDICT: FAIL
+CONTENT-HASH: 0fadde09b9614a1d
 
 ## Blocking
-(none)
+- [Major] fy5-3-L1-12, exercises.json line 170 (choice $10^{6}\,\text{m/s}$ feedback) — template residue in the math: `$v \approx 1{D}7\cdot10^{{6}}\,\text{{m/s}}$` renders as a KaTeX error or garbled text when a student picks this option; the figure should be about 1.7e6 — the wrong-option feedback is the teaching moment and is unreadable — replace with `$v \approx 1.7\cdot10^{6}\,\text{m/s}$` (single braces, no {D}).
 
 ## Polish
-- [Minor] fy5-3 open-exercises-1280-1 (3-2) — in the Formula block the fraction rows $\tfrac{2\pi r}{T}$ and $\tfrac{1}{f}$ sit close to the next row (the $T$ nearly touches the $1$) — shared aligned-row spacing, not per-lesson; leave.
+- [Minor] fy5-3-L1-12 — correct-choice feedback says "4.6·10² m/s" while the head estimate gives 4.4·10²; align or say "about 4.5·10²".
 
 ## Checked
-- Delta (Kaava steps as aligned symbolic chains). Opened fy5-3 open-exercises-1280-1 (3-2), -9 (carousel, unchanged formula), L3-1280-8 (record groove, five-step chain).
-- Equals signs align, one step per row, symbolic order then substitution intact; no clipping or overflow. Figure karuselli is teacher-approved (carry).
+- Opened fy5-3 open-exercises-1280-11 and -12 (3-12 task, correct-choice feedback, full solution). Source of all four choice feedbacks and the solution read in the packet; the broken feedback is not shown in captures (only the correct choice was open) and was confirmed in exercises.json. Aligned rows, units, answer block fine.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 2 · Finnish 4 · accessibility 4
