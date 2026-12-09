@@ -125,12 +125,12 @@
         },
         {
           "text": "$10^{3}\\,\\text{MJ}$",
-          "feedback": "Oikein: bensiinin massa on noin $50\\,\\textsf{l} \\cdot 0{,}75\\,\\text{kg/l} \\approx 38\\,\\text{kg}$ ja lämpöarvo noin $40\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, joten energiaa vapautuu noin $1600\\,\\text{MJ}$, eli tuhansia megajoulejaa.",
+          "feedback": "Oikein: bensiinin massa on noin $50\\,\\textsf{l} \\cdot 0{,}75\\,\\text{kg/l} \\approx 38\\,\\text{kg}$ ja lämpöarvo noin $40\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, joten energiaa vapautuu noin $1500\\,\\text{MJ}$, eli tuhansia megajoulea.",
           "correct": true
         },
         {
           "text": "$10^{4}\\,\\text{MJ}$",
-          "feedback": "Virhe: tankin tilavuudeksi on otettu noin $500\\,\\textsf{l}$ eikä $50\\,\\textsf{l}$ (kymmenen kertaa liian suuri, öljytynnyrin luokkaa), jolloin $m = 375\\,\\text{kg}$ ja $E \\approx 1{,}6 \\cdot 10^{4}\\,\\text{MJ}$. Henkilöauton tankki ei ole tynnyri."
+          "feedback": "Virhe: tankin tilavuudeksi on otettu noin $500\\,\\textsf{l}$ eikä $50\\,\\textsf{l}$ (kymmenen kertaa liian suuri, yli kolmen öljytynnyrin verran, tynnyri on $159\\,\\textsf{l}$), jolloin $m = 375\\,\\text{kg}$ ja $E \\approx 1{,}6 \\cdot 10^{4}\\,\\text{MJ}$. Henkilöauton tankki on paljon pienempi."
         },
         {
           "text": "$10^{6}\\,\\text{MJ}$",

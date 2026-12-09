@@ -299,6 +299,8 @@ Estimate: petrol has more than $40\,\text{MJ}$ per kilogram but only a small amo
 
 **Estimate in your head.** $m \approx 50\,\textsf{l} \cdot 0.75\,\tfrac{\text{kg}}{\textsf{l}} \approx 40\,\text{kg}$ and $H \approx 40\,\tfrac{\text{MJ}}{\text{kg}}$ give $E \approx 40 \cdot 40\,\text{MJ} = 1600\,\text{MJ}$, so about $10^{3}\,\text{MJ}$.
 
-**Closer calculation.** $m = 0.75\,\tfrac{\text{kg}}{\textsf{l}} \cdot 50\,\textsf{l} = 37.5\,\text{kg}$ and substituting $H = 43.4\,\tfrac{\text{MJ}}{\text{kg}}$ and $m = 37.5\,\text{kg}$ into $E = Hm$ gives $E = 1627.5\,\text{MJ}$, that is $1.6 \cdot 10^{3}\,\text{MJ}$. The factor $1.6$ is below $3$, so the order of magnitude is $10^{3}\,\text{MJ}$. Even at the extremes ($40\,\textsf{l}$ and $0.72\,\tfrac{\text{kg}}{\textsf{l}}$: $1250\,\text{MJ}$; $60\,\textsf{l}$ and $0.78\,\tfrac{\text{kg}}{\textsf{l}}$: $2031\,\text{MJ}$) the order of magnitude stays the same.
+**Closer calculation.** $m = 0.75\,\tfrac{\text{kg}}{\textsf{l}} \cdot 50\,\textsf{l} = 37.5\,\text{kg}$ and substituting $H = 43.4\,\tfrac{\text{MJ}}{\text{kg}}$ and $m = 37.5\,\text{kg}$ into $E = Hm$ gives $E \approx 1.6 \cdot 10^{3}\,\text{MJ}$. The factor $1.6$ is below $3$, so the order of magnitude is $10^{3}\,\text{MJ}$. Even at the extremes ($40\,\textsf{l}$ and $0.72\,\tfrac{\text{kg}}{\textsf{l}}$: $1250\,\text{MJ}$; $60\,\textsf{l}$ and $0.78\,\tfrac{\text{kg}}{\textsf{l}}$: $2031\,\text{MJ}$) the order of magnitude stays the same.
 
 **Answer:** $10^{3}\,\text{MJ}$.
+
+**Reasonableness:** The petrol tank holds about $1.6\,\text{GJ}$ (the energy ladder of the lesson), which agrees with $1.6 \cdot 10^{3}\,\text{MJ}$. At a consumption of $6\,\textsf{l}$ per $100\,\text{km}$ the tank lasts about $800\,\text{km}$, a believable range for a car.

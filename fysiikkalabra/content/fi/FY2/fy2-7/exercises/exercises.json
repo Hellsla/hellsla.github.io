@@ -371,7 +371,7 @@
     {
       "id": "fy2-7-L2-11",
       "level": 2,
-      "text": "Kotitalouden sähkönkäyttöä voi arvioida keskitehosta: energia on $E = Pt$, ja yksikkömuunnos on $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$. Kerrostaloasunnon sähkölaitteiden (valot, jääkaappi, ruoanlaitto, viihde-elektroniikka; ei sähkölämmitystä) keskiteho koko vuoden ajalta on noin $0{,}5\\,\\text{kW}$. Arvioi ensin päässä, minkä suuruusluokan energian asunto käyttää sähkönä vuodessa jouleina.",
+      "text": "Kotitalouden sähkönkäyttöä voi arvioida keskitehosta: energia on $E = Pt$, ja yksikkömuunnos on $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$. Kerrostaloasunnon sähkölaitteiden (valot, jääkaappi, ruoanlaitto, viihde-elektroniikka; ei sähkölämmitystä) keskiteho koko vuoden ajalta on esimerkiksi noin $0{,}5\\,\\text{kW}$. Arvioi ensin päässä, minkä suuruusluokan energian asunto käyttää sähkönä vuodessa jouleina.",
       "kind": [
         "model",
         "reasoning"
@@ -405,8 +405,8 @@
           "feedback": "Yksikkö jää huomaamatta: tulo on $1{,}6\\cdot10^{7}\\,\\text{kJ}$, koska teho on kilowatteina. Jouleina tulos on $1{,}6\\cdot10^{10}\\,\\text{J}$, tuhatkertainen."
         },
         {
-          "text": "Teho on $500\\,\\text{W}$ ja aika $8760\\,\\text{h}$, joten $E = Pt$ antaa kilowattitunteja. Ne muunnetaan jouleiksi kertoimella $3{,}6\\cdot10^{6}\\,\\text{J/kWh}$.",
-          "feedback": "Oikein: $E = Pt$ pätee, kun keskiteho on tiedossa, ja $1\\,\\text{kWh}$ on teho $1\\,\\text{kW}$ tunnin ajan eli $3{,}6\\cdot10^{6}\\,\\text{J}$.",
+          "text": "Teho on $0{,}5\\,\\text{kW}$ ja aika $8760\\,\\text{h}$, joten $E = Pt$ antaa kilowattitunteja. Ne muunnetaan jouleiksi kertoimella $3{,}6\\cdot10^{6}\\,\\text{J/kWh}$.",
+          "feedback": "Oikein: $E = Pt$ pätee, kun keskiteho on tiedossa, ja $1\\,\\text{kWh}$ on energia, jonka teho $1\\,\\text{kW}$ kuluttaa tunnissa, eli $3{,}6\\cdot10^{6}\\,\\text{J}$.",
           "correct": true
         },
         {

@@ -371,7 +371,7 @@
     {
       "id": "fy2-7-L2-11",
       "level": 2,
-      "text": "The electricity use of a household can be estimated from its mean power: the energy is $E = Pt$, and the unit conversion is $1\\,\\text{kWh} = 3.6\\cdot10^{6}\\,\\text{J}$. The electrical devices of a flat (lights, refrigerator, cooking, entertainment electronics; no electric heating) have a mean power of about $0.5\\,\\text{kW}$ over the whole year. First estimate in your head the order of magnitude of the electrical energy the flat uses in a year, in joules.",
+      "text": "The electricity use of a household can be estimated from its mean power: the energy is $E = Pt$, and the unit conversion is $1\\,\\text{kWh} = 3.6\\cdot10^{6}\\,\\text{J}$. The electrical devices of a flat (lights, refrigerator, cooking, entertainment electronics; no electric heating) have, for example, a mean power of about $0.5\\,\\text{kW}$ over the whole year. First estimate in your head the order of magnitude of the electrical energy the flat uses in a year, in joules.",
       "kind": [
         "model",
         "reasoning"
@@ -405,7 +405,7 @@
           "feedback": "The unit is missed: the product is $1.6\\cdot10^{7}\\,\\text{kJ}$, because the power is in kilowatts. In joules the result is $1.6\\cdot10^{10}\\,\\text{J}$, a thousand times larger."
         },
         {
-          "text": "The power is $500\\,\\text{W}$ and the time $8760\\,\\text{h}$, so $E = Pt$ gives kilowatt-hours. They are converted to joules with the factor $3.6\\cdot10^{6}\\,\\text{J/kWh}$.",
+          "text": "The power is $0.5\\,\\text{kW}$ and the time $8760\\,\\text{h}$, so $E = Pt$ gives kilowatt-hours. They are converted to joules with the factor $3.6\\cdot10^{6}\\,\\text{J/kWh}$.",
           "feedback": "Correct: $E = Pt$ holds when the mean power is known, and $1\\,\\text{kWh}$ is the power $1\\,\\text{kW}$ for one hour, $3.6\\cdot10^{6}\\,\\text{J}$.",
           "correct": true
         },

@@ -125,12 +125,12 @@
         },
         {
           "text": "$10^{3}\\,\\text{MJ}$",
-          "feedback": "Correct: the mass of the petrol is about $50\\,\\textsf{l} \\cdot 0.75\\,\\text{kg/l} \\approx 38\\,\\text{kg}$ and the heating value about $40\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, so about $1600\\,\\text{MJ}$ is released, that is thousands of megajoules.",
+          "feedback": "Correct: the mass of the petrol is about $50\\,\\textsf{l} \\cdot 0.75\\,\\text{kg/l} \\approx 38\\,\\text{kg}$ and the heating value about $40\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, so about $1500\\,\\text{MJ}$ is released, that is thousands of megajoules.",
           "correct": true
         },
         {
           "text": "$10^{4}\\,\\text{MJ}$",
-          "feedback": "Error: the volume of the tank was taken as about $500\\,\\textsf{l}$ instead of $50\\,\\textsf{l}$ (ten times too large, an oil drum or more), giving $m = 375\\,\\text{kg}$ and $E \\approx 1.6 \\cdot 10^{4}\\,\\text{MJ}$. A car's tank is not a barrel."
+          "feedback": "Error: the volume of the tank was taken as about $500\\,\\textsf{l}$ instead of $50\\,\\textsf{l}$ (ten times too large, about three oil barrels, a barrel being $159\\,\\textsf{l}$), giving $m = 375\\,\\text{kg}$ and $E \\approx 1.6 \\cdot 10^{4}\\,\\text{MJ}$. A car's tank is far smaller than that."
         },
         {
           "text": "$10^{6}\\,\\text{MJ}$",

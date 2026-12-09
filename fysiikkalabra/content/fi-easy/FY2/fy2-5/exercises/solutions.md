@@ -299,6 +299,8 @@ Arvio: bensiinillä on yli $40\,\text{MJ}$ kilogrammaa kohti, mutta sitä on vai
 
 **Arvio päässä.** $m \approx 50\,\textsf{l} \cdot 0{,}75\,\tfrac{\text{kg}}{\textsf{l}} \approx 40\,\text{kg}$ ja $H \approx 40\,\tfrac{\text{MJ}}{\text{kg}}$. Niistä saadaan $E \approx 40 \cdot 40\,\text{MJ} = 1600\,\text{MJ}$. Suuruusluokka on siis noin $10^{3}\,\text{MJ}$.
 
-**Tarkempi lasku.** $m = 0{,}75\,\tfrac{\text{kg}}{\textsf{l}} \cdot 50\,\textsf{l} = 37{,}5\,\text{kg}$. Sijoitus $H = 43{,}4\,\tfrac{\text{MJ}}{\text{kg}}$ ja $m = 37{,}5\,\text{kg}$ kaavaan $E = Hm$ antaa $E = 1627{,}5\,\text{MJ}$, eli $1{,}6 \cdot 10^{3}\,\text{MJ}$. Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{MJ}$. Ääripäilläkin tulos on sama suuruusluokka: $40\,\textsf{l}$ ja $0{,}72\,\tfrac{\text{kg}}{\textsf{l}}$ antavat $1250\,\text{MJ}$, ja $60\,\textsf{l}$ ja $0{,}78\,\tfrac{\text{kg}}{\textsf{l}}$ antavat $2031\,\text{MJ}$.
+**Tarkempi lasku.** $m = 0{,}75\,\tfrac{\text{kg}}{\textsf{l}} \cdot 50\,\textsf{l} = 37{,}5\,\text{kg}$. Sijoitus $H = 43{,}4\,\tfrac{\text{MJ}}{\text{kg}}$ ja $m = 37{,}5\,\text{kg}$ kaavaan $E = Hm$ antaa $E \approx 1{,}6 \cdot 10^{3}\,\text{MJ}$. Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{MJ}$. Ääripäilläkin tulos on sama suuruusluokka: $40\,\textsf{l}$ ja $0{,}72\,\tfrac{\text{kg}}{\textsf{l}}$ antavat $1250\,\text{MJ}$, ja $60\,\textsf{l}$ ja $0{,}78\,\tfrac{\text{kg}}{\textsf{l}}$ antavat $2031\,\text{MJ}$.
 
 **Vastaus:** $10^{3}\,\text{MJ}$.
+
+**Järkevyys:** Bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$ (oppitunnin energiatikapuut), mikä sopii tulokseen $1{,}6 \cdot 10^{3}\,\text{MJ}$. Kun kulutus on $6\,\textsf{l}$ per $100\,\text{km}$, tankillinen riittää noin $800\,\text{km}$:n matkalle, mikä on autolle uskottava.
