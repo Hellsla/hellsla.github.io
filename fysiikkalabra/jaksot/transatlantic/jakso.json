@@ -1384,8 +1384,8 @@
           "caption": "Example readings of a bare cup and a wrapped cup",
           "head": [
             "Time (min)",
-            "Bare cup ($^\\circ\\text{C}$)",
-            "Wrapped cup ($^\\circ\\text{C}$)"
+            "Bare cup",
+            "Wrapped cup"
           ],
           "rows": [
             [
@@ -1414,22 +1414,16 @@
               "$37.2$"
             ]
           ],
-          "note": "These are the values of Figure 5. Room temperature $21\\,{}^\\circ\\text{C}$."
+          "note": "Temperatures in $^\\circ\\text{C}$. These are the values of Figure 5. Room temperature $21\\,{}^\\circ\\text{C}$."
         },
         {
-          "type": "lista",
-          "id": "exercises",
-          "title": "Exercises",
-          "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried.",
-          "ordered": true,
-          "items": [
-            "Level 1. A wall of foam has area $A=2.0\\,\\text{m}^2$, thickness $d=0.10\\,\\text{m}$ and thermal conductivity $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$. The inside is $40\\,\\text{K}$ warmer than the outside. How large is the heat power through the wall?",
-            "Level 2. The same wall must let through at most $10\\,\\text{W}$ with the same temperature difference. How thick must the foam be?",
-            "Level 2. Use the table of example data above. Find the average cooling rate of each cup over $20\\,\\text{min}$ in $\\text{K/min}$. How many times larger is the rate of the bare cup than that of the wrapped cup?",
-            "Level 2. A thermos flask has two shiny walls with a vacuum between them. Which of the three ways of heat moving does the vacuum stop? Which one is left, and what do the shiny walls do about it?",
-            "Level 3. Mia tested a foil cup and Eli tested a felt cup. Mia’s cup had no lid and started at $41\\,{}^\\circ\\text{C}$. Eli’s cup had a lid and started at $48\\,{}^\\circ\\text{C}$. After $20\\,\\text{min}$ Mia’s cup was cooler, so she says foil is a worse insulator than felt. Give two reasons why the test does not prove this, and say how to fix each.",
-            "Level 2. The wall of a base has area $A=60\\,\\text{m}^2$ and thickness $d=0.30\\,\\text{m}$ of foam with $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$. The inside surface is at $20\\,{}^\\circ\\text{C}$ and the outside surface is at $-100\\,{}^\\circ\\text{C}$. (a) How large is the heat power through the wall? (b) A heater replaces all this heat for one lunar night of $14\\,\\text{days}$. How much energy does it use? Give the answer in $\\text{GJ}$ and in $\\text{kWh}$."
-          ]
+          "type": "teksti",
+          "id": "ex1",
+          "title": "Exercise 1 · Level 1",
+          "text": [
+            "A wall of foam has area $A=2.0\\,\\text{m}^2$, thickness $d=0.10\\,\\text{m}$ and thermal conductivity $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$. The inside is $40\\,\\text{K}$ warmer than the outside. How large is the heat power through the wall?"
+          ],
+          "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
         },
         {
           "type": "avattava",
@@ -1456,6 +1450,14 @@
           ]
         },
         {
+          "type": "teksti",
+          "id": "ex2",
+          "title": "Exercise 2 · Level 2",
+          "text": [
+            "The same wall must let through at most $10\\,\\text{W}$ with the same temperature difference. How thick must the foam be?"
+          ]
+        },
+        {
           "type": "avattava",
           "id": "sol-ex2",
           "summary": "Show solution to exercise 2",
@@ -1477,6 +1479,14 @@
                 "Answer: at least $0.32\\,\\text{m}$, two significant figures. Check: it is $3.2$ times the thickness of exercise 1, and the power is $32/10=3.2$ times smaller, so the two answers agree."
               ]
             }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "ex3",
+          "title": "Exercise 3 · Level 2",
+          "text": [
+            "Use the table of example data above. Find the average cooling rate of each cup over $20\\,\\text{min}$ in $\\text{K/min}$. How many times larger is the rate of the bare cup than that of the wrapped cup?"
           ]
         },
         {
@@ -1512,6 +1522,14 @@
           ]
         },
         {
+          "type": "teksti",
+          "id": "ex4",
+          "title": "Exercise 4 · Level 2",
+          "text": [
+            "A thermos flask has two shiny walls with a vacuum between them. Which of the three ways of heat moving does the vacuum stop? Which one is left, and what do the shiny walls do about it?"
+          ]
+        },
+        {
           "type": "avattava",
           "id": "sol-ex4",
           "summary": "Show solution to exercise 4",
@@ -1524,6 +1542,14 @@
                 "Check: this is why a flask with a vacuum and shiny walls keeps a drink warm much longer than a plain cup, and why a flask with a poor lid still cools the drink."
               ]
             }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "ex5",
+          "title": "Exercise 5 · Level 3",
+          "text": [
+            "Mia tested a foil cup and Eli tested a felt cup. Mia’s cup had no lid and started at $41\\,{}^\\circ\\text{C}$. Eli’s cup had a lid and started at $48\\,{}^\\circ\\text{C}$. After $20\\,\\text{min}$ Mia’s cup was cooler, so she says foil is a worse insulator than felt. Give two reasons why the test does not prove this, and say how to fix each."
           ]
         },
         {
@@ -1541,6 +1567,14 @@
                 "Check: after the fixes the claim would be about the material alone, and Mia can say which cup was warmer after $20\\,\\text{min}$ in a number and a unit."
               ]
             }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "ex6",
+          "title": "Exercise 6 · Level 2",
+          "text": [
+            "The wall of a base has area $A=60\\,\\text{m}^2$ and thickness $d=0.30\\,\\text{m}$ of foam with $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$. The inside surface is at $20\\,{}^\\circ\\text{C}$ and the outside surface is at $-100\\,{}^\\circ\\text{C}$. (a) How large is the heat power through the wall? (b) A heater replaces all this heat for one lunar night of $14\\,\\text{days}$. How much energy does it use? Give the answer in $\\text{GJ}$ and in $\\text{kWh}$."
           ]
         },
         {
