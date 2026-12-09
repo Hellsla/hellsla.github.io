@@ -1,17 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
-<rect x="1" y="1" width="638" height="398" rx="14" fill="#fffdf8" stroke="#e3dccb" stroke-width="2"/>
 <g fill="none" stroke="#e3dccb" stroke-width="2"><path d="M320 20V380M20 200H620"/></g>
-<g stroke="#012169" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
 <!-- A habitat -->
-<path d="M70 150A60 60 0 0 1 190 150Z" fill="#FCA5C7"/><path d="M40 150H220" fill="none"/><path d="M130 90V70" fill="none"/><path d="M130 70H152V82H130" fill="#012169"/><circle cx="262" cy="64" r="22" fill="#fffdf8"/>
+<path d="M70 150A60 60 0 0 1 190 150Z" fill="var(--kr-pink,#FCA5C7)"/><path d="M40 150H220" fill="none"/><path d="M130 90V70" fill="none"/><path d="M130 70H152V82H130" fill="var(--kr-navy,#012169)"/><circle cx="262" cy="64" r="22" fill="var(--surface,#fff)"/>
 <!-- B satellite -->
-<rect x="440" y="80" width="60" height="50" rx="6" fill="#FCA5C7"/><path d="M410 90H430V120H410ZM510 90H530V120H510ZM430 105H440M500 105H510" fill="#fffdf8"/><path d="M470 80V62M458 62H482" fill="none"/>
+<rect x="440" y="80" width="60" height="50" rx="6" fill="var(--kr-pink,#FCA5C7)"/><path d="M410 90H430V120H410ZM510 90H530V120H510ZM430 105H440M500 105H510" fill="var(--surface,#fff)"/><path d="M470 80V62M458 62H482" fill="none"/>
 <!-- C rover -->
-<rect x="70" y="262" width="110" height="34" rx="6" fill="#FCA5C7"/><path d="M100 262V240H130" fill="none"/><circle cx="92" cy="310" r="15" fill="#012169"/><circle cx="125" cy="310" r="15" fill="#012169"/><circle cx="158" cy="310" r="15" fill="#012169"/><path d="M40 330H220" fill="none"/>
+<rect x="70" y="262" width="110" height="34" rx="6" fill="var(--kr-pink,#FCA5C7)"/><path d="M100 262V240H130" fill="none"/><circle cx="92" cy="310" r="15" fill="var(--kr-navy,#012169)"/><circle cx="125" cy="310" r="15" fill="var(--kr-navy,#012169)"/><circle cx="158" cy="310" r="15" fill="var(--kr-navy,#012169)"/><path d="M40 330H220" fill="none"/>
 <!-- D dashboard -->
-<rect x="400" y="250" width="150" height="90" rx="8" fill="#fffdf8"/><path d="M416 322L446 296L470 308L500 272L534 284" fill="none"/><circle cx="500" cy="272" r="7" fill="#FCA5C7"/><path d="M475 340V356M455 356H495" fill="none"/>
+<rect x="400" y="250" width="150" height="90" rx="8" fill="var(--surface,#fff)"/><path d="M416 322L446 296L470 308L500 272L534 284" fill="none"/><circle cx="500" cy="272" r="7" fill="var(--kr-pink,#FCA5C7)"/><path d="M475 340V356M455 356H495" fill="none"/>
 </g>
-<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-weight="600" font-size="23" fill="#012169" text-anchor="middle">
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-weight="600" font-size="23" fill="var(--kr-navy,#012169)" text-anchor="middle">
 <text x="130" y="188">A · Startups</text><text x="470" y="188">B · Satellites</text><text x="130" y="378">C · Ground robots</text><text x="470" y="378">D · AI control</text>
 </g>
 </svg>
