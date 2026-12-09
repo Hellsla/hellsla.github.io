@@ -256,7 +256,7 @@ c) Sähköiset voimat ovat voima ja vastavoima, joten ne ovat yhtä suuret, vaik
 ## fy6-10-L2-11
 **Kysytty:** vetyatomin elektronin ja protonin välisen sähköisen voiman $F$ suuruusluokka.
 **Periaate:** Elektronin ja protonin varaukset ovat pistemäisiä. Voima saadaan siksi Coulombin laista $F = k\,\tfrac{\lvert q_1 q_2 \rvert}{r^2}$. Voima kasvaa varausten tulon mukana ja pienenee etäisyyden neliön mukana. Painovoima ei ole mukana, koska se on hiukkasten välillä mitättömän pieni.
-**Mallivastaus:**
+**Mallivastaus:** Suuruusluokka on $10^{-7}\,\text{N}$.
 **Oletukset.** Etäisyys $r = 5{,}3 \cdot 10^{-11}\,\text{m}$ (annettu; järkevä väli $0{,}50 \ldots 0{,}60 \cdot 10^{-10}\,\text{m}$). Varaukset ovat $+e$ ja $-e$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$, ja $k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$ (MAFY).
 **Kaava symbolein.** $F = k\,\dfrac{e \cdot e}{r^2} = k\,\dfrac{e^2}{r^2}$.
 **Arvio päässä.** $F \approx 9 \cdot 10^{9} \cdot (1{,}6 \cdot 10^{-19})^2 : (5 \cdot 10^{-11})^2\,\text{N} = 9 \cdot 10^{9} \cdot 2{,}6 \cdot 10^{-38} : 2{,}5 \cdot 10^{-21}\,\text{N} \approx 10^{-7}\,\text{N}$.

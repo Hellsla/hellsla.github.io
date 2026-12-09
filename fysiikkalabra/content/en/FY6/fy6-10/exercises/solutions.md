@@ -298,7 +298,7 @@ The curve of pair B is above the curve of pair A, as it should be, because $q_\t
 ## fy6-10-L2-11
 **Find:** the order of magnitude of the electric force $F$ between the electron and the proton in a hydrogen atom.
 **Principle:** The charges of the electron and the proton are point charges, so the force comes from Coulomb's law $F = k\,\tfrac{\lvert q_1 q_2 \rvert}{r^2}$. It is directly proportional to the product of the charges and inversely proportional to the square of the distance; gravity is left out because between the particles it is negligibly small.
-**Model answer:**
+**Model answer:** The order of magnitude is $10^{-7}\,\text{N}$.
 **Assumptions.** Distance $r = 5.3 \cdot 10^{-11}\,\text{m}$ (given; a reasonable range is $0.50 \ldots 0.60 \cdot 10^{-10}\,\text{m}$). The charges are $+e$ and $-e$, $e = 1.602 \cdot 10^{-19}\,\text{C}$, and $k = 8.988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$ (MAFY).
 **Formula in symbols.** $F = k\,\dfrac{e \cdot e}{r^2} = k\,\dfrac{e^2}{r^2}$.
 **Estimate in your head.** $F \approx 9 \cdot 10^{9} \cdot (1.6 \cdot 10^{-19})^2 : (5 \cdot 10^{-11})^2\,\text{N} = 9 \cdot 10^{9} \cdot 2.6 \cdot 10^{-38} : 2.5 \cdot 10^{-21}\,\text{N} \approx 10^{-7}\,\text{N}$.
