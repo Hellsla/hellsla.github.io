@@ -2,7 +2,7 @@
   "type": "simulaatio",
   "id": "sim-insulation",
   "title": "Cool a cup with insulation",
-  "lead": "Wrap a cup of $45\\,{}^\\circ\\text{C}$ water in a layer. Choose the material and the thickness, and watch the heat leave and the temperature fall.",
+  "lead": "Wrap a cup of $45\\,{}^\\circ\\text{C}$ water in a layer and compare materials and thicknesses. Compare shapes and ratios, not times: the bare cup is not shown.",
   "sim": "thermal-insulation",
   "howto": [
     "Choose a material and set the thickness $d$ of the layer with the slider. A new run starts each time you change a setting. A run that lasted at least $10\\,\\text{min}$ stays on the graph as a thin dashed line, so you can compare up to three earlier runs.",
@@ -16,13 +16,14 @@
     "The conductivities are values near $300\\,\\text{K}$. Aluminium is from the MAFY tables. The others are indicative values from the Engineering ToolBox (still air, wool felt, expanded polystyrene, dry sand), and a real material varies with its density and moisture. The sand is dry sand on Earth. Regolith in the vacuum of the Moon conducts much less heat."
   ],
   "calc": [
-    "The heat power through the layer is $P = kA(T - T_\\text{out})/d$. Here $k$ is the thermal conductivity, $A$ the area and $d$ the thickness.",
+    "The heat power through the layer is $P = kA(T - T_\\text{out})/d$. Here $k$ is the thermal conductivity, $A$ the area, $d$ the thickness.",
     "The water loses the energy $Q = cm(T_0 - T)$. Its heat capacity is $C = cm$, with $c = 4190\\,\\text{J}/(\\text{kg}\\,\\text{K})$ and $m = 0.200\\,\\text{kg}$, so $C = 838\\,\\text{J/K}$.",
     "In a short time $\\Delta t$ the water loses $P\\,\\Delta t$, so $C\\,\\Delta T = -P\\,\\Delta t$. This gives Newton's law of cooling:",
     "$T - T_\\text{out} = (T_0 - T_\\text{out})\\,e^{-t/\\tau}$",
     "The time constant is $\\tau = Cd/(kA)$.",
-    "Example: foam, $k = 0.033\\,\\text{W}/(\\text{m}\\,\\text{K})$, $d = 10\\,\\text{mm}$, in a room at $21\\,{}^\\circ\\text{C}$. Then $kA = 1.32\\cdot10^{-3}\\,\\text{W/K}$ and $Cd = 8.38\\,\\text{J}\\,\\text{m/K}$.",
-    "$\\tau = Cd/(kA) = 6.35\\cdot10^{3}\\,\\text{s} = 106\\,\\text{min}$",
+    "Example: foam, $k = 0.033\\,\\text{W}/(\\text{m}\\cdot\\text{K})$, $d = 10\\,\\text{mm}$, in a room at $21\\,{}^\\circ\\text{C}$. Then $kA = 1.32\\cdot10^{-3}\\,\\text{W/K}$ and $Cd = 8.38\\,\\text{J}\\,\\text{m/K}$.",
+    "$\\tau = 6.35\\cdot10^{3}\\,\\text{s}$",
+    "$\\tau = 106\\,\\text{min}$",
     "At the start $\\Delta T = 45\\,\\text{K} - 21\\,\\text{K} = 24\\,\\text{K}$, so $P = kA\\Delta T/d = 3.17\\,\\text{W}$.",
     "Doubling the thickness doubles $\\tau$ and, at the same temperature, halves $P$."
   ]

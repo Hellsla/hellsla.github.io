@@ -111,7 +111,7 @@ new p5((p) => {
     p.noStroke(); p.fill(...lerp(tint, [250, 250, 250], 0.82)); p.rect(4, wrapTop - 8, w - 8, bot + th - wrapTop + 16, 10);
     lab(`$T_\\text{out} = ${tx(s.Tout, 0)}\\,{}^\\circ\\text{C}$`, 8, 4 + fh, 'l', fh, INK);
     lab(`$\\text{${__('m_' + s.mat)}}$`, cx, 4 + fh * 2.3, 'c', fh, INK);
-    lab(`$k = ${num(s.k)}\\,\\text{W}/(\\text{m}\\cdot\\text{K})$`, cx, 4 + fh * 3.6, 'c', fh, MUTED);
+    lab(`$k = ${s.k >= 1 ? tx(s.k, 0) : tx(s.k, 3)}\\,\\text{W}/(\\text{m}\\cdot\\text{K})$`, cx, 4 + fh * 3.6, 'c', fh, MUTED);
     lab(`$d = ${tx(s.dmm, 0)}\\,\\text{mm}$`, cx, 4 + fh * 4.9, 'c', fh, MUTED);
     // the layer: four hatched strips round the cup
     const fillc = FILL[s.mat];
@@ -155,6 +155,12 @@ new p5((p) => {
     p.drawingContext.setLineDash([]); p.stroke(...CURVE); p.strokeWeight(3.2); curve(s, run.t, X, Y);
     p.drawingContext.restore();
     p.stroke(255); p.strokeWeight(2); p.fill(...CURVE); p.circle(X(run.t), Y(T), 11);
+    const rows = [[s, false], ...prev.slice().reverse().map((r) => [r, true])];                 // the legend: this run solid, the earlier runs dashed, each by material and thickness
+    rows.forEach(([r, dashed], i) => {
+      const yy = y0 + fh * (1.3 + 1.35 * i), lw = 22, ctx = p.drawingContext;
+      ctx.setLineDash(dashed ? [5, 4] : []); p.stroke(...(dashed ? MUTED : CURVE)); p.strokeWeight(dashed ? 1.5 : 3.2); p.line(x1 - 4 - lw, yy - fh * 0.3, x1 - 4, yy - fh * 0.3); ctx.setLineDash([]);
+      lab(`$\\text{${__('m_' + r.mat)}},\\ ${tx(r.dmm, 0)}\\,\\text{mm}$`, x1 - 10 - lw, yy, 'r', fh, INK);
+    });
     if (s.Tout < -5) lab('$T_\\text{out}$', x1, Y(s.Tout) - fh * 0.4, 'r', fh, MUTED);
     else lab('$T_\\text{out}$', x1, Y(s.Tout) + fh * 1.1, 'r', fh, MUTED);
   }
