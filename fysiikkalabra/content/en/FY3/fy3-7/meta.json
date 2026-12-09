@@ -15,7 +15,10 @@
     "latent heat of fusion",
     "latent heat of vaporisation",
     "heating curve",
-    "faasikaavio"
+    "faasikaavio",
+    "kylläisen höyryn paine",
+    "suhteellinen kosteus",
+    "kastepiste"
   ],
   "sim": true,
   "image": false

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1c1547d91593a830
+CONTENT-HASH: d37c8169569a347d
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Kaava paragraph — "Vakiopaineessa puhtaan aineen lämpötila ei muutu" is correct and fluent. In the same paragraph the units "(J)", "(J/kg)" and "(kg)" are plain text. This is old, untouched text, so it is not a finding for this delta. If the paragraph is edited again, set them as maths.
+- [Minor] vapour table — the table has no caption of its own; the source line below it carries it. Optional.
+- [Minor] fy3-7-theory-1280-3 — pre-existing: units "(J)", "(J/kg)", "(kg)" in the formula paragraph are plain text (untouched text).
 
 ## Checked
-- Both changed passages, in the fi-easy captures: fy3-7-theory-1280-1 (Ydinajatus: "Kaasussa hiukkaset liikkuvat vapaasti ja ovat enimmäkseen kaukana toisistaan") and fy3-7-theory-1280-3 (Kaava paragraph: "puhtaan aineen lämpötila"). Both read naturally and agree with the glossary terms and the micro model figure, whose gas particles are drawn far apart.
-- Layout around the changes: fy3-7-theory-1280-2, fy3-7-fig-2-390 (micro model) and fy3-7-intro-1280. The paragraph breaks are unchanged, the figures sit beside their paragraphs, and nothing is clipped or overflowing.
-- I did not open the other captures, because the diff does not touch them.
+- fi-easy:  theory-1280-2 / -3 (new subsection, table, source line, Stop and think box, formula section after it) and fy3-7-stage-selita-390-2..4 at 390 px where captured.
+- New subsection: heading, four paragraphs under 120 words, table with LaTeX units, nothing clipped, no overflow, defined terms marked, formula section follows cleanly. The language reads fluently with glossary terms.
+- Figures were not touched by the diff; the phase-diagram figure beside its paragraph was seen intact.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
