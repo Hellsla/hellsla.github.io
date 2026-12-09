@@ -325,3 +325,22 @@ $$
 **Sijoitus:** $\eta_2 = \dfrac{150\,\text{MW}}{350\,\text{MW}} = 0{,}4286 = 42{,}86\,\%$
 **Vastaus:** $\eta_2 \approx 42{,}9\,\%$, kolme merkitsevää numeroa: pylväiden $P_1$ ja $P_2$ päät ovat tarkasti ruudukon viivoilla, joten lukemat $350\,\text{MW}$ ja $150\,\text{MW}$ ovat täysiä megawatteja, kolmen numeron arvoja.
 **Järkevyys:** Hyötysuhde on alle $100\,\%$ ja tyypillinen höyrykierrolle. Riippumaton tarkistus: kattilan hyötysuhde on $350/400 = 0{,}875$ ja generaattorin ja muuntajan $140/150 = 0{,}933$, joten koko ketjun hyötysuhde on $0{,}875 \cdot 0{,}4286 \cdot 0{,}933 = 0{,}350 = 140/400$, mikä täsmää.
+
+## fy3-15-L2-10
+**Annettu:** sähköteho $P_\text{s} = 200\,\text{MW}$, hyötysuhde $\eta = 0{,}400$, lämpöarvo $H = 25\,\tfrac{\text{MJ}}{\text{kg}}$, aika $t = 1\,\text{vrk}$
+**Kysytty:** vuorokaudessa poltetun hiilen massan $m$ suuruusluokka
+**Periaate:** Hyötysuhde yhdistää sähkötehon polttoainetehoon, $\eta = P_\text{s}/P_\text{o}$. Polttoaineesta vapautuva energia on $E = Hm$ ja se on polttoaineteho kertaa aika, $E = P_\text{o}t$. Suuruusluokka riittää, joten tulos pyöristetään lähimpään kymmenpotenssiin.
+**Mallivastaus:** Polttoaineteho:
+
+$P_\text{o} = \dfrac{P_\text{s}}{\eta}$
+
+$P_\text{o} = \dfrac{200\,\text{MW}}{0{,}400} = 500\,\text{MW}$
+
+Vuorokaudessa on $24 \cdot 3600\,\text{s} = 86\,400\,\text{s}$, joten energia on $E = P_\text{o}t$ ja hiilen massa $m = E/H$:
+
+$m = \dfrac{P_\text{o}\,t}{H}$
+
+$$\begin{aligned} m &= \dfrac{5{,}00 \cdot 10^{8}\,\text{W} \cdot 86\,400\,\text{s}}{2{,}5 \cdot 10^{7}\,\tfrac{\text{J}}{\text{kg}}} \\ &= 1{,}728 \cdot 10^{6}\,\text{kg} = 1728\,\text{t} \end{aligned}$$
+
+Massa on noin $1{,}7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$, joten suuruusluokka on $10^{3}\,\text{t}$. Kerroin $1{,}7$ on selvästi alle puolen välin, joten lähin kymmenpotenssi on $10^{3}\,\text{t}$ sekä lineaarisesti että kymmenpotenssien suhteen laskettuna. Muut vaihtoehdot syntyvät virheistä: $10^{2}\,\text{t}$ kun käytetään tuntia vuorokauden sijasta, $10^{4}\,\text{t}$ kun lämpöarvo luetaan kymmenesosaksi ja $10^{6}\,\text{t}$ kun se luetaan tuhannesosaksi.
+**Järkevyys:** Karkea arvio: hiiltä kuluu $\tfrac{5 \cdot 10^{8}}{2{,}5 \cdot 10^{7}}\,\tfrac{\text{kg}}{\text{s}} = 20\,\tfrac{\text{kg}}{\text{s}}$, ja vuorokaudessa on noin $10^{5}\,\text{s}$, joten kulutus on noin $2 \cdot 10^{6}\,\text{kg}$, mikä vastaa tulosta. Se on noin $35$ junavaunullista ($50\,\text{t}$ vaunussa), uskottava määrä suurelle voimalaitokselle.

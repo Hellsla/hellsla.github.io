@@ -397,6 +397,23 @@ Steam that hits the skin condenses on the surface of the skin and gives this lar
 **Answer:** $4.2\,\text{kJ}$, two significant figures, like the data $5.0\,\text{g}$. The table value is at the boiling point of ethanol, $78.4\,{}^\circ\text{C}$, and evaporating from skin the real value is slightly greater; here the table value is used. The answer is accepted within about $\pm 4\,\%$.
 **Reasonableness:** Vaporising the same mass of water would need $2260\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0.0050\,\text{kg} \approx 11\,\text{kJ}$. The heat of vaporisation of ethanol is smaller than that of water, so the result $4.2\,\text{kJ} < 11\,\text{kJ}$ is reasonable.
 
+## fy3-7-L1-10
+**Find:** the order of magnitude of the quantity of heat $Q$ needed to melt the bag of ice, in $\text{J}$.
+**Principle:** The ice is at its melting point $0\,{}^\circ\text{C}$, so its temperature does not change and the quantity of heat needed is $Q = sm$. For an order of magnitude it is enough that the mass and the specific heat of fusion have the right power of ten and unit.
+**Model answer:** First estimate in your head, then check with a more accurate calculation.
+
+**Assumptions.** The mass of the ice is $m = 2.0\,\text{kg}$ (given) and the specific heat of fusion is $s = 333\,\text{kJ/kg}$ (MAFY table, *Aineiden olomuodon muutokset: Nesteet*, water). The ice is already at its melting point, so it does not have to be warmed.
+
+**Formula in symbols.** $Q = sm$.
+
+**Estimate in the head.** $s \approx 300\,\text{kJ/kg}$ and $m = 2\,\text{kg}$ give $Q \approx 600\,\text{kJ} = 6 \cdot 10^{5}\,\text{J}$, so about $10^{6}\,\text{J}$.
+
+**More accurate calculation.** $Q = 333\,\text{kJ/kg} \cdot 2.0\,\text{kg} = 666\,\text{kJ} = 6.7 \cdot 10^{5}\,\text{J}$. The factor $6.7$ is over $3$, so the order of magnitude is $10^{6}\,\text{J}$.
+
+**Answer:** $10^{6}\,\text{J}$.
+
+**Reasonableness:** For a bag mass of $1.5\ldots3.0\,\text{kg}$ the quantity of heat is $5.0 \cdot 10^{5}\ldots1.0 \cdot 10^{6}\,\text{J}$, always the same order of magnitude $10^{6}\,\text{J}$. The same energy would warm $2.0\,\text{kg}$ of water by $666\,\text{kJ} : (4.19\,\text{kJ/K} \cdot 2.0) \approx 80\,\text{K}$, which fits the fact that melting ice takes a lot of energy.
+
 ## fy3-7-L2-09
 **Given:** mass of the ice $m = 0.60\,\text{kg}$; the initial temperature of the ice $-16\,{}^\circ\text{C}$; the $(Q,T)$ graph
 **Find:** the specific heat capacity of ice, $c$

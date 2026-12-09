@@ -122,6 +122,41 @@
       "hints": [
         "The value is in the MAFY table *Aineiden olomuodon muutokset: Nesteet* (changes of state: liquids)."
       ]
+    },
+    {
+      "id": "fy3-7-L1-10",
+      "level": 1,
+      "text": "A shop sells bags of ice with about $2.0\\,\\text{kg}$ of ice. The ice is at $0\\,{}^\\circ\\text{C}$ and melts completely into water. Look up the specific heat of fusion of ice in the MAFY table (mafytaulukot.fi).\n\nFirst estimate in your head the order of magnitude of the quantity of heat $Q = sm$ needed to melt one bag.",
+      "lookup": "MAFY",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{6}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{3}\\,\\text{J}$",
+          "feedback": "Error: the specific heat of fusion was read in $\\text{J/kg}$ instead of $\\text{kJ/kg}$, giving $Q \\approx 666\\,\\text{J}$. The table unit is $\\text{kJ/kg}$, and $1\\,\\text{kJ} = 10^{3}\\,\\text{J}$."
+        },
+        {
+          "text": "$10^{5}\\,\\text{J}$",
+          "feedback": "Error: the specific heat of fusion was divided by the mass instead of multiplied, giving $Q = s : m \\approx 1.7 \\cdot 10^{5}\\,\\text{J}$. The quantity of heat is $Q = sm$ and grows with the mass."
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "Correct: $s \\approx 333\\,\\text{kJ/kg}$ and $m = 2.0\\,\\text{kg}$ give $Q = sm \\approx 6.7 \\cdot 10^{5}\\,\\text{J}$. The factor $6.7$ is over $3$, so the order of magnitude is $10^{6}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{7}\\,\\text{J}$",
+          "feedback": "Error: the specific heat of vaporisation $r = 2260\\,\\text{kJ/kg}$ was used instead of the heat of fusion, giving $Q \\approx 4.5 \\cdot 10^{6}\\,\\text{J}$. Ice melts, it does not vaporise, so the heat of fusion $s$ is needed."
+        }
+      ],
+      "hints": [
+        "The value is in the MAFY table *Aineiden olomuodon muutokset: Nesteet* (changes of state: liquids), water."
+      ]
     }
   ],
   "level2": [

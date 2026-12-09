@@ -346,6 +346,57 @@
       "answer": 1.67,
       "unit": "times",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy3-10-L2-10",
+      "level": 2,
+      "text": "Estimate in your head the amount of substance $n$ of the air in a classroom. Estimate the room's volume from its length, width and height. Take the pressure to be $10^{5}\\,\\text{Pa}$ and the temperature room temperature, and use the equation of state $pV = nRT$ with $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. The order of magnitude means the nearest power of ten.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{4}\\,\\text{mol}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{3}\\,\\text{mol}$",
+          "feedback": "The error: the floor area $56\\,\\text{m}^2$ is used as the volume. Then $n = \\tfrac{10^{5}\\,\\text{Pa}\\cdot56\\,\\text{m}^3}{8.31\\cdot293\\,\\text{K}} = 2.3\\cdot10^{3}\\,\\text{mol}$. But the air fills the whole room, so the height $3\\,\\text{m}$ must be included in $V$."
+        },
+        {
+          "text": "$10^{4}\\,\\text{mol}$",
+          "feedback": "Correct: $V\\approx 8\\,\\text{m}\\cdot7\\,\\text{m}\\cdot3\\,\\text{m}=168\\,\\text{m}^3$ and $n = \\tfrac{pV}{RT}=6.9\\cdot10^{3}\\,\\text{mol}$, so the order of magnitude is $10^{4}\\,\\text{mol}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{5}\\,\\text{mol}$",
+          "feedback": "The error: the temperature is put in as $20\\,{}^\\circ\\text{C}$, that is, $T = 20$. Then $n = \\tfrac{10^{5}\\cdot168}{8.31\\cdot20} = 1.0\\cdot10^{5}\\,\\text{mol}$. In $pV = nRT$ the temperature must be in kelvins, $293\\,\\text{K}$."
+        },
+        {
+          "text": "$10^{6}\\,\\text{mol}$",
+          "feedback": "The error: $R = 0.0831$ (a value for bar and litre) is used with pascals and cubic metres. Then $n = \\tfrac{10^{5}\\cdot168}{0.0831\\cdot293} = 6.9\\cdot10^{5}\\,\\text{mol}$. With SI units $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "The amount of substance depends only on $p$ and $T$ as $n = \\tfrac{p}{RT}$, so the size of the room does not matter.",
+          "feedback": "The volume is in $pV = nRT$: without it $n = 41\\,\\text{mol}$ would hold for any room, even a closet."
+        },
+        {
+          "text": "The volume is length times width times height, and $n = \\tfrac{pV}{RT}$ with the temperature in kelvins.",
+          "feedback": "Correct: the equation of state solved for $n$, with $V$ from the room's dimensions and $T = 293\\,\\text{K}$.",
+          "correct": true
+        },
+        {
+          "text": "The room holds about $6\\cdot10^{23}$ molecules, so the amount of substance is $6\\cdot10^{23}\\,\\text{mol}$.",
+          "feedback": "The number of molecules $N$ is not the amount of substance: $n = N/N_\\text{A}$ and $N_\\text{A}=6.02\\cdot10^{23}\\,\\tfrac{1}{\\text{mol}}$."
+        },
+        {
+          "text": "The temperature $20\\,{}^\\circ\\text{C}$ can be put into $pV = nRT$ as it is.",
+          "feedback": "The equation holds only in kelvins: $T = 293\\,\\text{K}$. With $20$ the result would be $14.6$ times too large."
+        }
+      ]
     }
   ],
   "level3": [

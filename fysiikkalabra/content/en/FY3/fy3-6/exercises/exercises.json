@@ -99,6 +99,37 @@
       "hints": [
         "The value is in the MAFY table *Ominaislämpökapasiteetteja: Kiinteät aineet* (specific heat capacities: solids)."
       ]
+    },
+    {
+      "id": "fy3-6-L1-10",
+      "level": 1,
+      "text": "A bath filled to the top holds about $150\\,\\text{l}$ of water, and $1\\,\\text{l}$ of water has a mass of $1\\,\\text{kg}$. The water is heated from cold tap water at about $10\\,{}^\\circ\\text{C}$ to a bath temperature of $38\\,{}^\\circ\\text{C}$. The specific heat capacity of water is $c = 4.182\\,\\text{kJ/(kg}\\cdot\\text{K)}$ (MAFY table, given), and the heat is $Q = cm\\Delta T$.\n\nEstimate first in your head the order of magnitude of the heat needed to warm the water.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{7}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{5}\\,\\text{J}$",
+          "feedback": "Mistake: the mass of the water has been taken as $1.5\\,\\text{kg}$, because $150\\,\\text{l}$ was divided by a hundred. Then $Q \\approx 1.8 \\cdot 10^{5}\\,\\text{J}$. A full bath is $150\\,\\text{l}$, that is $150\\,\\text{kg}$ of water."
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "Mistake: the amount of water has been estimated as $15\\,\\text{l}$, although a full bath holds $150\\,\\text{l}$. Then $Q \\approx 1.8 \\cdot 10^{6}\\,\\text{J}$. There is ten times as much water, so the heat is also ten times as large."
+        },
+        {
+          "text": "$10^{7}\\,\\text{J}$",
+          "feedback": "Correct: $m = 150\\,\\text{kg}$ and $\\Delta T = 38\\,{}^\\circ\\text{C} - 10\\,{}^\\circ\\text{C} = 28\\,\\text{K}$, so $Q = cm\\Delta T \\approx 4\\,\\text{kJ/(kg}\\cdot\\text{K)} \\cdot 150\\,\\text{kg} \\cdot 28\\,\\text{K} \\approx 1.8 \\cdot 10^{7}\\,\\text{J}$, about ten million joules.",
+          "correct": true
+        },
+        {
+          "text": "$10^{8}\\,\\text{J}$",
+          "feedback": "Mistake: the final temperature $38\\,{}^\\circ\\text{C}$ has been converted to kelvins ($311\\,\\text{K}$) and used as the temperature change. Then $Q \\approx 2 \\cdot 10^{8}\\,\\text{J}$. The temperature change is $28\\,\\text{K}$, because a change in kelvins equals the change in degrees Celsius."
+        }
+      ]
     }
   ],
   "level2": [

@@ -388,6 +388,23 @@ $$m_\text{v} = \dfrac{0{,}300 \cdot 45{,}0}{35{,}0}\,\text{kg} = 0{,}386\,\text{
 **Vastaus:** $4{,}2\,\text{kJ}$, kaksi merkitsevää numeroa kuten tiedossa $5{,}0\,\text{g}$. Taulukon arvo on etanolin kiehumispisteessä $78{,}4\,{}^\circ\text{C}$. Iholla haihtuessa todellinen arvo on hieman suurempi. Tässä käytetään taulukon arvoa. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Saman vesimäärän höyrystämiseen tarvittaisiin $2260\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0{,}0050\,\text{kg} \approx 11\,\text{kJ}$. Etanolin höyrystymislämpö on pienempi kuin veden. Siksi tulos $4{,}2\,\text{kJ} < 11\,\text{kJ}$ on järkevä.
 
+## fy3-7-L1-10
+**Kysytty:** jääpussin sulattamiseen tarvittavan lämpömäärän $Q$ suuruusluokka yksikössä $\text{J}$.
+**Periaate:** Jää on sulamispisteessä $0\,{}^\circ\text{C}$, joten sen lämpötila ei muutu ja sulattamiseen tarvittava lämpömäärä on $Q = sm$. Suuruusluokan arvioimiseen riittää, että massa ja ominaissulamislämpö ovat oikeaa kymmenpotenssia ja oikeassa yksikössä.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Jään massa on $m = 2{,}0\,\text{kg}$ (annettu) ja ominaissulamislämpö $s = 333\,\text{kJ/kg}$ (MAFY-taulukko, *Aineiden olomuodon muutokset: Nesteet*, vesi). Jää on valmiiksi sulamispisteessä, joten sitä ei tarvitse lämmittää.
+
+**Kaava symbolein.** $Q = sm$.
+
+**Arvio päässä.** $s \approx 300\,\text{kJ/kg}$ ja $m = 2\,\text{kg}$ antavat $Q \approx 600\,\text{kJ} = 6 \cdot 10^{5}\,\text{J}$, siis noin $10^{6}\,\text{J}$.
+
+**Tarkempi lasku.** $Q = 333\,\text{kJ/kg} \cdot 2{,}0\,\text{kg} = 666\,\text{kJ} = 6{,}7 \cdot 10^{5}\,\text{J}$. Kerroin $6{,}7$ on yli $3$, joten suuruusluokka on $10^{6}\,\text{J}$.
+
+**Vastaus:** $10^{6}\,\text{J}$.
+
+**Järkevyys:** Jos pussin massa on $1{,}5\ldots3{,}0\,\text{kg}$, lämpömäärä on $5{,}0 \cdot 10^{5}\ldots1{,}0 \cdot 10^{6}\,\text{J}$, eli aina sama suuruusluokka $10^{6}\,\text{J}$. Sama energia lämmittäisi $2{,}0\,\text{kg}$ vettä $666\,\text{kJ} : (4{,}19\,\text{kJ/K} \cdot 2{,}0) \approx 80\,\text{K}$, mikä sopii siihen, että jään sulattaminen vaatii paljon energiaa.
+
 ## fy3-7-L2-09
 **Annettu:** jään massa $m = 0{,}60\,\text{kg}$; jään alkulämpötila $-16\,{}^\circ\text{C}$; $(Q,T)$-kuvaaja
 **Kysytty:** jään ominaislämpökapasiteetti $c$
