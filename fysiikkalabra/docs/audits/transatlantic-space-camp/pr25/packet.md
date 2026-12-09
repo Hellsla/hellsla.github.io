@@ -263,3 +263,6 @@ This model treats the wall as one flat layer with fixed surface temperatures. A 
 
 
 ## [linkit] back: Back to the lesson
+
+# ROUND 3 (visual, changed parts only)
+The model answers now sit in closed boxes (`avattava`, native details) under the claim, the check questions and each exercise: blocks `sol-claim`, `sol-check`, `sol-ex1`..`sol-ex6`. Content is the round-2 PASS text (science and pedagogy carry over; only the formula of exercise 3 was broken into shorter lines and the exercise 1 principle names the formula). Captures: `lesson-2-open-*.png`, `s-sol-*-open-*.png`, `s-exercises-closed-*.png`, `s-exit-closed-*.png`.
