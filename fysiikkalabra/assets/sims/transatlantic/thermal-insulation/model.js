@@ -5,19 +5,18 @@
 //   energy lost by the water       Q = C (T0 - T),  C = c m            (Q = c m ΔT)
 //   energy balance                 C dT/dt = -P   ->   T(t) = T_out + (T0 - T_out) e^{-t/τ},  τ = C d / (k A)   (Newton's cooling)
 // Assumptions (the page's "Mallin oletukset" box): one temperature for all the water, a constant outside temperature, the
-// layer's own heat capacity, the cup's wall, evaporation, the lid, convection and radiation are left out, and the model stops
+// layer's own heat capacity, the cup's wall, convection and radiation are left out, and the model stops
 // when the water reaches 0 °C (freezing is not modelled).
 (function (root) {
   const WATER_C = 4190;                       // J/(kg·K), water (MAFY; the course value)
   const MASS = 0.200;                         // kg, 200 mL of water (the experiment's cup)
-  const AREA = 0.040;                         // m², the surface of the cup the layer covers (a cup of about 200 mL)
+  const AREA = 0.020;                         // m², the surface of a cup holding 200 mL (side, bottom and lid, about 0,019 m²)
   const T_START = 45;                         // °C, the experiment's starting temperature
   const T_STOP = 0;                           // °C, the model ends here
-  // Thermal conductivities at about 300 K, W/(m·K). Aluminium is MAFY's table value (Lämmönjohtavuuksia: kiinteät aineet);
-  // the others are indicative values of the Engineering ToolBox table (still air 0,026; felt 0,04; expanded polystyrene
+  // Thermal conductivities at about 300 K, W/(m·K). All are indicative values of the Engineering ToolBox table (still air 0,026; felt 0,04; expanded polystyrene
   // 0,033; dry sand 0,15–0,25, here 0,20), which the unit page lists among its sources.
-  const MATERIALS = { air: 0.026, wool: 0.040, foam: 0.033, sand: 0.20, alu: 237 };
-  const SURROUNDINGS = { room: 21, frost: -20, moon: -100 };   // °C, the temperature of the outer face of the layer
+  const MATERIALS = { air: 0.026, wool: 0.040, foam: 0.033, sand: 0.20 };
+  const SURROUNDINGS = { room: 21, frost: -20, moon: -170 };   // °C, the temperature of the outer face of the layer
 
   const C = WATER_C * MASS;                                    // J/K, the heat capacity of the water
   const power = (k, d, T, Tout) => k * AREA * (T - Tout) / d;  // W, d in m

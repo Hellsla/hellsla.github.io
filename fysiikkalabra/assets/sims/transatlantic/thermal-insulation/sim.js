@@ -12,8 +12,8 @@ new p5((p) => {
   const M = window.ThermalModel;
   const CUPH = 130, AXIS = 6 * 3600, KEEP_AFTER = 600, KEEP = 3, BASE_RATE = 900;            // s of the time axis; s a run must last to be kept; lines kept; simulated s per real s at normal speed
   const INK = [31, 41, 51], MUTED = [90, 98, 110], HEAT = [196, 62, 28], CURVE = [24, 70, 140];
-  const FILL = { air: [226, 238, 247], wool: [226, 204, 168], foam: [242, 242, 238], sand: [222, 196, 140], alu: [186, 193, 201] };
-  const YAXIS = { room: [15, 50, [20, 30, 40, 50]], frost: [-25, 50, [-20, 0, 20, 40]], moon: [-110, 50, [-100, -50, 0, 50]] };
+  const FILL = { air: [226, 238, 247], wool: [226, 204, 168], foam: [242, 242, 238], sand: [222, 196, 140] };
+  const YAXIS = { room: [15, 50, [20, 30, 40, 50]], frost: [-25, 50, [-20, 0, 20, 40]], moon: [-180, 50, [-150, -100, -50, 0, 50]] };
   const STOPS = [[0, [43, 100, 200]], [22, [150, 200, 222]], [35, [240, 192, 120]], [50, [214, 70, 40]]];   // water colour against °C
   let selMat, slD, selEnv, selSpeed, btnPause, btnAgain, lD, readout;
   let labels = [], OX = 0, OY = 0, SC = 1;
@@ -53,7 +53,7 @@ new p5((p) => {
     const lm = p.createElement('label').parent(controls); p.createSpan(__('materiaali')).parent(lm); selMat = p.createSelect().parent(lm);
     for (const m of Object.keys(M.MATERIALS)) selMat.option(__('m_' + m), m);
     selMat.selected('foam');
-    const ld = p.createElement('label').parent(controls); lD = p.createSpan('').parent(ld); slD = p.createSlider(1, 50, 10, 1).parent(ld);
+    const ld = p.createElement('label').parent(controls); lD = p.createSpan('').parent(ld); slD = p.createSlider(1, 25, 10, 1).parent(ld);
     const le = p.createElement('label').parent(controls); p.createSpan(__('ymparisto')).parent(le); selEnv = p.createSelect().parent(le);
     for (const e of Object.keys(M.SURROUNDINGS)) selEnv.option(__('e_' + e), e);
     selEnv.selected('room');

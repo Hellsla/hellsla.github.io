@@ -22,9 +22,9 @@ def expect(name, ok, detail=""):
 NODE = r"""
 const M = require(process.argv[1]);
 const out = {};
-const setups = [['foam', 0.010, 'room'], ['alu', 0.001, 'room'], ['air', 0.050, 'moon']];
+const setups = [['foam', 0.010, 'room'], ['sand', 0.001, 'room'], ['air', 0.050, 'moon']];
 out.power = setups.map(([m, d, e]) => { const k = M.MATERIALS[m], T = 45, Tout = M.SURROUNDINGS[e];
-  return [M.power(k, d, T, Tout), k * 0.040 * (T - Tout) / d]; });
+  return [M.power(k, d, T, Tout), k * 0.020 * (T - Tout) / d]; });
 out.closed = []; out.energy = [];
 for (const [m, d, e] of [['foam', 0.010, 'room'], ['wool', 0.005, 'frost'], ['sand', 0.020, 'room']]) {
   const k = M.MATERIALS[m], Tout = M.SURROUNDINGS[e], tau = M.tau(k, d), tEnd = Math.min(4 * 3600, M.tStop(k, d, Tout));
@@ -41,7 +41,7 @@ r = subprocess.run(["node", "-e", NODE, str(FOLDER / "model.js")], capture_outpu
 if r.returncode: sys.exit("node failed: " + r.stderr[:400])
 o = json.loads(r.stdout)
 rel = lambda a, b: abs(a - b) / max(1e-12, abs(b))
-expect("P = kAΔT/d for three set-ups (foam 10 mm, aluminium 1 mm, still air 50 mm on the Moon)", all(rel(a, b) < 1e-12 for a, b in o["power"]), o["power"])
+expect("P = kAΔT/d for three set-ups (foam 10 mm, dry sand 1 mm, still air 50 mm on the Moon)", all(rel(a, b) < 1e-12 for a, b in o["power"]), o["power"])
 expect("the closed-form curve equals a numeric integration of C dT/dt = -P (1 s steps, within 0,02 K)", all(abs(a - b) < 0.02 for a, b in o["closed"]), o["closed"])
 expect("the energy that left the water equals the integral of P dt (within 0,1 %)", all(rel(a, b) < 1e-3 for a, b in o["energy"]), o["energy"])
 expect("the stop time at 0 °C gives 0 °C; a room never stops the run", abs(o["stop"][0]) < 1e-9 and o["stop"][1] is None, o["stop"])

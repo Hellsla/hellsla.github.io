@@ -1,27 +1,27 @@
 [
  {
   "setup": "window.simAdapter.set({material:'foam', d:10, surroundings:'room'})",
-  "expr": "Math.abs(simState.P - simState.k * 0.040 * (simState.T - simState.Tout) / (simState.d / 1000))",
+  "expr": "Math.abs(simState.P - simState.k * 0.020 * (simState.T - simState.Tout) / (simState.d / 1000))",
   "expected": 0,
   "tol": 1e-09,
   "note": "the readout P equals kAΔT/d for three set-ups (foam 10 mm room, wool felt 5 mm freezer, still air 50 mm lunar night)"
  },
  {
   "setup": "window.simAdapter.set({material:'wool', d:5, surroundings:'frost'})",
-  "expr": "Math.abs(simState.P - simState.k * 0.040 * (simState.T - simState.Tout) / (simState.d / 1000))",
+  "expr": "Math.abs(simState.P - simState.k * 0.020 * (simState.T - simState.Tout) / (simState.d / 1000))",
   "expected": 0,
   "tol": 1e-09
  },
  {
   "setup": "window.simAdapter.set({material:'air', d:50, surroundings:'moon'})",
-  "expr": "Math.abs(simState.P - simState.k * 0.040 * (simState.T - simState.Tout) / (simState.d / 1000))",
+  "expr": "Math.abs(simState.P - simState.k * 0.020 * (simState.T - simState.Tout) / (simState.d / 1000))",
   "expected": 0,
   "tol": 1e-09
  },
  {
   "setup": "window.simAdapter.set({material:'foam', d:10, surroundings:'room'})",
   "expr": "simState.tau",
-  "expected": 6348.5,
+  "expected": 12697,
   "tol": 0.001
  },
  {
@@ -32,7 +32,7 @@
  },
  {
   "setup": "window.simAdapter.set({material:'foam', d:20, surroundings:'room'})",
-  "expr": "simState.tau / (0.200 * 4190 * 0.010 / (0.033 * 0.040))",
+  "expr": "simState.tau / (0.200 * 4190 * 0.010 / (0.033 * 0.020))",
   "expected": 2,
   "tol": 1e-06
  },
@@ -50,7 +50,7 @@
   "expected": 3
  },
  {
-  "setup": "window.simAdapter.set({surroundings:'moon', material:'alu', d:1}); window.simAdapter.set({speed:2})",
+  "setup": "window.simAdapter.set({surroundings:'moon', material:'sand', d:1}); window.simAdapter.set({speed:2})",
   "expr": "simState.T",
   "expected": 0,
   "tol": 0.01
