@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 77a0c2340110a1e1
+VERDICT: PASS
+CONTENT-HASH: 0ec402d6d106dd02
+SCOPE: delta added-exercise from d6e6786768630175 base 16be6589b711
 
 ## Blocking
-- [Major] fy2-7-L2-11 Järkevyys (fy2-7-open-exercises-L2-1280-14.png) — 'Joulut ovat pieniä' means 'the Christmases are small'; the plural of joule is 'joulet' — nonsense in a model solution — write 'Joule on pieni yksikkö: 1 kWh on jo 3,6 MJ, joten vuodessa tarvitaan kymmeniä gigajoulea.' (also 'gigajoulejaa' is wrong: 'gigajoulea').
+- none
 
 ## Polish
-- none beyond the Blocking item
+- none
 
 ## Checked
-- fy2-7-open-exercises-L2-1280-13.png (task card with reasons, feedback and the start of the solution), -L2-1280-14.png (rest of the solution); set still reads as one.
+- fy2-7-open-exercises-L2-1280-14.png (fy2-7-L2-11 Arvio päässä, Tarkempi lasku, Vastaus, Järkevyys): the earlier "Joulut ovat pieniä" is now "Joule on pieni yksikkö … gigajoulea"; formulas set correctly, no clipping. Task text and feedback read from the packet; set still reads as one.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 3 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

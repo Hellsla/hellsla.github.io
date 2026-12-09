@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 77a0c2340110a1e1
-SCOPE: delta added-exercise from d6e6786768630175 base 16be6589b711
+CONTENT-HASH: 0ec402d6d106dd02
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md fy2-7-L2-11 Järkevyys — 'Joulut ovat pieniä' reads as 'Christmases'; fix: 'Joule on pieni yksikkö:' .
+- none
 
 ## Checked
-- L2-11 level: E = Pt with average power, kWh to J, an own-reasoning step; fits level 2 and kWh goal.
-- Distractors: 1,6e7 J (3600 J per kWh), 1,3e9 J (one month), 1,6e11 J (5 kW) all numerically correct.
-- Reasons: seconds multiplication leaving kJ, peak power as average, kWh as 3600 J; each feedback names the error and the factor.
-- Correct 1,58e10 J is 1e10 J; the 0,25-0,9 kW range stays within it.
-- Solution staged; mean power given so no unprepared trap.
-- Hash at start and end identical; only the added exercise judged, set progression checked from the list.
+- Prompt "esimerkiksi noin 0,5 kW" marks the mean power as an example value; it is still enough data and no trap is added.
+- Correct-reason option now says 0,5 kW, matching the prompt (it said 500 W before); the feedback defines 1 kWh as the energy a 1 kW power uses in an hour and names the factor 3,6e6 J.
+- Solutions: the "Tarkempi lasku" merge reads in one flow (4380 kWh, then 1,58e10 J, factor 1,6 < 3, so 1e10 J).
+- The "Joulut" slip I flagged earlier is fixed: "Joule on pieni yksikkö ... kymmeniä gigajoulea" is correct Finnish.
+- The extremes sentence is improved: "pienestä yhden hengen asunnosta suuren perheen asuntoon".
+- Hash at start and end identical (0ec402d6d106dd02).

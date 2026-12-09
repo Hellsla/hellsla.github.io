@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 77a0c2340110a1e1
-SCOPE: delta added-exercise from d6e6786768630175 base 16be6589b711
+CONTENT-HASH: 0ec402d6d106dd02
 
 ## Blocking
 
 ## Polish
-- exercises.json fy2-7-L2-11 text and solutions.md Järkevyys — "noin 0,5 kW" (4380 kWh/a) is about twice a typical Finnish apartment without electric heating (about 2000 kWh/a, 0,2–0,3 kW). The solution calls it "tavallinen asunto". The decade does not change: 2000 kWh = 7,2·10^9 J → 10^10. Mark it as an example value or use 0,3 kW (C, no wrong picture of the decade).
-- exercises.json fy2-7-L2-11 correct reason — "Teho on 500 W ja aika 8760 h, joten E = Pt antaa kilowattitunteja": 500 W · h gives watt-hours. Write "0,5 kW" there (C).
-- solutions.md Järkevyys — "Joulut" should be "Joulet"; "gigajoulejaa" should be "gigajouleja" (language only).
 
 ## Checked
-- Hash 77a0c2340110a1e1 at the start and at the end.
-- Delta only: fy2-7-L2-11 added.
-- The model is E = Pt with the mean power, and the solution states that condition. 1 kWh = 3,6·10^6 J is given and derived. In FY2 scope.
-- One script: 0,5 kW · 8760 h = 4380 kWh = 1,58·10^10 J → 10^10. At 0,25…0,9 kW: 7,9·10^9…2,8·10^10 J, the same decade.
-- Options: 3600 J/kWh → 1,6·10^7 → 10^7; one month (730 h) → 1,3·10^9 → 10^9; 5 kW → 1,6·10^11 → 10^11. Exactly one option is correct, and each feedback is right.
-- Reasons: kW·s = 1,6·10^7 kJ (×1000 for J), 5 kW peak vs mean, 1 Wh = 3600 J. Each feedback's numbers are right, and exactly one reason is correct.
-- answers.py block matches (reference 1,58·10^10 J, decade 10).
+- Hash 0ec402d6d106dd02 at the start and at the end.
+- Delta only: in fy2-7-L2-11, the task text ("esimerkiksi noin 0,5 kW"), the correct reason and its feedback, and the wording of the Oletukset, Tarkempi lasku and Järkevyys rows in solutions.md.
+- The task text now marks 0,5 kW as an example value, so it no longer suggests a statistic (previous Polish done; C).
+- The correct reason now uses 0,5 kW · 8760 h, which gives kilowatt-hours as it says (previous Polish done). Its feedback defines 1 kWh as an energy: 1 kW · 3600 s = 3,6·10^6 J, which is right.
+- Tarkempi lasku: 0,5 · 8760 = 4380 kWh; 4380 · 3,6·10^6 = 1,58·10^10 J → 10^10 J. Unchanged and right.
+- Järkevyys: the extremes 0,25…0,9 kW give 7,9·10^9…2,8·10^10 J, the same decade. "Joule on pieni yksikkö" and 1 kWh = 3,6 MJ are right. 15,8 GJ is "kymmeniä gigajouleja" only loosely, but the decade is right (C).
+- The other options and their feedback, and answers.py (1,58·10^10 J, decade 10), are not in the diff and still hold.

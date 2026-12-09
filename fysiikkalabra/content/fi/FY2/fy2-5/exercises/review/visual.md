@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 578c62819bbca104
-SCOPE: delta added-exercise from c072a330d11f9aa6 base 16be6589b711
+CONTENT-HASH: 355d4ee453391fe6
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-5-L1-10 Oikein-feedback and solution — 'tuhansia megajoulejaa' is not Finnish — write 'tuhansia megajoulea'.
-- [Minor] fy2-5-L1-10 Tarkempi lasku — '0,72 kg/l: 1250 MJ' and '0,78 kg/l: 2031 MJ' read as divisions because the project uses the colon for division — write 'antaa 1250 MJ' / 'antaa 2031 MJ'.
+- [Minor] fy2-5-L1-10 Tarkempi lasku — "0,72 kg/l: 1250 MJ" ja "0,78 kg/l: 2031 MJ" näyttävät jakolaskuilta, koska projektissa kaksoispiste on jakomerkki — kirjoita "antaa 1250 MJ" / "antaa 2031 MJ".
 
 ## Checked
-- fy2-5-open-exercises-1280-9.png (L1-10 solution and answer box); task text and feedback from the packet. The upright l unit follows the project's convention.
+- fy2-5-open-exercises-1280-9.png (L1-10 solution: Tarkempi lasku with the new ≈, Vastaus, new Järkevyys block). The changed lines in exercises.json (feedback 1500 MJ, "megajoulea", tynnyri 159 l) read from the diff; layout survived, no clipping.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 5

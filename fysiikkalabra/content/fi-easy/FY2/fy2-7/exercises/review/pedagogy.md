@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 34bcc1e191783a0b
-SCOPE: delta added-exercise from fdb80f05d22b84c9 base 16be6589b711
+CONTENT-HASH: 49df6a58b4ea100d
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json fy2-7-L2-11 — the slot goal is energy transmission, but this task only practises E = Pt and kWh to J (fy2-3 content), with no transmission angle; add a part such as "Verkossa häviää 4 % ennen kuin sähkö tulee asuntoon; paljonko voimalan on tuotettava?" or accept it as review.
-- solutions.md fy2-7-L2-11 — Oletukset has an unfinished phrase "pieni asunto yhdelle ... suuri perhe"; complete it, e.g. "pieni asunto yhdelle asukkaalle ... suuri perhe".
-- exercises.json fy2-7-L2-11 — the 0,5 kW is stated as "noin" with no source; mark it as an example value ("esimerkkiarvo") per the FY2 data rule.
+- solutions.md fy2-7-L2-11 Järkevyys — "vuodessa tarvitaan kymmeniä gigajoulea" for $1{,}6\cdot10^{10}\,\text{J}$ (16 GJ) is a stretch; write "noin kymmenen gigajoulea" or "toistakymmentä gigajoulea".
+- exercises.json fy2-7-L2-11 — the task still has no transmission angle (only E = Pt and a unit conversion). I noted this last round; accept it as revision of the prerequisite, or add a part on the 4 % network loss.
 
 ## Checked
-- Recomputed: 0,5 kW · 8760 h = 4380 kWh = 1,58e10 J, so 10^10 J; extremes 7,9e9...2,8e10 J (factor under 3 stays 10^10).
-- Distractors (3600 J, one month, 5 kW) match 1,6e7, 1,3e9, 1,6e11 J; the four reasons separate unit slips, peak vs mean power and kWh vs Wh.
-- Level 2 fits (two conversions and a judgement). Finnish fine; hash same at start and end.
+- Previous Polish done: "esimerkiksi noin 0,5 kW" marks the value as an example; the unfinished "Oletukset" phrase is now complete ("pienestä yhden hengen asunnosta suuren perheen asuntoon").
+- Option text now says $0{,}5\,\text{kW}$ instead of $500\,\text{W}$, so it matches the task. The feedback now explains that a kWh is energy, which repairs the kWh-vs-kW misconception.
+- "kymmenpotenssi" and "Joule on pieni yksikkö" are better Finnish.
+- "Tarkempi lasku" merged into one paragraph; the numbers 4380 kWh, 1,58·10^10 J and the extremes 7,9·10^9...2,8·10^10 J are unchanged and correct.
+- The hash is the same at start and end.

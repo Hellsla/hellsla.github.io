@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 578c62819bbca104
-SCOPE: delta added-exercise from c072a330d11f9aa6 base 16be6589b711
+CONTENT-HASH: 355d4ee453391fe6
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- solutions.md L1-10 Järkevyys — "oppitunnin energiatikapuut" refers to a lesson figure the exercise page does not show; fix: name the chapter or drop the reference, e.g. "Bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$".
 
 ## Checked
-- L1-10 level: m = rho V then E = Hm with given data, head estimate; fits level 1 and E = Hm in the slot.
-- Distractors checked: 5 l gives 1,6e2 MJ, 500 l gives 1,6e4 MJ, grams give 1,6e6 MJ; each names one error with a recognisable size comparison.
-- Correct 1627,5 MJ gives 1e3 MJ; extremes 1250-2031 MJ stay in the same order.
-- Solution staged (assumptions, symbols, head estimate, precise value) and followable.
-- Finnish fine; the prompt's definition of order of magnitude keeps the task fair.
-- Hash at start and end identical; only the added exercise judged, set progression checked from the list.
+- Feedback 1500 MJ now matches 37,5 kg x 40 MJ/kg; the earlier 1600 mismatch is fixed. "megajoulea" is the correct partitive.
+- Barrel remark: 500 l is over three barrels of 159 l (3,1), so it is correct and the plain-language point (a car tank is far smaller) stays.
+- Solution: the exact 1627,5 MJ is replaced by about 1,6e3 MJ, consistent with the extremes 1250-2031 MJ and the order of magnitude 1e3.
+- New Järkevyys check: 1,6 GJ fits the result, and 50 l at 6 l/100 km gives about 800 km, so it is credible and adds a real reasonableness step.
+- Level, context and staging unchanged from my earlier pass.
+- Hash at start and end identical (355d4ee453391fe6).

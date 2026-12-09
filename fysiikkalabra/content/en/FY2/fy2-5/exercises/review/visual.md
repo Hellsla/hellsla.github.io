@@ -1,15 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 4ce6e5e6996cab77
+VERDICT: PASS
+CONTENT-HASH: 92ce78f9ea543246
+SCOPE: delta added-exercise from dcbba2c0d74162dd base 16be6589b711
 
 ## Blocking
-- [Major] fy2-5/exercises/solutions.md, section fy2-5-L1-10 — the model solution ends at Answer; the Reasonableness line that every other solution of the set has (and house rule 7, step 7) is missing — the set no longer reads as one and the plausibility check is gone — add a **Reasonableness:** line, e.g. the extremes already computed plus: 1600 MJ is about 450 kWh, or tens of kilograms of fuel at 40 MJ/kg is a car's tank.
+- none
 
 ## Polish
-- [Minor] fy2-5-L1-10 — 1627.5 MJ has five figures in a task about orders of magnitude; give 1.63 · 10^3 MJ.
+- none
 
 ## Checked
-- Delta: fy2-5-L1-10, 1280 px with every solution open (fy2-5-open-exercises-1280-9.png); question card, choices, reasons, feedback, solution blocks and the rest of the set's layout survived.
-- Litre set as \textsf{l} is the project convention.
+- Delta: fy2-5-L1-10 (number 5-10 on the page) at 1280 px with every solution open: fy2-5-open-exercises-1280-8.png and -9.png. Question card, choices, feedback, solution blocks and the set's layout survived.
+- The Reasonableness block missing in the previous round is now present and set apart like the other solutions. The answer sits in the answer box, and the labels are English.
+- Maths renders cleanly (units, fractions, \textsf{l}); no clipping.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 5

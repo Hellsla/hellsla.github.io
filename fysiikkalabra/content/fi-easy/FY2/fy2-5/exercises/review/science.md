@@ -1,16 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 85adf0872ace1df6
+VERDICT: PASS
+CONTENT-HASH: 86f7d1dbadcfe8ae
+SCOPE: delta added-exercise from b8b4d9fcc99f9088 base 16be6589b711
 
 ## Blocking
-- solutions.md:291–305 (fy2-5-L1-10) — the solution ends at **Vastaus** and has no **Järkevyys** step. The extremes sentence in "Tarkempi lasku" tests the sensitivity to the assumptions, not whether the result is physically reasonable. CLAUDE.md rule 7, step 7, requires that check, and every other solution in the set has one. — Add a Järkevyys line, e.g. "Tulos on järkevä: luvun *Energian muuntuminen ja yksikkö joule* mukaan bensiinitankin energia on noin $1{,}6\,\text{GJ} = 1600\,\text{MJ}$." The extremes sentence can move there.
 
 ## Polish
-- exercises.json:128 (correct-option feedback) — "megajoulejaa" is a typo for "megajouleja". Also, 38 kg · 40 MJ/kg = 1520 MJ, not "noin 1600 MJ": use $43\,\text{MJ/kg}$ or write "noin $1500\ldots1600\,\text{MJ}$".
-- exercises.json:133 — "öljytynnyrin luokkaa": an oil barrel is 159 l, so 500 l is about three barrels. — Write "muutaman öljytynnyrin verran".
 
 ## Checked
-- Hash 85adf0872ace1df6 at the start and the end (`--exercises --lang fi-easy`).
-- Delta only: fy2-5-L1-10 (new).
-- Recomputed in one script with E = HρV: 43,4 · 0,75 · 50 = 1627,5 MJ, so the order of magnitude is 10^3 MJ. The extremes give 1250 and 2031 MJ, also 10^3.
-- Distractors: 5 l gives 163 MJ → 10^2; 500 l gives 1,63·10^4 MJ → 10^4; the mass in grams gives 1,63·10^6 MJ → 10^6. Exactly one option is correct, and each feedback names its error correctly.
-- H = 43,4 MJ/kg (MAFY) differs from the lesson table's 43 MJ/kg only by rounding (P9). The value is given in the task, and m = ρV is an FY1 prerequisite.
+- Hash 86f7d1dbadcfe8ae at the start and the end (`--exercises --lang fi-easy`).
+- Delta only: fy2-5-L1-10 (added). Round 1 blocking item fixed: the solution now ends with a Järkevyys step that checks against the lesson's energy ladder (about 1,6 GJ per tank) and against a range of about 800 km at 6 l/100 km (50 l gives 833 km). That is a real check.
+- Round 1 polish fixed: the correct-option feedback now says "noin 1500 MJ" (38 kg · 40 MJ/kg = 1520 MJ) and has no typo. The 500 l feedback says "yli kolmen öljytynnyrin verran" (500 : 159 = 3,1), which is correct.
+- Recomputed in one script with E = HρV: 43,4 · 0,75 · 50 = 1627,5 MJ, so the order of magnitude is 10^3 MJ. The extremes 40 l and 0,72 kg/l give 1250 MJ, and 60 l and 0,78 kg/l give 2031 MJ. Both are also 10^3.
+- Distractors: 5 l gives 163 MJ (10^2), 500 l gives 1,6·10^4 MJ (10^4), and the mass in grams gives 1,6·10^6 MJ (10^6). Exactly one option is correct, and each feedback names its own error.
+- answers.py runs and its decade asserts hold. The physics (E = Hm, with m = ρV from FY1) stays inside FY2. H = 43,4 MJ/kg (MAFY) differs from the table's 43 only by rounding (P9).
