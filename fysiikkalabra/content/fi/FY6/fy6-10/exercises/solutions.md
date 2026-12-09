@@ -272,3 +272,14 @@ c) Sähköiset voimat ovat voima ja vastavoima, joten ne ovat yhtä suuret, vaik
 **Sijoitus:** $q_\text{B} = 20\,\text{nC} \cdot \left(\dfrac{6{,}0\,\text{cm}}{3{,}0\,\text{cm}}\right)^2 = 20\,\text{nC} \cdot 4{,}0 = 80\,\text{nC}$
 **Vastaus:** $80\,\text{nC}$, kaksi merkitsevää numeroa kuten parin A varauksessa. Etäisyys on kaksinkertainen, joten varausten tulon täytyy olla nelinkertainen, jotta voima pysyy samana.
 **Järkevyys:** Tarkistus Coulombin laista: $$\begin{aligned} F_\text{A} &= 8{,}988 \cdot 10^{9} \\ &\cdot (20 \cdot 10^{-9})^2 : 0{,}030^2\,\text{N} \\ &= 4{,}0\,\text{mN} \end{aligned}$$ ja $$\begin{aligned} F_\text{B} &= 8{,}988 \cdot 10^{9} \cdot 20 \cdot 10^{-9} \\ &\cdot 80 \cdot 10^{-9} : 0{,}060^2\,\text{N} \\ &= 4{,}0\,\text{mN} \end{aligned}$$, siis samat luvut kuin kuvaajasta. Parin B käyrä on parin A käyrän yläpuolella, kuten pitääkin, koska $q_\text{B} > 20\,\text{nC}$.
+
+## fy6-10-L2-11
+**Kysytty:** vetyatomin elektronin ja protonin välisen sähköisen voiman $F$ suuruusluokka.
+**Periaate:** Elektronin ja protonin varaukset ovat pistemäisiä, joten voima saadaan Coulombin laista $F = k\,\tfrac{\lvert q_1 q_2 \rvert}{r^2}$. Se on suoraan verrannollinen varausten tuloon ja kääntäen verrannollinen etäisyyden neliöön; painovoima ei ole tässä mukana, koska se on hiukkasten välillä mitättömän pieni.
+**Mallivastaus:**
+**Oletukset.** Etäisyys $r = 5{,}3 \cdot 10^{-11}\,\text{m}$ (annettu; järkevä väli $0{,}50 \ldots 0{,}60 \cdot 10^{-10}\,\text{m}$). Varaukset ovat $+e$ ja $-e$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$, ja $k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$ (MAFY).
+**Kaava symbolein.** $F = k\,\dfrac{e \cdot e}{r^2} = k\,\dfrac{e^2}{r^2}$.
+**Arvio päässä.** $F \approx 9 \cdot 10^{9} \cdot (1{,}6 \cdot 10^{-19})^2 : (5 \cdot 10^{-11})^2\,\text{N} = 9 \cdot 10^{9} \cdot 2{,}6 \cdot 10^{-38} : 2{,}5 \cdot 10^{-21}\,\text{N} \approx 10^{-7}\,\text{N}$.
+**Tarkempi lasku.** $F = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2} \cdot \dfrac{(1{,}602 \cdot 10^{-19}\,\text{C})^2}{(5{,}3 \cdot 10^{-11}\,\text{m})^2} = 8{,}2 \cdot 10^{-8}\,\text{N}$.
+**Vastaus:** $10^{-7}\,\text{N}$; perustelu $F = k e^2 : r^2$, kumpikin varaus $e$ ja etäisyys metreinä neliöitynä.
+**Järkevyys:** Etäisyys $0{,}50 \ldots 0{,}60 \cdot 10^{-10}\,\text{m}$ antaa $6{,}4 \ldots 9{,}2 \cdot 10^{-8}\,\text{N}$, aina suuruusluokkaa $10^{-7}\,\text{N}$. Voima on newtoneina pieni, mutta elektronin massalla $9{,}1 \cdot 10^{-31}\,\text{kg}$ se antaa kiihtyvyyden $a = F : m \approx 9 \cdot 10^{22}\,\text{m/s}^2$, siis noin $10^{23}\,\text{m/s}^2$. Painovoima olisi vain $G m_\text{e} m_\text{p} : r^2 = 3{,}6 \cdot 10^{-47}\,\text{N}$, joten sähköinen voima määrää atomin.
