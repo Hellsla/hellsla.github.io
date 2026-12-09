@@ -275,14 +275,14 @@
         "model",
         "reasoning"
       ],
-      "text": "Ihminen kuulee ääntä, jonka taajuus on noin $20\\,\\text{Hz}$…$20\\,\\text{kHz}$. Äänen nopeus ilmassa $20\\,^\\circ\\text{C}$:ssa on $343{,}4\\,\\text{m/s}$.\n\nArvioi ensin päässä, minkä suuruusluokan aallonpituus on matalimmalla kuultavalla äänellä, jonka taajuus on $20\\,\\text{Hz}$.",
+      "text": "Ihminen kuulee ääntä, jonka taajuus on noin $20\\,\\text{Hz}$…$20\\,\\text{kHz}$. Äänen nopeus ilmassa $20\\,{}^\\circ\\text{C}$:ssa on $343{,}4\\,\\text{m/s}$.\n\nArvioi ensin päässä, minkä suuruusluokan aallonpituus on matalimmalla kuultavalla äänellä, jonka taajuus on $20\\,\\text{Hz}$.",
       "answer": "$10^{1}\\,\\text{m}$",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Tämä on aallonpituus korkeimmalla kuultavalla äänellä: $\\lambda = 343{,}4\\,\\text{m/s} : 20\\,000\\,\\text{Hz} \\approx 1{,}7 \\cdot 10^{-2}\\,\\text{m}$. Tehtävässä kysytään matalinta ääntä, jonka aallonpituus on paljon pidempi."
+          "feedback": "Tämä on aallonpituus korkeimmalla kuultavalla äänellä: $\\lambda \\approx 1{,}7 \\cdot 10^{-2}\\,\\text{m}$. Tehtävässä kysytään matalinta ääntä, jonka aallonpituus on paljon pidempi."
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",
@@ -290,12 +290,12 @@
         },
         {
           "text": "$10^{1}\\,\\text{m}$",
-          "feedback": "Oikein: $\\lambda = v/f = 343{,}4\\,\\text{m/s} : 20\\,\\text{Hz} \\approx 17\\,\\text{m}$, eli noin kymmenen metriä.",
+          "feedback": "Oikein: $\\lambda = v/f \\approx 17\\,\\text{m}$, eli noin kymmenen metriä.",
           "correct": true
         },
         {
           "text": "$10^{4}\\,\\text{m}$",
-          "feedback": "Tulos syntyy, kun nopeus kerrotaan taajuudella: $343{,}4\\,\\text{m/s} \\cdot 20\\,\\text{Hz} \\approx 6{,}9 \\cdot 10^{3}\\,\\text{m}$. Aallonpituus ei voi olla tuhansia metrejä huoneessa kuultavalla äänellä: kerrotulla tulolla ei ole aallonpituuden yksikköä."
+          "feedback": "Tulos syntyy, kun nopeus kerrotaan taajuudella: $\\lambda \\approx 6{,}9 \\cdot 10^{3}\\,\\text{m}$. Aallonpituus ei voi olla tuhansia metrejä huoneessa kuultavalla äänellä: kerrotulla tulolla ei ole aallonpituuden yksikköä."
         }
       ],
       "reason_prompt": "Mikä päättely tuottaa vastauksesi?",

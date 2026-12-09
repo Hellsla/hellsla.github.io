@@ -313,14 +313,14 @@
         "model",
         "reasoning"
       ],
-      "text": "A person hears sound whose frequency is about $20\\,\\text{Hz}$ to $20\\,\\text{kHz}$. The speed of sound in air at $20\\,^\\circ\\text{C}$ is $343.4\\,\\text{m/s}$.\n\nEstimate in your head first the order of magnitude of the wavelength of the lowest audible sound, whose frequency is $20\\,\\text{Hz}$.",
+      "text": "A person hears sound whose frequency is about $20\\,\\text{Hz}$ to $20\\,\\text{kHz}$. The speed of sound in air at $20\\,{}^\\circ\\text{C}$ is $343.4\\,\\text{m/s}$.\n\nEstimate in your head first the order of magnitude of the wavelength of the lowest audible sound, whose frequency is $20\\,\\text{Hz}$.",
       "answer": "$10^{1}\\,\\text{m}$",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "This is the wavelength of the highest audible sound: $\\lambda = 343.4\\,\\text{m/s} : 20\\,000\\,\\text{Hz} \\approx 1.7 \\cdot 10^{-2}\\,\\text{m}$. The task asks for the lowest sound, whose wavelength is much longer."
+          "feedback": "This is the wavelength of the highest audible sound: $\\lambda \\approx 1.7 \\cdot 10^{-2}\\,\\text{m}$. The task asks for the lowest sound, whose wavelength is much longer."
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",
@@ -328,12 +328,12 @@
         },
         {
           "text": "$10^{1}\\,\\text{m}$",
-          "feedback": "Correct: $\\lambda = v/f = 343.4\\,\\text{m/s} : 20\\,\\text{Hz} \\approx 17\\,\\text{m}$, about ten metres.",
+          "feedback": "Correct: $\\lambda = v/f \\approx 17\\,\\text{m}$, about ten metres.",
           "correct": true
         },
         {
           "text": "$10^{4}\\,\\text{m}$",
-          "feedback": "This comes from multiplying the speed by the frequency: $343.4\\,\\text{m/s} \\cdot 20\\,\\text{Hz} \\approx 6.9 \\cdot 10^{3}\\,\\text{m}$. A product like that does not have the unit of a wavelength, and a wavelength of thousands of metres is not an audible room sound."
+          "feedback": "This comes from multiplying the speed by the frequency: $\\lambda \\approx 6.9 \\cdot 10^{3}\\,\\text{m}$. A product like that does not have the unit of a wavelength, and a wavelength of thousands of metres is not an audible room sound."
         }
       ],
       "reason_prompt": "Which reasoning gives your answer?",
