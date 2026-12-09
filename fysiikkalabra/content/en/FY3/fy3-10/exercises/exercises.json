@@ -361,7 +361,7 @@
       "choices": [
         {
           "text": "$10^{3}\\,\\text{mol}$",
-          "feedback": "The error: the floor area $56\\,\\text{m}^2$ is used as the volume. Then $n = \\tfrac{10^{5}\\,\\text{Pa}\\cdot56\\,\\text{m}^3}{8.31\\cdot293\\,\\text{K}} = 2.3\\cdot10^{3}\\,\\text{mol}$. But the air fills the whole room, so the height $3\\,\\text{m}$ must be included in $V$."
+          "feedback": "The error: the floor area $56\\,\\text{m}^2$ is used as the volume. Then $n = \\tfrac{10^{5}\\,\\text{Pa}\\cdot56\\,\\text{m}^3}{8.31\\cdot293\\,\\text{K}} = 2.3\\cdot10^{3}\\,\\text{mol}$. But the air fills the whole room, so the height $3\\,\\text{m}$ belongs in the volume."
         },
         {
           "text": "$10^{4}\\,\\text{mol}$",
@@ -370,7 +370,7 @@
         },
         {
           "text": "$10^{5}\\,\\text{mol}$",
-          "feedback": "The error: the temperature is put in as $20\\,{}^\\circ\\text{C}$, that is, $T = 20$. Then $n = \\tfrac{10^{5}\\cdot168}{8.31\\cdot20} = 1.0\\cdot10^{5}\\,\\text{mol}$. In $pV = nRT$ the temperature must be in kelvins, $293\\,\\text{K}$."
+          "feedback": "The error: the temperature is put in as Celsius degrees, $T = 20$. Then $n = \\tfrac{10^{5}\\cdot168}{8.31\\cdot20} = 1.0\\cdot10^{5}\\,\\text{mol}$. In the equation of state the temperature must be in kelvins, $293\\,\\text{K}$."
         },
         {
           "text": "$10^{6}\\,\\text{mol}$",
@@ -380,8 +380,8 @@
       "reason_prompt": "Which reasoning produces your answer?",
       "reasons": [
         {
-          "text": "The amount of substance depends only on $p$ and $T$ as $n = \\tfrac{p}{RT}$, so the size of the room does not matter.",
-          "feedback": "The volume is in $pV = nRT$: without it $n = 41\\,\\text{mol}$ would hold for any room, even a closet."
+          "text": "The amount of substance depends only on pressure and temperature as $n = \\tfrac{p}{RT}$, so the size of the room does not matter.",
+          "feedback": "The volume is part of the equation of state: without it $n = 41\\,\\text{mol}$ would hold for any room, even a closet."
         },
         {
           "text": "The volume is length times width times height, and $n = \\tfrac{pV}{RT}$ with the temperature in kelvins.",
@@ -393,7 +393,7 @@
           "feedback": "The number of molecules $N$ is not the amount of substance: $n = N/N_\\text{A}$ and $N_\\text{A}=6.02\\cdot10^{23}\\,\\tfrac{1}{\\text{mol}}$."
         },
         {
-          "text": "The temperature $20\\,{}^\\circ\\text{C}$ can be put into $pV = nRT$ as it is.",
+          "text": "The temperature of $20\\,{}^\\circ\\text{C}$ can be put into the equation of state as it is.",
           "feedback": "The equation holds only in kelvins: $T = 293\\,\\text{K}$. With $20$ the result would be $14.6$ times too large."
         }
       ]
