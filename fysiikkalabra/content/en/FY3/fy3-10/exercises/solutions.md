@@ -293,7 +293,7 @@ The volume is directly proportional to the temperature and inversely proportiona
 
 **Formula in symbols.** $pV = nRT$, so $n = \dfrac{pV}{RT}$.
 
-**Estimate in your head.** $p \approx 10^{5}\,\text{Pa}$, $V \approx 10^{2}\,\text{m}^3$ and $RT \approx 8\cdot300 \approx 2.4\cdot10^{3}\,\text{J/mol}$ give $n \approx \tfrac{10^{7}}{2.4\cdot10^{3}} \approx 4\cdot10^{3}\,\text{mol}$, so $n$ is about $10^{3\ldots4}\,\text{mol}$. The more exact calculation decides.
+**Estimate in your head.** $p \approx 10^{5}\,\text{Pa}$, $V \approx 10^{2}\,\text{m}^3$ and $RT \approx 2.4\cdot10^{3}\,\text{J/mol}$ give $n \approx \tfrac{10^{7}}{2.4\cdot10^{3}} \approx 4\cdot10^{3}\,\text{mol}$, so $n \approx 4\cdot10^{3}\,\text{mol}$. The factor is above $3$, so the estimate points to $10^{4}\,\text{mol}$; the more exact calculation confirms it.
 
 **More exact calculation.** $n = \dfrac{10^{5}\,\text{Pa}\cdot168\,\text{m}^3}{8.31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}\cdot293\,\text{K}}$, that is $n = 6.9\cdot10^{3}\,\text{mol}$. The factor 6.9 is over 3, so the order of magnitude is $10^{4}\,\text{mol}$.
 

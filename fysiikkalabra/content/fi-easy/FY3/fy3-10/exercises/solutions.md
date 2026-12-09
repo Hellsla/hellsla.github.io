@@ -247,7 +247,7 @@ Tilavuus on suoraan verrannollinen lämpötilaan ja kääntäen verrannollinen p
 
 **Kaava symbolein.** $pV = nRT$, joten $n = \dfrac{pV}{RT}$.
 
-**Arvio päässä.** $p \approx 10^{5}\,\text{Pa}$, $V \approx 10^{2}\,\text{m}^3$ ja $RT \approx 8\cdot300 \approx 2{,}4\cdot10^{3}\,\text{J/mol}$ antavat $n \approx \tfrac{10^{7}}{2{,}4\cdot10^{3}} \approx 4\cdot10^{3}\,\text{mol}$, joten $n$ on noin $10^{3\ldots4}\,\text{mol}$. Tarkempi lasku ratkaisee.
+**Arvio päässä.** $p \approx 10^{5}\,\text{Pa}$, $V \approx 10^{2}\,\text{m}^3$ ja $RT \approx 2{,}4\cdot10^{3}\,\text{J/mol}$ antavat $n \approx \tfrac{10^{7}}{2{,}4\cdot10^{3}} \approx 4\cdot10^{3}\,\text{mol}$, joten $n \approx 4\cdot10^{3}\,\text{mol}$. Kerroin on yli $3$, joten arvio viittaa suuruusluokkaan $10^{4}\,\text{mol}$; tarkempi lasku varmistaa sen.
 
 **Tarkempi lasku.** $n = \dfrac{10^{5}\,\text{Pa}\cdot168\,\text{m}^3}{8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}\cdot293\,\text{K}}$, eli $n = 6{,}9\cdot10^{3}\,\text{mol}$. Kerroin 6,9 on yli 3, joten suuruusluokka on $10^{4}\,\text{mol}$.
 
