@@ -7,7 +7,7 @@ Split (coordinator 2026-12-09): the simulation is **not** here. `scripts/jaksot.
 ## Gate (reviewer agents by hand from `packet.md`)
 | Review | Round 1 | Round 2 |
 |---|---|---|
-| Science | FAIL (M: k/thickness claim) `science-review-round1.md` | see `science-review.md` |
+| Science | FAIL (M: k/thickness claim) `science-review-round1.md` | PASS `science-review.md` |
 | Pedagogy | FAIL (3 Majors: workload, fair test, premature k reason) `pedagogy-review-round1.md` | PASS `pedagogy-review.md` |
 | Visual and editorial | FAIL (a-ex3 Celsius written as kelvin) `visual-editorial-review-round1.md` | PASS `visual-editorial-review.md` |
 

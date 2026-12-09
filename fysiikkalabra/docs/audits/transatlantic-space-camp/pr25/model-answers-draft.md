@@ -54,7 +54,7 @@ Answer: at least $0.32\,\text{m}$, two significant figures. Check: it is $3.2$ t
 
 Given: the bare cup goes from $45.0\,{}^\circ\text{C}$ to $31.5\,{}^\circ\text{C}$ and the wrapped cup to $37.2\,{}^\circ\text{C}$ in $\Delta t=20\,\text{min}$. Asked: the average rate $\dfrac{\Delta T}{\Delta t}$ of each, and the ratio of the rates.
 
-Principle: the average rate is the fall in temperature divided by the time. The fall is the start minus the end. A change of $1\,{}^\circ\text{C}$ is a change of $1\,\text{K}$, so the rate is in $\text{K/min}$ and needs no conversion.
+Principle: the average rate is the fall in temperature divided by the time. The fall is the start value minus the end value. A change of $1\,{}^\circ\text{C}$ is a change of $1\,\text{K}$, so the rate is in $\text{K/min}$ and needs no conversion.
 
 $$\begin{aligned}\Delta T_\text{bare}&=45.0\,{}^\circ\text{C}-31.5\,{}^\circ\text{C}=13.5\,\text{K}\\\frac{\Delta T_\text{bare}}{\Delta t}&=\frac{13.5\,\text{K}}{20\,\text{min}}=0.68\,\text{K/min}\end{aligned}$$
 
@@ -80,7 +80,7 @@ Asked: two reasons why the test does not prove that foil is the worse insulator,
 
 Principle: a fair test changes one thing only. The cups differ in the material, the lid and the starting temperature, so the cause of the result cannot be told apart.
 
-Reason 1: the starting temperatures differ, $41\,{}^\circ\text{C}$ against $48\,{}^\circ\text{C}$. Mia’s cup started $7\,\text{K}$ cooler, so it ends cooler even if it cooled at the same rate. Fix: start both cups at the same temperature, or compare the fall in temperature instead of the final temperature.
+Reason 1: the starting temperatures differ, $41\,{}^\circ\text{C}$ against $48\,{}^\circ\text{C}$. Mia’s cup started $7\,\text{K}$ cooler, so it ends cooler even if it cooled at the same rate. Fix: start both cups at the same temperature (a cup that starts cooler also falls less, so comparing falls is fair only for close starting temperatures).
 
 Reason 2: Mia’s cup had no lid, and an open cup loses heat by evaporation and by air moving across the water. The foil may not be the cause. Fix: lids on both cups. Also, one test of each material is not enough to prove anything, so repeat it and compare the results.
 
@@ -101,7 +101,7 @@ $$\begin{aligned}t&=1.2096\cdot10^{6}\,\text{s}\\E&=Pt\\&=960\,\text{W}\cdot1.20
 
 $$\begin{aligned}E&=0.960\,\text{kW}\cdot336\,\text{h}\\&=3.2\cdot10^{2}\,\text{kWh}\end{aligned}$$
 
-Answer: $P=9.6\cdot10^{2}\,\text{W}$, $E=1.2\,\text{GJ}$ or $3.2\cdot10^{2}\,\text{kWh}$ (two significant figures, as the data have two; $14\,\text{days}$ is exact). Check: $1\,\text{kWh}=3.6\,\text{MJ}$, and $1.16\cdot10^{9}/3.6\cdot10^{6}=3.2\cdot10^{2}$, so both agree. $960\,\text{W}$ is about the power of a small electric heater, which is reasonable for a small base. The energy is about what a flat uses in a winter month, and it must come from batteries or a power plant in the night.
+Answer: $P=9.6\cdot10^{2}\,\text{W}$, $E=1.2\,\text{GJ}$ or $3.2\cdot10^{2}\,\text{kWh}$ (two significant figures, as the data have two; $14\,\text{days}$ is exact). Check: $1\,\text{kWh}=3.6\,\text{MJ}$, and $\dfrac{1.16\cdot10^{9}}{3.6\cdot10^{6}}=3.2\cdot10^{2}$, so both agree. $960\,\text{W}$ is about the power of a small electric heater, which is reasonable for a small base. The energy is a large share of what a small flat without electric heating uses in a month, and it must come from batteries or a power plant in the night.
 
 This model treats the wall as one flat layer with fixed surface temperatures. A real base also loses heat through doors, windows and pipes, so the true power is larger.
 
