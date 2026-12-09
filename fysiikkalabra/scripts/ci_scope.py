@@ -30,6 +30,8 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
   tests/sims/<id>.json                                         that page
   assets/sims/..., assets/pics/..., assets/shared/{sims,pics}/  the lessons that use it (courses.deps());
                                                                used by none, or by an investigation or guide -> full
+  assets/sims/<unit id>/<name>/**                              the pages of the units of jaksot/ whose simulaatio block names it
+                                                               (jaksot.sim_uses(), 71.1 PR 2.5s); its lang "sims.<name>" block likewise
   lang/<lang>.json                                             only its "sims" block changed: the lessons of those
                                                                sims; any other text -> full
   site/<id>.html, site/<lang>/<id>.html, site/<id>-sim.js      (rows of the two renders' difference) that page (a lesson that
@@ -134,6 +136,9 @@ def scope(base, built):
     if not names and not shared: return "pages", {}
     deps, pages, rendered = courses.deps(), {}, {}
     for r, us in set_deps().items(): deps.setdefault(r, []).extend(us)   # the task-set pages use pictures too
+    import jaksot
+    for jid, sims in jaksot.sim_uses().items():                          # a unit's simulaatio block uses a simulation folder (71.1 PR 2.5s)
+        for name, files in sims.items(): deps.setdefault(jaksot.sim_pub(jid, name), []).extend(files)
     add = lambda p, n: pages.setdefault(p, []).append(n)
     for n in names:
         if NOTHING.fullmatch(n) or REVIEW_SYSTEM.fullmatch(n): continue

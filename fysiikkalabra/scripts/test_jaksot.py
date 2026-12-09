@@ -54,7 +54,7 @@ expect("Kilparobotiikka: the start page takes its title block from the course re
 
 # 2. a unit without a page module, in a copy of the fixture
 T = pathlib.Path(tempfile.mkdtemp(prefix="fysiikkalabra-jaksot-"))
-real = jaksot.DIR
+real, real_sims = jaksot.DIR, jaksot.SIMS
 try:
     shutil.copytree(ROOT / "tests/jaksot", T / "jaksot"); jaksot.DIR = T / "jaksot"
     J = "koejakso"; src = jaksot.source(J); base = json.loads(src.read_text())
@@ -153,8 +153,67 @@ try:
         e = jaksot.validate(); src.write_text(keep)
         expect(f"fixture: {name} is reported", any(part in x for x in e), e)
     expect("fixture: a page name the site already has is reported", any("already in use" in x for x in jaksot.validate_pages(J, taken={"koejakso.html"})))
+
+    # 71.1 PR 2.5s: the simulation and the closed box
+    jaksot.SIMS = T / "jaksot" / "sims"
+    sim = {"type": "simulaatio", "id": "lampo", "title": "Insulation", "lead": "Change the length $L$ and read the value.", "sim": "kokeilu",
+           "howto": ["Move the slider $L$."], "model": ["One straight rod."], "calc": ["The rod has the length $L = 5\\,\\text{m}$.", "A second paragraph."]}
+    box = {"type": "avattava", "id": "ratkaisu", "summary": "Show the solution", "blocks": [
+        {"type": "teksti", "text": ["Given: $m = 2{,}0\\,\\text{kg}$.", "Asked: $F$."]},
+        {"type": "lista", "ordered": True, "items": ["Write $F = ma$.", "Substitute."]},
+        {"type": "kappale", "text": "$$F = ma = 2{,}0\\,\\text{kg} \\cdot 3{,}0\\,\\text{m/s}^2 = 6{,}0\\,\\text{N}$$"},
+        {"type": "taulukko", "caption": "Steps", "head": ["Step", "Result"], "rows": [["1", "$F$"], ["2", "$6{,}0\\,\\text{N}$"]]}]}
+    d3 = json.loads(src.read_text()); d3["pages"][1]["blocks"] += [sim, box]; src.write_text(json.dumps(d3, ensure_ascii=False))
+    e = jaksot.validate(module_icons.ICONS)
+    expect("fixture: a simulation and an avattava are valid", e == [], e)
+    b3 = jaksot.pages(J)[1][3]
+    expect("fixture: the simulation is a lesson page's card: section #sim, the root with its folder, the strings, p5, sim-embed.js, the sim", 
+           '<div class="kr-sim sim-card2" id="lampo"><section id="sim" aria-labelledby="h-lampo"><h2 id="h-lampo">Insulation</h2><div id="sim-root" data-base="sims/koejakso/kokeilu/"></div>' in b3
+           and b3.index('id="fl-strings"') < b3.index('src="vendor/p5.min.js"') < b3.index('src="sim-embed.js"') < b3.index('src="sims/koejakso/kokeilu/sim.js"'))
+    expect("fixture: the three boxes are closed, in order, with the lesson pages' titles, and the lead stands last",
+           re.findall(r'<details class="sim-box"><summary>([^<]+)</summary>', b3) == ["Käyttöohje", "Mallin oletukset", "Laskennan selitys"] and "<details class=\"sim-box\" open" not in b3
+           and "<p>The rod has the length $L = 5\\,\\text{m}$.</p><p>A second paragraph.</p>" in b3 and b3.index("sim-info") < b3.index('<div class="sim-lead"><p>Change the length $L$'))
+    expect("fixture: the strings are the page's: the js block, the number format, the sim's own block (none here)",
+           '"format": {"decimal": ","}' in b3 and '"js": {' in b3 and '"sim": {}' in b3)
+    b3en = jaksot.pages(J, "en")[1][3]
+    expect("fixture: the boxes and the strings follow the page's language (no new interface text)", 'Assumptions of the model' in b3en and "How to use" in b3en
+           and '"decimal": "."' in b3en and "Käyttöohje" not in b3en)
+    expect("fixture: an avattava is a closed native details with its summary, the blocks' own markup and no script",
+           '<details class="kr-open" id="ratkaisu"><summary>Show the solution</summary><div class="kr-open-body"><p>Given: $m = 2{,}0\\,\\text{kg}$.</p><p>Asked: $F$.</p><ol class="kr-steps"><li>Write $F = ma$.</li>' in b3
+           and "<p>$$F = ma = 2{,}0" in b3 and '<table class="kr-table"><caption class="visually-hidden">Steps</caption>' in b3
+           and 'class="kr-open" open' not in b3 and "<script" not in b3[b3.index('<details class="kr-open"'):])
+    expect("fixture: the simulation and the files it needs are known to the build and to ci_scope", jaksot.sim_uses() == {"koejakso": {"kokeilu": ["koejakso-turvallisuus"]}}
+           and jaksot.sim_pub(J, "kokeilu") == "sims/koejakso/kokeilu" and jaksot.sim_blocks(json.loads(src.read_text())) != [])
+    for name, change, part in (
+        ("a simulation whose folder is not there", lambda d: d["pages"][1]["blocks"][-2].update(sim="puuttuu"), "no simulation assets/sims/koejakso/puuttuu/sim.js"),
+        ("a simulation named with a path", lambda d: d["pages"][1]["blocks"][-2].update(sim="../kokeilu"), "name of a folder"),
+        ("a lead over 30 words", lambda d: d["pages"][1]["blocks"][-2].update(lead=" ".join(["word"] * 31)), "over 30 words"),
+        ("a simulation without a lead", lambda d: d["pages"][1]["blocks"][-2].pop("lead"), "lead of at most"),
+        ("a simulation without its calc box", lambda d: d["pages"][1]["blocks"][-2].pop("calc"), "calc is a list"),
+        ("a simulation box with an empty paragraph", lambda d: d["pages"][1]["blocks"][-2]["howto"].append(" "), "list of paragraphs"),
+        ("a simulation with the card's own id", lambda d: d["pages"][1]["blocks"][-2].update(id="sim"), "card's own"),
+        ("two simulations on a page", lambda d: d["pages"][1]["blocks"].insert(0, dict(d["pages"][1]["blocks"][-2], id="toinen")), "one simulation on a page"),
+        ("a simulation inside rinnakkain", lambda d: d["pages"][1]["blocks"].append({"type": "rinnakkain", "blocks": [d["pages"][1]["blocks"].pop(-2)]}), "not inside rinnakkain"),
+        ("an avattava without a summary", lambda d: d["pages"][1]["blocks"][-1].pop("summary"), "summary is"),
+        ("an avattava holding a simulation", lambda d: d["pages"][1]["blocks"][-1]["blocks"].append(dict(sim, id="x")), "type is one of"),
+        ("an avattava holding an avattava", lambda d: d["pages"][1]["blocks"][-1]["blocks"].append({"type": "avattava", "summary": "x", "blocks": []}), "type is one of"),
+        ("an avattava without blocks", lambda d: d["pages"][1]["blocks"][-1].update(blocks=[]), "blocks is a list"),
+        ("a table in an avattava without a caption", lambda d: d["pages"][1]["blocks"][-1]["blocks"][3].pop("caption"), "has a caption"),
+        ("a table row of the wrong length in an avattava", lambda d: d["pages"][1]["blocks"][-1]["blocks"][3]["rows"].append(["x"]), "as many cells"),
+    ):
+        keep = src.read_text(); dd = json.loads(keep); change(dd); src.write_text(json.dumps(dd, ensure_ascii=False))
+        e = jaksot.validate(); src.write_text(keep)
+        expect(f"fixture: {name} is reported", any(part in x for x in e), e)
+    sj = jaksot.sim_folder(J, "kokeilu") / "sim.js"; keep = sj.read_text()
+    sj.write_text(keep + "\n__('nappi');\n"); e = jaksot.validate(); sj.write_text(keep)
+    expect("fixture: a simulation that uses __() needs its block of lang/fi.json sims", any('has no such block' in x for x in e), e)
+    en = copy.deepcopy(json.loads(src.read_text())); en["title"] = "Trial unit"
+    (src.parent / "en").mkdir(); (src.parent / "en" / "jakso.json").write_text(json.dumps(en, ensure_ascii=False))
+    e = jaksot.validate(); en["pages"][1]["blocks"][-2]["sim"] = "toinen"; (src.parent / "en" / "jakso.json").write_text(json.dumps(en, ensure_ascii=False))
+    e2 = jaksot.validate(); shutil.rmtree(src.parent / "en")
+    expect("fixture: a translation keeps the simulation's name (and may translate its texts)", e == [] and any("stay as in" in x for x in e2), (e, e2))
 finally:
-    jaksot.DIR = real; shutil.rmtree(T, ignore_errors=True)
+    jaksot.DIR = real; jaksot.SIMS = real_sims; shutil.rmtree(T, ignore_errors=True)
 expect("the fixture is not a unit of the site", "koejakso" not in jaksot.ids())
 
 # 71.1 PR 2.2a: a unit whose header names a course (not Kilparobotiikka's own module) is found by course_unit
