@@ -340,7 +340,7 @@
         },
         {
           "text": "$10^{-5}\\,\\text{W/m}^2$",
-          "feedback": "Tämä tulee, jos pallon alaksi otetaan $r^2 = 100\\,\\text{m}^2$ ilman kerrointa $4\\pi$. Silloin $10^{-3}\\,\\text{W} / 100\\,\\text{m}^2 = 10^{-5}\\,\\text{W/m}^2$. Pallon ala on $4\\pi \\approx 12{,}6$ kertaa suurempi, noin $1260\\,\\text{m}^2$."
+          "feedback": "Tämä tulee, jos pallon alaksi otetaan $r^2 = 100\\,\\text{m}^2$ ilman kerrointa $4\\pi$. Silloin $I = 10^{-5}\\,\\text{W/m}^2$. Pallon ala on $4\\pi \\approx 12{,}6$ kertaa suurempi, noin $1260\\,\\text{m}^2$."
         },
         {
           "text": "$10^{-3}\\,\\text{W/m}^2$",

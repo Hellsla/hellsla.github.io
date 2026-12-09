@@ -340,7 +340,7 @@
         },
         {
           "text": "$10^{-5}\\,\\text{W/m}^2$",
-          "feedback": "This comes from taking the area of the sphere as $r^2 = 100\\,\\text{m}^2$ without the factor $4\\pi$: $10^{-3}\\,\\text{W} / 100\\,\\text{m}^2 = 10^{-5}\\,\\text{W/m}^2$. The area of a sphere is $4\\pi \\approx 12.6$ times larger, about $1260\\,\\text{m}^2$."
+          "feedback": "This comes from taking the area of the sphere as $r^2 = 100\\,\\text{m}^2$ without the factor $4\\pi$. Then $I = 10^{-5}\\,\\text{W/m}^2$. The area of a sphere is $4\\pi \\approx 12.6$ times larger, about $1260\\,\\text{m}^2$."
         },
         {
           "text": "$10^{-3}\\,\\text{W/m}^2$",

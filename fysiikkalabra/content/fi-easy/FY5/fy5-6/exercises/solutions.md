@@ -314,7 +314,7 @@ Lisäksi laki tässä muodossa olettaa kaksi asiaa: planeetan massa on mitätön
 **Periaate:** Kuuhun vaikuttaa Maan gravitaatiovoima, jonka suuruus on $F = \gamma\dfrac{Mm}{r^2}$. Suuruusluokan arvioimiseen riittää, että jokainen tekijä on oikeaa kymmenpotenssia ja etäisyys on muunnettu metreiksi.
 **Mallivastaus:** Arvio tehdään ensin päässä. Sitten se tarkistetaan tarkemmalla laskulla. Suuruusluokka tarkoittaa lähintä kymmenen potenssia.
 
-**Oletukset.** Kaikki arvot on annettu: $M = 5{,}97 \cdot 10^{24}\,\text{kg}$, $m = 7{,}346 \cdot 10^{22}\,\text{kg}$ (MAFY, Aurinkokunta), $r = 384\,400\,\text{km} = 3{,}844 \cdot 10^{8}\,\text{m}$. Rata on ympyrä, joten etäisyys on koko ajan sama.
+**Oletukset.** Kaikki arvot on annettu: $M = 5{,}97 \cdot 10^{24}\,\text{kg}$, $m = 7{,}346 \cdot 10^{22}\,\text{kg}$ (MAFY, Aurinkokunta), $r = 3{,}844 \cdot 10^{8}\,\text{m}$ (eli $384\,400\,\text{km}$). Rata on ympyrä, joten etäisyys on koko ajan sama.
 
 **Kaava symbolein.** $F = \gamma\dfrac{Mm}{r^2}$.
 
@@ -328,4 +328,4 @@ Kerroin $1{,}98$ on alle $3$, joten suuruusluokka on $10^{20}\,\text{N}$.
 
 **Vastaus:** $10^{20}\,\text{N}$.
 
-**Järkevyys:** Pyöristetyillä arvoilla ($M = 5{,}9\ldots6{,}0 \cdot 10^{24}\,\text{kg}$, $m = 7{,}3\ldots7{,}4 \cdot 10^{22}\,\text{kg}$, $r = 3{,}8\ldots3{,}9 \cdot 10^{8}\,\text{m}$) tulos on $1{,}89\ldots2{,}05 \cdot 10^{20}\,\text{N}$, aina sama suuruusluokka. Tarkistus kiertoliikkeestä: $F = m\dfrac{v^2}{r} = 7{,}346 \cdot 10^{22}\,\text{kg} \cdot \dfrac{(1020\,\text{m/s})^2}{3{,}844 \cdot 10^{8}\,\text{m}}$ antaa $1{,}99 \cdot 10^{20}\,\text{N}$, sama.
+**Järkevyys:** Pyöristetyillä arvoilla ($M = 5{,}9\ldots6{,}0 \cdot 10^{24}\,\text{kg}$, $m = 7{,}3\ldots7{,}4 \cdot 10^{22}\,\text{kg}$, $r = 3{,}8\ldots3{,}9 \cdot 10^{8}\,\text{m}$) tulos on $1{,}89\ldots2{,}05 \cdot 10^{20}\,\text{N}$, aina sama suuruusluokka. Tarkistus kiertoliikkeestä: $F = m\dfrac{v^2}{r}$ antaa nopeudella $v = 1020\,\text{m/s}$ arvon $1{,}99 \cdot 10^{20}\,\text{N}$, sama.
