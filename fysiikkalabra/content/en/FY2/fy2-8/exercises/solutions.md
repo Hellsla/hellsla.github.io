@@ -377,6 +377,27 @@ b) At 10:00: $m = 15.0\,\text{g/kWh} \cdot 10\,\text{kWh} = 150\,\text{g}$
 
 c) A wind turbine burns no fuel, so its emission during operation is practically zero (even its life-cycle factor is only $11\text{–}12\,\text{g/kWh}$). Fingrid's estimate is not a life-cycle estimate, so the larger the part of the electricity that is wind, the smaller the average emission estimate $e$. From three moments we see a connection but not all the causes, because the estimate is an average of the whole production and import.
 
+## fy2-8-L2-12
+**Asked:** the order of magnitude of the mass $m$ of natural gas that the detached house burns in a year.
+
+**Principle:** The energy released when the fuel burns is $E = Hm$. The boiler turns only part of it into useful heat: the efficiency $\eta$ is the share of the energy that is used, $\eta = \tfrac{E_\text{useful}}{E}$. So the fuel's energy is larger than the heat needed.
+
+**Model answer:** The mass is estimated from the heat needed, the efficiency and the heating value.
+
+**Assumptions.** The heat need $20\,000\,\text{kWh}$, the efficiency $90\,\%$ and $H = 47\,\text{MJ/kg}$ (MAFY, heating values of fuels) are given. The yearly heat need of a detached house is typically $15\,000\ldots25\,000\,\text{kWh}$ and the efficiency of a gas boiler $85\ldots95\,\%$, so the calculation is worth repeating with these extremes.
+
+**Conversion.** $E_\text{useful} = 20\,000\,\text{kWh} = 20\,000 \cdot 1000\,\text{W} \cdot 3600\,\text{s} = 7.2\cdot10^{7}\,\text{J} = 72\,000\,\text{MJ}$.
+
+**Formula in symbols.** $\eta = \tfrac{E_\text{useful}}{E}$ and $E = Hm$, so $m = \tfrac{E_\text{useful}}{\eta H}$.
+
+**Estimate in your head.** $E_\text{useful} \approx 7\cdot10^{4}\,\text{MJ}$, $\eta \approx 1$ and $H \approx 50\,\text{MJ/kg}$ give $m \approx 1.4\cdot10^{3}\,\text{kg}$, so $10^{3}\,\text{kg}$.
+
+**More exact calculation.** $m = \dfrac{72\,000\,\text{MJ}}{0.90 \cdot 47\,\text{MJ/kg}} = \dfrac{80\,000\,\text{MJ}}{47\,\text{MJ/kg}} = 1702\,\text{kg}$, so $1.7\cdot10^{3}\,\text{kg}$. The factor $1.7$ is clearly below $3$, so the order of magnitude is $10^{3}\,\text{kg}$.
+
+**Answer:** $10^{3}\,\text{kg}$.
+
+**Reasonableness:** With different assumptions ($15\,000\ldots25\,000\,\text{kWh}$, $\eta = 85\ldots95\,\%$) the mass is $1.2\cdot10^{3}\ldots2.3\cdot10^{3}\,\text{kg}$, always the same order of magnitude. The result makes sense: one kilogram of gas gives about $13\,\text{kWh}$ of energy ($47 : 3.6$), so about a thousand kilograms are needed to heat a house for a year.
+
 ## fy2-8-L3-06
 **Given:** emission factors $e$ in $2000$ and $2025$: Finland $246.82$ and $57.47\,\text{g/kWh}$, Poland $954.6$ and $588.6\,\text{g/kWh}$, Denmark $627.89$ and $114.41\,\text{g/kWh}$, and the shares of coal, nuclear and wind (from the table, Our World in Data / Ember, read 16 November 2026)
 **Find:** a) the change $\Delta e$ in $\text{g/kWh}$ in each country; b) the relative change as a percentage (Finland into the answer box); c) an explanation with the production shares; d) what lifecycle emissions mean and why the emission of the power plant alone is misleading; e) evaluation of the claim

@@ -172,8 +172,8 @@
           "correct": true
         },
         {
-          "text": "$10^{10}\\,\\text{J}$",
-          "feedback": "Virhe: etuliite kilo luettiin megaksi, jolloin $1\\,\\text{kcal}$ olisi $4{,}19\\,\\text{MJ}$. Silloin $2000 \\cdot 4{,}19\\,\\text{MJ} \\approx 8{,}4\\cdot10^{9}\\,\\text{J}$. Kilo on tuhat, ei miljoona."
+          "text": "$10^{9}\\,\\text{J}$",
+          "feedback": "Virhe: etuliite kilo luettiin megaksi ja kalorin muunnoskerroin $4{,}19$ unohtui, jolloin $2000\\,\\text{kcal}$ muuttui lukemaksi $2000\\,\\text{MJ} = 2{,}0\\cdot10^{9}\\,\\text{J}$. Kilo on tuhat, ei miljoona."
         }
       ]
     }

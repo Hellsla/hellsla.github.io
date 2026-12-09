@@ -42,5 +42,5 @@ def mant(x): return x / 10 ** math.floor(math.log10(x))
 def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
 ref = 2000 * 1000 * 4.1868;  lo = 1800 * 1000 * 4.1868;  hi = 2500 * 1000 * 4.1868   # 8,37·10^6 J; 7,5·10^6…1,05·10^7 J (1800…2500 kcal per day)
 assert decade(lo) == decade(ref) == decade(hi) == 7 and not 2.5 <= mant(ref) < 3.5
-assert decade(2000 * 4.1868) == 4 and decade(2000 * 1000) == 6 and decade(2000 * 4.1868e6) == 10   # the wrong options
+assert decade(2000 * 4.1868) == 4 and decade(2000 * 1000) == 6 and decade(2000 * 1e6) == 9   # the wrong options
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

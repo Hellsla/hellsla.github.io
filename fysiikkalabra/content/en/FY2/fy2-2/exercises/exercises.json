@@ -172,8 +172,8 @@
           "correct": true
         },
         {
-          "text": "$10^{10}\\,\\text{J}$",
-          "feedback": "Error: the prefix kilo was read as mega, so $1\\,\\text{kcal}$ would be $4.19\\,\\text{MJ}$. Then $2000 \\cdot 4.19\\,\\text{MJ} \\approx 8.4\\cdot10^{9}\\,\\text{J}$. Kilo is a thousand, not a million."
+          "text": "$10^{9}\\,\\text{J}$",
+          "feedback": "Error: the prefix kilo was read as mega and the conversion factor $4.19$ of the calorie was forgotten, so $2000\\,\\text{kcal}$ became $2000\\,\\text{MJ} = 2.0\\cdot10^{9}\\,\\text{J}$. Kilo is a thousand, not a million."
         }
       ]
     }

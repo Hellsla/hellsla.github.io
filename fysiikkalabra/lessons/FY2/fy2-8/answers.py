@@ -54,5 +54,4 @@ assert (decade(w_month), decade(w_36), decade(w_3600)) == (2, 4, 6)
 r_eta = 0.90 * 20000 * kWh / H_gas                        # reason eta·E/H: 1378,7 kg, heat 0,90·1378,7·47 = 58 320 MJ = 16 200 kWh < 20 000 kWh
 r_prod = 20000 * kWh / 0.90 * H_gas                       # reason m = H·E: 80 000 MJ · 47 MJ/kg = 3,76e6 MJ^2/kg (not a mass)
 r_light = 50 * H_gas * 0.90 / kWh                         # reason "tens of kg": 50 kg · 47 MJ/kg = 2350 MJ -> 588 kWh of heat, 2,9 % of 20 000 kWh
-print(json.dumps({"fy2-8-L2-12": ref, "month": w_month, "w36": w_36, "w3600": w_3600, "r_eta": r_eta, "r_prod": r_prod, "r_light": r_light, "lo": lo, "hi": hi}), file=__import__("sys").stderr)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
