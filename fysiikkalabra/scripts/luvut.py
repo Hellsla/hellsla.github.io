@@ -270,7 +270,8 @@ def examples_html(T, lang, render, unit_pub=None):
     out = [f'<h2>{esc(L("h_examples"))}</h2><p>{esc(L("examples_lead"))}</p><h3>{esc(L("h_ex_chapters"))}</h3>']
     for kind, eid in ex["exercises"].items():
         r = exercise_example(lang, eid)
-        if r is None: sys.exit(f"luvut: example {kind} {eid} is not published in {lang}")
+        if r is None:      # a partial tree (a test's one-course site) has no such chapter: the page leaves the example out; test_luvut.py fails on the real tree
+            print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else 'WARNING:'} luvut: example {kind} {eid} is not published in {lang}"); continue
         e = r["exercise"]
         fig = (render["data_table"](e["data"]) if e.get("data") else "") + (render["figure"](e["figure"]) if e.get("figure") else "")
         tag = f'{T("lesson.level", n=r["level"])} · {T("lesson.level_kind_" + r["level"])}'
@@ -280,7 +281,8 @@ def examples_html(T, lang, render, unit_pub=None):
     out.append(f'<h3>{esc(L("h_ex_fy9"))}</h3>')
     for typ, key in ex["fy9"].items():
         r = fy9_example(lang, key, unit_pub)
-        if r is None: sys.exit(f"luvut: example {typ} {key} is not published in {lang}")
+        if r is None:
+            print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else 'WARNING:'} luvut: example {typ} {key} is not published in {lang}"); continue
         parts = ("<ol type=\"a\">" + "".join(f"<li>{render['md'](p)}</li>" for p in r["parts"]) + "</ol>") if r["parts"] else ""
         fig = render["figure"](r["figure"]) if r["figure"] else ""
         parts += ("<ul>" + "".join(f"<li>{render['md'](o)}</li>" for o in r.get("options", [])) + "</ul>") if r.get("options") else ""
