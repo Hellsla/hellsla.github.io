@@ -160,7 +160,7 @@
       "choices": [
         {
           "text": "$10^{4}\\,\\text{J}$",
-          "feedback": "Error: the kilocalorie was read as a calorie, so the factor $1000$ was forgotten. Then $2000\\,\\text{cal} \\cdot 4.1868\\,\\text{J/cal} \\approx 8.4\\cdot10^{3}\\,\\text{J}$. A day's food would not even match one small battery."
+          "feedback": "Error: the kilocalorie was read as a calorie, so the factor $1000$ was forgotten. Then $2000\\,\\text{cal}$ gives only $E \\approx 8.4\\cdot10^{3}\\,\\text{J}$. A day's food would not even match one small battery."
         },
         {
           "text": "$10^{6}\\,\\text{J}$",

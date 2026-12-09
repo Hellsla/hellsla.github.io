@@ -398,13 +398,15 @@ In addition: a) The consumption is $262\,\text{MW}$, about $2.3\,\%$ more than t
 
 **Oletukset.** The mean power $P = 0.5\,\text{kW}$ is given. The length of a year is $t = 365\cdot 24\,\text{h} = 8760\,\text{h}$. The mean power of flats varies, so the calculation should also be done with the extremes $P = 0.25\ldots0.9\,\text{kW}$ (a small flat for one person ... a big family, no electric heating).
 
-**Muunnos.** $1\,\text{kWh} = 1000\,\text{W}\cdot 3600\,\text{s} = 3.6\cdot10^{6}\,\text{J}$ (given in the task).
+**Muunnos.** $1\,\text{kWh} = 3.6\cdot10^{6}\,\text{J}$ (given in the task), because $1\,\text{kW} = 1000\,\text{W}$ and $1\,\text{h} = 3600\,\text{s}$.
 
 **Kaava symbolein.** $E = Pt$.
 
 **Arvio päässä.** $P \approx 0.5\,\text{kW}$ and $t \approx 9000\,\text{h}$ give $E \approx 4500\,\text{kWh}$, and $4500\cdot 3.6\cdot10^{6}\,\text{J} \approx 1.6\cdot10^{10}\,\text{J}$.
 
-**Tarkempi lasku.** $E = 0.5\,\text{kW}\cdot 8760\,\text{h} = 4380\,\text{kWh}$ and $E = 4380\cdot 3.6\cdot10^{6}\,\text{J} = 1.58\cdot10^{10}\,\text{J}$. The factor $1.6$ is below $3$, so the order of magnitude is $10^{10}\,\text{J}$.
+**Tarkempi lasku.** $E = Pt$ gives $E = 4380\,\text{kWh}$.
+
+With the conversion $E = 1.58\cdot10^{10}\,\text{J}$. The factor $1.6$ is below $3$, so the order of magnitude is $10^{10}\,\text{J}$.
 
 **Vastaus:** $10^{10}\,\text{J}$.
 

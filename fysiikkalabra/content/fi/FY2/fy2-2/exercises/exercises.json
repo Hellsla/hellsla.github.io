@@ -160,7 +160,7 @@
       "choices": [
         {
           "text": "$10^{4}\\,\\text{J}$",
-          "feedback": "Virhe: kilokalori luettiin kaloriksi, jolloin kerroin $1000$ unohtui. Silloin $2000\\,\\text{cal} \\cdot 4{,}1868\\,\\text{J/cal} \\approx 8{,}4\\cdot10^{3}\\,\\text{J}$. Päivän ruoka ei vastaa edes yhtä pientä akkua."
+          "feedback": "Virhe: kilokalori luettiin kaloriksi, jolloin kerroin $1000$ unohtui. Silloin $2000\\,\\text{cal}$ antaa vain $E \\approx 8{,}4\\cdot10^{3}\\,\\text{J}$. Päivän ruoka ei vastaa edes yhtä pientä akkua."
         },
         {
           "text": "$10^{6}\\,\\text{J}$",

@@ -134,7 +134,7 @@
         },
         {
           "text": "$10^{6}\\,\\text{MJ}$",
-          "feedback": "Virhe: massa on sijoitettu grammoina ($37\\,500\\,\\text{g}$), vaikka lämpöarvo on megajoulea kilogrammaa kohti, jolloin $E = 43{,}4\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 37\\,500 \\approx 1{,}6 \\cdot 10^{6}\\,\\text{MJ}$. Massa on sijoitettava kilogrammoina."
+          "feedback": "Virhe: massa on sijoitettu grammoina ($37\\,500\\,\\text{g}$), vaikka lämpöarvo on megajoulea kilogrammaa kohti, jolloin $E \\approx 1{,}6 \\cdot 10^{6}\\,\\text{MJ}$. Massa on sijoitettava kilogrammoina."
         }
       ]
     }

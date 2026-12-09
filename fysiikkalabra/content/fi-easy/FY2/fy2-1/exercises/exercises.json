@@ -178,7 +178,7 @@
       "choices": [
         {
           "text": "$10^{5}\\,\\text{J}$",
-          "feedback": "Virhe: lämpöarvo on luettu yksikössä $\\text{kJ/kg}$ eikä $\\text{MJ/kg}$. Silloin $E = 16{,}2\\,\\text{kJ/kg} \\cdot 4\\,\\text{kg} = 6{,}5 \\cdot 10^{4}\\,\\text{J}$. Taulukossa yksikkö on $\\text{MJ/kg}$, ja $1\\,\\text{MJ} = 10^{6}\\,\\text{J}$."
+          "feedback": "Virhe: lämpöarvo on luettu yksikössä $\\text{kJ/kg}$ eikä $\\text{MJ/kg}$. Silloin $E \\approx 6{,}5 \\cdot 10^{4}\\,\\text{J}$. Taulukossa yksikkö on $\\text{MJ/kg}$, ja $1\\,\\text{MJ} = 10^{6}\\,\\text{J}$."
         },
         {
           "text": "$10^{7}\\,\\text{J}$",
@@ -186,12 +186,12 @@
         },
         {
           "text": "$10^{8}\\,\\text{J}$",
-          "feedback": "Oikein: yksi halko painaa noin $1\\,\\text{kg}$, joten $m \\approx 4\\,\\text{kg}$. Silloin $E = Hm \\approx 16{,}2 \\cdot 10^{6}\\,\\text{J/kg} \\cdot 4\\,\\text{kg} \\approx 6 \\cdot 10^{7}\\,\\text{J}$, eli noin sata miljoonaa joulea.",
+          "feedback": "Oikein: yksi halko painaa noin $1\\,\\text{kg}$, joten $m \\approx 4\\,\\text{kg}$. Silloin $E = Hm \\approx 6 \\cdot 10^{7}\\,\\text{J}$, eli noin sata miljoonaa joulea.",
           "correct": true
         },
         {
           "text": "$10^{9}\\,\\text{J}$",
-          "feedback": "Virhe: yhden halon massaksi on arvioitu $10\\,\\text{kg}$. Silloin $m = 40\\,\\text{kg}$ ja $E = 16{,}2\\,\\text{MJ/kg} \\cdot 40\\,\\text{kg} \\approx 6{,}5 \\cdot 10^{8}\\,\\text{J}$. Takkaan sopiva halko painaa noin $1\\,\\text{kg}$, ei kymmentä kilogrammaa."
+          "feedback": "Virhe: yhden halon massaksi on arvioitu $10\\,\\text{kg}$. Silloin $m = 40\\,\\text{kg}$ ja $E \\approx 6{,}5 \\cdot 10^{8}\\,\\text{J}$. Takkaan sopiva halko painaa noin $1\\,\\text{kg}$, ei kymmentä kilogrammaa."
         }
       ]
     }

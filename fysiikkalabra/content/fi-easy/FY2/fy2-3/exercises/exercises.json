@@ -328,7 +328,7 @@
         },
         {
           "text": "$10^{2}\\,\\text{W}$",
-          "feedback": "Oikein: $P = \\tfrac{\\Delta E}{\\Delta t} = \\tfrac{1{,}0\\cdot10^{7}\\,\\text{J}}{86\\,400\\,\\text{s}} = 1{,}2\\cdot10^{2}\\,\\text{W}$, noin yhden kirkkaan lampun teho.",
+          "feedback": "Oikein: $P = \\tfrac{\\Delta E}{\\Delta t}$ antaa $P = 1{,}2\\cdot10^{2}\\,\\text{W}$, noin yhden kirkkaan lampun teho.",
           "correct": true
         },
         {

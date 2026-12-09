@@ -178,7 +178,7 @@
       "choices": [
         {
           "text": "$10^{5}\\,\\text{J}$",
-          "feedback": "Mistake: the heating value has been read in $\\text{kJ/kg}$ instead of $\\text{MJ/kg}$, which gives $E = 16.2\\,\\text{kJ/kg} \\cdot 4\\,\\text{kg} = 6.5 \\cdot 10^{4}\\,\\text{J}$. The table unit is $\\text{MJ/kg}$, and $1\\,\\text{MJ} = 10^{6}\\,\\text{J}$."
+          "feedback": "Mistake: the heating value has been read in $\\text{kJ/kg}$ instead of $\\text{MJ/kg}$, which gives $E \\approx 6.5 \\cdot 10^{4}\\,\\text{J}$. The table unit is $\\text{MJ/kg}$, and $1\\,\\text{MJ} = 10^{6}\\,\\text{J}$."
         },
         {
           "text": "$10^{7}\\,\\text{J}$",
@@ -186,12 +186,12 @@
         },
         {
           "text": "$10^{8}\\,\\text{J}$",
-          "feedback": "Correct: a log has a mass of about $1\\,\\text{kg}$, so $m \\approx 4\\,\\text{kg}$ and $E = Hm \\approx 16.2 \\cdot 10^{6}\\,\\text{J/kg} \\cdot 4\\,\\text{kg} \\approx 6 \\cdot 10^{7}\\,\\text{J}$, about a hundred million joules.",
+          "feedback": "Correct: a log has a mass of about $1\\,\\text{kg}$, so $m \\approx 4\\,\\text{kg}$ and $E = Hm \\approx 6 \\cdot 10^{7}\\,\\text{J}$, about a hundred million joules.",
           "correct": true
         },
         {
           "text": "$10^{9}\\,\\text{J}$",
-          "feedback": "Mistake: the mass of one log has been estimated as $10\\,\\text{kg}$, which gives $m = 40\\,\\text{kg}$ and $E = 16.2\\,\\text{MJ/kg} \\cdot 40\\,\\text{kg} \\approx 6.5 \\cdot 10^{8}\\,\\text{J}$. A log that fits a fireplace has a mass of about $1\\,\\text{kg}$, not ten kilograms."
+          "feedback": "Mistake: the mass of one log has been estimated as $10\\,\\text{kg}$, which gives $m = 40\\,\\text{kg}$ and $E \\approx 6.5 \\cdot 10^{8}\\,\\text{J}$. A log that fits a fireplace has a mass of about $1\\,\\text{kg}$, not ten kilograms."
         }
       ]
     }

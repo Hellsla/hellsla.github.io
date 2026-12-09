@@ -282,7 +282,7 @@ $$, so $E_\text{food} = 10.35\,\text{MJ}$. The use is $E_\text{use} = 10.2\,\tex
 
 **Estimate in your head.** $N \approx 2\cdot10^{6}$ and $1\,\text{cal} \approx 4\,\text{J}$ give $E \approx 8\cdot10^{6}\,\text{J}$. The factor $8$ is above $3$, so the order of magnitude is $10^{7}\,\text{J}$.
 
-**Closer calculation.** $N = 1000 \cdot 2000 = 2\,000\,000$ and $E = 2\,000\,000 \cdot 4.1868\,\text{J} = 8.37\cdot10^{6}\,\text{J}$, that is $8.4\cdot10^{6}\,\text{J}$. The factor $8.4$ is above $3$, so the order of magnitude is $10^{7}\,\text{J}$.
+**Closer calculation.** The number of calories is $N = 2\,000\,000$. The energy is $E = N \cdot 4.1868\,\text{J}$, so $E = 8.37\cdot10^{6}\,\text{J}$, that is $8.4\cdot10^{6}\,\text{J}$. The factor $8.4$ is above $3$, so the order of magnitude is $10^{7}\,\text{J}$.
 
 **Answer:** $10^{7}\,\text{J}$.
 

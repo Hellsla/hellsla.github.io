@@ -382,27 +382,27 @@
       "choices": [
         {
           "text": "$10^{7}\\,\\text{J}$",
-          "feedback": "Tämä syntyy, jos kilowattitunti muunnetaan jouleiksi arvolla $3600\\,\\text{J}$ eli kilo unohtuu. Silloin $4380\\,\\text{kWh} \\cdot 3600\\,\\tfrac{\\text{J}}{\\text{kWh}} = 1{,}6\\cdot10^{7}\\,\\text{J}$. Oikea kerroin on $1\\,\\text{kWh} = 1000\\,\\text{W}\\cdot 3600\\,\\text{s} = 3{,}6\\cdot10^{6}\\,\\text{J}$."
+          "feedback": "Tämä syntyy, jos kilowattitunti muunnetaan jouleiksi arvolla $3600\\,\\text{J}$ eli kilo unohtuu. Silloin tulos on $1{,}6\\cdot10^{7}\\,\\text{J}$. Oikea kerroin on $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$, koska $1\\,\\text{kW} = 1000\\,\\text{W}$ ja $1\\,\\text{h} = 3600\\,\\text{s}$."
         },
         {
           "text": "$10^{9}\\,\\text{J}$",
-          "feedback": "Tämä syntyy, jos lasketaan vain kuukauden kulutus: $0{,}5\\,\\text{kW}\\cdot 730\\,\\text{h} = 365\\,\\text{kWh} = 1{,}3\\cdot10^{9}\\,\\text{J}$. Kysytty aika on kuitenkin koko vuosi, $8760\\,\\text{h}$, joka on yli $10$ kertaa pidempi."
+          "feedback": "Tämä syntyy, jos lasketaan vain kuukauden kulutus: Kuukaudessa on noin $730\\,\\text{h}$, joten $E = 365\\,\\text{kWh}$, ja tämä on $1{,}3\\cdot10^{9}\\,\\text{J}$. Kysytty aika on kuitenkin koko vuosi, $8760\\,\\text{h}$, joka on yli $10$ kertaa pidempi."
         },
         {
           "text": "$10^{10}\\,\\text{J}$",
-          "feedback": "Oikein: $E = Pt = 0{,}5\\,\\text{kW}\\cdot 8760\\,\\text{h} = 4380\\,\\text{kWh}$ ja $4380\\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 1{,}6\\cdot10^{10}\\,\\text{J}$.",
+          "feedback": "Oikein: $E = Pt$ antaa $4380\\,\\text{kWh}$, ja se on $1{,}6\\cdot10^{10}\\,\\text{J}$.",
           "correct": true
         },
         {
           "text": "$10^{11}\\,\\text{J}$",
-          "feedback": "Tämä syntyy, jos keskitehoksi otetaan $5\\,\\text{kW}$ eli kymmenkertainen teho. Silloin $E = 5\\,\\text{kW}\\cdot 8760\\,\\text{h} = 43\\,800\\,\\text{kWh} = 1{,}6\\cdot10^{11}\\,\\text{J}$. Keskiteho on kuitenkin $0{,}5\\,\\text{kW}$."
+          "feedback": "Tämä syntyy, jos keskitehoksi otetaan $5\\,\\text{kW}$ eli kymmenkertainen teho. Silloin $E = 43\\,800\\,\\text{kWh}$, ja se on $1{,}6\\cdot10^{11}\\,\\text{J}$. Keskiteho on kuitenkin $0{,}5\\,\\text{kW}$."
         }
       ],
       "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
       "reasons": [
         {
           "text": "Teho $0{,}5\\,\\text{kW}$ kerrotaan vuoden sekuntimäärällä $3{,}2\\cdot10^{7}\\,\\text{s}$ suoraan, ja tulos luetaan jouleiksi.",
-          "feedback": "Yksikkö jää huomaamatta: $0{,}5\\,\\text{kW}\\cdot 3{,}2\\cdot10^{7}\\,\\text{s} = 1{,}6\\cdot10^{7}\\,\\text{kJ}$, koska teho on kilowatteina. Jouleina tulos on $1{,}6\\cdot10^{10}\\,\\text{J}$, tuhatkertainen."
+          "feedback": "Yksikkö jää huomaamatta: tulo on $1{,}6\\cdot10^{7}\\,\\text{kJ}$, koska teho on kilowatteina. Jouleina tulos on $1{,}6\\cdot10^{10}\\,\\text{J}$, tuhatkertainen."
         },
         {
           "text": "Teho on $500\\,\\text{W}$ ja aika $8760\\,\\text{h}$, joten $E = Pt$ antaa kilowattitunteja. Ne muunnetaan jouleiksi kertoimella $3{,}6\\cdot10^{6}\\,\\text{J/kWh}$.",
@@ -411,7 +411,7 @@
         },
         {
           "text": "Kotitalouden teho voi olla hetkellä useita kilowatteja, joten keskitehoksi kelpaa $5\\,\\text{kW}$.",
-          "feedback": "Huipputeho ei ole keskiteho: useimmat laitteet ovat suurimman osan ajasta pois päältä. Tehosta $5\\,\\text{kW}$ tulisi vuodessa $43\\,800\\,\\text{kWh} = 1{,}6\\cdot10^{11}\\,\\text{J}$, kymmenkertainen määrä."
+          "feedback": "Huipputeho ei ole keskiteho: useimmat laitteet ovat suurimman osan ajasta pois päältä. Tehosta $5\\,\\text{kW}$ tulisi vuodessa $43\\,800\\,\\text{kWh}$ eli $1{,}6\\cdot10^{11}\\,\\text{J}$, kymmenkertainen määrä."
         },
         {
           "text": "Kilowattitunti on $3600\\,\\text{J}$, koska tunnissa on $3600\\,\\text{s}$, joten $4380\\,\\text{kWh}$ on $4380\\cdot 3600\\,\\text{J}$.",

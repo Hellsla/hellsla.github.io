@@ -372,13 +372,15 @@ Lisäksi: a) Kulutus on $262\,\text{MW}$ eli noin $2{,}3\,\%$ tuotantoa suurempi
 
 **Oletukset.** Keskiteho $P = 0{,}5\,\text{kW}$ on annettu. Vuoden pituus $t = 365\cdot 24\,\text{h} = 8760\,\text{h}$. Asuntojen keskiteho vaihtelee, joten laskenta kannattaa tehdä myös ääriarvoilla $P = 0{,}25\ldots0{,}9\,\text{kW}$ (pieni yhden hengen asunto ... suuri perhe, ei sähkölämmitystä).
 
-**Muunnos.** $1\,\text{kWh} = 1000\,\text{W}\cdot 3600\,\text{s} = 3{,}6\cdot10^{6}\,\text{J}$ (annettu tehtävässä).
+**Muunnos.** $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$ (annettu tehtävässä), koska $1\,\text{kW} = 1000\,\text{W}$ ja $1\,\text{h} = 3600\,\text{s}$.
 
 **Kaava symbolein.** $E = Pt$.
 
 **Arvio päässä.** $P \approx 0{,}5\,\text{kW}$ ja $t \approx 9000\,\text{h}$ antavat $E \approx 4500\,\text{kWh}$, ja $4500\cdot 3{,}6\cdot10^{6}\,\text{J} \approx 1{,}6\cdot10^{10}\,\text{J}$.
 
-**Tarkempi lasku.** $E = 0{,}5\,\text{kW}\cdot 8760\,\text{h} = 4380\,\text{kWh}$ ja $E = 4380\cdot 3{,}6\cdot10^{6}\,\text{J} = 1{,}58\cdot10^{10}\,\text{J}$. Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{10}\,\text{J}$.
+**Tarkempi lasku.** $E = Pt$ antaa $E = 4380\,\text{kWh}$.
+
+Muunnoksella $E = 1{,}58\cdot10^{10}\,\text{J}$. Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{10}\,\text{J}$.
 
 **Vastaus:** $10^{10}\,\text{J}$.
 

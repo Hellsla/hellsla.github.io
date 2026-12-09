@@ -382,27 +382,27 @@
       "choices": [
         {
           "text": "$10^{7}\\,\\text{J}$",
-          "feedback": "This comes from converting a kilowatt-hour to joules with $3600\\,\\text{J}$, forgetting the kilo. Then $4380\\,\\text{kWh} \\cdot 3600\\,\\tfrac{\\text{J}}{\\text{kWh}} = 1.6\\cdot10^{7}\\,\\text{J}$. The right factor is $1\\,\\text{kWh} = 1000\\,\\text{W}\\cdot 3600\\,\\text{s} = 3.6\\cdot10^{6}\\,\\text{J}$."
+          "feedback": "This comes from converting a kilowatt-hour to joules with $3600\\,\\text{J}$, forgetting the kilo. Then the result is $1.6\\cdot10^{7}\\,\\text{J}$. The right factor is $1\\,\\text{kWh} = 3.6\\cdot10^{6}\\,\\text{J}$, because $1\\,\\text{kW} = 1000\\,\\text{W}$ and $1\\,\\text{h} = 3600\\,\\text{s}$."
         },
         {
           "text": "$10^{9}\\,\\text{J}$",
-          "feedback": "This comes from calculating only one month: $0.5\\,\\text{kW}\\cdot 730\\,\\text{h} = 365\\,\\text{kWh} = 1.3\\cdot10^{9}\\,\\text{J}$. But the time asked is the whole year, $8760\\,\\text{h}$, more than $10$ times longer."
+          "feedback": "This comes from calculating only one month: it has about $730\\,\\text{h}$, so $E = 365\\,\\text{kWh}$, which is $1.3\\cdot10^{9}\\,\\text{J}$. But the time asked is the whole year, $8760\\,\\text{h}$, more than $10$ times longer."
         },
         {
           "text": "$10^{10}\\,\\text{J}$",
-          "feedback": "Correct: $E = Pt = 0.5\\,\\text{kW}\\cdot 8760\\,\\text{h} = 4380\\,\\text{kWh}$ and $4380\\cdot 3.6\\cdot10^{6}\\,\\text{J} = 1.6\\cdot10^{10}\\,\\text{J}$.",
+          "feedback": "Correct: $E = Pt$ gives $4380\\,\\text{kWh}$, and that is $1.6\\cdot10^{10}\\,\\text{J}$.",
           "correct": true
         },
         {
           "text": "$10^{11}\\,\\text{J}$",
-          "feedback": "This comes from taking $5\\,\\text{kW}$ as the mean power, ten times too much. Then $E = 5\\,\\text{kW}\\cdot 8760\\,\\text{h} = 43\\,800\\,\\text{kWh} = 1.6\\cdot10^{11}\\,\\text{J}$. But the mean power is $0.5\\,\\text{kW}$."
+          "feedback": "This comes from taking $5\\,\\text{kW}$ as the mean power, ten times too much. Then $E = 43\\,800\\,\\text{kWh}$, and that is $1.6\\cdot10^{11}\\,\\text{J}$. But the mean power is $0.5\\,\\text{kW}$."
         }
       ],
       "reason_prompt": "Which reasoning produces your answer?",
       "reasons": [
         {
           "text": "The power $0.5\\,\\text{kW}$ is multiplied directly by the number of seconds in a year, $3.2\\cdot10^{7}\\,\\text{s}$, and the result is read as joules.",
-          "feedback": "The unit is missed: $0.5\\,\\text{kW}\\cdot 3.2\\cdot10^{7}\\,\\text{s} = 1.6\\cdot10^{7}\\,\\text{kJ}$, because the power is in kilowatts. In joules the result is $1.6\\cdot10^{10}\\,\\text{J}$, a thousand times larger."
+          "feedback": "The unit is missed: the product is $1.6\\cdot10^{7}\\,\\text{kJ}$, because the power is in kilowatts. In joules the result is $1.6\\cdot10^{10}\\,\\text{J}$, a thousand times larger."
         },
         {
           "text": "The power is $500\\,\\text{W}$ and the time $8760\\,\\text{h}$, so $E = Pt$ gives kilowatt-hours. They are converted to joules with the factor $3.6\\cdot10^{6}\\,\\text{J/kWh}$.",
@@ -411,7 +411,7 @@
         },
         {
           "text": "A household's power can be several kilowatts at a moment, so $5\\,\\text{kW}$ is a fair mean power.",
-          "feedback": "A peak power is not a mean power: most devices are off most of the time. The power $5\\,\\text{kW}$ would give $43\\,800\\,\\text{kWh} = 1.6\\cdot10^{11}\\,\\text{J}$ in a year, ten times as much."
+          "feedback": "A peak power is not a mean power: most devices are off most of the time. The power $5\\,\\text{kW}$ would give $43\\,800\\,\\text{kWh}$ or $1.6\\cdot10^{11}\\,\\text{J}$ in a year, ten times as much."
         },
         {
           "text": "A kilowatt-hour is $3600\\,\\text{J}$ because an hour has $3600\\,\\text{s}$, so $4380\\,\\text{kWh}$ is $4380\\cdot 3600\\,\\text{J}$.",

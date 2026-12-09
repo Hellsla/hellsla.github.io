@@ -121,11 +121,11 @@ Statements 2 and 4 are false: energy is not used up, and thermal energy is part 
 
 **Estimate in your head.** $m \approx 4\,\text{kg}$ and $H \approx 16\,\text{MJ/kg}$ give $E \approx 64\,\text{MJ} \approx 6 \cdot 10^{7}\,\text{J}$, so about $10^{8}\,\text{J}$.
 
-**Closer calculation.** $m = 4 \cdot 1.0\,\text{kg} = 4.0\,\text{kg}$ and $E = 16.2\,\text{MJ/kg} \cdot 4.0\,\text{kg} = 64.8\,\text{MJ} = 6.5 \cdot 10^{7}\,\text{J}$. The factor $6.5$ is above $3$, so the order of magnitude is $10^{8}\,\text{J}$.
+**Closer calculation.** $m = 4 \cdot 1.0\,\text{kg} = 4.0\,\text{kg}$ and $E = 16.2\,\text{MJ/kg} \cdot 4.0\,\text{kg}$ The result is $E = 64.8\,\text{MJ}$, that is $6.5 \cdot 10^{7}\,\text{J}$. The factor $6.5$ is above $3$, so the order of magnitude is $10^{8}\,\text{J}$.
 
 **Answer:** $10^{8}\,\text{J}$.
 
-**Reasonableness:** With other masses ($0.8\ldots1.5\,\text{kg}$ per log) the result is $5.2 \cdot 10^{7}\ldots9.7 \cdot 10^{7}\,\text{J}$, always the same order of magnitude, $10^{8}\,\text{J}$. The value is sensible: $65\,\text{MJ}$ corresponds to about $65\,\text{MJ} : 43.4\,\text{MJ/kg} \approx 1.5\,\text{kg}$ of petrol, since the heating value of wood is clearly smaller than that of petrol.
+**Reasonableness:** With other masses ($0.8\ldots1.5\,\text{kg}$ per log) the result is $5.2 \cdot 10^{7}\ldots9.7 \cdot 10^{7}\,\text{J}$, always the same order of magnitude, $10^{8}\,\text{J}$. The value is sensible: $65\,\text{MJ}$ corresponds to about $1.5\,\text{kg}$ of petrol, whose heating value is $43.4\,\text{MJ/kg}$, since the heating value of wood is clearly smaller than that of petrol.
 
 ## fy2-1-L2-01
 **Given:** chemical energy released from the battery $E_\text{chem} = 3.00\,\text{kJ}$, kinetic energy of the scooter and rider $E_\text{k} = 2150\,\text{J}$

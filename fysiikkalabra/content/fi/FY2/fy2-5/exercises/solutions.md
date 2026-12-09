@@ -295,6 +295,6 @@ Arvio: bensiinissä on yli $40\,\text{MJ}$ kilogrammaa kohti mutta vain pieni m�
 
 **Arvio päässä.** $m \approx 50\,\textsf{l} \cdot 0{,}75\,\tfrac{\text{kg}}{\textsf{l}} \approx 40\,\text{kg}$ ja $H \approx 40\,\tfrac{\text{MJ}}{\text{kg}}$ antavat $E \approx 40 \cdot 40\,\text{MJ} = 1600\,\text{MJ}$, siis noin $10^{3}\,\text{MJ}$.
 
-**Tarkempi lasku.** $m = 0{,}75\,\tfrac{\text{kg}}{\textsf{l}} \cdot 50\,\textsf{l} = 37{,}5\,\text{kg}$ ja $E = 43{,}4\,\tfrac{\text{MJ}}{\text{kg}} \cdot 37{,}5\,\text{kg} = 1627{,}5\,\text{MJ}$, eli $1{,}6 \cdot 10^{3}\,\text{MJ}$. Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{MJ}$. Ääripäilläkin ($40\,\textsf{l}$ ja $0{,}72\,\tfrac{\text{kg}}{\textsf{l}}$: $1250\,\text{MJ}$; $60\,\textsf{l}$ ja $0{,}78\,\tfrac{\text{kg}}{\textsf{l}}$: $2031\,\text{MJ}$) suuruusluokka pysyy samana.
+**Tarkempi lasku.** $m = 0{,}75\,\tfrac{\text{kg}}{\textsf{l}} \cdot 50\,\textsf{l} = 37{,}5\,\text{kg}$ ja kaavaan $E = Hm$ sijoitus $H = 43{,}4\,\tfrac{\text{MJ}}{\text{kg}}$ ja $m = 37{,}5\,\text{kg}$ antaa $E = 1627{,}5\,\text{MJ}$, eli $1{,}6 \cdot 10^{3}\,\text{MJ}$. Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{MJ}$. Ääripäilläkin ($40\,\textsf{l}$ ja $0{,}72\,\tfrac{\text{kg}}{\textsf{l}}$: $1250\,\text{MJ}$; $60\,\textsf{l}$ ja $0{,}78\,\tfrac{\text{kg}}{\textsf{l}}$: $2031\,\text{MJ}$) suuruusluokka pysyy samana.
 
 **Vastaus:** $10^{3}\,\text{MJ}$.

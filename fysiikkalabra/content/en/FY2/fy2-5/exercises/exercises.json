@@ -134,7 +134,7 @@
         },
         {
           "text": "$10^{6}\\,\\text{MJ}$",
-          "feedback": "Error: the mass was substituted in grams ($37\\,500\\,\\text{g}$) although the heating value is in megajoules per kilogram, giving $E = 43.4\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 37\\,500 \\approx 1.6 \\cdot 10^{6}\\,\\text{MJ}$. The mass must be substituted in kilograms."
+          "feedback": "Error: the mass was substituted in grams ($37\\,500\\,\\text{g}$) although the heating value is in megajoules per kilogram, giving $E \\approx 1.6 \\cdot 10^{6}\\,\\text{MJ}$. The mass must be substituted in kilograms."
         }
       ]
     }

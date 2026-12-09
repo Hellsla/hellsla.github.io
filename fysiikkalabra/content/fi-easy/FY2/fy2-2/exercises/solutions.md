@@ -276,7 +276,7 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 
 **Arvio päässä.** $N \approx 2\cdot10^{6}$ ja $1\,\text{cal} \approx 4\,\text{J}$ antavat $E \approx 8\cdot10^{6}\,\text{J}$. Kerroin $8$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
 
-**Tarkempi lasku.** $N = 1000 \cdot 2000 = 2\,000\,000$ ja $E = 2\,000\,000 \cdot 4{,}1868\,\text{J} = 8{,}37\cdot10^{6}\,\text{J}$, eli $8{,}4\cdot10^{6}\,\text{J}$. Kerroin $8{,}4$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
+**Tarkempi lasku.** Kalorien lukumäärä on $N = 2\,000\,000$. Energia on $E = N \cdot 4{,}1868\,\text{J}$, joten $E = 8{,}37\cdot10^{6}\,\text{J}$, eli $8{,}4\cdot10^{6}\,\text{J}$. Kerroin $8{,}4$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
 
 **Vastaus:** $10^{7}\,\text{J}$.
 
