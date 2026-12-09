@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280">
+<path d="M80 45L82 54L91 56L82 58L80 67L78 58L69 56L78 54Z" fill="var(--kr-pink,#FCA5C7)" stroke="var(--kr-navy,#012169)" stroke-width="1.5"/> <path d="M560 41L562 48L569 50L562 52L560 59L558 52L551 50L558 48Z" fill="var(--kr-pink,#FCA5C7)" stroke="var(--kr-navy,#012169)" stroke-width="1.5"/> <path d="M330 32L332 38L338 40L332 42L330 48L328 42L322 40L328 38Z" fill="var(--kr-pink,#FCA5C7)" stroke="var(--kr-navy,#012169)" stroke-width="1.5"/> <path d="M590 133L591 139L597 140L591 141L590 147L589 141L583 140L589 139Z" fill="var(--kr-pink,#FCA5C7)" stroke="var(--kr-navy,#012169)" stroke-width="1.5"/> <path d="M40 143L41 149L47 150L41 151L40 157L39 151L33 150L39 149Z" fill="var(--kr-pink,#FCA5C7)" stroke="var(--kr-navy,#012169)" stroke-width="1.5"/>
+<g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round">
+<rect x="150" y="80" width="70" height="140" rx="4" fill="var(--kr-navy,#012169)"/><path d="M150 110H220M150 190H220" stroke="var(--kr-pink,#FCA5C7)"/>
+<rect x="230" y="60" width="80" height="160" rx="4" fill="var(--kr-pink,#FCA5C7)"/><path d="M250 90V190M270 90V190" stroke="var(--kr-navy,#012169)" stroke-width="3" fill="none"/>
+<rect x="320" y="100" width="64" height="120" rx="4" fill="var(--surface,#fff)"/><circle cx="352" cy="150" r="14" fill="var(--kr-pink,#FCA5C7)"/>
+<rect x="394" y="70" width="76" height="150" rx="4" fill="var(--kr-navy,#012169)"/><circle cx="414" cy="100" r="4" fill="var(--kr-pink,#FCA5C7)" stroke="none"/><circle cx="440" cy="130" r="4" fill="var(--kr-pink,#FCA5C7)" stroke="none"/><circle cx="420" cy="170" r="4" fill="var(--kr-pink,#FCA5C7)" stroke="none"/><circle cx="450" cy="195" r="4" fill="var(--kr-pink,#FCA5C7)" stroke="none"/>
+<path d="M120 220H500" fill="none"/>
+</g>
+<text x="320" y="258" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-weight="600" font-size="23" fill="var(--kr-navy,#012169)">Read · Discuss · Imagine</text>
+</svg>

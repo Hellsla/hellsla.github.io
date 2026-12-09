@@ -15,6 +15,14 @@
       "nav": "Mission Control",
       "blocks": [
         {
+          "type": "kuva",
+          "id": "hero",
+          "file": "mission-control.svg",
+          "wide": true,
+          "alt": "Drawing of a dotted flight path leaving Earth, passing the Moon and arriving at Mars. A small satellite circles Earth. The labels read Earth, Moon, Mars and Mission Control; a few stars fill the sky.",
+          "caption": "Mission Control: from Earth past the Moon towards Mars. This is the route your mission team plans, tests and reports on."
+        },
+        {
           "type": "pikavalikko",
           "title": "Where do I find?",
           "items": [
@@ -51,6 +59,19 @@
           ]
         },
         {
+          "type": "kuva",
+          "id": "rover-photo",
+          "file": "perseverance-selfie.webp",
+          "width": 1400,
+          "height": 1189,
+          "alt": "A six-wheeled Mars rover seen from above and the side, standing on pale, rocky orange ground. In front of it a rock outcrop has a circular patch where the surface has been ground away. The sky is a hazy salmon colour and the sun is low on the horizon.",
+          "caption": "A rover is a robot that does fieldwork where people cannot go yet. NASA's Perseverance took this self-portrait on Mars by combining 61 pictures.",
+          "credit": {
+            "text": "NASA's Perseverance Mars rover self-portrait at \"Lac de Charmes\", 11 March 2026. Image credit: NASA/JPL-Caltech/MSSS. Source: NASA, \"Perseverance Stuns in New Selfie\" (12 May 2026). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+            "url": "https://www.nasa.gov/image-article/perseverance-stuns-in-new-selfie/"
+          }
+        },
+        {
           "type": "kortit",
           "id": "create",
           "title": "What you will create",
@@ -69,6 +90,19 @@
               "text": "With a Finnish-American editorial team you make one shared English-language magazine: student research, experiment results, a critical look at technology, and stories set in 2040."
             }
           ]
+        },
+        {
+          "type": "kuva",
+          "id": "moon-photo",
+          "file": "orientale-basin.webp",
+          "width": 1100,
+          "height": 1100,
+          "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
+          "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. Lesson 2 compares such places with Earth.",
+          "credit": {
+            "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+            "url": "https://science.nasa.gov/resource/orientale-basin/"
+          }
         },
         {
           "type": "kortit",
@@ -97,6 +131,19 @@
               "href": "transatlantic-flight-plan.html#phase-4"
             }
           ]
+        },
+        {
+          "type": "kuva",
+          "id": "iss-photo",
+          "file": "iss-sts134.webp",
+          "width": 1041,
+          "height": 691,
+          "alt": "Aerial view of the International Space Station: a long horizontal truss with eight large brown solar panel wings, four on each side, and white radiator panels in the middle, above Earth's white clouds and dark land.",
+          "caption": "The International Space Station, a laboratory where crews from several countries work together in orbit. Teams on Earth keep it running.",
+          "credit": {
+            "text": "International Space Station photographed from Space Shuttle Endeavour (STS-134), 29 May 2011. Photo credit: NASA. Source: NASA, \"International Space Station\" (image article, 14 May 2015). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+            "url": "https://www.nasa.gov/image-article/international-space-station-18/"
+          }
         },
         {
           "type": "lista",
@@ -130,6 +177,13 @@
       "title": "Flight Plan",
       "lead": "All 16 lessons in order, each starting from one essential question. The lesson pages open here as they are finished.",
       "blocks": [
+        {
+          "type": "kuva",
+          "id": "flight-path",
+          "file": "flight-plan.svg",
+          "alt": "A winding dotted path with four stops. Stop I is Discover, lessons 1 to 5. Stop II is Design, lessons 6 to 9. Stop III is Innovate, lessons 10 to 12. Stop IV is Publish, lessons 13 to 16, and ends the path with a highlighted circle.",
+          "caption": "The flight plan in four phases, 16 lessons. Each phase ends with something you can show."
+        },
         {
           "type": "kortit",
           "id": "phase-1",
@@ -276,6 +330,13 @@
           ]
         },
         {
+          "type": "kuva",
+          "id": "missions-picture",
+          "file": "mission-pictograms.svg",
+          "alt": "Four pictograms in a grid. A: a dome habitat on the ground with the Moon beside it, labelled Startups. B: a satellite with two solar panels, labelled Satellites. C: a small rover with three wheels, labelled Ground robots. D: a screen showing a rising line graph, labelled AI control.",
+          "caption": "The four missions at a glance: A Moon and Mars startups, B satellites, C ground robots for disaster response, D AI-assisted mission control."
+        },
+        {
           "type": "kortit",
           "id": "mission-a",
           "title": "Mission A · Moon and Mars Startups",
@@ -352,6 +413,45 @@
             {
               "title": "D3 · Rules or AI?",
               "text": "Does a rule-based or an AI-assisted method allocate scarce resources better in a scenario?"
+            }
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "possible",
+          "title": "Possible projects (?)",
+          "lead": "Two ideas on top of the twelve core projects. They are possibilities, not part of the course. Nothing in the course or its assessment depends on them, and nothing here promises a place, a team or a date.",
+          "cards": [
+            {
+              "title": "Astro Pi (?)",
+              "text": "A programme run by ESA Education with the Raspberry Pi Foundation, in which young people write Python programs that run on Raspberry Pi computers on the International Space Station. Its two missions are called Mission Zero and Mission Space Lab. In this course it connects to Mission B: reading sensors and handling data."
+            },
+            {
+              "title": "CanSat (?)",
+              "text": "A project in which a team builds a satellite the size of a drink can. It stays a question mark: the course does not build a CanSat. It connects to Mission B: B1 is a payload that records data indoors, and a team could carry that idea further after the 16 lessons."
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "possible-note",
+          "title": "Before you plan on either",
+          "text": [
+            "Who may take part, how teams apply, the deadlines and the rules are set by the organisers and can change every year. Read the programme's own page before you plan anything. Dates and rules are not promised here."
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "possible-links",
+          "title": "Programme pages",
+          "links": [
+            {
+              "title": "Astro Pi: the European Astro Pi Challenge",
+              "url": "https://astro-pi.org/"
+            },
+            {
+              "title": "CanSat: ESA Education",
+              "url": "https://www.esa.int/Education/CanSat"
             }
           ]
         },
@@ -437,6 +537,13 @@
               "href": "#load"
             }
           ]
+        },
+        {
+          "type": "kuva",
+          "id": "books-picture",
+          "file": "book-club.svg",
+          "alt": "Four books of different heights standing in a row, with stars above them. The caption in the picture reads Read, Discuss, Imagine.",
+          "caption": "Space Literature Book Club: read one book together, then discuss it and imagine what comes next."
         },
         {
           "type": "kortit",
