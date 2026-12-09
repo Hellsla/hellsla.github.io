@@ -271,6 +271,57 @@
       "answer": 42.857,
       "unit": "%",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy3-15-L2-10",
+      "level": 2,
+      "text": "A condensing power plant burning hard coal produces electricity at an average power of $200\\,\\text{MW}$, and the efficiency of the whole plant is 0.400. The heating value of hard coal is $25\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (example value). What is the order of magnitude of the mass of coal the plant burns in a day? Choose the nearest value and justify your choice by calculating.",
+      "kind": [
+        "reasoning",
+        "model"
+      ],
+      "answer": "$10^{3}\\,\\text{t}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{2}\\,\\text{t}$",
+          "feedback": "This is the consumption of one hour, about $72\\,\\text{t}$. A day has $24\\,\\text{h} = 86\\,400\\,\\text{s}$, so the fuel power must be multiplied by $86\\,400\\,\\text{s}$, not $3600\\,\\text{s}$."
+        },
+        {
+          "text": "$10^{3}\\,\\text{t}$",
+          "correct": true,
+          "feedback": "Correct: the fuel power is $P_\\text{o} = P_\\text{s}/\\eta = 200\\,\\text{MW}/0.400 = 500\\,\\text{MW}$. In a day the energy used is $500\\,\\text{MW} \\cdot 86\\,400\\,\\text{s} \\approx 4.3 \\cdot 10^{13}\\,\\text{J}$ and the coal is $m = E/H \\approx 1.7 \\cdot 10^{6}\\,\\text{kg} \\approx 1700\\,\\text{t}$. The number is closer to $10^{3}\\,\\text{t}$ than to $10^{4}\\,\\text{t}$, both linearly and on a power-of-ten scale."
+        },
+        {
+          "text": "$10^{4}\\,\\text{t}$",
+          "feedback": "This comes from reading the heating value as $2.5\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, a tenth of the true value. Then ten times as much coal would be needed, about $17\\,000\\,\\text{t}$. The heating value $25\\,\\tfrac{\\text{MJ}}{\\text{kg}} = 2.5 \\cdot 10^{7}\\,\\tfrac{\\text{J}}{\\text{kg}}$."
+        },
+        {
+          "text": "$10^{6}\\,\\text{t}$",
+          "feedback": "This comes from reading the heating value $25\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ a thousand times too small, in kilojoules instead of megajoules. A million tonnes a day would be absurd: it would take about $20\\,000$ train wagons a day, when a wagon holds $50\\,\\text{t}$."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "The mass of coal is $m = \\tfrac{P_\\text{s}t}{\\eta H}$, and over realistic ranges of efficiency and heating value the result stays in the same power of ten.",
+          "feedback": "Correct: with efficiency $0.350 \\ldots 0.450$ and heating value $22 \\ldots 28\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ the mass is about $1400\\,\\text{t} \\ldots 2200\\,\\text{t}$. It stays between $10^{3}\\,\\text{t}$ and $3 \\cdot 10^{3}\\,\\text{t}$, so the order of magnitude is $10^{3}\\,\\text{t}$.",
+          "correct": true
+        },
+        {
+          "text": "The mass of coal is $m = \\tfrac{P_\\text{s}t}{H}$, because efficiency only affects how much electricity is obtained.",
+          "feedback": "The waste heat is also energy of the coal. Leaving the efficiency out gives only $\\tfrac{200\\,\\text{MW} \\cdot 86\\,400\\,\\text{s}}{25\\,\\tfrac{\\text{MJ}}{\\text{kg}}} \\approx 690\\,\\text{t}$, too little. The order of magnitude would happen to be the same, but the reasoning is wrong."
+        },
+        {
+          "text": "The mass of coal is $m = \\tfrac{\\eta P_\\text{s}t}{H}$, because efficiency tells what fraction of the coal burns.",
+          "feedback": "Efficiency is not the fraction of coal that burns but the fraction of the fuel energy that becomes electricity, and $P_\\text{o} = P_\\text{s}/\\eta$. Multiplying would give about $280\\,\\text{t}$, although the fuel power must be larger than the electric power."
+        },
+        {
+          "text": "The result $1.7 \\cdot 10^{6}\\,\\text{kg}$ has the order of magnitude $10^{7}\\,\\text{kg}$, because a number is always rounded up.",
+          "feedback": "We round to the nearest power of ten, not up. The factor $1.7$ is closer to $1$ than to $10$, so the order of magnitude is $10^{6}\\,\\text{kg} = 10^{3}\\,\\text{t}$."
+        }
+      ]
     }
   ],
   "level3": [

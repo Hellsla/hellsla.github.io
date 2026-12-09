@@ -320,6 +320,57 @@
       "answer": 60,
       "unit": "mm",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy3-8-L2-11",
+      "level": 2,
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "text": "Teräksinen rautatiekisko on yhteensä $1\\,\\text{km}$ pitkä. Talven pakkasen ja kesän helteen lämpötilaero on noin $40\\,\\text{K}$. Pituuden muutos on $\\Delta l = \\alpha l_0 \\Delta T$, ja teräksen $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. Arvioi ensin päässä, minkä suuruusluokan verran kisko pitenee talvesta kesään. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "answer": "$10^{0}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, jos $\\Delta T$ jää pois: $\\Delta l = \\alpha l_0 = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\cdot 1000\\,\\text{m} = 0{,}012\\,\\text{m}$. Muutos on verrannollinen myös lämpötilan muutokseen."
+        },
+        {
+          "text": "$10^{-1}\\,\\text{m}$",
+          "feedback": "Virhe: lämpötilaero luetaan $4\\,\\text{K}$:ksi. Silloin $\\Delta l = 12 \\cdot 10^{-6} \\cdot 1000 \\cdot 4 = 0{,}048\\,\\text{m}$. Ero on kuitenkin $40\\,\\text{K}$, joten tulos on kymmenkertainen."
+        },
+        {
+          "text": "$10^{0}\\,\\text{m}$",
+          "feedback": "Oikein: $\\Delta l = \\alpha l_0 \\Delta T$ antaa $0{,}48\\,\\text{m}$, kerroin $4{,}8$ on yli $3$, joten suuruusluokka on $10^{0}\\,\\text{m}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{1}\\,\\text{m}$",
+          "feedback": "Virhe: $\\alpha$ luetaan potenssilla $10^{-5}$. Silloin $\\Delta l = 12 \\cdot 10^{-5} \\cdot 1000 \\cdot 40 = 4{,}8\\,\\text{m}$. Taulukon potenssi on $10^{-6}$, joten tulos on kymmenesosa tästä."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Pituuden muutos on verrannollinen alkupituuteen ja lämpötilan muutokseen, $\\Delta l = \\alpha l_0 \\Delta T$. Pituus on SI-yksikössä $1000\\,\\text{m}$.",
+          "feedback": "Oikein: $\\alpha$ kertoo pituuden osuuden kelvinillä, joten $\\Delta l$ on kolmen tekijän tulo.",
+          "correct": true
+        },
+        {
+          "text": "Teräs on jäykkää, joten kisko pysyy käytännössä saman mittaisena.",
+          "feedback": "Kisko laajenee: $\\Delta l \\approx 0{,}48\\,\\text{m}$. Siksi kiskojen väliin jätetään liikuntasaumoja."
+        },
+        {
+          "text": "Pituuden muutos riippuu vain aineesta, $\\Delta l = \\alpha \\Delta T$, ei kiskon pituudesta.",
+          "feedback": "Yksikkö paljastaa: $\\tfrac{1}{\\text{K}} \\cdot \\text{K}$ ei ole metri. Pidempi kisko pitenee enemmän."
+        },
+        {
+          "text": "Lämpötilaero muutetaan kelvineiksi lisäämällä $273$: $\\Delta T = 313\\,\\text{K}$.",
+          "feedback": "Muutos on sama kelvineinä ja celsiusasteina: $40\\,\\text{K}$. Luvulla $313\\,\\text{K}$ tulisi $3{,}8\\,\\text{m}$."
+        }
+      ]
     }
   ],
   "level3": [

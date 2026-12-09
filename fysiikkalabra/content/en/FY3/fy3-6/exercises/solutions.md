@@ -332,7 +332,7 @@ The cooling slows down because the power given out is directly proportional to t
 **Principle:** The heat needed to warm water is $Q = cm\Delta T$ when the water does not change state. An order-of-magnitude estimate needs only that the mass, the temperature change and the specific heat capacity are of the right power of ten.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
-**Assumptions.** A full bath holds about $150\,\text{l}$, that is $m = 150\,\text{kg}$ (given; a reasonable range is $120\ldots180\,\text{l}$). Tap water is at about $10\,{}^\circ\text{C}$ (range $8\ldots12\,{}^\circ\text{C}$) and the bath temperature is $38\,{}^\circ\text{C}$ (range $36\ldots40\,{}^\circ\text{C}$). The specific heat capacity is $c = 4.182\,\text{kJ/(kg}\cdot\text{K)}$ (given).
+**Assumptions.** A full bath holds about $150\,\textsf{l}$, that is $m = 150\,\text{kg}$ (given; a reasonable range is $120\ldots180\,\textsf{l}$). Tap water is at about $10\,{}^\circ\text{C}$ (range $8\ldots12\,{}^\circ\text{C}$) and the bath temperature is $38\,{}^\circ\text{C}$ (range $36\ldots40\,{}^\circ\text{C}$). The specific heat capacity is $c = 4.182\,\text{kJ/(kg}\cdot\text{K)}$ (given).
 
 **Formula in symbols.** $Q = cm\Delta T$, where $\Delta T = T_\text{final} - T_\text{initial}$.
 
@@ -342,7 +342,7 @@ The cooling slows down because the power given out is directly proportional to t
 
 **Answer:** $10^{7}\,\text{J}$.
 
-**Reasonableness:** With the extreme values ($120\,\text{l}$ and $\Delta T = 24\,\text{K}$, or $180\,\text{l}$ and $\Delta T = 32\,\text{K}$) the result is $1.2 \cdot 10^{7}\ldots2.4 \cdot 10^{7}\,\text{J}$, always the same order of magnitude, $10^{7}\,\text{J}$. The value is sensible: $17.6\,\text{MJ}$ is about $4.9\,\text{kWh}$, which a $3\,\text{kW}$ heater delivers in under two hours.
+**Reasonableness:** With the extreme values ($120\,\textsf{l}$ and $\Delta T = 24\,\text{K}$, or $180\,\textsf{l}$ and $\Delta T = 32\,\text{K}$) the result is $1.2 \cdot 10^{7}\ldots2.4 \cdot 10^{7}\,\text{J}$, always the same order of magnitude, $10^{7}\,\text{J}$. The value is sensible: $17.6\,\text{MJ}$ is about $4.9\,\text{kWh}$, which a three-kilowatt heater delivers in under two hours.
 
 ## fy3-6-L2-09
 **Given:** mass of copper $m = 3.0\,\text{kg}$, temperature $85\,{}^\circ\text{C} \to 25\,{}^\circ\text{C}$; $c$ from the figure

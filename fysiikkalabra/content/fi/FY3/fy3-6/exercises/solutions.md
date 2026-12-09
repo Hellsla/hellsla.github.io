@@ -323,7 +323,7 @@ Jäähtyminen hidastuu, koska luovutettu teho on verrannollinen lämpötilaeroon
 **Periaate:** Veden lämmittämiseen tarvittava lämpömäärä on $Q = cm\Delta T$, kun vesi ei vaihda olomuotoa. Suuruusluokan arvioimiseen riittää, että massa, lämpötilan muutos ja ominaislämpökapasiteetti ovat oikeaa kymmenpotenssia.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
-**Oletukset.** Täyden ammeen vesimäärä on noin $150\,\text{l}$ eli $m = 150\,\text{kg}$ (annettu; järkevä väli $120\ldots180\,\text{l}$). Hanaveden lämpötila on noin $10\,{}^\circ\text{C}$ (väli $8\ldots12\,{}^\circ\text{C}$) ja kylpylämpötila $38\,{}^\circ\text{C}$ (väli $36\ldots40\,{}^\circ\text{C}$). Ominaislämpökapasiteetti on $c = 4{,}182\,\text{kJ/(kg}\cdot\text{K)}$ (annettu).
+**Oletukset.** Täyden ammeen vesimäärä on noin $150\,\textsf{l}$ eli $m = 150\,\text{kg}$ (annettu; järkevä väli $120\ldots180\,\textsf{l}$). Hanaveden lämpötila on noin $10\,{}^\circ\text{C}$ (väli $8\ldots12\,{}^\circ\text{C}$) ja kylpylämpötila $38\,{}^\circ\text{C}$ (väli $36\ldots40\,{}^\circ\text{C}$). Ominaislämpökapasiteetti on $c = 4{,}182\,\text{kJ/(kg}\cdot\text{K)}$ (annettu).
 
 **Kaava symbolein.** $Q = cm\Delta T$, missä $\Delta T = T_\text{loppu} - T_\text{alku}$.
 
@@ -333,7 +333,7 @@ Jäähtyminen hidastuu, koska luovutettu teho on verrannollinen lämpötilaeroon
 
 **Vastaus:** $10^{7}\,\text{J}$.
 
-**Järkevyys:** Ääriarvoilla ($120\,\text{l}$ ja $\Delta T = 24\,\text{K}$ tai $180\,\text{l}$ ja $\Delta T = 32\,\text{K}$) tulos on $1{,}2 \cdot 10^{7}\ldots2{,}4 \cdot 10^{7}\,\text{J}$, eli aina sama suuruusluokka $10^{7}\,\text{J}$. Tulos on järkevä: $17{,}6\,\text{MJ}$ on noin $4{,}9\,\text{kWh}$, ja kolmen kilowatin lämmitin tuottaa sen alle kahdessa tunnissa.
+**Järkevyys:** Ääriarvoilla ($120\,\textsf{l}$ ja $\Delta T = 24\,\text{K}$ tai $180\,\textsf{l}$ ja $\Delta T = 32\,\text{K}$) tulos on $1{,}2 \cdot 10^{7}\ldots2{,}4 \cdot 10^{7}\,\text{J}$, eli aina sama suuruusluokka $10^{7}\,\text{J}$. Tulos on järkevä: $17{,}6\,\text{MJ}$ on noin $4{,}9\,\text{kWh}$, ja kolmen kilowatin lämmitin tuottaa sen alle kahdessa tunnissa.
 
 ## fy3-6-L2-09
 **Annettu:** kuparin massa $m = 3{,}0\,\text{kg}$, lämpötila $85\,{}^\circ\text{C} \to 25\,{}^\circ\text{C}$; kuvasta $c$

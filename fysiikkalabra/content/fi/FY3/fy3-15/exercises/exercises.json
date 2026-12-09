@@ -301,6 +301,26 @@
           "text": "$10^{6}\\,\\text{t}$",
           "feedback": "Tulos syntyy, kun lämpöarvo $25\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ luetaan tuhat kertaa pienemmäksi, kilojouleina eikä megajouleina. Miljoona tonnia vuorokaudessa olisi järjetön määrä: sitä kuljettaisi noin $20\\,000$ junavaunua päivässä, kun vaunuun mahtuu $50\\,\\text{t}$."
         }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Hiilen massa on $m = \\tfrac{P_\\text{s}t}{\\eta H}$, ja hyötysuhteen ja lämpöarvon realistisilla vaihteluväleillä tulos pysyy samassa kymmenpotenssissa.",
+          "feedback": "Oikein: kun hyötysuhde on $0{,}350 \\ldots 0{,}450$ ja lämpöarvo $22 \\ldots 28\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, massa on noin $1400\\,\\text{t} \\ldots 2200\\,\\text{t}$. Tulos pysyy lukujen $10^{3}\\,\\text{t}$ ja $3 \\cdot 10^{3}\\,\\text{t}$ välissä, joten suuruusluokka on $10^{3}\\,\\text{t}$.",
+          "correct": true
+        },
+        {
+          "text": "Hiilen massa on $m = \\tfrac{P_\\text{s}t}{H}$, koska hyötysuhde vaikuttaa vain siihen, kuinka paljon sähköä saadaan.",
+          "feedback": "Hukkalämpö on myös hiilen energiaa. Kun hyötysuhde jätetään pois, hiiltä saadaan vain $\\tfrac{200\\,\\text{MW} \\cdot 86\\,400\\,\\text{s}}{25\\,\\tfrac{\\text{MJ}}{\\text{kg}}} \\approx 690\\,\\text{t}$, eli liian vähän. Suuruusluokka olisi sattumalta sama, mutta perustelu on väärä."
+        },
+        {
+          "text": "Hiilen massa on $m = \\tfrac{\\eta P_\\text{s}t}{H}$, koska hyötysuhde kertoo, kuinka suuri osa hiilestä palaa.",
+          "feedback": "Hyötysuhde ei kerro palavan hiilen osuutta vaan sähkön osuutta polttoaineen energiasta, ja $P_\\text{o} = P_\\text{s}/\\eta$. Kertominen antaisi noin $280\\,\\text{t}$, vaikka polttoainetehon on oltava suurempi kuin sähkötehon."
+        },
+        {
+          "text": "Tulos $1{,}7 \\cdot 10^{6}\\,\\text{kg}$ on suuruusluokaltaan $10^{7}\\,\\text{kg}$, koska luku pyöristetään aina ylöspäin.",
+          "feedback": "Pyöristetään lähimpään kymmenpotenssiin, ei ylöspäin. Kerroin $1{,}7$ on lähempänä lukua $1$ kuin lukua $10$, joten suuruusluokka on $10^{6}\\,\\text{kg} = 10^{3}\\,\\text{t}$."
+        }
       ]
     }
   ],

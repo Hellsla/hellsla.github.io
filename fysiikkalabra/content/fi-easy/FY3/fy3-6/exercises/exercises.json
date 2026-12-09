@@ -103,7 +103,7 @@
     {
       "id": "fy3-6-L1-10",
       "level": 1,
-      "text": "Täyteen laskettuun ammeeseen mahtuu vettä noin $150\\,\\text{l}$. Yksi litra vettä on massaltaan $1\\,\\text{kg}$. Vesi lämpenee hanan kylmästä vedestä, jonka lämpötila on noin $10\\,{}^\\circ\\text{C}$, kylpylämpötilaan $38\\,{}^\\circ\\text{C}$. Veden ominaislämpökapasiteetti on $c = 4{,}182\\,\\text{kJ/(kg}\\cdot\\text{K)}$ (MAFY-taulukko, annettu). Lämpömäärä on $Q = cm\\Delta T$.\n\nArvioi ensin päässä, minkä suuruusluokan lämpömäärä veden lämmittämiseen tarvitaan.",
+      "text": "Täyteen laskettuun ammeeseen mahtuu vettä noin $150\\,\\textsf{l}$. Yksi litra vettä on massaltaan $1\\,\\text{kg}$. Vesi lämpenee hanan kylmästä vedestä, jonka lämpötila on noin $10\\,{}^\\circ\\text{C}$, kylpylämpötilaan $38\\,{}^\\circ\\text{C}$. Veden ominaislämpökapasiteetti on $c = 4{,}182\\,\\text{kJ/(kg}\\cdot\\text{K)}$ (MAFY-taulukko, annettu). Lämpömäärä on $Q = cm\\Delta T$.\n\nArvioi ensin päässä, minkä suuruusluokan lämpömäärä veden lämmittämiseen tarvitaan.",
       "kind": [
         "model",
         "reasoning"
@@ -114,11 +114,11 @@
       "choices": [
         {
           "text": "$10^{5}\\,\\text{J}$",
-          "feedback": "Virhe: veden massaksi on laskettu $1{,}5\\,\\text{kg}$, koska $150\\,\\text{l}$ on jaettu sadalla. Silloin $Q \\approx 1{,}8 \\cdot 10^{5}\\,\\text{J}$. Täydessä ammeessa on $150\\,\\text{kg}$ vettä."
+          "feedback": "Virhe: veden massaksi on laskettu $1{,}5\\,\\text{kg}$, koska $150\\,\\textsf{l}$ on jaettu sadalla. Silloin $Q \\approx 1{,}8 \\cdot 10^{5}\\,\\text{J}$. Täydessä ammeessa on $150\\,\\text{kg}$ vettä."
         },
         {
           "text": "$10^{6}\\,\\text{J}$",
-          "feedback": "Virhe: veden määräksi on arvioitu $15\\,\\text{l}$, vaikka täydessä ammeessa on $150\\,\\text{l}$. Silloin $Q \\approx 1{,}8 \\cdot 10^{6}\\,\\text{J}$. Vettä on kymmenkertainen määrä. Siksi lämpömääräkin on kymmenkertainen."
+          "feedback": "Virhe: veden määräksi on arvioitu $15\\,\\textsf{l}$, vaikka täydessä ammeessa on $150\\,\\textsf{l}$. Silloin $Q \\approx 1{,}8 \\cdot 10^{6}\\,\\text{J}$. Vettä on kymmenkertainen määrä. Siksi lämpömääräkin on kymmenkertainen."
         },
         {
           "text": "$10^{7}\\,\\text{J}$",

@@ -318,6 +318,57 @@
       "answer": 1529,
       "unit": "kg/m³",
       "tolerance": 0.04
+    },
+    {
+      "id": "fy3-4-L2-09",
+      "level": 2,
+      "text": "Ilmakehä painaa jokaista pintaa ilmanpaineella. Kämmen on vaakasuorassa, ja sen pinta-ala on noin $100\\,\\text{cm}^2$. Paine on voima jaettuna pinta-alalla, $p = F/A$. Arvioi ensin päässä, minkä suuruusluokan voimalla ilmakehä painaa kämmenen päältä. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{N}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{1}\\,\\text{N}$",
+          "feedback": "Virhe: pinta-ala on muunnettu väärin, $100\\,\\text{cm}^2 = 10^{-4}\\,\\text{m}^2$. Silloin $F = pA = 1{,}01\\cdot10^{5}\\,\\text{Pa}\\cdot10^{-4}\\,\\text{m}^2 = 10\\,\\text{N}$. Oikein $100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$."
+        },
+        {
+          "text": "$10^{3}\\,\\text{N}$",
+          "feedback": "Oikein: $F = pA = 1{,}01\\cdot10^{5}\\,\\text{Pa}\\cdot0{,}010\\,\\text{m}^2 = 1{,}0\\cdot10^{3}\\,\\text{N}$, noin sadan kilon massan paino.",
+          "correct": true
+        },
+        {
+          "text": "$10^{5}\\,\\text{N}$",
+          "feedback": "Virhe: pinta-alaksi on otettu $1\\,\\text{m}^2$, kun $100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$. Silloin $F = 1{,}01\\cdot10^{5}\\,\\text{N}$, sata kertaa liikaa."
+        },
+        {
+          "text": "$10^{7}\\,\\text{N}$",
+          "feedback": "Virhe: voima on laskettu jakamalla, $F = p/A = \\tfrac{1{,}01\\cdot10^{5}}{0{,}010} = 1{,}0\\cdot10^{7}$. Kaavasta $p = F/A$ seuraa $F = pA$."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Paine on voima jaettuna pinta-alalla, joten $F = p/A$.",
+          "feedback": "Väärin: $p = F/A$ antaa $F = pA$. Jakaminen antaisi $1{,}0\\cdot10^{7}$ yksikössä Pa/m², joka ei ole voima."
+        },
+        {
+          "text": "Voima on $F = pA$, kun ilmanpaine on $101\\,\\text{kPa}$ ja $A = 100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$.",
+          "feedback": "Oikein: paine kerrotaan pinta-alalla, ja pinta-ala muunnetaan neliömetreiksi.",
+          "correct": true
+        },
+        {
+          "text": "Ilma on kevyttä, joten voima on kämmenen painon luokkaa.",
+          "feedback": "Ilmanpaine on silti $1{,}0\\cdot10^{5}\\,\\text{Pa}$, joten voima on $pA\\approx10^{3}\\,\\text{N}$, ei kämmenen painon luokkaa."
+        },
+        {
+          "text": "Kämmenen pinta-ala on noin $1\\,\\text{m}^2$, joten $F = pA \\approx 10^{5}\\,\\text{N}$.",
+          "feedback": "Kämmen on pieni: $100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$. Voima olisi $1{,}0\\cdot10^{5}\\,\\text{N}$ eli sata kertaa liikaa."
+        }
+      ]
     }
   ],
   "level3": [
