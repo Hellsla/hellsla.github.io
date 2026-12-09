@@ -196,7 +196,8 @@
             },
             {
               "title": "Lesson 2 · Living Beyond Earth",
-              "text": "Essential question: What would humans need to survive on the Moon or Mars?"
+              "text": "Essential question: What would humans need to survive on the Moon or Mars?",
+              "href": "transatlantic-lesson-2.html"
             },
             {
               "title": "Lesson 3 · Satellites: Eyes in the Sky",
@@ -658,6 +659,453 @@
             {
               "title": "Mission Control",
               "href": "TSC.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-lesson-2.html",
+      "nav": "Lesson 2",
+      "title": "Lesson 2 · Living Beyond Earth",
+      "lead": "What would humans need to survive on the Moon or Mars? Compare three worlds, find out what a body needs and learn how insulation works.",
+      "blocks": [
+        {
+          "type": "kuva",
+          "id": "worlds",
+          "file": "three-worlds.svg",
+          "alt": "Three circles drawn to scale: Earth is the largest, Mars about half as wide as Earth and the Moon about a quarter. Under each, its surface gravity: 9.81 metres per second squared on Earth, 1.62 on the Moon and 3.71 on Mars.",
+          "caption": "Figure 1. The three places you compare today, drawn to the same scale. The radii are $6371\\,\\text{km}$ (Earth), $1737\\,\\text{km}$ (Moon) and $3390\\,\\text{km}$ (Mars). Source: NASA planetary fact sheets."
+        },
+        {
+          "type": "teksti",
+          "id": "question",
+          "title": "Essential question",
+          "text": [
+            "What would humans need to survive on the Moon or Mars?",
+            "Today you compare three places, find out what a human body needs, and learn how heat moves, so that you can design a habitat that keeps people alive. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $40\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The experiment and the habitat challenge come next, in the second part of this lesson page."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "activities",
+          "title": "Today's activities",
+          "lead": "Input · $20\\,\\text{min}$. Your task for this part: answer one question in three sentences.",
+          "ordered": true,
+          "items": [
+            "Explore the comparison table below and press the buttons to compare worlds ($8\\,\\text{min}$).",
+            "Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
+            "Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
+            "Choose one question from “Choose a question” at the end. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "objectives",
+          "title": "Learning objectives",
+          "lead": "By the end of this part you can:",
+          "items": [
+            "compare Earth, the Moon and Mars using gravity, air pressure, temperature and radiation, with numbers and units;",
+            "explain what a human needs to survive and which of these needs a habitat must provide;",
+            "name three ways heat moves and say which one insulation slows down;",
+            "describe an environment and justify a design decision in English, using comparing sentences."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "concepts",
+          "title": "Key concepts",
+          "lead": "Five ideas carry the lesson.",
+          "items": [
+            "Gravity sets your weight, not your mass.",
+            "Air pressure is a force on each square metre; a habitat has to hold its air in.",
+            "Radiation can harm cells; air, water and soil shield you.",
+            "Life support supplies air, water, food and a safe temperature.",
+            "Heat moves from hot to cold by conduction, convection or radiation."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "vocabulary",
+          "title": "Key vocabulary",
+          "caption": "Key words of the lesson with a meaning and an example sentence",
+          "head": [
+            "Word",
+            "What it means",
+            "Example"
+          ],
+          "rows": [
+            [
+              "atmosphere",
+              "the layer of gas around a planet",
+              "Mars has a thin atmosphere of carbon dioxide."
+            ],
+            [
+              "weight",
+              "the force of gravity on a body, in newtons",
+              "Your weight changes on the Moon, but your mass does not."
+            ],
+            [
+              "vacuum",
+              "space with almost no matter in it",
+              "There is almost a vacuum on the Moon's surface."
+            ],
+            [
+              "dose",
+              "how much radiation the body takes in; measured in sieverts (Sv)",
+              "The astronauts' dose is checked every day."
+            ],
+            [
+              "shielding",
+              "material that blocks radiation",
+              "Soil on the roof can work as shielding."
+            ],
+            [
+              "regolith",
+              "loose dust and broken rock on the surface of the Moon or Mars",
+              "Regolith could cover a habitat as shielding."
+            ],
+            [
+              "insulation",
+              "material that slows the flow of heat",
+              "Thick insulation keeps the habitat warm at night."
+            ],
+            [
+              "conduction",
+              "heat moving through touching matter",
+              "Heat leaves the cup by conduction through its wall."
+            ],
+            [
+              "convection",
+              "heat carried by a moving gas or liquid",
+              "Warm air rises by convection."
+            ]
+          ]
+        },
+        {
+          "type": "vertailu",
+          "id": "compare",
+          "title": "Earth, Moon and Mars compared",
+          "lead": "Which difference would be hardest for a habitat to handle? Look for it. The bars show each value as a share of the largest one in its row; the buttons show or hide a world.",
+          "head": [
+            "Earth",
+            "Moon",
+            "Mars"
+          ],
+          "rows": [
+            {
+              "label": "Surface gravity",
+              "cells": [
+                {
+                  "t": "$9.81\\,\\text{m/s}^2$",
+                  "rel": 1
+                },
+                {
+                  "t": "$1.62\\,\\text{m/s}^2$",
+                  "rel": 0.165
+                },
+                {
+                  "t": "$3.71\\,\\text{m/s}^2$",
+                  "rel": 0.378
+                }
+              ]
+            },
+            {
+              "label": "Air pressure at the surface",
+              "cells": [
+                {
+                  "t": "$101\\,\\text{kPa}$",
+                  "rel": 1
+                },
+                {
+                  "t": "$3\\cdot10^{-10}\\,\\text{Pa}$ (night)",
+                  "rel": 0
+                },
+                {
+                  "t": "$636\\,\\text{Pa}$",
+                  "rel": 0.0063
+                }
+              ]
+            },
+            {
+              "label": "Air",
+              "cells": [
+                "$78\\,\\%$ nitrogen, $21\\,\\%$ oxygen",
+                "almost none (a vacuum)",
+                "$95\\,\\%$ carbon dioxide, $0.16\\,\\%$ oxygen"
+              ]
+            },
+            {
+              "label": "Temperature",
+              "cells": [
+                "average $15\\,{}^\\circ\\text{C}$",
+                "equator: $-178\\,{}^\\circ\\text{C}$ to $117\\,{}^\\circ\\text{C}$",
+                "average $-59\\,{}^\\circ\\text{C}$"
+              ]
+            },
+            {
+              "label": "One day (sunrise to sunrise)",
+              "cells": [
+                "$24\\,\\text{h}$",
+                "$29.5$ Earth days",
+                "$24.7\\,\\text{h}$"
+              ]
+            },
+            {
+              "label": "Radiation dose",
+              "cells": [
+                {
+                  "t": "about $0.016\\,\\text{mSv/day}$ (all sources)",
+                  "rel": 0.012
+                },
+                {
+                  "t": "about $1.4\\,\\text{mSv/day}$",
+                  "rel": 1
+                },
+                {
+                  "t": "about $0.64\\,\\text{mSv/day}$",
+                  "rel": 0.467
+                }
+              ]
+            }
+          ],
+          "note": "Values from NASA's planetary fact sheets, rounded (gravity of Mars: the course value). The dose rates are indicative only: they come from different instruments in different years, and the Earth figure is a person's dose in Finland from all sources, mostly radon and medical examinations, so it does not measure radiation from space. Sources are listed at the end of the page."
+        },
+        {
+          "type": "teksti",
+          "id": "weight",
+          "title": "Weight changes, mass does not",
+          "text": [
+            "Your mass is the amount of matter in you, and it is the same everywhere. Your weight is the force of gravity on you. It depends on the world you stand on: $W = mg$, where $W$ is the weight in newtons, $m$ is the mass in kilograms and $g$ is the gravitational acceleration of that world.",
+            "For a person with $m = 70\\,\\text{kg}$, the weight on Mars is:",
+            "$$\\begin{aligned}W_\\text{Mars} &= m g_\\text{Mars}\\\\ &= 70\\,\\text{kg}\\cdot 3.71\\,\\text{m/s}^2\\\\ &= 260\\,\\text{N}\\end{aligned}$$",
+            "On Earth the same person weighs $687\\,\\text{N}$ and on the Moon $113\\,\\text{N}$. A jump would carry you much higher on the Moon, but your muscles and bones would also carry much less load. That is one reason scientists study how long stays in weak gravity affect the human body: for the Moon and Mars, this is not yet known."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-weight",
+          "file": "weight-70kg.svg",
+          "alt": "Bar chart of the weight of a person with a mass of 70 kilograms: 687 newtons on Earth, 260 newtons on Mars and 113 newtons on the Moon.",
+          "caption": "Figure 2. The weight of a person with a mass of $70\\,\\text{kg}$ on the three worlds. Bar length is proportional to the weight."
+        },
+        {
+          "type": "kortit",
+          "id": "needs",
+          "title": "What a human needs",
+          "lead": "Most items on this list are something a habitat or a suit has to supply. The air and water values are NASA planning figures for the International Space Station.",
+          "cards": [
+            {
+              "title": "Air",
+              "text": "A person uses about $0.8\\,\\text{kg}$ of oxygen a day and breathes out carbon dioxide, which must be removed. The air must also have enough pressure."
+            },
+            {
+              "title": "Water",
+              "text": "About $2.5\\,\\text{L}$ to drink every day, and about $3.5\\,\\text{L}$ to $4\\,\\text{L}$ in all for food, washing and cleaning. A base must recycle most of it."
+            },
+            {
+              "title": "Food and energy",
+              "text": "Food gives the body energy. The base needs electricity too, for pumps, lights, heating and computers."
+            },
+            {
+              "title": "A safe temperature",
+              "text": "The body works only in a narrow range. The habitat has to keep heat in at night and get rid of it by day."
+            },
+            {
+              "title": "Protection from radiation",
+              "text": "Radiation damages cells. Shielding lowers the dose."
+            },
+            {
+              "title": "Gravity",
+              "text": "Bones and muscles weaken in weightlessness. What the weak gravity of the Moon or Mars does over months is not yet known."
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "pressure",
+          "title": "Why a habitat has to be strong",
+          "text": [
+            "Think of one square metre of the wall of a habitat on the Moon. Inside, the air pushes outward with the pressure of about $101\\,\\text{kPa}$. Outside, there is almost a vacuum, so almost nothing pushes back. Pressure is force per area, $p = F/A$, so the net force on the wall is:",
+            "$$\\begin{aligned}F &= pA\\\\ &= 101\\,000\\,\\text{Pa}\\cdot 1\\,\\text{m}^2\\\\ &\\approx 1.0\\cdot10^{5}\\,\\text{N}\\end{aligned}$$",
+            "This is the weight of about $10\\,\\text{t}$ on Earth, on every square metre. The wall must not break, leak or crack, and engineers can lower the pressure only partly: people need enough oxygen, and in air rich in oxygen things catch fire easily, so a habitat still keeps tens of kilopascals inside."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-pressure",
+          "file": "habitat-pressure.svg",
+          "alt": "A dome-shaped habitat on the surface of the Moon. Arrows point outward from the air inside the dome, which has a pressure of about 101 kilopascals. Outside, the pressure is about zero. The net force on one square metre of the wall is about 100 000 newtons.",
+          "caption": "Figure 3. A model of a habitat dome on the Moon (schematic). The arrows show the push of the air on the wall. On each square metre of wall the force is about $1.0\\cdot10^{5}\\,\\text{N}$."
+        },
+        {
+          "type": "teksti",
+          "id": "radiation",
+          "title": "Radiation: the shield you cannot see",
+          "text": [
+            "Space is full of fast particles from the Sun and from far away in the galaxy. On Earth, two things protect us from them: the air above us and Earth's magnetic field. The Moon has no air to speak of, and Mars has a very thin atmosphere. Radiation dose is measured in sieverts, and the table shows millisieverts per day: the Moon's surface gets about $1.4\\,\\text{mSv/day}$ and Mars about $0.64\\,\\text{mSv/day}$. The figure for Earth in the table is a person's dose from all sources, mostly radon from the ground and medical examinations. The dose from space at the ground is only a small part of it.",
+            "Engineers have proposed covering a habitat with a layer of regolith as shielding. This is a technological possibility that has been studied in plans and models, but it has not yet been built on the Moon."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "further",
+          "title": "Go further (optional): how much air is above you?",
+          "text": [
+            "Air pressure comes from the weight of the air above, so the mass of air over an area $A$ is $m = pA/g$. For $A = 1\\,\\text{m}^2$:",
+            "$$\\begin{aligned}m_\\text{Earth} &= \\frac{pA}{g}\\\\ &= \\frac{101\\,000\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{9.81\\,\\text{m/s}^2}\\\\ &\\approx 1.0\\cdot10^{4}\\,\\text{kg}\\end{aligned}$$",
+            "$$\\begin{aligned}m_\\text{Mars} &= \\frac{pA}{g}\\\\ &= \\frac{636\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{3.71\\,\\text{m/s}^2}\\\\ &\\approx 1.7\\cdot10^{2}\\,\\text{kg}\\end{aligned}$$",
+            "So there are about $10\\,\\text{t}$ of air above each square metre on Earth, and only about $170\\,\\text{kg}$ on Mars. This is a simple model that treats gravity as the same at every height, but it shows why Mars's sky shields so little."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "certainty",
+          "title": "Go further (optional): how sure are we?",
+          "lead": "A scientist always asks what kind of statement they are reading. Here are five statements from this lesson, labelled by kind.",
+          "caption": "Five statements and the kind of knowledge each one is",
+          "head": [
+            "Statement",
+            "Kind"
+          ],
+          "rows": [
+            [
+              "The surface gravity of the Moon is $1.62\\,\\text{m/s}^2$.",
+              "Established knowledge: measured many times."
+            ],
+            [
+              "The wall of a habitat carries the force $F = pA$.",
+              "Model: a simple rule that fits a simplified situation."
+            ],
+            [
+              "A layer of regolith on a habitat could reduce the dose.",
+              "Technological possibility: studied, not yet built."
+            ],
+            [
+              "Ordinary people will live on Mars in 2040.",
+              "Speculation: nobody can know it now."
+            ],
+            [
+              "A stranded astronaut grows food on Mars and survives alone.",
+              "Science fiction: a story built on real science."
+            ]
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "heat",
+          "title": "How heat moves, and what insulation does",
+          "text": [
+            "Heat is energy that moves from a hotter place to a colder one. There are three ways. In conduction, energy passes between particles that touch. In convection, a moving gas or liquid carries the energy. In thermal radiation, light and infrared carry it, and this works through a vacuum.",
+            "On the Moon there is no air, so there is no convection outside, and the surface exchanges heat with space only by radiation. Through a solid wall, heat moves by conduction. Insulation is a material that conducts heat badly. For a wall with a steady temperature difference, the heat power is:",
+            "$$P = \\frac{kA\\Delta T}{d}$$",
+            "Here $P$ is the heat power through the wall (in $\\text{W}$), $k$ is the thermal conductivity of the material (in $\\text{W}/(\\text{m}\\cdot\\text{K})$), $A$ is the area of the wall, $\\Delta T$ is the temperature difference between inside and outside and $d$ is the thickness of the wall. To lose less heat, choose a material with a small $k$ or make the wall thicker. In the experiment you test this idea with real materials."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-heat",
+          "file": "heat-transfer.svg",
+          "alt": "Three small pictures. Conduction: a hot block, a wall and a cold block in a row, with an arrow of heat through them. Convection: a box with air that rises above a hot floor and sinks again in a loop. Thermal radiation: a hot body sends wavy rays across empty space to a cold body.",
+          "caption": "Figure 4. The three ways heat moves (schematic). Conduction needs touching matter, convection needs a moving gas or liquid, and radiation works through a vacuum, so outside on the Moon only conduction and radiation are possible."
+        },
+        {
+          "type": "taulukko",
+          "id": "language",
+          "title": "English for comparing, describing and justifying",
+          "lead": "Use these frames for your three sentences. Change the words in brackets.",
+          "caption": "Sentence frames for comparing, describing and justifying",
+          "head": [
+            "Purpose",
+            "Frame",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Compare",
+              "[A] is [higher / lower / stronger / weaker] than [B]. [A] is only [fraction / percentage] of [B].",
+              "The gravity of Mars is lower than the gravity of Earth. It is only about $38\\,\\%$ of it."
+            ],
+            [
+              "Describe a phenomenon",
+              "When [change], [result], because [reason].",
+              "When the wall is thicker, less heat leaves, because the heat has a longer way to go."
+            ],
+            [
+              "Justify a decision",
+              "We chose [choice] because [reason]. This means [result].",
+              "We chose a round roof because a curved wall carries the pressure evenly, without bending. This means the wall can be thinner."
+            ]
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "discuss",
+          "title": "Choose a question",
+          "lead": "Pick one question. Your three sentences answer it: one compares, one describes and one justifies.",
+          "items": [
+            "Which difference between Earth and the Moon is the hardest for a habitat to handle, and why?",
+            "Mars has a little air and the Moon has almost none. How does that change what a habitat on Mars needs?",
+            "Which need in the list would you solve first if your base had to open in a year? Justify your choice."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "project",
+          "title": "How this lesson feeds your project",
+          "text": [
+            "This is the seed of Mission A. If you choose project A1, Habitat Insulation, you will test how material and thickness change how fast a warm container cools. The graph you make in the experiment can become the first figure of your magazine article. If you read The Martian in the Book Club, the values in the table help you judge how plausible a Mars survival story is."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "next",
+          "title": "Next steps",
+          "text": [
+            "Next comes the second part of this lesson: the insulation experiment, in which you compare three materials with a temperature sensor and make a graph, and the engineering challenge, in which you design a concept for a lunar base or a Mars habitat. Keep your three sentences in your notebook for it."
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "sources",
+          "title": "Sources",
+          "lead": "Facts and values in this part come from these pages (checked in December 2026). The Moon dose is from the Chang'e-4 lander (Zhang and others, Science Advances, 2020).",
+          "links": [
+            {
+              "title": "NASA Moon fact sheet",
+              "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+            },
+            {
+              "title": "NASA Mars fact sheet",
+              "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+            },
+            {
+              "title": "NASA Earth fact sheet",
+              "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+            },
+            {
+              "title": "NASA: Radiation exposure comparisons with Mars trip calculation (Curiosity RAD)",
+              "url": "https://www.jpl.nasa.gov/images/radiation-exposure-comparisons-with-mars-trip-calculation"
+            },
+            {
+              "title": "DLR: How intense and dangerous is cosmic radiation on the Moon? (Chang'e-4)",
+              "url": "https://www.dlr.de/en/latest/news/2020/03/20200925_how-intense-and-dangerous-is-cosmic-radiation-on-the-moon"
+            },
+            {
+              "title": "Radiation doses in Finland, citing STUK 2018 (Terveyskylä)",
+              "url": "https://www.terveyskyla.fi/en/examinationhub/before-the-examination/information-about-radiation/information-on-radiation-doses-from-examinations"
+            },
+            {
+              "title": "NASA: Environmental Control and Life Support System fact sheet (water)",
+              "url": "https://www.nasa.gov/wp-content/uploads/2020/10/g-281237_eclss_0.pdf"
+            },
+            {
+              "title": "NASA: ECLSS technical brief OCHMO-TB-002 (oxygen and drinking water)",
+              "url": "https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-002-eclss.pdf"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
             }
           ]
         }
