@@ -301,7 +301,7 @@ d) Kompressori käy jaksoissa, joten sen ottoteho käynnin aikana on keskitehoa 
 **Periaate:** Teho on energiaa aikayksikössä, joten kiukaan käyttämä energia on teho kertaa aika, $E = Pt$. Kun teho on kilowatteina ja aika tunteina, energia tulee kilowattitunteina, ja joulet saadaan muunnoskertoimesta $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$ (MAFY).
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
-**Oletukset.** Teho $P = 8{,}0\,\text{kW}$ (annettu). Aika $t \approx 2{,}0\,\text{h}$ (tehtävässä "noin kaksi tuntia"; järkevä väli $1{,}5\ldots2{,}5\,\text{h}$). Kiuas ottaa koko ajan nimellistehonsa. Muunnos $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$ (MAFY, yksikkömuunnoksia).
+**Oletukset.** Teho $P = 8{,}0\,\text{kW}$ (annettu). Aika $t \approx 2{,}0\,\text{h}$ (tehtävässä ”noin kaksi tuntia”; järkevä väli $1{,}5\ldots2{,}5\,\text{h}$). Kiuas on päällä täydellä teholla koko ajan, eli se ottaa nimellistehonsa. Muunnos $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$ (MAFY, yksikkömuunnoksia).
 
 **Kaava symbolein.** $E = Pt$.
 
@@ -309,6 +309,6 @@ d) Kompressori käy jaksoissa, joten sen ottoteho käynnin aikana on keskitehoa 
 
 **Tarkempi lasku.** $E = 8{,}0\,\text{kW} \cdot 2{,}0\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} = 5{,}76\cdot10^{7}\,\text{J}$, eli noin $5{,}8\cdot10^{7}\,\text{J}$. Kerroin 5,8 on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
 
-**Vastaus:** $10^{8}\,\text{J}$; perustelu $E = Pt$ ja $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$.
+**Vastaus:** $10^{8}\,\text{J}$. Perustelu: $E = Pt$ ja $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$.
 
-**Järkevyys:** Ajalla $1{,}5\ldots2{,}5\,\text{h}$ energia on $4{,}3\cdot10^{7}\ldots7{,}2\cdot10^{7}\,\text{J}$, aina sama suuruusluokka $10^{8}\,\text{J}$. Vertailu: tonnin painoisen auton liike-energia nopeudella $100\,\text{km/h} = 27{,}8\,\text{m/s}$ on $\tfrac{1}{2} \cdot 1000\,\text{kg} \cdot (27{,}8\,\text{m/s})^2 \approx 3{,}9\cdot10^{5}\,\text{J}$, joten sauna kuluttaa saman verran kuin noin $150$ tällaisen auton liike-energia. Tämä sopii: kuuma sauna vaatii paljon enemmän energiaa kuin yksi liikkuva auto.
+**Järkevyys:** Ajalla $1{,}5\ldots2{,}5\,\text{h}$ energia on $4{,}3\cdot10^{7}\ldots7{,}2\cdot10^{7}\,\text{J}$, aina sama suuruusluokka $10^{8}\,\text{J}$. Vertailu: tonnin painoisen auton liike-energia nopeudella $100\,\text{km/h} = 27{,}8\,\text{m/s}$ on $\tfrac{1}{2} \cdot 1000\,\text{kg} \cdot (27{,}8\,\text{m/s})^2 \approx 3{,}9\cdot10^{5}\,\text{J}$, joten kiuas käyttää energiaa noin $150$ kertaa niin paljon kuin tällaisen auton liike-energia on. Tämä sopii: kuuma sauna vaatii paljon enemmän energiaa kuin yksi liikkuva auto.

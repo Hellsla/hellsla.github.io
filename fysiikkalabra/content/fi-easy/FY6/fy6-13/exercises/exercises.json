@@ -168,7 +168,7 @@
     {
       "id": "fy6-13-L1-11",
       "level": 1,
-      "text": "Kameran salamavalossa on kondensaattori, jonka kapasitanssi on noin $100\\,\\mu\\text{F}$. Se ladataan noin $300\\,\\text{V}$:n jännitteeseen. Arvioi ensin päässä, kuinka suuri energia kondensaattoriin varastoituu. Valitse sopiva suuruusluokka. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Kameran salamavalossa on kondensaattori, jonka kapasitanssi on noin $100\\,\\mu\\text{F}$. Se ladataan noin $300\\,\\text{V}$:n jännitteeseen. Arvioi ensin päässä, kuinka suuri energia kondensaattoriin varastoituu. Valitse sopiva suuruusluokka. Jos luvun kerroin on alle $3$, suuruusluokka pyöristyy alaspäin, muuten ylöspäin (esimerkiksi $4{,}5$ antaa $10^{1}$).",
       "kind": [
         "model",
         "reasoning"

@@ -360,7 +360,7 @@
     {
       "id": "fy6-7-L2-10",
       "level": 2,
-      "text": "The power of a sauna heater is about $8.0\\,\\text{kW}$, and the heater is on for about two hours. Estimate in your head the order of magnitude of the energy the heater uses in that time, in joules.",
+      "text": "The power of a sauna heater is about $8.0\\,\\text{kW}$, and the heater is on for about two hours at full power. Estimate in your head the order of magnitude of the energy the heater uses in that time, in joules.",
       "kind": [
         "model",
         "reasoning"
@@ -371,11 +371,11 @@
       "choices": [
         {
           "text": "$10^{4}\\,\\text{J}$",
-          "feedback": "This comes from putting the time in as seconds: $8000\\,\\text{W} \\cdot 2\\,\\text{s} = 1.6\\cdot10^{4}\\,\\text{J}$. Two hours is $7200\\,\\text{s}$, which makes the result almost three orders of magnitude larger."
+          "feedback": "This comes from putting the time in as seconds: $8000\\,\\text{W} \\cdot 2\\,\\text{s} = 1.6\\cdot10^{4}\\,\\text{J}$. Two hours is $7200\\,\\text{s}$, which makes the result more than three orders of magnitude larger."
         },
         {
           "text": "$10^{6}\\,\\text{J}$",
-          "feedback": "This comes from converting two hours wrongly to minutes, $2\\,\\text{h} = 120$, and using the number as seconds: $8000\\,\\text{W} \\cdot 120\\,\\text{s} = 9.6\\cdot10^{5}\\,\\text{J}$. An hour has $3600$ seconds, not $60$."
+          "feedback": "This comes from converting two hours wrongly to minutes, $2\\,\\text{h} = 120\\,\\text{min}$, and using the number as seconds: $8000\\,\\text{W} \\cdot 120\\,\\text{s} = 9.6\\cdot10^{5}\\,\\text{J}$. An hour has $3600$ seconds, not $60$."
         },
         {
           "text": "$10^{8}\\,\\text{J}$",

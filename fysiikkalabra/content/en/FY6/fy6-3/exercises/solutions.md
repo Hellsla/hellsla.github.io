@@ -334,5 +334,5 @@ The units work out: $\text{V} : \text{A} = \Omega$.
 **Formula in symbols.** $R = \rho l : A$.
 **Estimate in your head.** With $\rho \approx 10^{-8}\,\Omega\text{m}$, $l \approx 10^{2}\,\text{m}$ and $A \approx 10^{-6}\,\text{m}^2$, $R \approx 10^{0}\,\Omega$.
 **Closer calculation.** The numerator is $\rho l = 1.678\cdot10^{-6}\,\Omega\text{m}^2$, so $R = \dfrac{1.678\cdot10^{-6}}{1.5\cdot10^{-6}}\,\Omega = 1.12\,\Omega$. The factor $1.12$ is below $3$, so the order of magnitude is $10^{0}\,\Omega$.
-**Answer:** $10^{0}\,\Omega$; reasoning $R = \rho l : A$ with the area in square metres.
+**Answer:** $10^{0}\,\Omega$. Reasoning: $R = \rho l : A$ with the area in square metres.
 **Reasonableness:** With a length of $90\ldots110\,\text{m}$ the result is $1.0\ldots1.2\,\Omega$, always the same order of magnitude. If the conductor carries $10\,\text{A}$, the voltage drop across it is $U = RI = 1.12\,\Omega \cdot 10\,\text{A} \approx 11\,\text{V}$, about $5\,\%$ of $230\,\text{V}$. The value is sensible: thick copper conducts well, but over a hundred metres the loss is noticeable.

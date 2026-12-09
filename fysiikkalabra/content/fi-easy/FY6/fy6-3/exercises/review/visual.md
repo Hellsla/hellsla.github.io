@@ -1,17 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 0403a43777fa1082
-SCOPE: delta md-paragraphs,reflow,typography from 950adae5af06a27a base 8f23aa7
+VERDICT: FAIL
+CONTENT-HASH: 06a3e9ba85c80df0
 
 ## Blocking
-- none
+- [Major] solutions.md fy6-3-L2-09, Answer block — the source line `**Answer:** $...$; reasoning ...` is rendered with a line that starts with a stray semicolon under the answer box (`; perustelu ...`) — typographical defect in new text, visible whenever the solution opens — one-character source fix, so blocking but trivial — write `**Answer:** $...$. Reasoning: ...` (or a separate sentence), or split on the semicolon in the shared answer renderer.
 
 ## Polish
 - none
 
 ## Checked
-- Delta judged from git diff 8f23aa7 against the current captures in content/fi-easy/FY6/fy6-3/review/shots/ (stamp current): the changes are the Kaava/Formula steps now written as aligned blocks of basic equations, and long Principle/Model answer paragraphs split into one idea each.
-- Opened the longest changed blocks (fy6-1 L3 1280-5: seven-row Formula block; fy6-3 L3 1280-2/-3: three-row and chain blocks, fy6-1 L2 1280-9): rows aligned at =, fractions and subscripts legible, nothing clipped, Substitution chains and boxed answers intact, spacing between split paragraphs even.
-- The unchanged figures and layout of the rest of the page were not re-judged; no figure or caption text in the diff beyond what is named in SCOPE.
+- Delta: added exercise fy6-3-L2-09 (level 2); opened the last open-exercises captures of level 2 at 1280 px (single 664 px reading column: question, options with feedback, answer, full solution, reasonableness) in lesson review/shots, current for this hash.
+- The packet has no 360 px capture of the new exercise; check_layout.py at 360 px on the page (all three languages, every solution open) passed, so I judged the 664 px column captures for typography and language.
+- Formulas (powers of ten, units upright with thin space, fractions, aligned rows, : for division), order principle, estimate, exact calculation, answer, reasonableness: render cleanly. The set still reads as one.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5
