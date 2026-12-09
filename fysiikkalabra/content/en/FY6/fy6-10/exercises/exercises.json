@@ -341,7 +341,7 @@
         },
         {
           "text": "$10^{-7}\\,\\text{N}$",
-          "feedback": "Correct: $F = k\\,\\dfrac{e \\cdot e}{r^2} = 8.988 \\cdot 10^{9} \\cdot (1.602 \\cdot 10^{-19})^2 : (5.3 \\cdot 10^{-11})^2\\,\\text{N} \\approx 8.2 \\cdot 10^{-8}\\,\\text{N}$, which is of the order $10^{-7}\\,\\text{N}$.",
+          "feedback": "Correct: $F = k\\,\\dfrac{e^2}{r^2} \\approx 8.2 \\cdot 10^{-8}\\,\\text{N}$, which is of the order $10^{-7}\\,\\text{N}$.",
           "correct": true
         },
         {

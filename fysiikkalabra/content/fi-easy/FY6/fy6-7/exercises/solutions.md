@@ -293,7 +293,7 @@ d) Kompressori käy jaksoissa, joten sen ottoteho käynnin aikana on keskitehoa 
 
 **Arvio päässä.** $E \approx 8\,\text{kW} \cdot 2\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} \approx 6\cdot10^{7}\,\text{J}$, siis noin $10^{8}\,\text{J}$.
 
-**Tarkempi lasku.** $E = 8{,}0\,\text{kW} \cdot 2{,}0\,\text{h} = 16\,\text{kWh}$ ja $16\,\text{kWh} \cdot 3{,}6\cdot10^{6}\,\tfrac{\text{J}}{\text{kWh}} = 5{,}76\cdot10^{7}\,\text{J}$, eli noin $5{,}8\cdot10^{7}\,\text{J}$. Kerroin 5,8 on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
+**Tarkempi lasku.** $E = 8{,}0\,\text{kW} \cdot 2{,}0\,\text{h} = 16\,\text{kWh}$ ja $16 \cdot 3{,}6\cdot10^{6}\,\text{J} = 5{,}76\cdot10^{7}\,\text{J}$, eli noin $5{,}8\cdot10^{7}\,\text{J}$. Kerroin 5,8 on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
 
 **Vastaus:** $10^{8}\,\text{J}$; perustelu $E = Pt$ ja $1\,\text{kWh} = 3{,}6\cdot10^{6}\,\text{J}$.
 

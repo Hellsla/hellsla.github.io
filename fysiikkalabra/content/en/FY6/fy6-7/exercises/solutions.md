@@ -335,7 +335,7 @@ The real cost differs from this, because the energy use in a home depends on the
 
 **Estimate in your head.** $E \approx 8\,\text{kW} \cdot 2\,\text{h} = 16\,\text{kWh}$ and $16 \cdot 3.6\cdot10^{6}\,\text{J} \approx 6\cdot10^{7}\,\text{J}$, so about $10^{8}\,\text{J}$.
 
-**Closer calculation.** $E = 8.0\,\text{kW} \cdot 2.0\,\text{h} = 16\,\text{kWh}$ and $16\,\text{kWh} \cdot 3.6\cdot10^{6}\,\tfrac{\text{J}}{\text{kWh}} = 5.76\cdot10^{7}\,\text{J}$, that is about $5.8\cdot10^{7}\,\text{J}$. The factor 5.8 is above $3$, so the order of magnitude is $10^{8}\,\text{J}$.
+**Closer calculation.** $E = 8.0\,\text{kW} \cdot 2.0\,\text{h} = 16\,\text{kWh}$ and $16 \cdot 3.6\cdot10^{6}\,\text{J} = 5.76\cdot10^{7}\,\text{J}$, that is about $5.8\cdot10^{7}\,\text{J}$. The factor 5.8 is above $3$, so the order of magnitude is $10^{8}\,\text{J}$.
 
 **Answer:** $10^{8}\,\text{J}$; reasoning $E = Pt$ and $1\,\text{kWh} = 3.6\cdot10^{6}\,\text{J}$.
 
