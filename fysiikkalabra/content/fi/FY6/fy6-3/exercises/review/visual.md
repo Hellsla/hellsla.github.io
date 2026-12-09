@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 58ff29a1ecb104bc
-SCOPE: delta md-paragraphs,reflow,typography from 2eb18a63c0e1ad44 base 5b3ca4f
+CONTENT-HASH: b1da79545a8547c3
+SCOPE: delta added-exercise from 58ff29a1ecb104bc base 7c23a78e2fbb
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] solution of L2-09, Vastaus — the boxed answer is followed by a line that starts with a stray semicolon ("; perustelu $R=\rho l : A$ ja ala neliömetreinä.") — write "Vastaus: $10^{0}\,\Omega$. Perustelu: kaava $R = \rho l : A$ ja ala neliömetreinä." so no line begins with ";".
 
 ## Checked
-- Delta judged from git diff 5b3ca4f against the current captures in content/fi/FY6/fy6-3/review/shots/ (stamp current): the changes are the Kaava/Formula steps now written as aligned blocks of basic equations, and long Principle/Model answer paragraphs split into one idea each.
-- Opened the longest changed blocks (fy6-1 L3 1280-5: seven-row Formula block; fy6-3 L3 1280-2/-3: three-row and chain blocks, fy6-1 L2 1280-9): rows aligned at =, fractions and subscripts legible, nothing clipped, Substitution chains and boxed answers intact, spacing between split paragraphs even.
-- The unchanged figures and layout of the rest of the page were not re-judged; no figure or caption text in the diff beyond what is named in SCOPE.
+- fy6-3-open-exercises-L2-1280-12 and -13 (new task 2-09: question, choices, reasons and feedback, full solution incl. fraction and U = RI block).
+- No separate 360 px capture; the 664 px open captures show no clipping, layout 360 check is green.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations n/a · typography 5 · Finnish 4 · accessibility 4

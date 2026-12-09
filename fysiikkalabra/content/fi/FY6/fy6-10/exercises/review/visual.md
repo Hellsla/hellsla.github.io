@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 7165b6789e1e247e
-SCOPE: delta numbers from d545a6f33a79d74d base 3076572
+CONTENT-HASH: c7f4bb8438a9a884
+SCOPE: delta added-exercise from 7165b6789e1e247e base 7c23a78e2fbb
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] solution of L2-11, Vastaus — stray line-initial semicolon after the boxed answer ("; perustelu …") — write "Vastaus: …. Perustelu: …".
+- [Minor] reason 1 feedback — "aivan liian pieni eikä edes yksikään vaihtoehdoista" — "aivan liian pieni, eikä se ole edes yksi vaihtoehdoista".
+- [Minor] task text — "noin $0{,}53 \cdot 10^{-10}\,\text{m}$ (annettuna $5{,}3 \cdot 10^{-11}\,\text{m}$)" states the same value twice — give only $5{,}3\cdot10^{-11}\,\text{m}$.
 
 ## Checked
-- Diff read in full: eleven Kaava steps now start from basic equations and are `aligned` blocks, one equation per row, equals signs in one column; values, units and Sijoitus lines unchanged.
-- Opened at 1280 px: open-exercises-1280-3 (short one-row Kaava, layout intact) and open-exercises-L3-1280-4 (six-row Kaava, the longest): rows aligned at `=`, fractions and roots legible, no clipping, spacing even, Sijoitus and Vastaus below unaffected.
-- Layout checks at 360-1280 px are green in the packet.
+- fy6-10-open-exercises-L2-1280-15 and -16 (new task 2-11: reasons, feedback, aligned Arvio and Tarkempi lasku blocks, Järkevyys). The task text was above the captured range; read from the JSON.
+- No separate 360 px capture; layout 360 check is green.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations n/a · typography 5 · Finnish 4 · accessibility 4
