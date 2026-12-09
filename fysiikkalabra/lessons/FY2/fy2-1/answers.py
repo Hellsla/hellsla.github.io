@@ -35,7 +35,7 @@ a["fy2-1-L3-05"] = (5.00 - 0.80) + (0.80 - 0.64) + (0.64 - 0.56) + (0.56 - 0.14)
 # fy2-1-L1-11 (order-of-magnitude task, no printed key): reference and defensible extremes (R1, R2)
 def mant(x): return x / 10 ** math.floor(math.log10(x))
 def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
-v = 100 / 3.6                                        # 100 km/h = 27,8 m/s (given)
-ref = 0.5 * 1500 * v ** 2; lo = 0.5 * 1000 * v ** 2; hi = 0.5 * 2000 * v ** 2   # 579 kJ; 386...772 kJ (m = 1000...2000 kg)
-assert decade(lo) == decade(ref) == decade(hi) == 6 and not 2.5 <= mant(ref) < 3.5
+H = 16.2e6                                           # dry wood: MAFY (Polttoaineiden LHV-lämpöarvoja) H = 16,2 MJ/kg (given)
+ref = H * 4 * 1.0; lo = H * 4 * 0.8; hi = H * 4 * 1.5   # 4 logs of 1,0 kg: 64,8 MJ; 51,8...97,2 MJ (log 0,8...1,5 kg)
+assert decade(lo) == decade(ref) == decade(hi) == 8 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

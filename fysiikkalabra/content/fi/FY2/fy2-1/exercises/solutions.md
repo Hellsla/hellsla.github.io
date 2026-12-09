@@ -97,21 +97,21 @@ Väitteet 2 ja 4 ovat epätosia: energia ei kulu loppuun, ja lämpöenergia on o
 **Järkevyys:** Karkea arvio: $40\,\text{MJ/kg} \cdot 2\,\text{kg} = 80\,\text{MJ}$, joten tulos on oikean kokoluokan. Koska $1\,\text{kWh} = 3{,}6\,\text{MJ}$, $87\,\text{MJ}$ on noin $24\,\text{kWh}$, ja bensiinin energiatiheys on suuri verrattuna esimerkiksi kuivaan puuhun, jonka lämpöarvo on MAFY-taulukon mukaan $16{,}2\,\text{MJ/kg}$.
 
 ## fy2-1-L1-11
-**Kysytty:** auton liike-energian $E_\text{k}$ suuruusluokka yksikössä $\text{J}$.
-**Periaate:** Liike-energia on $E_\text{k} = \tfrac{1}{2}mv^2$, ja se kasvaa nopeuden neliössä. Suuruusluokan arvioimiseen ei tarvita tarkkaa massaa: riittää, että massa ja nopeus ovat oikeaa kymmenpotenssia ja nopeus on yksikössä $\text{m/s}$.
+**Kysytty:** vapautuvan kemiallisen energian $E$ suuruusluokka yksikössä $\text{J}$.
+**Periaate:** Palamisessa puun kemiallinen energia vapautuu ja muuttuu lämpöenergiaksi, ja vapautuva energia on $E = Hm$. Suuruusluokan arvioimiseen ei tarvita tarkkaa massaa: riittää, että massa on oikeaa kymmenpotenssia ja lämpöarvo on oikeassa yksikössä.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
-**Oletukset.** Nopeus $v = 100\,\text{km/h}$ (annettu). Henkilöauton massa on noin $m \approx 1500\,\text{kg}$ (arkikokemus: pienen auton massa on noin $1000\,\text{kg}$ ja suuren noin $2000\,\text{kg}$; järkevä väli $1000\ldots2000\,\text{kg}$).
+**Oletukset.** Halkojen lukumäärä on $4$ ja lämpöarvo $H = 16{,}2\,\text{MJ/kg}$ (molemmat annettu). Yhden kuivan halon massa on noin $1\,\text{kg}$ (arkikokemus: takkaan sopiva halko on noin kyynärpään mittainen ja kämmenen levyinen; järkevä väli $0{,}8\ldots1{,}5\,\text{kg}$).
 
-**Muunnos.** $100\,\text{km/h} = 100 : 3{,}6\,\text{m/s} \approx 27{,}8\,\text{m/s}$.
+**Kaava symbolein.** $m = 4 m_\text{halko}$ ja $E = Hm$.
 
-**Arvio päässä.** $v \approx 30\,\text{m/s}$ ja $v^2 \approx 900\,\text{m}^2/\text{s}^2$, joten $E_\text{k} \approx \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot 900\,\text{m}^2/\text{s}^2 \approx 7 \cdot 10^{5}\,\text{J}$, siis noin $10^{6}\,\text{J}$.
+**Arvio päässä.** $m \approx 4\,\text{kg}$ ja $H \approx 16\,\text{MJ/kg}$ antavat $E \approx 64\,\text{MJ} \approx 6 \cdot 10^{7}\,\text{J}$, siis noin $10^{8}\,\text{J}$.
 
-**Tarkempi lasku.** $E_\text{k} = \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot (27{,}8\,\text{m/s})^2 \approx 5{,}8 \cdot 10^{5}\,\text{J}$. Kerroin $5{,}8$ on yli $3$, joten suuruusluokka on $10^{6}\,\text{J}$.
+**Tarkempi lasku.** $m = 4 \cdot 1{,}0\,\text{kg} = 4{,}0\,\text{kg}$ ja $E = 16{,}2\,\text{MJ/kg} \cdot 4{,}0\,\text{kg} = 64{,}8\,\text{MJ} = 6{,}5 \cdot 10^{7}\,\text{J}$. Kerroin $6{,}5$ on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
 
-**Vastaus:** $10^{6}\,\text{J}$.
+**Vastaus:** $10^{8}\,\text{J}$.
 
-**Järkevyys:** Eri massoilla ($1000\ldots2000\,\text{kg}$) tulos on $3{,}9 \cdot 10^{5}\ldots7{,}7 \cdot 10^{5}\,\text{J}$, eli aina sama suuruusluokka $10^{6}\,\text{J}$. Tulos on järkevä: noin $0{,}6\,\text{MJ}$ on vähemmän kuin kahden litran bensiinipullon energia (noin $70\,\text{MJ}$), ja pysähtyessään auto muuttaa tämän energian jarruissa ja renkaissa lämpöenergiaksi.
+**Järkevyys:** Eri massoilla ($0{,}8\ldots1{,}5\,\text{kg}$ per halko) tulos on $5{,}2 \cdot 10^{7}\ldots9{,}7 \cdot 10^{7}\,\text{J}$, eli aina sama suuruusluokka $10^{8}\,\text{J}$. Tulos on järkevä: $65\,\text{MJ}$ vastaa bensiiniä noin $65\,\text{MJ} : 43{,}4\,\text{MJ/kg} \approx 1{,}5\,\text{kg}$, koska puun lämpöarvo on selvästi bensiiniä pienempi.
 
 ## fy2-1-L2-01
 **Annettu:** akusta vapautuva kemiallinen energia $E_\text{kem} = 3{,}00\,\text{kJ}$, potkulaudan ja kuljettajan liike-energia $E_\text{k} = 2150\,\text{J}$

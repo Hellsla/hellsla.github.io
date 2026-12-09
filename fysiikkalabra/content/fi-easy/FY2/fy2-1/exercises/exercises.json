@@ -167,31 +167,31 @@
     {
       "id": "fy2-1-L1-11",
       "level": 1,
-      "text": "Tavallinen henkilöauto ajaa moottoritiellä nopeudella $100\\,\\text{km/h}$ (annettu). Auton liike-energia on $E_\\text{k} = \\tfrac{1}{2}mv^2$. Tässä $m$ on auton massa ja $v$ on auton nopeus yksikössä $\\text{m/s}$.\n\nArvioi ensin päässä, minkä suuruusluokan liike-energia on tavallisella henkilöautolla. Auton massa pitää arvioida itse.",
+      "text": "Takassa poltetaan illan aikana $4$ kuivaa halkoa. Yhden halon massa pitää arvioida itse. Kuivan puun lämpöarvo on $H = 16{,}2\\,\\text{MJ/kg}$ (MAFY-taulukko, annettu). Palamisessa vapautuva kemiallinen energia on $E = Hm$. Tässä $m$ on poltetun puun massa.\n\nArvioi ensin päässä, minkä suuruusluokan kemiallinen energia halkojen palamisessa vapautuu.",
       "kind": [
         "model",
         "reasoning"
       ],
-      "answer": "$10^{6}\\,\\text{J}$",
+      "answer": "$10^{8}\\,\\text{J}$",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "$10^{3}\\,\\text{J}$",
-          "feedback": "Virhe: massaksi on laitettu $1{,}5$ (tonnia) kilogrammojen sijaan. Silloin $E_\\text{k} = \\tfrac{1}{2} \\cdot 1{,}5\\,\\text{kg} \\cdot (27{,}8\\,\\text{m/s})^2 \\approx 5{,}8 \\cdot 10^{2}\\,\\text{J}$. Auto painaa noin $1500\\,\\text{kg}$, ei $1{,}5\\,\\text{kg}$."
-        },
-        {
-          "text": "$10^{4}\\,\\text{J}$",
-          "feedback": "Virhe: nopeutta ei ole korotettu toiseen potenssiin. Silloin $E_\\text{k} = \\tfrac{1}{2} \\cdot 1500\\,\\text{kg} \\cdot 27{,}8\\,\\text{m/s} \\approx 2{,}1 \\cdot 10^{4}\\,\\text{J}$. Kaavassa on nopeuden neliö $v^2$."
-        },
-        {
-          "text": "$10^{6}\\,\\text{J}$",
-          "feedback": "Oikein: nopeus on $100\\,\\text{km/h} = 100 : 3{,}6\\,\\text{m/s} \\approx 28\\,\\text{m/s}$. Henkilöauton massa on noin $1500\\,\\text{kg}$. Siis $E_\\text{k} \\approx \\tfrac{1}{2} \\cdot 1500\\,\\text{kg} \\cdot (28\\,\\text{m/s})^2 \\approx 6 \\cdot 10^{5}\\,\\text{J}$, eli noin miljoona joulea.",
-          "correct": true
+          "text": "$10^{5}\\,\\text{J}$",
+          "feedback": "Virhe: lämpöarvo on luettu yksikössä $\\text{kJ/kg}$ eikä $\\text{MJ/kg}$. Silloin $E = 16{,}2\\,\\text{kJ/kg} \\cdot 4\\,\\text{kg} = 6{,}5 \\cdot 10^{4}\\,\\text{J}$. Taulukossa yksikkö on $\\text{MJ/kg}$, ja $1\\,\\text{MJ} = 10^{6}\\,\\text{J}$."
         },
         {
           "text": "$10^{7}\\,\\text{J}$",
-          "feedback": "Virhe: kaavaan on laitettu nopeus $100$ yksikössä $\\text{km/h}$, vaikka sen pitää olla yksikössä $\\text{m/s}$. Silloin $E_\\text{k} = \\tfrac{1}{2} \\cdot 1500\\,\\text{kg} \\cdot 100^2 = 7{,}5 \\cdot 10^{6}\\,\\text{J}$. Muuta nopeus ensin yksikköön $\\text{m/s}$ jakamalla luvulla $3{,}6$."
+          "feedback": "Virhe: halkojen lukumäärä on unohtunut. Silloin lasketaan vain yhden $1\\,\\text{kg}$:n halon energia $16{,}2\\,\\text{MJ/kg} \\cdot 1\\,\\text{kg} = 1{,}6 \\cdot 10^{7}\\,\\text{J}$. Halkoja poltettiin neljä, joten massa on noin $4\\,\\text{kg}$."
+        },
+        {
+          "text": "$10^{8}\\,\\text{J}$",
+          "feedback": "Oikein: yksi halko painaa noin $1\\,\\text{kg}$, joten $m \\approx 4\\,\\text{kg}$. Silloin $E = Hm \\approx 16{,}2 \\cdot 10^{6}\\,\\text{J/kg} \\cdot 4\\,\\text{kg} \\approx 6 \\cdot 10^{7}\\,\\text{J}$, eli noin sata miljoonaa joulea.",
+          "correct": true
+        },
+        {
+          "text": "$10^{9}\\,\\text{J}$",
+          "feedback": "Virhe: yhden halon massaksi on arvioitu $10\\,\\text{kg}$. Silloin $m = 40\\,\\text{kg}$ ja $E = 16{,}2\\,\\text{MJ/kg} \\cdot 40\\,\\text{kg} \\approx 6{,}5 \\cdot 10^{8}\\,\\text{J}$. Takkaan sopiva halko painaa noin $1\\,\\text{kg}$, ei kymmentä kilogrammaa."
         }
       ]
     }

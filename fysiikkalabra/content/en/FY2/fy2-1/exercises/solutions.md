@@ -111,21 +111,21 @@ Statements 2 and 4 are false: energy is not used up, and thermal energy is part 
 **Reasonableness:** A rough estimate: $40\,\text{MJ/kg} \cdot 2\,\text{kg} = 80\,\text{MJ}$, so the result is of the right order of magnitude. Since $1\,\text{kWh} = 3.6\,\text{MJ}$, $87\,\text{MJ}$ is about $24\,\text{kWh}$, and petrol holds much more energy per kilogram than dry wood, whose heating value in the MAFY tables is $16.2\,\text{MJ/kg}$.
 
 ## fy2-1-L1-11
-**Asked:** the order of magnitude of the kinetic energy $E_\text{k}$ of the car, in $\text{J}$.
-**Principle:** The kinetic energy is $E_\text{k} = \tfrac{1}{2}mv^2$, and it grows with the square of the speed. An order-of-magnitude estimate needs no exact mass: it is enough that the mass and the speed are of the right power of ten and the speed is in $\text{m/s}$.
+**Asked:** the order of magnitude of the released chemical energy $E$, in $\text{J}$.
+**Principle:** In combustion the chemical energy of the wood is released and changes into thermal energy, and the released energy is $E = Hm$. An order-of-magnitude estimate needs no exact mass: it is enough that the mass is of the right power of ten and the heating value is in the right unit.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
-**Assumptions.** Speed $v = 100\,\text{km/h}$ (given). The mass of a passenger car is about $m \approx 1500\,\text{kg}$ (everyday experience: a small car is about $1000\,\text{kg}$ and a large one about $2000\,\text{kg}$; a reasonable range is $1000\ldots2000\,\text{kg}$).
+**Assumptions.** The number of logs is $4$ and the heating value $H = 16.2\,\text{MJ/kg}$ (both given). The mass of one dry log is about $1\,\text{kg}$ (everyday experience: a fireplace log is about as long as a forearm and as wide as a palm; a reasonable range is $0.8\ldots1.5\,\text{kg}$).
 
-**Conversion.** $100\,\text{km/h} = 100 : 3.6\,\text{m/s} \approx 27.8\,\text{m/s}$.
+**Formula in symbols.** $m = 4 m_\text{log}$ and $E = Hm$.
 
-**Estimate in your head.** $v \approx 30\,\text{m/s}$ and $v^2 \approx 900\,\text{m}^2/\text{s}^2$, so $E_\text{k} \approx \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot 900\,\text{m}^2/\text{s}^2 \approx 7 \cdot 10^{5}\,\text{J}$, so about $10^{6}\,\text{J}$.
+**Estimate in your head.** $m \approx 4\,\text{kg}$ and $H \approx 16\,\text{MJ/kg}$ give $E \approx 64\,\text{MJ} \approx 6 \cdot 10^{7}\,\text{J}$, so about $10^{8}\,\text{J}$.
 
-**Closer calculation.** $E_\text{k} = \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot (27.8\,\text{m/s})^2 \approx 5.8 \cdot 10^{5}\,\text{J}$. The factor $5.8$ is above $3$, so the order of magnitude is $10^{6}\,\text{J}$.
+**Closer calculation.** $m = 4 \cdot 1.0\,\text{kg} = 4.0\,\text{kg}$ and $E = 16.2\,\text{MJ/kg} \cdot 4.0\,\text{kg} = 64.8\,\text{MJ} = 6.5 \cdot 10^{7}\,\text{J}$. The factor $6.5$ is above $3$, so the order of magnitude is $10^{8}\,\text{J}$.
 
-**Answer:** $10^{6}\,\text{J}$.
+**Answer:** $10^{8}\,\text{J}$.
 
-**Reasonableness:** With other masses ($1000\ldots2000\,\text{kg}$) the result is $3.9 \cdot 10^{5}\ldots7.7 \cdot 10^{5}\,\text{J}$, always the same order of magnitude, $10^{6}\,\text{J}$. The value is sensible: about $0.6\,\text{MJ}$ is much less than the energy in a two-litre bottle of petrol (about $70\,\text{MJ}$), and when the car stops, the brakes and tyres change this energy into thermal energy.
+**Reasonableness:** With other masses ($0.8\ldots1.5\,\text{kg}$ per log) the result is $5.2 \cdot 10^{7}\ldots9.7 \cdot 10^{7}\,\text{J}$, always the same order of magnitude, $10^{8}\,\text{J}$. The value is sensible: $65\,\text{MJ}$ corresponds to about $65\,\text{MJ} : 43.4\,\text{MJ/kg} \approx 1.5\,\text{kg}$ of petrol, since the heating value of wood is clearly smaller than that of petrol.
 
 ## fy2-1-L2-01
 **Given:** chemical energy released from the battery $E_\text{chem} = 3.00\,\text{kJ}$, kinetic energy of the scooter and rider $E_\text{k} = 2150\,\text{J}$
