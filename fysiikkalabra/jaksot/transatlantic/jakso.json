@@ -1077,7 +1077,7 @@
           "title": "A fair test",
           "lead": "A fair test means that only one thing differs between the cups, so that any difference in the results is caused by it.",
           "items": [
-            "Change one thing only: the material around the cup.",
+            "Change one thing only: the wrapping around the cup.",
             "Keep everything else the same in all four cups: the same kind of cup with a lid, the same amount of water ($200\\,\\text{mL}$), the same starting temperature (about $45\\,{}^\\circ\\text{C}$), one layer of material, the same table in the same room.",
             "Take every reading at the same times. The time is the same for all cups, so you can compare them directly.",
             "One thing you cannot keep equal: the layers have different thicknesses, because foil is thinner than felt. Measure each layer in $\\text{mm}$ and note it. So the test compares wrappings, material and thickness together."
@@ -1267,7 +1267,7 @@
           "id": "challenge",
           "title": "Engineering challenge: design a habitat concept",
           "text": [
-            "A team of four will live in a small base for one lunar night, about $14\\,\\text{days}$ of darkness, at the equator of the Moon. You design a concept for the base. You do not calculate anything yet: you sketch the idea and say why it works.",
+            "A team of four will live in a small base for one lunar night, about $14\\,\\text{days}$ of darkness, at the equator of the Moon. You design a concept for the base. You do not calculate heat power yet: you sketch the idea and say why it works.",
             "Draw a sketch in your notebook. It needs a shape, at least five labels and a short justification. You can start while the cups cool. Use the three needs from the first half of the lesson: air pressure, a safe temperature and protection from radiation."
           ]
         },
@@ -1319,8 +1319,8 @@
         {
           "type": "lista",
           "id": "wrapup",
-          "title": "Wrap-up · $15\\,\\text{min}$: Mission Log entry",
-          "lead": "Write your entry in your notebook. Keep your graph and sketch with it: they can be used in your Mission Project or your magazine article. Nothing on this page saves or sends what you write. If there is time, show your sketch to a partner and ask one question about their design.",
+          "title": "Wrap-up: Mission Log entry",
+          "lead": "$15\\,\\text{min}$. Write your entry in your notebook. Keep your graph and sketch with it: they can be used in your Mission Project or your magazine article. Nothing on this page saves or sends what you write. If there is time, show your sketch to a partner and ask one question about their design.",
           "ordered": true,
           "items": [
             "What did we test, and what did the graph show? Two sentences, with numbers and units.",
