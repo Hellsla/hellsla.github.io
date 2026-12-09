@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+<path d="M612 30L614 38L622 40L614 42L612 50L610 42L602 40L610 38Z" fill="var(--kr-pink,#FCA5C7)" stroke="var(--kr-navy,#012169)" stroke-width="1.5"/> <path d="M300 42L302 48L308 50L302 52L300 58L298 52L292 50L298 48Z" fill="var(--kr-pink,#FCA5C7)" stroke="var(--kr-navy,#012169)" stroke-width="1.5"/> <path d="M60 52L62 58L68 60L62 62L60 68L58 62L52 60L58 58Z" fill="var(--kr-pink,#FCA5C7)" stroke="var(--kr-navy,#012169)" stroke-width="1.5"/>
+<path d="M70 190C150 190 150 110 240 110S330 190 400 160S480 90 570 90" fill="none" stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-dasharray="3 11" stroke-linecap="round"/>
+<g fill="var(--kr-navy,#012169)" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-weight="600" font-size="26" text-anchor="middle">
+<circle cx="70" cy="190" r="24"/><circle cx="240" cy="110" r="24"/><circle cx="400" cy="160" r="24"/><circle cx="570" cy="90" r="24" fill="var(--kr-pink,#FCA5C7)" stroke="var(--kr-navy,#012169)" stroke-width="4"/>
+</g>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-weight="600" font-size="24" text-anchor="middle"><text x="70" y="199" fill="var(--surface,#fff)">I</text><text x="240" y="119" fill="var(--surface,#fff)">II</text><text x="400" y="169" fill="var(--surface,#fff)">III</text><text x="570" y="99" fill="var(--kr-navy,#012169)">IV</text></g>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-weight="600" font-size="22" text-anchor="middle" fill="var(--kr-navy,#012169)">
+<text x="70" y="240">Discover</text><text x="70" y="268" font-weight="400">lessons 1–5</text>
+<text x="240" y="160">Design</text><text x="240" y="188" font-weight="400">lessons 6–9</text>
+<text x="400" y="210">Innovate</text><text x="400" y="238" font-weight="400">lessons 10–12</text>
+<text x="545" y="148">Publish</text><text x="545" y="176" font-weight="400">lessons 13–16</text>
+</g>
+</svg>
