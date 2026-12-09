@@ -344,7 +344,7 @@
         },
         {
           "text": "$10^{-3}\\,\\text{W/m}^2$",
-          "feedback": "Tämä olisi teho eikä intensiteetti. Se olisi oikein vain, jos kaikki teho kulkisi $1\\,\\text{m}^2$:n läpi. Teho leviää noin $1260\\,\\text{m}^2$:n pallopinnalle. Intensiteetti on siksi tuhannesosa tehosta."
+          "feedback": "Tämä olisi teho eikä intensiteetti: $I = P/A$ vastaisi tulosta vain, jos kaikki teho kulkisi $1\\,\\text{m}^2$:n läpi. Teho leviää noin $1260\\,\\text{m}^2$:n pallopinnalle. Intensiteetti on siksi tuhannesosa tehosta."
         }
       ],
       "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
