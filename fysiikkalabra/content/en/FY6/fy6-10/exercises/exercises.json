@@ -333,7 +333,7 @@
       "choices": [
         {
           "text": "$10^{-11}\\,\\text{N}$",
-          "feedback": "This follows if the exponent of the distance is $-9$ instead of $-11$, $r = 5.3 \\cdot 10^{-9}\\,\\text{m}$: then $F = k e^2 : r^2 = 8.2 \\cdot 10^{-12}\\,\\text{N}$. The distance is $100$ times smaller, so the force is $10^{4}$ times larger."
+          "feedback": "This follows if the exponent of the distance is $-9$ instead of $-11$, $r = 5.3 \\cdot 10^{-9}\\,\\text{m}$: then $F = k e^2 : r^2 = 8.2 \\cdot 10^{-12}\\,\\text{N}$. The distance is a hundred times too large, so the force is $10^{4}$ times too small."
         },
         {
           "text": "$10^{-9}\\,\\text{N}$",

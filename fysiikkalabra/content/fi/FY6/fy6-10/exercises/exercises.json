@@ -333,7 +333,7 @@
       "choices": [
         {
           "text": "$10^{-11}\\,\\text{N}$",
-          "feedback": "Tämä syntyy, jos etäisyyden eksponentti on $-9$ eikä $-11$, $r = 5{,}3 \\cdot 10^{-9}\\,\\text{m}$: silloin $F = k e^2 : r^2 = 8{,}2 \\cdot 10^{-12}\\,\\text{N}$. Etäisyys on sata kertaa pienempi, joten voima on $10^{4}$ kertaa suurempi."
+          "feedback": "Tämä syntyy, jos etäisyyden eksponentti on $-9$ eikä $-11$, $r = 5{,}3 \\cdot 10^{-9}\\,\\text{m}$: silloin $F = k e^2 : r^2 = 8{,}2 \\cdot 10^{-12}\\,\\text{N}$. Etäisyys on sata kertaa liian suuri, joten voima on $10^{4}$ kertaa liian pieni."
         },
         {
           "text": "$10^{-9}\\,\\text{N}$",
