@@ -1054,6 +1054,36 @@
           "caption": "Figure 4. The three ways heat moves (schematic). Conduction needs touching matter, convection needs a moving gas or liquid, and radiation works through a vacuum, so outside on the Moon only conduction and radiation are possible."
         },
         {
+          "type": "simulaatio",
+          "id": "sim-insulation",
+          "title": "Cool a cup with insulation",
+          "lead": "Wrap a cup of $45\\,{}^\\circ\\text{C}$ water in a layer and compare materials and thicknesses. Compare shapes and ratios, not times: the bare cup is not shown.",
+          "sim": "thermal-insulation",
+          "howto": [
+            "Choose a material and set the thickness $d$ of the layer with the slider. A new run starts each time you change a setting. A run that lasted at least $10\\,\\text{min}$ of simulated time stays (shorter ones are dropped) on the graph as a thin dashed line, so you can compare up to three earlier runs.",
+            "Choose the surroundings: a room, a freezer or the lunar night. Press Pause to stop the clock and Restart to run the same set-up again. The speed sets how quickly time passes.",
+            "The colour of the water follows its temperature (the scale is under the cup) and the number shows it too. The width of the red arrows follows the heat power $P$. Try the same thickness with every material (the slider goes up to $15\\,\\text{mm}$), then double $d$ and compare the curves. The readout also shows $\\tau$, the time constant: the larger it is, the more slowly the water cools."
+          ],
+          "model": [
+            "All the water has one temperature $T$. The outer face of the layer stays at the constant temperature $T_\\text{out}$ (in the lunar night this is an assumption: in a vacuum heat leaves only by radiation, which the model does not treat). Heat leaves only by conduction through one flat layer of area $A = 0.020\\,\\text{m}^2$, about the surface of a cup that holds $200\\,\\text{mL}$. A flat layer is a fair model when $d$ is much smaller than the cup's radius, which is why the slider stops at $15\\,\\text{mm}$ (the cup's radius is about $32\\,\\text{mm}$).",
+            "Several real effects are left out. The open top of the cup would speed the cooling up (evaporation, convection and radiation from the water surface). The film of air outside the layer and the wall of the cup itself would slow it down. The heat capacity of the layer is left out too. So the times here are not the times of the cup experiment: compare shapes and ratios.",
+            "The water has the mass $m = 0.200\\,\\text{kg}$ and starts at $45\\,{}^\\circ\\text{C}$. Its specific heat capacity is $c = 4190\\,\\text{J}/(\\text{kg}\\cdot\\text{K})$. The model stops when the water reaches $0\\,{}^\\circ\\text{C}$, because freezing would release more energy, and after $6\\,\\text{h}$.",
+            "The conductivities (foam is expanded polystyrene) are indicative values near $300\\,\\text{K}$ from the Engineering ToolBox, and a real material varies with its density and moisture. Trapped air has $k = 0.026\\,\\text{W}/(\\text{m}\\cdot\\text{K})$ only if it cannot circulate. The sand is dry sand on Earth. Regolith in the vacuum of the Moon conducts much less heat."
+          ],
+          "calc": [
+            "The heat power through the layer is $P = kA(T - T_\\text{out})/d$. Here $k$ is the thermal conductivity, $A = 0.020\\,\\text{m}^2$ the area and $d$ the thickness.",
+            "The water loses the energy $Q = cm(T_0 - T)$. Its heat capacity is $C = cm$, with $c = 4190\\,\\text{J}/(\\text{kg}\\cdot\\text{K})$ and $m = 0.200\\,\\text{kg}$, so $C = 838\\,\\text{J/K}$.",
+            "In a short time $\\Delta t$ the water loses $P\\,\\Delta t$, so $C\\,\\Delta T = -P\\,\\Delta t$. The rate of cooling is proportional to $T - T_\\text{out}$ (Newton's law of cooling), and its solution is:",
+            "$T - T_\\text{out} = (T_0 - T_\\text{out})\\,e^{-t/\\tau}$",
+            "The time constant is $\\tau = Cd/(kA)$.",
+            "Example: foam, $k = 0.033\\,\\text{W}/(\\text{m}\\cdot\\text{K})$, $d = 10\\,\\text{mm}$, in a room at $21\\,{}^\\circ\\text{C}$. Then $kA = 6.60\\cdot10^{-4}\\,\\text{W/K}$ and $Cd = 8.38\\,\\text{J}\\,\\text{m/K}$.",
+            "$\\tau = Cd/(kA) = 1.27\\cdot10^{4}\\,\\text{s}$",
+            "$\\tau = 212\\,\\text{min}$",
+            "At the start $\\Delta T = 45\\,{}^\\circ\\text{C} - 21\\,{}^\\circ\\text{C} = 24\\,\\text{K}$, so $P = kA\\Delta T/d = 1.58\\,\\text{W}$.",
+            "Doubling the thickness doubles $\\tau$ and, at the same temperature, halves $P$."
+          ]
+        },
+        {
           "type": "taulukko",
           "id": "language",
           "title": "English for comparing, describing and justifying",
@@ -1673,7 +1703,7 @@
           "type": "linkit",
           "id": "sources",
           "title": "Sources",
-          "lead": "Facts and values in this part come from these pages (checked in December 2026). The Moon dose is from the Chang'e-4 lander (Zhang and others, Science Advances, 2020).",
+          "lead": "Facts and values in this part come from these pages. The Moon dose is from the Chang'e-4 lander (Zhang and others, Science Advances, 2020). The conductivities in the insulation simulation are indicative values and were not checked against their source.",
           "links": [
             {
               "title": "NASA Moon fact sheet",
@@ -1706,6 +1736,10 @@
             {
               "title": "NASA: ECLSS technical brief OCHMO-TB-002 (oxygen and drinking water)",
               "url": "https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-002-eclss.pdf"
+            },
+            {
+              "title": "Engineering ToolBox: thermal conductivity of common materials (indicative values for the insulation simulation)",
+              "url": "https://www.engineeringtoolbox.com/thermal-conductivity-d_429.html"
             },
             {
               "title": "Flight Plan: all 16 lessons",
