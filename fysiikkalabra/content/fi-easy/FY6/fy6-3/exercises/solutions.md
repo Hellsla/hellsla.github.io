@@ -256,7 +256,7 @@ Ohmin laki edellyttää, että johtimen lämpötila pysyy samana. Tämä ehto ei
 
 **Oletukset.** Kuparin resistiivisyys on $\rho = 1{,}678\cdot10^{-8}\,\Omega\text{m}$ (MAFY). Pituus $l = 100\,\text{m}$ ja ala $A = 1{,}5\,\text{mm}^2$ on annettu. Pituus voi olla $90\ldots110\,\text{m}$. Muunnos: $1\,\text{mm} = 10^{-3}\,\text{m}$, joten $1\,\text{mm}^2 = 10^{-6}\,\text{m}^2$ ja $1{,}5\,\text{mm}^2 = 1{,}5\cdot10^{-6}\,\text{m}^2$.
 **Kaava symbolein.** $R = \rho l : A$.
-**Arvio päässä.** $R \approx 10^{-8}\,\Omega\text{m} \cdot 10^{2}\,\text{m} : (10^{-6}\,\text{m}^2) = 10^{0}\,\Omega$.
-**Tarkempi lasku.** $R = 1{,}678\cdot10^{-8}\,\Omega\text{m} \cdot 100\,\text{m} : (1{,}5\cdot10^{-6}\,\text{m}^2) = 1{,}12\,\Omega$. Kerroin $1{,}12$ on alle $3$, joten suuruusluokka on $10^{0}\,\Omega$.
+**Arvio päässä.** Kun $\rho \approx 10^{-8}\,\Omega\text{m}$, $l \approx 10^{2}\,\text{m}$ ja $A \approx 10^{-6}\,\text{m}^2$, niin $R \approx 10^{0}\,\Omega$.
+**Tarkempi lasku.** Osoittaja on $\rho l = 1{,}678\cdot10^{-6}\,\Omega\text{m}^2$, joten $R = \dfrac{1{,}678\cdot10^{-6}}{1{,}5\cdot10^{-6}}\,\Omega = 1{,}12\,\Omega$. Kerroin $1{,}12$ on alle $3$, joten suuruusluokka on $10^{0}\,\Omega$.
 **Vastaus:** $10^{0}\,\Omega$; perustelu $R = \rho l : A$ ja ala neliömetreinä.
 **Järkevyys:** Pituudella $90\ldots110\,\text{m}$ tulos on $1{,}0\ldots1{,}2\,\Omega$. Suuruusluokka on aina sama. Jos johtimessa kulkee $10\,\text{A}$, sen yli jää jännite $U = RI = 1{,}12\,\Omega \cdot 10\,\text{A} \approx 11\,\text{V}$. Se on noin $5\,\%$ jännitteestä $230\,\text{V}$. Arvo on järkevä: kupari johtaa hyvin, mutta sadan metrin matkalla häviö huomataan.

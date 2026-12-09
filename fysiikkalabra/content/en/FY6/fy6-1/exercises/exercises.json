@@ -164,20 +164,20 @@
       "choices": [
         {
           "text": "$10^{14}$",
-          "feedback": "This corresponds to a current of $10\\,\\mu\\text{A}$: then $N = \\dfrac{1.0\\cdot10^{-5}\\,\\text{A}\\cdot1.0\\,\\text{s}}{1.602\\cdot10^{-19}\\,\\text{C}} = 6.2\\cdot10^{13}$. The prefix milli ($\\text{m}$) is $10^{-3}$, not $10^{-6}$: $10\\,\\text{mA} = 0.010\\,\\text{A}$."
+          "feedback": "This corresponds to a current of $10\\,\\mu\\text{A}$: then $Q = 1.0\\cdot10^{-5}\\,\\text{C}$ and $N = Q : e = 6.2\\cdot10^{13}$. The prefix milli ($\\text{m}$) is $10^{-3}$, not $10^{-6}$: $10\\,\\text{mA} = 0.010\\,\\text{A}$."
         },
         {
           "text": "$10^{16}$",
-          "feedback": "This corresponds to a current of $1.0\\,\\text{mA}$: then $N = \\dfrac{0.0010\\,\\text{A}\\cdot1.0\\,\\text{s}}{1.602\\cdot10^{-19}\\,\\text{C}} = 6.2\\cdot10^{15}$. The current is ten milliamperes, however, $10\\,\\text{mA} = 0.010\\,\\text{A}$, not $0.0010\\,\\text{A}$."
+          "feedback": "This corresponds to a current of $1.0\\,\\text{mA}$: then $Q = 0.0010\\,\\text{C}$ and $N = Q : e = 6.2\\cdot10^{15}$. The current is ten milliamperes, however, $10\\,\\text{mA} = 0.010\\,\\text{A}$, not $0.0010\\,\\text{A}$."
         },
         {
           "text": "$10^{17}$",
-          "feedback": "Correct: $Q = It = 0.010\\,\\text{A}\\cdot1.0\\,\\text{s} = 0.010\\,\\text{C}$ and $N = \\dfrac{Q}{e} = \\dfrac{0.010\\,\\text{C}}{1.602\\cdot10^{-19}\\,\\text{C}} = 6.2\\cdot10^{16}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{17}$.",
+          "feedback": "Correct: $Q = It = 0.010\\,\\text{C}$ and $N = Q : e = 6.2\\cdot10^{16}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{17}$.",
           "correct": true
         },
         {
           "text": "$10^{19}$",
-          "feedback": "This corresponds to a current of $1.0\\,\\text{A}$: then $N = \\dfrac{1.0\\,\\text{A}\\cdot1.0\\,\\text{s}}{1.602\\cdot10^{-19}\\,\\text{C}} = 6.2\\cdot10^{18}$, so one coulomb is about $6.2\\cdot10^{18}$ electrons. The LED's current is only a hundredth of an ampere, $0.010\\,\\text{A}$, so there are a hundred times fewer electrons."
+          "feedback": "This corresponds to a current of $1.0\\,\\text{A}$: then $Q = 1.0\\,\\text{C}$ and $N = Q : e = 6.2\\cdot10^{18}$, so one coulomb is about $6.2\\cdot10^{18}$ electrons. The LED's current is only a hundredth of an ampere, $0.010\\,\\text{A}$, so there are a hundred times fewer electrons."
         }
       ]
     }

@@ -263,6 +263,6 @@ $E = UQ = 3.0\,\text{V} \cdot 18\,\text{C} = 54\,\text{J}$
 **Assumptions.** The current is $I = 10\,\text{mA} = 0.010\,\text{A}$ and the time $t = 1.0\,\text{s}$ (given). The elementary charge is $e = 1.602\cdot10^{-19}\,\text{C}$ (MAFY). The current of a small LED can be $9.5\ldots10.5\,\text{mA}$.
 **Formula in symbols.** $Q = It$ and $Q = Ne$, so $N = \dfrac{It}{e}$.
 **Estimate in your head.** $Q \approx 10^{-2}\,\text{A}\cdot1\,\text{s} = 10^{-2}\,\text{C}$ and $e \approx 1.6\cdot10^{-19}\,\text{C}$ give $N \approx 10^{-2} : 10^{-19} \approx 10^{17}$.
-**More exact calculation.** $N = \dfrac{0.010\,\text{A}\cdot1.0\,\text{s}}{1.602\cdot10^{-19}\,\text{C}} = 6.2\cdot10^{16}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{17}$.
+**More exact calculation.** $Q = 0.010\,\text{A}\cdot1.0\,\text{s} = 0.010\,\text{C}$ and $N = Q : e = 6.2\cdot10^{16}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{17}$.
 **Answer:** $10^{17}$.
 **Reasonableness:** With a current of $9.5\ldots10.5\,\text{mA}$ the number is $5.9\cdot10^{16}\ldots6.6\cdot10^{16}$, always the same order of magnitude. The number is huge: that is why current is measured in amperes, not in electrons, and one $\text{A}$ is already about $6.2\cdot10^{18}$ electrons per second.

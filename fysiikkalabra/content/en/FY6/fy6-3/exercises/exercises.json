@@ -392,7 +392,7 @@
         },
         {
           "text": "$10^{0}\\,\\Omega$",
-          "feedback": "Correct: $R = \\rho l : A \\approx 1.7\\cdot10^{-8}\\,\\Omega\\text{m} \\cdot 100\\,\\text{m} : (1.5\\cdot10^{-6}\\,\\text{m}^2) \\approx 1\\,\\Omega$.",
+          "feedback": "Correct: with the formula $R = \\rho l : A$ and the values $\\rho \\approx 1.7\\cdot10^{-8}\\,\\Omega\\text{m}$, $l = 100\\,\\text{m}$, $A = 1.5\\cdot10^{-6}\\,\\text{m}^2$ you get $R \\approx 1\\,\\Omega$.",
           "correct": true
         },
         {

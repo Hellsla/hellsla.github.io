@@ -225,6 +225,6 @@ $E = UQ = 3{,}0\,\text{V} \cdot 18\,\text{C} = 54\,\text{J}$
 **Oletukset.** Virta on $I = 10\,\text{mA} = 0{,}010\,\text{A}$ ja aika $t = 1{,}0\,\text{s}$ (annettu). Alkeisvaraus on $e = 1{,}602\cdot10^{-19}\,\text{C}$ (MAFY). Pienen LED-lampun virta voi olla $9{,}5\ldots10{,}5\,\text{mA}$.
 **Kaava symbolein.** $Q = It$ ja $Q = Ne$, joten $N = \dfrac{It}{e}$.
 **Arvio päässä.** $Q \approx 10^{-2}\,\text{A}\cdot1\,\text{s} = 10^{-2}\,\text{C}$ ja $e \approx 1{,}6\cdot10^{-19}\,\text{C}$ antavat $N \approx 10^{-2} : 10^{-19} \approx 10^{17}$.
-**Tarkempi lasku.** $N = \dfrac{0{,}010\,\text{A}\cdot1{,}0\,\text{s}}{1{,}602\cdot10^{-19}\,\text{C}} = 6{,}2\cdot10^{16}$. Kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{17}$.
+**Tarkempi lasku.** $Q = 0{,}010\,\text{A}\cdot1{,}0\,\text{s} = 0{,}010\,\text{C}$ ja $N = Q : e = 6{,}2\cdot10^{16}$. Kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{17}$.
 **Vastaus:** $10^{17}$.
 **Järkevyys:** Virralla $9{,}5\ldots10{,}5\,\text{mA}$ lukumäärä on $5{,}9\cdot10^{16}\ldots6{,}6\cdot10^{16}$. Suuruusluokka on aina sama. Luku on valtava. Siksi virtaa ei mitata elektroneina vaan ampeereina: yksi $\text{A}$ on jo noin $6{,}2\cdot10^{18}$ elektronia sekunnissa.
