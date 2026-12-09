@@ -1,4 +1,4 @@
-FAIL lint
+ok   lint
 ok   latex
 FAIL i18n
 FAIL build

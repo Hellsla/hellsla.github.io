@@ -369,6 +369,57 @@
           "feedback": "A palm is small: $100\\,\\text{cm}^2 = 0.01\\,\\text{m}^2$. The force would be $1.0\\cdot10^{5}\\,\\text{N}$, a hundred times too much."
         }
       ]
+    },
+    {
+      "id": "fy3-4-L2-09",
+      "level": 2,
+      "text": "The atmosphere presses on every surface with atmospheric pressure. A palm is held horizontally and its area is about $100\\,\\text{cm}^2$. Pressure is force divided by area, $p = F/A$. First estimate in your head the order of magnitude of the force with which the atmosphere presses on top of the palm. Order of magnitude means the nearest power of ten.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{N}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{1}\\,\\text{N}$",
+          "feedback": "Error: the area was converted wrongly, $100\\,\\text{cm}^2 = 10^{-4}\\,\\text{m}^2$. Then $F = pA = 1.01\\cdot10^{5}\\,\\text{Pa}\\cdot10^{-4}\\,\\text{m}^2 = 10\\,\\text{N}$. Correctly $100\\,\\text{cm}^2 = 0.01\\,\\text{m}^2$."
+        },
+        {
+          "text": "$10^{3}\\,\\text{N}$",
+          "feedback": "Correct: $F = pA = 1.01\\cdot10^{5}\\,\\text{Pa}\\cdot0.010\\,\\text{m}^2 = 1.0\\cdot10^{3}\\,\\text{N}$, about the weight of a mass of one hundred kilograms.",
+          "correct": true
+        },
+        {
+          "text": "$10^{5}\\,\\text{N}$",
+          "feedback": "Error: the area was taken as $1\\,\\text{m}^2$, but $100\\,\\text{cm}^2 = 0.01\\,\\text{m}^2$. Then $F = 1.01\\cdot10^{5}\\,\\text{N}$, a hundred times too much."
+        },
+        {
+          "text": "$10^{7}\\,\\text{N}$",
+          "feedback": "Error: the force was found by dividing, $F = p/A = \\tfrac{1.01\\cdot10^{5}}{0.010} = 1.0\\cdot10^{7}$. From $p = F/A$ it follows that $F = pA$."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "Pressure is force divided by area, so $F = p/A$.",
+          "feedback": "Wrong: $p = F/A$ gives $F = pA$. Dividing would give $1.0\\cdot10^{7}$ in the unit Pa/m², which is not a force."
+        },
+        {
+          "text": "The force is $F = pA$, with air pressure $101\\,\\text{kPa}$ and $A = 100\\,\\text{cm}^2 = 0.01\\,\\text{m}^2$.",
+          "feedback": "Correct: pressure is multiplied by area, and the area is converted to square metres.",
+          "correct": true
+        },
+        {
+          "text": "Air is light, so the force is of the order of the weight of the palm.",
+          "feedback": "The air pressure is still $1.0\\cdot10^{5}\\,\\text{Pa}$, so the force is $pA\\approx10^{3}\\,\\text{N}$, not the weight of a palm."
+        },
+        {
+          "text": "The area of a palm is about $1\\,\\text{m}^2$, so $F = pA \\approx 10^{5}\\,\\text{N}$.",
+          "feedback": "A palm is small: $100\\,\\text{cm}^2 = 0.01\\,\\text{m}^2$. The force would be $1.0\\cdot10^{5}\\,\\text{N}$, a hundred times too much."
+        }
+      ]
     }
   ],
   "level3": [
