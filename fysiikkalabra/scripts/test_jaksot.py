@@ -220,5 +220,27 @@ expect("the fixture is not a unit of the site", "koejakso" not in jaksot.ids())
 expect("course_unit finds the unit whose header names the course, and none for a course without one",
        jaksot.course_unit("KILPAROBO") == "kilparobo" and jaksot.course_unit("NONE") is None)
 
+# 71.5 B1: a unit taught in English (TSC) is English content in every site language: marked lang="en", never Finnish soft hyphens
+import tablefit
+tsc = "transatlantic"
+expect("an English-taught unit is English-only in fi and fi-easy, not in en; a Finnish unit is not", jaksot.english_only(tsc, "fi") and jaksot.english_only(tsc, "fi-easy")
+       and not jaksot.english_only(tsc, "en") and not jaksot.english_only("kilparobo", "fi"))
+for lang in ("fi", "fi-easy", "en"):
+    for name, _title, _lead, sub in jaksot.pages(tsc, lang, {"head": ""}):
+        page_html = f'<html lang="{"en" if lang == "en" else "fi"}"><body>{sub}</body></html>'
+        fitted = tablefit.fit(page_html, tablefit.finnish_page(page_html))
+        expect(f"{lang}/{name}: no Finnish soft hyphens in the English unit's page", "\u00ad" not in fitted and (lang == "en" or 'class="kr-en" lang="en"' in sub), name)
+fi_table = '<html lang="fi"><table><tr><th>satunnaisvirhe</th></tr></table></html>'
+expect("a Finnish page still gets its table hyphenation", "\u00ad" in tablefit.fit(fi_table, tablefit.finnish_page(fi_table)))
+# 71.5 B3: a picture's credit is one short line and the whole source in a closed details; nothing of the text is lost
+cr = {"text": "A picture. Image credit: NASA/JPL-Caltech/MSSS. Source: NASA. Licence text.", "url": "https://example.org/x"}
+expect("credit_short: taken from 'Image credit: X.', given, or empty", jaksot.credit_short(cr) == "NASA/JPL-Caltech/MSSS" and jaksot.credit_short(dict(cr, short="NASA")) == "NASA"
+       and jaksot.credit_short({"text": "Author, CC BY 4.0"}) == "")
+for b in jaksot.load(tsc)["pages"][0]["blocks"]:
+    if b["type"] == "kuva" and b.get("credit"):
+        html = jaksot.pages(tsc, i18n.SOURCE, {"head": ""})[0][3]
+        expect(f'{b["file"]}: short line "Image: ..." and the whole credit text in a closed details', f'<p class="kr-credit">Image: {jaksot.credit_short(b["credit"])}</p>' in html
+               and '<details class="kr-credit-more"><summary>Source and licence</summary>' in html and jaksot.esc(b["credit"]["text"]) in html, b["file"])
+
 print("\nall jaksot tests passed" if not fails else f"\n{fails} FAILED"); sys.exit(1 if fails else 0)
 
