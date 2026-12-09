@@ -43,7 +43,7 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
   site/<lang>/korjaukset.html                                  nothing (the booklets' correction list, scripts/korjaukset.py, 45a; test_home.py checks it)
   content/<lang>/tietoa.md, site/<lang>/tietoa.html          nothing (Sivustosta, the about page; test_home.py checks it)
   content/<lang>/tietosuoja.md, site/<lang>/tietosuoja.html  nothing (Tietosuoja, the privacy page; test_home.py checks it)
-  site/luvut.html                                              nothing (Luvut, the counts of the site, scripts/luvut.py, 73.1: it changes with every content change and is no
+  site/<lang>/luvut.html                                       nothing (Luvut, the counts of the site, scripts/luvut.py, 73.1: it changes with every content change and is no
                                                                lesson page; test_luvut.py runs in every run and the layout step checks it)
   site/<lang>/nain-opiskelet.html                              nothing (the study guide; test_home.py checks it)
   site/<lang>/kaavat.html                                      nothing (the formula index, scripts/kaavahakemisto.py, 17f PR 1; test_home.py and test_kaavat.py check it)
