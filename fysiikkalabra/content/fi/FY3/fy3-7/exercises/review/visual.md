@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8bb8903fbb269fb9
+CONTENT-HASH: 0fe4c4cbb3eecf9b
+SCOPE: delta added-exercise from 8bb8903fbb269fb9 base 7c23a78e2fbb
 
 ## Blocking
 
 ## Polish
-- [Minor] fy3-7-open-exercises-L3-1280-1 (8-20 Kaava, last row) — the numerator `cm_1T_1 + cm_2T_0 - sm_2` is stacked on two lines inside the fraction, which reads a little oddly next to the row above; fine to leave, or keep the numerator on one line if it fits.
+- [Minor] fy3-7-L1-10 Järkevyys — the chain "cm = 4,19 kJ/K · 2,0 = 8,4 kJ/K" drops the kilogram: c is kJ/(kg·K) and m is 2,0 kg; write $c m = 4{,}19\,\text{kJ/(kg}\cdot\text{K)}\cdot2{,}0\,\text{kg}$ (for science: the unit check).
+- [Minor] fy3-7-L1-10 Järkevyys — the range is written with a plain ellipsis "5,0·10^5 J … 1,0·10^6 J" while the rest of the set uses \ldots between the values; align the form.
 
 ## Checked
-- Delta (Kaava steps as aligned multi-row blocks; formula re-setting; previous scope line is for an earlier delta). Captures in content/fi/FY3/fy3-7/review/shots; exercise captures at 1280 px only.
-- fy3-7-open-exercises-L3-1280-1 (seven-row Kaava from Q_luovutettu = Q_vastaanotettu to T, aligned; Muunnokset), L3-1280-2 (Sijoitus rows with continuation, Vastaus, Järkevyys).
-- No clipping; layout intact.
+- Delta, added exercise only: fy3-7-open-exercises-1280-9 (task 8-10, hint, feedback, solution start) and -10 (rest of solution, Järkevyys).
+- Judged typography (aligned chains, order principle > symbols > substitution > result), Finnish, no figure involved, the set reading as one; layout checks by the packet.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

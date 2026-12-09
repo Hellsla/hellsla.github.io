@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ccb612016d41f41b
-Mode: delta
+CONTENT-HASH: 20cdd746575dd971
+SCOPE: delta added-exercise from ccb612016d41f41b base 59cea5741c08
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] solutions.md fy3-8-L2-11 — the aligned block ends with a comma and ", siis 4,8·10^-1 m" continues below it; fold the continuation into the chain or end the block without a comma.
 
 ## Checked
-- Delta: Vastaus of the rail-gap task now reads "a) $g_\text{min} = 13{,}2\,\text{mm}$ (alaraja pyöristetään ylöspäin: vähintään $14\,\text{mm}$), ja b) ..." and "kahden numeron tarkkuudella; alaraja pyöristetään kuitenkin aina ylöspäin".
-- Opened fy3-8-open-exercises-L3-1280-7 (Sijoitus, Vastaus, Mallivastaus c, Järkevyys), 1280 px, solutions open.
-- Judged: quantities in LaTeX with unit and thin space, decimal commas, aligned rows intact, nothing clipped. The sentence is fluent and consistent with the model answer c). The rounding-up rule is stated twice in the Vastaus, but with different content (value, then the reason for the precision), so it is not blocking.
-- No 360/390 px open-solution captures exist for exercises.
+- Delta: fy3-8-L2-11 (open-exercises-L2-1280-16, -17): chain, 1/K fractions, Arvio päässä, Järkevyys. Nothing clipped.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

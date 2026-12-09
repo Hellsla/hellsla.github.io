@@ -1,18 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 78c192e9688da8a6
-Mode: delta
+VERDICT: FAIL
+CONTENT-HASH: 9a369f6c43527ddb
 
 ## Blocking
-None.
+- [Major] solutions.md fy3-7-L1-10 Järkevyys (open-exercises-1280-10) — the check writes $cm = 4{,}19\,\text{kJ/K}\cdot2{,}0 = 8{,}4\,\text{kJ/K}$: c is given as kJ/K and m has no unit — a wrong unit in new text, the units do not multiply to the result — a student cannot follow it — write $cm = 4{,}19\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}}\cdot2{,}0\,\text{kg} = 8{,}4\,\tfrac{\text{kJ}}{\text{K}}$ and $\Delta T = \dfrac{Q}{cm}$ with Q and the numbers substituted.
 
 ## Polish
-None.
+- [Minor] solutions.md fy3-7-L1-10 — last sentence "Tämä sopii siihen, että…" is vague; say "Jään sulattaminen vaatii siis yhtä paljon energiaa kuin saman vesimäärän lämmittäminen noin 80 K."
 
 ## Checked
-- Delta: the Kaava step as aligned multi-row blocks. Captures are newer than solutions.md and match the hash.
-- Opened at 1280 px, solutions open: fy3-7-open-exercises-L2-1280-5, L3-1280-4.
-- Judged: the five-row E = Pt … m = Pt/r block and the seven-row E_vesi … r = (P1 − P2)t/(Δm1 − Δm2) block: equals signs in one column, one equation per row, nothing clipped, Muunnokset below unaffected.
-- No 360/390 px open-solution captures exist for exercises.
+- Delta: fy3-7-L1-10 (open-exercises-1280-10): chain, Assumptions, Järkevyys block rendered with the unit defect.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 3 · Finnish 4 · accessibility 4
