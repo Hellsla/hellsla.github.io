@@ -486,7 +486,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{kg}$",
-          "feedback": "Correct: heat $20\\,000\\,\\text{kWh} = 72\\,000\\,\\text{MJ}$, fuel energy $72\\,000\\,\\text{MJ} : 0.90 = 80\\,000\\,\\text{MJ}$ and mass $m = 1.7\\cdot10^{3}\\,\\text{kg}$, about one and a half tonnes.",
+          "feedback": "Correct: heat $20\\,000\\,\\text{kWh} = 72\\,000\\,\\text{MJ}$, fuel energy $80\\,000\\,\\text{MJ}$ (divided by the efficiency $0.90$) and mass $m = 1.7\\cdot10^{3}\\,\\text{kg}$, about one and a half tonnes.",
           "correct": true
         },
         {

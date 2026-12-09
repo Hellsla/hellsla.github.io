@@ -386,7 +386,7 @@ c) A wind turbine burns no fuel, so its emission during operation is practically
 
 **Assumptions.** The heat need $20\,000\,\text{kWh}$, the efficiency $90\,\%$ and $H = 47\,\text{MJ/kg}$ (MAFY, heating values of fuels) are given. The yearly heat need of a detached house is typically $15\,000\ldots25\,000\,\text{kWh}$ and the efficiency of a gas boiler $85\ldots95\,\%$, so the calculation is worth repeating with these extremes.
 
-**Conversion.** $1\,\text{kWh} = 1000\,\text{W} \cdot 3600\,\text{s} = 3.6\,\text{MJ}$, so $E_\text{useful} = 20\,000 \cdot 3.6\,\text{MJ} = 72\,000\,\text{MJ}$.
+**Conversion.** Since $1\,\text{kW}\cdot 3600\,\text{s}$ is $3.6\,\text{MJ}$, $1\,\text{kWh} = 3.6\,\text{MJ}$. So the useful energy is $20\,000 \cdot 3.6\,\text{MJ}$, that is $E_\text{useful} = 72\,000\,\text{MJ}$.
 
 **Formula in symbols.** $\eta = \tfrac{E_\text{useful}}{E}$ and $E = Hm$, so $m = \tfrac{E_\text{useful}}{\eta H}$.
 

@@ -342,7 +342,7 @@ c) Tuulivoimalassa ei polteta polttoainetta, joten sen käytönaikainen pääst�
 
 **Oletukset.** Lämmöntarve $20\,000\,\text{kWh}$, hyötysuhde $90\,\%$ ja $H = 47\,\text{MJ/kg}$ (MAFY, polttoaineiden lämpöarvoja) on annettu. Omakotitalon vuotuinen lämmöntarve on tyypillisesti $15\,000\ldots25\,000\,\text{kWh}$ ja kaasukattilan hyötysuhde $85\ldots95\,\%$, joten laskenta kannattaa tehdä myös näillä ääriarvoilla.
 
-**Muunnos.** $1\,\text{kWh} = 1000\,\text{W} \cdot 3600\,\text{s} = 3{,}6\,\text{MJ}$, joten $E_\text{hyöty} = 20\,000 \cdot 3{,}6\,\text{MJ} = 72\,000\,\text{MJ}$.
+**Muunnos.** Koska $1\,\text{kW}\cdot 3600\,\text{s}$ on $3{,}6\,\text{MJ}$, pätee $1\,\text{kWh} = 3{,}6\,\text{MJ}$. Siis hyötyenergia on $20\,000 \cdot 3{,}6\,\text{MJ}$, eli $E_\text{hyöty} = 72\,000\,\text{MJ}$.
 
 **Kaava symbolein.** $\eta = \tfrac{E_\text{hyöty}}{E}$ ja $E = Hm$, joten $m = \tfrac{E_\text{hyöty}}{\eta H}$.
 

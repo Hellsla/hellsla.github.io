@@ -486,7 +486,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{kg}$",
-          "feedback": "Oikein: lämpö $20\\,000\\,\\text{kWh} = 72\\,000\\,\\text{MJ}$, polttoaineen energia $72\\,000\\,\\text{MJ} : 0{,}90 = 80\\,000\\,\\text{MJ}$ ja massa $m = 1{,}7\\cdot10^{3}\\,\\text{kg}$, noin puolitoista tonnia.",
+          "feedback": "Oikein: lämpö $20\\,000\\,\\text{kWh} = 72\\,000\\,\\text{MJ}$, polttoaineen energia $80\\,000\\,\\text{MJ}$ (jaettuna hyötysuhteella $0{,}90$) ja massa $m = 1{,}7\\cdot10^{3}\\,\\text{kg}$, noin puolitoista tonnia.",
           "correct": true
         },
         {
