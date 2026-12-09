@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6c2259013e921e84
-SCOPE: delta added-exercise from f349fa81cb155b7b base 7c23a78e2fbb
+CONTENT-HASH: 3b01f951d4bbbae1
 ## Blocking
 (none)
 ## Polish
-- fy3-7-L1-10: the solution and distractor feedback write "s : m"; use s/m or a fraction.
-- fy3-7-L1-10 uses s = 333 kJ/kg while L2-08 uses 334 kJ/kg; keep one table value across the set.
+(none)
 ## Checked
-- Task: a lookup (MAFY) with a hint naming the table; the situation first, the question last.
-- Distractors are real errors (J vs kJ, division, vaporisation heat); numbers check (666 J, 1.7e5, 4.5e6 J which rounds to 1e7 by the stated rule).
-- Solution notes the ice is already at 0 °C, so no warming step; sanity check 80 K for 2 kg of water is correct.
-- Fits the slot (latent heat of fusion) and is not a repeat of L1-01 (cool bag) in kind.
-- Delta: only the added exercise judged; the rest is as passed. Captures not opened (judged from the packet's JSON and solution).
+- Delta: only the Reasonableness paragraph of the cool-bag solution changed; the rest is as passed.
+- The data are now stated separately (c = 4.19 kJ/(kg·K), m = 2.0 kg, cm = 8.4 kJ/K), so a student can follow the unit step.
+- The closing sentence now ties the 80 K comparison to melting the ice directly, which is a clearer sanity check.
+- Numbers hold: 2.0 kg of ice takes about 670 kJ, and 670 kJ / 8.4 kJ/K is about 80 K.

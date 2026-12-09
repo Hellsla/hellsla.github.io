@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 9a369f6c43527ddb
-SCOPE: delta added-exercise from 78c192e9688da8a6 base 59cea5741c08
+CONTENT-HASH: 7170611c28d3b0b4
 ## Blocking
 (none)
 ## Polish
-- fy3-7-L1-10 — same calculation as L1-01 (ice at 0 °C, Q = sm); different only in the estimation form and the table lookup. Fine, but a different phase change (e.g. steam) would add variety.
+(none)
 ## Checked
-- L1-10: lookup of s from MAFY with the table named in the hint, not disclosing the value; question last.
-- Distractors: kJ/J mix-up, division instead of product, r used instead of s; all numbers verified (666 J, 1,7·10^5, 4,5·10^6).
-- Solution complete and consistent (666 kJ = 6,7·10^5 J, range 5·10^5...10^6 J, water comparison ≈ 80 K).
-- Level 1 right: one formula, no state changes beyond melting.
-- Judged from the packet (added exercise, its solution, the set list); captures not opened. Hash unchanged at start and end.
+- Diff: the Järkevyys line of the L1 ice-bag solution now names c and m separately before c·m = 8,4 kJ/K; this is clearer and repairs the earlier skipped step.
+- Numbers hold: 2,0 kg ice needs 668 kJ, and 668 kJ / (8,4 kJ/K) ≈ 80 K. The text rounds the bag to 10^6 J as an order of magnitude, so the 80 K belongs to the 2,0 kg case.
+- The closing sentence now states the comparison (melting needs as much energy as warming the same water about 80 K), as in the lesson's misconception text.
+- Finnish and units are correct, with LaTeX units.
+- Judged from the packet diff and context; captures not opened. Hash unchanged at start and end.
