@@ -8,6 +8,7 @@ jaksot/<id>/
   kohteet/          yksi tiedosto per kohde (ohje, työpaja, projekti)
   kuvat/            jakson SVG-kuvat (`kuva`-lohko); käännös voi tarjota oman `<kieli>/kuvat/`-tiedoston samalla nimellä
   en/, fi-easy/     käännös: jakso.json ja kohteet/ samoilla nimillä; puuttuva tiedosto näytetään suomeksi
+assets/sims/<id>/<nimi>/   jakson simulaatiot (`simulaatio`-lohko): sim.js, valinnainen model.js ja sim.css; julkaistaan polkuun sims/<id>/<nimi>/
 ```
 
 `jakso.json` alkaa aina samalla otsakkeella:
@@ -75,6 +76,8 @@ sivut on rakennettu; mikä tahansa jakso voi käyttää niitä. Malli jokaisesta
 | `kuva` | kuva jakson kansiosta `kuvat/`: SVG (sivuun sellaisenaan, ei skriptiä eikä ulkoisia osoitteita; merkinnät LaTeXina) tai jpg, png, webp (paikallinen tiedosto, `width` ja `height` pikseleinä, enintään 1,5 MB, ei linkitystä muualta); pakolliset `alt` ja `caption`, valinnaiset `credit` `{text, url?}` (lähde, tekijä, lisenssi pienellä kuvatekstin alla) ja `wide` (koko sivun leveys, sivun avauskuvalle) |
 | `taulukko` | taulukko: `head`, `rows` (rivin ensimmäinen solu on sen otsikko) |
 | `vertailu` | vertailutaulukko: `head` (vertailtavat), `rows` `{label, cells}`, solu voi olla `{t, rel}` (palkki 0…1); `ahjo.js` lisää jokaiselle sarakkeelle painikkeen (ilman skriptiä kaikki sarakkeet näkyvät) |
+| `simulaatio` | simulaatio kuten oppituntisivulla: canvas, simulaation oma nopeusvalinta (hidas · normaali · nopea), vain merkinnät ja arvot canvasilla ja kolme suljettua laatikkoa. Kentät: `id`, `title`, `lead` (enintään 30 sanaa, laatikoiden alla), `sim` (kansion nimi kansiossa `assets/sims/<jakson id>/`; puuttuva kansio on rakennusvirhe), `howto`, `model`, `calc` (kappaleiden listat laatikoihin Käyttöohje, Mallin oletukset ja Laskennan selitys; otsikot ovat oppituntisivun samat, ei uutta käyttöliittymätekstiä). Simulaation omat tekstit ovat `lang/<kieli>.json`-tiedostossa kohdassa `sims.<nimi>`; staattinen simulaatio lisätään listaan `STATIC` (`templates/sim-embed.js`, nimi `<jakson id>/<nimi>`). Yksi simulaatio sivulla, ei `rinnakkain`-lohkon sisällä |
+| `avattava` | suljettu laatikko (natiivi `<details>`, ei skriptiä, näppäimistöllä avattava, tulostuu auki): `summary` (painikkeen teksti kirjoittajan sanoin, esim. malliratkaisulle "Näytä ratkaisu"), `blocks`: `teksti`, `lista`, `taulukko` (vaatii `caption`) tai `kappale` (näyttökaava on kappale `"$$…$$"`) ilman otsikkoa; ei sisäkkäistä `avattava`- tai `simulaatio`-lohkoa; valinnainen `id` |
 
 Lukuja ja yksiköitä kirjoitetaan LaTeXina `$…$` (KaTeX ladataan sivulle, kun teksti sisältää `$…$`).
 

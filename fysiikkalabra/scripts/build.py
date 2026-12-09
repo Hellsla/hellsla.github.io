@@ -787,7 +787,7 @@ def page(title, body, crumbs, name, description, main_class="reading", full_titl
     the site's name is not said twice."""
     head = full_title or f"{title} — {T('site.name')}"
     tpl_ = page_tpl
-    if re.search(r"\$[^$\s][^$]*\$", body):   # a chapter title with a formula (curriculum.json "$pV = nRT$"): the lesson pages' KaTeX
+    if re.search(r"\$[^$\s][^$]*\$", body) or 'id="sim-root"' in body:   # a chapter title with a formula (curriculum.json "$pV = nRT$"): the lesson pages' KaTeX
         tpl_ = (tpl_.replace('<link rel="stylesheet" href="site.css">', '<link rel="stylesheet" href="vendor/katex/katex.min.css">\n<link rel="stylesheet" href="site.css">', 1)
                 .replace("</body>", '<script src="vendor/katex/katex.min.js"></script><script src="vendor/katex/contrib/auto-render.min.js" '
                          'onload="renderMathInElement(document.querySelector(\'main\'),{delimiters:['
@@ -983,6 +983,12 @@ for _jid in jaksot.ids():   # the unit's own pictures (kuva blocks, scripts/jaks
     for _f in jaksot.raster_files(_jid):
         _ref = f"{jaksot.PIC_DIR}/{_jid}/{_f.name}"
         (SITE / _ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(_f, SITE / _ref); assets.append(_ref)
+for _jid, _sims in jaksot.sim_uses().items():   # the simulations a unit's simulaatio blocks use (assets/sims/<unit id>/<name>/): published whole, like a lesson's
+    for _name in _sims:
+        _pub = jaksot.sim_pub(_jid, _name); _src = jaksot.sim_folder(_jid, _name)
+        if not (_src / "sim.js").is_file(): sys.exit(f"ERROR: jaksot/{_jid}: simulation {_src.relative_to(ROOT)}/sim.js is missing (a simulaatio block)")
+        shutil.copytree(_src, SITE / _pub, dirs_exist_ok=True)
+        assets.extend(f"{_pub}/{_f}" for _f in ("sim.js", "model.js") if (_src / _f).is_file())
 UNIT_PAGES = {}  # {(language, unit id): the unit page's html before rebase()}, for the minikoe pages (scripts/koetila.py)
 expected = []  # pages every language must have written
 removed = []   # lessons on the live site that this build leaves out
