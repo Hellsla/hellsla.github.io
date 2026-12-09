@@ -1666,7 +1666,7 @@
           "type": "linkit",
           "id": "sources",
           "title": "Sources",
-          "lead": "Facts and values in this part come from these pages (checked in December 2026). The Moon dose is from the Chang'e-4 lander (Zhang and others, Science Advances, 2020).",
+          "lead": "Facts and values in this part come from these pages. The Moon dose is from the Chang'e-4 lander (Zhang and others, Science Advances, 2020). The conductivities in the insulation simulation are indicative values and were not checked against their source.",
           "links": [
             {
               "title": "NASA Moon fact sheet",
