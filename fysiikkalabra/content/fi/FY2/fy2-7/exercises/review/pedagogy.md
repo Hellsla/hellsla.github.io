@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d6e6786768630175
+CONTENT-HASH: 77a0c2340110a1e1
+SCOPE: delta added-exercise from d6e6786768630175 base 16be6589b711
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- solutions.md fy2-7-L2-11 Järkevyys — 'Joulut ovat pieniä' reads as 'Christmases'; fix: 'Joule on pieni yksikkö:' .
 
 ## Checked
-- The only change is the L1 spring heat-loss explanation in solutions.md: it now reads as a contrast (feed-in falls about 48 %, loss only about 35 %) with the reason after it; this repairs my earlier Polish finding.
-- Numbers unchanged and correct (820 to 430 is -48 %, 75 to 49 is -35 %); the answer and reasonableness check are untouched.
+- L2-11 level: E = Pt with average power, kWh to J, an own-reasoning step; fits level 2 and kWh goal.
+- Distractors: 1,6e7 J (3600 J per kWh), 1,3e9 J (one month), 1,6e11 J (5 kW) all numerically correct.
+- Reasons: seconds multiplication leaving kJ, peak power as average, kWh as 3600 J; each feedback names the error and the factor.
+- Correct 1,58e10 J is 1e10 J; the 0,25-0,9 kW range stays within it.
+- Solution staged; mean power given so no unprepared trap.
+- Hash at start and end identical; only the added exercise judged, set progression checked from the list.
