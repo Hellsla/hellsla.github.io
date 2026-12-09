@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c072a330d11f9aa6
+CONTENT-HASH: 578c62819bbca104
+SCOPE: delta added-exercise from c072a330d11f9aa6 base 16be6589b711
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] fy2-5-L1-10 Oikein-feedback and solution — 'tuhansia megajoulejaa' is not Finnish — write 'tuhansia megajoulea'.
+- [Minor] fy2-5-L1-10 Tarkempi lasku — '0,72 kg/l: 1250 MJ' and '0,78 kg/l: 2031 MJ' read as divisions because the project uses the colon for division — write 'antaa 1250 MJ' / 'antaa 2031 MJ'.
 
 ## Checked
-- Delta (L3-04 d solution: fy2-5-open-exercises-L3-1280-6 opened; the pellet mass, 3313,5 kg, and the difference row 4023,5 kg - 3313,5 kg = 710,0 kg now agree; rows align at =, units upright, answer and reasonableness blocks intact); the exercise set has no shots folder of its own, so the lesson's current captures of the same page were used.
+- fy2-5-open-exercises-1280-9.png (L1-10 solution and answer box); task text and feedback from the packet. The upright l unit follows the project's convention.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5
