@@ -335,7 +335,7 @@
         },
         {
           "text": "$10^{-6}\\,\\text{W/m}^2$",
-          "feedback": "Oikein: pallopinnan ala on $4\\pi r^2 = 4\\pi \\cdot (10\\,\\text{m})^2 \\approx 10^{3}\\,\\text{m}^2$, joten $I \\approx 10^{-3}\\,\\text{W} / 10^{3}\\,\\text{m}^2 = 10^{-6}\\,\\text{W/m}^2$.",
+          "feedback": "Oikein: pallopinnan ala on $4\\pi r^2 \\approx 10^{3}\\,\\text{m}^2$, kun $r = 10\\,\\text{m}$. Intensiteetti on teho pinta-alaa kohti, joten se on noin $10^{-6}\\,\\text{W/m}^2$.",
           "correct": true
         },
         {

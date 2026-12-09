@@ -340,10 +340,24 @@ $$, which differs by less than $1\,\%$ from the first (reading accuracy). The po
 
 **Formula in symbols.** $I = \dfrac{P}{A}$ and for a sphere $A = 4\pi r^2$, so $I = \dfrac{P}{4\pi r^2}$.
 
-**Estimate in your head.** $A = 4\pi r^2 \approx 12.6 \cdot 100\,\text{m}^2 \approx 10^{3}\,\text{m}^2$, and $I \approx 10^{-3}\,\text{W} / 10^{3}\,\text{m}^2 = 10^{-6}\,\text{W/m}^2$.
+**Estimate in your head.** The area of the sphere is $4\pi r^2$:
 
-**Closer calculation.** $I = \dfrac{1.0\cdot10^{-3}\,\text{W}}{4\pi \cdot (10\,\text{m})^2} = 7.96\cdot10^{-7}\,\text{W/m}^2$. The factor $7.96$ is greater than $3$, so the value is closer to $10^{-6}$ than to $10^{-7}$ and the order of magnitude is $10^{-6}\,\text{W/m}^2$.
+$$\begin{aligned} A &= 4\pi r^2 \\ &\approx 12.6 \cdot 100\,\text{m}^2 \\ &\approx 10^{3}\,\text{m}^2 \end{aligned}$$
+
+The intensity is then
+
+$$\begin{aligned} I &\approx \dfrac{10^{-3}\,\text{W}}{10^{3}\,\text{m}^2} \\ &= 10^{-6}\,\text{W/m}^2 \end{aligned}$$
+
+**Closer calculation.**
+
+$$\begin{aligned} I &= \dfrac{P}{4\pi r^2} \\ &= \dfrac{1.0\cdot10^{-3}\,\text{W}}{4\pi \cdot (10\,\text{m})^2} \\ &= 7.96\cdot10^{-7}\,\text{W/m}^2 \end{aligned}$$
+
+The factor $7.96$ is greater than $3$, so the value is closer to $10^{-6}$ than to $10^{-7}$ and the order of magnitude is $10^{-6}\,\text{W/m}^2$.
 
 **Answer:** $10^{-6}\,\text{W/m}^2$; reasoning: the power spreads over a sphere, $I = P/(4\pi r^2)$, and the distance is substituted in metres.
 
-**Reasonableness:** At a distance of $8\ldots12\,\text{m}$ the intensity is $5.5\cdot10^{-7}\ldots1.2\cdot10^{-6}\,\text{W/m}^2$, always the same order of magnitude $10^{-6}\,\text{W/m}^2$. The intensity level would be $10\,\text{dB} \cdot \lg\dfrac{7.96\cdot10^{-7}}{1.0\cdot10^{-12}} \approx 59\,\text{dB}$, about that of ordinary speech, which fits a speaker of about a milliwatt.
+**Reasonableness:** At a distance of $12\,\text{m}$ the intensity is $5.5\cdot10^{-7}\,\text{W/m}^2$ and at $8\,\text{m}$ it is $1.2\cdot10^{-6}\,\text{W/m}^2$, always the same order of magnitude $10^{-6}\,\text{W/m}^2$. The intensity level is
+
+$$\begin{aligned} L &= 10\,\text{dB} \cdot \lg\dfrac{I}{I_0} \\ &= 10\,\text{dB} \cdot \lg\dfrac{7.96\cdot10^{-7}\,\text{W/m}^2}{1.0\cdot10^{-12}\,\text{W/m}^2} \\ &\approx 59\,\text{dB} \end{aligned}$$
+
+This is about that of ordinary speech and fits a speaker of about a milliwatt.

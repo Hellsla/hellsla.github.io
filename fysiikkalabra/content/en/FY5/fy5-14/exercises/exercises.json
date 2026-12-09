@@ -175,16 +175,16 @@
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Error: the prefix kilo was read as ten thousand, $2.0\\,\\text{kHz} = 2.0\\cdot10^{4}\\,\\text{Hz}$, which gives $\\lambda = 343.4/(2.0\\cdot10^{4}) \\approx 1.7\\cdot10^{-2}\\,\\text{m}$. The prefix kilo means a thousand: $1\\,\\text{kHz} = 10^{3}\\,\\text{Hz}$."
+          "feedback": "Error: the prefix kilo was read as ten thousand, $2.0\\,\\text{kHz} = 2.0\\cdot10^{4}\\,\\text{Hz}$, which gives $\\lambda \\approx 1.7\\cdot10^{-2}\\,\\text{m}$. The prefix kilo means a thousand: $1\\,\\text{kHz} = 10^{3}\\,\\text{Hz}$."
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",
-          "feedback": "Correct: $\\lambda = v/f \\approx 340\\,\\text{m/s} / 2000\\,\\text{Hz} \\approx 0.17\\,\\text{m}$, a few tens of centimetres.",
+          "feedback": "Correct: $\\lambda = v/f \\approx 0.17\\,\\text{m}$, a few tens of centimetres.",
           "correct": true
         },
         {
           "text": "$10^{2}\\,\\text{m}$",
-          "feedback": "Error: the frequency was taken as $2.0\\,\\text{Hz}$, so the prefix kilo was forgotten, which gives $\\lambda = 343.4/2.0 \\approx 1.7\\cdot10^{2}\\,\\text{m}$. A wave a thousand times longer than the correct one would not fit in a room."
+          "feedback": "Error: the frequency was taken as $2.0\\,\\text{Hz}$, so the prefix kilo was forgotten, which gives $\\lambda \\approx 1.7\\cdot10^{2}\\,\\text{m}$. A wave a thousand times longer than the correct one would not fit in a room."
         }
       ]
     }

@@ -406,7 +406,7 @@ ja $21{,}1\,\text{kN} : 4 = 5{,}27\,\text{kN}$.
 
 **Arvio päässä.** $\gamma \approx 7\cdot10^{-11}$, $M \approx 7\cdot10^{22}\,\text{kg}$ ja $R^2 \approx 3\cdot10^{12}\,\text{m}^2$ antavat $g \approx \tfrac{5\cdot10^{12}}{3\cdot10^{12}}\,\text{m/s}^2 \approx 1{,}6\,\text{m/s}^2$, siis noin $10^{0}\,\text{m/s}^2$.
 
-**Tarkempi lasku.** $g = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \cdot \tfrac{7{,}346\cdot10^{22}\,\text{kg}}{(1{,}737\cdot10^{6}\,\text{m})^2} = 1{,}62\,\text{m/s}^2$. Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{0}\,\text{m/s}^2$.
+**Tarkempi lasku.** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11} \cdot 7{,}346 \cdot 10^{22} \\ &= 4{,}903 \cdot 10^{12}\,\text{m}^3/\text{s}^2 \end{aligned}$$ $$\begin{aligned} g &= \dfrac{\gamma M}{R^2} \\ &= \dfrac{4{,}903 \cdot 10^{12}\,\text{m}^3/\text{s}^2}{(1{,}737 \cdot 10^{6}\,\text{m})^2} \\ &= 1{,}62\,\text{m/s}^2 \end{aligned}$$ Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{0}\,\text{m/s}^2$.
 
 **Vastaus:** $10^{0}\,\text{m/s}^2$.
 

@@ -326,7 +326,9 @@ There are enough participants for a difference to stand out statistically from r
 
 **Estimate in your head.** $v \approx 3\cdot10^{2}\,\text{m/s}$ and $f \approx 2\cdot10^{3}\,\text{Hz}$ give $\lambda \approx 10^{-1}\,\text{m}$.
 
-**Closer calculation.** $\lambda = \dfrac{343.4\,\text{m/s}}{2.0\cdot10^{3}\,\text{Hz}} = 0.1717\,\text{m} = 1.7\cdot10^{-1}\,\text{m}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{-1}\,\text{m}$.
+**Closer calculation.** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ &= \dfrac{343.4\,\text{m/s}}{2.0\cdot10^{3}\,\text{Hz}} \\ &= 0.1717\,\text{m} \\ &= 1.7\cdot10^{-1}\,\text{m} \end{aligned}$$
+
+ The factor $1.7$ is below $3$, so the order of magnitude is $10^{-1}\,\text{m}$.
 
 **Answer:** $10^{-1}\,\text{m}$.
 

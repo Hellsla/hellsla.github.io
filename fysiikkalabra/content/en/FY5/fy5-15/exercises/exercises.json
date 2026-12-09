@@ -335,7 +335,7 @@
         },
         {
           "text": "$10^{-6}\\,\\text{W/m}^2$",
-          "feedback": "Correct: the area of the sphere is $4\\pi r^2 = 4\\pi \\cdot (10\\,\\text{m})^2 \\approx 10^{3}\\,\\text{m}^2$, so $I \\approx 10^{-3}\\,\\text{W} / 10^{3}\\,\\text{m}^2 = 10^{-6}\\,\\text{W/m}^2$.",
+          "feedback": "Correct: the area of the sphere is $4\\pi r^2 \\approx 10^{3}\\,\\text{m}^2$ when $r = 10\\,\\text{m}$. Intensity is power per area, so it is about $10^{-6}\\,\\text{W/m}^2$.",
           "correct": true
         },
         {

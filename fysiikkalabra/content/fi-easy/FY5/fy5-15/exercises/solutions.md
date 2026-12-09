@@ -320,10 +320,24 @@ $$, mikä poikkeaa alle $1\,\%$ ensimmäisestä. Ero johtuu lukemistarkkuudesta.
 
 **Kaava symbolein.** $I = \dfrac{P}{A}$. Pallon pinnalle $A = 4\pi r^2$, joten $I = \dfrac{P}{4\pi r^2}$.
 
-**Arvio päässä.** $A = 4\pi r^2 \approx 12{,}6 \cdot 100\,\text{m}^2 \approx 10^{3}\,\text{m}^2$. Siksi $I \approx 10^{-3}\,\text{W} / 10^{3}\,\text{m}^2 = 10^{-6}\,\text{W/m}^2$.
+**Arvio päässä.** Pallon pinta-ala on $4\pi r^2$:
 
-**Tarkempi lasku.** $I = \dfrac{1{,}0\cdot10^{-3}\,\text{W}}{4\pi \cdot (10\,\text{m})^2} = 7{,}96\cdot10^{-7}\,\text{W/m}^2$. Kerroin $7{,}96$ on yli $3$. Luku on siis lähempänä potenssia $10^{-6}$ kuin potenssia $10^{-7}$. Suuruusluokka on $10^{-6}\,\text{W/m}^2$.
+$$\begin{aligned} A &= 4\pi r^2 \\ &\approx 12{,}6 \cdot 100\,\text{m}^2 \\ &\approx 10^{3}\,\text{m}^2 \end{aligned}$$
+
+Intensiteetti on silloin
+
+$$\begin{aligned} I &\approx \dfrac{10^{-3}\,\text{W}}{10^{3}\,\text{m}^2} \\ &= 10^{-6}\,\text{W/m}^2 \end{aligned}$$
+
+**Tarkempi lasku.**
+
+$$\begin{aligned} I &= \dfrac{P}{4\pi r^2} \\ &= \dfrac{1{,}0\cdot10^{-3}\,\text{W}}{4\pi \cdot (10\,\text{m})^2} \\ &= 7{,}96\cdot10^{-7}\,\text{W/m}^2 \end{aligned}$$
+
+Kerroin $7{,}96$ on yli $3$. Luku on siis lähempänä potenssia $10^{-6}$ kuin potenssia $10^{-7}$. Suuruusluokka on $10^{-6}\,\text{W/m}^2$.
 
 **Vastaus:** $10^{-6}\,\text{W/m}^2$. Perustelu: teho leviää pallon pinnalle, $I = P/(4\pi r^2)$. Etäisyys sijoitetaan metreinä.
 
-**Järkevyys:** Etäisyydellä $8\ldots12\,\text{m}$ intensiteetti on $5{,}5\cdot10^{-7}\ldots1{,}2\cdot10^{-6}\,\text{W/m}^2$. Suuruusluokka on aina sama, $10^{-6}\,\text{W/m}^2$. Intensiteettitaso olisi $10\,\text{dB} \cdot \lg\dfrac{7{,}96\cdot10^{-7}}{1{,}0\cdot10^{-12}} \approx 59\,\text{dB}$. Se vastaa tavallista puhetta ja sopii noin milliwatin kaiuttimelle.
+**Järkevyys:** Etäisyydellä $12\,\text{m}$ intensiteetti on $5{,}5\cdot10^{-7}\,\text{W/m}^2$. Etäisyydellä $8\,\text{m}$ se on $1{,}2\cdot10^{-6}\,\text{W/m}^2$. Suuruusluokka on aina sama, $10^{-6}\,\text{W/m}^2$. Intensiteettitaso on
+
+$$\begin{aligned} L &= 10\,\text{dB} \cdot \lg\dfrac{I}{I_0} \\ &= 10\,\text{dB} \cdot \lg\dfrac{7{,}96\cdot10^{-7}\,\text{W/m}^2}{1{,}0\cdot10^{-12}\,\text{W/m}^2} \\ &\approx 59\,\text{dB} \end{aligned}$$
+
+Tämä vastaa tavallista puhetta ja sopii noin milliwatin kaiuttimelle.

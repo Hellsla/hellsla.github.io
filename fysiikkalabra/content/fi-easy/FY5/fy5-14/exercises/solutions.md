@@ -300,7 +300,9 @@ Koehenkilöitä on niin paljon, että ero erottuu satunnaisesta vaihtelusta tila
 
 **Arvio päässä.** $v \approx 3\cdot10^{2}\,\text{m/s}$ ja $f \approx 2\cdot10^{3}\,\text{Hz}$ antavat $\lambda \approx 10^{-1}\,\text{m}$.
 
-**Tarkempi lasku.** $\lambda = \dfrac{343{,}4\,\text{m/s}}{2{,}0\cdot10^{3}\,\text{Hz}} = 0{,}1717\,\text{m} = 1{,}7\cdot10^{-1}\,\text{m}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{-1}\,\text{m}$.
+**Tarkempi lasku.** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ &= \dfrac{343{,}4\,\text{m/s}}{2{,}0\cdot10^{3}\,\text{Hz}} \\ &= 0{,}1717\,\text{m} \\ &= 1{,}7\cdot10^{-1}\,\text{m} \end{aligned}$$
+
+ Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{-1}\,\text{m}$.
 
 **Vastaus:** $10^{-1}\,\text{m}$.
 
