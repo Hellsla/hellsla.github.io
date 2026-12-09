@@ -15,35 +15,53 @@
       "nav": "Mission Control",
       "blocks": [
         {
+          "type": "periaate",
+          "text": "Build and test a space-technology prototype in our makerspace Ahjo, together with students from Orlando, Florida, then pitch it and publish a magazine about it in English."
+        },
+        {
           "type": "kuva",
           "id": "hero",
-          "file": "mission-control.svg",
-          "wide": true,
-          "alt": "Drawing of a dotted flight path leaving Earth, passing the Moon and arriving at Mars. A small satellite circles Earth. The labels read Earth, Moon, Mars and Mission Control; a few stars fill the sky.",
-          "caption": "Mission Control: from Earth past the Moon towards Mars. This is the route your mission team plans, tests and reports on."
+          "file": "iss-sts134-wide.webp",
+          "width": 1041,
+          "height": 400,
+          "alt": "The International Space Station seen from above: a long horizontal truss with large brown solar panel wings on both sides, over white clouds and dark land on Earth.",
+          "caption": "The International Space Station: crews from several countries work together in orbit. This course works the same way, across the Atlantic.",
+          "credit": {
+            "text": "International Space Station photographed from Space Shuttle Endeavour (STS-134), 29 May 2011. Photo credit: NASA. Source: NASA, \"International Space Station\" (image article, 14 May 2015). Resized and cropped. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+            "url": "https://www.nasa.gov/image-article/international-space-station-18/"
+          },
+          "wide": false
         },
         {
           "type": "pikavalikko",
           "title": "Where do I find?",
           "items": [
             {
-              "q": "What is this course about?",
+              "q": "What will I do in this course?",
               "href": "#about"
             },
             {
-              "q": "What will I create?",
+              "q": "What will I make?",
               "href": "#create"
+            },
+            {
+              "q": "Who are my partners in Orlando?",
+              "href": "#partners"
+            },
+            {
+              "q": "Is there a trip to Orlando?",
+              "href": "#orlando"
             },
             {
               "q": "How are the 16 lessons organised?",
               "href": "#phases"
             },
             {
-              "q": "How do we work with students in the United States?",
-              "href": "#together"
+              "q": "Where can this lead me?",
+              "href": "#future"
             },
             {
-              "q": "What do I do next?",
+              "q": "Where do I start?",
               "href": "#next"
             }
           ]
@@ -51,11 +69,34 @@
         {
           "type": "teksti",
           "id": "about",
-          "title": "What this course is about",
+          "title": "What you do in this course",
           "text": [
-            "Transatlantic Space Camp – From Space to Solutions is an international study unit that combines space science, technology, entrepreneurship and English. You work with students from the United States and explore space research, satellite technology, robotics, programming and artificial intelligence.",
-            "In the Makerspace Ahjo you apply physics and mathematics, carry out experiments, take measurements, and design, build and test your own prototype or simulation. You also look at real-world uses, weigh the costs and benefits of your idea and pitch it in English.",
-            "At the end you publish an English-language science and science-fiction magazine together with your American partners, with stories set in 2040."
+            "You pick a real problem from space technology and take it from a question to a working prototype or simulation. In Ahjo you apply physics and mathematics, take measurements, build, test, find what fails and make it better.",
+            "Students from the United States work on the same kind of problem. You swap data and feedback, then pitch your idea in English, as if it were a company, and write about it for a magazine with stories set in 2040."
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "create",
+          "title": "What you will make",
+          "lead": "Four things, one process: the project gives you something to write and pitch about, and the book gives you ideas for the project.",
+          "cards": [
+            {
+              "title": "A Mission Project",
+              "text": "In a team you choose a problem, build a prototype or simulation, test it and use your data to improve it."
+            },
+            {
+              "title": "A book from the Book Club",
+              "text": "You read one English-language book about space, engineering or the future. It gives you ideas for investigations, discussions and writing."
+            },
+            {
+              "title": "A magazine",
+              "text": "With your Finnish and American team you write one shared English magazine: your research and results, a critical look at technology, and stories set in 2040. We plan to publish it in Transatlantic Voices."
+            },
+            {
+              "title": "A pitch",
+              "text": "At the Transatlantic Space Summit in lesson 16 you pitch your project in English, as a company would: who needs it, what it costs and what your data show."
+            }
           ]
         },
         {
@@ -72,37 +113,33 @@
           }
         },
         {
-          "type": "kortit",
-          "id": "create",
-          "title": "What you will create",
-          "lead": "The three outputs belong together. They are one learning process, not three separate courses.",
-          "cards": [
-            {
-              "title": "A Mission Project",
-              "text": "In a team you investigate a problem, develop a solution, build a prototype or simulation, collect data, evaluate the results and present what you found."
-            },
-            {
-              "title": "A book from the Space Literature Book Club",
-              "text": "You read one English-language book about space exploration, science, engineering or science fiction. It gives you ideas for investigations, discussions and writing."
-            },
-            {
-              "title": "A magazine",
-              "text": "With a Finnish-American editorial team you make one shared English-language magazine: student research, experiment results, a critical look at technology, and stories set in 2040."
-            }
+          "type": "lista",
+          "id": "partners",
+          "title": "Your partners in Orlando",
+          "lead": "Pluris Academy is a private school in Orlando, Florida. Kennedy Space Center is about an hour away.",
+          "items": [
+            "At Pluris the idea is called the Garage: the class is a workshop where students invent, build, test and present, and the teacher guides by asking questions.",
+            "Ahjo is the Finnish counterpart: a makerspace where physics meets building, measuring and testing. Two workshops, one course.",
+            "You introduce yourselves and form international teams in lesson 4, and the collaboration runs through the whole course.",
+            "Both schools use comparable methods in their own experiments and exchange their data. You give each other feedback on prototypes and edit the magazine together.",
+            "Live sessions with Pluris belong to lessons 4, 8, 12, 15 and 16. Each has a backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "orlando",
+          "title": "A trip to Orlando (planned)",
+          "text": [
+            "We plan a trip to Orlando in December 2027: six students and two teachers, about 10 days. The six students are chosen on open criteria that are announced in advance. A return visit in spring 2028 is also possible.",
+            "The trip and the return visit go ahead only if funding is granted. The 16 lessons are complete without them."
           ]
         },
         {
           "type": "kuva",
-          "id": "moon-photo",
-          "file": "orientale-basin.webp",
-          "width": 1100,
-          "height": 1100,
-          "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
-          "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. Lesson 2 compares such places with Earth.",
-          "credit": {
-            "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://science.nasa.gov/resource/orientale-basin/"
-          }
+          "id": "route",
+          "file": "mission-control.svg",
+          "alt": "Drawing of a dotted flight path leaving Earth, passing the Moon and arriving at Mars. A small satellite circles Earth. The labels read Earth, Moon, Mars and Mission Control; a few stars fill the sky.",
+          "caption": "Mission Control: from Earth past the Moon towards Mars. This is the route your team plans, tests and reports on."
         },
         {
           "type": "kortit",
@@ -134,39 +171,49 @@
         },
         {
           "type": "kuva",
-          "id": "iss-photo",
-          "file": "iss-sts134.webp",
-          "width": 1041,
-          "height": 691,
-          "alt": "Aerial view of the International Space Station: a long horizontal truss with eight large brown solar panel wings, four on each side, and white radiator panels in the middle, above Earth's white clouds and dark land.",
-          "caption": "The International Space Station, a laboratory where crews from several countries work together in orbit. Teams on Earth keep it running.",
+          "id": "moon-photo",
+          "file": "orientale-basin.webp",
+          "width": 1100,
+          "height": 1100,
+          "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
+          "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. Lesson 2 compares such places with Earth.",
           "credit": {
-            "text": "International Space Station photographed from Space Shuttle Endeavour (STS-134), 29 May 2011. Photo credit: NASA. Source: NASA, \"International Space Station\" (image article, 14 May 2015). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://www.nasa.gov/image-article/international-space-station-18/"
+            "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+            "url": "https://science.nasa.gov/resource/orientale-basin/"
           }
         },
         {
           "type": "lista",
-          "id": "together",
-          "title": "How you work with students in the United States",
-          "lead": "Your partner school is Pluris Academy in Orlando, Florida. The collaboration runs through the whole course, not only the first lesson.",
+          "id": "future",
+          "title": "Where this can take you",
+          "lead": "The course runs in the first period of 2027–28 and connects to the school's diploma paths. We also plan:",
           "items": [
-            "You introduce yourselves and form international teams in lesson 4.",
-            "Both schools use comparable methods in their own experiments and exchange their measurement data.",
-            "You give each other feedback on prototypes and edit the magazine together.",
-            "Live sessions with the partner school belong to lessons 4, 8, 12, 15 and 16. Each has an asynchronous backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work.",
-            "The two schools do not have identical equipment or timetables, so shared experiments use ordinary items."
+            "presentations during the school day about study and career paths in science and technology",
+            "interviews with students about their further-study plans, as features for the magazine",
+            "a meeting with experts from Aalto University's satellite laboratory"
           ]
         },
         {
-          "type": "lista",
+          "type": "kortit",
           "id": "next",
-          "title": "What to do next",
-          "ordered": true,
-          "items": [
-            "Open the Flight Plan and read the essential question of each lesson. It is the question that lesson helps you answer.",
-            "Start with lesson 1, Welcome to the Space Camp. You explore the history of space exploration, meet the four Mission Projects and write a short introduction of yourself for your American partners.",
-            "Think about which kind of problem you would like to work on. You choose your Mission Project in lesson 6."
+          "title": "Where to start",
+          "lead": "Read the questions first, then try a real lesson.",
+          "cards": [
+            {
+              "title": "Flight Plan",
+              "text": "All 16 lessons in order, each with the question it helps you answer.",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 2 · Living Beyond Earth",
+              "text": "Compare Earth, the Moon and Mars, then test how insulation keeps a habitat warm.",
+              "href": "transatlantic-lesson-2.html"
+            },
+            {
+              "title": "Mission Projects",
+              "text": "Look at the twelve project questions and think about which one you would pick in lesson 6.",
+              "href": "transatlantic-mission-projects.html"
+            }
           ]
         }
       ]
@@ -175,7 +222,7 @@
       "file": "transatlantic-flight-plan.html",
       "nav": "Flight Plan",
       "title": "Flight Plan",
-      "lead": "All 16 lessons in order, each starting from one essential question. The lesson pages open here as they are finished.",
+      "lead": "Sixteen lessons, each built around one question you can answer by the end of it. Lessons open here as they are finished.",
       "blocks": [
         {
           "type": "kuva",
@@ -287,7 +334,7 @@
       "file": "transatlantic-mission-projects.html",
       "nav": "Mission Projects",
       "title": "Mission Projects",
-      "lead": "Four missions, twelve project ideas. You choose one project and carry it from a question to a result you can present.",
+      "lead": "Four missions, twelve projects. Pick the one that makes you most curious and take it from a question to a result you can pitch.",
       "blocks": [
         {
           "type": "pikavalikko",
@@ -340,19 +387,19 @@
           "type": "kortit",
           "id": "mission-a",
           "title": "Mission A · Moon and Mars Startups",
-          "lead": "Develop solutions for future human settlements on the Moon or Mars.",
+          "lead": "Design a home or a vehicle for the Moon or Mars, build a model, test it and pitch it as a company.",
           "cards": [
             {
-              "title": "A1 · Habitat Insulation",
-              "text": "How do material and thickness change how fast a warm container cools?"
+              "title": "A1 · Keep the habitat warm",
+              "text": "How do material and thickness change how fast a warm container cools? Test it, then pitch the best insulation."
             },
             {
-              "title": "A2 · Greenhouse Monitor",
+              "title": "A2 · A greenhouse that looks after itself",
               "text": "How do temperature and light inside a closed box change over a day, and can a simple controller keep them in range?"
             },
             {
-              "title": "A3 · Solar Power Planner",
-              "text": "How does panel angle change power, and how would a settlement need to size its panels on Mars?"
+              "title": "A3 · Power for a Mars settlement",
+              "text": "How does panel angle change power, and how many panels would a settlement need on Mars? You answer the second part with a model and published data."
             }
           ]
         },
@@ -361,24 +408,24 @@
           "id": "fig-habitat",
           "file": "habitat.svg",
           "alt": "Cross-section of a dome-shaped habitat on the Moon or Mars. The dome is a strong pressure shell, and arrows inside show the air pushing outward on it. A thick layer of regolith covers the shell as a radiation shield. Inside are the crew area and tanks and crates for water, oxygen and food. An airlock module on the left is the way in and out, and solar panels stand on the ground to the right.",
-          "caption": "A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Habitat Insulation, is about that heat."
+          "caption": "A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Keep the habitat warm, is about that heat."
         },
         {
           "type": "kortit",
           "id": "mission-b",
           "title": "Mission B · Satellite Challenge",
-          "lead": "Develop systems for collecting, analysing or communicating scientific data.",
+          "lead": "Collect, analyse or send scientific data, the way a satellite does.",
           "cards": [
             {
-              "title": "B1 · Atmosphere Sensor Stack",
-              "text": "How do temperature and pressure change with height in a building or on a hill, and what does a payload need to record it?"
+              "title": "B1 · Send a sensor up the hill",
+              "text": "How does air pressure change with height in a building or on a hill, and how small a change can your sensor detect? What does a payload need to record it?"
             },
             {
-              "title": "B2 · Satellite Data Visualiser",
-              "text": "What does open satellite data show about one environmental change, and how reliable is a graph of it?"
+              "title": "B2 · Finland and Florida from space",
+              "text": "Compare open satellite data of snow and forests in Finland with hurricanes and the coast in Florida. Pick one measurable quantity for each place, such as snow-cover days in Finland or sea-surface temperature in Florida, and ask how reliable your graph is. Pluris Academy, our partner school in Orlando, suggested this project."
             },
             {
-              "title": "B3 · Satellite Frame",
+              "title": "B3 · The strongest satellite frame",
               "text": "Which frame design is strongest for its mass within a size limit?"
             }
           ]
@@ -387,18 +434,18 @@
           "type": "kortit",
           "id": "mission-c",
           "title": "Mission C · Disaster Response with Ground Robots and Simulations",
-          "lead": "Explore how robots can support disaster response, using only safe tools: ground robots, simulations and small-scale models.",
+          "lead": "Find out how robots could help after a disaster, using ground robots, simulations and small models.",
           "cards": [
             {
-              "title": "C1 · Obstacle-Avoiding Rover",
+              "title": "C1 · A rover that dodges obstacles",
               "text": "How reliably can a slow rover detect and avoid obstacles in a model disaster area?"
             },
             {
-              "title": "C2 · Disaster Map Simulation",
-              "text": "How should a searching vehicle move to map an area quickly?"
+              "title": "C2 · Map a disaster area",
+              "text": "Which search route maps an area in the fewest steps? Compare routes in a simulation."
             },
             {
-              "title": "C3 · Delivery Cart",
+              "title": "C3 · Deliver the load",
               "text": "Can a line-following cart deliver a small load reliably on a model route?"
             }
           ]
@@ -407,44 +454,44 @@
           "type": "kortit",
           "id": "mission-d",
           "title": "Mission D · AI-Assisted Mission Control",
-          "lead": "Explore automation and artificial intelligence in monitoring technical systems. Automation follows fixed rules a person wrote. An AI-assisted method learns or searches from data. In every project you check what the system decides and claims.",
+          "lead": "Let automation and artificial intelligence watch a technical system, and check what they decide and claim. Automation follows fixed rules a person wrote. An AI-assisted method learns or searches from data.",
           "cards": [
             {
-              "title": "D1 · Anomaly Detector",
+              "title": "D1 · Catch the faulty sensor",
               "text": "When does a simple rule or a learned threshold detect a sensor problem, and when does it raise false alarms?"
             },
             {
-              "title": "D2 · Mission Control Dashboard",
-              "text": "What does an operator need on one screen to make a safe decision fast?"
+              "title": "D2 · The screen mission control needs",
+              "text": "What does an operator need on one screen to make the right decision within a time limit? Test it and count errors and seconds."
             },
             {
               "title": "D3 · Rules or AI?",
-              "text": "Does a rule-based or an AI-assisted method allocate scarce resources better in a scenario?"
+              "text": "Does a rule-based or an AI-assisted method allocate scarce resources with less waste in a scenario? Choose a measure, such as the amount left unused."
             }
           ]
         },
         {
           "type": "kortit",
           "id": "possible",
-          "title": "Possible projects (?)",
-          "lead": "Two ideas on top of the twelve core projects. They are possibilities, not part of the course. Nothing in the course or its assessment depends on them, and nothing here promises a place, a team or a date.",
+          "title": "Beyond the course",
+          "lead": "Two places to take your project further.",
           "cards": [
             {
-              "title": "Astro Pi (?)",
-              "text": "A programme run by ESA Education with the Raspberry Pi Foundation, in which young people write Python programs that run on Raspberry Pi computers on the International Space Station. Its two missions are called Mission Zero and Mission Space Lab. In this course it connects to Mission B: reading sensors and handling data."
+              "title": "Astro Pi",
+              "text": "A programme run by ESA Education with the Raspberry Pi Foundation, in which young people write Python programs that run on Raspberry Pi computers on the International Space Station. Its two missions are Mission Zero and Mission Space Lab. It connects to Mission B: reading sensors and handling data."
             },
             {
-              "title": "CanSat (?)",
-              "text": "A project in which a team builds a satellite the size of a drink can. It stays a question mark: the course does not build a CanSat. It connects to Mission B: B1 is a payload that records data indoors, and a team could carry that idea further after the 16 lessons."
+              "title": "CanSat",
+              "text": "A CanSat is a model satellite the size of a drink can. Project B1 prepares the idea: a payload that records data. After the course your team can continue to the CanSat competition (planned)."
             }
           ]
         },
         {
           "type": "teksti",
-          "id": "possible-note",
-          "title": "Before you plan on either",
+          "id": "safe",
+          "title": "What you work with",
           "text": [
-            "Who may take part, how teams apply, the deadlines and the rules are set by the organisers and can change every year. Read the programme's own page before you plan anything. Dates and rules are not promised here."
+            "You work with ground robots, simulations and small models, using ordinary classroom and makerspace tools. Drone-style mapping problems are studied in simulation. Astro Pi and CanSat go beyond the 16 lessons; their organisers set who may take part and when, so check the programme pages below."
           ]
         },
         {
@@ -480,16 +527,6 @@
             "Optional advanced extension",
             "Entrepreneurship connection",
             "Science magazine connection"
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "safe",
-          "title": "Safety and limits",
-          "text": [
-            "Your projects use ordinary classroom and Makerspace tools. No drones are built, programmed or flown in this course, and no rocket or launch is part of any lesson. Drone-style problems such as mapping and delivery are studied in simulation.",
-            "Which materials and equipment are available depends on your school. Nothing on this page promises a particular device. Your teacher tells you what you can use.",
-            "Mission B is about sensors and data. If a CanSat team and a competition become possible later (?), they continue after the 16 lessons. Nothing in the course or its assessment depends on one."
           ]
         },
         {
