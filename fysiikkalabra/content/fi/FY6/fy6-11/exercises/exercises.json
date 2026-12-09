@@ -137,7 +137,7 @@
       "choices": [
         {
           "text": "$10^{2}\\,\\text{V}$",
-          "feedback": "Tämä on lähellä kodin pistorasian jännitettä ($230\\,\\text{V}$), joka ei hyppää ilman läpi. Jännite $100\\,\\text{V}$ viiden millimetrin raossa tekisi kentän $100\\,\\text{V} : 5\\,\\text{mm} = 0{,}020\\,\\text{kV/mm}$, sata viisikymmentä kertaa heikomman kuin $3{,}0\\,\\text{kV/mm}$."
+          "feedback": "Tämä on lähellä kodin pistorasian jännitettä ($230\\,\\text{V}$), joka ei hyppää ilman läpi. Jännite $100\\,\\text{V}$ viiden millimetrin raossa tekisi kentän $0{,}020\\,\\text{kV/mm}$, sata viisikymmentä kertaa heikomman kuin $3{,}0\\,\\text{kV/mm}$."
         },
         {
           "text": "$10^{3}\\,\\text{V}$",

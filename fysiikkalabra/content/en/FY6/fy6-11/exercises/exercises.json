@@ -137,7 +137,7 @@
       "choices": [
         {
           "text": "$10^{2}\\,\\text{V}$",
-          "feedback": "This is close to the voltage of a household socket ($230\\,\\text{V}$), which does not jump through air. A voltage of $100\\,\\text{V}$ across a gap of five millimetres would make a field of $100\\,\\text{V} : 5\\,\\text{mm} = 0.020\\,\\text{kV/mm}$, a hundred and fifty times weaker than $3.0\\,\\text{kV/mm}$."
+          "feedback": "This is close to the voltage of a household socket ($230\\,\\text{V}$), which does not jump through air. A voltage of $100\\,\\text{V}$ across a gap of five millimetres would make a field of $0.020\\,\\text{kV/mm}$, a hundred and fifty times weaker than $3.0\\,\\text{kV/mm}$."
         },
         {
           "text": "$10^{3}\\,\\text{V}$",

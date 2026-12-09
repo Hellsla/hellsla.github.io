@@ -421,7 +421,7 @@
         },
         {
           "text": "The resistance is calculated with $R = \\rho l : A$, taking $1\\,\\text{mm}^2$ to be $10^{-3}\\,\\text{m}^2$.",
-          "feedback": "The formula is right but the conversion is not: $1\\,\\text{mm}^2 = (10^{-3}\\,\\text{m})^2 = 10^{-6}\\,\\text{m}^2$. With the wrong conversion the result would be $10^{-3}\\,\\Omega$."
+          "feedback": "The formula is right but the conversion is not: $1\\,\\text{mm}^2 = (10^{-3}\\,\\text{m})^2$, that is $10^{-6}\\,\\text{m}^2$. With the wrong conversion the result would be $10^{-3}\\,\\Omega$."
         }
       ]
     }

@@ -421,7 +421,7 @@
     },
     {
      "text": "Resistanssi lasketaan kaavalla $R = \\rho l : A$, kun $1\\,\\text{mm}^2$ otetaan arvona $10^{-3}\\,\\text{m}^2$.",
-     "feedback": "Kaava on oikea, mutta muunnos ei: $1\\,\\text{mm}^2 = (10^{-3}\\,\\text{m})^2 = 10^{-6}\\,\\text{m}^2$. Väärällä muunnoksella tulos olisi $10^{-3}\\,\\Omega$."
+     "feedback": "Kaava on oikea, mutta muunnos ei: $1\\,\\text{mm}^2 = (10^{-3}\\,\\text{m})^2$, eli $10^{-6}\\,\\text{m}^2$. Väärällä muunnoksella tulos olisi $10^{-3}\\,\\Omega$."
     }
    ]
   }
