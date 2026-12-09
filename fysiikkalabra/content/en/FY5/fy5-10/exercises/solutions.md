@@ -318,7 +318,7 @@ $v = f\lambda = 1.5\,\text{Hz} \cdot 1.2\,\text{m}$, that is, $v = 1.8\,\text{m/
 **Given:** the frequency of the lowest audible sound $f = 20\,\text{Hz}$, the speed of sound in air $v = 343.4\,\text{m/s}$ (MAFY, $20\,^\circ\text{C}$)
 **Find:** the order of magnitude of the wavelength $\lambda$
 **Principle:** Sound is wave motion, and its speed, frequency and wavelength are connected by the fundamental equation of wave motion $v = f\lambda$. In air the speed is nearly constant, so the order of magnitude of the wavelength comes from a division.
-**Model answer:**
+**Model answer:** The wavelength is the speed divided by the frequency; estimate in your head first, then calculate more exactly.
 **Formula in symbols.** $v = f\lambda$, so $\lambda = \dfrac{v}{f}$.
 **Conversions.** None needed: the frequency is in $\text{Hz} = 1/\text{s}$ and the speed in $\text{m/s}$.
 **Estimate in the head.** $v \approx 300\,\text{m/s}$ and $f = 20\,\text{Hz}$ give $\lambda \approx 15\,\text{m}$, so about $10^{1}\,\text{m}$.

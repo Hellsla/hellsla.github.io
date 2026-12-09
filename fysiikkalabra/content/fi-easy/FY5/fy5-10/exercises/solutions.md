@@ -292,7 +292,7 @@ $v = f\lambda = 1{,}5\,\text{Hz} \cdot 1{,}2\,\text{m}$, eli $v = 1{,}8\,\text{m
 **Annettu:** matalimman kuultavan äänen taajuus $f = 20\,\text{Hz}$, äänen nopeus ilmassa $v = 343{,}4\,\text{m/s}$ (MAFY, $20\,^\circ\text{C}$)
 **Kysytty:** aallonpituuden $\lambda$ suuruusluokka
 **Periaate:** Ääni on aaltoliikettä, ja sen nopeus, taajuus ja aallonpituus liittyvät toisiinsa aaltoliikkeen perusyhtälöllä $v = f\lambda$. Ilmassa nopeus on lähes vakio. Siksi aallonpituuden suuruusluokan saa jakolaskulla.
-**Mallivastaus:**
+**Mallivastaus:** Aallonpituus saadaan jakamalla nopeus taajuudella. Arvio tehdään ensin päässä ja sitten tarkemmin.
 **Kaava symbolein.** $v = f\lambda$, joten $\lambda = \dfrac{v}{f}$.
 **Muunnokset.** Ei tarvita: taajuus on yksikössä $\text{Hz} = 1/\text{s}$ ja nopeus yksikössä $\text{m/s}$.
 **Arvio päässä.** $v \approx 300\,\text{m/s}$ ja $f = 20\,\text{Hz}$ antavat $\lambda \approx 15\,\text{m}$, siis noin $10^{1}\,\text{m}$.
