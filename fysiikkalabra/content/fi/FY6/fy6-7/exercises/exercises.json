@@ -379,12 +379,12 @@
         },
         {
           "text": "$10^{8}\\,\\text{J}$",
-          "feedback": "Oikein: $E = Pt = 8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$. Kerroin 5,8 on yli $3$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
+          "feedback": "Oikein: $E = Pt$, $8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$. Kerroin 5,8 on yli $3$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
           "correct": true
         },
         {
           "text": "$10^{11}\\,\\text{J}$",
-          "feedback": "Tämä syntyy, kun kilo-etuliite otetaan kahdesti: $8{,}0\\,\\text{kW}$ kirjoitetaan $8{,}0\\cdot10^{6}\\,\\text{W}$ ja saadaan $8{,}0\\cdot10^{6}\\,\\text{W} \\cdot 7200\\,\\text{s} = 5{,}8\\cdot10^{10}\\,\\text{J}$. Kilo tarkoittaa kerrointa $10^{3}$ vain kerran."
+          "feedback": "Tämä syntyy, kun kilo-etuliite otetaan kahdesti: $8{,}0\\,\\text{kW}$ kirjoitetaan $8{,}0\\cdot10^{6}\\,\\text{W}$ ja saadaan $E = 5{,}8\\cdot10^{10}\\,\\text{J}$. Kilo tarkoittaa kerrointa $10^{3}$ vain kerran."
         }
       ],
       "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
@@ -395,7 +395,7 @@
         },
         {
           "text": "Energia on $E = Pt$, ja kilowattitunnit muunnetaan jouleiksi kertoimella $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$.",
-          "feedback": "Oikein: $E = 16\\,\\text{kWh} = 16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
+          "feedback": "Oikein: $E = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
           "correct": true
         },
         {
