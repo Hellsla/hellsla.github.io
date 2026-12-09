@@ -140,3 +140,12 @@ Johtopäätös kattavuudesta: ensimmäisen lukijan ohuet luvut (fy6-7, -8, -12, 
 - Toinen lukija ei lukenut kaikkien 170 tehtävän osia yhtä tarkasti; tarkka osakohtainen luku tehtiin vain tehtäville, joissa sähköopin avainsanoja oli selvästi (haku sähköopin termeillä per tehtävä) tai jotka #1101 nimesi. Tehtävä, jossa sähköoppi on vain yksi lause, on voinut jäädä huomaamatta. Tätä ei voi pitää täydellisenä seulontana.
 - Osa I (monivalinnat) ei kuulunut pilottiin. Sähköopin kohtia siellä on silti (esim. 2018-09 1.6–1.7, 2022-03 1.4–1.5, 2023-09 t4 on Osa II, 2024-09 1.5–1.6, 2025-03 1.6–1.7, 2026-03 1.12–1.14, 2026-09 1.7); ne tulevat mukaan, kun Osa I otetaan käyttöön.
 - Syksyn 2018 – kevään 2021 luokitus perustuu pisteytysohjeeseen, ei tehtävänantoon.
+
+## F. Rivit lisätty (koordinaattorin välittämä opettajan "joo lisätään fy6 toinen lukija", 2026-12-09)
+
+`yo/tehtavat.json`, kaikki `luonnos`, ei `tarkistettu`; ensimmäisen lukijan 68 FY6-riviä ja 14 + 3 erimielisyyttä ovat koskemattomia (lista yllä jää opettajalle).
+
+- **2021-03 t11 (Aurinkopaneeli)**: tehtävätason rivi korvattu viidellä osarivillä 11.1–11.5 (pisteet 3+3+5+5+4 = 20, pisteytysohjeen mukaan), `fy6-14`. Rivin vanha `ehdotus` (FY8) poistuu osarivien mukana.
+- **2018-09 t8** ja **2020-03 t9**: tehtävätason riviin täytetty `aihe` ja `luvut` (fy6-10/fy6-12 ja fy6-11/fy6-12). Rajatapauksia (R), antavat fy6-12:lle kaksi lisäriviä.
+- **fy6-7, fy6-8, fy6-16: ei lisätty.** Lukemani ei löytänyt tehtäviä, jotka kuuluvat sinne muuta kuin rajatapauksina (fy6-7: 2021-09 t9.1 ja kWh-sivut ovat FY3/FY2; fy6-16: 2022-03 t9.4 on FY2-energiaa; fy6-8: ainoa lisäys olisi 2025-03 t6.3, joka on jo rivi). Rivejä ei täytetä pakolla.
+`check` ja `check --online`: PASS, 224 riviä; `test_yo_index.py` ALL PASS.
