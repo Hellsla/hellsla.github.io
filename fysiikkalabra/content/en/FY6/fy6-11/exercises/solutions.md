@@ -70,7 +70,7 @@
 
 **Estimate in your head.** $E \approx 3\,\text{kV/mm}$ and $d \approx 5\,\text{mm}$ give $U \approx 15\,\text{kV}$, so about $10^{4}\,\text{V}$.
 
-**Closer calculation.** $U = 3.0\,\text{kV/mm} \cdot 5\,\text{mm} = 15\,\text{kV} = 1.5 \cdot 10^{4}\,\text{V}$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{4}\,\text{V}$.
+**Closer calculation.** $U = 3.0\,\text{kV/mm} \cdot 5\,\text{mm}$, that is $U = 15\,\text{kV}$ and $U = 1.5 \cdot 10^{4}\,\text{V}$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{4}\,\text{V}$.
 
 **Answer:** $10^{4}\,\text{V}$.
 

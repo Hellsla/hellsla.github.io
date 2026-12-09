@@ -179,20 +179,20 @@
       "choices": [
         {
           "text": "$10^{-2}\\,\\text{J}$",
-          "feedback": "Error: the voltage was not squared, $W = \\tfrac{1}{2} C U = 0.5 \\cdot 10^{-4}\\,\\text{F} \\cdot 300\\,\\text{V} = 0.015\\,\\text{J}$. The energy grows as the square of the voltage, so the correct formula is $W = \\tfrac{1}{2} C U^2$."
+          "feedback": "Error: the voltage was not squared, $W = \\tfrac{1}{2} C U$, so $W = 0.5 \\cdot 10^{-4}\\,\\text{F} \\cdot 300\\,\\text{V}$, that is $0.015\\,\\text{J}$. The energy grows as the square of the voltage, so the correct formula is $W = \\tfrac{1}{2} C U^2$."
         },
         {
           "text": "$10^{0}\\,\\text{J}$",
-          "feedback": "Error: $100\\,\\mu\\text{F}$ was converted wrongly, to $10^{-5}\\,\\text{F}$ instead of $10^{-4}\\,\\text{F}$ (ten times too small). Then $W = \\tfrac{1}{2} \\cdot 10^{-5}\\,\\text{F} \\cdot (300\\,\\text{V})^2 = 0.45\\,\\text{J}$. Remember $1\\,\\mu\\text{F} = 10^{-6}\\,\\text{F}$, so $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
+          "feedback": "Error: $100\\,\\mu\\text{F}$ was converted wrongly, to $10^{-5}\\,\\text{F}$ instead of $10^{-4}\\,\\text{F}$ (ten times too small). Then $W = \\tfrac{1}{2} \\cdot 10^{-5}\\,\\text{F} \\cdot (300\\,\\text{V})^2$, that is $0.45\\,\\text{J}$. Remember $1\\,\\mu\\text{F} = 10^{-6}\\,\\text{F}$, so $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
         },
         {
           "text": "$10^{1}\\,\\text{J}$",
-          "feedback": "Correct: $W = \\tfrac{1}{2} C U^2 = \\tfrac{1}{2} \\cdot 10^{-4}\\,\\text{F} \\cdot (300\\,\\text{V})^2 = 4.5\\,\\text{J}$. The factor $4.5$ is above $3$, so the order of magnitude is $10^{1}\\,\\text{J}$.",
+          "feedback": "Correct: $W = \\tfrac{1}{2} C U^2$, so $W = \\tfrac{1}{2} \\cdot 10^{-4}\\,\\text{F} \\cdot (300\\,\\text{V})^2$, that is $4.5\\,\\text{J}$. The factor $4.5$ is above $3$, so the order of magnitude is $10^{1}\\,\\text{J}$.",
           "correct": true
         },
         {
           "text": "$10^{4}\\,\\text{J}$",
-          "feedback": "Error: the prefix $\\mu$ was read as m, so $100\\,\\mu\\text{F}$ would be $100\\,\\text{mF} = 0.1\\,\\text{F}$ and $W = \\tfrac{1}{2} \\cdot 0.1\\,\\text{F} \\cdot (300\\,\\text{V})^2 = 4.5 \\cdot 10^{3}\\,\\text{J}$, rounded to $10^{4}\\,\\text{J}$. That energy would lift a one-tonne car about half a metre, and a small flash unit needs nothing like it."
+          "feedback": "Error: the prefix $\\mu$ was read as m, so $100\\,\\mu\\text{F}$ would be $100\\,\\text{mF} = 0.1\\,\\text{F}$ and $W = \\tfrac{1}{2} \\cdot 0.1\\,\\text{F} \\cdot (300\\,\\text{V})^2$, that is $4.5 \\cdot 10^{3}\\,\\text{J}$, rounded to $10^{4}\\,\\text{J}$. That energy would lift a one-tonne car about half a metre, and a small flash unit needs nothing like it."
         }
       ]
     }

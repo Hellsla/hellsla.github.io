@@ -145,7 +145,7 @@
         },
         {
           "text": "$10^{4}\\,\\text{V}$",
-          "feedback": "Oikein: ilma pettää kentällä noin $E = 3{,}0\\,\\text{kV/mm}$, joten $U = Ed = 3{,}0\\,\\text{kV/mm} \\cdot 5\\,\\text{mm} = 15\\,\\text{kV}$, noin kymmeniä tuhansia voltteja.",
+          "feedback": "Oikein: ilma pettää kentällä noin $E = 3{,}0\\,\\text{kV/mm}$, joten $U = Ed$ ja $U = 3{,}0\\,\\text{kV/mm} \\cdot 5\\,\\text{mm}$, eli $U = 15\\,\\text{kV}$, noin kymmeniä tuhansia voltteja.",
           "correct": true
         },
         {

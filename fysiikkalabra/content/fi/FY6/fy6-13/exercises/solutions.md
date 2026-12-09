@@ -305,7 +305,7 @@ Akku sopii käyttöön, jossa energiaa tarvitaan paljon ja pitkään: puhelin, s
 
 **Arvio päässä.** $U^2 \approx 9 \cdot 10^{4}\,\text{V}^2$ ja $C = 10^{-4}\,\text{F}$ antavat $C U^2 \approx 9\,\text{J}$. Puolikas on noin $4{,}5\,\text{J}$, siis noin $10^{1}\,\text{J}$.
 
-**Tarkempi lasku.** $W = \tfrac{1}{2} \cdot 10^{-4}\,\text{F} \cdot (300\,\text{V})^2 = 4{,}5\,\text{J}$. Kerroin $4{,}5$ on yli $3$, joten suuruusluokka on $10^{1}\,\text{J}$.
+**Tarkempi lasku.** $W = \tfrac{1}{2} \cdot 10^{-4}\,\text{F} \cdot (300\,\text{V})^2$, siis $W = 4{,}5\,\text{J}$. Kerroin $4{,}5$ on yli $3$, joten suuruusluokka on $10^{1}\,\text{J}$.
 
 **Vastaus:** $10^{1}\,\text{J}$.
 

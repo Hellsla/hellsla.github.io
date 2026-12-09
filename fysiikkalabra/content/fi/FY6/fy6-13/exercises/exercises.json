@@ -179,20 +179,20 @@
       "choices": [
         {
           "text": "$10^{-2}\\,\\text{J}$",
-          "feedback": "Virhe: jännitettä ei ole korotettu toiseen potenssiin, $W = \\tfrac{1}{2} C U = 0{,}5 \\cdot 10^{-4}\\,\\text{F} \\cdot 300\\,\\text{V} = 0{,}015\\,\\text{J}$. Energia kasvaa jännitteen neliönä, joten oikea kaava on $W = \\tfrac{1}{2} C U^2$."
+          "feedback": "Virhe: jännitettä ei ole korotettu toiseen potenssiin, $W = \\tfrac{1}{2} C U$, joten $W = 0{,}5 \\cdot 10^{-4}\\,\\text{F} \\cdot 300\\,\\text{V}$ eli $0{,}015\\,\\text{J}$. Energia kasvaa jännitteen neliönä, joten oikea kaava on $W = \\tfrac{1}{2} C U^2$."
         },
         {
           "text": "$10^{0}\\,\\text{J}$",
-          "feedback": "Virhe: $100\\,\\mu\\text{F}$ on muunnettu väärin, $10^{-5}\\,\\text{F}$ eikä $10^{-4}\\,\\text{F}$ (kymmenen kertaa liian pieni). Silloin $W = \\tfrac{1}{2} \\cdot 10^{-5}\\,\\text{F} \\cdot (300\\,\\text{V})^2 = 0{,}45\\,\\text{J}$. Muista $1\\,\\mu\\text{F} = 10^{-6}\\,\\text{F}$, joten $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
+          "feedback": "Virhe: $100\\,\\mu\\text{F}$ on muunnettu väärin, $10^{-5}\\,\\text{F}$ eikä $10^{-4}\\,\\text{F}$ (kymmenen kertaa liian pieni). Silloin $W = \\tfrac{1}{2} \\cdot 10^{-5}\\,\\text{F} \\cdot (300\\,\\text{V})^2$ eli $0{,}45\\,\\text{J}$. Muista $1\\,\\mu\\text{F} = 10^{-6}\\,\\text{F}$, joten $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
         },
         {
           "text": "$10^{1}\\,\\text{J}$",
-          "feedback": "Oikein: $W = \\tfrac{1}{2} C U^2 = \\tfrac{1}{2} \\cdot 10^{-4}\\,\\text{F} \\cdot (300\\,\\text{V})^2 = 4{,}5\\,\\text{J}$. Kerroin $4{,}5$ on yli $3$, joten suuruusluokka on $10^{1}\\,\\text{J}$.",
+          "feedback": "Oikein: $W = \\tfrac{1}{2} C U^2$, joten $W = \\tfrac{1}{2} \\cdot 10^{-4}\\,\\text{F} \\cdot (300\\,\\text{V})^2$ eli $4{,}5\\,\\text{J}$. Kerroin $4{,}5$ on yli $3$, joten suuruusluokka on $10^{1}\\,\\text{J}$.",
           "correct": true
         },
         {
           "text": "$10^{4}\\,\\text{J}$",
-          "feedback": "Virhe: etuliite $\\mu$ on luettu etuliitteeksi m, jolloin $100\\,\\mu\\text{F}$ olisi $100\\,\\text{mF} = 0{,}1\\,\\text{F}$ ja $W = \\tfrac{1}{2} \\cdot 0{,}1\\,\\text{F} \\cdot (300\\,\\text{V})^2 = 4{,}5 \\cdot 10^{3}\\,\\text{J}$, pyöristettynä $10^{4}\\,\\text{J}$. Sillä energialla nousisi tonnin auto noin puoli metriä, eikä pieni salamalaite tarvitse sellaista."
+          "feedback": "Virhe: etuliite $\\mu$ on luettu etuliitteeksi m, jolloin $100\\,\\mu\\text{F}$ olisi $100\\,\\text{mF} = 0{,}1\\,\\text{F}$ ja $W = \\tfrac{1}{2} \\cdot 0{,}1\\,\\text{F} \\cdot (300\\,\\text{V})^2$ eli $4{,}5 \\cdot 10^{3}\\,\\text{J}$, pyöristettynä $10^{4}\\,\\text{J}$. Sillä energialla nousisi tonnin auto noin puoli metriä, eikä pieni salamalaite tarvitse sellaista."
         }
       ]
     }

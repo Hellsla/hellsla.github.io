@@ -70,7 +70,7 @@
 
 **Arvio päässä.** $E \approx 3\,\text{kV/mm}$ ja $d \approx 5\,\text{mm}$ antavat $U \approx 15\,\text{kV}$, siis noin $10^{4}\,\text{V}$.
 
-**Tarkempi lasku.** $U = 3{,}0\,\text{kV/mm} \cdot 5\,\text{mm} = 15\,\text{kV} = 1{,}5 \cdot 10^{4}\,\text{V}$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{4}\,\text{V}$.
+**Tarkempi lasku.** $U = 3{,}0\,\text{kV/mm} \cdot 5\,\text{mm}$, eli $U = 15\,\text{kV}$ ja $U = 1{,}5 \cdot 10^{4}\,\text{V}$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{4}\,\text{V}$.
 
 **Vastaus:** $10^{4}\,\text{V}$.
 

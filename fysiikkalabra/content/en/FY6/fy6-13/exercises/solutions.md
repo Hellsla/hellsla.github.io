@@ -335,7 +335,7 @@ The unit is right: $1\,\text{F} \cdot 1\,\text{V}^2 = 1\,\tfrac{\text{C}}{\text{
 
 **Estimate in your head.** $U^2 \approx 9 \cdot 10^{4}\,\text{V}^2$ and $C = 10^{-4}\,\text{F}$ give $C U^2 \approx 9\,\text{J}$. Half of it is about $4.5\,\text{J}$, so about $10^{1}\,\text{J}$.
 
-**Closer calculation.** $W = \tfrac{1}{2} \cdot 10^{-4}\,\text{F} \cdot (300\,\text{V})^2 = 4.5\,\text{J}$. The factor $4.5$ is above $3$, so the order of magnitude is $10^{1}\,\text{J}$.
+**Closer calculation.** $W = \tfrac{1}{2} \cdot 10^{-4}\,\text{F} \cdot (300\,\text{V})^2$, so $W = 4.5\,\text{J}$. The factor $4.5$ is above $3$, so the order of magnitude is $10^{1}\,\text{J}$.
 
 **Answer:** $10^{1}\,\text{J}$.
 
