@@ -131,7 +131,7 @@
           "title": "A trip to Orlando (planned)",
           "text": [
             "We plan a trip to Orlando in December 2027: six students and two teachers, about 10 days. The six students are chosen on open criteria that are announced in advance. A return visit in spring 2028 is also possible.",
-            "Everything marked planned on this page goes ahead only if funding is granted. The 16 lessons are complete without it."
+            "The trip and the return visit go ahead only if funding is granted. The 16 lessons are complete without them."
           ]
         },
         {
@@ -399,7 +399,7 @@
             },
             {
               "title": "A3 · Power for a Mars settlement",
-              "text": "How does panel angle change power, and how would a settlement need to size its panels on Mars?"
+              "text": "How does panel angle change power, and how many panels would a settlement need on Mars? You answer the second part with a model and published data."
             }
           ]
         },
@@ -408,7 +408,7 @@
           "id": "fig-habitat",
           "file": "habitat.svg",
           "alt": "Cross-section of a dome-shaped habitat on the Moon or Mars. The dome is a strong pressure shell, and arrows inside show the air pushing outward on it. A thick layer of regolith covers the shell as a radiation shield. Inside are the crew area and tanks and crates for water, oxygen and food. An airlock module on the left is the way in and out, and solar panels stand on the ground to the right.",
-          "caption": "A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Habitat Insulation, is about that heat."
+          "caption": "A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Keep the habitat warm, is about that heat."
         },
         {
           "type": "kortit",
@@ -418,11 +418,11 @@
           "cards": [
             {
               "title": "B1 · Send a sensor up the hill",
-              "text": "How do temperature and pressure change with height in a building or on a hill, and what does a payload need to record it?"
+              "text": "How does air pressure change with height in a building or on a hill, and how small a change can your sensor detect? What does a payload need to record it?"
             },
             {
               "title": "B2 · Finland and Florida from space",
-              "text": "Compare open satellite data of snow and forests in Finland with hurricanes and the coast in Florida. What does the data show, and how reliable is a graph of it? Pluris suggested this project."
+              "text": "Compare open satellite data of snow and forests in Finland with hurricanes and the coast in Florida. Pick one measurable quantity for each place, such as snow-cover days or a vegetation index, and ask how reliable your graph is. Pluris Academy, our partner school in Orlando, suggested this project."
             },
             {
               "title": "B3 · The strongest satellite frame",
@@ -442,7 +442,7 @@
             },
             {
               "title": "C2 · Map a disaster area",
-              "text": "How should a searching vehicle move to map an area quickly? You test it in a simulation."
+              "text": "Which search route maps an area in the fewest steps? Compare routes in a simulation."
             },
             {
               "title": "C3 · Deliver the load",
@@ -462,11 +462,11 @@
             },
             {
               "title": "D2 · The screen mission control needs",
-              "text": "What does an operator need on one screen to make a safe decision fast?"
+              "text": "What does an operator need on one screen to make the right decision within a time limit? Test it and count errors and seconds."
             },
             {
               "title": "D3 · Rules or AI?",
-              "text": "Does a rule-based or an AI-assisted method allocate scarce resources better in a scenario?"
+              "text": "Does a rule-based or an AI-assisted method allocate scarce resources with less waste in a scenario? Choose a measure, such as the amount left unused."
             }
           ]
         },
@@ -482,7 +482,7 @@
             },
             {
               "title": "CanSat",
-              "text": "A CanSat is a satellite the size of a drink can. Project B1 prepares the idea: a payload that records data. After the course your team can continue to the CanSat competition (planned)."
+              "text": "A CanSat is a model satellite the size of a drink can. Project B1 prepares the idea: a payload that records data. After the course your team can continue to the CanSat competition (planned)."
             }
           ]
         },
@@ -491,7 +491,7 @@
           "id": "safe",
           "title": "What you work with",
           "text": [
-            "You work with ground robots, simulations and small models, using ordinary classroom and makerspace tools; drone-style problems such as mapping and delivery are studied in simulation. Your teacher tells you which devices you can use. Astro Pi and CanSat go beyond the 16 lessons: the organisers set who may take part and when, so read the programme's own page before you plan, which is linked below."
+            "You work with ground robots, simulations and small models, using ordinary classroom and makerspace tools. Drone-style mapping problems are studied in simulation. Astro Pi and CanSat go beyond the 16 lessons; their organisers set who may take part and when, so check the programme pages below."
           ]
         },
         {
