@@ -1056,10 +1056,10 @@
           "lead": "Work · $40\\,\\text{min}$. Your task for this part: find out which of three materials keeps warm water warm for longest, and use the result in a habitat concept.",
           "ordered": true,
           "items": [
-            "Predict which material keeps water warm best, and write down why ($3\\,\\text{min}$).",
-            "Read the safety rules, set up four cups and take the first reading ($7\\,\\text{min}$).",
-            "Take a reading every $2\\,\\text{min}$ for $20\\,\\text{min}$. Between readings, start your habitat sketch ($20\\,\\text{min}$).",
-            "Draw the graph, read it and write your claim ($10\\,\\text{min}$)."
+            "Predict which material keeps water warm best, and write down why. Time: $3\\,\\text{min}$.",
+            "Read the safety rules, set up four cups and take the first reading. Time: $7\\,\\text{min}$.",
+            "Take a reading every $2\\,\\text{min}$ for $20\\,\\text{min}$. Between readings, start your habitat sketch. Time: $20\\,\\text{min}$.",
+            "Draw the graph, answer the two reading questions and write your claim. Time: $10\\,\\text{min}$."
           ]
         },
         {
@@ -1079,7 +1079,8 @@
           "items": [
             "Change one thing only: the material around the cup.",
             "Keep everything else the same in all four cups: the same kind of cup with a lid, the same amount of water ($200\\,\\text{mL}$), the same starting temperature (about $45\\,{}^\\circ\\text{C}$), one layer of material, the same table in the same room.",
-            "Take every reading at the same times. The time is the same for all cups, so you can compare them directly."
+            "Take every reading at the same times. The time is the same for all cups, so you can compare them directly.",
+            "One thing you cannot keep equal: the layers have different thicknesses, because foil is thinner than felt. Measure each layer in $\\text{mm}$ and note it. So the test compares wrappings, material and thickness together."
           ]
         },
         {
@@ -1088,7 +1089,7 @@
           "title": "What you need",
           "items": [
             "four identical cups with lids (paper or plastic, with a small hole in the lid for the probe);",
-            "a thermometer or a temperature sensor with a display for each cup, or one that you move from cup to cup in the same order;",
+            "one thermometer or temperature sensor with a display for each cup. If you have fewer, move them in the same order each time and put the lid back at once;",
             "wool felt, bubble wrap and aluminium foil, enough to wrap one cup each;",
             "tape, a measuring jug, a timer and a tray;",
             "paper towels, to wipe up spills at once."
@@ -1114,8 +1115,8 @@
           "ordered": true,
           "items": [
             "Wrap one cup in felt, one in bubble wrap and one in foil. Use one layer and tape it so that it covers the sides. Leave the fourth cup bare.",
-            "Pour $200\\,\\text{mL}$ of warm water into each cup. Put the lids on and the probes through the holes.",
-            "Start the timer. Read the temperature of each cup and write it in your table. This is $t=0\\,\\text{min}$.",
+            "Pour water from the same jug, $200\\,\\text{mL}$ into each cup, so that the starting temperatures are as equal as possible. Put the lids on and the probes through the holes.",
+            "Start the timer. Read the temperature of each cup and write it in your table. This is $t=0\\,\\text{min}$, and these are your real starting temperatures.",
             "Read every cup again every $2\\,\\text{min}$ until $t=20\\,\\text{min}$. Always read the cups in the same order and do not move the wrappings.",
             "Write down the room temperature at the start and at the end.",
             "Pour out the water, dry the cups and put the materials back."
@@ -1136,77 +1137,77 @@
           ],
           "rows": [
             [
-              "$0$",
+              "$0\\,\\text{min}$",
               "",
               "",
               "",
               ""
             ],
             [
-              "$2$",
+              "$2\\,\\text{min}$",
               "",
               "",
               "",
               ""
             ],
             [
-              "$4$",
+              "$4\\,\\text{min}$",
               "",
               "",
               "",
               ""
             ],
             [
-              "$6$",
+              "$6\\,\\text{min}$",
               "",
               "",
               "",
               ""
             ],
             [
-              "$8$",
+              "$8\\,\\text{min}$",
               "",
               "",
               "",
               ""
             ],
             [
-              "$10$",
+              "$10\\,\\text{min}$",
               "",
               "",
               "",
               ""
             ],
             [
-              "$12$",
+              "$12\\,\\text{min}$",
               "",
               "",
               "",
               ""
             ],
             [
-              "$14$",
+              "$14\\,\\text{min}$",
               "",
               "",
               "",
               ""
             ],
             [
-              "$16$",
+              "$16\\,\\text{min}$",
               "",
               "",
               "",
               ""
             ],
             [
-              "$18$",
+              "$18\\,\\text{min}$",
               "",
               "",
               "",
               ""
             ],
             [
-              "$20$",
+              "$20\\,\\text{min}$",
               "",
               "",
               "",
@@ -1228,7 +1229,7 @@
           "id": "fig-cooling",
           "file": "cooling-curves.svg",
           "alt": "Graph of temperature in degrees Celsius against time in minutes from 0 to 20. The bare cup, a solid line with round markers, falls from 45 to 31.5. The wrapped cup, a dashed line with square markers, falls from 45 to 37.2 and stays above the bare cup. Both curves bend and become flatter.",
-          "caption": "Figure 5. Example cooling curves of a bare cup and a wrapped cup of warm water (practice values, not your results). The wrapped cup has the flatter line."
+          "caption": "Figure 5. Example cooling curves of a bare cup and a wrapped cup of warm water (practice values for every $5\\,\\text{min}$, not your results)."
         },
         {
           "type": "lista",
@@ -1236,9 +1237,8 @@
           "title": "Read your graph",
           "lead": "Use the numbers from your own readings.",
           "items": [
-            "Which cup is warmest at $t=20\\,\\text{min}$? Which is coolest?",
-            "Compare the average cooling rate of each cup, $\\dfrac{\\Delta T}{\\Delta t}$ in $\\text{K/min}$, where $\\Delta T$ is the fall in temperature and $\\Delta t$ is the time.",
-            "Which material changed the result most, compared with the bare cup? Give the difference in $\\text{K}$."
+            "Which cup is warmest at $t=20\\,\\text{min}$, and which is coolest?",
+            "Which wrapping changed the result most compared with the bare cup? Give the difference in $\\text{K}$."
           ]
         },
         {
@@ -1246,15 +1246,15 @@
           "id": "claim",
           "title": "Write your claim",
           "text": [
-            "Write two or three sentences. Start with the claim, then give the evidence from your graph, then the reason. A frame: “[Material] kept the water warmer than [other] because [reason]. After $20\\,\\text{min}$ it was [number and unit] warmer than the bare cup. This supports (or does not support) my prediction.”",
-            "Write the reason in terms of heat: the heat power in $P = kA\\Delta T/d$ is small when $k$ is small. Your result may differ from other groups, and it may differ from your prediction. Report what you measured."
+            "Write two or three sentences. Start with the claim, then the evidence from your graph, then a possible reason. A frame: “[Wrapping] kept the water warmer than [other] because [reason]. After $20\\,\\text{min}$ it was [number and unit] warmer than the bare cup. This supports (or does not support) my prediction.”",
+            "Your result may differ from other groups, and from your prediction, and that is allowed. If something surprises you, say what else could explain it, for example the thickness of the layer. Report what you measured."
           ]
         },
         {
           "type": "lista",
           "id": "errors",
-          "title": "Sources of error",
-          "lead": "Choose the two that you think affected your results most, and say in what direction. A repeat of the test would tell you how large the error is.",
+          "title": "Go further (optional): sources of error",
+          "lead": "If you have time, choose the two that you think affected your results most, and say in what direction. A repeat of the test would tell you how large the error is.",
           "items": [
             "The probe was moved, or the lid was open for a moment, so that heat escaped.",
             "The starting temperatures were not exactly the same.",
@@ -1290,7 +1290,7 @@
             [
               "How it keeps its temperature",
               "Heat must stay in during the night.",
-              "A thick layer of a material with small $k$, tested in your experiment."
+              "A thick layer of the best wrapping in your experiment."
             ],
             [
               "How it protects from radiation",
@@ -1308,20 +1308,19 @@
           "type": "lista",
           "id": "challenge-steps",
           "title": "How to do it",
-          "lead": "Two options: the Moon, as above, or Mars with the values in the table at the start of the page.",
+          "lead": "The challenge is written for the Moon. On Mars the nights are much shorter, about half of a Mars day, so the insulation matters in a different way.",
           "ordered": true,
           "items": [
-            "Choose the Moon or Mars. Write the value of gravity, air pressure and temperature that your base must handle (Table of comparison).",
+            "Choose the Moon or Mars. Write the value of gravity, air pressure and temperature that your base must handle (table at the start of the page).",
             "Sketch the base from the side. Label the walls, the insulation, the entrance, the place where the crew sleeps and one more part of your choice.",
-            "Write one sentence that justifies your biggest design decision: “We chose [choice] because [reason]. This means [result].”",
-            "Show your sketch to a partner. Ask one question and answer one question about each other’s design."
+            "Write one sentence that justifies your biggest design decision: “We chose [choice] because [reason]. This means [result].”"
           ]
         },
         {
           "type": "lista",
           "id": "wrapup",
           "title": "Wrap-up · $15\\,\\text{min}$: Mission Log entry",
-          "lead": "Write your entry in your notebook. Keep your graph and sketch with it: they can be used in your Mission Project or your magazine article. Nothing on this page saves or sends what you write.",
+          "lead": "Write your entry in your notebook. Keep your graph and sketch with it: they can be used in your Mission Project or your magazine article. Nothing on this page saves or sends what you write. If there is time, show your sketch to a partner and ask one question about their design.",
           "ordered": true,
           "items": [
             "What did we test, and what did the graph show? Two sentences, with numbers and units.",
@@ -1333,7 +1332,7 @@
           "type": "lista",
           "id": "exit",
           "title": "Check yourself",
-          "lead": "Answer in your notebook in one sentence each, then check your answers on the answers page ($5\\,\\text{min}$).",
+          "lead": "Answer in your notebook in one sentence each, then check your answers with your teacher ($5\\,\\text{min}$).",
           "ordered": true,
           "items": [
             "A habitat wall keeps its material and its area, and its thickness is doubled. By what factor does the heat power through it change?",
@@ -1344,7 +1343,7 @@
         {
           "type": "taulukko",
           "id": "ex-data",
-          "title": "Data for exercise 3",
+          "title": "Example data for exercise 3",
           "caption": "Example readings of a bare cup and a wrapped cup",
           "head": [
             "Time (min)",
@@ -1384,27 +1383,15 @@
           "type": "lista",
           "id": "exercises",
           "title": "Exercises",
-          "lead": "Write your work in your notebook, symbols first and then numbers with units. The model answers are on the answers page.",
+          "lead": "Write your work in your notebook, symbols first and then numbers with units. Check your answers with your teacher.",
           "ordered": true,
           "items": [
             "Level 1. A wall of foam has area $A=2.0\\,\\text{m}^2$, thickness $d=0.10\\,\\text{m}$ and thermal conductivity $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$. The inside is $40\\,\\text{K}$ warmer than the outside. How large is the heat power through the wall?",
             "Level 2. The same wall must let through at most $10\\,\\text{W}$ with the same temperature difference. How thick must the foam be?",
-            "Level 2. Use the data for exercise 3. Find the average cooling rate of each cup over $20\\,\\text{min}$ in $\\text{K/min}$. How many times larger is the rate of the bare cup than that of the wrapped cup?",
+            "Level 2. Use the table of example data above. Find the average cooling rate of each cup over $20\\,\\text{min}$ in $\\text{K/min}$. How many times larger is the rate of the bare cup than that of the wrapped cup?",
             "Level 2. A thermos flask has two shiny walls with a vacuum between them. Which of the three ways of heat moving does the vacuum stop? Which one is left, and what do the shiny walls do about it?",
             "Level 3. Mia tested a foil cup and Eli tested a felt cup. Mia’s cup had no lid and started at $41\\,{}^\\circ\\text{C}$. Eli’s cup had a lid and started at $48\\,{}^\\circ\\text{C}$. After $20\\,\\text{min}$ Mia’s cup was cooler, so she says foil is a worse insulator than felt. Give two reasons why the test does not prove this, and say how to fix each.",
-            "Level 3. The wall of a base has area $A=60\\,\\text{m}^2$ and thickness $d=0.30\\,\\text{m}$ of foam with $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$. The inside surface is at $20\\,{}^\\circ\\text{C}$ and the outside surface is at $-100\\,{}^\\circ\\text{C}$. (a) How large is the heat power through the wall? (b) A heater replaces all this heat for one lunar night of $14\\,\\text{days}$. How much energy does it use? Give the answer in $\\text{GJ}$ and in $\\text{kWh}$."
-          ]
-        },
-        {
-          "type": "linkit",
-          "id": "answers-link",
-          "title": "Answers",
-          "lead": "Try the check questions and exercises first. Then open the model answers.",
-          "links": [
-            {
-              "title": "Lesson 2: model answers",
-              "href": "transatlantic-lesson-2-answers.html"
-            }
+            "Level 2. The wall of a base has area $A=60\\,\\text{m}^2$ and thickness $d=0.30\\,\\text{m}$ of foam with $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$. The inside surface is at $20\\,{}^\\circ\\text{C}$ and the outside surface is at $-100\\,{}^\\circ\\text{C}$. (a) How large is the heat power through the wall? (b) A heater replaces all this heat for one lunar night of $14\\,\\text{days}$. How much energy does it use? Give the answer in $\\text{GJ}$ and in $\\text{kWh}$."
           ]
         },
         {
@@ -1464,126 +1451,6 @@
             {
               "title": "Flight Plan: all 16 lessons",
               "href": "transatlantic-flight-plan.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "transatlantic-lesson-2-answers.html",
-      "nav": "Lesson 2 answers",
-      "title": "Lesson 2 · Model answers",
-      "lead": "Complete model answers for the check questions and the exercises of Lesson 2.",
-      "blocks": [
-        {
-          "type": "teksti",
-          "id": "how",
-          "title": "How to use these answers",
-          "text": [
-            "Try each question first and write your own answer. Then compare. A model answer shows one good way: the steps matter as much as the final number. Every calculation goes in the same order: what is given and asked, the principle, the symbols, the units, the numbers, the answer and a check that it is reasonable.",
-            "The formula for heat power through a wall is $P = \\dfrac{kA\\Delta T}{d}$, where $k$ is the thermal conductivity, $A$ the area, $\\Delta T$ the temperature difference and $d$ the thickness. A difference of $1\\,\\text{K}$ is the same as a difference of $1\\,{}^\\circ\\text{C}$."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "a-check",
-          "title": "Check yourself: model answers",
-          "text": [
-            "1. The heat power is $P=\\dfrac{kA\\Delta T}{d}$. With the new thickness $d'=2d$ and the same $k$, $A$ and $\\Delta T$, $P'=\\dfrac{kA\\Delta T}{2d}=\\dfrac{P}{2}$. The heat power becomes half as large. This is reasonable: heat has twice as long a way to go through the material.",
-            "2. Thermal radiation. Between the Moon and space there is no matter to touch and no gas to move, so conduction and convection cannot work. A habitat can reduce radiation with a shiny outer layer that reflects infrared, or with shade over the surface that faces the Sun.",
-            "3. The bare cup shows how fast the water cools with no wrapping. Only by comparing each wrapped cup with it can you say how much the material changed the cooling, because the room and the cup would cool the water anyway."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "a-claim",
-          "title": "Your claim: a model answer",
-          "text": [
-            "Use the practice values of Figure 5. Given: the bare cup cools from $45.0\\,{}^\\circ\\text{C}$ to $31.5\\,{}^\\circ\\text{C}$ and the wrapped cup from $45.0\\,{}^\\circ\\text{C}$ to $37.2\\,{}^\\circ\\text{C}$ in $20\\,\\text{min}$.",
-            "Claim, evidence and reason: “The wrapped cup kept the water warmer than the bare cup because the wrapping conducts heat badly. After $20\\,\\text{min}$ it was $37.2\\,{}^\\circ\\text{C}-31.5\\,{}^\\circ\\text{C}=5.7\\,\\text{K}$ warmer. The average cooling rate was $0.390\\,\\text{K/min}$ against $0.675\\,\\text{K/min}$ for the bare cup. This supports the idea that a material with a small $k$ slows the heat loss.”",
-            "Check: the difference is much larger than the reading error of $0.1\\,\\text{K}$ to $0.5\\,\\text{K}$, so the claim is safe from one test. With your own results the numbers differ. If two materials are within about $1\\,\\text{K}$ of each other, say that the test cannot separate them."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "a-ex1",
-          "title": "Exercise 1: heat power through the foam wall",
-          "text": [
-            "Given: $A=2.0\\,\\text{m}^2$, $d=0.10\\,\\text{m}$, $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$, $\\Delta T=40\\,\\text{K}$. Asked: the heat power $P$.",
-            "Principle: heat flows through a solid wall by conduction, and for a steady temperature difference the power is given by the formula above. No unit conversions are needed, because all quantities are in SI units.",
-            "$$\\begin{aligned}P&=\\frac{kA\\Delta T}{d}\\\\&=\\frac{0.040\\cdot2.0\\cdot40}{0.10}\\,\\frac{\\text{W}}{\\text{m}\\cdot\\text{K}}\\cdot\\frac{\\text{m}^2\\cdot\\text{K}}{\\text{m}}\\\\&=32\\,\\text{W}\\end{aligned}$$",
-            "Answer: $P=32\\,\\text{W}$, two significant figures, as the data have two. Check: a thick foam wall of $2\\,\\text{m}^2$ with $40\\,\\text{K}$ of difference lets through about as much power as a small light bulb, which is reasonable for good insulation."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "a-ex2",
-          "title": "Exercise 2: the thickness of the foam",
-          "text": [
-            "Given: $A=2.0\\,\\text{m}^2$, $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$, $\\Delta T=40\\,\\text{K}$ and a limit $P\\le 10\\,\\text{W}$. Asked: the thickness $d$.",
-            "Principle: the same formula, now solved for $d$. Start from $P=\\dfrac{kA\\Delta T}{d}$. Multiply by $d$ and divide by $P$: $d=\\dfrac{kA\\Delta T}{P}$. A smaller $P$ needs a larger $d$, so $10\\,\\text{W}$ gives the least thickness.",
-            "$$\\begin{aligned}d&\\ge\\frac{kA\\Delta T}{P}\\\\&=\\frac{0.040\\cdot2.0\\cdot40}{10}\\,\\frac{\\text{W}}{\\text{m}\\cdot\\text{K}}\\cdot\\frac{\\text{m}^2\\cdot\\text{K}}{\\text{W}}\\\\&=0.32\\,\\text{m}\\end{aligned}$$",
-            "Answer: at least $0.32\\,\\text{m}$, two significant figures. Check: it is $3.2$ times the thickness of exercise 1, and the power is $32/10=3.2$ times smaller, so the two answers agree."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "a-ex3",
-          "title": "Exercise 3: cooling rates",
-          "text": [
-            "Given: the bare cup goes from $45.0\\,{}^\\circ\\text{C}$ to $31.5\\,{}^\\circ\\text{C}$ and the wrapped cup to $37.2\\,{}^\\circ\\text{C}$ in $\\Delta t=20\\,\\text{min}$. Asked: the average rate $\\dfrac{\\Delta T}{\\Delta t}$ of each, and the ratio of the rates.",
-            "Principle: the average rate is the fall in temperature divided by the time. The fall is the start minus the end. A change of $1\\,{}^\\circ\\text{C}$ is a change of $1\\,\\text{K}$, so the rate is in $\\text{K/min}$ and needs no conversion.",
-            "$$\\begin{aligned}\\Delta T_\\text{bare}&=45.0\\,\\text{K}-31.5\\,\\text{K}=13.5\\,\\text{K}\\\\\\frac{\\Delta T_\\text{bare}}{\\Delta t}&=\\frac{13.5\\,\\text{K}}{20\\,\\text{min}}=0.675\\,\\text{K/min}\\end{aligned}$$",
-            "$$\\begin{aligned}\\Delta T_\\text{wrapped}&=45.0\\,\\text{K}-37.2\\,\\text{K}=7.8\\,\\text{K}\\\\\\frac{\\Delta T_\\text{wrapped}}{\\Delta t}&=\\frac{7.8\\,\\text{K}}{20\\,\\text{min}}=0.390\\,\\text{K/min}\\end{aligned}$$",
-            "$$\\frac{0.675\\,\\text{K/min}}{0.390\\,\\text{K/min}}=1.73$$",
-            "Answer: the rates are $0.675\\,\\text{K/min}$ and $0.390\\,\\text{K/min}$ (three significant figures, as the data have three), and the bare cup cools $1.73$ times faster. The $20\\,\\text{min}$ is exact. Check: the curves in Figure 5 are bent, so the rate is larger at the start; an average over $20\\,\\text{min}$ lies between the first and the last rates, and the bare cup is clearly steeper, which fits the ratio."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "a-ex4",
-          "title": "Exercise 4: the thermos flask",
-          "text": [
-            "Principle: heat moves by conduction, convection and thermal radiation. Conduction needs touching particles and convection needs a moving gas or liquid. In a vacuum there are no particles, so the vacuum stops both of these between the walls.",
-            "What is left is thermal radiation, because radiation crosses a vacuum. Shiny walls reflect infrared radiation and send out little of their own, so less energy travels between the walls. Heat still leaks along the glass or metal at the neck and through the stopper, by conduction.",
-            "Check: this is why a flask with a vacuum and shiny walls keeps a drink warm much longer than a plain cup, and why a flask with a poor lid still cools the drink."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "a-ex5",
-          "title": "Exercise 5: Mia and Eli",
-          "text": [
-            "Asked: two reasons why the test does not prove that foil is the worse insulator, and a fix for each.",
-            "Principle: a fair test changes one thing only. The cups differ in the material, the lid and the starting temperature, so the cause of the result cannot be told apart.",
-            "Reason 1: the starting temperatures differ, $41\\,{}^\\circ\\text{C}$ against $48\\,{}^\\circ\\text{C}$. Water that is hotter than the room loses heat faster, so the temperatures do not give a fair comparison. Fix: start both cups at the same temperature, for example $45\\,{}^\\circ\\text{C}$.",
-            "Reason 2: Mia’s cup had no lid, and an open cup loses heat by evaporation and by air moving across the water. The foil may not be the cause. Fix: lids on both cups. Also, one test of each material is not enough to prove anything, so repeat it and compare the results.",
-            "Check: after the fixes the claim would be about the material alone, and Mia can say which cup was warmer after $20\\,\\text{min}$ in a number and a unit."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "a-ex6",
-          "title": "Exercise 6: heat power and energy for a lunar night",
-          "text": [
-            "Given: $A=60\\,\\text{m}^2$, $d=0.30\\,\\text{m}$, $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$, inside $20\\,{}^\\circ\\text{C}$, outside $-100\\,{}^\\circ\\text{C}$, and a night of $14\\,\\text{days}$. Asked: the power $P$ and the energy $E$ in $\\text{GJ}$ and in $\\text{kWh}$.",
-            "Principle: the power through the wall is conduction. The energy that the heater must supply equals the heat that leaves, $E=Pt$, when the heater makes up for all of it. The temperature difference is $\\Delta T=20\\,{}^\\circ\\text{C}-(-100\\,{}^\\circ\\text{C})=120\\,{}^\\circ\\text{C}$ and a difference of $120\\,{}^\\circ\\text{C}$ is $120\\,\\text{K}$.",
-            "$$\\begin{aligned}P&=\\frac{kA\\Delta T}{d}\\\\&=\\frac{0.040\\cdot60\\cdot120}{0.30}\\,\\frac{\\text{W}}{\\text{m}\\cdot\\text{K}}\\cdot\\frac{\\text{m}^2\\cdot\\text{K}}{\\text{m}}\\\\&=960\\,\\text{W}\\end{aligned}$$",
-            "Units: for the energy in $\\text{J}$, the time is $t=14\\cdot 24\\cdot 3600\\,\\text{s}$. For the energy in $\\text{kWh}$, it is $t=14\\cdot 24\\,\\text{h}$.",
-            "$$\\begin{aligned}t&=1.2096\\cdot10^{6}\\,\\text{s}\\\\E&=Pt\\\\&=960\\,\\text{W}\\cdot1.2096\\cdot10^{6}\\,\\text{s}\\\\&=1.16\\cdot10^{9}\\,\\text{J}\\end{aligned}$$",
-            "$$\\begin{aligned}E&=0.960\\,\\text{kW}\\cdot336\\,\\text{h}\\\\&=3.2\\cdot10^{2}\\,\\text{kWh}\\end{aligned}$$",
-            "Answer: $P=9.6\\cdot10^{2}\\,\\text{W}$, $E=1.2\\,\\text{GJ}$ or $3.2\\cdot10^{2}\\,\\text{kWh}$ (two significant figures, as the data have two; $14\\,\\text{days}$ is exact). Check: $1\\,\\text{kWh}=3.6\\,\\text{MJ}$, and $1.16\\cdot10^{9}/3.6\\cdot10^{6}=3.2\\cdot10^{2}$, so both agree. $960\\,\\text{W}$ is about the power of a small electric heater, which is reasonable for a small base. The energy is about what a flat uses in a winter month, and it must come from batteries or a power plant in the night.",
-            "This model treats the wall as one flat layer with fixed surface temperatures. A real base also loses heat through doors, windows and pipes, and the outside surface depends on radiation, so the true power is larger."
-          ]
-        },
-        {
-          "type": "linkit",
-          "id": "back",
-          "title": "Back to the lesson",
-          "links": [
-            {
-              "title": "Lesson 2: Living Beyond Earth",
-              "href": "transatlantic-lesson-2.html"
             }
           ]
         }
