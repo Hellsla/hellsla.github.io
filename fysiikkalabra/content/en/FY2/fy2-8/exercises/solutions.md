@@ -386,13 +386,13 @@ c) A wind turbine burns no fuel, so its emission during operation is practically
 
 **Assumptions.** The heat need $20\,000\,\text{kWh}$, the efficiency $90\,\%$ and $H = 47\,\text{MJ/kg}$ (MAFY, heating values of fuels) are given. The yearly heat need of a detached house is typically $15\,000\ldots25\,000\,\text{kWh}$ and the efficiency of a gas boiler $85\ldots95\,\%$, so the calculation is worth repeating with these extremes.
 
-**Conversion.** $E_\text{useful} = 20\,000\,\text{kWh} = 20\,000 \cdot 1000\,\text{W} \cdot 3600\,\text{s} = 7.2\cdot10^{7}\,\text{J} = 72\,000\,\text{MJ}$.
+**Conversion.** $1\,\text{kWh} = 1000\,\text{W} \cdot 3600\,\text{s} = 3.6\,\text{MJ}$, so $E_\text{useful} = 20\,000 \cdot 3.6\,\text{MJ} = 72\,000\,\text{MJ}$.
 
 **Formula in symbols.** $\eta = \tfrac{E_\text{useful}}{E}$ and $E = Hm$, so $m = \tfrac{E_\text{useful}}{\eta H}$.
 
 **Estimate in your head.** $E_\text{useful} \approx 7\cdot10^{4}\,\text{MJ}$, $\eta \approx 1$ and $H \approx 50\,\text{MJ/kg}$ give $m \approx 1.4\cdot10^{3}\,\text{kg}$, so $10^{3}\,\text{kg}$.
 
-**More exact calculation.** $m = \dfrac{72\,000\,\text{MJ}}{0.90 \cdot 47\,\text{MJ/kg}} = \dfrac{80\,000\,\text{MJ}}{47\,\text{MJ/kg}} = 1702\,\text{kg}$, so $1.7\cdot10^{3}\,\text{kg}$. The factor $1.7$ is clearly below $3$, so the order of magnitude is $10^{3}\,\text{kg}$.
+**More exact calculation.** $E = \dfrac{72\,000\,\text{MJ}}{0.90} = 80\,000\,\text{MJ}$ and $m = \dfrac{80\,000\,\text{MJ}}{47\,\text{MJ/kg}} = 1702\,\text{kg}$, so $1.7\cdot10^{3}\,\text{kg}$. The factor $1.7$ is clearly below $3$, so the order of magnitude is $10^{3}\,\text{kg}$.
 
 **Answer:** $10^{3}\,\text{kg}$.
 

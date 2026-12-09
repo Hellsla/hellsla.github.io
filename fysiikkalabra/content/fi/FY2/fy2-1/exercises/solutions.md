@@ -107,7 +107,7 @@ Väitteet 2 ja 4 ovat epätosia: energia ei kulu loppuun, ja lämpöenergia on o
 
 **Arvio päässä.** $m \approx 4\,\text{kg}$ ja $H \approx 16\,\text{MJ/kg}$ antavat $E \approx 64\,\text{MJ} \approx 6 \cdot 10^{7}\,\text{J}$, siis noin $10^{8}\,\text{J}$.
 
-**Tarkempi lasku.** $m = 4 \cdot 1{,}0\,\text{kg} = 4{,}0\,\text{kg}$ ja $E = 16{,}2\,\text{MJ/kg} \cdot 4{,}0\,\text{kg}$ Tulos on $E = 64{,}8\,\text{MJ}$, eli $6{,}5 \cdot 10^{7}\,\text{J}$. Kerroin $6{,}5$ on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
+**Tarkempi lasku.** $m = 4 \cdot 1{,}0\,\text{kg} = 4{,}0\,\text{kg}$ ja $E = 16{,}2\,\text{MJ/kg} \cdot 4{,}0\,\text{kg}$. Tulos on $E = 64{,}8\,\text{MJ}$, eli $6{,}5 \cdot 10^{7}\,\text{J}$. Kerroin $6{,}5$ on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
 
 **Vastaus:** $10^{8}\,\text{J}$.
 

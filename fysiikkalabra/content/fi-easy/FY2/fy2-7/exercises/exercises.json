@@ -386,7 +386,7 @@
         },
         {
           "text": "$10^{9}\\,\\text{J}$",
-          "feedback": "Näin käy, jos lasketaan vain yksi kuukausi: Kuukaudessa on noin $730\\,\\text{h}$, joten $E = 365\\,\\text{kWh}$, ja tämä on $1{,}3\\cdot10^{9}\\,\\text{J}$. Tehtävässä kysytään koko vuotta, $8760\\,\\text{h}$, joka on yli $10$ kertaa pidempi aika."
+          "feedback": "Näin käy, jos lasketaan vain yksi kuukausi: kuukaudessa on noin $730\\,\\text{h}$, joten $E = 365\\,\\text{kWh}$, ja tämä on $1{,}3\\cdot10^{9}\\,\\text{J}$. Tehtävässä kysytään koko vuotta, $8760\\,\\text{h}$, joka on yli $10$ kertaa pidempi aika."
         },
         {
           "text": "$10^{10}\\,\\text{J}$",

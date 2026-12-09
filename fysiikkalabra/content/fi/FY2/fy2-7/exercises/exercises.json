@@ -386,7 +386,7 @@
         },
         {
           "text": "$10^{9}\\,\\text{J}$",
-          "feedback": "Tämä syntyy, jos lasketaan vain kuukauden kulutus: Kuukaudessa on noin $730\\,\\text{h}$, joten $E = 365\\,\\text{kWh}$, ja tämä on $1{,}3\\cdot10^{9}\\,\\text{J}$. Kysytty aika on kuitenkin koko vuosi, $8760\\,\\text{h}$, joka on yli $10$ kertaa pidempi."
+          "feedback": "Tämä syntyy, jos lasketaan vain kuukauden kulutus: kuukaudessa on noin $730\\,\\text{h}$, joten $E = 365\\,\\text{kWh}$, ja tämä on $1{,}3\\cdot10^{9}\\,\\text{J}$. Kysytty aika on kuitenkin koko vuosi, $8760\\,\\text{h}$, joka on yli $10$ kertaa pidempi."
         },
         {
           "text": "$10^{10}\\,\\text{J}$",

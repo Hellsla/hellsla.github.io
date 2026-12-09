@@ -342,13 +342,13 @@ c) Tuulivoimalassa ei polteta polttoainetta, joten sen käytönaikainen pääst�
 
 **Oletukset.** Lämmöntarve $20\,000\,\text{kWh}$, hyötysuhde $90\,\%$ ja $H = 47\,\text{MJ/kg}$ (MAFY, polttoaineiden lämpöarvoja) on annettu. Omakotitalon vuotuinen lämmöntarve on tyypillisesti $15\,000\ldots25\,000\,\text{kWh}$ ja kaasukattilan hyötysuhde $85\ldots95\,\%$, joten laskenta kannattaa tehdä myös näillä ääriarvoilla.
 
-**Muunnos.** $E_\text{hyöty} = 20\,000\,\text{kWh} = 20\,000 \cdot 1000\,\text{W} \cdot 3600\,\text{s} = 7{,}2\cdot10^{7}\,\text{J} = 72\,000\,\text{MJ}$.
+**Muunnos.** $1\,\text{kWh} = 1000\,\text{W} \cdot 3600\,\text{s} = 3{,}6\,\text{MJ}$, joten $E_\text{hyöty} = 20\,000 \cdot 3{,}6\,\text{MJ} = 72\,000\,\text{MJ}$.
 
 **Kaava symbolein.** $\eta = \tfrac{E_\text{hyöty}}{E}$ ja $E = Hm$, joten $m = \tfrac{E_\text{hyöty}}{\eta H}$.
 
 **Arvio päässä.** $E_\text{hyöty} \approx 7\cdot10^{4}\,\text{MJ}$, $\eta \approx 1$ ja $H \approx 50\,\text{MJ/kg}$ antavat $m \approx 1{,}4\cdot10^{3}\,\text{kg}$, siis $10^{3}\,\text{kg}$.
 
-**Tarkempi lasku.** $m = \dfrac{72\,000\,\text{MJ}}{0{,}90 \cdot 47\,\text{MJ/kg}} = \dfrac{80\,000\,\text{MJ}}{47\,\text{MJ/kg}} = 1702\,\text{kg}$, siis $1{,}7\cdot10^{3}\,\text{kg}$. Kerroin $1{,}7$ on selvästi alle $3$, joten suuruusluokka on $10^{3}\,\text{kg}$.
+**Tarkempi lasku.** $E = \dfrac{72\,000\,\text{MJ}}{0{,}90} = 80\,000\,\text{MJ}$ ja $m = \dfrac{80\,000\,\text{MJ}}{47\,\text{MJ/kg}} = 1702\,\text{kg}$, siis $1{,}7\cdot10^{3}\,\text{kg}$. Kerroin $1{,}7$ on selvästi alle $3$, joten suuruusluokka on $10^{3}\,\text{kg}$.
 
 **Vastaus:** $10^{3}\,\text{kg}$.
 

@@ -121,7 +121,7 @@ Statements 2 and 4 are false: energy is not used up, and thermal energy is part 
 
 **Estimate in your head.** $m \approx 4\,\text{kg}$ and $H \approx 16\,\text{MJ/kg}$ give $E \approx 64\,\text{MJ} \approx 6 \cdot 10^{7}\,\text{J}$, so about $10^{8}\,\text{J}$.
 
-**Closer calculation.** $m = 4 \cdot 1.0\,\text{kg} = 4.0\,\text{kg}$ and $E = 16.2\,\text{MJ/kg} \cdot 4.0\,\text{kg}$ The result is $E = 64.8\,\text{MJ}$, that is $6.5 \cdot 10^{7}\,\text{J}$. The factor $6.5$ is above $3$, so the order of magnitude is $10^{8}\,\text{J}$.
+**Closer calculation.** $m = 4 \cdot 1.0\,\text{kg} = 4.0\,\text{kg}$ and $E = 16.2\,\text{MJ/kg} \cdot 4.0\,\text{kg}$. The result is $E = 64.8\,\text{MJ}$, that is $6.5 \cdot 10^{7}\,\text{J}$. The factor $6.5$ is above $3$, so the order of magnitude is $10^{8}\,\text{J}$.
 
 **Answer:** $10^{8}\,\text{J}$.
 

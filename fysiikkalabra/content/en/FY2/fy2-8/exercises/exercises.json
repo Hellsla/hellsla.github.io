@@ -486,7 +486,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{kg}$",
-          "feedback": "Correct: heat $20\\,000\\,\\text{kWh} = 72\\,000\\,\\text{MJ}$, fuel energy $72\\,000\\,\\text{MJ} : 0.90 = 80\\,000\\,\\text{MJ}$ and mass $m = 80\\,000\\,\\text{MJ} : 47\\,\\text{MJ/kg} = 1.7\\cdot10^{3}\\,\\text{kg}$, about one and a half tonnes.",
+          "feedback": "Correct: heat $20\\,000\\,\\text{kWh} = 72\\,000\\,\\text{MJ}$, fuel energy $72\\,000\\,\\text{MJ} : 0.90 = 80\\,000\\,\\text{MJ}$ and mass $m = 1.7\\cdot10^{3}\\,\\text{kg}$, about one and a half tonnes.",
           "correct": true
         },
         {
@@ -502,7 +502,7 @@
       "reasons": [
         {
           "text": "The mass is the product of the energy and the heating value, $m = HE$.",
-          "feedback": "The units reveal the error: $80\\,000\\,\\text{MJ} \\cdot 47\\,\\text{MJ/kg} = 3.8\\cdot10^{6}\\,\\text{MJ}^2/\\text{kg}$, not a mass. The mass is found by dividing: $m = \\tfrac{E}{H}$."
+          "feedback": "The units reveal the error: $80\\,000 \\cdot 47 = 3.8\\cdot10^{6}$ with the unit $\\text{MJ}^2/\\text{kg}$, not a mass. The mass is found by dividing: $m = \\tfrac{E}{H}$."
         },
         {
           "text": "The fuel's energy is the heat divided by the efficiency, and the mass is this energy divided by the heating value.",
@@ -511,11 +511,11 @@
         },
         {
           "text": "The boiler wastes energy, so we multiply by the efficiency: $m = \\tfrac{\\eta E_\\text{useful}}{H}$.",
-          "feedback": "This gives $m = \\tfrac{0.90 \\cdot 72\\,000\\,\\text{MJ}}{47\\,\\text{MJ/kg}} = 1.4\\cdot10^{3}\\,\\text{kg}$. It is too little: the gas's energy is $1379\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 64\\,800\\,\\text{MJ}$, of which $90\\,\\%$ is used, $58\\,320\\,\\text{MJ} = 16\\,200\\,\\text{kWh}$, less than the $20\\,000\\,\\text{kWh}$ needed."
+          "feedback": "This gives $m = \\tfrac{0.90 \\cdot 72\\,000\\,\\text{MJ}}{47\\,\\text{MJ/kg}} = 1.4\\cdot10^{3}\\,\\text{kg}$. It is too little: the gas's energy is $64\\,800\\,\\text{MJ}$ ($1379\\,\\text{kg}$ times the heating value), of which $90\\,\\%$ is used, $58\\,320\\,\\text{MJ} = 16\\,200\\,\\text{kWh}$, less than the $20\\,000\\,\\text{kWh}$ needed."
         },
         {
           "text": "Gas is light, so the house burns only tens of kilograms in a year.",
-          "feedback": "For example $50\\,\\text{kg}$ of gas gives the energy $50\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 2350\\,\\text{MJ}$, of which $0.90 \\cdot 2350\\,\\text{MJ} = 2115\\,\\text{MJ} = 588\\,\\text{kWh}$ is used. That is only about $3\\,\\%$ of the $20\\,000\\,\\text{kWh}$ needed. A fuel's energy density is large, but the heating need is much larger still."
+          "feedback": "For example $50\\,\\text{kg}$ of gas gives the energy $50\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 2350\\,\\text{MJ}$, of which $2115\\,\\text{MJ}$, or $588\\,\\text{kWh}$, is used. That is only about $3\\,\\%$ of the $20\\,000\\,\\text{kWh}$ needed. A fuel's energy density is large, but the heating need is much larger still."
         }
       ]
     }

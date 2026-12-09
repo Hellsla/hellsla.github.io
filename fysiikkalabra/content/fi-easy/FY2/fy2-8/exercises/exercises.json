@@ -486,7 +486,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{kg}$",
-          "feedback": "Oikein. Lämpö on $20\\,000\\,\\text{kWh} = 72\\,000\\,\\text{MJ}$. Polttoaineen energia on $72\\,000\\,\\text{MJ} : 0{,}90 = 80\\,000\\,\\text{MJ}$. Massa on $m = 80\\,000\\,\\text{MJ} : 47\\,\\text{MJ/kg} = 1{,}7\\cdot10^{3}\\,\\text{kg}$, noin puolitoista tonnia.",
+          "feedback": "Oikein. Lämpö on $20\\,000\\,\\text{kWh} = 72\\,000\\,\\text{MJ}$. Polttoaineen energia on $72\\,000\\,\\text{MJ} : 0{,}90 = 80\\,000\\,\\text{MJ}$. Massa on $m = 1{,}7\\cdot10^{3}\\,\\text{kg}$, noin puolitoista tonnia.",
           "correct": true
         },
         {
@@ -502,7 +502,7 @@
       "reasons": [
         {
           "text": "Massa on energian ja lämpöarvon tulo, $m = HE$.",
-          "feedback": "Yksiköt näyttävät virheen: $80\\,000\\,\\text{MJ} \\cdot 47\\,\\text{MJ/kg} = 3{,}8\\cdot10^{6}\\,\\text{MJ}^2/\\text{kg}$. Se ei ole massa. Massa saadaan jakamalla: $m = \\tfrac{E}{H}$."
+          "feedback": "Yksiköt näyttävät virheen: $80\\,000 \\cdot 47 = 3{,}8\\cdot10^{6}$, jonka yksikkö on $\\text{MJ}^2/\\text{kg}$. Se ei ole massa. Massa saadaan jakamalla: $m = \\tfrac{E}{H}$."
         },
         {
           "text": "Polttoaineen energia on lämpö jaettuna hyötysuhteella. Massa on tämä energia jaettuna lämpöarvolla.",
@@ -511,11 +511,11 @@
         },
         {
           "text": "Kattila hukkaa energiaa, joten hyötysuhteella kerrotaan: $m = \\tfrac{\\eta E_\\text{hyöty}}{H}$.",
-          "feedback": "Näin saadaan $m = \\tfrac{0{,}90 \\cdot 72\\,000\\,\\text{MJ}}{47\\,\\text{MJ/kg}} = 1{,}4\\cdot10^{3}\\,\\text{kg}$. Se on liian vähän. Kaasun energia on $1379\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 64\\,800\\,\\text{MJ}$. Siitä hyötyyn menee $90\\,\\%$ eli $58\\,320\\,\\text{MJ} = 16\\,200\\,\\text{kWh}$. Se on vähemmän kuin tarvittavat $20\\,000\\,\\text{kWh}$."
+          "feedback": "Näin saadaan $m = \\tfrac{0{,}90 \\cdot 72\\,000\\,\\text{MJ}}{47\\,\\text{MJ/kg}} = 1{,}4\\cdot10^{3}\\,\\text{kg}$. Se on liian vähän. Kaasun energia on $64\\,800\\,\\text{MJ}$ ($1379\\,\\text{kg}$ kerrottuna lämpöarvolla). Siitä hyötyyn menee $90\\,\\%$ eli $58\\,320\\,\\text{MJ} = 16\\,200\\,\\text{kWh}$. Se on vähemmän kuin tarvittavat $20\\,000\\,\\text{kWh}$."
         },
         {
           "text": "Kaasu on kevyttä, joten talo polttaa vuodessa vain kymmeniä kiloja.",
-          "feedback": "Esimerkiksi $50\\,\\text{kg}$ kaasua antaa energiaa $50\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 2350\\,\\text{MJ}$. Hyötyyn menee $0{,}90 \\cdot 2350\\,\\text{MJ} = 2115\\,\\text{MJ} = 588\\,\\text{kWh}$. Se on vain noin $3\\,\\%$ tarvittavasta $20\\,000\\,\\text{kWh}$:sta. Polttoaineessa on paljon energiaa kilogrammaa kohti, mutta talo tarvitsee silti paljon energiaa."
+          "feedback": "Esimerkiksi $50\\,\\text{kg}$ kaasua antaa energiaa $50\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 2350\\,\\text{MJ}$. Hyötyyn menee $2115\\,\\text{MJ}$ eli $588\\,\\text{kWh}$. Se on vain noin $3\\,\\%$ tarvittavasta $20\\,000\\,\\text{kWh}$:sta. Polttoaineessa on paljon energiaa kilogrammaa kohti, mutta talo tarvitsee silti paljon energiaa."
         }
       ]
     }
