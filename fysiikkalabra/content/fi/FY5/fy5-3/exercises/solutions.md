@@ -322,7 +322,7 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0{,}3333\,\tfrac{1}{\text{s}} \\ &\quad \
 
 **Kaava symbolein.** $v = \dfrac{2\pi r}{T}$.
 
-**Arvio päässä.** $$\begin{aligned}2\pi r &\approx 6 \cdot 6,4\cdot10^{6}\,\text{m} \\ &\approx 4\cdot10^{7}\,\text{m} \\ T &\approx 9\cdot10^{4}\,\text{s} \\ v &\approx 4,4\cdot10^{2}\,\text{m/s}\end{aligned}$$ Suuruusluokka on siis noin $10^{3}\,\text{m/s}$.
+**Arvio päässä.** $$\begin{aligned}2\pi r &\approx 6 \cdot 6{,}4\cdot10^{6}\,\text{m} \\ &\approx 4\cdot10^{7}\,\text{m} \\ T &\approx 9\cdot10^{4}\,\text{s} \\ v &\approx 4{,}4\cdot10^{2}\,\text{m/s}\end{aligned}$$ Suuruusluokka on siis noin $10^{3}\,\text{m/s}$.
 
 **Tarkempi lasku.** $$\begin{aligned}v &= \dfrac{2\pi r}{T} \\ &= \dfrac{2\pi \cdot 6{,}378\cdot10^{6}\,\text{m}}{86\,400\,\text{s}} \\ &= 464\,\text{m/s}\end{aligned}$$ Siis $v = 4{,}6\cdot10^{2}\,\text{m/s}$. Kerroin $4{,}6$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{m/s}$.
 
