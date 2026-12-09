@@ -15,6 +15,10 @@
       "nav": "Mission Control",
       "blocks": [
         {
+          "type": "periaate",
+          "text": "Build and test a space-technology prototype in our makerspace Ahjo, together with students from Orlando, Florida, then pitch it and publish a magazine about it in English."
+        },
+        {
           "type": "kuva",
           "id": "hero",
           "file": "iss-sts134-wide.webp",
@@ -27,10 +31,6 @@
             "url": "https://www.nasa.gov/image-article/international-space-station-18/"
           },
           "wide": false
-        },
-        {
-          "type": "periaate",
-          "text": "Build and test a space-technology prototype in our makerspace Ahjo, together with students from Orlando, Florida, then pitch it and publish a magazine about it in English."
         },
         {
           "type": "pikavalikko",

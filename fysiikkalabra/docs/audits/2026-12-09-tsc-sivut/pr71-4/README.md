@@ -27,11 +27,10 @@ Joka muutettu teksti: [`before-after.md`](before-after.md) (generoitu jakso.json
 - Deterministiset: `test_jaksot.py` OK; `check_layout.py` TSC-sivuille 360–1920 px OK.
 
 ## Ensimmäinen näkymä
-`shots/`: `…-as-built` (nykyinen: jaetut huomautukset vievät tilan, kunnes 71.5 on mainissa), `…-without-notices` (huomautukset piilotettu CSS:llä = 71.5:n jälkeinen tila; ei oikea julkaistu sivu), `…-before`. 390 px: kuva, kuvateksti ja lause mahtuvat. 1280 px: kuva ja lauseen alku (lause katkeaa ruudun alareunaan; kuvaa ei voi pienentää ilman jaettua CSS:ää).
+71.5 on mainissa ja tämä haara sisältää sen: huomautukset ovat johdannon alla ja kuvalähde on lyhyt rivi. `shots/mission-control-first-390-after.png` ja `…-1280-after.png` (oikea rakennettu sivu) näyttävät sekä lauseen että ISS-kuvan ensimmäisessä näkymässä: lause ("Build and test a space-technology prototype in our makerspace Ahjo, together with students from Orlando, Florida, then pitch it and publish a magazine about it in English.") on kuvan yläpuolella, jotta se mahtuu kokonaan ruudulle molemmilla leveyksillä. `…-before` = ennen muutosta. (Katselmoijat näkivät ennen 71.5:tä CSS:llä piilotetut huomautukset; ne kuvat on korvattu.)
 
 ## Jätetty tekemättä ja miksi
-- Huomautusten siirto ja kuvalähderivin lyhennys: 71.5 (jaettu, ensin). **Valmis kun -ehto (kuva ja lause ensimmäisessä näkymässä puhelimella) toteutuu vasta 71.5:n jälkeen.**
-- local-courses.json:n kuvaus: 71.5 (B4).
+- Huomautukset, kuvalähderivi ja local-courses.json: 71.5 (yhdistetty mainiin; ei tässä PR:ssä). Tarkistettava vielä: kuvalähde näkyy nyt "Image: NASA" + avattava lähde, ja `local-courses.json`in kuvaus on 71.5:n sävyä (katselmoitu siellä, ei täällä).
 - Book Club ja Lesson 2: ei muutettu (ei toimeksiannossa / ei lyhennetä).
 - Perseverance-kuvatekstin "61 pictures" ja alt-tekstin "sun low": aiemmin yhdistettyä tekstiä, katselmoija ei voinut vahvistaa; tarkistettava NASA:n artikkelista.
 - Lesson 2 sanoo yhä "A1, Habitat Insulation" (sivu ei ole minun muokattavissani); B3:n kuormitustapaus projektisivulle (ei uusia projektisivuja).

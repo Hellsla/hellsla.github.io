@@ -5,9 +5,13 @@ Generated from `jakso.json` before and after. Lesson 2 and Book Club are unchang
 
 ## Mission Control (`TSC.html`)
 
-New order: hero → periaate → pikavalikko → about → create → rover-photo → partners → orlando → route → phases → moon-photo → future → next
+New order: periaate → hero → pikavalikko → about → create → rover-photo → partners → orlando → route → phases → moon-photo → future → next
 
 Old order: hero → pikavalikko → about → rover-photo → create → moon-photo → phases → iss-photo → together → next
+
+### periaate — NEW
+
+Build and test a space-technology prototype in our makerspace Ahjo, together with students from Orlando, Florida, then pitch it and publish a magazine about it in English.
 
 ### hero
 
@@ -18,10 +22,6 @@ Old order: hero → pikavalikko → about → rover-photo → create → moon-ph
 **After:**
 
 [`iss-sts134-wide.webp`] The International Space Station: crews from several countries work together in orbit. This course works the same way, across the Atlantic.
-
-### periaate — NEW
-
-Build and test a space-technology prototype in our makerspace Ahjo, together with students from Orlando, Florida, then pitch it and publish a magazine about it in English.
 
 ### pikavalikko
 
