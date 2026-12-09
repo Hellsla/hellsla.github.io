@@ -1,0 +1,29 @@
+{
+  "type": "simulaatio",
+  "id": "sim-insulation",
+  "title": "Cool a cup with insulation",
+  "lead": "Wrap a cup of $45\\,{}^\\circ\\text{C}$ water in a layer. Choose the material and the thickness, and watch the heat leave and the temperature fall.",
+  "sim": "thermal-insulation",
+  "howto": [
+    "Choose a material and set the thickness $d$ of the layer with the slider. A new run starts each time you change a setting. A run that lasted at least $10\\,\\text{min}$ stays on the graph as a thin dashed line, so you can compare up to three earlier runs.",
+    "Choose the surroundings: a room, a freezer or the Moon at night. Press Pause to stop the clock and Restart to run the same set-up again. The speed sets how quickly time passes.",
+    "The colour of the water follows its temperature (the scale is under the cup) and the number shows it too. The width of the red arrows follows the heat power $P$. Try the same thickness with every material, then double $d$ and compare the curves."
+  ],
+  "model": [
+    "All the water has one temperature $T$. The outer face of the layer stays at the constant temperature $T_\\text{out}$, and heat leaves only by conduction through one flat layer of area $A = 0.040\\,\\text{m}^2$.",
+    "The wall of the cup, the lid, evaporation, convection and thermal radiation are left out, and so is the heat capacity of the layer. A real cup loses heat in these ways too, so real curves are lower than the curves here.",
+    "The water has the mass $m = 0.200\\,\\text{kg}$ and starts at $45\\,{}^\\circ\\text{C}$. Its specific heat capacity is $c = 4190\\,\\text{J}/(\\text{kg}\\cdot\\text{K})$. The model stops when the water reaches $0\\,{}^\\circ\\text{C}$, because freezing would release more energy, and after $6\\,\\text{h}$.",
+    "The conductivities are values near $300\\,\\text{K}$. Aluminium is from the MAFY tables. The others are indicative values from the Engineering ToolBox (still air, wool felt, expanded polystyrene, dry sand), and a real material varies with its density and moisture. The sand is dry sand on Earth. Regolith in the vacuum of the Moon conducts much less heat."
+  ],
+  "calc": [
+    "The heat power through the layer is $P = kA(T - T_\\text{out})/d$. Here $k$ is the thermal conductivity, $A$ the area and $d$ the thickness.",
+    "The water loses the energy $Q = cm(T_0 - T)$. Its heat capacity is $C = cm$, with $c = 4190\\,\\text{J}/(\\text{kg}\\,\\text{K})$ and $m = 0.200\\,\\text{kg}$, so $C = 838\\,\\text{J/K}$.",
+    "In a short time $\\Delta t$ the water loses $P\\,\\Delta t$, so $C\\,\\Delta T = -P\\,\\Delta t$. This gives Newton's law of cooling:",
+    "$T - T_\\text{out} = (T_0 - T_\\text{out})\\,e^{-t/\\tau}$",
+    "The time constant is $\\tau = Cd/(kA)$.",
+    "Example: foam, $k = 0.033\\,\\text{W}/(\\text{m}\\,\\text{K})$, $d = 10\\,\\text{mm}$, in a room at $21\\,{}^\\circ\\text{C}$. Then $kA = 1.32\\cdot10^{-3}\\,\\text{W/K}$ and $Cd = 8.38\\,\\text{J}\\,\\text{m/K}$.",
+    "$\\tau = Cd/(kA) = 6.35\\cdot10^{3}\\,\\text{s} = 106\\,\\text{min}$",
+    "At the start $\\Delta T = 45\\,\\text{K} - 21\\,\\text{K} = 24\\,\\text{K}$, so $P = kA\\Delta T/d = 3.17\\,\\text{W}$.",
+    "Doubling the thickness doubles $\\tau$ and, at the same temperature, halves $P$."
+  ]
+}

@@ -564,6 +564,28 @@
     "palautus_open_failed": "Työtä ei voitu avata, koska selain ei salli tallentamista. Mitään ei muutettu."
   },
   "sims": {
+      "thermal-insulation": {
+        "tauko": "Pause",
+        "jatka": "Resume",
+        "alusta": "Restart",
+        "materiaali": "Material",
+        "m_air": "Still air",
+        "m_wool": "Wool felt",
+        "m_foam": "Expanded polystyrene",
+        "m_sand": "Dry sand",
+        "m_alu": "Aluminium",
+        "paksuus": "Layer thickness $d = {{d}}\\,\\text{mm}$",
+        "ymparisto": "Surroundings",
+        "e_room": "Room",
+        "e_frost": "Freezer",
+        "e_moon": "Lunar night",
+        "nopeus": "Speed",
+        "hidas": "slow",
+        "normaali": "normal",
+        "nopea": "fast",
+        "lukemat": "<strong>$T = {{T}}$ at $t = {{t}}$</strong><br>$P = {{P}}\\,\\text{W}$, $Q = {{Q}}\\,\\text{kJ}$, $\\tau = {{tau}}$",
+        "jaatyy": "The model stops at $0\\,{}^\\circ\\text{C}$."
+      },
     "fy2-2": {
       "ylos": "▲ 10 kertaa enemmän",
       "alas": "▼ 10 kertaa vähemmän",
