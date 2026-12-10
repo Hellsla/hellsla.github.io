@@ -103,9 +103,19 @@
      "A resistor protects the LED."
     ],
     [
+     "reading",
+     "the whole number, from $0$ to $1023$, that the board gives for a voltage",
+     "The reading is $512$ at about $2.5\\,\\text{V}$."
+    ],
+    [
      "threshold",
      "the value where the program changes its decision",
      "The LED turns on below the threshold."
+    ],
+    [
+     "stuck",
+     "not changing although the input changes",
+     "The reading is stuck at $1023$ in light and in the dark."
     ],
     [
      "data logging",
@@ -245,9 +255,9 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Read the safety rules and collect the parts for your build ($5\\,\\text{min}$).",
-    "Build it, following the steps and the picture of your build ($20\\,\\text{min}$).",
-    "Test it and use the checklist when it does not work. Write each test and fix in the test log ($20\\,\\text{min}$).",
+    "Read the safety rules and collect the parts for your build ($4\\,\\text{min}$).",
+    "Build it, following the steps and the picture of your build ($22\\,\\text{min}$).",
+    "Test it and use the checklist when it does not work. Write each test and fix in the test log ($19\\,\\text{min}$).",
     "Write what the result shows and how sure you are ($5\\,\\text{min}$)."
    ],
    "class": "jk-phases",
@@ -269,7 +279,7 @@
    "title": "What you need",
    "items": [
     "The parts of your build. Your teacher tells you which board and parts your group has.",
-    "A computer with the programme for your board, and a USB cable.",
+    "A computer with the software for your board, and a USB cable.",
     "A notebook for the test log and the table of the build.",
     "Build C only: paper or a spreadsheet."
    ]
@@ -283,7 +293,8 @@
     "Disconnect the power before you change a wire. Connect it again only when your partner has checked the wiring against the picture.",
     "Check the pin order of every part before you connect power. A part with its supply and ground swapped can get hot. If a part feels warm, unplug it and tell your teacher.",
     "No soldering and no heating in this lesson. Warm the temperature sensor with a finger only.",
-    "An LED always has a resistor in series. Wash your hands if you handled wires for a long time, and follow the safety rules of your school."
+    "An LED always has a resistor in series.",
+    "Follow the safety rules of your school. If you are not sure, ask your teacher before you start."
    ],
    "lead": "Read this before you connect anything."
   },
@@ -309,7 +320,7 @@
    "title": "Build A, step by step",
    "items": [
     "With the power off, connect the supply leg of the sensor to the $5\\,\\text{V}$ pin, the output leg to A0 and the ground leg to GND (Figure 2).",
-    "Type the program below, choose your board and port in the programme and upload it.",
+    "Type the program below, choose your board and port in the software and upload it.",
     "Open the serial monitor. One temperature in ${}^\\circ\\text{C}$ appears every $10\\,\\text{s}$.",
     "Write the first three values in your test log. Warm the sensor with a fingertip for $30\\,\\text{s}$ and watch the values rise. Let go and watch them fall."
    ],
@@ -361,7 +372,7 @@
   {
    "type": "kappale",
    "id": "b-code-2",
-   "text": "The number $400$ is a first guess, not a rule. The right threshold depends on your sensor, your resistor and your room, so you find it by measuring: this is the tuning that engineers do for every sensor."
+   "text": "The number $400$ is a first guess, not a rule. It matches a voltage of about $1.96\\,\\text{V}$; exercise 4 uses $2.5\\,\\text{V}$, which is a reading of about $512$. The right threshold depends on your sensor, your resistor and your room, so you find it by measuring: this is the tuning that engineers do for every sensor."
   },
   {
    "type": "teksti",
@@ -379,8 +390,8 @@
    "head": [
     "Time",
     "Reading",
-    "Light on? (threshold $400$)",
-    "Light on? (threshold $300$)"
+    "Light on? (limit 400)",
+    "Light on? (limit 300)"
    ],
    "rows": [
     [
@@ -485,7 +496,7 @@
     [
      "Nothing happens, no light on the board",
      "No power",
-     "Try another cable or port. Check that the board is the one selected in the programme."
+     "Try another cable or port. Check that the board is the one selected in the software."
     ],
     [
      "The upload fails",
@@ -494,13 +505,13 @@
     ],
     [
      "The reading is stuck at $0$ or $1023$",
-     "A leg is not connected, or it goes straight to $5\\,\\text{V}$ or GND",
-     "Follow each wire from the pin to the leg. Press every wire into its hole."
+     "A leg is not connected, or it goes straight to $5\\,\\text{V}$ or GND. In build B a fixed resistor with no wire to GND gives $1023$.",
+     "Follow each wire from the pin to the leg. In build B check the wire from the fixed resistor to GND."
     ],
     [
      "The reading jumps about",
-     "A loose wire, or A0 is joined to nothing",
-     "Check that the fixed resistor really joins A0 to GND."
+     "A loose wire at A0",
+     "Press every wire at A0 into its hole."
     ],
     [
      "The LED never lights",
@@ -508,7 +519,7 @@
      "Turn the LED round. Print the reading and compare it with the threshold."
     ],
     [
-     "A part feels warm",
+     "A part feels warm (build A: the sensor)",
      "Supply and ground may be swapped",
      "Unplug at once, tell your teacher and check the pin order."
     ]
@@ -611,7 +622,7 @@
     [
      "A · Temperature logger",
      "Warm the sensor with a fingertip for $30\\,\\text{s}$, then let go",
-     "The values rise, then fall, and nothing jumps by more than about $1\\,\\text{K}$ between two readings"
+     "The values rise, then fall, and nothing jumps by more than about $2\\,\\text{K}$ between two readings"
     ],
     [
      "B · Light-activated switch",
@@ -745,7 +756,7 @@
     {
      "type": "teksti",
      "text": [
-      "Answer: (a) $U=0.782\\,\\text{V}$ and $\\vartheta=28.2\\,{}^\\circ\\text{C}$; (b) $0.49\\,\\text{K}$. The data have three significant figures. A change of $1\\,{}^\\circ\\text{C}$ is a change of $1\\,\\text{K}$. Check: $28\\,{}^\\circ\\text{C}$ is a warm room or a sensor held in the hand, and a resolution of about half a degree is typical for a simple logger."
+      "Answer: (a) $U=0.782\\,\\text{V}$ and $\\vartheta=28.2\\,{}^\\circ\\text{C}$; (b) $0.49\\,\\text{K}$. The reading and the reference have three significant figures, and (b) has two because the slope $10\\,\\text{mV}$ has two. A change of $1\\,{}^\\circ\\text{C}$ is a change of $1\\,\\text{K}$. Check: $28\\,{}^\\circ\\text{C}$ is a warm room or a sensor held in the hand, and a resolution of about half a degree is typical for a simple logger."
      ]
     }
    ]
@@ -852,7 +863,8 @@
     {
      "type": "teksti",
      "text": [
-      "The other check: if the reading is still $1023$, then, and only then, follow the wire from A0 to see whether it goes to the sensor and not to $5\\,\\text{V}$. Change one thing at a time. If you moved both wires together and the reading changed, you would not know which one was wrong. Check: the LED stays off because the program lights it only when the reading is below the threshold, and $1023$ is above it, so the LED is not the fault."
+      "The other check: if the reading is still $1023$, then, and only then, follow the wire from A0 to see whether it goes to the sensor and not to $5\\,\\text{V}$.",
+      "Change one thing at a time. If you moved both wires together and the reading changed, you would not know which one was wrong. Check: the LED stays off because the program lights it only when the reading is below the threshold, and $1023$ is above it, so the LED is not the fault."
      ]
     }
    ]
@@ -866,7 +878,7 @@
     "What was the hardest fault, and how did I find it? One sentence with “because”.",
     "What would I change, and which part of my Mission Project could use this system? One sentence."
    ],
-   "lead": "$10\\,\\text{min}$. Write your entry in your notebook. Keep your test log and the block diagram with it. Nothing on this page saves or sends what you write. If there is time, show your build to a partner and ask one question.",
+   "lead": "$7\\,\\text{min}$. Write your entry in your notebook. Keep your test log and the block diagram with it. Nothing on this page saves or sends what you write. If there is time, show your build to a partner and ask one question.",
    "ordered": true
   },
   {
@@ -878,7 +890,7 @@
     "A voltage divider has $R_1=10\\,\\text{k}\\Omega$ to the supply and $R_2=10\\,\\text{k}\\Omega$ to ground, on $5.0\\,\\text{V}$. What is the voltage between them?",
     "Why do you change only one thing at a time when you look for a fault?"
    ],
-   "lead": "Answer in your notebook in one sentence each, then open the answers ($4\\,\\text{min}$).",
+   "lead": "Answer in your notebook in one sentence each, then open the answers ($3\\,\\text{min}$).",
    "ordered": true
   },
   {
