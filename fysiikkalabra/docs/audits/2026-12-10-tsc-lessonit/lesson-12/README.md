@@ -1,3 +1,9 @@
-# 71.10l — TSC Lesson 12 · Engineering Lab III: Improve (B 357)
+# 71.10l — TSC Lesson 12 · Engineering Lab III: Improve (B 357); PR #1257
 
-Work in progress.
+Only `jaksot/transatlantic/lessons/lesson-12.json`, two drawn figures (`kuvat/l12-improve-loop.svg`, `kuvat/l12-before-after.svg`), this folder. No shared file, no `tyojono.md` edit.
+
+- Reviews (current page): `science-review.md` PASS (round 3, delta), `pedagogy-review.md` PASS (round 3), `visual-editorial-review.md` PASS (round 3). Earlier rounds are kept as `*-round1.md`, `*-round2.md` (round 1 science FAIL: exit question 2 did not say that a shorter time is better, and the rule of thumb said the readings "overlap"; round 1 and 2 pedagogy FAIL: Learn too long for 5 minutes, fixed by closing the NASA example, moving the template and the feedback table to Investigate, folding "Choose what to change" into Step 2, and shortening). Round 2 packets are stale: the source JSON is the truth.
+- Checks: `jaksot.py`, `test_jaksot.py`, `test_notation.py` OK; `check_layout.py` OK at 360, 390, 768, 1024, 1280, 1920 (default, en and fi-easy builds). Screenshots `after-390-NN.png` (17) and `after-1280-NN.png` (12), whole page with every box open; every reviewer opened all 29. No "before": the page is new.
+- Sources: the NASA ASPIRE page (opened and read): first flight carried almost an exact copy of the 2012 parachute, the second and third similar dimensions with stronger materials and stitching, October 2018 decision, one parachute flies. It does not say why the old design flew first; Exercise 6 says so. `I = Q/t` (Exercise 2) is MAFY's (`docs/fy6/kaavanimet.tsv`). Every reading is a made-up example, labelled so. No other constant is used.
+- Images: drawn in the site palette, no NASA/ESA image, no logo, no person. No names, no promises, nothing collected (the table, the Mission Log and the self-check stay in the notebook).
+- Left as Minor (shared components, not changed): a "(" at a line end before an inline number in the activity cards, an orphan card in the 4+1 grid at 1280 px, a white gap under Figure 1 beside the objectives at 1280 px, small Figure 2 ticks at 390 px, tight stacked fractions in two solutions.
