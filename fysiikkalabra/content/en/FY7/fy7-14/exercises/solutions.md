@@ -218,7 +218,7 @@ This is expected: the refractive index of $\text{MgF}_2$, $1.38$, is larger than
 
 **Answer:** $10^{-7}\,\text{m}$. Reasoning: $d = \lambda : (4n)$ and $1\,\text{nm} = 10^{-9}\,\text{m}$.
 
-**Reasonableness:** With wavelengths $500\ldots600\,\text{nm}$ the thickness is $9.06\cdot10^{-8}\ldots1.09\cdot10^{-7}\,\text{m}$, always the same order of magnitude, $10^{-7}\,\text{m}$. The result is about a thousandth of the thickness of a hair ($10^{-4}\,\text{m}$) and of the size of the wavelength of light, as it should be for a thin film.
+**Reasonableness:** With wavelengths $500\ldots600\,\text{nm}$ the thickness is $9.06\cdot10^{-8}\,\text{m}$ … $1.09\cdot10^{-7}\,\text{m}$, always the same order of magnitude, $10^{-7}\,\text{m}$. The result is about a thousandth of the thickness of a hair ($10^{-4}\,\text{m}$) and of the size of the wavelength of light, as it should be for a thin film.
 
 ## fy7-14-L3-01
 **Given:** refractive index of the soap film $n = 1.33$, air on both sides, wavelength $\lambda = 589\,\text{nm}$, normal incidence; the film thickens from top to bottom, and the topmost part is black
