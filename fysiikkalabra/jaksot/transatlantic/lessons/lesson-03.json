@@ -602,7 +602,7 @@
         [
           "The orbit, with numbers",
           "The orbit decides what the satellite can see and how often.",
-          "“A low polar orbit at $h=700\\,\\text{km}$: $v=7.50\\,\\text{km/s}$ and $T=98.6\\,\\text{min}$.”"
+          "“A low polar orbit at $h=700\\,\\text{km}$: $v=7.51\\,\\text{km/s}$ and $T=98.6\\,\\text{min}$.”"
         ],
         [
           "One limit",
@@ -697,7 +697,7 @@
         {
           "type": "teksti",
           "text": [
-            "(a) Gravity there is $8.69\\,\\text{m/s}^2$, about $89\\,\\%$ of the value on the ground. (b) The astronauts float because the station and they fall around Earth together with the same acceleration. Nothing pushes the floor against their feet, so they feel no weight. Check: $4.\\!4\\,\\%$ more distance from the centre is $89\\,\\%$ of the force, which is reasonable since the force falls with the square of the distance: $(6371/6771)^2=0.885$."
+            "(a) Gravity there is $8.69\\,\\text{m/s}^2$, about $89\\,\\%$ of the value on the ground. (b) The astronauts float because the station and they fall around Earth together with the same acceleration. Nothing pushes the floor against their feet, so they feel no weight. Check: the satellite is $6.3\\,\\%$ farther from the centre of Earth than the ground is, and gravity falls with the square of the distance, so it is $(6371/6771)^2=0.885$ of the value on the ground, which agrees."
           ]
         }
       ]
