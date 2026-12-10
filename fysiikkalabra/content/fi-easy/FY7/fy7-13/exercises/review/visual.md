@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d1feea81070e5c4e
-SCOPE: delta added-exercise from a952234140fa9baa base 267855b7335a
+CONTENT-HASH: 6233e5acbd152ec9
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md Tarkempi lasku — rounding threshold "yli 3,5" differs from "yli 3" used in the other chapters' order-of-magnitude tasks; use one rule across FY7. Also "$\Delta y$:" as a chain label reads oddly; write "$\Delta y = \dfrac{...}{...}$".
+- [Minor] solutions.md L1-10 Kaava symbolein — "$\sin\theta \approx \tan\theta = y_k : L$" packs two steps in one chain; optional: "$\sin\theta \approx \tan\theta$ ja $\tan\theta = y_k : L$".
 
 ## Checked
-- Delta: new order-of-magnitude exercise L1-10 (options, solution), captures fy7-13-open-exercises-1280-9/10 opened at full size (KaTeX renders, units upright, powers of ten, aligned blocks, nothing clipped, feedback and solution inside the card). Only 1280 px captures exist for exercises.
-- Language: natural Selkeä suomi, glossary terms consistent, S2 phrasing clear.
+- Delta (round 2): fy7-13-open-exercises-1280-9 and -10 at full size. Previous Polish fixed: "Tarkempi lasku" now three display rows ($\lambda L$, $d$, $\Delta y$), the threshold is "yli 3", the symbolic derivation is complete and the feedback chain is split into words and formulas. KaTeX renders, units upright, decimal commas, nothing clipped, solution inside the card.
+- Language: fluent Selkeä suomi, glossary terms consistent, steps in order. Only 1280 px captures exist for exercises.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
