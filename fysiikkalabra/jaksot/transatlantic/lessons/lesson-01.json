@@ -30,18 +30,18 @@
     {
       "type": "kappale",
       "id": "question-2",
-      "text": "Today you start the Space Camp. You explore a timeline of space exploration, find out what you will do in the course, write a short introduction for your partners in the United States and choose a challenge that science and technology could help solve. The lesson takes $75\\,\\text{min}$: $25\\,\\text{min}$ of input (this part of the page), then $35\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The work is in the second part of this lesson page, under “Today’s activities, part 2”."
+      "text": "Today you start the Space Camp. You explore a timeline of space exploration, find out what you will do in the course, write a short introduction for your partners in the United States and choose a challenge that science and technology could help solve. The lesson takes $75\\,\\text{min}$: $25\\,\\text{min}$ of input (this part of the page), then $35\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The work is in the second part of this lesson page, under “Today’s activities, part 2”. The exercises at the end are for homework or extra time; they are not part of the $75\\,\\text{min}$."
     },
     {
       "type": "lista",
       "id": "activities",
-      "title": "Today's activities",
+      "title": "Today’s activities",
       "lead": "Input · $25\\,\\text{min}$. Your task for this part: choose the most important event on the timeline and say why.",
       "items": [
         "Explore the timeline and the three eras of space exploration, and press the buttons to compare them ($8\\,\\text{min}$).",
         "Read how space science reaches everyday life ($4\\,\\text{min}$).",
         "Read what you do in this course: four missions, a book, a magazine and a pitch ($8\\,\\text{min}$).",
-        "Choose the event on the timeline that you find most important. Write one sentence with “because” ($5\\,\\text{min}$)."
+        "Choose the event on the timeline that you find most important. Write one sentence with the frame “I think [event] is the most important because [reason].” ($5\\,\\text{min}$)."
       ],
       "ordered": true,
       "class": "jk-phases",
@@ -120,9 +120,9 @@
           "A graph is evidence for a claim."
         ],
         [
-          "planned",
-          "decided as a goal, but not done yet",
-          "A project that is planned has not started."
+          "prototype",
+          "a first working model that you build to test an idea",
+          "A paper rover is a simple prototype."
         ]
       ],
       "open": false
@@ -183,14 +183,14 @@
           "label": "Who or what travelled",
           "cells": [
             "People",
-            "People: the station has had a crew without a break since November 2000, and the crew has seven people. A telescope with instruments.",
+            "People: the station has had a crew without a break since November 2000, usually of seven people. A telescope with instruments.",
             "A robot helicopter and an uncrewed spacecraft"
           ]
         },
         {
           "label": "A number to remember",
           "cells": [
-            "Seven Apollo missions between 1969 and 1972 are counted in NASA’s history.",
+            "Seven Apollo missions set out to land on the Moon between 1969 and 1972. Six landed.",
             "The station orbits Earth about every $90\\,\\text{min}$.",
             "Artemis I lasted $25\\,\\text{d}$ $10\\,\\text{h}$ $53\\,\\text{min}$."
           ]
@@ -242,7 +242,7 @@
       "title": "What you do in this course",
       "text": [
         "You pick a real problem from space technology and take it from a question to a working prototype or simulation. You work in teams with students in the United States, swap data and feedback, and pitch your idea in English as if it were a company.",
-        "Three more things belong to the course: the Book Club (one book about space, engineering or the future), a shared English science and science fiction magazine, and the 60-second to 5-minute pitch at the end. The magazine is planned to be published on the Transatlantic Voices blog, subject to the schools’ publication arrangements."
+        "Three more things belong to the course: the Book Club (one book about space, engineering or the future), a shared English science and science fiction magazine, and the pitch at the end."
       ]
     },
     {
@@ -286,7 +286,7 @@
       "id": "workshops",
       "title": "Two workshops, one course",
       "text": [
-        "In the United States the idea is called the Garage: the class is a workshop where students invent, build, test and present, and the teacher guides by asking questions. Ahjo is the Finnish counterpart: a makerspace where physics meets building, measuring and testing. You use both ways of working."
+        "Ahjo is the Finnish makerspace, a workshop for physics and building. In the United States the idea is called the Garage: the class is a workshop where students invent, build, test and present, and the teacher guides by asking questions. You use both ways of working: building, measuring and testing in the workshop."
       ]
     },
     {
@@ -327,12 +327,13 @@
     {
       "type": "lista",
       "id": "work-activities",
-      "title": "Today's activities, part 2: work",
+      "title": "Today’s activities, part 2: work",
       "lead": "Work · $35\\,\\text{min}$. Your task for this part: choose a challenge, write a question for it and introduce yourself.",
       "items": [
-        "Discuss in pairs which challenges science and technology could help solve, pick one, and write one research question for it. Time: $12\\,\\text{min}$ (this is also the Challenge).",
+        "Discuss in pairs which challenges science and technology could help solve and pick one. Time: $6\\,\\text{min}$.",
         "Write your personal introduction for your partners. Time: $13\\,\\text{min}$.",
-        "Answer the initial survey, the school’s own form. Time: $10\\,\\text{min}$."
+        "Answer the initial survey, the school’s own form. Time: $10\\,\\text{min}$.",
+        "Write one research question for your challenge (the Challenge part below). Time: $6\\,\\text{min}$."
       ],
       "ordered": true,
       "class": "jk-phases",
@@ -357,7 +358,7 @@
       "title": "Write your personal introduction",
       "text": [
         "Write three to five sentences for your partners in the United States. Say what you are interested in, one thing you would like to learn or build, and one thing you want to know about them.",
-        "Write in your notebook. Nothing on this page saves or sends what you write. Your teacher tells you how the introductions reach your partners: a text, or a recorded 60-second video."
+        "Write in your notebook. Nothing on this page saves or sends what you write. Your teacher tells you how the introductions reach your partners: a text, or a short recorded video."
       ]
     },
     {
@@ -386,7 +387,7 @@
       "title": "Engineering challenge: from a challenge to a question",
       "text": [
         "A challenge such as “clean water” is too big to investigate in a course. A research question is small enough to test. Take the challenge from your pair discussion and write one research question for it.",
-        "Write the question in your notebook. Check it against the table, then improve it once."
+        "Write the question in your notebook ($6\\,\\text{min}$). Check it against the table, then improve it once."
       ]
     },
     {
@@ -427,7 +428,7 @@
       "type": "lista",
       "id": "challenge-steps",
       "title": "How to do it",
-      "lead": "Take about $6\\,\\text{min}$. If your question is still too big, make the problem smaller.",
+      "lead": "If your question is still too big, make the problem smaller.",
       "items": [
         "Write your challenge sentence from the pair discussion.",
         "Ask yourself: what could we change, and what could we measure?",
@@ -463,7 +464,7 @@
         {
           "type": "teksti",
           "text": [
-            "Answer: about $16$ orbits, two significant figures, as the data have. Check: a lap of $90\\,\\text{min}$ is a little more than one hour, so a bit more than $15$ laps fit in a day, which agrees."
+            "Answer: about $16$ orbits, two significant figures, as the data have. Check: $90\\,\\text{min}$ is $1.5\\,\\text{h}$, and $24\\,\\text{h}/1.5\\,\\text{h}=16$, so the answer agrees with the lap time."
           ]
         }
       ]
@@ -527,7 +528,7 @@
         {
           "type": "teksti",
           "text": [
-            "Answer: $t\\approx611\\,\\text{h}$, three significant figures. Check: $611\\,\\text{h}/24\\,\\text{h}\\approx25.5$ days, which agrees with $25\\,\\text{d}$ $11\\,\\text{h}$ (the minutes round the hours up)."
+            "Answer: $t\\approx611\\,\\text{h}$, three significant figures. Check: $611\\,\\text{h}/24\\,\\text{h}\\approx25.5$ days, which is a little more than $25\\,\\text{d}$ $10\\,\\text{h}$, as it should be."
           ]
         }
       ]
@@ -569,7 +570,7 @@
       "id": "ex5",
       "title": "Exercise 5 · Level 2",
       "text": [
-        "Three students write research questions. A: “How can science solve climate change?” B: “How does the thickness of a foam layer change how fast a cup of warm water cools?” C: “Is space exploration worth it?” Which question could a team investigate in this course? Choose one of the other two and rewrite it so that it could be tested."
+        "Three students write research questions. A: “How can science solve climate change?” B: “How does the thickness of a foam layer change how fast a cup of warm water cools?” C: “Is space exploration worth it?” Which question could a team investigate in this course? Rewrite question A so that it could be tested."
       ]
     },
     {
@@ -582,7 +583,7 @@
           "text": [
             "Principle: use the table “What a good research question shows”: one thing that changes, one thing that is measured, school equipment and a few weeks.",
             "Question B fits. It changes one thing (the thickness) and measures one thing (the cooling of the water) with a cup, foam and a thermometer.",
-            "Question A is too big: climate change has many causes and no single test answers “solve”. A rewrite: “How does the amount of snow in a satellite image of one place change between two winters?” Question C depends on opinions about value, not on one measurement. A rewrite: “How many tasks that people do on Earth, such as weather forecasting, use satellite data?” is a question to answer with sources, so it is not tested but researched.",
+            "Question A is too big: climate change has many causes and no single test answers “solve”. A rewrite: “How has the area of snow in satellite images of one place changed over ten winters?” It names one quantity that is measured and one thing that changes (the year). Question C depends on opinions about value, not on one measurement, so it cannot be tested either.",
             "Check: a good rewrite names a quantity and says what is compared; a student can say which equipment or data they would use."
           ]
         }
@@ -606,9 +607,9 @@
           "text": [
             "Asked: the evidence for a claim and one thing that could mislead.",
             "Principle: a claim about “better” needs a measure of quality and a comparison between two situations that differ in one thing only.",
-            "You could compare: (1) how often forecasts for the next day were right, in the years before and after satellite data were used, for the same region and season; (2) forecasts made with and without satellite data, on the same days.",
+            "You could compare: (1) how often forecasts for the next day were right, where “right” means a temperature error below a stated limit, in the years before and after satellite data were used, for the same region and season; (2) forecasts made with and without satellite data, on the same days. Comparison (2) is the fair test: only one thing differs.",
             "What could mislead: weather forecasts also improved because computers and models improved at the same time. A better result after satellites were added then does not prove that the satellites alone caused it.",
-            "Check: the answer names a measurable quantity (the share of correct forecasts), two groups to compare and a second possible cause."
+            "Check: the answer names a measurable quantity (the share of correct forecasts), two groups to compare and a second possible cause. Comparison (1) is weaker because of that cause."
           ]
         }
       ]
@@ -632,7 +633,7 @@
       "title": "Check yourself",
       "lead": "Answer in your notebook in one sentence each, then open the answers ($5\\,\\text{min}$).",
       "items": [
-        "How many years passed between the Apollo 11 landing in 1969 and the launch of Artemis I in 2022?",
+        "Which flight had no people on board: Apollo 11 or Artemis I?",
         "Which is a research question: “How can we save the Moon?” or “How does the angle of a solar panel change its power?”",
         "Name two things besides your Mission Project that you make in this course."
       ],
@@ -646,7 +647,7 @@
         {
           "type": "teksti",
           "text": [
-            "1. $2022-1969=53$ years. This is reasonable: it is a little more than half a century.",
+            "1. Artemis I. It was an uncrewed test flight, while Apollo 11 carried people to the Moon.",
             "2. “How does the angle of a solar panel change its power?” It names one thing that changes and one thing that is measured. The first question is too big and has no measure.",
             "3. Any two of: a magazine article or story, a pitch, and the Book Club reading and discussion."
           ]
@@ -673,7 +674,7 @@
       "type": "linkit",
       "id": "sources",
       "title": "Sources",
-      "lead": "Facts and dates on this page come from these pages, opened on 10 December 2026. The Apollo count of seven is NASA’s own wording.",
+      "lead": "Facts and dates on this page come from these pages, opened on 10 December 2026.",
       "open": false,
       "links": [
         {
