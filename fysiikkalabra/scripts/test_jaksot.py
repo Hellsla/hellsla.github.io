@@ -250,5 +250,41 @@ for b in jaksot.load(tsc)["pages"][0]["blocks"]:
         expect(f'{b["file"]}: short line "Image: ..." and the whole credit text in a closed details', f'<p class="kr-credit">Image: {jaksot.credit_short(b["credit"])}</p>' in html
                and '<details class="kr-credit-more"><summary>Source and licence</summary>' in html and jaksot.esc(b["credit"]["text"]) in html, b["file"])
 
+# 71.8b (B 355): a lesson page with stages (TSC Lesson 2): one stage bar and a section per stage, every block in exactly one stage,
+# nothing of the content dropped, closed boxes for what is read on demand; a page without stages is drawn as before
+LESSON = "transatlantic-lesson-2.html"
+td = jaksot.load(tsc); lp = next(p for p in td["pages"] if p["file"] == LESSON)
+lhtml = next(h for n, _t, _l, h in jaksot.pages(tsc, i18n.SOURCE, {"head": ""}) if n == LESSON)
+expect("Lesson 2 has stages and the unit validates", bool(lp.get("stages")) and jaksot.validate_pages(tsc) == [], jaksot.validate_pages(tsc))
+expect("the stage bar has one chip per stage, the sections follow, the script is linked once", lhtml.count('class="jk-stagebar"') == 1
+       and lhtml.count('<section class="jk-stage"') == len(lp["stages"]) == lhtml.count('<li><a href="#s-') and lhtml.count("jakso-vaiheet.js") == 1)
+expect("the stages are Start, Learn, Investigate, Challenge, Exercises, Wrap-up (B 355)", [s["title"] for s in lp["stages"]] == ["Start", "Learn", "Investigate", "Challenge", "Exercises", "Wrap-up"])
+
+IGNORE = {"id", "type", "file", "sim", "href", "url", "class", "list_class", "from", "variant", "icon", "status", "ordered", "open", "width", "height", "size", "wide", "rel", "phase", "who", "photos", "refs"}
+def strings(x, key=""):
+    if isinstance(x, str): yield x
+    elif isinstance(x, dict):
+        for k, v in x.items():
+            if k not in IGNORE: yield from strings(v, k)
+    elif isinstance(x, list):
+        for v in x: yield from strings(v, key)
+words = [w for w in strings(lp["blocks"]) if w.strip()] + [s["title"] for s in lp["stages"]]
+missing = [w[:60] for w in words if jaksot.esc(w) not in lhtml]
+expect(f"every text of Lesson 2 ({len(words)} strings) is in the rendered page", not missing, missing[:3])
+dup = [b["id"] for b in lp["blocks"] if b.get("id") and b["type"] not in ("simulaatio", "kappale") and lhtml.count(f'id="{b["id"]}"') != 1]
+expect("a block is never shown twice", not dup, dup)
+ids_in = [b["id"] for b in lp["blocks"] if b["type"] in jaksot.SECTIONS and b.get("open") is False]
+expect("a block with open: false is a closed box with its title (and the number of its rows or items), not a section", all(re.search(rf'<details class="jk-more[^"]*" id="{i}"><summary>', lhtml) for i in ids_in) and len(ids_in) >= 5, ids_in)
+expect("an exercise and its solution are one card", lhtml.count('<article class="jk-task">') == 6 and all(f'id="sol-ex{k}"' in lhtml.split('<article class="jk-task">')[k] for k in range(1, 7)))
+expect("the pages without stages are drawn as before (no stage bar)", all("jk-stagebar" not in h for n, _t, _l, h in jaksot.pages(tsc, i18n.SOURCE, {"head": ""}) if n != LESSON))
+good = copy.deepcopy(lp)
+def bad(mut):
+    p = copy.deepcopy(good); mut(p); return jaksot._stage_problems("t", p)
+expect("a stage check: no errors for the real page", jaksot._stage_problems("t", good) == [])
+expect("a stage check: a block in no stage, in two stages, an unknown block, one stage only, a task that is not a solution",
+       bool(bad(lambda p: p["stages"][0]["blocks"].remove("question"))) and bool(bad(lambda p: p["stages"][1]["blocks"].append("question")))
+       and bool(bad(lambda p: p["stages"][0]["blocks"].append("nope"))) and bool(bad(lambda p: p.update(stages=p["stages"][:1])))
+       and bool(bad(lambda p: p["stages"][4]["blocks"][0].update(task=["ex1", "ex2"]))) and bool(bad(lambda p: p["stages"][0].update(blocks=["question", {"x": 1}]))))
+
 print("\nall jaksot tests passed" if not fails else f"\n{fails} FAILED"); sys.exit(1 if fails else 0)
 
