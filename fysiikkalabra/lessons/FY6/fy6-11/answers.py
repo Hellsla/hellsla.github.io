@@ -5,6 +5,13 @@ v^2 = 2 a d. Prints {exercise id: number} as JSON on the last line; the lint and
 import json
 import math
 
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+
+
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
+
 e, me, g = 1.602e-19, 9.109e-31, 9.81
 a = {}
 # Level 1: one relation, values given
@@ -48,4 +55,7 @@ a["fy6-11-L3-04"] = sum(q / n for q, n in zip(qk, nk)) / len(qk)   # e = mean of
 Ei = 2000 / 5.0e-3                                        # L3-05: E = 4,0e5 V/m, F = q E = 4,0e-7 N (1400 times the weight)
 ai = 1.0e-12 * Ei / 3.0e-11                               # a = F : m = 1,33e4 m/s^2
 a["fy6-11-L3-05"] = 0.5 * ai * (10e-3 / 20) ** 2 * 1000   # y = a t^2 / 2 with t = L : v0 = 0,5 ms: 1,67 mm
+# fy6-11-L1-10 (order of magnitude, multiple choice, no printed key): U = E d with E = 3,0 kV/mm (MAFY), d = 4...6 mm (R1, R2)
+ref = 3.0e6 * 5.0e-3; lo = 3.0e6 * 4.0e-3; hi = 3.0e6 * 6.0e-3   # 15 kV; 12...18 kV
+assert decade(lo) == decade(ref) == decade(hi) == 4 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: float(f"{v:.8g}") for k, v in a.items()}))
