@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e2c412a0f8374d2d
-none
+CONTENT-HASH: 3af3da68806795ec
+SCOPE: delta added-exercise from e2c412a0f8374d2d base 16be6589b711
 
 ## Blocking
-(none)
+none
 
 ## Polish
-- solutions.md every `γM = … \quad \cdot …` Sijoitus (about ten tasks) — a hand-placed `\quad` marks a line break in the source; CLAUDE.md says never split a chain by hand. The numbers are unchanged, so no pedagogical harm; let the page wrap it.
-- solutions.md L3 two-satellite task, Kaava b) — the Kaava step mixes prose and display; consider the same one-row-per-equation layout as part a).
+- Solution states F = gamma Mm/r^2 but computes via g = gamma M/r^2 and F = mg; either compute F directly or say in the principle that g is Earth's field at the Moon.
+- `kind` lists "reasoning" with no reason step.
+- Near Level 2 in effort (four constants, powers of ten) but acceptable at Level 1 as one formula.
 
 ## Checked
-- Every Kaava step now starts from ΣF = m a_n with the gravitational force as the net force, then v = 2πr/T where a period is asked, and simplifies symbolically to v, T, r or M before Sijoitus.
-- Kepler task (c, d) derives T² = 4π²r³/(γM) and then the ratio for Mars; the cancelling of the constant is visible.
-- Surface-circular-orbit tasks (mg = mv²/R, then v = √(gR)) remain easy to follow.
-- Ratio task v_1/v_2 = √(r_2/r_1) is derived from v = √(γM/r) one row at a time.
-- Moon g task starts from F = γMm/r² and g = F/m; the mass m cancels visibly.
-- Sijoitus, answers and tolerances unchanged; substitution uses the last symbolic form.
-- Paragraph splits in Mallivastaus and Vastaus keep each block short.
-- Finnish unchanged and correct.
+- 10^20 N (1,98e20) correct; distractors (km conversion errors, Moon's weight on Earth) have right numbers and name the error.
+- Mental estimate (18e19) is shown step by step and reaches the same order.
+- Question is the last sentence; Finnish fine; no repeat of other L1 tasks (they ask v or T).

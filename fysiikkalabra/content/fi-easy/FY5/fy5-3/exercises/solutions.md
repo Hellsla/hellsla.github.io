@@ -312,3 +312,20 @@ Vastauksessa on kaksi merkitsevää numeroa, kuten kierrosten välissä $1{,}6\,
 $$\begin{aligned}\Delta v &= 2\pi\cdot 0{,}3333\,\tfrac{1}{\text{s}} \\ &\quad \cdot(1{,}80\,\text{m} - 0{,}60\,\text{m}) \\ &= 2{,}513\,\text{m/s}\end{aligned}$$
 **Vastaus:** $2{,}5\,\text{m/s}$, kaksi merkitsevää numeroa kuten pyörimistaajuudessa $20\,\tfrac{1}{\text{min}}$.
 **Järkevyys:** Erikseen $v_\text{B} = 3{,}77\,\text{m/s}$ ja $v_\text{A} = 1{,}26\,\text{m/s}$, ja erotus on $2{,}51\,\text{m/s}$. Piste $B$ on kolme kertaa kauempana keskipisteestä, joten sen ratanopeus on kolminkertainen.
+
+## fy5-3-L1-12
+**Kysytty:** päiväntasaajalla seisovan ihmisen ratanopeuden $v$ suuruusluokka.
+**Periaate:** Maan pyöriessä ihminen kulkee ympyrärataa, jonka säde on Maan säde $r$, ja kierros kestää vuorokauden $T$. Ratanopeus on siis kehä jaettuna kierrosajalla, $v = \dfrac{2\pi r}{T}$.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** $r = 6378\,\text{km} = 6{,}378\cdot10^{6}\,\text{m}$ (MAFY, päiväntasaajan säde). $T = 24\,\text{h}$, joten $T = 86\,400\,\text{s}$ (annettu; tähtivuorokausi $86\,164\,\text{s}$ antaisi $465\,\text{m/s}$).
+
+**Kaava symbolein.** $v = \dfrac{2\pi r}{T}$.
+
+**Arvio päässä.** $$\begin{aligned}2\pi r &\approx 6 \cdot 6{,}4\cdot10^{6}\,\text{m} \\ &\approx 4\cdot10^{7}\,\text{m} \\ T &\approx 9\cdot10^{4}\,\text{s} \\ v &\approx 4{,}4\cdot10^{2}\,\text{m/s}\end{aligned}$$ Suuruusluokka on siis noin $10^{3}\,\text{m/s}$.
+
+**Tarkempi lasku.** $$\begin{aligned}v &= \dfrac{2\pi r}{T} \\ &= \dfrac{2\pi \cdot 6{,}378\cdot10^{6}\,\text{m}}{86\,400\,\text{s}} \\ &= 464\,\text{m/s}\end{aligned}$$ Siis $v = 4{,}6\cdot10^{2}\,\text{m/s}$. Kerroin $4{,}6$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{m/s}$.
+
+**Vastaus:** $10^{3}\,\text{m/s}$.
+
+**Järkevyys:** Eri oletuksilla ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) tulos on $462\ldots465\,\text{m/s}$ eli aina sama suuruusluokka. Nopeus on noin $1670\,\text{km/h}$, lentokonetta suurempi, mutta emme tunne sitä, koska nopeus on tasainen ja kaikki ympärillämme liikkuu mukana.

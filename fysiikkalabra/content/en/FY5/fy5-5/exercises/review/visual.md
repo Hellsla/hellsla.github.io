@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8a6cb054cb3121bc
-none
-
+CONTENT-HASH: 111e9a91246aeeb8
+SCOPE: delta added-exercise from 8a6cb054cb3121bc base 16be6589b711
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] fy5-5-L2-10 — the head estimate shows $\tfrac{5\cdot10^{12}}{3\cdot10^{12}}$ as a tiny inline fraction; use a display fraction or a slash like 5/3.
 
 ## Checked
-- Delta (Kaava steps as aligned symbolic chains). Opened fy5-5 open-exercises-1280-3 (5-3, formula unchanged), L2-1280-5 (5-14 table and start of its block), L3-1280-6 (5-22 density, answer), L3-1280-7 (5-23, four-row chain with nested fraction and the sentence after the block).
-- Equals signs align, one step per row, symbolic order then substitution intact; no clipping or overflow. Figure planeetat is teacher-approved (carry).
+- Opened fy5-5 open-exercises-L2-1280-13 and -14 (5-? task with wrong choice and reason feedback, full solution, reasonableness). Aligned chains, units upright, answer set apart, no clipping. The set still reads as one.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4
