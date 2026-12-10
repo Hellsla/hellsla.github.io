@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 482" role="presentation" focusable="false"><title>Chain of events of Apollo 13 from the heater switches to the carbon dioxide adapter</title>
+<rect x="0" y="0" width="640" height="482" fill="#fffdf8"/>
+<rect x="60" y="20" width="520" height="50" rx="10" fill="#fffdf8" stroke="#012169" stroke-width="3"/>
+<foreignObject x="60" y="28" width="520" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{heater switches not updated for }65\,\text{V}$</div></foreignObject>
+<path d="M320 72V92" stroke="#012169" stroke-width="3" fill="none"/><path d="M308 84L320 97L332 84" stroke="#012169" stroke-width="3" fill="none"/>
+<rect x="60" y="100" width="520" height="50" rx="10" fill="#fffdf8" stroke="#012169" stroke-width="3"/>
+<foreignObject x="60" y="108" width="520" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{oxygen tank damaged by overheating}$</div></foreignObject>
+<path d="M320 152V172" stroke="#012169" stroke-width="3" fill="none"/><path d="M308 164L320 177L332 164" stroke="#012169" stroke-width="3" fill="none"/>
+<rect x="60" y="180" width="520" height="74" rx="10" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<foreignObject x="60" y="186" width="520" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{13 April 1970: tank explodes,}$</div></foreignObject>
+<foreignObject x="60" y="218" width="520" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{electricity and oxygen are lost}$</div></foreignObject>
+<path d="M320 256V276" stroke="#012169" stroke-width="3" fill="none"/><path d="M308 268L320 281L332 268" stroke="#012169" stroke-width="3" fill="none"/>
+<rect x="60" y="284" width="520" height="74" rx="10" fill="#fffdf8" stroke="#012169" stroke-width="3"/>
+<foreignObject x="60" y="290" width="520" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{crew moves to the lunar module,}$</div></foreignObject>
+<foreignObject x="60" y="322" width="520" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{built for two people for two days}$</div></foreignObject>
+<path d="M320 360V380" stroke="#012169" stroke-width="3" fill="none"/><path d="M308 372L320 385L332 372" stroke="#012169" stroke-width="3" fill="none"/>
+<rect x="60" y="388" width="520" height="74" rx="10" fill="#d0e6fb" stroke="#012169" stroke-width="3"/>
+<foreignObject x="60" y="394" width="520" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{carbon dioxide rises: adapter of}$</div></foreignObject>
+<foreignObject x="60" y="426" width="520" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{bags, cardboard and tape}$</div></foreignObject>
+</svg>

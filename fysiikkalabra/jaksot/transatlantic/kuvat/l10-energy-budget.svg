@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="presentation" focusable="false"><title>Power bars: all systems at full power need 1400 watts, the minimum is 480 watts, the limit with reserve is 540 watts and the battery limit is 600 watts</title>
+<rect x="0" y="0" width="640" height="270" fill="#fffdf8"/>
+<path d="M40 190H600" stroke="#012169" stroke-width="3" fill="none"/>
+<path d="M40.0 184V196" stroke="#012169" stroke-width="3"/>
+<foreignObject x="0.0" y="198" width="80" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:center;white-space:nowrap">$0$</div></foreignObject>
+<path d="M120.0 184V196" stroke="#012169" stroke-width="3"/>
+<path d="M200.0 184V196" stroke="#012169" stroke-width="3"/>
+<foreignObject x="160.0" y="198" width="80" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:center;white-space:nowrap">$400$</div></foreignObject>
+<path d="M280.0 184V196" stroke="#012169" stroke-width="3"/>
+<path d="M360.0 184V196" stroke="#012169" stroke-width="3"/>
+<foreignObject x="320.0" y="198" width="80" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:center;white-space:nowrap">$800$</div></foreignObject>
+<path d="M440.0 184V196" stroke="#012169" stroke-width="3"/>
+<path d="M520.0 184V196" stroke="#012169" stroke-width="3"/>
+<foreignObject x="480.0" y="198" width="80" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:center;white-space:nowrap">$1200$</div></foreignObject>
+<path d="M600.0 184V196" stroke="#012169" stroke-width="3"/>
+<foreignObject x="40" y="228" width="560" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{power } P\ (\text{W})$</div></foreignObject>
+<rect x="40" y="60" width="560.0" height="36" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<foreignObject x="300" y="62" width="300" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:right;white-space:nowrap">$\text{all systems full: }1400\,\text{W}$</div></foreignObject>
+<rect x="40" y="118" width="192.0" height="36" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+<foreignObject x="44" y="120" width="190" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:left;white-space:nowrap">$\text{minimum: }480\,\text{W}$</div></foreignObject>
+<path d="M280.0 40V176" stroke="#012169" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+<path d="M256.0 104V176" stroke="#b8741a" stroke-width="3" fill="none"/>
+<foreignObject x="286.0" y="6" width="300" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:left;white-space:nowrap">$\text{battery limit }600\,\text{W}$</div></foreignObject>
+<foreignObject x="10" y="160" width="246.0" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:18px;text-align:right;white-space:nowrap">$\text{with reserve: }540\,\text{W}$</div></foreignObject>
+</svg>
