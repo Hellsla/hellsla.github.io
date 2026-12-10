@@ -146,7 +146,7 @@
       "choices": [
         {
           "text": "$10^{0}\\,\\text{m}$",
-          "feedback": "This comes from reading the acceleration, $a = 70\\,\\text{m/s} : 25\\,\\text{s} \\approx 2.8\\,\\text{m/s}^2$, as a distance. Over $10\\,\\text{m}$ the plane would reach only $\\sqrt{2 \\cdot 2.8\\,\\text{m/s}^2 \\cdot 10\\,\\text{m}} \\approx 7.5\\,\\text{m/s}$, not $70\\,\\text{m/s}$."
+          "feedback": "This comes from reading the acceleration, $a = 70\\,\\text{m/s} : 25\\,\\text{s} \\approx 2.8\\,\\text{m/s}^2$, as a distance. Over $10\\,\\text{m}$ the plane would reach only $v \\approx 7.5\\,\\text{m/s}$, not $70\\,\\text{m/s}$."
         },
         {
           "text": "$10^{2}\\,\\text{m}$",
