@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 260b819a49c95404
-SCOPE: delta md-paragraphs,numbers,typography from 0b42b5134a5c6175 base 5b3ca4f
+CONTENT-HASH: 7472bc97c979a46f
+SCOPE: delta added-exercise from 260b819a49c95404 base 59cea5741c08
 
 ## Blocking
-- none
 
 ## Polish
-- solutions.md fy6-7-L2-06, L2-07, L3-05 Kaava — still one inline line joined with "ja" rather than the stacked derivation of the other tasks; the physics is right, so it is only a matter of form.
+- exercises.json fy6-7-L2-10, choice $10^{6}\,\text{J}$ feedback — "kaksi tuntia muutetaan väärin: $2\,\text{h} = 120\,\text{min}$" calls a correct conversion wrong; the error is putting minutes in as seconds (same in the Finnish source) — e.g. "kaksi tuntia muutetaan minuuteiksi, $120\,\text{min}$, ja luku sijoitetaan sekunteina".
 
 ## Checked
-- Rewritten Kaava blocks (L2-01, L2-02, L2-03, L2-04, L3-01, L3-02, L3-03, L1-07, L2-05, L3-04, L2-08) start from $E = Pt$, $P = UI$, $U = RI$, $K = aE$ and derive the form substituted; every row is right. L3-01's $E_2 = E_1$ (same energy, different power) and L3-02's $K = K_\text{perus} + aE$ are the right principles.
-- The hash changed during the review (4fe3e018 → 260b819a): L3-04's row $S = aE_\text{varaaja}$, which read as a cost rather than a saving, was replaced by $K_\text{kallis} = a_\text{kallis}E$, $K_\text{halpa} = a_\text{halpa}E$, $S = K_\text{kallis} - K_\text{halpa}$. That is correct, and I judged this version.
-- Recomputed in one script (my formulas vs answers.py vs exercises.json): 0,80 kWh; 480,24 kJ; 6,70 €; 75,92 kWh; 7,33 h; 371,3 kWh; 4,99 kWh; 0,93 €; 299,3 kWh; 2,5 kWh → 0,45 €. All agree.
-- Paragraph splits in L2-09 Periaate and part d) change no claim: $P_\text{ka} = kP_\text{käy}$ and $k \approx 0{,}39$ at $100\,\text{W}$ are still marked as an order of magnitude, not as source data.
-- Content hash checked at start and end (redone for the mid-review edit).
+- fy6-7-L2-10 (fi-easy): answer $10^{8}\,\text{J}$, tolerance, level, choice texts and correct flags equal the Finnish exercise; every number in feedback and solution equals the Finnish one (scripted comparison).
+- Recomputed: $E = Pt = 8000\,\text{W} \cdot 7200\,\text{s} = 5{,}76\cdot10^{7}\,\text{J}$ → $10^{8}\,\text{J}$; R1 holds, R2 holds (1,5…2,5 h: $4{,}3\cdot10^{7}$…$7{,}2\cdot10^{7}\,\text{J}$).
+- Distractors $1{,}6\cdot10^{4}$, $9{,}6\cdot10^{5}$, $5{,}8\cdot10^{10}\,\text{J}$ each in its stated decade and with the right cause.
+- Reasons: exactly one correct; "teho on energia aikayksikössä" right.
+- Solution: $E = Pt$ first, MAFY kWh factor, car comparison ≈ 150 correct.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 330f0b13549100e6
-SCOPE: delta md-paragraphs,numbers,typography,wording from 12b932ede392efe9 base 5b3ca4f
+CONTENT-HASH: 54f2758604c8c9f7
+SCOPE: delta added-exercise from 330f0b13549100e6 base 7c23a78e2fbb
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- (none new; earlier polish notes stand)
+- Extreme case 90 uF and 270 V gives 3,3 J, close to the rounding limit 3: choose C = 150 uF or state the range so that it stays clear of 3.
 
 ## Checked
-- The Kaava/Formula step now starts from the basic principle equations (C=Q/U, W=1/2 QU, Q=CU, U=U_R+U_D, U_R=RI, P=UI) and derives the working form line by line; a student can follow each step.
-- Every changed block ends in the same expression the Sijoitus step uses; no jump or missing step.
-- Principle, Reading the graph and Model answer additions explain the reasoning and are observable, answering what each part asks.
-- Set size, levels, order and variety unchanged.
+- Wrong choices: U not squared (0,015 J), uF as 1e-5 (0,45 J), uF read as mF (4,5e3 J); each recomputed correctly; car lift of 0,46 m checks.
+- W = 1/2 C U^2 is in the lesson; 4,5 J, apple comparison (about 1 J) is sound.
+- Finnish: case after number+unit correct, glossary terms used, question last.
+- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.

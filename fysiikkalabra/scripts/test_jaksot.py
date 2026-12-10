@@ -125,12 +125,18 @@ try:
     nb = [{"type": "kuva", "id": "r", "file": "p.png", "width": 1, "height": 1, "alt": "A dot.", "caption": "Figure 0. A dot.", "wide": True,
            "credit": {"text": "Author, CC BY 4.0", "url": "https://example.org/dot"}},
           {"type": "kuva", "id": "k", "file": "a.svg", "alt": "A circle.", "caption": "Figure 1. A circle."},
+          {"type": "kuva", "id": "ks", "file": "a.svg", "alt": "A small circle.", "caption": "Figure 1b.", "size": "small"},
+          {"type": "kuva", "id": "km", "file": "a.svg", "alt": "A medium circle.", "caption": "Figure 1c.", "size": "medium"},
+          {"type": "kuva", "id": "kd", "file": "a.svg", "alt": "A default circle.", "caption": "Figure 1d.", "size": "default"},
           {"type": "taulukko", "id": "t", "title": "Table", "head": ["Body", "g"], "rows": [["Earth", "$9{,}81\\,\\text{m/s}^2$"], ["Moon", "$1{,}62\\,\\text{m/s}^2$"]]},
           {"type": "vertailu", "id": "v", "title": "Compare", "head": ["Earth", "Moon"], "rows": [{"label": "Gravity", "cells": [{"t": "$9{,}81$", "rel": 1}, {"t": "$1{,}62$", "rel": 0.165}]}]}]
     d2 = json.loads(src.read_text()); d2["pages"][0]["blocks"] += nb; src.write_text(json.dumps(d2, ensure_ascii=False))
     b2 = jaksot.pages(J)[0][3]
     expect("fixture: new blocks are valid", jaksot.validate() == [], jaksot.validate())
     expect("fixture: a picture is inline SVG with its alternative and caption", '<figure class="kr-fig" id="k"><div class="kr-fig-pic" role="img" aria-label="A circle."><svg viewBox' in b2 and "<figcaption>Figure 1. A circle.</figcaption>" in b2)
+    expect("fixture: kuva size small and medium add a class; default and none leave the markup as it was",
+           '<figure class="kr-fig kr-fig-small" id="ks">' in b2 and '<figure class="kr-fig kr-fig-medium" id="km">' in b2 and '<figure class="kr-fig" id="kd">' in b2)
+    expect("fixture: the size classes narrow the figure in the shared CSS", ".kr-fig-small{max-width:22.5rem}" in (ROOT / "templates" / "site.css").read_text())
     expect("fixture: a table has a head, row heads and LaTeX left as written for KaTeX", '<th scope="col">g</th>' in b2 and '<th scope="row">Moon</th><td data-label="g"><span class="kr-cell">$1{,}62\\,\\text{m/s}^2$</span></td>' in b2)
     expect("fixture: a comparison is a table (no script needed) with a bar per value", 'class="kr-table kr-cmp"' in b2 and "--rel:0.165" in b2 and '<th scope="col">Moon</th>' in b2)
     expect("fixture: a raster picture is a local file with its size, a wide class and a credit link",
@@ -138,13 +144,15 @@ try:
            and '<p class="kr-credit"><a href="https://example.org/dot" rel="external noopener" target="_blank">Author, CC BY 4.0' in b2
            and [f.name for f in jaksot.raster_files(J)] == ["p.png"])
     for name, change, part in (
-        ("a raster picture without a size", lambda d: [d["pages"][0]["blocks"][-4].pop("width")], "width and height"),
-        ("a picture of an unknown type", lambda d: d["pages"][0]["blocks"][-4].update(file="p.gif"), "an .svg, .jpg"),
-        ("a credit with an http link", lambda d: d["pages"][0]["blocks"][-4]["credit"].update(url="http://example.org"), "credit is"),
-        ("a picture with a script", lambda d: d["pages"][0]["blocks"][-3].update(file="bad.svg"), "it has a script"),
-        ("a picture that points outside", lambda d: d["pages"][0]["blocks"][-3].update(file="out.svg"), "points outside"),
-        ("a picture that is not there", lambda d: d["pages"][0]["blocks"][-3].update(file="no.svg"), "no file"),
-        ("a picture without alt", lambda d: d["pages"][0]["blocks"][-3].pop("alt"), "alt"),
+        ("a raster picture without a size", lambda d: [d["pages"][0]["blocks"][-7].pop("width")], "width and height"),
+        ("a picture of an unknown type", lambda d: d["pages"][0]["blocks"][-7].update(file="p.gif"), "an .svg, .jpg"),
+        ("a credit with an http link", lambda d: d["pages"][0]["blocks"][-7]["credit"].update(url="http://example.org"), "credit is"),
+        ("a picture with a script", lambda d: d["pages"][0]["blocks"][-6].update(file="bad.svg"), "it has a script"),
+        ("a picture that points outside", lambda d: d["pages"][0]["blocks"][-6].update(file="out.svg"), "points outside"),
+        ("a picture that is not there", lambda d: d["pages"][0]["blocks"][-6].update(file="no.svg"), "no file"),
+        ("a picture of an unknown size", lambda d: d["pages"][0]["blocks"][-6].update(size="huge"), "size is one of"),
+        ("a wide picture with a size", lambda d: d["pages"][0]["blocks"][-7].update(size="small"), "either wide or"),
+        ("a picture without alt", lambda d: d["pages"][0]["blocks"][-6].pop("alt"), "alt"),
         ("a table row of the wrong length", lambda d: d["pages"][0]["blocks"][-2]["rows"].append(["x"]), "as many cells"),
         ("a comparison with a bar over 1", lambda d: d["pages"][0]["blocks"][-1]["rows"][0]["cells"][0].update(rel=2), "rel 0..1"),
         ("a comparison with a missing cell", lambda d: d["pages"][0]["blocks"][-1]["rows"][0]["cells"].pop(), "one cell for each"),
