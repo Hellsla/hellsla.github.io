@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0a99b07a1f90f5ed
+CONTENT-HASH: 97e48c51e79bd727
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] pred-1 option figures (Ennusta, 390 px) — the axis numbers, $E_\text{p}$/$E_\text{k}$ and $981\,\text{J}$ labels in the four bar charts are small (about 8 px) on a phone — the meaning is carried by the option text and the bar, so it is usable; optional: a slightly larger label size when the figures are next redrawn.
-- [Minor] pred-1 at 1280 px — in the two-column grid the figure of option 2 sits lower than that of option 1 because its text is longer; cosmetic only.
+- [Minor] fig opt-ek-* at 390 px — axis tick labels and the "981 J" label are very small (about 8 px) in the option pictures; the bar heights carry the meaning, so it is not blocking. Enlarge the figure's label text if the figure is ever redrawn.
+- [Minor] pred-1 at 1280 px — the pictures differ slightly in vertical position between cards in a row (the shorter option text sits higher). Optional: align the figures to the bottom of the card.
 
 ## Checked
-- fy2-1-stage-ennusta-390-1 (pred-1 with the four option figures: all four charts render in full, no clipping or overlap, radio rows stay whole, feedback/Vastaa below intact).
-- fy2-1-open-ennusta-1280-1 and -2 (pred-1 in the 2×2 grid, Lisää ennusteita box and Ennuste 2 below: layout survived, no empty column).
-- Diff covered: layout "figures" and four approved option figures (B 360, not judged for taste); option texts unchanged and quantities are LaTeX with units.
-- Layout checks at 360–1280 px green in the packet.
+- Delta, pred-1 in Predict (changed to layout "figures"). Opened fy2-1-stage-ennusta-390-1 (phone) and fy2-1-open-ennusta-1280-1 (laptop).
+- Phone: four whole-row options, each with its bar chart under the text, no clipping or overflow, same scale (0 to 1200 J, red dashed 981 J line), E_p and E_k labels legible. The four bars (E_k = 981 J, both zero, above 981 J, below 981 J) match the option texts.
+- Laptop: a 2x2 grid of options; the cards are aligned, the justification box and the Answer button below are intact, and the "More predictions" box is unchanged.
+- Units in the option texts are LaTeX with upright units.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

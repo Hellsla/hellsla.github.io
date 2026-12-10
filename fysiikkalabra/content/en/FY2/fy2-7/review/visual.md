@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 545713e9cb4c434f
+CONTENT-HASH: 1cfa7fa389a675b4
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-2…5 and fig-12…15 (option figures) — the small labels inside the four-picture options are about 8 px at 390 px (the figure is shown ~274 px wide) — approved figures (B 360), so only a note: a larger label size in a later pass would help the phone reader.
-- [Minor] open-ennusta-1280 / open-tarkista-1280 — in the two-column option grid an opened feedback in one cell stretches its neighbour, leaving an empty area under that option's picture — shared component; acceptable, consider top-aligned cells.
+- [Minor] option pictures (loss arrows, pipe cross-sections) — the labels inside the small figures are tiny (about 8 px) at 390 px — the option text carries the meaning and the pictures are decorative-supporting, so no change needed; enlarge the label type only if the teacher wishes.
 
 ## Checked
-- English page: stage-ennusta-390-1 and stage-tarkista-390-1 (ennuste-1 and tarkistus-1 with option pictures, phone): no clipping or overlap, pictures sit under the option text, labels and arrows readable, whole rows clickable.
-- open-ennusta-1280-1 and open-tarkista-1280-1 (laptop, feedback open): two-column option grid intact, feedback inside the card, no overflow.
-- Text and maths in the changed tasks (\,\%$ etc. in LaTeX, units correct) fine; the rest of the page is untouched.
+- phone: stage-ennusta-390-1 (ennuste-1, four loss-arrow pictures), stage-tarkista-390-1 (tarkistus-1 pipe cross-sections); laptop: open-ennusta-1280-1 with feedback open, open-tarkista-1280-1 with feedback open; fig-row-1280 for layout survival.
+- Pictures sit under each option text, one column on the phone and two columns on the laptop, with no clipping or overflow; an opened feedback box grows its own card; unit formulas (4 %, 0,1 %, 25 %, 9 %) render in LaTeX; arrow lengths in the loss pictures match the percentages and the thin pipe shows larger heat arrows, consistent with the feedback.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4
