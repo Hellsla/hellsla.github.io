@@ -55,19 +55,23 @@
       "choices": [
         {
           "text": "With an equally large force, because the forces are the action and reaction of the same interaction.",
+          "figure": "fy5-5/pick-equal",
           "correct": true,
           "feedback": "Correct: gravitation is an interaction between bodies, so the forces are equal in magnitude and opposite in direction. The difference in the masses shows up only in the accelerations."
         },
         {
           "text": "With a much smaller force, because the force depends only on the mass of the attracting body.",
+          "figure": "fy5-5/pick-small",
           "feedback": "The force depends on the masses of both bodies, on the product $m_1 m_2$, not only on the mass of the attracting body."
         },
         {
           "text": "With a larger force, because a moving body pulls harder than a body at rest.",
+          "figure": "fy5-5/pick-large",
           "feedback": "The gravitational force does not depend on the motion of the body, but on the masses and the distance between the centres."
         },
         {
           "text": "Not at all, because only a body larger than the Earth can pull another body.",
+          "figure": "fy5-5/pick-none",
           "feedback": "All bodies attract each other, the lighter one the heavier one too. Even the Earth accelerates because of the pull of the Moon, although the acceleration is very small."
         }
       ]
