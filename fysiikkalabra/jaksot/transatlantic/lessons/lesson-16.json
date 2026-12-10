@@ -2,7 +2,7 @@
  "file": "transatlantic-lesson-16.html",
  "nav": "Lesson 16",
  "title": "Lesson 16 · Transatlantic Space Summit",
- "lead": "How can our ideas shape the future? Show your prototype or simulation in a pitch of 3 to 5 minutes, answer questions, give a partner team feedback and look at your next step.",
+ "lead": "How can our ideas shape the future? Show your prototype or simulation in a pitch of about 4 minutes, answer questions, give a partner team feedback and look at your next step.",
  "blocks": [
   {
    "type": "teksti",
@@ -26,7 +26,7 @@
    "id": "objectives",
    "title": "Learning objectives",
    "items": [
-    "give a pitch of 3 to 5 minutes in English that shows your user, your solution working, your evidence and your cost;",
+    "give a pitch of about 4 minutes in English that shows your user, your solution working, your evidence and your cost;",
     "answer a question by saying what you know, what you only guess and how you could find out;",
     "give a partner team feedback that notices one thing and asks one question;",
     "say which skills of the course you will keep using and what your next step is."
@@ -43,10 +43,10 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how a pitch of about $4\\,\\text{min}$ is built, how to show a demo and how to answer questions ($6\\,\\text{min}$).",
-    "Read how to give feedback and which route your team takes, live or recorded ($4\\,\\text{min}$)."
+    "Read how a pitch of about $4\\,\\text{min}$ is built, how to show a demo and how to answer questions. Time: $6\\,\\text{min}$.",
+    "Read how to give feedback and which route your team takes, live or recorded. Time: $4\\,\\text{min}$."
    ],
-   "lead": "Input · $10\\,\\text{min}$. Your task for this part: decide the one thing that you want your audience to remember.",
+   "lead": "Input · $10\\,\\text{min}$. Your task for this part: decide the one thing that you want your audience to remember and write it in your notebook.",
    "ordered": true,
    "class": "jk-phases",
    "list_class": "jk-strip"
@@ -56,15 +56,13 @@
    "id": "concepts",
    "title": "Key concepts",
    "items": [
-    "A pitch is a short talk that shows who needs your solution, that it works and what it costs. It is for people who have not seen your work.",
-    "A pitch is built from five parts: the user and the problem, the solution and a demo, the evidence, the cost and benefit, and the next step.",
+    "A pitch shows who needs your solution, that it works and what it costs. It has five parts.",
     "Evidence is a reading with a unit. A guess is a guess, and you say so.",
-    "A demo can fail. A failure that you explain is also evidence, and a backup picture or recording keeps the pitch going.",
-    "In questions, repeat the question, answer with evidence or say “we do not know yet”, and say how you would find out.",
-    "Good feedback is about one thing, says what was seen and ends with a question.",
-    "A live call needs a time that both schools have agreed. A recorded pitch with timed feedback gives the same result when the time does not fit."
+    "A failed demo that you explain is also evidence.",
+    "Answer a question with evidence, or say “we do not know yet” and how you would find out.",
+    "Good feedback is about one thing, says what was seen and ends with a question."
    ],
-   "lead": "Seven ideas carry the lesson.",
+   "lead": "Five ideas carry the lesson.",
    "open": false
   },
   {
@@ -136,7 +134,7 @@
    "id": "pitch-parts",
    "title": "A pitch has five parts",
    "text": [
-    "Figure 2 shows a pitch plan of $230\\,\\text{s}$, which is $3\\,\\text{min}$ $50\\,\\text{s}$. The allowed end is between $3\\,\\text{min}$ and $5\\,\\text{min}$, so the plan has $70\\,\\text{s}$ to spare for a slow start or a demo that takes longer. Part 1 is the user and the problem: who needs this and why. Part 2 is the solution, with your demo. Part 3 is the evidence: your readings with units, and your before-and-after change from Lesson 12. Part 4 is the cost and the benefit from your Innovation Canvas in Lesson 11. Part 5 is the next step, and one picture or the title of your magazine article."
+    "Figure 2 shows a pitch plan of $230\\,\\text{s}$, which is $3\\,\\text{min}$ $50\\,\\text{s}$. Part 1 is the user and the problem. Part 2 is the solution, with your demo. Part 3 is the evidence: your readings with units and your change from Lesson 12. Part 4 is the cost and the benefit from your Innovation Canvas (Lesson 11). Part 5 is the next step and the title of your magazine article. Choose one sentence that you want the audience to remember, say it in parts 1 and 5, and write it in your notebook. In the room your pitch has at most $4\\,\\text{min}$, so the plan has $10\\,\\text{s}$ to spare. Your teacher may allow up to $5\\,\\text{min}$ in a room with fewer teams."
    ]
   },
   {
@@ -149,42 +147,18 @@
   },
   {
    "type": "teksti",
-   "id": "pitch-one",
-   "title": "One thing to remember",
-   "text": [
-    "Choose one sentence that you want the audience to remember, for example “our logger tells the gardener when to cover the plants”. Say it in part 1 and again in part 5. Everything between supports it. Do not read your article aloud: say the claim and show the one best figure."
-   ]
-  },
-  {
-   "type": "teksti",
    "id": "demo",
-   "title": "Show it working",
+   "title": "Demo, evidence and answers",
    "text": [
-    "Run the demo once before your turn. Keep it inside part 2, at most $60\\,\\text{s}$. Take a backup: a picture or a short recording of one good test run, and a screenshot of your simulation. If the demo fails, say what you think happened and show the backup. A failure that you can explain is evidence too. Film or photograph the object and the screen only."
-   ]
-  },
-  {
-   "type": "teksti",
-   "id": "evidence",
-   "title": "Say what you know and what you guess",
-   "text": [
-    "Part 3 holds your numbers: the mean and the range of your readings with units, the change from version 1 to version 2 and the pass criterion that you set. Say clearly which statements are measured and which are guesses. Never say “faster” or “better” without the numbers. A change in the mean smaller than the range may be only chance (Lesson 12)."
+    "Run the demo once before your turn and keep it inside part 2. Take a backup, a picture or a recording of one good test run. If the demo fails, say what you think happened and show the backup. In part 3 give the mean and the range with units, and say which statements are measured and which are guesses. Never say “faster” without numbers."
    ]
   },
   {
    "type": "teksti",
    "id": "questions",
-   "title": "Answering questions",
+   "title": "Questions and feedback",
    "text": [
-    "The audience asks questions after your pitch. Use three steps. First repeat the question, so that everyone has heard it. Then answer with your evidence, or say “we do not know yet”. Then say how you would find out. “We do not know yet, and this is how we would find out” is a good answer. An invented answer is not."
-   ]
-  },
-  {
-   "type": "teksti",
-   "id": "feedback",
-   "title": "Giving feedback",
-   "text": [
-    "Everyone who listens gives feedback. Say one thing that was clear, one claim you would like to see evidence for and one question. In writing use the frame from Lesson 12: “We noticed … . Could you tell us … ?” Talk about the work and what you saw, not about the people."
+    "After your pitch, repeat the question, answer with your evidence or say “we do not know yet”, and say how you would find out. An invented answer is not a good answer. When you listen, give feedback with the frame from Lesson 12: “We noticed … . Could you tell us … ?” Talk about the work, not about the people."
    ]
   },
   {
@@ -204,17 +178,17 @@
     ],
     [
      "Questions",
-     "Asked after the pitch",
+     "Asked in the room after the pitch",
      "Written questions, answered in writing at a time your teacher sets"
     ],
     [
      "Feedback",
-     "Spoken, then written",
-     "Written, with the frame above, at a time your teacher sets"
+     "Written (Step 3)",
+     "Written (Step 3), about a recording that you watched"
     ]
    ],
    "caption": "Two routes with the same result. Your teacher tells you which route your team uses.",
-   "lead": "The partner school is in another time zone, several hours from Finland, so a live call needs a time that both schools have agreed. If a call fails or the times do not fit, the recorded route is used and nothing is lost."
+   "lead": "The partner school is in another time zone, several hours from Finland, so a live call needs a time that both schools have agreed. If a call fails or the times do not fit, the recorded route is used and nothing essential is lost: the pitch, the questions and the feedback all happen, in writing."
   },
   {
    "type": "taulukko",
@@ -259,11 +233,11 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Set up and run your demo once ($5\\,\\text{min}$).",
-    "Summit round: pitch, questions and feedback in your room ($28\\,\\text{min}$).",
-    "Write your feedback for a partner team ($8\\,\\text{min}$).",
-    "Browse the magazine and write one question ($6\\,\\text{min}$).",
-    "Answer the careers questions ($8\\,\\text{min}$)."
+    "Set up and run your demo once. Time: $5\\,\\text{min}$.",
+    "Summit round: pitch, questions and feedback in your room. Time: $28\\,\\text{min}$.",
+    "Write your feedback for a partner team. Time: $8\\,\\text{min}$.",
+    "Browse the magazine and write one question. Time: $6\\,\\text{min}$.",
+    "Answer the careers questions. Time: $8\\,\\text{min}$."
    ],
    "lead": "Work · $55\\,\\text{min}$. Your task for this part: show what your team made, with evidence, and learn from the other teams.",
    "ordered": true,
@@ -287,7 +261,7 @@
    "id": "safety",
    "title": "Safety and respect first",
    "items": [
-    "Run only the prototype that you built with the parts and the supply your teacher gave you: USB or batteries, at most $5\\,\\text{V}$. Never use the mains.",
+    "Run only the prototype that you built, with the parts and the low-voltage supply your teacher gave you (USB or batteries). Never use the mains.",
     "If your demo uses water, use warm water only, never boiling, and wipe up spills at once.",
     "Keep the demo area clear and your wires short, so that nobody trips. A demo that moves or launches something is done where your teacher says, with the audience standing clear.",
     "If a part gets hot, makes a smell or smokes, unplug it and tell your teacher.",
@@ -299,17 +273,17 @@
   {
    "type": "teksti",
    "id": "step1",
-   "title": "Step 1 · Set up (5 min)",
+   "title": "Step 1 · Set up",
    "text": [
-    "Put the demo where the team can reach it and run it once. Check your backup picture or recording. Decide the jobs: who speaks in each part, who runs the demo, who answers questions and who keeps the time. Everybody has a job and everybody speaks at least once. Write the one sentence that you want the audience to remember on a card."
+    "Time: $5\\,\\text{min}$. Put the demo where the team can reach it and run it once. Check your backup picture or recording. Decide the jobs: who speaks in each part, who runs the demo, who answers questions and who keeps the time. Everybody has a job and everybody speaks at least once. Write the one sentence that you want the audience to remember on a card. The self-check at the end of this page lists what a good Summit shows; read it now."
    ]
   },
   {
    "type": "teksti",
    "id": "step2",
-   "title": "Step 2 · The Summit round (28 min)",
+   "title": "Step 2 · The Summit round",
    "text": [
-    "Your teacher makes rooms so that every team gets $7\\,\\text{min}$: a pitch of $4\\,\\text{min}$, questions for $2\\,\\text{min}$ and $1\\,\\text{min}$ to change over. A room of four teams takes $28\\,\\text{min}$. When it is not your turn, you are the audience and you fill in the listener card below. On the recorded route, you watch the recording of a partner team in the same time, in steps of about a minute, and fill in the card."
+    "Time: $28\\,\\text{min}$. Your teacher makes rooms so that every team gets $7\\,\\text{min}$: a pitch of $4\\,\\text{min}$, questions for $2\\,\\text{min}$ and $1\\,\\text{min}$ to change over. A room of four teams takes $28\\,\\text{min}$. When it is not your turn, you are the audience and you fill in the listener card below. On the recorded route, you record your pitch in these $28\\,\\text{min}$ (at most two takes, each at most $4\\,\\text{min}$ of the object and the screen) and send it as your teacher says. In the time that is left you watch a recording of a partner team in steps of about a minute and fill in the card."
    ]
   },
   {
@@ -338,30 +312,30 @@
      "Did you test it outdoors?"
     ]
    ],
-   "caption": "Copy the card into your notebook, one for each team that you hear."
+   "caption": "Copy the card into your notebook, for at least two teams. For the others one line is enough."
   },
   {
    "type": "teksti",
    "id": "step3",
-   "title": "Step 3 · Write your feedback (8 min)",
+   "title": "Step 3 · Write your feedback",
    "text": [
-    "Choose one partner team: the team that you heard, or the team that your teacher names. Write three sentences with the frame: one thing that was clear, one claim you would like to see evidence for and one question. Read your sentences once for kindness: could a person use them to improve? Your teacher sends the feedback through the school's channel. The page sends nothing."
+    "Time: $8\\,\\text{min}$. Choose one partner team: the team that you heard, or the team that your teacher names. Write three sentences with the frame: one thing that was clear, one claim you would like to see evidence for and one question. Read your sentences once for kindness: could a person use them to improve? Your teacher sends the feedback through the school's channel. The page sends nothing."
    ]
   },
   {
    "type": "teksti",
    "id": "step4",
-   "title": "Step 4 · The magazine (6 min)",
+   "title": "Step 4 · The magazine",
    "text": [
-    "Your team's magazine draft is in the school's document tool. Open it and read the headline, the first paragraph and one figure with its caption from an article by another team. Write one question and one thing that you learned. If the draft is not ready, read your own article's headline and caption and check that the claim and the number agree."
+    "Time: $6\\,\\text{min}$. Your team's magazine draft is in the school's document tool. Open it and read the headline, the first paragraph and one figure with its caption from an article by another team. Write one question and one thing that you learned. If the draft is not ready, read your own article's headline and caption and check that the claim and the number agree."
    ]
   },
   {
    "type": "teksti",
    "id": "step5",
-   "title": "Step 5 · Careers: one page of questions (8 min)",
+   "title": "Step 5 · Careers: one page of questions",
    "text": [
-    "This is one page of questions, not a lecture. Answer in your notebook, alone first for $4\\,\\text{min}$, then in pairs for $4\\,\\text{min}$. The page does not say which job or study is right for you."
+    "Time: $8\\,\\text{min}$. This is one page of questions, not a lecture. Answer in your notebook, alone first for $4\\,\\text{min}$, then in pairs for $4\\,\\text{min}$. The page does not say which job or study is right for you."
    ]
   },
   {
@@ -403,7 +377,7 @@
    "items": [
     "Record a $60\\,\\text{s}$ version of your pitch for a school audience that does not know the course.",
     "Write one page: “What I would test next, in what order, and what would show that I was wrong.”",
-    "Pitch to a team from another room and ask for the three hardest questions. Collect them for the challenge.",
+    "Pitch to a team from another room and ask for the three hardest questions. Write them in your notebook.",
     "Compare your pitch with a partner team's: which claims have a number and a unit, and which do not?"
    ],
    "lead": "If you finish early, or at home, choose one.",
@@ -465,7 +439,7 @@
    "text": [
     "A team plans its pitch: user and problem $40\\,\\text{s}$, solution and demo $60\\,\\text{s}$, evidence $60\\,\\text{s}$, cost and benefit $40\\,\\text{s}$, next step $30\\,\\text{s}$. (a) How long is the pitch in all? (b) Is the end between $3\\,\\text{min}$ and $5\\,\\text{min}$? (c) Lesson 11 used about $120$ words in $60\\,\\text{s}$ as a rule of thumb. How many words fit in the $40\\,\\text{s}$ of part 1?"
    ],
-   "lead": "Optional practice after class. Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
+   "lead": "All six exercises are optional practice after class. Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
   },
   {
    "type": "avattava",
@@ -476,7 +450,8 @@
      "type": "teksti",
      "text": [
       "Given: five parts in seconds. Asked: the total, whether it is in the range, and the words in $40\\,\\text{s}$ at $120$ words per $60\\,\\text{s}$ (a rule of thumb of this course, not a measured value).",
-      "Principle: add the times; compare with the limits $180\\,\\text{s}$ and $300\\,\\text{s}$; the number of words is the rate times the time."
+      "Principle: add the times; compare with the limits $180\\,\\text{s}$ and $300\\,\\text{s}$; the number of words is the rate times the time.",
+      "(a) The total time:"
      ]
     },
     {
@@ -530,7 +505,7 @@
    "id": "ex3",
    "title": "Exercise 3 · Level 2",
    "text": [
-    "A team's slide says “Version 2 is 20 % faster.” Their five times on the ramp are, for version 1: $9.6$, $9.9$, $9.4$, $9.8$ and $9.7\\,\\text{s}$, and for version 2: $8.8$, $8.6$, $9.0$, $8.7$ and $8.9\\,\\text{s}$ (example data). Find the change in the mean time as a percentage and say whether the slide is right."
+    "A team's slide says “Version 2 is $20\\,\\%$ faster.” Their five times on the ramp are, for version 1: $9.6$, $9.9$, $9.4$, $9.8$ and $9.7\\,\\text{s}$, and for version 2: $8.8$, $8.6$, $9.0$, $8.7$ and $8.9\\,\\text{s}$ (example data). Find the change in the mean time as a percentage and say whether the slide is right."
    ]
   },
   {
@@ -620,7 +595,7 @@
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}t_\\text{B}&=t_\\text{A}-7\\,\\text{h}\\\\&=14:30-7:00\\\\&=07:30\\end{aligned}$$"
+     "text": "$$\\begin{aligned}t_\\text{B}&=t_\\text{A}-7\\,\\text{h}\\\\&=\\text{14:30}-7\\,\\text{h}\\\\&=\\text{07:30}\\end{aligned}$$"
     },
     {
      "type": "teksti",
@@ -638,7 +613,7 @@
    "id": "ex6",
    "title": "Exercise 6 · Level 3",
    "text": [
-    "Choose one skill from your careers page, for example reading a graph. (a) Describe one task in which you used it in this course. (b) Name one kind of study or work where someone might use it, and say what you do not yet know about it. (c) Write two questions that you could ask a person who works there and say where you could find out the answer."
+    "Choose one skill from your careers page, for example reading a graph. (a) Describe one task from this course in which you used it. (b) Name one kind of study or work where someone might use it, and say what you do not yet know about it. (c) Write two questions that you could ask a person who works there and say where you could find out the answer."
    ]
   },
   {
@@ -650,7 +625,7 @@
      "type": "teksti",
      "text": [
       "Principle: connect something you did to a real field, and keep what you know apart from what you only guess. A model answer; yours will be different.",
-      "(a) In Lesson 9 I graphed the readings of my test and found the mean and the range, so that I could say how far the readings can be trusted.",
+      "(a) I graphed the readings of my test and found the mean and the range, so that I could say how far the readings can be trusted.",
       "(b) Someone who tests materials might use the same skill. I do not yet know how large the samples are or how the results are reported.",
       "(c) Questions: “How do you decide that a result is reliable?” and “What do you do when two tests disagree?” I could read a university or company page about the field, ask my school's guidance or ask a person who works there.",
       "Answer: see (a), (b) and (c). Check: a statement is marked as known or as a guess, and no fact about the field is claimed that you have not read."
@@ -688,7 +663,7 @@
    "id": "exit",
    "title": "Check yourself",
    "items": [
-    "A pitch ends at $5\\,\\text{min}$ $30\\,\\text{s}$ and the limit is $5\\,\\text{min}$. What do you do, and what do you keep?",
+    "A pitch ends at $4\\,\\text{min}$ $30\\,\\text{s}$ and the limit in the room is $4\\,\\text{min}$. What do you do, and what do you keep?",
     "A listener asks a question that you cannot answer. What do you say?",
     "A slide says “$30\\,\\%$ faster”. The mean time went from $10.0\\,\\text{s}$ to $9.0\\,\\text{s}$. Is the slide right?"
    ],
@@ -715,7 +690,7 @@
     {
      "type": "teksti",
      "text": [
-      "The time is $10\\,\\%$ shorter, and for the same distance the speed is $10.0/9.0=1.11$ times larger, about $11\\,\\%$ higher. Neither is $30\\,\\%$, so the slide is not right."
+      "The time is $10\\,\\%$ shorter, and for the same distance the speed is $10.0/9.0\\approx1.1$ times larger, about $11\\,\\%$ higher. Neither is $30\\,\\%$, so the slide is not right."
      ]
     }
    ]
@@ -791,11 +766,8 @@
     "vocabulary",
     "pitch-parts",
     "fig-pitch",
-    "pitch-one",
     "demo",
-    "evidence",
     "questions",
-    "feedback",
     "route",
     "language"
    ]
@@ -805,10 +777,8 @@
    "title": "Investigate",
    "blocks": [
     "work-activities",
-    [
-     "equipment",
-     "safety"
-    ],
+    "equipment",
+    "safety",
     "step1",
     "step2",
     "listener",
