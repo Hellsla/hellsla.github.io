@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 492" role="presentation" focusable="false"><title>Timeline of seven events in space exploration from 1969 to 2022</title>
-<rect x="0" y="0" width="360" height="492" fill="#fffdf8"/>
+
 <path d="M84 22V470" stroke="#012169" stroke-width="3" fill="none"/>
 <text x="70" y="50" text-anchor="end" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="18" font-weight="700" fill="#012169">1969</text>
 <circle cx="84" cy="44" r="9" fill="#FCA5C7" stroke="#012169" stroke-width="3"/>

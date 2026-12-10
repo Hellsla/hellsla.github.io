@@ -23,25 +23,30 @@
       "id": "kertaus",
       "stage": "herata",
       "type": "choice",
+      "layout": "figures",
       "title": "Kertaa: heijastus kiinteästä päästä",
       "optional": true,
       "prompt": "Narun oikea pää on kiinni seinässä. Narua pitkin kulkee seinää kohti yksittäinen aaltopulssi. Pulssi on narun lepoaseman yläpuolella. Millainen pulssi palaa seinästä?",
       "choices": [
         {
           "text": "Samankokoinen pulssi, joka on nyt lepoaseman alapuolella.",
+          "figure": "fy5-13/opt-inv",
           "correct": true,
           "feedback": "Oikein. Kiinteästä päästä aalto heijastuu vastakkaisvaiheisena (luku *Aalto kohtaa esteen tai raon*). Seinä vetää narua vastakkaiseen suuntaan kuin pulssi, joten pää pysyy paikallaan. Tänään tutkitaan, mitä tapahtuu, kun tuleva ja heijastunut aalto kulkevat narussa yhtä aikaa."
         },
         {
           "text": "Samankokoinen pulssi, joka on yhä lepoaseman yläpuolella.",
+          "figure": "fy5-13/opt-up",
           "feedback": "Näin käy vapaassa päässä, koska se pääsee liikkumaan. Kiinnitetty pää ei liiku. Seinä vetää narua vastakkaiseen suuntaan, ja pulssi kääntyy lepoaseman alapuolelle."
         },
         {
           "text": "Ei mitään, koska seinä pysäyttää pulssin ja sen energia häviää.",
+          "figure": "fy5-13/opt-none",
           "feedback": "Kiinteä pää ei pysty ottamaan energiaa vastaan, koska se ei liiku. Siksi lähes koko pulssi heijastuu takaisin. Samalla pulssi kääntyy lepoaseman alapuolelle."
         },
         {
           "text": "Kaksi kertaa suurempi pulssi, koska tuleva ja heijastunut pulssi summautuvat.",
+          "figure": "fy5-13/opt-double",
           "feedback": "Tuleva ja heijastunut pulssi summautuvat vain sillä hetkellä, kun ne ovat päällekkäin seinän lähellä. Takaisin palaa yksi samankokoinen pulssi, joka on kääntynyt lepoaseman alapuolelle."
         }
       ]
@@ -375,24 +380,29 @@
       "id": "tarkistus-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Käsite",
       "prompt": "Kitaran kieli värähtelee perustaajuudellaan. Mikä kuvaus kielestä on oikea?",
       "choices": [
         {
           "text": "Kielen pituus on puolet aallonpituudesta, ja kielen keskikohta on kupu.",
+          "figure": "fy5-13/opt-half",
           "correct": true,
           "feedback": "Oikein. Kummassakin kiinnitetyssä päässä on solmu. Perustaajuudella niiden väliin mahtuu yksi kupu. Solmusta solmuun on $\\tfrac{\\lambda}{2}$, joten $\\lambda_1 = 2L$."
         },
         {
           "text": "Kielen pituus on yksi aallonpituus, ja kielen keskikohta on solmu.",
+          "figure": "fy5-13/opt-whole",
           "feedback": "Tämä kuvaa kielen toista ominaistaajuutta. Silloin kielessä on kaksi silmukkaa ja keskellä solmu. Perustaajuudella silmukoita on yksi, joten kielen pituus on vain puolet aallonpituudesta."
         },
         {
           "text": "Kielen pituus on puolet aallonpituudesta, ja kielen päät ovat kuvut.",
+          "figure": "fy5-13/opt-free",
           "feedback": "Kiinnitetyt päät eivät pääse liikkumaan, joten niissä on aina solmu. Kupu on paikka, jossa liike on suurin. Perustaajuudella se on kielen keskellä."
         },
         {
           "text": "Kielen pituus on neljännes aallonpituudesta, ja toinen pää on kupu.",
+          "figure": "fy5-13/opt-quarter",
           "feedback": "Neljännes aallonpituutta sopii toisesta päästä suljettuun putkeen, jonka avoimessa päässä on kupu. Kitaran kielen kumpikin pää on kiinni ja siis solmu. Kielen pituus on siksi puolikas aallonpituus."
         }
       ]

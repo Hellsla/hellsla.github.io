@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="presentation" focusable="false"><title>The improvement loop: test, read the evidence, change one thing, test again the same way</title>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#012169"/></marker></defs>
-<rect width="640" height="300" fill="#fffdf8"/>
+
 <rect x="30" y="30" width="250" height="90" rx="10" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
 <foreignObject x="30" y="38" width="250" height="38"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:27px;text-align:center;white-space:nowrap;font-weight:700">$\text{1. Test}$</div></foreignObject>
 <foreignObject x="30" y="80" width="250" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:23px;text-align:center;white-space:nowrap">$\text{five or more tries}$</div></foreignObject>

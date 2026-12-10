@@ -1,0 +1,20 @@
+{
+  "v": 5,
+  "createdOnFiles": { "v": 1, "at": "2026-12-10T19:04:36Z" },
+  "lists": "css",
+  "format": { "v": 1, "shared": ["project/deck.css"] },
+  "title": "Funktio + LLM + Agentit + Harness",
+  "order": ["cover", "kartta", "funktio", "oppiminen", "mutkat", "llm", "yksi-kutsu", "funktiokutsu", "kielirajapinta", "turing", "tyonkulku", "agentti", "pidemmat", "harness", "turvallisuus", "simulaatio", "kokonaiskuva", "kysymykset"],
+  "sections": {
+    "s1": { "description": "Johdanto: esityksen neljä osaa.", "start": "cover" },
+    "s2": { "description": "Säännöistä malleihin: funktio, oppiminen esimerkeistä ja kielimalli.", "start": "funktio" },
+    "s3": { "description": "Mallista työkaluihin: funktiokutsu, kielirajapinta ja Turingin koneesta agenttiin.", "start": "yksi-kutsu" },
+    "s4": { "description": "Kuka päättää vaiheet: työnkulku vai agentti.", "start": "tyonkulku" },
+    "s5": { "description": "Agentin toimintaympäristö: harness, turvallisuus ja simulaatiot.", "start": "harness" },
+    "s6": { "description": "Kokonaiskuva ja pohdittavaa opettajille.", "start": "kokonaiskuva" }
+  },
+  "faces": {
+    "rubik": { "family": "Rubik", "href": "https://fonts.googleapis.com/css2?family=Rubik:wght@400..700&display=swap" },
+    "dm-sans": { "family": "DM Sans", "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&display=swap" }
+  }
+}
