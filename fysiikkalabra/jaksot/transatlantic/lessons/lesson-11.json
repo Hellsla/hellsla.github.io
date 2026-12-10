@@ -43,9 +43,9 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how technology made for space is used on Earth, and who uses it ($8\\,\\text{min}$).",
-    "Read about users, customers, value, costs and impact ($8\\,\\text{min}$).",
-    "Look at the cost calculator and the pitch frames ($4\\,\\text{min}$)."
+    "Read how technology made for space is used on Earth, and who uses it ($8\\,\\text{min}$).",
+    "Read about users, customers, value, costs and impact ($8\\,\\text{min}$).",
+    "Look at the cost calculator and the pitch frames ($4\\,\\text{min}$)."
    ],
    "lead": "Input · $20\\,\\text{min}$. Your task for this part: decide who your user is and what they need.",
    "ordered": true,
@@ -83,11 +83,6 @@
      "spin-off",
      "a technology used for a new purpose after it was made for another",
      "A tool for Mars became a tool for a brewery."
-    ],
-    [
-     "innovation",
-     "a new idea or method that is put to use",
-     "The new design is an innovation."
     ],
     [
      "user",
@@ -148,8 +143,8 @@
    "title": "Space technology that works on Earth",
    "text": [
     "NASA keeps a record of technology that began in space work and is now used on Earth. It calls these spin-offs. NASA reports that it has profiled more than $2{,}400$ spin-offs since $1976$. A spin-off starts with a need in space. Then someone sees that people on Earth have a similar need.",
-    "Example 1: Mars technology in a brewery. Since the 1990s NASA's Johnson Space Center has paid companies to build systems that make resources on Mars, for example by capturing carbon dioxide from the Martian air and combining it with hydrogen to make water and methane. The systems were small, efficient and automatic. A company saw that a brewery also makes carbon dioxide and could capture it, clean it and use it again for the bubbles in the drink. NASA reports that breweries, wineries, distilleries, power companies and helium producers now use the technology.",
-    "Example 2: a satellite method for ancient art. A method for making the differences between colours in a picture stronger was first used on satellite images. Today it helps archaeologists see paintings that are too faded for the eye. NASA reports that it helped to find about $200$ paintings in one ancient temple."
+    "Example 1: Mars technology in a brewery. In the 1990s NASA's Johnson Space Center paid a company to build systems that make resources on Mars, for example by capturing carbon dioxide from the Martian air and combining it with hydrogen to make water and methane. The systems were small, efficient and automatic. A company saw that a brewery also makes carbon dioxide and could capture it, clean it and use it again for the bubbles in the drink. NASA reports that breweries and several other industries now use the technology.",
+    "Example 2: a satellite method for ancient art. A method for making the differences between colours in a picture stronger was first used on satellite images. Today it helps archaeologists see paintings that are too faded for the eye. NASA reports that it helped to find about $200$ other paintings in the same temple complex."
    ]
   },
   {
@@ -181,7 +176,7 @@
     [
      "Kind",
      "Commercial: the equipment is sold",
-     "Research and heritage work"
+     "Research in archaeology"
     ]
    ],
    "lead": "The two stories solve different problems, but they start in the same way: someone sees a need."
@@ -219,7 +214,7 @@
    "id": "impact",
    "title": "Impact on people and the environment",
    "text": [
-    "Every solution changes something. Ask four questions: What does it do for the user? Who else is affected? What material and energy does it use to make and to run? What happens to it when it is no longer needed? A better answer to the last two questions makes the solution more sustainable. Write both good and bad effects. A canvas that lists only good effects is a poster, not an analysis."
+    "Every solution changes something. Ask four questions: What does it do for the user? Who else is affected? What material and energy does it use to make and to run? What happens to it when it is no longer needed? A better answer to the last two questions makes the solution more sustainable. Write both good and bad effects. A canvas that lists only good effects is not honest."
    ]
   },
   {
@@ -273,10 +268,10 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Look at your Mission Project from the user's side and write down what you know and what you guess ($8\\,\\text{min}$).",
-    "Fill in the Innovation Canvas ($12\\,\\text{min}$).",
-    "Fill in the cost calculator ($8\\,\\text{min}$).",
-    "Write and practise your $60$-second pitch in pairs ($12\\,\\text{min}$)."
+    "Look at your Mission Project from the user's side and write down what you know and what you guess ($8\\,\\text{min}$).",
+    "Fill in the Innovation Canvas ($12\\,\\text{min}$).",
+    "Fill in the cost calculator ($8\\,\\text{min}$).",
+    "Write your $60$-second pitch and give it once in pairs ($12\\,\\text{min}$)."
    ],
    "lead": "Work · $40\\,\\text{min}$. Your task for this part: find out who needs your Mission Project, and say it in $60\\,\\text{s}$.",
    "ordered": true,
@@ -316,7 +311,7 @@
    "id": "step2",
    "title": "Step 2 · Fill in the Innovation Canvas",
    "text": [
-    "Copy the table below into your notebook and fill in the seven rows in order. Keep each answer to one or two sentences. In the evidence row, write a measured result from your lesson 2, 7 or 8 tests, with its unit. If you have no evidence yet, write “guess” and what test would give it. The example row is only an example for a made-up project."
+    "Copy the table below into your notebook and fill in the seven rows in order. Keep each answer to one or two sentences. In the evidence row, write a measured result from your Lesson 2, 7 or 8 tests, with its unit. If you have no evidence yet, write “guess” and what test would give it. The example row is only an example for a made-up project."
    ]
   },
   {
@@ -383,9 +378,9 @@
    "caption": "Example with made-up prices; the cost of a row is the quantity times the price each",
    "head": [
     "Part",
-    "Quantity $n$",
-    "Price each $p$",
-    "Cost $np$"
+    "Quantity",
+    "Price each",
+    "Cost"
    ],
    "rows": [
     [
@@ -419,9 +414,9 @@
      "$1.00\\,\\text{EUR}$"
     ],
     [
-     "Total $C$",
-     "",
-     "",
+     "Total",
+     "$5$",
+     "–",
      "$21.00\\,\\text{EUR}$"
     ]
    ],
@@ -430,10 +425,10 @@
   {
    "type": "teksti",
    "id": "step4",
-   "title": "Step 4 · Write and practise your 60-second pitch",
+   "title": "Step 4 · Write and give your 60-second pitch",
    "text": [
-    "A pitch is a short talk that makes someone want to hear more. In $60\\,\\text{s}$ you can say about $120$ words, so keep it short. Use five parts: the user and the problem, your solution, the evidence, the cost, and the benefit. Write it from your canvas, then read it aloud and time it. Cut anything that does not help the listener.",
-    "Practise in pairs. One person pitches for $60\\,\\text{s}$ and the other gives feedback: one thing that was clear and one thing to improve. Then swap, and each of you improves the pitch once. This is a first version. You return to the pitch in Lesson 15."
+    "A pitch is a short talk that makes someone want to hear more. In $60\\,\\text{s}$ you can say about $120$ words, so keep it short. Use five parts: the user and the problem, your solution, the evidence, the cost, and the benefit. Take one sentence from each of your canvas boxes. Write for $5\\,\\text{min}$ and read it aloud once.",
+    "Then pitch in pairs for $60\\,\\text{s}$ each. The listener gives feedback: one thing that was clear and one thing to improve. You improve the pitch once, in the wrap-up. This is a first version. Lesson 15 uses the pitch again."
    ]
   },
   {
@@ -451,9 +446,9 @@
   {
    "type": "teksti",
    "id": "challenge",
-   "title": "Engineering challenge: pitch to a doubter",
+   "title": "Engineering challenge: pitch to a critical listener",
    "text": [
-    "Pair up with a team that has a different Mission Project. One of you plays a doubter who asks three questions: “Who needs this?”, “How do you know it works?” and “What does it cost?” The pitcher answers using the canvas only. Then swap roles. The pitcher is allowed to say “we do not know yet, and this is how we find out”. That answer is better than an invented one."
+    "Pair up with a team that has a different Mission Project. One of you plays a critical listener who asks three questions: “Who needs this?”, “How do you know it works?” and “What does it cost?” The pitcher answers using the canvas only. Then swap roles. The pitcher is allowed to say “we do not know yet, and this is how we find out”. That answer is better than an invented one."
    ]
   },
   {
@@ -463,7 +458,7 @@
    "caption": "Criteria for the pitch and the canvas",
    "head": [
     "Part",
-    "Good evidence"
+    "What to show"
    ],
    "rows": [
     [
@@ -494,7 +489,7 @@
    "id": "challenge-steps",
    "title": "Challenge steps",
    "items": [
-    "Pitch to the doubter for $60\\,\\text{s}$ and answer the three questions.",
+    "Pitch to the listener for $60\\,\\text{s}$ and answer the three questions.",
     "Write down the question you could not answer well.",
     "Change one row of the canvas so that the answer is better."
    ],
@@ -660,7 +655,7 @@
      "text": [
       "Principle: the user uses the solution, the customer pays for it, and others may gain without doing either.",
       "The user is the students who read the sensors. The customer is the school, which buys them. The kitchen staff and everyone who eats the food gain from healthier plants. A good answer names one such group.",
-      "The sensor is sold, so the project is commercial for the team. If the team gave the design away free, it would be non-commercial. Check: each answer names a different role, and the user and the customer are not the same."
+      "The team sells the sensors, so its project is commercial. If the team gave the design away free, it would be non-commercial. Check: each answer names a different role, and the user and the customer are not the same."
      ]
     }
    ]
@@ -670,7 +665,7 @@
    "id": "ex6",
    "title": "Exercise 6 · Level 3",
    "text": [
-    "Design A costs $40\\,\\text{EUR}$, lasts $4$ years and has a mass of $300\\,\\text{g}$. Design B costs $26\\,\\text{EUR}$, lasts $2$ years and has a mass of $160\\,\\text{g}$. Find the cost per year and the mass per year of each. Which design do you recommend, and what else would you want to know?"
+    "Design A costs $40\\,\\text{EUR}$, lasts $4$ years and has a mass of $300\\,\\text{g}$; its lifetime was measured in a long test. Design B costs $26\\,\\text{EUR}$, lasts $2$ years and has a mass of $160\\,\\text{g}$; its lifetime is only a guess. Find the cost per year and the mass per year of each. Which design do you recommend? Say which number you trust less, and what else you would want to know."
    ]
   },
   {
@@ -697,7 +692,7 @@
      "type": "teksti",
      "text": [
       "Answer: A costs $10\\,\\text{EUR}$ per year and uses $75\\,\\text{g}$ per year. B costs $13\\,\\text{EUR}$ per year and uses $80\\,\\text{g}$ per year. A is better on both, even though B is cheaper to buy.",
-      "I recommend A if the customer can pay $40\\,\\text{EUR}$ at once. I would also want to know whether the lifetimes are measured or guessed, what happens to each design when it is thrown away, and whether a user would prefer to pay less now. Check: the yearly numbers are the totals divided by $4$ and by $2$, which gives $10$ and $13$."
+      "I recommend A if the customer can pay $40\\,\\text{EUR}$ at once. B's lifetime is a guess, so its numbers are less certain than A's. I would also want to know what happens to each design when it is thrown away, and whether a user would prefer to pay less now. Check: the yearly numbers are the totals divided by $4$ and by $2$, which gives $10$ and $13$."
      ]
     }
    ]
@@ -707,11 +702,11 @@
    "id": "wrapup",
    "title": "Wrap-up: Mission Log entry",
    "items": [
-    "Who is the user of our project, and what problem do we solve for them? Two sentences.",
+    "Who is the user of our project, and what problem do we solve for them? Two sentences. Did this change your prediction?",
     "What is our evidence, and what is still a guess? One sentence each, with a number and a unit for the evidence.",
     "What do the prototype materials cost, and what is the one thing we change after the feedback on our pitch? One sentence."
    ],
-   "lead": "$8\\,\\text{min}$, then the check yourself ($4\\,\\text{min}$) and one improvement shared with a partner ($3\\,\\text{min}$). Write your entry in your notebook. Keep your canvas, cost table and pitch with it. Nothing on this page saves or sends what you write.",
+   "lead": "$8\\,\\text{min}$, then the check yourself ($4\\,\\text{min}$) and one improvement of your pitch, shown to your partner ($3\\,\\text{min}$). Write your entry in your notebook. Keep your canvas, cost table and pitch with it. Nothing on this page saves or sends what you write.",
    "ordered": true
   },
   {
@@ -723,7 +718,7 @@
     "A prototype needs $4$ parts at $2.50\\,\\text{EUR}$ and $1$ part at $6.00\\,\\text{EUR}$. What is the cost?",
     "Why should the evidence box of the canvas hold a measurement, not an opinion?"
    ],
-   "lead": "Answer in your notebook in one sentence each, then open the answers ($4\\,\\text{min}$).",
+   "lead": "Answer in your notebook in one sentence each, then open the answers ($4\\,\\text{min}$).",
    "ordered": true
   },
   {
