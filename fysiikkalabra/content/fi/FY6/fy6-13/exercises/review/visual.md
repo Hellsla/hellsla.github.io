@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 330f0b13549100e6
-SCOPE: delta numbers from 8d4ab37b1990de5a base 3076572
+CONTENT-HASH: 54f2758604c8c9f7
+SCOPE: delta added-exercise from 330f0b13549100e6 base 7c23a78e2fbb
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] Kaava blocks of 13-23 and 13-18 — `Q = CU` appears twice in the long chain (rows 2 and 6) — for science: drop the repeat or keep it only if intended.
+- [Minor] Järkevyys of L1-11 — "salamavalo välähtää hetken yhtä suurella energialla kuin nostaisi muutaman omenan metrin ylös" is awkward — "salamavalon energia vastaa muutaman omenan nostamista metrin ylös."
+- [Minor] Oletukset — straight quotes around "noin" — use ”noin”.
 
 ## Checked
-- Delta (numbers, solutions.md only): diff read in full; captures opened: open-exercises-L3-1280-5, -6, contact-7 (8-row Kaava block).
-- Rows align at `=`, fractions legible, nothing clipped, long blocks not shrunk, surrounding card layout intact.
-- Not opened: 390 px solution captures (none for open solutions).
+- fy6-13-open-exercises-1280-10 and -11 (new task 13-11: text, choices with feedback, full solution with $\tfrac{1}{2}CU^2$)
+- No separate 360 px capture; layout 360 check is green.
 
 ## Scores
 illustrations n/a · typography 5 · Finnish 4 · accessibility 4

@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 665b27fbb36f8dfa
-SCOPE: delta md-paragraphs,numbers,typography,wording from 2a633435c63ab47d base 5b3ca4f
+CONTENT-HASH: 95a5841ce0e658c8
+SCOPE: delta added-exercise from 665b27fbb36f8dfa base 7c23a78e2fbb
 
 ## Blocking
 
 ## Polish
-- solutions.md fy6-3-L2-05 Formula (unchanged line) — "the uncertainty $\Delta R \approx (R_\text{max} - R_\text{min}) : 2$" calls half the range an uncertainty; the guardrail wants it named "a simple estimate of the scatter" — say "estimate of the scatter $\Delta R$".
-- solutions.md fy6-3-L2-07 and L3-05 Formula — still written as one inline line with "and", while the rest of the set now uses aligned blocks; style only.
-- exercises.json fy6-3-L2-08 — the earlier note ("an example measurement … made with the same circuit" reads as measured) still applies.
 
 ## Checked
-- Diff only: Formula lines rewritten as aligned blocks starting from the definition $R = U : I$ or $R = \rho l : A$ before the solved form; L2-04's block derives $R_2 = 4R_1$ from $V = Al$ constant correctly; L2-06 $\rho = (R : l)\,A$ from both laws; L2-08 slope $1/R$ on (U, I) axes correct.
-- Recomputed in one script with my own formulas: 3.3 V, 10 A, 0.375 A, 1.7 mm², 7.96 Ω, 3.2 Ω, ρ = 1.09 µΩ·m (least-squares slope through the origin 5.47 Ω/m), 3.0 A, 0.30 A, ratio 1.98, 4.93 Ω, 600 Ω, 26 Ω, 38.1 %, 40.0 Ω: all agree.
-- answers.py and exercises.json unchanged since the version passed.
-- Paragraph splits keep every causal step: lamp's resistance rising with temperature, Ohm's law's constant-temperature condition, diode's falling $U : I$, 0 : 0 undefined at the origin, self-heating as an error source.
-- Guardrail fit sentence ("usually not exactly on the same line") kept.
-- Hash read at start and end: unchanged.
+- fy6-3-L2-09 (en): text data, answer $10^{0}\,\Omega$, tolerance, level, choice texts and correct flags equal the Finnish exercise; every number in the feedback and in the solution section equals the Finnish one (scripted comparison).
+- Recomputed: $R = \rho l / A = 1.678\cdot10^{-8} \cdot 100 / 1.5\cdot10^{-6} = 1.12\,\Omega$ → $10^{0}\,\Omega$; R1 holds (factor 1.12), R2 holds (90…110 m gives 1.01…1.23 Ω, same decade).
+- Distractors: $A = 1.5\cdot10^{-3}$, $10^{-8}$, $10^{-10}\,\text{m}^2$ give $1.1\cdot10^{-3}$, $112$, $1.1\cdot10^{4}\,\Omega$, each in its stated decade; each feedback names the right wrong conversion ($(10^{-4})^2 = 10^{-8}$ correct); a $1.5\cdot10^{-10}\,\text{m}^2$ wire is about $14\,\mu\text{m}$ across, "about 10 µm, thinner than a hair" is right.
+- Reasons: exactly one correct; resistivity-as-resistance and length-independence feedback physically right.
+- Solution: symbolic formula first, conversion $1\,\text{mm}^2 = 10^{-6}\,\text{m}^2$ shown, MAFY ρ, range sentence; 10 A drop $11\,\text{V}$ ≈ $4.9\,\%$ of 230 V correct for the one wire the task names.
+- answers.py guards R1, R2 and the distractor decades.

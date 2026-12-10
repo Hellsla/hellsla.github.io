@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7165b6789e1e247e
-SCOPE: delta numbers from d545a6f33a79d74d base 3076572
+CONTENT-HASH: 06f9a2c2f9c5f7dc
 
 ## Blocking
 (none)
@@ -9,9 +8,9 @@ SCOPE: delta numbers from d545a6f33a79d74d base 3076572
 (none)
 
 ## Checked
-- Diff read in full: eleven Kaava steps now start from basic equations and are `aligned` blocks, one equation per row, equals signs in one column; values, units and Sijoitus lines unchanged.
-- Opened at 1280 px: open-exercises-1280-3 (short one-row Kaava, layout intact) and open-exercises-L3-1280-4 (six-row Kaava, the longest): rows aligned at `=`, fractions and roots legible, no clipping, spacing even, Sijoitus and Vastaus below unaffected.
-- Layout checks at 360-1280 px are green in the packet.
+- fy6-10-open-exercises-L2-1280-14/15/16: question, choices, reasons, solution with fractions, Vastaus/Perustelu, a = F : m block.
+- Delta: wording of the new exercise, Vastaus/Perustelu line and feedback texts checked in the captures.
+- No clipping or overflow; layout checks green in the packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations n/a · typography 5 · Finnish 4 · accessibility 4

@@ -451,7 +451,8 @@ Tehty: 66.1a (bento-etusivu, #1145; loki §66.1a; laattojen asettelu A ja läpin
 Nykyinen tyyppi 5 (`choices`, tasolla 2 `reasons`), ei uutta koodia, ei ydintehtäviä (B 254), ei näkyvää tunnistetta (B 259). R1/R2 vartioidaan `answers.py`:n `assert`eina. PR-jako suunnitelman osassa 8: ei jaettuja tiedostoja, kaikki PR:t ovat sisältöä.
 57.1 **TEHTY (#1129, yhdistetty 2026-12-06; opettaja B 284, 285, 290, 291).** FY1-pilotti: kuusi tehtävää (fy1-1, 2, 3, 5, 6, 7), `exercises.json`, `solutions.md`, `answers.py`, `docs/exercise-types.md` tyypin 5 viite; fi, en, fi-easy; `/exercises`-katselmoinnit; luonnos-PR. Pysähtyy opettajan hyväksyntään (FY1-pilotin sivut kolmella kielellä 360 px; B-rivi mainiin).
 57.2 FY2 (kuusi tehtävää), vasta kun 57.1 on yhdistetty ja opettaja on hyväksynyt pilotin sivut.
-57.3–57.7 FY3, FY4, FY5, FY6, FY7–FY8: yksi PR per kurssi, eri kurssit rinnakkain.
+57.3–57.5 FY3, FY4, FY5; 57.7 FY7–FY8: yksi PR per kurssi, eri kurssit rinnakkain.
+57.6 **TEHTY (#1224, odottaa opettajan hyväksyntää).** FY6: kuusi tehtävää (fy6-1, 3, 7, 10, 11, 13), kuten 57.1 ja 57.2.
 
 ## 69. FY9:n tehtäväpankin laajennus (opettaja 2026-12-08, B 322 koordinaattorin md-PR:ssä #1178: "haluaisin jatkossa enemmän tehtäviä, n. 1000 tehtävää tähän opintojaksolle. Haluaisin myös että tehtäviä olisi myös helpompia. Ehkä kaikki tehtävät eivät tällöin näkyisii listana. miten tämä kannattaisi toteuttaa? heatmap tyyliin?"; vastaus "haluan nuo kaikki 1 - 5")
 Viisi toteutusta, jotka kaikki halutaan: (1) lämpökartta aihe × osaaminen, (2) vaikeusportaat aiheittain, (3) yksi tehtävä kerrallaan -tila, (4) haettava ja suodatettava kirjasto, (5) rutiinikoneet (kohta 46).
