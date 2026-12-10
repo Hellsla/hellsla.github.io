@@ -314,7 +314,7 @@
         },
         {
           "text": "$10^{4}\\,\\text{N}$",
-          "feedback": "Tämä syntyy, jos $400\\,\\text{t}$ muunnetaan väärin massaksi $4{,}0\\cdot10^{4}\\,\\text{kg}$: $4{,}0\\cdot10^{4}\\,\\text{kg} \\cdot 0{,}37\\,\\text{m/s}^2 \\approx 1{,}5\\cdot10^{4}\\,\\text{N}$. Oikea massa on $400 \\cdot 1000\\,\\text{kg} = 4{,}0\\cdot10^{5}\\,\\text{kg}$."
+          "feedback": "Tämä syntyy, jos $400\\,\\text{t}$ muunnetaan väärin massaksi $4{,}0\\cdot10^{4}\\,\\text{kg}$: $F \\approx 1{,}5\\cdot10^{4}\\,\\text{N}$. Oikea massa on $400 \\cdot 1000\\,\\text{kg} = 4{,}0\\cdot10^{5}\\,\\text{kg}$."
         },
         {
           "text": "$10^{5}\\,\\text{N}$",
@@ -339,7 +339,7 @@
         },
         {
           "text": "Voima on massa kertaa nopeus, $F = mv$.",
-          "feedback": "Massa kertaa nopeus, $4{,}0\\cdot10^{5}\\,\\text{kg} \\cdot 22{,}2\\,\\text{m/s} \\approx 8{,}9\\cdot10^{6}\\,\\text{kg}\\cdot\\text{m/s}$, ei ole newtoneina. Newtonin toisen lain mukaan voima on massa kertaa kiihtyvyys: $ma \\approx 1{,}5\\cdot10^{5}\\,\\text{N}$."
+          "feedback": "Massa kertaa nopeus, $mv \\approx 8{,}9\\cdot10^{6}\\,\\text{kg}\\cdot\\text{m/s}$, ei ole newtoneina. Newtonin toisen lain mukaan voima on massa kertaa kiihtyvyys: $ma \\approx 1{,}5\\cdot10^{5}\\,\\text{N}$."
         },
         {
           "text": "Kokonaisvoima on yhtä suuri kuin junan paino, $F = mg$.",
