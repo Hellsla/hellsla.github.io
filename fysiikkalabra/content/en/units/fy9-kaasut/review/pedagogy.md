@@ -1,26 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d738a2b640ce4999
+CONTENT-HASH: 30524f2e33e29239
+
+This is a delta review of the new tasks s10 and s11 only (re-review after the edits).
 
 ## Blocking
-(none)
+- None. The missing figure is Polish: the force diagram is student-drawn and the model answer states its content.
 
 ## Polish
-1. s8 and s9 remain the most guided tasks (parts name the steps); acceptable, but the lightest on independent transfer.
-2. s1 b "in two different ways" names the method; "check by an independent route" would leave more to the student.
-3. s2 c combines an explanation and a number in one part; splitting would make the rubric fairer.
-4. s8 b reasonableness: "reaches as far as the whole measured range" is awkward; say the extension covers as long a span as the data itself.
-5. The six diagnostic questions in a 75-minute plan are tight (10 min) but workable.
+- The solution headings "Yleisiä virheitä" and "Hyväksytään myös" stay in Finnish; fine only if the build requires them.
+- "Freeboard" and "draught" are used in hints and solutions; check the task text introduces "freeboard" once.
+- Same content points as fi (s10 a reasonableness criterion; s11 c states equal buoyancy; a correct-diagram figure would help).
 
 ## Checked
-- Delta since the last PASS is layout only: the s8 and s9 solution rows are split into aligned lines and the s8 rubric detail is shortened. I re-read the s8 and s9 solutions. The numbers are unchanged and correct (s8: 0.60, 0.25 kPa/K, 0 K; s8 c 63 kPa; s9: 750 J, 1.85 kJ, 0.10 mol, 1.2e3 K). The symbolic form comes first, conversions are shown, and the reasonableness checks are real.
-- Tasks still demand independent application in unfamiliar situations. No prompt names the formula. Common mistakes are real and tied to the parts.
-- Learning path, workload and misconception feedback were unchanged from the earlier PASS.
-- Hash checked at the start and the end: d738a2b640ce4999.
-
-## Scores
-- Learning path and goals: 5/5
-- Activities fit the topic: 5/5
-- Misconception feedback: 4/5
-- Independent transfer in Sovella: 4/5
-- Rubric fairness and solutions: 5/5
-- Workload: 4/5
+- Faithful to fi: numbers, units, points, hints, criteria, solutions. The `\rho_\text{sea}` subscript is fixed in s11 c, and the s10 c physics sentence and the "two or three" significant-figure wording match fi.
+- Clear questions; staged hints; seven-step model answers with independent checks; realistic mistakes; 15 points per task; `intro` still fits.
