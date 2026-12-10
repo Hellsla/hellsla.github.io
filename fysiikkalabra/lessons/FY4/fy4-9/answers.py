@@ -71,7 +71,7 @@ assert round(m_err) == 77 and round(rel_dv * 100) == 4 and round(rel_m * 100) ==
 ref = 70 * math.sqrt(2 * 9.81 * 1.0) / 0.05   # 6,2e3 N
 lo = 70 * math.sqrt(2 * 9.81 * 0.8) / 0.06; hi = 70 * math.sqrt(2 * 9.81 * 1.2) / 0.04   # 4,6e3 ... 8,5e3 N
 assert decade(lo) == decade(ref) == decade(hi) == 4 and not 2.5 <= mant(ref) < 3.5
-# the wrong choices: dt = 5 s (62 N), p read as a force (310), dt = 5 ms (6,2e4 N)
+# the wrong choices: dt = 5 s (62 N), dt = 0,5 s (620 N), dt = 5 ms (6,2e4 N)
 p9 = 70 * math.sqrt(2 * 9.81 * 1.0)
-assert [decade(x) for x in (p9 / 5, p9, p9 / 0.005)] == [2, 3, 5]
+assert [decade(x) for x in (p9 / 5, p9 / 0.5, p9 / 0.005)] == [2, 3, 5]
 print(json.dumps(a))

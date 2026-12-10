@@ -305,7 +305,7 @@
         },
         {
           "text": "$10^{2}\\,\\text{W}$",
-          "feedback": "Tämä syntyy, jos teho otetaan kaavasta $\\tfrac{1}{2}\\rho A v^2 \\approx 125$. Sen yksikkö on newton, ei watti. Sekunnissa neliömetrin läpi virtaa ilmaa $\\rho A v$, ei $\\rho A$. Siitä tulee kolmas potenssi."
+          "feedback": "Tämä syntyy, jos nopeus on kaavassa vain toisessa potenssissa. Silloin $\\tfrac{1}{2}\\rho A v^2 \\approx 125\\,\\text{N}$ on voima, ei teho. Sekunnissa neliömetrin läpi virtaa ilmaa $\\rho A v$. Sen liike-energia tuo kolmannen potenssin."
         },
         {
           "text": "$10^{3}\\,\\text{W}$",
@@ -334,7 +334,7 @@
         },
         {
           "text": "Teho on liike-energia $\\tfrac{1}{2}mv^2$, ja massaksi otetaan ilmamäärä $\\rho A$ neliömetrin kohdalla.",
-          "feedback": "Arvo $\\tfrac{1}{2}\\rho A v^2 \\approx 125$ on voiman yksikköä, ei tehoa. Massa ei ole $\\rho A$. Sekunnissa neliömetrin läpi kulkee massa $\\rho A v$. Siksi teho on $\\tfrac{1}{2}\\rho A v^3 \\approx 1{,}7\\cdot10^{3}\\,\\text{W}$."
+          "feedback": "Arvo $\\tfrac{1}{2}\\rho A v^2 \\approx 125\\,\\text{N}$ on voiman yksikköä, ei tehoa. Massa ei ole $\\rho A$. Sekunnissa neliömetrin läpi kulkee massa $\\rho A v$. Siksi teho on $\\tfrac{1}{2}\\rho A v^3 \\approx 1{,}7\\cdot10^{3}\\,\\text{W}$."
         }
       ]
     }

@@ -1,16 +1,10 @@
-VERDICT: PASS
-CONTENT-HASH: 84dec66598eb69d3
-
+VERDICT: FAIL
+CONTENT-HASH: f49daa650ad74da8
 ## Blocking
-None.
-
+- exercises.json fy4-9-L2-10, choice 10^3 feedback — claims reading p = 310 kg·m/s as a force gives 10^3 N, but 310 is 3,1·10^2, i.e. 10^2 by the task's own rule (the choice does not follow from the stated slip). The decade that really arises is from F = mg ≈ 690 N or from Δt = 0,5 s (620 N), both 10^3. The student who picks 10^3 gets a wrong diagnosis. Fix: rewrite as "Tämä syntyy, jos pysäyttäväksi voimaksi otetaan paino $mg \approx 690\,\text{N}$ tai pysähtyminen kestää $0{,}5\,\text{s}$ (polvet koukussa). Tässä pysähdytään jäykin jaloin ajassa $0{,}05\,\text{s}$."
 ## Polish
-1. solutions.md dummy task, Kaava — $\Delta t_\text{e}$ appears first in Kaava as "pysähtymisaika $25\,\text{ms}$" and is not tied to the task text; add "(kohdan c jäykkä este)".
-2. Same Kaava — "$I = \Delta t \cdot \Sigma F$" uses ΣF for the sum of graph points while ΣF is the net force elsewhere; use $\Sigma F_i$ or "sisäpisteiden summa".
-3. Carried polish from round 1 (satunnaisvirhe, raajat) unchanged.
-
+- The reason option "F = mv ≈ 310 N" then gives 10^2, not matching any choice; fine, but note the mapping when rewriting the choice.
 ## Checked
-- Round 2 fix verified: the stopping time of the rigid obstacle is now $\Delta t_\text{e} = 25\,\text{ms}$, distinct from the graph step $\Delta t = 10\,\text{ms}$; the 25 ms is given in task part c.
-- Kaava, Sijoitus (c) and the Järkevyys agree; $F_\text{ka} = 981/0{,}025 = 39\,240\,\text{N}$ correct.
-- No number, answer or id changed.
-- Captures: none opened (text-only delta).
+- v = 4,43 m/s, p = 310, F = 6,2·10^3 N -> 10^4; choices 10^2 (62 N) and 10^5 (6,2·10^4) correct.
+- Reason options: F = mv, F = mg, "time irrelevant" are real misconceptions; feedback repairs them (0,5 s example).
+- Level 2 fits (two models chained); everyday context, staged solution, Finnish fine.

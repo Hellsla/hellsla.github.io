@@ -336,7 +336,7 @@
     },
     {
      "text": "$10^{3}\\,\\text{N}$",
-     "feedback": "Tämä syntyy, jos liikemäärä $p = mv \\approx 310\\,\\text{kg}\\cdot\\text{m/s}$ luetaan voimaksi. Voima on liikemäärän muutos aikayksikköä kohti, $F = \\Delta p : \\Delta t$, joten luku $310$ on vielä jaettava ajalla $0{,}05\\,\\text{s}$."
+     "feedback": "Tämä syntyy, jos pysähtymisaika luetaan puoleksi sekunniksi, $\\Delta t = 0{,}5\\,\\text{s}$: $F \\approx 310 : 0{,}5 \\approx 620\\,\\text{N}$. Pysähtymisaika on $0{,}05\\,\\text{s}$, kymmenen kertaa lyhyempi."
     },
     {
      "text": "$10^{4}\\,\\text{N}$",

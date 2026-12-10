@@ -328,4 +328,4 @@ In weaker wind, for example at speeds $5\,\text{m/s}$ and $10\,\text{m/s}$, the 
 
 **Answer:** $10^{3}\,\text{W}$. Reasoning: $P = \tfrac{1}{2}\rho A v^3$ and $50\,\text{km/h} = 13.9\,\text{m/s}$.
 
-**Reasonableness:** At $45\ldots55\,\text{km/h}$ the power is $1.3\cdot10^{3}\ldots2.3\cdot10^{3}\,\text{W}$, always the same order of magnitude. A wind turbine cannot capture all of this power: its efficiency is at best about $0.4$. Comparison: a kilowatt is the power of a small electric heater.
+**Reasonableness:** At $45\ldots55\,\text{km/h}$ the power is $1.3\cdot10^{3}\ldots2.3\cdot10^{3}\,\text{W}$, always the same order of magnitude. A wind turbine cannot capture all of this power: its efficiency is usually about $0.4\ldots0.5$. Comparison: a kilowatt is the power of a small electric heater.

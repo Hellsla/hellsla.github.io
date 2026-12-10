@@ -293,4 +293,4 @@ Tulos on järkevä. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 
 **Vastaus:** $10^{3}\,\text{W}$. Perustelu: $P = \tfrac{1}{2}\rho A v^3$ ja $50\,\text{km/h} = 13{,}9\,\text{m/s}$.
 
-**Järkevyys:** Nopeuksilla $45\ldots55\,\text{km/h}$ teho on $1{,}3\cdot10^{3}\ldots2{,}3\cdot10^{3}\,\text{W}$, aina sama suuruusluokka. Tuulivoimala ei saa koko tehoa talteen: sen hyötysuhde on parhaimmillaankin noin $0{,}4$. Vertailu: kilowatti on pienen sähkölämmittimen teho.
+**Järkevyys:** Nopeuksilla $45\ldots55\,\text{km/h}$ teho on $1{,}3\cdot10^{3}\ldots2{,}3\cdot10^{3}\,\text{W}$, aina sama suuruusluokka. Tuulivoimala ei saa koko tehoa talteen: sen hyötysuhde on tavallisesti noin $0{,}4\ldots0{,}5$. Vertailu: kilowatti on pienen sähkölämmittimen teho.

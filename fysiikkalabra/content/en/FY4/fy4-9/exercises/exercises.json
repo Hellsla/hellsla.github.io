@@ -336,7 +336,7 @@
     },
     {
      "text": "$10^{3}\\,\\text{N}$",
-     "feedback": "This comes from reading the momentum $p = mv \\approx 310\\,\\text{kg}\\cdot\\text{m/s}$ as a force. Force is the change in momentum per unit of time, $F = \\Delta p : \\Delta t$, so the number $310$ must still be divided by the time $0.05\\,\\text{s}$."
+     "feedback": "This comes from reading the stopping time as half a second, $\\Delta t = 0.5\\,\\text{s}$: $F \\approx 310 : 0.5 \\approx 620\\,\\text{N}$. The stopping time is $0.05\\,\\text{s}$, ten times shorter."
     },
     {
      "text": "$10^{4}\\,\\text{N}$",

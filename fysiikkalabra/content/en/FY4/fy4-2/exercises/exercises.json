@@ -150,7 +150,7 @@
         },
         {
           "text": "$10^{2}\\,\\text{m}$",
-          "feedback": "This comes from reading the speed, $70$, as a distance. Speed tells the distance per second: in just ten seconds the plane covers about $350\\,\\text{m}$ at the average speed $35\\,\\text{m/s}$, and the run lasts $25\\,\\text{s}$."
+          "feedback": "This comes from reading the speed, $70$, as a distance. Speed tells the distance per second, and the average speed over the whole run is $35\\,\\text{m/s}$: in $25\\,\\text{s}$ the distance is $35\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx 875\\,\\text{m}$, not $70\\,\\text{m}$."
         },
         {
           "text": "$10^{3}\\,\\text{m}$",

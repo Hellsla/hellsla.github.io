@@ -248,4 +248,4 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, eli $s_2 = 16\,\text{m}$
 
 **Vastaus:** $10^{3}\,\text{m}$.
 
-**Järkevyys:** Ajalla $22\ldots28\,\text{s}$ matka on $770\ldots980\,\text{m}$, aina sama suuruusluokka. Todelliset kiitotiet ovat parin kilometrin mittaisia, koska lentoonlähdössä tarvitaan lisää varmuutta; arvio on lähin mahdollinen alaraja.
+**Järkevyys:** Ajalla $22\ldots28\,\text{s}$ matka on $770\ldots980\,\text{m}$, aina sama suuruusluokka. Todelliset kiitotiet ovat parin kilometrin mittaisia, koska lentoonlähtöön tarvitaan lisää varmuutta.

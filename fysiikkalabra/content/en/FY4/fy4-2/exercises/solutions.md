@@ -274,4 +274,4 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, that is $s_2 = 16\,\text{m}$
 
 **Answer:** $10^{3}\,\text{m}$.
 
-**Reasonableness:** With $22\ldots28\,\text{s}$ the distance is $770\ldots980\,\text{m}$, always the same order of magnitude. Real runways are a couple of kilometres long because take-off needs extra margin; the estimate is the closest possible lower limit.
+**Reasonableness:** With $22\ldots28\,\text{s}$ the distance is $770\ldots980\,\text{m}$, always the same order of magnitude. Real runways are a couple of kilometres long because take-off needs extra margin.

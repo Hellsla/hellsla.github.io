@@ -150,7 +150,7 @@
         },
         {
           "text": "$10^{2}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, jos nopeuden luku $70$ luetaan matkaksi. Nopeus kertoo matkan sekunnissa: jo kymmenessä sekunnissa kone kulkee keskinopeudella $35\\,\\text{m/s}$ noin $350\\,\\text{m}$, ja aikaa kuluu $25\\,\\text{s}$."
+          "feedback": "Tämä syntyy, jos nopeuden luku $70$ luetaan matkaksi. Nopeus kertoo matkan sekunnissa, ja koko lähdön keskinopeus on $35\\,\\text{m/s}$: ajassa $25\\,\\text{s}$ matka on $35\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx 875\\,\\text{m}$, ei $70\\,\\text{m}$."
         },
         {
           "text": "$10^{3}\\,\\text{m}$",

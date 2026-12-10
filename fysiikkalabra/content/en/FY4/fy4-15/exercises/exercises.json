@@ -305,7 +305,7 @@
         },
         {
           "text": "$10^{2}\\,\\text{W}$",
-          "feedback": "This comes from taking the power as $\\tfrac{1}{2}\\rho A v^2 \\approx 125$. Its unit is the newton, not the watt: each second $\\rho A v$ of air flows through the square metre, not $\\rho A$, and this gives the third power."
+          "feedback": "This comes from having the speed only to the second power in the formula: $\\tfrac{1}{2}\\rho A v^2 \\approx 125\\,\\text{N}$ is a force, not a power. Each second air of mass $\\rho A v$ flows through the square metre, and its kinetic energy brings the third power."
         },
         {
           "text": "$10^{3}\\,\\text{W}$",
@@ -334,7 +334,7 @@
         },
         {
           "text": "The power is the kinetic energy $\\tfrac{1}{2}mv^2$, with the mass taken as the air $\\rho A$ at the square metre.",
-          "feedback": "The value $\\tfrac{1}{2}\\rho A v^2 \\approx 125$ has the unit of force, not power. The mass is not $\\rho A$ but the mass passing through the square metre each second, $\\rho A v$, so the power is $\\tfrac{1}{2}\\rho A v^3 \\approx 1.7\\cdot10^{3}\\,\\text{W}$."
+          "feedback": "The value $\\tfrac{1}{2}\\rho A v^2 \\approx 125\\,\\text{N}$ has the unit of force, not power. The mass is not $\\rho A$ but the mass passing through the square metre each second, $\\rho A v$, so the power is $\\tfrac{1}{2}\\rho A v^3 \\approx 1.7\\cdot10^{3}\\,\\text{W}$."
         }
       ]
     }
