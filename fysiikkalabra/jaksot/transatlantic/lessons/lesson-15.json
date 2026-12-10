@@ -61,7 +61,7 @@
     "Fact-checking compares each number and claim with the evidence: your test record, a calculation you do again, or a source you open.",
     "Editing makes a text accurate, clear and short. A headline and a caption must not say more than the evidence does.",
     "A credit line tells the reader whose work a picture, a number or an idea is, and where to find it.",
-    "A permission is a yes from the people who have the right to say it: guardians for a student under $18$, the school for its pictures, the owner of a picture. No permission, no publication.",
+    "A permission is a yes from the people who have the right to say it: guardians where the school needs them, the school for its pictures, the owner of a picture. No permission, no publication.",
     "Feedback has two parts: one good point and one point to improve, each about the text and never about the person."
    ],
    "open": false,
@@ -209,7 +209,7 @@
      "The whole article"
     ]
    ],
-   "lead": "Use this list in the work part. A not yet is useful: it tells the writer what to do."
+   "lead": "Use this list in the work part. Not yet is useful: it tells the writer what to do."
   },
   {
    "type": "teksti",
@@ -263,7 +263,7 @@
    "id": "permissions",
    "title": "Permissions and ethics",
    "text": [
-    "Publishing is a decision about other people, and a student under $18$ cannot give all permissions alone. Check each line of the list below. If an answer is not yet, change the text or leave the item out. The permission itself is held by your teacher and your school; this page does not collect or send anything.",
+    "Publishing is a decision about other people, and a student may not be able to give all permissions alone. Check each line of the list below. If an answer is not yet, change the text or leave the item out. The permission itself is held by your teacher and your school; this page does not collect or send anything.",
     "The place of publication is planned and to be confirmed by the two schools. The course ends with a publication-ready draft, and a student can withdraw their work before it is published."
    ]
   },
@@ -280,7 +280,7 @@
     "Can the author still change or withdraw the text before publication?"
    ],
    "ordered": true,
-   "lead": "Answer each with yes or not yet."
+   "lead": "Answer each with yes or not yet. (Not yet is not a failure: it shows what to change.)"
   },
   {
    "type": "taulukko",
@@ -325,7 +325,7 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Roles and plan: share the roles and write the plan on the first line of the document. Time: $3\\,\\text{min}$.",
+    "Roles, plan and prediction: share the roles, write the plan on the first line of the document and write your prediction. Time: $3\\,\\text{min}$.",
     "Fact-check: go through the fact-check list for the whole article. Time: $12\\,\\text{min}$.",
     "Edit: improve the headline, one caption and the credit lines, and read your partner's text with the peer review comment. Time: $13\\,\\text{min}$.",
     "Permissions: go through the permission checklist and fix what is not yet. Time: $5\\,\\text{min}$.",
@@ -363,8 +363,8 @@
    "title": "Before you start",
    "items": [
     "Write only in the document your teacher names. Put no family name, address or other personal detail in the text or in a file name.",
-    "Use your own pictures or pictures with a credit line. Ask your teacher before you use a picture of a person.",
-    "Sit so that you can see the screen without bending your neck, and rest your eyes after about $20\\,\\text{min}$ of reading."
+    "Use your own pictures or pictures with a credit line. Show no faces: use pictures of objects or screens.",
+    "Sit so that you can see the screen without bending your neck, and rest your eyes now and then."
    ],
    "lead": "There is no equipment risk today. Read these three lines."
   },
@@ -407,7 +407,7 @@
    "title": "Step 5 · Partner exchange: live or asynchronous",
    "text": [
     "If your teacher has arranged a joint session with the partner school, it is a live segment of about $10\\,\\text{min}$ (the time is to be confirmed by the schools and your teacher tells you). Show your headline and one caption on a screen. The partner team gives one good point and one point to improve, and you ask one question about their text.",
-    "The asynchronous route is always available. Put the headline and the caption in the shared document, and add to your partner's text a comment with the frames of the English table. The reply comes within two days. Use it if the call fails, if the time does not fit, or if no joint session was arranged. If no partner reply arrives, ask a team in your class."
+    "The asynchronous route is always available. Put the headline and the caption in the shared document, and add to your partner's text a comment with the frames of the English table. Ask your partner team to reply within two days. Use it if the call fails, if the time does not fit, or if no joint session was arranged. If no partner reply arrives, ask a team in your class."
    ]
   },
   {
@@ -417,7 +417,7 @@
    "items": [
     "Write a two-line summary of your article for a reader aged $14$ and check each number again.",
     "Make a list of three things a reader may ask about your article, and write one answer for each.",
-    "Find one place where your partner team's article uses an idiom, and suggest a plain phrase."
+    "Find one place where your partner team's article uses an idiom (a phrase whose meaning is not the sum of its words, such as “a piece of cake”), and suggest a plain phrase."
    ],
    "open": false,
    "lead": "If you finish early, choose one."
@@ -428,7 +428,7 @@
    "title": "Engineering challenge: draft the final pitch from the Canvas",
    "text": [
     "The final pitch is built from your Innovation Canvas of Lesson 11. It needs no new slides: use one visual, for example a picture of your prototype or your graph, with a caption and a credit line. The pitch in Lesson 16 is a few minutes long; your teacher sets the exact time. At about $120$ words a minute, as in Lesson 11, $3\\,\\text{min}$ is about $360$ words.",
-    "Write the pitch as five short parts: the user and the problem, the solution, the evidence (with units), the cost, the benefit. Take one or two sentences from each canvas box. Write what is a guess as a guess."
+    "Write the pitch as five short parts: the user and the problem, the solution, the evidence (with units), the cost, the benefit. Take one sentence from each canvas box. Write what is a guess as a guess."
    ]
   },
   {
@@ -479,7 +479,7 @@
   {
    "type": "teksti",
    "id": "ex1",
-   "title": "Exercise 1 · Level 1",
+   "title": "Exercise 1 · Level 1 · optional practice",
    "text": [
     "For each statement, say what a fact-checker compares it with: the test record, a new calculation, or an outside source. (a) “The wrapped cup was at $37.2\\,{}^\\circ\\text{C}$ after $20\\,\\text{min}$.” (b) “The wrapped cup cooled by $42\\,\\%$ less.” (c) “A base on the Moon must keep its heat through the long lunar night.” (d) “We used $200\\,\\text{mL}$ of water.”"
    ],
@@ -503,7 +503,7 @@
   {
    "type": "teksti",
    "id": "ex2",
-   "title": "Exercise 2 · Level 1",
+   "title": "Exercise 2 · Level 2 · optional practice",
    "text": [
     "The example article says: “The bare cup cooled from $45.0\\,{}^\\circ\\text{C}$ to $31.5\\,{}^\\circ\\text{C}$ and the wrapped cup to $37.2\\,{}^\\circ\\text{C}$. The wrapped cup cooled by $5.7\\,\\text{K}$ less, about $50\\,\\%$ less.” Check the numbers. Are they right? Correct the text if they are not. These are example values."
    ]
@@ -522,12 +522,12 @@
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}\\Delta T_\\text{b}&=(45.0-31.5)\\,\\text{K}\\\\&=13.5\\,\\text{K}\\\\\\Delta T_\\text{w}&=(45.0-37.2)\\,\\text{K}\\\\&=7.8\\,\\text{K}\\\\\\Delta T_\\text{b}-\\Delta T_\\text{w}&=5.7\\,\\text{K}\\\\\\frac{5.7\\,\\text{K}}{13.5\\,\\text{K}}&=0.42=42\\,\\%\\end{aligned}$$"
+     "text": "$$\\begin{aligned}\\Delta T_\\text{b}&=(45.0-31.5)\\,\\text{K}\\\\&=13.5\\,\\text{K}\\\\\\Delta T_\\text{w}&=(45.0-37.2)\\,\\text{K}\\\\&=7.8\\,\\text{K}\\\\\\Delta T_\\text{b}-\\Delta T_\\text{w}&=5.7\\,\\text{K}\\\\\\frac{\\Delta T_\\text{b}-\\Delta T_\\text{w}}{\\Delta T_\\text{b}}&=\\frac{5.7\\,\\text{K}}{13.5\\,\\text{K}}=0.42=42\\,\\%\\end{aligned}$$"
     },
     {
      "type": "teksti",
      "text": [
-      "The difference of $5.7\\,\\text{K}$ is right, but “about $50\\,\\%$” is wrong. The correct text is “about $42\\,\\%$ less”. A temperature difference in kelvin is the same number as in degrees Celsius. Two significant figures are enough, as the readings have one decimal.",
+      "The difference of $5.7\\,\\text{K}$ is right, but “about $50\\,\\%$” is wrong. The correct text is “about $42\\,\\%$ less”. A temperature difference in kelvin is the same number as in degrees Celsius. The difference $5.7\\,\\text{K}$ has two significant figures, so the share is given with two: $42\\,\\%$.",
       "Check: $42\\,\\%$ of $13.5\\,\\text{K}$ is about $5.7\\,\\text{K}$."
      ]
     }
@@ -536,7 +536,7 @@
   {
    "type": "teksti",
    "id": "ex3",
-   "title": "Exercise 3 · Level 2",
+   "title": "Exercise 3 · Level 2 · optional practice",
    "text": [
     "A team found that a wrapped cup cooled less in one try. Three headlines: A “Wrapping always saves heat”, B “Cups”, C “In our test, a wrapped cup cooled less in $20\\,\\text{min}$”. Say which is the best and why. Rewrite the other two so that they are accurate."
    ]
@@ -560,9 +560,9 @@
   {
    "type": "teksti",
    "id": "ex4",
-   "title": "Exercise 4 · Level 2",
+   "title": "Exercise 4 · Level 2 · optional practice",
    "text": [
-    "A team has a bar chart of the two drops, $13.5\\,\\text{K}$ and $7.8\\,\\text{K}$, with the caption “Cups”. Rewrite the caption with the four parts of Figure 2. The values are example values and the team drew the chart."
+    "A team has a bar chart of the two drops, $13.5\\,\\text{K}$ and $7.8\\,\\text{K}$, with the caption “Cups”. Rewrite the caption with the four parts of Figure 2. The values are example values from one try for each cup, and the team drew the chart."
    ]
   },
   {
@@ -583,7 +583,7 @@
   {
    "type": "teksti",
    "id": "ex5",
-   "title": "Exercise 5 · Level 2",
+   "title": "Exercise 5 · Level 2 · optional practice",
    "text": [
     "A student wants to add a photograph of three teammates holding the prototype, with their full names, and a picture from a web search with no credit. Say what the team must change before publication, and why."
    ]
@@ -606,7 +606,7 @@
   {
    "type": "teksti",
    "id": "ex6",
-   "title": "Exercise 6 · Level 3",
+   "title": "Exercise 6 · Level 3 · optional practice",
    "text": [
     "A team's pitch draft has $540$ words. The pitch is to take $3\\,\\text{min}$ at about $120$ words a minute. How many words must be cut, and as a percentage of the draft? Say which parts you would keep and which you would cut, and why."
    ]
@@ -635,7 +635,7 @@
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}N_\\text{cut}&=540-360\\\\&=180\\,\\text{words}\\\\\\frac{180}{540}&=0.33=33\\,\\%\\end{aligned}$$"
+     "text": "$$\\begin{aligned}N_\\text{cut}&=540-360\\\\&=180\\,\\text{words}\\\\\\frac{N_\\text{cut}}{540}&=\\frac{180}{540}=0.33=33\\,\\%\\end{aligned}$$"
     },
     {
      "type": "teksti",
@@ -652,12 +652,12 @@
    "title": "Wrap-up: Mission Log entry",
    "items": [
     "What was the most important mistake we found in the fact-check, and what did we change? Two sentences.",
-    "What did my partner's comment change in my text? One sentence with “because”.",
+    "What did a comment from my partner or from the in-class peer review change in my text? One sentence with “because”.",
     "What is not yet in our permission checklist, and who decides? One sentence.",
     "What is one number I will repeat in my pitch, with its unit? One sentence."
    ],
    "ordered": true,
-   "lead": "$7\\,\\text{min}$, then the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep your fact-check and the draft with it. Nothing on this page saves or sends what you write. If there is time, show your headline to a partner."
+   "lead": "$7\\,\\text{min}$ for the log, then $3\\,\\text{min}$ for the check yourself. Write your entry in your notebook. Keep your fact-check and the draft with it. Nothing on this page saves or sends what you write. If there is time, show your headline to a partner."
   },
   {
    "type": "lista",
@@ -685,7 +685,7 @@
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}\\Delta&=10\\,\\text{K}-7.5\\,\\text{K}=2.5\\,\\text{K}\\\\\\frac{2.5\\,\\text{K}}{10\\,\\text{K}}&=0.25=25\\,\\%\\end{aligned}$$"
+     "text": "$$\\begin{aligned}\\Delta&=10\\,\\text{K}-7.5\\,\\text{K}=2.5\\,\\text{K}\\\\\\frac{\\Delta}{10\\,\\text{K}}&=\\frac{2.5\\,\\text{K}}{10\\,\\text{K}}=25\\,\\%\\end{aligned}$$"
     },
     {
      "type": "teksti",

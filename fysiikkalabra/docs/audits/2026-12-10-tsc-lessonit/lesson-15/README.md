@@ -1,3 +1,9 @@
-# 71.10o — TSC Lesson 15 · The Editorial Room (B 357, B 366)
+# 71.10o — TSC Lesson 15 · The Editorial Room (B 357, B 366); PR #1272
 
-Work in progress (draft). Files: `jaksot/transatlantic/lessons/lesson-15.json`, `kuvat/l15-*`, this folder.
+Only `jaksot/transatlantic/lessons/lesson-15.json`, two drawn figures (`kuvat/l15-editorial-path.svg`, `kuvat/l15-caption-parts.svg`, transparent background) and this folder. No shared file, no `tyojono.md` edit.
+
+- Reviews (one round): `science.md` PASS, `pedagogy.md` PASS, `visual.md` PASS; no Major in any. Afterwards the minor findings were fixed as text only (exercises labelled "optional practice"; Exercise 2 now Level 2 with the right reason for two significant figures; "ask your partner team to reply within two days"; one picture rule, no faces; guardians "where the school needs them"; Exercise 4 says one try per cup; the eye-rest advice softened; calculation chains start with the quantity; idiom glossed; prediction given a time in step 1; Figure 2 caption number and unit in LaTeX). The reviewers did not read these small edits.
+- Checks: `jaksot.py`, `test_jaksot.py`, `test_notation.py`, `test_thermal_insulation.py` OK; `check_layout.py` OK at 360, 390, 640, 768, 1024, 1280, 1920 (default, en, fi-easy; 640/1024/1920 before the last text edits, 360/390/768/1280 after). Screenshots `after-390-01..17.png`, `after-1280-01..11.png`, every box open; the reviewers opened all of them.
+- Sources: no outside source opened or cited. All numbers are labelled example data (the cooling values are Lesson 2's practice values; Exercise 6 and the check questions are made up). No MAFY constant. "About 120 words a minute" is Lesson 11's own rule (accepted by science).
+- Partner segment: "planned, time to be confirmed", with an always-available asynchronous route (document comments within two days) and a class fallback. No names, promises, logos, people or data collection; the book is read at home (one line).
+- Left as Minor: tight timing in steps 2–3 (the page lets the pitch draft finish at home); Figure 2 small labels at 390 px.
