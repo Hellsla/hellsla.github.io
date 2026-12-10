@@ -3,7 +3,14 @@ Grating d sin θ = k λ (light perpendicular to the grating, θ from the central
 at distance L the maximum's distance from the central maximum x gives tan θ = x : L.
 Prints {exercise id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json
-from math import asin, atan, sin, tan, degrees, radians, floor
+from math import asin, atan, sin, tan, degrees, radians, floor, log10
+
+
+def mant(x): return x / 10 ** floor(log10(x))
+
+
+def decade(x): n = floor(log10(x)); return n if mant(x) < 3 else n + 1
+
 
 mm = 1e-3
 a = {}
@@ -61,4 +68,9 @@ a["fy7-13-L2-09"] = (mm / 400) * sin(th2) / 2 * 1e9          # λ = d sin θ_2 /
 # figure spectrum-q: L = 1,00 m, red edge (700 nm) of the first-order spectrum read at 17,8 cm
 th = atan(0.178 / 1.00)
 a["fy7-13-L2-10"] = 1e-3 / (700e-9 / sin(th))                # N = 1 mm : d = 250,2 lines/mm
+# fy7-13-L1-10 (order of magnitude, multiple choice, no printed key): Δy = λ L : d, λ = 633 nm, d = 0,20 mm, L = 2,0 m (R1, R2)
+ref = 633e-9 * 2.0 / 0.20e-3; lo = 633e-9 * 1.5 / 0.20e-3; hi = 633e-9 * 2.5 / 0.20e-3   # 6,3 mm; 4,7...7,9 mm
+assert decade(lo) == decade(ref) == decade(hi) == -2 and not 2.5 <= mant(ref) < 3.5
+# distractors: d read as 0,20 m -> 6,3e-6 (10^-5); d = 2,0 mm -> 6,3e-4 (10^-3); λ = 633 µm -> 6,3 m (10^1)
+assert (decade(633e-9 * 2.0 / 0.20), decade(633e-9 * 2.0 / 2.0e-3), decade(633e-6 * 2.0 / 0.20e-3)) == (-5, -3, 1)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

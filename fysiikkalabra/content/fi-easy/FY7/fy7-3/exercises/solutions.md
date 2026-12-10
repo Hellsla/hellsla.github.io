@@ -73,6 +73,23 @@
 **Vastaus:** noin $310$ kertaa. Vastauksessa on kaksi merkitsevää numeroa, koska virrassa $2{,}0\,\text{A}$ ja etäisyydessä $2{,}0\,\text{cm}$ on kaksi.
 **Järkevyys:** Käämin kenttä $6{,}3\,\text{mT}$ on noin $130$-kertainen Maan kenttään $50\,\mu\text{T}$ verrattuna. Johtimen kenttä $20\,\mu\text{T}$ on noin $40\,\%$ Maan kentästä. Käämi keskittää virran moneen kierrokseen. Siksi sen kenttä on paljon voimakkaampi kuin yhden johtimen kenttä samalla virralla.
 
+## fy7-3-L1-09
+**Kysytty:** magneettivuon tiheyden $B$ suuruusluokka käämin sisällä teslaa.
+**Periaate:** Pitkän käämin sisällä kenttä on lähes sama joka paikassa. Sen suuruus on $B = \mu_0 \tfrac{N I}{l}$. Suuruusluokkaa arvioidessa riittää, että kerroin ja kymmenpotenssi ovat oikein. Kerroin alle noin $3$ jää samaan kymmenpotenssiin. Kerroin yli noin $3$ siirtää seuraavaan.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkalla laskulla.
+
+**Oletukset.** Kierrosluku $N = 500$, pituus $l = 0{,}25\,\text{m}$ ja virta $I = 2{,}0\,\text{A}$ on annettu. Vakio $\mu_0 = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$ on oppitunnin arvo. Käämi on pitkä paksuuteensa verrattuna, joten kaava pätee käämin sisällä.
+
+**Kaava symbolein.** $B = \mu_0 \dfrac{N I}{l}$.
+
+**Arvio päässä.** $\mu_0 \approx 1 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$ ja $\dfrac{N I}{l} = \dfrac{500 \cdot 2\,\text{A}}{0{,}25\,\text{m}} = 4000\,\tfrac{\text{A}}{\text{m}}$. Tulos on $B \approx 4 \cdot 10^{-3}\,\text{T}$, eli noin $10^{-3}\ldots10^{-2}\,\text{T}$. Tarkka lasku ratkaisee.
+
+**Tarkempi lasku.** $B = \dfrac{\mu_0 \cdot 1000\,\text{A}}{0{,}25\,\text{m}}$, eli $B \approx 5{,}0 \cdot 10^{-3}\,\text{T}$. Kerroin $5{,}0$ on yli $3$, joten suuruusluokka on $10^{-2}\,\text{T}$.
+
+**Vastaus:** $10^{-2}\,\text{T}$.
+
+**Järkevyys:** Kierroksilla $450\ldots550$ ja pituudella $0{,}23\ldots0{,}28\,\text{m}$ tulos on $4{,}0\ldots6{,}0\,\text{mT}$. Suuruusluokka on aina sama. Luku on järkevä: se on noin sata kertaa Maan magneettikenttä $50\,\mu\text{T}$. Pieni käämi, jossa kulkee muutaman ampeerin virta, tekee sellaisen kentän.
+
 ## fy7-3-L2-01
 **Annettu:** tavoitekenttä $B = 20\,\text{mT}$, kierroksia $N = 1200$, pituus $l = 0{,}30\,\text{m}$; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
 **Kysytty:** käämin virta $I$ ampeereina
