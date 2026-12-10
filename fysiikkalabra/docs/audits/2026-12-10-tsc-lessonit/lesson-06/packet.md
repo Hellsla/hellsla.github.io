@@ -4,6 +4,8 @@ You review the whole page `transatlantic-lesson-6.html` (source `jaksot/transatl
 
 Screenshots: `after-390-NN.png` and `after-1280-NN.png` in this folder (consecutive 1800 px tiles of the whole page with every closed box opened).
 
+Round 2: fixes since round 1 (reports `*-round1.md` in this folder): both figures redrawn with larger type and a vertical layout; ex5 now has one dependent variable; sol-ex4 check wording; sol-ex3 states the braking assumption. Read the round-1 reports to see what was asked.
+
 Report format: first line VERDICT: PASS or FAIL, then findings Major / Minor with the block id and one line of evidence each. Science: every number, formula and model solution. Pedagogy: can a 16-19-year-old finish the proposal in the 45 min work part, is the scoped/over-ambitious comparison clear, are the model solutions complete. Visual/editorial: screenshots, the two figures, tables, English, spelling. Write your report to the file named in your task.
 
 ---
@@ -89,7 +91,7 @@ A research question makes it small. It names one thing you change and one thing 
 | Weak question | What is wrong | Stronger question |
 |---|---|---|
 | How can we make a good habitat? | It names no measurement and no user. | How does the wall material change how fast a cup of warm water cools in $10\,\text{min}$? |
-| Does AI make mission control better? | “Better” has no number. | When does a fixed threshold detect a faulty sensor in a given data set, and when does it raise a false alarm? |
+| Does AI make mission control better? | “Better” has no number. | How many of $10$ injected faults in a given data set does a fixed threshold find? |
 | Build a rover that saves people. | It is an order, not a question, and “saves” cannot be measured. | How many collisions does a slow rover have in $10$ runs for each of three distance thresholds? |
 
 ## [teksti] variables: Variables and a fair test
@@ -362,7 +364,7 @@ $$\begin{aligned}s_1&=0.30\,\text{m/s}\cdot 0.10\,\text{s}\\&=0.030\,\text{m}=3.
 
 ## [teksti] : 
 
-Answer: (a) $3.0\,\text{cm}$ and $6.0\,\text{cm}$. (b) “If I double the speed from $0.30\,\text{m/s}$ to $0.60\,\text{m/s}$, the stopping distance will grow by at least $3.0\,\text{cm}$, because the distance before the rover reacts alone grows from $3.0\,\text{cm}$ to $6.0\,\text{cm}$.” (c) A growth of less than $3.0\,\text{cm}$ would show it wrong, because the distance after the reaction does not get smaller at a higher speed. Check: the numbers are small, a few centimetres, which a ruler can show.
+Answer: (a) $3.0\,\text{cm}$ and $6.0\,\text{cm}$. (b) “If I double the speed from $0.30\,\text{m/s}$ to $0.60\,\text{m/s}$, the stopping distance will grow by at least $3.0\,\text{cm}$, because the distance before the rover reacts alone grows from $3.0\,\text{cm}$ to $6.0\,\text{cm}$.” (c) A growth of less than $3.0\,\text{cm}$ would show it wrong, because, if the rover brakes the same way at both speeds, the distance after the reaction does not get smaller at a higher speed. Check: the numbers are small, a few centimetres, which a ruler can show.
 
 
 ## [teksti] ex4: Exercise 4 · Level 2
@@ -385,7 +387,7 @@ $$\begin{aligned}\text{runs}&=4\cdot 3\cdot 3=36\\\text{rounds}&=\frac{36}{4}=9\
 
 ## [teksti] : 
 
-Answer: (a) $36$ runs. (b) $9$ rounds. (c) $90\,\text{min}$. (d) No, $90\,\text{min}$ is more than $55\,\text{min}$. (e) Keep one thickness: $4\cdot 1\cdot 3=12$ runs, which is $3$ rounds and $30\,\text{min}$, so it fits. Another cut works too if the time is $55\,\text{min}$ or less. Check: three fewer thickness settings cut the time to a third, as expected. Do not cut the repeats to one: then you cannot say how far the result can be trusted.
+Answer: (a) $36$ runs. (b) $9$ rounds. (c) $90\,\text{min}$. (d) No, $90\,\text{min}$ is more than $55\,\text{min}$. (e) Keep one thickness: $4\cdot 1\cdot 3=12$ runs, which is $3$ rounds and $30\,\text{min}$, so it fits. Another cut works too if the time is $55\,\text{min}$ or less. Check: two fewer thickness settings cut the time to a third, as expected. Do not cut the repeats to one: then you cannot say how far the result can be trusted.
 
 
 ## [teksti] ex5: Exercise 5 · Level 3
@@ -403,7 +405,7 @@ Given: one sentence of an over-ambitious proposal. Asked: reasons, a question, t
 
 ## [teksti] : 
 
-Answer: (a) “Keeps the whole base safe” has no measurement, and “runs mission control” is many systems at once. (b) “How many of $10$ injected faults in a given data set does a fixed threshold find, and how many false alarms does it raise, for three thresholds?” (c) Independent: the threshold ($3$ settings). Dependent: the number of faults found and the number of false alarms. Controlled: the data set and the injected faults. (d) For example: “With the best threshold at least $8$ of the $10$ faults are found and at most $2$ false alarms are raised.” The numbers are a choice of the team, and they must be set before the test. Check: with three settings and one data set the test takes minutes, so it fits in $55\,\text{min}$. Other good answers exist if they pass the scope check.
+Answer: (a) “Keeps the whole base safe” has no measurement, and “runs mission control” is many systems at once. (b) “How many of $10$ injected faults in a given data set does a fixed threshold find, for each of three thresholds?” (c) Independent: the threshold ($3$ settings). Dependent: the number of faults found, one measure. Controlled: the data set and the injected faults. (d) For example: “With the best threshold at least $8$ of the $10$ faults are found.” The number is a choice of the team, and it must be set before the test. A fuller study would also count false alarms, but one measure keeps the first version small. Check: with three settings and one data set the test takes minutes, so it fits in $55\,\text{min}$. Other good answers exist if they pass the scope check.
 
 
 ## [teksti] ex6: Exercise 6 · Level 3
