@@ -1,18 +1,26 @@
-VERDICT: FAIL
+VERDICT: PASS
 
-# Lesson 4 visual review (390 and 1280 px)
+# Lesson 4 visual review, round 2 (390 and 1280 px)
 
 ## Findings
-1. [Major] team-of-teams.svg: the label "one international team" is clipped on the right at both 390 and 1280 px (reads "one international tea"). It also sits close to "Florida team" and reads as part of the Florida side, not as the label of the mixed group below the line. Fix: widen the foreignObject or centre the label under the mixed group, and put it on its own line well clear of "Florida team".
-2. [Major] time-gap.svg: the label "15:00 in Finland = 08:00 in Florida" is clipped to "15:00 in Finland = 08" at both widths. This is the figure's key message and the caption restates it, but the figure alone is wrong. Fix: widen the foreignObject to the viewBox edge, shorten it, or put it on two lines.
-3. [Major] time-gap.svg: the dashed connector crosses the tick label "12" on the Finland strip. Fix: route the connector so it clears the label, or move the tick labels above the strip.
-4. [Minor] time-gap.svg: the Florida strip has no tick labels, so the 08:00 box cannot be read from the figure. Add 0/6/12/18/24 or labels "$15{:}00$" and "$08{:}00$" at the boxes.
-5. [Minor] Both figures: labels are 20–24 px in a 640-wide viewBox, which is about 12 px at 390 px. Tick labels are small. Enlarge them when the figure is fixed.
-6. [Minor] Clock times in prose and tasks ("15:30 Finland time", "08:30") are plain text, while the figure uses LaTeX with `{:}`. Use one notation.
+1. [Minor] team-of-teams.svg: the label "international team" sits to the right of the mixed group and just under "Florida team", so it can still be read as belonging to the Florida side. The viewBox allows moving it under the mixed group (x about 270-470, y about 275). It is no longer clipped, so this is polish.
+2. [Minor] time-gap.svg: the tick labels on the Finland strip ("12", "15", "18") are close together. The 08 label on the Florida strip is next to the "6" but still legible. Optional: drop "12" and "18" on the shifted strip.
+3. [Minor] Task card at 390 px: "write two sentences about them (6 min)." breaks after the opening bracket, leaving "(" at the end of the line. Use a non-breaking space or an unbreakable group around "(6 min)".
+4. [Minor] Figure type is about 13-14 px at 390 px (viewBox 640): readable, but tick labels are on the lower limit.
+
+## Round 1 findings and their fate
+- R1-1 (clipped "one international team"): fixed, nothing is cut off; the "one" is dropped. The proximity to "Florida team" remains, now as Minor 1.
+- R1-2 (clipped "15:00 in Finland = 08:00 in Florida"): fixed, the whole line shows at both widths, centred below the strips.
+- R1-3 (connector crossing tick label "12"): fixed, the dashed line runs clear of the labels.
+- R1-4 (Florida strip without ticks): fixed, 0/6/8/12/18/24 are shown and 08 sits at the pink box.
+- R1-5 (small labels): improved, labels are larger; remaining remark is Minor 4.
+- R1-6 (plain clock times in prose): the visible prose now uses LaTeX durations (for example 15 min, 6 min). The figure labels keep the colon form; no mix seen on the captures.
 
 ## Checked
-- Own captures at 390 and 1280 px of both figures (fig0, fig1), and the existing full-page shots at 390 and 1280. No horizontal overflow (scrollWidth equals the viewport). Tables, strip cards and closed solution boxes look orderly in the full-page shots; I did not open them at reading resolution. Alt text is present and describes the figures, but it cannot say that the labels are cut. Figures sit after the text they explain. Palette: navy for Finland and pink for Florida, consistent. No names or logos.
-- Not checked: stage-by-stage view and opened solutions at readable resolution.
+- Own captures at device scale 2 of both figures (fig 1 team-of-teams, fig 2 time-gap) at 390 and 1280 px; both read cleanly, nothing clipped or overlapping.
+- Full page at 390 px with all details opened: opening, essential question, objectives, activity cards, key concepts, vocabulary, role table, Book Club tables and Challenge read at reading resolution (two crops); no horizontal overflow at 390 or 1280 (scrollWidth equals the viewport) .
+- Not opened one by one: the long solution boxes further down the page, only skimmed as part of the opened full-page capture.
+- Alt text and captions are present and match the figures; palette is consistent (navy Finland, pink Florida).
 
 ## Scores
-illustrations 2 · typography 4 · English 4 · accessibility 4
+illustrations 4 · typography 4 · English 4 · accessibility 4

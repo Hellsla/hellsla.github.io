@@ -125,7 +125,7 @@
       "type": "vertailu",
       "id": "compare",
       "title": "Ahjo and the Garage compared",
-      "lead": "Both are places where students make things. Look for what is the same and what is different. Press the buttons to show one column or both.",
+      "lead": "Read the two columns. What is the same and what is different? Use the frame “Both … , but Ahjo … while the Garage …” in your two sentences. Press the buttons to show one column or both.",
       "head": [
         "Ahjo (Finland)",
         "The Garage (Orlando)"
@@ -309,6 +309,11 @@
           "Book Club I",
           "Your reading group in class.",
           "The same: Book Club I is local."
+        ],
+        [
+          "What you hand in",
+          "Your introduction card and your team list, as your teacher asks.",
+          "The same, through your school's own channel."
         ]
       ]
     },
@@ -499,7 +504,7 @@
       "id": "challenge",
       "text": [
         "Challenge: write your team's first project idea and the editorial responsibilities. Use one page and clear English.",
-        "Do the challenge as the result of steps 3 and 4; finish it before the next lesson if you need more time ($10\\,\\text{min}$). The idea is preliminary: you choose your Mission Project in Lesson 6, and you may change it then. A Mission Project is one of four: Moon and Mars Startups, Satellite Challenge, Disaster Response with Ground Robots and Simulations, or AI-Assisted Mission Control."
+        "Do the challenge as the result of steps 3 to 5; finish it before the next lesson if you need more time ($10\\,\\text{min}$). The idea is preliminary: you choose your Mission Project in Lesson 6, and you may change it then. A Mission Project is one of four: Moon and Mars Startups, Satellite Challenge, Disaster Response with Ground Robots and Simulations, or AI-Assisted Mission Control."
       ],
       "title": "Challenge: your team's first plan"
     },

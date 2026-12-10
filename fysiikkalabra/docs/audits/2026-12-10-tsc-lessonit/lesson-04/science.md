@@ -1,18 +1,25 @@
-VERDICT: FAIL
-Source: jaksot/transatlantic/lessons/lesson-04.json (science, maths and factual review, 2026-12-10)
+VERDICT: PASS
+Source: jaksot/transatlantic/lessons/lesson-04.json (science, maths and factual review, round 2, 2026-12-10)
 
-## Findings
+## Blocking
+None.
 
-1. **Major (A, invented claim about a partner).** The `compare` row "What guides the work" goes beyond the Mission Control page, but its note says "Sources: … (Mission Control page)". The Garage cell, "Student-driven innovation and entrepreneurship", is not in jakso.json. Entrepreneurship is the Finnish school's profile in the blueprint (§1), not something said about the Garage. The Ahjo cell, "Experimental physics and an engineering approach: a claim needs a measurement", is also not on the Mission Control page. Row 1 has a smaller overreach: the Garage is "The way Pluris Academy works", but jakso.json says only "At Pluris the idea is called the Garage". Fix: use only the Mission Control wording ("the teacher guides by asking questions"; "physics meets building, measuring and testing"), or drop the row.
-2. **Minor (A).** Exercise 6(b) gives the wrong main cause. NASA's values come from GM and the mean radius (Earth 6371 km, the same value as the task). The tabulated g is below GM/R² (Earth 9.82, Mars 3.73) because the planet rotates, and the Moon's 1.62 is a rounded 1.624. That is why all three computed speeds come out low. "g is rounded … radii are rounded" is mostly wrong for Earth (9.81 is not 9.820 rounded) and for the radii. The sentence about a round, non-rotating world is correct.
-3. **Minor (A).** In the vocabulary, "Verne's vision … came before real rockets" is false: gunpowder and Congreve rockets existed before 1865. Fix: "before real spaceflight" or "before space rockets".
-4. **Minor (B).** In `clock`, "for a few weeks twice a year the gap is six hours": in autumn it is one week (2027: 31 Oct to 7 Nov), and in spring two to three weeks (2027: 14 to 28 Mar). The text never says that the winter gap is also 7 h (UTC+2 and UTC−5). Suggest: "for one to three weeks in March and about one week around the start of November".
-5. **Minor (B).** "Florida on UTC−4" holds for Orlando, but the western panhandle is on Central time. Suggest "Orlando (Florida)".
-6. **Minor (B).** The Exercise 6 task says a launch "must reach the escape speed". This holds only with no engine after launch. The solution's rocket/gun sentence is correct, but the condition belongs in the task: "a launch with no engine after it (like a gun shot)".
+## Polish
+- Exercise 6 task: "must reach the escape speed" does not say what for ("to leave the world for good"). The solution's principle says it. Reaching the Moon in Verne's story needs a little less than Earth's escape speed, so this is a simplification at the right level (C). Optional: "... must reach the escape speed to leave the world, ...".
+- Book Club table: "The speed needed to leave a planet" also covers the Moon. "a world" would match Exercise 6.
 
-## Checked, correct
-- Time arithmetic: (+3)−(−4) = 7 h; 15:30 → 08:30; 12:00 → 19:00; exit 16:00 → 09:00. Figure 2 boxes are at exactly 15 h and 8 h (22.5 px/h).
-- Exercise 6: 2gR = 1.250·10⁸, 5.628·10⁶ and 2.515·10⁷ m²/s². The speeds are 11.18, 2.372 and 5.015 km/s, giving 11.2, 2.37 and 5.02 to three significant figures, as stated. They differ from NASA's 11.186, 2.38 and 5.03 by 0.05 %, 0.32 % and 0.29 % ("about 0.5 %" holds). Earth/Moon is 4.7. The energy derivation, the cancelling of m and the statement that air is ignored are all correct. The values match Lesson 2, and the NASA figures match the fact sheets.
-- Clock-change dates: EU 31 Oct 2027 and US 7 Nov 2027 are both Sundays.
-- Lesson times add up (15/45/15 = 75 min). Mission names, Lesson 6/7/9/13 references, editorial roles and the warm-water rule all match the blueprint and jakso.json. The lesson makes no promise about the trip, the publication or experts.
-- All six exercises and the check questions have complete model solutions.
+## Round 1 findings and their fate
+1. **Ahjo/Garage table (A): fixed.** Every cell now comes from jakso.json. Garage row 1 is "the class is a workshop … the teacher guides by asking questions" (line 123). Garage row 2 is "invent, build, test and present" (line 123). Ahjo row 1 is "a makerspace where physics meets building, measuring and testing" (line 124). Ahjo row 2 is the Ahjo sentence on line 75. "Pluris Academy … in Orlando" is on line 432. The "What guides the work" row is gone. The note's source claim is now true.
+2. **Exercise 6(b) cause (A): fixed.** The tabulated g is below GM/R² (Earth 9.82, Moon 1.624, Mars 3.728), and NASA uses GM and the mean radius. I recomputed from NASA's GM: 11.186, 2.376 and 5.027 km/s. All three computed speeds are low (11.18, 2.372 and 5.015), as the text says. "Within about 0.5 %" holds (0.05, 0.32 and 0.29 %). "Exact for a round, non-rotating world" is correct.
+3. **"before real rockets" (A): fixed.** It now reads "before real spaceflight".
+4. **Six-hour weeks and winter gap (B): fixed.** Spring is 2–3 weeks (2026: 21 days; 2027–2029: 14 days) and autumn is always 7 days, so "one to three weeks twice a year" is correct. The winter offsets UTC+2/UTC−5 and the 7 h gap are now stated.
+5. **Florida time zone (B): fixed.** The text now says "Orlando, Florida on UTC−4" and adds that the west of Florida is in another time zone. Exercise 1 gives UTC−4 as data, which is acceptable.
+6. **Exercise 6 condition (B): fixed.** The task now reads "gets all its speed at the start, with no engine after it", and the solution's rocket/gun check still agrees with it.
+
+No new errors came in with the changes.
+
+## Checked
+- Time: (+3)−(−4) = 7 h; 15:30 → 08:30; 12:00 → 19:00; exit 16:00 → 09:00. The card example and Figure 2 (15:00/08:00) agree with the stated gap.
+- Exercise 6 recomputed in Python. 2gR = 1.250·10⁸, 5.628·10⁶ and 2.515·10⁷ m²/s². v = 11.2, 2.37 and 5.02 km/s to three significant figures. Earth/Moon = 4.7, matching "four to five times". The energy derivation and the cancelling of m are correct.
+- Minutes: input 6+5+4 = 15, work 4+8+4+10+4+15 = 45, wrap-up 10 + check 5 = 15, total 75. The challenge (10 min) and the exercises (15 min) are labelled as after-lesson work.
+- Exercises 1–5 and the check answers are correct and have complete model solutions. The warm-water safety rule is kept.

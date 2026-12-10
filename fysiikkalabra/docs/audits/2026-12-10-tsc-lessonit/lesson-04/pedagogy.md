@@ -1,23 +1,28 @@
-# Lesson 4 pedagogy review
+# Lesson 4 pedagogy review (round 2)
 
-VERDICT: FAIL
+VERDICT: PASS
 
-Reviewed from lesson-04.json against LESSON_TEMPLATE.md and blueprint row 4 (15/45/15; Book Club I at most 15 min; asynchronous route required). I did not open the screenshots.
+Read from lesson-04.json (not the screenshots) against LESSON_TEMPLATE.md and blueprint row 4. No blocking problem is left. The findings below are polish.
 
-## Major
-1. **The 45-minute Work block cannot be done in 45 minutes.** The listed steps already add up to 45 (10+5+10+5+15). They leave no time for reading the safety list, the prediction, writing the introduction card (3-5 sentences, read aloud), or the challenge (a one-page plan with five steps). The introductions step also has to cover the writing, the call and two questions in 10 min. Either move the challenge and card to the Wrap-up or homework with honest times, or cut content. Exercises 1-6 appear in no time budget. Exercise 6 (escape speed, three worlds, a derivation and a data comparison) is about 15 min alone.
-2. **The asynchronous route is incomplete.** The routes table covers only introductions and shared research questions. Forming the team, the editorial set-up and Book Club I have no asynchronous version. "Each team comments for two days" cannot be done inside a 45-minute lesson, and the page does not say what is done in class and what happens afterwards. Add one row per Work step with a time, and say what the student hands in.
-3. **Objective 2 is not taught or checked.** The objective is to name two things Ahjo and the Garage have in common and one difference. The task actually set is "which habit would you borrow ... two sentences with because". The Input task line says "compare", and the "in common" answer is already given in the table note. Align the task with the objective (for example, "write one thing they share and one difference"). Add a frame for it. Remove the disclosure from the note, or move the note after the student's attempt.
-4. **The Wrap-up is crowded.** The Mission Log (10 min) and the check (5 min) are exactly the 15 min. The challenge and the exercises are not placed anywhere, so the students and the teacher cannot tell what is required and what is optional. Label the exercises "homework or extra", or put them in the schedule.
+## Findings
+1. **The challenge refers to the wrong steps.** It says "the result of steps 3 and 4" (the work list numbers team forming and brainstorm). Its steps also ask for a role per member, and roles are chosen in step 5. Say "steps 3 to 5". Student feedback to expect: confusion over where the roles come from.
+2. **The Ahjo/Garage block still partly discloses the objective-2 answer.** Its lead says "Both are places where students make things", which is the "in common" answer. Move that to after the task, or drop it. The task itself now matches the objective (one thing in common, one difference). It has no sentence frame; add "Both … . The difference is that … ." (this is the same fix as round 1).
+3. **The asynchronous route has no hand-in.** The table lists what is done, but not what the student gives the teacher at the end of the lesson. Add one line, for example "hand in your card and your table".
+4. **The Prepare step is tight at 4 min.** It covers the safety list, three guesses and a 3-5 sentence card read aloud. This is feasible if the safety list is read quickly. If it fails in the pilot, move the guesses to the preparation at home.
+5. **Exercise 6 is physics rather than English or teamwork.** It is labelled optional and timed at 15 min, which is enough. The "gun" idea is introduced in the Book Club table, so the earlier concern is mostly gone.
 
-## Minor
-5. The prediction ("write three guesses before you meet") sits after the Work list and after the routes table. Move it before the introductions and state that it takes 2 min. The safety list should come before the introduction card, and it does, but the prediction should come before both.
-6. The Book Club needs about an hour of reading beforehand. The page says so, but the lesson's own time budget does not. The required preparation should appear in the lesson overview. The Book Club has no asynchronous or fallback option for a student who has not read.
-7. The introduction frame asks for "[age]", which fits poorly with the no-private-details rule and adds nothing. Use "I am a student in [town]" or drop the age. The model sentence uses "I am 17".
-8. The scaffolding frames are good, but the table is long. Mark three "starter" frames (suggest, agree, disagree) for weaker English. Exercise 3 asks for three sentences with the frames and is a good practice task. Consider a frame for asking for repetition ("Could you say that again, please?"), which the live route needs.
-9. Exercise 6 is Level 3 and is physics rather than English or teamwork. It is valid and its solution is clear, but it needs a time and an "optional extension" label. The "Check" line mentions a "gun" without having introduced the energy idea for students who have not met it.
-10. The time-gap text says "UTC+3 ... UTC-4" for spring to autumn. The course runs in winter as well. Add one line: in winter the gap is still seven hours (+2 and -5), apart from the changeover weeks.
-11. The editorial step (5 min) lists five decisions, including the magazine name and visual identity. State that only roles and a first topic list are required today.
+## Round 1 findings and their fate
+1. Work block over budget: **fixed.** Steps are 4+8+4+10+4+15 = 45 min, with a prepare step; the challenge, exercises and Mission Log are placed after the Work block with times.
+2. Asynchronous route incomplete: **mostly fixed.** There is a row for each step, including team forming, editorial and Book Club (local). The hand-in is missing (finding 3).
+3. Objective 2 not taught: **mostly fixed.** The task is rewritten to match; the frame and the lead disclosure remain (finding 2).
+4. Crowded Wrap-up and unplaced exercises: **fixed.** The exercises are "practice after the lesson", Exercise 6 is optional, and the challenge has a time.
+5. Prediction position: **fixed.** The "Predict first" block comes before the routes and the introductions, with an "I guess that" frame and a marking step afterwards.
+6. Book Club preparation: **fixed.** The reading is stated (about an hour at most), and there is a fallback for a student who has not read.
+7. Age in the introduction frame: **fixed.** The frame now uses name, interest and topic.
+8. Frames: **fixed.** A repetition frame was added. The starter-frame marking is not done, but this is optional.
+9. Exercise 6 label: **fixed** (optional, 15 min).
+10. Winter gap: **fixed.** The page states UTC+2/-5 and a gap of seven hours, with the changeover weeks.
+11. Editorial scope: **fixed.** "Today you only need roles and a first list of topics."
 
 ## Good
-Exercise levels run 1-3 and every exercise has a worked model answer (symbols, units and a check). The exit check is short and matches the objectives (time gap, plain English, comparable test). The challenge criteria are concrete. No names, promises or data collection. The English is clear.
+The prediction can be argued about before the evidence. The exercises run Level 1-3 with worked model answers. The exit check matches the objectives. The safety text is clear and no private data is collected.
