@@ -1,0 +1,7 @@
+# Esitys: Funktio + LLM + Agentit + Harness (työjono 74.1)
+
+Opettaja 2026-12-10 koordinaattorin chatissa: "tämän voisi nyt lisätä esityksiini" (Esitykset-sivu, ruukkilab.fi/esitykset).
+
+`lahde/` on esityksen lähde: 18 kalvoa (Slides-artifactin tiedostot: `deck.json` kalvojen järjestys, `deck.css` tyylit, `slides/*.html` kalvot, puhujamuistiinpanot `<aside>`-osissa). Artifact: https://claude.ai/artifact/PQrUuNAUCJv8EzqqGFPg8Z. `vertailu-ta-slides.json` on opettajan toimittama toinen, animoitu HTML-esitys (15 kalvoa) vertailuksi; ei käytetä sellaisenaan.
+
+Tehtävä (työntekijä): muunna esitys Esitykset-sivun kalvopohjaan (`assets/shared/esitykset/kalvot.css` + `kalvot.js`, katso `kielitietoinen-fysiikan-opetus.html` ja `reflective-education-in-the-ai-era.html` mallina), suomeksi ja englanniksi (opettajan sääntö: esitykset fi ja en), vaiheittain paljastuvat kohdat, animoidut kuviot (pyyntö ja tulos kulkevat, suora hakee paikkansa, palkit kasvavat), kuvat piirretty SVG:nä, ei kolmansien osapuolten pyyntöjä (fontit sivuston omasta vendor/fonts), Ruukkilabran ilme. Lisää rivi `index.html`:ään (lyhyt otsikko ja lyhyt kuvaus, fi ja en). Alkuperäiset lähteet kalvojen alalaidassa; lähdeviitteet on kirjoitettu muistista: tarkista ne, jos pääset lähteeseen, tai merkitse README:hen tarkistamattomiksi. Ei mainintaa UNIDIRin esityksestä (opettaja 2026-12-10: lähdedia pois, käytä alkuperäisiä lähteitä).
