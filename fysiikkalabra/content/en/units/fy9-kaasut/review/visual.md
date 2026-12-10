@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4022a6c4d47e4c89
+CONTENT-HASH: 30524f2e33e29239
+
+Re-review (delta) of the new tasks s10 and s11 only, against the rebuilt previews.
 
 ## Blocking
-(none)
+- none.
 
 ## Polish
-- [Minor] s9 solution, CONVERSIONS — the three chains are aligned at their own `=` signs, so one row starts left of the other two; harmless (carried).
-- [Minor] fig `rengas` — bar labels "Δp = 230" and "Δp = 185" have no unit inside the figure; the axis carries it (carried).
-- [Minor] fig `kartta` — "1st law" against "first law" in the text; use "first law" in both (carried).
+- [Minor] s10 b / s11 b Substitution — some numbers are substituted without units and the s11 b `\tfrac` unit differs from the slash form elsewhere; optional.
+- [Minor] s10 b reasonableness — "1,7-kertainen" breaks at the hyphen at 360 px; no fix needed.
 
 ## Checked
-- Round 4 delta: rendered the s8 solution (card opened, every box open) from the built page at 390 px and 360 px, and opened the part b steps block at both widths.
-- The SUBSTITUTION row for k is now split into the fraction line and "= 0.25 kPa/K". Every row fits inside its white box at 390 px and 360 px, with nothing clipped.
-- A programmatic check of the s8 solution found no KaTeX element beyond the card edge. There is no horizontal page overflow (the document is exactly as wide as the viewport).
-- Units are LaTeX with thin spaces. Part b reads in order: given, find, principle, reading the graph, formula, conversions, substitution, answer, reasonableness.
-- The rest of the page is unchanged since the last PASS, so the earlier checks of the figures, the opening and the other solutions carry over. I did not reopen them this round.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- preview/en/fy9-kaasut.html opened with Playwright chromium at 360, 390, 768 and 1280 px (all hints, model answers, rubrics open); s10 and s11 screenshots read at 360 px (strips); no horizontal overflow, nothing clipped, no stray markup.
+- Verified fixes: en s11 c now `\rho_\text{sea}` throughout; the rewritten fi-easy short sentences and the new fi-easy s11 sentence render cleanly; fi s10 c text read in the page source.

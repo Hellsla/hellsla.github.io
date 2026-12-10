@@ -2,6 +2,14 @@
 Each solution starts from the force diagram where forces act: the positive direction is the motion's (or up); g = 9,81 m/s².
 Prints {id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json
+import math
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+
+
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 
 g = 9.81
 a = {}
@@ -43,4 +51,9 @@ a["fy4-4-L1-10"] = 3.0 / 6.0                         # m_A = ΣF / a = 0,50 kg
 m_A = 3.0 / 6.0                                      # m_A = ΣF1 / a1 = 0,50 kg (A: 3,0 N, 6,0 m/s²)
 a["fy4-4-L2-09"] = 2.4 / m_A                         # a = ΣF / m_A = 4,8 m/s²
 
+# fy4-4-L2-10 (order of magnitude, multiple choice, reasons, no printed key): F = m (v / t), m = 400 t, v = 80 km/h, t = 50...70 s (R1, R2)
+ref = 4.0e5 * (80 / 3.6) / 60; lo = 4.0e5 * (80 / 3.6) / 70; hi = 4.0e5 * (80 / 3.6) / 50   # 1,48e5 N; 1,27e5 ... 1,78e5 N
+assert decade(lo) == decade(ref) == decade(hi) == 5 and not 2.5 <= mant(ref) < 3.5
+# the wrong choices: tonnes left as kg, 400 t as 4e4 kg, km/h not converted
+assert [decade(x) for x in (400 * (80 / 3.6) / 60, 4.0e4 * (80 / 3.6) / 60, 4.0e5 * 80 / 60)] == [2, 4, 6]
 print(json.dumps(a))

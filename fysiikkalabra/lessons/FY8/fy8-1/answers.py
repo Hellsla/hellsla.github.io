@@ -51,4 +51,18 @@ a["fy8-1-L2-09"] = c / f0B * 1e9                           # λ0 = c/f0 = 427,5 
 lam0 = 539e-9                                              # example reading 16.11.2026: electrons still at 538 nm, none at 540 nm -> λ0 = 539 nm
 f0s = c / lam0                                             # f0 = c/λ0 = 5,562e14 Hz
 a["fy8-1-L2-10"] = h * f0s / e                             # threshold photon energy h f0 = 3,7e-19... = 2,3006 eV -> 2,3 eV (sodium W = 2,3 eV in the simulation)
+def _oom_fy8_1_L2_11():
+    import math
+    h, c, e, me = 6.626e-34, 2.998e8, 1.602e-19, 9.109e-31
+    mant = lambda x: x / 10 ** math.floor(math.log10(x))
+    decade = lambda x: math.floor(math.log10(x)) + (1 if mant(x) >= 3 else 0)
+    # fy8-1-L2-11 (order of magnitude): sunlight 700 W/m², photons of 550 nm: N = P/(hc/λ) = 1,94e21 1/s (R1: mantissa 1,94 is not in 2,5...3,5)
+    ref = 700 / (h * c / 550e-9)
+    lo, hi = 600 / (h * c / 500e-9), 800 / (h * c / 600e-9)    # defensible P 600...800 W/m², λ 500...600 nm: 1,5e21 ... 2,4e21 (R2)
+    assert decade(lo) == decade(ref) == decade(hi) == 21 and not 2.5 <= mant(ref) < 3.5
+    # the wrong choices: eV not converted -> 3,1e2 (decade 3); per cm² -> 1,9e17; λ = 550e-6 m -> 1,9e24
+    assert [decade(x) for x in (700 / 2.25, ref / 1e4, 700 / (h * c / 550e-6))] == [3, 17, 24]
+
+
+_oom_fy8_1_L2_11()   # order-of-magnitude guards R1/R2: no printed key
 print(json.dumps({k: (round(v, 8) if abs(v) >= 1e-3 else float(f"{v:.6g}")) for k, v in a.items()}))

@@ -3,6 +3,13 @@ Uniformly accelerated motion on a line: a = Δv/Δt, v = v₀ + a t, x = x₀ + 
 Prints {id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json, math
 
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+
+
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
+
 g = 9.81
 a = {}
 # Level 1: one formula, values given
@@ -49,4 +56,9 @@ a["fy4-2-L3-05"] = round(float(b7 ** 2 / (2 * -k7)), 2)   # turning point v = 0:
 # MAFY lookup: free fall on Jupiter, g = 24,79 m/s² from the MAFY table (Aurinkokunta); h = ½ g t² -> t = √(2h/g)
 a["fy4-2-L1-09"] = math.sqrt(2 * 20 / 24.79)          # 1,27 s
 
+# fy4-2-L1-10 (order of magnitude, multiple choice, no printed key): s = v t / 2 with v = 70 m/s, t = 22...28 s (R1, R2)
+ref = 70 * 25 / 2; lo = 70 * 22 / 2; hi = 70 * 28 / 2   # 875 m; 770...980 m
+assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5
+# the wrong choices: a read as a distance (2,8 m: 10^0), v read as a distance (70 m), v instead of a in s = a t^2 / 2 (2,2e4 m)
+assert [decade(x) for x in (70 / 25, 70, 0.5 * 70 * 25 ** 2)] == [0, 2, 4]
 print(json.dumps(a))

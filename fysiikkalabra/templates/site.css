@@ -2826,3 +2826,52 @@ details.opt[open],details.theory-box[open],details.prior[open],details.level[ope
 .kr-fig .kr-credit-more{margin:.1rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
 .kr-fig .kr-credit-more>summary{cursor:pointer;display:inline-block;padding:.5rem 0;min-height:40px;color:var(--ink-2);text-decoration:underline}
 .kr-fig .kr-credit-more>p{margin:.2rem 0 .4rem}
+
+/* The lesson template of the local courses (71.8b, B 351–B 355; scripts/jaksot.py "stages", templates/jakso-vaiheet.js): a stage bar,
+   one section per stage, closed boxes for what is read on demand, cards for steps and exercises. One page, all stages, as an FY
+   lesson. The theme is these four values (Kiviruukki's from kr-theme; another course sets them in its own block). */
+main:has(.jk-stagebar){--jk-main:var(--kr-navy,var(--accent-deep));--jk-accent:var(--kr-pink,var(--accent));--jk-soft:var(--kr-pink-soft,var(--accent-soft));--jk-tint:var(--bg-tint)}
+.jk-stagebar{margin:.9rem 0 0;padding:.5rem 0;background:var(--bg,#fff);border-bottom:1px solid var(--line)}
+.jk-stagebar.jk-js{position:sticky;top:0;z-index:30}
+.jk-stagebar .jk-chips{list-style:none;margin:0;padding:0;max-width:none;display:flex;flex-wrap:wrap;gap:.4rem}
+.jk-chips a{display:inline-flex;align-items:center;gap:.45rem;min-height:40px;padding:0 .9rem 0 .35rem;border:1.5px solid var(--line);border-radius:999px;font:700 var(--fs-ui) var(--ahjo-head,var(--sans));color:var(--jk-main);text-decoration:none}
+.jk-chips a:hover{background:var(--jk-soft)}
+.jk-chips b,.jk-stage-n{display:inline-grid;place-items:center;flex:none;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--jk-tint);font:900 .9375rem var(--ahjo-head,var(--sans));color:var(--jk-main)}
+.jk-chips a[aria-current]{background:var(--jk-main);border-color:var(--jk-main);color:#fff}
+.jk-chips a[aria-current] b{background:var(--jk-accent);color:var(--jk-main)}
+.jk-phone{display:none;width:100%;min-height:44px;border:1.5px solid var(--jk-main);border-radius:999px;background:#fff;font:700 var(--fs-ui) var(--ahjo-head,var(--sans));color:var(--jk-main);cursor:pointer}
+@media (max-width:699.98px){
+  .jk-js .jk-chips{display:none}.jk-js.jk-open .jk-chips{display:flex;flex-direction:column;margin-top:.5rem}.jk-js .jk-phone{display:block}
+}
+.jk-stage{margin:0;scroll-margin-top:var(--sticky-top)}
+.jk-stage>h2{display:flex;align-items:center;gap:.6rem;margin:2.4rem 0 1rem;padding-top:.8rem;border-top:1px solid var(--line);font-size:1.5rem;scroll-margin-top:var(--sticky-top)}
+.jk-stage>h2::before{display:none}
+.jk-stage-n{background:var(--jk-accent)}
+.jk-stage .jk-blk{margin:0 0 1.5rem}
+.jk-stage .jk-blk>h3{margin:1.1rem 0 .4rem}
+.jk-stage .jk-blk[id],.jk-more[id],.jk-task{scroll-margin-top:var(--sticky-top)}
+.jk-why{max-width:44rem;padding:.9rem 1.1rem;border-left:5px solid var(--jk-accent);border-radius:0 14px 14px 0;background:var(--jk-soft)}
+.jk-why>h3{margin:0 0 .2rem;font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase}
+.jk-why>p{margin:0;font:700 1.1rem/1.45 var(--ahjo-head,var(--sans));color:var(--jk-main)}
+.jk-open{display:grid;gap:1rem;margin:1rem 0 1.5rem;align-items:start}
+.jk-open .kr-fig{margin:0;max-width:none}
+.jk-goals{border:1px solid var(--line);border-radius:14px;padding:.1rem 1.1rem 1rem;background:#fff}
+.jk-goals .jk-blk{margin:0}.jk-goals .jk-blk>h3{margin:.9rem 0 .2rem}
+.jk-pair{display:grid;gap:1rem;margin:0 0 1.5rem}
+.jk-pair>.jk-blk{margin:0;padding:.1rem 1rem 1rem;border:1px solid var(--line);border-radius:14px;background:#fff}
+.kr-team .kr-steps.jk-strip{list-style:none;padding:0;margin:.6rem 0 1.2rem;max-width:none;display:grid;gap:.6rem;counter-reset:jk}
+.jk-strip li{position:relative;margin:0;padding:.7rem .9rem .7rem 3.4rem;min-height:3.4rem;border:1.5px solid var(--jk-main);border-radius:14px;background:#fff;font-size:var(--fs-inner);line-height:1.45;counter-increment:jk}
+.jk-strip li+li{margin-top:0}
+.jk-strip li::before{content:counter(jk);position:absolute;left:.9rem;top:.7rem;display:inline-grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--jk-accent);color:var(--jk-main);font:900 1rem var(--ahjo-head,var(--sans))}
+.kr-team .jk-phases>p,.kr-team .jk-phases>.ahjo-sec-lead{max-width:44rem}
+.jk-more{max-width:44rem;margin:.8rem 0;border:1px solid var(--line);border-radius:14px;background:var(--jk-tint)}
+.jk-more>summary{gap:.6rem;min-height:46px;padding:.4rem 1rem;font:700 var(--fs-ui) var(--ahjo-head,var(--sans));color:var(--jk-main)}
+.jk-more-body{padding:0 1rem 1rem}.jk-more-body>:first-child{margin-top:0}.jk-more-body>:last-child{margin-bottom:0}
+.jk-cnt{display:inline-grid;place-items:center;flex:none;margin-left:auto;min-width:1.7rem;height:1.7rem;padding:0 .4rem;border-radius:999px;background:#fff;font:700 .875rem var(--ahjo-head,var(--sans))}
+.jk-task{max-width:44rem;margin:1rem 0;padding:.1rem 1.1rem 1rem;border:1px solid var(--line);border-radius:14px;background:#fff}
+.jk-task>.jk-blk{margin:0}.jk-task>.jk-blk>h3{margin:.9rem 0 .3rem}
+.jk-task .kr-open{margin:.8rem 0 0;border-bottom:0}
+@media (min-width:700px){.jk-phone{display:none!important}.jk-pair,.jk-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.jk-open{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.kr-team .kr-steps.jk-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media print{.jk-stagebar{display:none}.jk-more>.jk-more-body{display:block!important;content-visibility:visible}.jk-more::details-content{content-visibility:visible;display:block;height:auto}}
+@media (max-width:699.98px){.jk-task{padding:.1rem 0 1rem;border-left:0;border-right:0;border-radius:0}.jk-task .kr-open-body{padding-left:.2rem}}   /* a phone: the card has no side frame, so a long formula in a solution keeps the whole column */

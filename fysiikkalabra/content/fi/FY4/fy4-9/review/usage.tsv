@@ -1,0 +1,2 @@
+date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
+2026-12-10T10:05Z	fy4-9	FY4	orchestrator	orchestrate	claude-sonnet-5-5		session	2	46299652	386	140560	45810201	348505	373975	163	17721	136		11.9624	transcript	b4db86280e03

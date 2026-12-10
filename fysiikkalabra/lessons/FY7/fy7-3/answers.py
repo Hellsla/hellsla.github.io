@@ -3,6 +3,10 @@ Straight long wire B = mu0 I / (2 pi r); long coil (inside, away from the ends) 
 Fields of several wires add as vectors (here along one line, so with signs). Prints {exercise id: number} as JSON."""
 import json, math
 
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 mu0 = 4 * math.pi * 1e-7                       # Vs/(Am)
 wire = lambda I, r: mu0 * I / (2 * math.pi * r)   # T
 coil = lambda N, I, l: mu0 * N * I / l             # T
@@ -48,4 +52,8 @@ a["fy7-3-L3-05"] = coil(N_s, 6.0 / R_w, N_s * 0.55e-3) * 1e3   # I = U/R = 2,31 
 a["fy7-3-L2-09"] = 2.5e-3 * 0.250 / mu0
 # L2-10 (figure fy7-3/wire-graph-task): B = 60 uT read at r = 2,0 cm: I = 2 pi r B / mu0 = 6,0 A
 a["fy7-3-L2-10"] = 2 * math.pi * 0.020 * 60e-6 / mu0
+# fy7-3-L1-09 (order-of-magnitude task, no printed key): reference and defensible extremes (R1, R2)
+ref = coil(500, 2.0, 0.25); lo = coil(450, 2.0, 0.28); hi = coil(550, 2.0, 0.23)   # 5,03 mT; 4,0...6,0 mT
+assert decade(lo) == decade(ref) == decade(hi) == -2 and not 2.5 <= mant(ref) < 3.5
+assert decade(mu0 * 2.0) == -6 and decade(coil(500, 2.0, 25)) == -4 and decade(coil(500, 2.0, 0.0025)) == 0   # the three wrong options: N/l missing 2,5e-6, 25 m 5,0e-5, 0,25 cm 0,50 T
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

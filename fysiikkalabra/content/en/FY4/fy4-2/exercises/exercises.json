@@ -131,6 +131,37 @@
       "hints": [
         "The value is found in the MAFY table under *Aurinkokunta* (the Solar System)."
       ]
+    },
+    {
+      "id": "fy4-2-L1-10",
+      "level": 1,
+      "text": "A passenger plane accelerates uniformly from rest along the runway to $70\\,\\text{m/s}$ in about $25\\,\\text{s}$ and then takes off. Estimate in your head the order of magnitude of the distance the plane travels along the runway during the take-off run.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{0}\\,\\text{m}$",
+          "feedback": "This comes from reading the acceleration, $a = 70\\,\\text{m/s} : 25\\,\\text{s} \\approx 2.8\\,\\text{m/s}^2$, as a distance. Over $10\\,\\text{m}$ the plane would reach only $v \\approx 7.5\\,\\text{m/s}$, not $70\\,\\text{m/s}$."
+        },
+        {
+          "text": "$10^{2}\\,\\text{m}$",
+          "feedback": "This comes from reading the speed, $70$, as a distance. Speed tells the distance per second, and the average speed over the whole run is $35\\,\\text{m/s}$: in $25\\,\\text{s}$ the distance is $35\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx 875\\,\\text{m}$, not $70\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{3}\\,\\text{m}$",
+          "feedback": "Correct: the average speed in uniform acceleration is $\\tfrac{1}{2}(0 + 70\\,\\text{m/s}) = 35\\,\\text{m/s}$, so $s = 35\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx 875\\,\\text{m}$, hundreds of metres, almost a kilometre.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{m}$",
+          "feedback": "This comes from putting the speed in place of the acceleration in $s = \\tfrac{1}{2}at^2$: $\\tfrac{1}{2} \\cdot 70 \\cdot 25^2 \\approx 2.2\\cdot10^{4}\\,\\text{m}$. The formula needs the acceleration $a = v : t \\approx 2.8\\,\\text{m/s}^2$, and the runway would be $22\\,\\text{km}$ long."
+        }
+      ]
     }
   ],
   "level2": [

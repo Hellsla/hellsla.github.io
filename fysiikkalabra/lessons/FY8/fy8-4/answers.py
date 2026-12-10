@@ -48,4 +48,18 @@ a["fy8-4-L1-09"] = h / 546e-9 / 1e-27              # green line read from fy8-2/
 a["fy8-4-L2-09"] = (-3.0 - (-8.0)) * e / c / 1e-27  # fy8-3/levels-task, E3 = -3,0 eV -> E1 = -8,0 eV: E = 5,0 eV = 8,01e-19 J, p = E/c = 2,672e-27 -> 2,67 (10⁻²⁷ kg·m/s)
 m_e_c2 = 0.511e6 * e                                # MAFY Hiukkasten ominaisuuksia: electron rest mass 0,511 MeV/c² -> rest energy 8,187e-14 J
 a["fy8-4-L1-10"] = (h * c / 0.0711e-9) / m_e_c2 * 100   # photon 0,0711 nm: E = 2,794e-15 J = 17,44 keV; E / (m_e c²) = 3,413 %
+def _oom_fy8_4_L1_11():
+    import math
+    h, c, e, me = 6.626e-34, 2.998e8, 1.602e-19, 9.109e-31
+    mant = lambda x: x / 10 ** math.floor(math.log10(x))
+    decade = lambda x: math.floor(math.log10(x)) + (1 if mant(x) >= 3 else 0)
+    # fy8-4-L1-11 (order of magnitude): photon of 550 nm: p = h/λ = 1,2e-27 kg m/s (R1: mantissa 1,2 is not in 2,5...3,5)
+    ref = h / 550e-9
+    lo, hi = h / 600e-9, h / 500e-9                           # defensible λ 500...600 nm: 1,1e-27 ... 1,3e-27 (R2)
+    assert decade(lo) == decade(ref) == decade(hi) == -27 and not 2.5 <= mant(ref) < 3.5
+    # the wrong choices: λ in µm -> 1,2e-30; energy hc/λ instead of momentum -> 3,6e-19; E in eV divided by c -> 7,5e-9
+    assert [decade(x) for x in (h / 550e-6, h * c / 550e-9, 2.25 / c)] == [-30, -18, -8]
+
+
+_oom_fy8_4_L1_11()   # order-of-magnitude guards R1/R2: no printed key
 print(json.dumps({k: float(f"{v:.6g}") for k, v in a.items()}))

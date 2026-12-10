@@ -317,6 +317,57 @@
    "answer": "Henkilövaaka mittaa tukivoimaa, joka on vapaassa pudotuksessa nolla, vaikka massa ei muutu. Massa saadaan tunnetusta voimasta ja mitatusta liikkeen muutoksesta: $m = \\dfrac{F\\,\\Delta t}{\\Delta v}$.",
    "unit": "",
    "tolerance": 0.02
+  },
+  {
+   "id": "fy4-9-L2-10",
+   "level": 2,
+   "text": "Hyppäät noin $1{,}0\\,\\text{m}$:n korkeudelta kovalle lattialle ja pysähdyt jalat jäykkinä noin $0{,}05\\,\\text{s}$:ssa. Massasi on $70\\,\\text{kg}$, ja ilmanvastus jätetään huomiotta. Arvioi ensin päässä, minkä suuruusluokan keskimääräinen kokonaisvoima pysäyttää sinut.",
+   "kind": [
+    "model",
+    "reasoning"
+   ],
+   "answer": "$10^{4}\\,\\text{N}$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "$10^{2}\\,\\text{N}$",
+     "feedback": "Tämä syntyy, jos pysähtymisaika luetaan viideksi sekunniksi, $\\Delta t = 5\\,\\text{s}$: $F = 310\\,\\text{kg}\\cdot\\text{m/s} : 5\\,\\text{s} \\approx 62\\,\\text{N}$. Pysähtymisaika on $0{,}05\\,\\text{s}$, sata kertaa lyhyempi."
+    },
+    {
+     "text": "$10^{3}\\,\\text{N}$",
+     "feedback": "Tämä syntyy, jos pysähtymisaika luetaan puoleksi sekunniksi, $\\Delta t = 0{,}5\\,\\text{s}$: $F \\approx 310 : 0{,}5 \\approx 620\\,\\text{N}$. Pysähtymisaika on $0{,}05\\,\\text{s}$, kymmenen kertaa lyhyempi."
+    },
+    {
+     "text": "$10^{4}\\,\\text{N}$",
+     "feedback": "Oikein: nopeus on $v = \\sqrt{2gh} \\approx 4{,}4\\,\\text{m/s}$, liikemäärä $p = mv \\approx 310\\,\\text{kg}\\cdot\\text{m/s}$ ja $F \\approx 6{,}2\\cdot10^{3}\\,\\text{N}$. Kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{4}\\,\\text{N}$.",
+     "correct": true
+    },
+    {
+     "text": "$10^{5}\\,\\text{N}$",
+     "feedback": "Tämä syntyy, jos pysähtymisaika luetaan viideksi millisekunniksi, $\\Delta t = 0{,}005\\,\\text{s}$: $F = 310 : 0{,}005 \\approx 6{,}2\\cdot10^{4}\\,\\text{N}$. Aika on kymmenen kertaa liian lyhyt, ja voima tulee kymmenkertaiseksi."
+    }
+   ],
+   "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+   "reasons": [
+    {
+     "text": "Putoamisnopeus on $v = \\sqrt{2gh}$, liikemäärä $p = mv$ ja keskimääräinen voima $F = \\Delta p : \\Delta t$.",
+     "feedback": "Oikein: $v \\approx 4{,}4\\,\\text{m/s}$, $p \\approx 310\\,\\text{kg}\\cdot\\text{m/s}$ ja $F \\approx 6{,}2\\cdot10^{3}\\,\\text{N}$, joten suuruusluokka on $10^{4}\\,\\text{N}$.",
+     "correct": true
+    },
+    {
+     "text": "Voima on massa kertaa putoamisnopeus, $F = mv \\approx 310\\,\\text{N}$.",
+     "feedback": "Tulo $mv$ on liikemäärä, jonka yksikkö on $\\text{kg}\\cdot\\text{m/s}$, ei newton. Voimaan tarvitaan aika: $F = \\Delta p : \\Delta t \\approx 6{,}2\\cdot10^{3}\\,\\text{N}$."
+    },
+    {
+     "text": "Pysäyttävä voima on painovoima, $F = mg \\approx 690\\,\\text{N}$, koska putoamisen aikana vaikuttaa vain painovoima.",
+     "feedback": "Painovoima vaikuttaa koko ajan, mutta pysähtyessä nopeus muuttuu arvosta $4{,}4\\,\\text{m/s}$ nollaan ajassa $0{,}05\\,\\text{s}$. Kiihtyvyys on noin $89\\,\\text{m/s}^2$ ja $ma \\approx 6{,}2\\cdot10^{3}\\,\\text{N}$, noin yhdeksän kertaa paino."
+    },
+    {
+     "text": "Pysähtymisaika ei vaikuta voimaan, koska nopeus on sama, vaikka pysähtyisi kuinka nopeasti.",
+     "feedback": "Aika vaikuttaa: sama liikemäärä $310\\,\\text{kg}\\cdot\\text{m/s}$ pysähtyy ajassa $0{,}5\\,\\text{s}$ voimalla $620\\,\\text{N}$ mutta ajassa $0{,}05\\,\\text{s}$ voimalla $6{,}2\\cdot10^{3}\\,\\text{N}$. Siksi polvien koukistus suojaa."
+    }
+   ]
   }
  ],
  "level3": [

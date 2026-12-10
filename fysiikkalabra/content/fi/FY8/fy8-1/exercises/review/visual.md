@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 30e34ca50690ea4b
-SCOPE: delta numbers,reflow from 97d829bbb8dbda03 base 4b05399
+CONTENT-HASH: 71e5a2e80bf99d92
+SCOPE: delta added-exercise from 30e34ca50690ea4b base 80871a5bf658
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta (8g, Kaava step of solutions.md only). Rendered every Kaava block of the exercise solutions at 390 px (own Playwright capture, `?ratkaisut=1`, all boxes open; the packet's shots are 1280 px only): no clipping, scrollWidth 390, equals signs aligned in one column, one equation per row, symbols and units unchanged. Also contact captures of the 1280 px open-exercises set from screenshot.py.
+- Delta: the added exercise fy8-1-L2-11, in the 1280 px open-exercise captures (L2 parts 15-16: task card with answer and solution open, Kysytty to Järkevyys). The kaava/estimate rows align and the 3 mmol comparison renders.
+- Read the exercise JSON (choices, reasons, feedback) and solutions.md section. All numbers carry LaTeX units, decimal comma, \cdot, one equation per row with aligned equals signs, answer boxed, sanity block set apart. No horizontal overflow or clipping seen. Set numbering and level placement unchanged. Not re-reviewed: the other exercises (unchanged).
 
 ## Scores
-illustrations 5 · typography  · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
