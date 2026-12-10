@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f341f3b768cc86fe
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 22cfd6b61729f0ac base 64d4935
+CONTENT-HASH: 78488c1f4619e0b4
+SCOPE: delta added-exercise from f341f3b768cc86fe base 267855b7335a
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- fy8-10-L1-10 — good opener for E = mc^2; the solution could add the link 1 u = 931,5 MeV/c^2 as the lesson gives it (it does so in the reasonableness: fine).
 
 ## Checked
-- Delta: the Kaava step of the solutions now runs basic law, then derived formula, then symbolic simplification, and the substitution uses the last symbolic form, as CLAUDE.md "Start from the basic principle and derive" asks.
-- Each chain ends in the same formula as before the change, so the substitution rows, answers and tolerances still follow from it.
-- Each Kaava step is a short aligned chain (one relation per step), a student who could not solve the task can follow it.
-- Paragraph splitting in Principle, Reading the graph and Model answer keeps one idea per paragraph and drops no reason or step.
-- Level mix, task wording and figures are untouched by the change.
+- Level 1: one formula, values given; not a repeat of L1-04 (1 g) or L1-07 (electron): a different mass, same law, and the order-of-magnitude skill is new.
+- Distractors are real slips (no square, km/s, grams); numbers consistent with the 3-rule.
+- Solution complete; the comparison with chemical bonds gives meaning.

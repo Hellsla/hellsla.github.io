@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c6a48e393b5fb533
-
-Delta review, round 2 (answers, wording): alaspäin pyöristämisen perustelu tehtävien L2-02, L3-04 ja L3-05 vastausriveillä; järkevyysrivit jaettu kohdistetuiksi riveiksi.
+CONTENT-HASH: 957fa2f6b84b8385
+SCOPE: delta added-exercise from c6a48e393b5fb533 base 267855b7335a
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- [Minor] L2-02 (13-10) ei näy missään tehtäväkaappauksessa (L2-kortti hyppää kohdasta 13-9 kohtaan 13-11), joten sen muutokset arvioitiin lähteestä; sama rakenne kuin L3-05:ssä, joka piirtyy siististi.
-- [Minor] Järkevyys-rivin loppupiste jää omalle rivilleen kaavalohkon jälkeen; piste voisi olla lohkon sisällä.
-- [Minor] Yksiköt $\tfrac{\text{Bq}}{\text{m}^3}$ näkyvät pinottuina murtolukuina juoksevassa tekstissä (koskematon teksti).
+- [Minor] fy8-13-L1-09 solution — Järkevyys chain 'ΔT = 420/(4190·70)' has no units on the numbers; add $\text{J}$, $\text{J/(kg K)}$, $\text{kg}$ for consistency.
 
 ## Checked
-- Avattu L3-1280-6 (L3-04: vastaus 58 Bq/m3, perustelu alaspäin pyöristyksestä) ja L3-1280-9 (L3-05: vastaus 2,3 h, perustelu, kohdistetut H-rivit ja epäyhtälö, mitään ei leikkaudu). Desimaalipilkku, yksiköt ja ohuet välit oikein; selkeä kieli luonnollista, termit johdonmukaisia ("enimmäisarvo", "annosrajoite").
+- fy8-13-open-exercises-1280-7 and -8 (task 13-9; question text sits at the end of capture 6, not opened): the new exercise fy8-13-L1-09 at 1280 px with its feedback and solution open (stages Oletukset, Kaava, Arvio päässä, Tarkempi lasku, Vastaus, Järkevyys), plus the preceding exercise to see the set still reads as one. No figure in the exercise. Not opened: 390 px open-solution capture (does not exist; check_layout covers it).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4d32277ff3d6470a
-SCOPE: delta numbers,reflow from 97880baad76f4e21 base 4b05399
+CONTENT-HASH: 291a74902cc94cd6
+SCOPE: delta added-exercise from 4d32277ff3d6470a base 267855b7335a
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] solutions captures — the open-solution captures exist only at 1280 px (664 px column); the new Kaava rows are short (under ~30 characters, one equation per row), so no clipping is expected at 360–390 px, and check_layout covers it. A 390 px open-solution capture would let this be seen.
-- [Minor] Kaava aligned blocks — rows of the form `E &= hf` / `c &= f\lambda` align at "=" so symbols sit right-aligned and look slightly staggered; acceptable, consistent with the other solutions.
+- [Minor] fy8-1-L2-11 solution — the rough-estimate block has no units on the constants row (acceptable); optional: none needed.
 
 ## Checked
-- Delta (solutions.md, Kaava step re-set as aligned LaTeX blocks): fy8-1-open-exercises-1280-1 (L1-01 Kaava: four rows, equals aligned, fractions clear)
-- Source of every changed Kaava block read: one equation per row, words outside maths, units and decimal comma unchanged, no red KaTeX source seen. The flattened Kaava lines in the packet diff are a diff artefact: the file holds proper aligned blocks.
+- fy8-1-open-exercises-L2-1280-15 and -16: the new exercise fy8-1-L2-11 at 1280 px with its feedback and solution open (stages Oletukset, Kaava, Arvio päässä, Tarkempi lasku, Vastaus, Järkevyys), plus the preceding exercise to see the set still reads as one. No figure in the exercise. Not opened: 390 px open-solution capture (does not exist; check_layout covers it).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
