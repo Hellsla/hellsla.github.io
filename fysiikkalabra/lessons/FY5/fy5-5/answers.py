@@ -39,4 +39,11 @@ a["fy5-5-L3-05"] = 62.0 * (9.81 - 4 * math.pi ** 2 * 6.378e6 / (6.0 * 3600) ** 2
 # Added batch (teacher 2026-11-12): figure tasks (fy5-5/planeetat)
 a["fy5-5-L1-09"] = round(85 * 3.71, -1)                                # F = m g = 315,35 N -> 3,2e2 N (m = 85 kg, two sig. figs)
 a["fy5-5-L2-09"] = 850 * 24.8 * (7.15e7 / (2 * 7.15e7)) ** 2 / 1e3   # figure: g_Jupiter = 24,8 m/s², equatorial R; probe at h = R: r = 2R, g = 6,20 m/s², F = m g = 5270 N -> 5,27 kN
+# fy5-5-L2-10 (order-of-magnitude task, no printed key): Moon g = γM/R², MAFY M = 7,346e22 kg, R = 1737 km; reference and defensible extremes (R1, R2)
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+ref = gamma * 7.346e22 / 1.737e6 ** 2; lo = gamma * 7.0e22 / 1.8e6 ** 2; hi = gamma * 7.4e22 / 1.7e6 ** 2   # 1,62; 1,44...1,71 m/s2
+assert decade(lo) == decade(ref) == decade(hi) == 0 and not 2.5 <= mant(ref) < 3.5
+# distractors: R x10 -> 10^-2, R /10 -> 10^2, R unconverted -> 10^6
+assert [decade(gamma * 7.346e22 / r ** 2) for r in (1.737e7, 1.737e5, 1737.0)] == [-2, 2, 6]
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

@@ -305,6 +305,57 @@
       "answer": 0.5,
       "unit": "s",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy5-10-L2-09",
+      "level": 2,
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "text": "Ihminen kuulee ääniä, joiden taajuus on noin $20\\,\\text{Hz}$…$20\\,\\text{kHz}$. Äänen nopeus ilmassa $20\\,{}^\\circ\\text{C}$:ssa on $343{,}4\\,\\text{m/s}$.\n\nArvioi ensin päässä, minkä suuruusluokan aallonpituus on matalimmalla kuultavalla äänellä. Sen taajuus on $20\\,\\text{Hz}$.\n\nSuuruusluokka tarkoittaa lähintä kymmenen potenssia.",
+      "answer": "$10^{1}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "Tämä on aallonpituus korkeimmalla kuultavalla äänellä: $\\lambda \\approx 1{,}7 \\cdot 10^{-2}\\,\\text{m}$. Tehtävässä kysytään matalinta ääntä. Sen aallonpituus on paljon pidempi."
+        },
+        {
+          "text": "$10^{-1}\\,\\text{m}$",
+          "feedback": "Tulos syntyy, kun taajuus jaetaan nopeudella: $20\\,\\text{Hz} : 343{,}4\\,\\text{m/s} \\approx 0{,}058$. Tämä on väärin päin, eikä sen yksikkö ole metri. Aallonpituus on nopeus jaettuna taajuudella."
+        },
+        {
+          "text": "$10^{1}\\,\\text{m}$",
+          "feedback": "Oikein: $\\lambda = v/f \\approx 17\\,\\text{m}$, eli noin kymmenen metriä.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{m}$",
+          "feedback": "Tulos syntyy, kun nopeus kerrotaan taajuudella: $\\lambda \\approx 6{,}9 \\cdot 10^{3}\\,\\text{m}$. Aallonpituus ei voi olla tuhansia metrejä huoneessa kuultavalla äänellä: kerrotulla tulolla ei ole aallonpituuden yksikköä."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Aallonpituus on nopeus jaettuna taajuudella, joten pieni taajuus antaa pitkän aallonpituuden.",
+          "feedback": "Oikein: $\\lambda = v/f$, joten kun taajuus on pieni, aallonpituus on suuri, ja matala ääni on pitkä aalto.",
+          "correct": true
+        },
+        {
+          "text": "Aallonpituus on nopeus kertaa taajuus, joten matala taajuus antaa lyhyen aallonpituuden.",
+          "feedback": "Tämä kääntää riippuvuuden: perusyhtälö $v = f\\lambda$ antaa $\\lambda = v/f$, ei $vf$. Nopeus on vakio, joten taajuuden pienentyessä aallonpituus kasvaa."
+        },
+        {
+          "text": "Matala ääni on hiljainen ja pieni, joten sen aalto on lyhyt.",
+          "feedback": "Sävelkorkeus ja voimakkuus ovat eri asioita, ja aallon koko ei riipu voimakkuudesta. Aallonpituuden määrää suhde $v/f$, ja matalalla taajuudella se on pitkä."
+        },
+        {
+          "text": "Ilmassa ääni etenee aina yhtä nopeasti, joten kaikilla taajuuksilla aallonpituus on sama.",
+          "feedback": "Nopeus on sama, mutta aallonpituus ei: $\\lambda = v/f$ muuttuu taajuuden mukana. Taajuus $20\\,\\text{Hz}$ ja $20\\,\\text{kHz}$ antavat aallonpituudet $17\\,\\text{m}$ ja $1{,}7\\,\\text{cm}$."
+        }
+      ]
     }
   ],
   "level3": [
