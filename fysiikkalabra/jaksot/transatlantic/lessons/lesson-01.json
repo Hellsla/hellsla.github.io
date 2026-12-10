@@ -149,9 +149,9 @@
       "id": "sim-timeline",
       "title": "Explore the timeline",
       "sim": "space-timeline",
-      "lead": "Press an event to open a picture, a short text and where the picture comes from. Press it again to close it.",
+      "lead": "Press an event to open a picture, a short text and where the picture comes from. Press it again to close it. Open two to compare them.",
       "howto": [
-        "Each row is one event. Press a row, or move to it with the Tab key and press Enter, to open it. Only one event is open at a time. The up and down arrow keys move between the rows."
+        "Each row is one event. Press a row, or move to it with the Tab key and press Enter, to open it. Open several events to compare them. The up and down arrow keys move between the rows."
       ],
       "model": [
         "The timeline is not drawn to scale: the rows are equally far apart, but the years are not. Photos are from NASA. Where there is no photo that could be checked at its source, the picture is a drawing made for this course, and its credit line says so."
