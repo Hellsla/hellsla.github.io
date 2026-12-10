@@ -96,6 +96,23 @@ Väitteet 2 ja 4 ovat epätosia. Energia ei kulu loppuun. Lämpöenergia kuuluu 
 **Vastaus:** $E \approx 87\,\text{MJ}$, kaksi merkitsevää numeroa kuten massassa $2{,}0\,\text{kg}$. Lämpöarvo $H = 43{,}4\,\text{MJ/kg}$ on MAFY-taulukosta (polttoaineiden lämpöarvot, bensiini); eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Karkea arvio: $40\,\text{MJ/kg} \cdot 2\,\text{kg} = 80\,\text{MJ}$, joten tulos on oikean kokoluokan. Koska $1\,\text{kWh} = 3{,}6\,\text{MJ}$, $87\,\text{MJ}$ on noin $24\,\text{kWh}$, ja bensiinin energiatiheys on suuri verrattuna esimerkiksi kuivaan puuhun, jonka lämpöarvo on MAFY-taulukon mukaan $16{,}2\,\text{MJ/kg}$.
 
+## fy2-1-L1-11
+**Kysytty:** vapautuvan kemiallisen energian $E$ suuruusluokka yksikössä $\text{J}$.
+**Periaate:** Palamisessa puun kemiallinen energia vapautuu ja muuttuu lämpöenergiaksi. Vapautuva energia on $E = Hm$. Suuruusluokkaa arvioidessa massan ei tarvitse olla tarkka. Riittää, että massa on oikeaa kymmenpotenssia ja lämpöarvo on oikeassa yksikössä.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Halkoja on $4$ ja lämpöarvo on $H = 16{,}2\,\text{MJ/kg}$ (molemmat annettu). Yhden kuivan halon massa on noin $1\,\text{kg}$. Takkaan sopiva halko on noin kyynärpään mittainen ja kämmenen levyinen. Järkevä väli on $0{,}8\ldots1{,}5\,\text{kg}$.
+
+**Kaava symbolein.** $m = 4 m_\text{halko}$ ja $E = Hm$.
+
+**Arvio päässä.** $m \approx 4\,\text{kg}$ ja $H \approx 16\,\text{MJ/kg}$. Siis $E \approx 64\,\text{MJ} \approx 6 \cdot 10^{7}\,\text{J}$. Suuruusluokka on noin $10^{8}\,\text{J}$.
+
+**Tarkempi lasku.** $m = 4 \cdot 1{,}0\,\text{kg} = 4{,}0\,\text{kg}$ ja $E = 16{,}2\,\text{MJ/kg} \cdot 4{,}0\,\text{kg}$. Tulos on $E = 64{,}8\,\text{MJ}$, eli $6{,}5 \cdot 10^{7}\,\text{J}$. Kerroin $6{,}5$ on yli $3$, joten suuruusluokka on $10^{8}\,\text{J}$.
+
+**Vastaus:** $10^{8}\,\text{J}$.
+
+**Järkevyys:** Kokeile muita massoja ($0{,}8\ldots1{,}5\,\text{kg}$ per halko). Tulos on silloin $5{,}2 \cdot 10^{7}\ldots9{,}7 \cdot 10^{7}\,\text{J}$, eli suuruusluokka on aina $10^{8}\,\text{J}$. Tulos on järkevä: $65\,\text{MJ}$ vastaa bensiiniä noin $1{,}5\,\text{kg}$, kun bensiinin lämpöarvo on $43{,}4\,\text{MJ/kg}$. Puun lämpöarvo on selvästi bensiiniä pienempi.
+
 ## fy2-1-L2-01
 **Annettu:** akusta vapautuva kemiallinen energia $E_\text{kem} = 3{,}00\,\text{kJ}$, potkulaudan ja kuljettajan liike-energia $E_\text{k} = 2150\,\text{J}$
 **Kysytty:** lämpöenergiaksi muuttuva energia $E_\text{lämpö}$ yksikössä $\text{J}$

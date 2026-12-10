@@ -125,12 +125,18 @@ try:
     nb = [{"type": "kuva", "id": "r", "file": "p.png", "width": 1, "height": 1, "alt": "A dot.", "caption": "Figure 0. A dot.", "wide": True,
            "credit": {"text": "Author, CC BY 4.0", "url": "https://example.org/dot"}},
           {"type": "kuva", "id": "k", "file": "a.svg", "alt": "A circle.", "caption": "Figure 1. A circle."},
+          {"type": "kuva", "id": "ks", "file": "a.svg", "alt": "A small circle.", "caption": "Figure 1b.", "size": "small"},
+          {"type": "kuva", "id": "km", "file": "a.svg", "alt": "A medium circle.", "caption": "Figure 1c.", "size": "medium"},
+          {"type": "kuva", "id": "kd", "file": "a.svg", "alt": "A default circle.", "caption": "Figure 1d.", "size": "default"},
           {"type": "taulukko", "id": "t", "title": "Table", "head": ["Body", "g"], "rows": [["Earth", "$9{,}81\\,\\text{m/s}^2$"], ["Moon", "$1{,}62\\,\\text{m/s}^2$"]]},
           {"type": "vertailu", "id": "v", "title": "Compare", "head": ["Earth", "Moon"], "rows": [{"label": "Gravity", "cells": [{"t": "$9{,}81$", "rel": 1}, {"t": "$1{,}62$", "rel": 0.165}]}]}]
     d2 = json.loads(src.read_text()); d2["pages"][0]["blocks"] += nb; src.write_text(json.dumps(d2, ensure_ascii=False))
     b2 = jaksot.pages(J)[0][3]
     expect("fixture: new blocks are valid", jaksot.validate() == [], jaksot.validate())
     expect("fixture: a picture is inline SVG with its alternative and caption", '<figure class="kr-fig" id="k"><div class="kr-fig-pic" role="img" aria-label="A circle."><svg viewBox' in b2 and "<figcaption>Figure 1. A circle.</figcaption>" in b2)
+    expect("fixture: kuva size small and medium add a class; default and none leave the markup as it was",
+           '<figure class="kr-fig kr-fig-small" id="ks">' in b2 and '<figure class="kr-fig kr-fig-medium" id="km">' in b2 and '<figure class="kr-fig" id="kd">' in b2)
+    expect("fixture: the size classes narrow the figure in the shared CSS", ".kr-fig-small{max-width:22.5rem}" in (ROOT / "templates" / "site.css").read_text())
     expect("fixture: a table has a head, row heads and LaTeX left as written for KaTeX", '<th scope="col">g</th>' in b2 and '<th scope="row">Moon</th><td data-label="g"><span class="kr-cell">$1{,}62\\,\\text{m/s}^2$</span></td>' in b2)
     expect("fixture: a comparison is a table (no script needed) with a bar per value", 'class="kr-table kr-cmp"' in b2 and "--rel:0.165" in b2 and '<th scope="col">Moon</th>' in b2)
     expect("fixture: a raster picture is a local file with its size, a wide class and a credit link",
@@ -138,13 +144,15 @@ try:
            and '<p class="kr-credit"><a href="https://example.org/dot" rel="external noopener" target="_blank">Author, CC BY 4.0' in b2
            and [f.name for f in jaksot.raster_files(J)] == ["p.png"])
     for name, change, part in (
-        ("a raster picture without a size", lambda d: [d["pages"][0]["blocks"][-4].pop("width")], "width and height"),
-        ("a picture of an unknown type", lambda d: d["pages"][0]["blocks"][-4].update(file="p.gif"), "an .svg, .jpg"),
-        ("a credit with an http link", lambda d: d["pages"][0]["blocks"][-4]["credit"].update(url="http://example.org"), "credit is"),
-        ("a picture with a script", lambda d: d["pages"][0]["blocks"][-3].update(file="bad.svg"), "it has a script"),
-        ("a picture that points outside", lambda d: d["pages"][0]["blocks"][-3].update(file="out.svg"), "points outside"),
-        ("a picture that is not there", lambda d: d["pages"][0]["blocks"][-3].update(file="no.svg"), "no file"),
-        ("a picture without alt", lambda d: d["pages"][0]["blocks"][-3].pop("alt"), "alt"),
+        ("a raster picture without a size", lambda d: [d["pages"][0]["blocks"][-7].pop("width")], "width and height"),
+        ("a picture of an unknown type", lambda d: d["pages"][0]["blocks"][-7].update(file="p.gif"), "an .svg, .jpg"),
+        ("a credit with an http link", lambda d: d["pages"][0]["blocks"][-7]["credit"].update(url="http://example.org"), "credit is"),
+        ("a picture with a script", lambda d: d["pages"][0]["blocks"][-6].update(file="bad.svg"), "it has a script"),
+        ("a picture that points outside", lambda d: d["pages"][0]["blocks"][-6].update(file="out.svg"), "points outside"),
+        ("a picture that is not there", lambda d: d["pages"][0]["blocks"][-6].update(file="no.svg"), "no file"),
+        ("a picture of an unknown size", lambda d: d["pages"][0]["blocks"][-6].update(size="huge"), "size is one of"),
+        ("a wide picture with a size", lambda d: d["pages"][0]["blocks"][-7].update(size="small"), "either wide or"),
+        ("a picture without alt", lambda d: d["pages"][0]["blocks"][-6].pop("alt"), "alt"),
         ("a table row of the wrong length", lambda d: d["pages"][0]["blocks"][-2]["rows"].append(["x"]), "as many cells"),
         ("a comparison with a bar over 1", lambda d: d["pages"][0]["blocks"][-1]["rows"][0]["cells"][0].update(rel=2), "rel 0..1"),
         ("a comparison with a missing cell", lambda d: d["pages"][0]["blocks"][-1]["rows"][0]["cells"].pop(), "one cell for each"),
@@ -241,6 +249,42 @@ for b in jaksot.load(tsc)["pages"][0]["blocks"]:
         html = jaksot.pages(tsc, i18n.SOURCE, {"head": ""})[0][3]
         expect(f'{b["file"]}: short line "Image: ..." and the whole credit text in a closed details', f'<p class="kr-credit">Image: {jaksot.credit_short(b["credit"])}</p>' in html
                and '<details class="kr-credit-more"><summary>Source and licence</summary>' in html and jaksot.esc(b["credit"]["text"]) in html, b["file"])
+
+# 71.8b (B 355): a lesson page with stages (TSC Lesson 2): one stage bar and a section per stage, every block in exactly one stage,
+# nothing of the content dropped, closed boxes for what is read on demand; a page without stages is drawn as before
+LESSON = "transatlantic-lesson-2.html"
+td = jaksot.load(tsc); lp = next(p for p in td["pages"] if p["file"] == LESSON)
+lhtml = next(h for n, _t, _l, h in jaksot.pages(tsc, i18n.SOURCE, {"head": ""}) if n == LESSON)
+expect("Lesson 2 has stages and the unit validates", bool(lp.get("stages")) and jaksot.validate_pages(tsc) == [], jaksot.validate_pages(tsc))
+expect("the stage bar has one chip per stage, the sections follow, the script is linked once", lhtml.count('class="jk-stagebar"') == 1
+       and lhtml.count('<section class="jk-stage"') == len(lp["stages"]) == lhtml.count('<li><a href="#s-') and lhtml.count("jakso-vaiheet.js") == 1)
+expect("the stages are Start, Learn, Investigate, Challenge, Exercises, Wrap-up (B 355)", [s["title"] for s in lp["stages"]] == ["Start", "Learn", "Investigate", "Challenge", "Exercises", "Wrap-up"])
+
+IGNORE = {"id", "type", "file", "sim", "href", "url", "class", "list_class", "from", "variant", "icon", "status", "ordered", "open", "width", "height", "size", "wide", "rel", "phase", "who", "photos", "refs"}
+def strings(x, key=""):
+    if isinstance(x, str): yield x
+    elif isinstance(x, dict):
+        for k, v in x.items():
+            if k not in IGNORE: yield from strings(v, k)
+    elif isinstance(x, list):
+        for v in x: yield from strings(v, key)
+words = [w for w in strings(lp["blocks"]) if w.strip()] + [s["title"] for s in lp["stages"]]
+missing = [w[:60] for w in words if jaksot.esc(w) not in lhtml]
+expect(f"every text of Lesson 2 ({len(words)} strings) is in the rendered page", not missing, missing[:3])
+dup = [b["id"] for b in lp["blocks"] if b.get("id") and b["type"] not in ("simulaatio", "kappale") and lhtml.count(f'id="{b["id"]}"') != 1]
+expect("a block is never shown twice", not dup, dup)
+ids_in = [b["id"] for b in lp["blocks"] if b["type"] in jaksot.SECTIONS and b.get("open") is False]
+expect("a block with open: false is a closed box with its title (and the number of its rows or items), not a section", all(re.search(rf'<details class="jk-more[^"]*" id="{i}"><summary>', lhtml) for i in ids_in) and len(ids_in) >= 5, ids_in)
+expect("an exercise and its solution are one card", lhtml.count('<article class="jk-task">') == 6 and all(f'id="sol-ex{k}"' in lhtml.split('<article class="jk-task">')[k] for k in range(1, 7)))
+expect("the pages without stages are drawn as before (no stage bar)", all("jk-stagebar" not in h for n, _t, _l, h in jaksot.pages(tsc, i18n.SOURCE, {"head": ""}) if n != LESSON))
+good = copy.deepcopy(lp)
+def bad(mut):
+    p = copy.deepcopy(good); mut(p); return jaksot._stage_problems("t", p)
+expect("a stage check: no errors for the real page", jaksot._stage_problems("t", good) == [])
+expect("a stage check: a block in no stage, in two stages, an unknown block, one stage only, a task that is not a solution",
+       bool(bad(lambda p: p["stages"][0]["blocks"].remove("question"))) and bool(bad(lambda p: p["stages"][1]["blocks"].append("question")))
+       and bool(bad(lambda p: p["stages"][0]["blocks"].append("nope"))) and bool(bad(lambda p: p.update(stages=p["stages"][:1])))
+       and bool(bad(lambda p: p["stages"][4]["blocks"][0].update(task=["ex1", "ex2"]))) and bool(bad(lambda p: p["stages"][0].update(blocks=["question", {"x": 1}]))))
 
 print("\nall jaksot tests passed" if not fails else f"\n{fails} FAILED"); sys.exit(1 if fails else 0)
 

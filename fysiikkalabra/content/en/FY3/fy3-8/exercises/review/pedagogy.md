@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 250da0413dc684b5
+CONTENT-HASH: b8de8808ed129f23
+SCOPE: delta added-exercise from 250da0413dc684b5 base 7c23a78e2fbb
 ## Blocking
 (none)
 ## Polish
-- solutions.md, model answer c) — it uses 13.2 mm for the leftover gap (1.8 mm) while the Answer line now says the lower limit is rounded up to 14 mm — add "(exact value 13.2 mm)" or leave a short note that the check uses the unrounded value; 15 mm passes either way.
+- fy3-8-L2-11 Estimate step: rounding 12e-6 to 1e-5 and 40 to 1e1 gives 1e-1 m and the solution then says the estimate fails. Teach the better method: keep the leading digit (1e-5 · 1e3 · 4e1 = 0.4 m), so the head estimate works.
+- The set already has four rail tasks (L1-09, L2-03, L3-04, now L2-11); the context is repeated, consider a bridge or pipeline for variety.
 ## Checked
-- Delta: Answer a) now gives g_min = 13.2 mm and says the lower limit is rounded up to at least 14 mm; this matches the Substitution and the "good to two figures" remark.
-- Rounding up a lower limit is physically sensible (a gap that is too small is the risk) and is taught in one sentence.
-- Part b) and the 18 mm upper limit are unchanged and consistent.
-- Part c) still gives the same verdict (15 mm lies in the range) with either value.
-- Judged from the diff and solutions.md on disk; captures not opened.
+- Choices: each distractor is a named error (ΔT left out, 4 K, α power) and numbers check (0.012, 0.048, 4.8 m).
+- Reasons: the dimension-check distractor (1/K · K is not metres) is good; the +273 for a change is a real misconception.
+- Solution: conversion km to m, formula, exact 0.48 m, extremes 0.36 to 0.60 m, sensible 1 cm per kelvin.
+- Fits the slot (linear expansion) and the Level 2 estimation skill.
+- Delta: only the added exercise judged; the rest is as passed. Captures not opened (judged from the packet's JSON and solution).

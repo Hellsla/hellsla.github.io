@@ -41,4 +41,13 @@ a["fy3-15-L3-05"] = 4190 * 38.0e3 * dT_ka / 1e6   # condenser: P_L = c·q_m·ΔT
 
 a["fy3-15-L1-09"] = 4.182 * 80 * 40 / 1000              # MAFY: c = 4,182 kJ/(kg·K); P_k = c q_m ΔT = 4,182 · 80 · 40 = 13 382 kW = 13,38 MW
 a["fy3-15-L2-09"] = 150.0 / 350.0 * 100                 # fy3-15/chain-bars: η_2 = P_2/P_1 = 150 MW / 350 MW = 0,4286 -> 42,9 %
+# fy3-15-L2-10 (order-of-magnitude task, no printed key): m = P_s·t/(ηH); reference and defensible extremes (R1, R2)
+import math
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+def coal_t(eta, H): return 200e6 * 86400 / (eta * H) / 1000   # tonnes per day
+ref = coal_t(0.400, 25e6)    # 1728 t
+lo = coal_t(0.450, 28e6)     # best efficiency, high heating value: 1371 t
+hi = coal_t(0.350, 22e6)     # poor efficiency, low heating value: 2244 t
+assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

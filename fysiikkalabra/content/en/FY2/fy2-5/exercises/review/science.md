@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: dcbba2c0d74162dd
+CONTENT-HASH: 92ce78f9ea543246
+SCOPE: delta added-exercise from dcbba2c0d74162dd base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- None.
+- content/en/FY2/fy2-5/exercises/solutions.md (fy2-5-L1-10, Closer calculation) — the extremes sentence (1250 and 2031 MJ) still sits in "Closer calculation", not in Reasonableness. — Optional: move it into Reasonableness (C; the content is right where it is).
 
 ## Checked
-- Hash dcbba2c0d74162dd at the start and the end.
-- Delta only: L3-04 intermediate rows in solutions.md (lines 224, 228) and the answers.py comment.
-- Recomputed in one script: $E_\text{hyöty} = 13\,300 \cdot 3{,}6 = 47\,880\,\text{MJ}$; pellets at 0,85: 3313,49 kg -> 3313,5 kg; at 0,70: 4023,53 kg -> 4023,5 kg; difference 710,03 kg -> 710,0 kg; oil at 0,90 with 40,6 MJ/kg: 1310,3 kg.
-- The previous Blocking item is fixed: the rows now quote the numbers that are subtracted, and 4023.5 − 3313.5 = 710.0 kg is exact.
-- answers.py: only the L3-04 comment changed (4023,5 kg, right); the computed answer (3313 kg -> 3300 kg) unchanged.
-- Answer row (3300 kg, 1300 kg, about 710 kg) unchanged and right; the 2 s.f. reason (0,85 and 17 MJ/kg) holds.
+- Hash 92ce78f9ea543246 at the start and the end. Delta judged: fy2-5-L1-10 only.
+- Previous Blocking fixed: a **Reasonableness:** paragraph now checks the result physically (about 1.6 GJ per tank; at 6 l/100 km a tank lasts 50/6·100 ≈ 830 km, "about 800 km" is right).
+- Recomputed E = HρV: 43.4 MJ/kg × 0.75 kg/l × 50 l = 1627.5 MJ → 10^3 MJ (mantissa 1.6 < 3); extremes 1250 and 2031 MJ, same decade; agrees with answers.py and the key.
+- Distractors recomputed: 5 l 163 MJ → 10^2; 500 l 1.63·10^4 MJ → 10^4; mass in grams 1.63·10^6 MJ → 10^6. Each feedback correct; exactly one option correct.
+- m = ρV (FY1 prerequisite) and E = Hm inside FY2 scope; H = 43.4 MJ/kg is MAFY's petrol LHV; 50 l tank and 0.75 kg/l realistic.
+- Solution symbolic first (E = HρV), units right, answer as a power of ten with its unit.

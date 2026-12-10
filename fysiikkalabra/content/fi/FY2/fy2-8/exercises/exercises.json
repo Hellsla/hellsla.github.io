@@ -467,6 +467,57 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy2-8-L2-12",
+      "level": 2,
+      "text": "Omakotitalo lämmitetään maakaasukattilalla. Talon lämmitykseen tarvitaan vuodessa tyypillisesti lämpöä $15\\,000\\ldots25\\,000\\,\\text{kWh}$; käytä keskimmäistä arvoa $20\\,000\\,\\text{kWh}$. Kattilan hyötysuhde on $90\\,\\%$, maakaasun lämpöarvo on $H = 47\\,\\text{MJ/kg}$ ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$. Polttoaineesta vapautuu energia $E = Hm$, ja hyötysuhde on hyödyksi käytetyn energian osuus tästä energiasta. Arvioi ensin päässä, minkä suuruusluokan massan maakaasua talo polttaa vuodessa.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{kg}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{2}\\,\\text{kg}$",
+          "feedback": "Tämä syntyy, jos lasketaan vain yhden kuukauden kulutus eli $\\tfrac{20\\,000\\,\\text{kWh}}{12}$. Silloin $m = 142\\,\\text{kg}$. Tehtävä kysyy koko vuotta, joten massa on kaksitoista kertaa suurempi."
+        },
+        {
+          "text": "$10^{3}\\,\\text{kg}$",
+          "feedback": "Oikein: lämpö $20\\,000\\,\\text{kWh} = 72\\,000\\,\\text{MJ}$, polttoaineen energia $80\\,000\\,\\text{MJ}$ (jaettuna hyötysuhteella $0{,}90$) ja massa $m = 1{,}7\\cdot10^{3}\\,\\text{kg}$, noin puolitoista tonnia.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{kg}$",
+          "feedback": "Tämä syntyy, jos muunnetaan $1\\,\\text{kWh} = 36\\,\\text{MJ}$ eikä $3{,}6\\,\\text{MJ}$. Silloin $m = \\tfrac{20\\,000 \\cdot 36\\,\\text{MJ}}{0{,}90 \\cdot 47\\,\\text{MJ/kg}} = 1{,}7\\cdot10^{4}\\,\\text{kg}$. Yksi kilowattitunti on $1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3{,}6\\cdot10^{6}\\,\\text{J}$."
+        },
+        {
+          "text": "$10^{6}\\,\\text{kg}$",
+          "feedback": "Tämä syntyy, jos $1\\,\\text{kWh}$ muunnetaan $3600\\,\\text{MJ}$:ksi, vaikka $3600$ on sekuntien määrä tunnissa ja energia on $3{,}6\\cdot10^{6}\\,\\text{J} = 3{,}6\\,\\text{MJ}$. Silloin $m = 1{,}7\\cdot10^{6}\\,\\text{kg}$, tuhat tonnia yhden talon vuodessa."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Massa on energian ja lämpöarvon tulo, $m = HE$.",
+          "feedback": "Yksiköt paljastavat virheen: $80\\,000 \\cdot 47 = 3{,}8\\cdot10^{6}$, jonka yksikkö on $\\text{MJ}^2/\\text{kg}$, ei massa. Massa saadaan jakamalla: $m = \\tfrac{E}{H}$."
+        },
+        {
+          "text": "Polttoaineen energia on lämpö jaettuna hyötysuhteella, ja massa on tämä energia jaettuna lämpöarvolla.",
+          "feedback": "Oikein: kattila hukkaa osan polttoaineen energiasta, joten polttoaineen energia on suurempi kuin tarvittava lämpö, $E = \\tfrac{E_\\text{hyöty}}{\\eta}$, ja $m = \\tfrac{E}{H}$.",
+          "correct": true
+        },
+        {
+          "text": "Kattila hukkaa energiaa, joten hyötysuhteella kerrotaan: $m = \\tfrac{\\eta E_\\text{hyöty}}{H}$.",
+          "feedback": "Näin saadaan $m = \\tfrac{0{,}90 \\cdot 72\\,000\\,\\text{MJ}}{47\\,\\text{MJ/kg}} = 1{,}4\\cdot10^{3}\\,\\text{kg}$. Se on liian vähän: kaasun energia on $64\\,800\\,\\text{MJ}$ ($1379\\,\\text{kg}$ kerrottuna lämpöarvolla) ja siitä hyötyyn menee $90\\,\\%$ eli $58\\,320\\,\\text{MJ} = 16\\,200\\,\\text{kWh}$, vähemmän kuin tarvittavat $20\\,000\\,\\text{kWh}$."
+        },
+        {
+          "text": "Kaasu on kevyttä, joten talo polttaa vuodessa vain kymmeniä kiloja.",
+          "feedback": "Esimerkiksi $50\\,\\text{kg}$ kaasua antaa energiaa $50\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 2350\\,\\text{MJ}$, josta hyötyyn menee $2115\\,\\text{MJ}$ eli $588\\,\\text{kWh}$. Se on vain noin $3\\,\\%$ tarvittavasta $20\\,000\\,\\text{kWh}$:sta. Polttoaineen energiatiheys on suuri, mutta lämmitystarve on silti paljon suurempi."
+        }
+      ]
     }
   ],
   "level3": [

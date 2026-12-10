@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 81975ac73e4cf79c
+CONTENT-HASH: d87a3f7030e364cc
+SCOPE: delta added-exercise from 81975ac73e4cf79c base 7c23a78e2fbb
 
 ## Blocking
 - none
@@ -8,7 +9,9 @@ CONTENT-HASH: 81975ac73e4cf79c
 - none
 
 ## Checked
-- Delta (removal of the prefix "Example data: "): opened stage-exercises-390-1. Layout, maths and tables intact, nothing clipped; the edited sentences read naturally without the prefix.
+- Delta: added exercise fy6-11-L1-10 (level 1); opened the last open-exercises captures of level 1 at 1280 px (single 664 px reading column: question, options with feedback, answer, full solution, reasonableness) in lesson review/shots, current for this hash.
+- The packet has no 360 px capture of the new exercise; check_layout.py at 360 px on the page (all three languages, every solution open) passed, so I judged the 664 px column captures for typography and language.
+- Formulas (powers of ten, units upright with thin space, fractions, aligned rows, : for division), order principle, estimate, exact calculation, answer, reasonableness: render cleanly. The set still reads as one.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

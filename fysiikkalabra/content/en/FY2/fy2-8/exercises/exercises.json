@@ -467,6 +467,57 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy2-8-L2-12",
+      "level": 2,
+      "text": "A detached house is heated with a natural gas boiler. A year of heating typically needs $15\\,000\\ldots25\\,000\\,\\text{kWh}$ of heat; use the middle value $20\\,000\\,\\text{kWh}$. The boiler's efficiency is $90\\,\\%$, the heating value of natural gas is $H = 47\\,\\text{MJ/kg}$ and $1\\,\\text{kWh} = 3.6\\,\\text{MJ}$. The fuel releases the energy $E = Hm$, and the efficiency is the share of this energy that is used as heat. First estimate in your head the order of magnitude of the mass of natural gas the house burns in a year.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{kg}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{2}\\,\\text{kg}$",
+          "feedback": "This comes from calculating only one month of consumption, $\\tfrac{20\\,000\\,\\text{kWh}}{12}$. Then $m = 142\\,\\text{kg}$. The task asks for the whole year, so the mass is twelve times larger."
+        },
+        {
+          "text": "$10^{3}\\,\\text{kg}$",
+          "feedback": "Correct: heat $20\\,000\\,\\text{kWh} = 72\\,000\\,\\text{MJ}$, fuel energy $80\\,000\\,\\text{MJ}$ (divided by the efficiency $0.90$) and mass $m = 1.7\\cdot10^{3}\\,\\text{kg}$, about one and a half tonnes.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{kg}$",
+          "feedback": "This comes from converting $1\\,\\text{kWh} = 36\\,\\text{MJ}$ instead of $3.6\\,\\text{MJ}$. Then $m = \\tfrac{20\\,000 \\cdot 36\\,\\text{MJ}}{0.90 \\cdot 47\\,\\text{MJ/kg}} = 1.7\\cdot10^{4}\\,\\text{kg}$. One kilowatt-hour is $1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3.6\\cdot10^{6}\\,\\text{J}$."
+        },
+        {
+          "text": "$10^{6}\\,\\text{kg}$",
+          "feedback": "This comes from converting $1\\,\\text{kWh}$ to $3600\\,\\text{MJ}$, although $3600$ is the number of seconds in an hour and the energy is $3.6\\cdot10^{6}\\,\\text{J} = 3.6\\,\\text{MJ}$. Then $m = 1.7\\cdot10^{6}\\,\\text{kg}$, a thousand tonnes for one house in a year."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "The mass is the product of the energy and the heating value, $m = HE$.",
+          "feedback": "The units reveal the error: $80\\,000 \\cdot 47 = 3.8\\cdot10^{6}$ with the unit $\\text{MJ}^2/\\text{kg}$, not a mass. The mass is found by dividing: $m = \\tfrac{E}{H}$."
+        },
+        {
+          "text": "The fuel's energy is the heat divided by the efficiency, and the mass is this energy divided by the heating value.",
+          "feedback": "Correct: the boiler wastes part of the fuel's energy, so the fuel's energy is larger than the heat needed, $E = \\tfrac{E_\\text{useful}}{\\eta}$, and $m = \\tfrac{E}{H}$.",
+          "correct": true
+        },
+        {
+          "text": "The boiler wastes energy, so we multiply by the efficiency: $m = \\tfrac{\\eta E_\\text{useful}}{H}$.",
+          "feedback": "This gives $m = \\tfrac{0.90 \\cdot 72\\,000\\,\\text{MJ}}{47\\,\\text{MJ/kg}} = 1.4\\cdot10^{3}\\,\\text{kg}$. It is too little: the gas's energy is $64\\,800\\,\\text{MJ}$ ($1379\\,\\text{kg}$ times the heating value), of which $90\\,\\%$ is used, $58\\,320\\,\\text{MJ} = 16\\,200\\,\\text{kWh}$, less than the $20\\,000\\,\\text{kWh}$ needed."
+        },
+        {
+          "text": "Gas is light, so the house burns only tens of kilograms in a year.",
+          "feedback": "For example $50\\,\\text{kg}$ of gas gives the energy $50\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 2350\\,\\text{MJ}$, of which $2115\\,\\text{MJ}$, or $588\\,\\text{kWh}$, is used. That is only about $3\\,\\%$ of the $20\\,000\\,\\text{kWh}$ needed. A fuel's energy density is large, but the heating need is much larger still."
+        }
+      ]
     }
   ],
   "level3": [

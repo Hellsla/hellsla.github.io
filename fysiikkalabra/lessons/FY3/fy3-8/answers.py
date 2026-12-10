@@ -49,4 +49,10 @@ v_teksti = 91 / dt_meri                                      # with the page tex
 a["fy3-8-L2-10"] = 2.0e-4 * 1000 * 0.30 * 1000               # part c: Δh = γ h₀ ΔT = 2,0e-4 1/K · 1000 m · 0,30 K = 0,060 m = 60 mm
 suhde_meri = 2.0e-4 * 0.30                                   # relative change γ ΔT = 6,0e-5 = 0,0060 %
 dh_lampo = 115.8 / 3                                         # source: one third of the rise is thermal expansion: 38,6 mm -> 39 mm (same order as 60 mm)
+# fy3-8-L2-11 (order-of-magnitude task, no printed key): Δl = α l_0 ΔT, steel line 1 km, winter-summer ΔT about 40 K; reference and defensible extremes (R1, R2)
+import math
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+ref = a_teras * 1000 * 40; lo = a_teras * 1000 * 30; hi = a_teras * 1000 * 50   # 0,48 m; 0,36...0,60 m (ΔT 30...50 K; l_0 = 1000 m exact)
+assert decade(lo) == decade(ref) == decade(hi) == 0 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

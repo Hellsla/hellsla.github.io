@@ -2,6 +2,7 @@
 Energy balance of an isolated system: E_alussa = E_lopussa, with every energy form counted (mechanical, thermal, chemical, radiant,
 electrical, nuclear). Prints {id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json
+import math
 
 a = {}
 # Level 1: one formula, values given
@@ -31,4 +32,10 @@ a["fy2-1-L3-04"] = 100 * (290 + 100 + 80) / (380 + 290 + 230 + 120 + 100 + 80)  
 # (per resident: 1200 PJ = 1,2e9 GJ over 5,5e6 people = 218 GJ; c) replace > 470 - 1200/3 = 70 PJ, shown in the solution)
 a["fy2-1-L3-05"] = (5.00 - 0.80) + (0.80 - 0.64) + (0.64 - 0.56) + (0.56 - 0.14)   # thermal per step 4,20+0,16+0,08+0,42 = 4,86 MJ
 # fy2-1-L3-03 is answered in words (forms in a nuclear plant, where the other two thirds go): no number
+# fy2-1-L1-11 (order-of-magnitude task, no printed key): reference and defensible extremes (R1, R2)
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+H = 16.2e6                                           # dry wood: MAFY (Polttoaineiden LHV-lämpöarvoja) H = 16,2 MJ/kg (given)
+ref = H * 4 * 1.0; lo = H * 4 * 0.8; hi = H * 4 * 1.5   # 4 logs of 1,0 kg: 64,8 MJ; 51,8...97,2 MJ (log 0,8...1,5 kg)
+assert decade(lo) == decade(ref) == decade(hi) == 8 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
