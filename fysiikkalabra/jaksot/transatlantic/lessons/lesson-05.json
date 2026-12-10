@@ -756,7 +756,7 @@
     {
      "type": "teksti",
      "text": [
-      "Answer: (a) $U=0.782\\,\\text{V}$ and $\\vartheta=28.2\\,{}^\\circ\\text{C}$; (b) $0.49\\,\\text{K}$. The reading and the reference have three significant figures, and (b) has two because the slope $10\\,\\text{mV}$ has two. A change of $1\\,{}^\\circ\\text{C}$ is a change of $1\\,\\text{K}$. Check: $28\\,{}^\\circ\\text{C}$ is a warm room or a sensor held in the hand, and a resolution of about half a degree is typical for a simple logger."
+      "Answer: (a) $U=0.782\\,\\text{V}$ and $\\vartheta=28.2\\,{}^\\circ\\text{C}$; (b) $0.49\\,\\text{K}$. The data have three significant figures and the slope of the sensor is taken as exact, so (a) has three; (b) is $0.489\\,\\text{K}$, shown as $0.49\\,\\text{K}$ because a resolution needs no more. A change of $1\\,{}^\\circ\\text{C}$ is a change of $1\\,\\text{K}$. Check: $28\\,{}^\\circ\\text{C}$ is a warm room or a sensor held in the hand, and a resolution of about half a degree is typical for a simple logger."
      ]
     }
    ]
