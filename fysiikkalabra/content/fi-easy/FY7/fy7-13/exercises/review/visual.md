@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a952234140fa9baa
+CONTENT-HASH: d1feea81070e5c4e
+SCOPE: delta added-exercise from a952234140fa9baa base 267855b7335a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy7-13-L2-09 (13-18) figure — scale ticks between the 20 cm labels are unlabelled and the 70 cm reading is by eye (the solution states the ±1 cm tolerance); optional: none needed.
+- [Minor] solutions.md Tarkempi lasku — rounding threshold "yli 3,5" differs from "yli 3" used in the other chapters' order-of-magnitude tasks; use one rule across FY7. Also "$\Delta y$:" as a chain label reads oddly; write "$\Delta y = \dfrac{...}{...}$".
 
 ## Checked
-- assets/pics/fy7/fy7-13-setup-q.webp (the changed figure) and its rendered form in fy7-13-open-exercises-L2-1280-9 and -10 (task 13-18: laser, grating, screen scale -80…80 cm, L = 1,20 m labelled in LaTeX, five points, arrows; legible, nothing clipped).
-- fy7-13-open-exercises-L2-1280-8 (surrounding layout of the neighbouring task, units and decimal commas intact).
-- Delta: the two `exact: true` flags change no wording or layout; no text change to read.
+- Delta: new order-of-magnitude exercise L1-10 (options, solution), captures fy7-13-open-exercises-1280-9/10 opened at full size (KaTeX renders, units upright, powers of ten, aligned blocks, nothing clipped, feedback and solution inside the card). Only 1280 px captures exist for exercises.
+- Language: natural Selkeä suomi, glossary terms consistent, S2 phrasing clear.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

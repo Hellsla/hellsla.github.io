@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 228c9fec9c5b6564
+CONTENT-HASH: fc4b399cc570e7ab
+SCOPE: delta added-exercise from 228c9fec9c5b6564 base 267855b7335a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] aligned Kaava blocks — rows with stacked fractions sit tight against the next row; legible, only subtle spacing — optional: a little more row spacing in the shared aligned-block style.
+- [Minor] solutions.md Periaate — "(ilma < pinnoite < lasi)" is a bare comparison; say "(taitekerroin kasvaa: ilma < pinnoite < lasi)".
 
 ## Checked
-- fy7-14 captures open-exercises-L2-1280-8 (two-row Kaava `2nd=(k+½)λ`, `λ=2nd/(k+½)`, equals signs aligned) and open-exercises-L3-1280-9 (solution layout and the coating figure).
-- Delta: about 20 Kaava blocks changed; I opened two captures, the others use the same markup. Layout around the blocks survived; no clipping or overflow.
+- Delta: new order-of-magnitude exercise L2-09 (options, solution), captures fy7-14-open-exercises-L2-1280-10/11 opened at full size (KaTeX renders, units upright, powers of ten, aligned blocks, nothing clipped, feedback and solution inside the card). Only 1280 px captures exist for exercises.
+- Language: natural Selkeä suomi, glossary terms consistent, S2 phrasing clear.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
