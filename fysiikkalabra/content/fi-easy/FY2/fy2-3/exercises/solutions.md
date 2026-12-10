@@ -359,3 +359,24 @@ Rajoituksiakin on. Varastoon ladattu energia ei tule kaikki takaisin, koska osa 
 Hyvitys $40\,\text{snt}$ on vain kolmannes kustannuksesta $120\,\text{snt}$, koska hinnan $-5{,}0\,\text{snt/kWh}$ suuruus on kolmannes hinnasta $+15\,\text{snt/kWh}$. Yksikkö on oikea: $\text{kWh} \cdot \text{snt/kWh} = \text{snt}$.
 
 Malli olettaa saman tehon ja saman hinnan koko neljän tunnin ajan. Todellinen tuntihinta kuitenkin vaihtelee.
+
+## fy2-3-L2-09
+**Kysytty:** keskimääräisen tehon $P$ suuruusluokka, kun keho muuntaa ravinnon energian tasaisesti vuorokauden aikana.
+
+**Periaate:** Teho on muunnettu energia jaettuna ajalla, $P = \tfrac{\Delta E}{\Delta t}$. Energia muuntuu tasaisesti koko vuorokauden, joten keskiteho saadaan koko energiasta ja koko ajasta. Suuruusluokan arvioon riittää, että luvut ovat oikeaa kymmenpotenssia ja yksiköt ovat oikein.
+
+**Mallivastaus:** Teho arvioidaan vuorokauden energiasta ja vuorokauden pituudesta sekunteina.
+
+**Oletukset.** Energia $\Delta E = 10\,\text{MJ}$ vuorokaudessa on annettu. Energia muuntuu tasaisesti koko vuorokauden (tehtävän oletus). Aikuisen päivittäinen energiansaanti on tavallisesti välillä $8\ldots12\,\text{MJ}$. Lasketaan siksi myös näillä ääriarvoilla.
+
+**Muunnos.** $\Delta E = 10\,\text{MJ} = 1{,}0\cdot10^{7}\,\text{J}$ ja $\Delta t = 24\cdot3600\,\text{s} = 86\,400\,\text{s}$.
+
+**Kaava symbolein.** $P = \tfrac{\Delta E}{\Delta t}$.
+
+**Arvio päässä.** $\Delta E \approx 10^{7}\,\text{J}$ ja $\Delta t \approx 10^{5}\,\text{s}$ antavat $P \approx 10^{2}\,\text{W}$.
+
+**Tarkempi lasku.** $P = \dfrac{1{,}0\cdot10^{7}\,\text{J}}{86\,400\,\text{s}}$, eli $P = 116\,\text{W}$, siis $1{,}2\cdot10^{2}\,\text{W}$. Kerroin 1,2 on alle 3, joten suuruusluokka on $10^{2}\,\text{W}$.
+
+**Vastaus:** $10^{2}\,\text{W}$.
+
+**Järkevyys:** Eri oletuksilla ($\Delta E = 8\ldots12\,\text{MJ}$) teho on $93\ldots139\,\text{W}$ eli aina sama suuruusluokka. Tulos on järkevä: ihminen on teholtaan suunnilleen yhden kirkkaan lampun veroinen. Siksi täysi huone lämpenee.
