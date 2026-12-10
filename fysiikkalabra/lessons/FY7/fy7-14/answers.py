@@ -3,7 +3,17 @@ Thin film at normal incidence: path difference 2nd; a half-wavelength shift at a
 refractive index. One shift: constructive 2nd = (k + 1/2)λ, destructive 2nd = kλ; none or two: the other way round.
 Wavelength in the film λ_n = λ / n. Prints {exercise id: number} as JSON on the last line."""
 import json
+import math
 from math import sqrt
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+
+
+def decade(x):
+    n = math.floor(math.log10(x))
+    return n if mant(x) < 3 else n + 1
+
 
 a = {}
 # Level 1: one formula, values given
@@ -47,4 +57,12 @@ a["fy7-14-L2-08"] = (1 - ((1.38**2 - 1.52) / (1.38**2 + 1.52))**2 / ((1.52 - 1) 
 # L3-06: soap film 350 nm (1,33) in air: minimum read at 466 nm (2nd = kλ), maximum at 621 nm (2nd = (k - 1/2)λ): k = λmax / (2(λmax - λmin)) = 2
 k_s = round(621 / (2 * (621 - 466)))
 a["fy7-14-L3-06"] = k_s * 466 / (2 * 1.33)          # d = kλ_min / (2n) = 350,4 nm
+# L2-09 is multiple choice (order of magnitude): quarter-wave coating on a lens, n = 1,38, design wavelength 550 nm; no printed key
+ref = 550e-9 / (4 * 1.38)                                 # d = λ / (4n) = 9,96e-8 m (R1: mantissa 9,96 is not in 2,5...3,5)
+lo, hi = 500e-9 / (4 * 1.38), 600e-9 / (4 * 1.38)         # defensible design wavelengths 500...600 nm: 9,06e-8 ... 1,09e-7 m (R2)
+assert decade(lo) == decade(ref) == decade(hi) == -7 and not 2.5 <= mant(ref) < 3.5
+# the wrong choices: nm read as µm -> 9,96e-5 m (10^-4); unit nm dropped, 99,6 read as metres -> 9,96e1 m (10^2); d = λ -> 5,5e-7 m (10^-6)
+wrong = {-4: 550e-6 / (4 * 1.38), 2: 550 / (4 * 1.38), -6: 550e-9}
+for dec, x in wrong.items():
+    assert not 2.5 <= mant(x) < 3.5 and decade(x) == dec, (dec, x)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

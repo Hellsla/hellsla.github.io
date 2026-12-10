@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 49a7923421663c15
+CONTENT-HASH: 26fdcbd4f04f618e
+SCOPE: delta added-exercise from 49a7923421663c15 base 267855b7335a
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] solution, exact calculation — "The factor 5.0" is in text font while "3" is maths; set both as maths.
 
 ## Checked
-- Delta (changed Formula/Kaava blocks, numbers/formulas): opened current full-size captures at 1280 px in the lesson folder review/shots: open-exercises-L3-1280-4. Formula blocks render as aligned display blocks, with equals signs in one column, readable fractions and subscripts, no clipping or overflow, no red KaTeX; the card, the Conversions block and the following Substitution blocks keep their layout. Not every capture was opened; the unopened ones show the same component with other formulas.
-- Hash identical at start and end.
+- Delta: added exercise fy7-3-L1-09 (order of magnitude), solution and feedback. Opened at full size: fy7-3-open-exercises-1280-7. KaTeX renders, display fractions and the aligned estimate/closer-calculation rows are readable, equals signs aligned, units upright with thin spaces, answer boxed, no clipping or overflow; the set still reads as one with the other estimation tasks. Other tasks untouched.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish (English) 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

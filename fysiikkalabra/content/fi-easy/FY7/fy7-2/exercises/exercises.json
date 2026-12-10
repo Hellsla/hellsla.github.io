@@ -339,6 +339,57 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy7-2-L2-11",
+      "level": 2,
+      "text": "Elektroni kiihdytetään levosta jännitteellä $300\\,\\text{V}$. Sitten se tulee kohtisuoraan tasaiseen magneettikenttään. Magneettivuon tiheys on $1{,}0\\,\\text{mT}$. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja varauksen suuruus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Arvioi ensin päässä, minkä suuruusluokan säteisellä ympyräradalla elektroni kulkee. Vastaa metreinä.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-1}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-4}\\,\\text{m}$",
+          "feedback": "Tämä tulee, kun magneettivuon tiheys sijoitetaan lukuna $1{,}0$ eli tesloina: $r = \\dfrac{\\sqrt{2mU : e}}{B} = 5{,}8\\cdot10^{-5}\\,\\text{m}$. Kentän suuruus on kuitenkin $1{,}0\\,\\text{mT} = 1{,}0\\cdot10^{-3}\\,\\text{T}$, ja se tekee säteestä tuhat kertaa suuremman."
+        },
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "Tässä tarkka tulos $5{,}8\\cdot10^{-2}\\,\\text{m}$ on pyöristetty väärään suuntaan. Kerroin $5{,}8$ on yli $3$, joten se on lähempänä seuraavaa kymmenpotenssia: $5{,}8\\cdot10^{-2}\\,\\text{m} = 0{,}58\\cdot10^{-1}\\,\\text{m}$, joten suuruusluokka on $10^{-1}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{-1}\\,\\text{m}$",
+          "correct": true,
+          "feedback": "Oikein: $v = \\sqrt{\\dfrac{2eU}{m}} = 1{,}0\\cdot10^{7}\\,\\text{m/s}$ ja $r = \\dfrac{mv}{eB} = 5{,}8\\cdot10^{-2}\\,\\text{m}$. Kerroin $5{,}8$ on yli $3$, joten suuruusluokka on $10^{-1}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{0}\\,\\text{m}$",
+          "feedback": "Tämä tulee, kun massaksi otetaan protonin massa $1{,}673\\cdot10^{-27}\\,\\text{kg}$: $r = \\dfrac{\\sqrt{2mU : e}}{B} = 2{,}5\\,\\text{m}$. Massa vaikuttaa tulokseen ($r \\propto \\sqrt{m}$), ja elektronin massa on noin $1840$ kertaa pienempi."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Jännite antaa elektronille liike-energian $eU = \\tfrac{1}{2}mv^2$, josta saadaan vauhti, ja sitten $r = mv : (eB)$.",
+          "feedback": "Oikein: $r = 5{,}8\\cdot10^{-2}\\,\\text{m}$, joten suuruusluokka on $10^{-1}\\,\\text{m}$.",
+          "correct": true
+        },
+        {
+          "text": "Elektronin vauhti on $v = eU : m$, ja sitten $r = mv : (eB)$.",
+          "feedback": "Kaava ei ole oikea: energiasta $eU$ tulee $\\tfrac{1}{2}mv^2$, ei $mv$. Tulos olisi $v = 5{,}3\\cdot10^{13}\\,\\text{m/s}$, joka on moninkertainen valonnopeuteen verrattuna, ja $r = U : B = 3{,}0\\cdot10^{5}\\,\\text{m}$. Oikea vauhti on $1{,}0\\cdot10^{7}\\,\\text{m/s}$."
+        },
+        {
+          "text": "Massa ei vaikuta, joten käytetään tuttua protonin massaa $1{,}673\\cdot10^{-27}\\,\\text{kg}$.",
+          "feedback": "Massa vaikuttaa sekä vauhtiin että säteeseen: $r \\propto \\sqrt{m}$. Protonin massalla säde olisi $2{,}5\\,\\text{m}$, mutta elektronin massalla se on $5{,}8\\cdot10^{-2}\\,\\text{m}$."
+        },
+        {
+          "text": "Magneettivuon tiheys $1{,}0\\,\\text{mT}$ sijoitetaan kaavaan lukuna $1{,}0$.",
+          "feedback": "Yksiköt täytyy sovittaa yhteen: $1{,}0\\,\\text{mT} = 1{,}0\\cdot10^{-3}\\,\\text{T}$. Luvulla $1{,}0\\,\\text{T}$ säde olisi $5{,}8\\cdot10^{-5}\\,\\text{m}$, tuhat kertaa liian pieni."
+        }
+      ]
     }
   ],
   "level3": [
