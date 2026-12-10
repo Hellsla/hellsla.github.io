@@ -1,17 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 827c9f3155771247
+VERDICT: PASS
+CONTENT-HASH: a0231a4da0af5ae3
+SCOPE: delta added-exercise from 6f58dd7af67209e9 base 7c23a78e2fbb
 
 ## Blocking
-- content/fi/FY4/fy4-15/exercises/solutions.md:296 (L2-11 Järkevyys) — A, wrong value and internal inconsistency: "sen hyötysuhde on parhaimmillaankin noin $0{,}4$". The lesson's own worked example has a turbine converting $45\,\%$ of the undisturbed wind's power. Modern turbines reach about $0{,}45\ldots0{,}5$, and the theoretical upper limit is about $0{,}59$. So "at best about 0,4" is wrong. — Fix: "sen hyötysuhde on tavallisesti noin $0{,}4\ldots0{,}5$" (optionally: "eikä voi ylittää noin $0{,}59$:ää").
 
 ## Polish
-- exercises.json:308 and the last reason (L2-11, option $10^{2}\,\text{W}$) — "teho otetaan kineettisenä energiana". Use the glossary term *liike-energia*. The physics of the feedback is right: $\tfrac12\rho A v^2 \approx 125$ has the unit N, and the mass flow is $\rho A v$.
-- solutions.md (L2-11) — the lesson calls the undisturbed wind's power $P_\text{tuuli}$ and the electric power $P$. Writing $P_\text{tuuli} = \tfrac12\rho A v^3$ would keep the two apart.
+- content/fi/FY4/fy4-15/exercises/solutions.md (L2-11) — the lesson names the undisturbed wind's power $P_\text{tuuli}$. Writing $P_\text{tuuli} = \tfrac12\rho A v^3$ would keep it apart from the electric power $P$.
 
 ## Checked
-- Only L2-11 was added (exercises.json, solutions.md, answers.py lines).
-- Recomputed: $v = 13{,}89\,\text{m/s}$ and $P = \tfrac12 \cdot 1{,}29 \cdot 1 \cdot 13{,}89^3 = 1{,}73\cdot10^{3}\,\text{W}$ → $10^{3}\,\text{W}$. R1 holds (mantissa $1{,}73$). R2 holds: $45\ldots55\,\text{km/h}$ gives $1{,}26\ldots2{,}30\cdot10^{3}\,\text{W}$.
-- Wrong options: $\tfrac12\rho A v = 8{,}96$ → $10^{1}$; $\tfrac12\rho A v^2 = 124$ → $10^{2}$; km/h unconverted gives $8{,}06\cdot10^{4}$ → $10^{5}$. All match their options and are clear of the boundary. $3{,}6^3 = 46{,}7 \approx 47$ is right, and so is "kaksinkertainen nopeus, kahdeksankertainen teho".
-- The model is the lesson's $P_\text{tuuli} = \tfrac12\rho A v^3$ (flow perpendicular through $A$, stated). $\rho = 1{,}29\,\text{kg/m}^3$ is MAFY's, and the gap to the lesson's $1{,}25$ is a P9 difference.
-- Reasons: exactly one is correct, and the others' feedback is right. The mental estimate $1{,}8\cdot10^{3}$ is consistent.
-- Hash 827c9f3155771247 at start and end.
+- Round 1 blocker fixed: the Järkevyys line now says "tavallisesti noin $0{,}4\ldots0{,}5$". This agrees with the lesson's $45\,\%$ example and stays below the Betz limit of about $0{,}59$.
+- The $10^{2}$ option and the last reason now say $\tfrac12\rho A v^2 \approx 125\,\text{N}$ is a force. The unit check holds: $\text{kg/m}^3 \cdot \text{m}^2 \cdot \text{m}^2/\text{s}^2 = \text{N}$. The mass per second is $\rho A v$. The glossary term liike-energia is used.
+- Recomputed: $v = 13{,}89\,\text{m/s}$ and $P = 1{,}73\cdot10^{3}\,\text{W}$, so $10^{3}\,\text{W}$. Over $45\ldots55\,\text{km/h}$ the power is $1{,}26\ldots2{,}30\cdot10^{3}\,\text{W}$, the same decade. The mental estimate $1{,}77\cdot10^{3}$ is consistent.
+- Wrong options: $8{,}96\,\text{W}$ ($10^{1}$), $124$ ($10^{2}$), and unconverted km/h $8{,}06\cdot10^{4}\,\text{W}$ ($10^{5}$, with $3{,}6^3 = 46{,}7$). Exactly one option and exactly one reason are correct.
+- answers.py runs, and its asserts hold.
+- Hash a0231a4da0af5ae3 at start and end.
