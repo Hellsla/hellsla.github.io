@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" role="presentation" focusable="false"><title>A figure with a four-part caption: number, what it shows with units, example label, credit</title>
+<rect x="20" y="10" width="600" height="250" rx="8" fill="none" stroke="#4b5563" stroke-width="3"/>
+<line x1="130" y1="70" x2="130" y2="220" stroke="#012169" stroke-width="3"/><line x1="130" y1="220" x2="560" y2="220" stroke="#012169" stroke-width="3"/>
+<rect x="190" y="85.0" width="110" height="135.0" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<foreignObject x="170" y="49.0" width="150" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap">$13.5\,\text{K}$</div></foreignObject>
+<foreignObject x="170" y="224" width="150" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{bare cup}$</div></foreignObject>
+<rect x="360" y="142.0" width="110" height="78.0" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+<foreignObject x="340" y="106.0" width="150" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap">$7.8\,\text{K}$</div></foreignObject>
+<foreignObject x="340" y="224" width="150" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{wrapped cup}$</div></foreignObject>
+<foreignObject x="140" y="14" width="300" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:left;white-space:nowrap">$\text{drop in }20\,\text{min (K)}$</div></foreignObject>
+<foreignObject x="70" y="200" width="56" height="28"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:center;white-space:nowrap">$0$</div></foreignObject>
+<foreignObject x="70" y="56" width="56" height="28"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:center;white-space:nowrap">$15$</div></foreignObject>
+<circle cx="46" cy="288" r="16" fill="#012169"/>
+<text x="46" y="295" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff" font-family="sans-serif">1</text>
+<foreignObject x="74" y="272" width="540" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:left;white-space:nowrap">$\text{Figure 2. Bare and wrapped cup}$</div></foreignObject>
+<circle cx="46" cy="326" r="16" fill="#012169"/>
+<text x="46" y="333" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff" font-family="sans-serif">2</text>
+<foreignObject x="74" y="310" width="540" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:left;white-space:nowrap">$\text{drop in 20 min in K, axis starts at 0}$</div></foreignObject>
+<circle cx="46" cy="364" r="16" fill="#012169"/>
+<text x="46" y="371" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff" font-family="sans-serif">3</text>
+<foreignObject x="74" y="348" width="540" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:left;white-space:nowrap">$\text{example values, not a real experiment}$</div></foreignObject>
+<circle cx="46" cy="402" r="16" fill="#012169"/>
+<text x="46" y="409" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff" font-family="sans-serif">4</text>
+<foreignObject x="74" y="386" width="540" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:left;white-space:nowrap">$\text{drawn for this course}$</div></foreignObject>
+</svg>

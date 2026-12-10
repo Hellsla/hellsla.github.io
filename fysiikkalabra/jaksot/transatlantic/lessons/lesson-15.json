@@ -1,0 +1,848 @@
+{
+ "file": "transatlantic-lesson-15.html",
+ "nav": "Lesson 15",
+ "title": "Lesson 15 · The Editorial Room",
+ "lead": "How do we create a publication worth reading? Fact-check and edit your team's article, check the permissions, and draft your final pitch from the Canvas.",
+ "blocks": [
+  {
+   "type": "teksti",
+   "id": "question",
+   "title": "Essential question",
+   "text": [
+    "How do we create a publication worth reading?"
+   ],
+   "class": "jk-why"
+  },
+  {
+   "type": "kuva",
+   "id": "fig-path",
+   "file": "l15-editorial-path.svg",
+   "size": "small",
+   "alt": "Four boxes joined by downward arrows. Box 1, fact-check, asks: is it true? Box 2, edit, asks: is it clear? Box 3, permissions, asks: may we publish it? Box 4, publication-ready draft, says: yes to all three.",
+   "caption": "Figure 1. The editorial path of today. A text is ready for publication only when it passes all three checks. The drawing is made for this course."
+  },
+  {
+   "type": "lista",
+   "id": "objectives",
+   "title": "Learning objectives",
+   "items": [
+    "check every number, claim and source in an article against the evidence, with a fact-check list;",
+    "edit a headline, a caption and a credit line so that they are accurate, clear and short;",
+    "decide with a permission checklist what may be published and what must change;",
+    "give and receive feedback on a text with one good point and one point to improve;",
+    "draft a pitch from your Innovation Canvas, with one visual."
+   ],
+   "lead": "By the end of this lesson you can:"
+  },
+  {
+   "type": "kappale",
+   "id": "question-2",
+   "text": "Today your team works as an editorial team on the article from Lesson 13 (and the story from Lesson 14, if your team has one). The lesson takes $75\\,\\text{min}$: $15\\,\\text{min}$ of input (this part of the page), then $50\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. The result is a publication-ready draft that stays in your school's document tool. Everything on this page is for the lesson itself; the reading of your book is at home."
+  },
+  {
+   "type": "lista",
+   "id": "activities",
+   "title": "Today's activities",
+   "items": [
+    "Read what each editorial role does today, and how to fact-check. Time: $6\\,\\text{min}$.",
+    "Read how to write a headline, a caption and a credit line. Time: $5\\,\\text{min}$.",
+    "Read the permission checklist and the plan for the partner school. Time: $4\\,\\text{min}$."
+   ],
+   "ordered": true,
+   "class": "jk-phases",
+   "list_class": "jk-strip",
+   "lead": "Input · $15\\,\\text{min}$. Your task for this part: decide who does which check in your team."
+  },
+  {
+   "type": "lista",
+   "id": "concepts",
+   "title": "Key concepts",
+   "items": [
+    "Fact-checking compares each number and claim with the evidence: your test record, a calculation you do again, or a source you open.",
+    "Editing makes a text accurate, clear and short. A headline and a caption must not say more than the evidence does.",
+    "A credit line tells the reader whose work a picture, a number or an idea is, and where to find it.",
+    "A permission is a yes from the people who have the right to say it: guardians for a student under $18$, the school for its pictures, the owner of a picture. No permission, no publication.",
+    "Feedback has two parts: one good point and one point to improve, each about the text and never about the person."
+   ],
+   "open": false,
+   "lead": "Five ideas carry the lesson."
+  },
+  {
+   "type": "taulukko",
+   "id": "roles",
+   "title": "Editorial roles today",
+   "caption": "Editorial roles and what each does in this lesson",
+   "head": [
+    "Role",
+    "Today's job"
+   ],
+   "rows": [
+    [
+     "Editor-in-chief",
+     "keeps the time, decides what is changed if two people disagree, and writes the plan on the first line of the document"
+    ],
+    [
+     "Section editor",
+     "reads the whole section for one category and checks that it answers its question"
+    ],
+    [
+     "Fact-checker",
+     "goes through the fact-check list and marks each line yes or not yet"
+    ],
+    [
+     "Illustrator",
+     "checks pictures and captions, and writes the credit lines"
+    ],
+    [
+     "Copy editor",
+     "corrects spelling and grammar and shortens long sentences"
+    ],
+    [
+     "Peer reviewer",
+     "reads a text from another student and gives one good point and one point to improve"
+    ]
+   ],
+   "lead": "These are the roles from Lesson 4. Your team may change the names. A student may have two roles, and the roles may change during the lesson. Everyone also remains the writer of their own section."
+  },
+  {
+   "type": "taulukko",
+   "id": "vocabulary",
+   "title": "Key vocabulary",
+   "caption": "Key words of the lesson with a meaning and an example sentence",
+   "head": [
+    "Word",
+    "What it means",
+    "Example"
+   ],
+   "rows": [
+    [
+     "fact-check",
+     "to compare what a text says with the evidence",
+     "The fact-checker found a wrong number."
+    ],
+    [
+     "edit",
+     "to change a text so that it is clearer, shorter and correct",
+     "We edited the headline."
+    ],
+    [
+     "headline",
+     "the title above an article",
+     "The headline says what we found."
+    ],
+    [
+     "caption",
+     "the text under a figure or a picture",
+     "The caption gives the unit."
+    ],
+    [
+     "credit line",
+     "a line that says who made a picture or where a fact comes from",
+     "Credit: drawn by our team."
+    ],
+    [
+     "permission",
+     "a yes from the person or the school that has the right to say it",
+     "We have no permission for this photo."
+    ],
+    [
+     "publication-ready",
+     "finished, checked and allowed, so that it can be published",
+     "The draft is publication-ready."
+    ],
+    [
+     "feedback",
+     "a comment that helps a writer to improve",
+     "One good point and one to improve."
+    ]
+   ],
+   "open": false
+  },
+  {
+   "type": "teksti",
+   "id": "factcheck",
+   "title": "What a fact-checker does",
+   "text": [
+    "A fact-checker does not decide if a text is nice. The question is: can every statement be traced? There are three ways. A number from your own test is compared with your test record. A number you calculated is calculated again. A fact from outside is compared with the source, which you open and read. If you cannot find where a statement comes from, the writer must find it or remove it.",
+    "Read slowly, one sentence at a time, and mark each with a tick or a question mark. Check the unit with the number. Check that a claim is not stronger than the evidence, as in Lesson 13: “in our test” is not “always”."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "factlist",
+   "title": "Fact-check list",
+   "caption": "The six fact-check questions and where to look",
+   "head": [
+    "Check",
+    "Question",
+    "Where to look"
+   ],
+   "rows": [
+    [
+     "Numbers",
+     "Does every number match the record?",
+     "Test record, graph, table"
+    ],
+    [
+     "Calculations",
+     "Do I get the same result if I calculate again?",
+     "Your own calculator"
+    ],
+    [
+     "Units",
+     "Does each number have the right unit?",
+     "Table headings, axes"
+    ],
+    [
+     "Claims",
+     "Is the claim no stronger than the evidence?",
+     "Results and Discussion"
+    ],
+    [
+     "Outside facts",
+     "Has the source been opened, and does it say this?",
+     "The page of the source"
+    ],
+    [
+     "Names and terms",
+     "Are terms spelled the same way everywhere?",
+     "The whole article"
+    ]
+   ],
+   "lead": "Use this list in the work part. A not yet is useful: it tells the writer what to do."
+  },
+  {
+   "type": "teksti",
+   "id": "headlines",
+   "title": "Headlines, captions and credits",
+   "text": [
+    "A headline is the first thing a reader sees. A good headline is accurate (it does not say more than the evidence), specific (it names the thing) and short (about ten words or less). A caption goes under a figure and answers four questions: what number is this, what does it show with units, what must the reader know, who made it. Figure 2 shows the four parts.",
+    "A credit line is short: “Credit: drawn by our team” or “Source: organisation, title, year, link”. Use your own pictures or pictures with a credit line and a link to the source page."
+   ]
+  },
+  {
+   "type": "kuva",
+   "id": "fig-caption",
+   "file": "l15-caption-parts.svg",
+   "size": "medium",
+   "alt": "A bar chart in a frame with two bars. The bare cup bar is 13.5 kelvin and the wrapped cup bar is 7.8 kelvin; the axis starts at 0 and goes to 15. Under the frame four numbered lines: 1 Figure 2, bare and wrapped cup; 2 drop in 20 minutes in kelvin, axis starts at 0; 3 example values, not a real experiment; 4 drawn for this course.",
+   "caption": "Figure 2. A caption has four parts: (1) number and title, (2) what it shows with units, (3) what the reader must know, (4) the credit. The values are example values from a practice test, drawn for this course."
+  },
+  {
+   "type": "taulukko",
+   "id": "headline-table",
+   "title": "Headline: weak and better",
+   "caption": "Three headlines for the example article of Lesson 13 and why the better one is better",
+   "head": [
+    "Headline",
+    "Problem",
+    "Better"
+   ],
+   "rows": [
+    [
+     "Wrapping is the best idea ever",
+     "an opinion; “best” has no evidence",
+     "In our test, a wrapped cup cooled less"
+    ],
+    [
+     "Cups",
+     "too short; says nothing",
+     "Which cup keeps water warm longer?"
+    ],
+    [
+     "Scientists prove wrapping always works",
+     "too strong: one try cannot prove “always”",
+     "Wrapped cup cooled $5.7\\,\\text{K}$ less in $20\\,\\text{min}$"
+    ]
+   ],
+   "open": false,
+   "lead": "The numbers are the example values of Lesson 13 (practice values of Lesson 2), not a real experiment."
+  },
+  {
+   "type": "teksti",
+   "id": "permissions",
+   "title": "Permissions and ethics",
+   "text": [
+    "Publishing is a decision about other people, and a student under $18$ cannot give all permissions alone. Check each line of the list below. If an answer is not yet, change the text or leave the item out. The permission itself is held by your teacher and your school; this page does not collect or send anything.",
+    "The place of publication is planned and to be confirmed by the two schools. The course ends with a publication-ready draft, and a student can withdraw their work before it is published."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "perm-list",
+   "title": "Permission checklist",
+   "items": [
+    "Do all names follow the school's rule (first name or initials, never a family name or an address)?",
+    "Does any picture show a face? If yes, take it out and use a picture of the object or the screen.",
+    "Is every picture and every table your own, or does it have a credit line and a link?",
+    "Is every sentence in your own words, with a quotation mark and a source where you quote?",
+    "Has each author agreed that this text may go forward, and do guardians' permissions exist where the school needs them? Ask your teacher.",
+    "Can the author still change or withdraw the text before publication?"
+   ],
+   "ordered": true,
+   "lead": "Answer each with yes or not yet."
+  },
+  {
+   "type": "taulukko",
+   "id": "english",
+   "title": "English for editing",
+   "caption": "Sentence frames for fact-checking, editing and feedback",
+   "head": [
+    "Purpose",
+    "Frame"
+   ],
+   "rows": [
+    [
+     "Ask for the source",
+     "“Where does this number come from?”"
+    ],
+    [
+     "Point out an error",
+     "“I get … when I calculate again. Could you check?”"
+    ],
+    [
+     "Praise one thing",
+     "“I like … because …”"
+    ],
+    [
+     "Suggest a change",
+     "“It would be clearer if …”"
+    ],
+    [
+     "Say what is unclear",
+     "“I am not sure what … means.”"
+    ],
+    [
+     "Reply to feedback",
+     "“Thank you. I will change … and keep … because …”"
+    ]
+   ],
+   "open": false,
+   "lead": "Use the frames in your comments. Say what you read, not what you think of the writer."
+  },
+  {
+   "type": "lista",
+   "id": "work-activities",
+   "title": "Today's activities, part 2: work",
+   "items": [
+    "Roles and plan: share the roles and write the plan on the first line of the document. Time: $3\\,\\text{min}$.",
+    "Fact-check: go through the fact-check list for the whole article. Time: $12\\,\\text{min}$.",
+    "Edit: improve the headline, one caption and the credit lines, and read your partner's text with the peer review comment. Time: $13\\,\\text{min}$.",
+    "Permissions: go through the permission checklist and fix what is not yet. Time: $5\\,\\text{min}$.",
+    "Partner exchange: a joint session with the partner school, or the asynchronous route. Time: $10\\,\\text{min}$.",
+    "Challenge: draft the final pitch from your Innovation Canvas. Time: $7\\,\\text{min}$."
+   ],
+   "lead": "Work · $50\\,\\text{min}$. Your task for this part: bring the article to a publication-ready draft and start the pitch.",
+   "ordered": true,
+   "class": "jk-phases",
+   "list_class": "jk-strip"
+  },
+  {
+   "type": "teksti",
+   "id": "predict",
+   "title": "Predict first",
+   "text": [
+    "Before you start, finish this sentence in your notebook: “The most likely mistake in our article is …”. Choose from numbers, units, a claim that is too strong, or a missing credit. At the end of the fact-check, look at your sentence again. Was your prediction right?"
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "equipment",
+   "title": "What you need",
+   "items": [
+    "The article from Lesson 13 and your test record, graph and results paragraph (Lessons 8, 9). If your team has a story from Lesson 14, the story too.",
+    "The fact-check list, the permission checklist and the editorial roles of this page.",
+    "Your Innovation Canvas from Lesson 11 and your first $60$-second pitch.",
+    "The document your teacher names for the team's text. This page does not save or send anything.",
+    "A phone or camera for one picture of the prototype or the screen, with no people in it."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "safety",
+   "title": "Before you start",
+   "items": [
+    "Write only in the document your teacher names. Put no family name, address or other personal detail in the text or in a file name.",
+    "Use your own pictures or pictures with a credit line. Ask your teacher before you use a picture of a person.",
+    "Sit so that you can see the screen without bending your neck, and rest your eyes after about $20\\,\\text{min}$ of reading."
+   ],
+   "lead": "There is no equipment risk today. Read these three lines."
+  },
+  {
+   "type": "teksti",
+   "id": "step1",
+   "title": "Step 1 · Roles and plan",
+   "text": [
+    "Share the roles of the table (a student may have two). Write one line at the top of the document: who checks what, and the time you have. Keep this line to one minute of talk."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "step2",
+   "title": "Step 2 · Fact-check the whole article",
+   "text": [
+    "Go through the fact-check list in order. The fact-checker reads each sentence aloud, and the writer of that sentence points to the evidence: a line of the test record or a source. Mark a tick or a question mark. For every question mark write what must change. Do the calculations again yourselves."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "step3",
+   "title": "Step 3 · Edit headlines, captions and credits",
+   "text": [
+    "Write the headline again so that it is accurate, specific and short (use the table). Write the caption of one figure with the four parts of Figure 2. Add the credit line for each picture and each outside fact.",
+    "Then peer review: swap one section with another student, read it once and write one good point and one point to improve with the frames of the English table. Fix your own section after you read the comment."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "step4",
+   "title": "Step 4 · Permissions",
+   "text": [
+    "Go through the permission checklist as a team. The editor-in-chief reads each line, and the team says yes or not yet. Change the text, the picture or the credit for every not yet. If you need a decision that only the teacher can make, write the question for the teacher. Do not ask for permission through this page."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "exchange",
+   "title": "Step 5 · Partner exchange: live or asynchronous",
+   "text": [
+    "If your teacher has arranged a joint session with the partner school, it is a live segment of about $10\\,\\text{min}$ (the time is to be confirmed by the schools and your teacher tells you). Show your headline and one caption on a screen. The partner team gives one good point and one point to improve, and you ask one question about their text.",
+    "The asynchronous route is always available. Put the headline and the caption in the shared document, and add to your partner's text a comment with the frames of the English table. The reply comes within two days. Use it if the call fails, if the time does not fit, or if no joint session was arranged. If no partner reply arrives, ask a team in your class."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "further",
+   "title": "Go further (optional)",
+   "items": [
+    "Write a two-line summary of your article for a reader aged $14$ and check each number again.",
+    "Make a list of three things a reader may ask about your article, and write one answer for each.",
+    "Find one place where your partner team's article uses an idiom, and suggest a plain phrase."
+   ],
+   "open": false,
+   "lead": "If you finish early, choose one."
+  },
+  {
+   "type": "teksti",
+   "id": "challenge",
+   "title": "Engineering challenge: draft the final pitch from the Canvas",
+   "text": [
+    "The final pitch is built from your Innovation Canvas of Lesson 11. It needs no new slides: use one visual, for example a picture of your prototype or your graph, with a caption and a credit line. The pitch in Lesson 16 is a few minutes long; your teacher sets the exact time. At about $120$ words a minute, as in Lesson 11, $3\\,\\text{min}$ is about $360$ words.",
+    "Write the pitch as five short parts: the user and the problem, the solution, the evidence (with units), the cost, the benefit. Take one or two sentences from each canvas box. Write what is a guess as a guess."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "challenge-criteria",
+   "title": "What a good pitch draft shows",
+   "caption": "Criteria for the pitch draft",
+   "head": [
+    "Part",
+    "Good evidence"
+   ],
+   "rows": [
+    [
+     "User and problem",
+     "A named user and one clear problem"
+    ],
+    [
+     "Evidence",
+     "At least one number with its unit, the same as in the article"
+    ],
+    [
+     "Honesty",
+     "A guess is said to be a guess; no claim stronger than the evidence"
+    ],
+    [
+     "One visual",
+     "One picture or graph with a caption and a credit line"
+    ],
+    [
+     "Time",
+     "The draft is short enough for the time your teacher sets"
+    ]
+   ],
+   "open": false
+  },
+  {
+   "type": "lista",
+   "id": "challenge-steps",
+   "title": "Challenge steps",
+   "items": [
+    "Copy one sentence from each canvas box into the pitch.",
+    "Add the one visual with its caption and credit.",
+    "Read it aloud to your team, mark where it is too long, and cut."
+   ],
+   "ordered": true,
+   "lead": "About $7\\,\\text{min}$. If you do not finish, finish it at home or at the start of Lesson 16."
+  },
+  {
+   "type": "teksti",
+   "id": "ex1",
+   "title": "Exercise 1 · Level 1",
+   "text": [
+    "For each statement, say what a fact-checker compares it with: the test record, a new calculation, or an outside source. (a) “The wrapped cup was at $37.2\\,{}^\\circ\\text{C}$ after $20\\,\\text{min}$.” (b) “The wrapped cup cooled by $42\\,\\%$ less.” (c) “A base on the Moon must keep its heat through the long lunar night.” (d) “We used $200\\,\\text{mL}$ of water.”"
+   ],
+   "lead": "About $5$ to $10\\,\\text{min}$ for each exercise, as optional practice or homework after the lesson. Write your work in your notebook. Open a solution only after you have tried."
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex1",
+   "summary": "Show solution to exercise 1",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Principle: a number from your own test is compared with your record; a number you calculated is calculated again; a fact from outside needs a source.",
+      "(a) The test record: it is a reading. (b) A new calculation: it comes from other numbers. (c) An outside source: it is a fact about the Moon, and the writer must open a source or take the sentence out. (d) The test record: it is a part of the method.",
+      "Check: for each line the question “where does it come from?” has one clear answer."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex2",
+   "title": "Exercise 2 · Level 1",
+   "text": [
+    "The example article says: “The bare cup cooled from $45.0\\,{}^\\circ\\text{C}$ to $31.5\\,{}^\\circ\\text{C}$ and the wrapped cup to $37.2\\,{}^\\circ\\text{C}$. The wrapped cup cooled by $5.7\\,\\text{K}$ less, about $50\\,\\%$ less.” Check the numbers. Are they right? Correct the text if they are not. These are example values."
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex2",
+   "summary": "Show solution to exercise 2",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: start $45.0\\,{}^\\circ\\text{C}$, bare cup end $31.5\\,{}^\\circ\\text{C}$, wrapped cup end $37.2\\,{}^\\circ\\text{C}$. Here b is the bare cup and w the wrapped cup. Asked: the two drops, their difference and the difference as a share of the bare cup's drop.",
+      "Principle: a drop is the start value minus the end value; a share is the difference divided by the value it is compared with."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\Delta T_\\text{b}&=(45.0-31.5)\\,\\text{K}\\\\&=13.5\\,\\text{K}\\\\\\Delta T_\\text{w}&=(45.0-37.2)\\,\\text{K}\\\\&=7.8\\,\\text{K}\\\\\\Delta T_\\text{b}-\\Delta T_\\text{w}&=5.7\\,\\text{K}\\\\\\frac{5.7\\,\\text{K}}{13.5\\,\\text{K}}&=0.42=42\\,\\%\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "The difference of $5.7\\,\\text{K}$ is right, but “about $50\\,\\%$” is wrong. The correct text is “about $42\\,\\%$ less”. A temperature difference in kelvin is the same number as in degrees Celsius. Two significant figures are enough, as the readings have one decimal.",
+      "Check: $42\\,\\%$ of $13.5\\,\\text{K}$ is about $5.7\\,\\text{K}$."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex3",
+   "title": "Exercise 3 · Level 2",
+   "text": [
+    "A team found that a wrapped cup cooled less in one try. Three headlines: A “Wrapping always saves heat”, B “Cups”, C “In our test, a wrapped cup cooled less in $20\\,\\text{min}$”. Say which is the best and why. Rewrite the other two so that they are accurate."
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex3",
+   "summary": "Show solution to exercise 3",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Principle: a headline is accurate, specific and short, and it must not claim more than one try can show.",
+      "C is best: it says “in our test”, it names the thing and the time, and it is short. A claims “always”, which one try cannot show. B says nothing specific.",
+      "Better A: “Wrapping slowed the cooling in our test”. Better B: “Which cup keeps water warm longer?”.",
+      "Check: each new headline can be backed by the test record."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex4",
+   "title": "Exercise 4 · Level 2",
+   "text": [
+    "A team has a bar chart of the two drops, $13.5\\,\\text{K}$ and $7.8\\,\\text{K}$, with the caption “Cups”. Rewrite the caption with the four parts of Figure 2. The values are example values and the team drew the chart."
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex4",
+   "summary": "Show solution to exercise 4",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Principle: the four parts of a caption are number and title, what it shows with units, what the reader must know, and the credit.",
+      "Example: “Figure 3. Bare and wrapped cup. Drop in water temperature in $20\\,\\text{min}$ in $\\text{K}$; the axis starts at $0$. Example values, one try for each cup. Credit: drawn by our team.”",
+      "Check: the caption has the unit, says the values are example values and one try, and has a credit line."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex5",
+   "title": "Exercise 5 · Level 2",
+   "text": [
+    "A student wants to add a photograph of three teammates holding the prototype, with their full names, and a picture from a web search with no credit. Say what the team must change before publication, and why."
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex5",
+   "summary": "Show solution to exercise 5",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Principle: names, faces and pictures of others are published only with permission and a credit.",
+      "Change 1: take out the photograph with faces and use a picture of the prototype only. Change 2: write first names or initials as the school's rule says, never full names. Change 3: use a picture with a credit line and a link to its source page and the owner's permission, or use an own picture or drawing. Ask the teacher about guardians' permissions.",
+      "Check: the picture shows no person, and every picture has its credit."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex6",
+   "title": "Exercise 6 · Level 3",
+   "text": [
+    "A team's pitch draft has $540$ words. The pitch is to take $3\\,\\text{min}$ at about $120$ words a minute. How many words must be cut, and as a percentage of the draft? Say which parts you would keep and which you would cut, and why."
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex6",
+   "summary": "Show solution to exercise 6",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: $540$ words; time $3\\,\\text{min}$; speed $120$ words per minute. Asked: the number of words to cut and the share of the draft.",
+      "Principle: the number of words allowed is the speed $v$ times the time $t$."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}N&=vt\\\\&=120\\,\\tfrac{\\text{words}}{\\text{min}}\\cdot 3\\,\\text{min}\\\\&=360\\,\\text{words}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Words to cut:"
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}N_\\text{cut}&=540-360\\\\&=180\\,\\text{words}\\\\\\frac{180}{540}&=0.33=33\\,\\%\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Cut a third. Keep the user and the problem, the evidence with its unit and the honest guess: these are what a listener needs. Cut repeated explanations and detail of the method. Two significant figures are enough, as the speed is only about $120$ words a minute.",
+      "Check: $360$ words at $120$ words a minute is $3\\,\\text{min}$."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "wrapup",
+   "title": "Wrap-up: Mission Log entry",
+   "items": [
+    "What was the most important mistake we found in the fact-check, and what did we change? Two sentences.",
+    "What did my partner's comment change in my text? One sentence with “because”.",
+    "What is not yet in our permission checklist, and who decides? One sentence.",
+    "What is one number I will repeat in my pitch, with its unit? One sentence."
+   ],
+   "ordered": true,
+   "lead": "$7\\,\\text{min}$, then the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep your fact-check and the draft with it. Nothing on this page saves or sends what you write. If there is time, show your headline to a partner."
+  },
+  {
+   "type": "lista",
+   "id": "exit",
+   "title": "Check yourself",
+   "items": [
+    "A text says “The test proves wrapping always works”. Which check catches it, and how would you fix it?",
+    "A bar of $7.5\\,\\text{K}$ and a bar of $10\\,\\text{K}$ are compared. How much smaller is the first than the second, in $\\text{K}$ and in per cent of the second?",
+    "Name two things that need a permission or a credit before a text is published."
+   ],
+   "ordered": true,
+   "lead": "Answer in your notebook in one sentence each, then open the answers ($3\\,\\text{min}$)."
+  },
+  {
+   "type": "avattava",
+   "id": "sol-check",
+   "summary": "Show answers to the check questions",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "1. The claim check: one test cannot show “always”. Write “In our test, wrapping reduced the cooling” and give the numbers.",
+      "2. The difference is the larger value minus the smaller one:"
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\Delta&=10\\,\\text{K}-7.5\\,\\text{K}=2.5\\,\\text{K}\\\\\\frac{2.5\\,\\text{K}}{10\\,\\text{K}}&=0.25=25\\,\\%\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "The first is $2.5\\,\\text{K}$ smaller, which is $25\\,\\%$ of the second. These are example values.",
+      "3. For example a picture with a face, a name, a picture that is not yours, or a fact that you took from a source."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "project",
+   "title": "How this lesson feeds your project",
+   "text": [
+    "The checked article is the team's part of the magazine, and your labelled section and your peer review show what you did. The pitch draft is built from your canvas, and it is the base of the talk you give in Lesson 16. There is no Book Club meeting today; keep reading your book at home."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "next",
+   "title": "Next steps",
+   "text": [
+    "In Lesson 16 your team shows the prototype or simulation and gives the pitch, answers questions and gives partner feedback. Bring your pitch draft, your visual and your questions. The final survey and the self-assessment are also in that lesson."
+   ]
+  },
+  {
+   "type": "linkit",
+   "id": "sources",
+   "title": "Sources",
+   "lead": "This lesson uses no outside facts and no source was opened for it. The cooling values (the example article, Figure 2, Exercises 2 and 4) are the practice values of Lesson 2; the numbers of Exercise 6 and of the check questions are made up. The fact-check list, the permission checklist and the caption parts are general editorial practice that you apply to your own work.",
+   "links": [
+    {
+     "title": "Mission Projects (this site)",
+     "href": "transatlantic-mission-projects.html"
+    },
+    {
+     "title": "Flight Plan (this site)",
+     "href": "transatlantic-flight-plan.html"
+    }
+   ],
+   "open": false
+  }
+ ],
+ "stages": [
+  {
+   "id": "start",
+   "title": "Start",
+   "blocks": [
+    "question",
+    {
+     "beside": [
+      "fig-path",
+      "objectives"
+     ]
+    },
+    "question-2",
+    "activities",
+    "concepts"
+   ]
+  },
+  {
+   "id": "learn",
+   "title": "Learn",
+   "blocks": [
+    "roles",
+    "vocabulary",
+    "factcheck",
+    "factlist",
+    "headlines",
+    "fig-caption",
+    "headline-table",
+    "permissions",
+    "perm-list",
+    "english"
+   ]
+  },
+  {
+   "id": "investigate",
+   "title": "Investigate",
+   "blocks": [
+    "work-activities",
+    "predict",
+    [
+     "equipment",
+     "safety"
+    ],
+    "step1",
+    "step2",
+    "step3",
+    "step4",
+    "exchange",
+    "further"
+   ]
+  },
+  {
+   "id": "challenge",
+   "title": "Challenge",
+   "blocks": [
+    "challenge",
+    "challenge-criteria",
+    "challenge-steps"
+   ]
+  },
+  {
+   "id": "exercises",
+   "title": "Exercises",
+   "blocks": [
+    {
+     "task": [
+      "ex1",
+      "sol-ex1"
+     ]
+    },
+    {
+     "task": [
+      "ex2",
+      "sol-ex2"
+     ]
+    },
+    {
+     "task": [
+      "ex3",
+      "sol-ex3"
+     ]
+    },
+    {
+     "task": [
+      "ex4",
+      "sol-ex4"
+     ]
+    },
+    {
+     "task": [
+      "ex5",
+      "sol-ex5"
+     ]
+    },
+    {
+     "task": [
+      "ex6",
+      "sol-ex6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrap-up",
+   "title": "Wrap-up",
+   "blocks": [
+    "wrapup",
+    "exit",
+    "sol-check",
+    "project",
+    "next",
+    "sources"
+   ]
+  }
+ ]
+}
