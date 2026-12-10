@@ -795,7 +795,7 @@
      "type": "teksti",
      "text": [
       "Given: $v^2=2gR$, $g=9.81\\,\\text{m/s}^2$, $R=6371\\,\\text{km}$, $L=300\\,\\text{m}$, constant acceleration from rest. Asked: $a$, $a/g$ and the length for $a=10\\,g$.",
-      "Principle: for a constant acceleration from rest over a length $L$, $v^2=2aL$. The relation $v^2=2gR$ is exact for the gravity of a round Earth, with $g$ the value at the surface, when air and the rotation of the Earth are ignored. The one assumption of this task is the constant acceleration inside the barrel. Setting this equal to $2gR$ gives the acceleration. The mass of the capsule cancels already in $v^2=2gR$, so the speed needed does not depend on it. Conversion: $R=6371\\,\\text{km}=6.371\\cdot10^{6}\\,\\text{m}$."
+      "Principle: for a constant acceleration from rest over a length $L$, $v^2=2aL$. The relation $v^2=2gR$ is exact for the gravity of a round Earth, with $g$ the value at the surface, when air and the rotation of the Earth are ignored. The one assumption of this task is the constant acceleration inside the barrel. Setting $2aL$ equal to $2gR$ gives the acceleration. The mass of the capsule cancels already in $v^2=2gR$, so the speed needed does not depend on it. Conversion: $R=6371\\,\\text{km}=6.371\\cdot10^{6}\\,\\text{m}$."
      ]
     },
     {
