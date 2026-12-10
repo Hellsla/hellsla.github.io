@@ -507,12 +507,12 @@
      "type": "teksti",
      "text": [
       "Given: five times, $12.4$, $12.9$, $12.1$, $12.6$ and $12.4\\,\\text{s}$. Asked: the mean time $t_\\text{mean}$ and the range.",
-      "Principle: the mean is the sum divided by the number of readings, and the range is the largest minus the smallest. No unit conversion is needed."
+      "Principle: the mean is the sum divided by the number of readings, and the range is the largest minus the smallest. No unit conversion is needed. The five times add up to $62.4\\,\\text{s}$."
      ]
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}t_\\text{mean}&=\\frac{t_1+t_2+t_3+t_4+t_5}{5}\\\\&=\\frac{12.4+12.9+12.1+12.6+12.4}{5}\\,\\text{s}\\\\&=\\frac{62.4}{5}\\,\\text{s}\\\\&=12.5\\,\\text{s}\\end{aligned}$$"
+     "text": "$$\\begin{aligned}t_\\text{mean}&=\\frac{t_1+\\dots+t_5}{5}\\\\&=\\frac{62.4}{5}\\,\\text{s}\\\\&=12.5\\,\\text{s}\\end{aligned}$$"
     },
     {
      "type": "kappale",
