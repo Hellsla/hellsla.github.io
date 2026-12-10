@@ -15,7 +15,7 @@ What happens when technology fails?
 
 
 ## [kuva] fig-chain: 
-ALT: A vertical chain of five boxes joined by arrows. 1: heater switches not updated for 65 volts. 2: oxygen tank damaged by overheating. 3: 13 April 1970, tank explodes, electricity and oxygen are lost. 4: crew moves to the lunar module, built for two people for two days. 5: carbon dioxide rises, adapter of bags, cardboard and tape.
+ALT: A chain of five boxes joined by arrows, three on the top row and two below, read left to right. 1: heater switches not updated for 65 volts. 2: oxygen tank damaged by overheating. 3: 13 April 1970, tank explodes, electricity and oxygen are lost. 4: crew moves to the lunar module, built for two people for two days. 5: carbon dioxide rises, adapter of bags, cardboard and tape.
 CAPTION: Figure 1. The chain of events of Apollo 13 in five steps, from NASA's account (see Sources). The accident did not have one cause. Drawn for this course.
 
 ## [lista] objectives: Learning objectives
