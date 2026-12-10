@@ -1,0 +1,592 @@
+#!/usr/bin/env python3
+"""Randomised routine exercises: the generator and its checks (work queue 46.1; plan docs/audits/2026-12-04-satunnaistetut-harjoitukset-suunnitelma.md,
+parts 3-5; decisions 1, 4, 5, 13, 14 of B 230). Authoring guide: docs/rutiinit.md.
+
+  python scripts/rutiini.py check [<template file> ...]   every template under rutiinit/ (or the files named): shape, units, dimensions,
+                                                          hand-calculated tests, error-value separation, determinism; exit 1 on any failure
+  python scripts/rutiini.py build <template> [-o FILE]    the instance table (JSON, language-neutral), N rows per variant (default 300)
+  python scripts/rutiini.py review <template>             the review packet: every row, ranges, distributions, dropped counts by reason
+
+Python is the only place the answer is computed (decision 1). The browser (PR 2) draws a row of the table and formats it; it
+calculates nothing. The table is generated in CI and never committed (decision 14). No network, no random module: the
+sampling uses the template's own integer seed (4.7), so two builds are byte-identical.
+
+Numbers are decimal strings with a point. A value is a grid value: `sn` significant digits within [min, max]. The answer is
+computed twice, independently (Decimal and exact Fractions), rounded half up with the sn of the data, and an instance whose
+rounding is a tie (or nearer than 1e-6 of one), whose sn would be ambiguous (1200 with 3 digits), or whose wrong-answer values
+the page could not tell apart from the right one is dropped and counted (4.2-4.4).
+No student data is collected here: this is a build-time tool and writes nothing a browser sends anywhere."""
+import argparse, itertools, json, pathlib, re, sys
+from decimal import Decimal, ROUND_HALF_UP, localcontext
+from fractions import Fraction
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+RUTIINIT = ROOT / "rutiinit"
+UNITS_FILE = RUTIINIT / "yksikot.json"
+VERSION = 1                      # generator version: part of the review fingerprint (PR 3)
+DEFAULT_N = 300                  # decision 13
+CAP = 20000                      # largest grid product that is enumerated; a larger one is sampled with the seed
+TIE = Fraction(1, 10**6)         # 4.3: a rounding this near a tie is dropped
+SEPARATION = Fraction(5, 2)      # 4.4.3: a wrong value is at least 2.5 acceptance widths from the right one
+MIN_PER_VARIANT = 50             # fewer survivors than this means the template is wrong, not that the grid is small
+MIN_PER_CONTEXT = 5
+MIN_TESTS = 4                    # 4.5: typical, lower bound, upper bound, rounding boundary
+TASK_KINDS = ("numero",)
+ID_RE = re.compile(r"^[a-z0-9]+-r-[a-z0-9-]+$")
+NAME_RE = re.compile(r"^[a-z][a-zA-Z0-9_]*$|^[A-Za-z]$")
+
+
+class Fail(Exception):
+    """A template or an instance the generator rejects; the message says what."""
+
+
+# ---- the integer-based generator (4.7) ---------------------------------------------------------------------------------
+class Rng:
+    def __init__(self, seed):
+        self.s = (int(seed) * 2862933555777941757 + 3037000493) % 2**64
+
+    def next(self):
+        self.s = (self.s * 6364136223846793005 + 1442695040888963407) % 2**64
+        return self.s >> 24
+
+    def below(self, n):
+        return self.next() % n
+
+
+def seed_of(seed, *names):
+    s = int(seed)
+    for name in names:
+        for ch in name:
+            s = (s * 131 + ord(ch)) % 2**61
+    return s
+
+
+# ---- dimensions: SI exponent vectors that also act as numbers in the expression evaluator -------------------------------
+class Dim(tuple):
+    def _check(self, o):
+        if not isinstance(o, Dim): raise Fail("dimensio: luku ja suure sekoitettu laskussa")
+        return o
+
+    def __add__(self, o):
+        if self._check(o) != self: raise Fail(f"dimensio: eri dimensioiden yhteen- tai vähennyslasku ({tuple(self)} ja {tuple(o)})")
+        return self
+    __sub__ = __add__
+
+    def __mul__(self, o): return Dim(a + b for a, b in zip(self, self._check(o)))
+    def __truediv__(self, o): return Dim(a - b for a, b in zip(self, self._check(o)))
+    def __pow__(self, n): return Dim(a * n for a in self)
+    def __neg__(self): return self
+
+
+def dimension_name(d, names):
+    parts = [f"{n}^{e}" for n, e in zip(names, d) if e]
+    return " ".join(parts) or "1"
+
+
+# ---- expressions: + - * / ^ (integer power), parentheses, numbers, names; one parser, three number domains -------------
+TOKEN = re.compile(r"\s*(?:(\d+\.?\d*|\.\d+)|([A-Za-z_][A-Za-z_0-9]*)|(>=|<=|==|!=|[-+*/^()<>]))")
+
+
+def tokenize(text):
+    pos, out = 0, []
+    text = text.strip()
+    while pos < len(text):
+        m = TOKEN.match(text, pos)
+        if not m: raise Fail(f"lauseke '{text}': odottamaton merkki kohdassa {pos}")
+        out.append(("num", m.group(1)) if m.group(1) else ("name", m.group(2)) if m.group(2) else ("op", m.group(3)))
+        pos = m.end()
+    return out
+
+
+class Parser:
+    def __init__(self, text):
+        self.text, self.t, self.i = text, tokenize(text), 0
+
+    def peek(self): return self.t[self.i] if self.i < len(self.t) else ("end", None)
+
+    def eat(self, op=None):
+        tok = self.peek()
+        if op and tok != ("op", op): raise Fail(f"lauseke '{self.text}': odotettiin '{op}'")
+        self.i += 1
+        return tok
+
+    def expr(self):
+        node = self.term()
+        while self.peek() in (("op", "+"), ("op", "-")):
+            node = (self.eat()[1], node, self.term())
+        return node
+
+    def term(self):
+        node = self.unary()
+        while self.peek() in (("op", "*"), ("op", "/")):
+            node = (self.eat()[1], node, self.unary())
+        return node
+
+    def unary(self):
+        if self.peek() == ("op", "-"):
+            self.eat()
+            return ("neg", self.unary())
+        return self.power()
+
+    def power(self):
+        node = self.atom()
+        if self.peek() == ("op", "^"):
+            self.eat()
+            sign = -1 if self.peek() == ("op", "-") and self.eat() else 1
+            tok = self.eat()
+            if tok[0] != "num" or "." in tok[1]: raise Fail(f"lauseke '{self.text}': potenssi on kokonaisluku")
+            node = ("^", node, sign * int(tok[1]))
+        return node
+
+    def atom(self):
+        tok = self.eat()
+        if tok[0] == "num": return ("num", tok[1])
+        if tok[0] == "name": return ("name", tok[1])
+        if tok == ("op", "("):
+            node = self.expr()
+            self.eat(")")
+            return node
+        raise Fail(f"lauseke '{self.text}': odottamaton '{tok[1]}'")
+
+
+def parse_expr(text):
+    p = Parser(text)
+    node = p.expr()
+    if p.peek()[0] != "end": raise Fail(f"lauseke '{text}': ylimääräistä loppua")
+    return node
+
+
+COMPARE = {">=": lambda a, b: a >= b, "<=": lambda a, b: a <= b, ">": lambda a, b: a > b, "<": lambda a, b: a < b,
+           "==": lambda a, b: a == b, "!=": lambda a, b: a != b}
+
+
+def parse_constraint(text):
+    p = Parser(text)
+    left = p.expr()
+    tok = p.eat()
+    if tok[0] != "op" or tok[1] not in COMPARE: raise Fail(f"rajoite '{text}': vertailu puuttuu (>=, <=, >, <, ==, !=)")
+    right = p.expr()
+    if p.peek()[0] != "end": raise Fail(f"rajoite '{text}': ylimääräistä loppua")
+    return tok[1], left, right
+
+
+def names_of(node):
+    if node[0] == "name": return {node[1]}
+    if node[0] == "num": return set()
+    if node[0] == "neg": return names_of(node[1])
+    if node[0] == "^": return names_of(node[1])
+    return names_of(node[1]) | names_of(node[2])
+
+
+def evaluate(node, env, num):
+    """`num` makes a number of this domain from a literal string; env maps names to domain values."""
+    k = node[0]
+    if k == "num": return num(node[1])
+    if k == "name":
+        if node[1] not in env: raise Fail(f"tuntematon nimi '{node[1]}'")
+        return env[node[1]]
+    if k == "neg": return -evaluate(node[1], env, num)
+    if k == "^": return evaluate(node[1], env, num) ** node[2]
+    a, b = evaluate(node[1], env, num), evaluate(node[2], env, num)
+    try:
+        if k == "+": return a + b
+        if k == "-": return a - b
+        if k == "*": return a * b
+        if k == "/": return a / b
+    except ZeroDivisionError:
+        raise Fail("nollalla jako")
+    except ArithmeticError:
+        raise Fail("nollalla jako")
+    raise Fail(f"tuntematon operaatio {k}")
+
+
+# ---- the unit table ----------------------------------------------------------------------------------------------------
+class Units:
+    def __init__(self, path=UNITS_FILE):
+        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+        self.names, self.prefix, self.atom = d["dimensiot"], d["etuliitteet"], d["yksikot"]
+        for k, a in self.atom.items():
+            if len(a["dim"]) != len(self.names): raise Fail(f"yksikkö {k}: dimension pituus")
+
+    def atom_of(self, token):
+        """(prefix factor string or None, atom id): an exact atom first (min, h, d), then prefix + atom (km, cm, hPa)."""
+        if token in self.atom: return None, token
+        if token[:1] in self.prefix and token[1:] in self.atom: return token[0], token[1:]
+        raise Fail(f"tuntematon yksikkö '{token}'")
+
+    def parts(self, unit):
+        """[(atom factor, prefix factor, dim, power)] from 'kg/m^3', 'cm^2', 'm/s^2', 'kg*m/s^2' (left to right; no parentheses)."""
+        if "(" in unit or ")" in unit: raise Fail(f"yksikkö '{unit}': sulkuja ei tueta")
+        out, sign, pos = [], 1, 0
+        for m in re.finditer(r"([*/·]?)([A-Za-zµ]+)(?:\^(-?\d+))?", unit.replace(" ", "")):
+            if m.start() != pos: raise Fail(f"yksikkö '{unit}' ei ole luettavissa")
+            pos = m.end()
+            if m.group(1) == "/": sign = -1
+            elif m.group(1) in ("*", "·"): sign = 1
+            elif out: raise Fail(f"yksikkö '{unit}': erotin puuttuu")
+            pf, aid = self.atom_of(m.group(2))
+            a = self.atom[aid]
+            out.append((a["kerroin"], self.prefix.get(pf, "1"), a["dim"], sign * int(m.group(3) or 1)))
+            if m.group(1) == "/": sign = 1            # a "/" divides the next factor only
+        if pos != len(unit.replace(" ", "")) or not out: raise Fail(f"yksikkö '{unit}' ei ole luettavissa")
+        return out
+
+    def factor(self, unit, conv):
+        f = conv("1")
+        for af, pf, _, p in self.parts(unit):
+            f = f * (conv(af) * conv(pf)) ** p
+        return f
+
+    def dim(self, unit):
+        d = Dim([0] * len(self.names))
+        for _, _, dm, p in self.parts(unit):
+            d = d * (Dim(dm) ** p)
+        return d
+
+
+# ---- numbers: grid, rounding, formatting -------------------------------------------------------------------------------
+def grid(lo, hi, sn):
+    """Every number with `sn` significant digits in [lo, hi], as decimal strings with their trailing zeros (4.1)."""
+    lo, hi = Decimal(lo), Decimal(hi)
+    if not (0 < lo <= hi): raise Fail(f"alue [{lo}, {hi}] ei ole kelvollinen")
+    out = []
+    for e in range(lo.adjusted(), hi.adjusted() + 1):
+        for m in range(10 ** (sn - 1), 10 ** sn):
+            v = Decimal(m).scaleb(e - sn + 1)
+            if lo <= v <= hi: out.append(format(v, "f"))
+    return out
+
+
+def to_decimal(x):
+    with localcontext() as c:
+        c.prec = 28
+        return Decimal(x.numerator) / Decimal(x.denominator) if isinstance(x, Fraction) else Decimal(x)
+
+
+def round_sn(x, sn):
+    """(string, Decimal, ulp exponent) of x rounded half up to sn significant digits (Decimal path)."""
+    with localcontext() as c:
+        c.prec = 60
+        x = to_decimal(x) if isinstance(x, Fraction) else x
+        e = x.adjusted()
+        q = x.quantize(Decimal(1).scaleb(e - sn + 1), rounding=ROUND_HALF_UP)
+        if q.adjusted() > e:
+            e = q.adjusted()
+            q = x.quantize(Decimal(1).scaleb(e - sn + 1), rounding=ROUND_HALF_UP)
+        return format(q, "f"), q, e - sn + 1
+
+
+def round_fraction(x, sn):
+    """The same rounding on exact Fractions (the independent second way, 4.4.1)."""
+    neg = x < 0
+    x = abs(x)
+    e = len(str(x.numerator)) - len(str(x.denominator))
+    while Fraction(10) ** e > x: e -= 1
+    while Fraction(10) ** (e + 1) <= x: e += 1
+    ulp = Fraction(10) ** (e - sn + 1)
+    m = int(x / ulp + Fraction(1, 2))               # floor for positive numbers: half up
+    r = m * ulp
+    return -r if neg else r, ulp, (x / ulp) % 1
+
+
+def sn_of(spec, svars):
+    if isinstance(spec, int): return spec
+    names = [spec] if isinstance(spec, str) else spec
+    return min(svars[n] for n in names)
+
+
+# ---- template shape ----------------------------------------------------------------------------------------------------
+def variant_var_ranges(variant, ctx):
+    out = {}
+    for name, v in variant["muuttujat"].items():
+        rng = (ctx.get("alue") or {}).get(name) or v.get("alue")
+        if not rng or len(rng) != 2: raise Fail(f"{variant['id']}/{ctx['id']}: muuttujalla {name} ei ole aluetta")
+        out[name] = rng
+    return out
+
+
+def validate(tpl, units):
+    """Error strings for the template's shape and its formulas' dimensions (nothing is generated)."""
+    err = []
+
+    def bad(msg): err.append(f"{tpl.get('id', '?')}: {msg}")
+    for k in ("v", "id", "kurssi", "taito", "siemen", "varianttia", "testit"):
+        if k not in tpl: bad(f"puuttuu kenttä '{k}'")
+    if err: return err
+    if tpl["v"] != 1: bad("v on 1")
+    if not ID_RE.match(tpl["id"]): bad("tunnus muotoa <kurssi>-r-<taito>")
+    if not isinstance(tpl["siemen"], int): bad("siemen on kokonaisluku")
+    n = tpl.get("n", DEFAULT_N)
+    if not (isinstance(n, int) and 1 <= n <= 2000): bad("n on kokonaisluku 1…2000")
+    if not tpl["varianttia"]: bad("ei variantteja")
+    seen = set()
+    for var in tpl["varianttia"]:
+        vid = var.get("id", "?")
+        tag = f"{vid}"
+        try:
+            if vid in seen: raise Fail("variantin tunnus kahdesti")
+            seen.add(vid)
+            if var.get("tyyppi") not in TASK_KINDS: raise Fail(f"tyyppi {var.get('tyyppi')!r}: vain {TASK_KINDS} (valinta tulee pohjien 3–5 yhteydessä)")
+            if not (isinstance(var.get("paino"), int) and var["paino"] >= 1): raise Fail("paino on kokonaisluku ≥ 1")
+            mv = var.get("muuttujat") or {}
+            if not mv: raise Fail("ei muuttujia")
+            dims = {}
+            for name, spec in mv.items():
+                if not NAME_RE.match(name): raise Fail(f"muuttujan nimi {name!r}")
+                if not (isinstance(spec.get("sn"), int) and 1 <= spec["sn"] <= 6): raise Fail(f"{name}: sn 1…6")
+                dims[name] = units.dim(spec["yksikko"])
+            ctxs = var.get("kontekstit") or []
+            if not ctxs: raise Fail("ei konteksteja")
+            if len({c["id"] for c in ctxs}) != len(ctxs): raise Fail("kontekstin tunnus kahdesti")
+            for c in ctxs:
+                for name, rng in variant_var_ranges(var, c).items():
+                    grid(rng[0], rng[1], mv[name]["sn"])
+            ans = var.get("vastaus") or {}
+            if ans.get("tarkistus") not in ("tavallinen", "tarkka"): raise Fail("vastaus.tarkistus on tavallinen tai tarkka")
+            f = parse_expr(ans["kaava"])
+            if not names_of(f) <= set(mv): raise Fail(f"kaavassa tuntemattomia nimiä {sorted(names_of(f) - set(mv))}")
+            got, want = evaluate(f, dims, lambda s: Dim([0] * len(units.names))), units.dim(ans["yksikko"])
+            if got != want:
+                raise Fail(f"dimensiotarkistus: kaava on {dimension_name(got, units.names)}, vastausyksikkö {ans['yksikko']} on {dimension_name(want, units.names)}")
+            sns = ans.get("sn")
+            if not (isinstance(sns, int) or isinstance(sns, str) and sns in mv or isinstance(sns, list) and sns and all(s in mv for s in sns)):
+                raise Fail("vastaus.sn on kokonaisluku, muuttujan nimi tai luettelo nimiä")
+            for r in var.get("rajoitteet") or []:
+                _, a, b = parse_constraint(r)
+                if not (names_of(a) | names_of(b)) <= set(mv) | {"vastaus"}: raise Fail(f"rajoite '{r}': tuntematon nimi")
+            ids = [e.get("id") for e in var.get("virheet") or []]
+            if len(set(ids)) != len(ids) or not all(ids): raise Fail("virheiden tunnukset puuttuvat tai toistuvat")
+            for e in var.get("virheet") or []:
+                if not names_of(parse_expr(e["kaava"])) <= set(mv): raise Fail(f"virhe {e['id']}: tuntemattomia nimiä")
+        except (Fail, KeyError, TypeError) as ex:
+            bad(f"{tag}: {ex if isinstance(ex, Fail) else 'kenttä puuttuu tai on väärän tyyppinen: ' + repr(ex)}")
+    variants = {v.get("id") for v in tpl["varianttia"]}
+    for variant in variants:
+        cnt = sum(1 for t in tpl["testit"] if t.get("variantti") == variant)
+        if cnt < MIN_TESTS: bad(f"{variant}: käsin laskettuja testejä {cnt}, vaaditaan vähintään {MIN_TESTS}")
+    for t in tpl["testit"]:
+        if t.get("variantti") not in variants: bad(f"testi viittaa tuntemattomaan varianttiin {t.get('variantti')!r}")
+    return err
+
+
+# ---- one instance ------------------------------------------------------------------------------------------------------
+def make_instance(units, variant, values, ctx_id=None):
+    """(instance dict, None) or (None, drop reason). Raises Fail when the two ways of computing disagree (a generator fault)."""
+    mv = variant["muuttujat"]
+    dims = {n: units.dim(s["yksikko"]) for n, s in mv.items()}
+    svars = {n: s["sn"] for n, s in mv.items()}
+    p = {}
+    for name, spec in mv.items():
+        s = values[name]
+        canon, _, ulp_exp = round_sn(Decimal(s), spec["sn"])
+        if canon != s: raise Fail(f"{name} = {s}: ei ole {spec['sn']} merkitsevän numeron luku (odotettiin {canon})")
+        if ulp_exp > 0: return None, "monitulkintainen-lahtoarvo"
+        p[name] = s
+    ans = variant["vastaus"]
+    formula = parse_expr(ans["kaava"])
+    sn = sn_of(ans["sn"], svars)
+    # first way: exact rationals
+    env_f = {n: Fraction(p[n]) * units.factor(mv[n]["yksikko"], Fraction) for n in mv}
+    x = evaluate(formula, env_f, Fraction) / units.factor(ans["yksikko"], Fraction)
+    if x <= 0: return None, "ei-positiivinen"
+    # second way: Decimal
+    with localcontext() as c:
+        c.prec = 28
+        env_d = {n: Decimal(p[n]) * units.factor(mv[n]["yksikko"], Decimal) for n in mv}
+        xd = evaluate(formula, env_d, Decimal) / units.factor(ans["yksikko"], Decimal)
+    rs, rq, ulp_exp = round_sn(xd, sn)
+    rf, ulp, frac = round_fraction(x, sn)
+    if abs(frac - Fraction(1, 2)) < TIE: return None, "tasapeli"
+    if Fraction(rs) != rf: raise Fail(f"laskentatavat eroavat: Decimal {rs}, Fraction {to_decimal(rf)} ({p})")
+    if ulp_exp > 0: return None, "monitulkintainen-vastaus"
+    if any(Fraction(v) == rf for v in p.values()): return None, "sama-kuin-lahtoarvo"
+    for r in variant.get("rajoitteet") or []:
+        op, a, b = parse_constraint(r)
+        env = {**{n: Fraction(v) for n, v in p.items()}, "vastaus": rf}
+        if not COMPARE[op](evaluate(a, env, Fraction), evaluate(b, env, Fraction)): return None, "rajoite"
+    # dimension round trip: the rounded answer in its own unit is the SI quantity divided by the unit's factor
+    if evaluate(formula, env_f, Fraction) != x * units.factor(ans["yksikko"], Fraction): raise Fail("paluumuunnos ei täsmää")
+    accept = ulp / 2 if ans["tarkistus"] == "tarkka" else max(Fraction(2, 100) * rf, ulp / 2)
+    mist = []
+    for e in variant.get("virheet") or []:
+        try:
+            ev = evaluate(parse_expr(e["kaava"]), {n: Fraction(v) for n, v in p.items()}, Fraction)
+        except Fail:
+            return None, "virhe-maarittelematon"
+        if ev <= 0: return None, "virhe-maarittelematon"
+        es, eq, _ = round_sn(to_decimal(ev), sn)
+        mist.append((e["id"], es, Fraction(es)))
+    for i, (_, _, a) in enumerate(mist):
+        if abs(a - rf) <= SEPARATION * accept: return None, "virhe-lahella-oikeaa"
+        if any(abs(a - b) <= accept for _, _, b in mist[:i]): return None, "virheet-eivat-erotu"
+    inst = {"k": ctx_id, "p": p, "a": rs, "sn": sn, "m": [{"id": i, "a": s} for i, s, _ in mist]}
+    inst["_tie"] = float(abs(frac - Fraction(1, 2)))     # build-time only (selection); removed before output
+    inst["_x"] = rf
+    return inst, None
+
+
+# ---- one variant: grid, filters, selection (4.7) ----------------------------------------------------------------------
+def contexts_candidates(variant, ctx, rng, cap=CAP):
+    mv = variant["muuttujat"]
+    ranges = variant_var_ranges(variant, ctx)
+    names = list(mv)
+    grids = [grid(ranges[n][0], ranges[n][1], mv[n]["sn"]) for n in names]
+    total = 1
+    for g in grids: total *= len(g)
+    if total <= cap:
+        return [dict(zip(names, c)) for c in itertools.product(*grids)]
+    out = {tuple(g[0] for g in grids), tuple(g[-1] for g in grids)}
+    while len(out) < cap: out.add(tuple(g[rng.below(len(g))] for g in grids))
+    return [dict(zip(names, c)) for c in sorted(out, key=lambda c: tuple(grids[i].index(v) for i, v in enumerate(c)))]
+
+
+def generate_variant(units, tpl, variant):
+    """(instances, report). Deterministic: the same template gives the same table byte for byte."""
+    n = tpl.get("n", DEFAULT_N)
+    rng = Rng(seed_of(tpl["siemen"], tpl["id"], variant["id"]))
+    ctxs = variant["kontekstit"]
+    dropped, per_ctx, grid_total = {}, [], 0
+    for ctx in ctxs:
+        keep = []
+        cands = contexts_candidates(variant, ctx, rng)
+        grid_total += len(cands)
+        for vals in cands:
+            inst, why = make_instance(units, variant, vals, ctx["id"])
+            if inst: keep.append(inst)
+            else: dropped[why] = dropped.get(why, 0) + 1
+        per_ctx.append(keep)
+    survivors = sum(len(k) for k in per_ctx)
+    if survivors < MIN_PER_VARIANT: raise Fail(f"{variant['id']}: vain {survivors} ilmentymää jäi jäljelle (pudotettu: {dropped})")
+    chosen = []
+    for ci, keep in enumerate(per_ctx):
+        if len(keep) < MIN_PER_CONTEXT: raise Fail(f"{variant['id']}/{ctxs[ci]['id']}: vain {len(keep)} ilmentymää jäi jäljelle")
+        quota = n // len(ctxs) + (1 if ci < n % len(ctxs) else 0)
+        if len(keep) <= quota:
+            chosen += keep
+            continue
+        must = []
+        for name in variant["muuttujat"]:
+            by = sorted(range(len(keep)), key=lambda i: (Fraction(keep[i]["p"][name]), i))
+            must += [by[0], by[-1]]
+        by = sorted(range(len(keep)), key=lambda i: (keep[i]["_x"], i))
+        must += [by[0], by[-1], min(range(len(keep)), key=lambda i: (keep[i]["_tie"], i))]   # edges and the nearest surviving tie
+        pick = []
+        for i in must:
+            if i not in pick: pick.append(i)
+        pick = pick[:quota]
+        rest = [i for i in range(len(keep)) if i not in pick]
+        for j in range(len(rest) - 1, 0, -1):                  # Fisher-Yates with the template's own generator
+            k = rng.below(j + 1)
+            rest[j], rest[k] = rest[k], rest[j]
+        pick += rest[:quota - len(pick)]
+        chosen += [keep[i] for i in sorted(pick)]
+    out = []
+    for i, inst in enumerate(chosen):
+        row = {"id": f"{tpl['id']}#{variant['id']}#{i:04d}", **{k: v for k, v in inst.items() if not k.startswith("_")}}
+        out.append(row)
+    report = {"variantti": variant["id"], "ruudukko": grid_total, "jai": survivors, "valittu": len(out), "pudotettu": dropped,
+              "kontekstit": {c["id"]: sum(1 for r in out if r["k"] == c["id"]) for c in ctxs}}
+    return out, report
+
+
+def build(tpl, units):
+    err = validate(tpl, units)
+    if err: raise Fail("; ".join(err))
+    table, reports = [], []
+    for variant in tpl["varianttia"]:
+        rows, rep = generate_variant(units, tpl, variant)
+        table.append({"variantti": variant["id"], "paino": variant["paino"], "tarkistus": variant["vastaus"]["tarkistus"],
+                      "yksikko": variant["vastaus"]["yksikko"], "ilmentymat": rows})
+        reports.append(rep)
+    check_tests(tpl, units)
+    return {"v": 1, "generaattori": VERSION, "id": tpl["id"], "n": tpl.get("n", DEFAULT_N), "variantit": table}, reports
+
+
+def check_tests(tpl, units):
+    """4.5: the hand-calculated tests, computed apart from the generator, must all match; one miss stops the build."""
+    by = {v["id"]: v for v in tpl["varianttia"]}
+    for t in tpl["testit"]:
+        variant = by[t["variantti"]]
+        if set(t["syote"]) != set(variant["muuttujat"]): raise Fail(f"testi {t['syote']}: muuttujat eivät täsmää")
+        inst, why = make_instance(units, variant, t["syote"])
+        if not inst: raise Fail(f"testi {t['variantti']} {t['syote']}: ilmentymä pudotettiin ({why})")
+        if inst["a"] != t["vastaus"]: raise Fail(f"testi {t['variantti']} {t['syote']}: generaattori antoi {inst['a']}, käsin laskettu {t['vastaus']}")
+
+
+def dumps(table):
+    return json.dumps(table, ensure_ascii=False, separators=(",", ":"), sort_keys=False)
+
+
+# ---- the commands ------------------------------------------------------------------------------------------------------
+def template_files(names=()):
+    if names: return [pathlib.Path(n) for n in names]
+    return sorted(p for p in RUTIINIT.rglob("*.json") if p != UNITS_FILE)
+
+
+def load(path):
+    return json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+
+
+def check(names=()):
+    units = Units()
+    bad = 0
+    files = template_files(names)
+    for f in files:
+        try:
+            tpl = load(f)
+            a, reports = build(tpl, units)
+            b, _ = build(tpl, units)
+            if dumps(a) != dumps(b): raise Fail("kaksi rakennusta antoi eri taulukon (determinismi)")
+            rows = sum(len(v["ilmentymat"]) for v in a["variantit"])
+            print(f"ok   {f.name}: {len(tpl['varianttia'])} varianttia, {rows} ilmentymää, pudotettu " + ", ".join(f"{r['variantti']} {sum(r['pudotettu'].values())}" for r in reports))
+        except (Fail, KeyError, ValueError, OSError) as ex:
+            bad += 1
+            print(f"FAIL {f.name}: {ex}")
+    if not files: print("ei pohjia (rutiinit/): yksikkötaulukko tarkistettu")
+    return 1 if bad else 0
+
+
+def review(path):
+    units = Units()
+    tpl = load(path)
+    table, reports = build(tpl, units)
+    print(f"# Katselmointipaketti: {tpl['id']}\n\nGeneraattori {VERSION}, siemen {tpl['siemen']}, n {tpl.get('n', DEFAULT_N)}. Kaikki rivit; luvut merkkijonoja.\n")
+    for v, rep in zip(table["variantit"], reports):
+        rows = v["ilmentymat"]
+        print(f"## {rep['variantti']}\n\nRuudukko {rep['ruudukko']}, ehdot läpäisi {rep['jai']}, valittu {rep['valittu']}. Pudotettu syittäin: {rep['pudotettu'] or '-'}.\n")
+        print("Kontekstit: " + ", ".join(f"{k} {n}" for k, n in rep["kontekstit"].items()) + "\n")
+        names = list(rows[0]["p"])
+        for n in names:
+            vals = sorted((Fraction(r["p"][n]) for r in rows))
+            print(f"- {n}: pienin {float(vals[0]):g}, suurin {float(vals[-1]):g}, mediaani {float(vals[len(vals) // 2]):g}")
+        ans = sorted(Fraction(r["a"]) for r in rows)
+        print(f"- vastaus ({v['yksikko']}, {v['tarkistus']}): pienin {float(ans[0]):g}, suurin {float(ans[-1]):g}, mediaani {float(ans[len(ans) // 2]):g}\n")
+        print("| id | k | " + " | ".join(names) + " | vastaus | sn | virhearvot |\n|---|---|" + "---|" * len(names) + "---|---|---|")
+        for r in rows:
+            print(f"| {r['id']} | {r['k']} | " + " | ".join(r["p"][n] for n in names) + f" | {r['a']} | {r['sn']} | " + ", ".join(f"{m['id']}={m['a']}" for m in r["m"]) + " |")
+        print()
+    return 0
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    c = sub.add_parser("check"); c.add_argument("files", nargs="*")
+    b = sub.add_parser("build"); b.add_argument("file"); b.add_argument("-o", "--out")
+    r = sub.add_parser("review"); r.add_argument("file")
+    a = ap.parse_args(argv)
+    try:
+        if a.cmd == "check": return check(a.files)
+        if a.cmd == "review": return review(a.file)
+        table, _ = build(load(a.file), Units())
+        text = dumps(table)
+        if a.out: pathlib.Path(a.out).write_text(text, encoding="utf-8")
+        else: print(text)
+        return 0
+    except Fail as ex:
+        print(f"FAIL {ex}", file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
