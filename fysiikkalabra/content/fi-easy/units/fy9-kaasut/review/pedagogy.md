@@ -1,19 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 1bca8c501ecbd389
+VERDICT: PASS
+CONTENT-HASH: bc1af099d6f3d3dd
 
-This is a delta review of the new tasks s10 and s11 only.
+This is a delta review of the new tasks s10 and s11 only (re-review after the edits).
 
 ## Blocking
-- The model answers (solutions.md) of s10 and s11 are word for word the fi text. Only the task texts, hints and criteria were lightly simplified, so the part that teaches is not easy Finnish. Examples: s10 b Periaate is five long sentences in one block (about 70 words, with "syrjäyttämän", "nettovoiman suuntaan", "ilman hitaus jarruttavat"); s10 c Mallivastaus and the Oletukset paragraph ("Kun pallo ei enää laajene, tilavuus pysyy samana mutta ilman tiheys pienenee, ja silloin noste alkaa pienentyä; ennen sitä kuori voi myös revetä") use semicolons and long subordinate chains; s11 b/c Periaate and Vastaus likewise (about 45 words per sentence). Required change: in solutions.md of both tasks split the Periaate, Vastaus, Järkevyys and Mallivastaus sentences to about 12 to 15 words, one idea each, keep numbers and formulas unchanged, replace semicolons with full stops, and drop the "kolme merkitsevää numeroa kuten annetuissa luvuissa" style asides or say them in two short sentences. The "Yleisiä virheitä" lines can stay short as they are.
-- The hints of s11 b and c still contain long sentences with abstract terms ("Suurinta syväystä vastaava kokonaismassa saadaan kelluvan kappaleen ehdosta"); rewrite as "Laske kokonaismassa, kun syväys on suurin. Käytä ehtoa noste = paino."
+- None. The earlier blockers are fixed: the solutions are now in short plain sentences (one idea each, no long semicolon chains in Periaate, Mallivastaus, Oletukset and Järkevyys), the s11 b hint now reads "Laske kokonaismassa, kun syväys on suurin. Käytä ehtoa noste = paino", and "syväys" and "vapaalaita" are glossed in the task and the solution. The missing figure is Polish.
 
 ## Polish
-- The task texts are better than fi (shorter sentences, "Turvamääräys sanoo:"), and s10 a text and criteria are good. s10 b "Piirrä ... Laske ..." split into two sentences is good.
-- Add a one-line gloss at the first use of "syväys" and "vapaalaita" (for example "syväys = kuinka syvällä pohja on vedessä", "vapaalaita = matka vedenpinnasta kannen reunaan"); both are new words.
-- Same content points as fi: s10 a reasonableness criterion is weak; s11 c states equality of buoyant forces in the question; a small correct-diagram figure would help self-grading. The missing figure is Polish, not Blocking.
-- The `intro` is simplified correctly and still describes the set.
+- s11 a Vastaus, s11 a/b Muunnokset still use a semicolon; split into two sentences.
+- s10 c: "ilmanvastus tasapainottaa nettovoiman" is odd; "ilmanvastus ja noste vastaavat painoa" would be plainer.
+- Terms such as "syrjäytetty", "nettovoima" and "ideaalikaasu" are kept (physics terms); a short gloss at first use would help S2 readers.
+- Same content points as fi: s10 a reasonableness criterion, s11 c states equal buoyancy, a correct-diagram figure.
 
 ## Checked
-- Numbers, units, formulas, point splits (15 each) and criteria match fi.
-- Questions are clear; hints go question, relation, step; the mistakes section is realistic.
-- The task text reading level is lower than fi, but the solutions are not, hence FAIL.
+- Numbers, formulas, points (15 each), hints and criteria match fi; the s10 c physics fix and the "kaksi tai kolme merkitsevää numeroa" wording are in.
+- Reading level is clearly lower than fi in the task texts and now in the model answers; the seven-step structure and the mistakes section are intact; `intro` is simplified and still fits.

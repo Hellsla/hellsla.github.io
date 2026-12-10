@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 6cb93ada2cbcd613
+CONTENT-HASH: 7a753f0936d9ddb2
 
-This is a delta review of the new tasks s9 and s10 only.
+This is a delta review of the new tasks s9 and s10 only (re-review after the changes).
 
 ## Blocking
 None.
 
 ## Polish
-- The English solutions keep the Finnish headings "Yleisiä virheitä" and "Hyväksytään myös"; if this is not the pipeline's fixed convention, translate them.
-- s10 d model answer: "about four times as much" is ambiguous (the vapour's increase is about 3.7 times the air's increase; the pressure itself grows 43 times). Say "the increase is about four times the air's increase".
-- s9 d: the assumptions (uniform temperature, all excess condenses) are only revealed in the marking scheme (1 point); mention them in the task or a hint.
+- s9 d assumption "pinnat eivät sido vettä" / "surfaces do not bind water" is obscure to a student; the point is that water condensing on cold surfaces is still counted as condensed. Say it that way or drop the phrase.
+- The English solutions keep the headings "Yleisiä virheitä" and "Hyväksytään myös"; translate them unless fixed by the pipeline.
 
 ## Checked
-- Read the new tasks s9 and s10 with solutions, answers.py and the chapter excerpt; recomputed key numbers (1,637 kPa; 484 g; 108 g; 98,66 kPa; 106,3 kPa; 227 kPa; common-mistake values 690 g and 104,4 kPa).
-- Point splits: s9 3+4+4+4 and s10 3+5+4+3 = 15 each; criteria match what each part asks.
-- The unit `intro` (ten tasks; heat, changes of state, saturated vapour, balance, expansion, heat transfer) still describes the set.
-- en is faithful to fi: same numbers, formulas, hints, criteria and answers; terms (partial pressure, saturated vapour pressure, dew point) are consistent and natural.
-- The s10 assumptions are stated clearly enough in the task text. Hints go question, relation, step without giving the answer; the model answers teach in the required steps; mistakes are realistic; the rubric is gradable by a student alone; difficulty rises sensibly and the new contexts aid transfer.
+- Re-read the refreshed packet: new tasks s9 and s10 with solutions, answers.py and the chapter excerpt; changed items checked: s10 a tolerance 0,02, s10 b/c without `answer` (rubric-marked), s9 d assumptions in the model answer, glass wording, s10 d "neljä kertaa niin paljon kuin ilman osapaineen kasvu".
+- Point splits s9 3+4+4+4 and s10 3+5+4+3 = 15; criteria match the questions; the unit `intro` still describes the set.
+- Hints go question, relation, step without the answer; model answers keep Annettu/Kysytty/Periaate/Kaava/Muunnokset/Sijoitus/Vastaus/Järkevyys; mistakes realistic; s10 assumptions clear in the task text.
+- The removal of the numeric answer from s10 b/c is fine: the rubric (concept, equation, calculation with 102,0 and 106,3 / 125,6 and 227, units) is gradable by a student alone and the model answer shows the values.
+- en is faithful to fi (numbers, formulas, hints, criteria).
