@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: b1479c424d7c99bc
+CONTENT-HASH: dc7d2e6f6a18f34a
 
-This is a delta review of the new tasks fy9-lampo-s9 and fy9-lampo-s10 only (fi); the rest of the unit was not judged. It is the second round, after the fixes to the first round's Blocking items.
+This is a delta review of the new tasks fy9-lampo-s9 and fy9-lampo-s10 only (fi); the rest of the unit was not judged. It is the second round, after the fixes to the first round's Blocking items. Since then only the s9 d `calculation` rubric detail was shortened to `ρV = 376 g; 484 g − 376 g ≈ 108 g`; it is still correct.
 
 ## Blocking
 (none)

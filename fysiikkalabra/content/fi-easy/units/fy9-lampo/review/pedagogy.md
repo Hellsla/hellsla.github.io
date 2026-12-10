@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 733ba744d453edc0
+CONTENT-HASH: 5431da39d02e4faf
 
 This is a delta review of the new tasks s9 and s10 only (re-review after the changes).
 
@@ -17,3 +17,4 @@ None. The earlier blockers are resolved: the s9 and s10 solutions are now in sho
 - Hints go question, relation, step without the answer; model answers keep Annettu/Kysytty/Periaate/Kaava/Muunnokset/Sijoitus/Vastaus/Järkevyys; mistakes realistic; s10 assumptions clear in the task text.
 - The removal of the numeric answer from s10 b/c is fine: the rubric (concept, equation, calculation with 102,0 and 106,3 / 125,6 and 227, units) is gradable by a student alone and the model answer shows the values.
 - Reading level: task texts, hints and most solution text are short plain sentences with the same numbers and formulas as fi.
+- Re-checked s9 d calculation criterion after the shortening: still gradable (the 9,41 x 40 substitution stays in the model answer).

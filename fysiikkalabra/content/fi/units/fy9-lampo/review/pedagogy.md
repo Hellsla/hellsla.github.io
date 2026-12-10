@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b1479c424d7c99bc
+CONTENT-HASH: dc7d2e6f6a18f34a
 
 Tämä on vain uusien tehtävien s9 ja s10 delta-arvio (uusinta-arvio muutosten jälkeen).
 
@@ -15,3 +15,4 @@ Ei ole.
 - Point splits s9 3+4+4+4 and s10 3+5+4+3 = 15; criteria match the questions; the unit `intro` still describes the set.
 - Hints go question, relation, step without the answer; model answers keep Annettu/Kysytty/Periaate/Kaava/Muunnokset/Sijoitus/Vastaus/Järkevyys; mistakes realistic; s10 assumptions clear in the task text.
 - The removal of the numeric answer from s10 b/c is fine: the rubric (concept, equation, calculation with 102,0 and 106,3 / 125,6 and 227, units) is gradable by a student alone and the model answer shows the values.
+- Re-checked s9 d calculation criterion after the shortening: still gradable (the 9,41 x 40 substitution stays in the model answer).
