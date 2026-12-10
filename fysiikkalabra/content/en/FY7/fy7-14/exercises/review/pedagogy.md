@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1cd84507a40169a5
-SCOPE: delta added-exercise from 291696921cfea191 base 267855b7335a
+CONTENT-HASH: 3f2e828fc2f8483e
 
 ## Blocking
 
 ## Polish
-- exercises.json fy7-14-L2-09 — the 10^-5 distractor has value 3.04e-6, right at the rounding border (a 3.16 rule gives 10^-6, the same as another option); pick a slip with a clearer value.
-- solutions.md fy7-14-L2-09 Reasonableness — 'and of the size of the wavelength of light' is garbled; say it is a fraction of the wavelength (about a fifth).
+- exercises.json fy7-14-L2-09 — feedback "The result has same order of magnitude" lost its article; write "has the same order of magnitude" (and note it differs from the correct decade only by wording: the 10^-7 vs 10^-6 distinction is the real point).
 
 ## Checked
-- Delta: only fy7-14-L2-09 added; the rest unchanged and not re-reviewed.
-- d=lambda/(4n)=99.6 nm checked; phase-inversion reasoning (n_air<n_coating<n_glass) correct and the thinnest-coating condition 2nd=lambda/2 matches.
-- Distractors each map to one named slip (unit prefix, inverted formula, wrong constant) and their feedback repairs it with the number the slip gives.
-- Rounding rule (factor above 3 moves up) is applied consistently to every option's value.
-- Estimate-first then exact check: a task of a kind new to the set, fits the level and is not a repeat of the other exercises.
-- Language checked: en. Hash 1cd84507a40169a5 at start and end.
+- Delta only: L2-09 distractor changed, one feedback line, solution reasonableness, answers.py.
+- New 10^2 m distractor: 550/(4·1.38)=99.6 read as metres = 9.96e1 m, decade 2; single named slip, feedback repairs it with the unit conversion. Previous border-value polish resolved.
+- Remaining distractors 10^-4 (nm as µm) and 10^-6 (d = λ, 5.5e-7 m) stay clear of the rounding border.
+- Reasonableness now says about a fifth of the wavelength (99.6:550 ≈ 0.18): correct, garbled wording fixed.
+- Language checked: en. Hash 3f2e828fc2f8483e at start and end.

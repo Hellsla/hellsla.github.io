@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 00484ac60959f3b8
-SCOPE: delta added-exercise from fbca9cb4cd8dd561 base 267855b7335a
+CONTENT-HASH: c9fbe0149ec09fe8
 
 ## Blocking
 
 ## Polish
-- [Minor] closer calculation — the threshold is "above 3.5" while the other estimate tasks of the course say "above 3"; use one threshold.
+- [Minor] solutions.md Formula in symbols — "Neighbouring fringes differ by one order" can be misread as order of magnitude; write "differ by one in the order number $k$".
 
 ## Checked
-- Delta: added exercise fy7-13-L1-10 (order of magnitude), solution and feedback. Opened at full size: fy7-13-open-exercises-1280-9 and -10. KaTeX renders, display fractions and the aligned estimate/closer-calculation rows are readable, equals signs aligned, units upright with thin spaces, answer boxed, no clipping or overflow; the set still reads as one with the other estimation tasks. Other tasks untouched.
+- Delta: fy7-13-L1-10 solution (full-size captures open-exercises-1280-9 and -10) and the reworded feedback from the task text. The closer calculation is now three separate display rows (\lambda L, d, \Delta y), each in its own box, units upright with thin space, no clipping; the threshold is now 3, as in the other estimation tasks. Formula-in-symbols paragraph and boxed formula read well; the answer is set apart and the reasonableness block is clear.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

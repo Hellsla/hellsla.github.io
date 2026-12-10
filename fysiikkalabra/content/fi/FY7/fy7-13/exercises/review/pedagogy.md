@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ee4d5013c66598b4
-SCOPE: delta added-exercise from bc53e2d35d35e80e base 80871a5bf658
+CONTENT-HASH: 44dd5fe99e25330a
 
 ## Blocking
 - none
 
 ## Polish
-- fy7-13-L1-10 solution Tarkempi lasku: 'Kerroin 6,3 on yli 3,5' uses a different threshold from the set's 'yli 3'; make it 'yli 3' and state the rule in the task (shared note).
-- Correct-option feedback and Tarkempi lasku are garbled: 'joten Δy: 633·10^-9·2,0 : (2,0·10^-4)'. Write 'Δy = λL : d = 633·10^-9 m · 2,0 m : (2,0·10^-4 m) = 6,3·10^-3 m'.
-- Double slit is used in the set (L3-04) and in L1 the slit task fits the Kaava Δy = λL : d only if the lesson teaches it; check that the lesson Kaava gives it (this packet's brief shows it in one line). No Sovella repeat.
+- solutions.md fy7-13-L1-10 Tarkempi lasku: the display line "λL = 1,27·10^-6 m² d = 2,0·10^-4 m Δy = 6,3·10^-3 m" runs three quantities together with no separators; write them as three lines or join with "ja" / commas, and add the step Δy = 1,27·10^-6 : 2,0·10^-4.
+- The threshold "yli 3" is still stated only inside the solution, not in the task; a short shared note would help.
 
 ## Checked
-- Added exercise fy7-13-L1-10: level, wording (situation first, question last), solution steps (Kaava symbolein, Arvio päässä, Tarkempi lasku, Järkevyys), option and reason feedback.
-- Distractor arithmetic checks (6,3·10^-6, 6,3·10^-4, 6,3 m); the unit-prefix traps are the real slips; L1 now has ten, the last one the only estimation task.
-- Shared: the rounding rule for order of magnitude is stated only inside the solutions, not in the tasks or the lesson briefs.
-- Language checked: fi. Hash ee4d5013c66598b4 at start and end.
+- Earlier Polish repaired: garbled feedback now reads Δy = λL : d with values; threshold now "yli 3" like the rest of the set.
+- Kaava symbolein now derives Δy from d sinθ = kλ and sinθ ≈ tanθ = y_k : L, with k and k+1 explained; a student can follow it.
+- Numbers: 633e-9·2,0 = 1,27e-6; /2,0e-4 = 6,3e-3; order 10^-2 correct.
+- Language checked: fi. Hash 44dd5fe99e25330a at start and end.

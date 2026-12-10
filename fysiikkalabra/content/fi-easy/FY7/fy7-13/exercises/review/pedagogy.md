@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d1feea81070e5c4e
-SCOPE: delta added-exercise from a952234140fa9baa base 267855b7335a
+CONTENT-HASH: 6233e5acbd152ec9
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md fy7-13-L1-10, Tarkempi lasku — "Δy: 633·10⁻⁹·2,0 : (2,0·10⁻⁴), eli …" and "yli 3,5" are unclear and differ from the "yli 3" of the other sets. Fix: "Δy = λL : d = 633·10⁻⁹ m · 2,0 m : (2,0·10⁻⁴ m) = 6,3·10⁻³ m. Kerroin 6,3 on yli 3, joten suuruusluokka on 10⁻² m." Same form in the choice feedbacks.
-- Correct-option feedback says "muutaman millimetrin luokkaa" beside 10⁻² m: add "6,3 mm on lähempänä 10⁻² m kuin 10⁻³ m".
-- Level 1 is at the upper edge (nm and mm conversions plus the small-angle formula); acceptable because the formula is given in the lesson and the choices guide.
+- solutions.md ~l.66-70, "Tarkempi lasku" — three displayed lines for λL, d and Δy follow "kun" without saying that Δy is the result; add "Siis" before the last line, or write one chain $\Delta y = \dfrac{1{,}27\cdot10^{-6}\,\text{m}^2}{2{,}0\cdot10^{-4}\,\text{m}} = 6{,}3\cdot10^{-3}\,\text{m}$.
 
 ## Checked
-- Choices recomputed: 6,3·10⁻⁶, 6,3·10⁻⁴, 6,3·10⁻³, 6,3 m; each matches one named unit error.
-- Context authentic (laser double slit), question last, no repeat of the lesson's sodium example.
-- Solution has all parts, symbols first; the small-angle check is a good step.
+- Previous polish fixed: the formula is derived from d sin θ = kλ with the small-angle step and Δy = y(k+1) − y(k); "yli 3" matches the other sets.
+- Correct-option feedback is now clear, and "6,3·10⁻³ m" is consistent with the key 10⁻² m.
+- Arithmetic recomputed: λL = 1,266·10⁻⁶ m², Δy = 6,3 mm.
 - Language checked: fi-easy.

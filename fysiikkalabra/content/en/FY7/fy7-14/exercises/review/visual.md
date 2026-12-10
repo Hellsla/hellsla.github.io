@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1cd84507a40169a5
-SCOPE: delta added-exercise from 291696921cfea191 base 267855b7335a
+CONTENT-HASH: 3f2e828fc2f8483e
 
 ## Blocking
 
 ## Polish
-- [Minor] reasonableness — "and of the size of the wavelength of light" is loose (100 nm vs 550 nm); say "a fraction of the wavelength of light".
+- [Minor] exercises.json, feedback of the "quarter of the wavelength in vacuum" option — "The result has same order of magnitude" lacks "the"; write "The result has the same order of magnitude".
 
 ## Checked
-- Delta: added exercise fy7-14-L2-09 (order of magnitude), solution and feedback. Opened at full size: fy7-14-open-exercises-L2-1280-11 (solution end; the task card was judged from the packet text). KaTeX renders, display fractions and the aligned estimate/closer-calculation rows are readable, equals signs aligned, units upright with thin spaces, answer boxed, no clipping or overflow; the set still reads as one with the other estimation tasks. Other tasks untouched.
+- Delta: fy7-14-L2-09 solution (full-size captures open-exercises-L2-1280-10 and -11): the new reasonableness sentence (99.6 : 550 ≈ 0.18) renders cleanly with colon division, units upright, and no clipping. The reordered choices (the 10^2 m option replaces 10^-5 m) and their feedback were judged from the task text; formulas in it are valid LaTeX with decimal points. answers.py was not judged (code).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
