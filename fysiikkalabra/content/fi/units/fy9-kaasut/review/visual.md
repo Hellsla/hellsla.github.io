@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3eaf268f2da7cac6
+CONTENT-HASH: 0422b70d39f89c95
+
+Re-review (delta) of the new tasks s10 and s11 only, against the rebuilt previews.
 
 ## Blocking
-(none)
+- none.
 
 ## Polish
-- [Minor] fy9-kaasut-s6-pysty — the friction arrow starts at the plate's top edge, away from the contact, so it reads as detached. Start it at the contact, or say in the description that it is drawn for the whole plate. For science: check the arrow lengths against F_μ0 > G.
-- [Minor] rengas figure — the labels `\Delta p = 230` and `\Delta p = 185` have no unit. Write `$\Delta p = 230\,\text{kPa}$`. At 390 px the tick labels are small (about 10–11 px).
-- [Minor] fy9-kaasut-s3-extra — the grey label "ääriviivat: −265 ja −294 °C" is low in contrast. Darken it to `#6b7480`.
-- [Minor] fy9-kaasut-s3-graph — the ±0,3 ml error bars are barely visible at 298 px. Draw them as ticks, or say in the description that they are smaller than the markers.
+- [Minor] s10 b / s11 b Substitution — some numbers are substituted without units and the s11 b `\tfrac` unit differs from the slash form elsewhere; optional.
+- [Minor] s10 b reasonableness — "1,7-kertainen" breaks at the hyphen at 360 px; no fix needed.
 
 ## Checked
-- Round 4 delta focus: built page `fy9-kaasut.html`, task s8 (Kaksi suljettua astiaa) with every box, hint and solution open, captured myself at 390 px and 360 px. Opened the b-part solution at both widths (the Sijoitus block with the split k rows, the Vastaus, the Järkevyys box).
-- Every row fits at both widths: the k fraction and the result `0,25 kPa/K` sit on their own aligned rows, no formula is clipped and the page has no horizontal overflow (scrollWidth 390 and 360); the only elements wider than the viewport are the invisible KaTeX MathML spans.
-- Rows read in order: formula, substitution, result. Units are upright and the answer is set apart. Earlier rounds' figures and captures are unchanged; I did not reopen them.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- preview/fy9-kaasut.html opened with Playwright chromium at 360, 390, 768 and 1280 px (all hints, model answers, rubrics open); s10 and s11 screenshots read at 360 px (strips); no horizontal overflow, nothing clipped, no stray markup.
+- Verified fixes: en s11 c now `\rho_\text{sea}` throughout; the rewritten fi-easy short sentences and the new fi-easy s11 sentence render cleanly; fi s10 c text read in the page source.

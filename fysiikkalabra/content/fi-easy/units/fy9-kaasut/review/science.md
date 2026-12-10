@@ -1,25 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 123879023b4243ab
+CONTENT-HASH: bc1af099d6f3d3dd
+
+This is a delta review of the new tasks fy9-kaasut-s10 and fy9-kaasut-s11 only, re-reviewed after the fixes; the rest of the unit was out of scope.
 
 ## Blocking
-
-None.
+None. Both earlier Blocking items are fixed:
+- The s10 c model answer now says that the buoyant force stays about 18 N until the skin no longer stretches, and that air resistance only limits the rising speed (constant speed once the forces balance). The assumptions are now equal pressure and equal temperature of the helium and the air, and a skin that does not resist the expansion.
+- The significant-figure criteria in s10 a/b and s11 b now accept two or three significant figures, and the s10 a answer gives the right reason ($V = 1{,}5\,\text{m}^3$ has two).
 
 ## Polish
-
-1. inquiry `pallo`, Vastaus (carried over, unchanged): the reason given for two significant figures does not hold up. ±1 K in $T_1$ changes $\Delta m$ by only about 1,5 %. The two figures really come from $V = 2800\,\text{m}^3$ and $p = 100\,\text{kPa}$. The answer and the tolerance are right. The fi text says the same.
-2. s8 b, rubric `calculation` detail: the shortened form $T_0 = 200\,\text{K} - 200\,\text{K}$ no longer shows where the second 200 K comes from. This is acceptable, because the `equation` criterion just above it gives $T_0 = T_1 - p_1/k$ and the solution shows the step $p_1/k = 200\,\text{K}$. Not an error.
+- s10 c: the `assumptions` criterion in tasks.json still reads "temperature constant" (en: "constant temperature"), while the model answer now names equal pressure and temperature. Aligning the criterion would be clearer; a student who names either should get the point.
+- s11 c: the `units_precision` criterion asks for three significant figures without a reason. It is justified because the difference from the river draught is only 2 cm; say so.
+- fi-easy is now in short sentences, with the same numbers and formulas as fi; the added definitions of syväys and vapaalaita are correct.
 
 ## Checked
-
-- Delta since my last PASS (19e907d9a132dd24, commit 166be0d2a2): only commit 339950e174 changes the fi-easy unit, and it touches only `sovella/solutions.md` (s8 b, s9) and `sovella/tasks.json` (the s8 b rubric detail). No other file in the unit or in `lessons/units/fy9-kaasut` changed.
-- s8 b, solution: the row $T_0 = 200\,\text{K} - \dfrac{50\,\text{kPa}}{0{,}25\,\text{kPa/K}}$ is now two rows, $p_1/k = 200\,\text{K}$ and then $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$. This follows the stated formula $T_0 = T_1 - p_1/k$ in order. In the Vastaus, gas B is $k = 0{,}15\,\text{kPa/K}$, so $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$. I recomputed it: $30/0{,}15 = 200$ ✓. Then $\theta_0 = -273{,}15\,{}^\circ\text{C}$, which matches the task's answer value −273,15 (tolerance 0,03).
-- s8 b, rubric: the `calculation` detail is the same result (0 K, −273 °C). The rubric is still complete together with `graph_read` ($k$) and `equation` ($T_0 = T_1 - p_1/k$). The points are unchanged.
-- s9 a: the $W_\text{k}$ row is now split. $250\,000\,\text{Pa} \cdot 3{,}0 \cdot 10^{-3}\,\text{m}^3 = 750\,\text{J}$ and $\Delta U = 2600 - 750 = 1850\,\text{J}$, recomputed ✓.
-- Equal to fi: the fi commit makes the same three changes (the same LaTeX rows and the same rubric detail). The only wording difference is "silloin" in fi-easy where fi has "jolloin", which is a language choice. The physics, the numbers and the points are identical.
-- Everything else is unchanged from my round-2 full review, which recomputed all the answers.
-- The hash is the same at the start and the end (123879023b4243ab).
-
-## Scores
-
-Definitions 5 · Models and conditions 5 · Causality 5 · Quantitative 5 · Simplifications 5 · Consistency 5 · Assessment 5
+- I recomputed every number with my own script (not answers.py): n = 63.27 mol, m_He = 0.253 kg, rho_air = 1.223 kg/m^3, F = 18.00 N, G = 10.82 N, a = 6.51 m/s^2; with 1.29 kg/m^3, a = 7.40 m/s^2. n·M_air·g = 18.00 N. For the barge: h = 18.75 cm, h_max = 1.10 m, m_tot = 52.8 t, load 43.8 t, sea draught 1.078 m, 2.2 cm less, freeboard 0.42 m. All agree with the solutions.
+- Physics: the ideal gas law, Archimedes' law in air, the accelerated system (skin + instrument + helium), the force diagram (G and F only), the floating condition. The c claim ($\rho V = nM_\text{air}$) is correct and derived symbolically.
+- The 1.29 note is now only in `calculation` (no double penalty). Points add up (5+6+4, 4+5+6), the model answers earn every criterion, and the alternative methods are listed.
+- The data are realistic, and the tasks are original (not YTL text).
