@@ -1,0 +1,21 @@
+<section id="llm" class="dark" data-transition="fade">
+<p class="eyebrow">01 / SÄÄNNÖISTÄ MALLEIHIN</p>
+<h2>Kielimalli on funktio tekstistä tekstiin</h2>
+<p class="lead">Se arvaa, mikä sana tulee seuraavaksi. Tuhansia kertoja peräkkäin.</p>
+<div class="row top" style="gap:72px; align-items:center">
+<div class="col" style="gap:20px; width:820px">
+<div class="row" style="gap:14px; flex-wrap:wrap">
+<div class="box a" style="font-size:32px; padding:14px 22px; --i:0">Opettaja</div><div class="box a" style="font-size:32px; padding:14px 22px; --i:1">jakoi</div><div class="box a" style="font-size:32px; padding:14px 22px; --i:2">kokeet</div><div class="box a" style="font-size:32px; padding:14px 22px; --i:3">ja</div><div class="boxa a" style="font-size:32px; padding:14px 22px; --i:4">oppilaat</div><div class="boxd blink" style="font-size:32px; padding:14px 22px; border:3px dashed #d76a10">?</div>
+</div>
+<p class="a" style="font-size:30px; color:#b9ccbe; --i:5">Malli lukee kaiken sanoista tähän asti ja antaa todennäköisyyden jokaiselle mahdolliselle seuraavalle sanalle.</p>
+</div>
+<div class="col" style="gap:14px; width:760px">
+<div class="row" style="align-items:center; gap:20px"><p class="barlabel" style="width:220px">aloittivat</p><div class="bar gx" style="width:380px; background:#d76a10; --i:8"></div><p class="barlabel">38 %</p></div>
+<div class="row" style="align-items:center; gap:20px"><p class="barlabel" style="width:220px">olivat</p><div class="bar gx" style="width:200px; background:#7d9a86; --i:9"></div><p class="barlabel">20 %</p></div>
+<div class="row" style="align-items:center; gap:20px"><p class="barlabel" style="width:220px">kirjoittivat</p><div class="bar gx" style="width:120px; background:#7d9a86; --i:10"></div><p class="barlabel">12 %</p></div>
+<div class="row" style="align-items:center; gap:20px"><p class="barlabel" style="width:220px">muut</p><div class="bar gx" style="width:300px; background:#4a6d57; --i:11"></div><p class="barlabel">30 %</p></div>
+</div>
+</div>
+<p class="foot">Vaswani ym. (2017), Attention Is All You Need; Brown ym. (2020), Language Models are Few-Shot Learners. Todennäköisyydet havainnollisia.</p>
+<aside>Kielimalli on edelleen funktio: syöte on teksti, ulos tulee todennäköisyysjakauma seuraavalle sanalle (tarkemmin: tokenille). Sanat ilmestyvät yksi kerrallaan, sitten palkit kasvavat. Valitaan yksi, lisätään tekstiin ja toistetaan. Taustalla on Transformer-arkkitehtuuri, jonka huomiomekanismi antaa jokaiselle aiemmalle sanalle painon.</aside>
+</section>

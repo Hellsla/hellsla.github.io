@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="presentation" focusable="false"><title>Five repeated readings on a number line with their mean and range</title>
-<rect x="0" y="0" width="640" height="300" fill="#fffdf8"/>
+
 <path d="M60 170H600" stroke="#012169" stroke-width="3" fill="none"/>
 <path d="M60.0 164V176" stroke="#012169" stroke-width="3"/>
 <foreignObject x="30.0" y="182" width="60" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$20.5$</div></foreignObject>
