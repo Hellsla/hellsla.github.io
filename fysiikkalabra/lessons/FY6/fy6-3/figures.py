@@ -317,13 +317,13 @@ def opt_double():
 
 
 def opt_less():
-    return opt_graph("fy63-opt-less", "Origosta lähtevä nouseva käyrä, joka kaareutuu loivemmaksi virran kasvaessa. Se kulkee "
+    return opt_graph("fy63-opt-less", "Origosta lähtevä nouseva käyrä, joka kaareutuu jyrkemmäksi virran kasvaessa. Se kulkee "
                      "pisteiden (0,11 A; 1,5 V) ja (0,17 A; 3,0 V) kautta. Pisteet on merkitty pallolla.",
                      lambda u: 0.11 * (u / 1.5) ** 0.63)
 
 
 def opt_more():
-    return opt_graph("fy63-opt-more", "Origosta lähtevä nouseva käyrä, joka kaareutuu jyrkemmäksi virran kasvaessa. Se kulkee "
+    return opt_graph("fy63-opt-more", "Origosta lähtevä nouseva käyrä, joka kaareutuu loivemmaksi virran kasvaessa. Se kulkee "
                      "pisteiden (0,06 A; 1,5 V) ja (0,17 A; 3,0 V) kautta. Pisteet on merkitty pallolla.",
                      lambda u: 0.06 * (u / 1.5) ** 1.5)
 
