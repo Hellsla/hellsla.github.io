@@ -224,56 +224,8 @@ def hero():
     return f.svg()
 
 
-# Circuit choice of task fy6-4-L1-06: three identical resistors, all used, between the same two open terminals; only the
-# arrangement differs. The names say the drawn arrangement, not the answer.
-NET_DESC = ("Kytkentäkaavio, ei mittakaavassa: kolme samanlaista vastusta, jotka kaikki on kytketty kahden avoimen navan "
-            "(renkaat) väliin. ")
-
-
-def net_fig(fid, label, parts):
-    """parts: (wire polylines, resistor centres); every option has the same terminals, wire weight and resistor size."""
-    f = Fig(fid, 220, NET_DESC + label)
-    for pts in parts[0]:
-        wire(f, *pts)
-    for cx, cy in parts[1]:
-        resistor(f, cx, cy)
-    for x in parts[2]:
-        node(f, *x)
-    f.circle(80, 110, 7, WHITE, INK, 3)
-    f.circle(532, 110, 7, WHITE, INK, 3)
-    return f.svg()
-
-
-def pick_parallel3():
-    w = [[(87, 110), (170, 110)], [(170, 50), (170, 170)], [(442, 50), (442, 170)], [(442, 110), (525, 110)],
-         [(170, 50), (442, 50)], [(170, 110), (442, 110)], [(170, 170), (442, 170)]]
-    return net_fig("fy64-pick-parallel3", "Kaikki kolme vastusta ovat omilla rinnakkaisilla haaroillaan.",
-                   (w, [(306, 50), (306, 110), (306, 170)], [(170, 110), (442, 110)]))
-
-
-def pick_series3():
-    return net_fig("fy64-pick-series3", "Kaikki kolme vastusta ovat peräkkäin samassa johtimessa.",
-                   ([[(87, 110), (525, 110)]], [(190, 110), (306, 110), (422, 110)], []))
-
-
-def pick_par2_ser1():
-    w = [[(87, 110), (150, 110)], [(150, 60), (150, 160)], [(330, 60), (330, 160)], [(150, 60), (330, 60)],
-         [(150, 160), (330, 160)], [(330, 110), (525, 110)]]
-    return net_fig("fy64-pick-par2-ser1", "Kaksi vastusta on rinnan, ja pari on sarjassa kolmannen vastuksen kanssa.",
-                   (w, [(240, 60), (240, 160), (450, 110)], [(150, 110), (330, 110)]))
-
-
-def pick_ser2_par1():
-    w = [[(87, 110), (150, 110)], [(150, 60), (150, 160)], [(400, 60), (400, 160)], [(150, 60), (400, 60)],
-         [(150, 160), (400, 160)], [(400, 110), (525, 110)]]
-    return net_fig("fy64-pick-ser2-par1", "Kaksi vastusta on sarjassa, ja pari on rinnan kolmannen vastuksen kanssa.",
-                   (w, [(213, 60), (337, 60), (275, 160)], [(150, 110), (400, 110)]))
-
-
 FIGURES = {"hero": hero, "series": series, "parallel": parallel, "graph": graph, "mixed": mixed,
-           "task-mixed": task_mixed, "siirto-mixed": siirto_mixed, "task-parallel": task_parallel,
-           "pick-parallel3": pick_parallel3, "pick-series3": pick_series3, "pick-par2-ser1": pick_par2_ser1,
-           "pick-ser2-par1": pick_ser2_par1}
+           "task-mixed": task_mixed, "siirto-mixed": siirto_mixed, "task-parallel": task_parallel}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "series": "reveals: the same current I everywhere in a series circuit",
@@ -283,8 +235,4 @@ REUSE = {
     "task-mixed": "safe: 12 V, R1 = 40 Ω in series with 60 Ω || 120 Ω, no currents",
     "siirto-mixed": "safe: 12 V, 20 Ω in series with 60 Ω || 30 Ω, no currents",
     "task-parallel": "safe: 9,0 V over 30 Ω || 45 Ω, no currents",
-    "pick-parallel3": "reveals: the right option of task fy6-4-L1-06 (three 100 Ω resistors in parallel, the smallest total)",
-    "pick-series3": "safe: one option of task fy6-4-L1-06 (three resistors in series), no verdict",
-    "pick-par2-ser1": "safe: one option of task fy6-4-L1-06 (two in parallel, in series with the third), no verdict",
-    "pick-ser2-par1": "safe: one option of task fy6-4-L1-06 (two in series, in parallel with the third), no verdict",
 }

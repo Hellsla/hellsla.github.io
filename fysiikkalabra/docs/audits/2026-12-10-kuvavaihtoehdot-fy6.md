@@ -7,13 +7,13 @@ Perusta: `2026-12-06-kuvavaihtoehdot-suunnitelma.md` sekä FY1- ja FY4-listat (`
 **Rajaus (budjetti):** valittu 9 parasta tehtävää (suunnitelman arvio FY6:lle 5–7; ylitys perusteltu ehdokkaiden määrällä).
 Muita sopivia ehdokkaita jäi (alla) ja ne voi tehdä jatko-PR:ssä.
 
-## Valitut: 9 tehtävää, 36 kuvaa
+## Valitut: 8 tehtävää, 32 kuvaa (fy6-4 L1-06 poistettu, ks. alla)
 
 | # | Tehtävä | Vaihtoehdot ja kuvat | Miksi sopii |
 |---|---|---|---|
 | 1 | fy6-2 pankki L1-06 (virtamittarin kytkentä) | rinnan lampun kanssa · rinnan pariston kanssa · sarjaan piirin aukkoon · irti piiristä lampun vieressä | neljä kytkentäkaaviota, sama paristo, lamppu ja mittari |
 | 2 | fy6-3 `ennuste-1` (lampun virta, jännite 1,5 V → 3,0 V) | suora · loivenevaa käyrä · jyrkkenevä käyrä · pystysuora | neljä (I, U)-kuvaajaa samoilla akseleilla |
-| 3 | fy6-4 pankki L1-06 (kolme vastusta) | kaikki rinnan · kaikki sarjaan · kaksi rinnan + yksi sarjaan · kaksi sarjaan + yksi rinnan | neljä kytkentää samoilla navoilla |
+| 3 | ~~fy6-4 pankki L1-06 (kolme vastusta)~~ | poistettu PR:stä: CI:n selaimessa ratkaisun kaava $100\,\Omega+100\,\Omega+100\,\Omega=300\,\Omega$ leikkautuu 7 px 768 px:ssä, kun tehtävä saa kuvavaihtoehdot (ilman kuvia ok); korjaus vaatisi jaetun komponentin tai ratkaisutekstin muutoksen | kytkentäkaaviot (hyvä ehdokas jatkossa) |
 | 4 | fy6-8 `ennuste-1` (napajännite kuormitettaessa) | vakio · laskeva suora · nouseva · hidas lasku ja romahdus | neljä (I, U)-pistejoukkoa samoilla akseleilla |
 | 5 | fy6-10 `ennuste-1` (voima, etäisyys kaksinkertaistuu) | puolittuu · neljäsosa · sama · vähän pienempi | pallot ja voimanuolet, pituus vaihtelee (vertailu 3,0 cm:n tilanteeseen) |
 | 6 | fy6-10 pankki L1-06 (hankauksessa varautuminen) | villa neutraali · negatiivinen · positiivinen yhtä suuri · positiivinen vähemmän | sauva ja villa, varausmerkkien määrä vaihtelee |
