@@ -48,6 +48,23 @@
 **Vastaus:** $564\,\text{THz}$ eli $5{,}64 \cdot 10^{14}\,\text{Hz}$, kolme merkitsevää numeroa kuten aallonpituudessa $532\,\text{nm}$.
 **Järkevyys:** Näkyvän valon taajuudet ovat noin $4{,}0 \cdot 10^{14}\,\text{Hz}$:n (punainen, $750\,\text{nm}$) ja $7{,}9 \cdot 10^{14}\,\text{Hz}$:n (violetti, $380\,\text{nm}$) välillä, ja vihreä valo on niiden välissä. Yksiköt: $\tfrac{\text{m/s}}{\text{m}} = \tfrac{1}{\text{s}} = \text{Hz}$.
 
+## fy7-9-L1-10
+**Kysytty:** ihon säteilyn spektrin huipun aallonpituuden $\lambda_\text{max}$ suuruusluokka.
+**Periaate:** Mustan kappaleen spektrin huipun aallonpituus on kääntäen verrannollinen absoluuttiseen lämpötilaan (Wienin siirtymälaki), joten $\lambda_\text{max} T = b$. Suuruusluokkaa arvioidessa riittää, että $b$ ja $T$ ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Ihon lämpötila $T \approx 310\,\text{K}$ (annettu; järkevä väli $303\ldots313\,\text{K}$, eli $30\ldots40\,{}^\circ\text{C}$). Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ (MAFY, annettu tehtävässä).
+
+**Kaava symbolein.** $\lambda_\text{max} T = b$, joten $\lambda_\text{max} = \dfrac{b}{T}$.
+
+**Arvio päässä.** $b \approx 3 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ ja $T \approx 300\,\text{K}$ antavat $\lambda_\text{max} \approx 10^{-5}\,\text{m}$.
+
+**Tarkempi lasku.** $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ ja $T = 310\,\text{K}$, joten $\lambda_\text{max} = \dfrac{b}{T} = 9{,}35 \cdot 10^{-6}\,\text{m}$. Kerroin $9{,}35$ on yli $3$, joten suuruusluokka on $10^{-5}\,\text{m}$.
+
+**Vastaus:** $10^{-5}\,\text{m}$.
+
+**Järkevyys:** Kun lämpötila on $303\ldots313\,\text{K}$, huippu on $9{,}3\ldots9{,}6\,\mu\text{m}$, aina sama suuruusluokka. Tulos on infrapuna-alueella, kuten lämpökamera tarvitsee: ihminen ei hehku näkyvää valoa.
+
 ## fy7-9-L2-01
 **Annettu:** holvin lämpötila $t = 450\,{}^\circ\text{C}$, Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; holvi oletetaan mustaksi kappaleeksi
 **Kysytty:** spektrin huipun aallonpituus $\lambda_\text{max}$ mikrometreinä

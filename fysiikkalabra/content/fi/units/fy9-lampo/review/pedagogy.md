@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 11b805acc7f8df40
+CONTENT-HASH: dc7d2e6f6a18f34a
+
+Tämä on vain uusien tehtävien s9 ja s10 delta-arvio (uusinta-arvio muutosten jälkeen).
 
 ## Blocking
-Ei estäviä löydöksiä. Tiiviste tarkistettu komennolla `python3 scripts/units.py hash fy9-lampo --lang fi`: 11b805acc7f8df40 (täsmää).
+Ei ole.
 
 ## Polish
-- s6 b: $g = 9{,}81\,\text{m/s}^2$ ei ole tehtävätekstissä eikä vihjeessä, vain mallivastauksessa. Kokeessa arvo on taulukossa, joten ei estä, mutta se voisi olla vihjeessä 3.
-- s8 c: kolmannen kriteerin loppu on sekava. Selkeämpi: lämpötila ei voi olla alle $0\,{}^\circ\text{C}$, koska vettä on vielä nesteenä, eikä yli, koska jäätä on vielä.
-- s6 d: kriteeri hyväksyy vain moottorin jäähdytysjärjestelmän. Muu perusteltu energiaketju kannattaa hyväksyä myös.
-- s1 c on `word`, mutta vihje 3 pyytää laskemaan osuudet. Sopii, kunhan 1 p laskuille säilyy.
-- s7 a: tulos nojaa kuvaan `fy3-6/heating-line`. Luin pisteet ratkaisun maininnasta, en kuvasta; laskut täsmäävät.
+- s9 d assumption "pinnat eivät sido vettä" on opiskelijalle hämärä; asia on, että kylmille pinnoille tiivistyvä vesi lasketaan silti tiivistyneeksi. Sano se näin tai jätä lause pois.
+- Edelliset huomautukset (neljä kertaa, lasin pinta) on korjattu.
 
 ## Checked
-Luin paketin kokonaan. Laskin tehtävät s1–s8 uudelleen annetuista lähtötiedoista, ja vastauskentät, väärät arvot, kriteerit ja mallivastaukset täsmäävät: s1 21,9 GJ, 17,4 h, osuudet 82/16/2 %; s2 81,6 K, 1,67 kW, 35,8 %; s3 k = 0,133 g/W, r = 2,26 MJ/kg, P_h ≈ 70 W, yhden mittauksen virhe 13 %; s5 371 ja 333 kJ/kg (mukin suunnan perustelu pitää); s6 31,5 K, 133,7 K, 40,2 %; s7 0,222 K/s, 900 J/(kg·K), 360 s; s8 53,9 kJ, 20,1 kJ, 0,101 kg.
-
-Tehtävät vaativat itsenäistä soveltamista: tuntematon mutta uskottava tilanne (jäähalli, varaava takka, mittaussarja, järvi, kalorimetriraportti, tunturitie, kuvaaja, jää veteen), osat vaikeutuvat laskusta perusteluun, eikä otsikko tai kehote nimeä kaavaa. Kaikki tiedot ovat tekstissä, taulukossa tai kuvassa (s6 g poikkeuksena). Vihjeet etenevät kysymyksestä kaavaan ja muunnoksiin eivätkä paljasta vastausta. Virhepalautteet osuvat todellisiin virheisiin (kelvin, puuttuva vaihe, yksikkö, väärä erotus). Pisteytys on tarkka ja havaittava, ei pisteitä epäolennaisesta. Mallivastaukset noudattavat rakennetta Annettu–Kysytty–Periaate–Kaava–Muunnokset–Sijoitus–Vastaus–Järkevyys; s8 a:n uudelleen rivitetty ensimmäinen Sijoitus-rivi on luettava ja ehjä. Yleisiä virheitä -listat ovat aitoja. Vaihtelu on hyvä: laskut, kuvaajan sovitus, kokeen ja raportin arviointi, väitteen kumoaminen, selitys, moduulit yhdistävä s6. Työmäärä (75 min, pitkät tehtävät pääosin kotona) sopii kertaustunnille. Yksikön tunti-osa (hook, lähtötaso, aineisto, teoria, Etsi virhe, laskut, Tarkista, exit) on johdonmukainen ja selkeää suomea.
+- Re-read the refreshed packet: new tasks s9 and s10 with solutions, answers.py and the chapter excerpt; changed items checked: s10 a tolerance 0,02, s10 b/c without `answer` (rubric-marked), s9 d assumptions in the model answer, glass wording, s10 d "neljä kertaa niin paljon kuin ilman osapaineen kasvu".
+- Point splits s9 3+4+4+4 and s10 3+5+4+3 = 15; criteria match the questions; the unit `intro` still describes the set.
+- Hints go question, relation, step without the answer; model answers keep Annettu/Kysytty/Periaate/Kaava/Muunnokset/Sijoitus/Vastaus/Järkevyys; mistakes realistic; s10 assumptions clear in the task text.
+- The removal of the numeric answer from s10 b/c is fine: the rubric (concept, equation, calculation with 102,0 and 106,3 / 125,6 and 227, units) is gradable by a student alone and the model answer shows the values.
+- Re-checked s9 d calculation criterion after the shortening: still gradable (the 9,41 x 40 substitution stays in the model answer).

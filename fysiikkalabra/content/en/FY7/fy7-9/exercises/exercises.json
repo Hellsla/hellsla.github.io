@@ -99,6 +99,37 @@
       "hints": [
         "The value is in the MAFY tables, in the table *Luonnonvakiot*."
       ]
+    },
+    {
+      "id": "fy7-9-L1-10",
+      "level": 1,
+      "text": "The temperature of human skin is about $310\\,\\text{K}$, and in the infrared skin radiates approximately like a black body. According to the MAFY table, the constant of Wien's displacement law is $b = 2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$. First estimate in your head the order of magnitude of the wavelength at which the spectrum of the skin's radiation peaks.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-5}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-8}\\,\\text{m}$",
+          "feedback": "Here micrometres have been read as nanometres: $9.3\\,\\mu\\text{m}$ is not $9.3\\,\\text{nm}$. A wavelength of $9.3 \\cdot 10^{-9}\\,\\text{m}$ would be X-rays, not the thermal radiation of skin."
+        },
+        {
+          "text": "$10^{-5}\\,\\text{m}$",
+          "feedback": "Correct: $\\lambda_\\text{max} = b : T$, so $\\lambda_\\text{max} = b : T = 9.3 \\cdot 10^{-6}\\,\\text{m}$. It is close to $10^{-5}\\,\\text{m}$, infrared.",
+          "correct": true
+        },
+        {
+          "text": "$10^{-4}\\,\\text{m}$",
+          "feedback": "This comes from using the Celsius temperature $37$: $b : 37 = 7.8 \\cdot 10^{-5}\\,\\text{m}$. In Wien's law $T$ is in kelvins, and $310\\,\\text{K}$ is more than eight times $37$."
+        },
+        {
+          "text": "$10^{0}\\,\\text{m}$",
+          "feedback": "This comes from multiplying the constant by the temperature: $b \\cdot 310 = 0.90\\,\\text{m}$. A hotter body radiates at shorter wavelengths, so the formula is $\\lambda_\\text{max} = b : T$."
+        }
+      ]
     }
   ],
   "level2": [

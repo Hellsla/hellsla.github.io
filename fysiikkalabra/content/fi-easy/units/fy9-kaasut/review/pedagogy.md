@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 123879023b4243ab
+CONTENT-HASH: bc1af099d6f3d3dd
+
+This is a delta review of the new tasks s10 and s11 only (re-review after the edits).
 
 ## Blocking
-None.
+- None. The earlier blockers are fixed: the solutions are now in short plain sentences (one idea each, no long semicolon chains in Periaate, Mallivastaus, Oletukset and Järkevyys), the s11 b hint now reads "Laske kokonaismassa, kun syväys on suurin. Käytä ehtoa noste = paino", and "syväys" and "vapaalaita" are glossed in the task and the solution. The missing figure is Polish.
 
 ## Polish
-None.
+- s11 a Vastaus, s11 a/b Muunnokset still use a semicolon; split into two sentences.
+- s10 c: "ilmanvastus tasapainottaa nettovoiman" is odd; "ilmanvastus ja noste vastaavat painoa" would be plainer.
+- Terms such as "syrjäytetty", "nettovoima" and "ideaalikaasu" are kept (physics terms); a short gloss at first use would help S2 readers.
+- Same content points as fi: s10 a reasonableness criterion, s11 c states equal buoyancy, a correct-diagram figure.
 
 ## Checked
-Delta-in-full, round 3. Since my last PASS only formula layout changed (s8 and s9 solution rows split into aligned lines, s8 rubric detail shortened). The split rows keep the same steps in the same order. The shortened rubric detail still names the observable criterion. The unit text, inquiry and task set keep their earlier pedagogical shape: the Miksi hook and the two checks (kelvin, kokonaispaine), staged derivation, misconception-based Virheet, and Selkeä suomi wording. practice.py check is OK and the hash matches.
-
-## Scores
-Learning path 5/5; activities 4/5; lesson and page form 4/5; Finnish 5/5; phone usability 4/5.
+- Numbers, formulas, points (15 each), hints and criteria match fi; the s10 c physics fix and the "kaksi tai kolme merkitsevää numeroa" wording are in.
+- Reading level is clearly lower than fi in the task texts and now in the model answers; the seven-step structure and the mistakes section are intact; `intro` is simplified and still fits.

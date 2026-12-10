@@ -1,5 +1,5 @@
 {
-  "intro": "Nine matriculation-exam-style problems bring together the lesson's pressure, gases and heat engine. One of the problems is an applied source-based problem whose source opens from the link in the problem. Solve them as in the exam: justify the choice of model, check that the temperature is in kelvins and the pressure is the total pressure, solve for the quantity asked before substituting numbers, and assess whether the result is reasonable. Open the model answer and the marking scheme only when your solution is finished.",
+  "intro": "Eleven matriculation-exam-style problems bring together the lesson's pressure, buoyancy, gases and heat engine. One of the problems is an applied source-based problem whose source opens from the link in the problem. Solve them as in the exam: justify the choice of model, check that the temperature is in kelvins and the pressure is the total pressure, solve for the quantity asked before substituting numbers, and assess whether the result is reasonable. Open the model answer and the marking scheme only when your solution is finished.",
   "tasks": [
     {
       "id": "fy9-kaasut-s1",
@@ -1219,6 +1219,264 @@
         "graph": "fy3-11",
         "math": "fy3-10",
         "concept": "fy3-15"
+      }
+    },
+    {
+      "id": "fy9-kaasut-s10",
+      "title": "Helium weather balloon",
+      "source": "example",
+      "source_note": "The balloon and its numbers are an invented example; the molar masses are common table values.",
+      "skills": [
+        "fy4-17",
+        "fy3-10",
+        "fy4-5"
+      ],
+      "text": "A weather balloon is filled with helium at ground level, where the air pressure is $101\\,\\text{kPa}$ and the temperature $15\\,{}^\\circ\\text{C}$. The volume of the filled balloon is $1.5\\,\\text{m}^3$, and the pressure of the helium inside is equal to the outside air pressure. The total mass of the balloon skin and the instrument is $0.85\\,\\text{kg}$. The molar mass of helium is $4.00\\,\\text{g/mol}$ and the average molar mass of air $29.0\\,\\text{g/mol}$. Helium and air behave like an ideal gas, and the gas constant is $R = 8.31\\,\\text{J/(mol K)}$.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 5,
+          "text": "What is the mass of the helium inside the balloon?",
+          "hints": [
+            "Which quantity tells how much helium the balloon holds? Which equation connects it to pressure, volume and temperature?",
+            "Solve the amount of substance $n$ from the ideal gas law $pV = nRT$. The temperature must be in kelvins. The mass follows from the amount of substance and the molar mass.",
+            "Convert the pressure to pascals and the molar mass to $\\text{kg/mol}$. Calculate $n$ first and then $m = nM$."
+          ],
+          "answer": {
+            "value": 0.253,
+            "unit": "kg",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$pV = nRT$ and $m = nM$"
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$n = \\dfrac{pV}{RT} \\approx 63.3\\,\\text{mol}$ and $m = nM \\approx 0.253\\,\\text{kg}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Celsius degrees to kelvins, kilopascals to pascals and grams to kilograms; two or three significant figures."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The density of helium, $0.169\\,\\text{kg/m}^3$, is much smaller than the density of air, and the mass of the helium is smaller than that of the skin."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 6,
+          "text": "Draw the force diagram of the balloon just after release and calculate the initial acceleration of the balloon. Ignore air resistance.",
+          "hints": [
+            "Which forces act on the balloon? Which substance causes the buoyant force, and what does its magnitude depend on?",
+            "The buoyant force is the weight of the displaced air, $F_\\text{buoyant} = \\rho_\\text{air} V g$. The density of air follows from the ideal gas law: $\\rho = \\dfrac{pM}{RT}$. The mass of the helium also moves with the balloon.",
+            "Newton's second law upwards: $F_\\text{buoyant} - G = ma$, where $m$ is the total mass of the skin, the instrument and the helium. Use the mass of the helium from part a."
+          ],
+          "answer": {
+            "value": 6.51,
+            "unit": "m/s²",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "fbd_forces",
+              "points": 1,
+              "detail": "Weight $\\overline{G}$ down and buoyant force $\\overline{F}_\\text{buoyant}$ up; no other forces, because air resistance is ignored."
+            },
+            {
+              "key": "fbd_equations",
+              "points": 1,
+              "detail": "$F_\\text{buoyant} - G = ma$, where $G = (m_\\text{skin} + m_\\text{He})\\,g$ and $F_\\text{buoyant} = \\rho_\\text{air} V g$"
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$\\rho_\\text{air} = \\dfrac{pM}{RT} \\approx 1.22\\,\\text{kg/m}^3$, $F_\\text{buoyant} \\approx 18.0\\,\\text{N}$, $G \\approx 10.8\\,\\text{N}$ and $a \\approx 6.5\\,\\text{m/s}^2$. The density of air is calculated at $15\\,{}^\\circ\\text{C}$, not with the value $1.29\\,\\text{kg/m}^3$ of the chapter."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The temperature in kelvins and the pressure in pascals; two or three significant figures."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The acceleration is of the order of $g$: the buoyant force is about $1.7$ times the total weight, so the balloon rises steeply; air resistance soon reduces the real acceleration."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 4,
+          "text": "The balloon rises, and the air pressure around it decreases. The skin is thin and elastic, so the balloon expands in such a way that the pressure of the helium stays equal to the outside air pressure. Assume that the temperature of the air and the helium stays at $15\\,{}^\\circ\\text{C}$. Justify how the buoyant force of the balloon changes with height.",
+          "hints": [
+            "Which two quantities does the buoyant force $\\rho_\\text{air} V g$ depend on? What happens to each when the pressure decreases?",
+            "The density of air is $\\rho = \\dfrac{pM}{RT}$. The amount of helium and the temperature stay the same, so $pV = nRT$ gives a value for the product of volume and pressure."
+          ],
+          "criteria": [
+            {
+              "text": "Justifies that the density of air is proportional to the pressure ($\\rho = pM/(RT)$) and the volume of the helium is inversely proportional to the pressure ($pV = nRT$, $n$ and $T$ constant).",
+              "tag": "concept",
+              "points": 2
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "The decrease of the density and the increase of the volume cancel each other: the buoyant force $\\rho_\\text{air} V g \\approx 18\\,\\text{N}$ stays the same."
+            },
+            {
+              "key": "assumptions",
+              "points": 1,
+              "detail": "States the assumptions: constant temperature and a skin that does not resist the expansion; in reality the temperature falls with height and the skin tightens or bursts."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy4-17",
+        "math": "fy3-10",
+        "communication": "fy4-17",
+        "transfer": "fy3-10"
+      }
+    },
+    {
+      "id": "fy9-kaasut-s11",
+      "title": "A barge on a river and at sea",
+      "source": "example",
+      "source_note": "The barge and its numbers are an invented example; the densities are common table values.",
+      "skills": [
+        "fy4-17",
+        "fy4-5",
+        "fy3-4"
+      ],
+      "text": "The bottom of a box-shaped barge measures $12.0\\,\\text{m} \\times 4.0\\,\\text{m}$ and the height of the hull is $1.50\\,\\text{m}$. The mass of the empty barge is $9.0\\,\\text{t}$ ($1\\,\\text{t} = 1000\\,\\text{kg}$). The barge floats with its bottom horizontal. By a safety rule, at least $0.40\\,\\text{m}$ must remain between the edge of the deck and the water surface. The density of river water is $1000\\,\\text{kg/m}^3$ and that of sea water $1.02 \\cdot 10^3\\,\\text{kg/m}^3$.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 4,
+          "text": "How deep below the water surface is the bottom of the barge when the empty barge floats in the river?",
+          "hints": [
+            "The barge floats at rest. What is the relation between the forces then? What volume is under water?",
+            "The buoyant force equals the weight: $\\rho_\\text{water} V_\\text{displ}\\,g = mg$, where $V_\\text{displ} = A h$. The acceleration of free fall cancels."
+          ],
+          "answer": {
+            "value": 18.75,
+            "unit": "cm",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "text": "Writes $F_\\text{buoyant} = G$ for the floating barge and takes the volume under water as $V_\\text{displ} = A h$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$h = \\dfrac{m}{\\rho_\\text{water} A}$"
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$A = 48\\,\\text{m}^2$ and $h = \\dfrac{m}{\\rho A} \\approx 0.1875\\,\\text{m}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Tonnes to kilograms; the answer in centimetres with two or three significant figures."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 5,
+          "text": "How large a load may the barge carry in the river?",
+          "hints": [
+            "What limits the size of the load? How deep may the bottom sink at most?",
+            "The greatest draught is the height of the hull minus the freeboard. The total mass for the greatest draught follows from the floating condition $m_\\text{tot} = \\rho A h_\\text{max}$."
+          ],
+          "answer": {
+            "value": 43.8,
+            "unit": "t",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "text": "Concludes that the freeboard limits the draught to $h_\\text{max} = 1.10\\,\\text{m}$ (height of the hull minus freeboard).",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$m_\\text{tot} = \\rho_\\text{water} A h_\\text{max}$ and $m_\\text{load} = m_\\text{tot} - m_\\text{barge}$"
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$m_\\text{tot} = \\rho A h_\\text{max} = 52.8\\,\\text{t}$ and $m_\\text{load} = 52.8\\,\\text{t} - 9.0\\,\\text{t} = 43.8\\,\\text{t}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The answer as the mass of the load in tonnes with two or three significant figures; the mass of the barge itself has been subtracted from the total."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 6,
+          "text": "The loaded barge is towed from the river to the sea. Its total mass is the same as in part b. Calculate how deep the bottom is below the sea surface, and justify why the draught differs from that in the river although the buoyant force is the same in both.",
+          "hints": [
+            "What is the buoyant force in the river and what at sea? What is different between them?",
+            "At sea floating gives the same condition $\\rho_\\text{sea} A h = m_\\text{tot}$. Solve $h$ and compare it with the $1.10\\,\\text{m}$ in river water."
+          ],
+          "answer": {
+            "value": 1.078,
+            "unit": "m",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "text": "Justifies that for a floating barge the buoyant force equals the weight in both waters; the density of sea water is greater, so the same buoyant force needs a smaller displaced volume and the draught decreases.",
+              "tag": "concept",
+              "points": 2
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$h = \\dfrac{m_\\text{tot}}{\\rho_\\text{sea} A} \\approx 1.08\\,\\text{m}$, that is $2.2\\,\\text{cm}$ less than in the river."
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "Concludes that the freeboard grows to $0.42\\,\\text{m}$, so the barge meets the safety rule at sea; the load calculated for the river is safe at sea."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The total mass in kilograms and the answer in metres with three significant figures."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy4-17",
+        "math": "fy4-17",
+        "communication": "fy4-17"
       }
     }
   ]

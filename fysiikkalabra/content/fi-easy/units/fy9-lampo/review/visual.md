@@ -1,20 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 05e1567fe669ac56
+CONTENT-HASH: 5431da39d02e4faf
+
+This is a delta review of the new tasks s9 and s10 only (recheck of the shortened s9 d rubric line).
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] s8 Annettu at 390 px: "0–20 kJ" breaks after the dash ("0–" / "20 kJ"). Keep it together, for example "väli $0$ … $20\,\text{kJ}$" or a non-breaking form.
-- [Minor] s8 Järkevyys at 390 px: "Samasta kuvaajasta saadaan sulamislämpö" is followed directly by the display formula without a colon. Add one, as in the next paragraph.
-- [Minor] s8 Sijoitus: 2083 J/(kg·K) (four significant figures) is rounded to 2,1 kJ/(kg·K) in Vastaus. Acceptable as an intermediate value; the answer line already states the significant figures.
+- [Minor] s9 d rubric `calculation` line at 360 px — the shortened formula wraps into two rows and fits (rightmost KaTeX edge about 295 of 319 px in fi/fi-easy, 303 of 319 px in en: about 16 px spare in en). Not clipped here; if CI fonts are wider, en is the first to clip, and \rho_\text{s} V = 376\,\text{g} on its own row would give more room.
+- [Minor] Earlier Minor items unchanged: unit "l" resembles digit 1; s10 Muunnokset first row has no °C; rubric chip "Kuvaaja/Graph" without a graph.
 
 ## Checked
-- Hash verified 05e1567fe669ac56 (units.py hash).
-- check_layout.py fy9-lampo at 360 and 390: OK for fy, en and fi-easy (en has the known clipped formula listed in FY9.tsv).
-- Opened contact-1 and contact-2, tutki-390-2 and tutki-390-3 (open s8 solution at 390 px), and tutki-1280-2.
-- At 390 px the s8 Muunnokset, Sijoitus and Vastaus are fully visible, with no clipping or overflow. The Sijoitus first row is now a fraction plus a result line.
-- No 360 px captures exist; 360 px rests on check_layout.py alone.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- fi-easy at 360 px: s9 opened, the d rubric line captured and measured (no horizontal overflow, formula inside the rubric box). Rest of the content unchanged since the previous PASS.

@@ -1,20 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b7084879a8acfcb4
+CONTENT-HASH: 55cb709e620edb30
+
+This is a delta review of the new tasks s9 and s10 only (recheck of the shortened s9 d rubric line).
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] s8 a) Substitution, first row at 390 px (sovella-390-8): the re-broken row now fits but ends about 6 px from the box edge, so it is tight. Break after the coefficient if the formula is edited again.
-- [Minor] Heating-curve graph in the Theory section (selita-390-3 and selita-1280-3): tick and annotation text is small at 390 px, and the end of the curve (the arrow after Q = rm) is not explained in the caption. Consider a larger font for the in-graph labels.
-- [Minor] The inquiry graph in the Investigate stage is small at 390 px. It is legible but cramped: the axis numbers are tiny.
-- [Minor] "Sovella" solution headings keep the Finnish "Yleisiä virheitä" and "Hyväksytään myös" in solutions.md. If they show in the English pages, translate them. Not seen in the captures.
+- [Minor] s9 d rubric `calculation` line at 360 px — the shortened formula wraps into two rows and fits (rightmost KaTeX edge about 295 of 319 px in fi/fi-easy, 303 of 319 px in en: about 16 px spare in en). Not clipped here; if CI fonts are wider, en is the first to clip, and \rho_\text{s} V = 376\,\text{g} on its own row would give more room.
+- [Minor] Earlier Minor items unchanged: unit "l" resembles digit 1; s10 Muunnokset first row has no °C; rubric chip "Kuvaaja/Graph" without a graph.
 
 ## Checked
-- check_layout.py for fy9-lampo at 360 and 390 px: OK for fi, en and fi-easy. en shows 1 known clipped formula (docs/clipped-formulas/FY9.tsv).
-- Hash verified before and after: b7084879a8acfcb4. Captures stamped for the same hash.
-- contact-1 and contact-2 (captures #1–#24), sovella-390-8 and -9 (s8 open solution with the Substitution rows, Power cut task), selita-1280-3 (heating-curve graph, formulas).
-- I did not open every figure capture or the 360 px captures. They were covered by the check_layout run only. Hero, graphs and formula tables were judged from the contact sheets.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- en at 360 px: s9 opened, the d rubric line captured and measured (no horizontal overflow, formula inside the rubric box). Rest of the content unchanged since the previous PASS.

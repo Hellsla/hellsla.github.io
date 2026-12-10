@@ -114,4 +114,30 @@ out.update({"fy9-lampo-s8-a": round(Qa8 / 1000, 2), "fy9-lampo-s8-a-Q1": round(Q
             "fy9-lampo-s8-b": round(Qv8 / 1000, 2), "fy9-lampo-s8-c-ok": Qv8 < Qa8 and Qv8 > Q1_8,
             "fy9-lampo-s8-d": round(left8, 4), "fy9-lampo-s8-d-ms": round(ms8, 4), "fy9-lampo-s8-d-wrong": round(m_i8 - Qv8 / s_i, 4)})
 
+# s9: living-room air at 20 °C, 70 % relative humidity, 40 m^3 (example data); MAFY: saturated water vapour
+R9, Mw = 8.31, 18.0e-3                                   # J/(mol K), kg/mol (given in the task)
+ps20, ps10, rho10 = 2.339e3, 1.227e3, 9.41e-3            # Pa, Pa, kg/m^3 (MAFY: 20 °C, 10 °C, 10 °C)
+phi9, V9, T9 = 0.70, 40.0, 293.15
+pv9 = phi9 * ps20                                        # Pa, partial pressure of the vapour
+n9 = pv9 * V9 / (R9 * T9)                                # mol
+m9 = n9 * Mw                                             # kg
+m9sat10 = rho10 * V9                                     # kg, the most the room holds at 10 °C
+dm9 = m9 - m9sat10                                       # kg, condenses
+out.update({"fy9-lampo-s9-a": round(pv9 / 1e3, 3), "fy9-lampo-s9-b-pv": round(pv9 / 1e3, 2), "fy9-lampo-s9-b-ratio": round(pv9 / ps10, 2),
+            "fy9-lampo-s9-c": round(m9 * 1e3, 0), "fy9-lampo-s9-c-n": round(n9, 2), "fy9-lampo-s9-c-dens": round(phi9 * 17.29 * V9, 1),
+            "fy9-lampo-s9-d": round(dm9 * 1e3, 0), "fy9-lampo-s9-d-sat": round(m9sat10 * 1e3, 1),
+            "fy9-lampo-s9-d-ideal": round(ps10 * V9 * Mw / (R9 * 283.15) * 1e3, 1)})
+
+# s10: a rigid sealed 1,0 l bottle with a little water and air, closed at 20 °C and 101 kPa (example data)
+pt0, T20, T30, T100 = 101.0e3, 293.15, 303.15, 373.15    # Pa, K
+ps30, ps100 = 4.246e3, 101.325e3                         # Pa (MAFY)
+pa20 = pt0 - ps20                                        # Pa, dry air at 20 °C
+pa30 = pa20 * T30 / T20
+pa100 = pa20 * T100 / T20
+out.update({"fy9-lampo-s10-a": round(pa20 / 1e3, 2), "fy9-lampo-s10-b": round((pa30 + ps30) / 1e3, 1), "fy9-lampo-s10-b-pa": round(pa30 / 1e3, 2),
+            "fy9-lampo-s10-c": round((pa100 + ps100) / 1e3, 0), "fy9-lampo-s10-c-pa": round(pa100 / 1e3, 1),
+            "fy9-lampo-s10-d-dair": round((pa30 - pa20) / 1e3, 2), "fy9-lampo-s10-d-dvap": round((ps30 - ps20) / 1e3, 2),
+            "fy9-lampo-s10-d-dair100": round((pa100 - pa20) / 1e3, 1), "fy9-lampo-s10-d-dvap100": round((ps100 - ps20) / 1e3, 1),
+            "fy9-lampo-s10-d-air-only": round(pt0 * T30 / T20 / 1e3, 1)})
+
 print(json.dumps(out))
