@@ -37,7 +37,7 @@
   {
    "type": "kappale",
    "id": "question-2",
-   "text": "Today your team improves the prototype that you built in Lesson 7 and tested in Lesson 8. The lesson takes $75\\,\\text{min}$: $5\\,\\text{min}$ of input (this part of the page), then $60\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. Almost all the time is hands-on. The challenge and the exercises are for after class or for the start of the next lesson. A first prototype is never the last one. Engineers improve a design by testing it, reading the evidence, changing it and testing again."
+   "text": "Today your team improves the prototype from Lessons 7 and 8. The lesson takes $75\\,\\text{min}$: $5\\,\\text{min}$ of input (this part of the page), then $60\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. Almost all the time is hands-on. The challenge and the exercises are for after class or for the start of the next lesson."
   },
   {
    "type": "lista",
@@ -143,50 +143,7 @@
    "id": "evidence",
    "title": "Where does the evidence come from?",
    "text": [
-    "There are two sources. The first is your own test record from Lesson 8: the readings, the failures and the pass criterion. The second is feedback from other people: your partner team's reply to your project update and the questions of your classmates.",
-    "If no reply has arrived, work from your own record and ask a classmate from another team to look at your prototype. The improvement does not wait for a reply."
-   ]
-  },
-  {
-   "type": "taulukko",
-   "id": "feedback-kinds",
-   "title": "Reading feedback",
-   "head": [
-    "Kind of feedback",
-    "Example (made up)",
-    "What to do"
-   ],
-   "rows": [
-    [
-     "A question about your test",
-     "“Did you keep the amount of water the same?”",
-     "Check your plan. If the answer is no, repair the plan first."
-    ],
-    [
-     "An observation",
-     "“The lid came off when we shook it.”",
-     "Add it to your list of weaknesses."
-    ],
-    [
-     "An opinion without a reason",
-     "“It looks bad.”",
-     "Ask what they saw. Act on it only if you find evidence."
-    ],
-    [
-     "A suggestion",
-     "“Use a bigger battery.”",
-     "Treat it as an idea. Test it as your one change, then see."
-    ]
-   ],
-   "caption": "Four kinds of feedback. The examples are made up for practice."
-  },
-  {
-   "type": "teksti",
-   "id": "choose",
-   "title": "Choose what to change",
-   "text": [
-    "List the weaknesses that you found: a failed try, a reading that missed the pass criterion, a question from your partner team. Then choose one. A good choice has evidence in your record, matters for the user and can be changed and retested in the time you have.",
-    "Every change has a price. A thicker wall keeps a cup warm for longer, but it is heavier. This is a trade-off. Write down what could get worse before you start."
+    "Use two sources: your own test record from Lesson 8 (readings, failures, pass criterion) and feedback from other people, such as your partner team's reply to your update. If no reply has arrived, ask a classmate from another team to look at your prototype."
    ]
   },
   {
@@ -194,7 +151,7 @@
    "id": "real",
    "title": "Did the change help?",
    "text": [
-    "Test version 2 in exactly the same way as version 1, with the same number of tries. Then find the mean and the range of both versions and the change in the mean. Check also that the change is larger than the resolution of your tool (Lesson 8)."
+    "Test version 2 in the same way as version 1. Find the mean and the range of both and the change in the mean. The change must also be larger than the resolution of your tool (Lesson 8)."
    ]
   },
   {
@@ -225,7 +182,7 @@
    "id": "rule",
    "title": "How to decide",
    "text": [
-    "If the change in the mean is larger than both ranges, as in panel A, the change probably helped. If it is smaller than either range, as in panel B, the readings of the two versions usually overlap and you cannot say. Then make the change bigger or find out why the readings spread. This is a rule of thumb for this course. Use what you learned in Lesson 9 about spread and sources of error."
+    "If the change in the mean is larger than both ranges, as in panel A, the change probably helped. If it is smaller than either range, as in panel B, the readings of the two versions usually overlap and you cannot say. Then make the change bigger or find out why the readings spread. This is a rule of thumb for this course. Think about the spread of your readings and the sources of error."
    ]
   },
   {
@@ -325,8 +282,41 @@
    "id": "step1",
    "title": "Step 1 · Read the evidence and list the weaknesses",
    "text": [
-    "Read your test record from Lesson 8: the failures, the readings that missed the pass criterion and the biggest spread. Then read your partner team's feedback, if it has arrived, and sort each piece with the table of feedback kinds. Write two to five weaknesses, each with its evidence: a reading, a failure or a question."
+    "Read your test record from Lesson 8: the failures, the readings that missed the pass criterion and the biggest spread. Then read your partner team's feedback, if it has arrived, and sort each piece with the table below. Write two to five weaknesses, each with its evidence: a reading, a failure or a question."
    ]
+  },
+  {
+   "type": "taulukko",
+   "id": "feedback-kinds",
+   "title": "Reading feedback",
+   "head": [
+    "Kind of feedback",
+    "Example (made up)",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "A question about your test",
+     "“Did you keep the amount of water the same?”",
+     "Check your plan. If the answer is no, repair the plan first."
+    ],
+    [
+     "An observation",
+     "“The lid came off when we shook it.”",
+     "Add it to your list of weaknesses."
+    ],
+    [
+     "An opinion without a reason",
+     "“It looks bad.”",
+     "Ask what they saw. Act on it only if you find evidence."
+    ],
+    [
+     "A suggestion",
+     "“Use a bigger battery.”",
+     "Treat it as an idea. Test it as your one change, then see."
+    ]
+   ],
+   "caption": "Four kinds of feedback. The examples are made up for practice."
   },
   {
    "type": "taulukko",
@@ -366,7 +356,7 @@
    "id": "step2",
    "title": "Step 2 · Choose one change and predict",
    "text": [
-    "Choose the weakness that has evidence, matters most to the user and can be changed in $20\\,\\text{min}$. Write the change, a prediction with a number and the trade-off. A frame: “I predict that version 2 will [result], because [reason]. The mean [quantity] will be about [value with unit].” Keep the pass criterion from Lesson 8. If you change it, say why before the test, not after."
+    "Choose the weakness that has evidence, matters most to the user and can be changed in $20\\,\\text{min}$. Every change has a price, a trade-off: a thicker wall keeps a cup warm for longer, but it is heavier. Write the change, a prediction with a number and what could get worse. A frame: “I predict that version 2 will [result], because [reason]. The mean [quantity] will be about [value with unit].” Keep the pass criterion from Lesson 8. If you change it, say why before the test, not after."
    ]
   },
   {
@@ -705,7 +695,7 @@
     {
      "type": "teksti",
      "text": [
-      "Principle: an improvement is shown by comparing a new version with an old one in the same kind of test. The page says the tests were run to help decide which parachute design to use, but it gives no reason for flying the old design first, so the answers below are the general reasons.",
+      "Principle: an improvement is shown by comparing a new version with an old one in the same kind of test. The NASA page says the tests were run to help decide which parachute design to use, but it gives no reason for flying the old design first, so the answers below are the general reasons.",
       "(a) The old design is the “before”. Testing it first shows how a known design behaves in this test, so the later results have something to be compared with.",
       "(b) The size and the shape are kept, so the difference in the result comes from the stronger materials and stitching and not from a different size. It makes the comparison fairer.",
       "(c) The tests can show that the strengthened parachute survived the load and that it passed. They cannot show whether the materials or the stitching mattered more, because both changed together. In your own project change one thing at a time, unless you only need to know whether the whole package passes.",
@@ -829,8 +819,6 @@
     "vocabulary",
     "loop",
     "evidence",
-    "feedback-kinds",
-    "choose",
     "real",
     "change-f",
     "rel-f",
@@ -851,6 +839,7 @@
      "safety"
     ],
     "step1",
+    "feedback-kinds",
     "weak-list",
     "step2",
     "step3",
