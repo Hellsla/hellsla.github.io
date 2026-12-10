@@ -44,6 +44,7 @@
       "id": "pred-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: the power doubles",
       "prompt": "A pan contains $0.50\\,\\text{kg}$ of water boiling with a $1000\\,\\text{W}$ heater. The heater power is raised to $2000\\,\\text{W}$. What happens to the temperature of the water and to the duration of boiling (the time in which all the water boils away)?",
       "justify": true,
@@ -54,16 +55,24 @@
       "choices": [
         {
           "text": "The water gets hotter than $100\\,{}^\\circ\\text{C}$, because energy arrives in it faster.",
+          "figure": "fy3-7/opt-above",
           "feedback": "In the animation, the horizontal part for boiling is at $100\\,{}^\\circ\\text{C}$ for both powers. During boiling the temperature stays constant, so the average kinetic energy of the particles does not increase; the extra energy vaporises water, that is, the molecules move farther apart and the interaction energy between them increases. The water vaporises faster but does not get hotter. In the table the duration of boiling halves, from $1130\\,\\text{s}$ to $565\\,\\text{s}$."
         },
         {
           "text": "The temperature stays at $100\\,{}^\\circ\\text{C}$, but the water boils away in half the time.",
+          "figure": "fy3-7/opt-half",
           "correct": true,
           "feedback": "The values from the model support this: the duration of boiling halves from $1130\\,\\text{s}$ to $565\\,\\text{s}$, and in the animation the horizontal part is at $100\\,{}^\\circ\\text{C}$ for both powers. Vaporising always needs the same energy, and double the power transfers it in half the time."
         },
         {
           "text": "The temperature stays at $100\\,{}^\\circ\\text{C}$, and boiling lasts just as long, because there is the same amount of water.",
+          "figure": "fy3-7/opt-same",
           "feedback": "The temperature does stay at $100\\,{}^\\circ\\text{C}$, but the duration does not: in the table it falls from $1130\\,\\text{s}$ to $565\\,\\text{s}$. Vaporising this amount of water needs a certain energy, and a greater power transfers it faster, $t = Q/P$."
+        },
+        {
+          "text": "The temperature stays at $100\\,{}^\\circ\\text{C}$, but boiling lasts twice as long, because double the power needs double the energy.",
+          "figure": "fy3-7/opt-double",
+          "feedback": "The temperature does stay at $100\\,{}^\\circ\\text{C}$, but the duration does not grow. The energy needed to vaporise the water, $Q = rm$, does not depend on the power but only on the amount of water. The power tells how fast the energy is transferred, $t = Q/P$, so a greater power shortens the time."
         }
       ]
     },
@@ -315,24 +324,29 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Concept",
       "prompt": "Water boils at $100\\,{}^\\circ\\text{C}$. What happens to the water molecules when the water vaporises?",
       "choices": [
         {
           "text": "The molecules move faster, so their kinetic energy increases.",
+          "figure": "fy3-7/opt-faster",
           "feedback": "Temperature describes the motion of the particles, and during boiling it stays at $100\\,{}^\\circ\\text{C}$. So the average kinetic energy of the molecules does not increase; the energy transferred increases the interaction energy between the molecules as they move farther apart."
         },
         {
           "text": "The molecules move farther apart, and the interaction energy between them increases.",
+          "figure": "fy3-7/opt-apart",
           "correct": true,
           "feedback": "Correct. In a liquid the molecules stay close to each other, pulled together by each other; in vaporisation they move far apart, and the vapour expands. This takes the energy $Q = rm$, even though the temperature does not rise. The water molecules themselves stay intact."
         },
         {
           "text": "The molecules break down into hydrogen and oxygen.",
+          "figure": "fy3-7/opt-split",
           "feedback": "A change of state does not change the substance: steam is still water molecules. Only the interactions between the molecules change; the chemical bonds inside a molecule do not break."
         },
         {
           "text": "The molecules expand, and that is why steam takes up more space.",
+          "figure": "fy3-7/opt-bigger",
           "feedback": "The molecules themselves do not grow. Steam takes up more space because the distances between the molecules increase."
         }
       ]

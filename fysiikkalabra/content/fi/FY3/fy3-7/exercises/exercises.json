@@ -56,18 +56,22 @@
       "choices": [
         {
           "text": "Lämpötila nousee tasaisesti, koska energia kasvattaa hiukkasten liike-energiaa.",
+          "figure": "fy3-7/pick-melt-rise",
           "feedback": "Sulamisen aikana siirtyvä energia ei kasvata liike-energiaa vaan hiukkasten välistä vuorovaikutusenergiaa. Siksi lämpötila ei nouse, vaikka energiaa siirtyy paljon."
         },
         {
           "text": "Lämpötila laskee, koska sulaminen ottaa energiaa seoksesta itsestään.",
+          "figure": "fy3-7/pick-melt-fall",
           "feedback": "Lämmityksessä seokseen siirtyy koko ajan energiaa ulkopuolelta, joten seos ei jäähdy. Energia kuluu sulamiseen, ja lämpötila pysyy samana."
         },
         {
           "text": "Lämpötila nousee ensin ja laskee sitten, koska energiaa tarvitaan alussa eniten.",
+          "figure": "fy3-7/pick-melt-hump",
           "feedback": "Lämpötila ei muutu sulamisen aikana, ei nousuna eikä laskuna. Se alkaa nousta vasta, kun kaikki jää on sulanut."
         },
         {
           "text": "Lämpötila pysyy samana, koska energia muuttaa hiukkasten keskinäisiä vuorovaikutuksia.",
+          "figure": "fy3-7/pick-melt-flat",
           "correct": true,
           "feedback": "Oikein: vakiopaineessa lämpötila pysyy vakiona koko olomuodon muutoksen ajan. Energia kuluu hiukkasten keskinäisten vuorovaikutusten muuttamiseen, ja vasta kun kaikki jää on sulanut, vesi alkaa lämmetä."
         }

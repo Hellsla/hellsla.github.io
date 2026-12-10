@@ -1,6 +1,6 @@
 """Figures of this lesson (scripts/figlib.py); `python scripts/figures.py fy3-7` writes them into lesson.md."""
 import math
-from figlib import (Fig, Axes, INK, MUTED, GLASS, WATER_LIGHT, WATER, HEAT, HEAT_LIGHT, HOT, ICE, COLD_LIGHT, fi)
+from figlib import (Fig, Axes, INK, MUTED, WHITE, GLASS, WATER_LIGHT, WATER, HEAT, HEAT_LIGHT, HOT, ICE, COLD_LIGHT, fi)
 import herolib as H
 
 
@@ -163,11 +163,114 @@ def scene():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "scene": scene, "micro-model": micro_model, "heating-curve": heating_curve, "phase-diagram": phase_diagram, "melting-curve": melting_curve}
+
+# Kuvavaihtoehdot (work queue 61.5): options of the bank task fy3-7-L1-06 (four (t, T) graphs of the melting mixture), of
+# Ennuste 1 (four (t, T) graphs of boiling with the power doubled) and of Tarkista 1 (four pairs of particle pictures,
+# liquid and vapour). The options of a task share one base; only the asked difference varies.
+def _melt_option(name, desc, pts):
+    f = Fig(f"fy37-pick-{name}", 300, desc, width=300, size=30)
+    ax = Axes(f, (60, 250), (250, 40), x=(0, 1), y=(0, 1), xticks=[], yticks=[], xlabel=r"t", ylabel=r"T", grid=False, origin_label=False)
+    ax.line([(0, 0.5), (1, 0.5)], MUTED, 1.5, dash="6 5")
+    ax.line(pts, INK)
+    return f.svg()
+
+
+_MG = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla lämpötila T, ilman lukuarvoja. Katkoviiva näyttää alkulämpötilan. "
+def pick_melt_rise(): return _melt_option("melt-rise", _MG + "Suora nousee alkulämpötilasta tasaisesti oikeaan yläreunaan.", [(0, 0.5), (1, 0.92)])
+def pick_melt_fall(): return _melt_option("melt-fall", _MG + "Suora laskee alkulämpötilasta tasaisesti oikeaan alareunaan.", [(0, 0.5), (1, 0.08)])
+def pick_melt_hump(): return _melt_option("melt-hump", _MG + "Käyrä nousee alkulämpötilasta huippuun vaaka-akselin keskivaiheilla ja laskee sitten alkulämpötilan alapuolelle.", [(0, 0.5), (0.15, 0.68), (0.4, 0.88), (0.65, 0.68), (1, 0.2)])
+def pick_melt_flat(): return _melt_option("melt-flat", _MG + "Vaakasuora viiva jatkuu alkulämpötilassa koko ajan.", [(0, 0.5), (1, 0.5)])
+
+
+def _boil_option(name, desc, kind):
+    """Ennuste 1: the old run (dashed, grey) and the run at double power (solid) from boiling; the dot is where all water has boiled away."""
+    f = Fig(f"fy37-opt-{name}", 300, desc, width=330, size=26)
+    ax = Axes(f, (120, 250), (290, 40), x=(0, 1), y=(0, 1), xticks=[], yticks=[0.6], xlabel=r"t", ylabel=r"T", grid=False, origin_label=False,
+              yfmt=lambda v: r"100\,{}^\circ\text{C}")
+    end_old = 0.5
+    ax.line([(0, 0.6), (end_old, 0.6)], MUTED, 3, dash="7 5")
+    ax.point(end_old, 0.6, MUTED, 5.5)
+    if kind == "above": pts, end = [(0, 0.6), (end_old, 0.95)], end_old
+    else:
+        end = {"half": end_old / 2, "same": end_old, "double": end_old * 2}[kind]
+        pts = [(0, 0.6), (end, 0.6)]
+    ax.line(pts, INK)
+    ax.point(end, pts[-1][1], INK, 6.5)
+    return f.svg()
+
+
+_BG = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t ja pystyakselilla lämpötila T; pystyakselilla on merkitty 100 °C. Harmaa katkoviiva on kiehuminen alkuperäisellä teholla ja loppuu pisteeseen, jossa kaikki vesi on kiehunut pois. Musta viiva on kiehuminen kaksinkertaisella teholla. "
+def opt_above(): return _boil_option("above", _BG + "Musta viiva nousee yli 100 asteen ja päättyy pisteeseen, joka on samalla kohdalla kuin harmaan viivan loppu.", "above")
+def opt_half(): return _boil_option("half", _BG + "Musta viiva pysyy 100 asteessa ja päättyy pisteeseen, joka on puolet harmaan viivan pituudesta.", "half")
+def opt_same(): return _boil_option("same", _BG + "Musta viiva pysyy 100 asteessa ja päättyy samaan kohtaan kuin harmaa viiva.", "same")
+def opt_double(): return _boil_option("double", _BG + "Musta viiva pysyy 100 asteessa ja päättyy pisteeseen, joka on kaksi kertaa niin kaukana kuin harmaan viivan loppu.", "double")
+
+
+def _h2o(f, x, y, s=1.0, rot=0.0):
+    """A water molecule: the oxygen as a large circle and two hydrogens as small ones, 104.5 degrees apart."""
+    for sgn in (-1, 1):
+        a = math.radians(rot + 90 + sgn * 52.25)
+        f.circle(x + math.cos(a) * 15 * s, y + math.sin(a) * 15 * s, 6.5 * s, WHITE, INK, 2)
+    f.circle(x, y, 11 * s, COLD_LIGHT, INK, 2)
+
+
+def _vapour_option(name, desc, mode):
+    """Tarkista 1: the liquid (tight, short velocity arrows) and, after the arrow, the vapour in one of four ways."""
+    f = Fig(f"fy37-opt-{name}", 220, desc, width=330, size=26)
+    f.rect(12, 50, 125, 140, GLASS, INK, 3, 6); f.rect(193, 50, 125, 140, GLASS, INK, 3, 6)
+    f.tex(75, 24, r"\text{neste}", "middle"); f.tex(255, 24, r"\text{höyry}", "middle")
+    f.block_arrow(143, 120, 187, 120, HEAT, 12, 24, 16)
+    liquid = [(45, 95, 20), (95, 98, 70), (47, 145, 110), (97, 148, 160)]
+    for x, y, r in liquid:
+        _h2o(f, x, y, 1.0, r)
+        a = math.radians(r + 40); f.arrow(x, y, x + math.cos(a) * 17, y + math.sin(a) * 17, MUTED, 2.5, 7)
+    if mode == "faster":
+        for x, y, r in liquid:
+            _h2o(f, x + 181, y, 1.0, r)
+            a = math.radians(r + 40); f.arrow(x + 181, y, x + 181 + math.cos(a) * 32, y + math.sin(a) * 32, MUTED, 2.5, 8)
+    elif mode == "apart":
+        for x, y, r in [(222, 80, 20), (290, 90, 70), (225, 160, 110), (292, 164, 160)]:
+            _h2o(f, x, y, 1.0, r)
+            a = math.radians(r + 40); f.arrow(x, y, x + math.cos(a) * 17, y + math.sin(a) * 17, MUTED, 2.5, 7)
+    elif mode == "split":
+        for ox, oy in [(222, 82), (290, 90), (225, 160), (292, 164)]:
+            f.circle(ox, oy, 11, COLD_LIGHT, INK, 2)
+            for k, (dx, dy) in enumerate([(-24, -4), (22, 12)]):
+                f.circle(ox + dx, oy + dy, 6.5, WHITE, INK, 2)
+            f.arrow(ox, oy, ox + 12, oy - 14, MUTED, 2.5, 7)
+    elif mode == "bigger":
+        for x, y, r in liquid:
+            _h2o(f, x + 181, y, 1.3, r)
+            a = math.radians(r + 40); f.arrow(x + 181, y, x + 181 + math.cos(a) * 17, y + math.sin(a) * 17, MUTED, 2.5, 7)
+    return f.svg()
+
+
+_VG = "Vaihtoehto: kaavakuva, jossa vasemmalla on neste ja oikealla höyry laatikoissa, välissä nuoli. Vesimolekyyli on iso ympyrä (happi) ja kaksi pientä ympyrää (vedyt); harmaa nuoli kertoo liikkeen. Nesteessä neljä molekyyliä on lähellä toisiaan ja nuolet ovat lyhyitä. "
+def opt_faster(): return _vapour_option("faster", _VG + "Höyryssä molekyylit ovat yhtä lähellä toisiaan ja nuolet ovat kaksi kertaa niin pitkiä.", "faster")
+def opt_apart(): return _vapour_option("apart", _VG + "Höyryssä molekyylit ovat kaukana toisistaan ja nuolet ovat yhtä lyhyitä kuin nesteessä.", "apart")
+def opt_split(): return _vapour_option("split", _VG + "Höyryssä molekyylit ovat hajonneet: jokaisen hapen vieressä on kaksi vetyä irrallaan, kaukana toisistaan.", "split")
+def opt_bigger(): return _vapour_option("bigger", _VG + "Höyryssä molekyylit ovat samoilla paikoilla mutta noin puolitoista kertaa suurempia, nuolet ovat yhtä lyhyitä.", "bigger")
+
+
+FIGURES = {"pick-melt-rise": pick_melt_rise, "pick-melt-fall": pick_melt_fall, "pick-melt-hump": pick_melt_hump, "pick-melt-flat": pick_melt_flat,
+           "opt-above": opt_above, "opt-half": opt_half, "opt-same": opt_same, "opt-double": opt_double,
+           "opt-faster": opt_faster, "opt-apart": opt_apart, "opt-split": opt_split, "opt-bigger": opt_bigger, "hero": hero, "scene": scene, "micro-model": micro_model, "heating-curve": heating_curve, "phase-diagram": phase_diagram, "melting-curve": melting_curve}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "micro-model": "safe: the three phases as particles",
     "heating-curve": "reveals: which part is melting and which boiling",
     "phase-diagram": "reveals: a lower pressure lowers the boiling point",
     "melting-curve": "safe: heating curve of 0,60 kg ice to scale, the end points of the flat part on grid crossings, no part named, no s",
+    "pick-melt-rise": "safe: one option of task fy3-7-L1-06 (a steadily rising (t, T) line, no numbers), no verdict",
+    "pick-melt-fall": "safe: one option of task fy3-7-L1-06 (a steadily falling (t, T) line, no numbers), no verdict",
+    "pick-melt-hump": "safe: one option of task fy3-7-L1-06 (a (t, T) curve that rises and then falls, no numbers), no verdict",
+    "pick-melt-flat": "safe: one option of task fy3-7-L1-06 (a constant (t, T) line, no numbers), no verdict",
+    "opt-above": "safe: one option of Ennuste 1 (a (t, T) line rising above 100 degrees, no numbers), no verdict",
+    "opt-half": "safe: one option of Ennuste 1 (constant 100 degrees, ends at half the time), no verdict",
+    "opt-same": "safe: one option of Ennuste 1 (constant 100 degrees, ends at the same time), no verdict",
+    "opt-double": "safe: one option of Ennuste 1 (constant 100 degrees, ends at double the time), no verdict",
+    "opt-faster": "safe: one option of Tarkista 1 (liquid and vapour as molecules, same spacing and longer arrows), no verdict",
+    "opt-apart": "safe: one option of Tarkista 1 (liquid and vapour as molecules, farther apart), no verdict",
+    "opt-split": "safe: one option of Tarkista 1 (liquid and vapour as molecules, the atoms of each molecule apart), no verdict",
+    "opt-bigger": "safe: one option of Tarkista 1 (liquid and vapour as molecules, the vapour molecules larger), no verdict",
 }
