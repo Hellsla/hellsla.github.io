@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: fd9908d0a3796bfd
-none
+CONTENT-HASH: a1fd095c7205aad8
+SCOPE: delta added-exercise from fd9908d0a3796bfd base 16be6589b711
 
 ## Blocking
 (none)
 
+The round-1 Major is fixed: the choice 10^6 feedback in exercises.json line 170 now reads $v \approx 1.7\cdot10^{6}\,\text{m/s}$, and no `{D}` or `{{` residue is left.
+
 ## Polish
-- [Minor] fy5-3 open-exercises-1280-1 (3-2) — in the Formula block the fraction rows $\tfrac{2\pi r}{T}$ and $\tfrac{1}{f}$ sit close to the next row (the $T$ nearly touches the $1$) — shared aligned-row spacing, not per-lesson; leave.
+- [Minor] fy5-3-L1-12: the correct-choice feedback says 4.6·10² m/s while the head estimate in the solution gives 4.4·10²; say "about 4.5·10²" or add "(a closer calculation gives 4.6·10²)".
 
 ## Checked
-- Delta (Kaava steps as aligned symbolic chains). Opened fy5-3 open-exercises-1280-1 (3-2), -9 (carousel, unchanged formula), L3-1280-8 (record groove, five-step chain).
-- Equals signs align, one step per row, symbolic order then substitution intact; no clipping or overflow. Figure karuselli is teacher-approved (carry).
+- Opened fy5-3-open-exercises-1280-11 and -12 (task, correct-choice feedback, answer, estimate and closer-calculation rows, reasonableness). Wrong-choice feedback read from the source.
+- The rest of the set is unchanged, per the packet.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+
+(Written by the coordinator from the visual reviewer's returned report; the reviewer did not write its file.)

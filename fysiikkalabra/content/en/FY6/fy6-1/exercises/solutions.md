@@ -255,3 +255,14 @@ $E = UQ = 3.0\,\text{V} \cdot 18\,\text{C} = 54\,\text{J}$
 **Substitution:** $Q = 0.50\,\text{A}\cdot 40\,\text{s} + \tfrac{1}{2}\cdot 0.50\,\text{A}\cdot 60\,\text{s} = 20\,\text{C} + 15\,\text{C} = 35\,\text{C}$, and $E = 4.0\,\text{V}\cdot 35\,\text{C} = 140\,\text{J}$
 **Answer:** $140\,\text{J} \approx 1.4 \cdot 10^{2}\,\text{J}$, two significant figures like the currents read and the voltage.
 **Reasonableness:** If the current had been the greatest value $0.50\,\text{A}$ for the whole $100\,\text{s}$, the charge would be $50\,\text{C}$ and the energy $200\,\text{J}$. The current is at its greatest only part of the time, so the result $140\,\text{J}$ is smaller, as it should be.
+
+## fy6-1-L1-10
+**Asked:** the order of magnitude of the number $N$ of electrons passing a cross-section of the wire in $1.0\,\text{s}$.
+**Principle:** Current is the charge passing a cross-section per unit time, so the charge is $Q = It$. The charge is the number of electrons times the elementary charge, $Q = Ne$, so the number is the charge divided by the elementary charge.
+**Model answer:** The number of electrons is the charge that passes divided by the elementary charge.
+**Assumptions.** The current is $I = 10\,\text{mA} = 0.010\,\text{A}$ and the time $t = 1.0\,\text{s}$ (given). The elementary charge is $e = 1.602\cdot10^{-19}\,\text{C}$ (MAFY). The current of a small LED can be $9.5\ldots10.5\,\text{mA}$.
+**Formula in symbols.** $Q = It$ and $Q = Ne$, so $N = \dfrac{It}{e}$.
+**Estimate in your head.** $Q \approx 10^{-2}\,\text{A}\cdot1\,\text{s} = 10^{-2}\,\text{C}$ and $e \approx 1.6\cdot10^{-19}\,\text{C}$ give $N \approx 10^{-2} : 10^{-19} \approx 10^{17}$.
+**More exact calculation.** $Q = 0.010\,\text{A}\cdot1.0\,\text{s} = 0.010\,\text{C}$ and $N = Q : e = 6.2\cdot10^{16}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{17}$.
+**Answer:** $10^{17}$.
+**Reasonableness:** With a current of $9.5\ldots10.5\,\text{mA}$ the number is $5.9\cdot10^{16}\ldots6.6\cdot10^{16}$, always the same order of magnitude. The number is huge: that is why current is measured in amperes, not in electrons, and one $\text{A}$ is already about $6.2\cdot10^{18}$ electrons per second.

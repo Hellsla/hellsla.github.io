@@ -346,6 +346,57 @@
       "unit": "kN",
       "tolerance": 0.02,
       "figure": "fy5-5/planeetat"
+    },
+    {
+      "id": "fy5-5-L2-10",
+      "level": 2,
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "text": "Kuun massa on $7{,}346\\cdot10^{22}\\,\\text{kg}$ ja säde $1737\\,\\text{km}$. Gravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Käsittele Kuuta pallosymmetrisenä kappaleena. Arvioi ensin päässä, minkä suuruusluokan putoamiskiihtyvyys on Kuun pinnalla.",
+      "answer": "$10^{0}\\,\\text{m/s}^2$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-2}\\,\\text{m/s}^2$",
+          "feedback": "Tässä säde $1737\\,\\text{km}$ on muunnettu kymmenen kertaa liian suureksi, $1{,}737\\cdot10^{7}\\,\\text{m}$. Etäisyys on neliössä, joten $g$ pienenee satasosaan, noin $0{,}016\\,\\text{m/s}^2$. Muunna: $1\\,\\text{km} = 10^{3}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{0}\\,\\text{m/s}^2$",
+          "feedback": "Oikein. Valitse seuraavaksi perustelu, joka selittää vastauksesi.",
+          "correct": true
+        },
+        {
+          "text": "$10^{2}\\,\\text{m/s}^2$",
+          "feedback": "Tässä säde on muunnettu kymmenen kertaa liian pieneksi, $1{,}737\\cdot10^{5}\\,\\text{m}$, jolloin $g$ kasvaisi satakertaiseksi, noin $162\\,\\text{m/s}^2$. Tämä olisi yli kymmenen kertaa Maan arvo, mikä ei sovi pieneen Kuuhun."
+        },
+        {
+          "text": "$10^{6}\\,\\text{m/s}^2$",
+          "feedback": "Säde on jätetty muuntamatta metreiksi ($R = 1737$), jolloin $g \\approx 1{,}6\\cdot10^{6}\\,\\text{m/s}^2$. Kun etäisyys on neliössä, yksikkövirhe $10^{3}$ kasvaa kertoimeksi $10^{6}$."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Kiihtyvyys on kääntäen verrannollinen etäisyyteen, $g = \\gamma\\tfrac{M}{R}$.",
+          "feedback": "Etäisyys on gravitaatiolaissa toisessa potenssissa, $g = \\gamma\\tfrac{M}{R^2}$. Ilman neliötä tulos olisi väärä noin kertoimella $R \\approx 10^{6}$."
+        },
+        {
+          "text": "Kuun pinnalla kappale on lähes kosketuksissa Kuuhun, joten etäisyytenä on pinnan ja kappaleen välimatka eli melkein nolla.",
+          "feedback": "Etäisyys mitataan kappaleiden keskipisteiden välillä. Pallosymmetrinen Kuu vetää ikään kuin sen massa olisi keskipisteessä, joten $r = R = 1737\\,\\text{km}$."
+        },
+        {
+          "text": "Kuun pinnalla $g = \\gamma\\tfrac{M}{R^2}$, kun $R$ on Kuun säde metreinä, ja pudotettavan kappaleen massa supistuu pois.",
+          "feedback": "Oikein: $F = \\gamma\\tfrac{Mm}{R^2} = mg$, joten $g = \\gamma\\tfrac{M}{R^2}$ riippuu Kuun massasta ja säteestä, ei kappaleen massasta.",
+          "correct": true
+        },
+        {
+          "text": "Kiihtyvyys on gravitaatiovoima jaettuna Kuun massalla, $g = \\tfrac{F}{M}$.",
+          "feedback": "Newtonin toisen lain mukaan kiihtyvyys on voima jaettuna sen kappaleen massalla, joka kiihtyy. Pudotettavan kappaleen kiihtyvyys on $\\tfrac{F}{m}$, ei $\\tfrac{F}{M}$."
+        }
+      ]
     }
   ],
   "level3": [

@@ -198,9 +198,12 @@ def validate(icons=()):
 #   kuva          "file": a file of the unit's kuvat/ folder: an SVG (put into the page, no script, no outside address; a
 #                 language may have its own file in <lang>/kuvat/) or a jpg, png or webp (a local file, with "width" and
 #                 "height" in pixels, at most 1,5 MB, never hotlinked); "alt" (the whole text alternative), "caption";
-#                 optional "id", "credit": {"text", "url"?} (source, author, licence: small, under the caption; the text is the
-#                 link's when there is an https url) and "wide": true (the picture over the whole width of the page, for
-#                 a picture that opens a page). Labels in an SVG are LaTeX in foreignObject (NOTES.md §3)
+#                 optional "id", "credit": {"text", "url"?, "short"?} (source, author, licence; the text is the link's when there is
+#                 an https url. Under the caption: one short line "Image: <short>", with "short" given or taken from
+#                 "Image credit: X." / "Photo credit: X." / "Credit: X." in the text, and the whole text in a closed details
+#                 "Source and licence" (unit ui "credit_label", "credit_more"); a credit with no short is shown whole) and "wide": true (the picture over the whole width of the page, for
+#                 a picture that opens a page), "size": "small" (at most 22,5 rem = 360 px wide on a wide screen) | "medium" (at most 32 rem) |
+#                 "default" (as without it; 71.7a, B 348); full width on a phone; not with "wide". Labels in an SVG are LaTeX in foreignObject (NOTES.md §3)
 #   taulukko      "head": [column heads], "rows": [[cells]] (the first cell of a row is its head), optional "caption" (read
 #                 aloud only), "note"
 #   vertailu      "head": [what is compared, one name per column], "rows": [{"label", "cells": [text | {"t", "rel"}]}] with
@@ -225,6 +228,7 @@ SIM_LEAD_WORDS = 30   # a simulation card's visible lead (inquiry.LEAD_WORDS)
 SIM_NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 SIMS = ROOT / "assets" / "sims"   # a unit's simulations: assets/sims/<unit id>/<name>/
 PICS = "kuvat"
+PIC_SIZES = ("small", "medium", "default")   # kuva "size" (71.7a): small ~22 rem, medium ~32 rem, default = as before
 RASTER = (".jpg", ".jpeg", ".png", ".webp")
 PIC_DIR = "pics/jaksot"        # where build.py puts a unit's raster pictures: pics/jaksot/<unit id>/<file>
 MAX_RASTER = 1_500_000         # bytes   # blocks with id and title
@@ -487,9 +491,14 @@ def _block(jid, d, b, lang, ctx=None):
         if c:
             link = (f'<a href="{esc(c["url"])}" rel="external noopener" target="_blank">{esc(c["text"])}'
                     f'<span class="visually-hidden"> ({esc(u.get("external", "avautuu uuteen välilehteen"))})</span></a>') if c.get("url") else esc(c["text"])
-            credit = f'<p class="kr-credit">{link}</p>'
+            short = credit_short(c)
+            if short:   # 71.5 B3: one short line under the picture; the whole source, author, licence and link in a closed native details
+                credit = (f'<p class="kr-credit">{esc(u.get("credit_label", "Image"))}: {esc(short)}</p>'
+                          f'<details class="kr-credit-more"><summary>{esc(u.get("credit_more", "Source and licence"))}</summary><p>{link}</p></details>')
+            else:
+                credit = f'<p class="kr-credit">{link}</p>'
         fid = f' id="{esc(b["id"])}"' if b.get("id") else ""
-        return f'<figure class="kr-fig{" kr-fig-wide" if b.get("wide") else ""}"{fid}>{pic}<figcaption>{esc(b["caption"])}</figcaption>{credit}</figure>'
+        return f'<figure class="kr-fig{" kr-fig-wide" if b.get("wide") else ""}{" kr-fig-" + b["size"] if b.get("size") in ("small", "medium") else ""}"{fid}>{pic}<figcaption>{esc(b["caption"])}</figcaption>{credit}</figure>'
     if t == "taulukko":
         return _sec(b["id"], b["title"], _table_html(b, b.get("caption") or b["title"]), b.get("lead", ""))
     if t == "simulaatio": return _sim_card(jid, b, lang)
@@ -546,12 +555,43 @@ def page_body(jid, d, file, lang=i18n.SOURCE, ctx=None):
     course's, as HTML)."""
     ctx = ctx or {}
     p = next(x for x in d["pages"] if x["file"] == file)
+    notes = ctx.get("notes", "")       # a course page's status and language notice (71.5, B2): below the first text block, not above the picture
     if ctx.get("head") is not None:
         head = re.sub(r'<p class="local-desc">.*?</p>', "", ctx["head"])   # the description is the page's meta line; the intro says it on the page
     else:
         head = (f'<header class="kr-head"><p class="ahjo-eyebrow">{esc(d.get("_course_title") or d.get("title", ""))}</p><h1>{esc(p["title"])}</h1>'
                 f'<p class="lead">{esc(p["lead"])}</p></header>')
-    return head + menu(d, file) + "".join(_block(jid, d, b, lang, ctx) for b in p["blocks"])
+    blocks = [_block(jid, d, b, lang, ctx) for b in p["blocks"]]
+    if notes:
+        at = next((i for i, b in enumerate(p["blocks"]) if b["type"] in ("johdanto", "teksti", "kappale")), None)
+        if at is None: at = next((i for i, b in enumerate(p["blocks"]) if b["type"] == "kuva"), -1)
+        blocks.insert(at + 1, notes)
+    inner = menu(d, file) + "".join(blocks)
+    if english_only(jid, lang):   # the unit is written in English and served as it is in every site language: its words are English (71.5, B1)
+        inner = f'<div class="kr-en" lang="en">{inner}</div>'
+    return head + inner
+
+
+CREDIT_SHORT = re.compile(r"(?:Image credit|Photo credit|Credit):\s*([^.]+?)\s*\.(?:\s|$)")
+
+
+def credit_short(c):
+    """The short line of a picture's credit: the credit's own "short", else the name after "Image credit:", "Photo credit:"
+    or "Credit:" in its text ("NASA/JPL-Caltech/MSSS"); "" for a credit that has neither (it is then shown whole, as before)."""
+    if c.get("short"): return c["short"]
+    m = CREDIT_SHORT.search(c["text"])
+    return m.group(1) if m else ""
+
+
+def english_only(jid, lang=i18n.SOURCE):
+    """True when the unit's header course is taught in English, the site's `lang` is another one and the unit has no
+    translation file for it: the page is the unit's English text inside a Finnish (or fi-easy) site. Such content is
+    marked lang="en" and never gets Finnish soft hyphens (scripts/tablefit.py)."""
+    import local_courses
+    code = (header(jid) or {}).get("course")
+    c = local_courses.load().get(code) if code else None
+    L = c.get("language") if c else None
+    return L == "en" and lang != "en" and data_file(jid, lang) == source(jid)
 
 
 def pages(jid, lang=i18n.SOURCE, ctx=None):
@@ -671,10 +711,13 @@ def validate_pages(jid, taken=()):
                     elif f.stat().st_size > MAX_RASTER: errs.append(f"{bw}: {nm} is over {MAX_RASTER // 1000} kB")
                     if not all(isinstance(b.get(k), int) and b[k] > 0 for k in ("width", "height")): errs.append(f"{bw}: a raster picture has width and height in pixels")
                 c = b.get("credit")
-                if c is not None and not (isinstance(c, dict) and isinstance(c.get("text"), str) and c["text"] and set(c) <= {"text", "url"}
+                if c is not None and not (isinstance(c, dict) and isinstance(c.get("text"), str) and c["text"] and set(c) <= {"text", "url", "short"}
+                                          and (c.get("short") is None or (isinstance(c["short"], str) and c["short"].strip() and len(c["short"]) <= 60))
                                           and (c.get("url") is None or str(c["url"]).startswith("https://"))):
-                    errs.append(f'{bw}: credit is {{"text", "url"?}} with an https url')
+                    errs.append(f'{bw}: credit is {{"text", "url"?, "short"?}} with an https url and a short name of at most 60 characters')
                 if "wide" in b and not isinstance(b["wide"], bool): errs.append(f"{bw}: wide is true or false")
+                if "size" in b and b["size"] not in PIC_SIZES: errs.append(f'{bw}: size is one of {", ".join(PIC_SIZES)} (71.7a)')
+                if b.get("size") and b.get("wide"): errs.append(f"{bw}: a picture is either wide or has a size")
             if b["type"] == "taulukko" and not all(isinstance(r, list) and len(r) == len(b.get("head", [])) for r in b.get("rows", [])):
                 errs.append(f"{bw}: every row has as many cells as the head has columns")
             if b["type"] == "vertailu":

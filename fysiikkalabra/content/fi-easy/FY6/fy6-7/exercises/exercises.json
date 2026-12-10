@@ -356,6 +356,57 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy6-7-L2-10",
+      "level": 2,
+      "text": "Saunan sähkökiukaan teho on noin $8{,}0\\,\\text{kW}$. Kiuas on päällä noin kaksi tuntia täydellä teholla. Arvioi ensin päässä, minkä suuruusluokan energian kiuas käyttää tänä aikana. Vastaa jouleina.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{8}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{4}\\,\\text{J}$",
+          "feedback": "Tämä tulee, kun aika sijoitetaan sekunteina: $8000\\,\\text{W} \\cdot 2\\,\\text{s} = 1{,}6\\cdot10^{4}\\,\\text{J}$. Kaksi tuntia on kuitenkin $7200\\,\\text{s}$, joten oikea tulos on yli kolme kertaluokkaa suurempi."
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "Tämä tulee, kun kaksi tuntia muutetaan väärin: $2\\,\\text{h} = 120\\,\\text{min}$ ja luku sijoitetaan sekunteina. Silloin $8000\\,\\text{W} \\cdot 120\\,\\text{s} = 9{,}6\\cdot10^{5}\\,\\text{J}$. Tunnissa on $3600$ sekuntia, ei $60$."
+        },
+        {
+          "text": "$10^{8}\\,\\text{J}$",
+          "feedback": "Oikein: $E = Pt$, $8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$. Luku 5,8 on yli $3$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{11}\\,\\text{J}$",
+          "feedback": "Tämä tulee, kun kilo otetaan kaksi kertaa: $8{,}0\\,\\text{kW}$ kirjoitetaan $8{,}0\\cdot10^{6}\\,\\text{W}$. Silloin $E = 5{,}8\\cdot10^{10}\\,\\text{J}$. Kilo tarkoittaa kerrointa $10^{3}$ vain kerran."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Teho ja aika kerrotaan, $8{,}0 \\cdot 2{,}0 = 16$, ja tulos luetaan jouleiksi.",
+          "feedback": "Tulo $8{,}0\\,\\text{kW} \\cdot 2{,}0\\,\\text{h}$ on $16\\,\\text{kWh}$, ei $16\\,\\text{J}$. Jouleiksi se muunnetaan kertoimella $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$: $16\\,\\text{kWh} = 5{,}8\\cdot10^{7}\\,\\text{J}$."
+        },
+        {
+          "text": "Energia on $E = Pt$. Kilowattitunnit muunnetaan jouleiksi kertoimella $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$.",
+          "feedback": "Oikein: $E = 16\\,\\text{kWh}$ ja $16 \\cdot 3{,}6\\cdot10^{6}\\,\\text{J} = 5{,}8\\cdot10^{7}\\,\\text{J}$, joten suuruusluokka on $10^{8}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "Teho on energiaa, joten $8{,}0\\,\\text{kW}$ on $8{,}0\\cdot10^{3}\\,\\text{J}$.",
+          "feedback": "Teho ei ole energia. Teho on energia aikayksikössä: $8{,}0\\,\\text{kW} = 8{,}0\\cdot10^{3}\\,\\text{J/s}$. Kahdessa tunnissa eli $7200\\,\\text{s}$:ssa se tekee $5{,}8\\cdot10^{7}\\,\\text{J}$."
+        },
+        {
+          "text": "Ajan täytyy olla sekunteina, joten kiuas on päällä $2\\,\\text{s}$.",
+          "feedback": "Sekunti on oikea aikayksikkö jouleille. Kaksi tuntia on kuitenkin $7200\\,\\text{s}$, ei $2\\,\\text{s}$. Kahdella sekunnilla energia olisi vain $8000\\,\\text{W} \\cdot 2\\,\\text{s} = 1{,}6\\cdot10^{4}\\,\\text{J}$."
+        }
+      ]
     }
   ],
   "level3": [

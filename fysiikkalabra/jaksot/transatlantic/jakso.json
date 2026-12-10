@@ -15,35 +15,54 @@
       "nav": "Mission Control",
       "blocks": [
         {
+          "type": "periaate",
+          "text": "Build and test a space-technology prototype in our makerspace Ahjo, together with students from Orlando, Florida, then pitch it and publish a magazine about it in English."
+        },
+        {
           "type": "kuva",
           "id": "hero",
-          "file": "mission-control.svg",
-          "wide": true,
-          "alt": "Drawing of a dotted flight path leaving Earth, passing the Moon and arriving at Mars. A small satellite circles Earth. The labels read Earth, Moon, Mars and Mission Control; a few stars fill the sky.",
-          "caption": "Mission Control: from Earth past the Moon towards Mars. This is the route your mission team plans, tests and reports on."
+          "file": "iss-sts134-wide.webp",
+          "width": 1041,
+          "height": 400,
+          "alt": "The International Space Station seen from above: a long horizontal truss with large brown solar panel wings on both sides, over white clouds and dark land on Earth.",
+          "caption": "The International Space Station: crews from several countries work together in orbit. This course works the same way, across the Atlantic.",
+          "credit": {
+            "text": "International Space Station photographed from Space Shuttle Endeavour (STS-134), 29 May 2011. Photo credit: NASA. Source: NASA, \"International Space Station\" (image article, 14 May 2015). Resized and cropped. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+            "url": "https://www.nasa.gov/image-article/international-space-station-18/"
+          },
+          "wide": false,
+          "size": "small"
         },
         {
           "type": "pikavalikko",
           "title": "Where do I find?",
           "items": [
             {
-              "q": "What is this course about?",
+              "q": "What will I do in this course?",
               "href": "#about"
             },
             {
-              "q": "What will I create?",
+              "q": "What will I make?",
               "href": "#create"
+            },
+            {
+              "q": "Who are my partners in Orlando?",
+              "href": "#partners"
+            },
+            {
+              "q": "Is there a trip to Orlando?",
+              "href": "#orlando"
             },
             {
               "q": "How are the 16 lessons organised?",
               "href": "#phases"
             },
             {
-              "q": "How do we work with students in the United States?",
-              "href": "#together"
+              "q": "Where can this lead me?",
+              "href": "#future"
             },
             {
-              "q": "What do I do next?",
+              "q": "Where do I start?",
               "href": "#next"
             }
           ]
@@ -51,11 +70,34 @@
         {
           "type": "teksti",
           "id": "about",
-          "title": "What this course is about",
+          "title": "What you do in this course",
           "text": [
-            "Transatlantic Space Camp – From Space to Solutions is an international study unit that combines space science, technology, entrepreneurship and English. You work with students from the United States and explore space research, satellite technology, robotics, programming and artificial intelligence.",
-            "In the Makerspace Ahjo you apply physics and mathematics, carry out experiments, take measurements, and design, build and test your own prototype or simulation. You also look at real-world uses, weigh the costs and benefits of your idea and pitch it in English.",
-            "At the end you publish an English-language science and science-fiction magazine together with your American partners, with stories set in 2040."
+            "You pick a real problem from space technology and take it from a question to a working prototype or simulation. In Ahjo you apply physics and mathematics, take measurements, build, test, find what fails and make it better.",
+            "Students from the United States work on the same kind of problem. You swap data and feedback, then pitch your idea in English, as if it were a company, and write about it for a magazine with stories set in 2040."
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "create",
+          "title": "What you will make",
+          "lead": "Four things, one process: the project gives you something to write and pitch about, and the book gives you ideas for the project.",
+          "cards": [
+            {
+              "title": "A Mission Project",
+              "text": "In a team you choose a problem, build a prototype or simulation, test it and use your data to improve it."
+            },
+            {
+              "title": "A book from the Book Club",
+              "text": "You read one English-language book about space, engineering or the future. It gives you ideas for investigations, discussions and writing."
+            },
+            {
+              "title": "A magazine",
+              "text": "With your Finnish and American team you write one shared English magazine: your research and results, a critical look at technology, and stories set in 2040. We plan to publish it in Transatlantic Voices."
+            },
+            {
+              "title": "A pitch",
+              "text": "At the Transatlantic Space Summit in lesson 16 you pitch your project in English, as a company would: who needs it, what it costs and what your data show."
+            }
           ]
         },
         {
@@ -69,40 +111,38 @@
           "credit": {
             "text": "NASA's Perseverance Mars rover self-portrait at \"Lac de Charmes\", 11 March 2026. Image credit: NASA/JPL-Caltech/MSSS. Source: NASA, \"Perseverance Stuns in New Selfie\" (12 May 2026). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
             "url": "https://www.nasa.gov/image-article/perseverance-stuns-in-new-selfie/"
-          }
+          },
+          "size": "small"
         },
         {
-          "type": "kortit",
-          "id": "create",
-          "title": "What you will create",
-          "lead": "The three outputs belong together. They are one learning process, not three separate courses.",
-          "cards": [
-            {
-              "title": "A Mission Project",
-              "text": "In a team you investigate a problem, develop a solution, build a prototype or simulation, collect data, evaluate the results and present what you found."
-            },
-            {
-              "title": "A book from the Space Literature Book Club",
-              "text": "You read one English-language book about space exploration, science, engineering or science fiction. It gives you ideas for investigations, discussions and writing."
-            },
-            {
-              "title": "A magazine",
-              "text": "With a Finnish-American editorial team you make one shared English-language magazine: student research, experiment results, a critical look at technology, and stories set in 2040."
-            }
+          "type": "lista",
+          "id": "partners",
+          "title": "Your partners in Orlando",
+          "lead": "Pluris Academy is a private school in Orlando, Florida. Kennedy Space Center is about an hour away.",
+          "items": [
+            "At Pluris the idea is called the Garage: the class is a workshop where students invent, build, test and present, and the teacher guides by asking questions.",
+            "Ahjo is the Finnish counterpart: a makerspace where physics meets building, measuring and testing. Two workshops, one course.",
+            "You introduce yourselves and form international teams in lesson 4, and the collaboration runs through the whole course.",
+            "Both schools use comparable methods in their own experiments and exchange their data. You give each other feedback on prototypes and edit the magazine together.",
+            "Live sessions with Pluris belong to lessons 4, 8, 12, 15 and 16. Each has a backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "orlando",
+          "title": "A trip to Orlando (planned)",
+          "text": [
+            "We plan a trip to Orlando in December 2027: six students and two teachers, about 10 days. The six students are chosen on open criteria that are announced in advance. A return visit in spring 2028 is also possible.",
+            "The trip and the return visit go ahead only if funding is granted. The 16 lessons are complete without them."
           ]
         },
         {
           "type": "kuva",
-          "id": "moon-photo",
-          "file": "orientale-basin.webp",
-          "width": 1100,
-          "height": 1100,
-          "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
-          "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. Lesson 2 compares such places with Earth.",
-          "credit": {
-            "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://science.nasa.gov/resource/orientale-basin/"
-          }
+          "id": "route",
+          "file": "mission-control.svg",
+          "alt": "Drawing of a dotted flight path leaving Earth, passing the Moon and arriving at Mars. A small satellite circles Earth. The labels read Earth, Moon, Mars and Mission Control; a few stars fill the sky.",
+          "caption": "Mission Control: from Earth past the Moon towards Mars. This is the route your team plans, tests and reports on.",
+          "size": "medium"
         },
         {
           "type": "kortit",
@@ -134,39 +174,50 @@
         },
         {
           "type": "kuva",
-          "id": "iss-photo",
-          "file": "iss-sts134.webp",
-          "width": 1041,
-          "height": 691,
-          "alt": "Aerial view of the International Space Station: a long horizontal truss with eight large brown solar panel wings, four on each side, and white radiator panels in the middle, above Earth's white clouds and dark land.",
-          "caption": "The International Space Station, a laboratory where crews from several countries work together in orbit. Teams on Earth keep it running.",
+          "id": "moon-photo",
+          "file": "orientale-basin.webp",
+          "width": 1100,
+          "height": 1100,
+          "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
+          "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. Lesson 2 compares such places with Earth.",
           "credit": {
-            "text": "International Space Station photographed from Space Shuttle Endeavour (STS-134), 29 May 2011. Photo credit: NASA. Source: NASA, \"International Space Station\" (image article, 14 May 2015). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://www.nasa.gov/image-article/international-space-station-18/"
-          }
+            "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+            "url": "https://science.nasa.gov/resource/orientale-basin/"
+          },
+          "size": "small"
         },
         {
           "type": "lista",
-          "id": "together",
-          "title": "How you work with students in the United States",
-          "lead": "Your partner school is Pluris Academy in Orlando, Florida. The collaboration runs through the whole course, not only the first lesson.",
+          "id": "future",
+          "title": "Where this can take you",
+          "lead": "The course runs in the first period of 2027–28 and connects to the school's diploma paths. We also plan:",
           "items": [
-            "You introduce yourselves and form international teams in lesson 4.",
-            "Both schools use comparable methods in their own experiments and exchange their measurement data.",
-            "You give each other feedback on prototypes and edit the magazine together.",
-            "Live sessions with the partner school belong to lessons 4, 8, 12, 15 and 16. Each has an asynchronous backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work.",
-            "The two schools do not have identical equipment or timetables, so shared experiments use ordinary items."
+            "presentations during the school day about study and career paths in science and technology",
+            "interviews with students about their further-study plans, as features for the magazine",
+            "a meeting with experts from Aalto University's satellite laboratory"
           ]
         },
         {
-          "type": "lista",
+          "type": "kortit",
           "id": "next",
-          "title": "What to do next",
-          "ordered": true,
-          "items": [
-            "Open the Flight Plan and read the essential question of each lesson. It is the question that lesson helps you answer.",
-            "Start with lesson 1, Welcome to the Space Camp. You explore the history of space exploration, meet the four Mission Projects and write a short introduction of yourself for your American partners.",
-            "Think about which kind of problem you would like to work on. You choose your Mission Project in lesson 6."
+          "title": "Where to start",
+          "lead": "Read the questions first, then try a real lesson.",
+          "cards": [
+            {
+              "title": "Flight Plan",
+              "text": "All 16 lessons in order, each with the question it helps you answer.",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 2 · Living Beyond Earth",
+              "text": "Compare Earth, the Moon and Mars, then test how insulation keeps a habitat warm.",
+              "href": "transatlantic-lesson-2.html"
+            },
+            {
+              "title": "Mission Projects",
+              "text": "Look at the twelve project questions and think about which one you would pick in lesson 6.",
+              "href": "transatlantic-mission-projects.html"
+            }
           ]
         }
       ]
@@ -175,14 +226,15 @@
       "file": "transatlantic-flight-plan.html",
       "nav": "Flight Plan",
       "title": "Flight Plan",
-      "lead": "All 16 lessons in order, each starting from one essential question. The lesson pages open here as they are finished.",
+      "lead": "Sixteen lessons, each built around one question you can answer by the end of it. Lessons open here as they are finished.",
       "blocks": [
         {
           "type": "kuva",
           "id": "flight-path",
           "file": "flight-plan.svg",
           "alt": "A winding dotted path with four stops. Stop I is Discover, lessons 1 to 5. Stop II is Design, lessons 6 to 9. Stop III is Innovate, lessons 10 to 12. Stop IV is Publish, lessons 13 to 16, and ends the path with a highlighted circle.",
-          "caption": "The flight plan in four phases, 16 lessons. Each phase ends with something you can show."
+          "caption": "The flight plan in four phases, 16 lessons. Each phase ends with something you can show.",
+          "size": "medium"
         },
         {
           "type": "kortit",
@@ -287,7 +339,7 @@
       "file": "transatlantic-mission-projects.html",
       "nav": "Mission Projects",
       "title": "Mission Projects",
-      "lead": "Four missions, twelve project ideas. You choose one project and carry it from a question to a result you can present.",
+      "lead": "Four missions, twelve projects. Pick the one that makes you most curious and take it from a question to a result you can pitch.",
       "blocks": [
         {
           "type": "pikavalikko",
@@ -334,25 +386,26 @@
           "id": "missions-picture",
           "file": "mission-pictograms.svg",
           "alt": "Four pictograms in a grid. A: a dome habitat on the ground with the Moon beside it, labelled Startups. B: a satellite with two solar panels, labelled Satellites. C: a small rover with three wheels, labelled Ground robots. D: a screen showing a rising line graph, labelled AI control.",
-          "caption": "The four missions at a glance: A Moon and Mars startups, B satellites, C ground robots for disaster response, D AI-assisted mission control."
+          "caption": "The four missions at a glance: A Moon and Mars startups, B satellites, C ground robots for disaster response, D AI-assisted mission control.",
+          "size": "small"
         },
         {
           "type": "kortit",
           "id": "mission-a",
           "title": "Mission A · Moon and Mars Startups",
-          "lead": "Develop solutions for future human settlements on the Moon or Mars.",
+          "lead": "Design a home or a vehicle for the Moon or Mars, build a model, test it and pitch it as a company.",
           "cards": [
             {
-              "title": "A1 · Habitat Insulation",
-              "text": "How do material and thickness change how fast a warm container cools?"
+              "title": "A1 · Keep the habitat warm",
+              "text": "How do material and thickness change how fast a warm container cools? Test it, then pitch the best insulation."
             },
             {
-              "title": "A2 · Greenhouse Monitor",
+              "title": "A2 · A greenhouse that looks after itself",
               "text": "How do temperature and light inside a closed box change over a day, and can a simple controller keep them in range?"
             },
             {
-              "title": "A3 · Solar Power Planner",
-              "text": "How does panel angle change power, and how would a settlement need to size its panels on Mars?"
+              "title": "A3 · Power for a Mars settlement",
+              "text": "How does panel angle change power, and how many panels would a settlement need on Mars? You answer the second part with a model and published data."
             }
           ]
         },
@@ -361,24 +414,25 @@
           "id": "fig-habitat",
           "file": "habitat.svg",
           "alt": "Cross-section of a dome-shaped habitat on the Moon or Mars. The dome is a strong pressure shell, and arrows inside show the air pushing outward on it. A thick layer of regolith covers the shell as a radiation shield. Inside are the crew area and tanks and crates for water, oxygen and food. An airlock module on the left is the way in and out, and solar panels stand on the ground to the right.",
-          "caption": "A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Habitat Insulation, is about that heat."
+          "caption": "A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Keep the habitat warm, is about that heat.",
+          "size": "medium"
         },
         {
           "type": "kortit",
           "id": "mission-b",
           "title": "Mission B · Satellite Challenge",
-          "lead": "Develop systems for collecting, analysing or communicating scientific data.",
+          "lead": "Collect, analyse or send scientific data, the way a satellite does.",
           "cards": [
             {
-              "title": "B1 · Atmosphere Sensor Stack",
-              "text": "How do temperature and pressure change with height in a building or on a hill, and what does a payload need to record it?"
+              "title": "B1 · Send a sensor up the hill",
+              "text": "How does air pressure change with height in a building or on a hill, and how small a change can your sensor detect? What does a payload need to record it?"
             },
             {
-              "title": "B2 · Satellite Data Visualiser",
-              "text": "What does open satellite data show about one environmental change, and how reliable is a graph of it?"
+              "title": "B2 · Finland and Florida from space",
+              "text": "Compare open satellite data of snow and forests in Finland with hurricanes and the coast in Florida. Pick one measurable quantity for each place, such as snow-cover days in Finland or sea-surface temperature in Florida, and ask how reliable your graph is. Pluris Academy, our partner school in Orlando, suggested this project."
             },
             {
-              "title": "B3 · Satellite Frame",
+              "title": "B3 · The strongest satellite frame",
               "text": "Which frame design is strongest for its mass within a size limit?"
             }
           ]
@@ -387,18 +441,18 @@
           "type": "kortit",
           "id": "mission-c",
           "title": "Mission C · Disaster Response with Ground Robots and Simulations",
-          "lead": "Explore how robots can support disaster response, using only safe tools: ground robots, simulations and small-scale models.",
+          "lead": "Find out how robots could help after a disaster, using ground robots, simulations and small models.",
           "cards": [
             {
-              "title": "C1 · Obstacle-Avoiding Rover",
+              "title": "C1 · A rover that dodges obstacles",
               "text": "How reliably can a slow rover detect and avoid obstacles in a model disaster area?"
             },
             {
-              "title": "C2 · Disaster Map Simulation",
-              "text": "How should a searching vehicle move to map an area quickly?"
+              "title": "C2 · Map a disaster area",
+              "text": "Which search route maps an area in the fewest steps? Compare routes in a simulation."
             },
             {
-              "title": "C3 · Delivery Cart",
+              "title": "C3 · Deliver the load",
               "text": "Can a line-following cart deliver a small load reliably on a model route?"
             }
           ]
@@ -407,44 +461,44 @@
           "type": "kortit",
           "id": "mission-d",
           "title": "Mission D · AI-Assisted Mission Control",
-          "lead": "Explore automation and artificial intelligence in monitoring technical systems. Automation follows fixed rules a person wrote. An AI-assisted method learns or searches from data. In every project you check what the system decides and claims.",
+          "lead": "Let automation and artificial intelligence watch a technical system, and check what they decide and claim. Automation follows fixed rules a person wrote. An AI-assisted method learns or searches from data.",
           "cards": [
             {
-              "title": "D1 · Anomaly Detector",
+              "title": "D1 · Catch the faulty sensor",
               "text": "When does a simple rule or a learned threshold detect a sensor problem, and when does it raise false alarms?"
             },
             {
-              "title": "D2 · Mission Control Dashboard",
-              "text": "What does an operator need on one screen to make a safe decision fast?"
+              "title": "D2 · The screen mission control needs",
+              "text": "What does an operator need on one screen to make the right decision within a time limit? Test it and count errors and seconds."
             },
             {
               "title": "D3 · Rules or AI?",
-              "text": "Does a rule-based or an AI-assisted method allocate scarce resources better in a scenario?"
+              "text": "Does a rule-based or an AI-assisted method allocate scarce resources with less waste in a scenario? Choose a measure, such as the amount left unused."
             }
           ]
         },
         {
           "type": "kortit",
           "id": "possible",
-          "title": "Possible projects (?)",
-          "lead": "Two ideas on top of the twelve core projects. They are possibilities, not part of the course. Nothing in the course or its assessment depends on them, and nothing here promises a place, a team or a date.",
+          "title": "Beyond the course",
+          "lead": "Two places to take your project further.",
           "cards": [
             {
-              "title": "Astro Pi (?)",
-              "text": "A programme run by ESA Education with the Raspberry Pi Foundation, in which young people write Python programs that run on Raspberry Pi computers on the International Space Station. Its two missions are called Mission Zero and Mission Space Lab. In this course it connects to Mission B: reading sensors and handling data."
+              "title": "Astro Pi",
+              "text": "A programme run by ESA Education with the Raspberry Pi Foundation, in which young people write Python programs that run on Raspberry Pi computers on the International Space Station. Its two missions are Mission Zero and Mission Space Lab. It connects to Mission B: reading sensors and handling data."
             },
             {
-              "title": "CanSat (?)",
-              "text": "A project in which a team builds a satellite the size of a drink can. It stays a question mark: the course does not build a CanSat. It connects to Mission B: B1 is a payload that records data indoors, and a team could carry that idea further after the 16 lessons."
+              "title": "CanSat",
+              "text": "A CanSat is a model satellite the size of a drink can. Project B1 prepares the idea: a payload that records data. After the course your team can continue to the CanSat competition (planned)."
             }
           ]
         },
         {
           "type": "teksti",
-          "id": "possible-note",
-          "title": "Before you plan on either",
+          "id": "safe",
+          "title": "What you work with",
           "text": [
-            "Who may take part, how teams apply, the deadlines and the rules are set by the organisers and can change every year. Read the programme's own page before you plan anything. Dates and rules are not promised here."
+            "You work with ground robots, simulations and small models, using ordinary classroom and makerspace tools. Drone-style mapping problems are studied in simulation. Astro Pi and CanSat go beyond the 16 lessons; their organisers set who may take part and when, so check the programme pages below."
           ]
         },
         {
@@ -480,16 +534,6 @@
             "Optional advanced extension",
             "Entrepreneurship connection",
             "Science magazine connection"
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "safe",
-          "title": "Safety and limits",
-          "text": [
-            "Your projects use ordinary classroom and Makerspace tools. No drones are built, programmed or flown in this course, and no rocket or launch is part of any lesson. Drone-style problems such as mapping and delivery are studied in simulation.",
-            "Which materials and equipment are available depends on your school. Nothing on this page promises a particular device. Your teacher tells you what you can use.",
-            "Mission B is about sensors and data. If a CanSat team and a competition become possible later (?), they continue after the 16 lessons. Nothing in the course or its assessment depends on one."
           ]
         },
         {
@@ -550,7 +594,8 @@
           "id": "books-picture",
           "file": "book-club.svg",
           "alt": "Four books of different heights standing in a row, with stars above them. The caption in the picture reads Read, Discuss, Imagine.",
-          "caption": "Space Literature Book Club: read one book together, then discuss it and imagine what comes next."
+          "caption": "Space Literature Book Club: read one book together, then discuss it and imagine what comes next.",
+          "size": "small"
         },
         {
           "type": "kortit",
@@ -682,7 +727,8 @@
           "id": "worlds",
           "file": "three-worlds.svg",
           "alt": "Three circles drawn to scale: Earth is the largest, Mars about half as wide as Earth and the Moon about a quarter. Under each, its surface gravity: 9.81 metres per second squared on Earth, 1.62 on the Moon and 3.71 on Mars.",
-          "caption": "Figure 1. The three places you compare today, drawn to the same scale. The radii are $6371\\,\\text{km}$ (Earth), $1737\\,\\text{km}$ (Moon) and $3390\\,\\text{km}$ (Mars). Source: NASA planetary fact sheets."
+          "caption": "Figure 1. The three places you compare today, drawn to the same scale. The radii are $6371\\,\\text{km}$ (Earth), $1737\\,\\text{km}$ (Moon) and $3390\\,\\text{km}$ (Mars). Source: NASA planetary fact sheets.",
+          "size": "medium"
         },
         {
           "type": "teksti",
@@ -690,7 +736,7 @@
           "title": "Essential question",
           "text": [
             "What would humans need to survive on the Moon or Mars?",
-            "Today you compare three places, find out what a human body needs, and learn how heat moves, so that you can design a habitat that keeps people alive. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $40\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The experiment and the habitat challenge come next, in the second part of this lesson page."
+            "Today you compare three places, find out what a human body needs, and learn how heat moves, so that you can design a habitat that keeps people alive. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $40\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The experiment and the habitat challenge are in the second part of this lesson page, under “Today’s activities, part 2”."
           ]
         },
         {
@@ -703,7 +749,7 @@
             "Explore the comparison table below and press the buttons to compare worlds ($8\\,\\text{min}$).",
             "Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
             "Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
-            "Choose one question from “Choose a question” at the end. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
+            "Choose one question from “Choose a question” at the end of this part. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
           ]
         },
         {
@@ -894,7 +940,8 @@
           "id": "fig-weight",
           "file": "weight-70kg.svg",
           "alt": "Bar chart of the weight of a person with a mass of 70 kilograms: 687 newtons on Earth, 260 newtons on Mars and 113 newtons on the Moon.",
-          "caption": "Figure 2. The weight of a person with a mass of $70\\,\\text{kg}$ on the three worlds. Bar length is proportional to the weight."
+          "caption": "Figure 2. The weight of a person with a mass of $70\\,\\text{kg}$ on the three worlds. Bar length is proportional to the weight.",
+          "size": "medium"
         },
         {
           "type": "kortit",
@@ -943,7 +990,8 @@
           "id": "fig-pressure",
           "file": "habitat-pressure.svg",
           "alt": "A dome-shaped habitat on the surface of the Moon. Arrows point outward from the air inside the dome, which has a pressure of about 101 kilopascals. Outside, the pressure is about zero. The net force on one square metre of the wall is about 100 000 newtons.",
-          "caption": "Figure 3. A model of a habitat dome on the Moon (schematic). The arrows show the push of the air on the wall. On each square metre of wall the force is about $1.0\\cdot10^{5}\\,\\text{N}$."
+          "caption": "Figure 3. A model of a habitat dome on the Moon (schematic). The arrows show the push of the air on the wall. On each square metre of wall the force is about $1.0\\cdot10^{5}\\,\\text{N}$.",
+          "size": "medium"
         },
         {
           "type": "teksti",
@@ -1014,7 +1062,38 @@
           "id": "fig-heat",
           "file": "heat-transfer.svg",
           "alt": "Three small pictures. Conduction: a hot block, a wall and a cold block in a row, with an arrow of heat through them. Convection: a box with air that rises above a hot floor and sinks again in a loop. Thermal radiation: a hot body sends wavy rays across empty space to a cold body.",
-          "caption": "Figure 4. The three ways heat moves (schematic). Conduction needs touching matter, convection needs a moving gas or liquid, and radiation works through a vacuum, so outside on the Moon only conduction and radiation are possible."
+          "caption": "Figure 4. The three ways heat moves (schematic). Conduction needs touching matter, convection needs a moving gas or liquid, and radiation works through a vacuum, so outside on the Moon only conduction and radiation are possible.",
+          "size": "medium"
+        },
+        {
+          "type": "simulaatio",
+          "id": "sim-insulation",
+          "title": "Cool a cup with insulation",
+          "lead": "Wrap a cup of $45\\,{}^\\circ\\text{C}$ water in a layer and compare materials and thicknesses. Compare shapes and ratios, not times: the bare cup is not shown.",
+          "sim": "thermal-insulation",
+          "howto": [
+            "Choose a material and set the thickness $d$ of the layer with the slider. A new run starts each time you change a setting. A run that lasted at least $10\\,\\text{min}$ of simulated time stays (shorter ones are dropped) on the graph as a thin dashed line, so you can compare up to three earlier runs.",
+            "Choose the surroundings: a room, a freezer or the lunar night. Press Pause to stop the clock and Restart to run the same set-up again. The speed sets how quickly time passes.",
+            "The colour of the water follows its temperature (the scale is under the cup) and the number shows it too. The width of the red arrows follows the heat power $P$. Try the same thickness with every material (the slider goes up to $15\\,\\text{mm}$), then double $d$ and compare the curves. The readout also shows $\\tau$, the time constant: the larger it is, the more slowly the water cools."
+          ],
+          "model": [
+            "All the water has one temperature $T$. The outer face of the layer stays at the constant temperature $T_\\text{out}$ (in the lunar night this is an assumption: in a vacuum heat leaves only by radiation, which the model does not treat). Heat leaves only by conduction through one flat layer of area $A = 0.020\\,\\text{m}^2$, about the surface of a cup that holds $200\\,\\text{mL}$. A flat layer is a fair model when $d$ is much smaller than the cup's radius, which is why the slider stops at $15\\,\\text{mm}$ (the cup's radius is about $32\\,\\text{mm}$).",
+            "Several real effects are left out. The open top of the cup would speed the cooling up (evaporation, convection and radiation from the water surface). The film of air outside the layer and the wall of the cup itself would slow it down. The heat capacity of the layer is left out too. So the times here are not the times of the cup experiment: compare shapes and ratios.",
+            "The water has the mass $m = 0.200\\,\\text{kg}$ and starts at $45\\,{}^\\circ\\text{C}$. Its specific heat capacity is $c = 4190\\,\\text{J}/(\\text{kg}\\cdot\\text{K})$. The model stops when the water reaches $0\\,{}^\\circ\\text{C}$, because freezing would release more energy, and after $6\\,\\text{h}$.",
+            "The conductivities (foam is expanded polystyrene) are indicative values near $300\\,\\text{K}$ from the Engineering ToolBox, and a real material varies with its density and moisture. Trapped air has $k = 0.026\\,\\text{W}/(\\text{m}\\cdot\\text{K})$ only if it cannot circulate. The sand is dry sand on Earth. Regolith in the vacuum of the Moon conducts much less heat."
+          ],
+          "calc": [
+            "The heat power through the layer is $P = kA(T - T_\\text{out})/d$. Here $k$ is the thermal conductivity, $A = 0.020\\,\\text{m}^2$ the area and $d$ the thickness.",
+            "The water loses the energy $Q = cm(T_0 - T)$. Its heat capacity is $C = cm$, with $c = 4190\\,\\text{J}/(\\text{kg}\\cdot\\text{K})$ and $m = 0.200\\,\\text{kg}$, so $C = 838\\,\\text{J/K}$.",
+            "In a short time $\\Delta t$ the water loses $P\\,\\Delta t$, so $C\\,\\Delta T = -P\\,\\Delta t$. The rate of cooling is proportional to $T - T_\\text{out}$ (Newton's law of cooling), and its solution is:",
+            "$T - T_\\text{out} = (T_0 - T_\\text{out})\\,e^{-t/\\tau}$",
+            "The time constant is $\\tau = Cd/(kA)$.",
+            "Example: foam, $k = 0.033\\,\\text{W}/(\\text{m}\\cdot\\text{K})$, $d = 10\\,\\text{mm}$, in a room at $21\\,{}^\\circ\\text{C}$. Then $kA = 6.60\\cdot10^{-4}\\,\\text{W/K}$ and $Cd = 8.38\\,\\text{J}\\,\\text{m/K}$.",
+            "$\\tau = Cd/(kA) = 1.27\\cdot10^{4}\\,\\text{s}$",
+            "$\\tau = 212\\,\\text{min}$",
+            "At the start $\\Delta T = 45\\,{}^\\circ\\text{C} - 21\\,{}^\\circ\\text{C} = 24\\,\\text{K}$, so $P = kA\\Delta T/d = 1.58\\,\\text{W}$.",
+            "Doubling the thickness doubles $\\tau$ and, at the same temperature, halves $P$."
+          ]
         },
         {
           "type": "taulukko",
@@ -1057,11 +1136,572 @@
           ]
         },
         {
+          "type": "lista",
+          "id": "work-activities",
+          "title": "Today's activities, part 2: work",
+          "lead": "Work · $40\\,\\text{min}$. Your task for this part: find out which of three materials keeps warm water warm for longest, and use the result in a habitat concept.",
+          "ordered": true,
+          "items": [
+            "Predict which material keeps water warm best, and write down why. Time: $3\\,\\text{min}$.",
+            "Read the safety rules, set up four cups and take the first reading. Time: $7\\,\\text{min}$.",
+            "Take a reading every $2\\,\\text{min}$ for $20\\,\\text{min}$. Between readings, start your habitat sketch. Time: $20\\,\\text{min}$.",
+            "Draw the graph, answer the two reading questions and write your claim. Time: $10\\,\\text{min}$."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "predict",
+          "title": "Predict first",
+          "text": [
+            "A habitat on the Moon has to keep heat in during a night that lasts about two weeks. Today you test three materials on a small scale: wool felt, bubble wrap and aluminium foil. You wrap each around a cup of warm water. A fourth cup stays bare, so that you can see what the wrapping changes.",
+            "Before you measure, write one sentence in your notebook: “I predict that [material] keeps the water warmest, because [reason].” Your prediction can be wrong. A wrong prediction that you can explain after the test is good science."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "fair",
+          "title": "A fair test",
+          "lead": "A fair test means that only one thing differs between the cups, so that any difference in the results is caused by it.",
+          "items": [
+            "Change one thing only: the wrapping around the cup.",
+            "Keep everything else the same in all four cups: the same kind of cup with a lid, the same amount of water ($200\\,\\text{mL}$), the same starting temperature (about $45\\,{}^\\circ\\text{C}$), one layer of material, the same table in the same room.",
+            "Take every reading at the same times. The time is the same for all cups, so you can compare them directly.",
+            "One thing you cannot keep equal: the layers have different thicknesses, because foil is thinner than felt. Measure each layer in $\\text{mm}$ and note it. So the test compares wrappings, material and thickness together."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "equipment",
+          "title": "What you need",
+          "items": [
+            "four identical cups with lids (paper or plastic, with a small hole in the lid for the probe);",
+            "one thermometer or temperature sensor with a display for each cup. If you have fewer, move them in the same order each time and put the lid back at once;",
+            "wool felt, bubble wrap and aluminium foil, enough to wrap one cup each;",
+            "tape, a measuring jug, a timer and a tray;",
+            "paper towels, to wipe up spills at once."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "safety",
+          "title": "Safety first",
+          "lead": "Read this before you pour anything.",
+          "items": [
+            "Use warm water only. Fill from the hot tap or from the container your teacher gives you, and check the temperature with the thermometer. If it is above $50\\,{}^\\circ\\text{C}$, add cold water. Never use boiling water, and no kettle comes to the table.",
+            "Keep the cups on a tray and keep the lids on. Wipe up spills at once so that nobody slips.",
+            "Keep cables and sensor boxes away from the water. Do not drink the water or put a probe near your mouth.",
+            "Wash your hands when you finish, and follow the safety rules of your school. If you are not sure, ask your teacher before you start."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "procedure",
+          "title": "The experiment, step by step",
+          "lead": "Copy the table below into your notebook before you start.",
+          "ordered": true,
+          "items": [
+            "Wrap one cup in felt, one in bubble wrap and one in foil. Use one layer and tape it so that it covers the sides. Leave the fourth cup bare.",
+            "Pour water from the same jug, $200\\,\\text{mL}$ into each cup, so that the starting temperatures are as equal as possible. Put the lids on and the probes through the holes.",
+            "Start the timer. Read the temperature of each cup and write it in your table. This is $t=0\\,\\text{min}$, and these are your real starting temperatures.",
+            "Read every cup again every $2\\,\\text{min}$ until $t=20\\,\\text{min}$. Always read the cups in the same order and do not move the wrappings.",
+            "Write down the room temperature at the start and at the end.",
+            "Pour out the water, dry the cups and put the materials back."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of readings",
+          "lead": "Write each temperature in $^\\circ\\text{C}$, with one decimal if your thermometer shows one.",
+          "caption": "Empty table for the readings of four cups",
+          "head": [
+            "Time (min)",
+            "Bare cup",
+            "Felt",
+            "Bubble wrap",
+            "Foil"
+          ],
+          "rows": [
+            [
+              "$0\\,\\text{min}$",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "$2\\,\\text{min}$",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "$4\\,\\text{min}$",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "$6\\,\\text{min}$",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "$8\\,\\text{min}$",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "$10\\,\\text{min}$",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "$12\\,\\text{min}$",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "$14\\,\\text{min}$",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "$16\\,\\text{min}$",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "$18\\,\\text{min}$",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "$20\\,\\text{min}$",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "graph",
+          "title": "Make your graph",
+          "text": [
+            "Draw one graph with all four cooling curves. Put time $t$ in minutes on the horizontal axis and temperature $T$ in ${}^\\circ\\text{C}$ on the vertical axis. Mark each point and join the points of one cup. Draw each cup with its own colour and its own dashes or marker, and write the name of the material at the end of its curve.",
+            "Figure 5 shows how a graph like this looks, with example values for two cups. The steeper a curve is, the faster the water cools. The curves bend because the water cools more slowly when it is closer to the temperature of the room."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-cooling",
+          "file": "cooling-curves.svg",
+          "alt": "Graph of temperature in degrees Celsius against time in minutes from 0 to 20. The bare cup, a solid line with round markers, falls from 45 to 31.5. The wrapped cup, a dashed line with square markers, falls from 45 to 37.2 and stays above the bare cup. Both curves bend and become flatter.",
+          "caption": "Figure 5. Example cooling curves of a bare cup and a wrapped cup of warm water (practice values for every $5\\,\\text{min}$, not your results).",
+          "size": "medium"
+        },
+        {
+          "type": "lista",
+          "id": "read",
+          "title": "Read your graph",
+          "lead": "Use the numbers from your own readings.",
+          "items": [
+            "Which cup is warmest at $t=20\\,\\text{min}$, and which is coolest?",
+            "Which wrapping changed the result most compared with the bare cup? Give the difference in $\\text{K}$."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "claim",
+          "title": "Write your claim",
+          "text": [
+            "Write two or three sentences. Start with the claim, then the evidence from your graph, then a possible reason. A frame: “[Wrapping] kept the water warmer than [other] because [reason]. After $20\\,\\text{min}$ it was [number and unit] warmer than the bare cup. This supports (or does not support) my prediction.”",
+            "Your result may differ from other groups, and from your prediction, and that is allowed. If something surprises you, say what else could explain it, for example the thickness of the layer. Report what you measured."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "sol-claim",
+          "summary": "Show a model claim",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Use the practice values of Figure 5. Given: the bare cup cools from $45.0\\,{}^\\circ\\text{C}$ to $31.5\\,{}^\\circ\\text{C}$ and the wrapped cup from $45.0\\,{}^\\circ\\text{C}$ to $37.2\\,{}^\\circ\\text{C}$ in $20\\,\\text{min}$.",
+                "Claim, evidence and reason: “The wrapped cup kept the water warmer than the bare cup because the wrapping slows the heat loss. After $20\\,\\text{min}$ it was $37.2\\,{}^\\circ\\text{C}-31.5\\,{}^\\circ\\text{C}=5.7\\,\\text{K}$ warmer. The average cooling rate was $0.39\\,\\text{K/min}$ against $0.68\\,\\text{K/min}$ for the bare cup. This supports my prediction.”",
+                "The test compares wrappings: material and thickness together. At the same $A$ and $\\Delta T$ the heat power falls when $k/d$ is small, so a thick layer of a poor conductor is best. A thin shiny foil does not work by a small $k$ (aluminium conducts heat well), but mainly by reflecting radiation and by trapping still air. Check: the difference is much larger than the reading error of $0.1\\,\\text{K}$ to $0.5\\,\\text{K}$, so the claim holds for this test. With your own results the numbers differ. If two wrappings are within about $1\\,\\text{K}$ of each other, say that the test cannot separate them."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "errors",
+          "title": "Go further (optional): sources of error",
+          "lead": "If you have time, choose the two that you think affected your results most, and say in what direction. A repeat of the test would tell you how large the error is.",
+          "items": [
+            "The probe was moved, or the lid was open for a moment, so that heat escaped.",
+            "The starting temperatures were not exactly the same.",
+            "The wrapping was thicker or looser on one cup.",
+            "The thermometer shows only whole degrees, or it was read at a slightly different time."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "challenge",
+          "title": "Engineering challenge: design a habitat concept",
+          "text": [
+            "A team of four will live in a small base for one lunar night, about $14\\,\\text{days}$ of darkness, at the equator of the Moon. You design a concept for the base. You do not calculate heat power yet: you sketch the idea and say why it works.",
+            "Draw a sketch in your notebook. It needs a shape, at least five labels and a short justification. You can start while the cups cool. Use the three needs from the first half of the lesson: air pressure, a safe temperature and protection from radiation."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "challenge-criteria",
+          "title": "What a good concept shows",
+          "caption": "Criteria for the habitat concept",
+          "head": [
+            "Your sketch shows",
+            "Why it matters",
+            "For example"
+          ],
+          "rows": [
+            [
+              "How it keeps its pressure",
+              "The air inside pushes outwards on every wall (Figure 3).",
+              "A round or arched shape that carries the force evenly."
+            ],
+            [
+              "How it keeps its temperature",
+              "Heat must stay in during the night.",
+              "A thick layer of the best wrapping in your experiment."
+            ],
+            [
+              "How it protects from radiation",
+              "There is no air to stop it on the Moon.",
+              "A layer of regolith, the loose soil, over the roof, or sleeping rooms in the middle of the base."
+            ],
+            [
+              "One decision justified by data",
+              "The reason is evidence, not opinion.",
+              "“We used felt because after $20\\,\\text{min}$ it was $\\ldots\\,\\text{K}$ warmer than the bare cup.”"
+            ]
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "challenge-steps",
+          "title": "How to do it",
+          "lead": "The challenge is written for the Moon. On Mars the nights are much shorter, about half of a Mars day, so the insulation matters in a different way.",
+          "ordered": true,
+          "items": [
+            "Choose the Moon or Mars. Write the value of gravity, air pressure and temperature that your base must handle (table at the start of the page).",
+            "Sketch the base from the side. Label the walls, the insulation, the entrance, the place where the crew sleeps and one more part of your choice.",
+            "Write one sentence that justifies your biggest design decision: “We chose [choice] because [reason]. This means [result].”"
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "wrapup",
+          "title": "Wrap-up: Mission Log entry",
+          "lead": "$15\\,\\text{min}$. Write your entry in your notebook. Keep your graph and sketch with it: they can be used in your Mission Project or your magazine article. Nothing on this page saves or sends what you write. If there is time, show your sketch to a partner and ask one question about their design.",
+          "ordered": true,
+          "items": [
+            "What did we test, and what did the graph show? Two sentences, with numbers and units.",
+            "Which part of my habitat concept depends on the experiment, and why? One sentence with “because”.",
+            "What would I change in the test, or what question do I still have? One sentence."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "exit",
+          "title": "Check yourself",
+          "lead": "Answer in your notebook in one sentence each, then open the answers ($5\\,\\text{min}$).",
+          "ordered": true,
+          "items": [
+            "A habitat wall keeps its material and its area, and its thickness is doubled. By what factor does the heat power through it change?",
+            "Name the way heat moves between the surface of the Moon and empty space. Give one way a habitat can reduce it.",
+            "Why does the experiment have a bare cup?"
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "sol-check",
+          "summary": "Show answers to the check questions",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "1. The heat power is $P=\\dfrac{kA\\Delta T}{d}$. With the new thickness $d'=2d$ and the same $k$, $A$ and $\\Delta T$, $P'=\\dfrac{kA\\Delta T}{2d}=\\dfrac{P}{2}$. The heat power becomes half as large. This is reasonable: heat has twice as long a way to go through the material.",
+                "2. Thermal radiation. Between the Moon and space there is no matter to touch and no gas to move, so conduction and convection cannot work. At night a habitat loses heat by radiation, and it can reduce this with a shiny, low-emissivity or multilayer outer skin that reflects infrared. (Shade helps only by day, against heat from the Sun.)",
+                "3. The bare cup shows how fast the water cools with no wrapping. Only by comparing each wrapped cup with it can you say how much the material changed the cooling, because the room and the cup would cool the water anyway."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "ex-data",
+          "title": "Example data for exercise 3",
+          "caption": "Example readings of a bare cup and a wrapped cup",
+          "head": [
+            "Time (min)",
+            "Bare cup",
+            "Wrapped cup"
+          ],
+          "rows": [
+            [
+              "$0\\,\\text{min}$",
+              "$45.0$",
+              "$45.0$"
+            ],
+            [
+              "$5\\,\\text{min}$",
+              "$40.5$",
+              "$42.5$"
+            ],
+            [
+              "$10\\,\\text{min}$",
+              "$37.0$",
+              "$40.5$"
+            ],
+            [
+              "$15\\,\\text{min}$",
+              "$34.0$",
+              "$38.7$"
+            ],
+            [
+              "$20\\,\\text{min}$",
+              "$31.5$",
+              "$37.2$"
+            ]
+          ],
+          "note": "Temperatures in $^\\circ\\text{C}$. These are the values of Figure 5. Room temperature $21\\,{}^\\circ\\text{C}$."
+        },
+        {
+          "type": "teksti",
+          "id": "ex1",
+          "title": "Exercise 1 · Level 1",
+          "text": [
+            "A wall of foam has area $A=2.0\\,\\text{m}^2$, thickness $d=0.10\\,\\text{m}$ and thermal conductivity $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$. The inside is $40\\,\\text{K}$ warmer than the outside. How large is the heat power through the wall?"
+          ],
+          "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
+        },
+        {
+          "type": "avattava",
+          "id": "sol-ex1",
+          "summary": "Show solution to exercise 1",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Given: $A=2.0\\,\\text{m}^2$, $d=0.10\\,\\text{m}$, $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$, $\\Delta T=40\\,\\text{K}$. Asked: the heat power $P$.",
+                "Principle: heat flows through a solid wall by conduction, and for a steady temperature difference the power is $P=\\dfrac{kA\\Delta T}{d}$ (the formula of this lesson). No unit conversions are needed, because all quantities are in SI units."
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}P&=\\frac{kA\\Delta T}{d}\\\\&=\\frac{0.040\\cdot2.0\\cdot40}{0.10}\\,\\frac{\\text{W}}{\\text{m}\\cdot\\text{K}}\\cdot\\frac{\\text{m}^2\\cdot\\text{K}}{\\text{m}}\\\\&=32\\,\\text{W}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Answer: $P=32\\,\\text{W}$, two significant figures, as the data have two. Check: a thick foam wall of $2\\,\\text{m}^2$ with $40\\,\\text{K}$ of difference lets through about as much power as a small light bulb, which is reasonable for good insulation."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "ex2",
+          "title": "Exercise 2 · Level 2",
+          "text": [
+            "The same wall must let through at most $10\\,\\text{W}$ with the same temperature difference. How thick must the foam be?"
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "sol-ex2",
+          "summary": "Show solution to exercise 2",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Given: $A=2.0\\,\\text{m}^2$, $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$, $\\Delta T=40\\,\\text{K}$ and a limit $P\\le 10\\,\\text{W}$. Asked: the thickness $d$.",
+                "Principle: the same formula, now solved for $d$. Start from $P=\\dfrac{kA\\Delta T}{d}$. Multiply by $d$ and divide by $P$: $d=\\dfrac{kA\\Delta T}{P}$. A smaller $P$ needs a larger $d$, so $10\\,\\text{W}$ gives the least thickness."
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}d&\\ge\\frac{kA\\Delta T}{P}\\\\&=\\frac{0.040\\cdot2.0\\cdot40}{10}\\,\\frac{\\text{W}}{\\text{m}\\cdot\\text{K}}\\cdot\\frac{\\text{m}^2\\cdot\\text{K}}{\\text{W}}\\\\&=0.32\\,\\text{m}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Answer: at least $0.32\\,\\text{m}$, two significant figures. Check: it is $3.2$ times the thickness of exercise 1, and the power is $32/10=3.2$ times smaller, so the two answers agree."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "ex3",
+          "title": "Exercise 3 · Level 2",
+          "text": [
+            "Use the table of example data above. Find the average cooling rate of each cup over $20\\,\\text{min}$ in $\\text{K/min}$. How many times larger is the rate of the bare cup than that of the wrapped cup?"
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "sol-ex3",
+          "summary": "Show solution to exercise 3",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Given: the bare cup goes from $45.0\\,{}^\\circ\\text{C}$ to $31.5\\,{}^\\circ\\text{C}$ and the wrapped cup to $37.2\\,{}^\\circ\\text{C}$ in $\\Delta t=20\\,\\text{min}$. Asked: the average rate $\\dfrac{\\Delta T}{\\Delta t}$ of each, and the ratio of the rates.",
+                "Principle: the average rate is the fall in temperature divided by the time. The fall is the start value minus the end value. A change of $1\\,{}^\\circ\\text{C}$ is a change of $1\\,\\text{K}$, so the rate is in $\\text{K/min}$ and needs no conversion."
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\Delta T_\\text{bare}&=45.0\\,{}^\\circ\\text{C}-31.5\\,{}^\\circ\\text{C}\\\\&=13.5\\,\\text{K}\\\\\\frac{\\Delta T_\\text{bare}}{\\Delta t}&=\\frac{13.5\\,\\text{K}}{20\\,\\text{min}}\\\\&=0.68\\,\\text{K/min}\\end{aligned}$$"
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\Delta T_\\text{wrapped}&=45.0\\,{}^\\circ\\text{C}-37.2\\,{}^\\circ\\text{C}\\\\&=7.8\\,\\text{K}\\\\\\frac{\\Delta T_\\text{wrapped}}{\\Delta t}&=\\frac{7.8\\,\\text{K}}{20\\,\\text{min}}\\\\&=0.39\\,\\text{K/min}\\end{aligned}$$"
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\frac{\\Delta T_\\text{bare}/\\Delta t}{\\Delta T_\\text{wrapped}/\\Delta t}=\\frac{13.5\\,\\text{K}}{7.8\\,\\text{K}}=1.7$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Answer: the rates are $0.68\\,\\text{K/min}$ and $0.39\\,\\text{K/min}$, and the bare cup cools $1.7$ times faster. Two significant figures, because the smaller fall, $7.8\\,\\text{K}$, has two. The $20\\,\\text{min}$ is exact. Check: the curves in Figure 5 are bent, so the rate is larger at the start; an average over $20\\,\\text{min}$ lies between the first and the last rates, and the bare cup is clearly steeper, which fits the ratio."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "ex4",
+          "title": "Exercise 4 · Level 2",
+          "text": [
+            "A thermos flask has two shiny walls with a vacuum between them. Which of the three ways of heat moving does the vacuum stop? Which one is left, and what do the shiny walls do about it?"
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "sol-ex4",
+          "summary": "Show solution to exercise 4",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Principle: heat moves by conduction, convection and thermal radiation. Conduction needs touching particles and convection needs a moving gas or liquid. In a vacuum there are no particles, so the vacuum stops both of these between the walls.",
+                "What is left is thermal radiation, because radiation crosses a vacuum. Shiny walls reflect infrared radiation and send out little of their own, so less energy travels between the walls. Heat still leaks along the glass or metal at the neck and through the stopper, by conduction.",
+                "Check: this is why a flask with a vacuum and shiny walls keeps a drink warm much longer than a plain cup, and why a flask with a poor lid still cools the drink."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "ex5",
+          "title": "Exercise 5 · Level 3",
+          "text": [
+            "Mia tested a foil cup and Eli tested a felt cup. Mia’s cup had no lid and started at $41\\,{}^\\circ\\text{C}$. Eli’s cup had a lid and started at $48\\,{}^\\circ\\text{C}$. After $20\\,\\text{min}$ Mia’s cup was cooler, so she says foil is a worse insulator than felt. Give two reasons why the test does not prove this, and say how to fix each."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "sol-ex5",
+          "summary": "Show solution to exercise 5",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Asked: two reasons why the test does not prove that foil is the worse insulator, and a fix for each.",
+                "Principle: a fair test changes one thing only. The cups differ in the material, the lid and the starting temperature, so the cause of the result cannot be told apart.",
+                "Reason 1: the starting temperatures differ, $41\\,{}^\\circ\\text{C}$ against $48\\,{}^\\circ\\text{C}$. Mia’s cup started $7\\,\\text{K}$ cooler, so it ends cooler even if it cooled at the same rate. Fix: start both cups at the same temperature (a cup that starts cooler also falls less, so comparing falls is fair only for close starting temperatures).",
+                "Reason 2: Mia’s cup had no lid, and an open cup loses heat by evaporation and by air moving across the water. The foil may not be the cause. Fix: lids on both cups. Also, one test of each material is not enough to prove anything, so repeat it and compare the results.",
+                "Check: after the fixes the claim would be about the material alone, and Mia can say which cup was warmer after $20\\,\\text{min}$ in a number and a unit."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "ex6",
+          "title": "Exercise 6 · Level 2",
+          "text": [
+            "The wall of a base has area $A=60\\,\\text{m}^2$ and thickness $d=0.30\\,\\text{m}$ of foam with $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$. The inside surface is at $20\\,{}^\\circ\\text{C}$ and the outside surface is at $-100\\,{}^\\circ\\text{C}$. (a) How large is the heat power through the wall? (b) A heater replaces all this heat for one lunar night of $14\\,\\text{days}$. How much energy does it use? Give the answer in $\\text{GJ}$ and in $\\text{kWh}$."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "sol-ex6",
+          "summary": "Show solution to exercise 6",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Given: $A=60\\,\\text{m}^2$, $d=0.30\\,\\text{m}$, $k=0.040\\,\\text{W}/(\\text{m}\\cdot\\text{K})$, inside $20\\,{}^\\circ\\text{C}$, outside $-100\\,{}^\\circ\\text{C}$, and a night of $14\\,\\text{days}$. Asked: the power $P$ and the energy $E$ in $\\text{GJ}$ and in $\\text{kWh}$.",
+                "Principle: the power through the wall is conduction. The energy that the heater must supply equals the heat that leaves, $E=Pt$, when the heater makes up for all of it. The temperature difference is $\\Delta T=20\\,{}^\\circ\\text{C}-(-100\\,{}^\\circ\\text{C})=120\\,{}^\\circ\\text{C}$ and a difference of $120\\,{}^\\circ\\text{C}$ is $120\\,\\text{K}$."
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}P&=\\frac{kA\\Delta T}{d}\\\\&=\\frac{0.040\\cdot60\\cdot120}{0.30}\\,\\frac{\\text{W}}{\\text{m}\\cdot\\text{K}}\\cdot\\frac{\\text{m}^2\\cdot\\text{K}}{\\text{m}}\\\\&=960\\,\\text{W}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Units: for the energy in $\\text{J}$, the time is $t=14\\cdot 24\\cdot 3600\\,\\text{s}$. For the energy in $\\text{kWh}$, it is $t=14\\cdot 24\\,\\text{h}$."
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}t&=1.2096\\cdot10^{6}\\,\\text{s}\\\\E&=Pt\\\\&=960\\,\\text{W}\\cdot1.2096\\cdot10^{6}\\,\\text{s}\\\\&=1.16\\cdot10^{9}\\,\\text{J}\\end{aligned}$$"
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}E&=0.960\\,\\text{kW}\\cdot336\\,\\text{h}\\\\&=3.2\\cdot10^{2}\\,\\text{kWh}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Answer: $P=9.6\\cdot10^{2}\\,\\text{W}$, $E=1.2\\,\\text{GJ}$ or $3.2\\cdot10^{2}\\,\\text{kWh}$ (two significant figures, as the data have two; $14\\,\\text{days}$ is exact). Check: $1\\,\\text{kWh}=3.6\\,\\text{MJ}$, and $\\dfrac{1.16\\cdot10^{9}}{3.6\\cdot10^{6}}=3.2\\cdot10^{2}$, so both agree. $960\\,\\text{W}$ is about the power of a small electric heater, which is reasonable for a small base. The energy is a large share of what a small flat without electric heating uses in a month, and it must come from batteries or a power plant in the night.",
+                "This model treats the wall as one flat layer with fixed surface temperatures. A real base also loses heat through doors, windows and pipes, so the true power is larger."
+              ]
+            }
+          ]
+        },
+        {
           "type": "teksti",
           "id": "project",
           "title": "How this lesson feeds your project",
           "text": [
-            "This is the seed of Mission A. If you choose project A1, Habitat Insulation, you will test how material and thickness change how fast a warm container cools. The graph you make in the experiment can become the first figure of your magazine article. If you read The Martian in the Book Club, the values in the table help you judge how plausible a Mars survival story is."
+            "This is the seed of Mission A. If you choose project A1, Habitat Insulation, you will test how material and thickness change how fast a warm container cools. The graph you made in the experiment can become the first figure of your magazine article. If you read The Martian in the Book Club, the values in the table help you judge how plausible a Mars survival story is."
           ]
         },
         {
@@ -1069,14 +1709,14 @@
           "id": "next",
           "title": "Next steps",
           "text": [
-            "Next comes the second part of this lesson: the insulation experiment, in which you compare three materials with a temperature sensor and make a graph, and the engineering challenge, in which you design a concept for a lunar base or a Mars habitat. Keep your three sentences in your notebook for it."
+            "After this lesson, the graph and the sketch can start your Mission Project. If you choose Habitat Insulation, you repeat the test with your own materials and thicknesses. Lesson 3 moves from the ground to orbit: how a satellite stays up and what it sees."
           ]
         },
         {
           "type": "linkit",
           "id": "sources",
           "title": "Sources",
-          "lead": "Facts and values in this part come from these pages (checked in December 2026). The Moon dose is from the Chang'e-4 lander (Zhang and others, Science Advances, 2020).",
+          "lead": "Facts and values in this part come from these pages. The Moon dose is from the Chang'e-4 lander (Zhang and others, Science Advances, 2020). The conductivities in the insulation simulation are indicative values and were not checked against their source.",
           "links": [
             {
               "title": "NASA Moon fact sheet",
@@ -1109,6 +1749,10 @@
             {
               "title": "NASA: ECLSS technical brief OCHMO-TB-002 (oxygen and drinking water)",
               "url": "https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-002-eclss.pdf"
+            },
+            {
+              "title": "Engineering ToolBox: thermal conductivity of common materials (indicative values for the insulation simulation)",
+              "url": "https://www.engineeringtoolbox.com/thermal-conductivity-d_429.html"
             },
             {
               "title": "Flight Plan: all 16 lessons",
