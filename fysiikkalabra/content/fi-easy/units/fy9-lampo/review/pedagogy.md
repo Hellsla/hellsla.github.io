@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 05e1567fe669ac56
+CONTENT-HASH: 5431da39d02e4faf
+
+This is a delta review of the new tasks s9 and s10 only (re-review after the changes).
 
 ## Blocking
-(none)
+None. The earlier blockers are resolved: the s9 and s10 solutions are now in short sentences (one idea per sentence, e.g. s10 b Periaate, s10 d "Syy:"), and the s10 task text gives the assumptions and the three vapour pressures as separate short sentences.
 
 ## Polish
-- s2: the task now says what a varaava takka does, so a reader of easy Finnish can follow the set-up. The lämpöarvo (FY2) is not in the unit's "Kertaa tarvittaessa" links. Adding the link to *Polttoaineet ja lämpöarvo* would help a student who has forgotten E = Hm.
-- s1 Järkevyys: "6100 kWh = suunnilleen omakotitalon sähkönkulutus vuodessa" is low for a typical house. Say "noin kolmasosa" or drop the comparison.
-- s7: the data are read from the graph, not the text. This is fine, since the figure shows the end points (0 s; 20 °C) and (180 s; 60 °C) and has no answer. The source_note names "MAFY-taulukon arvo". Say "taulukkoarvo" if the note is shown to students.
-- s8 solution c: stray comma before "Siksi" ("3,78 kJ, Siksi").
-- s5: the mug reasoning in the solution (the mug cools from 21 to 14,3 °C, so it gives energy to the ice) is correct but hard for the level. One more sentence in the hint about the mug's own start and end temperature would help.
+- s9 d assumption "pinnat eivät sido vettä" / "surfaces do not bind water" is obscure for a reader of easy Finnish; the point is that water condensing on cold surfaces is still counted as condensed. Say it that way or drop the phrase.
+- Some Periaate lines (s9 a, s9 c, s10 a) are still the original longer sentences; split them at the colon and at "joten".
+- Technical terms (osapaine, ainemäärä, kylläinen höyry) stay, which is right; "osapaine" is now glossed in the s9 a hint.
 
 ## Checked
-- Hash 05e1567fe669ac56 verified (units.py hash). Delta since the previous PASS: only the line re-break of the first Sijoitus row in s8 a); the aligned block now reads cleanly, values unchanged (3780 + 50100 = 53880 J = 53,9 kJ). Rest re-judged afresh from the packet.
-- s1–s8: all given data are in the task text, the table or the figure (s7). Hints, solutions and rubrics agree.
-- Recomputed: s1 21,9 GJ, 17,4 h, shares 82/16/2 %, times 2,7 h and 14 h; s2 81,6 K, 1,67 kW, 35,8 %; s3 k = 0,133 g/W, r = 2,26 MJ/kg, P_h = 70 W, 13 %; s5 371 and 333 kJ/kg; s6 31,5 K, 133,7 K, 40,2 %; s7 0,22 K/s, 900, 360 s; s8 53,9, 20,1 kJ, 0,101 kg.
-- Rubric points sum to the part points in every part.
-- Task demands: unfamiliar authentic situations, connected parts of rising demand, no prompt names the formula, and the hints are graded. The tasks vary: calculation, graph fit, a report to criticise, word tasks and a figure task.
-- Common mistakes are real (units, ΔT in kelvin, the forgotten melting heat). Each mistake feedback names the error.
-- The Finnish is plain, with new terms glossed in the text (luovuttaa, laajenee, harukset).
+- Re-read the refreshed packet: new tasks s9 and s10 with solutions, answers.py and the chapter excerpt; changed items checked: s10 a tolerance 0,02, s10 b/c without `answer` (rubric-marked), s9 d assumptions in the model answer, glass wording, s10 d "neljä kertaa niin paljon kuin ilman osapaineen kasvu".
+- Point splits s9 3+4+4+4 and s10 3+5+4+3 = 15; criteria match the questions; the unit `intro` still describes the set.
+- Hints go question, relation, step without the answer; model answers keep Annettu/Kysytty/Periaate/Kaava/Muunnokset/Sijoitus/Vastaus/Järkevyys; mistakes realistic; s10 assumptions clear in the task text.
+- The removal of the numeric answer from s10 b/c is fine: the rubric (concept, equation, calculation with 102,0 and 106,3 / 125,6 and 227, units) is gradable by a student alone and the model answer shows the values.
+- Reading level: task texts, hints and most solution text are short plain sentences with the same numbers and formulas as fi.
+- Re-checked s9 d calculation criterion after the shortening: still gradable (the 9,41 x 40 substitution stays in the model answer).

@@ -87,6 +87,37 @@
       "answer": 1.7,
       "unit": "%",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-13-L1-09",
+      "level": 1,
+      "text": "Koko kehon säteilyannos $6{,}0\\,\\text{Gy}$ on useimmille ihmisille kuolettava. Aikuisen massa on noin $70\\,\\text{kg}$. Arvioi ensin päässä, minkä suuruusluokan energian keho on tällöin absorboinut jouleina.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-1}\\,\\text{J}$",
+          "feedback": "Tässä annos on jaettu massalla: $D/m = 6{,}0/70 = 0{,}086$. Annos on energiaa massayksikköä kohti, $D = E/m$, joten energia saadaan kertomalla: $E = Dm$. Jakolasku antaisi myös väärän yksikön, $\\text{Gy/kg}$."
+        },
+        {
+          "text": "$10^{1}\\,\\text{J}$",
+          "feedback": "Tämä syntyy, kun annoksen $6{,}0\\,\\text{Gy}$ luku luetaan suoraan energiaksi, $6{,}0\\,\\text{J}$. Gray on $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, eli energia kilogrammaa kohti, ja se pitää kertoa massalla."
+        },
+        {
+          "text": "$10^{3}\\,\\text{J}$",
+          "feedback": "Oikein: $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, joten $E = Dm = 420\\,\\text{J}$. Kerroin 4,2 on yli $3$, joten suuruusluokka on $10^{3}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "Tämä syntyy, kun massa sijoitetaan grammoina, $70\\,000\\,\\text{g}$, vaikka annos on yksikössä $\\text{J/kg}$: $E = 4{,}2\\cdot10^{5}$. Gray määritellään kilogrammaa kohti, joten massa on sijoitettava kilogrammoina."
+        }
+      ]
     }
   ],
   "level2": [

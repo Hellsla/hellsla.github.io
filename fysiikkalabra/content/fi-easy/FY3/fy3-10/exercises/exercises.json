@@ -346,6 +346,57 @@
       "answer": 1.67,
       "unit": "kertaa",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy3-10-L2-10",
+      "level": 2,
+      "text": "Arvioi päässä, kuinka paljon ilmaa luokkahuoneessa on, eli ilman ainemäärä $n$. Arvioi huoneen tilavuus sen pituudesta, leveydestä ja korkeudesta. Oleta paineeksi $10^{5}\\,\\text{Pa}$ ja lämpötilaksi huoneenlämpötila. Käytä tilanyhtälöä $pV = nRT$, jossa $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{4}\\,\\text{mol}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{3}\\,\\text{mol}$",
+          "feedback": "Virhe: tilavuudeksi otetaan lattian ala $56\\,\\text{m}^2$. Silloin $n = \\tfrac{10^{5}\\,\\text{Pa}\\cdot56\\,\\text{m}^3}{8{,}31\\cdot293\\,\\text{K}} = 2{,}3\\cdot10^{3}\\,\\text{mol}$. Ilma täyttää kuitenkin koko huoneen, joten korkeus $3\\,\\text{m}$ kuuluu tilavuuteen."
+        },
+        {
+          "text": "$10^{4}\\,\\text{mol}$",
+          "feedback": "Oikein: $V\\approx 8\\,\\text{m}\\cdot7\\,\\text{m}\\cdot3\\,\\text{m}=168\\,\\text{m}^3$ ja $n = \\tfrac{pV}{RT}=6{,}9\\cdot10^{3}\\,\\text{mol}$, joten suuruusluokka on $10^{4}\\,\\text{mol}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{5}\\,\\text{mol}$",
+          "feedback": "Virhe: lämpötila sijoitetaan Celsius-asteina, $T = 20$. Silloin $n = \\tfrac{10^{5}\\cdot168}{8{,}31\\cdot20} = 1{,}0\\cdot10^{5}\\,\\text{mol}$. Tilanyhtälössä lämpötilan on oltava kelvineinä, $293\\,\\text{K}$."
+        },
+        {
+          "text": "$10^{6}\\,\\text{mol}$",
+          "feedback": "Virhe: arvoa $R = 0{,}0831$ (baarille ja litralle) käytetään pascalien ja kuutiometrien kanssa. Silloin $n = \\tfrac{10^{5}\\cdot168}{0{,}0831\\cdot293} = 6{,}9\\cdot10^{5}\\,\\text{mol}$. SI-yksiköillä $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Ainemäärä riippuu vain paineesta ja lämpötilasta, $n = \\tfrac{p}{RT}$, joten huoneen koolla ei ole väliä.",
+          "feedback": "Tilavuus kuuluu tilanyhtälöön: ilman sitä tulos olisi sama mille tahansa huoneelle, vaikka komerolle."
+        },
+        {
+          "text": "Tilavuus on pituus kertaa leveys kertaa korkeus, ja $n = \\tfrac{pV}{RT}$, lämpötila kelvineinä.",
+          "feedback": "Oikein: tilanyhtälö ratkaistuna $n$:lle, $V$ huoneen mitoista ja $T = 293\\,\\text{K}$.",
+          "correct": true
+        },
+        {
+          "text": "Huoneessa on noin $6\\cdot10^{23}$ molekyyliä, joten ainemäärä on $6\\cdot10^{23}\\,\\text{mol}$.",
+          "feedback": "Molekyylien lukumäärä $N$ ei ole ainemäärä: $n = N/N_\\text{A}$, ja $N_\\text{A}=6{,}02\\cdot10^{23}\\,\\tfrac{1}{\\text{mol}}$."
+        },
+        {
+          "text": "Lämpötilan $20\\,{}^\\circ\\text{C}$ voi sijoittaa tilanyhtälöön sellaisenaan.",
+          "feedback": "Yhtälö pätee vain kelvineillä: $T = 293\\,\\text{K}$. Luvulla $20$ tulos olisi $14{,}6$-kertainen."
+        }
+      ]
     }
   ],
   "level3": [

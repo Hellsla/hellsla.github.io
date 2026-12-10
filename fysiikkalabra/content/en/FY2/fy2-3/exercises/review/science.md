@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 280dc3278a9b06cd
+CONTENT-HASH: 5cae09e01233f393
+SCOPE: delta added-exercise from 280dc3278a9b06cd base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- solutions.md L3-04 Järkevyys — "kymmeniä megawatteja (enintään noin 200 MW)" fits Finland (largest single plant Imatra about 190 MW) but the sentence does not say Finland; "Suomessa yksittäisen vesivoimalan teho…" would make the bound exact (C).
+- content/en/FY2/fy2-3/exercises/solutions.md (fy2-3-L2-09 Reasonableness) — "which is why a full room warms up" is true for many people in a room, but one person's 120 W alone warms a room little. — "which is why a room full of people warms up" (C).
 
 ## Checked
-- Hash 280dc3278a9b06cd at the start and the end.
-- L2-09 → L3-06: level and id change only; the physics, answer $-40\,\text{snt}$, unit and tolerance unchanged; levels now 10/8/6, all above the 5/4/3 minimum.
-- Recomputed in one script: $E = 2{,}0\,\text{kW} \cdot 4\,\text{h} = 8{,}0\,\text{kWh}$; $C = -5{,}0 \cdot 8{,}0 = -40\,\text{snt}$; at $+15\,\text{snt/kWh}$ $120\,\text{snt}$, difference $160\,\text{snt}$; Vaasan sähkö margin $0{,}41 \cdot 8{,}0 = 3{,}28\,\text{snt}$; answers.py gives $-40$ under the new id.
-- Added data checked against the Yle article (fetched): Oomi $0{,}25$, Vattenfall $0{,}50$, Vaasan sähkö $0{,}41\,\text{snt/kWh}$, published 16.8.2023: real values, source named; the solution's c) uses the same three.
-- L1-10 Järkevyys: $500\,\text{W}$ for a small heater is realistic (a microwave oven draws about $1\,\text{kW}$, so the change is a correction).
-- L3-04: $800\,\text{MW}$ as several hydro plants' combined power still follows from the new single-plant range.
-- L3-06 d): "lämpöenergia(ksi)" is the FY2 wording the guardrails keep; no "lämmöksi"; no FY3 content enters.
-- The added self-assessment sentence asks nothing beyond the parts' own questions.
+- Hash 5cae09e01233f393 at the start and the end. Delta judged: fy2-3-L2-09 only.
+- Recomputed in one script with P = ΔE/Δt: 8 / 10 / 12 MJ over 86 400 s = 93 / 116 / 139 W, all 10^2 W; agrees with answers.py and the key.
+- Distractors: mega read as kilo 0.116 W → 10^-1; day = 10^6 s gives 10 W → 10^1; minutes 6.9e3 → 10^4. Feedback numbers and errors correct; exactly one option correct.
+- Reasons: 10^7 W = 100 000 lamps of 100 W; 1e7 J / 1800 s = 5.6e3 W; product 8.6e11 J s. All correct; exactly one correct reason.
+- Model condition stated in the task (steady conversion over the whole day), so the average power is ΔE/Δt over 24 h; the solution uses the same assumption.
+- Level 2 fits (conversion MJ → J and day → s). Solution complete with symbols before numbers. FY2 scope.

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e9a44601e665544c
-none
+CONTENT-HASH: 0b52140b0df4f0ca
+SCOPE: delta added-exercise from e9a44601e665544c base 16be6589b711
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] solutions.md L3-02 Kaava: the stacked fractions in the aligned rows leave the `=` column readable but tall; acceptable.
+- none
 
 ## Checked
-- Delta round 1: Kaava steps rewritten as aligned symbolic chains (solutions.md only).
-- Opened fy5-15-open-exercises-L3-1280-3 (15-20 six-row Kaava with exponent and root, Sijoitus, Vastaus), L3-1280-8 (15-24 Sijoitus, Vastaus, Järkevyys) and L2-1280-6 (15-16 table task and start of the solution) in fi-easy.
-- Kaava boxes: rows aligned at `=`, dB units upright with thin space, exponents legible, no clipping or overflow.
-- Not opened: 390 px captures, the longest L2 Kaava (same component).
+- Delta: fy5-15-L2-10 (task, choices, feedback from the packet JSON, model solution in the open-solution capture at 1280 px, last captures of its level). Other exercises not re-reviewed. Solution renders aligned, units upright, answer boxed, Järkevyys block legible; no clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

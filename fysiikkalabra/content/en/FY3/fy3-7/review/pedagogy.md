@@ -1,12 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 5d991cc633c7267e
-
+CONTENT-HASH: 9e7a2201393ef667
 ## Blocking
+(none)
 
 ## Polish
+- inquiry.json pred-2 / pred-3 — the correct option is the longest and most detailed one (Bea's explanation; the "seven times, same ratio" option) — shorten it or lengthen the distractors so length does not give it away.
+- inquiry.json exp-1/exp-2 — the durations are computed from Q/P and shown at once, so the experiments can only confirm the arithmetic; the plateau temperature in the animation is the part that can refute pred-1. Say so in the intro, or ask the student to read the plateau before looking at the table.
+- lesson.md "Kylläinen höyry" — saturated vapour, relative humidity and dew point get no activity of their own (only pysahdy prompts); the vapour-pressure table is never used by the student. Acceptable under the 2026-12-08 scope addition, but this is the heaviest theory block of the lesson: consider one short table-reading item in the checks.
+- inquiry.json hook — "nouseeko se tasaisesti ... kunnes kattila on tyhjä" hints at the answer; ask "mitä lämpömittari näyttää?" openly.
+- inquiry.json siirto — the solution's "tavallinen kotikäyttöisen höyrykostuttimen teho" is an unsupported claim; soften.
 
 ## Checked
-- Delta judged in context: Core idea (gas: mostly far apart) and the latent-heat paragraph (temperature of a pure substance). English is correct; the picture and sim-assertion changes listed were not re-judged here (teacher-approved figures).
-- "Puhtaan aineen" / "pure substance" qualifier: correct (a mixture such as salt water boils over a range) and it adds no new term or step for a student with fy3-6 as prerequisite.
-- The gas wording "mostly far apart" fits the micro-model figure and the sentence on vaporisation (particles move far apart), and drops the collision claim the figure did not show.
-- The change touches no prediction, experiment, feedback or exercise, so the earlier PASS (hash 332282f27de4a487) stands for them.
+- Opening Miksi question (boiling water stays at 100 degrees) is answered by the plateau investigation and the micro-model; goals (olomuodon muutokset, vaporisation heat measurement, micro model) are all covered, nothing beyond the 2026-12-08 scope additions.
+- Prerequisite (Q = cmDT, Q = Pt) is retrieved before the predictions; retrieval is optional.
+- Predictions are committed before evidence, with misconception-repairing feedback per wrong option; three predictions is a lot but two are optional/boxed; workload about one lesson.
+- Experiments lock one variable each and vary one; model values are called model values.
+- Worked example is staged in seven steps, symbolic first, includes a reasonableness check against the table value; it does not repeat an exercise.
+- Etsi virhe and the transfer task have real misconceptions (Q = cmDT with DT = 0; s instead of r; 60 s instead of 3600 s).
+- Checks: concept items have misconception-based distractors; explain criteria are observable and match the question.
+- Exit ticket tests the core idea (energy into interaction energy; rising versus horizontal parts).
+- Captures (sim 390 px, heating-curve figure) are legible, colour not alone (labels on the curve).
+- English text matches the Finnish structure and activities; the same findings apply; terms read naturally.

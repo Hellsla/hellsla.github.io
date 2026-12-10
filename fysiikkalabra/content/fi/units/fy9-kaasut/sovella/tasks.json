@@ -1,5 +1,5 @@
 {
- "intro": "Yhdeksän ylioppilaskokeen tyylistä tehtävää kokoaa tunnin paineen, kaasut ja lämpövoimakoneen. Yksi tehtävistä on soveltava aineistotehtävä, jonka aineisto avautuu tehtävän linkistä. Ratkaise ne kuten kokeessa: perustele mallin valinta, tarkista lämpötila kelvineinä ja paine kokonaispaineena, ratkaise kysytty suure ennen lukujen sijoittamista ja arvioi tuloksen järkevyys. Avaa mallivastaus ja pisteytys vasta, kun ratkaisusi on valmis.",
+ "intro": "Yksitoista ylioppilaskokeen tyylistä tehtävää kokoaa tunnin paineen, noston, kaasut ja lämpövoimakoneen. Yksi tehtävistä on soveltava aineistotehtävä, jonka aineisto avautuu tehtävän linkistä. Ratkaise ne kuten kokeessa: perustele mallin valinta, tarkista lämpötila kelvineinä ja paine kokonaispaineena, ratkaise kysytty suure ennen lukujen sijoittamista ja arvioi tuloksen järkevyys. Avaa mallivastaus ja pisteytys vasta, kun ratkaisusi on valmis.",
  "tasks": [
   {
    "id": "fy9-kaasut-s1",
@@ -1219,6 +1219,264 @@
     "graph": "fy3-11",
     "math": "fy3-10",
     "concept": "fy3-15"
+   }
+  },
+  {
+   "id": "fy9-kaasut-s10",
+   "title": "Heliumilla täytetty sääpallo",
+   "source": "example",
+   "source_note": "Pallo ja sen luvut ovat keksitty esimerkki; moolimassat ovat tavallisia taulukkoarvoja.",
+   "skills": [
+    "fy4-17",
+    "fy3-10",
+    "fy4-5"
+   ],
+   "text": "Sääpallo täytetään heliumilla maan pinnalla, jossa ilmanpaine on $101\\,\\text{kPa}$ ja lämpötila $15\\,{}^\\circ\\text{C}$. Täytetyn pallon tilavuus on $1{,}5\\,\\text{m}^3$, ja pallon sisällä oleva heliumin paine on yhtä suuri kuin ulkoilman paine. Pallon kuoren ja mittalaitteen yhteismassa on $0{,}85\\,\\text{kg}$. Heliumin moolimassa on $4{,}00\\,\\text{g/mol}$ ja ilman keskimääräinen moolimassa $29{,}0\\,\\text{g/mol}$. Helium ja ilma käyttäytyvät kuin ideaalikaasu, ja kaasuvakio on $R = 8{,}31\\,\\text{J/(mol K)}$.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 5,
+     "text": "Kuinka suuri on pallon sisältämän heliumin massa?",
+     "hints": [
+      "Mikä suure kertoo, kuinka paljon heliumia pallossa on? Mikä lausekkeista yhdistää sen paineeseen, tilavuuteen ja lämpötilaan?",
+      "Ratkaise tilanyhtälöstä $pV = nRT$ ainemäärä $n$. Lämpötila on laskettava kelvineinä. Massa saadaan ainemäärästä ja moolimassasta.",
+      "Muunna paine pascaleiksi ja moolimassa yksikköön $\\text{kg/mol}$. Laske ensin $n$ ja sitten $m = nM$."
+     ],
+     "answer": {
+      "value": 0.253,
+      "unit": "kg",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$pV = nRT$ ja $m = nM$"
+      },
+      {
+       "key": "calculation",
+       "points": 2,
+       "detail": "$n = \\dfrac{pV}{RT} \\approx 63{,}3\\,\\text{mol}$ ja $m = nM \\approx 0{,}253\\,\\text{kg}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Celsiusasteet kelvineiksi, kilopascalit pascaleiksi ja grammat kilogrammoiksi; kaksi tai kolme merkitsevää numeroa."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Heliumin tiheys $0{,}169\\,\\text{kg/m}^3$ on paljon ilman tiheyttä pienempi, ja pallon heliumin massa on pienempi kuin kuoren massa."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 6,
+     "text": "Piirrä pallon voimakuvio heti vapautuksen jälkeen ja laske pallon alkukiihtyvyys. Jätä ilmanvastus huomiotta.",
+     "hints": [
+      "Mitkä voimat vaikuttavat palloon? Mikä aine aiheuttaa nosteen, ja mistä sen suuruus riippuu?",
+      "Noste on syrjäytetyn ilman paino $F_\\text{noste} = \\rho_\\text{ilma} V g$. Ilman tiheys saadaan tilanyhtälöstä: $\\rho = \\dfrac{pM}{RT}$. Liikkeeseen kuuluu myös heliumin massa.",
+      "Newtonin II laki ylöspäin: $F_\\text{noste} - G = ma$, missä $m$ on kuoren, mittalaitteen ja heliumin yhteismassa. Käytä a-kohdan heliumin massaa."
+     ],
+     "answer": {
+      "value": 6.51,
+      "unit": "m/s²",
+      "tolerance": 0.04
+     },
+     "criteria": [
+      {
+       "key": "fbd_forces",
+       "points": 1,
+       "detail": "Paino $\\overline{G}$ alas ja noste $\\overline{F}_\\text{noste}$ ylös; ei muita voimia, koska ilmanvastus jätetään huomiotta."
+      },
+      {
+       "key": "fbd_equations",
+       "points": 1,
+       "detail": "$F_\\text{noste} - G = ma$, missä $G = (m_\\text{kuori} + m_\\text{He})\\,g$ ja $F_\\text{noste} = \\rho_\\text{ilma} V g$"
+      },
+      {
+       "key": "calculation",
+       "points": 2,
+       "detail": "$\\rho_\\text{ilma} = \\dfrac{pM}{RT} \\approx 1{,}22\\,\\text{kg/m}^3$, $F_\\text{noste} \\approx 18{,}0\\,\\text{N}$, $G \\approx 10{,}8\\,\\text{N}$ ja $a \\approx 6{,}5\\,\\text{m/s}^2$. Ilman tiheys lasketaan lämpötilassa $15\\,{}^\\circ\\text{C}$, ei luvun arvolla $1{,}29\\,\\text{kg/m}^3$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Lämpötila kelvineinä ja paine pascaleina; kaksi tai kolme merkitsevää numeroa."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Kiihtyvyys on samaa suuruusluokkaa kuin $g$: noste on noin $1{,}7$-kertainen kokonaispainoon verrattuna, joten pallo nousee jyrkästi; ilmanvastus pienentää todellista kiihtyvyyttä nopeasti."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 4,
+     "text": "Pallo nousee, ja ilmanpaine sen ympärillä pienenee. Pallon kuori on ohut ja joustava, joten pallo laajenee niin, että heliumin paine on koko ajan sama kuin ulkoilman paine. Oleta, että ilman ja heliumin lämpötila pysyy $15\\,{}^\\circ\\text{C}$:ssa. Perustele, miten pallon noste muuttuu korkeuden mukana.",
+     "hints": [
+      "Mistä kahdesta suureesta noste $\\rho_\\text{ilma} V g$ riippuu? Mitä kummallekin tapahtuu, kun paine pienenee?",
+      "Ilman tiheys on $\\rho = \\dfrac{pM}{RT}$. Heliumin ainemäärä ja lämpötila pysyvät samoina, joten $pV = nRT$ antaa tilavuuden ja paineen tulolle arvon."
+     ],
+     "criteria": [
+      {
+       "text": "Perustelee, että ilman tiheys on verrannollinen paineeseen ($\\rho = pM/(RT)$) ja heliumin tilavuus on kääntäen verrannollinen paineeseen ($pV = nRT$, $n$ ja $T$ vakioita).",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "Tiheyden pieneneminen ja tilavuuden kasvu kumoavat toisensa: noste $\\rho_\\text{ilma} V g \\approx 18\\,\\text{N}$ pysyy samana."
+      },
+      {
+       "key": "assumptions",
+       "points": 1,
+       "detail": "Mainitsee oletukset: lämpötila vakio ja kuori ei vastusta laajenemista; todellisuudessa lämpötila laskee korkeuden mukana ja kuori kiristyy tai repeää."
+      }
+     ]
+    }
+   ],
+   "links": {
+    "concept": "fy4-17",
+    "math": "fy3-10",
+    "communication": "fy4-17",
+    "transfer": "fy3-10"
+   }
+  },
+  {
+   "id": "fy9-kaasut-s11",
+   "title": "Proomu joella ja merellä",
+   "source": "example",
+   "source_note": "Proomu ja sen luvut ovat keksitty esimerkki; tiheydet ovat tavallisia taulukkoarvoja.",
+   "skills": [
+    "fy4-17",
+    "fy4-5",
+    "fy3-4"
+   ],
+   "text": "Suorakulmaisen särmiön muotoisen proomun pohja on $12{,}0\\,\\text{m} \\times 4{,}0\\,\\text{m}$ ja rungon korkeus $1{,}50\\,\\text{m}$. Tyhjän proomun massa on $9{,}0\\,\\text{t}$ ($1\\,\\text{t} = 1000\\,\\text{kg}$). Proomu kelluu pohja vaakasuorassa. Turvamääräyksen mukaan kannen reunan ja vedenpinnan väliin on jäätävä vähintään $0{,}40\\,\\text{m}$. Joen veden tiheys on $1000\\,\\text{kg/m}^3$ ja meriveden $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 4,
+     "text": "Kuinka syvällä veden pinnan alla proomun pohja on, kun tyhjä proomu kelluu joessa?",
+     "hints": [
+      "Proomu kelluu levossa. Mikä voimien välinen yhteys silloin on? Mikä tilavuus on veden alla?",
+      "Noste on yhtä suuri kuin paino: $\\rho_\\text{vesi} V_\\text{syrj}\\,g = mg$, missä $V_\\text{syrj} = A h$. Painovoiman kiihtyvyys supistuu."
+     ],
+     "answer": {
+      "value": 18.75,
+      "unit": "cm",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "text": "Kirjoittaa kelluvalle proomulle $F_\\text{noste} = G$ ja merkitsee veden alla olevaksi tilavuudeksi $V_\\text{syrj} = A h$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$h = \\dfrac{m}{\\rho_\\text{vesi} A}$"
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$A = 48\\,\\text{m}^2$ ja $h = \\dfrac{m}{\\rho A} \\approx 0{,}1875\\,\\text{m}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Tonnit kilogrammoiksi; vastaus senttimetreinä kahdella tai kolmella merkitsevällä numerolla."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 5,
+     "text": "Kuinka suuren lastin proomu saa kuljettaa joessa?",
+     "hints": [
+      "Mikä rajoittaa lastin suuruutta? Kuinka syvälle pohja saa enintään painua?",
+      "Suurin syväys on rungon korkeus miinus vapaalaita. Suurinta syväystä vastaava kokonaismassa saadaan kelluvan kappaleen ehdosta $m_\\text{kok} = \\rho A h_\\text{max}$."
+     ],
+     "answer": {
+      "value": 43.8,
+      "unit": "t",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "text": "Päättelee, että vapaalaita rajaa syväyksen arvoon $h_\\text{max} = 1{,}10\\,\\text{m}$ (rungon korkeus miinus vapaalaita).",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$m_\\text{kok} = \\rho_\\text{vesi} A h_\\text{max}$ ja $m_\\text{lasti} = m_\\text{kok} - m_\\text{proomu}$"
+      },
+      {
+       "key": "calculation",
+       "points": 2,
+       "detail": "$m_\\text{kok} = \\rho A h_\\text{max} = 52{,}8\\,\\text{t}$ ja $m_\\text{lasti} = 52{,}8\\,\\text{t} - 9{,}0\\,\\text{t} = 43{,}8\\,\\text{t}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Vastaus lastin massana tonneina kahdella tai kolmella merkitsevällä numerolla; kokonaismassasta on vähennetty proomun oma massa."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 6,
+     "text": "Proomu hinataan lastattuna joesta merelle. Sen kokonaismassa on sama kuin b-kohdassa. Laske, kuinka syvällä pohja on meriveden pinnan alla, ja perustele, miksi syväys on erilainen kuin joessa, vaikka noste on molemmissa yhtä suuri.",
+     "hints": [
+      "Mikä on noste joessa ja mikä merellä? Mikä niissä on erilaista?",
+      "Merellä kelluminen antaa saman ehdon $\\rho_\\text{meri} A h = m_\\text{kok}$. Ratkaise $h$ ja vertaa jokivedessä saatuun $1{,}10\\,\\text{m}$:iin."
+     ],
+     "answer": {
+      "value": 1.078,
+      "unit": "m",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "text": "Perustelee, että kelluvalla proomulla noste on yhtä suuri kuin paino molemmissa vesissä; meriveden tiheys on suurempi, joten sama noste vaatii pienemmän syrjäytetyn tilavuuden ja syväys pienenee.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "key": "calculation",
+       "points": 2,
+       "detail": "$h = \\dfrac{m_\\text{kok}}{\\rho_\\text{meri} A} \\approx 1{,}08\\,\\text{m}$, eli $2{,}2\\,\\text{cm}$ vähemmän kuin joessa."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "Päättelee, että vapaalaita kasvaa arvoon $0{,}42\\,\\text{m}$, joten proomu täyttää turvamääräyksen merellä; joessa laskettu lasti on merellä turvallinen."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Kokonaismassa kilogrammoina ja vastaus metreinä kolmella merkitsevällä numerolla."
+      }
+     ]
+    }
+   ],
+   "links": {
+    "concept": "fy4-17",
+    "math": "fy4-17",
+    "communication": "fy4-17"
    }
   }
  ]

@@ -310,3 +310,22 @@ The result is reasonable. The power of the wind is $P : \eta \approx 4.9\,\text{
 **Reasonableness:** The difference arises because the power of the turbine approaches the rated power $1650\,\text{kW}$, which the generator cannot exceed, and the blades are turned to let part of the wind pass. Then the efficiency falls and the cubic model no longer holds.
 
 In weaker wind, for example at speeds $5\,\text{m/s}$ and $10\,\text{m/s}$, the power grows almost as the cube.
+
+## fy4-15-L2-11
+**Asked:** the order of magnitude of the power $P$ in the air flowing through one square metre.
+**Principle:** Each second air of mass $\rho A v$ flows through the area $A$. Its kinetic energy is $\tfrac{1}{2}(\rho A v)v^2$, so the power of the wind is $P = \tfrac{1}{2}\rho A v^3$ when the speed is in metres per second.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Speed $v \approx 50\,\text{km/h}$ (given; a reasonable range is $45\ldots55\,\text{km/h}$). Density of air $\rho = 1.29\,\text{kg/m}^3$ (MAFY, given in the task). Area $A = 1\,\text{m}^2$, and the air flows through it perpendicularly.
+
+**Conversions.** $$\begin{aligned} &50\,\text{km/h} \\ &= 50 : 3.6\,\text{m/s} \\ &\approx 13.9\,\text{m/s} \end{aligned}$$.
+
+**Formula in symbols.** $P = \tfrac{1}{2}\rho A v^3$.
+
+**Estimate in your head.** $v \approx 14\,\text{m/s}$ and $v^3 \approx 2700\,\text{m}^3/\text{s}^3$, so $P \approx 1.8\cdot10^{3}\,\text{W}$, about $10^{3}\,\text{W}$.
+
+**Closer calculation.** $$\begin{aligned} &P \\ &= 0.5 \cdot 1.29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13.9\,\text{m/s})^3 \\ &\approx 1.7\cdot10^{3}\,\text{W} \end{aligned}$$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\,\text{W}$.
+
+**Answer:** $10^{3}\,\text{W}$. Reasoning: $P = \tfrac{1}{2}\rho A v^3$ and $50\,\text{km/h} = 13.9\,\text{m/s}$.
+
+**Reasonableness:** At $45\ldots55\,\text{km/h}$ the power is $1.3\cdot10^{3}\ldots2.3\cdot10^{3}\,\text{W}$, always the same order of magnitude. A wind turbine cannot capture all of this power: its efficiency is usually about $0.4\ldots0.5$. Comparison: a kilowatt is the power of a small electric heater.

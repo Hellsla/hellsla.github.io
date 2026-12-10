@@ -525,3 +525,136 @@ $$
 ### Hyväksytään myös
 - In part a the answer $54\,\text{kJ}$ and in part b $20\,\text{kJ}$.
 - In part d the answer $0.10\,\text{kg}$ for the ice left, or the mass of ice that melted, $0.049\,\text{kg}$, if the mass left is then calculated.
+
+## fy9-lampo-s9
+
+### a)
+**Given:** relative humidity $\varphi = 70\,\% = 0.70$, saturated vapour pressure at $20\,{}^\circ\text{C}$ $p_\text{s} = 2.339\,\text{kPa}$
+**Find:** the partial pressure $p_\text{v}$ of the water vapour in the room air
+**Principle:** Relative humidity tells how large the partial pressure of the water vapour is compared with the saturated vapour pressure at the same temperature: $\varphi = \dfrac{p_\text{v}}{p_\text{s}}$ (chapter *Changes of state*).
+**Formula:** $p_\text{v} = \varphi\,p_\text{s}$
+**Conversions:** $70\,\% = 0.70$; the pressure is already in kilopascals.
+**Substitution:** $$
+\begin{aligned}
+p_\text{v} &= 0.70 \cdot 2.339\,\text{kPa} \\ &= 1.637\,\text{kPa}
+\end{aligned}
+$$
+**Answer:** The partial pressure of the water vapour is $p_\text{v} \approx 1.64\,\text{kPa}$, three significant figures.
+**Reasonableness:** The partial pressure is smaller than the saturated vapour pressure, as it must be: the room air is not saturated. Of the air pressure $101\,\text{kPa}$ the water vapour is only about $1.6\,\%$.
+
+### b)
+**Find:** whether the surface of the glass at $10\,{}^\circ\text{C}$ mists over, using the dew point
+**Principle:** The air cools near the surface of the glass. When air cools, the partial pressure of the water vapour stays nearly the same, but the saturated vapour pressure decreases strongly. The temperature at which the partial pressure equals the saturated vapour pressure is called the dew point. If the surface is colder than the dew point, part of the water vapour condenses into droplets.
+**Model answer:** At $10\,{}^\circ\text{C}$ the saturated vapour pressure is $1.227\,\text{kPa}$, but the partial pressure of the water vapour in the room air is $1.64\,\text{kPa}$, about $1.3$ times as much. At the surface of the glass the air cannot hold that much vapour, so part of it condenses. The dew point of the room air is therefore above $10\,{}^\circ\text{C}$ (but below $20\,{}^\circ\text{C}$, because the room air is not saturated), and the glass mists over.
+
+### c)
+**Given:** $p_\text{v} = 1.637\,\text{kPa}$, $V = 40\,\text{m}^3$, $\theta = 20\,{}^\circ\text{C}$, $M = 18.0\,\text{g/mol}$, $R = 8.31\,\text{J/(mol K)}$
+**Find:** the mass $m$ of the water vapour in the room
+**Principle:** The water vapour behaves like an ideal gas that fills the whole room, and its pressure is the partial pressure $p_\text{v}$. The ideal gas law gives the amount of substance and the molar mass the mass (chapter *Ideal gas law*).
+**Formula:** $n = \dfrac{p_\text{v}V}{RT}$ and $m = nM$
+**Conversions:** $p_\text{v} = 1637\,\text{Pa}$, $T = 20 + 273.15 = 293.15\,\text{K}$ and $M = 18.0 \cdot 10^{-3}\,\text{kg/mol}$
+**Substitution:** $$
+\begin{aligned}
+n &= \dfrac{1637\,\text{Pa} \cdot 40\,\text{m}^3}{8.31\,\text{J/(mol K)} \cdot 293.15\,\text{K}} \\ &= 26.9\,\text{mol} \\
+m &= 26.9\,\text{mol} \cdot 18.0 \cdot 10^{-3}\,\text{kg/mol} \\ &= 0.484\,\text{kg} = 484\,\text{g}
+\end{aligned}
+$$
+**Answer:** The room air holds $m \approx 484\,\text{g}$ of water vapour, about $0.48\,\text{kg}$.
+**Reasonableness:** Check with the density: by the MAFY table the density of saturated water vapour at $20\,{}^\circ\text{C}$ is $17.29\,\text{g/m}^3$, so $m = \varphi\,\rho_\text{s} V \approx 484\,\text{g}$. Half a kilogram of water in $40\,\text{m}^3$ of room air is a usual amount.
+
+### d)
+**Given:** $m = 484\,\text{g}$ (part c), $V = 40\,\text{m}^3$, density of saturated water vapour $\rho_\text{s} = 9.41\,\text{g/m}^3$ at $10\,{}^\circ\text{C}$
+**Find:** the mass $m_\text{cond}$ of the condensing water
+**Principle:** In the cooled room there can be at most as much water vapour as saturated vapour, that is the mass $\rho_\text{s} V$. The excess condenses into water (chapter *Changes of state*).
+**Formula:** $m_\text{cond} = m - \rho_\text{s} V$
+**Conversions:** Not needed: the mass and the density are in grams.
+**Substitution:** $$
+\begin{aligned}
+\rho_\text{s} V &= 9.41\,\text{g/m}^3 \cdot 40\,\text{m}^3 = 376.4\,\text{g} \\
+m_\text{cond} &= 484.0\,\text{g} - 376.4\,\text{g} \\ &= 107.6\,\text{g}
+\end{aligned}
+$$
+**Answer:** About $108\,\text{g}$ of water condenses in the room, about $0.1\,\text{l}$. Do not round too early in a subtraction. Assumptions: the room is sealed, the temperature is the same throughout the room and the surfaces do not absorb water.
+**Reasonableness:** Check with the ideal gas law: the mass of saturated vapour at $10\,{}^\circ\text{C}$ is
+
+$$
+\begin{aligned}
+m &= \dfrac{p_\text{s} V M}{RT} \\
+&= 0.3755\,\text{kg} \approx 376\,\text{g}
+\end{aligned}
+$$
+
+as from the density of the table. The relative humidity of the air would be $484 : 376 = 1.29$ when cooled, over $100\,\%$, so the excess vapour must condense.
+
+### Yleisiä virheitä
+- In part a the saturated vapour pressure is read at $10\,{}^\circ\text{C}$ instead of the room temperature $20\,{}^\circ\text{C}$.
+- In part b the glass is said to mist over only because it is colder than the room, and the pressures are not compared. The condition is that the partial pressure is greater than the saturated vapour pressure at the temperature of the glass.
+- In part c the saturated vapour pressure $2.339\,\text{kPa}$ is used instead of the partial pressure (result about $690\,\text{g}$), or the temperature is left in Celsius degrees.
+- In part d the whole amount $484\,\text{g}$ is counted as condensed, although part of the vapour still fits in the air at $10\,{}^\circ\text{C}$.
+
+### Hyväksytään myös
+- The mass in part c can also be calculated from the density of the table: $m = \varphi\,\rho_\text{s}(20\,{}^\circ\text{C})\,V$.
+- Part d can also be solved with the ideal gas law at $10\,{}^\circ\text{C}$, as in the Reasonableness step.
+
+## fy9-lampo-s10
+
+### a)
+**Given:** total pressure $p = 101\,\text{kPa}$ at $20\,{}^\circ\text{C}$, saturated vapour pressure $p_\text{s}(20\,{}^\circ\text{C}) = 2.339\,\text{kPa}$
+**Find:** the partial pressure of the air $p_\text{air}$
+**Principle:** The total pressure of a gas mixture is the sum of the partial pressures: $p = p_\text{air} + p_\text{vapour}$. The vessel contains liquid, so the water vapour is saturated and its partial pressure is the saturated vapour pressure (chapter *Changes of state*).
+**Formula:** $p_\text{air} = p - p_\text{s}$
+**Conversions:** Not needed: both pressures are in kilopascals.
+**Substitution:** $$
+\begin{aligned}
+p_\text{air} &= 101\,\text{kPa} - 2.339\,\text{kPa} \\ &= 98.66\,\text{kPa}
+\end{aligned}
+$$
+**Answer:** The partial pressure of the air is $p_\text{air} \approx 98.7\,\text{kPa}$, three significant figures.
+**Reasonableness:** The water vapour is only $2.339 : 101 \approx 2.3\,\%$ of the total pressure, so the partial pressure of the air is almost the whole pressure.
+
+### b)
+**Given:** $p_\text{air} = 98.66\,\text{kPa}$ at $T = 293.15\,\text{K}$, new temperature $T' = 303.15\,\text{K}$, saturated vapour pressure $p_\text{s}(30\,{}^\circ\text{C}) = 4.246\,\text{kPa}$
+**Find:** the total pressure $p'$ at $30\,{}^\circ\text{C}$
+**Principle:** The volume and the amount of the air stay the same, so the pressure of the air is directly proportional to the kelvin temperature (chapter *Ideal gas law*). The water vapour is still saturated: more vapour evaporates from the liquid, and the vapour pressure is the saturated vapour pressure at the new temperature, not one found from the ratio of the ideal gas law. The total pressure is the sum of the partial pressures.
+**Formula:** $\dfrac{p_\text{air}'}{T'} = \dfrac{p_\text{air}}{T}$ and $p' = p_\text{air}' + p_\text{s}'$
+**Conversions:** $T = 20 + 273.15 = 293.15\,\text{K}$ and $T' = 30 + 273.15 = 303.15\,\text{K}$
+**Substitution:** $$
+\begin{aligned}
+p_\text{air}' &= 98.66\,\text{kPa} \cdot \dfrac{303.15}{293.15} \\ &= 102.0\,\text{kPa} \\
+p' &= 102.0\,\text{kPa} + 4.246\,\text{kPa} \\ &= 106.3\,\text{kPa}
+\end{aligned}
+$$
+**Answer:** The total pressure is $p' \approx 106.3\,\text{kPa}$.
+**Reasonableness:** The pressure of the air alone rises by $3.4\,\text{kPa}$ and the vapour pressure rises by $4.246 - 2.339 = 1.9\,\text{kPa}$, so the total pressure is $101\,\text{kPa} + 3.4\,\text{kPa} + 1.9\,\text{kPa} \approx 106.3\,\text{kPa}$.
+
+### c)
+**Given:** $p_\text{air} = 98.66\,\text{kPa}$ at $T = 293.15\,\text{K}$, $T' = 373.15\,\text{K}$, saturated vapour pressure $p_\text{s}(100\,{}^\circ\text{C}) = 101.325\,\text{kPa}$
+**Find:** the total pressure $p'$ at $100\,{}^\circ\text{C}$
+**Principle:** The same model as in part b: the pressure of the air is proportional to the kelvin temperature, and the water vapour is saturated, so its pressure is the saturated vapour pressure at $100\,{}^\circ\text{C}$, the normal atmospheric pressure.
+**Formula:** $p' = p_\text{air}\,\dfrac{T'}{T} + p_\text{s}'$
+**Conversions:** $T' = 100 + 273.15 = 373.15\,\text{K}$
+**Substitution:** $$
+\begin{aligned}
+p_\text{air}' &= 98.66\,\text{kPa} \cdot \dfrac{373.15}{293.15} \\ &= 125.6\,\text{kPa} \\
+p' &= 125.6\,\text{kPa} + 101.325\,\text{kPa} \\ &= 226.9\,\text{kPa}
+\end{aligned}
+$$
+**Answer:** The total pressure is $p' \approx 227\,\text{kPa}$.
+**Reasonableness:** The pressure is more than twice the atmospheric pressure, so the vessel must withstand an overpressure of about $126\,\text{kPa}$. The water needed for the vapour is small: $n = \dfrac{101\,325\,\text{Pa} \cdot 1.0 \cdot 10^{-3}\,\text{m}^3}{8.31\,\text{J/(mol K)} \cdot 373.15\,\text{K}} = 0.033\,\text{mol} \approx 0.6\,\text{g}$, so a few grams of liquid are enough to keep the vapour saturated.
+
+### d)
+**Find:** how much the partial pressure of the air and the pressure of the water vapour increase from $20\,{}^\circ\text{C}$ to $100\,{}^\circ\text{C}$, and why the vapour pressure increases more
+**Principle:** The amount of air and the volume are constant, so the pressure of the air grows directly with the kelvin temperature: from $293.15\,\text{K}$ to $373.15\,\text{K}$ the growth is $27\,\%$. The amount of water vapour is not constant: more particles evaporate from the surface of the liquid until the vapour is saturated again.
+**Model answer:** The partial pressure of the air increases by $125.6 - 98.7 \approx 27\,\text{kPa}$. The pressure of the water vapour increases by $101.3 - 2.3 \approx 99\,\text{kPa}$, about four times as much, and that is about $80\,\%$ of the growth of the total pressure ($99 : 126$).
+
+Reason: the number of air particles stays the same, so the pressure of the air grows only because the particles move faster. In the water vapour the particles also move faster, but in addition more particles leave the warmer liquid for the vapour, so the number of vapour particles grows. That is why the saturated vapour pressure grows much faster than the temperature: it is $101.325\,\text{kPa}$, more than 40 times $2.339\,\text{kPa}$, although the kelvin temperature grew only $27\,\%$.
+
+### Yleisiä virheitä
+- In part a the whole total pressure $101\,\text{kPa}$ is taken as the partial pressure of the air and the water vapour is forgotten.
+- In part b the whole total pressure $101\,\text{kPa}$ is multiplied by the ratio of the temperatures (result $104.4\,\text{kPa}$). That assumes that the vapour pressure, too, is proportional to the kelvin temperature, although it follows the vapour pressure curve.
+- In parts b and c the temperatures are put into the ratio in Celsius degrees instead of kelvins.
+- In part c the saturated vapour pressure is taken as $4.246\,\text{kPa}$ of part b, or the vapour is forgotten.
+- In part d the growth of the vapour pressure is explained only by the particles moving faster, forgetting that the amount of vapour grows as the liquid evaporates.
+
+### Hyväksytään myös
+- The comparison in part d can also be made with ratios: the saturated vapour pressure grows to about $101.325 : 2.339 \approx 43$ times, the pressure of the air only to $373.15 : 293.15 \approx 1.27$ times.

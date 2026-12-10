@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dacec6a883ef1816
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 08aaeedc0b23d2ba base 64d4935
+CONTENT-HASH: 29cdb0b8577df7b1
 
 ## Blocking
-(none)
 
 ## Polish
-- fy8-10-L1-03: E_B = A · (E_B/A) is circular as a Kaava; say 'E_B/A on sidosenergia jaettuna massaluvulla' as the basic definition, then the task asks for it directly.
+- fy8-10-L2-10 task: the rule that a factor under 3 rounds down to the nearest power of ten is used in the feedback but never stated to the student; one short hint in the task would help.
 
 ## Checked
-- Basic laws (Δm = Z m_H + N m_n − m_atomi, E_B = Δm c², Q = (m_alku − m_loppu) c²) come first, derived forms after, symbolic simplification before Sijoitus (L2-01, L2-05, L3-01, L3-03, L3-04, L3-05).
-- L3-04 and L3-05 are split a), b), c), d) into aligned blocks; the broken-line \\quad layout stays readable on a phone.
-- Normalised diff shows no change to numbers, answers or tolerances.
-- L3-02 reasoning E_B = A ε is stated before use.
+- Diff only: the feedback value for 10^-11 now uses 3,15·10^7 s, matching the solution (earlier Polish fixed).
+- Järkevyys now compares 20 µg with "pienen hiekanjyvän massa", which is a fair, looser comparison than the dust particle.
+- Neither change alters a number the student computes or the answer 2·10^-8 kg.
+- Level 2 stays two steps (E = Pt, m = E/c²) plus a year-to-seconds conversion; no repeat of the He-4 example or L2-04.
+- Finnish correct; units in LaTeX.

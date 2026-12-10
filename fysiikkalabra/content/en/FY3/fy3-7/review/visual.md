@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5d991cc633c7267e
+CONTENT-HASH: 9e7a2201393ef667
 
 ## Blocking
 
 ## Polish
-- [Minor] theory-1280-1, "Where does the energy go?" — "100–degree water" and "100–degree steam" use an en dash, and the 100 is plain text with no unit in LaTeX. This text was not touched by the diff, so it is Minor. Fix: "$100\,^\circ\text{C}$ steam burns worse than $100\,^\circ\text{C}$ water".
-- [Minor] theory-1280-1 — On a wide screen the micro-model figure leaves a tall empty column beside the lava photo. The photo is an existing element and the micro-model figure is not new, so I did not block on it.
+- [Minor] vapour table — the table has no caption of its own; the source line below it carries it. Optional.
+- [Minor] fy3-7-theory-1280-3 — pre-existing: units "(J)", "(J/kg)", "(kg)" in the formula paragraph are plain text (untouched text).
 
 ## Checked
-- Delta (wording; teacher-figure pictures hero, micro-model and scene). Opened fy3-7-fig-1-390 (hero), fy3-7-fig-2-390 (micro model), fy3-7-fig-row-1280 and fy3-7-theory-1280-1 (Key idea and the energy paragraphs).
-- Key idea: "move freely and are mostly far apart" reads naturally and fits the gas panel.
-- Formula paragraph: the changed sentence "the temperature of a pure substance does not change" is in the source; wording clear, LaTeX units intact. Its capture was not opened.
-- The scene picture, fig-3 and fig-4 were not opened; the diff does not touch them.
-- Hero and micro-model clean at 390 px, nothing clipped, palette consistent.
+- en:  theory-1280-2 / -3 (new subsection, table, source line, Stop and think box, formula section after it) and fy3-7-stage-selita-390-2..4 at 390 px where captured.
+- New subsection: heading, four paragraphs under 120 words, table with LaTeX units, nothing clipped, no overflow, defined terms marked, formula section follows cleanly. The language reads fluently with glossary terms.
+- Figures were not touched by the diff; the phase-diagram figure beside its paragraph was seen intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

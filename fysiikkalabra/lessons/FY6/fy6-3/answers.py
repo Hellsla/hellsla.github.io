@@ -45,4 +45,14 @@ a["fy6-3-L2-08"] = (U8[-1] - 0) / (I8[-1] - 0)        # slope of I(U) is 1 / R: 
 assert all(abs(u / i - 40.0) < 1e-9 for u, i in zip(U8, I8))                 # every point U : I = 40 Ω (3,0 : 0,075; 9,0 : 0,225)
 P8 = [u * i for u, i in zip(U8, I8)]                   # P = U I: 0,225; 0,90; 2,025; 3,60; 5,625 W
 assert abs(P8[1] - 0.90) < 1e-9 and abs(P8[3] - 3.60) < 1e-9 and abs(P8[3] / P8[1] - 4.0) < 1e-9   # 6,0 V: 0,90 W; 12,0 V: 3,60 W; ratio 4,0
+# Order-of-magnitude task fy6-3-L2-09 (choice + reasons, no printed key): copper extension cable, R = ρ l / A, MAFY ρ = 1,678·10⁻⁸ Ω·m
+import math
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+RHO_CU_MAFY = 1.678e-8
+ref = RHO_CU_MAFY * 100 / 1.5e-6                       # 1,12 Ω -> 10⁰ Ω
+lo, hi = RHO_CU_MAFY * 90 / 1.5e-6, RHO_CU_MAFY * 110 / 1.5e-6   # 1,01 ... 1,23 Ω
+assert decade(lo) == decade(ref) == decade(hi) == 0 and not 2.5 <= mant(ref) < 3.5   # R1, R2
+assert [decade(RHO_CU_MAFY * 100 / A) for A in (1.5e-3, 1.5e-6, 1.5e-8, 1.5e-10)] == [-3, 0, 2, 4]   # distractors: mm² as 10⁻³, right, 10⁻⁸, 10⁻¹⁰ m²
+assert abs(ref * 10 - 11.2) < 0.05 and abs(ref * 10 / 230 - 0.049) < 0.001     # 10 A: U = 11 V, 4,9 % of 230 V
 print(json.dumps({k_: round(v, 6) for k_, v in a.items()}))

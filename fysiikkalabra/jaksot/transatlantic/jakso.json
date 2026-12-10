@@ -15,35 +15,54 @@
       "nav": "Mission Control",
       "blocks": [
         {
+          "type": "periaate",
+          "text": "Build and test a space-technology prototype in our makerspace Ahjo, together with students from Orlando, Florida, then pitch it and publish a magazine about it in English."
+        },
+        {
           "type": "kuva",
           "id": "hero",
-          "file": "mission-control.svg",
-          "wide": true,
-          "alt": "Drawing of a dotted flight path leaving Earth, passing the Moon and arriving at Mars. A small satellite circles Earth. The labels read Earth, Moon, Mars and Mission Control; a few stars fill the sky.",
-          "caption": "Mission Control: from Earth past the Moon towards Mars. This is the route your mission team plans, tests and reports on."
+          "file": "iss-sts134-wide.webp",
+          "width": 1041,
+          "height": 400,
+          "alt": "The International Space Station seen from above: a long horizontal truss with large brown solar panel wings on both sides, over white clouds and dark land on Earth.",
+          "caption": "The International Space Station: crews from several countries work together in orbit. This course works the same way, across the Atlantic.",
+          "credit": {
+            "text": "International Space Station photographed from Space Shuttle Endeavour (STS-134), 29 May 2011. Photo credit: NASA. Source: NASA, \"International Space Station\" (image article, 14 May 2015). Resized and cropped. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+            "url": "https://www.nasa.gov/image-article/international-space-station-18/"
+          },
+          "wide": false,
+          "size": "small"
         },
         {
           "type": "pikavalikko",
           "title": "Where do I find?",
           "items": [
             {
-              "q": "What is this course about?",
+              "q": "What will I do in this course?",
               "href": "#about"
             },
             {
-              "q": "What will I create?",
+              "q": "What will I make?",
               "href": "#create"
+            },
+            {
+              "q": "Who are my partners in Orlando?",
+              "href": "#partners"
+            },
+            {
+              "q": "Is there a trip to Orlando?",
+              "href": "#orlando"
             },
             {
               "q": "How are the 16 lessons organised?",
               "href": "#phases"
             },
             {
-              "q": "How do we work with students in the United States?",
-              "href": "#together"
+              "q": "Where can this lead me?",
+              "href": "#future"
             },
             {
-              "q": "What do I do next?",
+              "q": "Where do I start?",
               "href": "#next"
             }
           ]
@@ -51,11 +70,34 @@
         {
           "type": "teksti",
           "id": "about",
-          "title": "What this course is about",
+          "title": "What you do in this course",
           "text": [
-            "Transatlantic Space Camp – From Space to Solutions is an international study unit that combines space science, technology, entrepreneurship and English. You work with students from the United States and explore space research, satellite technology, robotics, programming and artificial intelligence.",
-            "In the Makerspace Ahjo you apply physics and mathematics, carry out experiments, take measurements, and design, build and test your own prototype or simulation. You also look at real-world uses, weigh the costs and benefits of your idea and pitch it in English.",
-            "At the end you publish an English-language science and science-fiction magazine together with your American partners, with stories set in 2040."
+            "You pick a real problem from space technology and take it from a question to a working prototype or simulation. In Ahjo you apply physics and mathematics, take measurements, build, test, find what fails and make it better.",
+            "Students from the United States work on the same kind of problem. You swap data and feedback, then pitch your idea in English, as if it were a company, and write about it for a magazine with stories set in 2040."
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "create",
+          "title": "What you will make",
+          "lead": "Four things, one process: the project gives you something to write and pitch about, and the book gives you ideas for the project.",
+          "cards": [
+            {
+              "title": "A Mission Project",
+              "text": "In a team you choose a problem, build a prototype or simulation, test it and use your data to improve it."
+            },
+            {
+              "title": "A book from the Book Club",
+              "text": "You read one English-language book about space, engineering or the future. It gives you ideas for investigations, discussions and writing."
+            },
+            {
+              "title": "A magazine",
+              "text": "With your Finnish and American team you write one shared English magazine: your research and results, a critical look at technology, and stories set in 2040. We plan to publish it in Transatlantic Voices."
+            },
+            {
+              "title": "A pitch",
+              "text": "At the Transatlantic Space Summit in lesson 16 you pitch your project in English, as a company would: who needs it, what it costs and what your data show."
+            }
           ]
         },
         {
@@ -69,40 +111,38 @@
           "credit": {
             "text": "NASA's Perseverance Mars rover self-portrait at \"Lac de Charmes\", 11 March 2026. Image credit: NASA/JPL-Caltech/MSSS. Source: NASA, \"Perseverance Stuns in New Selfie\" (12 May 2026). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
             "url": "https://www.nasa.gov/image-article/perseverance-stuns-in-new-selfie/"
-          }
+          },
+          "size": "small"
         },
         {
-          "type": "kortit",
-          "id": "create",
-          "title": "What you will create",
-          "lead": "The three outputs belong together. They are one learning process, not three separate courses.",
-          "cards": [
-            {
-              "title": "A Mission Project",
-              "text": "In a team you investigate a problem, develop a solution, build a prototype or simulation, collect data, evaluate the results and present what you found."
-            },
-            {
-              "title": "A book from the Space Literature Book Club",
-              "text": "You read one English-language book about space exploration, science, engineering or science fiction. It gives you ideas for investigations, discussions and writing."
-            },
-            {
-              "title": "A magazine",
-              "text": "With a Finnish-American editorial team you make one shared English-language magazine: student research, experiment results, a critical look at technology, and stories set in 2040."
-            }
+          "type": "lista",
+          "id": "partners",
+          "title": "Your partners in Orlando",
+          "lead": "Pluris Academy is a private school in Orlando, Florida. Kennedy Space Center is about an hour away.",
+          "items": [
+            "At Pluris the idea is called the Garage: the class is a workshop where students invent, build, test and present, and the teacher guides by asking questions.",
+            "Ahjo is the Finnish counterpart: a makerspace where physics meets building, measuring and testing. Two workshops, one course.",
+            "You introduce yourselves and form international teams in lesson 4, and the collaboration runs through the whole course.",
+            "Both schools use comparable methods in their own experiments and exchange their data. You give each other feedback on prototypes and edit the magazine together.",
+            "Live sessions with Pluris belong to lessons 4, 8, 12, 15 and 16. Each has a backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "orlando",
+          "title": "A trip to Orlando (planned)",
+          "text": [
+            "We plan a trip to Orlando in December 2027: six students and two teachers, about 10 days. The six students are chosen on open criteria that are announced in advance. A return visit in spring 2028 is also possible.",
+            "The trip and the return visit go ahead only if funding is granted. The 16 lessons are complete without them."
           ]
         },
         {
           "type": "kuva",
-          "id": "moon-photo",
-          "file": "orientale-basin.webp",
-          "width": 1100,
-          "height": 1100,
-          "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
-          "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. Lesson 2 compares such places with Earth.",
-          "credit": {
-            "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://science.nasa.gov/resource/orientale-basin/"
-          }
+          "id": "route",
+          "file": "mission-control.svg",
+          "alt": "Drawing of a dotted flight path leaving Earth, passing the Moon and arriving at Mars. A small satellite circles Earth. The labels read Earth, Moon, Mars and Mission Control; a few stars fill the sky.",
+          "caption": "Mission Control: from Earth past the Moon towards Mars. This is the route your team plans, tests and reports on.",
+          "size": "medium"
         },
         {
           "type": "kortit",
@@ -134,39 +174,55 @@
         },
         {
           "type": "kuva",
-          "id": "iss-photo",
-          "file": "iss-sts134.webp",
-          "width": 1041,
-          "height": 691,
-          "alt": "Aerial view of the International Space Station: a long horizontal truss with eight large brown solar panel wings, four on each side, and white radiator panels in the middle, above Earth's white clouds and dark land.",
-          "caption": "The International Space Station, a laboratory where crews from several countries work together in orbit. Teams on Earth keep it running.",
+          "id": "moon-photo",
+          "file": "orientale-basin.webp",
+          "width": 1100,
+          "height": 1100,
+          "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
+          "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. Lesson 2 compares such places with Earth.",
           "credit": {
-            "text": "International Space Station photographed from Space Shuttle Endeavour (STS-134), 29 May 2011. Photo credit: NASA. Source: NASA, \"International Space Station\" (image article, 14 May 2015). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://www.nasa.gov/image-article/international-space-station-18/"
-          }
+            "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+            "url": "https://science.nasa.gov/resource/orientale-basin/"
+          },
+          "size": "small"
         },
         {
           "type": "lista",
-          "id": "together",
-          "title": "How you work with students in the United States",
-          "lead": "Your partner school is Pluris Academy in Orlando, Florida. The collaboration runs through the whole course, not only the first lesson.",
+          "id": "future",
+          "title": "Where this can take you",
+          "lead": "The course runs in the first period of 2027–28 and connects to the school's diploma paths. We also plan:",
           "items": [
-            "You introduce yourselves and form international teams in lesson 4.",
-            "Both schools use comparable methods in their own experiments and exchange their measurement data.",
-            "You give each other feedback on prototypes and edit the magazine together.",
-            "Live sessions with the partner school belong to lessons 4, 8, 12, 15 and 16. Each has an asynchronous backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work.",
-            "The two schools do not have identical equipment or timetables, so shared experiments use ordinary items."
+            "presentations during the school day about study and career paths in science and technology",
+            "interviews with students about their further-study plans, as features for the magazine",
+            "a meeting with experts from Aalto University's satellite laboratory"
           ]
         },
         {
-          "type": "lista",
+          "type": "kortit",
           "id": "next",
-          "title": "What to do next",
-          "ordered": true,
-          "items": [
-            "Open the Flight Plan and read the essential question of each lesson. It is the question that lesson helps you answer.",
-            "Start with lesson 1, Welcome to the Space Camp. You explore the history of space exploration, meet the four Mission Projects and write a short introduction of yourself for your American partners.",
-            "Think about which kind of problem you would like to work on. You choose your Mission Project in lesson 6."
+          "title": "Where to start",
+          "lead": "Read the questions first, then try a real lesson.",
+          "cards": [
+            {
+              "title": "Flight Plan",
+              "text": "All 16 lessons in order, each with the question it helps you answer.",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 1 · Welcome to the Space Camp",
+              "text": "How can space science change life on Earth? Start here.",
+              "href": "transatlantic-lesson-1.html"
+            },
+            {
+              "title": "Lesson 2 · Living Beyond Earth",
+              "text": "Compare Earth, the Moon and Mars, then test how insulation keeps a habitat warm.",
+              "href": "transatlantic-lesson-2.html"
+            },
+            {
+              "title": "Mission Projects",
+              "text": "Look at the twelve project questions and think about which one you would pick in lesson 6.",
+              "href": "transatlantic-mission-projects.html"
+            }
           ]
         }
       ]
@@ -175,14 +231,15 @@
       "file": "transatlantic-flight-plan.html",
       "nav": "Flight Plan",
       "title": "Flight Plan",
-      "lead": "All 16 lessons in order, each starting from one essential question. The lesson pages open here as they are finished.",
+      "lead": "Sixteen lessons, each built around one question you can answer by the end of it. Lessons open here as they are finished.",
       "blocks": [
         {
           "type": "kuva",
           "id": "flight-path",
           "file": "flight-plan.svg",
           "alt": "A winding dotted path with four stops. Stop I is Discover, lessons 1 to 5. Stop II is Design, lessons 6 to 9. Stop III is Innovate, lessons 10 to 12. Stop IV is Publish, lessons 13 to 16, and ends the path with a highlighted circle.",
-          "caption": "The flight plan in four phases, 16 lessons. Each phase ends with something you can show."
+          "caption": "The flight plan in four phases, 16 lessons. Each phase ends with something you can show.",
+          "size": "medium"
         },
         {
           "type": "kortit",
@@ -192,7 +249,8 @@
           "cards": [
             {
               "title": "Lesson 1 · Welcome to the Space Camp",
-              "text": "Essential question: How can space science change life on Earth?"
+              "text": "Essential question: How can space science change life on Earth?",
+              "href": "transatlantic-lesson-1.html"
             },
             {
               "title": "Lesson 2 · Living Beyond Earth",
@@ -201,15 +259,18 @@
             },
             {
               "title": "Lesson 3 · Satellites: Eyes in the Sky",
-              "text": "Essential question: How can satellites help us understand our planet?"
+              "text": "Essential question: How can satellites help us understand our planet?",
+              "href": "transatlantic-lesson-3.html"
             },
             {
               "title": "Lesson 4 · Meet Your Transatlantic Team",
-              "text": "Essential question: What can we achieve together that we could not achieve alone?"
+              "text": "Essential question: What can we achieve together that we could not achieve alone?",
+              "href": "transatlantic-lesson-4.html"
             },
             {
               "title": "Lesson 5 · Engineering Toolkit",
-              "text": "Essential question: How do engineers turn ideas into working systems?"
+              "text": "Essential question: How do engineers turn ideas into working systems?",
+              "href": "transatlantic-lesson-5.html"
             }
           ]
         },
@@ -221,11 +282,13 @@
           "cards": [
             {
               "title": "Lesson 6 · Mission Design: From Problem to Solution",
-              "text": "Essential question: How do we turn a real-world problem into a research project?"
+              "text": "Essential question: How do we turn a real-world problem into a research project?",
+              "href": "transatlantic-lesson-6.html"
             },
             {
               "title": "Lesson 7 · Engineering Lab I: Build",
-              "text": "Essential question: How can we turn our design into reality?"
+              "text": "Essential question: How can we turn our design into reality?",
+              "href": "transatlantic-lesson-7.html"
             },
             {
               "title": "Lesson 8 · Engineering Lab II: Test",
@@ -287,7 +350,7 @@
       "file": "transatlantic-mission-projects.html",
       "nav": "Mission Projects",
       "title": "Mission Projects",
-      "lead": "Four missions, twelve project ideas. You choose one project and carry it from a question to a result you can present.",
+      "lead": "Four missions, twelve projects. Pick the one that makes you most curious and take it from a question to a result you can pitch.",
       "blocks": [
         {
           "type": "pikavalikko",
@@ -334,25 +397,26 @@
           "id": "missions-picture",
           "file": "mission-pictograms.svg",
           "alt": "Four pictograms in a grid. A: a dome habitat on the ground with the Moon beside it, labelled Startups. B: a satellite with two solar panels, labelled Satellites. C: a small rover with three wheels, labelled Ground robots. D: a screen showing a rising line graph, labelled AI control.",
-          "caption": "The four missions at a glance: A Moon and Mars startups, B satellites, C ground robots for disaster response, D AI-assisted mission control."
+          "caption": "The four missions at a glance: A Moon and Mars startups, B satellites, C ground robots for disaster response, D AI-assisted mission control.",
+          "size": "small"
         },
         {
           "type": "kortit",
           "id": "mission-a",
           "title": "Mission A · Moon and Mars Startups",
-          "lead": "Develop solutions for future human settlements on the Moon or Mars.",
+          "lead": "Design a home or a vehicle for the Moon or Mars, build a model, test it and pitch it as a company.",
           "cards": [
             {
-              "title": "A1 · Habitat Insulation",
-              "text": "How do material and thickness change how fast a warm container cools?"
+              "title": "A1 · Keep the habitat warm",
+              "text": "How do material and thickness change how fast a warm container cools? Test it, then pitch the best insulation."
             },
             {
-              "title": "A2 · Greenhouse Monitor",
+              "title": "A2 · A greenhouse that looks after itself",
               "text": "How do temperature and light inside a closed box change over a day, and can a simple controller keep them in range?"
             },
             {
-              "title": "A3 · Solar Power Planner",
-              "text": "How does panel angle change power, and how would a settlement need to size its panels on Mars?"
+              "title": "A3 · Power for a Mars settlement",
+              "text": "How does panel angle change power, and how many panels would a settlement need on Mars? You answer the second part with a model and published data."
             }
           ]
         },
@@ -361,24 +425,25 @@
           "id": "fig-habitat",
           "file": "habitat.svg",
           "alt": "Cross-section of a dome-shaped habitat on the Moon or Mars. The dome is a strong pressure shell, and arrows inside show the air pushing outward on it. A thick layer of regolith covers the shell as a radiation shield. Inside are the crew area and tanks and crates for water, oxygen and food. An airlock module on the left is the way in and out, and solar panels stand on the ground to the right.",
-          "caption": "A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Habitat Insulation, is about that heat."
+          "caption": "A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Keep the habitat warm, is about that heat.",
+          "size": "medium"
         },
         {
           "type": "kortit",
           "id": "mission-b",
           "title": "Mission B · Satellite Challenge",
-          "lead": "Develop systems for collecting, analysing or communicating scientific data.",
+          "lead": "Collect, analyse or send scientific data, the way a satellite does.",
           "cards": [
             {
-              "title": "B1 · Atmosphere Sensor Stack",
-              "text": "How do temperature and pressure change with height in a building or on a hill, and what does a payload need to record it?"
+              "title": "B1 · Send a sensor up the hill",
+              "text": "How does air pressure change with height in a building or on a hill, and how small a change can your sensor detect? What does a payload need to record it?"
             },
             {
-              "title": "B2 · Satellite Data Visualiser",
-              "text": "What does open satellite data show about one environmental change, and how reliable is a graph of it?"
+              "title": "B2 · Finland and Florida from space",
+              "text": "Compare open satellite data of snow and forests in Finland with hurricanes and the coast in Florida. Pick one measurable quantity for each place, such as snow-cover days in Finland or sea-surface temperature in Florida, and ask how reliable your graph is. Pluris Academy, our partner school in Orlando, suggested this project."
             },
             {
-              "title": "B3 · Satellite Frame",
+              "title": "B3 · The strongest satellite frame",
               "text": "Which frame design is strongest for its mass within a size limit?"
             }
           ]
@@ -387,18 +452,18 @@
           "type": "kortit",
           "id": "mission-c",
           "title": "Mission C · Disaster Response with Ground Robots and Simulations",
-          "lead": "Explore how robots can support disaster response, using only safe tools: ground robots, simulations and small-scale models.",
+          "lead": "Find out how robots could help after a disaster, using ground robots, simulations and small models.",
           "cards": [
             {
-              "title": "C1 · Obstacle-Avoiding Rover",
+              "title": "C1 · A rover that dodges obstacles",
               "text": "How reliably can a slow rover detect and avoid obstacles in a model disaster area?"
             },
             {
-              "title": "C2 · Disaster Map Simulation",
-              "text": "How should a searching vehicle move to map an area quickly?"
+              "title": "C2 · Map a disaster area",
+              "text": "Which search route maps an area in the fewest steps? Compare routes in a simulation."
             },
             {
-              "title": "C3 · Delivery Cart",
+              "title": "C3 · Deliver the load",
               "text": "Can a line-following cart deliver a small load reliably on a model route?"
             }
           ]
@@ -407,44 +472,44 @@
           "type": "kortit",
           "id": "mission-d",
           "title": "Mission D · AI-Assisted Mission Control",
-          "lead": "Explore automation and artificial intelligence in monitoring technical systems. Automation follows fixed rules a person wrote. An AI-assisted method learns or searches from data. In every project you check what the system decides and claims.",
+          "lead": "Let automation and artificial intelligence watch a technical system, and check what they decide and claim. Automation follows fixed rules a person wrote. An AI-assisted method learns or searches from data.",
           "cards": [
             {
-              "title": "D1 · Anomaly Detector",
+              "title": "D1 · Catch the faulty sensor",
               "text": "When does a simple rule or a learned threshold detect a sensor problem, and when does it raise false alarms?"
             },
             {
-              "title": "D2 · Mission Control Dashboard",
-              "text": "What does an operator need on one screen to make a safe decision fast?"
+              "title": "D2 · The screen mission control needs",
+              "text": "What does an operator need on one screen to make the right decision within a time limit? Test it and count errors and seconds."
             },
             {
               "title": "D3 · Rules or AI?",
-              "text": "Does a rule-based or an AI-assisted method allocate scarce resources better in a scenario?"
+              "text": "Does a rule-based or an AI-assisted method allocate scarce resources with less waste in a scenario? Choose a measure, such as the amount left unused."
             }
           ]
         },
         {
           "type": "kortit",
           "id": "possible",
-          "title": "Possible projects (?)",
-          "lead": "Two ideas on top of the twelve core projects. They are possibilities, not part of the course. Nothing in the course or its assessment depends on them, and nothing here promises a place, a team or a date.",
+          "title": "Beyond the course",
+          "lead": "Two places to take your project further.",
           "cards": [
             {
-              "title": "Astro Pi (?)",
-              "text": "A programme run by ESA Education with the Raspberry Pi Foundation, in which young people write Python programs that run on Raspberry Pi computers on the International Space Station. Its two missions are called Mission Zero and Mission Space Lab. In this course it connects to Mission B: reading sensors and handling data."
+              "title": "Astro Pi",
+              "text": "A programme run by ESA Education with the Raspberry Pi Foundation, in which young people write Python programs that run on Raspberry Pi computers on the International Space Station. Its two missions are Mission Zero and Mission Space Lab. It connects to Mission B: reading sensors and handling data."
             },
             {
-              "title": "CanSat (?)",
-              "text": "A project in which a team builds a satellite the size of a drink can. It stays a question mark: the course does not build a CanSat. It connects to Mission B: B1 is a payload that records data indoors, and a team could carry that idea further after the 16 lessons."
+              "title": "CanSat",
+              "text": "A CanSat is a model satellite the size of a drink can. Project B1 prepares the idea: a payload that records data. After the course your team can continue to the CanSat competition (planned)."
             }
           ]
         },
         {
           "type": "teksti",
-          "id": "possible-note",
-          "title": "Before you plan on either",
+          "id": "safe",
+          "title": "What you work with",
           "text": [
-            "Who may take part, how teams apply, the deadlines and the rules are set by the organisers and can change every year. Read the programme's own page before you plan anything. Dates and rules are not promised here."
+            "You work with ground robots, simulations and small models, using ordinary classroom and makerspace tools. Drone-style mapping problems are studied in simulation. Astro Pi and CanSat go beyond the 16 lessons; their organisers set who may take part and when, so check the programme pages below."
           ]
         },
         {
@@ -480,16 +545,6 @@
             "Optional advanced extension",
             "Entrepreneurship connection",
             "Science magazine connection"
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "safe",
-          "title": "Safety and limits",
-          "text": [
-            "Your projects use ordinary classroom and Makerspace tools. No drones are built, programmed or flown in this course, and no rocket or launch is part of any lesson. Drone-style problems such as mapping and delivery are studied in simulation.",
-            "Which materials and equipment are available depends on your school. Nothing on this page promises a particular device. Your teacher tells you what you can use.",
-            "Mission B is about sensors and data. If a CanSat team and a competition become possible later (?), they continue after the 16 lessons. Nothing in the course or its assessment depends on one."
           ]
         },
         {
@@ -550,7 +605,8 @@
           "id": "books-picture",
           "file": "book-club.svg",
           "alt": "Four books of different heights standing in a row, with stars above them. The caption in the picture reads Read, Discuss, Imagine.",
-          "caption": "Space Literature Book Club: read one book together, then discuss it and imagine what comes next."
+          "caption": "Space Literature Book Club: read one book together, then discuss it and imagine what comes next.",
+          "size": "small"
         },
         {
           "type": "kortit",
@@ -666,453 +722,6 @@
             {
               "title": "Mission Control",
               "href": "TSC.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "transatlantic-lesson-2.html",
-      "nav": "Lesson 2",
-      "title": "Lesson 2 · Living Beyond Earth",
-      "lead": "What would humans need to survive on the Moon or Mars? Compare three worlds, find out what a body needs and learn how insulation works.",
-      "blocks": [
-        {
-          "type": "kuva",
-          "id": "worlds",
-          "file": "three-worlds.svg",
-          "alt": "Three circles drawn to scale: Earth is the largest, Mars about half as wide as Earth and the Moon about a quarter. Under each, its surface gravity: 9.81 metres per second squared on Earth, 1.62 on the Moon and 3.71 on Mars.",
-          "caption": "Figure 1. The three places you compare today, drawn to the same scale. The radii are $6371\\,\\text{km}$ (Earth), $1737\\,\\text{km}$ (Moon) and $3390\\,\\text{km}$ (Mars). Source: NASA planetary fact sheets."
-        },
-        {
-          "type": "teksti",
-          "id": "question",
-          "title": "Essential question",
-          "text": [
-            "What would humans need to survive on the Moon or Mars?",
-            "Today you compare three places, find out what a human body needs, and learn how heat moves, so that you can design a habitat that keeps people alive. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $40\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The experiment and the habitat challenge come next, in the second part of this lesson page."
-          ]
-        },
-        {
-          "type": "lista",
-          "id": "activities",
-          "title": "Today's activities",
-          "lead": "Input · $20\\,\\text{min}$. Your task for this part: answer one question in three sentences.",
-          "ordered": true,
-          "items": [
-            "Explore the comparison table below and press the buttons to compare worlds ($8\\,\\text{min}$).",
-            "Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
-            "Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
-            "Choose one question from “Choose a question” at the end. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
-          ]
-        },
-        {
-          "type": "lista",
-          "id": "objectives",
-          "title": "Learning objectives",
-          "lead": "By the end of this part you can:",
-          "items": [
-            "compare Earth, the Moon and Mars using gravity, air pressure, temperature and radiation, with numbers and units;",
-            "explain what a human needs to survive and which of these needs a habitat must provide;",
-            "name three ways heat moves and say which one insulation slows down;",
-            "describe an environment and justify a design decision in English, using comparing sentences."
-          ]
-        },
-        {
-          "type": "lista",
-          "id": "concepts",
-          "title": "Key concepts",
-          "lead": "Five ideas carry the lesson.",
-          "items": [
-            "Gravity sets your weight, not your mass.",
-            "Air pressure is a force on each square metre; a habitat has to hold its air in.",
-            "Radiation can harm cells; air, water and soil shield you.",
-            "Life support supplies air, water, food and a safe temperature.",
-            "Heat moves from hot to cold by conduction, convection or radiation."
-          ]
-        },
-        {
-          "type": "taulukko",
-          "id": "vocabulary",
-          "title": "Key vocabulary",
-          "caption": "Key words of the lesson with a meaning and an example sentence",
-          "head": [
-            "Word",
-            "What it means",
-            "Example"
-          ],
-          "rows": [
-            [
-              "atmosphere",
-              "the layer of gas around a planet",
-              "Mars has a thin atmosphere of carbon dioxide."
-            ],
-            [
-              "weight",
-              "the force of gravity on a body, in newtons",
-              "Your weight changes on the Moon, but your mass does not."
-            ],
-            [
-              "vacuum",
-              "space with almost no matter in it",
-              "There is almost a vacuum on the Moon's surface."
-            ],
-            [
-              "dose",
-              "how much radiation the body takes in; measured in sieverts (Sv)",
-              "The astronauts' dose is checked every day."
-            ],
-            [
-              "shielding",
-              "material that blocks radiation",
-              "Soil on the roof can work as shielding."
-            ],
-            [
-              "regolith",
-              "loose dust and broken rock on the surface of the Moon or Mars",
-              "Regolith could cover a habitat as shielding."
-            ],
-            [
-              "insulation",
-              "material that slows the flow of heat",
-              "Thick insulation keeps the habitat warm at night."
-            ],
-            [
-              "conduction",
-              "heat moving through touching matter",
-              "Heat leaves the cup by conduction through its wall."
-            ],
-            [
-              "convection",
-              "heat carried by a moving gas or liquid",
-              "Warm air rises by convection."
-            ]
-          ]
-        },
-        {
-          "type": "vertailu",
-          "id": "compare",
-          "title": "Earth, Moon and Mars compared",
-          "lead": "Which difference would be hardest for a habitat to handle? Look for it. The bars show each value as a share of the largest one in its row; the buttons show or hide a world.",
-          "head": [
-            "Earth",
-            "Moon",
-            "Mars"
-          ],
-          "rows": [
-            {
-              "label": "Surface gravity",
-              "cells": [
-                {
-                  "t": "$9.81\\,\\text{m/s}^2$",
-                  "rel": 1
-                },
-                {
-                  "t": "$1.62\\,\\text{m/s}^2$",
-                  "rel": 0.165
-                },
-                {
-                  "t": "$3.71\\,\\text{m/s}^2$",
-                  "rel": 0.378
-                }
-              ]
-            },
-            {
-              "label": "Air pressure at the surface",
-              "cells": [
-                {
-                  "t": "$101\\,\\text{kPa}$",
-                  "rel": 1
-                },
-                {
-                  "t": "$3\\cdot10^{-10}\\,\\text{Pa}$ (night)",
-                  "rel": 0
-                },
-                {
-                  "t": "$636\\,\\text{Pa}$",
-                  "rel": 0.0063
-                }
-              ]
-            },
-            {
-              "label": "Air",
-              "cells": [
-                "$78\\,\\%$ nitrogen, $21\\,\\%$ oxygen",
-                "almost none (a vacuum)",
-                "$95\\,\\%$ carbon dioxide, $0.16\\,\\%$ oxygen"
-              ]
-            },
-            {
-              "label": "Temperature",
-              "cells": [
-                "average $15\\,{}^\\circ\\text{C}$",
-                "equator: $-178\\,{}^\\circ\\text{C}$ to $117\\,{}^\\circ\\text{C}$",
-                "average $-59\\,{}^\\circ\\text{C}$"
-              ]
-            },
-            {
-              "label": "One day (sunrise to sunrise)",
-              "cells": [
-                "$24\\,\\text{h}$",
-                "$29.5$ Earth days",
-                "$24.7\\,\\text{h}$"
-              ]
-            },
-            {
-              "label": "Radiation dose",
-              "cells": [
-                {
-                  "t": "about $0.016\\,\\text{mSv/day}$ (all sources)",
-                  "rel": 0.012
-                },
-                {
-                  "t": "about $1.4\\,\\text{mSv/day}$",
-                  "rel": 1
-                },
-                {
-                  "t": "about $0.64\\,\\text{mSv/day}$",
-                  "rel": 0.467
-                }
-              ]
-            }
-          ],
-          "note": "Values from NASA's planetary fact sheets, rounded (gravity of Mars: the course value). The dose rates are indicative only: they come from different instruments in different years, and the Earth figure is a person's dose in Finland from all sources, mostly radon and medical examinations, so it does not measure radiation from space. Sources are listed at the end of the page."
-        },
-        {
-          "type": "teksti",
-          "id": "weight",
-          "title": "Weight changes, mass does not",
-          "text": [
-            "Your mass is the amount of matter in you, and it is the same everywhere. Your weight is the force of gravity on you. It depends on the world you stand on: $W = mg$, where $W$ is the weight in newtons, $m$ is the mass in kilograms and $g$ is the gravitational acceleration of that world.",
-            "For a person with $m = 70\\,\\text{kg}$, the weight on Mars is:",
-            "$$\\begin{aligned}W_\\text{Mars} &= m g_\\text{Mars}\\\\ &= 70\\,\\text{kg}\\cdot 3.71\\,\\text{m/s}^2\\\\ &= 260\\,\\text{N}\\end{aligned}$$",
-            "On Earth the same person weighs $687\\,\\text{N}$ and on the Moon $113\\,\\text{N}$. A jump would carry you much higher on the Moon, but your muscles and bones would also carry much less load. That is one reason scientists study how long stays in weak gravity affect the human body: for the Moon and Mars, this is not yet known."
-          ]
-        },
-        {
-          "type": "kuva",
-          "id": "fig-weight",
-          "file": "weight-70kg.svg",
-          "alt": "Bar chart of the weight of a person with a mass of 70 kilograms: 687 newtons on Earth, 260 newtons on Mars and 113 newtons on the Moon.",
-          "caption": "Figure 2. The weight of a person with a mass of $70\\,\\text{kg}$ on the three worlds. Bar length is proportional to the weight."
-        },
-        {
-          "type": "kortit",
-          "id": "needs",
-          "title": "What a human needs",
-          "lead": "Most items on this list are something a habitat or a suit has to supply. The air and water values are NASA planning figures for the International Space Station.",
-          "cards": [
-            {
-              "title": "Air",
-              "text": "A person uses about $0.8\\,\\text{kg}$ of oxygen a day and breathes out carbon dioxide, which must be removed. The air must also have enough pressure."
-            },
-            {
-              "title": "Water",
-              "text": "About $2.5\\,\\text{L}$ to drink every day, and about $3.5\\,\\text{L}$ to $4\\,\\text{L}$ in all for food, washing and cleaning. A base must recycle most of it."
-            },
-            {
-              "title": "Food and energy",
-              "text": "Food gives the body energy. The base needs electricity too, for pumps, lights, heating and computers."
-            },
-            {
-              "title": "A safe temperature",
-              "text": "The body works only in a narrow range. The habitat has to keep heat in at night and get rid of it by day."
-            },
-            {
-              "title": "Protection from radiation",
-              "text": "Radiation damages cells. Shielding lowers the dose."
-            },
-            {
-              "title": "Gravity",
-              "text": "Bones and muscles weaken in weightlessness. What the weak gravity of the Moon or Mars does over months is not yet known."
-            }
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "pressure",
-          "title": "Why a habitat has to be strong",
-          "text": [
-            "Think of one square metre of the wall of a habitat on the Moon. Inside, the air pushes outward with the pressure of about $101\\,\\text{kPa}$. Outside, there is almost a vacuum, so almost nothing pushes back. Pressure is force per area, $p = F/A$, so the net force on the wall is:",
-            "$$\\begin{aligned}F &= pA\\\\ &= 101\\,000\\,\\text{Pa}\\cdot 1\\,\\text{m}^2\\\\ &\\approx 1.0\\cdot10^{5}\\,\\text{N}\\end{aligned}$$",
-            "This is the weight of about $10\\,\\text{t}$ on Earth, on every square metre. The wall must not break, leak or crack, and engineers can lower the pressure only partly: people need enough oxygen, and in air rich in oxygen things catch fire easily, so a habitat still keeps tens of kilopascals inside."
-          ]
-        },
-        {
-          "type": "kuva",
-          "id": "fig-pressure",
-          "file": "habitat-pressure.svg",
-          "alt": "A dome-shaped habitat on the surface of the Moon. Arrows point outward from the air inside the dome, which has a pressure of about 101 kilopascals. Outside, the pressure is about zero. The net force on one square metre of the wall is about 100 000 newtons.",
-          "caption": "Figure 3. A model of a habitat dome on the Moon (schematic). The arrows show the push of the air on the wall. On each square metre of wall the force is about $1.0\\cdot10^{5}\\,\\text{N}$."
-        },
-        {
-          "type": "teksti",
-          "id": "radiation",
-          "title": "Radiation: the shield you cannot see",
-          "text": [
-            "Space is full of fast particles from the Sun and from far away in the galaxy. On Earth, two things protect us from them: the air above us and Earth's magnetic field. The Moon has no air to speak of, and Mars has a very thin atmosphere. Radiation dose is measured in sieverts, and the table shows millisieverts per day: the Moon's surface gets about $1.4\\,\\text{mSv/day}$ and Mars about $0.64\\,\\text{mSv/day}$. The figure for Earth in the table is a person's dose from all sources, mostly radon from the ground and medical examinations. The dose from space at the ground is only a small part of it.",
-            "Engineers have proposed covering a habitat with a layer of regolith as shielding. This is a technological possibility that has been studied in plans and models, but it has not yet been built on the Moon."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "further",
-          "title": "Go further (optional): how much air is above you?",
-          "text": [
-            "Air pressure comes from the weight of the air above, so the mass of air over an area $A$ is $m = pA/g$. For $A = 1\\,\\text{m}^2$:",
-            "$$\\begin{aligned}m_\\text{Earth} &= \\frac{pA}{g}\\\\ &= \\frac{101\\,000\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{9.81\\,\\text{m/s}^2}\\\\ &\\approx 1.0\\cdot10^{4}\\,\\text{kg}\\end{aligned}$$",
-            "$$\\begin{aligned}m_\\text{Mars} &= \\frac{pA}{g}\\\\ &= \\frac{636\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{3.71\\,\\text{m/s}^2}\\\\ &\\approx 1.7\\cdot10^{2}\\,\\text{kg}\\end{aligned}$$",
-            "So there are about $10\\,\\text{t}$ of air above each square metre on Earth, and only about $170\\,\\text{kg}$ on Mars. This is a simple model that treats gravity as the same at every height, but it shows why Mars's sky shields so little."
-          ]
-        },
-        {
-          "type": "taulukko",
-          "id": "certainty",
-          "title": "Go further (optional): how sure are we?",
-          "lead": "A scientist always asks what kind of statement they are reading. Here are five statements from this lesson, labelled by kind.",
-          "caption": "Five statements and the kind of knowledge each one is",
-          "head": [
-            "Statement",
-            "Kind"
-          ],
-          "rows": [
-            [
-              "The surface gravity of the Moon is $1.62\\,\\text{m/s}^2$.",
-              "Established knowledge: measured many times."
-            ],
-            [
-              "The wall of a habitat carries the force $F = pA$.",
-              "Model: a simple rule that fits a simplified situation."
-            ],
-            [
-              "A layer of regolith on a habitat could reduce the dose.",
-              "Technological possibility: studied, not yet built."
-            ],
-            [
-              "Ordinary people will live on Mars in 2040.",
-              "Speculation: nobody can know it now."
-            ],
-            [
-              "A stranded astronaut grows food on Mars and survives alone.",
-              "Science fiction: a story built on real science."
-            ]
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "heat",
-          "title": "How heat moves, and what insulation does",
-          "text": [
-            "Heat is energy that moves from a hotter place to a colder one. There are three ways. In conduction, energy passes between particles that touch. In convection, a moving gas or liquid carries the energy. In thermal radiation, light and infrared carry it, and this works through a vacuum.",
-            "On the Moon there is no air, so there is no convection outside, and the surface exchanges heat with space only by radiation. Through a solid wall, heat moves by conduction. Insulation is a material that conducts heat badly. For a wall with a steady temperature difference, the heat power is:",
-            "$$P = \\frac{kA\\Delta T}{d}$$",
-            "Here $P$ is the heat power through the wall (in $\\text{W}$), $k$ is the thermal conductivity of the material (in $\\text{W}/(\\text{m}\\cdot\\text{K})$), $A$ is the area of the wall, $\\Delta T$ is the temperature difference between inside and outside and $d$ is the thickness of the wall. To lose less heat, choose a material with a small $k$ or make the wall thicker. In the experiment you test this idea with real materials."
-          ]
-        },
-        {
-          "type": "kuva",
-          "id": "fig-heat",
-          "file": "heat-transfer.svg",
-          "alt": "Three small pictures. Conduction: a hot block, a wall and a cold block in a row, with an arrow of heat through them. Convection: a box with air that rises above a hot floor and sinks again in a loop. Thermal radiation: a hot body sends wavy rays across empty space to a cold body.",
-          "caption": "Figure 4. The three ways heat moves (schematic). Conduction needs touching matter, convection needs a moving gas or liquid, and radiation works through a vacuum, so outside on the Moon only conduction and radiation are possible."
-        },
-        {
-          "type": "taulukko",
-          "id": "language",
-          "title": "English for comparing, describing and justifying",
-          "lead": "Use these frames for your three sentences. Change the words in brackets.",
-          "caption": "Sentence frames for comparing, describing and justifying",
-          "head": [
-            "Purpose",
-            "Frame",
-            "Example"
-          ],
-          "rows": [
-            [
-              "Compare",
-              "[A] is [higher / lower / stronger / weaker] than [B]. [A] is only [fraction / percentage] of [B].",
-              "The gravity of Mars is lower than the gravity of Earth. It is only about $38\\,\\%$ of it."
-            ],
-            [
-              "Describe a phenomenon",
-              "When [change], [result], because [reason].",
-              "When the wall is thicker, less heat leaves, because the heat has a longer way to go."
-            ],
-            [
-              "Justify a decision",
-              "We chose [choice] because [reason]. This means [result].",
-              "We chose a round roof because a curved wall carries the pressure evenly, without bending. This means the wall can be thinner."
-            ]
-          ]
-        },
-        {
-          "type": "lista",
-          "id": "discuss",
-          "title": "Choose a question",
-          "lead": "Pick one question. Your three sentences answer it: one compares, one describes and one justifies.",
-          "items": [
-            "Which difference between Earth and the Moon is the hardest for a habitat to handle, and why?",
-            "Mars has a little air and the Moon has almost none. How does that change what a habitat on Mars needs?",
-            "Which need in the list would you solve first if your base had to open in a year? Justify your choice."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "project",
-          "title": "How this lesson feeds your project",
-          "text": [
-            "This is the seed of Mission A. If you choose project A1, Habitat Insulation, you will test how material and thickness change how fast a warm container cools. The graph you make in the experiment can become the first figure of your magazine article. If you read The Martian in the Book Club, the values in the table help you judge how plausible a Mars survival story is."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "next",
-          "title": "Next steps",
-          "text": [
-            "Next comes the second part of this lesson: the insulation experiment, in which you compare three materials with a temperature sensor and make a graph, and the engineering challenge, in which you design a concept for a lunar base or a Mars habitat. Keep your three sentences in your notebook for it."
-          ]
-        },
-        {
-          "type": "linkit",
-          "id": "sources",
-          "title": "Sources",
-          "lead": "Facts and values in this part come from these pages (checked in December 2026). The Moon dose is from the Chang'e-4 lander (Zhang and others, Science Advances, 2020).",
-          "links": [
-            {
-              "title": "NASA Moon fact sheet",
-              "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
-            },
-            {
-              "title": "NASA Mars fact sheet",
-              "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
-            },
-            {
-              "title": "NASA Earth fact sheet",
-              "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
-            },
-            {
-              "title": "NASA: Radiation exposure comparisons with Mars trip calculation (Curiosity RAD)",
-              "url": "https://www.jpl.nasa.gov/images/radiation-exposure-comparisons-with-mars-trip-calculation"
-            },
-            {
-              "title": "DLR: How intense and dangerous is cosmic radiation on the Moon? (Chang'e-4)",
-              "url": "https://www.dlr.de/en/latest/news/2020/03/20200925_how-intense-and-dangerous-is-cosmic-radiation-on-the-moon"
-            },
-            {
-              "title": "Radiation doses in Finland, citing STUK 2018 (Terveyskylä)",
-              "url": "https://www.terveyskyla.fi/en/examinationhub/before-the-examination/information-about-radiation/information-on-radiation-doses-from-examinations"
-            },
-            {
-              "title": "NASA: Environmental Control and Life Support System fact sheet (water)",
-              "url": "https://www.nasa.gov/wp-content/uploads/2020/10/g-281237_eclss_0.pdf"
-            },
-            {
-              "title": "NASA: ECLSS technical brief OCHMO-TB-002 (oxygen and drinking water)",
-              "url": "https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-002-eclss.pdf"
-            },
-            {
-              "title": "Flight Plan: all 16 lessons",
-              "href": "transatlantic-flight-plan.html"
             }
           ]
         }

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c072a330d11f9aa6
+CONTENT-HASH: 355d4ee453391fe6
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] fy2-5-L1-10 Tarkempi lasku — "0,72 kg/l: 1250 MJ" ja "0,78 kg/l: 2031 MJ" näyttävät jakolaskuilta, koska projektissa kaksoispiste on jakomerkki — kirjoita "antaa 1250 MJ" / "antaa 2031 MJ".
 
 ## Checked
-- Delta (L3-04 d solution: fy2-5-open-exercises-L3-1280-6 opened; the pellet mass, 3313,5 kg, and the difference row 4023,5 kg - 3313,5 kg = 710,0 kg now agree; rows align at =, units upright, answer and reasonableness blocks intact); the exercise set has no shots folder of its own, so the lesson's current captures of the same page were used.
+- fy2-5-open-exercises-1280-9.png (L1-10 solution: Tarkempi lasku with the new ≈, Vastaus, new Järkevyys block). The changed lines in exercises.json (feedback 1500 MJ, "megajoulea", tynnyri 159 l) read from the diff; layout survived, no clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 291696921cfea191
+CONTENT-HASH: 3f2e828fc2f8483e
 
 ## Blocking
 
 ## Polish
-- solutions.md ~286 — the row $2d = k\lambda$ followed by $\Delta d = \lambda/2$ skips the step "neighbouring fringes differ by one in k"; add a words row or Principle sentence.
+- exercises.json fy7-14-L2-09 — feedback "The result has same order of magnitude" lost its article; write "has the same order of magnitude" (and note it differs from the correct decade only by wording: the 10^-7 vs 10^-6 distinction is the real point).
 
 ## Checked
-- Delta only: the Formula steps now start from the general condition 2nd = (k + 1/2)λ, then fix k, then solve for d; each line follows from the previous.
-- Symbols stay consistent with the Substitution (n_plastic, n_oil, λ_min, λ_max, k' = k - 1 in the Principle).
-- No Finnish subscripts or words in the formulas; the subscripts (c, plastic, oil, coat, out, min, max) are English.
-- The coating condition 1.00/n_c = n_c/n_plastic gives n_c = sqrt(n_plastic) correctly.
-- Language checked: en. Hash 291696921cfea191 at start and end.
+- Delta only: L2-09 distractor changed, one feedback line, solution reasonableness, answers.py.
+- New 10^2 m distractor: 550/(4·1.38)=99.6 read as metres = 9.96e1 m, decade 2; single named slip, feedback repairs it with the unit conversion. Previous border-value polish resolved.
+- Remaining distractors 10^-4 (nm as µm) and 10^-6 (d = λ, 5.5e-7 m) stay clear of the rounding border.
+- Reasonableness now says about a fifth of the wavelength (99.6:550 ≈ 0.18): correct, garbled wording fixed.
+- Language checked: en. Hash 3f2e828fc2f8483e at start and end.

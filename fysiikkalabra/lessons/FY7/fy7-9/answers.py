@@ -48,4 +48,11 @@ h, eV = 6.626e-34, 1.602e-19                           # Planck constant (J·s) 
 # 5G band 3,5 GHz: λ = c / f = 0,08571 m = 8,6 cm; E = h f = 2,3191 · 10⁻²⁴ J
 a["fy7-9-L2-11"] = h * 3.5e9 / eV * 1e6                # E = 1,4476 · 10⁻⁵ eV = 14,476 µeV -> 14 µeV
 # part c): 10 eV / 1,4476 · 10⁻⁵ eV = 6,9 · 10⁵; 1000 eV -> 6,9 · 10⁷. Check: 500 nm light f = 6,0 · 10¹⁴ Hz (171 429 times 3,5 GHz), E = h f = 2,48 eV
+# fy7-9-L1-10 (order of magnitude, multiple choice, no printed key): λ_max = b / T, T = 303...313 K (R1, R2)
+import math
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+ref = b / 310; lo = b / 313; hi = b / 303               # 9,35 / 9,26 / 9,56 µm
+assert decade(lo) == decade(ref) == decade(hi) == -5 and not 2.5 <= mant(ref) < 3.5
+assert decade(b / 37) == -4 and decade(b * 310) == 0 and decade(ref / 1000) == -8   # wrong options: Celsius, b·T, µm read as nm
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
