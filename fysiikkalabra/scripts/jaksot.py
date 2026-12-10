@@ -13,6 +13,11 @@ one is the same work as updating another.
                                    each (ahjo.py, kilparobo.py, lumatutor.py) for what only they have. A unit
                                    without one is written as "pages" (below) and needs no code; a planned unit
                                    has neither.
+  jaksot/<id>/lessons/lesson-NN.json  optional (work queue 71.10a): one page object per file, the same as an entry of
+                                   "pages", appended after jakso.json's own pages in the order of NN (two digits). Its
+                                   "file" is <id>-lesson-<N>.html with N the number of its file name; read() merges
+                                   them, so one lesson is one file and parallel pull requests never share a file. A
+                                   translation has its own <lang>/lessons/.
   jaksot/<id>/kohteet/             one file per item of the unit: a guide, a workshop, a project. A new item is a
                                    new file.
   jaksot/<id>/<lang>/jakso.json    the same in another language, with the same "jakso" header; a language without
@@ -74,8 +79,47 @@ def translations(jid):
     return sorted(p for p in (DIR / jid).glob(f"*/{FILE}"))
 
 
+LESSONS = "lessons"
+LESSON_RE = re.compile(r"lesson-(\d{2})\.json")
+
+
+def lesson_files(f):
+    """[(number, path)] of the page files next to a unit file `f` (jakso.json), in `lessons/`, by number; errors are raised by read()."""
+    d = pathlib.Path(f).parent / LESSONS
+    return sorted(((int(m.group(1)), p) for p in d.glob("*.json") if (m := LESSON_RE.fullmatch(p.name))), key=lambda x: x[0]) if d.is_dir() else []
+
+
+def lesson_problems(f, pages=None):
+    """Why the `lessons/` folder next to unit file `f` cannot be read, as messages: a file not named lesson-NN.json, a page
+    whose `file` is not <unit>-lesson-<N>.html with N the number in its file name (so no number is missing or used twice)."""
+    f = pathlib.Path(f); d = f.parent / LESSONS; out = []
+    if not d.is_dir(): return out
+    for p in sorted(d.iterdir()):
+        if p.is_file() and not LESSON_RE.fullmatch(p.name): out.append(f"{_rel(p)}: a page file of {LESSONS}/ is named lesson-NN.json (two digits)")
+    seen = {}
+    for (n, p), page in zip(lesson_files(f), pages if pages is not None else [json.loads(q.read_text()) for _, q in lesson_files(f)]):
+        want = f"{f.parent.name}-lesson-{n}.html"
+        got = page.get("file") if isinstance(page, dict) else None
+        if got != want: out.append(f"{_rel(p)}: file is {want} (the number of the file name), not {got!r}")
+        if got in seen: out.append(f"{_rel(p)}: the lesson page {got} is also in {_rel(seen[got])}")
+        seen.setdefault(got, p)
+    return out
+
+
+def read(f):
+    """A unit file as data: jakso.json and, after its own pages, the page files of lessons/ next to it by lesson number
+    (work queue 71.10a: one file per lesson page, so parallel lesson pull requests never touch the same file)."""
+    d = json.loads(pathlib.Path(f).read_text())
+    extra = lesson_files(f)
+    pages = [json.loads(p.read_text()) for _, p in extra]
+    probs = lesson_problems(f, pages) if (pathlib.Path(f).parent / LESSONS).is_dir() else []
+    if probs: raise ValueError("; ".join(probs))
+    if extra and isinstance(d, dict) and isinstance(d.get("pages"), list): d["pages"] = d["pages"] + pages
+    return d
+
+
 def load(jid, lang=i18n.SOURCE):
-    return json.loads(data_file(jid, lang).read_text()) if source(jid).is_file() else None
+    return read(data_file(jid, lang)) if source(jid).is_file() else None
 
 
 def pic_file(jid, name, lang=i18n.SOURCE):
@@ -141,7 +185,7 @@ def validate(icons=()):
     errs = []
     for jid in ids():
         where = f"jaksot/{jid}/{FILE}"
-        try: d = json.loads(source(jid).read_text())
+        try: d = read(source(jid))
         except Exception as e: errs.append(f"{where}: {e}"); continue
         h = d.get("jakso")
         if not isinstance(h, dict): errs.append(f'{where}: no "jakso" header'); continue
@@ -157,15 +201,15 @@ def validate(icons=()):
             elif icons and front["icon"] not in icons: errs.append(f"{where}: front.icon {front['icon']!r} is not in module_icons.ICONS")
         for f in translations(jid):
             name = _rel(f)
-            try: t = json.loads(f.read_text())
+            try: t = read(f)
             except Exception as e: errs.append(f"{name}: {e}"); continue
             if f.parent.name not in i18n.languages(): errs.append(f"{name}: {f.parent.name} is not a language of the site")
             if t.get("jakso") != h: errs.append(f"{name}: its header differs from {where}")
             if h.get("status") == "planned" and isinstance(front, dict) and (set(t.get("front", {})) != set(front) or t["front"].get("icon") != front.get("icon")):
                 errs.append(f"{name}: front has the same keys and icon as {where}")
         for p in (DIR / jid).iterdir():
-            if p.is_dir() and p.name not in (ITEMS, PICS) and p.name not in i18n.languages():
-                errs.append(f"jaksot/{jid}/{p.name}/: a unit's folders are {ITEMS}/, {PICS}/ and a language's code")
+            if p.is_dir() and p.name not in (ITEMS, PICS, LESSONS) and p.name not in i18n.languages():
+                errs.append(f"jaksot/{jid}/{p.name}/: a unit's folders are {ITEMS}/, {PICS}/, {LESSONS}/ and a language's code")
         errs += validate_pages(jid)
     return errs
 
@@ -755,7 +799,9 @@ def _stage_problems(pw, p):
 
 def validate_pages(jid, taken=()):
     """Errors in a generic unit's pages and items. taken: the site's other page names, which a unit may not reuse."""
-    d = json.loads(source(jid).read_text()); where = f"jaksot/{jid}/{FILE}"; errs = []
+    where = f"jaksot/{jid}/{FILE}"; errs = []
+    try: d = read(source(jid))
+    except Exception as e: return [f"{where}: {e}"]
     if not generic(d): return errs
     course = d["jakso"].get("course")
     if not course:
@@ -843,7 +889,7 @@ def validate_pages(jid, taken=()):
         if not (x.get("title") and x.get("text")): errs.append(f"{name}: title and text")
         if x.get("status") not in ITEM_STATUSES: errs.append(f"{name}: status is one of {ITEM_STATUSES}")
     for f in translations(jid):
-        name = _rel(f); t = json.loads(f.read_text())
+        name = _rel(f); t = read(f)
         errs += [f"{name}: differs from {where} at {p}" for p in shape_diff(d, t)]
         if generic(t) and len(t["pages"]) == len(d["pages"]):
             def same(x):   # what a translation keeps: files, types, ids, links, icons, chapter references
@@ -856,7 +902,7 @@ def validate_pages(jid, taken=()):
         for g in sorted((f.parent / ITEMS).glob("*.json")) if (f.parent / ITEMS).is_dir() else []:
             src = item_dir(jid) / g.name
             if not src.is_file(): errs.append(f"{_rel(g)}: no such item in jaksot/{jid}/{ITEMS}/"); continue
-            a, b = json.loads(src.read_text()), json.loads(g.read_text())
+            a, b = read(src), read(g)
             if set(a) != set(b) or any(a.get(k) != b.get(k) for k in ("id", "status", "order")): errs.append(f"{_rel(g)}: id, status and order stay as in the Finnish file")
     return errs
 
