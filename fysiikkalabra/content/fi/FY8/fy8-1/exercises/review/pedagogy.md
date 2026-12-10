@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 30e34ca50690ea4b
-SCOPE: delta md-paragraphs,numbers,reflow,typography from c55461f4fa2a8ea8 base 64d4935
+CONTENT-HASH: 71e5a2e80bf99d92
+SCOPE: delta added-exercise from 30e34ca50690ea4b base 80871a5bf658
 
 ## Blocking
 (none)
 
 ## Polish
-- solutions.md fy8-1-L1-01 vs L1-07 — the Kaava step is now basic laws then derived formula; in L1-07 the a)/b) labels sit inside one aligned block, which reads well; keep this form for later two-part tasks.
-- fy8-1-L2-10 (carried from the earlier report) — a) and b) still overlap; ask d) for one observation from a) and one from c).
+- fy8-1-L2-11 — the two-step task (E = hc/λ, then N = P/E) sits at the easy end of level 2 and is close to L2-02 (laser power to photon rate); fine, but the mental estimate is its own value: keep "Arvioi ensin päässä".
 
 ## Checked
-- Every changed Kaava starts from the basic law (E = hf, c = fλ, hf = W + Ek,max, P = IA) and ends in the symbolic form that the Sijoitus step substitutes into; numbers, answers and tolerances are untouched.
-- Aligned Kaava blocks render one equation per row with signs aligned (open-solution captures L1 part 1, L2 task 1-23, L3 part 10); nothing clipped.
-- Split model answers (L1-06, L1-08, L3 kvanttisaanto, L3 kolmen lähteen, L2-10 d) keep the Vastaus/Järkevyys boxes intact on the page; the second paragraph carries the explanation, no paragraph over about 120 words.
-- Finnish of the new sentences is correct; no plain unit outside LaTeX.
-- Method: delta; diff and captures read, no lesson file opened.
+- Level 2 fits: authentic context (sunlight, 700 W/m2), two connected steps, a power-per-photon idea the lesson prepares; does not repeat the worked example (threshold/stopping voltage).
+- Numbers: E = 3,61e-19 J (2,25 eV), N = 1,94e21 1/s, 1,9 < 3 so 10^21; each distractor (eV not converted 10^3, per cm2 10^17, nm as 10^-6 m 10^24) reproduces its stated value.
+- Reasons are misconception-based (N = P, N = P·E, eV in W/eV) and each feedback names the unit error.
+- Solution: assumptions, symbolic formula, mental estimate, exact calculation, range check, mmol comparison; followable step by step.
+- Finnish correct; question is the last sentence.
+- Mix of kinds: first model/reasoning order-of-magnitude task in the set, adds variety.
+- Method: delta; packet only.

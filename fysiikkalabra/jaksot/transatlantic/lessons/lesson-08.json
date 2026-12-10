@@ -1,0 +1,894 @@
+{
+ "file": "transatlantic-lesson-8.html",
+ "nav": "Lesson 8",
+ "title": "Lesson 8 · Engineering Lab II: Test",
+ "lead": "Does our solution actually work? Test your prototype fairly, repeat the measurement, record every failure and send a short update to your partner team.",
+ "blocks": [
+  {
+   "type": "teksti",
+   "id": "question",
+   "title": "Essential question",
+   "text": [
+    "Does our solution actually work?"
+   ],
+   "class": "jk-why"
+  },
+  {
+   "type": "kuva",
+   "id": "fig-repeat",
+   "file": "l08-repeat-readings.svg",
+   "size": "small",
+   "alt": "A number line of temperature from 20.5 to 23 degrees Celsius with five pink dots at 21.0, 21.5, 21.5, 22.0 and 22.5. A bracket over the dots is labelled range 1.5 kelvin, and a dashed line at 21.7 is labelled mean 21.7 degrees Celsius.",
+   "caption": "Figure 1. Five repeated readings of the same thing. The mean is the middle of the dots and the range is how far they spread. The graph is drawn for this course; the readings are example values."
+  },
+  {
+   "type": "lista",
+   "id": "objectives",
+   "title": "Learning objectives",
+   "items": [
+    "plan a fair test of your prototype: one thing changed, everything else kept the same, and a pass criterion set before you start;",
+    "repeat a measurement and give its mean and its range, with units;",
+    "record what happens, including every failure, in a test table;",
+    "write a short project update in English and ask your partner team one question."
+   ],
+   "lead": "By the end of this lesson you can:"
+  },
+  {
+   "type": "kappale",
+   "id": "question-2",
+   "text": "Today your team tests the prototype you built in Lesson 7. The lesson takes $75\\,\\text{min}$: $10\\,\\text{min}$ of input (this part of the page), then $55\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. A test that fails is not a bad result. It tells you what to improve, and engineers write failures down just as carefully as successes."
+  },
+  {
+   "type": "lista",
+   "id": "activities",
+   "title": "Today's activities",
+   "items": [
+    "Read what makes a test fair and why you repeat a measurement ($5\\,\\text{min}$).",
+    "Read how NASA tested a parachute, and look at the test plan and the test table ($5\\,\\text{min}$)."
+   ],
+   "lead": "Input · $10\\,\\text{min}$. Your task for this part: decide what your team will change in its test and what it will keep the same.",
+   "ordered": true,
+   "class": "jk-phases",
+   "list_class": "jk-strip"
+  },
+  {
+   "type": "lista",
+   "id": "concepts",
+   "title": "Key concepts",
+   "items": [
+    "A fair test changes one thing and keeps everything else the same.",
+    "One reading can be wrong by chance. Repeat the test at least five times and give the mean and the range.",
+    "The mean is the sum of the readings divided by how many there are. The range is the largest reading minus the smallest.",
+    "A measuring tool cannot show a change smaller than its resolution.",
+    "A pass criterion is written before the test, so the result cannot change it.",
+    "A failure is data. Record what happened, when and what you changed."
+   ],
+   "lead": "Six ideas carry the lesson.",
+   "open": false
+  },
+  {
+   "type": "taulukko",
+   "id": "vocabulary",
+   "title": "Key vocabulary",
+   "caption": "Key words of the lesson with a meaning and an example sentence",
+   "head": [
+    "Word",
+    "What it means",
+    "Example"
+   ],
+   "rows": [
+    [
+     "test",
+     "a trial that shows whether something works",
+     "We test whether the rover climbs the ramp."
+    ],
+    [
+     "fair test",
+     "a test where only one thing is changed",
+     "The cups must hold the same amount of water."
+    ],
+    [
+     "variable",
+     "a quantity that can change in a test",
+     "The material is the variable we change."
+    ],
+    [
+     "repeat",
+     "to do the same test again in the same way",
+     "We repeat the test five times."
+    ],
+    [
+     "reading",
+     "one value from a measurement",
+     "The first reading was $21.5\\,{}^\\circ\\text{C}$."
+    ],
+    [
+     "mean",
+     "the sum of the readings divided by their number",
+     "The mean of the five readings is $21.7\\,{}^\\circ\\text{C}$."
+    ],
+    [
+     "range",
+     "the largest reading minus the smallest",
+     "The range is $1.5\\,\\text{K}$."
+    ],
+    [
+     "resolution",
+     "the smallest change a tool can show",
+     "The thermometer has a resolution of $1\\,\\text{K}$."
+    ],
+    [
+     "repeatable",
+     "giving nearly the same result each time",
+     "The test is repeatable: the range is small."
+    ],
+    [
+     "pass criterion",
+     "the result that counts as success, written before the test",
+     "The rover passes if it reaches the top in under $10\\,\\text{s}$."
+    ],
+    [
+     "failure",
+     "a try in which something does not work",
+     "Failure: the wheel slipped on the ramp."
+    ],
+    [
+     "margin",
+     "the extra strength or safety above what is expected to be needed",
+     "The parachute was tested with a large margin."
+    ]
+   ],
+   "open": false
+  },
+  {
+   "type": "teksti",
+   "id": "fair",
+   "title": "What makes a test fair?",
+   "text": [
+    "A test asks: does the prototype do what we want? To answer it you change one thing, the variable, and watch what happens to one result. Everything else stays the same. If two prototypes are tested on different ramps, with different batteries, you do not know which difference caused the result.",
+    "Before you start, write down what you change, what you keep the same and what you measure. In Lesson 2 you did this when you compared three materials with the same amount of warm water."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "repeat",
+   "title": "Why repeat, and what to report",
+   "text": [
+    "One reading can be wrong: a hand shakes, a wire moves, the timer starts late. So repeat the test at least five times in the same way. Figure 1 shows five readings of one temperature. The mean tells you the middle, and the range tells you how far the readings spread. A small range means the test is repeatable."
+   ]
+  },
+  {
+   "type": "kappale",
+   "id": "mean-f",
+   "text": "$$x_\\text{mean}=\\frac{x_1+x_2+\\dots+x_n}{n}$$"
+  },
+  {
+   "type": "kappale",
+   "id": "range-f",
+   "text": "$$\\text{range}=x_\\text{max}-x_\\text{min}$$"
+  },
+  {
+   "type": "kappale",
+   "id": "mean-2",
+   "text": "Here $x_1,\\dots,x_n$ are the $n$ readings, $x_\\text{max}$ is the largest and $x_\\text{min}$ the smallest. For Figure 1 the sum is $108.5\\,{}^\\circ\\text{C}$ and $n=5$, so $x_\\text{mean}=21.7\\,{}^\\circ\\text{C}$. The largest reading is $22.5\\,{}^\\circ\\text{C}$ and the smallest $21.0\\,{}^\\circ\\text{C}$, so the range is $1.5\\,\\text{K}$."
+  },
+  {
+   "type": "teksti",
+   "id": "resolution",
+   "title": "Can your tool see the change?",
+   "text": [
+    "Every tool has a resolution. A thermometer with marks every $1\\,\\text{K}$ cannot show that one design is $0.2\\,\\text{K}$ warmer than another. Before you test, check that the change you expect is larger than the resolution and larger than the range of your repeated readings. If it is not, the test cannot tell the designs apart. Make the change bigger, or choose a better tool."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "nasa",
+   "title": "Example: a parachute for Mars",
+   "text": [
+    "Before Perseverance landed on Mars, NASA tested the parachute design in the air over Earth. NASA flew a series of test flights that carried a parachute on a sounding rocket and opened it at high speed. On the third and final flight, on 7 September 2018, the parachute opened at a height of $38\\,\\text{km}$ and at Mach $1.8$, and it filled in about $0.4\\,\\text{s}$. It survived a load that NASA reports as about $85\\,\\%$ higher than the load expected at Mars. Testing above what you expect to need gives a margin: if the test is harder than the real job, a pass means more."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "template",
+   "title": "Test plan",
+   "caption": "One table for the whole test. Fill every row except Result before you start.",
+   "head": [
+    "Row",
+    "What to write"
+   ],
+   "rows": [
+    [
+     "Question",
+     "What do we want to know? (one sentence)"
+    ],
+    [
+     "What we change",
+     "The one variable (for example the material, the angle, the light). If you test one prototype against a criterion, write the condition you vary, such as the load, or “nothing, we only repeat”"
+    ],
+    [
+     "What we keep the same",
+     "Three things (for example the amount of water, the ramp, the battery)"
+    ],
+    [
+     "What we measure",
+     "The quantity, the tool, the unit and the resolution"
+    ],
+    [
+     "How many repeats",
+     "At least $5$"
+    ],
+    [
+     "Pass criterion",
+     "The result that counts as success, with a number and a unit"
+    ],
+    [
+     "Result",
+     "The mean and the range, and pass or not pass"
+    ]
+   ],
+   "lead": "Copy this table into your notebook. It is the only template you need today."
+  },
+  {
+   "type": "taulukko",
+   "id": "language",
+   "title": "English for testing",
+   "caption": "Sentence frames for plans, results and failures",
+   "head": [
+    "Purpose",
+    "Frame"
+   ],
+   "rows": [
+    [
+     "Say what you change",
+     "“We change the …, and we keep the … the same.”"
+    ],
+    [
+     "Compare with what you expected",
+     "“We expected …, but we got … .”"
+    ],
+    [
+     "Describe the spread",
+     "“The readings varied between … and …, so the range is … .”"
+    ],
+    [
+     "Report a failure",
+     "“The test failed when … . We think the cause is … .”"
+    ],
+    [
+     "Ask a partner",
+     "“How did you measure …? Could you tell us what you kept the same?”"
+    ]
+   ],
+   "open": false,
+   "lead": "Use these frames in your table and in your update."
+  },
+  {
+   "type": "lista",
+   "id": "work-activities",
+   "title": "Today's activities, part 2: work",
+   "items": [
+    "Read the safety rules, collect your prototype and tools, and write the test plan ($10\\,\\text{min}$).",
+    "Run the test at least five times and fill the test record ($25\\,\\text{min}$).",
+    "Look at your failures, change one thing and test again ($10\\,\\text{min}$).",
+    "Write the project update for your partner team ($10\\,\\text{min}$)."
+   ],
+   "lead": "Work · $55\\,\\text{min}$. Your task for this part: find out whether your prototype passes the test you wrote before you began.",
+   "ordered": true,
+   "class": "jk-phases",
+   "list_class": "jk-strip"
+  },
+  {
+   "type": "teksti",
+   "id": "predict",
+   "title": "Predict first",
+   "text": [
+    "Before you test, write one sentence in your notebook: “I predict that the prototype will [result], because [reason].” Add the number you expect, for example “the mean time will be about $9\\,\\text{s}$”. A wrong prediction that you can explain teaches you something about your design."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "equipment",
+   "title": "What you need",
+   "items": [
+    "Your prototype or simulation from Lesson 7, and the tools your teacher gives for measuring (for example a thermometer, a stopwatch, a ruler or a multimeter set to volts).",
+    "A notebook for the test plan, the test record and the failure notes.",
+    "A phone or camera to take one picture of the prototype. Take the picture of the object only, with no people in it.",
+    "Your teacher tells you the channel your school uses to share the update with the partner team."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "safety",
+   "title": "Safety first",
+   "items": [
+    "Test only the prototype you built in Lesson 7, with the parts and the supply your teacher gave you: USB or batteries, at most $5\\,\\text{V}$. Never use the mains.",
+    "Disconnect the power before you change a wire. Connect it again only when your partner has checked the wiring.",
+    "If you use water, use warm water only, never boiling, and wipe up spills at once.",
+    "Tests that move, drop or launch something are done where your teacher says, with other people standing clear.",
+    "If a part gets hot, makes a smell or smokes, unplug it and tell your teacher.",
+    "Do not use damaged or swollen batteries, and no lithium cells unless your teacher gives them to you.",
+    "Follow the safety rules of your school. If you are not sure, ask before you start."
+   ],
+   "lead": "Read this before you start a test."
+  },
+  {
+   "type": "teksti",
+   "id": "plan",
+   "title": "Step 1 · Write the plan",
+   "text": [
+    "Fill all rows of the test plan except Result. Check three things before you move on. Do you change only one thing? Is the change you expect bigger than the resolution of your tool? Can another team repeat your test from your table alone? Write the pass criterion now. If you write it after you see the result, it is not a test."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "record",
+   "title": "Test record",
+   "caption": "Empty record of five tries",
+   "head": [
+    "Try",
+    "Reading (with unit)",
+    "What happened, what failed"
+   ],
+   "rows": [
+    [
+     "$1$",
+     "",
+     ""
+    ],
+    [
+     "$2$",
+     "",
+     ""
+    ],
+    [
+     "$3$",
+     "",
+     ""
+    ],
+    [
+     "$4$",
+     "",
+     ""
+    ],
+    [
+     "$5$",
+     "",
+     ""
+    ]
+   ],
+   "lead": "Copy the table into your notebook. Add rows if you do more than five tries."
+  },
+  {
+   "type": "teksti",
+   "id": "run",
+   "title": "Step 2 · Run the test",
+   "text": [
+    "Run the test in the same way every time. Write each reading as soon as you have it, before you do the next try. If something goes wrong in a try, do not delete it: write what happened in the last column. Then work out the mean and the range from your readings and write them in the plan."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "failures",
+   "title": "Failure log",
+   "caption": "Symptom, likely cause and one change for typical failures",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to change (one thing)"
+   ],
+   "rows": [
+    [
+     "The readings jump about",
+     "A loose wire or a moving part",
+     "Fix the wire or hold the part still, then repeat"
+    ],
+    [
+     "Nothing changes in any try",
+     "The tool cannot see the change",
+     "Make the change bigger or use a tool with a finer resolution"
+    ],
+    [
+     "The first try is different from the rest",
+     "The set-up was not ready",
+     "Wait until the prototype is steady, then repeat"
+    ],
+    [
+     "The result depends on who does the test",
+     "The method is not the same each time",
+     "Write the steps in the plan and follow them"
+    ],
+    [
+     "The prototype breaks",
+     "A weak part or too much load",
+     "Write down the load at which it broke. You cannot repeat a broken try, so test a copy or a smaller load. Then strengthen that part"
+    ]
+   ],
+   "open": false,
+   "lead": "Change one thing, test again and write it down. Your failures belong in the report."
+  },
+  {
+   "type": "teksti",
+   "id": "read-result",
+   "title": "Step 3 · What does the result show?",
+   "text": [
+    "Write two or three sentences. Start with the answer to your question, then the evidence from your table, then what you will improve. A frame: “Our prototype [passed / did not pass] the test. The mean was [value with unit] and the range was [value with unit]. The biggest problem was [failure]. Next we will [change].”",
+    "If your range is as large as the difference you wanted to see, say so. You cannot yet tell whether the change helped. Lesson 9 is about this kind of question."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "update",
+   "title": "Step 4 · Project update for your partner team",
+   "text": [
+    "Write three to five sentences and add one picture of your prototype. Say what you built, what you tested, what you found and what failed. End with one question for your partner team, for example how they measured or what they kept the same. A frame: “We built [prototype]. We tested [question] by changing [variable]. The mean was [value] and the range was [value]. One problem was [failure]. How do you [question]?”",
+    "If your teacher has a call with the partner team in this lesson, give the update there. If not, your teacher sends it through the school's channel. This page does not send or save anything; the update stays in your notebook until your teacher shares it."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "further",
+   "title": "Go further (optional)",
+   "items": [
+    "Do the test again with a different value of the variable. Do the two ranges overlap?",
+    "Find the part of your prototype that failed most often and write one sentence on how to make it stronger.",
+    "Ask your teacher whether your partner team can run the same test so that you can compare your results."
+   ],
+   "lead": "If you finish early, choose one.",
+   "open": false
+  },
+  {
+   "type": "teksti",
+   "id": "challenge",
+   "title": "Engineering challenge: a test another team can repeat",
+   "text": [
+    "Give your test plan to a team that did not write it. They run your test from your table only. Their mean and range should be close to yours. If they are not, find out what your table left out: a missing step, a thing that was not kept the same, a tool with the wrong resolution. Fix the table and try again."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "challenge-criteria",
+   "title": "What a good test report shows",
+   "caption": "Criteria for the test report",
+   "head": [
+    "Part",
+    "Good evidence"
+   ],
+   "rows": [
+    [
+     "Plan",
+     "One variable changed, three things kept the same, a pass criterion with a number and a unit"
+    ],
+    [
+     "Data",
+     "At least five readings with units, the mean and the range"
+    ],
+    [
+     "Failures",
+     "Each failure recorded with what happened and one change"
+    ],
+    [
+     "Conclusion",
+     "Pass or not pass, with the mean and the range as evidence"
+    ],
+    [
+     "Update",
+     "Three to five sentences, one picture and one question"
+    ]
+   ],
+   "open": false
+  },
+  {
+   "type": "lista",
+   "id": "challenge-steps",
+   "title": "Challenge steps",
+   "items": [
+    "Swap test plans with another team and run their test without asking questions.",
+    "Compare your mean and range with theirs.",
+    "Write in one sentence what the plan was missing, and correct the plan."
+   ],
+   "lead": "Do this only if your update is finished early; otherwise do it at the start of the next lesson.",
+   "ordered": true
+  },
+  {
+   "type": "teksti",
+   "id": "ex1",
+   "title": "Exercise 1 · Level 1",
+   "text": [
+    "A team times a small rover on a ramp five times. The times are $12.4\\,\\text{s}$, $12.9\\,\\text{s}$, $12.1\\,\\text{s}$, $12.6\\,\\text{s}$ and $12.4\\,\\text{s}$. What are the mean time and the range?"
+   ],
+   "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex1",
+   "summary": "Show solution to exercise 1",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: five times, $12.4$, $12.9$, $12.1$, $12.6$ and $12.4\\,\\text{s}$. Asked: the mean time $t_\\text{mean}$ and the range.",
+      "Principle: the mean is the sum divided by the number of readings, and the range is the largest minus the smallest. No unit conversion is needed. The five times add up to $62.4\\,\\text{s}$."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}t_\\text{mean}&=\\frac{t_1+\\dots+t_5}{5}\\\\&=\\frac{62.4}{5}\\,\\text{s}\\\\&=12.5\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\text{range}&=t_\\text{max}-t_\\text{min}\\\\&=12.9\\,\\text{s}-12.1\\,\\text{s}\\\\&=0.8\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: the mean is $12.5\\,\\text{s}$ and the range is $0.8\\,\\text{s}$. Check: the mean lies between the smallest and the largest reading, and the readings differ by less than $1\\,\\text{s}$, so the result is reasonable."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex2",
+   "title": "Exercise 2 · Level 2",
+   "text": [
+    "A logger reads a sensor with a $10$-bit converter on a $5.00\\,\\text{V}$ range, so the voltage is given in $1023$ steps. The sensor output rises by $10\\,\\text{mV}$ for every $1\\,\\text{K}$. What is the smallest temperature change that the logger can show? Is it enough to see a change of $0.2\\,\\text{K}$?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex2",
+   "summary": "Show solution to exercise 2",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: $U_\\text{ref}=5.00\\,\\text{V}$, $1023$ steps, and a slope of $10\\,\\text{mV}$ per kelvin. Asked: the smallest temperature change $\\Delta\\vartheta$ that one step shows.",
+      "Principle: one step is the whole range divided by the number of steps. Dividing one step by the slope gives the temperature change it stands for. Units: $10\\,\\text{mV}=0.010\\,\\text{V}$."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\Delta\\vartheta&=\\frac{U_\\text{ref}/1023}{0.010\\,\\text{V/K}}\\\\&=\\frac{5.00\\,\\text{V}/1023}{0.010\\,\\text{V/K}}\\\\&=\\frac{0.00489\\,\\text{V}}{0.010\\,\\text{V/K}}\\\\&=0.49\\,\\text{K}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: the smallest change is $0.49\\,\\text{K}$, so a change of $0.2\\,\\text{K}$ is smaller than one step and the logger cannot show it. Check: one step is about $4.9\\,\\text{mV}$, which is about half of $10\\,\\text{mV}$, so about half a kelvin is right."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex3",
+   "title": "Exercise 3 · Level 2",
+   "text": [
+    "A team compares two ways of wrapping a cup of warm water. The wool cup holds $200\\,\\text{mL}$ and stands in the classroom. The foil cup holds $150\\,\\text{mL}$ and stands by the window. The team reads each cup once after $10\\,\\text{min}$. Give three reasons why the test is not fair and say how to repair each one."
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex3",
+   "summary": "Show solution to exercise 3",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Principle: a fair test changes only one variable, here the wrapping, and keeps everything else the same. It also repeats the measurement.",
+      "1. The amounts of water differ ($200\\,\\text{mL}$ and $150\\,\\text{mL}$). A smaller amount cools faster. Repair: use the same amount in both cups.",
+      "2. The places differ (classroom and window). The surroundings are at different temperatures. Repair: put both cups side by side.",
+      "3. Each cup is read only once. One reading can be wrong by chance. Repair: repeat the test at least five times and give the mean and the range.",
+      "Answer: after the repairs only the wrapping differs, so a difference in the result is caused by the wrapping. Check: each repair removes one difference between the cups other than the wrapping."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex4",
+   "title": "Exercise 4 · Level 2",
+   "text": [
+    "In the third test flight, NASA's parachute for Perseverance survived a load of about $300\\,\\text{kN}$ (NASA gives almost $70\\,000\\,\\text{lbf}$, rounded here). NASA reports that this was about $85\\,\\%$ higher than the load expected at Mars. What load did NASA expect at Mars? Why test with a higher load?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex4",
+   "summary": "Show solution to exercise 4",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: the tested load $F_\\text{test}\\approx300\\,\\text{kN}$, which is $85\\,\\%$ higher than the expected load $F_\\text{exp}$. Asked: $F_\\text{exp}$.",
+      "Principle: $85\\,\\%$ higher means $F_\\text{test}=F_\\text{exp}\\cdot(1+0.85)$. Solve for $F_\\text{exp}$ first."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}F_\\text{exp}&=\\frac{F_\\text{test}}{1+0.85}\\\\&=\\frac{300\\,\\text{kN}}{1.85}\\\\&=160\\,\\text{kN}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: about $160\\,\\text{kN}$ ($1.6\\cdot10^2\\,\\text{kN}$), two significant figures as $85\\,\\%$ has. Check: $1.85\\cdot160\\,\\text{kN}=296\\,\\text{kN}$, which is close to $300\\,\\text{kN}$.",
+      "A test above the expected load gives a margin. If the parachute survives more than the real job needs, a small error in the expected load will not make it fail."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex5",
+   "title": "Exercise 5 · Level 2",
+   "text": [
+    "A team tests two designs of a rover on a ramp, five tries each. Design 1: $8.2$, $8.6$, $8.0$, $8.4$ and $8.3\\,\\text{s}$. Design 2: $7.9$, $8.5$, $8.1$, $8.8$ and $8.2\\,\\text{s}$. Find the mean and the range of each design. Which design is faster, and which is more repeatable?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex5",
+   "summary": "Show solution to exercise 5",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: five times for each design. Asked: the mean and the range of each, and a conclusion.",
+      "Principle: mean $=$ sum$/n$ and range $=$ largest $-$ smallest. All times are in seconds."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}t_{1,\\text{mean}}&=\\frac{8.2+8.6+8.0+8.4+8.3}{5}\\,\\text{s}\\\\&=\\frac{41.5}{5}\\,\\text{s}\\\\&=8.30\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}t_{2,\\text{mean}}&=\\frac{7.9+8.5+8.1+8.8+8.2}{5}\\,\\text{s}\\\\&=\\frac{41.5}{5}\\,\\text{s}\\\\&=8.30\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\text{range}_1&=8.6\\,\\text{s}-8.0\\,\\text{s}=0.6\\,\\text{s}\\\\\\text{range}_2&=8.8\\,\\text{s}-7.9\\,\\text{s}=0.9\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: both means are $8.30\\,\\text{s}$, so the test does not show that one design is faster. Design 1 has the smaller range ($0.6\\,\\text{s}$ against $0.9\\,\\text{s}$), so it is more repeatable. Check: the sums are equal, so the means must be equal."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex6",
+   "title": "Exercise 6 · Level 3",
+   "text": [
+    "A team tests a small solar cell under a lamp. Five readings of the voltage are $1.8\\,\\text{V}$, $2.1\\,\\text{V}$, $1.9\\,\\text{V}$, $2.0\\,\\text{V}$ and $2.0\\,\\text{V}$. The pass criterion written before the test was “at least $1.9\\,\\text{V}$ on average”. Decide whether the cell passed, and write a project update of three to five sentences with one question for the partner team."
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex6",
+   "summary": "Show solution to exercise 6",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: five readings and the criterion $U_\\text{mean}\\ge1.9\\,\\text{V}$. Asked: pass or not pass, and an update.",
+      "Principle: compare the mean, not one reading, with the criterion set before the test. No conversion is needed."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}U_\\text{mean}&=\\frac{1.8+2.1+1.9+2.0+2.0}{5}\\,\\text{V}\\\\&=\\frac{9.8}{5}\\,\\text{V}\\\\&=1.96\\,\\text{V}\\approx2.0\\,\\text{V}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\text{range}=2.1\\,\\text{V}-1.8\\,\\text{V}=0.3\\,\\text{V}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: the mean is $2.0\\,\\text{V}$, two significant figures as the readings have, so the cell passed. One reading ($1.8\\,\\text{V}$) was below the criterion, but the criterion is about the mean. Check: $2.0\\,\\text{V}\\ge1.9\\,\\text{V}$.",
+      "Example update: “We built a small solar cell. We tested whether it gives at least $1.9\\,\\text{V}$ under a lamp, five times in the same place. The mean was $2.0\\,\\text{V}$ and the range was $0.3\\,\\text{V}$, so it passed. One reading was low, and we think the lamp moved. How do you keep your light the same each time?”"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "wrapup",
+   "title": "Wrap-up: Mission Log entry",
+   "items": [
+    "What did we test and did the prototype pass? Two sentences, with the mean, the range and units.",
+    "What was the biggest failure, and what did we change? One sentence with “because”.",
+    "What did we ask our partner team, and what do we test next? One sentence."
+   ],
+   "lead": "$7\\,\\text{min}$, then the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep your test plan, the test record and the failure notes with it. Nothing on this page saves or sends what you write. If there is time, show your result to a partner and ask one question.",
+   "ordered": true
+  },
+  {
+   "type": "lista",
+   "id": "exit",
+   "title": "Check yourself",
+   "items": [
+    "Name two things you keep the same in a fair test of two prototypes.",
+    "Four readings are $5.0$, $5.4$, $5.2$ and $5.4\\,\\text{s}$. What are the mean and the range?",
+    "Why is the pass criterion written before the test?"
+   ],
+   "lead": "Answer in your notebook in one sentence each, then open the answers ($3\\,\\text{min}$).",
+   "ordered": true
+  },
+  {
+   "type": "avattava",
+   "id": "sol-check",
+   "summary": "Show answers to the check questions",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "1. For example the amount of material or water and the place where you test. The tool, the starting state and the steps are other good answers.",
+      "2. The sum is $21.0\\,\\text{s}$ and there are four readings:"
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}t_\\text{mean}&=\\frac{5.0+5.4+5.2+5.4}{4}\\,\\text{s}\\\\&=\\frac{21.0}{4}\\,\\text{s}\\\\&=5.25\\,\\text{s}\\approx5.3\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\text{range}=5.4\\,\\text{s}-5.0\\,\\text{s}=0.4\\,\\text{s}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "3. If you write the criterion after you see the result, you can set it to fit the result, and then every test passes. A criterion set first makes the result an honest answer to the question."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "project",
+   "title": "How this lesson feeds your project",
+   "text": [
+    "The test plan, the test record and the failure notes are the first evidence of your Mission Project. A clear table or a photo of a failure can go into your project documents, and the mean and the range can become a figure or a sentence in your magazine article. Lesson 9 shows you how to graph and compare this kind of data."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "next",
+   "title": "Next steps",
+   "text": [
+    "In Lesson 9 you organise your data, draw a graph, name two sources of error and write the results paragraph. Bring your test record and the question: what does my evidence tell me, and what does it not?"
+   ]
+  },
+  {
+   "type": "linkit",
+   "id": "sources",
+   "title": "Sources",
+   "lead": "The NASA values in the text and in Exercise 4 are read from this NASA page. The readings in the figure and in the exercises are made-up example values for practice. The mean and the range are standard school mathematics.",
+   "links": [
+    {
+     "title": "NASA: Third ASPIRE test confirms Mars 2020 parachute a go",
+     "url": "https://www.nasa.gov/missions/mars-2020-perseverance/third-aspire-test-confirms-mars-2020-parachute-a-go/"
+    }
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "id": "start",
+   "title": "Start",
+   "blocks": [
+    "question",
+    {
+     "beside": [
+      "fig-repeat",
+      "objectives"
+     ]
+    },
+    "question-2",
+    "activities",
+    "concepts"
+   ]
+  },
+  {
+   "id": "learn",
+   "title": "Learn",
+   "blocks": [
+    "vocabulary",
+    "fair",
+    "repeat",
+    "mean-f",
+    "range-f",
+    "mean-2",
+    "resolution",
+    "nasa",
+    "template",
+    "language"
+   ]
+  },
+  {
+   "id": "investigate",
+   "title": "Investigate",
+   "blocks": [
+    "work-activities",
+    "predict",
+    [
+     "equipment",
+     "safety"
+    ],
+    "plan",
+    "record",
+    "run",
+    "failures",
+    "read-result",
+    "update",
+    "further"
+   ]
+  },
+  {
+   "id": "challenge",
+   "title": "Challenge",
+   "blocks": [
+    "challenge",
+    "challenge-criteria",
+    "challenge-steps"
+   ]
+  },
+  {
+   "id": "exercises",
+   "title": "Exercises",
+   "blocks": [
+    {
+     "task": [
+      "ex1",
+      "sol-ex1"
+     ]
+    },
+    {
+     "task": [
+      "ex2",
+      "sol-ex2"
+     ]
+    },
+    {
+     "task": [
+      "ex3",
+      "sol-ex3"
+     ]
+    },
+    {
+     "task": [
+      "ex4",
+      "sol-ex4"
+     ]
+    },
+    {
+     "task": [
+      "ex5",
+      "sol-ex5"
+     ]
+    },
+    {
+     "task": [
+      "ex6",
+      "sol-ex6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrap-up",
+   "title": "Wrap-up",
+   "blocks": [
+    "wrapup",
+    "exit",
+    "sol-check",
+    "project",
+    "next",
+    "sources"
+   ]
+  }
+ ]
+}

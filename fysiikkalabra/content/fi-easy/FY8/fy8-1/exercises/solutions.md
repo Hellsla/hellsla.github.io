@@ -532,3 +532,39 @@ Fotonimallissa energia tulee $hf$:n kokoisina annoksina, ja yksi annos menee yhd
 **Järkevyys:** Pikalasku antaa $$\begin{aligned}
 1240\,\text{eV}\,\text{nm} : 539\,\text{nm} &\approx 2{,}3\,\text{eV}
 \end{aligned}$$. Tulos on sama kuin natriumin irrotustyö $2{,}3\,\text{eV}$ simulaation mallissa. Niin pitää olla, koska raja on se taajuus, jolla $hf = W$. Raja on vihreän valon alueella. Samoin on natriumin raja-aallonpituudella $544\,\text{nm}$ teoriassa.
+
+## fy8-1-L2-11
+**Kysytty:** fotonivirran $N$ (fotonien lukumäärä sekunnissa) suuruusluokka yhdelle neliömetrille.
+**Periaate:** Valo siirtää energiaa fotoneina. Jokaisen fotonin energia on $E = hc/\lambda$. Teho on energiaa sekunnissa, $P = N E$. Siksi fotonien lukumäärä sekunnissa on teho jaettuna yhden fotonin energialla.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Teho yhdelle neliömetrille $P = 700\,\text{W}$ (annettu; järkevä väli $600\ldots800\,\text{W}$). Aallonpituus $\lambda = 550\,\text{nm}$ (annettu; keltavihreän valon väli $500\ldots600\,\text{nm}$). Vakiot $h = 6{,}626\cdot10^{-34}\,\text{J s}$ ja $c = 2{,}998\cdot10^{8}\,\text{m/s}$ (MAFY). Muunnos $550\,\text{nm} = 550\cdot10^{-9}\,\text{m}$.
+
+**Kaava symbolein.** $E = \dfrac{hc}{\lambda}$ ja $P = N E$, joten $N = \dfrac{P}{E} = \dfrac{P\lambda}{hc}$.
+
+**Arvio päässä.** $$\begin{aligned}
+E &\approx \dfrac{6{,}6\cdot10^{-34} \cdot 3\cdot10^{8}}{5{,}5\cdot10^{-7}}\,\text{J} \\
+&\approx 4\cdot10^{-19}\,\text{J} \\
+N &\approx \dfrac{700}{4\cdot10^{-19}}\,\text{s}^{-1} \\
+&\approx 2\cdot10^{21}\,\text{s}^{-1}
+\end{aligned}$$
+
+Siis noin $10^{21}\,\text{s}^{-1}$.
+
+**Tarkempi lasku.** $$\begin{aligned}
+hc &= 6{,}626\cdot10^{-34}\,\text{J s} \\
+&\cdot 2{,}998\cdot10^{8}\,\text{m/s} \\
+&= 1{,}986\cdot10^{-25}\,\text{J m} \\
+E &= \dfrac{hc}{\lambda} \\
+&= \dfrac{1{,}986\cdot10^{-25}\,\text{J m}}{550\cdot10^{-9}\,\text{m}} \\
+&= 3{,}61\cdot10^{-19}\,\text{J} \\
+N &= \dfrac{P}{E} \\
+&= \dfrac{700\,\text{W}}{3{,}61\cdot10^{-19}\,\text{J}} \\
+&= 1{,}94\cdot10^{21}\,\text{s}^{-1}
+\end{aligned}$$
+
+Luku 1,9 on alle $3$, joten suuruusluokka on $10^{21}\,\text{s}^{-1}$.
+
+**Vastaus:** $10^{21}\,\text{s}^{-1}$. Perustelu: $N = P\lambda/(hc)$.
+
+**Järkevyys:** Väleillä $600\ldots800\,\text{W}$ ja $500\ldots600\,\text{nm}$ virta on $1{,}5\cdot10^{21}\ldots2{,}4\cdot10^{21}\,\text{s}^{-1}$, aina sama suuruusluokka $10^{21}\,\text{s}^{-1}$. Oikea auringonvalo sisältää kaikkia aallonpituuksia, joten luku on arvio. Vertailu: $1{,}9\cdot10^{21}$ fotonia on $3\,\text{mmol}$ fotoneja sekunnissa. Määrä on valtava, koska yhden fotonin energia on hyvin pieni.
