@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 39b3aef8df7e920f
+CONTENT-HASH: 4b40449b5eb47a5b
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md:20 — the lower-speed sentence still says "much too low" for the hit-the-Earth case, while the higher-speed side now has only "slightly higher"; a student may wonder what happens with a much higher speed (escape). That is outside the slot (circular-orbit model), so leaving it is fine; optional: no change needed.
+None.
 
 ## Checked
-- Diff is one word: "If the speed is higher" became "If the speed is slightly higher", in the paragraph that says the orbit is then an ellipse and the circular model does not hold.
-- The word repairs a real overstatement: a much higher speed gives an escape path, not a return. "Slightly" keeps "rises farther away before returning" true.
-- The sentence is now parallel to the lower-speed case ("much too low" / "slightly higher"), and the circular-model conclusion still follows.
-- It discloses nothing early and touches no prediction, experiment, exercise or exit ticket. Ennuste 3 and the cannon experiments are unaffected.
-- The cannon figure that follows is a picture of a teacher-approved figure and is unchanged. The text still matches its trajectories (circle, lower, slightly higher).
-- English is natural and the term "ellipse" is correct. No number or unit changed.
-- The hash was the same at the start and the end of the review.
+- Full review (en). New picture options in Kertaus (net force direction) and Ennuste 1 (orbit paths): each option is one recognisable picture (arrow towards, along, away, none; path down, smaller circle, ellipse, stays still), uncluttered, shapes not colour alone, legible at 390 px (Ennuste 1 captures opened).
+- Pictures show the option as the text states it, with no verdict; the ellipse option adds nothing beyond its text, so no premature disclosure; option feedback still repairs each misconception.
+- Ennuste 1 experiment can refute each wrong option (7,00 / 7,60 / 8,00 km/s runs show impact, 155 km minimum, ellipse).
+- Learning path, slot goals, activities fit topic, workload one lesson, staged example, exit ticket and Tarkista checks unchanged and sound; Ennusta 3 and 2 stay text options.
+- Language read: no problem found.

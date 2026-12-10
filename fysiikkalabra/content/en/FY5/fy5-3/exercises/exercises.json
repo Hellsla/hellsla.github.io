@@ -55,19 +55,23 @@
    "choices": [
     {
      "text": "The velocity points towards the centre, because the body is continually turning towards the centre of the circle.",
+     "figure": "fy5-3/pick-in",
      "feedback": "The body does not move towards the centre but stays at the same distance from it all the time. It is the net force acting on the body that points towards the centre, not the velocity."
     },
     {
      "text": "The velocity points away from the centre, because a force pushing outwards acts on the body.",
+     "figure": "fy5-3/pick-out",
      "feedback": "No force pushes the body outwards. If the string broke, the body would continue straight in the direction of its velocity at that moment and would not fly away from the centre."
     },
     {
      "text": "The velocity is along the tangent of the path, because the body moves in the direction of the path at every moment.",
+     "figure": "fy5-3/pick-tan",
      "feedback": "Correct: the velocity is always in the direction of the motion, and on a circular path it is perpendicular to the radius, that is, along the tangent of the path. The direction turns as the body goes round, so the velocity changes even though the speed stays the same.",
      "correct": true
     },
     {
      "text": "The direction of the velocity stays fixed, because in uniform motion the direction also stays the same.",
+     "figure": "fy5-3/pick-fixed",
      "feedback": "Here uniform means only that the speed stays the same. Velocity is a vector, and its direction keeps turning as the body goes round the path."
     }
    ]

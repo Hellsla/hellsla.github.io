@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 55d6c94192585420
+CONTENT-HASH: 6d6407e6ee9da8ed
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md:35 — "Jos nopeus on pienempi" has no "hieman" while the next case has; the contrast "paljon liian pieni" follows, so it reads fine. Optional: "hieman pienempi" for symmetry.
+None.
 
 ## Checked
-- Diff is one word: "suurempi" became "hieman suurempi". It is physically correct, because a small excess gives a bound ellipse and a large one an escape orbit.
-- It removes a possible misreading that any larger speed gives a closed ellipse. The sentence still says the model does not fit.
-- Plain Finnish, grammar correct. No numbers, symbols or terms changed.
-- The cannon figure and the experiments do not depend on this word. The earlier PASS stands for the rest of the lesson.
+- Full review (fi-easy). New picture options in Kertaus (net force direction) and Ennuste 1 (orbit paths): each option is one recognisable picture (arrow towards, along, away, none; path down, smaller circle, ellipse, stays still), uncluttered, shapes not colour alone, legible at 390 px (Ennuste 1 captures opened).
+- Pictures show the option as the text states it, with no verdict; the ellipse option adds nothing beyond its text, so no premature disclosure; option feedback still repairs each misconception.
+- Ennuste 1 experiment can refute each wrong option (7,00 / 7,60 / 8,00 km/s runs show impact, 155 km minimum, ellipse).
+- Learning path, slot goals, activities fit topic, workload one lesson, staged example, exit ticket and Tarkista checks unchanged and sound; Ennusta 3 and 2 stay text options.
+- Language read: no problem found.
