@@ -1,7 +1,12 @@
 """Every answer in exercises.json for fy2-7, computed from the task data (python -I answers.py).
 Loss share p of the energy sent, delivered E_perille = eta E_lahto with eta = 1 - p, E_havio = E_lahto - E_perille, P = E : t.
 Prints {id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
-import json
+import json, math
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 
 a = {}
 # Level 1: one formula, values given
@@ -36,4 +41,7 @@ a["fy2-7-L1-09"] = 0.040 * 500 * 3.6                    # loss 4,0 % · 500 kWh 
 a["fy2-7-L2-09"] = 250 * (0.09 - 0.04)                  # shares read off fy2-7/sankey: district heating 9 %, grid 4 %: 22,5 - 10,0 = 12,5 MWh
 P_k, P_t, P_imp = 11603, 11341, 210                     # Fingrid 16.11.2026 klo 10.48: consumption, production, net import (MW)
 a["fy2-7-L2-10"] = P_k * 1 / 1000                       # E = P dt = 11 603 MW · 1 h = 11 603 MWh = 11,6 GWh (box: part b); a) 262 MW gap, 52 MW unexplained; c) wind 5571/11341 = 49,1 %, nuclear 2594/11341 = 22,9 %
+# fy2-7-L2-11 (order-of-magnitude task, no printed key): E = P t, mean power 0,5 kW for 8760 h, 1 kWh = 3,6e6 J (MAFY, Yksikkömuunnoksia); R1, R2
+ref = 0.5 * 8760 * 3.6e6;  lo = 0.25 * 8760 * 3.6e6;  hi = 0.9 * 8760 * 3.6e6   # 1,58e10 J; extremes 7,9e9 ... 2,84e10 J (P = 0,25...0,9 kW)
+assert decade(lo) == decade(ref) == decade(hi) == 10 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps(a))

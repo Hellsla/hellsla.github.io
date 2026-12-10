@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7d6056c4e601e793
+CONTENT-HASH: f727f415cfbce5e0
+SCOPE: delta added-exercise from 7d6056c4e601e793 base 16be6589b711
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md, tea-water Järkevyys — the changed check was not found in an opened capture; the text reads fine in source (units in LaTeX) — look at it when next opened.
+- [Minor] fy2-2-L1-12 choice 10^9 feedback — "etuliite kilo luettiin megaksi ja kalorin muunnoskerroin unohtui, jolloin 2000 kcal muuttui lukemaksi 2000 MJ" is hard to follow — say simply "kilo luettiin megaksi, jolloin $2000\,\text{kcal}$ luetaan lukuna $2000\,\text{MJ}$".
 
 ## Checked
-- Delta: exercises.json L3-05 text ("Yhdessä kilossa puhdasta rasvaa ..."), solutions.md Järkevyys of the Olkiluoto task (2-19) and of the tea-water task.
-- Captures opened (content/fi-easy/FY2/fy2-2/review/shots/): open-exercises-L3-1280-1 (2-19 Järkevyys with the new peak consumption and maintenance sentences, layout intact), L3-1280-4 (2-22 and its neighbours), L3-1280-5 and -6 (2-23 task text with the new fat sentence, table, solution rows).
-- KaTeX renders, units upright with a thin space, no clipping or overflow, Järkevyys block set apart. Finnish natural, "puhdasta rasvaa" clear and consistent with the glossary's "kemiallinen energia".
+- Delta fy2-2-L1-12: fy2-2-open-exercises-1280-11.png (solution open); task and feedback read from packet source. Formulas, units and answer box render cleanly; no clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
