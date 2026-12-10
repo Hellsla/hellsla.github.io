@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b26cb63dc7dffaff
-SCOPE: delta added-exercise from 5c5e2726a63ff9d8 base 7c23a78e2fbb
+CONTENT-HASH: f7c887067ef7229c
 
 ## Blocking
 None.
@@ -9,8 +8,7 @@ None.
 None.
 
 ## Checked
-- L2-10: impulse and mean force in a jump landing, two connected steps (v = √(2gh), F = Δp/Δt), fits level 2; no repeat of L2-06 or L2-08.
-- Answer 10^4 N (6,2·10^3 N, factor 6,2 > 3) correct; every choice maps to its own order (62 N, 310 N, 6,2·10^4 N).
-- Reasons cover real misconceptions (F = mv, F = mg, time does not matter); the last feedback also gives the knee-bending application.
-- Solution staged, with sensibility range and the 9 × weight comparison.
-- Finnish correct; the task does not disclose the formula.
+- L2-10: the 10^3 N distractor now stands for a real slip, stopping time read as 0,5 s; 310 : 0,5 ≈ 620 N is correct and rounds to 10^3 N, so the choice is a distinct wrong order of magnitude.
+- The feedback names the error and the true time (0,05 s, ten times shorter) without giving the formula away.
+- answers.py comment and assertion match the new distractor (62 N, 620 N, 6,2·10^4 N: decades 2, 3, 5).
+- Answer 10^4 N and the other choices unchanged.

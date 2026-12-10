@@ -1,12 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: c0acd08981f16e8a
+VERDICT: PASS
+CONTENT-HASH: 4c585b219f97b49c
+SCOPE: delta added-exercise from 4b9d8430be739b28 base 59cea5741c08
 ## Blocking
-- exercises.json fy4-2-L1-10, choice 10^2 feedback — says "kymmenessä sekunnissa kone kulkee keskinopeudella 35 m/s noin 350 m". Wrong physics: the mean speed 35 m/s belongs to the whole 25 s; in 10 s the plane reaches 28 m/s, mean 14 m/s, about 140 m. It teaches a false kinematics claim to the student who chose the misconception — fix: "Keskinopeudella 35 m/s kone kulkee 25 s:ssa 875 m, ei 70 m. Luku 70 on nopeus, ei matka."
 ## Polish
-- solutions.md fy4-2-L1-10, Järkevyys — "Arvio on lähin mahdollinen alaraja" is unclear (lower bound of what?); say "Todellinen kiitotie on pidempi, koska koneen on myös pysähdyttävä, jos lähtö keskeytetään."
-- Correct-choice feedback: add why 875 m is nearer 10^3 than 10^2 (above about 300 m).
+- exercises.json fy4-2-L1-10, choice 10^0 feedback — "Matkalla 10 m" is not the decade the choice names (10^0 m = 1 m); say "Jo matkalla 10 m kone saavuttaisi vain 7,5 m/s, joten 1 m on vielä vähemmän."
 ## Checked
-- Level 1, one step plus rounding, everyday context; answer 875 m -> 10^3 correct.
-- Other distractor numbers (2,8 m/s^2, 7,5 m/s, 2,2·10^4 m) verified; each lands in its own decade.
-- Solution is staged (assumptions, formula, mental estimate, exact check, sanity); no repeat of L1-05 (train, s = ½at²) in kind.
-- Finnish, case after units fine.
+- Earlier blocking (false "10 s, 350 m" claim) fixed: 10^2 feedback now says 35 m/s over 25 s gives 875 m.
+- s = ½·70·25 = 875 m -> 10^3 (8,8 > 3); other distractors (2,8 m/s², 7,5 m/s, 2,2·10^4 m) verified.
+- Level 1 fits; staged solution (assumptions, symbols, mental estimate, exact check, sanity); not a repeat of L1-05 in kind.
+- Finnish and case after units fine.
