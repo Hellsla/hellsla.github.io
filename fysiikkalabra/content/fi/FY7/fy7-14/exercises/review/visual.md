@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 65d2b5c9fbb96d6a
+CONTENT-HASH: 9f503662ae8c082d
+SCOPE: delta added-exercise from 65d2b5c9fbb96d6a base 80871a5bf658
 
 ## Blocking
 
+
 ## Polish
-- [Minor] 14-3, 14-12 Kaava: the 'k = 0:' label shares the aligned column so rows 1 and 3 are pushed right; put 'k = 0:' as \\text{} on the left of the = of row 2 only, or on its own line.
+- [Minor] solutions.md fy7-14-L2-09 Periaate — "tästä seuraa luvun kaava $d = \lambda : (4n)$" is garbled — "tästä seuraa kaava $d = \lambda : (4n)$".
+- [Minor] same task, "Kerroin 9,96" in feedback and solution is plain text beside $3$ in maths — "$9{,}96$".
+- [Minor] Tarkempi lasku is a comma list of three equalities — one chain $d = \dfrac{550\,\text{nm}}{4\cdot1{,}38} = 99{,}6\,\text{nm} = 9{,}96\cdot10^{-8}\,\text{m}$.
 
 ## Checked
-- fy7-14-open-exercises-1280-3 (14-3) and -L2-1280-3 (14-12): Kaava blocks with 'k = 0:' / 'k = 1:' rows render, equals aligned, no clipping.
-- Packet shows FAIL for inquiry and layout 1280 px: not repeated here, but the coordinator should check they are not caused by these blocks.
-- No 360/390 px exercise capture in the packet (only stage-exercises-390, solutions collapsed); the 360/390/768 px layout checks are in the packet and ok. Judged at 1280 px.
+- fy7-14-open-exercises-L2-1280-9 and -10: new task 14-18 (choices, reasons, solution rows); render cleanly, no clipping.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 5
