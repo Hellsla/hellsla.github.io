@@ -404,24 +404,29 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Käsite",
       "prompt": "Lapsi istuu karusellissa, joka pyörii tasaisesti. Mihin suuntaan lapseen vaikuttavien voimien summa osoittaa?",
       "choices": [
         {
           "text": "Kohti karusellin keskipistettä.",
+          "figure": "fy5-4/opt-in",
           "correct": true,
           "feedback": "Oikein. Lapsi on tasaisessa ympyräliikkeessä, joten hänellä on normaalikiihtyvyys kohti keskipistettä. Newtonin toisen lain mukaan voimien summa osoittaa samaan suuntaan."
         },
         {
           "text": "Lapsen nopeuden suuntaan, jotta liike jatkuu.",
+          "figure": "fy5-4/opt-tan",
           "feedback": "Liike ei tarvitse voimaa nopeuden suuntaan jatkuakseen. Vauhti on vakio, joten nopeuden suuntaista kiihtyvyyttä ei ole. Nopeuden suunta muuttuu, ja siihen tarvitaan kohti keskipistettä osoittava voimien summa."
         },
         {
           "text": "Poispäin keskipisteestä, koska lapsi painautuu ulospäin.",
+          "figure": "fy5-4/opt-out",
           "feedback": "Lapsen keho pyrkii jatkamaan suoraan, ja siksi tuntuu kuin häntä painettaisiin ulospäin. Istuin ja tuki kuitenkin työntävät häntä sisäänpäin. Voimien summa osoittaa kohti keskipistettä."
         },
         {
           "text": "Summa on nolla, koska vauhti ei muutu.",
+          "figure": "fy5-4/opt-zero",
           "feedback": "Vauhti ei muutu, mutta nopeuden suunta muuttuu. Lapsella on siis kiihtyvyys. Silloin voimien summa ei voi olla nolla: se osoittaa kohti keskipistettä."
         }
       ]

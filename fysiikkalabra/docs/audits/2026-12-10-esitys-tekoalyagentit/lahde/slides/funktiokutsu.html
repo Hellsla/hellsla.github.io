@@ -1,0 +1,21 @@
+<section id="funktiokutsu" class="alt" data-transition="fade">
+<p class="eyebrow">02 / MALLISTA TYÖKALUIHIN</p>
+<h2>Funktiokutsu: malli pyytää, ohjelma tekee</h2>
+<div class="row top" style="gap:40px; align-items:stretch">
+<div class="card grow aslow" style="--i:0"><div class="num" style="font-size:56px">1</div><h3 style="font-size:36px">Malli saa listan työkaluista</h3><div class="code" style="font-size:28px">get_forecast(day)<br>get_calendar(day)</div></div>
+<div class="card grow aslow" style="--i:1"><div class="num" style="font-size:56px">2</div><h3 style="font-size:36px">Malli kirjoittaa pyynnön</h3><div class="code" style="font-size:28px">get_forecast(day="pe")</div><p style="margin-top:14px; font-size:28px">Kiinteä muoto, ei vapaata tekstiä.</p></div>
+<div class="card grow aslow" style="--i:2"><div class="num" style="font-size:56px">3</div><h3 style="font-size:36px">Ohjelma ajaa sen</h3><div class="code" style="font-size:28px">sade 80 %, ukkosta, 31 °C</div><p style="margin-top:14px; font-size:28px">Tulos kirjoitetaan takaisin malliin.</p></div>
+</div>
+<div class="row a" style="align-items:center; gap:24px; margin-top:32px; --i:12">
+<div class="boxd" style="width:220px; text-align:center">malli</div>
+<svg aria-label="Pyyntö kulkee mallista ohjelmalle ja tulos takaisin" width="1000" height="72" viewBox="0 0 1000 72">
+<line x1="10" y1="22" x2="990" y2="22" stroke="#7d9a86" stroke-width="3"/>
+<line x1="10" y1="50" x2="990" y2="50" stroke="#7d9a86" stroke-width="3"/>
+<circle r="11" fill="#d76a10" cx="10" cy="22"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M0 0 H980"/></circle>
+<circle r="11" fill="#17331f" cx="990" cy="50"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M0 0 H-980"/></circle>
+</svg>
+<div class="boxa" style="width:260px; text-align:center">ohjelma</div>
+</div>
+<p class="foot">Funktiokutsu: mm. Schick ym. (2023) Toolformer; OpenAI function calling. Oranssi piste = pyyntö, tumma = tulos. Esimerkki havainnollinen.</p>
+<aside>Tässä funktio ja kielimalli kohtaavat. Mallille kerrotaan, mitä työkaluja on. Malli kirjoittaa kutsun kiinteässä muodossa (oranssi piste), ohjelma ajaa sen oikeasti ja palauttaa tuloksen (tumma piste). Malli ei näe ulos itse. Tämä on kaiken seuraavan perusta.</aside>
+</section>

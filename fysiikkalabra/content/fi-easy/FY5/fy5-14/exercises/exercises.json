@@ -85,18 +85,22 @@
       "choices": [
         {
           "text": "Yhä korkeampana, mitä lähempänä auto on, koska matka kuulijaan lyhenee koko ajan.",
+          "figure": "fy5-14/pick-rise",
           "feedback": "Tämä on yleinen virhekäsitys. Kuultu taajuus riippuu auton nopeudesta, ei etäisyydestä. Kun nopeus on vakio, myös kuultu taajuus on vakio. Auton lähestyessä äänen voimakkuus kasvaa, mutta korkeus ei."
         },
         {
           "text": "Täsmälleen sireenin oma taajuus, koska auton liike muuttaa vain äänen voimakkuutta.",
+          "figure": "fy5-14/pick-same",
           "feedback": "Sireeni värähtelee koko ajan taajuudella $f_0$. Kuulija kuitenkin kohtaa aaltorintamat tiheämmin, koska lähde liikkuu niiden perässä. Liike muuttaa siis myös kuultua taajuutta, ei vain voimakkuutta."
         },
         {
           "text": "Sireenin omaa matalampana, koska auton liike hidastaa äänen etenemistä ilmassa.",
+          "figure": "fy5-14/pick-lower",
           "feedback": "Äänen nopeus ilmassa ei riipu lähteen liikkeestä. Lähestyvän lähteen edessä aallonpituus lyhenee, joten kuultu taajuus on suurempi, ei pienempi."
         },
         {
           "text": "Vakiona ja korkeampana kuin sireenin oma, koska aaltorintamat tihenevät edessä.",
+          "figure": "fy5-14/pick-higher",
           "feedback": "Oikein: lähde kulkee omien aaltorintamiensa perässä. Rintamat ovat siksi sen edessä tiheässä, ja aallonpituus on lyhyempi. Kuultu taajuus $f = \\tfrac{v}{\\lambda}$ on siksi suurempi kuin $f_0$. Se pysyy samana, kunnes auto ohittaa kuulijan.",
           "correct": true
         }

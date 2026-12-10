@@ -348,10 +348,107 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "orbit": orbit, "cannon": cannon, "vr": vr_graph, "paino": weightless, "radat": orbits,
+# --- Kuvavaihtoehdot (työjono 61.3): the figures of the picture options ---
+from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, SAND_LIGHT, GRAIN, IRON, METAL_EDGE, n
+from fbd import FORCE, VELOCITY, NET
+
+
+# Kertaus: the ISS circles Earth (counterclockwise, the grey arrowhead on the orbit); the options differ only in the direction of the one arrow
+# of the sum of the forces (the last has none, the sum written as zero).
+def _opt_iss(fid, label, kind):
+    f = Fig(fid, 350, label, width=400, size=26)
+    cx, cy, R, r = 200, 175, 128, 50
+    f.circle(cx, cy, R, "none", RULE, 3)
+    f.circle(cx, cy, r, COLD_LIGHT, COLD, 2.5)
+    ex, ey = cx + R * math.cos(math.radians(155)), cy - R * math.sin(math.radians(155))
+    ux, uy = -math.sin(math.radians(155)), -math.cos(math.radians(155))
+    f.path(f"M{n(ex + 14 * ux)},{n(ey + 14 * uy)} L{n(ex - 7 * uy - 2 * ux)},{n(ey + 7 * ux - 2 * uy)} L{n(ex + 7 * uy - 2 * ux)},{n(ey - 7 * ux - 2 * uy)} Z", MUTED)
+    a = math.radians(50)
+    px, py = cx + R * math.cos(a), cy - R * math.sin(a)
+    if kind == "none":
+        f.tex(px, py - 30, r"\Sigma\overline{F} = \overline{0}", "middle", NET)
+    else:
+        dx, dy = {"in": (cx - px, cy - py), "tan": (-math.sin(a), -math.cos(a)), "out": (px - cx, py - cy)}[kind]
+        L = math.hypot(dx, dy); dx, dy = dx / L, dy / L
+        f.arrow(px, py, px + 66 * dx, py + 66 * dy, NET, 4.5, 16)
+        f.tex(px + 66 * dx + 20 * dx + (16 if dx >= 0 else -16), py + 66 * dy + 20 * dy, r"\Sigma\overline{F}", "middle", NET)
+    f.rect(px - 14, py - 7, 28, 14, IRON, METAL_EDGE, 2)
+    return f.svg()
+
+
+def opt_iss_in():
+    return _opt_iss("fy56-opt-in", "Vaihtoehto: Maa ja sen ympärillä ympyrärata, jota avaruusasema kiertää vastapäivään. Asemasta lähtee kokonaisvoiman nuoli kohti Maan keskipistä.", "in")
+
+
+def opt_iss_tan():
+    return _opt_iss("fy56-opt-tan", "Vaihtoehto: Maa ja sen ympärillä ympyrärata, jota avaruusasema kiertää vastapäivään. Asemasta lähtee kokonaisvoiman nuoli liikkeen suuntaan, radan tangentin suuntaan.", "tan")
+
+
+def opt_iss_out():
+    return _opt_iss("fy56-opt-out", "Vaihtoehto: Maa ja sen ympärillä ympyrärata, jota avaruusasema kiertää vastapäivään. Asemasta lähtee kokonaisvoiman nuoli poispäin Maasta.", "out")
+
+
+def opt_iss_zero():
+    return _opt_iss("fy56-opt-zero", "Vaihtoehto: Maa ja sen ympärillä ympyrärata, jota avaruusasema kiertää vastapäivään. Kokonaisvoiman nuolta ei ole piirretty, ja kokonaisvoima on merkitty nollaksi.", "none")
+
+
+# Ennuste 1: a satellite launched horizontally (blue arrow, to the right) at the top of a circular orbit height but too slowly; the options differ
+# only in the path drawn: straight down, a smaller circle, an ellipse that returns to the launch height, or no motion at all.
+def _opt_path(fid, label, kind):
+    f = Fig(fid, 350, label, width=400, size=26)
+    cx, cy, R, r = 200, 205, 112, 48
+    f.circle(cx, cy, R, "none", RULE, 2.5)
+    f.circle(cx, cy, r, COLD_LIGHT, COLD, 2.5)
+    sx, sy = cx, cy - R
+
+    def head(x, y, ux, uy):
+        f.path(f"M{n(x + 15 * ux)},{n(y + 15 * uy)} L{n(x - 7 * uy - 2 * ux)},{n(y + 7 * ux - 2 * uy)} L{n(x + 7 * uy - 2 * ux)},{n(y - 7 * ux - 2 * uy)} Z", INK)
+
+    if kind == "down":
+        f.line(sx, sy, sx, cy - r - 12, INK, 3.5); head(sx, cy - r - 12, 0, 1)
+    elif kind == "small":
+        f.circle(cx, cy, 82, "none", INK, 3.5)
+        head(cx + 82, cy, 0, 1)
+    elif kind == "ellipse":
+        a, b, ec = 92, 88, 20
+        f.add(f'<ellipse cx="{cx}" cy="{cy - R + a}" rx="{b}" ry="{a}" fill="none" stroke="{INK}" stroke-width="3.5"/>')
+        head(cx + b, cy - R + a, 0, 1)
+    else:
+        f.circle(sx, sy, 22, "none", MUTED, 2.5)
+    f.arrow(sx + 12, sy, sx + 70, sy, VELOCITY, 4, 15)
+    f.circle(sx, sy, 8, INK)
+    return f.svg()
+
+
+def opt_path_down():
+    return _opt_path("fy56-path-down", "Vaihtoehto: Maa ja satelliitin lähtökohta ympyräradan korkeudella; lähtönopeuden sininen nuoli osoittaa oikealle. Satelliitti kulkee suoraan alas kohti Maan keskipistettä.", "down")
+
+
+def opt_path_small():
+    return _opt_path("fy56-path-small", "Vaihtoehto: Maa ja satelliitin lähtökohta ympyräradan korkeudella; lähtönopeuden sininen nuoli osoittaa oikealle. Satelliitti kiertää pienempää ympyrärataa Maan ympäri.", "small")
+
+
+def opt_path_ellipse():
+    return _opt_path("fy56-path-ellipse", "Vaihtoehto: Maa ja satelliitin lähtökohta ympyräradan korkeudella; lähtönopeuden sininen nuoli osoittaa oikealle. Satelliitti kulkee soikeaa rataa, joka laskee alemmas ja palaa lähtökorkeudelle.", "ellipse")
+
+
+def opt_path_still():
+    return _opt_path("fy56-path-still", "Vaihtoehto: Maa ja satelliitin lähtökohta ympyräradan korkeudella; lähtönopeuden sininen nuoli osoittaa oikealle. Satelliitti ei liiku mitään rataa, vaan jää paikalleen lähtökohtaan.", "still")
+
+
+FIGURES = {"opt-iss-in": opt_iss_in, "opt-iss-tan": opt_iss_tan, "opt-iss-out": opt_iss_out, "opt-iss-zero": opt_iss_zero, "opt-path-down": opt_path_down, "opt-path-small": opt_path_small, "opt-path-ellipse": opt_path_ellipse, "opt-path-still": opt_path_still,
+           "hero": hero, "orbit": orbit, "cannon": cannon, "vr": vr_graph, "paino": weightless, "radat": orbits,
            "malli": model_fbd}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-iss-in": "safe: one option of Kertaus (sum of forces towards Earth), no verdict",
+    "opt-iss-tan": "safe: one option of Kertaus (sum of forces along the motion), no verdict",
+    "opt-iss-out": "safe: one option of Kertaus (sum of forces away from Earth), no verdict",
+    "opt-iss-zero": "safe: one option of Kertaus (sum of forces zero, no arrow), no verdict",
+    "opt-path-down": "safe: one option of Ennuste 1 (straight down), no verdict",
+    "opt-path-small": "safe: one option of Ennuste 1 (a smaller circle), no verdict",
+    "opt-path-ellipse": "safe: one option of Ennuste 1 (an ellipse back to the launch height), no verdict",
+    "opt-path-still": "safe: one option of Ennuste 1 (stays at the launch point), no verdict",
     "orbit": "reveals: gravity is the only force and points to the centre, F = m a_n",
     "cannon": "reveals: too slow hits the Earth, faster rises higher",
     "vr": "reveals: v = sqrt(γM/r) and the speeds of ISS, GPS and geostationary orbits",
