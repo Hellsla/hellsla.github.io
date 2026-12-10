@@ -299,7 +299,7 @@ OPT_DESC = ("(I,U)-kuvaaja mittakaavassa: vaaka-akselilla virta I ampeereina nol
 def opt_graph(fid, label, fn):
     """One option of the lamp prediction: a generic line or curve I(U) drawn at U = 1,5 V and 3,0 V on the chapter's axes.
     fn(U) is the current; every option has the same axes, colour and weight, with dots at the two voltages."""
-    f = Fig(fid, 300, OPT_DESC + label)
+    f = Fig(fid, 360, OPT_DESC + label)
     a = Axes(f, (96, 320), (464, 54), x=(0, 0.30), y=(0, 3.5), xticks=[0.05 * k for k in range(1, 7)],
              yticks=[0.5 * k for k in range(1, 8)], xlabel=r"I\ (\text{A})", ylabel=r"U\ (\text{V})",
              xfmt=lambda v: "", yfmt=lambda v: fi(round(v, 1)) if round(v * 10) in (15, 30) else "")
