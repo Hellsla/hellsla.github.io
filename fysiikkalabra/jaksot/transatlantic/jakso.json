@@ -282,11 +282,13 @@
           "cards": [
             {
               "title": "Lesson 6 · Mission Design: From Problem to Solution",
-              "text": "Essential question: How do we turn a real-world problem into a research project?"
+              "text": "Essential question: How do we turn a real-world problem into a research project?",
+              "href": "transatlantic-lesson-6.html"
             },
             {
               "title": "Lesson 7 · Engineering Lab I: Build",
-              "text": "Essential question: How can we turn our design into reality?"
+              "text": "Essential question: How can we turn our design into reality?",
+              "href": "transatlantic-lesson-7.html"
             },
             {
               "title": "Lesson 8 · Engineering Lab II: Test",
