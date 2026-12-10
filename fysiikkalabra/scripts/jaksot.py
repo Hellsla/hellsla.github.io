@@ -220,6 +220,16 @@ def validate(icons=()):
 #   roolit        "roles": [{"who": "mentor" | "teacher", "items"}], "note"
 #   turva-aiheet  "topics": [{"id", "icon", "title", "do", "teacher"}]
 #   loppulinkit   "text", "link": {"title", "href"} (shown where that page is built), "links": [{"title", "url"}]
+# A page may be a lesson (71.8b, B 355): next to "blocks" it has "stages": [{"id", "title", "blocks": [entry, ...]}], 2..7 of them,
+# the page's stage bar and its sections; every block of the page is in exactly one stage (nothing is dropped) and "blocks"
+# stays the one list of content. An entry is a block id, or
+#   [id, id]                       two blocks side by side on a wide screen
+#   {"beside": [id, id]}           a picture and a short block (the objectives) side by side
+#   {"task": [id, id], "extra": [id]}  an exercise: its text block, then its solution (an avattava) in one card; "extra" blocks
+#                                  (example data) sit closed in the card between them
+# and a block may have "open": false (a closed box with its title and, for a list, table or cards, the number of its items;
+# print opens it), "class" (e.g. "jk-why": the question set apart) and, for an ordered lista, "list_class": "jk-strip" (the steps
+# as numbered cards). A page without "stages" is drawn as before.
 BLOCKS = ("teksti", "lista", "kortit", "linkit", "pikavalikko", "nyt", "kokemukset", "sarakkeet", "johdanto", "polku", "ohjelinkit",
           "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu", "simulaatio", "avattava")
 SECTIONS = ("teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu", "simulaatio")
@@ -377,7 +387,7 @@ def _block(jid, d, b, lang, ctx=None):
                       + "".join(f"<li>{esc(s)}</li>" for s in x["steps"]) + f'</ol><p class="kr-note">{esc(x["note"])}</p></div>')
         return _sec(b["id"], b["title"], inner, b.get("lead", ""), b.get("class", ""))
     if t == "lista":
-        if b.get("ordered"): inner = '<ol class="kr-steps">' + "".join(f"<li>{esc(x)}</li>" for x in b["items"]) + "</ol>"
+        if b.get("ordered"): inner = f'<ol class="kr-steps{" " + b["list_class"] if b.get("list_class") else ""}">' + "".join(f"<li>{esc(x)}</li>" for x in b["items"]) + "</ol>"
         else: inner = _ul(b["items"], b.get("list_class", ""))
         return _sec(b["id"], b["title"], inner, b.get("lead", ""), b.get("class", ""))
     if t == "kortit":
@@ -548,6 +558,61 @@ def menu(d, current):
             + '</ul></nav>')
 
 
+STAGE_MIN, STAGE_MAX = 2, 7
+_SEC_RE = re.compile(r'^<section class="([^"]*)" id="([^"]*)" aria-labelledby="[^"]*"><h2 id="[^"]*">(.*?)</h2>(.*)</section>$', re.S)
+_ITEMS = {"lista": "items", "taulukko": "rows", "kortit": "cards"}
+
+
+def _stage_block(jid, d, b, lang, ctx, cls=""):
+    """One block of a lesson's stage: the block as before, its heading one level down (the stage has the h2), and as a closed
+    box (title and the number of its items; print opens it) when the block says "open": false."""
+    h = _block(jid, d, b, lang, ctx)
+    if b["type"] == "simulaatio": return h.replace("<h2 ", "<h3 ", 1).replace("</h2>", "</h3>", 1)
+    m = _SEC_RE.match(h)
+    if not m: return h
+    c, id_, title, rest = m.groups()
+    if b.get("open") is False:
+        n = len(b.get(_ITEMS.get(b["type"], ""), [])) if b["type"] in _ITEMS else 0
+        cnt = f'<span class="jk-cnt">{n}</span>' if n else ""
+        return f'<details class="jk-more {cls}" id="{id_}"><summary>{title}{cnt}</summary><div class="jk-more-body">{rest}</div></details>'.replace("  ", " ")
+    return f'<section class="{c} jk-blk {cls}" id="{id_}" aria-labelledby="h-{id_}"><h3 id="h-{id_}">{title}</h3>{rest}</section>'.replace("  ", " ")
+
+
+def _entry_ids(e):
+    if isinstance(e, str): return [e]
+    if isinstance(e, list): return list(e)
+    if isinstance(e, dict): return [x for k in ("beside", "task", "extra") for x in e.get(k, [])]
+    return []
+
+
+def _stage_entry(jid, d, by, e, lang, ctx):
+    one = lambda i, cls="": _stage_block(jid, d, by[i], lang, ctx, cls)
+    if isinstance(e, str): return one(e)
+    if isinstance(e, list): return '<div class="jk-pair">' + "".join(one(i) for i in e) + "</div>"
+    if "beside" in e:
+        pic, side = e["beside"]
+        return f'<div class="jk-open"><div class="jk-open-pic">{one(pic)}</div><aside class="jk-goals">{one(side)}</aside></div>'
+    q, sol = e["task"]
+    task = one(q, "jk-task-q")
+    extra = "".join(one(i) for i in e.get("extra", []))
+    return f'<article class="jk-task">{task}{extra}{_block(jid, d, by[sol], lang, ctx)}</article>'
+
+
+def _stages_html(jid, d, p, lang, ctx):
+    by = {b["id"]: b for b in p["blocks"] if b.get("id")}
+    bar = "".join(f'<li><a href="#s-{esc(s["id"])}"><b aria-hidden="true">{i}</b><span>{esc(s["title"])}</span></a></li>' for i, s in enumerate(p["stages"], 1))
+    n = len(p["stages"])
+    label = d.get("ui", {}).get("nav_label") or d.get("title", "")
+    nav = (f'<nav class="jk-stagebar" aria-label="{esc(label)}" data-total="{n}"><ol class="jk-chips">{bar}</ol>'
+           f'<button type="button" class="jk-phone" aria-expanded="false" hidden><span class="jk-phone-n">1/{n}</span> <span class="jk-phone-t">{esc(p["stages"][0]["title"])}</span></button></nav>')
+    out = ""
+    for i, s in enumerate(p["stages"], 1):
+        body = "".join(_stage_entry(jid, d, by, e, lang, ctx) for e in s["blocks"])
+        out += (f'<section class="jk-stage" id="s-{esc(s["id"])}" aria-labelledby="h-s-{esc(s["id"])}"><h2 id="h-s-{esc(s["id"])}">'
+                f'<b class="jk-stage-n" aria-hidden="true">{i}</b>{esc(s["title"])}</h2>{body}</section>')
+    return nav + out + '<script src="jakso-vaiheet.js" defer></script>'
+
+
 def page_body(jid, d, file, lang=i18n.SOURCE, ctx=None):
     """The body HTML of one page of a unit written as pages. ctx (all optional): "head" (the title block of a page that
     is also a course page of the registry: it stands in place of the unit's own heading), "ref" (chapter id -> (title,
@@ -561,12 +626,12 @@ def page_body(jid, d, file, lang=i18n.SOURCE, ctx=None):
     else:
         head = (f'<header class="kr-head"><p class="ahjo-eyebrow">{esc(d.get("_course_title") or d.get("title", ""))}</p><h1>{esc(p["title"])}</h1>'
                 f'<p class="lead">{esc(p["lead"])}</p></header>')
-    blocks = [_block(jid, d, b, lang, ctx) for b in p["blocks"]]
-    if notes:
+    blocks = [] if p.get("stages") else [_block(jid, d, b, lang, ctx) for b in p["blocks"]]
+    if notes and blocks:
         at = next((i for i, b in enumerate(p["blocks"]) if b["type"] in ("johdanto", "teksti", "kappale")), None)
         if at is None: at = next((i for i, b in enumerate(p["blocks"]) if b["type"] == "kuva"), -1)
         blocks.insert(at + 1, notes)
-    inner = menu(d, file) + "".join(blocks)
+    inner = menu(d, file) + ("".join(blocks) if blocks else _stages_html(jid, d, p, lang, ctx))
     if english_only(jid, lang):   # the unit is written in English and served as it is in every site language: its words are English (71.5, B1)
         inner = f'<div class="kr-en" lang="en">{inner}</div>'
     return head + inner
@@ -660,6 +725,34 @@ def _open_problems(b, bw):
     return errs
 
 
+def _stage_problems(pw, p):
+    """Errors in a lesson page's stages: 2..7 of them with their own ids and titles, every block of the page in exactly one."""
+    errs = []; st = p["stages"]
+    if not (isinstance(st, list) and STAGE_MIN <= len(st) <= STAGE_MAX): return [f"{pw}: stages are {STAGE_MIN} to {STAGE_MAX}"]
+    blocks = p.get("blocks", []); ids = [b.get("id") for b in blocks]
+    if not all(ids) or len(set(ids)) != len(ids): errs.append(f"{pw}: a page with stages has an id on every block, each its own")
+    if any(b.get("type") == "rinnakkain" for b in blocks): errs.append(f"{pw}: a page with stages has no rinnakkain (an entry [id, id] puts two side by side)")
+    used = []
+    for j, s in enumerate(st):
+        sw = f"{pw} stages[{j}]"
+        if not (isinstance(s, dict) and set(s) == {"id", "title", "blocks"} and re.fullmatch(r"[a-z][a-z0-9-]*", str(s.get("id"))) and s.get("title") and isinstance(s["blocks"], list) and s["blocks"]):
+            errs.append(f"{sw}: id (lower case), title and blocks"); continue
+        for e in s["blocks"]:
+            ok = (isinstance(e, str) or (isinstance(e, list) and len(e) == 2 and all(isinstance(x, str) for x in e))
+                  or (isinstance(e, dict) and (set(e) == {"beside"} and len(e["beside"]) == 2 or set(e) - {"extra"} == {"task"} and len(e["task"]) == 2 and isinstance(e.get("extra", []), list))))
+            if not ok: errs.append(f"{sw}: an entry is an id, [id, id], {{\"beside\": [id, id]}} or {{\"task\": [id, id], \"extra\": [ids]}}"); continue
+            used += _entry_ids(e)
+        t = [e for e in s["blocks"] if isinstance(e, dict) and "task" in e]
+        by = {b.get("id"): b for b in blocks}
+        for e in t:
+            if by.get(e["task"][1], {}).get("type") != "avattava": errs.append(f"{sw}: a task's second block is its solution, an avattava")
+    if [s["id"] for s in st if isinstance(s, dict)] and len({s.get("id") for s in st if isinstance(s, dict)}) != len(st): errs.append(f"{pw}: each stage has its own id")
+    for i in ids:
+        if i and used.count(i) != 1: errs.append(f"{pw}: block {i!r} is in {used.count(i)} stages' entries (it is in exactly one)")
+    errs += [f"{pw}: stages name block {i!r}, which the page does not have" for i in sorted(set(used) - set(ids))]
+    return errs
+
+
 def validate_pages(jid, taken=()):
     """Errors in a generic unit's pages and items. taken: the site's other page names, which a unit may not reuse."""
     d = json.loads(source(jid).read_text()); where = f"jaksot/{jid}/{FILE}"; errs = []
@@ -730,11 +823,14 @@ def validate_pages(jid, taken=()):
                             errs.append(f"{bw}: a cell is text or {{t, rel 0..1}}")
             if b["type"] == "simulaatio": errs += _sim_problems(jid, b, bw, [x for x in here if x.get("type") == "simulaatio"], b in nested)
             if b["type"] == "avattava": errs += _open_problems(b, bw)
+            if "open" in b and not (b["open"] is False and b["type"] in SECTIONS and b["type"] != "simulaatio"): errs.append(f'{bw}: "open" is false, on a section that is not a simulation')
             for l in b.get("links", []) if b["type"] == "linkit" else []:
                 if not l.get("title") or bool(l.get("href")) == bool(l.get("url")) or (l.get("url") and not l["url"].startswith("https://")):
                     errs.append(f"{bw}: a link has a title and either href (a page of the site) or an https url")
             for x in [c for c in b.get("cards", []) if isinstance(c, dict)] + b.get("topics", []) + ([b["notice"]] if isinstance(b.get("notice"), dict) else []):
                 if x.get("icon") and x["icon"] not in ICONS: errs.append(f"{bw}: unknown icon {x['icon']!r} (jaksot.ICONS)")
+    for k, p in enumerate(d["pages"]):
+        if "stages" in p: errs += _stage_problems(f"{where} pages[{k}]", p)
     for u in urls(d):
         if not str(u).startswith("https://"): errs.append(f"{where}: {u} is not an https address")
     seen = set()
