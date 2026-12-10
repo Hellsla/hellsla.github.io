@@ -1,0 +1,928 @@
+{
+  "file": "transatlantic-lesson-4.html",
+  "nav": "Lesson 4",
+  "title": "Lesson 4 · Meet Your Transatlantic Team",
+  "lead": "What can we achieve together that we could not achieve alone? Meet your partners, compare two ways of working and write your team's first plan.",
+  "blocks": [
+    {
+      "type": "teksti",
+      "id": "question",
+      "text": [
+        "What can we achieve together that we could not achieve alone?"
+      ],
+      "title": "Essential question",
+      "class": "jk-why"
+    },
+    {
+      "type": "kuva",
+      "id": "fig-team",
+      "file": "team-of-teams.svg",
+      "size": "medium",
+      "alt": "Two groups of three circles on opposite sides of a dotted wavy line labelled Atlantic: a dark group labelled Finland team on the left and a pink group labelled Florida team on the right. Below the line, two dark and one pink circle joined by a line form one team labelled international team.",
+      "caption": "Figure 1. Two school teams and the mixed team you form today. Drawn for this course."
+    },
+    {
+      "type": "lista",
+      "id": "objectives",
+      "items": [
+        "introduce yourself and ask a partner two questions in clear English, live or in writing;",
+        "say two things that Ahjo and the Garage have in common and one difference;",
+        "use polite frames to suggest an idea, agree, disagree and decide together;",
+        "turn a shared problem into a research question that two schools can test with the same method;",
+        "take a role in the editorial team and say what that role does."
+      ],
+      "title": "Learning objectives",
+      "lead": "By the end of this lesson you can:"
+    },
+    {
+      "type": "kappale",
+      "id": "question-2",
+      "text": "Today you meet your international team, compare two ways of working and write the first plan for a joint project. Your English does not have to be perfect: short and clear is better than long and difficult."
+    },
+    {
+      "type": "lista",
+      "id": "activities",
+      "items": [
+        "Compare Ahjo and the Garage and write two sentences about them ($6\\,\\text{min}$).",
+        "Read four tips for working with people in another country and check the time gap ($5\\,\\text{min}$).",
+        "Learn the English frames to use in the team ($4\\,\\text{min}$)."
+      ],
+      "title": "Today's activities",
+      "lead": "Input · $15\\,\\text{min}$. Your task for this part: write two sentences that compare Ahjo and the Garage.",
+      "ordered": true,
+      "class": "jk-phases",
+      "list_class": "jk-strip"
+    },
+    {
+      "type": "lista",
+      "id": "concepts",
+      "items": [
+        "A team shares a goal, and every member has a role.",
+        "A comparable test is the same method run in two places with ordinary items.",
+        "Clear English uses short sentences and avoids idioms.",
+        "An editorial team plans, checks and edits a shared magazine.",
+        "A book can show a vision of space; science tells how far the vision is possible."
+      ],
+      "title": "Key concepts",
+      "lead": "Five ideas carry the lesson.",
+      "open": false
+    },
+    {
+      "type": "taulukko",
+      "id": "vocabulary",
+      "title": "Key vocabulary",
+      "caption": "Key words of the lesson with a meaning and an example sentence",
+      "head": [
+        "Word",
+        "What it means",
+        "Example"
+      ],
+      "rows": [
+        [
+          "role",
+          "the job one person does in a team",
+          "My role is fact-checker."
+        ],
+        [
+          "comparable test",
+          "a test that two groups can run in the same way and compare",
+          "We both measure the same cup with the same thermometer."
+        ],
+        [
+          "idiom",
+          "a phrase whose meaning is not the sum of its words",
+          "“A piece of cake” means “very easy”."
+        ],
+        [
+          "asynchronous",
+          "not at the same time",
+          "We use a recorded video if we cannot meet live."
+        ],
+        [
+          "time zone",
+          "a region that keeps the same clock time",
+          "Florida and Finland are in different time zones."
+        ],
+        [
+          "editor",
+          "a person who plans and corrects texts before they are published",
+          "The editor asked for a shorter headline."
+        ],
+        [
+          "fact-check",
+          "to check that a claim is true with a source",
+          "I fact-check every number in the article."
+        ],
+        [
+          "vision",
+          "a picture of how the future could be",
+          "Verne's vision of a trip to the Moon came before real spaceflight."
+        ]
+      ],
+      "open": false
+    },
+    {
+      "type": "vertailu",
+      "id": "compare",
+      "title": "Ahjo and the Garage compared",
+      "lead": "Read the two columns. What is the same and what is different? Use the frame “Both … , but Ahjo … while the Garage …” in your two sentences. Press the buttons to show one column or both.",
+      "head": [
+        "Ahjo (Finland)",
+        "The Garage (Orlando)"
+      ],
+      "rows": [
+        {
+          "label": "What it is",
+          "cells": [
+            "A makerspace where physics meets building, measuring and testing.",
+            "The idea at Pluris Academy: the class is a workshop, and the teacher guides by asking questions."
+          ]
+        },
+        {
+          "label": "What students do",
+          "cells": [
+            "Apply physics and mathematics, take measurements, build, test, find what fails and make it better.",
+            "Invent, build, test and present."
+          ]
+        }
+      ],
+      "note": "Source: this course's own description of Ahjo and the Garage (Mission Control page)."
+    },
+    {
+      "type": "teksti",
+      "id": "ahjo-q",
+      "text": [
+        "Write two sentences. First: one thing that Ahjo and the Garage have in common and one thing that is different. Second: which habit of the other side you would like to borrow for your project, and why (use “because”)."
+      ],
+      "title": "Your two sentences"
+    },
+    {
+      "type": "kortit",
+      "id": "intercultural",
+      "title": "Working with people in another country",
+      "lead": "Four tips. Each one comes from a situation that happens in real international teams.",
+      "cards": [
+        {
+          "title": "Ask, then check",
+          "text": "If you are not sure what a partner means, ask: “Do you mean …?” and say it back in your own words. A short question saves a long misunderstanding."
+        },
+        {
+          "title": "Say it plainly",
+          "text": "Idioms such as “let's touch base” are hard for people who learned English at school. Say “let's talk again on Tuesday”."
+        },
+        {
+          "title": "Be clear about the clock",
+          "text": "Write both times, for example “15:00 Finland time, 08:00 Florida time”, and the day. See the time gap below."
+        },
+        {
+          "title": "Different schools work differently",
+          "text": "A school may have different lesson lengths, equipment or rules. Ask how it works before you decide that something is strange."
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "clock",
+      "text": [
+        "Finland and Florida are in different time zones. From spring to autumn, Finland is on $\\text{UTC}+3$ and Orlando, Florida on $\\text{UTC}-4$, so Finland is seven hours ahead (the west of Florida is on another time zone):",
+        "$$t_\\text{Florida}=t_\\text{Finland}-7\\,\\text{h}$$",
+        "The two countries change their clocks on different days, so for one to three weeks twice a year the gap is six hours. In winter Finland is on $\\text{UTC}+2$ and Orlando on $\\text{UTC}-5$, and the gap is again seven hours. Always check the gap for the exact date on a world-clock page before you plan a call."
+      ],
+      "title": "The time gap"
+    },
+    {
+      "type": "kuva",
+      "id": "fig-time",
+      "file": "time-gap.svg",
+      "size": "medium",
+      "alt": "Two horizontal clock strips from 0 to 24 hours, one for Finland and one for Florida. A pink box on the Finland strip at 15:00 is joined by a dashed line to a pink box on the Florida strip at 08:00.",
+      "caption": "Figure 2. The same moment on two clocks: 15:00 in Finland is 08:00 in Florida when the gap is seven hours. Drawn for this course."
+    },
+    {
+      "type": "taulukko",
+      "id": "language",
+      "title": "English for working together",
+      "lead": "Use these frames in your team. Change the words in brackets.",
+      "caption": "Sentence frames for introducing, asking, suggesting, agreeing and deciding",
+      "head": [
+        "Purpose",
+        "Frame",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Introduce yourself",
+          "Hello, I am [name]. I like [interest]. I want to work on [topic].",
+          "Hello, I am a student and I like electronics. I want to work on solar power."
+        ],
+        [
+          "Ask to repeat",
+          "Could you say that again, please? Could you speak more slowly? Do you mean [word]?",
+          "Could you say that again, please? Could you speak more slowly?"
+        ],
+        [
+          "Ask a question",
+          "Could you tell me more about [topic]? What do you mean by [word]?",
+          "Could you tell me more about your Garage? What do you mean by “pitch”?"
+        ],
+        [
+          "Suggest an idea",
+          "What about [idea]? We could [action]. How about [idea]?",
+          "What about testing three materials? We could use the same cups."
+        ],
+        [
+          "Agree",
+          "I agree. That is a good idea. I think so too.",
+          "I agree. That is a good idea because we can both do it."
+        ],
+        [
+          "Disagree politely",
+          "I see your point, but [reason]. I am not sure, because [reason].",
+          "I see your point, but we have only one thermometer. Could we use two?"
+        ],
+        [
+          "Decide together",
+          "So we decide to [decision]. Is everyone happy with that?",
+          "So we decide to test wool, foil and bubble wrap. Is everyone happy with that?"
+        ]
+      ]
+    },
+    {
+      "type": "lista",
+      "id": "work-activities",
+      "items": [
+        "Prepare: read the safety list, write your guesses and your introduction card ($4\\,\\text{min}$).",
+        "Introduce yourself to your partner team, live or in writing, and ask two questions ($8\\,\\text{min}$).",
+        "Form your international team of four to six students and agree how to talk ($4\\,\\text{min}$).",
+        "Brainstorm shared research challenges and choose one question that you can test in the same way in both places ($10\\,\\text{min}$).",
+        "Set up the editorial team: choose roles and a first list of topics ($4\\,\\text{min}$).",
+        "Book Club I: discuss how your book shows space exploration ($15\\,\\text{min}$)."
+      ],
+      "title": "Today's work",
+      "lead": "Work · $45\\,\\text{min}$. Your task for this part: leave with a first project idea and a role for every student. The challenge, the exercises and the Mission Log come after, as described in each section.",
+      "ordered": true,
+      "class": "jk-phases",
+      "list_class": "jk-strip"
+    },
+    {
+      "type": "teksti",
+      "id": "predict",
+      "text": [
+        "Before you meet your partners, write three guesses about their school in your notebook, for example about a school day, how they work in a project or what they find difficult. Use the frame: “I guess that …”.",
+        "After the introductions, mark each guess: right, wrong or I do not know. A wrong guess is useful: it shows where you must ask."
+      ],
+      "title": "Predict first"
+    },
+    {
+      "type": "taulukko",
+      "id": "routes",
+      "title": "Two ways to do the same step",
+      "lead": "Your teacher tells you which route you use today. Both routes give the same results. The asynchronous route can continue after the lesson.",
+      "caption": "Live route and asynchronous route for introductions and shared research questions",
+      "head": [
+        "Step",
+        "Live route",
+        "Asynchronous route"
+      ],
+      "rows": [
+        [
+          "Introductions",
+          "A video call with the partner team.",
+          "A recorded video of about $60\\,\\text{s}$ or a text profile, shared through your school's own channel."
+        ],
+        [
+          "Forming the team",
+          "Agree in the call who is in the team and how you talk.",
+          "Each member posts a short message; the team lists its members in a shared document."
+        ],
+        [
+          "Shared research questions",
+          "A joint call.",
+          "A shared document in which each team comments for two days."
+        ],
+        [
+          "Editorial team",
+          "The partner teams choose roles together in the call.",
+          "Each team proposes roles in a shared document and the other team comments."
+        ],
+        [
+          "Book Club I",
+          "Your reading group in class.",
+          "The same: Book Club I is local."
+        ],
+        [
+          "What you hand in",
+          "Your introduction card and your team list, as your teacher asks.",
+          "The same, through your school's own channel."
+        ]
+      ]
+    },
+    {
+      "type": "lista",
+      "id": "safety",
+      "items": [
+        "Share only what you are happy to share. Do not write your address, phone number or other private details in an introduction.",
+        "Use your school's own channel for every message and file. This course website does not collect or send anything you write.",
+        "Be kind in writing and in speech. If a message upsets you, tell your teacher."
+      ],
+      "title": "Stay safe online",
+      "lead": "Read this before you introduce yourself."
+    },
+    {
+      "type": "lista",
+      "id": "introduce",
+      "items": [
+        "Your first name or a nickname and where you live (the town is enough).",
+        "One thing you like to do and one thing you are good at.",
+        "The topic in this course that you want to work on.",
+        "Two questions for your partners."
+      ],
+      "title": "Your introduction card",
+      "lead": "Write it in your notebook before the call or the recording. Three to five sentences. Read it aloud once.",
+      "ordered": true
+    },
+    {
+      "type": "teksti",
+      "id": "brainstorm",
+      "text": [
+        "Think of a problem that science and technology could help solve. Then turn it into a question that both schools can test in the same way with ordinary items. Use the table in your notebook: one row for each idea, at least three rows.",
+        "Check each row with three questions: Can we measure it? Can both schools do the same method? Do we have the items? Choose the row where all answers are yes."
+      ],
+      "title": "Brainstorm shared research challenges"
+    },
+    {
+      "type": "taulukko",
+      "id": "brainstorm-table",
+      "title": "Brainstorm table with an example row",
+      "caption": "Template for shared research questions with one example",
+      "head": [
+        "Question",
+        "What we measure",
+        "Ordinary items",
+        "Same method in both places?"
+      ],
+      "rows": [
+        [
+          "Which wrapping keeps warm water warm longest?",
+          "Temperature every $5\\,\\text{min}$",
+          "Cups with lids, thermometer, wool felt, foil",
+          "Yes: the method of Lesson 2"
+        ],
+        [
+          "Your idea 1",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Your idea 2",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Your idea 3",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "type": "taulukko",
+      "id": "editorial",
+      "title": "Editorial team: roles and first decisions",
+      "lead": "The team makes the decisions. The roles are suggestions; you may change their names. A student may have more than one role.",
+      "caption": "Editorial roles and what each role does",
+      "head": [
+        "Role",
+        "What the person does"
+      ],
+      "rows": [
+        [
+          "Editor-in-chief",
+          "keeps the plan and the deadlines, and makes sure every voice is heard"
+        ],
+        [
+          "Section editor",
+          "looks after one category: Science and Research, Technology and Innovation, or Science Fiction 2040"
+        ],
+        [
+          "Fact-checker",
+          "checks every number and claim against a source"
+        ],
+        [
+          "Illustrator",
+          "makes or finds figures, with credit lines"
+        ],
+        [
+          "Copy editor",
+          "corrects spelling and grammar and keeps the English clear"
+        ],
+        [
+          "Peer reviewer",
+          "reads a partner's text and gives feedback with the checklist"
+        ]
+      ]
+    },
+    {
+      "type": "lista",
+      "id": "editorial-decisions",
+      "items": [
+        "the name of the magazine,",
+        "the readers it is written for,",
+        "the editorial roles,",
+        "the visual identity,",
+        "a first list of topics."
+      ],
+      "title": "What the editorial team decides",
+      "lead": "Together with your partners you take part in decisions about the points below. Today you only need roles and a first list of topics; the other points can wait."
+    },
+    {
+      "type": "teksti",
+      "id": "bookclub",
+      "text": [
+        "Today is Book Club I, “Visions of Space Exploration”. Discuss in your reading group for $15\\,\\text{min}$. The reading before the lesson is the opening of your book; it takes at most about an hour, and you do not need to finish the whole book. The books are not on this site: you read your own copy. If you have not read the opening yet, read the first pages now or listen to your group, and prepare one question.",
+        "Your question: how does the book show space exploration, and how far does that fit with scientific reality?"
+      ],
+      "title": "Book Club I: Visions of Space Exploration"
+    },
+    {
+      "type": "taulukko",
+      "id": "bookclub-table",
+      "title": "Opening section and science connection",
+      "caption": "Book Club I: opening section and science connection for each book",
+      "head": [
+        "Book",
+        "Opening section",
+        "Science connection"
+      ],
+      "rows": [
+        [
+          "A: Verne, From the Earth to the Moon",
+          "The idea of the great gun and the launch plan",
+          "The speed needed to leave a world (Exercise 6)"
+        ],
+        [
+          "B: Lovell and Kluger, Apollo 13",
+          "The Apollo programme and the start of the mission",
+          "What the Apollo programme needed to fly"
+        ],
+        [
+          "C: Weir, The Martian",
+          "The first days stranded on Mars",
+          "The conditions on Mars from Lesson 2"
+        ]
+      ]
+    },
+    {
+      "type": "lista",
+      "id": "bookclub-questions",
+      "items": [
+        "Which technology in your section exists today, and which does not?",
+        "Pick three statements from your section. Sort them: scientific fact, engineering plan or imagination.",
+        "Which person's decision matters most in your section, and why? Use “because”.",
+        "Write one sentence in your Mission Log: what did the book make you want to know?"
+      ],
+      "title": "Book Club I questions",
+      "ordered": true,
+      "lead": "Use the frame “In my opinion …, because …”."
+    },
+    {
+      "type": "lista",
+      "id": "read",
+      "items": [
+        "a short introduction card and two questions for your partner team,",
+        "one research question that both schools can test in the same way,",
+        "a role for you in the editorial team."
+      ],
+      "title": "What you have after the work",
+      "lead": "Check that you have:"
+    },
+    {
+      "type": "teksti",
+      "id": "challenge",
+      "text": [
+        "Challenge: write your team's first project idea and the editorial responsibilities. Use one page and clear English.",
+        "Do the challenge as the result of steps 3 to 5; finish it before the next lesson if you need more time ($10\\,\\text{min}$). The idea is preliminary: you choose your Mission Project in Lesson 6, and you may change it then. A Mission Project is one of four: Moon and Mars Startups, Satellite Challenge, Disaster Response with Ground Robots and Simulations, or AI-Assisted Mission Control."
+      ],
+      "title": "Challenge: your team's first plan"
+    },
+    {
+      "type": "taulukko",
+      "id": "challenge-criteria",
+      "title": "What a good first plan shows",
+      "caption": "Criteria for the team's first project idea",
+      "head": [
+        "Your plan shows",
+        "Why it matters",
+        "For example"
+      ],
+      "rows": [
+        [
+          "A question you can test",
+          "A test gives evidence, an opinion does not.",
+          "How does the material of a cup change how fast warm water cools?"
+        ],
+        [
+          "A method both schools can run",
+          "A comparison needs the same method.",
+          "Same cups, same start temperature, a reading every $5\\,\\text{min}$."
+        ],
+        [
+          "A person who needs the answer",
+          "A project is more useful when a user is named.",
+          "People who plan a base on the Moon."
+        ],
+        [
+          "Who does what",
+          "Every student has a part and the team can see it.",
+          "One student measures, one writes the table and one is the fact-checker."
+        ]
+      ],
+      "open": false
+    },
+    {
+      "type": "lista",
+      "id": "challenge-steps",
+      "items": [
+        "Write the research question in one sentence.",
+        "Write the method in three short steps.",
+        "Name the user: who needs the answer?",
+        "List the team's members with one role each, using first names or initials only.",
+        "Read the plan aloud once and fix any sentence that is hard to say."
+      ],
+      "title": "Steps",
+      "ordered": true
+    },
+    {
+      "type": "teksti",
+      "id": "ex1",
+      "text": [
+        "A Finnish class starts a video call at 15:30 Finland time. Finland is on $\\text{UTC}+3$ and Florida on $\\text{UTC}-4$. (a) What is the time difference? (b) What time is it in Florida when the call starts? (c) A Florida class has lunch at 12:00 Florida time. What time is that in Finland?"
+      ],
+      "title": "Exercise 1 · Level 1",
+      "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried. The exercises are practice after the lesson; Exercise 6 is optional ($15\\,\\text{min}$)."
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex1",
+      "summary": "Show solution to exercise 1",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Given: $\\text{UTC}+3$ for Finland and $\\text{UTC}-4$ for Florida. Asked: the time difference and two clock times. Principle: a time zone is a fixed shift from UTC, so the difference of the shifts is the difference of the clocks."
+          ]
+        },
+        {
+          "type": "kappale",
+          "text": "$$\\begin{aligned}\\Delta t&=(+3\\,\\text{h})-(-4\\,\\text{h})\\\\&=7\\,\\text{h}\\end{aligned}$$"
+        },
+        {
+          "type": "teksti",
+          "text": [
+            "(a) Finland is $7\\,\\text{h}$ ahead of Florida. No unit conversion is needed.",
+            "(b) Florida is behind, so subtract: $t_\\text{Florida}=15{:}30-7\\,\\text{h}=08{:}30$.",
+            "(c) Finland is ahead, so add: $t_\\text{Finland}=12{:}00+7\\,\\text{h}=19{:}00$.",
+            "Check: the Florida morning matches the Finnish afternoon, as in Figure 2, and the Florida lunch matches the Finnish evening, which is reasonable."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "ex2",
+      "text": [
+        "A partner team sends this message: “Hi! Let's touch base soon and get the ball rolling. It will be a piece of cake. Cheers!” Rewrite it in plain English for a reader who is not a native speaker. Include a day, a time with both time zones and one question."
+      ],
+      "title": "Exercise 2 · Level 1"
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex2",
+      "summary": "Show solution to exercise 2",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Principle: say what you mean in short sentences and replace each idiom with its meaning. “Touch base” means “talk”, “get the ball rolling” means “start” and “a piece of cake” means “easy”. “Cheers” can be “Thank you”.",
+            "Model answer: “Hello! Can we talk on Tuesday at 15:00 Finland time, which is 08:00 Florida time? Then we can start the work. I think the first test is easy to do. Thank you!”",
+            "Check: it has a day, both times, one question and no idiom. Each sentence has one idea."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "ex3",
+      "text": [
+        "Your partner suggests: “Let's heat the water to boiling for the insulation test.” You disagree because the course uses warm water only. Write three sentences with the frames: first agree with something, then disagree politely with a reason, then suggest another way."
+      ],
+      "title": "Exercise 3 · Level 2"
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex3",
+      "summary": "Show solution to exercise 3",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Principle: a polite disagreement keeps the partner's face. It has three parts: agreement, a reason, and an alternative.",
+            "Model answer: “I agree that we need a clear and strong test. I see your point, but I am not sure about boiling water, because we should use warm water only for safety. Could we both use warm water from the tap and check the temperature with a thermometer?”",
+            "Check: the answer uses the frames “I agree”, “I see your point, but …” and “Could we …?”. The reason is a real safety rule and the alternative gives both schools the same start."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "ex4",
+      "text": [
+        "Which of these questions can two schools test in the same way with ordinary items? Give a reason for each. (a) How fast does a rocket launched in Florida reach orbit? (b) How do wool, foil and bubble wrap change how fast a cup of warm water cools? (c) Which sky is more beautiful, the Finnish or the Florida one?"
+      ],
+      "title": "Exercise 4 · Level 2"
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex4",
+      "summary": "Show solution to exercise 4",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Principle: a comparable test needs a measurable quantity, a method both schools can repeat and items both schools have.",
+            "(a) No. Students cannot launch an orbital rocket, and a measurement of one would need equipment that a school does not have.",
+            "(b) Yes. The temperature can be measured every few minutes, the method is the same and the items are cups, a thermometer and common materials. This is the test of Lesson 2.",
+            "(c) No. Beauty is an opinion, not a measurement. It could become testable if the team measures something, for example the hours of clear sky in a month, but then it is a different question.",
+            "Check: only (b) meets all three conditions."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "ex5",
+      "text": [
+        "An editorial team has five jobs: (1) checks every number in an article against a source, (2) corrects grammar and spelling, (3) leads the meeting and keeps the deadlines, (4) draws a figure and writes its credit line, (5) reads a partner's text and gives feedback with a checklist. Match each job to a role from the table in the lesson."
+      ],
+      "title": "Exercise 5 · Level 2"
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex5",
+      "summary": "Show solution to exercise 5",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Principle: a role is a job with a clear output. Match the verb of the job to the role description.",
+            "(1) Fact-checker: checks claims against a source. (2) Copy editor: corrects spelling and grammar. (3) Editor-in-chief: keeps the plan and the deadlines. (4) Illustrator: makes figures with credit lines. (5) Peer reviewer: reads a partner's text and gives feedback.",
+            "Check: five jobs and five different roles, and no role is used twice."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "ex6",
+      "text": [
+        "In Verne's story, a capsule is launched from a giant gun. A body that gets all its speed at the start, with no engine after it, must reach the escape speed $v_\\text{esc}=\\sqrt{2gR}$, where $g$ is the surface gravity and $R$ the radius of the world (air is ignored). Use $g$ and $R$ from Lesson 2: Earth $9.81\\,\\text{m/s}^2$ and $6371\\,\\text{km}$, the Moon $1.62\\,\\text{m/s}^2$ and $1737\\,\\text{km}$, Mars $3.71\\,\\text{m/s}^2$ and $3390\\,\\text{km}$. (a) Calculate $v_\\text{esc}$ for each world in $\\text{km/s}$. (b) Compare with NASA's fact sheets: Earth $11.186\\,\\text{km/s}$, Moon $2.38\\,\\text{km/s}$, Mars $5.03\\,\\text{km/s}$. Why are they not exactly equal?"
+      ],
+      "title": "Exercise 6 · Level 3"
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex6",
+      "summary": "Show solution to exercise 6",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Given: $g$ and $R$ for three worlds. Asked: $v_\\text{esc}$ in $\\text{km/s}$. Principle: the kinetic energy at the start must at least equal the energy needed to leave the gravity of the world, $\\tfrac12 mv^2=\\tfrac{GMm}{R}$. With $g=\\tfrac{GM}{R^2}$ this gives the formula of the task. The mass $m$ of the capsule cancels, so the speed does not depend on it.",
+            "Unit conversion: $R=6371\\,\\text{km}=6.371\\cdot10^{6}\\,\\text{m}$ for Earth, $1.737\\cdot10^{6}\\,\\text{m}$ for the Moon and $3.390\\cdot10^{6}\\,\\text{m}$ for Mars."
+          ]
+        },
+        {
+          "type": "kappale",
+          "text": "$$\\begin{aligned}2gR&=2\\cdot9.81\\,\\text{m/s}^2\\cdot6.371\\cdot10^{6}\\,\\text{m}\\\\&=1.250\\cdot10^{8}\\,\\text{m}^2/\\text{s}^2\\\\v_\\text{Earth}&=\\sqrt{2gR}\\\\&=1.118\\cdot10^{4}\\,\\text{m/s}\\end{aligned}$$"
+        },
+        {
+          "type": "kappale",
+          "text": "$$\\begin{aligned}2gR&=2\\cdot1.62\\,\\text{m/s}^2\\cdot1.737\\cdot10^{6}\\,\\text{m}\\\\&=5.628\\cdot10^{6}\\,\\text{m}^2/\\text{s}^2\\\\v_\\text{Moon}&=\\sqrt{2gR}\\\\&=2.372\\cdot10^{3}\\,\\text{m/s}\\end{aligned}$$"
+        },
+        {
+          "type": "kappale",
+          "text": "$$\\begin{aligned}2gR&=2\\cdot3.71\\,\\text{m/s}^2\\cdot3.390\\cdot10^{6}\\,\\text{m}\\\\&=2.515\\cdot10^{7}\\,\\text{m}^2/\\text{s}^2\\\\v_\\text{Mars}&=\\sqrt{2gR}\\\\&=5.015\\cdot10^{3}\\,\\text{m/s}\\end{aligned}$$"
+        },
+        {
+          "type": "teksti",
+          "text": [
+            "(a) Answer, with three significant figures as the data have: $v_\\text{Earth}=11.2\\,\\text{km/s}$, $v_\\text{Moon}=2.37\\,\\text{km/s}$, $v_\\text{Mars}=5.02\\,\\text{km/s}$.",
+            "(b) The values agree within about $0.5\\,\\%$. They differ a little because NASA calculates from the product $GM$ and the mean radius, while the surface $g$ of the table is slightly smaller than $GM/R^2$ (the world spins, and the value is rounded), so the computed speeds come out a little low. The formula itself is exact for a round, non-rotating world.",
+            "Check: the Moon has a small $g$ and a small $R$, so its escape speed is the smallest, and Earth's is the largest, about four to five times the Moon's. The order is reasonable. A rocket does not need this speed at the start because its engines keep pushing; a gun would have to give all of it at once."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lista",
+      "id": "wrapup",
+      "items": [
+        "Who is in my team, and what is my role? One or two sentences.",
+        "What is our first research question, and why can both schools test it? One sentence with “because”.",
+        "What did the book make me want to know, or what would I ask my partners next? One sentence."
+      ],
+      "title": "Wrap-up: Mission Log entry",
+      "lead": "$10\\,\\text{min}$. Write your entry in your notebook. Keep your introduction card and your table: they are the start of your Mission Project and your magazine work.",
+      "ordered": true
+    },
+    {
+      "type": "lista",
+      "id": "exit",
+      "items": [
+        "It is 16:00 in Finland and the gap is seven hours. What time is it in Florida?",
+        "Rewrite “Let's circle back after we crack this” in plain English.",
+        "Which question can be a shared test: “Is wool warm?” or “How many degrees does the water in a wool-wrapped cup cool in $20\\,\\text{min}$?”"
+      ],
+      "title": "Check yourself",
+      "lead": "Answer in your notebook in one sentence each, then open the answers ($5\\,\\text{min}$).",
+      "ordered": true
+    },
+    {
+      "type": "avattava",
+      "id": "sol-check",
+      "summary": "Show answers to the check questions",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "1. $t_\\text{Florida}=16{:}00-7\\,\\text{h}=09{:}00$. Finland is ahead, so Florida shows an earlier time.",
+            "2. “Let's talk again after we solve this.” “Circle back” means “return to a subject later” and “crack” means “solve”.",
+            "3. The second one. It has a quantity that can be measured, a unit, a time and a method that any school can repeat. “Is wool warm?” has no measurement."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "project",
+      "text": [
+        "Today you form the international team and write a preliminary idea. In Lesson 6 you choose your Mission Project and write the Mission Proposal, and your idea may change then. Your editorial role and topic list carry into the magazine: the results section follows in Lesson 9 and the article in Lesson 13.",
+        "Book Club I is the first of four milestones. The next one is in Lesson 7."
+      ],
+      "title": "How this lesson feeds your project"
+    },
+    {
+      "type": "teksti",
+      "id": "next",
+      "text": [
+        "After this lesson, finish the challenge, try the exercises, read about the Mission Projects and look again at your question. Next you meet the Engineering Toolkit in Lesson 5, and in Lesson 6 you choose your Mission Project."
+      ],
+      "title": "Next steps"
+    },
+    {
+      "type": "linkit",
+      "id": "sources",
+      "title": "Sources",
+      "lead": "Course pages on this site, and the NASA values of Exercise 6. The time offsets in the lesson are the standard offsets of summer time in each place; check the gap for your date on a world-clock page.",
+      "links": [
+        {
+          "title": "Mission Projects (this site)",
+          "href": "transatlantic-mission-projects.html"
+        },
+        {
+          "title": "Book Club (this site)",
+          "href": "transatlantic-book-club.html"
+        },
+        {
+          "title": "NASA Earth fact sheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+        },
+        {
+          "title": "NASA Moon fact sheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+        },
+        {
+          "title": "NASA Mars fact sheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+        }
+      ],
+      "open": false
+    }
+  ],
+  "stages": [
+    {
+      "id": "start",
+      "title": "Start",
+      "blocks": [
+        "question",
+        {
+          "beside": [
+            "fig-team",
+            "objectives"
+          ]
+        },
+        "question-2",
+        "activities",
+        "concepts"
+      ]
+    },
+    {
+      "id": "learn",
+      "title": "Learn",
+      "blocks": [
+        "vocabulary",
+        "compare",
+        "ahjo-q",
+        "intercultural",
+        "clock",
+        "fig-time",
+        "language"
+      ]
+    },
+    {
+      "id": "investigate",
+      "title": "Investigate",
+      "blocks": [
+        "work-activities",
+        "predict",
+        "routes",
+        "safety",
+        "introduce",
+        "brainstorm",
+        "brainstorm-table",
+        "editorial",
+        "editorial-decisions",
+        "bookclub",
+        "bookclub-table",
+        "bookclub-questions",
+        "read"
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Challenge",
+      "blocks": [
+        "challenge",
+        "challenge-criteria",
+        "challenge-steps"
+      ]
+    },
+    {
+      "id": "exercises",
+      "title": "Exercises",
+      "blocks": [
+        {
+          "task": [
+            "ex1",
+            "sol-ex1"
+          ]
+        },
+        {
+          "task": [
+            "ex2",
+            "sol-ex2"
+          ]
+        },
+        {
+          "task": [
+            "ex3",
+            "sol-ex3"
+          ]
+        },
+        {
+          "task": [
+            "ex4",
+            "sol-ex4"
+          ]
+        },
+        {
+          "task": [
+            "ex5",
+            "sol-ex5"
+          ]
+        },
+        {
+          "task": [
+            "ex6",
+            "sol-ex6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wrap-up",
+      "title": "Wrap-up",
+      "blocks": [
+        "wrapup",
+        "exit",
+        "sol-check",
+        "project",
+        "next",
+        "sources"
+      ]
+    }
+  ]
+}
