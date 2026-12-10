@@ -409,7 +409,7 @@
       "choices": [
         {
           "text": "$10^{4}\\,\\text{Bq}$",
-          "feedback": "Oikein: K-40-ytimiä on $N = 2{,}5\\cdot10^{20}$, hajoamisvakio on $\\lambda = \\ln 2/T_{1/2} = 1{,}76\\cdot10^{-17}\\,\\text{s}^{-1}$ ja $A = \\lambda N = 4{,}4\\cdot10^{3}\\,\\text{Bq}$. Kerroin 4,4 on yli $3$, joten suuruusluokka on $10^{4}\\,\\text{Bq}$.",
+          "feedback": "Oikein: K-40-ytimiä on $N = 2{,}5\\cdot10^{20}$, hajoamisvakio on $\\lambda = 1{,}76\\cdot10^{-17}\\,\\text{s}^{-1}$ ja $A = \\lambda N = 4{,}4\\cdot10^{3}\\,\\text{Bq}$. Kerroin 4,4 on yli $3$, joten suuruusluokka on $10^{4}\\,\\text{Bq}$.",
           "correct": true
         },
         {

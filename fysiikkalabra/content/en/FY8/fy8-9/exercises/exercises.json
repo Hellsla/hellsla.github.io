@@ -409,7 +409,7 @@
       "choices": [
         {
           "text": "$10^{4}\\,\\text{Bq}$",
-          "feedback": "Correct: the number of K-40 nuclei is $N = 2.5\\cdot10^{20}$, the decay constant is $\\lambda = \\ln 2/T_{1/2} = 1.76\\cdot10^{-17}\\,\\text{s}^{-1}$ and $A = \\lambda N = 4.4\\cdot10^{3}\\,\\text{Bq}$. The factor 4.4 is above $3$, so the order of magnitude is $10^{4}\\,\\text{Bq}$.",
+          "feedback": "Correct: the number of K-40 nuclei is $N = 2.5\\cdot10^{20}$, the decay constant is $\\lambda = 1.76\\cdot10^{-17}\\,\\text{s}^{-1}$ and $A = \\lambda N = 4.4\\cdot10^{3}\\,\\text{Bq}$. The factor 4.4 is above $3$, so the order of magnitude is $10^{4}\\,\\text{Bq}$.",
           "correct": true
         },
         {
