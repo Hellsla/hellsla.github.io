@@ -127,12 +127,12 @@ _A failure analysis is also a risk assessment: it asks what could fail, how bad 
 | 5. What do we do next time? | One change that would stop the same chain. | Measure the battery voltage before every test and write it in the plan. |
 
 ## [teksti] bookclub: Book Club III: Science, Technology and Human Decisions
-Today is Book Club III. Discuss in your reading group for $6\,\text{min}$. The reading before the lesson is one section of your book; it takes at most about an hour, and you do not need to finish the whole book. The books are not on this site: you read your own copy. If you have not read the section, listen to your group and prepare one question.
+Today is Book Club III. You read the whole book at home, at your own pace. In the lesson you only talk about it in your reading group for $6\,\text{min}$. The books are not on this site: you read your own copy. If you have not read the part for today, listen to your group and prepare one question.
 
 Your question: who decides what, when the technology fails, and how sure can they be? Roles as in Lesson 7: Discussion Leader, Science Detective, Vocabulary Explorer, Critical Thinker, Future Innovator.
 
 
-## [taulukko] bookclub-table: Section and science connection
+## [taulukko] bookclub-table: Part of the book and science connection
 | Book | Section | Science connection |
 | A: Verne, From the Earth to the Moon | Launch and aftermath (the story as written) | Whether the launch method suits people (compare with Lesson 7, Exercise 5) |
 | B: Lovell and Kluger, Apollo 13 | The crisis and its solutions | The failure analysis of today |

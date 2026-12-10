@@ -333,7 +333,7 @@
    "type": "teksti",
    "id": "bookclub",
    "text": [
-    "Today is Book Club III. Discuss in your reading group for $6\\,\\text{min}$. The reading before the lesson is one section of your book; it takes at most about an hour, and you do not need to finish the whole book. The books are not on this site: you read your own copy. If you have not read the section, listen to your group and prepare one question.",
+    "Today is Book Club III. You read the whole book at home, at your own pace. In the lesson you only talk about it in your reading group for $6\\,\\text{min}$. The books are not on this site: you read your own copy. If you have not read the part for today, listen to your group and prepare one question.",
     "Your question: who decides what, when the technology fails, and how sure can they be? Roles as in Lesson 7: Discussion Leader, Science Detective, Vocabulary Explorer, Critical Thinker, Future Innovator."
    ],
    "title": "Book Club III: Science, Technology and Human Decisions"
@@ -341,7 +341,7 @@
   {
    "type": "taulukko",
    "id": "bookclub-table",
-   "title": "Section and science connection",
+   "title": "Part of the book and science connection",
    "caption": "Book Club III: section and science connection for each book",
    "head": [
     "Book",
