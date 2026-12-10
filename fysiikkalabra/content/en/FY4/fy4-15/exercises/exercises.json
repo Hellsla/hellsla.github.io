@@ -326,7 +326,7 @@
         },
         {
           "text": "The speed $50\\,\\text{km/h}$ can be put into the formula as it is, because the other quantities are already in SI units.",
-          "feedback": "The unit decides: the formula needs the speed in metres per second, $50\\,\\text{km/h} = 13.9\\,\\text{m/s}$. The third power magnifies the error: the result would be $8.1\\cdot10^{4}\\,\\text{W}$, $47$ times too much."
+          "feedback": "The unit decides: the formula needs the speed in metres per second, $50\\,\\text{km/h} = 13.9\\,\\text{m/s}$. The third power magnifies the error: the result would be $8.1\\cdot10^{4}\\,\\text{W}$, $3.6^3 \\approx 47$ times too much."
         },
         {
           "text": "The power of an air flow grows with the speed, so $P = \\tfrac{1}{2}\\rho A v$.",

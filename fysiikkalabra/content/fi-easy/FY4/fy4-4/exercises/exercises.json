@@ -314,7 +314,7 @@
         },
         {
           "text": "$10^{4}\\,\\text{N}$",
-          "feedback": "Tämä syntyy, jos $400\\,\\text{t}$ muunnetaan väärin massaksi $4{,}0\\cdot10^{4}\\,\\text{kg}$. Silloin $F \\approx 1{,}5\\cdot10^{4}\\,\\text{N}$. Oikea massa on $400 \\cdot 1000\\,\\text{kg} = 4{,}0\\cdot10^{5}\\,\\text{kg}$."
+          "feedback": "Tämä syntyy, jos $400\\,\\text{t}$ muunnetaan väärin massaksi $4{,}0\\cdot10^{4}\\,\\text{kg}$. Silloin $4{,}0\\cdot10^{4}\\,\\text{kg} \\cdot 0{,}37\\,\\text{m/s}^2 \\approx 1{,}5\\cdot10^{4}\\,\\text{N}$. Oikea massa on $400 \\cdot 1000\\,\\text{kg} = 4{,}0\\cdot10^{5}\\,\\text{kg}$."
         },
         {
           "text": "$10^{5}\\,\\text{N}$",
@@ -323,7 +323,7 @@
         },
         {
           "text": "$10^{6}\\,\\text{N}$",
-          "feedback": "Tämä syntyy, kun $80\\,\\text{km/h}$ sijoitetaan sellaisenaan: $a = 80 : 60 \\approx 1{,}3\\,\\text{m/s}^2$ ja $F \\approx 5{,}3\\cdot10^{5}\\,\\text{N}$. Kilometrit tunnissa on muunnettava, koska $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$. Muuten kiihtyvyys tulee $3{,}6$-kertaisesti liian suureksi."
+          "feedback": "Tämä syntyy, kun $80\\,\\text{km/h}$ sijoitetaan sellaisenaan: $a = 80 : 60 \\approx 1{,}3\\,\\text{m/s}^2$ ja $F \\approx 4{,}0\\cdot10^{5}\\,\\text{kg} \\cdot 1{,}3\\,\\text{m/s}^2 \\approx 5{,}3\\cdot10^{5}\\,\\text{N}$. Kilometrit tunnissa on muunnettava, koska $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$. Muuten kiihtyvyys tulee $3{,}6$-kertaisesti liian suureksi."
         }
       ],
       "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
@@ -335,7 +335,7 @@
         },
         {
           "text": "Lasketaan $a = 80 : 60$ suoraan, koska luvut ovat samassa tehtävässä ja yksiköt hoituvat itsestään.",
-          "feedback": "Yksiköt eivät hoidu itsestään: $80\\,\\text{km/h}$ on $22{,}2\\,\\text{m/s}$. Jakolasku $80 : 60$ antaisi $1{,}3$ ja voimaksi $5{,}3\\cdot10^{5}\\,\\text{N}$, eli $3{,}6$ kertaa liikaa. Oikea kiihtyvyys on $0{,}37\\,\\text{m/s}^2$."
+          "feedback": "Yksiköt eivät hoidu itsestään: $80\\,\\text{km/h}$ on $22{,}2\\,\\text{m/s}$. Luvun $80$ jakaminen luvulla $60$ antaisi $1{,}3$ ja voimaksi $5{,}3\\cdot10^{5}\\,\\text{N}$, eli $3{,}6$ kertaa liikaa. Oikea kiihtyvyys on $0{,}37\\,\\text{m/s}^2$."
         },
         {
           "text": "Voima on massa kertaa nopeus, $F = mv$.",

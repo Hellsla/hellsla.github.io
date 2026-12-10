@@ -146,7 +146,7 @@
       "choices": [
         {
           "text": "$10^{0}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, jos kiihtyvyyden luku $2{,}8$ luetaan matkaksi. Kiihtyvyys on $a = 70\\,\\text{m/s} : 25\\,\\text{s} \\approx 2{,}8\\,\\text{m/s}^2$. Kymmenen metrin matkalla kone saavuttaisi vain nopeuden $7{,}5\\,\\text{m/s}$, ei $70\\,\\text{m/s}$."
+          "feedback": "Tämä syntyy, jos kiihtyvyyden luku luetaan matkaksi: $a = 70\\,\\text{m/s} : 25\\,\\text{s} \\approx 2{,}8\\,\\text{m/s}^2$. Matkalla $10\\,\\text{m}$ kone saavuttaisi vain nopeuden $\\sqrt{2 \\cdot 2{,}8\\,\\text{m/s}^2 \\cdot 10\\,\\text{m}} \\approx 7{,}5\\,\\text{m/s}$, ei $70\\,\\text{m/s}$."
         },
         {
           "text": "$10^{2}\\,\\text{m}$",
@@ -159,7 +159,7 @@
         },
         {
           "text": "$10^{4}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, jos kaavaan $s = \\tfrac{1}{2}at^2$ sijoitetaan kiihtyvyyden paikalle nopeus. Silloin saadaan $\\tfrac{1}{2} \\cdot 70 \\cdot 25^2 \\approx 2{,}2\\cdot10^{4}\\,\\text{m}$, ja kiitotie olisi $22\\,\\text{km}$ pitkä. Kaavassa on kiihtyvyys $a \\approx 2{,}8\\,\\text{m/s}^2$."
+          "feedback": "Tämä syntyy, jos kaavaan $s = \\tfrac{1}{2}at^2$ sijoitetaan kiihtyvyyden paikalle nopeus. Silloin saadaan $\\tfrac{1}{2} \\cdot 70 \\cdot 25^2 \\approx 2{,}2\\cdot10^{4}\\,\\text{m}$, ja kiitotie olisi $22\\,\\text{km}$ pitkä. Kaavassa on kiihtyvyys $a = v : t \\approx 2{,}8\\,\\text{m/s}^2$."
         }
       ]
     }

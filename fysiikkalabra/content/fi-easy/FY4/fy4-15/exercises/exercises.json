@@ -326,7 +326,7 @@
         },
         {
           "text": "Nopeus $50\\,\\text{km/h}$ voidaan sijoittaa kaavaan sellaisenaan, koska muut suureet ovat jo SI-yksiköissä.",
-          "feedback": "Yksikkö ratkaisee. Kaava vaatii nopeuden metreinä sekunnissa, ja $50\\,\\text{km/h} = 13{,}9\\,\\text{m/s}$. Kolmas potenssi voimistaa virheen: tulos olisi $8{,}1\\cdot10^{4}\\,\\text{W}$, eli $47$ kertaa liikaa."
+          "feedback": "Yksikkö ratkaisee. Kaava vaatii nopeuden metreinä sekunnissa, ja $50\\,\\text{km/h} = 13{,}9\\,\\text{m/s}$. Kolmas potenssi voimistaa virheen: tulos olisi $8{,}1\\cdot10^{4}\\,\\text{W}$, eli $3{,}6^3 \\approx 47$ kertaa liikaa."
         },
         {
           "text": "Ilmavirran teho kasvaa nopeuden mukana, joten $P = \\tfrac{1}{2}\\rho A v$.",

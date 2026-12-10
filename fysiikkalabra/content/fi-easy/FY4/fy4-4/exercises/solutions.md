@@ -325,7 +325,7 @@ Kiihtyvyys on $2{,}0\,\text{m/s}^2$ työntövoiman suuntaan. Vastauksessa on kak
 
 **Kaava symbolein.** $a = \dfrac{\Delta v}{\Delta t}$ ja $F = ma$.
 
-**Arvio päässä.** Nopeus on noin $22\,\text{m/s}$. Siis $a \approx 22 : 60 \approx 0{,}4\,\text{m/s}^2$ ja $F \approx 4\cdot10^{5}\,\text{kg} \cdot 0{,}4\,\text{m/s}^2 \approx 1{,}6\cdot10^{5}\,\text{N}$. Suuruusluokka on noin $10^{5}\,\text{N}$.
+**Arvio päässä.** Nopeus on $v \approx 22\,\text{m/s}$. Siis $a \approx 22 : 60 \approx 0{,}4\,\text{m/s}^2$ ja $F \approx 4\cdot10^{5}\,\text{kg} \cdot 0{,}4\,\text{m/s}^2 \approx 1{,}6\cdot10^{5}\,\text{N}$. Suuruusluokka on noin $10^{5}\,\text{N}$.
 
 **Tarkempi lasku.** $a = 22{,}2\,\text{m/s} : 60\,\text{s} \approx 0{,}37\,\text{m/s}^2$ ja $F = 4{,}0\cdot10^{5}\,\text{kg} \cdot 0{,}37\,\text{m/s}^2 \approx 1{,}5\cdot10^{5}\,\text{N}$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{5}\,\text{N}$.
 

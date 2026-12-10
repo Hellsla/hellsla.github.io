@@ -146,7 +146,7 @@
       "choices": [
         {
           "text": "$10^{0}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, jos kiihtyvyyden luku $a = 70\\,\\text{m/s} : 25\\,\\text{s} \\approx 2{,}8\\,\\text{m/s}^2$ luetaan matkaksi. Kymmenen metrin matkalla kone saavuttaisi vain nopeuden $\\sqrt{2 \\cdot 2{,}8\\,\\text{m/s}^2 \\cdot 10\\,\\text{m}} \\approx 7{,}5\\,\\text{m/s}$, ei $70\\,\\text{m/s}$."
+          "feedback": "Tämä syntyy, jos kiihtyvyyden luku $a = 70\\,\\text{m/s} : 25\\,\\text{s} \\approx 2{,}8\\,\\text{m/s}^2$ luetaan matkaksi. Matkalla $10\\,\\text{m}$ kone saavuttaisi vain nopeuden $\\sqrt{2 \\cdot 2{,}8\\,\\text{m/s}^2 \\cdot 10\\,\\text{m}} \\approx 7{,}5\\,\\text{m/s}$, ei $70\\,\\text{m/s}$."
         },
         {
           "text": "$10^{2}\\,\\text{m}$",

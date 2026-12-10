@@ -165,7 +165,7 @@
       "choices": [
         {
           "text": "$10^{0}\\,\\text{m/s}$",
-          "feedback": "Tämä syntyy, jos kaavasta jää pois $2g$: $v = \\sqrt{h} \\approx 2{,}2\\,\\text{m/s}$. Tällä nopeudella sukeltaja ehtisi pudota vain $h = v^2 : 2g \\approx 0{,}25\\,\\text{m}$. Se ei ole viisi metriä."
+          "feedback": "Tämä syntyy, jos kaavasta jää pois $2g$: $v = \\sqrt{h} \\approx 2{,}2\\,\\text{m/s}$. Nopeudella $2{,}2\\,\\text{m/s}$ sukeltaja ehtisi pudota vain $h = v^2 : 2g \\approx 0{,}25\\,\\text{m}$. Se ei ole viisi metriä."
         },
         {
           "text": "$10^{1}\\,\\text{m/s}$",
