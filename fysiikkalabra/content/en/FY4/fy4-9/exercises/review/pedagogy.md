@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b7ba378ce55ce8db
+CONTENT-HASH: 85c8c2ba783c3023
 SCOPE: delta added-exercise from 228beb400ac948b4 base 7c23a78e2fbb
 
 ## Blocking
@@ -9,7 +9,6 @@ SCOPE: delta added-exercise from 228beb400ac948b4 base 7c23a78e2fbb
 (none)
 
 ## Checked
-- Level 2 fit: chains v = √(2gh), p = mv and F = Δp/Δt; authentic landing context with a safety message (bending knees).
-- Distractors and reasons are misconception-based (time misread, p read as F, weight as stopping force, time irrelevant) and the numbers check (62 N, 6.2e4, 89 m/s², nine times the weight).
-- Solution is followable; the knee-bending comparison (620 N) links to the lesson's impulse idea.
-- Not a repeat of L3-02 (seat belt, given data) or L2-03; adds the estimation kind to the level.
+- Diff: the 10^3 choice no longer reads momentum as a force (that duplicated the reason option "F = mv") but misreads the time as 0.5 s (620 N); a real misreading, number checks (310/0.5), and the 10^2 and 10^5 choices still give a graded ladder of time errors.
+- Level 2 fit, staged solution and the knee-bending link are unchanged and still consistent (620 N appears in the reasonableness note).
+- Reasons still cover the momentum-as-force, weight-as-stopping-force and time-irrelevant misconceptions.
