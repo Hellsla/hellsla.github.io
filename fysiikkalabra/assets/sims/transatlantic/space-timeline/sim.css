@@ -14,7 +14,7 @@
 #sim-root .stl-btn[aria-expanded=true]::after{content:"\2212"}
 .stl-panel{position:relative;z-index:1;margin:.3rem 0 .6rem calc(.75rem + 4.3rem + 1.3rem);padding:.75rem;background:var(--surface,#fff);border:1px solid var(--line,#e3dccb);border-radius:12px;display:grid;gap:.75rem;grid-template-columns:1fr}
 .stl-panel[hidden]{display:none}
-.stl-fig{margin:0}.stl-fig img{display:block;width:100%;height:auto;border-radius:8px;background:#00174f}
+.stl-fig{margin:0}.stl-fig img{display:block;width:100%;height:auto;border-radius:8px}
 .stl-fig figcaption{margin-top:.4rem;font-size:var(--fs-small,.875rem);line-height:1.45;color:var(--ink-2,#474c5b)}
 .stl-text{margin:0;font-size:var(--fs-body,1.0625rem)}
 @media (min-width:760px){.stl-panel{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
