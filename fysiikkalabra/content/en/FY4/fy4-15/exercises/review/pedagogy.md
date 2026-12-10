@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ef00abf4751d27fa
+CONTENT-HASH: d59072f4a85201b5
+SCOPE: delta added-exercise from ef00abf4751d27fa base 7c23a78e2fbb
 
 ## Blocking
 (none)
 
 ## Polish
-1. exercises/solutions.md (the ratio tasks: power at a different wind speed, at a different rotor diameter) — the full five-equation derivation of $P = \tfrac12\eta\rho A v^3$ is repeated before a one-line ratio; for these two a shorter row ("the power is $P = \tfrac12\eta\rho A v^3$ (derived in the worked example)") would keep the ratio visible. Same for the repeated hydropower derivation in the flow-rate and monthly-energy tasks.
-2. exercises/solutions.md (repeated Formula rows) — "$P_{\text{wind}}$" and "$P_\text{wind}$" are both used; use the second form throughout.
-3. exercises/solutions.md (the monthly-energy task) — the row ends "$E = Pt$, so $E = \eta\rho g h\,(\sum Q)\,t$" after the derivation of $P$; add one clause saying that $\eta$, $\rho$, $g$ and $h$ are constant so the flow rates can be summed.
+- exercises.json fy4-15-L2-11 — close to L2-08 (same P = ½ρAv³, km/h conversion, order of magnitude); L2-11 is the easier of the two and sits after it. Consider placing it before L2-08.
+- choice 10^2 feedback — "Its unit is the newton, not the watt" is hard to follow; add that ½ρAv² has the unit kg·m/s² = N.
 
 ## Checked
-- Delta: the Kaava rewrite plus paragraph splits only; numbers, answers, ids, tasks and tolerances unchanged (exercises.json: only the teacher-approved removal of the example-data marker from captions).
-- Wind tasks now start from $m = \rho A v t$, $E_\text{k} = \tfrac12 mv^2$, $P_\text{wind} = E_\text{k}/t$ and $\eta = P/P_\text{wind}$; water tasks from $E_\text{p} = mgh$, $m = \rho V = \rho Q t$, $P_\text{o} = E_\text{p}/t$ and $\eta = P/P_\text{o}$; the derivations are correct and the cancellation of $t$ is shown.
-- The solved-for forms ($Q$, $\eta$, $E$, $k$ and $\eta = 2k/\rho A$) follow from the combined formula in the order shown, and each Substitution still uses them.
-- The reflection that the combined formula is now derived in every solution matches the teacher's rule (basic laws, then combined formula, simplify to the end).
-- Paragraph splits (Principle, Model answers, Reasonableness) give one idea per paragraph.
-- Captures: none opened (derivation/presentation rewrite judged from the diff).
+- Level 2 fit: conversion plus cubic dependence; a one-formula estimate with density given from MAFY.
+- Distractors check (9 W, 125, 8.1e4 W, factor 3.6³ about 47) and name real errors; the reasoning question addresses the linear-in-v and unit misconceptions.
+- Solution is staged (conversion, symbols, mental estimate, closer calculation, comparison) and followable.

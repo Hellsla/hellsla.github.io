@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 228beb400ac948b4
+CONTENT-HASH: b7ba378ce55ce8db
+SCOPE: delta added-exercise from 228beb400ac948b4 base 7c23a78e2fbb
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] solutions.md, airbag task — the Formula paragraph is still one block of about 75 words; a break before "For the rigid obstacle" would read lighter (Round 1 polish, unchanged).
+- [Minor] solutions.md fy4-9-L2-10: the three calculation blocks are separated only by "and"; fine, but the estimate and closer calculation read slightly long.
 
 ## Checked
-- Round 2 delta (solutions.md, airbag task: stopping time now $\Delta t_\text{e} = 25\,\text{ms}$ in Formula and Substitution c). Opened content/en/FY4/fy4-9/review/shots/fy4-9-open-exercises-L3-1280-6.png (airbag task Principle, Formula, Conversions, Substitution, Answer).
-- The symbol $\Delta t_\text{e}$ is defined where first used, distinct from the graph's $\Delta t = 10\,\text{ms}$, used consistently in formula, display and substitution; renders with upright unit, nothing clipped. Hash unchanged at end.
+- Added exercise fy4-9-L2-10: opened fy4-9-open-exercises-L2-1280-12.png and -13.png (choices, reasons with feedback, whole solution, rows with kg·m/s and 6.2·10^3 N). Notation, units and layout fine.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
