@@ -56,20 +56,24 @@
       "choices": [
         {
           "text": "The wool stays neutral, because the friction creates new electrons in the rod out of nothing.",
-          "feedback": "Charge is not created out of nothing. Electrons are not made but move from one object to the other, so the negative charge the rod received is missing from somewhere else: from the wool."
+          "feedback": "Charge is not created out of nothing. Electrons are not made but move from one object to the other, so the negative charge the rod received is missing from somewhere else: from the wool.",
+          "figure": "fy6-10/pick-wool-neutral"
         },
         {
           "text": "The wool is negative like the rod, because the friction gives both of them extra electrons.",
-          "feedback": "Neither can get electrons without them coming from somewhere. When the rod gains electrons, the wool must lose some, so the wool stays positive."
+          "feedback": "Neither can get electrons without them coming from somewhere. When the rod gains electrons, the wool must lose some, so the wool stays positive.",
+          "figure": "fy6-10/pick-wool-negative"
         },
         {
           "text": "The wool is positive and equal in magnitude, because electrons moved to the rod.",
           "correct": true,
-          "feedback": "Correct: when rubbing, electrons move from one object to the other. The rod gained electrons and the wool lost the same number, so the charges of the objects are equal in magnitude but opposite in sign, and the total charge is conserved."
+          "feedback": "Correct: when rubbing, electrons move from one object to the other. The rod gained electrons and the wool lost the same number, so the charges of the objects are equal in magnitude but opposite in sign, and the total charge is conserved.",
+          "figure": "fy6-10/pick-wool-equal-positive"
         },
         {
           "text": "The wool is positive but less charged, because part of the charge turned into heat.",
-          "feedback": "Charge does not turn into anything else or disappear. According to the conservation of charge, the total charge of an isolated system stays the same, so the charge of the wool is equal in magnitude to that of the rod."
+          "feedback": "Charge does not turn into anything else or disappear. According to the conservation of charge, the total charge of an isolated system stays the same, so the charge of the wool is equal in magnitude to that of the rod.",
+          "figure": "fy6-10/pick-wool-less-positive"
         }
       ]
     },

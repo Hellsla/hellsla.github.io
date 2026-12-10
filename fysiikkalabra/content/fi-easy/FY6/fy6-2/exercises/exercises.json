@@ -55,19 +55,23 @@
       "choices": [
         {
           "text": "Mittari liitetään lampun napojen väliin. Silloin mittari mittaa lampun yli olevan virran.",
+          "figure": "fy6-2/pick-parallel-lamp",
           "feedback": "Näin kytketään jännitemittari. Virtaa ei mitata komponentin yli. Virtamittari rinnalla ohjaa virran lampun ohi ja tekee oikosulun, koska sen resistanssi on hyvin pieni."
         },
         {
           "text": "Mittari liitetään pariston napojen väliin. Silloin mittari mittaa pariston antaman virran.",
+          "figure": "fy6-2/pick-parallel-battery",
           "feedback": "Pariston napojen väliin kytketty virtamittari on oikosulussa. Sen pieni resistanssi päästää suuren virran, ja virta voi polttaa mittarin sulakkeen. Mittari kuuluu piirin johtoon."
         },
         {
           "text": "Piiri avataan ja mittari asetetaan aukkoon. Silloin lampun virta kulkee mittarin läpi.",
+          "figure": "fy6-2/pick-series-gap",
           "feedback": "Oikein: virta mitataan siitä kohdasta, jonka läpi se kulkee. Haarattomassa piirissä virta on kaikkialla sama. Mittari sarjassa lampun kanssa näyttää siksi lampun virran.",
           "correct": true
         },
         {
           "text": "Mittari asetetaan lampun viereen ilman johtoja. Silloin mittari tunnistaa virran lampun säteilystä.",
+          "figure": "fy6-2/pick-unconnected",
           "feedback": "Yleismittari mittaa virran vain, kun virta kulkee sen sisäisen vastuksen läpi. Mittari ei tunnista virtaa kauempaa. Sen on oltava osa virtapiiriä."
         }
       ]

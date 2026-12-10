@@ -50,6 +50,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: the force at different places",
       "justify": true,
       "reveal": {
@@ -60,19 +61,23 @@
       "choices": [
         {
           "text": "The force always increases when the ball moves closer to either plate, because the charges of the plate are then closer.",
+          "figure": "fy6-11/opt-ushape",
           "feedback": "The readings of the model refute this: the force is $100\\,\\mu\\text{N}$ both $0.5\\,\\text{cm}$ from the lower plate and $0.5\\,\\text{cm}$ from the upper plate. The dependence of Coulomb's law on distance applies to point charges. Near a large plate most of its charges are at the sides of the ball, and the sideways parts of their forces cancel each other."
         },
         {
           "text": "The force stays the same everywhere between the plates and does not depend on the height of the ball.",
+          "figure": "fy6-11/opt-const",
           "correct": true,
           "feedback": "The readings of the model support this: the force is $100\\,\\mu\\text{N}$ at every height from $0.5\\,\\text{cm}$ to $3.5\\,\\text{cm}$, and it always points straight down. The field between the plates is uniform: the same strength and direction everywhere between the plates."
         },
         {
           "text": "The force is greatest halfway between the plates, because there both plates act on the ball equally.",
+          "figure": "fy6-11/opt-arch",
           "feedback": "In the model the force halfway is as large as near the plates, $100\\,\\mu\\text{N}$. The positive plate pushes and the negative plate pulls the ball in the same direction everywhere between the plates, and the effect of neither plate depends on the distance."
         },
         {
           "text": "The force increases when the ball approaches the positive plate and decreases when it approaches the negative plate.",
+          "figure": "fy6-11/opt-toward-plus",
           "feedback": "The readings of the model refute this: the force is $100\\,\\mu\\text{N}$ near both plates. The push of the positive plate and the pull of the negative plate do not change with the distance, so their sum is the same at every height."
         }
       ]
@@ -478,24 +483,29 @@
       "id": "tarkistus-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Concept",
       "prompt": "An electron is at rest between two horizontal plates. The upper plate is positive and the lower one negative. In which directions do the electric field of the plates and the electric force on the electron point?",
       "choices": [
         {
           "text": "The field points down, but the force points up towards the positive plate.",
+          "figure": "fy6-11/opt-e-down-f-up",
           "correct": true,
           "feedback": "Correct. The direction of the field is the direction of the force on a positive charge, that is, from the positive plate to the negative one, down. The electron is negative, so the force on it, $\\overline{F} = q\\overline{E}$, points against the field, up."
         },
         {
           "text": "The field and the force both point down, because the force is always in the direction of the field.",
+          "figure": "fy6-11/opt-both-down",
           "feedback": "The force is in the direction of the field only for a positive charge. The charge of the electron is negative, so in the equation $\\overline{F} = q\\overline{E}$ the direction of the force turns around: the force points up, towards the positive plate."
         },
         {
           "text": "The field and the force both point up, because the field goes towards the positive plate.",
+          "figure": "fy6-11/opt-both-up",
           "feedback": "Field lines start from positive charges and end on negative ones, so the field points down from the positive plate. The force points up, because the electron is negative."
         },
         {
           "text": "The field points down, but no force acts on the electron, because it is very light.",
+          "figure": "fy6-11/opt-no-force",
           "feedback": "The electric force depends on the charge, not the mass: $F = eE$. On the contrary, a light electron gets a very large acceleration from this force. The force points up, against the field."
         }
       ]

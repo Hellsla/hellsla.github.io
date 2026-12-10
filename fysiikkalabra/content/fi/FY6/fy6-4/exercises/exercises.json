@@ -54,19 +54,23 @@
       "choices": [
         {
           "text": "Kaikki kolme rinnan, koska virralla on silloin kolme rinnakkaista kulkureittiä.",
+          "figure": "fy6-4/pick-parallel3",
           "feedback": "Oikein: rinnankytkennässä jokainen vastus on oma kulkureittinsä, ja kokonaisresistanssi on $\\tfrac{100\\,\\Omega}{3} \\approx 33\\,\\Omega$, pienempi kuin missään muussa kytkennässä.",
           "correct": true
         },
         {
           "text": "Kaikki kolme sarjaan, koska silloin virta kulkee jokaisen vastuksen läpi.",
+          "figure": "fy6-4/pick-series3",
           "feedback": "Sarjaankytkennässä resistanssit summautuvat: $$100\\,\\Omega + 100\\,\\Omega + 100\\,\\Omega = 300\\,\\Omega$$. Se on kytkennöistä suurin, ei pienin."
         },
         {
           "text": "Kaksi rinnan ja kolmas niiden kanssa sarjaan, koska kytkennässä on kumpaakin tapaa.",
+          "figure": "fy6-4/pick-par2-ser1",
           "feedback": "Rinnakkaisosan resistanssi on $50\\,\\Omega$, ja kolmas vastus sarjassa nostaa kokonaisresistanssin arvoon $150\\,\\Omega$. Sekakytkentä on suurempi kuin kolmen vastuksen rinnankytkentä."
         },
         {
           "text": "Kaksi sarjaan ja kolmas niiden kanssa rinnan, koska rinnalle lisätty vastus pienentää tulosta.",
+          "figure": "fy6-4/pick-ser2-par1",
           "feedback": "Sarjaosan resistanssi on $200\\,\\Omega$, ja sen rinnalla $100\\,\\Omega$ antaa $\\tfrac{200 \\cdot 100}{300}\\,\\Omega \\approx 67\\,\\Omega$. Se on pienempi kuin $100\\,\\Omega$, mutta suurempi kuin kolmen vastuksen rinnankytkentä $33\\,\\Omega$."
         }
       ]

@@ -303,8 +303,80 @@ def hero():
     return f.svg()
 
 
+# --- Task figures: option pictures (chapter task ennuste-1 and bank task fy6-10-L1-06) -------------------------------
+# ennuste-1: two +20 nC balls 3,0 cm apart (faint dashed reference row, force arrows of length L), then 6,0 cm apart
+# with the force arrows of length 0,50 L / 0,25 L / 1,0 L / 0,90 L. Names say the drawn arrow length, not the answer.
+ARROW_L = 80
+
+
+def _ball(f, x, y, dashed=False, r=17):
+    if dashed:
+        f.add(f'<circle cx="{n(x)}" cy="{n(y)}" r="{r}" fill="none" stroke="{MUTED}" stroke-width="2" stroke-dasharray="5 4"/>')
+    else:
+        plus(f, x, y, r)
+
+
+def _opt_dist(fid, factor, text):
+    f = new(fid, 300, "Kaavakuva, mittakaavassa. Ylhäällä katkoviivalla haalea vertailukuva: kaksi palloa, joiden "
+            "varaus on 20 nC, etäisyydellä 3,0 cm toisistaan, ja kummassakin harmaa voimanuoli, jonka pituus on L ja joka "
+            "osoittaa poispäin toisesta pallosta. Alhaalla samat pallot 6,0 cm:n etäisyydellä toisistaan, kummassakin "
+            "punainen voimanuoli poispäin toisesta pallosta, pituus " + text + ".")
+    c, ref, new_d, ra = 300, 50, 100, 17
+    y0, y1 = 78, 222
+    for sgn in (-1, 1):                          # the reference row: ghost balls 3,0 cm apart, arrows of length L
+        x = c + sgn * ref
+        _ball(f, x, y0, True)
+        f.arrow(x + sgn * (ra + 4), y0, x + sgn * (ra + 4 + ARROW_L), y0, MUTED, 3, 12)
+    f.line(c - ref, y0 + 30, c + ref, y0 + 30, MUTED, 1.5, "5 4")
+    f.tex(c, y0 + 52, r"3{,}0\,\text{cm}", "middle", MUTED)
+    f.tex(c - ref - ra - ARROW_L - 28, y0, r"\overline{F}_0", "end", MUTED)
+    for sgn in (-1, 1):                          # the new row: balls 6,0 cm apart, arrows pointing apart
+        x = c + sgn * new_d
+        _ball(f, x, y1)
+        f.arrow(x + sgn * (ra + 4), y1, x + sgn * (ra + 4 + ARROW_L * factor), y1, FORCE, 3.5, 12)
+    f.line(c - new_d, y1 + 34, c + new_d, y1 + 34, INK, 2)
+    f.line(c - new_d, y1 + 26, c - new_d, y1 + 42, INK, 2); f.line(c + new_d, y1 + 26, c + new_d, y1 + 42, INK, 2)
+    f.tex(c, y1 + 62, r"6{,}0\,\text{cm}", "middle")
+    f.tex(c - new_d - ra - ARROW_L * factor - 12, y1, r"\overline{F}", "end", FORCE)
+    return f.svg()
+
+
+def opt_half(): return _opt_dist("fy610-opt-half", 0.5, "0,50 L")
+def opt_quarter(): return _opt_dist("fy610-opt-quarter", 0.25, "0,25 L")
+def opt_same(): return _opt_dist("fy610-opt-same", 1.0, "1,0 L")
+def opt_slight(): return _opt_dist("fy610-opt-slight", 0.9, "0,90 L")
+
+
+# fy6-10-L1-06: the rod (six minus signs in every option) and the wool cloth with the drawn charge marks
+def _pick_wool(name, sign, count):
+    desc = {0: "jossa ei ole yhtään varausmerkkiä.", 3: "jossa on kolme plusmerkkiä.",
+            6: "jossa on kuusi " + ("miinus" if sign == "-" else "plus") + "merkkiä."}[count]
+    f = new("fy610-" + name, 220, "Kaavakuva. Vasemmalla muovisauva, jossa on kuusi miinusmerkkiä. Oikealla villakangas, " + desc)
+    f.rect(30, 70, 250, 40, H.grad(f, "fy610-sauva-" + name, RULE_LIGHT, RULE), INK, 2.5, rx=20)
+    for k in range(6):
+        minus(f, 62 + k * 38, 90, 9)
+    f.tex(155, 148, r"\text{muovisauva}", "middle", MUTED)
+    wx, wy = 370, 40
+    wool(f, "fy610-villa-" + name, wx, wy, 190, 120)
+    pts = [(wx + 45 + 50 * (k % 3), wy + 38 + 44 * (k // 3)) for k in range(6)] if count == 6 else \
+          [(wx + 45 + 50 * k, wy + 60) for k in range(3)]
+    if count:
+        charges(f, pts[:count], sign * count)
+    f.tex(wx + 95, 198, r"\text{villa}", "middle", MUTED)
+    return f.svg()
+
+
+def pick_wool_neutral(): return _pick_wool("pick-wool-neutral", "+", 0)
+def pick_wool_negative(): return _pick_wool("pick-wool-negative", "-", 6)
+def pick_wool_equal_positive(): return _pick_wool("pick-wool-equal-positive", "+", 6)
+def pick_wool_less_positive(): return _pick_wool("pick-wool-less-positive", "+", 3)
+
+
 FIGURES = {"hero": hero, "hankaus": hankaus, "influenssi": influenssi, "kentta": kentta, "coulomb": coulomb,
-           "kuvaaja": kuvaaja, "check-graph": check_graph, "ex-pari": ex_pari}
+           "kuvaaja": kuvaaja, "check-graph": check_graph, "ex-pari": ex_pari,
+           "opt-half": opt_half, "opt-quarter": opt_quarter, "opt-same": opt_same, "opt-slight": opt_slight,
+           "pick-wool-neutral": pick_wool_neutral, "pick-wool-negative": pick_wool_negative,
+           "pick-wool-equal-positive": pick_wool_equal_positive, "pick-wool-less-positive": pick_wool_less_positive}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative",
@@ -315,4 +387,12 @@ REUSE = {
     "kuvaaja": "reveals: F(r) for 20 nC and 20 nC, 4,0 mN at 3 cm, a quarter at twice the distance",
     "check-graph": "safe: F(r) points of two equal charges (30 nC each, not written): 8,99 mN at 3,0 cm ... 1,00 mN at 9,0 cm",
     "ex-pari": "safe: F(r) curves of two charge pairs A and B on a 1 cm and 1 mN grid, charges not written (made for task fy6-10-L2-10)",
+    "opt-half": "safe: one option of task ennuste-1 (6,0 cm apart, force arrows 0,50 L), no verdict",
+    "opt-quarter": "reveals: the right option of task ennuste-1 (6,0 cm apart, force arrows 0,25 L)",
+    "opt-same": "safe: one option of task ennuste-1 (6,0 cm apart, force arrows 1,0 L), no verdict",
+    "opt-slight": "safe: one option of task ennuste-1 (6,0 cm apart, force arrows 0,90 L), no verdict",
+    "pick-wool-neutral": "safe: one option of task fy6-10-L1-06 (rod with six minus signs, wool without charge marks), no verdict",
+    "pick-wool-negative": "safe: one option of task fy6-10-L1-06 (rod and wool both with six minus signs), no verdict",
+    "pick-wool-equal-positive": "reveals: the right option of task fy6-10-L1-06 (rod six minus signs, wool six plus signs)",
+    "pick-wool-less-positive": "safe: one option of task fy6-10-L1-06 (rod six minus signs, wool three plus signs), no verdict",
 }

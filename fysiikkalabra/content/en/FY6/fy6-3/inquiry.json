@@ -49,6 +49,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: current of a filament lamp",
       "prompt": "The voltage across a filament lamp is raised from $1.5\\,\\text{V}$ to $3.0\\,\\text{V}$, that is, doubled. How does the current through the lamp change?",
       "justify": true,
@@ -59,20 +60,24 @@
       "choices": [
         {
           "text": "The current doubles, because current is directly proportional to voltage.",
-          "feedback": "The model's values refute this: the current grows from $0.182\\,\\text{A}$ to only $0.250\\,\\text{A}$, about 1.4 times. Direct proportionality holds only if the resistance stays the same. The wire of the lamp heats up as the voltage rises, and the resistance of a hot wire is greater: $U : I$ grows from $8.3\\,\\Omega$ to $12.0\\,\\Omega$."
+          "feedback": "The model's values refute this: the current grows from $0.182\\,\\text{A}$ to only $0.250\\,\\text{A}$, about 1.4 times. Direct proportionality holds only if the resistance stays the same. The wire of the lamp heats up as the voltage rises, and the resistance of a hot wire is greater: $U : I$ grows from $8.3\\,\\Omega$ to $12.0\\,\\Omega$.",
+          "figure": "fy6-3/opt-double"
         },
         {
           "text": "The current increases, but by less than a factor of two.",
           "correct": true,
-          "feedback": "The model's values support this: the current grows from $0.182\\,\\text{A}$ to $0.250\\,\\text{A}$, about 1.4 times. The ratio $U : I$ grows from $8.3\\,\\Omega$ to $12.0\\,\\Omega$, because the wire heats up and the resistance of a hot metal is greater."
+          "feedback": "The model's values support this: the current grows from $0.182\\,\\text{A}$ to $0.250\\,\\text{A}$, about 1.4 times. The ratio $U : I$ grows from $8.3\\,\\Omega$ to $12.0\\,\\Omega$, because the wire heats up and the resistance of a hot metal is greater.",
+          "figure": "fy6-3/opt-less"
         },
         {
           "text": "The current increases by more than a factor of two, because a lamp only starts to conduct properly when it is hot.",
-          "feedback": "The model's values show the opposite: the current grows only about 1.4 times, from $0.182\\,\\text{A}$ to $0.250\\,\\text{A}$. A hot metal conducts electricity worse than a cold one, because the ions vibrate more strongly and the electrons collide with them more often."
+          "feedback": "The model's values show the opposite: the current grows only about 1.4 times, from $0.182\\,\\text{A}$ to $0.250\\,\\text{A}$. A hot metal conducts electricity worse than a cold one, because the ions vibrate more strongly and the electrons collide with them more often.",
+          "figure": "fy6-3/opt-more"
         },
         {
           "text": "The current stays the same, because the lamp uses up the current anyway.",
-          "feedback": "Current is not used up in the lamp: after the lamp the current is as large as before it. A larger voltage produces a larger current, in the model $0.250\\,\\text{A}$ instead of $0.182\\,\\text{A}$. In the lamp electrical energy is changed into light and internal energy of the filament, not current."
+          "feedback": "Current is not used up in the lamp: after the lamp the current is as large as before it. A larger voltage produces a larger current, in the model $0.250\\,\\text{A}$ instead of $0.182\\,\\text{A}$. In the lamp electrical energy is changed into light and internal energy of the filament, not current.",
+          "figure": "fy6-3/opt-same"
         }
       ]
     },

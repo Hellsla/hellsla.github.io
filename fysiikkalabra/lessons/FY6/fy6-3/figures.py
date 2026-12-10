@@ -292,9 +292,52 @@ def pick_flat():
                       [(0, 2.0), (4.5, 2.0)])
 
 
+OPT_DESC = ("(I,U)-kuvaaja mittakaavassa: vaaka-akselilla virta I ampeereina nollasta 0,30 ampeeriin ja pystyakselilla jännite U "
+            "voltteina nollasta 3,5 volttiin. Ruudukon väli on 0,05 A ja 0,5 V, ja katkoviivat merkitsevät jännitteet 1,5 V ja 3,0 V. ")
+
+
+def opt_graph(fid, label, fn):
+    """One option of the lamp prediction: a generic line or curve I(U) drawn at U = 1,5 V and 3,0 V on the chapter's axes.
+    fn(U) is the current; every option has the same axes, colour and weight, with dots at the two voltages."""
+    f = Fig(fid, 300, OPT_DESC + label)
+    a = Axes(f, (96, 320), (464, 54), x=(0, 0.30), y=(0, 3.5), xticks=[0.05 * k for k in range(1, 7)],
+             yticks=[0.5 * k for k in range(1, 8)], xlabel=r"I\ (\text{A})", ylabel=r"U\ (\text{V})",
+             xfmt=lambda v: "", yfmt=lambda v: fi(round(v, 1)) if round(v * 10) in (15, 30) else "")
+    for u in (1.5, 3.0):
+        a.guide(fn(u), u)
+    a.line([(fn(3.0 * k / 60), 3.0 * k / 60) for k in range(61)], INK, 3.5)
+    for u in (1.5, 3.0):
+        a.point(fn(u), u, INK)
+    return f.svg()
+
+
+def opt_double():
+    return opt_graph("fy63-opt-double", "Origosta lähtevä nouseva suora kulkee pisteiden (0,10 A; 1,5 V) ja (0,20 A; 3,0 V) "
+                     "kautta. Pisteet on merkitty pallolla.", lambda u: u / 15)
+
+
+def opt_less():
+    return opt_graph("fy63-opt-less", "Origosta lähtevä nouseva käyrä, joka kaareutuu loivemmaksi virran kasvaessa. Se kulkee "
+                     "pisteiden (0,11 A; 1,5 V) ja (0,17 A; 3,0 V) kautta. Pisteet on merkitty pallolla.",
+                     lambda u: 0.11 * (u / 1.5) ** 0.63)
+
+
+def opt_more():
+    return opt_graph("fy63-opt-more", "Origosta lähtevä nouseva käyrä, joka kaareutuu jyrkemmäksi virran kasvaessa. Se kulkee "
+                     "pisteiden (0,06 A; 1,5 V) ja (0,17 A; 3,0 V) kautta. Pisteet on merkitty pallolla.",
+                     lambda u: 0.06 * (u / 1.5) ** 1.5)
+
+
+def opt_same():
+    return opt_graph("fy63-opt-same", "Pystysuora suora virran 0,12 A kohdalla kulkee pisteiden (0,12 A; 1,5 V) ja (0,12 A; 3,0 V) "
+                     "kautta, ja alkaa vaaka-akselilta. Pisteet on merkitty pallolla.",
+                     lambda u: 0.12)
+
+
 FIGURES = {"hero": hero, "measure-circuit": measure_circuit, "micro": micro, "curves": curves, "wire": wire_fig,
            "lamp-curve": lamp_curve, "resistor-points": resistor_points,
-           "pick-k2": pick_k2, "pick-k05": pick_k05, "pick-curve": pick_curve, "pick-flat": pick_flat}
+           "pick-k2": pick_k2, "pick-k05": pick_k05, "pick-curve": pick_curve, "pick-flat": pick_flat,
+           "opt-double": opt_double, "opt-less": opt_less, "opt-more": opt_more, "opt-same": opt_same}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "measure-circuit": "safe: how ammeter (series) and voltmeter (parallel) are connected to measure R",
@@ -306,5 +349,9 @@ REUSE = {
     "pick-k2": "reveals: the right option of task fy6-3-L1-09 (R = 2,0 kΩ: U = 8,0 V at 4,0 mA)",
     "pick-k05": "safe: a wrong option of task fy6-3-L1-09 (the slope inverted, R taken as I : U)",
     "pick-curve": "safe: a wrong option of task fy6-3-L1-09 (U : I = 2,0 kΩ at one point only, not ohmic)",
+    "opt-double": "safe: a wrong option of task ennuste-1 (current doubles, a straight line), no verdict",
+    "opt-less": "reveals: the right option of task ennuste-1 (current grows less than double)",
+    "opt-more": "safe: a wrong option of task ennuste-1 (current grows more than double), no verdict",
+    "opt-same": "safe: a wrong option of task ennuste-1 (current stays the same), no verdict",
     "pick-flat": "safe: a wrong option of task fy6-3-L1-09 (the number of R drawn as a constant voltage)",
 }
