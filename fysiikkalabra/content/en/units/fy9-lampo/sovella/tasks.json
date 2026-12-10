@@ -1242,7 +1242,7 @@
             {
               "key": "calculation",
               "points": 2,
-              "detail": "$\\rho_\\text{s} V = 9.41\\,\\text{g/m}^3 \\cdot 40\\,\\text{m}^3 = 376\\,\\text{g}$ and $m_\\text{cond} = 484\\,\\text{g} - 376\\,\\text{g} \\approx 108\\,\\text{g}$."
+              "detail": "$\\rho_\\text{s} V = 376\\,\\text{g}$ and $m_\\text{cond} = 484\\,\\text{g} - 376\\,\\text{g} \\approx 108\\,\\text{g}$."
             },
             {
               "key": "assumptions",
