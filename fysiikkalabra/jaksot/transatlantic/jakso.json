@@ -209,6 +209,11 @@
               "href": "transatlantic-flight-plan.html"
             },
             {
+              "title": "Lesson 1 · Welcome to the Space Camp",
+              "text": "How can space science change life on Earth? Start here.",
+              "href": "transatlantic-lesson-1.html"
+            },
+            {
               "title": "Lesson 2 · Living Beyond Earth",
               "text": "Compare Earth, the Moon and Mars, then test how insulation keeps a habitat warm.",
               "href": "transatlantic-lesson-2.html"
@@ -244,7 +249,8 @@
           "cards": [
             {
               "title": "Lesson 1 · Welcome to the Space Camp",
-              "text": "Essential question: How can space science change life on Earth?"
+              "text": "Essential question: How can space science change life on Earth?",
+              "href": "transatlantic-lesson-1.html"
             },
             {
               "title": "Lesson 2 · Living Beyond Earth",
@@ -253,15 +259,18 @@
             },
             {
               "title": "Lesson 3 · Satellites: Eyes in the Sky",
-              "text": "Essential question: How can satellites help us understand our planet?"
+              "text": "Essential question: How can satellites help us understand our planet?",
+              "href": "transatlantic-lesson-3.html"
             },
             {
               "title": "Lesson 4 · Meet Your Transatlantic Team",
-              "text": "Essential question: What can we achieve together that we could not achieve alone?"
+              "text": "Essential question: What can we achieve together that we could not achieve alone?",
+              "href": "transatlantic-lesson-4.html"
             },
             {
               "title": "Lesson 5 · Engineering Toolkit",
-              "text": "Essential question: How do engineers turn ideas into working systems?"
+              "text": "Essential question: How do engineers turn ideas into working systems?",
+              "href": "transatlantic-lesson-5.html"
             }
           ]
         },
@@ -273,11 +282,13 @@
           "cards": [
             {
               "title": "Lesson 6 · Mission Design: From Problem to Solution",
-              "text": "Essential question: How do we turn a real-world problem into a research project?"
+              "text": "Essential question: How do we turn a real-world problem into a research project?",
+              "href": "transatlantic-lesson-6.html"
             },
             {
               "title": "Lesson 7 · Engineering Lab I: Build",
-              "text": "Essential question: How can we turn our design into reality?"
+              "text": "Essential question: How can we turn our design into reality?",
+              "href": "transatlantic-lesson-7.html"
             },
             {
               "title": "Lesson 8 · Engineering Lab II: Test",

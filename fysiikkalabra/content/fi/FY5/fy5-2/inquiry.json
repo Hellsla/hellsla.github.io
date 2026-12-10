@@ -45,6 +45,7 @@
    "id": "ennuste-1",
    "stage": "ennusta",
    "type": "choice",
+   "layout": "figures",
    "title": "Ennuste 1: kumpi tuki kantaa enemmän",
    "justify": true,
    "reveal": {
@@ -55,19 +56,23 @@
    "choices": [
     {
      "text": "Kumpikin tuki kantaa yhä puolet painosta, koska lankku on tasa-aineinen.",
+     "figure": "fy5-2/opt-equal",
      "feedback": "Mallin arvot kumoavat tämän: kun tuki 2 siirtyy kohdasta $3{,}5\\,\\text{m}$ kohtaan $2{,}5\\,\\text{m}$, tukivoima $N_2$ kasvaa $98\\,\\text{N}$:sta $147\\,\\text{N}$:iin ja $N_1$ pienenee $49\\,\\text{N}$:iin. Puolet painosta kumpikin tuki kantaa vain, kun tuet ovat yhtä kaukana painopisteestä."
     },
     {
      "text": "Siirretty tuki kantaa enemmän ja toinen vähemmän, ja niiden summa pysyy samana.",
+     "figure": "fy5-2/opt-moved",
      "correct": true,
      "feedback": "Mallin arvot tukevat tätä: kun tuki 2 on kohdassa $2{,}5\\,\\text{m}$, $N_2 = 147\\,\\text{N}$ ja $N_1 = 49\\,\\text{N}$. Summa on koko ajan lankun paino $196\\,\\text{N}$. Tuki 2 on silloin $0{,}5\\,\\text{m}$:n ja tuki 1 $1{,}5\\,\\text{m}$:n päässä painopisteestä, ja tukivoimien suhde $3 : 1$ on etäisyyksien käänteinen suhde."
     },
     {
      "text": "Kauempana keskikohdasta oleva tuki kantaa enemmän, koska sen varsi on pidempi.",
+     "figure": "fy5-2/opt-far",
      "feedback": "Mallin arvot näyttävät päinvastaista: kauempana oleva tuki 1 kantaa vain $49\\,\\text{N}$, lähempänä oleva tuki 2 $147\\,\\text{N}$. Pitkä varsi tarkoittaa, että *pienempi* voima riittää kumoamaan toisen tuen momentin painopisteen suhteen: $N_1 r_1 = N_2 r_2$."
     },
     {
      "text": "Kumpikin tukivoima kasvaa, koska tuet ovat nyt lähempänä toisiaan.",
+     "figure": "fy5-2/opt-both",
      "feedback": "Mallin arvot kumoavat tämän: $N_1$ pienenee $98\\,\\text{N}$:sta $49\\,\\text{N}$:iin. Lankku on levossa, joten tukivoimien summa on aina lankun paino $196\\,\\text{N}$; tukien siirtäminen vain jakaa sen uudelleen."
     }
    ]

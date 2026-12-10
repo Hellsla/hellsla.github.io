@@ -45,6 +45,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: which support carries more",
       "justify": true,
       "reveal": {
@@ -55,19 +56,23 @@
       "choices": [
         {
           "text": "Each support still carries half of the weight, because the plank is uniform.",
+          "figure": "fy5-2/opt-equal",
           "feedback": "The values of the model refute this: when support 2 moves from $3.5\\,\\text{m}$ to $2.5\\,\\text{m}$, the support force $N_2$ grows from $98\\,\\text{N}$ to $147\\,\\text{N}$ and $N_1$ drops to $49\\,\\text{N}$. Each support carries half of the weight only when the supports are at equal distances from the centre of mass."
         },
         {
           "text": "The moved support carries more and the other less, and their sum stays the same.",
+          "figure": "fy5-2/opt-moved",
           "correct": true,
           "feedback": "The values of the model support this: when support 2 is at $2.5\\,\\text{m}$, $N_2 = 147\\,\\text{N}$ and $N_1 = 49\\,\\text{N}$. The sum is always the weight of the plank, $196\\,\\text{N}$. Support 2 is then $0.5\\,\\text{m}$ and support 1 $1.5\\,\\text{m}$ from the centre of mass, and the ratio of the support forces, $3 : 1$, is the inverse ratio of the distances."
         },
         {
           "text": "The support farther from the middle carries more, because its lever arm is longer.",
+          "figure": "fy5-2/opt-far",
           "feedback": "The values of the model show the opposite: the farther support 1 carries only $49\\,\\text{N}$, the nearer support 2 $147\\,\\text{N}$. A long lever arm means that a *smaller* force is enough to cancel the moment of the other support about the centre of mass: $N_1 r_1 = N_2 r_2$."
         },
         {
           "text": "Both support forces grow, because the supports are now closer to each other.",
+          "figure": "fy5-2/opt-both",
           "feedback": "The values of the model refute this: $N_1$ drops from $98\\,\\text{N}$ to $49\\,\\text{N}$. The plank is at rest, so the sum of the support forces is always the weight of the plank, $196\\,\\text{N}$; moving the supports only redistributes it."
         }
       ]
