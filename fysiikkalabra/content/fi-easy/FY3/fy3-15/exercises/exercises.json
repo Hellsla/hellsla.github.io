@@ -271,6 +271,57 @@
       "answer": 42.857,
       "unit": "%",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy3-15-L2-10",
+      "level": 2,
+      "text": "Hiiltä polttava lauhdevoimalaitos tuottaa sähköä keskimäärin teholla $200\\,\\text{MW}$. Koko laitoksen hyötysuhde on 0,400. Kivihiilen lämpöarvo on $25\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (esimerkkiarvo). Mikä on suuruusluokaltaan hiilimäärä, jonka laitos polttaa vuorokaudessa? Valitse lähin arvo ja perustele valinta laskemalla.",
+      "kind": [
+        "reasoning",
+        "model"
+      ],
+      "answer": "$10^{3}\\,\\text{t}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{2}\\,\\text{t}$",
+          "feedback": "Tämä on yhden tunnin kulutus, noin $72\\,\\text{t}$. Vuorokaudessa on $24\\,\\text{h} = 86\\,400\\,\\text{s}$, joten polttoaineteho on kerrottava $86\\,400\\,\\text{s}$:lla eikä $3600\\,\\text{s}$:lla."
+        },
+        {
+          "text": "$10^{3}\\,\\text{t}$",
+          "correct": true,
+          "feedback": "Oikein: polttoaineteho on $P_\\text{o} = \\tfrac{P_\\text{s}}{\\eta} = 500\\,\\text{MW}$, kun $P_\\text{s} = 200\\,\\text{MW}$ ja $\\eta = 0{,}400$. Vuorokaudessa energiaa kuluu $E = P_\\text{o}t \\approx 4{,}3 \\cdot 10^{13}\\,\\text{J}$, kun $t = 86\\,400\\,\\text{s}$. Hiiltä kuluu $m = \\tfrac{E}{H}$ eli noin $1{,}7 \\cdot 10^{6}\\,\\text{kg} \\approx 1700\\,\\text{t}$. Luku on lähempänä lukua $10^{3}\\,\\text{t}$ kuin lukua $10^{4}\\,\\text{t}$, sekä lineaarisesti että kymmenpotenssien suhteen."
+        },
+        {
+          "text": "$10^{4}\\,\\text{t}$",
+          "feedback": "Tulos syntyy, kun lämpöarvoksi luetaan $2{,}5\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ eli kymmenesosa oikeasta. Silloin hiiltä tarvittaisiin kymmenkertaisesti, noin $17\\,000\\,\\text{t}$. Lämpöarvo $25\\,\\tfrac{\\text{MJ}}{\\text{kg}} = 2{,}5 \\cdot 10^{7}\\,\\tfrac{\\text{J}}{\\text{kg}}$."
+        },
+        {
+          "text": "$10^{6}\\,\\text{t}$",
+          "feedback": "Tulos syntyy, kun lämpöarvo $25\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ luetaan tuhat kertaa pienemmäksi, kilojouleina eikä megajouleina. Miljoona tonnia vuorokaudessa olisi järjetön määrä: sitä kuljettaisi noin $20\\,000$ junavaunua päivässä, kun vaunuun mahtuu $50\\,\\text{t}$."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Hiilen massa on $m = \\tfrac{P_\\text{s}t}{\\eta H}$. Hyötysuhde ja lämpöarvo vaihtelevat vähän, joten tulos pysyy samassa kymmenpotenssissa.",
+          "feedback": "Oikein: kun hyötysuhde on $0{,}350 \\ldots 0{,}450$ ja lämpöarvo $22 \\ldots 28\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, massa on noin $1400\\,\\text{t} \\ldots 2200\\,\\text{t}$. Se pysyy lukujen $10^{3}\\,\\text{t}$ ja $3 \\cdot 10^{3}\\,\\text{t}$ välissä, joten suuruusluokka on $10^{3}\\,\\text{t}$.",
+          "correct": true
+        },
+        {
+          "text": "Hiilen massa on $m = \\tfrac{P_\\text{s}t}{H}$, koska hyötysuhde vaikuttaa vain sähkön määrään.",
+          "feedback": "Hukkalämpö on myös hiilen energiaa. Ilman hyötysuhdetta hiiltä saadaan vain $\\tfrac{P_\\text{s}t}{H} \\approx 690\\,\\text{t}$, eli liian vähän. Suuruusluokka olisi sattumalta sama, mutta perustelu on väärä."
+        },
+        {
+          "text": "Hiilen massa on $m = \\tfrac{\\eta P_\\text{s}t}{H}$, koska hyötysuhde kertoo palavan hiilen osuuden.",
+          "feedback": "Hyötysuhde kertoo sähkön osuuden polttoaineen energiasta, ei palavan hiilen osuutta. Polttoainetehon on oltava suurempi kuin sähkötehon, $P_\\text{o} = P_\\text{s}/\\eta$. Kertominen antaisi noin $280\\,\\text{t}$."
+        },
+        {
+          "text": "Tulos $1{,}7 \\cdot 10^{6}\\,\\text{kg}$ on suuruusluokaltaan $10^{7}\\,\\text{kg}$, koska luku pyöristetään aina ylöspäin.",
+          "feedback": "Pyöristetään lähimpään kymmenpotenssiin, ei ylöspäin. Luku $1{,}7$ on lähempänä lukua $1$ kuin lukua $10$, joten suuruusluokka on $10^{6}\\,\\text{kg} = 10^{3}\\,\\text{t}$."
+        }
+      ]
     }
   ],
   "level3": [
