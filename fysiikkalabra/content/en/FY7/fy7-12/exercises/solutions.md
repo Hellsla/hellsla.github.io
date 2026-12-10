@@ -244,9 +244,9 @@ The reason is therefore that the angle of incidence $50.0^\circ$ is larger than 
 
 **Formula in symbols.** $t = \dfrac{L}{v} = \dfrac{nL}{c}$.
 
-**Estimate in your head.** $t \approx 1.5 \cdot 10^{5}\,\text{m} : (3\cdot10^{8}\,\text{m/s}) = 5\cdot10^{-4}\,\text{s}$, so about $10^{-3}\,\text{s}$.
+**Estimate in your head.** $t \approx \dfrac{1.5\cdot10^{5}}{3\cdot10^{8}}\,\text{s} = 5\cdot10^{-4}\,\text{s}$, so about $10^{-3}\,\text{s}$.
 
-**Closer calculation.** $t = \dfrac{1.47 \cdot 1.00\cdot10^{5}\,\text{m}}{3.00\cdot10^{8}\,\text{m/s}} = 4.9\cdot10^{-4}\,\text{s}$. The factor 4.9 is above $3$, so the order of magnitude is $10^{-3}\,\text{s}$.
+**Closer calculation.** $t = nL : c = 4.9\cdot10^{-4}\,\text{s}$. The factor 4.9 is above $3$, so the order of magnitude is $10^{-3}\,\text{s}$.
 
 **Answer:** $10^{-3}\,\text{s}$. Reasoning: $t = nL : c$ with the length in metres.
 

@@ -59,7 +59,7 @@
 
 **Arvio päässä.** $b \approx 3 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ ja $T \approx 300\,\text{K}$ antavat $\lambda_\text{max} \approx 10^{-5}\,\text{m}$.
 
-**Tarkempi lasku.** $\lambda_\text{max} = \dfrac{2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{310\,\text{K}} = 9{,}35 \cdot 10^{-6}\,\text{m}$. Kerroin $9{,}35$ on yli $3$, joten suuruusluokka on $10^{-5}\,\text{m}$.
+**Tarkempi lasku.** $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ ja $T = 310\,\text{K}$, joten $\lambda_\text{max} = \dfrac{b}{T} = 9{,}35 \cdot 10^{-6}\,\text{m}$. Kerroin $9{,}35$ on yli $3$, joten suuruusluokka on $10^{-5}\,\text{m}$.
 
 **Vastaus:** $10^{-5}\,\text{m}$.
 

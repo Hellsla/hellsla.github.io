@@ -118,16 +118,16 @@
         },
         {
           "text": "$10^{-5}\\,\\text{m}$",
-          "feedback": "Oikein: $\\lambda_\\text{max} = b : T$, eli $\\lambda_\\text{max} = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K} : 310\\,\\text{K} = 9{,}3 \\cdot 10^{-6}\\,\\text{m}$. Se on lähes $10^{-5}\\,\\text{m}$, infrapunaa.",
+          "feedback": "Oikein: $\\lambda_\\text{max} = b : T$, eli $\\lambda_\\text{max} = b : T = 9{,}3 \\cdot 10^{-6}\\,\\text{m}$. Se on lähes $10^{-5}\\,\\text{m}$, infrapunaa.",
           "correct": true
         },
         {
           "text": "$10^{-4}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, kun lämpötilaksi sijoitetaan celsiusasteet $37$: $2{,}898 \\cdot 10^{-3} : 37 = 7{,}8 \\cdot 10^{-5}\\,\\text{m}$. Wienin laissa $T$ on kelvineinä, ja $310\\,\\text{K}$ on kahdeksan kertaa $37$."
+          "feedback": "Tämä syntyy, kun lämpötilaksi sijoitetaan celsiusasteet $37$: $b : 37 = 7{,}8 \\cdot 10^{-5}\\,\\text{m}$. Wienin laissa $T$ on kelvineinä, ja $310\\,\\text{K}$ on kahdeksan kertaa $37$."
         },
         {
           "text": "$10^{0}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, kun vakio kerrotaan lämpötilalla: $2{,}898 \\cdot 10^{-3} \\cdot 310 = 0{,}90\\,\\text{m}$. Kuuma kappale säteilee lyhyemmillä aallonpituuksilla, joten kaava on $\\lambda_\\text{max} = b : T$."
+          "feedback": "Tämä syntyy, kun vakio kerrotaan lämpötilalla: $b \\cdot 310 = 0{,}90\\,\\text{m}$. Kuuma kappale säteilee lyhyemmillä aallonpituuksilla, joten kaava on $\\lambda_\\text{max} = b : T$."
         }
       ]
     }

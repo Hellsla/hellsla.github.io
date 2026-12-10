@@ -321,20 +321,20 @@
       "choices": [
         {
           "text": "$10^{-6}\\,\\text{s}$",
-          "feedback": "Tämä tulee, kun pituus sijoitetaan metreinä: $\\dfrac{1{,}47 \\cdot 100\\,\\text{m}}{3{,}00\\cdot10^{8}\\,\\text{m/s}} = 4{,}9\\cdot10^{-7}\\,\\text{s}$. Pituus on kuitenkin $100\\,\\text{km} = 1{,}00\\cdot10^{5}\\,\\text{m}$. Siksi tulos on tuhat kertaa suurempi."
+          "feedback": "Tämä tulee, kun pituus sijoitetaan metreinä: $t = nL : c = 4{,}9\\cdot10^{-7}\\,\\text{s}$. Pituus on kuitenkin $100\\,\\text{km} = 1{,}00\\cdot10^{5}\\,\\text{m}$. Siksi tulos on tuhat kertaa suurempi."
         },
         {
           "text": "$10^{-4}\\,\\text{s}$",
-          "feedback": "Tämä tulee, kun jaetaan taitekertoimella: $\\dfrac{1{,}00\\cdot10^{5}\\,\\text{m}}{1{,}47 \\cdot 3{,}00\\cdot10^{8}\\,\\text{m/s}} = 2{,}3\\cdot10^{-4}\\,\\text{s}$. Aineessa valo kulkee hitaammin kuin tyhjiössä, nopeudella $v = c : n$. Siksi aika kasvaa."
+          "feedback": "Tämä tulee, kun jaetaan taitekertoimella: $t = L : (nc) = 2{,}3\\cdot10^{-4}\\,\\text{s}$. Aineessa valo kulkee hitaammin kuin tyhjiössä, nopeudella $v = c : n$. Siksi aika kasvaa."
         },
         {
           "text": "$10^{-3}\\,\\text{s}$",
-          "feedback": "Oikein: $t = \\dfrac{L}{v} = \\dfrac{nL}{c} = \\dfrac{1{,}47 \\cdot 1{,}00\\cdot10^{5}\\,\\text{m}}{3{,}00\\cdot10^{8}\\,\\text{m/s}} = 4{,}9\\cdot10^{-4}\\,\\text{s}$. Luku 4,9 on yli $3$, joten suuruusluokka on $10^{-3}\\,\\text{s}$.",
+          "feedback": "Oikein: $t = nL : c = 4{,}9\\cdot10^{-4}\\,\\text{s}$. Luku 4,9 on yli $3$, joten suuruusluokka on $10^{-3}\\,\\text{s}$.",
           "correct": true
         },
         {
           "text": "$10^{0}\\,\\text{s}$",
-          "feedback": "Tämä tulee, kun nopeudeksi otetaan luku $3{,}00\\cdot10^{5}$, mutta pituus on metreinä: $\\dfrac{1{,}47 \\cdot 1{,}00\\cdot10^{5}\\,\\text{m}}{3{,}00\\cdot10^{5}\\,\\text{m/s}} = 0{,}49\\,\\text{s}$. Luku $3{,}00\\cdot10^{5}$ kuuluu yksikölle $\\text{km/s}$, ei yksikölle $\\text{m/s}$."
+          "feedback": "Tämä tulee, kun nopeudeksi otetaan luku $3{,}00\\cdot10^{5}$, mutta pituus on metreinä: $t = nL : (3{,}00\\cdot10^{5}) = 0{,}49\\,\\text{s}$. Luku $3{,}00\\cdot10^{5}$ kuuluu yksikölle $\\text{km/s}$, ei yksikölle $\\text{m/s}$."
         }
       ],
       "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
@@ -346,11 +346,11 @@
         },
         {
           "text": "Valo kulkee kuidussa nopeudella $c$. Siis $t = L : c$.",
-          "feedback": "Aineessa valon nopeus on $c : n$, ei $c$. Silloin aika on $\\dfrac{1{,}00\\cdot10^{5}\\,\\text{m}}{3{,}00\\cdot10^{8}\\,\\text{m/s}} = 3{,}3\\cdot10^{-4}\\,\\text{s}$. Se on noin $1{,}5$ kertaa liian lyhyt. Oikea aika on $4{,}9\\cdot10^{-4}\\,\\text{s}$."
+          "feedback": "Aineessa valon nopeus on $c : n$, ei $c$. Silloin aika on $t = L : c = 3{,}3\\cdot10^{-4}\\,\\text{s}$. Se on noin $1{,}5$ kertaa liian lyhyt. Oikea aika on $4{,}9\\cdot10^{-4}\\,\\text{s}$."
         },
         {
           "text": "Aineessa valo kulkee nopeammin, $v = c n$. Siis $t = L : (c n)$.",
-          "feedback": "Valon nopeus aineessa on aina pienempi kuin tyhjiössä. Tulos $v = 1{,}47 \\cdot 3{,}00\\cdot10^{8}\\,\\text{m/s} = 4{,}4\\cdot10^{8}\\,\\text{m/s}$ olisi suurempi kuin $c$. Oikea nopeus on $c : n = 2{,}0\\cdot10^{8}\\,\\text{m/s}$."
+          "feedback": "Valon nopeus aineessa on aina pienempi kuin tyhjiössä. Tulos $v = nc = 4{,}4\\cdot10^{8}\\,\\text{m/s}$ olisi suurempi kuin $c$. Oikea nopeus on $c : n = 2{,}0\\cdot10^{8}\\,\\text{m/s}$."
         },
         {
           "text": "Pituus $100\\,\\text{km}$ sijoitetaan kaavaan suoraan lukuna $100$.",

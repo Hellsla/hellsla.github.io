@@ -59,7 +59,7 @@
 
 **Estimate in your head.** $b \approx 3 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ and $T \approx 300\,\text{K}$ give $\lambda_\text{max} \approx 10^{-5}\,\text{m}$.
 
-**Closer calculation.** $\lambda_\text{max} = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{310\,\text{K}} = 9.35 \cdot 10^{-6}\,\text{m}$. The factor $9.35$ is above $3$, so the order of magnitude is $10^{-5}\,\text{m}$.
+**Closer calculation.** $b = 2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ and $T = 310\,\text{K}$, so $\lambda_\text{max} = \dfrac{b}{T} = 9.35 \cdot 10^{-6}\,\text{m}$. The factor $9.35$ is above $3$, so the order of magnitude is $10^{-5}\,\text{m}$.
 
 **Answer:** $10^{-5}\,\text{m}$.
 

@@ -254,9 +254,9 @@ Jos taitekertoimet vaihtavat paikkaa, rajakulman siniksi tulee $1{,}33$, ja näy
 
 **Kaava symbolein.** $t = \dfrac{L}{v} = \dfrac{nL}{c}$.
 
-**Arvio päässä.** $t \approx 1{,}5 \cdot 10^{5}\,\text{m} : (3\cdot10^{8}\,\text{m/s}) = 5\cdot10^{-4}\,\text{s}$, siis noin $10^{-3}\,\text{s}$.
+**Arvio päässä.** $t \approx \dfrac{1{,}5\cdot10^{5}}{3\cdot10^{8}}\,\text{s} = 5\cdot10^{-4}\,\text{s}$, siis noin $10^{-3}\,\text{s}$.
 
-**Tarkempi lasku.** $t = \dfrac{1{,}47 \cdot 1{,}00\cdot10^{5}\,\text{m}}{3{,}00\cdot10^{8}\,\text{m/s}} = 4{,}9\cdot10^{-4}\,\text{s}$. Kerroin 4,9 on yli $3$, joten suuruusluokka on $10^{-3}\,\text{s}$.
+**Tarkempi lasku.** $t = nL : c = 4{,}9\cdot10^{-4}\,\text{s}$. Kerroin 4,9 on yli $3$, joten suuruusluokka on $10^{-3}\,\text{s}$.
 
 **Vastaus:** $10^{-3}\,\text{s}$. Perustelu: $t = nL : c$ ja pituus metreinä.
 
