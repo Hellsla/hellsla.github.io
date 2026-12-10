@@ -265,7 +265,7 @@ The car would stop only at the starting height of $20\,\text{m}$.
 
 **Estimate in your head.** With $g \approx 10\,\text{m/s}^2$, $v \approx \sqrt{2 \cdot 10 \cdot 5} = \sqrt{100} = 10\,\text{m/s}$, so about $10^{1}\,\text{m/s}$.
 
-**Closer calculation.** $v = \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 5.0\,\text{m}}$ = $\sqrt{98.1\,\text{m}^2/\text{s}^2} \approx 9.9\,\text{m/s}$. The factor $9.9$ is above $3$, so the order of magnitude is $10^{1}\,\text{m/s}$.
+**Closer calculation.** $$\begin{aligned} &v \\ &= \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 5.0\,\text{m}} \\ &= \sqrt{98.1\,\text{m}^2/\text{s}^2} \\ &\approx 9.9\,\text{m/s} \end{aligned}$$. The factor $9.9$ is above $3$, so the order of magnitude is $10^{1}\,\text{m/s}$.
 
 **Answer:** $10^{1}\,\text{m/s}$.
 

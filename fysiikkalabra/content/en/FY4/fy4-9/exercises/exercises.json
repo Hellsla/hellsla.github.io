@@ -340,7 +340,7 @@
     },
     {
      "text": "$10^{4}\\,\\text{N}$",
-     "feedback": "Correct: the speed is $v = \\sqrt{2gh} \\approx 4.4\\,\\text{m/s}$, the momentum $p = mv \\approx 310\\,\\text{kg}\\cdot\\text{m/s}$ and $F = \\Delta p : \\Delta t \\approx 310 : 0.05\\,\\text{s}$ ≈ $6.2\\cdot10^{3}\\,\\text{N}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{4}\\,\\text{N}$.",
+     "feedback": "Correct: the speed is $v = \\sqrt{2gh} \\approx 4.4\\,\\text{m/s}$, the momentum $p = mv \\approx 310\\,\\text{kg}\\cdot\\text{m/s}$ and $F \\approx 6.2\\cdot10^{3}\\,\\text{N}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{4}\\,\\text{N}$.",
      "correct": true
     },
     {

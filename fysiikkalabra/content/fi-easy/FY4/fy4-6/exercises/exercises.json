@@ -156,7 +156,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{N}$",
-          "feedback": "Oikein: tukivoima on $N = mg = 100\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2$ ≈ $981\\,\\text{N}$. Suurin lepokitka on $F = \\mu_0 N \\approx 0{,}5 \\cdot 981\\,\\text{N} \\approx 490\\,\\text{N}$. Se on satoja newtoneita.",
+          "feedback": "Oikein: tukivoima on $N \\approx 981\\,\\text{N}$. Suurin lepokitka on $F = \\mu_0 N \\approx 0{,}5 \\cdot 981\\,\\text{N} \\approx 490\\,\\text{N}$. Se on satoja newtoneita.",
           "correct": true
         },
         {

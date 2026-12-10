@@ -156,7 +156,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{N}$",
-          "feedback": "Correct: the normal force is $N = mg = 100\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2$ ≈ $981\\,\\text{N}$ and the largest static friction is $F = \\mu_0 N \\approx 0.5 \\cdot 981\\,\\text{N} \\approx 490\\,\\text{N}$, hundreds of newtons.",
+          "feedback": "Correct: the normal force is $N \\approx 981\\,\\text{N}$ and the largest static friction is $F = \\mu_0 N \\approx 0.5 \\cdot 981\\,\\text{N} \\approx 490\\,\\text{N}$, hundreds of newtons.",
           "correct": true
         },
         {

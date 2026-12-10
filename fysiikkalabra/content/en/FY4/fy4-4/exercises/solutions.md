@@ -337,13 +337,13 @@ The acceleration is $2.0\,\text{m/s}^2$ in the direction of the pushing force, t
 
 **Assumptions.** Mass $m \approx 400\,\text{t} = 4.0\cdot10^{5}\,\text{kg}$ (given). The speed changes from $0$ to $80\,\text{km/h}$ in $60\,\text{s}$ (given; a reasonable range is $50\ldots70\,\text{s}$). The acceleration is uniform and horizontal, and the net force is the horizontal force that accelerates the train.
 
-**Conversions.** $80\,\text{km/h} = 80 : 3.6\,\text{m/s}$ ≈ $22.2\,\text{m/s}$ and $400\,\text{t} = 400 \cdot 1000\,\text{kg}$.
+**Conversions.** $$\begin{aligned} &80\,\text{km/h} \\ &= 80 : 3.6\,\text{m/s} \\ &\approx 22.2\,\text{m/s} \end{aligned}$$ and $400\,\text{t} = 400 \cdot 1000\,\text{kg}$.
 
 **Formula in symbols.** $a = \dfrac{\Delta v}{\Delta t}$ and $F = ma$.
 
-**Estimate in your head.** $v \approx 22\,\text{m/s}$, so $a \approx 22 : 60 \approx 0.4\,\text{m/s}^2$ and $F \approx 4\cdot10^{5}\,\text{kg} \cdot 0.4\,\text{m/s}^2$ ≈ $1.6\cdot10^{5}\,\text{N}$, about $10^{5}\,\text{N}$.
+**Estimate in your head.** $v \approx 22\,\text{m/s}$, so $a \approx 22 : 60 \approx 0.4\,\text{m/s}^2$ and $$\begin{aligned} &F \\ &\approx 4\cdot10^{5}\,\text{kg} \cdot 0.4\,\text{m/s}^2 \\ &\approx 1.6\cdot10^{5}\,\text{N} \end{aligned}$$, about $10^{5}\,\text{N}$.
 
-**Closer calculation.** $a = 22.2\,\text{m/s} : 60\,\text{s}$ ≈ $0.37\,\text{m/s}^2$ and $F = 4.0\cdot10^{5}\,\text{kg} \cdot 0.37\,\text{m/s}^2$ ≈ $1.5\cdot10^{5}\,\text{N}$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{5}\,\text{N}$.
+**Closer calculation.** $$\begin{aligned} &a \\ &= 22.2\,\text{m/s} : 60\,\text{s} \\ &\approx 0.37\,\text{m/s}^2 \end{aligned}$$ and $$\begin{aligned} &F \\ &= 4.0\cdot10^{5}\,\text{kg} \cdot 0.37\,\text{m/s}^2 \\ &\approx 1.5\cdot10^{5}\,\text{N} \end{aligned}$$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{5}\,\text{N}$.
 
 **Answer:** $10^{5}\,\text{N}$. Reasoning: $a = \Delta v : \Delta t$ and $F = ma$, with the mass in kilograms and the speed in metres per second.
 

@@ -309,7 +309,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{W}$",
-          "feedback": "Oikein: $v = 50\\,\\text{km/h} \\approx 13{,}9\\,\\text{m/s}$. Teho on $P = \\tfrac{1}{2}\\rho A v^3$ = $0{,}5 \\cdot 1{,}29\\,\\text{kg/m}^3 \\cdot 1\\,\\text{m}^2 \\cdot (13{,}9\\,\\text{m/s})^3$ ≈ $1{,}7\\cdot10^{3}\\,\\text{W}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\\,\\text{W}$.",
+          "feedback": "Oikein: $v = 50\\,\\text{km/h} \\approx 13{,}9\\,\\text{m/s}$. Teho on $P \\approx 1{,}7\\cdot10^{3}\\,\\text{W}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\\,\\text{W}$.",
           "correct": true
         },
         {

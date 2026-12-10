@@ -340,7 +340,7 @@
     },
     {
      "text": "$10^{4}\\,\\text{N}$",
-     "feedback": "Oikein: nopeus on $v = \\sqrt{2gh} \\approx 4{,}4\\,\\text{m/s}$, liikemäärä $p = mv \\approx 310\\,\\text{kg}\\cdot\\text{m/s}$ ja $F = \\Delta p : \\Delta t \\approx 310 : 0{,}05\\,\\text{s}$ ≈ $6{,}2\\cdot10^{3}\\,\\text{N}$. Kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{4}\\,\\text{N}$.",
+     "feedback": "Oikein: nopeus on $v = \\sqrt{2gh} \\approx 4{,}4\\,\\text{m/s}$, liikemäärä $p = mv \\approx 310\\,\\text{kg}\\cdot\\text{m/s}$ ja $F \\approx 6{,}2\\cdot10^{3}\\,\\text{N}$. Kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{4}\\,\\text{N}$.",
      "correct": true
     },
     {

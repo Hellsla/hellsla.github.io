@@ -169,7 +169,7 @@
         },
         {
           "text": "$10^{1}\\,\\text{m/s}$",
-          "feedback": "Oikein: energiaperiaatteen mukaan $mgh = \\tfrac{1}{2}mv^2$. Siis $v = \\sqrt{2gh} = \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 5{,}0\\,\\text{m}}$ ≈ $9{,}9\\,\\text{m/s}$. Kerroin $9{,}9$ on yli $3$, joten suuruusluokka on $10^{1}\\,\\text{m/s}$.",
+          "feedback": "Oikein: energiaperiaatteen mukaan $mgh = \\tfrac{1}{2}mv^2$. Siis $v \\approx 9{,}9\\,\\text{m/s}$. Kerroin $9{,}9$ on yli $3$, joten suuruusluokka on $10^{1}\\,\\text{m/s}$.",
           "correct": true
         },
         {

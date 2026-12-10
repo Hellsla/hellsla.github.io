@@ -309,7 +309,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{W}$",
-          "feedback": "Correct: $v = 50\\,\\text{km/h} \\approx 13.9\\,\\text{m/s}$ and $P = \\tfrac{1}{2}\\rho A v^3$ = $0.5 \\cdot 1.29\\,\\text{kg/m}^3 \\cdot 1\\,\\text{m}^2 \\cdot (13.9\\,\\text{m/s})^3$ ≈ $1.7\\cdot10^{3}\\,\\text{W}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\\,\\text{W}$.",
+          "feedback": "Correct: $v = 50\\,\\text{km/h} \\approx 13.9\\,\\text{m/s}$ and $P \\approx 1.7\\cdot10^{3}\\,\\text{W}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\\,\\text{W}$.",
           "correct": true
         },
         {

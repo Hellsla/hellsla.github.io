@@ -321,13 +321,13 @@ Kiihtyvyys on $2{,}0\,\text{m/s}^2$ työntövoiman suuntaan, kaksi merkitsevää
 
 **Oletukset.** Massa $m \approx 400\,\text{t} = 4{,}0\cdot10^{5}\,\text{kg}$ (annettu). Nopeus muuttuu arvosta $0$ arvoon $80\,\text{km/h}$ ajassa $60\,\text{s}$ (annettu; järkevä väli $50\ldots70\,\text{s}$). Kiihtyvyys on tasainen ja vaakasuora, ja kokonaisvoima on vaakasuora voima, joka kiihdyttää junaa.
 
-**Muunnokset.** $80\,\text{km/h} = 80 : 3{,}6\,\text{m/s}$ ≈ $22{,}2\,\text{m/s}$ ja $400\,\text{t} = 400 \cdot 1000\,\text{kg}$.
+**Muunnokset.** $$\begin{aligned} &80\,\text{km/h} \\ &= 80 : 3{,}6\,\text{m/s} \\ &\approx 22{,}2\,\text{m/s} \end{aligned}$$ ja $400\,\text{t} = 400 \cdot 1000\,\text{kg}$.
 
 **Kaava symbolein.** $a = \dfrac{\Delta v}{\Delta t}$ ja $F = ma$.
 
-**Arvio päässä.** $v \approx 22\,\text{m/s}$, joten $a \approx 22 : 60 \approx 0{,}4\,\text{m/s}^2$ ja $F \approx 4\cdot10^{5}\,\text{kg} \cdot 0{,}4\,\text{m/s}^2$ ≈ $1{,}6\cdot10^{5}\,\text{N}$, siis noin $10^{5}\,\text{N}$.
+**Arvio päässä.** $v \approx 22\,\text{m/s}$, joten $a \approx 22 : 60 \approx 0{,}4\,\text{m/s}^2$ ja $$\begin{aligned} &F \\ &\approx 4\cdot10^{5}\,\text{kg} \cdot 0{,}4\,\text{m/s}^2 \\ &\approx 1{,}6\cdot10^{5}\,\text{N} \end{aligned}$$, siis noin $10^{5}\,\text{N}$.
 
-**Tarkempi lasku.** $a = 22{,}2\,\text{m/s} : 60\,\text{s}$ ≈ $0{,}37\,\text{m/s}^2$ ja $F = 4{,}0\cdot10^{5}\,\text{kg} \cdot 0{,}37\,\text{m/s}^2$ ≈ $1{,}5\cdot10^{5}\,\text{N}$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{5}\,\text{N}$.
+**Tarkempi lasku.** $$\begin{aligned} &a \\ &= 22{,}2\,\text{m/s} : 60\,\text{s} \\ &\approx 0{,}37\,\text{m/s}^2 \end{aligned}$$ ja $$\begin{aligned} &F \\ &= 4{,}0\cdot10^{5}\,\text{kg} \cdot 0{,}37\,\text{m/s}^2 \\ &\approx 1{,}5\cdot10^{5}\,\text{N} \end{aligned}$$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{5}\,\text{N}$.
 
 **Vastaus:** $10^{5}\,\text{N}$. Perustelu: $a = \Delta v : \Delta t$ ja $F = ma$, kun massa on kilogrammoina ja nopeus metreinä sekunnissa.
 

@@ -169,7 +169,7 @@
         },
         {
           "text": "$10^{1}\\,\\text{m/s}$",
-          "feedback": "Correct: by the energy principle $mgh = \\tfrac{1}{2}mv^2$, so $v = \\sqrt{2gh} = \\sqrt{2 \\cdot 9.81\\,\\text{m/s}^2 \\cdot 5.0\\,\\text{m}}$ ≈ $9.9\\,\\text{m/s}$. The factor $9.9$ is above $3$, so the order of magnitude is $10^{1}\\,\\text{m/s}$.",
+          "feedback": "Correct: by the energy principle $mgh = \\tfrac{1}{2}mv^2$, so $v \\approx 9.9\\,\\text{m/s}$. The factor $9.9$ is above $3$, so the order of magnitude is $10^{1}\\,\\text{m/s}$.",
           "correct": true
         },
         {

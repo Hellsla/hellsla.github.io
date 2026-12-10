@@ -456,7 +456,7 @@ akselit 0
 
 **Estimate in your head.** The weight is about $1000\,\text{N}$ and half of that is about $500\,\text{N}$, so about $10^{3}\,\text{N}$.
 
-**Closer calculation.** $F = 0.5 \cdot 100\,\text{kg} \cdot 9.81\,\text{m/s}^2$ ≈ $490\,\text{N}$, that is $4.9\cdot10^{2}\,\text{N}$. The factor $4.9$ is above $3$, so the order of magnitude is $10^{3}\,\text{N}$.
+**Closer calculation.** $$\begin{aligned} &F \\ &= 0.5 \cdot 100\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &\approx 490\,\text{N} \end{aligned}$$, that is $4.9\cdot10^{2}\,\text{N}$. The factor $4.9$ is above $3$, so the order of magnitude is $10^{3}\,\text{N}$.
 
 **Answer:** $10^{3}\,\text{N}$.
 
