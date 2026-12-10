@@ -322,7 +322,7 @@ In weaker wind, for example at speeds $5\,\text{m/s}$ and $10\,\text{m/s}$, the 
 
 **Formula in symbols.** $P = \tfrac{1}{2}\rho A v^3$.
 
-**Estimate in your head.** $v \approx 14\,\text{m/s}$ and $v^3 \approx 2700\,\text{m}^3/\text{s}^3$, so $P \approx 0.5 \cdot 1.3 \cdot 2700 \approx 1.8\cdot10^{3}\,\text{W}$, about $10^{3}\,\text{W}$.
+**Estimate in your head.** $v \approx 14\,\text{m/s}$ and $v^3 \approx 2700\,\text{m}^3/\text{s}^3$, so $P \approx 1.8\cdot10^{3}\,\text{W}$, about $10^{3}\,\text{W}$.
 
 **Closer calculation.** $$\begin{aligned} &P \\ &= 0.5 \cdot 1.29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13.9\,\text{m/s})^3 \\ &\approx 1.7\cdot10^{3}\,\text{W} \end{aligned}$$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\,\text{W}$.
 

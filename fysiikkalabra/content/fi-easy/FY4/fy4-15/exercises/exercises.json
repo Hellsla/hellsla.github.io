@@ -301,7 +301,7 @@
       "choices": [
         {
           "text": "$10^{1}\\,\\text{W}$",
-          "feedback": "Tämä syntyy, jos nopeus on kaavassa vain ensimmäisessä potenssissa: $\\tfrac{1}{2}\\rho A v = 0{,}5 \\cdot 1{,}29 \\cdot 13{,}9 \\approx 9\\,\\text{W}$. Teho kasvaa nopeuden kolmannen potenssin mukaan. Kaksinkertainen nopeus tuo kahdeksankertaisen tehon."
+          "feedback": "Tämä syntyy, jos nopeus on kaavassa vain ensimmäisessä potenssissa: $\\tfrac{1}{2}\\rho A v \\approx 9\\,\\text{W}$. Teho kasvaa nopeuden kolmannen potenssin mukaan. Kaksinkertainen nopeus tuo kahdeksankertaisen tehon."
         },
         {
           "text": "$10^{2}\\,\\text{W}$",

@@ -301,7 +301,7 @@
       "choices": [
         {
           "text": "$10^{1}\\,\\text{W}$",
-          "feedback": "This comes from having the speed only to the first power in the formula: $\\tfrac{1}{2}\\rho A v = 0.5 \\cdot 1.29 \\cdot 13.9 \\approx 9\\,\\text{W}$. The power grows with the cube of the speed: doubling the speed gives eight times the power."
+          "feedback": "This comes from having the speed only to the first power in the formula: $\\tfrac{1}{2}\\rho A v \\approx 9\\,\\text{W}$. The power grows with the cube of the speed: doubling the speed gives eight times the power."
         },
         {
           "text": "$10^{2}\\,\\text{W}$",
