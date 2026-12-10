@@ -81,13 +81,19 @@ def label(code):
     return code if code.startswith("FY") else ""
 
 
-def load(lang=i18n.SOURCE):
+# Ahjo's three courses are in the registry (71.9, B 354: school, theme, status, descriptions in every language) but their
+# pages, tiles and links are Ahjo's own (scripts/ahjo.py, ahjo.json), so load() leaves them out and nothing builds
+# AHJO1.html or a second tile; load(registry=True) and validate() see them.
+AHJO_CODES = ("AHJO1", "AHJO2", "DRONELABRA")
+
+
+def load(lang=i18n.SOURCE, registry=False):
     """{code: course} published in lang: the Finnish registry with that language's texts over it. A test copy of the
-    project without the registry has no local courses."""
+    project without the registry has no local courses. Ahjo's courses (AHJO_CODES) only with registry=True."""
     src = ROOT / REGISTRY
     if not src.is_file(): return {}
     # In course-number order (teacher 2026-11-04 "kurssit numeroiden mukaisessa järjestyksessä"): FY9 before FY10, FY14
-    base = dict(sorted(((k, v) for k, v in json.loads(src.read_text()).items() if not k.startswith("_")), key=lambda kv: order(kv[0])))
+    base = dict(sorted(((k, v) for k, v in json.loads(src.read_text()).items() if not k.startswith("_") and (registry or k not in AHJO_CODES)), key=lambda kv: order(kv[0])))
     if lang == i18n.SOURCE: return base
     tr = ROOT / "content" / lang / REGISTRY
     tr = {k: v for k, v in json.loads(tr.read_text()).items() if not k.startswith("_")} if tr.is_file() else {}
@@ -107,7 +113,7 @@ def validate(curriculum):
     """Error lines for the Finnish registry: codes apart from the national modules, required texts, known statuses,
     prepare ids that are lessons of curriculum.json."""
     errs = []; lessons = {l["id"] for k, m in curriculum.items() if not k.startswith("_") for l in m.get("lessons", [])}
-    for code, c in load().items():
+    for code, c in load(registry=True).items():
         if not re.fullmatch(r"[A-Z][A-Za-z]*\d*", code): errs.append(f"{REGISTRY} {code}: a code is letters then digits (FY10, MS1)")
         if code in curriculum: errs.append(f"{REGISTRY} {code}: the code of a national module in curriculum.json")
         errs += [f"{REGISTRY} {code}: no {f}" for f in TEXT_FIELDS + ("status",) if not str(c.get(f, "")).strip()]

@@ -211,5 +211,8 @@
     "theme": "kiviruukki",
     "kind_note": false,
     "description": "Transatlantic Space Camp – From Space to Solutions is an international study unit that combines space science, technology, entrepreneurship and English. You will collaborate with students from the United States, carry out experiments in the Makerspace Ahjo, design, build and test your own prototypes, pitch your solutions in English and publish an English-language science and science-fiction magazine set in 2040."
-  }
+  },
+  "AHJO1": {"title": "Ahjo 1", "subtitle": "Basics of 3D modelling, 3D printing, electronics and robotics.", "school": "Kiviruukki upper secondary school", "description": "In the Ahjo 1 course you learn the basics of 3D modelling, 3D printing, electronics and robotics."},
+  "AHJO2": {"title": "Ahjo 2", "subtitle": "Design, build and test your own prototype.", "school": "Kiviruukki upper secondary school", "description": "In the Ahjo 2 course you design, build and test your own prototype."},
+  "DRONELABRA": {"title": "Dronelabra", "subtitle": "Build a drone, fly it safely and make your own drone project.", "school": "Kiviruukki upper secondary school", "description": "In the Dronelabra course you build a drone, fly it safely and make your own drone project."}
 }
