@@ -1,15 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 78ba87730377cd93
+VERDICT: PASS
+CONTENT-HASH: 3bfa97105dc965e6
 
 ## Blocking
-- lessons/FY6/fy6-3/figures.py:320 and :326 (figures fy6-3/opt-less and fy6-3/opt-more, now the option figures of Ennuste 1 in inquiry.json) — A: the descriptions read by screen readers say the opposite of the drawings. The axes are I horizontal and U vertical. opt-less draws I = 0,11 A · (U/1,5 V)^0,63, so U(I) gets steeper as the current grows (U : I rises from 13,6 Ω to 17,6 Ω, the lamp behaviour), but the text says "kaareutuu loivemmaksi virran kasvaessa". opt-more draws I ∝ U^1,5, so U(I) gets flatter (U : I falls from 25 Ω to 17,7 Ω), but the text says "kaareutuu jyrkemmäksi". A screen-reader user who picks the right option therefore hears a curve that means falling resistance, which contradicts its feedback ("kuuman langan resistanssi on suurempi") and the lesson's lamp curve. — fix: swap the wording: opt-less "kaareutuu jyrkemmäksi virran kasvaessa", opt-more "kaareutuu loivemmaksi virran kasvaessa". The drawings stay as they are. Changing the description text probably needs the figures approved again.
 
 ## Polish
-- lessons/FY6/fy6-3/figures.py:314–334 — the option graphs start from different currents at 1,5 V (0,10 / 0,11 / 0,06 / 0,12 A), and none of them is the model's 0,182 A. The feedback quotes 0,182 A → 0,250 A next to a figure that shows 0,11 A → 0,17 A. Consider drawing every option from the model's 0,182 A at 1,5 V (on the 0–0,30 A axes, "double" reaches 0,364 A, so the axis would need to be longer), or leaving the current ticks unlabelled, as they are now.
+- lessons/FY6/fy6-3/figures.py:314–334: the option graphs start from different currents at 1,5 V (0,10 / 0,11 / 0,06 / 0,12 A), and none of them is the model's 0,182 A. The feedback quotes 0,182 A → 0,250 A beside a figure that shows 0,11 A → 0,17 A. The current ticks are unlabelled, so this misleads no one. Consider drawing every option from the model's value if the figures are redrawn some day (the I axis would then need to reach about 0,37 A).
 
 ## Checked
-- Only the diff: `layout: figures` and four option figures added to Ennuste 1. The option texts, the correct flag and the feedback are unchanged.
-- Each drawing matches its option. double: a straight line through the origin, ratio 2,00. less: ratio 1,55 < 2, with U : I rising. more: ratio 2,83 > 2. same: a vertical line, I constant (screenshots fig-2…fig-5).
-- Exactly one option is correct (current grows by less than double). The opt-less figure is marked "reveals" in REUSE, and it is shown only as an option.
-- Feedback numbers recomputed: R(1,5 V) = 8,26 Ω → 8,3 Ω, I = 0,182 A; 3,0 V : 0,250 A = 12,0 Ω; 0,250 : 0,182 = 1,37 ≈ 1,4.
-- Content hash 78ba87730377cd93 at the start and at the end.
+- Diff only: `layout: figures` and the four option figures of Ennuste 1. The option texts, the correct flag and the feedback are unchanged. The hero and micro pictures and the option drawings are approved by the teacher.
+- The previous blocker is fixed. figures.py:320 (opt-less) now says "kaareutuu jyrkemmäksi" and :326 (opt-more) says "kaareutuu loivemmaksi". The en and fi-easy figures.json translations say the same.
+- Recomputed from the drawn functions. opt-less: dU/dI goes from 14,5 Ω to 27,6 Ω and U : I from 13,6 Ω to 17,6 Ω, so the curve gets steeper (lamp behaviour) and matches its description. opt-more: dU/dI goes from 28,7 Ω to 12,0 Ω, so the curve flattens and matches its description. double: ratio 2,00, U : I = 15 Ω constant. same: vertical line at 0,12 A.
+- Each drawing matches its option. Exactly one option is correct (the current grows by less than double, ratio 1,55 in the drawing).
+- Feedback numbers recomputed: 1,5 V : 0,182 A ≈ 8,2–8,3 Ω (8,26 Ω with the model's unrounded current), 3,0 V : 0,250 A = 12,0 Ω, and 0,250 : 0,182 = 1,37 ≈ 1,4.
+- Content hash was 3bfa97105dc965e6 at both the start and the end.
