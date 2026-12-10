@@ -10,7 +10,7 @@
       "file": "l03-orbits.svg",
       "alt": "Earth drawn as a small blue circle at the centre with three circles around it, drawn to scale. The low orbit at 400 kilometres is almost touching Earth. The medium orbit at 20 200 kilometres is about four times the radius of Earth. The geostationary orbit at 35 786 kilometres is more than six times the radius of Earth. Each orbit has a small satellite and a label with its height.",
       "caption": "Figure 1. Three orbits around Earth, drawn to the same scale. The heights $h$ are measured from Earth's surface. The medium orbit is an example height chosen for this lesson. Source: drawn for this course.",
-      "size": "medium"
+      "size": "small"
     },
     {
       "type": "teksti",
@@ -24,7 +24,7 @@
     {
       "type": "kappale",
       "id": "question-2",
-      "text": "Today you find out how a satellite stays in orbit, how its height changes its speed and its period, and how its sensors give us pictures and data of Earth. Then you plan your own satellite mission. The lesson takes $75\\,\\text{min}$: $25\\,\\text{min}$ of input (this part of the page), $35\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The calculation, the image reading and the mission are in the later parts of this page."
+      "text": "Today you find out how a satellite stays in orbit, how its height changes its speed and its period, and how its sensors give us pictures and data of Earth. Then you plan your own satellite mission. The lesson takes $75\\,\\text{min}$: $25\\,\\text{min}$ of input (this part of the page), $35\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The calculation and the image reading are in the work part. The mission challenge and the seven exercises are the take-home part: if time is short, do exercises 1, 4 and 6 in class and the rest later."
     },
     {
       "type": "lista",
@@ -60,7 +60,7 @@
       "lead": "Five ideas carry the lesson.",
       "items": [
         "A satellite is falling around Earth. Gravity is the only force on it, and it bends the path into an orbit.",
-        "In a circular orbit $v=\\sqrt{GM/r}$: the higher the orbit, the slower the satellite and the longer one orbit takes.",
+        "In a circular orbit $v=\\sqrt{GM/r}$: the height of the orbit decides the speed and the period.",
         "The orbit is chosen for the job: a geostationary satellite stays over one place, a low polar one sees the whole planet over time.",
         "A sensor measures sunlight reflected from the ground (or heat from it). Each measurement is one pixel.",
         "A change between two images is good evidence only if the images can be compared fairly."
@@ -89,9 +89,9 @@
           "The period of the space station is about $92\\,\\text{min}$."
         ],
         [
-          "altitude",
-          "height above Earth's surface",
-          "A low orbit has an altitude under $2000\\,\\text{km}$."
+          "height",
+          "distance above Earth's surface (also called altitude)",
+          "A low orbit has a height under $2000\\,\\text{km}$."
         ],
         [
           "geostationary",
@@ -116,7 +116,7 @@
         [
           "resolution",
           "how small a thing the sensor can show",
-          "The lower the satellite, the finer the resolution."
+          "With the same camera, the lower the satellite, the finer the resolution."
         ],
         [
           "swath",
@@ -153,9 +153,9 @@
       "id": "orbit-law",
       "title": "The speed and the period of a circular orbit",
       "text": [
-        "Take a circular orbit. Gravity is the only force, so it gives the satellite its acceleration towards the centre, $F_\\text{g}=ma_\\text{n}$. The force of gravity is $F_\\text{g}=G\\dfrac{Mm}{r^2}$ and the acceleration of circular motion is $a_\\text{n}=\\dfrac{v^2}{r}$. Here $G=6.674\\cdot10^{-11}\\,\\text{N}\\,\\text{m}^2/\\text{kg}^2$ is the gravitational constant (written $\\gamma$ in Finnish books), $M=5.97\\cdot10^{24}\\,\\text{kg}$ is the mass of Earth and $r$ is the distance from the centre of Earth.",
+        "Take a circular orbit. Gravity is the only force, so it gives the satellite its acceleration towards the centre, $F_\\text{g}=ma_\\text{n}$. The force of gravity is $F_\\text{g}=G\\dfrac{Mm}{r^2}$ and the acceleration of circular motion is $a_\\text{n}=\\dfrac{v^2}{r}$. Here $G=6.674\\cdot10^{-11}\\,\\text{N}\\,\\text{m}^2/\\text{kg}^2$ is the gravitational constant, $M=5.97\\cdot10^{24}\\,\\text{kg}$ is the mass of Earth and $r$ is the distance from the centre of Earth.",
         "$$\\begin{aligned}G\\frac{Mm}{r^2}&=m\\frac{v^2}{r}\\\\ v&=\\sqrt{\\frac{GM}{r}}\\end{aligned}$$",
-        "The mass $m$ of the satellite cancels, so a heavy and a light satellite at the same height move at the same speed. One orbit is a distance $2\\pi r$, so the period is $T=\\dfrac{2\\pi r}{v}$. The radius is measured from the centre: $r=R+h$, where $R=6371\\,\\text{km}$ is the radius of Earth and $h$ is the height above the surface."
+        "The mass $m$ of the satellite cancels, so a heavy and a light satellite at the same height move at the same speed. One orbit is a distance $2\\pi r$, so the period is $T=2\\pi r/v$. The radius is measured from the centre: $r=R+h$, where $R=6371\\,\\text{km}$ is the radius of Earth and $h$ is the height above the surface."
       ]
     },
     {
@@ -169,7 +169,7 @@
         "Then the speed and the period, symbols first:",
         "$$\\begin{aligned}v&=\\sqrt{\\frac{GM}{r}}\\\\ &=\\sqrt{\\frac{6.674\\cdot10^{-11}\\cdot5.97\\cdot10^{24}}{6.771\\cdot10^{6}}}\\,\\text{m/s}\\\\ &=7.67\\cdot10^{3}\\,\\text{m/s}\\end{aligned}$$",
         "$$\\begin{aligned}T&=\\frac{2\\pi r}{v}\\\\ &=\\frac{2\\pi\\cdot6.771\\cdot10^{6}\\,\\text{m}}{7.67\\cdot10^{3}\\,\\text{m/s}}\\\\ &=5.55\\cdot10^{3}\\,\\text{s}=92.4\\,\\text{min}\\end{aligned}$$",
-        "Answer: $v=7.67\\,\\text{km/s}$ and $T=92.4\\,\\text{min}$, three significant figures, as the data have three. Check: a satellite that goes round in about an hour and a half moves at several kilometres per second, which is the speed of low orbits. So the astronauts see the Sun rise about sixteen times a day."
+        "Answer: $v=7.67\\,\\text{km/s}$ and $T=92.4\\,\\text{min}$, three significant figures, as the data have three. Check: a satellite that goes round in about an hour and a half moves at several kilometres per second, which fits ESA's value of about $7.5\\,\\text{km/s}$ at $800\\,\\text{km}$ (a little more at $400\\,\\text{km}$). So the astronauts see the Sun rise about sixteen times a day."
       ]
     },
     {
@@ -179,7 +179,7 @@
       "caption": "Four kinds of orbit, their height and a job",
       "head": [
         "Orbit",
-        "Height $h$",
+        "Height",
         "What it is good for"
       ],
       "rows": [
@@ -254,7 +254,7 @@
         },
         {
           "title": "Temperature control",
-          "text": "Keeps the parts in a safe range. In space, heat moves by radiation only, as in Lesson 2."
+          "text": "Keeps the parts in a safe range. Between the satellite and space, heat moves by radiation only, as in Lesson 2. Inside the satellite it also moves by conduction."
         }
       ],
       "open": false
@@ -264,7 +264,7 @@
       "id": "remote",
       "title": "How a sensor makes a picture",
       "text": [
-        "Most Earth-observation sensors measure sunlight that the ground reflects. Water, plants, snow and bare soil reflect different colours of light, so the measurements show what is on the ground. Some sensors also measure the heat that the ground gives out, which is how a fire can be seen through the night.",
+        "Many Earth-observation sensors measure sunlight that the ground reflects. Water, plants, snow and bare soil reflect different colours of light, so the measurements show what is on the ground. Some sensors also measure the heat that the ground gives out, which is how a fire can be seen through the night.",
         "The sensor splits the ground into small squares. Each square gives one measured value: a pixel. The strip of ground that the sensor sees on one pass is the swath. The satellite moves along its orbit, and the strip moves with it. A low satellite sees smaller details (finer resolution), but a narrower strip than a high one. A pixel that covers a square of side $a$ covers an area $a^2$, so a patch with $N$ pixels has the area $A=Na^2$."
       ]
     },
@@ -306,12 +306,12 @@
         [
           "Describe a change",
           "From [A] to [B], [thing] [grew / shrank / stayed the same] from [number and unit] to [number and unit].",
-          "From image A to image B, the lake shrank from $1.84\\,\\text{km}^2$ to $0.96\\,\\text{km}^2$."
+          "From the first map to the second, the forest grew from $12\\,\\text{km}^2$ to $15\\,\\text{km}^2$."
         ],
         [
           "Say how sure you are",
           "This suggests that [claim], but [limit]. To be sure, we need [more evidence].",
-          "This suggests that the lake shrank, but the images may differ in season. To be sure, we need a third image."
+          "This suggests that the forest grew, but the maps may differ in season. To be sure, we need a third map."
         ],
         [
           "Justify a choice",
@@ -378,11 +378,11 @@
       "lead": "Fill in the empty cells. The first row is the answer of the worked example.",
       "caption": "Table of orbit height, radius, speed and period",
       "head": [
-        "Height $h$",
-        "Radius $r$",
-        "Speed $v$",
-        "Period $T$ (min)",
-        "Period $T$ (h)"
+        "Height",
+        "Radius",
+        "Speed",
+        "Period (min)",
+        "Period (h)"
       ],
       "rows": [
         [
@@ -441,11 +441,11 @@
           "type": "taulukko",
           "caption": "Model results of the orbit table",
           "head": [
-            "Height $h$",
-            "Radius $r$",
-            "Speed $v$",
-            "Period $T$ (min)",
-            "Period $T$ (h)"
+            "Height",
+            "Radius",
+            "Speed",
+            "Period (min)",
+            "Period (h)"
           ],
           "rows": [
             [
@@ -489,7 +489,9 @@
           "type": "teksti",
           "text": [
             "The higher the orbit, the slower the satellite and the longer the period. A satellite at a larger radius has a longer way to go and moves slower, so one orbit takes much longer. The last row gives $23.9\\,\\text{h}$, one day: that is why this height is the geostationary orbit. The small difference from $24\\,\\text{h}$ is real: Earth turns once in $23\\,\\text{h}\\,56\\,\\text{min}$ relative to the stars, and this is the period a geostationary satellite needs.",
-            "Pattern: for both rows $T^2/r^3=9.91\\cdot10^{-14}\\,\\text{s}^2/\\text{m}^3$ (first row $(5.55\\cdot10^{3})^2/(6.771\\cdot10^{6})^3$, last row $(8.62\\cdot10^{4})^2/(4.2157\\cdot10^{7})^3$). The ratio is the same for every orbit around Earth. It follows from the formulas: $T^2=\\dfrac{4\\pi^2r^2}{v^2}=\\dfrac{4\\pi^2r^3}{GM}$, so $\\dfrac{T^2}{r^3}=\\dfrac{4\\pi^2}{GM}$ depends only on Earth."
+            "Pattern: for both rows $T^2/r^3=9.9\\cdot10^{-14}\\,\\text{s}^2/\\text{m}^3$ (first row $(5.55\\cdot10^{3})^2/(6.771\\cdot10^{6})^3$, last row $(8.62\\cdot10^{4})^2/(4.2157\\cdot10^{7})^3$). The ratio is the same for every orbit around Earth. It follows from the formulas:",
+            "$$\\begin{aligned}T^2&=\\frac{4\\pi^2r^2}{v^2}\\\\ &=\\frac{4\\pi^2r^3}{GM}\\end{aligned}$$",
+            "so $T^2/r^3=4\\pi^2/(GM)$ depends only on Earth."
           ]
         }
       ]
@@ -500,7 +502,7 @@
       "title": "Read an image pair",
       "text": [
         "Figure 4 shows two drawn satellite images of the same lake, taken at two different times. Each square is one pixel, and the side of a pixel is $200\\,\\text{m}$. It is a drawn example, not a real place, so that you can count every pixel. A real analysis uses the same steps.",
-        "The area of one pixel is $a^2=(0.200\\,\\text{km})^2=0.0400\\,\\text{km}^2$. Count the water pixels in each image: $N_\\text{A}$ and $N_\\text{B}$. Then the water area is $A=Na^2$."
+        "The area of one pixel is $a^2=(0.200\\,\\text{km})^2=0.0400\\,\\text{km}^2$. Every square is blue (water) or hatched (land). Count the blue squares in each image: $N_\\text{A}$ and $N_\\text{B}$. Then the water area is $A=Na^2$."
       ]
     },
     {
@@ -554,7 +556,7 @@
         {
           "type": "teksti",
           "text": [
-            "Answer: the water area fell from $1.84\\,\\text{km}^2$ to $0.96\\,\\text{km}^2$, a loss of $0.88\\,\\text{km}^2$ or $48\\,\\%$. Check: the lake in image B looks about half as big as in image A, which fits $48\\,\\%$. Counted pixels have no error of their own, but a pixel on the shore is a mix of water and land, so the true change is uncertain by about one pixel width.",
+            "Answer: the water area fell from $1.84\\,\\text{km}^2$ to $0.96\\,\\text{km}^2$, a loss of $0.88\\,\\text{km}^2$ or $48\\,\\%$. Check: the lake in image B looks about half as big as in image A, which fits $48\\,\\%$. Counted pixels have no error of their own, but a pixel on the shore is a mix of water and land, so the true change is uncertain by a few pixels.",
             "Other reasons the images could differ: a different season, clouds or shadows, a different sensor or a different time of day. This is why scientists compare images of the same season and the same sensor."
           ]
         }
@@ -620,9 +622,9 @@
       "items": [
         "Write the problem in one sentence and name who needs the answer.",
         "Choose what to measure: one quantity with a unit.",
-        "Choose the orbit. Low polar orbits give fine detail and see every place over time. A geostationary orbit watches one large area all the time, but each pixel covers much more ground: at $35\\,786\\,\\text{km}$, about $90$ times more than at $400\\,\\text{km}$ with the same camera.",
+        "Choose the orbit. Low polar orbits give fine detail and see every place over time. A geostationary orbit watches one large area all the time, but each pixel covers much more ground: with the same camera, the side of a pixel is about $90$ times longer at $35\\,786\\,\\text{km}$ than at $400\\,\\text{km}$, so it covers about $8000$ times the area.",
         "Calculate the speed and the period of your orbit with the formulas of this lesson, for a height that you choose in the range of your orbit type.",
-        "Write one limit and one sentence that justifies your biggest decision: “We chose [choice] because [reason]. The disadvantage is [limit].”"
+        "Write one limit: “One limit is [limit], so a user must [what to do].” Then write one sentence that justifies your biggest decision: “We chose [choice] because [reason]. The disadvantage is [limit].”"
       ],
       "ordered": true
     },
@@ -707,7 +709,7 @@
       "id": "ex3",
       "title": "Exercise 3 · Level 2",
       "text": [
-        "A navigation satellite flies in a circular medium orbit at the height $h=20\\,200\\,\\text{km}$. Calculate its period in hours and say how many orbits it makes in one day."
+        "A navigation satellite flies in a circular medium orbit at the height $h=23\\,000\\,\\text{km}$. Calculate its period in hours and say how many orbits it makes in one day."
       ]
     },
     {
@@ -718,26 +720,26 @@
         {
           "type": "teksti",
           "text": [
-            "Given: $h=20\\,200\\,\\text{km}$, $R=6371\\,\\text{km}$, $G$, $M$. Asked: $T$ in hours and the number of orbits in $24\\,\\text{h}$.",
+            "Given: $h=23\\,000\\,\\text{km}$, $R=6371\\,\\text{km}$, $G$, $M$. Asked: $T$ in hours and the number of orbits in $24\\,\\text{h}$.",
             "Principle: $v=\\sqrt{GM/r}$ and $T=2\\pi r/v$, $r=R+h$."
           ]
         },
         {
           "type": "kappale",
-          "text": "$$\\begin{aligned}r&=6371\\,\\text{km}+20\\,200\\,\\text{km}\\\\ &=2.6571\\cdot10^{7}\\,\\text{m}\\end{aligned}$$"
+          "text": "$$\\begin{aligned}r&=6371\\,\\text{km}+23\\,000\\,\\text{km}\\\\ &=2.9371\\cdot10^{7}\\,\\text{m}\\end{aligned}$$"
         },
         {
           "type": "kappale",
-          "text": "$$\\begin{aligned}v&=\\sqrt{\\frac{GM}{r}}\\\\ &=\\sqrt{\\frac{6.674\\cdot10^{-11}\\cdot5.97\\cdot10^{24}}{2.6571\\cdot10^{7}}}\\,\\text{m/s}\\\\ &=3.87\\cdot10^{3}\\,\\text{m/s}\\end{aligned}$$"
+          "text": "$$\\begin{aligned}v&=\\sqrt{\\frac{GM}{r}}\\\\ &=\\sqrt{\\frac{6.674\\cdot10^{-11}\\cdot5.97\\cdot10^{24}}{2.9371\\cdot10^{7}}}\\,\\text{m/s}\\\\ &=3.68\\cdot10^{3}\\,\\text{m/s}\\end{aligned}$$"
         },
         {
           "type": "kappale",
-          "text": "$$\\begin{aligned}T&=\\frac{2\\pi r}{v}\\\\ &=\\frac{2\\pi\\cdot2.6571\\cdot10^{7}\\,\\text{m}}{3.87\\cdot10^{3}\\,\\text{m/s}}\\\\ &=4.31\\cdot10^{4}\\,\\text{s}=12.0\\,\\text{h}\\end{aligned}$$"
+          "text": "$$\\begin{aligned}T&=\\frac{2\\pi r}{v}\\\\ &=\\frac{2\\pi\\cdot2.9371\\cdot10^{7}\\,\\text{m}}{3.68\\cdot10^{3}\\,\\text{m/s}}\\\\ &=5.01\\cdot10^{4}\\,\\text{s}=13.9\\,\\text{h}\\end{aligned}$$"
         },
         {
           "type": "teksti",
           "text": [
-            "Number of orbits: $\\dfrac{24\\,\\text{h}}{12.0\\,\\text{h}}=2.00$. Answer: $T=12.0\\,\\text{h}$, two orbits a day, three significant figures. Check: the period is between that of a low orbit ($1.54\\,\\text{h}$ at $400\\,\\text{km}$) and the geostationary orbit ($23.9\\,\\text{h}$), as the height is."
+            "Number of orbits: $\\dfrac{24\\,\\text{h}}{13.9\\,\\text{h}}=1.73$. Answer: $T=13.9\\,\\text{h}$, $1.73$ orbits a day, so fewer than two, three significant figures. Check: the period is between that of a low orbit ($1.54\\,\\text{h}$ at $400\\,\\text{km}$) and the geostationary orbit ($23.9\\,\\text{h}$), as the height is."
           ]
         }
       ]
@@ -779,7 +781,7 @@
       "id": "ex5",
       "title": "Exercise 5 · Level 2",
       "text": [
-        "A sensor sees a swath that is $200\\,\\text{km}$ wide. The picture on the ground moves along the path at $7.0\\,\\text{km/s}$. (a) How large an area does the sensor cover in one minute? (b) How long does the satellite take to image a strip $1000\\,\\text{km}$ long?"
+        "A sensor sees a swath that is $200\\,\\text{km}$ wide. The strip of ground that the sensor sees moves along the ground at $7.0\\,\\text{km/s}$. (a) How large an area does the sensor cover in one minute? (b) How long does the satellite take to image a strip $1000\\,\\text{km}$ long?"
       ]
     },
     {
@@ -862,16 +864,16 @@
         },
         {
           "type": "kappale",
-          "text": "$$\\begin{aligned}r^3&=\\frac{GMT^2}{4\\pi^2}\\\\ r&=\\left(\\frac{GMT^2}{4\\pi^2}\\right)^{1/3}\\\\ &=\\left(\\frac{GM\\cdot(8.64\\cdot10^{4}\\,\\text{s})^2}{4\\pi^2}\\right)^{1/3}\\\\ &=4.22\\cdot10^{7}\\,\\text{m}\\end{aligned}$$"
+          "text": "$$\\begin{aligned}r^3&=\\frac{GMT^2}{4\\pi^2}\\\\ r&=\\left(\\frac{GMT^2}{4\\pi^2}\\right)^{1/3}\\\\ &=\\left(\\frac{GM\\cdot(8.64\\cdot10^{4}\\,\\text{s})^2}{4\\pi^2}\\right)^{1/3}\\\\ &=4.224\\cdot10^{7}\\,\\text{m}\\end{aligned}$$"
         },
         {
           "type": "kappale",
-          "text": "$$\\begin{aligned}h&=r-R\\\\ &=42\\,200\\,\\text{km}-6371\\,\\text{km}\\\\ &=3.58\\cdot10^{4}\\,\\text{km}\\end{aligned}$$"
+          "text": "$$\\begin{aligned}h&=r-R\\\\ &=42\\,240\\,\\text{km}-6371\\,\\text{km}\\\\ &=3.59\\cdot10^{4}\\,\\text{km}\\end{aligned}$$"
         },
         {
           "type": "teksti",
           "text": [
-            "Answer: $h\\approx3.6\\cdot10^{4}\\,\\text{km}$, three significant figures in the calculation, two in the result. Check: this is $0.2\\,\\%$ above $35\\,786\\,\\text{km}$. The small difference comes from the day: Earth turns once in $23\\,\\text{h}\\,56\\,\\text{min}$ (about $86\\,164\\,\\text{s}$) relative to the stars, and a geostationary satellite must match that, not $24\\,\\text{h}$. A shorter period makes $r$ smaller by a small amount."
+            "Answer: $h\\approx3.6\\cdot10^{4}\\,\\text{km}$, three significant figures in the calculation, two in the result. Check: this is $0.2\\,\\%$ above $35\\,786\\,\\text{km}$ (the exact height from the unrounded radius is $35\\,864\\,\\text{km}$). The small difference comes from the day: Earth turns once in $23\\,\\text{h}\\,56\\,\\text{min}$ (about $86\\,164\\,\\text{s}$) relative to the stars, and a geostationary satellite must match that, not $24\\,\\text{h}$. A shorter period makes $r$ smaller by a small amount."
           ]
         }
       ]
@@ -920,7 +922,7 @@
       "id": "project",
       "title": "How this lesson feeds your project",
       "text": [
-        "This lesson is the seed of Mission B, the Satellite Challenge. If you choose B2, you compare open satellite data of Finland and Florida, and you ask the questions of this lesson: what does the image show, how sure can I be, who needs it? Your mission plan and your table can become the first figure of a magazine article in Technology and Innovation.",
+        "This lesson is the seed of Mission B, the Satellite Challenge. Project B2 compares open satellite data of Finland and Florida, and it asks the questions of this lesson: what does the image show, how sure can I be, who needs it? Your mission plan and your table can become the first figure of a magazine article in Technology and Innovation.",
         "For the Book Club, look at the three books on the Book Club page and decide which one your group reads. Reading milestone I comes in Lesson 4."
       ]
     },
