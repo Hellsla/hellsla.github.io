@@ -155,6 +155,8 @@ jobs:
         run: python scripts/valmentaja.py check && python scripts/koetila.py check && python scripts/test_valmentaja.py
       - name: the YO task index (yo/*.json, schema, links, points, chapters, no network; work queue 47.1)
         run: python scripts/yo_index.py check && python scripts/test_yo_index.py
+      - name: the routine exercise generator (rutiinit/ templates and unit table, hand-calculated tests, determinism; work queue 46.1)
+        run: python scripts/rutiini.py check && python scripts/test_rutiini.py
       - name: experimental investigations (metadata, prerequisites, F/E levels, working-mode blocks, help links, figures; teacher 2026-10-30)
         run: python scripts/investigations.py check
       - name: TVT-ohjeet (fields, links to and from investigations, figures; teacher 2026-10-31)

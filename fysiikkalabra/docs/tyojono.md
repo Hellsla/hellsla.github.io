@@ -310,6 +310,7 @@ Jäädytys alkaa, kun FY8:n vihko on tulostettu ja hyväksytty. Jäädytetään 
 
 ## 46. Satunnaistetut rutiiniharjoitukset, pilotti FY1 (opettaja 2026-12-04, B 230–231; suunnitelma `docs/audits/2026-12-04-satunnaistetut-harjoitukset-suunnitelma.md`)
 Päätökset 1–14 ja tekstit T1–T7 hyväksytty. PR-jako ja sisältö: suunnitelman osa 12–13. Jaetut PR 1–3 yksin, sisältö PR 4–6 vasta niiden jälkeen.
+46.1 **Varattu: claude/46-1-rutiini-generaattori** (PR 1, jaettu: `scripts/rutiini.py`, `rutiinit/yksikot.json`, `docs/rutiinit.md`, `test_rutiini.py`, `ci_scope.py`-rivi).
 
 ## 47. YO-tehtävien hakemisto, pilotti FY6 (opettaja 2026-12-04, B 232–233; suunnitelma `docs/audits/2026-12-04-yo-hakemisto-suunnitelma.md`)
 47.1 TEHTY (luonnos-PR #1097): `yo/kerrat.json`, `yo/tehtavat.json` (170 tehtävätason riviä, 17 kertaa, kaikki `luonnos`), `yo/schema.json`, `scripts/yo_index.py`, `scripts/test_yo_index.py`; `check --online` PASS 2026-12-04. 47.2 **TEHTY (#1102, yhdistetty 2026-12-05)**. Jäljellä 47.3–47.7. Korjaus suunnitelmaan: syksyn 2018 kokeessa on tehtävät 2–11 (ei 2–10), joten numeroituja tehtäviä on 170 eikä 169.
