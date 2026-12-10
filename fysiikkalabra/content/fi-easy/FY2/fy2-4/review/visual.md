@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7330457b0d2ab2fe
+CONTENT-HASH: f12d1222780dcd5b
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] lesson.md Yleinen virhekäsitys and inquiry.json task model answer — "tehot summautuvat" is a heavy word for S2 readers — "joten tehot lasketaan yhteen".
-- [Minor] inquiry.json prediction 2 option 1 of the lamp misconception — "muuttuu huoneen lämpöenergiaksi" (heater item) reads slightly stiff — "muuttuu lämmöksi huoneeseen" is optional.
+- [Minor] fig-2..5 (opt-lamp-*) in Ennuste 2 / ennuste-1 options — the figure is drawn about 190 px wide inside a card of about 300 px at 390 px and 1280 px alike, so its labels (40 W, hyöty/häviö or useful/loss) are about 8 px; the arrow widths carry the point, so the labels are secondary, but a slightly larger or full-width figure inside the option would read better — optional, a layout figure the teacher approved (B 360).
+- [Minor] ennuste-1 — its options sit in the closed box "Lisää ennusteita" and no capture shows them opened, so the four opt-eta figures were judged from the shared layout and the same component, not seen.
 
 ## Checked
-- Delta (ennuste 2, koe 2 intro, lämmöksi → lämpöenergiaksi changes, misconception paragraph).
-- fy2-4-stage-ennusta-390: the new prediction with the explained term hyötysuhde and four options; every number and unit in LaTeX with a thin space; nothing clipped.
-- fy2-4-exp-koe-2-390-1: the longer intro reads as short sentences in order; the readout $P_\text{a}=2\,\text{W}$ matches the prediction.
-- Figures unchanged (teacher-approved), not re-judged.
+- review/shots/fy2-4-stage-ennusta-390-1.png and -2.png (Ennuste 2 at 390 px: four whole clickable rows, % in LaTeX, figure under each text, no clipping or overflow, order of the figure arrows matches the option's percentage).
+- review/shots/fy2-4-open-ennusta-1280.png (two-by-two grid of options at 1280 px, equal card heights, figures aligned, no empty column; closed box Lisää ennusteita below).
+- Diff text (layout/figure keys only; option texts unchanged) read in source; ennuste-1 figures (opt-eta-*) not opened in a capture.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
