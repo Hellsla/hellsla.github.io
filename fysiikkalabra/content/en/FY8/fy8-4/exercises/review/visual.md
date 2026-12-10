@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b778a4884a7f66ff
+CONTENT-HASH: 7e1e68d19c4b1d9f
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy8-4-L1-11 first choice feedback: "$p = mv^2 = 135$" has no unit; fine as a mistake illustration, optional.
+- none
 
 ## Checked
-- fy8-4-open-exercises-1280-10.png and -11.png (task fy8-4-L1-11, solution, answer, reasonableness): clean, aligned, units upright, fractions with units readable.
-- Delta: only the one added exercise judged; hash re-run at the end: unchanged. The exercise has no figure of its own.
+- Delta (removal of the prefix "Example data: "): opened stage-exercises-390-1 and open-exercises-L2-1280-1. Layout, maths and tables intact, nothing clipped; the edited sentences read naturally without the prefix.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

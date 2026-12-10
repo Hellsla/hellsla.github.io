@@ -53,12 +53,12 @@ def _oom_fy8_4_L1_11():
     h, c, e, me = 6.626e-34, 2.998e8, 1.602e-19, 9.109e-31
     mant = lambda x: x / 10 ** math.floor(math.log10(x))
     decade = lambda x: math.floor(math.log10(x)) + (1 if mant(x) >= 3 else 0)
-    # fy8-4-L1-11 (order of magnitude): pesäpallo 0,15 kg at 30 m/s: λ = h/(mv) = 1,47e-34 m (R1: mantissa 1,47 is not in 2,5...3,5)
-    ref = h / (0.15 * 30)
-    lo, hi = h / (0.15 * 35), h / (0.15 * 25)                 # defensible v 25...35 m/s: 1,3e-34 ... 1,8e-34 m (R2)
-    assert decade(lo) == decade(ref) == decade(hi) == -34 and not 2.5 <= mant(ref) < 3.5
-    # the wrong choices: m in grams -> 1,5e-37; p = m v² -> 4,9e-36; v forgotten -> 4,4e-33
-    assert [decade(x) for x in (h / (150 * 30), h / (0.15 * 30 ** 2), h / 0.15)] == [-37, -35, -32]
+    # fy8-4-L1-11 (order of magnitude): photon of 550 nm: p = h/λ = 1,2e-27 kg m/s (R1: mantissa 1,2 is not in 2,5...3,5)
+    ref = h / 550e-9
+    lo, hi = h / 600e-9, h / 500e-9                           # defensible λ 500...600 nm: 1,1e-27 ... 1,3e-27 (R2)
+    assert decade(lo) == decade(ref) == decade(hi) == -27 and not 2.5 <= mant(ref) < 3.5
+    # the wrong choices: λ in µm -> 1,2e-30; energy hc/λ instead of momentum -> 3,6e-19; E in eV divided by c -> 7,5e-9
+    assert [decade(x) for x in (h / 550e-6, h * c / 550e-9, 2.25 / c)] == [-30, -18, -8]
 
 
 _oom_fy8_4_L1_11()   # order-of-magnitude guards R1/R2: no printed key

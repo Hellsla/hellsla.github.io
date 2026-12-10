@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0c9bf383674d5d06
-SCOPE: delta added-exercise from 467d957120463d13 base 267855b7335a
+CONTENT-HASH: 467d957120463d13
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] fy8-4-L1-11 solution — none beyond the optional note that the answer row could say 'metreinä' in the unit-free prompt; reads fine.
+(none)
 
 ## Checked
-- fy8-4-open-exercises-1280-9 and -10 (task 4-11): the new exercise fy8-4-L1-11 at 1280 px with its feedback and solution open (stages Oletukset, Kaava, Arvio päässä, Tarkempi lasku, Vastaus, Järkevyys), plus the preceding exercise to see the set still reads as one. No figure in the exercise. Not opened: 390 px open-solution capture (does not exist; check_layout covers it).
+- Delta round 1: the diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, symbols, formulas or figures changed.
+- Opened (content/fi-easy/FY8/fy8-4/review/shots/): fy8-4-open-exercises-L2-1280-6 (task 5, now "Kaksoisrakokokeessa yksittäiset fotonit …" with its table and solution).
+- Layout intact, the prefix removal reads well. The other three changed tasks (X-ray scattering, double-slit laser, Compton) have the same one-word edit and were read in the diff only.
+- Hash re-run at the end: unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

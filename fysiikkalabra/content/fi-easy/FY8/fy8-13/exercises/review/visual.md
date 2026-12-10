@@ -3,7 +3,6 @@ CONTENT-HASH: 957fa2f6b84b8385
 SCOPE: delta added-exercise from c6a48e393b5fb533 base 267855b7335a
 
 ## Blocking
-- none
 
 ## Polish
 - [Minor] fy8-13-L1-09 solution — Järkevyys chain 'ΔT = 420/(4190·70)' has no units on the numbers; add $\text{J}$, $\text{J/(kg K)}$, $\text{kg}$ for consistency.

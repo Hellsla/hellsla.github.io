@@ -492,32 +492,29 @@ $$
 **Reasonableness:** The wavelength of the photon is $\lambda = \dfrac{hc}{E} = \dfrac{1240\,\text{eV}\,\text{nm}}{5.0\,\text{eV}} \approx 248\,\text{nm}$, which is ultraviolet. Comparison: the momentum of a $500\,\text{nm}$ photon is $1.3 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$, and a photon with half the wavelength has about twice the momentum, $2.7 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$.
 
 ## fy8-4-L1-11
-**Asked:** the order of magnitude of the de Broglie wavelength $\lambda$ of the ball in metres.
-**Principle:** The wavelength of a particle is $\lambda = h/p$, where $p = mv$ is the momentum (de Broglie hypothesis). The wavelength gets smaller as the momentum grows; an everyday object has a large momentum, so its wavelength is negligible.
+**Asked:** the order of magnitude of the photon momentum $p$ in $\text{kg m/s}$.
+**Principle:** The momentum of a photon depends on its wavelength: $p = h/\lambda$. The shorter the wavelength, the greater the momentum. The same result follows from the energy, $p = E/c$.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
-**Assumptions.** Mass $m = 0.15\,\text{kg}$ and speed $v = 30\,\text{m/s}$ (given; a reasonable speed range is $25\ldots35\,\text{m/s}$). Planck constant $h = 6.626\cdot10^{-34}\,\text{J s}$ (MAFY). No conversions are needed because the mass is in kilograms.
+**Assumptions.** Wavelength $\lambda = 550\,\text{nm}$ (given; green light spans $500\ldots600\,\text{nm}$). Planck constant $h = 6.626\cdot10^{-34}\,\text{J s}$ (MAFY). Conversion $550\,\text{nm} = 550\cdot10^{-9}\,\text{m}$ and $1\,\text{J s} = 1\,\text{kg m}^2/\text{s}$.
 
-**Formula in symbols.** $p = mv$ and $\lambda = \dfrac{h}{p} = \dfrac{h}{mv}$.
+**Formula in symbols.** $p = \dfrac{h}{\lambda}$.
 
 **Estimate in your head.** $$\begin{aligned}
-p &\approx 0.15 \cdot 30\,\text{kg m/s} \\
-&= 4.5\,\text{kg m/s} \\
-\lambda &\approx \dfrac{6.6\cdot10^{-34}}{4.5}\,\text{m} \\
-&\approx 1.5\cdot10^{-34}\,\text{m}
+p &\approx \dfrac{6.6\cdot10^{-34}}{5.5\cdot10^{-7}}\,\text{kg m/s} \\
+&= 1.2\cdot10^{-27}\,\text{kg m/s}
 \end{aligned}$$
 
-So about $10^{-34}\,\text{m}$.
+So about $10^{-27}\,\text{kg m/s}$.
 
 **Closer calculation.** $$\begin{aligned}
-\lambda &= \dfrac{h}{mv} \\
-&= \dfrac{6.626\cdot10^{-34}\,\text{J s}}{0.15\,\text{kg} \cdot 30\,\text{m/s}} \\
-&= \dfrac{6.626\cdot10^{-34}\,\text{J s}}{4.5\,\text{kg m/s}} \\
-&= 1.47\cdot10^{-34}\,\text{m}
+p &= \dfrac{h}{\lambda} \\
+&= \dfrac{6.626\cdot10^{-34}\,\text{J s}}{550\cdot10^{-9}\,\text{m}} \\
+&= 1.2\cdot10^{-27}\,\text{kg m/s}
 \end{aligned}$$
 
-The factor 1.5 is below $3$, so the order of magnitude is $10^{-34}\,\text{m}$.
 
-**Answer:** $10^{-34}\,\text{m}$. Reasoning: $\lambda = h/(mv)$.
 
-**Reasonableness:** With speeds of $25\ldots35\,\text{m/s}$ the wavelength is $1.3\cdot10^{-34}\ldots1.8\cdot10^{-34}\,\text{m}$, always the same order of magnitude, $10^{-34}\,\text{m}$. Comparison: an atom is about $10^{-10}\,\text{m}$ across, so the wavelength of the ball is $10^{24}$ times smaller than an atom. That is why the ball shows no diffraction or interference: the wave nature shows only at the size of atoms and electrons.
+**Answer:** $10^{-27}\,\text{kg m/s}$. Reasoning: $p = h/\lambda$.
+
+**Reasonableness:** With wavelengths of $500\ldots600\,\text{nm}$ the momentum is $1.1\cdot10^{-27}\ldots1.3\cdot10^{-27}\,\text{kg m/s}$, always the same order of magnitude, $10^{-27}\,\text{kg m/s}$. Comparison: a $1\,\text{g}$ mosquito in flight has a momentum of about $10^{-6}\,\text{kg m/s}$, so the photon has a trillionth of that. That is why the momentum of light shows only in single events such as the Compton effect.

@@ -47,18 +47,19 @@ dm_d = M_P + M_N_MAFY - M_D                            # deuteron: 0,0023882 u
 a["fy8-10-L1-09"] = dm_d * U_MEV                       # E_B = 2,2246 MeV -> 2,225 MeV (wrong: hydrogen atom for the proton gives 2,7355 MeV)
 a["fy8-10-L2-09"] = 120 * 8.5                          # E_B/A read 8,5 MeV at A = 120 (Sn-120 is 8,5046): E_B = 1020 MeV (true 1020,5)
 a["fy8-10-L3-06"] = 235 * 8.5 - 235 * 7.6              # read 8,5 at A = 120 and 7,6 at A = 235 (true 7,591): Q = 211,5 MeV (true values 216,6)
-def _oom_fy8_10_L1_10():
+def _oom_fy8_10_L2_10():
     import math
     h, c, e, me = 6.626e-34, 2.998e8, 1.602e-19, 9.109e-31
     mant = lambda x: x / 10 ** math.floor(math.log10(x))
     decade = lambda x: math.floor(math.log10(x)) + (1 if mant(x) >= 3 else 0)
-    # fy8-10-L1-10 (order of magnitude): 1 u = 1,66e-27 kg as energy: E = mc² = 1,49e-10 J (R1: mantissa 1,49 is not in 2,5...3,5)
-    ref = 1.66e-27 * c ** 2
-    lo, hi = 1.6605e-27 * 2.998e8 ** 2, 1.66e-27 * 3.00e8 ** 2    # rounding of u and c only (R2)
-    assert decade(lo) == decade(ref) == decade(hi) == -10 and not 2.5 <= mant(ref) < 3.5
-    # the wrong choices: c not squared -> 5,0e-19; c in km/s -> 1,5e-16; m in grams -> 1,5e-7
-    assert [decade(x) for x in (1.66e-27 * c, 1.66e-27 * (c / 1e3) ** 2, 1.66e-24 * c ** 2)] == [-18, -16, -7]
+    # fy8-10-L2-10 (order of magnitude): a 60 W lamp for one year, mass equivalent m = E/c² = 2,1e-8 kg (R1: mantissa 2,1 is not in 2,5...3,5)
+    yr = 365 * 24 * 3600
+    ref = 60 * yr / c ** 2
+    lo, hi = 55 * yr / c ** 2, 65 * yr / c ** 2               # rated power 55...65 W (R2): 1,9e-8 ... 2,3e-8 kg
+    assert decade(lo) == decade(ref) == decade(hi) == -8 and not 2.5 <= mant(ref) < 3.5
+    # the wrong choices: hours instead of seconds -> 5,8e-12; c not squared -> 6,3; E times c² -> 1,7e26
+    assert [decade(x) for x in (60 * 8760 / c ** 2, 60 * yr / c, 60 * yr * c ** 2)] == [-11, 1, 26]
 
 
-_oom_fy8_10_L1_10()   # order-of-magnitude guards R1/R2: no printed key
+_oom_fy8_10_L2_10()   # order-of-magnitude guards R1/R2: no printed key
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

@@ -458,32 +458,29 @@ $$
 **Järkevyys:** Fotonin aallonpituus on $\lambda = \dfrac{hc}{E} = \dfrac{1240\,\text{eV}\,\text{nm}}{5{,}0\,\text{eV}} \approx 248\,\text{nm}$ eli ultraviolettia. Vertailu: $500\,\text{nm}$:n fotonin liikemäärä on $1{,}3 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$, ja puolta lyhyemmän aallonpituuden fotonin liikemäärä on noin kaksinkertainen, $2{,}7 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$.
 
 ## fy8-4-L1-11
-**Kysytty:** pallon de Broglien aallonpituuden $\lambda$ suuruusluokka metreinä.
-**Periaate:** Hiukkasen aallonpituus on $\lambda = h/p$, jossa $p = mv$ on liikemäärä (de Broglien hypoteesi). Aallonpituus kasvaa, kun liikemäärä pienenee; arkipäivän esineellä liikemäärä on suuri, ja aallonpituus on mitätön.
+**Kysytty:** fotonin liikemäärän $p$ suuruusluokka yksikössä $\text{kg m/s}$.
+**Periaate:** Fotonin liikemäärä riippuu sen aallonpituudesta: $p = h/\lambda$. Mitä lyhyempi aallonpituus, sitä suurempi liikemäärä. Sama tulos saadaan energiasta, $p = E/c$.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
-**Oletukset.** Massa $m = 0{,}15\,\text{kg}$ ja nopeus $v = 30\,\text{m/s}$ (annettu; järkevä nopeusväli $25\ldots35\,\text{m/s}$). Planckin vakio $h = 6{,}626\cdot10^{-34}\,\text{J s}$ (MAFY). Muunnoksia ei tarvita, koska massa on kilogrammoina.
+**Oletukset.** Aallonpituus $\lambda = 550\,\text{nm}$ (annettu; vihreän valon väli $500\ldots600\,\text{nm}$). Planckin vakio $h = 6{,}626\cdot10^{-34}\,\text{J s}$ (MAFY). Muunnos $550\,\text{nm} = 550\cdot10^{-9}\,\text{m}$ ja $1\,\text{J s} = 1\,\text{kg m}^2/\text{s}$.
 
-**Kaava symbolein.** $p = mv$ ja $\lambda = \dfrac{h}{p} = \dfrac{h}{mv}$.
+**Kaava symbolein.** $p = \dfrac{h}{\lambda}$.
 
 **Arvio päässä.** $$\begin{aligned}
-p &\approx 0{,}15 \cdot 30\,\text{kg m/s} \\
-&= 4{,}5\,\text{kg m/s} \\
-\lambda &\approx \dfrac{6{,}6\cdot10^{-34}}{4{,}5}\,\text{m} \\
-&\approx 1{,}5\cdot10^{-34}\,\text{m}
+p &\approx \dfrac{6{,}6\cdot10^{-34}}{5{,}5\cdot10^{-7}}\,\text{kg m/s} \\
+&= 1{,}2\cdot10^{-27}\,\text{kg m/s}
 \end{aligned}$$
 
-Siis noin $10^{-34}\,\text{m}$.
+Siis noin $10^{-27}\,\text{kg m/s}$.
 
 **Tarkempi lasku.** $$\begin{aligned}
-\lambda &= \dfrac{h}{mv} \\
-&= \dfrac{6{,}626\cdot10^{-34}\,\text{J s}}{0{,}15\,\text{kg} \cdot 30\,\text{m/s}} \\
-&= \dfrac{6{,}626\cdot10^{-34}\,\text{J s}}{4{,}5\,\text{kg m/s}} \\
-&= 1{,}47\cdot10^{-34}\,\text{m}
+p &= \dfrac{h}{\lambda} \\
+&= \dfrac{6{,}626\cdot10^{-34}\,\text{J s}}{550\cdot10^{-9}\,\text{m}} \\
+&= 1{,}2\cdot10^{-27}\,\text{kg m/s}
 \end{aligned}$$
 
-Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-34}\,\text{m}$.
 
-**Vastaus:** $10^{-34}\,\text{m}$. Perustelu: $\lambda = h/(mv)$.
 
-**Järkevyys:** Nopeuksilla $25\ldots35\,\text{m/s}$ aallonpituus on $1{,}3\cdot10^{-34}\ldots1{,}8\cdot10^{-34}\,\text{m}$, aina sama suuruusluokka $10^{-34}\,\text{m}$. Vertailu: atomin halkaisija on noin $10^{-10}\,\text{m}$, joten pallon aallonpituus on $10^{24}$ kertaa pienempi kuin atomi. Siksi pallo ei näytä taipumista tai interferenssiä: aaltoluonne näkyy vasta atomien ja elektronien kokoluokassa.
+**Vastaus:** $10^{-27}\,\text{kg m/s}$. Perustelu: $p = h/\lambda$.
+
+**Järkevyys:** Aallonpituuksilla $500\ldots600\,\text{nm}$ liikemäärä on $1{,}1\cdot10^{-27}\ldots1{,}3\cdot10^{-27}\,\text{kg m/s}$, aina sama suuruusluokka $10^{-27}\,\text{kg m/s}$. Vertailu: $1\,\text{g}$ painavan hyttysen liikemäärä on noin $10^{-6}\,\text{kg m/s}$, joten fotonin liikemäärä on triljoonasosa siitä. Siksi valon liikemäärä huomataan vasta yksittäisissä ilmiöissä, kuten Comptonin ilmiössä.

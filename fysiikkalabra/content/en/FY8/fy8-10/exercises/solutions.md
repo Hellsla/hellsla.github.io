@@ -943,31 +943,35 @@ For two nuclei with $A = 28$ it is only about $8.4\,\text{MeV}$, so $Q \approx 5
 **Reasonableness:** The estimate is of the known order of magnitude of uranium fission, about $200\,\text{MeV}$ per nucleus. The energy per nucleon is $0.9\,\text{MeV}$, and $0.9 : 931.5 \approx 0.1\,\%$ of the mass energy of a nucleon, as is usual in nuclear reactions. The result is positive because the binding energy increases.
 
 
-## fy8-10-L1-10
-**Asked:** the order of magnitude of the energy $E$ in joules that the mass $m = 1\,\text{u}$ corresponds to.
-**Principle:** Mass and energy are equivalent: a mass $m$ corresponds to the rest energy $E = mc^2$. In nuclear reactions a change of mass is released or taken up by this formula.
+## fy8-10-L2-10
+**Asked:** the order of magnitude of the mass $m$ in kilograms that the energy used in a year corresponds to.
+**Principle:** Power is energy per second, so the energy is $E = Pt$. By mass–energy equivalence the energy $E$ corresponds to the mass $m = E/c^2$.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
-**Assumptions.** Mass $m = 1.66\cdot10^{-27}\,\text{kg}$ (given; the whole mass becomes energy). Speed of light $c = 3.00\cdot10^{8}\,\text{m/s}$ (MAFY). No conversions are needed because the mass is in kilograms.
+**Assumptions.** Power $P = 60\,\text{W}$ (given; rated power, a reasonable range is $55\ldots65\,\text{W}$). Time $t = 1\,\text{a} = 365 \cdot 24 \cdot 3600\,\text{s} = 3.15\cdot10^{7}\,\text{s}$ (burning the whole time). Speed of light $c = 2.998\cdot10^{8}\,\text{m/s}$ (MAFY).
 
-**Formula in symbols.** $E = mc^2$.
+**Formula in symbols.** $E = Pt$ and $E = mc^2$, so $m = \dfrac{Pt}{c^2}$.
 
 **Estimate in your head.** $$\begin{aligned}
-E &\approx 1.7\cdot10^{-27} \cdot 9\cdot10^{16}\,\text{J} \\
-&\approx 1.5\cdot10^{-10}\,\text{J}
+E &\approx 60 \cdot 3\cdot10^{7}\,\text{J} \\
+&= 2\cdot10^{9}\,\text{J} \\
+m &\approx \dfrac{2\cdot10^{9}}{9\cdot10^{16}}\,\text{kg} \\
+&\approx 2\cdot10^{-8}\,\text{kg}
 \end{aligned}$$
 
-So about $10^{-10}\,\text{J}$.
+So about $10^{-8}\,\text{kg}$.
 
 **Closer calculation.** $$\begin{aligned}
-E &= mc^2 \\
-&= 1.66\cdot10^{-27}\,\text{kg} \\
-&\cdot (3.00\cdot10^{8}\,\text{m/s})^2 \\
-&= 1.49\cdot10^{-10}\,\text{J}
+E &= Pt \\
+&= 60\,\text{W} \cdot 3.15\cdot10^{7}\,\text{s} \\
+&= 1.9\cdot10^{9}\,\text{J} \\
+m &= \dfrac{E}{c^2} \\
+&= \dfrac{1.9\cdot10^{9}\,\text{J}}{(2.998\cdot10^{8}\,\text{m/s})^2} \\
+&= 2.1\cdot10^{-8}\,\text{kg}
 \end{aligned}$$
 
-The factor 1.5 is below $3$, so the order of magnitude is $10^{-10}\,\text{J}$.
 
-**Answer:** $10^{-10}\,\text{J}$. Reasoning: $E = mc^2$.
 
-**Reasonableness:** Rounding of the exact values ($c = 2.998\cdot10^{8}\,\text{m/s}$, $1\,\text{u} = 1.6605\cdot10^{-27}\,\text{kg}$) does not change the order of magnitude. In electronvolts $E = 9.3\cdot10^{8}\,\text{eV} \approx 931\,\text{MeV}$. This is about $10^{8}$ times the energy of a chemical bond (a few eV), which is why nuclear reactions release so much more energy than chemical reactions.
+**Answer:** $10^{-8}\,\text{kg}$. Reasoning: $m = Pt/c^2$.
+
+**Reasonableness:** With $55\ldots65\,\text{W}$ the mass is $1.9\cdot10^{-8}\ldots2.3\cdot10^{-8}\,\text{kg}$, always the same order of magnitude, $10^{-8}\,\text{kg}$. Comparison: $2\cdot10^{-8}\,\text{kg}$ is $20\,\mu\text{g}$, about the mass of a dust particle. A year of energy use thus corresponds to a negligible mass, which is why the change of mass is not noticed in everyday energy changes.

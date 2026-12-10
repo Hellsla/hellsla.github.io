@@ -143,31 +143,31 @@
     {
       "id": "fy8-4-L1-11",
       "level": 1,
-      "text": "Pesäpallon massa on noin $0{,}15\\,\\text{kg}$, ja kova lyönti antaa sille nopeuden noin $30\\,\\text{m/s}$. Hiukkasilla on aaltoluonne, joten pallolla on de Broglien aallonpituus. Arvioi ensin päässä, minkä suuruusluokan aallonpituus pallolla on metreinä.",
+      "text": "Silmä aistii vihreää valoa, jonka aallonpituus on noin $550\\,\\text{nm}$. Fotonilla ei ole massaa, mutta sillä on liikemäärä. Arvioi ensin päässä, minkä suuruusluokan liikemäärä yhdellä tällaisella fotonilla on.",
       "kind": [
         "model",
         "reasoning"
       ],
-      "answer": "$10^{-34}\\,\\text{m}$",
+      "answer": "$10^{-27}\\,\\text{kg m/s}$",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "$10^{-37}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, kun massa sijoitetaan grammoina, $150\\,\\text{g}$ lukuna $150$: $\\lambda = 1{,}5\\cdot10^{-37}\\,\\text{m}$. Liikemäärän yksikkö on $\\text{kg m/s}$, joten massan täytyy olla kilogrammoina."
+          "text": "$10^{-30}\\,\\text{kg m/s}$",
+          "feedback": "Tämä syntyy, kun aallonpituus sijoitetaan väärin metreiksi, $550\\cdot10^{-6}\\,\\text{m}$ ($550\\,\\mu\\text{m}$) luvun $550\\cdot10^{-9}\\,\\text{m}$ sijaan: $p = 1{,}2\\cdot10^{-30}\\,\\text{kg m/s}$. Nanometri on $10^{-9}\\,\\text{m}$."
         },
         {
-          "text": "$10^{-35}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, kun liikemäärä sekoitetaan liike-energian kaavaan: $p = mv^2 = 135$ ja $\\lambda = 4{,}9\\cdot10^{-36}\\,\\text{m}$. Liikemäärä on $p = mv = 4{,}5\\,\\text{kg m/s}$, ei $mv^2$."
-        },
-        {
-          "text": "$10^{-34}\\,\\text{m}$",
-          "feedback": "Oikein: $p = mv = 4{,}5\\,\\text{kg m/s}$ ja $\\lambda = h/p = 1{,}5\\cdot10^{-34}\\,\\text{m}$. Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-34}\\,\\text{m}$.",
+          "text": "$10^{-27}\\,\\text{kg m/s}$",
+          "feedback": "Oikein: $p = h/\\lambda = 6{,}626\\cdot10^{-34}\\,\\text{J s}/(550\\cdot10^{-9}\\,\\text{m}) = 1{,}2\\cdot10^{-27}\\,\\text{kg m/s}$. Kerroin 1,2 on alle $3$, joten suuruusluokka on $10^{-27}\\,\\text{kg m/s}$.",
           "correct": true
         },
         {
-          "text": "$10^{-32}\\,\\text{m}$",
-          "feedback": "Tässä nopeus on unohtunut: $\\lambda = h/m = 4{,}4\\cdot10^{-33}\\,\\text{m}$. De Broglien aallonpituus riippuu liikemäärästä $p = mv$, ei pelkästä massasta."
+          "text": "$10^{-18}\\,\\text{kg m/s}$",
+          "feedback": "Tämä on fotonin energia $E = hc/\\lambda = 3{,}6\\cdot10^{-19}\\,\\text{J}$, ei liikemäärä. Energian yksikkö on $\\text{J}$, liikemäärän $\\text{kg m/s}$. Liikemäärä on energia jaettuna valonnopeudella, $p = E/c$."
+        },
+        {
+          "text": "$10^{-8}\\,\\text{kg m/s}$",
+          "feedback": "Tässä energia $2{,}25\\,\\text{eV}$ on jaettu valonnopeudella sellaisenaan: $p = 7{,}5\\cdot10^{-9}$. Kaava $p = E/c$ vaatii energian jouleina, $2{,}25\\,\\text{eV} = 3{,}6\\cdot10^{-19}\\,\\text{J}$."
         }
       ]
     }

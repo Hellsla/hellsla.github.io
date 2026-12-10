@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3ac3aca677e5f0a3
-SCOPE: delta added-exercise from dacec6a883ef1816 base 267855b7335a
+CONTENT-HASH: dacec6a883ef1816
+SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 08aaeedc0b23d2ba base 64d4935
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- exercises.json fy8-10-L1-10 — "kun se muuttuu kokonaan energiaksi" suggests mass becomes energy; better: "Arvioi, minkä suuruusluokan lepoenergiaa tämä massa vastaa jouleina."
-- fy8-10-L1-10 — close to L1-04 (1,00 g to energy) and L1-07 (electron mass to energy): three plain E = mc^2 tasks at level 1; the new one differs only by the order-of-magnitude form and the u unit. Acceptable.
+- fy8-10-L1-03: E_B = A · (E_B/A) is circular as a Kaava; say 'E_B/A on sidosenergia jaettuna massaluvulla' as the basic definition, then the task asks for it directly.
 
 ## Checked
-- Level 1: one formula, values given in kg, no conversion; the estimate style is the new element.
-- Recomputed 1,49e-10 J; distractors (c without square, km/s, grams) give 5,0e-19, 1,5e-16, 1,5e-7 as stated.
-- Solution complete with symbolic form, head estimate, exact calculation and a link to 931 MeV and chemical bonds.
-- Finnish and units correct; question last.
+- Basic laws (Δm = Z m_H + N m_n − m_atomi, E_B = Δm c², Q = (m_alku − m_loppu) c²) come first, derived forms after, symbolic simplification before Sijoitus (L2-01, L2-05, L3-01, L3-03, L3-04, L3-05).
+- L3-04 and L3-05 are split a), b), c), d) into aligned blocks; the broken-line \\quad layout stays readable on a phone.
+- Normalised diff shows no change to numbers, answers or tolerances.
+- L3-02 reasoning E_B = A ε is stated before use.

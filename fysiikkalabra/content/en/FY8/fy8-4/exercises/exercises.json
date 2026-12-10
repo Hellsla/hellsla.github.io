@@ -143,31 +143,31 @@
     {
       "id": "fy8-4-L1-11",
       "level": 1,
-      "text": "A pesäpallo (Finnish baseball) has a mass of about $0.15\\,\\text{kg}$, and a hard hit gives it a speed of about $30\\,\\text{m/s}$. Particles have a wave nature, so the ball has a de Broglie wavelength. Estimate in your head the order of magnitude of the wavelength of the ball in metres.",
+      "text": "The eye senses green light with a wavelength of about $550\\,\\text{nm}$. A photon has no mass, but it has momentum. Estimate in your head the order of magnitude of the momentum of one such photon.",
       "kind": [
         "model",
         "reasoning"
       ],
-      "answer": "$10^{-34}\\,\\text{m}$",
+      "answer": "$10^{-27}\\,\\text{kg m/s}$",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "$10^{-37}\\,\\text{m}$",
-          "feedback": "This comes from using the mass in grams, $150\\,\\text{g}$ as the number $150$: $\\lambda = 1.5\\cdot10^{-37}\\,\\text{m}$. The unit of momentum is $\\text{kg m/s}$, so the mass must be in kilograms."
+          "text": "$10^{-30}\\,\\text{kg m/s}$",
+          "feedback": "This comes from writing the wavelength wrongly in metres, $550\\cdot10^{-6}\\,\\text{m}$ ($550\\,\\mu\\text{m}$) instead of $550\\cdot10^{-9}\\,\\text{m}$: $p = 1.2\\cdot10^{-30}\\,\\text{kg m/s}$. A nanometre is $10^{-9}\\,\\text{m}$."
         },
         {
-          "text": "$10^{-35}\\,\\text{m}$",
-          "feedback": "This comes from mixing up momentum and the formula for kinetic energy: $p = mv^2 = 135$ and $\\lambda = 4.9\\cdot10^{-36}\\,\\text{m}$. Momentum is $p = mv = 4.5\\,\\text{kg m/s}$, not $mv^2$."
-        },
-        {
-          "text": "$10^{-34}\\,\\text{m}$",
-          "feedback": "Correct: $p = mv = 4.5\\,\\text{kg m/s}$ and $\\lambda = h/p = 1.5\\cdot10^{-34}\\,\\text{m}$. The factor 1.5 is below $3$, so the order of magnitude is $10^{-34}\\,\\text{m}$.",
+          "text": "$10^{-27}\\,\\text{kg m/s}$",
+          "feedback": "Correct: $p = h/\\lambda = 6.626\\cdot10^{-34}\\,\\text{J s}/(550\\cdot10^{-9}\\,\\text{m}) = 1.2\\cdot10^{-27}\\,\\text{kg m/s}$. The factor 1,2 is below $3$, so the order of magnitude is $10^{-27}\\,\\text{kg m/s}$.",
           "correct": true
         },
         {
-          "text": "$10^{-32}\\,\\text{m}$",
-          "feedback": "The speed was forgotten here: $\\lambda = h/m = 4.4\\cdot10^{-33}\\,\\text{m}$. The de Broglie wavelength depends on the momentum $p = mv$, not on the mass alone."
+          "text": "$10^{-18}\\,\\text{kg m/s}$",
+          "feedback": "This is the photon energy $E = hc/\\lambda = 3.6\\cdot10^{-19}\\,\\text{J}$, not the momentum. The unit of energy is $\\text{J}$, that of momentum $\\text{kg m/s}$. Momentum is energy divided by the speed of light, $p = E/c$."
+        },
+        {
+          "text": "$10^{-8}\\,\\text{kg m/s}$",
+          "feedback": "Here the energy $2.25\\,\\text{eV}$ was divided by the speed of light as it is: $p = 7.5\\cdot10^{-9}$. The formula $p = E/c$ needs the energy in joules, $2.25\\,\\text{eV} = 3.6\\cdot10^{-19}\\,\\text{J}$."
         }
       ]
     }

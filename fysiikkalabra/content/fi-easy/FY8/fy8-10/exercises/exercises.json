@@ -128,37 +128,6 @@
       "hints": [
         "Arvot löytyvät MAFY-taulukon taulukosta *Hiukkasten ominaisuuksia*."
       ]
-    },
-    {
-      "id": "fy8-10-L1-10",
-      "level": 1,
-      "text": "Yhden atomimassayksikön massa on $1{,}66\\cdot10^{-27}\\,\\text{kg}$. Arvioi ensin päässä, minkä suuruusluokan energiaa tämä massa vastaa jouleina, kun se muuttuu kokonaan energiaksi.",
-      "kind": [
-        "model",
-        "reasoning"
-      ],
-      "answer": "$10^{-10}\\,\\text{J}$",
-      "unit": "",
-      "tolerance": 0.02,
-      "choices": [
-        {
-          "text": "$10^{-18}\\,\\text{J}$",
-          "feedback": "Tässä valonnopeus on jäänyt ilman neliötä: $E = mc = 5{,}0\\cdot10^{-19}$, ja yksikkö olisi $\\text{kg m/s}$, ei $\\text{J}$. Massa-energia-ekvivalenssi on $E = mc^2$."
-        },
-        {
-          "text": "$10^{-16}\\,\\text{J}$",
-          "feedback": "Tämä syntyy, kun valonnopeus sijoitetaan kilometreinä sekunnissa, $3{,}0\\cdot10^{5}$, mutta muu lasku tehdään SI-yksiköillä: $E = 1{,}5\\cdot10^{-16}$. Kaavassa $c = 3{,}0\\cdot10^{8}\\,\\text{m/s}$."
-        },
-        {
-          "text": "$10^{-10}\\,\\text{J}$",
-          "feedback": "Oikein: $E = mc^2 = 1{,}5\\cdot10^{-10}\\,\\text{J}$. Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-10}\\,\\text{J}$.",
-          "correct": true
-        },
-        {
-          "text": "$10^{-7}\\,\\text{J}$",
-          "feedback": "Tämä syntyy, kun massa sijoitetaan grammoina, $1{,}66\\cdot10^{-24}\\,\\text{g}$, kilogrammojen sijaan: $E = 1{,}5\\cdot10^{-7}$. Kaava $E = mc^2$ antaa jouleja vain, kun massa on kilogrammoina."
-        }
-      ]
     }
   ],
   "level2": [
@@ -352,6 +321,37 @@
       "answer": 1020,
       "unit": "MeV",
       "tolerance": 0.05
+    },
+    {
+      "id": "fy8-10-L2-10",
+      "level": 2,
+      "text": "Hehkulamppu, jonka teho on $60\\,\\text{W}$, palaa yhtäjaksoisesti vuoden. Massa-energia-ekvivalenssin mukaan käytetyn energian voi ilmoittaa massana, $m = E/c^2$. Arvioi ensin päässä, minkä suuruusluokan massaa vuoden aikana käytetty energia vastaa kilogrammoina.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-8}\\,\\text{kg}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-11}\\,\\text{kg}$",
+          "feedback": "Tämä syntyy, kun vuosi sijoitetaan tunteina, $8760\\,\\text{h}$, mutta energiaksi lasketaan $P t$ yksiköllä $\\text{W h}$ jouleina: $E = 5{,}3\\cdot10^{5}$ ja $m = 5{,}8\\cdot10^{-12}\\,\\text{kg}$. Jouleihin tarvitaan aika sekunteina, $3{,}16\\cdot10^{7}\\,\\text{s}$."
+        },
+        {
+          "text": "$10^{-8}\\,\\text{kg}$",
+          "feedback": "Oikein: $E = Pt = 60\\,\\text{W} \\cdot 3{,}16\\cdot10^{7}\\,\\text{s} = 1{,}9\\cdot10^{9}\\,\\text{J}$ ja $m = E/c^2 = 2{,}1\\cdot10^{-8}\\,\\text{kg}$. Kerroin 2,1 on alle $3$, joten suuruusluokka on $10^{-8}\\,\\text{kg}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{1}\\,\\text{kg}$",
+          "feedback": "Tässä $c$ on jäänyt ilman neliötä: $m = E/c = 6{,}3$, ja yksikkö olisi $\\text{kg m/s}$, ei $\\text{kg}$. Massa-energia-ekvivalenssi on $E = mc^2$, joten $m = E/c^2$."
+        },
+        {
+          "text": "$10^{26}\\,\\text{kg}$",
+          "feedback": "Tässä energia on kerrottu $c^2$:lla jakamisen sijaan: $m = Ec^2 = 1{,}7\\cdot10^{26}$. Kaavasta $E = mc^2$ massa ratkeaa jakamalla, $m = E/c^2$."
+        }
+      ]
     }
   ],
   "level3": [
