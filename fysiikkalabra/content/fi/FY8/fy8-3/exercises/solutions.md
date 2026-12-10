@@ -358,13 +358,27 @@ $$, joten palautuessa vapautuu täsmälleen absorboitu energia.
 **Periaate:** Liikkuvan hiukkasen liike-energia on $E_\text{k} = \tfrac{1}{2}mv^2$. Kun liike-energia ja massa tunnetaan, nopeus saadaan ratkaisemalla kaava nopeudelle. Valonnopeutta paljon pienemmällä nopeudella klassinen kaava käy.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
-**Oletukset.** Liike-energia $E_\text{k} = 13{,}6\,\text{eV}$ (annettu). Massa $m = 9{,}11\cdot10^{-31}\,\text{kg}$ (annettu). Muunnos $1\,\text{eV} = 1{,}602\cdot10^{-19}\,\text{J}$ (MAFY), joten $E_\text{k} = 13{,}6 \cdot 1{,}602\cdot10^{-19}\,\text{J} = 2{,}18\cdot10^{-18}\,\text{J}$.
+**Oletukset.** Liike-energia $E_\text{k} = 13{,}6\,\text{eV}$ (annettu). Massa $m = 9{,}11\cdot10^{-31}\,\text{kg}$ (annettu). Muunnos $1\,\text{eV} = 1{,}602\cdot10^{-19}\,\text{J}$ (MAFY), joten $E_\text{k} = 2{,}18\cdot10^{-18}\,\text{J}$.
 
 **Kaava symbolein.** $E_\text{k} = \tfrac{1}{2}mv^2$, joten $v = \sqrt{\dfrac{2E_\text{k}}{m}}$.
 
-**Arvio päässä.** $E_\text{k} \approx 2\cdot10^{-18}\,\text{J}$ ja $v \approx \sqrt{4\cdot10^{-18}/10^{-30}} = \sqrt{4\cdot10^{12}} = 2\cdot10^{6}\,\text{m/s}$, siis noin $10^{6}\,\text{m/s}$.
+**Arvio päässä.** $$\begin{aligned}
+E_\text{k} &\approx 2\cdot10^{-18}\,\text{J} \\
+v &\approx \sqrt{\dfrac{4\cdot10^{-18}}{10^{-30}}}\,\text{m/s} \\
+&= \sqrt{4\cdot10^{12}}\,\text{m/s} \\
+&= 2\cdot10^{6}\,\text{m/s}
+\end{aligned}$$
 
-**Tarkempi lasku.** $v = \sqrt{\dfrac{2 \cdot 2{,}18\cdot10^{-18}\,\text{J}}{9{,}11\cdot10^{-31}\,\text{kg}}} = \sqrt{4{,}79\cdot10^{12}\,\text{m}^2/\text{s}^2} = 2{,}19\cdot10^{6}\,\text{m/s}$. Kerroin 2,2 on alle $3$, joten suuruusluokka on $10^{6}\,\text{m/s}$.
+Siis noin $10^{6}\,\text{m/s}$.
+
+**Tarkempi lasku.** $$\begin{aligned}
+v &= \sqrt{\dfrac{2E_\text{k}}{m}} \\
+&= \sqrt{\dfrac{2 \cdot 2{,}18\cdot10^{-18}\,\text{J}}{9{,}11\cdot10^{-31}\,\text{kg}}} \\
+&= \sqrt{4{,}79\cdot10^{12}\,\text{m}^2/\text{s}^2} \\
+&= 2{,}19\cdot10^{6}\,\text{m/s}
+\end{aligned}$$
+
+Kerroin 2,2 on alle $3$, joten suuruusluokka on $10^{6}\,\text{m/s}$.
 
 **Vastaus:** $10^{6}\,\text{m/s}$. Perustelu: $v = \sqrt{2E_\text{k}/m}$, kun $E_\text{k}$ on jouleina.
 

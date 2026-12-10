@@ -143,7 +143,7 @@
       "choices": [
         {
           "text": "$10^{-18}\\,\\text{J}$",
-          "feedback": "Tässä valonnopeus on jäänyt ilman neliötä: $E = mc = 1{,}66\\cdot10^{-27} \\cdot 3{,}0\\cdot10^{8} = 5{,}0\\cdot10^{-19}$, ja yksikkö olisi $\\text{kg m/s}$, ei $\\text{J}$. Massa-energia-ekvivalenssi on $E = mc^2$."
+          "feedback": "Tässä valonnopeus on jäänyt ilman neliötä: $E = mc = 5{,}0\\cdot10^{-19}$, ja yksikkö olisi $\\text{kg m/s}$, ei $\\text{J}$. Massa-energia-ekvivalenssi on $E = mc^2$."
         },
         {
           "text": "$10^{-16}\\,\\text{J}$",
@@ -151,7 +151,7 @@
         },
         {
           "text": "$10^{-10}\\,\\text{J}$",
-          "feedback": "Oikein: $E = mc^2 = 1{,}66\\cdot10^{-27}\\,\\text{kg} \\cdot (3{,}0\\cdot10^{8}\\,\\text{m/s})^2 = 1{,}5\\cdot10^{-10}\\,\\text{J}$. Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-10}\\,\\text{J}$.",
+          "feedback": "Oikein: $E = mc^2 = 1{,}5\\cdot10^{-10}\\,\\text{J}$. Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-10}\\,\\text{J}$.",
           "correct": true
         },
         {

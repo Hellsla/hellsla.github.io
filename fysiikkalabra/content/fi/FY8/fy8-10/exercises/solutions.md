@@ -918,10 +918,22 @@ Kahdella ytimellä, joiden $A = 28$, se on vain noin $8{,}4\,\text{MeV}$, joten 
 
 **Kaava symbolein.** $E = mc^2$.
 
-**Arvio päässä.** $c^2 \approx 9\cdot10^{16}\,\text{m}^2/\text{s}^2$, joten $E \approx 1{,}7\cdot10^{-27} \cdot 9\cdot10^{16} \approx 1{,}5\cdot10^{-10}\,\text{J}$, siis noin $10^{-10}\,\text{J}$.
+**Arvio päässä.** $$\begin{aligned}
+E &\approx 1{,}7\cdot10^{-27} \cdot 9\cdot10^{16}\,\text{J} \\
+&\approx 1{,}5\cdot10^{-10}\,\text{J}
+\end{aligned}$$
 
-**Tarkempi lasku.** $E = 1{,}66\cdot10^{-27}\,\text{kg} \cdot (3{,}00\cdot10^{8}\,\text{m/s})^2 = 1{,}49\cdot10^{-10}\,\text{J}$. Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-10}\,\text{J}$.
+Siis noin $10^{-10}\,\text{J}$.
+
+**Tarkempi lasku.** $$\begin{aligned}
+E &= mc^2 \\
+&= 1{,}66\cdot10^{-27}\,\text{kg} \\
+&\cdot (3{,}00\cdot10^{8}\,\text{m/s})^2 \\
+&= 1{,}49\cdot10^{-10}\,\text{J}
+\end{aligned}$$
+
+Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-10}\,\text{J}$.
 
 **Vastaus:** $10^{-10}\,\text{J}$. Perustelu: $E = mc^2$.
 
-**Järkevyys:** Tarkkojen arvojen pyöristys ($c = 2{,}998\cdot10^{8}\,\text{m/s}$, $1\,\text{u} = 1{,}6605\cdot10^{-27}\,\text{kg}$) ei muuta suuruusluokkaa. Muunnettuna elektronivolteiksi $1{,}49\cdot10^{-10}\,\text{J}/(1{,}602\cdot10^{-19}\,\text{J/eV}) = 9{,}3\cdot10^{8}\,\text{eV} \approx 931\,\text{MeV}$. Tämä on noin $10^{8}$ kertaa kemiallisen sidoksen energia (muutama eV), ja siksi ydinreaktiot vapauttavat niin paljon enemmän energiaa kuin kemialliset reaktiot.
+**Järkevyys:** Tarkkojen arvojen pyöristys ($c = 2{,}998\cdot10^{8}\,\text{m/s}$, $1\,\text{u} = 1{,}6605\cdot10^{-27}\,\text{kg}$) ei muuta suuruusluokkaa. Muunnettuna elektronivolteiksi $E = 9{,}3\cdot10^{8}\,\text{eV} \approx 931\,\text{MeV}$. Tämä on noin $10^{8}$ kertaa kemiallisen sidoksen energia (muutama eV), ja siksi ydinreaktiot vapauttavat niin paljon enemmän energiaa kuin kemialliset reaktiot.

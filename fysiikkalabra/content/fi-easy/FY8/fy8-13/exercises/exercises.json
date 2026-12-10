@@ -110,7 +110,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{J}$",
-          "feedback": "Oikein: $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, joten $E = Dm = 6{,}0\\,\\text{J/kg} \\cdot 70\\,\\text{kg} = 420\\,\\text{J}$. Kerroin 4,2 on yli $3$, joten suuruusluokka on $10^{3}\\,\\text{J}$.",
+          "feedback": "Oikein: $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, joten $E = Dm = 420\\,\\text{J}$. Kerroin 4,2 on yli $3$, joten suuruusluokka on $10^{3}\\,\\text{J}$.",
           "correct": true
         },
         {

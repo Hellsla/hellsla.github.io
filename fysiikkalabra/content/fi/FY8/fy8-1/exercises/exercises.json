@@ -359,11 +359,11 @@
         },
         {
           "text": "$10^{17}\\,\\text{s}^{-1}$",
-          "feedback": "Tämä on fotonivirta yhtä neliösenttiä kohti: $1{,}9\\cdot10^{21}\\,\\text{s}^{-1}/10^{4} \\approx 1{,}9\\cdot10^{17}\\,\\text{s}^{-1}$. Neliömetri on $10^{4}\\,\\text{cm}^2$, joten kysytty virta on kymmenentuhatta kertaa suurempi."
+          "feedback": "Tämä on fotonivirta yhtä neliösenttiä kohti: $1{,}9\\cdot10^{17}\\,\\text{s}^{-1}$. Neliömetri on $10^{4}\\,\\text{cm}^2$, joten kysytty virta on kymmenentuhatta kertaa suurempi."
         },
         {
           "text": "$10^{21}\\,\\text{s}^{-1}$",
-          "feedback": "Oikein: fotonin energia on $E = hc/\\lambda = 3{,}6\\cdot10^{-19}\\,\\text{J}$ ja $N = P/E = 700\\,\\text{W}/(3{,}6\\cdot10^{-19}\\,\\text{J}) = 1{,}9\\cdot10^{21}\\,\\text{s}^{-1}$. Kerroin 1,9 on alle $3$, joten suuruusluokka on $10^{21}\\,\\text{s}^{-1}$.",
+          "feedback": "Oikein: fotonin energia on $E = hc/\\lambda = 3{,}6\\cdot10^{-19}\\,\\text{J}$ ja $N = P/E = 1{,}9\\cdot10^{21}\\,\\text{s}^{-1}$. Kerroin 1,9 on alle $3$, joten suuruusluokka on $10^{21}\\,\\text{s}^{-1}$.",
           "correct": true
         },
         {
@@ -375,7 +375,7 @@
       "reasons": [
         {
           "text": "Fotonin energia on $E = hc/\\lambda$. Fotonivirta saadaan jakamalla teho yhden fotonin energialla, $N = P/E$.",
-          "feedback": "Oikein: $N = 700\\,\\text{W}/(3{,}6\\cdot10^{-19}\\,\\text{J}) = 1{,}9\\cdot10^{21}\\,\\text{s}^{-1}$, joten suuruusluokka on $10^{21}\\,\\text{s}^{-1}$.",
+          "feedback": "Oikein: $N = P/E = 1{,}9\\cdot10^{21}\\,\\text{s}^{-1}$, joten suuruusluokka on $10^{21}\\,\\text{s}^{-1}$.",
           "correct": true
         },
         {
@@ -388,7 +388,7 @@
         },
         {
           "text": "Fotonin energia lasketaan elektronivoltteina, $2{,}25\\,\\text{eV}$, ja teho jaetaan sillä.",
-          "feedback": "Teho on watteina eli joulea sekunnissa, joten fotonin energian täytyy olla jouleina: $2{,}25\\,\\text{eV} \\cdot 1{,}602\\cdot10^{-19}\\,\\text{J/eV} = 3{,}6\\cdot10^{-19}\\,\\text{J}$. Sijoittamalla $2{,}25$ saisi virraksi vain noin $3\\cdot10^{2}\\,\\text{s}^{-1}$."
+          "feedback": "Teho on watteina eli joulea sekunnissa, joten fotonin energian täytyy olla jouleina: $2{,}25\\,\\text{eV} = 3{,}6\\cdot10^{-19}\\,\\text{J}$. Sijoittamalla $2{,}25$ saisi virraksi vain noin $3\\cdot10^{2}\\,\\text{s}^{-1}$."
         }
       ]
     }

@@ -952,10 +952,22 @@ For two nuclei with $A = 28$ it is only about $8.4\,\text{MeV}$, so $Q \approx 5
 
 **Formula in symbols.** $E = mc^2$.
 
-**Estimate in your head.** $c^2 \approx 9\cdot10^{16}\,\text{m}^2/\text{s}^2$, so $E \approx 1.7\cdot10^{-27} \cdot 9\cdot10^{16} \approx 1.5\cdot10^{-10}\,\text{J}$, so about $10^{-10}\,\text{J}$.
+**Estimate in your head.** $$\begin{aligned}
+E &\approx 1.7\cdot10^{-27} \cdot 9\cdot10^{16}\,\text{J} \\
+&\approx 1.5\cdot10^{-10}\,\text{J}
+\end{aligned}$$
 
-**Closer calculation.** $E = 1.66\cdot10^{-27}\,\text{kg} \cdot (3.00\cdot10^{8}\,\text{m/s})^2 = 1.49\cdot10^{-10}\,\text{J}$. The factor 1.5 is below $3$, so the order of magnitude is $10^{-10}\,\text{J}$.
+So about $10^{-10}\,\text{J}$.
+
+**Closer calculation.** $$\begin{aligned}
+E &= mc^2 \\
+&= 1.66\cdot10^{-27}\,\text{kg} \\
+&\cdot (3.00\cdot10^{8}\,\text{m/s})^2 \\
+&= 1.49\cdot10^{-10}\,\text{J}
+\end{aligned}$$
+
+The factor 1.5 is below $3$, so the order of magnitude is $10^{-10}\,\text{J}$.
 
 **Answer:** $10^{-10}\,\text{J}$. Reasoning: $E = mc^2$.
 
-**Reasonableness:** Rounding of the exact values ($c = 2.998\cdot10^{8}\,\text{m/s}$, $1\,\text{u} = 1.6605\cdot10^{-27}\,\text{kg}$) does not change the order of magnitude. In electronvolts $1.49\cdot10^{-10}\,\text{J}/(1.602\cdot10^{-19}\,\text{J/eV}) = 9.3\cdot10^{8}\,\text{eV} \approx 931\,\text{MeV}$. This is about $10^{8}$ times the energy of a chemical bond (a few eV), which is why nuclear reactions release so much more energy than chemical reactions.
+**Reasonableness:** Rounding of the exact values ($c = 2.998\cdot10^{8}\,\text{m/s}$, $1\,\text{u} = 1.6605\cdot10^{-27}\,\text{kg}$) does not change the order of magnitude. In electronvolts $E = 9.3\cdot10^{8}\,\text{eV} \approx 931\,\text{MeV}$. This is about $10^{8}$ times the energy of a chemical bond (a few eV), which is why nuclear reactions release so much more energy than chemical reactions.

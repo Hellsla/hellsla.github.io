@@ -578,9 +578,22 @@ The reading accuracy of the graph is also limited. The wall should therefore be 
 
 **Formula in symbols.** $D = \dfrac{E}{m}$, so $E = Dm$.
 
-**Estimate in your head.** $E \approx 6\,\text{J/kg} \cdot 70\,\text{kg} = 420\,\text{J}$, so about $4\cdot10^{2}\,\text{J}$, that is $10^{3}\,\text{J}$, because the factor 4 is above $3$.
+**Estimate in your head.** $$\begin{aligned}
+E &\approx 6\,\text{J/kg} \cdot 70\,\text{kg} \\
+&= 420\,\text{J} \\
+&\approx 4\cdot10^{2}\,\text{J}
+\end{aligned}$$
 
-**Closer calculation.** $E = 6.0\,\text{J/kg} \cdot 70\,\text{kg} = 420\,\text{J} = 4.2\cdot10^{2}\,\text{J}$. The factor 4.2 is above $3$, so the order of magnitude is $10^{3}\,\text{J}$.
+So about $10^{3}\,\text{J}$.
+
+**Closer calculation.** $$\begin{aligned}
+E &= Dm \\
+&= 6.0\,\text{J/kg} \cdot 70\,\text{kg} \\
+&= 420\,\text{J} \\
+&= 4.2\cdot10^{2}\,\text{J}
+\end{aligned}$$
+
+The factor 4.2 is above $3$, so the order of magnitude is $10^{3}\,\text{J}$.
 
 **Answer:** $10^{3}\,\text{J}$. Reasoning: $E = Dm$ and $1\,\text{Gy} = 1\,\text{J/kg}$.
 

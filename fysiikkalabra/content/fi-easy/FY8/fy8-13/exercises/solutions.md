@@ -556,9 +556,22 @@ $$
 
 **Kaava symbolein.** $D = \dfrac{E}{m}$, joten $E = Dm$.
 
-**Arvio päässä.** $E \approx 6\,\text{J/kg} \cdot 70\,\text{kg} = 420\,\text{J}$, siis noin $4\cdot10^{2}\,\text{J}$ eli $10^{3}\,\text{J}$, koska kerroin 4 on yli $3$.
+**Arvio päässä.** $$\begin{aligned}
+E &\approx 6\,\text{J/kg} \cdot 70\,\text{kg} \\
+&= 420\,\text{J} \\
+&\approx 4\cdot10^{2}\,\text{J}
+\end{aligned}$$
 
-**Tarkempi lasku.** $E = 6{,}0\,\text{J/kg} \cdot 70\,\text{kg} = 420\,\text{J} = 4{,}2\cdot10^{2}\,\text{J}$. Kerroin 4,2 on yli $3$, joten suuruusluokka on $10^{3}\,\text{J}$.
+Siis noin $10^{3}\,\text{J}$.
+
+**Tarkempi lasku.** $$\begin{aligned}
+E &= Dm \\
+&= 6{,}0\,\text{J/kg} \cdot 70\,\text{kg} \\
+&= 420\,\text{J} \\
+&= 4{,}2\cdot10^{2}\,\text{J}
+\end{aligned}$$
+
+Kerroin 4,2 on yli $3$, joten suuruusluokka on $10^{3}\,\text{J}$.
 
 **Vastaus:** $10^{3}\,\text{J}$. Perustelu: $E = Dm$ ja $1\,\text{Gy} = 1\,\text{J/kg}$.
 

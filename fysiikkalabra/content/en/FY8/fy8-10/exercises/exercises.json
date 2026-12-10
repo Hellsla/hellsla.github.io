@@ -143,7 +143,7 @@
       "choices": [
         {
           "text": "$10^{-18}\\,\\text{J}$",
-          "feedback": "Here the speed of light was left without the square: $E = mc = 1.66\\cdot10^{-27} \\cdot 3.0\\cdot10^{8} = 5.0\\cdot10^{-19}$, and the unit would be $\\text{kg m/s}$, not $\\text{J}$. Mass–energy equivalence is $E = mc^2$."
+          "feedback": "Here the speed of light was left without the square: $E = mc = 5.0\\cdot10^{-19}$, and the unit would be $\\text{kg m/s}$, not $\\text{J}$. Mass–energy equivalence is $E = mc^2$."
         },
         {
           "text": "$10^{-16}\\,\\text{J}$",
@@ -151,7 +151,7 @@
         },
         {
           "text": "$10^{-10}\\,\\text{J}$",
-          "feedback": "Correct: $E = mc^2 = 1.66\\cdot10^{-27}\\,\\text{kg} \\cdot (3.0\\cdot10^{8}\\,\\text{m/s})^2 = 1.5\\cdot10^{-10}\\,\\text{J}$. The factor 1.5 is below $3$, so the order of magnitude is $10^{-10}\\,\\text{J}$.",
+          "feedback": "Correct: $E = mc^2 = 1.5\\cdot10^{-10}\\,\\text{J}$. The factor 1.5 is below $3$, so the order of magnitude is $10^{-10}\\,\\text{J}$.",
           "correct": true
         },
         {

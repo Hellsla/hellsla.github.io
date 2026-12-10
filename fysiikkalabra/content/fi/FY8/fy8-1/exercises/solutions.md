@@ -542,10 +542,29 @@ Fotonimallissa energia tulee $hf$:n kokoisina annoksina, ja yksi annos luovuteta
 
 **Kaava symbolein.** $E = \dfrac{hc}{\lambda}$ ja $P = N E$, joten $N = \dfrac{P}{E} = \dfrac{P\lambda}{hc}$.
 
-**Arvio päässä.** $E \approx 6{,}6\cdot10^{-34}\,\text{J s} \cdot 3\cdot10^{8}\,\text{m/s} / (5{,}5\cdot10^{-7}\,\text{m}) \approx 4\cdot10^{-19}\,\text{J}$ ja $N \approx 700/(4\cdot10^{-19}) \approx 2\cdot10^{21}\,\text{s}^{-1}$, siis noin $10^{21}\,\text{s}^{-1}$.
+**Arvio päässä.** $$\begin{aligned}
+E &\approx \dfrac{6{,}6\cdot10^{-34} \cdot 3\cdot10^{8}}{5{,}5\cdot10^{-7}}\,\text{J} \\
+&\approx 4\cdot10^{-19}\,\text{J} \\
+N &\approx \dfrac{700}{4\cdot10^{-19}}\,\text{s}^{-1} \\
+&\approx 2\cdot10^{21}\,\text{s}^{-1}
+\end{aligned}$$
 
-**Tarkempi lasku.** $E = \dfrac{6{,}626\cdot10^{-34}\,\text{J s} \cdot 2{,}998\cdot10^{8}\,\text{m/s}}{550\cdot10^{-9}\,\text{m}} = 3{,}61\cdot10^{-19}\,\text{J}$ ja $N = \dfrac{700\,\text{W}}{3{,}61\cdot10^{-19}\,\text{J}} = 1{,}94\cdot10^{21}\,\text{s}^{-1}$. Kerroin 1,9 on alle $3$, joten suuruusluokka on $10^{21}\,\text{s}^{-1}$.
+Siis noin $10^{21}\,\text{s}^{-1}$.
+
+**Tarkempi lasku.** $$\begin{aligned}
+hc &= 6{,}626\cdot10^{-34}\,\text{J s} \\
+&\cdot 2{,}998\cdot10^{8}\,\text{m/s} \\
+&= 1{,}986\cdot10^{-25}\,\text{J m} \\
+E &= \dfrac{hc}{\lambda} \\
+&= \dfrac{1{,}986\cdot10^{-25}\,\text{J m}}{550\cdot10^{-9}\,\text{m}} \\
+&= 3{,}61\cdot10^{-19}\,\text{J} \\
+N &= \dfrac{P}{E} \\
+&= \dfrac{700\,\text{W}}{3{,}61\cdot10^{-19}\,\text{J}} \\
+&= 1{,}94\cdot10^{21}\,\text{s}^{-1}
+\end{aligned}$$
+
+Kerroin 1,9 on alle $3$, joten suuruusluokka on $10^{21}\,\text{s}^{-1}$.
 
 **Vastaus:** $10^{21}\,\text{s}^{-1}$. Perustelu: $N = P\lambda/(hc)$.
 
-**Järkevyys:** Väleillä $600\ldots800\,\text{W}$ ja $500\ldots600\,\text{nm}$ virta on $1{,}5\cdot10^{21}\ldots2{,}4\cdot10^{21}\,\text{s}^{-1}$, aina sama suuruusluokka $10^{21}\,\text{s}^{-1}$. Todellinen auringonvalo sisältää kaikkia aallonpituuksia, joten luku on arvio. Vertailu: $1{,}9\cdot10^{21}$ fotonia on $1{,}9\cdot10^{21}/6{,}022\cdot10^{23} \approx 3\,\text{mmol}$ fotoneja sekunnissa, eli lukumäärä on valtava, koska yhden fotonin energia on pieni.
+**Järkevyys:** Väleillä $600\ldots800\,\text{W}$ ja $500\ldots600\,\text{nm}$ virta on $1{,}5\cdot10^{21}\ldots2{,}4\cdot10^{21}\,\text{s}^{-1}$, aina sama suuruusluokka $10^{21}\,\text{s}^{-1}$. Todellinen auringonvalo sisältää kaikkia aallonpituuksia, joten luku on arvio. Vertailu: $1{,}9\cdot10^{21}$ fotonia on $3\,\text{mmol}$ fotoneja sekunnissa, eli lukumäärä on valtava, koska yhden fotonin energia on pieni.

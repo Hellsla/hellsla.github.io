@@ -462,13 +462,27 @@ $$
 **Periaate:** Hiukkasen aallonpituus on $\lambda = h/p$, jossa $p = mv$ on liikemäärä (de Broglien hypoteesi). Aallonpituus kasvaa, kun liikemäärä pienenee; arkipäivän esineellä liikemäärä on suuri, ja aallonpituus on mitätön.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
-**Oletukset.** Massa $m = 0{,}15\,\text{kg}$ ja nopeus $v = 30\,\text{m/s}$ (annettu; järkevä nopeusväli $25\ldots35\,\text{m/s}$). Planckin vakio $h = 6{,}626\cdot10^{-34}\,\text{J s} = 6{,}626\cdot10^{-34}\,\text{kg m}^2/\text{s}$ (MAFY). Muunnoksia ei tarvita, koska massa on kilogrammoina.
+**Oletukset.** Massa $m = 0{,}15\,\text{kg}$ ja nopeus $v = 30\,\text{m/s}$ (annettu; järkevä nopeusväli $25\ldots35\,\text{m/s}$). Planckin vakio $h = 6{,}626\cdot10^{-34}\,\text{J s}$ (MAFY). Muunnoksia ei tarvita, koska massa on kilogrammoina.
 
 **Kaava symbolein.** $p = mv$ ja $\lambda = \dfrac{h}{p} = \dfrac{h}{mv}$.
 
-**Arvio päässä.** $p \approx 0{,}15 \cdot 30 = 4{,}5\,\text{kg m/s}$ ja $\lambda \approx 6{,}6\cdot10^{-34}/4{,}5 \approx 1{,}5\cdot10^{-34}\,\text{m}$, siis noin $10^{-34}\,\text{m}$.
+**Arvio päässä.** $$\begin{aligned}
+p &\approx 0{,}15 \cdot 30\,\text{kg m/s} \\
+&= 4{,}5\,\text{kg m/s} \\
+\lambda &\approx \dfrac{6{,}6\cdot10^{-34}}{4{,}5}\,\text{m} \\
+&\approx 1{,}5\cdot10^{-34}\,\text{m}
+\end{aligned}$$
 
-**Tarkempi lasku.** $\lambda = \dfrac{6{,}626\cdot10^{-34}\,\text{J s}}{0{,}15\,\text{kg} \cdot 30\,\text{m/s}} = \dfrac{6{,}626\cdot10^{-34}\,\text{kg m}^2/\text{s}}{4{,}5\,\text{kg m/s}} = 1{,}47\cdot10^{-34}\,\text{m}$. Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-34}\,\text{m}$.
+Siis noin $10^{-34}\,\text{m}$.
+
+**Tarkempi lasku.** $$\begin{aligned}
+\lambda &= \dfrac{h}{mv} \\
+&= \dfrac{6{,}626\cdot10^{-34}\,\text{J s}}{0{,}15\,\text{kg} \cdot 30\,\text{m/s}} \\
+&= \dfrac{6{,}626\cdot10^{-34}\,\text{J s}}{4{,}5\,\text{kg m/s}} \\
+&= 1{,}47\cdot10^{-34}\,\text{m}
+\end{aligned}$$
+
+Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-34}\,\text{m}$.
 
 **Vastaus:** $10^{-34}\,\text{m}$. Perustelu: $\lambda = h/(mv)$.
 

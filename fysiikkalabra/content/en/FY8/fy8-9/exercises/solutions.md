@@ -482,9 +482,33 @@ $$. On the basis of part c), biological removal decreases the iodine-131 activit
 
 **Formula in symbols.** $N = 1.17\cdot10^{-4} \cdot \dfrac{m}{M}\,N_\text{A}$, $\lambda = \dfrac{\ln 2}{T_{1/2}}$ and $A = \lambda N$.
 
-**Estimate in your head.** There are $\approx 3.6\,\text{mol} \cdot 6\cdot10^{23} \approx 2\cdot10^{24}$ potassium atoms, of which K-40 is $\approx 2\cdot10^{24} \cdot 10^{-4} = 2\cdot10^{20}$. The decay constant is $\approx 0.7/(4\cdot10^{16}\,\text{s}) \approx 2\cdot10^{-17}\,\text{s}^{-1}$, so $A \approx 2\cdot10^{20} \cdot 2\cdot10^{-17} = 4\cdot10^{3}\,\text{Bq}$, about $10^{4}\,\text{Bq}$.
+**Estimate in your head.** $$\begin{aligned}
+N &\approx 3.6 \cdot 6\cdot10^{23} \cdot 10^{-4} \\
+&\approx 2\cdot10^{20} \\
+\lambda &\approx \dfrac{0.7}{4\cdot10^{16}\,\text{s}} \\
+&\approx 2\cdot10^{-17}\,\text{s}^{-1} \\
+A &\approx 2\cdot10^{20} \cdot 2\cdot10^{-17}\,\text{s}^{-1} \\
+&= 4\cdot10^{3}\,\text{Bq}
+\end{aligned}$$
 
-**Closer calculation.** $N = 1.17\cdot10^{-4} \cdot \dfrac{140\,\text{g}}{39.1\,\text{g/mol}} \cdot 6.022\cdot10^{23}\,\text{mol}^{-1} = 2.52\cdot10^{20}$ and $\lambda = \dfrac{0.693}{3.95\cdot10^{16}\,\text{s}} = 1.76\cdot10^{-17}\,\text{s}^{-1}$. So $A = 1.76\cdot10^{-17}\,\text{s}^{-1} \cdot 2.52\cdot10^{20} = 4.4\cdot10^{3}\,\text{Bq}$. The factor 4.4 is above $3$, so the order of magnitude is $10^{4}\,\text{Bq}$.
+So about $10^{4}\,\text{Bq}$.
+
+**Closer calculation.** $$\begin{aligned}
+N &= 1.17\cdot10^{-4} \cdot \dfrac{m}{M}\,N_\text{A} \\
+&= 1.17\cdot10^{-4} \\
+&\cdot \dfrac{140\,\text{g}}{39.1\,\text{g/mol}} \\
+&\cdot 6.022\cdot10^{23}\,\text{mol}^{-1} \\
+&= 2.52\cdot10^{20} \\
+\lambda &= \dfrac{\ln 2}{T_{1/2}} \\
+&= \dfrac{0.693}{3.95\cdot10^{16}\,\text{s}} \\
+&= 1.76\cdot10^{-17}\,\text{s}^{-1} \\
+A &= \lambda N \\
+&= 1.76\cdot10^{-17}\,\text{s}^{-1} \\
+&\cdot 2.52\cdot10^{20} \\
+&= 4.4\cdot10^{3}\,\text{Bq}
+\end{aligned}$$
+
+The factor 4.4 is above $3$, so the order of magnitude is $10^{4}\,\text{Bq}$.
 
 **Answer:** $10^{4}\,\text{Bq}$. Reasoning: $A = \lambda N$ and $\lambda = \ln 2/T_{1/2}$.
 

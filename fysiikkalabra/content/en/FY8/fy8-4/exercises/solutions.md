@@ -496,13 +496,27 @@ $$
 **Principle:** The wavelength of a particle is $\lambda = h/p$, where $p = mv$ is the momentum (de Broglie hypothesis). The wavelength gets smaller as the momentum grows; an everyday object has a large momentum, so its wavelength is negligible.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
-**Assumptions.** Mass $m = 0.15\,\text{kg}$ and speed $v = 30\,\text{m/s}$ (given; a reasonable speed range is $25\ldots35\,\text{m/s}$). Planck constant $h = 6.626\cdot10^{-34}\,\text{J s} = 6.626\cdot10^{-34}\,\text{kg m}^2/\text{s}$ (MAFY). No conversions are needed because the mass is in kilograms.
+**Assumptions.** Mass $m = 0.15\,\text{kg}$ and speed $v = 30\,\text{m/s}$ (given; a reasonable speed range is $25\ldots35\,\text{m/s}$). Planck constant $h = 6.626\cdot10^{-34}\,\text{J s}$ (MAFY). No conversions are needed because the mass is in kilograms.
 
 **Formula in symbols.** $p = mv$ and $\lambda = \dfrac{h}{p} = \dfrac{h}{mv}$.
 
-**Estimate in your head.** $p \approx 0.15 \cdot 30 = 4.5\,\text{kg m/s}$ and $\lambda \approx 6.6\cdot10^{-34}/4.5 \approx 1.5\cdot10^{-34}\,\text{m}$, so about $10^{-34}\,\text{m}$.
+**Estimate in your head.** $$\begin{aligned}
+p &\approx 0.15 \cdot 30\,\text{kg m/s} \\
+&= 4.5\,\text{kg m/s} \\
+\lambda &\approx \dfrac{6.6\cdot10^{-34}}{4.5}\,\text{m} \\
+&\approx 1.5\cdot10^{-34}\,\text{m}
+\end{aligned}$$
 
-**Closer calculation.** $\lambda = \dfrac{6.626\cdot10^{-34}\,\text{J s}}{0.15\,\text{kg} \cdot 30\,\text{m/s}} = \dfrac{6.626\cdot10^{-34}\,\text{kg m}^2/\text{s}}{4.5\,\text{kg m/s}} = 1.47\cdot10^{-34}\,\text{m}$. The factor 1.5 is below $3$, so the order of magnitude is $10^{-34}\,\text{m}$.
+So about $10^{-34}\,\text{m}$.
+
+**Closer calculation.** $$\begin{aligned}
+\lambda &= \dfrac{h}{mv} \\
+&= \dfrac{6.626\cdot10^{-34}\,\text{J s}}{0.15\,\text{kg} \cdot 30\,\text{m/s}} \\
+&= \dfrac{6.626\cdot10^{-34}\,\text{J s}}{4.5\,\text{kg m/s}} \\
+&= 1.47\cdot10^{-34}\,\text{m}
+\end{aligned}$$
+
+The factor 1.5 is below $3$, so the order of magnitude is $10^{-34}\,\text{m}$.
 
 **Answer:** $10^{-34}\,\text{m}$. Reasoning: $\lambda = h/(mv)$.
 

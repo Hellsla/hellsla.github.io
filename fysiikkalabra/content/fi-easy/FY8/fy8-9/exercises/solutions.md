@@ -472,9 +472,33 @@ $$. Kohdan c) perusteella biologinen poistuminen pienentää kehon jodi-131-akti
 
 **Kaava symbolein.** $N = 1{,}17\cdot10^{-4} \cdot \dfrac{m}{M}\,N_\text{A}$, $\lambda = \dfrac{\ln 2}{T_{1/2}}$ ja $A = \lambda N$.
 
-**Arvio päässä.** Kaliumatomeja on $\approx 3{,}6\,\text{mol} \cdot 6\cdot10^{23} \approx 2\cdot10^{24}$, joista K-40:tä $\approx 2\cdot10^{24} \cdot 10^{-4} = 2\cdot10^{20}$. Hajoamisvakio $\approx 0{,}7/(4\cdot10^{16}\,\text{s}) \approx 2\cdot10^{-17}\,\text{s}^{-1}$, joten $A \approx 2\cdot10^{20} \cdot 2\cdot10^{-17} = 4\cdot10^{3}\,\text{Bq}$, siis noin $10^{4}\,\text{Bq}$.
+**Arvio päässä.** $$\begin{aligned}
+N &\approx 3{,}6 \cdot 6\cdot10^{23} \cdot 10^{-4} \\
+&\approx 2\cdot10^{20} \\
+\lambda &\approx \dfrac{0{,}7}{4\cdot10^{16}\,\text{s}} \\
+&\approx 2\cdot10^{-17}\,\text{s}^{-1} \\
+A &\approx 2\cdot10^{20} \cdot 2\cdot10^{-17}\,\text{s}^{-1} \\
+&= 4\cdot10^{3}\,\text{Bq}
+\end{aligned}$$
 
-**Tarkempi lasku.** $N = 1{,}17\cdot10^{-4} \cdot \dfrac{140\,\text{g}}{39{,}1\,\text{g/mol}} \cdot 6{,}022\cdot10^{23}\,\text{mol}^{-1} = 2{,}52\cdot10^{20}$ ja $\lambda = \dfrac{0{,}693}{3{,}95\cdot10^{16}\,\text{s}} = 1{,}76\cdot10^{-17}\,\text{s}^{-1}$. Siis $A = 1{,}76\cdot10^{-17}\,\text{s}^{-1} \cdot 2{,}52\cdot10^{20} = 4{,}4\cdot10^{3}\,\text{Bq}$. Kerroin 4,4 on yli $3$, joten suuruusluokka on $10^{4}\,\text{Bq}$.
+Siis noin $10^{4}\,\text{Bq}$.
+
+**Tarkempi lasku.** $$\begin{aligned}
+N &= 1{,}17\cdot10^{-4} \cdot \dfrac{m}{M}\,N_\text{A} \\
+&= 1{,}17\cdot10^{-4} \\
+&\cdot \dfrac{140\,\text{g}}{39{,}1\,\text{g/mol}} \\
+&\cdot 6{,}022\cdot10^{23}\,\text{mol}^{-1} \\
+&= 2{,}52\cdot10^{20} \\
+\lambda &= \dfrac{\ln 2}{T_{1/2}} \\
+&= \dfrac{0{,}693}{3{,}95\cdot10^{16}\,\text{s}} \\
+&= 1{,}76\cdot10^{-17}\,\text{s}^{-1} \\
+A &= \lambda N \\
+&= 1{,}76\cdot10^{-17}\,\text{s}^{-1} \\
+&\cdot 2{,}52\cdot10^{20} \\
+&= 4{,}4\cdot10^{3}\,\text{Bq}
+\end{aligned}$$
+
+Kerroin 4,4 on yli $3$, joten suuruusluokka on $10^{4}\,\text{Bq}$.
 
 **Vastaus:** $10^{4}\,\text{Bq}$. Perustelu: $A = \lambda N$ ja $\lambda = \ln 2/T_{1/2}$.
 

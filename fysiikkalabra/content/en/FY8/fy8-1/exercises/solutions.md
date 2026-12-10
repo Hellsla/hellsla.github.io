@@ -572,10 +572,29 @@ The threshold $hf \geq W$ and the dependence of the kinetic energy on the freque
 
 **Formula in symbols.** $E = \dfrac{hc}{\lambda}$ and $P = N E$, so $N = \dfrac{P}{E} = \dfrac{P\lambda}{hc}$.
 
-**Estimate in your head.** $E \approx 6.6\cdot10^{-34}\,\text{J s} \cdot 3\cdot10^{8}\,\text{m/s} / (5.5\cdot10^{-7}\,\text{m}) \approx 4\cdot10^{-19}\,\text{J}$ and $N \approx 700/(4\cdot10^{-19}) \approx 2\cdot10^{21}\,\text{s}^{-1}$, so about $10^{21}\,\text{s}^{-1}$.
+**Estimate in your head.** $$\begin{aligned}
+E &\approx \dfrac{6.6\cdot10^{-34} \cdot 3\cdot10^{8}}{5.5\cdot10^{-7}}\,\text{J} \\
+&\approx 4\cdot10^{-19}\,\text{J} \\
+N &\approx \dfrac{700}{4\cdot10^{-19}}\,\text{s}^{-1} \\
+&\approx 2\cdot10^{21}\,\text{s}^{-1}
+\end{aligned}$$
 
-**Closer calculation.** $E = \dfrac{6.626\cdot10^{-34}\,\text{J s} \cdot 2.998\cdot10^{8}\,\text{m/s}}{550\cdot10^{-9}\,\text{m}} = 3.61\cdot10^{-19}\,\text{J}$ and $N = \dfrac{700\,\text{W}}{3.61\cdot10^{-19}\,\text{J}} = 1.94\cdot10^{21}\,\text{s}^{-1}$. The factor 1.9 is below $3$, so the order of magnitude is $10^{21}\,\text{s}^{-1}$.
+So about $10^{21}\,\text{s}^{-1}$.
+
+**Closer calculation.** $$\begin{aligned}
+hc &= 6.626\cdot10^{-34}\,\text{J s} \\
+&\cdot 2.998\cdot10^{8}\,\text{m/s} \\
+&= 1.986\cdot10^{-25}\,\text{J m} \\
+E &= \dfrac{hc}{\lambda} \\
+&= \dfrac{1.986\cdot10^{-25}\,\text{J m}}{550\cdot10^{-9}\,\text{m}} \\
+&= 3.61\cdot10^{-19}\,\text{J} \\
+N &= \dfrac{P}{E} \\
+&= \dfrac{700\,\text{W}}{3.61\cdot10^{-19}\,\text{J}} \\
+&= 1.94\cdot10^{21}\,\text{s}^{-1}
+\end{aligned}$$
+
+The factor 1.9 is below $3$, so the order of magnitude is $10^{21}\,\text{s}^{-1}$.
 
 **Answer:** $10^{21}\,\text{s}^{-1}$. Reasoning: $N = P\lambda/(hc)$.
 
-**Reasonableness:** With $600\ldots800\,\text{W}$ and $500\ldots600\,\text{nm}$ the flow is $1.5\cdot10^{21}\ldots2.4\cdot10^{21}\,\text{s}^{-1}$, always the same order of magnitude, $10^{21}\,\text{s}^{-1}$. Real sunlight has all wavelengths, so the number is an estimate. Comparison: $1.9\cdot10^{21}$ photons is $1.9\cdot10^{21}/6.022\cdot10^{23} \approx 3\,\text{mmol}$ of photons every second, a huge number because one photon carries so little energy.
+**Reasonableness:** With $600\ldots800\,\text{W}$ and $500\ldots600\,\text{nm}$ the flow is $1.5\cdot10^{21}\ldots2.4\cdot10^{21}\,\text{s}^{-1}$, always the same order of magnitude, $10^{21}\,\text{s}^{-1}$. Real sunlight has all wavelengths, so the number is an estimate. Comparison: $1.9\cdot10^{21}$ photons is $3\,\text{mmol}$ of photons every second, a huge number because one photon carries so little energy.

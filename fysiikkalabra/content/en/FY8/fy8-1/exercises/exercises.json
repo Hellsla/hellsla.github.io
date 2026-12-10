@@ -359,11 +359,11 @@
         },
         {
           "text": "$10^{17}\\,\\text{s}^{-1}$",
-          "feedback": "This is the photon flow per square centimetre: $1.9\\cdot10^{21}\\,\\text{s}^{-1}/10^{4} \\approx 1.9\\cdot10^{17}\\,\\text{s}^{-1}$. A square metre is $10^{4}\\,\\text{cm}^2$, so the flow asked for is ten thousand times larger."
+          "feedback": "This is the photon flow per square centimetre: $1.9\\cdot10^{17}\\,\\text{s}^{-1}$. A square metre is $10^{4}\\,\\text{cm}^2$, so the flow asked for is ten thousand times larger."
         },
         {
           "text": "$10^{21}\\,\\text{s}^{-1}$",
-          "feedback": "Correct: the photon energy is $E = hc/\\lambda = 3.6\\cdot10^{-19}\\,\\text{J}$ and $N = P/E = 700\\,\\text{W}/(3.6\\cdot10^{-19}\\,\\text{J}) = 1.9\\cdot10^{21}\\,\\text{s}^{-1}$. The factor 1.9 is below $3$, so the order of magnitude is $10^{21}\\,\\text{s}^{-1}$.",
+          "feedback": "Correct: the photon energy is $E = hc/\\lambda = 3.6\\cdot10^{-19}\\,\\text{J}$ and $N = P/E = 1.9\\cdot10^{21}\\,\\text{s}^{-1}$. The factor 1.9 is below $3$, so the order of magnitude is $10^{21}\\,\\text{s}^{-1}$.",
           "correct": true
         },
         {
@@ -375,7 +375,7 @@
       "reasons": [
         {
           "text": "The photon energy is $E = hc/\\lambda$. The photon flow is the power divided by the energy of one photon, $N = P/E$.",
-          "feedback": "Correct: $N = 700\\,\\text{W}/(3.6\\cdot10^{-19}\\,\\text{J}) = 1.9\\cdot10^{21}\\,\\text{s}^{-1}$, so the order of magnitude is $10^{21}\\,\\text{s}^{-1}$.",
+          "feedback": "Correct: $N = P/E = 1.9\\cdot10^{21}\\,\\text{s}^{-1}$, so the order of magnitude is $10^{21}\\,\\text{s}^{-1}$.",
           "correct": true
         },
         {
@@ -388,7 +388,7 @@
         },
         {
           "text": "The photon energy is calculated in electronvolts, $2.25\\,\\text{eV}$, and the power is divided by it.",
-          "feedback": "Power is in watts, that is joules per second, so the photon energy must be in joules: $2.25\\,\\text{eV} \\cdot 1.602\\cdot10^{-19}\\,\\text{J/eV} = 3.6\\cdot10^{-19}\\,\\text{J}$. Using $2.25$ directly would give only about $3\\cdot10^{2}\\,\\text{s}^{-1}$."
+          "feedback": "Power is in watts, that is joules per second, so the photon energy must be in joules: $2.25\\,\\text{eV} = 3.6\\cdot10^{-19}\\,\\text{J}$. Using $2.25$ directly would give only about $3\\cdot10^{2}\\,\\text{s}^{-1}$."
         }
       ]
     }

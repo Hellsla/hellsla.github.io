@@ -110,7 +110,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{J}$",
-          "feedback": "Correct: $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, so $E = Dm = 6.0\\,\\text{J/kg} \\cdot 70\\,\\text{kg} = 420\\,\\text{J}$. The factor 4.2 is above $3$, so the order of magnitude is $10^{3}\\,\\text{J}$.",
+          "feedback": "Correct: $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, so $E = Dm = 420\\,\\text{J}$. The factor 4.2 is above $3$, so the order of magnitude is $10^{3}\\,\\text{J}$.",
           "correct": true
         },
         {
