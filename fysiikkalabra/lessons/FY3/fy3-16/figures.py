@@ -112,7 +112,7 @@ import math
 
 def _after_option(name, desc, pts):
     f = Fig(f"fy316-opt-{name}", 300, desc, width=330, size=26)
-    ax = Axes(f, (130, 250), (290, 40), x=(0, 1), y=(0, 1), xticks=[], yticks=[0.3, 0.85], xlabel=r"t", ylabel=r"T", grid=False, origin_label=False,
+    ax = Axes(f, (130, 250), (262, 40), x=(0, 1), y=(0, 1), xticks=[], yticks=[0.3, 0.85], xlabel=r"t", ylabel=r"T", grid=False, origin_label=False,
               yfmt=lambda v: r"0\,{}^\circ\text{C}" if v < 0.5 else r"T_\text{ulko}")
     ax.line([(0, 0.85), (1, 0.85)], MUTED, 1.5, dash="6 5")
     ax.line([(0, 0.3), (1, 0.3)], MUTED, 1.5, dash="6 5")

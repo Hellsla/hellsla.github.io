@@ -185,7 +185,7 @@ def pick_melt_flat(): return _melt_option("melt-flat", _MG + "Vaakasuora viiva j
 def _boil_option(name, desc, kind):
     """Ennuste 1: the old run (dashed, grey) and the run at double power (solid) from boiling; the dot is where all water has boiled away."""
     f = Fig(f"fy37-opt-{name}", 300, desc, width=330, size=26)
-    ax = Axes(f, (120, 250), (290, 40), x=(0, 1), y=(0, 1), xticks=[], yticks=[0.6], xlabel=r"t", ylabel=r"T", grid=False, origin_label=False,
+    ax = Axes(f, (120, 250), (262, 40), x=(0, 1), y=(0, 1), xticks=[], yticks=[0.6], xlabel=r"t", ylabel=r"T", grid=False, origin_label=False,
               yfmt=lambda v: r"100\,{}^\circ\text{C}")
     end_old = 0.5
     ax.line([(0, 0.6), (end_old, 0.6)], MUTED, 3, dash="7 5")
