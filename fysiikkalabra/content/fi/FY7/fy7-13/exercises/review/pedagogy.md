@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: bc53e2d35d35e80e
+CONTENT-HASH: ee4d5013c66598b4
+SCOPE: delta added-exercise from bc53e2d35d35e80e base 80871a5bf658
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- fy7-13-L1-10 solution Tarkempi lasku: 'Kerroin 6,3 on yli 3,5' uses a different threshold from the set's 'yli 3'; make it 'yli 3' and state the rule in the task (shared note).
+- Correct-option feedback and Tarkempi lasku are garbled: 'joten Δy: 633·10^-9·2,0 : (2,0·10^-4)'. Write 'Δy = λL : d = 633·10^-9 m · 2,0 m : (2,0·10^-4 m) = 6,3·10^-3 m'.
+- Double slit is used in the set (L3-04) and in L1 the slit task fits the Kaava Δy = λL : d only if the lesson teaches it; check that the lesson Kaava gives it (this packet's brief shows it in one line). No Sovella repeat.
 
 ## Checked
-- L1-08 (highest order, 4) and L2-01 (number of spots, 7) are integer counts; exact:true is right, as 3 or 5 would be a physical error, not rounding.
-- Task texts and solutions unchanged; the figure setup-q is teacher-approved and unchanged.
+- Added exercise fy7-13-L1-10: level, wording (situation first, question last), solution steps (Kaava symbolein, Arvio päässä, Tarkempi lasku, Järkevyys), option and reason feedback.
+- Distractor arithmetic checks (6,3·10^-6, 6,3·10^-4, 6,3 m); the unit-prefix traps are the real slips; L1 now has ten, the last one the only estimation task.
+- Shared: the rounding rule for order of magnitude is stated only inside the solutions, not in the tasks or the lesson briefs.
+- Language checked: fi. Hash ee4d5013c66598b4 at start and end.
