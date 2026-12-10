@@ -1,16 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 43fb31959a285706
+VERDICT: PASS
+CONTENT-HASH: cbf45de3cbcfab83
+SCOPE: delta added-exercise from 1253e5523bf2b9f5 base 16be6589b711
 
 ## Blocking
-- exercises.json:170 (fy5-3-L1-12, choice 10^6 feedback) — the text has template leftovers: `$1{D}7\cdot10^{{6}}\,\text{{m/s}}$`. It renders as broken maths in the feedback a student reads after a wrong choice. — write `$v \approx 1{,}7\cdot10^{6}\,\text{m/s}$`.
 
 ## Polish
-- `kind` lists "reasoning" but the task has no reason step; drop it or add one (same in fy5-6-L1-12 and fy5-14-L1-11).
-- Order-of-magnitude estimate with unit conversion (km, h) and 4 distractors is near Level 2; keep only if the progression within Level 1 allows.
-- Text ends with the definition of suuruusluokka, not the question: end with "Mikä on nopeuden suuruusluokka?".
+- exercises.json (fy5-3-L1-12) — the text ends with the definition of suuruusluokka, not the question — end with "Mikä on nopeuden suuruusluokka?".
+- exercises.json (fy5-3-L1-12) — `kind` lists "reasoning" but there is no reason step — drop it or add one.
+- Placement: an order-of-magnitude estimate with km and h conversions is the top of Level 1; it fits as the last Level 1 task, but L1-11 (days to seconds) already trains the same conversion.
 
 ## Checked
-- Answer 10^3 (464 m/s, factor 4,6 > 3) is correct; distractors 10^2 (r/T, 74 m/s), 10^4 (T = 1 h) and 10^6 (T = 24) each match one real error and their numbers are right.
-- Solution: principle, symbolic formula, mental estimate, exact calculation, sensibility check; can be followed step by step.
-- Not a repeat of L3-04 (rocket launch, tabulated latitudes); everyday context is recognisable.
-- Finnish and case endings fine ("24 h:ssa").
+- The round-1 blocking fix is done: the 10^6 feedback now reads correctly ($v \approx 1{,}7\cdot10^{6}\,\text{m/s}$).
+- Answer 10^3 is right (464 m/s, factor 4,6 > 3); the feedback names this as "lähempänä tuhatta".
+- Distractors each match one real error and their numbers check: 10^2 (r/T, 74 m/s), 10^4 (T = 1 h, 11 100 m/s), 10^6 (T = 24, 1,7·10^6 m/s).
+- The solution can be followed step by step: principle, symbolic formula, mental estimate, exact calculation, sensibility check.
+- Not a repeat of the worked example (washing machine), L1-11 (orbit) or L3-04 (rocket launch with a table).
+- The set mixes kinds well (model/estimation is new at Level 1), and the Level 1 progression holds.
+- Finnish: "24 h:ssa" and the other case endings are fine; the context is recognisable.
+- The line formatting at 360 px in the L1 captures was not re-opened; the change is text only.

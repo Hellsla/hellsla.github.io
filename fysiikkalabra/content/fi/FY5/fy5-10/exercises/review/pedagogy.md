@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 238f75087a4bdf38
-SCOPE: delta added-exercise from e2c8ce659288c7b2 base 16be6589b711
+CONTENT-HASH: 5693bba3c03cd8c5
 
 ## Blocking
 (none)
 
 ## Polish
-1. fy5-10-L2-09 choice `10^-1` feedback: "20 Hz : 343,4 m/s ≈ 0,058" — "ja sen yksikkö ei ole metri" is the stronger point; shorten the first half.
-2. Reason 3 ("matala ääni on hiljainen ja pieni") is a good separate pitch/loudness misconception; keep.
+1. solutions.md fy5-10-L2-09 Järkevyys: "Pitkä aalto kiertää esteet" is true (diffraction) but the diffraction idea is taught later in the course. Keep it as an everyday remark; do not build on it in other tasks.
 
 ## Checked
-- λ = v/f = 17 m is right; the distractors (1,7e-2 m from 20 kHz; 0,058; 6,9e3 m) each follow from a named slip.
-- The task lets the student argue before the calculation: low frequency means a long wave, with a hearing-range context (20 Hz, 20 kHz).
-- Solution gives Annettu, Kysytty, principle, mental estimate, exact value and range check; the factor rule appears.
-- Level 2 and the new order-of-magnitude type fit the slot.
-- Text only.
+- The diff changes only the Järkevyys sentence of the order-of-magnitude task; the numbers (17 m to 21 m, factor 1,7 under 3 so 10^1 m) are unchanged.
+- The new sentence is physically right: a long wavelength diffracts around obstacles, so the bass is heard behind a door while high sounds fade.
+- It replaces "ei kulkeudu ovenraosta", which wrongly implied bass cannot pass a gap. The change repairs a misleading claim.
+- The sentence is a short everyday explanation a 17-year-old recognises, and it does not disclose the answer earlier.
+- Text only; no captures opened.

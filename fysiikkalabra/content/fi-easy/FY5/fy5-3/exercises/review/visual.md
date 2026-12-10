@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 43fb31959a285706
+VERDICT: PASS
+CONTENT-HASH: cbf45de3cbcfab83
+SCOPE: delta added-exercise from 1253e5523bf2b9f5 base 16be6589b711
 
 ## Blocking
-- [Major] exercises.json fy5-3-L1-12, choice 10^6 feedback — broken LaTeX "$v \approx 1{D}7\cdot10^{{6}}\,\text{{m/s}}$" (template braces left in, "{D}" and doubled braces) — KaTeX shows an error or garbage in the feedback a student reads after a wrong choice — write "$v \approx 1{,}7\cdot10^{6}\,\text{m/s}$" (4,0e7 m / 24 = 1,7e6).
+- none (the earlier broken LaTeX in the $10^6$ feedback is fixed: the packet JSON now has $v \approx 1{,}7\cdot10^{6}\,\text{m/s}$)
 
 ## Polish
-- none
+- [Minor] fy5-3-L1-12 Arvio päässä — the chain mixes three quantities ($2\pi r$, $T$, $v$) in one aligned block, and the second row ($\approx 4\cdot10^{7}\,\text{m}$) continues the first; readable, but a short word between the steps would make it clearer.
 
 ## Checked
-- Delta: fy5-3-L1-12 (task, choices, feedback from the packet JSON, model solution in the open-solution capture at 1280 px, last captures of its level). Other exercises not re-reviewed. Solution renders aligned, units upright, answer boxed, Järkevyys block legible; no clipping.
+- Delta only: fy5-3-L1-12 in open-exercises-1280 parts 11 and 12 (task, choices, correct-choice feedback, answer, solution, aligned chains, Vastaus, Järkevyys); wrong-choice feedback read from the packet JSON. Units upright, decimal comma, case endings ($24\,\text{h}$:ssa) correct, no clipping, no red KaTeX. The set still reads as one. No figure in this exercise.
 
 ## Scores
-illustrations 5 · typography 3 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4
