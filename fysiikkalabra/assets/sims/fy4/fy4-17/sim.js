@@ -1,0 +1,210 @@
+// fy4-17 Noste: a cube of one of five materials (density 450, 650, 917, 2700 or 7800 kg/m³; volume 0,50, 1,0 or 2,0 dm³) is
+// released or held in a wide tank of water, sea water or mercury (1000, 1020 or 13530 kg/m³). Model: the liquid pushes the cube up
+// with the buoyancy F_noste = ρ_neste · A · h_u · g, where h_u is the submerged part of the cube's height (the tank is so wide
+// that its level does not change), so the buoyancy is the weight of the displaced liquid, computed from the submerged volume
+// and never from the cube's density. A free cube moves by m a = G − F_noste − c v (positive direction down), where
+// c = 2 ζ √(m ρ_neste A g), ζ = 0,7, is a model of the liquid's resistance (drawn as F_v while the cube moves); steps of 1 ms of
+// simulated time; a cube that reaches the bottom is supported there by the normal force N = G − F_noste. A held cube (a rod
+// holds it at the chosen depth) is at rest and the holding force is F_p = G − F_noste (up when positive). g = 9,81 m/s².
+// A run ends when the cube has settled (|v| < 0,5 mm/s and |G − F_noste| < 0,2 % of G, or at rest on the bottom) or after 8 s;
+// a floating cube is then put exactly at its equilibrium depth ρ_kappale L / ρ_neste, so that F_noste = G in the settled values.
+// Left: the situation picture (tilannekuva) with the tank; right: the force diagram (voimakuvio), the cube as a plain
+// rectangle, all forces to one scale (G from the centre, F_noste and N pushing from below, F_p from the rod, F_v beside).
+// On a phone the panels stack at the full 600 width. Every canvas text goes through lab(). p5.js 1.9 instance mode.
+new p5((p) => {
+  const g = 9.81, H = 0.32, TEND = 8, DT = 0.001, ZETA = 0.7;
+  const RED = [201, 42, 42], BLUE = [25, 113, 194], ORANGE = [232, 89, 12], INKC = [31, 41, 51], MUTEDC = [107, 116, 128];
+  const WOOD = [217, 178, 106], GRAINC = [169, 122, 53], ICEC = [165, 216, 255], ALU = [196, 204, 212], STEEL = [108, 117, 125];
+  const HN = { tank: 420, dia: 300 };                                   // panel heights when stacked on a phone (canvas 600 wide)
+  let laid = false, narrow = false, W = 406, TK = null, D = null;
+  let btn, lSyv, selAine, selNeste, selV, selTila, selSyv, selSpeed, readout, labels = [], OY = 0, U = 1;
+  let t = 0, y = 0, v = 0, running = false, done = false, settled = false, FvDrag = 0, Nfl = 0, aDown = 0;
+
+  const params = () => ({ aine: Number(selAine.value()), neste: Number(selNeste.value()), V: Number(selV.value()), tila: selTila.value(), syvyys: Number(selSyv.value()) });
+  const geom = (P) => { const L = Math.cbrt(P.V * 1e-3); return { L, A: L * L, m: P.aine * P.V * 1e-3 }; };
+  const buoy = (P, yy) => { const { L, A } = geom(P); const hs = Math.min(Math.max(yy, 0), L); return { hs, Vs: A * hs, Fn: P.neste * A * hs * g }; };
+  const restart = () => {
+    const P = params();
+    t = 0; v = 0; running = false; done = false; FvDrag = 0; Nfl = 0; aDown = 0; settled = P.tila === 'pito';
+    y = Math.min(P.syvyys / 100, H);
+    update(P);
+  };
+  function update(P) {                                                   // forces at the current position, at rest or moving
+    const { L, A, m } = geom(P), b = buoy(P, y), G = m * g;
+    const c = 2 * ZETA * Math.sqrt(m * P.neste * A * g);
+    FvDrag = P.tila === 'pito' ? 0 : c * v;                                // positive: down-moving cube, the resistance points up
+    Nfl = (y >= H - 1e-9 && G - b.Fn > 0) ? G - b.Fn : 0;
+    aDown = P.tila === 'pito' || Nfl > 0 ? 0 : (G - b.Fn - FvDrag) / m;
+  }
+  const settle = (P) => {                                                // end of a run: a floating cube exactly at equilibrium
+    const { L } = geom(P);
+    if (Nfl === 0 && P.aine < P.neste) y = P.aine * L / P.neste;
+    settled = true; done = true; running = false; v = 0; update(P);
+  };
+  const advance = (P, dt) => {
+    if (P.tila === 'pito') return;
+    const { m, A } = geom(P), G = m * g;
+    let left = dt;
+    while (left > 1e-9 && !done) {
+      const h = Math.min(DT, left, TEND - t); if (h <= 0) break;
+      update(P);
+      if (Nfl > 0) { v = 0; y = H; } else { v += aDown * h; y += v * h; if (y >= H) { y = H; if (v > 0) v = 0; } }
+      t += h; left -= h;
+      update(P);
+      const b = buoy(P, y);
+      if (t > 0.3 && (Nfl > 0 || (Math.abs(v) < 5e-4 && Math.abs(G - b.Fn) < 0.002 * G))) settle(P);
+    }
+    if (t >= TEND - 1e-9 && !done) settle(P);
+  };
+
+  p.setup = () => {
+    p.createCanvas(600, 400).parent('sim-root');
+    const controls = p.createDiv('').parent('sim-root').class('controls');
+    readout = p.createDiv('').parent('sim-root').class('readout');
+    btn = p.createButton(__('kaynnista')).parent(controls);
+    btn.elt.addEventListener('click', () => { if (selTila.value() === 'pito') return; if (done) { restart(); running = true; } else running = !running; });
+    const bR = p.createButton(__('alusta')).parent(controls); bR.elt.addEventListener('click', restart);
+    const la = p.createElement('label').parent(controls); p.createSpan(__('aine')).parent(la); selAine = p.createSelect().parent(la);
+    for (const [val, key] of [['450', 'manty'], ['650', 'koivu'], ['917', 'jaa'], ['2700', 'alumiini'], ['7800', 'teras']]) selAine.option(__(key), val);
+    selAine.selected('650');
+    const ln = p.createElement('label').parent(controls); p.createSpan(__('neste')).parent(ln); selNeste = p.createSelect().parent(ln);
+    for (const [val, key] of [['1000', 'vesi'], ['1020', 'merivesi'], ['13530', 'elohopea']]) selNeste.option(__(key), val);
+    const lv = p.createElement('label').parent(controls); p.createSpan(__('tilavuus')).parent(lv); selV = p.createSelect().parent(lv);
+    for (const [x, key] of [['0.5', 'v05'], ['1', 'v1'], ['2', 'v2']]) selV.option(__(key), x);
+    selV.selected('1');
+    const lt = p.createElement('label').parent(controls); p.createSpan(__('kappale')).parent(lt); selTila = p.createSelect().parent(lt);
+    selTila.option(__('vapaa'), 'vapaa'); selTila.option(__('pito'), 'pito');
+    const ld = p.createElement('label').parent(controls); lSyv = p.createSpan('').parent(ld); selSyv = p.createSlider(0, 30, 0, 1).parent(ld);
+    const ls = p.createElement('label').parent(controls); p.createSpan(__('nopeus')).parent(ls); selSpeed = p.createSelect().parent(ls);
+    selSpeed.option(__('hidas'), '0.25'); selSpeed.option(__('normaali'), '0.5'); selSpeed.option(__('nopea'), '2'); selSpeed.selected('0.5');
+    for (const e of [selAine.elt, selNeste.elt, selV.elt, selTila.elt, selSyv.elt]) { e.addEventListener('input', restart); e.addEventListener('change', restart); }
+    p.createP(__('selite')).parent('sim-root').class('note');
+    p.textFont('Arial');
+    restart();
+    window.addEventListener('resize', () => p.redraw());
+    // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
+    if (window.defineSimAdapter) window.defineSimAdapter({
+      params: { aine: { input: selAine.elt, unit: 'kg/m³' }, neste: { input: selNeste.elt, unit: 'kg/m³' }, V: { input: selV.elt, unit: 'dm³' },
+                tila: { input: selTila.elt, unit: '' }, syvyys: { input: selSyv.elt, unit: 'cm' } },
+      reset: () => { selAine.selected('650'); selNeste.selected('1000'); selV.selected('1'); selTila.selected('vapaa'); selSyv.value(0); restart(); },
+      step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
+    });
+  };
+
+  p.draw = () => {   // the speed select scales simulated time, so it changes only the pace
+    const P = params(), { L, A, m } = geom(P);
+    if (running) advance(P, Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value()));
+    update(P);
+    const b = buoy(P, y), G = m * g, held = P.tila === 'pito';
+    const Fp = held ? G - b.Fn : null;                                      // positive: the rod pulls up
+    const sumUp = b.Fn + Nfl + FvDrag - G + (held ? Fp : 0);                // net force, positive up (a held cube: 0)
+    const frac = b.Vs / (P.V * 1e-3) * 100;
+    const tx = (x, d) => x.toFixed(d).replace(/^-(0(\.0+)?)$/, '$1').replace('.', DEC);
+    const sh = __('syvyys', { h: tx(P.syvyys, 0) }); if (lSyv.elt.dataset.s !== sh) { lSyv.elt.dataset.s = sh; lSyv.html(sh); }
+    const bt = running ? __('tauko') : (t > 0 && !done ? __('jatka') : __('kaynnista')); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
+    const state = held ? 'tl_pito' : Nfl > 0 ? 'tl_pohjalla' : !settled && t > 0 ? (v > 0 ? 'tl_uppoaa' : 'tl_nousee') : settled && t > 0 ? (frac < 99.9 ? 'tl_kelluu' : 'tl_pohjalla') : 'tl_lepaa';
+    readout.html(__('lukemat', { rk: tx(P.aine, 0), rn: tx(P.neste, 0), V: tx(P.V, 2), G: tx(G, 2), Fn: tx(b.Fn, 2), Vs: tx(b.Vs * 1000, 3), fr: tx(frac, 1),
+                                 sF: tx(sumUp, 2), N: tx(Nfl, 2), Fp: held ? tx(Fp, 2) : '\\ldots', st: __(state) }));
+    window.simState = { aine: P.aine, neste: P.neste, V: P.V, tila: P.tila, syvyys: P.syvyys, t, y: y * 100, v, a: -aDown, G, Fn: b.Fn, Vs: b.Vs * 1000, frac,
+                        N: Nfl, Fp, Fv: FvDrag, sumF: sumUp, running, done, settled,
+                        FnS: settled ? b.Fn : null, VsS: settled ? b.Vs * 1000 : null, fracS: settled ? frac : null, NS: settled ? Nfl : null,
+                        FpS: settled && held ? Fp : null, labels: null };
+    const cw = document.getElementById('sim-root').clientWidth || 600, kk = Math.max(1, 600 / cw);
+    setLayout(cw < 500);
+    U = narrow ? 0.8 * kk : Math.max(1, kk * 0.8);
+    const fh = Math.round((narrow ? 16 : 14) * kk * (!narrow && kk > 1.3 ? 1.12 : 1));
+    labels = [];
+    p.background(250);
+    OY = 0; p.push(); situation(P, L, fh, held); p.pop();
+    OY = narrow ? HN.tank : 0; p.push(); p.translate(0, OY); diagram(P, G, b, Fp, fh, held); p.pop();
+    window.simState.labels = labels;
+  };
+
+  // wide screen: the 600×400 picture; phone (the sim's box under 500 px): the two panels stacked at the full 600 width
+  function setLayout(nw) {
+    if (nw === narrow && laid) return;
+    laid = true; narrow = nw;
+    if (nw) { W = 600; TK = { x0: 60, x1: 540, rim: 78, surf: 108, bot: 396, px: 9 }; D = { x: 300, y: 150, w: 90, h: 46, len: 100 }; p.resizeCanvas(600, HN.tank + HN.dia); }
+    else { W = 406; TK = { x0: 28, x1: 372, rim: 66, surf: 100, bot: 340, px: 7.5 }; D = { x: 508, y: 190, w: 76, h: 44, len: 130 }; p.resizeCanvas(600, 400); }
+  }
+
+  // --- the situation picture: the tank, the liquid, the cube (a rod holds it when held), the water level mark ---
+  function situation(P, L, fh, held) {
+    const PH = narrow ? HN.tank : 400, c = p.drawingContext, Lp = L * 100 * TK.px, cx = (TK.x0 + TK.x1) / 2;
+    p.noStroke(); p.fill(250); p.rect(0, 0, W, PH);
+    const merc = P.neste > 10000;
+    c.save();                                                              // the liquid: a vertical gradient
+    const gr = c.createLinearGradient(0, TK.surf, 0, TK.bot);
+    if (merc) { gr.addColorStop(0, 'rgb(226,230,234)'); gr.addColorStop(1, 'rgb(132,142,152)'); } else { gr.addColorStop(0, 'rgb(169,209,240)'); gr.addColorStop(1, 'rgb(47,116,181)'); }
+    c.fillStyle = gr; c.fillRect(TK.x0, TK.surf, TK.x1 - TK.x0, TK.bot - TK.surf); c.restore();
+    p.noFill(); p.stroke(...(merc ? [90, 100, 110] : [25, 113, 194])); p.strokeWeight(2 * U); p.line(TK.x0, TK.surf, TK.x1, TK.surf);
+    const bt = TK.surf + y * 100 * TK.px, tp = bt - Lp;                    // the cube's lower and upper edge in pixels
+    if (held) { p.stroke(...INKC); p.strokeWeight(2.5 * U); p.line(cx, tp, cx, TK.rim - 30); p.line(cx - 12, TK.rim - 30, cx + 12, TK.rim - 30); }
+    cube(P, cx - Lp / 2, tp, Lp);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * U);                  // the glass walls over the liquid
+    p.line(TK.x0, TK.rim, TK.x0, TK.bot); p.line(TK.x1, TK.rim, TK.x1, TK.bot); p.line(TK.x0, TK.bot, TK.x1, TK.bot);
+    const ty = fh + 4;
+    lab(__('tilannekuva'), 10, ty, 'l', fh, INKC);
+    if (t > 0 && !held && !done) {                                         // the velocity beside the cube, never a force
+      const vv = v * 100 * TK.px * 0.6; if (Math.abs(vv) > 6) vArrow(cx + Lp / 2 + 26 * U, tp + Lp / 2, vv, '$\\overline{v}$', fh);
+    }
+  }
+  function cube(P, x, yy, s) {
+    const col = P.aine < 700 ? WOOD : P.aine < 1000 ? ICEC : P.aine < 5000 ? ALU : STEEL;
+    p.stroke(...INKC); p.strokeWeight(2.5 * U); p.fill(...col); p.rect(x, yy, s, s, P.aine < 1000 && P.aine > 700 ? 4 : 1);
+    p.strokeWeight(1.5 * U);
+    if (P.aine < 700) { p.stroke(...GRAINC); for (let k = 1; k < 4; k++) p.line(x + 5, yy + k * s / 4, x + s - 5, yy + k * s / 4); }
+    else if (P.aine < 1000) { p.stroke(255); p.line(x + 6, yy + 8, x + s * 0.4, yy + s * 0.3); }
+    else { p.stroke(255); p.line(x + 5, yy + 6, x + s - 5, yy + 6); }
+  }
+  function vArrow(x, y0, len, name, fh) {                                  // a thin vertical velocity arrow with an open head
+    const dir = Math.sign(len), L = Math.abs(len), y2 = y0 + len;
+    p.stroke(...BLUE); p.strokeWeight(2.5 * U); p.line(x, y0, x, y2);
+    p.line(x, y2, x - 5 * U, y2 - dir * 8 * U); p.line(x, y2, x + 5 * U, y2 - dir * 8 * U);
+    lab(name, x + 8 * U, y0 + len * 0.5 + fh * 0.36, 'l', fh, BLUE);
+  }
+
+  // --- the force diagram: the cube as a plain rectangle, every force to one scale ---
+  function diagram(P, G, b, Fp, fh, held) {
+    const PH = narrow ? HN.dia : 400;
+    p.noStroke(); p.fill(255);
+    if (narrow) { p.rect(0, 0, 600, PH); p.stroke(220); p.strokeWeight(1); p.line(0, 0, 600, 0); }
+    else { p.rect(406, 0, 194, 400); p.stroke(220); p.strokeWeight(1); p.line(406, 0, 406, 400); }
+    lab(__('voimakuvio'), narrow ? 10 : 414, fh + 4, 'l', fh, INKC);
+    const S = D.len / Math.max(G, P.neste * P.V * 1e-3 * g);                // one scale: the longest possible arrow is D.len
+    p.fill(246, 241, 230); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - D.w / 2, D.y - D.h / 2, D.w, D.h);
+    const top = D.y - D.h / 2, bot = D.y + D.h / 2;
+    arrow(D.x, D.y, G * S, 1, '$\\overline{G}$', fh, 'r', false, PH);
+    arrow(D.x - 20, bot, b.Fn * S, -1, '$\\overline{F}_\\text{noste}$', fh, 'l', true, PH);
+    if (Nfl > 0) arrow(D.x + 22, bot, Nfl * S, -1, '$\\overline{N}$', fh, 'r', true, PH);
+    if (held && Math.abs(Fp) * S >= 1) {                                    // the rod: pulls up from the top face or pushes down onto it
+      if (Fp > 0) arrow(D.x + 16, top, Fp * S, -1, '$\\overline{F}_\\text{p}$', fh, 'r', false, PH);
+      else arrow(D.x + 16, top, -Fp * S, 1, '$\\overline{F}_\\text{p}$', fh, 'r', true, PH);
+    }
+    if (!held && Math.abs(FvDrag) * S >= 1) {                               // the liquid's resistance, against the velocity
+      if (FvDrag > 0) arrow(D.x + 22, bot, FvDrag * S, -1, '$\\overline{F}_\\text{v}$', fh, 'r', true, PH);
+      else arrow(D.x + 22, top, -FvDrag * S, 1, '$\\overline{F}_\\text{v}$', fh, 'r', true, PH);
+    }
+  }
+  function arrow(x, y0, len, dir, name, fh, side, push, PH) {              // dir 1 = down, −1 = up; push: the arrow ends at y0, coming from outside
+    if (len < 1) return;
+    const room = push ? (dir < 0 ? PH - 8 - y0 : y0 - 28) : (dir > 0 ? PH - 8 - y0 : y0 - 28), L = Math.min(len, room);
+    const ya = push ? y0 - dir * L : y0, y2 = push ? y0 : y0 + dir * L;    // tail and tip
+    const Hd = Math.min(11 * U, L * 0.7);
+    p.stroke(...RED); p.strokeWeight(3.5 * U); p.line(x, ya, x, y2 - dir * Hd * 0.8);
+    p.noStroke(); p.fill(...RED); p.triangle(x, y2, x - Hd * 0.42, y2 - dir * Hd, x + Hd * 0.42, y2 - dir * Hd);
+    const end = push ? ya : y2, below = push ? dir < 0 : dir > 0;           // the label at the free end, away from the body
+    const lx = side === 'r' ? x + 10 * U : x - 10 * U, ly = below ? end + fh * 0.9 : end - fh * 0.2;
+    lab(name, lx, ly, side === 'r' ? 'l' : 'r', fh, RED);
+  }
+
+  // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
+  function lab(s, x, yy, align, size, col) {
+    p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(size);
+    const w = p.textWidth(s), x0 = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
+    p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, yy);
+    labels.push({ s, x0, y0: OY + yy - 0.75 * size, x1: x0 + w, y1: OY + yy + 0.25 * size });
+  }
+  // a number in LaTeX with the page language's decimal sign (lang "format.decimal": {,} in Finnish, . in English)
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (e) { return '{,}'; } })();
+});

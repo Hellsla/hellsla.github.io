@@ -2821,3 +2821,6 @@ details.opt[open],details.theory-box[open],details.prior[open],details.level[ope
   .kr-open>.kr-open-body{display:block!important;content-visibility:visible}
   .kr-open::details-content{content-visibility:visible;display:block;height:auto}
 }
+.kr-fig .kr-credit-more{margin:.1rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
+.kr-fig .kr-credit-more>summary{cursor:pointer;display:inline-block;padding:.5rem 0;min-height:40px;color:var(--ink-2);text-decoration:underline}
+.kr-fig .kr-credit-more>p{margin:.2rem 0 .4rem}

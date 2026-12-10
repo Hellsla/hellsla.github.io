@@ -1,0 +1,311 @@
+{
+  "level1": [
+    {
+      "id": "fy4-17-L1-01",
+      "level": 1,
+      "core": true,
+      "text": "Teräspalikan tilavuus on $2{,}00\\,\\text{dm}^3$ ja massa $15{,}6\\,\\text{kg}$. Palikka on kokonaan veden alla ja vajoaa pohjaa kohti. Piirrä palikan voimakuvio. Kuinka suuri noste palikkaan kohdistuu?",
+      "answer": 19.62,
+      "unit": "N",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L1-02",
+      "level": 1,
+      "text": "Puupalikan massa on $0{,}450\\,\\text{kg}$. Se kelluu levossa vedessä. Piirrä palikan voimakuvio. Kuinka suuri noste palikkaan kohdistuu?",
+      "answer": 4.4145,
+      "unit": "N",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L1-03",
+      "level": 1,
+      "core": true,
+      "text": "Puupalikka kelluu levossa vedessä. Mikä seuraavista väitteistä palikkaan vaikuttavista voimista on oikein?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Noste on yhtä suuri kuin paino ja osoittaa ylös, koska kokonaisvoima on nolla",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Noste on painoa suurempi, koska palikka pysyy veden pinnalla",
+          "feedback": "Jos noste olisi painoa suurempi, kokonaisvoima osoittaisi ylös ja palikka kiihtyisi ylöspäin. Palikka on levossa, joten voimat ovat yhtä suuret."
+        },
+        {
+          "text": "Noste on yhtä suuri kuin paino ja osoittaa ylös, koska kokonaisvoima on nolla",
+          "correct": true,
+          "feedback": "Oikein: levossa kokonaisvoima on nolla, joten ylöspäin osoittava noste kumoaa alaspäin osoittavan painon."
+        },
+        {
+          "text": "Palikkaan ei kohdistu noste, koska vain osa siitä on veden alla",
+          "feedback": "Noste kohdistuu myös osittain nesteen sisällä olevaan kappaleeseen: se on veden alla olevan osan syrjäyttämän veden paino. Juuri se pitää kelluvan palikan pinnalla."
+        },
+        {
+          "text": "Noste on koko palikan tilavuuden syrjäyttämän veden paino, vaikka osa palikasta on veden päällä",
+          "feedback": "Syrjäytetty vesi on vain veden alla olevan osan paikalla. Kelluva palikka syrjäyttää vain osan tilavuudestaan, ja noste on tämän osan syrjäyttämän veden paino."
+        }
+      ]
+    },
+    {
+      "id": "fy4-17-L1-04",
+      "level": 1,
+      "text": "Ilmapallon ja sen kaasun yhteismassa on $5{,}00\\,\\text{g}$ ja pallon tilavuus $5{,}00\\,\\text{dm}^3$. Pallo on huoneilmassa, jonka tiheys on $1{,}29\\,\\text{kg/m}^3$ (MAFY, $0^\\circ\\text{C}$). Piirrä pallon voimakuvio. Kuinka suuri noste palloon kohdistuu?",
+      "answer": 0.0632745,
+      "unit": "N",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L1-05",
+      "level": 1,
+      "text": "Metallikappale riippuu jousivaa'asta ilmassa, ja vaa'an lukema on $5{,}40\\,\\text{N}$. Kun kappale upotetaan kokonaan veteen, siihen kohdistuu noste $2{,}00\\,\\text{N}$. Mikä on vaa'an lukema vedessä, kun kappale on levossa? Piirrä kappaleen voimakuvio.",
+      "answer": 3.4000000000000004,
+      "unit": "N",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L1-06",
+      "level": 1,
+      "text": "Taulukossa on jousivaa'an lukema, kun metallikappale riippuu ilmassa ja kun se on kokonaan veden alla levossa. Taulukko on esimerkkiaineisto.\n\nLaske kappaleen tilavuus. Vastaa kuutiodesimetreinä.",
+      "kind": [
+        "data"
+      ],
+      "answer": 1.4984709480122322,
+      "unit": "dm³",
+      "tolerance": 0.02,
+      "fbd": "equations",
+      "data": {
+        "caption": "Jousivaa'an lukema",
+        "columns": [
+          "kappale",
+          "$T\\,(\\text{N})$"
+        ],
+        "rows": [
+          [
+            "ilmassa",
+            "21.5"
+          ],
+          [
+            "kokonaan veden alla",
+            "6.8"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fy4-17-L1-07",
+      "level": 1,
+      "text": "Esine on kokonaan nesteen sisällä.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
+      "kind": [
+        "concept"
+      ],
+      "answer": "1 tosi, 2 epätosi, 3 tosi, 4 epätosi, 5 tosi",
+      "unit": "",
+      "tolerance": 0.02,
+      "statements": [
+        {
+          "text": "Noste on yhtä suuri kuin esineen syrjäyttämän nesteen paino.",
+          "true": true,
+          "feedback": "Tosi: tämä on Arkhimedeen laki. Kokonaan nesteen sisällä oleva esine syrjäyttää koko tilavuutensa verran nestettä."
+        },
+        {
+          "text": "Noste on suurempi, jos esine on tehty raskaammasta aineesta.",
+          "true": false,
+          "feedback": "Epätosi: noste riippuu nesteen tiheydestä ja syrjäytetystä tilavuudesta, ei esineen aineesta tai painosta. Kaksi samankokoista esinettä saa saman nosteen."
+        },
+        {
+          "text": "Kun esine siirretään syvemmälle mutta se pysyy kokonaan nesteen sisällä, noste ei muutu.",
+          "true": true,
+          "feedback": "Tosi: syrjäytetty tilavuus pysyy samana, joten noste pysyy samana. Paine kasvaa syvyyden mukana mutta yhtä paljon ylä- ja alapinnalla."
+        },
+        {
+          "text": "Noste on aina yhtä suuri kuin esineen paino.",
+          "true": false,
+          "feedback": "Epätosi: noste on yhtä suuri kuin paino vain, kun esine on levossa nesteessä tai kelluu. Uppoavalla esineellä noste on painoa pienempi ja nousevalla suurempi."
+        },
+        {
+          "text": "Esineeseen kohdistuu noste myös silloin, kun se uppoaa.",
+          "true": true,
+          "feedback": "Tosi: uppoavaankin esineeseen kohdistuu noste, mutta se on painoa pienempi. Siksi esine tuntuu vedessä kevyemmältä kuin ilmassa."
+        }
+      ]
+    },
+    {
+      "id": "fy4-17-L1-08",
+      "level": 1,
+      "text": "Kappaleen tilavuus on $2{,}00\\,\\text{dm}^3$, ja se kelluu vedessä niin, että tasan puolet tilavuudesta on veden alla.\n\nOppilas laski nosteen näin: \"Noste on syrjäytetyn veden paino, joten $F_\\text{noste} = \\rho V g = 19{,}6\\,\\text{N}$.\"\n\nEtsi oppilaan ajatusvirhe ja laske noste oikein. Vastauslaatikkoon tulee oikea noste.",
+      "kind": [
+        "error"
+      ],
+      "answer": 9.81,
+      "unit": "N",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    }
+  ],
+  "level2": [
+    {
+      "id": "fy4-17-L2-01",
+      "level": 2,
+      "core": true,
+      "text": "Puupalikan tiheys on $600\\,\\text{kg/m}^3$ ja tilavuus $3{,}00\\,\\text{dm}^3$. Palikka kelluu levossa vedessä. Piirrä palikan voimakuvio. Kuinka suuri tilavuus palikasta on veden alla? Vastaa kuutiodesimetreinä.",
+      "answer": 1.8,
+      "unit": "dm³",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L2-02",
+      "level": 2,
+      "text": "Jäälautan jään tiheys on $917\\,\\text{kg/m}^3$ (MAFY, $0^\\circ\\text{C}$), ja lautta kelluu makeassa vedessä. Piirrä lautan voimakuvio. Kuinka monta prosenttia lautan tilavuudesta on veden pinnan yläpuolella?",
+      "answer": 8.299999999999997,
+      "unit": "%",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L2-03",
+      "level": 2,
+      "text": "Rahtilaiva kelluu merivedessä. Laivan massa lasteineen on $5{,}00 \\cdot 10^3$ tonnia. Meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$ (MAFY). Piirrä laivan voimakuvio. Kuinka suuren vesitilavuuden laiva syrjäyttää? Vastaa kuutiometreinä.",
+      "answer": 4901.9607843137255,
+      "unit": "m³",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L2-04",
+      "level": 2,
+      "text": "Jousivaa'asta riippuvaa metallikappaletta lasketaan hitaasti veteen. Kuvaajassa on vaa'an lukema $T$ sen mukaan, kuinka syvällä kappaleen alapinta on veden pinnan alapuolella. Pisteet ovat esimerkkiaineistoa.\n\nLue kuvaajasta kappaleen paino ja nosteen suuruus, kun kappale on kokonaan veden alla. Laske kappaleen tiheys. Vastaa yksikössä $\\text{kg/m}^3$.",
+      "kind": [
+        "data",
+        "graph",
+        "model"
+      ],
+      "answer": 4000.0,
+      "unit": "kg/m³",
+      "tolerance": 0.03,
+      "fbd": "equations",
+      "figure": "fy4-17/ex-nosto-points"
+    },
+    {
+      "id": "fy4-17-L2-05",
+      "level": 2,
+      "text": "Suorakulmaisen proomun pohja on $6{,}00\\,\\text{m}$ leveä ja $20{,}0\\,\\text{m}$ pitkä, ja sen sivut ovat pystysuorat. Proomun massa lasteineen on $1{,}20 \\cdot 10^5\\,\\text{kg}$, ja se kelluu makeassa vedessä. Piirrä proomun voimakuvio. Kuinka syvällä proomun pohja on veden pinnan alapuolella?",
+      "answer": 1.0,
+      "unit": "m",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L2-06",
+      "level": 2,
+      "text": "Laiva siirtyy joesta mereen. Joessa vesi on makeaa ja meressä suolaista, jolloin meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$ eli hieman makeaa vettä suurempi. Laivan massa lasteineen ei muutu. Mitä laivan syvyydelle tapahtuu?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Laiva nousee hieman ylemmäs, koska se syrjäyttää pienemmän tilavuuden kannattaakseen saman painon",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Laiva painuu syvemmälle, koska suolainen vesi on painavampaa",
+          "feedback": "Suolaisen veden tiheys on suurempi, joten sama paino kannatetaan pienemmällä syrjäytetyllä tilavuudella. Noste on edelleen yhtä suuri kuin laivan paino, mutta laiva ei tarvitse yhtä syvää upotusta."
+        },
+        {
+          "text": "Laiva nousee hieman ylemmäs, koska se syrjäyttää pienemmän tilavuuden kannattaakseen saman painon",
+          "correct": true,
+          "feedback": "Oikein: noste on yhtä suuri kuin laivan paino, $\\rho V_\\text{syrj} g = G$. Kun tiheys $\\rho$ kasvaa ja paino pysyy samana, syrjäytetty tilavuus $V_\\text{syrj}$ pienenee."
+        },
+        {
+          "text": "Laivan syvyys ei muutu, koska laivan paino ei muutu",
+          "feedback": "Paino ei muutu, mutta noste riippuu myös nesteen tiheydestä. Samalla syrjäytetyllä tilavuudella merivesi antaisi suuremman nosteen kuin paino, joten laiva nousee, kunnes noste on taas painon suuruinen."
+        },
+        {
+          "text": "Laiva painuu syvemmälle, koska meressä aallot painavat sitä alas",
+          "feedback": "Tyynessäkin meressä laivan syvyys muuttuu tiheyden takia. Nosteen aiheuttaa nesteen paine, ja suurempi tiheys antaa saman nosteen pienemmällä upotuksella; aallot eivät ole tässä tehtävässä mukana."
+        }
+      ]
+    },
+    {
+      "id": "fy4-17-L2-07",
+      "level": 2,
+      "text": "Heliumpallon kuoren massa on $2{,}00\\,\\text{kg}$ ja pallon tilavuus $10{,}0\\,\\text{m}^3$. Heliumin tiheys on $0{,}179\\,\\text{kg/m}^3$ ja ilman tiheys $1{,}29\\,\\text{kg/m}^3$. Pallo leijuu paikallaan ilmassa, kun siihen on kiinnitetty kuorma. Piirrä pallon ja kuorman voimakuvio yhtenä kappaleena. Kuinka suuri kuorman massa on? Vastaa kilogrammoina.",
+      "answer": 9.11,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    }
+  ],
+  "level3": [
+    {
+      "id": "fy4-17-L3-01",
+      "level": 3,
+      "text": "Jäävuoren koko tilavuus on $1{,}00 \\cdot 10^5\\,\\text{m}^3$. Jään tiheys on $917\\,\\text{kg/m}^3$ ja meriveden tiheys $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$ (MAFY). Jäävuori kelluu levossa merivedessä. Piirrä jäävuoren voimakuvio. Kuinka suuri tilavuus jäävuoresta on veden pinnan yläpuolella? Vastaa kuutiometreinä.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": 10098.039215686273,
+      "unit": "m³",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L3-02",
+      "level": 3,
+      "text": "Lammessa kelluu vene, jossa on kivi. Kiven massa on $2{,}00\\,\\text{kg}$ ja tiheys $2{,}50 \\cdot 10^3\\,\\text{kg/m}^3$. Kivi heitetään veneestä veteen, ja se uppoaa pohjaan. Veden tiheys on $1000\\,\\text{kg/m}^3$. Piirrä veneen ja kiven yhteinen voimakuvio ennen heittoa. Kuinka paljon veneen ja kiven yhteensä syrjäyttämän veden tilavuus pienenee? Vastaa kuutiodesimetreinä.",
+      "kind": [
+        "reasoning",
+        "model"
+      ],
+      "answer": 1.2000000000000002,
+      "unit": "dm³",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L3-03",
+      "level": 3,
+      "text": "Lautta tehdään kahdeksasta männynrungosta. Kunkin rungon tilavuus on $0{,}150\\,\\text{m}^3$ ja tiheys $520\\,\\text{kg/m}^3$. Lautta kelluu makeassa vedessä. Piirrä lautan voimakuvio, kun lautta on juuri ja juuri kokonaan veden alla kuormattuna. Kuinka suuri massa lautalle voidaan lastata? Vastaa kilogrammoina.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": 576.0,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L3-04",
+      "level": 3,
+      "text": "Kuution sivu on $0{,}200\\,\\text{m}$, ja se on kokonaan veden alla niin, että yläpinta on $0{,}150\\,\\text{m}$ syvyydessä. Veden paine $p = p_0 + \\rho g h$ kohdistuu kuution jokaiseen pintaan kohtisuoraan. Sivupintojen voimat kumoavat toisensa. Laske ylä- ja alapinnan paine-eron aiheuttama voima, joka työntää kuutiota ylöspäin. Vastaa newtoneina.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": 78.48000000000002,
+      "unit": "N",
+      "tolerance": 0.02
+    },
+    {
+      "id": "fy4-17-L3-05",
+      "level": 3,
+      "text": "Puupallon tiheys on $600\\,\\text{kg/m}^3$. Pallo pidetään syvällä veden alla ja vapautetaan levosta. Piirrä pallon voimakuvio heti vapautuksen jälkeen. Mikä on pallon kiihtyvyys heti vapautuksen jälkeen? Nesteen vastus ja ympäröivän veden liike jätetään huomiotta. Vastaa yksikössä $\\text{m/s}^2$.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": 6.540000000000001,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    }
+  ]
+}

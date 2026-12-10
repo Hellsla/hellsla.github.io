@@ -1,0 +1,240 @@
+[
+  {
+    "expr": "(() => { const S=window.simState; return S.aine===650 && S.neste===1000 && S.V===1 && S.tila==='vapaa' && S.syvyys===0 && S.running===false && S.t===0 && S.v===0 && S.FnS===null && S.VsS===null ? 1 : 0 })()",
+    "expected": 1,
+    "tol": 0,
+    "note": "on load: birch cube of 1,0 dm³ in water, free, at the surface, at rest, no settled values yet"
+  },
+  {
+    "expr": "(() => { const L=[...document.querySelectorAll('#sim-root select')].map(s=>[...s.options].map(o=>o.value).join(',')); const R=document.querySelectorAll('#sim-root input[type=range]'); return L.length===5 && L[0]==='450,650,917,2700,7800' && L[1]==='1000,1020,13530' && L[2]==='0.5,1,2' && L[3]==='vapaa,pito' && L[4]==='0.25,0.5,2' && R.length===1 && R[0].min==='0' && R[0].max==='30' ? 1 : 0 })()",
+    "expected": 1,
+    "tol": 0,
+    "note": "selects: material, liquid, volume, held or free, speed; one depth slider 0–30 cm"
+  },
+  {
+    "expr": "(() => { const b=[...document.querySelectorAll('#sim-root button')].map(x=>x.textContent); const k=[...document.getElementById('sim-root').children].map(e=>e.tagName==='CANVAS'?'canvas':e.className); return b[0]==='Käynnistä' && b[1]==='Alusta' && k.indexOf('canvas')<k.indexOf('controls') && k.indexOf('controls')<k.indexOf('readout') ? 1 : 0 })()",
+    "expected": 1,
+    "tol": 0,
+    "note": "main button first; DOM order canvas, controls, readout"
+  },
+  {
+    "expr": "(() => { const n=document.querySelectorAll('#sim-root p.note'); return !document.querySelector('#sim-root details') && n.length===1 && n[0].textContent.trim().split(/\\s+/).length<=15 ? 1 : 0 })()",
+    "expected": 1,
+    "tol": 0,
+    "note": "no Lisätietoja box; one legend line of at most 15 words"
+  },
+  {
+    "expr": "(() => { const P=window.simAdapter && window.simAdapter.params; return P && Object.keys(P).sort().join(',')==='V,aine,neste,syvyys,tila' && P.V.unit==='dm³' && P.aine.unit==='kg/m³' && P.syvyys.unit==='cm' ? 1 : 0 })()",
+    "expected": 1,
+    "tol": 0,
+    "note": "adapter declares aine (kg/m³), neste (kg/m³), V (dm³), tila and syvyys (cm)"
+  },
+  {
+    "expr": "(() => { const c=document.querySelector('#sim-root canvas'); const n=document.getElementById('sim-root').clientWidth<500; return c.width===600 && (n ? c.height>400 : c.height===400) ? 1 : 0; })()",
+    "expected": 1,
+    "tol": 0,
+    "note": "canvas is 600 wide: 400 tall on a wide screen, taller (panels stacked) when the sim box is under 500 px"
+  },
+  {
+    "setup": "const R=document.querySelector('#sim-root input[type=range]'); R.value='12'; R.dispatchEvent(new Event('input',{bubbles:true}));",
+    "expr": "new Promise((r) => setTimeout(() => { const s=document.querySelector('#sim-root input[type=range]').parentElement.querySelector('span').textContent; r(/Syvyys/.test(s) && /12/.test(s) && /cm/.test(s) && window.simState.syvyys===12 ? 1 : 0); }, 250))",
+    "expected": 1,
+    "tol": 0,
+    "note": "the depth slider's label shows its value in LaTeX: Syvyys 12 cm"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'7800'); I(L[1],'1000'); I(L[2],'1'); I(L[3],'pito'); I(R,'15');",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.G), 250))",
+    "expected": 76.518,
+    "tol": 0.01,
+    "note": "G = ρ V g = 7800 · 1,0·10⁻³ · 9,81 = 76,5 N (steel, 1,0 dm³)"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.Fn), 250))",
+    "expected": 9.81,
+    "tol": 0.01,
+    "note": "fully submerged 1,0 dm³ in water: F_noste = ρ_neste V g = 9,81 N, steel"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.Vs), 250))",
+    "expected": 1.0,
+    "tol": 0.01,
+    "note": "fully submerged: V_syrj = V = 1,0 dm³"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.frac), 250))",
+    "expected": 100,
+    "tol": 0.01,
+    "note": "fully submerged: 100 % of the volume is under the surface"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.Fp), 250))",
+    "expected": 66.708,
+    "tol": 0.01,
+    "note": "held steel: F_p = G − F_noste = 66,7 N up"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.sumF), 250))",
+    "expected": 0,
+    "tol": 0.01,
+    "note": "a held cube is at rest: ΣF = 0"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.FpS), 250))",
+    "expected": 66.708,
+    "tol": 0.01,
+    "note": "a held cube is settled at once: the settled values are given"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'450'); I(L[1],'1000'); I(L[2],'1'); I(L[3],'pito'); I(R,'15');",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.Fn), 250))",
+    "expected": 9.81,
+    "tol": 0.01,
+    "note": "fully submerged pine, 1,0 dm³ in water: the same F_noste as for steel"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.Fp), 250))",
+    "expected": -5.3955,
+    "tol": 0.01,
+    "note": "held pine: F_p = G − F_noste = −5,40 N, the rod pushes down"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'450'); I(L[1],'1020'); I(L[2],'1'); I(L[3],'pito'); I(R,'15');",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.Fn), 250))",
+    "expected": 10.006,
+    "tol": 0.01,
+    "note": "sea water 1020 kg/m³: F_noste = 1020 · 1,0·10⁻³ · 9,81 = 10,0 N"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'7800'); I(L[1],'13530'); I(L[2],'1'); I(L[3],'pito'); I(R,'15');",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.Fn), 250))",
+    "expected": 132.73,
+    "tol": 0.01,
+    "note": "mercury 13530 kg/m³: F_noste = 13530 · 1,0·10⁻³ · 9,81 = 133 N"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'2700'); I(L[1],'1000'); I(L[2],'2'); I(L[3],'pito'); I(R,'20');",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.Fn), 250))",
+    "expected": 19.62,
+    "tol": 0.01,
+    "note": "V = 2,0 dm³ fully submerged in water: F_noste = 19,6 N"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.G), 250))",
+    "expected": 52.974,
+    "tol": 0.01,
+    "note": "G = 2700 · 2,0·10⁻³ · 9,81 = 53,0 N (aluminium, 2,0 dm³)"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'2700'); I(L[1],'1000'); I(L[2],'1'); I(L[3],'pito'); I(R,'5');",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.Vs), 250))",
+    "expected": 0.5,
+    "tol": 0.01,
+    "note": "held with the lower face 5 cm under the surface: the cube (side 10 cm) is half submerged, V_syrj = 0,50 dm³"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.Fn), 250))",
+    "expected": 4.905,
+    "tol": 0.01,
+    "note": "half submerged in water: F_noste = 4,905 N"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'2700'); I(L[1],'1000'); I(L[2],'1'); I(L[3],'pito'); I(R,'0');",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.Fn), 250))",
+    "expected": 0,
+    "tol": 0.01,
+    "note": "lower face at the surface: nothing is submerged, F_noste = 0"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'450'); I(L[1],'1000'); I(L[2],'1'); I(L[3],'vapaa'); I(R,'0'); I(L[4],'2'); document.querySelector('#sim-root button').click();",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.fracS : null), 4500))",
+    "expected": 45.0,
+    "tol": 0.0005,
+    "note": "pine (450 kg/m³) released in water: floats with 45 % of its volume below the surface"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.VsS), 250))",
+    "expected": 0.45,
+    "tol": 0.0005,
+    "note": "V_syrj = 0,45 dm³ = ρ_kappale V/ρ_neste"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.FnS/window.simState.G), 250))",
+    "expected": 1.0,
+    "tol": 0.0005,
+    "note": "floating at rest: F_noste = G"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.sumF), 50))",
+    "expected": 0,
+    "tol": 0.01,
+    "note": "floating at rest: ΣF = 0"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'917'); I(L[1],'1000'); I(L[2],'1'); I(L[3],'vapaa'); I(R,'0'); I(L[4],'2'); document.querySelector('#sim-root button').click();",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.fracS : null), 4500))",
+    "expected": 91.7,
+    "tol": 0.0005,
+    "note": "ice (917 kg/m³) in water: 91,7 % below the surface"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'917'); I(L[1],'1020'); I(L[2],'1'); I(L[3],'vapaa'); I(R,'0'); I(L[4],'2'); document.querySelector('#sim-root button').click();",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.fracS : null), 4500))",
+    "expected": 89.902,
+    "tol": 0.0005,
+    "note": "ice in sea water (1020 kg/m³): 89,9 % below the surface"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'450'); I(L[1],'1000'); I(L[2],'2'); I(L[3],'vapaa'); I(R,'0'); I(L[4],'2'); document.querySelector('#sim-root button').click();",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.fracS : null), 4500))",
+    "expected": 45.0,
+    "tol": 0.0005,
+    "note": "the share does not depend on the volume: pine, 2,0 dm³, 45 %"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'7800'); I(L[1],'13530'); I(L[2],'1'); I(L[3],'vapaa'); I(R,'0'); I(L[4],'2'); document.querySelector('#sim-root button').click();",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.fracS : null), 4500))",
+    "expected": 57.65,
+    "tol": 0.0005,
+    "note": "steel (7800 kg/m³) floats in mercury: 57,6 % below the surface"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'7800'); I(L[1],'1000'); I(L[2],'1'); I(L[3],'vapaa'); I(R,'0'); I(L[4],'2'); document.querySelector('#sim-root button').click();",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.NS : null), 4500))",
+    "expected": 66.708,
+    "tol": 0.01,
+    "note": "steel sinks in water and rests on the bottom: N = G − F_noste = 66,7 N"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.FnS), 250))",
+    "expected": 9.81,
+    "tol": 0.01,
+    "note": "on the bottom the steel cube is fully submerged: F_noste = 9,81 N"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.y), 50))",
+    "expected": 32.0,
+    "tol": 0.01,
+    "note": "the cube rests on the bottom: its lower face is 32 cm under the surface"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'450'); I(L[1],'1000'); I(L[2],'1'); I(L[3],'vapaa'); I(R,'20'); I(L[4],'2'); document.querySelector('#sim-root button').click();",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.done ? window.simState.fracS : null), 4500))",
+    "expected": 45.0,
+    "tol": 0.0005,
+    "note": "pine released from 20 cm depth rises to the surface and floats: 45 %"
+  },
+  {
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.NS), 50))",
+    "expected": 0,
+    "tol": 0.01,
+    "note": "a floating cube needs no support from the bottom: N = 0"
+  },
+  {
+    "setup": "const L=[...document.querySelectorAll('#sim-root select')]; const R=document.querySelector('#sim-root input[type=range]'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(L[0],'450'); I(L[1],'1000'); I(L[2],'1'); I(L[3],'vapaa'); I(R,'0'); I(L[4],'2');",
+    "expr": "new Promise((r) => setTimeout(() => r(window.simState.FnS === null && window.simState.t === 0 && window.simState.v === 0 ? 1 : 0), 250))",
+    "expected": 1,
+    "tol": 0,
+    "note": "changing a control resets the run and clears the settled values"
+  }
+]
