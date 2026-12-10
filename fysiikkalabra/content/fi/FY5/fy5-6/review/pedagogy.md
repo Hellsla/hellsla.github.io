@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8fed20fdbb49032b
+CONTENT-HASH: 59663a6582bcf7db
 
 ## Blocking
 None.
@@ -8,8 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta: one word in the cannon paragraph of lesson.md, "suurempi" -> "hieman suurempi" (figures only teacher-approved, unchanged).
-- The change repairs a misconception risk: without "hieman" the sentence implied that any greater speed gives an ellipse, but a much greater speed gives an escape orbit. With "hieman" the claim is true and the sentence matches the lower-speed branch, which says "paljon liian pieni" for the Maa-hit case.
-- Finnish is correct and the reading level is unchanged; no number, symbol or unit touched.
-- The change does not disclose any prediction or opening-question answer, and it does not clash with the cannon experiments or the slot's scope (Kepler's laws and escape velocity are outside it). A student is not led to expect more than the lesson shows.
-- Earlier PASS for the rest of the lesson holds; nothing else in the diff.
+- Full review (fi). New picture options in Kertaus (net force direction) and Ennuste 1 (orbit paths): each option is one recognisable picture (arrow towards, along, away, none; path down, smaller circle, ellipse, stays still), uncluttered, shapes not colour alone, legible at 390 px (Ennuste 1 captures opened).
+- Pictures show the option as the text states it, with no verdict; the ellipse option adds nothing beyond its text, so no premature disclosure; option feedback still repairs each misconception.
+- Ennuste 1 experiment can refute each wrong option (7,00 / 7,60 / 8,00 km/s runs show impact, 155 km minimum, ellipse).
+- Learning path, slot goals, activities fit topic, workload one lesson, staged example, exit ticket and Tarkista checks unchanged and sound; Ennusta 3 and 2 stay text options.
+- Language read: no problem found.

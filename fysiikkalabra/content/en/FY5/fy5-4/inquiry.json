@@ -404,24 +404,29 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Concept",
       "prompt": "A child sits on a roundabout that turns steadily. In which direction does the sum of the forces on the child point?",
       "choices": [
         {
           "text": "Towards the centre of the roundabout.",
+          "figure": "fy5-4/opt-in",
           "correct": true,
           "feedback": "Correct. The child is in uniform circular motion, so he has a centripetal acceleration towards the centre. By Newton's second law the sum of the forces points in the same direction."
         },
         {
           "text": "In the direction of the velocity of the child, so that the motion continues.",
+          "figure": "fy5-4/opt-tan",
           "feedback": "Motion does not need a force in the direction of the velocity to continue. The speed is constant, so there is no acceleration along the velocity. The direction of the velocity changes, and that takes a sum of forces pointing to the centre."
         },
         {
           "text": "Away from the centre, because the child is pressed outwards.",
+          "figure": "fy5-4/opt-out",
           "feedback": "The body of the child tends to continue straight on, and that is why it feels as if he were pressed outwards. The seat and the support, however, push him inwards, and the sum of the forces points towards the centre."
         },
         {
           "text": "The sum is zero, because the speed does not change.",
+          "figure": "fy5-4/opt-zero",
           "feedback": "The speed does not change, but the direction of the velocity does, so the child has an acceleration. Then the sum of the forces cannot be zero: it points towards the centre."
         }
       ]

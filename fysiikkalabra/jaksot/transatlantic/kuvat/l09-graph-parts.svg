@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 395" role="presentation" focusable="false"><title>A line graph of temperature against time with labelled axes and a smooth curve</title>
-<rect x="0" y="0" width="640" height="395" fill="#fffdf8"/>
+
 <path d="M90 60V305H600" stroke="#012169" stroke-width="3" fill="none"/>
 <path d="M90.0 305V314" stroke="#012169" stroke-width="3"/>
 <foreignObject x="65.0" y="317" width="50" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$0$</div></foreignObject>

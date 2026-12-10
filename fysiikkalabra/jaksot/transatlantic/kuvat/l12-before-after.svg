@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="presentation" focusable="false"><title>Two before-and-after comparisons of five readings each: a change larger than the spread, and a change smaller than the spread</title>
-<rect width="640" height="560" fill="#fffdf8"/>
+
 <foreignObject x="10" y="10" width="620" height="36"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:25px;text-align:center;white-space:nowrap;font-weight:700">$\text{A: the change is larger than the spread}$</div></foreignObject>
 <path d="M438.0 85H582.0" stroke="#012169" stroke-width="3"/>
 <path d="M438.0 76V94" stroke="#012169" stroke-width="3"/>
