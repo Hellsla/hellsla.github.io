@@ -267,7 +267,12 @@
   {
    "type": "kappale",
    "id": "power-2",
-   "text": "Here $U$ is the voltage in volts, $I$ the current in amperes, $P$ the power in watts and $t$ the time. One watt-hour is $1\\,\\text{Wh}=3600\\,\\text{J}$ and $1\\,\\text{kWh}=1000\\,\\text{Wh}$. Example: a fan of $150\\,\\text{W}$ that runs for $10\\,\\text{h}$ uses $E=150\\,\\text{W}\\cdot10\\,\\text{h}=1500\\,\\text{Wh}=1.5\\,\\text{kWh}$."
+   "text": "Here $U$ is the voltage in volts, $I$ the current in amperes, $P$ the power in watts and $t$ the time. One watt-hour is $1\\,\\text{Wh}=3600\\,\\text{J}$ and $1\\,\\text{kWh}=1000\\,\\text{Wh}$. Example: a fan of $150\\,\\text{W}$ that runs for $10\\,\\text{h}$ uses the energy below."
+  },
+  {
+   "type": "kappale",
+   "id": "power-3",
+   "text": "$$\\begin{aligned}E&=Pt\\\\&=150\\,\\text{W}\\cdot10\\,\\text{h}\\\\&=1.5\\,\\text{kWh}\\end{aligned}$$"
   },
   {
    "type": "teksti",
@@ -763,7 +768,12 @@
   {
    "type": "kappale",
    "id": "weight-2",
-   "text": "The weight $W$ of the mass $m=0.100\\,\\text{kg}$ is $W=0.100\\,\\text{kg}\\cdot9.81\\,\\text{m/s}^2=0.981\\,\\text{N}\\approx0.98\\,\\text{N}$, so the joints must carry about $1\\,\\text{N}$."
+   "text": "The weight $W$ of the mass $m=0.100\\,\\text{kg}$ follows, with the MAFY value of $g$. The joints must carry about $1\\,\\text{N}$."
+  },
+  {
+   "type": "kappale",
+   "id": "weight-3",
+   "text": "$$\\begin{aligned}W&=mg\\\\&=0.100\\,\\text{kg}\\cdot9.81\\,\\text{m/s}^2\\\\&=0.98\\,\\text{N}\\end{aligned}$$"
   },
   {
    "type": "lista",
@@ -1086,6 +1096,7 @@
     "power-f1",
     "power-f2",
     "power-2",
+    "power-3",
     "budget",
     "fig-budget",
     "risk",
@@ -1123,6 +1134,7 @@
     "challenge-criteria",
     "weight-f",
     "weight-2",
+    "weight-3",
     "challenge-steps"
    ]
   },

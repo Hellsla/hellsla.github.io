@@ -104,7 +104,10 @@ $$P=UI$$
 $$E=Pt$$
 
 ## [kappale] power-2: 
-Here $U$ is the voltage in volts, $I$ the current in amperes, $P$ the power in watts and $t$ the time. One watt-hour is $1\,\text{Wh}=3600\,\text{J}$ and $1\,\text{kWh}=1000\,\text{Wh}$. Example: a fan of $150\,\text{W}$ that runs for $10\,\text{h}$ uses $E=150\,\text{W}\cdot10\,\text{h}=1500\,\text{Wh}=1.5\,\text{kWh}$.
+Here $U$ is the voltage in volts, $I$ the current in amperes, $P$ the power in watts and $t$ the time. One watt-hour is $1\,\text{Wh}=3600\,\text{J}$ and $1\,\text{kWh}=1000\,\text{Wh}$. Example: a fan of $150\,\text{W}$ that runs for $10\,\text{h}$ uses the energy below.
+
+## [kappale] power-3: 
+$$\begin{aligned}E&=Pt\\&=150\,\text{W}\cdot10\,\text{h}\\&=1.5\,\text{kWh}\end{aligned}$$
 
 ## [teksti] budget: An energy budget
 An energy budget shares the energy of the battery between the systems. First divide the energy by the trip time: this is the greatest average power. Then keep a reserve. In the example of today the battery holds $36\,\text{kWh}$ and the trip takes $60\,\text{h}$, so the greatest average power is $600\,\text{W}$. With a reserve of $10\,\%$ the budget is $540\,\text{W}$. Figure 2 shows this against what the systems need. The numbers of the example spacecraft are made up for practice. They are not Apollo data.
@@ -300,7 +303,10 @@ _Read this before you build._
 $$W=mg$$
 
 ## [kappale] weight-2: 
-The weight $W$ of the mass $m=0.100\,\text{kg}$ is $W=0.100\,\text{kg}\cdot9.81\,\text{m/s}^2=0.981\,\text{N}\approx0.98\,\text{N}$, so the joints must carry about $1\,\text{N}$.
+The weight $W$ of the mass $m=0.100\,\text{kg}$ follows, with the MAFY value of $g$. The joints must carry about $1\,\text{N}$.
+
+## [kappale] weight-3: 
+$$\begin{aligned}W&=mg\\&=0.100\,\text{kg}\cdot9.81\,\text{m/s}^2\\&=0.98\,\text{N}\end{aligned}$$
 
 ## [lista] challenge-steps: Challenge steps
 _The challenge is capped at $20\,\text{min}$. A model that fails is useful, because it tells you what to change._
