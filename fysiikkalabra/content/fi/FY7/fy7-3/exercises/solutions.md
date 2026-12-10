@@ -76,7 +76,7 @@
 ## fy7-3-L1-09
 **Kysytty:** magneettivuon tiheyden $B$ suuruusluokka käämin sisällä teslaa.
 **Periaate:** Pitkän käämin sisällä kenttä on lähes homogeeninen, ja sen suuruus on $B = \mu_0 \tfrac{N I}{l}$. Suuruusluokkaa arvioidessa riittää, että kerroin ja kymmenpotenssi ovat oikein: kerroin alle noin $3$ jää samaan kymmenpotenssiin, yli noin $3$ siirtää seuraavaan.
-**Mallivastaus:**
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkalla laskulla.
 
 **Oletukset.** Kierrosluku $N = 500$, pituus $l = 0{,}25\,\text{m}$ ja virta $I = 2{,}0\,\text{A}$ ovat annettuja; $\mu_0 = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$ on oppitunnin arvo. Käämi on pitkä paksuuteensa verrattuna, joten kaava pätee käämin sisällä.
 
@@ -84,7 +84,7 @@
 
 **Arvio päässä.** $\mu_0 \approx 1 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$ ja $\dfrac{N I}{l} = \dfrac{500 \cdot 2\,\text{A}}{0{,}25\,\text{m}} = 4000\,\tfrac{\text{A}}{\text{m}}$ antavat $B \approx 4 \cdot 10^{-3}\,\text{T}$, siis noin $10^{-3}\ldots10^{-2}\,\text{T}$; tarkka lasku ratkaisee.
 
-**Tarkempi lasku.** $B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{500 \cdot 2{,}0\,\text{A}}{0{,}25\,\text{m}} = 5{,}0 \cdot 10^{-3}\,\text{T}$. Kerroin $5{,}0$ on yli $3$, joten suuruusluokka on $10^{-2}\,\text{T}$.
+**Tarkempi lasku.** $B = \dfrac{\mu_0 \cdot 1000\,\text{A}}{0{,}25\,\text{m}}$, eli $B \approx 5{,}0 \cdot 10^{-3}\,\text{T}$. Kerroin $5{,}0$ on yli $3$, joten suuruusluokka on $10^{-2}\,\text{T}$.
 
 **Vastaus:** $10^{-2}\,\text{T}$.
 

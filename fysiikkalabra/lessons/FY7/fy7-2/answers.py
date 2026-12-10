@@ -61,7 +61,8 @@ ref = r_of(m_e, 300, 1.0e-3)                            # 5,84e-2 m (R1: mantiss
 lo, hi = r_of(m_e, 300, 1.05e-3), r_of(m_e, 300, 0.95e-3)   # defensible B 0,95...1,05 mT: 5,6e-2 ... 6,1e-2 m (R2)
 assert decade(lo) == decade(ref) == decade(hi) == -1 and not 2.5 <= mant(ref) < 3.5
 # the wrong choices: mT as T -> 5,8e-5 m; mantissa 5,8 rounded down -> 10^-2; proton mass -> 2,5 m
-assert [decade(x) for x in (r_of(m_e, 300, 1.0), ref / 10 * 10 ** -0 * 1, r_of(mp, 300, 1.0e-3))] == [-4, -1, 0]
+assert [decade(x) for x in (r_of(m_e, 300, 1.0), r_of(mp, 300, 1.0e-3))] == [-4, 0] and mant(ref) >= 3   # 5,8e-5 m; 2,5 m; 5,8 rounds up
 # the wrong reasons: v = eU/m -> v = 5,3e13 m/s, r = U/B = 3,0e5 m
-assert abs(e * 300 / m_e * m_e / (e * 1.0e-3) - 3.0e5) < 1
+v_bad = e * 300 / m_e                                   # 5,3e13 m/s (above c)
+assert abs(m_e * v_bad / (e * 1.0e-3) - 3.0e5) < 1 and v_bad > 3.0e8
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

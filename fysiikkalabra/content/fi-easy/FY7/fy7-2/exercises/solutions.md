@@ -302,9 +302,9 @@ Muutosnopeudella $0{,}60\,\text{nT/s}$ kenttä muuttuu minuutissa enintään $0{
 
 **Kaava symbolein.** $v = \sqrt{\dfrac{2eU}{m}}$ ja $r = \dfrac{mv}{eB} = \dfrac{1}{B}\sqrt{\dfrac{2mU}{e}}$.
 
-**Arvio päässä.** $v \approx \sqrt{2 \cdot 1{,}6\cdot10^{-19} \cdot 300 : (9\cdot10^{-31})}\,\text{m/s} \approx 1\cdot10^{7}\,\text{m/s}$ ja $r \approx 9\cdot10^{-31} \cdot 10^{7} : (1{,}6\cdot10^{-19} \cdot 10^{-3})\,\text{m} \approx 6\cdot10^{-2}\,\text{m}$, siis noin $10^{-1}\,\text{m}$.
+**Arvio päässä.** Nyt $2eU \approx 10^{-16}\,\text{J}$ ja $v^2 \approx 10^{14}\,\text{m}^2/\text{s}^2$, joten $v \approx 10^{7}\,\text{m/s}$. Sitten $mv \approx 9\cdot10^{-24}$ ja $eB \approx 1{,}6\cdot10^{-22}$ (SI-yksiköin), joten $r \approx 0{,}06\,\text{m}$, siis noin $10^{-1}\,\text{m}$.
 
-**Tarkempi lasku.** $v = \sqrt{\dfrac{2 \cdot 1{,}602\cdot10^{-19}\,\text{C} \cdot 300\,\text{V}}{9{,}109\cdot10^{-31}\,\text{kg}}} = 1{,}027\cdot10^{7}\,\text{m/s}$ ja $r = \dfrac{9{,}109\cdot10^{-31}\,\text{kg} \cdot 1{,}027\cdot10^{7}\,\text{m/s}}{1{,}602\cdot10^{-19}\,\text{C} \cdot 1{,}0\cdot10^{-3}\,\text{T}} = 5{,}8\cdot10^{-2}\,\text{m}$. Luku $5{,}8$ on yli $3$, joten suuruusluokka on $10^{-1}\,\text{m}$.
+**Tarkempi lasku.** Vauhti on $v = \sqrt{\dfrac{9{,}612\cdot10^{-17}\,\text{J}}{9{,}109\cdot10^{-31}\,\text{kg}}}$, eli $v = 1{,}027\cdot10^{7}\,\text{m/s}$. Säde on $r = \dfrac{9{,}357\cdot10^{-24}\,\text{kg}\cdot\text{m/s}}{1{,}602\cdot10^{-22}\,\text{C}\cdot\text{T}}$, eli $r = 5{,}8\cdot10^{-2}\,\text{m}$, kun $mv = 9{,}357\cdot10^{-24}\,\text{kg}\cdot\text{m/s}$ ja $eB = 1{,}602\cdot10^{-22}\,\text{C}\cdot\text{T}$. Luku $5{,}8$ on yli $3$, joten suuruusluokka on $10^{-1}\,\text{m}$.
 
 **Vastaus:** $10^{-1}\,\text{m}$. Perustelu: $eU = \tfrac{1}{2}mv^2$ ja $r = mv : (eB)$, kun $B$ on tesloina.
 

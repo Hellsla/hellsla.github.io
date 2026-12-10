@@ -109,7 +109,7 @@
       "choices": [
         {
           "text": "$10^{-6}\\,\\text{T}$",
-          "feedback": "Virhe: kierrosten määrää ei ole jaettu käämin pituudella. Silloin kaavasta puuttuu $\\tfrac{N}{l}$, ja jää $B = \\mu_0 I = 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\cdot 2{,}0\\,\\text{A} \\approx 2{,}5 \\cdot 10^{-6}\\,\\text{T}$. Käämin kierrokset kasvattavat kenttää kertoimella $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
+          "feedback": "Virhe: kierrosten määrää ei ole jaettu käämin pituudella. Silloin kaavasta puuttuu $\\tfrac{N}{l}$, ja jää $B = \\mu_0 I \\approx 2{,}5 \\cdot 10^{-6}\\,\\text{T}$. Käämin kierrokset kasvattavat kenttää kertoimella $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
         },
         {
           "text": "$10^{-4}\\,\\text{T}$",
@@ -117,7 +117,7 @@
         },
         {
           "text": "$10^{-2}\\,\\text{T}$",
-          "feedback": "Oikein: kaava $B = \\mu_0 \\tfrac{N I}{l}$ antaa $B \\approx 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\cdot \\tfrac{500 \\cdot 2{,}0\\,\\text{A}}{0{,}25\\,\\text{m}} \\approx 5{,}0 \\cdot 10^{-3}\\,\\text{T}$. Kerroin $5{,}0$ on yli $3$, joten suuruusluokka on $10^{-2}\\,\\text{T}$.",
+          "feedback": "Oikein: kaava $B = \\mu_0 \\tfrac{N I}{l}$ antaa $B \\approx 5{,}0 \\cdot 10^{-3}\\,\\text{T}$. Kerroin $5{,}0$ on yli $3$, joten suuruusluokka on $10^{-2}\\,\\text{T}$.",
           "correct": true
         },
         {

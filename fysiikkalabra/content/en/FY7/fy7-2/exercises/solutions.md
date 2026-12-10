@@ -342,9 +342,9 @@ At the rate of change $0.60\,\text{nT/s}$ the field changes in a minute by at mo
 
 **Formula in symbols.** $v = \sqrt{\dfrac{2eU}{m}}$ and $r = \dfrac{mv}{eB} = \dfrac{1}{B}\sqrt{\dfrac{2mU}{e}}$.
 
-**Estimate in your head.** $v \approx \sqrt{2 \cdot 1.6\cdot10^{-19} \cdot 300 : (9\cdot10^{-31})}\,\text{m/s} \approx 1\cdot10^{7}\,\text{m/s}$ and $r \approx 9\cdot10^{-31} \cdot 10^{7} : (1.6\cdot10^{-19} \cdot 10^{-3})\,\text{m} \approx 6\cdot10^{-2}\,\text{m}$, so about $10^{-1}\,\text{m}$.
+**Estimate in your head.** Now $2eU \approx 10^{-16}\,\text{J}$ and $v^2 \approx 10^{14}\,\text{m}^2/\text{s}^2$, so $v \approx 10^{7}\,\text{m/s}$. Then $mv \approx 9\cdot10^{-24}$ and $eB \approx 1.6\cdot10^{-22}$ (in SI units), so $r \approx 0.06\,\text{m}$, about $10^{-1}\,\text{m}$.
 
-**Closer calculation.** $v = \sqrt{\dfrac{2 \cdot 1.602\cdot10^{-19}\,\text{C} \cdot 300\,\text{V}}{9.109\cdot10^{-31}\,\text{kg}}} = 1.027\cdot10^{7}\,\text{m/s}$ and $r = \dfrac{9.109\cdot10^{-31}\,\text{kg} \cdot 1.027\cdot10^{7}\,\text{m/s}}{1.602\cdot10^{-19}\,\text{C} \cdot 1.0\cdot10^{-3}\,\text{T}} = 5.8\cdot10^{-2}\,\text{m}$. The factor $5.8$ is above $3$, so the order of magnitude is $10^{-1}\,\text{m}$.
+**Closer calculation.** The speed is $v = \sqrt{\dfrac{9.612\cdot10^{-17}\,\text{J}}{9.109\cdot10^{-31}\,\text{kg}}}$, that is $v = 1.027\cdot10^{7}\,\text{m/s}$. The radius is $r = \dfrac{9.357\cdot10^{-24}\,\text{kg}\cdot\text{m/s}}{1.602\cdot10^{-22}\,\text{C}\cdot\text{T}}$, that is $r = 5.8\cdot10^{-2}\,\text{m}$, with $mv = 9.357\cdot10^{-24}\,\text{kg}\cdot\text{m/s}$ and $eB = 1.602\cdot10^{-22}\,\text{C}\cdot\text{T}$. The factor $5.8$ is above $3$, so the order of magnitude is $10^{-1}\,\text{m}$.
 
 **Answer:** $10^{-1}\,\text{m}$. Reasoning: $eU = \tfrac{1}{2}mv^2$ and $r = mv : (eB)$ with $B$ in teslas.
 

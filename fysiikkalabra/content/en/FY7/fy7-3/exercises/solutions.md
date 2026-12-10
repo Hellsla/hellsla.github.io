@@ -80,7 +80,7 @@ The direction of circulation does not depend on the material of the wire but on 
 ## fy7-3-L1-09
 **Asked:** the order of magnitude of the magnetic flux density $B$ inside the coil in tesla.
 **Principle:** Inside a long coil the field is nearly uniform, and its magnitude is $B = \mu_0 \tfrac{N I}{l}$. For an order of magnitude it is enough to get the factor and the power of ten right: a factor below about $3$ stays in the same power of ten, a factor above about $3$ moves to the next one.
-**Model answer:**
+**Model answer:** The estimate is made in your head first and then checked with an exact calculation.
 
 **Assumptions.** The number of turns $N = 500$, the length $l = 0.25\,\text{m}$ and the current $I = 2.0\,\text{A}$ are given; $\mu_0 = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$ is the lesson's value. The coil is long compared with its width, so the formula holds inside it.
 
@@ -88,7 +88,7 @@ The direction of circulation does not depend on the material of the wire but on 
 
 **Estimate in your head.** $\mu_0 \approx 1 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$ and $\dfrac{N I}{l} = \dfrac{500 \cdot 2\,\text{A}}{0.25\,\text{m}} = 4000\,\tfrac{\text{A}}{\text{m}}$ give $B \approx 4 \cdot 10^{-3}\,\text{T}$, so about $10^{-3}\ldots10^{-2}\,\text{T}$; the exact calculation decides.
 
-**Exact calculation.** $B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{500 \cdot 2.0\,\text{A}}{0.25\,\text{m}} = 5.0 \cdot 10^{-3}\,\text{T}$. The factor $5.0$ is above $3$, so the order of magnitude is $10^{-2}\,\text{T}$.
+**Exact calculation.** $B = \dfrac{\mu_0 \cdot 1000\,\text{A}}{0.25\,\text{m}}$, that is $B \approx 5.0 \cdot 10^{-3}\,\text{T}$. The factor $5.0$ is above $3$, so the order of magnitude is $10^{-2}\,\text{T}$.
 
 **Answer:** $10^{-2}\,\text{T}$.
 
