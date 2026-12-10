@@ -1,0 +1,10 @@
+# 71.10k — TSC Lesson 11 · Space Entrepreneurship (B 357); PR #1258
+
+Only `jaksot/transatlantic/lessons/lesson-11.json`, one drawn figure (`kuvat/l11-canvas.svg`) and this folder. No shared file, no `tyojono.md` edit.
+
+- Reviews (current page): `science.md` PASS, `pedagogy.md` PASS, `visual.md` PASS (round 2; round 1 in `round1/`: science PASS, pedagogy FAIL, visual FAIL). Fixes after round 1: raw `$n$`, `$p$`, `$np$` in the cost-table headers at 390 px (plain words now), Total row filled, pitch block shortened to what fits 12 min, rarer words and the "innovation" row removed, Exercise 6 says which lifetime is measured and which guessed, NASA wording matched to the source.
+- Checks: `jaksot.py` OK; `test_jaksot.py` OK; `test_notation.py` OK; `check_layout.py` OK at 360, 390, 768, 1024, 1280, 1920 (default, en, fi-easy). The TSC-specific page test `test_thermal_insulation.py` was not run locally. Screenshots `after-390-NN.png` (33) and `after-1280-NN.png` (19), all opened by all three reviewers in round 2.
+- Sources opened and read: three NASA pages (Technology Transfer and Spinoffs: more than 2,400 spin-offs since 1976; the Mars carbon dioxide technology and breweries; decorrelation stretch). All prices, lifetimes, masses and the canvas example are made-up examples, labelled so. No MAFY constant used (only E = Pt and sums). No source was reachable for "Finnish and American innovation cultures", so the page makes no claim and gives three questions for the students to ask.
+- Open minor points, not changed: the minute brackets in the activity lists can still split from their time at narrow widths (the non-breaking space does not bind across the KaTeX span; a shared-component matter); the figure's number badge sits tight against its label; forward references to Lessons 12 and 15 state course structure.
+- Images: drawn in the site palette; no names, logos, people, promises or data collection.
+- After the round 2 PASS two wording touches, suggested by the reviewers: "paintings in one ancient temple complex" (no dangling "other") and Exercise 5 says the school buys the sensors from the team.
