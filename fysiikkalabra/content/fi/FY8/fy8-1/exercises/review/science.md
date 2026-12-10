@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 30e34ca50690ea4b
-SCOPE: delta md-paragraphs,numbers,reflow,typography from c55461f4fa2a8ea8 base 64d4935
+CONTENT-HASH: 71e5a2e80bf99d92
+SCOPE: delta added-exercise from 30e34ca50690ea4b base 80871a5bf658
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md (L1-10, raja-aallonpituus) — the Kaava block goes from $f_0 = \tfrac{c}{\lambda_0}$ straight to $\lambda_0 = \tfrac{hc}{W}$. Add the row $\tfrac{hc}{\lambda_0} = W$ as the L2-01 block does.
-- exercises/solutions.md (L3-03) — the row $E = E_1 + k(f - f_1)$ uses a bare $E$ where the first row has $E_\text{k,max}$. Use one symbol.
-- Earlier polish items (the ±10 nm reading accuracy in L2-10, the source of 544 nm, the answers.py comment) are still open. They were not part of this change.
+- exercises/solutions.md (L2-11, Järkevyys) — "Todellinen auringonvalo sisältää kaikkia aallonpituuksia" could add that most of the 700 W/m² is visible and near-infrared light with photons of 1–3 eV, so the one-wavelength model does not shift the order of magnitude. Optional.
+- Earlier polish items (L1-10 Kaava row, the L3-03 symbol, the ±10 nm reading in L2-10, the source of 544 nm, the answers.py comment) are still open. They were not part of this change.
 
 ## Checked
-- Hash 30e34ca50690ea4b at the start and the end. The diff was read on disk with `git diff 64d4935`. Only solutions.md changed: the Kaava steps became aligned derivations, and some paragraphs were split. exercises.json and answers.py are unchanged.
-- Every new Kaava block starts from a basic law ($E = hf$, $c = f\lambda$, $hf = W + E_\text{k,max}$, $P = NE$, $I = N_\text{e}e$, $E_\text{k} = \tfrac{1}{2}mv^2$, $P = IA$, $E = Pt$). Each derives the same final formula as before, and each step is algebraically right.
-- L2-05: $U_\text{s} = \tfrac{h}{e}f - \tfrac{W}{e}$, so the slope is $\tfrac{h}{e}$. L2-07: the slope equals $h$ in eV/Hz, and $W = hf_0 = kf_0$. Both are right.
-- L3-04 and L3-05: the photon, electron and current relations are right, and $\eta$ and $I$ follow from them.
-- One script recomputed 13 answers with my own formulas. All of them match answers.py to five significant figures.
-- The split paragraphs keep every claim and number word for word.
+- Hash 71e5a2e80bf99d92 at the start and the end. The delta is only `fy8-1-L2-11`. The task uses E = hc/λ and P = NE, which the lesson teaches, so it is in scope.
+- Own recompute: E = 3,61·10⁻¹⁹ J (2,25 eV) and N = 1,94·10²¹ s⁻¹. The mantissa is 1,9 < 3, so the answer is 10²¹. The choice marked correct is right.
+- Defensible range: 600 W with 500 nm gives 1,51·10²¹ and 800 W with 600 nm gives 2,42·10²¹. Both round to 10²¹, the same as the reference estimate. The head estimate of 2·10²¹ also rounds to 10²¹.
+- Wrong choices: energy left in eV gives 700/2,25 = 3,1·10² (mantissa 3,1 ≥ 3, so 10³ ✓). Per cm² gives 1,94·10¹⁷ (10¹⁷ ✓). Using λ = 550·10⁻⁶ m gives 1,94·10²⁴ (10²⁴ ✓). Each feedback names its error correctly.
+- Reason feedbacks: the units argument (W·J against s⁻¹) is right, and so are the 3·10² and 1,9·10²¹ values.
+- The comparison "3 mmol fotoneja sekunnissa" is right: 1,94·10²¹/N_A = 3,2·10⁻³ mol.
+- The solution is complete: symbols first, conversions, substitution, rounding reason, and a range check.
+- The answers.py guard `_oom_fy8_1_L2_11` runs without an assertion error and matches my values.

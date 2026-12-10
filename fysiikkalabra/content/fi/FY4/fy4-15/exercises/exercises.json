@@ -286,6 +286,57 @@
       "answer": 1.6096,
       "unit": "",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy4-15-L2-11",
+      "level": 2,
+      "text": "Tuuli puhaltaa nopeudella $50\\,\\text{km/h}$. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$ (MAFY). Arvioi ensin päässä, minkä suuruusluokan teho on tuulessa yhden neliömetrin läpi virtaavalla ilmalla.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{W}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{1}\\,\\text{W}$",
+          "feedback": "Tämä syntyy, jos nopeus on kaavassa vain ensimmäisessä potenssissa: $\\tfrac{1}{2}\\rho A v \\approx 9\\,\\text{W}$. Teho kasvaa nopeuden kolmannen potenssin mukaan: kaksinkertainen nopeus tuo kahdeksankertaisen tehon."
+        },
+        {
+          "text": "$10^{2}\\,\\text{W}$",
+          "feedback": "Tämä syntyy, jos nopeus on kaavassa vain toisessa potenssissa: $\\tfrac{1}{2}\\rho A v^2 \\approx 125\\,\\text{N}$ on voima, ei teho. Sekunnissa neliömetrin läpi virtaa ilmaa $\\rho A v$, ja sen liike-energia tuo kolmannen potenssin."
+        },
+        {
+          "text": "$10^{3}\\,\\text{W}$",
+          "feedback": "Oikein: $v = 50\\,\\text{km/h} \\approx 13{,}9\\,\\text{m/s}$ ja $P \\approx 1{,}7\\cdot10^{3}\\,\\text{W}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\\,\\text{W}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{5}\\,\\text{W}$",
+          "feedback": "Tämä syntyy, jos nopeus $50$ sijoitetaan kaavaan kilometreinä tunnissa: $0{,}5 \\cdot 1{,}29 \\cdot 50^3 \\approx 8{,}1\\cdot10^{4}\\,\\text{W}$. Nopeus on muunnettava, $50\\,\\text{km/h} = 13{,}9\\,\\text{m/s}$, ja kolmas potenssi kasvattaa virheen $3{,}6^3 \\approx 47$-kertaiseksi."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Nopeus muunnetaan metreiksi sekunnissa ja teho lasketaan kaavalla $P = \\tfrac{1}{2}\\rho A v^3$.",
+          "feedback": "Oikein: $v \\approx 13{,}9\\,\\text{m/s}$ ja $P \\approx 1{,}7\\cdot10^{3}\\,\\text{W}$, joten suuruusluokka on $10^{3}\\,\\text{W}$.",
+          "correct": true
+        },
+        {
+          "text": "Nopeus $50\\,\\text{km/h}$ voidaan sijoittaa kaavaan sellaisenaan, koska muut suureet ovat jo SI-yksiköissä.",
+          "feedback": "Yksikkö ratkaisee: kaava vaatii nopeuden metreinä sekunnissa, $50\\,\\text{km/h} = 13{,}9\\,\\text{m/s}$. Kolmas potenssi voimistaa virheen: $3{,}6^3 \\approx 47$-kertainen tulos on $8{,}1\\cdot10^{4}\\,\\text{W}$."
+        },
+        {
+          "text": "Ilmavirran teho kasvaa nopeuden mukana, joten $P = \\tfrac{1}{2}\\rho A v$.",
+          "feedback": "Teho ei ole suoraan verrannollinen nopeuteen. Nopeampi tuuli tuo sekunnissa enemmän ilmaa ($\\rho A v$) ja jokaisella ilmakilolla on enemmän energiaa ($\\tfrac{1}{2}v^2$), joten $P \\propto v^3$. Suoraan verrannollinen kaava antaisi vain $9\\,\\text{W}$."
+        },
+        {
+          "text": "Teho on liike-energia $\\tfrac{1}{2}mv^2$, ja massaksi otetaan ilmamäärä $\\rho A$ neliömetrin kohdalla.",
+          "feedback": "$\\tfrac{1}{2}\\rho A v^2 \\approx 125\\,\\text{N}$ on voiman yksikköä, ei tehoa. Massa ei ole $\\rho A$ vaan sekunnissa neliömetrin läpi kulkeva massa $\\rho A v$, ja siksi teho on $\\tfrac{1}{2}\\rho A v^3 \\approx 1{,}7\\cdot10^{3}\\,\\text{W}$."
+        }
+      ]
     }
   ],
   "level3": [

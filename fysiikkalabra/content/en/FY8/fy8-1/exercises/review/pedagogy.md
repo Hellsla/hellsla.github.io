@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ae4830948b50fa41
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 9939aab4e79fce7e base 64d4935
+CONTENT-HASH: c7c89a79e98c5ad2
+SCOPE: delta added-exercise from ae4830948b50fa41 base 267855b7335a
 
 ## Blocking
 
 ## Polish
-- solutions.md fy8-1-L1-02, L1-03, L2-08, L2-09, L2-10 — Kaava still a one-line formula or prose (L2-08 holds a check sentence, not a formula); the aligned form is used elsewhere — give them the same step list, or leave as is where the formula is a single law.
-- The 8g edit also split long Principle/Model-answer/Reading-the-graph paragraphs into short ones (L1-06, L1-08, L2-05): good; earlier L2-10 polish still open.
+- solutions.md fy8-1-L2-11 — the lesson text (brief) shows E = hf; E = hc/lambda needs f = c/lambda from the prerequisites; add one line "f = c/lambda" to the Principle.
 
 ## Checked
-- Delta judged: Kaava steps only; the basic laws come first, then the derived formula, simplified symbolically before substitution; numbers, answers and tolerances untouched.
-- Each Kaava block is a single column of aligned steps (readable at 360 px; one relation per line), so the student sees where the formula comes from.
-- L2-05, L2-07, L3-04 and L3-05 chains (graph slope, then threshold, then efficiency) follow the order law, derived relation, substitution without a jump.
-- The earlier-passed content is unchanged.
+- Level 2 fits: wavelength to energy, then P/E, plus an order-of-magnitude rounding; not the worked example; new kind (estimate) in a set with data and graph tasks.
+- Everyday context (sunlight), data complete, question last.
+- Distractors each carry a real slip (eV not converted, cm2, nm to um); feedback numbers checked and consistent with the 3-rule.
+- Solution: symbols first, head estimate, then closer calculation, reasonableness; readable step by step.

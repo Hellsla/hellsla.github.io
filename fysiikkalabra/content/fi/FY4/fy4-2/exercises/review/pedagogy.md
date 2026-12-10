@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d6ab4d6907653724
+CONTENT-HASH: 29d577a00a4f375b
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked
-- L1-08 (error spotting): the student's velocity calculation and the depth line are now separate paragraphs; the question stays last and alone. Numbers and options unchanged; feedback still repairs the misconceptions.
-- L3-03 (polynomial): the fit, the sign convention ("Suunta ylöspäin on positiivinen") and the question are separate paragraphs; the data and the answer -1,76 m/s are unchanged.
-- No number, answer, tolerance or id changed. Finnish is correct. Captures not needed for a paragraph split.
+- L1-10: the changed feedback of 10^2 m now shows 35 m/s · 25 s ≈ 875 m, which checks and repairs the slip (speed read as distance) instead of a loose "350 m in 10 s".
+- Järkevyys: the unclear "lähin mahdollinen alaraja" is removed, as polished; the sentence now reads correctly.
+- Answer 10^3 m, choices and tolerance unchanged and consistent.

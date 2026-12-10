@@ -456,3 +456,31 @@ p &= \dfrac{E}{c} \\
 $$
 **Vastaus:** $2{,}7 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$, kaksi merkitsevää numeroa kuten luetuissa energioissa $-3{,}0\,\text{eV}$ ja $-8{,}0\,\text{eV}$ (tarkka laskettu arvo $2{,}67 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$ hyväksytään).
 **Järkevyys:** Fotonin aallonpituus on $\lambda = \dfrac{hc}{E} = \dfrac{1240\,\text{eV}\,\text{nm}}{5{,}0\,\text{eV}} \approx 248\,\text{nm}$ eli ultraviolettia. Vertailu: $500\,\text{nm}$:n fotonin liikemäärä on $1{,}3 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$, ja puolta lyhyemmän aallonpituuden fotonin liikemäärä on noin kaksinkertainen, $2{,}7 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$.
+
+## fy8-4-L1-11
+**Kysytty:** fotonin liikemäärän $p$ suuruusluokka yksikössä $\text{kg m/s}$.
+**Periaate:** Fotonin liikemäärä riippuu sen aallonpituudesta: $p = h/\lambda$. Mitä lyhyempi aallonpituus, sitä suurempi liikemäärä. Sama tulos saadaan energiasta, $p = E/c$.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Aallonpituus $\lambda = 550\,\text{nm}$ (annettu; vihreän valon väli $500\ldots600\,\text{nm}$). Planckin vakio $h = 6{,}626\cdot10^{-34}\,\text{J s}$ (MAFY). Muunnos $550\,\text{nm} = 550\cdot10^{-9}\,\text{m}$ ja $1\,\text{J s} = 1\,\text{kg m}^2/\text{s}$.
+
+**Kaava symbolein.** $p = \dfrac{h}{\lambda}$.
+
+**Arvio päässä.** $$\begin{aligned}
+p &\approx \dfrac{6{,}6\cdot10^{-34}}{5{,}5\cdot10^{-7}}\,\text{kg m/s} \\
+&= 1{,}2\cdot10^{-27}\,\text{kg m/s}
+\end{aligned}$$
+
+Siis noin $10^{-27}\,\text{kg m/s}$.
+
+**Tarkempi lasku.** $$\begin{aligned}
+p &= \dfrac{h}{\lambda} \\
+&= \dfrac{6{,}626\cdot10^{-34}\,\text{J s}}{550\cdot10^{-9}\,\text{m}} \\
+&= 1{,}2\cdot10^{-27}\,\text{kg m/s}
+\end{aligned}$$
+
+
+
+**Vastaus:** $10^{-27}\,\text{kg m/s}$. Perustelu: $p = h/\lambda$.
+
+**Järkevyys:** Aallonpituuksilla $500\ldots600\,\text{nm}$ liikemäärä on $1{,}1\ldots1{,}3\cdot10^{-27}\,\text{kg m/s}$, aina sama suuruusluokka $10^{-27}\,\text{kg m/s}$. Vertailu: $2\,\text{mg}$ painavan hyttysen liikemäärä nopeudella $1\,\text{m/s}$ on $2\cdot10^{-6}\,\text{kg m/s}$, joten fotonin liikemäärä on noin $10^{-21}$-osa siitä. Siksi valon liikemäärä huomataan vasta yksittäisissä ilmiöissä, kuten Comptonin ilmiössä.

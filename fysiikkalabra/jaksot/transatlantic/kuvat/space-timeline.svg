@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 492" role="presentation" focusable="false"><title>Timeline of seven events in space exploration from 1969 to 2022</title>
+<rect x="0" y="0" width="360" height="492" fill="#fffdf8"/>
+<path d="M84 22V470" stroke="#012169" stroke-width="3" fill="none"/>
+<text x="70" y="50" text-anchor="end" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="18" font-weight="700" fill="#012169">1969</text>
+<circle cx="84" cy="44" r="9" fill="#FCA5C7" stroke="#012169" stroke-width="3"/>
+<text x="104" y="41" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="17" font-weight="700" fill="#1f2933">Apollo 11</text>
+<text x="104" y="62" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="15" fill="#1f2933">First people land on the Moon</text>
+<text x="70" y="116" text-anchor="end" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="18" font-weight="700" fill="#012169">1972</text>
+<circle cx="84" cy="110" r="9" fill="#FCA5C7" stroke="#012169" stroke-width="3"/>
+<text x="104" y="107" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="17" font-weight="700" fill="#1f2933">Apollo 17</text>
+<text x="104" y="128" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="15" fill="#1f2933">Last Apollo mission to land</text>
+<text x="70" y="182" text-anchor="end" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="18" font-weight="700" fill="#012169">1990</text>
+<circle cx="84" cy="176" r="9" fill="#FCA5C7" stroke="#012169" stroke-width="3"/>
+<text x="104" y="173" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="17" font-weight="700" fill="#1f2933">Hubble</text>
+<text x="104" y="194" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="15" fill="#1f2933">Space telescope is launched</text>
+<text x="70" y="248" text-anchor="end" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="18" font-weight="700" fill="#012169">1998</text>
+<circle cx="84" cy="242" r="9" fill="#FCA5C7" stroke="#012169" stroke-width="3"/>
+<text x="104" y="239" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="17" font-weight="700" fill="#1f2933">Space station</text>
+<text x="104" y="260" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="15" fill="#1f2933">First piece is launched</text>
+<text x="70" y="314" text-anchor="end" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="18" font-weight="700" fill="#012169">2000</text>
+<circle cx="84" cy="308" r="9" fill="#FCA5C7" stroke="#012169" stroke-width="3"/>
+<text x="104" y="305" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="17" font-weight="700" fill="#1f2933">Space station</text>
+<text x="104" y="326" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="15" fill="#1f2933">People live there without a break</text>
+<text x="70" y="380" text-anchor="end" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="18" font-weight="700" fill="#012169">2021</text>
+<circle cx="84" cy="374" r="9" fill="#FCA5C7" stroke="#012169" stroke-width="3"/>
+<text x="104" y="371" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="17" font-weight="700" fill="#1f2933">Ingenuity</text>
+<text x="104" y="392" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="15" fill="#1f2933">First powered flight on Mars</text>
+<text x="70" y="446" text-anchor="end" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="18" font-weight="700" fill="#012169">2022</text>
+<circle cx="84" cy="440" r="9" fill="#FCA5C7" stroke="#012169" stroke-width="3"/>
+<text x="104" y="437" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="17" font-weight="700" fill="#1f2933">Artemis I</text>
+<text x="104" y="458" font-family="Lato,Work Sans,system-ui,sans-serif" font-size="15" fill="#1f2933">Uncrewed test flight to the Moon</text>
+</svg>
