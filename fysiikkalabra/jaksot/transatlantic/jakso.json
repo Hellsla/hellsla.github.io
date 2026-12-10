@@ -231,7 +231,7 @@
       "file": "transatlantic-flight-plan.html",
       "nav": "Flight Plan",
       "title": "Flight Plan",
-      "lead": "Sixteen lessons, each built around one question you can answer by the end of it. Lessons open here as they are finished. Reading your Book Club book is homework at home, separate from the 75-minute lessons.",
+      "lead": "Sixteen lessons, each built around one question you can answer by the end of it. Lessons open here as they are finished. Reading your Book Club book is homework, separate from the 75-minute lessons.",
       "blocks": [
         {
           "type": "kuva",
@@ -703,7 +703,7 @@
           "id": "load",
           "title": "How much reading is expected",
           "text": [
-            "The whole book belongs to the course, and you read it at home as homework. Reading is separate from the 75-minute lessons: in the lessons you do not read the book, you discuss it briefly and connect it to your project.",
+            "The whole book is part of the course, and you read it at home as homework. Reading is separate from the 75-minute lessons: in the lessons you do not read the book, you discuss it briefly and connect it to your project.",
             "Each milestone has one core reading section. Plan about 60 minutes of reading at home before that lesson, and read the rest of the book at home between the milestones, so that you follow the story as the course goes on. The discussion in the lesson is short: up to 15 minutes in lesson 4 and shorter in the later milestones, so that lesson time stays for building, testing and writing. Your teacher gives you the pages of each section once the editions are fixed."
           ]
         },
