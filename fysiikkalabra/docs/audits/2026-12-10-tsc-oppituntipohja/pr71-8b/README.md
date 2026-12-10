@@ -8,7 +8,7 @@ Kuvat: `lesson2-<leveys>-ylos-ennen/jalkeen.png` (ensimmäinen ruutu), `lesson2-
 
 | Lesson 2 | ennen | nyt |
 |---|---|---|
-| 390 px | 29 247 px | 21 700 px (−26 %) |
+| 390 px | 29 247 px | 21 540 px (−26 %) |
 | 1280 px | 18 213 px | 14 070 px (−23 %) |
 
 Sisältöä ei poistettu: sivun 753 tekstijonoa ovat samat ennen ja jälkeen (tarkistettu lohkojen tekstien monijoukkona; testi
