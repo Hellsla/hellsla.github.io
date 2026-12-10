@@ -339,10 +339,49 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "pitkittainen": longitudinal, "alueet": ranges, "sointi": timbre, "huojunta": beats,
+# --- Kuvavaihtoehdot (työjono 61.3): the figures of the picture options ---
+from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, SAND_LIGHT, GRAIN, IRON, METAL_EDGE, n
+from fbd import FORCE, VELOCITY, NET
+
+
+# Tehtävä L1-07: the frequency f heard while an ambulance approaches at a steady speed (t from 0 to 6 s); the same axes, the siren's own
+# frequency f0 is the level of the gridline. Options: rising, equal to f0, lower than f0, constant and higher than f0.
+def _pick_f(fid, label, fn):
+    f = Fig(fid, 250, label, width=400, size=26)
+    ax = Axes(f, (62, 214), (345, 22), x=(0, 6), y=(0, 1.5), xticks=[], yticks=[1.0], xlabel=r"t", ylabel=r"f",
+              yfmt=lambda v: r"f_0", origin_label=False)
+    ax.curve(fn, 0, 6, COLD, 4.5, 60)
+    return f.svg()
+
+
+_F_BASE = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika ja pystyakselilla kuultu taajuus f; sireenin oma taajuus f0 on merkitty ruudukon viivalla. "
+
+
+def pick_f_rise():
+    return _pick_f("fy514-pick-rise", _F_BASE + "Kuultu taajuus kasvaa tasaisesti: käyrä nousee f0:n tasolta ylöspäin.", lambda t: 1.0 + 0.07 * t)
+
+
+def pick_f_same():
+    return _pick_f("fy514-pick-same", _F_BASE + "Kuultu taajuus on koko ajan sama kuin f0: käyrä kulkee f0:n viivalla vaakasuorana.", lambda t: 1.0)
+
+
+def pick_f_lower():
+    return _pick_f("fy514-pick-lower", _F_BASE + "Kuultu taajuus on koko ajan vakio ja pienempi kuin f0: käyrä on vaakasuora f0:n alapuolella.", lambda t: 0.8)
+
+
+def pick_f_higher():
+    return _pick_f("fy514-pick-higher", _F_BASE + "Kuultu taajuus on koko ajan vakio ja suurempi kuin f0: käyrä on vaakasuora f0:n yläpuolella.", lambda t: 1.2)
+
+
+FIGURES = {"pick-rise": pick_f_rise, "pick-same": pick_f_same, "pick-lower": pick_f_lower, "pick-higher": pick_f_higher,
+           "hero": hero, "pitkittainen": longitudinal, "alueet": ranges, "sointi": timbre, "huojunta": beats,
            "doppler": doppler, "spektri-tehtava": spectrum_task, "huojunta-tehtava": beats_task}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "pick-rise": "safe: one option of task fy5-14-L1-07 (heard frequency rising), no verdict",
+    "pick-same": "safe: one option of task fy5-14-L1-07 (heard frequency equal to f0), no verdict",
+    "pick-lower": "safe: one option of task fy5-14-L1-07 (constant, lower than f0), no verdict",
+    "pick-higher": "safe: one option of task fy5-14-L1-07 (constant, higher than f0), no verdict",
     "pitkittainen": "reveals: sound is a longitudinal pressure wave, compressions λ apart, pressure maxima at compressions",
     "alueet": "reveals: infrasound below 20 Hz, hearing 20 Hz–20 kHz, ultrasound above 20 kHz, with examples",
     "sointi": "reveals: same fundamental, different overtones; a harmonic spectrum at multiples of 220 Hz",

@@ -85,18 +85,22 @@
       "choices": [
         {
           "text": "Higher and higher the closer the car is, because the distance to the listener keeps getting shorter.",
+          "figure": "fy5-14/pick-rise",
           "feedback": "This is a common misconception. The frequency heard depends on the speed of the car, not on its distance. When the speed is constant, the frequency heard is also constant. As the car approaches, the loudness of the sound grows, not the pitch."
         },
         {
           "text": "Exactly the siren's own frequency, because the motion of the car changes only the loudness of the sound.",
+          "figure": "fy5-14/pick-same",
           "feedback": "The siren vibrates all the time at the frequency $f_0$, but the listener meets the wavefronts more often, because the source moves after them. So the motion changes the frequency heard too, not only the loudness."
         },
         {
           "text": "Lower than the siren's own, because the motion of the car slows down the sound in air.",
+          "figure": "fy5-14/pick-lower",
           "feedback": "The speed of sound in air does not depend on the motion of the source. In front of an approaching source the wavelength becomes shorter, so the frequency heard is greater, not smaller."
         },
         {
           "text": "Constant and higher than the siren's own, because the wavefronts are bunched up in front.",
+          "figure": "fy5-14/pick-higher",
           "feedback": "Correct: the source moves after its own wavefronts, so the fronts are bunched up in front of it and the wavelength is shorter. The frequency heard $f = \\tfrac{v}{\\lambda}$ is therefore greater than $f_0$ and stays the same until the car passes the listener.",
           "correct": true
         }

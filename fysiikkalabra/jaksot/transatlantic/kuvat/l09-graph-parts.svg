@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 395" role="presentation" focusable="false"><title>A line graph of temperature against time with labelled axes and a smooth curve</title>
+
+<path d="M90 60V305H600" stroke="#012169" stroke-width="3" fill="none"/>
+<path d="M90.0 305V314" stroke="#012169" stroke-width="3"/>
+<foreignObject x="65.0" y="317" width="50" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$0$</div></foreignObject>
+<path d="M190.0 305V314" stroke="#012169" stroke-width="3"/>
+<foreignObject x="165.0" y="317" width="50" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$2$</div></foreignObject>
+<path d="M290.0 305V314" stroke="#012169" stroke-width="3"/>
+<foreignObject x="265.0" y="317" width="50" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$4$</div></foreignObject>
+<path d="M390.0 305V314" stroke="#012169" stroke-width="3"/>
+<foreignObject x="365.0" y="317" width="50" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$6$</div></foreignObject>
+<path d="M490.0 305V314" stroke="#012169" stroke-width="3"/>
+<foreignObject x="465.0" y="317" width="50" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$8$</div></foreignObject>
+<path d="M590.0 305V314" stroke="#012169" stroke-width="3"/>
+<foreignObject x="565.0" y="317" width="50" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$10$</div></foreignObject>
+<path d="M81 305.0H90" stroke="#012169" stroke-width="3"/>
+<foreignObject x="28" y="289.0" width="48" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:right;white-space:nowrap">$40$</div></foreignObject>
+<path d="M81 258.0H90" stroke="#012169" stroke-width="3"/>
+<path d="M90 258.0H590" stroke="#eee8d9" stroke-width="2"/>
+<foreignObject x="28" y="242.0" width="48" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:right;white-space:nowrap">$45$</div></foreignObject>
+<path d="M81 211.0H90" stroke="#012169" stroke-width="3"/>
+<path d="M90 211.0H590" stroke="#eee8d9" stroke-width="2"/>
+<foreignObject x="28" y="195.0" width="48" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:right;white-space:nowrap">$50$</div></foreignObject>
+<path d="M81 164.0H90" stroke="#012169" stroke-width="3"/>
+<path d="M90 164.0H590" stroke="#eee8d9" stroke-width="2"/>
+<foreignObject x="28" y="148.0" width="48" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:right;white-space:nowrap">$55$</div></foreignObject>
+<path d="M81 117.0H90" stroke="#012169" stroke-width="3"/>
+<path d="M90 117.0H590" stroke="#eee8d9" stroke-width="2"/>
+<foreignObject x="28" y="101.0" width="48" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:right;white-space:nowrap">$60$</div></foreignObject>
+<path d="M81 70.0H90" stroke="#012169" stroke-width="3"/>
+<path d="M90 70.0H590" stroke="#eee8d9" stroke-width="2"/>
+<foreignObject x="28" y="54.0" width="48" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:right;white-space:nowrap">$65$</div></foreignObject>
+<foreignObject x="90" y="349" width="500" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap">$\text{time } t\ (\text{min})$</div></foreignObject>
+<foreignObject x="8" y="2" width="260" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:left;white-space:nowrap">$\text{temperature } \vartheta\ ({}^\circ\text{C})$</div></foreignObject>
+<path d="M90.0 118.2 L102.5 122.6 L115.0 126.9 L127.5 131.2 L140.0 135.4 L152.5 139.7 L165.0 143.8 L177.5 148.0 L190.0 152.1 L202.5 156.1 L215.0 160.2 L227.5 164.1 L240.0 168.1 L252.5 172.0 L265.0 175.9 L277.5 179.7 L290.0 183.5 L302.5 187.2 L315.0 190.9 L327.5 194.6 L340.0 198.2 L352.5 201.8 L365.0 205.4 L377.5 208.9 L390.0 212.3 L402.5 215.8 L415.0 219.2 L427.5 222.5 L440.0 225.8 L452.5 229.1 L465.0 232.3 L477.5 235.5 L490.0 238.7 L502.5 241.8 L515.0 244.9 L527.5 247.9 L540.0 250.9 L552.5 253.9 L565.0 256.8 L577.5 259.7 L590.0 262.5" stroke="#2f74b5" stroke-width="4" fill="none"/>
+<circle cx="90.0" cy="117.0" r="9" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<circle cx="190.0" cy="154.6" r="9" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<circle cx="290.0" cy="182.8" r="9" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<circle cx="390.0" cy="211.0" r="9" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<circle cx="490.0" cy="239.2" r="9" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<circle cx="590.0" cy="262.7" r="9" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<path d="M352 116L299.0 173.8" stroke="#012169" stroke-width="2" fill="none"/>
+<foreignObject x="340" y="78" width="290" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:left;white-space:nowrap">$\text{each dot is one reading}$</div></foreignObject>
+<path d="M470 164L465.0 226.3" stroke="#012169" stroke-width="2" fill="none"/>
+<foreignObject x="340" y="126" width="290" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:left;white-space:nowrap">$\text{the curve follows the trend}$</div></foreignObject>
+</svg>
