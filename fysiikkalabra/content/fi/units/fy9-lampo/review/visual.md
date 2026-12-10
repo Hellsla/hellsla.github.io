@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b940f54daae52b12
+CONTENT-HASH: b1479c424d7c99bc
 
-Tämä on vain uusien tehtävien s9 ja s10 delta-arvio.
+Tämä on vain uusien tehtävien s9 ja s10 delta-arvio (uusittu sisällön muututtua).
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] s9 d answer and s10 situation ($1{,}0\,\text{l}$, $0{,}1\,\text{l}$; en $0.1\,\text{l}$) — in KaTeX's serif the unit "l" is nearly identical to the digit 1, so "0,1 l" reads as "0,11" at 390 px. The project writes litres as \text{l}, so this is a convention matter: if the convention is ever revisited use \ell or dm^3; no change asked here.
-- [Minor] s10 b/c Muunnokset (Conversions) — the first row $T = 20 + 273{,}15$ has no unit/°C before the result row $= 293{,}15\,\text{K}$; add $\,{}^\circ\text{C}$ or write $T = (20 + 273{,}15)\,\text{K}$.
-- [Minor] s9 task text — "10 °C 1,227 kPa" put two quantities side by side without a separator; the sentence reads smoother with "on 1,227 kPa" after a comma (equivalent in en/fi-easy).
-- [Minor] Rubric step chips list "Kuvaaja / Graph" although the tasks have no graph; page-wide behaviour, not specific to the new tasks.
+- [Minor] s9 d answer and s10 situation ($1{,}0\,\text{l}$, $0{,}1\,\text{l}$; en point) — the unit "l" looks almost like the digit 1 in KaTeX serif ("0,1 l" reads "0,11"). Project convention, no change asked; use \ell or dm^3 only if the convention is revisited.
+- [Minor] s10 b/c Muunnokset — first row $T = 20 + 273{,}15$ has no °C before the result row; add $\,{}^\circ\text{C}$.
+- [Minor] Rubric step chips list "Kuvaaja / Graph" although the tasks have no graph (page-wide behaviour).
 
 ## Checked
-- Playwright chromium at 360, 390, 768, 1280 px, all three languages (this report: fi): s9 and s10 opened with all hints, model answers (seven-step blocks) and rubrics; full-height captures of both tasks taken (deviceScaleFactor 1), read in slices at 390 and 360 px (fi s9 390, fi s10 360, en s9/s10 360, fi-easy s9 360 and others); no horizontal overflow (document width equals viewport), no stray dollar signs or markup.
-- Aligned substitution rows, display formulas inserted between paragraphs in s9 d Järkevyys, fractions and sub/superscripts render without clipping at 360 px; decimal comma (fi, fi-easy) and point (en), thin-spaced upright SI units and ${}^\circ\text{C}$ consistent; terminology consistent across the three languages; Common mistakes and Also accepted lists clean.
+- Playwright chromium at 360, 390, 768, 1280 px (fi, new hash): s9 and s10 opened with all hints, model answers and rubrics; full-height captures read in slices (fi-easy s9/s10 at 360, en s10 at 390, fi s10 at 390 and earlier fi/en captures); no horizontal overflow, no stray markup or dollar signs.
+- Rewritten short-sentence s10 text and solutions render cleanly; s10 b/c now have no answer field (hints and model answers only, no empty input); s9 d assumptions sentence fits; aligned substitution rows, display formulas in Järkevyys, decimal comma/point, thin-spaced SI units and ${}^\circ\text{C}$ consistent; terminology consistent across languages; Common mistakes lists clean.

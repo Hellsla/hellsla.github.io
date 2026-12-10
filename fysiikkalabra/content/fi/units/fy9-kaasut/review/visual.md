@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 42b82cbaf0fc5e77
+CONTENT-HASH: 0422b70d39f89c95
 
-Delta review of the new tasks s10 and s11 only (presentation of the task, hints, model answers, rubrics and common mistakes; the rest of the unit was judged earlier).
+Re-review (delta) of the new tasks s10 and s11 only, against the rebuilt previews.
 
 ## Blocking
 - none.
 
 ## Polish
-- [Minor] s10 b/s11 b sijoitus — luvut sijoitetaan osin ilman yksiköitä (`101 000 · 0,0290`) ja s11 b:ssä `\tfrac` -yksikkö `kg/m³` poikkeaa muiden rivien vinoviivasta — yhtenäistä halutessasi.
-- [Minor] s10 b järkevyys — `1,7-kertainen` katkeaa 360 px:llä tavuviivasta (`1,7-/kertainen`) — ei vaadi korjausta.
+- [Minor] s10 b / s11 b Substitution — some numbers are substituted without units and the s11 b `\tfrac` unit differs from the slash form elsewhere; optional.
+- [Minor] s10 b reasonableness — "1,7-kertainen" breaks at the hyphen at 360 px; no fix needed.
 
 ## Checked
-- Preview preview/fy9-kaasut.html opened with Playwright chromium at 360, 390, 768 and 1280 px (?ratkaisut=1, all hints, model answers and rubrics opened); screenshots of s10 and s11 only, 360 px read in full in strips, 1280 px s10 opening and hints read; no horizontal overflow at any width.
-- Seven-step blocks (given, asked, principle, formula, conversions, substitution, answer, reasonableness), aligned formula rows, rubric radios, "Yleisiä virheitä" and "Hyväksytään myös" lists: all render cleanly at 360 px, nothing clipped or cramped, no stray markup, no figure expected.
+- preview/fy9-kaasut.html opened with Playwright chromium at 360, 390, 768 and 1280 px (all hints, model answers, rubrics open); s10 and s11 screenshots read at 360 px (strips); no horizontal overflow, nothing clipped, no stray markup.
+- Verified fixes: en s11 c now `\rho_\text{sea}` throughout; the rewritten fi-easy short sentences and the new fi-easy s11 sentence render cleanly; fi s10 c text read in the page source.
