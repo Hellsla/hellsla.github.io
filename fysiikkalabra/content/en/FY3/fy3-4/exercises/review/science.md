@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6df7b6af9a2bf282
+CONTENT-HASH: 665c64711341df5f
+SCOPE: delta added-exercise from 6df7b6af9a2bf282 base 7c23a78e2fbb
 
 ## Blocking
 
 ## Polish
-- solutions.md (fy3-4-L2-07, Formula): $\Delta h_{\text{mean}} = \dfrac{\text{sum}}{3}$ uses a word in place of a symbol. $\dfrac{\Delta h_1 + \Delta h_2 + \Delta h_3}{3}$ would match the other blocks.
 
 ## Checked
-- The diff changes only the Formula steps. No number, answer or Substitution changed.
-- Checked each Formula block. L2-02: $h = \Delta p/(\rho g)$. L2-03: equal pressures with the same $p_0$ give $k_\text{A} h_\text{A} = k_\text{B} h_\text{B}$, which is correct. L2-04: the lid force $F = \Delta p\,A$ is the net force from the gauge pressure. L3-01: $A = mg/p_\text{max}$. L3-02: $\Delta F = \rho g h A$; the force depends on the head, not on the $0.40\,\textsf{l}$ of water, which is correct. L3-03: layered liquids add as $\rho_1 g h_1 + \rho_2 g h_2$. L3-04: the layered sum, the comparison and the depth error $h - \Delta p_\text{a}/(\rho g)$. L3-05: the mean pressure over a part is the mean of its edge values because $p$ is linear in depth, and $F_\text{tot} = \tfrac12 \rho g H \cdot Hw$. L2-05 and L2-08: slope $k = \rho g$.
-- Recomputed: L2-03 $6.0\,\text{m}$, L3-04 $196.08\,\text{kPa}$, L3-05 $1962\,\text{kN}$. Each matches.
+- Only `fy3-4-L2-09` was added. It uses $p = F/A$ with $F = pA$ and the force perpendicular to the horizontal palm. This is in scope (FY3 pressure).
+- Recomputed: $F = 101\,325\,\text{Pa} \cdot 0.010\,\text{m}^2 = 1013\,\text{N}$, which gives $10^{3}\,\text{N}$. The extremes come to $665\,\text{N}$ and $1365\,\text{N}$, both $10^{3}$. The weight of $100\,\text{kg}$ is $981\,\text{N}$, so "about a hundred kilograms" is right.
+- Distractors: an area of $10^{-4}\,\text{m}^2$ gives $10\,\text{N}$ ($10^{1}$), $1\,\text{m}^2$ gives $1.0\cdot10^{5}\,\text{N}$ and $p/A$ gives $1.0\cdot10^{7}$. Each feedback names its real error, and exactly one option is correct.
+- Reasons: only $F = pA$ with $A = 0.01\,\text{m}^2$ is correct. The feedbacks for the other three are right.
+- The explanation of why the palm is not crushed (equal pressure from below) is a fair simplification at this level (C).
+- answers.py: the asserts match the solution's reference and extremes.
 - The hash was the same at the start and the end.

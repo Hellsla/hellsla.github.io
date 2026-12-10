@@ -735,9 +735,14 @@
           "id": "question",
           "title": "Essential question",
           "text": [
-            "What would humans need to survive on the Moon or Mars?",
-            "Today you compare three places, find out what a human body needs, and learn how heat moves, so that you can design a habitat that keeps people alive. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $40\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The experiment and the habitat challenge are in the second part of this lesson page, under “Today’s activities, part 2”."
-          ]
+            "What would humans need to survive on the Moon or Mars?"
+          ],
+          "class": "jk-why"
+        },
+        {
+          "type": "kappale",
+          "id": "question-2",
+          "text": "Today you compare three places, find out what a human body needs, and learn how heat moves, so that you can design a habitat that keeps people alive. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $40\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The experiment and the habitat challenge are in the second part of this lesson page, under “Today’s activities, part 2”."
         },
         {
           "type": "lista",
@@ -750,7 +755,9 @@
             "Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
             "Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
             "Choose one question from “Choose a question” at the end of this part. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
-          ]
+          ],
+          "class": "jk-phases",
+          "list_class": "jk-strip"
         },
         {
           "type": "lista",
@@ -775,7 +782,8 @@
             "Radiation can harm cells; air, water and soil shield you.",
             "Life support supplies air, water, food and a safe temperature.",
             "Heat moves from hot to cold by conduction, convection or radiation."
-          ]
+          ],
+          "open": false
         },
         {
           "type": "taulukko",
@@ -833,7 +841,8 @@
               "heat carried by a moving gas or liquid",
               "Warm air rises by convection."
             ]
-          ]
+          ],
+          "open": false
         },
         {
           "type": "vertailu",
@@ -1011,7 +1020,8 @@
             "$$\\begin{aligned}m_\\text{Earth} &= \\frac{pA}{g}\\\\ &= \\frac{101\\,000\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{9.81\\,\\text{m/s}^2}\\\\ &\\approx 1.0\\cdot10^{4}\\,\\text{kg}\\end{aligned}$$",
             "$$\\begin{aligned}m_\\text{Mars} &= \\frac{pA}{g}\\\\ &= \\frac{636\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{3.71\\,\\text{m/s}^2}\\\\ &\\approx 1.7\\cdot10^{2}\\,\\text{kg}\\end{aligned}$$",
             "So there are about $10\\,\\text{t}$ of air above each square metre on Earth, and only about $170\\,\\text{kg}$ on Mars. This is a simple model that treats gravity as the same at every height, but it shows why Mars's sky shields so little."
-          ]
+          ],
+          "open": false
         },
         {
           "type": "taulukko",
@@ -1044,7 +1054,8 @@
               "A stranded astronaut grows food on Mars and survives alone.",
               "Science fiction: a story built on real science."
             ]
-          ]
+          ],
+          "open": false
         },
         {
           "type": "teksti",
@@ -1122,7 +1133,8 @@
               "We chose [choice] because [reason]. This means [result].",
               "We chose a round roof because a curved wall carries the pressure evenly, without bending. This means the wall can be thinner."
             ]
-          ]
+          ],
+          "open": false
         },
         {
           "type": "lista",
@@ -1146,7 +1158,9 @@
             "Read the safety rules, set up four cups and take the first reading. Time: $7\\,\\text{min}$.",
             "Take a reading every $2\\,\\text{min}$ for $20\\,\\text{min}$. Between readings, start your habitat sketch. Time: $20\\,\\text{min}$.",
             "Draw the graph, answer the two reading questions and write your claim. Time: $10\\,\\text{min}$."
-          ]
+          ],
+          "class": "jk-phases",
+          "list_class": "jk-strip"
         },
         {
           "type": "teksti",
@@ -1299,7 +1313,8 @@
               "",
               ""
             ]
-          ]
+          ],
+          "open": false
         },
         {
           "type": "teksti",
@@ -1362,7 +1377,8 @@
             "The starting temperatures were not exactly the same.",
             "The wrapping was thicker or looser on one cup.",
             "The thermometer shows only whole degrees, or it was read at a slightly different time."
-          ]
+          ],
+          "open": false
         },
         {
           "type": "teksti",
@@ -1404,7 +1420,8 @@
               "The reason is evidence, not opinion.",
               "“We used felt because after $20\\,\\text{min}$ it was $\\ldots\\,\\text{K}$ warmer than the bare cup.”"
             ]
-          ]
+          ],
+          "open": false
         },
         {
           "type": "lista",
@@ -1758,6 +1775,133 @@
               "title": "Flight Plan: all 16 lessons",
               "href": "transatlantic-flight-plan.html"
             }
+          ],
+          "open": false
+        }
+      ],
+      "stages": [
+        {
+          "id": "start",
+          "title": "Start",
+          "blocks": [
+            "question",
+            {
+              "beside": [
+                "worlds",
+                "objectives"
+              ]
+            },
+            "question-2",
+            "activities",
+            "concepts"
+          ]
+        },
+        {
+          "id": "learn",
+          "title": "Learn",
+          "blocks": [
+            "vocabulary",
+            "compare",
+            "weight",
+            "fig-weight",
+            "needs",
+            "pressure",
+            "fig-pressure",
+            "radiation",
+            "further",
+            "certainty",
+            "heat",
+            "fig-heat",
+            "sim-insulation",
+            "language"
+          ]
+        },
+        {
+          "id": "investigate",
+          "title": "Investigate",
+          "blocks": [
+            "discuss",
+            "work-activities",
+            "predict",
+            "fair",
+            [
+              "equipment",
+              "safety"
+            ],
+            "procedure",
+            "readings",
+            "graph",
+            "fig-cooling",
+            "read",
+            "claim",
+            "sol-claim",
+            "errors"
+          ]
+        },
+        {
+          "id": "challenge",
+          "title": "Challenge",
+          "blocks": [
+            "challenge",
+            "challenge-criteria",
+            "challenge-steps"
+          ]
+        },
+        {
+          "id": "exercises",
+          "title": "Exercises",
+          "blocks": [
+            {
+              "task": [
+                "ex1",
+                "sol-ex1"
+              ]
+            },
+            {
+              "task": [
+                "ex2",
+                "sol-ex2"
+              ]
+            },
+            {
+              "task": [
+                "ex3",
+                "sol-ex3"
+              ],
+              "extra": [
+                "ex-data"
+              ]
+            },
+            {
+              "task": [
+                "ex4",
+                "sol-ex4"
+              ]
+            },
+            {
+              "task": [
+                "ex5",
+                "sol-ex5"
+              ]
+            },
+            {
+              "task": [
+                "ex6",
+                "sol-ex6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wrap-up",
+          "title": "Wrap-up",
+          "blocks": [
+            "wrapup",
+            "exit",
+            "sol-check",
+            "project",
+            "next",
+            "sources"
           ]
         }
       ]

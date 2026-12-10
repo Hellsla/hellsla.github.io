@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 093bce03ecb85ed2
+CONTENT-HASH: 4ad3f525c5c3781f
+SCOPE: delta added-exercise from 093bce03ecb85ed2 base 7c23a78e2fbb
 
 ## Blocking
 
 ## Polish
-- solutions.md:270 (fy3-6-L3-04): the block has $E = Q$ and $E = Q + E_\text{häviö}$ as plain rows. The parts are tagged only on the solved rows, so the two energy balances can look contradictory. The Periaate states the condition, so this is not an error. Tag the rows "(a: häviöt mitättömät)" and "(c)".
-- solutions.md:238 (fy3-6-L3-02): the Kaava ends with four separate rows. One combined row, $\Delta T = Q/(c\,\rho\,h \cdot 1\,\text{m}^2)$, would finish the symbolic step before substituting.
 
 ## Checked
-- The packet's diff shows the `aligned` blocks flattened. I read the real multi-row blocks on disk (solutions.md:60–270).
-- The balance tasks (L2-01, L2-04, L2-07, L3-01) now open with $Q_\text{luov} = Q_\text{vast}$ and then $Q = c m \Delta T$. That is the order the teacher's rule asks for.
-- Each is expanded and collected correctly to the weighted mean $T = \sum c_i m_i T_i / \sum c_i m_i$, or solved for $m_\text{k}$. The signs are right, with the hot body as $T_1 - T$ and the cold body as $T - T_2$.
-- Same-liquid case (L2-01): the cancelling of $c$ is shown on its own row.
-- Power and heat (L2-02, L2-05, L3-04): $E = Pt$, $E = Q$, so $c = Pt/(m\Delta T)$ and $c = (P/m)(\Delta t/\Delta T)$. $P_\text{häviö} = P - cm\Delta T/t$ is correct.
-- L2-06: $Q_\text{ö} = Q_\text{v}$ is justified by the same power, time and mass, not by a mixing balance, as the Periaate says. The result $c_\text{ö} = c_\text{v}\Delta T_\text{B}/\Delta T_\text{A}$ is right.
-- L3-03: $\Delta T$ cancels, so $m_\text{h} = c_\text{v}m_\text{v}/c_\text{h}$ and $V_\text{h} = m_\text{h}/\rho_\text{h}$ are right.
-- I evaluated each final form again with the task data: 77,9 K, 77,6 °C, 900, 53,8 °C, 27,1 °C, 4140, 2083 J/(kg·K), 22,8 °C, 12,1 kg, 3,58 K and 3,27 m³. All match the unchanged Sijoitus and answers.
-- $Q = cm\Delta T$ is used only where no change of state occurs, as each Periaate says (guardrail).
-- The c-bars figure is teacher-approved, and its values match the lesson table.
+- fy3-6-L1-10: $Q = cm\Delta T$ is used with water that does not change state. The Periaate states that condition, as the guardrail asks. $\Delta T$ is the celsius difference, $28\,\text{K}$.
+- Recomputed: $4182\cdot150\cdot28 = 1{,}756\cdot10^{7}\,\text{J}$, which is the decade $10^{7}$. The extremes ($120\,\textsf{l}$ and $24\,\text{K}$; $180\,\textsf{l}$ and $32\,\text{K}$) give $1{,}20\cdot10^{7}$ and $2{,}41\cdot10^{7}\,\text{J}$, so the decade stays the same.
+- Distractors recomputed, each really wrong, with its error named correctly:
+  - $1{,}5\,\text{kg}$ gives $1{,}8\cdot10^{5}\,\text{J}$
+  - $15\,\textsf{l}$ gives $1{,}8\cdot10^{6}\,\text{J}$
+  - using $311\,\text{K}$ as $\Delta T$ gives $1{,}95\cdot10^{8}\,\text{J}$
+  - Exactly one option is correct.
+- The Järkevyys holds: $17{,}6\,\text{MJ} = 4{,}9\,\text{kWh}$, and $3\,\text{kW}$ takes $1{,}6\,\text{h}$.
+- The task gives $c = 4{,}182\,\text{kJ/(kg·K)}$ (MAFY) and the lesson uses 4190. That is a P9 small difference, not a contradiction.
+- The litre-to-kilogram step is stated in the task.
+- answers.py: the asserts match my own decade computation.
 - The hash was the same at the start and the end.

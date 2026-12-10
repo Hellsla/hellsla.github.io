@@ -163,6 +163,37 @@
       "hints": [
         "Arvo on MAFY-taulukon taulukossa *Polttoaineiden LHV-lämpöarvoja*."
       ]
+    },
+    {
+      "id": "fy2-1-L1-11",
+      "level": 1,
+      "text": "Takassa poltetaan illan aikana $4$ kuivaa halkoa. Yhden halon massa pitää arvioida itse. Kuivan puun lämpöarvo on $H = 16{,}2\\,\\text{MJ/kg}$ (MAFY-taulukko, annettu). Palamisessa vapautuva kemiallinen energia on $E = Hm$. Tässä $m$ on poltetun puun massa.\n\nArvioi ensin päässä, minkä suuruusluokan kemiallinen energia halkojen palamisessa vapautuu.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{8}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{5}\\,\\text{J}$",
+          "feedback": "Virhe: lämpöarvo on luettu yksikössä $\\text{kJ/kg}$ eikä $\\text{MJ/kg}$. Silloin $E \\approx 6{,}5 \\cdot 10^{4}\\,\\text{J}$. Taulukossa yksikkö on $\\text{MJ/kg}$, ja $1\\,\\text{MJ} = 10^{6}\\,\\text{J}$."
+        },
+        {
+          "text": "$10^{7}\\,\\text{J}$",
+          "feedback": "Virhe: halkojen lukumäärä on unohtunut. Silloin lasketaan vain yhden $1\\,\\text{kg}$:n halon energia $E = 1{,}6 \\cdot 10^{7}\\,\\text{J}$. Halkoja poltettiin neljä, joten massa on noin $4\\,\\text{kg}$."
+        },
+        {
+          "text": "$10^{8}\\,\\text{J}$",
+          "feedback": "Oikein: yksi halko painaa noin $1\\,\\text{kg}$, joten $m \\approx 4\\,\\text{kg}$. Silloin $E = Hm \\approx 6 \\cdot 10^{7}\\,\\text{J}$, eli noin sata miljoonaa joulea.",
+          "correct": true
+        },
+        {
+          "text": "$10^{9}\\,\\text{J}$",
+          "feedback": "Virhe: yhden halon massaksi on arvioitu $10\\,\\text{kg}$. Silloin $m = 40\\,\\text{kg}$ ja $E \\approx 6{,}5 \\cdot 10^{8}\\,\\text{J}$. Takkaan sopiva halko painaa noin $1\\,\\text{kg}$, ei kymmentä kilogrammaa."
+        }
+      ]
     }
   ],
   "level2": [

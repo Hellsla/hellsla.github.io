@@ -260,3 +260,24 @@ The answer $10^{6}\,\text{Pa}$ corresponds to the depth $100\,\text{m}$ and the 
 **Substitution:** $\rho_\text{B} = \dfrac{15\,000\,\text{Pa/m}}{9.81\,\text{m/s}^2} = 1529\,\text{kg/m}^3$
 **Answer:** $\rho_\text{B} \approx 1.5 \cdot 10^{3}\,\text{kg/m}^3$, that is $1500\,\text{kg/m}^3$, two significant figures, because the values of the graph were read from the grid lines. A value read by eye between $1450$ and $1600\,\text{kg/m}^3$ is accepted.
 **Reasonableness:** The slope of liquid A is $10\,\text{kPa/m}$ and its density $\dfrac{10\,000}{9.81} \approx 1020\,\text{kg/m}^3$, almost that of water. Liquid B is steeper by a factor of $1.5$, so its density is $1.5$ times as large: about $$\begin{aligned} &1.5 \cdot 1020\,\text{kg/m}^3 \\ &\approx 1530\,\text{kg/m}^3 \end{aligned}$$.
+
+## fy3-4-L2-09
+**Asked:** the order of magnitude of the force $F$ with which the atmosphere presses on top of a horizontal palm.
+
+**Principle:** Pressure is the force perpendicular to a surface divided by the area, $p = \tfrac{F}{A}$. On a horizontal palm the atmospheric pressure acts perpendicular to the surface, so the force follows from the pressure and the area.
+
+**Model answer:** The force is estimated from the normal atmospheric pressure and the area of the palm.
+
+**Assumptions.** Normal atmospheric pressure $p = 101\,325\,\text{Pa} = 1.01\cdot10^{5}\,\text{Pa}$ (MAFY, Natural constants). The area of the palm is estimated as $A = 100\,\text{cm}^2$, extremes $70\ldots130\,\text{cm}^2$. Air pressure varies with the weather between $95\ldots105\,\text{kPa}$.
+
+**Conversion.** $A = 100\,\text{cm}^2 = 100\cdot10^{-4}\,\text{m}^2$, so $A = 0.010\,\text{m}^2$.
+
+**Formula in symbols.** $p = \tfrac{F}{A}$, so $F = pA$.
+
+**Estimate in the head.** $p \approx 10^{5}\,\text{Pa}$ and $A \approx 10^{-2}\,\text{m}^2$ give $F \approx 10^{3}\,\text{N}$.
+
+**More exact calculation.** $F = 1.01\cdot10^{5}\,\text{Pa}\cdot0.010\,\text{m}^2$, so $F = 1013\,\text{N}$, that is $1.0\cdot10^{3}\,\text{N}$. The factor $1.0$ is below $3$, so the order of magnitude is $10^{3}\,\text{N}$.
+
+**Answer:** $10^{3}\,\text{N}$.
+
+**Reasonableness:** With the extremes ($A = 70\ldots130\,\text{cm}^2$, $p = 95\ldots105\,\text{kPa}$) the force is $665\ldots1370\,\text{N}$, always the same order of magnitude. The force equals the weight of about a hundred kilograms. The palm is not crushed because the air presses on the palm from below with the same pressure, so the forces cancel.
