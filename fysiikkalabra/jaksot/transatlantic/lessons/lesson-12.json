@@ -37,7 +37,7 @@
   {
    "type": "kappale",
    "id": "question-2",
-   "text": "Today your team improves the prototype that you built in Lesson 7 and tested in Lesson 8. The lesson takes $75\\,\\text{min}$: $5\\,\\text{min}$ of input (this part of the page), then $60\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. Almost all the time is hands-on. A first prototype is never the last one. Engineers improve a design by testing it, reading the evidence, changing it and testing again."
+   "text": "Today your team improves the prototype that you built in Lesson 7 and tested in Lesson 8. The lesson takes $75\\,\\text{min}$: $5\\,\\text{min}$ of input (this part of the page), then $60\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. Almost all the time is hands-on. The challenge and the exercises are for after class or for the start of the next lesson. A first prototype is never the last one. Engineers improve a design by testing it, reading the evidence, changing it and testing again."
   },
   {
    "type": "lista",
@@ -225,71 +225,22 @@
    "id": "rule",
    "title": "How to decide",
    "text": [
-    "If the change in the mean is larger than both ranges, as in panel A, the change probably helped. If it is smaller than the ranges, as in panel B, the readings of the two versions overlap and you cannot say. Then make the change bigger or find out why the readings spread. This is a rule of thumb for this course. Lesson 9 gives you more tools."
+    "If the change in the mean is larger than both ranges, as in panel A, the change probably helped. If it is smaller than either range, as in panel B, the readings of the two versions usually overlap and you cannot say. Then make the change bigger or find out why the readings spread. This is a rule of thumb for this course. Use what you learned in Lesson 9 about spread and sources of error."
    ]
   },
   {
-   "type": "teksti",
+   "type": "avattava",
    "id": "nasa",
-   "title": "Example: a parachute improved between flights",
-   "text": [
-    "Before Perseverance flew to Mars, NASA tested its parachute in a series of test flights on a sounding rocket. The first flight carried almost an exact copy of the parachute that helped to land the Mars Science Laboratory rover in 2012. The second and third flights carried parachutes of similar dimensions, made stronger with new materials and stitching. In October 2018 NASA's managers decided that the strengthened parachute had passed its tests.",
-    "The mission carries only one parachute, so it had to be tested and improved on Earth first. NASA kept the dimensions similar and compared the versions in the same kind of test."
+   "summary": "Read the NASA example: a parachute improved between flights (used in Exercise 6)",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Before Perseverance flew to Mars, NASA tested its parachute in a series of test flights on a sounding rocket. The first flight carried almost an exact copy of the parachute that helped to land the Mars Science Laboratory rover in 2012. The second and third flights carried parachutes of similar dimensions, made stronger with new materials and stitching. In October 2018 the Mars 2020 mission team decided that the strengthened parachute had passed its tests.",
+      "The mission carries only one parachute, so it had to be tested and improved on Earth first. NASA kept the dimensions similar and compared the versions in the same kind of test."
+     ]
+    }
    ]
-  },
-  {
-   "type": "taulukko",
-   "id": "template",
-   "title": "Before-and-after table",
-   "head": [
-    "Row",
-    "Version 1 (before)",
-    "Version 2 (after)"
-   ],
-   "rows": [
-    [
-     "The one thing that is different",
-     "Nothing: the first version",
-     "Write the change in one sentence"
-    ],
-    [
-     "Readings with units",
-     "From your Lesson 8 record",
-     "Your new test record, at least five tries"
-    ],
-    [
-     "Mean and range",
-     "Write both, with units",
-     "Write both, with units"
-    ],
-    [
-     "Change in the mean",
-     "",
-     "Value, unit and per cent"
-    ],
-    [
-     "Pass criterion met?",
-     "Yes or no",
-     "Yes or no"
-    ],
-    [
-     "Failures seen",
-     "From your record",
-     "From your new record"
-    ],
-    [
-     "Trade-off: what got worse?",
-     "",
-     "Write it, or write “nothing we saw”"
-    ],
-    [
-     "Who benefits, and how?",
-     "",
-     "One sentence about the user"
-    ]
-   ],
-   "caption": "One table for the whole comparison. Fill the first column of numbers from Lesson 8 before you test.",
-   "lead": "Copy this table into your notebook. It is the only template you need today."
   },
   {
    "type": "taulukko",
@@ -389,10 +340,10 @@
    ],
    "rows": [
     [
-     "",
-     "",
-     "",
-     ""
+     "Example: the lid falls off",
+     "Tries 2 and 4: the lid fell off",
+     "high",
+     "yes"
     ],
     [
      "",
@@ -407,7 +358,7 @@
      ""
     ]
    ],
-   "caption": "Empty list of three weaknesses",
+   "caption": "Weakness list: the first row is a made-up example, the others are empty",
    "lead": "Copy the table into your notebook. Add rows if you need them."
   },
   {
@@ -415,7 +366,7 @@
    "id": "step2",
    "title": "Step 2 · Choose one change and predict",
    "text": [
-    "Choose the weakness that has evidence, matters most to the user and can be changed in $20\\,\\text{min}$. Write the change, a prediction with a number and the trade-off. A frame: “I predict that version 2 will [result], because [reason]. The mean time will be about [value].” Keep the pass criterion from Lesson 8. If you change it, say why before the test, not after."
+    "Choose the weakness that has evidence, matters most to the user and can be changed in $20\\,\\text{min}$. Write the change, a prediction with a number and the trade-off. A frame: “I predict that version 2 will [result], because [reason]. The mean [quantity] will be about [value with unit].” Keep the pass criterion from Lesson 8. If you change it, say why before the test, not after."
    ]
   },
   {
@@ -423,7 +374,7 @@
    "id": "step3",
    "title": "Step 3 · Make version 2",
    "text": [
-    "Change only the thing that you chose. Take a photo and a note of version 1 first, so that you can see what changed. If the room, the battery or the water is not the same as in Lesson 8, test version 1 again too, so that both versions are tested in the same conditions. Write down what you changed, with a sketch or a picture of the object."
+    "Change only the thing that you chose. Take a photo and a note of version 1 first, so that you can see what changed. If the room, the battery or the water is not the same as in Lesson 8, test version 1 again too, in about five of your twenty minutes, so that both versions are tested in the same conditions. Write down what you changed, with a sketch or a picture of the object."
    ]
   },
   {
@@ -431,8 +382,62 @@
    "id": "step4",
    "title": "Step 4 · Test version 2 in the same way",
    "text": [
-    "Follow your test plan from Lesson 8: same tool, same number of tries, same things kept the same. Use the same test record table, with a new page. Write each reading as soon as you have it and write every failure. Then find the mean and the range of version 2."
+    "Follow your test plan from Lesson 8: same tool, same things kept the same, and at least five tries (the same number as for version 1 or more). Use the same test record table, with a new page. Write each reading as soon as you have it and write every failure. Then find the mean and the range of version 2."
    ]
+  },
+  {
+   "type": "taulukko",
+   "id": "template",
+   "title": "Before-and-after table",
+   "head": [
+    "Row",
+    "Version 1 (before)",
+    "Version 2 (after)"
+   ],
+   "rows": [
+    [
+     "The one thing that is different",
+     "Nothing: the first version",
+     "Write the change in one sentence"
+    ],
+    [
+     "Readings with units",
+     "From your Lesson 8 record",
+     "Your new test record, at least five tries"
+    ],
+    [
+     "Mean and range",
+     "Write both, with units",
+     "Write both, with units"
+    ],
+    [
+     "Change in the mean",
+     "",
+     "Value, unit and per cent"
+    ],
+    [
+     "Pass criterion met?",
+     "Yes or no",
+     "Yes or no"
+    ],
+    [
+     "Failures seen",
+     "From your record",
+     "From your new record"
+    ],
+    [
+     "Trade-off: what got worse?",
+     "",
+     "Write it, or write “nothing we saw”"
+    ],
+    [
+     "Who benefits, and how?",
+     "",
+     "One sentence about the user"
+    ]
+   ],
+   "caption": "One table for the whole comparison. Fill the first column of numbers from Lesson 8 before you test.",
+   "lead": "Copy this table into your notebook. It is the only template you need today."
   },
   {
    "type": "teksti",
@@ -613,7 +618,7 @@
      "type": "teksti",
      "text": [
       "Principle: a fair comparison changes one thing and keeps everything else the same. Then a difference in the result has one possible cause.",
-      "1. Three things changed at once. A steeper ramp or a stronger battery could have made the rover faster, with the old wheels. The test cannot tell which change did it.",
+      "1. Three things changed at once. A different ramp angle or a stronger battery could have made the rover faster, with the old wheels. The test cannot tell which change did it.",
       "2. The angle of the ramp is part of the test, not of the rover. It must be the same for both versions, or the two times are not comparable at all.",
       "3. A better plan: keep the ramp the same. Make version 2a with only the new wheels and version 2b with only the new battery. Test each at least five times in the same way and give the mean and the range. Compare each with version 1.",
       "Answer: with three changes at once the cause is unknown. Check: in the better plan each version differs from version 1 in only one thing, so each difference has one cause."
@@ -663,13 +668,13 @@
     {
      "type": "teksti",
      "text": [
-      "Given: five falls in temperature for each version, resolution $0.1\\,\\text{K}$. Asked: whether the foam helped.",
+      "Given: five falls in temperature for each version, resolution $0.1\\,\\text{K}$. Asked: whether the foam helped. The mean falls are $d_1$ and $d_2$, written as positive numbers.",
       "Principle: compare the change in the mean with both ranges and with the resolution. A smaller fall means better insulation. The sums are $63.0\\,\\text{K}$ and $60.9\\,\\text{K}$."
      ]
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}\\Delta\\vartheta_1&=\\frac{63.0}{5}\\,\\text{K}=12.6\\,\\text{K}\\\\\\Delta\\vartheta_2&=\\frac{60.9}{5}\\,\\text{K}=12.18\\,\\text{K}\\approx12.2\\,\\text{K}\\end{aligned}$$"
+     "text": "$$\\begin{aligned}d_1&=\\frac{63.0}{5}\\,\\text{K}=12.6\\,\\text{K}\\\\d_2&=\\frac{60.9}{5}\\,\\text{K}=12.18\\,\\text{K}\\approx12.2\\,\\text{K}\\end{aligned}$$"
     },
     {
      "type": "kappale",
@@ -700,7 +705,7 @@
     {
      "type": "teksti",
      "text": [
-      "Principle: an improvement is shown by comparing a new version with an old one in the same kind of test. The page does not state NASA's reasons, so the answers below are the general reasons.",
+      "Principle: an improvement is shown by comparing a new version with an old one in the same kind of test. The page says the tests were run to help decide which parachute design to use, but it gives no reason for flying the old design first, so the answers below are the general reasons.",
       "(a) The old design is the “before”. Testing it first shows how a known design behaves in this test, so the later results have something to be compared with.",
       "(b) The size and the shape are kept, so the difference in the result comes from the stronger materials and stitching and not from a different size. It makes the comparison fairer.",
       "(c) The tests can show that the strengthened parachute survived the load and that it passed. They cannot show whether the materials or the stitching mattered more, because both changed together. In your own project change one thing at a time, unless you only need to know whether the whole package passes.",
@@ -740,7 +745,7 @@
    "title": "Check yourself",
    "items": [
     "Why do you change only one thing between version 1 and version 2?",
-    "Version 1 has a mean of $20.1\\,\\text{s}$ and a range of $0.6\\,\\text{s}$. Version 2 has a mean of $19.3\\,\\text{s}$ and a range of $0.5\\,\\text{s}$. Did the change help?",
+    "Version 1 has a mean of $20.1\\,\\text{s}$ and a range of $0.6\\,\\text{s}$. Version 2 has a mean of $19.3\\,\\text{s}$ and a range of $0.5\\,\\text{s}$. A shorter time is better. Did the change help?",
     "A partner team writes “Your design is bad.” What do you do?"
    ],
    "lead": "Answer in your notebook in one sentence each, then open the answers ($3\\,\\text{min}$).",
@@ -833,7 +838,6 @@
     "fig-ba",
     "rule",
     "nasa",
-    "template",
     "language"
    ]
   },
@@ -851,6 +855,7 @@
     "step2",
     "step3",
     "step4",
+    "template",
     "step5",
     "step6",
     "further"
