@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1ace0703ffbec0e1
+CONTENT-HASH: f32e2283409f1d1b
+SCOPE: delta added-exercise from 1ace0703ffbec0e1 base 86e9f24666d2
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- solutions.md, Moon-and-Earth ramp task Formula — one line carries the law, the components, the Earth expression for mu and the Moon comparison (about 90 words of symbols). It is correct, but a student who could not solve the task would follow it better with the Moon step on its own line.
-- solutions.md, the limit-angle task Formula ($\mu_0 = \tan\alpha_0$) — $N$ appears in "$mg\sin\alpha_0 = \mu_0 N$" before it is defined; write "$y$: $N = mg\cos\alpha_0$" first, or insert "where $N$ is the normal force".
-- solutions.md, the task with a downhill and a horizontal braking case — the line is long; split the horizontal and the downhill parts into two sentences-with-formula rows.
+- exercises.json fy4-6-L1-10 choice 10^1 feedback — it uses the kinetic coefficient of steel on ice for a static-friction task; say that ice values are far below 0.5 without mixing kinetic and static.
 
 ## Checked
-- Round 1, delta (work queue 8g): no number, answer, tolerance, task or id changed. I compared every removed line with the added text: all paragraph splits are lossless and in the same order; only the Formula lines and one Substitution differ.
-- Every Formula now opens with $\Sigma\overline{F} = m\overline{a}$ (or the equilibrium case $\overline{a} = \overline{0}$), then the components, then $F_\mu = \mu N$ with $N$ solved, and the mass is shown cancelling; each result (mu = F/(mg), mu = (g sin a - a)/(g cos a), a = g(sin a + mu cos a), a = g(mu cos a - sin a), a = mu g) is correct, including the sign choice for the downhill braking case.
-- The Substitution of the slope-margin task now shows $56.3\,\text{N} - 48.2\,\text{N} = 8.1\,\text{N}$ (same answer, one step more).
-- Static-friction wording (maximum static friction, sliding friction) unchanged and consistent with the glossary.
-- Tasks, levels, counts and figures unchanged.
-- Captures not opened: text-structure change only.
+- Level 1 fit: F = μ0·m·g with given values; one step, everyday refrigerator context, minimal force wording clear.
+- Distractors check (14 N, 50 from mass times μ, 4.8e3 N from g twice) and name real errors.
+- Rounding of 490 N up to 10^3 is explained by the factor-3 rule; the mental estimate (weight about 1000 N, half) is followable.
+- Does not repeat L1-07 (static friction on a given box) in method or numbers; adds the estimation kind.

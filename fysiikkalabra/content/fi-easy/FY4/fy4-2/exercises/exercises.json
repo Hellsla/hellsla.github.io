@@ -131,6 +131,37 @@
       "hints": [
         "Arvo on MAFY-taulukossa kohdassa *Aurinkokunta*."
       ]
+    },
+    {
+      "id": "fy4-2-L1-10",
+      "level": 1,
+      "text": "Matkustajakone kiihtyy kiitotiellä levosta nopeuteen $70\\,\\text{m/s}$. Siihen menee noin $25\\,\\text{s}$, ja kiihtyvyys on tasainen. Sitten kone nousee ilmaan. Arvioi ensin päässä, minkä suuruusluokan matkan kone kulkee kiitotiellä. Suuruusluokka on lähin kymmenpotenssi.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{0}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, jos kiihtyvyyden luku luetaan matkaksi: $a = 70\\,\\text{m/s} : 25\\,\\text{s} \\approx 2{,}8\\,\\text{m/s}^2$. Matkalla $10\\,\\text{m}$ kone saavuttaisi vain nopeuden $v \\approx 7{,}5\\,\\text{m/s}$, ei $70\\,\\text{m/s}$."
+        },
+        {
+          "text": "$10^{2}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, jos nopeuden luku $70$ luetaan matkaksi. Nopeus kertoo matkan sekunnissa. Koko lähdön keskinopeus on $35\\,\\text{m/s}$. Ajassa $25\\,\\text{s}$ matka on $35\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx 875\\,\\text{m}$, ei $70\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{3}\\,\\text{m}$",
+          "feedback": "Oikein: tasaisesti kiihtyvän liikkeen keskinopeus on $\\tfrac{1}{2}(0 + 70\\,\\text{m/s}) = 35\\,\\text{m/s}$. Siis $s = 35\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx 875\\,\\text{m}$. Se on satoja metrejä, lähes kilometri.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, jos kaavaan $s = \\tfrac{1}{2}at^2$ sijoitetaan kiihtyvyyden paikalle nopeus. Silloin saadaan $\\tfrac{1}{2} \\cdot 70 \\cdot 25^2 \\approx 2{,}2\\cdot10^{4}\\,\\text{m}$, ja kiitotie olisi $22\\,\\text{km}$ pitkä. Kaavassa on kiihtyvyys $a = v : t \\approx 2{,}8\\,\\text{m/s}^2$."
+        }
+      ]
     }
   ],
   "level2": [
