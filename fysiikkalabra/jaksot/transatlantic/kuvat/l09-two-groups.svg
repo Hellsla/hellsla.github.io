@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" role="presentation" focusable="false"><title>Dot plot of five readings for a foil cup and a wool cup with means and ranges</title>
-<rect x="0" y="0" width="640" height="430" fill="#fffdf8"/>
+
 <path d="M90 30V300H610" stroke="#012169" stroke-width="3" fill="none"/>
 <path d="M81 300.0H90" stroke="#012169" stroke-width="3"/>
 <foreignObject x="28" y="284.0" width="48" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:right;white-space:nowrap">$6$</div></foreignObject>

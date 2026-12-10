@@ -55,19 +55,23 @@
    "choices": [
     {
      "text": "Nopeus osoittaa kohti keskipistettä, koska kappale kaartaa jatkuvasti kohti ympyrän keskustaa.",
+     "figure": "fy5-3/pick-in",
      "feedback": "Kappale ei liiku kohti keskipistä, vaan pysyy koko ajan samalla etäisyydellä siitä. Kohti keskipistettä osoittaa kappaleeseen vaikuttava kokonaisvoima, ei nopeus."
     },
     {
      "text": "Nopeus osoittaa keskipisteestä poispäin, koska kappaleeseen vaikuttaa ulospäin työntävä voima.",
+     "figure": "fy5-3/pick-out",
      "feedback": "Mikään voima ei työnnä kappaletta ulospäin. Jos naru katkeaisi, kappale jatkaisi suoraan sen hetkisen nopeutensa suuntaan eikä lentäisi poispäin keskipisteestä."
     },
     {
      "text": "Nopeus on radan tangentin suuntainen, koska kappale liikkuu joka hetki radan suuntaan.",
+     "figure": "fy5-3/pick-tan",
      "feedback": "Oikein: nopeus on aina liikkeen suuntainen, ja ympyräradalla se on kohtisuorassa sädettä vastaan eli radan tangentin suuntainen. Suunta kääntyy kappaleen kiertäessä, joten nopeus muuttuu, vaikka vauhti pysyy samana.",
      "correct": true
     },
     {
      "text": "Nopeuden suunta pysyy kiinteänä, koska tasaisessa liikkeessä myös suunta pysyy samana.",
+     "figure": "fy5-3/pick-fixed",
      "feedback": "Tasainen tarkoittaa tässä vain vauhdin pysymistä samana. Nopeus on vektori, ja sen suunta kääntyy koko ajan, kun kappale kiertää rataa."
     }
    ]
