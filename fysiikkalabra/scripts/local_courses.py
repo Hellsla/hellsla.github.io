@@ -81,13 +81,19 @@ def label(code):
     return code if code.startswith("FY") else ""
 
 
-def load(lang=i18n.SOURCE):
+# Ahjo's three courses are in the registry (71.9, B 354: school, theme, status, descriptions in every language) but their
+# pages, tiles and links are Ahjo's own (scripts/ahjo.py, ahjo.json), so load() leaves them out and nothing builds
+# AHJO1.html or a second tile; load(registry=True) and validate() see them.
+AHJO_CODES = ("AHJO1", "AHJO2", "DRONELABRA")
+
+
+def load(lang=i18n.SOURCE, registry=False):
     """{code: course} published in lang: the Finnish registry with that language's texts over it. A test copy of the
-    project without the registry has no local courses."""
+    project without the registry has no local courses. Ahjo's courses (AHJO_CODES) only with registry=True."""
     src = ROOT / REGISTRY
     if not src.is_file(): return {}
     # In course-number order (teacher 2026-11-04 "kurssit numeroiden mukaisessa järjestyksessä"): FY9 before FY10, FY14
-    base = dict(sorted(((k, v) for k, v in json.loads(src.read_text()).items() if not k.startswith("_")), key=lambda kv: order(kv[0])))
+    base = dict(sorted(((k, v) for k, v in json.loads(src.read_text()).items() if not k.startswith("_") and (registry or k not in AHJO_CODES)), key=lambda kv: order(kv[0])))
     if lang == i18n.SOURCE: return base
     tr = ROOT / "content" / lang / REGISTRY
     tr = {k: v for k, v in json.loads(tr.read_text()).items() if not k.startswith("_")} if tr.is_file() else {}
@@ -107,7 +113,7 @@ def validate(curriculum):
     """Error lines for the Finnish registry: codes apart from the national modules, required texts, known statuses,
     prepare ids that are lessons of curriculum.json."""
     errs = []; lessons = {l["id"] for k, m in curriculum.items() if not k.startswith("_") for l in m.get("lessons", [])}
-    for code, c in load().items():
+    for code, c in load(registry=True).items():
         if not re.fullmatch(r"[A-Z][A-Za-z]*\d*", code): errs.append(f"{REGISTRY} {code}: a code is letters then digits (FY10, MS1)")
         if code in curriculum: errs.append(f"{REGISTRY} {code}: the code of a national module in curriculum.json")
         errs += [f"{REGISTRY} {code}: no {f}" for f in TEXT_FIELDS + ("status",) if not str(c.get(f, "")).strip()]
@@ -164,6 +170,22 @@ def head_rest(c, T):
             + (f'<p class="local-authors">{T("units.authors")}: {esc(", ".join(c["authors"][:-1]) + " " + T("units.and") + " " + c["authors"][-1] if len(c["authors"]) > 1 else c["authors"][0])}</p>' if c.get("authors") else "")
             + (f'<p class="notice local-language" role="note">{T("units.language_note_" + c["language"])}</p>' if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else "")
             + f'<p class="local-desc">{esc(c["description"])}</p>')
+
+
+def head_split(code, c, T):
+    """(top, notes) of a course page drawn from a unit (71.5, B2): the title block (icon, name, line), and the status and
+    language notes as ONE notice, which the unit's page puts below its picture and intro, so that on a phone the
+    first view is the picture and the sentence about the course. Same texts and meaning as head(); the description
+    is the page's meta line (the intro says it on the page)."""
+    top = f'<div class="mod-head">{head_icon(code, c)}<div><span class="eyebrow">{label(code) + " · " if label(code) else ""}{T("site.local_course_kind")}</span><h1>{esc(c["title"])}</h1></div></div>' \
+          f'<p class="lead">{esc(c["subtitle"])}</p>'
+    status = c["status"]
+    kind = f'<p class="notice local-kind" role="note">{T("site.local_distinct", school=esc(c["school"]))}</p>' if c.get("kind_note", True) else ""
+    parts = ([f'<strong>{T("site.local_status_" + status)}.</strong> {T("site.local_status_note_" + status)}'] if status != "ready" else []) \
+        + ([T("units.language_note_" + c["language"])] if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else [])
+    authors = (f'<p class="local-authors">{T("units.authors")}: {esc(", ".join(c["authors"][:-1]) + " " + T("units.and") + " " + c["authors"][-1] if len(c["authors"]) > 1 else c["authors"][0])}</p>' if c.get("authors") else "")
+    notes = kind + (f'<p class="notice local-status" role="note">{" ".join(parts)}</p>' if parts else "") + authors
+    return top, notes
 
 
 def head(code, c, T, start=""):

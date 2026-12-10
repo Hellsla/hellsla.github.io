@@ -318,6 +318,27 @@ Jäähtyminen hidastuu, koska luovutettu teho on verrannollinen lämpötilaeroon
 **Vastaus:** $57\,\text{kJ}$, kaksi merkitsevää numeroa kuten tiedoissa $0{,}80\,\text{kg}$ ja $80\,\text{K}$. Arvo $0{,}896\,\text{kJ}/(\text{kg}\cdot\text{K})$ on MAFY-taulukosta; eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Alumiinin $c \approx 0{,}9\,\text{kJ}/(\text{kg}\cdot\text{K})$, joten $0{,}80\,\text{kg}$ vaatii noin $0{,}72\,\text{kJ}$ jokaista kelviniä kohti. Kertaa $80\,\text{K}$ antaa noin $58\,\text{kJ}$, mikä sopii tulokseen. Tulos on positiivinen, koska kattila lämpenee.
 
+## fy3-6-L1-10
+**Kysytty:** lämpömäärän $Q$ suuruusluokka yksikössä $\text{J}$.
+**Periaate:** Veden lämmittämiseen tarvittava lämpömäärä on $Q = cm\Delta T$, kun vesi ei vaihda olomuotoa. Suuruusluokan arvioimiseen riittää, että massa, lämpötilan muutos ja ominaislämpökapasiteetti ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Täyden ammeen vesimäärä on noin $150\,\textsf{l}$ eli $m = 150\,\text{kg}$ (annettu; järkevä väli $120\ldots180\,\textsf{l}$). Hanaveden lämpötila on noin $10\,{}^\circ\text{C}$ (väli $8\ldots12\,{}^\circ\text{C}$) ja kylpylämpötila $38\,{}^\circ\text{C}$ (väli $36\ldots40\,{}^\circ\text{C}$). Ominaislämpökapasiteetti on $c = 4{,}182\,\text{kJ/(kg}\cdot\text{K)}$ (annettu).
+
+**Kaava symbolein.** $Q = cm\Delta T$, missä $\Delta T = T_\text{loppu} - T_\text{alku}$.
+
+**Arvio päässä.** $\Delta T \approx 28\,\text{K}$, $m = 150\,\text{kg}$ ja $c \approx 4\,\text{kJ/(kg}\cdot\text{K)}$ antavat $Q \approx 4 \cdot 150 \cdot 28\,\text{kJ}$. Se on noin $2 \cdot 10^{7}\,\text{J}$, siis noin $10^{7}\,\text{J}$.
+
+**Tarkempi lasku.** $\Delta T = 38\,{}^\circ\text{C} - 10\,{}^\circ\text{C} = 28\,\text{K}$ ja lämpömäärä on
+
+$$\begin{aligned} Q &= cm\Delta T \\ &= 4{,}182\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 150\,\text{kg} \\ &\cdot 28\,\text{K} \\ &= 17\,564\,\text{kJ} \end{aligned}$$
+
+Se on $1{,}8 \cdot 10^{7}\,\text{J}$. Kerroin $1{,}8$ on alle $3$, joten suuruusluokka on $10^{7}\,\text{J}$.
+
+**Vastaus:** $10^{7}\,\text{J}$.
+
+**Järkevyys:** Ääriarvoilla ($120\,\textsf{l}$ ja $\Delta T = 24\,\text{K}$ tai $180\,\textsf{l}$ ja $\Delta T = 32\,\text{K}$) tulos on $1{,}2 \cdot 10^{7}\ldots2{,}4 \cdot 10^{7}\,\text{J}$, eli aina sama suuruusluokka $10^{7}\,\text{J}$. Tulos on järkevä: $17{,}6\,\text{MJ}$ on noin $4{,}9\,\text{kWh}$, ja kolmen kilowatin lämmitin tuottaa sen alle kahdessa tunnissa.
+
 ## fy3-6-L2-09
 **Annettu:** kuparin massa $m = 3{,}0\,\text{kg}$, lämpötila $85\,{}^\circ\text{C} \to 25\,{}^\circ\text{C}$; kuvasta $c$
 **Kysytty:** putken luovuttama lämpömäärä $Q_\text{luov}$ kilojouleina

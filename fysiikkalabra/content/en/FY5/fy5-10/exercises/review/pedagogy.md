@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2e3722b12ecabffa
+CONTENT-HASH: 90a6fbdd77fbb62b
+SCOPE: delta added-exercise from 2e3722b12ecabffa base 16be6589b711
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- fy5-10-L2-09, option 10^-1 feedback — "its unit is not the metre" is true but f/v is given as 0.058; add "s/m" for clarity.
+- The task text says "Estimate in your head first" then the question; fine, but the question could be its own sentence "What is the order of magnitude ...?" (already close).
 
 ## Checked
-Delta round 1. The diff only removes the prefix "Example data: " from the task texts and capitalises the first letter. Numbers, symbols, figures, answers and feedback are unchanged. Each sentence still reads naturally and states its situation. The tasks still give the data the student needs, and no answer is disclosed. The change removes a label that interrupted the problem statement, so it helps the exercise levels and keeps the workload unchanged. Nothing outside the changed text is touched.
+- Level 2 fits: estimate plus reasoning on v = fλ; not the worked example.
+- Distractors map to real errors (highest sound, f/v, v·f); numbers verified (0.058, 6.9·10^3, 17 m).
+- The reasons separate λ = v/f from pitch/loudness confusion and constant-speed confusion; each feedback repairs.
+- Solution is complete: symbols, no conversion needed, estimate, exact, reasonableness (16...20 Hz range).

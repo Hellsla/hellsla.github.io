@@ -2,6 +2,11 @@
 Current I = Q / t, voltage U = E / Q (E the energy transferred to the charge Q), Q = N e with e = 1,602 · 10^-19 C.
 Prints {id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json
+import math
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
 
 e = 1.602e-19                                       # C, the elementary charge
 a = {}
@@ -24,5 +29,8 @@ a["fy6-1-L3-01"] = (2.0 * 3600) / 0.25 / 3600       # 2,0 Ah = 7200 C; t = Q / I
 a["fy6-1-L3-02"] = (9.0 * 0.50 * 3600) / (1.5 * 2.5 * 3600)   # E = U Q: 16 200 J and 13 500 J; ratio 1,2
 a["fy6-1-L3-04"] = sum(U * I for U, I in [(4.0, 0.80), (3.8, 0.75), (3.7, 0.70), (3.6, 0.60), (3.4, 0.50)])   # E = U I t per hour (t = 1,0 h) in Wh: 3,20 + 2,85 + 2,59 + 2,16 + 1,70 = 12,5 Wh
 a["fy6-1-L3-05"] = (0.40 / e) / 1.3e23 * 1000       # N/t = I / e = 2,50 · 10^18 1/s; v = (N/t) / n = 1,92 · 10^-5 m/s = 0,0192 mm/s
+# L1-10 (order of magnitude, multiple choice, no printed key): N = I t / e = 0,010 A · 1,0 s / e = 6,24 · 10^16 -> 10^17 (R1: mantissa not in 2,5…3,5; R2: 9,5…10,5 mA give 5,93…6,55 · 10^16, same decade)
+ref = 0.010 * 1.0 / e;  lo = 0.0095 * 1.0 / e;  hi = 0.0105 * 1.0 / e
+assert decade(lo) == decade(ref) == decade(hi) == 17 and not 2.5 <= mant(ref) < 3.5
 # L3-03 (words, a drawing task): two cells in series, a switch, a lamp and an ammeter in one loop; model figure kaavio-malli
 print(json.dumps(a))

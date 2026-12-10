@@ -3,6 +3,16 @@ Electrical energy E = P t (kW · h = kWh, W · s = J), with P = U I; 1 kWh = 100
 Cost = price per kWh · E + fixed fees. Devices run at their rated power the whole time given.
 Prints {exercise id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json
+import math
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+
+
+def decade(x):
+    n = math.floor(math.log10(x))
+    return n if mant(x) < 3 else n + 1
+
 
 a = {}
 # Level 1: one formula, values given
@@ -51,4 +61,10 @@ P_B = E_B / (365 * 24) * 1000                             # b) 440 kWh : 8760 h 
 K_A, K_B = 10 * 0.20 * E_A, 10 * 0.20 * E_B               # c) ten years at 0,20 EUR/kWh: 688 EUR and 880 EUR, difference 192 EUR
 a["fy6-7-L2-09"] = E_A / (365 * 24) * 1000                # b) 344 kWh : 8760 h = 0,03927 kW = 39,27 W
 k_A = a["fy6-7-L2-09"] / 100                              # d) a 100 W compressor would run 0,39 of the time
+# L2-10 is multiple choice (order of magnitude): sauna heater 8,0 kW for about 2 h, 1 kWh = 3,6 MJ; no printed key
+ref = 8.0 * 2.0 * 3.6e6                                   # 16 kWh = 5,76e7 J (R1: mantissa 5,76 is not in 2,5...3,5)
+lo, hi = 8.0 * 1.5 * 3.6e6, 8.0 * 2.5 * 3.6e6             # defensible t 1,5...2,5 h: 4,3e7 ... 7,2e7 J (R2)
+assert decade(lo) == decade(ref) == decade(hi) == 8 and not 2.5 <= mant(ref) < 3.5
+# the wrong choices: 2 s -> 1,6e4 J; 120 s -> 9,6e5 J; kilo twice -> 5,76e10 J
+assert [decade(x) for x in (8000 * 2, 8000 * 120, 8e6 * 7200)] == [4, 6, 11]
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

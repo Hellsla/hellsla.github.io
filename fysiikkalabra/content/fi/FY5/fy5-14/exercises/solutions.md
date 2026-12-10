@@ -284,3 +284,24 @@ Luotettavassa tutkimuksessa sama kappale soitetaan samalla voimakkuudella kummal
 
 Koehenkilöitä on niin paljon, että ero erottuu satunnaisvaihtelusta tilastollisesti, ja tulos vertaisarvioidaan ja toistetaan riippumattomissa ryhmissä.
 **Mallin ja aineiston rajat:** Äänen nopeus riippuu ilman lämpötilasta, joten aallonpituudet muuttuvat hieman lämpötilan mukana, taajuudet eivät. Aineisto on lehtiartikkeli, joka kuvaa väitteitä ja haastattelee muusikkoa. Se ei ole tutkimus, joten se ei yksin todista väitteitä oikeiksi eikä vääriksi.
+
+## fy5-14-L1-11
+**Kysytty:** äänen aallonpituuden $\lambda$ suuruusluokka.
+**Periaate:** Aalto etenee yhdessä jaksossa yhden aallonpituuden, joten aallon nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $v = f\lambda$. Suuruusluokan arvioimiseen riittää, että taajuus ja nopeus ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Taajuus $f = 2{,}0\,\text{kHz} = 2000\,\text{Hz}$ ja äänen nopeus ilmassa $v = 343{,}4\,\text{m/s}$ (molemmat annettu; MAFY, $20\,{}^\circ\text{C}$). Kylmemmässä ilmassa nopeus on pienempi, esimerkiksi $331\,\text{m/s}$ lämpötilassa $0\,{}^\circ\text{C}$.
+
+**Kaava symbolein.** $v = f\lambda$, joten $\lambda = \dfrac{v}{f}$.
+
+**Muunnos.** $2{,}0\,\text{kHz} = 2{,}0\cdot10^{3}\,\text{Hz}$.
+
+**Arvio päässä.** $v \approx 3\cdot10^{2}\,\text{m/s}$ ja $f \approx 2\cdot10^{3}\,\text{Hz}$ antavat $\lambda \approx 10^{-1}\,\text{m}$.
+
+**Tarkempi lasku.** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ &= \dfrac{343{,}4\,\text{m/s}}{2{,}0\cdot10^{3}\,\text{Hz}} \\ &= 0{,}1717\,\text{m} \\ &= 1{,}7\cdot10^{-1}\,\text{m} \end{aligned}$$
+
+ Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{-1}\,\text{m}$.
+
+**Vastaus:** $10^{-1}\,\text{m}$.
+
+**Järkevyys:** Nopeudella $331\ldots343{,}4\,\text{m/s}$ aallonpituus on $0{,}166\ldots0{,}172\,\text{m}$, aina sama suuruusluokka. Luku on järkevä: ääni, jonka aallonpituus on noin $17\,\text{cm}$, on korkea, mutta kuuluva piippaus, ja kuuloalueen korkeimman äänen ($20\,\text{kHz}$) aallonpituus on vielä kymmenesosa tästä.

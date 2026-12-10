@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7fda86c22f2d15e3
-SCOPE: delta wording from bb4c59d60a1ec530 base bad608b
+CONTENT-HASH: 8217bed182aa7d58
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- L3-04 (hourly prices, moving the heater load) Kaava block: it now runs E = Pt, then K_kallis = a_kallis E and K_halpa = a_halpa E, then S = K_kallis − K_halpa, then the factored form S = E(a_kallis − a_halpa). The saving is defined as a difference of two costs before the shortcut appears, which is the missing step for students who would otherwise take the factored form on trust.
-- The change touches no numbers, answers, units, levels or figures. The Periaate (energy stays the same, the price changes) matches the new lines.
-- Symbols are consistent with the rest of the solution (K, a, S, E_varaaja) and the substitution line that follows.
-- The same fix is in this language version as in the Finnish one.
+- "at full power" makes the assumption explicit in task and solution.
+- "more than three orders of magnitude" is correct (ratio 3600); "120 min" fixes the unit slip.
+- Comparison now "about 150 times as much energy as such a car has in motion": 5.76e7 / 3.9e5 = 148, correct.
+- Wrong choices each name a real error with consequence computed; matches the fi set.

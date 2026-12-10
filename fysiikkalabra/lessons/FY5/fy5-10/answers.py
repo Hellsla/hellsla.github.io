@@ -1,7 +1,11 @@
 """Every answer in exercises.json for fy5-10, computed from the task data (python -I answers.py).
 The wave equation v = fλ = λ/T (f = 1/T), and for a pulse or a crest v = s/t (constant speed in one medium).
 Prints {exercise id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
-import json
+import json, math
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
 
 a = {}
 # Level 1: one formula, values given
@@ -43,4 +47,7 @@ a["fy5-10-L3-05"] = 10.0 / (5.0 * 0.80) + 6.0 / (5.0 * 0.50)   # 4,9 s
 a["fy5-10-L1-10"] = 5120 / 1000.0
 # L2-08 (figure fy5-10/valokuva): crests at 0,5 m and 2,0 m, λ = 1,5 m; v = 3,0 m/s; T = λ/v = 1,5 m / 3,0 m/s = 0,50 s
 a["fy5-10-L2-08"] = (2.0 - 0.5) / 3.0
+# L2-09 (order of magnitude, no printed key): lambda = v/f, v = 343,4 m/s (MAFY, 20 C), f = 20 Hz; reference 17,17 m; defensible extremes f 16...20 Hz, v 331,5...343,4 m/s
+ref = 343.4 / 20; lo = 331.5 / 20; hi = 343.4 / 16   # 17,2 m; 16,6...21,5 m
+assert decade(lo) == decade(ref) == decade(hi) == 1 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
