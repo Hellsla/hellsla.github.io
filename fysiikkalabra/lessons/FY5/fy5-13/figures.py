@@ -312,10 +312,101 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "superpositio": superposition, "solmut": nodes, "kieli": string_modes, "putket": pipes,
+# --- Kuvavaihtoehdot (työjono 61.3): the figures of the picture options ---
+from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, SAND_LIGHT, GRAIN, IRON, METAL_EDGE, n
+from fbd import FORCE, VELOCITY, NET
+
+
+# Kertaus: a string fixed to the wall on the right; the dashed grey pulse is the one that arrives (up, moving right), the solid pulse is what
+# the option says comes back (moving left). Options: upside down, upright, none, upright and twice as high.
+def _opt_refl(fid, label, h):
+    f = Fig(fid, 230, label, width=400, size=26)
+    y0 = 120
+    f.line(20, y0, 346, y0, INK, 3.5)
+    f.rect(346, 60, 16, 120, RULE_LIGHT, MUTED, 2.5)
+
+    def bump(cx, height, color, w, dash):
+        pts = [(x, y0 - height * math.exp(-((x - cx) / 24) ** 2)) for x in range(cx - 70, cx + 71, 3)]
+        f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in pts), stroke=color, w=w, extra=f'stroke-dasharray="{dash}"' if dash else "")
+
+    bump(270, 40, MUTED, 2.5, "7 6")
+    f.arrow(250, 204, 310, 204, MUTED, 3.5, 14)
+    if h:
+        bump(120, h, INK, 4, None)
+        f.arrow(150, 212, 90, 212, INK, 3.5, 14)
+    return f.svg()
+
+
+_R_BASE = "Vaihtoehto: naru, jonka oikea pää on kiinni seinässä. Harmaa katkoviivapulssi on seinää kohti etenevä, lepoaseman yläpuolella oleva pulssi, ja harmaa nuoli näyttää sen suunnan. "
+
+
+def opt_refl_inv():
+    return _opt_refl("fy513-opt-inv", _R_BASE + "Mustalla piirretty seinältä palaava pulssi etenee vasemmalle ja on yhtä suuri mutta lepoaseman alapuolella.", -40)
+
+
+def opt_refl_up():
+    return _opt_refl("fy513-opt-up", _R_BASE + "Mustalla piirretty seinältä palaava pulssi etenee vasemmalle ja on yhtä suuri ja yhä lepoaseman yläpuolella.", 40)
+
+
+def opt_refl_none():
+    return _opt_refl("fy513-opt-none", _R_BASE + "Seinältä ei palaa pulssia: naru on seinän vieressä suora.", 0)
+
+
+def opt_refl_double():
+    return _opt_refl("fy513-opt-double", _R_BASE + "Mustalla piirretty seinältä palaava pulssi etenee vasemmalle, on lepoaseman yläpuolella ja kaksi kertaa niin korkea kuin tuleva pulssi.", 80)
+
+
+# Tarkistus 1: the string of a guitar from end to end (length L); the curves show the two extreme shapes of the standing wave the option
+# describes: one half wavelength with a loop in the middle, one whole wavelength, a half wavelength with loops at the ends, a quarter wavelength.
+def _opt_mode(fid, label, kind):
+    f = Fig(fid, 230, label, width=400, size=26)
+    x0, x1, y0, A = 40, 360, 105, 50
+    Lw = x1 - x0
+    fn = {"half": lambda u: math.sin(math.pi * u), "whole": lambda u: math.sin(2 * math.pi * u),
+          "freeends": lambda u: math.cos(math.pi * u), "quarter": lambda u: math.sin(math.pi * u / 2)}[kind]
+    for sgn in (1, -1):
+        pts = [(x0 + Lw * i / 160, y0 - sgn * A * fn(i / 160)) for i in range(161)]
+        f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in pts), stroke=COLD, w=4)
+    f.line(x0, y0, x1, y0, MUTED, 1.5, "6 5")
+    f.circle(x0, y0, 7, INK); f.circle(x1, y0, 7, INK)
+    f.line(x0, 190, x1, 190, INK, 2)
+    f.line(x0, 182, x0, 198, INK, 2); f.line(x1, 182, x1, 198, INK, 2)
+    f.tex((x0 + x1) / 2, 214, r"L", "middle")
+    return f.svg()
+
+
+_M_BASE = "Vaihtoehto: kitaran kieli päästä päähän, pituus L merkitty alle; siniset käyrät ovat seisovan aallon kaksi ääriasentoa. "
+
+
+def opt_mode_half():
+    return _opt_mode("fy513-opt-half", _M_BASE + "Käyrät muodostavat yhden silmukan, jonka suurin poikkeama on kielen keskellä ja päät ovat paikallaan: kielen pituus on puolet aallonpituudesta.", "half")
+
+
+def opt_mode_whole():
+    return _opt_mode("fy513-opt-whole", _M_BASE + "Käyrät muodostavat kaksi silmukkaa, ja kielen keskikohta on paikallaan: kielen pituus on yksi aallonpituus.", "whole")
+
+
+def opt_mode_free():
+    return _opt_mode("fy513-opt-free", _M_BASE + "Käyrien suurin poikkeama on kielen kummassakin päässä ja keskikohta on paikallaan: kielen pituus on puolet aallonpituudesta.", "freeends")
+
+
+def opt_mode_quarter():
+    return _opt_mode("fy513-opt-quarter", _M_BASE + "Käyrät ovat paikallaan vasemmassa päässä ja poikkeavat eniten oikeassa päässä: kielen pituus on neljännes aallonpituudesta.", "quarter")
+
+
+FIGURES = {"opt-inv": opt_refl_inv, "opt-up": opt_refl_up, "opt-none": opt_refl_none, "opt-double": opt_refl_double, "opt-half": opt_mode_half, "opt-whole": opt_mode_whole, "opt-free": opt_mode_free, "opt-quarter": opt_mode_quarter,
+           "hero": hero, "superpositio": superposition, "solmut": nodes, "kieli": string_modes, "putket": pipes,
            "kuvio-tehtava": task_string}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-inv": "safe: one option of Kertaus (returning pulse upside down), no verdict",
+    "opt-up": "safe: one option of Kertaus (returning pulse upright), no verdict",
+    "opt-none": "safe: one option of Kertaus (no pulse returns), no verdict",
+    "opt-double": "safe: one option of Kertaus (returning pulse upright and twice as high), no verdict",
+    "opt-half": "safe: one option of Tarkistus 1 (half wavelength, loop in the middle), no verdict",
+    "opt-whole": "safe: one option of Tarkistus 1 (one wavelength), no verdict",
+    "opt-free": "safe: one option of Tarkistus 1 (half wavelength, loops at the ends), no verdict",
+    "opt-quarter": "safe: one option of Tarkistus 1 (a quarter wavelength), no verdict",
     "superpositio": "reveals: the standing wave as the sum of a wave and its reflection, nodes λ/2 apart, one at the fixed end",
     "solmut": "reveals: node to node λ/2, node to antinode λ/4",
     "kieli": "reveals: L = n·λn/2 for a string fixed at both ends, n = 1, 2, 3",

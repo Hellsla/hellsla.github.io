@@ -23,25 +23,30 @@
       "id": "kertaus",
       "stage": "herata",
       "type": "choice",
+      "layout": "figures",
       "title": "Recap: reflection from a fixed end",
       "optional": true,
       "prompt": "The right end of a rope is fixed to a wall. A single wave pulse above the rest position of the rope travels along the rope towards the wall. What kind of pulse returns from the wall?",
       "choices": [
         {
           "text": "A pulse of the same size, now below the rest position.",
+          "figure": "fy5-13/opt-inv",
           "correct": true,
           "feedback": "Correct. At a fixed end the wave is reflected in the opposite phase (chapter *A wave meets an obstacle or a gap*): the wall pulls the rope in the direction opposite to the pulse, so the end stays in place. Today we investigate what happens when the incident and the reflected wave travel in the rope at the same time."
         },
         {
           "text": "A pulse of the same size, still above the rest position.",
+          "figure": "fy5-13/opt-up",
           "feedback": "That is what happens at a free end, which is able to move. A fixed end does not move, so the wall pulls the rope in the opposite direction and the pulse is turned below the rest position."
         },
         {
           "text": "Nothing, because the wall stops the pulse and its energy disappears.",
+          "figure": "fy5-13/opt-none",
           "feedback": "A fixed end cannot take in energy, because it does not move. Therefore almost the whole pulse is reflected back, and it is turned below the rest position at the same time."
         },
         {
           "text": "A pulse twice as large, because the incident and the reflected pulse add up.",
+          "figure": "fy5-13/opt-double",
           "feedback": "The incident and the reflected pulse add up only at the moment when they overlap near the wall. One pulse of the same size returns, turned below the rest position."
         }
       ]
@@ -375,24 +380,29 @@
       "id": "tarkistus-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Concept",
       "prompt": "A guitar string vibrates at its fundamental frequency. Which description of the string is correct?",
       "choices": [
         {
           "text": "The length of the string is half a wavelength, and the middle of the string is an antinode.",
+          "figure": "fy5-13/opt-half",
           "correct": true,
           "feedback": "Correct. There is a node at each fixed end, and at the fundamental frequency there is one antinode between them. From node to node is $\\tfrac{\\lambda}{2}$, so $\\lambda_1 = 2L$."
         },
         {
           "text": "The length of the string is one wavelength, and the middle of the string is a node.",
+          "figure": "fy5-13/opt-whole",
           "feedback": "This describes the second natural frequency of the string, at which the string has two loops and a node in the middle. At the fundamental frequency there is one loop, so the length of the string is only half a wavelength."
         },
         {
           "text": "The length of the string is half a wavelength, and the ends of the string are antinodes.",
+          "figure": "fy5-13/opt-free",
           "feedback": "The fixed ends cannot move, so there is always a node at them. The antinode, where the motion is greatest, is in the middle of the string at the fundamental frequency."
         },
         {
           "text": "The length of the string is a quarter of a wavelength, and one end is an antinode.",
+          "figure": "fy5-13/opt-quarter",
           "feedback": "A quarter of a wavelength suits a tube closed at one end, which has an antinode at its open end. Both ends of a guitar string are fixed and so nodes, so the length of the string is half a wavelength."
         }
       ]
