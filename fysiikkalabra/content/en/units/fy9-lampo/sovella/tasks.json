@@ -1247,7 +1247,7 @@
             {
               "key": "assumptions",
               "points": 1,
-              "detail": "States the assumptions: the room is sealed, the temperature is the same throughout the room and all the excess vapour condenses (in reality the water condenses on cold surfaces)."
+              "detail": "States the assumptions: the room is sealed, the temperature is the same throughout the room and the surfaces do not absorb water (in reality the water condenses on cold surfaces)."
             }
           ]
         }
@@ -1283,7 +1283,7 @@
           "answer": {
             "value": 98.66,
             "unit": "kPa",
-            "tolerance": 0.03
+            "tolerance": 0.02
           },
           "criteria": [
             {
@@ -1310,14 +1310,10 @@
           "text": "The vessel is heated to $30\\,{}^\\circ\\text{C}$. Calculate the total pressure in the vessel.",
           "hints": [
             "Which quantities stay the same for the air? Which pressure belongs to the water vapour at the new temperature?",
-            "The volume and the amount of the air are constant, so $\\dfrac{p}{T}$ is constant. The vapour is saturated, so its pressure is read from the table for the new temperature.",
+            "The volume and the amount of the air are constant, so $\\dfrac{p_\\text{air}}{T}$ is constant. The vapour is saturated, so its pressure is read from the table for the new temperature.",
             "Calculate the new partial pressure of the air from $\\dfrac{p_\\text{air}'}{T'} = \\dfrac{p_\\text{air}}{T}$ with kelvin temperatures and add the saturated vapour pressure."
           ],
-          "answer": {
-            "value": 106.3,
-            "unit": "kPa",
-            "tolerance": 0.03
-          },
+          "check": false,
           "criteria": [
             {
               "text": "Concludes that the vapour is saturated, so its pressure is the saturated vapour pressure at $30\\,{}^\\circ\\text{C}$ and it is not found from the ratio of the ideal gas law.",
@@ -1350,11 +1346,7 @@
             "Do the same as in part b at the new temperature. What is the saturated vapour pressure at $100\\,{}^\\circ\\text{C}$?",
             "Calculate the partial pressure of the air at $100\\,{}^\\circ\\text{C}$ directly from the initial state, from $98.66\\,\\text{kPa}$ of part a, and add the saturated vapour pressure."
           ],
-          "answer": {
-            "value": 227.0,
-            "unit": "kPa",
-            "tolerance": 0.03
-          },
+          "check": false,
           "criteria": [
             {
               "key": "equation",

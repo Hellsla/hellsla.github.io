@@ -1262,7 +1262,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Celsius degrees to kelvins, kilopascals to pascals and grams to kilograms; three significant figures."
+              "detail": "Celsius degrees to kelvins, kilopascals to pascals and grams to kilograms; two or three significant figures."
             },
             {
               "key": "reasonableness",
@@ -1300,12 +1300,12 @@
             {
               "key": "calculation",
               "points": 2,
-              "detail": "$\\rho_\\text{air} = \\dfrac{pM}{RT} \\approx 1.22\\,\\text{kg/m}^3$, $F_\\text{buoyant} \\approx 18.0\\,\\text{N}$, $G \\approx 10.8\\,\\text{N}$ and $a \\approx 6.5\\,\\text{m/s}^2$."
+              "detail": "$\\rho_\\text{air} = \\dfrac{pM}{RT} \\approx 1.22\\,\\text{kg/m}^3$, $F_\\text{buoyant} \\approx 18.0\\,\\text{N}$, $G \\approx 10.8\\,\\text{N}$ and $a \\approx 6.5\\,\\text{m/s}^2$. The density of air is calculated at $15\\,{}^\\circ\\text{C}$, not with the value $1.29\\,\\text{kg/m}^3$ of the chapter."
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "The density of air is calculated at $15\\,{}^\\circ\\text{C}$, not with the value $1.29\\,\\text{kg/m}^3$ of the chapter; three significant figures."
+              "detail": "The temperature in kelvins and the pressure in pascals; two or three significant figures."
             },
             {
               "key": "reasonableness",
@@ -1431,7 +1431,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "The answer as the mass of the load in tonnes with three significant figures; the mass of the barge itself has been subtracted from the total."
+              "detail": "The answer as the mass of the load in tonnes with two or three significant figures; the mass of the barge itself has been subtracted from the total."
             }
           ]
         },

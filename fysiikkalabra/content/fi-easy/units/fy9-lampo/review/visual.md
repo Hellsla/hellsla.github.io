@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 05e1567fe669ac56
+CONTENT-HASH: 0f1889a5b287c20b
+
+This is a delta review of the new tasks s9 and s10 only (fi-easy).
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] s8 Annettu at 390 px: "0–20 kJ" breaks after the dash ("0–" / "20 kJ"). Keep it together, for example "väli $0$ … $20\,\text{kJ}$" or a non-breaking form.
-- [Minor] s8 Järkevyys at 390 px: "Samasta kuvaajasta saadaan sulamislämpö" is followed directly by the display formula without a colon. Add one, as in the next paragraph.
-- [Minor] s8 Sijoitus: 2083 J/(kg·K) (four significant figures) is rounded to 2,1 kJ/(kg·K) in Vastaus. Acceptable as an intermediate value; the answer line already states the significant figures.
+- [Minor] s9 d answer and s10 situation ($1{,}0\,\text{l}$, $0{,}1\,\text{l}$; en $0.1\,\text{l}$) — in KaTeX's serif the unit "l" is nearly identical to the digit 1, so "0,1 l" reads as "0,11" at 390 px. The project writes litres as \text{l}, so this is a convention matter: if the convention is ever revisited use \ell or dm^3; no change asked here.
+- [Minor] s10 b/c Muunnokset (Conversions) — the first row $T = 20 + 273{,}15$ has no unit/°C before the result row $= 293{,}15\,\text{K}$; add $\,{}^\circ\text{C}$ or write $T = (20 + 273{,}15)\,\text{K}$.
+- [Minor] s9 task text — "10 °C 1,227 kPa" put two quantities side by side without a separator; the sentence reads smoother with "on 1,227 kPa" after a comma (equivalent in en/fi-easy).
+- [Minor] Rubric step chips list "Kuvaaja / Graph" although the tasks have no graph; page-wide behaviour, not specific to the new tasks.
 
 ## Checked
-- Hash verified 05e1567fe669ac56 (units.py hash).
-- check_layout.py fy9-lampo at 360 and 390: OK for fy, en and fi-easy (en has the known clipped formula listed in FY9.tsv).
-- Opened contact-1 and contact-2, tutki-390-2 and tutki-390-3 (open s8 solution at 390 px), and tutki-1280-2.
-- At 390 px the s8 Muunnokset, Sijoitus and Vastaus are fully visible, with no clipping or overflow. The Sijoitus first row is now a fraction plus a result line.
-- No 360 px captures exist; 360 px rests on check_layout.py alone.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- Playwright chromium at 360, 390, 768, 1280 px, all three languages (this report: fi-easy): s9 and s10 opened with all hints, model answers (seven-step blocks) and rubrics; full-height captures of both tasks taken (deviceScaleFactor 1), read in slices at 390 and 360 px (fi s9 390, fi s10 360, en s9/s10 360, fi-easy s9 360 and others); no horizontal overflow (document width equals viewport), no stray dollar signs or markup.
+- Aligned substitution rows, display formulas inserted between paragraphs in s9 d Järkevyys, fractions and sub/superscripts render without clipping at 360 px; decimal comma (fi, fi-easy) and point (en), thin-spaced upright SI units and ${}^\circ\text{C}$ consistent; terminology consistent across the three languages; Common mistakes and Also accepted lists clean.

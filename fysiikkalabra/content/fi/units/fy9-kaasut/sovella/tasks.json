@@ -1262,7 +1262,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Celsiusasteet kelvineiksi, kilopascalit pascaleiksi ja grammat kilogrammoiksi; kolme merkitsevää numeroa."
+       "detail": "Celsiusasteet kelvineiksi, kilopascalit pascaleiksi ja grammat kilogrammoiksi; kaksi tai kolme merkitsevää numeroa."
       },
       {
        "key": "reasonableness",
@@ -1300,12 +1300,12 @@
       {
        "key": "calculation",
        "points": 2,
-       "detail": "$\\rho_\\text{ilma} = \\dfrac{pM}{RT} \\approx 1{,}22\\,\\text{kg/m}^3$, $F_\\text{noste} \\approx 18{,}0\\,\\text{N}$, $G \\approx 10{,}8\\,\\text{N}$ ja $a \\approx 6{,}5\\,\\text{m/s}^2$."
+       "detail": "$\\rho_\\text{ilma} = \\dfrac{pM}{RT} \\approx 1{,}22\\,\\text{kg/m}^3$, $F_\\text{noste} \\approx 18{,}0\\,\\text{N}$, $G \\approx 10{,}8\\,\\text{N}$ ja $a \\approx 6{,}5\\,\\text{m/s}^2$. Ilman tiheys lasketaan lämpötilassa $15\\,{}^\\circ\\text{C}$, ei luvun arvolla $1{,}29\\,\\text{kg/m}^3$."
       },
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Ilman tiheys lasketaan $15\\,{}^\\circ\\text{C}$:n lämpötilassa, ei luvun arvolla $1{,}29\\,\\text{kg/m}^3$; kolme merkitsevää numeroa."
+       "detail": "Lämpötila kelvineinä ja paine pascaleina; kaksi tai kolme merkitsevää numeroa."
       },
       {
        "key": "reasonableness",
@@ -1431,7 +1431,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Vastaus lastin massana tonneina kolmella merkitsevällä numerolla; kokonaismassasta on vähennetty proomun oma massa."
+       "detail": "Vastaus lastin massana tonneina kahdella tai kolmella merkitsevällä numerolla; kokonaismassasta on vähennetty proomun oma massa."
       }
      ]
     },

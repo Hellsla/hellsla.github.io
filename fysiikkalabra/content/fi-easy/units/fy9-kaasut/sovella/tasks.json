@@ -1262,7 +1262,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Celsiusasteet kelvineiksi, kilopascalit pascaleiksi ja grammat kilogrammoiksi. Kolme merkitsevää numeroa."
+              "detail": "Celsiusasteet kelvineiksi, kilopascalit pascaleiksi ja grammat kilogrammoiksi. Kaksi tai kolme merkitsevää numeroa."
             },
             {
               "key": "reasonableness",
@@ -1300,12 +1300,12 @@
             {
               "key": "calculation",
               "points": 2,
-              "detail": "$\\rho_\\text{ilma} = \\dfrac{pM}{RT} \\approx 1{,}22\\,\\text{kg/m}^3$, $F_\\text{noste} \\approx 18{,}0\\,\\text{N}$, $G \\approx 10{,}8\\,\\text{N}$ ja $a \\approx 6{,}5\\,\\text{m/s}^2$."
+              "detail": "$\\rho_\\text{ilma} = \\dfrac{pM}{RT} \\approx 1{,}22\\,\\text{kg/m}^3$, $F_\\text{noste} \\approx 18{,}0\\,\\text{N}$, $G \\approx 10{,}8\\,\\text{N}$ ja $a \\approx 6{,}5\\,\\text{m/s}^2$. Ilman tiheys lasketaan lämpötilassa $15\\,{}^\\circ\\text{C}$. Luvun arvoa $1{,}29\\,\\text{kg/m}^3$ ei käytetä."
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Ilman tiheys lasketaan lämpötilassa $15\\,{}^\\circ\\text{C}$. Luvun arvoa $1{,}29\\,\\text{kg/m}^3$ ei käytetä. Kolme merkitsevää numeroa."
+              "detail": "Lämpötila on kelvineinä ja paine pascaleina. Kaksi tai kolme merkitsevää numeroa."
             },
             {
               "key": "reasonableness",
@@ -1359,7 +1359,7 @@
         "fy4-5",
         "fy3-4"
       ],
-      "text": "Proomu on suorakulmaisen särmiön muotoinen. Sen pohja on $12{,}0\\,\\text{m} \\times 4{,}0\\,\\text{m}$ ja rungon korkeus on $1{,}50\\,\\text{m}$. Tyhjän proomun massa on $9{,}0\\,\\text{t}$ ($1\\,\\text{t} = 1000\\,\\text{kg}$). Proomu kelluu pohja vaakasuorassa. Turvamääräys sanoo: kannen reunan ja vedenpinnan väliin on jäätävä vähintään $0{,}40\\,\\text{m}$. Joen veden tiheys on $1000\\,\\text{kg/m}^3$ ja meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$.",
+      "text": "Proomu on suorakulmaisen särmiön muotoinen. Sen pohja on $12{,}0\\,\\text{m} \\times 4{,}0\\,\\text{m}$ ja rungon korkeus on $1{,}50\\,\\text{m}$. Tyhjän proomun massa on $9{,}0\\,\\text{t}$ ($1\\,\\text{t} = 1000\\,\\text{kg}$). Proomu kelluu pohja vaakasuorassa. Turvamääräys sanoo: kannen reunan ja vedenpinnan väliin on jäätävä vähintään $0{,}40\\,\\text{m}$. Joen veden tiheys on $1000\\,\\text{kg/m}^3$ ja meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$. Syväys on matka, jonka proomun pohja on veden pinnan alla. Vapaalaita on matka kannen reunasta vedenpintaan.",
       "parts": [
         {
           "id": "a",
@@ -1405,7 +1405,7 @@
           "text": "Kuinka suuren lastin proomu saa kuljettaa joessa?",
           "hints": [
             "Mikä rajoittaa lastin suuruutta? Kuinka syvälle pohja saa enintään painua?",
-            "Suurin syväys on rungon korkeus miinus vapaalaita. Suurinta syväystä vastaava kokonaismassa saadaan kelluvan kappaleen ehdosta $m_\\text{kok} = \\rho A h_\\text{max}$."
+            "Suurin syväys on rungon korkeus miinus vapaalaita. Laske kokonaismassa, kun syväys on suurin. Käytä ehtoa noste = paino: $m_\\text{kok} = \\rho A h_\\text{max}$."
           ],
           "answer": {
             "value": 43.8,
@@ -1431,7 +1431,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Vastaus on lastin massa tonneina kolmella merkitsevällä numerolla. Proomun oma massa on vähennetty kokonaismassasta."
+              "detail": "Vastaus on lastin massa tonneina kahdella tai kolmella merkitsevällä numerolla. Proomun oma massa on vähennetty kokonaismassasta."
             }
           ]
         },
@@ -1442,7 +1442,7 @@
           "text": "Lastattu proomu hinataan joesta merelle. Sen kokonaismassa on sama kuin b-kohdassa. Laske, kuinka syvällä pohja on meriveden pinnan alla. Perustele, miksi syväys on erilainen kuin joessa, vaikka noste on molemmissa yhtä suuri.",
           "hints": [
             "Mikä on noste joessa ja mikä merellä? Mikä niissä on erilaista?",
-            "Merellä kelluminen antaa saman ehdon $\\rho_\\text{meri} A h = m_\\text{kok}$. Ratkaise $h$ ja vertaa jokivedessä saatuun arvoon $1{,}10\\,\\text{m}$."
+            "Merellä pätee sama ehto $\\rho_\\text{meri} A h = m_\\text{kok}$. Ratkaise $h$. Vertaa tulosta jokiveden arvoon $1{,}10\\,\\text{m}$."
           ],
           "answer": {
             "value": 1.078,

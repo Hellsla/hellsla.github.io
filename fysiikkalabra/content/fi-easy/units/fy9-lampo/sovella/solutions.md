@@ -543,9 +543,9 @@ $$
 **Järkevyys:** Osapaine on pienempi kuin kylläisen höyryn paine, kuten pitääkin: huoneilma ei ole kylläistä. Ilmanpaineesta $101\,\text{kPa}$ vesihöyry on vain noin $1{,}6\,\%$.
 
 ### b)
-**Kysytty:** huurtuuko $10\,{}^\circ\text{C}$ lämpimän lasin pinta, kastepisteen avulla
-**Periaate:** Lasin pinnan lähellä ilma jäähtyy. Kun ilma jäähtyy, vesihöyryn osapaine pysyy lähes samana, mutta kylläisen höyryn paine pienenee voimakkaasti. Lämpötilaa, jossa osapaine on yhtä suuri kuin kylläisen höyryn paine, sanotaan kastepisteeksi. Jos pinta on kastepistettä kylmempi, osa vesihöyrystä tiivistyy pisaroiksi.
-**Mallivastaus:** Lämpötilassa $10\,{}^\circ\text{C}$ kylläisen höyryn paine on $1{,}227\,\text{kPa}$, mutta huoneilman vesihöyryn osapaine on $1{,}64\,\text{kPa}$, noin $1{,}3$-kertainen. Lasin pinnalla ilma ei voi sisältää niin paljon höyryä, joten osa tiivistyy. Huoneilman kastepiste on siis yli $10\,{}^\circ\text{C}$ (mutta alle $20\,{}^\circ\text{C}$, koska huoneilma ei ole kylläistä), ja lasi huurtuu.
+**Kysytty:** huurtuuko lasin pinta, kun pinnan lämpötila on $10\,{}^\circ\text{C}$, kastepisteen avulla
+**Periaate:** Lasin pinnan lähellä ilma jäähtyy. Silloin vesihöyryn osapaine pysyy lähes samana. Kylläisen höyryn paine sen sijaan pienenee voimakkaasti. Lämpötilaa, jossa osapaine on yhtä suuri kuin kylläisen höyryn paine, sanotaan kastepisteeksi. Jos pinta on kastepistettä kylmempi, osa vesihöyrystä tiivistyy pisaroiksi.
+**Mallivastaus:** Lämpötilassa $10\,{}^\circ\text{C}$ kylläisen höyryn paine on $1{,}227\,\text{kPa}$. Huoneilman vesihöyryn osapaine on $1{,}64\,\text{kPa}$, eli noin $1{,}3$-kertainen. Lasin pinnalla ilma ei voi sisältää niin paljon höyryä, joten osa tiivistyy. Huoneilman kastepiste on siis yli $10\,{}^\circ\text{C}$. Se on kuitenkin alle $20\,{}^\circ\text{C}$, koska huoneilma ei ole kylläistä. Lasi huurtuu.
 
 ### c)
 **Annettu:** $p_\text{v} = 1{,}637\,\text{kPa}$, $V = 40\,\text{m}^3$, $\theta = 20\,{}^\circ\text{C}$, $M = 18{,}0\,\text{g/mol}$, $R = 8{,}31\,\text{J/(mol K)}$
@@ -574,7 +574,7 @@ $$
 m_\text{tiiv} &= 484{,}0\,\text{g} - 376{,}4\,\text{g} \\ &= 107{,}6\,\text{g}
 \end{aligned}
 $$
-**Vastaus:** Huoneessa tiivistyy vettä noin $108\,\text{g}$, eli noin $0{,}1\,\text{l}$. Vähennyslaskussa ei pyöristetä liian aikaisin.
+**Vastaus:** Huoneessa tiivistyy vettä noin $108\,\text{g}$, eli noin $0{,}1\,\text{l}$. Vähennyslaskussa ei pyöristetä liian aikaisin. Oletukset: huone on tiivis. Lämpötila on sama koko huoneessa. Pinnat eivät sido vettä.
 **Järkevyys:** Tarkistus tilanyhtälöllä: kylläisen höyryn massa lämpötilassa $10\,{}^\circ\text{C}$ on
 
 $$
@@ -588,7 +588,7 @@ kuten taulukon tiheydestäkin. Ilman suhteellinen kosteus olisi jäähtyessä $4
 
 ### Yleisiä virheitä
 - a-kohdassa kylläisen höyryn paineeksi luetaan lämpötilan $10\,{}^\circ\text{C}$ arvo huoneen lämpötilan $20\,{}^\circ\text{C}$ sijasta.
-- b-kohdassa lasi päätellään huurtuvaksi vain siksi, että se on huonetta kylmempi, ja paineita ei vertailla. Ehto on, että osapaine on suurempi kuin kylläisen höyryn paine lasin lämpötilassa.
+- b-kohdassa lasi päätellään huurtuvaksi vain siksi, että se on huonetta kylmempi. Paineita ei vertailla. Ehto on, että osapaine on suurempi kuin kylläisen höyryn paine lasin lämpötilassa.
 - c-kohdassa laskuun sijoitetaan kylläisen höyryn paine $2{,}339\,\text{kPa}$ osapaineen sijasta (tulos noin $690\,\text{g}$) tai lämpötila jää celsiusasteiksi.
 - d-kohdassa koko vesimäärä $484\,\text{g}$ lasketaan tiivistyneeksi, vaikka osa höyrystä mahtuu ilmaan myös lämpötilassa $10\,{}^\circ\text{C}$.
 
@@ -615,7 +615,7 @@ $$
 ### b)
 **Annettu:** $p_\text{ilma} = 98{,}66\,\text{kPa}$ lämpötilassa $T = 293{,}15\,\text{K}$, uusi lämpötila $T' = 303{,}15\,\text{K}$, kylläisen höyryn paine $p_\text{k}(30\,{}^\circ\text{C}) = 4{,}246\,\text{kPa}$
 **Kysytty:** kokonaispaine $p'$ lämpötilassa $30\,{}^\circ\text{C}$
-**Periaate:** Ilman tilavuus ja ainemäärä pysyvät samoina, joten ilman paine on suoraan verrannollinen kelvinlämpötilaan (luku *Ideaalikaasun tilanyhtälö*). Vesihöyry on edelleen kylläistä: nesteestä haihtuu lisää höyryä, ja höyryn paine on kylläisen höyryn paine uudessa lämpötilassa, ei tilanyhtälön suhteesta laskettu. Kokonaispaine on osapaineiden summa.
+**Periaate:** Ilman tilavuus ja ainemäärä pysyvät samoina. Siksi ilman paine on suoraan verrannollinen kelvinlämpötilaan (luku *Ideaalikaasun tilanyhtälö*). Vesihöyry on edelleen kylläistä. Nesteestä haihtuu lisää höyryä. Höyryn paine on kylläisen höyryn paine uudessa lämpötilassa. Sitä ei lasketa tilanyhtälön suhteesta. Kokonaispaine on osapaineiden summa.
 **Kaava:** $\dfrac{p_\text{ilma}'}{T'} = \dfrac{p_\text{ilma}}{T}$ ja $p' = p_\text{ilma}' + p_\text{k}'$
 **Muunnokset:** $T = 20 + 273{,}15 = 293{,}15\,\text{K}$ ja $T' = 30 + 273{,}15 = 303{,}15\,\text{K}$
 **Sijoitus:** $$
@@ -630,7 +630,7 @@ $$
 ### c)
 **Annettu:** $p_\text{ilma} = 98{,}66\,\text{kPa}$ lämpötilassa $T = 293{,}15\,\text{K}$, $T' = 373{,}15\,\text{K}$, kylläisen höyryn paine $p_\text{k}(100\,{}^\circ\text{C}) = 101{,}325\,\text{kPa}$
 **Kysytty:** kokonaispaine $p'$ lämpötilassa $100\,{}^\circ\text{C}$
-**Periaate:** Sama malli kuin b-kohdassa: ilman paine on verrannollinen kelvinlämpötilaan, ja vesihöyry on kylläistä, joten sen paine on kylläisen höyryn paine lämpötilassa $100\,{}^\circ\text{C}$, eli normaali ilmanpaine.
+**Periaate:** Käytetään samaa mallia kuin b-kohdassa. Ilman paine on verrannollinen kelvinlämpötilaan. Vesihöyry on kylläistä, joten sen paine on kylläisen höyryn paine lämpötilassa $100\,{}^\circ\text{C}$. Se on normaali ilmanpaine.
 **Kaava:** $p' = p_\text{ilma}\,\dfrac{T'}{T} + p_\text{k}'$
 **Muunnokset:** $T' = 100 + 273{,}15 = 373{,}15\,\text{K}$
 **Sijoitus:** $$
@@ -640,14 +640,14 @@ p' &= 125{,}6\,\text{kPa} + 101{,}325\,\text{kPa} \\ &= 226{,}9\,\text{kPa}
 \end{aligned}
 $$
 **Vastaus:** Kokonaispaine on $p' \approx 227\,\text{kPa}$.
-**Järkevyys:** Paine on yli kaksinkertainen ilmanpaineeseen verrattuna, joten astian on kestettävä noin $126\,\text{kPa}$:n ylipaine. Höyryn tarvitsema vesi on vähän: $n = \dfrac{101\,325\,\text{Pa} \cdot 1{,}0 \cdot 10^{-3}\,\text{m}^3}{8{,}31\,\text{J/(mol K)} \cdot 373{,}15\,\text{K}} = 0{,}033\,\text{mol} \approx 0{,}6\,\text{g}$, joten jo muutama gramma nestettä riittää pitämään höyryn kylläisenä.
+**Järkevyys:** Paine on yli kaksinkertainen ilmanpaineeseen verrattuna. Astian on siis kestettävä noin $126\,\text{kPa}$:n ylipaine. Höyryn tarvitsema vesi on vähän: $n = \dfrac{101\,325\,\text{Pa} \cdot 1{,}0 \cdot 10^{-3}\,\text{m}^3}{8{,}31\,\text{J/(mol K)} \cdot 373{,}15\,\text{K}} = 0{,}033\,\text{mol} \approx 0{,}6\,\text{g}$. Jo muutama gramma nestettä riittää pitämään höyryn kylläisenä.
 
 ### d)
 **Kysytty:** kuinka paljon ilman osapaine ja vesihöyryn paine kasvavat lämpötilasta $20\,{}^\circ\text{C}$ lämpötilaan $100\,{}^\circ\text{C}$, ja miksi höyryn paine kasvaa enemmän
-**Periaate:** Ilman ainemäärä ja tilavuus ovat vakioita, joten ilman paine kasvaa suoraan kelvinlämpötilan mukana: lämpötilasta $293{,}15\,\text{K}$ lämpötilaan $373{,}15\,\text{K}$ on kasvua $27\,\%$. Vesihöyryn määrä ei ole vakio: nesteen pinnalta haihtuu lisää hiukkasia, kunnes höyry on taas kylläistä.
-**Mallivastaus:** Ilman osapaine kasvaa $125{,}6 - 98{,}7 \approx 27\,\text{kPa}$. Vesihöyryn paine kasvaa $101{,}3 - 2{,}3 \approx 99\,\text{kPa}$, eli noin nelinkertaisesti, ja se on noin $80\,\%$ kokonaispaineen kasvusta ($99 : 126$).
+**Periaate:** Ilman ainemäärä ja tilavuus ovat vakioita. Siksi ilman paine kasvaa suoraan kelvinlämpötilan mukana. Lämpötilasta $293{,}15\,\text{K}$ lämpötilaan $373{,}15\,\text{K}$ kasvua on $27\,\%$. Vesihöyryn määrä ei ole vakio. Nesteen pinnalta haihtuu lisää hiukkasia, kunnes höyry on taas kylläistä.
+**Mallivastaus:** Ilman osapaine kasvaa $125{,}6 - 98{,}7 \approx 27\,\text{kPa}$. Vesihöyryn paine kasvaa $101{,}3 - 2{,}3 \approx 99\,\text{kPa}$. Se on noin neljä kertaa niin paljon kuin ilman osapaineen kasvu. Se on noin $80\,\%$ kokonaispaineen kasvusta ($99 : 126$).
 
-Syy: ilmahiukkasia on koko ajan yhtä paljon, joten ilman paine kasvaa vain siksi, että hiukkaset liikkuvat nopeammin. Vesihöyryllä hiukkaset liikkuvat myös nopeammin, mutta lisäksi lämpimämmästä nesteestä irtoaa enemmän hiukkasia höyryyn, joten höyryn hiukkasmäärä kasvaa. Siksi kylläisen höyryn paine kasvaa paljon nopeammin kuin lämpötila: se on $101{,}325\,\text{kPa}$ eli yli 40 kertaa $2{,}339\,\text{kPa}$, vaikka kelvinlämpötila kasvoi vain $27\,\%$.
+Syy: ilmahiukkasia on koko ajan yhtä paljon. Ilman paine kasvaa vain siksi, että hiukkaset liikkuvat nopeammin. Vesihöyryllä hiukkaset liikkuvat myös nopeammin. Lisäksi lämpimämmästä nesteestä irtoaa enemmän hiukkasia höyryyn. Höyryn hiukkasmäärä siis kasvaa. Siksi kylläisen höyryn paine kasvaa paljon nopeammin kuin lämpötila. Se on $101{,}325\,\text{kPa}$ eli yli 40 kertaa $2{,}339\,\text{kPa}$. Kelvinlämpötila kasvoi vain $27\,\%$.
 
 ### Yleisiä virheitä
 - a-kohdassa ilman osapaineeksi otetaan koko kokonaispaine $101\,\text{kPa}$ ja vesihöyry unohdetaan.

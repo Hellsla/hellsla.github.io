@@ -1134,7 +1134,7 @@
           "points": 3,
           "text": "Kuinka suuri on vesihöyryn osapaine huoneilmassa?",
           "hints": [
-            "Mitä suhteellinen kosteus kertoo? Mihin paineeseen vesihöyryn osapainetta verrataan?",
+            "Osapaine on yhden kaasun osuus kokonaispaineesta. Mitä suhteellinen kosteus kertoo? Mihin paineeseen vesihöyryn osapainetta verrataan?",
             "Suhteellinen kosteus on vesihöyryn osapaine jaettuna saman lämpötilan kylläisen höyryn paineella. Lue kylläisen höyryn paine huoneen lämpötilassa."
           ],
           "answer": {
@@ -1247,7 +1247,7 @@
             {
               "key": "assumptions",
               "points": 1,
-              "detail": "Mainitsee oletukset: huone on tiivis, lämpötila on sama koko huoneessa ja kaikki ylimääräinen höyry tiivistyy. Todellisuudessa vesi tiivistyy kylmille pinnoille."
+              "detail": "Mainitsee oletukset: huone on tiivis, lämpötila on sama koko huoneessa ja pinnat eivät sido vettä. Todellisuudessa vesi tiivistyy kylmille pinnoille."
             }
           ]
         }
@@ -1269,7 +1269,7 @@
         "fy3-10",
         "fy3-9"
       ],
-      "text": "Jäykkä ja tiivis astia suljetaan lämpötilassa $20\\,{}^\\circ\\text{C}$. Astian tilavuus on $1{,}0\\,\\text{l}$. Astiassa on ilmaa ja vähän vettä. Kokonaispaine on suljettaessa $101\\,\\text{kPa}$. Vettä on niin paljon, että nestettä on jäljellä myös lämmitettäessä. Nesteen tilavuutta ja astian laajenemista ei oteta huomioon. Astian vesihöyry on aina kylläistä. Ilma käyttäytyy kuin ideaalikaasu, ja sen ainemäärä pysyy vakiona. Kylläisen vesihöyryn paine (MAFY-taulukot) on lämpötilassa $20\\,{}^\\circ\\text{C}$ $2{,}339\\,\\text{kPa}$, lämpötilassa $30\\,{}^\\circ\\text{C}$ $4{,}246\\,\\text{kPa}$ ja lämpötilassa $100\\,{}^\\circ\\text{C}$ $101{,}325\\,\\text{kPa}$.",
+      "text": "Jäykkä ja tiivis astia suljetaan lämpötilassa $20\\,{}^\\circ\\text{C}$. Astian tilavuus on $1{,}0\\,\\text{l}$. Astiassa on ilmaa ja vähän vettä. Kokonaispaine on suljettaessa $101\\,\\text{kPa}$. Vettä on niin paljon, että nestettä on jäljellä myös lämmitettäessä. Nesteen tilavuutta ja astian laajenemista ei oteta huomioon. Astian vesihöyry on aina kylläistä. Ilma käyttäytyy kuin ideaalikaasu. Ilman ainemäärä pysyy vakiona. Kylläisen vesihöyryn paine (MAFY-taulukot): lämpötilassa $20\\,{}^\\circ\\text{C}$ se on $2{,}339\\,\\text{kPa}$. Lämpötilassa $30\\,{}^\\circ\\text{C}$ se on $4{,}246\\,\\text{kPa}$. Lämpötilassa $100\\,{}^\\circ\\text{C}$ se on $101{,}325\\,\\text{kPa}$.",
       "parts": [
         {
           "id": "a",
@@ -1283,7 +1283,7 @@
           "answer": {
             "value": 98.66,
             "unit": "kPa",
-            "tolerance": 0.03
+            "tolerance": 0.02
           },
           "criteria": [
             {
@@ -1310,14 +1310,10 @@
           "text": "Astia lämmitetään lämpötilaan $30\\,{}^\\circ\\text{C}$. Laske astian kokonaispaine.",
           "hints": [
             "Mitkä suureet pysyvät samoina ilmalle? Mikä paine kuuluu vesihöyrylle uudessa lämpötilassa?",
-            "Ilman tilavuus ja ainemäärä ovat vakioita, joten $\\dfrac{p}{T}$ on vakio. Vesihöyry on kylläistä, joten sen paine luetaan taulukosta uudelle lämpötilalle.",
+            "Ilman tilavuus ja ainemäärä ovat vakioita, joten $\\dfrac{p_\\text{ilma}}{T}$ on vakio. Vesihöyry on kylläistä, joten sen paine luetaan taulukosta uudelle lämpötilalle.",
             "Laske ilman uusi osapaine suhteesta $\\dfrac{p_\\text{ilma}'}{T'} = \\dfrac{p_\\text{ilma}}{T}$ kelvinlämpötiloilla. Lisää siihen kylläisen höyryn paine."
           ],
-          "answer": {
-            "value": 106.3,
-            "unit": "kPa",
-            "tolerance": 0.03
-          },
+          "check": false,
           "criteria": [
             {
               "text": "Päättelee, että vesihöyry on kylläistä. Sen paine on siis kylläisen höyryn paine lämpötilassa $30\\,{}^\\circ\\text{C}$, eikä sitä lasketa tilanyhtälön suhteesta.",
@@ -1350,11 +1346,7 @@
             "Tee sama kuin b-kohdassa uudessa lämpötilassa. Mikä on kylläisen höyryn paine lämpötilassa $100\\,{}^\\circ\\text{C}$?",
             "Laske ilman osapaine lämpötilassa $100\\,{}^\\circ\\text{C}$ suoraan alkutilasta, a-kohdan arvosta $98{,}66\\,\\text{kPa}$. Lisää siihen kylläisen höyryn paine."
           ],
-          "answer": {
-            "value": 227.0,
-            "unit": "kPa",
-            "tolerance": 0.03
-          },
+          "check": false,
           "criteria": [
             {
               "key": "equation",

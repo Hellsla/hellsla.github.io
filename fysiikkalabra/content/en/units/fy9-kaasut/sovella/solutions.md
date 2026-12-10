@@ -751,7 +751,7 @@ n &= \dfrac{101\,000\,\text{Pa} \cdot 1.5\,\text{m}^3}{8.31\,\text{J/(mol K)} \c
 m_\text{He} &= 63.3\,\text{mol} \cdot 4.00 \cdot 10^{-3}\,\text{kg/mol} \\ &= 0.253\,\text{kg}
 \end{aligned}
 $$
-**Answer:** The balloon holds $m_\text{He} \approx 0.253\,\text{kg}$ of helium, that is about $253\,\text{g}$, three significant figures like the given values.
+**Answer:** The balloon holds $m_\text{He} \approx 0.253\,\text{kg}$ of helium, that is about $253\,\text{g}$, two or three significant figures, because the volume $1.5\,\text{m}^3$ is given with two.
 **Reasonableness:** The density of the helium is $\dfrac{0.253\,\text{kg}}{1.5\,\text{m}^3} = 0.169\,\text{kg/m}^3$, about $14\,\%$ of the density of air, $1.22\,\text{kg/m}^3$. The ratio equals the ratio of the molar masses, $4.00 : 29.0 = 0.138$, so helium is much lighter than air.
 
 ### b)
@@ -784,9 +784,9 @@ $$
 \end{aligned}
 $$
 
-The pressure does not appear in the result at all. The balloon keeps rising with the same buoyant force until air resistance balances the forces or the skin no longer stretches.
+The pressure does not appear in the result at all. The buoyant force stays at about $18\,\text{N}$ until the skin no longer stretches. Air resistance only limits the rising speed: when it balances the net force, the balloon rises at a constant speed.
 
-Assumptions: the temperature is constant and the skin does not resist the expansion. In reality the air gets colder higher up and the skin tightens. When the balloon no longer expands, the volume stays the same but the density of air decreases, and then the buoyant force starts to decrease; before that the skin may also burst.
+Assumptions: the helium has the same pressure and temperature as the surrounding air, and the skin does not resist the expansion. In reality the air gets colder higher up and the skin tightens. When the balloon no longer expands, the volume stays the same but the density of air decreases, and then the buoyant force starts to decrease; before that the skin may also burst.
 
 ### Yleisiä virheitä
 - In part a the temperature is not converted to kelvins or the pressure to pascals.
@@ -827,7 +827,7 @@ m_\text{tot} &= 1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 48\,\text{m}^2 \\ &\cd
 m_\text{load} &= 52.8\,\text{t} - 9.0\,\text{t} \\ &= 43.8\,\text{t}
 \end{aligned}
 $$
-**Answer:** The barge may carry at most $43.8\,\text{t}$ of load in the river, three significant figures.
+**Answer:** The barge may carry at most $43.8\,\text{t}$ of load in the river, two or three significant figures.
 **Reasonableness:** The draught grows from $0.1875\,\text{m}$ of the empty barge to $1.10\,\text{m}$, that is by $0.9125\,\text{m}$, and every metre of draught carries $1000 \cdot 48\,\text{kg} = 48\,\text{t}$. So the load is $0.9125 \cdot 48\,\text{t} = 43.8\,\text{t}$, the same result. The load is more than four times the mass of the barge itself, because the barge is wide and shallow.
 
 ### c)
@@ -838,7 +838,7 @@ $$
 **Conversions:** $m_\text{tot} = 52.8\,\text{t} = 52\,800\,\text{kg}$
 **Substitution:** $$
 \begin{aligned}
-\rho_\text{meri} A &= 1020 \cdot 48\,\text{kg/m} \\ &= 48\,960\,\text{kg/m} \\
+\rho_\text{sea} A &= 1020 \cdot 48\,\text{kg/m} \\ &= 48\,960\,\text{kg/m} \\
 h &= \dfrac{52\,800\,\text{kg}}{48\,960\,\text{kg/m}} \\ &= 1.078\,\text{m}
 \end{aligned}
 $$

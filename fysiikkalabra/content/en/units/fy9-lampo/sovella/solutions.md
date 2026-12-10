@@ -574,7 +574,7 @@ $$
 m_\text{cond} &= 484.0\,\text{g} - 376.4\,\text{g} \\ &= 107.6\,\text{g}
 \end{aligned}
 $$
-**Answer:** About $108\,\text{g}$ of water condenses in the room, about $0.1\,\text{l}$. Do not round too early in a subtraction.
+**Answer:** About $108\,\text{g}$ of water condenses in the room, about $0.1\,\text{l}$. Do not round too early in a subtraction. Assumptions: the room is sealed, the temperature is the same throughout the room and the surfaces do not absorb water.
 **Reasonableness:** Check with the ideal gas law: the mass of saturated vapour at $10\,{}^\circ\text{C}$ is
 
 $$

@@ -755,13 +755,13 @@ n &= \dfrac{101\,000\,\text{Pa} \cdot 1{,}5\,\text{m}^3}{8{,}31\,\text{J/(mol K)
 m_\text{He} &= 63{,}3\,\text{mol} \cdot 4{,}00 \cdot 10^{-3}\,\text{kg/mol} \\ &= 0{,}253\,\text{kg}
 \end{aligned}
 $$
-**Vastaus:** Pallossa on heliumia $m_\text{He} \approx 0{,}253\,\text{kg}$ eli noin $253\,\text{g}$, kolme merkitsevää numeroa kuten annetuissa luvuissa.
+**Vastaus:** Pallossa on heliumia $m_\text{He} \approx 0{,}253\,\text{kg}$ eli noin $253\,\text{g}$, kaksi tai kolme merkitsevää numeroa, koska tilavuus $1{,}5\,\text{m}^3$ on annettu kahdella.
 **Järkevyys:** Heliumin tiheys on $\dfrac{0{,}253\,\text{kg}}{1{,}5\,\text{m}^3} = 0{,}169\,\text{kg/m}^3$, noin $14\,\%$ ilman tiheydestä $1{,}22\,\text{kg/m}^3$. Suhde on sama kuin moolimassojen suhde $4{,}00 : 29{,}0 = 0{,}138$, joten helium on paljon ilmaa kevyempää.
 
 ### b)
 **Annettu:** kuoren ja mittalaitteen massa $0{,}85\,\text{kg}$, heliumin massa $0{,}253\,\text{kg}$ (a-kohta), tilavuus $V = 1{,}5\,\text{m}^3$, ilman moolimassa $M_\text{ilma} = 29{,}0\,\text{g/mol}$, $p = 101\,\text{kPa}$, $T = 288{,}15\,\text{K}$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** pallon voimakuvio heti vapautuksen jälkeen ja alkukiihtyvyys $a$
-**Periaate:** Voimakuvassa pallon keskipisteestä lähtee paino $\overline{G}$ alas ja noste $\overline{F}_\text{noste}$ ylös, ja noste on painoa pidempi. Muita voimia ei ole, koska ilmanvastus jätetään huomiotta. Noste on pallon syrjäyttämän ilman paino (Arkhimedeen laki, luku *Noste*), ja syrjäytetyn ilman tilavuus on pallon tilavuus $V$. Ilman tiheys saadaan tilanyhtälöstä. Pallo kiihtyy nettovoiman suuntaan, ja sen mukana liikkuu kuori, mittalaite ja helium (luku *Newtonin toinen laki*).
+**Periaate:** Voimakuvassa pallon keskipisteestä lähtee paino $\overline{G}$ alas ja noste $\overline{F}_\text{noste}$ ylös. Noste on painoa pidempi. Muita voimia ei ole, koska ilmanvastus jätetään pois. Noste on pallon syrjäyttämän ilman paino (Arkhimedeen laki, luku *Noste*). Syrjäytetyn ilman tilavuus on pallon tilavuus $V$. Ilman tiheyden saa tilanyhtälöstä. Pallo kiihtyy nettovoiman suuntaan. Kuori, mittalaite ja helium liikkuvat pallon mukana (luku *Newtonin toinen laki*).
 **Kaava:** $F_\text{noste} = \rho_\text{ilma} V g$, $\rho_\text{ilma} = \dfrac{pM_\text{ilma}}{RT}$, $G = (m_\text{kuori} + m_\text{He})\,g$ ja $a = \dfrac{F_\text{noste} - G}{m_\text{kuori} + m_\text{He}}$
 **Muunnokset:** $M_\text{ilma} = 29{,}0 \cdot 10^{-3}\,\text{kg/mol}$ ja $p = 101\,000\,\text{Pa}$.
 **Sijoitus:** $$
@@ -774,12 +774,12 @@ a &= \dfrac{18{,}0\,\text{N} - 10{,}8\,\text{N}}{1{,}103\,\text{kg}} \\ &= 6{,}5
 \end{aligned}
 $$
 **Vastaus:** Alkukiihtyvyys on $a \approx 6{,}5\,\text{m/s}^2$ ylöspäin (laskettu arvo $6{,}51\,\text{m/s}^2$). Tulos on kaksi tai kolme merkitsevää numeroa, koska kuoren massa $0{,}85\,\text{kg}$ on annettu kahdella.
-**Järkevyys:** Noste on $18{,}0\,\text{N} : 10{,}8\,\text{N} \approx 1{,}7$-kertainen kokonaispainoon verrattuna, joten pallo nousee jyrkästi. Tarkistus: pallo syrjäyttää ilmaa $1{,}223 \cdot 1{,}5\,\text{kg} = 1{,}83\,\text{kg}$, jonka paino on $18{,}0\,\text{N}$. Todellinen alkukiihtyvyys on pienempi, koska ilmanvastus ja pallon mukana liikkuvan ilman hitaus jarruttavat.
+**Järkevyys:** Noste on $18{,}0\,\text{N} : 10{,}8\,\text{N} \approx 1{,}7$-kertainen kokonaispainoon verrattuna. Siksi pallo nousee jyrkästi. Tarkistus: pallo syrjäyttää ilmaa $1{,}223 \cdot 1{,}5\,\text{kg} = 1{,}83\,\text{kg}$. Sen paino on $18{,}0\,\text{N}$. Todellinen alkukiihtyvyys on pienempi. Ilmanvastus ja pallon mukana liikkuva ilma jarruttavat.
 
 ### c)
 **Kysytty:** miten noste $F_\text{noste} = \rho_\text{ilma} V g$ muuttuu, kun pallo nousee ja ulkoilman paine pienenee, kun lämpötila pysyy vakiona
-**Periaate:** Noste riippuu ilman tiheydestä ja pallon tilavuudesta. Vakiolämpötilassa ilman tiheys $\rho = \dfrac{pM}{RT}$ on verrannollinen paineeseen. Pallon heliumin ainemäärä ei muutu, ja sen paine on ulkoilman paine $p$, joten $pV = nRT$ antaa $V = \dfrac{nRT}{p}$: tilavuus on kääntäen verrannollinen paineeseen.
-**Mallivastaus:** Kun pallo nousee ja paine pienenee esimerkiksi puoleen, ilman tiheys puolittuu ja pallon tilavuus kaksinkertaistuu. Tulo $\rho_\text{ilma} V$ pysyy samana, joten noste $\rho_\text{ilma} V g \approx 18\,\text{N}$ ei muutu korkeuden mukana. Sama näkyy suoraan:
+**Periaate:** Noste riippuu ilman tiheydestä ja pallon tilavuudesta. Ilman tiheys on $\rho = \dfrac{pM}{RT}$. Kun lämpötila on vakio, tiheys on verrannollinen paineeseen. Heliumin ainemäärä ei muutu. Heliumin paine on ulkoilman paine $p$. Siksi $pV = nRT$ antaa $V = \dfrac{nRT}{p}$. Tilavuus on kääntäen verrannollinen paineeseen.
+**Mallivastaus:** Pallo nousee ja paine pienenee esimerkiksi puoleen. Silloin ilman tiheys puolittuu ja pallon tilavuus kaksinkertaistuu. Tulo $\rho_\text{ilma} V$ pysyy samana. Siksi noste $\rho_\text{ilma} V g \approx 18\,\text{N}$ ei muutu korkeuden mukana. Sama näkyy suoraan:
 
 $$
 \begin{aligned}
@@ -788,9 +788,9 @@ $$
 \end{aligned}
 $$
 
-Tulossa ei ole painetta lainkaan. Pallo jatkaa nousua samalla nosteella, kunnes ilmanvastus tasapainottaa voimat tai kuori ei enää veny.
+Tulossa ei ole painetta lainkaan. Noste pysyy noin $18\,\text{N}$:ssa, kunnes kuori ei enää veny. Ilmanvastus rajoittaa vain nousunopeutta. Kun ilmanvastus tasapainottaa nettovoiman, pallo nousee vakionopeudella.
 
-Oletukset: lämpötila on vakio ja kuori ei vastusta laajenemista. Todellisuudessa ilma kylmenee ylöspäin mentäessä ja kuori kiristyy. Kun pallo ei enää laajene, tilavuus pysyy samana mutta ilman tiheys pienenee, ja silloin noste alkaa pienentyä; ennen sitä kuori voi myös revetä.
+Oletukset: heliumin paine ja lämpötila ovat samat kuin ympäröivän ilman. Kuori ei vastusta laajenemista. Todellisuudessa ilma kylmenee ylöspäin mentäessä ja kuori kiristyy. Kun pallo ei enää laajene, tilavuus pysyy samana mutta ilman tiheys pienenee. Silloin noste alkaa pienentyä. Ennen sitä kuori voi myös revetä.
 
 ### Yleisiä virheitä
 - a-kohdassa lämpötilaa ei muuteta kelvineiksi tai painetta pascaleiksi.
@@ -807,7 +807,7 @@ Oletukset: lämpötila on vakio ja kuori ei vastusta laajenemista. Todellisuudes
 ### a)
 **Annettu:** pohja $12{,}0\,\text{m} \times 4{,}0\,\text{m}$, tyhjän proomun massa $m = 9{,}0\,\text{t}$, joen veden tiheys $\rho = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** pohjan syvyys $h$ veden pinnan alla senttimetreinä
-**Periaate:** Proomu kelluu levossa, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin paino: $F_\text{noste} = G$ (luku *Noste*). Veden alla on särmiö, jonka pohja-ala on $A$ ja korkeus $h$, joten syrjäytetty tilavuus on $V_\text{syrj} = A h$.
+**Periaate:** Proomu kelluu levossa. Siksi kokonaisvoima on nolla ja noste on yhtä suuri kuin paino: $F_\text{noste} = G$ (luku *Noste*). Veden alla on särmiö, jonka pohja-ala on $A$ ja korkeus $h$. Siksi syrjäytetty tilavuus on $V_\text{syrj} = A h$. Syväys on se matka, jonka proomun pohja on veden pinnan alla.
 **Kaava:** $\rho A h\,g = m g$, joten $h = \dfrac{m}{\rho A}$
 **Muunnokset:** $9{,}0\,\text{t} = 9000\,\text{kg}$ ja $A = 12{,}0\,\text{m} \cdot 4{,}0\,\text{m} = 48\,\text{m}^2$; lopuksi $1\,\text{m} = 100\,\text{cm}$.
 **Sijoitus:** $$
@@ -822,7 +822,7 @@ $$
 ### b)
 **Annettu:** rungon korkeus $1{,}50\,\text{m}$, vapaalaita vähintään $0{,}40\,\text{m}$, $A = 48\,\text{m}^2$, $\rho = 1000\,\text{kg/m}^3$, proomun massa $9{,}0\,\text{t}$
 **Kysytty:** suurin sallittu lastin massa $m_\text{lasti}$
-**Periaate:** Vapaalaita on rungon korkeuden ja syväyksen erotus, joten syväys saa olla enintään $h_\text{max} = 1{,}10\,\text{m}$ (rungon korkeus $1{,}50\,\text{m}$ miinus vapaalaita $0{,}40\,\text{m}$). Kelluvalla proomulla $F_\text{noste} = G$, joten suurinta syväystä vastaava kokonaismassa on $m_\text{kok} = \rho A h_\text{max}$. Lasti on kokonaismassa miinus proomun oma massa.
+**Periaate:** Vapaalaita on matka kannen reunasta vedenpintaan. Syväys saa siis olla enintään $h_\text{max} = 1{,}10\,\text{m}$ (rungon korkeus $1{,}50\,\text{m}$ miinus vapaalaita $0{,}40\,\text{m}$). Kelluvalla proomulla $F_\text{noste} = G$. Suurinta syväystä vastaava kokonaismassa on siksi $m_\text{kok} = \rho A h_\text{max}$. Lasti on kokonaismassa miinus proomun oma massa.
 **Kaava:** $m_\text{kok} = \rho A h_\text{max}$ ja $m_\text{lasti} = m_\text{kok} - m_\text{proomu}$
 **Muunnokset:** Tulo $\rho A h_\text{max}$ tulee kilogrammoina; lopuksi $1000\,\text{kg} = 1\,\text{t}$.
 **Sijoitus:** $$
@@ -831,13 +831,13 @@ m_\text{kok} &= 1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 48\,\text{m}^2 \\ &\cd
 m_\text{lasti} &= 52{,}8\,\text{t} - 9{,}0\,\text{t} \\ &= 43{,}8\,\text{t}
 \end{aligned}
 $$
-**Vastaus:** Proomu saa kuljettaa joessa enintään $43{,}8\,\text{t}$ lastia, kolme merkitsevää numeroa.
-**Järkevyys:** Syväys kasvaa tyhjän proomun $0{,}1875\,\text{m}$:sta arvoon $1{,}10\,\text{m}$, eli $0{,}9125\,\text{m}$, ja jokainen metri syväystä kantaa $1000 \cdot 48\,\text{kg} = 48\,\text{t}$. Näin lasti on $0{,}9125 \cdot 48\,\text{t} = 43{,}8\,\text{t}$, sama tulos. Lasti on yli nelinkertainen proomun omaan massaan nähden, koska proomu on leveä ja matala.
+**Vastaus:** Proomu saa kuljettaa joessa enintään $43{,}8\,\text{t}$ lastia, kaksi tai kolme merkitsevää numeroa.
+**Järkevyys:** Syväys kasvaa tyhjän proomun $0{,}1875\,\text{m}$:sta arvoon $1{,}10\,\text{m}$. Kasvu on $0{,}9125\,\text{m}$. Jokainen metri syväystä kantaa $1000 \cdot 48\,\text{kg} = 48\,\text{t}$. Siksi lasti on $0{,}9125 \cdot 48\,\text{t} = 43{,}8\,\text{t}$. Tulos on sama. Lasti on yli nelinkertainen proomun omaan massaan nähden, koska proomu on leveä ja matala.
 
 ### c)
 **Annettu:** kokonaismassa $m_\text{kok} = 52{,}8\,\text{t}$ (b-kohta), $A = 48\,\text{m}^2$, meriveden tiheys $\rho_\text{meri} = 1{,}02 \cdot 10^3\,\text{kg/m}^3$, rungon korkeus $1{,}50\,\text{m}$
 **Kysytty:** syväys $h$ merivedessä ja perustelu, miksi se poikkeaa joen syväyksestä
-**Periaate:** Myös merellä proomu kelluu levossa, joten $F_\text{noste} = G$. Kokonaismassa ei muutu, joten noste on sama kuin joessa, $52{,}8\,\text{t} \cdot g \approx 518\,\text{kN}$. Noste on kuitenkin $\rho V_\text{syrj}\,g$, ja meriveden tiheys on suurempi. Sama noste vaatii siksi pienemmän syrjäytetyn tilavuuden $V_\text{syrj} = A h$, ja syväys pienenee.
+**Periaate:** Myös merellä proomu kelluu levossa, joten $F_\text{noste} = G$. Kokonaismassa ei muutu. Siksi noste on sama kuin joessa, $52{,}8\,\text{t} \cdot g \approx 518\,\text{kN}$. Noste on kuitenkin $\rho V_\text{syrj}\,g$, ja meriveden tiheys on suurempi. Sama noste vaatii siis pienemmän syrjäytetyn tilavuuden $V_\text{syrj} = A h$. Siksi syväys pienenee.
 **Kaava:** $\rho_\text{meri} A h\,g = m_\text{kok}\,g$, joten $h = \dfrac{m_\text{kok}}{\rho_\text{meri} A}$
 **Muunnokset:** $m_\text{kok} = 52{,}8\,\text{t} = 52\,800\,\text{kg}$
 **Sijoitus:** $$
@@ -846,8 +846,8 @@ $$
 h &= \dfrac{52\,800\,\text{kg}}{48\,960\,\text{kg/m}} \\ &= 1{,}078\,\text{m}
 \end{aligned}
 $$
-**Vastaus:** Syväys merivedessä on $h \approx 1{,}08\,\text{m}$, eli $2{,}2\,\text{cm}$ pienempi kuin joessa ($1{,}10\,\text{m}$). Vapaalaita kasvaa arvoon $1{,}50\,\text{m} - 1{,}078\,\text{m} = 0{,}42\,\text{m}$, joten proomu täyttää turvamääräyksen ($\ge 0{,}40\,\text{m}$) myös merellä, ja joessa lasketun lastin saa kuljettaa merellä.
-**Järkevyys:** Syväysten suhde $\dfrac{1{,}078}{1{,}10} = 0{,}980$ on sama kuin tiheyksien suhde $\dfrac{1000}{1020} = 0{,}980$: syrjäytetty tilavuus on kääntäen verrannollinen nesteen tiheyteen. Massa $52{,}8\,\text{t}$ vaatii $52{,}8\,\text{m}^3$ jokivettä mutta vain $51{,}8\,\text{m}^3$ merivettä.
+**Vastaus:** Syväys merivedessä on $h \approx 1{,}08\,\text{m}$. Se on $2{,}2\,\text{cm}$ pienempi kuin joessa ($1{,}10\,\text{m}$). Vapaalaita kasvaa arvoon $1{,}50\,\text{m} - 1{,}078\,\text{m} = 0{,}42\,\text{m}$. Proomu täyttää turvamääräyksen ($\ge 0{,}40\,\text{m}$) myös merellä. Joessa lasketun lastin saa siis kuljettaa merellä.
+**Järkevyys:** Syväysten suhde $\dfrac{1{,}078}{1{,}10} = 0{,}980$ on sama kuin tiheyksien suhde $\dfrac{1000}{1020} = 0{,}980$. Syrjäytetty tilavuus on kääntäen verrannollinen nesteen tiheyteen. Massa $52{,}8\,\text{t}$ vaatii $52{,}8\,\text{m}^3$ jokivettä mutta vain $51{,}8\,\text{m}^3$ merivettä.
 
 ### Yleisiä virheitä
 - a-kohdassa tonnit jätetään muuntamatta kilogrammoiksi tai syväys jää metreiksi, vaikka kysytään senttimetrejä.

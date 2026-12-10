@@ -543,7 +543,7 @@ $$
 **Järkevyys:** Osapaine on pienempi kuin kylläisen höyryn paine, kuten pitääkin: huoneilma ei ole kylläistä. Ilmanpaineesta $101\,\text{kPa}$ vesihöyry on vain noin $1{,}6\,\%$.
 
 ### b)
-**Kysytty:** huurtuuko $10\,{}^\circ\text{C}$ lämpimän lasin pinta, kastepisteen avulla
+**Kysytty:** huurtuuko lasin pinta, kun pinnan lämpötila on $10\,{}^\circ\text{C}$, kastepisteen avulla
 **Periaate:** Lasin pinnan lähellä ilma jäähtyy. Kun ilma jäähtyy, vesihöyryn osapaine pysyy lähes samana, mutta kylläisen höyryn paine pienenee voimakkaasti. Lämpötilaa, jossa osapaine on yhtä suuri kuin kylläisen höyryn paine, sanotaan kastepisteeksi. Jos pinta on kastepistettä kylmempi, osa vesihöyrystä tiivistyy pisaroiksi.
 **Mallivastaus:** Lämpötilassa $10\,{}^\circ\text{C}$ kylläisen höyryn paine on $1{,}227\,\text{kPa}$, mutta huoneilman vesihöyryn osapaine on $1{,}64\,\text{kPa}$, noin $1{,}3$-kertainen. Lasin pinnalla ilma ei voi sisältää niin paljon höyryä, joten osa tiivistyy. Huoneilman kastepiste on siis yli $10\,{}^\circ\text{C}$ (mutta alle $20\,{}^\circ\text{C}$, koska huoneilma ei ole kylläistä), ja lasi huurtuu.
 
@@ -574,7 +574,7 @@ $$
 m_\text{tiiv} &= 484{,}0\,\text{g} - 376{,}4\,\text{g} \\ &= 107{,}6\,\text{g}
 \end{aligned}
 $$
-**Vastaus:** Huoneessa tiivistyy vettä noin $108\,\text{g}$, eli noin $0{,}1\,\text{l}$. Vähennyslaskussa ei pyöristetä liian aikaisin.
+**Vastaus:** Huoneessa tiivistyy vettä noin $108\,\text{g}$, eli noin $0{,}1\,\text{l}$. Vähennyslaskussa ei pyöristetä liian aikaisin. Oletukset: huone on tiivis, lämpötila on sama koko huoneessa ja pinnat eivät sido vettä.
 **Järkevyys:** Tarkistus tilanyhtälöllä: kylläisen höyryn massa lämpötilassa $10\,{}^\circ\text{C}$ on
 
 $$
@@ -645,7 +645,7 @@ $$
 ### d)
 **Kysytty:** kuinka paljon ilman osapaine ja vesihöyryn paine kasvavat lämpötilasta $20\,{}^\circ\text{C}$ lämpötilaan $100\,{}^\circ\text{C}$, ja miksi höyryn paine kasvaa enemmän
 **Periaate:** Ilman ainemäärä ja tilavuus ovat vakioita, joten ilman paine kasvaa suoraan kelvinlämpötilan mukana: lämpötilasta $293{,}15\,\text{K}$ lämpötilaan $373{,}15\,\text{K}$ on kasvua $27\,\%$. Vesihöyryn määrä ei ole vakio: nesteen pinnalta haihtuu lisää hiukkasia, kunnes höyry on taas kylläistä.
-**Mallivastaus:** Ilman osapaine kasvaa $125{,}6 - 98{,}7 \approx 27\,\text{kPa}$. Vesihöyryn paine kasvaa $101{,}3 - 2{,}3 \approx 99\,\text{kPa}$, eli noin nelinkertaisesti, ja se on noin $80\,\%$ kokonaispaineen kasvusta ($99 : 126$).
+**Mallivastaus:** Ilman osapaine kasvaa $125{,}6 - 98{,}7 \approx 27\,\text{kPa}$. Vesihöyryn paine kasvaa $101{,}3 - 2{,}3 \approx 99\,\text{kPa}$, eli noin neljä kertaa niin paljon kuin ilman osapaine, ja se on noin $80\,\%$ kokonaispaineen kasvusta ($99 : 126$).
 
 Syy: ilmahiukkasia on koko ajan yhtä paljon, joten ilman paine kasvaa vain siksi, että hiukkaset liikkuvat nopeammin. Vesihöyryllä hiukkaset liikkuvat myös nopeammin, mutta lisäksi lämpimämmästä nesteestä irtoaa enemmän hiukkasia höyryyn, joten höyryn hiukkasmäärä kasvaa. Siksi kylläisen höyryn paine kasvaa paljon nopeammin kuin lämpötila: se on $101{,}325\,\text{kPa}$ eli yli 40 kertaa $2{,}339\,\text{kPa}$, vaikka kelvinlämpötila kasvoi vain $27\,\%$.
 

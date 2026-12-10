@@ -1247,7 +1247,7 @@
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Mainitsee oletukset: huone on tiivis, lämpötila on sama koko huoneessa ja kaikki ylimääräinen höyry tiivistyy (todellisuudessa osa tiivistyy kylmille pinnoille ja vain osa ilmaan)."
+       "detail": "Mainitsee oletukset: huone on tiivis, lämpötila on sama koko huoneessa ja pinnat eivät sido vettä (todellisuudessa vesi tiivistyy kylmille pinnoille)."
       }
      ]
     }
@@ -1283,7 +1283,7 @@
      "answer": {
       "value": 98.66,
       "unit": "kPa",
-      "tolerance": 0.03
+      "tolerance": 0.02
      },
      "criteria": [
       {
@@ -1310,14 +1310,10 @@
      "text": "Astia lämmitetään lämpötilaan $30\\,{}^\\circ\\text{C}$. Laske astian kokonaispaine.",
      "hints": [
       "Mitkä suureet pysyvät samoina ilmalle? Mikä paine kuuluu vesihöyrylle uudessa lämpötilassa?",
-      "Ilman tilavuus ja ainemäärä ovat vakioita, joten $\\dfrac{p}{T}$ on vakio. Vesihöyry on kylläistä, joten sen paine luetaan taulukosta uudelle lämpötilalle.",
+      "Ilman tilavuus ja ainemäärä ovat vakioita, joten $\\dfrac{p_\\text{ilma}}{T}$ on vakio. Vesihöyry on kylläistä, joten sen paine luetaan taulukosta uudelle lämpötilalle.",
       "Laske ilman uusi osapaine suhteesta $\\dfrac{p_\\text{ilma}'}{T'} = \\dfrac{p_\\text{ilma}}{T}$ kelvinlämpötiloilla ja lisää siihen kylläisen höyryn paine."
      ],
-     "answer": {
-      "value": 106.3,
-      "unit": "kPa",
-      "tolerance": 0.03
-     },
+     "check": false,
      "criteria": [
       {
        "text": "Päättelee, että vesihöyry on kylläistä, joten sen paine on kylläisen höyryn paine lämpötilassa $30\\,{}^\\circ\\text{C}$, eikä sitä lasketa tilanyhtälön suhteesta.",
@@ -1350,11 +1346,7 @@
       "Tee sama kuin b-kohdassa uudessa lämpötilassa. Mikä on kylläisen höyryn paine lämpötilassa $100\\,{}^\\circ\\text{C}$?",
       "Laske ilman osapaine lämpötilassa $100\\,{}^\\circ\\text{C}$ suoraan alkutilasta a-kohdan $98{,}66\\,\\text{kPa}$:sta ja lisää kylläisen höyryn paine."
      ],
-     "answer": {
-      "value": 227.0,
-      "unit": "kPa",
-      "tolerance": 0.03
-     },
+     "check": false,
      "criteria": [
       {
        "key": "equation",

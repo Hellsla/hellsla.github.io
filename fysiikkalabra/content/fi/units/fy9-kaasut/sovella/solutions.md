@@ -751,7 +751,7 @@ n &= \dfrac{101\,000\,\text{Pa} \cdot 1{,}5\,\text{m}^3}{8{,}31\,\text{J/(mol K)
 m_\text{He} &= 63{,}3\,\text{mol} \cdot 4{,}00 \cdot 10^{-3}\,\text{kg/mol} \\ &= 0{,}253\,\text{kg}
 \end{aligned}
 $$
-**Vastaus:** Pallossa on heliumia $m_\text{He} \approx 0{,}253\,\text{kg}$ eli noin $253\,\text{g}$, kolme merkitsevää numeroa kuten annetuissa luvuissa.
+**Vastaus:** Pallossa on heliumia $m_\text{He} \approx 0{,}253\,\text{kg}$ eli noin $253\,\text{g}$, kaksi tai kolme merkitsevää numeroa, koska tilavuus $1{,}5\,\text{m}^3$ on annettu kahdella.
 **Järkevyys:** Heliumin tiheys on $\dfrac{0{,}253\,\text{kg}}{1{,}5\,\text{m}^3} = 0{,}169\,\text{kg/m}^3$, noin $14\,\%$ ilman tiheydestä $1{,}22\,\text{kg/m}^3$. Suhde on sama kuin moolimassojen suhde $4{,}00 : 29{,}0 = 0{,}138$, joten helium on paljon ilmaa kevyempää.
 
 ### b)
@@ -784,9 +784,9 @@ $$
 \end{aligned}
 $$
 
-Tulossa ei ole painetta lainkaan. Pallo jatkaa nousua samalla nosteella, kunnes ilmanvastus tasapainottaa voimat tai kuori ei enää veny.
+Tulossa ei ole painetta lainkaan. Noste pysyy noin $18\,\text{N}$:ssa, kunnes kuori ei enää veny. Ilmanvastus rajoittaa vain nousunopeutta: kun se tasapainottaa nettovoiman, pallo nousee vakionopeudella.
 
-Oletukset: lämpötila on vakio ja kuori ei vastusta laajenemista. Todellisuudessa ilma kylmenee ylöspäin mentäessä ja kuori kiristyy. Kun pallo ei enää laajene, tilavuus pysyy samana mutta ilman tiheys pienenee, ja silloin noste alkaa pienentyä; ennen sitä kuori voi myös revetä.
+Oletukset: heliumin paine ja lämpötila ovat samat kuin ympäröivän ilman, ja kuori ei vastusta laajenemista. Todellisuudessa ilma kylmenee ylöspäin mentäessä ja kuori kiristyy. Kun pallo ei enää laajene, tilavuus pysyy samana mutta ilman tiheys pienenee, ja silloin noste alkaa pienentyä; ennen sitä kuori voi myös revetä.
 
 ### Yleisiä virheitä
 - a-kohdassa lämpötilaa ei muuteta kelvineiksi tai painetta pascaleiksi.
@@ -827,7 +827,7 @@ m_\text{kok} &= 1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 48\,\text{m}^2 \\ &\cd
 m_\text{lasti} &= 52{,}8\,\text{t} - 9{,}0\,\text{t} \\ &= 43{,}8\,\text{t}
 \end{aligned}
 $$
-**Vastaus:** Proomu saa kuljettaa joessa enintään $43{,}8\,\text{t}$ lastia, kolme merkitsevää numeroa.
+**Vastaus:** Proomu saa kuljettaa joessa enintään $43{,}8\,\text{t}$ lastia, kaksi tai kolme merkitsevää numeroa.
 **Järkevyys:** Syväys kasvaa tyhjän proomun $0{,}1875\,\text{m}$:sta arvoon $1{,}10\,\text{m}$, eli $0{,}9125\,\text{m}$, ja jokainen metri syväystä kantaa $1000 \cdot 48\,\text{kg} = 48\,\text{t}$. Näin lasti on $0{,}9125 \cdot 48\,\text{t} = 43{,}8\,\text{t}$, sama tulos. Lasti on yli nelinkertainen proomun omaan massaan nähden, koska proomu on leveä ja matala.
 
 ### c)
