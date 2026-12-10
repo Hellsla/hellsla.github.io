@@ -62,7 +62,7 @@
     "A claim is never stronger than its evidence. Use careful verbs such as shows and suggests; avoid proves and always.",
     "A research report is written for experts and gives every detail. A popular science article is written for a general reader and gives the same facts in plainer words.",
     "A source of error is something that could change your number. A limit says what your test cannot show.",
-    "A graph needs labelled axes with units, a caption and, for bars, an axis that starts at $0$.",
+    "A graph needs a value axis with a name and a unit, named bars or points, a caption and, for bars, an axis that starts at $0$.",
     "You give a source for every fact and every picture that is not yours, and you write in your own words. This is academic integrity."
    ],
    "open": false,
@@ -201,7 +201,7 @@
     [
      "Results",
      "What did you find?",
-     "“The result was … (Figure …). After repeats: the mean was … and the range was … .”"
+     "“The result was … (Figure …). If you repeated: the mean was … and the range was … .”"
     ],
     [
      "Discussion",

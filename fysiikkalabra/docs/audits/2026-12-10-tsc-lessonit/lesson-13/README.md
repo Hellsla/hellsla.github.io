@@ -1,1 +1,10 @@
-# 71.10m — TSC Lesson 13 · Writing Science (B 357), work in progress
+# 71.10m — TSC Lesson 13 · Writing Science (B 357); PR #1261
+
+Only `jaksot/transatlantic/lessons/lesson-13.json`, two drawn figures (`kuvat/l13-claim-evidence.svg`, `kuvat/l13-example-bars.svg`), this folder. No shared file, no `tyojono.md` edit.
+
+- Reviews: round 1 science FAIL (Figure 2's text said both axes had a unit), pedagogy FAIL (Figure 1 footnote on the box border; an unsourced Moon-night length), visual FAIL (the same footnote) — `*-round1.md`. Round 2 (current page): `science.md` PASS, `pedagogy.md` PASS, `visual.md` PASS, no Major in any. After round 2 two wording changes only (the concepts line on graph axes, the Results starter for repeated runs), as the science and pedagogy minors suggested; not re-reviewed.
+- Reviewers were asked to open all 18 tiles at 390 px and all 11 at 1280 px, and each reported doing so.
+- Checks: `jaksot.py` OK; `test_jaksot.py` OK; `test_notation.py` OK; `check_layout.py` OK at 360, 390, 640, 768, 1024, 1280, 1920 (default, en and fi-easy builds); screenshots `after-390-NN.png`, `after-1280-NN.png` (no "before": the page is new).
+- Sources: **no outside source was opened.** The NASA fact-sheet host was not reachable from the session (proxy refused), so the lesson uses no outside facts and says so in its Sources box. Every number is example data, labelled: the cooling values are Lesson 2's practice values, the repeated readings (Exercise 4) and the reference details (Exercise 5, example.org) are made up. No MAFY constant is used; mean and range are school mathematics.
+- Content: Book Club IV by book title only (no author names); no names, logos, people, promises (no "planned"), forms or data collection; the article is written in the school's own document tool, the page saves nothing.
+- Open minors, not changed: the activity cards are wider than the reading column at 1280 px (shared template, same as other lessons); the checklist is a list, not a Yes/No table, on purpose (a table collapsed on a phone); the site footer shows a person's name (shared template, outside this lesson).
