@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 298388ae78012acf
-SCOPE: delta added-exercise from dacec6a883ef1816 base 267855b7335a
+CONTENT-HASH: 29cdb0b8577df7b1
 
 ## Blocking
 (none)
@@ -9,8 +8,8 @@ SCOPE: delta added-exercise from dacec6a883ef1816 base 267855b7335a
 (none)
 
 ## Checked
-- Delta, added exercise fy8-10-L2-10 (task text, four choices with feedback, solution) in captures fy8-10-open-exercises-L2-1280-10 and -11.
-- Units and numbers are inline LaTeX, "$c^2$:lla" case ending correct, aligned chains with fractions and the squared bracket legible, answer set apart, Järkevyys block fine; the set still reads as one.
+- Delta, fy8-10-L2-10 Järkevyys ("pienen hiekanjyvän massa", $20\,\mu\text{g}$) in capture fy8-10-open-exercises-L2-1280-11: fluent, units inline LaTeX, block layout intact.
+- Changed feedback value $3{,}15\cdot10^{7}\,\text{s}$ in task 10-19 (choice $10^{-11}\,\text{kg}$): same formatting as its neighbouring feedbacks; the open card in capture fy8-10-open-exercises-L2-1280-10 shows the task layout survived (that choice's feedback itself not shown open there, number-only change).
 - Hash re-run at the end: unchanged.
 
 ## Scores

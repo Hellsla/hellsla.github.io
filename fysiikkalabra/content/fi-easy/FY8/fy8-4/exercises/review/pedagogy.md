@@ -1,16 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: 263ca3fbc6a05726
+VERDICT: PASS
+CONTENT-HASH: 59f5393d5d7185e9
+SCOPE: delta added-exercise from 467d957120463d13 base 267855b7335a
 
 ## Blocking
-- solutions.md fy8-4-L1-11 Järkevyys — the comparison is wrong. A 1 g mosquito at about 1 m/s has p about 10^-3 kg m/s, not 10^-6. And 10^-27 against 10^-6 is a factor 10^-21, not a "triljoonasosa" (10^-12 in everyday use, 10^-18 in Finnish long scale). A student checking the claim will find it false. Fix: "Vertailu: $1\,\text{mg}$ painavan pölyhiukkasen liikemäärä nopeudella $1\,\text{mm/s}$ on $10^{-9}\,\text{kg m/s}$, joten fotonin liikemäärä on noin $10^{-18}$ siitä." Or drop the numbers and say "pienempi kuin minkään arkiesineen liikemäärä".
 
 ## Polish
-- fy8-4-L1-11 repeats L1-01 (532 nm photon, p = h/λ). The "estimate in your head, choose the order of magnitude" form is new, so it is acceptable. Optionally say in the task that the order of magnitude is the nearest power of ten, with a factor under 3 rounding down. The feedback for option 3 (3,6 → 10^-18) relies on that rule, and the student has not been told it.
+- fy8-4-L1-11 task text: the rule that a factor under 3 rounds down to the nearest power of ten is used by the option-3 feedback but never told to the student. Add: "Pyöristä lähimpään kymmenen potenssiin."
+- fy8-4-L1-11 repeats the 532 nm / p = h/λ idea of L1-01; the "estimate in your head" form is new, so acceptable.
 
 ## Checked
-- fy8-4-L1-11: level 1 (one formula, values given), the situation comes first and the question is last.
-- Arithmetic of the answer (1,2·10^-27) and of every distractor feedback (1,2·10^-30; 3,6·10^-19 J; 7,5·10^-9) is correct. The distractors are real misconceptions: nm→µm, E instead of p, eV not converted.
-- The solution follows the order: principle, symbols, estimate, exact calculation, check.
-- The task does not repeat the worked example (photon flux), and adds the model/reasoning kind to level 1.
-- Finnish is correct and the units are in LaTeX.
-- fy8-10-L2-10 is reviewed in its own report.
+- fy8-4-L1-11: level 1 (one formula, value given), situation first, question last, everyday context (eye, green light).
+- Previous Blocking fixed: the Järkevyys comparison now reads 2 mg x 1 m/s = 2·10^-6 kg m/s, and 10^-27 against that is about 10^-21; both correct.
+- Answer 1,2·10^-27 and the distractor feedbacks (nm to µm; E instead of p; eV not converted) are arithmetically right and are real misconceptions.
+- Solution order: principle, symbols, head estimate, exact calculation, check.
+- Does not repeat the worked example (photon flux); adds the model/reasoning kind to level 1.
+- Whole set: levels 11/9/5 meet the minimums; kinds are mixed (calculation, concept, error, graph, data, reasoning).
+- Finnish correct; units in LaTeX.

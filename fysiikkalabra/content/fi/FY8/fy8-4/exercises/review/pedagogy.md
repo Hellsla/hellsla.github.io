@@ -1,16 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: cc82852d01014d0e
+VERDICT: PASS
+CONTENT-HASH: 3024f111d56b6577
+SCOPE: delta added-exercise from 196d7db3114314b7 base 80871a5bf658
 
 ## Blocking
-- solutions.md fy8-4-L1-11, "Järkevyys" — the comparison is wrong twice: a "1 g" mosquito is not realistic (about 2 mg), no speed is given so no momentum follows, and $10^{-27}$ against $10^{-6}$ is $10^{-21}$, a thousand trillionth ("tuhannen triljoonasosa"), not "triljoonasosa" ($10^{-18}$). A student who checks it learns a wrong scale — fix: "Vertailu: $1\,\text{mg}$ painavan hyttysen liikemäärä nopeudella $1\,\text{m/s}$ on $10^{-6}\,\text{kg m/s}$, eli $10^{21}$ kertaa fotonin liikemäärä."
+None.
 
 ## Polish
-- L1-11 repeats the calculation of L1-01 (532 nm) and L1-07; the new part is only the order-of-magnitude rounding and the unit-trap distractors. Acceptable, but the text could say what "suuruusluokka" means (the factor under about 3 is dropped) for a student who has not met it.
-- Distractor $10^{-18}$ is correct as an energy mistake; the feedback is good.
+- solutions.md fy8-4-L1-11, Järkevyys: "fotonin liikemäärä on noin $10^{-21}$-osa siitä" reads awkwardly. Better: "fotonin liikemäärä on noin $10^{21}$ kertaa pienempi." (The ratio is $6\cdot10^{-22}$, so "noin" holds.)
+- The task text could say what "suuruusluokka" means (the factor under about 3 is dropped), since the correct option's feedback relies on that rule.
+- The exercise repeats the $p = h/\lambda$ calculation of L1-01 and L1-07; the estimation form and the unit-trap distractors are what is new. Acceptable at level 1.
 
 ## Checked
-- Level 1 fits: one formula, a given wavelength, a recognisable situation (vision). The question is the last sentence.
-- All four options' orders of magnitude agree with the stated wrong paths (1,2e-30; 3,6e-19 rounds to 1e-18; 7,5e-9 rounds to 1e-8); each feedback names the actual error (unit prefix, E vs p, eV vs J).
-- The distractors are real misconceptions, not arbitrary numbers.
-- The solution follows the order principle, symbolic formula, estimate, exact calculation, answer; steps are short and readable at 360 px.
+- The earlier blocking finding (the mosquito comparison) is fixed: the mass (2 mg) and speed (1 m/s) are stated, and the momentum $2\cdot10^{-6}\,\text{kg m/s}$ is correct.
+- Level 1 fits: one formula, a given wavelength, an everyday context (vision), and the question is the last sentence.
+- The distractors are real misconceptions (nm read as µm, energy mistaken for momentum, eV not converted to J), and each feedback names its error and gives the number it produces.
+- The solution follows the required order (principle, symbolic formula, estimate, exact calculation, answer, reasonableness check) and is short enough to read at 360 px.
+- The new exercise fits the set: level 1 now has 11 exercises with a mix of calculation, concept, error, graph and estimation kinds, and it does not repeat the worked example (633 nm, photon flow).
 - Finnish and glossary terms are fine.
