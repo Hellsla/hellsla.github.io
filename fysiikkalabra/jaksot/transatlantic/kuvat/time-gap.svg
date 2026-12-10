@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="presentation" focusable="false"><title>Clock strips for Finland and Florida: 15:00 in Finland is 08:00 in Florida</title>
+<rect x="0" y="0" width="640" height="260" fill="#fffdf8"/>
+<rect x="60" y="60" width="540" height="44" fill="#012169" fill-opacity=".12" stroke="#012169" stroke-width="3"/>
+<rect x="60" y="150" width="540" height="44" fill="#012169" fill-opacity=".12" stroke="#012169" stroke-width="3"/>
+<rect x="397.5" y="60" width="22.5" height="44" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<rect x="240" y="150" width="22.5" height="44" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<g stroke="#012169" stroke-width="3"><path d="M60 104v10M195 104v10M330 104v10M465 104v10M600 104v10M60 194v10M195 194v10M330 194v10M465 194v10M600 194v10"/></g>
+<path d="M408 104L251 150" stroke="#012169" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+<foreignObject x="60" y="22" width="200" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px">$\text{Finland } (\text{UTC}+3)$</div></foreignObject>
+<foreignObject x="60" y="112" width="40" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px">$0$</div></foreignObject>
+<foreignObject x="175" y="112" width="40" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:center">$6$</div></foreignObject>
+<foreignObject x="310" y="112" width="40" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:center">$12$</div></foreignObject>
+<foreignObject x="445" y="112" width="40" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:center">$18$</div></foreignObject>
+<foreignObject x="560" y="112" width="40" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:20px;text-align:right">$24$</div></foreignObject>
+<foreignObject x="60" y="206" width="220" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px">$\text{Florida } (\text{UTC}-4)$</div></foreignObject>
+<foreignObject x="395" y="206" width="205" height="46"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:right">$15{:}00\ \text{in Finland}=08{:}00\ \text{in Florida}$</div></foreignObject>
+</svg>
