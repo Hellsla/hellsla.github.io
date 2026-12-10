@@ -12,6 +12,8 @@ Report format: verdict PASS or FAIL, findings Major / Minor with the block id an
 
 ---
 
+Round 2: the round-1 reports are `*-review-round1.md` (science FAIL on sol-ex4 (c) rounding; pedagogy and visual PASS with minors). Fixes: ex4 (c) now asks for the largest allowed use and rounds down to 2.0 L/day with a check against 5.0 days; ex5 wording and figures; Book Club questions 'choose two'; challenge swap inside the document step; B2 and D1 data from the teacher; ex1 'three days'; exercise lead once; Figure 1 header words removed and fonts raised.
+
 
 # STAGE Start
 
@@ -96,12 +98,12 @@ A1 · Keep the habitat warm | Two wrapped containers of warm water, one thermome
 A2 · A greenhouse that looks after itself | A logger that records temperature and light, with no control yet | A rule that switches a fan or lamp (battery only)
 A3 · Power for a Mars settlement | A small solar cell at three angles and one table of readings | A model of day, night and battery size
 B1 · Send a sensor up the hill | Two sensors read at two heights | Logging to a card or a radio link
-B2 · Finland and Florida from space | A description of one image pair and one graph, with source and date | A script that processes the data
+B2 · Finland and Florida from space | A description of one image pair and one graph, from data your teacher gives you, with source and date | A script that processes the data
 B3 · The strongest satellite frame | Two frames compared by mass and by the load they carry | A design table that finds the best frame
 C1 · A rover that dodges obstacles | One fixed distance threshold and one obstacle course | A rule that chooses a route
 C2 · Map a disaster area | Two search patterns on a small grid | Random obstacles and more patterns
 C3 · Deliver the load | A cart that follows a straight line | A junction in the track
-D1 · Catch the faulty sensor | One fixed threshold on a given data set | A moving average or a learned threshold
+D1 · Catch the faulty sensor | One fixed threshold on a data set your teacher gives you | A moving average or a learned threshold
 D2 · The screen mission control needs | Three displays on one page | A live feed and an alarm log
 D3 · Rules or AI | Two simple rules on the same scenarios | A comparison with a small learning method
 
@@ -134,7 +136,7 @@ C: Weir, The Martian | Early survival problems and solutions | A resource proble
 
 ## [lista] bookclub-questions: Book Club II questions
 
-_Use your role from the list of your group. Take the next role, so that nobody has the same role twice in a row._
+_You have $6\,\text{min}$, so choose two of the questions. Use your role from the list of your group. Take the next role, so that nobody has the same role twice in a row._
 
 1. Which of the four limits matters most in your section: resources, time, energy or knowledge? Give one example from the text.
 2. Find one trade-off: a choice that fixes one problem and costs something else. Say it with the frame “X gives …, but it costs …”.
@@ -258,7 +260,7 @@ _If you finish early, choose one._
 
 ## [teksti] challenge: Engineering challenge: show it, don't tell it
 
-A prototype helps your team only when someone else can understand it. Give your partner your photo, sketch, notes and code for $3\,\text{min}$. They read them without any help from you and say what the prototype does, what does not work yet and what to test next. Then you swap.
+A prototype helps your team only when someone else can understand it. Give your partner your photo, sketch, notes and code for $3\,\text{min}$. They read them without any help from you and say what the prototype does, what does not work yet and what to test next. If there is time, you swap. This is part of the document step: the $12\,\text{min}$ include the swap.
 
 
 ## [taulukko] challenge-criteria: What good documentation shows
@@ -281,14 +283,14 @@ First check | The result is written with its unit, and a partner could repeat th
 
 ## [teksti] ex1: Exercise 1 · Level 1
 
-_Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried. The exercises are practice after the lesson; Exercise 5 is optional._
+_Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried. The exercises are practice after the lesson; Exercise 5 is optional and all of them can wait until after the lesson._
 
-A data logger in a prototype takes a current of $40\,\text{mA}$ from a $5.0\,\text{V}$ supply. (a) What is its electric power? (b) A battery pack stores a charge of $2.0\,\text{Ah}$. How long does the logger run on it? (c) The logger must run for a whole weekend, $72\,\text{h}$. What charge does the pack need to store?
+A data logger in a prototype takes a current of $40\,\text{mA}$ from a $5.0\,\text{V}$ supply. (a) What is its electric power? (b) A battery pack stores a charge of $2.0\,\text{Ah}$. How long does the logger run on it? (c) The logger must run for three days, $72\,\text{h}$. What charge does the pack need to store?
 
 
 ## [avattava] sol-ex1: 
 
-Given: $U=5.0\,\text{V}$, $I=40\,\text{mA}$, $Q=2.0\,\text{Ah}$, a weekend of $72\,\text{h}$. Asked: the power $P$, the running time $t$ and the needed charge $Q_\text{needed}$.
+Given: $U=5.0\,\text{V}$, $I=40\,\text{mA}$, $Q=2.0\,\text{Ah}$, three days, $72\,\text{h}$. Asked: the power $P$, the running time $t$ and the needed charge $Q_\text{needed}$.
 Principle: the electric power is the product of voltage and current, $P=UI$. A constant current $I$ drawn from a charge $Q$ lasts $t=Q/I$, because the charge is current times time, $Q=It$. Conversion: $40\,\text{mA}=0.040\,\text{A}$.
 $$\begin{aligned}P&=UI\\&=5.0\,\text{V}\cdot0.040\,\text{A}\\&=0.20\,\text{W}\end{aligned}$$
 $$\begin{aligned}t&=\frac{Q}{I}\\&=\frac{2.0\,\text{Ah}}{0.040\,\text{A}}\\&=50\,\text{h}\end{aligned}$$
@@ -297,8 +299,6 @@ Answer, with two significant figures as the data have: (a) $0.20\,\text{W}$, (b)
 Check: $50\,\text{h}$ is less than $72\,\text{h}$, so one pack is not enough, and (c) is larger than $2.0\,\text{Ah}$. The numbers agree. The energy is a constraint: the team needs a larger pack, a smaller current or a plan to change the battery.
 
 ## [teksti] ex2: Exercise 2 · Level 1
-
-_Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried. The exercises are practice after the lesson; Exercise 5 is optional._
 
 A small satellite model must have a mass of at most $250\,\text{g}$. The parts have these masses: frame $120\,\text{g}$, battery $65\,\text{g}$, board $28\,\text{g}$, sensors $12\,\text{g}$, wires $10\,\text{g}$. (a) What is the total mass, and how much of the budget is left? (b) The team wants to add a camera of $30\,\text{g}$. Is that possible? What could the team do?
 
@@ -315,8 +315,6 @@ Check: the margin is positive without the camera and the camera is larger than t
 
 ## [teksti] ex3: Exercise 3 · Level 2
 
-_Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried. The exercises are practice after the lesson; Exercise 5 is optional._
-
 In the work part of $55\,\text{min}$ a team plans: assemble $18\,\text{min}$, program $15\,\text{min}$, first check $8\,\text{min}$, document $12\,\text{min}$ and an extra feature $18\,\text{min}$. (a) Does the plan fit the time budget? (b) What is the best change, and how much time is left? (c) Why should the team not take the time from the first check?
 
 
@@ -327,31 +325,27 @@ Principle: the planned times add up, and the sum must not exceed the budget. A m
 $$\begin{aligned}t_\text{plan}&=18+15+8\,\text{min}\\&\quad+12+18\,\text{min}\\&=71\,\text{min}\end{aligned}$$
 $$\begin{aligned}t_\text{plan}-t_\text{max}&=71\,\text{min}-55\,\text{min}\\&=16\,\text{min}\end{aligned}$$
 $$\begin{aligned}t_\text{new}&=18+15+8+12\,\text{min}\\&=53\,\text{min}\\t_\text{left}&=55\,\text{min}-53\,\text{min}\\&=2\,\text{min}\end{aligned}$$
-(a) No. The plan needs $71\,\text{min}$, which is $16\,\text{min}$ too much. (b) Leave out the extra feature: the four other tasks take $53\,\text{min}$ and $2\,\text{min}$ are left as a reserve. (c) The first check is the only task that shows whether the prototype works. Without it, the team does not know whether its build is an MVP. The documentation is also needed, because Lesson 8 starts from it.
+(a) No. The plan needs $71\,\text{min}$, which is $16\,\text{min}$ too much. (b) Leave out the extra feature: the four other tasks take $53\,\text{min}$ and $2\,\text{min}$ are left as a reserve. (c) The first check is the only task that shows whether the prototype works. Without it, the team does not know whether its build is an MVP. 
 Check: $18+15+8+12+18=71$ and $71-18=53$, which is less than $55$. The answer agrees with the idea of an MVP: do the main job first.
 
 ## [teksti] ex4: Exercise 4 · Level 2
 
-_Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried. The exercises are practice after the lesson; Exercise 5 is optional._
-
-A model habitat has a water store of $36\,\text{L}$. Three people use $2.5\,\text{L}$ of water each per day. This is a made-up example in the style of the survival problems in your book. (a) How many days does the water last? (b) A leak loses $1.0\,\text{L}$ per day. How many days does the water last now? (c) By how much must the use of each person fall so that the store lasts $5.0$ days in spite of the leak?
+A model habitat has a water store of $36\,\text{L}$. Three people use $2.5\,\text{L}$ of water each per day. This is a made-up example in the style of the survival problems in your book. (a) How many days does the water last? (b) A leak loses $1.0\,\text{L}$ per day. How many days does the water last now? (c) How large may the use of each person be so that the store lasts at least $5.0$ days in spite of the leak?
 
 
 ## [avattava] sol-ex4: 
 
-Given: store $V=36\,\text{L}$, $n=3$ people, use $q=2.5\,\text{L/day}$ each, leak $\ell=1.0\,\text{L/day}$, target $5.0$ days. Asked: the time in days and the change in $q$.
+Given: store $V=36\,\text{L}$, $n=3$ people, use $q=2.5\,\text{L/day}$ each, leak $\ell=1.0\,\text{L/day}$, target at least $5.0$ days. Asked: the time in days and the largest allowed $q$.
 Principle: the store lasts for the store divided by the loss per day, $t=V/R$. The loss per day is $R=nq+\ell$. No unit conversion is needed, all the volumes are in litres and the time in days.
 $$\begin{aligned}t_1&=\frac{V}{nq}\\&=\frac{36\,\text{L}}{3\cdot2.5\,\text{L/day}}\\&=4.8\,\text{days}\end{aligned}$$
 $$\begin{aligned}t_2&=\frac{V}{nq+\ell}\\&=\frac{36\,\text{L}}{7.5\,\text{L/day}+1.0\,\text{L/day}}\\&=4.2\,\text{days}\end{aligned}$$
 For (c), the whole loss per day may be at most the store divided by the target time. The leak takes its part, so the people may use the rest, $nq=R-\ell$:
 $$\begin{aligned}R&=\frac{V}{t}\\&=\frac{36\,\text{L}}{5.0\,\text{days}}\\&=7.2\,\text{L/day}\end{aligned}$$
-$$\begin{aligned}q&=\frac{R-\ell}{n}\\&=\frac{7.2\,\text{L/day}-1.0\,\text{L/day}}{3}\\&=2.07\,\text{L/day}\\\Delta q&=2.5\,\text{L/day}-2.07\,\text{L/day}\\&=0.43\,\text{L/day}\end{aligned}$$
-Answer: (a) $4.8$ days, (b) $4.2$ days, (c) each person must use about $0.4\,\text{L}$ less per day, that is $2.1\,\text{L/day}$ instead of $2.5\,\text{L/day}$. The data have two significant figures.
-Check: the leak makes the time shorter ($4.2<4.8$), and to reach $5.0$ days, which is more than $4.8$, the use must fall below the original. The answer agrees.
+$$\begin{aligned}q&=\frac{R-\ell}{n}\\&=\frac{7.2\,\text{L/day}-1.0\,\text{L/day}}{3}\\&=2.07\,\text{L/day}\end{aligned}$$
+Answer: (a) $4.8$ days, (b) $4.2$ days, (c) each person may use at most $2.0\,\text{L/day}$, which is at least $0.5\,\text{L/day}$ less than before. The data have two significant figures, and an “at most” value is rounded down to the safe side: $2.07$ becomes $2.0$, not $2.1$.
+Check: with $q=2.0\,\text{L/day}$ the loss is $3\cdot2.0+1.0=7.0\,\text{L/day}$ and the store lasts $36/7.0=5.1$ days, which is at least $5.0$ days. With $2.1\,\text{L/day}$ it would last $4.9$ days, too short, so rounding down was needed.
 
 ## [teksti] ex5: Exercise 5 · Level 3
-
-_Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried. The exercises are practice after the lesson; Exercise 5 is optional._
 
 In Verne's story, a capsule is launched from a giant gun. A body that starts at rest and gets all its speed in the barrel must reach the escape speed, $v^2=2gR$ for the Earth (air is ignored; see Lesson 4, Exercise 6). Use $g=9.81\,\text{m/s}^2$ and the mean radius of the Earth $R=6371\,\text{km}$. Suppose the barrel has the length $L=300\,\text{m}$ (an example value for this task, not from the book) and the acceleration is constant. (a) Show that the acceleration is $a=gR/L$ and calculate it. (b) How many times larger is it than $g$? (c) How long should the barrel be if the acceleration were only $10\,g$?
 
@@ -359,16 +353,14 @@ In Verne's story, a capsule is launched from a giant gun. A body that starts at 
 ## [avattava] sol-ex5: 
 
 Given: $v^2=2gR$, $g=9.81\,\text{m/s}^2$, $R=6371\,\text{km}$, $L=300\,\text{m}$, constant acceleration from rest. Asked: $a$, $a/g$ and the length for $a=10\,g$.
-Principle: for a constant acceleration from rest over a length $L$, $v^2=2aL$. Setting this equal to $2gR$ shows that the speed needed does not depend on the mass of the capsule. Conversion: $R=6371\,\text{km}=6.371\cdot10^{6}\,\text{m}$.
+Principle: for a constant acceleration from rest over a length $L$, $v^2=2aL$. We also take $g$ as constant up to the height $R$, which is an approximation. Setting this equal to $2gR$ gives the acceleration. The mass of the capsule cancels already in $v^2=2gR$, so the speed needed does not depend on it. Conversion: $R=6371\,\text{km}=6.371\cdot10^{6}\,\text{m}$.
 $$\begin{aligned}2aL&=2gR\\a&=\frac{gR}{L}\\&=\frac{9.81\,\text{m/s}^2\cdot6.371\cdot10^{6}\,\text{m}}{300\,\text{m}}\\&=2.08\cdot10^{5}\,\text{m/s}^2\end{aligned}$$
 $$\begin{aligned}\frac{a}{g}&=\frac{R}{L}\\&=\frac{6.371\cdot10^{6}\,\text{m}}{300\,\text{m}}\\&=2.12\cdot10^{4}\end{aligned}$$
 $$\begin{aligned}L&=\frac{gR}{a}\\&=\frac{gR}{10\,g}\\&=\frac{R}{10}\\&=\frac{6371\,\text{km}}{10}\\&=637\,\text{km}\end{aligned}$$
-Answer: (a) $a=2.08\cdot10^{5}\,\text{m/s}^2$, (b) about $2.1\cdot10^{4}$ times $g$ (three significant figures as the data have; the length $300\,\text{m}$ is an example), (c) $L=637\,\text{km}$.
+Answer: (a) $a=2.08\cdot10^{5}\,\text{m/s}^2$, (b) $2.12\cdot10^{4}$ times $g$ (three significant figures as the data have; the length $300\,\text{m}$ is an example), (c) $L=637\,\text{km}$.
 Check: a short barrel needs an enormous acceleration, and a gentle acceleration needs an impossible barrel. A person would feel a weight about twenty thousand times the normal weight, which no person survives. This is a constraint that no cleverness removes: it is why rockets, which push for a long time, are used instead.
 
 ## [teksti] ex6: Exercise 6 · Level 3
-
-_Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried. The exercises are practice after the lesson; Exercise 5 is optional._
 
 A team builds the MVP of a rover that avoids an obstacle. In its first test the rover stops in front of the box. The team writes in its log: “It works!” (a) What does one successful run show, and what does it not show? (b) Design the smallest test that gives better evidence, with what is kept the same and what is recorded. (c) In the better test the rover stops $9$ times in $10$ runs. What can the team say, and what can it not say?
 
