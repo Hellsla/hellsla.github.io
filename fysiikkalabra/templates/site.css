@@ -2036,6 +2036,8 @@ main.kr-team{max-width:68rem}
 .kr-fig-pic svg{display:block;width:100%;height:auto}
 .kr-fig-pic img{display:block;width:100%;height:auto;border-radius:6px}
 .kr-fig-wide{max-width:none}
+.kr-fig-small{max-width:22.5rem}
+.kr-fig-medium{max-width:32rem}
 .kr-fig .kr-credit{margin:.2rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
 .kr-fig figcaption{margin-top:.5rem;font:var(--fs-small) var(--sans);color:var(--ink-2)}
 .kr-cmp td,.kr-cmp th{vertical-align:top}
