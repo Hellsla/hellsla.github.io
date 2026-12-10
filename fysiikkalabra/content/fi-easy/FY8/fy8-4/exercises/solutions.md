@@ -456,3 +456,20 @@ p &= \dfrac{E}{c} \\
 $$
 **Vastaus:** $2{,}7 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$, kaksi merkitsevää numeroa kuten luetuissa energioissa $-3{,}0\,\text{eV}$ ja $-8{,}0\,\text{eV}$ (tarkka laskettu arvo $2{,}67 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$ hyväksytään).
 **Järkevyys:** Fotonin aallonpituus on $\lambda = \dfrac{hc}{E} = \dfrac{1240\,\text{eV}\,\text{nm}}{5{,}0\,\text{eV}} \approx 248\,\text{nm}$ eli ultraviolettia. Vertailu: $500\,\text{nm}$:n fotonin liikemäärä on $1{,}3 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$, ja puolta lyhyemmän aallonpituuden fotonin liikemäärä on noin kaksinkertainen, $2{,}7 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$.
+
+## fy8-4-L1-11
+**Kysytty:** pallon de Broglien aallonpituuden $\lambda$ suuruusluokka metreinä.
+**Periaate:** Hiukkasen aallonpituus on $\lambda = h/p$, jossa $p = mv$ on liikemäärä (de Broglien hypoteesi). Aallonpituus kasvaa, kun liikemäärä pienenee; arkipäivän esineellä liikemäärä on suuri, ja aallonpituus on mitätön.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Massa $m = 0{,}15\,\text{kg}$ ja nopeus $v = 30\,\text{m/s}$ (annettu; järkevä nopeusväli $25\ldots35\,\text{m/s}$). Planckin vakio $h = 6{,}626\cdot10^{-34}\,\text{J s} = 6{,}626\cdot10^{-34}\,\text{kg m}^2/\text{s}$ (MAFY). Muunnoksia ei tarvita, koska massa on kilogrammoina.
+
+**Kaava symbolein.** $p = mv$ ja $\lambda = \dfrac{h}{p} = \dfrac{h}{mv}$.
+
+**Arvio päässä.** $p \approx 0{,}15 \cdot 30 = 4{,}5\,\text{kg m/s}$ ja $\lambda \approx 6{,}6\cdot10^{-34}/4{,}5 \approx 1{,}5\cdot10^{-34}\,\text{m}$, siis noin $10^{-34}\,\text{m}$.
+
+**Tarkempi lasku.** $\lambda = \dfrac{6{,}626\cdot10^{-34}\,\text{J s}}{0{,}15\,\text{kg} \cdot 30\,\text{m/s}} = \dfrac{6{,}626\cdot10^{-34}\,\text{kg m}^2/\text{s}}{4{,}5\,\text{kg m/s}} = 1{,}47\cdot10^{-34}\,\text{m}$. Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-34}\,\text{m}$.
+
+**Vastaus:** $10^{-34}\,\text{m}$. Perustelu: $\lambda = h/(mv)$.
+
+**Järkevyys:** Nopeuksilla $25\ldots35\,\text{m/s}$ aallonpituus on $1{,}3\cdot10^{-34}\ldots1{,}8\cdot10^{-34}\,\text{m}$, aina sama suuruusluokka $10^{-34}\,\text{m}$. Vertailu: atomin halkaisija on noin $10^{-10}\,\text{m}$, joten pallon aallonpituus on $10^{24}$ kertaa pienempi kuin atomi. Siksi pallo ei näytä taipumista tai interferenssiä: aaltoluonne näkyy vasta atomien ja elektronien kokoluokassa.

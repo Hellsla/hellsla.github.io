@@ -562,3 +562,20 @@ The threshold $hf \geq W$ and the dependence of the kinetic energy on the freque
 **Reasonableness:** A quick calculation gives $$\begin{aligned}
 1240\,\text{eV}\,\text{nm} : 539\,\text{nm} &\approx 2.3\,\text{eV}
 \end{aligned}$$. The result equals the work function of sodium, $2.3\,\text{eV}$, in the model of the simulation, as it should, because the threshold is the frequency at which $hf = W$. The threshold is in the green region of light, as the threshold wavelength of sodium, $544\,\text{nm}$, in the theory.
+
+## fy8-1-L2-11
+**Asked:** the order of magnitude of the photon flow $N$ (photons per second) on one square metre.
+**Principle:** Light transfers energy as photons, each with energy $E = hc/\lambda$. Power is energy per second, $P = N E$, so the number of photons per second is the power divided by the energy of one photon.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Power on one square metre $P = 700\,\text{W}$ (given; a reasonable range is $600\ldots800\,\text{W}$). Wavelength $\lambda = 550\,\text{nm}$ (given; yellow-green light spans $500\ldots600\,\text{nm}$). Constants $h = 6.626\cdot10^{-34}\,\text{J s}$ and $c = 2.998\cdot10^{8}\,\text{m/s}$ (MAFY). Unit conversion $550\,\text{nm} = 550\cdot10^{-9}\,\text{m}$.
+
+**Formula in symbols.** $E = \dfrac{hc}{\lambda}$ and $P = N E$, so $N = \dfrac{P}{E} = \dfrac{P\lambda}{hc}$.
+
+**Estimate in your head.** $E \approx 6.6\cdot10^{-34}\,\text{J s} \cdot 3\cdot10^{8}\,\text{m/s} / (5.5\cdot10^{-7}\,\text{m}) \approx 4\cdot10^{-19}\,\text{J}$ and $N \approx 700/(4\cdot10^{-19}) \approx 2\cdot10^{21}\,\text{s}^{-1}$, so about $10^{21}\,\text{s}^{-1}$.
+
+**Closer calculation.** $E = \dfrac{6.626\cdot10^{-34}\,\text{J s} \cdot 2.998\cdot10^{8}\,\text{m/s}}{550\cdot10^{-9}\,\text{m}} = 3.61\cdot10^{-19}\,\text{J}$ and $N = \dfrac{700\,\text{W}}{3.61\cdot10^{-19}\,\text{J}} = 1.94\cdot10^{21}\,\text{s}^{-1}$. The factor 1.9 is below $3$, so the order of magnitude is $10^{21}\,\text{s}^{-1}$.
+
+**Answer:** $10^{21}\,\text{s}^{-1}$. Reasoning: $N = P\lambda/(hc)$.
+
+**Reasonableness:** With $600\ldots800\,\text{W}$ and $500\ldots600\,\text{nm}$ the flow is $1.5\cdot10^{21}\ldots2.4\cdot10^{21}\,\text{s}^{-1}$, always the same order of magnitude, $10^{21}\,\text{s}^{-1}$. Real sunlight has all wavelengths, so the number is an estimate. Comparison: $1.9\cdot10^{21}$ photons is $1.9\cdot10^{21}/6.022\cdot10^{23} \approx 3\,\text{mmol}$ of photons every second, a huge number because one photon carries so little energy.

@@ -382,3 +382,20 @@ The direct transition $4 \to 1$ emits the wavelength of the source, $97.3\,\text
 &= 12.75\,\text{eV}
 \end{aligned}
 $$, so on returning exactly the absorbed energy is released.
+
+## fy8-3-L2-10
+**Asked:** the order of magnitude of the speed $v$ of the electron in m/s.
+**Principle:** The kinetic energy of a moving particle is $E_\text{k} = \tfrac{1}{2}mv^2$. When the kinetic energy and the mass are known, the speed follows by solving the formula for the speed. At speeds far below the speed of light the classical formula is valid.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Kinetic energy $E_\text{k} = 13.6\,\text{eV}$ (given). Mass $m = 9.11\cdot10^{-31}\,\text{kg}$ (given). Conversion $1\,\text{eV} = 1.602\cdot10^{-19}\,\text{J}$ (MAFY), so $E_\text{k} = 13.6 \cdot 1.602\cdot10^{-19}\,\text{J} = 2.18\cdot10^{-18}\,\text{J}$.
+
+**Formula in symbols.** $E_\text{k} = \tfrac{1}{2}mv^2$, so $v = \sqrt{\dfrac{2E_\text{k}}{m}}$.
+
+**Estimate in your head.** $E_\text{k} \approx 2\cdot10^{-18}\,\text{J}$ and $v \approx \sqrt{4\cdot10^{-18}/10^{-30}} = \sqrt{4\cdot10^{12}} = 2\cdot10^{6}\,\text{m/s}$, so about $10^{6}\,\text{m/s}$.
+
+**Closer calculation.** $v = \sqrt{\dfrac{2 \cdot 2.18\cdot10^{-18}\,\text{J}}{9.11\cdot10^{-31}\,\text{kg}}} = \sqrt{4.79\cdot10^{12}\,\text{m}^2/\text{s}^2} = 2.19\cdot10^{6}\,\text{m/s}$. The factor 2.2 is below $3$, so the order of magnitude is $10^{6}\,\text{m/s}$.
+
+**Answer:** $10^{6}\,\text{m/s}$. Reasoning: $v = \sqrt{2E_\text{k}/m}$ with $E_\text{k}$ in joules.
+
+**Reasonableness:** The data are given, so there is no uncertain assumption: rounding the value ($13.5\ldots13.7\,\text{eV}$) does not change the order of magnitude. The speed is $2.19\cdot10^{6}\,\text{m/s} \approx 0.7\,\%\,c$, so the classical formula is justified. The result equals the speed on the first orbit of the Bohr model, $2.19\cdot10^{6}\,\text{m/s}$.

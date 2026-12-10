@@ -908,3 +908,20 @@ Kahdella ytimellä, joiden $A = 28$, se on vain noin $8{,}4\,\text{MeV}$, joten 
 
 **Järkevyys:** Arvio on uraanin fission tunnettua suuruusluokkaa, noin $200\,\text{MeV}$ yhtä ydintä kohti. Energia nukleonia kohti on $0{,}9\,\text{MeV}$, ja $0{,}9 : 931{,}5 \approx 0{,}1\,\%$ nukleonin massaenergiasta, kuten ydinreaktioissa tavallisesti. Tulos on positiivinen, koska sidosenergia kasvaa.
 
+
+## fy8-10-L1-10
+**Kysytty:** massaa $m = 1\,\text{u}$ vastaavan energian $E$ suuruusluokka jouleina.
+**Periaate:** Massa ja energia ovat ekvivalentteja: massaa $m$ vastaa lepoenergia $E = mc^2$. Ydinreaktioissa massan muutos vapautuu tai sitoutuu tällä kaavalla.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Massa $m = 1{,}66\cdot10^{-27}\,\text{kg}$ (annettu; kokonainen massa muuttuu energiaksi). Valonnopeus $c = 3{,}00\cdot10^{8}\,\text{m/s}$ (MAFY). Muunnoksia ei tarvita, koska massa on kilogrammoina.
+
+**Kaava symbolein.** $E = mc^2$.
+
+**Arvio päässä.** $c^2 \approx 9\cdot10^{16}\,\text{m}^2/\text{s}^2$, joten $E \approx 1{,}7\cdot10^{-27} \cdot 9\cdot10^{16} \approx 1{,}5\cdot10^{-10}\,\text{J}$, siis noin $10^{-10}\,\text{J}$.
+
+**Tarkempi lasku.** $E = 1{,}66\cdot10^{-27}\,\text{kg} \cdot (3{,}00\cdot10^{8}\,\text{m/s})^2 = 1{,}49\cdot10^{-10}\,\text{J}$. Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-10}\,\text{J}$.
+
+**Vastaus:** $10^{-10}\,\text{J}$. Perustelu: $E = mc^2$.
+
+**Järkevyys:** Tarkkojen arvojen pyöristys ($c = 2{,}998\cdot10^{8}\,\text{m/s}$, $1\,\text{u} = 1{,}6605\cdot10^{-27}\,\text{kg}$) ei muuta suuruusluokkaa. Muunnettuna elektronivolteiksi $1{,}49\cdot10^{-10}\,\text{J}/(1{,}602\cdot10^{-19}\,\text{J/eV}) = 9{,}3\cdot10^{8}\,\text{eV} \approx 931\,\text{MeV}$. Tämä on noin $10^{8}$ kertaa kemiallisen sidoksen energia (muutama eV), ja siksi ydinreaktiot vapauttavat niin paljon enemmän energiaa kuin kemialliset reaktiot.

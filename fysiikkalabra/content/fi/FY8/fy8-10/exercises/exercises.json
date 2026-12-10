@@ -128,6 +128,37 @@
       "hints": [
         "Arvot löytyvät MAFY-taulukon taulukosta *Hiukkasten ominaisuuksia*."
       ]
+    },
+    {
+      "id": "fy8-10-L1-10",
+      "level": 1,
+      "text": "Yhden atomimassayksikön massa on $1{,}66\\cdot10^{-27}\\,\\text{kg}$. Arvioi ensin päässä, minkä suuruusluokan energiaa tämä massa vastaa jouleina, kun se muuttuu kokonaan energiaksi.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-10}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-18}\\,\\text{J}$",
+          "feedback": "Tässä valonnopeus on jäänyt ilman neliötä: $E = mc = 1{,}66\\cdot10^{-27} \\cdot 3{,}0\\cdot10^{8} = 5{,}0\\cdot10^{-19}$, ja yksikkö olisi $\\text{kg m/s}$, ei $\\text{J}$. Massa-energia-ekvivalenssi on $E = mc^2$."
+        },
+        {
+          "text": "$10^{-16}\\,\\text{J}$",
+          "feedback": "Tämä syntyy, kun valonnopeus sijoitetaan kilometreinä sekunnissa, $3{,}0\\cdot10^{5}$, mutta muu lasku tehdään SI-yksiköillä: $E = 1{,}5\\cdot10^{-16}$. Kaavassa $c = 3{,}0\\cdot10^{8}\\,\\text{m/s}$."
+        },
+        {
+          "text": "$10^{-10}\\,\\text{J}$",
+          "feedback": "Oikein: $E = mc^2 = 1{,}66\\cdot10^{-27}\\,\\text{kg} \\cdot (3{,}0\\cdot10^{8}\\,\\text{m/s})^2 = 1{,}5\\cdot10^{-10}\\,\\text{J}$. Kerroin 1,5 on alle $3$, joten suuruusluokka on $10^{-10}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{-7}\\,\\text{J}$",
+          "feedback": "Tämä syntyy, kun massa sijoitetaan grammoina, $1{,}66\\cdot10^{-24}\\,\\text{g}$, kilogrammojen sijaan: $E = 1{,}5\\cdot10^{-7}$. Kaava $E = mc^2$ antaa jouleja vain, kun massa on kilogrammoina."
+        }
+      ]
     }
   ],
   "level2": [

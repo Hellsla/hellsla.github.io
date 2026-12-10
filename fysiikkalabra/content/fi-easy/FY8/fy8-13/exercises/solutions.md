@@ -546,3 +546,20 @@ $$
 **Mallivastaus kohtaan d):** Malli olettaa, että annosnopeus on vakio. Malli laskee vain säteilyn, joka tulee suoraan seinän läpi. Todellisuudessa gammasäteily siroaa eli kimpoaa seinässä ja huoneen pinnoissa. Sironnut säteily lisää annosnopeutta työpisteessä. Myös kuvaajan lukutarkkuus on rajallinen. Siksi seinä kannattaa tehdä kohdan c) arvoa $25\,\text{cm}$ paksummaksi, jotta annosrajoitteeseen jää varaa.
 
 **Järkevyys:** Paksuus $20\,\text{cm}$ on neljä puoliintumispaksuutta ($4 \cdot 5{,}0\,\text{cm}$), joten annosnopeus on $80 : 2^4 = 5{,}0\,\mu\text{Sv/h}$. Aika $4{,}0\,\text{h}$ kerrottuna annosnopeudella $5{,}0\,\mu\text{Sv/h}$ on $20\,\mu\text{Sv}$. Paksuudella $25\,\text{cm}$ eli viidellä puoliintumispaksuudella annosnopeus on $80 : 2^5 = 2{,}5\,\mu\text{Sv/h}$, ja $8{,}0\,\text{h}$ antaa $20\,\mu\text{Sv}$.
+
+## fy8-13-L1-09
+**Kysytty:** kehoon absorboituneen energian $E$ suuruusluokka jouleina.
+**Periaate:** Absorboitunut annos on absorboitunut energia massayksikköä kohti, $D = E/m$, ja sen yksikkö on gray, $1\,\text{Gy} = 1\,\text{J/kg}$. Kun annos ja massa tunnetaan, energia on annos kertaa massa.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Annos $D = 6{,}0\,\text{Gy}$ (annettu) ja massa $m = 70\,\text{kg}$ (annettu; järkevä väli $60\ldots80\,\text{kg}$). Annos koskee koko kehoa, joten koko massa otetaan mukaan. Muunnoksia ei tarvita, koska massa on kilogrammoina.
+
+**Kaava symbolein.** $D = \dfrac{E}{m}$, joten $E = Dm$.
+
+**Arvio päässä.** $E \approx 6\,\text{J/kg} \cdot 70\,\text{kg} = 420\,\text{J}$, siis noin $4\cdot10^{2}\,\text{J}$ eli $10^{3}\,\text{J}$, koska kerroin 4 on yli $3$.
+
+**Tarkempi lasku.** $E = 6{,}0\,\text{J/kg} \cdot 70\,\text{kg} = 420\,\text{J} = 4{,}2\cdot10^{2}\,\text{J}$. Kerroin 4,2 on yli $3$, joten suuruusluokka on $10^{3}\,\text{J}$.
+
+**Vastaus:** $10^{3}\,\text{J}$. Perustelu: $E = Dm$ ja $1\,\text{Gy} = 1\,\text{J/kg}$.
+
+**Järkevyys:** Massalla $60\ldots80\,\text{kg}$ energia on $360\ldots480\,\text{J}$, aina sama suuruusluokka $10^{3}\,\text{J}$. Vertailu: $420\,\text{J}$ lämmittäisi $70\,\text{kg}$ vettä vain $\Delta T = 420/(4190 \cdot 70) \approx 0{,}0014\,\text{K}$. Energia on siis pieni, ja vahinko syntyy siitä, että ionisoiva säteily rikkoo molekyylejä, ei lämmittämällä.

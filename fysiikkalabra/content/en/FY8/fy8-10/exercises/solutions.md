@@ -942,3 +942,20 @@ For two nuclei with $A = 28$ it is only about $8.4\,\text{MeV}$, so $Q \approx 5
 
 **Reasonableness:** The estimate is of the known order of magnitude of uranium fission, about $200\,\text{MeV}$ per nucleus. The energy per nucleon is $0.9\,\text{MeV}$, and $0.9 : 931.5 \approx 0.1\,\%$ of the mass energy of a nucleon, as is usual in nuclear reactions. The result is positive because the binding energy increases.
 
+
+## fy8-10-L1-10
+**Asked:** the order of magnitude of the energy $E$ in joules that the mass $m = 1\,\text{u}$ corresponds to.
+**Principle:** Mass and energy are equivalent: a mass $m$ corresponds to the rest energy $E = mc^2$. In nuclear reactions a change of mass is released or taken up by this formula.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Mass $m = 1.66\cdot10^{-27}\,\text{kg}$ (given; the whole mass becomes energy). Speed of light $c = 3.00\cdot10^{8}\,\text{m/s}$ (MAFY). No conversions are needed because the mass is in kilograms.
+
+**Formula in symbols.** $E = mc^2$.
+
+**Estimate in your head.** $c^2 \approx 9\cdot10^{16}\,\text{m}^2/\text{s}^2$, so $E \approx 1.7\cdot10^{-27} \cdot 9\cdot10^{16} \approx 1.5\cdot10^{-10}\,\text{J}$, so about $10^{-10}\,\text{J}$.
+
+**Closer calculation.** $E = 1.66\cdot10^{-27}\,\text{kg} \cdot (3.00\cdot10^{8}\,\text{m/s})^2 = 1.49\cdot10^{-10}\,\text{J}$. The factor 1.5 is below $3$, so the order of magnitude is $10^{-10}\,\text{J}$.
+
+**Answer:** $10^{-10}\,\text{J}$. Reasoning: $E = mc^2$.
+
+**Reasonableness:** Rounding of the exact values ($c = 2.998\cdot10^{8}\,\text{m/s}$, $1\,\text{u} = 1.6605\cdot10^{-27}\,\text{kg}$) does not change the order of magnitude. In electronvolts $1.49\cdot10^{-10}\,\text{J}/(1.602\cdot10^{-19}\,\text{J/eV}) = 9.3\cdot10^{8}\,\text{eV} \approx 931\,\text{MeV}$. This is about $10^{8}$ times the energy of a chemical bond (a few eV), which is why nuclear reactions release so much more energy than chemical reactions.

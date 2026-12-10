@@ -48,4 +48,18 @@ a["fy8-4-L1-09"] = h / 546e-9 / 1e-27              # green line read from fy8-2/
 a["fy8-4-L2-09"] = (-3.0 - (-8.0)) * e / c / 1e-27  # fy8-3/levels-task, E3 = -3,0 eV -> E1 = -8,0 eV: E = 5,0 eV = 8,01e-19 J, p = E/c = 2,672e-27 -> 2,67 (10⁻²⁷ kg·m/s)
 m_e_c2 = 0.511e6 * e                                # MAFY Hiukkasten ominaisuuksia: electron rest mass 0,511 MeV/c² -> rest energy 8,187e-14 J
 a["fy8-4-L1-10"] = (h * c / 0.0711e-9) / m_e_c2 * 100   # photon 0,0711 nm: E = 2,794e-15 J = 17,44 keV; E / (m_e c²) = 3,413 %
+def _oom_fy8_4_L1_11():
+    import math
+    h, c, e, me = 6.626e-34, 2.998e8, 1.602e-19, 9.109e-31
+    mant = lambda x: x / 10 ** math.floor(math.log10(x))
+    decade = lambda x: math.floor(math.log10(x)) + (1 if mant(x) >= 3 else 0)
+    # fy8-4-L1-11 (order of magnitude): pesäpallo 0,15 kg at 30 m/s: λ = h/(mv) = 1,47e-34 m (R1: mantissa 1,47 is not in 2,5...3,5)
+    ref = h / (0.15 * 30)
+    lo, hi = h / (0.15 * 35), h / (0.15 * 25)                 # defensible v 25...35 m/s: 1,3e-34 ... 1,8e-34 m (R2)
+    assert decade(lo) == decade(ref) == decade(hi) == -34 and not 2.5 <= mant(ref) < 3.5
+    # the wrong choices: m in grams -> 1,5e-37; p = m v² -> 4,9e-36; v forgotten -> 4,4e-33
+    assert [decade(x) for x in (h / (150 * 30), h / (0.15 * 30 ** 2), h / 0.15)] == [-37, -35, -32]
+
+
+_oom_fy8_4_L1_11()   # order-of-magnitude guards R1/R2: no printed key
 print(json.dumps({k: float(f"{v:.6g}") for k, v in a.items()}))

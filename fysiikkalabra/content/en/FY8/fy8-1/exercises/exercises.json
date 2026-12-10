@@ -340,6 +340,57 @@
       "answer": 2.3,
       "unit": "eV",
       "tolerance": 0.05
+    },
+    {
+      "id": "fy8-1-L2-11",
+      "level": 2,
+      "text": "On a clear day the Sun delivers about $700\\,\\text{W/m}^2$ to a horizontal square metre. For simplicity assume that all the light is yellow-green with a wavelength of about $550\\,\\text{nm}$. Estimate in your head the order of magnitude of the photon flow (the number of photons per second) that reaches one square metre.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{21}\\,\\text{s}^{-1}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{3}\\,\\text{s}^{-1}$",
+          "feedback": "The photon energy $2.25\\,\\text{eV}$ was left in electronvolts and the power was divided by it: $700/2.25 = 3.1\\cdot10^{2}$, order of magnitude $10^{3}$. The units do not match: power is joules per second, so the photon energy must be in joules, $3.6\\cdot10^{-19}\\,\\text{J}$."
+        },
+        {
+          "text": "$10^{17}\\,\\text{s}^{-1}$",
+          "feedback": "This is the photon flow per square centimetre: $1.9\\cdot10^{21}\\,\\text{s}^{-1}/10^{4} \\approx 1.9\\cdot10^{17}\\,\\text{s}^{-1}$. A square metre is $10^{4}\\,\\text{cm}^2$, so the flow asked for is ten thousand times larger."
+        },
+        {
+          "text": "$10^{21}\\,\\text{s}^{-1}$",
+          "feedback": "Correct: the photon energy is $E = hc/\\lambda = 3.6\\cdot10^{-19}\\,\\text{J}$ and $N = P/E = 700\\,\\text{W}/(3.6\\cdot10^{-19}\\,\\text{J}) = 1.9\\cdot10^{21}\\,\\text{s}^{-1}$. The factor 1.9 is below $3$, so the order of magnitude is $10^{21}\\,\\text{s}^{-1}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{24}\\,\\text{s}^{-1}$",
+          "feedback": "This comes from writing $550\\,\\text{nm}$ wrongly in metres, $550\\cdot10^{-6}\\,\\text{m}$ ($550\\,\\mu\\text{m}$) instead of $550\\cdot10^{-9}\\,\\text{m}$. The photon energy would then be a thousandth of the true one and the flow would come out as $1.9\\cdot10^{24}\\,\\text{s}^{-1}$."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "The photon energy is $E = hc/\\lambda$. The photon flow is the power divided by the energy of one photon, $N = P/E$.",
+          "feedback": "Correct: $N = 700\\,\\text{W}/(3.6\\cdot10^{-19}\\,\\text{J}) = 1.9\\cdot10^{21}\\,\\text{s}^{-1}$, so the order of magnitude is $10^{21}\\,\\text{s}^{-1}$.",
+          "correct": true
+        },
+        {
+          "text": "Light brings energy continuously, so the photon flow equals the power: $700\\,\\text{s}^{-1}$.",
+          "feedback": "Power is energy per second, not a number of photons. One photon carries only $3.6\\cdot10^{-19}\\,\\text{J}$, so $700/(3.6\\cdot10^{-19}) = 1.9\\cdot10^{21}$ photons are needed every second."
+        },
+        {
+          "text": "The photon flow is found by multiplying the power by the energy of one photon, $N = P \\cdot hc/\\lambda$.",
+          "feedback": "The product would have the unit $\\text{W}\\cdot\\text{J}$, not $\\text{s}^{-1}$. Power is the energy of the photons per second, $P = N E$, so $N = P/E$, not $N = PE$."
+        },
+        {
+          "text": "The photon energy is calculated in electronvolts, $2.25\\,\\text{eV}$, and the power is divided by it.",
+          "feedback": "Power is in watts, that is joules per second, so the photon energy must be in joules: $2.25\\,\\text{eV} \\cdot 1.602\\cdot10^{-19}\\,\\text{J/eV} = 3.6\\cdot10^{-19}\\,\\text{J}$. Using $2.25$ directly would give only about $3\\cdot10^{2}\\,\\text{s}^{-1}$."
+        }
+      ]
     }
   ],
   "level3": [

@@ -87,6 +87,37 @@
       "answer": 1.7,
       "unit": "%",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-13-L1-09",
+      "level": 1,
+      "text": "A whole-body radiation dose of $6.0\\,\\text{Gy}$ is fatal to most people. The mass of an adult is about $70\\,\\text{kg}$. Estimate in your head the order of magnitude of the energy in joules that the body has then absorbed.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-1}\\,\\text{J}$",
+          "feedback": "Here the dose was divided by the mass: $D/m = 6.0/70 = 0.086$. The dose is energy per unit of mass, $D = E/m$, so the energy is found by multiplying: $E = Dm$. Dividing would also give a wrong unit, $\\text{Gy/kg}$."
+        },
+        {
+          "text": "$10^{1}\\,\\text{J}$",
+          "feedback": "This comes from reading the number of the dose $6.0\\,\\text{Gy}$ directly as energy, $6.0\\,\\text{J}$. A gray is $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, energy per kilogram, and it must be multiplied by the mass."
+        },
+        {
+          "text": "$10^{3}\\,\\text{J}$",
+          "feedback": "Correct: $1\\,\\text{Gy} = 1\\,\\text{J/kg}$, so $E = Dm = 6.0\\,\\text{J/kg} \\cdot 70\\,\\text{kg} = 420\\,\\text{J}$. The factor 4.2 is above $3$, so the order of magnitude is $10^{3}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "This comes from inserting the mass in grams, $70\\,000\\,\\text{g}$, although the dose is in $\\text{J/kg}$: $E = 4.2\\cdot10^{5}$. The gray is defined per kilogram, so the mass must be inserted in kilograms."
+        }
+      ]
     }
   ],
   "level2": [

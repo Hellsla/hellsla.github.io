@@ -128,6 +128,37 @@
       "hints": [
         "The values are in the MAFY table *Hiukkasten ominaisuuksia* (properties of particles)."
       ]
+    },
+    {
+      "id": "fy8-10-L1-10",
+      "level": 1,
+      "text": "The mass of one atomic mass unit is $1.66\\cdot10^{-27}\\,\\text{kg}$. Estimate in your head the order of magnitude of the energy in joules that this mass corresponds to, when it is changed entirely into energy.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-10}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-18}\\,\\text{J}$",
+          "feedback": "Here the speed of light was left without the square: $E = mc = 1.66\\cdot10^{-27} \\cdot 3.0\\cdot10^{8} = 5.0\\cdot10^{-19}$, and the unit would be $\\text{kg m/s}$, not $\\text{J}$. Mass–energy equivalence is $E = mc^2$."
+        },
+        {
+          "text": "$10^{-16}\\,\\text{J}$",
+          "feedback": "This comes from inserting the speed of light in kilometres per second, $3.0\\cdot10^{5}$, while the rest is in SI units: $E = 1.5\\cdot10^{-16}$. In the formula $c = 3.0\\cdot10^{8}\\,\\text{m/s}$."
+        },
+        {
+          "text": "$10^{-10}\\,\\text{J}$",
+          "feedback": "Correct: $E = mc^2 = 1.66\\cdot10^{-27}\\,\\text{kg} \\cdot (3.0\\cdot10^{8}\\,\\text{m/s})^2 = 1.5\\cdot10^{-10}\\,\\text{J}$. The factor 1.5 is below $3$, so the order of magnitude is $10^{-10}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{-7}\\,\\text{J}$",
+          "feedback": "This comes from inserting the mass in grams, $1.66\\cdot10^{-24}\\,\\text{g}$, instead of kilograms: $E = 1.5\\cdot10^{-7}$. The formula $E = mc^2$ gives joules only when the mass is in kilograms."
+        }
+      ]
     }
   ],
   "level2": [

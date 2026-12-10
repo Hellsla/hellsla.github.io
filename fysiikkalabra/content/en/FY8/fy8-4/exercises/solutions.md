@@ -490,3 +490,20 @@ p &= \dfrac{E}{c} \\
 $$
 **Answer:** $2.7 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$, two significant figures as in the read energies $-3.0\,\text{eV}$ and $-8.0\,\text{eV}$ (the exact calculated value $2.67 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$ is accepted).
 **Reasonableness:** The wavelength of the photon is $\lambda = \dfrac{hc}{E} = \dfrac{1240\,\text{eV}\,\text{nm}}{5.0\,\text{eV}} \approx 248\,\text{nm}$, which is ultraviolet. Comparison: the momentum of a $500\,\text{nm}$ photon is $1.3 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$, and a photon with half the wavelength has about twice the momentum, $2.7 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$.
+
+## fy8-4-L1-11
+**Asked:** the order of magnitude of the de Broglie wavelength $\lambda$ of the ball in metres.
+**Principle:** The wavelength of a particle is $\lambda = h/p$, where $p = mv$ is the momentum (de Broglie hypothesis). The wavelength gets smaller as the momentum grows; an everyday object has a large momentum, so its wavelength is negligible.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Mass $m = 0.15\,\text{kg}$ and speed $v = 30\,\text{m/s}$ (given; a reasonable speed range is $25\ldots35\,\text{m/s}$). Planck constant $h = 6.626\cdot10^{-34}\,\text{J s} = 6.626\cdot10^{-34}\,\text{kg m}^2/\text{s}$ (MAFY). No conversions are needed because the mass is in kilograms.
+
+**Formula in symbols.** $p = mv$ and $\lambda = \dfrac{h}{p} = \dfrac{h}{mv}$.
+
+**Estimate in your head.** $p \approx 0.15 \cdot 30 = 4.5\,\text{kg m/s}$ and $\lambda \approx 6.6\cdot10^{-34}/4.5 \approx 1.5\cdot10^{-34}\,\text{m}$, so about $10^{-34}\,\text{m}$.
+
+**Closer calculation.** $\lambda = \dfrac{6.626\cdot10^{-34}\,\text{J s}}{0.15\,\text{kg} \cdot 30\,\text{m/s}} = \dfrac{6.626\cdot10^{-34}\,\text{kg m}^2/\text{s}}{4.5\,\text{kg m/s}} = 1.47\cdot10^{-34}\,\text{m}$. The factor 1.5 is below $3$, so the order of magnitude is $10^{-34}\,\text{m}$.
+
+**Answer:** $10^{-34}\,\text{m}$. Reasoning: $\lambda = h/(mv)$.
+
+**Reasonableness:** With speeds of $25\ldots35\,\text{m/s}$ the wavelength is $1.3\cdot10^{-34}\ldots1.8\cdot10^{-34}\,\text{m}$, always the same order of magnitude, $10^{-34}\,\text{m}$. Comparison: an atom is about $10^{-10}\,\text{m}$ across, so the wavelength of the ball is $10^{24}$ times smaller than an atom. That is why the ball shows no diffraction or interference: the wave nature shows only at the size of atoms and electrons.

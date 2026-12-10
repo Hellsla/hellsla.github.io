@@ -352,3 +352,20 @@ Tasolta $n = 5$ lähtisi viivoja $\lambda = 95{,}0$; $434$; $1282$ tai $4052\,\t
 &= 12{,}75\,\text{eV}
 \end{aligned}
 $$, joten palautuessa vapautuu täsmälleen absorboitu energia.
+
+## fy8-3-L2-10
+**Kysytty:** elektronin nopeuden $v$ suuruusluokka m/s.
+**Periaate:** Liikkuvan hiukkasen liike-energia on $E_\text{k} = \tfrac{1}{2}mv^2$. Kun liike-energia ja massa tunnetaan, nopeus saadaan ratkaisemalla kaava nopeudelle. Valonnopeutta paljon pienemmällä nopeudella klassinen kaava käy.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Liike-energia $E_\text{k} = 13{,}6\,\text{eV}$ (annettu). Massa $m = 9{,}11\cdot10^{-31}\,\text{kg}$ (annettu). Muunnos $1\,\text{eV} = 1{,}602\cdot10^{-19}\,\text{J}$ (MAFY), joten $E_\text{k} = 13{,}6 \cdot 1{,}602\cdot10^{-19}\,\text{J} = 2{,}18\cdot10^{-18}\,\text{J}$.
+
+**Kaava symbolein.** $E_\text{k} = \tfrac{1}{2}mv^2$, joten $v = \sqrt{\dfrac{2E_\text{k}}{m}}$.
+
+**Arvio päässä.** $E_\text{k} \approx 2\cdot10^{-18}\,\text{J}$ ja $v \approx \sqrt{4\cdot10^{-18}/10^{-30}} = \sqrt{4\cdot10^{12}} = 2\cdot10^{6}\,\text{m/s}$, siis noin $10^{6}\,\text{m/s}$.
+
+**Tarkempi lasku.** $v = \sqrt{\dfrac{2 \cdot 2{,}18\cdot10^{-18}\,\text{J}}{9{,}11\cdot10^{-31}\,\text{kg}}} = \sqrt{4{,}79\cdot10^{12}\,\text{m}^2/\text{s}^2} = 2{,}19\cdot10^{6}\,\text{m/s}$. Kerroin 2,2 on alle $3$, joten suuruusluokka on $10^{6}\,\text{m/s}$.
+
+**Vastaus:** $10^{6}\,\text{m/s}$. Perustelu: $v = \sqrt{2E_\text{k}/m}$, kun $E_\text{k}$ on jouleina.
+
+**Järkevyys:** Lähtötieto on annettu, joten arviossa ei ole epävarmaa oletusta: lukuarvon pyöristys ($13{,}5\ldots13{,}7\,\text{eV}$) ei muuta suuruusluokkaa. Nopeus on $2{,}19\cdot10^{6}\,\text{m/s} \approx 0{,}7\,\%\,c$, joten klassinen kaava on perusteltu. Tulos on sama kuin Bohrin mallin ensimmäisen radan nopeus, $2{,}19\cdot10^{6}\,\text{m/s}$.
