@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1253e5523bf2b9f5
-none
+CONTENT-HASH: cbf45de3cbcfab83
+SCOPE: delta added-exercise from 1253e5523bf2b9f5 base 16be6589b711
 
 ## Blocking
-- none
+- none (the earlier broken LaTeX in the $10^6$ feedback is fixed: the packet JSON now has $v \approx 1{,}7\cdot10^{6}\,\text{m/s}$)
 
 ## Polish
-- [Minor] solutions.md 3-14 and 3-3 Vastaus (untouched text) — the unit `\tfrac{1}{\text{min}}` and `\tfrac{1}{\text{s}}` is a small stacked fraction in running text; `\text{min}^{-1}`, `\text{s}^{-1}` or `\text{Hz}` reads better. Carried over from the earlier report.
+- [Minor] fy5-3-L1-12 Arvio päässä — the chain mixes three quantities ($2\pi r$, $T$, $v$) in one aligned block, and the second row ($\approx 4\cdot10^{7}\,\text{m}$) continues the first; readable, but a short word between the steps would make it clearer.
 
 ## Checked
-- Delta, Kaava rewrites in solutions.md (basic equation first, then simplified to the last symbolic form; Sijoitus unchanged). Opened open-exercises-1280-2 (3-3), L2-1280-3 (3-14, 3-15 start), L2-1280-4 (3-15 Sijoitus, 3-17), L3-1280-5 (latitude task, `r = R cos φ` chain).
-- Layout survived at 1280 px with solutions open: aligned rows, one equation per row, fractions legible, no clipping or overlap; every symbol in the new rows (`T`, `s`, `r`) is introduced in Periaate or the task.
-- Not opened: the 3-9 carousel chain (`v_k`, `u`, 5 rows) and the 3-20 `f`–`N`–`s`–`t` chain; the picture `fy5-3-karuselli` is teacher-approved, not judged.
+- Delta only: fy5-3-L1-12 in open-exercises-1280 parts 11 and 12 (task, choices, correct-choice feedback, answer, solution, aligned chains, Vastaus, Järkevyys); wrong-choice feedback read from the packet JSON. Units upright, decimal comma, case endings ($24\,\text{h}$:ssa) correct, no clipping, no red KaTeX. The set still reads as one. No figure in this exercise.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

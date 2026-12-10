@@ -79,6 +79,30 @@ Why does food cook faster in a pressure cooker than in an open pot?
 The pressure raises the boiling point above $100\,{}^\circ\text{C}$, so the water is hotter.
 ```
 
+### Saturated vapour
+In a closed vessel, particles leave the surface of the liquid into the vapour, and particles from the vapour return to the liquid. At first vaporisation is faster, but as the vapour holds more particles, condensation speeds up. In the end, as many particles vaporise as condense in the same time. This is a dynamic equilibrium: there is still liquid and vapour and their amounts do not change, although the particles keep moving and swapping places. The vapour is then saturated, and its pressure is the saturated vapour pressure.
+
+The saturated vapour pressure depends on temperature. More particles escape from a warmer liquid, so the vapour pressure rises quickly as the temperature rises. The table gives the saturated vapour pressure of water at four temperatures; a graph of the pressure against temperature is the vapour pressure curve.
+
+| Temperature | Saturated vapour pressure of water |
+|---|---|
+| $10\,{}^\circ\text{C}$ | $1.227\,\text{kPa}$ |
+| $20\,{}^\circ\text{C}$ | $2.339\,\text{kPa}$ |
+| $30\,{}^\circ\text{C}$ | $4.246\,\text{kPa}$ |
+| $100\,{}^\circ\text{C}$ | $101.325\,\text{kPa}$ |
+
+Source: MAFY tables, saturated water vapour pressure.
+
+The vapour pressure curve is the same curve as the boundary between liquid and gas in the phase diagram. A liquid boils when its saturated vapour pressure equals the external pressure on the liquid: then vapour bubbles can form inside the liquid without being crushed. Water boils at $100\,{}^\circ\text{C}$ because there the saturated vapour pressure, $101.325\,\text{kPa}$, equals normal atmospheric pressure. On a mountain the external pressure is lower, so the same vapour pressure is reached at a lower temperature.
+
+Air contains water vapour whose partial pressure is at most the saturated vapour pressure at the air's temperature. Relative humidity tells how large the partial pressure of the water vapour is compared with the saturated vapour pressure, usually as a percentage. When the amount of water vapour in the air stays the same, heating lowers the relative humidity, because the saturated vapour pressure rises. Cooling raises it until the water vapour becomes saturated: that temperature is the dew point. Below the dew point water vapour condenses into droplets, for example on a cold glass or as morning dew on grass.
+
+```pysahdy
+Why does the outside of a cold drinking glass mist up in a warm room?
+---
+Next to the glass the air cools below its dew point, so the water vapour in it is saturated and some of it condenses into droplets on the glass.
+```
+
 ## Formula: Latent heat of fusion and vaporisation
 The quantity of heat needed to melt or vaporise a mass $m$ is
 ```kaavat
@@ -180,6 +204,7 @@ Many people think that adding heat always raises the temperature. When a pure su
 - At constant pressure, the temperature of a pure substance stays constant during a change of state. Melting needs $Q = sm$ and vaporising needs $Q = rm$; for water, $s = 334\,\text{kJ/kg}$ and $r = 2260\,\text{kJ/kg}$.
 - In a heating curve, the rising parts are warming ($Q = cm\Delta T$) and the horizontal parts are changes of state.
 - The boiling point depends on pressure; a phase diagram tells you the state of a substance from its temperature and pressure.
+- In a closed vessel a liquid and its vapour are in dynamic equilibrium: as many particles vaporise as condense, and the vapour is saturated. The saturated vapour pressure rises quickly with temperature; a liquid boils when its saturated vapour pressure equals the external pressure. Relative humidity is the partial pressure of the vapour compared with the saturated vapour pressure, and the dew point is the temperature at which the water vapour in the air becomes saturated.
 - The specific latent heat of vaporisation can be measured by boiling water with an immersion heater on a balance: $r = Pt/\Delta m$, where $\Delta m$ is the change in the balance reading.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: a lake freezing in early winter. Near the shore there is already a thin cover of ice, farther out the water is still liquid, and there is the first snow on the shore." style="max-width:100%;font-size:24px">

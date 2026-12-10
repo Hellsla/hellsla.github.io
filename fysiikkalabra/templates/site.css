@@ -2036,6 +2036,8 @@ main.kr-team{max-width:68rem}
 .kr-fig-pic svg{display:block;width:100%;height:auto}
 .kr-fig-pic img{display:block;width:100%;height:auto;border-radius:6px}
 .kr-fig-wide{max-width:none}
+.kr-fig-small{max-width:22.5rem}
+.kr-fig-medium{max-width:32rem}
 .kr-fig .kr-credit{margin:.2rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
 .kr-fig figcaption{margin-top:.5rem;font:var(--fs-small) var(--sans);color:var(--ink-2)}
 .kr-cmp td,.kr-cmp th{vertical-align:top}
@@ -2821,3 +2823,6 @@ details.opt[open],details.theory-box[open],details.prior[open],details.level[ope
   .kr-open>.kr-open-body{display:block!important;content-visibility:visible}
   .kr-open::details-content{content-visibility:visible;display:block;height:auto}
 }
+.kr-fig .kr-credit-more{margin:.1rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
+.kr-fig .kr-credit-more>summary{cursor:pointer;display:inline-block;padding:.5rem 0;min-height:40px;color:var(--ink-2);text-decoration:underline}
+.kr-fig .kr-credit-more>p{margin:.2rem 0 .4rem}

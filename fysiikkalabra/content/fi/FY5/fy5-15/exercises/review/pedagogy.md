@@ -1,22 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 6e8c288a49a9ffda
+CONTENT-HASH: cf1e75f3da25f7c9
+SCOPE: delta added-exercise from 6e8c288a49a9ffda base 16be6589b711
 
 ## Blocking
+(none)
 
 ## Polish
-- solutions.md L3-04 Järkevyys, viimeinen kappale — "Pitkällä matkalla ilman ääntä vaimentava vaikutus, maan ja kasvillisuuden vaimennus" on epäselvä ("ilman" voi lukea "ilman ääntä") — "Pitkällä matkalla ilman ja maan vaimennus, kasvillisuus, tuuli ja lämpötilakerrokset sekä rakennusten heijastukset voivat poiketa mallista". Kohdan c) perustelu on myös kätketty Järkevyys-rivin sisään; oma "Perustelu" -kappale selkeämpi.
-- solutions.md L2-05 Periaate, L2-06 ja L3-05 Sijoitus, L1-04, L2-03 ja L2-09 Järkevyys — ketjut on katkaistu käsin (`\\` ja `$$…$$` keskellä virkettä, "$$ … $$, mikä poikkeaa"); talon sääntö kieltää käsin katkaisun. Kirjoita ketju yhdelle riville ja anna sivun taittaa se.
-- solutions.md L2-06 — kohta c) (miksi ero) on vain Järkevyys-rivillä, ei omana mallivastauksenaan; lisää se Vastaus-riville kuten L2-07:ssä.
-- exercises.json L2-09 ja L1-09 — sama kuvaaja ja sama ketju L→I→P kuin työssä esimerkissä; L2-09 toistaa esimerkin, kuvan lukeminen on ainoa uusi askel. Harkitse L2-09:ään uutta käännettä (esim. tehon perusteella taso toisella etäisyydellä).
-- exercises.json L3-05 — "(esimerkkiaineisto)" kesken virkkeen ja kolmiosainen tehtävä, jossa vastauslaatikko on b); kohdan a) taso 85 dB jää ilman tarkistusta.
+1. fy5-15-L2-10 choice `10^-10` feedback: "mutta tulos ilmoitetaan yksikössä W/m^2" is confusing. Corrected: "Etäisyys sijoitettiin senttimetreinä ($r = 1000$), joten ala on $10^{4}$ kertaa liian suuri ja $I \approx 8\cdot10^{-11}\,\text{W/m}^2$. Sijoita metreinä."
+2. The 10^-3 feedback mixes power and intensity; say that the power is spread over about 1260 m^2, so the intensity is a thousandth of the power in numbers.
+3. The final dB check: say that 59 dB is ordinary speech level in one phrase and keep it last.
 
 ## Checked
-- Tasot: L1 9, L2 9, L3 5 (yli minimien); L1 yksi askel, L2 kaksi askelta ja aineisto, L3 monta lähdettä, mallintaminen ja perustelu; mikään ei toista esimerkkiä (96 dB → I → P) sellaisenaan.
-- Tavoitteet katetaan: intensiteetti, taso, kuulokynnys, desibelien yhteenlasku, logaritmiyhtälö (taso → I, suhde → N); ei aiheen ulkopuolista.
-- Kaava-rivit alkavat perusyhtälöstä ja sievenevät symbolisesti ennen Sijoitusta (L1-03/04/05, L2-01/03/04, L3-01/02).
-- Monivalinnat L1-06, L1-07, L2-08: virheisiin perustuvat vaihtoehdot ja vaihtoehtokohtainen palaute, joka korjaa harhakäsityksen (dB:n summaus, suhde 2 / 40 / 10^40).
-- Kuva fy5-15/kuvaaja-tehtava: tarvitaan vastaukseen, kuvaus antaa samat kolme pistettä (80,0; 74,0; 68,0 dB), teho ja intensiteetti jäävät laskettaviksi.
-- L3-03 selitystehtävä: arviointikriteerit havaittavia ja vastaavat kysymystä (positiivinen I, 10^-0,5, kuulokynnyksen vaihtelu).
-- Tarkkuudet ja toleranssit: vastaukset (75, 3,2e-3, 86, 73, 85, 16, 320, 45) ovat toleranssin sisällä pyöristettäessä tehtävänannon tarkkuuteen; turvallisen puolen pyöristys L3-04/05:ssä oikein.
-- Suomi: termit (intensiteettitaso, kuulokynnys, kipukynnys) glossaarin mukaiset; yksikkö + sijamuoto oikein.
-- Puhelin: deterministiset 360/390 px -tarkistukset läpäisty; en avannut kuvia erikseen.
+- I = 7,96e-7 W/m^2 rounds to 10^-6 and the solution explains why with the factor rule; 59 dB is right.
+- The distractors (8e-11, 1e-5, 1e-3) and the four reasons each name a real slip (units, missing 4π, power versus intensity).
+- Two parts (magnitude, then reason) give something to argue; the assumptions are stated in the task.
+- Level 2 fits and is new in kind to the set.
+- Text only.

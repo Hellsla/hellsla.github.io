@@ -564,6 +564,27 @@
     "palautus_open_failed": "The work could not be opened because this browser does not allow saving. Nothing was changed."
   },
   "sims": {
+    "thermal-insulation": {
+      "tauko": "Pause",
+      "jatka": "Resume",
+      "alusta": "Restart",
+      "materiaali": "Material",
+      "m_air": "Trapped air",
+      "m_wool": "Wool felt",
+      "m_foam": "Foam",
+      "m_sand": "Dry sand",
+      "paksuus": "Layer thickness $d = {{d}}\\,\\text{mm}$",
+      "ymparisto": "Surroundings",
+      "e_room": "Room",
+      "e_frost": "Freezer",
+      "e_moon": "Lunar night",
+      "nopeus": "Speed",
+      "hidas": "slow",
+      "normaali": "normal",
+      "nopea": "fast",
+      "lukemat": "<strong>$T = {{T}}$</strong>, $t = {{t}}$<br>$P = {{P}}\\,\\text{W}$, $Q = {{Q}}\\,\\text{kJ}$, $\\tau = {{tau}}$",
+      "jaatyy": "The model stops at $0\\,{}^\\circ\\text{C}$."
+    },
     "fy2-2": {
       "ylos": "▲ 10 times more",
       "alas": "▼ 10 times less",
@@ -865,7 +886,12 @@
       "hidas_2": "$\\text{slow}$",
       "nopea_2": "$\\text{fast}$",
       "energia": "$\\text{energy}\\ (\\text{J})$",
-      "values": {"hidas": "slow", "nopea": "fast", "eristetty": "insulated", "johtava": "conducting"}
+      "values": {
+        "hidas": "slow",
+        "nopea": "fast",
+        "eristetty": "insulated",
+        "johtava": "conducting"
+      }
     },
     "fy3-6": {
       "vesi": "water",
@@ -2597,6 +2623,44 @@
       "lukemat_0": "Coincidences $N = 0$<br><strong>The image has not started to form yet.</strong>",
       "lukemat_yks": "Detected photons $N = {{n}}$<br><strong>No image is formed:</strong> of a single photon we know only the detector, not the direction.",
       "ei_kuvaa_kanvas": "$\\text{no image}$"
+    },
+    "fy4-17": {
+      "kaynnista": "Start",
+      "tauko": "Pause",
+      "jatka": "Resume",
+      "alusta": "Reset",
+      "aine": "Material of the body",
+      "manty": "pine",
+      "koivu": "birch",
+      "jaa": "ice",
+      "alumiini": "aluminium",
+      "teras": "steel",
+      "neste": "Liquid",
+      "vesi": "water",
+      "merivesi": "sea water",
+      "elohopea": "mercury",
+      "tilavuus": "Volume",
+      "v05": "0,50 dm³",
+      "v1": "1,0 dm³",
+      "v2": "2,0 dm³",
+      "kappale": "Body",
+      "vapaa": "released",
+      "pito": "held by a rod",
+      "syvyys": "Depth ${{h}}\\,\\text{cm}$",
+      "nopeus": "Speed",
+      "hidas": "slow",
+      "normaali": "normal",
+      "nopea": "fast",
+      "selite": "Red arrows are forces and the blue one is velocity; the forces are drawn to the same scale.",
+      "tilannekuva": "$\\text{Snapshot}$",
+      "voimakuvio": "$\\text{Free-body diagram}$",
+      "tl_lepaa": "$\\text{at rest}$",
+      "tl_uppoaa": "$\\text{sinking}$",
+      "tl_nousee": "$\\text{rising}$",
+      "tl_kelluu": "$\\text{floating}$",
+      "tl_pohjalla": "$\\text{on the bottom}$",
+      "tl_pito": "$\\text{held by the rod}$",
+      "lukemat": "$\\rho_\\text{body} = {{rk}}\\,\\text{kg/m}^3$, $\\rho_\\text{liquid} = {{rn}}\\,\\text{kg/m}^3$, $V = {{V}}\\,\\text{dm}^3$<br>$G = {{G}}\\,\\text{N}$, $F_\\text{buoyancy} = {{Fn}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$ (positive direction up)<br>$V_\\text{disp} = {{Vs}}\\,\\text{dm}^3 = {{fr}}\\,\\%\\,V$, $N = {{N}}\\,\\text{N}$, $F_\\text{rod} = {{Fp}}\\,\\text{N}$, {{st}}"
     }
   },
   "practice": {
@@ -2723,7 +2787,10 @@
     "filter_reset": "Show all",
     "filter_none": "No investigation matches your choices. Change them or show all.",
     "filter_count": "Showing {shown} of {total} investigations.",
-    "row_count": {"one": "{{n}} investigation", "other": "{{n}} investigations"},
+    "row_count": {
+      "one": "{{n}} investigation",
+      "other": "{{n}} investigations"
+    },
     "topic_liike": "Motion and force",
     "topic_lampo": "Heat and energy",
     "topic_aallot": "Oscillations, waves and light",
@@ -2776,7 +2843,10 @@
     "optional_mark": "optional extra material",
     "chapters": "Chapters and units",
     "chapters_lead": "The chapters of the course in order. Each chapter has its own big question, and its units answer it together.",
-    "row_units": {"one": "{{n}} lesson", "other": "{{n}} lessons"},
+    "row_units": {
+      "one": "{{n}} lesson",
+      "other": "{{n}} lessons"
+    },
     "credits": "Photographs and videos",
     "credit_source": "source",
     "sources": "Sources and verification",
