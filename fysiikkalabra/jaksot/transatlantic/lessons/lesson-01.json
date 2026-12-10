@@ -96,7 +96,7 @@
         ],
         [
           "orbit",
-          "the path of an object around a planet or a moon",
+          "the path of an object around a planet, a moon or a star",
           "The space station orbits Earth."
         ],
         [
@@ -183,7 +183,7 @@
           "label": "Who or what travelled",
           "cells": [
             "People",
-            "People: the station has had a crew without a break since November 2000, usually of seven people. A telescope with instruments.",
+            "People: the station has had a crew without a break since November 2000, today usually seven people. A telescope with instruments.",
             "A robot helicopter and an uncrewed spacecraft"
           ]
         },
@@ -257,7 +257,7 @@
       "type": "kortit",
       "id": "missions",
       "title": "The four missions",
-      "lead": "In Lesson 6 you choose one. Today you only read them and note which one pulls you.",
+      "lead": "In Lesson 6 you choose one. Today you only read them and note which one you find most interesting.",
       "cards": [
         {
           "title": "Mission A · Moon and Mars Startups",
@@ -620,7 +620,7 @@
       "title": "Wrap-up: Personal Mission Profile",
       "lead": "$10\\,\\text{min}$. Write your Personal Mission Profile in your notebook, as the first entry of your Mission Log. Keep it: you can use it in your Mission Project, your magazine article and your pitch. Nothing on this page saves or sends what you write.",
       "items": [
-        "My introduction: three sentences from the work part.",
+        "My introduction: the sentences from the work part.",
         "My challenge and my research question: one sentence each.",
         "The mission that pulls me today, A to D, and why: one sentence with “because”. I can change my mind in Lesson 6.",
         "One thing I want to learn or build in this course: one sentence."
