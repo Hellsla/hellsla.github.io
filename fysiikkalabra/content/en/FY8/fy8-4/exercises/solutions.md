@@ -517,4 +517,4 @@ p &= \dfrac{h}{\lambda} \\
 
 **Answer:** $10^{-27}\,\text{kg m/s}$. Reasoning: $p = h/\lambda$.
 
-**Reasonableness:** With wavelengths of $500\ldots600\,\text{nm}$ the momentum is $1.1\ldots1.3\cdot10^{-27}\,\text{kg m/s}$, always the same order of magnitude, $10^{-27}\,\text{kg m/s}$. Comparison: a $1\,\text{g}$ mosquito in flight has a momentum of about $10^{-6}\,\text{kg m/s}$, so the photon has a trillionth of that. That is why the momentum of light shows only in single events such as the Compton effect.
+**Reasonableness:** With wavelengths of $500\ldots600\,\text{nm}$ the momentum is $1.1\ldots1.3\cdot10^{-27}\,\text{kg m/s}$, always the same order of magnitude, $10^{-27}\,\text{kg m/s}$. Comparison: a $2\,\text{mg}$ mosquito at $1\,\text{m/s}$ has a momentum of $2\cdot10^{-6}\,\text{kg m/s}$, so the photon has about $10^{-21}$ of that. That is why the momentum of light shows only in single events such as the Compton effect.

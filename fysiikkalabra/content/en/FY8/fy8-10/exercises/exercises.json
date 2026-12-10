@@ -336,11 +336,11 @@
       "choices": [
         {
           "text": "$10^{-11}\\,\\text{kg}$",
-          "feedback": "This comes from inserting the year in hours, $8760\\,\\text{h}$, and treating $P t$ in $\\text{W h}$ as joules: $E = 5.3\\cdot10^{5}$ and $m = 5.8\\cdot10^{-12}\\,\\text{kg}$. For joules the time must be in seconds, $3.16\\cdot10^{7}\\,\\text{s}$."
+          "feedback": "This comes from inserting the year in hours, $8760\\,\\text{h}$, and treating $P t$ in $\\text{W h}$ as joules: $E = 5.3\\cdot10^{5}$ and $m = 5.8\\cdot10^{-12}\\,\\text{kg}$. For joules the time must be in seconds, $3.15\\cdot10^{7}\\,\\text{s}$."
         },
         {
           "text": "$10^{-8}\\,\\text{kg}$",
-          "feedback": "Correct: $E = Pt = 1.9\\cdot10^{9}\\,\\text{J}$ and $m = E/c^2 = 2.1\\cdot10^{-8}\\,\\text{kg}$. The factor 2,1 is below $3$, so the order of magnitude is $10^{-8}\\,\\text{kg}$.",
+          "feedback": "Correct: $E = Pt = 1.9\\cdot10^{9}\\,\\text{J}$ and $m = E/c^2 = 2.1\\cdot10^{-8}\\,\\text{kg}$. The factor 2.1 is below $3$, so the order of magnitude is $10^{-8}\\,\\text{kg}$.",
           "correct": true
         },
         {

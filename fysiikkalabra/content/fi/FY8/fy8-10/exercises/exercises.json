@@ -336,7 +336,7 @@
       "choices": [
         {
           "text": "$10^{-11}\\,\\text{kg}$",
-          "feedback": "Tämä syntyy, kun vuosi sijoitetaan tunteina, $8760\\,\\text{h}$, mutta energiaksi lasketaan $P t$ yksiköllä $\\text{W h}$ jouleina: $E = 5{,}3\\cdot10^{5}$ ja $m = 5{,}8\\cdot10^{-12}\\,\\text{kg}$. Jouleihin tarvitaan aika sekunteina, $3{,}16\\cdot10^{7}\\,\\text{s}$."
+          "feedback": "Tämä syntyy, kun vuosi sijoitetaan tunteina, $8760\\,\\text{h}$, mutta energiaksi lasketaan $P t$ yksiköllä $\\text{W h}$ jouleina: $E = 5{,}3\\cdot10^{5}$ ja $m = 5{,}8\\cdot10^{-12}\\,\\text{kg}$. Jouleihin tarvitaan aika sekunteina, $3{,}15\\cdot10^{7}\\,\\text{s}$."
         },
         {
           "text": "$10^{-8}\\,\\text{kg}$",

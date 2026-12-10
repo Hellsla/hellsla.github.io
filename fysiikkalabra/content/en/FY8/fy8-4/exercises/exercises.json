@@ -158,7 +158,7 @@
         },
         {
           "text": "$10^{-27}\\,\\text{kg m/s}$",
-          "feedback": "Correct: $p = h/\\lambda = 1.2\\cdot10^{-27}\\,\\text{kg m/s}$. The factor 1,2 is below $3$, so the order of magnitude is $10^{-27}\\,\\text{kg m/s}$.",
+          "feedback": "Correct: $p = h/\\lambda = 1.2\\cdot10^{-27}\\,\\text{kg m/s}$. The factor 1.2 is below $3$, so the order of magnitude is $10^{-27}\\,\\text{kg m/s}$.",
           "correct": true
         },
         {
