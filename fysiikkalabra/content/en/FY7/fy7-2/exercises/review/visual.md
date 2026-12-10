@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 97abd1d53339d76f
+CONTENT-HASH: 4b637af1a0d56663
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Formula blocks — the aligned blocks are numerous and vertically tall on a phone; acceptable, no change needed.
+- [Minor] solution, closer calculation — "The factor 5.8" and similar plain-font factors are not set as maths; wrap in $…$ for consistency.
 
 ## Checked
-- Delta (Formula steps rewritten as aligned display blocks; round 1, lang en). Opened full-size captures in the lesson folder review/shots (current for this hash): fy7-2-open-exercises-L2-1280-6. Equals signs align in one column, fractions and subscripts readable, cards contain the blocks, no clipping, overflow or red KaTeX; Conversions and Substitution blocks keep their layout. No figure captures apply. Unopened captures show the same component with other formulas.
+- Delta: added exercise fy7-2-L2-11 (order of magnitude), solution and feedback. Opened at full size: fy7-2-open-exercises-L2-1280-16 and -17 (task, choices, reasons, feedback, solution). The four teacher-approved pick-* pictures in the diff were not opened; they carry as teacher-figure. KaTeX renders, display fractions and the aligned estimate/closer-calculation rows are readable, equals signs aligned, units upright with thin spaces, answer boxed, no clipping or overflow; the set still reads as one with the other estimation tasks. Other tasks untouched.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
