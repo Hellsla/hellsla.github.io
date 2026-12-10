@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d6a68f79487d60f7
+CONTENT-HASH: 0a99b07a1f90f5ed
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json, kertaus — the optional "Review: the prefix kilo" card is closed in every capture, so I could not see its feedback rendered. The source is clean: every quantity is KaTeX with an upright unit, and the divisions are written with a slash inside maths. Ask the screenshot tool to open this card next time.
-- [Minor] inquiry.json, kertaus — feedback writes "$80\,\text{g} / 1000$". NOTES §1 asks for a colon for a division in a sentence ("$80\,\text{g} : 1000$").
+- [Minor] pred-1 option figures (Ennusta, 390 px) — the axis numbers, $E_\text{p}$/$E_\text{k}$ and $981\,\text{J}$ labels in the four bar charts are small (about 8 px) on a phone — the meaning is carried by the option text and the bar, so it is usable; optional: a slightly larger label size when the figures are next redrawn.
+- [Minor] pred-1 at 1280 px — in the two-column grid the figure of option 2 sits lower than that of option 1 because its text is longer; cosmetic only.
 
 ## Checked
-- Delta round 1: opened fy2-1-stage-herata-390, which shows the new optional review card after the Pohdinta question. It is a closed card with an OPTIONAL tag and sits cleanly below the question.
-- Opened fy2-1-stage-tarkista-390-1 to check that the surrounding layout survived. Cards, KaTeX units and tasks are intact.
-- The retitled data table "The bouncing ball" is a wording change only. The lesson.md diff has no text change beyond the "figures approved by the teacher" note.
-- The wording and units of the new choices are clean. Decimal points are correct for English.
+- fy2-1-stage-ennusta-390-1 (pred-1 with the four option figures: all four charts render in full, no clipping or overlap, radio rows stay whole, feedback/Vastaa below intact).
+- fy2-1-open-ennusta-1280-1 and -2 (pred-1 in the 2×2 grid, Lisää ennusteita box and Ennuste 2 below: layout survived, no empty column).
+- Diff covered: layout "figures" and four approved option figures (B 360, not judged for taste); option texts unchanged and quantities are LaTeX with units.
+- Layout checks at 360–1280 px green in the packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
