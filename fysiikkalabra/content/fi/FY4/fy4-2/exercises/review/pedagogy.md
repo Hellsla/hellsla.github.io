@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d6ab4d6907653724
+CONTENT-HASH: dda5cfb664e0ee6d
+SCOPE: delta added-exercise from d0bc6e0e95cf4c18 base 7c23a78e2fbb
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- fy4-2-L1-10 solutions.md, Järkevyys — "arvio on lähin mahdollinen alaraja" is unclear (the 875 m is not a bound of anything the task fixes) — drop the sentence or write: oikea kiitotie on pidempi, koska lentoonlähtöön varataan lisää tilaa.
 
 ## Checked
-- L1-08 (error spotting): the student's velocity calculation and the depth line are now separate paragraphs; the question stays last and alone. Numbers and options unchanged; feedback still repairs the misconceptions.
-- L3-03 (polynomial): the fit, the sign convention ("Suunta ylöspäin on positiivinen") and the question are separate paragraphs; the data and the answer -1,76 m/s are unchanged.
-- No number, answer, tolerance or id changed. Finnish is correct. Captures not needed for a paragraph split.
+- L1-10: order-of-magnitude estimate fits level 1 (one-step s = ½vt, given data, question last and alone).
+- Answer 10^3 m (875 m, factor 8,8 > 3) correct; tolerance and choices consistent.
+- Each distractor names a real slip (a read as distance, v read as distance, v put in a's place) and the numbers in the feedback check (7,5 m/s; 350 m; 2,2·10^4 m).
+- Solution staged: assumptions, symbolic formula, head estimate, precise calculation, sensibility range; principle explained.
+- No repeat of the worked example or of L1-05 (that asks an exact distance); mix of kinds gains the estimation skill.
+- Finnish and glossary terms correct.
