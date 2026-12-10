@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3eaf268f2da7cac6
+CONTENT-HASH: 42b82cbaf0fc5e77
+
+Delta review of the new tasks s10 and s11 only (presentation of the task, hints, model answers, rubrics and common mistakes; the rest of the unit was judged earlier).
 
 ## Blocking
-(none)
+- none.
 
 ## Polish
-- [Minor] fy9-kaasut-s6-pysty — the friction arrow starts at the plate's top edge, away from the contact, so it reads as detached. Start it at the contact, or say in the description that it is drawn for the whole plate. For science: check the arrow lengths against F_μ0 > G.
-- [Minor] rengas figure — the labels `\Delta p = 230` and `\Delta p = 185` have no unit. Write `$\Delta p = 230\,\text{kPa}$`. At 390 px the tick labels are small (about 10–11 px).
-- [Minor] fy9-kaasut-s3-extra — the grey label "ääriviivat: −265 ja −294 °C" is low in contrast. Darken it to `#6b7480`.
-- [Minor] fy9-kaasut-s3-graph — the ±0,3 ml error bars are barely visible at 298 px. Draw them as ticks, or say in the description that they are smaller than the markers.
+- [Minor] s10 b/s11 b sijoitus — luvut sijoitetaan osin ilman yksiköitä (`101 000 · 0,0290`) ja s11 b:ssä `\tfrac` -yksikkö `kg/m³` poikkeaa muiden rivien vinoviivasta — yhtenäistä halutessasi.
+- [Minor] s10 b järkevyys — `1,7-kertainen` katkeaa 360 px:llä tavuviivasta (`1,7-/kertainen`) — ei vaadi korjausta.
 
 ## Checked
-- Round 4 delta focus: built page `fy9-kaasut.html`, task s8 (Kaksi suljettua astiaa) with every box, hint and solution open, captured myself at 390 px and 360 px. Opened the b-part solution at both widths (the Sijoitus block with the split k rows, the Vastaus, the Järkevyys box).
-- Every row fits at both widths: the k fraction and the result `0,25 kPa/K` sit on their own aligned rows, no formula is clipped and the page has no horizontal overflow (scrollWidth 390 and 360); the only elements wider than the viewport are the invisible KaTeX MathML spans.
-- Rows read in order: formula, substitution, result. Units are upright and the answer is set apart. Earlier rounds' figures and captures are unchanged; I did not reopen them.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+- Preview preview/fy9-kaasut.html opened with Playwright chromium at 360, 390, 768 and 1280 px (?ratkaisut=1, all hints, model answers and rubrics opened); screenshots of s10 and s11 only, 360 px read in full in strips, 1280 px s10 opening and hints read; no horizontal overflow at any width.
+- Seven-step blocks (given, asked, principle, formula, conversions, substitution, answer, reasonableness), aligned formula rows, rubric radios, "Yleisiä virheitä" and "Hyväksytään myös" lists: all render cleanly at 360 px, nothing clipped or cramped, no stray markup, no figure expected.

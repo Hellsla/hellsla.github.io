@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2c605c04d3acc48c
+CONTENT-HASH: 1bca8c501ecbd389
+
+Delta review of the new tasks s10 and s11 only (presentation of the task, hints, model answers, rubrics and common mistakes; the rest of the unit was judged earlier).
 
 ## Blocking
+- none.
 
 ## Polish
-- [Minor] sovella s8 b Sijoitus — the last row "$\theta_0 = 0 - 273{,}15 = -273{,}15\,{}^\circ\text{C}$" has a bare number in the first step; "$0\,\text{K} - 273{,}15\,\text{K}$" would show the unit — add the unit in the first step.
+- [Minor] s10 b/s11 b sijoitus — luvut sijoitetaan osin ilman yksiköitä (`101 000 · 0,0290`) ja s11 b:ssä `\tfrac` -yksikkö `kg/m³` poikkeaa muiden rivien vinoviivasta — yhtenäistä halutessasi.
+- [Minor] s10 b järkevyys — `1,7-kertainen` katkeaa 360 px:llä tavuviivasta (`1,7-/kertainen`) — ei vaadi korjausta.
+- Terminology, vectors \overline{G}, \overline{F}_\text{noste}, decimal comma, thin-space units consistent with fi.
 
 ## Checked
-- Round 4 delta: the s8 b "Sijoitus" block, opened at 360 px and 390 px (own captures of the built fi-easy page with every solution open, 2x scale). All five rows (k fraction, = 0,25 kPa/K, p_1/k, T_0, theta_0) fit inside the card at both widths. The equals signs are in one column, nothing is clipped, and the block has no overflow (measured: no element right of the viewport).
-- Contact-free spot check of the earlier Sovella tiles (stage-sovella-390-9, -10, -11): layout unchanged, nothing clipped. The earlier PASS still holds for everything else, since the diff touched only this row.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Preview preview/fi-easy/fy9-kaasut.html opened with Playwright chromium at 360, 390, 768 and 1280 px (?ratkaisut=1, all hints, model answers and rubrics opened); screenshots of s10 and s11 only, 360 px read in full in strips, 1280 px s10 opening and hints read; no horizontal overflow at any width.
+- Seven-step blocks (given, asked, principle, formula, conversions, substitution, answer, reasonableness), aligned formula rows, rubric radios, "Yleisiä virheitä" and "Hyväksytään myös" lists: all render cleanly at 360 px, nothing clipped or cramped, no stray markup, no figure expected.
