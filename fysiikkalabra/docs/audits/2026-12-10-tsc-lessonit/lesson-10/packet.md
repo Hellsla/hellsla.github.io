@@ -170,15 +170,15 @@ This is a calculation table, not a simulation. The example spacecraft is on its 
 
 
 ## [taulukko] budget-table: Systems of the example spacecraft
-| System | Full power in $\text{W}$ | Minimum in $\text{W}$ | Why that minimum |
-| Air fan and carbon dioxide removal | $150$ | $150$ | The crew must breathe. The fan cannot run slower. |
-| Navigation computer | $120$ | $60$ | The way home must be calculated. |
-| Radio | $90$ | $30$ | The crew must talk with the ground. |
-| Cooling pump for electronics | $130$ | $80$ | The equipment overheats without it. |
-| Cabin heater | $400$ | $100$ | The crew and the water pipes must not freeze. |
-| Lights | $60$ | $10$ | One light to read the displays. |
-| Science instruments | $200$ | $0$ | Nothing here is needed to get home. |
-| Food and water heater | $250$ | $50$ | A little warm water is needed. |
+| System | Full power | Minimum | Why that minimum |
+| Air fan and carbon dioxide removal | $150\,\text{W}$ | $150\,\text{W}$ | The crew must breathe. The fan cannot run slower. |
+| Navigation computer | $120\,\text{W}$ | $60\,\text{W}$ | The way home must be calculated. |
+| Radio | $90\,\text{W}$ | $30\,\text{W}$ | The crew must talk with the ground. |
+| Cooling pump for electronics | $130\,\text{W}$ | $80\,\text{W}$ | The equipment overheats without it. |
+| Cabin heater | $400\,\text{W}$ | $100\,\text{W}$ | The crew and the water pipes must not freeze. |
+| Lights | $60\,\text{W}$ | $10\,\text{W}$ | One light to read the displays. |
+| Science instruments | $200\,\text{W}$ | $0\,\text{W}$ | Nothing here is needed to get home. |
+| Food and water heater | $250\,\text{W}$ | $50\,\text{W}$ | A little warm water is needed. |
 
 ## [lista] budget-steps: Steps of the budget
 _Work in your notebook and write every step with units._
@@ -190,7 +190,7 @@ _Work in your notebook and write every step with units._
 - Check: the total of your column is not larger than $P_\text{budget}$. Then calculate $E=Pt$ for your plan.
 
 ## [taulukko] budget-record: Your budget
-| System | Chosen power in $\text{W}$ | Reason in one sentence |
+| System | Chosen power | Reason in one sentence |
 | Air fan and carbon dioxide removal |  |  |
 | Navigation computer |  |  |
 | Radio |  |  |
@@ -251,7 +251,7 @@ $$\begin{aligned}E_\text{used}&=0.480\,\text{kW}\cdot45\,\text{h}\\&=21.6\,\text
 
 
 ## [teksti] read-budget: What does the budget show?
-Write two sentences. First, which systems were kept at their minimum and why. Second, what the reserve is for. If you could add one thing to the spacecraft to make the budget easier, what would it be, and what would it cost?
+Write two sentences. First, which systems were kept at their minimum and why. Second, what the reserve is for. If you could add one thing to the spacecraft to make the budget easier, what would it be, and what would it cost? Then open the model budget and compare it with your own. Figure 2, below the model, shows the same numbers on one axis.
 
 
 ## [lista] further: Go further (optional)
@@ -271,7 +271,7 @@ CAPTION: Figure 3. The task: one adapter joins a square part (side $a$) and a ro
 ## [lista] adapter-materials: What you need
 _Your teacher may change the sizes and the materials._
 - Prepared by your teacher before the lesson: a square part, a card frame with a side of $a=8.0\,\text{cm}$ and a round part: a card tube or a cup with a diameter of $d=5.0\,\text{cm}$. These sizes are an example; your teacher gives the real ones. Write them on your sketch.
-- The only materials for the adapter: two sheets of A4 paper, one piece of thin card (A5), one clean plastic bag, $50\,\text{cm}$ of tape and scissors.
+- The only materials for the adapter: two sheets of A4 paper, one piece of thin card (A5), one clean plastic bag, $50\,\text{cm}$ of tape for the adapter, extra tape for the string and the frame, and scissors.
 - A mass of $100\,\text{g}$ on a string, and a notebook. The string is taped to the round part, so the mass hangs down while the square frame is held up (taped to the edge of a table or held by a partner).
 - A phone torch for the harder joint test (optional).
 
@@ -302,7 +302,7 @@ $$\begin{aligned}W&=mg\\&=0.100\,\text{kg}\cdot9.81\,\text{m/s}^2\\&=0.981\,\tex
 
 ## [lista] challenge-steps: Challenge steps
 _The challenge is capped at $20\,\text{min}$. A model that fails is useful, because it tells you what to change._
-- $5\,\text{min}$: predict which joint will fail first? Write it down. Then draw a sketch with the sizes.
+- $5\,\text{min}$: write down which joint you think will fail first. Then draw a sketch with the sizes.
 - $10\,\text{min}$: build the adapter from the listed materials.
 - $3\,\text{min}$: test it. Check the fit and the joints, and try three times with the $100\,\text{g}$ mass. Write what failed.
 - $2\,\text{min}$: change one thing and test again. If the time is over, stop and write what you would change.
