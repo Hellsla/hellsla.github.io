@@ -35,8 +35,8 @@ def sphere(f, gid, cx, cy, R, tint=ALUMINIUM):
     f.circle(cx, cy, R, f"url(#{gid})", INK, 2.5)
 
 
-def new(fid, h, label):
-    f = Fig(fid, h, label)
+def new(fid, h, label, width=600):
+    f = Fig(fid, h, label, width=width)
     f.wcover = 10
     return f
 
@@ -306,7 +306,7 @@ def hero():
 # --- Task figures: option pictures (chapter task ennuste-1 and bank task fy6-10-L1-06) -------------------------------
 # ennuste-1: two +20 nC balls 3,0 cm apart (faint dashed reference row, force arrows of length L), then 6,0 cm apart
 # with the force arrows of length 0,50 L / 0,25 L / 1,0 L / 0,90 L. Names say the drawn arrow length, not the answer.
-ARROW_L = 80
+ARROW_L = 60
 
 
 def _ball(f, x, y, dashed=False, r=17):
@@ -317,12 +317,12 @@ def _ball(f, x, y, dashed=False, r=17):
 
 
 def _opt_dist(fid, factor, text):
-    f = new(fid, 300, "Kaavakuva, mittakaavassa. Ylhäällä katkoviivalla haalea vertailukuva: kaksi palloa, joiden "
+    f = new(fid, 275, "Kaavakuva, mittakaavassa. Ylhäällä katkoviivalla haalea vertailukuva: kaksi palloa, joiden "
             "varaus on 20 nC, etäisyydellä 3,0 cm toisistaan, ja kummassakin harmaa voimanuoli, jonka pituus on L ja joka "
             "osoittaa poispäin toisesta pallosta. Alhaalla samat pallot 6,0 cm:n etäisyydellä toisistaan, kummassakin "
-            "punainen voimanuoli poispäin toisesta pallosta, pituus " + text + ".")
-    c, ref, new_d, ra = 300, 50, 100, 17
-    y0, y1 = 78, 222
+            "punainen voimanuoli poispäin toisesta pallosta, pituus " + text + ".", width=460)
+    c, ref, new_d, ra = 230, 38, 76, 17
+    y0, y1 = 62, 184
     for sgn in (-1, 1):                          # the reference row: ghost balls 3,0 cm apart, arrows of length L
         x = c + sgn * ref
         _ball(f, x, y0, True)
