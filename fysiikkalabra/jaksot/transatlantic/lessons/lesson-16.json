@@ -143,7 +143,7 @@
    "file": "l16-pitch-plan.svg",
    "size": "medium",
    "alt": "A time axis from 0 to 5 minutes. A bar of five coloured parts, numbered 1 to 5, starts at 0 and ends at 3 minutes 50 seconds, inside a dashed band marked allowed end 3 to 5 minutes. Part 1 user and problem 40 seconds, part 2 solution and demo 60 seconds, part 3 evidence 60 seconds, part 4 cost and benefit 40 seconds, part 5 next step 30 seconds. The total is 230 seconds.",
-   "caption": "Figure 2. A pitch plan drawn to scale: five parts, $230\\,\\text{s}$ in all, ending inside the allowed range of $3\\,\\text{min}$ to $5\\,\\text{min}$. The times are an example, not a rule for every team. The drawing was made for this course."
+   "caption": "Figure 2. A pitch plan drawn to scale: five parts, $230\\,\\text{s}$ in all, ending inside the allowed range of $3\\,\\text{min}$ to $5\\,\\text{min}$ (in a room with four teams the limit is $4\\,\\text{min}$). The times are an example, not a rule for every team. The drawing was made for this course."
   },
   {
    "type": "teksti",
@@ -174,7 +174,7 @@
     [
      "Pitch",
      "Teams pitch in a room or on a call",
-     "A recording of at most $5\\,\\text{min}$ of the object and the screen, sent through the school's channel"
+     "A recording of at most $4\\,\\text{min}$ of the object and the screen, sent through the school's channel"
     ],
     [
      "Questions",
@@ -234,7 +234,7 @@
    "title": "Today's activities, part 2: work",
    "items": [
     "Set up and run your demo once. Time: $5\\,\\text{min}$.",
-    "Summit round: pitch, questions and feedback in your room. Time: $28\\,\\text{min}$.",
+    "Summit round: pitch and questions in your room. Time: $28\\,\\text{min}$.",
     "Write your feedback for a partner team. Time: $8\\,\\text{min}$.",
     "Browse the magazine and write one question. Time: $6\\,\\text{min}$.",
     "Answer the careers questions. Time: $8\\,\\text{min}$."
@@ -465,6 +465,12 @@
      ]
     },
     {
+     "type": "teksti",
+     "text": [
+      "(c) The number of words:"
+     ]
+    },
+    {
      "type": "kappale",
      "text": "$$\\begin{aligned}N&=\\frac{120\\ \\text{words}}{60\\,\\text{s}}\\cdot40\\,\\text{s}\\\\&=80\\ \\text{words}\\end{aligned}$$"
     },
@@ -602,7 +608,7 @@
      "text": [
       "(a) It is 07:30 at school B. A's lesson ends at 15:45, which is 08:45 at B.",
       "(b) B's day starts at 08:00, so the overlap is 08:00 to 08:45 at B, which is 15:00 to 15:45 at A: $45\\,\\text{min}$. Yes, there is a window of at least $40\\,\\text{min}$.",
-      "(c) With a start at 09:30 the lesson at A has already ended (08:45 at B), so there is no overlap. Use the recorded route: send a recording of at most $5\\,\\text{min}$ of the object and the screen, and a short written summary, and agree a time for the written questions and feedback.",
+      "(c) With a start at 09:30 the lesson at A has already ended (08:45 at B), so there is no overlap. Use the recorded route: send a recording of at most $4\\,\\text{min}$ of the object and the screen, and a short written summary, and agree a time for the written questions and feedback.",
       "Answer: (a) 07:30; (b) yes, $45\\,\\text{min}$; (c) the recorded route. Check: the clock difference is applied in the same direction in every step. The real gap for your schools is told by your teacher."
      ]
     }
@@ -642,7 +648,7 @@
     "What did we learn about our own work from the questions and the feedback? One or two sentences.",
     "What skill of the course will I keep using, and what is my next step? Two sentences."
    ],
-   "lead": "$5\\,\\text{min}$, then the self-check ($2\\,\\text{min}$) and the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep it with your documents. Nothing on this page saves or sends what you write.",
+   "lead": "Time: $5\\,\\text{min}$, then the self-check ($2\\,\\text{min}$) and the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep it with your documents. Nothing on this page saves or sends what you write.",
    "ordered": true
   },
   {
