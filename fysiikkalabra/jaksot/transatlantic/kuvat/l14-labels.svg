@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" role="presentation" focusable="false"><title>Five labels from established knowledge to fiction</title>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#012169"/></marker></defs>
-<rect width="640" height="370" fill="#fffdf8"/>
 <rect x="20" y="14" width="600" height="60" rx="10" fill="#d3f0d8" stroke="#2f9e44" stroke-width="3"/>
 <foreignObject x="20" y="16" width="600" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:21px;text-align:center;white-space:nowrap;font-weight:700">$\text{Established knowledge}$</div></foreignObject>
 <foreignObject x="20" y="44" width="600" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:18px;text-align:center;white-space:nowrap">$\text{measured and checked}$</div></foreignObject>
@@ -9,12 +8,11 @@
 <foreignObject x="40" y="112" width="580" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:18px;text-align:center;white-space:nowrap">$\text{a tested simplification}$</div></foreignObject>
 <rect x="60" y="150" width="560" height="60" rx="10" fill="#fff3bf" stroke="#e67700" stroke-width="3"/>
 <foreignObject x="60" y="152" width="560" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:21px;text-align:center;white-space:nowrap;font-weight:700">$\text{Technological possibility}$</div></foreignObject>
-<foreignObject x="60" y="180" width="560" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:18px;text-align:center;white-space:nowrap">$\text{not built yet, no law against}$</div></foreignObject>
+<foreignObject x="60" y="180" width="560" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:18px;text-align:center;white-space:nowrap">$\text{we know how to build it}$</div></foreignObject>
 <rect x="80" y="218" width="540" height="60" rx="10" fill="#ffd8cc" stroke="#c92a2a" stroke-width="3"/>
 <foreignObject x="80" y="220" width="540" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:21px;text-align:center;white-space:nowrap;font-weight:700">$\text{Speculation}$</div></foreignObject>
-<foreignObject x="80" y="248" width="540" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:18px;text-align:center;white-space:nowrap">$\text{an idea with no test yet}$</div></foreignObject>
+<foreignObject x="80" y="248" width="540" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:18px;text-align:center;white-space:nowrap">$\text{no known way to build it yet}$</div></foreignObject>
 <rect x="100" y="286" width="520" height="60" rx="10" fill="#eee8d9" stroke="#4b5563" stroke-width="3"/>
 <foreignObject x="100" y="288" width="520" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:21px;text-align:center;white-space:nowrap;font-weight:700">$\text{Fiction}$</div></foreignObject>
 <foreignObject x="100" y="316" width="520" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:18px;text-align:center;white-space:nowrap">$\text{invented, a good story}$</div></foreignObject>
-<foreignObject x="20" y="352" width="600" height="14"></foreignObject>
 </svg>
