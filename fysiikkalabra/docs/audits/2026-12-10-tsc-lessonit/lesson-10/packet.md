@@ -2,7 +2,7 @@
 
 You review the whole page `transatlantic-lesson-10.html` (source `jaksot/transatlantic/lessons/lesson-10.json`). Course: ENA/FY Transatlantic Space Camp, students 16-19, English only (non-native speakers), 75-minute lesson: input 25 / work 35 / wrap-up 15 min (blueprint section 3 row 10: energy budget allocation as a calculation table (no simulation), mechanical adapter model capped at 20 min of work and modelling only, Book Club III, Mission Failure Analysis in a fixed 5-question frame). House rules: no promises, no names of people, no logos, no student-data collection, safety first (the adapter is NOT a breathing or life-support device: stated on the page), values with units in LaTeX, decimal point, a model solution for every exercise, MAFY values first (g = 9.81 m/s^2).
 
-Sources: three NASA pages were opened and read (their text was read in this session): Apollo 13 Mission Details, Apollo 13 The Successful Failure, The Hard-won Triumph of the Apollo 13 Mission 45 Years Later. Every Apollo 13 fact on the page (dates 11, 13, 17 April 1970; about 200 000 miles; two of three fuel cells lost; 15 min of power left in the command module; lunar module built for 45 h, stretched to about 90 h; use of energy cut to one fifth and 20 % of lunar module power left at release; lunar module designed for two people for two days, carrying three for about four days; square canisters against round openings, joined with plastic bags, cardboard and tape; heater voltage raised from 28 V to 65 V in 1965 with the thermostatic switches not changed; other warning signs unheeded; the words 'Houston, we've had a problem here') is from those pages. Everything else numerical (the example spacecraft's powers, battery 36 kWh, trip 60 h, the rover, the logger, the example heater of Exercises 4-5, the adapter sizes) is made-up example data, labelled so. Miles to km uses 1 mile = 1.609 km. Figures (drawn for this course): `kuvat/l10-failure-chain.svg`, `l10-energy-budget.svg`, `l10-adapter.svg`.
+Sources: three NASA pages were opened and read (their text was read in this session): Apollo 13 Mission Details, Apollo 13 The Successful Failure, The Hard-won Triumph of the Apollo 13 Mission 45 Years Later. Every Apollo 13 fact on the page (dates 11, 13, 17 April 1970; about 200 000 miles; two of three fuel cells lost; 15 min of power left in the command module; lunar module built for 45 h, stretched to about 90 h; use of energy cut to one fifth and 20 % of lunar module power left at release; lunar module designed for two people for two days, carrying three for about four days; square canisters against round openings, joined with plastic bags, cardboard and tape; heater voltage raised from 28 V to 65 V in 1965 with the thermostatic switches not changed; other warning signs unheeded; canisters of lithium hydroxide remove carbon dioxide; the words 'Houston, we've had a problem here') is from those pages. Everything else numerical (the example spacecraft's powers, battery 36 kWh, trip 60 h, the rover, the logger, the example heater of Exercises 4-5, the adapter sizes) is made-up example data, labelled so. Miles to km uses 1 mile = 1.609 km. Figures (drawn for this course): `kuvat/l10-failure-chain.svg`, `l10-energy-budget.svg`, `l10-adapter.svg`.
 
 Screenshots: `after-390-NN.png`, `after-1280-NN.png` in this folder (tiles of the whole page, every box open). Please open ALL of them, not a sample, and say how many you opened.
 
@@ -29,11 +29,11 @@ _By the end of this lesson you can:_
 Today you study a real failure. The lesson takes $75\,\text{min}$: $25\,\text{min}$ of input (this part of the page), then $35\,\text{min}$ of work and $15\,\text{min}$ of wrap-up. Engineers do not ask who was to blame. They ask what failed, why it failed and what the people did with the little they had.
 
 ## [lista] activities: Today's activities
-_Input · $25\,\text{min}$. Your task for this part: find the one fact in the chain that you could have checked before the flight._
-- Read what happened on Apollo 13 and how a story differs from the record ($7\,\text{min}$).
-- Read how a crew breathes and how electrical power and energy are shared ($6\,\text{min}$).
-- Book Club III in your reading group ($6\,\text{min}$).
-- Read the five questions of a failure analysis and the energy budget table ($6\,\text{min}$).
+_Input · $25\,\text{min}$. Your task for this part: in Figure 1, find one step where a check could have stopped the chain, and say which check._
+- $7\,\text{min}$: read what happened on Apollo 13 and how a story differs from the record.
+- $6\,\text{min}$: read how a crew breathes and how electrical power and energy are shared.
+- $6\,\text{min}$: Book Club III in your reading group.
+- $6\,\text{min}$: read the five questions of a failure analysis and the energy budget table.
 
 ## [lista] concepts: Key concepts
 _Six ideas carry the lesson._
@@ -82,7 +82,7 @@ Apollo 13 is also the subject of a famous book and films. Stories shorten events
 
 
 ## [taulukko] factcheck: Check a claim against the record
-_Read each claim, then cover the second column and guess the verdict._
+_Read each claim and guess the verdict. Then read the record and the verdict._
 | Claim in a story | What the record says | Verdict |
 | The crew landed on the Moon and then had the accident. | The accident came on the way to the Moon. The landing was cancelled and the crew returned to Earth. | Not true |
 | The first words to the ground were “Houston, we have a problem.” | NASA's page gives the words as “Houston, we've had a problem here.” | Close, not exact |
@@ -110,30 +110,26 @@ Here $U$ is the voltage in volts, $I$ the current in amperes, $P$ the power in w
 $$\begin{aligned}E&=Pt\\&=150\,\text{W}\cdot10\,\text{h}\\&=1.5\,\text{kWh}\end{aligned}$$
 
 ## [teksti] budget: An energy budget
-An energy budget shares the energy of the battery between the systems. First divide the energy by the trip time: this is the greatest average power. Then keep a reserve. In the example of today the battery holds $36\,\text{kWh}$ and the trip takes $60\,\text{h}$, so the greatest average power is $600\,\text{W}$. With a reserve of $10\,\%$ the budget is $540\,\text{W}$. Figure 2 shows this against what the systems need. The numbers of the example spacecraft are made up for practice. They are not Apollo data.
+An energy budget shares the energy of the battery between the systems. First divide the energy by the trip time: this is the greatest average power. Then keep back a reserve and share the rest. You do this yourself in the work part, with an example spacecraft whose numbers are made up for practice. They are not Apollo data.
 
 
 ## [kuva] fig-budget: 
 ALT: Two horizontal bars on a power axis from 0 to 1400 watts. The upper bar, all systems at full power, reaches 1400 watts. The lower bar, all systems at minimum power, reaches 480 watts. A dashed vertical line marks the battery limit of 600 watts and a solid line marks 540 watts, the limit with a 10 percent reserve.
-CAPTION: Figure 2. The example spacecraft needs 1400 W if every system runs at full power and 480 W if every system runs at its minimum. The battery allows 600 W, and 540 W with a reserve. The numbers are made-up example data.
-
-## [teksti] risk: Risk and decisions with too little information
-A risk has two parts: how likely a failure is and how bad it would be. When the crew of Apollo 13 and the ground team chose what to switch off, they did not know everything. They chose the action that kept the most important systems alive for the longest time. In a risk assessment you list what could fail, say how bad each failure is and decide what to protect first. Today the air, the navigation, the radio and the cooling are protected first.
-
+CAPTION: Figure 2. The example spacecraft needs $1400\,\text{W}$ if every system runs at full power and $480\,\text{W}$ if every system runs at its minimum. The battery allows $600\,\text{W}$, and $540\,\text{W}$ with a reserve. The numbers are made-up example data.
 
 ## [taulukko] frame: The five questions of a failure analysis
-_Copy the frame into your notebook. Use it today for Apollo 13 and later for your own project._
+_A failure analysis is also a risk assessment: it asks what could fail, how bad it would be and what to protect first. Copy the frame into your notebook. Use it today for Apollo 13 and later for your own project._
 | Question | What to write | Example (made-up rover) |
 | 1. What failed? | One sentence: what stopped working, and when. | The rover stopped after $8\,\text{s}$ on the ramp. |
 | 2. Why did it fail? | The chain of causes, not a person to blame. | The battery was nearly flat after three earlier tests, and the motors need a high current. |
-| 3. What did it change? | What could no longer be done. | Two tries were lost and the test was not finished. |
+| 3. What did it change? | What could no longer be done, or what became harder. | Two tries were lost and the test was not finished. |
 | 4. What was done with what was there? | Resources used, and what was given up. | The team took a fresh battery from the kit and shortened the ramp. |
 | 5. What do we do next time? | One change that would stop the same chain. | Measure the battery voltage before every test and write it in the plan. |
 
 ## [teksti] bookclub: Book Club III: Science, Technology and Human Decisions
 Today is Book Club III. Discuss in your reading group for $6\,\text{min}$. The reading before the lesson is one section of your book; it takes at most about an hour, and you do not need to finish the whole book. The books are not on this site: you read your own copy. If you have not read the section, listen to your group and prepare one question.
 
-Your question: who decides what, when the technology fails, and how sure can they be?
+Your question: who decides what, when the technology fails, and how sure can they be? Roles as in Lesson 7: Discussion Leader, Science Detective, Vocabulary Explorer, Critical Thinker, Future Innovator.
 
 
 ## [taulukko] bookclub-table: Section and science connection
@@ -162,8 +158,8 @@ _Use these frames in your analysis._
 
 ## [lista] work-activities: Today's activities, part 2: work
 _Work · $35\,\text{min}$. Your task for this part: keep the air, the navigation, the radio and the cooling running to the end of the trip, and join a square part to a round part with a few materials._
-- Energy budget: fill the table so that the systems fit the battery ($15\,\text{min}$).
-- Adapter model: sketch, build, test and improve ($20\,\text{min}$, no longer).
+- $15\,\text{min}$: energy budget. Fill the table so that the systems fit the battery.
+- $20\,\text{min}$, no longer: adapter model. Sketch, build, test and improve.
 
 ## [teksti] predict: Predict first
 Before you open the table, write two sentences in your notebook: which system will you cut first, and which one will you never cut? Add one number, for example how many watts you think will be left after the minimums.
@@ -174,7 +170,7 @@ This is a calculation table, not a simulation. The example spacecraft is on its 
 
 
 ## [taulukko] budget-table: Systems of the example spacecraft
-| System | Full power (W) | Minimum (W) | Why that minimum |
+| System | Full power in $\text{W}$ | Minimum in $\text{W}$ | Why that minimum |
 | Air fan and carbon dioxide removal | $150$ | $150$ | The crew must breathe. The fan cannot run slower. |
 | Navigation computer | $120$ | $60$ | The way home must be calculated. |
 | Radio | $90$ | $30$ | The crew must talk with the ground. |
@@ -194,7 +190,7 @@ _Work in your notebook and write every step with units._
 - Check: the total of your column is not larger than $P_\text{budget}$. Then calculate $E=Pt$ for your plan.
 
 ## [taulukko] budget-record: Your budget
-| System | Chosen power (W) | Reason in one sentence |
+| System | Chosen power in $\text{W}$ | Reason in one sentence |
 | Air fan and carbon dioxide removal |  |  |
 | Navigation computer |  |  |
 | Radio |  |  |
@@ -205,11 +201,7 @@ _Work in your notebook and write every step with units._
 | Food and water heater |  |  |
 | Total |  |  |
 
-## [teksti] event: Event: the battery loses energy
-Now read this event card. A fault removes $12\,\text{kWh}$ of the battery's $36\,\text{kWh}$. Calculate the new greatest average power and the new budget with a reserve. Does your plan still fit? Does even the minimum fit? If not, name two things you could change, and what each one costs. NASA's account of Apollo 13 describes this kind of choice: all systems that were not critical were switched off and the use of energy was cut to one fifth.
-
-
-## [avattava] sol-budget: Show a model budget and the event
+## [avattava] sol-budget: Show a model budget and the answer to the event card
 ## [teksti] : 
 Given: $E=36\,\text{kWh}$, $t=60\,\text{h}$ and the table. Asked: a plan with the total power not above the budget.
 
@@ -238,7 +230,7 @@ $$\begin{aligned}E_\text{plan}&=Pt\\&=540\,\text{W}\cdot60\,\text{h}\\&=32\,400\
 ## [teksti] : 
 The reserve is $36\,\text{kWh}-32.4\,\text{kWh}=3.6\,\text{kWh}$, which is $10\,\%$ of the battery. Other plans are also correct if the total is $540\,\text{W}$ or less and no system is below its minimum.
 
-Event: the battery has $24\,\text{kWh}$ left. The new greatest average power is $400\,\text{W}$ and the budget is $360\,\text{W}$, as the rows below show. This is below the minimum total of $480\,\text{W}$, so no plan fits. Two changes: make the trip shorter (the last row gives the longest trip at the minimum power with the reserve) or accept a lower minimum, for example a colder cabin, which costs comfort and safety margin.
+Event card (the fault comes at the start of the trip): the battery has $24\,\text{kWh}$ left. The new greatest average power is $400\,\text{W}$ and the budget is $360\,\text{W}$, as the rows below show. This is below the minimum total of $480\,\text{W}$, so no plan fits. Two changes: make the trip shorter (the last row gives the longest trip at the minimum power with the reserve) or accept a lower minimum, for example a colder cabin, which costs comfort and safety margin.
 
 
 ## [kappale] : 
@@ -251,7 +243,7 @@ $$\begin{aligned}P_\text{budget}&=0.90\cdot400\,\text{W}\\&=360\,\text{W}<480\,\
 $$\begin{aligned}t&=\frac{0.90\,E}{P_\text{min}}\\&=\frac{0.90\cdot24\,\text{kWh}}{0.480\,\text{kW}}\\&=45\,\text{h}\end{aligned}$$
 
 ## [teksti] : 
-Answer: the shorter trip is $45\,\text{h}$. Check: the plan total is not above $540\,\text{W}$ and the reserve is $10\,\%$. For the shorter trip:
+Answer: the shorter trip is $45\,\text{h}$. Check: the energy used at the minimum power equals $90\,\%$ of the $24\,\text{kWh}$ that is left:
 
 
 ## [kappale] : 
@@ -264,8 +256,8 @@ Write two sentences. First, which systems were kept at their minimum and why. Se
 
 ## [lista] further: Go further (optional)
 _If you finish early, choose one._
+- Event card: at the start of the trip a fault removes $12\,\text{kWh}$ of the battery's $36\,\text{kWh}$. Calculate the new greatest average power and the new budget with a reserve. Does even the minimum fit? If not, name two things you could change, and what each costs. The model budget answers this too. NASA's account says that on Apollo 13 all systems that were not critical were switched off and the use of energy was cut to one fifth.
 - Find a plan that keeps the cabin warmer and the radio faster. Which system do you cut to pay for it?
-- Change the trip time to $45\,\text{h}$ and calculate a new budget (see Exercise 3).
 - Write down one thing in your own project that has a limited battery or time, and one system you could never switch off.
 
 ## [teksti] challenge: Engineering challenge: an adapter model
@@ -278,10 +270,10 @@ CAPTION: Figure 3. The task: one adapter joins a square part (side $a$) and a ro
 
 ## [lista] adapter-materials: What you need
 _Your teacher may change the sizes and the materials._
-- A square part: a card frame with a side of $a=8.0\,\text{cm}$ and a round part: a card tube or a cup with a diameter of $d=5.0\,\text{cm}$. These sizes are an example; your teacher gives the real ones. Write them on your sketch.
+- Prepared by your teacher before the lesson: a square part, a card frame with a side of $a=8.0\,\text{cm}$ and a round part: a card tube or a cup with a diameter of $d=5.0\,\text{cm}$. These sizes are an example; your teacher gives the real ones. Write them on your sketch.
 - The only materials for the adapter: two sheets of A4 paper, one piece of thin card (A5), one clean plastic bag, $50\,\text{cm}$ of tape and scissors.
-- A mass of $100\,\text{g}$ on a string, and a notebook.
-- A phone torch for the joint check.
+- A mass of $100\,\text{g}$ on a string, and a notebook. The string is taped to the round part, so the mass hangs down while the square frame is held up (taped to the edge of a table or held by a partner).
+- A phone torch for the harder joint test (optional).
 
 ## [lista] safety: Safety first
 _Read this before you build._
@@ -295,7 +287,7 @@ _Read this before you build._
 | Part | Good evidence |
 | Fit | The adapter joins the square part and the round part and stays joined without you holding it |
 | Strength | The model holds the $100\,\text{g}$ mass for $10\,\text{s}$ in three tries out of three |
-| Joints | No light from the torch shows through the joints in a dim place |
+| Joints | No open gap in the joints that you can see in good light. A harder test: no light from a phone torch shows through them in a dim place |
 | Limits | Only the listed materials are used, and the work took no more than $20\,\text{min}$ |
 | Record | A sketch with sizes before the build, and a note of what failed and what you changed |
 
@@ -306,14 +298,14 @@ $$W=mg$$
 The weight $W$ of the mass $m=0.100\,\text{kg}$ follows, with the MAFY value of $g$. The joints must carry about $1\,\text{N}$.
 
 ## [kappale] weight-3: 
-$$\begin{aligned}W&=mg\\&=0.100\,\text{kg}\cdot9.81\,\text{m/s}^2\\&=0.98\,\text{N}\end{aligned}$$
+$$\begin{aligned}W&=mg\\&=0.100\,\text{kg}\cdot9.81\,\text{m/s}^2\\&=0.981\,\text{N}\end{aligned}$$
 
 ## [lista] challenge-steps: Challenge steps
 _The challenge is capped at $20\,\text{min}$. A model that fails is useful, because it tells you what to change._
-- Predict: which joint will fail first? Write it down. Then draw a sketch with the sizes ($5\,\text{min}$).
-- Build the adapter from the listed materials ($10\,\text{min}$).
-- Test it: fit, joint check and three tries with the $100\,\text{g}$ mass. Write what failed ($3\,\text{min}$).
-- Change one thing and test again ($2\,\text{min}$). If the time is over, stop and write what you would change.
+- $5\,\text{min}$: predict which joint will fail first? Write it down. Then draw a sketch with the sizes.
+- $10\,\text{min}$: build the adapter from the listed materials.
+- $3\,\text{min}$: test it. Check the fit and the joints, and try three times with the $100\,\text{g}$ mass. Write what failed.
+- $2\,\text{min}$: change one thing and test again. If the time is over, stop and write what you would change.
 
 ## [teksti] ex1: Exercise 1 · Level 1
 _Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried._
@@ -396,7 +388,7 @@ Answer: $4.3\,\text{A}$ (two significant figures, as $120\,\text{W}$ and $28\,\t
 
 
 ## [teksti] ex5: Exercise 5 · Level 3
-The heater of Exercise 4 has a fixed resistance. It gives $120\,\text{W}$ on $28\,\text{V}$. NASA's report says that in 1965 the voltage of the tank heaters was raised from $28\,\text{V}$ to $65\,\text{V}$ while the switches were not changed. For this example heater, find the power at $65\,\text{V}$ and say why a switch made for the old voltage is a risk. This heater is an example, not the real Apollo heater.
+The heater of Exercise 4 has a fixed resistance. It gives $120\,\text{W}$ on $28\,\text{V}$. NASA's report says that in 1965 the voltage of the tank heaters was raised from $28\,\text{V}$ to $65\,\text{V}$ while the switches were not changed. For this example heater, find the power at $65\,\text{V}$ and say why a switch made for the old voltage is a risk. Use $P=U^2/R$, which follows from $P=UI$ and Ohm's law. This heater is an example, not the real Apollo heater.
 
 
 ## [avattava] sol-ex5: Show solution to exercise 5
@@ -410,7 +402,7 @@ Principle: for a fixed resistance, $P=U^2/R$, so the power grows with the square
 $$\begin{aligned}\frac{P_2}{P_1}&=\left(\frac{U_2}{U_1}\right)^2\\P_2&=P_1\left(\frac{U_2}{U_1}\right)^2\\&=120\,\text{W}\cdot\left(\frac{65\,\text{V}}{28\,\text{V}}\right)^2\\&=120\,\text{W}\cdot5.39\\&=6.5\cdot10^{2}\,\text{W}\end{aligned}$$
 
 ## [teksti] : 
-Answer: about $6.5\cdot10^2\,\text{W}$, more than five times the power. Check: $65/28\approx2.3$ and $2.3^2\approx5.4$. A switch made for the lower power may not cut off a heater that now gives five times as much, so the heater can keep on heating. This is why a change in one part needs a check of every part that depends on it.
+Answer: about $6.5\cdot10^2\,\text{W}$, more than five times the power. Check: $65/28\approx2.3$ and $2.3^2\approx5.4$. NASA's report says that the switches, made for the lower voltage, started to open at $65\,\text{V}$ and were probably welded shut, so the heater could not be cut off while it gave much more heat than before. This is why a change in one part needs a check of every part that depends on it.
 
 
 
@@ -426,7 +418,7 @@ Principle: the frame asks for the failure, the chain of causes, the effect, what
 
 2. Why? The batteries were already partly used in an earlier test, and the team did not measure them. Cause chain: earlier use, no check, a shorter run.
 
-3. What did it change? The record of the second part of the night is missing, so the data cannot be compared over the whole $8\,\text{h}$.
+3. What did it change? The record of the last $5\,\text{h}$ is missing, so the data does not cover the whole $8\,\text{h}$.
 
 4. What was done with what was there? The team has the three hours of data and a note of the time when it stopped; it can use that part.
 
@@ -438,9 +430,8 @@ Check: each answer is one sentence, names a cause and not a person, and the last
 
 ## [lista] wrapup: Wrap-up: Mission Failure Analysis and Mission Log
 _$12\,\text{min}$, then the check yourself ($3\,\text{min}$). Write in your notebook. Nothing on this page saves or sends what you write. Keep your budget table, the adapter sketch and the analysis with your project documents._
-- Mission Failure Analysis (the five questions), written about Apollo 13 with Figure 1 in front of you. Use one or two sentences for each question.
-- Add one sentence that links to your own project: a failure in your project or your test from Lesson 8, with its cause and one change.
-- Mission Log entry: what did I learn about failure, limited energy and decisions today? Two or three sentences with one number.
+- $8\,\text{min}$: Mission Failure Analysis (the five questions), written about Apollo 13 with Figure 1 in front of you. Use one sentence for each question.
+- $4\,\text{min}$: Mission Log entry, your own notes in your notebook: what did I learn about failure, limited energy and decisions today? Two or three sentences. If there is time, add one sentence that links to a failure in your own project, for example from Lesson 8.
 
 ## [lista] exit: Check yourself
 _Answer in your notebook in one sentence each, then open the answers ($3\,\text{min}$)._
