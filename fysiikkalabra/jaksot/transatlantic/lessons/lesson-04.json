@@ -18,7 +18,7 @@
       "id": "fig-team",
       "file": "team-of-teams.svg",
       "size": "medium",
-      "alt": "Two groups of three circles on opposite sides of a dotted wavy line labelled Atlantic: a dark group labelled Finland team on the left and a pink group labelled Florida team on the right. Below the line, two dark and one pink circle joined by a line form one team labelled one international team.",
+      "alt": "Two groups of three circles on opposite sides of a dotted wavy line labelled Atlantic: a dark group labelled Finland team on the left and a pink group labelled Florida team on the right. Below the line, two dark and one pink circle joined by a line form one team labelled international team.",
       "caption": "Figure 1. Two school teams and the mixed team you form today. Drawn for this course."
     },
     {
@@ -116,7 +116,7 @@
         [
           "vision",
           "a picture of how the future could be",
-          "Verne's vision of a trip to the Moon came before real rockets."
+          "Verne's vision of a trip to the Moon came before real spaceflight."
         ]
       ],
       "open": false
@@ -135,7 +135,7 @@
           "label": "What it is",
           "cells": [
             "A makerspace where physics meets building, measuring and testing.",
-            "The way Pluris Academy works: the class is a workshop."
+            "The idea at Pluris Academy: the class is a workshop, and the teacher guides by asking questions."
           ]
         },
         {
@@ -144,22 +144,15 @@
             "Apply physics and mathematics, take measurements, build, test, find what fails and make it better.",
             "Invent, build, test and present."
           ]
-        },
-        {
-          "label": "What guides the work",
-          "cells": [
-            "Experimental physics and an engineering approach: a claim needs a measurement.",
-            "Student-driven innovation and entrepreneurship: the teacher guides by asking questions."
-          ]
         }
       ],
-      "note": "What the two have in common: students build and test something and then show it to others. Sources: this course's own description of Ahjo and the Garage (Mission Control page)."
+      "note": "Source: this course's own description of Ahjo and the Garage (Mission Control page)."
     },
     {
       "type": "teksti",
       "id": "ahjo-q",
       "text": [
-        "Which habit of the other side would you like to borrow for your project, and why? Write two sentences with “because”."
+        "Write two sentences. First: one thing that Ahjo and the Garage have in common and one thing that is different. Second: which habit of the other side you would like to borrow for your project, and why (use “because”)."
       ],
       "title": "Your two sentences"
     },
@@ -191,9 +184,9 @@
       "type": "teksti",
       "id": "clock",
       "text": [
-        "Finland and Florida are in different time zones. From spring to autumn, Finland is on $\\text{UTC}+3$ and Florida on $\\text{UTC}-4$, so Finland is seven hours ahead:",
+        "Finland and Florida are in different time zones. From spring to autumn, Finland is on $\\text{UTC}+3$ and Orlando, Florida on $\\text{UTC}-4$, so Finland is seven hours ahead (the west of Florida is on another time zone):",
         "$$t_\\text{Florida}=t_\\text{Finland}-7\\,\\text{h}$$",
-        "The two countries change their clocks on different days, so for a few weeks twice a year the gap is six hours. Always check the gap for the exact date on a world-clock page before you plan a call."
+        "The two countries change their clocks on different days, so for one to three weeks twice a year the gap is six hours. In winter Finland is on $\\text{UTC}+2$ and Orlando on $\\text{UTC}-5$, and the gap is again seven hours. Always check the gap for the exact date on a world-clock page before you plan a call."
       ],
       "title": "The time gap"
     },
@@ -219,8 +212,13 @@
       "rows": [
         [
           "Introduce yourself",
-          "Hello, I am [name]. I am [age] and I like [interest]. I want to work on [topic].",
-          "Hello, I am 17 and I like electronics. I want to work on solar power."
+          "Hello, I am [name]. I like [interest]. I want to work on [topic].",
+          "Hello, I am a student and I like electronics. I want to work on solar power."
+        ],
+        [
+          "Ask to repeat",
+          "Could you say that again, please? Could you speak more slowly? Do you mean [word]?",
+          "Could you say that again, please? Could you speak more slowly?"
         ],
         [
           "Ask a question",
@@ -253,14 +251,15 @@
       "type": "lista",
       "id": "work-activities",
       "items": [
-        "Introduce yourself to your partner team, live or in writing, and ask two questions ($10\\,\\text{min}$).",
-        "Form your international team of four to six students and agree how to talk ($5\\,\\text{min}$).",
+        "Prepare: read the safety list, write your guesses and your introduction card ($4\\,\\text{min}$).",
+        "Introduce yourself to your partner team, live or in writing, and ask two questions ($8\\,\\text{min}$).",
+        "Form your international team of four to six students and agree how to talk ($4\\,\\text{min}$).",
         "Brainstorm shared research challenges and choose one question that you can test in the same way in both places ($10\\,\\text{min}$).",
-        "Set up the editorial team: choose roles and a first list of topics ($5\\,\\text{min}$).",
+        "Set up the editorial team: choose roles and a first list of topics ($4\\,\\text{min}$).",
         "Book Club I: discuss how your book shows space exploration ($15\\,\\text{min}$)."
       ],
       "title": "Today's work",
-      "lead": "Work · $45\\,\\text{min}$. Your task for this part: leave with a first project idea and a role for every student.",
+      "lead": "Work · $45\\,\\text{min}$. Your task for this part: leave with a first project idea and a role for every student. The challenge, the exercises and the Mission Log come after, as described in each section.",
       "ordered": true,
       "class": "jk-phases",
       "list_class": "jk-strip"
@@ -278,7 +277,7 @@
       "type": "taulukko",
       "id": "routes",
       "title": "Two ways to do the same step",
-      "lead": "Your teacher tells you which route you use today. Both routes give the same results.",
+      "lead": "Your teacher tells you which route you use today. Both routes give the same results. The asynchronous route can continue after the lesson.",
       "caption": "Live route and asynchronous route for introductions and shared research questions",
       "head": [
         "Step",
@@ -292,9 +291,24 @@
           "A recorded video of about $60\\,\\text{s}$ or a text profile, shared through your school's own channel."
         ],
         [
+          "Forming the team",
+          "Agree in the call who is in the team and how you talk.",
+          "Each member posts a short message; the team lists its members in a shared document."
+        ],
+        [
           "Shared research questions",
           "A joint call.",
           "A shared document in which each team comments for two days."
+        ],
+        [
+          "Editorial team",
+          "The partner teams choose roles together in the call.",
+          "Each team proposes roles in a shared document and the other team comments."
+        ],
+        [
+          "Book Club I",
+          "Your reading group in class.",
+          "The same: Book Club I is local."
         ]
       ]
     },
@@ -417,13 +431,13 @@
         "a first list of topics."
       ],
       "title": "What the editorial team decides",
-      "lead": "Together with your partners you take part in decisions about:"
+      "lead": "Together with your partners you take part in decisions about the points below. Today you only need roles and a first list of topics; the other points can wait."
     },
     {
       "type": "teksti",
       "id": "bookclub",
       "text": [
-        "Today is Book Club I, “Visions of Space Exploration”. Discuss in your reading group for $15\\,\\text{min}$. The reading before the lesson is the opening of your book; it takes at most about an hour, and you do not need to finish the whole book. The books are not on this site: you read your own copy.",
+        "Today is Book Club I, “Visions of Space Exploration”. Discuss in your reading group for $15\\,\\text{min}$. The reading before the lesson is the opening of your book; it takes at most about an hour, and you do not need to finish the whole book. The books are not on this site: you read your own copy. If you have not read the opening yet, read the first pages now or listen to your group, and prepare one question.",
         "Your question: how does the book show space exploration, and how far does that fit with scientific reality?"
       ],
       "title": "Book Club I: Visions of Space Exploration"
@@ -485,7 +499,7 @@
       "id": "challenge",
       "text": [
         "Challenge: write your team's first project idea and the editorial responsibilities. Use one page and clear English.",
-        "The idea is preliminary: you choose your Mission Project in Lesson 6, and you may change it then. A Mission Project is one of four: Moon and Mars Startups, Satellite Challenge, Disaster Response with Ground Robots and Simulations, or AI-Assisted Mission Control."
+        "Do the challenge as the result of steps 3 and 4; finish it before the next lesson if you need more time ($10\\,\\text{min}$). The idea is preliminary: you choose your Mission Project in Lesson 6, and you may change it then. A Mission Project is one of four: Moon and Mars Startups, Satellite Challenge, Disaster Response with Ground Robots and Simulations, or AI-Assisted Mission Control."
       ],
       "title": "Challenge: your team's first plan"
     },
@@ -543,7 +557,7 @@
         "A Finnish class starts a video call at 15:30 Finland time. Finland is on $\\text{UTC}+3$ and Florida on $\\text{UTC}-4$. (a) What is the time difference? (b) What time is it in Florida when the call starts? (c) A Florida class has lunch at 12:00 Florida time. What time is that in Finland?"
       ],
       "title": "Exercise 1 · Level 1",
-      "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
+      "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried. The exercises are practice after the lesson; Exercise 6 is optional ($15\\,\\text{min}$)."
     },
     {
       "type": "avattava",
@@ -669,7 +683,7 @@
       "type": "teksti",
       "id": "ex6",
       "text": [
-        "In Verne's story, a capsule is launched from a giant gun. A launch from the ground that wants to leave a world for good must reach the escape speed $v_\\text{esc}=\\sqrt{2gR}$, where $g$ is the surface gravity and $R$ the radius of the world (air is ignored). Use $g$ and $R$ from Lesson 2: Earth $9.81\\,\\text{m/s}^2$ and $6371\\,\\text{km}$, the Moon $1.62\\,\\text{m/s}^2$ and $1737\\,\\text{km}$, Mars $3.71\\,\\text{m/s}^2$ and $3390\\,\\text{km}$. (a) Calculate $v_\\text{esc}$ for each world in $\\text{km/s}$. (b) Compare with NASA's fact sheets: Earth $11.186\\,\\text{km/s}$, Moon $2.38\\,\\text{km/s}$, Mars $5.03\\,\\text{km/s}$. Why are they not exactly equal?"
+        "In Verne's story, a capsule is launched from a giant gun. A body that gets all its speed at the start, with no engine after it, must reach the escape speed $v_\\text{esc}=\\sqrt{2gR}$, where $g$ is the surface gravity and $R$ the radius of the world (air is ignored). Use $g$ and $R$ from Lesson 2: Earth $9.81\\,\\text{m/s}^2$ and $6371\\,\\text{km}$, the Moon $1.62\\,\\text{m/s}^2$ and $1737\\,\\text{km}$, Mars $3.71\\,\\text{m/s}^2$ and $3390\\,\\text{km}$. (a) Calculate $v_\\text{esc}$ for each world in $\\text{km/s}$. (b) Compare with NASA's fact sheets: Earth $11.186\\,\\text{km/s}$, Moon $2.38\\,\\text{km/s}$, Mars $5.03\\,\\text{km/s}$. Why are they not exactly equal?"
       ],
       "title": "Exercise 6 · Level 3"
     },
@@ -701,7 +715,7 @@
           "type": "teksti",
           "text": [
             "(a) Answer, with three significant figures as the data have: $v_\\text{Earth}=11.2\\,\\text{km/s}$, $v_\\text{Moon}=2.37\\,\\text{km/s}$, $v_\\text{Mars}=5.02\\,\\text{km/s}$.",
-            "(b) The values agree within about $0.5\\,\\%$. They differ a little because $g$ is rounded and the radii are rounded and the real $g$ changes a little with place and height. The formula itself is exact for a round, non-rotating world.",
+            "(b) The values agree within about $0.5\\,\\%$. They differ a little because NASA calculates from the product $GM$ and the mean radius, while the surface $g$ of the table is slightly smaller than $GM/R^2$ (the world spins, and the value is rounded), so the computed speeds come out a little low. The formula itself is exact for a round, non-rotating world.",
             "Check: the Moon has a small $g$ and a small $R$, so its escape speed is the smallest, and Earth's is the largest, about four to five times the Moon's. The order is reasonable. A rocket does not need this speed at the start because its engines keep pushing; a gun would have to give all of it at once."
           ]
         }
@@ -759,7 +773,7 @@
       "type": "teksti",
       "id": "next",
       "text": [
-        "After this lesson, read about the Mission Projects and look again at your question. Next you meet the Engineering Toolkit in Lesson 5, and in Lesson 6 you choose your Mission Project."
+        "After this lesson, finish the challenge, try the exercises, read about the Mission Projects and look again at your question. Next you meet the Engineering Toolkit in Lesson 5, and in Lesson 6 you choose your Mission Project."
       ],
       "title": "Next steps"
     },
