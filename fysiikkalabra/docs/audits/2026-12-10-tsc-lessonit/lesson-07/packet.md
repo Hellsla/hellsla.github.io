@@ -12,6 +12,8 @@ Report format: verdict PASS or FAIL, findings Major / Minor with the block id an
 
 ---
 
+Round 3 (only sol-ex5 principle changed after the round-2 science report, science-review-round2.md): see round 2 below.
+
 Round 2: the round-1 reports are `*-review-round1.md` (science FAIL on sol-ex4 (c) rounding; pedagogy and visual PASS with minors). Fixes: ex4 (c) now asks for the largest allowed use and rounds down to 2.0 L/day with a check against 5.0 days; ex5 wording and figures; Book Club questions 'choose two'; challenge swap inside the document step; B2 and D1 data from the teacher; ex1 'three days'; exercise lead once; Figure 1 header words removed and fonts raised.
 
 
@@ -353,7 +355,7 @@ In Verne's story, a capsule is launched from a giant gun. A body that starts at 
 ## [avattava] sol-ex5: 
 
 Given: $v^2=2gR$, $g=9.81\,\text{m/s}^2$, $R=6371\,\text{km}$, $L=300\,\text{m}$, constant acceleration from rest. Asked: $a$, $a/g$ and the length for $a=10\,g$.
-Principle: for a constant acceleration from rest over a length $L$, $v^2=2aL$. We also take $g$ as constant up to the height $R$, which is an approximation. Setting this equal to $2gR$ gives the acceleration. The mass of the capsule cancels already in $v^2=2gR$, so the speed needed does not depend on it. Conversion: $R=6371\,\text{km}=6.371\cdot10^{6}\,\text{m}$.
+Principle: for a constant acceleration from rest over a length $L$, $v^2=2aL$. The relation $v^2=2gR$ is exact for the gravity of a round Earth, with $g$ the value at the surface, when air and the rotation of the Earth are ignored. The one assumption of this task is the constant acceleration inside the barrel. Setting this equal to $2gR$ gives the acceleration. The mass of the capsule cancels already in $v^2=2gR$, so the speed needed does not depend on it. Conversion: $R=6371\,\text{km}=6.371\cdot10^{6}\,\text{m}$.
 $$\begin{aligned}2aL&=2gR\\a&=\frac{gR}{L}\\&=\frac{9.81\,\text{m/s}^2\cdot6.371\cdot10^{6}\,\text{m}}{300\,\text{m}}\\&=2.08\cdot10^{5}\,\text{m/s}^2\end{aligned}$$
 $$\begin{aligned}\frac{a}{g}&=\frac{R}{L}\\&=\frac{6.371\cdot10^{6}\,\text{m}}{300\,\text{m}}\\&=2.12\cdot10^{4}\end{aligned}$$
 $$\begin{aligned}L&=\frac{gR}{a}\\&=\frac{gR}{10\,g}\\&=\frac{R}{10}\\&=\frac{6371\,\text{km}}{10}\\&=637\,\text{km}\end{aligned}$$
