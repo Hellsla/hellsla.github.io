@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4181c86351493eee
-SCOPE: delta wording from 138e75b7962aa4db base 29052af
+CONTENT-HASH: e579cd7a20c82c4a
+SCOPE: delta added-exercise from 4181c86351493eee base 267855b7335a
 
 ## Blocking
+- none
 
 ## Polish
+- exercises.json fy8-3-L2-10 — the fact that the ground-state kinetic energy is 13,6 eV is given as data, not derived; fine for the task, but one clause "(Bohrin mallissa kineettinen energia on sidosenergian suuruinen)" in the solution would help a student who wonders why it is not -13,6 eV.
 
 ## Checked
-- Delta only: `"exact": true` added to answers that are whole counts (orders, dots, electrons, orbitals, levels, transitions); no text, number, unit, tolerance or solution changed.
-- Each flagged answer is a count or an index that cannot sensibly be rounded, so the exact check fits the task and does not make it harder to read.
-- No effect on the learning path, levels, figures, Finnish wording or phone layout; the earlier PASS stands.
-- Language checked: fi-easy. Hash 4181c86351493eee at start and end.
+- Level 2 fits: eV to J conversion, rearrangement with square root, order-of-magnitude judgement; not a repeat of the Balmer or transition tasks.
+- Distractors are real slips (grams, missing square root, eV not converted); recomputed 6,9e4, 4,8e12, 5,5e15: right. Reason feedbacks repair each.
+- Solution complete: principle, symbols first, estimate in the head, exact calculation, 0,7 % of c as a check that the ordinary formula applies.
+- Wording: situation first, question last; Finnish correct.

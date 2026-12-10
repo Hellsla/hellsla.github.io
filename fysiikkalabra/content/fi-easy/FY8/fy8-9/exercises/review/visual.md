@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c0d54568b62232f7
+CONTENT-HASH: be3eba8288924158
+SCOPE: delta added-exercise from c0d54568b62232f7 base 267855b7335a
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] 9-14 solution (Vastaus, `\pm 9\,\%`): the opened 9-14 card is not in the captures (locked in the Tehtävät capture), so the changed line was judged from source; the number is inline LaTeX with `\,\%` as before. For science: the changed value (8 → 9 %) is a number, not a notation matter.
 
 ## Checked
-- Delta: solutions.md, one number (9-14 Vastaus, ±8 % → ±9 %). Source read: LaTeX, spacing and decimal commas intact.
-- Opened open-exercises-L3-1280-3, L3-4, L3-5 and L2-8 at 1280 px to see that the surrounding solution layout survived: aligned Kaava, Sijoitus and Vastaus blocks, KaTeX and units render cleanly, tables legible, no clipping.
-- 9-14 opened solution capture not available.
+- fy8-9-open-exercises-L2-1280-14 and -15: the new exercise fy8-9-L2-11 at 1280 px with its feedback and solution open (stages Oletukset, Kaava, Arvio päässä, Tarkempi lasku, Vastaus, Järkevyys), plus the preceding exercise to see the set still reads as one. No figure in the exercise. Not opened: 390 px open-solution capture (does not exist; check_layout covers it).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

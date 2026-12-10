@@ -1,5 +1,5 @@
 {
-  "intro": "Eight matriculation-exam-style problems bring together the quantity of heat, changes of state, thermal balance, thermal expansion and heat transfer from this lesson. Solve them as in the exam: say where the energy goes, solve for the quantity asked before substituting numbers, and assess whether the result is reasonable. Open the model answer and the marking scheme only when your solution is ready.",
+  "intro": "Ten matriculation-exam-style problems bring together the quantity of heat, changes of state, saturated vapour, thermal balance, thermal expansion and heat transfer from this lesson. Solve them as in the exam: say where the energy goes, solve for the quantity asked before substituting numbers, and assess whether the result is reasonable. Open the model answer and the marking scheme only when your solution is ready.",
   "tasks": [
     {
       "id": "fy9-lampo-s1",
@@ -1114,6 +1114,283 @@
         "math": "fy3-7",
         "concept": "fy3-7",
         "communication": "fy3-14"
+      }
+    },
+    {
+      "id": "fy9-lampo-s9",
+      "title": "A glass that mists over",
+      "source": "example",
+      "source_note": "The room and its numbers are an invented example; the values of saturated water vapour are from the MAFY tables.",
+      "skills": [
+        "fy3-7",
+        "fy3-10",
+        "fy3-9"
+      ],
+      "text": "The air temperature in a living room is $20\\,{}^\\circ\\text{C}$ and the relative humidity $70\\,\\%$. The volume of the room is $40\\,\\text{m}^3$. A drinking glass whose surface is at $10\\,{}^\\circ\\text{C}$ is brought into the room. Values of saturated water vapour (MAFY tables): the pressure is $1.227\\,\\text{kPa}$ at $10\\,{}^\\circ\\text{C}$ and $2.339\\,\\text{kPa}$ at $20\\,{}^\\circ\\text{C}$, and the density is $9.41\\,\\text{g/m}^3$ at $10\\,{}^\\circ\\text{C}$. The molar mass of water vapour is $18.0\\,\\text{g/mol}$, the gas constant $R = 8.31\\,\\text{J/(mol K)}$, and water vapour behaves like an ideal gas.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "What is the partial pressure of the water vapour in the room air?",
+          "hints": [
+            "What does relative humidity tell? To which pressure is the partial pressure of water vapour compared?",
+            "Relative humidity is the partial pressure of water vapour divided by the saturated vapour pressure at the same temperature. Read the saturated vapour pressure at the room temperature."
+          ],
+          "answer": {
+            "value": 1.637,
+            "unit": "kPa",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$\\varphi = \\dfrac{p_\\text{v}}{p_\\text{s}}$, so $p_\\text{v} = \\varphi\\,p_\\text{s}$"
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$p_\\text{v} = \\varphi\\,p_\\text{s} \\approx 1.64\\,\\text{kPa}$, with $p_\\text{s}$ read for $20\\,{}^\\circ\\text{C}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Percent to a decimal ($70\\,\\% = 0.70$); the answer in kilopascals with three significant figures."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "word",
+          "points": 4,
+          "text": "Does the surface of the glass mist over? Justify using the dew point.",
+          "hints": [
+            "What happens to the air near the surface of the glass? What is the dew point?",
+            "Water vapour condenses when its partial pressure would be greater than the saturated vapour pressure. Compare the partial pressure of part a with the saturated vapour pressure at $10\\,{}^\\circ\\text{C}$."
+          ],
+          "criteria": [
+            {
+              "text": "Justifies with the dew point: when the air cools, the partial pressure of the vapour stays nearly the same but the saturated vapour pressure decreases; at the dew point they are equal, and below it vapour condenses into droplets.",
+              "tag": "concept",
+              "points": 2
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "Compares the numbers: $1.64\\,\\text{kPa} > 1.227\\,\\text{kPa}$, so the partial pressure is greater than the saturated vapour pressure at $10\\,{}^\\circ\\text{C}$."
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "Concludes that the glass mists over, because the dew point of the room air is above $10\\,{}^\\circ\\text{C}$ (but below $20\\,{}^\\circ\\text{C}$)."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "What is the mass of the water vapour in the room air?",
+          "hints": [
+            "Which equation gives the amount of substance of a gas when the pressure, the volume and the temperature are known? Which pressure belongs to the water vapour?",
+            "Use the ideal gas law $p_\\text{v} V = nRT$ for the water vapour. The temperature must be in kelvins. The mass is $m = nM$."
+          ],
+          "answer": {
+            "value": 484.0,
+            "unit": "g",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$p_\\text{v} V = nRT$ and $m = nM$, where $p_\\text{v}$ is the partial pressure of the water vapour"
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$n = \\dfrac{p_\\text{v} V}{RT} \\approx 26.9\\,\\text{mol}$ and $m = nM \\approx 484\\,\\text{g}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Celsius degrees to kelvins, kilopascals to pascals; the answer in grams with three significant figures."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 4,
+          "text": "At night the room cools to $10\\,{}^\\circ\\text{C}$. The windows are closed and no water vapour escapes from the room. How much water condenses in the room?",
+          "hints": [
+            "How much water vapour can a room of $40\\,\\text{m}^3$ hold at most at $10\\,{}^\\circ\\text{C}$?",
+            "The density of saturated vapour tells how much vapour fits in a unit of volume: $m_\\text{sat} = \\rho_\\text{s} V$. The excess condenses."
+          ],
+          "answer": {
+            "value": 108.0,
+            "unit": "g",
+            "tolerance": 0.05
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$m_\\text{cond} = m - \\rho_\\text{s} V$, where $\\rho_\\text{s} V$ is the greatest mass of water vapour in the room at $10\\,{}^\\circ\\text{C}$"
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$\\rho_\\text{s} V = 376\\,\\text{g}$ and $m_\\text{cond} = 484\\,\\text{g} - 376\\,\\text{g} \\approx 108\\,\\text{g}$."
+            },
+            {
+              "key": "assumptions",
+              "points": 1,
+              "detail": "States the assumptions: the room is sealed, the temperature is the same throughout the room and the surfaces do not absorb water (in reality the water condenses on cold surfaces)."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy3-7",
+        "math": "fy3-10",
+        "communication": "fy3-7",
+        "transfer": "fy3-7"
+      }
+    },
+    {
+      "id": "fy9-lampo-s10",
+      "title": "A sealed pressure vessel",
+      "source": "example",
+      "source_note": "The vessel and its numbers are an invented example; the saturated water vapour pressures are from the MAFY tables.",
+      "skills": [
+        "fy3-7",
+        "fy3-10",
+        "fy3-9"
+      ],
+      "text": "A rigid, sealed vessel of volume $1.0\\,\\text{l}$ is closed at $20\\,{}^\\circ\\text{C}$. The vessel contains air and a little water, and the total pressure in it is $101\\,\\text{kPa}$ at closing. There is so much water that liquid remains when the vessel is heated. The volume of the liquid and the expansion of the vessel are ignored. The water vapour in the vessel is always saturated. The air behaves like an ideal gas, and its amount of substance stays constant. The saturated water vapour pressure (MAFY tables) is $2.339\\,\\text{kPa}$ at $20\\,{}^\\circ\\text{C}$, $4.246\\,\\text{kPa}$ at $30\\,{}^\\circ\\text{C}$ and $101.325\\,\\text{kPa}$ at $100\\,{}^\\circ\\text{C}$.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "What is the partial pressure of the air in the vessel at closing?",
+          "hints": [
+            "Which partial pressures make up the total pressure of the vessel? Which part belongs to the water vapour?",
+            "The total pressure is the sum of the partial pressures of the air and the water vapour. The saturated vapour pressure at $20\\,{}^\\circ\\text{C}$ is given."
+          ],
+          "answer": {
+            "value": 98.66,
+            "unit": "kPa",
+            "tolerance": 0.02
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$p = p_\\text{air} + p_\\text{vapour}$, so $p_\\text{air} = p - p_\\text{vapour}$"
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "The vapour is saturated: $p_\\text{air} = p - p_\\text{s} \\approx 98.7\\,\\text{kPa}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Both pressures in the same unit; the answer in kilopascals with three significant figures."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 5,
+          "text": "The vessel is heated to $30\\,{}^\\circ\\text{C}$. Calculate the total pressure in the vessel.",
+          "hints": [
+            "Which quantities stay the same for the air? Which pressure belongs to the water vapour at the new temperature?",
+            "The volume and the amount of the air are constant, so $\\dfrac{p_\\text{air}}{T}$ is constant. The vapour is saturated, so its pressure is read from the table for the new temperature.",
+            "Calculate the new partial pressure of the air from $\\dfrac{p_\\text{air}'}{T'} = \\dfrac{p_\\text{air}}{T}$ with kelvin temperatures and add the saturated vapour pressure."
+          ],
+          "check": false,
+          "criteria": [
+            {
+              "text": "Concludes that the vapour is saturated, so its pressure is the saturated vapour pressure at $30\\,{}^\\circ\\text{C}$ and it is not found from the ratio of the ideal gas law.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "For the air at constant volume $\\dfrac{p_\\text{air}'}{T'} = \\dfrac{p_\\text{air}}{T}$ and $p' = p_\\text{air}' + p_\\text{vapour}'$"
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$p_\\text{air}' \\approx 102.0\\,\\text{kPa}$ and $p' = p_\\text{air}' + p_\\text{s}' \\approx 106.3\\,\\text{kPa}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The temperatures in kelvins in the ratio; the answer in kilopascals with three or four significant figures."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "The vessel is heated further in a boiling water bath to $100\\,{}^\\circ\\text{C}$. Calculate the total pressure in the vessel.",
+          "hints": [
+            "Do the same as in part b at the new temperature. What is the saturated vapour pressure at $100\\,{}^\\circ\\text{C}$?",
+            "Calculate the partial pressure of the air at $100\\,{}^\\circ\\text{C}$ directly from the initial state, from $98.66\\,\\text{kPa}$ of part a, and add the saturated vapour pressure."
+          ],
+          "check": false,
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$p' = p_\\text{air}\\,\\dfrac{T'}{T} + p_\\text{vapour}'$"
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$p_\\text{air}' \\approx 125.6\\,\\text{kPa}$ and $p' = p_\\text{air}' + p_\\text{s}' \\approx 227\\,\\text{kPa}$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The pressure is more than twice the atmospheric pressure, so the vessel must withstand an overpressure of about $126\\,\\text{kPa}$; the vapour is saturated, so there must be enough liquid."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 3,
+          "text": "Compare how much the partial pressure of the air and how much the pressure of the water vapour increase from $20\\,{}^\\circ\\text{C}$ to $100\\,{}^\\circ\\text{C}$. Explain why the pressure of the water vapour increases so much more.",
+          "hints": [
+            "What happens to the numbers of air particles and water vapour particles when the vessel is heated?",
+            "The amount of air is constant, so its pressure grows in proportion to the temperature. The pressure of the water vapour follows the vapour pressure curve and is kept up by the evaporation of the liquid."
+          ],
+          "criteria": [
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "The partial pressure of the air increases by $125.6 - 98.7 \\approx 27\\,\\text{kPa}$ and the pressure of the vapour by $101.3 - 2.3 \\approx 99\\,\\text{kPa}$; the vapour causes about $80\\,\\%$ of the increase."
+            },
+            {
+              "text": "Explains: the amount of air is constant, so its pressure grows directly with the kelvin temperature; when the vessel warms, more liquid evaporates and the number of vapour particles grows, so the saturated vapour pressure grows much faster than the temperature.",
+              "tag": "concept",
+              "points": 2
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy3-7",
+        "math": "fy3-10"
       }
     }
   ]

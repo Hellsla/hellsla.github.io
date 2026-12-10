@@ -350,3 +350,34 @@ Tasolta $n = 5$ lähtisi viivoja $\lambda = 95{,}0$; $434$; $1282$ tai $4052\,\t
 &= 12{,}75\,\text{eV}
 \end{aligned}
 $$. Palatessaan atomi siis vapauttaa täsmälleen absorboidun energian.
+
+## fy8-3-L2-10
+**Kysytty:** elektronin nopeuden $v$ suuruusluokka yksikössä m/s.
+**Periaate:** Liikkuvan hiukkasen liike-energia on $E_\text{k} = \tfrac{1}{2}mv^2$. Kun liike-energia ja massa tunnetaan, nopeus saadaan ratkaisemalla kaava nopeudelle. Kun nopeus on paljon pienempi kuin valonnopeus, tavallinen kaava käy.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Liike-energia $E_\text{k} = 13{,}6\,\text{eV}$ (annettu). Massa $m = 9{,}11\cdot10^{-31}\,\text{kg}$ (annettu). Muunnos $1\,\text{eV} = 1{,}602\cdot10^{-19}\,\text{J}$ (MAFY), joten $E_\text{k} = 2{,}18\cdot10^{-18}\,\text{J}$.
+
+**Kaava symbolein.** $E_\text{k} = \tfrac{1}{2}mv^2$, joten $v = \sqrt{\dfrac{2E_\text{k}}{m}}$.
+
+**Arvio päässä.** $$\begin{aligned}
+E_\text{k} &\approx 2\cdot10^{-18}\,\text{J} \\
+v &\approx \sqrt{\dfrac{4\cdot10^{-18}}{10^{-30}}}\,\text{m/s} \\
+&= \sqrt{4\cdot10^{12}}\,\text{m/s} \\
+&= 2\cdot10^{6}\,\text{m/s}
+\end{aligned}$$
+
+Siis noin $10^{6}\,\text{m/s}$.
+
+**Tarkempi lasku.** $$\begin{aligned}
+v &= \sqrt{\dfrac{2E_\text{k}}{m}} \\
+&= \sqrt{\dfrac{2 \cdot 2{,}18\cdot10^{-18}\,\text{J}}{9{,}11\cdot10^{-31}\,\text{kg}}} \\
+&= \sqrt{4{,}79\cdot10^{12}\,\text{m}^2/\text{s}^2} \\
+&= 2{,}19\cdot10^{6}\,\text{m/s}
+\end{aligned}$$
+
+Luku 2,2 on alle $3$, joten suuruusluokka on $10^{6}\,\text{m/s}$.
+
+**Vastaus:** $10^{6}\,\text{m/s}$. Perustelu: $v = \sqrt{2E_\text{k}/m}$, kun $E_\text{k}$ on jouleina.
+
+**Järkevyys:** Lähtötiedot on annettu, joten arviossa ei ole epävarmaa oletusta. Luvun pyöristys ($13{,}5\ldots13{,}7\,\text{eV}$) ei muuta suuruusluokkaa. Nopeus on $2{,}19\cdot10^{6}\,\text{m/s} \approx 0{,}7\,\%\,c$, joten tavallinen kaava käy. Tulos on sama kuin Bohrin mallin ensimmäisen radan nopeus, $2{,}19\cdot10^{6}\,\text{m/s}$.

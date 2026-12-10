@@ -37,4 +37,20 @@ Teff = 8.0 * LN2 / math.log(400 / 65.5)             # I-131 in the body 400 -> 6
 a["fy8-9-L3-05"] = 1 / (1 / Teff - 1 / 8.02)        # 1/T_bio = 1/T_eff - 1/T_fys: T_bio = 4,96 d
 a["fy8-9-L2-09"] = 200.0 * LN2 / math.log((380 - 5) / (58 - 5))   # Pa-234m figure: net 375 at 0 s, 53 at 200 s, T½ = 70,85 s -> 70,9 s
 a["fy8-9-L2-10"] = LN2 / 5.0                        # activity figure: halved 720 -> 360 kBq at 5,0 h, λ = 0,1386 1/h -> 0,14 1/h
+def _oom_fy8_9_L2_11():
+    import math
+    h, c, e, me = 6.626e-34, 2.998e8, 1.602e-19, 9.109e-31
+    mant = lambda x: x / 10 ** math.floor(math.log10(x))
+    decade = lambda x: math.floor(math.log10(x)) + (1 if mant(x) >= 3 else 0)
+    # fy8-9-L2-11 (order of magnitude): K-40 in the body, 140 g potassium, 0,0117 % K-40, T = 1,25e9 a: A = N ln2 / T = 4,4e3 Bq (R1: mantissa 4,43 is not in 2,5...3,5)
+    NA, yr = 6.022e23, 3.156e7
+    def act(m_g): return m_g / 39.1 * NA * 1.17e-4 * math.log(2) / (1.25e9 * yr)
+    ref = act(140)
+    lo, hi = act(100), act(180)                                # defensible potassium mass 100...180 g: 3,2e3 ... 5,7e3 Bq (R2)
+    assert decade(lo) == decade(ref) == decade(hi) == 4 and not 2.5 <= mant(ref) < 3.5
+    # the wrong choices: 0,0117 used as the fraction -> 4,4e5; all potassium radioactive -> 3,8e7; T in years, not seconds -> 1,4e11
+    assert [decade(x) for x in (ref * 100, ref / 1.17e-4, ref * yr)] == [6, 8, 11]
+
+
+_oom_fy8_9_L2_11()   # order-of-magnitude guards R1/R2: no printed key
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6208a74f43bed2d5
+CONTENT-HASH: 98d0abefe74ca1fe
+SCOPE: delta added-exercise from 6208a74f43bed2d5 base 267855b7335a
 
 ## Blocking
 
 ## Polish
-- content/en/FY8/fy8-9/exercises/solutions.md:247 (fy8-9-L2-05 Answer) — Only the end point's scatter is counted. If the start count's scatter is added (√291 ≈ 17, about 6 % of 283), the result is about ±10 %. "About ±9 %" is right for the end point alone and is still a fair estimate. — Optionally add "counting only the end point's scatter".
 
 ## Checked
-- Delta only: one solutions.md line (L2-05 Answer), where "±8 %" became "±9 %". No answer, tolerance, task text or answers.py line changed.
-- I recomputed the figures in one script: √72/64 = 0.1326, ln(283/64) = 1.4866, and 0.1326/1.4866 = 0.0892, which is ±8.9 % ≈ ±9 %. The new value is right, and it resolves my earlier polish item.
-- The same script gives T½ = 320 s·ln 2/ln(283/64) = 149.2 s. This agrees with answers.py line 25 (149 s), and the solution's chain is unchanged.
-- The Poisson scatter is taken from the measured (gross) count and set against the net count. This is physically right.
-- The hash was 6208a74f43bed2d5 (`--exercises --lang en`) at the start and at the end, the same as in the packet.
+- Delta: only fy8-9-L2-11 added (order of magnitude, K-40 activity of the body); the other exercises were not re-reviewed.
+- Physics: N = x·(m/M)·N_A, λ = ln 2/T½ with T½ in seconds, A = λN. This is within the decay law and A = λN of the scope notes. The data are realistic: 0.0117 % abundance, T½ = 1.25e9 a, 140 g of potassium in an adult.
+- Recomputed with my own script: N = 2.523e20, T½ = 3.945e16 s, λ = 1.757e-17 s⁻¹, A = 4.43e3 Bq, so the order of magnitude is 10^4 (mantissa 4.4 ≥ 3). For 100–180 g the activity is 3.17e3–5.70e3 Bq, the same decade. This agrees with the literature value of about 4.4 kBq.
+- Exactly one correct choice. The distractor numbers are right: percent used as a factor gives 4.4e5 (10^6); all potassium radioactive gives 3.8e7 (10^8); T½ in years gives 1.4e11 per year (10^11). "One atom in 8500" checks: 1/1.17e-4 = 8547.
+- Reasons: one correct; each wrong reason's feedback is right, and 1 Bq = 1 s⁻¹ is stated correctly.
+- Solution: symbols first, the year conversion is shown, the substitution carries units, and the reasonableness check is a real one (range and literature value). The head estimate drops the factor 1.17; this is acceptable for an estimate.
+- answers.py `_oom_fy8_9_L2_11` asserts pass (python -I).
+- Hash 98d0abefe74ca1fe at the start and at the end.

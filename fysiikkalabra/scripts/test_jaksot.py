@@ -276,7 +276,7 @@ expect("a block is never shown twice", not dup, dup)
 ids_in = [b["id"] for b in lp["blocks"] if b["type"] in jaksot.SECTIONS and b.get("open") is False]
 expect("a block with open: false is a closed box with its title (and the number of its rows or items), not a section", all(re.search(rf'<details class="jk-more[^"]*" id="{i}"><summary>', lhtml) for i in ids_in) and len(ids_in) >= 5, ids_in)
 expect("an exercise and its solution are one card", lhtml.count('<article class="jk-task">') == 6 and all(f'id="sol-ex{k}"' in lhtml.split('<article class="jk-task">')[k] for k in range(1, 7)))
-expect("the pages without stages are drawn as before (no stage bar)", all("jk-stagebar" not in h for n, _t, _l, h in jaksot.pages(tsc, i18n.SOURCE, {"head": ""}) if n != LESSON))
+expect("the pages without stages are drawn as before (no stage bar)", all("jk-stagebar" not in h for n, _t, _l, h in jaksot.pages(tsc, i18n.SOURCE, {"head": ""}) if n != LESSON and not any(q.get("stages") for q in jaksot.load(tsc)["pages"] if q["file"] == n)))
 good = copy.deepcopy(lp)
 def bad(mut):
     p = copy.deepcopy(good); mut(p); return jaksot._stage_problems("t", p)
@@ -285,6 +285,31 @@ expect("a stage check: a block in no stage, in two stages, an unknown block, one
        bool(bad(lambda p: p["stages"][0]["blocks"].remove("question"))) and bool(bad(lambda p: p["stages"][1]["blocks"].append("question")))
        and bool(bad(lambda p: p["stages"][0]["blocks"].append("nope"))) and bool(bad(lambda p: p.update(stages=p["stages"][:1])))
        and bool(bad(lambda p: p["stages"][4]["blocks"][0].update(task=["ex1", "ex2"]))) and bool(bad(lambda p: p["stages"][0].update(blocks=["question", {"x": 1}]))))
+
+# 71.10a: one file per lesson page in lessons/, merged after jakso.json's own pages by lesson number
+real_dir = jaksot.DIR; T2 = pathlib.Path(tempfile.mkdtemp(prefix="fysiikkalabra-lessons-"))
+try:
+    shutil.copytree(ROOT / "tests/jaksot", T2 / "jaksot"); jaksot.DIR = T2 / "jaksot"
+    J = "koejakso"; src = jaksot.source(J); ld = src.parent / jaksot.LESSONS; ld.mkdir()
+    def lesson(n, **kw): return dict({"file": f"{J}-lesson-{n}.html", "nav": f"Lesson {n}", "title": f"Lesson {n}", "lead": "Lead.", "blocks": [{"type": "teksti", "id": f"t{n}", "title": "T", "text": ["x"]}]}, **kw)
+    base0 = jaksot.load(J)["pages"]; names0 = [p["file"] for p in base0]
+    for n in (3, 1): (ld / f"lesson-{n:02d}.json").write_text(json.dumps(lesson(n)))
+    names = [p["file"] for p in jaksot.load(J)["pages"]]
+    expect("lessons/: the pages come after jakso.json's own, by lesson number (03 written before 01)", names == names0 + [f"{J}-lesson-1.html", f"{J}-lesson-3.html"], names)
+    expect("lessons/: a lesson file is a built page and the unit stays valid", [p[0] for p in jaksot.pages(J)][-2:] == [f"{J}-lesson-1.html", f"{J}-lesson-3.html"] and jaksot.validate(module_icons.ICONS) == [], jaksot.validate(module_icons.ICONS))
+    def errs_with(name, page):
+        f = ld / name; f.write_text(json.dumps(page)); e = jaksot.validate(module_icons.ICONS); f.unlink(); return e
+    expect("lessons/: a file without a number in its name is an error", any("lesson-NN.json" in e for e in errs_with("lesson-x.json", lesson(2))))
+    expect("lessons/: a page whose file names another number is an error", any("lesson-5.html" in e for e in errs_with("lesson-04.json", lesson(5))))
+    expect("lessons/: a page with no file is an error", any("file is" in e for e in errs_with("lesson-04.json", {k: v for k, v in lesson(4).items() if k != "file"})))
+    (ld / "lesson-07.json").write_text(json.dumps(lesson(7))); (ld / "lesson-07-copy.json").write_text(json.dumps(lesson(7)))
+    expect("lessons/: the same lesson number twice is an error", any("lesson-NN.json" in e or "also in" in e for e in jaksot.validate(module_icons.ICONS)))
+    (ld / "lesson-07-copy.json").unlink()
+    expect("lessons/: a lesson page that repeats another lesson's page name is an error", any("also in" in e for e in errs_with("lesson-09.json", lesson(1))) or any("lesson-9.html" in e for e in errs_with("lesson-09.json", lesson(1))))
+    (ld / "lesson-07.json").unlink()
+    expect("lessons/: an empty folder changes nothing", ([f.unlink() for f in ld.glob("*.json")], [p["file"] for p in jaksot.load(J)["pages"]] == names0)[1])
+finally:
+    jaksot.DIR = real_dir; shutil.rmtree(T2, ignore_errors=True)
 
 print("\nall jaksot tests passed" if not fails else f"\n{fails} FAILED"); sys.exit(1 if fails else 0)
 

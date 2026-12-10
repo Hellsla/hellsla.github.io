@@ -1,0 +1,9 @@
+# 71.10f — TSC Lesson 6 · Mission Design (B 357); PR #1254
+
+Only `jaksot/transatlantic/lessons/lesson-06.json`, two drawn figures (`kuvat/l06-problem-to-plan.svg`, `kuvat/l06-variables.svg`) and this folder. `tyojono.md` not edited (coordinator waives the Varattu row).
+
+- Reviews: round 1 science PASS, pedagogy FAIL, visual FAIL (`*-round1.md`). Fixes: both figures redrawn vertically with larger type, ex5 has one dependent variable, sol-ex4 and sol-ex3 wording, fig-flow alt text and placement (a tall figure beside the objectives left a large gap; it now stands above them). Round 2 (`science-review.md`, `pedagogy-review.md`, `visual-editorial-review.md`): science PASS, pedagogy PASS; visual round 2 found Figure 2's last line cut off, fixed by a two-line label; round 3 visual review recorded in `visual-editorial-review.md`.
+- Checks: `jaksot.py` OK; `test_jaksot.py` OK; `test_notation.py` OK; `check_layout.py` OK at 360, 390, 768, 1024, 1280, 1920 (en, fi-easy and the plain page). Screenshots `after-390-NN.png`, `after-1280-NN.png` (no "before": the page is new).
+- Sources: no outside source was reachable or needed. No constant from a table is used; every number is example data written for the course and the page says so. The only formula, P = kAΔT/d, is the one of lesson 2. The 12 project questions and smallest first versions come from the Mission Projects page and the blueprint section 4.
+- Open minor points from the reviewers, not changed: scope counting is cooling-shaped (no count for simulation projects such as A3, B2, D2, D3); the over-ambitious example is three sentences, not one full proposal; the pass criterion of the example tests spread only; "milestone" and "feasible" are lightly used.
+- Images: drawn in the site palette; no NASA/ESA image, names, logos, promises or data collection. The proposal is written in the student's notebook or the school's own tool.
