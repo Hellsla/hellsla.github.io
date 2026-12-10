@@ -321,6 +321,37 @@
       "answer": 1020,
       "unit": "MeV",
       "tolerance": 0.05
+    },
+    {
+      "id": "fy8-10-L2-10",
+      "level": 2,
+      "text": "Hehkulamppu, jonka teho on $60\\,\\text{W}$, palaa yhtäjaksoisesti vuoden. Massa-energia-ekvivalenssin mukaan käytetyn energian voi ilmoittaa massana, $m = E/c^2$. Arvioi ensin päässä, minkä suuruusluokan massaa vuoden aikana käytetty energia vastaa kilogrammoina.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-8}\\,\\text{kg}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-11}\\,\\text{kg}$",
+          "feedback": "Tämä syntyy, kun vuosi sijoitetaan tunteina, $8760\\,\\text{h}$, mutta energiaksi lasketaan $P t$ yksiköllä $\\text{W h}$ jouleina: $E = 5{,}3\\cdot10^{5}$ ja $m = 5{,}8\\cdot10^{-12}\\,\\text{kg}$. Jouleihin tarvitaan aika sekunteina, $3{,}15\\cdot10^{7}\\,\\text{s}$."
+        },
+        {
+          "text": "$10^{-8}\\,\\text{kg}$",
+          "feedback": "Oikein: $E = Pt = 1{,}9\\cdot10^{9}\\,\\text{J}$ ja $m = E/c^2 = 2{,}1\\cdot10^{-8}\\,\\text{kg}$. Kerroin 2,1 on alle $3$, joten suuruusluokka on $10^{-8}\\,\\text{kg}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{1}\\,\\text{kg}$",
+          "feedback": "Tässä $c$ on jäänyt ilman neliötä: $m = E/c = 6{,}3$, ja yksikkö olisi $\\text{kg m/s}$, ei $\\text{kg}$. Massa-energia-ekvivalenssi on $E = mc^2$, joten $m = E/c^2$."
+        },
+        {
+          "text": "$10^{26}\\,\\text{kg}$",
+          "feedback": "Tässä energia on kerrottu $c^2$:lla jakamisen sijaan: $m = Ec^2 = 1{,}7\\cdot10^{26}$. Kaavasta $E = mc^2$ massa ratkeaa jakamalla, $m = E/c^2$."
+        }
+      ]
     }
   ],
   "level3": [

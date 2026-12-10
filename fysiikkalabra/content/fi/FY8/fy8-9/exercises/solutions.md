@@ -460,3 +460,44 @@ $$. Kohdan c) perusteella biologinen poistuminen pienentää kehon jodi-131-akti
 
 **Järkevyys:** Tunnissa jäljelle jää $\left(\tfrac{1}{2}\right)^{1/5{,}0} \approx 0{,}871$ ytimistä (noin $13\,\%$ hajoaa), joten viidessä tunnissa jäljelle jää $0{,}871^{5} \approx 0{,}50$ eli puolet. Se täsmää luetun puoliintumisajan kanssa.
 
+
+## fy8-9-L2-11
+**Kysytty:** K-40:n aktiivisuuden $A$ suuruusluokka kehossa becquereleinä.
+**Periaate:** Aktiivisuus on hajoamisten lukumäärä sekunnissa, $A = \lambda N$, jossa $N$ on radioaktiivisten ytimien lukumäärä ja $\lambda = \ln 2/T_{1/2}$ on hajoamisvakio. Ytimien lukumäärä saadaan massasta ja moolimassasta.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Kaliumin massa $m = 140\,\text{g}$ (annettu; järkevä väli $100\ldots180\,\text{g}$). K-40:n osuus $0{,}0117\,\% = 1{,}17\cdot10^{-4}$ ja puoliintumisaika $T_{1/2} = 1{,}25\cdot10^{9}\,\text{a}$ (annettu). Moolimassa $M = 39{,}1\,\text{g/mol}$ (annettu), Avogadron vakio $N_\text{A} = 6{,}022\cdot10^{23}\,\text{mol}^{-1}$ (MAFY). Yksikkömuunnos $1\,\text{a} = 3{,}156\cdot10^{7}\,\text{s}$, joten $T_{1/2} = 3{,}95\cdot10^{16}\,\text{s}$.
+
+**Kaava symbolein.** $N = 1{,}17\cdot10^{-4} \cdot \dfrac{m}{M}\,N_\text{A}$, $\lambda = \dfrac{\ln 2}{T_{1/2}}$ ja $A = \lambda N$.
+
+**Arvio päässä.** $$\begin{aligned}
+N &\approx 3{,}6 \cdot 6\cdot10^{23} \cdot 10^{-4} \\
+&\approx 2\cdot10^{20} \\
+\lambda &\approx \dfrac{0{,}7}{4\cdot10^{16}\,\text{s}} \\
+&\approx 2\cdot10^{-17}\,\text{s}^{-1} \\
+A &\approx 2\cdot10^{20} \cdot 2\cdot10^{-17}\,\text{s}^{-1} \\
+&= 4\cdot10^{3}\,\text{Bq}
+\end{aligned}$$
+
+Siis noin $10^{4}\,\text{Bq}$.
+
+**Tarkempi lasku.** $$\begin{aligned}
+N &= 1{,}17\cdot10^{-4} \cdot \dfrac{m}{M}\,N_\text{A} \\
+&= 1{,}17\cdot10^{-4} \\
+&\cdot \dfrac{140\,\text{g}}{39{,}1\,\text{g/mol}} \\
+&\cdot 6{,}022\cdot10^{23}\,\text{mol}^{-1} \\
+&= 2{,}52\cdot10^{20} \\
+\lambda &= \dfrac{\ln 2}{T_{1/2}} \\
+&= \dfrac{0{,}693}{3{,}95\cdot10^{16}\,\text{s}} \\
+&= 1{,}76\cdot10^{-17}\,\text{s}^{-1} \\
+A &= \lambda N \\
+&= 1{,}76\cdot10^{-17}\,\text{s}^{-1} \\
+&\cdot 2{,}52\cdot10^{20} \\
+&= 4{,}4\cdot10^{3}\,\text{Bq}
+\end{aligned}$$
+
+Kerroin 4,4 on yli $3$, joten suuruusluokka on $10^{4}\,\text{Bq}$.
+
+**Vastaus:** $10^{4}\,\text{Bq}$. Perustelu: $A = \lambda N$ ja $\lambda = \ln 2/T_{1/2}$.
+
+**Järkevyys:** Kaliumin massalla $100\ldots180\,\text{g}$ aktiivisuus on $3{,}2\cdot10^{3}\ldots5{,}7\cdot10^{3}\,\text{Bq}$, aina sama suuruusluokka $10^{4}\,\text{Bq}$. Tulos on samaa luokkaa kuin kirjallisuudessa ihmisen kehon K-40-aktiivisuudeksi annettu noin $4\,\text{kBq}$. Vaikka puoliintumisaika on pitkä, ytimiä on niin paljon, että kehossa tapahtuu noin neljä tuhatta hajoamista sekunnissa.

@@ -1,0 +1,1072 @@
+{
+ "file": "transatlantic-lesson-5.html",
+ "nav": "Lesson 5",
+ "title": "Lesson 5 · Engineering Toolkit",
+ "lead": "How do engineers turn ideas into working systems? Choose one small build, wire it, test it and fix what fails.",
+ "blocks": [
+  {
+   "type": "teksti",
+   "id": "question",
+   "title": "Essential question",
+   "text": [
+    "How do engineers turn ideas into working systems?"
+   ],
+   "class": "jk-why"
+  },
+  {
+   "type": "kuva",
+   "id": "fig-system",
+   "file": "engineering-system.svg",
+   "alt": "A row of three boxes joined by arrows: a sensor (input) measures, a program (process) decides, and an LED or a log (output) acts. A dashed arrow runs from the output back to the start with the words test, find the fault, fix.",
+   "caption": "Figure 1. Every build today has the same three parts, and engineers go round the dashed loop until it works. The schematic is drawn for this course.",
+   "size": "small"
+  },
+  {
+   "type": "lista",
+   "id": "objectives",
+   "title": "Learning objectives",
+   "items": [
+    "name the input, the process and the output of a simple system and draw them as a block diagram;",
+    "build one small system (a temperature logger, a light-activated switch or a paper data-logging sheet) and test it;",
+    "use Ohm's law and the voltage divider to predict a voltage, and the reading to check it;",
+    "find a fault by changing one thing at a time, and report it in English."
+   ],
+   "lead": "By the end of this lesson you can:"
+  },
+  {
+   "type": "kappale",
+   "id": "question-2",
+   "text": "Today you choose one of three starter builds and make it work. The lesson takes $75\\,\\text{min}$: $15\\,\\text{min}$ of input (this part of the page), then $50\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. You are not expected to master every tool: the build is the same kind of system as the ones in your Mission Project, and one working build is enough. The build, the test and the challenge are in the next parts of this page."
+  },
+  {
+   "type": "lista",
+   "id": "activities",
+   "title": "Today's activities",
+   "items": [
+    "Read what a system is, and how a sensor voltage becomes a number the program can use ($7\\,\\text{min}$).",
+    "Read the three builds, choose one with your team and read its page ($5\\,\\text{min}$).",
+    "Write your prediction of what your system will do ($3\\,\\text{min}$)."
+   ],
+   "class": "jk-phases",
+   "list_class": "jk-strip",
+   "lead": "Input · $15\\,\\text{min}$. Your task for this part: choose one build and predict what it will do.",
+   "ordered": true
+  },
+  {
+   "type": "lista",
+   "id": "concepts",
+   "title": "Key concepts",
+   "items": [
+    "A system has an input (a sensor), a process (a program) and an output (an LED, a number, a log).",
+    "A sensor changes a physical quantity, such as light or temperature, into a voltage.",
+    "A board reads a voltage as a whole number, one of $1024$ steps from $0$ to $1023$.",
+    "A fixed resistor and a sensor in series form a voltage divider: the voltage between them follows the sensor.",
+    "To find a fault, change one thing at a time and test again."
+   ],
+   "open": false,
+   "lead": "Five ideas carry the lesson."
+  },
+  {
+   "type": "taulukko",
+   "id": "vocabulary",
+   "title": "Key vocabulary",
+   "caption": "Key words of the lesson with a meaning and an example sentence",
+   "head": [
+    "Word",
+    "What it means",
+    "Example"
+   ],
+   "rows": [
+    [
+     "sensor",
+     "a part that changes a physical quantity into an electrical signal",
+     "A light sensor gives a lower resistance in bright light."
+    ],
+    [
+     "microcontroller",
+     "a small computer on one chip that reads inputs and controls outputs",
+     "The board runs your program again and again."
+    ],
+    [
+     "program",
+     "a list of instructions the microcontroller follows",
+     "The program turns the LED on when it is dark."
+    ],
+    [
+     "voltage",
+     "the electrical push between two points, in volts ($\\text{V}$)",
+     "The pin reads the voltage between A0 and ground."
+    ],
+    [
+     "resistor",
+     "a part that limits the current",
+     "A resistor protects the LED."
+    ],
+    [
+     "reading",
+     "the whole number, from $0$ to $1023$, that the board gives for a voltage",
+     "The reading is $512$ at about $2.5\\,\\text{V}$."
+    ],
+    [
+     "threshold",
+     "the value where the program changes its decision",
+     "The LED turns on below the threshold."
+    ],
+    [
+     "stuck",
+     "not changing although the input changes",
+     "The reading is stuck at $1023$ in light and in the dark."
+    ],
+    [
+     "data logging",
+     "measuring and saving values again and again",
+     "The logger writes one temperature every $10\\,\\text{s}$."
+    ],
+    [
+     "prototype",
+     "a first working version that you test and improve",
+     "Your build today is a prototype."
+    ],
+    [
+     "debugging",
+     "finding and fixing the cause of a fault",
+     "Debugging means changing one thing at a time."
+    ]
+   ],
+   "open": false
+  },
+  {
+   "type": "teksti",
+   "id": "system",
+   "title": "Input, process, output",
+   "text": [
+    "Look at Figure 1. A sensor measures something in the world. The program decides what to do with the number. The output shows the result: an LED, a number on a screen, a line in a log. A thermostat, a car's parking sensor and a satellite's camera all follow this pattern, and so does every Mission Project.",
+    "Engineers do not build the whole system at once. They build the smallest version that works, test it and fix what fails. The dashed arrow in Figure 1 is that loop. Today you go round it more than once."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "divider",
+   "title": "From a sensor to a voltage",
+   "text": [
+    "Many sensors are resistors whose resistance changes. Your board cannot measure resistance, only voltage. So you place the sensor and a fixed resistor in a row and connect them to the supply. The voltage between them depends on the sensor, and the board reads it.",
+    "For two resistors $R_1$ and $R_2$ in series on a supply of voltage $U$, the voltage across $R_2$ is the following. Here $R_1$ is the one connected to the supply and $R_2$ the one connected to ground."
+   ]
+  },
+  {
+   "type": "kappale",
+   "id": "divider-f",
+   "text": "$$U_\\text{out}=U\\,\\frac{R_2}{R_1+R_2}$$"
+  },
+  {
+   "type": "kappale",
+   "id": "divider-2",
+   "text": "If $R_2$ is much larger than $R_1$, the output is close to $U$. If $R_2$ is much smaller, it is close to $0\\,\\text{V}$. This is Ohm's law, $U=RI$, applied to two resistors that carry the same current."
+  },
+  {
+   "type": "teksti",
+   "id": "number",
+   "title": "From a voltage to a number",
+   "text": [
+    "The board has a converter that turns the voltage into a whole number. On a board with a $5\\,\\text{V}$ reference and a 10-bit converter, $0\\,\\text{V}$ gives $0$ and $5\\,\\text{V}$ gives $1023$. Your teacher tells you whether your board works this way. The reading is then proportional to the voltage, and the program can compare it with a threshold."
+   ]
+  },
+  {
+   "type": "kappale",
+   "id": "number-f",
+   "text": "$$\\text{reading}=\\frac{U}{U_\\text{ref}}\\cdot 1023$$"
+  },
+  {
+   "type": "kappale",
+   "id": "number-2",
+   "text": "Here $U$ is the voltage at the pin and $U_\\text{ref}$ the reference voltage. One step is $U_\\text{ref}/1023$. With $U_\\text{ref}=5.00\\,\\text{V}$ this is $4.89\\,\\text{mV}$, so the reading cannot show a smaller change than that."
+  },
+  {
+   "type": "taulukko",
+   "id": "builds",
+   "title": "Choose one build",
+   "caption": "The three starter builds compared",
+   "head": [
+    "",
+    "A · Temperature logger",
+    "B · Light-activated switch",
+    "C · Paper logging sheet"
+   ],
+   "rows": [
+    [
+     "What it does",
+     "Reads a temperature every $10\\,\\text{s}$ and shows it as a number.",
+     "Turns an LED on when the light level falls below a threshold.",
+     "Uses a table of readings and a rule by hand, with no hardware."
+    ],
+    [
+     "Input",
+     "a temperature sensor",
+     "a light sensor and a fixed resistor",
+     "given readings"
+    ],
+    [
+     "Output",
+     "numbers on the screen",
+     "an LED",
+     "a table and a decision"
+    ],
+    [
+     "You need",
+     "a board, a sensor, wires, a computer",
+     "a board, a light sensor, a fixed resistor, an LED, a resistor, wires",
+     "paper or a spreadsheet"
+    ]
+   ],
+   "lead": "Pick the one that fits the equipment your teacher gives your team. Build C teaches the same ideas, so nobody is left without a build."
+  },
+  {
+   "type": "taulukko",
+   "id": "language",
+   "title": "English for building and fixing",
+   "caption": "Sentence frames for describing a system, reporting a fault and justifying a fix",
+   "head": [
+    "Purpose",
+    "Frame",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Describe a system",
+     "When [input], the [system] [output].",
+     "When it gets dark, the switch turns the LED on."
+    ],
+    [
+     "Report a fault",
+     "I expected [A] but I got [B]. I checked [C].",
+     "I expected a reading near $500$ but I got $1023$. I checked the wire to A0."
+    ],
+    [
+     "Justify a fix",
+     "I changed [one thing] because [reason]. Now [result].",
+     "I changed the threshold because the LED flickered. Now it changes once."
+    ]
+   ],
+   "open": false,
+   "lead": "Use these frames in your test log and your Mission Log entry."
+  },
+  {
+   "type": "lista",
+   "id": "work-activities",
+   "title": "Today's activities, part 2: work",
+   "items": [
+    "Read the safety rules and collect the parts for your build ($4\\,\\text{min}$).",
+    "Build it, following the steps and the picture of your build ($22\\,\\text{min}$).",
+    "Test it and use the checklist when it does not work. Write each test and fix in the test log ($19\\,\\text{min}$).",
+    "Write what the result shows and how sure you are ($5\\,\\text{min}$)."
+   ],
+   "class": "jk-phases",
+   "list_class": "jk-strip",
+   "lead": "Work · $50\\,\\text{min}$. Your task for this part: get your build to pass its test.",
+   "ordered": true
+  },
+  {
+   "type": "teksti",
+   "id": "predict",
+   "title": "Predict first",
+   "text": [
+    "Before you build, write one sentence in your notebook: “I predict that when [input], my system will [output], because [reason].” For build A the input is a warm fingertip on the sensor. For build B it is a hand over the light sensor. For build C it is a cloud in the example data. A wrong prediction that you can explain is good engineering."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "equipment",
+   "title": "What you need",
+   "items": [
+    "The parts of your build. Your teacher tells you which board and parts your group has.",
+    "A computer with the software for your board, and a USB cable.",
+    "A notebook for the test log and the table of the build.",
+    "Build C only: paper or a spreadsheet."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "safety",
+   "title": "Safety first",
+   "items": [
+    "Use only the supply your teacher gives: USB or batteries, at most $5\\,\\text{V}$. Never use the mains or any other power source.",
+    "Disconnect the power before you change a wire. Connect it again only when your partner has checked the wiring against the picture.",
+    "Check the pin order of every part before you connect power. A part with its supply and ground swapped can get hot. If a part feels warm, unplug it and tell your teacher.",
+    "No soldering and no heating in this lesson. Warm the temperature sensor with a finger only.",
+    "An LED always has a resistor in series.",
+    "Follow the safety rules of your school. If you are not sure, ask your teacher before you start."
+   ],
+   "lead": "Read this before you connect anything."
+  },
+  {
+   "type": "teksti",
+   "id": "build-a",
+   "title": "Build A · Temperature logger",
+   "text": [
+    "The sensor changes its output voltage with temperature. In the example sensor of this lesson the voltage is $500\\,\\text{mV}$ at $0\\,{}^\\circ\\text{C}$ and rises by $10\\,\\text{mV}$ for every $1\\,{}^\\circ\\text{C}$. Check the numbers in the data sheet that comes with your sensor: other sensors differ. The program reads the pin, turns the number into a voltage and then into a temperature."
+   ]
+  },
+  {
+   "type": "kuva",
+   "id": "fig-wiring-a",
+   "file": "temperature-sensor-wiring.svg",
+   "alt": "A board on the left has three pins marked 5 volts, A0 and GND. Three straight wires, labelled power, signal and ground, lead to the three legs of a sensor on the right, marked plus V, out and GND.",
+   "caption": "Figure 2. Wiring for build A (schematic). Pin order differs between sensors: check your own before you connect power.",
+   "size": "small"
+  },
+  {
+   "type": "lista",
+   "id": "a-steps",
+   "title": "Build A, step by step",
+   "items": [
+    "With the power off, connect the supply leg of the sensor to the $5\\,\\text{V}$ pin, the output leg to A0 and the ground leg to GND (Figure 2).",
+    "Type the program below, choose your board and port in the software and upload it.",
+    "Open the serial monitor. One temperature in ${}^\\circ\\text{C}$ appears every $10\\,\\text{s}$.",
+    "Write the first three values in your test log. Warm the sensor with a fingertip for $30\\,\\text{s}$ and watch the values rise. Let go and watch them fall."
+   ],
+   "ordered": true
+  },
+  {
+   "type": "kappale",
+   "id": "a-code",
+   "text": "$$\\begin{aligned}&\\texttt{void setup() \\{}\\\\&\\quad\\texttt{Serial.begin(9600);}\\\\&\\texttt{\\}}\\\\&\\texttt{void loop() \\{}\\\\&\\quad\\texttt{int raw = analogRead(A0);}\\\\&\\quad\\texttt{float v = raw*5.0/1023.0;}\\\\&\\quad\\texttt{float t = (v-0.5)*100;}\\\\&\\quad\\texttt{Serial.println(t);}\\\\&\\quad\\texttt{delay(10000);}\\\\&\\texttt{\\}}\\end{aligned}$$"
+  },
+  {
+   "type": "kappale",
+   "id": "a-code-2",
+   "text": "The line with $\\texttt{(v-0.5)}$ removes the $500\\,\\text{mV}$ offset, and the factor $100$ turns $10\\,\\text{mV}$ per ${}^\\circ\\text{C}$ into degrees. The function $\\texttt{delay}$ waits $10\\,000\\,\\text{ms}$. If your board is not a $5\\,\\text{V}$ board, your teacher gives you the right numbers for the second and third line."
+  },
+  {
+   "type": "teksti",
+   "id": "build-b",
+   "title": "Build B · Light-activated switch",
+   "text": [
+    "The light sensor is a resistor whose resistance falls in bright light. With the fixed resistor it forms the divider of Figure 3, so the voltage at A0 is high in light and low in the dark. The program compares the reading with a threshold and switches the LED on when the reading is below it, so the LED works as a night light."
+   ]
+  },
+  {
+   "type": "kuva",
+   "id": "fig-wiring-b",
+   "file": "light-switch-wiring.svg",
+   "alt": "A schematic with two branches. Left: the 5 volt rail, the light sensor, a junction connected to A0, a fixed resistor and ground in a row. Right: pin 9, a resistor, an LED and ground in a row.",
+   "caption": "Figure 3. Wiring for build B (schematic). The LED has a short leg and a long leg: the long leg is the one towards pin 9, through the resistor.",
+   "size": "medium"
+  },
+  {
+   "type": "lista",
+   "id": "b-steps",
+   "title": "Build B, step by step",
+   "items": [
+    "With the power off, build the left branch of Figure 3: the light sensor from $5\\,\\text{V}$ to A0 and the fixed resistor from A0 to GND.",
+    "Build the right branch: pin 9 through the resistor to the long leg of the LED, and the short leg to GND.",
+    "Type the program below and upload it. Cover the sensor with your hand and uncover it.",
+    "If the LED does not follow the light, add one line that prints the reading, find the reading in light and in the dark and set the threshold between them."
+   ],
+   "ordered": true
+  },
+  {
+   "type": "kappale",
+   "id": "b-code",
+   "text": "$$\\begin{aligned}&\\texttt{const int led = 9;}\\\\&\\texttt{const int threshold = 400;}\\\\&\\texttt{void setup() \\{}\\\\&\\quad\\texttt{pinMode(led, OUTPUT);}\\\\&\\texttt{\\}}\\\\&\\texttt{void loop() \\{}\\\\&\\quad\\texttt{int light = analogRead(A0);}\\\\&\\quad\\texttt{if (light \\textless\\ threshold) \\{}\\\\&\\quad\\quad\\texttt{digitalWrite(led, HIGH);}\\\\&\\quad\\texttt{\\} else \\{}\\\\&\\quad\\quad\\texttt{digitalWrite(led, LOW);}\\\\&\\quad\\texttt{\\}}\\\\&\\quad\\texttt{delay(100);}\\\\&\\texttt{\\}}\\end{aligned}$$"
+  },
+  {
+   "type": "kappale",
+   "id": "b-code-2",
+   "text": "The number $400$ is a first guess, not a rule. It matches a voltage of about $1.96\\,\\text{V}$; exercise 4 uses $2.5\\,\\text{V}$, which is a reading of about $512$. The right threshold depends on your sensor, your resistor and your room, so you find it by measuring: this is the tuning that engineers do for every sensor."
+  },
+  {
+   "type": "teksti",
+   "id": "build-c",
+   "title": "Build C · Paper logging sheet",
+   "text": [
+    "A switch like build B writes down what it measures and what it decides. You do the same by hand. The table has the readings of a light sensor, once an hour, on a scale from $0$ to $1023$. The switch rule is: “If the reading is below the threshold, the light is on.” These are example values made up for practice."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "c-data",
+   "title": "Example readings for build C",
+   "caption": "Empty table for the decisions of two thresholds on twelve example readings",
+   "head": [
+    "Time",
+    "Reading",
+    "Light on? (limit 400)",
+    "Light on? (limit 300)"
+   ],
+   "rows": [
+    [
+     "$14{:}00$",
+     "$820$",
+     "",
+     ""
+    ],
+    [
+     "$15{:}00$",
+     "$390$",
+     "",
+     ""
+    ],
+    [
+     "$16{:}00$",
+     "$760$",
+     "",
+     ""
+    ],
+    [
+     "$17{:}00$",
+     "$520$",
+     "",
+     ""
+    ],
+    [
+     "$18{:}00$",
+     "$410$",
+     "",
+     ""
+    ],
+    [
+     "$19{:}00$",
+     "$350$",
+     "",
+     ""
+    ],
+    [
+     "$20{:}00$",
+     "$120$",
+     "",
+     ""
+    ],
+    [
+     "$21{:}00$",
+     "$80$",
+     "",
+     ""
+    ],
+    [
+     "$22{:}00$",
+     "$70$",
+     "",
+     ""
+    ],
+    [
+     "$23{:}00$",
+     "$75$",
+     "",
+     ""
+    ],
+    [
+     "$00{:}00$",
+     "$70$",
+     "",
+     ""
+    ],
+    [
+     "$01{:}00$",
+     "$65$",
+     "",
+     ""
+    ]
+   ],
+   "note": "The readings are made-up example values. A cloud passes at $15{:}00$.",
+   "lead": "Copy the table into your notebook or a spreadsheet and fill the last two columns."
+  },
+  {
+   "type": "lista",
+   "id": "c-steps",
+   "title": "Build C, step by step",
+   "items": [
+    "Apply the rule with the threshold $400$ to every reading and write yes or no. Count how many times the light switches on or off.",
+    "Do the same with the threshold $300$. Compare the two counts.",
+    "A street light that switches on and off a few times in one afternoon is a fault. Decide which threshold is better and write one sentence that justifies it with the frame “I chose … because … Now …”.",
+    "Draw the block diagram of this system: input, process, output."
+   ],
+   "ordered": true
+  },
+  {
+   "type": "taulukko",
+   "id": "troubleshoot",
+   "title": "Troubleshooting checklist",
+   "caption": "Symptom, likely cause and check for the builds",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to check"
+   ],
+   "rows": [
+    [
+     "Nothing happens, no light on the board",
+     "No power",
+     "Try another cable or port. Check that the board is the one selected in the software."
+    ],
+    [
+     "The upload fails",
+     "Wrong board or port selected",
+     "Choose your board and port again, then upload."
+    ],
+    [
+     "The reading is stuck at $0$ or $1023$",
+     "A leg is not connected, or it goes straight to $5\\,\\text{V}$ or GND. In build B a fixed resistor with no wire to GND gives $1023$.",
+     "Follow each wire from the pin to the leg. In build B check the wire from the fixed resistor to GND."
+    ],
+    [
+     "The reading jumps about",
+     "A loose wire at A0",
+     "Press every wire at A0 into its hole."
+    ],
+    [
+     "The LED never lights",
+     "The LED is the wrong way round, or the threshold is wrong",
+     "Turn the LED round. Print the reading and compare it with the threshold."
+    ],
+    [
+     "A part feels warm (build A: the sensor)",
+     "Supply and ground may be swapped",
+     "Unplug at once, tell your teacher and check the pin order."
+    ]
+   ],
+   "open": false,
+   "lead": "Change one thing, test again, and write it in the log. If you change two things, you do not know which one helped."
+  },
+  {
+   "type": "taulukko",
+   "id": "testlog",
+   "title": "Test log",
+   "caption": "Empty test log of five tests",
+   "head": [
+    "Test",
+    "What I did",
+    "What I expected",
+    "What I got",
+    "What I changed"
+   ],
+   "rows": [
+    [
+     "$1$",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "$2$",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "$3$",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "$4$",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "$5$",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "open": false,
+   "lead": "Copy the table into your notebook. One row for each time you test."
+  },
+  {
+   "type": "teksti",
+   "id": "read-result",
+   "title": "What does the result show?",
+   "text": [
+    "Write two or three sentences. Start with what worked, then the evidence from your log, then what you would improve. A frame: “My [build] [worked / did not work] because [evidence from the log]. The hardest fault was [fault], and I fixed it by [one change]. Next I would [improvement].”",
+    "Your build may fail at first and that is normal: a fault that you found and fixed is evidence of engineering, so report it."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "further",
+   "title": "Go further (optional)",
+   "items": [
+    "Build A: let the logger take a reading every $2\\,\\text{s}$ and draw a graph of one minute of warming and cooling. Does the curve look like the curves of Lesson 2?",
+    "Build B: add a second threshold so that the LED turns on below $350$ and off only above $450$. This stops flickering near the limit.",
+    "Build C: write the rule for the second threshold and test it on the table."
+   ],
+   "open": false,
+   "lead": "If you finish early, choose one."
+  },
+  {
+   "type": "teksti",
+   "id": "challenge",
+   "title": "Engineering challenge: pass the test",
+   "text": [
+    "Your build is a prototype. Now it must pass a test that a person other than you could repeat. You choose the test from the table, run it five times and record every try. Then you cause one fault on purpose, for example by moving one wire, and let your partner find it with the checklist. The aim is that you can show the system works and can fix it when it does not."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "challenge-criteria",
+   "title": "What a good test shows",
+   "caption": "Tests and pass criteria for the three builds",
+   "head": [
+    "Build",
+    "The test",
+    "Passes when"
+   ],
+   "rows": [
+    [
+     "A · Temperature logger",
+     "Warm the sensor with a fingertip for $30\\,\\text{s}$, then let go",
+     "The values rise, then fall, and nothing jumps by more than about $2\\,\\text{K}$ between two readings"
+    ],
+    [
+     "B · Light-activated switch",
+     "Cover and uncover the sensor, five times each",
+     "The LED is on every time it is covered and off every time it is uncovered"
+    ],
+    [
+     "C · Paper logging sheet",
+     "Give a partner the table and the rule",
+     "The partner gets the same decisions as you and the same count"
+    ]
+   ],
+   "open": false
+  },
+  {
+   "type": "lista",
+   "id": "challenge-steps",
+   "title": "How to do it",
+   "items": [
+    "Write the test and the pass criterion in your test log before you run it.",
+    "Run the test five times and write what you got each time.",
+    "Your partner moves one wire (or changes one number in the sheet) without telling you. Find the fault with the checklist and write what you checked, in order.",
+    "Write one sentence with the frame “I changed … because … Now …”."
+   ],
+   "lead": "The test is short. Take your time with the log.",
+   "ordered": true
+  },
+  {
+   "type": "teksti",
+   "id": "ex1",
+   "title": "Exercise 1 · Level 1",
+   "text": [
+    "A red LED needs a current of $10\\,\\text{mA}$. The supply voltage is $5.0\\,\\text{V}$ and the voltage across the LED is $2.0\\,\\text{V}$. How large must the resistor in series with the LED be? Which of the standard values $270\\,\\Omega$, $330\\,\\Omega$ and $470\\,\\Omega$ is the best choice, and what current does it give?"
+   ],
+   "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex1",
+   "summary": "Show solution to exercise 1",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: $U=5.0\\,\\text{V}$, $U_\\text{LED}=2.0\\,\\text{V}$, $I=10\\,\\text{mA}$. Asked: the resistance $R$ and the best standard value.",
+      "Principle: the resistor and the LED are in series, so they carry the same current, and the voltages across them add up to the supply voltage. The resistor takes the rest: $U_R=U-U_\\text{LED}$, and Ohm's law gives $R=U_R/I$. Conversion: $10\\,\\text{mA}=0.010\\,\\text{A}$."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}R&=\\frac{U-U_\\text{LED}}{I}\\\\&=\\frac{5.0\\,\\text{V}-2.0\\,\\text{V}}{0.010\\,\\text{A}}\\\\&=300\\,\\Omega\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "A resistor of exactly $300\\,\\Omega$ is not in the list. $270\\,\\Omega$ would give a current above $10\\,\\text{mA}$, so choose the larger one, $330\\,\\Omega$."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}I&=\\frac{U-U_\\text{LED}}{R}\\\\&=\\frac{3.0\\,\\text{V}}{330\\,\\Omega}\\\\&=9.1\\,\\text{mA}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: $R=300\\,\\Omega$; the best choice is $330\\,\\Omega$, which gives $9.1\\,\\text{mA}$, two significant figures as the data have. Check: the current is a little below the wanted $10\\,\\text{mA}$, so the LED is safe and only slightly dimmer."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex2",
+   "title": "Exercise 2 · Level 1",
+   "text": [
+    "The output voltage of a temperature sensor is $500\\,\\text{mV}$ at $0\\,{}^\\circ\\text{C}$ and rises by $10\\,\\text{mV}$ for every $1\\,{}^\\circ\\text{C}$. The output now measures $0.72\\,\\text{V}$. What is the temperature?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex2",
+   "summary": "Show solution to exercise 2",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: $U_0=0.500\\,\\text{V}$ at $0\\,{}^\\circ\\text{C}$, a slope of $0.010\\,\\text{V}$ per ${}^\\circ\\text{C}$, and $U=0.72\\,\\text{V}$. Asked: the temperature $\\vartheta$ in ${}^\\circ\\text{C}$.",
+      "Principle: the voltage rises in a straight line with temperature, so the part above the offset is proportional to the temperature. Units: $500\\,\\text{mV}=0.500\\,\\text{V}$ and $10\\,\\text{mV}=0.010\\,\\text{V}$."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\vartheta&=\\frac{U-U_0}{0.010\\,\\text{V}/{}^\\circ\\text{C}}\\\\&=\\frac{0.72\\,\\text{V}-0.500\\,\\text{V}}{0.010\\,\\text{V}/{}^\\circ\\text{C}}\\\\&=22\\,{}^\\circ\\text{C}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: $\\vartheta=22\\,{}^\\circ\\text{C}$, two significant figures as $0.72\\,\\text{V}$ has. Check: this is a normal room temperature, so the result is reasonable."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex3",
+   "title": "Exercise 3 · Level 2",
+   "text": [
+    "A board with a $5.00\\,\\text{V}$ reference and a 10-bit converter ($0$ to $1023$) is connected to the sensor of exercise 2. The reading is $160$. (a) What is the voltage at the pin and what is the temperature? (b) What is the smallest change of temperature that the reading can show?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex3",
+   "summary": "Show solution to exercise 3",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: $U_\\text{ref}=5.00\\,\\text{V}$, $1023$ steps, reading $160$, and the sensor of exercise 2. Asked: (a) $U$ and $\\vartheta$, (b) the temperature change of one step.",
+      "Principle: the reading is proportional to the voltage, $\\text{reading}=\\dfrac{U}{U_\\text{ref}}\\cdot 1023$, so $U=\\dfrac{\\text{reading}}{1023}\\,U_\\text{ref}$. Then the sensor line of exercise 2 gives the temperature. One step in the reading is $U_\\text{ref}/1023$ in voltage."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}U&=\\frac{160}{1023}\\cdot 5.00\\,\\text{V}\\\\&=0.782\\,\\text{V}\\\\\\vartheta&=\\frac{0.782\\,\\text{V}-0.500\\,\\text{V}}{0.010\\,\\text{V}/{}^\\circ\\text{C}}\\\\&=28.2\\,{}^\\circ\\text{C}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\Delta U&=\\frac{5.00\\,\\text{V}}{1023}\\\\&=4.89\\,\\text{mV}\\\\\\Delta\\vartheta&=\\frac{4.89\\,\\text{mV}}{10\\,\\text{mV}/{}^\\circ\\text{C}}\\\\&=0.49\\,\\text{K}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: (a) $U=0.782\\,\\text{V}$ and $\\vartheta=28.2\\,{}^\\circ\\text{C}$; (b) $0.49\\,\\text{K}$. The data have three significant figures and the slope of the sensor is taken as exact, so (a) has three; (b) is $0.489\\,\\text{K}$, shown as $0.49\\,\\text{K}$ because a resolution needs no more. A change of $1\\,{}^\\circ\\text{C}$ is a change of $1\\,\\text{K}$. Check: $28\\,{}^\\circ\\text{C}$ is a warm room or a sensor held in the hand, and a resolution of about half a degree is typical for a simple logger."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex4",
+   "title": "Exercise 4 · Level 2",
+   "text": [
+    "In build B the light sensor is connected to $5.0\\,\\text{V}$ and the fixed resistor of $10\\,\\text{k}\\Omega$ to ground. In bright light the sensor has a resistance of $2.0\\,\\text{k}\\Omega$ and in the dark $100\\,\\text{k}\\Omega$. Find the voltage at A0 in light and in the dark. The program turns the LED on when the voltage is below $2.5\\,\\text{V}$. In which case does the LED light?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex4",
+   "summary": "Show solution to exercise 4",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: $U=5.0\\,\\text{V}$, $R_2=10\\,\\text{k}\\Omega$ (to ground), $R_1=2.0\\,\\text{k}\\Omega$ in light and $100\\,\\text{k}\\Omega$ in the dark, threshold $2.5\\,\\text{V}$. Asked: $U_\\text{out}$ in both cases and the case where the LED lights.",
+      "Principle: the sensor ($R_1$) and the fixed resistor ($R_2$) are in series, so $U_\\text{out}=U\\,\\dfrac{R_2}{R_1+R_2}$. The kilohms in the ratio cancel, so no conversion is needed."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}U_\\text{light}&=5.0\\,\\text{V}\\cdot\\frac{10\\,\\text{k}\\Omega}{2.0\\,\\text{k}\\Omega+10\\,\\text{k}\\Omega}\\\\&=4.2\\,\\text{V}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}U_\\text{dark}&=5.0\\,\\text{V}\\cdot\\frac{10\\,\\text{k}\\Omega}{100\\,\\text{k}\\Omega+10\\,\\text{k}\\Omega}\\\\&=0.45\\,\\text{V}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: $4.2\\,\\text{V}$ in light and $0.45\\,\\text{V}$ in the dark, two significant figures as the data have. Only $0.45\\,\\text{V}$ is below $2.5\\,\\text{V}$, so the LED lights in the dark. Check: bright light gives a small $R_1$, so the voltage across $R_2$ is close to the supply voltage, and the dark gives a small voltage. The threshold lies between the two, as it should."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex5",
+   "title": "Exercise 5 · Level 3",
+   "text": [
+    "A logger stores each reading as $2\\,\\text{bytes}$ and each time stamp as $4\\,\\text{bytes}$, so $6\\,\\text{bytes}$ in all. The board has $2000\\,\\text{bytes}$ of memory free. (a) The logger takes a reading every $30\\,\\text{s}$ for $2\\,\\text{h}$, including the one at the start. Does it fit in the memory? (b) How long can it log with the readings $30\\,\\text{s}$ apart? (c) How long with the readings $2\\,\\text{min}$ apart? Which interval would you choose to log the temperature of a cup cooling for $20\\,\\text{min}$, and why?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex5",
+   "summary": "Show solution to exercise 5",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: $6\\,\\text{bytes}$ per reading, $2000\\,\\text{bytes}$ free, intervals $30\\,\\text{s}$ and $120\\,\\text{s}$, a log of $2\\,\\text{h}$. Asked: (a) whether it fits, (b) and (c) the longest time.",
+      "Principle: the memory divided by the size of one reading gives the number of readings, $N$. A log of $N$ readings has $N-1$ intervals, so its length is $(N-1)\\,\\Delta t$. Units: $2\\,\\text{h}=7200\\,\\text{s}$."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}N_a&=\\frac{7200\\,\\text{s}}{30\\,\\text{s}}+1=241\\\\M&=241\\cdot 6\\,\\text{bytes}\\\\&=1446\\,\\text{bytes}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}N_\\text{max}&=\\frac{2000\\,\\text{bytes}}{6\\,\\text{bytes}}\\approx 333\\\\t_{30}&=(333-1)\\cdot 30\\,\\text{s}\\\\&=9960\\,\\text{s}\\approx 2.8\\,\\text{h}\\\\t_{120}&=(333-1)\\cdot 120\\,\\text{s}\\\\&=39\\,840\\,\\text{s}\\approx 11\\,\\text{h}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: (a) $1446\\,\\text{bytes}$ is less than $2000\\,\\text{bytes}$, so it fits. (b) About $2.8\\,\\text{h}$. (c) About $11\\,\\text{h}$. The number of readings is a whole number, so it is rounded down. For a cup that cools in $20\\,\\text{min}$, the $30\\,\\text{s}$ interval gives $41$ readings, which is enough to see a curve, and a longer interval would give too few points. Check: a longer interval multiplies the time by the same factor, $4$, and $2.8\\,\\text{h}\\cdot 4\\approx 11\\,\\text{h}$."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex6",
+   "title": "Exercise 6 · Level 3",
+   "text": [
+    "A team builds the light switch of build B. The reading at A0 is $1023$ both in bright light and when the sensor is covered. The LED never lights. Name two faults that could cause this. Which one check do you do first, and what does it tell you? What do you do with the other check?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex6",
+   "summary": "Show solution to exercise 6",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: the reading is stuck at $1023$, which means the voltage at A0 is about $5\\,\\text{V}$ in every condition. Asked: two possible faults and the first check.",
+      "Principle: in a divider the voltage at A0 follows the sensor only if current flows through both resistors to ground. A stuck reading means that A0 is joined to the supply, or that the path to ground is broken."
+     ]
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Fault 1: the fixed resistor is not connected to GND. No current flows, so A0 sits at the supply voltage whatever the sensor does. Fault 2: A0 is wired straight to $5\\,\\text{V}$, or the sensor is short-circuited. Then A0 is at the supply voltage as well.",
+      "First check: follow the wire from the fixed resistor to GND and press it in. This is the likelier fault, and it is one change. Then cover the sensor again. If the reading drops, fault 1 was the cause and the divider works."
+     ]
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "The other check: if the reading is still $1023$, then, and only then, follow the wire from A0 to see whether it goes to the sensor and not to $5\\,\\text{V}$.",
+      "Change one thing at a time. If you moved both wires together and the reading changed, you would not know which one was wrong. Check: the LED stays off because the program lights it only when the reading is below the threshold, and $1023$ is above it, so the LED is not the fault."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "wrapup",
+   "title": "Wrap-up: Mission Log entry",
+   "items": [
+    "What did I build, and did it pass its test? Two sentences, with numbers and units.",
+    "What was the hardest fault, and how did I find it? One sentence with “because”.",
+    "What would I change, and which part of my Mission Project could use this system? One sentence."
+   ],
+   "lead": "$7\\,\\text{min}$. Write your entry in your notebook. Keep your test log and the block diagram with it. Nothing on this page saves or sends what you write. If there is time, show your build to a partner and ask one question.",
+   "ordered": true
+  },
+  {
+   "type": "lista",
+   "id": "exit",
+   "title": "Check yourself",
+   "items": [
+    "Name the input, the process and the output of build B.",
+    "A voltage divider has $R_1=10\\,\\text{k}\\Omega$ to the supply and $R_2=10\\,\\text{k}\\Omega$ to ground, on $5.0\\,\\text{V}$. What is the voltage between them?",
+    "Why do you change only one thing at a time when you look for a fault?"
+   ],
+   "lead": "Answer in your notebook in one sentence each, then open the answers ($3\\,\\text{min}$).",
+   "ordered": true
+  },
+  {
+   "type": "avattava",
+   "id": "sol-check",
+   "summary": "Show answers to the check questions",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "1. The input is the light sensor (with the fixed resistor), the process is the program that compares the reading with the threshold, and the output is the LED.",
+      "2. The two resistors are equal, so the voltage divides in half:"
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}U_\\text{out}&=U\\,\\frac{R_2}{R_1+R_2}\\\\&=5.0\\,\\text{V}\\cdot\\frac{10\\,\\text{k}\\Omega}{20\\,\\text{k}\\Omega}\\\\&=2.5\\,\\text{V}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "This is half of the supply, as it should be when the resistances are equal.",
+      "3. If you change two things and the fault goes away, you do not know which change fixed it. If the fault stays, you do not know whether one of the changes made something else worse. One change per test gives a clear cause."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "project",
+   "title": "How this lesson feeds your project",
+   "text": [
+    "The build is the first working part of a Mission Project. If your project needs a measurement, a switch or a log, such as a temperature in a habitat model or the light level in a satellite model, you have now done it once. Your test log and block diagram can go into your project documents, and a clear graph or photo can become a figure in your magazine article."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "next",
+   "title": "Next steps",
+   "text": [
+    "After this lesson you have seen the four missions, met your team and tried the toolkit. Lesson 6 is where you choose a Mission Project and write its proposal. Bring your block diagram and the question: what is the smallest version of my idea that I could build and test?"
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "sources",
+   "title": "Sources",
+   "text": [
+    "This lesson uses no outside data and cites no page. The sensor values and the example readings are for practice and are given in the text; for a real part, use the data sheet that comes with it. Ohm's law and the voltage divider are standard physics."
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "id": "start",
+   "title": "Start",
+   "blocks": [
+    "question",
+    {
+     "beside": [
+      "fig-system",
+      "objectives"
+     ]
+    },
+    "question-2",
+    "activities",
+    "concepts"
+   ]
+  },
+  {
+   "id": "learn",
+   "title": "Learn",
+   "blocks": [
+    "vocabulary",
+    "system",
+    "divider",
+    "divider-f",
+    "divider-2",
+    "number",
+    "number-f",
+    "number-2",
+    "builds",
+    "language"
+   ]
+  },
+  {
+   "id": "investigate",
+   "title": "Investigate",
+   "blocks": [
+    "work-activities",
+    "predict",
+    [
+     "equipment",
+     "safety"
+    ],
+    "build-a",
+    "fig-wiring-a",
+    "a-steps",
+    "a-code",
+    "a-code-2",
+    "build-b",
+    "fig-wiring-b",
+    "b-steps",
+    "b-code",
+    "b-code-2",
+    "build-c",
+    "c-data",
+    "c-steps",
+    "troubleshoot",
+    "testlog",
+    "read-result",
+    "further"
+   ]
+  },
+  {
+   "id": "challenge",
+   "title": "Challenge",
+   "blocks": [
+    "challenge",
+    "challenge-criteria",
+    "challenge-steps"
+   ]
+  },
+  {
+   "id": "exercises",
+   "title": "Exercises",
+   "blocks": [
+    {
+     "task": [
+      "ex1",
+      "sol-ex1"
+     ]
+    },
+    {
+     "task": [
+      "ex2",
+      "sol-ex2"
+     ]
+    },
+    {
+     "task": [
+      "ex3",
+      "sol-ex3"
+     ]
+    },
+    {
+     "task": [
+      "ex4",
+      "sol-ex4"
+     ]
+    },
+    {
+     "task": [
+      "ex5",
+      "sol-ex5"
+     ]
+    },
+    {
+     "task": [
+      "ex6",
+      "sol-ex6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrap-up",
+   "title": "Wrap-up",
+   "blocks": [
+    "wrapup",
+    "exit",
+    "sol-check",
+    "project",
+    "next",
+    "sources"
+   ]
+  }
+ ]
+}

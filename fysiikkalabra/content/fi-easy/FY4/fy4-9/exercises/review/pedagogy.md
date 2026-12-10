@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 84dec66598eb69d3
-
+CONTENT-HASH: 330335b9ff1504e3
+SCOPE: delta added-exercise from 84dec66598eb69d3 base 59cea5741c08
 ## Blocking
-None.
-
 ## Polish
-1. solutions.md dummy task, Kaava — $\Delta t_\text{e}$ appears first in Kaava as "pysähtymisaika $25\,\text{ms}$" and is not tied to the task text; add "(kohdan c jäykkä este)".
-2. Same Kaava — "$I = \Delta t \cdot \Sigma F$" uses ΣF for the sum of graph points while ΣF is the net force elsewhere; use $\Sigma F_i$ or "sisäpisteiden summa".
-3. Carried polish from round 1 (satunnaisvirhe, raajat) unchanged.
-
+- solutions.md fy4-9-L2-10, Järkevyys — the list of ranges is dense; fine, but the "F = mv" reason (310 N, 10^2) maps to no choice; acceptable since the reason has its own feedback.
 ## Checked
-- Round 2 fix verified: the stopping time of the rigid obstacle is now $\Delta t_\text{e} = 25\,\text{ms}$, distinct from the graph step $\Delta t = 10\,\text{ms}$; the 25 ms is given in task part c.
-- Kaava, Sijoitus (c) and the Järkevyys agree; $F_\text{ka} = 981/0{,}025 = 39\,240\,\text{N}$ correct.
-- No number, answer or id changed.
-- Captures: none opened (text-only delta).
+- Earlier blocking fixed: choice 10^3 now explained by Δt = 0,5 s (620 N), which really lands in 10^3.
+- v = 4,43 m/s, p = 310, F = 6,2·10^3 N -> 10^4; 62 N -> 10^2 and 6,2·10^4 N -> 10^5 verified.
+- Reason options target real misconceptions (F = mv, F = mg, time irrelevant); feedback repairs them with numbers (89 m/s², about 9 x weight).
+- Level 2 fits (two models chained), everyday context, no repeat of other L2 tasks; solution staged; Finnish fine.

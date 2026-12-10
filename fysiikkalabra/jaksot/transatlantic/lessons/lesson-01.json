@@ -1,0 +1,829 @@
+{
+  "file": "transatlantic-lesson-1.html",
+  "nav": "Lesson 1",
+  "title": "Lesson 1 · Welcome to the Space Camp",
+  "lead": "How can space science change life on Earth? Explore a timeline of space exploration, meet the course and write your first Mission Log entry.",
+  "blocks": [
+    {
+      "type": "teksti",
+      "id": "question",
+      "title": "Essential question",
+      "text": [
+        "How can space science change life on Earth?"
+      ],
+      "class": "jk-why"
+    },
+    {
+      "type": "kuva",
+      "id": "iss",
+      "file": "iss-sts134-wide.webp",
+      "width": 1041,
+      "height": 400,
+      "alt": "The International Space Station seen from above: a long horizontal truss with large brown solar panel wings on both sides, over white clouds and dark land on Earth.",
+      "caption": "Figure 1. The International Space Station. People from several countries live and work there, and you will meet it on the timeline.",
+      "credit": {
+        "text": "International Space Station photographed from Space Shuttle Endeavour (STS-134), 29 May 2011. Photo credit: NASA. Source: NASA, \"International Space Station\" (image article, 14 May 2015). Resized and cropped. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+        "url": "https://www.nasa.gov/image-article/international-space-station-18/"
+      },
+      "size": "small"
+    },
+    {
+      "type": "kappale",
+      "id": "question-2",
+      "text": "Today you start the Space Camp. You explore a timeline of space exploration, find out what you will do in the course, write a short introduction for your partners in the United States and choose a challenge that science and technology could help solve. The lesson takes $75\\,\\text{min}$: $25\\,\\text{min}$ of input (this part of the page), then $35\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The work is in the second part of this lesson page, under “Today’s activities, part 2”. The exercises at the end are for homework or extra time; they are not part of the $75\\,\\text{min}$."
+    },
+    {
+      "type": "lista",
+      "id": "activities",
+      "title": "Today’s activities",
+      "lead": "Input · $25\\,\\text{min}$. Your task for this part: choose the most important event on the timeline and say why.",
+      "items": [
+        "Explore the timeline and the three eras of space exploration, and press the buttons to compare them ($8\\,\\text{min}$).",
+        "Read how space science reaches everyday life ($4\\,\\text{min}$).",
+        "Read what you do in this course: four missions, a book, a magazine and a pitch ($8\\,\\text{min}$).",
+        "Choose the event on the timeline that you find most important. Write one sentence with the frame “I think [event] is the most important because [reason].” ($5\\,\\text{min}$)."
+      ],
+      "ordered": true,
+      "class": "jk-phases",
+      "list_class": "jk-strip"
+    },
+    {
+      "type": "lista",
+      "id": "objectives",
+      "title": "Learning objectives",
+      "lead": "By the end of this lesson you can:",
+      "items": [
+        "describe three eras of space exploration with the main event and the year of each;",
+        "give an example of how space science changes everyday life on Earth;",
+        "name the four missions, the book and the magazine of this course and say what you do in each;",
+        "turn a challenge into a question that a team could investigate;",
+        "introduce yourself in English in a few sentences."
+      ]
+    },
+    {
+      "type": "lista",
+      "id": "concepts",
+      "title": "Key concepts",
+      "lead": "Four ideas carry the lesson.",
+      "items": [
+        "Space exploration goes in eras: people on the Moon, stations and telescopes in orbit, and robots and rockets that return to the Moon and Mars.",
+        "Space science changes life on Earth through the data and technology it produces, for example weather satellites.",
+        "A challenge is a big problem. A research question is a small, testable question that helps with one part of it.",
+        "A claim needs evidence, and you say what kind of statement you read: a fact, a result or a plan."
+      ],
+      "open": false
+    },
+    {
+      "type": "taulukko",
+      "id": "vocabulary",
+      "title": "Key vocabulary",
+      "caption": "Key words of the lesson with a meaning and an example sentence",
+      "head": [
+        "Word",
+        "What it means",
+        "Example"
+      ],
+      "rows": [
+        [
+          "mission",
+          "a journey or task with a goal",
+          "The Apollo 11 mission landed people on the Moon."
+        ],
+        [
+          "crewed / uncrewed",
+          "with people on board / with no people on board",
+          "Artemis I was an uncrewed flight."
+        ],
+        [
+          "orbit",
+          "the path of an object around a planet, a moon or a star",
+          "The space station orbits Earth."
+        ],
+        [
+          "rover",
+          "a robot vehicle that drives on another world",
+          "A rover explores the ground of Mars."
+        ],
+        [
+          "challenge",
+          "a big problem that needs a solution",
+          "Clean water is a global challenge."
+        ],
+        [
+          "research question",
+          "a question that you can answer by measuring or comparing",
+          "How does foam thickness change cooling?"
+        ],
+        [
+          "evidence",
+          "facts or measurements that support a claim",
+          "A graph is evidence for a claim."
+        ],
+        [
+          "prototype",
+          "a first working model that you build to test an idea",
+          "A paper rover is a simple prototype."
+        ]
+      ],
+      "open": false
+    },
+    {
+      "type": "teksti",
+      "id": "timeline-intro",
+      "title": "A timeline of space exploration",
+      "text": [
+        "Space exploration did not start with one big step. It grew in steps, and every step used what the earlier ones had learned. The timeline shows seven events from 1969 to 2022. It is not drawn to scale: the gaps between the dots are equal, but the gaps between the years are not.",
+        "Each event is a kind of answer to the same question: what do we need to go there, and what can we learn when we arrive? Stories of travel to the Moon were written long before the first rocket flew. In the Book Club you read one of them."
+      ]
+    },
+    {
+      "type": "kuva",
+      "id": "fig-timeline",
+      "file": "space-timeline.svg",
+      "alt": "A vertical timeline with seven dots joined by a line. 1969, Apollo 11: first people land on the Moon. 1972, Apollo 17: last Apollo mission to land. 1990, Hubble: space telescope is launched. 1998, space station: first piece is launched. 2000, space station: people live there without a break. 2021, Ingenuity: first powered flight on Mars. 2022, Artemis I: uncrewed test flight to the Moon.",
+      "caption": "Figure 2. Seven events of space exploration. The years run downwards; the spacing is equal, not to scale. Sources: NASA (see Sources at the end of the page).",
+      "size": "small"
+    },
+    {
+      "type": "vertailu",
+      "id": "eras",
+      "title": "Three eras compared",
+      "lead": "Which era would you have liked to see? Compare them. The buttons show or hide an era.",
+      "head": [
+        "People on the Moon",
+        "Stations and telescopes",
+        "The Moon and Mars again"
+      ],
+      "rows": [
+        {
+          "label": "Years on the timeline",
+          "cells": [
+            "1969 to 1972",
+            "1990 to today",
+            "2021 and 2022"
+          ]
+        },
+        {
+          "label": "Where",
+          "cells": [
+            "The Moon",
+            "Earth orbit",
+            "The Moon and Mars"
+          ]
+        },
+        {
+          "label": "Main events",
+          "cells": [
+            "Apollo 11 landed on 20 July 1969. Apollo 17, in December 1972, was the last Apollo mission to land.",
+            "Hubble was launched on 24 April 1990. The first piece of the space station was launched in 1998.",
+            "Ingenuity made the first powered flight on another planet on 19 April 2021. Artemis I flew from 16 November to 11 December 2022."
+          ]
+        },
+        {
+          "label": "Who or what travelled",
+          "cells": [
+            "People",
+            "People: the station has had a crew without a break since November 2000, today usually seven people. A telescope with instruments.",
+            "A robot helicopter and an uncrewed spacecraft"
+          ]
+        },
+        {
+          "label": "A number to remember",
+          "cells": [
+            "Seven Apollo missions set out to land on the Moon between 1969 and 1972. Six landed.",
+            "The station orbits Earth about every $90\\,\\text{min}$.",
+            "Artemis I lasted $25\\,\\text{d}$ $10\\,\\text{h}$ $53\\,\\text{min}$."
+          ]
+        }
+      ],
+      "note": "Values from NASA mission pages (see Sources). Apollo 13 was one of the seven Apollo missions and did not land; Lesson 10 is about it."
+    },
+    {
+      "type": "teksti",
+      "id": "everyday",
+      "title": "Space science in everyday life",
+      "text": [
+        "Most people meet space technology without noticing it. The cards show two examples. In Lesson 3 you look at satellites more closely."
+      ]
+    },
+    {
+      "type": "kortit",
+      "id": "everyday-cards",
+      "title": "Two examples from satellites",
+      "lead": "Read both. Then think of a third example from your own day.",
+      "cards": [
+        {
+          "title": "Weather",
+          "text": "Satellites watch the clouds from above. ESA, the European Space Agency, has observed Earth from space since its first Meteosat weather satellite in 1977."
+        },
+        {
+          "title": "Climate and Earth",
+          "text": "Satellite images show how land, ice and sea change. ESA’s pages “Space for our climate” collect such images, for example of El Niño."
+        }
+      ]
+    },
+    {
+      "type": "kuva",
+      "id": "rover",
+      "file": "perseverance-selfie.webp",
+      "width": 1400,
+      "height": 1189,
+      "alt": "A six-wheeled Mars rover seen from above and the side, standing on pale, rocky orange ground. In front of it a rock outcrop has a circular patch where the surface has been ground away. The sky is a hazy salmon colour and the sun is low on the horizon.",
+      "caption": "Figure 3. Space exploration today: a rover on Mars. NASA’s Perseverance took this self-portrait by combining 61 pictures.",
+      "credit": {
+        "text": "NASA's Perseverance Mars rover self-portrait at \"Lac de Charmes\", 11 March 2026. Image credit: NASA/JPL-Caltech/MSSS. Source: NASA, \"Perseverance Stuns in New Selfie\" (12 May 2026). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+        "url": "https://www.nasa.gov/image-article/perseverance-stuns-in-new-selfie/"
+      },
+      "size": "small"
+    },
+    {
+      "type": "teksti",
+      "id": "course",
+      "title": "What you do in this course",
+      "text": [
+        "You pick a real problem from space technology and take it from a question to a working prototype or simulation. You work in teams with students in the United States, swap data and feedback, and pitch your idea in English as if it were a company.",
+        "Three more things belong to the course: the Book Club (one book about space, engineering or the future), a shared English science and science fiction magazine, and the pitch at the end."
+      ]
+    },
+    {
+      "type": "kuva",
+      "id": "missions-picture",
+      "file": "mission-pictograms.svg",
+      "alt": "Four pictograms in a grid. A: a dome habitat on the ground with the Moon beside it, labelled Startups. B: a satellite with two solar panels, labelled Satellites. C: a small rover with three wheels, labelled Ground robots. D: a screen showing a rising line graph, labelled AI control.",
+      "caption": "Figure 4. The four missions at a glance: A Moon and Mars startups, B satellites, C ground robots for disaster response, D AI-assisted mission control.",
+      "size": "small"
+    },
+    {
+      "type": "kortit",
+      "id": "missions",
+      "title": "The four missions",
+      "lead": "In Lesson 6 you choose one. Today you only read them and note which one you find most interesting.",
+      "cards": [
+        {
+          "title": "Mission A · Moon and Mars Startups",
+          "text": "Design a home or a vehicle for the Moon or Mars, build a model, test it and pitch it as a company.",
+          "href": "transatlantic-mission-projects.html"
+        },
+        {
+          "title": "Mission B · Satellite Challenge",
+          "text": "Collect, analyse or send scientific data, the way a satellite does.",
+          "href": "transatlantic-mission-projects.html"
+        },
+        {
+          "title": "Mission C · Disaster Response",
+          "text": "Find out how robots could help after a disaster, using ground robots, simulations and small models.",
+          "href": "transatlantic-mission-projects.html"
+        },
+        {
+          "title": "Mission D · AI-Assisted Mission Control",
+          "text": "Let automation and artificial intelligence watch a technical system, and check what they decide and claim.",
+          "href": "transatlantic-mission-projects.html"
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "workshops",
+      "title": "Two workshops, one course",
+      "text": [
+        "Ahjo is the Finnish makerspace, a workshop for physics and building. In the United States the idea is called the Garage: the class is a workshop where students invent, build, test and present, and the teacher guides by asking questions. You use both ways of working: building, measuring and testing in the workshop."
+      ]
+    },
+    {
+      "type": "taulukko",
+      "id": "language",
+      "title": "English for describing history, challenges and yourself",
+      "lead": "Use these frames in the work part. Change the words in brackets.",
+      "caption": "Sentence frames for describing, asking and introducing",
+      "head": [
+        "Purpose",
+        "Frame",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Describe an event",
+          "In [year], [what happened]. It was the first / last [thing] to [do something].",
+          "In 1969, Apollo 11 landed on the Moon. It was the first mission to land people there."
+        ],
+        [
+          "Describe a challenge",
+          "[Problem] is a challenge because [reason]. Science could help by [how].",
+          "Clean water is a challenge because many places do not have enough. Science could help by finding cheap ways to clean it."
+        ],
+        [
+          "Ask a research question",
+          "How does [one thing] change [another thing]?",
+          "How does the thickness of foam change how fast water cools?"
+        ],
+        [
+          "Introduce yourself",
+          "I am interested in [topic] because [reason]. I would like to learn [skill].",
+          "I am interested in robots because they can go where people cannot. I would like to learn to program them."
+        ]
+      ],
+      "open": false
+    },
+    {
+      "type": "lista",
+      "id": "work-activities",
+      "title": "Today’s activities, part 2: work",
+      "lead": "Work · $35\\,\\text{min}$. Your task for this part: choose a challenge, write a question for it and introduce yourself.",
+      "items": [
+        "Discuss in pairs which challenges science and technology could help solve and pick one. Time: $6\\,\\text{min}$.",
+        "Write your personal introduction for your partners. Time: $13\\,\\text{min}$.",
+        "Answer the initial survey, the school’s own form. Time: $10\\,\\text{min}$.",
+        "Write one research question for your challenge (the Challenge part below). Time: $6\\,\\text{min}$."
+      ],
+      "ordered": true,
+      "class": "jk-phases",
+      "list_class": "jk-strip"
+    },
+    {
+      "type": "lista",
+      "id": "discuss",
+      "title": "Discuss in pairs: a challenge worth solving",
+      "lead": "Take about $6\\,\\text{min}$. Say your ideas aloud first, then write.",
+      "items": [
+        "Think about the next twenty years. Name two challenges that science and technology could help solve. Examples to start from: weather warnings, clean water, energy, health care, disasters, communication in remote places.",
+        "Tell your partner why each matters to you. Ask one question about your partner’s challenge.",
+        "Choose one challenge together. Write it in one sentence with the frame “[Problem] is a challenge because [reason].”",
+        "Decide which of the four missions could help with it, and say why in one sentence."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "teksti",
+      "id": "intro",
+      "title": "Write your personal introduction",
+      "text": [
+        "Write three to five sentences for your partners in the United States. Say what you are interested in, one thing you would like to learn or build, and one thing you want to know about them.",
+        "Write in your notebook. Nothing on this page saves or sends what you write. Your teacher tells you how the introductions reach your partners: a text, or a short recorded video."
+      ]
+    },
+    {
+      "type": "lista",
+      "id": "intro-safe",
+      "title": "Keep it safe",
+      "lead": "Read this before you write.",
+      "items": [
+        "Use your first name only if your teacher agrees. Do not write your surname, address, telephone number, school class or social media accounts.",
+        "Write about interests and ideas, not about your family or your health.",
+        "In a video, follow your teacher’s rule on whether faces are shown. A voice with a drawing is enough."
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "survey",
+      "title": "The initial survey",
+      "text": [
+        "The survey is the school’s own form. Your teacher gives you the link or a paper copy. It takes about $10\\,\\text{min}$, it is not a test and nothing is marked. The questions are about the seven themes the course follows: attitudes to science and technology, interest in further study and careers, confidence in using physics, problem solving, entrepreneurial skills, English, and working with students from another country.",
+        "This page holds no form and does not collect answers. Answer honestly: a final survey at the end of the course shows how your answers have changed."
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "challenge",
+      "title": "Engineering challenge: from a challenge to a question",
+      "text": [
+        "A challenge such as “clean water” is too big to investigate in a course. A research question is small enough to test. Take the challenge from your pair discussion and write one research question for it.",
+        "Write the question in your notebook ($6\\,\\text{min}$). Check it against the table, then improve it once."
+      ]
+    },
+    {
+      "type": "taulukko",
+      "id": "challenge-criteria",
+      "title": "What a good research question shows",
+      "caption": "Criteria for a research question",
+      "head": [
+        "The question",
+        "Why it matters",
+        "For example"
+      ],
+      "rows": [
+        [
+          "Names one thing that changes and one thing that is measured",
+          "Without a measured quantity you cannot answer with data.",
+          "How does [the angle of a solar panel] change [its power]?"
+        ],
+        [
+          "Can be tested with equipment a school has",
+          "If it needs a lab or a rocket, a team cannot test it.",
+          "A thermometer, a cup and warm water are enough for a cooling test."
+        ],
+        [
+          "Can be answered in a few weeks",
+          "Your project has a few lessons, not a year.",
+          "Compare two materials, not twenty."
+        ],
+        [
+          "Fits one of the four missions",
+          "The mission gives you a method and examples.",
+          "A question about satellite images fits Mission B."
+        ]
+      ],
+      "open": false
+    },
+    {
+      "type": "lista",
+      "id": "challenge-steps",
+      "title": "How to do it",
+      "lead": "If your question is still too big, make the problem smaller.",
+      "items": [
+        "Write your challenge sentence from the pair discussion.",
+        "Ask yourself: what could we change, and what could we measure?",
+        "Write the question with the frame “How does [A] change [B]?”.",
+        "Check it against the table. Change it once. Keep the better version for your Mission Log entry."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "teksti",
+      "id": "ex1",
+      "title": "Exercise 1 · Level 1",
+      "text": [
+        "The International Space Station orbits Earth about every $90\\,\\text{min}$. How many orbits does it make in one day?"
+      ]
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex1",
+      "summary": "Show solution to exercise 1",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Given: the period is $T=90\\,\\text{min}$ and the time is $t=24\\,\\text{h}$. Asked: the number of orbits $n$.",
+            "Principle: each orbit takes one period, so the number of orbits is the time divided by the period: $n=t/T$. First change the time to minutes: $24\\,\\text{h}=24\\cdot60\\,\\text{min}=1440\\,\\text{min}$."
+          ]
+        },
+        {
+          "type": "kappale",
+          "text": "$$\\begin{aligned}n&=\\frac{t}{T}\\\\&=\\frac{1440\\,\\text{min}}{90\\,\\text{min}}\\\\&=16\\end{aligned}$$"
+        },
+        {
+          "type": "teksti",
+          "text": [
+            "Answer: about $16$ orbits, two significant figures, as the data have. Check: $90\\,\\text{min}$ is $1.5\\,\\text{h}$, and $24\\,\\text{h}/1.5\\,\\text{h}=16$, so the answer agrees with the lap time."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "ex2",
+      "title": "Exercise 2 · Level 1",
+      "text": [
+        "NASA gives the speed of the space station as about $5$ miles per second. How many kilometres per second is that? Use $1\\,\\text{mile}=1.609\\,\\text{km}$."
+      ]
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex2",
+      "summary": "Show solution to exercise 2",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Given: $v=5\\,\\text{mi/s}$ and $1\\,\\text{mi}=1.609\\,\\text{km}$. Asked: $v$ in $\\text{km/s}$.",
+            "Principle: multiply the number of miles by the length of one mile in kilometres. The time unit stays the same, so no other conversion is needed."
+          ]
+        },
+        {
+          "type": "kappale",
+          "text": "$$\\begin{aligned}v&=5\\,\\text{mi/s}\\\\&=5\\cdot1.609\\,\\text{km/s}\\\\&=8.045\\,\\text{km/s}\\end{aligned}$$"
+        },
+        {
+          "type": "teksti",
+          "text": [
+            "Answer: $v\\approx8\\,\\text{km/s}$. The data have one significant figure, so the answer has one. Check: a few kilometres in every second is much faster than a car ($\\approx0.03\\,\\text{km/s}$), as it should be for something in orbit."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "ex3",
+      "title": "Exercise 3 · Level 2",
+      "text": [
+        "The uncrewed Artemis I flight lasted $25\\,\\text{d}$ $10\\,\\text{h}$ $53\\,\\text{min}$. Give its duration in hours, with three significant figures."
+      ]
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex3",
+      "summary": "Show solution to exercise 3",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Given: $25\\,\\text{d}$, $10\\,\\text{h}$ and $53\\,\\text{min}$. Asked: the duration $t$ in $\\text{h}$.",
+            "Principle: change each part to hours and add. One day is $24\\,\\text{h}$ and one hour is $60\\,\\text{min}$."
+          ]
+        },
+        {
+          "type": "kappale",
+          "text": "$$\\begin{aligned}t&=25\\cdot24\\,\\text{h}+10\\,\\text{h}+\\frac{53}{60}\\,\\text{h}\\\\&=600\\,\\text{h}+10\\,\\text{h}+0.883\\,\\text{h}\\\\&=610.9\\,\\text{h}\\end{aligned}$$"
+        },
+        {
+          "type": "teksti",
+          "text": [
+            "Answer: $t\\approx611\\,\\text{h}$, three significant figures. Check: $611\\,\\text{h}/24\\,\\text{h}\\approx25.5$ days, which is a little more than $25\\,\\text{d}$ $10\\,\\text{h}$, as it should be."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "ex4",
+      "title": "Exercise 4 · Level 2",
+      "text": [
+        "Apollo 17 was launched on 7 December 1972 and Artemis I on 16 November 2022. How many years passed between the two launches?"
+      ]
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex4",
+      "summary": "Show solution to exercise 4",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Given: the launches on 7 December 1972 and 16 November 2022. Asked: the time $\\Delta t$ in years.",
+            "Principle: count full years first, then the part that is left. From 7 December 1972 to 7 December 2022 is exactly $50$ years. The Artemis I launch is $21$ days earlier than that date ($30-16+7=21$ days from 16 November to 7 December)."
+          ]
+        },
+        {
+          "type": "kappale",
+          "text": "$$\\begin{aligned}\\Delta t&=50\\,\\text{a}-\\frac{21\\,\\text{d}}{365\\,\\text{d/a}}\\\\&=50\\,\\text{a}-0.058\\,\\text{a}\\\\&=49.94\\,\\text{a}\\end{aligned}$$"
+        },
+        {
+          "type": "teksti",
+          "text": [
+            "Answer: $\\Delta t\\approx49.9\\,\\text{a}$, or about $50$ years. Check: the answer must be a little less than $50$ years, because the second date is a little before the same day of the year."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "ex5",
+      "title": "Exercise 5 · Level 2",
+      "text": [
+        "Three students write research questions. A: “How can science solve climate change?” B: “How does the thickness of a foam layer change how fast a cup of warm water cools?” C: “Is space exploration worth it?” Which question could a team investigate in this course? Rewrite question A so that it could be tested."
+      ]
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex5",
+      "summary": "Show solution to exercise 5",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Principle: use the table “What a good research question shows”: one thing that changes, one thing that is measured, school equipment and a few weeks.",
+            "Question B fits. It changes one thing (the thickness) and measures one thing (the cooling of the water) with a cup, foam and a thermometer.",
+            "Question A is too big: climate change has many causes and no single test answers “solve”. A rewrite: “How has the area of snow in satellite images of one place changed over ten winters?” It names one quantity that is measured and one thing that changes (the year). Question C depends on opinions about value, not on one measurement, so it cannot be tested either.",
+            "Check: a good rewrite names a quantity and says what is compared; a student can say which equipment or data they would use."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "ex6",
+      "title": "Exercise 6 · Level 3",
+      "text": [
+        "An article says: “Satellites have made weather forecasts better.” What evidence would you need to check this claim? Name two things you would compare and one thing that could mislead you."
+      ]
+    },
+    {
+      "type": "avattava",
+      "id": "sol-ex6",
+      "summary": "Show solution to exercise 6",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "Asked: the evidence for a claim and one thing that could mislead.",
+            "Principle: a claim about “better” needs a measure of quality and a comparison between two situations that differ in one thing only.",
+            "You could compare: (1) how often forecasts for the next day were right, where “right” means a temperature error below a stated limit, in the years before and after satellite data were used, for the same region and season; (2) forecasts made with and without satellite data, on the same days. Comparison (2) is the fair test: only one thing differs.",
+            "What could mislead: weather forecasts also improved because computers and models improved at the same time. A better result after satellites were added then does not prove that the satellites alone caused it.",
+            "Check: the answer names a measurable quantity (the share of correct forecasts), two groups to compare and a second possible cause. Comparison (1) is weaker because of that cause."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "lista",
+      "id": "wrapup",
+      "title": "Wrap-up: Personal Mission Profile",
+      "lead": "$10\\,\\text{min}$. Write your Personal Mission Profile in your notebook, as the first entry of your Mission Log. Keep it: you can use it in your Mission Project, your magazine article and your pitch. Nothing on this page saves or sends what you write.",
+      "items": [
+        "My introduction: the sentences from the work part.",
+        "My challenge and my research question: one sentence each.",
+        "The mission that pulls me today, A to D, and why: one sentence with “because”. I can change my mind in Lesson 6.",
+        "One thing I want to learn or build in this course: one sentence."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "lista",
+      "id": "exit",
+      "title": "Check yourself",
+      "lead": "Answer in your notebook in one sentence each, then open the answers ($5\\,\\text{min}$).",
+      "items": [
+        "Which flight had no people on board: Apollo 11 or Artemis I?",
+        "Which is a research question: “How can we save the Moon?” or “How does the angle of a solar panel change its power?”",
+        "Name two things besides your Mission Project that you make in this course."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "avattava",
+      "id": "sol-check",
+      "summary": "Show answers to the check questions",
+      "blocks": [
+        {
+          "type": "teksti",
+          "text": [
+            "1. Artemis I. It was an uncrewed test flight, while Apollo 11 carried people to the Moon.",
+            "2. “How does the angle of a solar panel change its power?” It names one thing that changes and one thing that is measured. The first question is too big and has no measure.",
+            "3. Any two of: a magazine article or story, a pitch, and the Book Club reading and discussion."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "project",
+      "title": "How this lesson feeds your project",
+      "text": [
+        "Your challenge and your question are the first seed of your Mission Project. In Lesson 2 you test how insulation keeps a habitat warm, which seeds Mission A. Your introduction goes to your partners, and your Personal Mission Profile helps you choose a mission in Lesson 6. The Book Club and the magazine start with a short look today and get their own lessons later."
+      ]
+    },
+    {
+      "type": "teksti",
+      "id": "next",
+      "title": "Next steps",
+      "text": [
+        "Lesson 2 compares Earth, the Moon and Mars and tests how insulation keeps a place warm. Bring your Personal Mission Profile to Lesson 6 to choose your Mission Project."
+      ]
+    },
+    {
+      "type": "linkit",
+      "id": "sources",
+      "title": "Sources",
+      "lead": "Facts and dates on this page come from these pages, opened on 10 December 2026.",
+      "open": false,
+      "links": [
+        {
+          "title": "NASA: Apollo 11 Mission Overview",
+          "url": "https://www.nasa.gov/history/apollo-11-mission-overview/"
+        },
+        {
+          "title": "NASA: Apollo 17",
+          "url": "https://www.nasa.gov/mission/apollo-17/"
+        },
+        {
+          "title": "NASA: Hubble Space Telescope",
+          "url": "https://science.nasa.gov/mission/hubble/"
+        },
+        {
+          "title": "NASA: International Space Station",
+          "url": "https://www.nasa.gov/international-space-station/"
+        },
+        {
+          "title": "NASA: International Space Station Facts and Figures",
+          "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+        },
+        {
+          "title": "NASA: Ingenuity Mars Helicopter",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/"
+        },
+        {
+          "title": "NASA: Artemis I",
+          "url": "https://www.nasa.gov/mission/artemis-i/"
+        },
+        {
+          "title": "ESA: Earth Observation Programmes",
+          "url": "https://www.esa.int/Applications/Observing_the_Earth"
+        },
+        {
+          "title": "ESA: The story of ESA",
+          "url": "https://www.esa.int/About_Us/ESA_history"
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "start",
+      "title": "Start",
+      "blocks": [
+        "question",
+        {
+          "beside": [
+            "iss",
+            "objectives"
+          ]
+        },
+        "question-2",
+        "activities",
+        "concepts"
+      ]
+    },
+    {
+      "id": "learn",
+      "title": "Learn",
+      "blocks": [
+        "vocabulary",
+        "timeline-intro",
+        "fig-timeline",
+        "eras",
+        "everyday",
+        "everyday-cards",
+        "rover",
+        "course",
+        "missions-picture",
+        "missions",
+        "workshops",
+        "language"
+      ]
+    },
+    {
+      "id": "investigate",
+      "title": "Investigate",
+      "blocks": [
+        "work-activities",
+        "discuss",
+        "intro",
+        "intro-safe",
+        "survey"
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Challenge",
+      "blocks": [
+        "challenge",
+        "challenge-criteria",
+        "challenge-steps"
+      ]
+    },
+    {
+      "id": "exercises",
+      "title": "Exercises",
+      "blocks": [
+        {
+          "task": [
+            "ex1",
+            "sol-ex1"
+          ]
+        },
+        {
+          "task": [
+            "ex2",
+            "sol-ex2"
+          ]
+        },
+        {
+          "task": [
+            "ex3",
+            "sol-ex3"
+          ]
+        },
+        {
+          "task": [
+            "ex4",
+            "sol-ex4"
+          ]
+        },
+        {
+          "task": [
+            "ex5",
+            "sol-ex5"
+          ]
+        },
+        {
+          "task": [
+            "ex6",
+            "sol-ex6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wrap-up",
+      "title": "Wrap-up",
+      "blocks": [
+        "wrapup",
+        "exit",
+        "sol-check",
+        "project",
+        "next",
+        "sources"
+      ]
+    }
+  ]
+}

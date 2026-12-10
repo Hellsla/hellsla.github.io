@@ -167,4 +167,31 @@ out.update({"fy9-kaasut-s9-a": round(dU9, 0), "fy9-kaasut-s9-a-W": round(W9, 0),
             "fy9-kaasut-s9-c": round(T9b, 1), "fy9-kaasut-s9-c-check": round(T9b_check, 1),
             "fy9-kaasut-s9-c-th": round(T9b - K, 1), "fy9-kaasut-s9-c-dT": round(T9b - T9a, 1)})
 
+# s10: a helium weather balloon (example data): V = 1,5 m^3 at 15 °C and 101 kPa, skin and instrument 0,85 kg
+R10, T10, p10, V10 = 8.31, 15 + K, 101e3, 1.5            # J/(mol K), K, Pa, m^3
+MHe, Mair, m_skin = 4.00e-3, 29.0e-3, 0.85               # kg/mol, kg/mol, kg
+n10 = p10 * V10 / (R10 * T10)                            # mol helium
+mHe10 = n10 * MHe                                        # kg
+rho_a10 = p10 * Mair / (R10 * T10)                       # kg/m^3, air at the balloon's surroundings
+rho_He10 = p10 * MHe / (R10 * T10)
+FB10 = rho_a10 * V10 * g                                 # N
+G10 = (m_skin + mHe10) * g                               # N
+a10 = (FB10 - G10) / (m_skin + mHe10)                    # m/s^2
+out.update({"fy9-kaasut-s10-a": round(mHe10, 3), "fy9-kaasut-s10-a-n": round(n10, 1), "fy9-kaasut-s10-b": round(a10, 2),
+            "fy9-kaasut-s10-b-rho": round(rho_a10, 3), "fy9-kaasut-s10-b-FB": round(FB10, 1), "fy9-kaasut-s10-b-G": round(G10, 2),
+            "fy9-kaasut-s10-b-Fnet": round(FB10 - G10, 2), "fy9-kaasut-s10-b-mtot": round(m_skin + mHe10, 3),
+            "fy9-kaasut-s10-c-FB": round(Mair / MHe * mHe10 * g, 1), "fy9-kaasut-s10-b-rhoHe": round(rho_He10, 3)})
+
+# s11: a box-shaped barge (example data): base 12,0 m x 4,0 m, hull height 1,50 m, hull mass 9,0 t, freeboard at least 0,40 m
+A11, H11, m11, fb11 = 12.0 * 4.0, 1.50, 9.0e3, 0.40      # m^2, m, kg, m
+rw, rs = 1000.0, 1.02e3                                  # kg/m^3 river water, sea water
+h11a = m11 / (rw * A11)                                  # m, draught empty in the river
+hmax = H11 - fb11                                        # m, greatest draught
+mmax = rw * A11 * hmax                                   # kg, greatest total mass
+load11 = mmax - m11                                      # kg
+h11c = mmax / (rs * A11)                                 # m, the same total mass in sea water
+out.update({"fy9-kaasut-s11-a": round(100 * h11a, 2), "fy9-kaasut-s11-b": round(load11 / 1e3, 1), "fy9-kaasut-s11-b-hmax": round(hmax, 2),
+            "fy9-kaasut-s11-b-mmax": round(mmax / 1e3, 1), "fy9-kaasut-s11-c": round(h11c, 3), "fy9-kaasut-s11-c-dh": round(100 * (hmax - h11c), 1),
+            "fy9-kaasut-s11-c-free": round(H11 - h11c, 3), "fy9-kaasut-s11-c-V": round(mmax / rs, 2), "fy9-kaasut-s11-b-V": round(mmax / rw, 2)})
+
 print(json.dumps(out))

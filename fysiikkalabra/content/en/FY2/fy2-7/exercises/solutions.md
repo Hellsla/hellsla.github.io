@@ -388,3 +388,24 @@ a) $\Delta P = 11\,603\,\text{MW} - 11\,341\,\text{MW} = 262\,\text{MW}$, and th
 
 In addition: a) The consumption is $262\,\text{MW}$, about $2.3\,\%$ more than the production. The net import of $210\,\text{MW}$ is almost as large as this difference; the remaining $52\,\text{MW}$ comes from small differences between real-time measurements. c) Wind power is about $49\,\%$ and nuclear power about $23\,\%$ of the production. These are shares of one moment, not annual averages.
 **Reasonableness:** The result is $11\,603\,\text{MWh}$, and $1\,\text{GWh} = 1000\,\text{MWh}$, so the conversion is right. The shares $0.491$ and $0.229$ add up to less than $1$, as they should, because there are other sources too. The model assumes that the power stays the same for an hour, but consumption changes all the time, so the result is an estimate.
+
+## fy2-7-L2-11
+**Asked:** the order of magnitude of the yearly electrical energy $E$ of a household, in joules.
+
+**Principle:** Energy is power times time, $E = Pt$, when the power is constant or when the mean power is used. The mean power describes the use over the whole year. A kilowatt-hour is converted to joules because the order of magnitude is asked in joules. For an order of magnitude it is enough that the numbers have the right power of ten and the units are right.
+
+**Model answer:** The energy is estimated from the mean power and the length of a year.
+
+**Assumptions.** The mean power $P = 0.5\,\text{kW}$ is given. The length of a year is $t = 365\cdot 24\,\text{h} = 8760\,\text{h}$. The mean power of flats varies, so the calculation should also be done with the extremes $P = 0.25\ldots0.9\,\text{kW}$ (from a small flat for one person to a flat for a big family, no electric heating).
+
+**Conversion.** $1\,\text{kWh} = 3.6\cdot10^{6}\,\text{J}$ (given in the task), because $1\,\text{kW} = 1000\,\text{W}$ and $1\,\text{h} = 3600\,\text{s}$.
+
+**Formula in symbols.** $E = Pt$.
+
+**Estimate in your head.** $P \approx 0.5\,\text{kW}$ and $t \approx 9000\,\text{h}$ give $E \approx 4500\,\text{kWh}$, and $4500\cdot 3.6\cdot10^{6}\,\text{J} \approx 1.6\cdot10^{10}\,\text{J}$.
+
+**Closer calculation.** $E = Pt$ gives $E = 4380\,\text{kWh}$. With the conversion $E = 1.58\cdot10^{10}\,\text{J}$. The factor $1.6$ is below $3$, so the order of magnitude is $10^{10}\,\text{J}$.
+
+**Answer:** $10^{10}\,\text{J}$.
+
+**Reasonableness:** With the extremes $0.25\ldots0.9\,\text{kW}$ the energy is $7.9\cdot10^{9}\ldots2.8\cdot10^{10}\,\text{J}$, always the same order of magnitude $10^{10}\,\text{J}$. The result $4380\,\text{kWh}$ is a few thousand kilowatt-hours, which suits an ordinary flat. The joule is a small unit: $1\,\text{kWh}$ is already $3.6\,\text{MJ}$, so a year takes tens of gigajoules.
