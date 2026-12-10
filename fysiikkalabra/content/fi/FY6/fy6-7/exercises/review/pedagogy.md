@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 78866b2922922eef
-SCOPE: delta wording from 8999366fea1ff628 base b51c6db
+CONTENT-HASH: 0508d90b39a449f8
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- Solution Oletukset: the thermostat cycles in a real sauna; "täydellä teholla" now states the assumption, which is enough.
 
 ## Checked
-- L3-04 (hourly prices, moving the heater load) Kaava block: it now runs E = Pt, then K_kallis = a_kallis E and K_halpa = a_halpa E, then S = K_kallis − K_halpa, then the factored form S = E(a_kallis − a_halpa). The saving is defined as a difference of two costs before the shortcut appears, which is the missing step for students who would otherwise take the factored form on trust.
-- The change touches no numbers, answers, units, levels or figures. The Periaate (energy stays the same, the price changes) matches the new lines.
-- Symbols are consistent with the rest of the solution (K, a, S, E_varaaja) and the substitution line that follows.
-- The same fix is in this language version as in the Finnish one.
+- Question now says "täydellä teholla": the assumption is explicit and matches the solution.
+- 10^4 feedback "yli kolme kertaluokkaa" is right (7200 s vs 2 s: ratio 3600 = 3,6 orders); "120 min" fixes the unit slip.
+- Solution's last comparison fixed: 5,76e7 J : 3,9e5 J = 148, "noin 150 kertaa" correct; empty closing sentence repaired.
+- Wrong choices (s, 120 min read as 120 s, kilo twice) each name a real error with its result computed; range 1,5-2,5 h stays at 10^8 J.
+- Finnish: case after number+unit fine.

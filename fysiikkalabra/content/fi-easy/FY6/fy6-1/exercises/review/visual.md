@@ -1,6 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 66cbf9bb521d16b8
-SCOPE: delta md-paragraphs,reflow,teacher-figure,typography from bf6889e7af52c433 base 5b3ca4f
+CONTENT-HASH: c75ece6b0157834e
+SCOPE: delta added-exercise from 66cbf9bb521d16b8 base 59cea5741c08
 
 ## Blocking
 - none
@@ -9,9 +9,9 @@ SCOPE: delta md-paragraphs,reflow,teacher-figure,typography from bf6889e7af52c43
 - none
 
 ## Checked
-- Delta judged from git diff 5b3ca4f against the current captures in content/fi-easy/FY6/fy6-1/review/shots/ (stamp current): the changes are the Kaava/Formula steps now written as aligned blocks of basic equations, and long Principle/Model answer paragraphs split into one idea each.
-- Opened the longest changed blocks (fy6-1 L3 1280-5: seven-row Formula block; fy6-3 L3 1280-2/-3: three-row and chain blocks, fy6-1 L2 1280-9): rows aligned at =, fractions and subscripts legible, nothing clipped, Substitution chains and boxed answers intact, spacing between split paragraphs even.
-- The unchanged figures and layout of the rest of the page were not re-judged; no figure or caption text in the diff beyond what is named in SCOPE.
+- Delta: added exercise fy6-1-L1-10 (level 1); opened the last open-exercises captures of level 1 at 1280 px (single 664 px reading column: question, options with feedback, answer, full solution, reasonableness) in lesson review/shots, current for this hash.
+- The packet has no 360 px capture of the new exercise; check_layout.py at 360 px on the page (all three languages, every solution open) passed, so I judged the 664 px column captures for typography and language.
+- Formulas (powers of ten, units upright with thin space, fractions, aligned rows, : for division), order principle, estimate, exact calculation, answer, reasonableness: render cleanly. The set still reads as one.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

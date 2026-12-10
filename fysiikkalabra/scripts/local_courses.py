@@ -172,6 +172,22 @@ def head_rest(c, T):
             + f'<p class="local-desc">{esc(c["description"])}</p>')
 
 
+def head_split(code, c, T):
+    """(top, notes) of a course page drawn from a unit (71.5, B2): the title block (icon, name, line), and the status and
+    language notes as ONE notice, which the unit's page puts below its picture and intro, so that on a phone the
+    first view is the picture and the sentence about the course. Same texts and meaning as head(); the description
+    is the page's meta line (the intro says it on the page)."""
+    top = f'<div class="mod-head">{head_icon(code, c)}<div><span class="eyebrow">{label(code) + " · " if label(code) else ""}{T("site.local_course_kind")}</span><h1>{esc(c["title"])}</h1></div></div>' \
+          f'<p class="lead">{esc(c["subtitle"])}</p>'
+    status = c["status"]
+    kind = f'<p class="notice local-kind" role="note">{T("site.local_distinct", school=esc(c["school"]))}</p>' if c.get("kind_note", True) else ""
+    parts = ([f'<strong>{T("site.local_status_" + status)}.</strong> {T("site.local_status_note_" + status)}'] if status != "ready" else []) \
+        + ([T("units.language_note_" + c["language"])] if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else [])
+    authors = (f'<p class="local-authors">{T("units.authors")}: {esc(", ".join(c["authors"][:-1]) + " " + T("units.and") + " " + c["authors"][-1] if len(c["authors"]) > 1 else c["authors"][0])}</p>' if c.get("authors") else "")
+    notes = kind + (f'<p class="notice local-status" role="note">{" ".join(parts)}</p>' if parts else "") + authors
+    return top, notes
+
+
 def head(code, c, T, start=""):
     """The course page's title block: icon, name, line, notes and description (also Kilparobotiikka's start page)."""
     status = c["status"]

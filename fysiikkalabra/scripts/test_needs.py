@@ -92,7 +92,7 @@ expect("cards: 600+ with a chapter that exists", len(cm) > 600 and all(l in need
 errs, warns, info, summary = needs.run_check(from_prior=True)
 expect("the present Pohjatiedot of every chapter pass the graph checks (no error, no cycle, nothing forward inside a module, at most five)", not errs, errs[:5])
 rows, dropped = needs.from_prior_rows()
-expect("from-prior reads about 245 rows in all 113 chapters", len(rows) == 113 and 230 <= sum(map(len, rows.values())) <= 275, summary)
+expect("from-prior reads about 245 rows in all 114 chapters", len(rows) == 114 and 230 <= sum(map(len, rows.values())) <= 275, summary)
 expect("from-prior: every cross-module reference points to a smaller module number", all(int(b[2:]) < int(a[2:]) for _, _, a, b in needs.cross_edges(rows)), [x for x in needs.cross_edges(rows) if int(x[3][2:]) >= int(x[2][2:])])
 expect("the field itself is empty today and passes", needs.run_check()[0] == [], needs.run_check()[0])
 

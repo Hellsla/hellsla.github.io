@@ -149,6 +149,37 @@
      "feedback": "Epätosi: jännite $3{,}0\\,\\text{V}$ on energia coulombia kohti, ei energia minuutissa. Minuutissa lampun läpi kulkee $18\\,\\text{C}$, joten $E = UQ = 3{,}0\\,\\text{V} \\cdot 18\\,\\text{C}$, eli $E = 54\\,\\text{J}$."
     }
    ]
+  },
+  {
+   "id": "fy6-1-L1-10",
+   "level": 1,
+   "text": "Pienen LED-lampun johdossa kulkee virta, jonka suuruus on noin $10\\,\\text{mA}$. Arvioi ensin päässä, minkä suuruusluokan lukumäärä elektroneja kulkee johdon poikkileikkauksen läpi $1{,}0\\,\\text{s}$:ssa.",
+   "kind": [
+    "model",
+    "reasoning"
+   ],
+   "answer": "$10^{17}$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "$10^{14}$",
+     "feedback": "Tämä vastaa virtaa $10\\,\\mu\\text{A}$: silloin $Q = 1{,}0\\cdot10^{-5}\\,\\text{C}$ ja $N = Q : e = 6{,}2\\cdot10^{13}$. Etuliite milli ($\\text{m}$) on $10^{-3}$, ei $10^{-6}$: $10\\,\\text{mA} = 0{,}010\\,\\text{A}$."
+    },
+    {
+     "text": "$10^{16}$",
+     "feedback": "Tämä vastaa virtaa $1{,}0\\,\\text{mA}$: silloin $Q = 0{,}0010\\,\\text{C}$ ja $N = Q : e = 6{,}2\\cdot10^{15}$. Virta on kuitenkin kymmenen milliampeeria, $10\\,\\text{mA} = 0{,}010\\,\\text{A}$, ei $0{,}0010\\,\\text{A}$."
+    },
+    {
+     "text": "$10^{17}$",
+     "feedback": "Oikein: $Q = It = 0{,}010\\,\\text{C}$ ja $N = Q : e = 6{,}2\\cdot10^{16}$. Kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{17}$.",
+     "correct": true
+    },
+    {
+     "text": "$10^{19}$",
+     "feedback": "Tämä vastaa virtaa $1{,}0\\,\\text{A}$: silloin $Q = 1{,}0\\,\\text{C}$ ja $N = Q : e = 6{,}2\\cdot10^{18}$, joten yksi coulombi on noin $6{,}2\\cdot10^{18}$ elektronia. LED:n virta on vain sadasosa ampeerista, $0{,}010\\,\\text{A}$, joten elektroneja on sata kertaa vähemmän."
+    }
+   ]
   }
  ],
  "level2": [
