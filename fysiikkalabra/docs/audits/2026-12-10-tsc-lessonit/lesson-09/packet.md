@@ -4,7 +4,9 @@ You review the whole page `transatlantic-lesson-9.html` (source `jaksot/transatl
 
 Sources: NO outside source was cited. Every number (Figure 1, Figure 2, Table 1, exercises) is made-up example data, labelled so. No MAFY constant is used. The factor 5/9 (a temperature difference of 1 °F is 5/9 K) is the definition of the Fahrenheit scale; the NIST page was not reachable from the session (host blocked), so it is not cited. The rule "uncertainty = half the range" is declared on the page as a simple rule of this course. Figures (drawn for the course): `jaksot/transatlantic/kuvat/l09-graph-parts.svg`, `l09-two-groups.svg`.
 
-Screenshots: `after-390-NN.png` (17 tiles) and `after-1280-NN.png` (11 tiles) in this folder, 1800 px tiles of the whole page with every closed box opened. Please open ALL of them (earlier reviewers opened only some).
+ROUND 2: the page was revised after round 1 (see science-round1.md, pedagogy-round1.md, visual-round1.md in this folder): Table 1 headings are plain text (the stacked table cannot render LaTeX in a heading; a shared-component issue left to the coordinator), Table 3 is a raw practice data set for a team with no data, exercises are marked as outside the 75 min, the systematic-error sentence, ex6 significant figures, ex4 hedge and several minors were fixed. Verify the fixes and look for anything new.
+
+Screenshots: `after-390-NN.png` (18 tiles) and `after-1280-NN.png` (11 tiles) in this folder, 1800 px tiles of the whole page with every closed box opened. Please open ALL of them (earlier reviewers opened only some).
 
 Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id and one line of evidence.
 
@@ -34,7 +36,7 @@ By the end of this lesson you can:
 
 ## [kappale] question-2: 
 
-Today your team looks at the data from Lesson 8. The lesson takes $75\,\text{min}$: $20\,\text{min}$ of input (this part of the page), then $45\,\text{min}$ of work and $10\,\text{min}$ of wrap-up. Data is not the answer by itself. Your job is to say what the data shows, how sure you are and what it does not show. If your team has no data yet, use the example data in Table 1 and do every step with it.
+Today your team looks at the data from Lesson 8. The lesson takes $75\,\text{min}$: $20\,\text{min}$ of input (this part of the page), then $45\,\text{min}$ of work and $10\,\text{min}$ of wrap-up. Data is not the answer by itself. Your job is to say what the data shows, how sure you are and what it does not show. If your team has no data yet, use the practice readings in Table 3 (Investigate stage) and do every step with them.
 
 ## [lista] activities: Today's activities
 
@@ -50,8 +52,8 @@ Six ideas carry the lesson.
 
 - A table comes first: one row per try, a quantity and a unit in each column heading.
 - A graph has the changed quantity on the horizontal axis, the measured quantity on the vertical axis, a unit on each axis and the dots for the readings.
-- The mean is the middle of the readings. The range is the largest minus the smallest. Half the range is a simple uncertainty.
-- Two results differ only if the difference is larger than the spread of the readings. If the intervals overlap, you cannot tell.
+- The mean is the centre of the readings. The range is the largest minus the smallest. Half the range is a simple uncertainty.
+- With this course's simple rule, two results differ only if the difference is larger than the spread of the readings. If the intervals overlap, you cannot tell.
 - Random errors change from try to try and spread the readings. A systematic error moves all readings the same way, and repeating does not remove it.
 - Evidence “suggests” or “supports”. It does not “prove”, and it always has limits.
 
@@ -68,6 +70,8 @@ Six ideas carry the lesson.
 | uncertainty | how far the true value could be from the result | The result is $9.7\pm0.8\,\text{K}$. |
 | random error | an error that changes from try to try | The reading was taken a second late. |
 | systematic error | an error that moves all readings the same way | The thermometer reads $1.5\,\text{K}$ too high. |
+| repeatable | giving nearly the same result each time | The test is repeatable: the range is small. |
+| interval | the mean minus the uncertainty up to the mean plus the uncertainty | The interval is $8.9$ to $10.5\,\text{K}$. |
 | outlier | a reading far from all the others | One reading of $14\,\text{K}$ is an outlier. |
 | evidence | data that supports or does not support a claim | The evidence supports our claim. |
 | claim | a statement that you say is true | Our claim is that wool keeps the water warmer. |
@@ -76,13 +80,13 @@ Six ideas carry the lesson.
 
 Start with a table. Write one row for each try and one column for each quantity. Put the quantity and the unit in the column heading, for example “drop in temperature $\Delta\vartheta\ (\text{K})$”, and write only numbers in the cells. Keep every reading, even a strange one. If a reading looks wrong, mark it and write why. You decide later what to do with it, and you say so in your report.
 
-Table 1 shows example data for a cup test: the drop in temperature of warm water in two cups after $10\,\text{min}$, five tries each. The rows at the bottom are worked out in the next steps.
+Table 1 shows example data for a cup test: the drop in temperature $\Delta\vartheta$ of warm water in two cups after $10\,\text{min}$, five tries each. Every number in the table is in kelvin ($\text{K}$). The rows at the bottom are worked out in the next steps.
 
 ## [taulukko] data-table: Table 1 · Example data and its calculation
 
 CAPTION: Example data, made up for this course. Both cups held the same amount of warm water and stood side by side
 
-| Try | Foil cup, $\Delta\vartheta\ (\text{K})$ | Wool cup, $\Delta\vartheta\ (\text{K})$ |
+| Try | Foil cup | Wool cup |
 | $1$ | $9.5$ | $7.0$ |
 | $2$ | $10.0$ | $7.5$ |
 | $3$ | $9.0$ | $6.5$ |
@@ -109,7 +113,7 @@ CAPTION: Figure 2. The data of Table 1. The brackets show the ranges. The two ra
 
 ## [teksti] mean-range: Mean, range and uncertainty
 
-The mean tells you the middle of your readings. The range tells you how far they spread. For a simple uncertainty, take half the range. Then give the result as the mean, plus and minus the uncertainty, with the unit.
+The mean tells you the centre of your readings. The range tells you how far they spread. For a simple uncertainty, take half the range. Then give the result as the mean, plus and minus the uncertainty, with the unit.
 
 ## [kappale] mean-f: 
 
@@ -129,13 +133,13 @@ $$x=x_\text{mean}\pm\Delta x$$
 
 ## [kappale] unc-2: 
 
-Here $x_1,\dots,x_n$ are the $n$ readings and $\Delta x$ is the uncertainty. For the foil cup in Table 1, $\Delta x\approx1.5\,\text{K}/2=0.75\,\text{K}$. Round the uncertainty to one significant figure, $0.8\,\text{K}$, and give the mean with the same number of decimals: $9.7\pm0.8\,\text{K}$. This is a simple rule for this course. It works when you have about five readings. Never give an uncertainty smaller than half the resolution of your tool. The thermometer of Table 1 shows $0.5\,\text{K}$ steps, so half its resolution is $0.25\,\text{K}$, which is smaller than $0.75\,\text{K}$.
+Here $x_1,\dots,x_n$ are the $n$ readings and $\Delta x$ is the uncertainty. For the foil cup in Table 1, $\Delta x\approx1.5\,\text{K}/2=0.75\,\text{K}$. Round the uncertainty to one significant figure, $0.8\,\text{K}$, and give the mean with the same number of decimals: $9.7\pm0.8\,\text{K}$. This is a simple rule for this course. It works when you have about five readings. With three or four, use it and say how few readings you have. Never give an uncertainty smaller than half the resolution of your tool. The thermometer of Table 1 shows $0.5\,\text{K}$ steps, so half its resolution is $0.25\,\text{K}$, which is smaller than $0.75\,\text{K}$.
 
 ## [teksti] compare: Do two results differ?
 
 Write each result as an interval: the mean minus the uncertainty up to the mean plus the uncertainty. The foil cup gives $8.9$ to $10.5\,\text{K}$ and the wool cup gives $6.4$ to $8.0\,\text{K}$. The intervals do not overlap, and the means differ by $2.5\,\text{K}$, more than the range of either cup. So the data suggests that the two wrappings really differ.
 
-If the intervals overlap, you cannot tell. A difference smaller than the spread may be chance. Then you repeat the test, make the change bigger or use a better tool. Even a clear difference is not a proof: five tries of one set-up show only what happened in that set-up.
+If the intervals overlap, this simple rule says you cannot tell. A difference smaller than the spread may be chance. Then you repeat the test, make the change bigger or use a better tool. Even a clear difference is not a proof: five tries of one set-up show only what happened in that set-up.
 
 ## [teksti] errors: Sources of error
 
@@ -153,13 +157,13 @@ CAPTION: Four things that make data differ from the truth
 
 ## [kappale] systematic: 
 
-A systematic error does not always spoil a comparison. If the same thermometer reads $1.5\,\text{K}$ too high at the start and at the end, the drop in temperature is correct. If the cups stand in different places, the error does not cancel, because the surroundings differ. Ask: does this error act on both results in the same way?
+A systematic error does not always spoil a comparison. If the same thermometer reads $1.5\,\text{K}$ too high at the start and at the end, the drop in temperature is correct. If the cups stand in different places, another systematic effect, such as a draught, acts on one cup only and does not cancel. Ask: does this error act on both results in the same way?
 
 ## [teksti] partner: Comparing with another team
 
 Before you compare your result with a partner team's, check three things: the same quantity, the same unit and the same way of measuring. A team in the United States may give temperatures in degrees Fahrenheit. For a temperature difference, $1\,{}^\circ\text{F}$ is $5/9\,\text{K}$, so multiply by $5/9$. If the methods differ, say so: the difference between teams may come from the method and not from the physics.
 
-Comparing is optional. If no data has arrived, use Exercise 4, which has example data from an imagined partner team.
+Comparing is optional. Your teacher tells you whether partner data has arrived and in what form. If no data has arrived, use Exercise 4, which has example data from an imagined partner team.
 
 ## [taulukko] language: English for results
 
@@ -197,7 +201,7 @@ Before you calculate, look at your table and write one sentence: “I expect tha
 
 ## [lista] equipment: What you need
 
-- Your test record and test plan from Lesson 8. If you have no data, use Table 1.
+- Your test record and test plan from Lesson 8. If you have no data, use the practice readings of Table 3.
 - A calculator, and graph paper and a ruler or a spreadsheet or graphing tool that your teacher gives you.
 - A notebook for the table, the calculation, the graph and the results paragraph.
 
@@ -209,9 +213,22 @@ Read this before you start.
 - Spreadsheets and graphing tools are the school's. Do not put names or faces in a file or a graph you share with the partner team; use the team label your teacher gives.
 - If you are not sure, ask your teacher before you start.
 
+## [taulukko] practice-data: Table 3 · Practice readings
+
+CAPTION: Example data, made up for this course, for a team with no data of its own: the time in seconds of a rover with two kinds of wheel on the same ramp. Work out the rest yourself.
+
+Use this table only if your team has no data.
+
+| Try | Wheel A | Wheel B |
+| $1$ | $6.2$ | $5.4$ |
+| $2$ | $6.6$ | $5.9$ |
+| $3$ | $6.0$ | $5.3$ |
+| $4$ | $6.5$ | $5.8$ |
+| $5$ | $6.3$ | $5.6$ |
+
 ## [teksti] do-table: Step 1 · Table
 
-Copy the quantity names and units from your test plan into the column headings. Write the readings in the same order as the tries. Add three rows under them: mean, range and uncertainty. If you have two conditions, give each its own column, as in Table 1.
+Copy the quantity names and units from your test plan into the column headings. Write the readings in the same order as the tries. Add five rows under them: sum, mean, range, half the range and the result. If you have two conditions, give each its own column, as in Table 1.
 
 ## [teksti] do-calc: Step 2 · Calculate
 
@@ -219,15 +236,15 @@ Work out the sum, the mean, the range and half the range by hand for one column.
 
 ## [teksti] do-graph: Step 3 · Graph
 
-Choose the type: a dot plot for two or more conditions (Figure 2), or a graph of one quantity against another or against time (Figure 1). Put the quantity you changed on the horizontal axis. Add the quantity and the unit to each axis, choose an even scale, mark every reading with a dot and show the mean or the trend. Write a caption that says what the graph shows and whether the data is example data.
+Choose the type: a dot plot for two or more conditions (Figure 2), or a graph of one quantity against another or against time (Figure 1). Put the quantity you changed on the horizontal axis. Add the quantity and the unit to each axis, choose an even scale, mark every reading with a dot and show the mean or the trend. Then check your prediction. Write a caption that says what the graph shows and whether the data is example data.
 
 ## [teksti] do-errors: Step 4 · Sources of error
 
-Name two sources of error from Table 2, if you can one random and one systematic. For each, write which way it pushes the result (higher, lower or more spread) and one change that would reduce it. If one reading is an outlier, say what you did with it and what the result would be without it.
+Name two sources of error from Table 2, if you can, one random and one systematic. For each, write which way it pushes the result (higher, lower or more spread) and one change that would reduce it. If one reading is an outlier, say what you did with it and what the result would be without it.
 
 ## [lista] do-par: Step 5 · Results paragraph
 
-Write five sentences, one for each part. Use the frames in “English for results”. Each part must be about your own numbers.
+Write five or six sentences, one for each part. Use the frames in “English for results”. Each part must be about your own numbers.
 
 - The question: what did you test and why? One sentence.
 - The data: the mean, the range or uncertainty and the unit of each result, and the figure that shows them.
@@ -241,7 +258,7 @@ If your teacher has partner data, add one sentence: say whether the results agre
 
 ## [lista] further: Go further (optional)
 
-If you finish early, choose one.
+Outside the 45 minutes: if you finish early, choose one.
 
 - Draw the graph in a spreadsheet and compare it with your hand-drawn one. What is different?
 - Leave out your biggest outlier and work out the mean and the range again. How much does the result change?
@@ -270,7 +287,7 @@ Do this only if your paragraph is finished early; otherwise do it at the start o
 
 ## [teksti] ex1: Exercise 1 · Level 1
 
-Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried.
+The exercises are practice for after the lesson or for home; they are not part of the 75 minutes. Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried.
 
 A team times a rover over a fixed distance five times: $4.8\,\text{s}$, $5.1\,\text{s}$, $4.9\,\text{s}$, $5.2\,\text{s}$ and $5.0\,\text{s}$. Give the result as the mean plus and minus the uncertainty, with the simple rule of this lesson.
 
@@ -374,11 +391,11 @@ $$\begin{aligned}\Delta\vartheta_\text{foil}&=17.5\cdot\frac{5}{9}\,\text{K}=9.7
 
 ## [teksti] : 
 
-Answer: $9.7\,\text{K}$ and $7.2\,\text{K}$, rounded to one decimal, like the uncertainties of Table 1. Both values lie inside the intervals of Table 1, so the two teams' results agree. Check: $10\,{}^\circ\text{F}$ is about $5.6\,\text{K}$, so $17.5\,{}^\circ\text{F}$ is a little under $10\,\text{K}$.
+Answer: $9.7\,\text{K}$ and $7.2\,\text{K}$, rounded to one decimal, like the uncertainties of Table 1. Both values lie inside the intervals of Table 1, so the two teams' results agree within our uncertainty (the partner team gives no uncertainty of its own). Check: $10\,{}^\circ\text{F}$ is about $5.6\,\text{K}$, so $17.5\,{}^\circ\text{F}$ is a little under $10\,\text{K}$.
 
 ## [teksti] ex5: Exercise 5 · Level 3
 
-A team wrote this results paragraph: “We tested the wool cup and the foil cup. The foil cup cooled by 10 and the wool cup by 7. This proves that wool is the best material. There were no sources of error.” Find four problems. Then write a better paragraph of four to five sentences from the data of Table 1.
+A team wrote this results paragraph: “We tested the wool cup and the foil cup. The foil cup cooled by 10 and the wool cup by 7. This proves that wool is the best material. There were no sources of error.” Find four problems. Then write a better paragraph of five or six sentences from the data of Table 1.
 
 ## [avattava] sol-ex5: 
 
@@ -410,11 +427,11 @@ Example readings of a cooling cup: at $0$, $2$, $4$, $6$, $8$ and $10\,\text{min
 
 ## [kappale] : 
 
-$$\begin{aligned}\left(\frac{\Delta\vartheta}{\Delta t}\right)_{0-2}&=\frac{60.0-56.0}{2}\,\text{K/min}\\&=2.0\,\text{K/min}\end{aligned}$$
+$$\begin{aligned}\left(\frac{\Delta\vartheta}{\Delta t}\right)_{0\text{ to }2}&=\frac{60.0-56.0}{2}\,\text{K/min}\\&=2.0\,\text{K/min}\end{aligned}$$
 
 ## [kappale] : 
 
-$$\begin{aligned}\left(\frac{\Delta\vartheta}{\Delta t}\right)_{8-10}&=\frac{47.0-44.5}{2}\,\text{K/min}\\&=1.25\,\text{K/min}\end{aligned}$$
+$$\begin{aligned}\left(\frac{\Delta\vartheta}{\Delta t}\right)_{8\text{ to }10}&=\frac{47.0-44.5}{2}\,\text{K/min}\\&=1.3\,\text{K/min}\end{aligned}$$
 
 ## [teksti] : 
 
@@ -422,7 +439,7 @@ The cup cools slower later, so the graph bends and a straight line is not a good
 
 (c) The curve at $5\,\text{min}$ lies between $53.0$ and $50.0\,{}^\circ\text{C}$, close to $51.5\,{}^\circ\text{C}$. Because the curve bends, a reading of about $51\,{}^\circ\text{C}$ to $52\,{}^\circ\text{C}$ is fine.
 
-Answer: $2.0$ and $1.25\,\text{K/min}$; the straight line is not a good model; about $51.5\,{}^\circ\text{C}$ at $5\,\text{min}$. At $20\,\text{min}$ the graph has no data, and the curve outside the data is a guess. Check: the estimate at $5\,\text{min}$ lies between the readings on each side.
+Answer: $2.0$ and $1.3\,\text{K/min}$ (two significant figures, as the $2.5\,\text{K}$ difference has); the straight line is not a good model; about $51.5\,{}^\circ\text{C}$ at $5\,\text{min}$. At $20\,\text{min}$ the graph has no data, and the curve outside the data is a guess. Check: the estimate at $5\,\text{min}$ lies between the readings on each side.
 
 ## [lista] wrapup: Wrap-up: Mission Log entry
 
