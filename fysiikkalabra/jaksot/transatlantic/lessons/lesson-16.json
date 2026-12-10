@@ -542,7 +542,7 @@
      "type": "teksti",
      "text": [
       "Given: five times for each version. Asked: the relative change in the mean time and whether it supports “$20\\,\\%$ faster”.",
-      "Principle: the change is $\\Delta t=t_\\text{after}-t_\\text{before}$ and the relative change is $\\Delta t/t_\\text{before}$ in per cent. No unit conversion is needed. The sums are $48.4\\,\\text{s}$ and $44.0\\,\\text{s}$."
+      "Principle: the relative change is $p=(t_2-t_1)/t_1$ in per cent, where $t_1$ is the mean before and $t_2$ the mean after. No unit conversion is needed. The sums are $48.4\\,\\text{s}$ and $44.0\\,\\text{s}$."
      ]
     },
     {
@@ -551,7 +551,7 @@
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}\\text{relative change}&=\\frac{t_2-t_1}{t_1}\\cdot100\\,\\%\\\\&=\\frac{8.80\\,\\text{s}-9.68\\,\\text{s}}{9.68\\,\\text{s}}\\cdot100\\,\\%\\\\&=-9.1\\,\\%\\end{aligned}$$"
+     "text": "$$\\begin{aligned}p&=\\frac{t_2-t_1}{t_1}\\cdot100\\,\\%\\\\&=\\frac{8.80\\,\\text{s}-9.68\\,\\text{s}}{9.68\\,\\text{s}}\\cdot100\\,\\%\\\\&=-9.1\\,\\%\\end{aligned}$$"
     },
     {
      "type": "teksti",
@@ -578,7 +578,7 @@
     {
      "type": "teksti",
      "text": [
-      "Given: $s=2.00\\,\\text{m}$, $t_1=9.68\\,\\text{s}$ and $t_2=8.80\\,\\text{s}$. Asked: the speeds and the relative change in speed.",
+      "Given: $s=2.00\\,\\text{m}$, $t_1=9.68\\,\\text{s}$ and $t_2=8.80\\,\\text{s}$. Asked: the speeds and the relative change $q$ in speed.",
       "Principle: average speed is distance over time, $v=s/t$. No unit conversion is needed."
      ]
     },
@@ -588,7 +588,7 @@
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}\\frac{v_2-v_1}{v_1}\\cdot100\\,\\%&=\\left(\\frac{t_1}{t_2}-1\\right)\\cdot100\\,\\%\\\\&=\\left(\\frac{9.68\\,\\text{s}}{8.80\\,\\text{s}}-1\\right)\\cdot100\\,\\%\\\\&=10.0\\,\\%\\end{aligned}$$"
+     "text": "$$\\begin{aligned}q&=\\frac{v_2-v_1}{v_1}\\cdot100\\,\\%\\\\&=\\left(\\frac{t_1}{t_2}-1\\right)\\cdot100\\,\\%\\\\&=\\left(\\frac{9.68\\,\\text{s}}{8.80\\,\\text{s}}-1\\right)\\cdot100\\,\\%\\\\&=10.0\\,\\%\\end{aligned}$$"
     },
     {
      "type": "teksti",
@@ -705,12 +705,12 @@
      "text": [
       "1. Cut at least $30\\,\\text{s}$: shorten the parts that do not support your one sentence. Keep the user, the demo, the evidence and the one sentence that you want the audience to remember.",
       "2. Say “we do not know yet”, then say how you would find out. Do not invent an answer.",
-      "3. The relative change in the mean time is:"
+      "3. With $t_1=10.0\\,\\text{s}$ and $t_2=9.0\\,\\text{s}$, the relative change $p$ in the mean time is:"
      ]
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}\\frac{t_\\text{after}-t_\\text{before}}{t_\\text{before}}\\cdot100\\,\\%&=\\frac{9.0\\,\\text{s}-10.0\\,\\text{s}}{10.0\\,\\text{s}}\\cdot100\\,\\%\\\\&=-10\\,\\%\\end{aligned}$$"
+     "text": "$$\\begin{aligned}p&=\\frac{t_2-t_1}{t_1}\\cdot100\\,\\%\\\\&=\\frac{9.0\\,\\text{s}-10.0\\,\\text{s}}{10.0\\,\\text{s}}\\cdot100\\,\\%\\\\&=-10\\,\\%\\end{aligned}$$"
     },
     {
      "type": "teksti",
