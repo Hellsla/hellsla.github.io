@@ -736,3 +736,121 @@ $$
 - In part a the result can be given in joules or kilojoules: $1850\,\text{J} = 1.85\,\text{kJ}$.
 - In part c the temperature can be calculated directly from the constant-pressure expression $\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}$ without the amount of substance.
 - In part c the temperature can be given in degrees Celsius: $T_2 - 273.15 \approx 900\,{}^\circ\text{C}$.
+
+## fy9-kaasut-s10
+
+### a)
+**Given:** pressure $p = 101\,\text{kPa}$, temperature $\theta = 15\,{}^\circ\text{C}$, volume $V = 1.5\,\text{m}^3$, molar mass of helium $M = 4.00\,\text{g/mol}$, $R = 8.31\,\text{J/(mol K)}$
+**Find:** the mass of the helium $m_\text{He}$
+**Principle:** The helium in the balloon is an ideal gas whose pressure is the outside air pressure, so the ideal gas law $pV = nRT$ gives the amount of substance (chapter *Ideal gas law*). The mass is the amount of substance times the molar mass.
+**Formula:** $n = \dfrac{pV}{RT}$ and $m_\text{He} = nM$
+**Conversions:** $T = 15 + 273.15 = 288.15\,\text{K}$, $p = 101\,\text{kPa} = 101\,000\,\text{Pa}$ and $M = 4.00\,\text{g/mol} = 4.00 \cdot 10^{-3}\,\text{kg/mol}$
+**Substitution:** $$
+\begin{aligned}
+n &= \dfrac{101\,000\,\text{Pa} \cdot 1.5\,\text{m}^3}{8.31\,\text{J/(mol K)} \cdot 288.15\,\text{K}} \\ &= 63.3\,\text{mol} \\
+m_\text{He} &= 63.3\,\text{mol} \cdot 4.00 \cdot 10^{-3}\,\text{kg/mol} \\ &= 0.253\,\text{kg}
+\end{aligned}
+$$
+**Answer:** The balloon holds $m_\text{He} \approx 0.253\,\text{kg}$ of helium, that is about $253\,\text{g}$, three significant figures like the given values.
+**Reasonableness:** The density of the helium is $\dfrac{0.253\,\text{kg}}{1.5\,\text{m}^3} = 0.169\,\text{kg/m}^3$, about $14\,\%$ of the density of air, $1.22\,\text{kg/m}^3$. The ratio equals the ratio of the molar masses, $4.00 : 29.0 = 0.138$, so helium is much lighter than air.
+
+### b)
+**Given:** mass of the skin and the instrument $0.85\,\text{kg}$, mass of the helium $0.253\,\text{kg}$ (part a), volume $V = 1.5\,\text{m}^3$, molar mass of air $M_\text{air} = 29.0\,\text{g/mol}$, $p = 101\,\text{kPa}$, $T = 288.15\,\text{K}$; $g = 9.81\,\text{m/s}^2$
+**Find:** the force diagram of the balloon just after release and the initial acceleration $a$
+**Principle:** In the force diagram the weight $\overline{G}$ points down from the centre of the balloon and the buoyant force $\overline{F}_\text{buoyant}$ points up, and the buoyant force is the longer. There are no other forces, because air resistance is ignored. The buoyant force is the weight of the air displaced by the balloon (Archimedes' law, chapter *Buoyancy*), and the volume of the displaced air is the volume $V$ of the balloon. The density of air follows from the ideal gas law. The balloon accelerates in the direction of the net force, and the skin, the instrument and the helium move with it (chapter *Newton's second law*).
+**Formula:** $F_\text{buoyant} = \rho_\text{air} V g$, $\rho_\text{air} = \dfrac{pM_\text{air}}{RT}$, $G = (m_\text{skin} + m_\text{He})\,g$ and $a = \dfrac{F_\text{buoyant} - G}{m_\text{skin} + m_\text{He}}$
+**Conversions:** $M_\text{air} = 29.0 \cdot 10^{-3}\,\text{kg/mol}$ and $p = 101\,000\,\text{Pa}$.
+**Substitution:** $$
+\begin{aligned}
+\rho_\text{air} &= \dfrac{101\,000 \cdot 0.0290}{8.31 \cdot 288.15} \\ &= 1.223\,\text{kg/m}^3 \\
+F_\text{buoyant} &= 1.223 \cdot 1.5 \\ &\cdot 9.81\,\text{N} \\ &= 18.0\,\text{N} \\
+m &= 0.85\,\text{kg} + 0.253\,\text{kg} \\ &= 1.103\,\text{kg} \\
+G &= 1.103\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &= 10.8\,\text{N} \\
+a &= \dfrac{18.0\,\text{N} - 10.8\,\text{N}}{1.103\,\text{kg}} \\ &= 6.51\,\text{m/s}^2
+\end{aligned}
+$$
+**Answer:** The initial acceleration is $a \approx 6.5\,\text{m/s}^2$ upwards (calculated value $6.51\,\text{m/s}^2$). The result has two or three significant figures, because the mass of the skin, $0.85\,\text{kg}$, is given with two.
+**Reasonableness:** The buoyant force is $18.0\,\text{N} : 10.8\,\text{N} \approx 1.7$ times the total weight, so the balloon rises steeply. Check: the balloon displaces $1.223 \cdot 1.5\,\text{kg} = 1.83\,\text{kg}$ of air, which weighs $18.0\,\text{N}$. The real initial acceleration is smaller, because air resistance and the inertia of the air that moves with the balloon slow it.
+
+### c)
+**Find:** how the buoyant force $F_\text{buoyant} = \rho_\text{air} V g$ changes when the balloon rises and the outside air pressure decreases at a constant temperature
+**Principle:** The buoyant force depends on the density of air and the volume of the balloon. At constant temperature the density of air, $\rho = \dfrac{pM}{RT}$, is proportional to the pressure. The amount of helium in the balloon does not change, and its pressure is the outside air pressure $p$, so $pV = nRT$ gives $V = \dfrac{nRT}{p}$: the volume is inversely proportional to the pressure.
+**Model answer:** When the balloon rises and the pressure drops to one half, for example, the density of air halves and the volume of the balloon doubles. The product $\rho_\text{air} V$ stays the same, so the buoyant force $\rho_\text{air} V g \approx 18\,\text{N}$ does not change with height. The same shows directly:
+
+$$
+\begin{aligned}
+\rho_\text{air} V &= \dfrac{pM_\text{air}}{RT} \cdot \dfrac{nRT}{p} \\
+&= nM_\text{air}
+\end{aligned}
+$$
+
+The pressure does not appear in the result at all. The balloon keeps rising with the same buoyant force until air resistance balances the forces or the skin no longer stretches.
+
+Assumptions: the temperature is constant and the skin does not resist the expansion. In reality the air gets colder higher up and the skin tightens. When the balloon no longer expands, the volume stays the same but the density of air decreases, and then the buoyant force starts to decrease; before that the skin may also burst.
+
+### Yleisiä virheitä
+- In part a the temperature is not converted to kelvins or the pressure to pascals.
+- In part b the density of air is taken as the value $1.29\,\text{kg/m}^3$ of the chapter, which is the value at $0\,{}^\circ\text{C}$. At $15\,{}^\circ\text{C}$ the density is $1.22\,\text{kg/m}^3$, and the difference raises the acceleration by about $14\,\%$ ($7.4\,\text{m/s}^2$).
+- In part b the buoyant force is calculated as the weight of the helium, $\rho_\text{He} V g$, instead of the weight of the displaced air.
+- In part b only the mass of the skin is used as the accelerated mass, or the weight of the helium is left out of the weight.
+- In part c the buoyant force is claimed to decrease because the air thins, although the balloon expands at the same time.
+
+### Hyväksytään myös
+- The buoyant force in part b can also be calculated from the amount of substance: the balloon displaces the same amount of air as there is helium in it, $n = 63.3\,\text{mol}$, so $F_\text{buoyant} = n M_\text{air}\,g \approx 18.0\,\text{N}$.
+
+## fy9-kaasut-s11
+
+### a)
+**Given:** bottom $12.0\,\text{m} \times 4.0\,\text{m}$, mass of the empty barge $m = 9.0\,\text{t}$, density of river water $\rho = 1000\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
+**Find:** the depth $h$ of the bottom below the water surface in centimetres
+**Principle:** The barge floats at rest, so the net force is zero and the buoyant force equals the weight: $F_\text{buoyant} = G$ (chapter *Buoyancy*). Under water there is a box with base area $A$ and height $h$, so the displaced volume is $V_\text{displ} = A h$.
+**Formula:** $\rho A h\,g = m g$, so $h = \dfrac{m}{\rho A}$
+**Conversions:** $9.0\,\text{t} = 9000\,\text{kg}$ and $A = 12.0\,\text{m} \cdot 4.0\,\text{m} = 48\,\text{m}^2$; at the end $1\,\text{m} = 100\,\text{cm}$.
+**Substitution:** $$
+\begin{aligned}
+\rho A &= 1000\,\text{kg/m}^3 \cdot 48\,\text{m}^2 \\ &= 48\,000\,\text{kg/m} \\
+h &= \dfrac{9000\,\text{kg}}{48\,000\,\text{kg/m}} \\ &= 0.1875\,\text{m} \\ &= 18.75\,\text{cm}
+\end{aligned}
+$$
+**Answer:** The bottom of the barge is about $19\,\text{cm}$ ($18.75\,\text{cm}$) below the water surface; two significant figures are enough, because the mass $9.0\,\text{t}$ is given with two.
+**Reasonableness:** The displaced water has a mass of $1000\,\text{kg/m}^3 \cdot 48\,\text{m}^2 \cdot 0.1875\,\text{m} = 9000\,\text{kg}$, the mass of the barge. The draught is small compared with the hull height $1.50\,\text{m}$, which fits an empty barge.
+
+### b)
+**Given:** height of the hull $1.50\,\text{m}$, freeboard at least $0.40\,\text{m}$, $A = 48\,\text{m}^2$, $\rho = 1000\,\text{kg/m}^3$, mass of the barge $9.0\,\text{t}$
+**Find:** the greatest allowed mass of the load $m_\text{load}$
+**Principle:** The freeboard is the difference between the height of the hull and the draught, so the draught may be at most $h_\text{max} = 1.10\,\text{m}$ (height of the hull $1.50\,\text{m}$ minus freeboard $0.40\,\text{m}$). For a floating barge $F_\text{buoyant} = G$, so the total mass for the greatest draught is $m_\text{tot} = \rho A h_\text{max}$. The load is the total mass minus the mass of the barge itself.
+**Formula:** $m_\text{tot} = \rho A h_\text{max}$ and $m_\text{load} = m_\text{tot} - m_\text{barge}$
+**Conversions:** The product $\rho A h_\text{max}$ comes out in kilograms; at the end $1000\,\text{kg} = 1\,\text{t}$.
+**Substitution:** $$
+\begin{aligned}
+m_\text{tot} &= 1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 48\,\text{m}^2 \\ &\cdot 1.10\,\text{m} \\ &= 52\,800\,\text{kg} \\ &= 52.8\,\text{t} \\
+m_\text{load} &= 52.8\,\text{t} - 9.0\,\text{t} \\ &= 43.8\,\text{t}
+\end{aligned}
+$$
+**Answer:** The barge may carry at most $43.8\,\text{t}$ of load in the river, three significant figures.
+**Reasonableness:** The draught grows from $0.1875\,\text{m}$ of the empty barge to $1.10\,\text{m}$, that is by $0.9125\,\text{m}$, and every metre of draught carries $1000 \cdot 48\,\text{kg} = 48\,\text{t}$. So the load is $0.9125 \cdot 48\,\text{t} = 43.8\,\text{t}$, the same result. The load is more than four times the mass of the barge itself, because the barge is wide and shallow.
+
+### c)
+**Given:** total mass $m_\text{tot} = 52.8\,\text{t}$ (part b), $A = 48\,\text{m}^2$, density of sea water $\rho_\text{sea} = 1.02 \cdot 10^3\,\text{kg/m}^3$, height of the hull $1.50\,\text{m}$
+**Find:** the draught $h$ in sea water and a justification of why it differs from that in the river
+**Principle:** At sea, too, the barge floats at rest, so $F_\text{buoyant} = G$. The total mass does not change, so the buoyant force is the same as in the river, $52.8\,\text{t} \cdot g \approx 518\,\text{kN}$. But the buoyant force is $\rho V_\text{displ}\,g$, and the density of sea water is greater. The same buoyant force therefore needs a smaller displaced volume $V_\text{displ} = A h$, and the draught decreases.
+**Formula:** $\rho_\text{sea} A h\,g = m_\text{tot}\,g$, so $h = \dfrac{m_\text{tot}}{\rho_\text{sea} A}$
+**Conversions:** $m_\text{tot} = 52.8\,\text{t} = 52\,800\,\text{kg}$
+**Substitution:** $$
+\begin{aligned}
+\rho_\text{meri} A &= 1020 \cdot 48\,\text{kg/m} \\ &= 48\,960\,\text{kg/m} \\
+h &= \dfrac{52\,800\,\text{kg}}{48\,960\,\text{kg/m}} \\ &= 1.078\,\text{m}
+\end{aligned}
+$$
+**Answer:** The draught in sea water is $h \approx 1.08\,\text{m}$, that is $2.2\,\text{cm}$ smaller than in the river ($1.10\,\text{m}$). The freeboard grows to $1.50\,\text{m} - 1.078\,\text{m} = 0.42\,\text{m}$, so the barge meets the safety rule ($\ge 0.40\,\text{m}$) at sea too, and the load calculated for the river may be carried at sea.
+**Reasonableness:** The ratio of the draughts, $\dfrac{1.078}{1.10} = 0.980$, equals the ratio of the densities, $\dfrac{1000}{1020} = 0.980$: the displaced volume is inversely proportional to the density of the liquid. The mass $52.8\,\text{t}$ needs $52.8\,\text{m}^3$ of river water but only $51.8\,\text{m}^3$ of sea water.
+
+### Yleisiä virheitä
+- In part a the tonnes are not converted to kilograms, or the draught is left in metres although centimetres are asked for.
+- In part b the total mass $52.8\,\text{t}$ is given as the answer and the mass of the barge itself is not subtracted.
+- In part b the freeboard is forgotten and the whole hull height $1.50\,\text{m}$ is taken as the greatest draught (load $63.0\,\text{t}$).
+- In part c the barge is said to sink deeper at sea, although a greater density gives the same buoyant force with a smaller volume.
+- In part c the justification only says that sea water carries better and does not mention that the buoyant force equals the weight.
+
+### Hyväksytään myös
+- Parts a and b can be solved through the displaced volume: $V_\text{displ} = m/\rho$ and the draught $h = V_\text{displ}/A$.

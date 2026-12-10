@@ -1,5 +1,5 @@
 {
-  "intro": "Tässä on kahdeksan ylioppilaskokeen tyylistä tehtävää. Niissä tarvitaan tunnin asioita: lämpömäärää, olomuodon muutoksia, lämpötasapainoa, lämpölaajenemista ja lämmön siirtymistä. Ratkaise tehtävät samalla tavalla kuin kokeessa. Kerro ensin, mihin energia menee. Ratkaise sitten kysytty suure kaavasta ennen kuin sijoitat luvut. Arvioi lopuksi, onko tulos järkevä. Avaa mallivastaus ja pisteytys vasta, kun ratkaisusi on valmis.",
+  "intro": "Tässä on kymmenen ylioppilaskokeen tyylistä tehtävää. Niissä tarvitaan tunnin asioita: lämpömäärää, olomuodon muutoksia, kylläistä höyryä, lämpötasapainoa, lämpölaajenemista ja lämmön siirtymistä. Ratkaise tehtävät samalla tavalla kuin kokeessa. Kerro ensin, mihin energia menee. Ratkaise sitten kysytty suure kaavasta ennen kuin sijoitat luvut. Arvioi lopuksi, onko tulos järkevä. Avaa mallivastaus ja pisteytys vasta, kun ratkaisusi on valmis.",
   "tasks": [
     {
       "id": "fy9-lampo-s1",
@@ -1114,6 +1114,291 @@
         "math": "fy3-7",
         "concept": "fy3-7",
         "communication": "fy3-14"
+      }
+    },
+    {
+      "id": "fy9-lampo-s9",
+      "title": "Huurtuva juomalasi",
+      "source": "example",
+      "source_note": "Huone ja sen luvut ovat keksitty esimerkki. Kylläisen vesihöyryn arvot ovat MAFY-taulukoista.",
+      "skills": [
+        "fy3-7",
+        "fy3-10",
+        "fy3-9"
+      ],
+      "text": "Olohuoneen ilman lämpötila on $20\\,{}^\\circ\\text{C}$ ja suhteellinen kosteus on $70\\,\\%$. Huoneen tilavuus on $40\\,\\text{m}^3$. Huoneeseen tuodaan juomalasi, jonka pinta on $10\\,{}^\\circ\\text{C}$. Kylläisen vesihöyryn arvot ovat MAFY-taulukoista. Paine on lämpötilassa $10\\,{}^\\circ\\text{C}$ $1{,}227\\,\\text{kPa}$ ja lämpötilassa $20\\,{}^\\circ\\text{C}$ $2{,}339\\,\\text{kPa}$. Tiheys on lämpötilassa $10\\,{}^\\circ\\text{C}$ $9{,}41\\,\\text{g/m}^3$. Vesihöyryn moolimassa on $18{,}0\\,\\text{g/mol}$ ja kaasuvakio on $R = 8{,}31\\,\\text{J/(mol K)}$. Vesihöyry käyttäytyy kuin ideaalikaasu.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "Kuinka suuri on vesihöyryn osapaine huoneilmassa?",
+          "hints": [
+            "Mitä suhteellinen kosteus kertoo? Mihin paineeseen vesihöyryn osapainetta verrataan?",
+            "Suhteellinen kosteus on vesihöyryn osapaine jaettuna saman lämpötilan kylläisen höyryn paineella. Lue kylläisen höyryn paine huoneen lämpötilassa."
+          ],
+          "answer": {
+            "value": 1.637,
+            "unit": "kPa",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$\\varphi = \\dfrac{p_\\text{v}}{p_\\text{k}}$, joten $p_\\text{v} = \\varphi\\,p_\\text{k}$"
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "$p_\\text{v} = \\varphi\\,p_\\text{k} \\approx 1{,}64\\,\\text{kPa}$, kun $p_\\text{k}$ on luettu lämpötilalle $20\\,{}^\\circ\\text{C}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Prosentti desimaaliluvuksi ($70\\,\\% = 0{,}70$). Vastaus kilopascaleina kolmella merkitsevällä numerolla."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "word",
+          "points": 4,
+          "text": "Huurtuuko juomalasin pinta? Perustele kastepisteen avulla.",
+          "hints": [
+            "Mitä tapahtuu ilmalle lasin pinnan lähellä? Mikä on kastepiste?",
+            "Vesihöyry tiivistyy, kun sen osapaine olisi suurempi kuin kylläisen höyryn paine. Vertaa a-kohdan osapainetta kylläisen höyryn paineeseen lämpötilassa $10\\,{}^\\circ\\text{C}$."
+          ],
+          "criteria": [
+            {
+              "text": "Perustelee kastepisteellä: ilman jäähtyessä vesihöyryn osapaine pysyy lähes samana, mutta kylläisen höyryn paine pienenee. Kastepisteessä ne ovat yhtä suuret. Sen alapuolella höyryä tiivistyy pisaroiksi.",
+              "tag": "concept",
+              "points": 2
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "Vertaa lukuja: $1{,}64\\,\\text{kPa} > 1{,}227\\,\\text{kPa}$. Osapaine on siis suurempi kuin kylläisen höyryn paine lämpötilassa $10\\,{}^\\circ\\text{C}$."
+            },
+            {
+              "key": "conclusion",
+              "points": 1,
+              "detail": "Päättelee, että lasi huurtuu, koska huoneilman kastepiste on yli $10\\,{}^\\circ\\text{C}$ (mutta alle $20\\,{}^\\circ\\text{C}$)."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "Kuinka suuri on huoneilmassa olevan vesihöyryn massa?",
+          "hints": [
+            "Mikä yhtälö antaa kaasun ainemäärän, kun paine, tilavuus ja lämpötila tunnetaan? Mikä paine kuuluu vesihöyrylle?",
+            "Käytä tilanyhtälöä $p_\\text{v} V = nRT$ vesihöyrylle. Lämpötila on laskettava kelvineinä. Massa saadaan tulosta $m = nM$."
+          ],
+          "answer": {
+            "value": 484.0,
+            "unit": "g",
+            "tolerance": 0.04
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$p_\\text{v} V = nRT$ ja $m = nM$, missä $p_\\text{v}$ on vesihöyryn osapaine"
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$n = \\dfrac{p_\\text{v} V}{RT} \\approx 26{,}9\\,\\text{mol}$ ja $m = nM \\approx 484\\,\\text{g}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Celsiusasteet kelvineiksi ja kilopascalit pascaleiksi. Vastaus grammoina kolmella merkitsevällä numerolla."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 4,
+          "text": "Yöllä huone jäähtyy lämpötilaan $10\\,{}^\\circ\\text{C}$. Ikkunat ovat kiinni, eikä vesihöyryä pääse huoneesta pois. Kuinka paljon vettä tiivistyy huoneessa?",
+          "hints": [
+            "Kuinka paljon vesihöyryä $40\\,\\text{m}^3$:n huone voi enintään sisältää lämpötilassa $10\\,{}^\\circ\\text{C}$?",
+            "Kylläisen vesihöyryn tiheys kertoo, kuinka paljon höyryä mahtuu tilavuusyksikköön: $m_\\text{kyll} = \\rho_\\text{k} V$. Ylimääräinen osa tiivistyy."
+          ],
+          "answer": {
+            "value": 108.0,
+            "unit": "g",
+            "tolerance": 0.05
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$m_\\text{tiiv} = m - \\rho_\\text{k} V$, missä $\\rho_\\text{k} V$ on suurin vesihöyryn massa huoneessa lämpötilassa $10\\,{}^\\circ\\text{C}$"
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$\\rho_\\text{k} V = 9{,}41\\,\\text{g/m}^3 \\cdot 40\\,\\text{m}^3 = 376\\,\\text{g}$ ja $m_\\text{tiiv} = 484\\,\\text{g} - 376\\,\\text{g} \\approx 108\\,\\text{g}$."
+            },
+            {
+              "key": "assumptions",
+              "points": 1,
+              "detail": "Mainitsee oletukset: huone on tiivis, lämpötila on sama koko huoneessa ja kaikki ylimääräinen höyry tiivistyy. Todellisuudessa vesi tiivistyy kylmille pinnoille."
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy3-7",
+        "math": "fy3-10",
+        "communication": "fy3-7",
+        "transfer": "fy3-7"
+      }
+    },
+    {
+      "id": "fy9-lampo-s10",
+      "title": "Suljettu paineastia",
+      "source": "example",
+      "source_note": "Astia ja sen luvut ovat keksitty esimerkki. Kylläisen vesihöyryn paineet ovat MAFY-taulukoista.",
+      "skills": [
+        "fy3-7",
+        "fy3-10",
+        "fy3-9"
+      ],
+      "text": "Jäykkä ja tiivis astia suljetaan lämpötilassa $20\\,{}^\\circ\\text{C}$. Astian tilavuus on $1{,}0\\,\\text{l}$. Astiassa on ilmaa ja vähän vettä. Kokonaispaine on suljettaessa $101\\,\\text{kPa}$. Vettä on niin paljon, että nestettä on jäljellä myös lämmitettäessä. Nesteen tilavuutta ja astian laajenemista ei oteta huomioon. Astian vesihöyry on aina kylläistä. Ilma käyttäytyy kuin ideaalikaasu, ja sen ainemäärä pysyy vakiona. Kylläisen vesihöyryn paine (MAFY-taulukot) on lämpötilassa $20\\,{}^\\circ\\text{C}$ $2{,}339\\,\\text{kPa}$, lämpötilassa $30\\,{}^\\circ\\text{C}$ $4{,}246\\,\\text{kPa}$ ja lämpötilassa $100\\,{}^\\circ\\text{C}$ $101{,}325\\,\\text{kPa}$.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "Kuinka suuri on ilman osapaine astiassa suljettaessa?",
+          "hints": [
+            "Mistä osapaineista astian kokonaispaine koostuu? Mikä osa kuuluu vesihöyrylle?",
+            "Kokonaispaine on ilman ja vesihöyryn osapaineiden summa. Kylläisen höyryn paine lämpötilassa $20\\,{}^\\circ\\text{C}$ on annettu."
+          ],
+          "answer": {
+            "value": 98.66,
+            "unit": "kPa",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$p = p_\\text{ilma} + p_\\text{höyry}$, joten $p_\\text{ilma} = p - p_\\text{höyry}$"
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "Vesihöyry on kylläistä: $p_\\text{ilma} = p - p_\\text{k} \\approx 98{,}7\\,\\text{kPa}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Molemmat paineet samassa yksikössä. Vastaus kilopascaleina kolmella merkitsevällä numerolla."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 5,
+          "text": "Astia lämmitetään lämpötilaan $30\\,{}^\\circ\\text{C}$. Laske astian kokonaispaine.",
+          "hints": [
+            "Mitkä suureet pysyvät samoina ilmalle? Mikä paine kuuluu vesihöyrylle uudessa lämpötilassa?",
+            "Ilman tilavuus ja ainemäärä ovat vakioita, joten $\\dfrac{p}{T}$ on vakio. Vesihöyry on kylläistä, joten sen paine luetaan taulukosta uudelle lämpötilalle.",
+            "Laske ilman uusi osapaine suhteesta $\\dfrac{p_\\text{ilma}'}{T'} = \\dfrac{p_\\text{ilma}}{T}$ kelvinlämpötiloilla. Lisää siihen kylläisen höyryn paine."
+          ],
+          "answer": {
+            "value": 106.3,
+            "unit": "kPa",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "text": "Päättelee, että vesihöyry on kylläistä. Sen paine on siis kylläisen höyryn paine lämpötilassa $30\\,{}^\\circ\\text{C}$, eikä sitä lasketa tilanyhtälön suhteesta.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "Ilmalle vakiotilavuudessa $\\dfrac{p_\\text{ilma}'}{T'} = \\dfrac{p_\\text{ilma}}{T}$ ja $p' = p_\\text{ilma}' + p_\\text{höyry}'$"
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$p_\\text{ilma}' \\approx 102{,}0\\,\\text{kPa}$ ja $p' = p_\\text{ilma}' + p_\\text{k}' \\approx 106{,}3\\,\\text{kPa}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Lämpötilat kelvineinä suhteessa. Vastaus kilopascaleina kolmella tai neljällä merkitsevällä numerolla."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "Astia lämmitetään vielä kiehuvassa vesihauteessa lämpötilaan $100\\,{}^\\circ\\text{C}$. Laske astian kokonaispaine.",
+          "hints": [
+            "Tee sama kuin b-kohdassa uudessa lämpötilassa. Mikä on kylläisen höyryn paine lämpötilassa $100\\,{}^\\circ\\text{C}$?",
+            "Laske ilman osapaine lämpötilassa $100\\,{}^\\circ\\text{C}$ suoraan alkutilasta, a-kohdan arvosta $98{,}66\\,\\text{kPa}$. Lisää siihen kylläisen höyryn paine."
+          ],
+          "answer": {
+            "value": 227.0,
+            "unit": "kPa",
+            "tolerance": 0.03
+          },
+          "criteria": [
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "$p' = p_\\text{ilma}\\,\\dfrac{T'}{T} + p_\\text{höyry}'$"
+            },
+            {
+              "key": "calculation",
+              "points": 2,
+              "detail": "$p_\\text{ilma}' \\approx 125{,}6\\,\\text{kPa}$ ja $p' = p_\\text{ilma}' + p_\\text{k}' \\approx 227\\,\\text{kPa}$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Paine on yli kaksinkertainen ilmanpaineeseen verrattuna. Astian on siis kestettävä noin $126\\,\\text{kPa}$:n ylipaine. Höyry on kylläistä, joten nestettä pitää olla riittävästi."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 3,
+          "text": "Vertaa, kuinka paljon ilman osapaine ja kuinka paljon vesihöyryn paine kasvavat lämpötilasta $20\\,{}^\\circ\\text{C}$ lämpötilaan $100\\,{}^\\circ\\text{C}$. Selitä, miksi vesihöyryn paine kasvaa niin paljon enemmän.",
+          "hints": [
+            "Mitä ilman ja vesihöyryn hiukkasmäärille tapahtuu, kun astiaa lämmitetään?",
+            "Ilman ainemäärä on vakio, joten sen paine kasvaa verrannollisena lämpötilaan. Vesihöyryn paine seuraa höyrynpainekäyrää, ja sitä ylläpitää nesteen haihtuminen."
+          ],
+          "criteria": [
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "Ilman osapaine kasvaa $125{,}6 - 98{,}7 \\approx 27\\,\\text{kPa}$ ja vesihöyryn paine $101{,}3 - 2{,}3 \\approx 99\\,\\text{kPa}$. Höyry aiheuttaa noin $80\\,\\%$ kasvusta."
+            },
+            {
+              "text": "Selittää: ilman ainemäärä on vakio, joten sen paine kasvaa suoraan kelvinlämpötilan mukana. Lämmetessä nestettä haihtuu lisää ja höyryn hiukkasmäärä kasvaa. Siksi kylläisen höyryn paine kasvaa paljon nopeammin kuin lämpötila.",
+              "tag": "concept",
+              "points": 2
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "fy3-7",
+        "math": "fy3-10"
       }
     }
   ]
