@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a14dcf70d249d4ff
+CONTENT-HASH: 8b4adce2afe51ab5
+SCOPE: delta added-exercise from a14dcf70d249d4ff base 59cea5741c08
 ## Blocking
 (none)
 ## Polish
-(none)
+- fy3-15-L2-10 — near copy of L2-03 (wood chips, 150 MW, same chain η = P_s/P_o, m = E/H); only the order-of-magnitude form is new. Consider different numbers or a different question (e.g. wagons per day).
 ## Checked
-- Delta: Annettu now writes the CHP heat as 0,560 P_o,CHP instead of P_o,B.
-- This matches the Kaava rows (P_k,CHP = 0,560 P_o,CHP; P_o,B = P_o,CHP + boiler fuel), so the plant's own fuel power is no longer confused with the total of option B.
-- The numbers are unchanged: 312,5 MW, 175,0 MW, 340,28 MW, difference 131,94 MW; Kysytty still asks P_o,A − P_o,B.
-- Judged from the diff and the solutions file on disk. Hash unchanged at start and end.
+- L2-10: question last, data given, choice plus reasoning; distractors are real errors (hour instead of day, H misread by 10 and 1000, hyötysuhde misplaced) and the numbers check (72 t, 17 000 t, 276 t, 691 t, 1728 t).
+- Solution: principle, P_o = P_s/η, E = P_o t, m = E/H, ranges, rail-wagon sanity check; the wording 'selvästi alle puolen välin' is loose but correct for 1,7.
+- Level 2 fits (three-step chain with day to seconds conversion).
+- Judged from the packet (added exercise, its solution, the set list); captures not opened. Hash unchanged at start and end.

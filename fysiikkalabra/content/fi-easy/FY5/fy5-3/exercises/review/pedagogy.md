@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 1253e5523bf2b9f5
-none
+CONTENT-HASH: cbf45de3cbcfab83
+SCOPE: delta added-exercise from 1253e5523bf2b9f5 base 16be6589b711
 
 ## Blocking
-(none)
 
 ## Polish
-- solutions.md CD task (Vastaus, ~line 275) — the paragraph split cuts the answer in the middle: part c) begins after "Vastauksessa on kaksi merkitsevää numeroa…". Start the new paragraph at "c)".
-- solutions.md L2 Kaava rows of `v = 2πr/T` alone (lines 5, 287, 297) are fine; the unchanged f = 1/T row could say where T comes from, but one step is enough.
+- exercises.json (fy5-3-L1-12) — the text ends with the definition of suuruusluokka, not the question — end with "Mikä on nopeuden suuruusluokka?".
+- exercises.json (fy5-3-L1-12) — `kind` lists "reasoning" but there is no reason step — drop it or add one.
+- Placement: an order-of-magnitude estimate with km and h conversions is the top of Level 1; it fits as the last Level 1 task, but L1-11 (days to seconds) already trains the same conversion.
 
 ## Checked
-- Kaava steps now start from v = 2πr/T and T = 1/f, then simplify to v = 2πrf before substitution.
-- Proportion tasks (rotating blade, runners) derive v_2/v_1 = r_2/r_1 from the basic equation; the cancelling of T (or t) is visible.
-- Chain-drive task: chain speed equal on both sprockets, then f_t, then u; logical and complete.
-- Earth-rotation task: r = R cos φ, then v = 2πr/T combined symbolically.
-- CD task: v = 2πrf, f, N, s, t listed as separate rows; each is simple enough to follow.
-- Sijoitus, answers and tolerances unchanged; substitution uses the last symbolic form.
-- Finnish unchanged and correct.
+- The round-1 blocking fix is done: the 10^6 feedback now reads correctly ($v \approx 1{,}7\cdot10^{6}\,\text{m/s}$).
+- Answer 10^3 is right (464 m/s, factor 4,6 > 3); the feedback names this as "lähempänä tuhatta".
+- Distractors each match one real error and their numbers check: 10^2 (r/T, 74 m/s), 10^4 (T = 1 h, 11 100 m/s), 10^6 (T = 24, 1,7·10^6 m/s).
+- The solution can be followed step by step: principle, symbolic formula, mental estimate, exact calculation, sensibility check.
+- Not a repeat of the worked example (washing machine), L1-11 (orbit) or L3-04 (rocket launch with a table).
+- The set mixes kinds well (model/estimation is new at Level 1), and the Level 1 progression holds.
+- Finnish: "24 h:ssa" and the other case endings are fine; the context is recognisable.
+- The line formatting at 360 px in the L1 captures was not re-opened; the change is text only.

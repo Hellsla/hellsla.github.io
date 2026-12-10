@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d779c3fd22d3a1e2
+CONTENT-HASH: 2df36472e10b6147
 
 ## Blocking
 
 ## Polish
-- solutions.md:206 (helium cylinder and balloons, Formula): part c) also computes the balloons still available, $(n_3 - n_\text{end})/n_\text{b}$, but the chain does not show it. Fix: add the rows $n_\text{end} = p_\text{b}V/(RT_3)$ and $N' = (n_3 - n_\text{end})/n_\text{b}$.
+- solutions.md:181 (fy3-10-L2-10, Conversion) — $T = 20 + 273.15 = 293\,\text{K}$ has no unit on the first terms — write $T = (20 + 273.15)\,\text{K} = 293\,\text{K}$.
+- solutions.md:206 — the earlier polish item (balloons still available, chain rows) still stands.
 
 ## Checked
-- The Round 1 Blocking item is fixed. The balloon chain now uses $n_\text{b} = p_\text{b}V_\text{b}/(RT_\text{b})$ and $N = \Delta n/n_\text{b}$, the same symbols as the Given, Conversions and Substitution. No $\text{p}$-subscript symbol is left in the file.
-- Every changed Formula step is an aligned block that starts from $pV = nRT$ (or $M = m/n$) and solves symbolically to the form the Substitution uses.
-- Combined gas law (diesel, $V_2$): derived from two equations of state with $n$ and $R$ constant. The results are $555\,{}^\circ\text{C}$ and $2.31\,\textsf{l}$.
-- The molar mass $27.9\,\text{g/mol}$ is correct. Argon window: $d = \Delta m\,RT/(pA(M_\text{Ar} - M_\text{air}))$, which is correct.
-- Leaking tyre $5.47\,\%$, cylinder refill $0.719\,\text{kg}$ and the $(T, V)$ series $n = kp/R = 4.95\,\text{mmol}$ are all correct.
-- Isochores: $n_\text{A} - n_\text{B} = 0.0241\,\text{mol}$ and $n_\text{A}/n_\text{B} = p_\text{A}/p_\text{B}$ are correct.
-- Helium recomputed: $n_1 = 12.29\,\text{mol}$, $n_3 = 5.318\,\text{mol}$, $m = 27.9\,\text{g}$, $33.7$ balloons used and $21.7$ still available. Each matches.
-- Weather balloon: $105.4\,\text{mol}$, $7.38\,\text{m}^3$, $15.69\,\text{m}^3$ and $12.8\,\text{km}$ match. The argon cylinder's $3.05\,\text{MPa}$ matches.
+- The diff in L2-08 and L3-03 only moves the bar definition inside one formula. No number changed.
+- New `fy3-10-L2-10`: $n = pV/(RT)$ with $T$ in kelvins.
+- Recomputed: $n = 10^{5}\cdot168/(8.31\cdot293.15) = 6.90\cdot10^{3}\,\text{mol}$, which gives $10^{4}\,\text{mol}$. The extremes come to $4.24\cdot10^{3}$ and $1.00\cdot10^{4}\,\text{mol}$, both $10^{4}$.
+- Distractors: the floor area gives $2.3\cdot10^{3}\,\text{mol}$, $T = 20$ gives $1.0\cdot10^{5}\,\text{mol}$ and $R = 0.0831$ gives $6.9\cdot10^{5}\,\text{mol}$. Each matches its decade and stated error, and exactly one option is correct.
+- Reasons: only $n = pV/(RT)$ with $V = lwh$ and $T$ in kelvins is correct. The factor $293/20 = 14.6$ is right, and the $N$ versus $n$ feedback is correct.
+- Reasonableness: $6.9\cdot10^{3}\,\text{mol} \cdot 29\,\text{g/mol} = 200\,\text{kg}$, and $1.2\,\text{kg/m}^3 \cdot 168\,\text{m}^3 = 202\,\text{kg}$. The two agree.
+- answers.py: the asserts match the solution's reference and extremes.
 - The hash was the same at the start and the end.

@@ -1,22 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: fd9908d0a3796bfd
-none
+CONTENT-HASH: a1fd095c7205aad8
+SCOPE: delta added-exercise from fd9908d0a3796bfd base 16be6589b711
 
 ## Blocking
-(none)
 
 ## Polish
-- solutions.md:67 (the gondola, L2-02) — r = d/2 comes last in the chain, after it has been used in T = 2πr/v; put r = d/2 first or add T = πd/v. Not an error: the Conversions step computes r first.
-- solutions.md:283 (the CD, L3-05) — r_av appears in s = N·2πr_av without its own line r_av = (r_1 + r_2)/2; add it to the chain.
-- solutions.md:185 (the carousel seat, L2-… with ten revolutions) — the Kaava is still a row of separate formulas (t_av, T, v). The data task fits that, but T = t_av/10 could be substituted into v = 2πr/T to give one final symbolic expression.
+- fy5-3-L1-12 solution vs correct-option feedback: the head estimate gives 4.4·10^2 m/s, the feedback and the closer calculation 4.6·10^2 m/s; say "about 4.5·10^2" in one place or use one value.
+- The rounding rule (nearest power of ten, boundary about 3) appears only in the solution; a Level 1 student may answer 10^2 for 4.6·10^2. Name the rule in the task or in the correct-option feedback.
 
 ## Checked
-- The diff in the packet shows the new Kaava steps flattened to one line; the file has them as aligned rows, one equation per row, in the order basic equation → rearrangement → last form.
-- The blade tip, record and test tube tasks start from v = 2πr/T and T = 1/f before v = 2πrf; the frequency form is derived rather than assumed.
-- The proportion tasks (the blade point and the runners) write each speed from the basic equation, divide them and end with v_2 = (r_2/r_1) v_1; the cancellation of T (or t) is visible.
-- The puck first gets s = vt, then the Pythagorean step, and d = sqrt(r² + (vt)²).
-- The bicycle task derives the chain speed, then f_r, then u, and ends with the symbolic form u = 2πR (r_f/r_r) f_f used in the substitution.
-- The latitude task ends in v = 2πR cos φ / T, and the Substitution uses it.
-- The sprockets of the record player: same pattern. Principle paragraphs are split into one idea each; no reasoning is lost.
-- Substitution, answers and tolerances unchanged; the figure karuselli is unchanged.
-- The content hash at the start and end is the same as the packet's.
+- The earlier Blocking (broken brace placeholder in the 10^6 feedback) is fixed: it now reads $v \approx 1.7\cdot10^{6}\,\text{m/s}$.
+- Level 1 fits: one formula v = 2πr/T and a rough estimate; it does not repeat L1-11 (Earth round the Sun) or the worked example, and L3-04 uses the rotation in a different, harder way.
+- The distractor errors are real misconceptions (no 2π, T = 1 h, hours not converted), and each feedback names its error.
+- The situation comes first and the question last; the context (speed at the equator) is recognisable and uses only what the lesson teaches.
+- The solution follows the step form: symbols, estimate, closer calculation, reasonableness; it can be followed by a student who could not solve the task.
+- The mix of kinds in the set (model/reasoning added) is acceptable; the level counts exceed the minimums.
