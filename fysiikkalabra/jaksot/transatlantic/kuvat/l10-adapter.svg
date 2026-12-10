@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="presentation" focusable="false"><title>A square part on the left, a tapering adapter in the middle and a round part on the right</title>
-<rect x="0" y="0" width="640" height="250" fill="#fffdf8"/>
 <rect x="50" y="80" width="130" height="130" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
 <path d="M180 80L428 105V185L180 210Z" fill="#fca5c7" stroke="#012169" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="480" cy="145" r="52" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
-<circle cx="480" cy="145" r="30" fill="#fffdf8" stroke="#1971c2" stroke-width="3"/>
+<circle cx="480" cy="145" r="30" fill="none" stroke="#1971c2" stroke-width="3"/>
 <foreignObject x="30" y="30" width="170" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{square, }a$</div></foreignObject>
 <foreignObject x="240" y="30" width="140" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{adapter}$</div></foreignObject>
 <foreignObject x="420" y="30" width="120" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{round, }d$</div></foreignObject>
