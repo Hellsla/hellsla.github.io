@@ -11,6 +11,9 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 
 ROUND 2: the page changed after the round-1 reports (`*-review-round1.md` in this folder). Check that every round-1 finding of your own kind is fixed and nothing new broke. Also: the figures' full-size cream background tile was removed (transparent now); the technological-possibility / speculation definitions and a decision question were added; a filled example planner replaced the empty column; sol-ex5 was rewritten. Screenshots are new (15 + 11).
 
+
+ROUND 3 (science delta): after `science-review-round2.md` the sol-ex6 label reason, the decision rule in `labels` (a model question added) and the vocabulary row `speculation` changed. Check those and that nothing else broke.
+
 ---
 
 ## [teksti] question: Essential question
@@ -116,7 +119,7 @@ ROUND 2: the page changed after the round-1 reports (`*-review-round1.md` in thi
   ],
   [
    "speculation",
-   "an idea with no test or evidence yet",
+   "an idea for which we know no way to build it yet",
    "That is speculation, not a fact."
   ],
   [
@@ -144,7 +147,7 @@ ROUND 2: the page changed after the round-1 reports (`*-review-round1.md` in thi
 ## [teksti] labels: How believable is your idea?
 {
  "text": [
-  "Every idea in a story can be given one of five labels, from the safest to the freest. They are the labels of the course magazine. Figure 2 shows them in order. To choose, ask in order. Is it measured and checked? Then it is established knowledge. Do we know how to build it, so that it only has to be built or made bigger? Then it is a technological possibility. Does it break a law of physics? Then it is fiction. If we do not know how to build it, but no law forbids it, it is speculation. A story may use any label, but the writer should know which one it is."
+  "Every idea in a story can be given one of five labels, from the safest to the freest. They are the labels of the course magazine. Figure 2 shows them in order. To choose, ask in order. Is it measured and checked? Then it is established knowledge. Is it a tested simplification of something measured? Then it is a model. Do we know how to build it, so that it only has to be built or made bigger? Then it is a technological possibility. Does it break a law of physics? Then it is fiction. If we do not know how to build it, but no law forbids it, it is speculation. A story may use any label, but the writer should know which one it is."
  ]
 }
 
@@ -617,7 +620,7 @@ ROUND 2: the page changed after the round-1 reports (`*-review-round1.md` in thi
     "Social: the town has fresh food all year. The people who gain are the families who eat it; the people who lose are the neighbours who worked on the old farms and now have to find new tasks.",
     "Economic: the cost of food falls. The shoppers gain; the farm workers and the suppliers of old farm tools lose income.",
     "Ethical: the robot collects data about the town’s food use. People gain a steadier supply, but they must ask who owns the data and whether people may say no.",
-    "Label: technological possibility, because it is an engineering idea that no law of physics forbids; how cheap it can become is an open question.",
+    "Label: technological possibility, because we know how to build farm robots, so the idea only has to become cheaper; how cheap it can become is an open question.",
     "Check: each consequence has a gain and a loss, which shows that the technology is not simply good or bad."
    ]
   }
