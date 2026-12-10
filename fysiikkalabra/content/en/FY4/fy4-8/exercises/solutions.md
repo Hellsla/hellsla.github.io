@@ -254,6 +254,23 @@ The car would stop only at the starting height of $20\,\text{m}$.
 
 5 false. Friction would decrease the mechanical energy of the car, but an equal amount of energy would be transferred to the internal energy of the track, the wheels and the air. The total energy is conserved.
 
+## fy4-8-L1-10
+**Asked:** the order of magnitude of the speed $v$ at which the diver hits the water.
+**Principle:** Air resistance is ignored, so mechanical energy is conserved: at the edge of the platform there is only potential energy and at the water surface only kinetic energy, $mgh = \tfrac{1}{2}mv^2$. The mass cancels.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Height $h \approx 5.0\,\text{m}$ (given; a reasonable range is $4.5\ldots5.5\,\text{m}$). The initial speed is zero and the gravitational acceleration is $g = 9.81\,\text{m/s}^2$. Air resistance is small.
+
+**Formula in symbols.** $v = \sqrt{2gh}$.
+
+**Estimate in your head.** With $g \approx 10\,\text{m/s}^2$, $v \approx \sqrt{100} = 10\,\text{m/s}$, so about $10^{1}\,\text{m/s}$.
+
+**Closer calculation.** $$\begin{aligned} &v \\ &= \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 5.0\,\text{m}} \\ &= \sqrt{98.1\,\text{m}^2/\text{s}^2} \\ &\approx 9.9\,\text{m/s} \end{aligned}$$. The factor $9.9$ is above $3$, so the order of magnitude is $10^{1}\,\text{m/s}$.
+
+**Answer:** $10^{1}\,\text{m/s}$.
+
+**Reasonableness:** With a height of $4.5\ldots5.5\,\text{m}$ the speed is $9.4\ldots10.4\,\text{m/s}$, always the same order of magnitude. Comparison: $10\,\text{m/s} = 36\,\text{km/h}$ is cycling speed, which fits a five-metre fall.
+
 ## fy4-8-L2-08
 **Given:** points read from the graph: $(4.0\,\text{m/s};\,4.0\,\text{J})$ and $(6.0\,\text{m/s};\,9.0\,\text{J})$; $g = 9.81\,\text{m/s}^2$; the zero level is the ground, so at the start $E_{\text{p}0} = 0$
 **Find:** the height $h$ in $\text{m}$

@@ -5,6 +5,13 @@ other than the weight (friction, air resistance, a pull or a push); the work of 
 Prints {id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json, math
 
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+
+
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
+
 g = 9.81
 a = {}
 # Level 1: one formula, values given
@@ -67,4 +74,9 @@ m_100 = F_100 / g                                         # d) check: 12 000 kg 
 F_long = Ek_p / 1.0                                       # e) the same energy taken away over 1,0 m: 7716 N ≈ 7,7 kN
 F_short = Ek_p / 0.05                                     # e) over 0,05 m: 154 321 N ≈ 150 kN (about twenty-fold)
 a["fy4-8-L2-10"] = s_d                                    # answer field: part d, the stopping distance 0,26 m
+# fy4-8-L1-10 (order of magnitude, multiple choice, no printed key): v = sqrt(2 g h), h = 4,5...5,5 m (R1, R2)
+ref = math.sqrt(2 * 9.81 * 5.0); lo = math.sqrt(2 * 9.81 * 4.5); hi = math.sqrt(2 * 9.81 * 5.5)   # 9,9 m/s; 9,4...10,4 m/s
+assert decade(lo) == decade(ref) == decade(hi) == 1 and not 2.5 <= mant(ref) < 3.5
+# the wrong choices: sqrt(h) (2,2 m/s), g h (49 m/s), g h with h in cm (4,9e3)
+assert [decade(x) for x in (math.sqrt(5.0), 9.81 * 5.0, 9.81 * 500)] == [0, 2, 4]
 print(json.dumps(a))
