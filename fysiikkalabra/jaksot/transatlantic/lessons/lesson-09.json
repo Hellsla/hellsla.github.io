@@ -171,8 +171,8 @@
    "title": "Table 1 · Example data and its calculation",
    "head": [
     "Try",
-    "Foil cup",
-    "Wool cup"
+    "Foil cup (K)",
+    "Wool cup (K)"
    ],
    "rows": [
     [
@@ -446,8 +446,8 @@
    "title": "Table 3 · Practice readings",
    "head": [
     "Try",
-    "Wheel A",
-    "Wheel B"
+    "Wheel A (s)",
+    "Wheel B (s)"
    ],
    "rows": [
     [
@@ -477,7 +477,7 @@
     ]
    ],
    "caption": "Example data, made up for this course, for a team with no data of its own: the time in seconds of a rover with two kinds of wheel on the same ramp. Work out the rest yourself.",
-   "lead": "Use this table only if your team has no data.",
+   "lead": "Use this table only if your team has no data. The times are in seconds, and the data is made up for this course.",
    "open": false
   },
   {
@@ -485,7 +485,7 @@
    "id": "do-table",
    "title": "Step 1 · Table",
    "text": [
-    "Copy the quantity names and units from your test plan into the column headings. Write the readings in the same order as the tries. Add five rows under them: sum, mean, range, half the range and the result. If you have two conditions, give each its own column, as in Table 1."
+    "Copy the quantity names and units from your test plan (or from Table 3) into the column headings. Write the readings in the same order as the tries. Add five rows under them: sum, mean, range, half the range and the result. If you have two conditions, give each its own column, as in Table 1."
    ]
   },
   {
@@ -519,7 +519,7 @@
    "items": [
     "The question: what did you test and why? One sentence.",
     "The data: the mean, the range or uncertainty and the unit of each result, and the figure that shows them.",
-    "The claim: what the evidence suggests, with “suggest”, “indicate” or “support”. Compare the results as intervals.",
+    "The claim: what the evidence suggests, with “suggest”, “indicate” or “support”. Compare the results as intervals (the rule of this lesson; the difference of the means being larger than the range is a quick check).",
     "One possible source of error and which way it pushes the result.",
     "What is missing: why further testing is needed."
    ],
@@ -885,7 +885,7 @@
    "type": "linkit",
    "id": "sources",
    "title": "Sources",
-   "lead": "All numbers in the figures, Table 1 and the exercises are made-up example data. The mean, the range and half the range as a simple uncertainty are standard school mathematics, and the factor $5/9$ comes from the definition of the Fahrenheit scale. No outside source is cited. The cup test is the one of Lessons 2 and 8.",
+   "lead": "All numbers in the figures, Table 1, Table 3 and the exercises are made-up example data. The mean, the range and half the range as a simple uncertainty are standard school mathematics, and the factor $5/9$ comes from the definition of the Fahrenheit scale. No outside source is cited. The cup test is the one of Lessons 2 and 8.",
    "links": [
     {
      "title": "Lesson 2 · Living Beyond Earth: the cup test",
