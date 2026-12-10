@@ -48,6 +48,24 @@
 **Answer:** $1.69\,\mu\text{m}$, three significant figures like the wavelength and the angle.
 **Reasonableness:** The grating spacing must be larger than the wavelength for a first maximum to form, and $1.69\,\mu\text{m}$ is about $2.7$ times $0.633\,\mu\text{m}$. It corresponds to about $590$ lines per millimetre, which is a common school grating.
 
+## fy7-13-L1-10
+**Given:** wavelength $\lambda = 633\,\text{nm}$, slit separation $d = 0.20\,\text{mm}$, distance to the screen $L = 2.0\,\text{m}$
+**Asked:** the order of magnitude of the distance $\Delta y$ between neighbouring bright fringes, in metres.
+**Principle:** The bright fringes of a double slit form in directions where $d\sin\theta = k\lambda$. The angles are small, so $\sin\theta \approx \tan\theta = y : L$ and neighbouring fringes are equally spaced. For an order of magnitude it is enough that the numbers have the right powers of ten.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** The wavelength $633\,\text{nm}$, the slit separation $0.20\,\text{mm}$ and the distance $2.0\,\text{m}$ are given; for a distance of $1.5\ldots2.5\,\text{m}$ the result stays in the same order of magnitude. The angle is small.
+
+**Formula in symbols.** $\Delta y = \dfrac{\lambda L}{d}$.
+
+**Estimate in your head.** $\lambda \approx 6 \cdot 10^{-7}\,\text{m}$, $L \approx 2\,\text{m}$ and $d \approx 2 \cdot 10^{-4}\,\text{m}$ give $\Delta y \approx 6 \cdot 10^{-3}\,\text{m}$, so about $10^{-2}\,\text{m}$.
+
+**Closer calculation.** $\Delta y = \dfrac{633 \cdot 10^{-9}\,\text{m} \cdot 2.0\,\text{m}}{2.0 \cdot 10^{-4}\,\text{m}} = 6.3 \cdot 10^{-3}\,\text{m}$. The factor $6.3$ is above $3.5$, so it rounds up and the order of magnitude is $10^{-2}\,\text{m}$.
+
+**Answer:** $10^{-2}\,\text{m}$.
+
+**Reasonableness:** For a distance of $1.5\ldots2.5\,\text{m}$ the spacing is $4.7\ldots7.9\,\text{mm}$, always the same order of magnitude. The small angle holds: $\Delta y : L \approx 0.003$, so $\sin\theta \approx \tan\theta$. A fringe spacing of a few millimetres is visible to the eye, as in the double-slit experiment.
+
 ## fy7-13-L2-01
 **Given:** wavelength $\lambda = 450\,\text{nm}$, line density $N = 600$ lines per millimetre
 **Find:** the number of dots of light that form on the screen

@@ -290,3 +290,20 @@ Etelässä revontulet voivat jäädä matalalle pohjoiselle taivaalle tai horiso
 **Järkevyys:** Arvio pyöreillä luvuilla: $mv \approx 7 \cdot 10^{-22}\,\text{kg} \cdot \text{m/s}$ ja $|q|B \approx 8 \cdot 10^{-24}\,\text{C} \cdot \text{T}$, joten $r \approx 90\,\text{m}$. Suuruusluokka on oikea. Säde on Maan säteestä vain noin sadastuhannesosa: $\tfrac{r}{R_\text{M}} \approx 1{,}3 \cdot 10^{-5}$. Korkeammalla kenttä on heikompi ja säde suurempi, mutta sata kertaa heikommassakin kentässä säde olisi vain noin $8{,}4\,\text{km}$.
 
 Muutosnopeudella $0{,}60\,\text{nT/s}$ kenttä muuttuu minuutissa enintään $0{,}60\,\text{nT/s} \cdot 60\,\text{s} = 36\,\text{nT}$. Se on alle $0{,}1\,\%$ Maan kentästä $50\,\mu\text{T} = 50\,000\,\text{nT}$. Häiriö on siis pieni värähtely suuren kentän päällä, ja sen mittaamiseen tarvitaan herkkä magnetometri.
+
+## fy7-2-L2-11
+**Kysytty:** elektronin ympyräradan säteen $r$ suuruusluokka metreinä.
+**Periaate:** Jännite $U$ antaa levosta lähtevälle elektronille liike-energian $eU = \tfrac{1}{2}mv^2$. Magneettikentässä magneettinen voima $evB$ on kohtisuorassa nopeutta vastaan ja toimii keskeisvoimana, joten $evB = m\dfrac{v^2}{r}$.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** $U = 300\,\text{V}$, $B = 1{,}0\,\text{mT} = 1{,}0\cdot10^{-3}\,\text{T}$, $m = 9{,}109\cdot10^{-31}\,\text{kg}$ ja $e = 1{,}602\cdot10^{-19}\,\text{C}$ (annettu). Elektroni lähtee levosta, kenttä on homogeeninen ja elektronin vauhti on kohtisuorassa kenttää vastaan. Painovoima ja suhteellisuusteoria ohitetaan, koska vauhti on alle $4\,\%$ valonnopeudesta.
+
+**Kaava symbolein.** $v = \sqrt{\dfrac{2eU}{m}}$ ja $r = \dfrac{mv}{eB} = \dfrac{1}{B}\sqrt{\dfrac{2mU}{e}}$.
+
+**Arvio päässä.** $v \approx \sqrt{2 \cdot 1{,}6\cdot10^{-19} \cdot 300 : (9\cdot10^{-31})}\,\text{m/s} \approx 1\cdot10^{7}\,\text{m/s}$ ja $r \approx 9\cdot10^{-31} \cdot 10^{7} : (1{,}6\cdot10^{-19} \cdot 10^{-3})\,\text{m} \approx 6\cdot10^{-2}\,\text{m}$, siis noin $10^{-1}\,\text{m}$.
+
+**Tarkempi lasku.** $v = \sqrt{\dfrac{2 \cdot 1{,}602\cdot10^{-19}\,\text{C} \cdot 300\,\text{V}}{9{,}109\cdot10^{-31}\,\text{kg}}} = 1{,}027\cdot10^{7}\,\text{m/s}$ ja $r = \dfrac{9{,}109\cdot10^{-31}\,\text{kg} \cdot 1{,}027\cdot10^{7}\,\text{m/s}}{1{,}602\cdot10^{-19}\,\text{C} \cdot 1{,}0\cdot10^{-3}\,\text{T}} = 5{,}8\cdot10^{-2}\,\text{m}$. Kerroin $5{,}8$ on yli $3$, joten suuruusluokka on $10^{-1}\,\text{m}$.
+
+**Vastaus:** $10^{-1}\,\text{m}$. Perustelu: $eU = \tfrac{1}{2}mv^2$ ja $r = mv : (eB)$, kun $B$ on tesloina.
+
+**Järkevyys:** Kun magneettivuon tiheys on $0{,}95\ldots1{,}05\,\text{mT}$, säde on $5{,}6\cdot10^{-2}\ldots6{,}1\cdot10^{-2}\,\text{m}$, aina sama suuruusluokka $10^{-1}\,\text{m}$. Vauhti on $1{,}0\cdot10^{7}\,\text{m/s}$, noin $3{,}4\,\%$ valonnopeudesta, joten tulos on järkevä. Muutama senttimetri on tyypillinen koko elektronisuihkuputken radalle.

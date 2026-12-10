@@ -285,6 +285,57 @@
    "answer": 70.4068,
    "unit": "%",
    "tolerance": 0.03
+  },
+  {
+   "id": "fy7-14-L2-09",
+   "level": 2,
+   "text": "Kameran linssin lasipinnalla on heijastuksenestopinnoite, jonka taitekerroin on $1{,}38$ ja joka on mitoitettu vihreälle valolle, jonka aallonpituus on $550\\,\\text{nm}$. Arvioi ensin päässä, minkä suuruusluokan paksuuden ohuin mahdollinen pinnoite tarvitsee. Vastaa metreinä.",
+   "kind": [
+    "model",
+    "reasoning"
+   ],
+   "answer": "$10^{-7}\\,\\text{m}$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "$10^{-4}\\,\\text{m}$",
+     "feedback": "Tämä syntyy, kun nanometrit luetaan mikrometreiksi: $\\dfrac{550\\,\\mu\\text{m}}{4 \\cdot 1{,}38} = 9{,}96\\cdot10^{-5}\\,\\text{m}$. Aallonpituus $550\\,\\text{nm}$ on kuitenkin $5{,}5\\cdot10^{-7}\\,\\text{m}$, ja yksi nanometri on $10^{-9}\\,\\text{m}$."
+    },
+    {
+     "text": "$10^{-5}\\,\\text{m}$",
+     "feedback": "Tämä syntyy, kun aallonpituus kerrotaan luvulla $4n$ eikä jaeta sillä: $550\\,\\text{nm} \\cdot 4 \\cdot 1{,}38 = 3{,}04\\cdot10^{-6}\\,\\text{m}$. Pinnoite on neljäsosa aallonpituudesta pinnoitteessa, joten sen paksuus on pienempi kuin aallonpituus."
+    },
+    {
+     "text": "$10^{-6}\\,\\text{m}$",
+     "feedback": "Tämä syntyy, kun paksuudeksi otetaan koko aallonpituus: $d = 550\\,\\text{nm} = 5{,}5\\cdot10^{-7}\\,\\text{m}$. Ohuin heijastuksenestopinnoite on kuitenkin vain neljäsosa aallonpituudesta pinnoitteessa, $d = \\lambda : (4n)$."
+    },
+    {
+     "text": "$10^{-7}\\,\\text{m}$",
+     "feedback": "Oikein: $d = \\lambda : (4n) = 550\\,\\text{nm} : (4 \\cdot 1{,}38) = 99{,}6\\,\\text{nm} = 9{,}96\\cdot10^{-8}\\,\\text{m}$. Kerroin 9,96 on yli $3$, joten suuruusluokka on $10^{-7}\\,\\text{m}$.",
+     "correct": true
+    }
+   ],
+   "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+   "reasons": [
+    {
+     "text": "Pinnoitteen paksuudeksi riittää koko aallonpituus, $d = 550\\,\\text{nm}$.",
+     "feedback": "Koko aallonpituus ei ole heikentävän interferenssin ehto. Matkaeron $2nd$ pitää olla puoli aallonpituutta, joten $d = \\lambda : (4n) = 99{,}6\\,\\text{nm}$, ei $550\\,\\text{nm}$."
+    },
+    {
+     "text": "Matkaero $2nd$ on puoli aallonpituutta, joten $d = \\lambda : (4n)$, ja aallonpituus $550\\,\\text{nm}$ muunnetaan metreiksi.",
+     "feedback": "Oikein: kummassakin pinnassa heijastus kääntää vaiheen, joten heikentävä ehto on $2nd = \\tfrac{1}{2}\\lambda$ ja $d = 550\\,\\text{nm} : (4 \\cdot 1{,}38) = 9{,}96\\cdot10^{-8}\\,\\text{m}$.",
+     "correct": true
+    },
+    {
+     "text": "Paksuus on neljäsosa aallonpituudesta tyhjiössä, $d = \\lambda : 4 = 137{,}5\\,\\text{nm}$.",
+     "feedback": "Neljäsosa pätee aallonpituudelle pinnoitteessa, ei ilmassa. Pinnoitteessa aallonpituus on $\\lambda : n$, joten $d = \\lambda : (4n) = 99{,}6\\,\\text{nm}$. Tulos on lähes sama suuruusluokka, mutta perustelu on väärä."
+    },
+    {
+     "text": "Aallonpituus on nanometreinä, joten myös paksuus on vain luku $99{,}6$ ilman yksikön muunnosta metreiksi.",
+     "feedback": "Vastaus pyydetään metreinä, joten nanometrit muunnetaan: $99{,}6\\,\\text{nm} = 99{,}6\\cdot10^{-9}\\,\\text{m} = 9{,}96\\cdot10^{-8}\\,\\text{m}$."
+    }
+   ]
   }
  ],
  "level3": [

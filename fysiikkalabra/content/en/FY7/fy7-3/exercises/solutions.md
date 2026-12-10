@@ -77,6 +77,23 @@ The direction of circulation does not depend on the material of the wire but on 
 **Answer:** about $310$ times, two significant figures like the current $2.0\,\text{A}$ and the distance $2.0\,\text{cm}$.
 **Reasonableness:** The field of the coil, $6.3\,\text{mT}$, is about $130$ times the Earth's field of $50\,\mu\text{T}$, and the field of the wire, $20\,\mu\text{T}$, is about $40\,\%$ of the Earth's field. The coil concentrates the current into many turns, so its field is much stronger than the field of a single wire with the same current.
 
+## fy7-3-L1-09
+**Asked:** the order of magnitude of the magnetic flux density $B$ inside the coil in tesla.
+**Principle:** Inside a long coil the field is nearly uniform, and its magnitude is $B = \mu_0 \tfrac{N I}{l}$. For an order of magnitude it is enough to get the factor and the power of ten right: a factor below about $3$ stays in the same power of ten, a factor above about $3$ moves to the next one.
+**Model answer:**
+
+**Assumptions.** The number of turns $N = 500$, the length $l = 0.25\,\text{m}$ and the current $I = 2.0\,\text{A}$ are given; $\mu_0 = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$ is the lesson's value. The coil is long compared with its width, so the formula holds inside it.
+
+**Formula in symbols.** $B = \mu_0 \dfrac{N I}{l}$.
+
+**Estimate in your head.** $\mu_0 \approx 1 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$ and $\dfrac{N I}{l} = \dfrac{500 \cdot 2\,\text{A}}{0.25\,\text{m}} = 4000\,\tfrac{\text{A}}{\text{m}}$ give $B \approx 4 \cdot 10^{-3}\,\text{T}$, so about $10^{-3}\ldots10^{-2}\,\text{T}$; the exact calculation decides.
+
+**Exact calculation.** $B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{500 \cdot 2.0\,\text{A}}{0.25\,\text{m}} = 5.0 \cdot 10^{-3}\,\text{T}$. The factor $5.0$ is above $3$, so the order of magnitude is $10^{-2}\,\text{T}$.
+
+**Answer:** $10^{-2}\,\text{T}$.
+
+**Reasonableness:** With $450\ldots550$ turns and a length of $0.23\ldots0.28\,\text{m}$ the result is $4.0\ldots6.0\,\text{mT}$, always the same order of magnitude. The value is reasonable: it is about a hundred times the Earth's magnetic field $50\,\mu\text{T}$, and a small coil carrying a few amperes makes such a field.
+
 ## fy7-3-L2-01
 **Given:** target field $B = 20\,\text{mT}$, turns $N = 1200$, length $l = 0.30\,\text{m}$; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
 **Find:** current $I$ of the coil in amperes

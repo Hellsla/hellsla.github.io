@@ -306,6 +306,57 @@
       "unit": "km/s",
       "tolerance": 0.03,
       "figure": "fy7-12/graph-curve"
+    },
+    {
+      "id": "fy7-12-L2-10",
+      "level": 2,
+      "text": "Valokuitukaapeli on $100\\,\\text{km}$ pitkä, ja kuidun ytimen taitekerroin on $1{,}47$. Arvioi ensin päässä, minkä suuruusluokan ajan valo kulkee kuidun läpi sekunteina. Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Oletetaan, että valo etenee suoraan kuidun suunnassa.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-3}\\,\\text{s}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-6}\\,\\text{s}$",
+          "feedback": "Tämä tulee, kun kuidun pituus sijoitetaan metreinä: $\\dfrac{1{,}47 \\cdot 100\\,\\text{m}}{3{,}00\\cdot10^{8}\\,\\text{m/s}} = 4{,}9\\cdot10^{-7}\\,\\text{s}$. Pituus on kuitenkin $100\\,\\text{km} = 1{,}00\\cdot10^{5}\\,\\text{m}$, ja se tekee tuloksesta tuhat kertaa suuremman."
+        },
+        {
+          "text": "$10^{-4}\\,\\text{s}$",
+          "feedback": "Tämä tulee, kun taitekertoimella jaetaan: $\\dfrac{1{,}00\\cdot10^{5}\\,\\text{m}}{1{,}47 \\cdot 3{,}00\\cdot10^{8}\\,\\text{m/s}} = 2{,}3\\cdot10^{-4}\\,\\text{s}$. Aineessa valo kulkee hitaammin kuin tyhjiössä, nopeudella $v = c : n$, joten aika kasvaa, ei pienene."
+        },
+        {
+          "text": "$10^{-3}\\,\\text{s}$",
+          "feedback": "Oikein: $t = \\dfrac{L}{v} = \\dfrac{nL}{c} = \\dfrac{1{,}47 \\cdot 1{,}00\\cdot10^{5}\\,\\text{m}}{3{,}00\\cdot10^{8}\\,\\text{m/s}} = 4{,}9\\cdot10^{-4}\\,\\text{s}$. Kerroin 4,9 on yli $3$, joten suuruusluokka on $10^{-3}\\,\\text{s}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{0}\\,\\text{s}$",
+          "feedback": "Tämä tulee, kun valon nopeudeksi otetaan lukuarvo $3{,}00\\cdot10^{5}$ mutta pituus on metreinä: $\\dfrac{1{,}47 \\cdot 1{,}00\\cdot10^{5}\\,\\text{m}}{3{,}00\\cdot10^{5}\\,\\text{m/s}} = 0{,}49\\,\\text{s}$. Lukuarvo $3{,}00\\cdot10^{5}$ kuuluu yksikölle $\\text{km/s}$, ei yksikölle $\\text{m/s}$."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Valo kulkee kuidussa nopeudella $v = c : n$, joten $t = nL : c$, kun pituus muutetaan metreiksi.",
+          "feedback": "Oikein: $t = 4{,}9\\cdot10^{-4}\\,\\text{s}$, joten suuruusluokka on $10^{-3}\\,\\text{s}$.",
+          "correct": true
+        },
+        {
+          "text": "Valo kulkee nopeudella $c$ myös kuidussa, joten $t = L : c$.",
+          "feedback": "Aineessa valon nopeus on $c : n$, ei $c$. Silloin aika on $\\dfrac{1{,}00\\cdot10^{5}\\,\\text{m}}{3{,}00\\cdot10^{8}\\,\\text{m/s}} = 3{,}3\\cdot10^{-4}\\,\\text{s}$, mikä on noin $1{,}5$ kertaa liian lyhyt: oikea aika on $4{,}9\\cdot10^{-4}\\,\\text{s}$."
+        },
+        {
+          "text": "Aineessa valo kulkee nopeammin, $v = c n$, joten $t = L : (c n)$.",
+          "feedback": "Valon nopeus aineessa on aina pienempi kuin tyhjiössä. Tulos $v = 1{,}47 \\cdot 3{,}00\\cdot10^{8}\\,\\text{m/s} = 4{,}4\\cdot10^{8}\\,\\text{m/s}$ ylittäisi nopeuden $c$. Oikea nopeus on $c : n = 2{,}0\\cdot10^{8}\\,\\text{m/s}$."
+        },
+        {
+          "text": "Kuidun pituus $100\\,\\text{km}$ sijoitetaan kaavaan suoraan lukuna $100$.",
+          "feedback": "Yksiköt täytyy sovittaa yhteen: nopeus on yksikössä $\\text{m/s}$, joten pituus on $1{,}00\\cdot10^{5}\\,\\text{m}$. Luvulla $100\\,\\text{m}$ aika olisi $4{,}9\\cdot10^{-7}\\,\\text{s}$."
+        }
+      ]
     }
   ],
   "level3": [

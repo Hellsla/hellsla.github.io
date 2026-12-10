@@ -202,6 +202,24 @@ The coating does not cancel all wavelengths equally well, as stated in the chapt
 
 This is expected: the refractive index of $\text{MgF}_2$, $1.38$, is larger than $\sqrt{1.52} \approx 1.23$, so the waves reflected from the two surfaces of the coating are not equally strong and do not cancel each other completely.
 
+## fy7-14-L2-09
+**Given:** refractive index of the coating $n = 1.38$, design wavelength $\lambda = 550\,\text{nm}$, normal incidence
+**Find:** the order of magnitude of the thickness $d$ of the thinnest antireflection coating, in metres.
+**Principle:** In an antireflection coating both reflections invert the phase (air $<$ coating $<$ glass), so the waves cancel when the path difference $2nd$ is half a wavelength, $2nd = \tfrac{1}{2}\lambda$. For the thinnest coating the chapter's formula follows, $d = \lambda : (4n)$.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Refractive index $n = 1.38$ (given). Design wavelength $\lambda \approx 550\,\text{nm}$ (green; a reasonable range is $500\ldots600\,\text{nm}$). The light arrives at normal incidence and the coating is the thinnest possible. Conversion $1\,\text{nm} = 10^{-9}\,\text{m}$.
+
+**Formula in symbols.** $2nd = \tfrac{1}{2}\lambda$, so $d = \dfrac{\lambda}{4n}$.
+
+**Estimate in your head.** $d \approx \dfrac{550\,\text{nm}}{4 \cdot 1.4} \approx 100\,\text{nm} = 10^{-7}\,\text{m}$.
+
+**Closer calculation.** $d = \dfrac{550\,\text{nm}}{4 \cdot 1.38} = 99.6\,\text{nm} = 9.96\cdot10^{-8}\,\text{m}$. The factor 9.96 is above $3$, so the order of magnitude is $10^{-7}\,\text{m}$.
+
+**Answer:** $10^{-7}\,\text{m}$. Reasoning: $d = \lambda : (4n)$ and $1\,\text{nm} = 10^{-9}\,\text{m}$.
+
+**Reasonableness:** With wavelengths $500\ldots600\,\text{nm}$ the thickness is $9.06\cdot10^{-8}\ldots1.09\cdot10^{-7}\,\text{m}$, always the same order of magnitude, $10^{-7}\,\text{m}$. The result is about a thousandth of the thickness of a hair ($10^{-4}\,\text{m}$) and of the size of the wavelength of light, as it should be for a thin film.
+
 ## fy7-14-L3-01
 **Given:** refractive index of the soap film $n = 1.33$, air on both sides, wavelength $\lambda = 589\,\text{nm}$, normal incidence; the film thickens from top to bottom, and the topmost part is black
 **Find:** the thickness $d$ of the film at the second dark band, in nanometres

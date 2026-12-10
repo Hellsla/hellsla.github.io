@@ -234,3 +234,20 @@ The reason is therefore that the angle of incidence $50.0^\circ$ is larger than 
 **Substitution:** $v = \dfrac{3.00 \cdot 10^5\,\text{km/s}}{1.74} = 1.724 \cdot 10^5\,\text{km/s}$. Check from the formula: $n_1 = \dfrac{1.00}{\sin 35.0^\circ} = 1.743$.
 **Answer:** $1.72 \cdot 10^5\,\text{km/s}$, three significant figures like the critical angle and the speed of light. The refractive index is about $1.74$.
 **Reasonableness:** Light travels more slowly in a substance than in vacuum ($3.00 \cdot 10^5\,\text{km/s}$), and here the speed is about $57\,\%$ of it. The refractive index $1.74$ lies between glass ($1.50$) and diamond ($2.42$), so the speed must lie between the speed in glass ($2.00 \cdot 10^5\,\text{km/s}$) and in diamond ($1.24 \cdot 10^5\,\text{km/s}$).
+
+## fy7-12-L2-10
+**Asked:** the order of magnitude of the time $t$, in seconds, light takes to travel through the fibre.
+**Principle:** In a material light travels at the speed $v = c : n$, and the distance at constant speed is $L = vt$. So the time is $t = L : v = nL : c$.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Length $L = 100\,\text{km} = 1.00\cdot10^{5}\,\text{m}$ and refractive index $n = 1.47$ (given). The speed of light in vacuum is $c = 3.00\cdot10^{8}\,\text{m/s}$. The light travels straight along the fibre, so it does not zigzag inside it. A reasonable range for the refractive index is $1.45\ldots1.50$.
+
+**Formula in symbols.** $t = \dfrac{L}{v} = \dfrac{nL}{c}$.
+
+**Estimate in your head.** $t \approx 1.5 \cdot 10^{5}\,\text{m} : (3\cdot10^{8}\,\text{m/s}) = 5\cdot10^{-4}\,\text{s}$, so about $10^{-3}\,\text{s}$.
+
+**Closer calculation.** $t = \dfrac{1.47 \cdot 1.00\cdot10^{5}\,\text{m}}{3.00\cdot10^{8}\,\text{m/s}} = 4.9\cdot10^{-4}\,\text{s}$. The factor 4.9 is above $3$, so the order of magnitude is $10^{-3}\,\text{s}$.
+
+**Answer:** $10^{-3}\,\text{s}$. Reasoning: $t = nL : c$ with the length in metres.
+
+**Reasonableness:** With refractive indices $1.45\ldots1.50$ the time is $4.8\cdot10^{-4}\ldots5.0\cdot10^{-4}\,\text{s}$, always the same order of magnitude, $10^{-3}\,\text{s}$. In vacuum the same distance would take $3.3\cdot10^{-4}\,\text{s}$, and in the fibre the time is $1.47$ times that, as it should be when light slows down to $2.0\cdot10^{8}\,\text{m/s}$. A delay of half a millisecond over a hundred kilometres fits the delays of long-distance links.

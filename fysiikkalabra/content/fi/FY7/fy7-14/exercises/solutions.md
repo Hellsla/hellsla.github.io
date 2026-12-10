@@ -172,6 +172,24 @@ Purppura väri syntyy, koska heijastus on suurimmillaan kuvaajan molemmissa päi
 **Vastaus:** noin $70\,\%$, kaksi merkitsevää numeroa kuten kuvaajasta luetut arvot. Kuvaajasta lukemisen epätarkkuus vaikuttaa kolmanteen numeroon.
 **Järkevyys:** Pinnoite vähentää heijastusta yli puoleen, kuten luvussa: heijastus pienenee noin $4{,}3\,\%$:sta noin $1{,}3\,\%$:iin. Tulos on alle $100\,\%$, joten pinnoite ei kumoa heijastusta kokonaan edes aallonpituudella, jolla se toimii parhaiten. Se on odotettua: $\text{MgF}_2$:n taitekerroin $1{,}38$ on suurempi kuin $\sqrt{1{,}52} \approx 1{,}23$, joten pinnoitteen kahdesta pinnasta heijastuneet aallot eivät ole yhtä voimakkaat eivätkä kumoa toisiaan täysin.
 
+## fy7-14-L2-09
+**Annettu:** pinnoitteen taitekerroin $n = 1{,}38$, mitoitusaallonpituus $\lambda = 550\,\text{nm}$, kohtisuora tulo
+**Kysytty:** ohuimman heijastuksenestopinnoitteen paksuuden $d$ suuruusluokka metreinä.
+**Periaate:** Heijastuksenestopinnoitteessa molemmat heijastukset kääntävät vaiheen (ilma $<$ pinnoite $<$ lasi), joten aallot heikentävät toisiaan, kun matkaero $2nd$ on puoli aallonpituutta, $2nd = \tfrac{1}{2}\lambda$. Ohuimmalle pinnoitteelle tästä seuraa luvun kaava $d = \lambda : (4n)$.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Taitekerroin $n = 1{,}38$ (annettu). Mitoitusaallonpituus $\lambda \approx 550\,\text{nm}$ (vihreä; järkevä väli $500\ldots600\,\text{nm}$). Valo tulee kohtisuoraan ja pinnoite on ohuin mahdollinen. Muunnos $1\,\text{nm} = 10^{-9}\,\text{m}$.
+
+**Kaava symbolein.** $2nd = \tfrac{1}{2}\lambda$, joten $d = \dfrac{\lambda}{4n}$.
+
+**Arvio päässä.** $d \approx \dfrac{550\,\text{nm}}{4 \cdot 1{,}4} \approx 100\,\text{nm} = 10^{-7}\,\text{m}$.
+
+**Tarkempi lasku.** $d = \dfrac{550\,\text{nm}}{4 \cdot 1{,}38} = 99{,}6\,\text{nm} = 9{,}96\cdot10^{-8}\,\text{m}$. Kerroin 9,96 on yli $3$, joten suuruusluokka on $10^{-7}\,\text{m}$.
+
+**Vastaus:** $10^{-7}\,\text{m}$. Perustelu: $d = \lambda : (4n)$ ja $1\,\text{nm} = 10^{-9}\,\text{m}$.
+
+**Järkevyys:** Aallonpituuksilla $500\ldots600\,\text{nm}$ paksuus on $9{,}06\cdot10^{-8}\ldots1{,}09\cdot10^{-7}\,\text{m}$, aina sama suuruusluokka $10^{-7}\,\text{m}$. Tulos on noin tuhannesosa hiuksen paksuudesta ($10^{-4}\,\text{m}$) ja samaa kokoluokkaa kuin valon aallonpituus, kuten ohuella kalvolla kuuluu olla.
+
 ## fy7-14-L3-01
 **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, ilmaa molemmin puolin, aallonpituus $\lambda = 589\,\text{nm}$, kohtisuora tulo; kalvo paksunee ylhäältä alaspäin, ylin osa on musta
 **Kysytty:** kalvon paksuus $d$ nanometreinä toisen tumman raidan kohdalla

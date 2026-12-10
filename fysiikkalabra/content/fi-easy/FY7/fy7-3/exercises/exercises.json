@@ -94,6 +94,37 @@
       "answer": 310,
       "unit": "kertaa",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy7-3-L1-09",
+      "level": 1,
+      "text": "Pitkässä käämissä on $500$ kierrosta, ja sen pituus on $0{,}25\\,\\text{m}$. Käämissä kulkee virta $2{,}0\\,\\text{A}$. Arvioi ensin päässä, mikä on magneettivuon tiheyden suuruusluokka käämin sisällä teslaa.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-2}\\,\\text{T}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-6}\\,\\text{T}$",
+          "feedback": "Virhe: kierrosten määrää ei ole jaettu käämin pituudella. Silloin kaavasta puuttuu $\\tfrac{N}{l}$, ja jää $B = \\mu_0 I = 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\cdot 2{,}0\\,\\text{A} \\approx 2{,}5 \\cdot 10^{-6}\\,\\text{T}$. Käämin kierrokset kasvattavat kenttää kertoimella $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
+        },
+        {
+          "text": "$10^{-4}\\,\\text{T}$",
+          "feedback": "Virhe: pituus $0{,}25\\,\\text{m}$ on luettu $25\\,\\text{m}$:ksi (sata kertaa liian suureksi). Silloin $B = \\mu_0 \\tfrac{N I}{l} \\approx 5{,}0 \\cdot 10^{-5}\\,\\text{T}$, ja suuruusluokka on $10^{-4}\\,\\text{T}$. Käämi olisi uima-altaan mittainen, vaikka $500$ kierrosta mahtuu kämmenen mittaiselle putkelle."
+        },
+        {
+          "text": "$10^{-2}\\,\\text{T}$",
+          "feedback": "Oikein: kaava $B = \\mu_0 \\tfrac{N I}{l}$ antaa $B \\approx 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\cdot \\tfrac{500 \\cdot 2{,}0\\,\\text{A}}{0{,}25\\,\\text{m}} \\approx 5{,}0 \\cdot 10^{-3}\\,\\text{T}$. Kerroin $5{,}0$ on yli $3$, joten suuruusluokka on $10^{-2}\\,\\text{T}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{0}\\,\\text{T}$",
+          "feedback": "Virhe: pituus $0{,}25\\,\\text{m}$ on luettu $0{,}25\\,\\text{cm}$:ksi eli $0{,}0025\\,\\text{m}$:ksi (sata kertaa liian pieneksi). Silloin $B \\approx 0{,}50\\,\\text{T}$, ja suuruusluokka on $10^{0}\\,\\text{T}$. Se on jo voimakkaan laboratoriomagneetin kenttä, eikä tavallinen käämi anna sitä."
+        }
+      ]
     }
   ],
   "level2": [

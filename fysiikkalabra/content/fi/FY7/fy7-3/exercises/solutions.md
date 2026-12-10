@@ -73,6 +73,23 @@
 **Vastaus:** noin $310$ kertaa, kaksi merkitsevää numeroa kuten virta $2{,}0\,\text{A}$ ja etäisyys $2{,}0\,\text{cm}$.
 **Järkevyys:** Käämin kenttä $6{,}3\,\text{mT}$ on noin $130$-kertainen Maan kenttään $50\,\mu\text{T}$ verrattuna, ja johtimen kenttä $20\,\mu\text{T}$ on noin $40\,\%$ Maan kentästä. Käämi keskittää virran moneen kierrokseen, joten sen kenttä on paljon voimakkaampi kuin yhden johtimen kenttä samalla virralla.
 
+## fy7-3-L1-09
+**Kysytty:** magneettivuon tiheyden $B$ suuruusluokka käämin sisällä teslaa.
+**Periaate:** Pitkän käämin sisällä kenttä on lähes homogeeninen, ja sen suuruus on $B = \mu_0 \tfrac{N I}{l}$. Suuruusluokkaa arvioidessa riittää, että kerroin ja kymmenpotenssi ovat oikein: kerroin alle noin $3$ jää samaan kymmenpotenssiin, yli noin $3$ siirtää seuraavaan.
+**Mallivastaus:**
+
+**Oletukset.** Kierrosluku $N = 500$, pituus $l = 0{,}25\,\text{m}$ ja virta $I = 2{,}0\,\text{A}$ ovat annettuja; $\mu_0 = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$ on oppitunnin arvo. Käämi on pitkä paksuuteensa verrattuna, joten kaava pätee käämin sisällä.
+
+**Kaava symbolein.** $B = \mu_0 \dfrac{N I}{l}$.
+
+**Arvio päässä.** $\mu_0 \approx 1 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$ ja $\dfrac{N I}{l} = \dfrac{500 \cdot 2\,\text{A}}{0{,}25\,\text{m}} = 4000\,\tfrac{\text{A}}{\text{m}}$ antavat $B \approx 4 \cdot 10^{-3}\,\text{T}$, siis noin $10^{-3}\ldots10^{-2}\,\text{T}$; tarkka lasku ratkaisee.
+
+**Tarkempi lasku.** $B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{500 \cdot 2{,}0\,\text{A}}{0{,}25\,\text{m}} = 5{,}0 \cdot 10^{-3}\,\text{T}$. Kerroin $5{,}0$ on yli $3$, joten suuruusluokka on $10^{-2}\,\text{T}$.
+
+**Vastaus:** $10^{-2}\,\text{T}$.
+
+**Järkevyys:** Jos kierrokset ovat $450\ldots550$ ja pituus $0{,}23\ldots0{,}28\,\text{m}$, tulos on $4{,}0\ldots6{,}0\,\text{mT}$ eli aina sama suuruusluokka. Luku on järkevä: se on noin sata kertaa Maan magneettikenttä $50\,\mu\text{T}$, ja sellaisen kentän tekee pieni käämi, jossa kulkee muutaman ampeerin virta.
+
 ## fy7-3-L2-01
 **Annettu:** tavoitekenttä $B = 20\,\text{mT}$, kierroksia $N = 1200$, pituus $l = 0{,}30\,\text{m}$; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
 **Kysytty:** käämin virta $I$ ampeereina

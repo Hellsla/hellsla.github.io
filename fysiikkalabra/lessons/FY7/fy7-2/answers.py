@@ -50,4 +50,18 @@ a["fy7-2-L2-09"] = e * 0.20 * 0.157 / 1.5e6 / 1e-27     # 3,35e-27 kg (the figur
 # Added 2026-11-16 (work queue 19, FY7-A5): L2-10 data task on space weather (example R numbers, an invented evening at one station)
 # part a) largest R number 810 -> rate of change R/1350 = 0,60 nT/s (the divisor is from FMI's guide); 36 nT in a minute, 0,072 % of 50 000 nT
 a["fy7-2-L2-10"] = mp * 4.0e5 / (e * 50e-6)             # part b) solar-wind proton, v = 4,0e5 m/s, B = 50 µT: r = mv/(|q|B) = 83,55 m -> 84 m
+# Added 2026-12-10: L2-11 order-of-magnitude task (type 5, no numeric answer): electron through 300 V, then B = 1,0 mT: r = sqrt(2mU/e)/B
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x):
+    n = math.floor(math.log10(x))
+    return n if mant(x) < 3 else n + 1
+m_e = 9.1093837e-31                                     # MAFY electron mass
+r_of = lambda m, U, B: math.sqrt(2 * m * U / e) / B
+ref = r_of(m_e, 300, 1.0e-3)                            # 5,84e-2 m (R1: mantissa 5,8 is not in 2,5...3,5)
+lo, hi = r_of(m_e, 300, 1.05e-3), r_of(m_e, 300, 0.95e-3)   # defensible B 0,95...1,05 mT: 5,6e-2 ... 6,1e-2 m (R2)
+assert decade(lo) == decade(ref) == decade(hi) == -1 and not 2.5 <= mant(ref) < 3.5
+# the wrong choices: mT as T -> 5,8e-5 m; mantissa 5,8 rounded down -> 10^-2; proton mass -> 2,5 m
+assert [decade(x) for x in (r_of(m_e, 300, 1.0), ref / 10 * 10 ** -0 * 1, r_of(mp, 300, 1.0e-3))] == [-4, -1, 0]
+# the wrong reasons: v = eU/m -> v = 5,3e13 m/s, r = U/B = 3,0e5 m
+assert abs(e * 300 / m_e * m_e / (e * 1.0e-3) - 3.0e5) < 1
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

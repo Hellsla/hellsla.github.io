@@ -244,3 +244,20 @@ Jos taitekertoimet vaihtavat paikkaa, rajakulman siniksi tulee $1{,}33$, ja näy
 **Sijoitus:** $v = \dfrac{3{,}00 \cdot 10^5\,\text{km/s}}{1{,}74} = 1{,}724 \cdot 10^5\,\text{km/s}$. Tarkistus kaavasta: $n_1 = \dfrac{1{,}00}{\sin 35{,}0^\circ} = 1{,}743$.
 **Vastaus:** $1{,}72 \cdot 10^5\,\text{km/s}$, kolme merkitsevää numeroa kuten rajakulma ja valon nopeus. Taitekerroin on noin $1{,}74$.
 **Järkevyys:** Valo kulkee aineessa hitaammin kuin tyhjiössä ($3{,}00 \cdot 10^5\,\text{km/s}$). Tässä nopeus on noin $57\,\%$ siitä. Taitekerroin $1{,}74$ on lasin ($1{,}50$) ja timantin ($2{,}42$) välissä, joten nopeuden pitää olla lasin nopeuden ($2{,}00 \cdot 10^5\,\text{km/s}$) ja timantin nopeuden ($1{,}24 \cdot 10^5\,\text{km/s}$) välissä.
+
+## fy7-12-L2-10
+**Kysytty:** valon kuidun läpi kulkemiseen kuluvan ajan $t$ suuruusluokka sekunteina.
+**Periaate:** Aineessa valo kulkee nopeudella $v = c : n$. Tasaisella nopeudella kuljettu matka on $L = vt$. Siksi aika on $t = L : v = nL : c$.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Pituus $L = 100\,\text{km} = 1{,}00\cdot10^{5}\,\text{m}$ ja taitekerroin $n = 1{,}47$ (annettu). Valon nopeus tyhjiössä on $c = 3{,}00\cdot10^{8}\,\text{m/s}$. Valo kulkee suoraan kuidun suuntaan. Se ei siksakkaa kuidun sisällä. Taitekertoimen järkevä väli on $1{,}45\ldots1{,}50$.
+
+**Kaava symbolein.** $t = \dfrac{L}{v} = \dfrac{nL}{c}$.
+
+**Arvio päässä.** $t \approx 1{,}5 \cdot 10^{5}\,\text{m} : (3\cdot10^{8}\,\text{m/s}) = 5\cdot10^{-4}\,\text{s}$. Se on noin $10^{-3}\,\text{s}$.
+
+**Tarkempi lasku.** $t = \dfrac{1{,}47 \cdot 1{,}00\cdot10^{5}\,\text{m}}{3{,}00\cdot10^{8}\,\text{m/s}} = 4{,}9\cdot10^{-4}\,\text{s}$. Luku 4,9 on yli $3$, joten suuruusluokka on $10^{-3}\,\text{s}$.
+
+**Vastaus:** $10^{-3}\,\text{s}$. Perustelu: $t = nL : c$ ja pituus metreinä.
+
+**Järkevyys:** Taitekertoimilla $1{,}45\ldots1{,}50$ aika on $4{,}8\cdot10^{-4}\ldots5{,}0\cdot10^{-4}\,\text{s}$. Suuruusluokka on aina $10^{-3}\,\text{s}$. Tyhjiössä sama matka veisi ajan $3{,}3\cdot10^{-4}\,\text{s}$. Kuidussa aika on $1{,}47$-kertainen, koska valo hidastuu nopeuteen $2{,}0\cdot10^{8}\,\text{m/s}$. Puolen millisekunnin viive sadan kilometrin matkalla sopii kaukoyhteyksien viiveisiin.

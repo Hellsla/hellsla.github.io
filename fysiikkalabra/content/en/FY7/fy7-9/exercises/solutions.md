@@ -48,6 +48,23 @@
 **Answer:** $564\,\text{THz}$, that is $5.64 \cdot 10^{14}\,\text{Hz}$, three significant figures like the wavelength $532\,\text{nm}$.
 **Reasonableness:** The frequencies of visible light are between about $4.0 \cdot 10^{14}\,\text{Hz}$ (red, $750\,\text{nm}$) and $7.9 \cdot 10^{14}\,\text{Hz}$ (violet, $380\,\text{nm}$), and green light lies between them. Units: $\tfrac{\text{m/s}}{\text{m}} = \tfrac{1}{\text{s}} = \text{Hz}$.
 
+## fy7-9-L1-10
+**Asked:** the order of magnitude of the wavelength $\lambda_\text{max}$ at which the spectrum of the skin's radiation peaks.
+**Principle:** The peak wavelength of a black-body spectrum is inversely proportional to the absolute temperature (Wien's displacement law), so $\lambda_\text{max} T = b$. For an order of magnitude it is enough that $b$ and $T$ have the right power of ten.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Skin temperature $T \approx 310\,\text{K}$ (given; a reasonable range is $303\ldots313\,\text{K}$, that is $30\ldots40\,{}^\circ\text{C}$). Constant of Wien's displacement law $b = 2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ (MAFY, given in the task).
+
+**Formula in symbols.** $\lambda_\text{max} T = b$, so $\lambda_\text{max} = \dfrac{b}{T}$.
+
+**Estimate in your head.** $b \approx 3 \cdot 10^{-3}\,\text{m} \cdot \text{K}$ and $T \approx 300\,\text{K}$ give $\lambda_\text{max} \approx 10^{-5}\,\text{m}$.
+
+**Closer calculation.** $\lambda_\text{max} = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{310\,\text{K}} = 9.35 \cdot 10^{-6}\,\text{m}$. The factor $9.35$ is above $3$, so the order of magnitude is $10^{-5}\,\text{m}$.
+
+**Answer:** $10^{-5}\,\text{m}$.
+
+**Reasonableness:** For a temperature of $303\ldots313\,\text{K}$ the peak is at $9.3\ldots9.6\,\mu\text{m}$, always the same order of magnitude. The result is in the infrared, as a thermal camera needs: people do not glow with visible light.
+
 ## fy7-9-L2-01
 **Given:** temperature of the vault $t = 450\,{}^\circ\text{C}$, constant of Wien's displacement law $b = 2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; the vault is assumed to be a black body
 **Find:** wavelength of the peak of the spectrum $\lambda_\text{max}$ in micrometres

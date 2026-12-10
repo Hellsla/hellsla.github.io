@@ -94,6 +94,37 @@
       "answer": 310,
       "unit": "times",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy7-3-L1-09",
+      "level": 1,
+      "text": "A long coil has $500$ turns and a length of $0.25\\,\\text{m}$. A current of $2.0\\,\\text{A}$ flows in the coil. First estimate in your head the order of magnitude of the magnetic flux density inside the coil in tesla.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-2}\\,\\text{T}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-6}\\,\\text{T}$",
+          "feedback": "Mistake: the number of turns was not divided by the length of the coil, so $\\tfrac{N}{l}$ is missing and only $B = \\mu_0 I = 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\cdot 2.0\\,\\text{A} \\approx 2.5 \\cdot 10^{-6}\\,\\text{T}$ is left. The turns of a coil strengthen the field by the factor $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
+        },
+        {
+          "text": "$10^{-4}\\,\\text{T}$",
+          "feedback": "Mistake: the length $0.25\\,\\text{m}$ was read as $25\\,\\text{m}$ (a hundred times too large), which gives $B = \\mu_0 \\tfrac{N I}{l} \\approx 5.0 \\cdot 10^{-5}\\,\\text{T}$, of the order of $10^{-4}\\,\\text{T}$. A $25\\,\\text{m}$ coil would be as long as a swimming pool, although $500$ turns fit on a tube the length of a hand."
+        },
+        {
+          "text": "$10^{-2}\\,\\text{T}$",
+          "feedback": "Correct: the formula $B = \\mu_0 \\tfrac{N I}{l}$ gives $B \\approx 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\cdot \\tfrac{500 \\cdot 2.0\\,\\text{A}}{0.25\\,\\text{m}} \\approx 5.0 \\cdot 10^{-3}\\,\\text{T}$. The factor $5.0$ is above $3$, so the order of magnitude is $10^{-2}\\,\\text{T}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{0}\\,\\text{T}$",
+          "feedback": "Mistake: the length $0.25\\,\\text{m}$ was read as $0.25\\,\\text{cm}$, that is $0.0025\\,\\text{m}$ (a hundred times too small), which gives $B \\approx 0.50\\,\\text{T}$, of the order of $10^{0}\\,\\text{T}$. That is already the field of a strong laboratory magnet and an ordinary coil cannot make it."
+        }
+      ]
     }
   ],
   "level2": [
