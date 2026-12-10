@@ -156,6 +156,37 @@
       "answer": 1400,
       "unit": "Hz",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy5-14-L1-11",
+      "level": 1,
+      "text": "A whistle makes a sound with frequency $2.0\\,\\text{kHz}$. The sound travels in air at $343.4\\,\\text{m/s}$. Estimate in your head first: what order of magnitude is the wavelength of the sound?",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-1}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-3}\\,\\text{m}$",
+          "feedback": "Error: the period $T = 1/f = 5.0\\cdot10^{-4}\\,\\text{s}$ was taken as the wavelength. The period is a time in seconds, not a length in metres; the wavelength is the distance the wave travels in one period, $\\lambda = vT$."
+        },
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "Error: the prefix kilo was read as ten thousand, $2.0\\,\\text{kHz} = 2.0\\cdot10^{4}\\,\\text{Hz}$, which gives $\\lambda \\approx 1.7\\cdot10^{-2}\\,\\text{m}$. The prefix kilo means a thousand: $1\\,\\text{kHz} = 10^{3}\\,\\text{Hz}$."
+        },
+        {
+          "text": "$10^{-1}\\,\\text{m}$",
+          "feedback": "Correct: $\\lambda = v/f \\approx 0.17\\,\\text{m}$, a few tens of centimetres.",
+          "correct": true
+        },
+        {
+          "text": "$10^{2}\\,\\text{m}$",
+          "feedback": "Error: the frequency was taken as $2.0\\,\\text{Hz}$, so the prefix kilo was forgotten, which gives $\\lambda \\approx 1.7\\cdot10^{2}\\,\\text{m}$. A wave a thousand times longer than the correct one would not fit in a room."
+        }
+      ]
     }
   ],
   "level2": [

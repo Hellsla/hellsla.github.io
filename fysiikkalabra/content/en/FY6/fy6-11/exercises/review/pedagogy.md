@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 81975ac73e4cf79c
+CONTENT-HASH: d87a3f7030e364cc
+SCOPE: delta added-exercise from 81975ac73e4cf79c base 7c23a78e2fbb
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- L1-10 repeats L1-09 (air breakdown, U = Ed): acceptable since estimating differs from looking up; a different context would add more.
 
 ## Checked
-Delta round 1. The diff only removes the prefix "Example data: " from the task texts and capitalises the first letter. Numbers, symbols, figures, answers and feedback are unchanged. Each sentence still reads naturally and states its situation. The tasks still give the data the student needs, and no answer is disclosed. The change removes a label that interrupted the problem statement, so it helps the exercise levels and keeps the workload unchanged. Nothing outside the changed text is touched.
+- Wrong choices: 100/230 V socket, 1 kV (0,2 kV/mm), mm read as m (1,5e7 V); feedback ratios (150, 15) correct; U = Ed is in the lesson.
+- 15 kV, range 12-18 kV, same order; the solution honestly notes sharp points give a lower voltage.
+- English matches fi in numbers and feedback; terms correct.
+- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.

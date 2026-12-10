@@ -122,6 +122,41 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Aineiden olomuodon muutokset: Nesteet*."
       ]
+    },
+    {
+      "id": "fy3-7-L1-10",
+      "level": 1,
+      "text": "Kauppa myy jääpusseja, joiden jään massa on noin $2{,}0\\,\\text{kg}$. Jää on $0\\,{}^\\circ\\text{C}$:ssa, ja se sulaa kokonaan vedeksi. Hae jään ominaissulamislämpö MAFY-taulukosta (mafytaulukot.fi).\n\nArvioi ensin päässä, minkä suuruusluokan lämpömäärä $Q = sm$ pussillisen sulattamiseen tarvitaan.",
+      "lookup": "MAFY",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{6}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{3}\\,\\text{J}$",
+          "feedback": "Virhe: ominaissulamislämpö on luettu yksikössä $\\text{J/kg}$ eikä $\\text{kJ/kg}$, jolloin $Q \\approx 666\\,\\text{J}$. Taulukossa yksikkö on $\\text{kJ/kg}$, ja $1\\,\\text{kJ} = 10^{3}\\,\\text{J}$."
+        },
+        {
+          "text": "$10^{5}\\,\\text{J}$",
+          "feedback": "Virhe: ominaissulamislämpö on jaettu massalla eikä kerrottu, jolloin $Q = s : m \\approx 1{,}7 \\cdot 10^{5}\\,\\text{J}$. Lämpömäärä on $Q = sm$, ja se kasvaa massan mukana."
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "Oikein: $s \\approx 333\\,\\text{kJ/kg}$ ja $m = 2{,}0\\,\\text{kg}$ antavat $Q \\approx 6{,}7 \\cdot 10^{5}\\,\\text{J}$. Kerroin $6{,}7$ on yli $3$, joten suuruusluokka on $10^{6}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{7}\\,\\text{J}$",
+          "feedback": "Virhe: käytetty on ominaishöyrystymislämpöä $r = 2260\\,\\text{kJ/kg}$ sulamislämmön tilalla, jolloin $Q \\approx 4{,}5 \\cdot 10^{6}\\,\\text{J}$. Jää sulaa, ei höyrysty, joten tarvitaan ominaissulamislämpöä $s$."
+        }
+      ],
+      "hints": [
+        "Arvo löytyy MAFY-taulukon taulukosta *Aineiden olomuodon muutokset: Nesteet* (vesi)."
+      ]
     }
   ],
   "level2": [

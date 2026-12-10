@@ -323,3 +323,20 @@ d) The compressor runs in cycles, so its input power while running is larger tha
 The cost is about $$\begin{aligned} &350\,\text{kWh} \cdot 0.20\,\text{€/kWh} \\ &= 70\,\text{€} \end{aligned}$$ a year, about $700\,\text{€}$ in ten years, of the same size as the calculated values.
 
 The real cost differs from this, because the energy use in a home depends on the room temperature and on how often the door is opened, and the price of electricity does not stay the same for ten years.
+
+## fy6-7-L2-10
+**Asked:** the order of magnitude of the energy $E$, in joules, that the sauna heater uses.
+**Principle:** Power is energy per unit of time, so the energy the heater uses is power times time, $E = Pt$. With the power in kilowatts and the time in hours the energy comes out in kilowatt-hours, and joules follow from the conversion factor $1\,\text{kWh} = 3.6\cdot10^{6}\,\text{J}$ (MAFY).
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Power $P = 8.0\,\text{kW}$ (given). Time $t \approx 2.0\,\text{h}$ (the task says "about two hours"; a reasonable range is $1.5\ldots2.5\,\text{h}$). The heater runs at full power the whole time, so it draws its rated power. Conversion $1\,\text{kWh} = 3.6\cdot10^{6}\,\text{J}$ (MAFY, unit conversions).
+
+**Formula in symbols.** $E = Pt$.
+
+**Estimate in your head.** $E \approx 8\,\text{kW} \cdot 2\,\text{h} = 16\,\text{kWh}$ and $16 \cdot 3.6\cdot10^{6}\,\text{J} \approx 6\cdot10^{7}\,\text{J}$, so about $10^{8}\,\text{J}$.
+
+**Closer calculation.** $E = 8.0\,\text{kW} \cdot 2.0\,\text{h} = 16\,\text{kWh}$ and $16 \cdot 3.6\cdot10^{6}\,\text{J} = 5.76\cdot10^{7}\,\text{J}$, that is about $5.8\cdot10^{7}\,\text{J}$. The factor 5.8 is above $3$, so the order of magnitude is $10^{8}\,\text{J}$.
+
+**Answer:** $10^{8}\,\text{J}$. Reasoning: $E = Pt$ and $1\,\text{kWh} = 3.6\cdot10^{6}\,\text{J}$.
+
+**Reasonableness:** With $1.5\ldots2.5\,\text{h}$ the energy is $4.3\cdot10^{7}\ldots7.2\cdot10^{7}\,\text{J}$, always the same order of magnitude, $10^{8}\,\text{J}$. Comparison: the kinetic energy of a one-tonne car at $100\,\text{km/h} = 27.8\,\text{m/s}$ is $\tfrac{1}{2} \cdot 1000\,\text{kg} \cdot (27.8\,\text{m/s})^2 \approx 3.9\cdot10^{5}\,\text{J}$, so the heater uses about $150$ times as much energy as such a car has in motion. That fits: heating a hot sauna takes far more energy than one moving car has.

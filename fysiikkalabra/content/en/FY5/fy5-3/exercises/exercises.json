@@ -1,350 +1,381 @@
 {
-  "level1": [
+ "level1": [
+  {
+   "id": "fy5-3-L1-01",
+   "level": 1,
+   "core": true,
+   "text": "A child standing at the edge of a playground roundabout moves along a circular path of radius $2.5\\,\\text{m}$. The roundabout makes one turn in $6.0\\,\\text{s}$. What is the speed of the child?",
+   "answer": 2.6,
+   "unit": "m/s",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L1-02",
+   "level": 1,
+   "text": "The tip of the blade of a table fan is $0.20\\,\\text{m}$ from the axis, and the blades rotate at the rotation frequency $15\\,\\tfrac{1}{\\text{s}}$. What is the speed of the tip of the blade?",
+   "answer": 19,
+   "unit": "m/s",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L1-03",
+   "level": 1,
+   "text": "The sails of an old windmill make one turn in $4.0\\,\\text{s}$ in steady wind. What is the rotation frequency of the sails?",
+   "answer": 0.25,
+   "unit": "1/s",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L1-04",
+   "level": 1,
+   "text": "An ice hockey player swings a puck at the end of a string on the ice along a circular path of radius $1.5\\,\\text{m}$, and the speed of the puck is $3.0\\,\\text{m/s}$. The string breaks. How far from the centre of the path is the puck $2.0\\,\\text{s}$ after the break? The ice is frictionless, and the puck does not hit anything.",
+   "answer": 6.2,
+   "unit": "m",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L1-05",
+   "level": 1,
+   "text": "The International Space Station orbits the Earth along an almost circular path of radius $6.78 \\cdot 10^{6}\\,\\text{m}$. One revolution takes $5.55 \\cdot 10^{3}\\,\\text{s}$. What is the speed of the space station? Give the answer in m/s.",
+   "answer": 7680,
+   "unit": "m/s",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L1-06",
+   "level": 1,
+   "core": true,
+   "text": "A small body moves along a circular path at a constant speed. Which of the following statements about the direction of the velocity of the body is correct?",
+   "kind": [
+    "concept"
+   ],
+   "answer": "The velocity is along the tangent of the path, because the body moves in the direction of the path at every moment.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
     {
-      "id": "fy5-3-L1-01",
-      "level": 1,
-      "core": true,
-      "text": "A child standing at the edge of a playground roundabout moves along a circular path of radius $2.5\\,\\text{m}$. The roundabout makes one turn in $6.0\\,\\text{s}$. What is the speed of the child?",
-      "answer": 2.6,
-      "unit": "m/s",
-      "tolerance": 0.02
+     "text": "The velocity points towards the centre, because the body is continually turning towards the centre of the circle.",
+     "feedback": "The body does not move towards the centre but stays at the same distance from it all the time. It is the net force acting on the body that points towards the centre, not the velocity."
     },
     {
-      "id": "fy5-3-L1-02",
-      "level": 1,
-      "text": "The tip of the blade of a table fan is $0.20\\,\\text{m}$ from the axis, and the blades rotate at the rotation frequency $15\\,\\tfrac{1}{\\text{s}}$. What is the speed of the tip of the blade?",
-      "answer": 19,
-      "unit": "m/s",
-      "tolerance": 0.02
+     "text": "The velocity points away from the centre, because a force pushing outwards acts on the body.",
+     "feedback": "No force pushes the body outwards. If the string broke, the body would continue straight in the direction of its velocity at that moment and would not fly away from the centre."
     },
     {
-      "id": "fy5-3-L1-03",
-      "level": 1,
-      "text": "The sails of an old windmill make one turn in $4.0\\,\\text{s}$ in steady wind. What is the rotation frequency of the sails?",
-      "answer": 0.25,
-      "unit": "1/s",
-      "tolerance": 0.02
+     "text": "The velocity is along the tangent of the path, because the body moves in the direction of the path at every moment.",
+     "feedback": "Correct: the velocity is always in the direction of the motion, and on a circular path it is perpendicular to the radius, that is, along the tangent of the path. The direction turns as the body goes round, so the velocity changes even though the speed stays the same.",
+     "correct": true
     },
     {
-      "id": "fy5-3-L1-04",
-      "level": 1,
-      "text": "An ice hockey player swings a puck at the end of a string on the ice along a circular path of radius $1.5\\,\\text{m}$, and the speed of the puck is $3.0\\,\\text{m/s}$. The string breaks. How far from the centre of the path is the puck $2.0\\,\\text{s}$ after the break? The ice is frictionless, and the puck does not hit anything.",
-      "answer": 6.2,
-      "unit": "m",
-      "tolerance": 0.02
-    },
-    {
-      "id": "fy5-3-L1-05",
-      "level": 1,
-      "text": "The International Space Station orbits the Earth along an almost circular path of radius $6.78 \\cdot 10^{6}\\,\\text{m}$. One revolution takes $5.55 \\cdot 10^{3}\\,\\text{s}$. What is the speed of the space station? Give the answer in m/s.",
-      "answer": 7680,
-      "unit": "m/s",
-      "tolerance": 0.02
-    },
-    {
-      "id": "fy5-3-L1-06",
-      "level": 1,
-      "core": true,
-      "text": "A small body moves along a circular path at a constant speed. Which of the following statements about the direction of the velocity of the body is correct?",
-      "kind": [
-        "concept"
-      ],
-      "answer": "The velocity is along the tangent of the path, because the body moves in the direction of the path at every moment.",
-      "unit": "",
-      "tolerance": 0.02,
-      "choices": [
-        {
-          "text": "The velocity points towards the centre, because the body is continually turning towards the centre of the circle.",
-          "feedback": "The body does not move towards the centre but stays at the same distance from it all the time. It is the net force acting on the body that points towards the centre, not the velocity."
-        },
-        {
-          "text": "The velocity points away from the centre, because a force pushing outwards acts on the body.",
-          "feedback": "No force pushes the body outwards. If the string broke, the body would continue straight in the direction of its velocity at that moment and would not fly away from the centre."
-        },
-        {
-          "text": "The velocity is along the tangent of the path, because the body moves in the direction of the path at every moment.",
-          "feedback": "Correct: the velocity is always in the direction of the motion, and on a circular path it is perpendicular to the radius, that is, along the tangent of the path. The direction turns as the body goes round, so the velocity changes even though the speed stays the same.",
-          "correct": true
-        },
-        {
-          "text": "The direction of the velocity stays fixed, because in uniform motion the direction also stays the same.",
-          "feedback": "Here uniform means only that the speed stays the same. Velocity is a vector, and its direction keeps turning as the body goes round the path."
-        }
-      ]
-    },
-    {
-      "id": "fy5-3-L1-07",
-      "level": 1,
-      "text": "The crankshaft of a car engine rotates at the rotation frequency $3000\\,\\tfrac{1}{\\text{min}}$. How long does one revolution take? Give the answer in seconds.",
-      "answer": 0.02,
-      "unit": "s",
-      "tolerance": 0.02
-    },
-    {
-      "id": "fy5-3-L1-08",
-      "level": 1,
-      "text": "The tip of the minute hand of a wall clock is $12\\,\\text{cm}$ from the axis of the hand. The hand makes one revolution in an hour. What is the speed of the tip of the hand? Give the answer in mm/s.",
-      "answer": 0.21,
-      "unit": "mm/s",
-      "tolerance": 0.02
-    },
-    {
-      "id": "fy5-3-L1-09",
-      "level": 1,
-      "text": "A child sits on a roundabout $1.2\\,\\text{m}$ from the centre, and the roundabout rotates steadily at a frequency of rotation of $16\\,\\tfrac{1}{\\text{min}}$. The child moves to the edge of the roundabout, $2.4\\,\\text{m}$ from the centre. At the same time the roundabout slows down, and afterwards it rotates steadily at a frequency of rotation of $8.0\\,\\tfrac{1}{\\text{min}}$. The numbers are example values.\n\nHow does the tangential speed of the child change compared with the initial situation?",
-      "kind": [
-        "concept",
-        "reasoning"
-      ],
-      "answer": "The tangential speed stays the same.",
-      "unit": "",
-      "tolerance": 0.02,
-      "choices": [
-        {
-          "text": "The tangential speed doubles.",
-          "feedback": "Here only the increase of the radius has been taken into account. The tangential speed is $v = 2\\pi r f$, so it depends also on the frequency of rotation, which is halved at the same time."
-        },
-        {
-          "text": "The tangential speed stays the same.",
-          "correct": true,
-          "feedback": "Correct: the radius doubles and the frequency of rotation is halved, so the product $r f$ and the tangential speed $v = 2\\pi r f$ stay the same."
-        },
-        {
-          "text": "The tangential speed is halved.",
-          "feedback": "Here only the frequency of rotation has been taken into account, as if all parts of the roundabout had the same tangential speed. At the edge the child goes round a larger circle, so the increase of the radius increases the tangential speed."
-        },
-        {
-          "text": "The tangential speed becomes four times as large.",
-          "feedback": "Here the frequency of rotation has been confused with the period, which doubles. The tangential speed is directly proportional to the frequency of rotation, so halving the frequency decreases the tangential speed."
-        }
-      ]
-    },
-    {
-      "id": "fy5-3-L1-10",
-      "level": 1,
-      "text": "The figure shows a carousel seen from above. The carousel makes one revolution in $5.0\\,\\text{s}$. Read the distance of the point $B$ from the centre from the figure. What is the orbital speed of the point $B$?",
-      "answer": 2.262,
-      "unit": "m/s",
-      "tolerance": 0.02,
-      "figure": "fy5-3/karuselli"
-    },
-    {
-      "id": "fy5-3-L1-11",
-      "level": 1,
-      "text": "The Earth moves around the Sun in an approximately circular orbit in $365\\,\\text{d}$. Look up the mean distance of the Earth from the Sun in the MAFY table (mafytaulukot.fi). What is the orbital speed of the Earth around the Sun? Give the answer in the unit $\\text{km/s}$.",
-      "answer": 29.89,
-      "unit": "km/s",
-      "tolerance": 0.04,
-      "lookup": "MAFY",
-      "hints": [
-        "The value is found in the MAFY table under *Aurinkokunta* (the Solar System)."
-      ]
+     "text": "The direction of the velocity stays fixed, because in uniform motion the direction also stays the same.",
+     "feedback": "Here uniform means only that the speed stays the same. Velocity is a vector, and its direction keeps turning as the body goes round the path."
     }
-  ],
-  "level2": [
+   ]
+  },
+  {
+   "id": "fy5-3-L1-07",
+   "level": 1,
+   "text": "The crankshaft of a car engine rotates at the rotation frequency $3000\\,\\tfrac{1}{\\text{min}}$. How long does one revolution take? Give the answer in seconds.",
+   "answer": 0.02,
+   "unit": "s",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L1-08",
+   "level": 1,
+   "text": "The tip of the minute hand of a wall clock is $12\\,\\text{cm}$ from the axis of the hand. The hand makes one revolution in an hour. What is the speed of the tip of the hand? Give the answer in mm/s.",
+   "answer": 0.21,
+   "unit": "mm/s",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L1-09",
+   "level": 1,
+   "text": "A child sits on a roundabout $1.2\\,\\text{m}$ from the centre, and the roundabout rotates steadily at a frequency of rotation of $16\\,\\tfrac{1}{\\text{min}}$. The child moves to the edge of the roundabout, $2.4\\,\\text{m}$ from the centre. At the same time the roundabout slows down, and afterwards it rotates steadily at a frequency of rotation of $8.0\\,\\tfrac{1}{\\text{min}}$. The numbers are example values.\n\nHow does the tangential speed of the child change compared with the initial situation?",
+   "kind": [
+    "concept",
+    "reasoning"
+   ],
+   "answer": "The tangential speed stays the same.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
     {
-      "id": "fy5-3-L2-01",
-      "level": 2,
-      "core": true,
-      "text": "A single record is played on a record player. It turns $45$ revolutions per minute. The edge of the record is $8.5\\,\\text{cm}$ from its centre. What is the speed of the edge of the record?",
-      "answer": 0.4,
-      "unit": "m/s",
-      "tolerance": 0.02
+     "text": "The tangential speed doubles.",
+     "feedback": "Here only the increase of the radius has been taken into account. The tangential speed is $v = 2\\pi r f$, so it depends also on the frequency of rotation, which is halved at the same time."
     },
     {
-      "id": "fy5-3-L2-02",
-      "level": 2,
-      "text": "The diameter of a Ferris wheel is $40\\,\\text{m}$. A gondola at the rim of the wheel moves along a circular path at a constant speed of $0.35\\,\\text{m/s}$. How long does one revolution take? Give the answer in minutes.",
-      "answer": 6.0,
-      "unit": "min",
-      "tolerance": 0.02
+     "text": "The tangential speed stays the same.",
+     "correct": true,
+     "feedback": "Correct: the radius doubles and the frequency of rotation is halved, so the product $r f$ and the tangential speed $v = 2\\pi r f$ stay the same."
     },
     {
-      "id": "fy5-3-L2-03",
-      "level": 2,
-      "text": "In a laboratory centrifuge the bottom of a test tube is $9.5\\,\\text{cm}$ from the axis of rotation and moves at the speed $45\\,\\text{m/s}$. How many revolutions per minute does the centrifuge make? Give the answer in 1/min.",
-      "answer": 4500,
-      "unit": "1/min",
-      "tolerance": 0.02
+     "text": "The tangential speed is halved.",
+     "feedback": "Here only the frequency of rotation has been taken into account, as if all parts of the roundabout had the same tangential speed. At the edge the child goes round a larger circle, so the increase of the radius increases the tangential speed."
     },
     {
-      "id": "fy5-3-L2-04",
-      "level": 2,
-      "text": "The tip of a wind turbine blade is $52\\,\\text{m}$ from the axis and moves at the speed $65\\,\\text{m/s}$. What is the speed at the point of the same blade that is $20\\,\\text{m}$ from the axis?",
-      "answer": 25,
-      "unit": "m/s",
-      "tolerance": 0.02
-    },
-    {
-      "id": "fy5-3-L2-05",
-      "level": 2,
-      "core": true,
-      "text": "The period of a roundabout is to be determined accurately. A student measures with a clock five times the time $t_{10}$ that ten consecutive revolutions take (example data). A seat at the edge of the roundabout is $2.1\\,\\text{m}$ from the axis.\n\na) Calculate the period $T$ from the mean of the measurements and explain why many revolutions are measured at once.\n\nb) Calculate the speed $v$ of the seat.\n\nThe answer box takes the result of part b).",
-      "kind": [
-        "data",
-        "experiment"
-      ],
-      "answer": 3.2,
-      "unit": "m/s",
-      "tolerance": 0.02,
-      "data": {
-        "caption": "Times for ten revolutions",
-        "columns": [
-          "$n$",
-          "$t_{10}\\,(\\text{s})$"
-        ],
-        "rows": [
-          [
-            "1",
-            "41.2"
-          ],
-          [
-            "2",
-            "40.6"
-          ],
-          [
-            "3",
-            "41.8"
-          ],
-          [
-            "4",
-            "40.9"
-          ],
-          [
-            "5",
-            "41.5"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "fy5-3-L2-06",
-      "level": 2,
-      "text": "The table gives the approximate radii $r$ of the orbits of three satellites orbiting the Earth, measured from the centre of the Earth, and their periods $T$ (example data, rounded values). Assume that the orbits are circles.\n\na) Calculate the speed of each satellite in km/s.\n\nb) What does the data tell about the connection between the size of the orbit and the speed: is a satellite farther away faster or slower?\n\nThe answer box takes the speed of the geostationary satellite from part a).",
-      "kind": [
-        "data",
-        "reasoning"
-      ],
-      "answer": 3.07,
-      "unit": "km/s",
-      "tolerance": 0.02,
-      "data": {
-        "caption": "Orbits of satellites",
-        "columns": [
-          "Orbit",
-          "$r\\,(10^{6}\\,\\text{m})$",
-          "$T\\,(\\text{min})$"
-        ],
-        "rows": [
-          [
-            "Low",
-            "6.92",
-            "95.5"
-          ],
-          [
-            "Navigation",
-            "26.56",
-            "717.9"
-          ],
-          [
-            "Geostat.",
-            "42.16",
-            "1436"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "fy5-3-L2-07",
-      "level": 2,
-      "text": "A student calculates the speed of the rim of a car tyre. The diameter of the tyre is $64\\,\\text{cm}$ and it rotates at the rotation frequency $8.0\\,\\tfrac{1}{\\text{s}}$.\n\nThe solution of the student: “I substitute into the formula $v = 2\\pi r f$ the values $0.64\\,\\text{m}$ and $8.0\\,\\tfrac{1}{\\text{s}}$, which gives $v = 32\\,\\text{m/s}$.”\n\na) Find the mistake of the student and explain how it affects the result.\n\nb) Calculate the correct speed of the rim of the tyre.\n\nThe answer box takes the result of part b).",
-      "kind": [
-        "error"
-      ],
-      "answer": 16,
-      "unit": "m/s",
-      "tolerance": 0.02
-    },
-    {
-      "id": "fy5-3-L2-08",
-      "level": 2,
-      "text": "The carousel in the figure rotates steadily and makes $20\\,\\tfrac{1}{\\text{min}}$. Read the distances of the points $A$ and $B$ from the centre from the figure. How much greater is the orbital speed of the point $B$ than that of the point $A$?",
-      "answer": 2.513,
-      "unit": "m/s",
-      "tolerance": 0.02,
-      "figure": "fy5-3/karuselli"
+     "text": "The tangential speed becomes four times as large.",
+     "feedback": "Here the frequency of rotation has been confused with the period, which doubles. The tangential speed is directly proportional to the frequency of rotation, so halving the frequency decreases the tangential speed."
     }
-  ],
-  "level3": [
+   ]
+  },
+  {
+   "id": "fy5-3-L1-10",
+   "level": 1,
+   "text": "The figure shows a carousel seen from above. The carousel makes one revolution in $5.0\\,\\text{s}$. Read the distance of the point $B$ from the centre from the figure. What is the orbital speed of the point $B$?",
+   "answer": 2.262,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "figure": "fy5-3/karuselli"
+  },
+  {
+   "id": "fy5-3-L1-11",
+   "level": 1,
+   "text": "The Earth moves around the Sun in an approximately circular orbit in $365\\,\\text{d}$. Look up the mean distance of the Earth from the Sun in the MAFY table (mafytaulukot.fi). What is the orbital speed of the Earth around the Sun? Give the answer in the unit $\\text{km/s}$.",
+   "answer": 29.89,
+   "unit": "km/s",
+   "tolerance": 0.04,
+   "lookup": "MAFY",
+   "hints": [
+    "The value is found in the MAFY table under *Aurinkokunta* (the Solar System)."
+   ]
+  },
+  {
+   "id": "fy5-3-L1-12",
+   "level": 1,
+   "text": "The radius of the Earth at the equator is $6378\\,\\text{km}$ (MAFY), and the Earth turns once about its axis in about $24\\,\\text{h}$. Estimate in your head the order of magnitude of the speed at which a person standing at the equator moves because of the Earth's rotation.",
+   "kind": [
+    "model",
+    "reasoning"
+   ],
+   "answer": "$10^{3}\\,\\text{m/s}$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
     {
-      "id": "fy5-3-L3-01",
-      "level": 3,
-      "text": "Two runners run side by side in a bend of a track that is a semicircle.\n\nThe path of the inner runner is a circular arc of radius $36.5\\,\\text{m}$, and the speed of the inner runner is $7.0\\,\\text{m/s}$. The arc of the outer runner has the radius $40.2\\,\\text{m}$, and the arcs are concentric.\n\nHow great must the speed of the outer runner be for the runners to stay side by side throughout the bend?",
-      "answer": 7.7,
-      "unit": "m/s",
-      "tolerance": 0.02
+     "text": "$10^{2}\\,\\text{m/s}$",
+     "feedback": "Error: the speed was calculated as the radius divided by the time, forgetting $2\\pi$: $v \\approx 74\\,\\text{m/s}$. The distance in one turn is the circumference $2\\pi r$, not the radius."
     },
     {
-      "id": "fy5-3-L3-02",
-      "level": 3,
-      "text": "A car drives round a roundabout at a constant speed of $36\\,\\text{km/h}$. What is the magnitude of the change of velocity $|\\Delta\\overline{v}|$ of the car while it goes round a quarter of the circle? Give the answer in m/s.",
-      "answer": 14,
-      "unit": "m/s",
-      "tolerance": 0.02
+     "text": "$10^{3}\\,\\text{m/s}$",
+     "feedback": "Correct: the circumference is about $2\\pi \\cdot 6.4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$ and the time about $9\\cdot10^{4}\\,\\text{s}$, so the speed is about $4.6\\cdot10^{2}\\,\\text{m/s}$, hundreds of metres per second and closer to a thousand.",
+     "correct": true
     },
     {
-      "id": "fy5-3-L3-03",
-      "level": 3,
-      "text": "The radius of the front sprocket of a bicycle is $10.0\\,\\text{cm}$ and the radius of the rear sprocket $4.0\\,\\text{cm}$. The chain moves at the same speed on the rim of both sprockets. The rear sprocket and the rear wheel turn together, and the radius of the rear wheel is $0.34\\,\\text{m}$.\n\nThe cyclist pedals so that the front sprocket rotates at the rotation frequency $1.0\\,\\tfrac{1}{\\text{s}}$.\n\nWhat is the speed of the bicycle when the tyre does not slip against the ground? Give the answer in km/h.",
-      "answer": 19,
-      "unit": "km/h",
-      "tolerance": 0.02
+     "text": "$10^{4}\\,\\text{m/s}$",
+     "feedback": "Error: the period was taken as $1\\,\\text{h}$ instead of $24\\,\\text{h}$, giving $v \\approx 11\\,100\\,\\text{m/s}$. The Earth does not turn once in an hour."
     },
     {
-      "id": "fy5-3-L3-04",
-      "level": 3,
-      "text": "Rockets are often launched eastwards from near the equator, because the rotation of the Earth gives them extra speed. The table gives the latitude $\\varphi$ of three launch sites (rounded values).\n\nModel the Earth as a sphere of radius $R = 6371\\,\\text{km}$ that makes one revolution in the period $T = 86\\,164\\,\\text{s}$. A place at latitude $\\varphi$ goes round the axis of the Earth along a circle of radius $r = R\\cos\\varphi$.\n\na) Calculate the speeds of the launch sites due to the rotation of the Earth.\n\nb) By how many metres per second greater a speed does Kourou give to a rocket launched eastwards than Plesetsk?\n\nc) What percentage of the speed in low orbit, $7.7\\,\\text{km/s}$, is the speed obtained from Kourou? Explain why the speeds of the places differ although all of them make a revolution in the same time.\n\nThe answer box takes the result of part b).",
-      "kind": [
-        "data",
-        "model",
-        "reasoning"
-      ],
-      "answer": 250,
-      "unit": "m/s",
-      "tolerance": 0.02,
-      "data": {
-        "caption": "Latitudes of launch sites",
-        "columns": [
-          "Launch site",
-          "$\\varphi\\,({}^\\circ)$"
-        ],
-        "rows": [
-          [
-            "Kourou",
-            "5.2"
-          ],
-          [
-            "Cape Canaveral",
-            "28.5"
-          ],
-          [
-            "Plesetsk",
-            "62.7"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "fy5-3-L3-05",
-      "level": 3,
-      "text": "When a CD is played, it rotates so that the reading laser moves along the groove at the constant speed $v = 1.2\\,\\text{m/s}$. The groove is a tight spiral that starts at the distance $r_1 = 25\\,\\text{mm}$ from the centre of the disc and ends at the distance $r_2 = 58\\,\\text{mm}$. The spacing between adjacent turns of the groove is $1.6\\,\\mu\\text{m}$ (example data, typical values).\n\na) Calculate the rotation frequency of the disc in $\\tfrac{1}{\\text{min}}$ at the start and at the end of the groove.\n\nb) Assume that the radius of the groove grows steadily from turn to turn, so that the length of the groove is the number of turns times the circumference of the circle of the mean radius $r_{\\text{av}}$. Calculate the number of turns of the groove, the length of the groove and the playing time of the disc in minutes.\n\nc) Explain why the rotation frequency of the disc must decrease during playing.\n\nThe answer box takes the playing time from part b).",
-      "kind": [
-        "model",
-        "reasoning"
-      ],
-      "answer": 75,
-      "unit": "min",
-      "tolerance": 0.02
+     "text": "$10^{6}\\,\\text{m/s}$",
+     "feedback": "Error: the circumference $4.0\\cdot10^{7}\\,\\text{m}$ was divided by $24$ instead of by the time converted to seconds, $86\\,400\\,\\text{s}$, giving $v \\approx 1.7\\cdot10^{6}\\,\\text{m/s}$. Hours must be converted to seconds."
     }
-  ]
+   ]
+  }
+ ],
+ "level2": [
+  {
+   "id": "fy5-3-L2-01",
+   "level": 2,
+   "core": true,
+   "text": "A single record is played on a record player. It turns $45$ revolutions per minute. The edge of the record is $8.5\\,\\text{cm}$ from its centre. What is the speed of the edge of the record?",
+   "answer": 0.4,
+   "unit": "m/s",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L2-02",
+   "level": 2,
+   "text": "The diameter of a Ferris wheel is $40\\,\\text{m}$. A gondola at the rim of the wheel moves along a circular path at a constant speed of $0.35\\,\\text{m/s}$. How long does one revolution take? Give the answer in minutes.",
+   "answer": 6.0,
+   "unit": "min",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L2-03",
+   "level": 2,
+   "text": "In a laboratory centrifuge the bottom of a test tube is $9.5\\,\\text{cm}$ from the axis of rotation and moves at the speed $45\\,\\text{m/s}$. How many revolutions per minute does the centrifuge make? Give the answer in 1/min.",
+   "answer": 4500,
+   "unit": "1/min",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L2-04",
+   "level": 2,
+   "text": "The tip of a wind turbine blade is $52\\,\\text{m}$ from the axis and moves at the speed $65\\,\\text{m/s}$. What is the speed at the point of the same blade that is $20\\,\\text{m}$ from the axis?",
+   "answer": 25,
+   "unit": "m/s",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L2-05",
+   "level": 2,
+   "core": true,
+   "text": "The period of a roundabout is to be determined accurately. A student measures with a clock five times the time $t_{10}$ that ten consecutive revolutions take (example data). A seat at the edge of the roundabout is $2.1\\,\\text{m}$ from the axis.\n\na) Calculate the period $T$ from the mean of the measurements and explain why many revolutions are measured at once.\n\nb) Calculate the speed $v$ of the seat.\n\nThe answer box takes the result of part b).",
+   "kind": [
+    "data",
+    "experiment"
+   ],
+   "answer": 3.2,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "data": {
+    "caption": "Times for ten revolutions",
+    "columns": [
+     "$n$",
+     "$t_{10}\\,(\\text{s})$"
+    ],
+    "rows": [
+     [
+      "1",
+      "41.2"
+     ],
+     [
+      "2",
+      "40.6"
+     ],
+     [
+      "3",
+      "41.8"
+     ],
+     [
+      "4",
+      "40.9"
+     ],
+     [
+      "5",
+      "41.5"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fy5-3-L2-06",
+   "level": 2,
+   "text": "The table gives the approximate radii $r$ of the orbits of three satellites orbiting the Earth, measured from the centre of the Earth, and their periods $T$ (example data, rounded values). Assume that the orbits are circles.\n\na) Calculate the speed of each satellite in km/s.\n\nb) What does the data tell about the connection between the size of the orbit and the speed: is a satellite farther away faster or slower?\n\nThe answer box takes the speed of the geostationary satellite from part a).",
+   "kind": [
+    "data",
+    "reasoning"
+   ],
+   "answer": 3.07,
+   "unit": "km/s",
+   "tolerance": 0.02,
+   "data": {
+    "caption": "Orbits of satellites",
+    "columns": [
+     "Orbit",
+     "$r\\,(10^{6}\\,\\text{m})$",
+     "$T\\,(\\text{min})$"
+    ],
+    "rows": [
+     [
+      "Low",
+      "6.92",
+      "95.5"
+     ],
+     [
+      "Navigation",
+      "26.56",
+      "717.9"
+     ],
+     [
+      "Geostat.",
+      "42.16",
+      "1436"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fy5-3-L2-07",
+   "level": 2,
+   "text": "A student calculates the speed of the rim of a car tyre. The diameter of the tyre is $64\\,\\text{cm}$ and it rotates at the rotation frequency $8.0\\,\\tfrac{1}{\\text{s}}$.\n\nThe solution of the student: “I substitute into the formula $v = 2\\pi r f$ the values $0.64\\,\\text{m}$ and $8.0\\,\\tfrac{1}{\\text{s}}$, which gives $v = 32\\,\\text{m/s}$.”\n\na) Find the mistake of the student and explain how it affects the result.\n\nb) Calculate the correct speed of the rim of the tyre.\n\nThe answer box takes the result of part b).",
+   "kind": [
+    "error"
+   ],
+   "answer": 16,
+   "unit": "m/s",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L2-08",
+   "level": 2,
+   "text": "The carousel in the figure rotates steadily and makes $20\\,\\tfrac{1}{\\text{min}}$. Read the distances of the points $A$ and $B$ from the centre from the figure. How much greater is the orbital speed of the point $B$ than that of the point $A$?",
+   "answer": 2.513,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "figure": "fy5-3/karuselli"
+  }
+ ],
+ "level3": [
+  {
+   "id": "fy5-3-L3-01",
+   "level": 3,
+   "text": "Two runners run side by side in a bend of a track that is a semicircle.\n\nThe path of the inner runner is a circular arc of radius $36.5\\,\\text{m}$, and the speed of the inner runner is $7.0\\,\\text{m/s}$. The arc of the outer runner has the radius $40.2\\,\\text{m}$, and the arcs are concentric.\n\nHow great must the speed of the outer runner be for the runners to stay side by side throughout the bend?",
+   "answer": 7.7,
+   "unit": "m/s",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L3-02",
+   "level": 3,
+   "text": "A car drives round a roundabout at a constant speed of $36\\,\\text{km/h}$. What is the magnitude of the change of velocity $|\\Delta\\overline{v}|$ of the car while it goes round a quarter of the circle? Give the answer in m/s.",
+   "answer": 14,
+   "unit": "m/s",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L3-03",
+   "level": 3,
+   "text": "The radius of the front sprocket of a bicycle is $10.0\\,\\text{cm}$ and the radius of the rear sprocket $4.0\\,\\text{cm}$. The chain moves at the same speed on the rim of both sprockets. The rear sprocket and the rear wheel turn together, and the radius of the rear wheel is $0.34\\,\\text{m}$.\n\nThe cyclist pedals so that the front sprocket rotates at the rotation frequency $1.0\\,\\tfrac{1}{\\text{s}}$.\n\nWhat is the speed of the bicycle when the tyre does not slip against the ground? Give the answer in km/h.",
+   "answer": 19,
+   "unit": "km/h",
+   "tolerance": 0.02
+  },
+  {
+   "id": "fy5-3-L3-04",
+   "level": 3,
+   "text": "Rockets are often launched eastwards from near the equator, because the rotation of the Earth gives them extra speed. The table gives the latitude $\\varphi$ of three launch sites (rounded values).\n\nModel the Earth as a sphere of radius $R = 6371\\,\\text{km}$ that makes one revolution in the period $T = 86\\,164\\,\\text{s}$. A place at latitude $\\varphi$ goes round the axis of the Earth along a circle of radius $r = R\\cos\\varphi$.\n\na) Calculate the speeds of the launch sites due to the rotation of the Earth.\n\nb) By how many metres per second greater a speed does Kourou give to a rocket launched eastwards than Plesetsk?\n\nc) What percentage of the speed in low orbit, $7.7\\,\\text{km/s}$, is the speed obtained from Kourou? Explain why the speeds of the places differ although all of them make a revolution in the same time.\n\nThe answer box takes the result of part b).",
+   "kind": [
+    "data",
+    "model",
+    "reasoning"
+   ],
+   "answer": 250,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "data": {
+    "caption": "Latitudes of launch sites",
+    "columns": [
+     "Launch site",
+     "$\\varphi\\,({}^\\circ)$"
+    ],
+    "rows": [
+     [
+      "Kourou",
+      "5.2"
+     ],
+     [
+      "Cape Canaveral",
+      "28.5"
+     ],
+     [
+      "Plesetsk",
+      "62.7"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fy5-3-L3-05",
+   "level": 3,
+   "text": "When a CD is played, it rotates so that the reading laser moves along the groove at the constant speed $v = 1.2\\,\\text{m/s}$. The groove is a tight spiral that starts at the distance $r_1 = 25\\,\\text{mm}$ from the centre of the disc and ends at the distance $r_2 = 58\\,\\text{mm}$. The spacing between adjacent turns of the groove is $1.6\\,\\mu\\text{m}$ (example data, typical values).\n\na) Calculate the rotation frequency of the disc in $\\tfrac{1}{\\text{min}}$ at the start and at the end of the groove.\n\nb) Assume that the radius of the groove grows steadily from turn to turn, so that the length of the groove is the number of turns times the circumference of the circle of the mean radius $r_{\\text{av}}$. Calculate the number of turns of the groove, the length of the groove and the playing time of the disc in minutes.\n\nc) Explain why the rotation frequency of the disc must decrease during playing.\n\nThe answer box takes the playing time from part b).",
+   "kind": [
+    "model",
+    "reasoning"
+   ],
+   "answer": 75,
+   "unit": "min",
+   "tolerance": 0.02
+  }
+ ]
 }

@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a87d1199dc24605e
-none
+CONTENT-HASH: 5d77f8e0c894b7d4
+SCOPE: delta added-exercise from a87d1199dc24605e base 16be6589b711
 
 ## Blocking
 (none)
 
 ## Polish
-1. solutions.md:171 (period from ten swings) — this Kaava is still a comma list of three formulas on one row (`t_ka`, `T`, `v`) and was not rewritten. It is correct, but put it in an aligned block like the others, to match the new style.
-2. solutions.md:5, :25, :45, :132, :142, :189, :287, :297 — the single-formula Kaava rows are fine, but where the task gives f or the diameter, a short step "r = d/2" or "T = 1/f" should stand in the row so the student sees where r and T come from. Check each row against its Annettu.
-3. The "Vastauslaatikkoon tulee …" sentences moved to the end of Vastaus paragraphs. Good; keep them last.
+1. exercises.json fy5-3-L1-12, correct-choice feedback: "satoja metrejä sekunnissa, lähempänä tuhatta" is vague; say as the solution does: kerroin 4,6 on yli 3, joten pyöristetään ylös suuruusluokkaan $10^{3}\,\text{m/s}$.
+2. Same task: the rounding convention (factor over 3 rounds up) is not named in the task or lesson; the solution states it, but the student meets it only afterwards. Acceptable at Level 1 with feedback that repairs it.
 
 ## Checked
-- Each Kaava now starts from the lesson's basic equation (v = 2πr/T), adds T = 1/f where the data gives a frequency, and gives the form that is solved for the asked quantity. This follows the house rule and keeps the lesson's own symbols; no angular quantities (ω) appear.
-- Two-speed tasks (v_2/v_1 = r_2/r_1, half a turn) now show v_1 and v_2 with the same T, which explains why the ratio is right; before, the common T was only stated.
-- The distance task derives d² = r² + s² from s = vt and then takes the root, so the Pythagorean step is visible.
-- Velocity-change task starts from |Δv|² = v² + v², which is right for a quarter turn; the vector overline is used.
-- Bicycle tyre task: the chain speed is the same on both sprockets, then f_t, then u; correct and one equation per row.
-- The latitude task: r = R cos φ, then v = 2πr/T, then the combined form, which is simplified before substitution.
-- Sijoitus and answers are unchanged. Long Mallivastaus and Vastaus paragraphs are split in two, each with one idea.
-- Text read only; no renders opened.
+- The earlier blocking item (template residue `1{D}7`) is fixed: all four feedbacks now read as clean maths.
+- Estimate 4,4e2 and exact 464 m/s are correct. The distractors (74 m/s, 11 100 m/s, 1,7e6 m/s) each follow from a named slip.
+- The solution is staged (asked, principle, assumptions, mental estimate, exact calculation, answer, check) and the sidereal-day remark is true.
+- The context is everyday and the question comes last as its own sentence. It differs from the worked example (washing machine) and from L1-11 (Earth around the Sun).
+- Finnish is fine; case after number+unit ("$24\,\text{h}$:ssa") is correct.
+- It is the only estimate task in the set of 25, so the mix of kinds improves. Levels stay 12/8/5.
+- Text only; no captures opened.

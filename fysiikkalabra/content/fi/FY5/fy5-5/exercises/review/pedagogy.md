@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 97cb48e5f93cd565
-none
+CONTENT-HASH: 8f03fd90c8b2d88d
+SCOPE: delta added-exercise from 97cb48e5f93cd565 base 16be6589b711
 
 ## Blocking
 (none)
 
 ## Polish
-1. solutions.md:309 (weighing at the equator) — the Kaava goes from `a_n = v²/R` straight to `mg − N = m a_n`. Name its source: "ΣF = m a_n, keskipistettä kohti". Newton's second law was the point of the previous chapter, so the step should say it. The sentence "Sama kaava toimii kohdassa b…" now sits after the block on the same line; put it in its own paragraph.
-2. The Kaava of the planet-surface task (M = ρ·(4/3)πR³, g = γM/R², g_p/g = R_p/R) skips the first step `mg = γMm/R²` that the other tasks now start with. Add it, so every field-strength task starts the same way.
-3. The Kaava of the height task defines g_0 and g by the field formula without saying why both use the same M: "sama Maa, eri etäisyys". Two words in Periaate are enough.
-4. Constant `\quad`-style rows are not used here; the long blocks (Moon distance, ratio of forces) are one equation per row. Good.
+1. fy5-5-L2-10 choice `10^-2` feedback: "säde on muunnettu kymmenen kertaa liian suureksi" then "g pienenee satasosaan" is right, but name the slip once as "km → m kertoimella 10^4".
+2. Reason 2 ("etäisyys on melkein nolla") is a good misconception; add that g would then grow without limit, to show why it cannot be right.
 
 ## Checked
-- Each Kaava now starts from the gravitational law F = γ m₁m₂/r², or from the definition of weight mg = γMm/R², and simplifies symbolically (g = γM/R², M = gR²/γ, the ratios) before the numbers. This is the house order. Sijoitus and answers are unchanged.
-- The ratio tasks (F' = F/9; F_A/F_K; g_N/g_U) write both forces from the law first and then divide, so the student sees why masses and γ cancel; before, the quotient was given as a finished formula.
-- The point between Earth and Moon starts from F_Earth = F_Moon, then (d − x)²/x² = m_K/M, then the root; the steps are in solvable order.
-- The averaging task shows F = γMm/r² and solves γ, then the mean of four values; the graph part (F against 1/r²) is moved into its own paragraph and reads clearly.
-- The tasks on mass and density in Mallivastaus and Vastaus are split into short paragraphs with one idea; the content is the same.
-- The equal-and-opposite-force task keeps its refutations of the common misconceptions (heavier body pulls harder; all bodies fall equally).
-- Text read only; no renders opened.
+- g = γM/R^2 = 1,62 m/s^2 is right; every distractor value (0,016; 162; 1,6e6) follows from its named unit slip.
+- Two-part structure (magnitude, then the reasoning) lets the student argue the principle; mass of the dropped body cancelling is made explicit.
+- Solution is step by step and the factor-3 rule is shown.
+- Level 2 fits; it differs from the other g-tasks by asking for the order of magnitude.
+- Text only.

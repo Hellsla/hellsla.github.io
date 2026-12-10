@@ -1,19 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 6e8c288a49a9ffda
+CONTENT-HASH: cf1e75f3da25f7c9
+SCOPE: delta added-exercise from 6e8c288a49a9ffda base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- solutions.md:237 (L3-04 Kaava): $r$ stands first for the measurement distance ($P = 4\pi r^2 I$) and then for the unknown ($r^2 = \tfrac{P}{4\pi I_\text{raja}}$). Name the unknown $r_\text{raja}$, as L3-05 does.
+- exercises.json:363 (L2-10, reason "Pallon pinta-ala on $r^2$") — "Kerroin $4\pi \approx 12{,}6$ muuttaa tuloksen yli kymmenesosaan" says the wrong thing. Dividing by 12,6 makes the result less than a tenth (0,080 times). Write "alle kymmenesosaan" or "yli kymmenkertaisesti".
 
 ## Checked
-- The diff rewrites the Kaava steps into aligned chains that start from $L = 10\lg(I/I_0)\,\text{dB}$, $I = P/A$ with $A = 4\pi r^2$, or $I = I_1 + I_2$, and it splits some paragraphs. The files on disk hold proper `aligned` blocks; the packet's diff dropped `&` and `\\`. Sijoitus, answers and tolerances are unchanged.
-- L1-03 and L1-09: the solution goes from the level equation to $\lg(I/I_0) = L/(10\,\text{dB})$ to $I = I_0\cdot10^{L/(10\,\text{dB})}$, as the lesson does.
-- L1-05: the difference of two levels gives $10\,\text{dB}\cdot\lg(I_2/I_1)$, because $I_0$ cancels. Right.
-- L2-01 and L2-02: these are right, and adding intensities is the rule for independent sources the lesson states.
-- L2-03, L2-06 and L3-02, inverse square: $I_2/I_1 = r_1^2/r_2^2$ from $I = P/(4\pi r^2)$ with the same $P$. The signs are right, including $L_\text{malli} - L_1 = -10\,\text{dB}\cdot\lg[(r_2/r_1)^2]$.
-- L2-04 ($I = NI_1$, so $N = 10^{\Delta L/(10\,\text{dB})}$), L3-01 (the crowd plus the announcement, by summing intensities) and L2-07 ($k = 10^{\Delta L_\text{ka}/(10\,\text{dB})}$) are right.
-- L3-05: $I_2$ is scaled by $(r_2/r)^2$, $Ir^2 = I_\text{raja}r_\text{raja}^2$, and the sum falls off as $1/r^2$ because both terms do. Right.
-- L2-05 Periaate: the distance sequence now sits in a display block. This is layout only; the count of 4 doublings is unchanged.
-- Recomputed in one script: 3,16·10⁻³; 2,55·10⁻⁴; 86,45; 89,76; 72,96; 3,98; 82,79 and 84,62; 15,8 m; 2,51·10⁻⁵; 5,03 mW; L3-05 84,93 dB and 44,6 m. All agree with the solutions.
-- Hash 6e8c288a49a9ffda at the start and at the end.
+- Hash cf1e75f3da25f7c9 at the start and the end. I judged only L2-10.
+- Physics: $I = P/A$ with $A = 4\pi r^2$, solved symbolically before the numbers. The task states the conditions the lesson attaches to this formula: a point source, even spreading, no reflection and no absorption.
+- Recomputed in one script:
+  - $I = 7{,}96\cdot10^{-7}\,\text{W/m}^2$ (decade $10^{-6}$)
+  - 12 m: 5,5·10⁻⁷ and 8 m: 1,24·10⁻⁶, the same decade
+  - $L = 59{,}0\,\text{dB}$, a reasonable conversation level
+- Distractors recomputed:
+  - $r$ in cm: 8,0·10⁻¹¹ ($10^{-10}$)
+  - $P/r^2 = 10^{-5}$
+  - $P/1\,\text{m}^2 = 10^{-3}$
+  - Each feedback names its error correctly. The "$10^{4}$ times too large area" for centimetres is right.
+- Reasons: exactly one is correct ($P/(4\pi r^2)$, $r$ in metres). The feedback on "teho = intensiteetti" and on the unit choice is right.
+- answers.py asserts match the reference and the extremes.

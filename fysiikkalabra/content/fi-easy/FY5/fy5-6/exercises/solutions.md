@@ -308,3 +308,24 @@ Ero selittyy pyöristyksellä. Taulukon arvoissa on neljä merkitsevää numeroa
 
 Lisäksi laki tässä muodossa olettaa kaksi asiaa: planeetan massa on mitätön Auringon massan rinnalla, ja muut planeetat eivät vaikuta. Radan soikeus ei ole syy. Keplerin kolmas laki pätee myös ellipsiradalle eli soikealle radalle, kun säteen paikalla on isoakselin puolikas.
 **Järkevyys:** Mars on noin $1{,}5$ kertaa niin kaukana Auringosta kuin Maa. Sen kiertoaika $687{,}1\,\text{d} : 365{,}2\,\text{d} \approx 1{,}9$ vuotta on Marsin tunnettu vuoden pituus. Myös kulmakerroin sopii malliin. SI-yksiköissä $k = 0{,}0398 \cdot \dfrac{(8{,}64 \cdot 10^{7}\,\text{s})^2}{(10^{11}\,\text{m})^3} = 2{,}97 \cdot 10^{-19}\,\text{s}^2/\text{m}^3$. Auringon massaksi saadaan $M = \dfrac{4\pi^2}{\gamma k} = 1{,}99 \cdot 10^{30}\,\text{kg}$. Se on Auringon massan taulukkoarvo.
+
+## fy5-6-L1-12
+**Kysytty:** Maan Kuuhun kohdistaman gravitaatiovoiman $F$ suuruusluokka.
+**Periaate:** Kuuhun vaikuttaa Maan gravitaatiovoima, jonka suuruus on $F = \gamma\dfrac{Mm}{r^2}$. Suuruusluokan arvioimiseen riittää, että jokainen tekijä on oikeaa kymmenpotenssia ja etäisyys on muunnettu metreiksi.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sitten se tarkistetaan tarkemmalla laskulla. Suuruusluokka tarkoittaa lähintä kymmenen potenssia.
+
+**Oletukset.** Kaikki arvot on annettu: $M = 5{,}97 \cdot 10^{24}\,\text{kg}$, $m = 7{,}346 \cdot 10^{22}\,\text{kg}$ (MAFY, Aurinkokunta), $r = 3{,}844 \cdot 10^{8}\,\text{m}$ (eli $384\,400\,\text{km}$). Rata on ympyrä, joten etäisyys on koko ajan sama.
+
+**Kaava symbolein.** $F = \gamma\dfrac{Mm}{r^2}$.
+
+**Arvio päässä.** Pyöristetään $\gamma \approx 7 \cdot 10^{-11}$, $M \approx 6 \cdot 10^{24}$, $m \approx 7 \cdot 10^{22}$ ja $r \approx 4 \cdot 10^{8}$. Kertoimet ovat $7 \cdot 6 \cdot 7 : 16 \approx 18$ ja kymmenpotenssit $10^{-11+24+22-16} = 10^{19}$, joten $F \approx 1{,}8 \cdot 10^{20}\,\text{N}$, noin $10^{20}\,\text{N}$.
+
+**Tarkempi lasku.** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11} \cdot 5{,}97 \cdot 10^{24} \\ &= 3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \end{aligned}$$ $$\begin{aligned} g &= \dfrac{\gamma M}{r^2} \\ &= \dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{(3{,}844 \cdot 10^{8}\,\text{m})^2} \\ &= 2{,}696 \cdot 10^{-3}\,\text{m/s}^2 \end{aligned}$$ Tässä $g$ on Maan gravitaatiokentän voimakkuus Kuun etäisyydellä.
+
+$$\begin{aligned} F &= mg \\ &= 7{,}346 \cdot 10^{22}\,\text{kg} \cdot 2{,}696 \cdot 10^{-3}\,\text{m/s}^2 \\ &= 1{,}98 \cdot 10^{20}\,\text{N} \end{aligned}$$
+
+Kerroin $1{,}98$ on alle $3$, joten suuruusluokka on $10^{20}\,\text{N}$.
+
+**Vastaus:** $10^{20}\,\text{N}$.
+
+**Järkevyys:** Pyöristetyillä arvoilla ($M = 5{,}9\ldots6{,}0 \cdot 10^{24}\,\text{kg}$, $m = 7{,}3\ldots7{,}4 \cdot 10^{22}\,\text{kg}$, $r = 3{,}8\ldots3{,}9 \cdot 10^{8}\,\text{m}$) tulos on $1{,}89\ldots2{,}05 \cdot 10^{20}\,\text{N}$, aina sama suuruusluokka. Tarkistus kiertoliikkeestä: $F = m\dfrac{v^2}{r}$ antaa nopeudella $v = 1020\,\text{m/s}$ arvon $1{,}99 \cdot 10^{20}\,\text{N}$, sama.

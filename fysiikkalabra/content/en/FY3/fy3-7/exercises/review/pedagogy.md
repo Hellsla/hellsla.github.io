@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f349fa81cb155b7b
+CONTENT-HASH: 3b01f951d4bbbae1
 ## Blocking
 (none)
 ## Polish
 (none)
 ## Checked
-- Delta: only the Formula step of model solutions changed, plus paragraph splits in Principle/Model answer; no number, unit, answer or task text changed.
-- Formula rows now start from the basic equation and derive the asked quantity symbolically, one equation per row, as the house rule asks; the packet diff shows them flattened onto one line, the files hold aligned blocks.
-- Where the asked quantity is already alone, the row says so (no empty rearrangement step).
-- Each Formula row leads to the symbolic form that the Substitution step uses; nothing skipped.
-- Judged from the diff and solutions.md on disk; captures not opened.
+- Delta: only the Reasonableness paragraph of the cool-bag solution changed; the rest is as passed.
+- The data are now stated separately (c = 4.19 kJ/(kg·K), m = 2.0 kg, cm = 8.4 kJ/K), so a student can follow the unit step.
+- The closing sentence now ties the 80 K comparison to melting the ice directly, which is a clearer sanity check.
+- Numbers hold: 2.0 kg of ice takes about 670 kJ, and 670 kJ / 8.4 kJ/K is about 80 K.

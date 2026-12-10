@@ -346,6 +346,57 @@
       "unit": "kN",
       "tolerance": 0.02,
       "figure": "fy5-5/planeetat"
+    },
+    {
+      "id": "fy5-5-L2-10",
+      "level": 2,
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "text": "The mass of the Moon is $7.346\\cdot10^{22}\\,\\text{kg}$ and its radius $1737\\,\\text{km}$. The gravitational constant is $\\gamma = 6.674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Treat the Moon as a spherically symmetric body. Estimate in your head the order of magnitude of the free-fall acceleration on the surface of the Moon.",
+      "answer": "$10^{0}\\,\\text{m/s}^2$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-2}\\,\\text{m/s}^2$",
+          "feedback": "Here the radius $1737\\,\\text{km}$ has been converted ten times too large, $1.737\\cdot10^{7}\\,\\text{m}$. The distance is squared, so $g$ becomes a hundredth, about $0.016\\,\\text{m/s}^2$. Convert: $1\\,\\text{km} = 10^{3}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{0}\\,\\text{m/s}^2$",
+          "feedback": "Correct. Next choose the reason that explains your answer.",
+          "correct": true
+        },
+        {
+          "text": "$10^{2}\\,\\text{m/s}^2$",
+          "feedback": "Here the radius has been converted ten times too small, $1.737\\cdot10^{5}\\,\\text{m}$, so $g$ would grow a hundredfold, about $162\\,\\text{m/s}^2$. That would be over ten times the value on the Earth, which does not fit the small Moon."
+        },
+        {
+          "text": "$10^{6}\\,\\text{m/s}^2$",
+          "feedback": "The radius has not been converted to metres ($R = 1737$), so $g \\approx 1.6\\cdot10^{6}\\,\\text{m/s}^2$. With the distance squared, the unit error $10^{3}$ grows into a factor $10^{6}$."
+        }
+      ],
+      "reason_prompt": "Which reasoning gives your answer?",
+      "reasons": [
+        {
+          "text": "The acceleration is inversely proportional to the distance, $g = \\gamma\\tfrac{M}{R}$.",
+          "feedback": "In the law of gravitation the distance is squared, $g = \\gamma\\tfrac{M}{R^2}$. Without the square the result would be wrong by about the factor $R \\approx 10^{6}$."
+        },
+        {
+          "text": "On the surface of the Moon a body almost touches the Moon, so the distance is the gap between the surface and the body, almost zero.",
+          "feedback": "The distance is measured between the centres. A spherically symmetric Moon pulls as if its mass were at its centre, so $r = R = 1737\\,\\text{km}$."
+        },
+        {
+          "text": "On the surface of the Moon $g = \\gamma\\tfrac{M}{R^2}$, where $R$ is the radius of the Moon in metres, and the mass of the falling body cancels.",
+          "feedback": "Correct: $F = \\gamma\\tfrac{Mm}{R^2} = mg$, so $g = \\gamma\\tfrac{M}{R^2}$ depends on the mass and radius of the Moon, not on the mass of the body.",
+          "correct": true
+        },
+        {
+          "text": "The acceleration is the gravitational force divided by the mass of the Moon, $g = \\tfrac{F}{M}$.",
+          "feedback": "By Newton's second law the acceleration is the force divided by the mass of the body that accelerates. The falling body accelerates as $\\tfrac{F}{m}$, not $\\tfrac{F}{M}$."
+        }
+      ]
     }
   ],
   "level3": [

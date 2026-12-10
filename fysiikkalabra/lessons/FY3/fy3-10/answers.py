@@ -60,4 +60,12 @@ a["fy3-10-L3-05"] = n_pallo * R * K(-50.0) / 26.5e3
 # Added exercises (teacher 2026-11-12: MAFY table task, figure task)
 a["fy3-10-L1-09"] = (500 / 39.95) * R * 293 / 0.0100 / 1e6   # MAFY argon M = 39,95 g/mol: n = m/M = 12,52 mol; p = nRT/V = 3,047e6 Pa = 3,05 MPa
 a["fy3-10-L2-09"] = 100e3 / 60e3                         # fy3-10/pt-suorat: same V, n ∝ p/T slope; at 400 K n_A/n_B = 100 kPa / 60 kPa = 1,667 -> 1,67
+# fy3-10-L2-10 (order-of-magnitude task, no printed key): n = pV/(RT); reference and defensible extremes (R1, R2)
+import math
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+ref = 1e5 * 168 / (R * K(20.0))      # 6,9e3 mol (room 8 m · 7 m · 3 m, 20 °C)
+lo = 1e5 * 105 / (R * K(25.0))       # small room 105 m³, warm: 4,2e3 mol
+hi = 1e5 * 240 / (R * K(15.0))       # large room 240 m³, cool: 1,0e4 mol
+assert decade(lo) == decade(ref) == decade(hi) == 4 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
