@@ -1,31 +1,22 @@
-VERDICT: PASS
-CONTENT-HASH: 11b805acc7f8df40
+VERDICT: FAIL
+CONTENT-HASH: b940f54daae52b12
+
+This is a delta review of the new tasks fy9-lampo-s9 and fy9-lampo-s10 only (fi); the rest of the unit was not judged.
 
 ## Blocking
-(none)
+1. **s10 a and b, answer fields accept the named common errors (A, assessment).** The relative tolerance is at least 2 %, and these parts allow 3 %. In a), the listed error "air pressure = the whole 101 kPa" is 2,4 % from 98,66 and is marked correct. In b), the listed error "101 kPa · 303,15/293,15 = 104,4 kPa" is 1,7 % from 106,3. The 2 % floor (`virhe.js` flJudge) accepts it whatever the tolerance, and that error is the point of the part. Fix: in a), `"tolerance": 0.02`, so 101 shows as "Lähellä" and not "oikein". In b), add `"check": false` (no field), or change the data so the error falls outside 2 %.
+2. **s9 d, the rubric's `assumptions` point is not earned by the model answer (A, rubric vs. solution).** The solution never states its assumptions. Add one sentence to d's Periaate or Järkevyys: the room is sealed (given), the vapour reaches equilibrium and is saturated at $10\,{}^\circ\text{C}$, the temperature is the same throughout the room, and the surfaces absorb no moisture.
+3. **s10 d model answer: "Vesihöyryn paine kasvaa … ≈ 99 kPa, eli noin nelinkertaisesti" (A, quantitative/consistency).** "Kasvaa nelinkertaisesti" says the vapour pressure quadruples. In fact it grows about 43-fold, as the next paragraph and Hyväksytään myös say. The intended meaning is that the increase is about 3,7 × that of the air. Change it to "eli noin neljä kertaa niin paljon kuin ilman osapaine". (The en text, "about four times as much", is correct.)
 
 ## Polish
-- s8 b, Periaate: "vesi ei voi jäähtyä alle 0 °C:n" holds only if no water freezes. It holds here (Q1 = 3,78 kJ < 20,1 kJ, argued in c-kohta). Suggest adding "eikä vettä jäädy".
-- s6 c: the question says "siirtyi ilmaan", but the answer also counts conduction to the hub and wheel. Suggest "ympäristöön".
-- s6 b: "noin 150 °C:seen" assumes a start at about 20 °C, which is not given.
-- s6 d: engine braking is put down to friction alone, but with the throttle closed much of it is pumping work. Suggest "kitka ja kaasunvaihtotyö".
-- s3 c/d: "kiehuva vesi on aina 100 °C:ssa" should say "normaalipaineessa". "Muutama prosentti suurimmasta tehosta" is 7 %.
-- s2 a: 25 °C + 81,6 K ≈ 107 °C, not "noin 105 °C".
+- s10 b, hint 2: "joten $p/T$ on vakio" should be $p_\text{ilma}/T$. A bare $p$ invites the very error of item 1.
+- s9 d, `assumptions` criterion: "all excess vapour condenses" follows from saturation and is not an assumption. The bracket "ja vain osa ilmaan" is unclear. The real assumptions are equilibrium and no absorption by surfaces.
+- s9 d, Yleisiä virheitä: add $(p_\text{v}-p_\text{k,10})VM/(RT_{10}) \approx 126\,\text{g}$. This forgets that the vapour pressure itself falls on cooling.
+- s10 c: the unlisted error "$101\,\text{kPa}\cdot T'/T + p_\text{k}'$" gives 229,9 kPa, which is 1,3 % off and accepted.
+- s9 c, Hyväksytään myös: this uses 17,29 g/m³, which the task text does not give (MAFY allows it; fine).
 
 ## Checked
-- Hash 11b805acc7f8df40 at the start and at the end.
-- One script recomputed every number from the task text with my own formulas, beside answers.py. Everything agrees:
-  - s1: 21,88 GJ; 17,37 h (vähintään values rounded up); 82/16/2 %; 2,7 h and 14,3 h.
-  - s2: 81,6 K; 1,667 kW; 35,8 %; 33,5 kg.
-  - s3: least-squares k = 0,1326 g/W, r = 2,263 MJ/kg, P_h = 68,9 W. The read points lie within 0,3 g of the line and give 2,256 MJ/kg and 69,9 W. The single-run result 2,542 MJ/kg is 12,5 % too high.
-  - s4: 3,06 MJ.
-  - s5: 370,8 and 333,0 kJ/kg. The cup gives energy (21,0 → 14,3 °C), so leaving it out lowers s; the argument holds.
-  - s6: 31,5 K; 133,7 K; 40,2 %; 7,5 and 3,0 kW.
-  - s7: 0,222 K/s; 900 J/(kg·K); 360 s (358 s with 896).
-  - s8: 53,88 kJ; 20,11 kJ; 0,1011 kg; the distractors 0,0602 and 0,0898 kg; 33 % and 37 %.
-- s8 a, the re-broken Sijoitus: same terms, same order, result 53 880 J.
-- fy3-6 heating_line draws (0 s; 20 °C)–(180 s; 60 °C), as s7 reads it.
-- s8 c follows the guardrail's boundary cases.
-- Rubric points add up (s3 = 20), and no criterion asks more than its task gives.
-- Significant figures are sound, scope is FY1–FY4, and there is no "lämmöksi".
-- Every task's source_note marks its data as an invented example.
+- Recomputed independently: s9 $p_\text{v}=1{,}637$ kPa; ratio 1,33; $n=26{,}88$ mol; $m=483{,}9$ g (density route 484,1 g); $\rho V=376{,}4$ g; condensed 107,5 g (107,7 g by density, 108,4 g by ideal gas at 10 °C); ideal-gas check 375,5 g. s10: 98,661 kPa; 102,03 + 4,246 = 106,27 kPa; 125,59 + 101,325 = 226,91 kPa; Δp_air 26,9, Δp_vap 99,0 kPa, 79 % of the rise, ×43 vs ×1,27; vapour at 100 °C 0,033 mol ≈ 0,59 g; overpressure 125,6 kPa. All agree with the solutions and answers.py.
+- MAFY values used at the right temperatures. The dew point lies between 10 and 20 °C by monotonicity (Magnus gives ≈ 14,4 °C), so the claim is justified.
+- Model: rigid vessel, constant air amount, liquid remains, saturated vapour, Dalton. These are consistent, and so is the mechanism in d (more molecules leave the liquid). Points add up (15 + 15). Other criteria are earned by the model answers. The s9 d tolerance is fair (the 2 % floor; rounding m to 480 g gives 104 g, inside 5 %; the part has no field). Units and figures are fine.
+- Tasks are original (invented situations, no YTL text).

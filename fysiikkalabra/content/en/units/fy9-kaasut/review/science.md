@@ -1,21 +1,20 @@
-VERDICT: PASS
-CONTENT-HASH: d738a2b640ce4999
+VERDICT: FAIL
+CONTENT-HASH: 0d3303789f603fc3
 
-Delta-in-full review, round 3 (en). The hash was d738a2b640ce4999 at the start and at the end. The diff since my round-2 PASS (b41b4699c462d600, commit 286318f078 to HEAD) touches only `sovella/solutions.md` (s8 b, s9 a) and `sovella/tasks.json` (the s8 b rubric `calculation` detail). answers.py, figures.py, unit.md and inquiry.json are unchanged.
+This is a delta review of the new tasks fy9-kaasut-s10 and fy9-kaasut-s11 only; the rest of the unit was out of scope.
 
 ## Blocking
+1. **s10 c, model answer (A, causality).** The sentence "Pallo jatkaa nousua samalla nosteella, kunnes ilmanvastus tasapainottaa voimat tai kuori ei enää veny." says the constant buoyant force lasts only until drag balances the forces. Air resistance does not change the buoyant force, and when the forces balance the balloon keeps rising at a constant speed. It does not stop. The same applies to the English text: "The balloon keeps rising with the same buoyant force until air resistance balances the forces or the skin no longer stretches." Replace it with: the buoyant force stays $\approx 18\,\text{N}$ until the skin can no longer stretch; air resistance only limits the rising speed: once it balances the net upward force, the balloon rises at a constant speed.
+2. **Significant figures in the rubrics (B, assessment).** (a) s10 a: the answer says "three significant figures like the given values", but $V = 1{,}5\,\text{m}^3$ has two, and the `units_precision` criterion asks for three. (b) s10 b: `units_precision` asks for three significant figures, but the solution itself says two or three (because of $0{,}85\,\text{kg}$). (c) s11 b: `units_precision` asks for three significant figures, but $4{,}0\,\text{m}$ and $9{,}0\,\text{t}$ have two, and s11 a argues exactly that. With these criteria, a correct $0{,}25\,\text{kg}$, $6{,}5\,\text{m/s}^2$ or $44\,\text{t}$ loses a point. Fix: in s10 a/b and s11 b, write "two or three significant figures" in the criterion, and correct the s10 a answer sentence. s11 c may keep three significant figures, but give the reason: the difference from the river draught is only 2 cm.
 
 ## Polish
-1. s8 b answer, gas B: "$k = 0.15\,\text{kPa/K}$, so that $T_0 = 200\,\text{K} - 200\,\text{K}$" leaves out the step $p_1/k = 30\,\text{kPa} / (0.15\,\text{kPa/K}) = 200\,\text{K}$. That step is shown for gas A just above. Consider adding "$p_1/k = 200\,\text{K}$" for B.
-2. Round-2 polish items 1–3 (the `kartta` work row, the direction of the s6 $\overline{F}_\text{p}$ arrow, the s5 b accepted range) are not part of this diff and still stand as suggestions.
+- s10 c: $\rho_\text{ilma} V = nM_\text{ilma}$ needs only that the helium has the same pressure *and the same temperature* as the surrounding air. The temperature does not have to stay constant. The `assumptions` criterion and the model answer ("in reality the temperature falls") could suggest that cooling alone breaks the result. Better: name equal p and T as the key assumptions, and note that the volumes of the skin and the instrument are neglected.
+- s10 b: using $1{,}29\,\text{kg/m}^3$ costs a point under both `calculation` and `units_precision` (a double penalty); move the density point to one criterion.
+- s11 c substitution (en solutions.md) writes `\rho_\text{meri} A`; everywhere else the English text uses `\rho_\text{sea}`. Change it to `\rho_\text{sea}`.
 
 ## Checked
-- **s8 b substitution.** The new rows are $k = 50\,\text{kPa}/200\,\text{K} = 0.25\,\text{kPa/K}$; $p_1/k = 50\,\text{kPa}/(0.25\,\text{kPa/K}) = 200\,\text{K}$; $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$; $\theta_0 = -273.15\,{}^\circ\text{C}$. I recomputed each one. They follow the stated formula $T_0 = T_1 - p_1/k$ step by step, so the solution is symbolic first and complete. Units are consistent (kPa ÷ kPa/K = K). Two rows share one source line separated by `\\`, which is still a valid `aligned` row break.
-- **s8 b, gas B.** $30/0.15 = 200\,\text{K}$, so $T_0 = 0\,\text{K}$. The result is correct, and the claim that the slope depends on $n$ while the intercept does not is unchanged and correct.
-- **s8 b rubric.** The `calculation` detail "$T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$, that is, $\theta_0 = -273\,{}^\circ\text{C}$" matches the solution. The equation $T_0 = T_1 - p_1/k$ stays in the `equation` criterion, and the slope stays in `graph_read`, so the shortened detail drops no assessed step. Points are unchanged (4 criteria, 1 each). The numeric answer $-273.15\,{}^\circ\text{C}$ ± 0.03 is unchanged.
-- **s9 a.** The split row is $W_\text{k} = 250\,000\,\text{Pa} \cdot 3.0 \cdot 10^{-3}\,\text{m}^3 = 750\,\text{J}$, and then $\Delta U = 2600\,\text{J} - 750\,\text{J} = 1850\,\text{J}$. I recomputed both. The sign convention $\Delta U = Q - W_\text{k}$ is unchanged.
-- **Consistency.** The values agree with answers.py (s8-b-kA 0.25, s8-b-kB 0.15, T0A/T0B 0.0, s8-b −273.15; s9-a-W 750, s9-a 1850).
-
-## Scores
-
-Definitions 5 · Models and conditions 5 · Causality 5 · Quantitative 5 · Simplifications 5 · Consistency 5 · Assessment 5
+- I recomputed every number with my own script (not answers.py): n = 63.27 mol, m_He = 0.2531 kg, rho_He = 0.169 (13.8 % of air), rho_air = 1.2232 kg/m^3, F = 18.00 N, G = 10.82 N, ratio 1.66, a = 6.51 m/s^2. For the barge: h = 18.75 cm, h_max = 1.10 m, m_tot = 52.8 t, load 43.8 t, sea draught 1.0784 m, 2.16 cm less, freeboard 0.422 m. All agree.
+- Physics: the ideal gas law, Archimedes' law in air, the system (skin + instrument + helium) for Newton II, the force diagram (G and F only), the floating condition and $V_\text{syrj} = Ah$. The c claim holds and is derived symbolically.
+- Points add up (5+6+4, 4+5+6), and the model answers earn every criterion (apart from Blocking 2). The alternative methods (from n, from V_syrj) are listed.
+- The data are realistic, and the tasks are original (not YTL text).
+- The three languages have the same numbers, formulas and structure; the Finnish section headings are the house convention.
