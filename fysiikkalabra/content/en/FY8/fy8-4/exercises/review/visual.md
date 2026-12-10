@@ -1,14 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 7e1e68d19c4b1d9f
+VERDICT: FAIL
+CONTENT-HASH: d6668f988f97f644
 
 ## Blocking
-- none
+- [Major] fy8-4-L1-11 correct-choice feedback — the English text writes "The factor 1,2 is below $3$" with a decimal comma, while every neighbouring number ($1.2\cdot10^{-27}$, solution, answer) uses the decimal point — new text, visibly inconsistent number format in an English page (the comma is Finnish only) — write "The factor 1.2 is below $3$".
 
 ## Polish
-- none
+- [Minor] fy8-4-L1-11 wrong-choice feedback — bare numbers without units (p = 7.5\cdot10^{-9}) beside the unit-bearing ones — add the unit in LaTeX or say "numerically".
 
 ## Checked
-- Delta (removal of the prefix "Example data: "): opened stage-exercises-390-1 and open-exercises-L2-1280-1. Layout, maths and tables intact, nothing clipped; the edited sentences read naturally without the prefix.
+- fy8-4 open-exercises capture(s) at 1280 px (solution open, fy8-4-L1-11 at its end): fy8-4-open-exercises-1280-10 (parts 10) aligned rows, fractions, exponents, thin-space units, answer box and reasonableness block all render cleanly, nothing clipped.
+- Did not open the 390 px closed-state captures; layout there is covered by check_layout.py in the packet.
+- Delta scope: only the added exercise; the rest of the set not re-reviewed.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

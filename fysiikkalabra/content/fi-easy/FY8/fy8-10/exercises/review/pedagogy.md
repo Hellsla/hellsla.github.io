@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: dacec6a883ef1816
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 08aaeedc0b23d2ba base 64d4935
+CONTENT-HASH: 298388ae78012acf
+SCOPE: delta added-exercise from dacec6a883ef1816 base 267855b7335a
 
 ## Blocking
-(none)
 
 ## Polish
-- fy8-10-L1-03: E_B = A · (E_B/A) is circular as a Kaava; say 'E_B/A on sidosenergia jaettuna massaluvulla' as the basic definition, then the task asks for it directly.
+- fy8-10-L2-10 feedback for 10^-11 uses $3{,}16\cdot10^{7}\,\text{s}$ while the solution uses $3{,}15\cdot10^{7}\,\text{s}$. Use one value in both.
+- Järkevyys: a 20 µg dust particle is a loose comparison, since dust varies from ng to µg. Say "pölyhiukkasen luokkaa" or "noin hiekanjyvän tuhannesosa".
+- The rule "a factor under 3 rounds down" is used by the feedback but is never stated to the student. A short hint in the task would help.
 
 ## Checked
-- Basic laws (Δm = Z m_H + N m_n − m_atomi, E_B = Δm c², Q = (m_alku − m_loppu) c²) come first, derived forms after, symbolic simplification before Sijoitus (L2-01, L2-05, L3-01, L3-03, L3-04, L3-05).
-- L3-04 and L3-05 are split a), b), c), d) into aligned blocks; the broken-line \\quad layout stays readable on a phone.
-- Normalised diff shows no change to numbers, answers or tolerances.
-- L3-02 reasoning E_B = A ε is stated before use.
+- Level 2: two steps (E = Pt, m = E/c²) and a conversion of a year to seconds. It does not repeat the worked example (binding energy of He-4) or L2-04 (the Sun).
+- The principle is stated first: Pt, then m = E/c². The solution is symbolic before numeric, with an estimate in the head and then an exact calculation.
+- The numbers are correct: 1,9·10^9 J; 2,1·10^-8 kg. Every distractor has an arithmetic check and a misconception behind it: unit h vs s, c not squared, multiplied instead of divided.
+- A familiar everyday context (a light bulb) that shows why mass change is not noticed in daily life.
+- Finnish is correct and the units are in LaTeX.
+- The mix of kinds in level 2 is good (model/reasoning next to the data tasks).
