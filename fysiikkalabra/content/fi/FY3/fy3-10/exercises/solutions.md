@@ -235,3 +235,24 @@ Tilavuus on suoraan verrannollinen lämpötilaan ja kääntäen paineeseen, jote
 **Sijoitus:** $\dfrac{n_\text{A}}{n_\text{B}} = \dfrac{100\,\text{kPa}}{60\,\text{kPa}} = 1{,}667$
 **Vastaus:** Astiassa A on noin $1{,}7$ kertaa niin paljon kaasua kuin astiassa B (laskettu $1{,}667$), kaksi merkitsevää numeroa, koska kuvaajasta luettu paine $60\,\text{kPa}$ on kahden numeron arvo.
 **Järkevyys:** Suora A on jyrkempi kuin suora B, joten astiassa A on enemmän kaasua. Ainemäärät ovat $0{,}0602\,\text{mol}$ ja $0{,}0361\,\text{mol}$ ja niiden suhde on $1{,}67 \approx 1{,}7$, kuten tehtävässä, jossa ero lasketaan moolimäärinä.
+
+## fy3-10-L2-10
+**Kysytty:** ilman ainemäärän $n$ suuruusluokka luokkahuoneessa.
+
+**Periaate:** Ilmaa voi pitää ideaalikaasuna, joten tilanyhtälö $pV = nRT$ yhdistää paineen, tilavuuden, ainemäärän ja lämpötilan. Kun $p$, $V$ ja $T$ tunnetaan, ainemäärä saadaan ratkaisemalla $n$. Suuruusluokan arvioon riittää, että luvut ovat oikeaa kymmenpotenssia ja yksiköt oikein.
+
+**Mallivastaus:** Ainemäärä arvioidaan huoneen tilavuudesta, paineesta ja lämpötilasta.
+
+**Oletukset.** Luokkahuone on suorakulmainen: pituus $8\,\text{m}$, leveys $7\,\text{m}$ ja korkeus $3\,\text{m}$, joten $V = 168\,\text{m}^3$. Paine on $p = 10^{5}\,\text{Pa}$ (tehtävän oletus) ja lämpötila $20\,{}^\circ\text{C}$. Pieni luokka on noin $7\,\text{m}\cdot6\,\text{m}\cdot2{,}5\,\text{m} = 105\,\text{m}^3$ ja suuri noin $10\,\text{m}\cdot8\,\text{m}\cdot3\,\text{m} = 240\,\text{m}^3$, ja huoneenlämpö on $15\ldots25\,{}^\circ\text{C}$, joten lasketaan myös näillä ääriarvoilla.
+
+**Muunnos.** $T = 20 + 273{,}15 = 293\,\text{K}$.
+
+**Kaava symbolein.** $pV = nRT$, joten $n = \dfrac{pV}{RT}$.
+
+**Arvio päässä.** $p \approx 10^{5}\,\text{Pa}$, $V \approx 10^{2}\,\text{m}^3$ ja $RT \approx 2{,}4\cdot10^{3}\,\text{J/mol}$ antavat $n \approx \tfrac{10^{7}}{2{,}4\cdot10^{3}} \approx 4\cdot10^{3}\,\text{mol}$, joten $n \approx 4\cdot10^{3}\,\text{mol}$. Kerroin on yli $3$, joten arvio viittaa suuruusluokkaan $10^{4}\,\text{mol}$; tarkempi lasku varmistaa sen.
+
+**Tarkempi lasku.** $n = \dfrac{10^{5}\,\text{Pa}\cdot168\,\text{m}^3}{8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}\cdot293\,\text{K}}$, eli $n = 6{,}9\cdot10^{3}\,\text{mol}$. Kerroin 6,9 on yli 3, joten suuruusluokka on $10^{4}\,\text{mol}$.
+
+**Vastaus:** $10^{4}\,\text{mol}$.
+
+**Järkevyys:** Eri oletuksilla ($V = 105\ldots240\,\text{m}^3$, $T = 288\ldots298\,\text{K}$) ainemäärä on $4{,}2\cdot10^{3}\ldots1{,}0\cdot10^{4}\,\text{mol}$ eli aina sama suuruusluokka. Tulos on järkevä: mooli ilmaa on noin $29\,\text{g}$, joten $6{,}9\cdot10^{3}\,\text{mol}$ on noin $200\,\text{kg}$ ilmaa, ja huoneellinen ilmaa painaa noin $1{,}2\,\tfrac{\text{kg}}{\text{m}^3}\cdot168\,\text{m}^3 \approx 200\,\text{kg}$.

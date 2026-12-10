@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 78c192e9688da8a6
+CONTENT-HASH: 7170611c28d3b0b4
 ## Blocking
 (none)
 ## Polish
 (none)
 ## Checked
-- Delta: only the Kaava step of the model solutions changed. The packet diff shows the new Kaava lines run together; the files on disk hold them as aligned display blocks (one equation per row, equals signs aligned), so the diff is a flattening artifact and not a defect.
-- Every Kaava block starts from the basic equation or law and ends in the asked quantity solved in symbols before any substitution (CLAUDE.md read-through rule); the brackets and $ delimiters balance.
-- Steps after Kaava (Muunnokset, Sijoitus, Vastaus, Järkevyys) are unchanged and still follow from the new Kaava rows; the principle is still explained in Periaate.
-- Judged from the diff and the solutions file on disk; captures not opened. Hash unchanged at start and end.
+- Diff: the Järkevyys line of the L1 ice-bag solution now names c and m separately before c·m = 8,4 kJ/K; this is clearer and repairs the earlier skipped step.
+- Numbers hold: 2,0 kg ice needs 668 kJ, and 668 kJ / (8,4 kJ/K) ≈ 80 K. The text rounds the bag to 10^6 J as an order of magnitude, so the 80 K belongs to the 2,0 kg case.
+- The closing sentence now states the comparison (melting needs as much energy as warming the same water about 80 K), as in the lesson's misconception text.
+- Finnish and units are correct, with LaTeX units.
+- Judged from the packet diff and context; captures not opened. Hash unchanged at start and end.

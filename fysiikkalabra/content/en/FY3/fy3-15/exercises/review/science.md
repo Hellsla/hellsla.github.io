@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: af6e1c0f678902a1
+CONTENT-HASH: 7d50ade4747619cc
+SCOPE: delta added-exercise from af6e1c0f678902a1 base 7c23a78e2fbb
 
 ## Blocking
 
 ## Polish
-- solutions.md (fy3-15-L3-04, Formula): the row $P_\text{k,CHP} = 0.560\,P_{\text{o},\text{CHP}}$ still puts a number into the symbolic chain. You could name the heat share (for example $\eta_\text{k,B}$) and give $0.560$ in the Given.
-- The earlier polish items still stand:
-  - L3-05 is headed "Reading the graph" although it reads a table.
-  - L1-05 says "nearest megawatt".
-  - L1-09's row ends at $13.4\,\text{MW}$, while the answer is $13\,\text{MW}$.
-  - L1-01 says "kinetic energy of the water".
 
 ## Checked
-- The Round 2 blocking item is fixed. The Given now says the district heating power is $0.560\,P_{\text{o},\text{CHP}}$, which agrees with the task text, the Formula row $P_\text{k,CHP} = 0.560\,P_{\text{o},\text{CHP}}$ and the Substitution ($175.0\,\text{MW}$).
-- $P_{\text{o},\text{B}}$ now consistently means the total fuel power of option B, the plant plus the boiler. The chain ends with $\Delta P_\text{o} = P_{\text{o},\text{A}} - P_{\text{o},\text{B}}$, as the Find asks.
-- Recomputed: $P_{\text{o},\text{A}} = 472.22\,\text{MW}$, $P_{\text{o},\text{CHP}} = 312.5\,\text{MW}$, $P_\text{k,CHP} = 175.0\,\text{MW}$, $P_{\text{o},\text{B}} = 340.28\,\text{MW}$ and $\Delta P_\text{o} = 131.94\,\text{MW} \to 132\,\text{MW}$. These agree with answers.py and with `answer` 132.
-- Nothing else in the set changed since the earlier PASS.
+- Only `fy3-15-L2-10` was added. It uses $P_\text{o} = P_\text{s}/\eta$, $E = P_\text{o}t$ and $m = E/H$, the lesson's chain. The heating value is given as an example value.
+- Recomputed: $m = 200\,\text{MW}\cdot86\,400\,\text{s}/(0.400\cdot25\,\text{MJ/kg}) = 1728\,\text{t}$, which gives $10^{3}\,\text{t}$. The extremes ($\eta = 0.35\ldots0.45$, $H = 22\ldots28\,\text{MJ/kg}$) come to $1371\,\text{t}$ and $2244\,\text{t}$, both $10^{3}$.
+- Distractors: one hour gives $72\,\text{t}$ ($10^{2}$), $H/10$ gives $1.73\cdot10^{4}\,\text{t}$ and $H/1000$ gives $1.73\cdot10^{6}\,\text{t}$. Each feedback is right, and exactly one option is correct.
+- The wagon count is right: $10^{6}\,\text{t}/50\,\text{t} = 20\,000$.
+- Reasons: leaving out $\eta$ gives $691\,\text{t}$ and multiplying by $\eta$ gives $276\,\text{t}$. The efficiency explanation is correct. The nearest-power-of-ten rule is stated correctly.
+- Reasonableness: $20\,\text{kg/s}\cdot10^{5}\,\text{s} \approx 2\cdot10^{6}\,\text{kg}$, which is about $35$ wagons. This is correct.
 - The hash was the same at the start and the end.

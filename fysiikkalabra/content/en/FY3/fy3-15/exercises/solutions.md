@@ -367,3 +367,22 @@ $$
 **Substitution:** $\eta_2 = \dfrac{150\,\text{MW}}{350\,\text{MW}} = 0.4286 = 42.86\,\%$
 **Answer:** $\eta_2 \approx 42.9\,\%$, three significant figures: the ends of the bars $P_1$ and $P_2$ lie exactly on gridlines, so the readings $350\,\text{MW}$ and $150\,\text{MW}$ are whole megawatts with three figures.
 **Reasonableness:** The efficiency is below $100\,\%$ and typical of a steam cycle. An independent check: the efficiency of the boiler is $350/400 = 0.875$ and that of the generator and transformer $140/150 = 0.933$, so the efficiency of the whole chain is $0.875 \cdot 0.4286 \cdot 0.933 = 0.350 = 140/400$, which matches.
+
+## fy3-15-L2-10
+**Given:** electric power $P_\text{s} = 200\,\text{MW}$, efficiency $\eta = 0.400$, heating value $H = 25\,\tfrac{\text{MJ}}{\text{kg}}$, time $t = 1\,\text{day}$
+**Find:** the order of magnitude of the mass $m$ of coal burned in a day
+**Principle:** Efficiency links the electric power to the fuel power, $\eta = P_\text{s}/P_\text{o}$. The energy released by the fuel is $E = Hm$, and it equals fuel power times time, $E = P_\text{o}t$. An order of magnitude is enough, so the result is rounded to the nearest power of ten.
+**Model answer:** Fuel power:
+
+$P_\text{o} = \dfrac{P_\text{s}}{\eta}$
+
+$$\begin{aligned} P_\text{o} &= \dfrac{200\,\text{MW}}{0.400} \\ &= 500\,\text{MW} \end{aligned}$$
+
+A day has $24 \cdot 3600\,\text{s} = 86\,400\,\text{s}$, so the energy is $E = P_\text{o}t$ and the mass of coal $m = E/H$:
+
+$m = \dfrac{P_\text{o}\,t}{H}$
+
+$$\begin{aligned} m &= \dfrac{5.00 \cdot 10^{8}\,\text{W} \cdot 86\,400\,\text{s}}{2.5 \cdot 10^{7}\,\tfrac{\text{J}}{\text{kg}}} \\ &= 1.728 \cdot 10^{6}\,\text{kg} = 1728\,\text{t} \end{aligned}$$
+
+The mass is about $1.7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$, so the order of magnitude is $10^{3}\,\text{t}$. The factor $1.7$ is well below the midpoint, so the nearest power of ten is $10^{3}\,\text{t}$ both linearly and on a power-of-ten scale. The other options come from errors: $10^{2}\,\text{t}$ from using an hour instead of a day, $10^{4}\,\text{t}$ from reading the heating value a tenth too small and $10^{6}\,\text{t}$ from reading it a thousand times too small.
+**Reasonableness:** Rough estimate: coal is burned at $\tfrac{5 \cdot 10^{8}}{2.5 \cdot 10^{7}}\,\tfrac{\text{kg}}{\text{s}}$, that is $20\,\tfrac{\text{kg}}{\text{s}}$, and a day has about $10^{5}\,\text{s}$, so the consumption is about $2 \cdot 10^{6}\,\text{kg}$, which matches the result. It is about $35$ train wagons ($50\,\text{t}$ each), a believable amount for a large power plant.
