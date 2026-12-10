@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7330457b0d2ab2fe
+CONTENT-HASH: 3850539dd27b5ea0
 
 ## Blocking
 
 ## Polish
-- meta.json:28 key_concepts "häviöt" and the pair aria-label — "yleensä lämmöksi", "muuttuu lämmöksi" while the text says lämpöenergia; "lämpöenergiaksi" keeps one form (C).
-- inquiry.json check-patteri, third option feedback — "patterin ja johtojen lämpeneminen on hyötyä": "huoneessa olevien johtojen" fixes the system boundary (C).
 
 ## Checked
-- Hash 7330457b0d2ab2fe at the start and the end.
-- Recomputed in one script with my own formulas all 29 lesson-answers.py values (figures 5/95 J, 60/57 W, 10/7 W; example 360/324/36 kJ; retrieval 1800 J; koe-1 600/150/450 kJ, 75 %; ennuste-2 2/38 W; koe-2 400/20, 800/40 J; transfer 250 W, mistakes 1250 and 15 000 W; motor 80 %, mistakes 20 and 125 %; Sankey 80 %), the distractor numbers and the exit ticket: all agree, and every number token in lesson.md, inquiry.json and exit-ticket.json equals the Finnish version (lesson.md differs only in label box widths).
-- inquiry.json matches the Finnish one activity by activity: same correct options, answers, tolerances, mistakes, experiment initial values, locks and varied parameter; exactly one correct option everywhere, every distractor feedback right.
-- η = E_a/E_o = P_a/P_o with the steady-power condition where the time cancels; E_o = E_a + E_h; the efficiency-limit wording; resistance heater ≈ 100 %; petrol-engine load dependence and the visible-radiation simplification stated; scope stays in FY2.
-- Worked example: seven stages, symbolic first, 2 s.f. justified, real check.
-- koe-1/koe-2 isolate t with device and P_o locked; simState gives Eo, Ea, Eh; sim.js implements P_a = ηP_o, E = Pt, arrows to scale; the lang strings of the sim say the same.
+- Hash 3850539dd27b5ea0 at the start and the end (delta review: the option figures of ennuste-1 and ennuste-2).
+- Rendered the eight figures from lessons/FY2/fy2-4/figures.py and measured the SVG paths in one script: input arrow 100 units, useful arrow 90/60/25/5 (engine) and 90/60/30/5 (lamp), loss arrow 10/40/75/95 and 10/40/70/95; useful + loss = input in every figure, so each picture is to scale and conserves energy (E_o = E_a + E_h).
+- Each option's figure id matches its own percentage in the option text, in this language's inquiry.json; the correct options are still 25 % (engine) and 5 % (lamp), exactly one each.
+- Recomputed with my own formulas P_a = ηP_o, P_h = (1 − η)P_o: engine 54/6, 36/24, 15/45, 3/57 kW; lamp 36/4, 24/16, 12/28, 2/38 W; the feedback numbers (24 kW loss, 24/16 W, 15/45 kW, 2/38 W) agree with the pictures.
+- Input labels 60 kW and 40 W equal the prompts; the labels name useful and loss power, not a cause, so a wrong option's picture shows only what its text claims.
+- figures.json keeps the aria-labels' fractions, powers and the labels hyöty/häviö identical to the Finnish figures.
+- Option texts and feedback unchanged; the rest of the lesson is as passed before.
