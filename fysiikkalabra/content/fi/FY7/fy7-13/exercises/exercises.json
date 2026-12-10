@@ -106,6 +106,37 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Spektriviivoja*."
       ]
+    },
+    {
+      "id": "fy7-13-L1-10",
+      "level": 1,
+      "text": "Punainen laser, jonka aallonpituus on $633\\,\\text{nm}$, valaisee kaksoisrakoa, jonka rakojen väli on $0{,}20\\,\\text{mm}$. Varjostin on $2{,}0\\,\\text{m}$:n päässä raoista. Arvioi ensin päässä, minkä suuruusluokkaa on vierekkäisten kirkkaiden juovien etäisyys varjostimella metreinä.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-2}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-5}\\,\\text{m}$",
+          "feedback": "Tässä rakojen väli $0{,}20\\,\\text{mm}$ on luettu metreiksi: $633 \\cdot 10^{-9} \\cdot 2{,}0 : (0{,}20)$, eli $6{,}3 \\cdot 10^{-6}\\,\\text{m}$. Rakojen väli on $0{,}20\\,\\text{mm} = 2{,}0 \\cdot 10^{-4}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{-3}\\,\\text{m}$",
+          "feedback": "Tässä rakojen väli on luettu kymmenen kertaa liian suureksi, $2{,}0\\,\\text{mm}$ eikä $0{,}20\\,\\text{mm}$: $633 \\cdot 10^{-9} \\cdot 2{,}0 : (2{,}0 \\cdot 10^{-3})$, eli $6{,}3 \\cdot 10^{-4}\\,\\text{m}$, joten juovat olisivat alle millimetrin päässä toisistaan."
+        },
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "Oikein: pienellä kulmalla $\\Delta y = \\lambda L : d$. Kun $\\lambda L = 633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2{,}0\\,\\text{m}$ ja $d = 2{,}0 \\cdot 10^{-4}\\,\\text{m}$, saadaan $\\Delta y = 6{,}3 \\cdot 10^{-3}\\,\\text{m}$, eli muutaman millimetrin luokkaa.",
+          "correct": true
+        },
+        {
+          "text": "$10^{1}\\,\\text{m}$",
+          "feedback": "Tässä nanometrit on luettu mikrometreiksi: $\\lambda = 633\\,\\mu\\text{m}$ antaisi $633 \\cdot 10^{-6} \\cdot 2{,}0 : (2{,}0 \\cdot 10^{-4})$, eli $6{,}3\\,\\text{m}$. Aallonpituus on $633\\,\\text{nm} = 633 \\cdot 10^{-9}\\,\\text{m}$."
+        }
+      ]
     }
   ],
   "level2": [
