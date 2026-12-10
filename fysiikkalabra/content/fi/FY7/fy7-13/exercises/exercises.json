@@ -129,7 +129,7 @@
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Oikein: pienellä kulmalla $\\Delta y = \\dfrac{\\lambda L}{d}$, joten $\\Delta y$: $633 \\cdot 10^{-9} \\cdot 2{,}0 : (2{,}0 \\cdot 10^{-4})$, eli $6{,}3 \\cdot 10^{-3}\\,\\text{m}$, eli muutaman millimetrin luokkaa.",
+          "feedback": "Oikein: pienellä kulmalla $\\Delta y = \\lambda L : d$. Kun $\\lambda L = 633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2{,}0\\,\\text{m}$ ja $d = 2{,}0 \\cdot 10^{-4}\\,\\text{m}$, saadaan $\\Delta y = 6{,}3 \\cdot 10^{-3}\\,\\text{m}$, eli muutaman millimetrin luokkaa.",
           "correct": true
         },
         {

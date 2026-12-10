@@ -299,12 +299,12 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "$10^{-4}\\,\\text{m}$",
-          "feedback": "This comes from reading nanometres as micrometres: $\\dfrac{550\\,\\mu\\text{m}}{4 \\cdot 1.38} = 9.96\\cdot10^{-5}\\,\\text{m}$. The wavelength $550\\,\\text{nm}$ is $5.5\\cdot10^{-7}\\,\\text{m}$, and one nanometre is $10^{-9}\\,\\text{m}$."
+          "text": "$10^{2}\\,\\text{m}$",
+          "feedback": "This comes from dropping the unit $\\text{nm}$ and reading the number as metres: $\\dfrac{550}{4 \\cdot 1.38} = 99.6$, so $9.96\\cdot10^{1}\\,\\text{m}$. A hundred metres is not the thickness of a film: $99.6\\,\\text{nm} = 9.96\\cdot10^{-8}\\,\\text{m}$, because one nanometre is $10^{-9}\\,\\text{m}$."
         },
         {
-          "text": "$10^{-5}\\,\\text{m}$",
-          "feedback": "This comes from multiplying the wavelength by $4n$ instead of dividing by it: $550\\,\\text{nm} \\cdot 4 \\cdot 1.38$, so $3.04\\cdot10^{-6}\\,\\text{m}$. The coating is a quarter of the wavelength in the coating, so it is thinner than the wavelength."
+          "text": "$10^{-4}\\,\\text{m}$",
+          "feedback": "This comes from reading nanometres as micrometres: $\\dfrac{550\\,\\mu\\text{m}}{4 \\cdot 1.38} = 9.96\\cdot10^{-5}\\,\\text{m}$. The wavelength $550\\,\\text{nm}$ is $5.5\\cdot10^{-7}\\,\\text{m}$, and one nanometre is $10^{-9}\\,\\text{m}$."
         },
         {
           "text": "$10^{-6}\\,\\text{m}$",
@@ -329,7 +329,7 @@
         },
         {
           "text": "The thickness is a quarter of the wavelength in vacuum, $d = \\lambda : 4 = 137.5\\,\\text{nm}$.",
-          "feedback": "A quarter applies to the wavelength in the coating, not in air. In the coating the wavelength is $\\lambda : n$, so $d = \\lambda : (4n) = 99.6\\,\\text{nm}$. The result has almost the same order of magnitude, but the reasoning is wrong."
+          "feedback": "A quarter applies to the wavelength in the coating, not in air. In the coating the wavelength is $\\lambda : n$, so $d = \\lambda : (4n) = 99.6\\,\\text{nm}$. The result has same order of magnitude, but the reasoning is wrong."
         },
         {
           "text": "The wavelength is in nanometres, so the thickness is just the number $99.6$ with no conversion to metres.",

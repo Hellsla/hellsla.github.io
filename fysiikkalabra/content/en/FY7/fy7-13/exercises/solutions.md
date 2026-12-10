@@ -56,11 +56,21 @@
 
 **Assumptions.** The wavelength $633\,\text{nm}$, the slit separation $0.20\,\text{mm}$ and the distance $2.0\,\text{m}$ are given; for a distance of $1.5\ldots2.5\,\text{m}$ the result stays in the same order of magnitude. The angle is small.
 
-**Formula in symbols.** $\Delta y = \dfrac{\lambda L}{d}$.
+**Formula in symbols.** The bright fringes satisfy $d\sin\theta = k\lambda$. For small angles $\sin\theta \approx \tan\theta = y_k : L$, where $y_k$ is the distance of fringe $k$ from the centre. So $y_k = k\lambda L : d$. Neighbouring fringes differ by one order, so $\Delta y = y_{k+1} - y_k$ and
+
+$$\Delta y = \lambda L : d$$
 
 **Estimate in your head.** $\lambda \approx 6 \cdot 10^{-7}\,\text{m}$, $L \approx 2\,\text{m}$ and $d \approx 2 \cdot 10^{-4}\,\text{m}$ give $\Delta y \approx 6 \cdot 10^{-3}\,\text{m}$, so about $10^{-2}\,\text{m}$.
 
-**Closer calculation.** $\Delta y$: $633 \cdot 10^{-9} \cdot 2.0 : (2.0 \cdot 10^{-4})$, so $6.3 \cdot 10^{-3}\,\text{m}$. The factor $6.3$ is above $3.5$, so it rounds up and the order of magnitude is $10^{-2}\,\text{m}$.
+**Closer calculation.** $\Delta y = \lambda L : d$ with
+
+$$\lambda L = 1.27 \cdot 10^{-6}\,\text{m}^2$$
+
+$$d = 2.0 \cdot 10^{-4}\,\text{m}$$
+
+$$\Delta y = 6.3 \cdot 10^{-3}\,\text{m}$$
+
+The factor $6.3$ is above $3$, so it rounds up and the order of magnitude is $10^{-2}\,\text{m}$.
 
 **Answer:** $10^{-2}\,\text{m}$.
 

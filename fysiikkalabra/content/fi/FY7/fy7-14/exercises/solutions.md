@@ -188,7 +188,7 @@ Purppura väri syntyy, koska heijastus on suurimmillaan kuvaajan molemmissa päi
 
 **Vastaus:** $10^{-7}\,\text{m}$. Perustelu: $d = \lambda : (4n)$ ja $1\,\text{nm} = 10^{-9}\,\text{m}$.
 
-**Järkevyys:** Aallonpituuksilla $500\ldots600\,\text{nm}$ paksuus on $9{,}06\cdot10^{-8}\,\text{m}$ … $1{,}09\cdot10^{-7}\,\text{m}$, aina sama suuruusluokka $10^{-7}\,\text{m}$. Tulos on noin tuhannesosa hiuksen paksuudesta ($10^{-4}\,\text{m}$) ja samaa kokoluokkaa kuin valon aallonpituus, kuten ohuella kalvolla kuuluu olla.
+**Järkevyys:** Aallonpituuksilla $500\ldots600\,\text{nm}$ paksuus on $9{,}06\cdot10^{-8}\,\text{m}$ … $1{,}09\cdot10^{-7}\,\text{m}$, aina sama suuruusluokka $10^{-7}\,\text{m}$. Tulos on noin tuhannesosa hiuksen paksuudesta ($10^{-4}\,\text{m}$) ja noin viidesosa vihreän valon aallonpituudesta ($99{,}6 : 550 \approx 0{,}18$), kuten ohuella kalvolla kuuluu olla.
 
 ## fy7-14-L3-01
 **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, ilmaa molemmin puolin, aallonpituus $\lambda = 589\,\text{nm}$, kohtisuora tulo; kalvo paksunee ylhäältä alaspäin, ylin osa on musta

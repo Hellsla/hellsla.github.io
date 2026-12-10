@@ -56,11 +56,21 @@
 
 **Oletukset.** Aallonpituus $633\,\text{nm}$, rakojen väli $0{,}20\,\text{mm}$ ja etäisyys $2{,}0\,\text{m}$ on annettu; etäisyydelle $1{,}5\ldots2{,}5\,\text{m}$ tulos pysyy samassa suuruusluokassa. Kulma on pieni.
 
-**Kaava symbolein.** $\Delta y = \dfrac{\lambda L}{d}$.
+**Kaava symbolein.** Kirkkaat juovat toteuttavat ehdon $d\sin\theta = k\lambda$. Pienillä kulmilla $\sin\theta \approx \tan\theta = y_k : L$, missä $y_k$ on juovan $k$ etäisyys keskikohdasta. Siis $y_k = k\lambda L : d$. Vierekkäisten juovien kertaluvut eroavat yhdellä, joten $\Delta y = y_{k+1} - y_k$ ja
+
+$$\Delta y = \lambda L : d$$
 
 **Arvio päässä.** $\lambda \approx 6 \cdot 10^{-7}\,\text{m}$, $L \approx 2\,\text{m}$ ja $d \approx 2 \cdot 10^{-4}\,\text{m}$ antavat $\Delta y \approx 6 \cdot 10^{-3}\,\text{m}$, siis noin $10^{-2}\,\text{m}$.
 
-**Tarkempi lasku.** $\Delta y$: $633 \cdot 10^{-9} \cdot 2{,}0 : (2{,}0 \cdot 10^{-4})$, eli $6{,}3 \cdot 10^{-3}\,\text{m}$. Kerroin $6{,}3$ on yli $3{,}5$, joten luku pyöristyy ylöspäin ja suuruusluokka on $10^{-2}\,\text{m}$.
+**Tarkempi lasku.** $\Delta y = \lambda L : d$, kun
+
+$$\lambda L = 1{,}27 \cdot 10^{-6}\,\text{m}^2$$
+
+$$d = 2{,}0 \cdot 10^{-4}\,\text{m}$$
+
+$$\Delta y = 6{,}3 \cdot 10^{-3}\,\text{m}$$
+
+Kerroin $6{,}3$ on yli $3$, joten luku pyöristyy ylöspäin ja suuruusluokka on $10^{-2}\,\text{m}$.
 
 **Vastaus:** $10^{-2}\,\text{m}$.
 

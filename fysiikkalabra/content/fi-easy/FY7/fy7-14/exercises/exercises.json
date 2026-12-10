@@ -299,12 +299,12 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "$10^{-4}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, kun nanometrit luetaan mikrometreiksi: $\\dfrac{550\\,\\mu\\text{m}}{4 \\cdot 1{,}38} = 9{,}96\\cdot10^{-5}\\,\\text{m}$. Aallonpituus $550\\,\\text{nm}$ on kuitenkin $5{,}5\\cdot10^{-7}\\,\\text{m}$, ja yksi nanometri on $10^{-9}\\,\\text{m}$."
+          "text": "$10^{2}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, kun yksikkö $\\text{nm}$ unohdetaan ja luku luetaan metreinä: $\\dfrac{550}{4 \\cdot 1{,}38} = 99{,}6$, siis $9{,}96\\cdot10^{1}\\,\\text{m}$. Sata metriä ei ole kalvon paksuus: $99{,}6\\,\\text{nm} = 9{,}96\\cdot10^{-8}\\,\\text{m}$, koska yksi nanometri on $10^{-9}\\,\\text{m}$."
         },
         {
-          "text": "$10^{-5}\\,\\text{m}$",
-          "feedback": "Tämä syntyy, kun aallonpituus kerrotaan luvulla $4n$ eikä jaeta sillä: $550\\,\\text{nm} \\cdot 4 \\cdot 1{,}38$, siis $3{,}04\\cdot10^{-6}\\,\\text{m}$. Pinnoite on neljäsosa aallonpituudesta pinnoitteessa, joten sen paksuus on pienempi kuin aallonpituus."
+          "text": "$10^{-4}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, kun nanometrit luetaan mikrometreiksi: $\\dfrac{550\\,\\mu\\text{m}}{4 \\cdot 1{,}38} = 9{,}96\\cdot10^{-5}\\,\\text{m}$. Aallonpituus $550\\,\\text{nm}$ on kuitenkin $5{,}5\\cdot10^{-7}\\,\\text{m}$, ja yksi nanometri on $10^{-9}\\,\\text{m}$."
         },
         {
           "text": "$10^{-6}\\,\\text{m}$",
@@ -329,7 +329,7 @@
         },
         {
           "text": "Paksuus on neljäsosa aallonpituudesta tyhjiössä, $d = \\lambda : 4 = 137{,}5\\,\\text{nm}$.",
-          "feedback": "Neljäsosa pätee aallonpituudelle pinnoitteessa, ei ilmassa. Pinnoitteessa aallonpituus on $\\lambda : n$, joten $d = \\lambda : (4n) = 99{,}6\\,\\text{nm}$. Tulos on lähes sama suuruusluokka, mutta perustelu on väärä."
+          "feedback": "Neljäsosa pätee aallonpituudelle pinnoitteessa, ei ilmassa. Pinnoitteessa aallonpituus on $\\lambda : n$, joten $d = \\lambda : (4n) = 99{,}6\\,\\text{nm}$. Tulos on sama suuruusluokka, mutta perustelu on väärä."
         },
         {
           "text": "Aallonpituus on nanometreinä, joten myös paksuus on vain luku $99{,}6$ ilman yksikön muunnosta metreiksi.",

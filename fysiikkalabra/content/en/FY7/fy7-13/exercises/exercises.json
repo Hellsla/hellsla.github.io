@@ -129,7 +129,7 @@
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Correct: at a small angle $\\Delta y = \\dfrac{\\lambda L}{d}$, so $\\Delta y$: $633 \\cdot 10^{-9} \\cdot 2.0 : (2.0 \\cdot 10^{-4})$, so $6.3 \\cdot 10^{-3}\\,\\text{m}$, a few millimetres.",
+          "feedback": "Correct: at a small angle $\\Delta y = \\lambda L : d$. With $\\lambda L = 633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2.0\\,\\text{m}$ and $d = 2.0 \\cdot 10^{-4}\\,\\text{m}$ this gives $\\Delta y = 6.3 \\cdot 10^{-3}\\,\\text{m}$, a few millimetres.",
           "correct": true
         },
         {

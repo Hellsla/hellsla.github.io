@@ -61,6 +61,8 @@ a["fy7-14-L3-06"] = k_s * 466 / (2 * 1.33)          # d = kλ_min / (2n) = 350,4
 ref = 550e-9 / (4 * 1.38)                                 # d = λ / (4n) = 9,96e-8 m (R1: mantissa 9,96 is not in 2,5...3,5)
 lo, hi = 500e-9 / (4 * 1.38), 600e-9 / (4 * 1.38)         # defensible design wavelengths 500...600 nm: 9,06e-8 ... 1,09e-7 m (R2)
 assert decade(lo) == decade(ref) == decade(hi) == -7 and not 2.5 <= mant(ref) < 3.5
-# the wrong choices: nm read as µm -> 9,96e-5 m; d = λ -> 5,5e-7 m; λ·4n instead of λ / (4n) -> 3,04e-6 m
-assert [decade(x) for x in (550e-6 / (4 * 1.38), 550e-9, 550e-9 * 4 * 1.38)] == [-4, -6, -5]
+# the wrong choices: nm read as µm -> 9,96e-5 m (10^-4); unit nm dropped, 99,6 read as metres -> 9,96e1 m (10^2); d = λ -> 5,5e-7 m (10^-6)
+wrong = {-4: 550e-6 / (4 * 1.38), 2: 550 / (4 * 1.38), -6: 550e-9}
+for dec, x in wrong.items():
+    assert not 2.5 <= mant(x) < 3.5 and decade(x) == dec, (dec, x)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
