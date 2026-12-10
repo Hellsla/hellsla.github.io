@@ -8,6 +8,9 @@ Screenshots: `after-390-NN.png` (15) and `after-1280-NN.png` (11) in this folder
 
 Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id and one line of evidence. Write the report to the file named in your task.
 
+
+ROUND 2: the page changed after the round-1 reports (`*-review-round1.md` in this folder). Check that every round-1 finding of your own kind is fixed and nothing new broke. Also: the figures' full-size cream background tile was removed (transparent now); the technological-possibility / speculation definitions and a decision question were added; a filled example planner replaced the empty column; sol-ex5 was rewritten. Screenshots are new (15 + 11).
+
 ---
 
 ## [teksti] question: Essential question
@@ -22,7 +25,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 {
  "file": "l14-story-planner.svg",
  "size": "small",
- "alt": "Five boxes joined by arrows in this order: 1 World (2040, a place), 2 Technology (one idea, checked), 3 Problem (a person, a conflict), 4 Plot (start, turn, end), 5 Consequences (who gains, who loses).",
+ "alt": "Five boxes joined by arrows in this order: 1 World (2040, a place), 2 Technology (one idea, checked), 3 Problem (a person, a conflict), 4 Plot (start, turn, end), 5 Consequences (gains and losses). A line under the boxes says that the numbers show the order in which you fill in the boxes.",
  "caption": "Figure 1. The Story Planner: five boxes to fill in before you write. The drawing was made for this course."
 }
 
@@ -57,7 +60,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 ## [lista] concepts: Key concepts
 {
  "items": [
-  "Science fiction explores what could happen if a technology or a discovery became real. It is a story, not a forecast.",
+  "Science fiction explores what could happen if a technology or a discovery became real. It is a story, not a prediction.",
   "A good 2040 story has one technology, a human problem, a plot and consequences for people.",
   "You can label every idea: established knowledge, model, technological possibility, speculation or fiction.",
   "A story can break a rule of physics, but then it is fiction and the story should know it.",
@@ -119,7 +122,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
   [
    "delay",
    "the time between sending and receiving",
-   "The radio delay is eight minutes."
+   "The radio delay to the Moon is about $1.3\\,\\text{s}$."
   ],
   [
    "illustration",
@@ -134,14 +137,14 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 ## [teksti] why: Why write science fiction in a physics course?
 {
  "text": [
-  "Writers use stories to ask “What if?”. What if a base on the Moon needed its own farm? What if a city had no cars? The best stories start from something that is possible and follow it to its effects on people. Writers such as Jules Verne imagined travel to the Moon long before anyone went there. Your story does the same: it takes one idea from your Mission Project or your Book Club book and puts it in the year 2040."
+  "Writers use stories to ask “What if?”. What if a base on the Moon needed its own farm? What if a city had no cars? The best stories start from something that is possible and follow it to its effects on people. Novelists of the nineteenth century imagined travel to the Moon long before anyone went there. Your story does the same: it takes one idea from your Mission Project or your Book Club book and puts it in the year 2040."
  ]
 }
 
 ## [teksti] labels: How believable is your idea?
 {
  "text": [
-  "Every idea in a story can be given one of five labels, from the safest to the freest. They are the labels of the course magazine. Figure 2 shows them in order. A story may use any label, but the writer should know which one it is and should not call a fiction an established fact."
+  "Every idea in a story can be given one of five labels, from the safest to the freest. They are the labels of the course magazine. Figure 2 shows them in order. To choose, ask in order. Is it measured and checked? Then it is established knowledge. Do we know how to build it, so that it only has to be built or made bigger? Then it is a technological possibility. Does it break a law of physics? Then it is fiction. If we do not know how to build it, but no law forbids it, it is speculation. A story may use any label, but the writer should know which one it is."
  ]
 }
 
@@ -149,7 +152,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 {
  "file": "l14-labels.svg",
  "size": "medium",
- "alt": "Five boxes stacked from top to bottom, each a little narrower than the one above. From top to bottom: Established knowledge, measured and checked; Model, a tested simplification; Technological possibility, not built yet, no law against; Speculation, an idea with no test yet; Fiction, invented, a good story.",
+ "alt": "Five boxes stacked from top to bottom, each a little narrower than the one above. From top to bottom: Established knowledge, measured and checked; Model, a tested simplification; Technological possibility, we know how to build it; Speculation, no known way to build it yet; Fiction, invented, a good story.",
  "caption": "Figure 2. Five labels for an idea, from checked knowledge at the top to invention at the bottom. The drawing was made for this course."
 }
 
@@ -170,11 +173,11 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
   ],
   [
    "technological possibility",
-   "A small farm that grows salad leaves in a sealed room could be built."
+   "A sealed farm on the Moon that feeds a whole base could be built: we know how to grow plants under lamps, it only has to be made much bigger."
   ],
   [
    "speculation",
-   "A whole city lives under a dome on Mars."
+   "A medicine lets people live to the age of $150$ years: no law forbids it, but nobody knows how."
   ],
   [
    "fiction",
@@ -199,7 +202,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 
 ## [kappale] delay-2: 
 {
- "text": "Here $t$ is the time, $s$ is the distance and $c$ is the speed of light in vacuum. MAFY gives $c=299\\,792\\,458\\,\\text{m/s}$, which is about $3.00\\cdot10^{8}\\,\\text{m/s}$. The Moon is $384\\,400\\,\\text{km}=3.844\\cdot10^{8}\\,\\text{m}$ away, so a signal needs $t=1.28\\,\\text{s}$. The Sun is $150\\cdot10^{6}\\,\\text{km}$ from Earth, so sunlight takes $5.0\\cdot10^{2}\\,\\text{s}$, which is $8.3\\,\\text{min}$. A question and its answer take twice as long."
+ "text": "Here $t$ is the time, $s$ is the distance and $c$ is the speed of light in vacuum. MAFY gives $c=299\\,792\\,458\\,\\text{m/s}$, which is about $3.00\\cdot10^{8}\\,\\text{m/s}$. The Moon is $384\\,400\\,\\text{km}=3.844\\cdot10^{8}\\,\\text{m}$ away, so a signal needs $t=1.28\\,\\text{s}$. The Sun is $150\\cdot10^{6}\\,\\text{km}$ from Earth, so sunlight takes $5.00\\cdot10^{2}\\,\\text{s}$, which is $8.3\\,\\text{min}$. A question and its answer take twice as long."
 }
 
 ## [taulukko] delay-table: Light and radio delays
@@ -271,7 +274,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
   "Label your technology and check one number ($5\\,\\text{min}$).",
   "Write your story ($20\\,\\text{min}$).",
   "Make a simple sketch for the story ($5\\,\\text{min}$).",
-  "Swap with a partner, read and give one piece of feedback ($10\\,\\text{min}$)."
+  "Swap with a neighbour, read and give one piece of feedback ($10\\,\\text{min}$)."
  ],
  "ordered": true,
  "class": "jk-phases",
@@ -304,45 +307,45 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 ## [teksti] step1: Step 1 · Fill in the Story Planner
 {
  "text": [
-  "Copy the five boxes of Figure 1 into your notebook and fill them in with short notes, not full sentences. Take the technology from your Mission Project or your Book Club book if you can. Use the table below as a guide."
+  "Copy the five boxes of Figure 1 into your notebook and fill them in with short notes, not full sentences. Take the technology from your Mission Project or your Book Club book if you can. The table below has an invented example; “Mia” is an invented name."
  ]
 }
 
-## [taulukko] template: Story Planner
+## [taulukko] template: Story Planner, with an invented example
 {
  "head": [
   "Box",
   "Question to answer",
-  "Your notes"
+  "Example (invented)"
  ],
  "rows": [
   [
    "1. World",
    "Where and when is it? Who lives there in 2040?",
-   "(write here)"
+   "2040, a small Moon base with twelve people."
   ],
   [
    "2. Technology",
    "What is the one new technology? What does it do?",
-   "(write here)"
+   "A sealed farm that grows salad under lamps."
   ],
   [
    "3. Problem",
    "Who has the problem? What do they want and what is in the way?",
-   "(write here)"
+   "Mia wants to share the first harvest, but there is only enough for six."
   ],
   [
    "4. Plot",
    "What happens at the start, in the turn and at the end?",
-   "(write here)"
+   "Start: the first leaves grow. Turn: the power fails. End: the crew shares the last leaves."
   ],
   [
    "5. Consequences",
    "What changes for people? Who gains and who loses?",
-   "(write here)"
+   "Fresh food for the crew; less cargo from Earth is needed, so the cargo supplier loses."
   ]
  ],
- "caption": "A fill-in guide for the Story Planner. Write your notes in your notebook; nothing on this page saves or sends them."
+ "caption": "A guide and an invented example for the Story Planner. Write your own notes in your notebook; nothing on this page saves or sends them."
 }
 
 ## [teksti] step2: Step 2 · Label your technology and check one number
@@ -355,7 +358,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 ## [teksti] step3: Step 3 · Write the story
 {
  "text": [
-  "Write a short story of about $250$ to $350$ words in English, with a start, a turn and an end. Open with the world, put the problem early and show the consequences. Use the frames in the table “English for stories”. One story for each student or pair. In a pair, you plan together and the two of you write one text."
+  "Write a short story of about $150$ to $250$ words in English, with a start, a turn and an end. Open with the world, put the problem early and show the consequences. Use the frames in the table “English for stories”. One story for each student or pair. In a pair, you plan together and the two of you write one text."
  ]
 }
 
@@ -369,7 +372,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 ## [teksti] step5: Step 5 · Swap and give feedback
 {
  "text": [
-  "Swap your story with another student or pair. Read it once. Say one thing that works, one thing that was not clear and one question about the technology. Ask them to label it in the same way as you did. Change one thing in your story after the feedback."
+  "Swap your story with the student or pair next to you. Read it once. Say one thing that works, one thing that was not clear and one question about the technology. Ask them to label it in the same way as you did. Change one thing in your story after the feedback."
  ]
 }
 
@@ -426,7 +429,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 ## [lista] challenge-steps: Steps
 {
  "items": [
-  "Swap stories with another team.",
+  "Give your story to a team that did not write it.",
   "Underline checkable claims and label each one.",
   "Write one “How could we check this?” question for the weakest.",
   "Fix the claim or label it as fiction."
@@ -464,7 +467,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
   {
    "type": "teksti",
    "text": [
-    "Answer: the signal takes $1.28\\,\\text{s}$ one way and $2.56\\,\\text{s}$ for the question and the answer. Three figures, as in the data. Check: a little over a second is a short pause, and it is longer than the time a signal needs to cross a room."
+    "Answer: the signal takes $1.28\\,\\text{s}$ one way and $2.56\\,\\text{s}$ for the question and the answer. Rounded to three figures, which is enough for a story. Check: a little over a second is a short pause, and it is longer than the time a signal needs to cross a room."
    ]
   }
  ]
@@ -473,7 +476,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 ## [teksti] ex2: Exercise 2 · Level 1
 {
  "text": [
-  "Give each idea one of the five labels from Figure 2 and one reason. (a) The Moon is on average $384\\,400\\,\\text{km}$ from Earth. (b) A farm that grows salad in a sealed room and uses only electric light. (c) A spaceship that flies faster than light. (d) Mars has a city of one million people by 2040."
+  "Give each idea one of the five labels from Figure 2 and one reason. (a) The Moon is on average $384\\,400\\,\\text{km}$ from Earth. (b) A sealed farm on the Moon that feeds a whole base with fresh food. (c) A spaceship that flies faster than light. (d) Mars has a city of one million people by 2040."
  ],
  "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
 }
@@ -485,11 +488,11 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
   {
    "type": "teksti",
    "text": [
-    "Principle: ask whether the idea is measured, tested, buildable, untested or invented.",
-    "(a) Established knowledge: the distance is a measured value in the MAFY tables.",
-    "(b) Technological possibility: it can be built with ordinary parts and no law of physics forbids it, but your story must still explain power and cost.",
+    "Principle: use the three questions of the lesson: measured? a known way to build it? against a law of physics?",
+    "(a) Established knowledge: the distance is a measured value in the MAFY tables (the national table book for physics).",
+    "(b) Technological possibility: we know how to grow plants in a sealed room under lamps, so the farm only has to be made bigger; your story must still explain power and cost.",
     "(c) Fiction: physics as we know it says that nothing with mass reaches the speed of light, so a story must invent a way round it.",
-    "(d) Speculation: no test shows that it is possible and the story would need to explain the people, the food and the cost.",
+    "(d) Speculation: no law forbids it, but we do not know how to supply a city of that size on Mars, and no test shows that it works.",
     "Check: a story can use any label, as long as the writer knows which one it is."
    ]
   }
@@ -526,7 +529,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
   {
    "type": "teksti",
    "text": [
-    "Answer: a question and an answer take about $17\\,\\text{min}$. A blink lasts a fraction of a second, so the story is wrong. The writer can keep the base but change the line: the answer comes after a quarter of an hour. Check: $8.3\\,\\text{min}$ one way matches the Sun's light time in the lesson."
+    "Answer: a question and an answer take about $17\\,\\text{min}$. A blink lasts a fraction of a second, so the story is wrong. The writer can keep the base but change the line: the answer comes after about $17\\,\\text{min}$. Check: $8.3\\,\\text{min}$ one way matches the Sun's light time in the lesson."
    ]
   }
  ]
@@ -553,7 +556,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
   },
   {
    "type": "kappale",
-   "text": "$$\\begin{aligned}t&=\\frac{s}{c}\\\\&=\\frac{4.5\\cdot10^{11}\\,\\text{m}}{2.998\\cdot10^{8}\\,\\text{m/s}}\\\\&=1.50\\cdot10^{3}\\,\\text{s}\\\\&=25\\,\\text{min}\\end{aligned}$$"
+   "text": "$$\\begin{aligned}t&=\\frac{s}{c}\\\\&=\\frac{4.5\\cdot10^{11}\\,\\text{m}}{2.998\\cdot10^{8}\\,\\text{m/s}}\\\\&=1.5\\cdot10^{3}\\,\\text{s}\\\\&=25\\,\\text{min}\\end{aligned}$$"
   },
   {
    "type": "kappale",
@@ -562,7 +565,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
   {
    "type": "teksti",
    "text": [
-    "Answer: one message takes $25\\,\\text{min}$, and the whole talk about $4$ hours. Two figures, as in the distance. A change: the friends send recorded voice messages and read the reply the next hour, which makes the delay part of the story. Check: $25\\,\\text{min}$ is three times the $8.3\\,\\text{min}$ of the Sun, as the distance is three times as large."
+    "Answer: one message takes $25\\,\\text{min}$, and the whole talk about $4.2\\,\\text{h}$. Two figures, as in the distance. A change: the friends send recorded voice messages and read the reply the next hour, which makes the delay part of the story. Check: $25\\,\\text{min}$ is three times the $8.3\\,\\text{min}$ of the Sun, as the distance is three times as large."
    ]
   }
  ]
@@ -571,7 +574,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 ## [teksti] ex5: Exercise 5 · Level 3
 {
  "text": [
-  "A story says: “In 2040, Aino’s school on the Moon had a live video lesson with a class on Earth, with no pause, and the Earth teacher answered every question at once.” Find two problems with the lines, say which label each idea has and rewrite the line in two ways: once so that it stays plausible, once so that it is clearly fiction."
+  "A story says: “In 2040, a school on the Moon had a live video lesson with a class on Earth, with no pause: the Earth teacher answered every question at once.” Find the defect in the line and say which label the idea “no pause” should have. Then rewrite the line in two ways: once so that it stays plausible, once so that it is clearly fiction."
  ],
  "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
 }
@@ -583,13 +586,12 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
   {
    "type": "teksti",
    "text": [
-    "Given: a lesson with no pause. Asked: the problems, the labels and two rewritten versions.",
-    "Principle: label each idea and check it with $t=s/c$. The Moon is $3.844\\cdot10^{8}\\,\\text{m}$ away, so a signal needs $1.28\\,\\text{s}$ one way and $2.56\\,\\text{s}$ for a question and an answer.",
-    "Problem 1: “no pause” is wrong. A pause of about $2.6\\,\\text{s}$ is unavoidable, even if everything else is perfect. Label: it breaks established knowledge.",
-    "Problem 2: a live video lesson across that distance is a technological possibility, but “answered every question at once” hides the pause.",
-    "Plausible version: “Every answer arrived after a short pause. Aino learned to wait before she spoke, and the class counted the seconds.” This keeps the label technological possibility.",
+    "Given: a lesson with “no pause”. Asked: the defect, the label of “no pause” and two rewritten versions.",
+    "Principle: check the idea with $t=s/c$. The Moon is $3.844\\cdot10^{8}\\,\\text{m}$ away, so a signal needs $1.28\\,\\text{s}$ one way and $2.56\\,\\text{s}$ for a question and an answer.",
+    "Defect: the line says there is no pause, but a pause of about $2.6\\,\\text{s}$ is unavoidable. The idea “no pause” breaks a law of physics as we know it, so its label is fiction, even though the line presents it as fact. The live video link itself is not the problem; with a short pause it is established knowledge.",
+    "Plausible version: “Every answer arrived after a short pause. The class on the Moon learned to wait before they spoke, and the Earth class counted the seconds.”",
     "Fiction version: “The teachers used a secret device that made signals arrive at once.” This is fiction, because it breaks the known speed limit, and the story should say that no one knows how it works.",
-    "Check: both versions say what is true or label what is invented."
+    "Check: each version either keeps to what is true or says that it is invented."
    ]
   }
  ]
@@ -630,7 +632,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
   "Who gains and who loses in your story, and what will you improve after the feedback? One or two sentences."
  ],
  "ordered": true,
- "lead": "$5\\,\\text{min}$, then the self-check ($2\\,\\text{min}$) and the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep your planner, your story and your sketch with it. Nothing on this page saves or sends what you write."
+ "lead": "Wrap-up · $10\\,\\text{min}$ in all: the entry ($5\\,\\text{min}$), the self-check ($2\\,\\text{min}$) and the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep your planner, your story and your sketch with it. Nothing on this page saves or sends what you write."
 }
 
 ## [lista] selfcheck: Self-check: yes or not yet
@@ -648,7 +650,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
 ## [lista] exit: Check yourself
 {
  "items": [
-  "Which label fits “a spaceship that flies faster than light”, and why?",
+  "Which label fits “a medicine that makes people live to $150$ years: no law forbids it, but nobody knows how”? Say how you decided.",
   "A base is $3.0\\cdot10^{11}\\,\\text{m}$ from Earth. How long does a radio message need one way? Use $c=3.00\\cdot10^{8}\\,\\text{m/s}$.",
   "Name one thing a good 2040 story shows besides the technology."
  ],
@@ -663,7 +665,7 @@ Report format: VERDICT PASS or FAIL, then Major / Minor findings with block id a
   {
    "type": "teksti",
    "text": [
-    "1. Fiction. Physics as we know it does not allow anything with mass to reach the speed of light, so a story must invent a way round it."
+    "1. Speculation. No law of physics forbids it, so it is not fiction, but we do not know how to build it, so it is not a technological possibility."
    ]
   },
   {
