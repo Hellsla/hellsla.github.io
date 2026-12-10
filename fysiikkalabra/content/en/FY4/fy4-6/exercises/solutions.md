@@ -445,6 +445,23 @@ akselit 0
 **Answer:** $6.2\,\text{N}$, two significant figures, like the coefficient $0.014$. The coefficient $0.014$ is from the MAFY table (*Kitkakertoimia*, steel–ice, coefficient of sliding friction); the values of different tables differ slightly, and the answer is accepted within about $\pm 4\,\%$.
 **Reasonableness:** The weight of the sled is about $441\,\text{N}$, and the pulling force is only about $1.4\,\%$ of it. That fits the very slippery steel–ice pair. With a coefficient of about $0.3$, like wood on a floor, the pull would be about $130\,\text{N}$.
 
+## fy4-6-L1-10
+**Asked:** the order of magnitude of the horizontal force $F$ needed to get the refrigerator moving.
+**Principle:** The refrigerator starts to move when the pulling force exceeds the largest static friction $F_{\max} = \mu_0 N$. On a horizontal floor the normal force equals the weight, $N = mg$.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Mass $m \approx 100\,\text{kg}$ (given). Coefficient of static friction $\mu_0 \approx 0.5$ (given; a reasonable range is $0.4\ldots0.6$). Gravitational acceleration $g = 9.81\,\text{m/s}^2$. The floor is horizontal and the refrigerator is pushed horizontally.
+
+**Formula in symbols.** $F = \mu_0 N = \mu_0 m g$.
+
+**Estimate in your head.** The weight is about $1000\,\text{N}$ and half of that is about $500\,\text{N}$, so about $10^{3}\,\text{N}$.
+
+**Closer calculation.** $F = 0.5 \cdot 100\,\text{kg} \cdot 9.81\,\text{m/s}^2 \approx 490\,\text{N}$, that is $4.9\cdot10^{2}\,\text{N}$. The factor $4.9$ is above $3$, so the order of magnitude is $10^{3}\,\text{N}$.
+
+**Answer:** $10^{3}\,\text{N}$.
+
+**Reasonableness:** With $\mu_0 = 0.4\ldots0.6$ the force is $390\ldots590\,\text{N}$, always the same order of magnitude. Comparison: the force equals the weight of about $50\,\text{kg}$, which fits experience: a heavy refrigerator is hard to push alone but possible.
+
 ## fy4-6-L2-09
 **Given:** $m = 0.80\,\text{kg}$; the five measurement points $(N, F_\mu)$ of the graph of the example data: $(5\,\text{N};\,1.1\,\text{N})$, $(10\,\text{N};\,2.1\,\text{N})$, $(15\,\text{N};\,3.3\,\text{N})$, $(20\,\text{N};\,4.2\,\text{N})$ and $(25\,\text{N};\,5.4\,\text{N})$; $g = 9.81\,\text{m/s}^2$
 **Find:** the magnitude of the deceleration $a$ in $\text{m/s}^2$

@@ -131,6 +131,37 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon kohdasta *Aurinkokunta*."
       ]
+    },
+    {
+      "id": "fy4-2-L1-10",
+      "level": 1,
+      "text": "Matkustajakone kiihtyy kiitotiellä levosta tasaisesti nopeuteen $70\\,\\text{m/s}$ noin $25\\,\\text{s}$:ssa ja nousee sitten ilmaan. Arvioi ensin päässä, minkä suuruusluokan matkan kone kulkee kiitotiellä lähdön aikana.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{0}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, jos kiihtyvyyden luku $a = 70\\,\\text{m/s} : 25\\,\\text{s} \\approx 2{,}8\\,\\text{m/s}^2$ luetaan matkaksi. Kymmenen metrin matkalla kone saavuttaisi vain nopeuden $\\sqrt{2 \\cdot 2{,}8\\,\\text{m/s}^2 \\cdot 10\\,\\text{m}} \\approx 7{,}5\\,\\text{m/s}$, ei $70\\,\\text{m/s}$."
+        },
+        {
+          "text": "$10^{2}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, jos nopeuden luku $70$ luetaan matkaksi. Nopeus kertoo matkan sekunnissa: jo kymmenessä sekunnissa kone kulkee keskinopeudella $35\\,\\text{m/s}$ noin $350\\,\\text{m}$, ja aikaa kuluu $25\\,\\text{s}$."
+        },
+        {
+          "text": "$10^{3}\\,\\text{m}$",
+          "feedback": "Oikein: tasaisesti kiihtyvän liikkeen keskinopeus on $\\tfrac{1}{2}(0 + 70\\,\\text{m/s}) = 35\\,\\text{m/s}$, joten $s = 35\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx 875\\,\\text{m}$, eli satoja metrejä, lähes kilometri.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, jos kaavaan $s = \\tfrac{1}{2}at^2$ sijoitetaan kiihtyvyyden paikalle nopeus: $\\tfrac{1}{2} \\cdot 70 \\cdot 25^2 \\approx 2{,}2\\cdot10^{4}\\,\\text{m}$. Kaavassa on kiihtyvyys $a = v : t \\approx 2{,}8\\,\\text{m/s}^2$, ja kiitotie olisi $22\\,\\text{km}$ pitkä."
+        }
+      ]
     }
   ],
   "level2": [

@@ -270,3 +270,22 @@ Tulos on järkevä. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 **Sijoitus:** $\dfrac{P_{12}}{P_9} = \dfrac{1637\,\text{kW}}{1017\,\text{kW}} = 1{,}6096$ ja malli: $\left(\dfrac{12\,\text{m/s}}{9\,\text{m/s}}\right)^3 = 2{,}370$
 **Vastaus:** teho kasvaa noin $1{,}61$-kertaiseksi. Vastauksessa on kolme merkitsevää numeroa, koska luetut tehot on annettu kolmella tai neljällä numerolla. Kuutiollinen malli antaisi $2{,}37$-kertaisen tehon.
 **Järkevyys:** Ero johtuu siitä, että voimalan teho lähestyy nimellistehoa $1650\,\text{kW}$. Generaattori ei voi ylittää sitä, ja lapoja käännetään päästämään osa tuulesta ohi. Silloin hyötysuhde pienenee, eikä kuutiollinen malli enää päde. Heikommassa tuulessa teho kasvaa lähes kuution mukaan, esimerkiksi nopeuksilla $5\,\text{m/s}$ ja $10\,\text{m/s}$.
+
+## fy4-15-L2-11
+**Kysytty:** yhden neliömetrin läpi virtaavan ilman tehon $P$ suuruusluokka.
+**Periaate:** Sekunnissa pinta-alan $A$ läpi virtaa ilmaa, jonka massa on $\rho A v$. Sen liike-energia on $\tfrac{1}{2}(\rho A v)v^2$. Siksi tuulen teho on $P = \tfrac{1}{2}\rho A v^3$, kun nopeus on metreinä sekunnissa.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Nopeus on $v \approx 50\,\text{km/h}$ (annettu). Järkevä väli on $45\ldots55\,\text{km/h}$. Ilman tiheys on $\rho = 1{,}29\,\text{kg/m}^3$ (MAFY, annettu tehtävässä). Pinta-ala on $A = 1\,\text{m}^2$, ja ilma virtaa kohtisuoraan sen läpi.
+
+**Muunnokset.** $50\,\text{km/h} = 50 : 3{,}6\,\text{m/s} \approx 13{,}9\,\text{m/s}$.
+
+**Kaava symbolein.** $P = \tfrac{1}{2}\rho A v^3$.
+
+**Arvio päässä.** Nopeus on $v \approx 14\,\text{m/s}$ ja $v^3 \approx 2700\,\text{m}^3/\text{s}^3$. Siis $P \approx 0{,}5 \cdot 1{,}3 \cdot 2700 \approx 1{,}8\cdot10^{3}\,\text{W}$. Suuruusluokka on noin $10^{3}\,\text{W}$.
+
+**Tarkempi lasku.** $P = 0{,}5 \cdot 1{,}29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13{,}9\,\text{m/s})^3 \approx 1{,}7\cdot10^{3}\,\text{W}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{W}$.
+
+**Vastaus:** $10^{3}\,\text{W}$. Perustelu: $P = \tfrac{1}{2}\rho A v^3$ ja $50\,\text{km/h} = 13{,}9\,\text{m/s}$.
+
+**Järkevyys:** Kun nopeus on $45\ldots55\,\text{km/h}$, teho on $1{,}3\cdot10^{3}\ldots2{,}3\cdot10^{3}\,\text{W}$. Suuruusluokka pysyy samana. Tuulivoimala ei saa koko tehoa talteen. Hyötysuhde on parhaimmillaankin noin $0{,}4$. Kilowatti on pienen sähkölämmittimen teho.

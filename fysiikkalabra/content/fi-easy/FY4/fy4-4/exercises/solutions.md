@@ -313,3 +313,22 @@ Kiihtyvyys on $2{,}0\,\text{m/s}^2$ työntövoiman suuntaan. Vastauksessa on kak
 **Sijoitus:** $m = \dfrac{3{,}0\,\text{N}}{6{,}0\,\text{m/s}^2} = 0{,}50\,\text{kg}$ ja $a = \dfrac{2{,}4\,\text{N}}{0{,}50\,\text{kg}} = 4{,}8\,\text{m/s}^2$
 **Vastaus:** $4{,}8\,\text{m/s}^2$ voiman suuntaan. Vastauksessa on kaksi merkitsevää numeroa, kuten voimassa $2{,}4\,\text{N}$.
 **Järkevyys:** Voima $2{,}4\,\text{N}$ on pienempi kuin $3{,}0\,\text{N}$, joten kiihtyvyyden pitää olla pienempi kuin $6{,}0\,\text{m/s}^2$. Kuvaajassa A:n suora on kohdassa $\Sigma F = 2{,}4\,\text{N}$ välillä $a = 4\,\text{m/s}^2$ ja $a = 6\,\text{m/s}^2$, lähellä arvoa $4{,}8\,\text{m/s}^2$.
+
+## fy4-4-L2-10
+**Kysytty:** junaan vaikuttavan vaakasuoran kokonaisvoiman $F$ suuruusluokka.
+**Periaate:** Newtonin toisen lain mukaan kokonaisvoima on massa kertaa kiihtyvyys, $F = ma$. Kiihtyvyys on tasainen, joten $a = \Delta v : \Delta t$. Suuruusluokka on lähin kymmenpotenssi. Kerroin alle $3$ pyöristyy alas.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Massa on $m \approx 400\,\text{t} = 4{,}0\cdot10^{5}\,\text{kg}$ (annettu). Nopeus muuttuu arvosta $0$ arvoon $80\,\text{km/h}$ ajassa $60\,\text{s}$ (annettu). Järkevä väli ajalle on $50\ldots70\,\text{s}$. Kiihtyvyys on tasainen ja vaakasuora. Kokonaisvoima on vaakasuora voima, joka kiihdyttää junaa.
+
+**Muunnokset.** $80\,\text{km/h} = 80 : 3{,}6\,\text{m/s} \approx 22{,}2\,\text{m/s}$ ja $400\,\text{t} = 400 \cdot 1000\,\text{kg}$.
+
+**Kaava symbolein.** $a = \dfrac{\Delta v}{\Delta t}$ ja $F = ma$.
+
+**Arvio päässä.** Nopeus on noin $22\,\text{m/s}$. Siis $a \approx 22 : 60 \approx 0{,}4\,\text{m/s}^2$ ja $F \approx 4\cdot10^{5}\,\text{kg} \cdot 0{,}4\,\text{m/s}^2 \approx 1{,}6\cdot10^{5}\,\text{N}$. Suuruusluokka on noin $10^{5}\,\text{N}$.
+
+**Tarkempi lasku.** $a = 22{,}2\,\text{m/s} : 60\,\text{s} \approx 0{,}37\,\text{m/s}^2$ ja $F = 4{,}0\cdot10^{5}\,\text{kg} \cdot 0{,}37\,\text{m/s}^2 \approx 1{,}5\cdot10^{5}\,\text{N}$. Kerroin $1{,}5$ on alle $3$, joten suuruusluokka on $10^{5}\,\text{N}$.
+
+**Vastaus:** $10^{5}\,\text{N}$. Perustelu: $a = \Delta v : \Delta t$ ja $F = ma$, kun massa on kilogrammoina ja nopeus metreinä sekunnissa.
+
+**Järkevyys:** Kun aika on $50\ldots70\,\text{s}$, voima on $1{,}3\cdot10^{5}\ldots1{,}8\cdot10^{5}\,\text{N}$. Suuruusluokka pysyy samana. Kokonaisvoima on tässä nettovoima: veto miinus vierintävastus ja ilmanvastus. Voima vastaa noin $15$ tonnin painoa. Se sopii junalle, joka painaa $400$ tonnia ja kiihtyy verkkaisesti.

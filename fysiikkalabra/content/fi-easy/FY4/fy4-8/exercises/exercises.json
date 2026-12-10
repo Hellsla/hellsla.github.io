@@ -150,6 +150,37 @@
           "feedback": "Väärin: kitka pienentää vaunun mekaanista energiaa. Yhtä suuri määrä energiaa siirtyy kuitenkin radan, pyörien ja ilman sisäenergiaksi. Kokonaisenergia säilyy."
         }
       ]
+    },
+    {
+      "id": "fy4-8-L1-10",
+      "level": 1,
+      "text": "Sukeltaja lähtee levosta viiden metrin hyppytornin reunalta ja putoaa vapaasti vedenpintaan. Tornin korkeus on noin $5{,}0\\,\\text{m}$. Ilmanvastus jätetään huomiotta. Arvioi ensin päässä, minkä suuruusluokan nopeudella sukeltaja osuu veteen. Suuruusluokka on lähin kymmenpotenssi.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{1}\\,\\text{m/s}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{0}\\,\\text{m/s}$",
+          "feedback": "Tämä syntyy, jos kaavasta jää pois $2g$: $v = \\sqrt{h} \\approx 2{,}2\\,\\text{m/s}$. Tällä nopeudella sukeltaja ehtisi pudota vain $h = v^2 : 2g \\approx 0{,}25\\,\\text{m}$. Se ei ole viisi metriä."
+        },
+        {
+          "text": "$10^{1}\\,\\text{m/s}$",
+          "feedback": "Oikein: energiaperiaatteen mukaan $mgh = \\tfrac{1}{2}mv^2$. Siis $v = \\sqrt{2gh} = \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 5{,}0\\,\\text{m}} \\approx 9{,}9\\,\\text{m/s}$. Kerroin $9{,}9$ on yli $3$, joten suuruusluokka on $10^{1}\\,\\text{m/s}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{2}\\,\\text{m/s}$",
+          "feedback": "Tämä syntyy, jos neliöjuuri unohtuu: $gh = 9{,}81 \\cdot 5{,}0 \\approx 49\\,\\text{m/s}$. Se olisi noin $180\\,\\text{km/h}$. Energiayhtälöstä saadaan $v^2 = 2gh$, ja nopeus on sen neliöjuuri."
+        },
+        {
+          "text": "$10^{4}\\,\\text{m/s}$",
+          "feedback": "Tässä on kaksi virhettä. Korkeus on sijoitettu senttimetreinä, $h = 500$. Lisäksi neliöjuuri on unohtunut: $gh = 9{,}81 \\cdot 500 \\approx 4{,}9\\cdot10^{3}$. Yksiköt on muunnettava ennen laskua, ja nopeus on $v = \\sqrt{2gh}$."
+        }
+      ]
     }
   ],
   "level2": [

@@ -308,3 +308,20 @@ In addition, the body is kept rigid and fixed to the arm, the push is made longe
 In the equation $m = \dfrac{F\,\Delta t}{\Delta v}$ the mass is a product and a quotient. That is why a relative error in $F$, $\Delta t$ or $\Delta v$ causes approximately the same relative error in the mass. If the change in velocity is read as $0.130\,\text{m/s}$, which is $4\,\%$ too large, the mass becomes $77\,\text{kg}$, about $4\,\%$ too small.
 
 Reasonableness: $80\,\text{kg}$ is of the order of the mass of an adult, and with the example values both methods give the same result.
+
+## fy4-9-L2-10
+**Asked:** the order of magnitude of the average net force $F$ that stops you.
+**Principle:** In the fall the speed grows to $v = \sqrt{2gh}$. When you stop, the momentum changes from $mv$ to zero, and the average net force is the change in momentum per unit of time, $F = \Delta p : \Delta t$.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Height $h \approx 1.0\,\text{m}$ (given; a reasonable range is $0.8\ldots1.2\,\text{m}$). Stopping time $\Delta t \approx 0.05\,\text{s}$ (given; a reasonable range is $0.04\ldots0.06\,\text{s}$). Mass $m = 70\,\text{kg}$ (given). Only gravity acts during the fall, with $g = 9.81\,\text{m/s}^2$. The force is constant during the stop.
+
+**Formula in symbols.** $v = \sqrt{2gh}$, $p = mv$ and $F = \dfrac{\Delta p}{\Delta t}$.
+
+**Estimate in your head.** $v \approx \sqrt{2 \cdot 10 \cdot 1} \approx 4.5\,\text{m/s}$ and $p \approx 70 \cdot 4.5 \approx 310\,\text{kg}\cdot\text{m/s}$. Then $F \approx 310 : 0.05 \approx 6\cdot10^{3}\,\text{N}$, about $10^{4}\,\text{N}$.
+
+**Closer calculation.** $v = \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 1.0\,\text{m}} \approx 4.43\,\text{m/s}$, $p = 70\,\text{kg} \cdot 4.43\,\text{m/s} \approx 310\,\text{kg}\cdot\text{m/s}$ and $F = 310\,\text{kg}\cdot\text{m/s} : 0.05\,\text{s} \approx 6.2\cdot10^{3}\,\text{N}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{4}\,\text{N}$.
+
+**Answer:** $10^{4}\,\text{N}$. Reasoning: $v = \sqrt{2gh}$, $p = mv$ and $F = \Delta p : \Delta t$.
+
+**Reasonableness:** With $h = 0.8\ldots1.2\,\text{m}$ and $\Delta t = 0.04\ldots0.06\,\text{s}$ the force is $4.6\cdot10^{3}\ldots8.5\cdot10^{3}\,\text{N}$, always the same order of magnitude. The force is about nine times the weight ($mg \approx 690\,\text{N}$). If you bend your knees and stopping takes $0.5\,\text{s}$, the force is only $620\,\text{N}$.

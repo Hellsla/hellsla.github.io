@@ -258,3 +258,20 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, that is $s_2 = 16\,\text{m}$
 **Substitution:** $t = \sqrt{\dfrac{2 \cdot 20\,\text{m}}{24.79\,\text{m/s}^2}} = \sqrt{1.613\,\text{s}^2} \approx 1.270\,\text{s}$
 **Answer:** $1.27\,\text{s}$. The height $20\,\text{m}$ is taken as exact, and the table value $24.79\,\text{m/s}^2$ has four significant figures. The result is still given with three, because different tables differ already in the fourth figure, and the answer is accepted within about $\pm 4\,\%$.
 **Reasonableness:** On Earth the same drop would take $$\sqrt{2 \cdot 20\,\text{m} : 9.81\,\text{m/s}^2} \approx 2.02\,\text{s}$$. Jupiter's free-fall acceleration is about $2.5$ times as large, and the time is $\sqrt{2.5} \approx 1.6$ times shorter: $2.02\,\text{s} : 1.6 \approx 1.27\,\text{s}$.
+
+## fy4-2-L1-10
+**Asked:** the order of magnitude of the distance $s$ travelled along the runway.
+**Principle:** The acceleration is uniform and the initial speed is zero, so the average speed is half the final speed and $s = \bar{v}\,t$. For an order of magnitude it is enough that the distance is the right power of ten.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Final speed $v = 70\,\text{m/s}$ (given). Time $t \approx 25\,\text{s}$ (given; a reasonable range is $22\ldots28\,\text{s}$). The acceleration is uniform throughout the take-off run.
+
+**Formula in symbols.** $s = \tfrac{1}{2}\,v\,t$.
+
+**Estimate in your head.** The average speed is about $35\,\text{m/s}$ and the time about $25\,\text{s}$, so $s \approx 35 \cdot 25 \approx 900\,\text{m}$, about $10^{3}\,\text{m}$.
+
+**Closer calculation.** $s = \tfrac{1}{2} \cdot 70\,\text{m/s} \cdot 25\,\text{s} = 875\,\text{m}$, that is $8.8\cdot10^{2}\,\text{m}$. The factor $8.8$ is above $3$, so the order of magnitude is $10^{3}\,\text{m}$.
+
+**Answer:** $10^{3}\,\text{m}$.
+
+**Reasonableness:** With $22\ldots28\,\text{s}$ the distance is $770\ldots980\,\text{m}$, always the same order of magnitude. Real runways are a couple of kilometres long because take-off needs extra margin; the estimate is the closest possible lower limit.

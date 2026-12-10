@@ -224,6 +224,23 @@ Vaunu pysähtyisi vasta lähtökorkeudella $20\,\text{m}$.
 
 5 epätosi. Kitka pienentäisi vaunun mekaanista energiaa. Yhtä suuri määrä energiaa siirtyisi kuitenkin radan, pyörien ja ilman sisäenergiaksi. Kokonaisenergia säilyy.
 
+## fy4-8-L1-10
+**Kysytty:** vedenpintaan osuvan sukeltajan nopeuden $v$ suuruusluokka.
+**Periaate:** Ilmanvastus jätetään huomiotta, joten mekaaninen energia säilyy. Tornin reunalla on vain potentiaalienergiaa ja vedenpinnalla vain liike-energiaa: $mgh = \tfrac{1}{2}mv^2$. Massa supistuu pois.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Korkeus on $h \approx 5{,}0\,\text{m}$ (annettu). Järkevä väli on $4{,}5\ldots5{,}5\,\text{m}$. Alkunopeus on nolla ja putoamiskiihtyvyys on $g = 9{,}81\,\text{m/s}^2$. Ilmanvastus on pieni.
+
+**Kaava symbolein.** $v = \sqrt{2gh}$.
+
+**Arvio päässä.** Kun $g \approx 10\,\text{m/s}^2$, nopeus on $v \approx \sqrt{2 \cdot 10 \cdot 5} = \sqrt{100} = 10\,\text{m/s}$. Suuruusluokka on noin $10^{1}\,\text{m/s}$.
+
+**Tarkempi lasku.** $v = \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 5{,}0\,\text{m}} = \sqrt{98{,}1\,\text{m}^2/\text{s}^2} \approx 9{,}9\,\text{m/s}$. Kerroin $9{,}9$ on yli $3$, joten suuruusluokka on $10^{1}\,\text{m/s}$.
+
+**Vastaus:** $10^{1}\,\text{m/s}$.
+
+**Järkevyys:** Kun korkeus on $4{,}5\ldots5{,}5\,\text{m}$, nopeus on $9{,}4\ldots10{,}4\,\text{m/s}$. Suuruusluokka pysyy samana. Nopeus $10\,\text{m/s} = 36\,\text{km/h}$ on pyöräilyvauhtia. Se sopii viiden metrin pudotukseen.
+
 ## fy4-8-L2-08
 **Annettu:** kuvaajasta luetut pisteet: $(4{,}0\,\text{m/s};\,4{,}0\,\text{J})$ ja $(6{,}0\,\text{m/s};\,9{,}0\,\text{J})$; $g = 9{,}81\,\text{m/s}^2$; nollataso on maa, joten alussa $E_{\text{p}0} = 0$
 **Kysytty:** korkeus $h$ yksikössä $\text{m}$

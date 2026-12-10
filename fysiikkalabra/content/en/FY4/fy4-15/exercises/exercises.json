@@ -286,6 +286,57 @@
       "answer": 1.6096,
       "unit": "",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy4-15-L2-11",
+      "level": 2,
+      "text": "The wind blows at $50\\,\\text{km/h}$. The density of air is $1.29\\,\\text{kg/m}^3$ (MAFY). Estimate in your head the order of magnitude of the power in the air that flows through one square metre.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{W}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{1}\\,\\text{W}$",
+          "feedback": "This comes from having the speed only to the first power in the formula: $\\tfrac{1}{2}\\rho A v = 0.5 \\cdot 1.29 \\cdot 13.9 \\approx 9\\,\\text{W}$. The power grows with the cube of the speed: doubling the speed gives eight times the power."
+        },
+        {
+          "text": "$10^{2}\\,\\text{W}$",
+          "feedback": "This comes from taking the power as $\\tfrac{1}{2}\\rho A v^2 \\approx 125$. Its unit is the newton, not the watt: each second $\\rho A v$ of air flows through the square metre, not $\\rho A$, and this gives the third power."
+        },
+        {
+          "text": "$10^{3}\\,\\text{W}$",
+          "feedback": "Correct: $v = 50\\,\\text{km/h} \\approx 13.9\\,\\text{m/s}$ and $P = \\tfrac{1}{2}\\rho A v^3 = 0.5 \\cdot 1.29\\,\\text{kg/m}^3 \\cdot 1\\,\\text{m}^2 \\cdot (13.9\\,\\text{m/s})^3 \\approx 1.7\\cdot10^{3}\\,\\text{W}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\\,\\text{W}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{5}\\,\\text{W}$",
+          "feedback": "This comes from substituting the speed $50$ in kilometres per hour: $0.5 \\cdot 1.29 \\cdot 50^3 \\approx 8.1\\cdot10^{4}\\,\\text{W}$. The speed must be converted, $50\\,\\text{km/h} = 13.9\\,\\text{m/s}$, and the third power magnifies the error to a factor of $3.6^3 \\approx 47$."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "Convert the speed to metres per second and calculate the power with $P = \\tfrac{1}{2}\\rho A v^3$.",
+          "feedback": "Correct: $v \\approx 13.9\\,\\text{m/s}$ and $P \\approx 1.7\\cdot10^{3}\\,\\text{W}$, so the order of magnitude is $10^{3}\\,\\text{W}$.",
+          "correct": true
+        },
+        {
+          "text": "The speed $50\\,\\text{km/h}$ can be put into the formula as it is, because the other quantities are already in SI units.",
+          "feedback": "The unit decides: the formula needs the speed in metres per second, $50\\,\\text{km/h} = 13.9\\,\\text{m/s}$. The third power magnifies the error: the result would be $8.1\\cdot10^{4}\\,\\text{W}$, $47$ times too much."
+        },
+        {
+          "text": "The power of an air flow grows with the speed, so $P = \\tfrac{1}{2}\\rho A v$.",
+          "feedback": "The power is not directly proportional to the speed. A faster wind brings more air per second ($\\rho A v$) and each kilogram of air has more energy ($\\tfrac{1}{2}v^2$), so $P \\propto v^3$. A directly proportional formula would give only $9\\,\\text{W}$."
+        },
+        {
+          "text": "The power is the kinetic energy $\\tfrac{1}{2}mv^2$, with the mass taken as the air $\\rho A$ at the square metre.",
+          "feedback": "The value $\\tfrac{1}{2}\\rho A v^2 \\approx 125$ has the unit of force, not power. The mass is not $\\rho A$ but the mass passing through the square metre each second, $\\rho A v$, so the power is $\\tfrac{1}{2}\\rho A v^3 \\approx 1.7\\cdot10^{3}\\,\\text{W}$."
+        }
+      ]
     }
   ],
   "level3": [

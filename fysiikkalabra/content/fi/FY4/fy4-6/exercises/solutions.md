@@ -405,6 +405,23 @@ akselit 0
 **Vastaus:** $6{,}2\,\text{N}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}014$. Kerroin $0{,}014$ on MAFY-taulukosta (*Kitkakertoimia*, teräs–jää, liukukitkakerroin); eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Kelkan paino on noin $441\,\text{N}$, ja vetovoima on siitä vain noin $1{,}4\,\%$. Se sopii hyvin liukkaaseen teräs–jää-pariin. Jos kitkakerroin olisi puun ja lattian tapaan noin $0{,}3$, vetovoima olisi noin $130\,\text{N}$.
 
+## fy4-6-L1-10
+**Kysytty:** liikkeelle lähtöön tarvittavan vaakasuoran voiman $F$ suuruusluokka.
+**Periaate:** Jääkaappi lähtee liikkeelle, kun vetävä voima ylittää suurimman lepokitkan $F_{\max} = \mu_0 N$. Vaakasuoralla lattialla tukivoima on yhtä suuri kuin paino, $N = mg$.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Massa $m \approx 100\,\text{kg}$ (annettu). Lepokitkakerroin $\mu_0 \approx 0{,}5$ (annettu; järkevä väli $0{,}4\ldots0{,}6$). Putoamiskiihtyvyys $g = 9{,}81\,\text{m/s}^2$. Lattia on vaakasuora ja jääkaappia työnnetään vaakasuoraan.
+
+**Kaava symbolein.** $F = \mu_0 N = \mu_0 m g$.
+
+**Arvio päässä.** Paino on noin $1000\,\text{N}$ ja puolet siitä on noin $500\,\text{N}$, siis noin $10^{3}\,\text{N}$.
+
+**Tarkempi lasku.** $F = 0{,}5 \cdot 100\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \approx 490\,\text{N}$, eli $4{,}9\cdot10^{2}\,\text{N}$. Kerroin $4{,}9$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{N}$.
+
+**Vastaus:** $10^{3}\,\text{N}$.
+
+**Järkevyys:** Kun $\mu_0 = 0{,}4\ldots0{,}6$, voima on $390\ldots590\,\text{N}$, aina sama suuruusluokka. Vertailu: voima vastaa noin $50\,\text{kg}$:n painoa, mikä sopii kokemukseen: raskasta jääkaappia on vaikea työntää yksin mutta mahdollista.
+
 ## fy4-6-L2-09
 **Annettu:** $m = 0{,}80\,\text{kg}$; esimerkkiaineiston kuvaajan viisi mittauspistettä $(N, F_\mu)$: $(5\,\text{N};\,1{,}1\,\text{N})$, $(10\,\text{N};\,2{,}1\,\text{N})$, $(15\,\text{N};\,3{,}3\,\text{N})$, $(20\,\text{N};\,4{,}2\,\text{N})$ ja $(25\,\text{N};\,5{,}4\,\text{N})$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** hidastuvuuden suuruus $a$ yksikössä $\text{m/s}^2$

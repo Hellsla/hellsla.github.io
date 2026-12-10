@@ -329,3 +329,22 @@ The acceleration is $2.0\,\text{m/s}^2$ in the direction of the pushing force, t
 **Substitution:** $m = \dfrac{3.0\,\text{N}}{6.0\,\text{m/s}^2} = 0.50\,\text{kg}$ and $a = \dfrac{2.4\,\text{N}}{0.50\,\text{kg}} = 4.8\,\text{m/s}^2$
 **Answer:** $4.8\,\text{m/s}^2$ in the direction of the force, two significant figures like the force $2.4\,\text{N}$.
 **Reasonableness:** The force $2.4\,\text{N}$ is smaller than $3.0\,\text{N}$, so the acceleration must be smaller than $6.0\,\text{m/s}^2$. In the graph A's line at $\Sigma F = 2.4\,\text{N}$ lies between $a = 4\,\text{m/s}^2$ and $a = 6\,\text{m/s}^2$, close to $4.8\,\text{m/s}^2$.
+
+## fy4-4-L2-10
+**Asked:** the order of magnitude of the horizontal net force $F$ acting on the train.
+**Principle:** By Newton's second law the net force is mass times acceleration, $F = ma$. The acceleration is uniform, so $a = \Delta v : \Delta t$. The order of magnitude is the nearest power of ten (a factor below $3$ rounds down).
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Mass $m \approx 400\,\text{t} = 4.0\cdot10^{5}\,\text{kg}$ (given). The speed changes from $0$ to $80\,\text{km/h}$ in $60\,\text{s}$ (given; a reasonable range is $50\ldots70\,\text{s}$). The acceleration is uniform and horizontal, and the net force is the horizontal force that accelerates the train.
+
+**Conversions.** $80\,\text{km/h} = 80 : 3.6\,\text{m/s} \approx 22.2\,\text{m/s}$ and $400\,\text{t} = 400 \cdot 1000\,\text{kg}$.
+
+**Formula in symbols.** $a = \dfrac{\Delta v}{\Delta t}$ and $F = ma$.
+
+**Estimate in your head.** $v \approx 22\,\text{m/s}$, so $a \approx 22 : 60 \approx 0.4\,\text{m/s}^2$ and $F \approx 4\cdot10^{5}\,\text{kg} \cdot 0.4\,\text{m/s}^2 \approx 1.6\cdot10^{5}\,\text{N}$, about $10^{5}\,\text{N}$.
+
+**Closer calculation.** $a = 22.2\,\text{m/s} : 60\,\text{s} \approx 0.37\,\text{m/s}^2$ and $F = 4.0\cdot10^{5}\,\text{kg} \cdot 0.37\,\text{m/s}^2 \approx 1.5\cdot10^{5}\,\text{N}$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{5}\,\text{N}$.
+
+**Answer:** $10^{5}\,\text{N}$. Reasoning: $a = \Delta v : \Delta t$ and $F = ma$, with the mass in kilograms and the speed in metres per second.
+
+**Reasonableness:** With $50\ldots70\,\text{s}$ the force is $1.3\cdot10^{5}\ldots1.8\cdot10^{5}\,\text{N}$, always the same order of magnitude. The net force here is traction minus rolling and air resistance. Comparison: the force equals the weight of about $15$ tonnes, which fits a $400$-tonne train accelerating gently.
