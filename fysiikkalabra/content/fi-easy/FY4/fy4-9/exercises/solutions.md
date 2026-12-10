@@ -288,7 +288,7 @@ Järkevyys: $80\,\text{kg}$ on aikuisen ihmisen massan suuruusluokkaa. Molemmat 
 
 **Arvio päässä.** $v \approx \sqrt{2 \cdot 10 \cdot 1} \approx 4{,}5\,\text{m/s}$ ja $p \approx 70 \cdot 4{,}5 \approx 310\,\text{kg}\cdot\text{m/s}$. Silloin $F \approx 310 : 0{,}05 \approx 6\cdot10^{3}\,\text{N}$. Suuruusluokka on noin $10^{4}\,\text{N}$.
 
-**Tarkempi lasku.** $v = \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}0\,\text{m}} \approx 4{,}43\,\text{m/s}$ ja $p = 70\,\text{kg} \cdot 4{,}43\,\text{m/s} \approx 310\,\text{kg}\cdot\text{m/s}$. Voima on $F = 310\,\text{kg}\cdot\text{m/s} : 0{,}05\,\text{s} \approx 6{,}2\cdot10^{3}\,\text{N}$. Kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{4}\,\text{N}$.
+**Tarkempi lasku.** $v = \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}0\,\text{m}}$ ≈ $4{,}43\,\text{m/s}$ ja $p = 70\,\text{kg} \cdot 4{,}43\,\text{m/s}$ ≈ $310\,\text{kg}\cdot\text{m/s}$. Voima on $F = 310\,\text{kg}\cdot\text{m/s} : 0{,}05\,\text{s}$ ≈ $6{,}2\cdot10^{3}\,\text{N}$. Kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{4}\,\text{N}$.
 
 **Vastaus:** $10^{4}\,\text{N}$. Perustelu: $v = \sqrt{2gh}$, $p = mv$ ja $F = \Delta p : \Delta t$.
 

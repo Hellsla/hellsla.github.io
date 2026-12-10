@@ -320,7 +320,7 @@ Reasonableness: $80\,\text{kg}$ is of the order of the mass of an adult, and wit
 
 **Estimate in your head.** $v \approx \sqrt{2 \cdot 10 \cdot 1} \approx 4.5\,\text{m/s}$ and $p \approx 70 \cdot 4.5 \approx 310\,\text{kg}\cdot\text{m/s}$. Then $F \approx 310 : 0.05 \approx 6\cdot10^{3}\,\text{N}$, about $10^{4}\,\text{N}$.
 
-**Closer calculation.** $v = \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 1.0\,\text{m}} \approx 4.43\,\text{m/s}$, $p = 70\,\text{kg} \cdot 4.43\,\text{m/s} \approx 310\,\text{kg}\cdot\text{m/s}$ and $F = 310\,\text{kg}\cdot\text{m/s} : 0.05\,\text{s} \approx 6.2\cdot10^{3}\,\text{N}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{4}\,\text{N}$.
+**Closer calculation.** $v = \sqrt{2 \cdot 9.81\,\text{m/s}^2 \cdot 1.0\,\text{m}}$ ≈ $4.43\,\text{m/s}$, $p = 70\,\text{kg} \cdot 4.43\,\text{m/s}$ ≈ $310\,\text{kg}\cdot\text{m/s}$ and $F = 310\,\text{kg}\cdot\text{m/s} : 0.05\,\text{s}$ ≈ $6.2\cdot10^{3}\,\text{N}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{4}\,\text{N}$.
 
 **Answer:** $10^{4}\,\text{N}$. Reasoning: $v = \sqrt{2gh}$, $p = mv$ and $F = \Delta p : \Delta t$.
 

@@ -278,13 +278,13 @@ Tulos on järkevä. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 
 **Oletukset.** Nopeus on $v \approx 50\,\text{km/h}$ (annettu). Järkevä väli on $45\ldots55\,\text{km/h}$. Ilman tiheys on $\rho = 1{,}29\,\text{kg/m}^3$ (MAFY, annettu tehtävässä). Pinta-ala on $A = 1\,\text{m}^2$, ja ilma virtaa kohtisuoraan sen läpi.
 
-**Muunnokset.** $50\,\text{km/h} = 50 : 3{,}6\,\text{m/s} \approx 13{,}9\,\text{m/s}$.
+**Muunnokset.** $50\,\text{km/h} = 50 : 3{,}6\,\text{m/s}$ ≈ $13{,}9\,\text{m/s}$.
 
 **Kaava symbolein.** $P = \tfrac{1}{2}\rho A v^3$.
 
 **Arvio päässä.** Nopeus on $v \approx 14\,\text{m/s}$ ja $v^3 \approx 2700\,\text{m}^3/\text{s}^3$. Siis $P \approx 0{,}5 \cdot 1{,}3 \cdot 2700 \approx 1{,}8\cdot10^{3}\,\text{W}$. Suuruusluokka on noin $10^{3}\,\text{W}$.
 
-**Tarkempi lasku.** $P = 0{,}5 \cdot 1{,}29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13{,}9\,\text{m/s})^3 \approx 1{,}7\cdot10^{3}\,\text{W}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{W}$.
+**Tarkempi lasku.** $P$ = $0{,}5 \cdot 1{,}29\,\text{kg/m}^3 \cdot 1\,\text{m}^2 \cdot (13{,}9\,\text{m/s})^3$ ≈ $1{,}7\cdot10^{3}\,\text{W}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{W}$.
 
 **Vastaus:** $10^{3}\,\text{W}$. Perustelu: $P = \tfrac{1}{2}\rho A v^3$ ja $50\,\text{km/h} = 13{,}9\,\text{m/s}$.
 

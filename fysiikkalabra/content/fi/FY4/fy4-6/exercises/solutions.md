@@ -416,7 +416,7 @@ akselit 0
 
 **Arvio päässä.** Paino on noin $1000\,\text{N}$ ja puolet siitä on noin $500\,\text{N}$, siis noin $10^{3}\,\text{N}$.
 
-**Tarkempi lasku.** $F = 0{,}5 \cdot 100\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \approx 490\,\text{N}$, eli $4{,}9\cdot10^{2}\,\text{N}$. Kerroin $4{,}9$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{N}$.
+**Tarkempi lasku.** $F = 0{,}5 \cdot 100\,\text{kg} \cdot 9{,}81\,\text{m/s}^2$ ≈ $490\,\text{N}$, eli $4{,}9\cdot10^{2}\,\text{N}$. Kerroin $4{,}9$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{N}$.
 
 **Vastaus:** $10^{3}\,\text{N}$.
 
