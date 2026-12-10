@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c072a330d11f9aa6
+CONTENT-HASH: 355d4ee453391fe6
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- solutions.md L1-10 Järkevyys — "oppitunnin energiatikapuut" refers to a lesson figure the exercise page does not show; fix: name the chapter or drop the reference, e.g. "Bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$".
 
 ## Checked
-- Delta is one solution block of L3-04 d): the rounding Polish from round 1 is fixed.
-- m_p = 47 880 / (0,85 * 17) = 3313,5 kg and m_p' = 47 880 / (0,70 * 17) = 4023,5 kg; the difference 710,0 kg is about 710 kg, so a student who subtracts the shown values gets the stated result.
-- The final answer (3300 kg, 1300 kg, 710 kg, two significant figures) is unchanged and consistent with the data.
-- Each step stays symbolic first, then substituted with units.
-- Rest of the set as passed earlier; nothing else touched.
+- Feedback 1500 MJ now matches 37,5 kg x 40 MJ/kg; the earlier 1600 mismatch is fixed. "megajoulea" is the correct partitive.
+- Barrel remark: 500 l is over three barrels of 159 l (3,1), so it is correct and the plain-language point (a car tank is far smaller) stays.
+- Solution: the exact 1627,5 MJ is replaced by about 1,6e3 MJ, consistent with the extremes 1250-2031 MJ and the order of magnitude 1e3.
+- New Järkevyys check: 1,6 GJ fits the result, and 50 l at 6 l/100 km gives about 800 km, so it is credible and adds a real reasonableness step.
+- Level, context and staging unchanged from my earlier pass.
+- Hash at start and end identical (355d4ee453391fe6).

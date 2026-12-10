@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dcbba2c0d74162dd
+CONTENT-HASH: 92ce78f9ea543246
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta is one solution block of L3-04 d): the rounding Polish from round 1 is fixed.
-- m_p = 47 880 / (0,85 * 17) = 3313,5 kg and m_p' = 47 880 / (0,70 * 17) = 4023,5 kg; the difference 710,0 kg is about 710 kg, so a student who subtracts the shown values gets the stated result.
-- The final answer (3300 kg, 1300 kg, 710 kg, two significant figures) is unchanged and consistent with the data.
-- Each step stays symbolic first, then substituted with units.
-- Rest of the set as passed earlier; nothing else touched.
+- Feedback of the correct option now says about 1500 MJ (38 kg x 40 MJ/kg), consistent with the rounded inputs in the same sentence.
+- The 10^4 distractor feedback is now accurate: 500 l is about three barrels of 159 l, and it still names the slip (volume ten times too large).
+- Solution: the closer calculation gives about 1.6e3 MJ, the extremes are kept, and the added Reasonableness step (1.6 GJ, about 800 km at 6 l/100 km) is correct and understandable.
+- Level and role of the exercise are unchanged; nothing else in the diff.
