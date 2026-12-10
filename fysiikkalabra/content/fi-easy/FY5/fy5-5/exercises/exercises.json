@@ -55,19 +55,23 @@
       "choices": [
         {
           "text": "Yhtä suurella voimalla, koska voimat ovat saman vuorovaikutuksen vastavoimia.",
+          "figure": "fy5-5/pick-equal",
           "correct": true,
           "feedback": "Oikein: gravitaatio on kappaleiden välinen vuorovaikutus. Voimat ovat siksi yhtä suuret ja vastakkaissuuntaiset. Massojen ero näkyy vain kiihtyvyyksissä."
         },
         {
           "text": "Paljon pienemmällä voimalla, koska voima riippuu vain vetävän kappaleen massasta.",
+          "figure": "fy5-5/pick-small",
           "feedback": "Voima riippuu kummankin kappaleen massasta, tulosta $m_1 m_2$. Se ei riipu vain vetävän kappaleen massasta."
         },
         {
           "text": "Suuremmalla voimalla, koska liikkuva kappale vetää voimakkaammin kuin paikallaan oleva.",
+          "figure": "fy5-5/pick-large",
           "feedback": "Gravitaatiovoima ei riipu kappaleen liikkeestä. Se riippuu massoista ja keskipisteiden etäisyydestä."
         },
         {
           "text": "Ei lainkaan, koska vain Maata suurempi kappale voi vetää toista kappaletta.",
+          "figure": "fy5-5/pick-none",
           "feedback": "Kaikki kappaleet vetävät toisiaan, myös kevyempi raskaampaa. Maakin kiihtyy Kuun vedosta, vaikka kiihtyvyys on hyvin pieni."
         }
       ]

@@ -23,24 +23,29 @@
       "stage": "herata",
       "optional": true,
       "type": "choice",
+      "layout": "figures",
       "title": "Kertaa: kokonaisvoima ympyräliikkeessä",
       "prompt": "ISS kiertää Maata lähes ympyränmuotoista rataa lähes tasaisella vauhdilla. Mihin suuntaan asemaan vaikuttava kokonaisvoima osoittaa?",
       "choices": [
         {
           "text": "Kohti radan keskipistettä eli Maan keskipistettä.",
+          "figure": "fy5-6/opt-iss-in",
           "correct": true,
           "feedback": "Oikein. Tasaisessa ympyräliikkeessä nopeuden suunta muuttuu koko ajan, joten asemalla on normaalikiihtyvyys $a_\\text{n} = \\tfrac{v^2}{r}$ kohti radan keskipistettä, ja kokonaisvoima $\\Sigma F = \\tfrac{mv^2}{r}$ osoittaa samaan suuntaan (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*)."
         },
         {
           "text": "Liikkeen suuntaan eli radan tangentin suuntaan.",
+          "figure": "fy5-6/opt-iss-tan",
           "feedback": "Tangentin suuntainen voima muuttaisi vauhtia. Tasaisessa ympyräliikkeessä vauhti pysyy samana ja vain nopeuden suunta muuttuu, joten kokonaisvoima on kohtisuorassa nopeuteen nähden ja osoittaa kohti radan keskipistettä (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*)."
         },
         {
           "text": "Poispäin Maasta, koska asema pyrkii ulospäin.",
+          "figure": "fy5-6/opt-iss-out",
           "feedback": "Asema ei pyri ulospäin vaan suoraan eteenpäin, radan tangentin suuntaan. Jotta se kääntyy, siihen täytyy vaikuttaa voima kohti radan keskipistettä (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*)."
         },
         {
           "text": "Kokonaisvoima on nolla, koska vauhti ei muutu.",
+          "figure": "fy5-6/opt-iss-zero",
           "feedback": "Vauhti ei muutu, mutta nopeuden suunta muuttuu, joten asemalla on kiihtyvyys. Ilman kokonaisvoimaa asema liikkuisi suoraan (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*)."
         }
       ]
@@ -49,6 +54,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: liian pieni nopeus",
       "prompt": "Satelliitti lähtee vaakasuoraan $400\\,\\text{km}$:n korkeudelta. Sen nopeus on kuitenkin hieman pienempi kuin nopeus, jolla se kiertäisi ympyrärataa. Mitä satelliitille tapahtuu, kun ilmanvastusta ei oteta huomioon?",
       "justify": true,
@@ -59,19 +65,23 @@
       "choices": [
         {
           "text": "Se putoaa suoraan alas kohti Maan keskipistettä, koska vaakasuora nopeus ei riitä.",
+          "figure": "fy5-6/opt-path-down",
           "feedback": "Mallin arvot kumoavat tämän: nopeudella $7{,}60\\,\\text{km/s}$ satelliitti ei putoa suoraan alas, vaan rata kaartuu ja alin korkeus on noin $155\\,\\text{km}$, minkä jälkeen satelliitti palaa $400\\,\\text{km}$:n korkeudelle. Vaakasuora nopeus ei katoa, vaikka gravitaatio vetää satelliittia alaspäin."
         },
         {
           "text": "Se kiertää pienempää ympyrää vähän alempana, koska nopeus riittää vain lyhyemmälle radalle.",
+          "figure": "fy5-6/opt-path-small",
           "feedback": "Mallin arvot kumoavat tämän: nopeudella $7{,}60\\,\\text{km/s}$ alin korkeus on noin $155\\,\\text{km}$ ja ylin $400\\,\\text{km}$. Rata ei ole ympyrä, koska etäisyys Maan keskipisteestä muuttuu kierroksen aikana: satelliitti laskeutuu ja palaa takaisin lähtökorkeudelle."
         },
         {
           "text": "Rata kaartuu jyrkemmin kuin ympyrä: satelliitti laskeutuu alemmas ja palaa lähtökorkeudelle tai osuu Maahan.",
+          "figure": "fy5-6/opt-path-ellipse",
           "correct": true,
           "feedback": "Oikein. Mallissa nopeudella $7{,}60\\,\\text{km/s}$ alin korkeus on noin $155\\,\\text{km}$ ja satelliitti palaa $400\\,\\text{km}$:n korkeudelle, ja nopeudella $7{,}00\\,\\text{km/s}$ se törmää Maahan. Ympyrärata syntyy vain yhdellä nopeudella."
         },
         {
           "text": "Se jää leijumaan paikalleen, koska painovoima on niin korkealla hyvin pieni.",
+          "figure": "fy5-6/opt-path-still",
           "feedback": "Mallin arvot kumoavat tämän: $400\\,\\text{km}$:n korkeudella gravitaatiovoiman antama kiihtyvyys on noin $8{,}7\\,\\text{m/s}^2$, lähes yhtä suuri kuin maanpinnalla. Satelliitti ei pysy paikallaan, vaan rata kaartuu alaspäin; nopeudella $7{,}00\\,\\text{km/s}$ se törmää Maahan."
         }
       ]
