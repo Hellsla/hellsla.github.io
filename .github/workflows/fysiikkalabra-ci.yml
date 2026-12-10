@@ -73,7 +73,7 @@ jobs:
         id: scope
         run: |
           base=""
-          if [ "${{ github.event_name }}" = pull_request ]; then base="origin/${{ github.base_ref }}"
+          if [ "${{ github.event_name }}" = pull_request ]; then if git rev-parse -q --verify HEAD^2 > /dev/null; then base="HEAD^1"; else base="origin/${{ github.base_ref }}"; fi   # HEAD is the merge commit GitHub made when the branch was pushed: its first parent is the base that merge used; origin/main may have moved on while the run waited, which made every queued pull request look as if it removed the newer pages (2026-12-10)
           elif [ "${{ github.event_name }}" = push ] && [ -n "${{ github.event.before }}" ] && git cat-file -e "${{ github.event.before }}^{commit}" 2> /dev/null; then base="${{ github.event.before }}"   # a push to main: what changed since the commit main had before it (every commit of the push); an unknown commit falls through to a full run
           fi
           if [ -z "$base" ]; then pages=full; echo "full run (${{ github.event_name }})" > /tmp/scope.txt
