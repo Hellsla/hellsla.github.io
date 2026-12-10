@@ -1,3 +1,10 @@
-# 71.10i — TSC Lesson 9 · Data Lab (B 357); draft
+# 71.10i — TSC Lesson 9 · Data Lab (B 357); PR #1259
 
-Work in progress. Files this pull request may change: `jaksot/transatlantic/lessons/lesson-09.json`, `jaksot/transatlantic/kuvat/l09-*`, this folder. No shared file, no `tyojono.md` edit.
+Only `jaksot/transatlantic/lessons/lesson-09.json`, two drawn figures (`kuvat/l09-graph-parts.svg`, `kuvat/l09-two-groups.svg`) and this folder. No shared file, no `tyojono.md` edit.
+
+- Reviews: `science.md` PASS (round 3), `visual.md` PASS (round 3), `pedagogy.md` PASS (round 2). Earlier reports are kept as `*-round1.md` / `*-round2.md`. Round 1: science FAIL (a wrong cause in the systematic-error sentence), pedagogy FAIL (no-data fallback had nothing left to do; no timing for exercises), visual FAIL (stacked Table 1 showed LaTeX in headings). Round 2: science and visual FAIL on Table 3 having no visible unit or "made up" label (captions are not rendered by the shared table component). All fixed. After pedagogy's round-2 PASS only small text was changed (Table 1/3 heading units, Step 1 "or from Table 3", Sources names Table 3, "quick check" clause in Step 5); science and visual read that version.
+- Checks: `jaksot.py` OK; `test_jaksot.py` OK; `test_notation.py` OK; `check_layout.py` OK at 360, 390, 768, 1024, 1280, 1920 (default, en, fi-easy builds); screenshots `after-390-NN.png` (18) and `after-1280-NN.png` (11), every box open. Science and visual reviewers opened all of them; pedagogy opened 17 of 18 phone tiles and only 2 of 11 desktop tiles in round 2.
+- Sources: no outside source is cited. Every number (figures, Tables 1 and 3, exercises) is made-up example data, labelled so; no MAFY constant is used. The factor 5/9 (a temperature difference of 1 °F is 5/9 K) is the definition of the Fahrenheit scale: the NIST page was not reachable from this session (host blocked), so it is not cited. "Uncertainty = half the range" is declared on the page as a simple rule of this course.
+- Images: drawn in the site palette, no NASA/ESA image, no logo, no person. No names, no promises, nothing collected (the Mission Log, the table, graph and paragraph stay in the notebook).
+- Left for the coordinator (shared components): table captions are not rendered; stacked tables cannot render LaTeX in a heading (worked around with plain headings); an activity card can break a line after "("; Figure 2 labels are small at 390 px (figure is `medium`); the footer text.
+- Needs no hrefs: the Flight Plan card for Lesson 9 is the link PR's.

@@ -86,7 +86,7 @@ Table 1 shows example data for a cup test: the drop in temperature $\Delta\varth
 
 CAPTION: Example data, made up for this course. Both cups held the same amount of warm water and stood side by side
 
-| Try | Foil cup | Wool cup |
+| Try | Foil cup (K) | Wool cup (K) |
 | $1$ | $9.5$ | $7.0$ |
 | $2$ | $10.0$ | $7.5$ |
 | $3$ | $9.0$ | $6.5$ |
@@ -217,9 +217,9 @@ Read this before you start.
 
 CAPTION: Example data, made up for this course, for a team with no data of its own: the time in seconds of a rover with two kinds of wheel on the same ramp. Work out the rest yourself.
 
-Use this table only if your team has no data.
+Use this table only if your team has no data. The times are in seconds, and the data is made up for this course.
 
-| Try | Wheel A | Wheel B |
+| Try | Wheel A (s) | Wheel B (s) |
 | $1$ | $6.2$ | $5.4$ |
 | $2$ | $6.6$ | $5.9$ |
 | $3$ | $6.0$ | $5.3$ |
@@ -228,7 +228,7 @@ Use this table only if your team has no data.
 
 ## [teksti] do-table: Step 1 · Table
 
-Copy the quantity names and units from your test plan into the column headings. Write the readings in the same order as the tries. Add five rows under them: sum, mean, range, half the range and the result. If you have two conditions, give each its own column, as in Table 1.
+Copy the quantity names and units from your test plan (or from Table 3) into the column headings. Write the readings in the same order as the tries. Add five rows under them: sum, mean, range, half the range and the result. If you have two conditions, give each its own column, as in Table 1.
 
 ## [teksti] do-calc: Step 2 · Calculate
 
@@ -248,7 +248,7 @@ Write five or six sentences, one for each part. Use the frames in “English for
 
 - The question: what did you test and why? One sentence.
 - The data: the mean, the range or uncertainty and the unit of each result, and the figure that shows them.
-- The claim: what the evidence suggests, with “suggest”, “indicate” or “support”. Compare the results as intervals.
+- The claim: what the evidence suggests, with “suggest”, “indicate” or “support”. Compare the results as intervals (the rule of this lesson; the difference of the means being larger than the range is a quick check).
 - One possible source of error and which way it pushes the result.
 - What is missing: why further testing is needed.
 
@@ -490,7 +490,7 @@ In Lesson 10 you study what happens when technology fails, using the Apollo 13 m
 
 ## [linkit] sources: Sources
 
-All numbers in the figures, Table 1 and the exercises are made-up example data. The mean, the range and half the range as a simple uncertainty are standard school mathematics, and the factor $5/9$ comes from the definition of the Fahrenheit scale. No outside source is cited. The cup test is the one of Lessons 2 and 8.
+All numbers in the figures, Table 1, Table 3 and the exercises are made-up example data. The mean, the range and half the range as a simple uncertainty are standard school mathematics, and the factor $5/9$ comes from the definition of the Fahrenheit scale. No outside source is cited. The cup test is the one of Lessons 2 and 8.
 
 - Lesson 2 · Living Beyond Earth: the cup test (transatlantic-lesson-2.html)
 - Lesson 8 · Engineering Lab II: Test (transatlantic-lesson-8.html)
