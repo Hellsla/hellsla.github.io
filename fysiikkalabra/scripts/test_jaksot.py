@@ -276,7 +276,7 @@ expect("a block is never shown twice", not dup, dup)
 ids_in = [b["id"] for b in lp["blocks"] if b["type"] in jaksot.SECTIONS and b.get("open") is False]
 expect("a block with open: false is a closed box with its title (and the number of its rows or items), not a section", all(re.search(rf'<details class="jk-more[^"]*" id="{i}"><summary>', lhtml) for i in ids_in) and len(ids_in) >= 5, ids_in)
 expect("an exercise and its solution are one card", lhtml.count('<article class="jk-task">') == 6 and all(f'id="sol-ex{k}"' in lhtml.split('<article class="jk-task">')[k] for k in range(1, 7)))
-expect("the pages without stages are drawn as before (no stage bar)", all("jk-stagebar" not in h for n, _t, _l, h in jaksot.pages(tsc, i18n.SOURCE, {"head": ""}) if n != LESSON))
+expect("the pages without stages are drawn as before (no stage bar)", all("jk-stagebar" not in h for n, _t, _l, h in jaksot.pages(tsc, i18n.SOURCE, {"head": ""}) if n != LESSON and not any(q.get("stages") for q in jaksot.load(tsc)["pages"] if q["file"] == n)))
 good = copy.deepcopy(lp)
 def bad(mut):
     p = copy.deepcopy(good); mut(p); return jaksot._stage_problems("t", p)
