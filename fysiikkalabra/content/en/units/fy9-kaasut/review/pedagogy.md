@@ -1,26 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: d738a2b640ce4999
+CONTENT-HASH: 0d3303789f603fc3
+
+This is a delta review of the new tasks s10 and s11 only.
 
 ## Blocking
-(none)
+- None. The missing figure is Polish: the force diagram is a student-drawn answer and the model answer states its content.
 
 ## Polish
-1. s8 and s9 remain the most guided tasks (parts name the steps); acceptable, but the lightest on independent transfer.
-2. s1 b "in two different ways" names the method; "check by an independent route" would leave more to the student.
-3. s2 c combines an explanation and a number in one part; splitting would make the rubric fairer.
-4. s8 b reasonableness: "reaches as far as the whole measured range" is awkward; say the extension covers as long a span as the data itself.
-5. The six diagnostic questions in a 75-minute plan are tight (10 min) but workable.
+- en solutions s11 c Sijoitus uses `\rho_\text{meri}` (Finnish subscript) while the rest of the English text uses `sea`; change to `\rho_\text{sea}`.
+- The solutions keep the headings "Yleisiä virheitä" and "Hyväksytään myös" in Finnish; fine only if the build requires them, otherwise translate.
+- "Draught" and "freeboard" are used in the hints and solutions but the task text says "the edge of the deck and the water surface"; add "(freeboard)" once in the task text so the hint terms are not new vocabulary.
+- Same content points as fi: s10 a reasonableness criterion (helium mass vs skin mass) is weak; s11 c states "buoyant force is the same in both", disclosing half of the concept criterion; a small correct-diagram figure would help self-grading.
+- The `intro` still describes the set.
 
 ## Checked
-- Delta since the last PASS is layout only: the s8 and s9 solution rows are split into aligned lines and the s8 rubric detail is shortened. I re-read the s8 and s9 solutions. The numbers are unchanged and correct (s8: 0.60, 0.25 kPa/K, 0 K; s8 c 63 kPa; s9: 750 J, 1.85 kJ, 0.10 mol, 1.2e3 K). The symbolic form comes first, conversions are shown, and the reasonableness checks are real.
-- Tasks still demand independent application in unfamiliar situations. No prompt names the formula. Common mistakes are real and tied to the parts.
-- Learning path, workload and misconception feedback were unchanged from the earlier PASS.
-- Hash checked at the start and the end: d738a2b640ce4999.
-
-## Scores
-- Learning path and goals: 5/5
-- Activities fit the topic: 5/5
-- Misconception feedback: 4/5
-- Independent transfer in Sovella: 4/5
-- Rubric fairness and solutions: 5/5
-- Workload: 4/5
+- Faithful to fi: numbers, units, point splits, hints, criteria and all solution steps correspond; English is clear exam register ("Justify", "Calculate").
+- Questions unambiguous; hints go question, relation, step without giving the answer; model answers follow Given/Find/Principle/Formula/Conversions/Substitution/Answer/Reasonableness with independent sanity checks; mistakes are realistic (1.29 vs 1.22 kg/m3, tonnes, freeboard forgotten).
+- Rubrics observable and gradable alone; 15 points per task, sensible.
+- New contexts support transfer.
