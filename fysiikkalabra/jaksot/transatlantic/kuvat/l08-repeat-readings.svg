@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="presentation" focusable="false"><title>Five repeated readings on a number line with their mean and range</title>
+<rect x="0" y="0" width="640" height="300" fill="#fffdf8"/>
+<path d="M60 170H600" stroke="#012169" stroke-width="3" fill="none"/>
+<path d="M60.0 164V176" stroke="#012169" stroke-width="3"/>
+<foreignObject x="30.0" y="182" width="60" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$20.5$</div></foreignObject>
+<path d="M164.0 164V176" stroke="#012169" stroke-width="3"/>
+<foreignObject x="134.0" y="182" width="60" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$21$</div></foreignObject>
+<path d="M268.0 164V176" stroke="#012169" stroke-width="3"/>
+<foreignObject x="238.0" y="182" width="60" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$21.5$</div></foreignObject>
+<path d="M372.0 164V176" stroke="#012169" stroke-width="3"/>
+<foreignObject x="342.0" y="182" width="60" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$22$</div></foreignObject>
+<path d="M476.0 164V176" stroke="#012169" stroke-width="3"/>
+<foreignObject x="446.0" y="182" width="60" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$22.5$</div></foreignObject>
+<path d="M580.0 164V176" stroke="#012169" stroke-width="3"/>
+<foreignObject x="550.0" y="182" width="60" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$23$</div></foreignObject>
+<foreignObject x="60" y="222" width="540" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap">$\text{temperature } \vartheta\ ({}^\circ\text{C})$</div></foreignObject>
+<circle cx="268.0" cy="150" r="12" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<circle cx="372.0" cy="150" r="12" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<circle cx="164.0" cy="150" r="12" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<circle cx="476.0" cy="150" r="12" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<circle cx="268.0" cy="120" r="12" fill="#fca5c7" stroke="#012169" stroke-width="3"/>
+<path d="M164.0 96V84H476.0V96" stroke="#012169" stroke-width="3" fill="none"/>
+<foreignObject x="164.0" y="44" width="312.0" height="36"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap">$\text{range}=1.5\,\text{K}$</div></foreignObject>
+<path d="M309.6 112V170" stroke="#012169" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+<foreignObject x="317.59999999999985" y="108" width="150" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:left;white-space:nowrap">$\text{mean}=21.7\,{}^\circ\text{C}$</div></foreignObject>
+<foreignObject x="20" y="262" width="600" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{five readings}:\ 21.0,\ 21.5,\ 21.5,\ 22.0,\ 22.5$</div></foreignObject>
+</svg>
