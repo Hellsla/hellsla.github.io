@@ -47,3 +47,12 @@ tehtävän oikea vastaus piirrettynä, mutta sama tieto on jo tekstissä. Opetta
 
 Mitta-arvio: suunnitelman arvio FY3:lle oli 2–4 tehtävää; valittu 8, koska FY3:n lämpötila–aika-, paine–tilavuus- ja
 molekyylikuvat sopivat hyvin kuvavaihtoehdoiksi ja kolmeen tehtävään lisättiin uskottava neljäs vaihtoehto.
+
+## Asettelukorjaus (check_layout 360 px)
+
+fy3-7 `opt-above/half/same/double` ja fy3-16 `opt-stay/rise/fall/jump`: akselin oikea reuna 28 yksikköä vasemmalle, koska
+"t"-etiketti ylitti kuvan reunan 2 px. Sisältö ennallaan. Ennen–jälkeen yhdelle kuvalle:
+`2026-12-10-kuvavaihtoehdot-fy3/asettelukorjaus/fy3-7-opt-above-ennen-jalkeen.png`. Koordinaattori on esittänyt, että
+opettajan B 360 kattaa korjauksen; uusi `approve-figures` ei ole vielä ajettu näille kahdelle luvulle (ks. PR).
+fy3-7:n L3-05-ratkaisun kaava ylittää 360 px:ssä 6 px: tiedosto on ennallaan `main`iin verrattuna eikä kaava ole
+`docs/clipped-formulas/FY3.tsv`:ssä, joten se ei johdu tästä PR:stä.
