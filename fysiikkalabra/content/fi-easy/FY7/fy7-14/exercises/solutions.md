@@ -186,9 +186,9 @@ Se on odotettua. $\text{MgF}_2$:n taitekerroin $1{,}38$ on suurempi kuin $\sqrt{
 
 **Kaava symbolein.** $2nd = \tfrac{1}{2}\lambda$, joten $d = \dfrac{\lambda}{4n}$.
 
-**Arvio päässä.** $d \approx \dfrac{550\,\text{nm}}{4 \cdot 1{,}4} \approx 100\,\text{nm} = 10^{-7}\,\text{m}$.
+**Arvio päässä.** $d \approx 550\,\text{nm} : (4 \cdot 1{,}4)$ $\approx 100\,\text{nm} = 10^{-7}\,\text{m}$.
 
-**Tarkempi lasku.** $d = \dfrac{550\,\text{nm}}{4 \cdot 1{,}38} = 99{,}6\,\text{nm} = 9{,}96\cdot10^{-8}\,\text{m}$. Kerroin 9,96 on yli $3$, joten suuruusluokka on $10^{-7}\,\text{m}$.
+**Tarkempi lasku.** $d = 550\,\text{nm} : (4 \cdot 1{,}38)$, $d = 99{,}6\,\text{nm}$, $99{,}6\,\text{nm} = 9{,}96\cdot10^{-8}\,\text{m}$. Kerroin 9,96 on yli $3$, joten suuruusluokka on $10^{-7}\,\text{m}$.
 
 **Vastaus:** $10^{-7}\,\text{m}$. Perustelu: $d = \lambda : (4n)$ ja $1\,\text{nm} = 10^{-9}\,\text{m}$.
 

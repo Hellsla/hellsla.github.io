@@ -304,7 +304,7 @@
     },
     {
      "text": "$10^{-5}\\,\\text{m}$",
-     "feedback": "Tämä syntyy, kun aallonpituus kerrotaan luvulla $4n$ eikä jaeta sillä: $550\\,\\text{nm} \\cdot 4 \\cdot 1{,}38 = 3{,}04\\cdot10^{-6}\\,\\text{m}$. Pinnoite on neljäsosa aallonpituudesta pinnoitteessa, joten sen paksuus on pienempi kuin aallonpituus."
+     "feedback": "Tämä syntyy, kun aallonpituus kerrotaan luvulla $4n$ eikä jaeta sillä: $550\\,\\text{nm} \\cdot 4 \\cdot 1{,}38$, siis $3{,}04\\cdot10^{-6}\\,\\text{m}$. Pinnoite on neljäsosa aallonpituudesta pinnoitteessa, joten sen paksuus on pienempi kuin aallonpituus."
     },
     {
      "text": "$10^{-6}\\,\\text{m}$",
@@ -312,7 +312,7 @@
     },
     {
      "text": "$10^{-7}\\,\\text{m}$",
-     "feedback": "Oikein: $d = \\lambda : (4n) = 550\\,\\text{nm} : (4 \\cdot 1{,}38) = 99{,}6\\,\\text{nm} = 9{,}96\\cdot10^{-8}\\,\\text{m}$. Kerroin 9,96 on yli $3$, joten suuruusluokka on $10^{-7}\\,\\text{m}$.",
+     "feedback": "Oikein: $d = \\lambda : (4n)$ ja $d = 550\\,\\text{nm} : (4 \\cdot 1{,}38)$, siis $9{,}96\\cdot10^{-8}\\,\\text{m}$. Kerroin 9,96 on yli $3$, joten suuruusluokka on $10^{-7}\\,\\text{m}$.",
      "correct": true
     }
    ],
@@ -324,7 +324,7 @@
     },
     {
      "text": "Matkaero $2nd$ on puoli aallonpituutta, joten $d = \\lambda : (4n)$, ja aallonpituus $550\\,\\text{nm}$ muunnetaan metreiksi.",
-     "feedback": "Oikein: kummassakin pinnassa heijastus kääntää vaiheen, joten heikentävä ehto on $2nd = \\tfrac{1}{2}\\lambda$ ja $d = 550\\,\\text{nm} : (4 \\cdot 1{,}38) = 9{,}96\\cdot10^{-8}\\,\\text{m}$.",
+     "feedback": "Oikein: kummassakin pinnassa heijastus kääntää vaiheen, joten heikentävä ehto on $2nd = \\tfrac{1}{2}\\lambda$ ja $d = 550\\,\\text{nm} : (4 \\cdot 1{,}38)$, siis $9{,}96\\cdot10^{-8}\\,\\text{m}$.",
      "correct": true
     },
     {
@@ -333,7 +333,7 @@
     },
     {
      "text": "Aallonpituus on nanometreinä, joten myös paksuus on vain luku $99{,}6$ ilman yksikön muunnosta metreiksi.",
-     "feedback": "Vastaus pyydetään metreinä, joten nanometrit muunnetaan: $99{,}6\\,\\text{nm} = 99{,}6\\cdot10^{-9}\\,\\text{m} = 9{,}96\\cdot10^{-8}\\,\\text{m}$."
+     "feedback": "Vastaus pyydetään metreinä, joten nanometrit muunnetaan: $99{,}6\\,\\text{nm} = 99{,}6\\cdot10^{-9}\\,\\text{m}$ ja $99{,}6\\cdot10^{-9}\\,\\text{m} = 9{,}96\\cdot10^{-8}\\,\\text{m}$."
     }
    ]
   }

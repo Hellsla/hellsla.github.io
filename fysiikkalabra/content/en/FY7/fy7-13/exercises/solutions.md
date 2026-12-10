@@ -60,7 +60,7 @@
 
 **Estimate in your head.** $\lambda \approx 6 \cdot 10^{-7}\,\text{m}$, $L \approx 2\,\text{m}$ and $d \approx 2 \cdot 10^{-4}\,\text{m}$ give $\Delta y \approx 6 \cdot 10^{-3}\,\text{m}$, so about $10^{-2}\,\text{m}$.
 
-**Closer calculation.** $\Delta y = \dfrac{633 \cdot 10^{-9}\,\text{m} \cdot 2.0\,\text{m}}{2.0 \cdot 10^{-4}\,\text{m}} = 6.3 \cdot 10^{-3}\,\text{m}$. The factor $6.3$ is above $3.5$, so it rounds up and the order of magnitude is $10^{-2}\,\text{m}$.
+**Closer calculation.** $\Delta y = 633 \cdot 10^{-9}\,\text{m} \cdot 2.0\,\text{m} : (2.0 \cdot 10^{-4}\,\text{m}) = 6.3 \cdot 10^{-3}\,\text{m}$. The factor $6.3$ is above $3.5$, so it rounds up and the order of magnitude is $10^{-2}\,\text{m}$.
 
 **Answer:** $10^{-2}\,\text{m}$.
 

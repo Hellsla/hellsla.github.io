@@ -121,20 +121,20 @@
       "choices": [
         {
           "text": "$10^{-5}\\,\\text{m}$",
-          "feedback": "Here the slit separation $0.20\\,\\text{mm}$ has been read as metres: $\\dfrac{633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2.0\\,\\text{m}}{0.20\\,\\text{m}} = 6.3 \\cdot 10^{-6}\\,\\text{m}$. The slit separation is $0.20\\,\\text{mm} = 2.0 \\cdot 10^{-4}\\,\\text{m}$."
+          "feedback": "Here the slit separation $0.20\\,\\text{mm}$ has been read as metres: $633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2.0\\,\\text{m} : (0.20\\,\\text{m}) = 6.3 \\cdot 10^{-6}\\,\\text{m}$. The slit separation is $0.20\\,\\text{mm} = 2.0 \\cdot 10^{-4}\\,\\text{m}$."
         },
         {
           "text": "$10^{-3}\\,\\text{m}$",
-          "feedback": "Here the slit separation has been read ten times too large, $2.0\\,\\text{mm}$ instead of $0.20\\,\\text{mm}$: $\\dfrac{633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2.0\\,\\text{m}}{2.0 \\cdot 10^{-3}\\,\\text{m}} = 6.3 \\cdot 10^{-4}\\,\\text{m}$, so the fringes would be less than a millimetre apart."
+          "feedback": "Here the slit separation has been read ten times too large, $2.0\\,\\text{mm}$ instead of $0.20\\,\\text{mm}$: $633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2.0\\,\\text{m} : (2.0 \\cdot 10^{-3}\\,\\text{m}) = 6.3 \\cdot 10^{-4}\\,\\text{m}$, so the fringes would be less than a millimetre apart."
         },
         {
           "text": "$10^{-2}\\,\\text{m}$",
-          "feedback": "Correct: at a small angle $\\Delta y = \\dfrac{\\lambda L}{d}$, so $\\Delta y = \\dfrac{633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2.0\\,\\text{m}}{2.0 \\cdot 10^{-4}\\,\\text{m}} = 6.3 \\cdot 10^{-3}\\,\\text{m}$, a few millimetres.",
+          "feedback": "Correct: at a small angle $\\Delta y = \\dfrac{\\lambda L}{d}$, so $\\Delta y = 633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2.0\\,\\text{m} : (2.0 \\cdot 10^{-4}\\,\\text{m}) = 6.3 \\cdot 10^{-3}\\,\\text{m}$, a few millimetres.",
           "correct": true
         },
         {
           "text": "$10^{1}\\,\\text{m}$",
-          "feedback": "Here nanometres have been read as micrometres: $\\lambda = 633\\,\\mu\\text{m}$ would give $\\dfrac{633 \\cdot 10^{-6}\\,\\text{m} \\cdot 2.0\\,\\text{m}}{2.0 \\cdot 10^{-4}\\,\\text{m}} = 6.3\\,\\text{m}$. The wavelength is $633\\,\\text{nm} = 633 \\cdot 10^{-9}\\,\\text{m}$."
+          "feedback": "Here nanometres have been read as micrometres: $\\lambda = 633\\,\\mu\\text{m}$ would give $633 \\cdot 10^{-6}\\,\\text{m} \\cdot 2.0\\,\\text{m} : (2.0 \\cdot 10^{-4}\\,\\text{m}) = 6.3\\,\\text{m}$. The wavelength is $633\\,\\text{nm} = 633 \\cdot 10^{-9}\\,\\text{m}$."
         }
       ]
     }

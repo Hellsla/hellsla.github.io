@@ -212,9 +212,9 @@ This is expected: the refractive index of $\text{MgF}_2$, $1.38$, is larger than
 
 **Formula in symbols.** $2nd = \tfrac{1}{2}\lambda$, so $d = \dfrac{\lambda}{4n}$.
 
-**Estimate in your head.** $d \approx \dfrac{550\,\text{nm}}{4 \cdot 1.4} \approx 100\,\text{nm} = 10^{-7}\,\text{m}$.
+**Estimate in your head.** $d \approx 550\,\text{nm} : (4 \cdot 1.4)$ $\approx 100\,\text{nm} = 10^{-7}\,\text{m}$.
 
-**Closer calculation.** $d = \dfrac{550\,\text{nm}}{4 \cdot 1.38} = 99.6\,\text{nm} = 9.96\cdot10^{-8}\,\text{m}$. The factor 9.96 is above $3$, so the order of magnitude is $10^{-7}\,\text{m}$.
+**Closer calculation.** $d = 550\,\text{nm} : (4 \cdot 1.38)$, $d = 99.6\,\text{nm}$, $99.6\,\text{nm} = 9.96\cdot10^{-8}\,\text{m}$. The factor 9.96 is above $3$, so the order of magnitude is $10^{-7}\,\text{m}$.
 
 **Answer:** $10^{-7}\,\text{m}$. Reasoning: $d = \lambda : (4n)$ and $1\,\text{nm} = 10^{-9}\,\text{m}$.
 

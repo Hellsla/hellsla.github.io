@@ -304,7 +304,7 @@
         },
         {
           "text": "$10^{-5}\\,\\text{m}$",
-          "feedback": "This comes from multiplying the wavelength by $4n$ instead of dividing by it: $550\\,\\text{nm} \\cdot 4 \\cdot 1.38 = 3.04\\cdot10^{-6}\\,\\text{m}$. The coating is a quarter of the wavelength in the coating, so it is thinner than the wavelength."
+          "feedback": "This comes from multiplying the wavelength by $4n$ instead of dividing by it: $550\\,\\text{nm} \\cdot 4 \\cdot 1.38$, so $3.04\\cdot10^{-6}\\,\\text{m}$. The coating is a quarter of the wavelength in the coating, so it is thinner than the wavelength."
         },
         {
           "text": "$10^{-6}\\,\\text{m}$",
@@ -312,7 +312,7 @@
         },
         {
           "text": "$10^{-7}\\,\\text{m}$",
-          "feedback": "Correct: $d = \\lambda : (4n) = 550\\,\\text{nm} : (4 \\cdot 1.38) = 99.6\\,\\text{nm} = 9.96\\cdot10^{-8}\\,\\text{m}$. The factor 9.96 is above $3$, so the order of magnitude is $10^{-7}\\,\\text{m}$.",
+          "feedback": "Correct: $d = \\lambda : (4n)$ and $d = 550\\,\\text{nm} : (4 \\cdot 1.38)$, so $9.96\\cdot10^{-8}\\,\\text{m}$. The factor 9.96 is above $3$, so the order of magnitude is $10^{-7}\\,\\text{m}$.",
           "correct": true
         }
       ],
@@ -324,7 +324,7 @@
         },
         {
           "text": "The path difference $2nd$ is half a wavelength, so $d = \\lambda : (4n)$, and the wavelength $550\\,\\text{nm}$ is converted to metres.",
-          "feedback": "Correct: both reflections invert the phase, so the destructive condition is $2nd = \\tfrac{1}{2}\\lambda$ and $d = 550\\,\\text{nm} : (4 \\cdot 1.38) = 9.96\\cdot10^{-8}\\,\\text{m}$.",
+          "feedback": "Correct: both reflections invert the phase, so the destructive condition is $2nd = \\tfrac{1}{2}\\lambda$ and $d = 550\\,\\text{nm} : (4 \\cdot 1.38)$, so $9.96\\cdot10^{-8}\\,\\text{m}$.",
           "correct": true
         },
         {
@@ -333,7 +333,7 @@
         },
         {
           "text": "The wavelength is in nanometres, so the thickness is just the number $99.6$ with no conversion to metres.",
-          "feedback": "The answer is asked in metres, so nanometres are converted: $99.6\\,\\text{nm} = 99.6\\cdot10^{-9}\\,\\text{m} = 9.96\\cdot10^{-8}\\,\\text{m}$."
+          "feedback": "The answer is asked in metres, so nanometres are converted: $99.6\\,\\text{nm} = 99.6\\cdot10^{-9}\\,\\text{m}$ and $99.6\\cdot10^{-9}\\,\\text{m} = 9.96\\cdot10^{-8}\\,\\text{m}$."
         }
       ]
     }

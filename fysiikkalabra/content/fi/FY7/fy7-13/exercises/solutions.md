@@ -60,7 +60,7 @@
 
 **Arvio päässä.** $\lambda \approx 6 \cdot 10^{-7}\,\text{m}$, $L \approx 2\,\text{m}$ ja $d \approx 2 \cdot 10^{-4}\,\text{m}$ antavat $\Delta y \approx 6 \cdot 10^{-3}\,\text{m}$, siis noin $10^{-2}\,\text{m}$.
 
-**Tarkempi lasku.** $\Delta y = \dfrac{633 \cdot 10^{-9}\,\text{m} \cdot 2{,}0\,\text{m}}{2{,}0 \cdot 10^{-4}\,\text{m}} = 6{,}3 \cdot 10^{-3}\,\text{m}$. Kerroin $6{,}3$ on yli $3{,}5$, joten luku pyöristyy ylöspäin ja suuruusluokka on $10^{-2}\,\text{m}$.
+**Tarkempi lasku.** $\Delta y = 633 \cdot 10^{-9}\,\text{m} \cdot 2{,}0\,\text{m} : (2{,}0 \cdot 10^{-4}\,\text{m}) = 6{,}3 \cdot 10^{-3}\,\text{m}$. Kerroin $6{,}3$ on yli $3{,}5$, joten luku pyöristyy ylöspäin ja suuruusluokka on $10^{-2}\,\text{m}$.
 
 **Vastaus:** $10^{-2}\,\text{m}$.
 
