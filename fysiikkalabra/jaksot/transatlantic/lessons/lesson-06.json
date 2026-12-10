@@ -17,7 +17,7 @@
       "type": "kuva",
       "id": "fig-flow",
       "file": "l06-problem-to-plan.svg",
-      "alt": "A row of five boxes joined by arrows: problem (who needs what), question (one measure), hypothesis (with a reason), design (a sketch) and test plan (runs and time). A dashed arrow runs from the test plan back to the start with the words too big, shrink it and check again.",
+      "alt": "A column of five boxes joined by arrows, top to bottom: problem (who needs what), question (one measure), hypothesis (with a reason), design (a sketch) and test plan (runs and time). A dashed arrow runs from the test plan back up to the problem, labelled: too big? shrink it, check again.",
       "caption": "Figure 1. A project is planned in five steps, and a plan that is too big goes round the dashed loop until it is small enough. The schematic is drawn for this course.",
       "size": "medium"
     },
