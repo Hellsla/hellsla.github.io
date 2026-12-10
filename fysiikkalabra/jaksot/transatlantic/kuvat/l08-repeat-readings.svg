@@ -23,5 +23,5 @@
 <foreignObject x="164.0" y="44" width="312.0" height="36"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap">$\text{range}=1.5\,\text{K}$</div></foreignObject>
 <path d="M309.6 112V170" stroke="#012169" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
 <foreignObject x="317.59999999999985" y="108" width="150" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:left;white-space:nowrap">$\text{mean}=21.7\,{}^\circ\text{C}$</div></foreignObject>
-<foreignObject x="20" y="262" width="600" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{five readings}:\ 21.0,\ 21.5,\ 21.5,\ 22.0,\ 22.5$</div></foreignObject>
+<foreignObject x="20" y="262" width="600" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{five readings:}\ 21.0,\ 21.5,\ 21.5,\ 22.0,\ 22.5$</div></foreignObject>
 </svg>

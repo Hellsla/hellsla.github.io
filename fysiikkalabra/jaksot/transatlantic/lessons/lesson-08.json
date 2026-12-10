@@ -57,7 +57,7 @@
    "title": "Key concepts",
    "items": [
     "A fair test changes one thing and keeps everything else the same.",
-    "One reading can be luck. Repeat the test at least five times and give the mean and the range.",
+    "One reading can be wrong by chance. Repeat the test at least five times and give the mean and the range.",
     "The mean is the sum of the readings divided by how many there are. The range is the largest reading minus the smallest.",
     "A measuring tool cannot show a change smaller than its resolution.",
     "A pass criterion is written before the test, so the result cannot change it.",
@@ -185,14 +185,14 @@
    "id": "nasa",
    "title": "Example: a parachute for Mars",
    "text": [
-    "Before Perseverance landed on Mars, NASA tested the parachute design in the air over Earth. Three test flights between October 2017 and September 2018 carried a parachute on a sounding rocket and opened it at high speed. On the third flight the parachute opened at a height of $38\\,\\text{km}$ and at Mach $1.8$, and it filled in less than half a second. It survived a load that NASA reports as about $85\\,\\%$ higher than the load expected at Mars. Testing above what you expect to need gives a margin: if the test is harder than the real job, a pass means more."
+    "Before Perseverance landed on Mars, NASA tested the parachute design in the air over Earth. NASA flew a series of test flights that carried a parachute on a sounding rocket and opened it at high speed. On the third and final flight, on 7 September 2018, the parachute opened at a height of $38\\,\\text{km}$ and at Mach $1.8$, and it filled in about $0.4\\,\\text{s}$. It survived a load that NASA reports as about $85\\,\\%$ higher than the load expected at Mars. Testing above what you expect to need gives a margin: if the test is harder than the real job, a pass means more."
    ]
   },
   {
    "type": "taulukko",
    "id": "template",
    "title": "Test plan",
-   "caption": "One table for the whole test. Fill the first six rows before you start.",
+   "caption": "One table for the whole test. Fill every row except Result before you start.",
    "head": [
     "Row",
     "What to write"
@@ -204,7 +204,7 @@
     ],
     [
      "What we change",
-     "The one variable (for example the material, the angle, the light)"
+     "The one variable (for example the material, the angle, the light). If you test one prototype against a criterion, write the condition you vary, such as the load, or “nothing, we only repeat”"
     ],
     [
      "What we keep the same",
@@ -307,6 +307,7 @@
     "If you use water, use warm water only, never boiling, and wipe up spills at once.",
     "Tests that move, drop or launch something are done where your teacher says, with other people standing clear.",
     "If a part gets hot, makes a smell or smokes, unplug it and tell your teacher.",
+    "Do not use damaged or swollen batteries, and no lithium cells unless your teacher gives them to you.",
     "Follow the safety rules of your school. If you are not sure, ask before you start."
    ],
    "lead": "Read this before you start a test."
@@ -316,7 +317,7 @@
    "id": "plan",
    "title": "Step 1 · Write the plan",
    "text": [
-    "Fill the first six rows of the test plan. Check three things before you move on. Do you change only one thing? Is the change you expect bigger than the resolution of your tool? Can another team repeat your test from your table alone? Write the pass criterion now. If you write it after you see the result, it is not a test."
+    "Fill all rows of the test plan except Result. Check three things before you move on. Do you change only one thing? Is the change you expect bigger than the resolution of your tool? Can another team repeat your test from your table alone? Write the pass criterion now. If you write it after you see the result, it is not a test."
    ]
   },
   {
@@ -400,7 +401,7 @@
     [
      "The prototype breaks",
      "A weak part or too much load",
-     "Strengthen that part, then test again"
+     "Write down the load at which it broke. You cannot repeat a broken try, so test a copy or a smaller load. Then strengthen that part"
     ]
    ],
    "open": false,
@@ -486,7 +487,7 @@
     "Compare your mean and range with theirs.",
     "Write in one sentence what the plan was missing, and correct the plan."
    ],
-   "lead": "$10\\,\\text{min}$ of your work time if you have it; otherwise do it in the next lesson.",
+   "lead": "Do this only if your update is finished early; otherwise do it at the start of the next lesson.",
    "ordered": true
   },
   {
@@ -529,7 +530,7 @@
   {
    "type": "teksti",
    "id": "ex2",
-   "title": "Exercise 2 · Level 1",
+   "title": "Exercise 2 · Level 2",
    "text": [
     "A logger reads a sensor with a $10$-bit converter on a $5.00\\,\\text{V}$ range, so the voltage is given in $1023$ steps. The sensor output rises by $10\\,\\text{mV}$ for every $1\\,\\text{K}$. What is the smallest temperature change that the logger can show? Is it enough to see a change of $0.2\\,\\text{K}$?"
    ]
@@ -577,8 +578,8 @@
       "Principle: a fair test changes only one variable, here the wrapping, and keeps everything else the same. It also repeats the measurement.",
       "1. The amounts of water differ ($200\\,\\text{mL}$ and $150\\,\\text{mL}$). A smaller amount cools faster. Repair: use the same amount in both cups.",
       "2. The places differ (classroom and window). The surroundings are at different temperatures. Repair: put both cups side by side.",
-      "3. Each cup is read only once. One reading can be luck. Repair: repeat the test at least five times and give the mean and the range.",
-      "Answer: after the repairs only the wrapping differs, so a difference in the result can be put down to the wrapping. Check: each repair removes one difference between the cups other than the wrapping."
+      "3. Each cup is read only once. One reading can be wrong by chance. Repair: repeat the test at least five times and give the mean and the range.",
+      "Answer: after the repairs only the wrapping differs, so a difference in the result is caused by the wrapping. Check: each repair removes one difference between the cups other than the wrapping."
      ]
     }
    ]
@@ -588,7 +589,7 @@
    "id": "ex4",
    "title": "Exercise 4 · Level 2",
    "text": [
-    "In the third test flight, NASA's parachute for Perseverance survived a load of about $300\\,\\text{kN}$. NASA reports that this was about $85\\,\\%$ higher than the load expected at Mars. What load did NASA expect at Mars? Why test with a higher load?"
+    "In the third test flight, NASA's parachute for Perseverance survived a load of about $300\\,\\text{kN}$ (NASA gives almost $70\\,000\\,\\text{lbf}$, rounded here). NASA reports that this was about $85\\,\\%$ higher than the load expected at Mars. What load did NASA expect at Mars? Why test with a higher load?"
    ]
   },
   {
@@ -610,7 +611,7 @@
     {
      "type": "teksti",
      "text": [
-      "Answer: about $160\\,\\text{kN}$, two significant figures as $85\\,\\%$ has. Check: $1.85\\cdot160\\,\\text{kN}=296\\,\\text{kN}$, which is close to $300\\,\\text{kN}$.",
+      "Answer: about $160\\,\\text{kN}$ ($1.6\\cdot10^2\\,\\text{kN}$), two significant figures as $85\\,\\%$ has. Check: $1.85\\cdot160\\,\\text{kN}=296\\,\\text{kN}$, which is close to $300\\,\\text{kN}$.",
       "A test above the expected load gives a margin. If the parachute survives more than the real job needs, a small error in the expected load will not make it fail."
      ]
     }
@@ -678,7 +679,7 @@
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}U_\\text{mean}&=\\frac{1.8+2.1+1.9+2.0+2.0}{5}\\,\\text{V}\\\\&=\\frac{9.8}{5}\\,\\text{V}\\\\&=2.0\\,\\text{V}\\end{aligned}$$"
+     "text": "$$\\begin{aligned}U_\\text{mean}&=\\frac{1.8+2.1+1.9+2.0+2.0}{5}\\,\\text{V}\\\\&=\\frac{9.8}{5}\\,\\text{V}\\\\&=1.96\\,\\text{V}\\approx2.0\\,\\text{V}\\end{aligned}$$"
     },
     {
      "type": "kappale",
@@ -702,7 +703,7 @@
     "What was the biggest failure, and what did we change? One sentence with “because”.",
     "What did we ask our partner team, and what do we test next? One sentence."
    ],
-   "lead": "$7\\,\\text{min}$. Write your entry in your notebook. Keep your test plan, the test record and the failure notes with it. Nothing on this page saves or sends what you write. If there is time, show your result to a partner and ask one question.",
+   "lead": "$7\\,\\text{min}$, then the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep your test plan, the test record and the failure notes with it. Nothing on this page saves or sends what you write. If there is time, show your result to a partner and ask one question.",
    "ordered": true
   },
   {
@@ -731,7 +732,7 @@
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}t_\\text{mean}&=\\frac{5.0+5.4+5.2+5.4}{4}\\,\\text{s}\\\\&=\\frac{21.0}{4}\\,\\text{s}\\\\&=5.3\\,\\text{s}\\end{aligned}$$"
+     "text": "$$\\begin{aligned}t_\\text{mean}&=\\frac{5.0+5.4+5.2+5.4}{4}\\,\\text{s}\\\\&=\\frac{21.0}{4}\\,\\text{s}\\\\&=5.25\\,\\text{s}\\approx5.3\\,\\text{s}\\end{aligned}$$"
     },
     {
      "type": "kappale",
