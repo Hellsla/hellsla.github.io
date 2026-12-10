@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 6ca28658dc82f0ee
-
+CONTENT-HASH: f6f315cf70435af8
+SCOPE: delta added-exercise from 67e8d1aecce067d9 base 59cea5741c08
 ## Blocking
-None.
-
 ## Polish
-1. solutions.md Kaava lines (all rewritten ones) — "Newtonin toinen laki on $\Sigma F = ma$" is the component form on the chosen axis while the Periaate and the lesson write $\Sigma\overline{F} = m\overline{a}$; better "$\Sigma\overline{F} = m\overline{a}$, eli valitulla akselilla $\Sigma F = ma$" once, then the repeated line can stay as is.
-
+- solutions.md fy4-4-L2-10, Järkevyys — "kiihtyy verkkaisesti" is unusual; use "kiihtyy hitaasti".
+- Text: "Arvioi ensin päässä" asks for an estimate but the unit conversion makes it a two-step task; fine at level 2, but the solution could name 80 km/h ≈ 22 m/s as the first mental step.
 ## Checked
-- Delta judged in context: each Kaava now goes second law, then the net force from the diagram with the chosen positive direction, then the weight G = mg, then the combined equation and the solved quantity. Order matches the house rule (basic equation, basic laws, combined formula).
-- Redid the algebra: -F_mu = m(v-v0)/dt gives dt = m(v0-v)/F_mu; a1 = k(F1-F_mu) gives F_mu = F1 - a1/k; N - mg = m a3 gives N = m(g + a3); all agree with the unchanged Sijoitus rows.
-- Symbolic work stops before substitution everywhere; no number, answer, tolerance, task or id changed.
-- Two paragraph splits (lift Mallivastaus) keep the sentences, one idea each.
-- Finnish of the new sentences is correct (kokonaisvoima, vastakkaisten vaakavoimien).
-- Captures: none opened (text-only delta).
-- Hash same at start and end. SCOPE line omitted: not an added-exercise delta.
+- Numbers: a = 0,37 m/s^2, F = 1,5·10^5 N, mv = 8,9·10^6, mg = 3,9·10^6 (26 times), 15 t weight all correct.
+- Every distractor lands in its decade and names one recognisable error (t vs kg, unit km/h, F = mv, F = mg).
+- Level 2 fits (conversion plus Newton II); not a repeat of L2-01 (car) or the worked example.
+- Staged solution, Finnish and case forms fine.

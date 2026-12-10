@@ -232,3 +232,20 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, eli $s_2 = 16\,\text{m}$
 **Sijoitus:** $t = \sqrt{\dfrac{2 \cdot 20\,\text{m}}{24{,}79\,\text{m/s}^2}} = \sqrt{1{,}613\,\text{s}^2} \approx 1{,}270\,\text{s}$
 **Vastaus:** $1{,}27\,\text{s}$. Korkeus $20\,\text{m}$ tulkitaan tarkaksi arvoksi, ja taulukon arvossa $24{,}79\,\text{m/s}^2$ on neljä merkitsevää numeroa. Tulos annetaan silti kolmella, koska eri taulukoiden arvot poikkeavat toisistaan jo neljännessä numerossa, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Maassa sama pudotus kestäisi $$\sqrt{2 \cdot 20\,\text{m} : 9{,}81\,\text{m/s}^2} \approx 2{,}02\,\text{s}$$. Jupiterin putoamiskiihtyvyys on noin $2{,}5$-kertainen, ja aika on $\sqrt{2{,}5} \approx 1{,}6$ kertaa lyhyempi: $2{,}02\,\text{s} : 1{,}6 \approx 1{,}27\,\text{s}$.
+
+## fy4-2-L1-10
+**Kysytty:** kiitotiellä kuljetun matkan $s$ suuruusluokka.
+**Periaate:** Kiihtyvyys on tasainen ja alkunopeus nolla, joten keskinopeus on loppunopeuden puolikas ja $s = \bar{v}\,t$. Suuruusluokan arvioimiseen riittää, että matka on oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Loppunopeus $v = 70\,\text{m/s}$ (annettu). Aika $t \approx 25\,\text{s}$ (annettu; järkevä väli $22\ldots28\,\text{s}$). Kiihtyvyys on tasainen koko lähdön ajan.
+
+**Kaava symbolein.** $s = \tfrac{1}{2}\,v\,t$.
+
+**Arvio päässä.** Keskinopeus on noin $35\,\text{m/s}$ ja aika noin $25\,\text{s}$, joten $s \approx 35 \cdot 25 \approx 900\,\text{m}$, siis noin $10^{3}\,\text{m}$.
+
+**Tarkempi lasku.** $s = \tfrac{1}{2} \cdot 70\,\text{m/s} \cdot 25\,\text{s} = 875\,\text{m}$, eli $8{,}8\cdot10^{2}\,\text{m}$. Kerroin $8{,}8$ on yli $3$, joten suuruusluokka on $10^{3}\,\text{m}$.
+
+**Vastaus:** $10^{3}\,\text{m}$.
+
+**Järkevyys:** Ajalla $22\ldots28\,\text{s}$ matka on $770\ldots980\,\text{m}$, aina sama suuruusluokka. Todelliset kiitotiet ovat parin kilometrin mittaisia, koska lentoonlähtöön tarvitaan lisää varmuutta.

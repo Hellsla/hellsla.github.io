@@ -4,6 +4,13 @@ the surface; on level ground x along the motion and y up; g = 9,81 m/s² (on the
 Prints {id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json, math
 
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+
+
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
+
 g, gK = 9.81, 1.62
 
 
@@ -48,4 +55,9 @@ a["fy4-6-L3-05"] = sf(0.5 * a5 * 3.0 ** 2, 2)                      # from rest: 
 # Added exercises
 a["fy4-6-L1-09"] = 0.014 * 45 * g                                  # MAFY steel–ice mu = 0,014; constant velocity: F = mu m g = 6,18 N
 a["fy4-6-L2-09"] = sf(0.2145 * (0.80 * g) / 0.80, 2)                 # fitted line slope 0,2145 at N = mg = 7,85 N → F = 1,68 N; a = F/m = 2,10 m/s²
+# fy4-6-L1-10 (order of magnitude, multiple choice, no printed key): F = mu0 m g, m = 100 kg, mu0 = 0,4...0,6 (R1, R2)
+ref = 0.5 * 100 * 9.81; lo = 0.4 * 100 * 9.81; hi = 0.6 * 100 * 9.81   # 490 N; 392...589 N
+assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5
+# the wrong choices: steel-ice mu 0,014 (14 N), g left out (50 N), g twice (4,8e3 N)
+assert [decade(x) for x in (0.014 * 100 * 9.81, 0.5 * 100, 0.5 * 100 * 9.81 ** 2)] == [1, 2, 4]
 print(json.dumps(a))
